@@ -153,7 +153,7 @@ In case 3 of @thm:lvco-rosenzweig the periodic orbit is unique. We state this re
 :::
 
 ::: pitfall pit:lvco-dulac-left (The Dulac function left of the hump)
-The Dulac function needs $\hat x \ge (K - 1)/2$. For $K = 5$, $m = 2$ and $d = 1$, the bracket in @eq:lvco-dulac-div at $x = \hat x = 1$ is $-\hat x(2\hat x + 1 - K) = 2 > 0$, while far from the line $x = 1$ it is negative. So $\operatorname{div}(\psi \mathbf{F})$ takes both signs, and the cycle of @ex:lvco-enrichment shows that no Dulac function exists there. The other hypotheses hold: the field is the same and only the position of $\hat x$ changed.
+The Dulac function needs $\hat x \ge (K - 1)/2$. For $K = 5$, $m = 2$ and $d = 1$, the bracket in @eq:lvco-dulac-div at $x = \hat x = 1$ is $-\hat x(2\hat x + 1 - K) = 2 > 0$, while far from the line $x = 1$ it is negative. So $\operatorname{div}(\psi \mathbf{F})$ takes both signs, and the cycle of @ex:lvco-enrichment shows that no Dulac function exists there. The other hypotheses hold: the model is the same, and only the position of $\hat x$ relative to the hump changed.
 :::
 
 ::: check chk:lvco-rosenzweig-macarthur

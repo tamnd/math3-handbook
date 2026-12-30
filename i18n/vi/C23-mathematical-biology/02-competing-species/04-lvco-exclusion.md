@@ -71,9 +71,9 @@ Nhân với $b_i$ và lấy hàm mũ. Đó là cận cần tìm, và nó dần t
 Mức $m_i / b_i$ là mức tài nguyên mà tại đó loài $i$ không tăng cũng không giảm. Loài thắng có thể giữ tài nguyên ở một mức mà tại đó mọi loài khác đều giảm. Các nhà sinh thái học thường viết $R^*$ cho mức này. Lưu ý rằng định lý không cần phương trình nào cho $R$: nó đúng trong một cái hồ có các mùa cũng như trong một bình nuôi ổn định.
 
 ::: example ex:lvco-chemostat (Một bình nuôi cấy liên tục với hai loài)
-Một bình nuôi cấy liên tục là một bình mà môi trường mới chảy vào với tốc độ $q$, và hỗn hợp chảy ra với cùng tốc độ ấy. Lấy mức cung cấp tài nguyên là $1$, và hai loài với các tốc độ hấp thụ $b_1 = 5$ và $b_2 = 2$. Theo đơn vị mà một đơn vị tài nguyên tạo ra một đơn vị của một loài, và với $q = 1$,
+Một bình nuôi cấy liên tục là một bình mà môi trường nuôi cấy mới chảy vào với tốc độ $q$, và hỗn hợp chảy ra với cùng tốc độ ấy. Lấy mức cung cấp tài nguyên là $1$, và hai loài với các tốc độ hấp thụ $b_1 = 5$ và $b_2 = 2$. Theo đơn vị mà một đơn vị tài nguyên tạo ra một đơn vị của một loài, và với $q = 1$,
 $$ R' = q(1 - R) - R(b_1 x_1 + b_2 x_2) , \qquad x_i' = x_i (b_i R - q) . $$
-Các số này là số tự đặt ra. Mỗi loài chết với tốc độ $m_i = q = 1$, vì nó bị chảy ra ngoài. Các mức hòa vốn là $1/5 = 0.2$ và $1/2 = 0.5$. Tổng $\Sigma = R + x_1 + x_2$ có $\Sigma' = q(1 - \Sigma)$, nên $\Sigma(t) = 1 + (\Sigma(0) - 1) e^{-qt}$ bị chặn. Các cỡ $x_i$ luôn dương, và $R$ luôn $\ge 0$, vì $R' = q > 0$ tại nơi $R = 0$. Vậy $x_1 \le \Sigma$ cũng bị chặn. Theo @thm:lvco-one-resource, loài 2 chết dần với tốc độ $b_2 (0.5 - 0.2) = 0.6$. Từ $(R, x_1, x_2) = (1, 0.01, 0.01)$, chương trình cho các giá trị sau.
+Các số này là số tự đặt ra. Mỗi loài chết với tốc độ $m_i = q = 1$, vì nó bị dòng chảy cuốn ra ngoài. Các mức hòa vốn là $1/5 = 0.2$ và $1/2 = 0.5$. Tổng $\Sigma = R + x_1 + x_2$ có $\Sigma' = q(1 - \Sigma)$, nên $\Sigma(t) = 1 + (\Sigma(0) - 1) e^{-qt}$ bị chặn. Các cỡ $x_i$ luôn dương, và $R$ luôn $\ge 0$, vì $R' = q > 0$ tại nơi $R = 0$. Vậy $x_1 \le \Sigma$ cũng bị chặn. Theo @thm:lvco-one-resource, loài 2 chết dần với tốc độ $b_2 (0.5 - 0.2) = 0.6$. Từ $(R, x_1, x_2) = (1, 0.01, 0.01)$, chương trình cho các giá trị sau.
 
 | $t$ | $R$ | $x_1$ | $x_2$ |
 | --- | --- | --- | --- |

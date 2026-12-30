@@ -1,7 +1,7 @@
 ---
 title: Một vật săn mồi có thể no
 source: content/C23-mathematical-biology/02-competing-species/07-lvco-rosenzweig-macarthur.md
-source_hash: "5549a686"
+source_hash: "fbd7d49e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong @cor:lvco-predator-capacity, một vật săn mồi ăn con mồi với t�
 
 ## Mô hình
 
-Tốc độ mà một vật săn mồi ăn con mồi, như một hàm của mật độ con mồi, là **đáp ứng chức năng** của vật săn mồi [@holling1959]. Ta lấy đáp ứng tăng như $x$ khi $x$ nhỏ và chững lại ở mức $1$:
+Tốc độ mà một vật săn mồi ăn con mồi, như một hàm của mật độ con mồi, là **đáp ứng chức năng** của vật săn mồi [@holling1959]. Ta lấy đáp ứng tăng như $x$ khi $x$ nhỏ và tiến dần tới mức $1$:
 $$ h(x) = \frac{x}{1 + x} . $$
 Nó tăng, với $h(0) = 0$, $h'(x) = 1/(1 + x)^2$ và $h(x) < 1$.
 
@@ -41,7 +41,7 @@ Cho $K > 0$, $m > d > 0$ và $\hat x = d/(m - d)$ trong @eq:lvco-rm. Mọi nghi�
 
 1. Nếu $\hat x \ge K$, mọi nghiệm với $x(0) > 0$ và $y(0) \ge 0$ đều dần tới $(K, 0)$: vật săn mồi chết hết.
 2. Nếu $(K - 1)/2 \le \hat x < K$, thì $E$ ổn định, và mọi nghiệm xuất phát từ góc phần tư mở đều dần tới $E$.
-3. Nếu $\hat x < (K - 1)/2$, thì $E$ đẩy, góc phần tư mở chứa một quỹ đạo tuần hoàn, và tập giới hạn $\omega$ của mọi điểm của góc phần tư mở khác $E$ đều là một quỹ đạo tuần hoàn.
+3. Nếu $\hat x < (K - 1)/2$, thì $E$ đẩy các nghiệm ở gần ra xa, góc phần tư mở chứa một quỹ đạo tuần hoàn, và tập giới hạn $\omega$ của mọi điểm của góc phần tư mở khác $E$ đều là một quỹ đạo tuần hoàn.
 :::
 
 Kế hoạch của chứng minh có bốn bước.
@@ -49,20 +49,20 @@ Kế hoạch của chứng minh có bốn bước.
 1. Các nghiệm bị chặn, và các trục là bất biến.
 2. Với $\hat x \ge K$, một hàm Lyapunov và nguyên lý LaSalle cho giới hạn $(K, 0)$.
 3. Với $\hat x < K$, không tập giới hạn nào của một nghiệm dương gặp các trục (@lem:lvco-rm-boundary).
-4. Với $\hat x$ ở bên phải đỉnh hoặc tại đỉnh, một hàm Dulac loại trừ các chu trình, và tính ổn định của $E$ (@lem:lvco-weak-focus tại đỉnh) loại trừ các quỹ đạo rời $E$ rồi trở về $E$. Với $\hat x$ ở bên trái đỉnh, $E$ đẩy, và định lý Poincaré-Bendixson chỉ còn lại các chu trình.
+4. Với $\hat x$ ở bên phải đỉnh hoặc tại đỉnh, một hàm Dulac loại trừ các chu trình, và tính ổn định của $E$ (@lem:lvco-weak-focus tại đỉnh) loại trừ các quỹ đạo rời $E$ rồi trở về $E$. Với $\hat x$ ở bên trái đỉnh, $E$ đẩy các nghiệm ở gần ra xa, và định lý Poincaré-Bendixson chỉ để lại các chu trình.
 
 ::: lemma lem:lvco-rm-boundary (Các tập giới hạn tránh các trục) {lean="none: Mathlib có tập giới hạn, nhưng chưa có mệnh đề nào về hệ này"}
 Cho $\hat x < K$, và cho $\mathbf{p}$ nằm trong góc phần tư mở. Khi đó $\omega(\mathbf{p})$ không chứa điểm nào của các trục.
 :::
 
 ::: proof
-Nghiệm của $\mathbf{p}$ bị chặn theo Bước 1 của định lý, được chứng minh ở dưới. Vậy theo @lem:lyap-limit-set, tập $\omega(\mathbf{p})$ compact và bất biến, và nghiệm của mỗi điểm của nó tồn tại với mọi $t \in \mathbb{R}$ và ở lại trong $\omega(\mathbf{p})$. Các trục là bất biến. Trên trục $y$, $y' = -dy$, và trên trục $x$, $x' = x(1 - x/K)$.
+Nghiệm xuất phát từ $\mathbf{p}$ bị chặn theo Bước 1 của định lý, được chứng minh ở dưới. Vậy theo @lem:lyap-limit-set, tập $\omega(\mathbf{p})$ compact và bất biến, và nghiệm của mỗi điểm của nó tồn tại với mọi $t \in \mathbb{R}$ và ở lại trong $\omega(\mathbf{p})$. Các trục là bất biến. Trên trục $y$, $y' = -dy$, và trên trục $x$, $x' = x(1 - x/K)$.
 
 (i) Một điểm $(0, y_0)$ với $y_0 > 0$ không thuộc $\omega(\mathbf{p})$: nghiệm $y_0 e^{-dt}$ của nó không bị chặn khi $t \to -\infty$.
 
 (ii) Một điểm $(x_0, 0)$ với $x_0 > K$ không thuộc $\omega(\mathbf{p})$: nghiệm logistic của nó tăng không bị chặn khi $t$ giảm, và nó không tồn tại với mọi $t \le 0$.
 
-(iii) Giả sử $(0, 0) \in \omega(\mathbf{p})$. Chọn $\varepsilon > 0$ với $\varepsilon < \hat x$ và $\varepsilon (1/K + m) < 1$. Trong hộp $B = [0, \varepsilon]^2$, bỏ đi các trục, ta có $x' > 0$ và $y' < 0$, vì $m h(x) < d$ với $x < \hat x$. Nghiệm của $\mathbf{p}$ không ở lại trong $B$ từ một thời điểm nào đó trở đi, vì ở đó $x' \ge c x$ với $c = 1 - \varepsilon(1/K + m) > 0$, nên $x$ sẽ tăng không bị chặn. Vậy nó ở ngoài $B$ tại những thời điểm muộn tùy ý, và nó đến gần $(0, 0)$ tại các thời điểm $t_k \to \infty$. Gọi $s_k$ là thời điểm cuối cùng trước $t_k$ mà tại đó nghiệm không nằm trong phần trong của $B$. Khi đó $s_k \to \infty$, nghiệm nằm trên biên của $B$ tại thời điểm $s_k$, và nó ở lại trong $B$ từ $s_k$ tới $t_k$. Trong $B$, cỡ $x$ tăng, nên $x(s_k) \le x(t_k) \to 0$. Nghiệm chỉ có thể đi vào $B$ qua cạnh trên $y = \varepsilon$, vì trên cạnh $x = \varepsilon$ trường hướng ra ngoài $B$ và các trục là bất biến. Vậy các điểm $(x(s_k), \varepsilon)$ dần tới $(0, \varepsilon)$, điểm này thuộc $\omega(\mathbf{p})$, trái với (i).
+(iii) Giả sử $(0, 0) \in \omega(\mathbf{p})$. Chọn $\varepsilon > 0$ với $\varepsilon < \hat x$ và $\varepsilon (1/K + m) < 1$. Trong hộp $B = [0, \varepsilon]^2$, bỏ đi các trục, ta có $x' > 0$ và $y' < 0$, vì $m h(x) < d$ với $x < \hat x$. Nghiệm xuất phát từ $\mathbf{p}$ không ở lại trong $B$ từ một thời điểm nào đó trở đi, vì ở đó $x' \ge c x$ với $c = 1 - \varepsilon(1/K + m) > 0$, nên $x$ sẽ tăng không bị chặn. Vậy nó ở ngoài $B$ tại những thời điểm muộn tùy ý, và nó đến gần $(0, 0)$ tại các thời điểm $t_k \to \infty$. Gọi $s_k$ là thời điểm cuối cùng trước $t_k$ mà tại đó nghiệm không nằm trong phần trong của $B$. Khi đó $s_k \to \infty$, nghiệm nằm trên biên của $B$ tại thời điểm $s_k$, và nó ở lại trong $B$ từ $s_k$ tới $t_k$. Trong $B$, cỡ $x$ tăng, nên $x(s_k) \le x(t_k) \to 0$. Nghiệm chỉ có thể đi vào $B$ qua cạnh trên $y = \varepsilon$, vì trên cạnh $x = \varepsilon$ trường hướng ra ngoài $B$ và các trục là bất biến. Vậy các điểm $(x(s_k), \varepsilon)$ dần tới $(0, \varepsilon)$, điểm này thuộc $\omega(\mathbf{p})$, trái với (i).
 
 (iv) Một điểm $(x_0, 0)$ với $0 < x_0 < K$ không thuộc $\omega(\mathbf{p})$: nghiệm logistic của nó dần tới $(0, 0)$ khi $t \to -\infty$, và $\omega(\mathbf{p})$ đóng và bất biến, nên nó sẽ chứa $(0, 0)$, trái với (iii).
 
@@ -92,9 +92,9 @@ Bước 1. Các quỹ đạo gần $E$ quay trở lại. Đặt $T = 4\pi / \sqr
 
 Bước 2. Điểm trở về gần $E$ hơn. Trên $\Sigma$, $x' = h(\hat x)(g(\hat x) - my) < 0$, nên dòng cắt $\Sigma$ từ phải sang trái. Giả sử $\mathbf{p}_1$ nằm phía trên $\mathbf{p}$. Khi đó $R$ nằm ở bên phải đoạn thẳng, nên pháp tuyến hướng ra ngoài trên đoạn thẳng là $(-1, 0)$. Trên cung, $\mathbf{F}$ tiếp xúc với $C$. Theo @prop:green-flux-form cho trường $\psi \mathbf{F}$, trường này thuộc lớp $C^1$ trên góc phần tư mở,
 $$ \iint_R \operatorname{div}(\psi \mathbf{F}) \, dA = \int_{\text{đoạn thẳng}} \psi \cdot (-x') \, dy > 0 . $$
-Nhưng vế trái âm theo @eq:lvco-dulac-div, vì hàm dưới dấu tích phân $\le 0$ và chỉ bằng $0$ trên một đường thẳng. Điều này sai. Nếu $\mathbf{p}_1 = \mathbf{p}$, quỹ đạo tuần hoàn và nằm trong góc phần tư mở, điều mà @thm:phpl-dulac loại trừ. Vậy $\mathbf{p}_1$ nằm phía dưới $\mathbf{p}$.
+Nhưng vế trái âm theo @eq:lvco-dulac-div, vì hàm dưới dấu tích phân $\le 0$ và chỉ bằng $0$ trên một đường thẳng. Điều này sai. Nếu $\mathbf{p}_1 = \mathbf{p}$ thì quỹ đạo là tuần hoàn và nằm trong góc phần tư mở, điều mà @thm:phpl-dulac loại trừ. Vậy $\mathbf{p}_1$ nằm phía dưới $\mathbf{p}$.
 
-Bước 3. Tính ổn định. Bây giờ $R$ nằm ở bên trái đoạn thẳng, nơi dòng đi vào $R$. Không quỹ đạo nào cắt cung, vì cung là một phần của một quỹ đạo. Vậy $\overline{R}$ bất biến dương. Cho $\varepsilon > 0$, và chọn $\varrho_0$ như trên với $\frac32 \varrho_0 < \varepsilon$ theo biến $\varrho$. Mọi nghiệm xuất phát trong tập $\varrho < \frac34 \varrho_0$ đều ở lại trong $\overline{R}$, nên nó giữ $\varrho \le \frac32 \varrho_0 < \varepsilon$. Vì $\varrho$ và khoảng cách Euclid tới $E$ chênh nhau không quá một hằng số nhân, nên $E$ ổn định.
+Bước 3. Tính ổn định. Bây giờ $R$ nằm ở bên trái đoạn thẳng, nơi dòng đi vào $R$. Không quỹ đạo nào cắt cung, vì cung là một phần của một quỹ đạo. Vậy $\overline{R}$ bất biến dương. Cho $\varepsilon > 0$, và chọn $\varrho_0$ như trên với $\frac32 \varrho_0 < \varepsilon$ theo biến $\varrho$. Mọi nghiệm xuất phát trong tập $\varrho < \frac34 \varrho_0$ đều ở lại trong $\overline{R}$, nên nó giữ $\varrho \le \frac32 \varrho_0 < \varepsilon$. Vì mỗi đại lượng trong $\varrho$ và khoảng cách Euclid tới $E$ không vượt quá một hằng số nhân với đại lượng kia, nên $E$ ổn định.
 :::
 
 ::: proof {of=thm:lvco-rosenzweig}
@@ -110,7 +110,7 @@ Hàm $h$ tăng và $g$ có dấu của $K - x$, nên số hạng thứ nhất $\
 
 Bước 3. Cho $\hat x < K$, và cho $\mathbf{p}$ nằm trong góc phần tư mở. Theo @lem:lvco-rm-boundary, $\omega(\mathbf{p})$ nằm trong góc phần tư mở, nơi $E$ là điểm cân bằng duy nhất.
 
-Bước 4. Trường hợp 2, $(K - 1)/2 \le \hat x < K$. Trước hết, $E$ ổn định: nếu $\hat x > (K - 1)/2$, cả hai trị riêng của $J$ có phần thực âm, và @thm:lzn-attracting áp dụng được; nếu $\hat x = (K - 1)/2$, @lem:lvco-weak-focus áp dụng được. Nghiệm của $\mathbf{p}$ nằm trong một tập compact có ba điểm cân bằng, nên @cor:pbt-general còn lại ba khả năng. Một quỹ đạo tuần hoàn trong góc phần tư mở bị loại trừ theo @thm:phpl-dulac với hàm Dulac @eq:lvco-dulac; góc phần tư mở lồi, nên nó chứa phần trong của mỗi đường cong đóng đơn nằm trong nó. Ở khả năng thứ ba, $\omega(\mathbf{p})$ sẽ chứa một quỹ đạo $\Gamma$ khác $E$ có tập giới hạn $\alpha$ là $E$. Lấy $\mathbf{q} \in \Gamma$, và $\delta > 0$ sao cho các nghiệm xuất phát cách $E$ không quá $\delta$ luôn cách $E$ không quá $\lvert \mathbf{q} - E \rvert / 2$. Một điểm $\varphi_{-s}(\mathbf{q})$ nào đó với $s > 0$ cách $E$ không quá $\delta$, và nghiệm của nó đạt tới $\mathbf{q}$ tại thời điểm $s$, điều này sai. Vậy $\omega(\mathbf{p}) = \{ E \}$.
+Bước 4. Trường hợp 2, $(K - 1)/2 \le \hat x < K$. Trước hết, $E$ ổn định: nếu $\hat x > (K - 1)/2$, cả hai trị riêng của $J$ có phần thực âm, và @thm:lzn-attracting áp dụng được; nếu $\hat x = (K - 1)/2$, @lem:lvco-weak-focus áp dụng được. Nghiệm xuất phát từ $\mathbf{p}$ nằm trong một tập compact có ba điểm cân bằng, nên theo @cor:pbt-general chỉ còn ba khả năng. Một quỹ đạo tuần hoàn trong góc phần tư mở bị loại trừ theo @thm:phpl-dulac với hàm Dulac @eq:lvco-dulac; góc phần tư mở lồi, nên nó chứa phần trong của mỗi đường cong đóng đơn nằm trong nó. Ở khả năng thứ ba, $\omega(\mathbf{p})$ sẽ chứa một quỹ đạo $\Gamma$ khác $E$ có tập giới hạn $\alpha$ là $E$. Lấy $\mathbf{q} \in \Gamma$, và $\delta > 0$ sao cho các nghiệm xuất phát cách $E$ không quá $\delta$ luôn cách $E$ không quá $\lvert \mathbf{q} - E \rvert / 2$. Một điểm $\varphi_{-s}(\mathbf{q})$ nào đó với $s > 0$ cách $E$ không quá $\delta$, và nghiệm của nó đạt tới $\mathbf{q}$ tại thời điểm $s$, điều này sai. Vậy $\omega(\mathbf{p}) = \{ E \}$.
 
 Bước 5. Trường hợp 3, $\hat x < (K - 1)/2$. Bây giờ $\operatorname{tr} J > 0$ và $\det J > 0$, nên cả hai trị riêng của $J$ có phần thực dương. Cho $\mathbf{p} \ne E$ nằm trong góc phần tư mở, và giả sử $E \in \omega(\mathbf{p})$. Với $\delta$, $C$ và $\mu$ lấy từ @prop:lzn-repelling, như trong chứng minh @thm:pbt-trapping, ta được $\lvert \mathbf{p} - E \rvert \le C e^{-\mu t_k} \delta \to 0$ với các thời điểm $t_k \to \infty$, nên $\mathbf{p} = E$, điều này sai. Cùng với Bước 3, $\omega(\mathbf{p})$ không chứa điểm cân bằng nào. Nghiệm nằm trong một tập compact, nên $\omega(\mathbf{p})$ là một quỹ đạo tuần hoàn theo @thm:pbt-poincare-bendixson. Nó nằm trong góc phần tư mở.
 :::
@@ -148,7 +148,7 @@ Các đường đẳng khuynh không của @eq:lvco-rm với $m = 2$ và $d = 1$
 
 ## Nghịch lý làm giàu
 
-Giả sử ta cho con mồi ăn tốt hơn, để sức chứa $K$ của nó tăng, và không có gì khác thay đổi. Khi đó $\hat x$ giữ nguyên và đỉnh $(K - 1)/2$ dịch sang phải. Với $K \le \hat x$, vật săn mồi không thể sống. Với $\hat x < K \le 2\hat x + 1$, vật săn mồi và con mồi ổn định tại $E$. Với $K > 2\hat x + 1$, chúng dao động theo chu trình, và chu trình đến gần các trục hơn khi $K$ tăng: cỡ con mồi nhỏ nhất trên chu trình là $0.152942$ với $K = 4$ và $0.0465416$ với $K = 5$ (@exr:lvco-period-five). Trong một quần thể thật, một cỡ nhỏ như vậy rất có thể kết thúc bằng sự tuyệt chủng do ngẫu nhiên (@sec:popu-birth-death). Hiệu ứng này là **nghịch lý làm giàu**. Phần tóm tắt của Rosenzweig nói như sau: "increasing the supply of limiting nutrients or energy tends to destroy the steady state" (việc tăng nguồn cung các chất dinh dưỡng hay năng lượng đang giới hạn có xu hướng phá hủy trạng thái dừng) [@rosenzweig1971].
+Giả sử ta cho con mồi ăn tốt hơn, để sức chứa $K$ của nó tăng, và không có gì khác thay đổi. Khi đó $\hat x$ giữ nguyên và đỉnh $(K - 1)/2$ dịch sang phải. Với $K \le \hat x$, vật săn mồi không thể sống. Với $\hat x < K \le 2\hat x + 1$, vật săn mồi và con mồi ổn định tại $E$. Với $K > 2\hat x + 1$, chúng dao động theo chu trình, và chu trình đến gần các trục hơn khi $K$ tăng: cỡ con mồi nhỏ nhất trên chu trình là $0.152942$ với $K = 4$ và $0.0465416$ với $K = 5$ (@exr:lvco-period-five). Trong một quần thể thật, một cỡ nhỏ như vậy rất có thể kết thúc bằng sự tuyệt chủng do ngẫu nhiên (@sec:popu-birth-death). Hiệu ứng này là **nghịch lý làm giàu**. Phần tóm tắt của Rosenzweig nói như sau: "increasing the supply of limiting nutrients or energy tends to destroy the steady state" (việc tăng nguồn cung các chất dinh dưỡng hay năng lượng đang là yếu tố giới hạn có xu hướng phá hủy trạng thái dừng) [@rosenzweig1971].
 
 Tại $K = 2\hat x + 1$, các trị riêng của $J$ cắt trục ảo. Đây là bối cảnh của rẽ nhánh Hopf trong N10 (@thm:bif-hopf), nhưng ta không kiểm tra các giả thiết của nó ở đây, và @thm:lvco-rosenzweig không cần đến chúng.
 
@@ -157,7 +157,7 @@ Trong trường hợp 3 của @thm:lvco-rosenzweig, quỹ đạo tuần hoàn l�
 :::
 
 ::: pitfall pit:lvco-dulac-left (Hàm Dulac ở bên trái đỉnh)
-Hàm Dulac cần $\hat x \ge (K - 1)/2$. Với $K = 5$, $m = 2$ và $d = 1$, biểu thức trong ngoặc của @eq:lvco-dulac-div tại $x = \hat x = 1$ là $-\hat x(2\hat x + 1 - K) = 2 > 0$, còn ở xa đường thẳng $x = 1$ nó âm. Vậy $\operatorname{div}(\psi \mathbf{F})$ nhận cả hai dấu, và chu trình của @ex:lvco-enrichment cho thấy không có hàm Dulac nào ở đó. Các giả thiết khác vẫn thỏa: trường vẫn như cũ và chỉ có vị trí của $\hat x$ thay đổi.
+Hàm Dulac cần $\hat x \ge (K - 1)/2$. Với $K = 5$, $m = 2$ và $d = 1$, biểu thức trong ngoặc của @eq:lvco-dulac-div tại $x = \hat x = 1$ là $-\hat x(2\hat x + 1 - K) = 2 > 0$, còn ở xa đường thẳng $x = 1$ nó âm. Vậy $\operatorname{div}(\psi \mathbf{F})$ nhận cả hai dấu, và chu trình của @ex:lvco-enrichment cho thấy không có hàm Dulac nào ở đó. Các giả thiết khác vẫn thỏa: mô hình vẫn như cũ, và chỉ có vị trí của $\hat x$ so với đỉnh thay đổi.
 :::
 
 ::: check chk:lvco-rosenzweig-macarthur

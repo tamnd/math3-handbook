@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C23-mathematical-biology/02-competing-species/solutions.md
-source_hash: "534a7c4f"
+source_hash: "8ba463e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lvco-fishing
-1. $x' = x(1 - E - y)$ và $y' = y(x - 1 - E)$, nên $H' = (x - 1 - E)(1 - E - y) + (y - 1 + E)(x - 1 - E) = 0$. Các tập mức của $H$ trong góc phần tư mở là compact, nên mỗi nghiệm nằm lại trong một tập con compact của nó.
+1. $x' = x(1 - E - y)$ và $y' = y(x - 1 - E)$, nên $H' = (x - 1 - E)(1 - E - y) + (y - 1 + E)(x - 1 - E) = 0$. Các tập mức của $H$ trong góc phần tư mở là compact, nên mỗi nghiệm nằm lại trong một tập con compact của góc phần tư mở.
 2. Ở đây $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ khả nghịch, và các trung bình dần tới $-A^{-1}\mathbf{r} = (1 + E, 1 - E)$.
 3. Khi không đánh bắt, cả hai trung bình đều là $1$. Việc đánh bắt làm trung bình của con mồi tăng thêm $E$ và làm trung bình của vật săn mồi giảm đi $E$.
 :::
@@ -142,7 +142,7 @@ reviewed_by: ""
 
 ::: solution exr:lvco-cooperation-bound
 1. $E = \big( (1 + a)/(1 - ab), (1 + b)/(1 - ab) \big)$, và $x^* - a y^* = 1$. Tại $x = \sigma x^*$ và $y \le \sigma y^*$, $1 - x + ay \le 1 - \sigma \le 0$, và tương tự với $y$. Mỗi điểm xuất phát nằm trong một hộp như vậy.
-2. Các phương trình $x = 1 + ay$, $y = 1 + bx$ cho $x(1 - ab) = 1 + a$, và phương trình này không có nghiệm dương. Một nghiệm dừng lại trong thời gian hữu hạn thì không bị chặn. Nếu một nghiệm dương tồn tại với mọi $t \ge 0$ và bị chặn, thì @cor:lvco-planar-convergence sẽ cho một điểm cân bằng làm giới hạn của nó. Tại $(0, 0)$, $(1, 0)$ và $(0, 1)$, loài vắng mặt tăng, nên không điểm nào trong số đó là giới hạn.
+2. Các phương trình $x = 1 + ay$, $y = 1 + bx$ cho $x(1 - ab) = 1 + a$, và phương trình này không có nghiệm dương. Một nghiệm chỉ tồn tại tới một thời điểm hữu hạn thì không bị chặn. Nếu một nghiệm dương tồn tại với mọi $t \ge 0$ và bị chặn, thì @cor:lvco-planar-convergence sẽ cho một điểm cân bằng làm giới hạn của nó. Tại $(0, 0)$, $(1, 0)$ và $(0, 1)$, loài vắng mặt tăng, nên không điểm nào trong số đó là giới hạn.
 :::
 
 ::: solution exr:lvco-waiting-times
@@ -152,7 +152,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lvco-cyclic-averages
-1. $\tau_k = T_1 (\lambda^k - 1)/(\lambda - 1)$. Cho tới $\tau_{3j}$, nghiệm ở tại $\mathbf{e}_3$ trong thời gian $T_1(\lambda^2 + \lambda^5 + \dots + \lambda^{3j - 1})$, và đây là một phần của $\tau_{3j}$ dần tới $\lambda^2(\lambda - 1)/(\lambda^3 - 1) = \lambda^2/(1 + \lambda + \lambda^2)$. Tương tự, $\mathbf{e}_2$ và $\mathbf{e}_1$ nhận các phần $\lambda/(1 + \lambda + \lambda^2)$ và $1/(1 + \lambda + \lambda^2)$. Vậy $\mathbf{z}(\tau_{3j}) \to (1, \lambda, \lambda^2)/(1 + \lambda + \lambda^2)$.
+1. $\tau_k = T_1 (\lambda^k - 1)/(\lambda - 1)$. Cho tới $\tau_{3j}$, nghiệm ở tại $\mathbf{e}_3$ trong thời gian $T_1(\lambda^2 + \lambda^5 + \dots + \lambda^{3j - 1})$, và tỉ lệ của thời gian này trong $\tau_{3j}$ dần tới $\lambda^2(\lambda - 1)/(\lambda^3 - 1) = \lambda^2/(1 + \lambda + \lambda^2)$. Tương tự, $\mathbf{e}_2$ và $\mathbf{e}_1$ nhận các tỉ lệ $\lambda/(1 + \lambda + \lambda^2)$ và $1/(1 + \lambda + \lambda^2)$. Vậy $\mathbf{z}(\tau_{3j}) \to (1, \lambda, \lambda^2)/(1 + \lambda + \lambda^2)$.
 2. Phép dịch vòng cho $(\lambda^2, 1, \lambda)/(1 + \lambda + \lambda^2)$ và $(\lambda, \lambda^2, 1)/(1 + \lambda + \lambda^2)$. Với $\lambda > 1$, ba điểm này khác nhau.
 3. $(1, 2, 4)/7$, $(4, 1, 2)/7$ và $(2, 4, 1)/7$.
 :::

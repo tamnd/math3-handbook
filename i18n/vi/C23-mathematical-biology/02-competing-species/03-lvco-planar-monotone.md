@@ -66,7 +66,7 @@ Vận tốc $(x', y')$ của nghiệm trong @ex:lvco-velocity, vẽ trong mặt 
 
 Chứng minh đã dùng mặt phẳng hai lần: một vận tốc có hai tọa độ thì có bốn góc phần tư, và hai trong số đó nhốt nó. Trong $\mathbb{R}^3$, một hệ cạnh tranh được định nghĩa theo cùng cách, với cả sáu đạo hàm ngoài đường chéo $\le 0$, nhưng kết luận không còn đúng. Ba loài cạnh tranh của @sec:lvco-may-leonard tạo thành một hệ cạnh tranh, và với $\alpha + \beta = 2$ chúng có các quỹ đạo đóng.
 
-Hirsch nghiên cứu các hệ cạnh tranh và hệ hợp tác trong $n$ chiều. Phần tóm tắt bài báo của ông cho biết rằng trong chiều 2, mọi quỹ đạo đều đơn điệu từ một thời điểm trở đi [@hirsch1982]. Nó cũng cho biết rằng trong chiều 3, một tập giới hạn compact không chứa điểm cân bằng là một quỹ đạo đóng hoặc một hình trụ gồm các quỹ đạo đóng. Ta phát biểu kết quả này của chiều 3 để định hướng cho bạn đọc và không chứng minh nó. Ta chỉ mới xem phần tóm tắt, nên ta không đưa ra các giả thiết chính xác của bài báo.
+Hirsch nghiên cứu các hệ cạnh tranh và hệ hợp tác trong $n$ chiều. Phần tóm tắt bài báo của ông cho biết rằng trong không gian hai chiều, mọi quỹ đạo đều đơn điệu từ một thời điểm trở đi [@hirsch1982]. Nó cũng cho biết rằng trong không gian ba chiều, một tập giới hạn compact không chứa điểm cân bằng là một quỹ đạo đóng hoặc một hình trụ gồm các quỹ đạo đóng. Ta phát biểu kết quả này về ba chiều để định hướng cho bạn đọc và không chứng minh nó. Ta chỉ mới xem phần tóm tắt, nên ta không đưa ra các giả thiết chính xác của bài báo.
 
 ::: check chk:lvco-planar-monotone
 1. Hệ $x' = x(2 - x + y)$, $y' = y(1 - y + x/2)$ là hệ cạnh tranh, hệ hợp tác hay không phải cả hai trên góc phần tư mở?

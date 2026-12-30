@@ -24,7 +24,7 @@ Ta đo mỗi loài theo đơn vị là sức chứa của chính nó, và đo th
 $$ \frac{du}{ds} = u (1 - u - a v) , \qquad \frac{dv}{ds} = \rho v (1 - v - b u) , $$ {#eq:lvco-scaling}
 với các số
 $$ a = \alpha_{12} \frac{K_2}{K_1} , \qquad b = \alpha_{21} \frac{K_1}{K_2} , \qquad \rho = \frac{r_2}{r_1} . $$
-Sáu số của @eq:lvco-raw rút lại còn ba. Số $a$ là tác động của loài thứ hai, khi nó ở sức chứa của nó, lên loài thứ nhất, tính theo tỉ lệ với sức chứa của loài thứ nhất. Ví dụ, $\alpha_{12} = 0.5$, $K_1 = 100$ và $K_2 = 300$ cho $a = 1.5$: một quần thể đầy đủ của loài thứ hai dùng nhiều thức ăn hơn lượng mà loài thứ nhất cần ở sức chứa của nó.
+Sáu số của @eq:lvco-raw rút lại còn ba. Số $a$ là tác động của loài thứ hai, khi nó ở sức chứa của nó, lên loài thứ nhất, tính theo tỉ lệ với sức chứa của loài thứ nhất. Ví dụ, $\alpha_{12} = 0.5$, $K_1 = 100$ và $K_2 = 300$ cho $a = 1.5$: một quần thể của loài thứ hai ở sức chứa của nó dùng nhiều thức ăn hơn lượng mà loài thứ nhất cần ở sức chứa của nó.
 
 ## Hai số quyết định điều gì
 

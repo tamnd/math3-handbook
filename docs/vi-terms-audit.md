@@ -8571,6 +8571,7 @@ Words that need a choice:
 | trapping of the velocity; eventually monotone | nhốt vận tốc; đơn điệu từ một thời điểm trở đi |
 | trophic exploitation | khai thác giữa các bậc dinh dưỡng |
 | replicator equation | phương trình nhân bản, as in C21 |
+| basin of attraction; node; focus | miền hút, as in N4, not lưu vực; điểm nút; điểm tiêu |
 | founder of a colony; line of a founder | cá thể gốc; dòng dõi |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 | Paramecium, Drosophila, Dictyostelium and other species | the Latin names in italics as in the English text |

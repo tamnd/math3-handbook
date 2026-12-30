@@ -26,7 +26,7 @@ Lấy @eq:lvco-competition với $a = b = 0.5$ và $\rho = 3$.
 Lấy bình nuôi cấy liên tục của @ex:lvco-chemostat với $q = 0.5$, $b_1 = 3$ và $b_2 = 2$.
 
 1. Tìm hai mức hòa vốn, loài thắng, và tốc độ giảm của loài thua.
-2. Giả sử loài 1 còn chết thêm với tốc độ $\mu > 0$, sao cho $m_1 = 0.5 + \mu$. Với những $\mu$ nào thì loài 1 vẫn thắng?
+2. Giả sử loài 1 còn chết thêm với tốc độ $\mu > 0$, tức là $m_1 = 0.5 + \mu$. Với những $\mu$ nào thì loài 1 vẫn thắng?
 :::
 
 ::: exercise exr:lvco-hump {level=1}
@@ -67,7 +67,7 @@ $$ R' = q(1 - R) - \sum_{i = 1}^{2} b_i h(R) x_i , \qquad x_i' = x_i \big( b_i h
 Cho $b_i > q$, và gọi $\lambda_i = q/(b_i - q)$ là mức hòa vốn của loài $i$. Cho $\lambda_1 < \lambda_2 < 1$.
 
 1. Chứng minh rằng $\Sigma = R + x_1 + x_2$ dần tới $1$.
-2. Cho một nghiệm có điểm xuất phát dương hội tụ. Chứng minh rằng giới hạn của nó là $(\lambda_1, 1 - \lambda_1, 0)$.
+2. Cho một nghiệm có điểm xuất phát dương, và giả sử nó hội tụ. Chứng minh rằng giới hạn của nó là $(\lambda_1, 1 - \lambda_1, 0)$.
 3. Tính giới hạn với $q = 1$, $b_1 = 5$ và $b_2 = 3$.
 :::
 
@@ -77,7 +77,7 @@ $$ x' = x(1 - y) - E x , \qquad y' = y(x - 1) - E y . $$
 
 1. Chứng minh rằng $H = x - (1 + E) \ln x + y - (1 - E) \ln y$ không đổi dọc theo các nghiệm, và suy ra rằng mọi nghiệm dương đều nằm giữa hai cận dương.
 2. Dùng @prop:lvco-averages để tìm các trung bình theo thời gian của $x$ và $y$.
-3. So sánh với $E = 0$. Trung bình mà nói, loài nào được lợi từ việc đánh bắt?
+3. So sánh với $E = 0$. Xét về trung bình, loài nào được lợi từ việc đánh bắt?
 :::
 
 ::: exercise exr:lvco-period-five {level=2 compute=true}
@@ -90,7 +90,7 @@ Lấy @eq:lvco-rm với $m = 2$, $d = 1$ và $K = 5$, như trong @ex:lvco-enrich
 ::: exercise exr:lvco-food-chain {level=2}
 Lấy chuỗi thức ăn $x_1' = x_1(1 - x_1 - x_2)$, $x_2' = x_2(-d_2 + x_1 - x_3)$, $x_3' = x_3(-d_3 + x_2)$ với $d_2, d_3 > 0$ và $d_2 + d_3 < 1$.
 
-1. Tìm điểm cân bằng trong $\mathbf{x}^*$.
+1. Tìm điểm cân bằng trong, ký hiệu $\mathbf{x}^*$.
 2. Với mọi trọng số bằng $1$, chứng minh rằng $\dot V = -(x_1 - x_1^*)^2$ với hàm $V$ của @eq:lvco-volterra-function.
 3. Dùng phần 1 của @thm:lvco-global-stability để chứng minh rằng mọi điểm xuất phát dương đều dần tới $\mathbf{x}^*$. Tính $\mathbf{x}^*$ với $d_2 = 0.2$ và $d_3 = 0.3$.
 :::
@@ -124,7 +124,7 @@ Lấy $n \ge 2$ loài cạnh tranh ngang nhau $x_i' = x_i \big( 1 - x_i - a \sum
 ::: exercise exr:lvco-cooperation-bound {level=3}
 Lấy $x' = x(1 - x + a y)$ và $y' = y(1 - y + b x)$ với $a, b > 0$.
 
-1. Cho $ab < 1$. Tìm điểm cân bằng trong $E$, và chứng minh rằng hộp $[0, \sigma x^*] \times [0, \sigma y^*]$ bất biến dương với mỗi $\sigma \ge 1$. Suy ra rằng mọi nghiệm đều bị chặn.
+1. Cho $ab < 1$. Tìm điểm cân bằng trong, ký hiệu $E$, và chứng minh rằng hộp $[0, \sigma x^*] \times [0, \sigma y^*]$ bất biến dương với mỗi $\sigma \ge 1$. Suy ra rằng mọi nghiệm đều bị chặn.
 2. Cho $ab \ge 1$. Chứng minh rằng mọi nghiệm dương đều không bị chặn.
 :::
 
@@ -137,7 +137,7 @@ Sau đây là một mô hình đơn giản của các lượt ghé trong @sec:lv
 :::
 
 ::: exercise exr:lvco-cyclic-averages {level=3}
-Giữ mô hình của @exr:lvco-waiting-times với $\lambda > 1$, và cho $T_k = T_1 \lambda^{k - 1}$ một cách chính xác. Cho nghiệm bằng $\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3, \mathbf{e}_1, \dots$ trong các lượt ghé $1, 2, 3, 4, \dots$, và gọi $\mathbf{z}(t)$ là trung bình theo thời gian của nó trên $[0, t]$.
+Giữ mô hình của @exr:lvco-waiting-times với $\lambda > 1$, và giả sử $T_k$ đúng bằng $T_1 \lambda^{k - 1}$. Cho nghiệm bằng $\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3, \mathbf{e}_1, \dots$ trong các lượt ghé $1, 2, 3, 4, \dots$, và gọi $\mathbf{z}(t)$ là trung bình theo thời gian của nó trên $[0, t]$.
 
 1. Gọi $\tau_k$ là thời điểm kết thúc lượt ghé $k$. Tìm giới hạn của $\mathbf{z}(\tau_{3j})$ khi $j \to \infty$.
 2. Tìm các giới hạn của $\mathbf{z}(\tau_{3j + 1})$ và $\mathbf{z}(\tau_{3j + 2})$, và suy ra rằng $\mathbf{z}(t)$ không có giới hạn.
@@ -152,4 +152,4 @@ Chứng minh trong Lean, với Mathlib, đẳng thức đa thức đứng sau @l
 
 - Gause thấy một loài *Paramecium* thay thế loài kia trong một ống nghiệm. Bạn cần thấy gì trong một cái hồ trước khi nói về sự loại trừ cạnh tranh ở đó?
 - Nghịch lý làm giàu nói rằng thêm thức ăn cho con mồi có thể làm cho hệ kém ổn định hơn. Dựa vào @thm:lvco-rosenzweig, bạn có khuyên một trại nuôi cá thêm chất dinh dưỡng không?
-- Trong vòng tròn của ba loài cạnh tranh, mỗi loài giảm tới $e^{-58}$ rồi trở lại. Điều này nói gì về việc dùng một mô hình với các cỡ là số thực cho những số lượng nhỏ con vật?
+- Trong vòng tròn của ba loài cạnh tranh, mỗi loài giảm tới $e^{-58}$ rồi trở lại. Điều này nói gì về việc dùng một mô hình với các cỡ là số thực khi số con vật nhỏ?

@@ -39,7 +39,7 @@ Bước 4: ba trường hợp đầu. Nếu $a < 1 < b$ thì $E$ không nằm tr
 
 Bước 5: điểm yên ngựa. Cho $a, b > 1$. Tại $E$ ta có $1 - x^* - ay^* = 0$ và $1 - y^* - bx^* = 0$, nên ma trận Jacobi tại đó là
 $$ J = \begin{pmatrix} -x^* & -a x^* \\ -\rho b y^* & -\rho y^* \end{pmatrix} , \qquad \det J = \rho x^* y^* (1 - ab) < 0 . $$
-Vậy hai trị riêng là số thực trái dấu, và $E$ là một điểm yên ngựa. Theo @thm:lzn-stable-manifold, tập ổn định của nó là một đường cong qua $E$, gồm $E$ và hai quỹ đạo dần tới $E$ từ hai phía. Một điểm xuất phát nằm ngoài đường cong này dần tới $(1, 0)$ hoặc tới $(0, 1)$ theo Bước 2 và Bước 3. Tại $(1, 0)$ các trị riêng là $-1$ và $\rho(1 - b) < 0$, nên $(1, 0)$ hút một lân cận theo @thm:lzn-attracting, và lưu vực của nó mở (@def:lyap-basin) và chứa các điểm xuất phát dương. Điều tương tự đúng với $(0, 1)$.
+Vậy hai trị riêng là số thực trái dấu, và $E$ là một điểm yên ngựa. Theo @thm:lzn-stable-manifold, tập ổn định của nó là một đường cong qua $E$, gồm $E$ và hai quỹ đạo dần tới $E$ từ hai phía. Một điểm xuất phát nằm ngoài đường cong này dần tới $(1, 0)$ hoặc tới $(0, 1)$ theo Bước 2 và Bước 3. Tại $(1, 0)$ các trị riêng là $-1$ và $\rho(1 - b) < 0$, nên $(1, 0)$ hút một lân cận theo @thm:lzn-attracting, và miền hút của nó mở (@def:lyap-basin) và chứa các điểm xuất phát dương. Điều tương tự đúng với $(0, 1)$.
 :::
 
 Số $\rho$ không có mặt trong bốn điều kiện. Một loài có tốc độ tăng trưởng thấp hơn vẫn có thể thắng, nếu nó cạnh tranh giỏi hơn.

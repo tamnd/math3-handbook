@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong các chu trình Lotka-Volterra của @thm:phpl-lotka-volterra, các trung bình trên một chu kỳ là các tọa độ của điểm cân bằng. Điều này có đúng với $n$ loài, và với các nghiệm không tuần hoàn không? Và điều gì xảy ra khi không có điểm cân bằng nào có mặt mọi loài? Mục này trả lời cả hai câu hỏi cho một dạng tổng quát của các phương trình.
+Trong các chu trình Lotka-Volterra của @thm:phpl-lotka-volterra, các trung bình trên một chu kỳ là các tọa độ của điểm cân bằng. Điều này có đúng với $n$ loài, và với các nghiệm không tuần hoàn không? Và điều gì xảy ra khi không có điểm cân bằng nào mà mọi loài đều có mặt? Mục này trả lời cả hai câu hỏi cho một dạng tổng quát của các phương trình.
 
 ## Hệ tổng quát
 
@@ -23,7 +23,7 @@ Một **điểm cân bằng trong** là một điểm $\mathbf{x}^*$ với $x_i^
 Với một nghiệm $\mathbf{x}$ tồn tại trên $[0, T]$, ta viết $\mathbf{z}(T) = \frac1T \int_0^T \mathbf{x}(t) \, dt$ cho vectơ các trung bình theo thời gian của nó.
 
 ::: proposition prop:lvco-averages (Trung bình theo thời gian) {lean="none: Mathlib có tích phân và hàm logarit, nhưng chưa có mệnh đề nào về các hệ này"}
-Cho $\mathbf{x}$ là một nghiệm của @eq:lvco-general tồn tại với mọi $t \ge 0$, và cho có các số $0 < \delta \le M$ với $\delta \le x_i(t) \le M$ với mọi $i$ và mọi $t \ge 0$.
+Cho $\mathbf{x}$ là một nghiệm của @eq:lvco-general tồn tại với mọi $t \ge 0$, và giả sử có các số $0 < \delta \le M$ sao cho $\delta \le x_i(t) \le M$ với mọi $i$ và mọi $t \ge 0$.
 
 1. Mọi điểm giới hạn của $\mathbf{z}(T)$ khi $T \to \infty$ đều là một điểm cân bằng trong, có mọi tọa độ thuộc $[\delta, M]$.
 2. Nếu $A$ khả nghịch, thì $\mathbf{z}(T) \to \mathbf{x}^* = -A^{-1} \mathbf{r}$, và $\mathbf{x}^*$ là một điểm cân bằng trong.

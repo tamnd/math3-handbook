@@ -22,14 +22,14 @@ Bước cuối dùng $\mathbf{u}^{\mathsf T} D A \mathbf{u} = \mathbf{u}^{\maths
 Cho $\mathbf{x}^*$ là một điểm cân bằng trong của @eq:lvco-general, và cho $D = \operatorname{diag}(w_1, \dots, w_n)$ với mọi $w_i > 0$.
 
 1. Nếu $DA + A^{\mathsf T} D$ nửa xác định âm, thì $\mathbf{x}^*$ ổn định, và nghiệm xuất phát từ mỗi $\mathbf{x}(0) \in \mathbb{R}^n_{>0}$ tồn tại với mọi $t \ge 0$ và ở lại trong một tập con compact của $\mathbb{R}^n_{>0}$. Khoảng cách từ nó tới tập con bất biến lớn nhất của $Z = \{ \mathbf{x} \in \mathbb{R}^n_{>0} : (\mathbf{x} - \mathbf{x}^*)^{\mathsf T} (DA + A^{\mathsf T}D)(\mathbf{x} - \mathbf{x}^*) = 0 \}$ dần tới $0$.
-2. Nếu $DA + A^{\mathsf T} D$ xác định âm, thì $\mathbf{x}^*$ ổn định tiệm cận, và lưu vực hút của nó là toàn bộ $\mathbb{R}^n_{>0}$.
+2. Nếu $DA + A^{\mathsf T} D$ xác định âm, thì $\mathbf{x}^*$ ổn định tiệm cận, và miền hút của nó là toàn bộ $\mathbb{R}^n_{>0}$.
 :::
 
 ::: proof
 Theo @eq:lvco-vdot, $\dot V \le 0$ trên $\mathbb{R}^n_{>0}$ trong cả hai trường hợp. $V$ thuộc lớp $C^1$ trên tập mở $\mathbb{R}^n_{>0}$, nó bằng $0$ tại $\mathbf{x}^*$, và nó dương ở mọi nơi khác. Vậy nó là một hàm Lyapunov tại $\mathbf{x}^*$ theo nghĩa của @def:lyap-function, và $\mathbf{x}^*$ ổn định theo @thm:lyap-stability. Cho $\mathbf{x}(0) \in \mathbb{R}^n_{>0}$, và lấy $k = V(\mathbf{x}(0)) + 1$. Tập $\Omega_k = \{ \mathbf{x} \in \mathbb{R}^n_{>0} : V(\mathbf{x}) \le k \}$ compact, nên theo @prop:lyap-sublevel nó bất biến dương, và nghiệm tồn tại với mọi $t \ge 0$ và ở lại trong $\Omega_k$.
 
 1. Áp dụng @thm:lyap-lasalle cho $V$ trên $U = \mathbb{R}^n_{>0}$ và tập compact, bất biến dương $\Omega_k$. Tập các điểm của $\Omega_k$ tại đó $\dot V = 0$ nằm trong $Z$, nên khoảng cách từ $\mathbf{x}(t)$ tới tập con bất biến lớn nhất của $Z$ dần tới $0$.
-2. Nếu ma trận xác định âm, thì $\dot V(\mathbf{x}) < 0$ với $\mathbf{x} \ne \mathbf{x}^*$. Theo @prop:lyap-sublevel, $\mathbf{x}^*$ ổn định tiệm cận và $\Omega_k$ nằm trong lưu vực của nó. Mọi điểm của $\mathbb{R}^n_{>0}$ đều nằm trong một $\Omega_k$ nào đó.
+2. Nếu ma trận xác định âm, thì $\dot V(\mathbf{x}) < 0$ với $\mathbf{x} \ne \mathbf{x}^*$. Theo @prop:lyap-sublevel, $\mathbf{x}^*$ ổn định tiệm cận và $\Omega_k$ nằm trong miền hút của nó. Mọi điểm của $\mathbb{R}^n_{>0}$ đều nằm trong một $\Omega_k$ nào đó.
 :::
 
 Định lý đòi hỏi các trọng số tồn tại, và nó không nói cách tìm chúng. Với một số hệ, không có trọng số nào dùng được, dù điểm cân bằng trong hút các nghiệm ở gần nó. Lấy $\mathbf{r} = (1, -1)$ và $A = \begin{pmatrix} 1 & -2 \\ 3 & -2 \end{pmatrix}$, với $\mathbf{x}^* = (1, 1)$. Ma trận Jacobi tại $\mathbf{x}^*$ là $\operatorname{diag}(\mathbf{x}^*) A = A$, với các trị riêng $-0.5 \pm 1.9365 i$, nên $\mathbf{x}^*$ ổn định tiệm cận theo @cor:lyap-linearization. Nhưng phần tử $(1, 1)$ của $DA + A^{\mathsf T}D$ là $2 w_1 > 0$ với mọi trọng số.
@@ -45,7 +45,7 @@ và $u^2 + uv + v^2 = (u + v/2)^2 + 3v^2/4 > 0$ với $(u, v) \ne (0, 0)$. @fig:
 :::
 
 ::: figure fig:lvco-lyapunov {fig=c23-lvco-lyapunov width=0.6}
-Các đường mức của $V(x, y) = x - x^* - x^* \ln(x/x^*) + y - y^* - y^* \ln(y/y^*)$ với $x^* = y^* = 2/3$, cho hai loài cạnh tranh với $a = b = 0.5$ và $\rho = 1$. Các đường cong đóng và tránh xa các trục. Nghiệm xuất phát từ $(0.1, 0.9)$ cắt mỗi đường cong theo hướng vào trong và dần tới $E$.
+Các đường mức của $V(x, y) = x - x^* - x^* \ln(x/x^*) + y - y^* - y^* \ln(y/y^*)$ với $x^* = y^* = 2/3$, cho hai loài cạnh tranh với $a = b = 0.5$ và $\rho = 1$. Các đường cong này đóng và nằm cách xa các trục. Nghiệm xuất phát từ $(0.1, 0.9)$ cắt mỗi đường cong theo hướng vào trong và dần tới $E$.
 :::
 
 ## Một vật săn mồi với một con mồi có sức chứa
