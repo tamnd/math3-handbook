@@ -6,7 +6,7 @@ A short arithmetic book under the name of Sunzi (Mikami's Sun-Tsŭ) has a proble
 
 > There are certain things whose number is unknown. Repeatedly divided by 3, the remainder is 2; by 5 the remainder is 3; and by 7 the remainder is 2. What will be the number?
 
-Mikami says that the date of Sunzi is "unfortunately not known" (p. 32). So this section can date the problem only by the books that quote it later, as in @sec:cnin-nine-chapters.
+Mikami says that the date of Sunzi is "unfortunately not known" (p. 25). Dai Zhen (Mikami's Tai Chêng) argued from words in the problems, such as "Buddhist works", that the book is not older than the Han emperor Ming, who reigned from 58 to 75 CE (pp. 25-26).
 
 ## The rule and its numbers
 

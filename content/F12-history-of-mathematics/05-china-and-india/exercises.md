@@ -43,7 +43,7 @@ Show that $18^2 - 13 \cdot 5^2 = -1$, and use @prop:cnin-brahmagupta-lemmas to s
 :::
 
 ::: exercise exr:cnin-polygons {level=2}
-The regular $n$-gon in a circle of radius $r$ has area $\frac{n}{2}r^2\sin(2\pi/n)$. Compute $S_{96}$ and $S_{192}$ for $r = 10$ to six decimals, and the bounds $3.14103 < \pi < 3.14271$ that @eq:cnin-liu-hui gives.
+The regular $n$-gon in a circle of radius $r$ has area $\frac{n}{2}r^2\sin(2\pi/n)$. Compute $S_{96}$ and $S_{192}$ for $r = 10$ to six decimals, and the bounds $3.14103 < \pi < 3.14272$ that @eq:cnin-liu-hui gives.
 :::
 
 ::: exercise exr:cnin-between {level=2}

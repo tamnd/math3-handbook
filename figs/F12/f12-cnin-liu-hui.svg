@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.06pt" height="179.93pt" viewBox="0 0 168.06 179.93">
 <!-- figure f12-cnin-liu-hui from figs/F12/f12-cnin-liu-hui.py, function draw; fig:cnin-liu-hui -->
-<metadata id="m3-figure">{"name": "f12-cnin-liu-hui", "source": "figs/F12/f12-cnin-liu-hui.py", "function": "draw", "labels": ["fig:cnin-liu-hui"], "sha256": "6b3ae2d37fa81ddc49716335597262075ff88813f1a85ab7e592f6ae98af0e60", "alt": "A unit circle with its centre O and an inscribed regular hexagon. On the top side AB of the hexagon stands a thin rectangle ABEF, whose upper side EF touches the circle at C, the midpoint of the arc AB. The triangle ABC is shaded darker inside the rectangle, and the arc from A to B runs inside the rectangle."}</metadata>
+<metadata id="m3-figure">{"name": "f12-cnin-liu-hui", "source": "figs/F12/f12-cnin-liu-hui.py", "function": "draw", "labels": ["fig:cnin-liu-hui"], "sha256": "bafbbd6c400c59243e1ffbdd7ddbcffa458d55f7d5999fffd05eaaf91d768c1a", "alt": "A unit circle with its centre O and an inscribed regular hexagon. On the top side AB of the hexagon stands a thin rectangle ABEF, whose upper side EF touches the circle at C, the midpoint of the arc AB. The triangle ABC is shaded darker inside the rectangle, and the arc from A to B runs inside the rectangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -50,10 +50,10 @@
 <use xlink:href="#glyph-0-0" x="80.625" y="106.655"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="32.82" y="35.562"/>
+<use xlink:href="#glyph-0-1" x="47.08" y="35.562"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="128.039" y="35.464"/>
+<use xlink:href="#glyph-0-2" x="114.822" y="35.464"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="80.795" y="9.803"/>

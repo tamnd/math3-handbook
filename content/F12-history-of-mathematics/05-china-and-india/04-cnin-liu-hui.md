@@ -35,13 +35,13 @@ Add over the $n$ sides: $A - S_n < 2(S_{2n} - S_n)$. This is $A < S_{2n} + (S_{2
 
 With $A = 100\pi$ and Liu Hui's areas, @eq:cnin-liu-hui gives
 $$ 314\tfrac{64}{625} < 100\pi < 314\tfrac{169}{625}, \qquad\text{so}\qquad 3.141024 < \pi < 3.142704. $$
-The exact areas are $S_{96} = 313.93502\ldots$ and $S_{192} = 314.10319\ldots$, which Liu Hui cut down to 625ths. The cut lowers the upper bound, which stays above $100\pi$ here by luck.
+The exact areas are $S_{96} = 313.93502\ldots$ and $S_{192} = 314.10319\ldots$, which Liu Hui cut down to 625ths. The cut lowers the upper bound by less than $0.001$, and the bound stays more than $0.1$ above $100\pi$.
 
-Liu Hui's doubling does the work of Archimedes' doubling (@prop:arch-doubling). Later accounts credit Liu Hui with $3927/1250$ too, but Mikami does not give it, and we opened no source that does.
+Liu Hui's doubling does the work of Archimedes' doubling (@prop:arch-doubling).
 
 ## Zu Chongzhi's values
 
-The history of the Sui dynasty, the *Suishu*, reports on Zu Chongzhi (Mikami's Tsu Ch'ung-chih). Zu found "upper and lower limits, 3·1415927 and 3·1415926", and two fractions, "which were called the accurate and inaccurate values. These were 355/113 and 22/7" (p. 50). Zu died in 501 at the age of 71 (p. 52). Its author, Wei Zheng (Mikami's Wei Chih), died in 643 (p. 50), so the account is more than a century younger than Zu.
+The history of the Sui dynasty, the *Suishu*, reports on Zu Chongzhi (Mikami's Tsu Ch'ung-chih). Zu found "upper and lower limits, 3·1415927 and 3·1415926", and two fractions, "which were called the accurate and inaccurate values. These were 355/113 and 22/7" (p. 50). Zu died in 501 at the age of 71 (p. 52). The author of the *Suishu*, Wei Zheng (Mikami's Wei Chih), died in 643 (p. 50), so the account is more than a century younger than Zu.
 
 Since $355/113 = 3.14159292\ldots$, the accurate value lies *above* Zu's upper limit. So Zu did not take it from his bounds, and the *Suishu* does not say how he found it. @fig:cnin-pi-values sets the values of this chapter against their errors.
 

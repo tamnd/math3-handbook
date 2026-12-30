@@ -10,7 +10,7 @@ Stanzas 65 and 66 combine two triples (p. 363). "The multiplier" is $N$, and the
 
 > The product of the first [pair], taken into the multiplier, with the product of the last [pair] added, is a "last" root. The sum of the products of oblique multiplication is a "first" root.
 
-The new additive is the product of the two additives. We call the new triple the **bhavana** of the two. In a note to Bhaskara's *Bijaganita*, the commentator Krishna renders this Sanskrit word as "composition" (p. 171).
+The new additive is the product of the two additives. We call the new triple the **bhavana** of the two. Colebrooke renders this Sanskrit word as "composition", in a note to Bhaskara's *Bijaganita* that he takes from the commentator Krishna (p. 171).
 
 ::: proposition prop:cnin-bhavana (Composition) {lean="none: an identity of polynomials, checked by expanding both sides"}
 For all numbers $x_1, y_1, x_2, y_2$ and $N$,
@@ -34,7 +34,7 @@ By @prop:cnin-bhavana, $(x^2 + Ny^2)^2 - N(2xy)^2 = k^2$. Divide by $k^2$ to get
 Page 365 gives a rule for $k = 4$, and @exr:cnin-four treats $k = \pm 4$.
 
 ::: example ex:cnin-ninety-two (Brahmagupta's examples)
-The question on p. 364 asks for this for $N = 92$ and $N = 83$, and promises that the solver "within a year [is] a mathematician". For 92, Brahmagupta starts from $10^2 - 92 \cdot 1^2 = 8$. The bhavana with itself gives $(192, 20, 64)$. Division by 8 gives $(24, 5/2, 1)$, with a fraction. The bhavana of this triple with itself gives $(1151, 120, 1)$. For 83, he starts from $9^2 - 83 \cdot 1^2 = -2$, and @prop:cnin-brahmagupta-lemmas gives $(82, 9)$ (p. 364).
+The question on p. 364 asks for this for $N = 92$ and $N = 83$, and promises that the solver "within a year [is] a mathematician". For 92, the worked solution after the question starts from $10^2 - 92 \cdot 1^2 = 8$. The bhavana with itself gives $(192, 20, 64)$. Division by 8 gives $(24, 5/2, 1)$, with a fraction. The bhavana of this triple with itself gives $(1151, 120, 1)$. For 83, it starts from $9^2 - 83 \cdot 1^2 = -2$, and @prop:cnin-brahmagupta-lemmas gives $(82, 9)$ (p. 364).
 :::
 
 @fig:cnin-pell shows the path for 92. Each triple is a point near the line of its $k$, and division by 8 keeps the ratio $x/y$.
@@ -64,11 +64,11 @@ For 3, $|k|(xY - yX) = x^2 + xym - xym - Ny^2 = k$.
 :::
 
 ::: example ex:cnin-sixty-seven (Bhaskara's examples)
-Bhaskara asks for $N = 67$ and $N = 61$ (p. 176), and he adds: "Declare it, friend, if the method of the affected square be thoroughly spread, like a creeper, over thy mind." For 67 he starts from $(8, 1, -3)$. The multipliers 7, 5 and 9 give $(41, 5, 6)$, $(90, 11, -7)$ and $(221, 27, -2)$ (pp. 176-177). The bhavana of the last triple with itself and division by 4 give $48842^2 - 67 \cdot 5967^2 = 1$ (pp. 177-178), as in @prop:cnin-brahmagupta-lemmas. For 61, the multiplier 7 takes $(8, 1, 3)$ to $(39, 5, -4)$. A rule for additive four gives $(29718, 3805, -1)$, and the bhavana of that triple with itself gives (p. 178)
+Bhaskara asks for $N = 67$ and $N = 61$ (p. 176), and he adds: "Declare it, friend, if the method of the affected square be thoroughly spread, like a creeper, over thy mind." For 67 he starts from $(8, 1, -3)$. The multipliers 7, 5 and 9 give $(41, 5, 6)$, $(90, 11, -7)$ and $(221, 27, -2)$ (pp. 176-177). The bhavana of the last triple with itself and division of the roots by 2, the root of the additive 4, give $48842^2 - 67 \cdot 5967^2 = 1$ (pp. 177-178), as in @prop:cnin-brahmagupta-lemmas. For 61, the multiplier 7 takes $(8, 1, 3)$ to $(39, 5, -4)$. Division by 2 gives $(39/2, 5/2, -1)$, and two compositions with this triple give $(29718, 3805, -1)$, the triple of @exr:cnin-four. The bhavana of that triple with itself gives (p. 178)
 $$ 1766319049^2 - 61 \cdot 226153980^2 = 1. $$
 :::
 
-*What the restatement loses.* We do not prove that the method always reaches the additive 1. Lagrange proved in 1768 that the equation always has a solution, and volume T1 gives a proof. Fermat set the case $N = 61$ as a challenge in 1657. We did not open the paper or the letter. The verses work with numbers, one problem at a time, and the triple is our notation. The sign rules of the notes become one formula for $K$.
+*What the restatement loses.* We do not prove that the method always reaches the additive 1. Colebrooke reports that Lagrange first proved that the equation always has a solution in whole numbers (p. xv), and that Fermat set the general problem as a challenge in 1657 (p. xviii). We did not open the works of Lagrange or Fermat. Volume T1 gives a proof. The verses work with numbers, one problem at a time, and the triple is our notation. The sign rules of the notes become one formula for $K$.
 
 ::: check chk:cnin-bhavana
 

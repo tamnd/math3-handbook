@@ -66,7 +66,7 @@ The numerator $ab^{\prime} + a^{\prime}b$ is the rule's cross multiplication: ea
 At 9 each there are 11 too many, and at 6 each there are 16 too few. So $a = 9$, $b = 11$, $a^{\prime} = 6$ and $b^{\prime} = 16$. The *fa* is $11 + 16 = 27$, and the cross products give $9 \cdot 16 + 6 \cdot 11 = 210$. Divide by $9 - 6 = 3$: there are 9 persons, and the hens cost 70. Check: $9 \cdot 9 - 70 = 11$ and $70 - 6 \cdot 9 = 16$.
 :::
 
-Mikami's own display has a slip: it prints the sum as $ab + a^{\prime}b$ (p. 16). The quoted rule and the numbers of both problems agree with $ab^{\prime} + a^{\prime}b$. A translation is one more layer, with its own errors.
+Mikami's own display has slips: it prints the sum as $ab + a^{\prime}b$, and the numerator of the price as $ab^{\prime} + ab^{\prime}$ (p. 16). The quoted rule and the numbers of both problems agree with $ab^{\prime} + a^{\prime}b$. A translation is one more layer, with its own errors.
 
 *What the restatement loses.* The rule speaks of rates, a surplus and a deficiency, and keeps the two kinds of excess apart. In @prop:cnin-surplus, $b$ and $b^{\prime}$ are any numbers. So two surpluses are the same case with one sign changed, which the rule's words do not show. The proposition says nothing about whole numbers, but the text chooses its numbers so that $x$ is a positive integer.
 

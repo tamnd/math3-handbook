@@ -32,7 +32,7 @@ So the rule "Cipher, divided by cipher, is nought" breaks the laws of fractions.
 
 The Bakhshali manuscript is a mathematical text on birch bark, found in 1881. Its radiocarbon ages and their test are in @sec:srcm-dating. Here we follow the claims about its date, and the evidence for each, in the order of publication. @fig:cnin-bakhshali shows them as ranges of years.
 
-1. Before 2017. On 14 September 2017 the Bodleian Libraries recalled that earlier scholars had dated the manuscript "between the 8th and the 12th century" [@bodleian2017].
+1. Before 2017. On 14 September 2017 the Bodleian Libraries recalled that a study by Hayashi had given the probable date "between the 8th and the 12th century" [@bodleian2017].
 2. 14 September 2017. The same press release said that radiocarbon dating showed that it "dates from as early as the 3rd or 4th century". It called the manuscript "the world's oldest recorded origin of the zero symbol that we use today" [@bodleian2017]. In 2017 the laboratory had dated folios 16, 17 and 33 [@chivall2024, p. 3]. The press release was not a report, and the report came in 2024.
 3. October 2017. Wujastyk, Hayashi, Keller, Montelle and Plofker replied, and noted that the claim came "without peer-review" [@wujastyk2017]. On the logic of dating they wrote:
 
