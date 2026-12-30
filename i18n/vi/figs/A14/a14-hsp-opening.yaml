@@ -1,0 +1,6 @@
+# The labels of figs/A14/a14-hsp-opening.py in Vietnamese.
+'fields': 'trường'
+'integral domains': 'miền nguyên'
+'torsion-free groups': 'nhóm không xoắn'
+alt:
+  a14-hsp-opening: "Ba ô đặt cạnh nhau. Bên trái: lớp các trường; một mũi tên được đánh dấu P đi từ Q đến Q nhân Q, trong đó (1,0) nhân (0,1) bằng 0. Ở giữa: lớp các miền nguyên; một mũi tên được đánh dấu H đi từ Z đến Z/4, trong đó 2 nhân 2 bằng 0. Bên phải: lớp các nhóm không xoắn; một mũi tên được đánh dấu H đi từ Z đến Z/2, trong đó 1 + 1 bằng 0."
