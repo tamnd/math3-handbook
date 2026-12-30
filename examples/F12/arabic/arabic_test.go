@@ -208,6 +208,34 @@ func TestSexagesimal(t *testing.T) {
 	t.Logf("pi          = %s", Pi().Text('f', 20))
 }
 
+func TestTables(t *testing.T) {
+	// 3*2^28 in base sixty, by division.
+	n, digits := int64(3)<<28, []int64{}
+	for m := n; m > 0; m /= 60 {
+		digits = append([]int64{m % 60}, digits...)
+	}
+	t.Logf("3*2^28 = %d = %v in base sixty", n, digits)
+	want := []int64{1, 2, 8, 16, 12, 48}
+	for i := range want {
+		if len(digits) != len(want) || digits[i] != want[i] {
+			t.Fatalf("3*2^28 in base sixty: %v", digits)
+		}
+	}
+	// 120 sin(1/4 degree), the first row of al-Kashi's table 22a in Hogendijk 2007, p. 201.
+	q := newF().Quo(Pi(), newF().SetInt64(720))
+	v := newF().Mul(newF().SetInt64(120), Sin(q))
+	d := Sexagesimal(v, 9)
+	t.Logf("120 sin(0.25 degree) = %v in base sixty, cut off", d)
+	for i, w := range []int64{0, 31, 24, 56, 58, 35, 58, 41, 46} {
+		if d[i] != w {
+			t.Errorf("place %d of 120 sin(0.25 degree): %d", i, d[i])
+		}
+	}
+	// The decimal form of al-Kashi's 2 pi.
+	kf := newF().SetRat(FromSexagesimal([]int64{6, 16, 59, 28, 1, 34, 51, 46, 14, 50}))
+	t.Logf("al-Kashi's 2 pi in decimals: %s", kf.Text('f', 22))
+}
+
 func TestIteration(t *testing.T) {
 	s1 := Sin(Degrees(1))
 	s3 := Sin(Degrees(3))
