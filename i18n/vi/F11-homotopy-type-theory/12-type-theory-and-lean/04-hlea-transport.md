@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Lean không có đường giữa các kiểu mang dữ liệu, và thay vào đó Mathlib dùng các tương đương. Với các kiểu `α` và `β`, cấu trúc `Equiv`, viết là `α ≃ β`, có bốn trường. Đó là một ánh xạ `toFun`, một ánh xạ `invFun`, và các chứng minh `left_inv` và `right_inv` rằng hai ánh xạ là nghịch đảo của nhau.
 
-Trong cuốn sách này, một tương đương là một [[bi-invertible-map|ánh xạ khả nghịch hai phía]], chứ không phải một ánh xạ có một nghịch đảo hai phía. Với một ánh xạ giữa các tập hợp, cách chọn này không tạo ra khác biệt. Một nghịch đảo hai phía được xác định bởi ánh xạ, và hai phương trình là các mệnh đề, nên các dữ liệu `invFun`, `left_inv` và `right_inv` tạo thành một kiểu có nhiều nhất một phần tử. Với các kiểu nói chung, sự khác biệt là có thật. Theo @rem:uafe-qinv, các nghịch đảo hai phía của ánh xạ đồng nhất của $A$, cùng với các đồng luân của chúng, tạo thành một kiểu tương đương với $\prod_{x : A} (x = x)$. Kiểu này có thể có nhiều phần tử.
+Trong cuốn sách này, một tương đương là một [[bi-invertible-map|ánh xạ khả nghịch hai phía]], tức là có một nghịch đảo trái và một nghịch đảo phải, chứ không phải một ánh xạ kèm theo một nghịch đảo hai phía. Với một ánh xạ giữa các tập hợp, cách chọn này không tạo ra khác biệt. Một nghịch đảo hai phía được xác định bởi ánh xạ, và hai phương trình là các mệnh đề, nên các dữ liệu `invFun`, `left_inv` và `right_inv` tạo thành một kiểu có nhiều nhất một phần tử. Với các kiểu nói chung, sự khác biệt là có thật. Theo @rem:uafe-qinv, các nghịch đảo hai phía của ánh xạ đồng nhất của $A$, cùng với các đồng luân của chúng, tạo thành một kiểu tương đương với $\prod_{x : A} (x = x)$. Kiểu này có thể có nhiều phần tử.
 
 ## Các cấu trúc dọc theo một tương đương
 
@@ -50,14 +50,14 @@ Một số kết quả của Chương 3 đến 7 có một cái bóng hữu ích
 | Trong cuốn sách này | Trong Lean | Tên |
 | --- | --- | --- |
 | các thớ co rút được cho một tương đương | một ánh xạ mà mỗi thớ của nó có đúng một phần tử thì có một nghịch đảo hai phía | `Function.bijective_iff_existsUnique`, `Function.bijective_iff_has_inverse` |
-| $f \sim g$ cho $f = g$ | như vậy | `funext` |
+| $f \sim g$ cho $f = g$ | giống hệt | `funext` |
 | phép chặt cụt mệnh đề $\lVert A \rVert_{-1}$ | một mệnh đề | `Nonempty A` |
 | ảnh của một ánh xạ | kiểu con các giá trị | `Set.rangeFactorization` |
 | các thương là hữu hiệu | $[a] = [b]$ cho $R(a, b)$ | `Quotient.exact` |
 
 Bổ đề thứ hai của hàng đầu tiên dùng tiên đề `Classical.choice`, vì `∃!` che giấu phần tử.
 
-Một kết quả thay đổi bản chất của nó. Phép chọn trong lý thuyết kiểu (@thm:mltt-choice-map) là một định lý ở đây, vì “với mỗi $x$ có $y$” trao ra một hàm. Trong Lean, phát biểu `∀ x, ∃ y, R x y` che giấu $y$, và việc chuyển sang một hàm là định lý `Classical.axiomOfChoice`. Định lý đó dựa trên tiên đề `Classical.choice`.
+Một kết quả thay đổi bản chất của nó. Phép chọn trong lý thuyết kiểu (@thm:mltt-choice-map) là một định lý ở đây, vì “với mỗi $x$ có $y$” cho ta một hàm. Trong Lean, phát biểu `∀ x, ∃ y, R x y` che giấu $y$, và việc chuyển sang một hàm là định lý `Classical.axiomOfChoice`. Định lý đó dựa trên tiên đề `Classical.choice`.
 
 ::: check chk:hlea-transport
 

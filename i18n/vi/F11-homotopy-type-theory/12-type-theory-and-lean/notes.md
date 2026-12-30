@@ -12,7 +12,7 @@ Hofmann và Streicher dựng mô hình grupoit trong những năm 1990, và mô 
 
 Chính Lean đã đứng về cả hai phía. Phiên bản thứ hai của nó có một chế độ cho lý thuyết kiểu đồng luân, với một nhân kiểm tra không có vũ trụ nào có tính không phân biệt chứng minh, và một thư viện lớn đã được viết trong chế độ đó [@vandoornvonraumerbuchholtz2017]. Trong Lean 3 và Lean 4, tính không phân biệt chứng minh là một phần của nhân kiểm tra. Các thư viện ra đời sau đó phải kiểm tra từng chứng minh để tìm phép khử bị cấm [@hott3lean2020; @groundzero2026].
 
-Thần kinh và các sừng có trước lý thuyết kiểu và thuộc về lý thuyết đồng luân của các tập đơn hình. Dạng của @thm:hlea-nerve-kan với đúng một phần lấp đầy có một điều ngược lại, mà @exr:hlea-segal chứng minh trong các chiều thấp: một tập đơn hình có đúng một phần lấp đầy cho các sừng này thì mang một grupoit.
+Thần kinh và các sừng có trước lý thuyết kiểu và thuộc về lý thuyết đồng luân của các tập đơn hình. Dạng của @thm:hlea-nerve-kan với đúng một phần lấp đầy có một định lý đảo, mà @exr:hlea-segal chứng minh trong các chiều thấp: một tập đơn hình có đúng một phần lấp đầy cho các sừng này thì mang một grupoit.
 
 ## Đi tiếp từ đây
 

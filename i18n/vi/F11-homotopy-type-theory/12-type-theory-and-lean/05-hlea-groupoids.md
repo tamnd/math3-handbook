@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đẳng thức của Lean không mang dữ liệu, nên một không gian không thể là một kiểu trần của Lean. Nó có thể là một tập hợp với thêm cấu trúc: một tập các điểm, một tập các đường, một tập các đường giữa các đường, và cứ thế. Một grupoit là bước đầu tiên (@sec:pths-groupoid-models). Nó có các vật, các mũi tên và các nghịch đảo, và không có gì ở trên các mũi tên. Mục này đi bước tới mọi chiều bằng các tập đơn hình, và chứng minh rằng các grupoit nằm vừa trong đó. Tất cả đều là toán học của các tập hợp, nên Lean có thể phát biểu và chứng minh nó.
+Đẳng thức của Lean không mang dữ liệu, nên một không gian không thể là một kiểu trần của Lean. Nó có thể là một tập hợp với thêm cấu trúc: một tập các điểm, một tập các đường, một tập các đường giữa các đường, và cứ thế. Một grupoit là bước đầu tiên (@sec:pths-groupoid-models). Nó có các vật, các mũi tên và các nghịch đảo, và không có gì ở trên các mũi tên. Mục này bước tiếp tới mọi chiều bằng các tập đơn hình, và chứng minh rằng các grupoit nằm vừa trong đó. Tất cả đều là toán học của các tập hợp, nên Lean có thể phát biểu và chứng minh nó.
 
 ## Các đơn hình và các sừng
 
@@ -21,7 +21,7 @@ Viết $[n]$ cho tập $\{0, 1, \ldots, n\}$ với thứ tự của nó.
 
 Một $n$-đơn hình có các đỉnh $0, \ldots, n$, và $d_i$ bỏ đi đỉnh $i$. Một sừng có mọi mặt của một đơn hình trừ một mặt, mặt đối diện với đỉnh $k$. Các phương trình nói rằng hai mặt trùng nhau ở chỗ chúng gặp nhau, trên các đỉnh khác $i$ và $j$. Với $n = 1$, một sừng là một điểm, và không có phương trình nào.
 
-Hãy đọc các sừng có số chiều 2 như trong Chương 2. Sừng $\Lambda^2_1$ là một đường $p$ từ $0$ tới $1$ và một đường $q$ từ $1$ tới $2$. Một phần lấp đầy cho một cạnh thứ ba từ $0$ tới $2$, cùng với một tam giác cho thấy cạnh đó là một hợp thành của $p$ và $q$. Các sừng $\Lambda^2_0$ và $\Lambda^2_2$ đòi các hợp thành có một nghịch đảo. @fig:hlea-horn vẽ ba sừng này.
+Hãy đọc các sừng có số chiều 2 như trong Chương 2. Sừng $\Lambda^2_1$ là một đường $p$ từ $0$ tới $1$ và một đường $q$ từ $1$ tới $2$. Một phần lấp đầy cho một cạnh thứ ba từ $0$ tới $2$, cùng với một tam giác cho thấy cạnh đó là một hợp thành của $p$ và $q$. Các sừng $\Lambda^2_0$ và $\Lambda^2_2$ đòi các hợp thành có dùng một nghịch đảo. @fig:hlea-horn vẽ ba sừng này.
 
 ::: figure fig:hlea-horn {fig=f11-hlea-horn width=0.95}
 Các sừng $\Lambda^2_1$, $\Lambda^2_0$ và $\Lambda^2_2$ trong thần kinh của một grupoit. Các mũi tên liền nét là đã cho, và mũi tên nét đứt cùng công thức của nó là mũi tên duy nhất hoàn thành tam giác. Các sừng ngoài $\Lambda^2_0$ và $\Lambda^2_2$ cần nghịch đảo của một mũi tên.
@@ -94,7 +94,7 @@ Các nghịch đảo chỉ xuất hiện với $k = 0$ và $k = n$, và chỉ tr
 
 ## Các kiểu như các phức Kan
 
-Trong một phức Kan tổng quát, một sừng có thể có nhiều phần lấp đầy, và đây là nơi các đường bậc cao sống. Mô hình của Voevodsky, do Kapulkin và Lumsdaine viết ra chi tiết, đọc các kiểu của cuốn sách này theo cách đó [@kapulkin2021]. Ta phát biểu nó bằng lời, và cuốn sách này không chứng minh nó. Một kiểu đóng là một phức Kan trong ZFC với các bản số không đạt tới được cho các vũ trụ, và các phần tử của nó là các $0$-đơn hình. Một họ các kiểu là một ánh xạ lấp đầy các sừng tương đối với cơ sở của nó. Kiểu đồng nhất $x = y$ là phức của các đường từ $x$ tới $y$. Có một vũ trụ các phức Kan nhỏ, và nó là đơn trị.
+Trong một phức Kan tổng quát, một sừng có thể có nhiều phần lấp đầy, và đây là nơi các đường bậc cao xuất hiện. Mô hình của Voevodsky, do Kapulkin và Lumsdaine viết ra chi tiết, đọc các kiểu của cuốn sách này theo cách đó [@kapulkin2021]. Ta phát biểu nó bằng lời, và cuốn sách này không chứng minh nó. Một kiểu đóng là một phức Kan trong ZFC với các bản số không đạt tới được cho các vũ trụ, và các phần tử của nó là các $0$-đơn hình. Một họ các kiểu là một ánh xạ lấp đầy các sừng tương đối với cơ sở của nó. Kiểu đồng nhất $x = y$ là phức của các đường từ $x$ tới $y$. Có một vũ trụ các phức Kan nhỏ, và nó là đơn trị.
 
 Các grupoit của mục này nằm trong bức tranh đó như các kiểu không có đường nào ở trên các mũi tên. Các kiểu là tập hợp là các phức Kan tương đương với một phức rời rạc, không có đường nào ngoài các đường đồng nhất. Các kiểu của Lean dừng lại ở đó. Vậy Lean không thể dùng các kiểu của chính nó làm các kiểu của cuốn sách này. Nó có thể định nghĩa các phức Kan, như Mathlib làm, rồi chứng minh các định lý về mô hình. Đây là một chứng minh hình thức về lý thuyết kiểu đồng luân, chứ không phải một chứng minh trong lý thuyết đó.
 

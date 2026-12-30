@@ -23,7 +23,7 @@ Ta đã xem Mathlib tại bản commit `fc4f59e577fe` ngày 16 tháng 11 năm 20
 | các phủ | các ánh xạ phủ, với phép nâng các đường | `IsCoveringMap`, `IsCoveringMap.liftPath` |
 | tác động của $\pi_1$ lên một thớ | đơn đạo | `IsCoveringMap.monodromy` |
 | các H-không gian | các H-không gian | `HSpace` |
-| các grupoit, các thần kinh | như vậy, dưới dạng các tập hợp | `CategoryTheory.nerve`, `SSet.KanComplex` |
+| các grupoit, các thần kinh | giống hệt, dưới dạng các tập hợp | `CategoryTheory.nerve`, `SSet.KanComplex` |
 
 Một song ánh giữa nhóm với $n = 1$ và nhóm cơ bản là `HomotopyGroup.pi1EquivFundamentalGroup`. Tệp về các H-không gian chứng minh rằng các nhóm tôpô và các không gian vòng là các H-không gian. Danh sách các việc còn mở của tệp đó có định lý rằng $S^0$, $S^1$, $S^3$ và $S^7$ là các mặt cầu duy nhất có cấu trúc này.
 

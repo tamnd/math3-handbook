@@ -65,7 +65,7 @@ Kết quả sau đây trước hết cho thấy thương này xứng với tên 
 Trong Lean cho `A : Type u`, cho $T$ là `Susp A`, và cho $\mathrm{N}, \mathrm{S} : T$ là hai cực của nó.
 
 1. Với mọi kiểu $B$, ánh xạ $t \mapsto (t(\mathrm{N}), t(\mathrm{S}))$ là một song ánh từ $T \to B$ tới tập các cặp $(n, s)$ trong $B \times B$ sao cho $n = s$ đúng với mỗi $a : A$.
-2. Nếu $A$ có một phần tử, thì mọi $x : T$ đều bằng $\mathrm{N}$.
+2. Nếu $A$ có ít nhất một phần tử, thì mọi $x : T$ đều bằng $\mathrm{N}$.
 3. Nếu $A$ không có phần tử nào, thì $\mathrm{N} \ne \mathrm{S}$, và mỗi $x : T$ là $\mathrm{N}$ hoặc $\mathrm{S}$. Vậy $T$ có đúng hai phần tử.
 :::
 

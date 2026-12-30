@@ -41,7 +41,7 @@ Trong Lean cho $f : A \to B$ và $g : A \to C$. Cho $P$ là thương của tổn
 :::
 
 ::: exercise exr:hlea-set-join {level=2}
-Phép nối của hai kiểu là đối tích thớ của các phép chiếu $X \leftarrow X \times Y \to Y$. Lấy thương $P$ của @exr:hlea-set-pushout cho các ánh xạ này. $P$ có bao nhiêu phần tử nếu $X$ và $Y$ đều có một phần tử? $P$ là gì nếu $X$ rỗng? Hãy so sánh với @cor:hits-join-circles.
+Phép nối của hai kiểu là đối tích thớ của các phép chiếu $X \leftarrow X \times Y \to Y$. Lấy thương $P$ của @exr:hlea-set-pushout cho các ánh xạ này. $P$ có bao nhiêu phần tử nếu $X$ và $Y$ đều có ít nhất một phần tử? $P$ là gì nếu $X$ rỗng? Hãy so sánh với @cor:hits-join-circles.
 :::
 
 ::: exercise exr:hlea-three-horns {level=2}
@@ -98,5 +98,5 @@ Cho $X$ là một tập đơn hình trong đó mọi sừng $\Lambda^n_k$ với 
 
 - Một người bạn nói: “Lean chứng minh rằng lý thuyết kiểu đồng luân là sai.” Lean bác bỏ phát biểu nào, và về đẳng thức nào? Bạn sẽ trả lời ra sao?
 - Trong Lean đẳng thức là một mệnh đề, còn trong cuốn sách này nó là một kiểu. Hãy nêu tên một chứng minh trở nên ngắn hơn trong Lean, và một định lý mà Lean mất đi.
-- *Dạy lại cho người khác.* Hãy vẽ ba sừng của @fig:hlea-horn. Để người nghe tìm mũi tên còn thiếu trong mỗi sừng, trước hết trong một nhóm rồi trong phạm trù có một mũi tên $0 \to 1$.
+- *Dạy lại cho người khác.* Hãy vẽ ba sừng của @fig:hlea-horn. Hãy để người nghe tìm mũi tên còn thiếu trong mỗi sừng, trước hết trong một nhóm rồi trong phạm trù có một mũi tên $0 \to 1$.
 - Dự án: viết một hạng thức cho luật nghịch đảo $p \bullet p^{-1} = \mathrm{refl}$ và một hạng thức cho định lý Eckmann-Hilton, và cho bộ kiểm tra của @sec:hlea-checker chấp nhận cả hai.

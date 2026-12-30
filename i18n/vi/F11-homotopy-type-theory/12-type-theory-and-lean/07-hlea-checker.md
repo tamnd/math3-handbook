@@ -16,7 +16,7 @@ Lean có tính không phân biệt chứng minh được cài sẵn trong nhân 
 Các phần của bộ kiểm tra. Một văn bản trở thành một hạng thức. `Check` và `Infer` gọi lẫn nhau, và `Infer` yêu cầu các giá trị khi một kiểu phụ thuộc vào một hạng thức. `Same` so sánh hai giá trị với các biến mới, và nó quyết định câu trả lời là có hay là một lỗi.
 :::
 
-Một giá trị là một hạng thức mà bước ngoài cùng của nó không thể đi tiếp. Các quy tắc tính toán nằm trong một hàm. Mỗi hàm khử tính toán khi đối số chính của nó là một hàm tạo, và đây là toàn bộ danh sách.
+Một giá trị là một hạng thức mà bước ngoài cùng của nó không thể đi tiếp. Các quy tắc tính nằm trong một hàm. Mỗi hàm khử tính toán khi đối số chính của nó là một hàm tạo, và đây là toàn bộ danh sách.
 
 ```go file=examples/F11/checker/nbe.go region=hlea-reduce
 // reduce applies the computation rule of an eliminator whose principal
@@ -83,7 +83,7 @@ func (c *Checker) path(t *Term, id, q *Value) (*Value, error) {
 }
 ```
 
-Vũ trụ $\mathcal{U}$ là một kiểu, và nó không là phần tử của chính nó. Với $\mathcal{U} : \mathcal{U}$, mọi kiểu đều sẽ có một phần tử, theo nghịch lý Girard, mà F7 trình bày trong chương về các vũ trụ. Không có vũ trụ thứ hai ở trên nó, nên bộ kiểm tra không có họ nào vào $\mathcal{U}$ nhận $\mathcal{U}$ làm một giá trị. Không có đệ quy tổng quát. Việc phép tính giá trị kết thúc trên mỗi hạng thức đúng kiểu là định lý chuẩn hóa của lý thuyết này, mà chương trình dùng và không chứng minh. Chương trình cài đặt các quy tắc của một lý thuyết đã biết, và nó không chứng minh điều gì về lý thuyết này.
+Vũ trụ $\mathcal{U}$ là một kiểu, và nó không là phần tử của chính nó. Với $\mathcal{U} : \mathcal{U}$, mọi kiểu đều sẽ có ít nhất một phần tử, theo nghịch lý Girard, mà F7 trình bày trong chương về các vũ trụ. Không có vũ trụ thứ hai ở trên nó, nên bộ kiểm tra không có họ nào vào $\mathcal{U}$ nhận $\mathcal{U}$ làm một giá trị. Không có đệ quy tổng quát. Việc phép tính giá trị kết thúc trên mỗi hạng thức đúng kiểu là định lý chuẩn hóa của lý thuyết này, mà chương trình dùng và không chứng minh. Chương trình cài đặt các quy tắc của một lý thuyết đã biết, và nó không chứng minh điều gì về lý thuyết này.
 
 ## Mười hai chứng minh
 

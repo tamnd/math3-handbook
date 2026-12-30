@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:hlea-sets
 
 1. `a = b` nằm trong `Prop`, và `Ident a b` nằm trong `Type u`.
-2. Không. Chứng minh dùng hai nguyên lý quy nạp, các quy tắc tính toán của chúng và tính không phân biệt chứng minh. Đây là các quy tắc, và không có thương nào xuất hiện.
+2. Không. Chứng minh dùng hai nguyên lý quy nạp, các quy tắc tính của chúng và tính không phân biệt chứng minh. Đây là các quy tắc, và không có thương nào xuất hiện.
 3. Phát biểu đúng và hữu ích. Với một vị từ `P`, nó nói rằng hai phần tử của `{x // P x}` bằng nhau khi và chỉ khi các giá trị của chúng bằng nhau. Các phần chứng minh không bao giờ quan trọng.
 :::
 
@@ -138,7 +138,7 @@ Vậy $f \circ h = h' \circ h = \mathrm{id}_Y$, và $h$ là một nghịch đả
 ::: solution exr:hlea-ring
 Các giá trị đầu tiên là $e(0) = 0$, $e(1) = -1$, $e(2) = 1$, $e(3) = -2$ và $e(4) = 2$. Vậy phần tử không là $0$ và phần tử đơn vị là $e^{-1}(1) = 2$. Ta được $3 + 4 = e^{-1}(-2 + 2) = 0$ và $3 \cdot 4 = e^{-1}(-4) = 7$, vì $e(7) = -(3 + 1)$.
 
-Với luật phân phối, ta có $e(x + y) = e(x) + e(y)$ và $e(x y) = e(x) e(y)$ theo các công thức. Do đó
+Với luật đó, ta có $e(x + y) = e(x) + e(y)$ và $e(x y) = e(x) e(y)$ theo các công thức. Do đó
 $$ e(x (y + z)) = e(x) \bigl(e(y) + e(z)\bigr) = e(x) e(y) + e(x) e(z) = e(x y + x z) . $$
 Bước thứ hai là luật đó trong $\mathbb{Z}$. Áp dụng $e^{-1}$.
 :::
