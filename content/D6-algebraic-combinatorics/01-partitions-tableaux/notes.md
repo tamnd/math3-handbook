@@ -12,7 +12,7 @@ H. Naruse announced his formula in 2014. A. H. Morales, I. Pak and G. Panova gav
 
 ## Where it goes
 
-Chapter 4 defines the Schur functions by skew tableaux and proves with the involution that they are symmetric. Chapter 6 replaces the count of @cor:ptab-sum-squares by a bijection, and Chapter 12 counts skew tableaux whose entries form a ballot sequence. The relation $DU - UD = 1$ is the defining relation of the Weyl algebra of A18, so the finite sums of partitions with coefficients in a field are a module over that ring.
+Chapter 4 defines the Schur functions by skew tableaux and proves with the involution that they are symmetric. Chapter 6 replaces the count of @cor:ptab-sum-squares by a bijection, and Chapter 12 counts skew tableaux whose entries form a ballot sequence. The relation $DU - UD = 1$ is the defining relation of the [[weyl-algebra|Weyl algebra]], so the finite sums of partitions with coefficients in a field are a module over that ring.
 
 ## Other books
 

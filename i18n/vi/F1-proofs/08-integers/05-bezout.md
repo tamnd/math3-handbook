@@ -1,7 +1,7 @@
 ---
 title: Đẳng thức Bézout
 source: content/F1-proofs/08-integers/05-bezout.md
-source_hash: "aa7b4ab5"
+source_hash: "80b9dcf7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Hơn nữa, $\gcd(a, b)$ là số nguyên dương nhỏ nhất có dạng $ax + 
 ::: lean thm:bezout
 :::
 
-Phương trình $ax + by = \gcd(a, b)$ là **đẳng thức Bézout**, và $x$ và $y$ là các hệ số Bézout. Chẳng hạn, $\gcd(5, 3) = 1 = 5 \cdot 2 + 3 \cdot (-1)$, đó chính là phép cân nghệ tây, và $\gcd(30, 12) = 6 = 30 \cdot 1 + 12 \cdot (-2)$.
+Phương trình $ax + by = \gcd(a, b)$ là **đẳng thức Bézout**, và $x$ và $y$ là các hệ số Bézout. Chẳng hạn, $\gcd(5, 3) = 1 = 5 \cdot 2 + 3 \cdot (-3)$, đó chính là phép cân nghệ tây, và $\gcd(30, 12) = 6 = 30 \cdot 1 + 12 \cdot (-2)$.
 
 Chứng minh lại dùng nguyên lý sắp thứ tự tốt, như chứng minh của @thm:division-algorithm. Ta lấy tổ hợp nguyên dương nhỏ nhất của $a$ và $b$ và chỉ ra rằng nó là ước chung lớn nhất.
 

@@ -62,7 +62,7 @@ So $hgh \in GhG$, and $hah \in GhG \subseteq D$.
 *Transitivity.* The group $G$ is transitive on $X$, and $h$ sends $\infty$ to a point of $X$. So $G^{+}$ is transitive. By part 1 of @lem:prim-one-point-more, with one point in $Y$, it is $(k+1)$-transitive. Suppose that $G$ is sharply $k$-transitive, and let $n = |X|$. Then $|G| = n(n-1)\cdots(n-k+1)$, and $|G^{+}| = (n+1)|G|$. So $G^{+}$ is sharply $(k+1)$-transitive by part 2 of the same lemma.
 :::
 
-@fig:cfsg-extension shows the three permutations of the points and the two parts of $G^{+}$.
+@fig:cfsg-extension shows the two permutations $h$ and $g$ of the points and the two parts of $G^{+}$.
 
 ::: figure fig:cfsg-extension {fig=a15-cfsg-extension width=0.95}
 The lemma on one more point. (a) The permutation $h$ exchanges the new point $\infty$ with a point $x$, and $g$ moves $x$ inside $X$. (b) The elements of $G^{+}$, sorted by the image of $\infty$. Those that fix $\infty$ are the elements of $G$. All other boxes together are the double coset $GhG$, with one box $ahG$ for each point $ax$ of $X$. All boxes have the same size $|G|$.

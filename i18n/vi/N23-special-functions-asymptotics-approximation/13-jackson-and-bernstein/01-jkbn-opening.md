@@ -1,7 +1,7 @@
 ---
 title: "Hội tụ nhanh đến đâu?"
 source: content/N23-special-functions-asymptotics-approximation/13-jackson-and-bernstein/01-jkbn-opening.md
-source_hash: "7673df75"
+source_hash: "c67e15f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Sai số lớn nhất đạt tại $x = \frac12$, và tại đó sai số là $2
 
 Hai định lý giải thích bảng này. Gọi $\omega(f, \delta)$ là [[modulus-of-continuity|môđun liên tục]] của $f$, tức là giá trị lớn nhất của $|f(x) - f(y)|$ với $|x - y| \le \delta$ (@def:mcont-modulus).
 
-::: theorem thm:jkbn-popoviciu (Popoviciu) {lean="none: Mathlib có sự hội tụ đều dưới tên bernsteinApproximation_uniform và không có tốc độ nào; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:jkbn-popoviciu (Popoviciu)
 Cho $f \in C[0, 1]$ và $n \ge 1$. Khi đó $|B_n f(x) - f(x)| \le \frac32 \, \omega \big( f, n^{-1/2} \big)$ với mọi $x \in [0, 1]$.
 :::
 
@@ -37,9 +37,12 @@ Theo bất đẳng thức Cauchy-Schwarz và @lem:fs-bernstein-moments, tổng n
 $$ \Big( \sum_{k=0}^n \Big( \frac kn - x \Big)^2 b_{n,k}(x) \Big)^{1/2} = \Big( \frac{x (1 - x)}{n} \Big)^{1/2} \le \frac{1}{2 \sqrt n} . $$
 :::
 
+::: lean thm:jkbn-popoviciu
+:::
+
 Đối với $|x - \frac12|$, định lý cho cận $\frac32 n^{-1/2}$, còn sai số thật là khoảng $0.4 \, n^{-1/2}$. Một hàm trơn hơn cho kết quả tốt hơn, nhưng chỉ đến một mức nào đó.
 
-::: theorem thm:jkbn-voronovskaya (Voronovskaya) {lean="none: Mathlib không có công thức tiệm cận nào cho các đa thức Bernstein; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:jkbn-voronovskaya (Voronovskaya)
 Cho $f$ là một hàm bị chặn trên $[0, 1]$, và giả sử $f''(x)$ tồn tại tại một điểm $x \in [0, 1]$. Khi đó
 $$ \lim_{n \to \infty} n \big( B_n f(x) - f(x) \big) = \frac{x (1 - x)}{2} f''(x) . $$
 :::
@@ -57,6 +60,9 @@ Ta đặt $r(x) = 0$. Hàm $r$ nhỏ ở gần $x$. Ở xa $x$, hàm này bị c
 $$ n \big( B_n f(x) - f(x) \big) = \frac X2 f''(x) + n \sum_{k=0}^n r \Big( \frac kn \Big) \Big( \frac kn - x \Big)^2 b_{n,k}(x) . $$
 
 *Tổng cuối cùng.* Cho $\varepsilon > 0$, và chọn $\delta > 0$ sao cho $|r(y)| \le \varepsilon$ khi $|y - x| \le \delta$. Các số hạng với $|\frac kn - x| \le \delta$ đóng góp nhiều nhất là $\varepsilon n \cdot \frac{\mu_2}{n^2} \le \varepsilon$. Trong các số hạng khác, $(\frac kn - x)^2 \le \delta^{-2} (\frac kn - x)^4$. Vậy chúng đóng góp nhiều nhất là $n R \, \delta^{-2} \, \frac{\mu_4}{n^4} \le \frac{R}{n \delta^2}$, và số này tiến tới 0.
+:::
+
+::: lean thm:jkbn-voronovskaya
 :::
 
 ::: example ex:jkbn-voronovskaya (Hàm mũ tại $\frac12$)

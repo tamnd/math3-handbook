@@ -1,0 +1,12 @@
+key: klain2004
+type: article
+authors: [Daniel A. Klain]
+title: "The Minkowski problem for polytopes"
+journal: Advances in Mathematics
+volume: 185
+number: 2
+year: 2004
+pages: 270-288
+doi: 10.1016/j.aim.2003.07.001
+open: false
+note: Describes the two steps of Minkowski's proof for polytopes, and gives a proof of existence and uniqueness together by induction on the dimension. DOI, pages and year checked in Crossref.

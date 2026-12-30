@@ -129,7 +129,7 @@ A student proposes a different meaning: $2^{-1} = -2$, $2^{-2} = -4$, and in gen
 :::
 
 ::: exercise exr:exp-sand-reckoner {level=4 source=heath1921v1}
-In The Sand-Reckoner, Archimedes estimated how many grains of sand would fill the universe as the Greeks pictured it, and he found a number less than $10^{63}$. Make a modern estimate in the same spirit. Take a grain of sand to be a cube with an edge of 0.5 mm. Take the "universe" to be a cube with an edge of $3 \times 10^{13}$ m, a little larger than the orbit of Neptune.
+In The Sand-Reckoner, Archimedes estimated how many grains of sand would fill the universe as the Greeks pictured it, and he found a number less than $10^{63}$. Make a modern estimate in the same spirit. Take a grain of sand to be a cube with an edge of 0.5 mm. Take the "universe" to be a cube with an edge of $3 \times 10^{13}$ m, about three times as wide as the orbit of Neptune.
 
 (a) How many grains fill a cube of edge 1 m? Write the answer in scientific notation.
 

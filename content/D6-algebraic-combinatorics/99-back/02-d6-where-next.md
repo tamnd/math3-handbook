@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now count tableaux, compute with symmetric functions in five bases, and carry a question about characters of $S_n$ or of $\mathrm{GL}_m(\mathbb{C})$ to a question about cells. You can insert, slide and multiply tableaux, and you can prove the Littlewood-Richardson rule. These skills open several roads. We name the volumes without links. A11, A17, A31 and G25 are planned and have no text in this edition. No proof in this book uses any of these volumes.
+You can now count tableaux, compute with symmetric functions in five bases, and carry a question about characters of $S_n$ or of $\mathrm{GL}_m(\mathbb{C})$ to a question about cells. You can insert, slide and multiply tableaux, and you can prove the Littlewood-Richardson rule. These skills open several roads. We name the volumes without links. A11, A17 and A31 are planned and have no text in this edition. No proof in this book uses any of these volumes.
 
 ## A17 Matrix Analysis
 

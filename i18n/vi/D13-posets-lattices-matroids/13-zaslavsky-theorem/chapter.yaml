@@ -1,0 +1,9 @@
+title: "Định lý Zaslavsky"
+budget: 30
+concepts: [region-of-arrangement, relatively-bounded-region, bounded-region, zaslavsky-theorem, face-of-arrangement, beta-invariant, parking-function]
+figures: [d13-zsl-seven, d13-zsl-add, d13-zsl-bounded, d13-zsl-orientations, d13-zsl-faces, d13-zsl-infinity, d13-zsl-shi]
+sources: [stanley2007, zaslavsky1975, stanley1973, stanley1996, stanley1998, orliksolomon1980]
+source: content/D13-posets-lattices-matroids/13-zaslavsky-theorem/chapter.yaml
+source_hash: "17aa5155"
+translator: agent
+reviewed_by: ""

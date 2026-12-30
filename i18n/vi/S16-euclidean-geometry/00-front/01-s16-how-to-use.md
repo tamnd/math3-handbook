@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S16-euclidean-geometry/00-front/01-s16-how-to-use.md
-source_hash: "1eecf8b4"
+source_hash: "6c7d5f37"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hình vẽ giúp bạn tìm ra chứng minh, nhưng hình vẽ không phải là
 
 Vì vậy hãy vẽ mỗi hình hai lần. Lần đầu vẽ cẩn thận, bằng thước thẳng và compa, để thấy điều gì đúng. Lần sau vẽ ẩu, với một tam giác có hình dạng lạ, và kiểm tra rằng chứng minh vẫn đúng. Nhiều lỗi trong chứng minh lộ ra ở hình thứ hai.
 
-Mỗi định lý có một số thứ tự và một tên, chẳng hạn định lý về hai góc đối đỉnh ở Chương 1, và các chứng minh sau trích dẫn định lý bằng số và tên đó. Hãy ghi danh sách các định lý khi bạn đọc. Đến cuối sách danh sách sẽ dài, và mọi định lý trong đó đều dựa trên các tiên đề của Chương 1 đến Chương 3.
+Mỗi định lý có một số thứ tự và một tên, chẳng hạn định lý về hai góc đối đỉnh ở Chương 1, và các chứng minh sau trích dẫn định lý bằng số và tên đó. Hãy ghi danh sách các định lý khi bạn đọc. Đến cuối sách danh sách sẽ dài, và mọi định lý trong đó đều dựa trên tám tiên đề của cuốn sách.
 
 ## Kế hoạch của cuốn sách
 

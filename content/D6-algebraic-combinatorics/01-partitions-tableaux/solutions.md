@@ -221,7 +221,7 @@ Let $p = (i, j)$ be such a valley of $A$. The cells of $A$ before $p$ lie in the
 
 $$ N\, G(\lambda) = \sum_{p \text{ valley of the rim}} G(B_p)\, G(C_p) . $$
 
-*Part 4.* Let $g(\lambda) = \frac{1}{N!} f^{\lambda/\mu}$, with $g(\emptyset) = 1$. In a filling of the rim, each condition is between two neighbors on the path. A step up goes to a smaller entry, and a step to the right goes to a larger one. In a standard tableau the entry 1 stands in a valley $p$ of the rim. The other cells form the rims of $B_p$ and $C_p$. There is no condition between the two parts, so we choose which $\lvert A \cap B_p \rvert$ of the other $N - 1$ numbers go to $B_p$. This gives
+*Part 4.* Let $g(\lambda) = \frac{1}{N!} f^{\lambda/\mu}$, with $g(\emptyset) = 1$. In a filling of the rim, each condition is between two neighbors on the path. A step up goes to a smaller entry, and a step to the right goes to a larger one. In a standard tableau the entry 1 stands in a valley $p$ of the rim. The other cells form the rims of $B_p$ and $C_p$. There is no condition between the two parts, so we choose which $N_B$ of the other $N - 1$ numbers go to $B_p$. This gives
 
 $$ f^{\lambda/\mu} = \sum_p \frac{(N - 1)!}{N_B!\, N_C!} f_B f_C , $$
 

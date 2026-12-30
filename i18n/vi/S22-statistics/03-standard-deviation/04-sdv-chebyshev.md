@@ -1,7 +1,7 @@
 ---
 title: "Có bao nhiêu giá trị nằm xa trung bình?"
 source: content/S22-statistics/03-standard-deviation/04-sdv-chebyshev.md
-source_hash: "d8d1c869"
+source_hash: "00bfe9c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bất đẳng thức thứ nhất bỏ đi các số hạng của các giá tr�
 Với $k = 2$, nhiều nhất $\frac14$ của mỗi dãy nằm cách trung bình từ 2 độ lệch chuẩn trở lên. Vậy ít nhất 75% nằm trong phạm vi 2 độ lệch chuẩn. Với $k = 3$, ít nhất $1 - \frac19 \approx 88.9$% nằm trong phạm vi 3 độ lệch chuẩn. Với $k \leq 1$, cận bằng 1 hoặc lớn hơn, và nó không cho biết gì.
 
 ::: example ex:sdv-ozone (Các số đo ozone)
-116 số đo ozone có trung bình 42.1 ppb và độ lệch chuẩn 32.8 ppb. Trung bình trừ 2 độ lệch chuẩn là một số âm, và không số đo nào âm. Trung bình cộng 2 độ lệch chuẩn là 107.8 ppb. Chỉ có 7 ngày, tức 6.0%, có 107.8 ppb trở lên (@fig:sdv-chebyshev). Định lý cho phép đến 25%.
+116 số đo ozone có trung bình 42.13 ppb và độ lệch chuẩn 32.85 ppb. Trung bình trừ 2 độ lệch chuẩn là một số âm, và không số đo nào âm. Trung bình cộng 2 độ lệch chuẩn là 107.8 ppb. Chỉ có 7 ngày, tức 6.0%, có 107.8 ppb trở lên (@fig:sdv-chebyshev). Định lý cho phép đến 25%.
 :::
 
 ::: figure fig:sdv-chebyshev {fig=s22-sdv-chebyshev width=1}

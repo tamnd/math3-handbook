@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S21-counting-and-probability/00-front/01-s21-how-to-use.md
-source_hash: "caf2d89c"
+source_hash: "93239b09"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Mười hai chương chia thành ba nhóm.
 2. Các quy luật trong các số đếm. Chương 4 đặt các hệ số nhị thức vào tam giác Pascal và chứng minh các quy luật của nó. Chương 5 chứng minh định lý nhị thức. Chương 6 đếm phần bù của một tập hợp, và đếm một hợp bằng nguyên lý bao hàm và loại trừ.
 3. Xác suất. Chương 7 dùng phép đếm để tìm xác suất khi mọi kết quả đồng khả năng. Chương 8 định nghĩa xác suất có điều kiện, và Chương 9 định nghĩa các biến cố độc lập. Chương 10 đảo chiều một xác suất có điều kiện bằng công thức Bayes, và giải thích bài toán xét nghiệm y tế. Chương 11 gán một số cho mỗi kết quả, và tìm giá trị kỳ vọng và phương sai của nó. Chương 12 đếm số lần thành công trong các phép thử lặp lại bằng phân phối nhị thức.
 
-Hãy đọc các chương theo thứ tự này. Trong các chương về xác suất, chỉ Chương 12 cần đến Chương 4 và Chương 5. Vì vậy một bạn đọc vội có thể đọc Chương 1, 2, 3, 6 và 7 trước, rồi quay lại Chương 4 và 5 trước khi đọc Chương 12.
+Hãy đọc các chương theo thứ tự này. Trong các chương về xác suất, chỉ Chương 12 cần đến Chương 4 và Chương 5. Ở Chương 6, có một chứng minh dùng định lý nhị thức của Chương 5: chứng minh quy tắc cho một số bất kỳ các tập hợp. Vì vậy một bạn đọc vội có thể đọc Chương 1, 2, 3, 6 và 7 trước và bỏ qua chứng minh này. Hãy quay lại chứng minh đó, và Chương 4 và 5, trước khi đọc Chương 12.
 
 ## Một chương gồm những gì
 

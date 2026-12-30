@@ -18,6 +18,9 @@ The mean of $N$ independent records has the relative standard deviation $\sqrt{\
 By part 2 of @prop:ldev-tilted-mean, $\mathbb{P}_\theta$ has the density $1/W$ with respect to $\mathbb{P}$. So $\mathbb{E}_\theta[R^2] = \mathbb{E}_\theta[W \cdot W \mathbf{1}_A] = \mathbb{E}[W \mathbf{1}_A]$. On $A$, $-\theta S_n \le -\theta n x$, so $W \le e^{-n(\theta x - \Lambda(\theta))} = e^{-nI(x)}$, since $\theta$ attains the supremum in @eq:ldev-rate when $\Lambda'(\theta) = x$. So $\mathbb{E}_\theta[R^2] \le e^{-nI(x)} \mathbb{P}(A) = e^{-nI(x)} p$, and $\operatorname{Var}_\theta(R) = \mathbb{E}_\theta[R^2] - p^2$. The last claim is the variance of a mean of i.i.d. variables.
 :::
 
+::: lean prop:ldev-importance
+:::
+
 For the plain estimate, a record is $\mathbf{1}_A$ under $\mathbb{P}$, and the ratio is $(1 - p)/p$. This grows like $e^{nI(x)}$. For the tilted record, the lower bound of @eq:ldev-coin-bounds gives $e^{-nI(x)}/p \le n + 1$ for the coin when $nx$ is an integer. So the ratio grows at most like $n$, not exponentially. With $N = 10^4$ and $x = 0.6$, @eq:ldev-importance gives:
 
 | $n$ | $e^{-nI(x)}/p$ | bound on the tilted error | observed | plain error |
@@ -60,6 +63,9 @@ $$ \mathbb{E}[e^{RZ_1}] = \mathbb{E}[e^{RY_1}] \, \mathbb{E}[e^{-RcT_1}] = \math
 by @eq:ldev-lundberg. Let $\psi_k(u)$ be the probability that the walk goes above $u$ within its first $k$ steps. We show $\psi_k(u) \le e^{-Ru}$ for all $u$ by induction on $k$. For $k = 0$, $\psi_0 = 0$. After the first step, the walk $Z_2, Z_2 + Z_3, \ldots$ is independent of $Z_1$ and has the same law as the whole walk. So
 $$ \psi_{k+1}(u) = \mathbb{P}(Z_1 > u) + \mathbb{E}\big[ \psi_k(u - Z_1) \mathbf{1}\{Z_1 \le u\} \big] . $$
 On $\{Z_1 > u\}$, $1 \le e^{-R(u - Z_1)}$. On $\{Z_1 \le u\}$, $\psi_k(u - Z_1) \le e^{-R(u - Z_1)}$ by the induction hypothesis. So $\psi_{k+1}(u) \le \mathbb{E}[e^{-R(u - Z_1)}] = e^{-Ru}$. The events increase with $k$, so $\psi(u) = \lim_k \psi_k(u) \le e^{-Ru}$ by the continuity of $\mathbb{P}$.
+:::
+
+::: lean prop:ldev-lundberg
 :::
 
 The equation @eq:ldev-lundberg says $\Lambda_Z(R) = 0$, where $\Lambda_Z$ is the cumulant generating function of a step. It is convex with $\Lambda_Z(0) = 0$ and $\Lambda_Z'(0) = \mathbb{E}[Z_1] < 0$, so it has at most one positive root. For the claims $\operatorname{Exp}(1)$, $\mathbb{E}[e^{RY_1}] = 1/(1 - R)$, and the equation becomes $\lambda/(1 - R) = c$, that is $R = 1 - \lambda/c$. For $c = 1.2$ this is $R = \frac16$. For exponential claims the exact value is $\psi(u) = \frac{\lambda}{c} e^{-Ru}$ [@feller1971], so the bound is off only by the constant factor $\frac{\lambda}{c}$. The Go function `Ruined` simulates the walk with the seed $7$:

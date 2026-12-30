@@ -1,0 +1,11 @@
+key: dowker1951
+type: article
+authors: [C. H. Dowker]
+title: "On Countably Paracompact Spaces"
+journal: Canadian Journal of Mathematics
+volume: 3
+year: 1951
+pages: 219-224
+doi: 10.4153/CJM-1951-026-2
+open: true
+note: Theorem 4 says that for a topological space X the following are equivalent - X is normal and countably paracompact; the product of X with the unit interval is normal.

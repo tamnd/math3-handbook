@@ -1,0 +1,12 @@
+key: andoniindyk2008
+type: article
+authors: [Alexandr Andoni, Piotr Indyk]
+title: Near-optimal hashing algorithms for approximate nearest neighbor in high dimensions
+journal: Communications of the ACM
+volume: 51
+number: 1
+year: 2008
+pages: 117-122
+doi: 10.1145/1327452.1327494
+open: false
+note: Surveys locality-sensitive hashing, and gives a family for the Euclidean distance with the exponent 1/c^2 + o(1), from a projection to low dimension and a cover by random balls.

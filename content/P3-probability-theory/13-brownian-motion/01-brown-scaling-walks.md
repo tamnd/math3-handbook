@@ -28,6 +28,9 @@ The vector $\big(W_n(t_i)\big)_i$ is $A D_n$, where $A$ is the lower triangular 
 $$ (A \Lambda A^{\mathsf T})_{ij} = \sum_{k \le \min(i, j)} (t_k - t_{k-1}) = \min(t_i, t_j) . $$
 :::
 
+::: lean prop:brown-walk-fdd
+:::
+
 The proof uses only the mean $0$ and the variance $1$ of the steps, through $\log \cos x \approx -x^2/2$. With the CLT of Chapter 6 in place of this computation, the same limit holds for any steps with the mean $0$ and the variance $1$. The limit forgets the law of the steps. This universality is one reason why the limit object matters.
 
 ## Bachelier and Einstein

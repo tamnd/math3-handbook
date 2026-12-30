@@ -1,7 +1,7 @@
 ---
 title: "Vẽ phác đồ thị hàm phân thức"
 source: content/S17-functions-and-graphs/11-rational-functions/05-rfn-sketch.md
-source_hash: "51e27a34"
+source_hash: "4c60f415"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Vậy bảng xét dấu của một hàm phân thức được lập như ở Ch
 Để vẽ phác đồ thị của một hàm phân thức $f = \frac pq$:
 
 1. Phân tích $p$ và $q$ thành nhân tử. Viết ra tập xác định. Giản ước các nhân tử chung, và đánh dấu các điểm bị khuyết (@thm:rfn-hole-or-asymptote).
-2. Tìm tung độ giao điểm với trục $y$, tức $f(0)$, nếu 0 thuộc tập xác định, và các hoành độ giao điểm với trục $x$, tức các nghiệm của tử số mới.
+2. Tìm tung độ giao điểm với trục $y$, tức $f(0)$, nếu 0 thuộc tập xác định, và các hoành độ giao điểm với trục $x$, tức các nghiệm của tử số mới thuộc tập xác định.
 3. Vẽ các tiệm cận đứng, tại các nghiệm của mẫu số mới. Tìm hướng đi ở mỗi bên (@thm:rfn-vertical).
 4. Tìm tiệm cận ngang hoặc tiệm cận xiên (@thm:rfn-horizontal, @thm:rfn-slant), phía mà đồ thị nằm, và các điểm mà đồ thị gặp đường tiệm cận.
 5. Lập bảng xét dấu (@thm:rfn-sign).

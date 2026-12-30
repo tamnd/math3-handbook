@@ -21,6 +21,9 @@ $$ \frac{x (x + 1) \cdots (x + n - 1)}{n!} = \prod_{k=1}^{n} \frac{x + k - 1}{k}
 The factor $1 - 1/k + x/k$ is the generating function of $I_k$. By @thm:pgf-sum-independent, the product is the generating function of $I_1 + \cdots + I_n$. Two laws on $\{0, \ldots, n\}$ with the same generating polynomial have the same masses, so the laws agree. The mean and the variance add over independent terms.
 :::
 
+::: lean prop:lind-cycles
+:::
+
 The record count of @ex:clt-records has the same law as $K_n$, since the $k$-th position is a record with the probability $1/k$, independently of the others. The Go program also counts the records in the $20\,000$ shuffles of the opening, and their mean is $7.5049$, close to $H_{1000} = 7.4855$.
 
 The table gives the exact mean and standard deviation, from the law computed by @alg:lind-cycles.
@@ -32,7 +35,7 @@ The table gives the exact mean and standard deviation, from the law computed by 
 
 Both grow like $\log n$ and $\sqrt{\log n}$, since $H_n = \log n + 0.5772 + O(1/n)$ and $\sum 1/k^2 \to \pi^2/6$. The variance grows without bound, which makes a normal limit possible, but it grows slowly.
 
-::: algorithm alg:lind-cycles (The exact law of a sum of indicators)
+::: algorithm alg:lind-cycles (The exact law of a sum of indicators) {lean="none: checked by the Go tests"}
 Given $n$, start with the law $p = (1)$ of the empty sum. For $k = 1, \ldots, n$, replace $p_j$ by $(1 - q) p_j + q p_{j-1}$ with $q = 1/k$, from the top index down. Return $p_0, \ldots, p_n$, the law of $I_1 + \cdots + I_n$.
 
 ```go file=examples/P3/clt/clt.go region=cycles
@@ -59,6 +62,9 @@ The standardized number of cycles is $(K_n - H_n)/s_n = \sum_k (I_k - 1/k)/s_n$.
 A **triangular array** is a family of random variables $X_{n,k}$, for $n \ge 1$ and $1 \le k \le k_n$, such that for each $n$ the row $X_{n,1}, \ldots, X_{n,k_n}$ is independent, and
 $$ \mathbb{E} X_{n,k} = 0 , \qquad \sigma_{n,k}^2 = \mathbb{E} X_{n,k}^2 < \infty , \qquad \sum_{k=1}^{k_n} \sigma_{n,k}^2 = 1 . $$
 The row sum is $S_n = X_{n,1} + \cdots + X_{n,k_n}$, with the mean $0$ and the variance $1$.
+:::
+
+::: lean def:lind-array
 :::
 
 The terms of different rows need not be independent, and they may live on different probability spaces, since only the law of each $S_n$ matters. In the usual case one sequence $Y_1, Y_2, \ldots$ of independent variables with the means $\mu_k$ and the variances $v_k$ gives the array

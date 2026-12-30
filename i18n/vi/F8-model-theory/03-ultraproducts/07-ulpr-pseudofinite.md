@@ -1,7 +1,7 @@
 ---
 title: "Các cấu trúc giả hữu hạn"
 source: content/F8-model-theory/03-ultraproducts/07-ulpr-pseudofinite.md
-source_hash: "63246a74"
+source_hash: "46ce6f91"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Trường $\mathbb{K}$ vô hạn, và trường này thỏa mãn mỗi câu mà 
 Một **cấu trúc giả hữu hạn** là một $\mathcal{L}$-cấu trúc vô hạn $\mathfrak{M}$ sao cho mỗi $\mathcal{L}$-câu đúng trong $\mathfrak{M}$ đều có một mô hình hữu hạn. Một **trường giả hữu hạn** là một trường mà trong ngôn ngữ các vành là một cấu trúc giả hữu hạn.
 :::
 
+::: lean def:ulpr-pseudofinite
+:::
+
 Lấy phủ định, ta được: một $\mathfrak{M}$ vô hạn là giả hữu hạn khi và chỉ khi mỗi câu đúng trong mọi $\mathcal{L}$-cấu trúc hữu hạn đều đúng trong $\mathfrak{M}$. Với một trường giả hữu hạn, ta có thể chọn các mô hình hữu hạn là các trường, vì ta có thể thêm hữu hạn tiên đề của trường vào câu đang xét.
 
 ::: proposition prop:ulpr-pseudofinite-ultraproduct (Giả hữu hạn nghĩa là gần với một siêu tích)
@@ -24,6 +27,9 @@ Một $\mathcal{L}$-cấu trúc vô hạn là giả hữu hạn khi và chỉ kh
 Giả sử $\mathfrak{M} \equiv \prod_{i \in I} \mathfrak{M}_i / U$ với các $\mathfrak{M}_i$ hữu hạn, và $\sigma$ đúng trong $\mathfrak{M}$. Khi đó $\{i : \mathfrak{M}_i \models \sigma\}$ nằm trong $U$, nên tập này không rỗng, và $\sigma$ có một mô hình hữu hạn.
 
 Ngược lại, giả sử $\mathfrak{M}$ là giả hữu hạn. Với mỗi tập hữu hạn $\Delta \subseteq \operatorname{Th}(\mathfrak{M})$, hội của $\Delta$ đúng trong $\mathfrak{M}$, nên $\Delta$ có một mô hình hữu hạn. Như trong chứng minh của @thm:ulpr-elementary-class, một siêu tích $\mathfrak{N}$ của các mô hình này thỏa mãn $\mathfrak{N} \equiv \mathfrak{M}$. Tập chỉ số là tập các tập con hữu hạn của $\operatorname{Th}(\mathfrak{M})$, và ngôn ngữ có thể có cỡ tùy ý.
+:::
+
+::: lean prop:ulpr-pseudofinite-ultraproduct
 :::
 
 Vậy $\mathbb{K}$ là một trường giả hữu hạn, và đồ thị $G$ của @ex:ulpr-cycles là một cấu trúc giả hữu hạn. Một không gian vectơ vô hạn trên một trường hữu hạn $F$ là giả hữu hạn. Thật vậy, một siêu tích của các không gian $F^n$ với $n \geq 1$ theo một siêu lọc không chính là một không gian vectơ vô hạn trên $F$, và lý thuyết của các không gian vectơ vô hạn này là đầy đủ (@prop:mstr-spectra). Các mô hình của $\operatorname{DLO}$ không phải là giả hữu hạn, vì một thứ tự tuyến tính hữu hạn không rỗng có một phần tử lớn nhất.
@@ -44,6 +50,9 @@ Cho $\mathfrak{M}$ là một cấu trúc giả hữu hạn, cho $D \subseteq M^k
 
 ::: proof
 Đặt $D = \varphi(\mathfrak{M}, a)$, và cho $\psi(x, y, a)$ định nghĩa đồ thị của $f$, với một bộ $a$ chung cho mọi tham số. Gọi $\alpha(z)$ là công thức nói rằng: $\psi(x, y, z)$ là đồ thị của một ánh xạ từ tập $\varphi(x, z)$ vào chính tập ấy, và ánh xạ này là đơn ánh. Gọi $\beta(z)$ là công thức nói rằng ánh xạ này là toàn ánh. Câu $\forall z \, (\alpha(z) \to \beta(z))$ đúng trong mỗi cấu trúc hữu hạn, nên câu ấy đúng trong $\mathfrak{M}$. Do đó $f$ là toàn ánh nếu $f$ là đơn ánh. Với chiều còn lại, ta đổi chỗ “đơn ánh” và “toàn ánh”.
+:::
+
+::: lean prop:ulpr-pigeonhole
 :::
 
 ::: example ex:ulpr-not-pseudofinite (Các số nguyên và các số thực)
@@ -67,6 +76,9 @@ $$ \forall u \, \forall w \, \bigl( \iota_n(u) \wedge \iota_n(w) \to \exists t \
 *Các trường hữu hạn.* Giả sử $F$ có $q$ phần tử. Có một trường có $q^n$ phần tử chứa $F$ (@thm:ffld-existence, @thm:ffld-subfields, @thm:ffld-uniqueness). Trường này có bậc $n$ trên $F$, và một phần tử sinh của nhóm nhân của trường này có đa thức tối tiểu bậc $n$ trên $F$. Vậy $\alpha_n$ đúng trong $F$. Với $\beta_n$, cho $f_u$ và $f_w$ là các đa thức bất khả quy bậc $n$. Các trường $E = F[x] / (f_u)$ và $F[x] / (f_w)$ có $q^n$ phần tử. Trường thứ hai chứa một nghiệm của $f_w$, và nghiệm này thỏa mãn $x^{q^n} = x$ (@prop:ffld-roots-xq). Vậy $f_w$ chia hết $x^{q^n} - x$ trong $F[x]$. Trong $E[x]$, đa thức $x^{q^n} - x$ là một tích các nhân tử bậc nhất, nên $f_w$ có một nghiệm trong $E$. Đó chính là $\beta_n$.
 
 *Kết luận.* Các câu $\alpha_n$ và $\beta_n$ đúng trong $K$. Theo $\alpha_n$, có một đa thức bất khả quy $f_u$ bậc $n$, và $K[x] / (f_u)$ là một mở rộng bậc $n$. Cho $E$ và $E'$ là các mở rộng bậc $n$. Vì $K$ là hoàn chỉnh, cả hai đều tách được, nên $E \cong K[x] / (f_u)$ và $E' \cong K[x] / (f_w)$ trên $K$ với các đa thức bất khả quy $f_u$ và $f_w$ bậc $n$ nào đó (@thm:sepn-primitive-element). Theo $\beta_n$, đa thức $f_w$ có một nghiệm trong $E$. Nghiệm này cho một đồng cấu $E' \to E$ trên $K$. Đồng cấu ấy là đơn ánh, và cả hai trường có bậc $n$ trên $K$, nên đồng cấu ấy là một đẳng cấu.
+:::
+
+::: lean prop:ulpr-field-extensions
 :::
 
 Vậy $\mathbb{K}$ có đúng một mở rộng ở mỗi bậc.

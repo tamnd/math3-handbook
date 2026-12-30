@@ -1,7 +1,7 @@
 ---
 title: "Siêu tích lớn thế nào"
 source: content/F8-model-theory/03-ultraproducts/03-ulpr-size.md
-source_hash: "0b029b7b"
+source_hash: "b91f9291"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nếu các nhân tử có nhiều nhất $n$ phần tử với hầu hết $i$ t
 
 ::: theorem thm:ulpr-size-countable (Cỡ của một siêu tích của các cấu trúc đếm được)
 Cho $U$ là một siêu lọc không chính trên một tập vô hạn đếm được $I$. Giả sử $\lvert M_i \rvert \leq \aleph_0$ với hầu hết $i$ theo $U$, và với mỗi $n \in \mathbb{N}$, ta có $\lvert M_i \rvert \geq n$ với hầu hết $i$ theo $U$. Khi đó $\prod_{i \in I} \mathfrak{M}_i / U$ có đúng $2^{\aleph_0}$ phần tử.
+:::
+
+::: lean thm:ulpr-size-countable
 :::
 
 Cận trên có được bằng cách đếm các hàm. Với cận dưới, ta cần nhiều hàm sao cho không có hai hàm nào trong số đó trùng nhau trên một tập thuộc $U$. Các nhánh của một cây cho ta những hàm như vậy, như ở @fig:ulpr-tree: hai nhánh khác nhau tách ra ở một mức nào đó và không bao giờ gặp lại nhau.
@@ -48,6 +51,9 @@ Cho $\kappa = \lvert I \rvert$ là một bản số vô hạn bất kỳ. Một 
 Một **siêu lọc chính quy** trên một tập vô hạn $I$ là một siêu lọc $U$ trên $I$ sao cho có một tập $E \subseteq U$ với $\lvert E \rvert = \lvert I \rvert$, trong đó mỗi $i \in I$ chỉ thuộc hữu hạn phần tử của $E$.
 :::
 
+::: lean def:ulpr-regular
+:::
+
 Trên $\mathbb{N}$, mỗi siêu lọc không chính đều chính quy. Ta lấy $E$ gồm các tập $\{n, n + 1, n + 2, \dots\}$ với $n \in \mathbb{N}$. Các tập này nằm trong $U$, vì chúng có phần bù hữu hạn, và $i$ thuộc $i + 1$ tập trong số đó. Một siêu lọc chính thì không chính quy: mỗi phần tử của siêu lọc ấy chứa cùng một điểm $i_0$.
 
 ::: proposition prop:ulpr-regular-exists (Siêu lọc chính quy tồn tại)
@@ -60,6 +66,9 @@ Gọi $J$ là tập các tập con hữu hạn của $I$. Khi đó $\lvert J \rv
 Với $i \in I$, đặt $X_i = \{\Delta \in J : i \in \Delta\}$. Tập $\{i_1, \dots, i_n\}$ thuộc $X_{i_1} \cap \dots \cap X_{i_n}$, nên theo @lem:lsk-fip có một siêu lọc $U$ trên $J$ chứa mỗi $X_i$. Đặt $E = \{X_i : i \in I\}$. Nếu $i \neq j$, thì $\{i\}$ thuộc $X_i$ và không thuộc $X_j$. Vậy $\lvert E \rvert = \lvert I \rvert = \lvert J \rvert$. Một phần tử $\Delta \in J$ chỉ thuộc $X_i$ với hữu hạn chỉ số $i \in \Delta$.
 :::
 
+::: lean prop:ulpr-regular-exists
+:::
+
 ::: theorem thm:ulpr-size-regular (Siêu lũy thừa theo một siêu lọc chính quy)
 Cho $U$ là một siêu lọc chính quy trên $I$, và cho $\mathfrak{M}$ là một cấu trúc vô hạn. Khi đó $\lvert M^I / U \rvert = \lvert M \rvert^{\lvert I \rvert}$.
 :::
@@ -70,6 +79,9 @@ Số lớp không vượt quá số $\lvert M \rvert^{\lvert I \rvert}$ các hà
 Chọn một thứ tự tuyến tính trên $E$. Vì $M$ vô hạn, chỉ có $\lvert M \rvert$ dãy hữu hạn các phần tử của $M$. Vậy có một đơn ánh $c$ từ tập các dãy này vào $M$. Với $i \in I$, gọi $X_1 < \dots < X_n$ là các phần tử của $E$ chứa $i$, và đặt
 $$ a_g(i) = c\bigl( g(X_1), \dots, g(X_n) \bigr) . $$
 Giả sử $g \neq h$, và $g(X) \neq h(X)$ với một $X \in E$ nào đó. Với mỗi $i \in X$, tập $X$ là một trong các tập $X_1, \dots, X_n$, nên hai dãy khác nhau tại vị trí của $X$, và $a_g(i) \neq a_h(i)$. Vì $X \in U$, ta được $[a_g] \neq [a_h]$. Vậy có ít nhất $\lvert M \rvert^{\lvert I \rvert}$ lớp.
+:::
+
+::: lean thm:ulpr-size-regular
 :::
 
 Đây lại là ý tưởng của cây: một giá trị mã hóa một mảnh hữu hạn của $g$. Theo định lý, một cấu trúc vô hạn đếm được có một mở rộng sơ cấp cỡ $\aleph_0^\kappa = 2^\kappa$ với mỗi $\kappa$ vô hạn.

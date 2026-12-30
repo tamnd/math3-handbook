@@ -63,7 +63,7 @@ The tangents from $P$ touch a circle with centre $O$ and radius 6 at $A$ and $B$
 
 (a) Find $PA$.
 
-(b) If $\angle APB = 74^\circ$, find $\angle AOB$.
+(b) The angle $\angle APB$ is about $74^\circ$. Find $\angle AOB$ to the nearest degree.
 :::
 
 ::: exercise exr:cir-diameter-longest {level=2}

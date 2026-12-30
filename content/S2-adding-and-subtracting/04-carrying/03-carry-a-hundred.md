@@ -27,7 +27,7 @@ A hundred is ten tens, as a ten is ten ones (@prop:break-a-hundred). So the swap
 :::
 
 ::: example ex:carry-two-carries (Two carries)
-What is $257 + 175$? Ones: $7 + 5 = 12$. Write 2, and carry 1 to the tens. Tens: $1 + 5 + 7 = 13$. Write 3, and carry 1 to the hundreds. Hundreds: $1 + 2 + 1 = 4$. So $257 + 175 = 432$. In Chapter 5 you found $432 - 175 = 257$ (@ex:brk-two-breaks). The two answers fit together: the carries of the sum are the breaks of the difference, the other way round.
+What is $257 + 175$? Ones: $7 + 5 = 12$. Write 2, and carry 1 to the tens. Tens: $1 + 5 + 7 = 13$. Write 3, and carry 1 to the hundreds. Hundreds: $1 + 2 + 1 = 4$. So $257 + 175 = 432$. In Chapter 5 you will find $432 - 175 = 257$ (@ex:brk-two-breaks). The two answers fit together: the carries of the sum are the breaks of the difference, the other way round.
 :::
 
 ::: example ex:carry-tens-only (A carry in the tens only)

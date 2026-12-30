@@ -1,7 +1,7 @@
 ---
 title: "Giải một phương trình bậc ba"
 source: content/T8-diophantine-approximation/10-thue-s-unit-equations/03-dsun-solving.md
-source_hash: "f4f6bbe1"
+source_hash: "f698da39"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,14 +31,14 @@ Tiếp theo, gọi $\Lambda'$ là dàn của $v_1$ và $v_2$. Mọi điểm $w =
 @fig:dsun-units cho thấy dàn này.
 
 ::: figure fig:dsun-units {fig=t8-dsun-units width=0.8}
-Các vectơ lôgarit của các phần tử khả nghịch $\varepsilon_1^a\varepsilon_2^b$ với $\lvert a\rvert, \lvert b\rvert \leq 3$, trong mặt phẳng $H$ vẽ theo hai tọa độ đầu. Một nghiệm của @eq:dsun-index-eq có một liên hợp $\beta_{i_0}$ gần $0$ và hai liên hợp có độ lớn ít nhất $1.659$. Vậy vectơ của nó nằm trong một trong ba hình quạt tô đậm. Điểm $0$ là nghiệm $(1, 0)$.
+Các vectơ lôgarit của các phần tử khả nghịch $\varepsilon_1^a\varepsilon_2^b$ với $\lvert a\rvert, \lvert b\rvert \leq 3$, trong mặt phẳng $H$ vẽ theo hai tọa độ đầu. Một nghiệm của @eq:dsun-index-eq với $t \neq 0$ có một liên hợp $\beta_{i_0}$ gần $0$ và hai liên hợp có độ lớn ít nhất $1.658$. Vậy vectơ của nó nằm trong một trong ba hình quạt tô đậm. Điểm $0$ là nghiệm $(1, 0)$.
 :::
 
 ## Dạng tuyến tính
 
 Cho $(s, t)$ là một nghiệm với $t \neq 0$. Đặt $\beta_i = s - t\theta_i$, khi đó $\beta_1\beta_2\beta_3 = 1$, và $\beta = s - t\theta = \pm\varepsilon_1^a\varepsilon_2^b$ theo @ex:dsun-units. Gọi $\lvert\beta_{i_0}\rvert$ là số nhỏ nhất, và $\{i_0, j, k\} = \{1, 2, 3\}$. Ta làm theo @prop:dsun-to-logarithms với các giá trị tuyệt đối và các hằng số tường minh.
 
-*Độ lớn.* Khoảng cách nhỏ nhất giữa hai nghiệm là $g = \lvert\theta_1 - \theta_2\rvert = 2.65856$. Vì $\lvert\beta_{i_0}\rvert \leq 1$, ta được $\lvert\beta_l\rvert \geq g\lvert t\rvert - 1 \geq 1.659$ với $l \neq i_0$. Vậy $\lvert\beta_{i_0}\rvert \leq 1/1.659^2 < 0.364$. Đặt $L = -\log\lvert\beta_{i_0}\rvert > 0$. Hai lôgarit kia dương và có tổng $L$. Vậy cả ba có giá trị tuyệt đối không quá $L$.
+*Độ lớn.* Khoảng cách nhỏ nhất giữa hai nghiệm là $g = \lvert\theta_1 - \theta_2\rvert = 2.65856$. Vì $\lvert\beta_{i_0}\rvert \leq 1$, ta được $\lvert\beta_l\rvert \geq g\lvert t\rvert - 1 \geq 1.658$ với $l \neq i_0$. Vậy $\lvert\beta_{i_0}\rvert \leq 1/1.658^2 < 0.364$. Đặt $L = -\log\lvert\beta_{i_0}\rvert > 0$. Hai lôgarit kia dương và có tổng $L$. Vậy cả ba có giá trị tuyệt đối không quá $L$.
 
 *Các số mũ.* Vectơ $(\log\lvert\beta_1\rvert, \log\lvert\beta_2\rvert, \log\lvert\beta_3\rvert)$ bằng $av_1 + bv_2$. Hai tọa độ và một ma trận nghịch đảo cho $\lvert a\rvert \leq \mu_aL$ và $\lvert b\rvert \leq \mu_bL$, trong đó $\mu_a = 0.249606$ và $\mu_b = 0.199794$ là các tổng theo hàng nhỏ nhất của các giá trị tuyệt đối trong ba ma trận nghịch đảo.
 

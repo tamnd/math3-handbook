@@ -2,7 +2,7 @@ code: D13
 title: Tập sắp thứ tự, dàn và matroid
 slug: posets-lattices-matroids
 level: graduate
-budget: 400
+budget: 450
 prerequisites: [D2, D3]
 lean_lib: D13
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 12-hyperplane-arrangements
   - 13-zaslavsky-theorem
 source: content/D13-posets-lattices-matroids/volume.yaml
-source_hash: "7f9d9b5f"
+source_hash: "b829e7cb"
 translator: agent
 reviewed_by: ""

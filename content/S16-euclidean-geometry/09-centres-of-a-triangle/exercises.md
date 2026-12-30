@@ -102,7 +102,7 @@ Let $AB = AC$ in a triangle $ABC$ that is not equilateral. Prove that the incent
 :::
 
 ::: exercise exr:ctr-student-gap {level=2}
-A student proves @thm:ctr-incentre in this way: "The bisectors of $\angle B$ and $\angle C$ meet at $I$. By @thm:iso-angle-bisector (a), $I$ is equally far from the three sides. By @thm:iso-angle-bisector (b), $I$ is on the bisector of $\angle A$." The student draws a triangle with $\angle A = 120^\circ$. What does the student have to check before using part (b) at $A$? Why can a point in the interior of an angle of $120^\circ$ be equally far from the lines of the two arms without being on the bisector? How does the proof in the text avoid the check?
+A student proves @thm:ctr-incentre in this way: "The bisectors of $\angle B$ and $\angle C$ meet at $I$. By @thm:iso-angle-bisector (a), $I$ is equally far from the three sides. By @thm:iso-angle-bisector (b), $I$ is on the bisector of $\angle A$." The student draws a triangle with $\angle A = 120^\circ$. What does the student have to check before using part (b) at $A$? Why can a foot of a point in the interior of an angle of $120^\circ$ fall outside the arms? Is the conclusion of the student still true? How does the proof in the text avoid the check?
 :::
 
 ::: exercise exr:ctr-circumcentre-position {level=3}

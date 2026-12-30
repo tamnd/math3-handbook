@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-hsp-free.py in Vietnamese.
+alt:
+  a14-hsp-free: "Một sơ đồ các ánh xạ. Hàng trên: X, một mũi tên đến đại số hạng thức T(X), và một mũi tên nu đến đại số tự do F_K(X). Bên dưới T(X) là một đại số A. Một mũi tên f đi xuống từ X đến A, một mũi tên k đi xuống từ T(X) đến A, và một mũi tên nét đứt g đi xuống từ F_K(X) đến A."

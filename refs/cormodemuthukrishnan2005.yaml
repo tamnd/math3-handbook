@@ -1,0 +1,12 @@
+key: cormodemuthukrishnan2005
+type: article
+authors: [Graham Cormode, S. Muthukrishnan]
+title: "An improved data stream summary: the count-min sketch and its applications"
+journal: Journal of Algorithms
+volume: 55
+number: 1
+year: 2005
+pages: 58-75
+doi: 10.1016/j.jalgor.2003.12.001
+open: false
+note: The Count-Min sketch, a table of counters with one hash function for each row, whose least counter overestimates a frequency by a small part of the stream length.

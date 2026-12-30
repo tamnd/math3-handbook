@@ -30,6 +30,9 @@ $$ \begin{gathered} \limsup_{n \to \infty} \frac1n \log \nu_n(F) \le -\inf_{x \i
 The same definition applies to probabilities on a metric space, such as the set of laws on a finite set in @sec:ldev-sanov.
 :::
 
+::: lean def:ldev-ldp
+:::
+
 If $A$ is a set with $\inf_{\bar A} I = \inf_{A^\circ} I$, where $\bar A$ is the closure and $A^\circ$ the interior, the two bounds meet, and $\frac1n \log \nu_n(A) \to -\inf_A I$. An interval $[x, \infty)$ with $x$ above the mean and $I$ continuous at $x$ is such a set.
 
 ## The theorem and its proof
@@ -39,6 +42,9 @@ Let $X_1, X_2, \ldots$ be i.i.d. real random variables with a cumulant generatin
 
 1. The laws of $S_n / n$ satisfy the large deviation principle with the rate function $I$.
 2. For each $x \ge m$ with $\mathbb{P}(X_1 \ge x) > 0$, $\frac1n \log \mathbb{P}(S_n \ge nx) \to -I(x)$.
+:::
+
+::: lean thm:ldev-cramer
 :::
 
 This is **Cramér's theorem**. The proof has five steps. Write $r$ and $s$ for the least and the largest values of $X_1$ in the sense of the essential infimum and supremum: $\mathbb{P}(r \le X_1 \le s) = 1$, and $\mathbb{P}(X_1 \ge a) > 0$ for each $a < s$ and $\mathbb{P}(X_1 \le b) > 0$ for each $b > r$. They may be infinite. If $X_1$ is constant, then $S_n/n = m$ and $I$ is $0$ at $m$ and $\infty$ elsewhere, and both parts are direct. So let $r < s$.

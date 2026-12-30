@@ -1,0 +1,3 @@
+# The labels of figs/F11/f11-sipr-tables.py in Vietnamese.
+alt:
+  f11-sipr-tables: "Bốn bảng nhóm cỡ 4 nhân 4 trên một hàng, với tên các phần tử dọc theo cạnh trên và cạnh trái. T1 là phép cộng modulo 4 của 0, 1, 2, 3. T2 là phép nhân của 1, i, trừ 1, trừ i. T3 là phép nhân modulo 8 của 1, 3, 5, 7. T4 là nhóm bốn Klein trên e, a, b, c. Các ô được tô màu theo vị trí của phần tử ghi trong ô. T1 và T2 có cùng một mẫu màu, còn T3 và T4 có một mẫu màu thứ hai, với đơn vị dọc theo đường chéo."

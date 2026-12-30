@@ -1,7 +1,7 @@
 ---
 title: "Các hình chữ nhật dưới một đường cong"
 source: content/S24-precalculus/10-area-rectangles/01-are-rectangles.md
-source_hash: "a548b9f3"
+source_hash: "3e4ed818"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Vậy mỗi tổng $L_n$ và $R_n$ sai khác diện tích $A$ không quá lượ
 Bên trái, các mẩu mà tổng phải của $x^2$ trên $[0, 1]$ với sáu dải vượt tổng trái. Bên phải, cũng các mẩu ấy được trượt vào dải cuối cùng. Chúng lấp đầy một cột có độ rộng $\frac16$ và chiều cao $f(1) - f(0) = 1$.
 :::
 
-Khoảng cách co lại như $\frac1n$: gấp mười lần số dải thì khoảng cách nhỏ đi mười lần. Với $x^2$ trên $[0, 1]$, khoảng cách là $\frac1n$, như bảng đã cho thấy. Để có diện tích với sai số trong $0.001$ từ các tổng này, ta cần $n \ge 1000$. Một bảng tính cộng một nghìn số trong chớp mắt, nhưng làm bằng tay thì chậm. @sec:are-midpoint-trapezoid tìm ra những tổng tốt hơn nhiều.
+Khoảng cách co lại như $\frac1n$: gấp mười lần số dải thì khoảng cách nhỏ đi mười lần. Với $x^2$ trên $[0, 1]$, khoảng cách là $\frac1n$, như bảng đã cho thấy. Nếu chỉ dùng khoảng cách này, ta cần $n \ge 1000$ để chắc chắn có diện tích với sai số trong $0.001$. Một bảng tính cộng một nghìn số trong chớp mắt, nhưng làm bằng tay thì chậm. @sec:are-midpoint-trapezoid tìm ra những tổng tốt hơn nhiều.
 
 ::: pitfall pit:are-left-lower (Tổng trái không phải lúc nào cũng là tổng nhỏ hơn)
 Với một hàm đồng biến, tổng trái quá nhỏ và tổng phải quá lớn. Với một hàm nghịch biến thì ngược lại: các hình chữ nhật trái nhô lên trên đường cong. Còn với một hàm lúc lên lúc xuống, như $\sin x$ trên $[0, \pi]$, nói chung không tổng nào là một cận. Khi đó hãy cắt đoạn tại đỉnh hay đáy của đồ thị, và xét riêng từng phần, nơi hàm số đồng biến hay nghịch biến.

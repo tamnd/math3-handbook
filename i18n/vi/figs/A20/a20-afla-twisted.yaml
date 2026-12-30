@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-afla-twisted.py in Vietnamese.
+alt:
+  a20-afla-twisted: "Một lưới chấm với tọa độ ngang n từ -2 đến 3, là số mũ của t, và tọa độ dọc w, là trị riêng của ad H. Các cột có n chẵn có ba chấm tại w = 1, 0, -1, là phần bất động; các cột có n lẻ có năm chấm tại w = 2, 1, 0, -1, -2, là phần có sigma = -1. Chấm e_0 tại (0, 1) và chấm e_1 tại (1, -2) được tô màu nổi bật, với các mũi tên từ gốc tọa độ; chấm tại (1, 0), mang nhãn delta, là chấm rỗng và lớn hơn."

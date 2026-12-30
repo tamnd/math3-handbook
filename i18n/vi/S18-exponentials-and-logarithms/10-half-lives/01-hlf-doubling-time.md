@@ -1,12 +1,12 @@
 ---
 title: Thời gian nhân đôi
 source: content/S18-exponentials-and-logarithms/10-half-lives/01-hlf-doubling-time.md
-source_hash: "5e258218"
+source_hash: "f7b1724c"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong Chương 1 một đại lượng nhân đôi sau mỗi bước: các hạt gạo trên bàn cờ, hay một đám vi khuẩn nuôi cấy cứ 20 phút lại phân đôi. Phần lớn các đại lượng trong tự nhiên tăng theo một hệ số khác trong mỗi đơn vị thời gian, chẳng hạn 1,15 trong một giờ hay 1,05 trong một năm. Chúng vẫn nhân đôi, nhưng sau một khoảng thời gian mà ta phải tính. Ta chứng minh rằng khoảng thời gian này không phụ thuộc vào thời điểm bắt đầu.
+Trong Chương 1 một đại lượng nhân đôi sau mỗi bước: các hạt gạo trên bàn cờ, hay một đám vi khuẩn nuôi cấy cứ 20 phút lại phân đôi. Nhiều đại lượng tăng theo một hệ số cố định khác trong mỗi đơn vị thời gian, chẳng hạn 1,15 trong một giờ hay 1,05 trong một năm. Chúng vẫn nhân đôi, nhưng sau một khoảng thời gian mà ta phải tính. Ta chứng minh rằng khoảng thời gian này không phụ thuộc vào thời điểm bắt đầu.
 
 ## Cùng một khoảng thời gian từ mọi thời điểm bắt đầu
 
@@ -52,7 +52,7 @@ $$ Q(t) = a \cdot 2^{t/T} \qquad \text{với mọi số thực } t. $$
 Theo @thm:hlf-doubling, $b^T = 2$. Nâng cả hai vế lên lũy thừa $\frac1T$, và dùng quy tắc lũy thừa của một lũy thừa (@thm:rexp-laws): $b = \left(b^T\right)^{1/T} = 2^{1/T}$. Vậy $b^t = \left(2^{1/T}\right)^t = 2^{t/T}$, và $Q(t) = a \cdot 2^{t/T}$.
 :::
 
-Số mũ $\frac{t}{T}$ đếm số lần nhân đôi trong khoảng thời gian $t$. Trong 10 giờ, đám vi khuẩn của @ex:hlf-culture nhân đôi $\frac{10}{4.96} \approx 2.02$ lần, và tăng theo hệ số $2^{2.02} \approx 4.05$.
+Số mũ $\frac{t}{T}$ đếm số lần nhân đôi trong khoảng thời gian $t$. Trong 10 giờ, đám vi khuẩn của @ex:hlf-culture nhân đôi $\frac{10}{4.96} \approx 2.02$ lần, và tăng theo hệ số $2^{10/T} = 1.15^{10} \approx 4.05$.
 
 ## Thời gian nhân đôi từ hai lần đo
 

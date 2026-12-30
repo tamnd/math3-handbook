@@ -1,7 +1,7 @@
 ---
 title: "Công thức nhân Gauss"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/04-gmfn-multiplication.md
-source_hash: "28588592"
+source_hash: "1a3bdcba"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,21 +10,27 @@ reviewed_by: ""
 
 Công thức nhân đôi Legendre (@thm:gz-duplication) viết tích $\Gamma(z) \Gamma(z + \frac12)$ qua $\Gamma(2z)$. Gauss đã tìm ra công thức cho $m$ thừa số cách đều nhau. Định lý Bohr-Mollerup cho một chứng minh ngắn: ta viết ra một hàm thỏa mãn các giả thiết của định lý, và khi đó hàm này phải là $\Gamma$.
 
-::: theorem thm:gmfn-multiplication (Công thức nhân Gauss) {lean="none: Mathlib chỉ có trường hợp m = 2"}
+::: theorem thm:gmfn-multiplication (Công thức nhân Gauss)
 Cho $m \ge 1$ là một số nguyên, và cho $z \in \mathbb{C}$ sao cho $mz$ không thuộc $\{0, -1, -2, \dots\}$. Khi đó
 $$ \prod_{k=0}^{m-1} \Gamma \Big( z + \frac km \Big) = (2\pi)^{\frac{m-1}{2}} \, m^{\frac12 - mz} \, \Gamma(mz) . $$ {#eq:gmfn-multiplication}
+:::
+
+::: lean thm:gmfn-multiplication
 :::
 
 Đây là **công thức nhân Gauss**. Số $z + \frac km$ là một số nguyên $\le 0$ với một $k$ nào đó thỏa mãn $0 \le k < m$ khi và chỉ khi $mz$ là một số nguyên $\le 0$. Vậy định lý loại trừ đúng các cực điểm của các thừa số ở vế trái, và đó cũng là các cực điểm của vế phải.
 
 Chứng minh cần một hằng số, và ta tính hằng số này trước.
 
-::: lemma lem:gmfn-sine-product (Một tích các sin) {lean="none: Mathlib không có tích này"}
+::: lemma lem:gmfn-sine-product (Một tích các sin)
 Với mỗi số nguyên $m \ge 1$, $\displaystyle \prod_{k=1}^{m-1} \sin \frac{\pi k}{m} = \frac{m}{2^{m-1}}$.
 :::
 
 ::: proof
 Đặt $\omega = e^{2\pi i/m}$. Các nghiệm của $w^m - 1$ là $m$ số khác nhau $\omega^k$ với $0 \le k < m$. Ta chia $w^m - 1 = \prod_{k=0}^{m-1} (w - \omega^k)$ cho $w - 1$ và được $1 + w + \dots + w^{m-1} = \prod_{k=1}^{m-1} (w - \omega^k)$. Tại $w = 1$ đẳng thức này trở thành $m = \prod_{k=1}^{m-1} (1 - \omega^k)$. Vì $|1 - e^{i\theta}| = 2 |\sin \frac\theta2|$, môđun của thừa số thứ $k$ là $2 \sin \frac{\pi k}{m} > 0$.
+:::
+
+::: lean lem:gmfn-sine-product
 :::
 
 ::: proof (của @thm:gmfn-multiplication)
@@ -54,7 +60,7 @@ Lấy $m = 3$ và $z = 0.7$. Vế trái là $\Gamma(0.7) \, \Gamma(1.0333\ldots)
 
 Tích Wallis $\prod_{n \ge 1} \frac{4n^2}{4n^2 - 1} = \frac\pi2$ có các thừa số là các hàm hữu tỉ của $n$. Định lý tiếp theo tính được mọi tích thuộc loại này mà hội tụ tuyệt đối. Hàm $1/\Gamma$ là hàm nguyên, và các không điểm của nó là các điểm $0, -1, -2, \dots$. Tại các điểm này ta hiểu $1/\Gamma$ bằng 0.
 
-::: theorem thm:gmfn-rational-product (Tích của các hàm hữu tỉ) {lean="none: Mathlib không có phát biểu nào về các tích thuộc loại này"}
+::: theorem thm:gmfn-rational-product (Tích của các hàm hữu tỉ)
 Cho $a_1, \dots, a_r$ và $b_1, \dots, b_r$ là các số phức với $\sum_i a_i = \sum_i b_i$, và giả sử không có $b_i$ nào thuộc $\{0, -1, -2, \dots\}$. Khi đó
 $$ \prod_{n=0}^{\infty} \, \prod_{i=1}^{r} \frac{n + a_i}{n + b_i} = \prod_{i=1}^{r} \frac{\Gamma(b_i)}{\Gamma(a_i)} , $$ {#eq:gmfn-rational-product}
 và tích vô hạn theo $n$ hội tụ tuyệt đối.
@@ -66,6 +72,9 @@ và tích vô hạn theo $n$ hội tụ tuyệt đối.
 *Giá trị.* Với mỗi $w \in \mathbb{C}$, công thức giới hạn của Gauss (@eq:gz-gauss) cho
 $$ \frac{1}{N! \, N^w} \prod_{n=0}^{N} (n + w) \longrightarrow \frac{1}{\Gamma(w)} \qquad (N \to \infty) . $$ {#eq:gmfn-gauss-inverse}
 Nếu $w$ là một trong các điểm $0, -1, -2, \dots$, thì vế trái bằng 0 với $N \ge |w|$, và điều này phù hợp với vế phải. Ta lấy tích của các thương này với $w = a_1, \dots, a_r$ và chia cho tích ứng với $w = b_1, \dots, b_r$. Các giới hạn của mẫu số khác 0. Các giai thừa triệt tiêu, và các lũy thừa của $N$ cũng triệt tiêu, vì $N^{\sum a_i} = N^{\sum b_i}$. Phần còn lại là tích riêng của @eq:gmfn-rational-product, và giới hạn của nó là $\prod_i \Gamma(b_i)/\Gamma(a_i)$.
+:::
+
+::: lean thm:gmfn-rational-product
 :::
 
 Giả thiết về các tổng là cần thiết để giới hạn là một số khác 0. Nếu $s = \sum_i a_i - \sum_i b_i$, thì cùng chứng minh đó cho thấy rằng các tích riêng, chia cho $N^s$, tiến tới vế phải của @eq:gmfn-rational-product.

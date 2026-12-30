@@ -7,7 +7,7 @@ title: Summary
 - The solution set of $x < c$ or $x > c$ is a ray with an open dot at $c$. For $x \le c$ or $x \ge c$, the dot is closed.
 - Adding or taking away the same number on both sides keeps the sign. Multiplying or dividing both sides by a positive number keeps the sign.
 - Multiplying or dividing both sides by a negative number turns the sign round, because multiplying by $-1$ reflects the number line in $0$.
-- To solve a linear inequality, use the moves of an equation and turn the sign at each move by a negative number.
+- To solve a linear inequality, use the moves of an equation, and turn the sign each time you multiply or divide by a negative number.
 - Check one number inside the solution set and one number outside it. A check at the end number shows only if the dot is open or closed.
 - A double inequality $a < x \le b$ means $a < x$ and $x \le b$. Its solution set is a segment. Do each move to all three parts.
 - In a story, "at most" gives $\le$ and "at least" gives $\ge$. When the answer must be a whole number, round down for "at most" and round up for "at least".

@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-alc-subdirect.py in Vietnamese.
+alt:
+  a14-alc-subdirect: "Bốn cột chấm, có tiêu đề Z/2, Z/3, Z/5 và Z/7, với các số dư từ 0 đến p - 1 tính từ dưới lên. Một thang ở bên trái cho các số từ 0 đến 6, và các dấu chấm đi theo sau cột cuối cùng. Một đường có một màu nối các số dư của 4: 0, 1, 4, 4. Một đường có màu thứ hai nối các số dư của 9: 1, 0, 4, 2. Hai đường chỉ có chung một chấm ở cột của 5."

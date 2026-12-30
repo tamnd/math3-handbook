@@ -1,7 +1,7 @@
 ---
 title: "Tính toán"
 source: content/N20-geometric-measure-theory/09-federer-fleming/09-fefl-computing.md
-source_hash: "4b08fe60"
+source_hash: "c71d5b80"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Lấy một hình hộp trong $\mathbb{R}^{m+1}$ được cắt thành các hìn
 2. Hàm này tuyến tính từng khúc và bị chặn dưới, nên nó có cực tiểu tại một $y$ thực nào đó. Với $t \in [0, 1)$, gọi $y^t_s$ là số nguyên lớn nhất không quá $y_s + t$. Mỗi mặt nằm trong không quá hai hình lập phương, và khi nằm trong hai thì với dấu ngược nhau. Do đó $(c + Dy)_e = \pm (a - b)$, trong đó $a = y_s \pm c_e$ và $b = y_{s'}$, hoặc $b = 0$. Vì $c_e$ nguyên, $(c + Dy^t)_e = \pm (a^t - b^t)$. Với mọi $t$, hiệu này có cùng dấu hoặc bằng $0$, và trung bình của nó theo $t$ là $\pm (a - b)$. Vậy trung bình theo $t$ của các khối lượng của $c + Dy^t$ là khối lượng của $c + Dy$. Do đó một $y^t$ nào đó cũng tốt như $y$.
 :::
 
-Dạng $w$ là một dạng định cỡ trên lưới. Điều kiện $D^{\mathsf T} w = 0$ nói rằng nó đóng, và $|w_e| \le 1$ là đối khối lượng của nó. Trong phần 2, mỗi hàng của $D$ có không quá một phần tử $1$ và không quá một phần tử $-1$. Một ma trận như vậy là *hoàn toàn đơn modula* (totally unimodular): mỗi khối vuông có định thức $0$ hoặc $\pm 1$ (@exr:fefl-unimodular).
+Dạng $w$ là một dạng định cỡ trên lưới. Điều kiện $D^{\mathsf T} w = 0$ nói rằng nó đóng, và $|w_e| \le 1$ nói rằng đối khối lượng của nó không quá $1$. Trong phần 2, mỗi hàng của $D$ có không quá một phần tử $1$ và không quá một phần tử $-1$. Một ma trận như vậy là *hoàn toàn đơn modula* (totally unimodular): mỗi khối vuông có định thức $0$ hoặc $\pm 1$ (@exr:fefl-unimodular).
 
 ::: algorithm alg:fefl-lp (Khối lượng nhỏ nhất bằng một quy hoạch tuyến tính)
 Đầu vào: $D$ và một xích nguyên $c$. Đầu ra: một xích $c + Dy$ có khối lượng nhỏ nhất, và một dạng $w$ chứng minh điều đó.

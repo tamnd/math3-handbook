@@ -6,8 +6,11 @@ title: Paths of steepest descent
 
 Let $f$ and $g$ be holomorphic, and let $x > 0$ be large. How large is $\int_\Gamma g \, e^{xf} \, dz$ over a path $\Gamma$ in the plane? The modulus of $e^{xf}$ is $e^{x \operatorname{Re} f}$, so we need the highest point of $\operatorname{Re} f$ on the path. By Cauchy's theorem we may move the path, and we want this highest point as low as possible. If the path has to cross a mountain range, then it takes a pass.
 
-::: definition def:sdpt-saddle (Saddle point of a holomorphic function) {lean="none: Mathlib has no name for a zero of the derivative of a holomorphic function"}
+::: definition def:sdpt-saddle (Saddle point of a holomorphic function)
 Let $f$ be holomorphic and not constant on a region $D$. A **saddle point of a holomorphic function** $f$ is a point $z_0 \in D$ with $f'(z_0) = 0$. It is simple if $f''(z_0) \ne 0$.
+:::
+
+::: lean def:sdpt-saddle
 :::
 
 By the maximum principle $\operatorname{Re} f$ has no local maximum and no local minimum in $D$. So the surface of $\operatorname{Re} f$ over the plane has no peaks and no pits, and its horizontal points are passes. In real terms a simple saddle point of $f$ is a [[saddle-point|saddle point]] of the function $\operatorname{Re} f$ of two real variables.

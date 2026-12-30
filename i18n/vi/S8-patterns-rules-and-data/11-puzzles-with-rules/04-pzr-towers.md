@@ -1,7 +1,7 @@
 ---
 title: Tháp Hà Nội
 source: content/S8-patterns-rules-and-data/11-puzzles-with-rules/04-pzr-towers.md
-source_hash: "59f65a99"
+source_hash: "3ca739b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Mỗi đĩa mới đều làm theo cùng một cách. Chuyển các đĩa ở tr
 | Số lần chuyển | 1 | 3 | 7 | 15 | 31 | 63 |
 
 ::: proposition prop:pzr-moves (Số lần chuyển của tháp)
-Quy tắc bước là “nhân đôi rồi cộng 1”. Hãy cộng 1 vào mỗi số lần chuyển: bạn được 2, 4, 8, 16, 32 và 64, trong đó mỗi số gấp đôi số đứng trước nó. Vậy với $n$ đĩa, số lần chuyển là $2 \times 2 \times \dots \times 2 - 1$, với $n$ số 2.
+Quy tắc từ một số đến số tiếp theo là “nhân đôi rồi cộng 1”. Hãy cộng 1 vào mỗi số lần chuyển: bạn được 2, 4, 8, 16, 32 và 64, trong đó mỗi số gấp đôi số đứng trước nó. Vậy với $n$ đĩa, số lần chuyển là $2 \times 2 \times \dots \times 2 - 1$, với $n$ số 2.
 :::
 
 ::: example ex:pzr-ten (Mười đĩa)

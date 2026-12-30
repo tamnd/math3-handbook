@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S16-euclidean-geometry/08-circle-theorems/solutions.md
-source_hash: "05a2a167"
+source_hash: "df898fe4"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Theo @thm:cir-chord-perp, đường vuông góc kẻ từ $O$ cắt dây cung t�
 ::: solution exr:cir-tangent-numbers
 (a) Góc $\angle OAP$ là góc vuông (@thm:cir-tangent-radius), nên $PA^2 = 10^2 - 6^2 = 64$ và $PA = 8$.
 
-(b) Các góc của hình cánh diều $OAPB$ tại $A$ và $B$ là góc vuông, nên $\angle AOB = 360^\circ - 180^\circ - 74^\circ = 106^\circ$. @exr:cir-tangent-angle chứng minh quy tắc này.
+(b) Các góc của hình cánh diều $OAPB$ tại $A$ và $B$ là góc vuông, nên $\angle AOB = 360^\circ - 180^\circ - \angle APB \approx 180^\circ - 74^\circ = 106^\circ$. @exr:cir-tangent-angle chứng minh quy tắc này.
 :::
 
 ::: solution exr:cir-diameter-longest
@@ -175,5 +175,5 @@ Vậy ở bước 4 của chứng minh sai, $AC = AF + FC$ nhưng $AB = AE - EB$
 ::: solution exr:cir-power-line
 Điểm $P$ nằm trên đường thẳng $AB$ nhưng không nằm giữa $A$ và $B$, nên theo @lem:cir-inside nó nằm bên ngoài cả hai đường tròn. Gọi $PT_1$ và $PT_2$ là các đoạn tiếp tuyến đến hai đường tròn. Theo @prop:cir-tangent-secant, $PT_1^2 = PA \cdot PB$ và $PT_2^2 = PA \cdot PB$. Vậy $PT_1 = PT_2$.
 
-Cho một tiếp tuyến chung tiếp xúc với hai đường tròn tại $T_1$ và $T_2$, và cắt đường thẳng $AB$ tại $M$. Mỗi điểm của một tiếp tuyến khác tiếp điểm đều nằm bên ngoài đường tròn, nên theo @lem:cir-inside, $M$ không nằm giữa $A$ và $B$. Nếu $M$ trùng $A$ thì $A$ nằm trên cả hai tiếp tuyến, nên nó là tiếp điểm của mỗi tiếp tuyến, và $T_1 = T_2 = A$; ta bỏ qua trường hợp này. Vậy theo phần đầu, $MT_1 = MT_2$. Vì $T_1 \ne T_2$ nằm trên một đường thẳng đi qua $M$, và $M$ cách đều chúng, nên $M$ là trung điểm của $T_1 T_2$.
+Cho một tiếp tuyến chung tiếp xúc với hai đường tròn tại $T_1$ và $T_2$, và cắt đường thẳng $AB$ tại $M$. Mỗi điểm của một tiếp tuyến khác tiếp điểm đều nằm bên ngoài đường tròn, nên theo @lem:cir-inside, $M$ không nằm giữa $A$ và $B$. Nếu $M$ trùng $A$ thì $A$ nằm trên cả hai tiếp tuyến, nên nó là tiếp điểm của mỗi tiếp tuyến, và $T_1 = T_2 = A$. Điều này không thể xảy ra. Khi đó cả hai tâm nằm trên đường vuông góc với tiếp tuyến tại $A$ (@thm:cir-tangent-radius). Chúng cũng nằm trên đường trung trực của $AB$, là đường không đi qua $A$. Hai đường thẳng này khác nhau, nên chúng có nhiều nhất một điểm chung. Vậy hai đường tròn có cùng tâm và cùng đi qua $A$, nên chúng là cùng một đường tròn. Cũng như vậy, $M$ không trùng $B$. Vậy theo phần đầu, $MT_1 = MT_2$. Vì $T_1 \ne T_2$ nằm trên một đường thẳng đi qua $M$, và $M$ cách đều chúng, nên $M$ là trung điểm của $T_1 T_2$.
 :::

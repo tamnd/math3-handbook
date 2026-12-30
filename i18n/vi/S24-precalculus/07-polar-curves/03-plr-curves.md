@@ -1,7 +1,7 @@
 ---
 title: "Đường tròn, đường xoắn ốc và hình trái tim"
 source: content/S24-precalculus/07-polar-curves/03-plr-curves.md
-source_hash: "44efbba4"
+source_hash: "09ccd04f"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Vậy một đường cong trong tọa độ cực cũng là một đường con
 ::: example ex:plr-limacon (Một đường cong có vòng trong)
 Vẽ $r = 1 + 2\cos\theta$ với $0 \le \theta \le 2\pi$. Bảng giá trị là
 $$ \begin{array}{c|cccccccccc} \theta & 0 & \frac{\pi}{3} & \frac{\pi}{2} & \frac{2\pi}{3} & \frac{5\pi}{6} & \pi & \frac{7\pi}{6} & \frac{4\pi}{3} & \frac{3\pi}{2} & \frac{5\pi}{3} \\ \hline r & 3 & 2 & 1 & 0 & -0.73 & -1 & -0.73 & 0 & 1 & 2 \end{array} $$
-Với $\frac{2\pi}{3} < \theta < \frac{4\pi}{3}$, bán kính âm, nên các điểm này nằm trên các tia đối, hướng về bên phải. Tại $\theta = \pi$, tên $(-1, \pi)$ cho điểm Descartes $(1, 0)$. Vậy trong khi $\theta$ chạy qua nửa bên trái của các hướng, điểm vẽ nên một vòng nhỏ ở bên phải, nằm trong vòng lớn. @fig:plr-limacon vẽ đường cong này, gọi là đường ốc sên (limaçon), từ tiếng Pháp chỉ con ốc sên.
+Với $\frac{2\pi}{3} < \theta < \frac{4\pi}{3}$, bán kính âm, nên các điểm này nằm trên các tia đối, hướng về bên phải. Tại $\theta = \pi$, tên $(-1, \pi)$ cho điểm Descartes $(1, 0)$. Vậy trong khi $\theta$ chạy qua các hướng về bên trái này, điểm vẽ nên một vòng nhỏ ở bên phải, nằm trong vòng lớn. @fig:plr-limacon vẽ đường cong này, gọi là đường ốc sên (limaçon), từ tiếng Pháp chỉ con ốc sên.
 :::
 
 ::: figure fig:plr-limacon {fig=s24-plr-limacon width=0.45}

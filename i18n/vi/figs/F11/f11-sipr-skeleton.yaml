@@ -1,0 +1,5 @@
+# The labels of figs/F11/f11-sipr-skeleton.py in Vietnamese.
+'$\mathrm{exch}$': '$\mathrm{exch}$'
+'$\mathrm{ua}(\mathrm{exch})$': '$\mathrm{ua}(\mathrm{exch})$'
+alt:
+  f11-sipr-skeleton: "Hai khung được tô bóng. Khung bên trái, có nhãn F, chứa các số 0, 1, 2, 3 xếp thành một cột; một vòng liền nét có nhãn exch đi từ 2 trở lại 2. Khung bên phải, có nhãn FinSet, chứa Fin(0), Fin(1), Fin(2), Fin(3) xếp thành một cột; một vòng nét đứt có nhãn ua của exch đi từ Fin(2) trở lại Fin(2). Một mũi tên có nhãn J đi từ khung bên trái tới khung bên phải."

@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:zkpf-commitments
-1. Since $m' = 5$ is the message itself, $r' = 77$ opens it. The element $h$ has order $q$, so $h^{r'} = C g^{-5}$ fixes $r'$ modulo $q$, and no other $r'$ works.
+1. Since $m' = 5$ is the message itself, $r' = 77$ opens it. The element $h$ has order $q$, so $h^{r'} = c g^{-5}$ fixes $r'$ modulo $q$, and no other $r'$ works.
 2. Hiding fails. The box is $g^m h^r = g^m$, which does not depend on $r$. An adversary computes $g^{m_0}$ and compares it with the box, and finds $b$ with probability 1.
 3. Two openings to both bits put $\rho = G(s) \oplus G(s')$. There are at most $2^{2n}$ such strings. Among $2^{3n}$ values of $\rho$ they have probability at most $2^{-n}$. With $2n$ bits the bound would be $2^{2n}/2^{2n} = 1$, which says nothing.
 :::

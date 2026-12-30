@@ -37,6 +37,9 @@ By @lem:clt-exp-limit with $c_n = -t^2/2$, $(1 - t^2/(2n))^n \to e^{-t^2/2}$. So
 The normal distribution function $\Phi$ is continuous, so by @prop:wconv-cdf, $\mathbb{P}(Z_n \le x) \to \Phi(x)$ for every $x$. By Pólya's theorem (@prop:clt-polya), the convergence is uniform.
 :::
 
+::: lean thm:chf-clt
+:::
+
 The proof needs only the second moment. The moment generating function proof of P1 needed $M$ to be finite near $0$, and that fails, for example, for the law with the density $c/(1 + \lvert x \rvert^5)$, which has a finite variance. The steps need not have the same law: the next chapter proves Lindeberg's theorem with the same tools, using the full bound of @cor:chf-second-order.
 
 ## The Poisson limit
@@ -51,6 +54,9 @@ Let $X_n$ be binomial($n$, $p_n$) with $n p_n \to \lambda > 0$. Then $X_n \Right
 Fix $t$, and let $w_n = p_n (e^{it} - 1)$, so $\lvert w_n \rvert \le 2 p_n$. The characteristic function of $X_n$ is $(1 + w_n)^n$, by @prop:chf-table. Here $1 + w_n = 1 - p_n + p_n e^{it}$ has the modulus at most $1$, and so does $e^{w_n}$, since $\lvert e^{w_n} \rvert = e^{p_n(\cos t - 1)}$. By @lem:chf-power-gap,
 $$ \big\lvert (1 + w_n)^n - e^{n w_n} \big\rvert \le n \lvert e^{w_n} - 1 - w_n \rvert \le n \lvert w_n \rvert^2 \le 4 n p_n^2 \to 0 . $$
 The middle step uses $\lvert e^w - 1 - w \rvert \le \lvert w \rvert^2 \sum_{k \ge 2} 1/k! \le \lvert w \rvert^2$ for $\lvert w \rvert \le 1$, which holds for large $n$ since $p_n \to 0$. Also $e^{n w_n} = e^{n p_n (e^{it} - 1)} \to e^{\lambda(e^{it} - 1)}$. So the characteristic functions converge to that of the Poisson law, and @thm:chf-levy-continuity finishes the proof.
+:::
+
+::: lean prop:chf-poisson-limit
 :::
 
 ::: example ex:chf-poisson-numbers (Binomial against Poisson)

@@ -1,7 +1,7 @@
 ---
 title: Định lý hội tụ Doob
 source: content/P3-probability-theory/11-martingale-convergence/03-mconv-doob.md
-source_hash: "ee9e2605"
+source_hash: "9dcdeab7"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ $$ \mathbb{E}[X_n^-] = \mathbb{E}[X_n^+] - \mathbb{E}[X_n] \le K - \mathbb{E}[X_
 và bổ đề Fatou cho $\mathbb{E}[X_\infty^-] \le K - \mathbb{E}[X_0]$. Vậy $\mathbb{E}\lvert X_\infty \rvert < \infty$, và nói riêng $X_\infty$ hữu hạn hầu chắc chắn.
 :::
 
+::: lean thm:mconv-doob
+:::
+
 Đây là **định lý hội tụ martingale**. Cùng phép tính đó cho thấy $\sup_n \mathbb{E}[X_n^+] < \infty$ đúng khi $\sup_n \mathbb{E}\lvert X_n \rvert < \infty$, nên điều kiện nói rằng martingale dưới bị chặn trong $L^1$. Với một martingale trên, hãy áp dụng định lý cho $-X$.
 
 ::: proposition prop:mconv-supermartingale (Các martingale trên không âm hội tụ)
@@ -32,11 +35,14 @@ Cho $(X_n)$ là một martingale trên với $X_n \ge 0$ với mỗi $n$. Khi đ
 $(-X_n)$ là một martingale dưới với $(-X_n)^+ = 0$, nên @thm:mconv-doob áp dụng được. Theo bổ đề Fatou, $\mathbb{E}[X_\infty] \le \liminf_n \mathbb{E}[X_n] \le \mathbb{E}[X_0]$.
 :::
 
+::: lean prop:mconv-supermartingale
+:::
+
 ## Ba ví dụ
 
 Định lý cho hội tụ hầu chắc chắn và không hơn. Ví dụ thứ nhất cho thấy các kỳ vọng không nhất thiết hội tụ.
 
-::: proposition prop:mconv-not-l1 (Một martingale không hội tụ theo trung bình)
+::: proposition prop:mconv-not-l1 (Một martingale không hội tụ theo trung bình) {lean="none: thư viện này chưa chứng minh rằng bước ngẫu nhiên công bằng hầu chắc chắn đến được 1"}
 Cho $S_n$ là bước ngẫu nhiên công bằng xuất phát từ $0$, cho $\tau = \min\{n : S_n = 1\}$ và $X_n = S_{\tau \wedge n}$. Khi đó $\tau < \infty$ và $X_n \to 1$ hầu chắc chắn, trong khi $\mathbb{E}[X_n] = 0$ với mỗi $n$. Vậy $X_n$ không hội tụ trong $L^1$.
 :::
 
@@ -50,7 +56,7 @@ Chứng minh lại cho thấy $\tau < \infty$, mà không cần tính toán gì.
 Bước ngẫu nhiên công bằng bị dừng tại $1$, từ hạt giống numpy $5$. (a) Hai mươi quỹ đạo bị dừng cho tới $n = 400$. Phần lớn đạt tới $1$ sớm, và một số ít lang thang rất xa bên dưới. (b) Với $10\,000$ bước ngẫu nhiên, tỉ lệ đã dừng tính tới thời điểm $n$ (đường cong đi lên) và trung bình của $X_n$ (nằm ngang tại $0$).
 :::
 
-::: proposition prop:mconv-polya (Giới hạn của bình Pólya)
+::: proposition prop:mconv-polya (Giới hạn của bình Pólya) {lean="none: thư viện này chưa định nghĩa mô hình bình Pólya"}
 Trong bình Pólya bắt đầu với $r$ bi đỏ và $b$ bi xanh, $M_n \to M_\infty$ hầu chắc chắn, và $M_\infty$ có mật độ beta $\beta_{r,b}$ của @eq:mconv-mixture. Với $r = b = 1$, giới hạn có phân phối đều trên $[0, 1]$.
 :::
 
@@ -60,7 +66,7 @@ $(M_n)$ là một martingale với giá trị trong $[0, 1]$, nên nó hội t�
 
 Ví dụ thứ ba là quá trình phân nhánh của P1 (@def:branching-process), với phân phối số con $(p_k)$ có trung bình $m \in (0, \infty)$.
 
-::: proposition prop:mconv-branching (Quá trình phân nhánh)
+::: proposition prop:mconv-branching (Quá trình phân nhánh) {lean="none: thư viện này chưa định nghĩa quá trình phân nhánh"}
 Cho $(Z_n)$ là một quá trình phân nhánh có số con trung bình $m \in (0, \infty)$, và $\mathcal{F}_n = \sigma(Z_0, \ldots, Z_n)$.
 
 1. $W_n = Z_n / m^n$ là một martingale không âm, nên $W_n \to W$ hầu chắc chắn.

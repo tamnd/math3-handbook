@@ -1,12 +1,12 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/D6-algebraic-combinatorics/99-back/02-d6-where-next.md
-source_hash: "5829387a"
+source_hash: "382df323"
 translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ bạn có thể đếm các bảng Young, tính toán với các hàm đối xứng trong năm cơ sở, và đưa một câu hỏi về các đặc trưng của $S_n$ hoặc của $\mathrm{GL}_m(\mathbb{C})$ về một câu hỏi về các ô. Bạn có thể chèn, trượt và nhân các bảng Young, và bạn có thể chứng minh quy tắc Littlewood-Richardson. Những kỹ năng này mở ra nhiều con đường. Chúng tôi nêu tên các cuốn sách mà không đặt liên kết. A11, A17, A31 và G25 đã có trong kế hoạch nhưng chưa có văn bản trong ấn bản này. Không chứng minh nào trong cuốn sách này dùng đến các cuốn ấy.
+Bây giờ bạn có thể đếm các bảng Young, tính toán với các hàm đối xứng trong năm cơ sở, và đưa một câu hỏi về các đặc trưng của $S_n$ hoặc của $\mathrm{GL}_m(\mathbb{C})$ về một câu hỏi về các ô. Bạn có thể chèn, trượt và nhân các bảng Young, và bạn có thể chứng minh quy tắc Littlewood-Richardson. Những kỹ năng này mở ra nhiều con đường. Chúng tôi nêu tên các cuốn sách mà không đặt liên kết. A11, A17 và A31 đã có trong kế hoạch nhưng chưa có văn bản trong ấn bản này. Không chứng minh nào trong cuốn sách này dùng đến các cuốn ấy.
 
 ## A17 Giải tích ma trận
 
@@ -14,7 +14,7 @@ Lấy hai ma trận Hermite mà bạn biết các giá trị riêng. Những dã
 
 ## A9 Đại số Lie, A11 Nhóm đại số và G12 Nhóm Lie
 
-Chương 10 nghiên cứu nhóm $\mathrm{GL}_m(\mathbb{C})$ qua nhóm $S_n$ giao hoán với nó. Các nhóm cổ điển khác, trực giao và symplectic, cần đến trọng và nghiệm. A9 phân loại các môđun hữu hạn chiều của một đại số Lie nửa đơn theo trọng cao nhất. G12 làm điều tương tự cho các nhóm compact và chứng minh công thức đặc trưng Weyl. Thương của hai định thức trong Mục 4.4 là trường hợp nhóm unita của công thức này. A11 nghiên cứu chính các nhóm đại số.
+Chương 10 nghiên cứu nhóm $\mathrm{GL}_m(\mathbb{C})$ qua nhóm $S_n$, có tác động giao hoán với tác động của nó. Các nhóm cổ điển khác, trực giao và symplectic, cần đến trọng và nghiệm. A9 phân loại các môđun hữu hạn chiều của một đại số Lie nửa đơn theo trọng cao nhất. G12 làm điều tương tự cho các nhóm compact và chứng minh công thức đặc trưng Weyl. Thương của hai định thức trong Mục 4.4 là trường hợp nhóm unita của công thức này. A11 nghiên cứu chính các nhóm đại số.
 
 ## A31 Nhóm lượng tử
 
@@ -38,7 +38,7 @@ Dàn Young của Chương 1 và các tập sắp thứ tự có gán nhãn của
 
 ## D14 Độ phức tạp tính toán
 
-Các Mục 8.7, 9.7 và 12.8 phát biểu rằng một số câu hỏi về các con số của cuốn sách này là khó: một con số có dương hay không, có bằng không hay không, và giá trị của nó là bao nhiêu. D14 nêu ý nghĩa chính xác của các phát biểu ấy, với các lớp bài toán đếm và các bài toán đầy đủ của chúng.
+Các Mục 8.7, 9.7 và 12.8 phát biểu rằng một số câu hỏi về các con số của cuốn sách này là khó: một con số có dương hay không, có bằng $0$ hay không, và giá trị của nó là bao nhiêu. D14 nêu ý nghĩa chính xác của các phát biểu ấy, với các lớp bài toán đếm và các bài toán đầy đủ của chúng.
 
 ## Các sách khác
 
