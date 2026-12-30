@@ -20,7 +20,7 @@ Part 3 is the test that we use most: to check a guess, compute $x^{\mathsf T} A$
 A strategy $x \in \Delta_m$ is an **equalizing strategy** of player 1 if all entries of $x^{\mathsf T} A$ are equal. A strategy $y \in \Delta_n$ is equalizing for player 2 if all entries of $A y$ are equal.
 :::
 
-If both players have equalizing strategies, part 3 shows that they are optimal and that the common entry is the value. In hide and seek with the find probabilities $d_1, \dots, d_m > 0$, the strategy with $x_i$ proportional to $1/d_i$ is equalizing for both players, with every entry equal to $1 / \sum_k (1/d_k)$. This proves the claims of @sec:zsum-opening. An equalizing strategy of one player alone need not be optimal: with the rows $(1, 0)$, $(0, 1)$ and $(0, 0)$, the third row is equalizing with the payoff $0$, while the value is $\frac12$.
+If both players have equalizing strategies, part 3 shows that they are optimal and that the common entry is the value. In hide and seek with the find probabilities $d_1, \dots, d_m > 0$, the strategy with $x_i$ proportional to $1/d_i$ is equalizing for both players, with every entry equal to $1 / \sum_k (1/d_k)$. This proves the claims of @sec:zsum-opening. An equalizing strategy of only one player need not be optimal: with the rows $(1, 0)$, $(0, 1)$ and $(0, 0)$, the third row is equalizing with the payoff $0$, while the value is $\frac12$.
 
 ::: proposition prop:zsum-symmetric (Symmetric games) {lean="none: no Lean tie is planned"}
 Let $A$ be a square matrix with $A^{\mathsf T} = -A$. Then $\mathrm{val}(A) = 0$, and the two players have the same optimal strategies.

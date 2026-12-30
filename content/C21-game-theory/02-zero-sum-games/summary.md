@@ -15,9 +15,9 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\underline{v}$, $\overline{v}$ | the lower and the upper value of a zero-sum game | @sec:zsum-saddle |
-| $X^*$, $Y^*$ | the optimal strategies of player 1 and of player 2 | @sec:zsum-saddle |
+| $X^*$ | the optimal strategies of player 1; $Y^*$ is the set for player 2 | @sec:zsum-saddle |
 | $\mathrm{val}(A)$ | the value of the mixed game of the matrix $A$ | @sec:zsum-minimax |
 | $U(\mu, \nu)$, $G_\mu$, $H_\nu$ | the payoff of two laws on $[0, 1]$, and what one law gets against pure strategies | @sec:zsum-square |
 | $\omega$, $A_k$ | the modulus of continuity of $u$, and the grid game of fineness $k$ | @sec:zsum-square |
 | $\Psi$, $w^*$ | the Shapley operator and its fixed point | @sec:zsum-stochastic |
-| $x(t)$, $y(t)$, $f_A(t)$ | the empirical mixtures of fictitious play after $t$ steps, and their gap | @sec:zsum-next |
+| $f_A(t)$ | the gap of the empirical mixtures $x(t)$ and $y(t)$ of fictitious play after $t$ steps | @sec:zsum-next |

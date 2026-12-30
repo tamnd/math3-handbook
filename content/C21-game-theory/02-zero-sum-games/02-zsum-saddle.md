@@ -5,7 +5,7 @@ title: Values and saddle points
 We start with games of any kind, finite or infinite, because the later sections need this generality.
 
 ::: definition def:zsum-zero-sum-game (Zero-sum game) {lean="none: no Lean tie is planned"}
-A **zero-sum game** of two players is a triple $(X, Y, u)$ of two nonempty sets $X$ and $Y$ and a function $u \colon X \times Y \to \mathbb{R}$. Player 1 chooses $x \in X$, player 2 chooses $y \in Y$ at the same time, and player 2 pays $u(x, y)$ to player 1. The **mixed game** of an $m \times n$ matrix $A$ is the zero-sum game $(\Delta_m, \Delta_n, u)$ with $u(x, y) = x^{\mathsf T} A y$.
+A **zero-sum game** of two players is a triple $(X, Y, u)$ of two nonempty sets $X$ and $Y$ and a function $u \colon X \times Y \to \mathbb{R}$. Player 1 chooses $x \in X$, player 2 chooses $y \in Y$ at the same time, and player 2 pays $u(x, y)$ to player 1. The *mixed game* of an $m \times n$ matrix $A$ is the zero-sum game $(\Delta_m, \Delta_n, u)$ with $u(x, y) = x^{\mathsf T} A y$.
 :::
 
 So player 1 wants $u$ large and player 2 wants $u$ small. A finite game in which the payoffs add to zero is a bimatrix game $(A, -A)$, and its mixed extension is the mixed game of $A$. The matrix games of @def:lpsx-matrix-game are mixed games in this sense, but C4 writes $P$ for the matrix, $y \in \Delta_m$ for the row player and $x \in \Delta_n$ for the column player. We write $A$, $x$ for the row player and $y$ for the column player, and we change to the C4 letters only when we quote C4.

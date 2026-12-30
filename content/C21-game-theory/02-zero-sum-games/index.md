@@ -5,10 +5,10 @@ title: "Zero-sum games and the minimax theorem"
 A robber hides in one of three boxes, and a guard searches one box. The guard finds the robber only if she searches the right box, and even then a hard box hides him well. Where should each of them go? @fig:zsum-opening shows the game and its answer. In a zero-sum game the gain of one player is the loss of the other, so neither player can trust the other, and each must plan for the worst case.
 
 ::: figure fig:zsum-opening {fig=c21-zsum-opening width=0.9}
-Hide and seek with three boxes. A search of box $i$ finds a robber in it with the probability $d_i$. The bars show the optimal strategy, which is the same for both players: box $i$ gets a probability proportional to $1/d_i$. Against it, every choice of the other player gives the same probability $\frac16$ of a find.
+Hide and seek with three boxes. A search of box $i$ finds a robber in it with the probability $d_i$. The accent bars show the optimal strategy $y$, which is the same for both players: box $i$ gets a probability proportional to $1/d_i$. The gray bars show $d_i y_i$, the probability that a search of box $i$ finds the robber. It is $\frac16$ for every box, so every choice of the other player gives the same probability $\frac16$ of a find.
 :::
 
-The main result is the minimax theorem. When the players may use random choices, that is [[matrix-game|mixed strategies]], the best result that the guard can guarantee is equal to the best result that the robber can guarantee, and both players have strategies that attain it. We prove the theorem by separation, solve small games by hand, and then extend it in three directions: to concave-convex functions on convex sets (Sion's theorem), to continuous games on the square, and to games that move among states (stochastic games).
+The main result is the minimax theorem. When the players may use random choices, that is [[matrix-game|mixed strategies]], the guard and the robber can guarantee the same best result, and both players have strategies that attain it. We prove the theorem by separation and solve small games by hand. Then we extend it in three directions: to concave-convex functions on convex sets (Sion's theorem), to continuous games on the square, and to games that move among states (stochastic games).
 
 ## Goals
 
