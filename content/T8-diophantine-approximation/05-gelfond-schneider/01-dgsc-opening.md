@@ -4,7 +4,7 @@ title: Hilbert's seventh problem
 
 Is the number $2^{\sqrt2} = 2.66514\ldots$ algebraic? The function $2^x$ has algebraic values at all fractions. At $x = p/q$ the value is a root of $y^q - 2^p$. The point $\sqrt2$ is algebraic too, but no polynomial for $2^{\sqrt2}$ comes to mind. @fig:dgsc-power shows the graph.
 
-In 1900 Hilbert put this question on his list of problems. **Hilbert's seventh problem** asks for a proof that $\alpha^\beta$ is transcendental, or at least irrational, if $\alpha$ is algebraic and $\beta$ is algebraic and irrational. He named $2^{\sqrt2}$ and $e^\pi$ as examples [@hilbert1902b]. It is told that he still thought it harder than the Riemann hypothesis in a lecture of about 1920 [@reid1970]. The order was different: $2^{\sqrt2}$ was settled in 1930 and the general case in 1934.
+In 1900 Hilbert put this question on his list of problems. **Hilbert's seventh problem** asks for a proof that $\alpha^\beta$ is transcendental, or at least irrational, if $\alpha \neq 0, 1$ is algebraic and $\beta$ is algebraic and irrational. He named $2^{\sqrt2}$ and $e^\pi$ as examples [@hilbert1902b]. It is told that he still thought it harder than the Riemann hypothesis in a lecture of about 1920 [@reid1970]. The order was different: $2^{\sqrt2}$ was settled in 1930 and the general case in 1934.
 
 ## The theorem
 

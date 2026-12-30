@@ -50,7 +50,7 @@ $$ n^{C' n^{3/2}} \cdot 2^{(1/4 - \eta) n^2} = 2^{(1/4 - \eta) n^2 + o(n^2)} $$
 graphs. There are at least $2^{\lfloor n^2/4 \rfloor}$ triangle-free graphs on $[n]$. So the part of them that lies in containers with few edges is at most $2^{-\eta n^2 + o(n^2)}$, and this tends to 0. All others are $\varepsilon n^2$-near to bipartite.
 :::
 
-The proof used that the containers have few triangles, and not only few edges. A container is not triangle-free, so the stability theorem for triangle-free graphs would not be enough. @lem:tstb-far allows a few triangles. Its proof counts, so the numbers in @eq:hcon-near are explicit.
+The proof used that the containers have few triangles, and not only few edges. A container need not be triangle-free, so the stability theorem for triangle-free graphs would not be enough. @lem:tstb-far allows a few triangles. Its proof counts, so the numbers in @eq:hcon-near are explicit.
 
 More is true: almost all triangle-free graphs are bipartite. P. Erdős, D. Kleitman and B. Rothschild proved this in 1976 (see [@baloghmorris2018]). In the table of @sec:hcon-opening the part of the bipartite graphs falls from 1 to 0.77. By their theorem it tends to 1 in the end. So small cases can mislead.
 
