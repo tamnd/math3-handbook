@@ -28,7 +28,7 @@ thỏa mãn $x \equiv r_i \pmod{m_i}$ với mỗi $i$. Mọi nghiệm đều đ�
 :::
 
 ::: proof
-Cố định $i$. Với $j \ne i$, $m_i$ chia hết $M/m_j$, nên $e_j \equiv 0 \pmod{m_i}$. Do đó $x \equiv r_i e_i \equiv r_i \pmod{m_i}$. Nếu $y$ là một nghiệm khác, mỗi $m_i$ chia hết $y - x$, và vì các $m_i$ nguyên tố cùng nhau từng đôi một, $M$ cũng chia hết $y - x$ (@cor:pc-crt-many). Cuối cùng, $M/m_i$ nguyên tố cùng nhau với $m_i$, nên theo Bézout có $t_i$ với $t_i (M/m_i) \equiv 1 \pmod{m_i}$ (@thm:bezout). Đặt $e_i = t_i M/m_i$.
+Cố định $i$. Với $j \ne i$, $m_i$ chia hết $M/m_j$, nên $e_j \equiv 0 \pmod{m_i}$. Do đó $x \equiv r_i e_i \equiv r_i \pmod{m_i}$. Nếu $y$ là một nghiệm khác, mỗi $m_i$ chia hết $y - x$, và vì các $m_i$ nguyên tố cùng nhau từng đôi một, $M$ cũng chia hết hiệu này (@cor:pc-crt-many). Cuối cùng, $M/m_i$ nguyên tố cùng nhau với $m_i$, nên theo Bézout có $t_i$ với $t_i (M/m_i) \equiv 1 \pmod{m_i}$ (@thm:bezout). Đặt $e_i = t_i M/m_i$.
 :::
 
 Với Sunzi, $M = 105$ và $M/m_i = 35, 21, 15$. Các thừa số là $t_1 = 2$, vì $2 \cdot 35 = 70 \equiv 1 \pmod 3$, và $t_2 = t_3 = 1$, vì $21 \equiv 1 \pmod 5$ và $15 \equiv 1 \pmod 7$. Đây là dạng tổng quát của [[chinese-remainder-theorem|định lý phần dư Trung Hoa]] trong F1 (@thm:chinese-remainder), nơi @ex:pc-sunzi giải cùng bài toán này theo một con đường khác.
