@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/summary.md
-source_hash: "97ef0f7e"
+source_hash: "f8630eab"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,8 +11,8 @@ reviewed_by: ""
 - Với $d = t\,\frac{d}{dt}$, $\hat{\mathfrak{g}} = \hat L \oplus \mathbb{C}d$ là $\mathfrak{g}(A)$ với ma trận $X_\ell^{(1)}$, trong đó $e_0 = tE_0$, $f_0 = t^{-1}F_0$ và $\alpha_0^\vee = K - \theta^\vee$ (@thm:afla-realization).
 - Các nghiệm là các $\alpha + n\delta$ có bội $1$ và các $n\delta$ ($n \ne 0$) có bội $\ell$ (@prop:afla-roots). Dạng trên các vòng là dạng bất biến chuẩn hóa, và $K$ là phần tử tâm chính tắc (@prop:afla-form).
 - Các trọng cơ bản có $\langle \Lambda_i, d \rangle = 0$. Modulo $\mathbb{C}\delta$, $P_+$ là tập các $\sum m_i\Lambda_i$ với $m_i \in \mathbb{Z}_{\ge 0}$, và $\rho = \dot\rho + h^\vee\Lambda_0$ (@prop:afla-weights).
-- Các điểm bất động của $\sigma(x) = -Jx^TJ$ trên $L\mathfrak{sl}_3$, cùng với đối chu trình $\tfrac12\psi$ và $d$, thể hiện $A_2^{(2)}$ (@prop:afla-a22). Các đại số xoắn còn lại đến từ các tự đẳng cấu đồ thị (@thm:afla-twisted, chỉ phát biểu).
-- Các môđun lấy giá trị $V(a)$ và các tích tensor của chúng tại các điểm khác nhau là bất khả quy (@prop:afla-evaluation). Trên mỗi môđun bất khả quy hữu hạn chiều, $K$ tác động bằng $0$ (@prop:afla-k-zero).
+- Các điểm bất động của $\sigma(x) = -Jx^TJ$ trên $L\mathfrak{sl}_3$, cùng với đối chu trình $\tfrac12\psi$ và $d$, thể hiện $A_2^{(2)}$ (@prop:afla-a22). Các đại số xoắn còn lại đến từ các tự đẳng cấu sơ đồ (@thm:afla-twisted, chỉ phát biểu).
+- Các môđun lấy giá trị $V(a)$ và các tích tensor của chúng tại các điểm phân biệt là bất khả quy (@prop:afla-evaluation). Trên mỗi môđun bất khả quy hữu hạn chiều, $K$ tác động bằng $0$ (@prop:afla-k-zero).
 
 ## Ký hiệu
 

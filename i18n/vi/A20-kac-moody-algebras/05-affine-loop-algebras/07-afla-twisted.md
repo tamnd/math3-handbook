@@ -1,12 +1,12 @@
 ---
 title: "Một đại số vòng xoắn"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/07-afla-twisted.md
-source_hash: "56ec81f7"
+source_hash: "52e7de58"
 translator: agent
 reviewed_by: ""
 ---
 
-Một tự đẳng cấu cấp $2$ của $\mathfrak{sl}_3$ cắt ra một đại số con của đại số vòng. Cùng với mở rộng tâm của nó, đại số con này thể hiện $A_2^{(2)}$, ma trận afin nhỏ nhất không thuộc loại không xoắn.
+Một tự đẳng cấu cấp $2$ của $\mathfrak{sl}_3$ cắt ra một đại số con của đại số vòng. Cùng với mở rộng tâm của nó, đại số con này thể hiện $A_2^{(2)}$, ma trận afin nhỏ nhất không phải là ma trận không xoắn.
 
 Các ma trận kiểu $X^{(1)}$ không vét hết danh sách afin của Chương 1. Với các ma trận còn lại, người ta dùng các điểm bất động của một tự đẳng cấu có cấp hữu hạn. Ta làm đầy đủ trường hợp nhỏ nhất.
 
@@ -21,7 +21,7 @@ Nó là tập các điểm bất động của tự đẳng cấu $\tau(t^n x) =
 
 Cho $J$ là ma trận cỡ $3$ có $1$ trên đường chéo phụ và $0$ ở các vị trí khác, và cho $E_{ij}$ là các đơn vị ma trận. Đặt
 $$ \sigma(x) = -J x^T J, \qquad \sigma(E_{ij}) = -E_{4-j,\,4-i} . $$
-Ánh xạ $x \mapsto -x^T$ là một tự đẳng cấu của $\mathfrak{sl}_3$, và $x \mapsto JxJ$ cũng vậy, vì $J^2 = 1$. Vậy $\sigma$ là một tự đẳng cấu, và $\sigma^2 = 1$. Nó gửi các phần tử sinh $E_{12}, -E_{23}$ tới $-E_{23}, E_{12}$, nên nó hoán đổi hai đỉnh của sơ đồ. Nó giữ nguyên dạng vết: $\operatorname{tr}(\sigma(x)\sigma(y)) = \operatorname{tr}(x^T y^T) = \operatorname{tr}(xy)$.
+Ánh xạ $x \mapsto -x^T$ là một tự đẳng cấu của $\mathfrak{sl}_3$, và $x \mapsto JxJ$ cũng vậy, vì $J^2 = 1$. Vậy $\sigma$ là một tự đẳng cấu, và $\sigma^2 = 1$. Nó gửi các phần tử sinh $E_{12}, -E_{23}$ đến $-E_{23}, E_{12}$, nên nó hoán đổi hai đỉnh của sơ đồ. Nó giữ nguyên dạng vết: $\operatorname{tr}(\sigma(x)\sigma(y)) = \operatorname{tr}(x^T y^T) = \operatorname{tr}(xy)$.
 
 ::: example ex:afla-a22-parts (Hai phần)
 Phần bất động $\mathfrak{g}_0$ có cơ sở
@@ -42,7 +42,7 @@ $$ \begin{aligned} e_0 = X, \quad f_0 = 2Y, \quad e_1 = tE_{31}, \quad f_1 = t^{
 Cho $\alpha_0, \alpha_1, \delta \in \mathfrak{h}^*$ có các giá trị $(1, 0, 0)$, $(-2, 0, 1)$, $(0, 0, 1)$ tại $(H, K, d)$.
 
 ::: proposition prop:afla-a22 (Một thể hiện của $A_2^{(2)}$) {lean="none: planned for Math3/A20/Ch05Loop.lean, which is not written yet"}
-Cho $A = \left(\begin{smallmatrix} 2 & -4 \\ -1 & 2 \end{smallmatrix}\right)$, ma trận của $A_2^{(2)}$ trong @sec:gcmx-classification. Khi đó $(\mathfrak{h}, \{\alpha_0, \alpha_1\}, \{\alpha_0^\vee, \alpha_1^\vee\})$ là một thể hiện của $A$, và ánh xạ đồng nhất trên $\mathfrak{h}$ và gửi $e_i, f_i$ tới $e_i, f_i$ là một đẳng cấu $\mathfrak{g}(A) \to \hat{\mathfrak{g}}^\sigma$. Hơn nữa:
+Cho $A = \left(\begin{smallmatrix} 2 & -4 \\ -1 & 2 \end{smallmatrix}\right)$, ma trận của $A_2^{(2)}$ trong @sec:gcmx-classification. Khi đó $(\mathfrak{h}, \{\alpha_0, \alpha_1\}, \{\alpha_0^\vee, \alpha_1^\vee\})$ là một thể hiện của $A$, và ánh xạ giữ nguyên mọi phần tử của $\mathfrak{h}$ và gửi $e_i, f_i$ đến $e_i, f_i$ là một đẳng cấu $\mathfrak{g}(A) \to \hat{\mathfrak{g}}^\sigma$. Hơn nữa:
 
 1. $\delta = 2\alpha_0 + \alpha_1$ là nghiệm ảo cơ sở, và $\alpha_0^\vee + 2\alpha_1^\vee = K$ là phần tử tâm chính tắc;
 2. các nghiệm là $\pm\alpha_0 + n\delta$ với $n \in \mathbb{Z}$, $\pm 2\alpha_0 + n\delta$ với $n$ lẻ, và $n\delta$ với $n \ne 0$, tất cả đều có bội $1$.
@@ -66,7 +66,7 @@ Các phần tử $a_{ij} = \langle \alpha_j, \alpha_i^\vee \rangle$ là $\alpha_
 *Phần 1 và 2.* Các nhãn của $A_2^{(2)}$ là $(2, 1)$ và các đối nhãn là $(1, 2)$ (@def:gcmx-marks). Vậy nghiệm ảo cơ sở là $2\alpha_0 + \alpha_1$, với các giá trị $(0, 0, 1)$, tức là $\delta$; và $2H + 2(-H + \tfrac12 K) = K$. Các trọng $w\alpha_0 + n\delta$ với $n$ chẵn có $w \in \{1, 0, -1\}$, đến từ $\mathfrak{g}_0$; các trọng với $n$ lẻ có $w \in \{2, 1, 0, -1, -2\}$, đến từ $\mathfrak{g}_1$. Mỗi không gian là một đường thẳng, trừ không gian của trọng $0$.
 :::
 
-Cách đánh số ở đây ngược với cách đánh số trong @thm:afla-realization. Ở đó $e_1, \dots, e_\ell$ nằm ở bậc $0$ và $e_0$ mang $t$. Ở đây $e_0$ nằm ở bậc $0$, và $e_1$ mang $t$. Phần tử $d$ là toán tử bậc $t\,\frac{d}{dt}$, nên $\delta$, dạng có $\delta(d) = 1$ và triệt tiêu trên $H$ và $K$, là nghiệm ảo cơ sở $\sum_i a_i\alpha_i$ của Chương 1. Phần tử $d$ này không phải là phần tử $d$ của @sec:ivbf-affine. Phần tử ở đó phải thỏa $\langle \alpha_i, d \rangle = \delta_{i0}$, và nó là $d' = H + 2d$, sai khác một bội của $K$.
+Cách đánh số ở đây ngược với cách đánh số trong @thm:afla-realization. Ở đó $e_1, \dots, e_\ell$ nằm ở bậc $0$ và $e_0$ mang $t$. Ở đây $e_0$ nằm ở bậc $0$, và $e_1$ mang $t$. Phần tử $d$ là toán tử bậc $t\,\frac{d}{dt}$, nên $\delta$, dạng có $\delta(d) = 1$ và triệt tiêu trên $H$ và $K$, là nghiệm ảo cơ sở $\sum_i a_i\alpha_i$ của Chương 1. Phần tử $d$ này không phải là phần tử $d$ của @sec:ivbf-affine. Phần tử $d$ của mục ấy phải thỏa $\langle \alpha_i, d \rangle = \delta_{i0}$, và ở đây phần tử đó là $d' = H + 2d$, sai khác một bội của $K$.
 
 Thừa số $\tfrac12$ trong đối chu trình cố định tỉ lệ của $K$. Với chính $\psi$, cùng các $e_i$ và $f_i$ ấy cho $\alpha_0^\vee + 2\alpha_1^\vee = 2K$. Với $\tfrac12\psi$, dạng $(t^m x \mid t^n y) = \tfrac12\delta_{m, -n}\operatorname{tr}(xy)$, $(K \mid d) = 1$, $(K \mid K) = (d \mid d) = 0$ là bất biến theo phép tính trong @prop:afla-form. Trên các đối nghiệm, nó cho ma trận $\left(\begin{smallmatrix} 4 & -2 \\ -2 & 1 \end{smallmatrix}\right)$. Đây là $(\alpha_i^\vee \mid \alpha_j^\vee) = \varepsilon_i a_{ji}$ với $\varepsilon = (2, \tfrac12) = (a_0/a_0^\vee, a_1/a_1^\vee)$, như trong @ex:ivbf-normalized-twisted. Nghiệm $\pm\alpha_0 + n\delta$ có bình phương độ dài $1$, và $\pm 2\alpha_0 + n\delta$ có bình phương độ dài $4$. Đây là các nghiệm thực của @prop:rirt-affine-real, viết với $\alpha_1 = \delta - 2\alpha_0$. @fig:afla-twisted cho thấy sự phân bậc.
 
@@ -78,13 +78,13 @@ Cơ sở của $L(\mathfrak{sl}_3, \sigma)$ ở các bậc $n = -2, \dots, 3$: c
 
 ## Trường hợp tổng quát
 
-Cùng một cách dựng dùng được cho mọi tự đẳng cấu của sơ đồ. Ta phát biểu kết quả và không chứng minh.
+Cùng một cách dựng dùng được cho mọi tự đẳng cấu sơ đồ. Ta chỉ phát biểu kết quả này, không chứng minh.
 
 ::: theorem thm:afla-twisted (Các đại số afin xoắn) {lean="none: planned for Math3/A20/Ch05Loop.lean, which is not written yet"}
-Cho $\dot{\mathfrak{g}}$ là đại số đơn kiểu $A_{2\ell - 1}$, $A_{2\ell}$, $D_{\ell + 1}$, $E_6$ hoặc $D_4$, và cho $\sigma$ là một tự đẳng cấu đồ thị của $\dot{\mathfrak{g}}$ có cấp $r$, với $r = 3$ trong trường hợp cuối và $r = 2$ trong các trường hợp còn lại. Cho $\eta = e^{2\pi i/r}$, và định nghĩa $\tau$ trên $\hat L \oplus \mathbb{C}d$ bởi $\tau(t^n x) = \eta^{-n} t^n \sigma(x)$, $\tau(K) = K$, $\tau(d) = d$. Khi đó các điểm bất động của $\tau$ lập thành một đại số đẳng cấu với $\mathfrak{g}(A)$, với $A$ có kiểu $A_{2\ell - 1}^{(2)}$, $A_{2\ell}^{(2)}$, $D_{\ell + 1}^{(2)}$, $E_6^{(2)}$ hoặc $D_4^{(3)}$, theo cùng thứ tự.
+Cho $\dot{\mathfrak{g}}$ là đại số đơn kiểu $A_{2\ell - 1}$, $A_{2\ell}$, $D_{\ell + 1}$, $E_6$ hoặc $D_4$, và cho $\sigma$ là một tự đẳng cấu sơ đồ của $\dot{\mathfrak{g}}$ có cấp $r$, với $r = 3$ trong trường hợp cuối và $r = 2$ trong các trường hợp còn lại. Cho $\eta = e^{2\pi i/r}$, và định nghĩa $\tau$ trên $\hat L \oplus \mathbb{C}d$ bởi $\tau(t^n x) = \eta^{-n} t^n \sigma(x)$, $\tau(K) = K$, $\tau(d) = d$. Khi đó các điểm bất động của $\tau$ lập thành một đại số đẳng cấu với $\mathfrak{g}(A)$, với $A$ có kiểu $A_{2\ell - 1}^{(2)}$, $A_{2\ell}^{(2)}$, $D_{\ell + 1}^{(2)}$, $E_6^{(2)}$ hoặc $D_4^{(3)}$, theo cùng thứ tự.
 :::
 
-Phát biểu này là [@kleshchev2007, Proposition 8.2.1], và cách dựng này là chủ đề của [@kac1990, Chapter 8]. Với $r = 2$, các điểm bất động là đại số vòng xoắn thêm vào $K$ và $d$. @prop:afla-a22 là trường hợp $A_2^{(2)}$, với các phần tử sinh được viết ra cụ thể.
+Phát biểu này là [@kleshchev2007, Proposition 8.2.1], và cách dựng này là chủ đề của [@kac1990, Chapter 8]. Với $r = 2$, các điểm bất động là đại số vòng xoắn cùng với $K$ và $d$ được thêm vào. @prop:afla-a22 là trường hợp $A_2^{(2)}$, với các phần tử sinh được viết ra cụ thể.
 
 ::: check chk:afla-twisted
 

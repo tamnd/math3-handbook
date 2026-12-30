@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/exercises.md
-source_hash: "da4ad6aa"
+source_hash: "d9cc83b8"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Với $\dot{\mathfrak{g}} = \mathfrak{sl}_n$, $n \ge 2$, chỉ ra rằng mọi n
 :::
 
 ::: exercise exr:afla-residue {level=2}
-Với $a = p(t)x$ và $b = q(t)y$, đặt $(a \mid b)_t = p(t)q(t)(x \mid y)$, và mở rộng song tuyến tính. Cho $\operatorname{Res}$ là ánh xạ cho hệ số của $t^{-1}$ của một đa thức Laurent. Chỉ ra rằng $\psi(a, b) = \operatorname{Res}\,(\tfrac{da}{dt} \mid b)_t$. Dùng $\operatorname{Res}\tfrac{df}{dt} = 0$ để chứng minh lại rằng $\psi$ là một 2-đối chu trình.
+Với $a = p(t)x$ và $b = q(t)y$, đặt $(a \mid b)_t = p(t)q(t)(x \mid y)$, và mở rộng song tuyến tính. Cho $\operatorname{Res}$ là ánh xạ gán cho mỗi đa thức Laurent hệ số của $t^{-1}$ trong nó. Chỉ ra rằng $\psi(a, b) = \operatorname{Res}\,(\tfrac{da}{dt} \mid b)_t$. Dùng $\operatorname{Res}\tfrac{df}{dt} = 0$ để chứng minh lại rằng $\psi$ là một 2-đối chu trình.
 :::
 
 ::: exercise exr:afla-derived {level=2}
@@ -49,7 +49,7 @@ Chỉ ra rằng tâm của đại số con Heisenberg thuần nhất $\mathfrak{
 :::
 
 ::: exercise exr:afla-highest-dim-one {level=2}
-Cho $V$ là một môđun hữu hạn chiều trên $\hat{\mathfrak{g}}$, sinh bởi một vectơ $v$ với $e_i v = 0$ với mọi $i$ và $hv = \lambda(h)v$ với $h \in \mathfrak{h}$. Chỉ ra rằng $\dim V = 1$.
+Cho $V$ là một môđun hữu hạn chiều trên $\hat{\mathfrak{g}}$, sinh bởi một vectơ $v$ sao cho $e_i v = 0$ với mọi $i$ và $hv = \lambda(h)v$ với mọi $h \in \mathfrak{h}$. Chỉ ra rằng $\dim V = 1$.
 :::
 
 ::: exercise exr:afla-window {level=2 compute=true}
@@ -65,7 +65,7 @@ Cho $a \in \mathbb{C}^\times$. Chỉ ra rằng $V(a) \otimes V(a)$ khả quy v�
 :::
 
 ::: exercise exr:afla-inner {level=3}
-Cho $\sigma = \operatorname{Ad}\operatorname{diag}(i, -i)$ trên $\mathfrak{sl}_2$, với $\sigma(e) = -e$, $\sigma(f) = -f$, $\sigma(h) = h$. Định nghĩa $\Phi \colon L(\mathfrak{sl}_2, \sigma) \to L\mathfrak{sl}_2$ bởi $\Phi(t^n e) = t^{(n+1)/2}e$ và $\Phi(t^n f) = t^{(n-1)/2}f$ với $n$ lẻ, và $\Phi(t^{2k}h) = t^k h$. Chỉ ra rằng $\Phi$ là một đẳng cấu đại số Lie và $\psi(\Phi a, \Phi b) = \tfrac12\psi(a, b) + \mu([a, b])$, trong đó $\mu(t^j x) = \delta_{j0}\operatorname{tr}(xh)/4$. Suy ra rằng $L(\mathfrak{sl}_2, \sigma)$ với đối chu trình $\tfrac12\psi$ và thêm $d$ lại cho $A_1^{(1)}$.
+Cho $\sigma = \operatorname{Ad}\operatorname{diag}(i, -i)$ trên $\mathfrak{sl}_2$, với $\sigma(e) = -e$, $\sigma(f) = -f$, $\sigma(h) = h$. Định nghĩa $\Phi \colon L(\mathfrak{sl}_2, \sigma) \to L\mathfrak{sl}_2$ bởi $\Phi(t^n e) = t^{(n+1)/2}e$ và $\Phi(t^n f) = t^{(n-1)/2}f$ với $n$ lẻ, và $\Phi(t^{2k}h) = t^k h$. Chỉ ra rằng $\Phi$ là một đẳng cấu đại số Lie và $\psi(\Phi a, \Phi b) = \tfrac12\psi(a, b) + \mu([a, b])$, trong đó $\mu(t^j x) = \delta_{j0}\operatorname{tr}(xh)/4$. Suy ra rằng $L(\mathfrak{sl}_2, \sigma)$ cùng với đối chu trình $\tfrac12\psi$ và $d$ được thêm vào, cho $A_1^{(1)}$.
 :::
 
 ::: exercise exr:afla-lean {level=2 lean=true}

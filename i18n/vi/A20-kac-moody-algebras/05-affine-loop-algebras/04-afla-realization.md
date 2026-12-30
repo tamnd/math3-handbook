@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một phép suy dẫn đếm bậc biến mở rộng tâm thành một đại số Kac-Moody. Ta chứng minh điều này bằng phép nhận diện của Chương 2: các hệ thức, tính sinh, và các iđêan.
+Một phép suy dẫn đếm bậc biến mở rộng tâm thành một đại số Kac-Moody. Ta chứng minh điều này bằng cách nhận diện của Chương 2: các hệ thức, tính sinh, và các iđêan.
 
 Giữ các ký hiệu của @sec:afla-loop. Ánh xạ $D(t^n x) = n t^n x$, $D(K) = 0$ là một [[lie-derivation|phép suy dẫn]] của $\hat L$, tức là toán tử $t\,\frac{d}{dt}$. Thật vậy, $D$ của móc @eq:afla-hat-bracket là $(m + n)t^{m+n}[x, y]$, và $[Dt^m x, t^n y] + [t^m x, Dt^n y]$ thêm vào số hạng $(m + n)\,m\,\delta_{m, -n}(x \mid y)K$, mà số hạng này bằng $0$. Với một phép suy dẫn $D$ của một đại số Lie $L$, không gian $\mathbb{C}d \oplus L$ với $[d, a] = D(a)$ là một đại số Lie: đồng nhất thức Jacobi có $d$ chính là quy tắc $D[a, b] = [Da, b] + [a, Db]$.
 
@@ -31,7 +31,7 @@ Các tầng $t^{-1}\mathfrak{sl}_3$, $\mathfrak{sl}_3$, $t\,\mathfrak{sl}_3$ c�
 :::
 
 ::: theorem thm:afla-realization (Sự thể hiện của $X^{(1)}$) {lean="none: planned for Math3/A20/Ch05Loop.lean, which is not written yet"}
-Cho $\dot{\mathfrak{g}}$ có kiểu $X$, và cho $\hat A = (a_{ij})_{0 \le i, j \le \ell}$ là ma trận kiểu $X^{(1)}$ mà @prop:gcmx-highest-root dựng từ ma trận $C^T$ của $\dot{\mathfrak{g}}$ (@thm:kmal-finite). Khi đó $(\mathfrak{h}, \Pi, \Pi^\vee)$ là một thể hiện của $\hat A$, và ánh xạ đồng nhất trên $\mathfrak{h}$ và gửi $e_i, f_i$ tới $e_i, f_i$ là một đẳng cấu $\mathfrak{g}(\hat A) \to \hat{\mathfrak{g}}$.
+Cho $\dot{\mathfrak{g}}$ có kiểu $X$, và cho $\hat A = (a_{ij})_{0 \le i, j \le \ell}$ là ma trận kiểu $X^{(1)}$ mà @prop:gcmx-highest-root dựng từ ma trận $C^T$ của $\dot{\mathfrak{g}}$ (@thm:kmal-finite). Khi đó $(\mathfrak{h}, \Pi, \Pi^\vee)$ là một thể hiện của $\hat A$, và ánh xạ giữ nguyên mọi phần tử của $\mathfrak{h}$ và gửi $e_i, f_i$ đến $e_i, f_i$ là một đẳng cấu $\mathfrak{g}(\hat A) \to \hat{\mathfrak{g}}$.
 :::
 
 ::: proof

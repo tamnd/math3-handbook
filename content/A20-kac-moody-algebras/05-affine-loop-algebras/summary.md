@@ -7,7 +7,7 @@ title: Summary
 - With $d = t\,\frac{d}{dt}$, $\hat{\mathfrak{g}} = \hat L \oplus \mathbb{C}d$ is $\mathfrak{g}(A)$ for the matrix $X_\ell^{(1)}$, with $e_0 = tE_0$, $f_0 = t^{-1}F_0$ and $\alpha_0^\vee = K - \theta^\vee$ (@thm:afla-realization).
 - The roots are $\alpha + n\delta$ of multiplicity $1$ and $n\delta$ ($n \ne 0$) of multiplicity $\ell$ (@prop:afla-roots). The loop form is the normalized invariant form, and $K$ is the canonical central element (@prop:afla-form).
 - The fundamental weights have $\langle \Lambda_i, d \rangle = 0$. Modulo $\mathbb{C}\delta$, $P_+$ is the set of $\sum m_i\Lambda_i$ with $m_i \in \mathbb{Z}_{\ge 0}$, and $\rho = \dot\rho + h^\vee\Lambda_0$ (@prop:afla-weights).
-- The fixed points of $\sigma(x) = -Jx^TJ$ on $L\mathfrak{sl}_3$, with the cocycle $\tfrac12\psi$ and $d$, realize $A_2^{(2)}$ (@prop:afla-a22). The other twisted algebras come from graph automorphisms (@thm:afla-twisted, stated only).
+- The fixed points of $\sigma(x) = -Jx^TJ$ on $L\mathfrak{sl}_3$, with the cocycle $\tfrac12\psi$ and $d$, realize $A_2^{(2)}$ (@prop:afla-a22). The other twisted algebras come from diagram automorphisms (@thm:afla-twisted, stated only).
 - The evaluation modules $V(a)$ and their tensor products at distinct points are irreducible (@prop:afla-evaluation). On each irreducible module of finite dimension, $K$ acts by $0$ (@prop:afla-k-zero).
 
 ## Symbols

@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:afla-realization
 
 1. Lấy $F_0 = E_{13}$, vì $\operatorname{tr}(E_{31}E_{13}) = \operatorname{tr}(E_{33}) = 1$. Khi đó $[e_0, f_0] = [E_{31}, E_{13}] + K = E_{33} - E_{11} + K = K - \theta^\vee$, với $\theta^\vee = E_{11} - E_{33}$.
-2. Nếu $tx \in \mathfrak{g}'$ và $y \in \dot{\mathfrak{g}}$, thì $t^0 y \in \mathfrak{g}'$ và $[t^0 y, tx] = t[y, x]$ không có số hạng theo $K$. Vậy $[y, x] \in V_1$, và $V_1$ là một iđêan. Điều này dùng việc $\mathfrak{g}'$ là một đại số con chứa $t^0\dot{\mathfrak{g}}$. Một không gian con $I$ không nhất thiết ổn định dưới các móc. Chẳng hạn, $I = \mathbb{C}\,tx$ với $x \ne 0$ cho $\mathbb{C}x$, không phải là một iđêan của đại số đơn $\dot{\mathfrak{g}}$.
+2. Nếu $tx \in \mathfrak{g}'$ và $y \in \dot{\mathfrak{g}}$, thì $t^0 y \in \mathfrak{g}'$ và $[t^0 y, tx] = t[y, x]$ không có số hạng theo $K$. Vậy $[y, x] \in V_1$, và $V_1$ là một iđêan. Điều này dùng việc $\mathfrak{g}'$ là một đại số con chứa $t^0\dot{\mathfrak{g}}$. Một không gian con $I$ không nhất thiết ổn định dưới các móc. Chẳng hạn, $I = \mathbb{C}\,tx$ với $x \ne 0$ cho $\mathbb{C}x$, mà $\mathbb{C}x$ không phải là một iđêan của đại số đơn $\dot{\mathfrak{g}}$.
 :::
 
 ::: answer chk:afla-roots
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:afla-twisted
 
-1. $\sigma(E_{12} + E_{23}) = -E_{23} - E_{12}$ và $\sigma(E_{11} - 2E_{22} + E_{33}) = -E_{33} + 2E_{22} - E_{11}$. Cả hai vectơ đều được gửi tới số đối của chúng, nên chúng nằm trong $\mathfrak{g}_1$.
+1. $\sigma(E_{12} + E_{23}) = -E_{23} - E_{12}$ và $\sigma(E_{11} - 2E_{22} + E_{33}) = -E_{33} + 2E_{22} - E_{11}$. Cả hai vectơ đều được gửi đến số đối của chúng, nên chúng nằm trong $\mathfrak{g}_1$.
 2. Vì $\alpha_1 = \delta - 2\alpha_0$, ta được $\alpha_0 + \alpha_1 = -\alpha_0 + \delta$, nên $w = -1$ và $n = 1$. Vectơ $t(E_{21} + E_{32})$ có trọng này.
 :::
 
@@ -94,9 +94,9 @@ Vậy $\psi([a, b], c) = \psi(a, [b, c]) + \psi(b, [c, a]) = -\psi([b, c], a) - 
 :::
 
 ::: solution exr:afla-derived
-Cho $\mathfrak{n}$ là đại số con sinh bởi các $e_i$ và $f_i$. Nó chứa $\alpha_i^\vee = [e_i, f_i]$. Với $i \ge 1$, $t^0\dot{\mathfrak{h}}$ là bao tuyến tính của các phần tử này, và khi đó $\alpha_0^\vee = K - \theta^\vee$ cho $K \in \mathfrak{n}$. Vậy $\mathfrak{n}$ chứa $\dot{\mathfrak{h}}$ và các $e_i$, $f_i$ với $i \ge 1$, và theo @prop:dynk-serre-hold, nó chứa $t^0\dot{\mathfrak{g}}$.
+Cho $\mathfrak{n}$ là đại số con sinh bởi các $e_i$ và $f_i$. Nó chứa $\alpha_i^\vee = [e_i, f_i]$. Các phần tử này với $i \ge 1$ có bao tuyến tính là $t^0\dot{\mathfrak{h}}$, và khi đó $\alpha_0^\vee = K - \theta^\vee$ cho $K \in \mathfrak{n}$. Vậy $\mathfrak{n}$ chứa $\dot{\mathfrak{h}}$ và các $e_i$, $f_i$ với $i \ge 1$, và theo @prop:dynk-serre-hold, nó chứa $t^0\dot{\mathfrak{g}}$.
 
-Bây giờ lặp lại bước về tính sinh trong chứng minh của @thm:afla-realization, với $\mathfrak{n}$ thay cho $\mathfrak{g}'$. Bước đó chỉ dùng $t^0\dot{\mathfrak{g}}$, $e_0 = tE_0$ và $f_0 = t^{-1}F_0$, và không dùng $d$. Nó cho $t^n\dot{\mathfrak{g}} \subseteq \mathfrak{n}$ với mọi $n$. Với $K \in \mathfrak{n}$, ta được $\mathfrak{n} = \hat L$.
+Bây giờ lặp lại bước về tính sinh trong chứng minh của @thm:afla-realization, với $\mathfrak{n}$ thay cho $\mathfrak{g}'$. Bước đó chỉ dùng $t^0\dot{\mathfrak{g}}$, $e_0 = tE_0$ và $f_0 = t^{-1}F_0$, và không dùng $d$. Nó cho $t^n\dot{\mathfrak{g}} \subseteq \mathfrak{n}$ với mọi $n$. Vì $K \in \mathfrak{n}$, ta được $\mathfrak{n} = \hat L$.
 :::
 
 ::: solution exr:afla-witt
@@ -116,11 +116,11 @@ Theo @prop:afla-weights, modulo $\mathbb{C}\delta$, $P_+$ gồm các $\sum_i m_i
 :::
 
 ::: solution exr:afla-scale
-Trong $\hat L_r$, móc là $[t^m x, t^n y] = t^{m+n}[x, y] + r\,m\,\delta_{m, -n}(x \mid y)K_r$. Ánh xạ tuyến tính $\varphi$ với $\varphi(t^n x) = t^n x$ và $\varphi(K_r) = K/r$ là song ánh. Nó gửi móc này tới $t^{m+n}[x, y] + m\,\delta_{m, -n}(x \mid y)K$, chính là móc của $\hat L$. Vì $K$ là phần tử tâm, $\varphi$ là một đẳng cấu.
+Trong $\hat L_r$, móc là $[t^m x, t^n y] = t^{m+n}[x, y] + r\,m\,\delta_{m, -n}(x \mid y)K_r$. Ánh xạ tuyến tính $\varphi$ với $\varphi(t^n x) = t^n x$ và $\varphi(K_r) = K/r$ là song ánh. Nó gửi móc này đến $t^{m+n}[x, y] + m\,\delta_{m, -n}(x \mid y)K$, chính là móc của $\hat L$. Vì $K$ là phần tử tâm, $\varphi$ là một đẳng cấu.
 
 Theo @eq:afla-finite-form, $[E_0, F_0] = (E_0 \mid F_0)\,\nu^{-1}(-\theta) = -(E_0 \mid F_0)\,\theta^\vee$. Vậy trong $\hat L_r$,
 $$ [e_0, f_0] = (E_0 \mid F_0)\,(rK_r - \theta^\vee) . $$
-Giá trị $(E_0 \mid F_0) = 1$ cho $rK_r - \theta^\vee$. Vậy phần tử tâm chính tắc của $\hat L_r$ là $rK_r$, và $\varphi$ gửi nó tới $K$.
+Giá trị $(E_0 \mid F_0) = 1$ cho $rK_r - \theta^\vee$. Vậy phần tử tâm chính tắc của $\hat L_r$ là $rK_r$, và $\varphi$ gửi nó đến $K$.
 :::
 
 ::: solution exr:afla-heisenberg-centre
@@ -132,7 +132,7 @@ Móc của $\mathfrak{s}$ là $[t^m h, t^n h'] = m\,\delta_{m, -n}(h \mid h')K$.
 
 *Mỗi $\lambda(\alpha_i^\vee)$ bằng $0$.* Cố định $i$, và đặt $\lambda_i = \lambda(\alpha_i^\vee)$. Các vectơ $e_i$, $f_i$, $\alpha_i^\vee$ thỏa các hệ thức của cơ sở chuẩn của $\mathfrak{sl}_2$. Bằng quy nạp theo $k$,
 $$ e_i f_i^{k+1}v = (k + 1)(\lambda_i - k)\,f_i^k v . $$
-Vì $V$ hữu hạn chiều, có một $N \ge 0$ nhỏ nhất với $f_i^{N+1}v = 0$. Khi đó $f_i^N v \ne 0$, và công thức với $k = N$ cho $\lambda_i = N$. Vậy $\lambda_i \in \mathbb{Z}_{\ge 0}$. Theo @prop:afla-form, $K = \sum_i a_i^\vee\alpha_i^\vee$ với mọi $a_i^\vee > 0$. Vậy $0 = \lambda(K) = \sum_i a_i^\vee\lambda_i$ buộc mọi $\lambda_i = 0$. Khi đó $N = 0$, tức là $f_i v = 0$.
+Vì $V$ hữu hạn chiều, có một số $N \ge 0$ nhỏ nhất sao cho $f_i^{N+1}v = 0$. Khi đó $f_i^N v \ne 0$, và công thức với $k = N$ cho $\lambda_i = N$. Vậy $\lambda_i \in \mathbb{Z}_{\ge 0}$. Theo @prop:afla-form, $K = \sum_i a_i^\vee\alpha_i^\vee$ với mọi $a_i^\vee > 0$. Vậy $0 = \lambda(K) = \sum_i a_i^\vee\lambda_i$ buộc mọi $\lambda_i = 0$. Khi đó $N = 0$, tức là $f_i v = 0$.
 
 *Kết luận.* Đường thẳng $\mathbb{C}v$ ổn định dưới $\mathfrak{h}$ và mọi $e_i$, $f_i$. Các phần tử này sinh ra $\hat{\mathfrak{g}}$ (@thm:afla-realization), nên $\mathbb{C}v$ là một môđun con. Vì $v$ sinh ra $V$, ta có $V = \mathbb{C}v$.
 :::
