@@ -49,7 +49,7 @@ P1 = 0.45
 
 @figure("d15-alll-shearer", size=(0.8 * FULL, 2.5), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(0, P1 + 0.01, -0.42, 1.05, xlabel="p", ylabel="q_\\emptyset", xticks=[0.1, 0.2, 0.3, 0.4],
+    c.axes(0, P1 + 0.01, -0.42, 1.05, xlabel="p", ylabel="q_\\emptyset", xticks=[0.1, 0.2],
            yticks=[-0.2, 0.5, 1], over=0.02, zero="0")
     for x in (E3, 4 / 27):
         c.segment((x, -0.4), (x, 1.0), color="muted", width=style.CTRL, dash="dotted")
@@ -58,8 +58,8 @@ def draw(c):
     c.function(lambda p: 1 - 4 * p + 2 * p * p, 0, P1, color="series3", width=style.CURVE, dash="dash dot")
     for z in Z:
         c.point((z, 0), r=1.8)
-    c.label((0.40, 1 - 3 * 0.40), "K_3", pos="below left", size="footnotesize", color="series1", gap=3.0)
-    c.label((0.42, 1 - 3 * 0.42 + 0.42 ** 2), "P_3", pos="above right", size="footnotesize", color="series2",
+    c.label((0.425, -0.2), "K_3", pos="right", size="footnotesize", color="series1", gap=1.0)
+    c.label((0.34, 1 - 3 * 0.34 + 0.34 ** 2), "P_3", pos="above right", size="footnotesize", color="series2",
             gap=3.0)
-    c.label((0.44, 1 - 4 * 0.44 + 2 * 0.44 ** 2), "C_4", pos="below left", size="footnotesize", color="series3",
+    c.label((0.22, 1 - 4 * 0.22 + 2 * 0.22 ** 2), "C_4", pos="below left", size="footnotesize", color="series3",
             gap=3.0)
