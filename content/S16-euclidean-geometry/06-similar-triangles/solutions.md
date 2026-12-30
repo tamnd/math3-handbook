@@ -43,7 +43,7 @@ title: Solutions
 1. The perimeter is $3 \cdot 12 = 36$ cm, and the area is $3^2 \cdot 6 = 54\ \text{cm}^2$.
 2. $k^2 = 50 / 8 = 6.25$, so $k = 2.5$.
 3. $AD / AB = 1/3$, so the triangle $ADE$ has $\tfrac{1}{9}$ of the area of $ABC$, and the trapezoid $DBCE$ has $\tfrac{8}{9}$.
-4. The figure cuts a triangle into 4 copies of half size, which gives $k = 2$. For $k = 3$ one can cut into 9 copies, but for $k = \sqrt{2}$ no cutting into equal copies exists. The proof of @thm:smr-area-ratio covers every $k$.
+4. The figure cuts a triangle into 4 copies of half size, which gives $k = 2$. For $k = 3$ one can cut into 9 copies, but for $k = \sqrt{2}$ this works only for special triangles, such as the isosceles right triangle, which its height cuts into 2 equal copies. The proof of @thm:smr-area-ratio covers every $k$.
 :::
 
 ## Exercises
@@ -71,7 +71,7 @@ By @thm:smr-intercept, $AE / EC = AD / DB = 3/5$, so $EC = 4.5 \cdot \tfrac{5}{3
 :::
 
 ::: solution exr:smr-which-test
-(a) The third angles are $\angle C = 180^\circ - 35^\circ - 85^\circ = 60^\circ$ and $\angle F = 180^\circ - 60^\circ - 35^\circ = 85^\circ$. So the angles of both are $35^\circ$, $60^\circ$ and $85^\circ$, and by AA, $\triangle ABC \sim \triangle EDF$, with $A \to E$, $B \to F$, $C \to D$.
+(a) The third angles are $\angle C = 180^\circ - 35^\circ - 85^\circ = 60^\circ$ and $\angle F = 180^\circ - 60^\circ - 35^\circ = 85^\circ$. So the angles of both are $35^\circ$, $60^\circ$ and $85^\circ$, and by AA, $\triangle ABC \sim \triangle EFD$, with $A \to E$, $B \to F$, $C \to D$.
 
 (b) In increasing order the sides are 3, 5, 7 and 4.5, 7.5, 10.5, with the ratios $1.5$. So the triangles are similar by SSS. The matching sends $AB = 3$ to $EF = 4.5$, $BC = 5$ to $FD = 7.5$ and $CA = 7$ to $DE = 10.5$. The vertex $B$ is common to $AB$ and $BC$, so it goes to the common vertex $F$ of $EF$ and $FD$. In the same way $A \to E$ and $C \to D$: $\triangle ABC \sim \triangle EFD$.
 
@@ -129,7 +129,7 @@ Let $T$ be the foot and $P$ the top of the tree, $M$ the mirror, $L$ the point o
 ::: solution exr:smr-half-area
 (a) The triangle $ADE$ is similar to $ABC$ with the ratio $k = AD / AB$, and its area is $k^2$ times the area of $ABC$. From $k^2 = \tfrac{1}{4}$ we get $k = \tfrac{1}{2}$, so $AD = 6$ cm: $D$ is the midpoint of $AB$.
 
-(b) Now $k^2 = \tfrac{1}{2}$, so $k = 1 / \sqrt{2}$ and $AD = 12 / \sqrt{2} = 6\sqrt{2} \approx 8.49$ cm, that is, about 84.9 mm.
+(b) Now $k^2 = \tfrac{1}{2}$, so $k = 1 / \sqrt{2}$ and $AD = 12 / \sqrt{2} = 6\sqrt{2} \approx 8.49$ cm, that is, about 85 mm.
 :::
 
 ::: solution exr:smr-midsegment

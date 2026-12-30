@@ -49,7 +49,7 @@ So the range is $[q, \infty)$. For $a < 0$ the same steps hold with the inequali
 The function $f(x) = x^2 - 4x + 5$ on $\mathbb{R}$ has the vertex form $(x - 2)^2 + 1$. By @prop:dom-quadratic-range its range is $[1, \infty)$. The lowest value 1 occurs at $x = 2$.
 :::
 
-On a smaller domain the range is smaller, and the vertex matters again.
+On a smaller domain the range can be smaller, and the vertex matters again.
 
 ::: example ex:dom-range-on-interval
 Find the range of $f(x) = (x - 2)^2 + 1$ with the domain $[0, 5]$ (@fig:dom-range, panel (a)).
@@ -103,7 +103,7 @@ Find the range of $g(x) = \sqrt{3 - x}$ on its natural domain $(-\infty, 3]$.
 Part 1. A square root is never negative, so $g(x) \ge 0$. Part 2. Let $y \ge 0$. Solve $\sqrt{3 - x} = y$: square both sides to get $3 - x = y^2$, so $x = 3 - y^2$. Then $x \le 3$, and $g(x) = \sqrt{y^2} = y$, because $y \ge 0$. The range is $[0, \infty)$.
 :::
 
-In Part 2 we squared an equation. Squaring can add false solutions (S15, Chapter 2), so we checked $g(x) = y$ at the end. The check used $y \ge 0$.
+In Part 2 we squared an equation. Squaring can add false solutions (S15, Chapter 6), so we checked $g(x) = y$ at the end. The check used $y \ge 0$.
 
 ::: check chk:dom-range
 1. Find the range of $f(x) = 5 - 3x$ with the domain $[-1, 2]$.

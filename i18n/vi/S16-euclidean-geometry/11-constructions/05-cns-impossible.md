@@ -1,7 +1,7 @@
 ---
 title: "Ba bài toán mà thước thẳng và compa không giải được"
 source: content/S16-euclidean-geometry/11-constructions/05-cns-impossible.md
-source_hash: "2f717754"
+source_hash: "dfc97bf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Trong tam giác cân có góc ở đỉnh $120^\circ$, các điểm $D$ và $E$ 
 Với các dụng cụ khác, các bài toán này giải được. Một thước thẳng có hai vạch là đủ để chia ba mọi góc. Phép dựng dưới đây nằm trong một tập hợp các bổ đề được truyền lại đến nay dưới tên Archimedes. Người Hy Lạp gọi phép dựng dùng một thước có vạch trượt đi là *neusis*.
 
 ::: remark rem:cns-neusis (Chia ba một góc bằng thước có vạch)
-Cho $\angle AOB = 3x$ là một góc với $A$ và $B$ nằm trên đường tròn tâm $O$ bán kính $r$ (@fig:cns-neusis). Đánh dấu hai điểm cách nhau $r$ trên một thước. Đặt thước đi qua $B$, rồi trượt và xoay thước cho đến khi một vạch $D$ nằm trên đường thẳng $AO$, ở phía bên kia của $O$, và vạch kia $C$ nằm trên đường tròn. Khi đó $\angle ODC = x$, bằng một phần ba của $\angle AOB$. Lý do: các tam giác $DCO$ và $COB$ là tam giác cân, và định lý góc ngoài (@cor:pll-exterior-angle) được áp dụng hai lần (@exr:cns-neusis-proof). Bước “trượt cho đến khi” không được phép theo các quy tắc của @sec:cns-rules: nó không phải là giao điểm của những đường thẳng và đường tròn ta đã vẽ.
+Cho $\angle AOB = 3x$ là một góc nhọn với $A$ và $B$ nằm trên đường tròn tâm $O$ bán kính $r$ (@fig:cns-neusis). Đánh dấu hai điểm cách nhau $r$ trên một thước. Đặt thước đi qua $B$, rồi trượt và xoay thước cho đến khi một vạch $D$ nằm trên đường thẳng $AO$, ở phía bên kia của $O$, và vạch kia $C$ nằm trên đường tròn, ở giữa $B$ và $D$. Khi đó $\angle ODC = x$, bằng một phần ba của $\angle AOB$. Lý do: các tam giác $DCO$ và $COB$ là tam giác cân, và định lý góc ngoài (@cor:pll-exterior-angle) được áp dụng hai lần (@exr:cns-neusis-proof). Một góc tù gồm $90^\circ$ và một góc nhọn. Một phần ba của $90^\circ$ là $30^\circ$, góc mà ta dựng được, nên ta cộng $30^\circ$ với một phần ba của phần góc nhọn. Bước “trượt cho đến khi” không được phép theo các quy tắc của @sec:cns-rules: nó không phải là giao điểm của những đường thẳng và đường tròn ta đã vẽ.
 :::
 
 ::: figure fig:cns-neusis {fig=s16-cns-neusis width=0.6}

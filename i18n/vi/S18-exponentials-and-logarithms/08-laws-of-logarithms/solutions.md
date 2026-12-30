@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S18-exponentials-and-logarithms/08-laws-of-logarithms/solutions.md
-source_hash: "cb36c3c1"
+source_hash: "c3be3734"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:logl-change-base
-1. $\log_7 100 = \frac{2}{\log 7} \approx 2.367$, và $7^{2.367} \approx 100.0$.
+1. $\log_7 100 = \frac{2}{\log 7} \approx 2.367$, và $7^{2.367} \approx 100.1$.
 2. $\log_{27} 3 = \frac13$, vì $27^{1/3} = 3$. Tiếp theo, $\log_9 27 = \frac{\log_3 27}{\log_3 9} = \frac32$.
 3. $\log_{25} x = \frac{\log_5 x}{\log_5 25} = \frac12 \log_5 x$.
 4. $\frac{\ln 5}{\ln 2} \cdot \frac{\ln 8}{\ln 5} = \frac{\ln 8}{\ln 2} = \log_2 8 = 3$.
@@ -121,7 +121,7 @@ Gợi ý. Vì $\log_2 3 > 0$, giả sử $\log_2 3 = \frac{p}{q}$ với $p, q \g
 :::
 
 ::: hint exr:logl-squares-scale
-Gợi ý. Vạch $x^2$ của thang A ở khoảng cách $\frac{k}{2} \log x^2 = k \log x$. Với $\sqrt{20}$, hãy tìm 20 trên nửa bên phải của thang A, và đọc được khoảng 4,47 trên thang D.
+Gợi ý. Vạch $x^2$ của thang A ở khoảng cách $\frac{k}{2} \log x^2 = k \log x$. Với $\sqrt{20}$, hãy tìm 20 trên nửa bên phải của thang A, và đọc được khoảng 4,47 trên thang D. Nửa bên trái của thang A chạy từ 1 đến 10, và nửa bên phải từ 10 đến 100.
 :::
 
 ::: hint exr:logl-product-base
