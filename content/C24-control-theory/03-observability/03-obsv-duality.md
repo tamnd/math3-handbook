@@ -17,7 +17,7 @@ Let $A$ be $n \times n$, let $B$ be $n \times m$, and let $T > 0$.
 2. The map $F$ of @eq:obsv-input-map is linear and bounded. Its adjoint $F^* : \mathbb{R}^n \to L^2(0, T; \mathbb{R}^m)$ is $(F^* p)(t) = B^{\mathsf T} e^{A^{\mathsf T}(T - t)} p$, and $F F^* = W_T$.
 3. $F$ is onto if and only if there is a number $c$ such that each $p \in \mathbb{R}^n$ satisfies
 $$ |p|^2 \le c \int_0^T \bigl| B^{\mathsf T} e^{A^{\mathsf T} t} p \bigr|^2 \, dt . $$ {#eq:obsv-inequality}
-In this case the least such $c$ is $1 / \lambda_{\min}(W_T)$, and it is the largest least energy $d^{\mathsf T} W_T^{-1} d$ of a control that steers $0$ to a unit vector $d$ in the time $T$.
+In this case the least such $c$ is $1 / \lambda_{\min}(W_T)$. It is also the largest least energy $d^{\mathsf T} W_T^{-1} d$ of a control that steers $0$ to a unit vector $d$ in the time $T$.
 :::
 
 ::: proof
@@ -40,7 +40,7 @@ Conversely, let @eq:obsv-inequality hold with some $c$. If $W_T p = 0$, then $p^
 For the energy, take $x^0 = 0$ and $x^1 = d$ in @thm:ctrb-energy. The least energy of a control that steers $0$ to $d$ in the time $T$ is $d^{\mathsf T} W_T^{-1} d$. The eigenvalues of $W_T^{-1}$ are the inverses of those of $W_T$, so its largest eigenvalue is $1 / \lambda_{\min}(W_T)$. By @thm:rayleigh the largest value of $d^{\mathsf T} W_T^{-1} d$ on the unit sphere is this eigenvalue.
 :::
 
-The correspondence of Part 1 is the **duality of controllability and observability**. It turns each statement about one property into a statement about the other: the pair $(C, A)$ is observable if and only if $(A^{\mathsf T}, C^{\mathsf T})$ is controllable, and $M_T(C, A)$ is the controllability Gramian of $(A^{\mathsf T}, C^{\mathsf T})$. The dual pair $(B^{\mathsf T}, A^{\mathsf T})$ has the output $B^{\mathsf T} e^{A^{\mathsf T} t} p$ from the start $p$, so @eq:obsv-inequality bounds a start by the energy of its output. An inequality of this kind is an **observability inequality**. This duality is a statement about a pair of matrices and its transpose, and it stays apart from the dualities of dual spaces and dual problems in A2, C4 and C17.
+The correspondence of Part 1 is the **duality of controllability and observability**. It turns each statement about one property into a statement about the other: the pair $(C, A)$ is observable if and only if $(A^{\mathsf T}, C^{\mathsf T})$ is controllable, and $M_T(C, A)$ is the controllability Gramian of $(A^{\mathsf T}, C^{\mathsf T})$. The dual pair $(B^{\mathsf T}, A^{\mathsf T})$ has the output $B^{\mathsf T} e^{A^{\mathsf T} t} p$ from the start $p$, so @eq:obsv-inequality bounds a start by the energy of its output. An inequality of this kind is an **observability inequality**. This duality is a statement about a pair of matrices and its transpose. It stays apart from the dualities of dual spaces and dual problems in A2, C4 and C17.
 
 When $F$ is not onto, the inequality fails for each $c$. Then $\operatorname{im} W_T \ne \mathbb{R}^n$, and each $p \ne 0$ in $\ker W_T$, the orthogonal complement of $\operatorname{im} W_T$, has $p^{\mathsf T} W_T p = 0 < c^{-1} |p|^2$. Such a $p$ is a direction that the controls cannot reach, and the dual output from the start $p$ is $0$. Part 3 is the form of the theorem that survives in infinite dimension, where no rank test exists. Chapter 12 proves an inequality of this kind for a vibrating string.
 

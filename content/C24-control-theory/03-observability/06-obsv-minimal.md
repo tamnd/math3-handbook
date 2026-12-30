@@ -17,7 +17,7 @@ and $C = \begin{bmatrix} N_0 & N_1 & \cdots & N_{r-1} \end{bmatrix}$.
 :::
 
 ::: proof
-Each entry of $G$ is $q/e$ with real polynomials and $\deg q \le \deg e$, so its limit at infinity is the quotient of the leading coefficients if the degrees are equal, and $0$ otherwise. So $D$ is real. Each entry of $G - D$ is then a quotient $q'/e$ with $\deg q' < \deg e$. Let $d$ be the monic product of the denominators $e$ of all entries; it has real coefficients. Multiply the numerator and the denominator of each entry by the product of the other denominators. Each entry becomes a real polynomial of degree less than $r = \deg d$, divided by $d$. Collect the coefficients of $s^j$ in the matrix $N_j$. This gives @eq:obsv-numerator.
+Each entry of $G$ is $q/e$ with real polynomials and $\deg q \le \deg e$. So its limit at infinity is the quotient of the leading coefficients if the degrees are equal, and $0$ otherwise. So $D$ is real. Each entry of $G - D$ is then a quotient $q'/e$ with $\deg q' < \deg e$. Let $d$ be the monic product of the denominators $e$ of all entries; it has real coefficients. Multiply the numerator and the denominator of each entry by the product of the other denominators. Each entry becomes a real polynomial of degree less than $r = \deg d$, divided by $d$. Collect the coefficients of $s^j$ in the matrix $N_j$. This gives @eq:obsv-numerator.
 
 Let $X(s)$ be the $rm \times m$ matrix with the blocks $I, sI, \dots, s^{r-1} I$. For each block row $i < r$ of $(sI - A) X(s)$ we get $s \cdot s^{i-1} I - s^i I = 0$. The last block row is
 $$ s \cdot s^{r-1} I + a_0 I + a_1 s I + \dots + a_{r-1} s^{r-1} I = d(s) I . $$

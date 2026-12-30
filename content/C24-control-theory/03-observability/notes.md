@@ -10,7 +10,7 @@ Kalman's paper of 1963 on the description of linear systems [@kalman1963] has an
 
 The construction of @thm:obsv-ho-kalman carries the names of Ho and Kalman, after their paper of 1966 [@hokalman1966]. Its title speaks of the effective construction of linear models with a state from functions of the input and the output.
 
-By Sontag's notes in Section 6.9, one calls the eigenvalue condition for sampling the sampling theorem, or the theorem of Shannon, and it is a basis of digital signal processing. The same notes warn about @sec:obsv-hankel: a small change of the Markov parameters gives, as a rule, a sequence that no system realizes, and the procedures as stated are numerically unstable, though modified forms are stable.
+By Sontag's notes in Section 6.9, one calls the eigenvalue condition for sampling the sampling theorem, or the theorem of Shannon, and it is a basis of digital signal processing. The same notes warn about @sec:obsv-hankel: a small change of the Markov parameters gives, as a rule, a sequence that no system realizes. The procedures as stated are numerically unstable, though modified forms are stable.
 
 ## Where it goes
 

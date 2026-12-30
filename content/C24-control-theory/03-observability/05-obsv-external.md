@@ -36,7 +36,7 @@ Observability. Let $C_2 A_{22}^k \xi = 0$ for all $k \ge 0$, and put $x = S (0, 
 
 The products. $C A^k B = \tilde C \tilde A^k \tilde B$, and the columns of $\tilde A^k \tilde B$ are $(\ast, A_{22}^k B_2, 0, 0)$. The row blocks of $\tilde C$ that meet the blocks $1$ and $3$ are $0$, and the blocks $3$ and $4$ of the vector are $0$. So $C A^k B = C_2 A_{22}^k B_2$. Multiply by $t^k / k!$ and add: this gives the second formula of @eq:obsv-markov-part.
 
-The last sentence holds because $R$ and $N$ are defined by $(A, B, C)$ alone.
+The last sentence holds because only $(A, B, C)$ enters the definitions of $R$ and $N$.
 :::
 
 The four parts are: $V_1$ reached and not seen, $V_2$ reached and seen, $V_3$ neither reached nor seen, $V_4$ not reached and seen. The blocks of @eq:obsv-four-parts say how they act on each other. @fig:obsv-four-parts draws the result. A control enters the parts $1$ and $2$. The parts $2$ and $4$ act on the output. The only way from $u$ to $y$ goes through part $2$.
@@ -51,7 +51,7 @@ Let $x(0) = 0$. By @eq:obsv-output the output is
 $$ y(t) = \int_0^t C e^{A(t - s)} B u(s) \, ds + D u(t) . $$ {#eq:obsv-zero-start}
 It depends only on $D$ and on the matrix function $\Psi(t) = C e^{At} B$. Engineers call $\Psi$ the impulse response of the system. For $s \in \mathbb{C}$ that is not an eigenvalue of $A$ put
 $$ G(s) = C (sI - A)^{-1} B + D . $$ {#eq:obsv-g}
-By Cramer's rule each entry of $(sI - A)^{-1}$ is a polynomial of degree at most $n - 1$ divided by $\det (sI - A)$, which has the degree $n$. So each entry of $G$ is a [[rational-function|rational function]] whose numerator has a degree at most that of its denominator. A matrix of such functions is called proper. Engineers call $G$ the transfer function of the system. C6 reaches it with the Laplace transform, and here we do not need that transform: we compare rational matrices by their expansions at infinity.
+By Cramer's rule each entry of $(sI - A)^{-1}$ is a polynomial of degree at most $n - 1$ divided by $\det (sI - A)$, which has the degree $n$. So each entry of $G$ is a rational function whose numerator has a degree at most that of its denominator. A matrix of such functions is called proper. Engineers call $G$ the transfer function of the system. C6 reaches it with the Laplace transform, and here we do not need that transform: we compare rational matrices by their expansions at infinity.
 
 Let $\rho(A)$ be the largest absolute value of an eigenvalue of $A$. For a real $w$ with $|w| \rho(A) < 1$ the matrix $wA$ has the spectral radius $|w| \rho(A) < 1$, so by @prop:man-neumann $(I - wA)^{-1} = \sum_k w^k A^k$. For $w \ne 0$ put $s = 1/w$. Then $(sI - A)^{-1} = w (I - wA)^{-1}$, and
 $$ G(1/w) = D + \sum_{k=0}^{\infty} C A^k B \, w^{k+1} . $$ {#eq:obsv-expansion}

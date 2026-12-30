@@ -4,8 +4,8 @@ title: Sampling, and a nonlinear test
 
 A digital station does not see the whole output $y(t)$. It reads the numbers $y(0), y(h), y(2h), \dots$ with a step $h > 0$. Take the oscillator $x_1' = x_2$, $x_2' = -x_1$ with $y = x_1$, so $y(t) = x^0_1 \cos t + x^0_2 \sin t$. With $h = \pi$ the start $(0, 1)$ gives $y(k\pi) = \sin k\pi = 0$ for all $k$, as the start $0$ does. The pair is observable, but its samples are not enough. @fig:obsv-sampling shows two such outputs. The second half of the section turns from samples to nonlinear systems and asks when the output on a short interval fixes the start.
 
-::: figure fig:obsv-sampling
-![The outputs $y = \cos t$ (thin curve) and $y = \cos t + 0.8 \sin t$ (thick curve) of the oscillator on $[0, 4\pi]$. Both curves pass through the same dots $(k\pi, (-1)^k)$, $k = 0, \dots, 4$, so the samples with the step $h = \pi$ cannot separate the two starts $(1, 0)$ and $(1, 0.8)$.](figs/C24/c24-obsv-sampling.svg){width=0.75}
+::: figure fig:obsv-sampling {fig=c24-obsv-sampling width=0.75}
+The outputs $y = \cos t$ (thin curve) and $y = \cos t + 0.8 \sin t$ (thick curve) of the oscillator on $[0, 4\pi]$. Both curves pass through the same dots $(k\pi, (-1)^k)$, $k = 0, \dots, 4$, so the samples with the step $h = \pi$ cannot separate the two starts $(1, 0)$ and $(1, 0.8)$.
 :::
 
 ## Samples of a linear system
@@ -56,7 +56,7 @@ Let $x^0 \in U$. Assume that among the derivatives $D(L_f^k g_j)(x^0)$ for $k \g
 
 *The map.* Choose $n$ pairs $(k_i, j_i)$ for which the derivatives $D(L_f^{k_i} g_{j_i})(x^0)$ are linearly independent, and let $\Phi \colon U \to \mathbb{R}^n$ have the components $L_f^{k_i} g_{j_i}$. Then $\Phi$ is of class $C^\infty$, and $D\Phi(x^0)$ is invertible. By @thm:inverse-function there is an open set $U_0$ with $x^0 \in U_0 \subseteq U$ on which $\Phi$ is one to one.
 
-*The conclusion.* Let the outputs agree on $[0, \varepsilon]$. Their difference is $0$ on $[0, \varepsilon]$, so all its right derivatives at $0$ are $0$. By the first step, $\Phi(a) = \Phi(b)$. Since $\Phi$ is one to one on $U_0$, $a = b$. The set $U_0$ came from $\Phi$ alone, so it does not depend on $\varepsilon$.
+*The conclusion.* Let the outputs agree on $[0, \varepsilon]$. Their difference is $0$ on $[0, \varepsilon]$, so all its right derivatives at $0$ are $0$. By the first step, $\Phi(a) = \Phi(b)$. Since $\Phi$ is one to one on $U_0$, $a = b$. The set $U_0$ depends only on $\Phi$, so it does not depend on $\varepsilon$.
 :::
 
 For the linear case the hypothesis says that $\mathcal{O}(C, A)$ has the rank $n$, and then the conclusion holds with $U_0 = \mathbb{R}^n$ by @thm:obsv-kalman. The test is sufficient and not necessary: for $x' = 0$ and $y = x^3$ all derivatives vanish at $0$, and still different starts give different outputs (@exr:obsv-cube).

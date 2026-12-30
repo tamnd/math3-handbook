@@ -142,7 +142,7 @@ open Matrix
 
 /-- If `C v = 0` and `C (A v) = 0` for a real `2 × 2` matrix `A`,
 then also `C (A (A v)) = 0`. -/
-theorem obsv_kernel_two {p : Type*} [Fintype p] (A : Matrix (Fin 2) (Fin 2) ℝ)
+theorem obsv_kernel_two {p : Type*} (A : Matrix (Fin 2) (Fin 2) ℝ)
     (C : Matrix p (Fin 2) ℝ) (v : Fin 2 → ℝ) (h0 : C *ᵥ v = 0)
     (h1 : C *ᵥ (A *ᵥ v) = 0) : C *ᵥ (A *ᵥ (A *ᵥ v)) = 0 := by
   have hA : A * A = A.trace • A - A.det • (1 : Matrix (Fin 2) (Fin 2) ℝ) := by
@@ -151,8 +151,8 @@ theorem obsv_kernel_two {p : Type*} [Fintype p] (A : Matrix (Fin 2) (Fin 2) ℝ)
       simp [Matrix.mul_apply, Fin.sum_univ_two, Matrix.trace_fin_two, Matrix.det_fin_two] <;>
       ring
   have h2 : A *ᵥ (A *ᵥ v) = A.trace • (A *ᵥ v) - A.det • v := by
-    rw [Matrix.mulVec_mulVec, hA, Matrix.sub_mulVec, Matrix.smul_mulVec_assoc,
-      Matrix.smul_mulVec_assoc, Matrix.one_mulVec]
+    rw [Matrix.mulVec_mulVec, hA, Matrix.sub_mulVec, Matrix.smul_mulVec,
+      Matrix.smul_mulVec, Matrix.one_mulVec]
   rw [h2, Matrix.mulVec_sub, Matrix.mulVec_smul, Matrix.mulVec_smul, h0, h1]
   simp
 ```

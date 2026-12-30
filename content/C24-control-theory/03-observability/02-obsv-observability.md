@@ -13,7 +13,7 @@ $$ y(t) = C e^{At} x^0 + \int_0^t C e^{A(t - s)} B u(s) \, ds + D u(t) . $$ {#eq
 We write $y(\cdot \,; x^0, u)$ for this function on $[0, T]$.
 
 ::: definition def:obsv-observable (Observable pair) {lean="none: no Lean tie is planned"}
-The system @eq:obsv-system is observable if there is a time $T > 0$ with this property: for each admissible control $u$ on $[0, T]$ and each two starts $x^0 \ne \tilde x^0$, the outputs $y(\cdot \,; x^0, u)$ and $y(\cdot \,; \tilde x^0, u)$ differ at some point of $[0, T]$. This property is the **observability** of the system.
+The system @eq:obsv-system is observable if there is a time $T > 0$ with this property. For each admissible control $u$ on $[0, T]$ and each two starts $x^0 \ne \tilde x^0$, the outputs $y(\cdot \,; x^0, u)$ and $y(\cdot \,; \tilde x^0, u)$ differ at some point of $[0, T]$. This property is the **observability** of the system.
 :::
 
 The two starts are compared under the same control, and the condition must hold for each control. By @eq:obsv-output the difference of the two outputs is
@@ -69,14 +69,13 @@ So the definition with "for some $T > 0$" gives the same property as "for each $
 ::: example ex:obsv-car (The speed of a car from its places)
 Take the car with $A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ and $C = \begin{bmatrix} 1 & 0 \end{bmatrix}$. Then $CA = \begin{bmatrix} 0 & 1 \end{bmatrix}$, so $\mathcal{O}(C, A) = I$ and the pair is observable. Since $A^2 = 0$, $e^{At} = I + tA$ and $C e^{At} = \begin{bmatrix} 1 & t \end{bmatrix}$. So
 $$ M_T = \int_0^T \begin{bmatrix} 1 & t \\ t & t^2 \end{bmatrix} dt = \begin{bmatrix} T & T^2/2 \\ T^2/2 & T^3/3 \end{bmatrix} , $$
-and $\det M_T = T^4/3 - T^4/4 = T^4/12$.
-For $T = 1$,
+and $\det M_T = T^4/3 - T^4/4 = T^4/12$. For $T = 1$,
 $$ M_1 = \begin{bmatrix} 1 & 1/2 \\ 1/2 & 1/3 \end{bmatrix} , \qquad M_1^{-1} = \begin{bmatrix} 4 & -6 \\ -6 & 12 \end{bmatrix} . $$
 :::
 
 ## The start from the output
 
-The proof of @thm:obsv-kalman also gives a formula. Multiply @eq:obsv-output by $e^{A^{\mathsf T} t} C^{\mathsf T}$ and integrate: the terms with $x^0$ give $M_T x^0$. To measure errors of the output we use the space $L^2(0, T; \mathbb{R}^p)$ of the measurable functions $e : [0, T] \to \mathbb{R}^p$ with $\lVert e \rVert_2^2 = \int_0^T |e(t)|^2 \, dt < \infty$, the Lebesgue [[lp-space|space]] of N6 with the exponent $2$ and with values in $\mathbb{R}^p$.
+The proof of @thm:obsv-kalman also gives a formula. Multiply @eq:obsv-output by $e^{A^{\mathsf T} t} C^{\mathsf T}$ and integrate: the terms with $x^0$ give $M_T x^0$. To measure errors of the output we use the space $L^2(0, T; \mathbb{R}^p)$ of the measurable functions $e : [0, T] \to \mathbb{R}^p$ with $\lVert e \rVert_2^2 = \int_0^T |e(t)|^2 \, dt < \infty$. It is the Lebesgue [[lp-space|space]] of N6 with the exponent $2$ and with values in $\mathbb{R}^p$.
 
 ::: proposition prop:obsv-reconstruction (Recovery of the start) {lean="none: no Lean tie is planned"}
 Let $(C, A)$ be observable, let $T > 0$, and let $u$ be an admissible control on $[0, T]$. Put

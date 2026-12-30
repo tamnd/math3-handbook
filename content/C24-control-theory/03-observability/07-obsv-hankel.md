@@ -60,8 +60,8 @@ Let $h_3 = 1$ and $h_k = 0$ for $k \ne 3$. The matrix $H_{2,2}$ has the rows $(0
 
 Measured data carry noise, and then $H_{K,K}$ has full rank as a rule. A practical choice of $P$ and $Q$ uses the singular value decomposition $H_{K,K} = U \Sigma V^{\mathsf T}$ of @thm:svd. One keeps the $\rho$ largest singular values, where the list shows a wide gap, and puts $P = U_\rho \Sigma_\rho^{1/2}$ and $Q = \Sigma_\rho^{1/2} V_\rho^{\mathsf T}$, with the first $\rho$ columns of $U$ and $V$. For exact data of rank $\rho$ this is a factorization as in part 3. @fig:obsv-hankel shows the gap for data of a system of dimension $3$.
 
-::: figure fig:obsv-hankel
-![The singular values of $H_{10,10}$ for the data $h_k = 2 (0.8)^{k-1} - (0.5)^{k-1} + 0.5 (-0.6)^{k-1}$, on a logarithmic scale. Hollow dots: exact data, with three singular values that are not $0$. Filled dots: the same data plus $10^{-3}$ times standard normal numbers from the generator `numpy.random.default_rng` with the seed $1$. The first three values hardly change, and the other seven stay near $10^{-3}$.](figs/C24/c24-obsv-hankel.svg){width=0.6}
+::: figure fig:obsv-hankel {fig=c24-obsv-hankel width=0.6}
+The singular values of $H_{10,10}$ for the data $h_k = 2 (0.8)^{k-1} - (0.5)^{k-1} + 0.5 (-0.6)^{k-1}$, on a logarithmic scale. Hollow dots: exact data, with three singular values that are not $0$. Filled dots: the same data plus $10^{-3}$ times standard normal numbers from the generator `numpy.random.default_rng` with the seed $1$. The first three values hardly change, and the other seven stay near $10^{-3}$.
 :::
 
 ::: check chk:obsv-hankel

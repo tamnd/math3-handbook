@@ -554,6 +554,9 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: C24/03-observability
+        meaning: 'the unobservable subspace of a pair (C, A), the kernel of \mathcal{O}(C, A), as N(C, A)'
+        concept: unobservable-subspace
       - scope: P7/07-empirical-processes
         meaning: 'the covering number of a class of functions for the distance of L_2(Q), as N(\mathcal{F}, L_2(Q), e)'
       - scope: D14/10-interactive-proofs
@@ -10596,7 +10599,7 @@ symbols:
       - scope: C17/07-polyhedra-complexity
         meaning: 'the graph of the vertices and edges of a polyhedron P, as G(P)'
       - scope: C24/03-observability
-        meaning: 'the transfer matrix C (sI - A)^{-1} B + D of a system, as G(s)'
+        meaning: 'the rational matrix C (sI - A)^{-1} B + D of a system, its transfer function, as G(s)'
         concept: transfer-function
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
@@ -17252,6 +17255,9 @@ symbols:
     concept: algebraic-line-bundle
     volume: G7
     local:
+      - scope: C24/03-observability
+        meaning: 'the observability matrix of a pair (C, A), the blocks C, CA, ..., C A^{n-1} under each other, as \mathcal{O}(C, A)'
+        concept: observability
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the lattice of the down-sets of a partially ordered set P, as \mathcal{O}(P)'
       - scope: G13/08-quasi-coherent-sheaves
@@ -24290,14 +24296,6 @@ symbols:
     concept: controller-canonical-form
     volume: C24
   # C24 Control Theory, Chapter 3
-  - latex: '\mathcal{O}(., .)'
-    meaning: 'the observability matrix of a pair (C, A), the blocks C, CA, ..., C A^{n-1} under each other, as \mathcal{O}(C, A)'
-    concept: observability
-    volume: C24
-  - latex: 'N(., .)'
-    meaning: 'the unobservable subspace of a pair (C, A), the kernel of \mathcal{O}(C, A), as N(C, A)'
-    concept: unobservable-subspace
-    volume: C24
   - latex: 'A_N'
     meaning: 'the matrix of A on the unobservable subspace N in a basis V of N, with A V = V A_N'
     concept: detectability
