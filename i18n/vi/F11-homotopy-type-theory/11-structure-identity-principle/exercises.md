@@ -67,7 +67,7 @@ Chứng minh rằng tiền phạm trù các nhóm trong $\mathcal{U}_i$ với c�
 :::
 
 ::: exercise exr:sipr-equivalence-path {level=3}
-Cho $\mathcal{A}$ và $\mathcal{B}$ là các phạm trù đơn trị với các vật trong $\mathcal{U}_i$ và các cấu xạ trong $\mathcal{U}_j$, và cho $F : \mathcal{A} \to \mathcal{B}$ là đầy đủ và trung thành và toàn ánh cốt yếu. Chứng minh rằng $F_0$ là một tương đương. Sau đó hãy dựng một đường từ $\mathcal{A}$ tới $\mathcal{B}$ trong kiểu các tiền phạm trù như vậy, và nói rõ bạn dùng các tiên đề đơn trị nào.
+Cho $\mathcal{A}$ và $\mathcal{B}$ là các phạm trù đơn trị với các vật trong $\mathcal{U}_i$ và các cấu xạ trong $\mathcal{U}_j$, và cho $F : \mathcal{A} \to \mathcal{B}$ là đầy đủ và trung thành, đồng thời toàn ánh cốt yếu. Chứng minh rằng $F_0$ là một tương đương. Sau đó hãy dựng một đường từ $\mathcal{A}$ tới $\mathcal{B}$ trong kiểu các tiền phạm trù như vậy, và nói rõ bạn dùng các tiên đề đơn trị nào.
 :::
 
 ::: exercise exr:sipr-lean {level=2 lean=true}

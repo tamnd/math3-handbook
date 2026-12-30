@@ -26,7 +26,7 @@ Trong các phần 1 và 2, các đường nối các đẳng cấu, và trong c�
 :::
 
 ::: proof
-Theo phần 2 của @prop:sipr-isomorphism-property, trong các phần 1 và 2, chỉ cần cho các đường giữa các cấu xạ nằm dưới. Mỗi phần được chứng minh bằng quy nạp đường.
+Theo phần 2 của @prop:sipr-isomorphism-property, trong các phần 1 và 2, chỉ cần cho các đường giữa các cấu xạ nền. Mỗi phần được chứng minh bằng quy nạp đường.
 
 Phần 1. Bằng quy nạp đường có gốc theo $q$, ta có thể lấy $q \equiv \mathrm{refl}_b$. Khi đó $p \bullet \mathrm{refl}_b \equiv p$ theo quy tắc của @def:pths-concatenation, và $\mathrm{idtoiso}(\mathrm{refl}_b) \circ \mathrm{idtoiso}(p) \equiv 1_b \circ \mathrm{idtoiso}(p)$. Luật đơn vị cho một đường từ cấu xạ này tới $\mathrm{idtoiso}(p)$.
 
@@ -94,7 +94,7 @@ Bước 3. Theo định nghĩa, $X \simeq Y \equiv \sum_{f : X \to Y} \mathrm{bi
 Bước 4. Ánh xạ hợp thành $\Phi$ của ba ánh xạ là một tương đương theo phần 1 của @prop:eqvt-two-of-three, dùng hai lần. Ta cho một đường $\Phi(e) = \mathrm{idtoiso}(e)$ với mọi $(Y, v)$ và $e : (X, u) = (Y, v)$, bằng quy nạp đường có gốc theo $e$. Với $e \equiv \mathrm{refl}$, ta có $\mathrm{ap}_{\mathrm{pr}_1}(\mathrm{refl}) \equiv \mathrm{refl}_X$ và $\mathrm{idtoeqv}(\mathrm{refl}_X) \equiv \mathrm{id}_X$. Vậy $\Phi(\mathrm{refl})$ là một đẳng cấu có cấu xạ là $\lambda x.\, x$. Đẳng cấu $\mathrm{idtoiso}(\mathrm{refl}) \equiv 1_{(X, u)}$ có cùng cấu xạ đó. Phần 2 của @prop:sipr-isomorphism-property cho một đường giữa chúng. Vậy $\Phi \sim \mathrm{idtoiso}$, và @lem:eqvt-homotopic-equivalence cho thấy $\mathrm{idtoiso}$ là một tương đương.
 :::
 
-Bước 4 là một khuôn mẫu mà ta còn dùng lại. Thường thì dễ tìm một tương đương nào đó từ các đường tới các đẳng cấu. Để biết rằng $\mathrm{idtoiso}$ là một tương đương, chỉ cần kiểm tra rằng tương đương tìm được đưa $\mathrm{refl}$ tới một đẳng cấu có cấu xạ $1_a$. Chứng minh cũng cho biết cách tính $\mathrm{isotoid}(f)$ trong $\mathsf{Set}_i$. Cho $e$ là tương đương mà $f$ và nghịch đảo của nó cho. Khi đó $\mathrm{isotoid}(f)$ là cặp gồm $\mathrm{ua}(e)$ và đường giữa hai chứng minh của $\mathrm{isSet}(Y)$.
+Bước 4 là một khuôn mẫu mà ta còn dùng lại. Thường thì dễ tìm một tương đương nào đó từ các đường tới các đẳng cấu. Để biết rằng $\mathrm{idtoiso}$ là một tương đương, chỉ cần kiểm tra rằng tương đương tìm được đưa $\mathrm{refl}$ tới một đẳng cấu có cấu xạ $1_a$. Chứng minh cũng cho biết cách tính $\mathrm{isotoid}(f)$ trong $\mathsf{Set}_i$. Gọi $e$ là tương đương do $f$ và nghịch đảo của nó xác định. Khi đó $\mathrm{isotoid}(f)$ là cặp gồm $\mathrm{ua}(e)$ và đường giữa hai chứng minh của $\mathrm{isSet}(Y)$.
 
 Các vật của $\mathsf{Set}_i$ tạo thành một 1-kiểu, theo @prop:sipr-objects-level, và nói chung không phải là một tập hợp. Chẳng hạn, tại vật $\mathbf{2}$ của $\mathsf{Set}_0$, vòng cho bởi phép đổi chỗ không phải là $\mathrm{refl}$, theo @prop:uafe-universe-not-set.
 

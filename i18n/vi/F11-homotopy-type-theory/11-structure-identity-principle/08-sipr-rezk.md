@@ -37,7 +37,7 @@ Phần 2. Lấy $P := \mathsf{y}(b)$, và gọi ánh xạ của phần 1 là $Y$
 Cho $\widehat{\mathcal{A}}$ là phạm trù con đầy của $\mathrm{PSh}(\mathcal{A})$ trên các tiền bó $P$ có $\| \sum_{a : \mathcal{A}_0} (\mathsf{y}(a) \cong P) \|$. Khi đó:
 
 1. $\widehat{\mathcal{A}}$ là một phạm trù đơn trị, với các vật trong $\mathcal{U}_{i+1}$ và các cấu xạ trong $\mathcal{U}_i$;
-2. hàm tử $I : \mathcal{A} \to \widehat{\mathcal{A}}$ với $I(a) := (\mathsf{y}(a), |(a, 1_{\mathsf{y}(a)})|)$ và $I(k) := \mathsf{y}(k)$ là đầy đủ và trung thành và toàn ánh cốt yếu.
+2. hàm tử $I : \mathcal{A} \to \widehat{\mathcal{A}}$ với $I(a) := (\mathsf{y}(a), |(a, 1_{\mathsf{y}(a)})|)$ và $I(k) := \mathsf{y}(k)$ là đầy đủ và trung thành, đồng thời toàn ánh cốt yếu.
 
 Chứng minh dùng tiên đề đơn trị cho $\mathcal{U}_i$ và cho $\mathcal{U}_{i+1}$.
 :::
@@ -48,7 +48,7 @@ Phần 1. Việc đẳng cấu theo nghĩa tồn tại thuần túy với một 
 Phần 2. Các cấu xạ của $\widehat{\mathcal{A}}$ là các cấu xạ của $\mathrm{PSh}(\mathcal{A})$, nên $I$ đầy đủ và trung thành theo phần 2 của @lem:sipr-yoneda. Cho $(P, s)$ là một vật của $\widehat{\mathcal{A}}$. Đích $\| \sum_a (I(a) \cong (P, s)) \|$ là một mệnh đề. Theo @cor:trnc-recursion áp dụng cho $s$, chỉ cần đưa mỗi $(a, h)$ với $h : \mathsf{y}(a) \cong P$ tới $|(a, h)|$. Ở đây $h$ là một đẳng cấu $I(a) \cong (P, s)$, vì các cấu xạ là như nhau.
 :::
 
-Một phạm trù đơn trị $\widehat{\mathcal{A}}$ cùng với một hàm tử đầy đủ và trung thành và toàn ánh cốt yếu từ $\mathcal{A}$ là một **bổ sung đầy đủ Rezk** (Rezk completion) của $\mathcal{A}$. Một hàm tử như vậy được gọi là một *tương đương yếu*. Bổ sung đầy đủ có một tính chất phổ dụng; ở đây ta chỉ phát biểu mà không chứng minh nó [@hottbook2013, Section 9.9]. Cho $\mathcal{B}$ là một phạm trù đơn trị. Khi đó phép hợp thành với $I$ cho một hàm tử $\mathrm{Fun}(\widehat{\mathcal{A}}, \mathcal{B}) \to \mathrm{Fun}(\mathcal{A}, \mathcal{B})$ là một tương đương trên các vật và trên mỗi tập hợp các cấu xạ. Vậy mỗi hàm tử từ $\mathcal{A}$ tới một phạm trù đơn trị mở rộng được tới $\widehat{\mathcal{A}}$ theo một cách duy nhất. Ahrens, Kapulkin và Shulman đã chứng minh các kết quả này [@ahrens2015].
+Một phạm trù đơn trị $\widehat{\mathcal{A}}$ cùng với một hàm tử đầy đủ và trung thành, đồng thời toàn ánh cốt yếu, từ $\mathcal{A}$ là một **bổ sung đầy đủ Rezk** (Rezk completion) của $\mathcal{A}$. Một hàm tử như vậy được gọi là một *tương đương yếu*. Bổ sung đầy đủ có một tính chất phổ dụng; ở đây ta chỉ phát biểu mà không chứng minh nó [@hottbook2013, Section 9.9]. Cho $\mathcal{B}$ là một phạm trù đơn trị. Khi đó phép hợp thành với $I$ cho một hàm tử $\mathrm{Fun}(\widehat{\mathcal{A}}, \mathcal{B}) \to \mathrm{Fun}(\mathcal{A}, \mathcal{B})$ là một tương đương trên các vật và trên mỗi tập hợp các cấu xạ. Vậy mỗi hàm tử từ $\mathcal{A}$ tới một phạm trù đơn trị mở rộng được tới $\widehat{\mathcal{A}}$ theo một cách duy nhất. Ahrens, Kapulkin và Shulman đã chứng minh các kết quả này [@ahrens2015].
 
 Hai ví dụ cho thấy bổ sung đầy đủ thêm vào những gì.
 
@@ -59,7 +59,7 @@ Hai ví dụ cho thấy bổ sung đầy đủ thêm vào những gì.
 Tiền phạm trù $\mathbf{B}G$ với $G = \mathbb{Z}/3$ và bổ sung đầy đủ Rezk của nó. Bên trái là một vật với ba đẳng cấu $0, 1, 2$ và không có vòng nào khác $\mathrm{refl}$. Bên phải là vật $I(\star)$ với ba vòng, mỗi vòng ứng với một đẳng cấu, trong đó $0$ cho $\mathrm{refl}$. Hàm tử $I$ biến các đẳng cấu thành các đường.
 :::
 
-Trong ví dụ thứ hai, bổ sung đầy đủ có cùng các cấu xạ như $\mathbf{B}G$, và kiểu các vật của nó chỉ có một điểm, sai khác các đường theo nghĩa tồn tại thuần túy, với các vòng là $G$. Bổ sung đầy đủ đã biến các đẳng cấu của $\mathbf{B}G$ thành các đường. Phép dựng này nâng bậc vũ trụ của các vật lên một, từ $\mathcal{U}_i$ lên $\mathcal{U}_{i+1}$. Cuốn sách [@hottbook2013, Section 9.9] cho một phép dựng thứ hai bằng một kiểu quy nạp bậc cao, phép dựng này nằm lại trong vũ trụ của $\mathcal{A}$.
+Trong ví dụ thứ hai, bổ sung đầy đủ có cùng các cấu xạ như $\mathbf{B}G$, và kiểu các vật của nó chỉ có một điểm, sai khác các đường theo nghĩa tồn tại thuần túy, với các vòng là $G$. Bổ sung đầy đủ đã biến các đẳng cấu của $\mathbf{B}G$ thành các đường. Phép dựng này nâng bậc vũ trụ của các vật lên một, từ $\mathcal{U}_i$ lên $\mathcal{U}_{i+1}$. Cuốn sách [@hottbook2013, Section 9.9] cho một phép dựng thứ hai bằng một kiểu quy nạp bậc cao, phép dựng này vẫn nằm trong vũ trụ của $\mathcal{A}$.
 
 ::: check chk:sipr-rezk
 

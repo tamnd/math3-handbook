@@ -45,7 +45,7 @@ reviewed_by: ""
 
 ::: answer chk:sipr-functors
 
-1. Một hàm tử là một tập hợp $X$ cùng với một tác động $F(g) : X \to X$ của $G$. Một phép biến đổi tự nhiên $F \Rightarrow F'$ là một ánh xạ $\gamma_\star : X \to X'$ duy nhất với $F'(g) \circ \gamma_\star = \gamma_\star \circ F(g)$ với mọi $g$.
+1. Một hàm tử là một tập hợp $X$ cùng với một tác động $F(g) : X \to X$ của $G$. Một phép biến đổi tự nhiên $F \Rightarrow F'$ chỉ là một ánh xạ $\gamma_\star : X \to X'$ với $F'(g) \circ \gamma_\star = \gamma_\star \circ F(g)$ với mọi $g$.
 2. Một đường $F = G$ gồm một đường $F_0 = G_0$ giữa các ánh xạ vào $\mathcal{B}_0$ và một đường giữa các dữ liệu cấu xạ. Không có đường nào trong $\mathcal{A}_0$ xuất hiện, và chỉ $\mathrm{isotoid}$ của $\mathcal{B}$ được dùng.
 3. Trong phép dựng $\mathrm{isotoid}(\gamma)$, để có đường $\gamma_b \circ F(f) \circ \gamma_a^{-1} = G(f)$.
 :::
@@ -60,7 +60,7 @@ reviewed_by: ""
 ::: answer chk:sipr-rezk
 
 1. Lấy $\mathcal{A} := \mathbf{B}G$ với một nhóm $G$ có từ hai phần tử trở lên. Khi đó $\mathcal{A}_0 \equiv \mathbf{1}$ có một vòng, nhưng $I(\star)$ có một vòng cho mỗi phần tử của $G$.
-2. Định lý nói rằng $I$ là một tương đương tiền phạm trù, vì $I$ đầy đủ và trung thành và toàn ánh cốt yếu. @exr:sipr-equivalence-path cho nhiều hơn: $I_0$ là một tương đương.
+2. Định lý nói rằng $I$ là một tương đương tiền phạm trù, vì $I$ đầy đủ và trung thành, đồng thời toàn ánh cốt yếu. @exr:sipr-equivalence-path cho nhiều hơn: $I_0$ là một tương đương.
 3. $\widehat{\mathbf{B}G}$ đơn trị, nên vòng cho một đẳng cấu $\mathsf{y}(\star) \cong \mathsf{y}(\star)$. Theo phần 2 của @lem:sipr-yoneda, đẳng cấu này là $\mathsf{y}(g)$ với đúng một $g : \mathrm{hom}(\star, \star)$, tức là một phần tử của $G$.
 :::
 

@@ -14,7 +14,7 @@ Tên của bổ sung đầy đủ đến từ lý thuyết đồng luân. Rezk �
 
 ## Đi tiếp từ đây
 
-Ahrens, North, Shulman và Tsementzis đã chứng minh nguyên lý đơn trị cho các cấu trúc được cho bởi các chữ ký, bao gồm các phạm trù và các phạm trù bậc cao [@ahrensnorthshulmantsementzis2025]. Buchholtz, van Doorn và Rijke định nghĩa một nhóm là các vòng của một kiểu liên thông có điểm gốc, và nhờ đó có được các nhóm bậc cao [@buchholtzvandoornrijke2018]. Các thư viện UniMath và agda-unimath hình thức hóa các phạm trù đơn trị [@unimath2026; @agdaunimath2026].
+Ahrens, North, Shulman và Tsementzis đã chứng minh nguyên lý đơn trị cho các cấu trúc được cho bởi các bộ ký hiệu, bao gồm các phạm trù và các phạm trù bậc cao [@ahrensnorthshulmantsementzis2025]. Buchholtz, van Doorn và Rijke định nghĩa một nhóm là các vòng của một kiểu liên thông có điểm gốc, và nhờ đó có được các nhóm bậc cao [@buchholtzvandoornrijke2018]. Các thư viện UniMath và agda-unimath hình thức hóa các phạm trù đơn trị [@unimath2026; @agdaunimath2026].
 
 Chương 12 so sánh cuốn sách này với Lean và Mathlib, nơi một chứng minh của một đẳng thức không mang dữ liệu nào và không điều gì trong chương này là một định lý.
 

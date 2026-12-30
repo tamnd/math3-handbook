@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong lý thuyết phạm trù dựa trên tập hợp, một hàm tử đầy đủ và trung thành và toàn ánh cốt yếu có một nghịch đảo chỉ sai khác một đẳng cấu, nhưng chứng minh chọn một tạo ảnh cho mỗi vật. Cuốn sách [@hottbook2013, Section 9.4] ghi nhận rằng ở đó, phát biểu này tương đương với tiên đề chọn. Với các phạm trù đơn trị, không cần chọn: tạo ảnh là duy nhất, nên có thể định nghĩa nó. Mục này chứng minh điều đó, và dùng các tập hữu hạn để chỉ ra rằng tính đơn trị của nguồn là quan trọng.
+Trong lý thuyết phạm trù dựa trên tập hợp, một hàm tử đầy đủ và trung thành, đồng thời toàn ánh cốt yếu, có một nghịch đảo chỉ sai khác một đẳng cấu, nhưng chứng minh chọn một tạo ảnh cho mỗi vật. Cuốn sách [@hottbook2013, Section 9.4] ghi nhận rằng ở đó, phát biểu này tương đương với tiên đề chọn. Với các phạm trù đơn trị, không cần chọn: tạo ảnh là duy nhất, nên có thể định nghĩa nó. Mục này chứng minh điều đó, và dùng các tập hữu hạn để chỉ ra rằng tính đơn trị của nguồn là quan trọng.
 
 ## Hàm tử đầy đủ và trung thành
 
@@ -17,8 +17,8 @@ Cho $F : \mathcal{A} \to \mathcal{B}$ là một hàm tử giữa các tiền ph�
 
 Một hàm tử đầy đủ và trung thành cũng phản ánh đẳng cấu. Nếu $F(f)$ có nghịch đảo $k$ thì $F_{a,a'}^{-1}(k)$ là một nghịch đảo của $f$, vì $F$ đưa cả hai cấu xạ hợp thành tới các cấu xạ đồng nhất, và $F_{a,a}$ và $F_{a',a'}$ là đơn ánh. Vậy $F$ cho một tương đương $(a \cong a') \simeq (F(a) \cong F(a'))$.
 
-::: theorem thm:sipr-fully-faithful (Hàm tử đầy đủ và trung thành và toàn ánh cốt yếu) {lean="none: Mathlib has the class CategoryTheory.Functor.IsEquivalence and the noncomputable Functor.asEquivalence, which picks a preimage of each object by choice; the version without choice needs univalent categories; no tie in math3-lean yet"}
-Cho $\mathcal{A}$ là một phạm trù đơn trị, $\mathcal{B}$ là một tiền phạm trù và $F : \mathcal{A} \to \mathcal{B}$ là một hàm tử đầy đủ và trung thành và toàn ánh cốt yếu. Khi đó $F$ là một tương đương tiền phạm trù (@def:sipr-functor). Chứng minh không dùng tiên đề chọn và không dùng tiên đề nào ngoài tính đơn trị của $\mathcal{A}$.
+::: theorem thm:sipr-fully-faithful (Hàm tử đầy đủ và trung thành, đồng thời toàn ánh cốt yếu) {lean="none: Mathlib has the class CategoryTheory.Functor.IsEquivalence and the noncomputable Functor.asEquivalence, which picks a preimage of each object by choice; the version without choice needs univalent categories; no tie in math3-lean yet"}
+Cho $\mathcal{A}$ là một phạm trù đơn trị, $\mathcal{B}$ là một tiền phạm trù và $F : \mathcal{A} \to \mathcal{B}$ là một hàm tử đầy đủ và trung thành, đồng thời toàn ánh cốt yếu. Khi đó $F$ là một tương đương tiền phạm trù (@def:sipr-functor). Chứng minh không dùng tiên đề chọn và không dùng tiên đề nào ngoài tính đơn trị của $\mathcal{A}$.
 :::
 
 ::: proof
@@ -62,7 +62,7 @@ Không có cặp nào gồm một ánh xạ $G_0 : \mathsf{FinSet}_0 \to \mathbb
 :::
 
 ::: proof
-Cho $G_0$ và $\varepsilon$. Kiểu $\mathbf{2}$ là một tập hợp có một tương đương tới $\mathrm{Fin}(2)$, nên nó cho một vật $\mathbf{2}$ của $\mathsf{FinSet}$. Đường $\mathrm{ua}(\mathrm{exch}) : \mathbf{2} = \mathbf{2}$ cho một vòng $\ell$ tại vật này, theo @prop:ntyp-subtype-paths dùng hai lần. Áp dụng $\mathrm{apd}_\varepsilon$ cho $\ell$, với họ $Y \mapsto (\mathrm{Fin}(G_0(Y)) \to Y)$ của các ánh xạ nằm dưới. Theo @prop:pths-transport-functions,
+Cho $G_0$ và $\varepsilon$. Kiểu $\mathbf{2}$ là một tập hợp có một tương đương tới $\mathrm{Fin}(2)$, nên nó cho một vật $\mathbf{2}$ của $\mathsf{FinSet}$. Đường $\mathrm{ua}(\mathrm{exch}) : \mathbf{2} = \mathbf{2}$ cho một vòng $\ell$ tại vật này, theo @prop:ntyp-subtype-paths dùng hai lần. Áp dụng $\mathrm{apd}_\varepsilon$ cho $\ell$, với họ $Y \mapsto (\mathrm{Fin}(G_0(Y)) \to Y)$ của các ánh xạ nền. Theo @prop:pths-transport-functions,
 $$ \mathrm{transport}(\ell, \varepsilon_{\mathbf{2}}) = \lambda v.\, \mathrm{transport}^{Y \mapsto Y}\bigl(\ell, \varepsilon_{\mathbf{2}}(\mathrm{transport}^{Y \mapsto \mathrm{Fin}(G_0(Y))}(\ell^{-1}, v))\bigr). $$
 Phép vận chuyển bên trong là dọc theo $\mathrm{ap}_{G_0}(\ell^{-1})$, theo phần 3 của @prop:pths-transport-laws, và đường này là $\mathrm{refl}$, vì $\mathbb{N}$ là một tập hợp. Phép vận chuyển bên ngoài là $\mathrm{exch}$ theo @lem:uafe-transport-ua. Vậy $\mathrm{apd}_\varepsilon(\ell)$ cho $\mathrm{exch}(\varepsilon_{\mathbf{2}}(v)) = \varepsilon_{\mathbf{2}}(v)$ với mọi $v$. Lấy $v := \varepsilon_{\mathbf{2}}^{-1}(0_{\mathbf{2}})$. Khi đó $\mathrm{exch}(0_{\mathbf{2}}) = 0_{\mathbf{2}}$ sai khác các đường, nghĩa là $1_{\mathbf{2}} = 0_{\mathbf{2}}$, điều mà @prop:mltt-true-false bác bỏ. Một tương đương tiền phạm trù sẽ cho các $G_0$ và $\varepsilon$ như vậy.
 :::

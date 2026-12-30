@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong công việc hằng ngày, một nhà toán học nói “cùng một nhóm” về hai nhóm đẳng cấu, rồi dùng nhóm này thay cho nhóm kia. Lý thuyết tập hợp không đỡ cho thói quen này: hai nhóm đẳng cấu có thể có các phần tử khác nhau, và một phát biểu về nhóm này không nhất thiết đúng với nhóm kia. Với tính đơn trị, thói quen này trở thành một định lý. Chương này định nghĩa các tiền phạm trù, trong đó các vật tạo thành một kiểu và các cấu xạ tạo thành các tập hợp. Chương gọi một tiền phạm trù là đơn trị khi các đường giữa các vật của nó chính là các đẳng cấu của nó. Sau đó chương chứng minh nguyên lý đồng nhất cấu trúc: các cấu trúc thuộc một loại chuẩn trên các vật của một phạm trù đơn trị lại tạo thành một phạm trù đơn trị. Nhóm, vị nhóm, thứ tự bộ phận và không gian tôpô là các ví dụ. @fig:sipr-tables cho thấy bốn bảng của các nhóm có bốn phần tử, ví dụ đầu tiên của chương.
+Trong công việc hằng ngày, một nhà toán học nói “cùng một nhóm” về hai nhóm đẳng cấu, rồi dùng nhóm này thay cho nhóm kia. Lý thuyết tập hợp không hỗ trợ thói quen này: hai nhóm đẳng cấu có thể có các phần tử khác nhau, và một phát biểu về nhóm này không nhất thiết đúng với nhóm kia. Với tính đơn trị, thói quen này trở thành một định lý. Chương này định nghĩa các tiền phạm trù, trong đó các vật tạo thành một kiểu và các cấu xạ tạo thành các tập hợp. Chương gọi một tiền phạm trù là đơn trị khi các đường giữa các vật của nó chính là các đẳng cấu của nó. Sau đó chương chứng minh nguyên lý đồng nhất cấu trúc: các cấu trúc thuộc một loại chuẩn trên các vật của một phạm trù đơn trị lại tạo thành một phạm trù đơn trị. Nhóm, vị nhóm, thứ tự bộ phận và không gian tôpô là các ví dụ. @fig:sipr-tables cho thấy bốn bảng của các nhóm có bốn phần tử, ví dụ đầu tiên của chương.
 
 ::: figure fig:sipr-tables {fig=f11-sipr-tables width=0.95}
 Bốn bảng của các nhóm có bốn phần tử. Bảng $T_1$ là phép cộng modulo $4$, $T_2$ là phép nhân của $1, i, -1, -i$, $T_3$ là phép nhân của $1, 3, 5, 7$ modulo $8$, và $T_4$ là nhóm bốn Klein. Mỗi màu đánh dấu một tên phần tử trong bảng của chính nó. Các bảng $T_1$ và $T_2$ đẳng cấu với nhau, và $T_3$ và $T_4$ cũng vậy.
@@ -17,7 +17,7 @@ Bốn bảng của các nhóm có bốn phần tử. Bảng $T_1$ là phép cộ
 Học xong chương này, bạn có thể:
 
 - định nghĩa một tiền phạm trù, các đẳng cấu của nó và ánh xạ từ các đường giữa các vật tới các đẳng cấu, và chứng minh rằng việc là một đẳng cấu là một mệnh đề;
-- quyết định một tiền phạm trù có đơn trị hay không, và chứng minh rằng các tập hợp của một vũ trụ tạo thành một phạm trù đơn trị;
+- xác định một tiền phạm trù có đơn trị hay không, và chứng minh rằng các tập hợp của một vũ trụ tạo thành một phạm trù đơn trị;
 - phát biểu nguyên lý đồng nhất cấu trúc và áp dụng nó cho nhóm, thứ tự bộ phận và các cấu trúc khác, cùng với các tiên đề đơn trị mà mỗi trường hợp dùng;
 - chứng minh rằng các hàm tử vào một phạm trù đơn trị tạo thành một phạm trù đơn trị;
 - chứng minh rằng một hàm tử đầy đủ và trung thành, toàn ánh trên các vật sai khác một đẳng cấu theo nghĩa tồn tại thuần túy, là một tương đương mà không cần tiên đề chọn nào;
