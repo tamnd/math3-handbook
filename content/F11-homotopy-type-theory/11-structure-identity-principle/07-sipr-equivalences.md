@@ -11,7 +11,7 @@ Let $F : \mathcal{A} \to \mathcal{B}$ be a functor between precategories.
 1. $F$ is *fully faithful* if each map $F_{a,a'} : \mathrm{hom}(a, a') \to \mathrm{hom}(F(a), F(a'))$ is an equivalence.
 2. $F$ is *essentially surjective* if for each $b : \mathcal{B}_0$ there merely is an object $a$ with an isomorphism $F(a) \cong b$, that is, $\| \sum_{a : \mathcal{A}_0} (F(a) \cong b) \|$ has an element.
 
-A fully faithful functor also reflects isomorphisms. If $F(f)$ has the inverse $k$, then $F_{a,a'}^{-1}(k)$ is an inverse of $f$, since $F$ maps both composites to identities and $F_{a,a}$ is injective. So $F$ gives an equivalence $(a \cong a') \simeq (F(a) \cong F(a'))$.
+A fully faithful functor also reflects isomorphisms. If $F(f)$ has the inverse $k$, then $F_{a,a'}^{-1}(k)$ is an inverse of $f$, since $F$ maps both composites to identities and $F_{a,a}$ and $F_{a',a'}$ are injective. So $F$ gives an equivalence $(a \cong a') \simeq (F(a) \cong F(a'))$.
 
 ::: theorem thm:sipr-fully-faithful (Fully faithful and essentially surjective functors) {lean="none: Mathlib has the class CategoryTheory.Functor.IsEquivalence and the noncomputable Functor.asEquivalence, which picks a preimage of each object by choice; the version without choice needs univalent categories; no tie in math3-lean yet"}
 Let $\mathcal{A}$ be a univalent category, $\mathcal{B}$ a precategory and $F : \mathcal{A} \to \mathcal{B}$ a fully faithful and essentially surjective functor. Then $F$ is an equivalence of precategories (@def:sipr-functor). The proof uses no axiom of choice and no axiom beyond the univalence of $\mathcal{A}$.
