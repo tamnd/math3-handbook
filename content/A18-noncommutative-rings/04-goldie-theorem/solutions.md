@@ -21,7 +21,7 @@ title: Solutions
 ::: answer chk:gold-uniform-dimension
 
 1. $\mathbb{Z}/12 \cong \mathbb{Z}/4 \oplus \mathbb{Z}/3$, and $\mathbb{Z}$ is uniform. So the dimension is $1 + 1 + 1 = 3$.
-2. For example $2\mathbb{Z} \oplus \mathbb{Z}$. It is essential by @prop:gold-dimension-rules[1], since $\operatorname{u.dim} \mathbb{Z}^2 = 2$.
+2. For example $2\mathbb{Z} \oplus \mathbb{Z}$. It is essential by @prop:gold-dimension-rules[1], since its uniform dimension $2$ equals $\operatorname{u.dim} \mathbb{Z}^2$.
 3. Yes: for nonzero $u, v \in \mathbb{Q}$ there are nonzero integers $m, n$ with $mu = nv$, so two nonzero subgroups meet. No: $\mathbb{Q}(1, 0) \cap \mathbb{Q}(0, 1) = 0$.
 :::
 

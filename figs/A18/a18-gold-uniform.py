@@ -99,8 +99,8 @@ for k in range(len(V)):
 assert used == [3, 1]
 
 ALT = ("Three rows of boxes show families of submodules. Top: the essential sum of U 1, U 2 and U 3. Next row: V 1 and V 2. "
-       "An arrow, marked W equals V 2 meets U 3 in 0, leads to the row U 3 and V 2. A second arrow, marked U 3 meets U 1 "
-       "in 0, leads to the row U 3 and U 1.")
+       "An arrow, marked W equals V 2 and W meets U 3 in 0, leads to the row U 3 and V 2. A second arrow, marked W "
+       "equals U 3 and W meets U 1 in 0, leads to the row U 3 and U 1.")
 
 SIZE = (4.6, 2.4)
 

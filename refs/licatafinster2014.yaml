@@ -1,0 +1,11 @@
+key: licatafinster2014
+type: article
+authors: [Daniel R. Licata, Eric Finster]
+title: Eilenberg-MacLane spaces in homotopy type theory
+journal: "Proceedings of the Joint Meeting of the Twenty-Third EACSL Annual Conference on Computer Science Logic (CSL) and the Twenty-Ninth Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)"
+volume: "CSL-LICS 2014"
+year: 2014
+pages: 1-9
+doi: 10.1145/2603088.2603153
+open: false
+note: Gives a construction of the Eilenberg-MacLane spaces K(G, n) as types, checked in Agda. By the account of its authors and of Hou, Finster, Licata and Lumsdaine (2016), the construction uses the Freudenthal suspension theorem.

@@ -1,0 +1,9 @@
+title: "Vật thể cực và bất đẳng thức Blaschke-Santaló"
+budget: 38
+concepts: [volume-product, santalo-point, blaschke-santalo-inequality, unconditional-body, hanner-polytope, zonoid]
+figures: [g26-plbd-polygons, g26-plbd-steiner, g26-plbd-contact, g26-plbd-cones, g26-plbd-vertex]
+sources: [fradelizimeyerzvavitch2023, meyerpajor1990, meyer1986, reisner1986, gordonmeyerreisner1988, bourgainmilman1987, kuperberg2008, iriyehshibata2020, fradelizi2022, barthefradelizi2013, mahler1939, openai2026mahlersym, openai2026mahlergen, openai2026cd]
+source: content/G26-convex-geometry/10-polar-bodies/chapter.yaml
+source_hash: "eb421687"
+translator: agent
+reviewed_by: ""

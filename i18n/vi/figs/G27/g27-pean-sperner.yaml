@@ -1,0 +1,3 @@
+# The alt text of figs/G27/g27-pean-sperner.py in Vietnamese.
+alt:
+  g27-pean-sperner: "Một tam giác được cắt thành sáu tam giác bởi các trung điểm của các cạnh và tâm của nó. Mỗi đỉnh mang một nhãn 0, 1 hoặc 2. Các cạnh có hai đầu mút mang nhãn 0 và 1 được vẽ đậm. Các mũi tên bắt đầu ở phần đậm của cạnh đáy, đi qua ba tam giác qua các cạnh đậm, và kết thúc trong tam giác tô màu ở phía trên bên trái, tam giác mang đủ ba nhãn."
