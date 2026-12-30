@@ -9204,3 +9204,12 @@
     vi: [các hàm đối xứng bị quên]
   home: D6/03-hall-inner-product/05-hinn-orthonormal
   prerequisites: [omega-involution, monomial-symmetric-function, hall-inner-product]
+- id: skewing-operator
+  term:
+    en: skewing operator
+    vi: toán tử làm lệch
+  forms:
+    en: [skewing operators, skewing]
+    vi: [các toán tử làm lệch]
+  home: D6/03-hall-inner-product/07-hinn-skewing
+  prerequisites: [hall-inner-product, power-sum-symmetric-function]
