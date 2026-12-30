@@ -2,7 +2,7 @@
 title: Fifteen schoolgirls
 ---
 
-In 1850 a yearly magazine of puzzles in England asked the following question. We give it in our own words, and the notes have the original.
+In 1850 a yearly almanac with puzzles in England asked the following question. We give it in our own words, and the notes have the original.
 
 Fifteen girls of a school go for a walk on each of the seven days of a week. They walk in five rows of three. Can you arrange them so that no two girls walk in the same row on two days?
 
