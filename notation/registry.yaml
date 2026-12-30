@@ -24990,7 +24990,7 @@ symbols:
     volume: D13
   # D15 Randomized Algorithms, Chapter 8
   - latex: '\Gamma[.]'
-    meaning: 'an event, or a set of events, together with its neighbours in a dependency graph, as $\Gamma[i]$ or $\Gamma[I]$'
+    meaning: 'the list, or the set, of an event or a set of events together with its neighbours in a dependency graph, as $\Gamma[i]$ or $\Gamma[I]$'
     concept: event-dependency-graph
     volume: D15
   - latex: '\operatorname{code}(.)'

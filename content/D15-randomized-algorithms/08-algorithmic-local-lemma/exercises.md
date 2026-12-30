@@ -85,7 +85,7 @@ An edge colouring is acyclic if it is proper and no cycle has only two colours. 
 ::: exercise exr:alll-squares {level=4}
 A square is a word of the form $xx$ with $x$ not empty. Let $L_1, \dots, L_n$ be sets of $4$ symbols each. Grytczuk, Kozik and Micek showed that some word $a_1 \dots a_n$ with $a_i \in L_i$ contains no square [@grytczukkozikmicek2013]. Prove it by entropy compression.
 
-1. Keep a word without squares, of length $\ell$. At each step draw $a_{\ell+1}$ uniformly from $L_{\ell+1}$. If a square appears, show that it is a suffix $xx$, and erase the last $|x|$ symbols.
+1. Keep a word without squares, of length $\ell$. At each step draw $a_{\ell+1}$ uniformly from $L_{\ell+1}$. If a square appears, show that it is a suffix. Take the shortest square suffix $xx$, and erase the last $|x|$ symbols.
 2. Record a step as $\mathsf{U}$ and an erased symbol as $\mathsf{D}$. Show that the record and the final word determine the drawn symbols.
 3. Show that the number of records of $M$ steps that end at length $\ell$ is at most $\binom{2M - \ell}{M} \le \binom{2M}{M}2^{-\ell}$.
 4. Use $\binom{2M}{M} \le 4^M/\sqrt{3M + 1}$ to show that the probability that the word is shorter than $n$ after $M$ steps is less than $2^n/\sqrt{3M + 1}$. Conclude.

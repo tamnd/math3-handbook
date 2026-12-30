@@ -11,7 +11,7 @@ title: Solutions
 
 ::: answer chk:alll-resampling
 
-1. The log is $C_1, C_2, C_5, C_5, C_4$. The root is $C_4$. Step $4$ resampled $C_5$, a neighbour of $C_4$, so it is a child of the root. Step $3$ resampled $C_5$, which is near both vertices, so it goes below the deeper one. Steps $2$ and $1$ are not near $C_4$ or $C_5$. So $\tau(5)$ is the path $C_4, C_5, C_5$, with the bound $8^{-3} = 1/512$.
+1. The record is $C_1, C_2, C_5, C_5, C_4$. The root is $C_4$. Step $4$ resampled $C_5$, a neighbour of $C_4$, so it is a child of the root. Step $3$ resampled $C_5$, which is near both vertices, so it goes below the deeper one. Steps $2$ and $1$ are not near $C_4$ or $C_5$. So $\tau(5)$ is the path $C_4, C_5, C_5$, with the bound $8^{-3} = 1/512$.
 :::
 
 ::: answer chk:alll-incompressible
@@ -55,7 +55,7 @@ The edges are $C_1C_2$ ($x_3$), $C_1C_4$ ($x_1$), $C_1C_5$ ($x_2$), $C_2C_3$ ($x
 :::
 
 ::: solution exr:alll-mean-length
-There are $2^j$ strings of length $j$. The mean is least when $E$ uses the shortest strings: all strings of length $0$ to $N - 1$, which are $2^N - 1$, and one of length $N$. So the sum of the lengths is at least $\sum_{j=0}^{N-1} j\,2^j + N = (N - 2)2^N + 2 + N$. Divide by $2^N$.
+There are $2^j$ strings of length $j$. If a code word is longer than some string that is not a code word, putting that string in its place keeps $E$ injective and lowers the sum. So the sum is least when $E$ uses all strings of length $0$ to $N - 1$, which are $2^N - 1$, and one of length $N$. Hence the sum of the lengths is at least $\sum_{j=0}^{N-1} j\,2^j + N = (N - 2)2^N + 2 + N$. Divide by $2^N$.
 :::
 
 ::: solution exr:alll-sink-independent

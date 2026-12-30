@@ -24,7 +24,7 @@ $$
 Since $E$ is injective, at most $2^L - 1$ elements $r$ of $B$ have $|E(r)| < L$. Each element of $\{0, 1\}^N$ has the probability $2^{-N}$. So the probability is at most $(2^{N-c} - 1)/2^N$, which is less than $2^{-c}$.
 :::
 
-The lemma says nothing about one fixed string. It is a statement about the uniform law: few strings have a short code, so a random string rarely has one. In the language of Kolmogorov complexity, a typical string has no description much shorter than itself. Volume F5 treats this language; we need only the count above.
+The lemma says nothing about one fixed string. It is a statement about the uniform law: few strings have a short code, so a random string rarely has one. In the language of Kolmogorov complexity, a typical string has no description much shorter than itself. F5 Chapter 12 treats this language; we need only the count above.
 
 ## The method
 

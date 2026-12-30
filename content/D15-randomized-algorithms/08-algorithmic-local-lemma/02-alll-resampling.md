@@ -20,12 +20,12 @@ For formulas, @thm:lll-ksat asks for $e(d + 1) \le 2^k$ when each clause meets a
 
 ## The bound of Moser and Tardos
 
-@thm:lll-moser-tardos bounds the mean number of resamplings by @eq:lll-moser-tardos. For the ring this is $8 \cdot (1/3)/(2/3) = 4$. The simulation of @sec:alll-opening gave $1.6541 \pm 0.0104$. The bound is true, but it is more than twice the mean.
+@thm:lll-moser-tardos bounds the mean number of resamplings by @eq:lll-moser-tardos. For the ring this is $8 \cdot (1/3)/(2/3) = 4$.
 
-The proof of @thm:lll-moser-tardos keeps the log $C(1), C(2), \dots$ of the resampled events. For each step $t$ it builds the witness tree $\tau(t)$ of @def:lll-witness-tree. By @lem:lll-witness-tree a fixed tree occurs with probability at most the product of the probabilities of its labels.
+The proof of @thm:lll-moser-tardos keeps the record $C(1), C(2), \dots$ of the resampled events. For each step $t$ it builds the witness tree $\tau(t)$ of @def:lll-witness-tree. By @lem:lll-witness-tree a fixed tree occurs with probability at most the product of the probabilities of its labels.
 
 ::: example ex:alll-ring-witness (The witness trees of the hand run)
-The run of @ex:alll-ring-run has the log $C_1, C_2, C_5, C_5$.
+The run of @ex:alll-ring-run has the record $C_1, C_2, C_5, C_5$.
 
 1. The tree $\tau(4)$ has the root $C_5$. Step $3$ resampled $C_5$, which is near the root, so it becomes a child of the root. Steps $2$ and $1$ resampled $C_2$ and $C_1$, which are not near $C_5$. So $\tau(4)$ is a path of two vertices, and @lem:lll-witness-tree bounds its probability by $(1/8)^2 = 1/64$.
 2. The tree $\tau(3)$ is the single vertex $C_5$, since $C_2$ and $C_1$ are not near $C_5$.

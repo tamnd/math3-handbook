@@ -13,10 +13,10 @@ The events $A_v$ form an extremal instance, and its dependency graph is $G$.
 :::
 
 ::: proof
-The variables of $A_v$ are the edges at $v$. Since $G$ is simple, the events $A_u$ and $A_v$ with $u \ne v$ share a variable exactly when $uv$ is an edge, and then they share only $X_{uv}$. So the dependency graph of @def:lll-dependency-graph is $G$. Let $uv$ be an edge. If $A_u$ occurs, the edge $uv$ points to $u$, so $v$ has an edge out and is not a sink. So $A_u \cap A_v = \emptyset$, and the instance is extremal.
+The variables of $A_v$ are the edges at $v$. Since $G$ is simple, the events $A_u$ and $A_v$ with $u \ne v$ share a variable exactly when $uv$ is an edge, and then they share only $X_{uv}$. So the graph of @lem:lll-variables is $G$, and $G$ is a dependency graph. Let $uv$ be an edge. If $A_u$ occurs, the edge $uv$ points to $u$, so $v$ has an edge out and is not a sink. So $A_u \cap A_v = \emptyset$, and the instance is extremal.
 :::
 
-For this instance @alg:alll-prs has a short form. Guo, Jerrum and Liu give it as their Algorithm 3, and they credit it to Cohn, Pemantle and Propp, who also coined the name partial rejection sampling [@guojerrumliu2019].
+For this instance @alg:alll-prs has a short form. Guo, Jerrum and Liu give it as their Algorithm 3, and they credit it to Cohn, Pemantle and Propp [@guojerrumliu2019].
 
 ::: algorithm alg:alll-sink-popping (Sink popping) {lean="none: planned for Math3/D15/Ch08AlgorithmicLLL.lean"}
 Input: a finite simple graph with no isolated vertex that has a sink-free orientation. Output: a sink-free orientation.
@@ -47,7 +47,7 @@ The graph $K_4$ has $64$ orientations. A program that lists them finds $Z_0 = 32
 
 We ran @alg:alll-sink-popping $10^5$ times with the generator `rand.NewPCG(2026, 8)` of Go. All $32$ sink-free orientations came out, each between $2989$ and $3224$ times, and the $\chi^2$ statistic against the uniform law is $29.5$ on $31$ degrees of freedom. The mean number of rounds is $0.9981 \pm 0.0088$, a $95\%$ interval that contains $1$.
 
-The cycle $C_4$ has $Z_0 = 2$ of $16$ orientations and $Z_1 = 12$, so the mean number of resampled sinks is $6$. The program `TestPRSLaw` computes the exact mean number of rounds, $27/5$, and the exact law of the output on $K_4$ and $C_4$, which is uniform. For $C_4$ we have $p = \frac{1}{4} = p_c$, so @thm:alll-kolipaka-szegedy gives no bound.
+The cycle $C_4$ has $Z_0 = 2$ of $16$ orientations and $Z_1 = 12$, so the mean number of resampled sinks is $6$. For $C_4$ the program `TestPRSLaw` computes the exact mean number of rounds, $27/5$, and the exact law of the output on $K_4$ and $C_4$, which is uniform. For $C_4$ we have $p = \frac{1}{4} = p_c$, so @thm:alll-kolipaka-szegedy gives no bound.
 :::
 
 ::: example ex:alll-cube (The cube)
@@ -77,7 +77,7 @@ In this setting:
 3. Each vertex has one arrow out, so the visible cycles of a round share no vertex. Popping them one after the other is a sequence of pops, since a pop changes only the top arrows of its own vertices. So the rounds of @alg:alll-prs make one sequence of pops, and the stack entries that it reads are independent and new, as @alg:alll-prs asks. Wilson's algorithm is also a sequence of pops, and it ends with probability $1$, as @sec:rwg-wilson shows. When it ends, @lem:rwg-popping says that every sequence of pops pops exactly the same coloured cycles, each once, and then shows the same tree. So the rounds also stop, with the same cycles and the same tree.
 :::
 
-So @prop:alll-wilson-prs gives a second proof of the first part of @thm:rwg-wilson: Wilson's tree is the tree of @alg:alll-prs on the same stacks, and that tree is uniform. The new proof replaces the count of stacks by @thm:alll-prs-extremal. The function `PopRounds` in `lll.go` pops all visible cycles of a round at once.
+So @prop:alll-wilson-prs gives a second proof of the first part of @thm:rwg-wilson: Wilson's tree is the tree of @alg:alll-prs on the same stacks, and that tree is uniform.
 
 ::: example ex:alll-popping (Cycle popping on four vertices)
 Take the vertices $0, 1, 2, 3$, the edges $01$, $03$, $12$, $13$, $23$ and the root $0$. The stacks, top first, are $(2, 3, 0)$ at $1$, $(1, 1, 3)$ at $2$ and $(2, 0)$ at $3$; each entry is the head of the arrow.
@@ -93,7 +93,7 @@ Wilson's algorithm on the same stacks, from $1$ and then from $2$, gives the sam
 The rounds of @ex:alll-popping, with the root $0$ as a ring. The grey lines are the edges of the graph, and the arrows are the top arrows of the stacks. The arrows of the cycle that pops are in colour.
 :::
 
-The program `TestPoppingTrees` checks part 2 on all $208$ graphs with at most $6$ vertices, up to isomorphism, and every root. The number of choices of arrows with no cycle equals the number of spanning trees of the matrix-tree theorem (@thm:gmx-matrix-tree). For at most $4$ vertices it also checks that the exact law of the output is uniform. The program `TestWilsonIsPRS` checks part 3 on $1194$ random connected graphs with $2$ to $7$ vertices, from `rand.NewPCG(2026, 87)`. Each time the two algorithms give the same tree and the same pops.
+The program `TestPoppingTrees` checks part 2 on all $208$ graphs with at most $6$ vertices, up to isomorphism, and every root. The number of choices of arrows with no cycle equals the number of spanning trees of the matrix-tree theorem (@thm:gmx-matrix-tree). For at most $4$ vertices it also checks that the exact law of the output is uniform. The program `TestWilsonIsPRS` checks part 3 in $1194$ runs on random connected graphs with $2$ to $7$ vertices, from `rand.NewPCG(2026, 87)`. Each time the two algorithms give the same tree and the same pops.
 
 ::: check chk:alll-sink-free
 

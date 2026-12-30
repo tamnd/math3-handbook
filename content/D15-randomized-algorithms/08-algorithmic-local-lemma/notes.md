@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Moser gave the first algorithm that finds a satisfying assignment fast under a condition of the form of the local lemma, by the recursive procedure Fix [@moser2009]. At STOC 2009 he presented the proof that counts bits, and Fortnow wrote it down in the language of Kolmogorov complexity on the next day's blog post [@fortnow2009kolmogorov]. Tao gave the method its name, entropy compression [@tao2009entropy]. Moser and Tardos then proved the general lemma by an algorithm, with witness trees [@mosertardos2010].
+As Moser recalls [@moser2009], Beck, and then Alon, gave the first fast algorithms, for neighbourhoods of about $2^{k/48}$ and $2^{k/8}$ clauses. Moser reached $2^{k-5}$, the condition of the lemma up to a constant factor, with the recursive procedure Fix. At STOC 2009 he presented the proof that counts bits, and Fortnow wrote it down in the language of Kolmogorov complexity in a blog post of 2 June 2009 [@fortnow2009kolmogorov]. Tao gave the method its name, entropy compression [@tao2009entropy]. Moser and Tardos then proved the general lemma by an algorithm, with witness trees [@mosertardos2010].
 
 Shearer found the exact condition for a fixed dependency graph in 1985 [@shearer1985]. Kolipaka and Szegedy showed that the algorithm of Moser and Tardos works up to it, with the bound of @thm:alll-kolipaka-szegedy [@kolipakaszegedy2011]. Guo, Jerrum and Liu found partial rejection sampling and its exact cost on extremal instances [@guojerrumliu2019]. They saw that sink popping, due to Cohn, Pemantle and Propp, and Wilson's cycle popping [@wilson1996] are special cases.
 
@@ -22,7 +22,7 @@ Entropy compression soon left the local lemma. Grytczuk, Kozik and Micek used it
 
 ## Where it goes
 
-The next chapter samples by Markov chains, which approach the target law only in the limit. Partial rejection sampling is exact, but it needs the structure of @def:alll-extremal or the larger resampling sets of Guo, Jerrum and Liu. The counting algorithms of @sec:alll-known go the other way: they count first and then sample. Kolmogorov complexity, the theory behind @lem:alll-incompressible, has a volume of its own in this handbook.
+The next chapter samples by Markov chains, which approach the target law only in the limit. Partial rejection sampling is exact, but it needs the structure of @def:alll-extremal or the larger resampling sets of Guo, Jerrum and Liu.
 
 ## Other books
 

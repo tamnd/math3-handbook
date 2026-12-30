@@ -112,8 +112,6 @@ The time of a run is more than its number of calls. Each pass through step 2 of 
 The function `RandomCNF` draws a clause as $10$ distinct random variables with random signs. It draws a clause again if the clause would meet more than $127 = 2^7 - 1$ others, or if another clause would then meet more than $127$. With `rand.NewPCG(2026, 10)` it gives a formula with $n = 1200$ variables and $m = 1024$ clauses. Its longest list $\Gamma[C]$ has $110$ clauses, so $b = 7$.
 
 A call reads $10$ bits and writes at most $9$. Step 3 of the proof gives $|\operatorname{code}(r)| \le 2215 + 9t$, and the run has read $N = 1200 + 10t$ bits. These lines cross at $t = 1015$, as @fig:alll-bits shows. The program `TestNumbersK10` runs Solve with the bits of `rand.NewPCG(2026, 105)`. Two clauses are false at their turns, and each of the two calls makes its clause true at once. So the record has $1024 + 2 = 1026$ bits, and the run reads $1200 + 2 \cdot 10 = 1220$ bits.
-
-Over $10^4$ runs with `rand.NewPCG(2026, 11)` the mean number of calls is $1.0383 \pm 0.0202$ (95% interval). The mean number of false clauses at the start is $m/2^k = 1$. Most runs need about one call for each clause that is false at the start, and far fewer than the bound $m + 1 = 1025$.
 :::
 
 ::: figure fig:alll-bits {fig=d15-alll-bits width=0.8}

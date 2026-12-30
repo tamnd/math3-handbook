@@ -35,7 +35,7 @@ This is Theorem 2 of [@guojerrumliu2019], from [@shearer1985]; we do not prove i
 ::: example ex:alll-triangle (The triangle)
 Let $G$ be the triangle $K_3$. Its independent sets are $\emptyset$ and the three single vertices. So $q_i = p_i$ and $q_\emptyset = 1 - p_1 - p_2 - p_3$. Shearer's condition is $p_1 + p_2 + p_3 \le 1$, and with equal values it is $p \le 1/3$.
 
-Compare this with the earlier bounds for degree $2$. The symmetric lemma (@cor:lll-symmetric) allows $p \le 1/(3e) \approx 0.1226$. The general lemma with equal weights allows $p \le 4/27 \approx 0.1481$. Shearer's bound for all graphs of degree $2$ in @rem:lll-shearer is $p < 1/4$. The triangle allows more, since three events that are pairwise neighbours are like the union bound: they fail only when the sum of their probabilities is more than $1$.
+Compare this with the earlier bounds for degree $2$. The symmetric lemma (@cor:lll-symmetric) allows $p \le 1/(3e) \approx 0.1226$. The general lemma with equal weights allows $p \le 4/27 \approx 0.1481$. Shearer's bound for all graphs of degree $2$ in @rem:lll-shearer is $p < 1/4$. The triangle allows more. For three events that are pairwise neighbours, $q_\emptyset = 1 - p_1 - p_2 - p_3$, so Shearer's condition fails only when the sum of the probabilities is more than $1$, as for the union bound.
 :::
 
 ::: example ex:alll-path (The path with three vertices)
