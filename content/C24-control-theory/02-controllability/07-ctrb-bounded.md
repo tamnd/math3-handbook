@@ -62,7 +62,7 @@ $$ z(t) = e^{\lambda t} \Big( z(0) + \int_0^t e^{-\lambda s} q B u(s) \, ds \Big
 with $\gamma = \sum_i |q b_i|$, where $b_i$ are the columns of $B$. Hence $|z(t)| \ge e^{\alpha t} (|z(0)| - \gamma / \alpha)$. Since $q \ne 0$, some real $x^0$ has $q x^0 \ne 0$, and a multiple of it has $|q x^0| > \gamma / \alpha$. From this start $z(t) \ne 0$ for all $t \ge 0$, so $x(t) \ne 0$.
 :::
 
-The theorem is about steering to $0$, not about reaching each state. For $x' = -x + u$ with $|u| \le 1$ each state goes to $0$, but from $0$ the solution satisfies $|x(t)| \le \int_0^t e^{-(t-s)} \, ds < 1$. So no state with $|x| \ge 1$ is reached from $0$.
+The time depends on the start, and no single time serves all starts: each $\mathcal{N}_T$ is bounded, since its points $x$ have $|x| \le \sqrt m \int_0^T \lVert e^{-As} B \rVert \, ds$. The theorem is about steering to $0$, not about reaching each state. For $x' = -x + u$ with $|u| \le 1$ each state goes to $0$, but from $0$ the solution satisfies $|x(t)| \le \int_0^t e^{-(t-s)} \, ds < 1$. So no state with $|x| \ge 1$ is reached from $0$.
 
 ::: example ex:ctrb-oscillator (The oscillator with a bounded force)
 Take $x_1' = x_2$, $x_2' = -x_1 + u$ with $|u| \le 1$. The eigenvalues are $\pm i$ and the pair is controllable, so $\mathcal{N} = \mathbb{R}^2$. Here $e^{-As} b = (-\sin s, \cos s)^{\mathsf T}$, and for a unit vector $w$ there is a $\varphi$ with $w^{\mathsf T} e^{-As} b = \cos(s + \varphi)$. As in the proof, the largest value of $w^{\mathsf T} x$ on $\mathcal{N}_T$ is
@@ -71,7 +71,7 @@ reached by the control $u = \operatorname{sign} \cos(s + \varphi)$. Over a lengt
 :::
 
 ::: figure fig:ctrb-bounded {fig=c24-ctrb-bounded width=0.55}
-The oscillator $x'' + x = u$ with $|u| \le 1$: the boundaries of the sets $\mathcal{N}_T$ of starts that reach rest at the time $T$, for $T = \pi/2$, $\pi$, $3\pi/2$ and $2\pi$. The sets for $\pi$ and $2\pi$ are the discs of radius $2$ and $4$.
+The oscillator $x'' + x = u$ with $|u| \le 1$: the boundaries of the sets $\mathcal{N}_T$ of starts that reach rest at the time $T$, for $T = \pi/2$, $\pi$, $3\pi/2$ and $2\pi$. The closures of the sets for $\pi$ and $2\pi$ are the discs of radius $2$ and $4$.
 :::
 
 ::: check chk:ctrb-bounded

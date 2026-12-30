@@ -34,7 +34,7 @@ by @thm:minp-cayley-hamilton. Column $k$ of $S^{-1} A S$ holds the coordinates o
 
 Part 2, uniqueness. Let $S$ satisfy @eq:ctrb-controller-form. By @eq:ctrb-coordinates, $\mathcal{C}(A_c, e_n) = S^{-1} \mathcal{C}(A, b)$. Both matrices have rank $n$, so $S = \mathcal{C}(A, b) \, \mathcal{C}(A_c, e_n)^{-1}$, and no other $S$ is possible.
 
-Part 3. The rows of $z' = A_c z + e_n u$ are $z_k' = z_{k+1}$ for $k < n$ and $z_n' = -a_n z_1 - \dots - a_1 z_n + u$. The first rows give $z_k = z_1^{(k-1)}$, and the last row becomes @eq:ctrb-order-n.
+Part 3. The rows of $z' = A_c z + e_n u$ are $z_k' = z_{k+1}$ for $k < n$ and $z_n' = -a_n z_1 - \dots - a_1 z_n + u$. The first rows give $z_k = z_1^{(k-1)}$, so $z_1$ has $n - 1$ continuous derivatives, and $z_1^{(n-1)} = z_n$ is absolutely continuous. The last row becomes @eq:ctrb-order-n, for almost every $t$.
 :::
 
 The pair $(A_c, e_n)$ is the **controller canonical form** of $(A, b)$. It depends only on $\chi_A$. Each controllable pair $(A, b)$ with the same characteristic polynomial has the same controller form, so two such pairs are related by a unique change of coordinates.

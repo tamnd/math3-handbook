@@ -79,7 +79,7 @@ so $DF(0) = I$. Now @thm:inverse-function applies to $F$ on the open set $O$ at 
 If $U$ contains the balls of radius $\rho$ and $\varepsilon \le \rho$, these controls take values in $U$ almost everywhere, and the same proof applies.
 :::
 
-At an equilibrium, with $f(\bar x, \bar u) = 0$ and constant $\bar x$ and $\bar u$, the matrices $A$ and $B$ are constant, and the hypothesis is the Kalman rank condition. Chapter 11 uses the corollary along a curve that is not constant.
+At an equilibrium, with $f(\bar x, \bar u) = 0$ and constant $\bar x$ and $\bar u$, the matrices $A$ and $B$ are constant, and the hypothesis is the Kalman rank condition. By @thm:ctrb-kalman it then holds on each interval $[0, T]$. So for each $T > 0$, however short, the states that are reached from $\bar x$ at the time $T$ fill a neighbourhood of $\bar x$. Chapter 11 uses the corollary along a curve that is not constant.
 
 ::: example ex:ctrb-swinging-pendulum (A swinging pendulum)
 The pendulum $x_1' = x_2$, $x_2' = -\sin x_1 + u$ has the linearization along each solution $(\bar x, \bar u)$
@@ -88,7 +88,7 @@ Here $B_0 = (0, 1)^{\mathsf T}$ and $B_1 = A B_0 - B_0' = (1, 0)^{\mathsf T}$ at
 :::
 
 ::: figure fig:ctrb-tube {fig=c24-ctrb-tube width=0.8}
-The pendulum $x_1' = x_2$, $x_2' = -\sin x_1 + u$ from $(1, 0)$ on $[0, 2]$. Left: the swing $\bar x$ with $u = 0$ and four swings with nearby controls $u = \sum_i c_i v_i$, $|c| = 0.1$. Right: near $\bar x(2)$, the ends of the swings for all $c$ with $|c| = 0.05$ and $|c| = 0.1$. They are closed curves around $\bar x(2)$, so the ends fill a neighbourhood.
+The pendulum $x_1' = x_2$, $x_2' = -\sin x_1 + u$ from $(1, 0)$ on $[0, 2]$. (a) The swing $\bar x$ with $u = 0$ and four swings with nearby controls $u = \sum_i c_i v_i$, $|c| = 0.1$. (b) Near $\bar x(2)$, the ends of the swings for all $c$ with $|c| = 0.05$ and $|c| = 0.1$. They are closed curves around $\bar x(2)$, so the ends fill a neighbourhood.
 :::
 
 ::: check chk:ctrb-time-varying

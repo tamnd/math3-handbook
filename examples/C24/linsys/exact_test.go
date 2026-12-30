@@ -57,7 +57,9 @@ func checkForm(t *testing.T, a, b Rat) (int, Rat) {
 	return r, ta
 }
 
-// ex:ctrb-tanks-hautus: r = 2 and A_22 = -1.
+// ex:ctrb-tanks-hautus: r = 2 and A_22 = -1. The program takes the basis
+// e2, Ab, e1 and not the basis of the example, so A_11 and A_12 differ from
+// the text. By thm:ctrb-decomposition r and the polynomial of A_22 agree.
 func TestDecomposeTanks(t *testing.T) {
 	a := Ints([][]int64{{-1, 1, 0}, {1, -2, 1}, {0, 1, -1}})
 	r, ta := checkForm(t, a, Ints([][]int64{{0}, {1}, {0}}))
@@ -121,6 +123,9 @@ func TestControllerForm(t *testing.T) {
 	if want := MulRat(CtrbRat(a, b), InverseRat(CtrbRat(ac, e))); !EqualRat(s, want) {
 		t.Errorf("S differs from C(A, b) C(A_c, e_n)^{-1}")
 	}
+	if _, _, ok = ControllerForm(Ints([][]int64{{1, 0}, {0, 2}}), IdentityRat(2)); ok {
+		t.Errorf("a pair with two inputs has a controller form")
+	}
 	if _, _, ok = ControllerForm(IdentityRat(2), b[2:]); ok {
 		t.Errorf("the identity matrix has a controller form with one input")
 	}
@@ -137,5 +142,15 @@ func TestGramianBlock(t *testing.T) {
 				near(t, "W_T", w[i][j], v[i][j], 1e-9*math.Max(1, math.Abs(v[i][j])))
 			}
 		}
+	}
+}
+
+// ex:ctrb-satellite: the least energies from the block exponential.
+func TestSatelliteEnergyBlock(t *testing.T) {
+	a := Matrix{{0, 1, 0, 0}, {3, 0, 0, 2}, {0, 0, 0, 1}, {0, -2, 0, 0}}
+	b := Matrix{{0}, {0}, {0}, {1}}
+	d := []float64{0, 0, 1, 0}
+	for _, c := range []struct{ T, want, tol float64 }{{1, 10953.49, 0.05}, {2, 80.021, 1e-3}, {6, 0.019600, 1e-6}} {
+		near(t, "energy", Solve(GramianBlock(a, b, c.T), d)[2], c.want, c.tol)
 	}
 }
