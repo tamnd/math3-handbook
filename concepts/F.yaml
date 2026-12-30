@@ -9429,3 +9429,10 @@
     vi: latus rectum (cạnh thẳng)
   home: F12/04-archimedes-and-apollonius/07-arch-apollonius
   prerequisites: [symptom-of-conic, parabola]
+# F12 Chapter 5: China and India
+- id: fangcheng-method
+  term:
+    en: fangcheng rule
+    vi: quy tắc fangcheng
+  home: F12/05-china-and-india/03-cnin-fangcheng
+  prerequisites: [gaussian-elimination]

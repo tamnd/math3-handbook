@@ -5,7 +5,7 @@ title: "China and India: the Nine Chapters, Aryabhata, Brahmagupta and the Keral
 This chapter reads five texts. The Nine Chapters on the Mathematical Art came to us with the commentary that Liu Hui wrote in 263. A verse of Aryabhata gives a date that his translator reads as 499, and Brahmagupta wrote in 628. Bhaskara II completed his great work in 1150. The series for $\pi/4$ of the school of Madhava in Kerala were reported in English in 1834. Each text gives a rule, and each rule has a modern form with a proof. The chapter also asks what the modern form leaves out. @fig:cnin-board shows the first rule, which the Nine Chapters work out on a board of counting rods.
 
 ::: figure fig:cnin-board {fig=f12-cnin-board width=0.8}
-Problem 1 of the chapter fangcheng on a counting board, with one column for each condition and the first condition on the right. On the left the board as set up; on the right the board after the first move, which clears the top entry of the other two columns. Schematic drawing, not to scale; after the column board in Mikami's translation [@mikami1913, p. 18].
+Problem 1 of the chapter fangcheng on a counting board, with one column for each condition and the first condition on the right. On the left is the board as set up. On the right is the board after the first move, which clears the top entry of the other two columns. Schematic drawing, not to scale; after the column board in Mikami's translation [@mikami1913, p. 18].
 :::
 
 ## Goals

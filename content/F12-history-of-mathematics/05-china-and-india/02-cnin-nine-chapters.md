@@ -38,7 +38,7 @@ Each layer has its own date, and the layers do not carry labels. A date for a si
 
 This is the logic of the terminus post quem in @sec:srcm-dating, turned around. There a carbon date gives the earliest time at which a scribe could write on a leaf. Here a dated commentary gives the latest time at which a problem could enter the text. Neither tells you when the mathematics was first done.
 
-For this chapter the layers matter in a plain way. When @sec:cnin-fangcheng proves the rule of the eighth chapter, it proves a rule that the text states and does not prove. When @sec:cnin-liu-hui gives an argument with limits, the argument is Liu Hui's, of 263, and not part of the older text. The colors of the counting rods in @sec:cnin-fangcheng also come from Liu Hui.
+For this chapter the layers matter in a plain way. The rule of @sec:cnin-fangcheng is in the text, and the text does not prove it. The argument with limits in @sec:cnin-liu-hui is Liu Hui's, of 263.
 
 ## A rule from the seventh chapter
 
@@ -46,7 +46,7 @@ Mikami gives two problems of surplus and deficiency [@mikami1913, p. 16]. In the
 
 > Arrange the rates (a and a′) forwarded by the partners in buying things. What surpasses (b), or is deficient (b′), be each arranged below these rates, and then cross multiply with them.
 
-The rule goes on: the sum of the two products is the *shih*, the sum of surplus and deficiency is the *fa*, and each is divided by the difference of the rates. The quotients are the price and the number of persons. Mikami writes the problem as $y = ax - b$ and $y = a^{\prime}x + b^{\prime}$, with $y$ the price and $x$ the number of persons.
+The rule goes on. The sum of the two products is the *shih*, and the sum of surplus and deficiency is the *fa*. Each is divided by the difference of the rates. The quotients are the price and the number of persons. Mikami writes the problem as $y = ax - b$ and $y = a^{\prime}x + b^{\prime}$, with $y$ the price and $x$ the number of persons.
 
 ::: proposition prop:cnin-surplus (Surplus and deficiency) {lean="none: a two-line identity about rational numbers that the text proves by hand"}
 Let $a > a^{\prime}$, and let $b$ and $b^{\prime}$ be numbers. Suppose that $x$ persons buy a thing at price $y$, and that

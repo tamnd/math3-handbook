@@ -29,7 +29,7 @@ and these are the numbers that Mikami's translation gives (p. 20). Every number 
 
 ## What the chapter asks
 
-The board is an algorithm with a proof hidden in it. In @sec:cnin-fangcheng we prove that its moves are row operations on the transposed system, and so always give the solution when there is one. The same pattern runs through the chapter. A text gives a rule with numbers, we state the rule in modern terms and prove it, and then we ask what the restatement leaves out. @sec:cnin-nine-chapters says how the Nine Chapters reached us, and @sec:cnin-liu-hui turns to Liu Hui's circle and Zu Chongzhi's values of $\pi$. @sec:cnin-remainders and @sec:cnin-kuttaka treat remainders in China and in India. @sec:cnin-zero reads Brahmagupta's zero and the dates of the Bakhshali manuscript, and @sec:cnin-bhavana his work on $x^2 - Ny^2 = 1$. @sec:cnin-kerala ends with the Kerala series for $\pi/4$.
+The board is an algorithm with a proof hidden in it. In @sec:cnin-fangcheng we prove that its moves are row operations on the transposed system, and so always give the solution when there is one. The same pattern runs through the chapter. A text gives a rule with numbers. We state the rule in modern terms and prove it, and then we ask what the restatement leaves out. @sec:cnin-nine-chapters says how the Nine Chapters reached us, and @sec:cnin-liu-hui turns to Liu Hui's circle and Zu Chongzhi's values of $\pi$. @sec:cnin-remainders and @sec:cnin-kuttaka treat remainders in China and in India. @sec:cnin-zero reads Brahmagupta's zero and the dates of the Bakhshali manuscript, and @sec:cnin-bhavana his work on $x^2 - Ny^2 = 1$. @sec:cnin-kerala ends with the Kerala series for $\pi/4$.
 
 ::: check chk:cnin-opening
 
