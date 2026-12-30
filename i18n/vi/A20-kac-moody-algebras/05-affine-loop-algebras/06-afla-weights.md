@@ -1,7 +1,7 @@
 ---
 title: "Các trọng cơ bản và vectơ Weyl"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/06-afla-weights.md
-source_hash: "00000000"
+source_hash: "903aa047"
 translator: agent
 reviewed_by: ""
 ---

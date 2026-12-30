@@ -1,7 +1,7 @@
 ---
 title: "Sự thể hiện"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/04-afla-realization.md
-source_hash: "00000000"
+source_hash: "5f82f450"
 translator: agent
 reviewed_by: ""
 ---

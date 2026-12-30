@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.98pt" height="238.86pt" viewBox="0 0 249.98 238.86">
-<!-- figure a20-afla-cocycle from figs/A20/a20-afla-cocycle.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a20-afla-cocycle", "source": "figs/A20/a20-afla-cocycle.py", "function": "draw", "labels": [], "sha256": "885430a71df8acb34841b374ba9a70953401b7f1715c04a8f34c95de95f24869", "alt": "A square grid of dots with the horizontal coordinate m and the vertical coordinate n, both from -4 to 4. The dots on the line m + n = 0, from (-4, 4) down to (4, -4), are filled and carry the numbers -4, -3, ..., 4, the values of psi. All other dots are small and hollow, where psi is 0. The axes are labelled m and n."}</metadata>
+<!-- figure a20-afla-cocycle from figs/A20/a20-afla-cocycle.py, function draw; fig:afla-cocycle -->
+<metadata id="m3-figure">{"name": "a20-afla-cocycle", "source": "figs/A20/a20-afla-cocycle.py", "function": "draw", "labels": ["fig:afla-cocycle"], "sha256": "885430a71df8acb34841b374ba9a70953401b7f1715c04a8f34c95de95f24869", "alt": "A square grid of dots with the horizontal coordinate m and the vertical coordinate n, both from -4 to 4. The dots on the line m + n = 0, from (-4, 4) down to (4, -4), are filled and carry the numbers -4, -3, ..., 4, the values of psi. All other dots are small and hollow, where psi is 0. The axes are labelled m and n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

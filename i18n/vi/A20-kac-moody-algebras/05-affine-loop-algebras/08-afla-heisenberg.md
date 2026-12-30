@@ -1,7 +1,7 @@
 ---
 title: "Đại số con Heisenberg và các môđun lấy giá trị"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/08-afla-heisenberg.md
-source_hash: "00000000"
+source_hash: "a2dd3daa"
 translator: agent
 reviewed_by: ""
 ---

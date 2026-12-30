@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="173.64pt" viewBox="0 0 378.1 173.64">
-<!-- figure a20-afla-opening from figs/A20/a20-afla-opening.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a20-afla-opening", "source": "figs/A20/a20-afla-opening.py", "function": "draw", "labels": [], "sha256": "79a1dc0a74915a6967a00ee3391883c28fb7b0c44816e77369af7a162f98025f", "alt": "A grid of dots with the horizontal coordinate n from -3 to 3, the power of t, and the vertical coordinate k from -1 to 1: the top row is t^n e, the middle row t^n h, the bottom row t^n f. Four dots are filled and joined to the origin by arrows: e at (0, 1), f at (0, -1), t f at (1, -1) and t^{-1} e at (-1, 1). The other dots are hollow."}</metadata>
+<!-- figure a20-afla-opening from figs/A20/a20-afla-opening.py, function draw; fig:afla-opening -->
+<metadata id="m3-figure">{"name": "a20-afla-opening", "source": "figs/A20/a20-afla-opening.py", "function": "draw", "labels": ["fig:afla-opening"], "sha256": "79a1dc0a74915a6967a00ee3391883c28fb7b0c44816e77369af7a162f98025f", "alt": "A grid of dots with the horizontal coordinate n from -3 to 3, the power of t, and the vertical coordinate k from -1 to 1: the top row is t^n e, the middle row t^n h, the bottom row t^n f. Four dots are filled and joined to the origin by arrows: e at (0, 1), f at (0, -1), t f at (1, -1) and t^{-1} e at (-1, 1). The other dots are hollow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/exercises.md
-source_hash: "00000000"
+source_hash: "da4ad6aa"
 translator: agent
 reviewed_by: ""
 ---

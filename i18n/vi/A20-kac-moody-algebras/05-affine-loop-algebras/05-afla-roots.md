@@ -1,7 +1,7 @@
 ---
 title: "Các nghiệm, dạng bất biến và mức"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/05-afla-roots.md
-source_hash: "00000000"
+source_hash: "15c7551d"
 translator: agent
 reviewed_by: ""
 ---

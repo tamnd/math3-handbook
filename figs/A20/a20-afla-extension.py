@@ -30,10 +30,10 @@ def pi(p):
 assert all(pi(s(x)) == x and pi(s2(x)) == x for x in XS)
 assert all(s2(x)[0] - s(x)[0] == 0 and s2(x)[1] - s(x)[1] == MU * x for x in XS)
 
-ALT = ("A plane with a horizontal axis labelled L and a vertical axis labelled Z. Five vertical lines at x = -2 to 2 "
-       "are the fibres of the projection pi. The horizontal axis carries filled dots s(x) at the integers, and a line "
-       "of slope one half through the origin carries filled dots s'(x). At x = 2 a vertical arrow goes from s(2) up "
-       "to s'(2) and is labelled mu(2). A downward arrow at the right is labelled pi.")
+ALT = ("A horizontal line s(L), with filled dots at the integers x = -2 to 2, and five vertical lines through these "
+       "dots, the fibres of the projection pi; the leftmost is labelled pi^{-1}(-2). A second line s'(L) of slope one "
+       "half through the origin carries filled dots s'(x) on the same fibres. At x = 2 a vertical arrow goes from s(2) "
+       "up to s'(2) and is labelled mu(2). A downward arrow at the right is labelled pi.")
 
 
 @figure("a20-afla-extension", size=(FULL, 2.4), aspect="equal", alt=ALT)

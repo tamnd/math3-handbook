@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.9pt" height="234.61pt" viewBox="0 0 226.9 234.61">
-<!-- figure a20-afla-roots from figs/A20/a20-afla-roots.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a20-afla-roots", "source": "figs/A20/a20-afla-roots.py", "function": "draw", "labels": [], "sha256": "a83311f6727fcc87f406f67168a7283ac424b8aef938032b7e1589016adbc3b0", "alt": "Three flattened hexagons stacked one above the other, for the layers n = -1, 0, 1, joined by a vertical line through their centres labelled delta. The six corners of each hexagon are filled dots, the real roots alpha plus n delta. The centres of the top and bottom hexagons are hollow rings labelled 2, the root n delta of multiplicity 2; the centre of the middle hexagon has a small cross, since 0 is no root. Three dots are marked in the accent colour: alpha_1 and alpha_2 on the middle hexagon and alpha_0 = delta - theta on the top one."}</metadata>
+<!-- figure a20-afla-roots from figs/A20/a20-afla-roots.py, function draw; fig:afla-roots -->
+<metadata id="m3-figure">{"name": "a20-afla-roots", "source": "figs/A20/a20-afla-roots.py", "function": "draw", "labels": ["fig:afla-roots"], "sha256": "a83311f6727fcc87f406f67168a7283ac424b8aef938032b7e1589016adbc3b0", "alt": "Three flattened hexagons stacked one above the other, for the layers n = -1, 0, 1, joined by a vertical line through their centres labelled delta. The six corners of each hexagon are filled dots, the real roots alpha plus n delta. The centres of the top and bottom hexagons are hollow rings labelled 2, the root n delta of multiplicity 2; the centre of the middle hexagon has a small cross, since 0 is no root. Three dots are marked in the accent colour: alpha_1 and alpha_2 on the middle hexagon and alpha_0 = delta - theta on the top one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Đại số vòng và đối chu trình của nó"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/03-afla-loop.md
-source_hash: "00000000"
+source_hash: "a3f05804"
 translator: agent
 reviewed_by: ""
 ---

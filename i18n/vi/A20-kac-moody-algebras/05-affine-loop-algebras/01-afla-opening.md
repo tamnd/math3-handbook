@@ -1,7 +1,7 @@
 ---
 title: "Hai đối nghiệm trùng nhau"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/01-afla-opening.md
-source_hash: "00000000"
+source_hash: "4f3795f0"
 translator: agent
 reviewed_by: ""
 ---

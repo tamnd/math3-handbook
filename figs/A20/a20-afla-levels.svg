@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="109.2pt" viewBox="0 0 378.07 109.2">
-<!-- figure a20-afla-levels from figs/A20/a20-afla-levels.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a20-afla-levels", "source": "figs/A20/a20-afla-levels.py", "function": "draw", "labels": [], "sha256": "fdad9dcf928c67c31bafa12ed66d8f531935e8fff41a93e478f876006b3a7b5d", "alt": "Three panels, (a) k = 1, (b) k = 2, (c) k = 3. Each shows an equilateral triangle with the corners k Lambda_0 at the top, k Lambda_1 at the bottom left and k Lambda_2 at the bottom right. Filled dots sit at the points with barycentric coordinates m_i / k: the three corners for k = 1, the corners and the midpoints of the sides for k = 2, and ten points for k = 3, the corners, two points on each side and the centre, which is Lambda_0 + Lambda_1 + Lambda_2."}</metadata>
+<!-- figure a20-afla-levels from figs/A20/a20-afla-levels.py, function draw; fig:afla-levels -->
+<metadata id="m3-figure">{"name": "a20-afla-levels", "source": "figs/A20/a20-afla-levels.py", "function": "draw", "labels": ["fig:afla-levels"], "sha256": "fdad9dcf928c67c31bafa12ed66d8f531935e8fff41a93e478f876006b3a7b5d", "alt": "Three panels, (a) k = 1, (b) k = 2, (c) k = 3. Each shows an equilateral triangle with the corners k Lambda_0 at the top, k Lambda_1 at the bottom left and k Lambda_2 at the bottom right. Filled dots sit at the points with barycentric coordinates m_i / k: the three corners for k = 1, the corners and the midpoints of the sides for k = 2, and ten points for k = 3, the corners, two points on each side and the centre, which is Lambda_0 + Lambda_1 + Lambda_2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

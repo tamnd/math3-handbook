@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.37pt" height="183.67pt" viewBox="0 0 258.37 183.67">
-<!-- figure a20-afla-twisted from figs/A20/a20-afla-twisted.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a20-afla-twisted", "source": "figs/A20/a20-afla-twisted.py", "function": "draw", "labels": [], "sha256": "41528f6b797149d65069889b25d7cd95d7cb32ab5dcc8348eb24c23c0e49a689", "alt": "A grid of dots with the horizontal coordinate n from -2 to 3, the power of t, and the vertical coordinate w, the eigenvalue of ad H. The columns with even n have three dots at w = 1, 0, -1, the fixed part; the columns with odd n have five dots at w = 2, 1, 0, -1, -2, the part with sigma = -1. The dot e_0 at (0, 1) and the dot e_1 at (1, -2) are in the accent colour, with arrows from the origin; the dot at (1, 0), labelled delta, is hollow and larger."}</metadata>
+<!-- figure a20-afla-twisted from figs/A20/a20-afla-twisted.py, function draw; fig:afla-twisted -->
+<metadata id="m3-figure">{"name": "a20-afla-twisted", "source": "figs/A20/a20-afla-twisted.py", "function": "draw", "labels": ["fig:afla-twisted"], "sha256": "41528f6b797149d65069889b25d7cd95d7cb32ab5dcc8348eb24c23c0e49a689", "alt": "A grid of dots with the horizontal coordinate n from -2 to 3, the power of t, and the vertical coordinate w, the eigenvalue of ad H. The columns with even n have three dots at w = 1, 0, -1, the fixed part; the columns with odd n have five dots at w = 2, 1, 0, -1, -2, the part with sigma = -1. The dot e_0 at (0, 1) and the dot e_1 at (1, -2) are in the accent colour, with arrows from the origin; the dot at (1, 0), labelled delta, is hollow and larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

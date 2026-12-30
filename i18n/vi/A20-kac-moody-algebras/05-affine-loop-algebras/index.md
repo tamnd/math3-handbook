@@ -1,7 +1,7 @@
 ---
 title: "Đại số afin như mở rộng tâm của đại số vòng"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/index.md
-source_hash: "00000000"
+source_hash: "45fc4441"
 translator: agent
 reviewed_by: ""
 ---

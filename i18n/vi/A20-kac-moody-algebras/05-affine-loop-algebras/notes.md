@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/notes.md
-source_hash: "00000000"
+source_hash: "83811d2a"
 translator: agent
 reviewed_by: ""
 ---

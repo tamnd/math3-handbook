@@ -1,7 +1,7 @@
 ---
 title: "Tiếp theo là gì"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/09-afla-next.md
-source_hash: "00000000"
+source_hash: "2beff3fb"
 translator: agent
 reviewed_by: ""
 ---

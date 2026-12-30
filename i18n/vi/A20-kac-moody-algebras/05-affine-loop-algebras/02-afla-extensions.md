@@ -1,7 +1,7 @@
 ---
 title: "Các mở rộng tâm"
 source: content/A20-kac-moody-algebras/05-affine-loop-algebras/02-afla-extensions.md
-source_hash: "00000000"
+source_hash: "cfd06ddd"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ $$ \varphi_1([x, y]) = [\varphi_2 x + \tau x, \varphi_2 y + \tau y] = [\varphi_2
 $E$ là bao tuyến tính của các móc, nên $\varphi_1 = \varphi_2$.
 :::
 
-Vậy với $E$ hoàn hảo, chỉ còn câu hỏi về sự tồn tại của $\varphi$. Hai mở rộng tâm phổ dụng $E_1, E_2$ của $L$ thì đẳng cấu. Thật vậy, các ánh xạ $\varphi_{12}\colon E_1 \to E_2$ và $\varphi_{21}\colon E_2 \to E_1$ tồn tại, và $\varphi_{21} \varphi_{12}$ và $\mathrm{id}$ là hai ánh xạ $E_1 \to E_1$ trên $L$, nên chúng bằng nhau theo tính duy nhất. Tương tự, $\varphi_{12} \varphi_{21} = \mathrm{id}$.
+Vậy với $E$ hoàn hảo, chỉ còn câu hỏi về sự tồn tại của $\varphi$. Hai mở rộng tâm phổ dụng $E_1, E_2$ của $L$ thì đẳng cấu. Thật vậy, các ánh xạ $\varphi_{12}\colon E_1 \to E_2$ và $\varphi_{21}\colon E_2 \to E_1$ tồn tại, và $\varphi_{21} \varphi_{12}$ và $\mathrm{id}$ là hai ánh xạ $E_1 \to E_1$ tương thích với phép chiếu xuống $L$, nên chúng bằng nhau theo tính duy nhất. Tương tự, $\varphi_{12} \varphi_{21} = \mathrm{id}$.
 
 ::: check chk:afla-extensions
 
