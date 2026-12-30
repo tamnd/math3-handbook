@@ -10,11 +10,11 @@ Sáu người bỏ phiếu. Ứng cử viên A được ba phiếu, B được h
 
 Nếu không có điều kiện thì có $\frac{6!}{3!\,2!\,1!} = 60$ thứ tự. Thứ tự A, B, A, C, A, B của @fig:ptab-ballots là tốt. Thứ tự A, B, B, A, A, C là xấu, vì B dẫn trước sau ba phiếu. Với hai ứng cử viên, đây là một dạng của [[ballot-problem|bài toán lá phiếu]] của D1, và một phép phản xạ giải được nó. Với ba ứng cử viên, một phép phản xạ là không đủ.
 
-Vậy ta hãy viết ra các thứ tự tốt. Một bảng có một hàng cho mỗi ứng cử viên ghi lại một thứ tự: nếu phiếu thứ $k$ thuộc về một ứng cử viên, ta viết $k$ vào hàng của ứng cử viên đó. Thứ tự A, B, A, C, A, B cho các hàng $1\,3\,5$, $2\,6$ và $4$, hay $135|26|4$ với các vạch ngăn giữa các hàng. Các hàng tăng, vì các phiếu được đếm theo thứ tự $1, 2, 3, \dots$. Điều kiện về cách đếm trở thành một điều kiện về các cột. Phiếu thứ hai cho B phải đến sau phiếu thứ hai cho A, và điều tương tự đúng với mỗi số phiếu và với B và C. Vậy các cột cũng tăng. Các thứ tự tốt là các bảng Young chuẩn có hình dạng $(3, 2, 1)$, và có 16 bảng như vậy:
+Vậy ta hãy viết ra các thứ tự tốt. Một bảng có một hàng cho mỗi ứng cử viên ghi lại một thứ tự: nếu phiếu thứ $k$ thuộc về một ứng cử viên, ta viết $k$ vào hàng của ứng cử viên đó. Thứ tự A, B, A, C, A, B cho các hàng $1\,3\,5$, $2\,6$ và $4$, hay $135|26|4$ với các vạch ngăn giữa các hàng. Các hàng tăng, vì các phiếu được đếm theo thứ tự $1, 2, 3, \dots$. Điều kiện về cách đếm trở thành một điều kiện về các cột. Phiếu thứ hai cho B phải đến sau phiếu thứ hai cho A, và điều tương tự đúng với mỗi số phiếu và với B và C. Vậy các cột cũng tăng. Các thứ tự tốt là các bảng Young chuẩn có hình dạng $(3, 2, 1)$, và có 16 bảng Young như vậy:
 
 $$ \begin{aligned} & 123|45|6, \quad 123|46|5, \quad 124|35|6, \quad 124|36|5, \quad 125|34|6, \quad 125|36|4, \\ & 126|34|5, \quad 126|35|4, \quad 134|25|6, \quad 134|26|5, \quad 135|24|6, \quad 135|26|4, \\ & 136|24|5, \quad 136|25|4, \quad 145|26|3, \quad 146|25|3 . \end{aligned} $$
 
-Bảng đầu tiên là thứ tự A, A, A, B, B, C, và bảng cuối cùng là A, B, C, A, B, A.
+Bảng Young đầu tiên ứng với thứ tự A, A, A, B, B, C, và bảng Young cuối cùng ứng với A, B, C, A, B, A.
 
 A8 có một công thức cho số này. [[hook-length|Độ dài móc]] của một ô đếm chính ô đó, các ô bên phải nó trong hàng của nó và các ô bên dưới nó trong cột của nó. Các độ dài móc của $(3, 2, 1)$ là $5, 3, 1$ ở hàng thứ nhất, $3, 1$ ở hàng thứ hai và $1$ ở hàng thứ ba. [[hook-length-formula|Công thức độ dài móc]] cho
 
