@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.28pt" height="97.48pt" viewBox="0 0 294.28 97.48">
 <!-- figure a17-wmin-interlacing from figs/A17/a17-wmin-interlacing.py, function interlacing; fig:wmin-interlacing -->
-<metadata id="m3-figure">{"name": "a17-wmin-interlacing", "source": "figs/A17/a17-wmin-interlacing.py", "function": "interlacing", "labels": ["fig:wmin-interlacing"], "sha256": "ec00c77bfc5d71f52e7f30ab3c03311db4b1d0e9555f750bb55606737f05e9da", "alt": "Two rows of points on a number line from -2 to 2. The upper row, P 4, has dots at about 1.62, 0.62, -0.62 and -1.62. The lower row, P 3, has dots at 1.41, 0 and -1.41. Three shaded strips run between neighbouring dots of the upper row, and each strip holds exactly one dot of the lower row."}</metadata>
+<metadata id="m3-figure">{"name": "a17-wmin-interlacing", "source": "figs/A17/a17-wmin-interlacing.py", "function": "interlacing", "labels": ["fig:wmin-interlacing"], "sha256": "799153cf0b1b095e286c0cd0bbe05241c850448779a58eefae4d83eff69a4b5c", "alt": "Two rows of points on a number line from -2 to 2. The upper row, P 4, has dots at about 1.62, 0.62, -0.62 and -1.62. The lower row, P 3, has dots at 1.41, 0 and -1.41. Three shaded strips run between neighboring dots of the upper row, and each strip holds exactly one dot of the lower row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

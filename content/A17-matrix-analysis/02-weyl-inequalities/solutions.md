@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:wmin-interlacing
 1. With $n = 5$ and $m = 3$, @eq:wmin-interlacing reads $\lambda_i \ge \mu_i \ge \lambda_{i + 2}$. So $\mu_1 \in [3, 5]$, $\mu_2 \in [2, 4]$ and $\mu_3 \in [1, 3]$.
 2. No. @thm:wmin-interlacing gives $\mu_2 \le \lambda_2 = 1$, and $2 > 1$.
-3. Write the matrix as $\begin{pmatrix} 1 & b \\ b & d \end{pmatrix}$. The trace gives $1 + d = 2$, so $d = 1$. The determinant gives $1 - b^2 = -3$, so $b = 2$. The matrix $\begin{pmatrix} 1 & 2 \\ 2 & 1 \end{pmatrix}$ has the eigenvalues $3$ and $-1$.
+3. Write the matrix as $\begin{pmatrix} 1 & b \\ b & d \end{pmatrix}$. The trace gives $1 + d = 2$, so $d = 1$. The determinant gives $1 - b^2 = -3$, so $b = \pm 2$. Take $b = 2$. The matrix $\begin{pmatrix} 1 & 2 \\ 2 & 1 \end{pmatrix}$ has the eigenvalues $3$ and $-1$.
 :::
 
 ::: answer chk:wmin-rank-one

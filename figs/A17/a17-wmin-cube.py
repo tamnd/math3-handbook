@@ -1,7 +1,7 @@
 """A17, Chapter 2, fig:wmin-cube. The signed cube A_3.
 
 A_1 = [[0, 1], [1, 0]] and A_n = [[A_{n-1}, I], [I, -A_{n-1}]]. The vertex x = x_1x_2x_3 has the number
-x_1 + 2x_2 + 4x_3, and the edge between two neighbours carries the entry of A_3 at their numbers: a solid edge for +1
+x_1 + 2x_2 + 4x_3, and the edge between two neighbors carries the entry of A_3 at their numbers: a solid edge for +1
 and a dashed edge for -1. The method: the program builds A_3, checks that its absolute values form the adjacency
 matrix of the cube, that A_3^2 = 3I, and that around each of the six faces the product of the four signs is -1.
 """

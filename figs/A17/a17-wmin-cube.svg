@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.08pt" height="190.49pt" viewBox="0 0 198.08 190.49">
 <!-- figure a17-wmin-cube from figs/A17/a17-wmin-cube.py, function cube; fig:wmin-cube -->
-<metadata id="m3-figure">{"name": "a17-wmin-cube", "source": "figs/A17/a17-wmin-cube.py", "function": "cube", "labels": ["fig:wmin-cube"], "sha256": "8ad3db2c4ac7cde2eaeb04babea31502e42fbfcf2513ea27f8c3023a956f9acc", "alt": "A cube in space. Each corner carries a label of three binary digits x1 x2 x3. Of the twelve edges, 4 are dashed, for the sign -1, and the others are solid, for the sign +1. Each of the six square faces has one or three dashed edges."}</metadata>
+<metadata id="m3-figure">{"name": "a17-wmin-cube", "source": "figs/A17/a17-wmin-cube.py", "function": "cube", "labels": ["fig:wmin-cube"], "sha256": "1931ac5074df346bac9f0e3a83445029737cf70ee1c36cb8bb69a6a2e840d825", "alt": "A cube in space. Each corner carries a label of three binary digits x1 x2 x3. Of the twelve edges, 4 are dashed, for the sign -1, and the others are solid, for the sign +1. Each of the six square faces has one or three dashed edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

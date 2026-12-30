@@ -35,7 +35,7 @@ By the induction hypothesis there is a subspace $X'$ of $Y$ of dimension $k - 1$
 
 For a subspace $Z$, the map $P$ sends $X \cap Z$ onto $X' \cap P(Z)$. Indeed, if $y = Pz \in X'$ with $z \in Z$, then $z \in X$. So $\dim(X \cap Z) \ge \dim(X' \cap P(Z))$, and if $a \in Z$, then $a$ spans the kernel of $P$ on $X \cap Z$ and $\dim(X \cap Z) = \dim(X' \cap P(Z)) + 1$. Now we check the claims.
 
-1. $a \in X \cap S_1$. For $l \ge 1$, $a \in S_{l + 1}$ and $\dim(X \cap S_{l + 1}) = \dim(X' \cap S'_l) + 1 \ge l + 1$.
+1. $a \in X \cap S_1$. For $1 \le l \le k - 1$, $a \in S_{l + 1}$ and $\dim(X \cap S_{l + 1}) = \dim(X' \cap S'_l) + 1 \ge l + 1$.
 2. For $j < r$, $a \in W_j$ and $\dim(X \cap W_j) = \dim(X' \cap W'_j) + 1 \ge k - j + 1$.
 3. For $j > r$, $\dim(X \cap W_j) \ge \dim(X' \cap W'_{j - 1}) \ge k - j + 1$.
 4. For $j = r$: if $r = k$, then $a \in X \cap W_k$. If $r < k$, then $X \cap W_r$ contains $X \cap W_{r + 1}$, of dimension at least $k - r$ by item 3, and also $a$, which is not in $W_{r + 1}$. So $\dim(X \cap W_r) \ge k - r + 1$.

@@ -25,7 +25,7 @@ for i in range(3):
     assert L4[i] >= L3[i] >= L4[i + 1]
 
 ALT = ("Two rows of points on a number line from -2 to 2. The upper row, P 4, has dots at about 1.62, 0.62, -0.62 "
-       "and -1.62. The lower row, P 3, has dots at 1.41, 0 and -1.41. Three shaded strips run between neighbouring "
+       "and -1.62. The lower row, P 3, has dots at 1.41, 0 and -1.41. Three shaded strips run between neighboring "
        "dots of the upper row, and each strip holds exactly one dot of the lower row.")
 
 S = 1.3   # the length on the page of one unit
