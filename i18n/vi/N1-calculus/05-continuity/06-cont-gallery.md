@@ -1,7 +1,7 @@
 ---
 title: Một bộ sưu tập các hàm
 source: content/N1-calculus/05-continuity/06-cont-gallery.md
-source_hash: "ca6719c9"
+source_hash: "4c761dc2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ T(x) = \begin{cases} 1/q & \text{nếu } x = p/q \text{ tối giản}, \\ 0 &
 Như vậy $T(0) = T(1) = 1$, $T(\tfrac12) = \tfrac12$, $T(\tfrac13) = T(\tfrac23) = \tfrac13$, và $T(\tfrac{7}{10}) = \tfrac1{10}$. @fig:cont-thomae cho thấy vì sao đồ thị này được gọi là hàm bỏng ngô. Các giá trị lớn thì ít: trên mỗi mức $\varepsilon$ chỉ có hữu hạn điểm trong $[0, 1]$.
 
 ::: figure fig:cont-thomae {fig=n1-thomae width=0.8}
-Hàm Thomae trên $[0, 1]$, vẽ tại các phân số có mẫu số không quá 40. Trên mức nét đứt $\varepsilon = \tfrac15$ chỉ có bảy điểm, là các phân số có $q \le 4$ (vẽ to hơn). Gần mọi $a$ khác bảy điểm này, mọi giá trị đều nhỏ hơn $\varepsilon$.
+Hàm Thomae trên $[0, 1]$, vẽ tại các phân số có mẫu số không quá 40. Trên mức nét đứt $\varepsilon = \tfrac15$ chỉ có bảy điểm, là các phân số có $q \le 4$ (vẽ to hơn). Gần mọi $a$ khác bảy điểm này, mọi giá trị đều không quá $\varepsilon$.
 :::
 
 ::: proposition prop:cont-thomae (Hàm Thomae)

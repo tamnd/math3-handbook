@@ -1,7 +1,7 @@
 ---
 title: "Khai triển đều"
 source: content/N23-special-functions-asymptotics-approximation/06-steepest-descent/08-sdpt-uniform.md
-source_hash: "c7181cdf"
+source_hash: "3fa1b405"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với $a = 0$, cũng định lý đó với $\mu = 2$ cho $I(0, x) \sim \frac{g(
 
 Một khai triển với tham số $a$ là một **khai triển tiệm cận đều** đối với $a$ trong một tập nếu các hằng số trong các số hạng sai số của khai triển không phụ thuộc vào $a$. Để có một khai triển như vậy, ta phải dùng một hàm có thể mô tả sự chuyển từ dạng này sang dạng kia. Ở đây hàm đó là $\operatorname{erfc}$ (@def:gmfn-erf).
 
-::: theorem thm:sdpt-uniform-erfc (Một điểm yên ngựa gần một đầu mút) {lean="none: Mathlib không có tên cho hàm sai số"}
+::: theorem thm:sdpt-uniform-erfc (Một điểm yên ngựa gần một đầu mút)
 Cho $g \colon [0, \infty) \to \mathbb{C}$ có đạo hàm cấp hai liên tục với $|g''| \le M$. Khi đó với mọi $x > 0$ và mọi $a \ge 0$
 $$ \int_a^\infty g(t) \, e^{-xt^2} \, dt = \frac{g(0)}2 \sqrt{\frac\pi x} \, \operatorname{erfc}(a \sqrt x) + \frac{g(a) - g(0)}{2ax} \, e^{-xa^2} + E , $$ {#eq:sdpt-uniform-erfc}
 $$ |E| \le \frac{\sqrt\pi \, M}{8} \, x^{-3/2} \, e^{-xa^2} . $$
@@ -26,6 +26,9 @@ Với $t \ge 0$, đặt $h(t) = \int_0^1 g'(st) \, ds$. Khi đó $g(t) = g(0) + 
 $$ \int_a^\infty h(t) \, t \, e^{-xt^2} \, dt = \frac{h(a)}{2x} \, e^{-xa^2} + \frac{1}{2x} \int_a^\infty h'(t) \, e^{-xt^2} \, dt $$
 theo phép tích phân từng phần, vì $h(t) \, e^{-xt^2} \to 0$ khi $t \to \infty$. Số hạng đầu tiên ở vế phải là số hạng thứ hai của @eq:sdpt-uniform-erfc, và số hạng cuối là $E$. Với $t = a + s$, ta có $t^2 \ge a^2 + s^2$. Vậy
 $$ |E| \le \frac{M}{4x} \int_a^\infty e^{-xt^2} \, dt \le \frac{M}{4x} \, e^{-xa^2} \int_0^\infty e^{-xs^2} \, ds = \frac{\sqrt\pi \, M}{8} \, x^{-3/2} \, e^{-xa^2} . $$
+:::
+
+::: lean thm:sdpt-uniform-erfc
 :::
 
 Cận cho $E$ đúng đồng thời với mọi $a \ge 0$, và không có điều kiện nào về $a\sqrt x$. Nếu $a \sqrt x$ lớn thì $\operatorname{erfc}(a\sqrt x) \approx \frac{e^{-xa^2}}{a\sqrt{\pi x}}$ (@prop:gmfn-erfc-bounds). Khi đó hai số hạng đầu có tổng là @eq:sdpt-simple. Nếu lặp lại bước này với $h'$ thay cho $g$, ta được thêm các số hạng với $\operatorname{erfc}$ và $e^{-xa^2}$. @fig:sdpt-uniform so sánh các công thức với một $x$.

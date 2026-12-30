@@ -10,7 +10,7 @@ Maps of presheaves are equal when they agree at each stage. So $j$ is an operato
 
 ## Operators are topologies
 
-::: theorem thm:lawt-grothendieck (Operators on presheaves are Grothendieck topologies) {lean="none: this chapter has no Lean ties"}
+::: theorem thm:lawt-grothendieck (Operators on presheaves are Grothendieck topologies) {lean="none: Mathlib has the bijection with natural closure operators on sieves as CategoryTheory.topologyOfClosureOperator, and this chapter has no Lean ties"}
 Let $\mathcal{C}$ be a small category. The maps
 $$ j \longmapsto J_j , \quad J_j(c) = \{ S : j_c S = \top_c \} , \qquad J \longmapsto j_J , \quad (j_J)_c (S) = \{ f \colon d \to c : f^\ast S \in J(d) \} $$
 are inverse bijections between the operators on $\mathsf{PSh}(\mathcal{C})$ and the Grothendieck topologies on $\mathcal{C}$. They keep the order: $j_c S \subseteq k_c S$ for all $c$ and $S$ exactly when $J_j(c) \subseteq J_k(c)$ for each $c$. For a subpresheaf $A$ of $P$, the closure for $j$ is

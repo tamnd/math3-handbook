@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-clto-square.py in Vietnamese.
+'the pullbacks $p_1, p_2$ cover $d$': 'các kéo lùi $p_1, p_2$ phủ $d$'
+'$f_1, f_2$ cover $c$': '$f_1, f_2$ phủ $c$'
+alt:
+  f10-clto-square: "Bên trái: một hình chữ nhật d với hai dải tô màu chồng lên nhau, theta sao của im f 1 ở bên trái và theta sao của im f 2 ở bên phải, cùng nhau lấp đầy d. Bên phải: một hình chữ nhật lớn hơn c với hai dải tô màu chồng lên nhau im f 1 và im f 2 lấp đầy c. Một mũi tên theta đi từ d đến c."

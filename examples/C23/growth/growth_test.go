@@ -173,6 +173,14 @@ func TestDelay(t *testing.T) {
 		near(t, "late maximum", hi, c.hi, 0.01)
 	}
 	// rtau = 1, the border of the theorem: the solution still tends to 1.
+	k, first := 0, Delay(Hutchinson(1), phi, 1, 400, 4000)
+	for i, v := range first {
+		if v > first[k] {
+			k = i
+		}
+	}
+	near(t, "alpha = 1 from 0.5, maximum", first[k], 1.2166, 0.0001)
+	near(t, "alpha = 1 from 0.5, time of the maximum", float64(k)/400, 2.44, 0.005)
 	xs := Delay(Hutchinson(1), func(float64) float64 { return 0.01 }, 1, 100, 10000)
 	near(t, "alpha = 1 from 0.01, x(100)", xs[10000], 1, 1e-6)
 	for _, c := range []struct {

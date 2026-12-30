@@ -1,7 +1,7 @@
 ---
 title: Hạch
 source: content/P3-probability-theory/12-markov-processes/01-mkv-kernels.md
-source_hash: "c3a7e9e4"
+source_hash: "1cb1a283"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong xích AR(1), trạng thái kế tiếp là $aX_n + \varepsilon_{n+1}$, v�
 Cho $(E, \mathcal{E})$ là một không gian đo được. Một **hạch Markov** trên $E$ là một hạch xác suất $P$ từ $E$ đến $E$. Một dãy $(X_n)_{n \ge 0}$ nhận giá trị trong $E$, thích nghi với một bộ lọc $(\mathcal{F}_n)$, là một xích Markov với hạch $P$ nếu
 $$ \mathbb{P}(X_{n+1} \in B \mid \mathcal{F}_n) = P(X_n, B) \quad \text{hầu chắc chắn, với mỗi } n \ge 0 \text{ và } B \in \mathcal{E} . $$ {#eq:mkv-chain}
 Phân phối của $X_0$ là phân phối ban đầu.
+:::
+
+::: lean def:mkv-kernel
 :::
 
 Trên một tập đếm được $S$ với mọi tập con đều đo được, một hạch là một ma trận chuyển: $P(x, y) = P(x, \{y\})$, và $P(x, B) = \sum_{y \in B} P(x, y)$. Với $\mathcal{F}_n = \sigma(X_0, \ldots, X_n)$, @eq:mkv-chain là tính chất Markov của P1, @def:markov-chain.
@@ -50,6 +53,9 @@ Với phần 2, hai vế của mỗi đẳng thức đều tuyến tính theo $f
 Với phần 3, @eq:mkv-chain nói rằng $\mathbb{E}[\mathbf{1}_B(X_{n+1}) \mid \mathcal{F}_n] = P\mathbf{1}_B(X_n)$. Các hàm đơn giản và hội tụ đơn điệu cho kỳ vọng có điều kiện mở rộng nó thành $\mathbb{E}[f(X_{n+1}) \mid \mathcal{F}_n] = Pf(X_n)$. Khi đó, theo quy tắc tháp và quy nạp theo $m$,
 $$ \mathbb{E}[f(X_{n+m+1}) \mid \mathcal{F}_n] = \mathbb{E}\big[ \mathbb{E}[f(X_{n+m+1}) \mid \mathcal{F}_{n+m}] \bigm| \mathcal{F}_n \big] = \mathbb{E}[Pf(X_{n+m}) \mid \mathcal{F}_n] = P^m (Pf)(X_n) . $$
 Theo phần 2, $P^m(Pf) = P^{m+1} f$.
+:::
+
+::: lean prop:mkv-kernel-compose
 :::
 
 Phần 3 với $f = \mathbf{1}_{\{y\}}$ trên một tập đếm được cho $\mathbb{P}(X_{n+m} = y \mid X_n = x) = P^m(x, y)$, và $P^{m+k} = P^m P^k$ là phương trình Chapman-Kolmogorov (P1, @thm:chapman-kolmogorov). Các hàm Go `KernelApply`, `MeasureApply` và `Compose` tác động trên một tập hữu hạn. Với bước ngẫu nhiên có ma trận dưới đây và $f = (1, 2, 4)$, chúng cho $Pf = (1.5, 2.25, 3)$ và $P^2 f = P(Pf) = (1.875, 2.25, 2.625)$:

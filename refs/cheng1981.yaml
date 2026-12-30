@@ -1,0 +1,12 @@
+key: cheng1981
+type: article
+authors: [Kuo-Shung Cheng]
+title: Uniqueness of a Limit Cycle for a Predator-Prey System
+journal: SIAM Journal on Mathematical Analysis
+volume: 12
+number: 4
+year: 1981
+pages: 541-548
+doi: 10.1137/0512047
+open: false
+note: Proves that a predator with a saturating response and a logistic prey have at most one limit cycle. Metadata and abstract checked in Crossref.

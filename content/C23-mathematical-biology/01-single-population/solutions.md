@@ -168,8 +168,6 @@ This is the equation of part 1, since $(1 - G)(\mu - \lambda G) = (G - 1)(\lambd
 :::
 
 ::: solution exr:popu-allee-chance
-This exercise is ours; we did not take it from a source.
-
 1. Reaching $L$ before $0$ depends only on the jump chain, which moves from $n$ up with the probability $p_n = \lambda_n/(\lambda_n + \mu_n)$ and down with $q_n = 1 - p_n$. From any state in $\{1, \dots, L - 1\}$, the chain goes straight up to $L$ within $L$ steps with probability at least $\eta = p_1 p_2 \cdots p_{L-1} > 0$. So it misses $\{0, L\}$ for $kL$ steps with probability at most $(1 - \eta)^k$, and it reaches $\{0, L\}$ almost surely. The Markov property at the first step gives $h(n) = p_n h(n + 1) + q_n h(n - 1)$ for $1 \le n \le L - 1$, with $h(0) = 0$ and $h(L) = 1$. Write $d_n = h(n + 1) - h(n)$. Then $p_n d_n = q_n d_{n-1}$, so $d_n = (\mu_n/\lambda_n) d_{n-1}$ and $d_n = \pi_n d_0$. Summing, $1 = h(L) = d_0 \sum_{k=0}^{L-1} \pi_k$ and $h(m) = d_0 \sum_{k=0}^{m-1} \pi_k$.
 2. $\lambda_n/n - \mu_n/n = 2n/(n + 5) - 1 = (n - 5)/(n + 5)$. The law $g(x) = (x - 5)/(x + 5)$ strictly increases on $[0, \infty)$, and it is negative below $5$ and positive above.
 3. Here $\mu_i/\lambda_i = (i + 5)/(2i)$, so $\pi_k = \binom{k + 5}{5}/2^k$. The values for $k = 0, \dots, 9$ are $1$, $3$, $5.25$, $7$, $7.875$, $7.875$, $7.2188$, $6.1875$, $5.0273$ and $3.9102$, with the sum $54.344$. For the linear process, $\pi_k = 2^{-k}$ and $h(m) = (1 - 2^{-m})/(1 - 2^{-10})$.

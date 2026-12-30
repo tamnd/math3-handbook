@@ -14,7 +14,7 @@ The two species ate the same bacteria in the same tube. A model must explain why
 
 Let $x$ and $y$ be the sizes of the two species. In the logistic equation @eq:popu-logistic of Chapter 1 the growth per head of one species falls in a straight line with its own size. Let it fall also with the size of the other species:
 $$ x' = r_1 x \Big( 1 - \frac{x + \alpha_{12} y}{K_1} \Big) , \qquad y' = r_2 y \Big( 1 - \frac{y + \alpha_{21} x}{K_2} \Big) . $$ {#eq:lvco-raw}
-Here $r_1, r_2 > 0$ are the growth rates of small populations, $K_1, K_2 > 0$ are the carrying capacities of each species by itself, and $\alpha_{12}, \alpha_{21} > 0$ convert one individual of the other species into the number of individuals of the own species that have the same effect. This is the [[lotka-volterra-competition|Lotka-Volterra competition model]].
+Here $r_1, r_2 > 0$ are the growth rates of small populations, and $K_1, K_2 > 0$ are the carrying capacities of each species by itself. The numbers $\alpha_{12}, \alpha_{21} > 0$ convert one individual of the other species into the number of individuals of the own species that have the same effect. This is the Lotka-Volterra competition model.
 
 Measure each species in units of its own carrying capacity, and the time in units of $1/r_1$. Put $u = x/K_1$, $v = y/K_2$ and $s = r_1 t$. Then @eq:lvco-raw becomes
 $$ \frac{du}{ds} = u (1 - u - a v) , \qquad \frac{dv}{ds} = \rho v (1 - v - b u) , \qquad a = \alpha_{12} \frac{K_2}{K_1} , \ b = \alpha_{21} \frac{K_1}{K_2} , \ \rho = \frac{r_2}{r_1} . $$ {#eq:lvco-scaling}

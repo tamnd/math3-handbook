@@ -1,12 +1,12 @@
 ---
 title: Biểu đồ chấm và biểu đồ tần số ghép nhóm
 source: content/S13-data-and-chance/02-dot-plots-histograms/index.md
-source_hash: "91292ab8"
+source_hash: "1e8b54dd"
 translator: agent
 reviewed_by: ""
 ---
 
-Leo đo chiều cao của 30 học sinh trong lớp mình, làm tròn đến xăng-ti-mét. Bạn ấy viết chúng thành một danh sách: 151, 146, 163, 150, 139, và cứ thế. Hầu như mỗi chiều cao một khác, nên một bảng tần số sẽ có khoảng 30 hàng, mỗi hàng có tần số 1 hoặc 2. Nhìn một bảng như vậy, Leo không thấy được cả lớp. Bạn ấy ghép các chiều cao thành các khoảng 5 cm và vẽ một cột cho mỗi khoảng, ở @fig:dph-opening. Bây giờ Leo thấy ngay rằng phần lớn học sinh cao từ 145 cm đến 155 cm, và rất ít bạn thấp hơn 140 cm hoặc cao hơn 165 cm.
+Leo đo chiều cao của 30 học sinh trong lớp mình, làm tròn đến xăng-ti-mét. Bạn ấy viết chúng thành một danh sách: 151, 146, 163, 150, 139, và cứ thế. Hầu như mỗi chiều cao một khác, nên một bảng tần số sẽ có khoảng 30 hàng, mỗi hàng có tần số 1 hoặc 2. Nhìn một bảng như vậy, Leo không thấy được cả lớp. Bạn ấy ghép các chiều cao thành các khoảng 5 cm và vẽ một cột cho mỗi khoảng, ở @fig:dph-opening. Bây giờ Leo thấy ngay rằng khoảng một nửa số học sinh cao từ 145 cm đến 155 cm, và rất ít bạn thấp hơn 140 cm hoặc cao hơn 165 cm.
 
 ::: figure fig:dph-opening {fig=s13-dph-opening width=0.6}
 Chiều cao của 30 học sinh lớp Leo, theo các khoảng 5 cm. Cột từ 150 đến 155 cm là cột cao nhất: 8 học sinh có chiều cao trong khoảng này.

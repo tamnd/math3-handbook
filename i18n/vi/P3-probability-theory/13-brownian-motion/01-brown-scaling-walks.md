@@ -1,7 +1,7 @@
 ---
 title: Bước ngẫu nhiên nhìn từ xa
 source: content/P3-probability-theory/13-brownian-motion/01-brown-scaling-walks.md
-source_hash: "b0214273"
+source_hash: "a2a1724e"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Khi $n \to \infty$, $m_i / n \to t_i - t_{i-1}$ và $\log \cos x = -\frac{x^2}{2
 
 Vectơ $\big(W_n(t_i)\big)_i$ là $A D_n$, trong đó $A$ là ma trận tam giác dưới gồm các số một. Ánh xạ $x \mapsto Ax$ liên tục, nên $A D_n \Rightarrow AD$ theo định lý ánh xạ liên tục (@thm:wconv-mapping). Theo phần 2 của @prop:lind-gaussian-linear, $AD \sim N(0, A \Lambda A^{\mathsf T})$ với $\Lambda = \operatorname{diag}(t_i - t_{i-1})$, và
 $$ (A \Lambda A^{\mathsf T})_{ij} = \sum_{k \le \min(i, j)} (t_k - t_{k-1}) = \min(t_i, t_j) . $$
+:::
+
+::: lean prop:brown-walk-fdd
 :::
 
 Chứng minh chỉ dùng kỳ vọng $0$ và phương sai $1$ của các bước, qua $\log \cos x \approx -x^2/2$. Nếu thay phép tính này bằng định lý giới hạn trung tâm của Chương 6, cùng giới hạn đó đúng cho mọi dãy bước có kỳ vọng $0$ và phương sai $1$. Giới hạn quên phân phối của các bước. Tính phổ quát này là một lý do khiến đối tượng giới hạn quan trọng.

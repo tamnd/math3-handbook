@@ -1,7 +1,7 @@
 ---
 title: Nhớ một trăm
 source: content/S2-adding-and-subtracting/04-carrying/03-carry-a-hundred.md
-source_hash: "6540ef76"
+source_hash: "35786654"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Một trăm là mười chục, cũng như một chục là mười đơn vị (
 :::
 
 ::: example ex:carry-two-carries (Hai lần nhớ)
-$257 + 175$ bằng bao nhiêu? Đơn vị: $7 + 5 = 12$. Viết 2, nhớ 1 sang hàng chục. Chục: $1 + 5 + 7 = 13$. Viết 3, nhớ 1 sang hàng trăm. Trăm: $1 + 2 + 1 = 4$. Vậy $257 + 175 = 432$. Trong Chương 5, bạn đã tìm được $432 - 175 = 257$ (@ex:brk-two-breaks). Hai kết quả khớp với nhau: các lần nhớ của phép cộng chính là các lần tách của phép trừ, theo chiều ngược lại.
+$257 + 175$ bằng bao nhiêu? Đơn vị: $7 + 5 = 12$. Viết 2, nhớ 1 sang hàng chục. Chục: $1 + 5 + 7 = 13$. Viết 3, nhớ 1 sang hàng trăm. Trăm: $1 + 2 + 1 = 4$. Vậy $257 + 175 = 432$. Trong Chương 5, bạn sẽ tìm được $432 - 175 = 257$ (@ex:brk-two-breaks). Hai kết quả khớp với nhau: các lần nhớ của phép cộng chính là các lần tách của phép trừ, theo chiều ngược lại.
 :::
 
 ::: example ex:carry-tens-only (Chỉ nhớ ở hàng chục)

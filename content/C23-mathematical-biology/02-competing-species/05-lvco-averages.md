@@ -7,12 +7,12 @@ In the Lotka-Volterra cycles of @thm:phpl-lotka-volterra the averages over one p
 ## The general system
 
 ::: definition def:lvco-general (Lotka-Volterra system of $n$ species) {lean="none: a definition of a model, with no statement to check"}
-Let $\mathbf{r} \in \mathbb{R}^n$ and let $A = (a_{ij})$ be a real $n \times n$ matrix. The **Lotka-Volterra system** with the growth rates $\mathbf{r}$ and the interaction matrix $A$ is
+Let $\mathbf{r} \in \mathbb{R}^n$ and let $A = (a_{ij})$ be a real $n \times n$ matrix. The Lotka-Volterra system with the growth rates $\mathbf{r}$ and the interaction matrix $A$ is
 $$ x_i' = x_i \Big( r_i + \sum_{j=1}^{n} a_{ij} x_j \Big) = x_i \big( \mathbf{r} + A \mathbf{x} \big)_i , \qquad i = 1, \dots, n . $$ {#eq:lvco-general}
-An **inner equilibrium** is a point $\mathbf{x}^* $ with $x_i^* > 0$ for all $i$ and $\mathbf{r} + A \mathbf{x}^* = \mathbf{0}$. We write $\mathbf{x} > \mathbf{0}$ when $x_i > 0$ for all $i$, and $\mathbb{R}^n_{>0} = \{ \mathbf{x} : \mathbf{x} > \mathbf{0} \}$ for the open orthant.
+An **inner equilibrium** is a point $\mathbf{x}^*$ with $x_i^* > 0$ for all $i$ and $\mathbf{r} + A \mathbf{x}^* = \mathbf{0}$. We write $\mathbf{x} > \mathbf{0}$ when $x_i > 0$ for all $i$, and $\mathbb{R}^n_{>0} = \{ \mathbf{x} : \mathbf{x} > \mathbf{0} \}$ for the open orthant.
 :::
 
-The system of [[lotka-volterra-system]] in N4 is the case $n = 2$ with $\mathbf{r} = (a, -c)$ and $A = \begin{pmatrix} 0 & -b \\ d & 0 \end{pmatrix}$. Two competitors @eq:lvco-competition are the case $\mathbf{r} = (1, \rho)$ and $A = \begin{pmatrix} -1 & -a \\ -\rho b & -\rho \end{pmatrix}$. The right side is a polynomial, so the field has a flow. Each face $\{ x_i = 0 \}$ is invariant, so a solution that starts in $\mathbb{R}^n_{>0}$ stays in $\mathbb{R}^n_{>0}$: as in Step 2 of the proof of @thm:lvco-exclusion, $x_i(t) = x_i(0) \exp \big( \int_0^t (\mathbf{r} + A \mathbf{x})_i \big)$.
+The [[lotka-volterra-system|Lotka-Volterra system]] of N4 is the case $n = 2$ with $\mathbf{r} = (a, -c)$ and $A = \begin{pmatrix} 0 & -b \\ d & 0 \end{pmatrix}$. Two competitors @eq:lvco-competition are the case $\mathbf{r} = (1, \rho)$ and $A = \begin{pmatrix} -1 & -a \\ -\rho b & -\rho \end{pmatrix}$. The right side is a polynomial, so the field has a flow. Each face $\{ x_i = 0 \}$ is invariant, so a solution that starts in $\mathbb{R}^n_{>0}$ stays in $\mathbb{R}^n_{>0}$: as in Step 2 of the proof of @thm:lvco-exclusion, $x_i(t) = x_i(0) \exp \big( \int_0^t (\mathbf{r} + A \mathbf{x})_i \big)$.
 
 ## Time averages
 

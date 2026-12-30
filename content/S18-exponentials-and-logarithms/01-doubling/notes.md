@@ -10,7 +10,7 @@ The story of the chessboard is old, and it comes in many forms. About the year 1
 The squaring chain of al-Biruni. The marked squares 2, 3, 5, 9, 17 and 33 hold 2, 4, 16, 256, $65\,536$ and $2^{32}$ grains. The count on each marked square is the square of the count on the marked square before it.
 :::
 
-In 1202 Fibonacci put the doubling of the chessboard into his Liber Abaci, the book that brought the Hindu-Arabic numerals to Europe. The same chapter has his problem of the rabbits [@sigler2002, Chapter 12]. In 1883 Édouard Lucas brought out the puzzle of the towers of Hanoi. Its legend tells of 64 golden discs, which need $2^{64} - 1$ moves, the number of the chessboard again [@lucas1893]. @exr:dbl-hanoi proves this.
+In 1202 Fibonacci put the doubling of the chessboard into his Liber Abaci, a book that helped to spread the Hindu-Arabic numerals in Europe. The same chapter has his problem of the rabbits [@sigler2002, Chapter 12]. In 1883 Édouard Lucas brought out the puzzle of the towers of Hanoi. Its legend tells of 64 golden discs, which need $2^{64} - 1$ moves, the number of the chessboard again [@lucas1893]. @exr:dbl-hanoi proves this.
 
 The inequality of @prop:dbl-bernoulli carries the name of Jacob Bernoulli of Basel, who used it in his work on infinite series. His book on chance, Ars conjectandi, came out in 1713, after his death [@bernoulli1713]. Bernoulli also studied money that earns interest more and more often. Chapter 6 follows that question to the number $e$.
 

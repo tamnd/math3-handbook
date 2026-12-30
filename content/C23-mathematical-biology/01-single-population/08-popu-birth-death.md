@@ -30,7 +30,7 @@ A path that reaches $0$ does so after finitely many steps, so it stays below som
 :::
 
 ::: example ex:popu-colonists (Ten colonists)
-With $\lambda = 1.2$ and $\mu = 1$, the colony of ten dies out with probability $(1/1.2)^{10} = (5/6)^{10} = 0.1615$. One colony in six fails, though the deterministic growth law $x' = (\lambda - \mu) x$ says that it grows. A single founder fails with probability $5/6$. In a simulation by the function `Path` below, 3194 of 20000 colonies of ten died out, a fraction of $0.160$. The runs stop when a colony passes 1000 animals, since from there the chance of extinction is $(5/6)^{1000}$, which is negligible.
+With $\lambda = 1.2$ and $\mu = 1$, the colony of ten dies out with probability $(1/1.2)^{10} = (5/6)^{10} = 0.1615$. So 16 percent of such colonies fail, though the deterministic growth law $x' = (\lambda - \mu) x$ says that they grow. A single founder fails with probability $5/6$. In a simulation by the function `Path` below, 3194 of 20000 colonies of ten died out, a fraction of $0.160$. The runs stop when a colony passes 1000 animals, since from there the chance of extinction is $(5/6)^{1000}$, which is negligible.
 
 ```go file=examples/C23/growth/birthdeath.go region=gillespie
 // Path simulates the birth-death process from m individuals up to the time

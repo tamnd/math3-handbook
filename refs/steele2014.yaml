@@ -1,0 +1,11 @@
+key: steele2014
+type: inproceedings
+authors: [Guy L. Steele Jr., Doug Lea, Christine H. Flood]
+title: Fast splittable pseudorandom number generators
+booktitle: Proceedings of the 2014 ACM International Conference on Object Oriented Programming Systems Languages and Applications (OOPSLA)
+publisher: ACM
+year: 2014
+pages: 453-472
+doi: 10.1145/2660193.2660195
+open: false
+note: The SplitMix generator, a counter with a fixed odd increment followed by a mixing function of 64-bit words.

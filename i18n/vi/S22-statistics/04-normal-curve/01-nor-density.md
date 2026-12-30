@@ -1,7 +1,7 @@
 ---
 title: "Đường cong mật độ"
 source: content/S22-statistics/04-normal-curve/01-nor-density.md
-source_hash: "14b43791"
+source_hash: "aa874dc1"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Phép đối xứng qua đường thẳng $x = c$ biến điểm $(c - t, y)$ th
 :::
 
 ::: remark rem:nor-mean
-Một đường cong mật độ cũng có trung bình: đó là điểm trên trục $x$ mà tại đó vùng dưới đường cong sẽ cân bằng, nếu nó được cắt ra từ một tấm kim loại phẳng. Định nghĩa chính xác của nó cần giải tích, mà bạn sẽ gặp ở N1. Với một dãy dữ liệu có biểu đồ tần số ghép nhóm bám sát đường cong, trung bình của dãy gần với trung bình của đường cong. Với một đường cong đối xứng, điểm cân bằng là tâm, nên trung bình và trung vị bằng nhau. Trên một đường cong có đuôi dài về bên phải, trung bình nằm bên phải trung vị, như với dữ liệu ở Chương 2.
+Mỗi đường cong mật độ trong cuốn sách này cũng có trung bình: đó là điểm trên trục $x$ mà tại đó vùng dưới đường cong sẽ cân bằng, nếu nó được cắt ra từ một tấm kim loại phẳng. Định nghĩa chính xác của nó cần giải tích, mà bạn sẽ gặp ở N1. Với một dãy dữ liệu có biểu đồ tần số ghép nhóm bám sát đường cong, trung bình của dãy gần với trung bình của đường cong. Với một đường cong đối xứng, điểm cân bằng là tâm, nên trung bình và trung vị bằng nhau. Trên một đường cong có đuôi dài về bên phải, trung bình nằm bên phải trung vị, như với dữ liệu ở Chương 2.
 :::
 
 ::: check chk:nor-density

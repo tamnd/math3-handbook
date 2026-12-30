@@ -77,7 +77,7 @@ For $n = 4$: $1 \cdot i \cdot (-1) \cdot (-i) = i^2 = -1 = (-1)^3$. A second pro
 The fourth roots of unity are $1, i, -1, -i$. The powers of $i$ are $i, -1, -i, 1$: all four of them. The powers of $-1$ are only $-1$ and $1$. So some roots of unity give all the others as powers, and some do not.
 
 ::: definition def:uni-primitive (Primitive root of unity)
-Let $n \ge 1$. An $n$-th root of unity $\zeta$ is **primitive** if $\zeta^m \ne 1$ for $m = 1, 2, \dots, n - 1$. So $n$ is the smallest positive power of $\zeta$ that gives $1$.
+Let $n \ge 1$. An $n$-th root of unity $\zeta$ is **primitive** if $\zeta^m \ne 1$ for $m = 1, 2, \dots, n - 1$. So $n$ is the smallest positive exponent $m$ with $\zeta^m = 1$.
 :::
 
 ::: lean def:uni-primitive

@@ -22,6 +22,9 @@ $$ \varphi_X(t) = \mathbb{E} e^{i \langle t, X \rangle} = \exp\Big( i \langle t,
 We write $X \sim N(\mu, \Sigma)$. By @prop:chf-vector-uniqueness, the law is fixed by $\mu$ and $\Sigma$.
 :::
 
+::: lean def:lind-gaussian-vector
+:::
+
 The matrix $\Sigma$ may be singular. For $d = 1$ and $\Sigma = 0$ the law is the point mass at $\mu$, and for the vector $(Z, Z)$ the matrix is $\begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ and the law sits on the diagonal. Such laws have no density on $\mathbb{R}^d$.
 
 ::: proposition prop:lind-gaussian-linear (Properties of Gaussian vectors)
@@ -43,12 +46,18 @@ and $\lvert A^{\mathsf T} t \rvert^2 = \langle t, A A^{\mathsf T} t \rangle = \l
 4. By part 3, $\langle a, X \rangle \sim N(\langle a, \mu \rangle, \langle a, \Sigma a \rangle)$ for each $a$. The unit vectors $a = e_i$ give $\mathbb{E} X_i = \mu_i$ and $\operatorname{Var} X_i = \Sigma_{ii}$. The vectors $a = e_i + e_j$ give $\operatorname{Var}(X_i + X_j) = \Sigma_{ii} + 2 \Sigma_{ij} + \Sigma_{jj}$, and so $\operatorname{Cov}(X_i, X_j) = \Sigma_{ij}$.
 :::
 
+::: lean prop:lind-gaussian-linear
+:::
+
 ::: proposition prop:lind-uncorrelated-independent (Uncorrelated Gaussian coordinates are independent)
 Let $X \sim N(\mu, \Sigma)$. If $\Sigma$ is diagonal, the coordinates $X_1, \ldots, X_d$ are independent. More generally, if the coordinates split into two groups with $\Sigma_{ij} = 0$ for $i$ in the first and $j$ in the second, the two groups are independent.
 :::
 
 ::: proof
 For a diagonal $\Sigma$, the exponent in @eq:lind-gaussian-chf is $\sum_j (i t_j \mu_j - \Sigma_{jj} t_j^2 / 2)$, so $\varphi_X(t) = \prod_j \varphi_{X_j}(t_j)$, with $X_j \sim N(\mu_j, \Sigma_{jj})$ by part 3 of @prop:lind-gaussian-linear. By part 2 of @prop:chf-vector-uniqueness, the coordinates are independent. For two groups, $\varphi_X$ factors in the same way into a function of the first group of $t_j$ times a function of the second. The proof of @prop:chf-vector-uniqueness applies to the two subvectors in the same way.
+:::
+
+::: lean prop:lind-uncorrelated-independent
 :::
 
 The condition that $X$ is a Gaussian vector cannot be weakened to normal coordinates. @pit:jd-normal-marginals gives two standard normal variables with the covariance $0$ that are dependent. The pair is not a Gaussian vector, since $X + Y$ has an atom at $0$.
@@ -62,6 +71,9 @@ $$ \frac{X_1 + \cdots + X_n - n \mu}{\sqrt{n}} \Rightarrow N(0, \Sigma) . $$
 
 ::: proof
 Let $T_n$ be the vector on the left, and let $W \sim N(0, \Sigma)$. Fix $a \in \mathbb{R}^d$. The variables $\langle a, X_k \rangle$ are independent with the same law, the mean $\langle a, \mu \rangle$ and the variance $v = \langle a, \Sigma a \rangle$. If $v > 0$, @thm:chf-clt gives $\langle a, T_n \rangle \Rightarrow N(0, v)$. If $v = 0$, then $\langle a, X_k \rangle = \langle a, \mu \rangle$ almost surely, and $\langle a, T_n \rangle = 0$. In both cases $\langle a, T_n \rangle \Rightarrow \langle a, W \rangle$, by part 3 of @prop:lind-gaussian-linear. By @thm:chf-cramer-wold, $T_n \Rightarrow W$.
+:::
+
+::: lean thm:lind-multivariate
 :::
 
 Lindeberg's condition extends in the same way. If the projections of a triangular array of vectors satisfy it in every direction, and the covariances of the row sums tend to $\Sigma$, the row sums tend to $N(0, \Sigma)$. @exr:lind-vector-lindeberg asks for the proof.
@@ -86,6 +98,9 @@ so the matrix of covariances is $P = I - q q^{\mathsf T}$. The vector $Y_n$ with
 It remains to find the law of $\lvert W \rvert^2$. The matrix $P$ is the orthogonal projection onto the hyperplane $q^\perp$ (@def:orthogonal-projection). It is symmetric with $P^2 = P$. Let $Z$ be standard normal in $\mathbb{R}^k$. By part 2 of @prop:lind-gaussian-linear, $PZ \sim N(0, P P^{\mathsf T}) = N(0, P)$, so $\lvert W \rvert^2$ has the law of $\lvert PZ \rvert^2$. Complete $u_k = q$ to an orthonormal basis $u_1, \ldots, u_k$ of $\mathbb{R}^k$, and let $U$ be the orthogonal matrix with the rows $u_i$. Then $UZ \sim N(0, U U^{\mathsf T}) = N(0, I)$, so the numbers $\langle u_i, Z \rangle$ are independent and standard normal, by @prop:lind-uncorrelated-independent. Since $PZ = \sum_{i < k} \langle u_i, Z \rangle u_i$,
 $$ \lvert PZ \rvert^2 = \sum_{i=1}^{k-1} \langle u_i, Z \rangle^2 \sim \chi^2(k - 1) , $$
 by the fact stated after @def:cl-chi-squared. @exr:lind-chi-squared proves it again with moment generating functions.
+:::
+
+::: lean prop:lind-pearson
 :::
 
 The proof shows where the $k - 1$ comes from. The counts satisfy $\sum_i O_i = n$, so $\langle q, Y_n \rangle = \sum_i (O_i - n p_i)/\sqrt{n} = 0$, and $Y_n$ lies in the hyperplane $q^\perp$ of dimension $k - 1$.

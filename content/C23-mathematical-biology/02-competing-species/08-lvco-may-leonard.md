@@ -2,7 +2,7 @@
 title: Three competitors in a circle
 ---
 
-In rock, paper and scissors each sign beats one sign and loses to the other. Can three competitors live in such a circle? In the plane a bounded solution of a [[competitive-system]] has a limit, by @cor:lvco-planar-convergence. In three dimensions this fails, and the circle of competitors shows how.
+In rock, paper and scissors each sign beats one sign and loses to the other. Can three competitors live in such a circle? In the plane a bounded solution of a [[competitive-system|competitive system]] has a limit, by @cor:lvco-planar-convergence. In three dimensions this fails, and the circle of competitors shows how.
 
 ## The model
 
@@ -98,21 +98,30 @@ We start at $(0.3, 0.2, 0.1)$, where $V = 0.006/0.216 = 0.0277778$, and solve wi
 
 1. $\alpha = 0.8$, $\beta = 0.6$, with $\alpha + \beta = 1.4$. At $t = 200$ each coordinate is $0.41667 = 1/2.4$, the value of $\mathbf{x}^*$, and $V = 0.037037 = 1/27$.
 2. $\alpha = 1.3$, $\beta = 0.7$, with $\alpha + \beta = 2$. At $t = 200$ the solution is at $(0.29636, 0.52516, 0.17848)$, with $S = 1.000000$ and $V = 0.0277778$, the value at the start.
-3. $\alpha = 1.4$, $\beta = 0.8$, with $\alpha + \beta = 2.2$. At $t = 200$ the solution is at $(0.91397, 0.074405, 1.0539 \times 10^{-12})$, near $\mathbf{e}_1$, with $V = 7.42 \times 10^{-14}$.
+3. $\alpha = 1.4$, $\beta = 0.8$, with $\alpha + \beta = 2.2$. At $t = 200$ the solution is at $(0.91397, 0.074405, 1.0539 \times 10^{-12})$, near $\mathbf{e}_1$, with $V = 7.42 \times 10^{-14}$. @fig:lvco-cyclic shows the solutions of parts 1 and 3.
 
 The program computes the derivative of $V$ by @eq:lvco-cyclic-identity and by the quotient rule. At $1000$ random points with $\alpha, \beta < 3$ and coordinates below $2$, the two values differ by at most $3.57 \times 10^{-16}$.
 :::
 
 ```go file=examples/C23/competition/cyclic.go region=identity
+// Ratio returns P/S^3 with P = x1 x2 x3 and S = x1 + x2 + x3, and its derivative
+// along the cyclic system by the identity of the section on three competitors,
+// (P/S^4)(1 - (alpha + beta)/2) times the sum of (x_i - x_j)^2 over i < j.
+func Ratio(alpha, beta float64, x []float64) (r, dr float64) {
+    s := x[0] + x[1] + x[2]
+    p := x[0] * x[1] * x[2]
+    q := sq(x[0]-x[1]) + sq(x[1]-x[2]) + sq(x[2]-x[0])
+    return p / (s * s * s), p / (s * s * s * s) * (1 - (alpha+beta)/2) * q
+}
 ```
 
 ::: figure fig:lvco-cyclic {fig=c23-lvco-cyclic width=0.6}
-Two solutions from $(0.3, 0.2, 0.1)$, drawn in the triangle of the points $\mathbf{x}/S$. For $\alpha = 0.8$ and $\beta = 0.6$ the solution winds in to the centre. For $\alpha = 1.4$ and $\beta = 0.8$ it winds out toward the edges and the corners $\mathbf{e}_1, \mathbf{e}_2, \mathbf{e}_3$.
+Two solutions from $(0.3, 0.2, 0.1)$, drawn in the triangle of the points $\mathbf{x}/S$. For $\alpha = 0.8$ and $\beta = 0.6$ the solution moves in to the centre. For $\alpha = 1.4$ and $\beta = 0.8$ it winds out toward the edges; the picture shows it up to $t = 45$.
 :::
 
 ## Longer and longer waits
 
-For $\alpha = 1.4$ and $\beta = 0.8$, a solution near $\Gamma$ stays a long time near each saddle and then moves fast to the next one. Call a visit to $\mathbf{e}_i$ a time interval during which $x_i > 1/2$. From $(0.3, 0.2, 0.1)$ with the step $h = 0.001$, the program `Visits` finds seven visits up to $t = 400$, in the order $\mathbf{e}_2, \mathbf{e}_3, \mathbf{e}_1, \mathbf{e}_2$ and so on. A run in the variables $u_i = \ln x_i$, which keeps the tiny sizes accurate, gives the same seven lengths and two more.
+For $\alpha = 1.4$ and $\beta = 0.8$, a solution near $\Gamma$ stays a long time near each saddle and then moves fast to the next one. @fig:lvco-times shows the logarithms of the three sizes up to $t = 400$. Call a visit to $\mathbf{e}_i$ a time interval during which $x_i > 1/2$. From $(0.3, 0.2, 0.1)$ with the step $h = 0.001$, the program `Visits` finds seven visits up to $t = 400$, in the order $\mathbf{e}_2, \mathbf{e}_3, \mathbf{e}_1, \mathbf{e}_2$ and so on. A run in the variables $u_i = \ln x_i$, which keeps the tiny sizes accurate, gives the same seven lengths and two more.
 
 | visit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -125,7 +134,7 @@ The second row gives the smallest of $\ln x_1, \ln x_2, \ln x_3$ at the end of e
 The logarithms $\ln x_1, \ln x_2, \ln x_3$ for $\alpha = 1.4$ and $\beta = 0.8$ from $(0.3, 0.2, 0.1)$, against $t$. Each species in turn stays near $0$, while the others fall to deeper and deeper minima, and the waits about double.
 :::
 
-For a real population a size of $e^{-58}$ means extinction: the model leaves out that numbers are whole. @prop:lvco-averages does not apply, since the solution has no positive lower bound, and @exr:lvco-cyclic-averages shows that its time averages do not converge.
+For a real population a size of $e^{-58}$ means extinction: the model leaves out that numbers are whole. @prop:lvco-averages does not apply, since the solution has no positive lower bound, and @exr:lvco-cyclic-averages shows, in a simple model of the visits, why its time averages do not converge.
 
 ::: pitfall pit:lvco-diagonal (A start on the diagonal)
 Part 3 of @thm:lvco-may-leonard needs the start off the diagonal. Take $\alpha = 1.4$ and $\beta = 0.8$ and the start $(0.2, 0.2, 0.2)$. The solution stays on the diagonal and tends to $\mathbf{x}^* = (0.3125, 0.3125, 0.3125)$, so $P \to 0.3125^3 = 0.0305$, not $0$. Here $\alpha + \beta > 2$ and the start is positive, so only that hypothesis fails. By part 3, no start off the diagonal tends to $\mathbf{x}^*$.

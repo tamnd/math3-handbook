@@ -2,7 +2,7 @@
 title: A predator that can be full
 ---
 
-In the predator model of @cor:lvco-predator-capacity each predator eats prey at a rate proportional to the number of prey, without limit. A real predator needs time to catch and eat each prey, so its rate of eating levels off when prey is plenty. What does this change? For one family of models the answer is complete, and it holds a surprise: more food for the prey can destroy the balance.
+In @cor:lvco-predator-capacity a predator eats prey at a rate proportional to the prey, without limit. A real predator needs time to catch and eat each prey, so its rate levels off when prey is plenty. What does this change? For one model the answer is complete, and more food for the prey can destroy the balance.
 
 ## The model
 
@@ -52,7 +52,7 @@ Let $\hat x < K$, and let $\mathbf{p}$ lie in the open quadrant. Then $\omega(\m
 :::
 
 ::: proof
-The solution of $\mathbf{p}$ is bounded by Step 1 of the theorem, proved below, so by @lem:lyap-limit-set the set $\omega(\mathbf{p})$ is compact and invariant, and the solution of each of its points exists for all $t \in \mathbb{R}$ and stays in $\omega(\mathbf{p})$. The axes are invariant. On the $y$-axis $y' = -dy$, and on the $x$-axis $x' = x(1 - x/K)$.
+The solution of $\mathbf{p}$ is bounded by Step 1 of the theorem, proved below. So by @lem:lyap-limit-set the set $\omega(\mathbf{p})$ is compact and invariant, and the solution of each of its points exists for all $t \in \mathbb{R}$ and stays in $\omega(\mathbf{p})$. The axes are invariant. On the $y$-axis $y' = -dy$, and on the $x$-axis $x' = x(1 - x/K)$.
 
 (i) A point $(0, y_0)$ with $y_0 > 0$ is not in $\omega(\mathbf{p})$: its solution $y_0 e^{-dt}$ is unbounded as $t \to -\infty$.
 
@@ -123,9 +123,18 @@ Take $m = 2$ and $d = 1$, so that $\hat x = 1$ for every $K$. These numbers are 
 | $3$ | 2, hump | $0.666667$ | $\pm 0.57735 i$ | $0.2747$, $0.08478$, $0.0342$ |
 | $5$ | 3 | $0.8$ | $0.1 \pm 0.6245 i$ | none: a cycle |
 
-For $K = 1$ the limit is $(1, 0)$, and the matrix in the table is the Jacobian matrix at that point. For $K = 2$ and $K = 3$ the limit is $E$. At the two border values the approach is slow: from $t = 1000$ to $t = 10000$ the distance falls by the factor $9.8$ for $K = 1$ and by $2.5$ for $K = 3$, while for $K = 2$ it reaches the rounding level of the arithmetic. For $K = 5$ the solution tends to a cycle with the period $15.409107$, on which the prey ranges from $0.0465416$ to $4.46662$. For $K = 4$ the cycle has the period $13.078099$, and the prey ranges from $0.152942$ to $3.13969$.
+For $K = 1$ the limit is $(1, 0)$, and the table gives the Jacobian matrix there. For $K = 2$ and $K = 3$ the limit is $E$. At the two border values the approach is slow: from $t = 1000$ to $t = 10000$ the distance falls by the factor $9.8$ for $K = 1$ and $2.5$ for $K = 3$, while for $K = 2$ it reaches the rounding level. For $K = 5$ the solution tends to a cycle, which @exr:lvco-period-five computes. @fig:lvco-enrichment shows the cases $K = 2$ and $K = 5$.
 
 ```go file=examples/C23/competition/predator.go region=breakeven
+// BreakEven returns the prey level xh = d/(m - d) at which the predator neither grows nor
+// declines, the predator level yh = (1 - xh/K)(1 + xh)/m of the inner equilibrium, and
+// the trace of the Jacobian matrix there.
+func BreakEven(k, m, d float64) (xh, yh, trace float64) {
+    xh = d / (m - d)
+    yh = (1 - xh/k) * (1 + xh) / m
+    trace = xh * (k - 1 - 2*xh) / (k * (1 + xh))
+    return xh, yh, trace
+}
 ```
 :::
 
@@ -135,12 +144,12 @@ The nullclines of @eq:lvco-rm for $m = 2$ and $d = 1$. The parabola is the prey 
 
 ## The paradox of enrichment
 
-Suppose that we feed the prey better, so that its carrying capacity $K$ grows, and nothing else changes. Then $\hat x$ stays fixed and the hump $(K - 1)/2$ moves to the right. For $K \le \hat x$ the predator cannot live. For $\hat x < K \le 2\hat x + 1$ predator and prey settle at $E$. For $K > 2\hat x + 1$ they cycle, and the cycle comes closer to the axes as $K$ grows: in @ex:lvco-enrichment the least prey size on the cycle is $0.152942$ for $K = 4$ and $0.0465416$ for $K = 5$. In a real population a size this small may well end in extinction by chance (@sec:popu-birth-death). This effect is the **paradox of enrichment**. Rosenzweig's abstract puts it so: "increasing the supply of limiting nutrients or energy tends to destroy the steady state" [@rosenzweig1971].
+Suppose that we feed the prey better, so that its carrying capacity $K$ grows, and nothing else changes. Then $\hat x$ stays fixed and the hump $(K - 1)/2$ moves to the right. For $K \le \hat x$ the predator cannot live. For $\hat x < K \le 2\hat x + 1$ predator and prey settle at $E$. For $K > 2\hat x + 1$ they cycle, and the cycle comes closer to the axes as $K$ grows: the least prey size on the cycle is $0.152942$ for $K = 4$ and $0.0465416$ for $K = 5$ (@exr:lvco-period-five). In a real population a size this small may well end in extinction by chance (@sec:popu-birth-death). This effect is the **paradox of enrichment**. Rosenzweig's abstract puts it so: "increasing the supply of limiting nutrients or energy tends to destroy the steady state" [@rosenzweig1971].
 
 At $K = 2\hat x + 1$ the eigenvalues of $J$ cross the imaginary axis. This is the setting of the Hopf bifurcation of N10 (@thm:bif-hopf), but we do not check its hypotheses here, and @thm:lvco-rosenzweig does not need them.
 
 ::: remark rem:lvco-cheng (One cycle, stated)
-In case 3 of @thm:lvco-rosenzweig the periodic orbit is unique. We state this result of Cheng and do not prove it here [@cheng1981]. The abstract of the paper says: "The uniqueness of a limit cycle for a predator-prey system is proved", for a prey with logistic growth and a predator with a response of Michaelis-Menten type, which is the form of $h$. We have seen only the abstract, so we do not give the exact hypotheses of the paper.
+In case 3 of @thm:lvco-rosenzweig the periodic orbit is unique. We state this result of Cheng and do not prove it here [@cheng1981]. The abstract of the paper says: "The uniqueness of a limit cycle for a predator-prey system is proved". In the abstract the system has a prey with logistic growth and a predator with a response of Michaelis-Menten type, which is the form of $h$. We have seen only the abstract, so we do not give the exact hypotheses of the paper.
 :::
 
 ::: pitfall pit:lvco-dulac-left (The Dulac function left of the hump)

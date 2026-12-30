@@ -2,7 +2,7 @@
 title: Planar systems with one sign of influence
 ---
 
-In @thm:lvco-two-competitors every solution tends to an equilibrium, and none turns around another one. The reason is a sign. When the first species grows, the second one grows less, and the converse also holds. Does this sign alone forbid cycles in the plane?
+In @thm:lvco-two-competitors every solution tends to an equilibrium, and none turns around another one. The reason is a sign. When the first species grows, the second one grows less, and the converse also holds. Does this sign by itself forbid cycles in the plane?
 
 ## Competitive and cooperative systems
 
@@ -62,7 +62,7 @@ The theorem needs one sign for both off-diagonal derivatives. The Lotka-Volterra
 
 The proof used the plane twice: a velocity with two coordinates has four quadrants, and two of them trap it. In $\mathbb{R}^3$ a competitive system is defined in the same way, with all six off-diagonal derivatives $\le 0$, but the conclusion fails. The three competitors of @sec:lvco-may-leonard form a competitive system, and for $\alpha + \beta = 2$ they have closed orbits.
 
-Hirsch studied competitive and cooperative systems in $n$ dimensions. The abstract of his paper reports that in dimension 2 every trajectory is eventually monotone, and that in dimension 3 a compact limit set without an equilibrium is a closed orbit or a cylinder of closed orbits [@hirsch1982]. We state this result of dimension 3 for the orientation of the reader and do not prove it. We have seen only the abstract, so we do not give the exact hypotheses of the paper.
+Hirsch studied competitive and cooperative systems in $n$ dimensions. The abstract of his paper reports that in dimension 2 every trajectory is eventually monotone [@hirsch1982]. It also reports that in dimension 3 a compact limit set without an equilibrium is a closed orbit or a cylinder of closed orbits. We state this result of dimension 3 for the orientation of the reader and do not prove it. We have seen only the abstract, so we do not give the exact hypotheses of the paper.
 
 ::: check chk:lvco-planar-monotone
 1. Is the system $x' = x(2 - x + y)$, $y' = y(1 - y + x/2)$ competitive, cooperative or neither on the open quadrant?

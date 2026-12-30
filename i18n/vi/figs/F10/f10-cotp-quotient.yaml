@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-cotp-quotient.py in Vietnamese.
+'class of 1: F': 'lớp của 1: F'
+'class of 0': 'lớp của 0'
+alt:
+  f10-cotp-quotient: "Tám tập con của tập 1, 2, 3 xếp thành một hình lập phương, với tập rỗng ở dưới cùng và toàn bộ tập ở trên cùng, nối với nhau bằng mười hai cạnh của quan hệ bao hàm. Bốn tập con chứa 1 là các chấm tô đặc có màu và tạo thành siêu lọc F, lớp của phần tử lớn nhất. Bốn tập còn lại là các chấm xám để trống, lớp của phần tử nhỏ nhất."

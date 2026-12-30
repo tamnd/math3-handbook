@@ -7,7 +7,7 @@ Take two species that compete in the scaled form @eq:lvco-scaling. For each star
 ## The four outcomes
 
 ::: definition def:lvco-competition (Two competitors) {lean="none: a definition of a model, with no statement to check"}
-Let $a, b, \rho > 0$. The model of **two competitors** is
+Let $a, b, \rho > 0$. The **Lotka-Volterra competition model** of two competitors is
 $$ x' = x (1 - x - a y) , \qquad y' = \rho \, y (1 - y - b x) , $$ {#eq:lvco-competition}
 with the sizes $x, y \ge 0$ in units of their carrying capacities. If $ab \ne 1$, its inner equilibrium is
 $$ E = (x^*, y^*) = \Big( \frac{1 - a}{1 - ab} , \frac{1 - b}{1 - ab} \Big) . $$ {#eq:lvco-inner}
@@ -53,11 +53,23 @@ Take $\rho = 1$ and the four pairs below. The Jacobian matrix of @eq:lvco-compet
 In the last row the stable curve of $E$ is the diagonal $y = x$, by the symmetry of the equations (@exr:lvco-diagonal-separatrix). The start $(0.2, 0.3)$ lies above it and the second species wins. From $(0.3, 0.29)$ the first species wins, and from $(0.3, 0.31)$ the second one wins, both at $t = 50$ to five decimals. @fig:lvco-four-cases shows the four phase portraits. The functions `Inner` and `Jacobian` of the examples compute the equilibria and the matrices.
 
 ```go file=examples/C23/competition/two.go region=equilibria
-```
-:::
+// Inner returns the inner equilibrium of two competitors and whether it is positive.
+func Inner(a, b float64) (x, y float64, ok bool) {
+    if a*b == 1 {
+        return 0, 0, false
+    }
+    x, y = (1-a)/(1-a*b), (1-b)/(1-a*b)
+    return x, y, x > 0 && y > 0
+}
 
-::: figure fig:lvco-four-cases {fig=c23-lvco-four-cases panels=4 width=1.0}
-The four cases of @ex:lvco-four-cases with $\rho = 1$. The two lines are the sets where $x' = 0$ and $y' = 0$, and the curves are solutions. (a) $a = 0.5$, $b = 1.5$: the first species wins. (b) $a = 1.5$, $b = 0.5$: the second species wins. (c) $a = b = 0.5$: both live on at $E$. (d) $a = b = 1.5$: the diagonal through the saddle $E$ divides the starts.
+// Jacobian returns the matrix of partial derivatives of the two competitors at (x, y).
+func Jacobian(a, b, rho, x, y float64) [2][2]float64 {
+    return [2][2]float64{
+        {1 - 2*x - a*y, -a * x},
+        {-rho * b * y, rho * (1 - 2*y - b*x)},
+    }
+}
+```
 :::
 
 ::: example ex:lvco-slow-winner (The slow species wins)

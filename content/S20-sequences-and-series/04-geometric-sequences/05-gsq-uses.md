@@ -61,7 +61,7 @@ After $n$ years Lan has $L_n = 1000 + 50n$ and Minh has $M_n = 1000 \cdot 1.05^n
 The amounts of Lan (hollow dots, simple interest) and Minh (filled dots, compound interest) every 5 years for 30 years. Lan's dots lie on a line. Minh's dots bend upwards and pull away.
 :::
 
-After one year both have 1050. After that Minh is always ahead, by @prop:dbl-bernoulli: $1.05^n \ge 1 + 0.05n$, so $M_n \ge L_n$. The gap grows: after 30 years Minh has 1821.94 more than Lan. This is the race between steps and factors from @sec:gsq-ratio-sign, with real money.
+After one year both have 1050. After that Minh is always ahead. For $n \ge 2$, @prop:dbl-bernoulli gives $1.05^{n-1} \ge 1 + 0.05(n - 1)$. Multiply by 1.05: $1.05^n \ge 1 + 0.05n + 0.0025(n - 1) > 1 + 0.05n$. So $M_n > L_n$. The gap grows: after 30 years Minh has 1821.94 more than Lan. This is the race between steps and factors from @sec:gsq-ratio-sign, with real money.
 
 ::: example ex:gsq-double (When does the money double?)
 How many years does Minh need to double the money? And Lan?

@@ -1,7 +1,7 @@
 ---
 title: Biến phân bậc hai và quỹ đạo gồ ghề
 source: content/P3-probability-theory/13-brownian-motion/05-brown-paths.md
-source_hash: "4facd8be"
+source_hash: "e75ac1ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ Q(f, \pi) = \sum_{k=1}^{m} \big(f(t_k) - f(t_{k-1})\big)^2 . $$
 Nếu $Q(f, \pi_n) \to q$ dọc theo một dãy phân hoạch với $\lvert \pi_n \rvert \to 0$, thì $f$ có **biến phân bậc hai** $q$ trên $[0, t]$ dọc theo $(\pi_n)$.
 :::
 
+::: lean def:brown-quadratic-variation
+:::
+
 Một hàm có đạo hàm liên tục có biến phân bậc hai bằng $0$: theo định lý giá trị trung bình, $Q(f, \pi) \le \max \lvert f' \rvert^2 \sum_k (t_k - t_{k-1})^2 \le \max \lvert f' \rvert^2 \, \lvert \pi \rvert \, t$.
 
 ::: theorem thm:brown-quadratic-variation (Biến phân bậc hai của chuyển động Brown)
@@ -38,9 +41,12 @@ Nếu $\sum_n \lvert \pi_n \rvert < \infty$, chẳng hạn với các phân ho�
 Viết $\Delta_k = B_{t_k} - B_{t_{k-1}}$ và $h_k = t_k - t_{k-1}$. Khi đó $Q(B, \pi) - t = \sum_k (\Delta_k^2 - h_k)$. Các số hạng độc lập với kỳ vọng $0$, và vì $\mathbb{E} \Delta_k^4 = 3 h_k^2$, mỗi số hạng có phương sai $3h_k^2 - h_k^2 = 2h_k^2$. Phương sai của tổng là $2 \sum_k h_k^2 \le 2 \lvert \pi \rvert \sum_k h_k = 2 \lvert \pi \rvert \, t$. Với khẳng định thứ hai, bất đẳng thức Chebyshev cho $\mathbb{P}\big(\lvert Q(B, \pi_n) - t \rvert > \varepsilon\big) \le 2 \lvert \pi_n \rvert t / \varepsilon^2$. Các cận này có tổng hữu hạn, và Borel và Cantelli (P1, @thm:borel-cantelli-first) cho giới hạn hầu chắc chắn.
 :::
 
+::: lean thm:brown-quadratic-variation
+:::
+
 Phép thử Go kiểm tra phương sai này. Với phân hoạch đều của $[0, 1]$ thành $64$ phần, phương sai là $2 \cdot 64 \cdot 64^{-2} = 0.03125$. Trên $20\,000$ quỹ đạo từ hạt giống $6$, trung bình của $Q$ là $0.9984$ và phương sai mẫu của nó là $0.03171$.
 
-::: algorithm alg:brown-quadratic-variation (Biến phân bậc hai dọc theo các phân hoạch nhị phân)
+::: algorithm alg:brown-quadratic-variation (Biến phân bậc hai dọc theo các phân hoạch nhị phân) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/brownian/brownian.go region=qv
 // QuadVar returns the sums of squared increments of a path given at the
 // times k 2^-L, k = 0, ..., 2^L, along the dyadic partitions of mesh 2^-j
@@ -72,6 +78,9 @@ $$ Q(B, \pi_n) \le \max_k \lvert \Delta_k \rvert \cdot V(B, \pi_n) . $$
 Theo @thm:brown-quadratic-variation, áp dụng cho chuyển động được dịch của @thm:brown-invariance, $Q(B, \pi_n) \to t - s > 0$ hầu chắc chắn. Quỹ đạo liên tục đều trên $[s, t]$, nên $\max_k \lvert \Delta_k \rvert \to 0$. Do đó $V(B, \pi_n) \to \infty$. Các cặp số hữu tỉ là đếm được, và mỗi khoảng chứa một cặp như vậy.
 :::
 
+::: lean prop:brown-unbounded-variation
+:::
+
 Biến phân trung bình trong bảng là $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 h / \pi}$ cộng lại trên $2^j$ phần có độ dài $h = 2^{-j}$, cho ra $\sqrt{2/\pi} \, 2^{j/2}$. Vậy không thể định nghĩa tích phân Stieltjes $\int f \, dB$ theo từng quỹ đạo cho các hàm dưới dấu tích phân liên tục tổng quát, chẳng hạn $f = B$. Thay vào đó, tích phân Itô trong P6 dùng @thm:brown-quadratic-variation, qua quy tắc $(dB_t)^2 = dt$.
 
 ## Không đâu có đạo hàm
@@ -96,6 +105,9 @@ $$ \Omega_{M,n} = \bigcup_{k=1}^{n} \bigcap_{j=k+1}^{k+3} \Big\{ \lvert B_{j/n} 
 Ba số gia này độc lập với phân phối $N(0, 1/n)$, và hàm mật độ của $N(0, 1)$ không quá $1/\sqrt{2\pi}$. Vậy
 $$ \mathbb{P}(\Omega_{M,n}) \le n \, \mathbb{P}\Big( \lvert Z \rvert \le \frac{8M}{\sqrt{n}} \Big)^3 \le n \Big( \frac{16 M}{\sqrt{2\pi n}} \Big)^3 \to 0 . $$
 Vậy $A_{M,m}$ nằm trong một biến cố có xác suất $0$. Hợp của đếm được các tập $A_{M,m}$ chứa mọi quỹ đạo có đạo hàm tại một điểm nào đó trong $[0, 1)$.
+:::
+
+::: lean thm:brown-nowhere-differentiable
 :::
 
 Chứng minh này là của Dvoretzky, Erdős và Kakutani [@dvoretzky1961]. Cần đến ba số gia: với hai số gia, cận là $n \cdot (16M)^2 / (2\pi n)$, không tiến tới $0$. Chứng minh thậm chí chỉ ra rằng không có điểm nào có $\limsup_{s \downarrow t} \lvert B_s - B_t \rvert / (s - t) < \infty$. Paley, Wiener và Zygmund đã chứng minh định lý này đầu tiên, năm 1933 [@paley1933b].

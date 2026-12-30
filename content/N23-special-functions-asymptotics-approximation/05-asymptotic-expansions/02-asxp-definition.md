@@ -11,11 +11,14 @@ We compare functions near a point. Let $D$ be a set of real or complex numbers, 
 
 If $g$ has no zeros near $z_0$, the first statement says that $\frac fg$ is bounded there, and the second one says that $\frac fg \to 0$.
 
-::: definition def:asxp-scale (Asymptotic scale) {lean="none: Mathlib has the order symbols but no scales"}
+::: definition def:asxp-scale (Asymptotic scale)
 An **asymptotic scale** as $z \to z_0$ in $D$ is a sequence $\varphi_0, \varphi_1, \varphi_2, \dots$ of functions on $D$ with two properties:
 
 1. for each $n$, $\varphi_n(z) \ne 0$ for all $z \in D$ near $z_0$, $z \ne z_0$;
 2. $\varphi_{n+1} = o(\varphi_n)$ as $z \to z_0$ in $D$, for each $n \ge 0$.
+:::
+
+::: lean def:asxp-scale
 :::
 
 The powers $1, x, x^2, \dots$ are a scale as $x \to 0$, and the powers $1, \frac1x, \frac1{x^2}, \dots$ are a scale as $x \to \infty$. More generally the powers $x^{-\lambda_n}$ are a scale as $x \to \infty$ if $\lambda_0 < \lambda_1 < \cdots$ are real. If $\varphi_n$ is a scale and $g$ has no zeros near $z_0$, then $g \varphi_n$ is a scale. @fig:asxp-scale compares three scales at infinity.
@@ -26,11 +29,14 @@ Three asymptotic scales as $x \to \infty$. Each curve is the graph of $\ln \varp
 
 ## Expansions
 
-::: definition def:asxp-expansion (Asymptotic expansion) {lean="none: Mathlib has the order symbols but no asymptotic expansions"}
+::: definition def:asxp-expansion (Asymptotic expansion)
 Let $(\varphi_n)$ be an asymptotic scale as $z \to z_0$ in $D$, let $f$ be a function on $D$, and let $a_0, a_1, \dots$ be complex numbers. The series $\sum a_n \varphi_n$ is an **asymptotic expansion** of $f$ as $z \to z_0$ in $D$, written
 $$ f \sim \sum_{n=0}^{\infty} a_n \varphi_n \qquad (z \to z_0 \text{ in } D) , $$
 if for each integer $N \ge 0$
 $$ f - \sum_{n=0}^{N-1} a_n \varphi_n = O(\varphi_N) \qquad (z \to z_0 \text{ in } D) . $$ {#eq:asxp-expansion}
+:::
+
+::: lean def:asxp-expansion
 :::
 
 The constant in @eq:asxp-expansion may depend on $N$, and so may the size of the neighborhood of $z_0$. The definition asks nothing about convergence. For $N = 0$ the sum is empty, and the condition is $f = O(\varphi_0)$.
@@ -52,7 +58,7 @@ $$ \int_x^\infty \frac{e^{-u}}{u} \, du \sim \frac{e^{-x}}{x} \Big( 1 - \frac1x 
 
 ## What is unique, and what is not
 
-::: proposition prop:asxp-unique (Uniqueness of the coefficients) {lean="none: Mathlib has no asymptotic expansions"}
+::: proposition prop:asxp-unique (Uniqueness of the coefficients)
 Let $(\varphi_n)$ be an asymptotic scale as $z \to z_0$ in $D$. If $f \sim \sum a_n \varphi_n$, then for each $N \ge 0$
 $$ a_N = \lim_{z \to z_0} \frac{f(z) - \sum_{n=0}^{N-1} a_n \varphi_n(z)}{\varphi_N(z)} \qquad (z \to z_0 \text{ in } D) . $$ {#eq:asxp-coefficients}
 So a function has at most one asymptotic expansion in a given scale.
@@ -60,6 +66,9 @@ So a function has at most one asymptotic expansion in a given scale.
 
 ::: proof
 By @eq:asxp-little-o with $N + 1$ in place of $N$, the numerator is $a_N \varphi_N + o(\varphi_N)$. We divide by $\varphi_N$, which has no zeros near $z_0$, and get @eq:asxp-coefficients. The number $a_0$ is a limit that contains only $f$ and $\varphi_0$. If $a_0, \dots, a_{N-1}$ are known, then @eq:asxp-coefficients gives $a_N$. So $f$ and the scale determine all coefficients.
+:::
+
+::: lean prop:asxp-unique
 :::
 
 The scale is part of the statement. As $x \to \infty$,

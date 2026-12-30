@@ -22,7 +22,7 @@ Part IV works on the whole space, on an interval and on a box, where the heat ke
 
 ## Random Graphs and percolation
 
-Chapter 6 finds the threshold of an epidemic on a network with given degrees. It is also the threshold for a giant component of the graph that remains after some edges are removed. D18 Random Graphs studies this component and its size. P10 Percolation and Lattice Models asks the same question on a lattice, where the neighbours of a vertex are also neighbours of each other through short cycles. D18 needs D7 Extremal Combinatorics and P4. P10 needs P4 and N5 Complex Analysis.
+Chapter 6 finds the threshold of an epidemic on a network with given degrees. It is also the threshold for a giant component of the graph that remains after some edges are removed. D18 Random Graphs studies this component and its size. P10 Percolation and Lattice Models asks the same question on a lattice, where the neighbours of a vertex are joined to each other by short cycles. D18 needs D7 Extremal Combinatorics and P4. P10 needs P4 and N5 Complex Analysis.
 
 ## Control Theory
 

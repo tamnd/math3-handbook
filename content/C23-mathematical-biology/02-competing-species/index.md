@@ -4,7 +4,11 @@ title: Competition and predation
 
 In 1934 Gause grew two species of Paramecium in small tubes, first each species by itself and then both together. By itself each species settled at a steady size. Together, one of them died out. This chapter asks when two or more species can live together, and when one of them must lose.
 
-The chapter couples the sizes of several species, so the phase line of Chapter 1 becomes a phase plane, and later a space of three or more dimensions. Each model has a few numbers that decide its fate. For two competitors they are the two numbers $a$ and $b$ that measure how much each species harms the other, compared with the harm that it does to itself. For species on shared food it is the number of kinds of food. For a predator that can be full it is the place of its break-even prey size $\hat x$ relative to the carrying capacity $K$ and to $(K - 1)/2$. For three competitors in a circle it is the sum $\alpha + \beta$.
+The chapter couples the sizes of several species, so the phase line of Chapter 1 becomes a phase plane, and later a space of three or more dimensions. Each model has a few numbers that decide its fate. For two competitors they are the two numbers $a$ and $b$ that measure how much each species harms the other, compared with the harm that it does to itself. For species on shared food it is the number of kinds of food. For a predator that can be full it is the place of its break-even prey size $\hat x$ relative to the carrying capacity $K$ and to $(K - 1)/2$. For three competitors in a circle it is the sum $\alpha + \beta$. @fig:lvco-four-cases shows the four outcomes for two competitors.
+
+::: figure fig:lvco-four-cases {fig=c23-lvco-four-cases panels=4 width=1.0}
+The four cases of @ex:lvco-four-cases with $\rho = 1$. The two lines are the sets where $x' = 0$ and $y' = 0$, and the curves are solutions. (a) $a = 0.5$, $b = 1.5$: the first species wins. (b) $a = 1.5$, $b = 0.5$: the second species wins. (c) $a = b = 0.5$: both live on at $E$. (d) $a = b = 1.5$: the diagonal through the saddle $E$ divides the starts.
+:::
 
 ## Goals
 

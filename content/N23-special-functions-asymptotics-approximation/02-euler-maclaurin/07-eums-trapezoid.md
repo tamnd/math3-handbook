@@ -10,7 +10,7 @@ If $f$ is holomorphic in a strip around the real axis, we can find the true size
 $$ \frac{1}{w - 1} = -1 - \frac{1}{w^{-1} - 1} , \qquad w \ne 0, 1 , $$ {#eq:eums-two-sides}
 with $w = e^{2\pi i n z}$, and there the last fraction is small. The number $-1$ in between gives the integral.
 
-::: theorem thm:eums-trapezoid-periodic (The trapezoidal rule for a periodic function) {lean="none: Mathlib has only the bound with the second derivative, trapezoidal_error_le_of_c2"}
+::: theorem thm:eums-trapezoid-periodic (The trapezoidal rule for a periodic function)
 Let $a > 0$ and $M \ge 0$. Let $f$ be holomorphic in the strip $|\operatorname{Im} z| < a$, with $f(z + 1) = f(z)$ and $|f(z)| \le M$ there. Then for each integer $n \ge 1$
 $$ \Big| \frac1n \sum_{k=0}^{n-1} f \Big( \frac kn \Big) - \int_0^1 f(x) \, dx \Big| \le \frac{2M}{e^{2\pi a n} - 1} . $$ {#eq:eums-trapezoid-periodic}
 :::
@@ -21,6 +21,9 @@ $$ \frac1n \sum_{k=0}^{n-1} f \Big( \frac kn \Big) = \oint_{\partial R} \frac{f(
 The integrand has the period 1, so the two vertical sides cancel. Let $\ell_-$ and $\ell_+$ be the lower and the upper side, both from left to right. On $\ell_+$ we use @eq:eums-two-sides, and we get
 $$ \frac1n \sum_{k=0}^{n-1} f \Big( \frac kn \Big) = \int_{\ell_-} \frac{f(z)}{e^{2\pi i n z} - 1} \, dz + \int_{\ell_+} f(z) \, dz + \int_{\ell_+} \frac{f(z)}{e^{-2\pi i n z} - 1} \, dz . $$
 The integral of $f$ over $\ell_+$ is $\int_0^1 f(x) \, dx$, by Cauchy's theorem and the period. In the two other integrals the absolute value of the denominator is at least $e^{2\pi b n} - 1$, and the paths have the length 1. So the difference is at most $2M / (e^{2\pi b n} - 1)$. Let $b \to a$.
+:::
+
+::: lean thm:eums-trapezoid-periodic
 :::
 
 The number of correct digits is proportional to $n$. If $n$ is doubled, the bound is about squared. In the variable $w = e^{2\pi i z}$ the strip is a ring around the unit circle, and the nodes are the $n$-th roots of unity. For functions that are holomorphic in a disc, N5 has a similar statement in @prop:cif-trapezoid-error.
@@ -51,7 +54,7 @@ For an integral over $\mathbb{R}$ there are no ends, and again there are no corr
 The contour in the proof of the trapezoidal rule. The function $f$ is holomorphic between the dashed lines $\operatorname{Im} z = \pm a$. The horizontal sides of the rectangle are on $\operatorname{Im} z = \pm b$ with $b < a$. The poles of $1/(e^{2\pi i z/h} - 1)$ are at the nodes $kh$, and the vertical sides pass in the middle between two nodes.
 :::
 
-::: theorem thm:eums-trapezoid-line (The trapezoidal rule on the line) {lean="none: Mathlib has only the bound with the second derivative, trapezoidal_error_le_of_c2"}
+::: theorem thm:eums-trapezoid-line (The trapezoidal rule on the line)
 Let $a > 0$ and $M \ge 0$, and let $f$ be holomorphic in the strip $|\operatorname{Im} z| < a$. For each $b \in (0, a)$ let $f(x + iy) \to 0$ as $|x| \to \infty$, uniformly for $|y| \le b$. For each real $b$ with $|b| < a$ let $\int_{-\infty}^{\infty} |f(x + ib)| \, dx \le M$. Then for each $h > 0$ the sums $\sum_{k=-K}^{L} f(kh)$ have a limit as $K, L \to \infty$, and
 $$ \Big| h \sum_{k=-\infty}^{\infty} f(kh) - \int_{-\infty}^{\infty} f(x) \, dx \Big| \le \frac{2M}{e^{2\pi a / h} - 1} . $$ {#eq:eums-trapezoid-line}
 :::
@@ -64,6 +67,9 @@ $$ h \sum_{k=-K}^{L} f(kh) = \oint_{\partial R} f(z) \, g(z) \, dz . $$
 *The horizontal sides.* On the lower side $|g(z)| \le \frac{1}{e^{2\pi b/h} - 1}$. On the upper side we use @eq:eums-two-sides again. The integrals over the full lines converge absolutely by hypothesis. So the limit exists, and
 $$ h \sum_{k=-\infty}^{\infty} f(kh) = \int_{\operatorname{Im} z = -b} f(z) g(z) \, dz + \int_{\operatorname{Im} z = b} f(z) \, dz + \int_{\operatorname{Im} z = b} \frac{f(z)}{e^{-2\pi i z/h} - 1} \, dz . $$
 The first and the last integral are at most $\frac{M}{e^{2\pi b/h} - 1}$ in absolute value. The middle one is $\int_{-\infty}^{\infty} f(x) \, dx$. By Cauchy's theorem for the upper half of $R$, the difference of the two is the limit of the integrals of $f$ over two short vertical sides, and these tend to 0. Let $b \to a$.
+:::
+
+::: lean thm:eums-trapezoid-line
 :::
 
 ::: remark rem:eums-line-hypotheses (The hypotheses)

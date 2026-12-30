@@ -8,7 +8,7 @@ Ludwig, Jones and Holling wrote a qualitative analysis of the outbreaks of an in
 
 We study the following scaled model. The number of larvae $x$ grows by the logistic law, and birds eat them at the rate $x^2/(1 + x^2)$:
 $$ x' = r x \Big( 1 - \frac{x}{q} \Big) - \frac{x^2}{1 + x^2} , \qquad r > 0 , \ q > 0 . $$ {#eq:popu-budworm}
-The birds take few larvae when larvae are rare, since they hunt other food then, and they never take more than one unit of larvae per unit of time. The constant $q$ is the carrying capacity, which grows with the forest, and $r$ is the growth rate of the larvae. All numbers in this section are invented, to show the shape of the model; they are not data.
+The birds take few larvae when larvae are rare, since they hunt other food then, and they never take more than one unit of larvae per unit of time. The constant $q$ is the carrying capacity and $r$ is the growth rate of the larvae, both in scaled units. The unscaled law is $N' = \rho N(1 - N/\kappa) - B N^2/(A^2 + N^2)$, where $A$ is the number of larvae at which the birds eat half of their maximum $B$. With $x = N/A$ and the unit of time $A/B$ it becomes @eq:popu-budworm with $q = \kappa/A$ and $r = \rho A/B$. If $\kappa$ and $A$ both grow in proportion to the foliage, then $q$ stays fixed and $r$ rises with the forest. All numbers in this section are invented, to show the shape of the model; they are not data.
 
 The positive equilibria solve $r(1 - x/q) = x/(1 + x^2)$: a falling line meets a curve that rises and then falls. Solving for $r$ gives
 $$ r = R(x) = \frac{q x}{(q - x)(1 + x^2)} , \qquad 0 < x < q , $$ {#eq:popu-budworm-r}
@@ -19,9 +19,9 @@ Let $q > 0$ and $r > 0$.
 
 1. If $q \le 3\sqrt3$, then @eq:popu-budworm has exactly one positive equilibrium.
 2. If $q > 3\sqrt3$, there are numbers $0 < r_-(q) < r_+(q)$ such that @eq:popu-budworm has three positive equilibria for $r_- < r < r_+$, two for $r = r_\pm$, and one for the other $r$.
-3. The points $(q, r_\pm(q))$ form the fold curve
-$$ q = \frac{2x^3}{x^2 - 1} , \qquad r = \frac{2x^3}{(1 + x^2)^2} , \qquad x > 1 , $$ {#eq:popu-fold}
-with $r_+$ for $1 < x < \sqrt3$ and $r_-$ for $x > \sqrt3$. At each point of the curve the slope is $dr/dq = -(x^2 - 1)^2/(1 + x^2)^3$, and the two branches meet at the cusp $(q, r) = (3\sqrt3, 3\sqrt3/8)$ with the common slope $-1/16$.
+3. The fold curve is
+$$ q = \frac{2x^3}{x^2 - 1} , \qquad r = \frac{2x^3}{(1 + x^2)^2} , \qquad x > 1 . $$ {#eq:popu-fold}
+Its points with $1 < x < \sqrt3$ are the points $(q, r_+(q))$ for $q > 3\sqrt3$, and its points with $x > \sqrt3$ are the points $(q, r_-(q))$. At each of these points the slope is $dr/dq = -(x^2 - 1)^2/(1 + x^2)^3$. The two branches meet at $x = \sqrt3$, in the cusp $(q, r) = (3\sqrt3, 3\sqrt3/8)$, and both slopes tend to $-1/16$ there.
 :::
 
 ::: proof
@@ -37,9 +37,9 @@ Let $q > 3\sqrt3$. Then $Q(x) = q$ has two solutions $1 < x_1 < \sqrt3 < x_2$, a
 
 For part 3, put $q = Q(x)$ in $R(x)$. Then $q - x = x(x^2 + 1)/(x^2 - 1)$, and
 $$ R(x) = \frac{2x^3}{x^2 - 1} \cdot \frac{x \, (x^2 - 1)}{x (x^2 + 1)(1 + x^2)} = \frac{2x^3}{(1 + x^2)^2} . $$
-So $(q, r_\pm(q)) = (Q(x_i), F(x_i))$ with $F(x) = 2x^3/(1 + x^2)^2$, and $x_1 < \sqrt3$ gives $r_+$. Next,
+So $(q, r_+(q)) = (Q(x_1), F(x_1))$ and $(q, r_-(q)) = (Q(x_2), F(x_2))$ with $F(x) = 2x^3/(1 + x^2)^2$. As $q$ runs over $(3\sqrt3, \infty)$, $x_1$ runs over $(1, \sqrt3)$ and $x_2$ over $(\sqrt3, \infty)$. For $x \ne \sqrt3$,
 $$ F'(x) = \frac{2x^2 (3 - x^2)}{(1 + x^2)^3} , \qquad \text{so} \qquad \frac{dr}{dq} = \frac{F'(x)}{Q'(x)} = -\frac{(x^2 - 1)^2}{(1 + x^2)^3} . $$
-At $x = \sqrt3$ this is $-4/64 = -1/16$, and $F(\sqrt3) = 6\sqrt3/16 = 3\sqrt3/8$. Both branches leave $(3\sqrt3, 3\sqrt3/8)$ towards larger $q$, since $Q$ rises on both sides of $\sqrt3$, and they have the same tangent there. So the curve has a cusp at this point.
+As $x \to \sqrt3$ this tends to $-4/64 = -1/16$, and $F(\sqrt3) = 6\sqrt3/16 = 3\sqrt3/8$. Both branches leave $(3\sqrt3, 3\sqrt3/8)$ towards larger $q$, since $Q$ rises on both sides of $\sqrt3$, and they have the same tangent there. So the curve has a cusp at this point.
 :::
 
 ::: corollary cor:popu-outbreak (Refuge, outbreak and hysteresis) {lean="none: it follows from the cusp theorem, which is not formalized"}
@@ -50,7 +50,7 @@ Let $q > 3\sqrt3$, with $x_1 < x_2$ as in the proof. The equilibrium $0$ repels.
 The right side of @eq:popu-budworm has the sign of $r - R(x)$ on $(0, q)$, and it is negative above $q$. Near $0$ it is positive, since $R(x) \to 0 < r$, so $0$ repels. By the proof of @thm:popu-budworm-cusp, $R$ maps $(0, x_1]$ increasingly onto $(0, r_+]$, $[x_1, x_2]$ decreasingly onto $[r_-, r_+]$, and $[x_2, q)$ increasingly onto $[r_-, \infty)$. So for $r < r_+$ the first piece has one solution $a < x_1$ of $R(a) = r$, and for $r > r_-$ the third piece has one solution $c > x_2$. Since $R$ increases through $a$ and through $c$, the sign of $r - R$ changes from positive to negative there, so both attract by @thm:foe-phase-line. For $r_- < r < r_+$ the middle piece has one solution $b$, and $R$ decreases through it, so the sign changes from negative to positive, and $b$ repels.
 :::
 
-The model shows a [[hysteresis|hysteresis]] loop. Let the forest grow, so that $r$ rises slowly past $r_+$. The refuge $a$ and the middle equilibrium $b$ meet at $x_1$ and vanish in a [[saddle-node-bifurcation|saddle-node bifurcation]]. The larvae then grow to the outbreak $c > x_2$, a jump of at least $x_2 - x_1$. When the larvae have stripped the trees and $r$ falls back, the outbreak persists until $r$ drops below $r_-$.
+The model shows a [[hysteresis|hysteresis]] loop. Let the forest grow, so that $r$ rises slowly past $r_+$ while $q$ stays fixed. The refuge $a$ and the middle equilibrium $b$ meet at $x_1$ and vanish in a [[saddle-node-bifurcation|saddle-node bifurcation]]. The larvae then grow to the outbreak $c > x_2$, a jump of at least $x_2 - x_1$. When the larvae have stripped the trees and $r$ falls back, the outbreak persists until $r$ drops below $r_-$.
 
 ::: example ex:popu-budworm (The wedge at q = 10)
 For $q = 10$ the equation $Q(x) = q$ is $x^3 - 5x^2 + 5 = 0$, with the roots $x_1 = 1.1378$ and $x_2 = 4.7813$ above $1$. Then $r_+ = F(x_1) = 0.5595$ and $r_- = F(x_2) = 0.3840$ (@fig:popu-cusp). Take $r = 1/2$, inside the wedge. The equilibria solve $r(q - x)(1 + x^2) = qx$, which here is

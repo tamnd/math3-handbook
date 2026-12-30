@@ -146,7 +146,7 @@ Multiply each point by a power of $\ell$, and divide it by the common factor of 
 :::
 
 ::: solution exr:dsub-one-lean
-The proof of @exr:dsub-one in Lean.
+The proof of the first claim of @exr:dsub-one in Lean.
 
 ```lean
 import Mathlib.Analysis.SpecialFunctions.Pow.Real

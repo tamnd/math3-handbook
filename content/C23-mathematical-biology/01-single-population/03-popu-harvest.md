@@ -19,7 +19,7 @@ An equilibrium is semistable if it attracts the solutions on one side of it and 
 ::: proposition prop:popu-quota (A quota above the maximum yield empties the stock) {lean="none: the proof integrates the equation by an arctangent; Mathlib has the derivative of arctan, but no ODE comparison of this form"}
 Let $r, K > 0$, put $a = r/K$ and $\delta = H - rK/4$, and let $x$ solve @eq:popu-quota with $x(0) = x_0 > 0$.
 
-1. If $\delta < 0$, the equation has the equilibria $x_\pm = K/2 \pm \sqrt{-\delta/a}$. Every solution with $x_0 > x_-$ tends to $x_+$, and every solution with $x_0 < x_-$ reaches $0$ in finite time.
+1. If $\delta < 0$, the equation has the equilibria $x_\pm = K/2 \pm \sqrt{-\delta/a}$. Every solution with $x_0 > x_-$ tends to $x_+$, the solution with $x_0 = x_-$ stays there, and every solution with $x_0 < x_-$ reaches $0$ in finite time.
 2. If $\delta = 0$, the equilibrium $K/2$ is semistable. Solutions with $x_0 \ge K/2$ tend to $K/2$, and a solution with $x_0 < K/2$ reaches $0$ at the time $2 x_0 / (r (K/2 - x_0))$.
 3. If $\delta > 0$, every solution reaches $0$ before the time $\pi / \sqrt{a \delta}$, whatever $x_0$ is.
 :::

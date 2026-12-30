@@ -2,10 +2,8 @@ package competition
 
 // region chemostat
 // Chemostat returns the field of the chemostat with the dilution rate q, the supply level 1
-// and two species with the uptake rates b1 and b2:
-//
-//	R' = q(1 - R) - R (b1 x1 + b2 x2),  x_i' = x_i (b_i R - q).
-//
+// and two species with the uptake rates b1 and b2, that is R' = q(1 - R) - R (b1 x1 + b2 x2)
+// and x_i' = x_i (b_i R - q).
 // The state is (R, x1, x2). The break-even level of species i is q/b_i.
 func Chemostat(q, b1, b2 float64) Field {
 	return func(z, dz []float64) {

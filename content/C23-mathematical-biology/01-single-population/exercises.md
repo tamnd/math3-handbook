@@ -119,7 +119,7 @@ Take a birth and death process on $\{0, 1, 2, \dots\}$ with the rates $q(n, n + 
 
 1. Let $h(n)$ be the probability that the chain from $n$ reaches $L$ before $0$. Show that
 $$ h(m) = \frac{\sum_{k=0}^{m-1} \pi_k}{\sum_{k=0}^{L-1} \pi_k} , \qquad \pi_0 = 1 , \quad \pi_k = \prod_{i=1}^{k} \frac{\mu_i}{\lambda_i} . $$
-2. Take $\lambda_n = 2n^2/(n + 5)$ and $\mu_n = n$. Show that the per capita rate $\lambda_n/n - \mu_n/n$ is negative below $5$ and positive above $5$, so that the law $g(x) = (x - 5)/(x + 5)$ has an Allee effect in the sense of @def:popu-allee, with the threshold $5$. The process has no carrying capacity; we only ask whether it reaches $L$.
+2. Take $\lambda_n = 2n^2/(n + 5)$ and $\mu_n = n$. Show that the per capita rate $\lambda_n/n - \mu_n/n$ is negative below $5$ and positive above $5$, and that the law $g(x) = (x - 5)/(x + 5)$ has an Allee effect in the sense of @def:popu-allee. The size $5$ plays the part of the threshold $A$ there. The process has no carrying capacity; we only ask whether it reaches $L$.
 3. Compute $h(m)$ for $L = 10$ and $m = 1, 3, 5, 8$, and compare it with the linear process with $\lambda = 2$ and $\mu = 1$.
 :::
 

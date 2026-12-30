@@ -1,0 +1,9 @@
+title: "Đại số Weyl và vành các toán tử vi phân"
+budget: 31
+concepts: [higher-weyl-algebra, filtered-ring, symbol-of-operator, bernstein-filtration, differential-operator-ring, stafford-theorem, dixmier-conjecture, jacobian-conjecture]
+figures: [a18-weya-opening, a18-weya-basis, a18-weya-filtrations, a18-weya-simple, a18-weya-noetherian, a18-weya-left-ideal, a18-weya-dixmier]
+sources: [coutinho1995, mcconnellrobson2001, dixmier1968, stafford1978, keller1939, gao2026, tsuchimoto2005, belovkanelkontsevich2007, zheglov2024, kanelbelovfedorov2026, ramoshulakdequeiroz2026, belovkanelkontsevich2005, kanelbelovelishevyu2018, littlewood1933, mathlib2026, scholz2006]
+source: content/A18-noncommutative-rings/01-weyl-algebra/chapter.yaml
+source_hash: "d6fb117e"
+translator: agent
+reviewed_by: ""
