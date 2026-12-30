@@ -29,7 +29,7 @@ The inequality cannot be improved. For $0 < a < 1$ the indicator of $[0, a)$ has
 In $d$ dimensions the variation of Jordan has several analogues. The one that fits the star discrepancy measures each mixed derivative on the face of the cube where the other coordinates are $1$. For $u \subseteq \{1, \dots, d\}$ we write $(x_u; 1)$ for the point with the coordinates $x_j$ for $j \in u$ and $1$ for $j \notin u$. The derivative $\partial^u f$ is taken once in each coordinate of $u$, in the order of decreasing index. By Schwarz's theorem the order does not matter, but we do not need this.
 
 ::: definition def:qmcd-hardy-krause (Variation in the sense of Hardy and Krause) {lean="none: a definition of this chapter; not in Mathlib"}
-Let $f$ have continuous derivatives $\partial^u f$ on $[0, 1]^d$ for all $u \subseteq \{1, \dots, d\}$. The **variation in the sense of Hardy and Krause** of $f$ is
+Let $f$ have continuous derivatives $\partial^u f$ on $[0, 1]^d$ for all $u \subseteq \{1, \dots, d\}$. The variation in the sense of Hardy and Krause, or **Hardy-Krause variation**, of $f$ is
 
 $$ V_{\mathrm{HK}}(f) = \sum_{\emptyset \ne u \subseteq \{1, \dots, d\}} \int_{[0, 1]^{\lvert u \rvert}} \lvert \partial^u f(x_u; 1) \rvert \, dx_u . $$
 :::
@@ -42,7 +42,7 @@ The rule gives $Q_4(f) = \frac{1}{4}(0 + \frac{1}{6} + \frac{1}{6} + \frac{1}{12
 
 $$ I_1 = \int_0^1 \delta(x_1, 1) \, dx_1 = \frac{1}{8}, \qquad I_2 = \int_0^1 \delta(1, x_2) \, dx_2 = \frac{2}{9}, \qquad I_{12} = \int_{[0,1]^2} \delta = \frac{29}{144} . $$
 
-For example $I_1 = \frac{1}{4} \sum_i (1 - x_{i1}) - \frac{1}{2}$, since the point $x_i$ lies in $[0, a_1) \times [0, 1)$ for $a_1 > x_{i1}$. Then $-I_1 - I_2 + I_{12} = \frac{-18 - 32 + 29}{144} = -\frac{7}{48}$, the error. The theorem below says that this is no accident.
+For example $I_1 = \frac{1}{4} \sum_i (1 - x_{i1}) - \frac{1}{2}$, since the point $x_i$ lies in $[0, a_1) \times [0, 1)$ for $a_1 > x_{i1}$. Then $-I_1 - I_2 + I_{12} = \frac{-18 - 32 + 29}{144} = -\frac{7}{48}$, the error. The **Koksma-Hlawka inequality** below says that this is no accident.
 
 ::: theorem thm:qmcd-koksma-hlawka (Koksma-Hlawka inequality) {lean="none: not in Mathlib"}
 Let $f$ have continuous derivatives $\partial^u f$ on $[0, 1]^d$ for all $u \subseteq \{1, \dots, d\}$, and let $x_0, \dots, x_{n-1} \in [0, 1)^d$. Then the error is

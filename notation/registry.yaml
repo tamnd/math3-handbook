@@ -4131,6 +4131,8 @@ symbols:
       - scope: D13/10-matroid-duality-minors
         meaning: 'the set of the edges at a vertex v of a graph, as \delta(v)'
         concept: graph-bond
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the local discrepancy $A([0, a))/n - \lvert a \rvert_\times$'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -8803,6 +8805,8 @@ symbols:
     local:
       - scope: N11/10-krylov-safonov
         meaning: the closed cube with center x_0 and side l, as Q_l(x_0)
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the mean $\frac{1}{n} \sum_{i<n} f(x_i)$ over the points of $P$'
   - latex: 'K(.)'
     meaning: the Peano kernel of a quadrature error functional, as K(t)
     concept: peano-kernel
@@ -9182,6 +9186,8 @@ symbols:
         meaning: 'the resolvent kernel of a Wiener-Hopf operator, as r(x, y)'
       - scope: G26/08-isoperimetric
         meaning: 'the inradius of a convex body K, as r(K)'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the weight $\prod_{j : h_j \ne 0} \lvert h_j \rvert^{2\alpha}/\gamma_j$ in the norm of the Korobov space'
   - latex: '\operatorname{BetaBin}(.)'
     meaning: the beta-binomial law with m trials and the parameters a and b
     concept: beta-binomial-distribution
@@ -12563,6 +12569,8 @@ symbols:
         meaning: 'the quadratic model $m_k(p)$ of $f$ around the point $x_k$'
       - scope: P3/09-conditional-expectations
         meaning: the conditional mean of the state in the Kalman filter
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the integers of the Sobol'' recurrence, with $v_k = m_k/2^k$'
   - latex: 'v_k'
     meaning: the mean with exponential weights of the squares of the gradients in Adam
     concept: adam-method
@@ -23800,8 +23808,8 @@ symbols:
     concept: sequential-stopping-rule
     volume: C13
   # C13 Monte Carlo Methods, Chapter 5
-  - latex: 'Q_n(.)'
-    meaning: 'the equal-weight rule $\frac{1}{n} \sum_{i<n} f(x_i)$ on a point set of $n$ points'
+  - latex: 'A(.)'
+    meaning: 'the number of points of $P$ in the box $[0, a)$'
     volume: C13
   - latex: '\lvert a \rvert_\times'
     meaning: 'the volume $a_1 \cdots a_d$ of the box $[0, a)$'
@@ -23837,9 +23845,6 @@ symbols:
     volume: C13
   - latex: '\gamma_u'
     meaning: 'the product weight $\prod_{j \in u} \gamma_j$ of a set $u$ of coordinates'
-    volume: C13
-  - latex: 'r(h)'
-    meaning: 'the weight $\prod_{j : h_j \ne 0} \lvert h_j \rvert^{2\alpha}/\gamma_j$ of a frequency in the norm of the Korobov space'
     volume: C13
   - latex: 'e_n(.)'
     meaning: 'the worst-case error of the rank-1 lattice rule with $n$ points and the generating vector $z$'

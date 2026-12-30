@@ -177,6 +177,7 @@ The bound (1) is 13 times too small. The program searched all pairs of points on
 $$ \lvert A_n([0, a)) - N a \beta \rvert \le \lvert A_n([0, a)) - n a \rvert + a \lvert n - N\beta \rvert \le n D^*_n + 1 , $$
 
 with $n D^*_n = 0$ for $n = 0$. Take the supremum over $a$ and $\beta$.
+
 2. Schmidt's theorem gives $N D^*_N(P_N) \ge c \log N$ for $N \ge 2$. With part 1, $\max_{n \le N} n D^*_n \ge c \log N - 1$. Suppose that $n D^*_n < c \log n - 1$ for all $n > n_0$, and let $M = \max_{n \le n_0} n D^*_n$. Take $N$ with $c \log N - 1 > M$. The maximum over $n \le N$ is at least $c \log N - 1$, so it is taken at some $n > n_0$. There $n D^*_n < c \log n - 1 \le c \log N - 1$, a contradiction.
 :::
 

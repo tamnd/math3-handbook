@@ -8,10 +8,6 @@ The crude Monte Carlo estimator of Chapter 1 has the root mean square error $\si
 
 @fig:qmcd-opening shows three sets of 256 points in the unit square. The first set is uniform and independent, drawn with the seed $(2026, 51)$. The second is the grid of the centres $((i + \frac{1}{2})/16, (j + \frac{1}{2})/16)$. The third is the set of the first 256 Halton points, which @sec:qmcd-halton defines.
 
-::: figure fig:qmcd-opening {fig=c13-qmcd-opening width=0.95}
-Three sets of 256 points in the unit square. Left: independent uniform points, with clumps and holes. Middle: the $16 \times 16$ grid of centres, which has only 16 distinct values in each coordinate. Right: the first 256 Halton points in the bases 2 and 3.
-:::
-
 The random points have clumps and holes. The grid has no holes, but it has only 16 different values in each coordinate, so a function that depends only on $x_1$ sees only 16 points. The Halton points have no large holes, and their 256 values of $x_1$ are all different. @sec:qmcd-discrepancy measures this with a number, the star discrepancy $D^*_n$. For these three sets the program gives $D^*_{256} = 0.0736$ for the random points, $0.0615$ for the grid and $0.0188$ for the Halton points.
 
 ## Errors in 2, 5 and 10 dimensions

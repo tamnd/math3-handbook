@@ -9,7 +9,7 @@ Throughout the chapter $P = (x_0, \dots, x_{n-1})$ is a list of $n$ points in $[
 ## Counting points in boxes
 
 ::: definition def:qmcd-local-discrepancy (Local discrepancy) {lean="none: a definition of this chapter; Mathlib has no discrepancy"}
-The **local discrepancy** of $P$ at $a \in [0, 1]^d$ is
+The *local discrepancy* of $P$ at $a \in [0, 1]^d$ is
 
 $$ \delta(a) = \frac{A([0, a))}{n} - a_1 a_2 \cdots a_d . $$
 :::
@@ -93,7 +93,7 @@ $$ D_2^2 = \frac{1}{3^d} - \frac{2}{n} \sum_{i < n} \prod_{j \le d} \frac{1 - x_
 ::: proof
 Write $\delta(a) = \frac{1}{n} \sum_i \mathbb{1}\{x_i < a\} - \prod_j a_j$, where $x_i < a$ means $x_{ij} < a_j$ for each $j$, so that $\mathbb{1}\{x_i < a\} = \prod_j \mathbb{1}\{x_{ij} < a_j\}$. Square, and integrate term by term. Each term is a product of functions of one coordinate each, so by Tonelli's theorem (@thm:fub-tonelli) its integral is the product of the one-variable integrals:
 
-$$ \int_0^1 a^2 \, da = \frac{1}{3}, \qquad \int_0^1 \mathbb{1}\{x_{ij} < a\} \, a \, da = \frac{1 - x_{ij}^2}{2}, \qquad \int_0^1 \mathbb{1}\{x_{ij} < a\} \mathbb{1}\{x_{kj} < a\} \, da = 1 - \max(x_{ij}, x_{kj}) . $$
+$$ \begin{aligned} &\int_0^1 a^2 \, da = \frac{1}{3}, \qquad \int_0^1 \mathbb{1}\{x_{ij} < a\} \, a \, da = \frac{1 - x_{ij}^2}{2}, \\ &\int_0^1 \mathbb{1}\{x_{ij} < a\} \mathbb{1}\{x_{kj} < a\} \, da = 1 - \max(x_{ij}, x_{kj}) . \end{aligned} $$
 
 The square $(u - v)^2 = u^2 - 2uv + v^2$ then gives the three sums.
 :::

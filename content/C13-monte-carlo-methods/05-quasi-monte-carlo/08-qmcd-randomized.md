@@ -44,11 +44,11 @@ Their mean is $\bar{Q} = 0.9995929$, and part 3 gives the standard error $6.95 \
 
 Crude Monte Carlo with the same work, $N = 10 \cdot 1021 = 10210$ points and the seed $(2026, 6)$, gives $1.004738$ with the standard error $6.87 \cdot 10^{-3}$. The ratio of the standard errors is $9.9$. To match the shifted lattice, Monte Carlo needs about $9.9^2 \approx 98$ times as many points. The function $h_5$ is not periodic, so the lattice does not reach its high order here, but it still wins by this factor.
 
+@fig:qmcd-error-decay repeats the comparison for many $n$. The Halton and lattice errors fall at a rate close to $n^{-1}$, against $n^{-1/2}$ for Monte Carlo.
+
 ::: figure fig:qmcd-error-decay {fig=c13-qmcd-error-decay width=0.75}
 Errors for $h_5$ against $n$, on log scales. Monte Carlo: the exact root mean square error $\sigma/\sqrt{n}$. Halton: the absolute error of the first $n$ Halton points. Lattice: the standard error of ten random shifts of the CBC rule for prime $n$. The dashed lines have slopes $-1/2$ and $-1$.
 :::
-
-@fig:qmcd-error-decay repeats the comparison for many $n$. The Halton and lattice errors fall at a rate close to $n^{-1}$, against $n^{-1/2}$ for Monte Carlo.
 
 ## Scrambled nets
 

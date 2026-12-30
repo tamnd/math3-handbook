@@ -7,7 +7,7 @@ The proof of the Halton bound counted points in boxes whose sides are intervals 
 ## Elementary intervals and nets
 
 ::: definition def:qmcd-elementary-interval (Elementary interval) {lean="none: not in Mathlib"}
-Let $b \ge 2$. An **elementary interval** in base $b$ is a box
+Let $b \ge 2$. An *elementary interval* in base $b$ is a box
 
 $$ E = \prod_{j=1}^d \big[ c_j b^{-k_j}, (c_j + 1) b^{-k_j} \big) , \qquad k_j \ge 0 , \quad 0 \le c_j < b^{k_j} . $$
 
@@ -19,8 +19,8 @@ In $d = 2$ and base 2, the elementary intervals of volume $1/16$ have five shape
 ::: definition def:qmcd-digital-net (Nets, sequences and digital nets) {lean="none: not in Mathlib"}
 Let $0 \le t \le m$ be integers.
 
-1. A $(t, m, d)$**-net** in base $b$ is a list of $b^m$ points in $[0, 1)^d$ such that every elementary interval of volume $b^{t-m}$ holds exactly $b^t$ of the points.
-2. A $(t, d)$**-sequence** in base $b$ is a sequence $x_0, x_1, \dots$ in $[0, 1)^d$ such that for all $m \ge t$ and $l \ge 0$ the block $x_{l b^m}, \dots, x_{(l+1) b^m - 1}$ is a $(t, m, d)$-net in base $b$.
+1. A *$(t, m, d)$-net* in base $b$ is a list of $b^m$ points in $[0, 1)^d$ such that every elementary interval of volume $b^{t-m}$ holds exactly $b^t$ of the points.
+2. A *$(t, d)$-sequence* in base $b$ is a sequence $x_0, x_1, \dots$ in $[0, 1)^d$ such that for all $m \ge t$ and $l \ge 0$ the block $x_{l b^m}, \dots, x_{(l+1) b^m - 1}$ is a $(t, m, d)$-net in base $b$.
 3. Let $b$ be prime, and let $C_1, \dots, C_d$ be $m \times m$ matrices over the field $\mathbb{Z}_b$. For $0 \le i < b^m$ write $i = i_1 + i_2 b + \dots + i_m b^{m-1}$, compute $y = C_j (i_1, \dots, i_m)^{\mathsf{T}}$ modulo $b$, and put $x_{ij} = y_1 b^{-1} + \dots + y_m b^{-m}$. The points $x_0, \dots, x_{b^m - 1}$ form a **digital net** with the generating matrices $C_j$.
 :::
 

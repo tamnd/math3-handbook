@@ -5,7 +5,7 @@ title: Van der Corput and Halton
 The first sequence with discrepancy of order $(\log n)/n$ comes from a trick with digits: write $i$ in base $b$ and mirror its digits at the point. Each new point then falls into the largest gap that the earlier points left.
 
 ::: definition def:qmcd-radical-inverse (Radical inverse) {lean="none: defined in the Lean exercise of this chapter from Nat.digits; not in Mathlib"}
-Let $b \ge 2$, and let $i = \sum_{k \ge 0} a_k b^k$ with digits $a_k \in \{0, \dots, b - 1\}$, only finitely many of them nonzero. The **radical inverse** of $i$ in base $b$ is
+Let $b \ge 2$, and let $i = \sum_{k \ge 0} a_k b^k$ with digits $a_k \in \{0, \dots, b - 1\}$, only finitely many of them nonzero. The *radical inverse* of $i$ in base $b$ is
 
 $$ \varphi_b(i) = \sum_{k \ge 0} a_k b^{-k-1} . $$
 :::

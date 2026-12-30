@@ -8740,10 +8740,10 @@
   mathlib: none
 - id: hardy-krause-variation
   term:
-    en: variation in the sense of Hardy and Krause
+    en: Hardy-Krause variation
     vi: biến phân theo nghĩa Hardy và Krause
   forms:
-    en: [Hardy-Krause variation]
+    en: [variation in the sense of Hardy and Krause, Hardy-Krause variations]
     vi: [biến phân Hardy-Krause]
   home: C13/05-quasi-monte-carlo/03-qmcd-koksma
   prerequisites: [bounded-variation, mixed-partial-derivative]
