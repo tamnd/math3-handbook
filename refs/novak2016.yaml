@@ -1,0 +1,13 @@
+key: novak2016
+type: inproceedings
+authors: [Erich Novak]
+title: Some results on the complexity of numerical integration
+booktitle: "Monte Carlo and Quasi-Monte Carlo Methods: MCQMC 2014"
+publisher: Springer
+series: Springer Proceedings in Mathematics and Statistics 163
+year: 2016
+pages: 161-183
+doi: 10.1007/978-3-319-33507-0_6
+arxiv: 1409.6714
+open: true
+note: A survey of the complexity of integration, from the theorems of Bakhvalov of 1959 on deterministic and randomized rules to the curse of dimensionality and tractability.

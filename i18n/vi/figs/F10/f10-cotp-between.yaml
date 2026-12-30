@@ -1,0 +1,4 @@
+# The labels of figs/F10/f10-cotp-between.py in Vietnamese.
+'no epi': 'không có toàn cấu'
+alt:
+  f10-cotp-between: "Bốn hộp bo góc trên một hàng, nối với nhau bằng các mũi tên có đuôi chỉ đơn cấu: N mũ, rồi bó hằng của P của N, rồi B mũ, rồi vật tập lũy thừa của N mũ, mũi tên cuối cùng có nhãn g. Phía trên ba hộp đầu là các kích thước bên ngoài của chúng beth 0, beth 1 và beth 2. Hai mũi tên nét đứt dưới hàng, mỗi mũi tên bị gạch chéo, nói rằng không có toàn cấu từ N mũ lên hộp thứ hai và không có toàn cấu từ hộp thứ hai lên hộp thứ ba."

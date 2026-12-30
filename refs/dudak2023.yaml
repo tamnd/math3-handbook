@@ -1,0 +1,12 @@
+key: dudak2023
+type: article
+authors: [Jan Dudák, Benjamin Vejnar]
+title: "Borel measurable Hahn-Mazurkiewicz theorem"
+journal: Topology and its Applications
+volume: 333
+year: 2023
+pages: "108536"
+doi: 10.1016/j.topol.2023.108536
+url: https://arxiv.org/abs/2211.16476
+open: true
+note: Chooses the path onto a Peano continuum, the map from the Cantor set onto a compactum, and an arc between two points in a Borel way. Section 5 gets an arc from a path by a minimal closed set of times and a monotone map. The URL is the free arXiv version.

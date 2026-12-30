@@ -1,0 +1,3 @@
+# The labels of figs/F11/f11-freu-range.py in Vietnamese.
+alt:
+  f11-freu-range: "Một lưới các điểm với n từ 1 tới 7 về bên phải và k từ 1 tới 13 lên phía trên. Các điểm xám ở phía dưới đường thẳng k = n, các điểm màu tô đặc ở giữa hai đường thẳng k = n và k = 2n - 2, và các điểm rỗng ở phía trên đường thẳng k = 2n - 2. Hai đường thẳng có nhãn. Các điểm màu và các điểm xám tạo thành miền ổn định, các điểm rỗng tạo thành miền không ổn định."
