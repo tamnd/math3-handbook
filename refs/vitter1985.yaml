@@ -1,0 +1,12 @@
+key: vitter1985
+type: article
+authors: [Jeffrey S. Vitter]
+title: Random sampling with a reservoir
+journal: ACM Transactions on Mathematical Software
+volume: 11
+number: 1
+year: 1985
+pages: 37-57
+doi: 10.1145/3147.3165
+open: false
+note: Reservoir sampling of k items from a stream of unknown length in one pass, and faster forms that skip items.

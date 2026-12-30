@@ -6,7 +6,7 @@ title: The formula
 
 On one interval $[k - 1, k]$ we integrate by parts with the function $x - k + \frac12$, which is $\tilde B_1(x)$ except at $x = k$. The boundary terms are the values of $f$ at the two ends, each with the weight $\frac12$. All further steps are integrations by parts with $\tilde B_2, \tilde B_3, \dots$
 
-::: theorem thm:eums-euler-maclaurin (Euler-Maclaurin summation) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: theorem thm:eums-euler-maclaurin (Euler-Maclaurin summation)
 Let $a < b$ be integers, let $m \ge 1$, and let $f \colon [a, b] \to \mathbb{C}$ have $m$ continuous derivatives. Then
 $$ \sum_{k=a+1}^{b} f(k) = \int_a^b f(x) \, dx + \sum_{j=1}^{m} \frac{(-1)^j B_j}{j!} \Big( f^{(j-1)}(b) - f^{(j-1)}(a) \Big) + \frac{(-1)^{m+1}}{m!} \int_a^b \tilde B_m(x) f^{(m)}(x) \, dx . $$ {#eq:eums-euler-maclaurin}
 :::
@@ -23,6 +23,9 @@ Since $(-1)^1 B_1 = \frac12$, this is the formula for $m = 1$.
 *From $m$ to $m + 1$.* Let $f$ have $m + 1$ continuous derivatives, and let the formula hold for $m$. The function $\frac{1}{m+1} \tilde B_{m+1}$ is continuous, because $m + 1 \ge 2$. By @eq:eums-periodic-derivative its derivative is $\tilde B_m$ except at the integers. So we can integrate by parts over each $[k - 1, k]$, and the boundary terms at the integers inside $(a, b)$ cancel:
 $$ \int_a^b \tilde B_m f^{(m)} \, dx = \frac{B_{m+1}}{m + 1} \Big( f^{(m)}(b) - f^{(m)}(a) \Big) - \frac{1}{m + 1} \int_a^b \tilde B_{m+1} f^{(m+1)} \, dx . $$
 We used that $\tilde B_{m+1}$ has the value $B_{m+1}$ at each integer. After multiplication by $\frac{(-1)^{m+1}}{m!}$ the first part is the term $j = m + 1$, and the second part is the new remainder.
+:::
+
+::: lean thm:eums-euler-maclaurin
 :::
 
 The method that replaces a sum by the right side of @eq:eums-euler-maclaurin is **Euler-Maclaurin summation**. The factor $(-1)^j$ matters only for $j = 1$, since the other $B_j$ with odd $j$ are 0. If we add $f(a)$ on both sides and take an even order $2m$, the formula has the form that we use most often:
@@ -50,7 +53,7 @@ We need the error after the correction $T_m$, for $f$ with $2m + 2$ derivatives.
 $$ E_m = \sum_{k=a}^{b} f(k) - \int_a^b f(x) \, dx - \frac{f(a) + f(b)}{2} - \sum_{j=1}^{m} T_j , \qquad m \ge 0 . $$ {#eq:eums-error}
 The *first omitted term* is $T_{m+1}$.
 
-::: corollary cor:eums-remainder (The remainder) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: corollary cor:eums-remainder (The remainder)
 Let $a < b$ be integers, let $m \ge 0$, and let $f \colon [a, b] \to \mathbb{C}$ have $2m + 2$ continuous derivatives. Then
 $$ E_m = \frac{1}{(2m + 2)!} \int_a^b \big( B_{2m+2} - \tilde B_{2m+2}(x) \big) f^{(2m+2)}(x) \, dx , $$ {#eq:eums-remainder}
 and
@@ -61,11 +64,14 @@ $$ |E_m| \le \frac{2 |B_{2m+2}|}{(2m + 2)!} \int_a^b |f^{(2m+2)}(x)| \, dx \le \
 Use @eq:eums-even-form with $m + 1$ in place of $m$. It says that $E_m$ is $T_{m+1}$ minus the integral of $\tilde B_{2m+2} f^{(2m+2)} / (2m + 2)!$. The difference of $f^{(2m+1)}$ at $b$ and $a$ is the integral of $f^{(2m+2)}$, so $T_{m+1} = \frac{B_{2m+2}}{(2m + 2)!} \int_a^b f^{(2m+2)} \, dx$. This proves @eq:eums-remainder. The bound follows from @eq:eums-bernoulli-size, where $\zeta(2m + 2) < 2$.
 :::
 
+::: lean cor:eums-remainder
+:::
+
 For $m = 1$ and the step $h$ the remainder is $\frac{h^4}{24} \int_a^b (B_4 - \tilde B_4) f^{(4)} \, dx$. By @exr:eums-b4, $B_4 - B_4(x) = -x^2 (1 - x)^2$, and this is at most $\frac1{16}$ in absolute value on $[0, 1]$. So the error is at most $\frac{(b - a) h^4}{384} \max |f^{(4)}|$. This is a little better than the bound with $\frac{1}{288}$ in @prop:num-trapezoid-expansion. But N1 did not need that $f^{(4)}$ is continuous.
 
 The function $B_{2m+2} - \tilde B_{2m+2}$ does not change its sign, by @lem:eums-sign. If $f^{(2m+2)}$ does not change its sign either, there is no cancellation in @eq:eums-remainder, and we get a statement on the sign of the error.
 
-::: theorem thm:eums-sign-of-error (The sign of the error) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: theorem thm:eums-sign-of-error (The sign of the error)
 Let $a < b$ be integers, let $m \ge 0$, and let $f \colon [a, b] \to \mathbb{R}$.
 
 1. Let $f$ have $2m + 2$ continuous derivatives, with $f^{(2m+2)} \ge 0$ on $[a, b]$ or $f^{(2m+2)} \le 0$ on $[a, b]$. Then $E_m T_{m+1} \ge 0$ and $|E_m| \le 2 |T_{m+1}|$. So the error is 0 or it has the sign of the first omitted term.
@@ -80,6 +86,9 @@ are $\ge 0$. By @eq:eums-bernoulli-size, $|B_{2m+2} - \tilde B_{2m+2}| \le 2 |B_
 *Part 2.* We use part 1 for $m$ and for $m + 1$. By the first step, $(-1)^m T_{m+1}$ and $(-1)^{m+1} T_{m+2}$ have the same sign, or one of them is 0. So $T_{m+1} T_{m+2} \le 0$. The definition @eq:eums-error gives $E_m = T_{m+1} + E_{m+1}$. The number $E_{m+1}$ is 0 or has the sign of $T_{m+2}$, and it is 0 if $T_{m+2} = 0$. Therefore $E_{m+1} T_{m+1} \le 0$, and
 $$ 0 \le E_m T_{m+1} = T_{m+1}^2 + E_{m+1} T_{m+1} \le T_{m+1}^2 . $$
 If $T_{m+1} \ne 0$, we divide by $T_{m+1}^2$ and get $\theta = E_m / T_{m+1} \in [0, 1]$. If $T_{m+1} = 0$, then $E_m = 0$ by part 1, and each $\theta$ is possible.
+:::
+
+::: lean thm:eums-sign-of-error
 :::
 
 The second part applies to many functions. For $f(x) = x^{-s}$ with $s > 0$ and for $f(x) = e^{-x}$, all derivatives of even order are positive on $(0, \infty)$. For $f(x) = \ln x$ they are all negative. For such functions the partial sums of the corrections are lower and upper bounds in turn. This explains the signs in the table of @ex:eums-basel.

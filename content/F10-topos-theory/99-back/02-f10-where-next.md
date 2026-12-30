@@ -10,7 +10,7 @@ In this book two sets inside a topos are equal or they are not. If the sets are 
 
 ## F11 Homotopy Type Theory
 
-Chapter 6 gave each topos a language with sorts and formulas. In F11 there is only one kind of thing, the type, and a formula is a type too. A proof of an equality is a path between two points. The planned volume F11 computes homotopy groups in this language, and its milestone is that the group $\pi_n(S^n)$ is $\mathbb{Z}$ for each $n \ge 1$. It also needs F7 and G5.
+Chapter 6 gave each topos a language with sorts and formulas. In F11 there is only one kind of thing, the type, and a formula is a type too. A proof of an equality is a path between two points. F11 computes homotopy groups in this language, and its milestone is that the group $\pi_n(S^n)$ is $\mathbb{Z}$ for each $n \ge 1$. It also needs F7 and G5.
 
 ## F9 Forcing
 

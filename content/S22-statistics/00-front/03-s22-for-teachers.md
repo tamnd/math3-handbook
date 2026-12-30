@@ -20,11 +20,11 @@ Three facts are used without proof, and the text says so each time: the formula 
 
 ### Correlation read as cause
 
-Students see a strong correlation and conclude that one variable causes the other. Chapter 1 gives the reason why only a randomized experiment can show cause, and Chapter 6 comes back to it with confounding variables. Ask "what else could explain this?" each time a correlation appears, and ask the students to name a third variable.
+Students see a strong correlation and conclude that one variable causes the other. Chapter 1 gives the reason why a randomized experiment is the most reliable way to show cause, and Chapter 6 comes back to it with confounding variables. Ask "what else could explain this?" each time a correlation appears, and ask the students to name a third variable.
 
 ### The p-value read as the probability that the hypothesis is true
 
-A p-value of 0.03 does not say that the null hypothesis has a 3% chance to be true. It says that, if the null hypothesis were true, a result as extreme as the data would come up about 3 times in 100. Chapter 10 states the correct reading in one sentence and asks the students to repeat it in their own words. The confusion is the same as the confusion of $P(A \mid B)$ with $P(B \mid A)$ in S21, and Chapter 11 shows this link with the medical test.
+A p-value of 0.03 does not say that the null hypothesis has a 3% chance to be true. It says that, if the null hypothesis were true, a result at least as extreme as the data would come up about 3 times in 100. Chapter 10 states the correct reading in one sentence and asks the students to repeat it in their own words. The confusion is the same as the confusion of $P(A \mid B)$ with $P(B \mid A)$ in S21, and Chapter 11 shows this link with the medical test.
 
 ### A biased sample
 
@@ -36,6 +36,6 @@ Calculators show two buttons for the standard deviation, with the divisors $n$ a
 
 ## How to use the book in a class
 
-Each chapter has four or five sections, which fit two or three lessons each. The "Check yourself" questions at the end of each section make a short start for the next lesson. The exercises with one and two stars are practice for everybody. Those with three stars suit a group that works together. The "Talk about it" questions at the end of each chapter are for a discussion in pairs or in the class. Each chapter ends with a small project with real data, which students can show to others.
+Each chapter has five or six sections, which fit two or three lessons each. The "Check yourself" questions at the end of each section make a short start for the next lesson. The exercises with one and two stars are practice for everybody. Those with three stars suit a group that works together. The "Talk about it" questions at the end of each chapter are for a discussion in pairs or in the class. Each chapter ends with a small project with real data, which students can show to others.
 
 Statistics is best learned with data that the students collect. A class can measure its heights and arm spans for Chapters 2 to 7, toss coins for Chapter 8, and run a small poll of the school for Chapters 9 and 10. A spreadsheet makes the computations fast, and its random numbers make simulations easy.

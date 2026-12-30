@@ -12,7 +12,7 @@ The standard $n$-simplex is $\Delta^n = \{ x \in \mathbb{R}^{n+1} : x_i \ge 0, \
 A triangulation of $\Delta^n$ is a finite set $T$ of simplices in $\Delta^n$ with three properties. Each face of a member is a member. Any two members meet in a common face or not at all. The $n$-simplices of $T$ cover $\Delta^n$. Its vertices are its $0$-simplices.
 :::
 
-By @def:exc-subdivision and the remarks after it, the barycentric subdivision of a triangulation is a triangulation. By @lem:exc-diameter, its $k$-th iterate has simplices of diameter at most $(n / (n+1))^k \sqrt{2}$. So $\Delta^n$ has triangulations whose simplices are as small as we like.
+By @def:exc-subdivision and G5 Section 12.3, the barycentric subdivision of a triangulation is a triangulation. By @lem:exc-diameter, its $k$-th iterate has simplices of diameter at most $(n / (n+1))^k \sqrt{2}$. So $\Delta^n$ has triangulations whose simplices are as small as we like.
 
 We use barycentric coordinates. If $\tau = [u_0, \dots, u_n]$ is an $n$-simplex in the hyperplane $x_0 + \dots + x_n = 1$, each point $x$ of this hyperplane is $x = \sum_j t_j u_j$ for unique numbers $t_j$ with sum $1$, which are affine functions of $x$. The point $x$ lies in $\tau$ exactly when all $t_j \ge 0$. A point of a simplex $\sigma$ is in its relative interior when all its coordinates for $\sigma$ are positive. If an affine function is $\ge 0$ on $\sigma$ and vanishes at a point of its relative interior, then it vanishes on $\sigma$.
 
@@ -41,6 +41,8 @@ Every Sperner labelling of a triangulation of $\Delta^n$ has an odd number of fu
 :::
 
 ::: proof
+The plan: we count the pairs of an $n$-simplex and a door face in two ways. The count by the simplices has the parity of the number of fully labelled simplices. The count by the doors has the parity of the number of doors in the boundary, and induction on $n$ shows that this number is odd.
+
 We use induction on $n$. For $n = 0$ the only simplex is the point $e_0$, with label $0$. Let $n \ge 1$. A door is an $(n-1)$-simplex of $T$ whose labels are $0, \dots, n-1$. An $n$-simplex has one door face if it is fully labelled, two if its labels are exactly $0, \dots, n-1$ (one label twice), and none otherwise. We count the pairs $(\tau, \sigma)$ of an $n$-simplex $\tau$ and a door face $\sigma$ of $\tau$ in two ways. By the $n$-simplices, the count is odd exactly when the number of fully labelled $n$-simplices is odd. By the doors and @lem:pean-pseudomanifold, the count is twice the number of inner doors plus the number of doors in $\partial \Delta^n$.
 
 A door in $\partial \Delta^n$ lies in a facet $F_i$, and its labels miss $i$, so $i = n$. The simplices of $T$ in $F_n$ triangulate $F_n$, which is a copy of $\Delta^{n-1}$, and the labels on $F_n$ form a Sperner labelling of it. The doors in $F_n$ are its fully labelled $(n-1)$-simplices, so their number is odd by induction. So the count is odd, and so is the number of fully labelled $n$-simplices.

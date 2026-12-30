@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-gcmx-e10.py in Vietnamese.
+alt:
+  a20-gcmx-e10: "Ba cây với các cạnh đơn, cây này ở dưới cây kia. Mỗi cây có một đường đi gồm các đỉnh đánh số 1, 3, 4, 5 và tiếp tục như vậy, và đỉnh 2 ở phía trên đỉnh 4. Cây trên cùng là E8 với định thức 1, cây ở giữa là E9, tức là E8 thêm một đỉnh afin, với định thức 0, và cây dưới cùng là E10 với định thức -1."

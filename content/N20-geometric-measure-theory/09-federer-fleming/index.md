@@ -8,7 +8,7 @@ Cut the unit square into thin horizontal wires. Take $k$ wires, and let each car
 Parallel segments with the multiplicity $\frac1k$ for $k = 2, 5, 14$. The thickness shows the multiplicity. The mass is $1$ in each square, and the limit is spread over the square.
 :::
 
-This cannot happen if each wire carries a whole number. Federer and Fleming proved in 1960 that a bounded sequence of integral currents has a limit that is an integral current again. This chapter proves their theorem. It then solves the problem of Plateau for currents: each closed boundary has a filling of least mass. For some surfaces, such as the zero sets of complex polynomials, one differential form proves that they are the best.
+This cannot happen if each wire carries a whole number. Federer and Fleming proved in 1960 that a bounded sequence of integral currents has a subsequence whose limit is an integral current again. This chapter proves their theorem. It then solves the problem of Plateau for currents: each closed boundary has a filling of least mass. For some surfaces, such as the zero sets of complex polynomials, one differential form proves that they are the best.
 
 ## Goals
 

@@ -1,23 +1,26 @@
 ---
 title: "Hai định lý về tính duy nhất"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/02-gmfn-bohr-mollerup.md
-source_hash: "dbd758a7"
+source_hash: "5b2a484c"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Các hàm có lôgarit lồi
 
-::: definition def:gmfn-log-convex (Hàm lồi loga) {lean="none: Mathlib không có tên cho tính chất này"}
+::: definition def:gmfn-log-convex (Hàm lồi loga)
 Cho $I$ là một khoảng. Hàm $f \colon I \to (0, \infty)$ là một **hàm lồi loga** nếu $\ln f$ lồi trên $I$. Điều này có nghĩa là
 $$ f\big( \lambda x + (1 - \lambda) y \big) \le f(x)^\lambda f(y)^{1 - \lambda} \qquad \text{với mọi } x, y \in I \text{ và } 0 \le \lambda \le 1 . $$ {#eq:gmfn-log-convex}
+:::
+
+::: lean def:gmfn-log-convex
 :::
 
 Vế phải là một trung bình nhân có trọng số. Trung bình này không vượt quá trung bình cộng $\lambda f(x) + (1 - \lambda) f(y)$, theo tính lồi của hàm mũ (@prop:jensen-finite). Vậy một hàm lồi loga là hàm lồi. Mệnh đề đảo là sai: hàm $f(x) = x$ lồi trên $(0, \infty)$, còn $\ln x$ lõm.
 
 Nếu $f$ khả vi hai lần trên một khoảng mở, thì $(\ln f)'' = (f'' f - f'^2) / f^2$. Vậy $f$ lồi loga khi và chỉ khi $f'' f \ge f'^2$, theo @prop:convex-second-derivative.
 
-::: proposition prop:gmfn-gamma-log-convex (Hàm gamma là hàm lồi loga) {lean="none: liên kết với kết quả tương ứng của Mathlib sẽ có cùng với mô-đun Lean"}
+::: proposition prop:gmfn-gamma-log-convex (Hàm gamma là hàm lồi loga)
 Hàm $\Gamma$ lồi loga trên $(0, \infty)$.
 :::
 
@@ -27,14 +30,20 @@ $$ \Gamma\big( \lambda x + (1 - \lambda) y \big) = \int_0^\infty \big( t^{x - 1}
 Ta áp dụng bất đẳng thức Hölder (@thm:lsp-holder) với các số mũ liên hợp $\frac1\lambda$ và $\frac{1}{1 - \lambda}$. Vế phải không vượt quá $\Gamma(x)^\lambda \Gamma(y)^{1 - \lambda}$. Với $\lambda = 0$ và $\lambda = 1$ thì không có gì phải chứng minh.
 :::
 
+::: lean prop:gmfn-gamma-log-convex
+:::
+
 ## Định lý Bohr-Mollerup
 
 Với $n \ge 1$ và $x > 0$ đặt
 $$ L_n(x) = \frac{n^x \, n!}{x (x + 1) \cdots (x + n)} . $$ {#eq:gmfn-gauss-quotient}
 Đây là phân thức trong công thức giới hạn của Gauss (@eq:gz-gauss). Chứng minh sau đây tìm lại phân thức này, chỉ từ tính lồi.
 
-::: theorem thm:gmfn-bohr-mollerup (Bohr và Mollerup) {lean="none: liên kết với định lý tương ứng của Mathlib sẽ có cùng với mô-đun Lean"}
+::: theorem thm:gmfn-bohr-mollerup (Bohr và Mollerup)
 Cho $f \colon (0, \infty) \to (0, \infty)$ là một hàm lồi loga thỏa mãn $f(1) = 1$ và $f(x + 1) = x f(x)$ với mọi $x > 0$. Khi đó $f = \Gamma$ trên $(0, \infty)$.
+:::
+
+::: lean thm:gmfn-bohr-mollerup
 :::
 
 Đây là **định lý Bohr-Mollerup**. N5 có định lý này trong @exr:gz-bohr-mollerup. Ở đây chúng tôi trình bày chứng minh đầy đủ, vì chương này dùng định lý và các bất đẳng thức trong chứng minh của nó.
@@ -61,9 +70,12 @@ $$ L_n(x) \le f(x) \le L_n(x) \Big( 1 + \frac1n \Big)^x . $$ {#eq:gmfn-gauss-bou
 
 Chứng minh này cho ta nhiều hơn chính định lý. Ta có thể lấy $f = \Gamma$ trong @eq:gmfn-gauss-bounds.
 
-::: corollary cor:gmfn-gauss-bounds (Các cận cho hàm gamma) {lean="none: Mathlib không có phát biểu với hai vế này"}
+::: corollary cor:gmfn-gauss-bounds (Các cận cho hàm gamma)
 Với $0 < x \le 1$ và mỗi số nguyên $n \ge 1$,
 $$ L_n(x) \le \Gamma(x) \le L_n(x) \Big( 1 + \frac1n \Big)^x . $$
+:::
+
+::: lean cor:gmfn-gauss-bounds
 :::
 
 ::: example ex:gmfn-gamma-half (Các cận cho giá trị tại một phần hai)
@@ -80,8 +92,11 @@ Với $\varepsilon = 0.005$ biểu thức này dương với mọi $x > 0$, như
 
 Trong mặt phẳng phức không có tính lồi. Một cận thay chỗ cho tính chất này.
 
-::: theorem thm:gmfn-wielandt (Wielandt) {lean="none: Mathlib không có định lý này"}
+::: theorem thm:gmfn-wielandt (Wielandt)
 Cho $F$ là hàm chỉnh hình trên nửa mặt phẳng $\operatorname{Re} z > 0$ với $F(z + 1) = z F(z)$ trên nửa mặt phẳng đó, và giả sử $F$ bị chặn trong dải $1 \le \operatorname{Re} z < 2$. Khi đó $F(z) = F(1) \Gamma(z)$ với $\operatorname{Re} z > 0$.
+:::
+
+::: lean thm:gmfn-wielandt
 :::
 
 Kế hoạch là xét hiệu $v = F - F(1) \Gamma$. Giá trị của hiệu này tại 1 bằng 0, và nhờ vậy mọi cực điểm mà $\Gamma$ có đều mất đi. Vậy $v$ là hàm nguyên. Sau đó từ $v$ ta dựng một hàm nguyên bị chặn trên toàn mặt phẳng, và định lý Liouville kết thúc chứng minh. @fig:gmfn-strip cho thấy cận được chuyển từ dải này sang dải khác như thế nào.

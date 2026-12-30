@@ -6,13 +6,16 @@ title: Transformations
 
 If $a = -n$ is an integer $\le 0$, then the series is a finite sum, and it makes sense at $z = 1$ for each $b$. Here $c$ must only avoid the numbers that make a denominator 0.
 
-::: corollary cor:hygf-vandermonde (Vandermonde's sum) {lean="none: Mathlib has the identity for natural numbers as Nat.add_choose_eq; the form with parameters is new"}
+::: corollary cor:hygf-vandermonde (Vandermonde's sum)
 Let $n \ge 0$ be an integer, $b \in \mathbb{C}$, and $c \in \mathbb{C} \setminus \{0, -1, \dots, -(n - 1)\}$. Then
 $$ F(-n, b; c; 1) = \sum_{k=0}^{n} \frac{(-n)_k (b)_k}{(c)_k \, k!} = \frac{(c - b)_n}{(c)_n} . $$ {#eq:hygf-vandermonde}
 :::
 
 ::: proof
 For $\operatorname{Re} c > |\operatorname{Re} b|$, @thm:hygf-gauss gives the value $\frac{\Gamma(c) \, \Gamma(c + n - b)}{\Gamma(c + n) \, \Gamma(c - b)} = \frac{(c - b)_n}{(c)_n}$. For fixed $b$ both sides of @eq:hygf-vandermonde are rational functions of $c$, and their only possible poles are $0, -1, \dots, -(n - 1)$. Two rational functions that agree on a half-plane are equal.
+:::
+
+::: lean cor:hygf-vandermonde
 :::
 
 The corollary evaluates many sums of binomial coefficients. The method has three steps. Write the sum as $\sum_k t_k$ and compute $t_0$. Compute $\frac{t_{k+1}}{t_k}$ and factor its numerator and denominator into factors $k + {}$constant. Then read off the parameters. The factor $k + 1$ must be in the denominator; if it is absent, multiply above and below by it.
@@ -29,7 +32,7 @@ For $n = 3$ this is $1 + 9 + 9 + 1 = 20$.
 
 The substitution $t \to 1 - t$ in Euler's integral does not change its form. It changes the variable $z$.
 
-::: theorem thm:hygf-pfaff-euler (The transformations of Pfaff and Euler) {lean="none: Mathlib has no transformation of the hypergeometric function"}
+::: theorem thm:hygf-pfaff-euler (The transformations of Pfaff and Euler)
 Let $a, b \in \mathbb{C}$, $c \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$ and $z \in \mathbb{C} \setminus [1, \infty)$. Then $\frac{z}{z - 1}$ is not in $[1, \infty)$, and
 $$ F(a, b; c; z) = (1 - z)^{-a} \, F \Big( a, c - b; c; \frac{z}{z - 1} \Big) , $$ {#eq:hygf-pfaff}
 $$ F(a, b; c; z) = (1 - z)^{c - a - b} \, F(c - a, c - b; c; z) . $$ {#eq:hygf-euler}
@@ -47,6 +50,9 @@ Now $1 - z + zt = (1 - z)(1 - wt)$. For the logarithms we have $\operatorname{Lo
 *Euler's transformation.* We use @eq:hygf-pfaff again for $F(c - b, a; c; w)$. Since $\frac{w}{w - 1} = z$ and $1 - w = (1 - z)^{-1}$,
 $$ F(a, c - b; c; w) = (1 - w)^{-(c - b)} F(c - b, c - a; c; z) = (1 - z)^{c - b} F(c - a, c - b; c; z) . $$
 Together with the factor $(1 - z)^{-a}$ this is @eq:hygf-euler.
+:::
+
+::: lean thm:hygf-pfaff-euler
 :::
 
 The condition $|\frac{z}{z - 1}| < 1$ says that $z$ is closer to 0 than to 1, so $\operatorname{Re} z < \frac12$. In this half-plane, Pfaff's transformation computes $F$ by a convergent series.

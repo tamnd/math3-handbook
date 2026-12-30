@@ -45,7 +45,7 @@ Ben finds $816 \div 8 = 12$. Look at @fig:s4-ldiv-ben-zero (a). He wrote 1 over 
 A good habit stops this error. Before you start, find the place of the first digit of the quotient. In $816 \div 8$, the first digit stands over the hundreds, so the quotient has three digits: hundreds, tens and ones. In $1236 \div 4$, the first digit stands over the hundreds too, so 309 has three digits.
 
 ::: example ex:ldiv-920 (A 0 at the end)
-Find $920 \div 4$. $9 \div 4 = 2$, and 1 is left. Bring down the 2: $12 \div 4 = 3$, and nothing is left. Bring down the 0: we have 0 ones, and $0 \div 4 = 0$. Write 0 over the 0. So $920 \div 4 = 230$, not 23. The last 0 counts as a place too.
+Find $920 \div 4$. $9 \div 4 = 2 \text{ r } 1$. Bring down the 2: $12 \div 4 = 3$, and nothing is left. Bring down the 0: we have 0 ones, and $0 \div 4 = 0$. Write 0 over the 0. So $920 \div 4 = 230$, not 23. The last 0 counts as a place too.
 :::
 
 ::: check chk:ldiv-zeros

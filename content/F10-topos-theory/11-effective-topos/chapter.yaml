@@ -1,0 +1,5 @@
+title: Realizability and the effective topos
+budget: 32
+concepts: [partial-combinatory-algebra, combinatory-completeness, kleene-first-algebra, graph-model, realizer, assembly-over-pca, modest-set, partial-equivalence-relation, tripos, realizability-topos, effective-topos]
+figures: [f10-eftp-opening, f10-eftp-reduction, f10-eftp-graph-model, f10-eftp-assembly, f10-eftp-connectives, f10-eftp-object, f10-eftp-no-decider]
+sources: [hyland1982, hylandjohnstonepitts1980, pitts2002, vanoosten2002, vanoosten2008, bauer2006, feferman1975, scott1976, hyland1988, kleene1945, troelstra1973, barendregt1984, rogers1967, maclanemoerdijk1992]

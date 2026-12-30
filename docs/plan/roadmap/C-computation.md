@@ -19,7 +19,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C13 | Monte Carlo Methods | graduate | | P4, C1 | 400 |
 | C14 | Quantum Mechanics | graduate | | N12, A9, C8 | 450 |
 | C15 | General Relativity | graduate | | G8, N9 | 400 |
-| C17 | Convex Analysis | graduate | | C4, N7 | 450 |
+| C17 | Convex Analysis | graduate | | C4, N7 | 477 |
 | C18 | Continuum Mechanics and Fields | graduate | | N11, C8 | 500 |
 | C19 | Statistical Mechanics | graduate | | P3, C14 | 450 |
 | C20 | Mathematics of the Earth and the Sky | graduate | | C18, N10 | 450 |
@@ -49,7 +49,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C43 | Celestial Mechanics | research | | C20, G16 | 400 |
 | C44 | Geophysical Fluid Dynamics | research | | C20, N22 | 400 |
 
-Totals: 42 volumes, 17,718 pages; by level: undergraduate 7 volumes, 2,918 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,268 pages); graduate 14 volumes, 6,200 pages; research 21 volumes, 8,600 pages.
+Totals: 42 volumes, 17,745 pages; by level: undergraduate 7 volumes, 2,918 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,268 pages); graduate 14 volumes, 6,227 pages; research 21 volumes, 8,600 pages.
 
 ## Undergraduate
 
@@ -308,7 +308,7 @@ level: graduate
 prereqs: [P4, C1]
 pages: 400
 msc: [65C, 60J]
-status: planned
+status: writing
 ```
 
 **Why read it.** Integrals in high dimension and samples from complex distributions are computed with randomness. This volume teaches Monte Carlo and Markov chain Monte Carlo methods and the probability that proves how fast they converge.
@@ -381,9 +381,9 @@ title: Convex Analysis
 slug: convex-analysis
 level: graduate
 prereqs: [C4, N7]
-pages: 450
+pages: 477
 msc: [90C, 49J, 52A, 65K]
-status: writing
+status: released
 ```
 
 **Why read it.** Convex analysis is the theory behind duality, nonsmooth optimization and interior point methods. This volume develops conjugate functions, subdifferentials and monotone operators, then conic programming and the theory of self-concordant barriers that gives polynomial-time algorithms.
@@ -483,7 +483,7 @@ level: graduate
 prereqs: [C4, P3]
 pages: 400
 msc: [91A, 91B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Game theory is the mathematics of decisions that depend on the decisions of others, and it underlies modern economics. This volume proves the existence theorems for equilibria, studies their computation, and treats cooperative games, social choice and general equilibrium.
@@ -533,7 +533,7 @@ level: graduate
 prereqs: [N9, N10, P4]
 pages: 450
 msc: [92D, 92C, 92B, 35K]
-status: planned
+status: writing
 ```
 
 **Why read it.** Populations grow, epidemics spread, nerves fire and patterns form, and each of these processes has a model with mathematics of its own. This volume treats ODE, stochastic and PDE models of populations, epidemics, genetics, neurons and morphogenesis, and proves the main theorems about them.
@@ -558,7 +558,7 @@ level: graduate
 prereqs: [N10, C4, P4]
 pages: 450
 msc: [93B, 93C, 93D, 93E, 49K, 49L]
-status: planned
+status: writing
 ```
 
 **Why read it.** Control theory asks how to steer a system to a goal and keep it there despite noise. This volume treats linear systems, stability, optimal control, filtering and nonlinear controllability, and ends with the control of PDEs.

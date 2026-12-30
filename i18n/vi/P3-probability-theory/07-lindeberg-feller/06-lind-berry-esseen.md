@@ -1,7 +1,7 @@
 ---
 title: Định lý Berry-Esseen
 source: content/P3-probability-theory/07-lindeberg-feller/06-lind-berry-esseen.md
-source_hash: "bf4b070c"
+source_hash: "36b6d610"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Cho $S_n$ có phân phối nhị thức với các tham số $n$ và $p = 0.1$, 
 Với đồng xu cân đối, $\rho/\sigma^3 = 1$ và $\sqrt{n} \, d_n$ bằng $0.3891$, $0.3979$, $0.3988$ và $0.3989$. Vậy $d_n$ giảm như $1/\sqrt{n}$, và hằng số đứng trước $\rho/(\sigma^3 \sqrt{n})$ luôn nhỏ hơn $0.4$ trong cả hai trường hợp.
 :::
 
-::: algorithm alg:lind-berry-esseen (Sai số chính xác với phân phối nhị thức)
+::: algorithm alg:lind-berry-esseen (Sai số chính xác với phân phối nhị thức) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/clt/clt.go region=berryesseen
 m, s := float64(n)*p, math.Sqrt(float64(n)*p*(1-p))
 return KolmogorovLattice(Binomial(n, p), m, s)
@@ -61,6 +61,9 @@ $$ \eta_T \ge \Delta_T(x_1) \ge \Big( \frac{\eta}{2} - \varepsilon \Big)(1 - q) 
 Vì $1 - \cos Ty \le 2$, $q \le 2 \int_h^\infty \frac{2}{\pi T y^2} \, dy = \frac{4}{\pi T h}$, và $\frac{3\eta}{2} q \le \frac{6 \eta}{\pi T h} = \frac{12 m}{\pi T}$. Cho $\varepsilon \to 0$: $\eta \le 2 \eta_T + 24m/(\pi T)$. Nếu ngược lại $\Delta(x_0) \le -\eta + \varepsilon$, cùng các bước với $s \le 0$, $x_1 = x_0 - h$, và các dấu đảo ngược cho cùng cận đó.
 :::
 
+::: lean prop:lind-smoothing
+:::
+
 ## Định lý
 
 ::: theorem thm:lind-berry-esseen (Định lý Berry-Esseen)
@@ -82,6 +85,9 @@ $$ \lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \rvert \le e^{-t^2/4} \Big( \frac{\
 Chia cho $\lvert t \rvert$ và lấy tích phân trên $\mathbb{R}$, với $\int t^2 e^{-t^2/4} \, dt = 4\sqrt{\pi}$ và $\int \lvert t \rvert^3 e^{-t^2/4} \, dt = 16$:
 $$ \frac{1}{\pi} \int_{-T}^{T} \frac{\lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \rvert}{\lvert t \rvert} \, dt \le \frac{2}{3\sqrt{\pi}} \cdot \frac{\rho}{\sqrt{n}} + \frac{2}{\pi n} . $$
 Vì $\rho \ge 1$ và $n \ge 10$, ta có $\frac{2}{\pi n} \le \frac{2}{\pi \sqrt{10}} \cdot \frac{\rho}{\sqrt{n}}$. Ba hằng số là $0.3761$, $0.2013$ và $2.2858$, và tổng của chúng là $2.8632 < 3$.
+:::
+
+::: lean thm:lind-berry-esseen
 :::
 
 Hằng số $3$ không phải là tốt nhất. Chứng minh đầu tiên của Esseen cho $7.59$ [@esseen1942]. Với nhiều công sức hơn hẳn, Shevtsova giảm nó xuống $0.4748$ [@shevtsova2011], và P1 trích dẫn kết quả của bà. Không có hằng số nào nhỏ hơn $0.4097$ đúng với mọi phân phối.

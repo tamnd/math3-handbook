@@ -1,7 +1,7 @@
 ---
 title: "Tìm tập giá trị"
 source: content/S17-functions-and-graphs/01-function-machine/05-dom-range.md
-source_hash: "cc0e83e6"
+source_hash: "42b148d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Vậy tập giá trị là $[q, \infty)$. Với $a < 0$, các bước tương t�
 Hàm số $f(x) = x^2 - 4x + 5$ trên $\mathbb{R}$ có dạng đỉnh $(x - 2)^2 + 1$. Theo @prop:dom-quadratic-range, tập giá trị của nó là $[1, \infty)$. Giá trị nhỏ nhất 1 đạt được tại $x = 2$.
 :::
 
-Trên một tập xác định nhỏ hơn, tập giá trị nhỏ hơn, và đỉnh lại có vai trò quan trọng.
+Trên một tập xác định nhỏ hơn, tập giá trị có thể nhỏ hơn, và đỉnh lại có vai trò quan trọng.
 
 ::: example ex:dom-range-on-interval
 Tìm tập giá trị của $f(x) = (x - 2)^2 + 1$ với tập xác định $[0, 5]$ (@fig:dom-range, hình (a)).
@@ -107,7 +107,7 @@ Tìm tập giá trị của $g(x) = \sqrt{3 - x}$ trên tập xác định tự 
 Phần 1. Một căn bậc hai không bao giờ âm, nên $g(x) \ge 0$. Phần 2. Cho $y \ge 0$. Giải $\sqrt{3 - x} = y$: bình phương hai vế để được $3 - x = y^2$, nên $x = 3 - y^2$. Khi đó $x \le 3$, và $g(x) = \sqrt{y^2} = y$, vì $y \ge 0$. Tập giá trị là $[0, \infty)$.
 :::
 
-Ở Phần 2 ta đã bình phương một phương trình. Phép bình phương có thể thêm các nghiệm thừa (S15, Chương 2), nên ta đã kiểm tra $g(x) = y$ ở cuối. Phép kiểm tra đã dùng $y \ge 0$.
+Ở Phần 2 ta đã bình phương một phương trình. Phép bình phương có thể thêm các nghiệm thừa (S15, Chương 6), nên ta đã kiểm tra $g(x) = y$ ở cuối. Phép kiểm tra đã dùng $y \ge 0$.
 
 ::: check chk:dom-range
 1. Tìm tập giá trị của $f(x) = 5 - 3x$ với tập xác định $[-1, 2]$.

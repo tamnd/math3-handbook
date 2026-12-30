@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-fing-freivalds.py in Vietnamese.
+alt:
+  d15-fing-freivalds: "Hai hàng khung nối với nhau bằng các mũi tên. Hàng trên: khung chứa A và B dẫn tới một khung A B, có ghi n lập phương, rồi khung này dẫn tới một phép so sánh với C. Hàng dưới: một khung r dẫn tới B r, rồi tới A của B r, và r cũng dẫn tới C r; mỗi bước trong ba bước này có ghi n bình phương. Hai vectơ A của B r và C r dẫn tới một phép so sánh hai vectơ."

@@ -1,7 +1,7 @@
 ---
 title: Mômen và đạo hàm
 source: content/P3-probability-theory/06-characteristic-functions/04-chf-moments.md
-source_hash: "4cae775e"
+source_hash: "d5fc8de2"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,6 +46,9 @@ $$ R_n(x) = R_{n-1}(x) - \frac{(ix)^n}{n!} = \frac{i^n}{(n - 1)!} \int_0^x (x - 
 Với $\lvert e^{is} - 1 \rvert \le 2$, đại lượng này không vượt quá $\frac{2}{(n - 1)!} \cdot \frac{\lvert x \rvert^n}{n} = \frac{2 \lvert x \rvert^n}{n!}$. Với $n = 0$, $\lvert R_0(x) \rvert = \lvert e^{ix} - 1 \rvert \le 2$.
 :::
 
+::: lean prop:chf-taylor-bound
+:::
+
 ## Mômen cho đạo hàm
 
 ::: theorem thm:chf-moments (Mômen và các đạo hàm của hàm đặc trưng)
@@ -68,6 +71,9 @@ Phần 3. Đặt $x = tX$ trong @prop:chf-taylor-bound rồi lấy kỳ vọng. 
 Phần 2. Đặt $M_t = \min\big( \lvert t \rvert \lvert X \rvert^{n+1}/(n + 1)! , 2 \lvert X \rvert^n / n! \big)$. Khi đó $M_t \le 2 \lvert X \rvert^n / n!$, một biến khả tích, và $M_t \to 0$ tại mỗi điểm khi $t \to 0$. Theo định lý hội tụ bị trội (@thm:mct-dominated), $\mathbb{E} M_t \to 0$, nên cận của phần 3 là $o(\lvert t \rvert^n)$.
 :::
 
+::: lean thm:chf-moments
+:::
+
 Hai cận trong phần 3 phục vụ những mục đích khác nhau. Cận thứ nhất cần $\mathbb{E} \lvert X \rvert^{n+1} < \infty$ và cho sai số cấp $\lvert t \rvert^{n+1}$. Cận thứ hai chỉ cần mômen bậc $n$, và giá trị nhỏ hơn trong hai cận là thứ mà chứng minh định lý Lindeberg ở chương sau sử dụng.
 
 ::: corollary cor:chf-second-order (Khai triển bậc hai)
@@ -78,6 +84,9 @@ và $\big\lvert \varphi(t) - 1 + \frac{\sigma^2 t^2}{2} \big\rvert \le t^2 \, \m
 
 ::: proof
 Đây là @thm:chf-moments với $n = 2$.
+:::
+
+::: lean cor:chf-second-order
 :::
 
 Với phân phối đều trên $[-\sqrt{3}, \sqrt{3}]$, có kỳ vọng $0$ và phương sai $1$, hàm đặc trưng là $\sin(\sqrt{3} t) / (\sqrt{3} t)$. Tại $t = 0.1$, nó bằng $0.995007$, và $1 - t^2/2 = 0.995$.

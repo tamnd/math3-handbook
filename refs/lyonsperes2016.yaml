@@ -1,0 +1,13 @@
+key: lyonsperes2016
+type: book
+authors: [Russell Lyons, Yuval Peres]
+title: Probability on Trees and Networks
+series: Cambridge Series in Statistical and Probabilistic Mathematics
+volume: 42
+publisher: Cambridge University Press
+year: 2016
+isbn: 978-1-107-16015-6
+doi: 10.1017/9781316672815
+url: https://rdlyons.pages.iu.edu/prbtree/
+open: true
+note: Random walks, electrical networks and uniform spanning trees, with the stacks proof of Wilson's algorithm and the proof of the Aldous-Broder algorithm by the backward chain. The authors keep a corrected version on the web page of Lyons; we read the version of 19 August 2026.

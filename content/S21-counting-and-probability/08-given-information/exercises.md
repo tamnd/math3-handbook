@@ -59,7 +59,7 @@ Two dice are rolled, and the product of the two numbers is even. Find the probab
 :::
 
 ::: exercise exr:cnd-simpson {level=3}
-Two schools teach a basic course and an advanced course. The table gives the pupils who passed. In school A, 80 of 100 passed the basic course and 10 of 20 passed the advanced course. In school B, 17 of 20 passed the basic course and 60 of 100 passed the advanced course. Show that school B has the higher pass rate in each course, but school A has the higher pass rate overall. Explain this with the law of total probability.
+Two schools teach a basic course and an advanced course. In school A, 80 of 100 passed the basic course and 10 of 20 passed the advanced course. In school B, 17 of 20 passed the basic course and 60 of 100 passed the advanced course. Show that school B has the higher pass rate in each course, but school A has the higher pass rate overall. Explain this with the law of total probability.
 :::
 
 ::: exercise exr:cnd-three-cards {level=3}

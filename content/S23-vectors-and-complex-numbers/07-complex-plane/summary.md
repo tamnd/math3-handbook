@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-1. In the complex plane the number $a + bi$ is the point $(a, b)$. The real numbers form the real axis, and the purely imaginary numbers form the imaginary axis.
+1. In the complex plane the number $a + bi$ is the point $(a, b)$. The real numbers form the real axis, and the purely imaginary numbers together with 0 form the imaginary axis.
 2. The number $z$ is also the vector from 0 to the point $z$. The sum $z + w$ is the sum of vectors, the fourth corner of the parallelogram with corners $0$, $z$ and $w$. The arrow from $z$ to $w$ is $w - z$.
 3. A product of complex numbers is not computed part by part.
 4. The modulus $|z| = \sqrt{a^2 + b^2}$ is the distance from 0 to $z$. The imaginary part under the root is $b$, not $bi$.

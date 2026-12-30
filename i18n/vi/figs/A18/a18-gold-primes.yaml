@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-gold-primes.py in Vietnamese.
+alt:
+  a18-gold-primes: "Một lưới vuông các điểm nguyên từ trừ 3 tới 3 theo cả hai hướng, với trục nằm ngang R modulo P 1 và trục thẳng đứng R modulo P 2. Các điểm có hai tọa độ cùng tính chẵn lẻ được tô kín, các điểm khác nhỏ và màu xám. Điểm (2, 0) mang nhãn 1 cộng g, và điểm (3, trừ 1) mang nhãn 1 cộng 2 g."

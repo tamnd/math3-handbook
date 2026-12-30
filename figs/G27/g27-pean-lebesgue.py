@@ -50,7 +50,7 @@ for n, d in D.items():
 assert [lo for lo, hi in D[2]] == [(0, 0), (0, Fr(1, 2)), (Fr(1, 2), 0), (Fr(1, 2), Fr(1, 2))]
 
 ALT = ("Two unit squares. The left one is cut into four shaded squares, numbered 1 to 4 in the order of the curve, "
-       "the right one into sixteen, numbered 1 to 16. Solid segments along the lines of the grid join the upper right "
+       "the right one into sixteen, numbered 1 to 16. Arrows run beside the lines of the grid from the upper right "
        "corner of each square to the lower left corner of the next square.")
 
 
@@ -64,8 +64,12 @@ def plot(a, b):
                      edge="light", width=0.4)
             c.label((x0 + side / 2, y0 + side / 2), str(m + 1), pos="center",
                     size="footnotesize" if n == 2 else "scriptsize")
+        eps = 0.025 if n == 2 else 0.012                    # the arrows run a little beside the grid lines
         for (lo, hi), (lo2, hi2) in zip(D[n], D[n][1:]):
-            c.curve([(float(hi[0]), float(hi[1])), (float(lo2[0]), float(lo2[1]))], width=1.0)
+            p, q = (float(hi[0]), float(hi[1])), (float(lo2[0]), float(lo2[1]))
+            ln = ((q[0] - p[0]) ** 2 + (q[1] - p[1]) ** 2) ** 0.5
+            nx, ny = -(q[1] - p[1]) / ln * eps, (q[0] - p[0]) / ln * eps
+            c.arrow((p[0] + nx, p[1] + ny), (q[0] + nx, q[1] + ny), color="ink", width=0.8)
         c.polygon([(0, 0), (1, 0), (1, 1), (0, 1)], color="muted", width=0.5)
         c.label((0.5, -0.02), f"n = {n}", pos="below", size="footnotesize")
         c.view(-0.04, 1.04, -0.16, 1.04)

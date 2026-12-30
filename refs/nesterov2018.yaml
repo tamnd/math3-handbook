@@ -10,4 +10,4 @@ year: 2018
 isbn: 978-3-319-91577-7
 doi: 10.1007/978-3-319-91578-4
 open: false
-note: The second edition of Introductory Lectures on Convex Optimization. Chapter 1 gives the rates of gradient descent for smooth functions, and Chapter 2 the lower bounds for first-order methods and the accelerated gradient method.
+note: The second edition of Introductory Lectures on Convex Optimization. Chapter 1 gives the rates of gradient descent for smooth functions, and Chapter 2 the lower bounds for first-order methods and the accelerated gradient method. Chapter 5 treats self-concordant functions and barriers, with a path-following method.

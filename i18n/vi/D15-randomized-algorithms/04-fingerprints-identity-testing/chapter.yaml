@@ -1,0 +1,9 @@
+title: "Dấu vân tay và kiểm tra đồng nhất thức đa thức"
+budget: 34
+concepts: [freivalds-algorithm, fingerprinting-for-equality, edmonds-matrix, isolation-lemma, rnc-matching-algorithm]
+figures: [d15-fing-alice-bob, d15-fing-freivalds, d15-fing-poly, d15-fing-circuit, d15-fing-edmonds, d15-fing-isolation, d15-fing-mvv]
+sources: [freivalds1979, karp1987, valiantvazirani1986, rabin1980, demillolipton1978, zippel1979, schwartz1980, lovasz1979, agrawal2004, mulmuley1987, csanky1976, rabinvazirani1989, roughgarden2016, kabanetsimpagliazzo2004, fennergurjarthierauf2021, svenssontarnawski2017, chatterjee2026bpmnc, karpupfalwigderson1986, kasteleyn1961, openai2026matchtime, motwaniraghavan1995, mitzenmacherupfal2017, mathlib2026]
+source: content/D15-randomized-algorithms/04-fingerprints-identity-testing/chapter.yaml
+source_hash: "54af286a"
+translator: agent
+reviewed_by: ""

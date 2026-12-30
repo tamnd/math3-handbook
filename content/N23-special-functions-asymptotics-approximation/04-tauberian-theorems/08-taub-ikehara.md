@@ -6,7 +6,7 @@ title: The theorem of Wiener and Ikehara
 
 In the last section the prime numbers entered through factorials. There is a more direct way from $\zeta$ to $\psi$, and it works for many arithmetic functions. We know a function $S$ only through its Laplace transform, and the transform has a pole. We want the growth of $S$.
 
-::: theorem thm:taub-wiener-ikehara (Wiener-Ikehara theorem) {lean="none: Mathlib has the form for Dirichlet series, WienerIkehara.tendsto_sum_div, with a bound for the sums as a hypothesis"}
+::: theorem thm:taub-wiener-ikehara (Wiener-Ikehara theorem)
 Let $S \colon [0, \infty) \to [0, \infty)$ be nondecreasing, and let $f(s) = \int_0^\infty S(t) e^{-st} \, dt$ converge for $\operatorname{Re} s > 1$. Let $c \ge 0$. Suppose that for each $\lambda > 0$ the functions
 $$ \tau \mapsto f(1 + \sigma + i\tau) - \frac{c}{\sigma + i\tau} , \qquad \sigma > 0 , $$
 converge uniformly on $|\tau| \le \lambda$ as $\sigma \to 0+$. Then $e^{-t} S(t) \to c$ as $t \to \infty$.
@@ -37,6 +37,9 @@ By @eq:taub-ikehara-mean the left side is at most $c + \int_{-1}^{1} |G(\xi)| \,
 *Step 4.* The function $h$ is measurable, because $S$ is monotone. We use condition 2 of @thm:taub-pitt with $\mathcal{K} = \{F_\lambda : \lambda > 0\}$. For each $\xi$ a kernel with $\lambda > |\xi|$ has $\hat F_\lambda(\xi) > 0$. By step 1, $(F_\lambda * h)(x) \to c = c \, \hat F_\lambda(0)$ for each $\lambda$. So $h(x) \to c$.
 :::
 
+::: lean thm:taub-wiener-ikehara
+:::
+
 This is the **Wiener-Ikehara theorem**. The value of $S$ at a jump does not matter, since the proof uses only that $S$ is nondecreasing.
 
 How much of Wiener's theorem did we use? Only the family form, and only for the kernels $F_\lambda$. For this family the division is easy. Let $g \in L^1(\mathbb{R})$ with $\hat g = 0$ outside $[-A, A]$, where $A > 0$. Then $\hat V_A = 1$ on this interval, so
@@ -45,7 +48,7 @@ This replaces the whole of @lem:taub-division, and there is no geometric series 
 
 ## Dirichlet series
 
-::: corollary cor:taub-ikehara-dirichlet (The form for Dirichlet series) {lean="none: the theorem WienerIkehara.tendsto_sum_div of Mathlib assumes in addition a bound for the sums"}
+::: corollary cor:taub-ikehara-dirichlet (The form for Dirichlet series)
 Let $a_n \ge 0$ for $n \ge 1$, let $F(s) = \sum_{n \ge 1} a_n n^{-s}$ converge for $\operatorname{Re} s > 1$, and let $c$ be a number such that $F(s) - \frac{c}{s - 1}$ extends to a continuous function on $\operatorname{Re} s \ge 1$. Then $c \ge 0$ and
 $$ \frac1x \sum_{n \le x} a_n \to c \qquad (x \to \infty) . $$
 :::
@@ -56,6 +59,9 @@ $$ f(s) = \int_0^\infty S(t) e^{-st} \, dt = \sum_{n=1}^{\infty} a_n \int_{\ln n
 Let $H$ be the continuous extension of $F(s) - \frac{c}{s - 1}$. Then
 $$ f(s) - \frac{c}{s - 1} = \frac1s \Big( F(s) - \frac{c}{s - 1} \Big) - \frac cs = \frac{H(s) - c}{s} . $$
 The right side is continuous for $\operatorname{Re} s \ge 1$. So it is uniformly continuous on the compact set $1 \le \operatorname{Re} s \le 2$, $|\operatorname{Im} s| \le \lambda$, and this gives the uniform convergence in @thm:taub-wiener-ikehara. Hence $e^{-t} S(t) \to c$, and we put $x = e^t$.
+:::
+
+::: lean cor:taub-ikehara-dirichlet
 :::
 
 ::: example ex:taub-ikehara-primes (The prime number theorem again)

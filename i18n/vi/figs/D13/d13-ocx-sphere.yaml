@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ocx-sphere.py in Vietnamese.
+alt:
+  d13-ocx-sphere: "Một tam giác lớn có các đỉnh 1, 2 và 3, và điểm 4 ở tâm; các đoạn thẳng nối 4 với ba đỉnh. Các trung điểm 12, 13, 23 của các cạnh và các trung điểm 14, 24, 34 của các đoạn thẳng đi ra từ tâm được đánh dấu, cùng với các điểm 124, 134, 234 ở tâm của ba tam giác bên trong. Mỗi tam giác bên trong được chia thành sáu tam giác nhỏ bởi các đoạn thẳng nối tâm của nó với các đỉnh và với các trung điểm của các cạnh của nó. Vậy có 18 tam giác nhỏ được vẽ. Miền nằm ngoài tam giác lớn ứng với mặt 123."

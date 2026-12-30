@@ -1,0 +1,13 @@
+key: krausaltenkirch2018
+type: inproceedings
+authors: [Nicolai Kraus, Thorsten Altenkirch]
+last_names: [Kraus, Altenkirch]
+title: Free higher groups in homotopy type theory
+booktitle: Proceedings of the 33rd Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)
+publisher: ACM
+year: 2018
+pages: 599-608
+doi: 10.1145/3209108.3209183
+url: https://arxiv.org/abs/1805.02069
+open: true
+note: Defines the free higher group on a type A as the loop space of the suspension of A + 1. Proves that for a set A all its fundamental groups are trivial, and that it is a set when A has decidable equality. Asks whether it is a set for every set A.

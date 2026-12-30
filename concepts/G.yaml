@@ -15423,6 +15423,358 @@
     vi: [các ánh xạ chính tắc vào thần kinh]
   home: G27/02-paracompact-spaces/06-pcpt-nerves
   prerequisites: [nerve-of-cover, partition-of-unity]
+- id: surface-area-of-convex-body
+  term:
+    en: surface area of a convex body
+    vi: diện tích mặt của vật thể lồi
+  forms:
+    en: [surface areas of convex bodies]
+    vi: [các diện tích mặt của vật thể lồi]
+  home: G26/08-isoperimetric/02-isym-surface
+  prerequisites: [quermassintegral, minkowski-content, hausdorff-measure]
+  mathlib: none
+- id: isoperimetric-deficit
+  term:
+    en: isoperimetric deficit
+    vi: độ hụt đẳng chu
+  forms:
+    en: [isoperimetric deficits]
+    vi: [các độ hụt đẳng chu]
+  home: G26/08-isoperimetric/03-isym-theorem
+  prerequisites: [surface-area-of-convex-body, isoperimetric-inequality]
+  mathlib: none
+- id: inradius
+  term:
+    en: inradius
+    vi: bán kính nội tiếp
+  forms:
+    en: [inradii]
+    vi: [các bán kính nội tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: circumradius
+  term:
+    en: circumradius
+    vi: bán kính ngoại tiếp
+  forms:
+    en: [circumradii]
+    vi: [các bán kính ngoại tiếp]
+  home: G26/08-isoperimetric/04-isym-steiner
+  prerequisites: [convex-body]
+  mathlib: none
+- id: urysohn-inequality
+  term:
+    en: "Urysohn's inequality"
+    vi: bất đẳng thức Urysohn
+  home: G26/08-isoperimetric/05-isym-width
+  prerequisites: [mean-width, isoperimetric-inequality]
+  mathlib: none
+- id: bonnesen-inequality
+  term:
+    en: "Bonnesen's inequality"
+    vi: bất đẳng thức Bonnesen
+  home: G26/08-isoperimetric/06-isym-bonnesen
+  prerequisites: [isoperimetric-inequality, inradius, circumradius]
+  mathlib: none
+- id: fraenkel-asymmetry
+  term:
+    en: Fraenkel asymmetry
+    vi: độ bất đối xứng Fraenkel
+  home: G26/08-isoperimetric/08-isym-stability
+  prerequisites: [lebesgue-measure, isoperimetric-inequality]
+  mathlib: none
+# G26 Convex Geometry, Chapter 9: John's theorem.
+- id: john-ellipsoid
+  term:
+    en: John ellipsoid
+    vi: ellipsoid John
+  forms:
+    en: [John ellipsoids]
+    vi: [các ellipsoid John]
+  home: G26/09-john-ellipsoid/02-jhne-ellipsoid
+  prerequisites: [ellipsoid, convex-body, determinant]
+- id: lowner-ellipsoid
+  term:
+    en: Löwner ellipsoid
+    vi: ellipsoid Löwner
+  forms:
+    en: [Löwner ellipsoids]
+    vi: [các ellipsoid Löwner]
+  home: G26/09-john-ellipsoid/02-jhne-ellipsoid
+  prerequisites: [ellipsoid, convex-body, determinant]
+- id: john-decomposition
+  term:
+    en: John decomposition of the identity
+    vi: phân tích John của ánh xạ đồng nhất
+  forms:
+    en: [John decomposition, John decompositions]
+    vi: [phân tích John]
+  home: G26/09-john-ellipsoid/03-jhne-john
+  prerequisites: [john-ellipsoid, identity-matrix]
+- id: banach-mazur-distance
+  term:
+    en: Banach-Mazur distance
+    vi: khoảng cách Banach-Mazur
+  forms:
+    en: []
+    vi: []
+  home: G26/09-john-ellipsoid/04-jhne-distance
+  prerequisites: [convex-body, linear-map, normed-space]
+- id: brascamp-lieb-inequality
+  term:
+    en: geometric Brascamp-Lieb inequality
+    vi: bất đẳng thức Brascamp-Lieb hình học
+  forms:
+    en: [Brascamp-Lieb inequality]
+    vi: [bất đẳng thức Brascamp-Lieb]
+  home: G26/09-john-ellipsoid/05-jhne-brascamp-lieb
+  prerequisites: [john-decomposition, lebesgue-integral, holder-inequality]
+- id: volume-ratio
+  term:
+    en: volume ratio
+    vi: tỉ số thể tích
+  forms:
+    en: [volume ratios]
+    vi: []
+  home: G26/09-john-ellipsoid/06-jhne-ratio
+  prerequisites: [john-ellipsoid, volume]
+- id: reverse-isoperimetric-inequality
+  term:
+    en: reverse isoperimetric inequality
+    vi: bất đẳng thức đẳng chu ngược
+  forms:
+    en: []
+    vi: []
+  home: G26/09-john-ellipsoid/06-jhne-ratio
+  prerequisites: [isoperimetric-inequality, volume-ratio, surface-area]
+- id: volume-product
+  term:
+    en: volume product
+    vi: tích thể tích
+  forms:
+    en: [volume products]
+    vi: [các tích thể tích]
+  home: G26/10-polar-bodies/03-plbd-santalo-point
+  prerequisites: [convex-body, polar-polytope, lebesgue-measure]
+  mathlib: none
+- id: santalo-point
+  term:
+    en: Santaló point
+    vi: điểm Santaló
+  forms:
+    en: [Santaló points]
+    vi: [các điểm Santaló]
+  home: G26/10-polar-bodies/03-plbd-santalo-point
+  prerequisites: [convex-body, polar-polytope, centre-of-mass]
+  mathlib: none
+- id: blaschke-santalo-inequality
+  term:
+    en: Blaschke-Santaló inequality
+    vi: bất đẳng thức Blaschke-Santaló
+  forms:
+    en: [Blaschke-Santaló inequalities]
+    vi: [các bất đẳng thức Blaschke-Santaló]
+  home: G26/10-polar-bodies/04-plbd-inequality
+  prerequisites: [volume-product, santalo-point, steiner-symmetrization]
+  mathlib: none
+- id: unconditional-body
+  term:
+    en: unconditional body
+    vi: vật thể không điều kiện
+  forms:
+    en: [unconditional bodies]
+    vi: [các vật thể không điều kiện]
+  home: G26/10-polar-bodies/06-plbd-mahler
+  prerequisites: [convex-body]
+  mathlib: none
+- id: hanner-polytope
+  term:
+    en: Hanner polytope
+    vi: đa diện Hanner
+  forms:
+    en: [Hanner polytopes]
+    vi: [các đa diện Hanner]
+  home: G26/10-polar-bodies/06-plbd-mahler
+  prerequisites: [polar-polytope, convex-body]
+  mathlib: none
+- id: zonoid
+  term:
+    en: zonoid
+    vi: zonoid
+  forms:
+    en: [zonoids]
+    vi: [các zonoid]
+  home: G26/10-polar-bodies/07-plbd-cases
+  prerequisites: [zonotope, hausdorff-distance]
+  mathlib: none
+- id: surface-area-measure
+  term:
+    en: surface area measure
+    vi: độ đo diện tích mặt
+  forms:
+    en: [surface area measures]
+    vi: [các độ đo diện tích mặt]
+  home: G26/11-minkowski-problem/02-mnkp-measure
+  prerequisites: [mixed-area-measure, convex-body]
+  mathlib: none
+- id: minkowski-problem
+  term:
+    en: Minkowski problem
+    vi: bài toán Minkowski
+  home: G26/11-minkowski-problem/01-mnkp-opening
+  prerequisites: [surface-area-measure]
+  mathlib: none
+- id: minkowski-existence-theorem
+  term:
+    en: "Minkowski's existence theorem"
+    vi: định lý tồn tại Minkowski
+  home: G26/11-minkowski-problem/05-mnkp-general
+  prerequisites: [minkowski-problem, minkowski-first-inequality, weak-convergence-of-measures]
+  mathlib: none
+- id: blaschke-sum
+  term:
+    en: Blaschke sum
+    vi: tổng Blaschke
+  forms:
+    en: [Blaschke sums]
+    vi: [các tổng Blaschke]
+  home: G26/11-minkowski-problem/05-mnkp-general
+  prerequisites: [minkowski-existence-theorem]
+  mathlib: none
+- id: kneser-suss-inequality
+  term:
+    en: Kneser-Süss inequality
+    vi: bất đẳng thức Kneser-Süss
+  home: G26/11-minkowski-problem/05-mnkp-general
+  prerequisites: [blaschke-sum, minkowski-first-inequality]
+  mathlib: none
+- id: cosine-transform
+  term:
+    en: cosine transform
+    vi: biến đổi cosin
+  forms:
+    en: [cosine transforms]
+    vi: [các biến đổi cosin]
+  home: G26/11-minkowski-problem/06-mnkp-cosine
+  prerequisites: [finite-measure, sphere]
+  mathlib: none
+- id: projection-body
+  term:
+    en: projection body
+    vi: vật thể hình chiếu
+  forms:
+    en: [projection bodies]
+    vi: [các vật thể hình chiếu]
+  home: G26/11-minkowski-problem/07-mnkp-projections
+  prerequisites: [surface-area-measure, cosine-transform, support-function-convex-body]
+  mathlib: none
+- id: alexandrov-projection-theorem
+  term:
+    en: "Alexandrov's projection theorem"
+    vi: định lý hình chiếu của Alexandrov
+  home: G26/11-minkowski-problem/07-mnkp-projections
+  prerequisites: [projection-body, cosine-transform]
+  mathlib: none
+- id: scissors-congruence
+  term:
+    en: scissors congruence
+    vi: đồng dư cắt ghép
+  forms:
+    en: [scissors congruent]
+    vi: []
+  home: G26/12-valuations/01-vltn-opening
+  prerequisites: []
+  mathlib: none
+- id: valuation-on-convex-bodies
+  term:
+    en: valuation on convex bodies
+    vi: hàm định giá trên các vật thể lồi
+  forms:
+    en: [valuation, valuations, valuations on convex bodies]
+    vi: [các hàm định giá trên các vật thể lồi]
+  home: G26/12-valuations/02-vltn-valuations
+  prerequisites: [convex-body]
+  mathlib: none
+- id: simple-valuation
+  term:
+    en: simple valuation
+    vi: hàm định giá đơn
+  forms:
+    en: [simple valuations]
+    vi: [các hàm định giá đơn]
+  home: G26/12-valuations/02-vltn-valuations
+  prerequisites: [valuation-on-convex-bodies]
+  mathlib: none
+- id: groemer-extension-theorem
+  term:
+    en: "Groemer's extension theorem"
+    vi: định lý mở rộng Groemer
+  forms:
+    en: []
+    vi: []
+  home: G26/12-valuations/02-vltn-valuations
+  prerequisites: [valuation-on-convex-bodies]
+  mathlib: none
+- id: dehn-invariant
+  term:
+    en: Dehn invariant
+    vi: bất biến Dehn
+  forms:
+    en: [Dehn invariants]
+    vi: [các bất biến Dehn]
+  home: G26/12-valuations/03-vltn-dehn
+  prerequisites: [scissors-congruence]
+  mathlib: none
+- id: klain-volume-theorem
+  term:
+    en: "Klain's volume theorem"
+    vi: định lý thể tích Klain
+  forms:
+    en: [volume theorem]
+    vi: []
+  home: G26/12-valuations/05-vltn-volume
+  prerequisites: [simple-valuation]
+  mathlib: none
+- id: hadwiger-characterization-theorem
+  term:
+    en: "Hadwiger's characterization theorem"
+    vi: định lý đặc trưng Hadwiger
+  forms:
+    en: ["Hadwiger's theorem"]
+    vi: [định lý Hadwiger]
+  home: G26/12-valuations/06-vltn-hadwiger
+  prerequisites: [valuation-on-convex-bodies, intrinsic-volume]
+  mathlib: none
+- id: principal-kinematic-formula
+  term:
+    en: principal kinematic formula
+    vi: công thức động học chính
+  forms:
+    en: [kinematic formula]
+    vi: [công thức động học]
+  home: G26/12-valuations/07-vltn-kinematic
+  prerequisites: [hadwiger-characterization-theorem]
+  mathlib: none
+- id: crofton-formula
+  term:
+    en: "Crofton's formula"
+    vi: công thức Crofton
+  forms:
+    en: []
+    vi: []
+  home: G26/12-valuations/07-vltn-kinematic
+  prerequisites: [principal-kinematic-formula]
+  mathlib: none
+- id: buffon-needle
+  term:
+    en: "Buffon's needle"
+    vi: bài toán cái kim Buffon
+  forms:
+    en: []
+    vi: []
+  home: G26/12-valuations/07-vltn-kinematic
+  prerequisites: [crofton-formula]
   mathlib: none
 # G27 Dimension and Continua, Chapter 3: The Stone-Čech compactification.
 - id: compactification

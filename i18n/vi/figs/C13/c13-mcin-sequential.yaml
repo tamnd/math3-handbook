@@ -1,0 +1,4 @@
+# The labels of figs/C13/c13-mcin-sequential.py in Vietnamese.
+'$\text{half width}$': '$\text{nửa độ rộng}$'
+alt:
+  c13-mcin-sequential: "Một đồ thị log-log của nửa độ rộng ước lượng theo n từ 2 đến 1000. Đường cong bắt đầu gần 1 và đi xuống, với những dao động nhỏ, cho đến khi gặp đường nét đứt ở 0.05 tại n = 244, nơi một chấm đánh dấu điểm dừng. Một đường cong trơn mờ có hệ số góc âm một phần hai nằm sát nó."

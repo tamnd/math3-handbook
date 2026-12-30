@@ -1,0 +1,3 @@
+# The labels of figs/F12/f12-meso-reciprocals.py in Vietnamese.
+alt:
+  f12-meso-reciprocals: "Một biểu đồ cột trên các số nguyên từ 1 đến 60. Một cột đứng ở mỗi số trong 26 số chính quy: 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 25, 27, 30, 32, 36, 40, 45, 48, 50, 54 và 60. Chiều cao của cột là số vị trí cơ số 60 của số nghịch đảo: 0 với 1; 3 với 27, 32 và 54; 2 với 8, 9, 16, 18, 24, 25, 36, 40, 45, 48 và 50; 1 với các số còn lại. Các số không chính quy, chẳng hạn 7, 11 và 13, không có cột."

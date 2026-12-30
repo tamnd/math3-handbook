@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S16-euclidean-geometry/09-centres-of-a-triangle/exercises.md
-source_hash: "218f955c"
+source_hash: "eea552f3"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Cho tam giác $ABC$ không đều có $AB = AC$. Chứng minh rằng tâm đư�
 :::
 
 ::: exercise exr:ctr-student-gap {level=2}
-Một học sinh chứng minh @thm:ctr-incentre như sau: “Các tia phân giác của $\angle B$ và $\angle C$ cắt nhau tại $I$. Theo @thm:iso-angle-bisector (a), $I$ cách đều ba cạnh. Theo @thm:iso-angle-bisector (b), $I$ nằm trên tia phân giác của $\angle A$.” Bạn học sinh vẽ một tam giác có $\angle A = 120^\circ$. Bạn ấy phải kiểm tra điều gì trước khi dùng phần (b) tại $A$? Vì sao một điểm nằm trong một góc $120^\circ$ có thể cách đều hai đường thẳng chứa hai cạnh của góc mà không nằm trên tia phân giác? Chứng minh trong bài tránh được việc kiểm tra này bằng cách nào?
+Một học sinh chứng minh @thm:ctr-incentre như sau: “Các tia phân giác của $\angle B$ và $\angle C$ cắt nhau tại $I$. Theo @thm:iso-angle-bisector (a), $I$ cách đều ba cạnh. Theo @thm:iso-angle-bisector (b), $I$ nằm trên tia phân giác của $\angle A$.” Bạn học sinh vẽ một tam giác có $\angle A = 120^\circ$. Bạn ấy phải kiểm tra điều gì trước khi dùng phần (b) tại $A$? Vì sao chân đường vuông góc kẻ từ một điểm nằm trong một góc $120^\circ$ có thể rơi ra ngoài hai cạnh của góc? Kết luận của bạn học sinh có còn đúng không? Chứng minh trong bài tránh được việc kiểm tra này bằng cách nào?
 :::
 
 ::: exercise exr:ctr-circumcentre-position {level=3}

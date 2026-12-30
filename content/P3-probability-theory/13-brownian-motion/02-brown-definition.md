@@ -8,6 +8,9 @@ The limits in @prop:brown-walk-fdd are Gaussian vectors with the covariance $\mi
 Let $T$ be a set. A family $(X_t)_{t \in T}$ of random variables on one probability space is a **Gaussian process** if for all $t_1, \ldots, t_m \in T$ the vector $(X_{t_1}, \ldots, X_{t_m})$ is a Gaussian vector (@def:lind-gaussian-vector). Its mean function is $\mu(t) = \mathbb{E} X_t$, and its covariance function is $c(s, t) = \operatorname{Cov}(X_s, X_t)$.
 :::
 
+::: lean def:brown-gaussian-process
+:::
+
 The law of a Gaussian vector is fixed by its mean and its covariance. So $\mu$ and $c$ fix all the laws $\mathbb{P}\big((X_{t_1}, \ldots, X_{t_m}) \in A\big)$, the finite-dimensional laws of the process. The covariance function is positive semidefinite: for $a_1, \ldots, a_m \in \mathbb{R}$,
 $$ \sum_{i, j} a_i a_j \, c(t_i, t_j) = \operatorname{Var}\Big( \sum_i a_i X_{t_i} \Big) \ge 0 . $$
 Conversely, let $\mu$ be a function and $c$ a positive semidefinite symmetric function on $T \times T$. For $t_1, \ldots, t_m$ take the law $N\big((\mu(t_i)), (c(t_i, t_j))\big)$, which exists by part 1 of @prop:lind-gaussian-linear. These laws are consistent, since a sub-vector of a Gaussian vector is Gaussian with the sub-matrix as its covariance. For countable $T$, Kolmogorov's extension theorem (@thm:indep-kolmogorov-extension) gives a Gaussian process with the mean $\mu$ and the covariance $c$. The same proof works for any set $T$ [@durrett2019].
@@ -29,6 +32,9 @@ A family $(B_t)_{t \ge 0}$ of random variables is a **Brownian motion** if
 2. for almost every $\omega$, the path $t \mapsto B_t(\omega)$ is continuous on $[0, \infty)$.
 :::
 
+::: lean def:brown-brownian
+:::
+
 Since $\operatorname{Var} B_0 = 0$, we have $B_0 = 0$ almost surely. The standard equivalent definition uses increments.
 
 ::: proposition prop:brown-increments (Brownian motion by its increments)
@@ -41,6 +47,9 @@ $$ \operatorname{Cov}(B_{t_i} - B_{t_{i-1}}, B_{t_j} - B_{t_{j-1}}) = t_i - t_i 
 By @prop:lind-uncorrelated-independent the increments are independent.
 
 Conversely, independent normal variables form a Gaussian vector, since the characteristic function of the vector is the product of the factors $e^{-u_i^2 (t_i - t_{i-1})/2}$. For $0 < t_1 < \cdots < t_m$ the vector $(B_{t_1}, \ldots, B_{t_m})$ is the image of the increments under the matrix of ones below the diagonal. So it is Gaussian with the covariance $\min(t_i, t_j)$, by the computation at the end of the proof of @prop:brown-walk-fdd. Any finite set of times sorts into this form, with $B_0 = 0$ added.
+:::
+
+::: lean prop:brown-increments
 :::
 
 So $B_t - B_s \sim N(0, t - s)$ for $s < t$, and the increment over a time $h$ has the size $\sqrt{h}$, much larger than $h$ for small $h$. This already hints that the paths are rough. In Mathlib, part 1 of the definition is `ProbabilityTheory.IsPreBrownianReal`, and `IsBrownianReal` adds the continuous paths.
