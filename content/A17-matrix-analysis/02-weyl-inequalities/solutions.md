@@ -137,7 +137,7 @@ So at most $p + q$ eigenvalues of $A + B$ are positive. For $A = \operatorname{d
 
 ::: solution exr:wmin-secular-data
 The lists interlace: $4 \ge 3 \ge 2 \ge 1 \ge 1/2 \ge 0$. With $f(x) = (x - 4)(x - 2)(x - 1/2)$ and $g(x) = (x - 3)(x - 1)x$, @eq:wmin-rank-one-weights gives $v_i^2 = -f(\alpha_i)/g'(\alpha_i)$:
-$$ v_1^2 = -\frac{(-1)(1)(5/2)}{(2)(3)} = \frac{5}{12} , \qquad v_2^2 = -\frac{(-3)(-1)(1/2)}{(-2)(1)} = \frac{3}{4} , \qquad v_3^2 = -\frac{(-4)(-2)(-1/2)}{(-3)(-1)} = \frac{4}{3} . $$
+$$ \begin{aligned} v_1^2 &= -\frac{(-1)(1)(5/2)}{(2)(3)} = \frac{5}{12} , \qquad v_2^2 = -\frac{(-3)(-1)(1/2)}{(-2)(1)} = \frac{3}{4} , \\ v_3^2 &= -\frac{(-4)(-2)(-1/2)}{(-3)(-1)} = \frac{4}{3} . \end{aligned} $$
 So $v = (\sqrt{5/12}, \sqrt{3}/2, 2/\sqrt{3})$ is one answer, and each change of the signs of its entries gives another. The sum is $5/12 + 9/12 + 16/12 = 5/2$. The traces give the same: $(4 + 2 + 1/2) - (3 + 1 + 0) = 5/2$.
 :::
 
