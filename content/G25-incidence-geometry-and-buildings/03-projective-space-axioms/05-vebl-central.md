@@ -13,11 +13,21 @@ A **central collineation of a space** $\mathcal{P}$ is a collineation $\ne 1$ in
 For a plane these are the central collineations of @def:plax-central. Let $\alpha \in \Gamma(C, H)$, and let $E$ be a plane through $C$ that is not contained in $H$. The plane $E$ is a union of lines through $C$, so $\alpha(E) = E$. The restriction of $\alpha$ to $E$ fixes the points of the line $E \cap H$ and the lines of $E$ through $C$. So it is an element of the group $\Gamma(C, E \cap H)$ of the plane $E$. In this way a central collineation of the space is made of central collineations of planes.
 
 ::: lemma lem:vebl-determined (One image is enough) {lean="none: this library has not stated it yet"}
-Let $\mathcal{P}$ have dimension at least $2$, and let $A \ne C$ be a point that is not in $H$. If $\alpha, \beta \in \Gamma(C, H)$ have $\alpha(A) = \beta(A)$, then $\alpha = \beta$.
+Let $\mathcal{P}$ have dimension at least $2$. Let $H$ be a hyperplane, $C$ a point, and $A \ne C$ a point that is not in $H$. If $\alpha, \beta \in \Gamma(C, H)$ have $\alpha(A) = \beta(A)$, then $\alpha = \beta$.
 :::
 
 ::: proof
 The collineation $\gamma = \beta^{-1} \alpha$ is in $\Gamma(C, H)$ and fixes $A$. Let $E$ be a plane that contains the line $CA$. It is not contained in $H$. The restriction of $\gamma$ to $E$ fixes $A$, so it is $1$ by @prop:plax-determined for the line $E \cap H$. Each point is in such a plane $E$. So $\gamma = 1$.
+:::
+
+::: corollary cor:vebl-one-axis (One axis and one centre) {lean="none: this library has not stated it yet"}
+Let $\mathcal{P}$ have dimension at least $2$. A central collineation of $\mathcal{P}$ has only one axis and only one centre.
+:::
+
+::: proof
+Let $\alpha \in \Gamma(C, H)$ with $\alpha \ne 1$. By @lem:vebl-determined with $\beta = 1$ the map $\alpha$ fixes no point outside $H$ except possibly $C$. Let $H' \ne H$ be another hyperplane. It contains a line that is not contained in $H$, and this line has at least two points outside $H$. So $\alpha$ does not fix all points of $H'$.
+
+Let $C' \ne C$ be a point, and suppose that $\alpha$ fixes each line through $C'$. There is a point $A$ that is not in $H$ and not on the line $CC'$. If $CC'$ is contained in $H$, this is any point outside $H$. If not, take a point $X$ of $CC'$ outside $H$ and a point $Y$ of $H$ that is not on $CC'$. Then a third point of $XY$ is such a point. The lines $CA$ and $C'A$ are different, and $\alpha$ fixes both. So $\alpha$ fixes their common point $A$. This is a contradiction.
 :::
 
 ::: theorem thm:vebl-central (All central collineations exist) {lean="none: this library has not stated it yet"}

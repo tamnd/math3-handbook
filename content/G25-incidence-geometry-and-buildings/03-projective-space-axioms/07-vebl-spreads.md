@@ -8,7 +8,7 @@ We return to the fifteen girls. Each day of the solution is a set of five lines 
 Let $V$ be a vector space and $m \ge 1$. An $m$-spread of $V$, or a **spread of subspaces** of dimension $m$, is a set of subspaces of dimension $m$ of $V$. Each nonzero vector of $V$ must be in exactly one of them.
 :::
 
-A $2$-spread of $\mathbb{F}_q^4$ is a set of lines of $\mathbf{P}^3(\mathbb{F}_q)$ that covers each point once. All points of a space form a $1$-spread. The space itself is an $n$-spread, if its dimension is $n$.
+A $2$-spread of $\mathbb{F}_q^4$ is a set of lines of $\mathbf{P}^3(\mathbb{F}_q)$ that covers each point once. All points of a space form a $1$-spread. The vector space $V$ itself is a spread of $V$ with one element.
 
 ::: example ex:vebl-f4-spread (Day 1 from the field with four elements)
 Let $\mathbb{F}_4 = \{0, 1, \omega, \omega + 1\}$ with $\omega^2 = \omega + 1$. As a vector space over $\mathbb{F}_2$ it has the dimension $2$, so $\mathbb{F}_4^2$ has the dimension $4$ over $\mathbb{F}_2$. Write $0, 1, 2, 3$ for the four elements, in this order. Then the sum is the sum of binary digits without a carry, and $2 \cdot 2 = 3$ and $2 \cdot 3 = 1$. Write the pair $(a, b)$ as the number $4a + b$.
@@ -43,10 +43,10 @@ A set of spreads that uses each line exactly once is called a packing. The progr
 :::
 
 ::: remark rem:vebl-other-solutions (Other solutions)
-The puzzle does not ask that the rows are lines of $\mathbf{P}^3(\mathbb{F}_2)$. A solution is any set of $35$ triples of fifteen points with each pair in exactly one triple, divided into seven days. Such a set of triples satisfies V1 and V3, with three points on each line. By @cor:vebl-finite it is $\mathbf{P}^3(\mathbb{F}_2)$ if and only if it satisfies V2. There are solutions in which V2 fails, and @exr:vebl-not-a-space gives one of them.
+The puzzle does not ask that the rows are lines of $\mathbf{P}^3(\mathbb{F}_2)$. A solution is any set of $35$ triples of fifteen points with each pair in exactly one triple, divided into seven days. Such a set of triples satisfies V1 and V3, with three points on each line. If it also satisfies V2, it is a synthetic projective space with $15$ points. This is too many for a line with three points, and too many for a plane, since a plane with three points on each line has seven (@thm:rpp-counts). So its dimension is at least $3$, and by @cor:vebl-finite it is $\mathbf{P}^3(\mathbb{F}_2)$. There are solutions in which V2 fails, and @exr:vebl-not-a-space gives one of them.
 :::
 
-Spreads come back in Chapter 6. There a spread of a vector space gives a new plane: the vectors are the points, and the subspaces with their translates are the lines. The spreads of @thm:vebl-spread give planes over fields, and other spreads give planes in which Desargues fails.
+Spreads come back in Chapter 6. There a spread of a vector space of dimension $2m$ by subspaces of dimension $m$ gives an affine plane. The vectors are the points, and the subspaces of the spread with their translates are the lines. The spreads of @thm:vebl-spread give planes over fields, and other spreads give planes in which Desargues fails.
 
 ::: check chk:vebl-spreads
 1. How many lines has a spread of $\mathbf{P}^3(\mathbb{F}_3)$? How many planes has a $3$-spread of $\mathbb{F}_2^6$?

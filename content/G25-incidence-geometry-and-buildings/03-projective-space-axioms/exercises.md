@@ -60,7 +60,7 @@ Let $D$ be a division ring and $n \ge 1$. Take the hyperplanes of $\mathbf{P}^n(
 :::
 
 ::: exercise exr:vebl-four-planes {level=2}
-Let $\mathcal{P}$ be a synthetic projective space of dimension $d$ in which some line has exactly $q + 1$ points, where $q \ge 2$ is a finite number. Do not use @thm:vebl-veblen-young.
+Let $\mathcal{P}$ be a synthetic projective space of finite dimension $d$ in which some line has exactly $q + 1$ points, where $q \ge 2$ is a finite number. Do not use @thm:vebl-veblen-young.
 
 1. Show that all lines have $q + 1$ points.
 2. Show that $\mathcal{P}$ has $1 + q + q^2 + \dots + q^d$ points.

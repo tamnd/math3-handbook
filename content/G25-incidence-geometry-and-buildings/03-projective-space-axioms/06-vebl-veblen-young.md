@@ -78,7 +78,7 @@ Let $\mathcal{P}$ be a finite synthetic projective space of dimension $d \ge 3$.
 :::
 
 ::: proof
-By @thm:vebl-veblen-young $\mathcal{P}$ is isomorphic to $\mathbf{P}^d(D)$. A line has $|D| + 1$ points, so $D$ is finite. By @thm:csa-little-wedderburn $D$ is a field, and it has $q$ elements for a prime power $q$. The number of points is that of @prop:vebl-linear.
+By @thm:vebl-veblen-young $\mathcal{P}$ is isomorphic to $\mathbf{P}^d(D)$. A line has $|D| + 1$ points, so $D$ is finite. By @thm:csa-little-wedderburn $D$ is a field. It is a vector space over the field $\mathbb{F}_p$ of its characteristic, so it has $q = p^e$ elements, and $D \cong \mathbb{F}_q$ by @thm:ffld-uniqueness. The space $\mathbb{F}_q^{d + 1}$ has $q^{d + 1} - 1$ nonzero vectors, and each point holds $q - 1$ of them. This gives the number of points.
 :::
 
 So no space of dimension at least $3$ has seven points on each line, because $6$ is not a prime power. For planes it is much harder to say which numbers of points on a line are possible, and Chapter 5 is about this question.

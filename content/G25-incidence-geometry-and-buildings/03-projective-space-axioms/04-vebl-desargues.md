@@ -42,12 +42,12 @@ A projective plane is isomorphic to a plane of a synthetic projective space of d
 Let $E$ be a plane of such a space. By @thm:vebl-desargues all figures of Desargues in $E$ close, so $E$ is a [[desarguesian-plane|Desarguesian plane]]. By part 2 of @thm:dsrg-coordinates it is isomorphic to $\mathbf{P}^2(D)$. Conversely, $\mathbf{P}^2(D)$ is isomorphic to the plane of $\mathbf{P}^3(D)$ that belongs to the linear subspace $D^3 \oplus 0$ of $D^4$.
 :::
 
-So Moulton's plane is not a plane of any space, and the free plane on four points is not one either (@cor:plax-free-desargues). No set of points and lines with V1, V2 and V3 can contain these planes and one more point.
+So Moulton's plane is not a plane of any space of dimension at least $3$, and the free plane on four points is not one either (@cor:plax-free-desargues). No set of points and lines with V1, V2 and V3 can contain these planes and one more point.
 
 The statement also explains why Desargues is the right axiom for a plane. It says what a plane must satisfy, if it has a space around it. Pappus says more: the numbers commute. The space $\mathbf{P}^3(\mathbb{H})$ has a plane in which Pappus fails.
 
 ::: check chk:vebl-desargues
 1. In the proof, why must the line $OP$ have a third point $P_1$? What would go wrong with $P_1 = O$?
 2. The space has dimension $3$, and two triangles in perspective from $C$ lie in two different planes. Is it possible that $CP$, $CQ$ and $CR$ are in one plane?
-3. A plane of order $9$ is not Desarguesian. Can it be a plane of a finite projective space?
+3. Let $\Pi$ be a projective plane of order $9$ that is not Desarguesian. Can $\Pi$ be a plane of a projective space of dimension at least $3$?
 :::

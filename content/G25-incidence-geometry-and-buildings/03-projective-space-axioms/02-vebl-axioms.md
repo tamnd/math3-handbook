@@ -46,7 +46,7 @@ $\mathbf{P}^3(\mathbb{F}_2)$ has $15$ points and $35$ lines. @fig:vebl-fifteen p
 - $4$ lines through the three edge points of a face, as $\{3, 5, 6\}$;
 - $6$ lines through two faces and an edge, as $\{7, 11, 12\}$.
 
-The sum is $6 + 12 + 4 + 3 + 4 + 6 = 35$. The last two kinds are not straight in the drawing. Each face carries seven points and seven lines, and this is a Fano plane. There are $15$ such planes in all, one for each equation $ax + by + cz + dw = 0$ with coefficients that are not all $0$.
+The sum is $6 + 12 + 4 + 3 + 4 + 6 = 35$. The last two kinds are not straight in the drawing. Each face carries seven points and seven lines, and this is a Fano plane. The space has $15$ planes, and each of them is a Fano plane. There is one for each equation $ax + by + cz + dw = 0$ with coefficients that are not all $0$.
 :::
 
 ::: figure fig:vebl-fifteen {fig=g25-vebl-fifteen width=0.8}

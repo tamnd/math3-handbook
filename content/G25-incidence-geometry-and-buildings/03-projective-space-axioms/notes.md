@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Thomas Kirkman asked for the walks of the schoolgirls as Query VI of the *Lady's and Gentleman's Diary* for 1850 [@kirkman1850]. He wrote: "Fifteen young ladies in a school walk out three abreast for seven days in succession: it is required to arrange them daily, so that no two shall walk twice abreast." The article of Biggs on Kirkman's life and work tells this story [@biggs1981]. Cayley was the first to publish a solution, and Kirkman's own solution came a few months later. For which numbers of girls does such a puzzle have a solution? This was open for more than a hundred years, and Ray-Chaudhuri and Wilson answered it at the end of the 1960s.
+Thomas Kirkman asked for the walks of the schoolgirls as Query VI of the *Lady's and Gentleman's Diary* for 1850 [@kirkman1850]. He wrote: "Fifteen young ladies in a school walk out three abreast for seven days in succession: it is required to arrange them daily, so that no two shall walk twice abreast." The article of Biggs on Kirkman's life and work tells this story [@biggs1981]. Cayley was the first to publish a solution, and Kirkman's own solution came a few months later. For which numbers of girls does such a puzzle have a solution? This was open for more than a hundred years, and Ray-Chaudhuri and Wilson answered it at the end of the 1960s. These dates and names are from the same article [@biggs1981].
 
 Conwell studied the space with fifteen points and its group in 1910 [@conwell1910]. It is a classical result that each packing of $\mathbf{P}^3(\mathbb{F}_2)$ solves the puzzle, and Green names Conwell's paper as the source [@green2025]. Green's own paper puts the $240$ packings in an order.
 
