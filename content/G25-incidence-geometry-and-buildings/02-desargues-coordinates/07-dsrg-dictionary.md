@@ -42,10 +42,10 @@ $$ (q + r) \lambda + (p + r) \mu + (p + q) \nu = 0 . $$
 This means $\mu + \nu = 0$, $\lambda + \nu = 0$ and $\lambda + \mu = 0$. The first two give $\lambda = \mu = -\nu$, and the third one becomes $2 \nu = 0$. If $2 = 0$, then $\lambda = \mu = \nu = 1$ is a solution. If $2 \ne 0$, then $\nu = 0$, and all three are $0$.
 :::
 
-The statement that the diagonal points of a quadrangle are never on one line is called **Fano's axiom**. Fano used it as an axiom, and the plane with seven points shows that it does not follow from P1, P2 and P3. In a Desarguesian plane one quadrangle decides about all others. In a plane that is not Desarguesian both kinds can occur together (@exr:dsrg-both-kinds).
+The statement that the diagonal points of a quadrangle are never on one line is called **Fano's axiom**. The plane with seven points shows that it does not follow from P1, P2 and P3. In a Desarguesian plane one quadrangle decides about all others. In a plane that is not Desarguesian both kinds can occur together (@exr:dsrg-both-kinds).
 
 ::: example ex:dsrg-fano-small (Characteristic two and three)
-Take the quadrangle $[1:0:0]$, $[0:1:0]$, $[0:0:1]$, $[1:1:1]$. The diagonal points are $[0:1:1]$, $[1:0:1]$ and $[1:1:0]$. The line through the first two is $x + y = z$. The third point is on it if and only if $1 + 1 = 0$. Over $\mathbb{F}_2$ and $\mathbb{F}_4$ this is so. Over $\mathbb{F}_3$ it is not, since $1 + 1 = 2$. There the line $x + y = z$ contains the fourth point $[1:-1:0]$ of the line $z = 0$.
+Take the quadrangle $[1:0:0]$, $[0:1:0]$, $[0:0:1]$, $[1:1:1]$. The diagonal points are $[0:1:1]$, $[1:0:1]$ and $[1:1:0]$. The line through the first two is $x + y = z$. The third point is on it if and only if $1 + 1 = 0$. Over $\mathbb{F}_2$ and $\mathbb{F}_4$ this is so. Over $\mathbb{F}_3$ it is not, since $1 + 1 = 2$. There the line $x + y = z$ contains the point $[1:-1:0]$ of the line $z = 0$, which is neither a vertex of the quadrangle nor a diagonal point.
 :::
 
 ## The dictionary
@@ -57,7 +57,7 @@ Take the quadrangle $[1:0:0]$, $[0:1:0]$, $[0:0:1]$, $[1:1:1]$. The diagonal poi
 | each figure of Desargues closes | coordinates in a division ring $D$ | @thm:dsrg-coordinates |
 | each figure of Pappus closes | $ab = ba$ for all $a, b \in D$ | @cor:dsrg-pappian |
 | Fano's axiom | $2 \ne 0$ in $D$ | @prop:dsrg-fano |
-| the plane is isomorphic to its dual | $D \cong D^{\mathrm{op}}$ | @thm:dsrg-plane, @exr:dsrg-quaternion-dual |
+| the plane is isomorphic to its dual | $D \cong D^{\mathrm{op}}$ | @thm:dsrg-plane, @thm:dsrg-coordinates |
 
 The table has a gap. It says nothing on planes in which only some figures close. For those there are weaker number systems, and Chapter 6 treats them. The next chapter goes the other way and adds a dimension. Then the figure of Desargues closes for free.
 

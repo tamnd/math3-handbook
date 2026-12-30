@@ -48,7 +48,7 @@ In $\mathbf{P}^2(D)$ take the $x$-axis for $m$, the line $z = 0$ for $l$, and $O
 
 Each law of a division ring is now a statement on points and lines. Some of them hold because a collineation carries one figure to another one.
 
-- *The sum commutes*, since $A + B = \tau_A \tau_B(O)$ and $T$ is abelian. The reason lies in elations with different centres (@exr:dsrg-commute-figure).
+- *The sum commutes*, since $A + B = \tau_A \tau_B(O)$ and $T$ is abelian. The group $T$ is abelian because it has elations with different centres (@thm:plax-elation-group). In a Pappian plane a figure gives a second proof (@exr:dsrg-commute-figure).
 - *The product is associative*, since $A \cdot B = \delta_B(A)$, where $\delta_B \in \Gamma(O, l)$ maps $I$ to $B$. Both $\delta_{B \cdot C}$ and $\delta_C \delta_B$ map $I$ to $B \cdot C$, so they are equal.
 - *The first distributive law* is $(A + B) \cdot C = A \cdot C + B \cdot C$. The homology $\delta_C$ fixes $O$ and maps $l$ and $m$ to themselves. So it maps a figure of the sum @eq:dsrg-sum to another one, with $\delta_C(P)$ as the helping point.
 - *The second distributive law* is $A \cdot (B + C) = A \cdot B + A \cdot C$. In the chart let $\lambda$ be the map $(x, y) \mapsto (ax, y)$ with $a \ne 0$. It is a homology with the centre $X$, and its axis is the line $x = 0$ through $O$. It maps $l$ and $m$ to themselves and fixes $O$. So it also maps a figure of the sum to another one, and on $m$ it is $B \mapsto A \cdot B$.

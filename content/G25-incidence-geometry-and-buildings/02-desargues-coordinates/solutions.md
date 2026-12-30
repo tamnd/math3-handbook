@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:dsrg-plane
 1. With $z = 0$ the equation is $y = ix$. So the point is $[1 : i : 0]$.
-2. The first two equations describe different lines, and the last two describe the same line. The rows $(i, j, 0)$ and $(1, b, 0)$ give the same line if and only if $(i, j, 0) = i (1, b, 0)$, so $b = -ij = -k$.
+2. The equations of the first pair describe different lines, and the equations of the second pair describe the same line. The rows $(i, j, 0)$ and $(1, b, 0)$ give the same line if and only if $(i, j, 0) = i (1, b, 0)$, so $b = -ij = -k$.
 3. It gives $PQ \ne P'Q'$. Without this the point $X$ is not defined.
 :::
 
@@ -59,7 +59,7 @@ The line $OP$ is the $y$-axis, and the line $PX$ is $y = 1$. For $A = B = (1, 0)
 ::: solution exr:dsrg-gamma-five
 For $C = [1 : 0 : 0]$ the group consists of the five maps $[x : y : z] \mapsto [x + sz : y : z]$ with $s \in \mathbb{F}_5$. For $C = [0 : 0 : 1]$ it consists of the four maps $[x : y : z] \mapsto [x : y : dz]$ with $d \ne 0$. They are in the groups, and by the count after @def:dsrg-transitive there are no more.
 
-The plane has $31$ points and $31$ lines. By @exr:dsrg-flags the numbers do not depend on the choice of $C$ and $l$. Each line contains $6$ points, so there are $31 \cdot 6 = 186$ pairs with $C$ on $l$, and each gives $4$ elations. There are $31 \cdot 25 = 775$ pairs with $C$ not on $l$, and each gives $3$ homologies. Centre and axis are unique, so nothing is counted twice. The number is $186 \cdot 4 + 775 \cdot 3 = 744 + 2325 = 3069$.
+The plane has $31$ points and $31$ lines. It is Desarguesian, so it is $(C, l)$-transitive for all $C$ and $l$ (@cor:dsrg-all). By the same count each group $\Gamma(C, l)$ has $5$ elements if $C$ is on $l$, and $4$ if not. Each line contains $6$ points, so there are $31 \cdot 6 = 186$ pairs with $C$ on $l$, and each gives $4$ elations. There are $31 \cdot 25 = 775$ pairs with $C$ not on $l$, and each gives $3$ homologies. Centre and axis are unique, so nothing is counted twice. The number is $186 \cdot 4 + 775 \cdot 3 = 744 + 2325 = 3069$.
 :::
 
 ::: solution exr:dsrg-square

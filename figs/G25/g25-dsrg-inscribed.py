@@ -32,7 +32,7 @@ X, Y, Z = meet(P, Q, P1, Q1), meet(P, R, P1, R1), meet(Q, R, Q1, R1)
 G, H = meet(R, X, O, P), meet(R, X, O, Q)
 assert det(Q, G, Y) == det(P, H, Z) == det(X, Y, Z) == 0
 
-ALT = ("A triangle PQR and a triangle P'Q'R' whose vertices are on the sides of PQR, in perspective from O. The line RX "
+ALT = ("A triangle PQR and a triangle P'Q'R' whose vertices are on the side lines of PQR, in perspective from O. The line RX "
        "meets OP in G and OQ in H. Three coloured lines contain Q, G, Y, then P, H, Z, and X, Y, Z. The last one is thick.")
 
 

@@ -7,7 +7,7 @@ A [[division-ring|division ring]] is a ring in which $1 \ne 0$ and each nonzero 
 Let $D$ be a division ring. In this volume a vector space over $D$ is a right space: scalars stand on the right of vectors, and $(v \lambda) \mu = v (\lambda \mu)$. The space $D^3$ consists of columns $(x, y, z)$. The rules for bases and dimension are those over a field. The proofs use sums, products and inverses of scalars, and never the commutative law. This is the remark in the proof of @thm:lmod-ibn-division, and a right space over $D$ is a left space over the [[opposite-ring|opposite ring]] $D^{\mathrm{op}}$ by @prop:lmod-right-is-left. In particular, for subspaces $U$ and $W$ of a space of finite dimension
 $$ \dim U + \dim W = \dim (U + W) + \dim (U \cap W) . $$ {#eq:dsrg-dimension}
 
-The points of $\mathbf{P}^2(D)$ are the subspaces of dimension $1$ of $D^3$. We write $[v] = \{ v \lambda : \lambda \in D \}$ for $v \ne 0$. The lines are the subspaces of dimension $2$. A point lies on a line if it is contained in it.
+The points of $\mathbf{P}^2(D)$ are the subspaces of dimension $1$ of $D^3$. We write $[v] = \{ v \lambda : \lambda \in D \}$ for $v \ne 0$, and $[x : y : z]$ for the point of the column $(x, y, z)$. The lines are the subspaces of dimension $2$. A point lies on a line if it is contained in it.
 
 A row $r = (a, b, c) \ne 0$ of $D$ gives a map $v \mapsto rv = ax + by + cz$ from $D^3$ to $D$. It is linear, since $r(v \lambda) = (rv) \lambda$. So the coefficients of an equation stand on the left. This is the reason for scalars on the right.
 

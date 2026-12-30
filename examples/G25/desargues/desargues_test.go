@@ -105,7 +105,7 @@ func TestDrawing(t *testing.T) {
 			}
 		}
 	}
-	for _, q := range []int{4, 5} { // each frame gives a field and does not depend on the helping point
+	for _, q := range []int{4, 5} { // sum and product do not depend on the helping point, and they commute
 		p := plane(q)
 		for l := range p.Lines {
 			m := (l + 1) % len(p.Lines)

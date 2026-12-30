@@ -22,7 +22,7 @@ First take the usual plane. For $P$ the point $Q$ is $(1, 2)$, since $OP$ is hor
 Now take Moulton's plane of @sec:plax-moulton. For $P$ nothing changes, since the two lines of slope $1$ do not bend. For $P'$ the line through $P' = (-1, 0)$ and $B = (0, -1)$ is bent. Its lower half has the slope $-1$, so its upper half has the slope $-2$. The parallel through $Q' = (-1, 2)$ is $y = -2x$ for $y \ge 0$. It meets $m$ in the point $(0, 0)$. So you find $2 + (-1) = 1$, and your friend finds $2 + (-1) = 0$. @fig:dsrg-sum shows both planes.
 :::
 
-What makes the sum well defined on paper? Move the sheet along $m$ so that $O$ comes to $A$. This translation moves $P$ to $Q$ and $B$ to $S$. It does not know which helping point was chosen, so $S$ cannot depend on $P$. In Moulton's plane there is no such translation. The shift by $2$ in the direction of the $y$-axis is no collineation, as we saw in @ex:plax-moulton-elations.
+What makes the sum well defined on paper? Move the sheet along $m$ so that $O$ comes to $A$. This translation moves $P$ to $Q$ and $B$ to $S$. It does not know which helping point was chosen, so $S$ cannot depend on $P$. In Moulton's plane there is no such translation. With one, you and your friend would get the same point, and @ex:dsrg-moulton-sum shows that you do not. The shift by $2$ in the direction of the $y$-axis is no collineation there (@ex:plax-moulton-elations).
 
 The translation is an [[elation|elation]] with the axis $l$ and the centre $X$. So the question is this: when does a plane have all the central collineations that it could have? The answer of this chapter has three parts.
 
