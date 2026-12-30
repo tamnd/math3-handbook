@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.73pt" height="215.32pt" viewBox="0 0 239.73 215.32">
-<!-- figure d15-dimr-ann from figs/D15/d15-dimr-ann.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-dimr-ann", "source": "figs/D15/d15-dimr-ann.py", "function": "draw", "labels": [], "sha256": "4cf59955bf844ceae6af6a9e2971ae81acc496d65e1e7aaff8a75a8ca1306509", "alt": "A query point q at the centre of two circles: a solid circle of radius r and a dashed circle of radius cr, with c = 2. One point p lies inside the small circle. Three points lie between the two circles, and eight hollow points lie outside the dashed circle."}</metadata>
+<!-- figure d15-dimr-ann from figs/D15/d15-dimr-ann.py, function draw; fig:dimr-ann -->
+<metadata id="m3-figure">{"name": "d15-dimr-ann", "source": "figs/D15/d15-dimr-ann.py", "function": "draw", "labels": ["fig:dimr-ann"], "sha256": "ab3796b33c173767b4ae497e791b851189d948c4827640b4f83496525955d77c", "alt": "A query point q at the centre of two circles: a solid circle of radius r and a dashed circle of radius cr, with c = 2. One point p lies inside the small circle. Three points lie between the two circles, and eight hollow points lie outside the dashed circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,6 +66,6 @@
 <use xlink:href="#glyph-1-0" x="113.596" y="117.333"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="148.068" y="84.982"/>
+<use xlink:href="#glyph-1-1" x="148.068" y="99.509"/>
 </g>
 </svg>

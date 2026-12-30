@@ -32,7 +32,7 @@ def draw(c):
     c.segment((0, 0), (C * R * math.cos(b), C * R * math.sin(b)), color="muted", width=style.CTRL)
     c.label((0.75 * C * R * math.cos(b), 0.75 * C * R * math.sin(b)), "cr", pos="right", size="footnotesize")
     c.point((0, 0), "q", pos="below left")
-    c.point(P, "p", pos="above right", color="series1")
+    c.point(P, "p", pos="below right", color="series1")
     for x in MID:
         c.point(x, color="series2")
     for x in FAR:

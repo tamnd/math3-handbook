@@ -47,6 +47,6 @@ def draw(c):
     n = (math.cos(math.radians(TH + 90)), math.sin(math.radians(TH + 90)))
     c.segment((-1.15 * n[0], -1.15 * n[1]), (1.15 * n[0], 1.15 * n[1]), color="ink", width=style.CTRL,
               dash="dashed")
-    c.arrow((0, 0), X, label="x", pos="below")
+    c.arrow((0, 0), X, label="x", pos="below right")
     c.arrow((0, 0), Y, label="y", pos="above right")
     c.angle((0, 0), X, Y, label=r"\theta", r=14)
