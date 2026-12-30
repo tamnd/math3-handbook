@@ -24167,8 +24167,8 @@ symbols:
     meaning: 'the free algebra of the class K over a set X, as F_{\mathcal{K}}(X)'
     concept: relatively-free-algebra
     volume: A14
-  - latex: '\theta_{\Sigma}'
-    meaning: 'the set of the identities derivable from a set Sigma of identities'
+  - latex: '\theta^{\vdash}_\Sigma(.)'
+    meaning: 'the set of the identities over X derivable from a set Sigma of identities, as \theta^{\vdash}_\Sigma(X)'
     concept: fully-invariant-congruence
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
