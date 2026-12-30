@@ -1,0 +1,12 @@
+key: favoniaetal2016
+type: article
+authors: [Kuen-Bang Hou (Favonia), Eric Finster, Daniel R. Licata, Peter LeFanu Lumsdaine]
+title: A mechanization of the Blakers-Massey connectivity theorem in homotopy type theory
+journal: Proceedings of the 31st Annual ACM/IEEE Symposium on Logic in Computer Science (LICS 2016)
+volume: "LICS 2016"
+year: 2016
+pages: 565-574
+doi: 10.1145/2933575.2934545
+url: https://arxiv.org/abs/1605.03227
+open: true
+note: Proves the Blakers-Massey connectivity theorem in homotopy type theory and checks the proof in Agda. The Freudenthal suspension theorem is a special case. Free as arXiv:1605.03227.

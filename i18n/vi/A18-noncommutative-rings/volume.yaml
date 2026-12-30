@@ -1,0 +1,24 @@
+code: A18
+title: Vành không giao hoán
+slug: noncommutative-rings
+level: graduate
+budget: 400
+prerequisites: [A6]
+lean_lib: A18
+chapters:
+  - 01-weyl-algebra
+  - 02-rings-of-fractions
+  - 03-prime-semiprime-rings
+  - 04-goldie-theorem
+  - 05-primitive-rings-density
+  - 06-cyclic-algebras-crossed-products
+  - 07-skew-polynomial-rings
+  - 08-polynomial-identities
+  - 09-central-polynomials-posner
+  - 10-gelfand-kirillov-dimension
+  - 11-bernstein-holonomic
+  - 12-koethe-kaplansky
+source: content/A18-noncommutative-rings/volume.yaml
+source_hash: "18309dfa"
+translator: agent
+reviewed_by: ""

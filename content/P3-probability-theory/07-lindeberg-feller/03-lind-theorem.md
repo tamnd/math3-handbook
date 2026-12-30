@@ -33,6 +33,9 @@ $$ \frac{t^2}{2} - o(1) \le \frac{t^2}{2} \big(1 - L_n(\varepsilon)\big) + \frac
 This holds for each $t$, so $L_n(\varepsilon) \to 0$.
 :::
 
+::: lean thm:lind-lindeberg-feller
+:::
+
 Part 2 needs Feller's condition. Without it, one large term can be exactly normal, and the sum is then normal for a reason that has nothing to do with Lindeberg's condition. @sec:lind-examples gives such an array.
 
 ## Lindeberg's replacement proof
@@ -71,6 +74,9 @@ $$ \mathbb{E} \lvert R(U_j, Z_j) \rvert \le \frac{\lVert f''' \rVert}{6} \cdot \
 Add over $j$ and use $\sum_j \sigma_j^2 = 1$.
 :::
 
+::: lean thm:lind-replacement
+:::
+
 In @ex:lind-replacement-steps with $t = 2$, the bound for one step is $\lVert f''' \rVert (\mathbb{E} \lvert X_j \rvert^3 + \mathbb{E} \lvert Z_j \rvert^3)/6 = 8 \cdot (1 + 1.596) \cdot 20^{-3/2} / 6 = 0.0387$. The true steps are $80$ times smaller. The reason is that a fair sign and a normal variable also have the same third moment $0$, so the change at each step is of the fourth order.
 
 ::: corollary cor:lind-replacement-clt (The replacement proof of part 1)
@@ -81,6 +87,9 @@ If a triangular array satisfies Lindeberg's condition, then $\mathbb{P}(S_n \le 
 Let $g(u) = 1$ for $u \le 0$, $g(u) = 0$ for $u \ge 1$, and $g(u) = 1 - 140 \int_0^u v^3 (1 - v)^3 \, dv$ for $0 \le u \le 1$. The constant makes $g(1) = 0$, and $g'$, $g''$ and $g'''$ vanish at $0$ and $1$, so $g$ has three bounded continuous derivatives. Fix $x$ and $\delta > 0$, and let $f(y) = g((y - x)/\delta)$. Then $\mathbf{1}\{y \le x\} \le f(y) \le \mathbf{1}\{y \le x + \delta\}$, $\lVert f'' \rVert = \lVert g'' \rVert / \delta^2$ and $\lVert f''' \rVert = \lVert g''' \rVert / \delta^3$. By @thm:lind-replacement,
 $$ \mathbb{P}(S_n \le x) \le \mathbb{E} f(S_n) \le \Phi(x + \delta) + \frac{\lVert g''' \rVert}{\delta^3} \Big( \frac{\varepsilon}{6} + 0.27 \sqrt{m_n} \Big) + \frac{\lVert g'' \rVert}{\delta^2} L_n(\varepsilon) . $$
 Here $m_n \to 0$ by @prop:lind-lyapunov-implies and $L_n(\varepsilon) \to 0$. Since $\varepsilon$ is arbitrary, $\limsup_n \mathbb{P}(S_n \le x) \le \Phi(x + \delta)$. The function $y \mapsto g((y - x + \delta)/\delta)$ lies between $\mathbf{1}\{y \le x - \delta\}$ and $\mathbf{1}\{y \le x\}$, and the same steps give $\liminf_n \mathbb{P}(S_n \le x) \ge \Phi(x - \delta)$. Let $\delta \to 0$, and use @prop:wconv-cdf.
+:::
+
+::: lean cor:lind-replacement-clt
 :::
 
 ::: check chk:lind-theorem

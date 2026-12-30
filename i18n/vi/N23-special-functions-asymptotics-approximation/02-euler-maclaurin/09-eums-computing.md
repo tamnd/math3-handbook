@@ -1,7 +1,7 @@
 ---
 title: "Tính toán với công thức"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/09-eums-computing.md
-source_hash: "a89c3c69"
+source_hash: "62cd4481"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 @thm:eums-zeta có hai số tự do, $N$ và $m$. Với $s > 0$ thực, sai số nằm giữa 0 và số hạng tiếp theo. Với $s$ phức, hàm $x^{-s}$ không nhận giá trị thực, và ta cần một cận thuộc loại khác. Đặt
 $$ T_j(s) = \frac{B_{2j}}{(2j)!} (s)_{2j-1} N^{-s-2j+1} , \qquad Z_m(s) = \sum_{n=1}^{N-1} \frac{1}{n^s} + \frac{N^{-s}}{2} + \frac{N^{1-s}}{s - 1} + \sum_{j=1}^{m} T_j(s) . $$ {#eq:eums-zeta-approximation}
 
-::: proposition prop:eums-zeta-error (Một cận sai số cho hàm zeta) {lean="none: Mathlib không có công thức Euler-Maclaurin với số hạng dư cấp m"}
+::: proposition prop:eums-zeta-error (Một cận sai số cho hàm zeta)
 Cho $N \ge 1$ và $m \ge 0$ là các số nguyên, và cho $s = \sigma + it$ với $\sigma > -2m - 1$ và $s \ne 1$. Khi đó
 $$ |\zeta(s) - Z_m(s)| \le \frac{|s + 2m + 1|}{\sigma + 2m + 1} \, |T_{m+1}(s)| . $$ {#eq:eums-zeta-error}
 :::
@@ -22,6 +22,9 @@ $$ \zeta(s) - Z_m(s) = \frac{(s)_{2M}}{(2M)!} \int_N^\infty \big( B_{2M} - \tild
 Biểu thức trong ngoặc không đổi dấu (@lem:eums-sign), nên giá trị tuyệt đối của tích phân không vượt quá
 $$ \Big| \int_N^\infty \big( B_{2M} - \tilde B_{2M}(x) \big) x^{-\operatorname{Re} p} \, dx \Big| = \Big| \frac{B_{2M} N^{1 - \operatorname{Re} p}}{\operatorname{Re} p - 1} - \int_N^\infty \tilde B_{2M}(x) \, x^{-\operatorname{Re} p} \, dx \Big| . $$
 Hai lần tích phân từng phần, với $\tilde B_{2M+1}(N) = 0$, biến tích phân cuối thành một bội âm của $\int_N^\infty (B_{2M+2} - \tilde B_{2M+2}(x)) x^{-\operatorname{Re} p - 2} \, dx$. Khi đó theo @lem:eums-sign, tích phân cuối có dấu ngược với dấu của $B_{2M+2}$, tức là có dấu của $B_{2M}$. Biểu thức trong ngoặc cũng có dấu của $B_{2M}$. Vậy tích phân làm cho phân số đứng đầu nhỏ đi mà không đổi dấu của nó, và hiệu có giá trị tuyệt đối không vượt quá $\frac{|B_{2M}| N^{1 - \operatorname{Re} p}}{\operatorname{Re} p - 1}$. Ta nhân với $\frac{|(s)_{2M}|}{(2M)!}$ và dùng $(s)_{2M} = (s)_{2M-1} (s + 2m + 1)$.
+:::
+
+::: lean prop:eums-zeta-error
 :::
 
 Với $s$ thực, thừa số bằng 1. Trên đường tới hạn và với $m$ ít nhất cỡ $|t|$, thừa số này không lớn hơn 1 nhiều. Với $m$ nhỏ, thừa số có thể lớn, đến khoảng $|t|/(\sigma + 1)$.

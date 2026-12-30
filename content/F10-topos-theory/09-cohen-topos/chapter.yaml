@@ -1,0 +1,5 @@
+title: "Forcing as sheaves: Cohen's topos"
+budget: 30
+concepts: [internal-continuum-hypothesis, cohen-topos, constant-sheaf-on-site, generic-subobject, collapse-topos, filterquotient]
+figures: [f10-cotp-opening, f10-cotp-dense, f10-cotp-generic, f10-cotp-counting, f10-cotp-between, f10-cotp-collapse, f10-cotp-quotient]
+sources: [lawvere1972, tierney1972, maclanemoerdijk1992, johnstone2002, bell2005, cohen1963, cohen1964, cohen1966, scott1967, solovay1970, fourman1980, freyd1980, bunge1974, blassscedrov1989, leinster2014b]

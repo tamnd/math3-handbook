@@ -12,7 +12,7 @@ Bài báo năm 1938 của Stone nghiên cứu các dàn phân phối có $0$ b�
 
 ## Đi tiếp từ đây
 
-Chương 5 thêm một phép toán nhóm vào thứ tự và nghiên cứu các nhóm có thứ tự. Ngoài cuốn sách này, F6 cho ngôn ngữ phạm trù, trong đó đối ngẫu Priestley là một tương đương đối ngẫu. Khái niệm đại số Heyting thuộc về F10.
+Chương 5 thêm một phép toán nhóm vào thứ tự và nghiên cứu các nhóm sắp thứ tự. Ngoài cuốn sách này, F6 cho ngôn ngữ phạm trù, trong đó đối ngẫu Priestley là một tương đương đối ngẫu. Khái niệm đại số Heyting thuộc về F10.
 
 ## Sách khác
 

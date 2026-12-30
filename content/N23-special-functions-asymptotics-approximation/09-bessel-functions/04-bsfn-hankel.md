@@ -6,9 +6,12 @@ For large $x$ the graph of $J_0$ looks like a wave whose height falls like $x^{-
 
 ## Two solutions that behave like $e^{\pm iz}$
 
-::: definition def:bsfn-hankel-function (Hankel functions) {lean="none: Mathlib has no Hankel function"}
+::: definition def:bsfn-hankel-function (Hankel functions)
 For $\nu \in \mathbb{C}$ and $z$ in the slit plane, the **Hankel function** of the first kind and the one of the second kind are
 $$ H_\nu^{(1)}(z) = J_\nu(z) + i \, Y_\nu(z) , \qquad H_\nu^{(2)}(z) = J_\nu(z) - i \, Y_\nu(z) . $$ {#eq:bsfn-hankel-function}
+:::
+
+::: lean def:bsfn-hankel-function
 :::
 
 They are to $J_\nu$ and $Y_\nu$ what $e^{\pm ix}$ are to $\cos x$ and $\sin x$. By @thm:bsfn-second-solution they are solutions of Bessel's equation and entire in $\nu$. If $\nu$ is no integer, we put @eq:bsfn-second into the definition and get

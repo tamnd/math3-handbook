@@ -1,7 +1,7 @@
 ---
 title: "Các định lý thuận"
 source: content/N23-special-functions-asymptotics-approximation/13-jackson-and-bernstein/03-jkbn-jackson.md
-source_hash: "46118dcd"
+source_hash: "9998b2f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,13 +18,16 @@ Ta có thể xấp xỉ $f$ tốt đến đâu nếu $|f'| \le 1$? Một sóng c
 Sóng tam giác có độ dốc $\pm 1$ và chu kỳ $\frac{2\pi}{3}$ trên $[0, 2\pi]$. Sóng này nhận các giá trị $\pm \frac\pi6$ với dấu xen kẽ tại 6 điểm được đánh dấu của $[0, 2\pi)$. Vậy 0 là một xấp xỉ tốt nhất trong $\mathcal{T}_2$, và $E_2^* = \frac\pi6$.
 :::
 
-::: theorem thm:jkbn-favard (Bất đẳng thức Favard) {lean="none: Mathlib không có bất đẳng thức như vậy; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:jkbn-favard (Bất đẳng thức Favard)
 Cho $f$ là một hàm liên tục tuyệt đối có chu kỳ $2\pi$ với đạo hàm bị chặn, và cho $n \ge 0$.
 
 1. Ta có $E_n^*(f) \le \dfrac{\pi}{2(n+1)} \, \lVert f' \rVert$.
 2. Ta có $E_n^*(f) \le \dfrac{\pi}{2(n+1)} \, \lVert f' - T \rVert$ với mỗi $T \in \mathcal{T}_n$. Nếu $f'$ liên tục, thì
    $$ E_n^*(f) \le \frac{\pi}{2 (n + 1)} \, E_n^*(f') . $$ {#eq:jkbn-favard-step}
 3. Trong phần 1, dấu bằng xảy ra đối với sóng tam giác có chu kỳ $\frac{2\pi}{n+1}$ và độ dốc $\pm 1$.
+:::
+
+::: lean thm:jkbn-favard
 :::
 
 Đây là **bất đẳng thức Favard**. Bất đẳng thức này không liên quan gì đến định lý Favard về các đa thức trực giao trong Chương 8.
@@ -40,7 +43,7 @@ Cho $f$ là một hàm liên tục tuyệt đối có chu kỳ $2\pi$ với đ�
 
 Cho $B$ có chu kỳ $2\pi$, với $B(t) = \frac{\pi - t}{2}$ khi $0 < t < 2\pi$ và $B(0) = 0$. Đây là tổng của chuỗi $\sum_{k \ge 1} \frac{\sin kt}{k}$, nhưng chứng minh không dùng chuỗi này.
 
-::: lemma lem:jkbn-kernel (Xấp xỉ trung bình của nhân) {lean="none: Mathlib không có bổ đề như vậy; bổ đề này sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:jkbn-kernel (Xấp xỉ trung bình của nhân)
 Cho $n \ge 0$ và $N = n + 1$. Có một $\tau \in \mathcal{T}_n$ sao cho
 $$ \int_0^{2\pi} |B(t) - \tau(t)| \, dt = \frac{\pi^2}{2N} . $$
 :::
@@ -56,6 +59,9 @@ $$ \int_0^{2\pi} B(t) \, s(t) \, dt = N \cdot \frac{\pi}{2N} \cdot \frac{\pi}{N}
 *Các dấu.* Đặt $g = B - \tau$ trên $(0, 2\pi)$. Vì $g(2\pi - t) = -g(t)$, hàm $g$ bằng 0 tại $2n + 1$ điểm $\frac{j\pi}{N}$ với $1 \le j \le 2n + 1$. Giả sử $g$ có một không điểm khác, hoặc một trong các không điểm này không phải là không điểm đơn. Khi đó $g'$ có ít nhất $2n + 1$ không điểm trong $(0, 2\pi)$ theo định lý Rolle. Nhưng $g' = -\frac12 - \tau'$ thuộc $\mathcal{T}_n$, và trung bình của nó là $-\frac12$. Vậy $g'$ không đồng nhất bằng 0 và có nhiều nhất $2n$ không điểm, một mâu thuẫn.
 
 Vậy $g$ đổi dấu đúng ở những chỗ $s$ đổi dấu, và $|g| = \pm g s$ với cùng một dấu trên $(0, 2\pi)$. Do đó $\int |g| = \big| \int g s \big| = \big| \int B s \big| = \frac{\pi^2}{2N}$.
+:::
+
+::: lean lem:jkbn-kernel
 :::
 
 @fig:jkbn-kernel cho thấy $B$ và $\tau$. Nói theo cách của @thm:chba-duality, $\tau$ là một xấp xỉ trung bình tốt nhất của $B$. Chứng minh không cần điều này.
@@ -96,7 +102,7 @@ Cả hai hàng đều giảm như $\frac1n$. Cận này lớn hơn từ 4 đến
 
 Đối với một hàm không có đạo hàm, trước hết ta lấy một trung bình Steklov.
 
-::: theorem thm:jkbn-jackson (Định lý Jackson) {lean="none: Mathlib không có tốc độ xấp xỉ nào; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:jkbn-jackson (Định lý Jackson)
 Cho $f$ là một hàm liên tục có chu kỳ $2\pi$, và cho $n \ge 0$. Khi đó
 $$ E_n^*(f) \le 2 \, \omega \Big( f, \frac{\pi}{2(n+1)} \Big) . $$
 :::
@@ -106,11 +112,14 @@ $$ E_n^*(f) \le 2 \, \omega \Big( f, \frac{\pi}{2(n+1)} \Big) . $$
 $$ E_n^*(f) \le \lVert f - f_h \rVert + E_n^*(f_h) \le \omega \Big( f, \frac h2 \Big) + h \cdot \frac{\omega(f, h)}{h} \le 2 \, \omega(f, h) . $$
 :::
 
+::: lean thm:jkbn-jackson
+:::
+
 Đây là **định lý Jackson**. Jackson đã dùng một phương pháp xấp xỉ khác [@jackson1912]. Các đa thức Bernstein cho $\omega(f, n^{-1/2})$, còn các đa thức tốt nhất cho $\omega(f, \frac1n)$, sai khác một thừa số hằng.
 
 Trên một đoạn, ta dùng $x = \cos \theta$, như đối với các [[chebyshev-polynomial|đa thức Chebyshev]]. Gọi $E_n(f)$ là khoảng cách từ $f$ đến $\mathcal{P}_n$ trên $[-1, 1]$ như trong Chương 12.
 
-::: corollary cor:jkbn-jackson-interval (Định lý Jackson trên một đoạn) {lean="none: Mathlib không có tốc độ xấp xỉ nào; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: corollary cor:jkbn-jackson-interval (Định lý Jackson trên một đoạn)
 Cho $f \in C[-1, 1]$ và $g(\theta) = f(\cos \theta)$, và cho $n \ge 0$.
 
 1. Ta có $E_n(f) = E_n^*(g)$.
@@ -122,6 +131,9 @@ Cho $f \in C[-1, 1]$ và $g(\theta) = f(\cos \theta)$, và cho $n \ge 0$.
 1. Nếu $p \in \mathcal{P}_n$, thì $p(\cos \theta)$ thuộc $\mathcal{T}_n$, nên $E_n^*(g) \le E_n(f)$. Ngược lại, cho $T \in \mathcal{T}_n$ là một xấp xỉ tốt nhất của $g$. Vì $g$ là hàm chẵn nên $T(-\theta)$ cũng là một xấp xỉ tốt nhất, và $\frac12 (T(\theta) + T(-\theta))$ cũng vậy. Hàm này chỉ có các côsin, nên nó là $p(\cos \theta)$ với một $p \in \mathcal{P}_n$. Do đó $E_n(f) \le E_n^*(g)$.
 2. Vì $|\cos \theta - \cos \theta'| \le |\theta - \theta'|$ nên $\omega(g, \delta) \le \omega(f, \delta)$. Bây giờ @thm:jkbn-jackson, áp dụng cho $g$, cho ta cận này.
 3. Ở đây $f$ là một hàm Lipschitz với hằng số $\lVert f' \rVert$. Vậy $g$ cũng thế, và $g$ liên tục tuyệt đối với $\lVert g' \rVert \le \lVert f' \rVert$. Ta dùng phần 1 của @thm:jkbn-favard cho $g$.
+:::
+
+::: lean cor:jkbn-jackson-interval
 :::
 
 ::: check chk:jkbn-jackson

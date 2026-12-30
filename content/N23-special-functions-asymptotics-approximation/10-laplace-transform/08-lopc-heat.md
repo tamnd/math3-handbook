@@ -8,7 +8,7 @@ A long rod has the temperature 0. At the time 0 its end $x = 0$ is brought to th
 $$ u_t = u_{xx} \quad (x > 0 , \ t > 0) , \qquad u(x, 0) = 0 , \qquad u(0, t) = 1 . $$ {#eq:lopc-heat-problem}
 We take the transform in $t$ and do not ask yet if this is allowed. With $U(x, s) = \mathcal{L}\{u(x, \cdot)\}(s)$ the equation becomes $s U = U_{xx}$, and the condition at the end becomes $U(0, s) = \frac1s$. The solution that stays bounded for large $x$ is $U = \frac1s e^{-x\sqrt s}$. Which function has this transform? The answer has the complementary error function (@def:gmfn-erf).
 
-::: proposition prop:lopc-heat (Two transforms from the heat equation) {lean="none: Mathlib has no transform of the complementary error function"}
+::: proposition prop:lopc-heat (Two transforms from the heat equation)
 Let $x > 0$, and let $\sqrt s$ be the principal root. For $\operatorname{Re} s > 0$
 $$ \int_0^\infty e^{-st} \, \frac{x}{2\sqrt\pi \, t^{3/2}} \, e^{-x^2/(4t)} \, dt = e^{-x\sqrt s} , \qquad \int_0^\infty e^{-st} \operatorname{erfc}\Big( \frac{x}{2\sqrt t} \Big) \, dt = \frac{e^{-x\sqrt s}}{s} . $$ {#eq:lopc-heat}
 :::
@@ -26,6 +26,9 @@ The function $h$ is integrable on $(0, \infty)$, with the integral 1. So its tra
 *The second formula.* The same substitution on $(0, t]$ gives
 $$ \int_0^t h(w) \, dw = \frac{2}{\sqrt\pi} \int_{x/(2\sqrt t)}^\infty e^{-v^2} \, dv = \operatorname{erfc}\Big( \frac{x}{2\sqrt t} \Big) . $$ {#eq:lopc-heat-primitive}
 By the rule for a primitive its transform is $\frac1s e^{-x\sqrt s}$.
+:::
+
+::: lean prop:lopc-heat
 :::
 
 ::: example ex:lopc-heat (The temperature)

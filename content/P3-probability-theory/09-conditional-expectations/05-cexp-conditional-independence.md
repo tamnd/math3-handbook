@@ -10,6 +10,9 @@ $$ \mathbb{P}(A \cap B \mid \mathcal{G}) = \mathbb{P}(A \mid \mathcal{G}) \, \ma
 Random elements are conditionally independent given $\mathcal{G}$ when their σ-algebras are. For more than two σ-algebras, require the product rule for each finite subfamily.
 :::
 
+::: lean def:cexp-conditional-independence
+:::
+
 For $\mathcal{G} = \{\emptyset, \Omega\}$ this is independence. A second form says that once $\mathcal{G}$ is known, $\mathcal{B}$ adds nothing about $\mathcal{A}$.
 
 ::: proposition prop:cexp-ci-forms (A second form of conditional independence)
@@ -25,13 +28,16 @@ $$ \mathbb{E}[Y \mathbf{1}_{G \cap B}] = \mathbb{E}\big[Y \mathbf{1}_G \, \mathb
 The first step conditions on $\mathcal{G}$ inside the expectation, and the second is the product rule. The sets $G \cap B$ form a π-system that contains $\Omega$ and generates $\sigma(\mathcal{G}, \mathcal{B})$. As in the proof of @prop:cexp-independent, @thm:pspace-law-unique extends the equality $\mathbb{E}[Y \mathbf{1}_C] = \mathbb{P}(A \cap C)$ to all $C \in \sigma(\mathcal{G}, \mathcal{B})$, when $\mathbb{P}(A) > 0$. If $\mathbb{P}(A) = 0$, both sides of the formula are $0$.
 :::
 
+::: lean prop:cexp-ci-forms
+:::
+
 ## The coin with a random bias
 
 Let $U$ be uniform on $(0, 1)$, and let $X_1, X_2, \ldots$ take the values $0$ and $1$, with
 $$ \mathbb{P}(X_1 = x_1, \ldots, X_n = x_n \mid U) = U^{k} (1 - U)^{n - k} , \qquad k = x_1 + \cdots + x_n , $$ {#eq:cexp-bias-model}
 for each $n$ and each $x \in \{0, 1\}^n$. Such a sequence exists. Take independent uniform $U, V_1, V_2, \ldots$, and put $X_i = \mathbf{1}\{V_i < U\}$. For a Borel set $B$, the product law of $(U, V_1, \ldots, V_n)$ (@prop:indep-product-law) and Tonelli's theorem (N6, @thm:fub-tonelli) give $\mathbb{P}(X_1 = x_1, \ldots, X_n = x_n, U \in B) = \int_B u^k (1 - u)^{n - k} \, du$, which is @eq:cexp-bias-model. By @eq:cexp-bias-model, the $X_i$ are conditionally independent given $\sigma(U)$, each a head with the probability $U$.
 
-::: proposition prop:cexp-random-bias (The coin with a random bias)
+::: proposition prop:cexp-random-bias (The coin with a random bias) {lean="none: this library has not defined the model of coins that are independent given the random bias yet"}
 Let $S_n = X_1 + \cdots + X_n$.
 
 1. $\mathbb{P}(X_1 = x_1, \ldots, X_n = x_n) = \dfrac{k! \, (n - k)!}{(n + 1)!}$ with $k = x_1 + \cdots + x_n$. So the law of $(X_1, \ldots, X_n)$ depends only on $k$, and $\mathbb{P}(S_n = k) = \frac{1}{n + 1}$ for $k = 0, \ldots, n$.

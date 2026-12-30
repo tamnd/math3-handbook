@@ -1,0 +1,11 @@
+key: feferman1975
+type: chapter
+authors: [Solomon Feferman]
+title: A language and axioms for explicit mathematics
+booktitle: Algebra and Logic, Lecture Notes in Mathematics
+publisher: Springer
+year: 1975
+pages: 87-139
+doi: 10.1007/BFb0062852
+open: false
+note: Introduces the theories of explicit mathematics. Their operations satisfy the axioms of a partial combinatory algebra.

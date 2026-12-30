@@ -1,7 +1,7 @@
 ---
 title: "Những ngôn ngữ lớn dần"
 source: content/F8-model-theory/01-structures-theories/02-mstr-expansions.md
-source_hash: "49e6212a"
+source_hash: "b88941da"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một công thức chỉ nói được về một phần tử qua một biến h
 Cho $\mathcal{L} \subseteq \mathcal{L}'$ là các ngôn ngữ. Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc và $\mathfrak{M}'$ là một $\mathcal{L}'$-cấu trúc có cùng miền, sao cho mỗi ký hiệu của $\mathcal{L}$ có cùng nghĩa trong cả hai cấu trúc. Khi đó $\mathfrak{M}'$ là một **mở rộng ngôn ngữ** (expansion) của $\mathfrak{M}$ lên $\mathcal{L}'$, và $\mathfrak{M}$ là **thu hẹp** (reduct) của $\mathfrak{M}'$ về $\mathcal{L}$.
 
 Cho $A \subseteq M$. Ngôn ngữ $\mathcal{L}(A)$ là $\mathcal{L}$ thêm một ký hiệu hằng mới $c_a$ cho mỗi $a \in A$, và các phần tử khác nhau có các ký hiệu khác nhau. Cấu trúc $\mathfrak{M}_A$ là mở rộng ngôn ngữ của $\mathfrak{M}$ lên $\mathcal{L}(A)$ trong đó $c_a$ có giá trị $a$.
+:::
+
+::: lean def:mstr-expansion
 :::
 
 Một *mở rộng* có thêm phần tử, còn một *mở rộng ngôn ngữ* có thêm ký hiệu trên cùng các phần tử. Trường sắp thứ tự $(\mathbb{R}, +, \cdot, <)$ là một mở rộng ngôn ngữ của $(\mathbb{R}, <)$, và là một mở rộng của $(\mathbb{Q}, +, \cdot, <)$. Định nghĩa của chân lý (@def:fol-satisfaction) chỉ dùng miền và các ký hiệu xuất hiện trong công thức. Vậy một $\mathcal{L}$-công thức nói cùng một điều trong $\mathfrak{M}'$ và trong $\mathfrak{M}$.
@@ -51,6 +54,9 @@ Cho $T$ là một tập các $\mathcal{L}$-câu, cho $\varphi(x)$ là một $\ma
 1. Giả sử $T \models \varphi(c)$. Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc và là một mô hình của $T$, và cho $a = (a_1, \dots, a_n)$ là một bộ trong $M$. Mở rộng ngôn ngữ của $\mathfrak{M}$ để được $\mathfrak{M}'$, trong đó $c_i$ nhận giá trị $a_i$. Các hằng này không xuất hiện trong $T$, nên $\mathfrak{M}'$ là một mô hình của $T$. Do đó $\mathfrak{M}' \models \varphi(c)$, nghĩa là $\mathfrak{M} \models \varphi(a)$. Bộ $a$ là tùy ý, nên $\mathfrak{M} \models \forall x \, \varphi(x)$. Ngược lại, một cấu trúc trong đó $\forall x \, \varphi(x)$ đúng thì thỏa mãn $\varphi(c)$ với mỗi giá trị của $c$.
 
 2. Tập $T \cup \{\varphi(c)\}$ không có mô hình khi và chỉ khi $T \models \neg \varphi(c)$. Theo phần 1, điều này đúng khi và chỉ khi $T \models \forall x \, \neg \varphi(x)$, nghĩa là $T \cup \{\exists x \, \varphi(x)\}$ không có mô hình.
+:::
+
+::: lean lem:mstr-new-constants
 :::
 
 Phần 1 nói về các mô hình điều mà @lem:henk-new-constant nói về các phép suy dẫn: một hằng không xuất hiện trong các tiên đề có thể được thay bằng một biến. Định lý đầy đủ chuyển phát biểu này thành phát biểu kia. Mấy chữ “không thuộc $\mathcal{L}$” là cần thiết. Với $T = \{\varphi(c)\}$ trong đó $c$ thuộc $\mathcal{L}$, ta có $T \models \varphi(c)$, nhưng nói chung $T \models \forall x \, \varphi(x)$ sai.

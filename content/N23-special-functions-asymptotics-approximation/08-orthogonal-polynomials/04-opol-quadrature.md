@@ -6,7 +6,7 @@ title: Gauss quadrature
 
 A rule with $n$ nodes replaces an integral by a finite sum, $\int f \, d\mu \approx \sum_{k=1}^n w_k f(x_k)$. It has $2n$ free numbers, the nodes and the weights. So we hope that it can be exact for the $2n$ powers $1, x, \dots, x^{2n-1}$. The division of @sec:opol-opening shows that this is possible, and that the nodes are the zeros of $p_n$. The Christoffel function gives the weights.
 
-::: theorem thm:opol-gauss (The Gauss rule) {lean="none: Mathlib has no Gauss quadrature"}
+::: theorem thm:opol-gauss (The Gauss rule)
 Let $n \ge 1$, let $x_1 < \dots < x_n$ be the zeros of $p_n$, and let $w_k = \lambda_n(x_k) > 0$.
 
 1. For each polynomial $f$ of degree at most $2n - 1$
@@ -23,6 +23,9 @@ It remains to find $\omega_k$. Let $f(t) = K_n(x_k, t) \, \ell_k(t)$. Its degree
 *Part 2.* Let $y_1, \dots, y_n$ be the nodes and let $f(x) = (x - y_1)^2 \cdots (x - y_n)^2$. The rule gives 0. The integral is positive, because $f \ge 0$ vanishes only at finitely many points of the support.
 
 *Part 3.* Let $y_k$ be the nodes, $v_k$ the weights, and $q(x) = (x - y_1) \cdots (x - y_n)$. For each polynomial $g$ of a degree less than $n$ we have $\int q \, g \, d\mu = \sum v_k \, q(y_k) \, g(y_k) = 0$. So $q$ is orthogonal to all polynomials of a lower degree, and $q = p_n/\kappa_n$ as in the proof of uniqueness in @thm:opol-recurrence. So the nodes are the zeros of $p_n$, and the polynomials $\ell_k$ give $v_k = \omega_k$.
+:::
+
+::: lean thm:opol-gauss
 :::
 
 This is the **Gauss rule of a measure** $\mu$ with $n$ nodes. With $f = 1$ we see that the weights have the sum $\mu(\mathbb{R})$. From @eq:opol-cd-diagonal with $n - 1$ in place of $n$ we get a second formula for them:
@@ -54,7 +57,7 @@ Three nodes now give an error of $1.3 \cdot 10^{-4}$.
 
 For a smooth function there is an exact formula with one unknown point. The proof compares $f$ with a polynomial that has the same values and the same derivatives at the nodes.
 
-::: theorem thm:opol-gauss-error (The error of the Gauss rule) {lean="none: Mathlib has no Gauss quadrature"}
+::: theorem thm:opol-gauss-error (The error of the Gauss rule)
 Let the support of $\mu$ be contained in a bounded interval $[a, b]$. Let $f \colon [a, b] \to \mathbb{R}$ have $2n$ continuous derivatives. Then there is a $\xi \in [a, b]$ with
 $$ \int f \, d\mu - \sum_{k=1}^n w_k \, f(x_k) = \frac{f^{(2n)}(\xi)}{(2n)! \; \kappa_n^2} . $$ {#eq:opol-gauss-error}
 :::
@@ -69,19 +72,25 @@ At a node all terms are 0. Let $x$ be a different point, and choose the number $
 *The integral.* The rule is exact for $h$, so $\int h \, d\mu = \sum w_k \, h(x_k) = \sum w_k \, f(x_k)$. Also $\int \pi_n^2 \, d\mu = \kappa_n^{-2}$. We integrate @eq:opol-hermite-remainder. The left side of @eq:opol-gauss-error, multiplied by $(2n)! \, \kappa_n^2$, lies between $m$ and $M$. By the intermediate value theorem (@thm:intermediate-value) it is a value of $f^{(2n)}$.
 :::
 
+::: lean thm:opol-gauss-error
+:::
+
 ::: example ex:opol-error-bound (The bound for five nodes)
 For the Legendre weight $\kappa_n = \sqrt{n + \frac12} \; \frac{(2n)!}{2^n n!^2}$. For $n = 5$ this gives $\kappa_5^2 = 341.09$. All derivatives of $f(x) = e^x$ lie between $e^{-1}$ and $e$ on $[-1, 1]$. So the integral minus the rule lies between
 $$ \frac{e^{-1}}{10! \; \kappa_5^2} = 2.97 \cdot 10^{-10} \qquad \text{and} \qquad \frac{e}{10! \; \kappa_5^2} = 2.20 \cdot 10^{-9} . $$
 The true value is $8.25 \cdot 10^{-10}$. For $n = 3$ the same formula gives the bounds $2.34 \cdot 10^{-5}$ and $1.73 \cdot 10^{-4}$, and the true value is $6.55 \cdot 10^{-5}$.
 :::
 
-::: corollary cor:opol-gauss-convergence (Convergence) {lean="none: rests on thm:opol-gauss"}
+::: corollary cor:opol-gauss-convergence (Convergence)
 Let the support of $\mu$ be contained in a bounded interval $[a, b]$, and let $f \colon [a, b] \to \mathbb{C}$ be continuous. Then the values of the Gauss rules with $n$ nodes converge to $\int f \, d\mu$ as $n \to \infty$.
 :::
 
 ::: proof
 It is enough to consider a real function $f$. Let $\varepsilon > 0$. By the theorem of Weierstrass (@thm:weierstrass-approximation) there is a polynomial $p$ with $|f - p| \le \varepsilon$ on $[a, b]$. Let $2n - 1 \ge \deg p$. Then the rule is exact for $p$. All nodes lie in $[a, b]$. The weights are positive with the sum $\mu(\mathbb{R})$, so
 $$ \Big| \int f \, d\mu - \sum_{k=1}^n w_k f(x_k) \Big| \le \int |f - p| \, d\mu + \sum_{k=1}^n w_k \, |p(x_k) - f(x_k)| \le 2 \varepsilon \, \mu(\mathbb{R}) . $$
+:::
+
+::: lean cor:opol-gauss-convergence
 :::
 
 The proof needs positive weights. Rules with $n$ equally spaced nodes and the weights $\int \ell_k \, dx$ have negative weights for large $n$, and they do not converge for all continuous functions. The bounded interval is important too. In @sec:opol-favard we shall see two different measures on $(0, \infty)$ that have the same Gauss rules. So these rules cannot converge to both integrals.

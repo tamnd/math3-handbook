@@ -21,7 +21,7 @@ By @lem:shfs-unit-local, $\eta(p) = \eta(p')$ implies that $p$ and $p'$ agree on
 
 ## Monos and epis
 
-::: theorem thm:shfs-epi (Monos and epis of sheaves) {lean="none: Mathlib has the second part as CategoryTheory.Sheaf.isLocallySurjective_iff_epi in the file Sites/LocallySurjective, and this chapter has no Lean ties"}
+::: theorem thm:shfs-epi (Monos and epis of sheaves) {lean="none: Mathlib has the two parts as CategoryTheory.Sheaf.Hom.mono_iff_presheaf_mono and CategoryTheory.Sheaf.isLocallySurjective_iff_epi, and this chapter has no Lean ties"}
 Let $\varphi \colon F \to G$ be a map of sheaves on a site $(\mathcal{C}, J)$.
 
 1. $\varphi$ is a mono in $\mathsf{Sh}(\mathcal{C}, J)$ if and only if $\varphi$ is injective at each stage.
