@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.76pt" height="194.14pt" viewBox="0 0 194.76 194.14">
 <!-- figure c24-ctrb-bounded from figs/C24/c24-ctrb-bounded.py, function bounded; fig:ctrb-bounded -->
-<metadata id="m3-figure">{"name": "c24-ctrb-bounded", "source": "figs/C24/c24-ctrb-bounded.py", "function": "bounded", "labels": ["fig:ctrb-bounded"], "sha256": "481744c50f98684332f96c33310024b6f4ca8370d2494f6bc67a8601092aca05", "alt": "Axes with x_1 across and x_2 up, both from -4.5 to 4.5. Four nested closed convex curves around the origin. The smallest one, for T = pi/2, is a small curved shape that is not round. The next one is the circle of radius 2, then a larger oval for T = 3 pi / 2, and the outer one is the circle of radius 4."}</metadata>
+<metadata id="m3-figure">{"name": "c24-ctrb-bounded", "source": "figs/C24/c24-ctrb-bounded.py", "function": "bounded", "labels": ["fig:ctrb-bounded"], "sha256": "dcf940dd4f3632ce34e31a5c62dac410c9ed192269b074fa41d033a626774007", "alt": "Axes with x_1 across and x_2 up, both from -4.5 to about 5. Four nested closed convex curves around the origin. The smallest one, for T = pi/2, is a small curved shape that is not round. The next one is the circle of radius 2, then a larger oval for T = 3 pi / 2, and the outer one is the circle of radius 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -43,7 +43,7 @@ assert abs(support(math.pi / 2, (-r, r)) - math.sqrt(2)) < 1e-6
 assert all(abs(support(T, (math.cos(a), math.sin(a))) - max(B[T] @ (math.cos(a), math.sin(a)))) < 2e-3
            for T in TS for a in (0.3, 1.9, 4.0))
 
-ALT = ("Axes with x_1 across and x_2 up, both from -4.5 to 4.5. Four nested closed convex curves around the origin. "
+ALT = ("Axes with x_1 across and x_2 up, both from -4.5 to about 5. Four nested closed convex curves around the origin. "
        "The smallest one, for T = pi/2, is a small curved shape that is not round. The next one is the circle of "
        "radius 2, then a larger oval for T = 3 pi / 2, and the outer one is the circle of radius 4.")
 
