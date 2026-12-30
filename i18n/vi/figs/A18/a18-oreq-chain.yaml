@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-oreq-chain.py in Vietnamese.
+alt:
+  a18-oreq-chain: "Bốn ô xếp thành một hàng, R a, R a b, R a b bình phương, R a b lập phương, tiếp theo là dấu ba chấm. Các mũi tên mang nhãn nhân với b đi từ mỗi ô sang ô kế tiếp. Dưới hàng có bốn đoạn thẳng dài dần, mang nhãn L 0 đến L 3: L n phủ n cộng 1 ô đầu tiên."

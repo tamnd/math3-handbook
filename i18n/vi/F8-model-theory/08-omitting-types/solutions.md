@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F8-model-theory/08-omitting-types/solutions.md
-source_hash: "c396f4d4"
+source_hash: "bbd09a7e"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:omty-vaught
 1. Đặt $\mathcal{L} = \{P_0, P_1, \dots\}$ với các quan hệ một ngôi và $T = \emptyset$. Với $X \subseteq \mathbb{N}$, xét cấu trúc có một phần tử $b$ và có $P_n = \{b\}$ khi và chỉ khi $n \in X$. Cấu trúc này thực hiện một kiểu chứa $P_n(x)$ khi và chỉ khi $n \in X$. Các kiểu này đôi một khác nhau, nên $\lvert S_1(T) \rvert \geq 2^{\aleph_0}$. Đẳng thức xảy ra, vì một kiểu là một tập công thức. Câu $\exists x \, P_0(x)$ đúng trong một số mô hình và sai trong các mô hình khác, nên $T$ không đầy đủ.
-2. Ở cận dưới. Một kiểu $p$ được thực hiện trong một mô hình $\mathfrak{N}$, và mô hình này vô hạn vì $T$ đầy đủ và có mô hình vô hạn. Vậy cấu trúc con sơ cấp đếm được là một mô hình vô hạn đếm được của $T$, và là một trong các $\mathfrak{M}_i$.
+2. Ở cận dưới. Một kiểu $p$ được thực hiện trong một mô hình $\mathfrak{N}$, và mô hình này vô hạn vì $T$ đầy đủ và có mô hình vô hạn. Vậy cấu trúc con sơ cấp đếm được là một mô hình vô hạn đếm được của $T$, và đẳng cấu với một trong các $\mathfrak{M}_i$.
 3. Định lý Morley cho phép $I(T, \aleph_0) = \aleph_1$. Nếu giả thuyết continuum không đúng, thì $\aleph_0 < \aleph_1 < 2^{\aleph_0}$, và giá trị này sẽ mâu thuẫn với giả thuyết Vaught.
 :::
 

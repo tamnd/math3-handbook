@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S16-euclidean-geometry/08-circle-theorems/exercises.md
-source_hash: "349256ba"
+source_hash: "e0df939f"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Các tiếp tuyến kẻ từ $P$ tiếp xúc với đường tròn tâm $O$ bá
 
 (a) Tính $PA$.
 
-(b) Nếu $\angle APB = 74^\circ$, tính $\angle AOB$.
+(b) Góc $\angle APB$ khoảng $74^\circ$. Tính $\angle AOB$, làm tròn đến độ.
 :::
 
 ::: exercise exr:cir-diameter-longest {level=2}

@@ -6,7 +6,7 @@ This section is for the readers of A3 Groups. The later chapters do not depend o
 
 ## Symmetries decide {#sec:npcr-link-permutation-groups link=A3}
 
-Two graphs on $n$ vertices are given. Is there a bijection of the vertices that maps edges to edges? The best algorithms do not try all $n!$ bijections, but compute with groups of permutations.
+Two graphs on $n$ vertices are given. Is there a bijection of the vertices that maps edges to edges and non-edges to non-edges? The best algorithms do not try all $n!$ bijections, but compute with groups of permutations.
 
 The *automorphisms* of a graph $X$, its isomorphisms onto itself, form a group $\operatorname{Aut}(X)$ that acts on the vertices (@def:act-action). This group can have $n!$ elements, but a short list of generators describes it. The algorithm of Schreier and Sims (@alg:alt-schreier-sims) then finds its order and tests membership in polynomial time.
 

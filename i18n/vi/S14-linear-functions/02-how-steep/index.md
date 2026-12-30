@@ -1,7 +1,7 @@
 ---
 title: "Dốc đến mức nào? Hệ số góc từ các tam giác đồng dạng"
 source: content/S14-linear-functions/02-how-steep/index.md
-source_hash: "c2002317"
+source_hash: "3ecdd238"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một cách so sánh công bằng là hỏi mỗi đường dốc lên cao bao n
 Chương này biến ý tưởng đó thành một con số cho mọi đường thẳng trong [[coordinate-plane|mặt phẳng tọa độ]]. Giữa hai điểm của một đường thẳng, ta đo độ dời dọc, tức là sự thay đổi độ cao, và độ dời ngang, tức là sự thay đổi theo chiều ngang. Thương của chúng là hệ số góc. Kết quả chính của chương là hệ số góc không phụ thuộc vào hai điểm mà ta chọn. Hai điểm bất kỳ của một đường thẳng cho cùng một hệ số góc. Phép chứng minh dùng các tam giác đồng dạng của S12. Với kết quả này, ta cũng giữ lời hứa của Chương 1: các điểm của một hàm số bậc nhất $y = mx + b$ nằm trên một đường thẳng, và hệ số góc của đường thẳng đó là $m$.
 
 ::: note {for=teachers}
-Chương này định nghĩa độ dời dọc và độ dời ngang giữa hai điểm là hiệu các tọa độ, nên chúng có thể âm, và định nghĩa hệ số góc là thương của chúng. Chương chứng minh bằng tam giác đồng dạng rằng hệ số góc như nhau với mọi cặp điểm trên một đường thẳng không thẳng đứng. Sau đó chương chứng minh rằng đồ thị của $y = mx + b$ là một đường thẳng có hệ số góc $m$. Các phép chứng minh dùng hai sự kiện từ S12: các góc đồng vị tạo bởi các đường thẳng song song thì bằng nhau, và các tam giác đồng dạng có các cạnh tỉ lệ. Chương cũng dùng dấu hiệu đồng dạng của hai tam giác vuông có các cạnh góc vuông tỉ lệ. Các lỗi hay gặp là đổi chỗ độ dời dọc và độ dời ngang, mất một dấu khi lấy các điểm theo thứ tự khác, và cho một đường thẳng đứng hệ số góc 0. Người học cũng đánh giá độ dốc bằng độ cao, như ở phần mở đầu, và nghĩ rằng một đường thẳng dài hơn thì dốc hơn.
+Chương này định nghĩa độ dời dọc và độ dời ngang giữa hai điểm là hiệu các tọa độ, nên chúng có thể âm, và định nghĩa hệ số góc là thương của chúng. Chương chứng minh bằng tam giác đồng dạng rằng hệ số góc như nhau với mọi cặp điểm trên một đường thẳng không thẳng đứng. Sau đó chương chứng minh rằng đồ thị của $y = mx + b$ là một đường thẳng có hệ số góc $m$. Các phép chứng minh dùng hai sự kiện từ S12: các góc đồng vị tạo bởi các đường thẳng song song thì bằng nhau, và các tam giác đồng dạng có các cạnh tỉ lệ. Để chỉ ra rằng hai tam giác hệ số góc đồng dạng, chương dùng dấu hiệu có hai cặp góc bằng nhau. Các lỗi hay gặp là đổi chỗ độ dời dọc và độ dời ngang, mất một dấu khi lấy các điểm theo thứ tự khác, và cho một đường thẳng đứng hệ số góc 0. Người học cũng đánh giá độ dốc bằng độ cao, như ở phần mở đầu, và nghĩ rằng một đường thẳng dài hơn thì dốc hơn.
 :::
 
 ## Mục tiêu

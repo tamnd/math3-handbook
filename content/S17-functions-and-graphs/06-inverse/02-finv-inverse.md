@@ -12,7 +12,7 @@ Let $f$ be a one-to-one function with the domain $A$ and the range $B$. The inve
 
 The number $x$ in the definition exists, because $y$ is in the range of $f$. It is unique, because $f$ is one-to-one. So $f^{-1}$ is a function. We read $f^{-1}$ as "$f$ inverse". The **inverse** of $f$ swaps the roles of inputs and outputs:
 $$ f^{-1}(y) = x \quad \text{exactly when} \quad f(x) = y, $$
-for $x$ in $A$ and $y$ in $B$. So the domain of $f^{-1}$ is the range of $f$, and the range of $f^{-1}$ is the domain of $f$. A function that is not one-to-one has no inverse: an output $y = f(x_1) = f(x_2)$ with $x_1 \ne x_2$ would need two values $f^{-1}(y)$.
+for $x$ in $A$ and $y$ in $B$. So the domain of $f^{-1}$ is the range of $f$, and the range of $f^{-1}$ is the domain of $f$. When we speak of inverses, we take the range of each function as its codomain. So $f$ has the codomain $B$, and $f^{-1}$ has the codomain $A$. A function that is not one-to-one has no inverse: an output $y = f(x_1) = f(x_2)$ with $x_1 \ne x_2$ would need two values $f^{-1}(y)$.
 
 For a function on a finite set, we reverse the arrows. @fig:finv-arrows shows a one-to-one function $f$ on $\{1, 2, 3, 4\}$ with $f(1) = 3$, $f(2) = 1$, $f(3) = 4$ and $f(4) = 2$. The reversed arrows give $f^{-1}(3) = 1$, $f^{-1}(1) = 2$, $f^{-1}(4) = 3$ and $f^{-1}(2) = 4$.
 

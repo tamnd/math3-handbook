@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S2-adding-and-subtracting/09-centimetres-and-metres/exercises.md
-source_hash: "172f9380"
+source_hash: "faf41fb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Tìm các câu vô lý và sửa lại. (a) Ngón tay của tớ dài 7 m. (b) C
 :::
 
 ::: exercise exr:len-shelf {level=3}
-Kim cao 124 cm. Bạn ấy đứng trên một cái hộp cao 35 cm. Tay bạn ấy với được cao hơn đầu 20 cm. Bạn ấy có với tới một cái kệ cách sàn 1 m 70 cm không?
+Kim cao 118 cm. Bạn ấy đứng trên một cái hộp cao 35 cm. Tay bạn ấy với được cao hơn đầu 20 cm. Bạn ấy có với tới một cái kệ cách sàn 1 m 70 cm không?
 :::
 
 ::: exercise exr:len-ribbon {level=3}

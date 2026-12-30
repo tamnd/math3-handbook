@@ -1,7 +1,7 @@
 ---
 title: "Một chu tuyến cho nghịch đảo của hàm gamma"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/07-gmfn-hankel.md
-source_hash: "c6d705ae"
+source_hash: "2d148806"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Môđun của thừa số mũ là $e^{\mu (1 - u^2)}$. Vậy hàm dưới dấu 
 
 Chu tuyến Hankel cũng có ích khi được mở ra thành một đường thẳng đứng. Việc này cần $\operatorname{Re} a > 1$, vì hàm mũ không giảm trên một đường thẳng đứng.
 
-::: proposition prop:gmfn-cauchy-beta (Tích phân beta Cauchy) {lean="none: Mathlib không có tích phân này"}
+::: proposition prop:gmfn-cauchy-beta (Tích phân beta Cauchy)
 Cho $a, b \in \mathbb{C}$ với $\operatorname{Re}(a + b) > 1$. Khi đó, với các lũy thừa chính,
 $$ \int_{-\infty}^{\infty} (1 + it)^{-a} (1 - it)^{-b} \, dt = \pi \, 2^{2-a-b} \, \frac{\Gamma(a + b - 1)}{\Gamma(a) \, \Gamma(b)} , $$ {#eq:gmfn-cauchy-beta}
 và tích phân hội tụ tuyệt đối. Nếu $a$ hoặc $b$ thuộc $\{0, -1, -2, \dots\}$, thì vế phải bằng 0.
@@ -81,6 +81,9 @@ $$ \Gamma(b) \, J = \int_{-\infty}^{\infty} (1 + it)^{-a} \int_0^\infty e^{-s(1 
 $$ \frac{2\pi}{\Gamma(a)} \int_0^\infty s^{a + b - 2} e^{-2s} \, ds = \frac{2\pi}{\Gamma(a)} \, 2^{1-a-b} \, \Gamma(a + b - 1) . $$
 
 *Trường hợp tổng quát.* Theo cận ở đầu chứng minh và @lem:gmfn-parameter, cả hai vế của @eq:gmfn-cauchy-beta chỉnh hình theo $a$ với $b$ cố định, và theo $b$ với $a$ cố định, trên nửa mặt phẳng $\operatorname{Re}(a + b) > 1$. Trước hết cố định $b$ với $\operatorname{Re} b > 0$. Hai vế trùng nhau với $\operatorname{Re} a > 1$, nên theo @thm:cif-identity chúng trùng nhau với $\operatorname{Re} a > 1 - \operatorname{Re} b$. Bây giờ cố định một $a \in \mathbb{C}$ bất kỳ. Hai vế trùng nhau với mọi $b$ thỏa mãn $\operatorname{Re} b > \max(0, 1 - \operatorname{Re} a)$, nên chúng trùng nhau với $\operatorname{Re} b > 1 - \operatorname{Re} a$.
+:::
+
+::: lean prop:gmfn-cauchy-beta
 :::
 
 ::: example ex:gmfn-cauchy-numbers (Hai phép thử)

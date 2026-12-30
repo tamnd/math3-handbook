@@ -1,0 +1,8 @@
+# The labels of figs/A18/a18-weya-dixmier.py in Vietnamese.
+'true': 'đúng'
+'false': 'sai'
+'open': 'còn mở'
+'open (a preprint': 'còn mở (một bản thảo'
+'claims a proof)': 'khẳng định có chứng minh)'
+alt:
+  a18-weya-dixmier: "Hai hàng, mỗi hàng bốn hộp. Hàng trên chứa DC 1 đến DC 4, hàng dưới chứa JC 1 đến JC 4. Từ mỗi DC n, một mũi tên đi thẳng xuống JC n. Hai mũi tên xiên đi lên phía trái, từ JC 2 tới DC 1 và từ JC 4 tới DC 2. Hộp JC 1 có khung dày và chữ đúng. Các hộp JC 3, JC 4, DC 3 và DC 4 màu xám với khung nét đứt và chữ sai. Các hộp JC 2, DC 1 và DC 2 có khung màu và chữ còn mở, vào ngày 2026-12-29. Hộp DC 1 còn ghi rằng một bản thảo khẳng định có chứng minh."

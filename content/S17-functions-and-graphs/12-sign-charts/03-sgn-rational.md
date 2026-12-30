@@ -74,7 +74,7 @@ Solve $\frac{x^2 - 1}{x - 1} > 0$.
 The domain is $x \ne 1$. For $x \ne 1$ we have $\frac{x^2 - 1}{x - 1} = \frac{(x - 1)(x + 1)}{x - 1} = x + 1$. So the inequality says $x + 1 > 0$ and $x \ne 1$. The solution set is $(-1, 1) \cup (1, \infty)$. Chapter 11 shows that the graph of $\frac{x^2 - 1}{x - 1}$ is the line $y = x + 1$ with a hole at the point $(1, 2)$.
 :::
 
-When a denominator has no zero at all, it has a constant sign, and we may multiply by it. For example, $x^2 + 1 > 0$ for every $x$. So $\frac{x}{x^2 + 1} \le \frac{1}{2}$ has the same solutions as $2x \le x^2 + 1$, that is, $(x - 1)^2 \ge 0$. Every real number is a solution.
+When a denominator has no zero at all, it has a constant sign, and we may multiply by it. If this sign is negative, the inequality turns. For example, $x^2 + 1 > 0$ for every $x$. So $\frac{x}{x^2 + 1} \le \frac{1}{2}$ has the same solutions as $2x \le x^2 + 1$, that is, $(x - 1)^2 \ge 0$. Every real number is a solution.
 
 ::: example ex:sgn-rat-non (Non-example: a square root)
 The inequality $\frac{\sqrt{x}}{x - 4} > 0$ is not a rational inequality, since $\sqrt{x}$ is not a polynomial. We cannot use the method of this section directly. But the sign rules still help. For $x > 0$ the number $\sqrt{x}$ is positive, so the quotient has the sign of $x - 4$. At $x = 0$ the quotient is 0, and for $x < 0$ it has no value. So the solution set is $(4, \infty)$. Section 4 treats square roots.

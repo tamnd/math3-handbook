@@ -6,7 +6,7 @@ title: Strong uniqueness
 
 Uniqueness says that each $q \ne p$ in $V$ is worse than the best approximation $p$. How much worse? In a Euclidean space the square of the distance grows like $|p - q|^2$, so near the best point the distance itself grows slowly. For the maximum norm and Haar spaces it grows at once, at least like a multiple of $\lVert p - q \rVert$. This property is called **strong uniqueness**.
 
-::: theorem thm:chba-strong (Strong uniqueness) {lean="none: Mathlib has no theorem on best uniform approximation; the proof comes with the Lean file of the volume"}
+::: theorem thm:chba-strong (Strong uniqueness)
 Let $V \subseteq C(K)$ be a Haar space, let $f \in C(K)$, and let $p$ be its best approximation in $V$. Then there is a number $\gamma > 0$, which depends on $f$, with
 $$ \lVert f - q \rVert \ge \lVert f - p \rVert + \gamma \, \lVert p - q \rVert \qquad \text{for all } q \in V . $$ {#eq:chba-strong}
 :::
@@ -19,6 +19,9 @@ $$ \lVert f - q \rVert \ge \sigma_i \, (f - q)(x_i) = \sigma_i \, e(x_i) + \sigm
 We take the largest right side. It is $d + M(p - q) \ge d + \gamma \lVert p - q \rVert$.
 :::
 
+::: lean thm:chba-strong
+:::
+
 ::: example ex:chba-gamma (The number $\gamma$ for $x^2$ and lines)
 On $[-1, 1]$ the best line for $x^2$ is $p = \frac12$, with the error $x^2 - \frac12$ and the alternation $-1$, $0$, $1$. For $v = \alpha + \beta x$ we have $\lVert v \rVert = |\alpha| + |\beta|$ and
 $$ M(v) = \max(\alpha - \beta, \; -\alpha, \; \alpha + \beta) = \max( \alpha + |\beta|, \; -\alpha ) . $$
@@ -29,7 +32,7 @@ Let $\lVert v \rVert = 1$. If $\alpha \ge 0$, then $M(v) = 1$. If $\alpha < 0$, 
 
 For a Haar space $V$ let $Pf$ be the best approximation of $f$. The map $P \colon C(K) \to V$ is well defined by @thm:chba-haar.
 
-::: corollary cor:chba-freud (The best approximation depends continuously on the function) {lean="none: Mathlib has no theorem on best uniform approximation; the proof comes with the Lean file of the volume"}
+::: corollary cor:chba-freud (The best approximation depends continuously on the function)
 Let $V$ be a Haar space and $f \in C(K)$, and let $\gamma$ be a number as in @thm:chba-strong for this $f$. Then
 $$ \lVert Pf - Pg \rVert \le \frac{2}{\gamma} \, \lVert f - g \rVert \qquad \text{for all } g \in C(K) . $$
 :::
@@ -37,6 +40,9 @@ $$ \lVert Pf - Pg \rVert \le \frac{2}{\gamma} \, \lVert f - g \rVert \qquad \tex
 ::: proof
 We use @eq:chba-strong for $q = Pg$, and then that $Pg$ is at least as close to $g$ as $Pf$:
 $$ \begin{aligned} \gamma \, \lVert Pf - Pg \rVert &\le \lVert f - Pg \rVert - \lVert f - Pf \rVert \le \lVert f - g \rVert + \lVert g - Pg \rVert - \lVert f - Pf \rVert \\ &\le \lVert f - g \rVert + \lVert g - Pf \rVert - \lVert f - Pf \rVert \le 2 \, \lVert f - g \rVert . \end{aligned} $$
+:::
+
+::: lean cor:chba-freud
 :::
 
 So a small error in the values of $f$, for example by rounding, moves the best approximation only a little. The constant belongs to $f$ and not to $g$.

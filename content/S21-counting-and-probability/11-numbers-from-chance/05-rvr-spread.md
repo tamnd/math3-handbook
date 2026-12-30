@@ -10,7 +10,7 @@ The distributions of the wins in the games A, B and C. The dashed line marks the
 
 ## Variance and standard deviation
 
-The distance of a value from the mean is $X - E(X)$. Its mean is $E(X) - E(X) = 0$, by @prop:rvr-linear, because the positive and the negative distances cancel. So we square the distances first.
+The difference between a value and the mean is $X - E(X)$. Its mean is $E(X) - E(X) = 0$, by @prop:rvr-linear, because the positive and the negative differences cancel. So we square the differences first.
 
 ::: definition def:rvr-variance (Variance and standard deviation) {lean="none: the school form of ProbabilityTheory.variance for a random variable with finitely many values"}
 Let $X$ be a random variable with the expected value $E(X)$. The **variance** of $X$ is the mean of the squared distance from $E(X)$:
@@ -21,7 +21,7 @@ The **standard deviation** of $X$ is $\sigma = \sqrt{\operatorname{Var}(X)}$.
 The variance is at least 0, because it is a mean of squares. It is 0 only when $X$ is equal to $E(X)$ with the probability 1. The standard deviation has the same unit as $X$: if $X$ is a length in metres, then $\operatorname{Var}(X)$ is in square metres and $\sigma$ in metres. Roughly, $\sigma$ is a typical distance of $X$ from its mean.
 
 ::: example ex:rvr-three-games (The three games)
-In game A the win is always 2, so $\operatorname{Var}(A) = 0$ and $\sigma = 0$. In game B the distance from 2 is $-2$ or 2, and its square is always 4, so $\operatorname{Var}(B) = 4$ and $\sigma = 2$. In game C the squared distance is $(0 - 2)^2 = 4$ with the probability $\frac{9}{10}$ and $(20 - 2)^2 = 324$ with the probability $\frac{1}{10}$. So
+In game A the win is always 2, so $\operatorname{Var}(A) = 0$ and $\sigma = 0$. In game B the difference $B - 2$ is $-2$ or 2, and its square is always 4, so $\operatorname{Var}(B) = 4$ and $\sigma = 2$. In game C the squared distance is $(0 - 2)^2 = 4$ with the probability $\frac{9}{10}$ and $(20 - 2)^2 = 324$ with the probability $\frac{1}{10}$. So
 $$ \operatorname{Var}(C) = 4 \cdot \frac{9}{10} + 324 \cdot \frac{1}{10} = 3.6 + 32.4 = 36, $$
 and $\sigma = 6$.
 :::

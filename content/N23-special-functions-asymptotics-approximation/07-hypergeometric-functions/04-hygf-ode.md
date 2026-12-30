@@ -6,7 +6,7 @@ title: The differential equation and the neighbors
 
 The quotient of neighboring coefficients is a rational function of $n$. For the function this means a linear differential equation with polynomial coefficients. The operator $\theta = z \frac{d}{dz}$ makes this visible, because $\theta z^n = n z^n$.
 
-::: proposition prop:hygf-ode (The hypergeometric equation) {lean="none: Mathlib has no differential equation for the hypergeometric function"}
+::: proposition prop:hygf-ode (The hypergeometric equation)
 Consider the equation
 $$ z (1 - z) \, w'' + \big( c - (a + b + 1) z \big) \, w' - ab \, w = 0 . $$ {#eq:hygf-ode}
 
@@ -32,6 +32,9 @@ This is again @eq:hygf-ode-theta, with $a - c + 1$, $b - c + 1$ and $2 - c$ in p
 Let $c \notin \mathbb{Z}$, and suppose that $z^{1-c} F(a - c + 1, b - c + 1; 2 - c; z) = \lambda F(a, b; c; z)$ on $D$. Both hypergeometric functions are 1 at 0. So near 0 the function $z^{1-c}$ is equal to a function that is holomorphic at 0. But the limits of $z^{1-c}$ from above and from below at a point of $(-\infty, 0)$ differ by the factor $e^{2 \pi i (1 - c)} \ne 1$. This is a contradiction. So the two solutions are independent, and they form a basis.
 :::
 
+::: lean prop:hygf-ode
+:::
+
 If $c = 1$, the two solutions are equal. The second solution then contains $\ln z$, by the method of @sec:frob-method. If $c$ is another integer, one of the two functions is not defined, and in general a logarithm appears again.
 
 The points 0, 1 and $\infty$ are the singular points of the equation. The substitutions $z \to 1 - z$ and $z \to \frac1z$ permute them. The table shows how the solutions behave there. The entries for 1 and $\infty$ come from the next section.
@@ -50,7 +53,7 @@ Let $a = b = \frac12$ and $c = \frac32$. One solution is $F(\frac12, \frac12; \f
 
 Gauss called two functions $F$ contiguous if one parameter differs by 1 and the others are equal. We write only the parameter that changes: $F$ is $F(a, b; c; z)$, and $F(a + 1)$ is $F(a + 1, b; c; z)$. A **contiguous relation** is a linear relation between $F$ and two of its six neighbors, with coefficients that are rational functions of $a$, $b$, $c$ and $z$. Each choice of two neighbors gives a relation, so there are 15 of them. We prove three.
 
-::: proposition prop:hygf-contiguous (Three contiguous relations) {lean="none: Mathlib has no contiguous relations"}
+::: proposition prop:hygf-contiguous (Three contiguous relations)
 Let $c \notin \{0, -1, -2, \dots\}$ and $z \in \mathbb{C} \setminus [1, \infty)$. Then
 $$ (c - a) \, F(a - 1) + \big( 2a - c + (b - a) z \big) \, F + a (z - 1) \, F(a + 1) = 0 , $$ {#eq:hygf-contiguous-a}
 $$ (b - a) \, F + a \, F(a + 1) - b \, F(b + 1) = 0 . $$ {#eq:hygf-contiguous-ab}
@@ -72,6 +75,9 @@ $$ (n + 1) u_{n+1} - n u_n + (c - a - b) u_n = u_n \, \frac{(c - a)(c - b)}{c + 
 and $\frac{c \, u_n}{c + n}$ is the coefficient of $z^n$ in $F(c + 1)$.
 
 *The relations.* We subtract $(1 - z)$ times the first formula from the third one and get @eq:hygf-contiguous-a. The difference of the first formula and the same formula for $b$ is @eq:hygf-contiguous-ab. We subtract $(1 - z)$ times the second formula from the fourth one and multiply by $c$. This is @eq:hygf-contiguous-c.
+:::
+
+::: lean prop:hygf-contiguous
 :::
 
 The relation @eq:hygf-contiguous-c at $z = 1$ is the step @eq:hygf-gauss-step in the proof of Gauss's theorem. In @eq:hygf-neighbors we also see why any three functions whose parameters differ by integers have a linear relation. Each of them is a combination of $F$ and $\theta F$, and three vectors in a space of dimension 2 are dependent.

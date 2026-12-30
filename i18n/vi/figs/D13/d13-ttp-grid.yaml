@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ttp-grid.py in Vietnamese.
+alt:
+  d13-ttp-grid: "Một lưới 4 nhân 4 ô. Các cột được đánh số i = 0 đến 3 từ trái sang phải và các hàng j = 0 đến 3 từ dưới lên trên. Hàng 0 chứa 2 tại i = 1, 3 tại i = 2 và 1 tại i = 3; ô tại i = 0 trống. Hàng 1 chứa 2 tại i = 0 và 4 tại i = 1. Hàng 2 chứa 3 tại i = 0, và hàng 3 chứa 1 tại i = 0. Các ô khác trống. Tổng các số là 16."

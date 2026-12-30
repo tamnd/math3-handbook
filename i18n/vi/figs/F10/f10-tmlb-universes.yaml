@@ -1,0 +1,18 @@
+# The labels of figs/F10/f10-tmlb-universes.py in Vietnamese. The Lean names stay.
+'site': 'site'
+'objects in': 'vật trong'
+'morphisms in': 'cấu xạ trong'
+'values in': 'giá trị trong'
+'\texttt{HasSheafify}': '\texttt{HasSheafify}'
+'small site': 'site nhỏ'
+'\texttt{Type} $u$': '\texttt{Type} $u$'
+'found': 'tìm thấy'
+'any site': 'site bất kỳ'
+'\texttt{Type} $v$': '\texttt{Type} $v$'
+'\texttt{Type} $\max(u, v)$': '\texttt{Type} $\max(u, v)$'
+'large site': 'site lớn'
+'\texttt{Type} $u+1$': '\texttt{Type} $u+1$'
+'not found': 'không tìm thấy'
+'repair: \texttt{EssentiallySmall.\{u\}}': 'sửa: \texttt{EssentiallySmall.\{u\}}'
+alt:
+  f10-tmlb-universes: "Một bảng có bốn hàng và năm cột: site, vật trong, cấu xạ trong, giá trị trong, và HasSheafify. Site nhỏ: u, u, Type u, tìm thấy. Site bất kỳ: u, v, Type max của u và v, tìm thấy. Site lớn: u cộng 1, u, Type u cộng 1, tìm thấy. Site lớn với giá trị trong Type u: không tìm thấy, vẽ bằng màu nhấn, với ghi chú rằng một site nhỏ cốt yếu sửa được điều này."

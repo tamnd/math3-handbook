@@ -8936,6 +8936,72 @@
   home: A14/04-priestley-duality/08-prd-spectral
   prerequisites: [priestley-space]
   mathlib: SpectralSpace
+# A14 Lattices and Universal Algebra, Chapter 5: ordered groups and Hölder's theorem.
+- id: partially-ordered-group
+  term:
+    en: partially ordered group
+    vi: nhóm sắp thứ tự bộ phận
+  forms:
+    en: [partially ordered groups]
+    vi: [các nhóm sắp thứ tự bộ phận]
+  home: A14/05-ordered-groups-holder/02-ogh-po-groups
+  prerequisites: [group, partial-order]
+- id: positive-cone
+  term:
+    en: positive cone
+    vi: nón dương
+  forms:
+    en: [positive cones]
+    vi: [các nón dương]
+  home: A14/05-ordered-groups-holder/02-ogh-po-groups
+  prerequisites: [partially-ordered-group]
+- id: ordered-group
+  term:
+    en: ordered group
+    vi: nhóm sắp thứ tự
+  forms:
+    en: [ordered groups, totally ordered group, totally ordered groups]
+    vi: [các nhóm sắp thứ tự, nhóm sắp thứ tự toàn phần, các nhóm sắp thứ tự toàn phần]
+  home: A14/05-ordered-groups-holder/02-ogh-po-groups
+  prerequisites: [partially-ordered-group, total-order]
+- id: lattice-ordered-group
+  term:
+    en: lattice-ordered group
+    vi: nhóm sắp thứ tự dàn
+  forms:
+    en: [lattice-ordered groups, l-group, l-groups]
+    vi: [các nhóm sắp thứ tự dàn, l-nhóm, các l-nhóm]
+  home: A14/05-ordered-groups-holder/03-ogh-l-groups
+  prerequisites: [partially-ordered-group, lattice-order]
+- id: archimedean-ordered-group
+  term:
+    en: Archimedean ordered group
+    vi: nhóm sắp thứ tự Archimedes
+  forms:
+    en: [Archimedean ordered groups, Archimedean group, Archimedean groups]
+    vi: [các nhóm sắp thứ tự Archimedes, nhóm Archimedes, các nhóm Archimedes]
+  home: A14/05-ordered-groups-holder/04-ogh-archimedean
+  prerequisites: [ordered-group, archimedean-property]
+  mathlib: MulArchimedean
+- id: holder-theorem
+  term:
+    en: Hölder's theorem
+    vi: định lý Hölder
+  forms:
+    en: [theorem of Hölder]
+    vi: [định lý của Hölder]
+  home: A14/05-ordered-groups-holder/05-ogh-holder
+  prerequisites: [archimedean-ordered-group, complete-ordered-field]
+  mathlib: Archimedean.exists_orderAddMonoidHom_real_injective
+- id: convex-subgroup
+  term:
+    en: convex subgroup
+    vi: nhóm con lồi
+  forms:
+    en: [convex subgroups]
+    vi: [các nhóm con lồi]
+  home: A14/05-ordered-groups-holder/06-ogh-convex
+  prerequisites: [ordered-group, subgroup]
 - id: semiregular-action
   term:
     en: semiregular action
@@ -9818,6 +9884,156 @@
     vi: [các nhóm tựa mảnh]
   home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [characteristic-two-type-group]
+- id: higher-weyl-algebra
+  term:
+    en: Weyl algebra in n variables
+    vi: đại số Weyl n biến
+  forms:
+    en: [Weyl algebras in n variables]
+  home: A18/01-weyl-algebra/02-weya-basis
+  prerequisites: [weyl-algebra, polynomial-ring, commutator]
+- id: filtered-ring
+  term:
+    en: filtered ring
+    vi: vành lọc
+  forms:
+    en: [filtered rings]
+    vi: [các vành lọc]
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [ring]
+- id: symbol-of-operator
+  term:
+    en: symbol of a differential operator
+    vi: ký hiệu của toán tử vi phân
+  forms:
+    en: [symbol, symbols]
+    vi: [ký hiệu]
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [filtered-ring, higher-weyl-algebra]
+- id: bernstein-filtration
+  term:
+    en: Bernstein filtration
+    vi: lọc Bernstein
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [filtered-ring, higher-weyl-algebra]
+- id: differential-operator-ring
+  term:
+    en: ring of differential operators
+    vi: vành các toán tử vi phân
+  forms:
+    en: [rings of differential operators, differential operator, differential operators]
+    vi: [toán tử vi phân]
+  home: A18/01-weyl-algebra/06-weya-operators
+  prerequisites: [higher-weyl-algebra, polynomial-ring, commutator]
+- id: stafford-theorem
+  term:
+    en: Stafford's theorem
+    vi: định lý Stafford
+  home: A18/01-weyl-algebra/07-weya-left-ideals
+  prerequisites: [higher-weyl-algebra]
+- id: dixmier-conjecture
+  term:
+    en: Dixmier conjecture
+    vi: giả thuyết Dixmier
+  forms:
+    en: [conjecture of Dixmier, problem of Dixmier]
+  home: A18/01-weyl-algebra/08-weya-dixmier
+  prerequisites: [higher-weyl-algebra, simple-ring]
+- id: jacobian-conjecture
+  term:
+    en: Jacobian conjecture
+    vi: giả thuyết Jacobi
+  home: A18/01-weyl-algebra/08-weya-dixmier
+  prerequisites: [jacobian-determinant, polynomial-ring]
+- id: ore-condition
+  term:
+    en: Ore condition
+    vi: điều kiện Ore
+  forms:
+    en: [left Ore condition, right Ore condition, condition of Ore]
+    vi: [điều kiện Ore trái, điều kiện Ore phải]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [multiplicative-set, ring]
+- id: left-denominator-set
+  term:
+    en: left denominator set
+    vi: tập mẫu số trái
+  forms:
+    en: [left denominator sets, denominator set, denominator sets]
+    vi: [tập mẫu số]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [ore-condition, multiplicative-set]
+- id: ring-of-left-fractions
+  term:
+    en: ring of left fractions
+    vi: vành các thương trái
+  forms:
+    en: [rings of left fractions]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [left-denominator-set, ring-of-fractions]
+- id: ore-domain
+  term:
+    en: Ore domain
+    vi: miền Ore
+  forms:
+    en: [Ore domains, left Ore domain, left Ore domains, right Ore domain, right Ore domains]
+    vi: [miền Ore trái, miền Ore phải]
+  home: A18/02-rings-of-fractions/04-oreq-ore-domains
+  prerequisites: [ore-condition, domain]
+- id: division-ring-of-fractions
+  term:
+    en: division ring of fractions
+    vi: vành chia các thương
+  forms:
+    en: [division rings of fractions, left division ring of fractions, division ring of left fractions]
+  home: A18/02-rings-of-fractions/04-oreq-ore-domains
+  prerequisites: [ore-domain, division-ring, field-of-fractions]
+- id: noncommutative-prime-ideal
+  term:
+    en: prime ideal of a noncommutative ring
+    vi: iđêan nguyên tố của vành không giao hoán
+  forms:
+    en: [prime ideal of a ring, prime ideals of a ring, prime ideals of a noncommutative ring]
+  home: A18/03-prime-semiprime-rings/02-prsr-prime-ideals
+  prerequisites: [prime-ideal, ideal, ring]
+- id: prime-ring
+  term:
+    en: prime ring
+    vi: vành nguyên tố
+  forms:
+    en: [prime rings]
+  home: A18/03-prime-semiprime-rings/02-prsr-prime-ideals
+  prerequisites: [noncommutative-prime-ideal, integral-domain]
+- id: semiprime-ring
+  term:
+    en: semiprime ring
+    vi: vành nửa nguyên tố
+  forms:
+    en: [semiprime rings]
+  home: A18/03-prime-semiprime-rings/03-prsr-prime-radical
+  prerequisites: [prime-ring, nilpotent-ideal]
+- id: m-system
+  term:
+    en: m-system
+    vi: m-hệ
+  forms:
+    en: [m-systems]
+  home: A18/03-prime-semiprime-rings/03-prsr-prime-radical
+  prerequisites: [noncommutative-prime-ideal, multiplicative-set]
+- id: prime-radical
+  term:
+    en: prime radical
+    vi: căn nguyên tố
+  forms:
+    en: [prime radicals, lower nilradical, Baer radical]
+  home: A18/03-prime-semiprime-rings/03-prsr-prime-radical
+  prerequisites: [noncommutative-prime-ideal, semiprime-ring, m-system, nil-ideal]
+- id: levitzki-theorem
+  term:
+    en: Levitzki's theorem
+    vi: định lý Levitzki
+  home: A18/03-prime-semiprime-rings/05-prsr-levitzki
+  prerequisites: [prime-radical, nil-ideal, nilpotent-ideal, noetherian-ring]
 # A20 Kac-Moody Algebras, Chapter 1: generalized Cartan matrices.
 # generalized-cartan-matrix generalizes cartan-matrix (A9): each Cartan matrix of A9, transposed, is a generalized Cartan matrix of finite type.
 - id: generalized-cartan-matrix
@@ -9957,3 +10173,195 @@
     vi: [các toán tử lũy linh địa phương, lũy linh địa phương]
   home: A20/02-kac-moody-by-generators/06-kmal-serre
   prerequisites: [nilpotent-operator]
+# A20 Kac-Moody Algebras, Chapter 3: the invariant bilinear form.
+# standard-invariant-form generalizes killing-form (A9): for sl_n the Killing form is 2n times the standard form; the schema has no generalizes field, so killing-form is a prerequisite.
+- id: standard-invariant-form
+  term:
+    en: standard invariant form
+    vi: dạng bất biến chuẩn
+  forms:
+    en: [standard invariant forms]
+    vi: [các dạng bất biến chuẩn]
+  home: A20/03-kac-moody-invariant-form/03-ivbf-form
+  prerequisites: [invariant-bilinear-form, symmetrizable-matrix, kac-moody-algebra, killing-form]
+- id: null-root
+  term:
+    en: null root
+    vi: nghiệm ảo cơ sở
+  forms:
+    en: [null roots]
+    vi: [các nghiệm ảo cơ sở]
+  home: A20/03-kac-moody-invariant-form/05-ivbf-affine
+  prerequisites: [affine-cartan-matrix, affine-marks, kac-moody-algebra]
+- id: canonical-central-element
+  term:
+    en: canonical central element
+    vi: phần tử tâm chính tắc
+  forms:
+    en: [canonical central elements]
+    vi: [các phần tử tâm chính tắc]
+  home: A20/03-kac-moody-invariant-form/05-ivbf-affine
+  prerequisites: [affine-cartan-matrix, affine-marks, center-of-lie-algebra]
+- id: normalized-invariant-form
+  term:
+    en: normalized invariant form
+    vi: dạng bất biến chuẩn hóa
+  forms:
+    en: [normalized invariant forms, normalized form, normalized forms]
+    vi: [các dạng bất biến chuẩn hóa]
+  home: A20/03-kac-moody-invariant-form/05-ivbf-affine
+  prerequisites: [standard-invariant-form, null-root, canonical-central-element]
+# kac-moody-weyl-vector generalizes weyl-vector (A9): for a matrix of finite type the Weyl vector is half the sum of the positive roots; the schema has no generalizes field, so weyl-vector is a prerequisite.
+- id: kac-moody-weyl-vector
+  term:
+    en: Weyl vector of a Kac-Moody algebra
+    vi: vectơ Weyl của đại số Kac-Moody
+  forms:
+    en: [Weyl vector of the Kac-Moody algebra, Weyl vectors of Kac-Moody algebras]
+    vi: [các vectơ Weyl của đại số Kac-Moody]
+  home: A20/03-kac-moody-invariant-form/06-ivbf-casimir
+  prerequisites: [kac-moody-algebra, weyl-vector]
+- id: restricted-module-kac-moody
+  term:
+    en: restricted module
+    vi: môđun hạn chế
+  forms:
+    en: [restricted modules]
+    vi: [các môđun hạn chế]
+  home: A20/03-kac-moody-invariant-form/06-ivbf-casimir
+  prerequisites: [kac-moody-algebra, lie-module, root-space]
+# kac-moody-casimir-operator generalizes casimir-element (A9): for finite type it is the Casimir element of the standard form; the schema has no generalizes field, so casimir-element is a prerequisite.
+- id: kac-moody-casimir-operator
+  term:
+    en: Casimir operator of a Kac-Moody algebra
+    vi: toán tử Casimir của đại số Kac-Moody
+  forms:
+    en: [Casimir operator of the Kac-Moody algebra, Casimir operators of Kac-Moody algebras]
+    vi: [các toán tử Casimir của đại số Kac-Moody]
+  home: A20/03-kac-moody-invariant-form/06-ivbf-casimir
+  prerequisites: [standard-invariant-form, kac-moody-weyl-vector, restricted-module-kac-moody, casimir-element, universal-enveloping-algebra, dual-basis]
+- id: kac-moody-weyl-group
+  term:
+    en: Weyl group of the Kac-Moody algebra
+    vi: nhóm Weyl của đại số Kac-Moody
+  forms:
+    en: [Weyl group of the Kac-Moody algebra, Weyl groups of Kac-Moody algebras]
+    vi: [nhóm Weyl của đại số Kac-Moody, các nhóm Weyl của đại số Kac-Moody]
+  home: A20/04-real-imaginary-roots/02-rirt-weyl
+  prerequisites: [weyl-group, kac-moody-algebra, simple-reflection]
+- id: real-root
+  term:
+    en: real root
+    vi: nghiệm thực
+  forms:
+    en: [real roots]
+    vi: [các nghiệm thực]
+  home: A20/04-real-imaginary-roots/02-rirt-weyl
+  prerequisites: [kac-moody-weyl-group, simple-root]
+- id: imaginary-root
+  term:
+    en: imaginary root
+    vi: nghiệm ảo
+  forms:
+    en: [imaginary roots]
+    vi: [các nghiệm ảo]
+  home: A20/04-real-imaginary-roots/02-rirt-weyl
+  prerequisites: [real-root]
+- id: tits-cone
+  term:
+    en: Tits cone
+    vi: nón Tits
+  forms:
+    en: [Tits cones]
+    vi: [các nón Tits]
+  home: A20/04-real-imaginary-roots/04-rirt-tits
+  prerequisites: [kac-moody-weyl-group, weyl-chamber]
+- id: affine-root-system
+  term:
+    en: affine root system
+    vi: hệ nghiệm afin
+  forms:
+    en: [affine root systems]
+    vi: [các hệ nghiệm afin]
+  home: A20/04-real-imaginary-roots/07-rirt-affine-real
+  prerequisites: [real-root, affine-cartan-matrix]
+- id: affine-weyl-group
+  term:
+    en: affine Weyl group
+    vi: nhóm Weyl afin
+  forms:
+    en: [affine Weyl groups]
+    vi: [các nhóm Weyl afin]
+  home: A20/04-real-imaginary-roots/08-rirt-affine-weyl
+  prerequisites: [kac-moody-weyl-group, affine-cartan-matrix]
+- id: affine-weyl-alcove
+  term:
+    en: alcove
+    vi: hốc
+  forms:
+    en: [alcoves]
+    vi: [các hốc]
+  home: A20/04-real-imaginary-roots/08-rirt-affine-weyl
+  prerequisites: [affine-weyl-group]
+- id: essential-submodule
+  term:
+    en: essential submodule
+    vi: môđun con cốt yếu
+  forms:
+    en: [essential submodules, essential left ideal, essential left ideals]
+  home: A18/04-goldie-theorem/02-gold-essential
+  prerequisites: [submodule]
+- id: uniform-module
+  term:
+    en: uniform module
+    vi: môđun đều
+  forms:
+    en: [uniform modules, uniform]
+  home: A18/04-goldie-theorem/02-gold-essential
+  prerequisites: [submodule, essential-submodule]
+- id: uniform-dimension
+  term:
+    en: uniform dimension
+    vi: chiều đều
+  forms:
+    en: [uniform dimensions, Goldie dimension]
+  home: A18/04-goldie-theorem/03-gold-uniform-dimension
+  prerequisites: [uniform-module, essential-submodule, module-direct-sum]
+- id: left-annihilator
+  term:
+    en: left annihilator of a set
+    vi: linh hóa tử trái của một tập
+  forms:
+    en: [left annihilator, left annihilators, left annihilators of sets]
+  home: A18/04-goldie-theorem/04-gold-annihilators
+  prerequisites: [submodule]
+- id: goldie-ring
+  term:
+    en: Goldie ring
+    vi: vành Goldie
+  forms:
+    en: [Goldie rings, left Goldie, left Goldie ring, left Goldie rings, right Goldie, right Goldie ring]
+  home: A18/04-goldie-theorem/04-gold-annihilators
+  prerequisites: [uniform-dimension, left-annihilator]
+- id: singular-ideal
+  term:
+    en: singular ideal
+    vi: iđêan suy biến
+  forms:
+    en: [singular ideals, left singular ideal, left singular ideals]
+  home: A18/04-goldie-theorem/04-gold-annihilators
+  prerequisites: [essential-submodule, left-annihilator]
+- id: goldie-theorem
+  term:
+    en: Goldie's theorem
+    vi: định lý Goldie
+  home: A18/04-goldie-theorem/06-gold-goldie
+  prerequisites: [goldie-ring, semiprime-ring, ring-of-left-fractions, semisimple-ring]
+- id: goldie-rank
+  term:
+    en: Goldie rank
+    vi: hạng Goldie
+  forms:
+    en: [Goldie ranks]
+  home: A18/04-goldie-theorem/07-gold-rank
+  prerequisites: [goldie-theorem, uniform-dimension]

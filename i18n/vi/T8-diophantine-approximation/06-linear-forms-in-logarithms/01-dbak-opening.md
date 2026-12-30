@@ -1,7 +1,7 @@
 ---
 title: "Các lũy thừa của 2 gần các lũy thừa của 3"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/01-dbak-opening.md
-source_hash: "580e60f2"
+source_hash: "ffb594ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $$ \lvert\Lambda\rvert > B^{-C} . $$ {#eq:dbak-quantitative}
 
 Cận này là một lũy thừa của $B$, còn cận thứ nhất ở trên là hàm mũ của $B$. Đây là dạng tốt nhất có thể, nếu không kể giá trị của $C$, như các phân số hội tụ trong @ex:dbak-five-pairs cho thấy. Về chứng minh, xem [@bakerwustholz1993]. @rem:dbak-first-bound có một cận yếu hơn.
 
-::: pitfall pit:dbak-branch (Các số độc lập, các lôgarit phụ thuộc)
+::: pitfall pit:dbak-branch (Các số phụ thuộc, các lôgarit độc lập)
 Điều kiện đặt lên các lôgarit, không đặt lên các số $\alpha_i$. Cho $\alpha_1 = 2$ và $\alpha_2 = -2$, với $\log\alpha_1 = \log2$ và $\log\alpha_2 = \log2 + i\pi$. Ở đây $\alpha_1^2 = \alpha_2^2$, nhưng hai lôgarit độc lập tuyến tính trên $\mathbb{Q}$: phần ảo của một hệ thức cho thấy hệ số của $\log\alpha_2$ là $0$.
 :::
 

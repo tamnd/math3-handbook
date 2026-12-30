@@ -1,0 +1,12 @@
+key: chandraetal1996
+type: article
+authors: [Ashok K. Chandra, Prabhakar Raghavan, Walter L. Ruzzo, Roman Smolensky, Prasoon Tiwari]
+title: The electrical resistance of a graph captures its commute and cover times
+journal: Computational Complexity
+volume: 6
+number: 4
+year: 1996
+pages: 312-340
+doi: 10.1007/bf01270385
+open: false
+note: The identity that the commute time between two vertices is 2m times the effective resistance between them, and bounds on the cover time by the resistance.

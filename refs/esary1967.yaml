@@ -1,0 +1,12 @@
+key: esary1967
+type: article
+authors: [J. D. Esary, F. Proschan, D. W. Walkup]
+title: Association of Random Variables, with Applications
+journal: The Annals of Mathematical Statistics
+volume: 38
+number: 5
+pages: 1466-1474
+year: 1967
+doi: 10.1214/aoms/1177698701
+open: false
+note: Defines associated random variables, for which increasing functions are positively correlated, and shows that independent variables are associated.

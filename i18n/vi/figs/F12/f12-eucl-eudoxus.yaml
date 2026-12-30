@@ -1,0 +1,13 @@
+# The labels of figs/F12/f12-eucl-eudoxus.py in Vietnamese.
+'$b$': '$b$'
+'$2b$': '$2b$'
+'$3b$': '$3b$'
+'$4b$': '$4b$'
+'$d$': '$d$'
+'$2d$': '$2d$'
+'$3d$': '$3d$'
+'$4d$': '$4d$'
+'$5a$': '$5a$'
+'$5c$': '$5c$'
+alt:
+  f12-eucl-eudoxus: "Hai đường thẳng nằm ngang. Trên đường trên, các vạch đánh dấu các bội b, 2b, 3b và 4b của một đường chéo b, và một chấm đánh dấu 5a, năm lần cạnh a; chấm này nằm giữa 3b và 4b. Trên đường dưới, các vạch đánh dấu d, 2d, 3d và 4d cho đường chéo d của một hình vuông lớn hơn, và chấm 5c nằm giữa 3d và 4d."

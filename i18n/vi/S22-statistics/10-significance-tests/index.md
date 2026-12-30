@@ -1,7 +1,7 @@
 ---
 title: "Có phải do ngẫu nhiên? Kiểm định ý nghĩa"
 source: content/S22-statistics/10-significance-tests/index.md
-source_hash: "6a16804e"
+source_hash: "57a55eed"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Sau chương này, bạn có thể:
 1. phát biểu một giả thuyết không và một giả thuyết đối cho một câu hỏi về một tổng thể;
 2. tính một giá trị p bằng phép đếm, bằng mô phỏng và bằng đường cong chuẩn, cho một tỉ lệ và cho một trung bình;
 3. nói trong một câu giá trị p là gì, và giải thích nó không phải là gì;
-4. chứng minh rằng một kiểm định hai phía ở mức 5% bác bỏ một giá trị khi và chỉ khi khoảng tin cậy 95% không chứa giá trị đó;
+4. chứng minh rằng một kiểm định hai phía cho trung bình ở mức 5% bác bỏ một giá trị khi và chỉ khi khoảng tin cậy 95% không chứa giá trị đó;
 5. gọi tên hai loại sai lầm, và tính lực của một phép kiểm định;
 6. phân biệt một kết quả có ý nghĩa thống kê với một kết quả quan trọng, và giải thích mối nguy của việc làm nhiều phép kiểm định.
 

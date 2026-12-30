@@ -16,7 +16,7 @@ This chapter makes these statements precise and proves them. It first defines th
 
 After this chapter you can:
 
-- define convergence in probability, almost surely and in distribution, prove that each one implies the next, and give examples that show the converses fail;
+- define convergence almost surely, in probability and in distribution, prove that each one implies the next, and give examples that show the converses fail;
 - prove the weak law of large numbers from Chebyshev's inequality, and compute a sample size from it;
 - prove and use the bounds of Chernoff and Hoeffding, and compare them with Chebyshev's bound;
 - prove the strong law for variables with a fourth moment, and explain what "almost surely" adds to the weak law;

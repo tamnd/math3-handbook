@@ -1,7 +1,7 @@
 ---
 title: Định lý portmanteau
 source: content/P3-probability-theory/05-weak-convergence/02-wconv-portmanteau.md
-source_hash: "c8f5dea8"
+source_hash: "f074b3cb"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,6 +39,9 @@ Trong cả hai ví dụ, rắc rối nằm trên biên của tập. Trên một 
 Cho $\mu$ là một phân phối trên một không gian mêtric $S$. Một tập Borel $A \subseteq S$ là một **tập liên tục** của $\mu$ nếu biên $\partial A = \overline{A} \setminus A^\circ$ của nó thỏa mãn $\mu(\partial A) = 0$.
 :::
 
+::: lean def:wconv-continuity-set
+:::
+
 Với một phân phối trên $\mathbb{R}$ có hàm phân phối $F$, khoảng $(a, b]$ là một tập liên tục đúng khi $F$ liên tục tại $a$ và tại $b$. Với một phân phối có mật độ, mỗi khoảng là một tập liên tục, và mỗi hình cầu trong $\mathbb{R}^d$ cũng vậy đối với một phân phối có mật độ trên $\mathbb{R}^d$.
 
 ## Định lý
@@ -72,6 +75,9 @@ $$ \limsup_n \mu_n(A) \le \limsup_n \mu_n(\overline{A}) \le \mu(\overline{A}) = 
 (5) ⇒ (1). Cho $f \in C_b(S)$. Sau phép đổi $f \mapsto af + b$ với các hằng số $a > 0$ và $b$, ta có thể giả sử $0 < f < 1$. Với $t \in (0, 1)$, tập $\{f > t\}$ là mở và bao đóng của nó nằm trong tập đóng $\{f \ge t\}$, nên $\partial \{f > t\} \subseteq \{f = t\}$. Các tập $\{f = t\}$ với các $t$ khác nhau thì rời nhau, nên có không quá đếm được tập trong số đó có khối lượng dương dưới $\mu$. Với mọi $t$ còn lại, $\{f > t\}$ là một tập liên tục và $\mu_n(f > t) \to \mu(f > t)$. Theo công thức đuôi (@prop:fub-tail-formula),
 $$ \int f \, d\mu_n = \int_0^1 \mu_n(f > t) \, dt \to \int_0^1 \mu(f > t) \, dt = \int f \, d\mu , $$
 theo định lý hội tụ bị trội trên $[0, 1]$: các hàm dưới dấu tích phân bị chặn bởi $1$ và hội tụ bên ngoài một tập đếm được các giá trị $t$, tập này có độ dài $0$.
+:::
+
+::: lean thm:wconv-portmanteau
 :::
 
 Trong @ex:wconv-shrinking-normal, các bất đẳng thức (3) và (4) là ngặt với $F = [0, 1]$ và $G = (0, 1)$. Trong @ex:wconv-point-masses, $A = (0, 1]$ không phải là một tập liên tục của $\delta_0$, và (5) không đúng với tập này. Dạng (2) hữu ích trong các chứng minh, vì các hàm Lipschitz dễ ước lượng. Dạng (5) trên đường thẳng, với $A = (-\infty, x]$, là nửa của @prop:wconv-cdf mà ta đã chứng minh trước.

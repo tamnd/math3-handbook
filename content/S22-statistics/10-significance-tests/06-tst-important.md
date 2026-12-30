@@ -44,7 +44,7 @@ A study that reports one significant result out of many tests, without saying ho
 
 ## What a test cannot see
 
-A test measures only chance error. It assumes that the data are a random sample, or that the groups were formed at random. If the sample has [[selection-bias|selection bias]] or [[nonresponse-bias|nonresponse bias]], a small p-value does not repair it. If the data come from an [[observational-study|observational study]], a significant difference can come from a [[confounding-variable|confounding variable]], not from the cause that we have in mind. A test says "probably not chance". It does not say why.
+A test measures only chance error. It assumes that the data are a random sample, or that the groups were formed at random. If the sample has [[selection-bias|selection bias]] or [[nonresponse-bias|nonresponse bias]], a small p-value does not repair it. If the data come from an [[observational-study|observational study]], a significant difference can come from a [[confounding-variable|confounding variable]], not from the cause that we have in mind. A test says that chance would rarely give such a result. It does not say why the result came.
 
 ::: check chk:tst-important
 1. A study of 50 000 pupils finds that pupils who eat breakfast score 0.3 points higher on a test of 100 points, with $p = 0.001$. Is the effect significant? Is it important?

@@ -59,7 +59,7 @@ Tom sees $1536 = 3 \cdot 2^9$ and puts $n = 9$ in the formula. He gets $3(2^9 - 
 
 ## How the sums grow
 
-The sums $S_1, S_2, S_3, \dots$ of a geometric sequence make a new sequence. @fig:gsm-sums compares two cases. For $r = 2$ the sums $1, 3, 7, 15, \dots$ double and grow without end. For $r = \frac12$ the sums $1, 1.5, 1.75, 1.875, \dots$ grow too, but they stay below 2. The formula shows why: $S_n = 2\left(1 - \frac{1}{2^n}\right)$, and the bracket is less than 1. Chapter 11 asks what happens when we add all the terms of such a sequence.
+The sums $S_1, S_2, S_3, \dots$ of a geometric sequence make a new sequence. @fig:gsm-sums compares two cases. For $r = 2$ the sums are $1, 3, 7, 15, \dots$ Each sum is twice the one before plus 1, so the sums grow without end. For $r = \frac12$ the sums $1, 1.5, 1.75, 1.875, \dots$ grow too, but they stay below 2. The formula shows why: $S_n = 2\left(1 - \frac{1}{2^n}\right)$, and the bracket is less than 1. Chapter 11 asks what happens when we add all the terms of such a sequence.
 
 ::: figure fig:gsm-sums {fig=s20-gsm-sums width=0.9}
 The sums $S_n$ for $n = 1$ to 6. (a) The sequence $1, 2, 4, \dots$ with ratio 2: the sums $2^n - 1$ grow faster and faster. (b) The sequence $1, \frac12, \frac14, \dots$ with ratio $\frac12$: the sums $2 - \frac{1}{2^{n-1}}$ creep up to the dashed line at 2 and stay below it.

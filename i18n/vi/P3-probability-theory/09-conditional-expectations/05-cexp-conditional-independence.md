@@ -1,7 +1,7 @@
 ---
 title: Độc lập có điều kiện
 source: content/P3-probability-theory/09-conditional-expectations/05-cexp-conditional-independence.md
-source_hash: "65923e69"
+source_hash: "d9d74533"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Một cỗ máy sản xuất đồng xu, và mỗi đồng xu có độ lệch r
 Cho $\mathcal{A}$, $\mathcal{B}$ và $\mathcal{G}$ là các σ-đại số trong $\mathcal{F}$. Ta nói $\mathcal{A}$ và $\mathcal{B}$ **độc lập có điều kiện** theo $\mathcal{G}$ nếu
 $$ \mathbb{P}(A \cap B \mid \mathcal{G}) = \mathbb{P}(A \mid \mathcal{G}) \, \mathbb{P}(B \mid \mathcal{G}) \qquad \text{với mọi } A \in \mathcal{A}, \ B \in \mathcal{B} . $$
 Các phần tử ngẫu nhiên độc lập có điều kiện theo $\mathcal{G}$ khi các σ-đại số của chúng có tính chất đó. Với nhiều hơn hai σ-đại số, ta đòi hỏi quy tắc tích cho mỗi họ con hữu hạn.
+:::
+
+::: lean def:cexp-conditional-independence
 :::
 
 Với $\mathcal{G} = \{\emptyset, \Omega\}$, đây là tính độc lập. Một dạng thứ hai nói rằng một khi đã biết $\mathcal{G}$, thì $\mathcal{B}$ không cho thêm thông tin gì về $\mathcal{A}$.
@@ -29,13 +32,16 @@ $$ \mathbb{E}[Y \mathbf{1}_{G \cap B}] = \mathbb{E}\big[Y \mathbf{1}_G \, \mathb
 Bước thứ nhất lấy điều kiện theo $\mathcal{G}$ bên trong kỳ vọng, và bước thứ hai là quy tắc tích. Các tập $G \cap B$ tạo thành một π-hệ chứa $\Omega$ và sinh ra $\sigma(\mathcal{G}, \mathcal{B})$. Như trong chứng minh của @prop:cexp-independent, @thm:pspace-law-unique mở rộng đẳng thức $\mathbb{E}[Y \mathbf{1}_C] = \mathbb{P}(A \cap C)$ cho mọi $C \in \sigma(\mathcal{G}, \mathcal{B})$, khi $\mathbb{P}(A) > 0$. Nếu $\mathbb{P}(A) = 0$, cả hai vế của công thức đều bằng $0$.
 :::
 
+::: lean prop:cexp-ci-forms
+:::
+
 ## Đồng xu có độ lệch ngẫu nhiên
 
 Cho $U$ có phân phối đều trên $(0, 1)$, và cho $X_1, X_2, \ldots$ nhận các giá trị $0$ và $1$, với
 $$ \mathbb{P}(X_1 = x_1, \ldots, X_n = x_n \mid U) = U^{k} (1 - U)^{n - k} , \qquad k = x_1 + \cdots + x_n , $$ {#eq:cexp-bias-model}
 với mỗi $n$ và mỗi $x \in \{0, 1\}^n$. Một dãy như vậy tồn tại. Lấy $U, V_1, V_2, \ldots$ độc lập có phân phối đều, và đặt $X_i = \mathbf{1}\{V_i < U\}$. Với một tập Borel $B$, phân phối tích của $(U, V_1, \ldots, V_n)$ (@prop:indep-product-law) và định lý Tonelli (N6, @thm:fub-tonelli) cho $\mathbb{P}(X_1 = x_1, \ldots, X_n = x_n, U \in B) = \int_B u^k (1 - u)^{n - k} \, du$, chính là @eq:cexp-bias-model. Theo @eq:cexp-bias-model, các $X_i$ độc lập có điều kiện theo $\sigma(U)$, và mỗi lần tung ra mặt ngửa với xác suất $U$.
 
-::: proposition prop:cexp-random-bias (Đồng xu có độ lệch ngẫu nhiên)
+::: proposition prop:cexp-random-bias (Đồng xu có độ lệch ngẫu nhiên) {lean="none: thư viện này chưa định nghĩa mô hình các lần tung đồng xu độc lập khi biết độ lệch ngẫu nhiên"}
 Đặt $S_n = X_1 + \cdots + X_n$.
 
 1. $\mathbb{P}(X_1 = x_1, \ldots, X_n = x_n) = \dfrac{k! \, (n - k)!}{(n + 1)!}$ với $k = x_1 + \cdots + x_n$. Vậy phân phối của $(X_1, \ldots, X_n)$ chỉ phụ thuộc vào $k$, và $\mathbb{P}(S_n = k) = \frac{1}{n + 1}$ với $k = 0, \ldots, n$.

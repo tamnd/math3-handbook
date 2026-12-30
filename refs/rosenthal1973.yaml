@@ -1,0 +1,12 @@
+key: rosenthal1973
+type: article
+authors: [Robert W. Rosenthal]
+title: A class of games possessing pure-strategy Nash equilibria
+journal: International Journal of Game Theory
+volume: 2
+number: 1
+year: 1973
+pages: 65-67
+doi: 10.1007/BF01737559
+open: false
+note: Introduces congestion games and proves that they have equilibria in pure strategies, with the function that is now called Rosenthal's potential. Verified through the DOI record of Crossref; Monderer and Shapley (1996) describe the result.

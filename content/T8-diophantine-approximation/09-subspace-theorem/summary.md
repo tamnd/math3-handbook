@@ -7,7 +7,7 @@ title: Summary
 - The product of the minima of $\Pi_c(Q)$ has bounds from both sides (@eq:dsub-product), and the theorem follows from its parametric form (@prop:dsub-reduction).
 - The auxiliary polynomial vanishes on the planes of the first $n - 1$ minima (@lem:dsub-vanishing), which are fixed or of large height (@prop:dsub-dichotomy), and Roth's lemma for hyperplanes bounds the order (@thm:dsub-roth-lemma).
 - So the plane of the first $n - 1$ minima takes finitely many values (@thm:dsub-penultimate). Davenport's lemma and duality give $n = 3$ (@thm:dsub-three).
-- Norm form equations in three variables have finitely many solutions in degree at least $5$, if any three of the conjugate forms are independent (@cor:dsub-norm-form). Numbers with repeated blocks of digits near the start are transcendental (@prop:dsub-repetitions).
+- Norm form equations in three variables have finitely many solutions in degree at least $5$, if any three of the conjugate forms are independent (@cor:dsub-norm-form). Irrational numbers with long repeated blocks of digits near the start are transcendental (@prop:dsub-repetitions).
 
 ## Symbols
 

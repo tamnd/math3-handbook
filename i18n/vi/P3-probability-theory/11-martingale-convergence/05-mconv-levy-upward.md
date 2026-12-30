@@ -1,7 +1,7 @@
 ---
 title: Định lý đi lên của Lévy
 source: content/P3-probability-theory/11-martingale-convergence/05-mconv-levy-upward.md
-source_hash: "e20c73ee"
+source_hash: "fd2f387a"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,9 +29,12 @@ $$ \mathbb{E}[X_\infty ; A] = \mathbb{E}[X_n ; A] = \mathbb{E}[X ; A] . $$
 Vậy các độ đo hữu hạn $A \mapsto \mathbb{E}[X_\infty ; A]$ và $A \mapsto \mathbb{E}[X ; A]$ trùng nhau trên $\bigcup_n \mathcal{F}_n$. Lớp này chứa $\Omega$, và nó là một π-hệ, vì các $\mathcal{F}_n$ tăng. Theo định lý π-λ (N6, @thm:salg-pi-lambda), hai độ đo trùng nhau trên $\mathcal{F}_\infty$. Do đó $X_\infty = \mathbb{E}[X \mid \mathcal{F}_\infty]$.
 :::
 
+::: lean thm:mconv-levy-upward
+:::
+
 Tên gọi **định lý đi lên của Lévy** nói đến các σ-đại số tăng. @sec:mconv-backward xét các σ-đại số giảm. Nếu $X$ là $\mathcal{F}_\infty$-đo được thì giới hạn chính là $X$: khi có đủ thông tin, các dự đoán trở nên chính xác.
 
-::: proposition prop:mconv-dyadic (Các trung bình nhị phân hội tụ)
+::: proposition prop:mconv-dyadic (Các trung bình nhị phân hội tụ) {lean="none: thư viện này chưa định nghĩa lọc nhị phân của khoảng đơn vị"}
 Cho $f$ khả tích trên $[0, 1)$, và cho $f_n(u)$ là trung bình của $f$ trên khoảng nhị phân có độ dài $2^{-n}$ chứa $u$. Khi đó $f_n(u) \to f(u)$ với hầu hết $u$, và $\int_0^1 \lvert f_n - f \rvert \, du \to 0$. Nếu $f \in L^2$ thì cũng có $\int_0^1 (f_n - f)^2 \, du \to 0$.
 :::
 
