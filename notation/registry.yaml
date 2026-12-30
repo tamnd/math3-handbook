@@ -8182,6 +8182,8 @@ symbols:
     concept: standard-model-floating-point
     volume: C1
     local:
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the weight $\gamma_j$ of the coordinate $j$ in a weighted function space, and the product weight $\gamma_u = \prod_{j \in u} \gamma_j$ of a set $u$ of coordinates'
       - scope: C3/11-gmres
         meaning: the entry gamma_k of the rotated beta e_1 in GMRES, with ||r_k|| = |gamma_{k+1}|
       - scope: C8/10-liouville-arnold
@@ -24366,12 +24368,6 @@ symbols:
   - latex: 'L^\perp'
     meaning: 'the dual lattice $\{ h \in \mathbb{Z}^d : h \cdot z \equiv 0 \pmod n \}$ of a rank-1 lattice rule'
     concept: rank-one-lattice-rule
-    volume: C13
-  - latex: '\gamma_j'
-    meaning: 'the weight of the coordinate $j$ in a weighted function space'
-    volume: C13
-  - latex: '\gamma_u'
-    meaning: 'the product weight $\prod_{j \in u} \gamma_j$ of a set $u$ of coordinates'
     volume: C13
   - latex: 'e_n(.)'
     meaning: 'the worst-case error of the rank-1 lattice rule with $n$ points and the generating vector $z$'
