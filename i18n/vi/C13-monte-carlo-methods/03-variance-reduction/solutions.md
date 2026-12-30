@@ -61,7 +61,7 @@ reviewed_by: ""
 
 1. Một điểm trong mỗi hình lập phương cần $n = k^{20}$, và $k = 2$ đã cho khoảng $10^6$, nên phương pháp này bị loại. Lấy mẫu siêu lập phương Latin dùng được với mọi $n$. Cặp đối nghịch có ích nếu $f$ đơn điệu, một biến điều khiển có ích nếu ta biết một hàm có kỳ vọng đã biết, và việc lấy điều kiện có ích nếu một phần của mô hình có thể được tích phân chính xác.
 2. Ở ba chỗ: $\lvert e_i b_i \rvert \le E_\infty B$ chặn $\mathbb{E}(\frac{1}{n}\sum_i e_i b_i)^2$; $\operatorname{Var} b_1^2 \le B^4$ được dùng trong bất đẳng thức Chebyshev; và $\lvert \beta^* b_i \rvert \le MB/\sqrt{v}$ được dùng trong $E_\infty$.
-3. Không. Khoản chi trả và giá cổ phiếu không bị chặn. Nhưng chúng có mômen cấp hai hữu hạn và $\operatorname{Var} h > 0$, nên @thm:vred-control-estimated cho phân phối giới hạn $N(0, 31.479)$ của $\sqrt{n}(\hat{\theta}_{\hat{\beta}} - \theta)$.
+3. Không. Khoản chi trả và giá cổ phiếu không bị chặn. Nhưng chúng có mômen bậc hai hữu hạn và $\operatorname{Var} h > 0$, nên @thm:vred-control-estimated cho phân phối giới hạn $N(0, 31.479)$ của $\sqrt{n}(\hat{\theta}_{\hat{\beta}} - \theta)$.
 :::
 
 ::: answer chk:vred-next

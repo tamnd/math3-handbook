@@ -31,7 +31,7 @@ Phương sai của một biến ngẫu nhiên không lớn hơn trung bình bìn
 
 $$ \operatorname{Var} f(U_c) \le \mathbb{E}(f(U_c) - f(m_c))^2 \le L^2 \, \mathbb{E} \lvert U_c - m_c \rvert^2 = L^2 \sum_{j=1}^{d} \mathbb{E}(U_{c,j} - m_{c,j})^2 = \frac{L^2 d}{12 k^2} , $$
 
-vì mỗi $U_{c,j} - m_{c,j}$ đều trên $[-\frac{1}{2k}, \frac{1}{2k}]$, với mômen cấp hai $\frac{1}{12k^2}$. Có $n$ hình lập phương nhỏ, và $k^2 = n^{2/d}$. Vậy
+vì mỗi $U_{c,j} - m_{c,j}$ đều trên $[-\frac{1}{2k}, \frac{1}{2k}]$, với mômen bậc hai $\frac{1}{12k^2}$. Có $n$ hình lập phương nhỏ, và $k^2 = n^{2/d}$. Vậy
 
 $$ \operatorname{Var} \hat{\theta}_{\mathrm{cube}} \le \frac{1}{n^2} \cdot n \cdot \frac{L^2 d}{12 \, n^{2/d}} = \frac{L^2 d}{12} \, n^{-1 - 2/d} . $$
 

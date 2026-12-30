@@ -31,7 +31,7 @@ Cho $\Sigma_h$ khả nghịch và $\sigma^2 > 0$. Chỉ ra rằng giá trị l�
 :::
 
 ::: exercise exr:vred-pilot {level=2}
-Một lần chạy thử, độc lập với lần chạy chính, cho các số $s_k > 0$ để dùng thay cho các $\sigma_k$. Lần chạy chính dùng $n_k = n p_k s_k/\sum_j p_j s_j$. Chỉ ra rằng phương sai của nó là $\frac{1}{n}(\sum_k p_k s_k)(\sum_k p_k \sigma_k^2/s_k)$. Nếu $\lvert s_k/\sigma_k - 1 \rvert \le \varepsilon < 1$ với mọi $k$, chỉ ra rằng phương sai này không quá $\frac{1 + \varepsilon}{1 - \varepsilon}$ lần giá trị nhỏ nhất của Neyman. Khi nào một lần chạy thử với $m$ điểm là đáng giá, so với phân bổ tỉ lệ dùng toàn bộ $n + m$ điểm?
+Một lần chạy thử, độc lập với lần chạy chính, cho các số $s_k > 0$ để dùng thay cho các $\sigma_k$. Lần chạy chính dùng $n_k = n p_k s_k/\sum_j p_j s_j$. Chỉ ra rằng phương sai của nó là $\frac{1}{n}(\sum_k p_k s_k)(\sum_k p_k \sigma_k^2/s_k)$. Nếu $\lvert s_k/\sigma_k - 1 \rvert \le \varepsilon < 1$ với mọi $k$, chỉ ra rằng phương sai này không quá $\frac{1 + \varepsilon}{1 - \varepsilon}$ lần phương sai nhỏ nhất của phân bổ Neyman. Khi nào một lần chạy thử với $m$ điểm là đáng giá, so với phân bổ tỉ lệ dùng toàn bộ $n + m$ điểm?
 :::
 
 ::: exercise exr:vred-post-stratification {level=2}

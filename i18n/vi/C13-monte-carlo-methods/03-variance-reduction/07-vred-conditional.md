@@ -34,7 +34,7 @@ $$ \psi(x) = \mathbb{P}(Y' > t - x) = \min\big(1, e^{-(t - x)}\big) . $$
 
 Để thấy rằng $\mathbb{E}[\mathbf{1}\{X + Y' > t\} \mid X] = \psi(X)$, cho $B$ là một tập Borel. Theo @prop:indep-product-law, cặp này có phân phối tích, và định lý Fubini (@thm:fub-fubini) cho $\mathbb{E}[\mathbf{1}\{X + Y' > t\}\mathbf{1}_B(X)] = \int_B \psi(x)\,\mathbb{P}_X(dx) = \mathbb{E}[\psi(X)\mathbf{1}_B(X)]$. Đây chính là tính chất định nghĩa của kỳ vọng có điều kiện theo $X$.
 
-Phương sai của $\psi(X)$ là $\mathbb{E}\psi(X)^2 - p^2 = 2e^{-t} - e^{-2t} - p^2$, còn phương sai thô là $p(1 - p)$. Với $t = 5$, ta có $p = 0.040428$, phương sai thô là $0.038793$, và phương sai có điều kiện là $0.011796$, một hệ số lợi 3.29. Chương trình chạy $10^6$ giá trị ước lượng có điều kiện với hạt giống $(13, 5)$, với trung bình $0.04045 \pm 0.00011$ và phương sai mẫu $0.01182 \pm 0.00009$. Với $t = 10$, hệ số lợi là 5.51. Ở đây việc lấy điều kiện giúp nhiều hơn với các biến cố hiếm hơn, nhưng nó không giải quyết được chi phí của các biến cố hiếm; Chương 4 làm việc đó.
+Phương sai của $\psi(X)$ là $\mathbb{E}\psi(X)^2 - p^2 = 2e^{-t} - e^{-2t} - p^2$, còn phương sai thô là $p(1 - p)$. Với $t = 5$, ta có $p = 0.040428$, phương sai thô là $0.038793$, và phương sai có điều kiện là $0.011796$, tức là hệ số lợi bằng 3.29. Chương trình chạy $10^6$ giá trị ước lượng có điều kiện với hạt giống $(13, 5)$, với trung bình $0.04045 \pm 0.00011$ và phương sai mẫu $0.01182 \pm 0.00009$. Với $t = 10$, hệ số lợi là 5.51. Ở đây việc lấy điều kiện giúp nhiều hơn với các biến cố hiếm hơn, nhưng nó không giải quyết được chi phí của các biến cố hiếm; Chương 4 làm việc đó.
 
 ## Số ngẫu nhiên chung
 
@@ -60,7 +60,7 @@ Kết quả vẫn đúng khi $f$ và $g$ cùng không tăng theo một số tọ
 
 $$ \begin{aligned} \mathbb{E} f - \mathbb{E} g &= 2.4292 , & \operatorname{Var} f &= 216.661 , & \operatorname{Var} g &= 174.044 , \\ \operatorname{Cov}(f, g) &= 192.709 , & \operatorname{Var}(f - g) &= 5.286 . \end{aligned} $$
 
-Với các lần chạy độc lập, phương sai cho mỗi cặp giá trị là $216.661 + 174.044 = 390.705$. Với số ngẫu nhiên chung, nó là $5.286$, một hệ số lợi 73.9. Hai khoản chi trả chỉ khác nhau khi $S_T > 100$, và khi đó chúng khác nhau không quá 5.
+Với các lần chạy độc lập, phương sai cho mỗi cặp giá trị là $216.661 + 174.044 = 390.705$. Với số ngẫu nhiên chung, nó là $5.286$, tức là hệ số lợi bằng 73.9. Hai khoản chi trả chỉ khác nhau khi $S_T > 100$, và khi đó chúng khác nhau không quá 5.
 
 ::: check chk:vred-conditional
 

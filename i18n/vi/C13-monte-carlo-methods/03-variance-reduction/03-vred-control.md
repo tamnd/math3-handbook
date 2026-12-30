@@ -45,7 +45,7 @@ Chương trình tính các mômen bằng công thức Simpson đối với phân
 
 $$ \begin{aligned} \theta &= 10.4506 , & \operatorname{Var} f &= 216.661 , & \operatorname{Var} h &= 408.108 , \\ \operatorname{Cov}(f, h) &= 274.907 , & \beta^* &= 0.6736 , & \rho^2 &= 0.8547 . \end{aligned} $$
 
-Vậy biến điều khiển tốt nhất để lại $(1 - \rho^2)\operatorname{Var} f = 31.479$ trong phương sai $216.661$, một hệ số lợi 6.9. Khoản chi trả bằng 0 với khoảng một nửa các giá trị của $Z$, và ở đó nó hoàn toàn không đi theo $h$. Điều này giới hạn $\rho^2$. @fig:vred-control cho thấy một mẫu.
+Vậy biến điều khiển tốt nhất để lại $(1 - \rho^2)\operatorname{Var} f = 31.479$ trong phương sai $216.661$, tức là hệ số lợi bằng 6.9. Khoản chi trả bằng 0 với khoảng một nửa các giá trị của $Z$, và ở đó nó hoàn toàn không đi theo $h$. Điều này giới hạn $\rho^2$. @fig:vred-control cho thấy một mẫu.
 
 ::: figure fig:vred-control {fig=c13-vred-control width=0.55}
 Ba trăm cặp $(h, f)$ cho quyền chọn mua, từ các giá trị chuẩn tắc lấy bằng bộ sinh của NumPy với hạt giống 3500. Ở bên trái, 149 khoản chi trả bằng 0. Đường thẳng là đường bình phương tối thiểu của mẫu, với hệ số góc $0.694$; hệ số góc chính xác $\beta^*$ là $0.6736$. Đường thẳng đứng nét đứt đánh dấu kỳ vọng đã biết $\mathbb{E} h = 100$.
@@ -89,7 +89,7 @@ Với $m$ biến điều khiển và $\Sigma_h$ khả nghịch, đặt $\hat{\be
 
 ## Độ chệch khi n nhỏ
 
-Định lý là một phát biểu về giới hạn. Với $n$ nhỏ, hệ số ước lượng $\hat{\beta}$ thêm vào một độ chệch cỡ $1/n$. Với quyền chọn mua, chương trình chạy $20\,000$ giá trị ước lượng cho mỗi $n$, với các hạt giống $(5, n)$.
+Định lý là một phát biểu về giới hạn. Với $n$ nhỏ, hệ số ước lượng $\hat{\beta}$ thêm vào một độ chệch có bậc $1/n$. Với quyền chọn mua, chương trình chạy $20\,000$ giá trị ước lượng cho mỗi $n$, với các hạt giống $(5, n)$.
 
 | $n$ | trung bình của $\hat{\theta}_{\hat{\beta}}$ | độ chệch | $n \operatorname{Var} \hat{\theta}_{\hat{\beta}}$ |
 | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ Với $m$ biến điều khiển và $\Sigma_h$ khả nghịch, đặt $\hat{\be
 | 100 | $10.3758 \pm 0.0040$ | $-0.075 \pm 0.004$ | $32.20 \pm 0.32$ |
 | 1000 | $10.4460 \pm 0.0013$ | $-0.0046 \pm 0.0013$ | $31.84 \pm 0.31$ |
 
-Tại $n = 10$, độ chệch bằng khoảng 40% độ lệch chuẩn $\sqrt{4.553} = 2.13$ của một giá trị ước lượng. Tại $n = 1000$, độ chệch nhỏ và $n\operatorname{Var}$ gần giới hạn 31.479. @sec:vred-compare chứng minh một cận cỡ $1/n$ cho độ chệch của một dạng của $\hat{\beta}$ có ngưỡng dưới.
+Tại $n = 10$, độ chệch bằng khoảng 40% độ lệch chuẩn $\sqrt{4.553} = 2.13$ của một giá trị ước lượng. Tại $n = 1000$, độ chệch nhỏ và $n\operatorname{Var}$ gần giới hạn 31.479. @sec:vred-compare chứng minh một cận bậc $1/n$ cho độ chệch của một dạng của $\hat{\beta}$ có ngưỡng dưới.
 
 ::: check chk:vred-control
 
