@@ -27,8 +27,7 @@ In the battle of the sexes of Chapter 1, the payoffs are $(2, 1)$ at $(O, O)$, $
 $$ g_{1 O} = (1 - p) \max(0, 3 q - 1) , \qquad g_{1 F} = p \max(0, 1 - 3 q) $$
 of the row player, and the gains
 $$ g_{2 O} = (1 - q) \max(0, 3 p - 2) , \qquad g_{2 F} = q \max(0, 2 - 3 p) $$
-of the column player.
-As in matching pennies, $p$ does not change if and only if $q = \frac13$, or $q > \frac13$ and $p = 1$, or $q < \frac13$ and $p = 0$. And $q$ does not change if and only if $p = \frac23$, or $p > \frac23$ and $q = 1$, or $p < \frac23$ and $q = 0$. If $q = \frac13$, then $q \ne 0, 1$, so $p = \frac23$. If $p = 1$, then $q = 1$; if $p = 0$, then $q = 0$. So $\varphi$ has the three fixed points $(1, 1)$, $(0, 0)$ and $(\frac23, \frac13)$. These are the three equilibria of @ex:sgam-bos-support, as the theorem says.
+of the column player. As in matching pennies, $p$ does not change if and only if $q = \frac13$, or $q > \frac13$ and $p = 1$, or $q < \frac13$ and $p = 0$. And $q$ does not change if and only if $p = \frac23$, or $p > \frac23$ and $q = 1$, or $p < \frac23$ and $q = 0$. If $q = \frac13$, then $q \ne 0, 1$, so $p = \frac23$. If $p = 1$, then $q = 1$; if $p = 0$, then $q = 0$. So $\varphi$ has the three fixed points $(1, 1)$, $(0, 0)$ and $(\frac23, \frac13)$. These are the three equilibria of @ex:sgam-bos-support, as the theorem says.
 :::
 
 ## Symmetric games

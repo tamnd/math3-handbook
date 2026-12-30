@@ -83,7 +83,7 @@ ALT = ("A board of 49 hexagons in the shape of a rhombus, 7 by 7, each hexagon b
 def hex_board(p):
     p.view(-3.3, M + 0.2, 0.2, M * S3 + 0.7)
     for c in CELLS:
-        p.polygon(hexagon(c), fill="black" if COLOR[c] == "B" else "white", color="ink", width=0.5)
+        p.polygon(hexagon(c), fill="ink" if COLOR[c] == "B" else "white", color="ink", width=0.5)
     p.path([centre(c) for c in BLACK], color="white", width=4.0)
     p.path([centre(c) for c in BLACK], color="accent", width=2.0)
     for c in (BLACK[0], BLACK[-1]):
