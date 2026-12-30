@@ -1,0 +1,11 @@
+key: knaster1929
+type: article
+authors: [Bronisław Knaster, Kazimierz Kuratowski, Stefan Mazurkiewicz]
+title: "Ein Beweis des Fixpunktsatzes für n-dimensionale Simplexe"
+journal: Fundamenta Mathematicae
+volume: 14
+year: 1929
+pages: 132-137
+doi: 10.4064/fm-14-1-132-137
+open: true
+note: In German. A proof of Brouwer's fixed point theorem for the n-simplex from Sperner's lemma, through the covering lemma that now carries the initials KKM.

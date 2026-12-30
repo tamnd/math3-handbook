@@ -1,0 +1,11 @@
+key: doylesnell1984
+type: book
+authors: [Peter G. Doyle, J. Laurie Snell]
+title: Random Walks and Electric Networks
+series: Carus Mathematical Monographs
+publisher: Mathematical Association of America
+year: 1984
+doi: 10.5948/upo9781614440222
+url: https://arxiv.org/abs/math/0001057
+open: true
+note: The book that explains random walks by electrical networks, with Rayleigh monotonicity and the proof of the recurrence of the walk on the plane grid that Chapter 5 follows. The authors put version 3.02 of 5 January 2000 on arXiv as math/0001057; that is the version we read.
