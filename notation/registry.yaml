@@ -808,6 +808,9 @@ symbols:
         meaning: 'the set of the numbers whose place in a well-founded order is below the ordinal \gamma, as M_\gamma'
       - scope: N15/04-pseudoconvexity
         meaning: 'the mean of a function v over the circle with center a and radius r, as M_v(a, r)'
+      - scope: C24/03-observability
+        meaning: 'the observability Gramian of a pair (C, A) on [0, T], as M_T'
+        concept: observability-gramian
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -9356,6 +9359,9 @@ symbols:
         meaning: 'the image of the Jordan block J_j in the Verlinde category, as L_j'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the linear map from the facet numbers of K to the facet numbers of the projected facet F_i(K) in u_i^\perp, as L_i'
+      - scope: C24/03-observability
+        meaning: 'the derivative D\varphi \cdot f of a function \varphi along a vector field f, as L_f \varphi'
+        concept: lie-derivative
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -10589,6 +10595,9 @@ symbols:
         concept: polytope-graph
       - scope: C17/07-polyhedra-complexity
         meaning: 'the graph of the vertices and edges of a polyhedron P, as G(P)'
+      - scope: C24/03-observability
+        meaning: 'the transfer matrix C (sI - A)^{-1} B + D of a system, as G(s)'
+        concept: transfer-function
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -12541,6 +12550,9 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the ratio of the radiocarbon activity of a sample to the modern standard'
         concept: conventional-radiocarbon-age
+      - scope: C24/03-observability
+        meaning: 'the map that sends a control u in L^2(0, T; R^m) to the integral of e^{A(T - t)} B u(t) over [0, T], as F'
+        concept: duality-of-controllability
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -12782,6 +12794,9 @@ symbols:
         concept: ring-of-holomorphic-germs
       - scope: F10/03-sheaves-sites
         meaning: 'the site of the orbits G/U of a topological group G, with U an open subgroup, as \mathcal{O}_G'
+      - scope: C24/03-observability
+        meaning: 'the matrix of the K blocks C, CA, ..., C A^{K-1} placed under each other, as \mathcal{O}_K'
+        concept: minimal-realization
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
@@ -14337,6 +14352,9 @@ symbols:
         meaning: 'the Cauchy integral of g/X^+'
       - scope: P6/10-stochastic-control
         meaning: 'the utility y^{1 - \gamma}/(1 - \gamma), as \Psi(y)'
+      - scope: C24/03-observability
+        meaning: 'the impulse response C e^{At} B of a system, as \Psi(t)'
+        concept: impulse-response
   # G5 Algebraic Topology, Chapter 8
   - latex: '\deg . |_{.}'
     meaning: the local degree of a map f at an isolated point x of the preimage of a point, as deg f|_x
@@ -14958,6 +14976,9 @@ symbols:
         meaning: the functor of points of a scheme X, which sends T to the set of the morphisms from T to X, as h_X
       - scope: D9/09-invariance-principle
         meaning: 'the normalized Hermite polynomial H_j/sqrt(j!), and the product of them for a multi-index, as h_j and h_\alpha'
+      - scope: C24/03-observability
+        meaning: 'the Markov parameter C A^{k-1} B of a system, as h_k'
+        concept: markov-parameters
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -24267,4 +24288,29 @@ symbols:
   - latex: 'A_c'
     meaning: 'the companion matrix of the controller form of a single-input pair, with ones above the diagonal'
     concept: controller-canonical-form
+    volume: C24
+  # C24 Control Theory, Chapter 3
+  - latex: '\mathcal{O}(., .)'
+    meaning: 'the observability matrix of a pair (C, A), the blocks C, CA, ..., C A^{n-1} under each other, as \mathcal{O}(C, A)'
+    concept: observability
+    volume: C24
+  - latex: 'N(., .)'
+    meaning: 'the unobservable subspace of a pair (C, A), the kernel of \mathcal{O}(C, A), as N(C, A)'
+    concept: unobservable-subspace
+    volume: C24
+  - latex: 'A_N'
+    meaning: 'the matrix of A on the unobservable subspace N in a basis V of N, with A V = V A_N'
+    concept: detectability
+    volume: C24
+  - latex: '\mathcal{C}_{.}'
+    meaning: 'the matrix [B, AB, ..., A^{K-1} B] of K blocks, as \mathcal{C}_K'
+    concept: minimal-realization
+    volume: C24
+  - latex: 'H_{., .}'
+    meaning: 'the block Hankel matrix of the Markov parameters with r block rows and s block columns, as H_{r,s}'
+    concept: block-hankel-matrix
+    volume: C24
+  - latex: 'H^\sigma_{., .}'
+    meaning: 'the shifted block Hankel matrix with the block h_{i+j} at the place (i, j), as H^\sigma_{r,s}'
+    concept: block-hankel-matrix
     volume: C24
