@@ -976,6 +976,8 @@ symbols:
         meaning: 'the projection of H^2 onto the constants, as E_0, or the operator that sends z^k to z^j, as E_{jk}'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the matrix e_i e_i^T with the entry 1 in place (i, i) and 0 elsewhere, as E_i'
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the group of the elations with a given axis and the centre C together with 1, as E_C'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -5051,6 +5053,8 @@ symbols:
         meaning: 'the product of the quotients st^{-1} for two transversals S and T of a normal abelian subgroup, as d(S, T)'
       - scope: D15/05-random-walks-electrical
         meaning: 'the degree of $v$, its number of neighbours'
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the distance of two vertices x and y in the incidence graph, as d(x, y)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -8364,6 +8368,8 @@ symbols:
         meaning: 'the jump matrix'
       - scope: P7/06-delta-method
         meaning: 'an orthogonal projection onto a subspace'
+      - scope: G25/01-projective-plane-axioms
+        meaning: a projective plane
   # C3 Numerical Linear Algebra, Chapter 3
   - latex: 'W_{.}'
     meaning: Wilkinson's matrix of order n, with 1 on the diagonal and in the last column and -1 below the diagonal, as W_n
@@ -8677,6 +8683,9 @@ symbols:
       - scope: D13/11-tutte-polynomial
         meaning: 'the number of nowhere-zero flows on G with values in an abelian group, as F(G; \Gamma), and the flow polynomial F(G, k)'
         concept: flow-polynomial
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the free completion of a partial plane X, as F(X)'
+        concept: free-completion
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -9469,6 +9478,8 @@ symbols:
         meaning: 'the image of the Jordan block J_j in the Verlinde category, as L_j'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the linear map from the facet numbers of K to the facet numbers of the projected facet F_i(K) in u_i^\perp, as L_i'
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the lines {i, i+1, i+3} modulo 7 of the plane of order 2, as L_i'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -9495,6 +9506,8 @@ symbols:
         meaning: 'the scalar by which one step of a random walk on a compact group acts on the representation V, as r_V'
       - scope: G17/09-cat-zero-spaces
         meaning: 'the circumradius of a bounded set Y, as r_Y'
+      - scope: G25/01-projective-plane-axioms
+        meaning: 'the number of lines through a point p of a linear space, as r_p'
   - latex: '\mathrm{O}^+(2,1)'
     meaning: the subgroup of the Lorentz group that keeps the upper sheet of the hyperboloid, the isometry group of H^2
     concept: lorentz-group
@@ -12169,6 +12182,8 @@ symbols:
       - scope: F11/09-covering-types-hopf-fibration
         meaning: 'the total space of the Hopf fibration of types, with its projection p : E \to S^2'
         concept: hopf-fibration-type
+      - scope: G25/01-projective-plane-axioms
+        meaning: the group of the elations with a given axis together with 1
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -13994,6 +14009,9 @@ symbols:
   - latex: 'PQ'
     meaning: the composition of two kernels
     volume: P3
+    local:
+      - scope: G25/01-projective-plane-axioms
+        meaning: the line through two different points P and Q
   - latex: '\mathbb{P}_\mu'
     meaning: the law of the canonical chain with the initial law \mu
     volume: P3
@@ -18971,6 +18989,9 @@ symbols:
     meaning: 'the space SL(n, R)/SL(n, Z) of the lattices of covolume 1 in R^n'
     concept: space-of-lattices
     volume: G12
+    local:
+      - scope: G25/01-projective-plane-axioms
+        meaning: stage n of the free completion of a partial plane X
   - latex: '\mathfrak{S}'
     meaning: 'the Siegel set of SL(n, R)'
     concept: siegel-set
@@ -24561,3 +24582,7 @@ symbols:
     meaning: 'the strategies that survive iterated elimination of strictly dominated strategies'
     concept: iterated-strict-dominance
     volume: C21
+  # G25 Incidence Geometry and Buildings, Chapter 1
+  - latex: 'k_L'
+    meaning: the number of points on a line L of a linear space
+    volume: G25
