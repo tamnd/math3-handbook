@@ -47,7 +47,7 @@ So the family $(R_n)$ under $\mathbb{P}_\lambda$ is logarithmically efficient.
 
 *The sign of $\lambda$ and the value of $I(a)$.* By part 4 of @prop:ldev-tilted-mean, $\Lambda'$ is strictly increasing, and $\Lambda'(0) = m < a = \Lambda'(\lambda)$. So $\lambda > 0$. The function $\theta \mapsto \theta a - \Lambda(\theta)$ is concave with the derivative 0 at $\lambda$, so $I(a) = \lambda a - \Lambda(\lambda)$, which is finite. Since $\Lambda'' > 0$, the strict tangent inequality at $\lambda$ gives $0 = \Lambda(0) > \Lambda(\lambda) - \lambda a$. So $I(a) > 0$.
 
-*A hit has positive probability.* If $\mathbb{P}(X_1 \ge a) = 0$, then $X_1 < a$ almost surely under $\mathbb{P}$, and also under $\mathbb{P}_\lambda$, which has the same null sets. Then the tilted mean $\Lambda'(\lambda)$ would be less than $a$. So $\mathbb{P}(X_1 \ge a) > 0$, and part 2 of [[cramer-theorem|Cramér's theorem]] @thm:ldev-cramer gives $\frac{1}{n} \log p_n \to -I(a)$.
+*A hit has positive probability.* If $\mathbb{P}(X_1 \ge a) = 0$, then $X_1 < a$ almost surely under $\mathbb{P}$, and also under $\mathbb{P}_\lambda$, which has the same null sets. Then the tilted mean $\Lambda'(\lambda)$ would be less than $a$. So $\mathbb{P}(X_1 \ge a) > 0$, and part 2 of @thm:ldev-cramer, [[cramer-theorem|Cramér's theorem]], gives $\frac{1}{n} \log p_n \to -I(a)$.
 
 *Upper bound.* With $\theta = \lambda$ and $x = a$, the proof of @prop:ldev-importance gives $\mathbb{E}_\lambda R_n^2 \le e^{-nI(a)} p_n$. So
 
@@ -77,7 +77,7 @@ are finite sums, and the Go program computes them exactly:
 
 The third column tends slowly to $-I(0.8) = -0.192745$ and the fourth to $-2I(0.8) = -0.38549$, as the theorem says. The last column is the relative variance of the crude record. The relative variance of the tilted record grows too, but only by a factor near 2 when $n$ grows by 4, about like $\sqrt{n}$. So the tilted estimator does not have bounded relative error here. The cost of a fixed relative error grows like $\sqrt{n}$ for the tilt and like $e^{0.19 n}$ for the crude method.
 
-For $n = 100$ the bound of @prop:ldev-importance is $e^{-nI}/p_n - 1 = 6.6314$, above the exact $5.1619$. A run of $10^4$ tilted records with the seed $(2026, 8)$ gave $5.767914 \cdot 10^{-10}$ with the standard error $1.292 \cdot 10^{-11}$, which is $1.46$ standard errors from $p_{100}$. Crude Monte Carlo would need about $10^4 \cdot 1.7923 \cdot 10^9 / 5.1619 = 3.5 \cdot 10^{12}$ draws for the same relative error.
+For $n = 100$ the bound of @prop:ldev-importance is $e^{-nI}/p_n - 1 = 6.6314$, above the exact $5.1619$. A run of $10^4$ tilted records with the seed $(2026, 8)$ gave $5.767914 \cdot 10^{-10}$ with the standard error $1.292 \cdot 10^{-11}$, which is $1.46$ standard errors from $p_{100}$. Crude Monte Carlo would need about $10^4 \cdot 1.7923 \cdot 10^9 / 5.1619 = 3.5 \cdot 10^{12}$ draws for the same relative error. @fig:imps-tilting shows why the tilt works: the tilted law puts its mass at the edge of the event.
 
 ::: figure fig:imps-tilting {fig=c13-imps-tilting width=0.85}
 The law of $S_{100}$ for a fair coin (dots) and for the tilted coin with the head probability $0.8$ (circles), on a log scale. The event $S_{100} \ge 80$ lies right of the dashed line. The tilted law has its mean $na = 80$ on the line, so about half of the tilted runs hit the event.
