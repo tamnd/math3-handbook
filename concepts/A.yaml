@@ -9152,7 +9152,7 @@
     vi: đa tạp các đại số
   forms:
     en: [variety, varieties, varieties of algebras]
-    vi: [các đa tạp]
+    vi: [đa tạp, các đa tạp]
   home: A14/07-free-algebras-hsp/02-hsp-operators
   prerequisites: [general-algebra, direct-product-of-algebras, proper-class]
 - id: term-algebra
@@ -9199,7 +9199,7 @@
     vi: đại số tự do của một lớp
   forms:
     en: [free algebra of the class, free algebras of a class]
-    vi: [các đại số tự do của một lớp]
+    vi: [đại số tự do của lớp, các đại số tự do của một lớp]
   home: A14/07-free-algebras-hsp/05-hsp-free-algebras
   prerequisites: [term-algebra, algebra-congruence, identity-of-algebras]
 - id: birkhoff-hsp-theorem
