@@ -1,7 +1,7 @@
 ---
 title: "Vượt ra ngoài trường hợp afin"
 source: content/A20-kac-moody-algebras/04-real-imaginary-roots/09-rirt-hyperbolic.md
-source_hash: "87f93b4c"
+source_hash: "c91ac6e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Các nghiệm của $(2, -3; -3, 2)$. Các nghiệm thực $(1, 0)$, $(0, 1)$, $
 
 ## Các nghiệm ảo
 
-Ở đây $\mathcal{K}$ là tập các $(x, y)$ có $x, y \ge 1$, $2x \le 3y$ và $2y \le 3x$. Các nghiệm ảo dương là các $(x, y) \in Q_+$ có $q(x, y) < 0$. Thật vậy, theo @cor:rirt-imaginary-length, một nghiệm ảo có $q \le 0$, và phương trình $q(x, y) = 0$ không có nghiệm nguyên nào ngoài $0$, vì nếu có thì $x/y$ là một nghiệm hữu tỉ của đa thức $t^2 - 3t + 1$, trong khi cả hai nghiệm của đa thức này là số vô tỉ. Ngược lại, cho $\gamma \in Q_+$ có $q(\gamma) < 0$. Khi đó cả hai tọa độ ít nhất là $1$. Nếu $\gamma \notin \mathcal{K}$, thì có $\langle \gamma, \alpha_i^\vee \rangle > 0$, và $r_i\gamma$ có chiều cao nhỏ hơn, có cùng $q$, và có chung một tọa độ với $\gamma$. Vì $q(r_i\gamma) < 0$, hai tọa độ của nó không trái dấu, nên $r_i\gamma \in Q_+$. Sau hữu hạn bước ta đi tới $\mathcal{K}$, nên $\gamma \in W\mathcal{K}$ là một nghiệm theo @thm:rirt-imaginary.
+Ở đây $\mathcal{K}$ là tập các $(x, y)$ có $x, y \ge 1$, $2x \le 3y$ và $2y \le 3x$. Các nghiệm ảo dương là các $(x, y) \in Q_+$ có $q(x, y) < 0$. Thật vậy, theo @cor:rirt-imaginary-length, một nghiệm ảo có $q \le 0$, và phương trình $q(x, y) = 0$ không có nghiệm nguyên nào ngoài $0$, vì nếu có thì $x/y$ là một nghiệm hữu tỉ của đa thức $t^2 - 3t + 1$, trong khi cả hai nghiệm của đa thức này là số vô tỉ. Ngược lại, cho $\gamma \in Q_+$ có $q(\gamma) < 0$. Khi đó cả hai tọa độ ít nhất là $1$. Nếu $\gamma \notin \mathcal{K}$, thì có một $i$ với $\langle \gamma, \alpha_i^\vee \rangle > 0$, và $r_i\gamma$ có chiều cao nhỏ hơn, có cùng $q$, và có chung một tọa độ với $\gamma$. Vì $q(r_i\gamma) < 0$, hai tọa độ của nó không trái dấu, nên $r_i\gamma \in Q_+$. Sau hữu hạn bước ta đi tới $\mathcal{K}$, nên $\gamma \in W\mathcal{K}$ là một nghiệm theo @thm:rirt-imaginary.
 
 Các bội đến từ chương trình của Chương 2. Bảng liệt kê mọi nghiệm có $x \ge y \ge 1$ và có chiều cao nhiều nhất $12$; các giá trị tại $(y, x)$ cũng như vậy, do tính đối xứng của $A$.
 
@@ -67,7 +67,7 @@ Các bội đến từ chương trình của Chương 2. Bảng liệt kê mọi
 
 Bảng bỏ qua các điểm có $q > 0$ và $q \neq 1$, như $(4, 1)$, $(6, 2)$ và $(9, 3)$. Chương trình tìm thấy chiều $0$ tại mọi điểm ấy. Các nghiệm trong cùng một $W$-quỹ đạo có cùng bội theo @thm:rirt-weyl-roots, và bảng cho thấy một số cặp như vậy: $r_1(4, 2) = (2, 2)$, $r_1(6, 3) = (3, 3)$, $r_1(5, 3) = (4, 3)$, $r_1(8, 4) = (4, 4)$ và $r_1(7, 4) = (5, 4)$. Trong mỗi $W$-quỹ đạo gồm các nghiệm ảo, bội được xác định bởi phần tử của $\mathcal{K}$, nhưng $\mathcal{K}$ vô hạn.
 
-Carbone, Freyn và Lee nêu một bài toán mở: tìm một công thức đóng hiệu quả cho chiều của các không gian nghiệm ảo của các đại số Kac-Moody hyperbolic và các đại số Kac-Moody bất định khác [@carbonefreynlee2014, p. 2]. Đến ngày 30 tháng 12 năm 2026, chúng tôi không biết lời giải nào. Một bản thảo năm 2025 của Kleinschmidt, Malcha và Nicolai nghiên cứu một đại số hyperbolic có hạng $3$ cho tới mức $5$, nhưng nó không cho công thức đóng nào [@kleinschmidtmalchanicolai2025].
+Carbone, Freyn và Lee nêu một bài toán mở: tìm một công thức đóng hiệu quả cho chiều của các không gian nghiệm ảo của các đại số Kac-Moody hyperbolic và các đại số Kac-Moody kiểu bất định khác [@carbonefreynlee2014, p. 2]. Đến ngày 30 tháng 12 năm 2026, chúng tôi không biết lời giải nào. Một bản thảo năm 2025 của Kleinschmidt, Malcha và Nicolai nghiên cứu một đại số hyperbolic có hạng $3$ cho tới mức $5$, nhưng nó không cho công thức đóng nào [@kleinschmidtmalchanicolai2025].
 
 ::: check chk:rirt-hyperbolic
 1. Tìm hai nghiệm thực dương tiếp theo sau $(21, 8)$ và $(8, 21)$.

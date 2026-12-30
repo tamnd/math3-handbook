@@ -71,7 +71,7 @@ Kế hoạch chứng minh có bốn ý.
 
 1. Các hệ thức đúng trong $W$, theo bảng.
 2. Vậy nhóm $G$ của phép trình bày có một toàn cấu lên $W$.
-3. A9 chứng minh tính đơn ánh cho một nhóm Weyl hữu hạn mà chỉ dùng điều kiện trao đổi.
+3. A9 chứng minh tính đơn ánh cho một nhóm Weyl hữu hạn, và chứng minh ấy chỉ dùng điều kiện trao đổi.
 4. Ta kiểm tra rằng ba bước của chứng minh ấy vẫn đúng khi dùng @prop:rirt-length, kể cả khi có $m_{ij} = \infty$.
 
 ::: proof

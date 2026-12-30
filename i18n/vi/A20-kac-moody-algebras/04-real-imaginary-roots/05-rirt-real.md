@@ -26,7 +26,7 @@ $$ r_i\nu(h) = \nu(h) - \frac{2\langle \alpha_i, h \rangle}{(\alpha_i \mid \alph
 Do đó $\nu(wh) = w\nu(h)$ với mọi $w$. Áp dụng $w$ vào $\alpha_i^\vee = 2\nu^{-1}(\alpha_i)/(\alpha_i \mid \alpha_i)$, ta được công thức cuối.
 :::
 
-Vậy với một ma trận đối xứng hóa được, mỗi nghiệm thực có bình phương độ dài dương, và có nhiều nhất $n$ giá trị. Bổ đề tiếp theo biến điều này thành một tiêu chuẩn.
+Vậy với một ma trận đối xứng hóa được, mỗi nghiệm thực có bình phương độ dài dương, và các bình phương độ dài ấy có nhiều nhất $n$ giá trị. Bổ đề tiếp theo biến điều này thành một tiêu chuẩn.
 
 ::: lemma lem:rirt-real-test (Một tiêu chuẩn cho các nghiệm thực) {lean="none: planned for Math3/A20/Ch04Weyl.lean, which is not written yet"}
 Cho $A$ đối xứng hóa được, với một dạng bất biến chuẩn, và cho $S \subseteq Q$ thỏa các điều kiện sau:
@@ -40,7 +40,7 @@ Khi đó $S = \Delta^{\mathrm{re}}$.
 :::
 
 ::: proof
-Điều kiện 1 cho $W\Pi \subseteq S$. Ngược lại, cho $\gamma \in S$; ta dùng quy nạp theo $|\operatorname{ht}\gamma|$. Theo điều kiện 2 và điều kiện 3, $\gamma \neq 0$; cho $\gamma \in Q_+$, vì trường hợp $\gamma \in -Q_+$ cũng như vậy với các dấu đổi ngược. Vì $0 < (\gamma \mid \gamma) = \sum_i \gamma_i(\gamma \mid \alpha_i)$, có $i$ thỏa $\gamma_i > 0$ và $(\gamma \mid \alpha_i) > 0$, nên $\langle \gamma, \alpha_i^\vee \rangle > 0$. Nếu $\gamma$ là một bội của $\alpha_i$, thì $\gamma = \alpha_i$ theo điều kiện 4. Trong trường hợp còn lại, $\gamma$ có một hệ số $\gamma_j > 0$ với $j \neq i$. Phần tử $r_i\gamma = \gamma - \langle \gamma, \alpha_i^\vee \rangle \alpha_i$ của $S$ giữ nguyên $\gamma_j$, nên nó nằm trong $Q_+$ theo điều kiện 2, và nó có chiều cao nhỏ hơn. Theo giả thiết quy nạp, $r_i\gamma \in W\Pi$, nên $\gamma \in W\Pi$.
+Điều kiện 1 cho $W\Pi \subseteq S$. Ngược lại, cho $\gamma \in S$; ta dùng quy nạp theo $|\operatorname{ht}\gamma|$. Theo điều kiện 2 và điều kiện 3, $\gamma \neq 0$; giả sử $\gamma \in Q_+$, vì trường hợp $\gamma \in -Q_+$ cũng như vậy với các dấu đổi ngược. Vì $0 < (\gamma \mid \gamma) = \sum_i \gamma_i(\gamma \mid \alpha_i)$, có $i$ thỏa $\gamma_i > 0$ và $(\gamma \mid \alpha_i) > 0$, nên $\langle \gamma, \alpha_i^\vee \rangle > 0$. Nếu $\gamma$ là một bội của $\alpha_i$, thì $\gamma = \alpha_i$ theo điều kiện 4. Trong trường hợp còn lại, $\gamma$ có một hệ số $\gamma_j > 0$ với $j \neq i$. Phần tử $r_i\gamma = \gamma - \langle \gamma, \alpha_i^\vee \rangle \alpha_i$ của $S$ giữ nguyên $\gamma_j$, nên nó nằm trong $Q_+$ theo điều kiện 2, và nó có chiều cao nhỏ hơn. Theo giả thiết quy nạp, $r_i\gamma \in W\Pi$, nên $\gamma \in W\Pi$.
 :::
 
 ::: example ex:rirt-real-a11 (Các nghiệm thực của $A_1^{(1)}$)

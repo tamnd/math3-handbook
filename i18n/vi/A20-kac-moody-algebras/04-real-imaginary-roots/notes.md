@@ -12,7 +12,7 @@ Năm 1934, Coxeter phân loại các nhóm hữu hạn sinh bởi các phép ph�
 
 ## Đi tiếp từ đây
 
-Chương 5 đồng nhất các đại số afin không xoắn với các mở rộng trung tâm của các đại số vòng, và tìm các bội của các nghiệm $n\delta$. Chương 6 dùng @lem:rirt-integrable-invariant cho các môđun mà các $e_i$ và $f_i$ lũy linh địa phương, và Chương 7 dùng lại nó cho các hệ thức Serre. Công thức đặc trưng của Chương 7 là một tổng trên $W$ với các dấu $(-1)^{\ell(w)}$. Trong Chương 8, tích nửa trực tiếp $W = T \rtimes \dot W$ biến mẫu thức của công thức ấy thành các đồng nhất thức Macdonald. Chương 10 dùng các phép tịnh tiến $t_\beta$ trên các trọng có $\langle \lambda, K \rangle$ cố định.
+Chương 5 đồng nhất các đại số afin không xoắn với các mở rộng tâm của các đại số vòng, và tìm các bội của các nghiệm $n\delta$. Chương 6 dùng @lem:rirt-integrable-invariant cho các môđun mà các $e_i$ và $f_i$ lũy linh địa phương, và Chương 7 dùng lại nó cho các hệ thức Serre. Công thức đặc trưng của Chương 7 là một tổng trên $W$ với các dấu $(-1)^{\ell(w)}$. Trong Chương 8, tích nửa trực tiếp $W = T \rtimes \dot W$ biến mẫu thức của công thức ấy thành các đồng nhất thức Macdonald. Chương 10 dùng các phép tịnh tiến $t_\beta$ trên các trọng có $\langle \lambda, K \rangle$ cố định.
 
 Trong Mathlib [@mathlib2026], `CoxeterMatrix` và `CoxeterSystem` mô tả một nhóm bằng phép trình bày của @thm:rirt-coxeter, với phần tử $0$ thay cho $m_{ij} = \infty$. `IsCoxeterGroup` nói rằng một phép trình bày như vậy tồn tại.
 
