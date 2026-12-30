@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Xét hệ chéo $x_1' = x_1 + u$, $x_2' = 2 x_2 + u$ với một đầu vào. Ở đây $B = (1, 1)^{\mathsf T}$ và $AB = (1, 2)^{\mathsf T}$, và hai cột này độc lập. Theo @thm:ctrb-image, không gian tới được là $\mathbb{R}^2$ với mọi thời gian. Nếu tốc độ tăng thứ hai cũng bằng $1$, thì hai tọa độ tuân theo cùng một phương trình, $x_1 - x_2$ thỏa mãn $(x_1 - x_2)' = x_1 - x_2$, và điều khiển không thể thay đổi hiệu này. Hạng của $\mathcal{C}(A, B)$ nhận ra sự khác biệt đó, và mục này biến nó thành một tiêu chuẩn.
+Xét hệ chéo $x_1' = x_1 + u$, $x_2' = 2 x_2 + u$ với một đầu vào. Ở đây $B = (1, 1)^{\mathsf T}$ và $AB = (1, 2)^{\mathsf T}$, và hai cột này độc lập. Theo @thm:ctrb-image, không gian tới được là $\mathbb{R}^2$ với mọi thời gian. Nếu tốc độ tăng thứ hai cũng bằng $1$, thì hai tọa độ tuân theo cùng một phương trình, $x_1 - x_2$ thỏa $(x_1 - x_2)' = x_1 - x_2$, và điều khiển không thể thay đổi hiệu này. Hạng của $\mathcal{C}(A, B)$ nhận ra sự khác biệt đó, và mục này biến nó thành một tiêu chuẩn.
 
 ## Định lý
 

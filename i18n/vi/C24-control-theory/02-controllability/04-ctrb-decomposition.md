@@ -55,7 +55,7 @@ Về @eq:ctrb-hautus: nếu $\lambda$ không là trị riêng của $A$, thì $\
 Điều kiện @eq:ctrb-hautus là **tiêu chuẩn Hautus**. Nó chỉ ra các mốt mà điều khiển bỏ sót: các trị riêng của $A_{22}$. Một vectơ hàng $q$ với $qA = \lambda q$ là một vectơ riêng trái của $A$, và tiêu chuẩn nói rằng cặp không điều khiển được khi và chỉ khi có một vectơ riêng trái trực giao với mọi cột của $B$.
 
 ::: example ex:ctrb-tanks-hautus (Các bể với lưu lượng vào ở bể giữa)
-Với $A$ của @ex:ctrb-tanks và $b = e_2$, hàng $q = (1, 0, -1)$ thỏa mãn $qA = (-1, 0, 1) = -q$ và $qb = 0$. Vậy tiêu chuẩn Hautus không thỏa mãn tại $\lambda = -1$. Để có một phép phân tích, lấy cơ sở $e_2$, $e_1 + e_3$ của $V$ và thêm $e_1 - e_3$. Khi đó $A e_2 = -2 e_2 + (e_1 + e_3)$, $A(e_1 + e_3) = 2 e_2 - (e_1 + e_3)$ và $A(e_1 - e_3) = -(e_1 - e_3)$. Với $S = [e_2, e_1 + e_3, e_1 - e_3]$,
+Với $A$ của @ex:ctrb-tanks và $b = e_2$, hàng $q = (1, 0, -1)$ thỏa $qA = (-1, 0, 1) = -q$ và $qb = 0$. Vậy tiêu chuẩn Hautus không thỏa mãn tại $\lambda = -1$. Để có một phép phân tích, lấy cơ sở $e_2$, $e_1 + e_3$ của $V$ và thêm $e_1 - e_3$. Khi đó $A e_2 = -2 e_2 + (e_1 + e_3)$, $A(e_1 + e_3) = 2 e_2 - (e_1 + e_3)$ và $A(e_1 - e_3) = -(e_1 - e_3)$. Với $S = [e_2, e_1 + e_3, e_1 - e_3]$,
 $$ A_{11} = \begin{bmatrix} -2 & 2 \\ 1 & -1 \end{bmatrix} , \qquad A_{12} = 0 , \qquad A_{22} = -1 , \qquad B_1 = \begin{bmatrix} 1 \\ 0 \end{bmatrix} . $$
 Các trị riêng của $A_{11}$ là $0$ và $-3$, và mốt $-1$ mà lưu lượng vào bỏ sót là sự giảm dần của $x_1 - x_3$.
 :::

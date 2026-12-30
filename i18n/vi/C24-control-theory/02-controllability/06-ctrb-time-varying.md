@@ -27,7 +27,7 @@ Hàm $\Phi$ liên tục, nên hàm dưới dấu tích phân bị chặn và đo
 
 Nếu $W$ khả nghịch, thì điều khiển trong phát biểu bị chặn và đo được, do đó chấp nhận được, và $Lu = W W^{-1} d = d$. Vậy nó đưa $x^0$ tới $x^1$.
 
-Nếu $W$ không khả nghịch, lấy $w \ne 0$ với $Ww = 0$. Khi đó $w^{\mathsf T} W w = 0$, nên $w^{\mathsf T} \Phi(t_1, s) B(s) = 0$ với hầu hết mọi $s$, và $w^{\mathsf T} Lu = 0$ với mọi $u$. Từ $x^0 = 0$, mỗi điểm tới được đều trực giao với $w$, nên không tới được điểm $w$.
+Nếu $W$ không khả nghịch, lấy $w \ne 0$ với $Ww = 0$. Khi đó $w^{\mathsf T} W w = 0$, nên $w^{\mathsf T} \Phi(t_1, s) B(s) = 0$ với hầu hết $s$, và $w^{\mathsf T} Lu = 0$ với mọi $u$. Từ $x^0 = 0$, mỗi điểm tới được đều trực giao với $w$, nên không tới được điểm $w$.
 :::
 
 Với $A$ và $B$ hằng trên $[0, T]$, ta có $\Phi(T, s) = e^{A(T - s)}$, và phép đổi biến $r = T - s$ cho $W(0, T) = W_T$. Mệnh đề này chứa @thm:ctrb-kalman (b), với một $T$.
@@ -52,7 +52,7 @@ Bước 1, các đạo hàm. Theo @prop:fbck-linear, $s \mapsto \Phi(t_1, s) = \
 $$ \frac{d}{ds} \big[ \Phi(t_1, s) B_i(s) \big] = -\Phi(t_1, s) A(s) B_i(s) + \Phi(t_1, s) B_i'(s) = -\Phi(t_1, s) B_{i+1}(s) . $$
 Vậy $g_w(s) = w^{\mathsf T} \Phi(t_1, s) B(s)$ có các đạo hàm $g_w^{(i)}(s) = (-1)^i w^{\mathsf T} \Phi(t_1, s) B_i(s)$ với mọi vectơ hàng $w^{\mathsf T}$.
 
-Bước 2, phần 1. Giả sử hệ không điều khiển được. Chứng minh của @prop:ctrb-interval cho một $w \ne 0$ với $g_w = 0$ hầu khắp nơi trên $[t_0, t_1]$, do đó khắp nơi trên đoạn này, vì $g_w$ liên tục. Khi đó mọi đạo hàm của $g_w$ bằng không trên $(t_0, t_1)$, và do tính liên tục, bằng không trên $[t_0, t_1]$. Tại $\bar t$, điều này nói rằng $z^{\mathsf T} = w^{\mathsf T} \Phi(t_1, \bar t)$ thỏa mãn $z^{\mathsf T} B_i(\bar t) = 0$ với mọi $i$. Vì $\Phi(t_1, \bar t)$ khả nghịch, $z \ne 0$, và hạng tại $\bar t$ nhỏ hơn $n$ với mọi $k$.
+Bước 2, phần 1. Giả sử hệ không điều khiển được. Chứng minh của @prop:ctrb-interval cho một $w \ne 0$ với $g_w = 0$ hầu khắp nơi trên $[t_0, t_1]$, do đó khắp nơi trên đoạn này, vì $g_w$ liên tục. Khi đó mọi đạo hàm của $g_w$ bằng không trên $(t_0, t_1)$, và do tính liên tục, bằng không trên $[t_0, t_1]$. Tại $\bar t$, điều này nói rằng $z^{\mathsf T} = w^{\mathsf T} \Phi(t_1, \bar t)$ thỏa $z^{\mathsf T} B_i(\bar t) = 0$ với mọi $i$. Vì $\Phi(t_1, \bar t)$ khả nghịch, $z \ne 0$, và hạng tại $\bar t$ nhỏ hơn $n$ với mọi $k$.
 
 Bước 3, phần 2. Giả sử tại $\bar t \in J$, hạng nhỏ hơn $n$ với mọi $k$. Các bao tuyến tính của các cột của $B_0(\bar t), \dots, B_k(\bar t)$ lớn dần theo $k$, nên chúng dừng lại ở một không gian con thực sự, và có một $z \ne 0$ trực giao với tất cả chúng. Đặt $w^{\mathsf T} = z^{\mathsf T} \Phi(\bar t, t_1)$. Khi đó $w^{\mathsf T} \Phi(t_1, \bar t) = z^{\mathsf T}$, và theo Bước 1, mọi đạo hàm của $g = g_w$ bằng không tại $\bar t$. Ma trận chuyển vị $\Psi(s) = \Phi(t_1, s)^{\mathsf T}$ là nghiệm của $\Psi' = -A(s)^{\mathsf T} \Psi$. Tại mỗi $c \in J$, các phần tử của $A$ là các chuỗi lũy thừa theo $s - c$ hội tụ với $|s - c| < R_c$, trong đó ta chọn $R_c > 0$ đủ nhỏ để $(c - R_c, c + R_c) \subseteq J$. Theo @thm:frob-analytic, sau phép tịnh tiến $t = s - c$, các phần tử của $\Psi$ là các chuỗi lũy thừa hội tụ trên $(c - R_c, c + R_c)$. Vậy $g$, được tạo từ các tổng và tích của những chuỗi như vậy, là một [[analytic-function|hàm giải tích]] trên $J$. Cho $Z$ là tập các $s \in J$ tại đó mọi đạo hàm của $g$ bằng không. Tập này chứa $\bar t$, và nó đóng trong $J$, vì mỗi $g^{(i)}$ liên tục. Nó mở: tại $s \in Z$, chuỗi lũy thừa của $g$ quanh $s$ có các hệ số $g^{(i)}(s)/i! = 0$ theo @cor:ps-smooth, nên $g = 0$ gần $s$. Vì $J$ là một khoảng, $Z = J$. Vậy $g = 0$ trên $[t_0, t_1]$, $w^{\mathsf T} W(t_0, t_1) w = 0$ với $w \ne 0$, và theo @prop:ctrb-interval hệ không điều khiển được.
 :::
@@ -67,10 +67,10 @@ Phần 2 cần dữ liệu giải tích. Một hàm $b$ thuộc lớp $C^\infty$
 
 Cho $X \subseteq \mathbb{R}^n$ mở và $f : X \times \mathbb{R}^m \to \mathbb{R}^n$ thuộc lớp $C^1$. Cho $\bar u$ chấp nhận được trên $[0, T]$ và $\bar x$ là nghiệm của $x' = f(x, \bar u)$ trên $[0, T]$. Hệ tuyến tính hóa dọc theo $(\bar x, \bar u)$ là @eq:ctrb-tv-system với
 $$ A(t) = D_x f(\bar x(t), \bar u(t)) , \qquad B(t) = D_u f(\bar x(t), \bar u(t)) . $$
-Các phần tử này bị chặn và đo được: $D f$ liên tục, và $(\bar x(t), \bar u(t))$ nằm trong một tập compact với hầu hết mọi $t$.
+Các phần tử này bị chặn và đo được: $D f$ liên tục, và $(\bar x(t), \bar u(t))$ nằm trong một tập compact với hầu hết $t$.
 
 ::: corollary cor:ctrb-local (Tính điều khiển được địa phương dọc theo một nghiệm) {lean="none: chưa có kế hoạch gắn với Lean"}
-Cho $U = \mathbb{R}^m$, và cho hệ tuyến tính hóa dọc theo $(\bar x, \bar u)$ điều khiển được trên $[0, T]$. Khi đó với mọi $\varepsilon > 0$, các điểm cuối $x(T)$ của những nghiệm xuất phát từ $x(0) = \bar x(0)$ với các điều khiển $u$, $\lVert u - \bar u \rVert_\infty < \varepsilon$, mà tồn tại trên $[0, T]$, lấp đầy một lân cận của $\bar x(T)$. Điều tương tự đúng khi $U \ne \mathbb{R}^m$ chứa quả cầu mở bán kính $\rho > 0$ tâm $\bar u(t)$ với hầu hết mọi $t$, với mọi $\varepsilon \le \rho$.
+Cho $U = \mathbb{R}^m$, và cho hệ tuyến tính hóa dọc theo $(\bar x, \bar u)$ điều khiển được trên $[0, T]$. Khi đó với mọi $\varepsilon > 0$, các điểm cuối $x(T)$ của những nghiệm xuất phát từ $x(0) = \bar x(0)$ với các điều khiển $u$, $\lVert u - \bar u \rVert_\infty < \varepsilon$, mà tồn tại trên $[0, T]$, lấp đầy một lân cận của $\bar x(T)$. Điều tương tự đúng khi $U \ne \mathbb{R}^m$ chứa hình cầu mở bán kính $\rho > 0$ tâm $\bar u(t)$ với hầu hết $t$, với mọi $\varepsilon \le \rho$.
 :::
 
 ::: proof
@@ -80,7 +80,7 @@ mở trong $\mathbb{R}^n$ và chứa $0$. Ánh xạ $F = E_T \circ G$ thuộc l�
 $$ DF(0) e_i = DE_T(\bar x(0), \bar u)(0, v_i) = \int_0^T \Phi(T, s) B(s) B(s)^{\mathsf T} \Phi(T, s)^{\mathsf T} M^{-1} e_i \, ds = e_i , $$
 nên $DF(0) = I$. Bây giờ @thm:inverse-function áp dụng được cho $F$ trên tập mở $O$ tại $0$: có các tập mở $V \ni 0$ trong $O$ và $W \ni F(0) = \bar x(T)$ với $F(V) = W$. Mỗi điểm của $W$ là điểm cuối ứng với một điều khiển $\bar u + \sum_i c_i v_i$ với $c \in O$, và điều khiển này cách $\bar u$ không quá $\varepsilon$.
 
-Nếu $U$ chứa các quả cầu bán kính $\rho$ và $\varepsilon \le \rho$, thì các điều khiển này nhận giá trị trong $U$ hầu khắp nơi, và cùng chứng minh đó áp dụng được.
+Nếu $U$ chứa các hình cầu bán kính $\rho$ và $\varepsilon \le \rho$, thì các điều khiển này nhận giá trị trong $U$ hầu khắp nơi, và cùng chứng minh đó áp dụng được.
 :::
 
 Tại một điểm cân bằng, với $f(\bar x, \bar u) = 0$ và $\bar x$ và $\bar u$ hằng, các ma trận $A$ và $B$ là hằng, và giả thiết là điều kiện hạng Kalman. Khi đó theo @thm:ctrb-kalman, giả thiết đúng trên mọi khoảng $[0, T]$. Vậy với mọi $T > 0$, dù ngắn tới đâu, các trạng thái tới được từ $\bar x$ tại thời điểm $T$ lấp đầy một lân cận của $\bar x$. Chương 11 dùng hệ quả này dọc theo một đường cong không hằng.
