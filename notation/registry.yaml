@@ -645,6 +645,8 @@ symbols:
         meaning: 'the normal cone of a convex body K at a point x, as N(K, x)'
       - scope: G26/03-polytopes
         meaning: 'the normal cone of a polytope P at a face F, the u with F in F(P, u), as N(P, F)'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the nerve of a category, as N(\mathcal{C})'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -8369,6 +8371,8 @@ symbols:
         meaning: 'the weighted degree of the vertex i'
       - scope: D13/09-geometric-lattices
         meaning: 'the number of neighbours of v_i among v_{i+1}, ..., v_n in a perfect elimination order'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the i-th face of a simplicial set, from X_n to X_{n-1}'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -22223,6 +22227,9 @@ symbols:
     meaning: 'the angle at which the quotient of Goemans and Williamson is smallest, about 133.56 degrees'
     concept: random-hyperplane-rounding
     volume: C7
+    local:
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the map X_n -> X_m of a simplicial set given by an order-preserving map \theta from [m] to [n]'
   # N23 Special Functions, Asymptotics and Approximation, Chapter 10
   - latex: 'I^\alpha f'
     meaning: 'the fractional integral of order \alpha > 0 of f, the integral of (t - u)^{\alpha - 1} f(u)/\Gamma(\alpha) over (0, t)'
@@ -23947,4 +23954,11 @@ symbols:
   - latex: '\widehat{\mathcal{A}}'
     meaning: 'the Rezk completion of \mathcal{A}, made of presheaves merely isomorphic to representable ones'
     concept: rezk-completion
+    volume: F11
+  # F11 Homotopy Type Theory, Chapter 12
+  - latex: '\Lambda^{.}_{.}'
+    meaning: 'a horn: the faces of an n-simplex but the k-th, with equal common faces'
+    volume: F11
+  - latex: '\Phi_B'
+    meaning: 'the map that sends f : C -> B to the pair of f(base) and the image of the loop'
     volume: F11
