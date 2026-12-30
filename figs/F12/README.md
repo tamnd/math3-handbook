@@ -4,6 +4,13 @@ Written by `mhb figs --index --volume F12`; do not edit. Each picture is drawn f
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
+| <img src="f12-arch-lever.svg" width="220" alt="f12-arch-lever"><br>f12-arch-lever | [f12-arch-lever.py `draw`](f12-arch-lever.py#L43) |  |  |
+| <img src="f12-arch-neusis.svg" width="220" alt="f12-arch-neusis"><br>f12-arch-neusis | [f12-arch-neusis.py `draw`](f12-arch-neusis.py#L28) |  |  |
+| <img src="f12-arch-parabola-segment.svg" width="220" alt="f12-arch-parabola-segment"><br>f12-arch-parabola-segment | [f12-arch-parabola-segment.py `draw`](f12-arch-parabola-segment.py#L35) | fig:arch-parabola-segment | [F12-history-of-mathematics/04-archimedes-and-apollonius/index.md:7](../../content/F12-history-of-mathematics/04-archimedes-and-apollonius/index.md#L7) |
+| <img src="f12-arch-polygons.svg" width="220" alt="f12-arch-polygons"><br>f12-arch-polygons | [f12-arch-polygons.py `draw`](f12-arch-polygons.py#L40) |  |  |
+| <img src="f12-arch-sphere-cylinder.svg" width="220" alt="f12-arch-sphere-cylinder"><br>f12-arch-sphere-cylinder | [f12-arch-sphere-cylinder.py `draw`](f12-arch-sphere-cylinder.py#L27) |  |  |
+| <img src="f12-arch-spiral.svg" width="220" alt="f12-arch-spiral"><br>f12-arch-spiral | [f12-arch-spiral.py `draw`](f12-arch-spiral.py#L34) |  |  |
+| <img src="f12-arch-symptoms.svg" width="220" alt="f12-arch-symptoms"><br>f12-arch-symptoms | [f12-arch-symptoms.py `draw`](f12-arch-symptoms.py#L38) |  |  |
 | <img src="f12-eucl-anthyphairesis.svg" width="220" alt="f12-eucl-anthyphairesis"><br>f12-eucl-anthyphairesis | [f12-eucl-anthyphairesis.py `draw`](f12-eucl-anthyphairesis.py#L44) | fig:eucl-anthyphairesis | [F12-history-of-mathematics/03-greek-mathematics/04-eucl-anthyphairesis.md:46](../../content/F12-history-of-mathematics/03-greek-mathematics/04-eucl-anthyphairesis.md#L46) |
 | <img src="f12-eucl-descent.svg" width="220" alt="f12-eucl-descent"><br>f12-eucl-descent | [f12-eucl-descent.py `draw`](f12-eucl-descent.py#L36) | fig:eucl-descent | [F12-history-of-mathematics/03-greek-mathematics/index.md:7](../../content/F12-history-of-mathematics/03-greek-mathematics/index.md#L7) |
 | <img src="f12-eucl-eudoxus.svg" width="220" alt="f12-eucl-eudoxus"><br>f12-eucl-eudoxus | [f12-eucl-eudoxus.py `draw`](f12-eucl-eudoxus.py#L28) | fig:eucl-eudoxus | [F12-history-of-mathematics/03-greek-mathematics/05-eucl-eudoxus.md:23](../../content/F12-history-of-mathematics/03-greek-mathematics/05-eucl-eudoxus.md#L23) |
@@ -29,4 +36,9 @@ Written by `mhb figs --index --volume F12`; do not edit. Each picture is drawn f
 
 ## Figures no text uses
 
-None.
+- f12-arch-lever
+- f12-arch-neusis
+- f12-arch-polygons
+- f12-arch-sphere-cylinder
+- f12-arch-spiral
+- f12-arch-symptoms
