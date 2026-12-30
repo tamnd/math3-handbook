@@ -1,0 +1,11 @@
+key: openai2026petty
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Petty's projection-volume conjecture in dimensions at least four"
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Pettys-projection-volume-conjecture-in-dimensions-at-least-four-September-24-2026/paper.pdf
+open: true
+note: Claims that the ellipsoids are the unique minimizers of the volume of the projection body at fixed volume in each dimension at least four. Section 1 reports a preprint of Chen, Feng, Li, Xi and Xu that claims dimension three. Not refereed.

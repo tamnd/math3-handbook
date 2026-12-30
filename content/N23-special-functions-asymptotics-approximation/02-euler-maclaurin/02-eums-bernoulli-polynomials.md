@@ -6,10 +6,13 @@ title: Bernoulli polynomials
 
 The Bernoulli numbers are the coefficients in the power series of $\frac{t}{e^t - 1}$. A factor $e^{xt}$ makes polynomials of them.
 
-::: definition def:eums-bernoulli-polynomial (Bernoulli polynomials) {lean="none: the tie to Polynomial.bernoulli comes with the Lean module"}
+::: definition def:eums-bernoulli-polynomial (Bernoulli polynomials)
 Let $x \in \mathbb{C}$. The numbers $B_n(x)$, $n = 0, 1, 2, \dots$, are the coefficients in
 $$ \frac{t \, e^{xt}}{e^t - 1} = \sum_{n=0}^{\infty} \frac{B_n(x)}{n!} \, t^n , \qquad |t| < 2\pi , $$ {#eq:eums-generating}
 where the left side has the value 1 at $t = 0$. The function $B_n$ is the **Bernoulli polynomial** of degree $n$.
+:::
+
+::: lean def:eums-bernoulli-polynomial
 :::
 
 The left side is holomorphic in the disc $|t| < 2\pi$, so the power series exists. For $x = 0$ it is @eq:laur-bernoulli, and therefore $B_n(0) = B_n$. We multiply that series by $e^{xt} = \sum_n x^n t^n / n!$ and compare the coefficients:
@@ -17,7 +20,7 @@ $$ B_n(x) = \sum_{k=0}^{n} \binom nk B_k \, x^{n-k} . $$ {#eq:eums-bernoulli-exp
 So $B_n$ is a polynomial of degree $n$ with the first coefficient $B_0 = 1$. The first ones are
 $$ B_0(x) = 1 , \qquad B_1(x) = x - \tfrac12 , \qquad B_2(x) = x^2 - x + \tfrac16 , \qquad B_3(x) = x^3 - \tfrac32 x^2 + \tfrac12 x . $$ {#eq:eums-first-polynomials}
 
-::: proposition prop:eums-bernoulli-rules (Rules for the Bernoulli polynomials) {lean="none: Mathlib has parts 1 to 3; the tie comes with the Lean module"}
+::: proposition prop:eums-bernoulli-rules (Rules for the Bernoulli polynomials)
 For all $x \in \mathbb{C}$:
 
 1. $B_n'(x) = n B_{n-1}(x)$ for $n \ge 1$.
@@ -43,6 +46,9 @@ The right side is @eq:eums-generating with $-t$ in place of $t$, so its coeffici
 *Part 5.* Put $x = 0$ in part 2. The difference $B_n(1) - B_n(0)$ is 0 for $n \ge 2$ and 1 for $n = 1$. For $n = 0$ both values are 1.
 :::
 
+::: lean prop:eums-bernoulli-rules
+:::
+
 N8 defines a family of polynomials by the value $B_0(x) = 1$ and the two rules in parts 1 and 4 (@eq:ltwo-bernoulli-polynomials). These rules fix the family, so it is the same one.
 
 Part 2 was the reason for which Jacob Bernoulli found these numbers. For integers $m \ge 1$ and $N \ge 1$ we take $n = m + 1$ and add the equations for $x = 0, 1, \dots, N - 1$:
@@ -59,7 +65,7 @@ The Bernoulli polynomials $B_1$ (solid), $B_2$ (dashed), $B_3$ (dotted) and $B_4
 
 In the picture $B_2$ has its largest value at the two ends, and $B_4$ has its smallest value there. This goes on with changing sides, and it is the reason for the good error bounds in the next section.
 
-::: lemma lem:eums-sign (The sign of a Bernoulli polynomial) {lean="none: Mathlib has no statement on the sign of Bernoulli polynomials"}
+::: lemma lem:eums-sign (The sign of a Bernoulli polynomial)
 For each integer $m \ge 1$:
 
 1. $(-1)^m B_{2m-1}(x) > 0$ for $0 < x < \frac12$.
@@ -81,6 +87,9 @@ So $h$ is strictly concave on $[0, \frac12]$. We have $h(0) = (-1)^{m+1} B_{2m+1
 *Part 3.* The integral of $(-1)^m (B_{2m}(x) - B_{2m})$ over $[0, 1]$ is positive by part 2. By part 4 of @prop:eums-bernoulli-rules it is $-(-1)^m B_{2m}$.
 :::
 
+::: lean lem:eums-sign
+:::
+
 ## The periodic extension
 
 The *periodic Bernoulli function* is
@@ -93,7 +102,7 @@ Each step of integration makes the function smoother, as @fig:eums-periodic show
 The periodic functions $\tilde B_1$, $\tilde B_2$ and $\tilde B_3$ on $[-1, 3]$. The first one jumps at the integers, and the dots mark its values there. The second one has corners at the integers. The third one has a continuous derivative.
 :::
 
-::: proposition prop:eums-fourier (Fourier series of the periodic Bernoulli functions) {lean="none: Mathlib has the case n at least 2; the tie comes with the Lean module"}
+::: proposition prop:eums-fourier (Fourier series of the periodic Bernoulli functions)
 Let $n \ge 1$. Then
 $$ \tilde B_n(x) = - \frac{n!}{(2\pi i)^n} \sum_{k \ne 0} \frac{e^{2\pi i k x}}{k^n} $$ {#eq:eums-fourier}
 in the following sense.
@@ -114,6 +123,9 @@ $$ S_K(x) = x - \frac12 - \int_{1/2}^{x} \frac{\sin (2K + 1) \pi u}{\sin \pi u} 
 For $x \in [\delta, 1 - \delta]$ we have $\sin \pi u \ge \sin \pi \delta$ on the path of integration. Integration by parts takes $\sin (2K + 1) \pi u$ to $-\cos((2K + 1) \pi u) / ((2K + 1) \pi)$. So the integral is at most
 $$ \frac{1}{(2K + 1) \pi} \Big( \frac{2}{\sin \pi \delta} + \frac{\pi}{2 \sin^2 \pi \delta} \Big) $$
 in absolute value, and this tends to 0. The limit $x - \frac12$ is $\tilde B_1(x)$.
+:::
+
+::: lean prop:eums-fourier
 :::
 
 At an integer the partial sums for $n = 1$ have the limit 0, the mean of the two one-sided limits of $\tilde B_1$, and not the value $-\frac12$. In an integral this makes no difference.

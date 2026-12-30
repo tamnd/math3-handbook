@@ -22,6 +22,9 @@ $$ Q(f, \pi) = \sum_{k=1}^{m} \big(f(t_k) - f(t_{k-1})\big)^2 . $$
 If $Q(f, \pi_n) \to q$ along a sequence of partitions with $\lvert \pi_n \rvert \to 0$, then $f$ has the **quadratic variation** $q$ on $[0, t]$ along $(\pi_n)$.
 :::
 
+::: lean def:brown-quadratic-variation
+:::
+
 A function with a continuous derivative has the quadratic variation $0$: by the mean value theorem, $Q(f, \pi) \le \max \lvert f' \rvert^2 \sum_k (t_k - t_{k-1})^2 \le \max \lvert f' \rvert^2 \, \lvert \pi \rvert \, t$.
 
 ::: theorem thm:brown-quadratic-variation (Quadratic variation of Brownian motion)
@@ -34,9 +37,12 @@ If $\sum_n \lvert \pi_n \rvert < \infty$, for instance for the dyadic partitions
 Write $\Delta_k = B_{t_k} - B_{t_{k-1}}$ and $h_k = t_k - t_{k-1}$. Then $Q(B, \pi) - t = \sum_k (\Delta_k^2 - h_k)$. The terms are independent with the mean $0$, and since $\mathbb{E} \Delta_k^4 = 3 h_k^2$, each has the variance $3h_k^2 - h_k^2 = 2h_k^2$. The variance of the sum is $2 \sum_k h_k^2 \le 2 \lvert \pi \rvert \sum_k h_k = 2 \lvert \pi \rvert \, t$. For the second claim, Chebyshev's inequality gives $\mathbb{P}\big(\lvert Q(B, \pi_n) - t \rvert > \varepsilon\big) \le 2 \lvert \pi_n \rvert t / \varepsilon^2$. These bounds have a finite sum, and Borel and Cantelli (P1, @thm:borel-cantelli-first) give the almost sure limit.
 :::
 
+::: lean thm:brown-quadratic-variation
+:::
+
 The Go test checks the variance. For the uniform partition of $[0, 1]$ into $64$ pieces it is $2 \cdot 64 \cdot 64^{-2} = 0.03125$. Over $20\,000$ paths from seed $6$, the mean of $Q$ is $0.9984$ and its sample variance is $0.03171$.
 
-::: algorithm alg:brown-quadratic-variation (Quadratic variation along dyadic partitions)
+::: algorithm alg:brown-quadratic-variation (Quadratic variation along dyadic partitions) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/brownian/brownian.go region=qv
 // QuadVar returns the sums of squared increments of a path given at the
 // times k 2^-L, k = 0, ..., 2^L, along the dyadic partitions of mesh 2^-j
@@ -68,6 +74,9 @@ $$ Q(B, \pi_n) \le \max_k \lvert \Delta_k \rvert \cdot V(B, \pi_n) . $$
 By @thm:brown-quadratic-variation, applied to the shifted motion of @thm:brown-invariance, $Q(B, \pi_n) \to t - s > 0$ almost surely. The path is uniformly continuous on $[s, t]$, so $\max_k \lvert \Delta_k \rvert \to 0$. Hence $V(B, \pi_n) \to \infty$. The rational pairs are countable, and each interval contains one.
 :::
 
+::: lean prop:brown-unbounded-variation
+:::
+
 The mean variation in the table is $\mathbb{E} \lvert \Delta_k \rvert = \sqrt{2 h / \pi}$ summed over $2^j$ pieces of length $h = 2^{-j}$, which gives $\sqrt{2/\pi} \, 2^{j/2}$. So a Stieltjes integral $\int f \, dB$ cannot be defined path by path for general continuous integrands, such as $f = B$. Itô's integral in P6 uses @thm:brown-quadratic-variation instead, through the rule $(dB_t)^2 = dt$.
 
 ## No derivative anywhere
@@ -92,6 +101,9 @@ $$ \Omega_{M,n} = \bigcup_{k=1}^{n} \bigcap_{j=k+1}^{k+3} \Big\{ \lvert B_{j/n} 
 The three increments are independent with the law $N(0, 1/n)$, and the density of $N(0, 1)$ is at most $1/\sqrt{2\pi}$. So
 $$ \mathbb{P}(\Omega_{M,n}) \le n \, \mathbb{P}\Big( \lvert Z \rvert \le \frac{8M}{\sqrt{n}} \Big)^3 \le n \Big( \frac{16 M}{\sqrt{2\pi n}} \Big)^3 \to 0 . $$
 So $A_{M,m}$ lies in an event of probability $0$. The union of the countably many $A_{M,m}$ contains each path with a derivative somewhere in $[0, 1)$.
+:::
+
+::: lean thm:brown-nowhere-differentiable
 :::
 
 The proof is due to Dvoretzky, Erdős and Kakutani [@dvoretzky1961]. Three increments are needed: with two, the bound is $n \cdot (16M)^2 / (2\pi n)$, which does not tend to $0$. The proof even shows that no point has $\limsup_{s \downarrow t} \lvert B_s - B_t \rvert / (s - t) < \infty$. Paley, Wiener and Zygmund proved the theorem first, in 1933 [@paley1933b].

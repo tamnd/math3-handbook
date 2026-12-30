@@ -46,6 +46,9 @@ For complex $z, w$ and real $\theta$:
 4. Write $z = a + ib$. By part 3, $e^{zx} = e^{ax} \cos bx + i e^{ax} \sin bx$. Differentiate the real and the imaginary parts with @thm:sin-cos-derivatives and collect the terms: the derivative is $(a + ib) e^{ax} (\cos bx + i \sin bx) = z e^{zx}$.
 :::
 
+::: lean lem:chf-complex-exp
+:::
+
 Part 1 with $z = i\alpha$ and $w = i\beta$ says $e^{i(\alpha + \beta)} = e^{i\alpha} e^{i\beta}$. Its real and imaginary parts are the addition formulas of @prop:elem-addition. Multiplication by $e^{i\theta}$ is the rotation of the plane by the angle $\theta$.
 
 ## Complex random variables
@@ -55,6 +58,9 @@ A complex function is integrable when its real and imaginary parts are, and its 
 ::: definition def:chf-complex-expectation (Complex random variable and its mean)
 A **complex random variable** is a map $Z = U + iV$ from a probability space to $\mathbb{C}$ whose real part $U$ and imaginary part $V$ are random variables. It is integrable if $\mathbb{E}\lvert Z \rvert < \infty$, and then its mean is
 $$ \mathbb{E}[Z] = \mathbb{E}[U] + i \, \mathbb{E}[V] . $$
+:::
+
+::: lean def:chf-complex-expectation
 :::
 
 Since $\max(\lvert U \rvert, \lvert V \rvert) \le \lvert Z \rvert \le \lvert U \rvert + \lvert V \rvert$, the variable $Z$ is integrable if and only if $U$ and $V$ are. The mean is linear for complex coefficients: $\mathbb{E}[cZ + W] = c \, \mathbb{E}[Z] + \mathbb{E}[W]$, as one checks by writing out the real and imaginary parts of $cZ$. Also $\mathbb{E}[\overline{Z}] = \overline{\mathbb{E}[Z]}$. If $Z = g(X)$ for a random variable $X$ with the law $\mu$ and a Borel function $g : \mathbb{R} \to \mathbb{C}$, the change of variables formula (@thm:pexp-change-variables), applied to the real and imaginary parts, gives $\mathbb{E}[g(X)] = \int g \, d\mu$.
@@ -68,6 +74,9 @@ If $Z$ is an integrable complex random variable, then $\lvert \mathbb{E}[Z] \rve
 ::: proof
 If $\mathbb{E}[Z] = 0$ there is nothing to prove. Otherwise let $w = \overline{\mathbb{E}[Z]} / \lvert \mathbb{E}[Z] \rvert$, so that $\lvert w \rvert = 1$ and $w \, \mathbb{E}[Z] = \lvert \mathbb{E}[Z] \rvert$. Then $\mathbb{E}[wZ] = \lvert \mathbb{E}[Z] \rvert$ is real, so it equals its real part:
 $$ \lvert \mathbb{E}[Z] \rvert = \mathbb{E}[\operatorname{Re}(wZ)] \le \mathbb{E}\lvert wZ \rvert = \mathbb{E}\lvert Z \rvert . $$
+:::
+
+::: lean lem:chf-modulus
 :::
 
 In @ex:chf-circle the mean of points of modulus $1$ has the modulus $0.2742$ at $t = 3$. Equality holds in @lem:chf-modulus only when the points have one direction, almost surely, which happens for all $t$ only when $X$ is constant.

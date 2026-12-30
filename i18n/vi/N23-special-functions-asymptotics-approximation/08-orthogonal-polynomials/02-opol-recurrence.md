@@ -1,7 +1,7 @@
 ---
 title: "Một độ đo và hệ thức truy hồi của độ đo"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/02-opol-recurrence.md
-source_hash: "c52333a4"
+source_hash: "5dd1699e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,15 +17,18 @@ Trong chương này, $\mu$ là một độ đo Borel dương trên $\mathbb{R}$ 
 
 Ta dùng tích trong $\langle f, g \rangle = \int \overline{f} \, g \, d\mu$ của $L^2(\mu)$. Mọi đa thức đều thuộc không gian này. Không đa thức nào khác 0 có chuẩn bằng 0. Thật vậy, giả sử $\int |p|^2 \, d\mu = 0$. Khi đó $p = 0$ hầu khắp nơi (@prop:lint-zero-ae). Nếu $p(x) \ne 0$ tại một điểm $x$ của giá thì $p \ne 0$ trên một khoảng nhỏ quanh $x$. Khoảng này có độ đo dương, và đó là một mâu thuẫn. Vậy $p$ triệt tiêu trên giá, và một đa thức có vô hạn không điểm thì bằng 0.
 
-::: definition def:opol-orthonormal (Đa thức trực chuẩn) {lean="none: Mathlib không có đa thức trực giao của một độ đo"}
+::: definition def:opol-orthonormal (Đa thức trực chuẩn)
 Các **đa thức trực chuẩn của một độ đo** $\mu$ là các đa thức $p_0, p_1, p_2, \dots$ sao cho $p_n$ có bậc $n$ với hệ số đầu $\kappa_n > 0$, và
 $$ \int p_m \, p_n \, d\mu = \begin{cases} 1 & \text{nếu } m = n , \\ 0 & \text{nếu } m \ne n . \end{cases} $$ {#eq:opol-orthonormal}
 Hệ số đầu là hệ số của $x^n$. Ta đặt $p_{-1} = 0$.
 :::
 
+::: lean def:opol-orthonormal
+:::
+
 Định lý tiếp theo nói rằng các đa thức này tồn tại và duy nhất. Nếu ta biết $p_0, \dots, p_{n}$ thì các đa thức này tạo thành một cơ sở của không gian các đa thức bậc không vượt quá $n$. Vậy @eq:opol-orthonormal nói rằng $p_n$ trực giao với mọi đa thức bậc nhỏ hơn $n$. Ta luôn dùng tính chất này.
 
-::: theorem thm:opol-recurrence (Hệ thức truy hồi) {lean="none: Mathlib không có đa thức trực giao của một độ đo"}
+::: theorem thm:opol-recurrence (Hệ thức truy hồi)
 Độ đo $\mu$ có đúng một dãy đa thức trực chuẩn, và các hệ số của các đa thức này là số thực. Với
 $$ a_n = \frac{\kappa_{n-1}}{\kappa_n} > 0 \quad (n \ge 1) , \qquad b_n = \int x \, p_n(x)^2 \, d\mu(x) \in \mathbb{R} \quad (n \ge 0) $$ {#eq:opol-ab}
 các đa thức này thỏa mãn, với mọi $n \ge 0$,
@@ -43,6 +46,9 @@ Các số $\langle p_j, x^n \rangle$ là số thực. Đa thức $\pi_n$ có h�
 *Hệ thức truy hồi.* Đa thức $x p_n$ có bậc $n + 1$. Vậy $x p_n = \sum_{j=0}^{n+1} c_j p_j$ với
 $$ c_j = \int x \, p_n \, p_j \, d\mu . $$
 Với $j < n - 1$, đa thức $x p_j$ có bậc nhỏ hơn $n$, nên $c_j = 0$. Tiếp theo, $c_n = b_n$ theo định nghĩa. So sánh các hệ số đầu, ta được $\kappa_n = c_{n+1} \kappa_{n+1}$, nên $c_{n+1} = a_{n+1}$. Đẳng thức này nói rằng $\int x \, p_n \, p_{n+1} \, d\mu = a_{n+1}$ với mọi $n \ge 0$. Lấy $n - 1$ thay cho $n$, ta được $c_{n-1} = a_n$ với $n \ge 1$.
+:::
+
+::: lean thm:opol-recurrence
 :::
 
 Các đa thức $\pi_n = p_n/\kappa_n$ có hệ số đầu bằng 1. Đối với các đa thức này, hệ thức truy hồi có dạng
@@ -65,7 +71,7 @@ ta đọc ra hệ thức truy hồi: $x p_1 = \frac12 p_2 + \frac{1}{\sqrt2} p_0
 
 Hệ thức truy hồi là một phương trình sai phân cấp hai theo $n$, với tham số $x$. Hai nghiệm ứng với hai tham số khác nhau cho một tổng rút gọn liên tiếp được.
 
-::: theorem thm:opol-christoffel-darboux (Công thức Christoffel-Darboux) {lean="none: Mathlib không có đa thức trực giao của một độ đo"}
+::: theorem thm:opol-christoffel-darboux (Công thức Christoffel-Darboux)
 Cho $n \ge 0$. Với mọi số phức $x \ne y$,
 $$ \sum_{j=0}^n p_j(x) \, p_j(y) = a_{n+1} \, \frac{p_{n+1}(x) \, p_n(y) - p_n(x) \, p_{n+1}(y)}{x - y} , $$ {#eq:opol-cd}
 và với mọi số phức $x$,
@@ -80,6 +86,9 @@ $$ p_{n+1}(x) p_n(y) - p_n(x) p_{n+1}(y) = \big( p_{n+1}(x) - p_{n+1}(y) \big) p
 chia cho $x - y$ rồi cho $y \to x$.
 :::
 
+::: lean thm:opol-christoffel-darboux
+:::
+
 Đây là **công thức Christoffel-Darboux**. Tổng này có một tên gọi và một ý nghĩa. Với $n \ge 1$, đặt
 $$ K_n(x, y) = \sum_{j=0}^{n-1} p_j(x) \, p_j(y) . $$ {#eq:opol-kernel}
 Nếu $p$ là một đa thức bậc nhỏ hơn $n$ thì $p = \sum_{j<n} \langle p_j, p \rangle \, p_j$. Vậy
@@ -90,7 +99,7 @@ Hàm $K_n$ là nhân của phép chiếu trực giao từ $L^2(\mu)$ lên không
 
 Một đa thức có thể nhỏ đến mức nào trong $L^2(\mu)$ nếu đa thức đó có giá trị 1 tại một điểm $x$? Câu trả lời đo xem có bao nhiêu khối lượng của $\mu$ ở gần $x$, khi nhìn với độ phân giải của bậc $n$.
 
-::: proposition prop:opol-christoffel-function (Hàm Christoffel) {lean="none: Mathlib không có đa thức trực giao của một độ đo"}
+::: proposition prop:opol-christoffel-function (Hàm Christoffel)
 Cho $x \in \mathbb{R}$ và $n \ge 1$. Trong các đa thức $p$ có hệ số phức, có bậc nhỏ hơn $n$ và có $p(x) = 1$, giá trị nhỏ nhất của $\int |p|^2 \, d\mu$ là
 $$ \lambda_n(x) = \frac{1}{\sum_{j=0}^{n-1} p_j(x)^2} = \frac{1}{K_n(x, x)} . $$ {#eq:opol-lambda}
 Chỉ đa thức $p(t) = \lambda_n(x) \, K_n(x, t)$ đạt giá trị này.
@@ -100,6 +109,9 @@ Chỉ đa thức $p(t) = \lambda_n(x) \, K_n(x, t)$ đạt giá trị này.
 Ta có $K_n(x, x) \ge p_0^2 > 0$. Đặt $\lambda = 1/K_n(x, x)$, và cho $p = \sum_{j<n} c_j \, p_j$ với $p(x) = \sum c_j \, p_j(x) = 1$. Khi đó $\int |p|^2 \, d\mu = \sum |c_j|^2$, và
 $$ 0 \le \sum_{j=0}^{n-1} |c_j - \lambda \, p_j(x)|^2 = \sum_{j=0}^{n-1} |c_j|^2 - 2\lambda \operatorname{Re} \sum_{j=0}^{n-1} c_j \, p_j(x) + \lambda^2 K_n(x, x) = \sum_{j=0}^{n-1} |c_j|^2 - \lambda . $$
 Vậy $\int |p|^2 \, d\mu \ge \lambda$, và đẳng thức xảy ra khi và chỉ khi $c_j = \lambda \, p_j(x)$ với mọi $j$. Các hệ số này cho $p(t) = \lambda \, K_n(x, t)$, và đa thức này có $p(x) = 1$.
+:::
+
+::: lean prop:opol-christoffel-function
 :::
 
 Hàm $\lambda_n$ là **hàm Christoffel** của $\mu$. Hàm này có hai tính chất đơn giản. Nếu $n$ tăng thì có thêm đa thức được phép dùng, nên $\lambda_{n+1}(x) \le \lambda_n(x)$. Ngoài ra $\int |p|^2 \, d\mu \ge \mu(\{x\}) \, |p(x)|^2$, nên $\lambda_n(x) \ge \mu(\{x\})$ với mọi $n$.

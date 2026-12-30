@@ -1,7 +1,7 @@
 ---
 title: "Định lý Łoś và dạng của định lý cho các mở rộng ngôn ngữ"
 source: content/F8-model-theory/03-ultraproducts/02-ulpr-los.md
-source_hash: "468e38a6"
+source_hash: "cd0c3df9"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,9 @@ Nếu $U$ là siêu lọc chính của $i_0$, thì $[a] = [b]$ nghĩa là $a(i_0
 Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc và $U$ là một siêu lọc trên $I$. **Siêu lũy thừa** $\mathfrak{M}^I / U$ là siêu tích của họ có $\mathfrak{M}_i = \mathfrak{M}$ với mỗi $i \in I$. *Ánh xạ đường chéo* $d \colon M \to M^I / U$ đưa $m$ tới lớp của hàm hằng có giá trị $m$.
 :::
 
+::: lean def:ulpr-ultrapower
+:::
+
 Ánh xạ đường chéo là một phép nhúng sơ cấp (@prop:lsk-diagonal), nên $\mathfrak{M} \equiv \mathfrak{M}^I / U$. Ta thường viết $m$ thay cho $d(m)$, và khi đó $\mathfrak{M} \preccurlyeq \mathfrak{M}^I / U$. Chẳng hạn, một siêu lũy thừa của $(\mathbb{Q}, <)$ lại là một thứ tự tuyến tính trù mật không có điểm đầu mút, và một siêu lũy thừa của một không gian vectơ $V \neq 0$ trên $K$ là một không gian vectơ trên $K$ chứa $V$. Nếu $M$ hữu hạn, thì ánh xạ đường chéo là toàn ánh (@exr:lsk-finite-ultrapower).
 
 ## Quên ký hiệu
@@ -30,6 +33,9 @@ Cho $\mathcal{L} \subseteq \mathcal{L}'$ là các ngôn ngữ. Nhắc lại rằ
 ::: proposition prop:ulpr-reduct (Thu hẹp và siêu tích)
 Cho $(\mathfrak{M}'_i)_{i \in I}$ là một họ các $\mathcal{L}'$-cấu trúc, và đặt $\mathfrak{M}_i = \mathfrak{M}'_i \restriction \mathcal{L}$. Khi đó
 $$ \Bigl( \prod_{i \in I} \mathfrak{M}'_i / U \Bigr) \restriction \mathcal{L} = \prod_{i \in I} \mathfrak{M}_i / U . $$
+:::
+
+::: lean prop:ulpr-reduct
 :::
 
 ::: figure fig:ulpr-reduct {fig=f8-ulpr-reduct width=0.85}
@@ -58,6 +64,9 @@ $$ \prod_{i \in I} D_i / U = \{ [b] : b(i) \in D_i \text{ theo siêu lọc } U\t
 ::: proof
 1. Với hầu hết $i$ theo $U$, phát biểu $b(i) \in D_i$ trùng với $\mathfrak{M}_i \models \varphi(b(i), a(i))$. Theo định lý Łoś, phát biểu thứ hai đúng với hầu hết $i$ theo $U$ khi và chỉ khi $\mathfrak{M} \models \varphi([b], [a])$.
 2. Ta mở rộng ngôn ngữ của $\mathfrak{M}_i$ bằng các ký hiệu quan hệ cho $D_i$, cho $E_i$ và cho đồ thị của $f_i$. Một câu $\sigma$ nói rằng quan hệ thứ ba là đồ thị của một hàm từ tập thứ nhất tới tập thứ hai, và các câu khác nói rằng hàm này là đơn ánh, hoặc là toàn ánh. Trong siêu tích, ký hiệu thứ ba có nghĩa là tập các cặp $([b], [c])$ thỏa mãn $f_i(b(i)) = c(i)$ với hầu hết $i$ theo $U$. Định lý Łoś, áp dụng với ngôn ngữ lớn hơn, cho ta khẳng định, và @prop:ulpr-reduct nói rằng $\mathfrak{M}$ không thay đổi.
+:::
+
+::: lean prop:ulpr-definable-sets
 :::
 
 Chẳng hạn, cho $f_i$ là một tự đẳng cấu của $\mathfrak{M}_i$ với mỗi $i$. Khi đó $f$ là một tự đẳng cấu của siêu tích, vì các câu có một ký hiệu cho $f$ nói rằng $f$ bảo toàn mỗi ký hiệu của $\mathcal{L}$.

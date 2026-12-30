@@ -1010,7 +1010,7 @@ volumes:
     slug: special-functions-asymptotics-approximation
     shelf: N
     level: graduate
-    budget: 685
+    budget: 737
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
     status: released
@@ -2147,7 +2147,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 507
+    budget: 557
     prerequisites: [P1, N6]
     msc: ["60A", "60F", "60G"]
     status: released

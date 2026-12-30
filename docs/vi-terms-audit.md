@@ -7836,7 +7836,7 @@ Terms that the plan homes, by chapter:
 
 ### 5.59 Randomized algorithms (D15)
 
-These words were decided from the plan (docs/plan/96_d15.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, D3, D4, D12, D14, C5, C7 and C9. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), thời gian trộn (mixing time), phân phối dừng (stationary distribution), phép ghép cặp (coupling), khe phổ (spectral gap), độ dẫn (conductance), thời gian chạm (hitting time), bước ngẫu nhiên (random walk), bước đi lười (lazy walk), khoảng cách biến phân toàn phần (total variation distance), thời điểm dừng (stopping time), cận Chernoff (Chernoff bound), bổ đề địa phương Lovász (Lovász local lemma), hàm băm (hash function), bảng băm (hash table), địa chỉ mở (open addressing), dấu vân tay (fingerprint), vĩnh thức (permanent), sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (FPRAS), lấy mẫu (sampling), tự quy dẫn xuống dưới (downward self-reducible), lát cắt nhỏ nhất (minimum cut), phép co cạnh (edge contraction), phép chiếu ngẫu nhiên (random projection), bản phác (sketch), láng giềng gần nhất (nearest neighbour), cặp ghép (matching), cặp ghép hoàn hảo (perfect matching), mạng điện (electrical network), điện trở (resistance), ma trận Laplace (Laplacian matrix), hàm điều hòa (harmonic function), bộ lấy mẫu loại bỏ (rejection sampler), bổ đề Johnson-Lindenstrauss (Johnson-Lindenstrauss lemma), phép kiểm tra Freivalds (Freivalds test) and bổ đề Schwartz-Zippel (Schwartz-Zippel lemma).
+These words were decided from the plan (docs/plan/96_d15.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, D3, D4, D12, D14, C5, C7 and C9. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), thời gian trộn (mixing time), phân phối dừng (stationary distribution), phép ghép cặp (coupling), khe phổ (spectral gap), độ dẫn (conductance), thời gian chạm (hitting time), bước ngẫu nhiên (random walk), bước đi lười (lazy walk), khoảng cách biến phân toàn phần (total variation distance), thời điểm dừng (stopping time), cận Chernoff (Chernoff bound), bổ đề địa phương Lovász (Lovász local lemma), hàm băm (hash function), bảng băm (hash table), địa chỉ mở (open addressing), dấu vân tay (fingerprint), vĩnh thức (permanent), sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (FPRAS), lấy mẫu (sampling), tự quy dẫn xuống dưới (downward self-reducible), lát cắt nhỏ nhất (minimum cut), phép co cạnh (edge contraction), phép chiếu ngẫu nhiên (random projection), bản phác thảo (sketch), láng giềng gần nhất (nearest neighbour), cặp ghép (matching), cặp ghép hoàn hảo (perfect matching), mạng điện (electrical network), điện trở (resistance), ma trận Laplace (Laplacian matrix), hàm điều hòa (harmonic function), bộ lấy mẫu loại bỏ (rejection sampler), bổ đề Johnson-Lindenstrauss (Johnson-Lindenstrauss lemma), phép kiểm tra Freivalds (Freivalds test) and bổ đề Schwartz-Zippel (Schwartz-Zippel lemma).
 
 These words have no firm source and wait for a native reader (#2560): hardcore model, Glauber dynamics, canonical path, congestion, cuckoo hashing, cuckoo graph, Bloom filter, coupon collector, heavy hitter, loop-erased random walk, cycle popping, entropy compression, partial rejection sampling, sink-free orientation, coupling from the past, monomer-dimer model, hole weight, annealing schedule, lollipop graph, layered induction and the power of two choices.
 
@@ -7871,7 +7871,7 @@ Words that need a choice:
 | isolation lemma | bổ đề cô lập |
 | cover time; commute time | thời gian phủ, as in P8; thời gian khứ hồi |
 | effective resistance | điện trở hiệu dụng. Điện trở tương đương is the word of school physics for the same number, and the text says once that the two agree |
-| stream; streaming algorithm; frequency moment | luồng dữ liệu; thuật toán luồng dữ liệu; mômen tần số |
+| stream; streaming algorithm; frequency moment | luồng dữ liệu at first use in a chapter, then luồng; thuật toán luồng dữ liệu; mômen tần số |
 | median trick | mẹo trung vị |
 | dimension reduction | giảm số chiều |
 | locality-sensitive hashing | băm nhạy địa phương |
@@ -7898,6 +7898,18 @@ Words that need a choice:
 | rooted tree: parent; out-edge; branch; first-entrance tree | cha; cạnh ra; nhánh; cây vào lần đầu |
 | round; move (of the walk on assignments) | lượt; nước đi |
 | edge expansion; uniform spanning tree; spanning forest | độ giãn nở cạnh; cây khung phân phối đều; rừng khung |
+| sketch; copy of a sketch; occurrence of an item | bản phác thảo; bản sao; lần xuất hiện, and lần đến for an arrival |
+| plain stream; stream of updates; update; item | luồng đơn giản; luồng cập nhật; lần cập nhật; phần tử |
+| cash register model; turnstile model | mô hình máy tính tiền; mô hình cửa xoay |
+| frequency vector; count; counter | vectơ tần số; số đếm; bộ đếm |
+| state; step map; output map; continuation | trạng thái; ánh xạ bước; ánh xạ đầu ra; phần nối tiếp |
+| point query; row; cell; width and depth (of a Count-Min table) | truy vấn điểm; hàng; ô; chiều rộng và độ sâu |
+| majority item; majority vote; candidate; decrement step | phần tử đa số; phép bỏ phiếu đa số; ứng viên; bước giảm |
+| $k$ minimum values sketch; fully random hash | bản phác thảo $k$ giá trị nhỏ nhất; hàm băm ngẫu nhiên hoàn toàn |
+| approximate counting; register; base (of a counter) | đếm gần đúng; thanh ghi; cơ số |
+| report (of an algorithm); within a factor $c$ | giá trị báo, and báo for the verb; trong phạm vi thừa số $c$ |
+| sampling rate; buffer; halving; heads | tỷ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
+| pass (over a stream); high moments; communication (of two players) | lượt đọc; mômen bậc cao; truyền thông |
 
 Terms that the plan homes, by chapter:
 
@@ -7916,8 +7928,8 @@ Terms that the plan homes, by chapter:
 | 5 | Thomson's principle; Rayleigh monotonicity; commute time | nguyên lý Thomson; tính đơn điệu Rayleigh; thời gian khứ hồi |
 | 5 | Matthews bound; lollipop graph; Schöning's algorithm | cận Matthews; đồ thị kẹo mút; thuật toán Schöning |
 | 5 | Aldous-Broder algorithm; loop-erased random walk; Wilson's algorithm | thuật toán Aldous-Broder; bước ngẫu nhiên xóa vòng; thuật toán Wilson |
-| 6 | streaming model; frequency moment; AMS sketch | mô hình luồng dữ liệu; mômen tần số; bản phác AMS |
-| 6 | Count-Min sketch; Count Sketch; heavy hitter | bản phác Count-Min; bản phác Count Sketch; phần tử xuất hiện nhiều |
+| 6 | streaming model; frequency moment; AMS sketch | mô hình luồng dữ liệu; mômen tần số; bản phác thảo AMS |
+| 6 | Count-Min sketch; Count Sketch; heavy hitter | bản phác thảo Count-Min; Count Sketch; phần tử xuất hiện nhiều |
 | 6 | Misra-Gries summary; distinct elements estimator; Morris counter | bản tóm tắt Misra-Gries; bộ ước lượng số phần tử phân biệt; bộ đếm Morris |
 | 7 | approximate near neighbour; locality-sensitive hashing; bit sampling | láng giềng gần xấp xỉ; băm nhạy địa phương; lấy mẫu bit |
 | 7 | Jaccard similarity; MinHash; SimHash | độ tương đồng Jaccard; MinHash; SimHash |

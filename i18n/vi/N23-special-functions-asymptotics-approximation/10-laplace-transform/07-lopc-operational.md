@@ -1,7 +1,7 @@
 ---
 title: "Phép tính toán tử"
 source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/07-lopc-operational.md
-source_hash: "3caecbb3"
+source_hash: "26261f5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Oliver Heaviside giải các phương trình vi phân của vật lý bằng m�
 
 Hai quy tắc nữa của Heaviside biến một hàm của $p$ thành một hàm của $t$. Quy tắc thứ nhất khai triển theo các lũy thừa của $\frac1p$, và quy tắc thứ hai dùng các phân thức đơn giản.
 
-::: proposition prop:lopc-heaviside (Hai khai triển) {lean="none: Mathlib không có quy tắc toán tử nào cho biến đổi Laplace"}
+::: proposition prop:lopc-heaviside (Hai khai triển)
 1. Giả sử $|a_n| \le C R^n$ với $n = 0, 1, 2, \dots$, trong đó $C, R \ge 0$ là các hằng số. Khi đó $f(t) = \sum_{n \ge 0} a_n \frac{t^n}{n!}$ hội tụ với mọi $t \ge 0$, và
 $$ F(s) = \sum_{n=0}^\infty \frac{a_n}{s^{n+1}} \qquad (\operatorname{Re} s > R) . $$ {#eq:lopc-heaviside-series}
 2. Cho $P$ và $Q$ là các đa thức có $\deg P < \deg Q$, và giả sử $Q$ chỉ có các không điểm đơn $\alpha_1, \dots, \alpha_m$. Khi đó, với $\operatorname{Re} s > \max_k \operatorname{Re} \alpha_k$, hàm $\frac{P(s)}{Q(s)}$ là biến đổi của
@@ -27,6 +27,9 @@ $$ f(t) = \sum_{k=1}^m \frac{P(\alpha_k)}{Q'(\alpha_k)} \, e^{\alpha_k t} . $$ {
 *Phần 1.* Ta có $\sum_n |a_n| \frac{t^n}{n!} \le C e^{Rt}$, và $\int_0^\infty e^{-t \operatorname{Re} s} \, C e^{Rt} \, dt < \infty$ với $\operatorname{Re} s > R$. Theo định lý hội tụ bị trội cho các tổng riêng (@thm:mct-dominated), ta có thể lấy tích phân theo từng số hạng, và $\mathcal{L}\{t^n\} = n! \, s^{-n-1}$.
 
 *Phần 2.* Hàm $\frac PQ - \sum_k \frac{P(\alpha_k)}{Q'(\alpha_k)} \frac{1}{s - \alpha_k}$ chỉ có các điểm kỳ dị bỏ được, vì thặng dư của $\frac PQ$ tại một không điểm đơn $\alpha_k$ của $Q$ là $\frac{P(\alpha_k)}{Q'(\alpha_k)}$. Vậy hàm này mở rộng được thành một hàm nguyên. Hàm nguyên ấy tiến tới 0 khi $|s| \to \infty$, và theo định lý Liouville (@thm:cif-liouville), nó bằng 0. Mỗi số hạng $\frac{1}{s - \alpha_k}$ là biến đổi của $e^{\alpha_k t}$.
+:::
+
+::: lean prop:lopc-heaviside
 :::
 
 Quy tắc thứ nhất cho trong một dòng phép tính của @ex:lopc-bessel với $\operatorname{Re} s > 1$. Quy tắc này cũng dùng được theo chiều kia. Một hàm chỉnh hình với $|s| > R$ và có giá trị 0 tại $\infty$ là biến đổi của một hàm nguyên. Hãy so sánh với @ex:lopc-bessel-loop, ở đó các điểm kỳ dị nằm trong $|s| \le 1$.
@@ -41,15 +44,18 @@ Quy tắc với $\frac1s$ có thể dùng nhiều lần. Hàm $s^{-n} F(s)$ ứn
 $$ \frac{1}{\Gamma(\alpha)} \int_0^\infty t^{\alpha - 1} e^{-st} \, dt = s^{-\alpha} . $$ {#eq:lopc-power}
 Vế trái hội tụ tuyệt đối với $\operatorname{Re} s > 0$ và chỉnh hình ở đó (@thm:lopc-abscissa). Điều này cũng đúng với $s^{-\alpha}$ theo nhánh chính, $s^{-\alpha} = e^{-\alpha \operatorname{Log} s}$. Theo định lý đồng nhất, @eq:lopc-power đúng với $\operatorname{Re} s > 0$. Từ đó ta có định nghĩa sau.
 
-::: definition def:lopc-fractional (Tích phân phân thứ) {lean="none: Mathlib không có tích phân cấp phân thứ"}
+::: definition def:lopc-fractional (Tích phân phân thứ)
 Cho $\alpha > 0$ và $T > 0$, và cho $f \in L^1[0, T]$. **Tích phân phân thứ** cấp $\alpha$ của $f$ là
 $$ I^\alpha f(t) = \frac{1}{\Gamma(\alpha)} \int_0^t (t - u)^{\alpha - 1} f(u) \, du $$ {#eq:lopc-fractional}
 với mỗi $t \in [0, T]$ mà tại đó tích phân hội tụ tuyệt đối.
 :::
 
+::: lean def:lopc-fractional
+:::
+
 Với $\alpha = 1$, đây là tích phân $\int_0^t f$. Giá trị tại $t$ chỉ phụ thuộc $f$ trên $[0, t]$. Vậy định nghĩa cũng áp dụng được cho một hàm khả tích địa phương trên $[0, \infty)$, và $T$ không có ảnh hưởng gì.
 
-::: proposition prop:lopc-fractional (Các quy tắc cho tích phân phân thứ) {lean="none: Mathlib không có tích phân cấp phân thứ"}
+::: proposition prop:lopc-fractional (Các quy tắc cho tích phân phân thứ)
 Cho $\alpha, \beta > 0$ và $f \in L^1[0, T]$.
 
 1. Giá trị $I^\alpha f(t)$ tồn tại với hầu hết mọi $t \in [0, T]$, và
@@ -70,6 +76,9 @@ Trong tích phân bên trong, ta đặt $v = u + (t - u) w$. Tích phân ấy b�
 *Phần 3.* Hàm $I^\alpha f$ là tích chập của $f$ và $\frac{t^{\alpha - 1}}{\Gamma(\alpha)}$. Biến đổi của hàm thứ hai hội tụ tuyệt đối với $\operatorname{Re} s > 0$ và bằng $s^{-\alpha}$ theo @eq:lopc-power. Vậy khẳng định này chính là @thm:lopc-convolution.
 :::
 
+::: lean prop:lopc-fractional
+:::
+
 Nếu $f$ liên tục, phần 2 đúng tại mọi $t$, vì các giá trị ứng với $|f|$ hữu hạn ở mọi nơi. Phần thứ hai cũng có thể suy ra từ phần thứ ba và @cor:lopc-unique, sau khi mở rộng $f$ bằng 0 lên $[0, \infty)$.
 
 ## Phương trình Abel
@@ -80,7 +89,7 @@ với ẩn $f$, trong đó $0 < \alpha < 1$. Phép biến đổi cho thấy nghi
 $$ F = s^\alpha G = s^{\alpha - 1} \cdot s G = s^{-(1 - \alpha)} \big( g(0) + \mathcal{L}\{g'\} \big) , $$
 và đây là biến đổi của $g(0) \frac{t^{-\alpha}}{\Gamma(1 - \alpha)} + I^{1 - \alpha} g'$. Định lý nói rằng điều này cũng đúng trên một khoảng hữu hạn, nơi không cần đến biến đổi nào.
 
-::: theorem thm:lopc-abel-equation (Nghiệm của phương trình Abel) {lean="none: Mathlib không có định lý nào về phương trình tích phân Abel"}
+::: theorem thm:lopc-abel-equation (Nghiệm của phương trình Abel)
 Cho $0 < \alpha < 1$, cho $T > 0$, và cho $g$ liên tục tuyệt đối trên $[0, T]$. Khi đó có đúng một hàm $f \in L^1[0, T]$, sai khác các giá trị trên một tập có độ đo 0, với $I^\alpha f = g$ hầu khắp nơi trên $[0, T]$. Hàm đó là
 $$ f(t) = \frac{1}{\Gamma(1 - \alpha)} \Big( g(0) \, t^{-\alpha} + \int_0^t (t - u)^{-\alpha} g'(u) \, du \Big) . $$ {#eq:lopc-abel-solution}
 Hàm này cũng là đạo hàm của $I^{1 - \alpha} g$, hầu khắp nơi.
@@ -96,6 +105,9 @@ $$ I^\alpha \Big\{ \frac{u^{-\alpha}}{\Gamma(1 - \alpha)} \Big\}(t) = \frac{1}{\
 vì tích phân này bằng $\Gamma(\alpha) \Gamma(1 - \alpha)$ theo @prop:gz-beta-gamma. Theo phần 2 của @prop:lopc-fractional, $I^\alpha I^{1 - \alpha} g' = I^1 g'$ hầu khắp nơi. Kết hợp lại, ta được
 $$ I^\alpha f(t) = g(0) + \int_0^t g'(u) \, du = g(t) $$
 với hầu hết mọi $t \in [0, T]$, vì $g$ liên tục tuyệt đối (@thm:ldiff-ftc).
+:::
+
+::: lean thm:lopc-abel-equation
 :::
 
 ::: example ex:lopc-abel (Bài toán Abel)

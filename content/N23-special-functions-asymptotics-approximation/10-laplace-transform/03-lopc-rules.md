@@ -45,7 +45,7 @@ For locally integrable $f$ and $g$ on $[0, \infty)$ let
 $$ (f * g)(t) = \int_0^t f(t - u) \, g(u) \, du . $$ {#eq:lopc-convolution}
 This is the convolution of N6 (@def:fub-convolution) if we extend $f$ and $g$ by 0 to the negative axis. For two functions with singularities the integral can be infinite at some points. For example, let $f(t) = t^{-1/2}$ and $g(t) = |t - 1|^{-1/2}$. Then $(f * g)(1) = \int_0^1 (1 - u)^{-1/2} (1 - u)^{-1/2} \, du = \infty$.
 
-::: theorem thm:lopc-convolution (The transform of a convolution) {lean="none: Mathlib has the convolution as MeasureTheory.convolution and no theorem on its Laplace transform"}
+::: theorem thm:lopc-convolution (The transform of a convolution)
 Let $f$ and $g$ be locally integrable on $[0, \infty)$.
 
 1. The integral @eq:lopc-convolution converges absolutely for almost every $t \ge 0$. The function $f * g$ is locally integrable, and $f * g = g * f$ almost everywhere.
@@ -57,6 +57,9 @@ $$ \mathcal{L}\{f * g\}(s) = F(s) \, G(s) . $$ {#eq:lopc-product}
 *Part 1.* Fix $T > 0$. Let $f_T$ and $g_T$ be equal to $f$ and $g$ on $[0, T]$ and 0 on the rest of $\mathbb{R}$. They are integrable on $\mathbb{R}$. By @prop:fub-convolution-l1 the integral $\int f_T(t - u) \, g_T(u) \, du$ converges absolutely for almost every $t$, and it is an integrable function of $t$. For $0 \le t \le T$ the integrand is 0 unless $0 \le u \le t$, and there $f_T$ and $g_T$ are equal to $f$ and $g$. So the integral is $(f * g)(t)$ for almost every $t \in [0, T]$, and $\int_0^T |f * g| \, dt < \infty$. The number $T$ is arbitrary. The substitution $u \to t - u$ gives $f * g = g * f$ wherever the integral converges.
 
 *Part 2.* Let $f_s(t) = e^{-st} f(t)$ and $g_s(t) = e^{-st} g(t)$ for $t \ge 0$, and 0 for $t < 0$. By hypothesis both are integrable on $\mathbb{R}$. Since $e^{-s(t - u)} e^{-su} = e^{-st}$, we have $(f_s * g_s)(t) = e^{-st} (f * g)(t)$ for almost every $t \ge 0$. By @prop:fub-convolution-l1 this function is integrable, and its integral is the product of the integrals of $f_s$ and $g_s$. This is @eq:lopc-product.
+:::
+
+::: lean thm:lopc-convolution
 :::
 
 ::: example ex:lopc-bessel-convolution (An integral without a calculation)
@@ -71,7 +74,7 @@ The theorem needs absolute convergence for both functions. In @ex:lopc-abscissa 
 
 Large $t$ and small $s$ belong together, and so do small $t$ and large $s$. The reason is that $e^{-st}$ is close to 1 for $t$ much smaller than $\frac1s$ and close to 0 for $t$ much larger.
 
-::: proposition prop:lopc-limits (Limits at the two ends) {lean="none: Mathlib has no statement on the limits of a Laplace transform"}
+::: proposition prop:lopc-limits (Limits at the two ends)
 Let $f$ be locally integrable on $[0, \infty)$, and let $s$ be real.
 
 1. If $f(t) \to L$ as $t \to \infty$, then the transform converges absolutely for $s > 0$, and $s F(s) \to L$ as $s \to 0+$.
@@ -88,6 +91,9 @@ $$ s F(s) - A = s \int_0^\delta e^{-st} \big( f(t) - A \big) \, dt - A e^{-s\del
 The first term is at most $\varepsilon$ in modulus, and the second tends to 0 as $s \to \infty$. The third integral may converge only conditionally. With $\rho$ from @eq:lopc-rest, $R = \sup_{t \ge 0} |\rho(t)|$ and $w = s - s_0 > 0$, @eq:lopc-parts for $T = \delta$ and $T' \to \infty$ gives
 $$ \Big| \int_\delta^\infty e^{-st} f(t) \, dt \Big| \le e^{-w\delta} R + w \int_\delta^\infty e^{-wt} R \, dt = 2 R e^{-(s - s_0) \delta} . $$ {#eq:lopc-tail}
 This times $s$ tends to 0 as $s \to \infty$. So the upper limit of $|s F(s) - A|$ is at most $\varepsilon$.
+:::
+
+::: lean prop:lopc-limits
 :::
 
 Part 1 is a theorem of Abel's kind: the function has a limit, and so a mean of it has the same limit. The number $s F(s)$ is a mean of $f$ with the density $s e^{-st}$. The converse is false, as @exr:lopc-no-converse shows. It becomes true with a Tauberian condition on $f$, as in Chapter 4.

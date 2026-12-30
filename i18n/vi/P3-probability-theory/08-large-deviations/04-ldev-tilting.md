@@ -1,7 +1,7 @@
 ---
 title: Phép nghiêng mũ
 source: content/P3-probability-theory/08-large-deviations/04-ldev-tilting.md
-source_hash: "d3cf0c21"
+source_hash: "09db6e74"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ $$ \mu_\theta(dy) = e^{\theta y - \Lambda(\theta)} \, \mu(dy) . $$
 Việc chuyển từ $\mu$ sang $\mu_\theta$ được gọi là **phép nghiêng mũ**.
 :::
 
+::: lean def:ldev-tilted
+:::
+
 Hàm mật độ $e^{\theta y - \Lambda(\theta)}$ dương và có tích phân $\mathbb{E}[e^{\theta X}] e^{-\Lambda(\theta)} = 1$, nên $\mu_\theta$ là một độ đo xác suất. Nó là phân phối của $X$ dưới phép đổi xác suất với hàm mật độ $Z_\theta = e^{\theta X}/M(\theta)$ của @eq:pexp-tilt, theo phần 3 của @prop:pexp-change-law. Khi $\theta > 0$, nó dời khối lượng sang phải, và khi $\theta < 0$, nó dời sang trái.
 
 ::: proposition prop:ldev-tilted-mean (Phân phối nghiêng và kỳ vọng của nó)
@@ -44,6 +47,9 @@ $$ \mathbb{P}_\theta(X_1 \in B_1, \ldots, X_n \in B_n) = \prod_{i=1}^n \mathbb{E
 Các tích của tập Borel xác định phân phối đồng thời, nên phân phối đồng thời dưới $\mathbb{P}_\theta$ là tích của $n$ bản sao của $\mu_\theta$.
 3. Hàm mật độ dương, nên theo phần 2 của @prop:pexp-change-law, $\mathbb{P}$ có hàm mật độ $e^{-\theta S_n + n\Lambda(\theta)}$ đối với $\mathbb{P}_\theta$.
 4. $\mu_\theta$ và $\mu$ có cùng các tập có độ đo không, vì hàm mật độ dương. Vậy $\mu_\theta$ là một khối lượng điểm chỉ khi $\mu$ là một khối lượng điểm, và trong trường hợp còn lại, phương sai $\Lambda''(\theta)$ của nó dương.
+:::
+
+::: lean prop:ldev-tilted-mean
 :::
 
 Vậy phép nghiêng với $\Lambda'(\theta) = x$ biến $x$ thành kỳ vọng, và theo luật số lớn, trung bình mẫu tập trung tại $x$ dưới $\mathbb{P}_\theta$. Theo phần 4, có nhiều nhất một $\theta$ như vậy. Các phân phối nghiêng của bốn phân phối trong @prop:ldev-rate-table lại thuộc cùng các họ đó:
@@ -67,7 +73,7 @@ Phép nghiêng mũ. (a) Con xúc xắc cân đối (các cột chỉ có viền)
 
 Công thức @eq:ldev-coin-tilt cho một cách mô phỏng một biến cố hiếm. Tung đồng xu lệch $n$ lần, và ghi lại $W \mathbf{1}\{S_n \ge 0.6n\}$. Trung bình của các giá trị ghi lại này qua nhiều lần chạy ước lượng $\mathbb{P}(S_n \ge 0.6n)$ dưới đồng xu cân đối, vì kỳ vọng của mỗi giá trị ghi lại chính là xác suất đó. Phương pháp thông thường tung đồng xu cân đối và đếm số lần chạy có $S_n \ge 0.6n$.
 
-::: algorithm alg:ldev-tilted (Một đuôi hiếm bằng phân phối nghiêng)
+::: algorithm alg:ldev-tilted (Một đuôi hiếm bằng phân phối nghiêng) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/largedev/largedev.go region=tilted
 // TiltedCoinTail estimates P(S_n >= x n) for a coin with success probability
 // p < x by importance sampling. It tosses a coin with success probability x,

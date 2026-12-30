@@ -14,12 +14,15 @@ If $f$ is a power of $t$, the integral is known. For $\lambda > 0$ and $\operato
 $$ \int_0^\infty e^{-zt} \, t^{\lambda - 1} \, dt = \Gamma(\lambda) \, z^{-\lambda} . $$ {#eq:asxp-laplace-power}
 For $z > 0$ the substitution $u = zt$ gives Euler's integral. Both sides are holomorphic for $\operatorname{Re} z > 0$ (@lem:gmfn-parameter), so by @thm:cif-identity they agree there. If $f$ has an expansion in powers of $t$ near 0, we can use the formula for each term.
 
-::: theorem thm:asxp-watson (Watson's lemma) {lean="none: Mathlib has the gamma integral but no expansion of a Laplace integral"}
+::: theorem thm:asxp-watson (Watson's lemma)
 Let $f \colon (0, \infty) \to \mathbb{C}$ be locally integrable, with $\int_0^\infty |f(t)| \, e^{-ct} \, dt < \infty$ for some $c \ge 0$. Suppose that
 $$ f(t) \sim \sum_{n=0}^{\infty} a_n t^{\lambda_n - 1} \qquad (t \to 0+) , $$ {#eq:asxp-watson-hypothesis}
 where $0 < \lambda_0 < \lambda_1 < \cdots$ and $\lambda_n \to \infty$. Then for each $\delta \in (0, \frac\pi2)$
 $$ \int_0^\infty e^{-zt} f(t) \, dt \sim \sum_{n=0}^{\infty} a_n \Gamma(\lambda_n) \, z^{-\lambda_n} \qquad (z \to \infty) , $$ {#eq:asxp-watson}
 uniformly for $|\operatorname{Arg} z| \le \frac\pi2 - \delta$.
+:::
+
+::: lean thm:asxp-watson
 :::
 
 This is **Watson's lemma**. The proof has two steps. Near 0 the error of the expansion @eq:asxp-watson-hypothesis is at most a constant times a power of $t$, and its integral is the error that we want. Away from 0 the factor $e^{-zt}$ is exponentially small.
@@ -44,7 +47,7 @@ A term $a t^\mu$ of $f$ has $\lambda = \mu + 1$. So $\sqrt t$ gives $\Gamma(\fra
 
 ## A bound for the error
 
-::: proposition prop:asxp-watson-bound (An error bound for Watson's lemma) {lean="none: Mathlib has the gamma integral but no expansion of a Laplace integral"}
+::: proposition prop:asxp-watson-bound (An error bound for Watson's lemma)
 Let $f$, $c$, $a_n$ and $\lambda_n$ be as in @thm:asxp-watson, let $N \ge 0$, and suppose that there is a constant $K$ with
 $$ \Big| f(t) - \sum_{n=0}^{N-1} a_n t^{\lambda_n - 1} \Big| \le K \, t^{\lambda_N - 1} e^{ct} \qquad \text{for all } t > 0 . $$
 Then for $\operatorname{Re} z > c$
@@ -53,6 +56,9 @@ $$ \Big| \int_0^\infty e^{-zt} f(t) \, dt - \sum_{n=0}^{N-1} a_n \Gamma(\lambda_
 
 ::: proof
 As in the last proof, the left side is the modulus of $\int_0^\infty e^{-zt} r_N(t) \, dt$. It is at most $\int_0^\infty e^{-(\operatorname{Re} z - c) t} K t^{\lambda_N - 1} \, dt$, and @eq:asxp-laplace-power gives the value of this integral.
+:::
+
+::: lean prop:asxp-watson-bound
 :::
 
 ::: example ex:asxp-watson (A square root)
