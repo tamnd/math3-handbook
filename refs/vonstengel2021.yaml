@@ -1,0 +1,11 @@
+key: vonstengel2021
+type: book
+authors: [Bernhard von Stengel]
+title: Game Theory Basics
+publisher: Cambridge University Press
+address: Cambridge
+year: 2021
+isbn: 978-1-108-84330-0
+doi: 10.1017/9781108910118
+open: false
+note: A recent undergraduate text with complete proofs. Chapter 2 treats congestion games, with Pigou's network, Braess's paradox and existence by a potential function; Chapter 3 games in strategic form, dominance and Cournot competition; Chapter 5 expected utility; Chapter 6 mixed equilibria of bimatrix games and the best-response condition. Verified through the DOI record of Crossref.

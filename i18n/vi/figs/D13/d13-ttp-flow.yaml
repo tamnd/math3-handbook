@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ttp-flow.py in Vietnamese.
+alt:
+  d13-ttp-flow: "Hai bản của K4 được vẽ thành một tam giác với đỉnh 1 ở góc dưới bên trái, đỉnh 2 ở góc dưới bên phải và đỉnh 3 ở trên cùng, và đỉnh 4 ở giữa. Bên trái: mỗi cạnh là một mũi tên từ đỉnh nhỏ hơn đến đỉnh lớn hơn, kèm một giá trị: 12 mang 1, 13 mang 1, 14 mang 2, 23 mang 2, 24 mang 3 và 34 mang 3. Bên phải: các cạnh không có mũi tên, và trong mỗi mặt có một số chỉ màu: 0 ở bên ngoài, 1 trong tam giác dưới 1 2 4, 3 trong tam giác trái 1 3 4 và 2 trong tam giác phải 2 3 4."
