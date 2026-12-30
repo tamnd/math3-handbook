@@ -60,7 +60,7 @@ Take the mean under $\tilde{\mathbb{P}}$, and use part 1: $e^{-\gamma(u + b)} \l
 *Part 3.* $\operatorname{Var}(R)/\psi(u)^2 = \tilde{\mathbb{E}} R^2/\psi(u)^2 - 1 \le e^{-2\gamma u}/e^{-2\gamma(u + b)} - 1 = e^{2\gamma b} - 1$.
 :::
 
-The upper bound $\psi(u) \le e^{-\gamma u}$ is Lundberg's inequality again, here as a side result. @exr:imps-lundberg proves it a third way, with the [[martingale|martingale]] $e^{\gamma S_n}$ and the [[optional-stopping-theorem|optional stopping theorem]] @thm:mart-optional-stopping.
+The upper bound $\psi(u) \le e^{-\gamma u}$ is Lundberg's inequality again, here as a side result. @exr:imps-lundberg proves it a third way, with the [[martingale|martingale]] $e^{\gamma S_n}$ and @thm:mart-optional-stopping, the [[optional-stopping-theorem|optional stopping theorem]].
 
 ## A worked example
 
@@ -75,7 +75,7 @@ Let $X$ be uniform on $[-1.2, 1]$, so $\mathbb{E} X = -0.1$ and $b = 1$. Then @e
 
 The relative standard deviation of one copy of $R$ is $0.111$ for every $u$, far below the bound $\sqrt{1.7228} = 1.31$. The estimates lie between the two bounds of part 2. The mean of $\tau$ is a little above $u/0.098$, the time for the tilted drift to cover $u$. So the cost of one run grows only linearly in $u$.
 
-For comparison, crude Monte Carlo ran $10^5$ walks of $1500$ steps with the seed $(2026, 10)$ at $u = 5$. It gave $6.962 \cdot 10^{-2}$ with the standard error $8.05 \cdot 10^{-4}$, which is 33 times the error of Siegmund's estimator. Also, 93 percent of its walks ran all 1500 steps, against 54.5 steps on average for a tilted walk. It also has a bias, since a walk may pass $u$ after step $1500$. At $u = 50$ it would need about $9 \cdot 10^{10}$ walks for one hit.
+For comparison, crude Monte Carlo ran $10^5$ walks of $1500$ steps with the seed $(2026, 10)$ at $u = 5$. It gave $6.962 \cdot 10^{-2}$ with the standard error $8.05 \cdot 10^{-4}$, which is 33 times the error of Siegmund's estimator. Also, 93 percent of its walks ran all 1500 steps, against 54.5 steps on average for a tilted walk. It also has a bias, since a walk may pass $u$ after step $1500$. At $u = 50$ it would need about $9 \cdot 10^{10}$ walks for one hit. @fig:imps-siegmund shows paths of both kinds for $u = 10$.
 
 ::: figure fig:imps-siegmund {fig=c13-imps-siegmund width=0.85}
 Paths of the walk with increments uniform on $[-1.2, 1]$, with $u = 10$ (dashed line). Thin gray lines: five paths under the original law, which drift down at the rate $0.1$ and do not reach $u$. Dark lines: five paths under the tilted law, which drift up at the rate $0.098$ and stop when they pass $u$.
