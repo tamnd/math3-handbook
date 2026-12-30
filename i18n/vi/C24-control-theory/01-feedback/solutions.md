@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C24-control-theory/01-feedback/solutions.md
-source_hash: "f33cbda7"
+source_hash: "40ba997f"
 translator: agent
 reviewed_by: ""
 ---

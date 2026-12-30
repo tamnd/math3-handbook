@@ -8784,6 +8784,105 @@
   home: C13/01-monte-carlo-integration/07-mcin-sequential
   prerequisites: [stopping-time, confidence-interval]
   mathlib: none
+- id: importance-weight
+  term:
+    en: importance weight
+    vi: trọng số quan trọng
+  forms:
+    en: [importance weights]
+    vi: [các trọng số quan trọng]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [density, radon-nikodym-derivative]
+  mathlib: none
+- id: importance-sampling-estimator
+  term:
+    en: importance sampling estimator
+    vi: ước lượng lấy mẫu quan trọng
+  forms:
+    en: [importance sampling estimators, importance sampling]
+    vi: [các ước lượng lấy mẫu quan trọng, lấy mẫu quan trọng]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [importance-weight, monte-carlo-estimator]
+  mathlib: none
+- id: optimal-importance-density
+  term:
+    en: optimal importance density
+    vi: mật độ quan trọng tối ưu
+  forms:
+    en: [optimal importance densities, zero-variance density]
+    vi: [các mật độ quan trọng tối ưu]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [importance-sampling-estimator, variance]
+  mathlib: none
+- id: self-normalized-importance-sampling
+  term:
+    en: self-normalized importance sampling
+    vi: lấy mẫu quan trọng tự chuẩn hóa
+  forms:
+    en: [self-normalized estimator, self-normalized estimators]
+    vi: [ước lượng tự chuẩn hóa]
+  home: C13/04-importance-sampling/03-imps-self-normalized
+  prerequisites: [importance-sampling-estimator, monte-carlo-estimator]
+  mathlib: none
+- id: effective-sample-size
+  term:
+    en: effective sample size
+    vi: cỡ mẫu hiệu dụng
+  forms:
+    en: [effective sample sizes, ESS]
+    vi: [các cỡ mẫu hiệu dụng]
+  home: C13/04-importance-sampling/05-imps-ess
+  prerequisites: [self-normalized-importance-sampling, importance-weight]
+  mathlib: none
+- id: bounded-relative-error
+  term:
+    en: bounded relative error
+    vi: sai số tương đối bị chặn
+  forms:
+    en: [bounded relative errors]
+    vi: [các sai số tương đối bị chặn]
+  home: C13/04-importance-sampling/06-imps-tilting
+  prerequisites: [importance-sampling-estimator, variance]
+  mathlib: none
+- id: logarithmic-efficiency
+  term:
+    en: logarithmic efficiency
+    vi: hiệu quả lôgarit
+  forms:
+    en: [logarithmically efficient]
+    vi: [hiệu quả lôgarit]
+  home: C13/04-importance-sampling/06-imps-tilting
+  prerequisites: [bounded-relative-error, exponential-tilting, cramer-theorem]
+  mathlib: none
+- id: siegmund-estimator
+  term:
+    en: Siegmund's estimator
+    vi: ước lượng Siegmund
+  forms:
+    en: [Siegmund estimator, Siegmund's algorithm]
+    vi: [thuật toán Siegmund]
+  home: C13/04-importance-sampling/07-imps-siegmund
+  prerequisites: [exponential-tilting, stopping-time, cumulant-generating-function]
+  mathlib: none
+- id: defensive-mixture
+  term:
+    en: defensive mixture
+    vi: hỗn hợp phòng vệ
+  forms:
+    en: [defensive mixtures, defensive importance sampling]
+    vi: [các hỗn hợp phòng vệ]
+  home: C13/04-importance-sampling/08-imps-mixtures
+  prerequisites: [importance-sampling-estimator, convex-combination]
+  mathlib: none
+- id: multiple-importance-sampling
+  term:
+    en: multiple importance sampling
+    vi: lấy mẫu quan trọng nhiều đề xuất
+  forms:
+    en: [balance heuristic]
+    vi: [quy tắc kinh nghiệm cân bằng]
+  home: C13/04-importance-sampling/08-imps-mixtures
+  prerequisites: [importance-sampling-estimator, defensive-mixture]
 - id: antithetic-variates
   term:
     en: antithetic variates
