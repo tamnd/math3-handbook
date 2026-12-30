@@ -24323,3 +24323,20 @@ symbols:
     meaning: 'the lollipop graph with a clique of $k$ vertices and a path of $l$ edges, as $\operatorname{Lol}(k, l)$'
     concept: lollipop-graph
     volume: D15
+  # D15 Randomized Algorithms, Chapter 8
+  - latex: '\Gamma[.]'
+    meaning: 'an event, or a set of events, together with its neighbours in a dependency graph, as $\Gamma[i]$ or $\Gamma[I]$'
+    concept: event-dependency-graph
+    volume: D15
+  - latex: '\operatorname{code}(.)'
+    meaning: 'the code word of a string of random bits under an encoding, as $\operatorname{code}(r)$'
+    concept: entropy-compression
+    volume: D15
+  - latex: 'q_I'
+    meaning: 'the alternating sum of Shearer for a set $I$ of events, with $q_\emptyset$ for the empty set'
+    concept: lovasz-local-lemma
+    volume: D15
+  - latex: '\operatorname{occ}(.)'
+    meaning: 'the set of the events that occur at an assignment $\sigma$, as $\operatorname{occ}(\sigma)$'
+    concept: partial-rejection-sampling
+    volume: D15
