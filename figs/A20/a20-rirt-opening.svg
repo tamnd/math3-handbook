@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.75pt" height="237.92pt" viewBox="0 0 240.75 237.92">
 <!-- figure a20-rirt-opening from figs/A20/a20-rirt-opening.py, function draw; fig:rirt-opening -->
-<metadata id="m3-figure">{"name": "a20-rirt-opening", "source": "figs/A20/a20-rirt-opening.py", "function": "draw", "labels": ["fig:rirt-opening"], "sha256": "3c4c4480d3a34a131bc2b1a04d4f8d83607341fdadcf1137db4364cca1674cf0", "alt": "Points in the plane with coordinates x and y. Filled dots lie on the two lines y = x + 1 and y = x - 1, from about (-5, -4) to (4, 5): these are the real roots. Hollow dots lie on the diagonal y = x at (n, n) for n from -4 to 4 without 0: these are the imaginary roots. Curved arrows on the upper line go from (4, 5) to (2, 3), from (2, 3) to (0, 1), from (0, 1) to (-2, -1) and from (-2, -1) to (-4, -3)."}</metadata>
+<metadata id="m3-figure">{"name": "a20-rirt-opening", "source": "figs/A20/a20-rirt-opening.py", "function": "draw", "labels": ["fig:rirt-opening"], "sha256": "a0e5e40d3397ea14af2fdaad41633a7f9eb9adbda2508ac7cb0d7c086b993e4b", "alt": "Points in the plane with coordinates x and y. Filled dots lie on the two lines y = x + 1 and y = x - 1, from about (-5, -4) to (4, 5): these are the real roots. Hollow dots lie on the diagonal y = x at (n, n) for n from -4 to 4 without 0: these are the imaginary roots. Curved arrows on the upper line go from (4, 5) to (2, 3), from (2, 3) to (0, 1), from (0, 1) to (-2, -1) and from (-2, -1) to (-4, -3)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -29,9 +29,6 @@
 <path d="M 1.36 0.06 C 1.83 0.06 2.52 -0.41 2.52 -1.81 C 2.52 -2.41 2.38 -2.91 2.11 -3.25 C 1.95 -3.47 1.7 -3.64 1.39 -3.64 C 0.8 -3.64 0.23 -2.94 0.23 -1.75 C 0.23 -1.11 0.44 -0.52 0.77 -0.19 C 0.92 -0.03 1.12 0.06 1.36 0.06 Z M 1.39 -3.44 C 1.48 -3.44 1.58 -3.39 1.66 -3.33 C 1.84 -3.17 2 -2.72 2 -1.92 C 2 -1.38 1.98 -1 1.89 -0.69 C 1.77 -0.2 1.47 -0.16 1.36 -0.16 C 0.81 -0.16 0.75 -1.17 0.75 -1.69 C 0.75 -3.16 1.11 -3.44 1.39 -3.44 Z M 1.39 -3.44 "/>
 </g>
 </g>
-<clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 15 216 L 37 216 L 37 237.76 L 15 237.76 Z M 15 216 "/>
-</clipPath>
 </defs>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 76.79 -130.71 L 299.4 -130.71 " transform="matrix(0.999, 0, 0, -0.999, -70.246, -0.709)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 193.95 -232.25 L 193.95 -13.55 " transform="matrix(0.999, 0, 0, -0.999, -70.246, -0.709)"/>
@@ -63,10 +60,6 @@
 <path fill="#1f2328" d="M 203.73 71.33 C 203.73 70.12 202.75 69.14 201.54 69.14 C 200.34 69.14 199.36 70.12 199.36 71.33 C 199.36 72.54 200.34 73.52 201.54 73.52 C 202.75 73.52 203.73 72.54 203.73 71.33 Z M 203.73 71.33 "/>
 <path fill="#1f2328" d="M 203.73 32.34 C 203.73 31.13 202.75 30.15 201.54 30.15 C 200.34 30.15 199.36 31.13 199.36 32.34 C 199.36 33.55 200.34 34.53 201.54 34.53 C 202.75 34.53 203.73 33.55 203.73 32.34 Z M 203.73 32.34 "/>
 <path fill="#1f2328" d="M 223.25 51.82 C 223.25 50.61 222.27 49.63 221.05 49.63 C 219.85 49.63 218.87 50.61 218.87 51.82 C 218.87 53.03 219.85 54.01 221.05 54.01 C 222.27 54.01 223.25 53.03 223.25 51.82 Z M 223.25 51.82 "/>
-<path fill="#ffffff" d="M 28.36 227.39 C 28.36 226.07 27.3 225 25.98 225 C 24.66 225 23.59 226.07 23.59 227.39 C 23.59 228.71 24.66 229.78 25.98 229.78 C 27.3 229.78 28.36 228.71 28.36 227.39 Z M 28.36 227.39 "/>
-<g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 98.71 -228.33 C 98.71 -227.01 97.64 -225.94 96.32 -225.94 C 95 -225.94 93.93 -227.01 93.93 -228.33 C 93.93 -229.65 95 -230.73 96.32 -230.73 C 97.64 -230.73 98.71 -229.65 98.71 -228.33 Z M 98.71 -228.33 " transform="matrix(0.999, 0, 0, -0.999, -70.246, -0.709)"/>
-</g>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 118.24 -208.83 C 118.24 -207.51 117.17 -206.44 115.85 -206.44 C 114.53 -206.44 113.46 -207.51 113.46 -208.83 C 113.46 -210.15 114.53 -211.22 115.85 -211.22 C 117.17 -211.22 118.24 -210.15 118.24 -208.83 Z M 118.24 -208.83 " transform="matrix(0.999, 0, 0, -0.999, -70.246, -0.709)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 137.75 -189.3 C 137.75 -187.98 136.68 -186.91 135.36 -186.91 C 134.03 -186.91 132.97 -187.98 132.97 -189.3 C 132.97 -190.62 134.03 -191.69 135.36 -191.69 C 136.68 -191.69 137.75 -190.62 137.75 -189.3 Z M 137.75 -189.3 " transform="matrix(0.999, 0, 0, -0.999, -70.246, -0.709)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 157.28 -169.77 C 157.28 -168.45 156.21 -167.38 154.89 -167.38 C 153.57 -167.38 152.49 -168.45 152.49 -169.77 C 152.49 -171.09 153.57 -172.16 154.89 -172.16 C 156.21 -172.16 157.28 -171.09 157.28 -169.77 Z M 157.28 -169.77 " transform="matrix(0.999, 0, 0, -0.999, -70.246, -0.709)"/>

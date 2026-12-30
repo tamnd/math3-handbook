@@ -14,7 +14,7 @@ Both maps change the sign of $y - x$. So each of them exchanges the two outer li
 
 No product of reflections sends $\alpha_0$ or $\alpha_1$ to $n\delta$, since $y - x = \pm 1$ for the simple roots and $y - x = 0$ on the diagonal. So the roots fall into two kinds: the images of simple roots, and roots such as $n\delta$ that no reflection reaches. The form of Chapter 3 tells them apart. For this matrix it is $(x\alpha_0 + y\alpha_1 \mid x\alpha_0 + y\alpha_1) = 2(x - y)^2$ (@ex:ivbf-cartan-affine). The outer lines have the squared length $2$, and $\delta$ has the squared length $0$.
 
-For every generalized Cartan matrix the reflections $r_i$ generate a group $W$, which permutes the roots and keeps their multiplicities. The images of simple roots have multiplicity $1$. The other positive roots are the images under $W$ of the lattice points in one cone, which linear inequalities from the matrix describe.
+For every generalized Cartan matrix the reflections $r_i$ generate a group $W$, which permutes the roots and keeps their multiplicities. The images of simple roots have multiplicity $1$. The other positive roots are the images under $W$ of the lattice points with connected support in one cone, which linear inequalities from the matrix describe.
 
 ::: check chk:rirt-opening
 Compute $r_1r_0r_1(\alpha_0)$ with @eq:rirt-a11-reflections, and decide on which of the three lines it lies.

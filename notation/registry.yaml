@@ -24401,7 +24401,7 @@ symbols:
     meaning: 'the order of r_i r_j in the Weyl group'
     concept: kac-moody-weyl-group
     volume: A20
-  - latex: '\mathfrak{h}_\mathbb{R}'
+  - latex: '\mathfrak{h}_{\mathbb{R}}'
     meaning: 'the real form of h, spanned by the simple coroots and elements with real values on the simple roots'
     concept: tits-cone
     volume: A20

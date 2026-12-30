@@ -49,7 +49,7 @@ For $A_2^{(2)}$, list the positive real roots of height at most $10$ in two ways
 :::
 
 ::: exercise exr:rirt-hyperbolic-compute {level=2 compute=true}
-For $(2, -3; -3, 2)$, find all positive roots of height at most $12$ in two ways: the real roots by reflections from $\alpha_1$ and $\alpha_2$, and the imaginary roots as the images of $\mathcal{K}$. Then compare with the condition $q < 0$ of Section 4.9.
+For $(2, -3; -3, 2)$, find all positive roots of height at most $12$ in two ways. Find the real roots by reflections from $\alpha_1$ and $\alpha_2$, and the imaginary roots as the images of $\mathcal{K}$. Then compare with the condition $q < 0$ of Section 4.9.
 :::
 
 ::: exercise exr:rirt-multiples {level=1}
