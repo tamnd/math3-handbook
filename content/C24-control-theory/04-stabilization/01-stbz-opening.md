@@ -1,5 +1,5 @@
 ---
-title: A broom on a cart
+title: Four numbers that hold a broom
 ---
 
 In Chapter 1 a hand held a broom upright, and only the angle mattered. Now put the broom on a cart, as in @fig:stbz-cart. The cart moves on a straight rail, and we want both the broom upright and the cart back at its place on the rail. The control $u$ is the acceleration of the cart, as the acceleration of the hand was in Chapter 1.
