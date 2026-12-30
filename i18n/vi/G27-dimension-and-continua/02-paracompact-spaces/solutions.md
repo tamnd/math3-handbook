@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:pcpt-cw
-1. Cho $(B_n)$ là một cơ sở đếm được và $\mathcal{U}$ là một phủ mở. Với mỗi $n$ sao cho $B_n$ nằm trong một tập của $\mathcal{U}$, chọn một tập như vậy. Một điểm $x$ thuộc một tập $U$ của phủ có một $B_n$ với $x \in B_n \subseteq U$, nên đếm được tập đã chọn phủ $X$.
+1. Cho $(B_n)$ là một cơ sở đếm được và $\mathcal{U}$ là một phủ mở. Với mỗi $n$ sao cho $B_n$ nằm trong một tập của $\mathcal{U}$, chọn một tập như vậy. Một điểm $x$ thuộc một tập $U$ của phủ có một $B_n$ với $x \in B_n \subseteq U$, nên họ đếm được các tập đã chọn phủ $X$.
 2. Có. Nó là một không gian mêtric, nên nó paracompact theo @thm:metz-stone. Nó cũng là một đa tạp $2$ chiều.
 :::
 
@@ -83,7 +83,7 @@ Phủ mịn hơn trọng tâm: một điểm của $(\tfrac{k}{8}, \tfrac{k+1}{8
 
 Không phải phủ mịn hơn hình sao: các tập giao $V = (\tfrac28, \tfrac48)$ ứng với $j = 2, 3, 4$, nên $\operatorname{St}(V, \mathcal{V}) = (\tfrac18, \tfrac58)$. Tập này không nằm trong tập nào của $\mathcal{U}$.
 
-Một phủ mịn hơn hình sao: cho $\mathcal{W}$ là phủ bởi các tập $(\tfrac{j-1}{16}, \tfrac{j+1}{16}) \cap [0, 1]$ với $j = 0, \ldots, 16$. Sao của tập ứng với $j$ là $(\tfrac{j-2}{16}, \tfrac{j+2}{16}) \cap [0, 1]$, có độ dài nhiều nhất là $\tfrac14$, nên nó nằm trong một tập của $\mathcal{U}$ theo đoạn đầu tiên.
+Một phủ mịn hơn hình sao: cho $\mathcal{W}$ là phủ bởi các tập $(\tfrac{j-1}{16}, \tfrac{j+1}{16}) \cap [0, 1]$ với $j = 0, \ldots, 16$. Sao của tập ứng với $j$ là $(\tfrac{j-2}{16}, \tfrac{j+2}{16}) \cap [0, 1]$, có độ dài nhiều nhất là $\tfrac14$, nên nó nằm trong một tập của $\mathcal{U}$ theo đoạn văn đầu tiên của lời giải này.
 :::
 
 ::: solution exr:pcpt-sigma-compact
@@ -97,7 +97,7 @@ Cho $\mathcal{U}$ là một phủ mở của $\mathbb{R}_{\ell}$. Các khoảng 
 :::
 
 ::: solution exr:pcpt-star-of-star
-Chọn $V_0 \in \mathcal{V}$ với $\operatorname{St}(W, \mathcal{W}) \subseteq V_0$. Cho $W''$ là một tập của $\mathcal{W}$ giao $\operatorname{St}(W, \mathcal{W})$. Khi đó $W''$ giao một $W' \in \mathcal{W}$ nào đó giao $W$, nên $W' \ne \emptyset$ và $W' \subseteq V_0$. Chọn $V' \in \mathcal{V}$ với $\operatorname{St}(W', \mathcal{W}) \subseteq V'$. Khi đó $W'' \subseteq V'$, và $V'$ giao $V_0$ theo tập khác rỗng $W'$. Vậy $W'' \subseteq \operatorname{St}(V_0, \mathcal{V})$, và tập này nằm trong một tập của $\mathcal{U}$.
+Chọn $V_0 \in \mathcal{V}$ với $\operatorname{St}(W, \mathcal{W}) \subseteq V_0$. Cho $W''$ là một tập của $\mathcal{W}$ giao $\operatorname{St}(W, \mathcal{W})$. Khi đó $W''$ giao một tập $W' \in \mathcal{W}$ nào đó, và $W'$ giao $W$, nên $W' \ne \emptyset$ và $W' \subseteq V_0$. Chọn $V' \in \mathcal{V}$ với $\operatorname{St}(W', \mathcal{W}) \subseteq V'$. Khi đó $W'' \subseteq V'$, và $V'$ giao $V_0$ theo tập khác rỗng $W'$. Vậy $W'' \subseteq \operatorname{St}(V_0, \mathcal{V})$, và tập này nằm trong một tập của $\mathcal{U}$.
 :::
 
 ::: solution exr:pcpt-star-finite
@@ -111,7 +111,7 @@ Các tập $U_s \times [0, 1]$ tạo thành một phủ mở của $X \times [0,
 :::
 
 ::: solution exr:pcpt-sigma-compact-regular
-Cho $X = \bigcup_n K_n$ với $K_n$ compact, và cho $\mathcal{U}$ là một phủ mở. Hữu hạn tập của phủ phủ mỗi $K_n$, và hợp của đếm được họ hữu hạn này là một phủ con đếm được. Vậy $X$ là Lindelöf, và theo @thm:pcpt-michael, một không gian Lindelöf chính quy là paracompact, như Mục 2.5 đã ghi chú. Tập các số hữu tỉ $\mathbb{Q}$ là hợp của đếm được điểm và là một không gian mêtric, nên nó chính quy. Không có lân cận nào của $0$ có bao đóng compact, vì $[-\delta, \delta] \cap \mathbb{Q}$ chứa một dãy dần tới một số vô tỉ.
+Cho $X = \bigcup_n K_n$ với $K_n$ compact, và cho $\mathcal{U}$ là một phủ mở. Mỗi $K_n$ được phủ bởi hữu hạn tập của phủ, và hợp của đếm được họ hữu hạn này là một phủ con đếm được. Vậy $X$ là Lindelöf, và theo @thm:pcpt-michael, một không gian Lindelöf chính quy là paracompact, như Mục 2.5 đã ghi chú. Tập các số hữu tỉ $\mathbb{Q}$ là hợp của đếm được điểm và là một không gian mêtric, nên nó chính quy. Không có lân cận nào của $0$ có bao đóng compact, vì $[-\delta, \delta] \cap \mathbb{Q}$ chứa một dãy dần tới một số vô tỉ.
 :::
 
 ::: solution exr:pcpt-selection-line
@@ -138,7 +138,7 @@ Các bao đóng tạo thành một họ hữu hạn địa phương các tập �
 Sự kiện ban đầu. Cho $p_1 < p_2 < \cdots$ trong $L$, với $p_n = (\alpha_n, s_n)$. Nếu các $\alpha_n$ là hằng kể từ một $n$ nào đó, bằng $\alpha$, thì các $s_n$ tăng tới một số $s \le 1$, và cận trên đúng là $(\alpha, s)$ nếu $s < 1$ và là $(\alpha + 1, 0)$ nếu $s = 1$. Trong trường hợp còn lại, $\lambda = \sup \alpha_n$ là một số thứ tự giới hạn đếm được, và cận trên đúng là $(\lambda, 0)$. Trong mỗi trường hợp, mỗi khoảng $(c, p]$ nằm dưới cận trên đúng $p$ chứa mọi $p_n$ kể từ một $n$ nào đó, nên $p_n \to p$.
 
 1. Trước hết, với mỗi $\varepsilon > 0$, có $q$ sao cho $|f(p) - f(p')| \le \varepsilon$ với mọi $p, p' \ge q$. Nếu không, chọn $p_1 < p'_1 < p_2 < p'_2 < \cdots$ với $|f(p_k) - f(p'_k)| > \varepsilon$, mỗi cặp nằm trên cặp trước nó. Dãy này có một cận trên đúng $s$, và $p_k \to s$, $p'_k \to s$. Khi đó $f(p_k) - f(p'_k) \to 0$, một mâu thuẫn. Lấy các $q_n$ như vậy với $\varepsilon = \tfrac1n$, và cho $q$ là cận trên đúng của $q_1, \max(q_1, q_2), \ldots$. Khi đó $|f(p) - f(p')| \le \tfrac1n$ với mọi $n$ và mọi $p, p' \ge q$, nên $f$ là hằng trên tập đó.
-2. Với $b \in L$, áp dụng phần 1 cho $p \mapsto d(g(p), g(b))$, ta được $s_b$ và $c_b$ với $d(g(p), g(b)) = c_b$ với mọi $p \ge s_b$. Chọn $a_1$, và chọn $a_{n+1} > \max(a_n, s_{a_n})$. Cho $a$ là cận trên đúng của các $a_n$. Với $p \ge a$ và mỗi $n$, ta có $p > s_{a_n}$, nên $d(g(p), g(a_n)) = c_{a_n} = d(g(a), g(a_n))$. Vì $a_n \to a$, vế phải dần tới $0$, nên $d(g(p), g(a)) = 0$. Vậy $g$ là hằng trên $\{ p : p \ge a \}$, và nó không đơn ánh.
+2. Với $b \in L$, áp dụng phần 1 cho $p \mapsto d(g(p), g(b))$, ta được $s_b$ và $c_b$ sao cho $d(g(p), g(b)) = c_b$ với mọi $p \ge s_b$. Chọn $a_1$, và chọn $a_{n+1} > \max(a_n, s_{a_n})$. Cho $a$ là cận trên đúng của các $a_n$. Với $p \ge a$ và mỗi $n$, ta có $p > s_{a_n}$, nên $d(g(p), g(a_n)) = c_{a_n} = d(g(a), g(a_n))$. Vì $a_n \to a$, vế phải dần tới $0$, nên $d(g(p), g(a)) = 0$. Vậy $g$ là hằng trên $\{ p : p \ge a \}$, và nó không đơn ánh.
 
 Chương 3 chứng minh phần 1 cho $[0, \omega_1)$ theo một cách khác.
 :::

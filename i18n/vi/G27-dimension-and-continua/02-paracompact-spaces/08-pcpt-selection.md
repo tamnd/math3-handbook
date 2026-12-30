@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một phân hoạch đơn vị dán các lựa chọn địa phương thành một hàm liên tục. Định lý chọn Michael áp dụng điều này cho các ánh xạ có giá trị là tập hợp.
 
-Cho $X$ là một không gian và $Y$ là một không gian định chuẩn. Cho $\Phi$ gán cho mỗi $x \in X$ một tập khác rỗng $\Phi(x) \subseteq Y$. Ánh xạ $\Phi$ là *nửa liên tục dưới* khi với mỗi tập mở $V \subseteq Y$, tập $\{ x \in X : \Phi(x) \cap V \neq \emptyset \}$ mở trong $X$. Một *phép chọn liên tục* của $\Phi$ là một ánh xạ liên tục $f \colon X \to Y$ với $f(x) \in \Phi(x)$ với mỗi $x$.
+Cho $X$ là một không gian và $Y$ là một không gian định chuẩn. Cho $\Phi$ gán cho mỗi $x \in X$ một tập khác rỗng $\Phi(x) \subseteq Y$. Ánh xạ $\Phi$ là *nửa liên tục dưới* khi với mỗi tập mở $V \subseteq Y$, tập $\{ x \in X : \Phi(x) \cap V \neq \emptyset \}$ mở trong $X$. Một *phép chọn liên tục* của $\Phi$ là một ánh xạ liên tục $f \colon X \to Y$ sao cho $f(x) \in \Phi(x)$ với mỗi $x$.
 
 ::: theorem thm:pcpt-selection (Định lý chọn Michael, chỉ phát biểu) {lean="none: Mathlib has it as LowerHemicontinuous.exists_continuous_selection for normal paracompact spaces and Fréchet spaces; the tie waits for Math3/G27/Ch02Paracompact.lean"}
 Cho $X$ là một không gian Hausdorff paracompact và $Y$ là một không gian Banach. Cho $\Phi$ là một ánh xạ nửa liên tục dưới từ $X$ vào các tập con lồi, đóng, khác rỗng của $Y$. Khi đó $\Phi$ có một phép chọn liên tục.

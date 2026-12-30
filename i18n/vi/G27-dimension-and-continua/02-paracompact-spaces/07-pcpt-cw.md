@@ -17,6 +17,6 @@ Ba lớp không gian lớn là paracompact và Hausdorff. Với mỗi lớp, ta 
 Các không gian thần kinh của Mục 2.6 là paracompact. Không gian $|N(\mathcal{U})|_m$ là một không gian mêtric, nên ý 1 áp dụng được. Không gian $|N(\mathcal{U})|_w$ là một phức CW có các ô là các đơn hình mở, nên theo ý 3 nó paracompact và Hausdorff.
 
 ::: check chk:pcpt-cw
-1. Vì sao một không gian đếm được thứ hai là Lindelöf?
+1. Vì sao một không gian thỏa tiên đề đếm được thứ hai là Lindelöf?
 2. Tập mở $(0, 1)^2 \setminus \{ (\tfrac12, \tfrac12) \}$ của mặt phẳng có paracompact không?
 :::

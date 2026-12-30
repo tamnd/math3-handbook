@@ -93,4 +93,4 @@ Phép bao hàm của một tập đóng là một phép nhúng đóng. Hãy tìm
 - Chứng minh của @thm:pcpt-stone-star chọn chỉ số $\alpha(x)$ bằng cách xét mọi tầng $m$. Điều gì hỏng nếu ta lấy $\alpha$ nhỏ nhất với $x \in U_\alpha$?
 - Tích của một không gian Hausdorff paracompact và một không gian compact là paracompact, còn tích của hai bản sao của $\mathbb{R}_{\ell}$ thì không. Bước nào của @thm:pcpt-product-compact hỏng với $\mathbb{R}_{\ell} \times \mathbb{R}_{\ell}$?
 - *Dạy lại cho người khác.* Vẽ phủ của $[0, 3]$ trong @ex:pcpt-interval-canonical và đồ thị của phân hoạch đơn vị của nó lên bảng. Rồi lần theo ánh xạ chính tắc dọc đường đi gồm các cạnh, và chỉ ra nơi nó dừng lại.
-- Dự án: Mở rộng examples/G27/nerves cho các phủ của mặt cầu bởi các chỏm cầu, và tìm phủ nhỏ nhất bởi các chỏm cầu có thần kinh với đồng điều của mặt cầu.
+- Dự án: Mở rộng examples/G27/nerves cho các phủ của mặt cầu bởi các chỏm cầu, và tìm phủ nhỏ nhất bởi các chỏm cầu mà thần kinh của nó có đồng điều của mặt cầu.

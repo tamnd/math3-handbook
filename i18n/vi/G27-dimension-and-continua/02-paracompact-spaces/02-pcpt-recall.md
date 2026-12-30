@@ -31,7 +31,7 @@ Cho $(A_i)_{i \in I}$ là một họ các tập con của một không gian $X$.
 3. Nó là một **họ σ-rời rạc** khi nó là hợp của đếm được họ rời rạc.
 :::
 
-Một họ rời rạc là hữu hạn địa phương, và một họ hữu hạn địa phương là hữu hạn điểm. Một họ σ-rời rạc là [[sigma-locally-finite|σ-hữu hạn địa phương]] (@def:metz-sigma-locally-finite). Trong $\mathbb{R}$, các đoạn $[2n, 2n + 1]$ với $n \in \mathbb{Z}$ tạo thành một họ rời rạc. Các khoảng $(n - 1, n + 1)$ tạo thành một họ hữu hạn địa phương nhưng không rời rạc, vì mỗi lân cận của điểm $n$ giao ba khoảng trong số đó. Các khoảng $(0, 1/n)$ với $n \ge 1$ tạo thành một họ hữu hạn điểm trong $\mathbb{R}$, nhưng họ này không hữu hạn địa phương tại $0$. Mỗi họ đếm được là σ-rời rạc, vì một họ chỉ có một tập là rời rạc.
+Một họ rời rạc là hữu hạn địa phương, và một họ hữu hạn địa phương là hữu hạn điểm. Một họ σ-rời rạc là [[sigma-locally-finite|σ-hữu hạn địa phương]] (@def:metz-sigma-locally-finite). Trong $\mathbb{R}$, các đoạn $[2n, 2n + 1]$ với $n \in \mathbb{Z}$ tạo thành một họ rời rạc. Các khoảng $(n - 1, n + 1)$ tạo thành một họ hữu hạn địa phương nhưng không rời rạc, vì mỗi lân cận của điểm $n$ giao ba khoảng trong số đó. Các khoảng $(0, 1/n)$ với $n \ge 1$ tạo thành một họ hữu hạn điểm trong $\mathbb{R}$, nhưng họ này không hữu hạn địa phương tại $0$. Mỗi họ đếm được là σ-rời rạc, vì một họ chỉ gồm một tập thì rời rạc.
 
 ## Co một phủ
 

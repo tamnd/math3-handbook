@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý Michael cho tính paracompact của các không gian Lindelöf chính quy. Tích thì xấu hơn: tích của hai không gian paracompact có thể không paracompact, còn khi một nhân tử compact thì tích luôn paracompact.
+Định lý Michael cho tính paracompact của các không gian Lindelöf chính quy. Tích thì xấu hơn: tích của hai không gian paracompact có thể không paracompact, còn tích của một không gian paracompact với một không gian compact thì luôn paracompact.
 
 ## Không gian Lindelöf và đường thẳng Sorgenfrey
 
@@ -29,7 +29,7 @@ Cho $X$ paracompact và $Y$ compact. Khi đó $X \times Y$ paracompact. Nếu $X
 ::: proof
 Cho $\mathcal{W}$ là một phủ mở của $X \times Y$. Cố định $x \in X$. Mỗi điểm $(x, y)$ nằm trong một tập của $\mathcal{W}$, nên nằm trong một hộp mở $G \times H$ bên trong tập đó, với $G$ mở trong $X$ và $H$ mở trong $Y$. Lát cắt $\{ x \} \times Y$ đồng phôi với $Y$, nên nó compact, và hữu hạn hộp mở $G_1 \times H_1, \dots, G_k \times H_k$ như vậy phủ nó. Ở đây ta dùng tính compact của $Y$.
 
-Hợp $N$ của các hộp này là một tập mở chứa lát cắt. Theo bổ đề ống (@thm:tcpt-tube), một lần nữa dùng tính compact của $Y$, có một tập mở $O_x \ni x$ với $O_x \times Y \subseteq N$ (@fig:pcpt-tube). Vậy $O_x \times Y$ được phủ bởi $k$ hộp mở, và mỗi hộp nằm trong một tập của $\mathcal{W}$. Gọi các tập này là $W_{x, 1}, \dots, W_{x, k}$, với $k = k(x)$.
+Hợp $N$ của các hộp này là một tập mở chứa lát cắt. Bổ đề ống (@thm:tcpt-tube), một lần nữa nhờ tính compact của $Y$, cho một tập mở $O_x \ni x$ với $O_x \times Y \subseteq N$ (@fig:pcpt-tube). Vậy $O_x \times Y$ được phủ bởi $k$ hộp mở, và mỗi hộp nằm trong một tập của $\mathcal{W}$. Gọi các tập này là $W_{x, 1}, \dots, W_{x, k}$, với $k = k(x)$.
 
 Các tập $O_x$ tạo thành một phủ mở của $X$. Ở đây ta dùng tính paracompact của $X$: cho $\mathcal{V}$ là một phủ mịn hơn mở hữu hạn địa phương, và với mỗi $V \in \mathcal{V}$, chọn $x = x(V)$ với $V \subseteq O_x$. Xét các tập mở
 $$ (V \times Y) \cap W_{x(V), i} , \qquad V \in \mathcal{V} , \ 1 \le i \le k(x(V)) . $$

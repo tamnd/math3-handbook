@@ -51,7 +51,7 @@ Bước (4) ⇒ (1) không dùng tính chính quy, nên nó đúng trong mọi k
 
 ## Một ứng dụng đầu tiên
 
-Một không gian chính quy trong đó mỗi phủ mở có một phủ con đếm được là paracompact. Thật vậy, một phủ con đếm được $\{ U_1, U_2, \dots \}$ là một phủ mịn hơn mở, và nó σ-hữu hạn địa phương, vì mỗi họ $\{ U_n \}$ chỉ có một tập là hữu hạn địa phương. Điều kiện (2) được thỏa, nên không gian là paracompact. Mục 2.5 áp dụng điều này cho đường thẳng Sorgenfrey.
+Một không gian chính quy trong đó mỗi phủ mở có một phủ con đếm được là paracompact. Thật vậy, một phủ con đếm được $\{ U_1, U_2, \dots \}$ là một phủ mịn hơn mở, và nó σ-hữu hạn địa phương, vì mỗi họ $\{ U_n \}$, một họ chỉ gồm một tập, là hữu hạn địa phương. Điều kiện (2) được thỏa, nên không gian là paracompact. Mục 2.5 áp dụng điều này cho đường thẳng Sorgenfrey.
 
 Định lý Michael cũng làm ngắn chứng minh của @thm:metz-stone trong G1. Phần (b) của chứng minh đó chỉ ra rằng với mỗi $n$, các tập $V_{\alpha, n}$ tạo thành một họ rời rạc, nên phủ mịn hơn là σ-rời rạc. Nhờ điều kiện (2), có thể bỏ phần (a) và điều kiện 2 của các tâm.
 

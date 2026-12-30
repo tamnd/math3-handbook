@@ -42,6 +42,6 @@ Do đó, với một không gian Hausdorff, mỗi phủ mở có một phân ho�
 
 ::: check chk:pcpt-opening
 1. Vì sao phủ $\{ [0, n) : n \in \mathbb{N} \}$ của $[0, \omega)$ có một phủ mịn hơn mở hữu hạn địa phương, dù nó không có phủ con hữu hạn nào?
-2. Bước nào của chứng minh của @prop:pcpt-omega-one dùng sự kiện $\omega_1$ không phải là hợp của đếm được số thứ tự đếm được?
+2. Bước nào của chứng minh của @prop:pcpt-omega-one dùng sự kiện $\omega_1$ không phải là hợp của một họ đếm được các số thứ tự đếm được?
 3. Không gian $[0, \omega_1]$ có paracompact không?
 :::

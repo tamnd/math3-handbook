@@ -27,7 +27,7 @@ Phủ đường tròn $S^1$ bởi ba cung mở $U_0, U_1, U_2$, mỗi cung dài 
 G5 đặt không gian của một phức hữu hạn trong $\mathbb{R}^{m+1}$. Một thần kinh có thể có vô hạn đỉnh, nên ta dùng các hàm trên tập đỉnh.
 
 ::: definition def:pcpt-space (Không gian của một phức đơn hình) {lean="none: Mathlib has no geometric realization of a simplicial complex with these two topologies; the tie waits for Math3/G27/Ch02Paracompact.lean"}
-Cho $\mathcal{K}$ là một phức đơn hình trên một tập $V$. Không gian $|\mathcal{K}|$ của nó là tập các hàm $t \colon V \to [0, 1]$ có giá $\{ v : t_v > 0 \}$ là một đơn hình của $\mathcal{K}$ và có tổng các giá trị bằng $1$. Với một đơn hình $\sigma$, đơn hình đóng $|\sigma|$ là tập các $t \in |\mathcal{K}|$ sao cho $t_v = 0$ với mọi $v \notin \sigma$.
+Cho $\mathcal{K}$ là một phức đơn hình trên một tập $V$. Không gian $|\mathcal{K}|$ của nó là tập các hàm $t \colon V \to [0, 1]$ có tập mang $\{ v : t_v > 0 \}$ là một đơn hình của $\mathcal{K}$ và có tổng các giá trị bằng $1$. Với một đơn hình $\sigma$, đơn hình đóng $|\sigma|$ là tập các $t \in |\mathcal{K}|$ sao cho $t_v = 0$ với mọi $v \notin \sigma$.
 
 1. *Tôpô mêtric* sinh bởi khoảng cách $d(t, t') = \sum_{v \in V} |t_v - t'_v|$. Ta viết $|\mathcal{K}|_m$.
 2. Trong *tôpô yếu*, một tập $A$ là đóng khi $A \cap |\sigma|$ đóng trong $|\sigma|_m$ với mỗi đơn hình $\sigma$. Ta viết $|\mathcal{K}|_w$.
@@ -45,7 +45,7 @@ Một tập đóng trong $|\mathcal{K}|_m$ giao mỗi $|\sigma|$ theo một tậ
 Cho $\mathcal{U} = (U_s)_{s \in S}$ là một phủ mở của một không gian $X$ bởi các tập khác rỗng, và cho $(\varphi_s)_{s \in S}$ là một phân hoạch đơn vị phụ thuộc $\mathcal{U}$, với các giá hữu hạn địa phương như trong G1 (@thm:metz-partition). **Ánh xạ chính tắc vào thần kinh** là ánh xạ $\varphi \colon X \to |N(\mathcal{U})|$ với $\varphi(x) = (\varphi_s(x))_{s \in S}$.
 :::
 
-Ánh xạ này được định nghĩa đúng đắn. Các giá hữu hạn địa phương, nên chỉ có hữu hạn giá trị $\varphi_s(x)$ dương. Nếu $\varphi_s(x) > 0$ thì $x \in \operatorname{supp} \varphi_s \subseteq U_s$. Vậy $x$ nằm trong mỗi $U_s$ với $s$ thuộc giá của $\varphi(x)$, và giá này là một đơn hình của thần kinh. Tổng các tọa độ bằng $1$.
+Ánh xạ này được định nghĩa đúng đắn. Các giá hữu hạn địa phương, nên chỉ có hữu hạn giá trị $\varphi_s(x)$ dương. Nếu $\varphi_s(x) > 0$ thì $x \in \operatorname{supp} \varphi_s \subseteq U_s$. Vậy $x$ nằm trong mỗi $U_s$ với $s$ thuộc tập mang của $\varphi(x)$, và tập mang này là một đơn hình của thần kinh. Tổng các tọa độ bằng $1$.
 
 ::: example ex:pcpt-interval-canonical (Bốn khoảng)
 Trên $X = [0, 3]$, lấy $U_0 = [0, 1)$, $U_1 = (0, 2)$, $U_2 = (1, 3)$ và $U_3 = (2, 3]$. Chỉ các tập liên tiếp mới giao nhau, nên thần kinh là đường đi có các cạnh $\{ 0, 1 \}$, $\{ 1, 2 \}$ và $\{ 2, 3 \}$. Cho $h(x) = \min(1, \max(0, 3x - 1))$; hàm này tăng từ $0$ tại $1/3$ đến $1$ tại $2/3$. Đặt
@@ -78,7 +78,7 @@ Cố định $x \in X$. Các giá hữu hạn địa phương, nên $x$ có mộ
 
 *Phần 3.* Nếu $\varphi(y) \in \operatorname{St} s$ thì $\varphi_s(y) > 0$, nên $y \in \operatorname{supp} \varphi_s \subseteq U_s$.
 
-*Phần 2.* Cho $A$ đóng trong $|N(\mathcal{U})|_w$. Với $y \in N$, giá của $\varphi(y)$ là một đơn hình nằm trong $F$. Vậy $\varphi(N)$ nằm trong hợp $L$ của các đơn hình đóng $|\sigma|$ với $\sigma \subseteq F$, và chỉ có hữu hạn đơn hình như vậy. Ở đây ta lại dùng tính hữu hạn địa phương của các giá. Mỗi tập $A \cap |\sigma|$ đóng trong không gian compact $|\sigma|_m$, nên nó compact, và do đó nó đóng trong $|N(\mathcal{U})|_m$. Vậy $A \cap L$ đóng trong $|N(\mathcal{U})|_m$. Theo phần 1, tập $\varphi^{-1}(A) \cap N$ đóng trong $N$, vì nó là nghịch ảnh của $A \cap L$ qua thu hẹp của $\varphi$ trên $N$.
+*Phần 2.* Cho $A$ đóng trong $|N(\mathcal{U})|_w$. Với $y \in N$, tập mang của $\varphi(y)$ là một đơn hình nằm trong $F$. Vậy $\varphi(N)$ nằm trong hợp $L$ của các đơn hình đóng $|\sigma|$ với $\sigma \subseteq F$, và chỉ có hữu hạn đơn hình như vậy. Ở đây ta lại dùng tính hữu hạn địa phương của các giá. Mỗi tập $A \cap |\sigma|$ đóng trong không gian compact $|\sigma|_m$, nên nó compact, và do đó nó đóng trong $|N(\mathcal{U})|_m$. Vậy $A \cap L$ đóng trong $|N(\mathcal{U})|_m$. Theo phần 1, tập $\varphi^{-1}(A) \cap N$ đóng trong $N$, vì nó là nghịch ảnh của $A \cap L$ qua thu hẹp của $\varphi$ trên $N$.
 
 Vậy mỗi điểm có một lân cận mở $N$ sao cho $\varphi^{-1}(A) \cap N$ đóng trong $N$. Khi đó $\varphi^{-1}(A)$ đóng trong $X$. Thật vậy, cho $z \notin \varphi^{-1}(A)$ và lấy $N$ ứng với $z$. Tập $N \setminus \varphi^{-1}(A)$ mở trong $N$, nên nó mở trong $X$. Tập này chứa $z$ và không giao $\varphi^{-1}(A)$. Vậy $\varphi$ liên tục vào $|N(\mathcal{U})|_w$.
 
