@@ -2,7 +2,7 @@
 title: Reachable sets and the Gramian
 ---
 
-Take the cart $x_1' = x_2$, $x_2' = u$ of Chapter 1, the double integrator, at rest at $x = (1, 0)$. A push forward and then an equal push back brings it to rest at $0$ in each time $T > 0$. Many controls do this, and one of them uses the least energy $\int_0^T u^2 \, dt$. This section finds all states that a linear system reaches in the time $T$, and the control of least energy for each of them.
+Take the cart $x_1' = x_2$, $x_2' = u$ of Chapter 1, the double integrator, at rest at $x = (1, 0)$. A push back and then an equal push forward brings it to rest at $0$ in each time $T > 0$. Many controls do this, and one of them uses the least energy $\int_0^T u^2 \, dt$. This section finds all states that a linear system reaches in the time $T$, and the control of least energy for each of them.
 
 Throughout this chapter $A$ is a real $n \times n$ matrix and $B$ a real $n \times m$ matrix, with $n, m \ge 1$, and the system is
 $$ x' = Ax + Bu , \qquad U = \mathbb{R}^m . $$ {#eq:ctrb-system}
