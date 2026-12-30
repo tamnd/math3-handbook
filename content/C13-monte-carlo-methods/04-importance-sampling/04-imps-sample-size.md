@@ -72,7 +72,7 @@ Take $a = 3$ and $f = 1$, so $\theta = 1$, $L = 4.5$ and $e^L = 90$. Then $\math
 The standard deviation $\sqrt{\operatorname{Var}_q w/n}$ is far above the observed error until $n$ passes $e^{a^2} = 8103$. The error starts to fall near $n = e^L = 90$. Here $\log w(Y)$ has the standard deviation $a = 3$, against the mean $L = 4.5$, so it is not concentrated, and the bound is loose. For larger $a$ the ratio $a/L = 2/a$ is smaller, and the threshold is sharper; for $a = 4$, $e^L = 2981$, and the mean error stayed above $0.5$ up to $n = 10^5$ and fell to $0.24$ at $n = 10^6$. @fig:imps-sample-size shows the threshold, and @exr:imps-cd-sharp proves that it is sharp as $a \to \infty$.
 
 ::: figure fig:imps-sample-size {fig=c13-imps-sample-size width=0.85}
-The mean of $\lvert I_n(1) - 1 \rvert$ over 100 runs, against $\log n$, for the Gaussian shifts $a = 2$, $3$ and $4$. The short vertical lines mark $\log n = L = a^2/2$. Each curve stays near 1 until $\log n$ is near $L$, and then falls.
+The mean of $\lvert I_n(1) - 1 \rvert$ over 100 runs, against $\log n$, for the Gaussian shifts $a = 2$, $3$ and $4$. The short vertical lines mark $\log n = L = a^2/2$. Each curve starts above 1, falls slowly while $\log n < L$, and falls steadily after $\log n$ passes $L$. These 100 runs are not the runs of the table, and with weights this heavy their means differ a little.
 :::
 
 ::: pitfall pit:imps-small-error-bar (A small sample hides a large variance)
