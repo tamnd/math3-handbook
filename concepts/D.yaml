@@ -8898,3 +8898,68 @@
     vi: [các sắp xếp Catalan]
   home: D13/12-hyperplane-arrangements/07-har-deformations
   prerequisites: [braid-arrangement, finite-field-method, catalan-number]
+
+# D13 Posets, Lattices and Matroids, Chapter 13
+- id: region-of-arrangement
+  term:
+    en: region of an arrangement
+    vi: miền của một sắp xếp
+  forms:
+    en: [regions of an arrangement]
+    vi: [các miền của một sắp xếp]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [hyperplane-arrangement]
+- id: relatively-bounded-region
+  term:
+    en: relatively bounded region
+    vi: miền bị chặn tương đối
+  forms:
+    en: [relatively bounded regions]
+    vi: [các miền bị chặn tương đối]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [region-of-arrangement]
+- id: bounded-region
+  term:
+    en: bounded region of an arrangement
+    vi: miền bị chặn của một sắp xếp
+  forms:
+    en: [bounded region, bounded regions]
+    vi: [miền bị chặn, các miền bị chặn]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [region-of-arrangement]
+- id: zaslavsky-theorem
+  term:
+    en: Zaslavsky's theorem
+    vi: định lý Zaslavsky
+  forms:
+    en: [theorem of Zaslavsky]
+    vi: [định lý của Zaslavsky]
+  home: D13/13-zaslavsky-theorem/03-zsl-theorem
+  prerequisites: [region-of-arrangement, relatively-bounded-region, characteristic-polynomial-of-arrangement, deletion-restriction]
+- id: face-of-arrangement
+  term:
+    en: face of an arrangement
+    vi: mặt của một sắp xếp
+  forms:
+    en: [faces of an arrangement]
+    vi: [các mặt của một sắp xếp]
+  home: D13/13-zaslavsky-theorem/06-zsl-faces
+  prerequisites: [region-of-arrangement]
+- id: beta-invariant
+  term:
+    en: beta invariant of a matroid
+    vi: bất biến beta của matroid
+  forms:
+    en: [beta invariant, Crapo beta invariant]
+    vi: [bất biến beta]
+  home: D13/13-zaslavsky-theorem/07-zsl-beta
+  prerequisites: [characteristic-polynomial-of-matroid, connected-matroid]
+- id: parking-function
+  term:
+    en: parking function
+    vi: hàm đỗ xe
+  forms:
+    en: [parking functions]
+    vi: [các hàm đỗ xe]
+  home: D13/13-zaslavsky-theorem/08-zsl-shi
+  prerequisites: []

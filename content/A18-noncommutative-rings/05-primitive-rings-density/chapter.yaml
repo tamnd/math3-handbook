@@ -1,0 +1,5 @@
+title: Primitive rings and Jacobson's density theorem
+budget: 27
+concepts: [primitive-ring, primitive-ideal, jacobson-density-theorem, semiprimitive-ring, jacobson-commutativity-theorem]
+figures: [a18-prmt-opening, a18-prmt-implications, a18-prmt-density, a18-prmt-structure, a18-prmt-subdirect, a18-prmt-eigenvector, a18-prmt-resolvents]
+sources: [lam2001, jacobson1945, jacobson1945b, jacobson1945c, amitsur1956, bergman1964, herstein1994, rowen1978, mathlib2026]

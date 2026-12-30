@@ -1,0 +1,20 @@
+code: G25
+title: Incidence Geometry and Buildings
+slug: incidence-geometry-and-buildings
+level: graduate
+budget: 400
+prerequisites: [G2, A7]
+lean_lib: G25
+chapters:
+  - 01-projective-plane-axioms
+  - 02-desargues-coordinates
+  - 03-projective-space-axioms
+  - 04-projective-fundamental-theorem
+  - 05-finite-planes
+  - 06-non-desarguesian-planes
+  - 07-polar-spaces
+  - 08-generalized-polygons
+  - 09-feit-higman
+  - 10-coxeter-groups
+  - 11-buildings
+  - 12-bruhat-tits-tree

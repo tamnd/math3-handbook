@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-prmt-opening.py in Vietnamese.
+alt:
+  a18-prmt-opening: "Ba mũi tên từ trái sang phải, mỗi mũi tên đều ghi toán tử a: từ 1 tới x, từ x tới 1, và từ x bình phương tới 0. Phía trên là công thức a bằng x cộng (1 trừ x bình phương) d cộng (một nửa x lập phương trừ x) d bình phương."
