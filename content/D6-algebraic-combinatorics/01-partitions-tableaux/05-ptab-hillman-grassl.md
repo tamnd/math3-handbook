@@ -67,6 +67,23 @@ If $(t, j)$ is the start of the path, then $j = s$, and column $j - 1$ is 0. But
 So we can repeat the step. The size drops by $h(r, s)$ each time, and after finitely many steps the filling is 0.
 
 ```go file=examples/D6/tableaux/tableaux.go region=remove
+s := 0
+for a[conj[s]-1][s] == 0 { // the first column that is not all 0
+    s++
+}
+i, j := conj[s]-1, s // its lowest cell
+for {
+    v := a[i][j]
+    a[i][j]--
+    if i > 0 && a[i-1][j] == v {
+        i-- // up to an equal entry
+    } else if j+1 < shape[i] {
+        j++ // right
+    } else {
+        break // the end of row i
+    }
+}
+return Cell{i, s}
 ```
 
 ## Putting a path back
