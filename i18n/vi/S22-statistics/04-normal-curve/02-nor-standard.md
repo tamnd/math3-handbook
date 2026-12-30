@@ -1,7 +1,7 @@
 ---
 title: "Đường cong chuẩn tắc"
 source: content/S22-statistics/04-normal-curve/02-nor-standard.md
-source_hash: "dd432ee7"
+source_hash: "da7fd453"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Số $e$ lớn hơn 1, vì $2 < e < 3$. Vậy @thm:expf-shape áp dụng đượ
 4. Cho $z \ne 0$. Nếu $z > 0$, phần 3 với $a = 0$ và $b = z$ cho $\varphi(0) > \varphi(z)$. Nếu $z < 0$, thì $\varphi(z) = \varphi(-z) < \varphi(0)$ theo phần 2 và trường hợp $-z > 0$. Cuối cùng $e^0 = 1$, nên $\varphi(0) = \frac{1}{\sqrt{2\pi}}$.
 :::
 
-Theo @prop:nor-symmetric-median và phần 2, trung vị của đường cong chuẩn tắc là 0. Trung bình của nó cũng bằng 0, như với mọi đường cong đối xứng (@rem:nor-mean).
+Theo @prop:nor-symmetric-median và phần 2, trung vị của đường cong chuẩn tắc là 0. Trung bình của nó cũng bằng 0, như với mọi đường cong đối xứng có trung bình (@rem:nor-mean).
 
 Theo phần 1, đường cong không bao giờ chạm trục. Nhưng ở xa 0, nó gần trục đến mức diện tích ở ngoài đó rất nhỏ. Ở @sec:nor-areas, ta sẽ thấy rằng chưa đến 0.3% diện tích nằm ngoài $[-3, 3]$.
 

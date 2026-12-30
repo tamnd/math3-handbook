@@ -26,7 +26,7 @@ Each new disc works in the same way. Move the discs above it, then the new disc,
 | Moves | 1 | 3 | 7 | 15 | 31 | 63 |
 
 ::: proposition prop:pzr-moves (The moves of the towers)
-The step rule is "double and add 1". Add 1 to each number of moves: you get 2, 4, 8, 16, 32 and 64, in which each number is double the one before. So with $n$ discs, the moves are $2 \times 2 \times \dots \times 2 - 1$, with $n$ twos.
+The rule from one number to the next is "double and add 1". Add 1 to each number of moves: you get 2, 4, 8, 16, 32 and 64, in which each number is double the one before. So with $n$ discs, the moves are $2 \times 2 \times \dots \times 2 - 1$, with $n$ twos.
 :::
 
 ::: example ex:pzr-ten (Ten discs)

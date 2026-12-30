@@ -8129,7 +8129,7 @@ Terms that the plan homes, by chapter:
 
 These words were decided from the plan (docs/plan/100_a18.md) and compared with the registry and with the Vietnamese pages of A3, A4, A6, A9 and A10. They hold for the whole volume. The words of those volumes stay: vành chia (division ring), vành đơn (simple ring), vành nửa đơn (semisimple ring), căn Jacobson (Jacobson radical), iđêan nil (nil ideal), iđêan lũy linh (nilpotent ideal), linh hóa tử (annihilator), vành đối (opposite ring), đại số nhóm (group algebra), đại số đơn tâm (central simple algebra), tập nhân (multiplicative set) and trường các thương (field of fractions).
 
-These words have no firm source and wait for a native reader (#2560): left reversible, uniform dimension, singular ideal, m-system, symbol of an operator, noncrossed product, uniformly recurrent word, directly finite ring, unique product group, holonomic module.
+These words have no firm source and wait for a native reader (#2560): left reversible, uniform dimension, singular ideal, m-system, symbol of an operator, noncrossed product, uniformly recurrent word, directly finite ring, unique product group, holonomic module, potent ring (vành potent, a word of Section 5.6 only), bilateral shift (phép dịch chuyển hai phía).
 
 Words that need a choice:
 
@@ -8174,7 +8174,7 @@ Terms that the plan homes, by chapter:
 | 4 | essential submodule; uniform module; uniform dimension; left annihilator of a set | môđun con cốt yếu; môđun đều; chiều đều; linh hóa tử trái của một tập |
 | 4 | singular ideal; Goldie ring; Goldie's theorem; Goldie rank | iđêan suy biến; vành Goldie; định lý Goldie; hạng Goldie |
 | 5 | primitive ring; primitive ideal; semiprimitive ring | vành nguyên thủy; iđêan nguyên thủy; vành nửa nguyên thủy |
-| 5 | Jacobson density theorem; Jacobson's commutativity theorem | định lý trù mật Jacobson; định lý Jacobson về tính giao hoán |
+| 5 | Jacobson density theorem; Jacobson's commutativity theorem | định lý trù mật Jacobson; định lý giao hoán Jacobson |
 | 6 | cyclic algebra; twisted Laurent series; noncrossed product; relative Brauer group | đại số cyclic; chuỗi Laurent xoắn; đại số không phải tích chéo; nhóm Brauer tương đối |
 | 7 | skew polynomial ring; skew derivation; quantum plane; quantum torus; quantum Weyl algebra | vành đa thức xoắn; đạo hàm xoắn; mặt phẳng lượng tử; hình xuyến lượng tử; đại số Weyl lượng tử |
 | 8 | polynomial identity of a ring; PI-algebra; standard identity; Amitsur-Levitzki theorem | đồng nhất thức đa thức của vành; PI-đại số; đồng nhất thức chuẩn; định lý Amitsur-Levitzki |
@@ -8559,6 +8559,12 @@ Words that need a choice:
 | monostable; bistable | đơn ổn định; song ổn định |
 | forms: reproduction number of a vaccinated population; quasi-stationary distribution | số sinh sản của quần thể đã tiêm chủng; phân phối tựa dừng |
 | forms: canard; depolarization; resting state | canard; sự khử cực; trạng thái nghỉ |
+| scaled model; scaled units | mô hình đã đổi thang đo; đơn vị đã đổi thang đo, never co giãn, which is elasticity in Chapter 3 |
+| birth rate; death rate; jump rate of a chain | tốc độ sinh; tốc độ chết; tốc độ nhảy, as in P4; cường độ is the fishing effort (cường độ khai thác) or the rate of an exponential law |
+| linear birth and death process | quá trình sinh tử tuyến tính |
+| stock; recruitment | đàn cá; sự bổ sung con non |
+| overshoot of the capacity (Chapter 1) | sự vượt quá sức chứa; vượt lên tới; sự vượt ngưỡng is only the epidemic overshoot of Chapter 4 |
+| founder of a colony; line of a founder | cá thể gốc; dòng dõi |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 | Paramecium, Drosophila, Dictyostelium and other species | the Latin names in italics as in the English text |
 | Malthus, Verhulst, Allee, Ricker, Beverton, Holt, Hutchinson, Wright, Lotka, Volterra, Gause, Rosenzweig, MacArthur, May, Leonard, Leslie, Euler, Kermack, McKendrick, Sellke, Bartlett, Hardy, Weinberg, Fisher, Haldane, Moran, Kimura, Kingman, Hodgkin, Huxley, FitzHugh, Nagumo, Turing, Schnakenberg, Keller, Segel, Kolmogorov, Petrovsky, Piskunov, Skellam, McKean, Bramson | the names as in the English text, without Vietnamese spelling |
@@ -8568,7 +8574,7 @@ Terms that the plan homes, by chapter:
 | Chapter | English | Vietnamese |
 |---|---|---|
 | 1 | per capita growth rate; carrying capacity; Allee effect; maximum sustainable yield | tốc độ tăng trưởng bình quân đầu cá thể; sức chứa của môi trường; hiệu ứng Allee; sản lượng bền vững tối đa |
-| 1 | Ricker map; Beverton-Holt map; Hutchinson's delay equation; demographic stochasticity | ánh xạ Ricker; ánh xạ Beverton-Holt; phương trình có trễ Hutchinson; tính ngẫu nhiên nhân khẩu |
+| 1 | Ricker map; Beverton-Holt map; Hutchinson's delay equation; demographic stochasticity | ánh xạ Ricker; ánh xạ Beverton-Holt; phương trình có trễ Hutchinson; tính ngẫu nhiên nhân khẩu học |
 | 2 | Lotka-Volterra competition model; competitive exclusion; competitive system; cooperative system; functional response | mô hình cạnh tranh Lotka-Volterra; loại trừ cạnh tranh; hệ cạnh tranh; hệ hợp tác; đáp ứng chức năng |
 | 2 | Rosenzweig-MacArthur model; paradox of enrichment; May-Leonard system; heteroclinic cycle | mô hình Rosenzweig-MacArthur; nghịch lý làm giàu; hệ May-Leonard; chu trình dị luân |
 | 3 | Leslie matrix; Euler-Lotka equation; population projection matrix; stable age distribution; reproductive value | ma trận Leslie; phương trình Euler-Lotka; ma trận dự phóng quần thể; phân bố tuổi ổn định; giá trị sinh sản |

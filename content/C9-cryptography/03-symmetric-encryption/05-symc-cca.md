@@ -10,7 +10,7 @@ The game with chosen ciphertexts is the game of @def:symc-cpa with one addition.
 The cipher has **chosen-ciphertext security**, or CCA security, if for each efficient adversary the advantage $\lvert \Pr[b' = b] - \frac12 \rvert$ is negligible.
 :::
 
-The one forbidden query is needed, since it would give the answer at once. No receiver hands out decryptions like this. The definition is strong on purpose: a cipher that passes is safe whatever the receiver lets slip. The ciphers of @sec:symc-modes do not pass.
+The ban on this one query is needed, since the query would give the answer at once. No receiver hands out decryptions like this. The definition is strong on purpose: a cipher that passes is safe whatever the receiver lets slip. The ciphers of @sec:symc-modes do not pass.
 
 ::: proposition prop:symc-malleable (Changing one bit in counter mode)
 Let $N \,\|\, y$ be an encryption of $m$ in counter mode. Then for each word $d$ of the length of $m$, the word $N \,\|\, (y \oplus d)$ is decrypted to $m \oplus d$. An adversary with one decryption query has the advantage $\frac12$ in the game with chosen ciphertexts.

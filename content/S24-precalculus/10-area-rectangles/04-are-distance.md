@@ -73,7 +73,7 @@ For an object that moves along a line with the velocity $v(t)$ from time $a$ to 
 The proposition follows from @prop:are-distance, applied to each interval on which the object moves only forwards or only backwards.
 
 ::: pitfall pit:are-net-total (Signed area is not total distance)
-A runner who runs 400 metres round a track and ends where she started has changed her position by 0 and has run 400 metres. The signed area under her velocity is 0, and the area under her speed is 400. Before computing an area, ask which one the question wants. In a sum, look for terms with a minus sign: they cancel some of the positive terms in the signed area, and they add to the total.
+A runner who runs 200 metres along a straight track and then 200 metres back to the start has changed her position by 0 and has run 400 metres. The signed area under her velocity is 0, and the area under her speed is 400. Before computing an area, ask which one the question wants. In a sum, look for terms with a minus sign: they cancel some of the positive terms in the signed area, and they add to the total.
 :::
 
 ## Other rates

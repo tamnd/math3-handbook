@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S22-statistics/04-normal-curve/solutions.md
-source_hash: "b4306aa5"
+source_hash: "6074d23e"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Lấy diện tích từ 189.5 đến 210.5. Hai đầu có $z = \pm\frac{10.5}{1
 
 (b) Trong phạm vi một độ lệch chuẩn, từ 14.52 đến 25.48, có 8 giá trị từ 15 đến 24: 80%. Trong phạm vi hai, từ 9.05 đến 30.95, có 9 giá trị: 90%. Quy tắc dự đoán 68% và 95%.
 
-(c) Với 10 giá trị, một giá trị làm thay đổi phần trăm 10 đơn vị, nên phép so sánh cho biết rất ít. Giá trị 33 nằm xa các giá trị khác, và chín giá trị còn lại gần đối xứng quanh 19.5. Ta không thể quyết định; ta cần thêm dữ liệu.
+(c) Với 10 giá trị, một giá trị làm thay đổi phần trăm 10 đơn vị, nên phép so sánh cho biết rất ít. Giá trị 33 nằm xa các giá trị khác, và chín giá trị còn lại gần đối xứng quanh 18.5. Ta không thể quyết định; ta cần thêm dữ liệu.
 :::
 
 ::: solution exr:nor-rule-reverse

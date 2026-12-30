@@ -126,7 +126,7 @@ Let $c = AB$, let $H$ be the foot of the height $h$ from $C$, and let $x = AH$, 
 
 ::: solution exr:ara-heron
 From $b^2 - x^2 = a^2 - (c - x)^2$ we get $x = \frac{b^2 + c^2 - a^2}{2c}$. Then
-$$ 4c^2 h^2 = 4b^2c^2 - (b^2 + c^2 - a^2)^2 = (2bc - b^2 - c^2 + a^2)(2bc + b^2 + c^2 - a^2) = \bigl(a^2 - (b - c)^2\bigr)\bigl((b + c)^2 - a^2\bigr) , $$
+$$ \begin{aligned} 4c^2 h^2 &= 4b^2c^2 - (b^2 + c^2 - a^2)^2 = (2bc - b^2 - c^2 + a^2)(2bc + b^2 + c^2 - a^2) \\ &= \bigl(a^2 - (b - c)^2\bigr)\bigl((b + c)^2 - a^2\bigr) , \end{aligned} $$
 which is $(a - b + c)(a + b - c)(b + c - a)(a + b + c) = 16 (s - b)(s - c)(s - a) s$. The area squared is $\tfrac14 c^2 h^2 = s(s - a)(s - b)(s - c)$. For 13, 14, 15: $s = 21$, and $\sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84$, as in @exr:ara-heights.
 :::
 

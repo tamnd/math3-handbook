@@ -1,7 +1,7 @@
 ---
 title: "Công thức Stirling trong mặt phẳng"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/05-eums-stirling.md
-source_hash: "2a00a70d"
+source_hash: "55bba564"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với $|w| \le \frac12$, chuỗi của lôgarit (@prop:cps-log-series) cho $|w -
 
 Hàm này không phải là lôgarit chính của số $\Gamma(z)$. Phần ảo của $\operatorname{Log} \Gamma$ liên tục, và nó đi ra ngoài khoảng $(-\pi, \pi]$. @ex:eums-critical-line cho các con số cụ thể.
 
-Công thức cần các tổng hữu hạn. Vì $\operatorname{Log}(1 + \frac zk) = \operatorname{Log}(z + k) - \ln k$, nên $n$ số hạng đầu tiên của @eq:eums-log-gamma có tổng là
+Công thức cần các tổng hữu hạn. Vì $\operatorname{Log}(1 + \frac zk) = \operatorname{Log}(z + k) - \ln k$, nên hai số hạng đứng trước chuỗi trong @eq:eums-log-gamma cùng với $n$ số hạng đầu tiên của chuỗi có tổng là
 $$ -\gamma z - \operatorname{Log} z + z H_n + \ln n! - \sum_{k=1}^{n} \operatorname{Log}(z + k) . $$
 Vì $H_n - \gamma - \ln n \to 0$,
 $$ \operatorname{Log} \Gamma(z) = \lim_{n \to \infty} \Big( z \ln n + \ln n! - \sum_{k=0}^{n} \operatorname{Log}(z + k) \Big) . $$ {#eq:eums-log-gamma-limit}

@@ -23,7 +23,7 @@ So the sign chart of a rational function is made as in Chapter 10, with the root
 To sketch the graph of a rational function $f = \frac pq$:
 
 1. Factor $p$ and $q$. Write down the domain. Cancel common factors, and mark the holes (@thm:rfn-hole-or-asymptote).
-2. Find the $y$-intercept $f(0)$, if 0 is in the domain, and the $x$-intercepts, the roots of the new numerator.
+2. Find the $y$-intercept $f(0)$, if 0 is in the domain, and the $x$-intercepts, the roots of the new numerator that are in the domain.
 3. Draw the vertical asymptotes, the roots of the new denominator. Find the direction on each side (@thm:rfn-vertical).
 4. Find the horizontal or slant asymptote (@thm:rfn-horizontal, @thm:rfn-slant), the side on which the graph lies, and the points where it meets the asymptote.
 5. Make a sign chart (@thm:rfn-sign).

@@ -41,7 +41,7 @@ Step 3. Check: $2 + 3 + 7 + 8 + 4 + 3 + 2 + 1 = 30$.
 A grouped table loses some facts. From the table we know that 8 pupils are from 150 to under 155 cm, but we no longer know their exact heights. In return, we see the shape.
 
 ::: example ex:dph-bad-intervals (A non-example: intervals that overlap)
-Sam uses the intervals 135 to 140, 140 to 145, 145 to 150, and so on, and he puts each height on a cut into both intervals. His table counts 150 twice and has the total 33. These are not class intervals in our sense, because 150 belongs to two of them. The rule "from $a$ to under $b$" prevents this.
+Sam uses the intervals 135 to 140, 140 to 145, 145 to 150, and so on, and he puts each height on a cut into both intervals. Six heights lie on a cut: 145, 150, 150, 155, 160 and 165. His table counts each of them twice and has the total 36, not 30. These are not class intervals in our sense, because 150 belongs to two of them. The rule "from $a$ to under $b$" prevents this.
 :::
 
 ## Choosing the intervals

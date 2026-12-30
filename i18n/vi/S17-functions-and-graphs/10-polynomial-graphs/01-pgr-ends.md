@@ -1,7 +1,7 @@
 ---
 title: "Hai đầu của đồ thị"
 source: content/S17-functions-and-graphs/10-polynomial-graphs/01-pgr-ends.md
-source_hash: "a2f44cc8"
+source_hash: "d5b9a5b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Các đầu vào lớn
 
-Lấy $p(x) = x^3 - 4x^2 + x + 6$. Với $x = 10$ các hạng tử là $1000$, $-400$, $10$ và $6$. Với $x = 100$ chúng là $1\,000\,000$, $-40\,000$, $100$ và $6$. Lập phương thắng, và phần của nó trong tổng tăng lên cùng với $x$. Bổ đề sau cho biết nó thắng đến mức nào.
+Lấy $p(x) = x^3 - 4x^2 + x + 6$. Với $x = 10$ các hạng tử là $1000$, $-400$, $10$ và $6$. Với $x = 100$ chúng là $1\,000\,000$, $-40\,000$, $100$ và $6$. Lập phương thắng: tổng chia cho lập phương bằng $0.616$ với $x = 10$ và khoảng $0.96$ với $x = 100$, và thương này càng gần 1 khi $x$ tăng. Bổ đề sau cho biết hạng tử cao nhất thắng đến mức nào.
 
 ::: lemma lem:pgr-tail (Hạng tử cao nhất thắng)
 Cho $p(x) = a_n x^n + a_{n - 1} x^{n - 1} + \dots + a_1 x + a_0$ với $n \ge 1$ và $a_n \ne 0$. Gọi $C$ là số lớn nhất trong các số $\left|\frac{a_k}{a_n}\right|$ với $k = 0, 1, \dots, n - 1$, và gọi $R$ là số lớn hơn trong hai số 1 và $2nC$. Khi đó với mọi $x$ có $|x| \ge R$,

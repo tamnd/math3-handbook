@@ -100,7 +100,7 @@ $$ \begin{aligned} \sqrt{x} \; I_{-1/3}(\zeta) &= \frac{3^{1/3}}{\Gamma(\frac23)
 In the last step $\Gamma(\frac43) = \frac13 \Gamma(\frac13)$. Since $\sin \frac\pi3 = \frac{\sqrt3}{2}$, we have $K_{1/3} = \frac{\pi}{\sqrt3} (I_{-1/3} - I_{1/3})$. So the right side of @eq:bsfn-airy is $\frac{\sqrt x}{3} (I_{-1/3} - I_{1/3})(\zeta) = c_1 y_1 - c_2 y_2$.
 :::
 
-With @eq:bsfn-k-expansion and $a_1(\frac13) = -\frac{5}{72}$ this gives $\mathrm{Ai}(x) = \frac{e^{-\zeta}}{2 \sqrt\pi \, x^{1/4}} \big( 1 - \frac{5}{72 \zeta} + O(\zeta^{-2}) \big)$. In @sec:sdpt-examples the saddle points gave the first term.
+With @eq:bsfn-k-expansion and $a_1(\frac13) = -\frac{5}{72}$ this gives $\mathrm{Ai}(x) = \frac{e^{-\zeta}}{2 \sqrt\pi \, x^{1/4}} \big( 1 - \frac{5}{72 \zeta} + O(\zeta^{-2}) \big)$. In @sec:sdpt-airy the saddle points gave the same expansion.
 
 ::: check chk:bsfn-modified
 1. Write $I_{1/2}(z)$ in closed form.

@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:apl-parallel-test
 1. Yes, by the test for parallel lines, @thm:apl-parallel-test.
-2. No. If the lines were parallel, the co-interior angles would add up to $180^\circ$ by @thm:apl-co-interior. But $88 + 93 = 181$.
+2. No. If the lines were parallel, the co-interior angles would add up to $180^\circ$ by @thm:apl-co-interior. But $88 + 93 = 181$. The lines meet on the other side of the transversal, where the two angles are $92^\circ$ and $87^\circ$, with the sum $179^\circ$.
 3. "If a shape has four right angles, then it is a square." The converse is false: a rectangle $2$ cm by $5$ cm has four right angles and is not a square.
 4. $\angle CPE = 55^\circ + 25^\circ = 80^\circ$, with the auxiliary line $k$ and two pairs of alternate angles.
 :::

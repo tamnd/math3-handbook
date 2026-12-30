@@ -1,7 +1,7 @@
 ---
 title: "Số thập phân vô hạn tuần hoàn"
 source: content/S20-sequences-and-series/11-infinite-geometric-series/02-igs-decimals.md
-source_hash: "179fff64"
+source_hash: "f80311c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Chương 10 đã tìm được $0.333\ldots = \frac13$ trong @ex:inf-thirds và 
 Lúc đầu, nhiều người không tin rằng $0.\overline{9} = 1$. @pit:inf-reach trả lời ý kiến phản đối “số thập phân không bao giờ tới được 1”. Sau đây là hai ý kiến phản đối khác và các câu trả lời.
 
 1. “$0.\overline{9}$ là số cuối cùng đứng trước 1.” Không có số cuối cùng nào đứng trước 1. Nếu $x < 1$, thì $\frac{x + 1}{2}$ nằm giữa $x$ và 1.
-2. “Một số không thể có hai cách viết thập phân.” Nó có thể. Mọi số thập phân hữu hạn đều có một dạng thứ hai kết thúc bằng các chữ số 9: $0.5 = 0.4\overline{9}$ và $2.37 = 2.36\overline{9}$.
+2. “Một số không thể có hai cách viết thập phân.” Nó có thể. Mọi số thập phân hữu hạn, trừ số 0, đều có một dạng thứ hai kết thúc bằng các chữ số 9: $0.5 = 0.4\overline{9}$ và $2.37 = 2.36\overline{9}$.
 
 Một số người còn nói rằng $0.\overline{9}$ “ngày càng gần 1”. Các tổng riêng thay đổi, nhưng tổng là một số cố định, cố định như $\frac13$. Hãy nói “các tổng riêng tiến tới 1, và tổng bằng 1”.
 

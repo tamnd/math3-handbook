@@ -1,7 +1,7 @@
 ---
 title: "Kẻ tấn công sửa văn bản"
 source: content/C9-cryptography/03-symmetric-encryption/05-symc-cca.md
-source_hash: "522afe2c"
+source_hash: "bf92687c"
 translator: agent
 reviewed_by: ""
 ---

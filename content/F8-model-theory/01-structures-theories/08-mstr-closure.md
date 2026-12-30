@@ -53,7 +53,7 @@ Let $A, B \subseteq M$, and let $\operatorname{cl}$ be one of $\operatorname{dcl
    $$ \exists y_1 \cdots \exists y_m \, \bigl( \psi_1(y_1) \wedge \dots \wedge \psi_m(y_m) \wedge \delta(y) \wedge \varphi(x, y) \bigr) . $$
    It is a formula over $A$, and $b$ is a solution, with $y = c$. Only finitely many tuples $y$ satisfy all $\psi_i$, and each of them gives at most $k$ solutions $x$. So $\chi$ has finitely many solutions, and $b \in \operatorname{acl}(A)$. In the case of $\operatorname{dcl}$ the only possible $y$ is $c$, and $b$ is the only solution. The other inclusion is rule 1.
 
-5. There are at most $\lvert A \rvert + \lvert \mathcal{L} \rvert$ formulas over $A$. Each gives a finite set. The union of all finite sets among them has at most $(\lvert A \rvert + \lvert \mathcal{L} \rvert) \cdot \aleph_0 = \lvert A \rvert + \lvert \mathcal{L} \rvert$ elements.
+5. There are at most $\lvert A \rvert + \lvert \mathcal{L} \rvert$ formulas over $A$. Of the sets that they define, take the finite ones. The union of all these finite sets has at most $(\lvert A \rvert + \lvert \mathcal{L} \rvert) \cdot \aleph_0 = \lvert A \rvert + \lvert \mathcal{L} \rvert$ elements.
 :::
 
 ::: lean prop:mstr-closure-rules

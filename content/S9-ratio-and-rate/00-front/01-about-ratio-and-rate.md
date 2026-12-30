@@ -44,7 +44,7 @@ A ruler, a map with a scale and some kitchen scales are useful too. Chapter 10 a
 
 ## Money, units and names
 
-The book uses metric units: metres, kilograms, litres, seconds and hours. Money has no name in this book. A price of 36 means 36 units of the money of your country, and the coins that the book uses are worth 1, 2, 5, 10, 20, 50 and 100. So all prices are whole numbers, and the numbers stay right in every country. Decimals come from lengths, masses and times.
+The book uses metric units: metres, kilograms, litres, seconds and hours. Money has no name in this book. A price of 36 means 36 units of the money of your country, and the coins that the book uses are worth 1, 2, 5, 10, 20, 50 and 100. So almost all prices are whole numbers, and the numbers stay right in every country. Most decimals come from lengths, masses and times.
 
 Two friends, Mai and Leo, appear in many chapters. They cook, travel, shop and save. They do not always get the right answer. When one of them makes an error, find it, say what went wrong, and say how to put it right. This is one of the best ways to learn.
 
