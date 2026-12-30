@@ -29,7 +29,7 @@ The roots of $A_2^{(1)}$ with $n = -1, 0, 1$: each hexagon holds the roots $\alp
 ## The normalized form in loop terms
 
 Extend the form of $\dot{\mathfrak{g}}$ to a form on $\hat{\mathfrak{g}}$ by
-$$ (t^m x \mid t^n y) = \delta_{m, -n}(x \mid y), \qquad (t^m x \mid K) = (t^m x \mid d) = 0, \qquad (K \mid d) = 1, \qquad (K \mid K) = (d \mid d) = 0 . $$ {#eq:afla-loop-form}
+$$ \begin{aligned} (t^m x \mid t^n y) &= \delta_{m, -n}(x \mid y), & (t^m x \mid K) &= (t^m x \mid d) = 0, \\ (K \mid d) &= 1, & (K \mid K) &= (d \mid d) = 0 . \end{aligned} $$ {#eq:afla-loop-form}
 It is symmetric. By @eq:afla-finite-form, $\nu^{-1}(\alpha) = \tfrac12(\alpha \mid \alpha)\,h_\alpha$ for $\alpha \in \dot\Delta$.
 
 ::: proposition prop:afla-form (The loop form is the normalized form) {lean="none: planned for Math3/A20/Ch05Loop.lean, which is not written yet"}

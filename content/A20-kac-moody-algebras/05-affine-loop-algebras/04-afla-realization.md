@@ -8,7 +8,7 @@ Keep the notation of @sec:afla-loop. The map $D(t^n x) = n t^n x$, $D(K) = 0$ is
 
 ::: definition def:afla-affine (Affine Lie algebra) {lean="none: planned for Math3/A20/Ch05Loop.lean, which is not written yet"}
 The **affine Lie algebra** of $\dot{\mathfrak{g}}$ is $\hat{\mathfrak{g}} = L\dot{\mathfrak{g}} \oplus \mathbb{C}K \oplus \mathbb{C}d$ with $K$ central and
-$$ \begin{aligned} [t^m x + aK + bd,\ t^n y + a'K + b'd] = t^{m+n}[x, y] + m\,\delta_{m, -n}(x \mid y)\,K + b\,n\,t^n y - b'\,m\,t^m x . \end{aligned} $$ {#eq:afla-full-bracket}
+$$ \begin{aligned} &[t^m x + aK + bd,\ t^n y + a'K + b'd] \\ &\quad = t^{m+n}[x, y] + m\,\delta_{m, -n}(x \mid y)\,K + b\,n\,t^n y - b'\,m\,t^m x . \end{aligned} $$ {#eq:afla-full-bracket}
 Its *Cartan subalgebra* is $\mathfrak{h} = \dot{\mathfrak{h}} \oplus \mathbb{C}K \oplus \mathbb{C}d$, where $\dot{\mathfrak{h}} = t^0\dot{\mathfrak{h}}$.
 :::
 

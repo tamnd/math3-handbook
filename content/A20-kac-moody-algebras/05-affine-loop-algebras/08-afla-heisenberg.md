@@ -72,7 +72,7 @@ The same trace argument shows more: if $K$ acts on a module $V$ by a scalar $c \
 Every irreducible $L\dot{\mathfrak{g}}$-module of finite dimension is isomorphic to a module $V(\lambda_1)(a_1) \otimes \dots \otimes V(\lambda_N)(a_N)$, where the $\lambda_k$ are dominant integral weights of $\dot{\mathfrak{g}}$, $V(\lambda_k)$ is the irreducible module of highest weight $\lambda_k$, and $a_1, \dots, a_N \in \mathbb{C}^\times$ are distinct. Conversely, each such module is irreducible.
 :::
 
-This is the theorem of [@chari2010, Section 4.1]. The converse is @prop:afla-evaluation. Chari writes that the theorem can be deduced from two earlier results, which she credits to papers of Chari and of Chari and Pressley from 1986, and that Rao gave a more direct proof in 1993 [@chari2010].
+This is the theorem of [@chari2010, Section 4.1]. The converse is @prop:afla-evaluation. Chari writes that the theorem follows from two earlier results, which she credits to papers of Chari and of Chari and Pressley from 1986. She adds that Rao gave a more direct proof in 1993 [@chari2010].
 
 ::: check chk:afla-heisenberg
 

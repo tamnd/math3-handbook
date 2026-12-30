@@ -15,7 +15,7 @@ $$ \omega([x, y], z) + \omega([y, z], x) + \omega([z, x], y) = 0 \qquad (x, y, z
 5. For a 2-cocycle $\omega$, the space $L \oplus_\omega Z$ is $L \oplus Z$ with $[(x, a), (y, b)] = ([x, y], \omega(x, y))$.
 :::
 
-A coboundary satisfies @eq:afla-cocycle because of the Jacobi identity in $L$. A 2-cocycle is alternating, so $\omega(y, x) = -\omega(x, y)$. The name "2-cocycle" and the symbol $H^2$ come from the cohomology of Lie algebras, which this chapter does not need.
+A coboundary satisfies @eq:afla-cocycle because of the Jacobi identity in $L$. A 2-cocycle is alternating, so $\omega(y, x) = -\omega(x, y)$.
 
 ::: proposition prop:afla-extensions (Extensions and cocycles) {lean="none: planned for Math3/A20/Ch05Loop.lean, which is not written yet; Mathlib has LieAlgebra.Extension.ofTwoCocycle"}
 1. For each 2-cocycle $\omega$, the space $L \oplus_\omega Z$ is a Lie algebra, and with $\pi(x, a) = x$ and $\iota(a) = (0, a)$ it is a central extension of $L$ by $Z$.

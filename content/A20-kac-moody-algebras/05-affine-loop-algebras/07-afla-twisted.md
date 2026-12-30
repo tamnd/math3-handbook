@@ -11,7 +11,7 @@ Let $\sigma$ be an automorphism of $\dot{\mathfrak{g}}$ with $\sigma^2 = 1$, and
 $$ L(\dot{\mathfrak{g}}, \sigma) = \bigoplus_{n \text{ even}} t^n \mathfrak{g}_0 \ \oplus\ \bigoplus_{n \text{ odd}} t^n \mathfrak{g}_1 \ \subseteq\ L\dot{\mathfrak{g}} . $$
 :::
 
-It is the set of fixed points of the automorphism $\tau(t^n x) = (-1)^n t^n \sigma(x)$ of $L\dot{\mathfrak{g}}$, so it is a subalgebra. Even powers of $t$ go with the fixed part, and odd powers with the part for $-1$.
+It is the set of fixed points of the automorphism $\tau(t^n x) = (-1)^n t^n \sigma(x)$ of $L\dot{\mathfrak{g}}$, so it is a subalgebra.
 
 ## The automorphism of $\mathfrak{sl}_3$
 
@@ -70,7 +70,7 @@ The factor $\tfrac12$ in the cocycle fixes the scale of $K$. With $\psi$ itself,
 The basis of $L(\mathfrak{sl}_3, \sigma)$ in the degrees $n = -2, \dots, 3$: the column $n$ holds the $\operatorname{ad} H$ eigenvalues $w$ of the part that goes with $t^n$, three for even $n$ and five for odd $n$. The point $(n, w)$ has the weight $w\alpha_0 + n\delta$. Accented: $e_0$ at $(0, 1)$ and $e_1$ at $(1, -2)$. The ring at $(1, 0)$ is the root $\delta$.
 :::
 
-`TestA22` checks that $\sigma$ is an automorphism of order $2$, the brackets of the two parts, the matrix $A$, all relations of @eq:kmal-relations, the values $\alpha_0^\vee = 2H$ and $\alpha_1^\vee = -H + \tfrac12 K$, the sum $2K$ for the cocycle $\psi$, and the Gram matrix.
+`TestA22` checks these computations: $\sigma$, the brackets of the two parts, the matrix $A$, the relations of @eq:kmal-relations, the sum $2K$ for $\psi$ and the Gram matrix.
 
 ## The general case
 
