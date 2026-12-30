@@ -8930,3 +8930,94 @@
   home: C24/02-controllability/07-ctrb-bounded
   prerequisites: [controllability, convex-set]
   mathlib: none
+# C24 Control Theory, Chapter 3 Observability and duality
+- id: observability
+  term:
+    en: observability
+    vi: tính quan sát được
+  forms:
+    en: [observable]
+    vi: [quan sát được]
+  home: C24/03-observability/02-obsv-observability
+  prerequisites: [admissible-control, matrix-exponential, kernel]
+  mathlib: none
+- id: observability-gramian
+  term:
+    en: observability Gramian
+    vi: ma trận Gram của tính quan sát được
+  forms:
+    en: [observability Gramians]
+    vi: []
+  home: C24/03-observability/02-obsv-observability
+  prerequisites: [observability, positive-semidefinite, matrix-exponential]
+  mathlib: none
+- id: unobservable-subspace
+  term:
+    en: unobservable subspace
+    vi: không gian con không quan sát được
+  forms:
+    en: [unobservable subspaces]
+    vi: []
+  home: C24/03-observability/02-obsv-observability
+  prerequisites: [observability, kernel, invariant-subspace]
+  mathlib: none
+- id: duality-of-controllability
+  term:
+    en: duality of controllability and observability
+    vi: đối ngẫu giữa tính điều khiển được và tính quan sát được
+  forms:
+    en: [duality between controllability and observability]
+    vi: []
+  home: C24/03-observability/03-obsv-duality
+  prerequisites: [controllability, observability, adjoint-operator]
+  mathlib: none
+- id: observability-inequality
+  term:
+    en: observability inequality
+    vi: bất đẳng thức quan sát
+  forms:
+    en: [observability inequalities]
+    vi: [các bất đẳng thức quan sát]
+  home: C24/03-observability/03-obsv-duality
+  prerequisites: [observability-gramian, controllability-gramian, lp-space]
+  mathlib: none
+- id: detectability
+  term:
+    en: detectability
+    vi: tính phát hiện được
+  forms:
+    en: [detectable]
+    vi: [phát hiện được]
+  home: C24/03-observability/04-obsv-detectability
+  prerequisites: [observability, unobservable-subspace, eigenvalue]
+  mathlib: none
+- id: markov-parameters
+  term:
+    en: Markov parameters
+    vi: tham số Markov
+  forms:
+    en: [Markov parameter]
+    vi: [các tham số Markov]
+  home: C24/03-observability/05-obsv-external
+  prerequisites: [matrix-exponential, power-series]
+  mathlib: none
+- id: minimal-realization
+  term:
+    en: minimal realization
+    vi: thể hiện cực tiểu
+  forms:
+    en: [minimal realizations]
+    vi: [các thể hiện cực tiểu]
+  home: C24/03-observability/06-obsv-minimal
+  prerequisites: [controllability, observability, rational-function, similar-matrices]
+  mathlib: none
+- id: block-hankel-matrix
+  term:
+    en: block Hankel matrix
+    vi: ma trận Hankel khối
+  forms:
+    en: [block Hankel matrices]
+    vi: [các ma trận Hankel khối]
+  home: C24/03-observability/07-obsv-hankel
+  prerequisites: [markov-parameters, rank-of-matrix]
+  mathlib: none
