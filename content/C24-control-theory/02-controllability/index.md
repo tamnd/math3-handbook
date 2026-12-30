@@ -8,7 +8,7 @@ Chapter 1 asked which states a control can reach. For the linear system $x' = Ax
 A cart with two inverted pendulums of the lengths $\ell_1$ and $\ell_2$. The control $u$ is the acceleration of the cart, and $\theta_1$ and $\theta_2$ are the angles of the rods from the vertical.
 :::
 
-The chapter first finds the reachable set with a Gramian, an integral of matrices, and the control of least energy. Then it proves the rank condition of Kalman and the eigenvector test of Hautus, splits each system into a part that we can steer and a part that we cannot, and puts a system with one input into a normal form. After that it treats coefficients that change with time, nonlinear systems near a solution, controls with a bound, and the cost of a short time.
+The chapter first finds the reachable set with a Gramian, an integral of matrices, and the control of least energy. Then it proves the rank condition of Kalman and the eigenvector test of Hautus. It splits each system into a part that we can steer and a part that we cannot, and it puts a system with one input into a normal form. After that it treats coefficients that change with time, nonlinear systems near a solution, controls with a bound, and the cost of a short time.
 
 ## Goals
 
