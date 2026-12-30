@@ -10710,3 +10710,57 @@
     en: [Jacobson commutativity theorem]
   home: A18/05-primitive-rings-density/06-prmt-commutativity
   prerequisites: [jacobson-density-theorem, wedderburn-little-theorem, semiprimitive-ring]
+- id: unitary-similarity
+  term:
+    en: unitary similarity
+    vi: tính đồng dạng unita
+  forms:
+    en: [unitarily similar, unitarily similar matrices]
+    vi: [đồng dạng unita, các ma trận đồng dạng unita]
+  home: A17/01-unitary-similarity/01-usim-opening
+  prerequisites: [unitary-operator, similar-matrices]
+- id: specht-theorem
+  term:
+    en: Specht's theorem
+    vi: định lý Specht
+  forms:
+    en: [Specht theorem, theorem of Specht]
+    vi: [định lý của Specht]
+  home: A17/01-unitary-similarity/04-usim-specht
+  prerequisites: [unitary-similarity, trace]
+- id: toeplitz-hausdorff-theorem
+  term:
+    en: Toeplitz-Hausdorff theorem
+    vi: định lý Toeplitz-Hausdorff
+  forms:
+    en: [theorem of Toeplitz and Hausdorff]
+    vi: [định lý của Toeplitz và Hausdorff]
+  home: A17/01-unitary-similarity/05-usim-numerical-range
+  prerequisites: [numerical-range, convex-set]
+- id: numerical-radius
+  term:
+    en: numerical radius
+    vi: bán kính số
+  forms:
+    en: [numerical radii]
+    vi: [các bán kính số]
+  home: A17/01-unitary-similarity/07-usim-numerical-radius
+  prerequisites: [numerical-range, spectral-norm]
+- id: unitary-dilation
+  term:
+    en: unitary dilation
+    vi: phép giãn unita
+  forms:
+    en: [unitary dilations]
+    vi: [các phép giãn unita]
+  home: A17/01-unitary-similarity/08-usim-dilations
+  prerequisites: [unitary-operator, spectral-norm, operator-square-root]
+- id: von-neumann-inequality
+  term:
+    en: von Neumann's inequality
+    vi: bất đẳng thức von Neumann
+  forms:
+    en: [von Neumann inequality, inequality of von Neumann]
+    vi: [bất đẳng thức của von Neumann]
+  home: A17/01-unitary-similarity/08-usim-dilations
+  prerequisites: [unitary-dilation, spectral-norm, polynomial-of-operator]

@@ -664,6 +664,8 @@ symbols:
         meaning: 'the nerve N(U) of a cover U, the complex whose simplices are the finite sets of members with a common point'
       - scope: C23/01-single-population
         meaning: 'the size at time t of a population with random births and deaths'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the nerve of a category, as N(\mathcal{C})'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -3387,6 +3389,8 @@ symbols:
         meaning: the multiplication-by-n map [n] of an elliptic curve, P to nP
       - scope: F10
         meaning: 'the chain 0 < 1 < ... < n - 1 as a category, with one arrow from d to c when d <= c'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the ordered set {0, 1, ..., n} of the vertices of an n-simplex'
   - latex: 'A^{k}'
     meaning: the set of words of length k over the alphabet A
     concept: word
@@ -3633,6 +3637,8 @@ symbols:
         concept: hilbert-function
       - scope: D9/09-invariance-principle
         meaning: 'the probabilists'' Hermite polynomial of degree j, as H_j'
+      - scope: A17/01-unitary-similarity
+        meaning: the Hermitian matrix H_theta = (e^{-i theta} A + e^{i theta} A^*)/2 of a matrix A and an angle theta
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -5750,6 +5756,8 @@ symbols:
         meaning: 'the width of a poset P, the largest size of an antichain, as w(P)'
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the weight of a set S, the sum of the weights w(x) of its elements, as w(S)'
+      - scope: A17
+        meaning: the numerical radius of a matrix A, the largest |z| for z in W(A), as w(A)
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -7396,6 +7404,8 @@ symbols:
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Dikin ellipsoid of a self-concordant function at x, the set of y with \lVert y - x \rVert_x < r, as W(x, r), with W(x) = W(x, 1)'
         concept: dikin-ellipsoid
+      - scope: A17
+        meaning: the numerical range of a complex matrix A, the set of <x, Ax> over the unit vectors x, as W(A)
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -8702,6 +8712,8 @@ symbols:
         meaning: 'the weighted degree of the vertex i'
       - scope: D13/09-geometric-lattices
         meaning: 'the number of neighbours of v_i among v_{i+1}, ..., v_n in a perfect elimination order'
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the i-th face of a simplicial set, from X_n to X_{n-1}'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -19291,6 +19303,8 @@ symbols:
       - scope: A14/07-free-algebras-hsp
         meaning: 'the set of the variables x_1, ..., x_n'
         concept: term-algebra
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the set of the n-simplices of a simplicial set X'
   - latex: '\mathfrak{S}'
     meaning: 'the Siegel set of SL(n, R)'
     concept: siegel-set
@@ -22803,6 +22817,9 @@ symbols:
     meaning: 'the angle at which the quotient of Goemans and Williamson is smallest, about 133.56 degrees'
     concept: random-hyperplane-rounding
     volume: C7
+    local:
+      - scope: F11/12-type-theory-and-lean
+        meaning: 'the map X_n -> X_m of a simplicial set given by an order-preserving map \theta from [m] to [n]'
   # N23 Special Functions, Asymptotics and Approximation, Chapter 10
   - latex: 'I^\alpha f'
     meaning: 'the fractional integral of order \alpha > 0 of f, the integral of (t - u)^{\alpha - 1} f(u)/\Gamma(\alpha) over (0, t)'
@@ -25340,3 +25357,15 @@ symbols:
     meaning: 'the staircase (m, m - 1, ..., 1)/(m - 2, ..., 1), a skew diagram with 2m - 1 cells'
     concept: skew-diagram
     volume: D6
+  # F11 Homotopy Type Theory, Chapter 12
+  - latex: '\Lambda^{.}_{.}'
+    meaning: 'a horn: the faces of an n-simplex but the k-th, with equal common faces'
+    volume: F11
+  - latex: '\Phi_B'
+    meaning: 'the map that sends f : C -> B to the pair of f(base) and the image of the loop'
+    volume: F11
+  # A17 Matrix Analysis, Chapter 1
+  - latex: 'D_{.}'
+    meaning: 'the defect (I - A^* A)^{1/2} of a contraction A, as D_A'
+    concept: unitary-dilation
+    volume: A17

@@ -1,0 +1,21 @@
+code: A17
+title: Matrix Analysis
+slug: matrix-analysis
+level: graduate
+budget: 400
+prerequisites: [A2, N3]
+lean_lib: A17
+chapters:
+  - 01-unitary-similarity
+  - 02-weyl-inequalities
+  - 03-majorization
+  - 04-schur-horn
+  - 05-invariant-norms
+  - 06-spectral-perturbation
+  - 07-psd-matrices
+  - 08-matrix-monotone
+  - 09-total-positivity
+  - 10-sums-hermitian
+  - 11-horn-saturation
+  - 12-interlacing-families
+  - 13-marcus-spielman-srivastava

@@ -10817,3 +10817,9 @@
     vi: [phép bổ sung Rezk]
   home: F11/11-structure-identity-principle/08-sipr-rezk
   prerequisites: [univalent-category, precategory]
+- id: synthetic-homotopy-theory
+  term:
+    en: synthetic homotopy theory
+    vi: lý thuyết đồng luân tổng hợp
+  home: F11/12-type-theory-and-lean/06-hlea-classical
+  prerequisites: [homotopy-type-theory, higher-inductive-type, homotopy-group-of-type]
