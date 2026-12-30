@@ -34,10 +34,6 @@ A hundred draws already give the right order of magnitude, and $10^4$ draws give
 
 We can compute the variance exactly. One term has the second moment $\mathbb{E}[w(X)^2 \mathbf{1}\{X > 5\}] = e^{25} \, \mathbb{P}(Z > 10) = 5.486667 \cdot 10^{-13}$, by @exr:imps-shift-variance. So the variance of one term divided by $p^2$ is $5.486667 \cdot 10^{-13}/p^2 - 1 = 5.6773$. For the crude estimator the same ratio is $(1 - p)/p = 3.4886 \cdot 10^6$. A relative error of $0.1$ needs $5.6773/0.01 = 568$ shifted draws, against $3.49 \cdot 10^8$ crude draws. The saving is a factor of $6 \cdot 10^5$.
 
-::: figure fig:imps-opening {fig=c13-imps-opening width=0.85}
-The standard normal density $\varphi$ and the shifted density $\varphi(x - 5)$, on a log scale for the density. The tail $x > 5$ is shaded. The tail holds the mass $2.9 \cdot 10^{-7}$ under $\varphi$ and the mass $0.5$ under the shifted density. The weight $w = \varphi(x)/\varphi(x - 5)$ is the vertical gap between the two curves on the log scale.
-:::
-
 @fig:imps-opening shows why the shift works. Under $\varphi$, the mass beyond 5 is tiny but it sits near 5, since the density falls like $e^{-x^2/2}$. The shifted law puts its mass near 5 as well, so each of its draws in the tail carries a weight of about the right size.
 
 ## The questions of this chapter

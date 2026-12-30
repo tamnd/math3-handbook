@@ -4,6 +4,10 @@ title: Importance sampling
 
 Crude Monte Carlo spends most of its draws where the integrand is small. Importance sampling draws from another law, which puts the points where they matter, and corrects the mean with a weight. The weight can make the estimate exact, or it can make the variance infinite. This chapter proves when it helps, how many samples it needs, and how to build proposals for rare events whose relative error stays bounded.
 
+::: figure fig:imps-opening {fig=c13-imps-opening width=0.85}
+The standard normal density $\varphi$ and the shifted density $\varphi(x - 5)$, on a log scale for the density. The tail $x > 5$ is shaded. The tail holds the mass $2.9 \cdot 10^{-7}$ under $\varphi$ and the mass $0.5$ under the shifted density. The weight $w = \varphi(x)/\varphi(x - 5)$ is the vertical gap between the two curves on the log scale.
+:::
+
 ## Goals
 
 After this chapter you can:
