@@ -39,11 +39,11 @@ Let $\pi(f^2) < \infty$, and let $\hat{\theta}_{n,a}$ be the estimator of @def:i
 2. $q_a \ge (1 - a) q$, so $w_a \le w/(1 - a)$. Then $\mathbb{E}_{q_a}(w_a f)^2 = \int w_a f^2 \pi \, d\lambda \le \frac{1}{1 - a} \int w f^2 \pi \, d\lambda = \frac{1}{1 - a} \mathbb{E}_q (wf)^2$.
 :::
 
-So the mixture costs at most the factor $1/a$ against crude Monte Carlo, and at most $1/(1 - a)$ against $q$ alone. It can never be much worse than the better of the two.
+So the mixture costs at most the factor $1/a$ against crude Monte Carlo, and at most $1/(1 - a)$ against $q$ by itself. It can never be much worse than the better of the two.
 
 Here is a proposal with tails that are too light. Let $\pi = \mathcal{N}(0, 1)$, $f(x) = x^2$, so $\pi(f) = 1$ and $\pi(f^2) = 3$, and let $q = \mathcal{N}(0, 0.4)$. By @exr:imps-normal-weights, $\mathbb{E}_q (wf)^2 = \infty$. Five runs with $n = 10^4$ and the seeds $(2026, 20)$ to $(2026, 24)$ gave:
 
-| seed | $q$ alone | standard error | $q_{0.1}$ | standard error |
+| seed | $q$ only | standard error | $q_{0.1}$ | standard error |
 | --- | --- | --- | --- | --- |
 | 20 | $1.7759$ | $0.7188$ | $1.0354$ | $0.0455$ |
 | 21 | $1.0246$ | $0.0979$ | $1.0105$ | $0.0435$ |
@@ -51,7 +51,7 @@ Here is a proposal with tails that are too light. Let $\pi = \mathcal{N}(0, 1)$,
 | 23 | $0.8437$ | $0.0388$ | $0.9698$ | $0.0394$ |
 | 24 | $0.8444$ | $0.0357$ | $1.0235$ | $0.0393$ |
 
-With $q$ alone, the runs 23 and 24 lie 4 reported standard errors below 1, and the run 20 has one huge weight. This is @pit:imps-small-error-bar: most runs miss the rare large weights, and their error bars are too small. With $a = 0.1$, part 1 bounds the standard deviation by $\sqrt{3 \cdot 10/10^4} = 0.0548$. Its exact value, by quadrature, is $\sqrt{17.50312/10^4} = 0.04184$, and all five runs lie within one standard error of 1.
+With $q$ only, the runs 23 and 24 lie 4 reported standard errors below 1, and the run 20 has one huge weight. This is @pit:imps-small-error-bar: most runs miss the rare large weights, and their error bars are too small. With $a = 0.1$, part 1 bounds the standard deviation by $\sqrt{3 \cdot 10/10^4} = 0.0548$. Its exact value, by quadrature, is $\sqrt{17.50312/10^4} = 0.04184$, and all five runs lie within one standard error of 1. @fig:imps-mixture shows how the mixture caps the weights.
 
 ::: figure fig:imps-mixture {fig=c13-imps-mixture width=1.0 panels=2}
 The defensive mixture for $\pi = \mathcal{N}(0, 1)$ and $q = \mathcal{N}(0, 0.4)$. (a) The densities $\pi$ (dashed), $q$ (thin) and $q_{0.1}$ (thick). (b) The weights $\pi/q$ and $\pi/q_{0.1}$ on a log scale. The first grows like $e^{3x^2/4}$, and the second stays below the dotted line $1/a = 10$.
@@ -69,7 +69,7 @@ $$ \hat{\theta} = \sum_{j=1}^{J} \frac{1}{n_j} \sum_{k=1}^{n_j} \frac{\beta_j(X_
 The choice $\beta_j = n_j q_j / \sum_l n_l q_l$ is the **balance heuristic**.
 :::
 
-The two conditions say that the proposals together cover the target, and that each proposal is asked only about the region it visits. One proposal alone need not cover $\pi$.
+The two conditions say that the proposals together cover the target, and that each proposal is asked only about the region it visits. One proposal by itself need not cover $\pi$.
 
 ::: proposition prop:imps-mis-unbiased (Multiple importance sampling is unbiased) {lean="none: linearity is MeasureTheory.integral_finset_sum; the statement is not in Mathlib"}
 If $f\pi$ is integrable, then $\mathbb{E} \hat{\theta} = \pi(f)$.
@@ -106,7 +106,7 @@ Let $\hat{\theta}$ use any functions $\beta_j$ as in @def:imps-multiple-importan
 $$ \operatorname{Var} \hat{\theta}_{\mathrm{bal}} \le \operatorname{Var} \hat{\theta} + \Big( \frac{1}{\min_j n_j} - \frac{1}{\sum_j n_j} \Big) \pi(f)^2 . $$
 :::
 
-We state this without proof [@veach1997, Theorem 9.2], [@veach1995]. The extra term does not depend on the proposals. It matters little when the relative variance $\operatorname{Var} \hat{\theta}/\pi(f)^2$ is large next to $1/\min_j n_j$, which is the case for a hard integral. For $\pi(f) = \int x^2 \varphi(x) \, dx = 1$ with the two proposals $\mathcal{N}(\mp 1.5, 1)$ and 20 draws each, $10^4$ runs with the seeds $(2026, 1000 + s)$ gave the mean $0.99925 \pm 0.00069$ and the standard deviation $0.0686$ per run. One proposal alone with 40 draws has the exact variance $203.5793/40$ and the standard deviation $2.2560$, since it covers only one of the two humps of $x^2 \varphi(x)$ well.
+We state this without proof [@veach1997, Theorem 9.2], [@veach1995]. The extra term does not depend on the proposals. It matters little when the relative variance $\operatorname{Var} \hat{\theta}/\pi(f)^2$ is large next to $1/\min_j n_j$, which is the case for a hard integral. For $\pi(f) = \int x^2 \varphi(x) \, dx = 1$ with the two proposals $\mathcal{N}(\mp 1.5, 1)$ and 20 draws each, $10^4$ runs with the seeds $(2026, 1000 + s)$ gave the mean $0.99925 \pm 0.00069$ and the standard deviation $0.0686$ per run. One proposal by itself with 40 draws has the exact variance $203.5793/40$ and the standard deviation $2.2560$, since it covers only one of the two humps of $x^2 \varphi(x)$ well.
 
 ::: check chk:imps-mixtures
 
