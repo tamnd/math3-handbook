@@ -1,0 +1,12 @@
+key: andonirazenshteyn2015
+type: inproceedings
+authors: [Alexandr Andoni, Ilya Razenshteyn]
+title: "Optimal data-dependent hashing for approximate near neighbors"
+venue: Proceedings of the Forty-Seventh Annual ACM Symposium on Theory of Computing (STOC '15)
+publisher: Association for Computing Machinery
+pages: 793-801
+year: 2015
+doi: 10.1145/2746539.2746553
+url: https://arxiv.org/abs/1501.01062
+open: true
+note: Builds data-dependent hash tables for the approximate near neighbour problem with the exponent 1/(2c^2 - 1) + o(1) for the Euclidean distance and 1/(2c - 1) + o(1) for the Hamming distance, below the best exponents of locality-sensitive families.
