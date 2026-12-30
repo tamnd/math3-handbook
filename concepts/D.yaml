@@ -8286,6 +8286,78 @@
     en: [algorithm of Wilson]
   home: D15/05-random-walks-electrical/08-rwg-wilson
   prerequisites: [loop-erased-random-walk, spanning-tree]
+- id: streaming-model
+  term:
+    en: streaming model
+    vi: mô hình luồng dữ liệu
+  forms:
+    en: [streaming models]
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [randomized-algorithm, frequency]
+- id: frequency-moment
+  term:
+    en: frequency moment
+    vi: mômen tần số
+  forms:
+    en: [frequency moments]
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [streaming-model, lp-norm]
+- id: ams-sketch
+  term:
+    en: AMS sketch
+    vi: bản phác thảo AMS
+  forms:
+    en: [AMS sketches]
+  home: D15/06-streaming-sketches/03-skch-ams
+  prerequisites: [frequency-moment, strongly-universal-hashing, finite-field, variance, median-trick]
+- id: count-min-sketch
+  term:
+    en: Count-Min sketch
+    vi: bản phác thảo Count-Min
+  forms:
+    en: [Count-Min sketches]
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [streaming-model, universal-hashing]
+- id: count-sketch
+  term:
+    en: Count Sketch
+    vi: Count Sketch
+  forms:
+    en: [Count Sketches]
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [count-min-sketch, pairwise-independent, median-trick, euclidean-norm]
+- id: heavy-hitter
+  term:
+    en: heavy hitter
+    vi: phần tử xuất hiện nhiều
+  forms:
+    en: [heavy hitters]
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [streaming-model, frequency]
+- id: misra-gries-summary
+  term:
+    en: Misra-Gries summary
+    vi: bản tóm tắt Misra-Gries
+  forms:
+    en: [Misra-Gries summaries]
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [heavy-hitter]
+- id: distinct-elements-estimator
+  term:
+    en: distinct elements estimator
+    vi: bộ ước lượng số phần tử phân biệt
+  forms:
+    en: [distinct elements estimators]
+  home: D15/06-streaming-sketches/06-skch-distinct
+  prerequisites: [frequency-moment, order-statistic, beta-distribution, hash-function]
+- id: morris-counter
+  term:
+    en: Morris counter
+    vi: bộ đếm Morris
+  forms:
+    en: [Morris counters]
+  home: D15/06-streaming-sketches/07-skch-morris
+  prerequisites: [streaming-model, expectation, variance, markov-chain]
 - id: order-dimension
   term:
     en: dimension of a poset
@@ -8826,6 +8898,116 @@
     vi: [các sắp xếp Catalan]
   home: D13/12-hyperplane-arrangements/07-har-deformations
   prerequisites: [braid-arrangement, finite-field-method, catalan-number]
+
+# D13 Posets, Lattices and Matroids, Chapter 13
+- id: region-of-arrangement
+  term:
+    en: region of an arrangement
+    vi: miền của một sắp xếp
+  forms:
+    en: [regions of an arrangement]
+    vi: [các miền của một sắp xếp]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [hyperplane-arrangement]
+- id: relatively-bounded-region
+  term:
+    en: relatively bounded region
+    vi: miền bị chặn tương đối
+  forms:
+    en: [relatively bounded regions]
+    vi: [các miền bị chặn tương đối]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [region-of-arrangement]
+- id: bounded-region
+  term:
+    en: bounded region of an arrangement
+    vi: miền bị chặn của một sắp xếp
+  forms:
+    en: [bounded region, bounded regions]
+    vi: [miền bị chặn, các miền bị chặn]
+  home: D13/13-zaslavsky-theorem/02-zsl-regions
+  prerequisites: [region-of-arrangement]
+- id: zaslavsky-theorem
+  term:
+    en: Zaslavsky's theorem
+    vi: định lý Zaslavsky
+  forms:
+    en: [theorem of Zaslavsky]
+    vi: [định lý của Zaslavsky]
+  home: D13/13-zaslavsky-theorem/03-zsl-theorem
+  prerequisites: [region-of-arrangement, relatively-bounded-region, characteristic-polynomial-of-arrangement, deletion-restriction]
+- id: face-of-arrangement
+  term:
+    en: face of an arrangement
+    vi: mặt của một sắp xếp
+  forms:
+    en: [faces of an arrangement]
+    vi: [các mặt của một sắp xếp]
+  home: D13/13-zaslavsky-theorem/06-zsl-faces
+  prerequisites: [region-of-arrangement]
+- id: beta-invariant
+  term:
+    en: beta invariant of a matroid
+    vi: bất biến beta của matroid
+  forms:
+    en: [beta invariant, Crapo beta invariant]
+    vi: [bất biến beta]
+  home: D13/13-zaslavsky-theorem/07-zsl-beta
+  prerequisites: [characteristic-polynomial-of-matroid, connected-matroid]
+- id: parking-function
+  term:
+    en: parking function
+    vi: hàm đỗ xe
+  forms:
+    en: [parking functions]
+    vi: [các hàm đỗ xe]
+  home: D13/13-zaslavsky-theorem/08-zsl-shi
+  prerequisites: []
+
+# D15 Randomized Algorithms, Chapter 7
+- id: approximate-near-neighbour
+  term:
+    en: approximate near neighbour problem
+    vi: bài toán láng giềng gần xấp xỉ
+  forms:
+    en: [approximate near neighbour, approximate near neighbor, approximate near neighbour search]
+    vi: [láng giềng gần xấp xỉ]
+  home: D15/07-dimension-reduction-nns/05-dimr-lsh
+  prerequisites: [metric-space]
+- id: locality-sensitive-hashing
+  term:
+    en: locality-sensitive hashing
+    vi: băm nhạy địa phương
+  forms:
+    en: [locality-sensitive family, locality-sensitive families, LSH]
+    vi: [họ băm nhạy địa phương]
+  home: D15/07-dimension-reduction-nns/05-dimr-lsh
+  prerequisites: [hash-function, approximate-near-neighbour, metric-space]
+- id: bit-sampling-lsh
+  term:
+    en: bit sampling
+    vi: lấy mẫu bit
+  home: D15/07-dimension-reduction-nns/06-dimr-bit-sampling
+  prerequisites: [locality-sensitive-hashing, hamming-distance]
+- id: jaccard-similarity
+  term:
+    en: Jaccard similarity
+    vi: độ tương đồng Jaccard
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [intersection, union, finite-set]
+- id: minhash
+  term:
+    en: MinHash
+    vi: MinHash
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [jaccard-similarity, permutation, locality-sensitive-hashing]
+- id: simhash
+  term:
+    en: SimHash
+    vi: SimHash
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [angle, standard-normal-distribution, locality-sensitive-hashing]
+
 # D6 Algebraic Combinatorics, Chapter 1
 - id: young-lattice
   term:

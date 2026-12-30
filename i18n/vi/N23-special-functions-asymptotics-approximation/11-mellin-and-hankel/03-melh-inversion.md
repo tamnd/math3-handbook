@@ -1,7 +1,7 @@
 ---
 title: "Phép nghịch đảo và công thức Parseval"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/03-melh-inversion.md
-source_hash: "91d7b1c2"
+source_hash: "03be3efc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Nhờ @eq:melh-fourier, ta có thể dùng những gì đã biết về biến đổi Fourier. Việc duy nhất phải làm là theo dõi thừa số $2\pi$ và lũy thừa $x^{-c}$.
 
-::: theorem thm:melh-inversion (Định lý nghịch đảo Mellin) {lean="none: Mathlib có định lý nghịch đảo của biến đổi Mellin; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:melh-inversion (Định lý nghịch đảo Mellin)
 Cho $c$ thực. Cho $f$ liên tục trên $(0, \infty)$ với $\int_0^\infty |f(x)| \, x^{c-1} \, dx < \infty$, và giả sử $\int_{-\infty}^\infty |f^*(c + it)| \, dt < \infty$. Khi đó với mọi $x > 0$
 $$ f(x) = \frac{1}{2\pi i} \int_{c - i\infty}^{c + i\infty} f^*(s) \, x^{-s} \, ds . $$ {#eq:melh-inversion}
 :::
@@ -19,6 +19,9 @@ $$ f(x) = \frac{1}{2\pi i} \int_{c - i\infty}^{c + i\infty} f^*(s) \, x^{-s} \, 
 Hàm $h_c(u) = f(e^{-u}) e^{-cu}$ liên tục. Với $x = e^{-u}$ ta có $\int |h_c(u)| \, du = \int_0^\infty |f(x)| x^{c-1} \, dx < \infty$. Theo @eq:melh-fourier, $\hat h_c(\xi) = f^*(c + 2\pi i\xi)$, và hàm này khả tích theo $\xi$. Vậy @thm:ftr-inversion, phần 2, đúng tại mọi $u$:
 $$ f(e^{-u}) \, e^{-cu} = \int_{-\infty}^\infty f^*(c + 2\pi i\xi) \, e^{2\pi i u\xi} \, d\xi = \frac{1}{2\pi} \int_{-\infty}^\infty f^*(c + it) \, e^{iut} \, dt . $$
 Ta nhân với $e^{cu} = x^{-c}$ và dùng $e^{iut} = x^{-it}$. Với $s = c + it$, $ds = i \, dt$, đây chính là @eq:melh-inversion.
+:::
+
+::: lean thm:melh-inversion
 :::
 
 Tên gọi **định lý nghịch đảo Mellin** được dùng cho phát biểu này và cho các dạng có điều kiện yếu hơn của phát biểu này. Nếu $f^*$ không khả tích trên đường thẳng, ta có thể lấy giới hạn của các tích phân trên $|t| \le T$ tại những điểm mà ở gần đó $f$ có biến phân bị chặn, như trong @thm:lopc-bromwich. Một hệ quả của định lý là: hai hàm liên tục có cùng một biến đổi trên một đường thẳng $\operatorname{Re} s = c$ thì bằng nhau. Hiệu của hai hàm có biến đổi bằng 0, và hàm 0 khả tích.
@@ -33,7 +36,7 @@ Hàm dưới dấu tích phân nhỏ hơn nhiều so với điều ta có thể 
 
 Trên $L^2(\mathbb{R})$, biến đổi Fourier được định nghĩa như một giới hạn. Nhờ đó ta có một biến đổi Mellin cho cả những hàm mà tích phân @eq:melh-transform không nhất thiết hội tụ tại điểm nào.
 
-::: theorem thm:melh-parseval (Công thức Parseval) {lean="none: Mathlib có định lý Plancherel cho biến đổi Fourier nhưng không có định lý ấy cho biến đổi Mellin"}
+::: theorem thm:melh-parseval (Công thức Parseval)
 Cho $c$ thực, và cho $f$ đo được trên $(0, \infty)$ với $\int_0^\infty |f(x)|^2 x^{2c-1} \, dx < \infty$. Khi đó các hàm
 $$ t \mapsto \int_{1/N}^{N} f(x) \, x^{c + it - 1} \, dx \qquad (N = 1, 2, 3, \dots) $$ {#eq:melh-truncated}
 hội tụ trong $L^2(\mathbb{R})$ đến một hàm, mà ta gọi là $f^*(c + it)$, và
@@ -45,6 +48,9 @@ Nếu $f(x) x^{c-1}$ cũng khả tích trên $(0, \infty)$, thì hàm $f^*(c + i
 Đặt $h(u) = f(e^{-u}) e^{-cu}$. Với $x = e^{-u}$ ta có $\int |h(u)|^2 \, du = \int_0^\infty |f(x)|^2 x^{2c-1} \, dx$. Vậy $h \in L^2(\mathbb{R})$. Gọi $h_N$ là hàm bằng $h$ trên $[-\ln N, \ln N]$ và bằng 0 ở ngoài khoảng này. Hàm $h_N$ thuộc $L^1 \cap L^2$, và $h_N \to h$ trong $L^2(\mathbb{R})$ theo @thm:mct-dominated. Như trong @eq:melh-fourier, hàm @eq:melh-truncated là $\hat h_N(\frac{t}{2\pi})$. Theo @thm:plch-plancherel, $\hat h_N$ hội tụ trong $L^2(\mathbb{R})$ đến biến đổi Plancherel $\mathcal{F}h$, và $\int |\mathcal{F}h(\xi)|^2 \, d\xi = \int |h(u)|^2 \, du$. Với $\xi = \frac{t}{2\pi}$, đây chính là @eq:melh-parseval.
 
 Nếu $h$ cũng khả tích thì $\mathcal{F}h = \hat h$ hầu khắp nơi, theo phần 2 của chính định lý ấy.
+:::
+
+::: lean thm:melh-parseval
 :::
 
 Như đối với mọi toán tử unita, có một dạng với hai hàm. Nếu $f$ và $g$ thỏa mãn điều kiện với cùng một $c$, thì

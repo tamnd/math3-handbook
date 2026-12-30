@@ -8,7 +8,7 @@ The potential of a point charge at distance 1 from the center is $\frac{1}{\sqrt
 
 In this section $\lambda$ is the index of the Gegenbauer polynomials. The Christoffel function does not occur.
 
-::: theorem thm:opol-generating (Generating functions) {lean="none: Mathlib has no generating functions of these families"}
+::: theorem thm:opol-generating (Generating functions)
 1. Let $\lambda > -\frac12$, $\lambda \ne 0$, $-1 \le x \le 1$, and let $r$ be complex with $|r| < 1$. Then
 $$ \sum_{n=0}^\infty C_n^{(\lambda)}(x) \, r^n = (1 - 2xr + r^2)^{-\lambda} . $$ {#eq:opol-gen-gegenbauer}
 With $x = \cos\theta$ the right side means $(1 - r e^{i\theta})^{-\lambda} (1 - r e^{-i\theta})^{-\lambda}$ with principal powers. For real $r$ it is the usual power of a positive number.
@@ -34,6 +34,9 @@ The inner sum is $(1 - r)^{-\alpha - k - 1}$ (@prop:cps-binomial), and the sum o
 *Part 3.* The function $r \mapsto e^{-(x - r)^2}$ is entire. Its derivative of order $n$ at $r = 0$ is $(-1)^n \frac{d^n}{dx^n} e^{-x^2} = e^{-x^2} H_n(x)$ by @eq:opol-rodrigues, and this holds for complex $x$ too. So the power series is $e^{-(x-r)^2} = e^{-x^2} \sum H_n(x) \frac{r^n}{n!}$. We multiply by $e^{x^2}$.
 :::
 
+::: lean thm:opol-generating
+:::
+
 For $\lambda = \frac12$ part 1 is the expansion of the potential:
 $$ \frac{1}{\sqrt{1 - 2xr + r^2}} = \sum_{n=0}^\infty P_n(x) \, r^n . $$ {#eq:opol-gen-legendre}
 
@@ -51,7 +54,7 @@ The first term is the potential of a dipole. The even terms cancel. Two charges 
 
 We now take the product of two Hermite polynomials. The answer is a Gaussian function in two variables. We need an integral for $H_n$.
 
-::: lemma lem:opol-hermite-integral (An integral for the Hermite polynomials) {lean="none: Mathlib has the Hermite polynomials but not this integral"}
+::: lemma lem:opol-hermite-integral (An integral for the Hermite polynomials)
 For all complex $x$ and all $n \ge 0$
 $$ H_n(x) = \frac{2^n}{\sqrt\pi} \int_{-\infty}^\infty (x + it)^n \, e^{-t^2} \, dt . $$ {#eq:opol-hermite-integral}
 For $s \ge 0$ we have $\sum_{n=0}^\infty |H_n(x)| \, \frac{s^n}{n!} \le e^{2|x|s + s^2}$.
@@ -63,11 +66,14 @@ $$ \frac{1}{\sqrt\pi} \int_{-\infty}^\infty e^{2r(x + it) - t^2} \, dt = e^{2rx}
 where we use @eq:opol-gauss-shift below with $A = 1$ and $B = r$. By @eq:opol-gen-hermite the coefficients of $\frac{r^n}{n!}$ are $H_n(x)$. For the bound we expand $e^{2xr} e^{-r^2}$ in powers of $r$. The coefficients of $\frac{r^n}{n!}$ are sums, and with $|x|$ in place of $x$ and $e^{r^2}$ in place of $e^{-r^2}$ all terms of these sums become their absolute values.
 :::
 
+::: lean lem:opol-hermite-integral
+:::
+
 We used the Gaussian integral
 $$ \int_{-\infty}^\infty e^{-A t^2 + 2iBt} \, dt = \sqrt{\frac\pi A} \; e^{-B^2/A} \qquad (\operatorname{Re} A > 0, \; B \in \mathbb{C}) $$ {#eq:opol-gauss-shift}
 with the principal root. For $A > 0$ and real $B$ it is @thm:ftr-gaussian. The right side is holomorphic in $A$ and in $B$, and by @lem:gmfn-parameter, used on both half-lines, the left side is too. So the formula holds in general by the [[identity-theorem|identity theorem]].
 
-::: theorem thm:opol-mehler (Mehler's formula) {lean="none: Mathlib has no Mehler kernel"}
+::: theorem thm:opol-mehler (Mehler's formula)
 Let $r$ be complex with $|r| < 1$. For all complex $x$ and $y$
 $$ \sum_{n=0}^\infty \frac{H_n(x) \, H_n(y)}{2^n \, n!} \, r^n = \frac{1}{\sqrt{1 - r^2}} \, \exp \Big( \frac{2xyr - (x^2 + y^2) r^2}{1 - r^2} \Big) . $$ {#eq:opol-mehler}
 The series converges absolutely, and the root is the principal root.
@@ -83,6 +89,9 @@ $$ \frac{1}{\sqrt\pi} \int_{-\infty}^\infty e^{2yr(x + it) - r^2 (x + it)^2 - t^
 The exponent is $2xyr - r^2 x^2 + 2i r (y - rx) t - (1 - r^2) t^2$. We use @eq:opol-gauss-shift with $A = 1 - r^2$ and $B = r(y - rx)$. The integral is $(1 - r^2)^{-1/2}$ times the exponential function of
 $$ 2xyr - r^2 x^2 - \frac{r^2 (y - rx)^2}{1 - r^2} = \frac{2xyr - r^2 x^2 - r^2 y^2}{1 - r^2} . $$
 For the last step we multiply by $1 - r^2$. The terms with $r^3$ and $r^4$ cancel.
+:::
+
+::: lean thm:opol-mehler
 :::
 
 At $x = y = 0$ the formula says $\sum \binom{2k}{k} \frac{r^{2k}}{4^k} = (1 - r^2)^{-1/2}$, since $H_{2k}(0) = (-1)^k \frac{(2k)!}{k!}$. This is a binomial series, and it is a good check.

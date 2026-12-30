@@ -3,7 +3,7 @@ title: Tối ưu tổ hợp
 slug: combinatorial-optimization
 level: graduate
 year: 5
-budget: 510
+budget: 545
 prerequisites: [C4, D3, D12]
 lean_lib: C7
 chapters:
@@ -20,6 +20,6 @@ chapters:
   - 11-semidefinite
   - 12-travelling-salesman
 source: content/C7-combinatorial-optimization/volume.yaml
-source_hash: "417b3704"
+source_hash: "c26a32ca"
 translator: agent
 reviewed_by: ""

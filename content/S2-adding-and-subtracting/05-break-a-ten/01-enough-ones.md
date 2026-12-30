@@ -23,7 +23,7 @@ If each digit of the top number is at least as big as the digit under it, take t
 :::
 
 ::: example ex:brk-three-places (Three places)
-What is $476 - 253$? Ones: $6 - 2 = 4$. Tens: $7 - 5 = 2$. Hundreds: $4 - 2 = 2$. So $476 - 253 = 223$. Check it with an addition: $223 + 253 = 476$.
+What is $476 - 253$? Ones: $6 - 3 = 3$. Tens: $7 - 5 = 2$. Hundreds: $4 - 2 = 2$. So $476 - 253 = 223$. Check it with an addition: $223 + 253 = 476$.
 :::
 
 You can start with the ones or with the tens here. Both give the same answer. But it is a good habit to start with the ones. In the next section you see why: the ones tell you if you need a break.

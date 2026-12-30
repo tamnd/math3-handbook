@@ -1,7 +1,7 @@
 ---
 title: "Các cuộc đua và diện tích"
 source: content/S20-sequences-and-series/11-infinite-geometric-series/03-igs-pictures.md
-source_hash: "65df388b"
+source_hash: "446daf41"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Một tam giác được cắt thành bốn phần ở mỗi bước. Ở mỗi 
 Archimedes đã tìm được diện tích giữa một parabol và một dây cung. Trong cuốn Phép cầu phương parabol, ông lấp đầy diện tích đó bằng các tam giác (@fig:igs-parabola). Ta làm điều tương tự với parabol $y = x^2$.
 
 ::: figure fig:igs-parabola {fig=s20-igs-parabola width=0.9}
-Parabol $y = x^2$ và dây cung từ $x = -1$ đến $x = 1$. (a) Tam giác thứ nhất có đỉnh trên cùng tại $x = 0$, trung điểm của dây cung. (b) Hai tam giác mới lấp đầy hai mảnh còn lại, mỗi tam giác có đỉnh tại điểm giữa của dây cung của nó. Diện tích của chúng là $1$ và $\frac18 + \frac18 = \frac14$.
+Parabol $y = x^2$ và dây cung từ $x = -1$ đến $x = 1$. (a) Tam giác thứ nhất có đỉnh thứ ba nằm trên parabol tại $x = 0$, bên dưới trung điểm của dây cung. (b) Hai tam giác mới lấp đầy hai mảnh còn lại, mỗi tam giác có đỉnh thứ ba nằm bên dưới trung điểm của dây cung của nó. Diện tích của chúng là $1$ và $\frac18 + \frac18 = \frac14$.
 :::
 
 ::: theorem thm:igs-parabola (Hình viên phân parabol)

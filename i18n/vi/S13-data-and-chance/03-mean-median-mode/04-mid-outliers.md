@@ -1,7 +1,7 @@
 ---
 title: Giá trị ngoại lai, và cách chọn một số đo xu thế trung tâm
 source: content/S13-data-and-chance/03-mean-median-mode/04-mid-outliers.md
-source_hash: "9994a72a"
+source_hash: "be4e3d11"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Số đo xu thế trung tâm nào mô tả tốt nhất tiền tiêu vặt ở �
 
 Bước 1. Nhìn hình dạng ở @fig:mid-opening. Chín giá trị nằm từ 5 đến 25, và một giá trị, 120, là giá trị ngoại lai.
 
-Bước 2. Số trung bình cộng 25 bị giá trị ngoại lai kéo lên. Chín trong mười học sinh được ít hơn 25.
+Bước 2. Số trung bình cộng 25 bị giá trị ngoại lai kéo lên. Tám trong mười học sinh được ít hơn 25.
 
 Bước 3. Số trung vị 15 có năm học sinh ở mỗi bên. Nó mô tả một học sinh bình thường, nên ta chọn số trung vị. Ta cũng có thể nêu số trung bình cộng, và nói rằng có một học sinh được nhiều hơn hẳn những bạn còn lại.
 :::

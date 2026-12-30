@@ -1,0 +1,12 @@
+key: misragries1982
+type: article
+authors: [J. Misra, David Gries]
+title: Finding repeated elements
+journal: Science of Computer Programming
+volume: 2
+number: 2
+year: 1982
+pages: 143-152
+doi: 10.1016/0167-6423(82)90012-0
+open: false
+note: Deterministic algorithms that find the values that occur more than n/k times in a list, with k - 1 counters.

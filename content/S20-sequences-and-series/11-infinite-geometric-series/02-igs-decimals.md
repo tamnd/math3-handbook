@@ -13,7 +13,7 @@ Chapter 10 found $0.333\ldots = \frac13$ in @ex:inf-thirds and $0.999\ldots = 1$
 Many people do not believe that $0.\overline{9} = 1$ at first. @pit:inf-reach answers the objection "the decimal never reaches 1". Here are two more objections and the answers.
 
 1. "$0.\overline{9}$ is the last number before 1." There is no last number before 1. If $x < 1$, then $\frac{x + 1}{2}$ lies between $x$ and 1.
-2. "One number cannot have two decimals." It can. Every decimal that ends has a second form that ends in nines: $0.5 = 0.4\overline{9}$ and $2.37 = 2.36\overline{9}$.
+2. "One number cannot have two decimals." It can. Every decimal that ends, except 0, has a second form that ends in nines: $0.5 = 0.4\overline{9}$ and $2.37 = 2.36\overline{9}$.
 
 Some people also say that $0.\overline{9}$ "gets closer and closer to 1". The partial sums move, but the sum is one fixed number, as fixed as $\frac13$. Say "the partial sums approach 1, and the sum is 1".
 

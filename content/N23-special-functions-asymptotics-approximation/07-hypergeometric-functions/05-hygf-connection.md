@@ -14,7 +14,7 @@ $$ \begin{aligned} G_1(z) &= F(a, b; a + b - c + 1; 1 - z) , \\ G_2(z) &= (1 - z
 Solutions of @eq:hygf-ode on $(0, 1)$ for $a = \frac13$, $b = \frac14$, $c = \frac56$. Left: the two solutions with a simple behavior at 0, $F$ and $z^{1/6} F(\frac12, \frac{5}{12}; \frac76; z)$. Right: $G_1$ and $G_2$, with a simple behavior at 1. The thick curve $F$ is in both pictures, and it is $C_1 G_1 + C_2 G_2$ with $C_1 = 1.5104$ and $C_2 = -0.5697$.
 :::
 
-::: theorem thm:hygf-connection-one (Connection between 0 and 1) {lean="none: Mathlib has no connection formulas"}
+::: theorem thm:hygf-connection-one (Connection between 0 and 1)
 Let $c \notin \{0, -1, -2, \dots\}$ and $c - a - b \notin \mathbb{Z}$. For $z \in D$,
 $$ F(a, b; c; z) = C_1 \, F(a, b; a + b - c + 1; 1 - z) + C_2 \, (1 - z)^{c - a - b} F(c - a, c - b; c - a - b + 1; 1 - z) $$ {#eq:hygf-connection-one}
 with
@@ -35,6 +35,9 @@ $$ A_1 G_1(z_0) + A_2 G_2(z_0) = F(a, b; c; z_0) , \qquad A_1 G_1'(z_0) + A_2 G_
 The determinant is not 0. Otherwise some combination of $G_1$ and $G_2$, not both coefficients 0, vanishes at $z_0$ together with its derivative, and it is 0 on $D$ by the proof of @prop:hygf-ode. The values of the functions at $z_0$ are holomorphic in $c$ by @thm:hygf-continuation. The derivatives are holomorphic in $c$ too, because $z F' = a F(a + 1) - a F$ by @eq:hygf-neighbors. So $A_1$ and $A_2$ are holomorphic on $\Omega$. The functions $C_1$ and $C_2$ of $c$ are also holomorphic on $\Omega$. We know $A_1 = C_1$ on the part of $\Omega$ in a half-plane and $A_2 = C_2$ on the part in another half-plane. By the identity theorem both equations hold on $\Omega$.
 :::
 
+::: lean thm:hygf-connection-one
+:::
+
 If $a$ or $b$ is in $\{0, -1, -2, \dots\}$, then $C_2 = 0$, as it must be for a polynomial.
 
 ::: example ex:hygf-arcsin-connection (The two angles of a triangle)
@@ -45,7 +48,7 @@ We multiply by $\sqrt z$ and get $\arcsin \sqrt z = \frac\pi2 - \arcsin \sqrt{1 
 
 ## The point at infinity
 
-::: theorem thm:hygf-connection-infinity (Connection between 0 and infinity) {lean="none: Mathlib has no connection formulas"}
+::: theorem thm:hygf-connection-infinity (Connection between 0 and infinity)
 Let $c \notin \{0, -1, -2, \dots\}$ and $a - b \notin \mathbb{Z}$. For $z \in \mathbb{C} \setminus [0, \infty)$,
 $$ \begin{aligned} F(a, b; c; z) = {} & \frac{\Gamma(c) \, \Gamma(b - a)}{\Gamma(b) \, \Gamma(c - a)} \, (-z)^{-a} \, F \Big( a, a - c + 1; a - b + 1; \frac1z \Big) \\ & + \frac{\Gamma(c) \, \Gamma(a - b)}{\Gamma(a) \, \Gamma(c - b)} \, (-z)^{-b} \, F \Big( b, b - c + 1; b - a + 1; \frac1z \Big) . \end{aligned} $$ {#eq:hygf-connection-infinity}
 :::
@@ -56,6 +59,9 @@ $$ \begin{aligned} F(a, b; c; z) = {} & \frac{\Gamma(c) \, \Gamma(b - a)}{\Gamma
 Now we apply Pfaff's transformation to the function of $u$ in the first line. We have $\frac{u}{u - 1} = \frac1z$ and $1 - u = \frac{-z}{1 - z}$, so
 $$ F(a, c - b; a - b + 1; u) = (1 - u)^{-a} F \Big( a, a - c + 1; a - b + 1; \frac1z \Big) . $$
 The function $\operatorname{Log}(1 - z) + \operatorname{Log} \frac{-z}{1 - z} - \operatorname{Log}(-z)$ is holomorphic on $\mathbb{C} \setminus [0, \infty)$ and is 0 for $z < 0$. So it is 0, and $(1 - z)^{-a} (1 - u)^{-a} = (-z)^{-a}$. This is the first line of @eq:hygf-connection-infinity. The second line follows if we exchange $a$ and $b$.
+:::
+
+::: lean thm:hygf-connection-infinity
 :::
 
 The formula @eq:hygf-connection-pfaff is useful by itself: its variable is $\frac{1}{1 - z}$. For $a = b$ both formulas have a limit that contains a logarithm. This is the reason for the factor $\ln u$ in @ex:hygf-far-left.

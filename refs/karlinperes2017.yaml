@@ -1,0 +1,12 @@
+key: karlinperes2017
+type: book
+authors: [Anna Karlin, Yuval Peres]
+title: Game Theory, Alive
+publisher: American Mathematical Society
+address: Providence, Rhode Island
+year: 2017
+isbn: 9781470419820
+doi: 10.1090/mbk/101
+url: https://homes.cs.washington.edu/~karlin/GameTheoryBook.pdf
+open: true
+note: An introduction to game theory with zero-sum games, hide and seek games, general-sum games and mechanism design. Chapter 2 proves the minimax theorem by a separating hyperplane and states the minimax theorem for continuous games on the square. Opened in the authors' draft of December 13, 2016; title, year and ISBN verified through the Crossref record of the DOI.

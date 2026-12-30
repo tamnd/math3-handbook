@@ -1,7 +1,7 @@
 ---
 title: "Những định nghĩa ẩn"
 source: content/F8-model-theory/02-compactness-uses/07-cpct-beth.md
-source_hash: "7a4a2ae1"
+source_hash: "04a88651"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Cho $\sigma$ là một $\mathcal{L}_1$-câu và $\tau$ là một $\mathcal{L}_2$
 Cho $\Theta$ là tập mọi $\mathcal{L}_0$-câu $\theta$ có $\sigma \models \theta$. Ta khẳng định rằng $\Theta \models \tau$. Khi đó hữu hạn câu $\theta_1, \dots, \theta_r$ trong $\Theta$ kéo theo $\tau$ (@cor:lsk-compactness-consequence), và hội của chúng là một câu nội suy. Với $r = 0$, lấy $\forall x \, (x = x)$.
 
 Giả sử khẳng định này sai. Khi đó $\Theta \cup \{\neg \tau\}$ có một mô hình $\mathfrak{N}$. Cho $T_0$ là tập mọi $\mathcal{L}_0$-câu đúng trong $\mathfrak{N}$. Đây là một lý thuyết đầy đủ. Lý thuyết $T_2 = T_0 \cup \{\neg \tau\}$ có mô hình $\mathfrak{N}$. Ta chỉ ra rằng $T_1 = T_0 \cup \{\sigma\}$ cũng có một mô hình. Nếu $T_1$ không có mô hình, thì theo tính compact $\sigma \models \neg \rho$, với $\rho$ là hội của hữu hạn câu trong $T_0$. Vậy $\neg \rho \in \Theta$, và $\mathfrak{N} \models \neg \rho$, trái với $\rho \in T_0$. Theo @thm:cpct-robinson, lý thuyết $T_1 \cup T_2$ có một mô hình. Trong mô hình này $\sigma$ đúng và $\tau$ sai, trái với $\sigma \models \tau$.
+:::
+
+::: lean thm:cpct-craig
 :::
 
 Nếu $\sigma$ không có mô hình, thì $\exists x \, (x \neq x)$ là một câu nội suy. Nếu $\tau$ luôn đúng, thì $\forall x \, (x = x)$ là một câu nội suy.
@@ -42,10 +45,16 @@ Cho $\mathcal{L}$ là một ngôn ngữ, $R$ là một vị từ $n$ ngôi khôn
 Một **định nghĩa tường minh** của $R$ trong $T$ là một $\mathcal{L}$-công thức $\varphi(x)$ với $T \models \forall x \, (R(x) \leftrightarrow \varphi(x))$. Lý thuyết $T$ là một **định nghĩa ẩn** của $R$ nếu mỗi $\mathcal{L}$-cấu trúc có nhiều nhất một cách mở rộng ngôn ngữ thành một mô hình của $T$. Ta cũng nói rằng $T$ *định nghĩa ẩn $R$*.
 :::
 
+::: lean def:cpct-definitions
+:::
+
 Công thức $\varphi$ là một $\mathcal{L}$-công thức không có tham số. Nó phải dùng được trong mọi mô hình của $T$ cùng một lúc. Một định nghĩa ẩn chỉ nói rằng hai mô hình của $T$ có cùng miền và có cùng ý nghĩa của các ký hiệu của $\mathcal{L}$ thì có cùng $R$.
 
 ::: theorem thm:cpct-beth (Định lý Beth về tính định nghĩa được)
 Lý thuyết $T$ định nghĩa ẩn $R$ khi và chỉ khi $R$ có một định nghĩa tường minh trong $T$.
+:::
+
+::: lean thm:cpct-beth
 :::
 
 Đây là **định lý Beth về tính định nghĩa được**.

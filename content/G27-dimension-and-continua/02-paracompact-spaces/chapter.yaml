@@ -1,0 +1,5 @@
+title: Paracompact spaces and Stone's theorem
+budget: 24
+concepts: [point-finite-family, discrete-family, sigma-discrete-family, shrinking-of-cover, barycentric-refinement, star-refinement, nerve-of-cover, canonical-map-to-nerve]
+figures: [g27-pcpt-opening, g27-pcpt-michael, g27-pcpt-stars, g27-pcpt-tube, g27-pcpt-nerve, g27-pcpt-canonical]
+sources: [alexandroff1928, dieudonne1944, stone1948para, dowker1951, michael1953, michael1956, engelking1989, munkres2000, hatcher2002, hatcher2017, wilson2026, mathlib2026]

@@ -1,0 +1,5 @@
+title: Dimension reduction and nearest neighbour search
+budget: 28
+concepts: [approximate-near-neighbour, locality-sensitive-hashing, bit-sampling-lsh, jaccard-similarity, minhash, simhash]
+figures: [d15-dimr-ann, d15-dimr-distances, d15-dimr-chi-square, d15-dimr-k, d15-dimr-lsh, d15-dimr-tables, d15-dimr-minhash, d15-dimr-simhash]
+sources: [johnson1984, dasgupta2003, achlioptas2003, indyk1998, harpeledindykmotwani2012, dataretal2004, broder1997, charikar2002, ailon2009, larsen2017, andoniindyk2008, odonnellwuzhou2014, andonirazenshteyn2015, mathlib2026]

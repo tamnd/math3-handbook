@@ -16,7 +16,7 @@ This is the beta-binomial law. Since $B(x, y) = \int_0^1 \theta^{x - 1} (1 - \th
 $$ \int_0^1 \theta^k (1 - \theta)^{n - k} \, \beta_{r,b}(\theta) \, d\theta , \qquad \beta_{r,b}(\theta) = \frac{\theta^{r-1} (1 - \theta)^{b-1}}{B(r, b)} . $$ {#eq:mconv-mixture}
 So the draws have the law of the tosses of a coin whose bias $\Theta$ is first drawn from the beta density $\beta_{r,b}$. For $r = b = 1$ this is the coin with a uniform bias of @prop:cexp-random-bias, and $\mathbb{P}(R_n = k + 1) = \frac{1}{n + 1}$.
 
-::: algorithm alg:mconv-polya (Pólya's urn and its exact law)
+::: algorithm alg:mconv-polya (Pólya's urn and its exact law) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/mconv/mconv.go region=polya
 // PolyaPath runs Pólya's urn from r red and b blue balls for n draws. Each
 // draw picks a ball uniformly and returns it with one more ball of its

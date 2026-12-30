@@ -1,12 +1,12 @@
 ---
 title: Số phức liên hợp là một phép đối xứng, và phép quay đầu tiên
 source: content/S23-vectors-and-complex-numbers/07-complex-plane/04-reflections.md
-source_hash: "b6e43b10"
+source_hash: "382fd6c2"
 translator: agent
 reviewed_by: ""
 ---
 
-## Ba ảnh đối xứng
+## Ba ảnh của một số
 
 Số phức liên hợp của $z = a + bi$ là $\overline{z} = a - bi$. Điểm $(a, b)$ được biến thành điểm $(a, -b)$, nên $\overline{z}$ là ảnh đối xứng của $z$ qua trục thực. Tương tự, $-z = -a - bi$ là điểm $(-a, -b)$, ảnh của $z$ qua phép quay nửa vòng quanh 0. Còn $-\overline{z} = -a + bi$ là ảnh đối xứng của $z$ qua trục ảo (@fig:plane-reflections).
 

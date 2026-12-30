@@ -16,6 +16,9 @@ The integers as a substructure of $(\mathbb{Q}, +, -, 0)$. Three integers and th
 A **universal theory** is a theory that has the same models as some set of universal sentences. For a theory $T$ let $T_\forall$ be the set of all universal sentences $\sigma$ with $T \models \sigma$.
 :::
 
+::: lean def:cpct-universal-theory
+:::
+
 For example, the theory of linear orders is universal, and $\operatorname{DLO}$ is not, since $\mathbb{Z}$ with its order is a substructure of $\mathbb{Q}$. Two universal sentences together are equivalent to one: rename the variables and write all quantifiers in front.
 
 ::: theorem thm:cpct-universal-part (Models of the universal part)
@@ -34,6 +37,9 @@ A substructure of a model of $T$ satisfies all universal sentences that follow f
 *Step 4, a model of the finite part.* We claim that $T \cup \{\theta(c_m)\}$ has a model. If not, then $T \models \neg \theta(c_m)$, so $T \models \forall x \, \neg \theta(x)$ by @lem:mstr-new-constants. This sentence is in $T_\forall$. So it is true in $\mathfrak{M}$, against $\mathfrak{M} \models \theta(m)$.
 
 By compactness $\Sigma$ has a model. By @prop:mstr-diagram its reduct to $\mathcal{L}$ is, after renaming the elements, an extension of $\mathfrak{M}$, and it is a model of $T$.
+:::
+
+::: lean thm:cpct-universal-part
 :::
 
 ::: example ex:cpct-domains (Integral domains and fields)
@@ -64,6 +70,9 @@ Let $T$ be an $\mathcal{L}$-theory.
    We claim that $T \cup \Gamma \models \varphi(c)$. Let $\mathfrak{M}$ be a model of $T$ and $a$ a tuple in $M$ such that $\Gamma$ is true if $c$ has the value $a$. By @thm:cpct-universal-part there is an extension $\mathfrak{N} \supseteq \mathfrak{M}$ that is a model of $T$ with $\mathfrak{N} \models \varphi(a)$. Then (a) gives $\mathfrak{M} \models \varphi(a)$.
 
    By compactness (@cor:lsk-compactness-consequence) there are $\psi_1(c), \dots, \psi_r(c)$ in $\Gamma$ such that $T$ and these sentences imply $\varphi(c)$. Let $\psi$ be a universal formula that is equivalent to $\psi_1 \wedge \dots \wedge \psi_r$. For $r = 0$ let $\psi$ be $\forall y \, (y = y)$. Then $T \models \varphi(c) \leftrightarrow \psi(c)$, and @lem:mstr-new-constants removes the constants.
+:::
+
+::: lean thm:cpct-los-tarski
 :::
 
 The theorem speaks of one theory $T$ at a time. For $T = \emptyset$ it says: a sentence that passes from each structure to all its substructures is logically equivalent to a universal sentence.

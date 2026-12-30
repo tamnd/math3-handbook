@@ -16,7 +16,7 @@ reviewed_by: ""
 - Bổ đề cô lập: với các trọng số phân phối đều trong $\{1, \dots, N\}$ trên $m$ phần tử, mọi họ không rỗng có một tập duy nhất có trọng số nhỏ nhất với xác suất ít nhất $1 - m/N$ (@thm:fing-isolation). Với mỗi phần tử, chứng minh chặn xác suất để trọng số của nó rơi đúng vào ngưỡng $\alpha_x = \lambda_0 - \lambda_1$ của nó, tức là trọng số nhỏ nhất của một tập không chứa $x$ trừ đi trọng số nhỏ nhất của phần còn lại của một tập chứa $x$.
 - Với $B_{ij} = 2^{w(ij)}$ và một cặp ghép duy nhất $M$ có trọng số nhỏ nhất $W$, $2^W$ là lũy thừa lớn nhất của $2$ là ước của $\det B$, và $u_i v_j \in M$ khi và chỉ khi $|\det B^{(ij)}| 2^{w(ij)}/2^W$ là số lẻ (@thm:fing-mvv-matching).
 - Thuật toán RNC tìm cặp ghép, với các trọng số trong $\{1, \dots, 2m\}$, tìm được một cặp ghép hoàn hảo với xác suất ít nhất $\frac{1}{2}$ và không bao giờ cho đầu ra một cặp ghép sai (@alg:fing-mvv, @prop:fing-mvv-success).
-- Vào ngày 2026-12-29, chưa biết thuật toán tất định nào chạy trong thời gian đa thức cho bài toán kiểm tra đồng nhất thức đa thức. Bài toán cặp ghép hoàn hảo trong đồ thị hai phía và trong đồ thị tổng quát thuộc quasi-NC. Một bản thảo năm 2026 tuyên bố rằng bài toán cặp ghép hoàn hảo trong đồ thị hai phía thuộc NC; với đồ thị tổng quát, điều này còn mở (@sec:fing-known).
+- Tính đến ngày 2026-12-29, chưa biết thuật toán tất định nào chạy trong thời gian đa thức cho bài toán kiểm tra đồng nhất thức đa thức. Bài toán cặp ghép hoàn hảo trong đồ thị hai phía và trong đồ thị tổng quát thuộc quasi-NC. Một bản thảo năm 2026 tuyên bố rằng bài toán cặp ghép hoàn hảo trong đồ thị hai phía thuộc NC; với đồ thị tổng quát, điều này còn mở (@sec:fing-known).
 
 ## Ký hiệu
 

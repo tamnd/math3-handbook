@@ -1,12 +1,12 @@
 ---
 title: "Tìm giá trị trên các trục"
 source: content/S9-ratio-and-rate/05-double-number-lines/02-finding-values.md
-source_hash: "7b440c65"
+source_hash: "d637da4a"
 translator: agent
 reviewed_by: ""
 ---
 
-Một vòi nước chảy vào bể với tỉ suất đều: 12 L nước trong 8 phút. Trong 5 phút vòi chảy ra bao nhiêu nước? Số 5 không phải là ước của 8, nên lấy cặp (8 phút, 12 L) một số tự nhiên lần không bao giờ cho 5 phút. Một trục số kép cho bạn đi tới 5 phút bằng các bước nhỏ mà bạn tin được.
+Một vòi nước chảy vào bể với tỉ suất đều: 12 L nước trong 8 phút. Trong 5 phút vòi chảy ra bao nhiêu nước? Số 5 không phải là bội của 8, nên lấy cặp (8 phút, 12 L) một số tự nhiên lần không bao giờ cho 5 phút. Một trục số kép cho bạn đi tới 5 phút bằng các bước nhỏ mà bạn tin được.
 
 ## Bốn bước đi
 

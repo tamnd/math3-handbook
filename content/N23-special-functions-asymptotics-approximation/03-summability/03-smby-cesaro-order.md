@@ -15,10 +15,13 @@ $$ \sum_{j=0}^{n} A_{n-j}^{a} A_j^{b} = A_n^{a + b + 1} , \qquad a, b \in \mathb
 For the size of these numbers we use Gauss's limit @eq:gz-gauss at $z = k + 1$. It gives
 $$ A_n^k \sim \frac{n^k}{\Gamma(k + 1)} , \qquad n \to \infty , \quad k \ne -1, -2, \dots $$ {#eq:smby-binomial-size}
 
-::: definition def:smby-cesaro-order (Cesàro means of order k) {lean="none: Mathlib has only the Cesàro means of order 1"}
+::: definition def:smby-cesaro-order (Cesàro means of order k)
 Let $k > -1$ be a real number. The **Cesàro mean of order $k$** of the series $\sum a_n$ is
 $$ \sigma_n^k = \frac{1}{A_n^k} \sum_{j=0}^{n} A_{n-j}^k a_j . $$ {#eq:smby-cesaro-order}
 The series is *summable $(C, k)$* to $s$ if $\sigma_n^k \to s$ as $n \to \infty$.
+:::
+
+::: lean def:smby-cesaro-order
 :::
 
 The index $k$ in $\sigma_n^k$ is the order and not a power. We write $S_n^k = \sum_{j \le n} A_{n-j}^k a_j$ for the numerator, so $S_n^0 = s_n$ is the partial sum. The generating function shows what the numerators do. If $\sum a_n x^n$ converges for small $|x|$, then
@@ -39,7 +42,7 @@ The means $\sigma_n^k$ of $1 - 2 + 3 - 4 + \cdots$ for $0 \le n \le 30$, with (a
 
 ## A larger order sums more
 
-::: theorem thm:smby-cesaro-inclusion (Inclusion of the orders) {lean="none: Mathlib has only the Cesàro means of order 1"}
+::: theorem thm:smby-cesaro-inclusion (Inclusion of the orders)
 Let $-1 < k < l$. If a series is summable $(C, k)$ to $s$, then it is summable $(C, l)$ to $s$.
 :::
 
@@ -51,13 +54,16 @@ $$ c_{nj} \sim A_j^k \, \frac{\Gamma(l + 1)}{\Gamma(l - k)} \cdot \frac{(n - j)^
 and this is of the size $n^{-k-1}$. It tends to 0, because $k > -1$, also when $l < 1$ or $k < 0$. So the matrix is regular, and $\sigma_n^l \to s$.
 :::
 
+::: lean thm:smby-cesaro-inclusion
+:::
+
 With $k = 0$ the theorem says that $(C, l)$ is regular for each $l > 0$. For $-1 < k < 0$ it goes the other way: a series that is summable $(C, k)$ converges, but not every convergent series is summable $(C, k)$. Indeed the weight of $s_n$ in @eq:smby-cesaro-partial is $\frac{1}{A_n^k}$. It tends to infinity, because $A_n^k \to 0$ for $k < 0$. So condition 1 of @thm:smby-silverman-toeplitz fails.
 
 ## Cesàro means and Abel's limit
 
 N8 shows that the usual Cesàro means and Abel's means agree (@prop:fejr-cesaro-abel). The same is true for each order.
 
-::: theorem thm:smby-cesaro-abel (Cesàro of any order implies Abel) {lean="none: Mathlib has only the Cesàro means of order 1"}
+::: theorem thm:smby-cesaro-abel (Cesàro of any order implies Abel)
 Let $k > -1$, and let $\sum a_n$ be summable $(C, k)$ to $s$. Then $\sum a_n x^n$ converges absolutely for $|x| < 1$, and its sum tends to $s$ as $x \to 1-$.
 :::
 
@@ -70,9 +76,12 @@ $$ \sum_{n=0}^{\infty} a_n x^n - s = \sum_{n=0}^{\infty} w_n(x) (\sigma_n^k - s)
 The weights $w_n(x)$ are positive with the sum 1. For fixed $n$ they tend to 0 as $x \to 1-$, because $k + 1 > 0$. For each sequence $x_m \to 1$ in $(0, 1)$ the matrix $(w_n(x_m))_{m, n}$ satisfies conditions 1 and 2 of @thm:smby-silverman-toeplitz, and $\sigma_n^k - s$ is a null sequence. So the sum tends to 0.
 :::
 
+::: lean thm:smby-cesaro-abel
+:::
+
 So Abel's method is stronger than all the methods $(C, k)$ together. It is strictly stronger: @exr:smby-abel-not-cesaro has a series with an Abel sum that is summable $(C, k)$ for no $k$. The next result gives a quick test for such a claim.
 
-::: proposition prop:smby-cesaro-growth (The size of the terms) {lean="none: Mathlib has only the Cesàro means of order 1"}
+::: proposition prop:smby-cesaro-growth (The size of the terms)
 Let $k \ge 0$ be an integer. If $\sum a_n$ is summable $(C, k)$, then $a_n = o(n^k)$ as $n \to \infty$.
 :::
 
@@ -80,6 +89,9 @@ Let $k \ge 0$ be an integer. If $\sum a_n$ is summable $(C, k)$, then $a_n = o(n
 Let $s$ be the sum, and write $S_n^k = A_n^k (s + \varepsilon_n)$ with $\varepsilon_n \to 0$. In the last proof we saw that $a_n = \sum_{j=0}^{n} A_j^{-k-2} S_{n-j}^k$. Here $A_j^{-k-2} = (-1)^j \binom{k+1}{j}$, and this is 0 for $j > k + 1$. So for $n \ge k + 1$
 $$ a_n = s \sum_{j=0}^{k+1} (-1)^j \binom{k + 1}{j} A_{n-j}^k + \sum_{j=0}^{k+1} (-1)^j \binom{k + 1}{j} A_{n-j}^k \, \varepsilon_{n-j} . $$
 The first sum is $\sum_j A_j^{-k-2} A_{n-j}^k = A_n^{-1} = 0$ by @eq:smby-convolution. The second sum has $k + 2$ terms. Each is a constant times $A_{n-j}^k \, \varepsilon_{n-j}$, and $A_{n-j}^k \le A_n^k = O(n^k)$. So each is $o(n^k)$.
+:::
+
+::: lean prop:smby-cesaro-growth
 :::
 
 For $k = 0$ this is the well-known fact that the terms of a convergent series tend to 0. For $k = 1$ it gives a new proof that $\sum (-1)^n (n + 1)$ is not summable $(C, 1)$, because $n + 1$ is not $o(n)$. In general $\sum (-1)^n (n + 1)^m$ with an integer $m \ge 0$ is not summable $(C, m)$.

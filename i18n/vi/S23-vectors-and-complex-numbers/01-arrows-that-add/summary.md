@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S23-vectors-and-complex-numbers/01-arrows-that-add/summary.md
-source_hash: "a45e3171"
+source_hash: "7afd4c70"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 5. Phép cộng vectơ tuân theo các quy tắc của phép cộng số, và $\overrightarrow{OA} - \overrightarrow{OB} = \overrightarrow{BA}$.
 6. Bội $t\mathbf{v}$ có độ dài $|t| \, \lVert \mathbf{v} \rVert$ và cùng hướng hoặc ngược hướng với $\mathbf{v}$, tùy theo dấu của $t$.
 7. Một điểm $C$ nằm trên đường thẳng $AB$ khi và chỉ khi $\overrightarrow{AC} = t\overrightarrow{AB}$ với một số $t$ nào đó.
-8. Từ hai vectơ không cùng phương, ta đến được mọi vectơ bằng một tổ hợp $a\mathbf{u} + b\mathbf{v}$, với các số $a$ và $b$ duy nhất.
+8. Từ hai vectơ khác vectơ không và không cùng phương, ta đến được mọi vectơ bằng một tổ hợp $a\mathbf{u} + b\mathbf{v}$, với các số $a$ và $b$ duy nhất.
 9. Trung điểm $M$ của $AB$ thỏa mãn $\overrightarrow{OM} = \tfrac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB})$, và các đường trung tuyến của một tam giác cắt nhau tại điểm nằm ở hai phần ba quãng đường dọc theo mỗi đường.
 
 ## Ký hiệu

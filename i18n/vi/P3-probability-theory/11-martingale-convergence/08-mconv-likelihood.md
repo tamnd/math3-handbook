@@ -1,7 +1,7 @@
 ---
 title: Tỉ số hợp lý và định lý Kakutani
 source: content/P3-probability-theory/11-martingale-convergence/08-mconv-likelihood.md
-source_hash: "b1941d4b"
+source_hash: "a46aa28e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Trong trường hợp thứ nhất, $L_n$ ổn định tại một giới hạn 
 Hai mươi quỹ đạo của $\log L_n$ dưới $\mathbb{P}$, hạt giống numpy $9$. (a) $a_k = 1/k$: mỗi quỹ đạo ổn định tại một mức hữu hạn. (b) $a_k = \frac12$: các quỹ đạo đi xuống theo đường thẳng $-n/8$, nên $L_n \to 0$.
 :::
 
-::: theorem thm:mconv-kakutani (Định lý Kakutani về tích)
+::: theorem thm:mconv-kakutani (Định lý Kakutani về tích) {lean="none: thư viện này chưa viết chứng minh bằng kỳ vọng của các căn bậc hai"}
 Cho $\xi_1, \xi_2, \ldots$ độc lập với $\xi_k \ge 0$ và $\mathbb{E}[\xi_k] = 1$, đặt $M_n = \xi_1 \cdots \xi_n$, và đặt $\rho_k = \mathbb{E}\sqrt{\xi_k}$. Khi đó $M_n \to M_\infty$ hầu chắc chắn, và:
 
 1. nếu $\prod_k \rho_k > 0$, thì $(M_n)$ khả tích đều, $M_n \to M_\infty$ trong $L^1$ và $\mathbb{E}[M_\infty] = 1$;
@@ -37,7 +37,7 @@ Với các tỉ số Gauss, $\xi_k = \varphi(X_k - a_k)/\varphi(X_k)$, và đưa
 $$ \rho_k = \int \sqrt{\varphi(x - a_k) \, \varphi(x)} \, dx = e^{-a_k^2 / 8} . $$
 Vậy $\prod_k \rho_k > 0$ khi và chỉ khi $\sum_k a_k^2 < \infty$. Khi đó định lý cho biết hai phân phối $\mathbb{P}$ và $\mathbb{Q}$ của cả dãy liên hệ với nhau như thế nào.
 
-::: proposition prop:mconv-kakutani-measures (Các phân phối tích hoặc tương đương hoặc kỳ dị)
+::: proposition prop:mconv-kakutani-measures (Các phân phối tích hoặc tương đương hoặc kỳ dị) {lean="none: chứng minh cần định lý Kakutani, mà thư viện này chưa chứng minh"}
 Cho $\mathbb{P}$ và $\mathbb{Q}$ là hai phân phối trên $\mathbb{R}^{\mathbb{N}}$ mà dưới chúng các tọa độ $X_k$ độc lập, với các phân phối $\mu_k$ dưới $\mathbb{P}$ và $\nu_k$ dưới $\mathbb{Q}$. Giả sử $\nu_k = g_k \, \mu_k$ với một hàm mật độ $g_k > 0$, và đặt $\rho_k = \int \sqrt{g_k} \, d\mu_k$ và $L_n = \prod_{k \le n} g_k(X_k)$.
 
 1. Nếu $\prod_k \rho_k > 0$, thì $\mathbb{Q} \ll \mathbb{P}$, với hàm mật độ $L_\infty = \lim_n L_n$.
@@ -57,7 +57,7 @@ Cho $\mathbb{P}$ và $\mathbb{Q}$ là hai phân phối trên $\mathbb{R}^{\mathb
 
 Hàm mật độ $L_\infty$ của trường hợp 1 là giới hạn của các hàm mật độ trên các σ-đại số hữu hạn. Cùng ý tưởng này chứng minh định lý Radon-Nikodym (N6, @thm:radn-radon-nikodym) khi σ-đại số được sinh bởi một dãy các phân hoạch hữu hạn, như σ-đại số Borel của $[0, 1)$ được sinh bởi các khoảng nhị phân.
 
-::: proposition prop:mconv-radon-nikodym (Định lý Radon-Nikodym bằng martingale)
+::: proposition prop:mconv-radon-nikodym (Định lý Radon-Nikodym bằng martingale) {lean="none: Mathlib có định lý Radon-Nikodym, nhưng thư viện này chưa viết chứng minh bằng martingale trên các phân hoạch hữu hạn"}
 Cho $\mathbb{P}$ và $\mathbb{Q}$ là các độ đo xác suất trên $(\Omega, \mathcal{F})$ với $\mathbb{Q} \ll \mathbb{P}$. Cho $\mathcal{F} = \sigma\big(\bigcup_n \mathcal{F}_n\big)$, trong đó $\mathcal{F}_n$ được sinh bởi một phân hoạch hữu hạn $\pi_n$ và $\pi_{n+1}$ mịn hơn $\pi_n$. Đặt $X_n = \mathbb{Q}(A)/\mathbb{P}(A)$ trên mỗi khối $A \in \pi_n$ với $\mathbb{P}(A) > 0$, và $X_n = 0$ trên các khối còn lại. Khi đó $X_n$ hội tụ $\mathbb{P}$-hầu chắc chắn và trong $L^1(\mathbb{P})$ về một giới hạn $X_\infty$, và $\mathbb{Q}(A) = \mathbb{E}_{\mathbb{P}}[X_\infty ; A]$ với mỗi $A \in \mathcal{F}$.
 :::
 

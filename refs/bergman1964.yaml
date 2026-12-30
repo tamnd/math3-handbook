@@ -1,0 +1,12 @@
+key: bergman1964
+type: article
+authors: [George M. Bergman]
+title: A ring primitive on the right but not on the left
+journal: Proceedings of the American Mathematical Society
+volume: 15
+number: 3
+year: 1964
+pages: 473-475
+doi: 10.1090/s0002-9939-1964-0167497-4
+open: true
+note: Gives a ring that is right primitive and not left primitive. A list of corrections appeared in the same volume, page 1000, doi 10.1090/s0002-9939-1964-0175940-x. Section 1 of arXiv 0807.5033 confirms the sides.

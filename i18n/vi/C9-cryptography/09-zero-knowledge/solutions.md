@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/C9-cryptography/09-zero-knowledge/solutions.md
-source_hash: "4694651f"
+source_hash: "1427781c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:zkpf-commitments
-1. Vì $m' = 5$ chính là thông điệp, $r' = 77$ mở được chiếc hộp. Phần tử $h$ có cấp $q$, nên $h^{r'} = C g^{-5}$ xác định $r'$ modulo $q$, và không có $r'$ nào khác dùng được.
+1. Vì $m' = 5$ chính là thông điệp, $r' = 77$ mở được chiếc hộp. Phần tử $h$ có cấp $q$, nên $h^{r'} = c g^{-5}$ xác định $r'$ modulo $q$, và không có $r'$ nào khác dùng được.
 2. Tính che giấu không còn. Hộp là $g^m h^r = g^m$, và hộp này không phụ thuộc vào $r$. Một kẻ tấn công tính $g^{m_0}$, so sánh nó với hộp, và tìm ra $b$ với xác suất 1.
 3. Hai giá trị mở của cùng một cam kết thành hai bit khác nhau buộc $\rho = G(s) \oplus G(s')$. Có nhiều nhất là $2^{2n}$ xâu như vậy. Trong $2^{3n}$ giá trị của $\rho$, chúng có xác suất không vượt quá $2^{-n}$. Với $2n$ bit, cận sẽ là $2^{2n}/2^{2n} = 1$, và cận này không cho biết gì.
 :::

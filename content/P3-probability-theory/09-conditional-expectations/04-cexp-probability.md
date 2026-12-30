@@ -8,6 +8,9 @@ An event is a variable with the values $0$ and $1$, so conditioning events is a 
 For $A \in \mathcal{F}$, the **conditional probability given a σ-algebra** $\mathcal{G}$ is $\mathbb{P}(A \mid \mathcal{G}) = \mathbb{E}[\mathbf{1}_A \mid \mathcal{G}]$. For a random element $Z$ we write $\mathbb{P}(A \mid Z) = \mathbb{P}(A \mid \sigma(Z))$.
 :::
 
+::: lean def:cexp-conditional-probability
+:::
+
 So $\mathbb{P}(A \mid \mathcal{G})$ is a $\mathcal{G}$-measurable variable with $\mathbb{P}(A \cap G) = \mathbb{E}[\mathbb{P}(A \mid \mathcal{G}) \mathbf{1}_G]$ for all $G \in \mathcal{G}$. For a partition with cells $B_i$ of positive probability, @prop:cexp-partition gives the elementary formula: on $B_i$, $\mathbb{P}(A \mid \mathcal{G}) = \mathbb{P}(A \cap B_i)/\mathbb{P}(B_i)$. For the die and the partition into odd and even outcomes, $\mathbb{P}(X \le 2 \mid \mathcal{G})$ is $\frac13$ on each cell.
 
 The rules of @thm:cexp-properties and @prop:cexp-convergence give the axioms of probability, each almost surely:

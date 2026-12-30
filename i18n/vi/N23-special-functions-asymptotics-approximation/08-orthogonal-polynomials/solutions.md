@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/solutions.md
-source_hash: "a3dfbee5"
+source_hash: "eb41c8e7"
 translator: agent
 reviewed_by: ""
 ---

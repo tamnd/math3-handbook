@@ -1,0 +1,3 @@
+# The alt text of figs/C13/c13-vred-strata.py in Vietnamese.
+alt:
+  c13-vred-strata: "Hai hình vuông đơn vị đặt cạnh nhau, mỗi hình được chia thành một lưới 8 nhân 8. Trong hình vuông bên trái, mỗi ô vuông nhỏ chứa đúng một chấm, nên các chấm phủ đều hình vuông. Trong hình vuông bên phải, 64 chấm độc lập tụ lại thành từng đám, và 23 ô vuông nhỏ bị trống."

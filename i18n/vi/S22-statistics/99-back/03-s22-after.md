@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp đến đâu
 source: content/S22-statistics/99-back/03-s22-after.md
-source_hash: "d0b130d2"
+source_hash: "1d606815"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ P2 xây dựng trên P1 và trên đại số tuyến tính. Nó hỏi điều g
 
 ## Về sau
 
-Chương 1 đã nói rằng chỉ một thí nghiệm ngẫu nhiên hóa mới cho thấy được nguyên nhân. Suy luận nhân quả, chủ đề của P16, hỏi một nghiên cứu quan sát vẫn có thể nói gì về nguyên nhân, và với những giả định nào. Các thử nghiệm lâm sàng, các cuộc thăm dò ý kiến và việc kiểm soát chất lượng trong các nhà máy dùng các phương pháp của cuốn sách này mỗi ngày, với sự cẩn thận về thiết kế nghiên cứu nhiều hơn là về các công thức.
+Chương 1 đã nói rằng một thí nghiệm ngẫu nhiên hóa là cách đáng tin cậy nhất để cho thấy nguyên nhân. Suy luận nhân quả, chủ đề của P16, hỏi một nghiên cứu quan sát vẫn có thể nói gì về nguyên nhân, và với những giả định nào. Các thử nghiệm lâm sàng, các cuộc thăm dò ý kiến và việc kiểm soát chất lượng trong các nhà máy dùng các phương pháp của cuốn sách này mỗi ngày, với sự cẩn thận về thiết kế nghiên cứu nhiều hơn là về các công thức.
 
 ## Dành cho người lớn học lại
 
