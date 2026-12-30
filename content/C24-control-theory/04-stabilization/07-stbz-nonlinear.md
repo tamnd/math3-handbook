@@ -66,7 +66,7 @@ So @thm:stbz-linearization cannot be extended to $\operatorname{Re} \lambda = 0$
 
 Now let a constant disturbance act on a linear system. Take the temperature $x$ of a room, measured from the outside temperature, with the heating power $u$ and a constant loss or gain $d$:
 $$ x' = -x + u + d . $$
-We want $x(t) \to r$ for a constant set point $r$, and we do not know $d$. The proportional law $u = -k(x - r)$ with $k > 0$ gives the equilibrium $x^* = (kr + d)/(1 + k)$. This differs from $r$ unless $d = r$, and a larger $k$ only makes the error smaller. The remedy adds the integral $z$ of the error $y - r$ to the state.
+We want $x(t) \to r$ for a constant set point $r$, and we do not know $d$. The proportional law $u = -k(x - r)$ with $k > 0$ gives the equilibrium $x^* = (kr + d)/(1 + k)$. This differs from $r$ unless $d = r$, and a larger $k$ only makes the error smaller. The remedy is the [[integral-control|integral control]] of Section 1.5: we add the integral $z$ of the error $y - r$ to the state.
 
 Let $x' = Ax + Bu + d$ and $y = Cx$ with $C \in \mathbb{R}^{p \times n}$, with constant $d \in \mathbb{R}^n$ and $r \in \mathbb{R}^p$, and put
 $$ z' = y - r . $$ {#eq:stbz-integrator}

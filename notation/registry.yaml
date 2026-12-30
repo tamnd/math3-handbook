@@ -1047,6 +1047,9 @@ symbols:
         meaning: 'the bit size of a system A x \le b'
       - scope: D15/03-randomized-hashing
         meaning: 'the bound 3\lceil 2\log_{1+\varepsilon} r \rceil + 3 on the placements of one insertion'
+      - scope: C24/04-stabilization
+        meaning: 'the gain matrix of a Luenberger observer, with the error matrix A - L C'
+        concept: luenberger-observer
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -6319,6 +6322,10 @@ symbols:
     meaning: the module over F[x] of an operator T
     concept: module-of-operator
     volume: A2
+    local:
+      - scope: C24/04-stabilization
+        meaning: 'the Gramian of the pair (-A, B) on [0, T], used in the gain -B^T V_T^{-1} of Kleinman and Bass'
+        concept: stabilizability
   - latex: 'Z(.)'
     meaning: the cyclic subspace of a vector v under T
     concept: cyclic-subspace
@@ -11995,6 +12002,9 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'a compact operator'
         concept: compact-operator
+      - scope: C24/04-stabilization
+        meaning: 'the gain matrix of a state feedback u = K x, with the matrix A + B K of the closed loop'
+        concept: pole-placement
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -18162,6 +18172,9 @@ symbols:
     local:
       - scope: P8/06-random-matrices
         meaning: 'the mean of the random table A of a network'
+      - scope: C24/04-stabilization
+        meaning: 'the matrix [A 0; C 0] of a plant with the integral z of its error added to the state'
+        concept: integral-action
   # N11 Elliptic Equations, Chapter 10
   - latex: 'A : D^2 u'
     meaning: the sum of the products of the coefficients a_ij and the second derivatives of u

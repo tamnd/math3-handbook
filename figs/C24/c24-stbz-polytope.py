@@ -2,8 +2,8 @@
 
 The cart obeys z'' = beta u with beta = 1/M and M in [1, 3], so beta in [1/3, 1]. The gain is K = (-2, -3), from
 P with the rows (1, -1/2), (-1/2, 1) and Y = KP = (-1/2, -2). Panel (a): z(t) from x(0) = (1, 0) for M = 1, 2, 3.
-Panel (b): z(t) for a load that jumps between 1 kg and 3 kg every second, with the bound sqrt(3) e^{-c t / 2},
-c = (7 - sqrt 26)/9, of prop:stbz-polytope and its mirror image. The program checks the matrix inequality at both
+Panel (b): z(t) for a load that jumps between 1 kg and 3 kg every second, with the bound sqrt(3) e^{-rate t},
+rate = (7 - sqrt 26)/18, of prop:stbz-polytope and its mirror image. The program checks the matrix inequality at both
 ends exactly, integrates with Runge-Kutta steps, checks the constant loads against the matrix exponential, checks
 that V = x^T P^{-1} x never increases along the switched solution, and checks that the labels sit off the curves.
 """
@@ -95,7 +95,7 @@ BU = np.column_stack([TS, BOUND])
 BL = np.column_stack([TS, -BOUND])
 
 LAB_A = {"M = 1": (5.0, 6.5, 0.1, 0.24), "M = 3": (4.2, 5.7, -0.32, -0.18)}
-LAB_B = {r"\sqrt 3 \, e^{-ct/2}": (5.0, 8.4, 1.25, 1.45)}
+LAB_B = {r"\sqrt 3 \, e^{-\beta t}": (5.0, 8.4, 1.25, 1.45)}
 
 
 def clear(curves, box):
@@ -132,5 +132,5 @@ def polytope(left, right):
     right.curve(BU, color="muted", width=0.6, dash="dashed")
     right.curve(BL, color="muted", width=0.6, dash="dashed")
     right.curve(ZB, color="accent", width=0.8)
-    box = LAB_B[r"\sqrt 3 \, e^{-ct/2}"]
-    right.label(((box[0] + box[1]) / 2, (box[2] + box[3]) / 2), r"\sqrt 3 \, e^{-ct/2}", pos="center")
+    box = LAB_B[r"\sqrt 3 \, e^{-\beta t}"]
+    right.label(((box[0] + box[1]) / 2, (box[2] + box[3]) / 2), r"\sqrt 3 \, e^{-\beta t}", pos="center")

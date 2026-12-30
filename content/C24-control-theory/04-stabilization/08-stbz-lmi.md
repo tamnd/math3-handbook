@@ -14,7 +14,7 @@ By the test of Section 1.6 for the degree $2$, both coefficients must be positiv
 The gains $(k_1, k_2)$ that make $A + bK$ a Hurwitz matrix, for $A$ with the rows $(1, 1)$ and $(0, 2)$ and $b = e_2$. The edges are the lines $k_2 = -3$ and $k_1 = 2 + k_2$, where a coefficient of the characteristic polynomial vanishes. The dot marks the gain with the polynomial $(s + 1)(s + 2)$.
 :::
 
-For one input and $n = 2$ this set is the intersection of two open half planes, so it is convex. For $n = 3$ it need not be convex. Let $A$ be the companion matrix with $\chi_A = s^3$, that is, ones above the diagonal and zeros elsewhere, and let $b = e_3$. Then $A + bK$ has the last row $(k_1, k_2, k_3)$, and $\det(sI - A - bK) = s^3 - k_3 s^2 - k_2 s - k_1$. By the test of Section 1.6 for the degree $3$, the gains
+For a controllable pair with one input and $n = 2$ this set is the intersection of two open half planes, so it is convex. For $n = 3$ it need not be convex. Let $A$ be the companion matrix with $\chi_A = s^3$, that is, ones above the diagonal and zeros elsewhere, and let $b = e_3$. Then $A + bK$ has the last row $(k_1, k_2, k_3)$, and $\det(sI - A - bK) = s^3 - k_3 s^2 - k_2 s - k_1$. By the test of Section 1.6 for the degree $3$, the gains
 
 - $K_1 = (-\tfrac{9}{10}, -1, -1)$, with $s^3 + s^2 + s + \tfrac{9}{10}$ and $1 \cdot 1 > \tfrac{9}{10}$, and
 - $K_2 = (-\tfrac{89}{10}, -3, -3)$, with $s^3 + 3 s^2 + 3 s + \tfrac{89}{10}$ and $3 \cdot 3 > \tfrac{89}{10}$,
@@ -39,7 +39,7 @@ Call the negative of this matrix $Q$, so $Q > 0$. The equation $(F^{\mathsf T})^
 Conversely, let $F = A + BK$ be Hurwitz for some $K$. Then $F^{\mathsf T}$ is Hurwitz, and condition 2 of @thm:lyap-equation with $Q = I$ gives a symmetric $P > 0$ with $F P + P F^{\mathsf T} = -I$. With $Y = KP$ the computation above turns this into @eq:stbz-lmi.
 :::
 
-The left side of @eq:stbz-lmi is affine in the pair $(P, Y)$. So the set of pairs that satisfy @eq:stbz-lmi with $P > 0$ is convex. Indeed, let $(P_1, Y_1)$ and $(P_2, Y_2)$ satisfy it, and let $0 \le \theta \le 1$. At $(\theta P_1 + (1 - \theta) P_2, \theta Y_1 + (1 - \theta) Y_2)$ the left side equals $\theta$ times its value at the first pair plus $1 - \theta$ times its value at the second. For each $x \ne 0$ the number $x^{\mathsf T} (\cdot) x$ is then a sum of two terms that are not positive, and one of them is negative. The same argument shows that the mixed $P$ is positive definite. Convex sets of this kind are the domain of the semidefinite programs of C4, Chapter 9, and computers search them well.
+The left side of @eq:stbz-lmi is affine in the pair $(P, Y)$. So the set of pairs that satisfy @eq:stbz-lmi with $P > 0$ is convex. Indeed, let $(P_1, Y_1)$ and $(P_2, Y_2)$ satisfy it, and let $0 \le \theta \le 1$. At $(\theta P_1 + (1 - \theta) P_2, \theta Y_1 + (1 - \theta) Y_2)$ the left side equals $\theta$ times its value at the first pair plus $1 - \theta$ times its value at the second. For each $x \ne 0$ the number $x^{\mathsf T} (\cdot) x$ is then a sum of two terms that are not positive, and one of them is negative. The same argument shows that the mixed $P$ is positive definite. The condition @eq:stbz-lmi is a linear matrix inequality. A pair exists if and only if some $t > 0$ has $P \succeq tI$ and $-(AP + PA^{\mathsf T} + BY + Y^{\mathsf T} B^{\mathsf T}) \succeq tI$. To maximize $t$ under these conditions is a semidefinite program in the dual form of @def:ipm-sdp, and the interior point methods of C4, Chapter 9 solve such programs.
 
 ::: example ex:stbz-lmi-cart
 Take the cart without a load, $x = (z, z')$ with $z'' = u$, so $A$ has the rows $(0, 1)$ and $(0, 0)$ and $B = e_2$. Let $P$ have the rows $(1, -\tfrac12)$ and $(-\tfrac12, 1)$, so $\det P = \tfrac34$, and let $Y = (-\tfrac12, -2)$. Then $AP$ has the rows $(-\tfrac12, 1)$ and $(0, 0)$, $BY$ has the rows $(0, 0)$ and $(-\tfrac12, -2)$, and
@@ -86,7 +86,7 @@ The constants of the proof are explicit here. The matrices $Q_i$ have the smalle
 :::
 
 ::: figure fig:stbz-polytope {fig=c24-stbz-polytope width=0.95}
-The cart with the gain $K = (-2, -3)$ from $z(0) = 1$, $z'(0) = 0$. (a) Constant loads of $1$, $2$ and $3$ kg; the dashed curve is the load of $2$ kg. (b) A load that jumps between $1$ kg and $3$ kg every second, with the bounds $\pm \sqrt 3 \, e^{-ct/2}$ of @prop:stbz-polytope, where $c = (7 - \sqrt{26})/9$.
+The cart with the gain $K = (-2, -3)$ from $z(0) = 1$, $z'(0) = 0$. (a) Constant loads of $1$, $2$ and $3$ kg; the dashed curve is the load of $2$ kg. (b) A load that jumps between $1$ kg and $3$ kg every second, with the bounds $\pm \sqrt 3 \, e^{-\beta t}$ of @prop:stbz-polytope, where $\beta = (7 - \sqrt{26})/18$.
 :::
 
 The bound in @fig:stbz-polytope is far from sharp. Its value lies in its proof: one function $V$ decreases along every motion, whatever the load does.

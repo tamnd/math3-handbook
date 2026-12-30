@@ -9021,3 +9021,94 @@
   home: C24/03-observability/07-obsv-hankel
   prerequisites: [markov-parameters, rank-of-matrix]
   mathlib: none
+# C24 Control Theory, Chapter 4 Stabilization and pole placement
+- id: pole-placement
+  term:
+    en: pole placement
+    vi: phép đặt cực điểm
+  forms:
+    en: [pole assignment]
+    vi: [đặt cực điểm]
+  home: C24/04-stabilization/02-stbz-ackermann
+  prerequisites: [state-feedback, controllability, characteristic-polynomial]
+  mathlib: none
+- id: ackermann-formula
+  term:
+    en: Ackermann's formula
+    vi: công thức Ackermann
+  forms:
+    en: [Ackermann formula]
+    vi: []
+  home: C24/04-stabilization/02-stbz-ackermann
+  prerequisites: [pole-placement, controller-canonical-form, characteristic-polynomial]
+  mathlib: none
+- id: heymann-lemma
+  term:
+    en: Heymann's lemma
+    vi: bổ đề Heymann
+  forms:
+    en: [lemma of Heymann]
+    vi: []
+  home: C24/04-stabilization/03-stbz-pole-placement
+  prerequisites: [controllability, pole-placement]
+  mathlib: none
+- id: stabilizability
+  term:
+    en: stabilizability
+    vi: tính ổn định hóa được
+  forms:
+    en: [stabilizable]
+    vi: [ổn định hóa được]
+  home: C24/04-stabilization/04-stbz-stabilizable
+  prerequisites: [hurwitz-matrix, kalman-decomposition, hautus-test]
+  mathlib: none
+- id: luenberger-observer
+  term:
+    en: Luenberger observer
+    vi: bộ quan sát Luenberger
+  forms:
+    en: [Luenberger observers]
+    vi: [các bộ quan sát Luenberger]
+  home: C24/04-stabilization/05-stbz-observer
+  prerequisites: [observability, detectability, hurwitz-matrix]
+  mathlib: none
+- id: separation-principle
+  term:
+    en: separation principle
+    vi: nguyên lý tách
+  forms:
+    en: []
+    vi: []
+  home: C24/04-stabilization/05-stbz-observer
+  prerequisites: [luenberger-observer, pole-placement]
+  mathlib: none
+- id: dynamic-output-feedback
+  term:
+    en: dynamic output feedback
+    vi: phản hồi đầu ra động
+  forms:
+    en: []
+    vi: []
+  home: C24/04-stabilization/05-stbz-observer
+  prerequisites: [luenberger-observer, stabilizability, detectability]
+  mathlib: none
+- id: static-output-feedback
+  term:
+    en: static output feedback
+    vi: phản hồi đầu ra tĩnh
+  forms:
+    en: []
+    vi: []
+  home: C24/04-stabilization/06-stbz-static
+  prerequisites: [state-feedback, hurwitz-polynomial]
+  mathlib: none
+- id: integral-action
+  term:
+    en: integral action
+    vi: tác động tích phân
+  forms:
+    en: []
+    vi: []
+  home: C24/04-stabilization/07-stbz-nonlinear
+  prerequisites: [integral-control, stabilizability, hautus-test]
+  mathlib: none
