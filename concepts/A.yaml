@@ -9922,6 +9922,52 @@
     en: [division rings of fractions, left division ring of fractions, division ring of left fractions]
   home: A18/02-rings-of-fractions/04-oreq-ore-domains
   prerequisites: [ore-domain, division-ring, field-of-fractions]
+- id: noncommutative-prime-ideal
+  term:
+    en: prime ideal of a noncommutative ring
+    vi: iđêan nguyên tố của vành không giao hoán
+  forms:
+    en: [prime ideal of a ring, prime ideals of a ring, prime ideals of a noncommutative ring]
+  home: A18/03-prime-semiprime-rings/02-prsr-prime-ideals
+  prerequisites: [prime-ideal, ideal, ring]
+- id: prime-ring
+  term:
+    en: prime ring
+    vi: vành nguyên tố
+  forms:
+    en: [prime rings]
+  home: A18/03-prime-semiprime-rings/02-prsr-prime-ideals
+  prerequisites: [noncommutative-prime-ideal, integral-domain]
+- id: semiprime-ring
+  term:
+    en: semiprime ring
+    vi: vành nửa nguyên tố
+  forms:
+    en: [semiprime rings]
+  home: A18/03-prime-semiprime-rings/03-prsr-prime-radical
+  prerequisites: [prime-ring, nilpotent-ideal]
+- id: m-system
+  term:
+    en: m-system
+    vi: m-hệ
+  forms:
+    en: [m-systems]
+  home: A18/03-prime-semiprime-rings/03-prsr-prime-radical
+  prerequisites: [noncommutative-prime-ideal, multiplicative-set]
+- id: prime-radical
+  term:
+    en: prime radical
+    vi: căn nguyên tố
+  forms:
+    en: [prime radicals, lower nilradical, Baer radical]
+  home: A18/03-prime-semiprime-rings/03-prsr-prime-radical
+  prerequisites: [noncommutative-prime-ideal, semiprime-ring, m-system, nil-ideal]
+- id: levitzki-theorem
+  term:
+    en: Levitzki's theorem
+    vi: định lý Levitzki
+  home: A18/03-prime-semiprime-rings/05-prsr-levitzki
+  prerequisites: [prime-radical, nil-ideal, nilpotent-ideal, noetherian-ring]
 # A20 Kac-Moody Algebras, Chapter 1: generalized Cartan matrices.
 # generalized-cartan-matrix generalizes cartan-matrix (A9): each Cartan matrix of A9, transposed, is a generalized Cartan matrix of finite type.
 - id: generalized-cartan-matrix

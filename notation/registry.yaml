@@ -5231,6 +5231,8 @@ symbols:
         concept: local-false-discovery-rate
       - scope: A15/08-projective-special-linear
         meaning: 'the number of inversions of a permutation w'
+      - scope: A18
+        meaning: 'the left annihilator of a subset X of a ring, the set of r with rx = 0 for all x in X, as \ell(X)'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -23549,6 +23551,14 @@ symbols:
     macro: 's^{-1}r'
     meaning: 'the left fraction with the denominator s in S and the numerator r in R'
     concept: ring-of-left-fractions
+    volume: A18
+  # A18 Noncommutative Rings, Chapter 3
+  - latex: '\operatorname{Nil}_*(.)'
+    meaning: 'the prime radical of a ring R, the intersection of its prime ideals, as \operatorname{Nil}_*(R)'
+    concept: prime-radical
+    volume: A18
+  - latex: '\operatorname{Nil}^*(.)'
+    meaning: 'the upper nilradical of a ring R, the sum of its nil ideals, as \operatorname{Nil}^*(R)'
     volume: A18
   # A14 Lattices and Universal Algebra, Chapter 1
   - latex: '\bigvee .'
