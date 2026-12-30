@@ -9260,10 +9260,10 @@
 - id: sperner-labeling
   term:
     en: Sperner labeling
-    vi: cách gán nhãn Sperner
+    vi: phép gán nhãn Sperner
   forms:
     en: [Sperner labelings]
-    vi: [các cách gán nhãn Sperner]
+    vi: [các phép gán nhãn Sperner]
   home: C21/03-nash-fixed-points/02-nfix-sperner
   prerequisites: [fixed-point]
   mathlib: none
@@ -9310,10 +9310,10 @@
 - id: correspondence
   term:
     en: correspondence
-    vi: tương ứng
+    vi: ánh xạ đa trị
   forms:
     en: [correspondences, set-valued map]
-    vi: [các tương ứng, ánh xạ đa trị]
+    vi: [các ánh xạ đa trị, hàm đa trị]
   home: C21/03-nash-fixed-points/05-nfix-correspondences
   prerequisites: [compact-set]
   mathlib: none
@@ -9323,37 +9323,37 @@
     vi: đồ thị đóng
   forms:
     en: [correspondence with a closed graph]
-    vi: [tương ứng có đồ thị đóng]
+    vi: [ánh xạ đa trị có đồ thị đóng]
   home: C21/03-nash-fixed-points/05-nfix-correspondences
   prerequisites: [correspondence]
   mathlib: none
 - id: upper-hemicontinuous
   term:
     en: upper hemicontinuous
-    vi: nửa liên tục trên
+    vi: nửa liên tục trên theo Berge
   forms:
     en: [upper hemicontinuity]
-    vi: [tính nửa liên tục trên]
+    vi: [tính nửa liên tục trên theo Berge]
   home: C21/03-nash-fixed-points/05-nfix-correspondences
   prerequisites: [correspondence]
   mathlib: UpperHemicontinuous
 - id: lower-hemicontinuous
   term:
     en: lower hemicontinuous
-    vi: nửa liên tục dưới
+    vi: nửa liên tục dưới theo Berge
   forms:
     en: [lower hemicontinuity]
-    vi: [tính nửa liên tục dưới]
+    vi: [tính nửa liên tục dưới theo Berge]
   home: C21/03-nash-fixed-points/05-nfix-correspondences
   prerequisites: [correspondence]
   mathlib: LowerHemicontinuous
 - id: best-response-correspondence
   term:
     en: best-response correspondence
-    vi: tương ứng phản ứng tốt nhất
+    vi: ánh xạ phản ứng tốt nhất
   forms:
     en: [best-response correspondences]
-    vi: [các tương ứng phản ứng tốt nhất]
+    vi: [các ánh xạ phản ứng tốt nhất]
   home: C21/03-nash-fixed-points/05-nfix-correspondences
   prerequisites: [best-response, correspondence]
   mathlib: none
