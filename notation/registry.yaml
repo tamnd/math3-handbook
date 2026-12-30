@@ -1247,6 +1247,8 @@ symbols:
     concept: projection-matrix
     volume: A1
     local:
+      - scope: C21/01-strategic-games
+        meaning: 'Rosenthal''s potential of a congestion game'
       - scope: P5/10-gaussian-channel
         meaning: 'the power of the signal, the limit for the mean square of the letters of a word'
         concept: power-constraint
@@ -1573,6 +1575,8 @@ symbols:
     concept: sample-covariance
     volume: A1
     local:
+      - scope: C21
+        meaning: 'the pure profiles of a game, the product of the sets S_i of pure strategies'
       - scope: P7/05-m-estimators
         meaning: 'the matrix P \psi \psi^T at the target \theta_0, the covariance matrix of the estimating function'
       - scope: P7/02-decision-theory
@@ -1894,6 +1898,8 @@ symbols:
     volume: S22
     concept: data-residual
     local:
+      - scope: C21/01-strategic-games
+        meaning: 'the payoff difference of player i against the first strategy of the other player in a 2 x 2 game'
       - scope: D14/01-time-hierarchy
         meaning: the excess of the zone i, in the simulation of Hennie and Stearns
       - meaning: the element that is 1 modulo I_i and 0 modulo the other ideals, in the proof of the Chinese remainder theorem
@@ -4183,6 +4189,8 @@ symbols:
     concept: vertex-degree
     volume: D1
     local:
+      - scope: C21
+        meaning: 'the mixed strategies on a finite set, the probability vectors on it, as \Delta(S_i)'
       - scope: P8/10-chaining
         meaning: 'the diameter of the set T for the distance d, as \Delta(T)'
       - scope: N12/08-essential-spectrum
@@ -4641,6 +4649,8 @@ symbols:
     local:
       - scope: C13/02-generating-random-variables
         meaning: 'the uniform distribution on the sphere S^{d-1}'
+      - scope: C21
+        meaning: 'a mixed profile and a mixed strategy of a game, as \sigma and \sigma_i'
       - scope: C4/09-interior-point
         meaning: the centering parameter, with the target sigma mu
       - scope: C3/12-conjugate-gradients
@@ -5296,6 +5306,8 @@ symbols:
         concept: local-false-discovery-rate
       - scope: A15/08-projective-special-linear
         meaning: 'the number of inversions of a permutation w'
+      - scope: A18
+        meaning: 'the left annihilator of a subset X of a ring, the set of r with rx = 0 for all x in X, as \ell(X)'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -8546,6 +8558,8 @@ symbols:
     concept: bidiagonal-matrix
     volume: C3
     local:
+      - scope: C21/01-strategic-games
+        meaning: 'the payoff difference of player i against the second strategy of the other player in a 2 x 2 game'
       - scope: C4/11-stochastic-gradient
         meaning: 'the term $f_i$ of a finite sum $f = \frac1n \sum_i f_i$'
       - scope: T8/04-lindemann-weierstrass
@@ -9934,6 +9948,8 @@ symbols:
     concept: polynomial-discriminant
     volume: A5
     local:
+      - scope: A20/03-kac-moody-invariant-form
+        meaning: 'the null root sum_i a_i alpha_i of an indecomposable affine matrix, with (delta | delta) = 0'
       - scope: A20/01-generalized-cartan-matrices
         meaning: 'the positive vector in the kernel of an affine matrix'
       - meaning: the connecting map of the Mayer-Vietoris sequence
@@ -11216,6 +11232,8 @@ symbols:
         meaning: 'the category of the sheaves on a site (C, J), as \mathsf{Sh}(\mathcal{C}, J)'
       - scope: F10/07-geometric-morphisms
         meaning: 'the sheaves on a frame L with the join topology'
+      - scope: F10/12-topos-mathlib
+        meaning: 'the sheaves on the site (C, J) with values in the category A, as \mathsf{Sh}(\mathcal{C}, J; \mathcal{A})'
   - latex: 'F_x'
     meaning: the stalk of a presheaf F at a point x, the colimit of the sets F(U) over the open sets U that contain x
     concept: stalk
@@ -12954,6 +12972,8 @@ symbols:
     local:
       - scope: A20/01-generalized-cartan-matrices
         meaning: 'the nonnegative matrix 2I - A whose Perron root decides the type'
+      - scope: C21
+        meaning: 'the players of a game, a finite set'
       - scope: P5/10-gaussian-channel
         meaning: 'the power of the noise, the variance of the noise in one use'
         concept: gaussian-channel
@@ -13448,6 +13468,8 @@ symbols:
     concept: seifert-van-kampen-theorem
     volume: G5
     local:
+      - scope: C21
+        meaning: 'an exact potential of a game'
       - meaning: the distribution function of N(0, 1)
         scope: P3
       - scope: G5/07-exact-sequences-excision
@@ -15821,6 +15843,8 @@ symbols:
     local:
       - scope: C17/12-path-following
         meaning: 'the parameter of a self-concordant barrier'
+      - scope: A20/03-kac-moody-invariant-form
+        meaning: 'the isomorphism from h to h^* given by a nondegenerate invariant form, nu(h) = (h | .)'
       - scope: P5/10-gaussian-channel
         meaning: 'the water level of the best shares of a power among several channels'
       - scope: C8/10-liouville-arnold
@@ -23749,6 +23773,14 @@ symbols:
     meaning: 'the left fraction with the denominator s in S and the numerator r in R'
     concept: ring-of-left-fractions
     volume: A18
+  # A18 Noncommutative Rings, Chapter 3
+  - latex: '\operatorname{Nil}_*(.)'
+    meaning: 'the prime radical of a ring R, the intersection of its prime ideals, as \operatorname{Nil}_*(R)'
+    concept: prime-radical
+    volume: A18
+  - latex: '\operatorname{Nil}^*(.)'
+    meaning: 'the upper nilradical of a ring R, the sum of its nil ideals, as \operatorname{Nil}^*(R)'
+    volume: A18
   # A14 Lattices and Universal Algebra, Chapter 1
   - latex: '\bigvee .'
     meaning: 'the join, the least upper bound, of a subset S of a complete lattice, as \bigvee S'
@@ -24565,3 +24597,15 @@ symbols:
     meaning: 'the reduced subset of a subset \mathcal{B} of an arrangement, its hyperplanes reduced modulo a prime p'
     concept: finite-field-method
     volume: D13
+  # C21 Game Theory, Chapter 1
+  - latex: '\mathrm{BR}_i'
+    meaning: 'the best responses of player i to the strategies of the others'
+    concept: best-response
+    volume: C21
+  - latex: 'G_X'
+    meaning: 'the game restricted to a product X of sets of pure strategies'
+    volume: C21
+  - latex: 'X^\infty'
+    meaning: 'the strategies that survive iterated elimination of strictly dominated strategies'
+    concept: iterated-strict-dominance
+    volume: C21
