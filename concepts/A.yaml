@@ -10107,3 +10107,65 @@
     vi: [các toán tử lũy linh địa phương, lũy linh địa phương]
   home: A20/02-kac-moody-by-generators/06-kmal-serre
   prerequisites: [nilpotent-operator]
+- id: essential-submodule
+  term:
+    en: essential submodule
+    vi: môđun con cốt yếu
+  forms:
+    en: [essential submodules, essential left ideal, essential left ideals]
+  home: A18/04-goldie-theorem/02-gold-essential
+  prerequisites: [submodule]
+- id: uniform-module
+  term:
+    en: uniform module
+    vi: môđun đều
+  forms:
+    en: [uniform modules, uniform]
+  home: A18/04-goldie-theorem/02-gold-essential
+  prerequisites: [submodule, essential-submodule]
+- id: uniform-dimension
+  term:
+    en: uniform dimension
+    vi: chiều đều
+  forms:
+    en: [uniform dimensions, Goldie dimension]
+  home: A18/04-goldie-theorem/03-gold-uniform-dimension
+  prerequisites: [uniform-module, essential-submodule, module-direct-sum]
+- id: left-annihilator
+  term:
+    en: left annihilator of a set
+    vi: linh hóa tử trái của một tập
+  forms:
+    en: [left annihilator, left annihilators, left annihilators of sets]
+  home: A18/04-goldie-theorem/04-gold-annihilators
+  prerequisites: [submodule]
+- id: goldie-ring
+  term:
+    en: Goldie ring
+    vi: vành Goldie
+  forms:
+    en: [Goldie rings, left Goldie, left Goldie ring, left Goldie rings, right Goldie, right Goldie ring]
+  home: A18/04-goldie-theorem/04-gold-annihilators
+  prerequisites: [uniform-dimension, left-annihilator]
+- id: singular-ideal
+  term:
+    en: singular ideal
+    vi: iđêan suy biến
+  forms:
+    en: [singular ideals, left singular ideal, left singular ideals]
+  home: A18/04-goldie-theorem/04-gold-annihilators
+  prerequisites: [essential-submodule, left-annihilator]
+- id: goldie-theorem
+  term:
+    en: Goldie's theorem
+    vi: định lý Goldie
+  home: A18/04-goldie-theorem/06-gold-goldie
+  prerequisites: [goldie-ring, semiprime-ring, ring-of-left-fractions, semisimple-ring]
+- id: goldie-rank
+  term:
+    en: Goldie rank
+    vi: hạng Goldie
+  forms:
+    en: [Goldie ranks]
+  home: A18/04-goldie-theorem/07-gold-rank
+  prerequisites: [goldie-theorem, uniform-dimension]
