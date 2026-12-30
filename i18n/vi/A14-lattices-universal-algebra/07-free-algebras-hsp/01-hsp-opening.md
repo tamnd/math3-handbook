@@ -12,7 +12,7 @@ Một trường là một vành giao hoán trong đó mỗi $x \ne 0$ có một 
 
 Tương tự, $\mathbb{Z}$ là một miền nguyên, nhưng thương $\mathbb{Z}/4$ của nó có $2 \cdot 2 = 0$. Mỗi đẳng thức đúng trong $\mathbb{Z}$ cũng đúng trong $\mathbb{Z}/4$, vì ánh xạ tự nhiên là một đồng cấu toàn ánh lên thương đó. Vậy không có tập đẳng thức nào định nghĩa các miền nguyên. @exr:hsp-torsion-free làm điều tương tự với các nhóm không xoắn.
 
-Như vậy, các đẳng thức được bảo toàn qua ba phép dựng: ảnh đồng cấu, đại số con và tích. Một lớp được định nghĩa bằng các đẳng thức thì đóng với cả ba phép dựng đó. Định lý của Birkhoff là chiều ngược lại: mỗi lớp đóng với ba phép dựng đó đều được định nghĩa bằng các đẳng thức. Chứng minh cần một mô hình của các đẳng thức của một lớp mà không thỏa mãn đẳng thức nào khác, và đó là đại số tự do của lớp.
+Như vậy, các đẳng thức được bảo toàn qua ba phép dựng: ảnh đồng cấu, đại số con và tích. Một lớp được định nghĩa bằng các đẳng thức thì đóng với cả ba phép dựng đó. Định lý của Birkhoff là chiều ngược lại: mỗi lớp đóng với ba phép dựng đó đều được định nghĩa bằng các đẳng thức. Chứng minh cần một mô hình của các đẳng thức của một lớp, và mô hình này không thỏa mãn đẳng thức nào khác, và đó là đại số tự do của lớp.
 
 ::: check chk:hsp-opening
 

@@ -46,7 +46,7 @@ Cho $g \colon A \to B$ là toàn ánh với $A \in \mathcal{K}$, và $h \colon T
 
 Cho $e \colon B \to A$ là một phép nhúng với $A \in \mathcal{K}$. Với mỗi đồng cấu $h \colon T(X) \to B$, ánh xạ $e \circ h$ là một đồng cấu vào $A$. Vậy $e(h(s)) = e(h(t))$, và $h(s) = h(t)$ vì $e$ là đơn ánh.
 
-Cho $\varphi \colon B \to \prod_{i \in I} A_i$ là một đẳng cấu với mọi $A_i \in \mathcal{K}$. Với mỗi $h$ và $i$, ánh xạ $\pi_i \circ \varphi \circ h$ là một đồng cấu vào $A_i$, nên $\pi_i(\varphi(h(s))) = \pi_i(\varphi(h(t)))$. Vậy $\varphi(h(s)) = \varphi(h(t))$, và $h(s) = h(t)$.
+Cho $\varphi \colon B \to \prod_{i \in I} A_i$ là một đẳng cấu, trong đó mỗi $A_i \in \mathcal{K}$. Với mỗi $h$ và $i$, ánh xạ $\pi_i \circ \varphi \circ h$ là một đồng cấu vào $A_i$, nên $\pi_i(\varphi(h(s))) = \pi_i(\varphi(h(t)))$. Vậy $\varphi(h(s)) = \varphi(h(t))$, và $h(s) = h(t)$.
 
 Vậy $\operatorname{Id} \mathcal{K} \subseteq \operatorname{Id} \mathsf{HSP}(\mathcal{K})$. Bao hàm kia đúng vì $\mathcal{K} \subseteq \mathsf{HSP}(\mathcal{K})$. Một lớp $\operatorname{Mod} \Sigma$ thỏa mãn $\Sigma$, nên ba toán tử giữ lớp đó không đổi.
 :::
@@ -64,7 +64,7 @@ Với các lớp $\mathcal{K}, \mathcal{K}'$ và các tập $\Sigma, \Sigma' \su
 :::
 
 ::: proof
-Cả hai vế của (1) đều nói rằng mỗi $A \in \mathcal{K}$ thỏa mãn mỗi đồng nhất thức trong $\Sigma$. Phần (2) suy ra từ các định nghĩa. Phần (3) là (1) với $\Sigma = \operatorname{Id} \mathcal{K}$, và (1) với $\mathcal{K} = \operatorname{Mod} \Sigma$. Với (4), áp dụng (3) cho tập $\operatorname{Id} \mathcal{K}$ cho chiều $\subseteq$, và (3) cùng với (2) cho $\operatorname{Id} \operatorname{Mod} \operatorname{Id} \mathcal{K} \subseteq \operatorname{Id} \mathcal{K}$. Đẳng thức thứ hai có cùng chứng minh. Trong (5), nếu $\Sigma = \operatorname{Id} \mathcal{K}$ thì (4) cho $\operatorname{Id} \operatorname{Mod} \Sigma = \Sigma$. Ngược lại, $\Sigma = \operatorname{Id}(\operatorname{Mod} \Sigma)$ có dạng $\operatorname{Id} \mathcal{K}$. Chứng minh cho các lớp cũng vậy.
+Cả hai vế của (1) đều nói rằng mỗi $A \in \mathcal{K}$ thỏa mãn mỗi đồng nhất thức trong $\Sigma$. Phần (2) suy ra từ các định nghĩa. Phần (3) là (1) với $\Sigma = \operatorname{Id} \mathcal{K}$, và (1) với $\mathcal{K} = \operatorname{Mod} \Sigma$. Với (4), áp dụng (3) cho tập $\operatorname{Id} \mathcal{K}$ ta được chiều $\subseteq$, còn (3) cùng với (2) cho $\operatorname{Id} \operatorname{Mod} \operatorname{Id} \mathcal{K} \subseteq \operatorname{Id} \mathcal{K}$. Đẳng thức thứ hai có cùng chứng minh. Trong (5), nếu $\Sigma = \operatorname{Id} \mathcal{K}$ thì (4) cho $\operatorname{Id} \operatorname{Mod} \Sigma = \Sigma$. Ngược lại, $\Sigma = \operatorname{Id}(\operatorname{Mod} \Sigma)$ có dạng $\operatorname{Id} \mathcal{K}$. Chứng minh cho các lớp cũng vậy.
 :::
 
 Cho $\mathrm{Ab}$ là lớp các nhóm abel, và $\mathcal{E} = \operatorname{Mod}(\Sigma_{\mathrm{Grp}} \cup \{xx \approx 1\})$. @fig:hsp-polarity cho thấy các lớp nhóm $\mathrm{Grp}$, $\mathrm{Ab}$ và $\mathcal{E}$ và các lý thuyết đẳng thức của chúng.

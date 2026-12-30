@@ -31,7 +31,7 @@ Một số chứng minh chọn, với mỗi $i$ trong một tập $I$, một nh�
 Xét quy tắc $\mathsf{SH} \leq \mathsf{HS}$ và một thành viên của $\mathcal{K}$. Mỗi đại số con của một ảnh đồng cấu của thành viên đó là một ảnh đồng cấu của một đại số con của một thành viên của $\mathcal{K}$. Hai quy tắc kia được đọc theo cùng cách. Phần 1 là @def:ltc-closure-operator, đọc cho các lớp. Các quy tắc ngược lại không đúng, theo @exr:hsp-hs-not-sh và @exr:hsp-sp-not-ps.
 
 ::: proof
-(1) Hai điều kiện đầu suy ra từ các định nghĩa. Hợp của các đồng cấu toàn ánh là toàn ánh, nên $\mathsf{HH} \leq \mathsf{H}$. Hợp của các phép nhúng là phép nhúng, nên $\mathsf{SS} \leq \mathsf{S}$. Để chứng minh $\mathsf{PP} \leq \mathsf{P}$, cho $B \cong \prod_{i \in I} A_i$ với $A_i \in \mathsf{P}(\mathcal{K})$. Như trong @rem:hsp-witnesses, chọn các đẳng cấu $f_i \colon A_i \to \prod_{j \in J_i} A_{ij}$ với mọi $A_{ij} \in \mathcal{K}$. Cho $J$ là tập các cặp $(i, j)$ với $i \in I$ và $j \in J_i$. Ánh xạ $a \mapsto (f_i(a_i)_j)_{(i, j) \in J}$ là một đẳng cấu từ $\prod_{i \in I} A_i$ lên $\prod_{(i, j) \in J} A_{ij}$, vì ở cả hai vế các phép toán tác động theo từng tọa độ. Vậy $B \in \mathsf{P}(\mathcal{K})$.
+(1) Hai điều kiện đầu suy ra từ các định nghĩa. Hợp của các đồng cấu toàn ánh là toàn ánh, nên $\mathsf{HH} \leq \mathsf{H}$. Hợp của các phép nhúng là phép nhúng, nên $\mathsf{SS} \leq \mathsf{S}$. Để chứng minh $\mathsf{PP} \leq \mathsf{P}$, cho $B \cong \prod_{i \in I} A_i$ với $A_i \in \mathsf{P}(\mathcal{K})$. Như trong @rem:hsp-witnesses, chọn các đẳng cấu $f_i \colon A_i \to \prod_{j \in J_i} A_{ij}$, trong đó mỗi $A_{ij} \in \mathcal{K}$. Cho $J$ là tập các cặp $(i, j)$ với $i \in I$ và $j \in J_i$. Ánh xạ $a \mapsto (f_i(a_i)_j)_{(i, j) \in J}$ là một đẳng cấu từ $\prod_{i \in I} A_i$ lên $\prod_{(i, j) \in J} A_{ij}$, vì ở cả hai vế các phép toán tác động theo từng tọa độ. Vậy $B \in \mathsf{P}(\mathcal{K})$.
 
 (2) Để chứng minh $\mathsf{SH} \leq \mathsf{HS}$, cho $D \in \mathsf{SH}(\mathcal{K})$, với một phép nhúng $e \colon D \to C$ và một đồng cấu $h$ từ một $A \in \mathcal{K}$ nào đó lên $C$. Tập $A' = h^{-1}(e(D))$ khác rỗng, vì $h$ là toàn ánh. Nó là một tập con đóng, vì $e(D)$ là một tập con đóng và $h$ là một đồng cấu. Vậy $A' \in \mathsf{S}(\mathcal{K})$, và thu hẹp của $e^{-1} \circ h$ trên $A'$ là một đồng cấu toàn ánh lên $D$. Do đó $D \in \mathsf{HS}(\mathcal{K})$.
 
@@ -41,10 +41,10 @@ Xét quy tắc $\mathsf{SH} \leq \mathsf{HS}$ và một thành viên của $\mat
 :::
 
 ::: definition def:hsp-variety (Đa tạp) {lean="none: this book found no varieties of algebras in Mathlib at commit fc4f59e577f; the tie waits for Math3/A14/Ch07HSP.lean"}
-Một **đa tạp** là một lớp đại số đóng với $\mathsf{H}$, $\mathsf{S}$ và $\mathsf{P}$.
+Một **đa tạp các đại số**, gọi tắt là **đa tạp**, là một lớp đại số đóng với $\mathsf{H}$, $\mathsf{S}$ và $\mathsf{P}$.
 :::
 
-Đây không phải là đa tạp afin của A4 (@def:noeth-variety). Trong tập sách này, một đa tạp luôn là một lớp đại số. Các nhóm, các nhóm abel, các vành, các dàn và các đại số Boole, mỗi loại lập thành một đa tạp. Lớp mọi đại số của $\mathcal{L}$ cũng vậy.
+Đây không phải là đa tạp afin của A4 (@def:noeth-variety). Trong cuốn sách này, một đa tạp luôn là một lớp đại số. Các nhóm, các nhóm abel, các vành, các dàn và các đại số Boole, mỗi loại lập thành một đa tạp. Lớp mọi đại số của $\mathcal{L}$ cũng vậy.
 
 ::: theorem thm:hsp-tarski (Tarski) {lean="none: this book found no varieties of algebras in Mathlib at commit fc4f59e577f; the tie waits for Math3/A14/Ch07HSP.lean"}
 Với mỗi lớp $\mathcal{K}$, lớp $\mathsf{HSP}(\mathcal{K})$ là một đa tạp, và nó nằm trong mọi đa tạp chứa $\mathcal{K}$.

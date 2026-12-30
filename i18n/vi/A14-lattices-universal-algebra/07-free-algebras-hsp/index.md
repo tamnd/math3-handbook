@@ -16,10 +16,10 @@ Ba lớp mà các đồng nhất thức không định nghĩa được. Với m�
 
 Học xong chương này, bạn có thể:
 
-- tính toán với các toán tử lớp $\mathsf{H}$, $\mathsf{S}$ và $\mathsf{P}$, và chứng minh định lý của Tarski rằng $\mathsf{HSP}(\mathcal{K})$ là đa tạp nhỏ nhất chứa $\mathcal{K}$;
+- tính toán với các toán tử lớp $\mathsf{H}$, $\mathsf{S}$ và $\mathsf{P}$, và chứng minh định lý của Tarski rằng $\mathsf{HSP}(\mathcal{K})$ là đa tạp các đại số nhỏ nhất chứa $\mathcal{K}$;
 - xây dựng đại số hạng thức, và dùng các phép toán hạng thức để mô tả các đại số con được sinh bởi một tập;
 - xây dựng đại số tự do của một lớp và dùng tính chất phổ dụng của nó;
-- chứng minh định lý HSP của Birkhoff, và chứng tỏ một lớp cho trước không phải là đa tạp bằng cách tìm toán tử mà lớp đó không đóng;
+- chứng minh định lý HSP của Birkhoff, và chứng tỏ một lớp cho trước không phải là đa tạp bằng cách tìm toán tử mà lớp đó không đóng với;
 - suy dẫn các đồng nhất thức bằng năm quy tắc của logic đẳng thức, và chứng minh rằng các quy tắc đó là đầy đủ;
 - tính các đại số tự do của đa tạp sinh bởi một đại số hữu hạn, bên trong một lũy thừa hữu hạn của đại số đó.
 

@@ -29,7 +29,7 @@ Mười hai chương của cuốn sách này, với tên ngắn. Các khung củ
 
 ## Vì sao nên đọc
 
-Một dàn là một tập sắp thứ tự trong đó hai phần tử bất kỳ có một cận trên nhỏ nhất và một cận dưới lớn nhất. Các nhóm con của một nhóm lập thành một dàn, và các iđêan của một vành, các tập đóng của một không gian và các lý thuyết của một lôgic cũng vậy. Đại số phổ dụng nghiên cứu những điểm chung của nhóm, vành, dàn và đại số Boole. Nó chứng minh các định lý đẳng cấu một lần cho tất cả chúng. Sau đó nó hỏi một phương trình mô tả được những lớp đại số nào, và một tập quan hệ cho phép những phép toán nào.
+Một dàn là một tập sắp thứ tự trong đó hai phần tử bất kỳ có một cận trên nhỏ nhất và một cận dưới lớn nhất. Các nhóm con của một nhóm lập thành một dàn, và các iđêan của một vành, các tập đóng của một không gian và các lý thuyết của một logic cũng vậy. Đại số phổ dụng nghiên cứu những điểm chung của nhóm, vành, dàn và đại số Boole. Nó chứng minh các định lý đẳng cấu một lần cho tất cả chúng. Sau đó nó hỏi một phương trình mô tả được những lớp đại số nào, và một tập quan hệ cho phép những phép toán nào.
 
 Cuốn sách bắt đầu với thứ tự. Phần I có các dàn, các toán tử bao đóng và các điểm bất động, luật môđula và luật phân phối, và các đối ngẫu Stone và Priestley. Các đối ngẫu này biến một đại số Boole hay một dàn phân phối thành một không gian. Các nhóm sắp thứ tự và định lý Hölder kết thúc Phần I. Phần II xây dựng đại số phổ dụng đến định lý Birkhoff và các điều kiện Mal'cev và Jónsson. Phần III có các clone (lớp đóng các phép toán), liên thông Galois giữa các phép toán và các quan hệ, và dàn Post gồm các clone trên hai phần tử. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ Phần III.
 
@@ -41,7 +41,7 @@ Khi học xong cuốn sách, bạn có thể:
 - đi từ một đại số Boole đến không gian Stone của nó và ngược lại, và từ một dàn phân phối đến không gian Priestley của nó và ngược lại;
 - chứng minh định lý Hölder, và nói được những nhóm nào sắp thứ tự được;
 - chứng minh các định lý đẳng cấu một lần cho mọi đại số, và viết một đại số dưới dạng một tích trực tiếp con của các đại số bất khả quy trực tiếp con;
-- chứng minh định lý Birkhoff và tính đầy đủ của lôgic đẳng thức, và quyết định xem một lớp có phải là một đa tạp các đại số hay không;
+- chứng minh định lý Birkhoff và tính đầy đủ của logic đẳng thức, và quyết định xem một lớp có phải là một đa tạp các đại số hay không;
 - chứng minh các đặc trưng Mal'cev và Jónsson bằng hạng thức, và dùng bổ đề Jónsson để tìm các đa tạp con của một đa tạp;
 - tính clone của một đại số và các quan hệ bất biến của nó, và chuyển qua lại giữa chúng;
 - chứng minh định lý Taylor ở dạng với các đồng nhất thức độ cao một, dạng mà A22 dùng;
@@ -49,7 +49,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao học đã học xong A4 Vành, F2 Lôgic và G1 Tôpô. Sinh viên đại số, sinh viên lôgic và sinh viên khoa học máy tính đều dùng được. Người lớn học ở nhà cũng dùng được sách, vì mỗi bài tập đều có lời giải. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ cuốn sách này.
+Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao học đã học xong A4 Vành, F2 Logic và G1 Tôpô. Sinh viên đại số, sinh viên logic và sinh viên khoa học máy tính đều dùng được. Người lớn học ở nhà cũng dùng được sách, vì mỗi bài tập đều có lời giải. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ cuốn sách này.
 
 Bạn cần những phần sau của các cuốn sách trước.
 
@@ -118,7 +118,7 @@ Một chỉ dẫn như “A4, Mục 2.2” trỏ tới một mục của A4.
 
 Phần I, các Chương 1 đến 5, có các dàn và thứ tự. Chương 1 đưa ra hai định nghĩa của dàn, chứng minh định lý điểm bất động của Knaster và Tarski, và xây dựng các dàn từ các toán tử bao đóng và các phép đối cực. Chương 2 chứng minh các tiêu chuẩn Dedekind và Birkhoff cho dàn môđula và dàn phân phối, và biểu diễn mỗi dàn phân phối bằng các tập. Chương 3 chứng minh đối ngẫu Stone giữa các đại số Boole và các không gian Hausdorff compact có một cơ sở gồm các tập vừa đóng vừa mở. Chương 4 mở rộng nó cho các dàn phân phối bằng đối ngẫu Priestley. Chương 5 sắp thứ tự các nhóm và chứng minh định lý Hölder: mỗi nhóm sắp thứ tự Archimedes đẳng cấu, như một nhóm sắp thứ tự, với một nhóm con của tập số thực.
 
-Phần II, các Chương 6 đến 9, có đại số phổ dụng. Chương 6 chứng minh các định lý đẳng cấu cho mọi đại số và định lý Birkhoff về tích trực tiếp con. Chương 7 xây dựng các đại số tự do và chứng minh cột mốc, cùng với tính đầy đủ của lôgic đẳng thức. Chương 8 chứng minh định lý Mal'cev về các đa tạp mà các tương đẳng giao hoán với nhau. Chương 9 chứng minh bổ đề Jónsson và định lý Baker và Pixley.
+Phần II, các Chương 6 đến 9, có đại số phổ dụng. Chương 6 chứng minh các định lý đẳng cấu cho mọi đại số và định lý Birkhoff về tích trực tiếp con. Chương 7 xây dựng các đại số tự do và chứng minh cột mốc, cùng với tính đầy đủ của logic đẳng thức. Chương 8 chứng minh định lý Mal'cev về các đa tạp mà các tương đẳng giao hoán với nhau. Chương 9 chứng minh bổ đề Jónsson và định lý Baker và Pixley.
 
 Phần III, các Chương 10 đến 12, có các clone và các quan hệ. Chương 10 định nghĩa clone và đa cấu, và chứng minh định lý Taylor. Chương 11 làm việc trên một tập hữu hạn. Nó chứng minh rằng các ánh xạ Pol và Inv cho tương ứng các clone với các tập quan hệ đóng đối với phép định nghĩa bằng công thức dương nguyên thủy. Chương 12 chứng minh tiêu chuẩn Post và vẽ dàn Post gồm các clone trên $\{0, 1\}$.
 

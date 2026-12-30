@@ -25,7 +25,7 @@ Theo @lem:alc-factor-through, $k = g \circ \nu$ với một đồng cấu $g \co
 (2) Nếu $\mathcal{V}$ là một đa tạp, thì $\mathcal{V} = \mathsf{HSP}(\mathcal{V}) = \operatorname{Mod} \operatorname{Id} \mathcal{V}$ theo (1). Mỗi lớp $\operatorname{Mod} \Sigma$ là một đa tạp theo @lem:hsp-identities-preserved.
 :::
 
-$Y$ là một tập, nên $T(Y)$ và $F_{\mathcal{K}}(Y)$ là các tập, kể cả khi $\mathcal{K}$ là một lớp thực sự. Chứng minh đi đến $A$ từ một đại số duy nhất này. Nó dùng tiên đề chọn một lần, trong @thm:hsp-free-universal (1). Chứng minh chỉ cần một tập $Y$ có một toàn ánh lên một tập sinh của $A$, và $|Y| = |A|$ luôn dùng được. @fig:hsp-proof cho thấy các ánh xạ của chứng minh.
+$Y$ là một tập, nên $T(Y)$ và $F_{\mathcal{K}}(Y)$ là các tập, kể cả khi $\mathcal{K}$ là một lớp thực sự. Chứng minh đi đến $A$ chỉ từ một đại số này. Nó dùng tiên đề chọn một lần, trong @thm:hsp-free-universal (1). Chứng minh chỉ cần một tập $Y$ có một toàn ánh lên một tập sinh của $A$, và $|Y| = |A|$ luôn dùng được. @fig:hsp-proof cho thấy các ánh xạ của chứng minh.
 
 ::: figure fig:hsp-proof {fig=a14-hsp-proof width=0.85}
 Chứng minh của @thm:hsp-birkhoff (1). Đại số tự do $F_{\mathcal{K}}(Y)$ là một đại số con của một tích các thành viên của $\mathcal{K}$, và $A$ là ảnh đồng cấu của nó. Ánh xạ $k$ tồn tại với mỗi đại số $A$, và nó phân tích qua $\nu$ vì $A$ thỏa mãn $\operatorname{Id} \mathcal{K}$.
@@ -38,7 +38,7 @@ Làm việc trong ngôn ngữ vành $(+, \cdot, -, 0, 1)$. Các trường không
 
 Chúng sinh ra đa tạp nào? Cho $\mathrm{CRing}$ là đa tạp các vành giao hoán, tức là các mô hình của các tiên đề vành và $xy \approx yx$. Đa tạp này chứa mọi miền nguyên, nên
 $$ \mathsf{V}(\mathbb{Q}) \subseteq \mathsf{V}(\text{các trường}) \subseteq \mathsf{V}(\text{các miền nguyên}) \subseteq \mathrm{CRing} . $$
-Ta chứng tỏ $\mathrm{CRing} \subseteq \mathsf{V}(\mathbb{Q}) = \operatorname{Mod} \operatorname{Id} \mathbb{Q}$. Bằng quy nạp theo hạng thức, mỗi $t \in T(X_n)$ có một đa thức $p_t \in \mathbb{Z}[x_1, \dots, x_n]$ sao cho $t^R(a) = p_t(a)$ với mỗi vành giao hoán $R$ và mọi $a \in R^n$. Cho $\mathbb{Q} \models s \approx t$. Khi đó $p_s - p_t$ triệt tiêu trên $\mathbb{Q}^n$. Một đa thức khác không một biến có hữu hạn nghiệm, và $\mathbb{Q}$ là vô hạn. Vậy bằng quy nạp theo $n$, $p_s - p_t = 0$. Do đó mỗi vành giao hoán thỏa mãn $s \approx t$, và cả bốn lớp ở trên bằng nhau.
+Ta chứng tỏ $\mathrm{CRing} \subseteq \mathsf{V}(\mathbb{Q}) = \operatorname{Mod} \operatorname{Id} \mathbb{Q}$. Bằng quy nạp theo hạng thức, mỗi $t \in T(X_n)$ có một đa thức $p_t \in \mathbb{Z}[x_1, \dots, x_n]$ sao cho $t^R(a) = p_t(a)$ với mỗi vành giao hoán $R$ và mọi $a \in R^n$. Cho $\mathbb{Q} \models s \approx t$. Khi đó $p_s - p_t$ triệt tiêu trên $\mathbb{Q}^n$. Một đa thức một biến khác không chỉ có hữu hạn nghiệm, và $\mathbb{Q}$ là vô hạn. Vậy bằng quy nạp theo $n$, $p_s - p_t = 0$. Do đó mỗi vành giao hoán thỏa mãn $s \approx t$, và cả bốn lớp ở trên bằng nhau.
 :::
 
 ::: check chk:hsp-birkhoff

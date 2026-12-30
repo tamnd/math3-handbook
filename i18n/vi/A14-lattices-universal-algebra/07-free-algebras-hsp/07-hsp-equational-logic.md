@@ -46,7 +46,7 @@ Trước hết, $\theta_{\mathcal{K}}(X)$ là một tương đẳng bất biến
 Ngược lại, cho $B = T(X)/\theta^{\vdash}_\Sigma(X)$ với ánh xạ tự nhiên $\nu$. Ta chứng tỏ $B \in \operatorname{Mod} \Sigma$. Cho $(u, v) \in \Sigma$ và cho $h \colon T(X) \to B$ là một đồng cấu. Cho $Z$ là tập hữu hạn các biến của $u$ và $v$. Với mỗi $z \in Z$, chọn một hạng thức $\sigma(z)$ có $\nu(\sigma(z)) = h(z)$, và đặt $\sigma(x) = x$ với $x \notin Z$. Khi đó $\nu \circ \sigma$ và $h$ trùng nhau trên $Z$, nên bằng quy nạp theo hạng thức, chúng trùng nhau tại $u$ và $v$, kể cả khi $Z = \varnothing$. Quy tắc 5 cho $(\sigma(u), \sigma(v)) \in \theta^{\vdash}_\Sigma(X)$, nên $h(u) = \nu(\sigma(u)) = \nu(\sigma(v)) = h(v)$. Bây giờ cho $\operatorname{Mod} \Sigma \models s \approx t$. Khi đó $B \models s \approx t$, và $\nu$ là một đồng cấu, nên $\nu(s) = \nu(t)$. Nói cách khác, $(s, t) \in \theta^{\vdash}_\Sigma(X)$.
 :::
 
-F2 chứng minh tính đầy đủ của logic bậc nhất (@thm:henk-completeness) bằng một mô hình xây dựng từ các hạng thức (@def:henk-term-model). Ở đây đại số $B$ là một mô hình như vậy. Chứng minh ở trên không dùng định lý nào của Chương 7 của F2, và không dùng phép chọn nào ngoài hữu hạn lần chọn. F2 chỉ cần hai quy tắc cho đẳng thức, $t = t$ và phép thay thế các đại lượng bằng nhau trong một công thức (@def:fnd-equality-rules), và suy ra tính đối xứng và tính bắc cầu từ hai quy tắc đó. Logic đẳng thức không có công thức nào ngoài các đồng nhất thức, nên nó tự liệt kê các quy tắc 2 đến 4, và quy tắc 5 làm công việc của các quy tắc cho $\forall$.
+F2 chứng minh tính đầy đủ của logic bậc nhất (@thm:henk-completeness) bằng một mô hình xây dựng từ các hạng thức (@def:henk-term-model). Ở đây đại số $B$ là một mô hình như vậy. Chứng minh ở trên không dùng định lý nào của Chương 7 của F2, và không dùng phép chọn nào ngoài hữu hạn lần chọn. F2 chỉ cần hai quy tắc cho đẳng thức, $t = t$ và quy tắc cho phép thay các thứ bằng nhau cho nhau trong một công thức (@def:fnd-equality-rules), và suy ra tính đối xứng và tính bắc cầu từ hai quy tắc đó. Logic đẳng thức không có công thức nào ngoài các đồng nhất thức, nên nó tự liệt kê các quy tắc 2 đến 4, và quy tắc 5 làm công việc của các quy tắc cho $\forall$.
 
 ::: example ex:hsp-group-derivation (Một phép suy dẫn trong lý thuyết nhóm)
 Ta suy dẫn $(x^{-1})^{-1} \approx x$ từ $\Sigma_{\mathrm{Grp}}$ của @ex:hsp-identities. Viết $w = (x^{-1})^{-1}$.
@@ -57,13 +57,13 @@ Ta suy dẫn $(x^{-1})^{-1} \approx x$ từ $\Sigma_{\mathrm{Grp}}$ của @ex:hs
 4. Từ $x^{-1}x \approx 1$, phép thế $x^{-1}$ vào chỗ $x$ cho $wx^{-1} \approx 1$, và phép thay thế cho $(wx^{-1})x \approx 1x$.
 5. $1x \approx x$, thuộc $\Sigma_{\mathrm{Grp}}$.
 
-Bốn lần dùng tính bắc cầu nối xích $w \approx w1 \approx w(x^{-1}x) \approx (wx^{-1})x \approx 1x \approx x$. Vậy $\Sigma_{\mathrm{Grp}} \vdash w \approx x$, với $16$ dòng.
+Bốn lần dùng tính bắc cầu nối thành dãy $w \approx w1 \approx w(x^{-1}x) \approx (wx^{-1})x \approx 1x \approx x$. Vậy $\Sigma_{\mathrm{Grp}} \vdash w \approx x$, với $16$ dòng.
 :::
 
-@fig:hsp-derivation vẽ phép suy dẫn này thành một xích các đồng nhất thức.
+@fig:hsp-derivation vẽ phép suy dẫn này thành một dãy các đồng nhất thức.
 
 ::: figure fig:hsp-derivation {fig=a14-hsp-derivation width=0.9}
-Phép suy dẫn của @ex:hsp-group-derivation dưới dạng một xích. Trên mỗi mắt xích là tên quy tắc cho mắt xích đó, và hàng dưới cùng nêu tên các tiên đề mà các mắt xích dùng.
+Phép suy dẫn của @ex:hsp-group-derivation dưới dạng một dãy. Trên mỗi mắt xích là tên quy tắc cho mắt xích đó, và hàng dưới cùng nêu tên các tiên đề mà các mắt xích dùng.
 :::
 
 ::: proposition prop:hsp-theories (Lý thuyết và đa tạp) {lean="none: this book found no varieties of algebras in Mathlib at commit fc4f59e577f; the tie waits for Math3/A14/Ch07HSP.lean"}

@@ -19,7 +19,7 @@ Cho $\mathcal{K}$ là một lớp và $X$ là một tập khác rỗng như trê
 
 1. $F_{\mathcal{K}}(X) \in \mathsf{SP}(\mathcal{K})$.
 2. Cho $A \in \mathsf{V}(\mathcal{K})$ và cho $f \colon X \to A$ là một ánh xạ. Chỉ có đúng một đồng cấu $g \colon F_{\mathcal{K}}(X) \to A$ có $g(\bar{x}) = f(x)$ với mọi $x \in X$.
-3. Nếu có một thành viên của $\mathcal{K}$ có ít nhất hai phần tử, thì ánh xạ $x \mapsto \bar{x}$ là đơn ánh trên $X$.
+3. Nếu ít nhất một thành viên của $\mathcal{K}$ có ít nhất hai phần tử, thì ánh xạ $x \mapsto \bar{x}$ là đơn ánh trên $X$.
 :::
 
 ::: proof

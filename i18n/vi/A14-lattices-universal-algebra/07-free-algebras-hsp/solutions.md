@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:hsp-identities
 
 1. Có, vì $1 + 1 = 0$ trong $\mathbb{Z}/2$. Không, vì $1 + 1 = 2 \ne 0$ trong $\mathbb{Z}/4$.
-2. Có với $\mathbf{2}$: trong một xích, cả hai vế đều bằng phần tử nhỏ hơn giữa $x$ và phần tử lớn hơn trong hai phần tử $y$ và $z$. Không với $N_5$: $b \wedge (a \vee c) = b \wedge 1 = b$, nhưng $(b \wedge a) \vee (b \wedge c) = a \vee 0 = a$.
+2. Có với $\mathbf{2}$: trong một xích, cả hai vế đều bằng phần tử nhỏ hơn trong hai phần tử: $x$ và phần tử lớn hơn trong $y$, $z$. Không với $N_5$: $b \wedge (a \vee c) = b \wedge 1 = b$, nhưng $(b \wedge a) \vee (b \wedge c) = a \vee 0 = a$.
 :::
 
 ::: answer chk:hsp-free-algebras
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:hsp-locally-finite
 
-1. Cận trên là $3^{3^2} = 3^9 = 19683$. Các phép toán hạng thức hai ngôi là các ánh xạ $(a, b) \mapsto ma + nb$ với $m, n \in \mathbb{Z}/3$, nên cỡ là $9$.
+1. Cận trên là $3^{3^2} = 3^9 = 19683$. Các phép toán hạng thức hai ngôi là các ánh xạ $(a, b) \mapsto ma + nb$ với $m, n \in \mathbb{Z}/3$, nên số phần tử là $9$.
 2. Không. Nhóm $\mathbb{Z}$ được sinh bởi $1$ và là vô hạn.
 :::
 
@@ -85,7 +85,7 @@ Lớp $\mathsf{P}(\varnothing)$ gồm các bản sao của tích rỗng, tức l
 :::
 
 ::: solution exr:hsp-hs-not-sh
-Vành $\mathbb{Z}$ là một vành con của $\mathbb{Q}$, và phép rút gọn môđulô $2$ biến nó lên $\mathbb{Z}/2$. Vậy $\mathbb{Z}/2 \in \mathsf{HS}(\mathcal{K})$.
+Vành $\mathbb{Z}$ là một vành con của $\mathbb{Q}$, và phép rút gọn môđulô $2$ là một toàn ánh từ nó lên $\mathbb{Z}/2$. Vậy $\mathbb{Z}/2 \in \mathsf{HS}(\mathcal{K})$.
 
 Cho $h$ là một đồng cấu từ $\mathbb{Q}$ lên một vành $C$. Hạt nhân của nó là một iđêan của trường $\mathbb{Q}$, nên nó là $\{0\}$ hoặc $\mathbb{Q}$. Do đó $C$ là một bản sao của $\mathbb{Q}$, hoặc có một phần tử. Một vành con của một vành một phần tử có một phần tử. Một vành con của một bản sao của $\mathbb{Q}$ chứa phần tử $1$ của bản sao đó, và ở đó $1 + 1 \ne 0$. Trong $\mathbb{Z}/2$, ta có $1 + 1 = 0$, và một phép nhúng giữ $0$, $1$ và $+$. Vậy $\mathbb{Z}/2$ không nhúng được vào ảnh nào của $\mathbb{Q}$, và $\mathbb{Z}/2 \notin \mathsf{SH}(\mathcal{K})$.
 :::
@@ -109,7 +109,7 @@ Các luật của @def:bool-algebra, trừ $0 \ne 1$, là các đồng nhất th
 
 Ngược lại, cho $B \in \mathrm{BA}$. Theo @thm:alc-birkhoff-subdirect, $B$ đẳng cấu với một tích trực tiếp con của các đại số thương bất khả quy trực tiếp con của $B$. Mỗi đại số thương nằm trong đa tạp $\mathrm{BA}$, nên nó là một bản sao của $\mathbf{2}$ theo @ex:alc-si-boolean. Vậy $B \in \mathsf{SP}(\mathbf{2})$, và $\mathrm{BA} = \mathsf{V}(\mathbf{2})$.
 
-Theo @prop:hsp-locally-finite (1) và nhận xét sau @def:hsp-free-algebra, $F_{\mathrm{BA}}(X_n) = F_{\mathbf{2}}(X_n)$ đẳng cấu với đại số các phép toán hạng thức $n$-ngôi của $\mathbf{2}$. Theo @thm:bool-functional-completeness, mỗi ánh xạ $\{0, 1\}^n \to \{0, 1\}$ là hàm của một công thức theo $\neg$, $\wedge$ và $\vee$. Đọc ${}'$ thay cho $\neg$, thì công thức trở thành một hạng thức có phép toán hạng thức này. Vậy $|F_{\mathrm{BA}}(X_n)| = 2^{2^n}$, là cỡ mà @prop:stn-free cho.
+Theo @prop:hsp-locally-finite (1) và nhận xét sau @def:hsp-free-algebra, $F_{\mathrm{BA}}(X_n) = F_{\mathbf{2}}(X_n)$ đẳng cấu với đại số các phép toán hạng thức $n$-ngôi của $\mathbf{2}$. Theo @thm:bool-functional-completeness, mỗi ánh xạ $\{0, 1\}^n \to \{0, 1\}$ là hàm của một công thức theo $\neg$, $\wedge$ và $\vee$. Đọc ${}'$ thay cho $\neg$, thì công thức trở thành một hạng thức có phép toán hạng thức này. Vậy $|F_{\mathrm{BA}}(X_n)| = 2^{2^n}$, là số phần tử mà @prop:stn-free cho.
 :::
 
 ::: solution exr:hsp-left-axioms
@@ -170,11 +170,11 @@ func Free(a *algebra.Algebra, n int) [][]int {
 }
 ```
 
-Với $n = 1, 2, 3$, các cỡ là $1, 4, 18$ với dàn $\mathbf{2}$, $1, 3, 7$ với nửa dàn, và $3, 9, 27$ với $\mathbb{Z}/3$. Hàng thứ nhất khớp với @ex:hsp-free-distributive, và hàng thứ hai khớp với số $2^n - 1$ của @exr:hsp-semilattice. Với hàng thứ hai, biến mỗi $U \subseteq X_n$ khác rỗng thành bộ có $0$ ở vị trí $i$ khi $x_i \in U$ và $1$ ở các vị trí khác. Phép này nhúng nửa dàn $P_n$ của lời giải đó vào $(\{0, 1\}, \wedge)^n$, nên $F_{\mathrm{SL}}(X_n) \in \mathsf{SP}((\{0, 1\}, \wedge))$. Theo @lem:hsp-identities-preserved và @prop:hsp-free-identities, $\theta_{\mathrm{SL}}(X_n) = \theta_{(\{0, 1\}, \wedge)}(X_n)$, nên hai đại số tự do có cùng cỡ. Với $\mathbb{Z}/3$, các phần tử là các ánh xạ $a \mapsto e_1 a_1 + \dots + e_n a_n$, nên có $3^n$ phần tử. Các phép thử trong `free_test.go` cũng kiểm tra số $166$ với dàn $\mathbf{2}$ và $n = 4$, và các số $4, 16, 256$ với đại số Boole $\mathbf{2}$.
+Với $n = 1, 2, 3$, số phần tử là $1, 4, 18$ với dàn $\mathbf{2}$, $1, 3, 7$ với nửa dàn, và $3, 9, 27$ với $\mathbb{Z}/3$. Hàng thứ nhất khớp với @ex:hsp-free-distributive, và hàng thứ hai khớp với số $2^n - 1$ của @exr:hsp-semilattice. Với hàng thứ hai, biến mỗi $U \subseteq X_n$ khác rỗng thành bộ có $0$ ở vị trí $i$ khi $x_i \in U$ và $1$ ở các vị trí khác. Phép này nhúng nửa dàn $P_n$ của lời giải đó vào $(\{0, 1\}, \wedge)^n$, nên $F_{\mathrm{SL}}(X_n) \in \mathsf{SP}((\{0, 1\}, \wedge))$. Theo @lem:hsp-identities-preserved và @prop:hsp-free-identities, $\theta_{\mathrm{SL}}(X_n) = \theta_{(\{0, 1\}, \wedge)}(X_n)$, nên hai đại số tự do có cùng số phần tử. Với $\mathbb{Z}/3$, các phần tử là các ánh xạ $a \mapsto e_1 a_1 + \dots + e_n a_n$, nên có $3^n$ phần tử. Các phép thử trong `free_test.go` cũng kiểm tra số $166$ với dàn $\mathbf{2}$ và $n = 4$, và các số $4, 16, 256$ với đại số Boole $\mathbf{2}$.
 :::
 
 ::: solution exr:hsp-integers
-Nhóm $\mathbb{Z}$ là abel, và các nhóm abel lập thành một đa tạp, nên $\mathsf{V}(\mathbb{Z})$ gồm các nhóm abel. Cho $A$ là một nhóm abel. Cho $D$ là tập các ánh xạ $\varphi \colon A \to \mathbb{Z}$ sao cho $\varphi(a) \ne 0$ với chỉ hữu hạn $a$. Nó là một nhóm con của $\mathbb{Z}^A$, nên $D \in \mathsf{SP}(\mathbb{Z})$. Ánh xạ $\varphi \mapsto \sum_{a \in A} \varphi(a) a$ là một đồng cấu $D \to A$, vì $A$ là abel. Nó là toàn ánh, vì ánh xạ có giá trị $1$ tại $a$ và $0$ ở mọi chỗ khác được biến thành $a$. Vậy $A \in \mathsf{HSP}(\mathbb{Z})$.
+Nhóm $\mathbb{Z}$ là abel, và các nhóm abel lập thành một đa tạp, nên $\mathsf{V}(\mathbb{Z})$ gồm các nhóm abel. Cho $A$ là một nhóm abel. Cho $D$ là tập các ánh xạ $\varphi \colon A \to \mathbb{Z}$ sao cho chỉ có hữu hạn $a$ có $\varphi(a) \ne 0$. Nó là một nhóm con của $\mathbb{Z}^A$, nên $D \in \mathsf{SP}(\mathbb{Z})$. Ánh xạ $\varphi \mapsto \sum_{a \in A} \varphi(a) a$ là một đồng cấu $D \to A$, vì $A$ là abel. Nó là toàn ánh, vì ánh xạ có giá trị $1$ tại $a$ và $0$ ở mọi chỗ khác được biến thành $a$. Vậy $A \in \mathsf{HSP}(\mathbb{Z})$.
 :::
 
 ::: solution exr:hsp-z6
@@ -184,15 +184,15 @@ Các nhóm $\mathbb{Z}/2$ và $\mathbb{Z}/3$ đẳng cấu với các nhóm con 
 :::
 
 ::: solution exr:hsp-periodic
-Nếu $x^n = 1$, thì $h(x)^n = 1$ với mỗi đồng cấu $h$. Vậy các ảnh và các nhóm con của các nhóm tuần hoàn là tuần hoàn. Tích $\prod_{n \geq 1} \mathbb{Z}/n$ không tuần hoàn. Phần tử $a$ của nó có $a_n = 1$ với mọi $n$ thỏa mãn $ka \ne 0$ với mỗi $k \geq 1$, vì $k \cdot 1 \ne 0$ trong $\mathbb{Z}/(k + 1)$.
+Nếu $x^n = 1$, thì $h(x)^n = 1$ với mỗi đồng cấu $h$. Vậy các ảnh và các nhóm con của các nhóm xoắn là nhóm xoắn. Tích $\prod_{n \geq 1} \mathbb{Z}/n$ không phải là nhóm xoắn. Xét phần tử $a$ của tích có $a_n = 1$ với mọi $n$. Khi đó $ka \ne 0$ với mỗi $k \geq 1$, vì $k \cdot 1 \ne 0$ trong $\mathbb{Z}/(k + 1)$.
 
-Cho $\mathrm{Grp}_{\mathrm{fin}}$ là lớp các nhóm hữu hạn, và cho $\mathrm{Grp} \not\models s \approx t$ với $s, t \in T(X_n)$. Ta tìm một nhóm hữu hạn trong đó $s \approx t$ không đúng. Khi đó $\operatorname{Id} \mathrm{Grp}_{\mathrm{fin}} = \operatorname{Id} \mathrm{Grp}$, và @thm:hsp-birkhoff cho $\mathsf{V}(\mathrm{Grp}_{\mathrm{fin}}) = \operatorname{Mod} \operatorname{Id} \mathrm{Grp} = \mathrm{Grp}$. Các nhóm tuần hoàn nằm giữa $\mathrm{Grp}_{\mathrm{fin}}$ và $\mathrm{Grp}$, nên chúng cũng sinh ra $\mathrm{Grp}$.
+Cho $\mathrm{Grp}_{\mathrm{fin}}$ là lớp các nhóm hữu hạn, và cho $\mathrm{Grp} \not\models s \approx t$ với $s, t \in T(X_n)$. Ta tìm một nhóm hữu hạn trong đó $s \approx t$ không đúng. Khi đó $\operatorname{Id} \mathrm{Grp}_{\mathrm{fin}} = \operatorname{Id} \mathrm{Grp}$, và @thm:hsp-birkhoff cho $\mathsf{V}(\mathrm{Grp}_{\mathrm{fin}}) = \operatorname{Mod} \operatorname{Id} \mathrm{Grp} = \mathrm{Grp}$. Các nhóm xoắn nằm giữa $\mathrm{Grp}_{\mathrm{fin}}$ và $\mathrm{Grp}$, nên chúng cũng sinh ra $\mathrm{Grp}$.
 
 Theo @prop:hsp-free-identities và @ex:hsp-free-groups, $s$ và $t$ có các ảnh khác nhau trong nhóm tự do trên $X_n$. Vậy từ rút gọn $w = y_1^{\epsilon_1} \cdots y_m^{\epsilon_m}$ của $st^{-1}$ trong nhóm đó có $m \geq 1$, với $y_j \in X_n$ và $\epsilon_j = \pm 1$. Cho các hoán vị tác động từ bên trái lên $\{0, \dots, m\}$. Với mỗi $x \in X_n$, định nghĩa một ánh xạ bộ phận $p_x$. Với mỗi $j$ có $y_j = x$, đặt $p_x(j) = j - 1$ nếu $\epsilon_j = 1$, và $p_x(j - 1) = j$ nếu $\epsilon_j = -1$.
 
 Mỗi $p_x$ là một ánh xạ bộ phận được định nghĩa tốt và đơn ánh. Hai quy tắc cho $x$ tại các vị trí $j < k$ chỉ có thể xung đột khi $k = j + 1$. Với $\epsilon_j = 1$ và $\epsilon_{j + 1} = -1$, cả hai quy tắc đều định nghĩa $p_x(j)$. Với $\epsilon_j = -1$ và $\epsilon_{j + 1} = 1$, cả hai quy tắc đều cho giá trị $j$. Hai trường hợp này đặt $xx^{-1}$ hoặc $x^{-1}x$ vào $w$, trong khi từ này đã rút gọn.
 
-Miền xác định và ảnh của $p_x$ có cùng cỡ hữu hạn, nên các phần bù của chúng trong $\{0, \dots, m\}$ cũng vậy. Một song ánh giữa hai phần bù mở rộng $p_x$ thành một hoán vị $q_x$ của $\{0, \dots, m\}$. Bằng quy nạp từ bên phải, $y_j^{\epsilon_j} \cdots y_m^{\epsilon_m}$ biến $m$ thành $j - 1$ khi $x \mapsto q_x$. Vậy $w$ biến $m$ thành $0$. Theo @thm:pres-universal, nhóm tự do có một đồng cấu vào nhóm $\mathrm{Sym}(m + 1)$ các hoán vị của $\{0, \dots, m\}$ với $x \mapsto q_x$, và đồng cấu đó biến $w$ thành một hoán vị khác ánh xạ đồng nhất. Hợp nó với các ánh xạ $T(X_n) \to F_{\mathrm{Grp}}(X_n) \to$ nhóm tự do. Kết quả là một đồng cấu $h \colon T(X_n) \to \mathrm{Sym}(m + 1)$ có $h(s)h(t)^{-1} \ne 1$. Vậy $\mathrm{Sym}(m + 1) \not\models s \approx t$.
+Miền xác định và ảnh của $p_x$ là hữu hạn và có cùng số phần tử, nên các phần bù của chúng trong $\{0, \dots, m\}$ cũng vậy. Một song ánh giữa hai phần bù mở rộng $p_x$ thành một hoán vị $q_x$ của $\{0, \dots, m\}$. Bằng quy nạp từ bên phải, $y_j^{\epsilon_j} \cdots y_m^{\epsilon_m}$ biến $m$ thành $j - 1$ khi $x \mapsto q_x$. Vậy $w$ biến $m$ thành $0$. Theo @thm:pres-universal, nhóm tự do có một đồng cấu vào nhóm $\mathrm{Sym}(m + 1)$ các hoán vị của $\{0, \dots, m\}$ với $x \mapsto q_x$, và đồng cấu đó biến $w$ thành một hoán vị khác ánh xạ đồng nhất. Hợp nó với các ánh xạ $T(X_n) \to F_{\mathrm{Grp}}(X_n) \to$ nhóm tự do. Kết quả là một đồng cấu $h \colon T(X_n) \to \mathrm{Sym}(m + 1)$ có $h(s)h(t)^{-1} \ne 1$. Vậy $\mathrm{Sym}(m + 1) \not\models s \approx t$.
 :::
 
 ::: solution exr:hsp-group-varieties

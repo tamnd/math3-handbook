@@ -43,7 +43,7 @@ Cho $\Sigma$ gồm $(xy)z \approx x(yz)$, $1x \approx x$ và $x^{-1}x \approx 1$
 :::
 
 ::: exercise exr:hsp-compute {level=2 compute=true}
-Hãy viết một chương trình nhận một đại số hữu hạn $A$ và $n \geq 1$, rồi tính đại số con của $A^{A^n}$ sinh bởi các phép chiếu. Hãy chạy nó với $n = 1, 2, 3$ trên dàn $\mathbf{2}$, trên nửa dàn $(\{0, 1\}, \wedge)$ và trên nhóm $\mathbb{Z}/3$. Hãy so sánh các cỡ với @ex:hsp-free-distributive và @exr:hsp-semilattice.
+Hãy viết một chương trình nhận một đại số hữu hạn $A$ và $n \geq 1$, rồi tính đại số con của $A^{A^n}$ sinh bởi các phép chiếu. Hãy chạy nó với $n = 1, 2, 3$ trên dàn $\mathbf{2}$, trên nửa dàn $(\{0, 1\}, \wedge)$ và trên nhóm $\mathbb{Z}/3$. Hãy so sánh số phần tử với @ex:hsp-free-distributive và @exr:hsp-semilattice.
 :::
 
 ::: exercise exr:hsp-integers {level=2}
@@ -55,7 +55,7 @@ Với các nhóm này, hãy chứng minh rằng $\mathsf{V}(\mathbb{Z}/6) = \mat
 :::
 
 ::: exercise exr:hsp-periodic {level=3}
-Một nhóm là *tuần hoàn* khi mỗi phần tử có cấp hữu hạn. Hãy chứng minh rằng các nhóm tuần hoàn lập thành một lớp đóng với $\mathsf{H}$ và $\mathsf{S}$, nhưng không đóng với $\mathsf{P}$. Sau đó hãy chứng minh rằng đa tạp mà chúng sinh ra là lớp mọi nhóm. Với một từ rút gọn $w \ne 1$ theo $x_1, \dots, x_n$, hãy tìm các hoán vị của một tập hữu hạn tại đó $w$ không phải là ánh xạ đồng nhất.
+Một nhóm là *nhóm xoắn* (còn gọi là nhóm tuần hoàn) khi mỗi phần tử có cấp hữu hạn. Hãy chứng minh rằng các nhóm xoắn lập thành một lớp đóng với $\mathsf{H}$ và $\mathsf{S}$, nhưng không đóng với $\mathsf{P}$. Sau đó hãy chứng minh rằng đa tạp mà chúng sinh ra là lớp mọi nhóm. Với một từ rút gọn $w \ne 1$ theo $x_1, \dots, x_n$, hãy tìm các hoán vị của một tập hữu hạn tại đó $w$ không phải là ánh xạ đồng nhất.
 :::
 
 ::: exercise exr:hsp-group-varieties {level=3}
@@ -101,7 +101,7 @@ example : ∀ v : Fin 2 → ℤ, xy.realize v = yx.realize v := by
 
 ## Cùng trao đổi
 
-- Chứng minh của @thm:hsp-birkhoff dùng một tập biến lớn bằng đại số. Một chứng minh chỉ dùng đếm được biến sẽ hỏng ở đâu?
+- Chứng minh của @thm:hsp-birkhoff dùng một tập biến lớn bằng đại số. Một chứng minh chỉ dùng một tập đếm được các biến sẽ hỏng ở đâu?
 - Thêm vào ngôn ngữ của trường một ký hiệu một ngôi cho $x^{-1}$, với $0^{-1} = 0$. Bây giờ các trường có phải là một đa tạp không?
 - *Dạy lại cho người khác.* Hãy giải thích trên bảng vì sao $\mathbb{Q} \times \mathbb{Q}$ chứng tỏ rằng không có tập đồng nhất thức nào định nghĩa các trường. Sau đó hãy suy dẫn $(x^{-1})^{-1} \approx x$ bằng năm quy tắc.
 - Dự án: Mở rộng gói này để liệt kê các đồng nhất thức hai biến của một đại số hữu hạn. Lấy một đồng nhất thức cho mỗi cặp hạng thức khác nhau có cùng phép toán hạng thức. Sau đó hãy tìm một tập nhỏ mà các đồng nhất thức khác suy ra được từ nó.

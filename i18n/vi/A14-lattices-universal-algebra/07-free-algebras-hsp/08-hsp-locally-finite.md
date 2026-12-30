@@ -25,7 +25,7 @@ Cho $A$ là một đại số hữu hạn và $n \geq 1$.
 (2) Một đại số con của một thành viên của $\mathsf{V}(A)$ nằm trong $\mathsf{V}(A)$, nên cho $B \in \mathsf{V}(A)$, và cho một tập hữu hạn sinh ra $B$. Nếu $\varnothing$ sinh ra $B$, thì $\{b\}$ cũng vậy, với mỗi $b \in B$, vì $\operatorname{Sg}(\varnothing) \subseteq \operatorname{Sg}(\{b\})$. Vậy có $b_1, \dots, b_n$ với $n \geq 1$ sinh ra $B$. Theo @thm:hsp-free-universal (2), có một đồng cấu $g \colon F_A(X_n) \to B$ với $g(\bar{x}_i) = b_i$. Ảnh của nó là một tập con đóng chứa mỗi $b_i$, nên ảnh đó là $B$. Do đó $|B| \leq |F_A(X_n)|$, là số hữu hạn theo (1).
 :::
 
-Vậy các phần tử của $F_A(X_n)$ là các phép toán hạng thức $n$-ngôi của $A$. Theo @thm:hsp-free-universal (2) và nhận xét sau @def:hsp-free-algebra, là nhận xét cho $F_{\mathsf{V}(A)}(X_n) = F_A(X_n)$, đây cũng là đại số tự do trên $n$ phần tử sinh của đa tạp $\mathsf{V}(A)$.
+Vậy các phần tử của $F_A(X_n)$ là các phép toán hạng thức $n$-ngôi của $A$. Theo @thm:hsp-free-universal (2) và nhận xét sau @def:hsp-free-algebra (nhận xét này cho $F_{\mathsf{V}(A)}(X_n) = F_A(X_n)$), đây cũng là đại số tự do trên $n$ phần tử sinh của đa tạp $\mathsf{V}(A)$.
 
 ::: example ex:hsp-exponent-two (Nhóm tự do có số mũ hai)
 Như trong @sec:hsp-identities, $\mathcal{E} = \operatorname{Mod}(\Sigma_{\mathrm{Grp}} \cup \{xx \approx 1\})$. Theo @ex:hsp-identities, $\mathcal{E} \models xy \approx yx$. Trong $\mathcal{E}$ cũng có $x^{-1} \approx x$, vì $x^{-1} = x^{-1}(xx) = (x^{-1}x)x = x$. Xét tám hạng thức
@@ -38,11 +38,11 @@ Theo @prop:hsp-locally-finite, $F_{\mathcal{E}}(X_3)$ là nhóm con gồm tám �
 ::: example ex:hsp-free-distributive (Dàn phân phối tự do trên ba phần tử sinh)
 Cho $\mathbf{2}$ là dàn $0 < 1$, và $\mathrm{DL}$ là đa tạp các dàn phân phối. Theo @exr:alc-si-distributive (3), mỗi dàn phân phối nhúng được vào một tập lũy thừa, tức là vào một lũy thừa của $\mathbf{2}$. Vậy $\mathrm{DL} \subseteq \mathsf{SP}(\mathbf{2})$, và $\mathsf{V}(\mathbf{2}) = \mathrm{DL}$. Theo @prop:hsp-locally-finite, $F_{\mathrm{DL}}(X_3)$ là dàn con của $\mathbf{2}^{\mathbf{2}^3}$ sinh bởi $p_1, p_2, p_3$.
 
-Các phần tử của nó là các phép toán hạng thức dàn ba biến của $\mathbf{2}$. Bằng quy nạp theo hạng thức, mỗi phép toán đó là đơn điệu và nhận giá trị $a$ tại $(a, a, a)$, nên nó không phải là hằng. Chứng minh của @prop:mdi-free-distributive viết mỗi ánh xạ đơn điệu khác hằng thành một hội của các giao của các phép chiếu. Vậy $F_{\mathrm{DL}}(X_3)$ là dàn $A_3$ của mệnh đề đó, và @ex:mdi-free-three liệt kê $18$ phần tử của nó. Với $n = 1, 2, 3, 4$, các cỡ là $1, 4, 18, 166$, so với các cận trên $4, 16, 256, 65536$.
+Các phần tử của nó là các phép toán hạng thức dàn ba biến của $\mathbf{2}$. Bằng quy nạp theo hạng thức, mỗi phép toán đó là đơn điệu và nhận giá trị $a$ tại $(a, a, a)$, nên nó không phải là hằng. Chứng minh của @prop:mdi-free-distributive viết mỗi ánh xạ đơn điệu khác hằng thành một hội của các giao của các phép chiếu. Vậy $F_{\mathrm{DL}}(X_3)$ là dàn $A_3$ của mệnh đề đó, và @ex:mdi-free-three liệt kê $18$ phần tử của nó. Với $n = 1, 2, 3, 4$, số phần tử lần lượt là $1, 4, 18, 166$, so với các cận trên $4, 16, 256, 65536$.
 :::
 
 ::: check chk:hsp-locally-finite
 
-1. @prop:hsp-locally-finite cho cận trên nào với $F_{\mathbb{Z}/3}(X_2)$, với nhóm $\mathbb{Z}/3$? Cỡ của nó là bao nhiêu?
+1. @prop:hsp-locally-finite cho cận trên nào đối với $F_{\mathbb{Z}/3}(X_2)$, trong đó $\mathbb{Z}/3$ là nhóm? Nó có bao nhiêu phần tử?
 2. Đa tạp $\mathsf{V}(\mathbb{Z})$ của nhóm $(\mathbb{Z}, +, -, 0)$ có hữu hạn địa phương không?
 :::
