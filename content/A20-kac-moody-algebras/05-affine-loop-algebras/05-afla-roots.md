@@ -60,7 +60,7 @@ The centre of $\hat{\mathfrak{g}}$ is $\mathbb{C}K$ (@prop:kmal-centre). When $K
 The **level** of $\lambda \in \mathfrak{h}^*$ is the number $\langle \lambda, K \rangle = \sum_i a_i^\vee \langle \lambda, \alpha_i^\vee \rangle$.
 :::
 
-Each root has level $0$, and $\delta$ has level $0$. The weight $\Lambda_0$ of @sec:ivbf-affine has level $a_0^\vee = 1$. If $K$ acts on a module $V$ by the scalar $k$, then $Kv = \langle \mu, K \rangle v$ for $v \in V_\mu$, so each weight of $V$ has level $k$. In @sec:afla-opening, $[h_m, h_{-m}] = 2mK$; on a module where $K$ acts by $k \ne 0$, the operators $x = h_m$ and $y = h_{-m}/(2mk)$ satisfy $[x, y] = 1$, the relation of @ex:afla-heisenberg with $z$ acting by $1$.
+Each root has level $0$, and $\delta$ has level $0$. The weight $\Lambda_0$ of @sec:ivbf-affine has level $a_0^\vee = 1$. If $K$ acts on a module $V$ by the scalar $k$, then $Kv = \langle \mu, K \rangle v$ for $v \in V_\mu$, so each weight of $V$ has level $k$.
 
 ::: check chk:afla-roots
 

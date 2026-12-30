@@ -22,9 +22,9 @@ Section 5.3 proves that this is a Lie bracket. Now
 $$ [e_0, f_0] = [tf, t^{-1}e] = -h + \operatorname{tr}(fe) K = -h + K . $$
 So $\alpha_0^\vee = K - h$ and $\alpha_1^\vee = h$ are independent, and their sum is $K$. The third basis vector of $\mathfrak{h}$ is the derivation $d$ with $[d, t^n x] = n t^n x$, which counts the degree.
 
-In the basis $e_n = t^n e$, $f_n = t^n f$, $h_n = t^n h$ the bracket @eq:afla-sl2-bracket reads
+Now let the index be the degree: $e_n = t^n e$, $f_n = t^n f$, $h_n = t^n h$. In this basis $e_1$ is $te$, not the generator $e_1 = e$ above. The bracket @eq:afla-sl2-bracket reads
 $$ \begin{aligned} [e_m, f_n] &= h_{m+n} + m \delta_{m, -n} K, & [h_m, e_n] &= 2e_{m+n}, \\ [h_m, f_n] &= -2f_{m+n}, & [h_m, h_n] &= 2m \delta_{m, -n} K , \end{aligned} $$
-since $\operatorname{tr}(ef) = 1$ and $\operatorname{tr}(h^2) = 2$, and $[e_m, e_n] = [f_m, f_n] = 0$. For example $[e_1, f_{-1}] = h_0 + K$, while $[f_1, e_{-1}] = -h_0 + K$ is the bracket $[e_0, f_0]$ above.
+since $\operatorname{tr}(ef) = 1$ and $\operatorname{tr}(h^2) = 2$, and $[e_m, e_n] = [f_m, f_n] = 0$.
 
 The same repair works for every simple Lie algebra $\dot{\mathfrak{g}}$ of finite dimension, and it is the only one: up to scale and equivalence, the loops have exactly one central term (@thm:afla-cohomology).
 

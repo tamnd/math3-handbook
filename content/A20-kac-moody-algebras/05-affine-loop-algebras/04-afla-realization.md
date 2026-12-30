@@ -52,7 +52,7 @@ Suppose that $t^n X \in I$ with $0 \ne X \in \dot{\mathfrak{g}}_\alpha$. Choose 
 Now @prop:kmal-recognition gives the isomorphism $\mathfrak{g}(\hat A) \to \hat{\mathfrak{g}}$.
 :::
 
-The weight $\alpha + n\delta$ with $n \ne 0$ needs the central term: without $K$, the bracket $[t^n X, t^{-n} Y]$ would still be $\nu^{-1}(\alpha) \ne 0$, but for $n\delta$ it would be $[h, h'] = 0$.
+Only the weights $n\delta$ with $n \ne 0$ need the central term here: without $K$, the bracket $[t^n X, t^{-n} Y]$ would still be $\nu^{-1}(\alpha) \ne 0$, but $[t^n h, t^{-n} h']$ would be $[h, h'] = 0$.
 
 ## First consequences
 

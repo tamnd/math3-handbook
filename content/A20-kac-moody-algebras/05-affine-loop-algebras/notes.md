@@ -8,7 +8,7 @@ In 1969 Moody studied the algebras that this volume calls affine, under the name
 
 ## Where it goes
 
-Chapter 6 studies the integrable modules of $\mathfrak{g}(A)$. By @prop:afla-k-zero, those with a highest weight of level $k \ne 0$ have infinite dimension, and for $X^{(1)}$ @prop:afla-weights lists their highest weights.
+Chapter 6 uses the level and the fundamental weights for the integrable modules of $\mathfrak{g}(A)$.
 
 In Mathlib [@mathlib2026], `LieAlgebra.loopAlgebra R A L` is the algebra `AddMonoidAlgebra R A ⊗[R] L`, the loop algebra for $A = \mathbb{Z}$. The definition `LieAlgebra.LoopAlgebra.twoCocycleOfBilinear` builds the cocycle $\psi$ from an invariant symmetric form. `LieAlgebra.Extension.ofTwoCocycle` builds the central extension of @prop:afla-extensions.
 

@@ -4,7 +4,7 @@ title: A twisted loop algebra
 
 An automorphism of order $2$ of $\mathfrak{sl}_3$ cuts out a subalgebra of the loop algebra. With its central extension it realizes $A_2^{(2)}$, the smallest affine matrix that is not untwisted.
 
-The matrices of type $X^{(1)}$ do not exhaust the affine list of Chapter 1. For the others one uses the fixed points of an automorphism of finite order. We work out the smallest case in full, and only state the general result.
+The matrices of type $X^{(1)}$ do not exhaust the affine list of Chapter 1. For the others one uses the fixed points of an automorphism of finite order. We work out the smallest case in full.
 
 ::: definition def:afla-twisted-loop (Twisted loop algebra) {lean="none: planned for Math3/A20/Ch05Loop.lean, which is not written yet"}
 Let $\sigma$ be an automorphism of $\dot{\mathfrak{g}}$ with $\sigma^2 = 1$, and let $\dot{\mathfrak{g}} = \mathfrak{g}_0 \oplus \mathfrak{g}_1$, where $\mathfrak{g}_0$ and $\mathfrak{g}_1$ are the eigenspaces for $1$ and $-1$. The **twisted loop algebra** of $\sigma$ is

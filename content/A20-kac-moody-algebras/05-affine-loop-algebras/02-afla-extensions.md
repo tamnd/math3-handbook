@@ -46,7 +46,7 @@ The central extension $L \oplus Z$ of $L = \mathbb{C}$ by $Z = \mathbb{C}$, draw
 :::
 
 ::: example ex:afla-heisenberg (The Heisenberg algebra)
-Let $L = \mathbb{C}x \oplus \mathbb{C}y$ be abelian and $Z = \mathbb{C}$. All brackets in $L$ are $0$, so every alternating bilinear map is a 2-cocycle, and the only coboundary is $0$. The alternating maps on $\mathbb{C}^2$ are the multiples of $\omega(x, y) = 1$, so $H^2(L, \mathbb{C}) \cong \mathbb{C}$. For $\omega$ the algebra $L \oplus_\omega \mathbb{C}$ has the basis $x, y, z = (0, 1)$ and the bracket $[x, y] = z$: it is the [[heisenberg-lie-algebra|Heisenberg algebra]] of @def:lalg-heisenberg. The class $0$ gives the abelian algebra $\mathbb{C}^3$. The cocycles $\omega$ and $2\omega$ give extensions that are not equivalent, but $x \mapsto 2x$ is an isomorphism of the two Lie algebras. So equivalence is finer than isomorphism.
+Let $L = \mathbb{C}x \oplus \mathbb{C}y$ be abelian and $Z = \mathbb{C}$. All brackets in $L$ are $0$, so every alternating bilinear map is a 2-cocycle, and the only coboundary is $0$. The alternating maps on $\mathbb{C}^2$ are the multiples of $\omega(x, y) = 1$, so $H^2(L, \mathbb{C}) \cong \mathbb{C}$. For $\omega$ the algebra $L \oplus_\omega \mathbb{C}$ has the basis $x, y, z = (0, 1)$ and the bracket $[x, y] = z$: it is the [[heisenberg-lie-algebra|Heisenberg algebra]] of @def:lalg-heisenberg. The class $0$ gives the abelian algebra $\mathbb{C}^3$. The cocycles $\omega$ and $2\omega$ give extensions that are not equivalent, but the map $x \mapsto 2x$, $y \mapsto y$, $z \mapsto z$ from $L \oplus_{2\omega} \mathbb{C}$ to $L \oplus_\omega \mathbb{C}$ is an isomorphism of Lie algebras. So equivalence is finer than isomorphism.
 :::
 
 ## Universal central extensions
