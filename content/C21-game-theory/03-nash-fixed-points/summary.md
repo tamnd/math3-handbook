@@ -8,7 +8,7 @@ title: Summary
 - Every finite game has a Nash equilibrium, and a symmetric game has a symmetric one (@thm:nfix-nash, @prop:nfix-symmetric).
 - For correspondences into a compact set, a closed graph is the same as upper hemicontinuity (@prop:nfix-closed-graph). If the choice set moves in an upper and lower hemicontinuous way, the best choices form an upper hemicontinuous correspondence and the best value is continuous (@prop:nfix-maximum).
 - A correspondence of a nonempty compact convex set into itself with nonempty convex values and a closed graph has a fixed point (@thm:nfix-kakutani). It gives pure equilibria of concave games, such as Cournot competition with capacities (@thm:nfix-concave-games, @ex:nfix-cournot-capacity).
-- The door walk with one added layer starts at a known cell and ends at a fully labeled cell. It gives a $\delta$-approximate fixed point after at most $n! (k + 1)^n$ evaluations (@alg:nfix-door-walk, @prop:nfix-door-walk). In the query model no method is much faster in the worst case (@prop:nfix-hpv).
+- The door walk with one added layer starts at a known cell and ends at a fully labeled cell. It gives a $\delta$-approximate fixed point after at most $n! (k + 1)^n$ evaluations (@alg:nfix-door-walk, @prop:nfix-door-walk). In a discrete query model the worst case needs of the order of $m^{d - 1}$ queries on a grid of side $m$ in dimension $d$ (@prop:nfix-hpv).
 - Hex cannot end in a draw, and this fact implies Brouwer's theorem for the square (@prop:nfix-gale-hex).
 
 ## Symbols
