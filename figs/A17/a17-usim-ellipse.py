@@ -44,7 +44,7 @@ assert np.isclose(abs(ends_major[1] - ends_major[0]), 3) and np.isclose(abs(ends
 
 ALT = ("A shaded elliptical disc, tilted, with two dashed segments for its axes, of lengths 3 and 2. The foci are "
        "marked as the eigenvalues lambda 1 = 1 + i at the upper left and lambda 2 = 2 - i at the lower right. Many "
-       "grey dots fill the disc.")
+       "gray dots fill the disc.")
 
 
 @figure("a17-usim-ellipse", size=(WIDE, 3.0), alt=ALT)

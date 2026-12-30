@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.64pt" height="212.47pt" viewBox="0 0 245.64 212.47">
 <!-- figure a17-usim-support from figs/A17/a17-usim-support.py, function fig; fig:usim-support -->
-<metadata id="m3-figure">{"name": "a17-usim-support", "source": "figs/A17/a17-usim-support.py", "function": "fig", "labels": ["fig:usim-support"], "sha256": "b5f77b34adf152b3794147606881f41b9b28cd37b30880ca3ed3659b3c9e1524", "alt": "A shaded convex region, the numerical range of a 3 by 3 matrix, inside an octagon made of eight straight lines. Each line touches the region at one dot. Three hollow dots inside the region mark the eigenvalues 1, i and -1."}</metadata>
+<metadata id="m3-figure">{"name": "a17-usim-support", "source": "figs/A17/a17-usim-support.py", "function": "fig", "labels": ["fig:usim-support"], "sha256": "15cd3b5bc73ef3cb91653e819f0cbf7ad83646bcc0b9857e4dd88fa3fbc60007", "alt": "A shaded convex region, the numerical range of a 3 by 3 matrix, inside an octagon made of eight straight lines. Each line touches the region at one dot. Three hollow dots inside the region mark the eigenvalues 1, i and -1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

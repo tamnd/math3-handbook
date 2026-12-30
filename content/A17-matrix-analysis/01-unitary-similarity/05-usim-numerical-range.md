@@ -89,7 +89,7 @@ Let $A = \begin{pmatrix} 1 + i & 2 \\ 0 & 2 - i \end{pmatrix}$. Here $\operatorn
 :::
 
 ::: figure fig:usim-ellipse {fig=a17-usim-ellipse width=0.6}
-The numerical range of $A = \begin{pmatrix} 1 + i & 2 \\ 0 & 2 - i \end{pmatrix}$, an elliptical disc with the eigenvalues $\lambda_1 = 1 + i$ and $\lambda_2 = 2 - i$ as foci. The dashed segments are the axes, of the lengths $3$ and $2$. The grey dots are $\langle x, Ax \rangle$ for 200 random unit vectors $x$.
+The numerical range of $A = \begin{pmatrix} 1 + i & 2 \\ 0 & 2 - i \end{pmatrix}$, an elliptical disc with the eigenvalues $\lambda_1 = 1 + i$ and $\lambda_2 = 2 - i$ as foci. The dashed segments are the axes, of the lengths $3$ and $2$. The gray dots are $\langle x, Ax \rangle$ for 200 random unit vectors $x$.
 :::
 
 ## Convexity

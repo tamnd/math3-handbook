@@ -28,7 +28,7 @@ ts = np.linspace(0, 2 * np.pi, 241)
 circle = np.stack([np.cos(ts), np.sin(ts)])
 R = 2.7
 
-ALT = ("Two panels. Each shows a grey unit circle, a coloured ellipse that is its image, and two dashed lines through "
+ALT = ("Two panels. Each shows a gray unit circle, a colored ellipse that is its image, and two dashed lines through "
        "the origin, the eigenlines. Left: the lines are the coordinate axes and they are the axes of the ellipse, "
        "with the semi-axes 2 and 1. Right: the lines meet at 45 degrees, and the ellipse is longer, thinner and "
        "tilted away from both lines.")
@@ -43,7 +43,7 @@ def panel(cv, M, vecs):
         u = np.array(v, float) / np.linalg.norm(v)
         cv.line(tuple(-2.5 * u), tuple(2.5 * u), color="ink", dash="dashed")
         cv.arrow((0, 0), tuple(lam * u), color="ink")
-        # The label sits inside the ellipse, between the grey circle and the tip, away from both curves.
+        # The label sits inside the ellipse, between the gray circle and the tip, away from both curves.
         cv.label(tuple((0.5 if lam == 1 else 0.78) * lam * u), name, pos=pos, halo=True)
     cv.point((0, 0), r=1.2)
 

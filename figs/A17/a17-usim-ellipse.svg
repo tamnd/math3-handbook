@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.6pt" height="205.44pt" viewBox="0 0 166.6 205.44">
 <!-- figure a17-usim-ellipse from figs/A17/a17-usim-ellipse.py, function fig; fig:usim-ellipse -->
-<metadata id="m3-figure">{"name": "a17-usim-ellipse", "source": "figs/A17/a17-usim-ellipse.py", "function": "fig", "labels": ["fig:usim-ellipse"], "sha256": "315c24d468186f37fe31345bb378968242c064b0d19fe68ab19dbba7a34e1396", "alt": "A shaded elliptical disc, tilted, with two dashed segments for its axes, of lengths 3 and 2. The foci are marked as the eigenvalues lambda 1 = 1 + i at the upper left and lambda 2 = 2 - i at the lower right. Many grey dots fill the disc."}</metadata>
+<metadata id="m3-figure">{"name": "a17-usim-ellipse", "source": "figs/A17/a17-usim-ellipse.py", "function": "fig", "labels": ["fig:usim-ellipse"], "sha256": "ae2869f0d4a28b6a827597a78dca516128e957be0aa73175a530ee081903cff1", "alt": "A shaded elliptical disc, tilted, with two dashed segments for its axes, of lengths 3 and 2. The foci are marked as the eigenvalues lambda 1 = 1 + i at the upper left and lambda 2 = 2 - i at the lower right. Many gray dots fill the disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
