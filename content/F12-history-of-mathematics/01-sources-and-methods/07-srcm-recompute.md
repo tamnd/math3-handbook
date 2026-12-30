@@ -19,7 +19,7 @@ $$ \frac{b}{l} = \frac{1}{2}\left(x - \frac{1}{x}\right), \qquad \frac{d}{l} = \
 Then $(d/l)^2 - (b/l)^2 = x \cdot (1/x) = 1$, by the difference of squares. So $b/l$, $1$ and $d/l$ are the short side, the long side and the diagonal of a right triangle. Column I is $(d/l)^2$, and columns II and III are $b$ and $d$, multiplied by a number that clears the fractions (p. 185).
 
 ::: example ex:srcm-row-eleven (Row 11 from its number)
-Take $x = 2$, so $1/x = 0;30$. Then $b/l = (2 - 0;30)/2 = 0;45$ and $d/l = (2 + 0;30)/2 = 1;15$. The square $(1;15)^2 = 1;33\,45$ gives column I, and the tablet shows $33\,45$ after the lost first place. Multiply by 60 to clear the fractions: $b = 45$ and $d = 1\,15$, as in columns II and III. The long side is $l = 60$.
+Take $x = 2$, so $1/x = 0;30$. Then $b/l = (2 - 0;30)/2 = 0;45$ and $d/l = (2 + 0;30)/2 = 1;15$. The square $(1;15)^2 = 1;33,45$ gives column I, and the tablet shows $33\,45$ after the lost first place. Multiply by 60 to clear the fractions: $b = 45$ and $d = 1\,15$, as in columns II and III. The long side is $l = 60$.
 :::
 
 ## The program
@@ -72,7 +72,7 @@ Robson sets aside four simple mistakes, which probably arose when the scribe cop
 
 ::: check chk:srcm-recompute
 
-1. Check that $(1;15)^2 = 1;33\,45$ by writing both numbers as fractions.
+1. Check that $(1;15)^2 = 1;33,45$ by writing both numbers as fractions.
 2. Which kind of error is row 9 of column II, and why can recomputation not tell you the kind without more evidence?
 3. In row 15, show that $28^2 + 45^2 = 53^2$, while $56^2 + 45^2 \ne 53^2$.
 :::

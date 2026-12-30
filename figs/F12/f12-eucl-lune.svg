@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="169.01pt" height="168.99pt" viewBox="0 0 169.01 168.99">
-<!-- figure f12-eucl-lune from figs/F12/f12-eucl-lune.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-eucl-lune", "source": "figs/F12/f12-eucl-lune.py", "function": "draw", "labels": [], "sha256": "93f0dbd47dd6dd6e3396bfb254369541bbaaf90bdba925cd22a36a45406b1874", "alt": "A quarter of a circle with center O and the radii OA and OB at right angles. The chord AB is the side of the inscribed square. A semicircle on AB bulges outward beyond the arc AB. The crescent between the semicircle and the arc is tinted, and the triangle AOB is tinted in another color."}</metadata>
+<!-- figure f12-eucl-lune from figs/F12/f12-eucl-lune.py, function draw; fig:eucl-lune -->
+<metadata id="m3-figure">{"name": "f12-eucl-lune", "source": "figs/F12/f12-eucl-lune.py", "function": "draw", "labels": ["fig:eucl-lune"], "sha256": "93f0dbd47dd6dd6e3396bfb254369541bbaaf90bdba925cd22a36a45406b1874", "alt": "A quarter of a circle with center O and the radii OA and OB at right angles. The chord AB is the side of the inscribed square. A semicircle on AB bulges outward beyond the arc AB. The crescent between the semicircle and the arc is tinted, and the triangle AOB is tinted in another color."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

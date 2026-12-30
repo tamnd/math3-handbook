@@ -1,0 +1,13 @@
+key: tierney1972
+type: chapter
+authors: [Myles Tierney]
+title: Sheaf theory and the continuum hypothesis
+booktitle: Toposes, Algebraic Geometry and Logic
+editors: [F. William Lawvere]
+publisher: Springer
+series: Lecture Notes in Mathematics 274
+year: 1972
+pages: 13-42
+doi: 10.1007/BFb0073963
+open: false
+note: Presents the axioms of an elementary topos and uses a topos of sheaves to give a model in which the continuum hypothesis fails.

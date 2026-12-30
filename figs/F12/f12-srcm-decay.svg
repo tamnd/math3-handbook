@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.75pt" height="154.36pt" viewBox="0 0 295.75 154.36">
-<!-- figure f12-srcm-decay from figs/F12/f12-srcm-decay.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-srcm-decay", "source": "figs/F12/f12-srcm-decay.py", "function": "draw", "labels": [], "sha256": "6e0101310dd37c77a9820270afe58b86105fab6a0b5ecd80f09be2f7042addd1", "alt": "A graph of F against t, with t from 0 to 12 thousand years and F from 0 to 1. A falling curve starts at F = 1 for t = 0. A dashed line at F = 0.87 meets the curve above t = 1119 years, and a dashed line drops from there to the t axis. A second pair of dashed lines marks F = 1/2 at t = 5568 years."}</metadata>
+<!-- figure f12-srcm-decay from figs/F12/f12-srcm-decay.py, function draw; fig:srcm-decay -->
+<metadata id="m3-figure">{"name": "f12-srcm-decay", "source": "figs/F12/f12-srcm-decay.py", "function": "draw", "labels": ["fig:srcm-decay"], "sha256": "6e0101310dd37c77a9820270afe58b86105fab6a0b5ecd80f09be2f7042addd1", "alt": "A graph of F against t, with t from 0 to 12 thousand years and F from 0 to 1. A falling curve starts at F = 1 for t = 0. A dashed line at F = 0.87 meets the curve above t = 1119 years, and a dashed line drops from there to the t axis. A second pair of dashed lines marks F = 1/2 at t = 5568 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

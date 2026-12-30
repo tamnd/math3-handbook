@@ -2,7 +2,7 @@
 title: The Elements and their text
 ---
 
-The Elements has thirteen books. Heath puts Euclid at about 300 BCE. He infers the date from Proclus, who knew neither the birth nor the death of Euclid [@heath1908, vol. I, p. 2].
+The Elements has thirteen books. Heath puts Euclid at about 300 BCE. He infers the date from Proclus, who knew neither the birth nor the death of Euclid [@heath1908, vol. I, pp. 1-2].
 
 ## Postulates and propositions
 
@@ -18,7 +18,7 @@ Book I ends with the theorem of Pythagoras. Proposition I.47 reads: "In right-an
 
 No copy from Euclid's time survives. Most manuscripts call their text "from the edition of Theon" or "from the lectures of Theon". This is Theon of Alexandria, of the fourth century CE [@heath1908, vol. I, p. 46]. In his commentary on Ptolemy, Theon says that he proved a part of VI.33 in his edition. A manuscript in the Vatican, Vat. 190, does not have this part. So, as Peyrard saw, it gives an edition older than Theon's (p. 46). Peyrard printed his edition in three volumes from 1814 to 1818 (p. 103). Heiberg calls the Vatican manuscript P and dates it to the tenth century (p. 47).
 
-Heiberg built his Greek text on P and the manuscripts of Theon's edition, and he published it from 1883 to 1888 (p. vii). Heath translated Heiberg's text into English in 1908. The table gives the layers between Euclid and a reader of Heath.
+Heiberg built his Greek text on P and the manuscripts of Theon's edition (p. 47), and he published it from 1883 to 1888 (p. vii). Heath translated Heiberg's text into English in 1908. The table gives the layers between Euclid and a reader of Heath.
 
 | Layer | Date | Place in Heath, vol. I |
 | --- | --- | --- |

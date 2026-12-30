@@ -1,0 +1,13 @@
+key: buchholtzrijke2018
+type: article
+authors: [Ulrik Buchholtz, Egbert Rijke]
+title: "The Cayley-Dickson construction in homotopy type theory"
+journal: Higher Structures
+volume: 2
+number: 1
+year: 2018
+pages: 30-41
+doi: 10.21136/HS.2018.02
+arxiv: "1610.01134"
+open: true
+note: Builds an H-space structure on the type S^3 by a Cayley-Dickson construction and gets the quaternionic Hopf fibration, a family of 3-spheres over S^4 with total space S^7.

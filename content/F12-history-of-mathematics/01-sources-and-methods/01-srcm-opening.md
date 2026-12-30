@@ -24,7 +24,7 @@ In 1943 a catalogue of the clay tablets at Columbia University in New York descr
 
 This is the tablet Plimpton 322 as the scribe wrote it. We took the transcription of Eleanor Robson's Table 1 and put back the seven places that her Table 2 corrects [@robson2001, pp. 173 and 175]. The left edge of the tablet is broken, so a first place of column I may be lost [@robson2001, pp. 173-174].
 
-Look at row 11 before you read on. Column II has $45$ and column III has $1\,15 = 75$. Now $75^2 - 45^2 = 5625 - 2025 = 3600 = 60^2$. So $45$, $60$ and $75$ are the sides of a right triangle, three times $15$, $20$, $25$. The same holds in every other row, after Robson's corrections: the square of column III minus the square of column II is a square. Column I is the square of column III divided by that third square, without its first place. In row 11 this is $75^2/60^2 = 1.5625$, which is $1;33\,45$ in base sixty, and the tablet shows $33\,45$.
+Look at row 11 before you read on. Column II has $45$ and column III has $1\,15 = 75$. Now $75^2 - 45^2 = 5625 - 2025 = 3600 = 60^2$. So $45$, $60$ and $75$ are the sides of a right triangle, three times $15$, $20$, $25$. The same holds in every other row, after Robson's corrections: the square of column III minus the square of column II is a square. Column I is the square of column III divided by that third square, without its first place. In row 11 this is $75^2/60^2 = 1.5625$, which is $1;33,45$ in base sixty, and the tablet shows $33\,45$.
 
 So the tablet is mathematics. But what kind? Three published answers disagree.
 

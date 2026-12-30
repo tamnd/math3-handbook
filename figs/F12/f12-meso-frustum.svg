@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.76pt" height="199.3pt" viewBox="0 0 196.76 199.3">
-<!-- figure f12-meso-frustum from figs/F12/f12-meso-frustum.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-meso-frustum", "source": "figs/F12/f12-meso-frustum.py", "function": "draw", "labels": [], "sha256": "84a98a406d2f639a56bea1a52447ee9eb18f9dc67e24a6341f150987f7c883ba", "alt": "An oblique view of a frustum of a pyramid with a square bottom of side a and a square top of side b. Dashed lines continue the four slanted edges up to a common apex. A vertical dashed line from the center of the bottom marks the height h of the frustum, and a brace at the right marks the height H of the whole pyramid."}</metadata>
+<!-- figure f12-meso-frustum from figs/F12/f12-meso-frustum.py, function draw; fig:meso-frustum -->
+<metadata id="m3-figure">{"name": "f12-meso-frustum", "source": "figs/F12/f12-meso-frustum.py", "function": "draw", "labels": ["fig:meso-frustum"], "sha256": "84a98a406d2f639a56bea1a52447ee9eb18f9dc67e24a6341f150987f7c883ba", "alt": "An oblique view of a frustum of a pyramid with a square bottom of side a and a square top of side b. Dashed lines continue the four slanted edges up to a common apex. A vertical dashed line from the center of the bottom marks the height h of the frustum, and a brace at the right marks the height H of the whole pyramid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

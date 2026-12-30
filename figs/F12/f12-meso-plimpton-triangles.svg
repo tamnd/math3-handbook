@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.29pt" height="178.81pt" viewBox="0 0 215.29 178.81">
-<!-- figure f12-meso-plimpton-triangles from figs/F12/f12-meso-plimpton-triangles.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-meso-plimpton-triangles", "source": "figs/F12/f12-meso-plimpton-triangles.py", "function": "draw", "labels": [], "sha256": "a6e9778871a8c99659543fc82f7147aee24c57361150e3f068aa9e62d6e13e21", "alt": "Fifteen right triangles with a common vertex at the lower left and a common horizontal long side of length 1. Their diagonals form a fan of fifteen lines that end on a vertical line at distance 1, at heights from about 0.99 for row 1 down to about 0.62 for row 15. A dashed line at 45 degrees lies above all of them. Rows 1, 11 and 15 are labelled with their angles 44.76, 36.87 and 31.89 degrees."}</metadata>
+<!-- figure f12-meso-plimpton-triangles from figs/F12/f12-meso-plimpton-triangles.py, function draw; fig:meso-plimpton-triangles -->
+<metadata id="m3-figure">{"name": "f12-meso-plimpton-triangles", "source": "figs/F12/f12-meso-plimpton-triangles.py", "function": "draw", "labels": ["fig:meso-plimpton-triangles"], "sha256": "a6e9778871a8c99659543fc82f7147aee24c57361150e3f068aa9e62d6e13e21", "alt": "Fifteen right triangles with a common vertex at the lower left and a common horizontal long side of length 1. Their diagonals form a fan of fifteen lines that end on a vertical line at distance 1, at heights from about 0.99 for row 1 down to about 0.62 for row 15. A dashed line at 45 degrees lies above all of them. Rows 1, 11 and 15 are labelled with their angles 44.76, 36.87 and 31.89 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

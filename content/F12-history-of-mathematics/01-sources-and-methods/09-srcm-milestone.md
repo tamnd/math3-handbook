@@ -13,7 +13,7 @@ The six steps of the milestone of this volume, the solution of polynomial equati
 | Step | What the source solves | Date | Home |
 | --- | --- | --- | --- |
 | BM 13901, problem 1 | a square whose area and side together are given | Old Babylonian | Sections 2.1, 2.4 |
-| al-Khwarizmi | the equations of the second degree, in six cases, each rule proved by a figure | earlier 9th century | Sections 6.1, 6.3, 6.4 |
+| al-Khwarizmi | the equations of the second degree, in six cases, with geometric proofs | earlier 9th century | Sections 6.1, 6.3, 6.4 |
 | Khayyam | the cubic equations, by the meeting point of two conic sections | in Chapter 6 | Sections 6.5, 6.6 |
 | Cardano and Ferrari | rules for the cubic and the quartic, in the Ars Magna | 1545 | Sections 7.1, 7.3 to 7.7 |
 | Lagrange | why the rules for degrees 3 and 4 work, through resolvents | in Chapter 11 | Sections 11.1, 11.2 |
@@ -23,13 +23,13 @@ The dates come from opened sources. Høyrup gives the Old Babylonian date of BM 
 
 ## The question that each step answers
 
-Each step answers a question that the step before it leaves open. The scribe of BM 13901 solves one problem with numbers: "The surface and my confrontation I have heaped: 45′ is it" [@hoyrup2017, p. 39]. He gives a procedure but no general rule, and al-Khwarizmi turns such procedures into rules. Cardano's rules for the cubic need square roots of negative numbers (Chapter 7), and Lagrange asks why the rules work. Abel opens his paper with a question: can equations of degree above four be solved in general? Unless he is mistaken, he says, nobody has answered it well [@abel1826b, p. 65].
+Each step answers a question that the step before it leaves open. The scribe of BM 13901 solves one problem with numbers: "The surface and my confrontation I have heaped: 45′ is it" [@hoyrup2017, p. 39]. He gives a procedure but no general rule, and al-Khwarizmi turns such procedures into rules. Cardano's rules for the cubic sometimes need square roots of negative numbers (Chapter 7), and Lagrange asks why the rules work. Abel opens his paper with a question: can equations of degree above four be solved in general? Unless he is mistaken, he says, nobody has answered it well [@abel1826b, p. 65].
 
 Each home section gives the three parts of @sec:srcm-restatement: what the source says, a modern statement with proof, and what the restatement loses. The criterion of Galois is @thm:kumm-criterion, and the theorem of Abel and Ruffini is @thm:quin-abel-ruffini.
 
 ## A reading path
 
-If you want only this thread, read Sections 2.4, 6.3 to 6.6, 7.3 to 7.7 and 11.2 to 11.6, in this order.
+If you want only this thread, read Sections 1.5, 2.1, 2.2 and 2.4, then 3.6, 3.9, 4.7 and 4.8. Then read Sections 6.1, 6.3 to 6.6, 7.1 and 7.3 to 7.7, and last 11.1, 11.2, 11.4 to 11.6 and 11.9.
 
 The thread also shows the subject of this chapter. Cardano closed his book with a wish for it: "Quinquies exscriptus, maneat tot millibus annis" [@cardano1545, fol. 81]. In English: written out five times, may it last as many thousands of years. His book lasted in printed copies, and the tablet BM 13901 lasted as one object of clay. The chapters that follow ask, for each source, how it reached us.
 

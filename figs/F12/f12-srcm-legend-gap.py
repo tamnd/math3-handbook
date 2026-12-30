@@ -3,7 +3,8 @@ oldest source of the story, in years. The years come from opened sources: Pythag
 in the first half of the fourth century CE (Heath 1921, vol. I, pp. 67 and 113); Archimedes died 212 BCE (Heath 1921,
 vol. I, p. 354); Vitruvius wrote in the first century BCE, in the time of Augustus (Heath 1921, vol. I, p. 144;
 Morgan 1914, p. iv); the letter of Galois was written on the eve of his death in May 1832 and printed in September
-1832 (Liouville 1846, pp. 381 and 383). A middle year stands for a century: 325 CE, 25 BCE, 50 BCE."""
+1832 (Liouville 1846, pp. 381 and 383). Iamblichus stands at 325 CE, the middle of the first half of the century, and Vitruvius at 25 BCE, in the time of
+Augustus."""
 import os
 import sys
 
@@ -20,13 +21,13 @@ def gap(event, source):
 # (story, event year, source year, words at the end of the bar)
 ROWS = [
     ("Hippasus drowned", -497, 325, "about 800 years"),
-    ("Pythagoras: a sacrifice", -497, -50, "about 450 years"),
+    ("Pythagoras: a sacrifice", -497, -25, "about 470 years"),
     ("Archimedes: eureka", -212, -25, "about 200 years"),
     ("Galois: the last night", 1832, 1832, "months"),
 ]
 G = [gap(e, s) for _, e, s, _ in ROWS]
 assert G[0] == 821 and round(G[0], -2) == 800
-assert G[1] == 447 and round(G[1], -1) == 450
+assert G[1] == 472 and round(G[1], -1) == 470
 assert G[2] == 187 and round(G[2], -2) == 200
 assert G[3] == 0
 
@@ -34,7 +35,7 @@ U = 260.0  # years per unit
 STEP = 0.42
 
 ALT = ("Four horizontal bars on an axis of years from 0 to 900. Hippasus drowned: a bar of about 800 years. Pythagoras and "
-       "a sacrifice: about 450 years. Archimedes and eureka: about 200 years. Galois and the last night: a dot at 0, "
+       "a sacrifice: about 470 years. Archimedes and eureka: about 200 years. Galois and the last night: a dot at 0, "
        "since the letter was printed within months.")
 
 

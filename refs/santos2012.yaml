@@ -1,0 +1,13 @@
+key: santos2012
+type: article
+authors: [Francisco Santos]
+title: "A counterexample to the Hirsch Conjecture"
+journal: Annals of Mathematics
+volume: 176
+number: 1
+year: 2012
+pages: 383-412
+doi: 10.4007/annals.2012.176.1.7
+arxiv: "1006.2814"
+open: true
+note: Builds a polytope of dimension 43 with 86 facets and diameter at least 44 (Corollary 1.7 of the arXiv version 3), against the bound n - d that Hirsch stated in 1957. It lifts a spindle of dimension 5 with 48 facets and length 6 with the strong d-step theorem.

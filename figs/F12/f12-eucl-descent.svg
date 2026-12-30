@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.51pt" height="161.62pt" viewBox="0 0 202.51 161.62">
-<!-- figure f12-eucl-descent from figs/F12/f12-eucl-descent.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-eucl-descent", "source": "figs/F12/f12-eucl-descent.py", "function": "draw", "labels": [], "sha256": "451623e4e77d0285d3d5dc1f1d4139a3d0d5583ef8402394bb2feb4b461359e0", "alt": "A square ABCD with its diagonal AC. The point E on AC has AE equal to the side AB. A segment from E at right angles to AC meets the side BC at F. A small tinted square CEFG has the side EC and the diagonal CF; its corner G lies outside the big square. Equal marks show that BF, FE and EC are equal."}</metadata>
+<!-- figure f12-eucl-descent from figs/F12/f12-eucl-descent.py, function draw; fig:eucl-descent -->
+<metadata id="m3-figure">{"name": "f12-eucl-descent", "source": "figs/F12/f12-eucl-descent.py", "function": "draw", "labels": ["fig:eucl-descent"], "sha256": "451623e4e77d0285d3d5dc1f1d4139a3d0d5583ef8402394bb2feb4b461359e0", "alt": "A square ABCD with its diagonal AC. The point E on AC has AE equal to the side AB. A segment from E at right angles to AC meets the side BC at F. A small tinted square CEFG has the side EC and the diagonal CF; its corner G lies outside the big square. Equal marks show that BF, FE and EC are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

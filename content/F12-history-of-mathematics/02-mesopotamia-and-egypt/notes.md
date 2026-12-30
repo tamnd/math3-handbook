@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Touraeff described the Moscow papyrus in 1917 [@touraeff1917, p. 100], and Peet edited the Rhind papyrus in 1923 [@peet1923]. Sylvester proved in 1880 that the greedy rule ends [@sylvester1880, p. 332]. Fowler and Robson studied YBC 7289 in 1998 [@fowlerrobson1998]. Robson weighed the readings of Plimpton 322 in 2001 and rejected the trigonometric one [@robson2001, pp. 179-183]. Mansfield and Wildberger argued for it again in 2017 [@mansfieldwildberger2017].
+Touraeff described the Moscow papyrus in 1917 [@touraeff1917, p. 100], and Peet edited the Rhind papyrus in 1923 [@peet1923]. Sylvester proved in 1880 that the greedy rule ends [@sylvester1880, p. 332]. Fowler and Robson studied YBC 7289 in 1998 [@fowlerrobson1998]. Robson weighed the readings of Plimpton 322 in 2001 and rejected the trigonometric one [@robson2001, pp. 179-183]. Mansfield and Wildberger argued for it again in 2017 [@mansfieldwildberger2017]. We did not open Robson's paper of 2002 or the paper of Britton and others of 2011, and we know both only through Mansfield [@mansfield2021, p. 997].
 
 ## Where it goes
 

@@ -1,0 +1,20 @@
+# The labels of figs/F12/f12-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'Part V': 'Phần V'
+'1 Sources': '1 Nguồn'
+'2 Mesopotamia': '2 Lưỡng Hà'
+'3 Greece': '3 Hy Lạp'
+'4 Archimedes': '4 Archimedes'
+'5 China, India': '5 TQ, Ấn Độ'
+'6 Arabic': '6 Ả Rập'
+'7 The cubic': '7 Bậc ba'
+'8 Calculus': '8 Vi tích phân'
+'9 Euler': '9 Euler'
+'10 Rigor': '10 Chặt chẽ'
+'11 Structure': '11 Cấu trúc'
+'12 Hilbert': '12 Hilbert'
+alt:
+  f12-front-chapter-graph: "Mười hai khung, mỗi khung cho một chương của cuốn sách, có số chương, tên ngắn và phần của chương. Các khung của cùng một phần có chung một màu. Chúng nằm trên sáu cột và ba hàng. Chương 1 đứng một mình ở bên trái, trên hàng giữa. Hàng trên có 2, 6, 7 và 11 từ trái sang phải. Hàng dưới có 3 dưới 2, 4 dưới 6, 5 dưới 7, 9 dưới 11 và 10 ở tận bên phải. Trên hàng giữa, sau Chương 1, có một khoảng trống rộng ba cột, rồi đến 8 nằm giữa 11 và 9, và 12 nằm trên 10. Các khung của Chương 2, 6, 7 và 11, những chương chứa các bước của cột mốc, có viền dày. Từ 1, một mũi tên đi lên và sang phải tới 2, và một mũi tên đi xuống và sang phải tới 3. Ở hàng trên, các mũi tên đi sang phải từ 2 tới 6, từ 6 tới 7 và từ 7 tới 11. Ở hàng dưới, các mũi tên đi sang phải từ 3 tới 4, từ 4 tới 5 và từ 9 tới 10. Một mũi tên đi lên từ 4, qua hàng giữa còn trống, tới 6. Các mũi tên đi xuống và sang phải từ 7 tới 8, và đi lên và sang phải từ 5 tới 8. Một mũi tên đi xuống từ 8 tới 9, và một mũi tên đi lên từ 10 tới 12."

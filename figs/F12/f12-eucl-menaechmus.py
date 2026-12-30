@@ -36,7 +36,7 @@ def draw(cv):
     cv.segment((X, 0), (X, Y), color="muted", width=style.CTRL, dash="dashed")
     cv.segment((0, Y), (X, Y), color="muted", width=style.CTRL, dash="dashed")
     cv.point((X, Y), "P", pos="above left")
-    cv.label((X, 0), r"\sqrt[3]{2}", pos="below", size="footnotesize")
+    cv.label((X, 0), r"\sqrt[3]{2}", pos="below right", size="footnotesize")
     cv.label((0, Y), r"\sqrt[3]{4}", pos="left", size="footnotesize")
     cv.label((1.45, 1.45 ** 2), "x^2 = y", pos="left", color="series1", size="footnotesize")
     cv.label((1.9, math.sqrt(2 * 1.9)), "y^2 = 2x", pos="below right", color="series2", size="footnotesize")

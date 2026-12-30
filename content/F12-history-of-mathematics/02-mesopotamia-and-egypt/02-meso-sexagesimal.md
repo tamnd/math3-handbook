@@ -12,7 +12,7 @@ So $1;24,51,10 = 1 + 24/60 + 51/60^2 + 10/60^3$ and $14,30 = 870$. The semicolon
 
 ## Reciprocals and regular numbers
 
-Division was not a separate operation for the scribes. To divide 30 by 4 they read in a table that the reciprocal of 4 is 15′, and multiplied 15′ by 30 [@hoyrup2017, p. 20]. A **table of reciprocals** lists numbers $n$ with the digits of $1/n$. The standard Old Babylonian table starts with $2/3$ and the half, and then runs through the 30 regular numbers from 2 to 1 21 (p. 21).
+Division was not a separate operation for the scribes. To divide 30 by 4 they read in a table that the reciprocal of 4 is 15′, and multiplied 15′ by 30 [@hoyrup2017, p. 20]. A **table of reciprocals** lists numbers $n$ with the digits of $1/n$. The standard Old Babylonian table starts with two thirds and the half of 1, and then gives the reciprocals of the 29 regular numbers from 3 to 1 21 (p. 21). The half is the reciprocal of 2, so the table covers the 30 regular numbers from 2 to 1 21.
 
 ::: definition def:meso-regular (Regular number) {lean="none: the theorem below carries the content"}
 A positive integer $n$ is a **regular number (base sixty)** if its only prime factors are 2, 3 and 5, that is, $n = 2^a 3^b 5^c$ with integers $a, b, c \ge 0$.
@@ -43,7 +43,7 @@ By @thm:meso-regular, $1/7$ has no finite expansion. The period comes from one p
 
 ## The method of factors
 
-A regular number outside the table splits into factors that are in it, and $1/(uv) = (1/u)(1/v)$. Robson describes this technique from a tablet that Sachs edited in 1947 [@robson2001, p. 194].
+A regular number outside the table splits into factors that are in it, and $1/(uv) = (1/u)(1/v)$. Robson describes this technique from the tablet Str 366 from Uruk [@robson2001, pp. 193-194].
 
 ::: example ex:meso-factors (The reciprocal of 2 05)
 We want $1/2\,05$, where $2\,05 = 125$. The table gives $1/5 = 0;12$. Then $2\,05 \cdot 0;12 = 25$, and the table gives $1/25 = 0;2,24$. So $1/2\,05 = 0;12 \cdot 0;2,24 = 1728/60^3 = 0;0,28,48$, since $1728 = 28 \cdot 60 + 48$. The check is a product of integers: $2\,05 \cdot 28\,48 = 125 \cdot 1728 = 1\,00\,00\,00$. Three places agree with @eq:meso-places for $125 = 5^3$.

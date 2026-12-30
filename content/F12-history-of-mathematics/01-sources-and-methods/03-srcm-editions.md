@@ -10,7 +10,7 @@ Few readers of this book read cuneiform or medieval Greek. They read an edition 
 A **critical edition** of a text is a printed text that an editor builds from the surviving copies. The editor compares the copies, decides at each place which reading is the oldest, and prints it. The other readings go into a list, the *apparatus*, usually at the foot of the page, so that a reader can check each decision.
 :::
 
-The standard edition of the Elements is that of Johan Ludvig Heiberg, published from 1883 to 1888 [@heath1908, vol. I, preface]. It rests on P and the Theonine manuscripts of @sec:srcm-kinds. Since P comes from a text older than Theon's edition, Heiberg could see many of Theon's changes by comparing P with the others. Before P was found, editors had only the Theonine text and had to guess where Theon changed it. Thomas Heath translated Heiberg's text into English, with Heiberg's account of the manuscripts [@heath1908, vol. I, p. 46]. An edition is a hypothesis about a lost text, and a good edition shows its evidence.
+The standard edition of the Elements is that of Johan Ludvig Heiberg, published from 1883 to 1888 [@heath1908, vol. I, p. vii]. It rests on P and the Theonine manuscripts of @sec:srcm-kinds. Since P comes from a text older than Theon's edition, Heiberg could see many of Theon's changes by comparing P with the others. Before P was found, editors had only the Theonine text and had to guess where Theon changed it. Thomas Heath translated Heiberg's text into English, with Heiberg's account of the manuscripts [@heath1908, vol. I, p. 46]. An edition is a hypothesis about a lost text, and a good edition shows its evidence.
 
 ## Three ways to translate
 
@@ -24,9 +24,9 @@ A translation of a mathematical text can aim at three different things.
 A **conformal translation** renders each word of the original by one fixed word of the target language, and different words by different words. It keeps the order and the structure of the sentences.
 :::
 
-The term is Jens Høyrup's. He calls his translations of Old Babylonian texts "faithful to the original" in two ways [@hoyrup2017, p. 24]. They keep the structure of the phrases. They use the same translation for the same word every time it occurs, and distinct translations for words that are different in the original.
+We take the term from Jens Høyrup. He calls his translations of Old Babylonian texts "faithful to the original" in two ways [@hoyrup2017, p. 24]. They keep the structure of the phrases. They use the same translation for the same word every time it occurs, and distinct translations for words that are different in the original.
 
-His book is under the licence CC BY-NC-SA 4.0. He also admits the cost: the conformal translations do not read as smooth English [@hoyrup2017, p. 25].
+His book is under the licence CC BY-NC-SA 3.0 Germany. He also admits the cost: the conformal translations do not read as smooth English [@hoyrup2017, p. 25].
 
 ## One problem in two languages
 

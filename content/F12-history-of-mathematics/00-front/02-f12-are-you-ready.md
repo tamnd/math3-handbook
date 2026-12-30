@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from A5 Galois Theory, N5 Complex Analysis and G2 Classical Geometry, and from three books that they rest on: A3 Groups, N1 Calculus and F1 Proofs. It has 16 questions. Do them with a pencil, and draw a picture for each question on geometry. Most people need about 60 minutes. The answers are at the back of the book, in @sec:f12-answers, and each answer names the section that teaches the skill.
 
-If you get 13 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Chapters 1 to 6 need only school mathematics and Questions 15 and 16. Questions 1 to 5 are needed in Chapters 7 and 11. Questions 6 to 9 are needed from Chapter 8 to Chapter 10. Questions 10 and 11 are needed in Chapter 9. Questions 12 to 14 are needed in Chapter 12.
+If you get 13 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Chapters 1 to 6 need school mathematics, Questions 15 and 16, and the derivative of the natural logarithm (N1), which Chapter 1 uses. Questions 1 to 5 are needed in Chapters 7 and 11. Questions 6 to 9 are needed from Chapter 8 to Chapter 10. Questions 10 and 11 are needed in Chapter 9. Questions 12 to 14 are needed in Chapter 12.
 
 ## Galois theory and groups
 

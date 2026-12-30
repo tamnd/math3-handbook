@@ -1,0 +1,12 @@
+key: bloom1970
+type: article
+authors: [Burton H. Bloom]
+title: Space/time trade-offs in hash coding with allowable errors
+journal: Communications of the ACM
+volume: 13
+number: 7
+year: 1970
+pages: 422-426
+doi: 10.1145/362686.362692
+open: false
+note: Proposes an array of bits in which each message sets several bits chosen by hashing, and trades a small rate of false positives for much less space than a table of the messages.

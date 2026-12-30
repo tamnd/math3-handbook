@@ -1,0 +1,13 @@
+key: hatami2012
+type: article
+authors: [Hamed Hatami]
+title: A structure theorem for Boolean functions with small total influences
+journal: Annals of Mathematics
+volume: 176
+number: 1
+year: 2012
+pages: 509-533
+doi: 10.4007/annals.2012.176.1.9
+arxiv: "1008.1021"
+note: Shows that a Boolean function with bounded total influence under a product measure is close to a pseudo-junta, which extends a theorem of Bourgain.
+open: true

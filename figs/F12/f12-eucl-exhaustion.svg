@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.98pt" height="101.45pt" viewBox="0 0 296.98 101.45">
-<!-- figure f12-eucl-exhaustion from figs/F12/f12-eucl-exhaustion.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-eucl-exhaustion", "source": "figs/F12/f12-eucl-exhaustion.py", "function": "draw", "labels": [], "sha256": "862949dbd98b9d5f391956bd18e0e9b1be5669f1d3f8531927654ccfbe366491", "alt": "Three copies of a circle side by side. In the first a square is inscribed, in the second an octagon and in the third a polygon of 16 sides, each tinted. The parts of the circle outside the polygon, which the next step cuts down, stay white, and they get smaller from left to right."}</metadata>
+<!-- figure f12-eucl-exhaustion from figs/F12/f12-eucl-exhaustion.py, function draw; fig:eucl-exhaustion -->
+<metadata id="m3-figure">{"name": "f12-eucl-exhaustion", "source": "figs/F12/f12-eucl-exhaustion.py", "function": "draw", "labels": ["fig:eucl-exhaustion"], "sha256": "862949dbd98b9d5f391956bd18e0e9b1be5669f1d3f8531927654ccfbe366491", "alt": "Three copies of a circle side by side. In the first a square is inscribed, in the second an octagon and in the third a polygon of 16 sides, each tinted. The parts of the circle outside the polygon, which the next step cuts down, stay white, and they get smaller from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
