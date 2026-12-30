@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.48pt" height="180.12pt" viewBox="0 0 181.48 180.12">
-<!-- figure d15-alll-clauses from figs/D15/d15-alll-clauses.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-alll-clauses", "source": "figs/D15/d15-alll-clauses.py", "function": "draw", "labels": [], "sha256": "b73d56da0c98be9fcd7e3e6672f6da76e667772883d21945632339d89777db86", "alt": "Eight dots on a circle, with the labels C1 at the top and C2 to C8 in the clockwise order. Each dot is joined to its two neighbours on the circle, so the edges form an octagon. Each edge carries, on the inner side, the shared variable: x3 between C1 and C2, x5 between C2 and C3, and so on up to x15 between C7 and C8, and x1 between C8 and C1."}</metadata>
+<!-- figure d15-alll-clauses from figs/D15/d15-alll-clauses.py, function draw; fig:alll-clauses -->
+<metadata id="m3-figure">{"name": "d15-alll-clauses", "source": "figs/D15/d15-alll-clauses.py", "function": "draw", "labels": ["fig:alll-clauses"], "sha256": "b73d56da0c98be9fcd7e3e6672f6da76e667772883d21945632339d89777db86", "alt": "Eight dots on a circle, with the labels C1 at the top and C2 to C8 in the clockwise order. Each dot is joined to its two neighbours on the circle, so the edges form an octagon. Each edge carries, on the inner side, the shared variable: x3 between C1 and C2, x5 between C2 and C3, and so on up to x15 between C7 and C8, and x1 between C8 and C1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

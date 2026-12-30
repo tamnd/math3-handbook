@@ -7921,6 +7921,16 @@ Words that need a choice:
 | data-independent family; data-dependent hashing | họ không phụ thuộc dữ liệu; phép băm phụ thuộc dữ liệu |
 | tuple (of indices); term by term; $95\%$ interval | bộ chỉ số; từng số hạng; khoảng tin cậy $95\%$ |
 | hollow point; shaded (bucket, sector) | chấm rỗng; được tô bóng |
+| clause (of a formula); satisfiable; record (of a run) | mệnh đề tuyển, as in D4; thỏa được; bản ghi |
+| code word; incompressible (string); injective encoding | từ mã; không nén được, as in F5; phép mã hóa đơn ánh |
+| call; root call; return (of a call); top level (of a procedure) | lần gọi; lần gọi gốc; lần trả về; mức ngoài cùng |
+| instance (of the local lemma); slack (in a condition) | thể hiện, as in the concept thể hiện cực biên; khoảng dư |
+| Shearer's numbers; Shearer's lemma; independence polynomial | các số của Shearer; bổ đề Shearer; đa thức độc lập |
+| sink; sink popping; pop; visible (cycle) | đỉnh hút; bóc đỉnh hút; lần bóc; đang hiện, as in Chapter 5 |
+| plain rejection sampling; exact sampling; history (of a run) | lấy mẫu loại bỏ thông thường; lấy mẫu chính xác; lịch sử |
+| square (a word $xx$); suffix; word without squares | bình phương; hậu tố; từ không chứa bình phương |
+| acyclic edge colouring; to uncolour (an edge); occupied (vertex) | cách tô màu cạnh không chu trình; xóa màu; bị chiếm |
+| ratio (of a geometric series) | công bội |
 
 Terms that the plan homes, by chapter:
 

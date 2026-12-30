@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.22pt" height="119.31pt" viewBox="0 0 297.22 119.31">
-<!-- figure d15-alll-fix from figs/D15/d15-alll-fix.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-alll-fix", "source": "figs/D15/d15-alll-fix.py", "function": "draw", "labels": [], "sha256": "33a228ccf429a3d0c99bf4322faabef39be32624e76f05d61082a97d718e70ae", "alt": "A row of eight clause names C1 to C8, each with the bit that Solve writes at its turn above it: 1 above C1 and C5, and 0 above the others. Below C1 hangs a chain of two calls, call 1 on C1 and below it call 2 on C2, joined by an edge with the bits 101. Below C5 hangs call 3 on C5 and below it call 4 on C5, also with the bits 101 on the edge. Each call has a small grey 0 below its label, the bit that it writes when it returns."}</metadata>
+<!-- figure d15-alll-fix from figs/D15/d15-alll-fix.py, function draw; fig:alll-fix -->
+<metadata id="m3-figure">{"name": "d15-alll-fix", "source": "figs/D15/d15-alll-fix.py", "function": "draw", "labels": ["fig:alll-fix"], "sha256": "33a228ccf429a3d0c99bf4322faabef39be32624e76f05d61082a97d718e70ae", "alt": "A row of eight clause names C1 to C8, each with the bit that Solve writes at its turn above it: 1 above C1 and C5, and 0 above the others. Below C1 hangs a chain of two calls, call 1 on C1 and below it call 2 on C2, joined by an edge with the bits 101. Below C5 hangs call 3 on C5 and below it call 4 on C5, also with the bits 101 on the edge. Each call has a small grey 0 below its label, the bit that it writes when it returns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
