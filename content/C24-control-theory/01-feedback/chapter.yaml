@@ -1,5 +1,5 @@
 title: "Feedback and the control problem"
 budget: 29
 concepts: [control-system, admissible-control, caratheodory-solution, endpoint-map, linearized-control-system, sampled-data-system, open-loop-control, state-feedback, closed-loop-system, integral-control, hurwitz-polynomial, hurwitz-matrix, routh-hurwitz-criterion]
-figures: [c24-fbck-broom, c24-fbck-needle, c24-fbck-loop, c24-fbck-integral, c24-fbck-roots]
+figures: [c24-fbck-broom, c24-fbck-needle, c24-fbck-loop, c24-fbck-integral, c24-fbck-roots, c24-fbck-bounded]
 sources: []
