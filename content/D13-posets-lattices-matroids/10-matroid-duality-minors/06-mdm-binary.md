@@ -8,7 +8,7 @@ The field $\mathbb{F}_2$ has the two elements $0$ and $1$, with $1 + 1 = 0$. A *
 
 Let $M$ be a matroid on $E$ with a base $B$. For $e \notin B$ we have the fundamental circuit $C(e, B)$ of @prop:mtd-fundamental. Dually, $E \setminus B$ is a base of $M^{*}$ by part 2 of @thm:mdm-dual. So each $b \in B$ has a fundamental circuit in $M^{*}$ with respect to $E \setminus B$. We write $C^{*}(b, B)$ for it and call it the *fundamental cocircuit* of $b$. It is a cocircuit of $M$, and $C^{*}(b, B) \cap B = \{b\}$.
 
-::: lemma lem:mdm-fundamental-pair (Fundamental circuits and cocircuits) {lean="none: Mathlib has `Matroid.fundCircuit` but no fundamental cocircuits at commit fc4f59e577f; planned for Math3/D13/Ch10Duality.lean, which is not written yet"}
+::: lemma lem:mdm-fundamental-pair (Fundamental circuits and cocircuits) {lean="none: Mathlib has `Matroid.fundCircuit` and `Matroid.fundCocircuit` but not this statement at commit fc4f59e577f; planned for Math3/D13/Ch10Duality.lean, which is not written yet"}
 Let $B$ be a base of $M$, let $b \in B$ and let $e \notin B$. Then $e \in C^{*}(b, B)$ exactly when $b \in C(e, B)$.
 :::
 

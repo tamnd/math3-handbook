@@ -9879,6 +9879,49 @@
     vi: giả thuyết Jacobi
   home: A18/01-weyl-algebra/08-weya-dixmier
   prerequisites: [jacobian-determinant, polynomial-ring]
+- id: ore-condition
+  term:
+    en: Ore condition
+    vi: điều kiện Ore
+  forms:
+    en: [left Ore condition, right Ore condition, condition of Ore]
+    vi: [điều kiện Ore trái, điều kiện Ore phải]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [multiplicative-set, ring]
+- id: left-denominator-set
+  term:
+    en: left denominator set
+    vi: tập mẫu số trái
+  forms:
+    en: [left denominator sets, denominator set, denominator sets]
+    vi: [tập mẫu số]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [ore-condition, multiplicative-set]
+- id: ring-of-left-fractions
+  term:
+    en: ring of left fractions
+    vi: vành các thương trái
+  forms:
+    en: [rings of left fractions]
+  home: A18/02-rings-of-fractions/02-oreq-localization
+  prerequisites: [left-denominator-set, ring-of-fractions]
+- id: ore-domain
+  term:
+    en: Ore domain
+    vi: miền Ore
+  forms:
+    en: [Ore domains, left Ore domain, left Ore domains, right Ore domain, right Ore domains]
+    vi: [miền Ore trái, miền Ore phải]
+  home: A18/02-rings-of-fractions/04-oreq-ore-domains
+  prerequisites: [ore-condition, domain]
+- id: division-ring-of-fractions
+  term:
+    en: division ring of fractions
+    vi: vành chia các thương
+  forms:
+    en: [division rings of fractions, left division ring of fractions, division ring of left fractions]
+  home: A18/02-rings-of-fractions/04-oreq-ore-domains
+  prerequisites: [ore-domain, division-ring, field-of-fractions]
 # A20 Kac-Moody Algebras, Chapter 1: generalized Cartan matrices.
 # generalized-cartan-matrix generalizes cartan-matrix (A9): each Cartan matrix of A9, transposed, is a generalized Cartan matrix of finite type.
 - id: generalized-cartan-matrix
