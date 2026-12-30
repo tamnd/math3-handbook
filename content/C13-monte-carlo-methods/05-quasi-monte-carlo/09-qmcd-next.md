@@ -40,7 +40,7 @@ The shifted lattice beats Monte Carlo by a factor of $33$, $29$ and $19$ in the 
 
 ## What comes next
 
-So far we have integrated against laws that we can sample directly. Chapter 6 turns to laws that we know only up to a constant, such as a posterior law in statistics. There we build a Markov chain whose long-run law is the target $\pi$ and average along its path, and the questions return: how fast the averages converge, and how to estimate their error from one run.
+So far we have integrated against laws that we can sample directly. Chapter 6 turns to laws that we know only up to a constant, such as a posterior law in statistics. There we build a Markov chain whose long-run law is the target $\pi$, and average along its path. The questions return: how fast the averages converge, and how to estimate their error from one run.
 
 ::: check chk:qmcd-next
 

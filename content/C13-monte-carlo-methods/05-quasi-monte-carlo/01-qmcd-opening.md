@@ -6,7 +6,7 @@ The crude Monte Carlo estimator of Chapter 1 has the root mean square error $\si
 
 ## Three sets of 256 points
 
-@fig:qmcd-opening shows three sets of 256 points: independent uniform points drawn with the seed $(2026, 51)$, the grid of the centres $((i + \frac{1}{2})/16, (j + \frac{1}{2})/16)$, and the first 256 Halton points of @sec:qmcd-halton. A function of $x_1$ alone sees only 16 of the grid points, while the 256 Halton values of $x_1$ are all different. The star discrepancy $D^*_n$ of @sec:qmcd-discrepancy measures the evenness with one number; the program gives $D^*_{256} = 0.0736$ for the random points, $0.0615$ for the grid and $0.0188$ for the Halton points.
+@fig:qmcd-opening shows three sets of 256 points: independent uniform points drawn with the seed $(2026, 51)$, the grid of the centres $((i + \frac{1}{2})/16, (j + \frac{1}{2})/16)$, and the first 256 Halton points of @sec:qmcd-halton. A function that depends only on $x_1$ sees only 16 of the grid points, while the 256 Halton values of $x_1$ are all different. The star discrepancy $D^*_n$ of @sec:qmcd-discrepancy measures the evenness with one number; the program gives $D^*_{256} = 0.0736$ for the random points, $0.0615$ for the grid and $0.0188$ for the Halton points.
 
 ## Errors in 2, 5 and 10 dimensions
 
@@ -33,7 +33,7 @@ The Halton rule takes the first $n$ Halton points in the first $d$ prime bases. 
 | 10 | $2^{10}$ | $3.42 \cdot 10^{-2}$ | $-9.87 \cdot 10^{-2}$ ($k = 2$) | $-5.06 \cdot 10^{-2}$ |
 | 10 | $2^{20}$ | $1.07 \cdot 10^{-3}$ | $-2.57 \cdot 10^{-2}$ ($k = 4$) | $-1.15 \cdot 10^{-4}$ |
 
-In two dimensions the grid wins, since its error has the order $k^{-2} = n^{-1}$. In five and ten dimensions it has few points on each axis, and it loses to Monte Carlo at $n = 2^{20}$. From $n = 2^{10}$ to $n = 2^{20}$ the Halton error falls by a factor of about 690, 510 and 440 for $d = 2$, 5 and 10, not far from the factor $1024$ of a rate $n^{-1}$, while the Monte Carlo error falls by the factor 32. But at $n = 2^{10}$ in $d = 10$ the Halton rule is no better than Monte Carlo: its advantage needs enough points.
+In two dimensions the grid wins, since its error has the order $k^{-2} = n^{-1}$. In five and ten dimensions it has few points on each axis, and it loses to Monte Carlo at $n = 2^{20}$. From $n = 2^{10}$ to $n = 2^{20}$ the Halton error falls by a factor of about 690, 510 and 440 for $d = 2$, 5 and 10. This is not far from the factor $1024$ of a rate $n^{-1}$, while the Monte Carlo error falls by the factor 32. But at $n = 2^{10}$ in $d = 10$ the Halton rule is no better than Monte Carlo: its advantage needs enough points.
 
 ## The plan of the chapter
 

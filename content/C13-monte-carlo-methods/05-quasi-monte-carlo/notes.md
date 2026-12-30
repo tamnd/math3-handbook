@@ -12,7 +12,7 @@ J. H. Halton built his sequences in coprime bases in 1960 [@halton1960]. N. M. K
 
 ## Where it goes
 
-Chapter 6 leaves the cube: it samples laws that we know only up to a constant, by Markov chains. The planned volume on uncertainty quantification needs the randomly shifted lattice rules of @sec:qmcd-randomized for elliptic equations whose coefficient depends on countably many uniform parameters: Kuo, Schwab and Sloan bound their error with a constant that does not depend on the number of parameters [@kuo2012], and a multilevel version lowers the cost [@kuo2015].
+Chapter 6 leaves the cube: it samples laws that we know only up to a constant, by Markov chains. The planned volume on uncertainty quantification needs the randomly shifted lattice rules of @sec:qmcd-randomized for elliptic equations whose coefficient depends on countably many uniform parameters. Kuo, Schwab and Sloan bound their error with a constant that does not depend on the number of parameters [@kuo2012], and a multilevel version lowers the cost [@kuo2015].
 
 ## Other books
 

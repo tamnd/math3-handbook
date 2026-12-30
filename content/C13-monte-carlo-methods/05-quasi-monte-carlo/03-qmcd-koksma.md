@@ -34,15 +34,7 @@ Let $f$ have continuous derivatives $\partial^u f$ on $[0, 1]^d$ for all $u \sub
 $$ V_{\mathrm{HK}}(f) = \sum_{\emptyset \ne u \subseteq \{1, \dots, d\}} \int_{[0, 1]^{\lvert u \rvert}} \lvert \partial^u f(x_u; 1) \rvert \, dx_u . $$
 :::
 
-For general $f$ the definition uses the variation of Vitali on each face with the anchor $1$. It is a supremum over grids of sums of alternating sums of $f$ at the corners of the cells. For $f$ as above the two definitions agree [@dick2013, Section 3.5]. Before the general identity, here is the smallest case. Take $d = 2$, $f(x) = x_1 x_2$ with $\theta = 1/4$, and the four points
-
-$$ (0, 0), \quad (1/2, 1/3), \quad (1/4, 2/3), \quad (3/4, 1/9) . $$
-
-The rule gives $Q_4(f) = \frac{1}{4}(0 + \frac{1}{6} + \frac{1}{6} + \frac{1}{12}) = \frac{5}{48}$, so the error is $-\frac{7}{48}$. The derivatives $\partial_1 f(x_1, 1) = 1$, $\partial_2 f(1, x_2) = 1$ and $\partial_{12} f = 1$ are constant, so $V_{\mathrm{HK}}(f) = 3$. Now integrate the local discrepancy over the two edges and the square:
-
-$$ I_1 = \int_0^1 \delta(x_1, 1) \, dx_1 = \frac{1}{8}, \qquad I_2 = \int_0^1 \delta(1, x_2) \, dx_2 = \frac{2}{9}, \qquad I_{12} = \int_{[0,1]^2} \delta = \frac{29}{144} . $$
-
-For example $I_1 = \frac{1}{4} \sum_i (1 - x_{i1}) - \frac{1}{2}$, since the point $x_i$ lies in $[0, a_1) \times [0, 1)$ for $a_1 > x_{i1}$. Then $-I_1 - I_2 + I_{12} = \frac{-18 - 32 + 29}{144} = -\frac{7}{48}$, the error. The **Koksma-Hlawka inequality** below says that this is no accident.
+For general $f$ the definition uses the variation of Vitali on each face with the anchor $1$. It is a supremum over grids of sums of alternating sums of $f$ at the corners of the cells. For $f$ as above the two definitions agree [@dick2013, Section 3.5]. The **Koksma-Hlawka inequality** below writes the error as a sum of integrals of the local discrepancy against these derivatives, over the faces of the cube.
 
 ::: theorem thm:qmcd-koksma-hlawka (Koksma-Hlawka inequality) {lean="none: not in Mathlib"}
 Let $f$ have continuous derivatives $\partial^u f$ on $[0, 1]^d$ for all $u \subseteq \{1, \dots, d\}$, and let $x_0, \dots, x_{n-1} \in [0, 1)^d$. Then the error is
@@ -68,7 +60,7 @@ $$ Q_n(f) - \pi(f) = \sum_{u \ne \emptyset} (-1)^{\lvert u \rvert} \int_{[0,1]^{
 *Step 3.* The bracket is $\delta(x_u; 1)$ except that it uses $\le$ where $\delta$ uses $<$; for $j \notin u$ the condition $x_{ij} < 1$ always holds. The two differ only where $x_j = x_{ij}$ for some $i$ and some $j \in u$, a finite union of hyperplanes, which has measure zero. This proves the identity. Last, $\lvert \delta(x_u; 1) \rvert \le D^*_n$, so the absolute value of the term of $u$ is at most $D^*_n \int \lvert \partial^u f(x_u; 1) \rvert \, dx_u$, and the sum over $u$ gives $V_{\mathrm{HK}}(f) D^*_n$.
 :::
 
-The inequality holds for every $f$ of bounded variation in the sense of Hardy and Krause, with the general definition. This is due to Hlawka [@hlawka1961], and the volume does not prove it [@dick2013, Section 3.5, (3.15)]. For the four points above, the program finds $D^*_4 = 0.5$, so the bound is $3 D^*_4 = 1.5$ against the error $7/48 = 0.145833$.
+The inequality holds for every $f$ of bounded variation in the sense of Hardy and Krause, with the general definition. This is due to Hlawka [@hlawka1961], and the volume does not prove it [@dick2013, Section 3.5, (3.15)].
 
 ::: check chk:qmcd-koksma
 

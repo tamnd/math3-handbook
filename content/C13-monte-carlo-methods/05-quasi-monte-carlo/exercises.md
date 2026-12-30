@@ -46,10 +46,6 @@ Show that the van der Corput sequence in base $b$ is a $(0, 1)$-sequence in base
 Let $L^\perp$ be the dual lattice of the rank-1 lattice rule with $n$ points and generating vector $z$. Show that $L^\perp$ is a subgroup of $\mathbb{Z}^d$ that contains $n \mathbb{Z}^d$. Show that $L^\perp$ has exactly $n^{d-1}$ points in $\{0, \dots, n - 1\}^d$ when $\gcd(z_1, n) = 1$.
 :::
 
-::: exercise exr:qmcd-trig-polynomial {level=2}
-Take the rule of @exr:qmcd-fibonacci-13 and $f(x) = 1 + \cos(2 \pi (5 x_1 + x_2))$. Show that $Q_{13}(f) = 2$, while $\pi(f) = 1$. Show that the rule is exact for every trigonometric polynomial $\sum_h \hat{f}(h) e^{2 \pi i h \cdot x}$ whose frequencies satisfy $\max(1, \lvert h_1 \rvert) \max(1, \lvert h_2 \rvert) < 5$.
-:::
-
 ::: exercise exr:qmcd-shift-structure {level=2}
 Let $P$ be a rank-1 lattice and $\Delta \in [0, 1)^d$.
 

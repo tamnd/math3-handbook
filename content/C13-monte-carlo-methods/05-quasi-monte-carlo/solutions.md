@@ -131,12 +131,6 @@ Since $0 \le \varphi_b(l) < 1$, the point $\varphi_b(i)$ lies in $[c_r b^{-m}, (
 If $h \cdot z \equiv 0$ and $h' \cdot z \equiv 0$, then $(h - h') \cdot z \equiv 0$, and $0 \in L^\perp$. So $L^\perp$ is a subgroup. For $g \in \mathbb{Z}^d$, $(n g) \cdot z = n (g \cdot z) \equiv 0$, so $n \mathbb{Z}^d \subseteq L^\perp$. Now fix $h_2, \dots, h_d$ in $\{0, \dots, n - 1\}$. The condition is $h_1 z_1 \equiv -(h_2 z_2 + \dots + h_d z_d) \pmod{n}$. Since $z_1$ has an inverse modulo $n$, it has exactly one solution $h_1 \in \{0, \dots, n - 1\}$. So there are $n^{d-1}$ points.
 :::
 
-::: solution exr:qmcd-trig-polynomial
-With $h = (5, 1)$, $f(x) = 1 + \frac{1}{2} e^{2 \pi i h \cdot x} + \frac{1}{2} e^{-2 \pi i h \cdot x}$. So $\hat{f}(0) = 1$ and $\hat{f}(\pm h) = \frac{1}{2}$. Since $h \cdot z = 5 + 8 = 13$, both $\pm h$ lie in $L^\perp$, and @prop:qmcd-lattice-error gives the error $\frac{1}{2} + \frac{1}{2} = 1$. So $Q_{13}(f) = 2$ and $\pi(f) = \hat{f}(0) = 1$. Directly: $5 x_{k1} + x_{k2} \equiv 13k/13 = k$ modulo 1, so $f(x_k) = 1 + \cos(2 \pi k) = 2$ at every point.
-
-For a trigonometric polynomial with frequencies $h$ of product $\max(1, \lvert h_1 \rvert) \max(1, \lvert h_2 \rvert) < 5$, no nonzero frequency lies in $L^\perp$, by @exr:qmcd-fibonacci-13. So the sum in @prop:qmcd-lattice-error is empty, and the rule is exact.
-:::
-
 ::: solution exr:qmcd-shift-structure
 1. The torus $[0, 1)^d$ is a group under addition modulo 1. Since $\{kz/n\} + \{k'z/n\} = \{(k + k')z/n\}$ modulo 1, and $(k + k')$ can be taken modulo $n$, $P$ is a subgroup with $n$ elements. $P + \Delta$ is the set $\{p + \Delta : p \in P\}$ modulo 1, a coset of $P$.
 2. The series $\sum_h \hat{f}(h) e^{2 \pi i h \cdot y}$ has period 1 in each coordinate and equals $f$ on $[0, 1]^d$. So $g(x) = f(\{x + \Delta\})$ equals $\sum_h \hat{f}(h) e^{2 \pi i h \cdot \Delta} e^{2 \pi i h \cdot x}$, with $\hat{g}(h) = \hat{f}(h) e^{2 \pi i h \cdot \Delta}$ and $\sum_h \lvert \hat{g}(h) \rvert < \infty$. Also $\pi(g) = \hat{g}(0) = \hat{f}(0) = \pi(f)$. @prop:qmcd-lattice-error, applied to $g$, gives the error $\sum_{h \in L^\perp \setminus \{0\}} \hat{f}(h) e^{2 \pi i h \cdot \Delta}$.

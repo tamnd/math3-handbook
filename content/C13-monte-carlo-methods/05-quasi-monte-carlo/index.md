@@ -2,7 +2,7 @@
 title: Quasi-Monte Carlo and discrepancy
 ---
 
-Random points form clumps and leave holes, and their error falls only like $n^{-1/2}$. This chapter replaces them by points that fill the unit cube evenly, bounds the error by the discrepancy of the points times a variation of the integrand, builds Halton points, Sobol' nets and lattice rules, proves Roth's lower bound, and randomizes the points so that a confidence interval comes back.
+Random points form clumps and leave holes, and their error falls only like $n^{-1/2}$. This chapter replaces them by points that fill the unit cube evenly, and bounds the error by the discrepancy of the points times a variation of the integrand. It builds Halton points, Sobol' nets and lattice rules, proves Roth's lower bound, and randomizes the points so that a confidence interval comes back.
 
 ::: figure fig:qmcd-opening {fig=c13-qmcd-opening width=0.95}
 Three sets of 256 points in the unit square. Left: independent uniform points, with clumps and holes. Middle: the $16 \times 16$ grid of centres, which has only 16 distinct values in each coordinate. Right: the first 256 Halton points in the bases 2 and 3.
