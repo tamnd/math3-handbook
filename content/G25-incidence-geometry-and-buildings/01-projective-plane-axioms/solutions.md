@@ -68,7 +68,7 @@ The lines are $\{1, 2, 3, 4\}$, $\{1, 5\}$, $\{2, 5\}$, $\{3, 5\}$, $\{4, 5\}$. 
 :::
 
 ::: solution exr:plax-ngon
-The incidence graph is a cycle with $2n$ vertices: point $0$, line $\{0, 1\}$, point $1$, and so on. So the girth is $2n$ and the diameter is $n$. For $n = 3$ they are $3$ and $6$. The proposition asks for at least three points on each line, and here each line has two. The triangle does not satisfy P3.
+The incidence graph is a cycle with $2n$ vertices: point $0$, line $\{0, 1\}$, point $1$, and so on. So the girth is $2n$ and the diameter is $n$. For $n = 3$ the diameter is $3$ and the girth is $6$. The proposition asks for at least three points on each line, and here each line has two. The triangle does not satisfy P3.
 :::
 
 ::: solution exr:plax-fano-elations

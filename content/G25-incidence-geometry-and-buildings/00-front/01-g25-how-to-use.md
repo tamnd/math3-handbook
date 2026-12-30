@@ -95,7 +95,7 @@ An axiom has a name in letters: P1 to P3 for planes, V1 to V3 for spaces, WD1 to
 
 ## The four parts
 
-Part I, Chapters 1 to 4, is about planes and spaces. Chapter 1 works with the axioms of a plane and nothing else: it bounds the number of lines, builds planes without any theorem, and studies maps with an axis and a centre. Chapter 2 finds a division ring in each Desarguesian plane. Chapter 3 proves the theorem of Veblen and Young: each projective space of dimension at least three comes from a vector space. Chapter 4 proves the fundamental theorem, which finds all maps that keep lines.
+Part I, Chapters 1 to 4, is about planes and spaces. Chapter 1 works with the axioms of a plane and nothing else: it bounds the number of lines, builds planes in which the theorem of Desargues fails, and studies maps with an axis and a centre. Chapter 2 finds a division ring in each Desarguesian plane. Chapter 3 proves the theorem of Veblen and Young: each projective space of dimension at least three comes from a vector space. Chapter 4 proves the fundamental theorem, which finds all maps that keep lines.
 
 Part II, Chapters 5 and 6, is about finite and strange planes. Chapter 5 proves the theorem of Bruck and Ryser and Segre's theorem on ovals, and it tells how the plane of order 10 was excluded. Chapter 6 gives coordinates to every plane, and it builds planes that are not Desarguesian.
 

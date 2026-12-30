@@ -40,7 +40,7 @@ Let $\mathbb{F}_4 = \{0, 1, \omega, \omega^2\}$ with $\omega^2 = \omega + 1$. Sq
 The same plane has involutions of the first kind. The order $4$ is even, so they are elations. An example is $[x : y : z] \mapsto [y : x : z]$. Its axis is the line $x = y$, and its centre is $[1 : 1 : 0]$, which lies on the axis. Over $\mathbb{F}_5$ the same formula gives a homology with the axis $x = y$ and the centre $[1 : -1 : 0]$.
 :::
 
-Part 1 of the theorem is false for other orders. The next questions contain an example.
+Part 1 of the theorem can fail for collineations whose order is not $2$. The next questions contain an example.
 
 ::: check chk:plax-involutions
 1. In the Fano plane with the lines $L_i = \{i, i + 1, i + 3\}$ the map $i \mapsto 2i$ is a collineation. Find its order, its fixed points and its fixed lines. Which claim of @thm:plax-involution fails for it?

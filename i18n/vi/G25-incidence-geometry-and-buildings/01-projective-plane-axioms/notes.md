@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G25-incidence-geometry-and-buildings/01-projective-plane-axioms/notes.md
-source_hash: "944ac7b6"
+source_hash: "ff429551"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,4 +22,4 @@ Trong Mathlib [@mathlib2026], tệp `Mathlib/Combinatorics/Configuration.lean` x
 
 ## Các sách khác
 
-Cuốn của Hughes và Piper [@hughespiper1973] là giáo trình chuẩn về mặt phẳng xạ ảnh. Cuốn sách trình bày kỹ các mặt phẳng tự do, các mặt phẳng con và các phép cộng tuyến. Dembowski [@dembowski1968] gom lại những gì đã được biết về các hình học hữu hạn vào năm 1968, cùng với các nguồn. Tập bài giảng của Cameron [@cameronpps] đi nhanh từ các mặt phẳng tới các không gian xạ ảnh và các không gian cực, và tập bài giảng của Moorhouse [@moorhouse2007] có nhiều ví dụ về các mặt phẳng cấp nhỏ. Cả hai đều được đọc miễn phí.
+Cuốn của Hughes và Piper [@hughespiper1973] là giáo trình chuẩn về mặt phẳng xạ ảnh. Cuốn sách trình bày kỹ các mặt phẳng tự do, các mặt phẳng con và các phép cộng tuyến. Dembowski [@dembowski1968] gom lại những gì đã được biết về các hình học hữu hạn vào năm 1968, cùng với các nguồn. Tập bài giảng của Cameron [@cameronpps] đi nhanh từ các mặt phẳng tới các không gian xạ ảnh và các không gian cực, và tập bài giảng của Moorhouse [@moorhouse2007] có nhiều ví dụ về các mặt phẳng cấp nhỏ. Cả hai đều có thể đọc miễn phí.

@@ -1,14 +1,14 @@
 ---
 title: "Trục và tâm"
 source: content/G25-incidence-geometry-and-buildings/01-projective-plane-axioms/07-plax-central.md
-source_hash: "11d93c3f"
+source_hash: "e542b736"
 translator: agent
 reviewed_by: ""
 ---
 
-Một phép tịnh tiến của mặt phẳng afin cố định mỗi điểm ở vô cực. Nó cũng cố định mỗi đường thẳng theo hướng của chính nó. Vậy nó cố định mọi điểm của một đường thẳng, và mọi đường thẳng qua một điểm. Một phép co giãn với tâm $0$ cũng cố định mỗi điểm ở vô cực, và mỗi đường thẳng qua $0$. Mục này cho thấy hai tính chất đó luôn đi cùng nhau.
+Một phép tịnh tiến của mặt phẳng afin cố định mỗi điểm ở vô cực. Nó cũng cố định mỗi đường thẳng song song với hướng tịnh tiến. Vậy nó cố định mọi điểm của một đường thẳng, và mọi đường thẳng qua một điểm. Một phép co giãn với tâm $0$ cũng cố định mỗi điểm ở vô cực, và mỗi đường thẳng qua $0$. Mục này cho thấy hai tính chất đó luôn đi cùng nhau.
 
-Cho $\alpha \ne 1$ là một phép cộng tuyến của một mặt phẳng xạ ảnh. Một trục của $\alpha$ là một đường thẳng mà mọi điểm của nó đều được $\alpha$ cố định. Một tâm của $\alpha$ là một điểm sao cho mọi đường thẳng qua nó đều được cố định. Một đường thẳng được cố định thì được biến lên chính nó, nhưng các điểm của nó có thể di chuyển. Ta thường dùng điều sau: đường thẳng qua hai điểm bất động khác nhau được cố định, và điểm chung của hai đường thẳng khác nhau được cố định cũng vậy.
+Cho $\alpha \ne 1$ là một phép cộng tuyến của một mặt phẳng xạ ảnh. Một trục của $\alpha$ là một đường thẳng mà mọi điểm của nó đều được $\alpha$ cố định. Một tâm của $\alpha$ là một điểm sao cho mọi đường thẳng qua nó đều được cố định. Một đường thẳng được cố định thì được biến lên chính nó, nhưng các điểm của nó có thể di chuyển. Ta thường dùng điều sau: đường thẳng qua hai điểm bất động khác nhau được cố định, và giao điểm của hai đường thẳng được cố định khác nhau là một điểm bất động.
 
 ::: theorem thm:plax-axis-centre (Trục và tâm) {lean="none: thư viện này chưa phát biểu nó"}
 Cho $\alpha \ne 1$ là một phép cộng tuyến của một mặt phẳng xạ ảnh. Khi đó $\alpha$ có một trục khi và chỉ khi nó có một tâm. Trong trường hợp này, trục $l$ và tâm $C$ là duy nhất. Mỗi điểm bất động là $C$ hoặc nằm trên $l$, và mỗi đường thẳng được cố định là $l$ hoặc đi qua $C$.
@@ -26,11 +26,11 @@ Giả sử $\alpha$ không có điểm bất động nào ngoài $l$. Cho $P$ l�
 *Tính duy nhất.* Cho $l'$ là một trục với $l' \ne l$. Nó có ít nhất ba điểm. Một điểm nằm trên $l$, và các điểm khác là các điểm bất động ngoài $l$. Nhưng có nhiều nhất một điểm như vậy, và đây là một mâu thuẫn. Theo đối ngẫu, tâm là duy nhất.
 :::
 
-::: definition def:plax-central (Phép cộng tuyến có tâm, phép elation, phép vị tự xạ ảnh) {lean="none: Mathlib không có phép cộng tuyến có tâm của một mặt phẳng; liên kết đợi Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
+::: definition def:plax-central (Phép cộng tuyến có tâm, phép elation, phép vị tự xạ ảnh) {lean="none: Mathlib không có phép cộng tuyến có tâm của một mặt phẳng; liên kết với Lean còn chờ tệp Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Một **phép cộng tuyến có tâm** là một phép cộng tuyến $\alpha \ne 1$ với một trục $l$ và một tâm $C$. Nó là một **phép elation** nếu $C$ nằm trên $l$, và là một **phép vị tự xạ ảnh** nếu $C$ không nằm trên $l$.
 :::
 
-Phép đồng nhất không phải là phép elation cũng không phải là phép vị tự xạ ảnh. Ta nói rõ điều này mỗi khi một nhóm cần đến nó. Trong tiếng Anh, phép vị tự xạ ảnh được gọi là homology. Từ này có một nghĩa khác trong tôpô, là đồng điều, và hai nghĩa đó không liên quan gì tới nhau.
+Phép đồng nhất không phải là phép elation cũng không phải là phép vị tự xạ ảnh. Ta nói rõ điều này mỗi khi cần thêm phép đồng nhất để có một nhóm. Trong tiếng Anh, phép vị tự xạ ảnh được gọi là homology. Từ này có một nghĩa khác trong tôpô, là đồng điều, và hai nghĩa đó không liên quan gì tới nhau.
 
 ::: example ex:plax-elation-three (Các phép elation và phép vị tự xạ ảnh trên $\mathbb{F}_3$)
 Cho $\alpha$ là ánh xạ $[x : y : z] \mapsto [x + z : y : z]$ của $\mathbf{P}^2(\mathbb{F}_3)$. Nó cố định mỗi điểm có $z = 0$, nên đường thẳng $z = 0$ là trục của nó. Một đường thẳng $by + cz = 0$ qua $[1 : 0 : 0]$ được biến thành chính nó, vì $y$ và $z$ không đổi. Vậy $[1 : 0 : 0]$ là tâm. Tâm nằm trên trục, nên $\alpha$ là một phép elation. Các lũy thừa của nó là $\alpha^2 \colon [x : y : z] \mapsto [x + 2z : y : z]$ và $\alpha^3 = 1$.
@@ -41,20 +41,20 @@ Các ánh xạ $[x : y : z] \mapsto [x + sz : y + tz : z]$ với $s, t \in \math
 :::
 
 ::: example ex:plax-moulton-elations (Các phép tịnh tiến của mặt phẳng Moulton)
-Với $s \in \mathbb{R}$, $s \ne 0$, ánh xạ $(x, y) \mapsto (x + s, y)$ biến mỗi đường thẳng của mặt phẳng Moulton lên một đường thẳng có cùng hệ số góc. Một đường gãy với điểm gãy $(a, 0)$ được biến thành đường gãy với điểm gãy $(a + s, 0)$. Vậy ánh xạ này mở rộng được lên mặt phẳng mở rộng, và nó cố định mỗi điểm ở vô cực. Các đường thẳng nằm ngang được cố định. Vậy đây là một phép elation. Trục của nó là đường thẳng ở vô cực, và tâm của nó là điểm ở vô cực của các đường thẳng nằm ngang. Ánh xạ $(x, y) \mapsto (x, y + s)$ không phải là một phép cộng tuyến, vì nó đưa điểm gãy của một đường gãy ra khỏi trục $x$.
+Với $s \in \mathbb{R}$, $s \ne 0$, ánh xạ $(x, y) \mapsto (x + s, y)$ biến mỗi đường thẳng của mặt phẳng Moulton lên một đường thẳng có cùng hệ số góc. Một đường gãy với điểm gãy $(a, 0)$ được biến thành đường gãy với điểm gãy $(a + s, 0)$. Vậy ánh xạ này mở rộng thành một phép cộng tuyến của mặt phẳng mở rộng, và nó cố định mỗi điểm ở vô cực. Các đường thẳng nằm ngang được cố định. Vậy đây là một phép elation. Trục của nó là đường thẳng ở vô cực, và tâm của nó là điểm ở vô cực của các đường thẳng nằm ngang. Ánh xạ $(x, y) \mapsto (x, y + s)$ không phải là một phép cộng tuyến, vì nó đưa điểm gãy của một đường gãy ra khỏi trục $x$.
 :::
 
 ## Một ảnh là đủ
 
 ::: proposition prop:plax-determined (Một phép cộng tuyến có tâm được xác định bởi một ảnh) {lean="none: thư viện này chưa phát biểu nó"}
-Cho $l$ là một đường thẳng, $C$ là một điểm, và $P$ là một điểm với $P \ne C$ không nằm trên $l$. Cho $P'$ là một điểm trên $CP$ với $P' \ne C$ không nằm trên $l$. Khi đó có nhiều nhất một phép cộng tuyến $\alpha$ cố định mỗi điểm của $l$ và mỗi đường thẳng qua $C$ và có $\alpha(P) = P'$. Với mỗi điểm $Q$ không nằm trên $l$ và không nằm trên $CP$,
+Cho $l$ là một đường thẳng, $C$ là một điểm, và $P \ne C$ là một điểm không nằm trên $l$. Cho $P' \ne C$ là một điểm trên $CP$ không nằm trên $l$. Khi đó có nhiều nhất một phép cộng tuyến $\alpha$ cố định mỗi điểm của $l$ và mỗi đường thẳng qua $C$ và có $\alpha(P) = P'$. Với mỗi điểm $Q$ không nằm trên $l$ và không nằm trên $CP$,
 $$ \alpha(Q) = CQ \cap P'X \qquad \text{với } X = PQ \cap l . $$ {#eq:plax-image}
 :::
 
 ::: proof
 Điểm $Q$ nằm trên đường thẳng $PX$, và $\alpha$ biến đường thẳng này thành $P'X$, vì $X$ bất động. Đường thẳng $CQ$ được cố định. Vậy $\alpha(Q)$ nằm trên $CQ$ và trên $P'X$. Hai đường thẳng này khác nhau: $C$ và $P'$ là hai điểm khác nhau của $CP$, nên một đường thẳng chứa cả hai là $CP$, và $Q$ không nằm trên $CP$. Điều này chứng minh @eq:plax-image.
 
-Vậy $\alpha$ được biết tại mọi điểm ngoài $CP$ và tại các điểm của $l$. Điểm $C$ bất động, vì nó là điểm chung của hai đường thẳng được cố định. Cho $R$ là một điểm trên $CP$ không phải là $C$ và không nằm trên $l$. Lấy $Q$ như trên, và cho $Q' = \alpha(Q)$. Khi đó @eq:plax-image với $Q, Q'$ thay cho $P, P'$ cho $\alpha(R)$, vì $R$ không nằm trên $CQ$. Vậy $\alpha$ được xác định.
+Vậy $\alpha$ được xác định tại mọi điểm ngoài $CP$ và tại các điểm của $l$. Điểm $C$ bất động, vì nó là điểm chung của hai đường thẳng được cố định. Cho $R$ là một điểm trên $CP$ không phải là $C$ và không nằm trên $l$. Lấy $Q$ như trên, và cho $Q' = \alpha(Q)$. Khi đó @eq:plax-image với $Q, Q'$ thay cho $P, P'$ cho $\alpha(R)$, vì $R$ không nằm trên $CQ$. Vậy $\alpha$ được xác định.
 :::
 
 @fig:plax-elation cho thấy phép dựng. Bạn luôn có thể vẽ $Q'$ từ $C$, $l$, $P$ và $P'$. Nhưng ánh xạ mà bạn được không nhất thiết là một phép cộng tuyến. Nếu nó là một phép cộng tuyến với mỗi cách chọn $C$, $l$, $P$ và $P'$, thì mặt phẳng là mặt phẳng Desargues, và điều ngược lại cũng đúng. Chương 2 chứng minh điều này.
@@ -81,7 +81,7 @@ Nếu $\alpha$ và $\beta$ có tâm $C$, thì $\alpha \beta$ cố định mỗi 
 
 Cho $\alpha, \alpha'$ là hai phần tử của $E_C$ khác $1$. Theo giả thiết, có một phép elation $\beta \in E$ với một tâm $D \ne C$. Khi đó $\alpha \beta$ không thuộc $E_C$, vì nếu không thì $\beta$ cũng thuộc $E_C$. Vậy $\alpha \beta$ là một phép elation với một tâm khác $C$, và $\alpha'$ giao hoán với $\alpha \beta$ và với $\beta$. Vậy nó giao hoán với $\alpha = (\alpha \beta) \beta^{-1}$. Điều này cho thấy $E$ là nhóm abel.
 
-*Phần 2, các cấp.* Giả sử một phần tử nào đó của $E$ trừ $1$ có cấp hữu hạn. Một lũy thừa của nó có cấp là một số nguyên tố $p$. Gọi lũy thừa này là $\alpha$ và cho $C$ là tâm của nó. Cho $\beta \in E$ có một tâm $D \ne C$. Tích $\alpha \beta$ không thuộc $E_C$ và không thuộc $E_D$, nên nó là một phép elation với một tâm thứ ba $G$. Vì $E$ là nhóm abel,
+*Phần 2, các cấp.* Giả sử một phần tử nào đó khác $1$ của $E$ có cấp hữu hạn. Một lũy thừa của nó có cấp là một số nguyên tố $p$. Gọi lũy thừa này là $\alpha$ và cho $C$ là tâm của nó. Cho $\beta \in E$ có một tâm $D \ne C$. Tích $\alpha \beta$ không thuộc $E_C$ và không thuộc $E_D$, nên nó là một phép elation với một tâm thứ ba $G$. Vì $E$ là nhóm abel,
 $$ (\alpha \beta)^p = \alpha^p \beta^p = \beta^p . $$
 Vế trái thuộc $E_G$ và vế phải thuộc $E_D$. Vậy $\beta^p = 1$. Điều này đúng với mỗi $\beta$ trong $E$ có tâm khác $C$, và một $\beta \ne 1$ như vậy tồn tại. Bây giờ cho $\alpha' \ne 1$ là một phần tử bất kỳ của $E_C$. Cùng lập luận đó với $\beta$ thay cho $\alpha$ cho $\alpha'^p = 1$. Vậy mỗi phần tử của $E$ trừ $1$ có cấp $p$.
 :::

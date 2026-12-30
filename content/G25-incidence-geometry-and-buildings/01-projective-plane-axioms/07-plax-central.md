@@ -2,7 +2,7 @@
 title: Axis and centre
 ---
 
-A translation of the affine plane fixes each point at infinity. It also fixes each line in its own direction. So it fixes all points of one line, and all lines through one point. A scaling with the centre $0$ fixes each point at infinity too, and each line through $0$. This section shows that the two properties always come together.
+A translation of the affine plane fixes each point at infinity. It also fixes each line that is parallel to the direction of the translation. So it fixes all points of one line, and all lines through one point. A scaling with the centre $0$ fixes each point at infinity too, and each line through $0$. This section shows that the two properties always come together.
 
 Let $\alpha \ne 1$ be a collineation of a projective plane. An axis of $\alpha$ is a line whose points are all fixed by $\alpha$. A centre of $\alpha$ is a point such that all lines through it are fixed. A fixed line is mapped onto itself, but its points can move. We use often that the line through two different fixed points is fixed, and so is the common point of two different fixed lines.
 

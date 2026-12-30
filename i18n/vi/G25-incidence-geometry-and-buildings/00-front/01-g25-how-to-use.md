@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G25-incidence-geometry-and-buildings/00-front/01-g25-how-to-use.md
-source_hash: "a00e6414"
+source_hash: "fafc4182"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,27 +9,27 @@ reviewed_by: ""
 Hãy lấy một hình vẽ gồm vài điểm và vài đường, rồi quên đi độ dài, góc và tờ giấy. Cái còn lại là một danh sách: điểm này nằm trên đường này, còn điểm kia thì không. Cuốn sách này hỏi một danh sách như vậy còn giữ được bao nhiêu hình học. Có ba câu trả lời. Thứ nhất, một vài quy tắc về điểm và đường có thể trả lại cả một hệ thống số: từ hình Desargues, bạn có thể cộng và nhân các điểm của một đường thẳng. Thứ hai, một số mặt phẳng tuân theo cùng những quy tắc đầu tiên mà không đến từ hệ thống số nào, và bạn sẽ viết ra một mặt phẳng như vậy với 91 điểm. Thứ ba, các quy tắc cho mặt phẳng, cho mặt bậc hai và cho cây là những trường hợp của cùng một quy tắc, và một đối tượng có quy tắc này được gọi là một building. Cột mốc của cuốn sách là định lý Feit-Higman: một $n$-giác suy rộng hữu hạn dày có $n = 2, 3, 4, 6$ hoặc $8$. @fig:g25-chapter-graph cho thấy mười hai chương của cuốn sách trong bốn phần, và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:g25-chapter-graph {fig=g25-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 5 và 7 đến 9 được tô màu có các mục của một khóa học một học kỳ. Một mũi tên từ chương này tới chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên tới nó, nên Chương 9 dùng các Chương 1 đến 3 và 5 đến 8. Hình chỉ vẽ những mũi tên mà không đường đi nào khác theo các mũi tên cho sẵn. Một chương thường chỉ dùng vài mục của một chương mà nó dùng, và các lộ trình đọc dưới đây có tính đến điều này.
+Mười hai chương của cuốn sách này, với tên ngắn, trong các khung của bốn phần. Các Chương 1 đến 5 và 7 đến 9 được tô màu là các chương chứa các mục của một khóa học một học kỳ. Một mũi tên từ chương này tới chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng dùng mọi chương mà từ đó có một đường đi theo các mũi tên tới nó, nên Chương 9 dùng các Chương 1 đến 3 và 5 đến 8. Hình chỉ vẽ một mũi tên khi không có đường đi nào khác theo các mũi tên nối hai chương đó. Một chương thường chỉ dùng vài mục của một chương mà nó dùng, và các lộ trình đọc dưới đây có tính đến điều này.
 :::
 
 ## Vì sao nên đọc
 
-G2 Hình học cổ điển nghiên cứu mặt phẳng xạ ảnh trên một trường, trong đó mỗi điểm có tọa độ và mỗi đường thẳng có phương trình. Cuốn sách này bắt đầu từ đầu bên kia. Nó có ba tiên đề về điểm và đường, và nó hỏi tọa độ từ đâu mà có. Chương 2 tìm ra câu trả lời: tọa độ đến từ hình Desargues, và các số có thể không giao hoán. Từ chiều ba trở lên, Chương 3 chỉ ra rằng hình Desargues luôn khép kín, nên mỗi không gian xạ ảnh có chiều ít nhất ba đều có tọa độ. Mặt phẳng thì khác. Có những mặt phẳng cấp 9 không có tọa độ trong một trường, và không tồn tại mặt phẳng nào cấp 6 hoặc cấp 10.
+G2 Hình học cổ điển nghiên cứu mặt phẳng xạ ảnh trên một trường, trong đó mỗi điểm có tọa độ và mỗi đường thẳng có phương trình. Cuốn sách này đi theo hướng ngược lại. Nó có ba tiên đề về điểm và đường, và nó hỏi tọa độ từ đâu mà có. Chương 2 tìm ra câu trả lời: tọa độ đến từ hình Desargues, và các số có thể không giao hoán. Từ chiều ba trở lên, Chương 3 chỉ ra rằng hình Desargues luôn khép kín, nên mỗi không gian xạ ảnh có chiều ít nhất ba đều có tọa độ. Mặt phẳng thì khác. Có những mặt phẳng cấp 9 không có tọa độ trong một trường, và không tồn tại mặt phẳng nào cấp 6 hoặc cấp 10.
 
-Nửa sau thay câu “hai điểm bất kỳ được nối với nhau” bằng những quy tắc yếu hơn. Một quy tắc cho các không gian cực, tức hình học của các dạng và các mặt bậc hai. Một quy tắc khác cho các đa giác suy rộng. Phần cuối tìm ra điểm chung của mọi hình học này: các phòng, các căn hộ, và một nhóm sinh bởi các phép phản xạ. Theo cách đó, các nhóm đơn $\operatorname{PSL}_n(F)$ và cây của $\operatorname{SL}_2$ trên một trường có định giá trở thành các phần của một lý thuyết.
+Nửa sau thay câu “hai điểm bất kỳ được nối với nhau” bằng những quy tắc yếu hơn. Một quy tắc dẫn tới các không gian cực, tức hình học của các dạng và các mặt bậc hai. Một quy tắc khác dẫn tới các đa giác suy rộng. Phần cuối tìm ra điểm chung của mọi hình học này: các phòng, các căn hộ, và một nhóm sinh bởi các phép phản xạ. Theo cách đó, các nhóm đơn $\operatorname{PSL}_n(F)$ và cây của $\operatorname{SL}_2$ trên một trường có định giá trở thành các phần của một lý thuyết.
 
 Khi học xong cuốn sách, bạn có thể:
 
-- quyết định xem một bảng gồm các điểm và các đường có là một mặt phẳng xạ ảnh hay không, và dựng những mặt phẳng không có tọa độ;
+- xác định xem một bảng gồm các điểm và các đường có là một mặt phẳng xạ ảnh hay không, và dựng những mặt phẳng không có tọa độ;
 - cộng và nhân các điểm của một đường thẳng bằng cách vẽ, và chứng minh rằng hình Desargues cho một vành chia;
 - chứng minh rằng mỗi không gian xạ ảnh có chiều ba trở lên đều có tọa độ;
-- tìm mọi ánh xạ giữ các đường thẳng, và mọi phép đối cực, từ các dạng và các ánh xạ nửa tuyến tính;
-- loại trừ một số cấp của mặt phẳng bằng định lý Bruck-Ryser, và nói cuộc tìm kiếm bằng máy tính cho cấp 10 đã làm gì;
+- tìm mọi ánh xạ bảo toàn các đường thẳng, và mọi phép đối cực, từ các dạng và các ánh xạ nửa tuyến tính;
+- loại trừ một số cấp của mặt phẳng bằng định lý Bruck-Ryser, và giải thích cuộc tìm kiếm bằng máy tính cho cấp 10 đã làm những gì;
 - viết ra một mặt phẳng cấp 9 không phải là mặt phẳng Desargues, và tìm hình không khép kín trong nó;
 - làm việc trong một không gian cực từ một tiên đề, và đếm các điểm của một mặt bậc hai trên một trường hữu hạn;
 - nhận ra một đa giác suy rộng qua đồ thị liên thuộc của nó, và dựng các tứ giác suy rộng và lục giác suy rộng;
 - chứng minh định lý Feit-Higman;
-- tính toán với các từ rút gọn trong một nhóm Coxeter, và quyết định xem một nhóm với ba phần tử sinh có hữu hạn hay không;
+- tính toán với các từ rút gọn trong một nhóm Coxeter, và xác định xem một nhóm với ba phần tử sinh có hữu hạn hay không;
 - đi lại giữa các building và các nhóm có cặp BN, và chứng minh rằng $\operatorname{PSL}_n(F)$ là nhóm đơn;
 - vẽ cây của $\operatorname{SL}_2$ trên một trường có định giá rời rạc, và đọc từ cây đó rằng $\operatorname{SL}_2(\mathbb{Z}[1/p])$ là một tích tự do hỗn hợp.
 
@@ -74,7 +74,7 @@ Hãy vẽ các điểm và các đường, và hãy đếm trước khi đọc m
 
 - Mặt phẳng Fano $\mathbf{P}^2(\mathbb{F}_2)$, với bảy điểm và bảy đường thẳng.
 - Các mặt phẳng $\mathbf{P}^2(\mathbb{F}_3)$ và $\mathbf{P}^2(\mathbb{F}_4)$, với 13 và 21 điểm.
-- Mặt phẳng Moulton, một mặt phẳng thực với những đường bị bẻ gập, trong đó hình Desargues có thể không khép kín.
+- Mặt phẳng Moulton, một mặt phẳng thực với những đường gãy, trong đó hình Desargues có thể không khép kín.
 - Gần trường có chín phần tử, và các mặt phẳng cấp 9 đến từ nó.
 - Các quaternion $\mathbb{H}$, một vành chia không giao hoán.
 - Không gian $\mathbf{P}^3(\mathbb{F}_2)$, với 15 điểm và 35 đường thẳng.
@@ -87,7 +87,7 @@ Trước khi đọc một định lý tổng quát, hãy kiểm tra nó trên m�
 
 ## Ký hiệu
 
-$\Pi$ là một mặt phẳng xạ ảnh, và $\Pi_0$ là một mặt phẳng con. Các điểm là $P, Q, R$ hoặc $A, B, C, O$, và các đường thẳng là $L, M, N$. Chữ $l$ chỉ một trục hoặc đường thẳng vô tận. $D$ là một vành chia, $F$ là một trường, $\mathbb{F}_q$ là trường có $q$ phần tử, và $K$ là một trường có định giá rời rạc ở Chương 12.
+$\Pi$ là một mặt phẳng xạ ảnh, và $\Pi_0$ là một mặt phẳng con. Các điểm là $P, Q, R$ hoặc $A, B, C, O$, và các đường thẳng là $L, M, N$. Chữ $l$ chỉ một trục hoặc đường thẳng ở vô cực. $D$ là một vành chia, $F$ là một trường, $\mathbb{F}_q$ là trường có $q$ phần tử, và $K$ là một trường có định giá rời rạc ở Chương 12.
 
 Các không gian vectơ trên một vành chia là không gian vectơ phải, như trong G2: vô hướng đứng bên phải, và ma trận tác động từ bên trái. $\mathbf{P}(V)$ là không gian xạ ảnh của một không gian vectơ $V$, và $\mathbf{P}^n(D)$ là $\mathbf{P}(D^{n+1})$. Một điểm của $\mathbf{P}^2(F)$ được viết là $[x : y : z]$.
 
@@ -99,9 +99,9 @@ Mỗi tiên đề có một tên bằng chữ: P1 đến P3 cho mặt phẳng, V
 
 ## Bốn phần
 
-Phần I, các Chương 1 đến 4, nói về mặt phẳng và không gian. Chương 1 làm việc với các tiên đề của mặt phẳng và không dùng gì khác: nó chặn số đường thẳng, dựng các mặt phẳng không có định lý nào, và nghiên cứu các ánh xạ có một trục và một tâm. Chương 2 tìm một vành chia trong mỗi mặt phẳng Desargues. Chương 3 chứng minh định lý Veblen-Young: mỗi không gian xạ ảnh có chiều ít nhất ba đến từ một không gian vectơ. Chương 4 chứng minh định lý cơ bản, định lý tìm ra mọi ánh xạ giữ các đường thẳng.
+Phần I, các Chương 1 đến 4, nói về mặt phẳng và không gian. Chương 1 làm việc với các tiên đề của mặt phẳng và không dùng gì khác: nó chặn số đường thẳng, dựng các mặt phẳng trong đó định lý Desargues sai, và nghiên cứu các ánh xạ có một trục và một tâm. Chương 2 tìm một vành chia trong mỗi mặt phẳng Desargues. Chương 3 chứng minh định lý Veblen-Young: mỗi không gian xạ ảnh có chiều ít nhất ba đến từ một không gian vectơ. Chương 4 chứng minh định lý cơ bản, định lý tìm ra mọi ánh xạ bảo toàn các đường thẳng.
 
-Phần II, các Chương 5 và 6, nói về các mặt phẳng hữu hạn và các mặt phẳng lạ. Chương 5 chứng minh định lý Bruck-Ryser và định lý Segre về oval, và nó kể mặt phẳng cấp 10 đã bị loại trừ thế nào. Chương 6 cho mọi mặt phẳng tọa độ, và nó dựng những mặt phẳng không phải là mặt phẳng Desargues.
+Phần II, các Chương 5 và 6, nói về các mặt phẳng hữu hạn và các mặt phẳng lạ. Chương 5 chứng minh định lý Bruck-Ryser và định lý Segre về oval, và nó kể mặt phẳng cấp 10 đã bị loại trừ thế nào. Chương 6 gán tọa độ cho mọi mặt phẳng, và nó dựng những mặt phẳng không phải là mặt phẳng Desargues.
 
 Phần III, các Chương 7 đến 9, nói về không gian cực và đa giác. Chương 7 phát triển các không gian cực từ một tiên đề và đếm các điểm của các mặt bậc hai. Chương 8 định nghĩa đa giác suy rộng và dựng các tứ giác suy rộng và lục giác suy rộng, trong đó lục giác dùng các số octonion tách. Chương 9 chứng minh định lý Feit-Higman, cột mốc của cuốn sách.
 

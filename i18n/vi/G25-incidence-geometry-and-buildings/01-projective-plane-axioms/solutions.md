@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G25-incidence-geometry-and-buildings/01-projective-plane-axioms/solutions.md
-source_hash: "c5bcb230"
+source_hash: "dea018b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,8 +10,8 @@ reviewed_by: ""
 
 ::: answer chk:plax-opening
 1. Nhiều nhất $6^2 - 6 + 1 = 31$. Có một bộ bài như vậy, vì $\mathbf{P}^2(\mathbb{F}_5)$ có cấp $5$ và có $31$ đường thẳng.
-2. Mỗi lá có mặt trời và hai hình của riêng nó, nên có $1 + 7 \cdot 2 = 15$ hình. Quy tắc nói rằng không hình nào có trên mọi lá không được thỏa.
-3. Khẳng định rằng hai hình bất kỳ cùng có mặt trên đúng một lá. Nó sai với $\frac{8 \cdot 7}{2} = 28$ cặp hình trên lá bị mất.
+2. Mỗi lá có mặt trời và hai hình của riêng nó, nên có $1 + 7 \cdot 2 = 15$ hình. Quy tắc “không hình nào có trên mọi lá” không được thỏa.
+3. Khẳng định rằng hai hình bất kỳ cùng có mặt trên đúng một lá. Khẳng định này sai với $\frac{8 \cdot 7}{2} = 28$ cặp hình trên lá bị mất.
 :::
 
 ::: answer chk:plax-graph
@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:plax-free
-1. Trong mặt phẳng Fano, mỗi hai điểm có một đường thẳng và mỗi hai đường thẳng có một điểm, nên không có gì được thêm: $F(X) = X$. Với ba điểm không có đường thẳng nào, giai đoạn $1$ thêm ba đường thẳng, và hai đường bất kỳ trong số đó đã cắt nhau. Vậy bổ sung tự do là tam giác, với ba điểm và ba đường thẳng.
+1. Trong mặt phẳng Fano, hai điểm bất kỳ đã có một đường thẳng chung và hai đường thẳng bất kỳ đã có một điểm chung, nên không có gì được thêm: $F(X) = X$. Với ba điểm không có đường thẳng nào, giai đoạn $1$ thêm ba đường thẳng, và hai đường bất kỳ trong số đó đã cắt nhau. Vậy bổ sung tự do là tam giác, với ba điểm và ba đường thẳng.
 2. Trong mặt phẳng Fano, ba điểm chéo nằm trên một đường thẳng thứ bảy. Trong giai đoạn $2$ chỉ có sáu đường thẳng, và không đường thẳng nào chứa hai trong các điểm chéo.
 3. Một tập hữu hạn có một phần tử có độ cao lớn nhất. Một tập vô hạn không nhất thiết có. Chẳng hạn toàn bộ mặt phẳng $F(X)$ thỏa các điều kiện khác của một cấu hình khép.
 :::
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:plax-involutions
 1. Nó biến $L_i$ thành $\{2i, 2i + 2, 2i + 6\} = L_{2i - 1}$ modulo $7$. Cấp của nó là $3$, vì $2^3 = 8 \equiv 1$. Điểm bất động duy nhất là $0$, vì $2i \equiv i$ cho $i = 0$. Đường thẳng duy nhất được cố định là $L_1 = \{1, 2, 4\}$. Phần 1 sai: điểm $0$ không nằm trên đường thẳng được cố định nào, và đường thẳng $L_1$ không chứa điểm bất động nào.
 2. Không, vì $10$ không phải là một số chính phương. Theo @cor:plax-involution-order, mỗi phép đối hợp sẽ là một phép elation, vì $10$ là số chẵn.
-3. Điểm $[1 : -1 : 0]$ được biến thành $[-1 : 1 : 0]$, là cùng một điểm. Một đường thẳng $ax + by + cz = 0$ qua nó có $a = b$. Phương trình của nó là $a(x + y) + cz = 0$, và phương trình này không đổi khi $x$ và $y$ đổi chỗ.
+3. Điểm $[1 : -1 : 0]$ được biến thành $[-1 : 1 : 0]$, tức là chính điểm đó. Một đường thẳng $ax + by + cz = 0$ qua nó có $a = b$. Phương trình của nó là $a(x + y) + cz = 0$, và phương trình này không đổi khi $x$ và $y$ đổi chỗ.
 :::
 
 ::: answer chk:plax-map
@@ -72,7 +72,7 @@ Các đường thẳng là $\{1, 2, 3, 4\}$, $\{1, 5\}$, $\{2, 5\}$, $\{3, 5\}$,
 :::
 
 ::: solution exr:plax-ngon
-Đồ thị liên thuộc là một chu trình với $2n$ đỉnh: điểm $0$, đường thẳng $\{0, 1\}$, điểm $1$, và cứ thế. Vậy chu vi vòng là $2n$ và đường kính là $n$. Với $n = 3$, chúng là $3$ và $6$. Mệnh đề đòi hỏi ít nhất ba điểm trên mỗi đường thẳng, còn ở đây mỗi đường thẳng có hai điểm. Tam giác không thỏa P3.
+Đồ thị liên thuộc là một chu trình với $2n$ đỉnh: điểm $0$, đường thẳng $\{0, 1\}$, điểm $1$, và cứ thế. Vậy chu vi vòng là $2n$ và đường kính là $n$. Với $n = 3$, đường kính là $3$ và chu vi vòng là $6$. Mệnh đề đòi hỏi ít nhất ba điểm trên mỗi đường thẳng, còn ở đây mỗi đường thẳng có hai điểm. Tam giác không thỏa P3.
 :::
 
 ::: solution exr:plax-fano-elations
@@ -88,7 +88,7 @@ Phía trên trục, hai đường thẳng là $y = 3 - \frac54 x$ và $y = 1 - \
 :::
 
 ::: solution exr:plax-six-seven
-Không đường thẳng nào có sáu điểm, vì $b = 7$. Nếu một đường thẳng có năm điểm, thì không gian này là một gần chùm với sáu đường thẳng. Giả sử một đường thẳng $L$ có bốn điểm, và cho $p$ và $q$ là hai điểm còn lại. Đường thẳng $pq$ chứa nhiều nhất một điểm của $L$. Nếu nó chứa một điểm, thì ba điểm khác của $L$ được nối với $p$ và với $q$ bằng sáu đường thẳng khác nhau có hai điểm, và $b = 1 + 1 + 6 = 8$. Nếu nó không chứa điểm nào, thì $b = 1 + 1 + 8 = 10$. Vậy mỗi đường thẳng có hai hoặc ba điểm. Cho $s$ là số đường thẳng có ba điểm. $15$ cặp điểm cho $3s + (7 - s) = 15$, nên $s = 4$.
+Không đường thẳng nào có sáu điểm, vì $b = 7$. Nếu một đường thẳng có năm điểm, thì không gian này là một gần chùm với sáu đường thẳng. Giả sử một đường thẳng $L$ có bốn điểm, và cho $p$ và $q$ là hai điểm còn lại. Đường thẳng $pq$ chứa nhiều nhất một điểm của $L$. Nếu nó chứa một điểm, thì ba điểm khác của $L$ được nối với $p$ và với $q$ bằng sáu đường thẳng khác nhau có hai điểm, và $b = 1 + 1 + 6 = 8$. Nếu nó không chứa điểm nào, thì $b = 1 + 1 + 8 = 10$. Vậy mỗi đường thẳng có hai hoặc ba điểm. Cho $s$ là số đường thẳng có ba điểm. Đếm $15$ cặp điểm, ta được $3s + (7 - s) = 15$, nên $s = 4$.
 
 Một điểm $p$ nằm trên nhiều nhất hai đường thẳng có ba điểm, vì mỗi đường này chứa hai điểm khác, và có năm điểm khác. Bốn đường thẳng có $12$ quan hệ liên thuộc với sáu điểm, nên mỗi điểm nằm trên đúng hai đường trong số đó. Có $6$ cặp trong bốn đường thẳng này, và mỗi điểm cho một cặp. Hai đường thẳng có nhiều nhất một điểm chung. Vậy mỗi cặp trong bốn đường thẳng cắt nhau tại đúng một trong sáu điểm.
 
@@ -106,7 +106,7 @@ Vậy có thể đặt tên sáu điểm bằng các cặp $\{i, j\}$ với $1 \
 :::
 
 ::: solution exr:plax-free-diagonal
-Cho $E_1, E_2, E_3$ là các điểm chéo, và giả sử chúng nằm trên một đường thẳng $h$ của $F$. Sáu đường thẳng nối hai trong các điểm $A, B, C, D$ khác nhau, vì không có ba điểm nào trong bốn điểm này nằm trên một đường thẳng. Bảy điểm $A, B, C, D, E_1, E_2, E_3$ cũng khác nhau. Chẳng hạn $E_1 = A$ sẽ đặt $A$ lên $CD$. Và $E_1 = E_2$ sẽ nằm trên $AB$ và trên $AC$, nên nó sẽ là $A$. Đường thẳng $h$ không phải là đường nào trong sáu đường đó: đường thẳng $AB$ chứa $E_1 = AB \cap CD$. Nếu nó cũng chứa $E_2 = AC \cap BD$, thì $E_2$ sẽ là $AB \cap AC = A$, nhưng $A$ không nằm trên $BD$. Do đối xứng, điều đó cũng đúng với các đường thẳng khác. Vậy ta có bảy điểm và bảy đường thẳng. Mỗi đường thẳng chứa ba trong các điểm. Mỗi điểm nằm trên ba trong các đường thẳng: $A$ trên $AB, AC, AD$, và $E_1$ trên $AB, CD, h$. Đây là một cấu hình khép của $F$. Theo @thm:plax-free, nó nằm trong phần ban đầu, mà phần này không có đường thẳng nào. Đây là một mâu thuẫn.
+Cho $E_1, E_2, E_3$ là các điểm chéo, và giả sử chúng nằm trên một đường thẳng $h$ của $F$. Sáu đường thẳng, mỗi đường nối hai trong bốn điểm $A, B, C, D$, là khác nhau, vì không có ba điểm nào trong bốn điểm này nằm trên một đường thẳng. Bảy điểm $A, B, C, D, E_1, E_2, E_3$ cũng khác nhau. Chẳng hạn, nếu $E_1 = A$ thì $A$ nằm trên $CD$. Và $E_1 = E_2$ sẽ nằm trên $AB$ và trên $AC$, nên nó sẽ là $A$. Đường thẳng $h$ không phải là đường nào trong sáu đường đó: đường thẳng $AB$ chứa $E_1 = AB \cap CD$. Nếu nó cũng chứa $E_2 = AC \cap BD$, thì $E_2$ sẽ là $AB \cap AC = A$, nhưng $A$ không nằm trên $BD$. Do đối xứng, điều đó cũng đúng với các đường thẳng khác. Vậy ta có bảy điểm và bảy đường thẳng. Mỗi đường thẳng chứa ba trong bảy điểm này. Mỗi điểm nằm trên ba trong bảy đường thẳng này: $A$ trên $AB, AC, AD$, và $E_1$ trên $AB, CD, h$. Đây là một cấu hình khép của $F$. Theo @thm:plax-free, nó nằm trong cấu hình ban đầu, nhưng cấu hình này không có đường thẳng nào. Đây là một mâu thuẫn.
 :::
 
 ::: solution exr:plax-stages
@@ -128,11 +128,11 @@ Cho $S$ là một trong bảy lớp. Nó có $13$ điểm. Một đường thẳ
 
 ::: solution exr:plax-dual-elations
 1. Đối ngẫu của một phép elation với trục $l$ là một phép elation của mặt phẳng đối ngẫu với tâm $l$. Vậy đây là đối ngẫu của phần 1 của @thm:plax-elation-group.
-2. Bằng một phép đổi tọa độ, cho $C = [0 : 0 : 1]$. Các phép vị tự xạ ảnh $[x : y : z] \mapsto [x : y : 2z]$, với trục $z = 0$, và $[x : y : z] \mapsto [2x : 2y : z + x]$ có tâm $C$. Phép thứ hai cố định một điểm $[x : y : z]$ có $2z = z + x$, nên trục của nó là $z = x$, và $C$ không nằm trên trục này. Ánh xạ thứ nhất sau ánh xạ thứ hai là $[x : y : z] \mapsto [2x : 2y : 2z + 2x] = [x : y : z + x]$. Nó cố định các điểm có $x = 0$, nên trục của nó là $x = 0$. Đường thẳng này chứa $C$, nên tích là một phép elation.
+2. Sau một phép đổi tọa độ, ta có thể giả sử $C = [0 : 0 : 1]$. Các phép vị tự xạ ảnh $[x : y : z] \mapsto [x : y : 2z]$, với trục $z = 0$, và $[x : y : z] \mapsto [2x : 2y : z + x]$ có tâm $C$. Phép thứ hai cố định một điểm $[x : y : z]$ có $2z = z + x$, nên trục của nó là $z = x$, và $C$ không nằm trên trục này. Ánh xạ thứ nhất sau ánh xạ thứ hai là $[x : y : z] \mapsto [2x : 2y : 2z + 2x] = [x : y : z + x]$. Nó cố định các điểm có $x = 0$, nên trục của nó là $x = 0$. Đường thẳng này chứa $C$, nên tích là một phép elation.
 :::
 
 ::: solution exr:plax-normal
-1. Cho $\alpha \in E_C$ và $\alpha \ne 1$. Ánh xạ $\beta \alpha \beta^{-1}$ cố định mỗi điểm $\beta(P)$ với $P$ trên $l$. Đây là mọi điểm của $\beta(l) = l$. Nó cố định mỗi đường thẳng $\beta(m)$ với $m$ qua $C$, và đây là mọi đường thẳng qua $\beta(C)$. Điểm $\beta(C)$ nằm trên $l$. Vậy $\beta \alpha \beta^{-1}$ thuộc $E_{\beta(C)}$. Điều này cho thấy $\beta E_C \beta^{-1} \subseteq E_{\beta(C)}$. Điều đó áp dụng cho $\beta^{-1}$ và $\beta(C)$ cho bao hàm thức còn lại. Nhóm $E$ là hợp của các nhóm $E_C$, nên $\beta E \beta^{-1} = E$.
+1. Cho $\alpha \in E_C$ và $\alpha \ne 1$. Ánh xạ $\beta \alpha \beta^{-1}$ cố định mỗi điểm $\beta(P)$ với $P$ trên $l$. Đây là mọi điểm của $\beta(l) = l$. Nó cố định mỗi đường thẳng $\beta(m)$ với $m$ qua $C$, và đây là mọi đường thẳng qua $\beta(C)$. Điểm $\beta(C)$ nằm trên $l$. Vậy $\beta \alpha \beta^{-1}$ thuộc $E_{\beta(C)}$. Điều này cho thấy $\beta E_C \beta^{-1} \subseteq E_{\beta(C)}$. Áp dụng điều này cho $\beta^{-1}$ và điểm $\beta(C)$, ta được bao hàm thức còn lại. Nhóm $E$ là hợp của các nhóm $E_C$, nên $\beta E \beta^{-1} = E$.
 2. Các ánh xạ $\tau_{s,t} \colon [x : y : z] \mapsto [x + sz : y + tz : z]$ với $s, t \in F$ cố định mỗi điểm có $z = 0$, và $\tau_{s,t}$ với $(s, t) \ne (0, 0)$ có tâm $[s : t : 0]$, như trong @ex:plax-elation-three. Cho $\alpha \in E$ và cho $\alpha([0 : 0 : 1]) = [s : t : 1]$. Khi đó $\tau_{s,t}^{-1} \alpha$ thuộc $E$ và cố định $[0 : 0 : 1]$, điểm này không nằm trên $l$. Vậy nó là $1$, và $\alpha = \tau_{s,t}$. Vậy $E = \{ \tau_{s,t} : s, t \in F \}$, và $E_C = \{ \tau_{s,0} : s \in F \}$.
 :::
 
@@ -143,7 +143,7 @@ Cho $n_i$ là cấp của $\Pi_i$. Khi đó $n_0 \ge 2$, và $n_{i+1} \ge n_i^2$
 ::: solution exr:plax-fisher
 Phần tử của $N N^T$ tại hai điểm $p$ và $q$ là số đường thẳng chứa cả hai. Nó là $r_p$ khi $p = q$ và là $1$ khi $p \ne q$. Vậy
 $$ x^T N N^T x = \sum_p r_p x_p^2 + \sum_{p \ne q} x_p x_q = \sum_p (r_p - 1) x_p^2 + \Bigl( \sum_p x_p \Bigr)^2 . $$
-Vì $b \ge 2$, không đường thẳng nào chứa mọi điểm, như trong chứng minh của @thm:plax-de-bruijn-erdos. Giả sử chỉ có một đường thẳng $L$ đi qua $p$. Có một điểm $q$ không nằm trên $L$, và đường thẳng $pq$ là một đường thẳng thứ hai qua $p$. Vậy $r_p \ge 2$ với mỗi $p$, và tổng dương với $x \ne 0$. Vậy $N^T x \ne 0$ với $x \ne 0$. $v$ hàng của $N$ là các vectơ độc lập tuyến tính trong $\mathbb{R}^b$, nên $v \le b$.
+Vì $b \ge 2$, không đường thẳng nào chứa mọi điểm, như trong chứng minh của @thm:plax-de-bruijn-erdos. Giả sử chỉ có một đường thẳng $L$ đi qua $p$. Có một điểm $q$ không nằm trên $L$, và đường thẳng $pq$ là một đường thẳng thứ hai qua $p$. Vậy $r_p \ge 2$ với mỗi $p$, và tổng dương với $x \ne 0$. Vậy $N^T x \ne 0$ với $x \ne 0$. Vậy $v$ hàng của $N$ là các vectơ độc lập tuyến tính trong $\mathbb{R}^b$, nên $v \le b$.
 :::
 
 ::: solution exr:plax-two-baer

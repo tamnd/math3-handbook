@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một bộ bài gồm các lá bài với $k$ hình khác nhau trên mỗi lá, với một $k \ge 2$ nào đó. Nó tuân theo hai quy tắc. Hai lá bất kỳ có chung đúng một hình, và không hình nào có trên mọi lá. Có quy tắc thứ hai là vì một bộ bài trong đó mặt trời có trên mỗi lá, còn mọi hình khác chỉ xuất hiện một lần, thì không vui. Một bộ bài như thế có thể có bao nhiêu lá cũng được.
+Một bộ bài gồm các lá bài với $k$ hình khác nhau trên mỗi lá, với một $k \ge 2$ nào đó. Bộ bài tuân theo hai quy tắc. Hai lá bất kỳ có chung đúng một hình, và không hình nào có trên mọi lá. Có quy tắc thứ hai là vì một bộ bài trong đó mặt trời có trên mỗi lá, còn mọi hình khác chỉ xuất hiện một lần, thì không vui. Một bộ bài như thế có thể có bao nhiêu lá cũng được.
 
 Với quy tắc thứ hai, số lá bài bị chặn. Để thấy vì sao, hãy lấy một hình $x$ có trên một lá nào đó, và lấy một lá $c$ không có $x$. Mỗi lá có $x$ có chung một hình với $c$. Hai lá có $x$ chỉ có chung $x$, nên chúng có chung với $c$ những hình khác nhau. Lá $c$ có $k$ hình, nên có nhiều nhất $k$ lá có $x$.
 
@@ -14,7 +14,7 @@ Với quy tắc thứ hai, số lá bài bị chặn. Để thấy vì sao, hãy
 Cho $k \ge 2$. Cho một bộ bài có ít nhất một lá, với $k$ hình khác nhau trên mỗi lá, sao cho hai lá bất kỳ có chung đúng một hình và không hình nào có trên mọi lá.
 
 1. Mỗi hình có trên nhiều nhất $k$ lá, và bộ bài có nhiều nhất $k^2 - k + 1$ lá.
-2. Giả sử bộ bài có đúng $k^2 - k + 1$ lá. Khi đó có $k^2 - k + 1$ hình khác nhau xuất hiện, mỗi hình có trên đúng $k$ lá, và hai hình bất kỳ cùng có mặt trên đúng một lá. Nếu thêm $k \ge 3$, thì các hình làm điểm và các lá bài làm đường thẳng tạo thành một mặt phẳng xạ ảnh cấp $k - 1$.
+2. Giả sử bộ bài có đúng $k^2 - k + 1$ lá. Khi đó có $k^2 - k + 1$ hình khác nhau xuất hiện, mỗi hình có trên đúng $k$ lá, và hai hình bất kỳ cùng có mặt trên đúng một lá. Nếu ngoài ra $k \ge 3$, thì các hình làm điểm và các lá bài làm đường thẳng tạo thành một mặt phẳng xạ ảnh cấp $k - 1$.
 :::
 
 ::: proof
@@ -22,7 +22,7 @@ Cho $k \ge 2$. Cho một bộ bài có ít nhất một lá, với $k$ hình kh�
 
 *Phần 2.* Bây giờ phần 1 đúng với dấu bằng cho mỗi lá $c$. Vậy mỗi hình trên $c$ có trên đúng $k$ lá, và $c$ là một lá bất kỳ. Cho $v$ là số hình và $b$ là số lá bài. Số cặp gồm một hình và một lá có hình đó là $v k$ và cũng là $b k$. Vậy $v = b = k^2 - k + 1$.
 
-Lấy một hình $x$. $k$ lá có $x$ mang $k(k - 1)$ hình khác. Các hình này đều khác nhau, vì hai lá trong số đó chỉ có chung $x$. Số của chúng là $v - 1$, nên mỗi hình $y \ne x$ cùng có mặt với $x$ trên đúng một lá.
+Lấy một hình $x$. $k$ lá có $x$ mang $k(k - 1)$ hình khác. Các hình này đều khác nhau, vì hai lá trong số đó chỉ có chung $x$. Số các hình này là $v - 1$, nên mỗi hình $y \ne x$ cùng có mặt với $x$ trên đúng một lá.
 
 Cho $k \ge 3$. Ta kiểm tra các tiên đề của @def:rpp-projective-plane. Đoạn vừa rồi là P1, và quy tắc của bộ bài là P2. Với P3, lấy hai lá $c$ và $d$ và hình chung $x$ của chúng. Lấy thêm hai hình $a, a'$ trên $c$ và hai hình $b, b'$ trên $d$. Ba hình trong số các hình $a, a', b, b'$ luôn chứa $a, a'$ hoặc $b, b'$. Lá duy nhất có $a$ và $a'$ là $c$, và $c$ không có $b$ cũng không có $b'$. Lá duy nhất có $b$ và $b'$ là $d$, và $d$ không có $a$ cũng không có $a'$. Vậy không lá nào có ba trong bốn hình đó. Một đường thẳng có $k$ điểm, nên cấp là $k - 1$.
 :::
@@ -47,9 +47,9 @@ Trong cuốn sách này, mặt phẳng có nghĩa là mặt phẳng xạ ảnh, 
 
 - P1. Hai điểm khác nhau nằm trên đúng một đường thẳng chung.
 - P2. Hai đường thẳng khác nhau có đúng một điểm chung.
-- P3. Có bốn điểm mà không có ba điểm nào nằm trên một đường thẳng.
+- P3. Có bốn điểm, trong đó không có ba điểm nào cùng nằm trên một đường thẳng.
 
-Đường thẳng qua hai điểm $P \ne Q$ là $PQ$, và điểm chung của hai đường thẳng $L \ne M$ là $L \cap M$. Bốn điểm như trong P3 được gọi là một tứ đỉnh. Đối ngẫu của một mệnh đề đổi chỗ điểm và đường thẳng, nối và cắt nhau. Theo @thm:rpp-duality, đối ngẫu của một định lý về mặt phẳng là một định lý.
+Đường thẳng qua hai điểm $P \ne Q$ là $PQ$, và điểm chung của hai đường thẳng $L \ne M$ là $L \cap M$. Bốn điểm như trong P3 được gọi là một tứ đỉnh. Đối ngẫu của một mệnh đề đổi vai trò của điểm và đường thẳng, của phép nối và phép cắt. Theo @thm:rpp-duality, đối ngẫu của một định lý về mặt phẳng là một định lý.
 
 Mọi đường thẳng của một mặt phẳng có cùng số điểm. Nếu số này hữu hạn, thì nó là $n + 1$, trong đó $n$ là cấp, và $n \ge 2$. Khi đó mỗi điểm nằm trên $n + 1$ đường thẳng, và có $n^2 + n + 1$ điểm và cũng bấy nhiêu đường thẳng. Một đường thẳng của một mặt phẳng vô hạn có vô hạn điểm. Tất cả những điều này là @thm:rpp-counts.
 

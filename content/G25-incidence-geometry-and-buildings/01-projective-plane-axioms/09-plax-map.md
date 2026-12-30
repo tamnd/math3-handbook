@@ -6,7 +6,7 @@ The chapter has shown what three axioms give. They fix the numbers of points and
 
 | Question | Object | Condition | Main theorem | Chapter |
 | --- | --- | --- | --- | --- |
-| When has a plane coordinates? | plane | Desargues closes | $\Pi \cong \mathbf{P}^2(D)$ | 2 |
+| When does a plane have coordinates? | plane | Desargues closes | $\Pi \cong \mathbf{P}^2(D)$ | 2 |
 | What about higher dimension? | projective space | a third dimension | Veblen and Young | 3 |
 | Which maps keep lines? | $\mathbf{P}(V)$ | projective dimension at least 2 | fundamental theorem | 4 |
 | Which orders occur? | finite plane | order 1 or 2 modulo 4 | Bruck and Ryser | 5 |

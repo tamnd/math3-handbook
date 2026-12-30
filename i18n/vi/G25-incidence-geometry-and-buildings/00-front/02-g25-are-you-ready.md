@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ G2 Hình học cổ điển, từ A1, A2, A3, A5 và A6 của kệ đại số, và từ A7 Đại số giao hoán. Bài có 15 câu hỏi. Hãy làm với bút chì và không dùng máy tính. Phần lớn bạn đọc cần khoảng một giờ. Đáp án nằm ở cuối cuốn sách, trong @sec:g25-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 11 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1, 2 và 11 cần từ Chương 1 trở đi, Câu 4, 5 và 7 cần từ Chương 2 trở đi, và Câu 9 và 10 cần từ Chương 4 trở đi. Câu 3, 6 và 8 cần cho các Chương 5 và 6, Câu 12, 13 và 14 cần cho Chương 9, và Câu 15 cần cho Chương 12.
+Nếu bạn làm đúng từ 11 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn đọc tới chương cần đến kỹ năng đó. Câu 1, 2 và 11 được dùng từ Chương 1 trở đi, Câu 4, 5 và 7 được dùng từ Chương 2 trở đi, và Câu 9 và 10 được dùng từ Chương 4 trở đi. Câu 3, 6 và 8 được dùng trong các Chương 5 và 6, Câu 12, 13 và 14 được dùng trong Chương 9, và Câu 15 được dùng trong Chương 12.
 
 ## Mặt phẳng xạ ảnh
 
@@ -26,8 +26,8 @@ Nếu bạn làm đúng từ 11 câu trở lên, hãy bắt đầu với Chươn
 ## Ma trận và dạng
 
 8. Cho $J$ là ma trận $v \times v$ có mọi phần tử bằng $1$, và cho $n$ là một số thực. Tìm định thức của $nI + J$.
-9. Cho $B$ là dạng thay phiên trên $\mathbb{Q}^3$ với $B(e_1, e_2) = B(e_1, e_3) = 1$ và $B(e_2, e_3) = 0$. Tìm mọi vectơ $x$ với $B(x, y) = 0$ với mỗi $y$, và tìm một cơ sở mà trong đó ma trận của $B$ đơn giản nhất có thể.
-10. Chỉ ra rằng $Q(x, y) = x^2 + xy + y^2$ không có không điểm nào ngoài $(0, 0)$ trên $\mathbb{F}_2$. Nó có không điểm khác trên $\mathbb{F}_4$ không?
+9. Cho $B$ là dạng thay phiên trên $\mathbb{Q}^3$ với $B(e_1, e_2) = B(e_1, e_3) = 1$ và $B(e_2, e_3) = 0$. Tìm mọi vectơ $x$ sao cho $B(x, y) = 0$ với mọi $y$, và tìm một cơ sở mà trong đó ma trận của $B$ đơn giản nhất có thể.
+10. Chỉ ra rằng $Q(x, y) = x^2 + xy + y^2$ không có nghiệm nào ngoài $(0, 0)$ trên $\mathbb{F}_2$. Nó có nghiệm khác trên $\mathbb{F}_4$ không?
 
 ## Nhóm
 
