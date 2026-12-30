@@ -55,7 +55,7 @@ Trò chơi $(x - y)^2$ trước một chiến lược thuần $y$ của người
 Khi không có tính compact, định lý có thể sai, ngay cả khi các tập chiến lược đếm được.
 
 ::: proposition prop:zsum-wald (Một trò chơi không có giá trị) {lean="none: không dự định nối với Lean"}
-Cho cả hai người chơi chọn một số nguyên dương, và cho $u(i, j) = 1$ nếu $i > j$, $0$ nếu $i = j$, và $-1$ nếu $i < j$. Trong trò chơi hỗn hợp, nơi các chiến lược là các vectơ xác suất $p$ và $q$ trên $\{ 1, 2, \dots \}$ và $U(p, q) = \sum_{i, j} p_i q_j u(i, j)$, giá trị dưới là $-1$ và giá trị trên là $1$.
+Cho cả hai người chơi chọn một số nguyên dương, và cho $u(i, j) = 1$ nếu $i > j$, $0$ nếu $i = j$, và $-1$ nếu $i < j$. Trong trò chơi hỗn hợp, trong đó các chiến lược là các vectơ xác suất $p$ và $q$ trên $\{ 1, 2, \dots \}$ và $U(p, q) = \sum_{i, j} p_i q_j u(i, j)$, giá trị dưới là $-1$ và giá trị trên là $1$.
 :::
 
 ::: proof

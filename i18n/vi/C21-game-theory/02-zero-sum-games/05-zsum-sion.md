@@ -36,7 +36,7 @@ và có một $x^* \in X$ đạt giá trị lớn nhất ở vế trái.
 
 Chứng minh có ba bước. Với $y \in Y$ và $c \in \mathbb{R}$, viết $L_c(y) = \{ x \in X : u(x, y) \ge c \}$; tập này đóng và lồi.
 
-- Hai điểm: nếu không có $x$ nào được $\alpha$ trước cả $y_1$ lẫn $y_2$, thì có một điểm của đoạn $[y_1, y_2]$ giữ mọi $x$ dưới $\alpha$. Bước này dùng tính liên thông của một đoạn thẳng.
+- Hai điểm: nếu không có $x$ nào đạt được $\alpha$ trước cả $y_1$ lẫn $y_2$, thì có một điểm của đoạn $[y_1, y_2]$ giữ mọi $x$ dưới $\alpha$. Bước này dùng tính liên thông của một đoạn thẳng.
 - Hữu hạn điểm: điều đó cũng đúng với $y_1, \dots, y_k$, bằng quy nạp theo $k$ với một tập $X$ nhỏ hơn.
 - Mọi điểm: các tập $L_c(y)$ với $c = \overline{v}$ có tính chất giao hữu hạn, và tính compact cho một điểm nằm trong tất cả các tập đó.
 

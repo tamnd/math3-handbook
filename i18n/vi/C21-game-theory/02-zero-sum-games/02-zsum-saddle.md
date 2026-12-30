@@ -20,9 +20,9 @@ $$ \underline{v} = \sup_{x \in X} \inf_{y \in Y} u(x, y) , \qquad \overline{v} =
 là các số trong $[-\infty, \infty]$. Nếu $\underline{v} = \overline{v}$ và số $v$ chung này hữu hạn, thì $v$ là **giá trị của trò chơi**, và ta nói rằng trò chơi có giá trị. Khi đó $x^* \in X$ là một **chiến lược tối ưu** của người chơi 1 nếu $\inf_y u(x^*, y) = v$, và $y^* \in Y$ là một chiến lược tối ưu của người chơi 2 nếu $\sup_x u(x, y^*) = v$. Ta viết $X^*$ và $Y^*$ cho các tập chiến lược tối ưu.
 :::
 
-Chiến lược $x$ bảo đảm cho người chơi 1 lượng $\inf_y u(x, y)$, dù người chơi 2 chọn gì. Vậy giá trị dưới là cận trên đúng của những gì người chơi 1 có thể bảo đảm, và tương tự, giá trị trên là cận dưới đúng của các mức mà người chơi 2 có thể giữ người chơi 1 không vượt quá. Luôn luôn
+Chiến lược $x$ bảo đảm cho người chơi 1 lượng $\inf_y u(x, y)$, dù người chơi 2 chọn gì. Vậy giá trị dưới là cận trên đúng của những gì người chơi 1 có thể bảo đảm, và tương tự, giá trị trên là cận dưới đúng của các mức trần mà người chơi 2 có thể đặt ra cho người chơi 1. Luôn luôn
 $$ \underline{v} \le \overline{v} . $$ {#eq:zsum-lower-upper}
-Đây là @prop:ldual-minimax-inequality với hai chữ $x$ và $y$ đổi chỗ cho nhau và $F(y, x) = u(x, y)$. Nói bằng lời: những gì người chơi 1 có thể bảo đảm không vượt quá mức mà người chơi 2 có thể giữ người chơi 1 không vượt quá.
+Đây là @prop:ldual-minimax-inequality với hai chữ $x$ và $y$ đổi chỗ cho nhau và $F(y, x) = u(x, y)$. Nói bằng lời: những gì người chơi 1 có thể bảo đảm không vượt quá mức trần mà người chơi 2 có thể đặt ra cho người chơi 1.
 
 ::: definition def:zsum-saddle-point (Điểm yên ngựa của trò chơi) {lean="none: không dự định nối với Lean"}
 Một **điểm yên ngựa của trò chơi** $(X, Y, u)$ là một cặp $(x^*, y^*) \in X \times Y$ với
