@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S24-precalculus/12-ready-for-calculus/solutions.md
-source_hash: "109ff18b"
+source_hash: "bf59aee8"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Các số hạng là $0.6065$, $0.5452$, $0.5797$, $0.5601$, $0.5712$, $0.5649$.
 :::
 
 ::: solution exr:rfc-secant-3x
-$s(0.1) = 1.1612$, $s(-0.1) = 1.0404$, $s(0.01) = 1.1047$ và $s(-0.01) = 1.0926$. Chứng minh của @prop:rfc-secant vẫn đúng khi thay 2 bởi 3, nên hệ số góc nằm giữa $1.0926$ và $1.1047$. Nó bằng $\ln 3 = 1.0986$.
+$s(0.1) = 1.1612$, $s(-0.1) = 1.0404$, $s(0.01) = 1.1047$ và $s(-0.01) = 1.0926$. Phần đầu của chứng minh @prop:rfc-secant vẫn đúng khi thay 2 bởi 3, nên hệ số góc nằm giữa $1.0926$ và $1.1047$. Nó bằng $\ln 3 = 1.0986$.
 :::
 
 ::: solution exr:rfc-secant-sym

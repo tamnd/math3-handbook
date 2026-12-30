@@ -8678,6 +8678,209 @@
   home: C17/12-path-following/08-pfol-limits
   prerequisites: [central-path, linear-program]
   mathlib: none
+- id: work-normalized-variance
+  term:
+    en: work-normalized variance
+    vi: phương sai nhân chi phí
+  forms:
+    en: [work-normalized variances]
+    vi: [các phương sai nhân chi phí]
+  home: C13/01-monte-carlo-integration/05-mcin-cost
+  prerequisites: [variance, monte-carlo-estimator]
+  mathlib: none
+- id: worst-case-quadrature-error
+  term:
+    en: worst-case error of a rule
+    vi: sai số xấu nhất của quy tắc
+  forms:
+    en: [worst-case error, worst-case errors]
+    vi: [sai số xấu nhất]
+  home: C13/01-monte-carlo-integration/06-mcin-dimension
+  prerequisites: [midpoint-rule, lipschitz-map]
+  mathlib: none
+- id: randomized-quadrature-rule
+  term:
+    en: randomized quadrature rule
+    vi: quy tắc cầu phương ngẫu nhiên hóa
+  forms:
+    en: [randomized quadrature rules, randomized rule]
+    vi: [các quy tắc cầu phương ngẫu nhiên hóa]
+  home: C13/01-monte-carlo-integration/08-mcin-randomized
+  prerequisites: [worst-case-quadrature-error, monte-carlo-estimator]
+  mathlib: none
+- id: sequential-stopping-rule
+  term:
+    en: sequential stopping rule
+    vi: quy tắc dừng tuần tự
+  forms:
+    en: [sequential stopping rules]
+    vi: [các quy tắc dừng tuần tự]
+  home: C13/01-monte-carlo-integration/07-mcin-sequential
+  prerequisites: [stopping-time, confidence-interval]
+  mathlib: none
+- id: antithetic-variates
+  term:
+    en: antithetic variates
+    vi: biến đối nghịch
+  forms:
+    en: [antithetic variate, antithetic pair, antithetic pairs]
+    vi: [cặp đối nghịch]
+  home: C13/03-variance-reduction/02-vred-antithetic
+  prerequisites: [monte-carlo-estimator, covariance]
+  mathlib: none
+- id: control-variate
+  term:
+    en: control variate
+    vi: biến điều khiển
+  forms:
+    en: [control variates]
+    vi: [các biến điều khiển]
+  home: C13/03-variance-reduction/03-vred-control
+  prerequisites: [monte-carlo-estimator, covariance]
+  mathlib: none
+- id: regression-estimator
+  term:
+    en: regression estimator
+    vi: ước lượng hồi quy
+  forms:
+    en: [regression estimators]
+    vi: [các ước lượng hồi quy]
+  home: C13/03-variance-reduction/08-vred-compare
+  prerequisites: [control-variate]
+  mathlib: none
+- id: stratified-estimator
+  term:
+    en: stratified estimator
+    vi: ước lượng phân tầng
+  forms:
+    en: [stratified estimators]
+    vi: [các ước lượng phân tầng]
+  home: C13/03-variance-reduction/04-vred-stratified
+  prerequisites: [monte-carlo-estimator, variance]
+  mathlib: none
+- id: neyman-allocation
+  term:
+    en: Neyman allocation
+    vi: phân bổ Neyman
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/04-vred-stratified
+  prerequisites: [stratified-estimator]
+  mathlib: none
+- id: latin-hypercube-sampling
+  term:
+    en: Latin hypercube sampling
+    vi: lấy mẫu siêu lập phương Latin
+  forms:
+    en: [Latin hypercube sample, Latin hypercube]
+    vi: [mẫu siêu lập phương Latin]
+  home: C13/03-variance-reduction/06-vred-latin
+  prerequisites: [stratified-estimator, uniform-distribution]
+  mathlib: none
+- id: conditional-monte-carlo
+  term:
+    en: conditional Monte Carlo
+    vi: Monte Carlo có điều kiện
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/07-vred-conditional
+  prerequisites: [conditional-expectation, monte-carlo-estimator]
+  mathlib: none
+- id: common-random-numbers
+  term:
+    en: common random numbers
+    vi: số ngẫu nhiên chung
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/07-vred-conditional
+  prerequisites: [monte-carlo-estimator, covariance]
+# C13 Monte Carlo Methods, Chapter 2
+- id: linear-congruential-generator
+  term:
+    en: linear congruential generator
+    vi: bộ sinh đồng dư tuyến tính
+  forms:
+    en: [linear congruential generators, LCG]
+    vi: [các bộ sinh đồng dư tuyến tính]
+  home: C13/02-generating-random-variables/02-rvgn-uniform
+  prerequisites: [pseudorandom-generator]
+  mathlib: none
+- id: f2-linear-generator
+  term:
+    en: '$\mathbb{F}_2$-linear generator'
+    vi: 'bộ sinh tuyến tính trên $\mathbb{F}_2$'
+  forms:
+    en: ['$\mathbb{F}_2$-linear generators', F2-linear generator]
+    vi: ['các bộ sinh tuyến tính trên $\mathbb{F}_2$']
+  home: C13/02-generating-random-variables/02-rvgn-uniform
+  prerequisites: [pseudorandom-generator]
+  mathlib: none
+- id: counter-based-generator
+  term:
+    en: counter-based generator
+    vi: bộ sinh dựa trên bộ đếm
+  forms:
+    en: [counter-based generators]
+    vi: [các bộ sinh dựa trên bộ đếm]
+  home: C13/02-generating-random-variables/02-rvgn-uniform
+  prerequisites: [pseudorandom-generator]
+  mathlib: none
+- id: squeeze
+  term:
+    en: squeeze
+    vi: hàm kẹp
+  forms:
+    en: [squeezes, squeeze function]
+    vi: [các hàm kẹp]
+  home: C13/02-generating-random-variables/04-rvgn-rejection
+  prerequisites: [rejection-sampler]
+  mathlib: none
+- id: ratio-of-uniforms-method
+  term:
+    en: ratio of uniforms
+    vi: phương pháp tỉ số các biến đều
+  forms:
+    en: [ratio of uniforms method, ratio-of-uniforms method]
+  home: C13/02-generating-random-variables/05-rvgn-ratio-uniforms
+  prerequisites: [rejection-sampler, density]
+  mathlib: none
+- id: composition-method
+  term:
+    en: composition method
+    vi: phương pháp hợp thành
+  home: C13/02-generating-random-variables/06-rvgn-ziggurat
+  prerequisites: [density, uniform-distribution]
+  mathlib: none
+- id: ziggurat-method
+  term:
+    en: ziggurat method
+    vi: phương pháp ziggurat
+  forms:
+    en: [ziggurat]
+  home: C13/02-generating-random-variables/06-rvgn-ziggurat
+  prerequisites: [rejection-sampler, composition-method]
+  mathlib: none
+- id: uniform-distribution-on-sphere
+  term:
+    en: uniform distribution on the sphere
+    vi: phân phối đều trên mặt cầu
+  forms:
+    en: [uniform law on the sphere]
+  home: C13/02-generating-random-variables/07-rvgn-gamma-vectors
+  prerequisites: [uniform-distribution, lebesgue-measure]
+  mathlib: none
+- id: fisher-yates-shuffle
+  term:
+    en: Fisher-Yates shuffle
+    vi: phép xáo bài Fisher-Yates
+  forms:
+    en: [Fisher-Yates shuffles]
+  home: C13/02-generating-random-variables/08-rvgn-combinatorial
+  prerequisites: [permutation, uniform-distribution]
+  mathlib: none
 - id: strategic-game
   term:
     en: game in strategic form
@@ -8691,20 +8894,20 @@
 - id: bimatrix-game
   term:
     en: bimatrix game
-    vi: trò chơi song ma trận
+    vi: trò chơi hai ma trận
   forms:
     en: [bimatrix games]
-    vi: [các trò chơi song ma trận]
+    vi: [các trò chơi hai ma trận]
   home: C21/01-strategic-games/02-sgam-games
   prerequisites: [strategic-game, matrix-game]
   mathlib: none
 - id: pure-strategy
   term:
     en: pure strategy
-    vi: chiến lược thuần túy
+    vi: chiến lược thuần
   forms:
     en: [pure strategies]
-    vi: [các chiến lược thuần túy]
+    vi: [các chiến lược thuần]
   home: C21/01-strategic-games/02-sgam-games
   prerequisites: [strategic-game]
   mathlib: none
@@ -8741,10 +8944,10 @@
 - id: strictly-dominated-strategy
   term:
     en: strictly dominated strategy
-    vi: chiến lược bị trội chặt
+    vi: chiến lược bị trội ngặt
   forms:
     en: [strictly dominated strategies]
-    vi: [các chiến lược bị trội chặt]
+    vi: [các chiến lược bị trội ngặt]
   home: C21/01-strategic-games/03-sgam-dominance
   prerequisites: [mixed-extension, pure-strategy]
   mathlib: none
@@ -8771,10 +8974,10 @@
 - id: iterated-strict-dominance
   term:
     en: iterated elimination of strictly dominated strategies
-    vi: loại bỏ lặp các chiến lược bị trội chặt
+    vi: loại bỏ lặp các chiến lược bị trội ngặt
   forms:
     en: [iterated strict dominance]
-    vi: [trội chặt lặp]
+    vi: [trội ngặt lặp]
   home: C21/01-strategic-games/03-sgam-dominance
   prerequisites: [strictly-dominated-strategy]
   mathlib: none
@@ -8801,10 +9004,10 @@
 - id: potential-game
   term:
     en: potential game
-    vi: trò chơi thế
+    vi: trò chơi thế năng
   forms:
     en: [potential games]
-    vi: [các trò chơi thế]
+    vi: [các trò chơi thế năng]
   home: C21/01-strategic-games/06-sgam-potential
   prerequisites: [strategic-game, nash-equilibrium]
   mathlib: none

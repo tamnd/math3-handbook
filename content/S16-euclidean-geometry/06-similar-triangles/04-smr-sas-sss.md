@@ -37,7 +37,7 @@ Are the triangles with the sides 4, 6, 8 and 6, 9, 12 similar? With the sides in
 :::
 
 ::: example ex:smr-sas-crossed
-In a triangle $ABC$, $AB = 12$ and $AC = 9$. The point $D$ is on $AC$ with $AD = 3$, and $E$ is on $AB$ with $AE = 4$. The triangles $ADE$ and $ABC$ share the angle at $A$. With the matching $D \to B$, $E \to C$ the ratios of the sides at $A$ are $AD / AB = 3/12$ and $AE / AC = 4/9$, which differ. With the matching $D \to C$, $E \to B$ they are $AD / AC = 3/9 = 1/3$ and $AE / AB = 4/12 = 1/3$. The angle at $A$ is common, so $\triangle ADE \sim \triangle ACB$ by @thm:smr-sas, with the ratio $\tfrac{1}{3}$. Hence $DE = \tfrac{1}{3} BC$, although $DE$ is not parallel to $BC$.
+In a triangle $ABC$, $AB = 12$ and $AC = 9$. The point $D$ is on $AC$ with $AD = 4$, and $E$ is on $AB$ with $AE = 3$. The triangles $ADE$ and $ABC$ share the angle at $A$. With the matching $D \to C$, $E \to B$ the ratios of the sides at $A$ are $AD / AC = 4/9$ and $AE / AB = 3/12$, which differ. With the matching $D \to B$, $E \to C$ they are $AD / AB = 4/12 = 1/3$ and $AE / AC = 3/9 = 1/3$. The angle at $A$ is common, so $\triangle ADE \sim \triangle ABC$ by @thm:smr-sas, with the ratio $\tfrac{1}{3}$. Hence $DE = \tfrac{1}{3} BC$, although $DE$ is not parallel to $BC$. A parallel to $BC$ would cut $AC$ and $AB$ in the same ratio (@thm:smr-intercept), but $4/9$ and $3/12$ differ.
 :::
 
 ## Tests that fail

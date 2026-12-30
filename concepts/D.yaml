@@ -8192,6 +8192,172 @@
     vi: thuật toán RNC tìm cặp ghép
   home: D15/04-fingerprints-identity-testing/07-fing-mvv
   prerequisites: [isolation-lemma, tutte-matrix, edmonds-matrix, cofactor, las-vegas-algorithm]
+- id: commute-time
+  term:
+    en: commute time
+    vi: thời gian khứ hồi
+  forms:
+    en: [commute times]
+  home: D15/05-random-walks-electrical/02-rwg-walks
+  prerequisites: [hitting-time, simple-random-walk]
+- id: cover-time
+  term:
+    en: cover time
+    vi: thời gian phủ
+  forms:
+    en: [cover times]
+  home: D15/05-random-walks-electrical/03-rwg-cover
+  prerequisites: [simple-random-walk, hitting-time]
+- id: electrical-network
+  term:
+    en: electrical network
+    vi: mạng điện
+  forms:
+    en: [electrical networks]
+  home: D15/05-random-walks-electrical/04-rwg-electrical
+  prerequisites: [simple-graph, harmonic-function-chain]
+- id: effective-resistance
+  term:
+    en: effective resistance
+    vi: điện trở hiệu dụng
+  forms:
+    en: [effective resistances]
+  home: D15/05-random-walks-electrical/04-rwg-electrical
+  prerequisites: [electrical-network]
+- id: thomson-principle
+  term:
+    en: Thomson's principle
+    vi: nguyên lý Thomson
+  forms:
+    en: [principle of Thomson]
+  home: D15/05-random-walks-electrical/04-rwg-electrical
+  prerequisites: [effective-resistance]
+- id: rayleigh-monotonicity
+  term:
+    en: Rayleigh monotonicity
+    vi: tính đơn điệu Rayleigh
+  forms:
+    en: [monotonicity of Rayleigh]
+  home: D15/05-random-walks-electrical/04-rwg-electrical
+  prerequisites: [thomson-principle]
+- id: matthews-bound
+  term:
+    en: Matthews bound
+    vi: cận Matthews
+  forms:
+    en: [bounds of Matthews, Matthews bounds]
+  home: D15/05-random-walks-electrical/05-rwg-commute
+  prerequisites: [cover-time, hitting-time]
+- id: lollipop-graph
+  term:
+    en: lollipop graph
+    vi: đồ thị kẹo mút
+  forms:
+    en: [lollipop graphs]
+  home: D15/05-random-walks-electrical/05-rwg-commute
+  prerequisites: [complete-graph, path-graph]
+- id: schoning-algorithm
+  term:
+    en: Schöning's algorithm
+    vi: thuật toán Schöning
+  forms:
+    en: [algorithm of Schöning]
+  home: D15/05-random-walks-electrical/06-rwg-sat
+  prerequisites: [cnf-sat, simple-random-walk]
+- id: aldous-broder-algorithm
+  term:
+    en: Aldous-Broder algorithm
+    vi: thuật toán Aldous-Broder
+  home: D15/05-random-walks-electrical/07-rwg-aldous-broder
+  prerequisites: [spanning-tree, cover-time]
+- id: loop-erased-random-walk
+  term:
+    en: loop-erased random walk
+    vi: bước ngẫu nhiên xóa vòng
+  forms:
+    en: [loop-erased walk, loop-erasure]
+  home: D15/05-random-walks-electrical/08-rwg-wilson
+  prerequisites: [simple-random-walk]
+- id: wilson-algorithm
+  term:
+    en: Wilson's algorithm
+    vi: thuật toán Wilson
+  forms:
+    en: [algorithm of Wilson]
+  home: D15/05-random-walks-electrical/08-rwg-wilson
+  prerequisites: [loop-erased-random-walk, spanning-tree]
+- id: streaming-model
+  term:
+    en: streaming model
+    vi: mô hình luồng dữ liệu
+  forms:
+    en: [streaming models]
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [randomized-algorithm, frequency]
+- id: frequency-moment
+  term:
+    en: frequency moment
+    vi: mômen tần số
+  forms:
+    en: [frequency moments]
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [streaming-model, lp-norm]
+- id: ams-sketch
+  term:
+    en: AMS sketch
+    vi: bản phác thảo AMS
+  forms:
+    en: [AMS sketches]
+  home: D15/06-streaming-sketches/03-skch-ams
+  prerequisites: [frequency-moment, strongly-universal-hashing, finite-field, variance, median-trick]
+- id: count-min-sketch
+  term:
+    en: Count-Min sketch
+    vi: bản phác thảo Count-Min
+  forms:
+    en: [Count-Min sketches]
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [streaming-model, universal-hashing]
+- id: count-sketch
+  term:
+    en: Count Sketch
+    vi: Count Sketch
+  forms:
+    en: [Count Sketches]
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [count-min-sketch, pairwise-independent, median-trick, euclidean-norm]
+- id: heavy-hitter
+  term:
+    en: heavy hitter
+    vi: phần tử xuất hiện nhiều
+  forms:
+    en: [heavy hitters]
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [streaming-model, frequency]
+- id: misra-gries-summary
+  term:
+    en: Misra-Gries summary
+    vi: bản tóm tắt Misra-Gries
+  forms:
+    en: [Misra-Gries summaries]
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [heavy-hitter]
+- id: distinct-elements-estimator
+  term:
+    en: distinct elements estimator
+    vi: bộ ước lượng số phần tử phân biệt
+  forms:
+    en: [distinct elements estimators]
+  home: D15/06-streaming-sketches/06-skch-distinct
+  prerequisites: [frequency-moment, order-statistic, beta-distribution, hash-function]
+- id: morris-counter
+  term:
+    en: Morris counter
+    vi: bộ đếm Morris
+  forms:
+    en: [Morris counters]
+  home: D15/06-streaming-sketches/07-skch-morris
+  prerequisites: [streaming-model, expectation, variance, markov-chain]
 - id: order-dimension
   term:
     en: dimension of a poset
@@ -8467,3 +8633,268 @@
     vi: [các dàn siêu giải được]
   home: D13/09-geometric-lattices/06-glt-modular-flats
   prerequisites: [modular-flat, geometric-lattice]
+- id: cocircuit
+  term:
+    en: cocircuit
+    vi: đối mạch
+  forms:
+    en: [cocircuits]
+    vi: [các đối mạch]
+  home: D13/10-matroid-duality-minors/02-mdm-dual
+  prerequisites: [dual-matroid, matroid-circuit, matroid-hyperplane]
+  mathlib: Matroid.IsCocircuit
+- id: coloop
+  term:
+    en: coloop
+    vi: phần tử đối khuyên
+  forms:
+    en: [coloops]
+    vi: [các phần tử đối khuyên]
+  home: D13/10-matroid-duality-minors/02-mdm-dual
+  prerequisites: [dual-matroid, matroid-loop]
+  mathlib: Matroid.IsColoop
+- id: graph-bond
+  term:
+    en: bond
+    vi: lát cắt tối tiểu
+  forms:
+    en: [bonds, bond of a graph]
+    vi: [các lát cắt tối tiểu]
+  home: D13/10-matroid-duality-minors/02-mdm-dual
+  prerequisites: [graph-cut, bridge, multigraph]
+- id: cographic-matroid
+  term:
+    en: cographic matroid
+    vi: matroid đối đồ thị
+  forms:
+    en: [cographic matroids]
+    vi: [các matroid đối đồ thị]
+  home: D13/10-matroid-duality-minors/04-mdm-planar
+  prerequisites: [graphic-matroid, dual-matroid]
+- id: representable-matroid
+  term:
+    en: representable matroid
+    vi: matroid biểu diễn được
+  forms:
+    en: [representable matroids, representable over a field]
+    vi: [các matroid biểu diễn được]
+  home: D13/10-matroid-duality-minors/05-mdm-representations
+  prerequisites: [matroid, field, column-space]
+- id: binary-matroid
+  term:
+    en: binary matroid
+    vi: matroid nhị phân
+  forms:
+    en: [binary matroids]
+    vi: [các matroid nhị phân]
+  home: D13/10-matroid-duality-minors/06-mdm-binary
+  prerequisites: [representable-matroid, finite-field]
+- id: regular-matroid
+  term:
+    en: regular matroid
+    vi: matroid chính quy
+  forms:
+    en: [regular matroids]
+    vi: [các matroid chính quy]
+  home: D13/10-matroid-duality-minors/06-mdm-binary
+  prerequisites: [representable-matroid, field]
+- id: excluded-minor
+  term:
+    en: excluded minor
+    vi: minor cấm
+  forms:
+    en: [excluded minors]
+    vi: [các minor cấm]
+  home: D13/10-matroid-duality-minors/06-mdm-binary
+  prerequisites: [matroid-minor]
+- id: ingleton-inequality
+  term:
+    en: Ingleton's inequality
+    vi: bất đẳng thức Ingleton
+  forms:
+    en: [inequality of Ingleton]
+    vi: [bất đẳng thức của Ingleton]
+  home: D13/10-matroid-duality-minors/07-mdm-fano-vamos
+  prerequisites: [subspace-sum, dimension, matroid-rank-function]
+- id: connected-matroid
+  term:
+    en: connected matroid
+    vi: matroid liên thông
+  forms:
+    en: [connected matroids, component of a matroid, components of a matroid]
+    vi: [các matroid liên thông, thành phần của matroid]
+  home: D13/10-matroid-duality-minors/08-mdm-connected
+  prerequisites: [matroid-circuit]
+- id: direct-sum-of-matroids
+  term:
+    en: direct sum of matroids
+    vi: tổng trực tiếp của các matroid
+  forms:
+    en: [direct sums of matroids]
+    vi: [các tổng trực tiếp của matroid]
+  home: D13/10-matroid-duality-minors/08-mdm-connected
+  prerequisites: [matroid, matroid-rank-function]
+  mathlib: Matroid.disjointSum
+# D13 Posets, Lattices and Matroids, Chapter 11
+- id: tutte-polynomial
+  term:
+    en: Tutte polynomial
+    vi: đa thức Tutte
+  forms:
+    en: [Tutte polynomials]
+    vi: [các đa thức Tutte]
+  home: D13/11-tutte-polynomial/02-ttp-rank-polynomial
+  prerequisites: [matroid-rank-function, polynomial-ring]
+- id: rank-generating-polynomial
+  term:
+    en: rank generating polynomial
+    vi: đa thức sinh theo hạng
+  forms:
+    en: [rank generating polynomials]
+    vi: [các đa thức sinh theo hạng]
+  home: D13/11-tutte-polynomial/02-ttp-rank-polynomial
+  prerequisites: [tutte-polynomial, matroid-rank-function]
+- id: tutte-grothendieck-invariant
+  term:
+    en: Tutte-Grothendieck invariant
+    vi: bất biến Tutte-Grothendieck
+  forms:
+    en: [Tutte-Grothendieck invariants]
+    vi: [các bất biến Tutte-Grothendieck]
+  home: D13/11-tutte-polynomial/05-ttp-universal
+  prerequisites: [tutte-polynomial, matroid-minor, matroid-loop, coloop, commutative-ring]
+- id: basis-activity
+  term:
+    en: activity of a basis
+    vi: độ hoạt động của cơ sở
+  forms:
+    en: [activity, activities, internally active, externally active]
+    vi: [độ hoạt động, hoạt động trong, hoạt động ngoài]
+  home: D13/11-tutte-polynomial/06-ttp-activities
+  prerequisites: [matroid-base, fundamental-circuit, dual-matroid]
+- id: flow-polynomial
+  term:
+    en: flow polynomial
+    vi: đa thức luồng
+  forms:
+    en: [flow polynomials]
+    vi: [các đa thức luồng]
+  home: D13/11-tutte-polynomial/07-ttp-flows
+  prerequisites: [nowhere-zero-flow, tutte-polynomial]
+- id: nowhere-zero-flow
+  term:
+    en: nowhere-zero flow
+    vi: luồng khác không khắp nơi
+  forms:
+    en: [nowhere-zero flows, flow with values in a group]
+    vi: [các luồng khác không khắp nơi]
+  home: D13/11-tutte-polynomial/07-ttp-flows
+  prerequisites: [multigraph, graph-orientation, abelian-group]
+- id: hyperplane-arrangement
+  term:
+    en: hyperplane arrangement
+    vi: sắp xếp siêu phẳng
+  forms:
+    en: [hyperplane arrangements]
+    vi: [các sắp xếp siêu phẳng]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [affine-subspace, hyperplane]
+- id: central-arrangement
+  term:
+    en: central arrangement
+    vi: sắp xếp tâm
+  forms:
+    en: [central arrangements]
+    vi: [các sắp xếp tâm]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: essential-arrangement
+  term:
+    en: essential arrangement
+    vi: sắp xếp cốt yếu
+  forms:
+    en: [essential arrangements]
+    vi: [các sắp xếp cốt yếu]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: arrangement-in-general-position
+  term:
+    en: arrangement in general position
+    vi: sắp xếp ở vị trí tổng quát
+  forms:
+    en: [arrangements in general position]
+    vi: [các sắp xếp ở vị trí tổng quát]
+  home: D13/12-hyperplane-arrangements/02-har-arrangements
+  prerequisites: [hyperplane-arrangement]
+- id: intersection-poset
+  term:
+    en: intersection poset
+    vi: tập sắp thứ tự các giao
+  forms:
+    en: [intersection posets]
+    vi: [các tập sắp thứ tự các giao]
+  home: D13/12-hyperplane-arrangements/03-har-intersections
+  prerequisites: [hyperplane-arrangement, geometric-lattice]
+- id: characteristic-polynomial-of-arrangement
+  term:
+    en: characteristic polynomial of an arrangement
+    vi: đa thức đặc trưng của sắp xếp
+  forms:
+    en: [characteristic polynomials of arrangements]
+    vi: [các đa thức đặc trưng của sắp xếp]
+  home: D13/12-hyperplane-arrangements/03-har-intersections
+  prerequisites: [intersection-poset, mobius-function-poset, characteristic-polynomial-of-matroid]
+- id: deletion-restriction
+  term:
+    en: deletion and restriction
+    vi: xóa và hạn chế
+  forms:
+    en: [deletion-restriction]
+    vi: [phép xóa và phép hạn chế]
+  home: D13/12-hyperplane-arrangements/04-har-recursion
+  prerequisites: [characteristic-polynomial-of-arrangement]
+- id: finite-field-method
+  term:
+    en: finite field method
+    vi: phương pháp trường hữu hạn
+  forms:
+    en: [method of finite fields]
+    vi: [phương pháp dùng trường hữu hạn]
+  home: D13/12-hyperplane-arrangements/05-har-finite-field
+  prerequisites: [characteristic-polynomial-of-arrangement, finite-field]
+- id: graphical-arrangement
+  term:
+    en: graphical arrangement
+    vi: sắp xếp của đồ thị
+  forms:
+    en: [graphical arrangements]
+    vi: [các sắp xếp của đồ thị]
+  home: D13/12-hyperplane-arrangements/06-har-graphs
+  prerequisites: [hyperplane-arrangement, chromatic-polynomial, bond-lattice]
+- id: braid-arrangement
+  term:
+    en: braid arrangement
+    vi: sắp xếp bện
+  forms:
+    en: [braid arrangements]
+    vi: [các sắp xếp bện]
+  home: D13/12-hyperplane-arrangements/06-har-graphs
+  prerequisites: [graphical-arrangement]
+- id: shi-arrangement
+  term:
+    en: Shi arrangement
+    vi: sắp xếp Shi
+  forms:
+    en: [Shi arrangements]
+    vi: [các sắp xếp Shi]
+  home: D13/12-hyperplane-arrangements/07-har-deformations
+  prerequisites: [braid-arrangement, finite-field-method]
+- id: catalan-arrangement
+  term:
+    en: Catalan arrangement
+    vi: sắp xếp Catalan
+  forms:
+    en: [Catalan arrangements]
+    vi: [các sắp xếp Catalan]
+  home: D13/12-hyperplane-arrangements/07-har-deformations
+  prerequisites: [braid-arrangement, finite-field-method, catalan-number]

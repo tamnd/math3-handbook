@@ -8,7 +8,7 @@ Abel's means are $\sum a_n e^{-n \varepsilon}$, with $x = e^{-\varepsilon}$. The
 
 A function $\varphi \colon [0, \infty) \to \mathbb{R}$ has [[bounded-variation]] on $[0, \infty)$ if there is a number $V$ with $V_0^b(\varphi) \le V$ for all $b > 0$, in the sense of @def:bv-variation. Then $\sum_{n \ge 0} |\varphi(t_n) - \varphi(t_{n+1})| \le V$ for all $0 \le t_0 \le t_1 \le \cdots$
 
-::: theorem thm:smby-cutoff-regular (Means with a cutoff function) {lean="none: Mathlib has no summability methods for divergent series"}
+::: theorem thm:smby-cutoff-regular (Means with a cutoff function)
 Let $\varphi \colon [0, \infty) \to \mathbb{R}$ have bounded variation. Let $\varphi$ be continuous at 0 with $\varphi(0) = 1$, and let $\varphi(t) \to 0$ as $t \to \infty$. If $\sum a_n$ converges with the sum $s$, then $\sum_{n \ge 0} a_n \varphi(n \varepsilon)$ converges for each $\varepsilon > 0$, and
 $$ \lim_{\varepsilon \to 0+} \sum_{n=0}^{\infty} a_n \, \varphi(n \varepsilon) = s . $$ {#eq:smby-cutoff-limit}
 :::
@@ -19,6 +19,9 @@ $$ \sum_{n=0}^{N} a_n \varphi(n \varepsilon) = s_N \, \varphi(N \varepsilon) + \
 As $N \to \infty$, the first part tends to 0, because $(s_N)$ is bounded. The sum on the right converges absolutely, because $\sum_n |w_n(\varepsilon)| \le V$. So the series on the left converges, and
 $$ \sum_{n=0}^{\infty} a_n \, \varphi(n \varepsilon) = \sum_{n=0}^{\infty} s_n \, w_n(\varepsilon) . $$
 Now let $\varepsilon_m \to 0$ be a sequence of positive numbers. We check the conditions of @thm:smby-silverman-toeplitz for the matrix $(w_n(\varepsilon_m))_{m, n}$. The absolute row sums are at most $V$. The row sums telescope to $\varphi(0) - \lim_{t \to \infty} \varphi(t) = 1$. For fixed $n$ both $\varphi(n \varepsilon_m)$ and $\varphi((n + 1) \varepsilon_m)$ tend to $\varphi(0)$, since $\varphi$ is continuous at 0, so $w_n(\varepsilon_m) \to 0$. Hence the matrix is regular, and the limit is $s$ for each sequence $(\varepsilon_m)$.
+:::
+
+::: lean thm:smby-cutoff-regular
 :::
 
 The convergence of $\sum a_n \varphi(n \varepsilon)$ for $\varepsilon > 0$ need not be absolute. For $\varphi(t) = \frac{1}{\ln(e + t)}$ and $a_n = \frac{(-1)^n}{n + 1}$ the absolute values have a divergent sum, like $\sum \frac{1}{n \ln n}$.

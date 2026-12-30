@@ -1,7 +1,7 @@
 ---
 title: Vì sao cần một phép biến đổi mới
 source: content/P3-probability-theory/06-characteristic-functions/01-chf-why.md
-source_hash: "a2ae89b8"
+source_hash: "4afa1f1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,6 +50,9 @@ Với $z, w$ phức và $\theta$ thực:
 4. Viết $z = a + ib$. Theo phần 3, $e^{zx} = e^{ax} \cos bx + i e^{ax} \sin bx$. Lấy đạo hàm phần thực và phần ảo bằng @thm:sin-cos-derivatives rồi gom các số hạng: đạo hàm là $(a + ib) e^{ax} (\cos bx + i \sin bx) = z e^{zx}$.
 :::
 
+::: lean lem:chf-complex-exp
+:::
+
 Phần 1 với $z = i\alpha$ và $w = i\beta$ nói rằng $e^{i(\alpha + \beta)} = e^{i\alpha} e^{i\beta}$. Phần thực và phần ảo của đẳng thức này là các công thức cộng của @prop:elem-addition. Phép nhân với $e^{i\theta}$ là phép quay mặt phẳng một góc $\theta$.
 
 ## Biến ngẫu nhiên phức
@@ -59,6 +62,9 @@ Một hàm phức là khả tích khi phần thực và phần ảo của nó kh
 ::: definition def:chf-complex-expectation (Biến ngẫu nhiên phức và kỳ vọng của nó)
 Một **biến ngẫu nhiên phức** là một ánh xạ $Z = U + iV$ từ một không gian xác suất vào $\mathbb{C}$ có phần thực $U$ và phần ảo $V$ là các biến ngẫu nhiên. Nó khả tích nếu $\mathbb{E}\lvert Z \rvert < \infty$, và khi đó kỳ vọng của nó là
 $$ \mathbb{E}[Z] = \mathbb{E}[U] + i \, \mathbb{E}[V] . $$
+:::
+
+::: lean def:chf-complex-expectation
 :::
 
 Vì $\max(\lvert U \rvert, \lvert V \rvert) \le \lvert Z \rvert \le \lvert U \rvert + \lvert V \rvert$, biến $Z$ khả tích khi và chỉ khi $U$ và $V$ khả tích. Kỳ vọng tuyến tính với các hệ số phức: $\mathbb{E}[cZ + W] = c \, \mathbb{E}[Z] + \mathbb{E}[W]$, như ta kiểm tra bằng cách viết ra phần thực và phần ảo của $cZ$. Ngoài ra $\mathbb{E}[\overline{Z}] = \overline{\mathbb{E}[Z]}$. Nếu $Z = g(X)$ với một biến ngẫu nhiên $X$ có phân phối $\mu$ và một hàm Borel $g : \mathbb{R} \to \mathbb{C}$, thì công thức đổi biến (@thm:pexp-change-variables), áp dụng cho phần thực và phần ảo, cho $\mathbb{E}[g(X)] = \int g \, d\mu$.
@@ -72,6 +78,9 @@ Nếu $Z$ là một biến ngẫu nhiên phức khả tích, thì $\lvert \mathb
 ::: proof
 Nếu $\mathbb{E}[Z] = 0$ thì không có gì phải chứng minh. Ngược lại, đặt $w = \overline{\mathbb{E}[Z]} / \lvert \mathbb{E}[Z] \rvert$, sao cho $\lvert w \rvert = 1$ và $w \, \mathbb{E}[Z] = \lvert \mathbb{E}[Z] \rvert$. Khi đó $\mathbb{E}[wZ] = \lvert \mathbb{E}[Z] \rvert$ là số thực, nên nó bằng phần thực của nó:
 $$ \lvert \mathbb{E}[Z] \rvert = \mathbb{E}[\operatorname{Re}(wZ)] \le \mathbb{E}\lvert wZ \rvert = \mathbb{E}\lvert Z \rvert . $$
+:::
+
+::: lean lem:chf-modulus
 :::
 
 Trong @ex:chf-circle, trung bình của các điểm có môđun $1$ có môđun $0.2742$ tại $t = 3$. Dấu bằng trong @lem:chf-modulus chỉ xảy ra khi các điểm có cùng một hướng, hầu chắc chắn, và điều này xảy ra với mọi $t$ chỉ khi $X$ là hằng số.

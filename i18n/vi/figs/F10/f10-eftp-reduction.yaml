@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-eftp-reduction.py in Vietnamese.
+alt:
+  f10-eftp-reduction: "Hai cột hạng thức nối với nhau bằng các mũi tên hướng xuống, mỗi mũi tên có nhãn là quy tắc mà nó dùng. Bên trái: s k k a trở thành k a (k a) theo quy tắc của s, rồi thành a theo quy tắc của k. Bên phải: s (k f) (s k k) x trở thành k f x (s k k x) theo quy tắc của s, rồi thành f (s k k x) theo quy tắc của k, rồi thành f (k x (k x)) theo quy tắc của s, rồi thành f x theo quy tắc của k. Ở trên cùng là hai quy tắc: k x y rút gọn thành x, và s x y z rút gọn thành x z (y z)."

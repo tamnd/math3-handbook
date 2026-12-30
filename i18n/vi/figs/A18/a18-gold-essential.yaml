@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-gold-essential.py in Vietnamese.
+alt:
+  a18-gold-essential: "Hai khung gồm các điểm nguyên. Bên trái: các điểm của hình vuông từ trừ 3 tới 3 theo cả hai tọa độ. Các điểm có x trừ y chia hết cho 3 thì lớn và có màu, các điểm khác thì nhỏ và màu xám. Ba đoạn thẳng qua gốc tọa độ, dọc theo trục x, trục y và đường thẳng y bằng trừ x, kết thúc tại các điểm có màu 3 0, 0 3 và 3 trừ 3, nơi mỗi đường thẳng gặp W lần đầu tiên. Bên phải: đường thẳng qua 1 1 và đường thẳng qua 1 trừ 1 chỉ cắt nhau tại gốc tọa độ. Các điểm của đường thẳng thứ nhất có màu, các điểm của đường thẳng thứ hai màu sẫm."

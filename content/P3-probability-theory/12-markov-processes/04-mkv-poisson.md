@@ -14,11 +14,14 @@ Let $\lambda > 0$. A **Poisson process** of rate $\lambda$ is a family $(N_t)_{t
 3. $N_t - N_s \sim \operatorname{Poisson}(\lambda (t - s))$ for $s < t$.
 :::
 
+::: lean def:mkv-poisson-process
+:::
+
 The finite-dimensional laws are fixed by parts 2 and 3, so all Poisson processes of rate $\lambda$ have the same law on the paths. The construction is the one of the counter. Let $G_1, G_2, \ldots$ be independent with the law $\operatorname{Exp}(\lambda)$, let $T_n = G_1 + \cdots + G_n$ be the arrival times, with $T_0 = 0$, and let
 $$ N_t = \#\{n \ge 1 : T_n \le t\} . $$ {#eq:mkv-gaps}
 By the strong law $T_n / n \to 1 / \lambda$, so almost surely $T_n \to \infty$ and $N_t$ is finite for each $t$. Part 1 holds on this event.
 
-::: theorem thm:mkv-poisson-increments (The counts are Poisson)
+::: theorem thm:mkv-poisson-increments (The counts are Poisson) {lean="none: the proof needs the joint law of the arrival times of the process built from independent exponential gaps, which this library has not computed yet"}
 The process @eq:mkv-gaps is a Poisson process of rate $\lambda$. Moreover, for each $t \ge 0$ the shifted process $N_{t+u} - N_t$, $u \ge 0$, is a Poisson process of rate $\lambda$ that is independent of $\mathcal{F}_t = \sigma(N_s : s \le t)$.
 :::
 
@@ -32,13 +35,13 @@ The density @eq:mkv-poisson-density is a product. So given $N_t = n$, the times 
 
 The proof gave more than the counts. On $\{N_t = n\}$ the density of $(T_1, \ldots, T_n)$, after $R$ is integrated out, is $\lambda^n e^{-\lambda t}$ on the simplex, a constant. Divide by $\mathbb{P}(N_t = n)$.
 
-::: proposition prop:mkv-order-statistics (Arrivals given the count)
+::: proposition prop:mkv-order-statistics (Arrivals given the count) {lean="none: the proof needs the joint density of the arrival times, which this library has not computed yet"}
 Given $N_t = n$, the arrival times $(T_1, \ldots, T_n)$ have the density $n! / t^n$ on $\{0 < t_1 < \cdots < t_n < t\}$. This is the law of $n$ independent uniform points of $[0, t]$, put in increasing order.
 :::
 
 The order of $n$ independent uniform points is uniform over the $n!$ orders, and the sorted vector has the density $n! / t^n$ on the simplex. So a second way to build the process on $[0, t]$ is to draw $N_t \sim \operatorname{Poisson}(\lambda t)$, then $N_t$ uniform points, and sort them. The Go code builds the process in both ways.
 
-::: algorithm alg:mkv-poisson (The Poisson process by gaps and by order statistics)
+::: algorithm alg:mkv-poisson (The Poisson process by gaps and by order statistics) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/markov/markov.go region=poisson
 // PoissonByGaps returns the arrival times in [0, T] of a Poisson process of
 // rate lambda, built from independent exponential gaps.

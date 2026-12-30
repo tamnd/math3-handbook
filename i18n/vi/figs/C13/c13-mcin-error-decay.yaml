@@ -1,0 +1,10 @@
+# The labels of figs/C13/c13-mcin-error-decay.py in Vietnamese.
+'$\text{MC}, d = 10$': '$\text{MC}, d = 10$'
+'$\text{MC}, d = 2$': '$\text{MC}, d = 2$'
+'$\text{MC}, d = 1$': '$\text{MC}, d = 1$'
+'$\text{midpoint}, d = 1$': '$\text{trung điểm}, d = 1$'
+'$\text{midpoint}, d = 2$': '$\text{trung điểm}, d = 2$'
+'$\text{midpoint}, d = 10$': '$\text{trung điểm}, d = 10$'
+'$\text{error}$': '$\text{sai số}$'
+alt:
+  c13-mcin-error-decay: "Một đồ thị log-log của sai số theo n từ 1 đến một triệu. Ba đường thẳng song song có hệ số góc âm một phần hai là các sai số Monte Carlo với d = 1, 2 và 10, đường của d = 10 cao nhất. Các điểm được đánh dấu cho thấy công thức trung điểm: với d = 1 chúng giảm nhanh đến 10 mũ âm 13, với d = 2 chúng giảm với hệ số góc âm một, và với d = 10 chúng ở gần 10 mũ âm 1 và cắt lên trên đường Monte Carlo."

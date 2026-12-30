@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Abel và hàm zeta"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/04-smby-abel.md
-source_hash: "e0ca9acf"
+source_hash: "4d5a53e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Với $\operatorname{Re} s > 1$, chuỗi $\sum_{n \ge 1} n^{-s}$ là $\zeta(s)$.
 $$ \sum_{n=1}^{\infty} (-1)^{n-1} n^{-s} = \zeta(s) - 2 \sum_{n=1}^{\infty} (2n)^{-s} = (1 - 2^{1-s}) \, \zeta(s) , \qquad \operatorname{Re} s > 1 . $$ {#eq:smby-eta}
 Vế phải có nghĩa trên toàn mặt phẳng. Tại $s = 1$, thừa số $1 - 2^{1-s}$ có một không điểm và $\zeta$ có một cực điểm đơn, nên tích có một điểm kỳ dị bỏ được tại đó. Vế trái chỉ hội tụ với $\operatorname{Re} s > 0$. Tổng Abel của nó tồn tại với mọi $s$.
 
-::: theorem thm:smby-abel-eta (Tổng Abel và hàm zeta) {lean="none: Mathlib có định lý giới hạn Abel và hàm zeta, nhưng không có tổng Abel của chuỗi phân kỳ"}
+::: theorem thm:smby-abel-eta (Tổng Abel và hàm zeta)
 Với mỗi $s \in \mathbb{C}$, chuỗi $\sum_{n \ge 1} (-1)^{n-1} n^{-s}$ có tổng Abel là $(1 - 2^{1-s}) \, \zeta(s)$. Tại $s = 1$, biểu thức này được hiểu là giá trị giới hạn, và giá trị đó là $\ln 2$.
 :::
 
@@ -44,6 +44,9 @@ $$ G_m(s, x) = \sum_{n=1}^{\infty} (-1)^{n-1} n^m x^n \, n^{-s-m} = \sum_{n=1}^{
 *Bước 4: giới hạn.* Theo bước 2, hàm $x \mapsto G_m(s, x)$ liên tục tại $x = 1$. Vậy tổng Abel tồn tại, và bằng $L(s) = G_m(s, 1)$. Vế trái không phụ thuộc vào $m$, và với mỗi $s$ luôn có ít nhất một $m$ dùng được. Theo bước 2, hàm $L$ là hàm nguyên.
 
 *Bước 5: giá trị.* Với $\operatorname{Re} s > 1$, chuỗi hội tụ, và $L(s) = (1 - 2^{1-s}) \zeta(s)$ theo định lý Abel và @eq:smby-eta. Cả hai vế chỉnh hình trên $\mathbb{C} \setminus \{1\}$ theo @thm:gz-functional-equation. Tập này liên thông, nên hai vế bằng nhau trên tập đó theo định lý đồng nhất (@thm:cif-identity). Tại $s = 1$, chuỗi là $1 - \frac12 + \frac13 - \cdots = \ln 2$, và $L(1) = \ln 2$ theo định lý Abel. Vì $L$ liên tục, đây cũng là giới hạn của $(1 - 2^{1-s}) \zeta(s)$ khi $s \to 1$.
+:::
+
+::: lean thm:smby-abel-eta
 :::
 
 Với $\operatorname{Re} s > 1$, ta có thể lấy $m = 0$ và $x = 1$ trong @eq:smby-abel-integral, và $h_0(e^{-t}) = \frac{1}{e^t + 1}$ cho

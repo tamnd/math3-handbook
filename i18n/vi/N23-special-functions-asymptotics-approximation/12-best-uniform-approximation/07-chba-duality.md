@@ -1,7 +1,7 @@
 ---
 title: "Tính đối ngẫu và xấp xỉ trung bình"
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/07-chba-duality.md
-source_hash: "89d84b36"
+source_hash: "22f9447b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Khoảng cách từ $f$ đến $V$ là một giá trị nhỏ nhất trên $V$. Nó cũng là một giá trị lớn nhất trên những bộ trọng số nhất định. Mỗi xấp xỉ cho một cận trên của khoảng cách, mỗi bộ trọng số cho một cận dưới, và các cận tốt nhất ở hai phía trùng nhau.
 
-::: theorem thm:chba-duality (Tính đối ngẫu) {lean="none: Mathlib không có định lý nào về xấp xỉ đều tốt nhất; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-duality (Tính đối ngẫu)
 Cho $V \subseteq C(K)$ là một không gian tuyến tính có số chiều $n \ge 1$, và cho $f \in C(K)$ với $f \notin V$. Khi đó
 $$ \operatorname{dist}(f, V) = \max \sum_{i=1}^k c_i \, f(x_i) . $$
 Ở đây giá trị lớn nhất được lấy trên mọi cách chọn $k \le n + 1$ điểm $x_i \in K$ và các số thực $c_i$ sao cho $\sum_i |c_i| = 1$ và $\sum_i c_i v(x_i) = 0$ với mọi $v \in V$.
@@ -19,6 +19,9 @@ $$ \operatorname{dist}(f, V) = \max \sum_{i=1}^k c_i \, f(x_i) . $$
 ::: proof
 Với những điểm và số như vậy và với $u \in V$, ta có $\sum c_i f(x_i) = \sum c_i (f - u)(x_i) \le \lVert f - u \rVert$. Vậy mỗi tổng này không vượt quá khoảng cách. Bây giờ cho $p$ là một xấp xỉ tốt nhất (@prop:chba-existence) và $e = f - p$, rồi lấy các điểm và các số $\lambda_i$ của @prop:chba-certificate. Với $c_i = \lambda_i \operatorname{sgn} e(x_i)$ ta có $\sum |c_i| = 1$, và theo @eq:chba-certificate
 $$ \sum_i c_i f(x_i) = \sum_i c_i e(x_i) = \sum_i \lambda_i |e(x_i)| = \lVert e \rVert = \operatorname{dist}(f, V) . $$
+:::
+
+::: lean thm:chba-duality
 :::
 
 Trong giải tích hàm, khoảng cách từ một điểm đến một không gian con của một không gian định chuẩn là giá trị lớn nhất của một phiếm hàm có chuẩn 1 và triệt tiêu trên không gian con ấy (@prop:hahn-distance). Định lý trên nói rằng ở đây chỉ cần một tổng hữu hạn của nhiều nhất $n + 1$ giá trị tại các điểm.
@@ -35,7 +38,7 @@ $$ E_n(f) \ge \frac{1}{n + 1} \Big| \tfrac12 f(\eta_0) - f(\eta_1) + f(\eta_2) -
 
 Nếu sai số được phép lớn trên một tập nhỏ, ta đo sai số bằng tích phân của giá trị tuyệt đối của nó. Với $f \in L^1[-1, 1]$ đặt $\lVert f \rVert_1 = \int_{-1}^1 |f(x)| \, dx$. Một xấp xỉ tốt nhất theo chuẩn này được gọi là một *xấp xỉ trung bình* tốt nhất. Tiêu chuẩn ở đây có cùng dạng với tiêu chuẩn Kolmogorov, với một tích phân thay cho các điểm cực trị.
 
-::: theorem thm:chba-mean (Xấp xỉ trung bình tốt nhất) {lean="none: Mathlib không có tiêu chuẩn nào cho xấp xỉ tốt nhất trong không gian L1; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-mean (Xấp xỉ trung bình tốt nhất)
 Cho $V$ là một không gian con tuyến tính của $L^1[-1, 1]$, cho $f \in L^1[-1, 1]$ và $p \in V$. Khi đó $\lVert f - p \rVert_1 \le \lVert f - u \rVert_1$ với mọi $u \in V$ khi và chỉ khi
 $$ \Big| \int_{-1}^1 q \, \operatorname{sgn}(f - p) \, dx \Big| \le \int_{\{f = p\}} |q| \, dx \qquad \text{với mọi } q \in V . $$ {#eq:chba-mean}
 :::
@@ -51,9 +54,12 @@ Ngược lại, giả sử $p$ là tốt nhất và $q \in V$. Với $0 < t \le 
 $$ 0 \le \frac{\lVert e - tq \rVert_1 - \lVert e \rVert_1}{t} \to D(q) \qquad (t \to 0+) . $$
 :::
 
+::: lean thm:chba-mean
+:::
+
 Nếu $f = p$ chỉ trên một tập có độ đo 0, thì điều kiện là $\int q \operatorname{sgn}(f - p) \, dx = 0$ với mọi $q \in V$. Điều kiện này chỉ phụ thuộc những chỗ mà $f - p$ đổi dấu, và không phụ thuộc độ lớn của $f - p$. Đối với các đa thức, có một cách chọn những chỗ này dùng được cho nhiều hàm $f$ cùng một lúc: đó là các không điểm của $U_{n+1}$. Các không điểm này là $x_k = \cos \frac{k\pi}{n + 2}$ với $1 \le k \le n + 1$, vì $U_{n+1}(\cos \theta) = \frac{\sin (n+2)\theta}{\sin \theta}$.
 
-::: corollary cor:chba-canonical (Nội suy tại các không điểm của $U_{n+1}$) {lean="none: Mathlib có các không điểm của các đa thức Chebyshev loại hai, nhưng không có tiêu chuẩn nào cho xấp xỉ tốt nhất trong không gian L1"}
+::: corollary cor:chba-canonical (Nội suy tại các không điểm của $U_{n+1}$)
 Cho $n \ge 0$.
 
 1. Với mỗi đa thức $q$ bậc nhiều nhất là $n$, ta có $\int_{-1}^1 q \, \operatorname{sgn} U_{n+1} \, dx = 0$.
@@ -68,6 +74,9 @@ $$ \lVert f - p \rVert_1 = \Big| \int_{-1}^1 f \, \operatorname{sgn} U_{n+1} \, 
 *Phần 2.* Có một dấu $\sigma$ với $\operatorname{sgn}(f - p) = \sigma \operatorname{sgn} U_{n+1}$ bên ngoài một tập hữu hạn. Theo phần 1, vế trái của @eq:chba-mean bằng 0 với mọi $q \in \mathcal{P}_n$. Vậy $p$ là tốt nhất. Hơn nữa $\lVert f - p \rVert_1 = \sigma \int (f - p) \operatorname{sgn} U_{n+1} \, dx$, và theo phần 1 số hạng chứa $p$ bằng 0.
 
 *Phần 3.* Hàm $e = f - p$ có $n + 1$ không điểm $x_k$. Nếu hàm này có thêm một không điểm trong $(-1, 1)$, thì theo định lý Rolle, $e'$ có ít nhất $n + 1$ không điểm, $e''$ có ít nhất $n$ không điểm, và cứ thế, và $e^{(n+1)} = f^{(n+1)}$ có ít nhất một không điểm. Nếu $e$ không đổi dấu tại một $x_k$ nào đó, thì $e'(x_k) = 0$, và $e'$ có không điểm này cùng với $n$ không điểm khác ở giữa các $x_k$. Điều này cho cùng mâu thuẫn như trên.
+:::
+
+::: lean cor:chba-canonical
 :::
 
 @fig:chba-mean cho thấy trường hợp $n = 3$.

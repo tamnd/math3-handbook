@@ -10,7 +10,7 @@ In 1807 Joseph Fourier sent a memoir on the flow of heat to the Paris Institute.
 
 ## Where it goes
 
-In Chapter 9 the addition formulas show that $a\sin x + b\cos x$ is one sinusoid $R\sin(x + \varphi)$, with the amplitude $R = \sqrt{a^2 + b^2}$ (@thm:afm-harmonic). Chapter 12 solves equations such as $\sin x = c$ and $\cos x < -\frac12$; this chapter shows why they have infinitely many solutions, one or two in each period. In N1 the slope of the graph of the sine at $x$ turns out to be $\cos x$, and the sinusoids become the solutions of the equation of a spring.
+In Chapter 9 the addition formulas show that $a\sin x + b\cos x$ is one sinusoid $R\sin(x + \varphi)$, with the amplitude $R = \sqrt{a^2 + b^2}$ (@thm:afm-harmonic). Chapter 12 solves equations such as $\sin x = c$ and inequalities such as $\cos x < -\frac12$; this chapter shows why they have infinitely many solutions, one or two in each period. In N1 the slope of the graph of the sine at $x$ turns out to be $\cos x$, and the sinusoids become the solutions of the equation of a spring.
 
 ## Other books
 

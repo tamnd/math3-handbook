@@ -1,0 +1,13 @@
+---
+title: What is known
+---
+
+**Walks and eigenvalues.** The eigenvalues of the Laplacian $L$ give a finer view of the walk. Let $0 = \mu_1 \le \mu_2 \le \dots \le \mu_n$ be its eigenvalues, and let $h(G)$ be the edge expansion, the least ratio $e(S, V \setminus S)/|S|$ over the sets $S$ with $1 \le |S| \le n/2$. D3 Chapter 10 states the inequality of Cheeger for graphs (@thm:gmx-cheeger): $\mu_2 \le 2h(G)$, and $h(G) \le \sqrt{2k\mu_2}$ when $G$ is $k$-regular. It proves the first half. On a $k$-regular graph the walk matrix is $P = I - L/k$, so a large $\mu_2$ means a graph with no narrow cut, and the lazy walk $(I + P)/2$ forgets its start fast.
+
+**Connectivity in small space.** Are the vertices $s$ and $t$ of an undirected graph in the same component? Walk from $s$ for $4m(n - 1)$ steps, and answer "yes" if the walk meets $t$. By @prop:rwg-cover-upper and Markov's inequality, the walk covers the component of $s$ with probability at least $\frac{1}{2}$. So the answer "yes" is always right, and a wrong "no" has probability at most $\frac{1}{2}$. The algorithm stores only the current vertex and a counter, that is, $O(\ln n)$ bits. This is the result of Aleliunas, Karp, Lipton, Lovász and Rackoff [@aleliunas1979], and they also proved the bound $2m(n - 1)$ on the cover time [@levin2017]. D16 treats the removal of the coins from this algorithm and from small-space computation in general. A preprint by OpenAI of 23 September 2026 claims that coins do not help in logarithmic space, even with two-sided error, $\mathrm{L} = \mathrm{RL} = \mathrm{BPL}$; on 2026-12-29 it is not refereed [@openai2026am].
+
+**Cover times.** @thm:rwg-matthews brackets the cover time within a factor of order $\ln n$. On the binary tree of depth $k$ with $n$ vertices the cover time is $(2 + o(1))(\ln 2)nk^2$; the upper bound is in [@levin2017], and Aldous showed that it is sharp. On the torus $\mathbb{Z}_n^2$ with $n^2$ vertices the cover time is asymptotic to $\frac{4}{\pi}n^2(\ln n)^2$, by Dembo, Peres, Rosen and Zeitouni [@levin2017]. Feige proved that every connected graph on $n$ vertices has the cover time at least $(1 + o(1))n\ln n$ [@feige1995]. He also proved the upper bound $(\frac{4}{27} + o(1))n^3$, and the lollipop graphs of @sec:rwg-commute show that the constant cannot be lowered [@levin2017].
+
+**Spanning trees.** The tree drawn by Wilson's algorithm is the start of a large theory of uniform spanning trees and forests on infinite graphs, in the book of Lyons and Peres [@lyonsperes2016].
+
+**What comes next.** The walks of this chapter read a graph that the algorithm can store. Chapter 6 turns to data that pass by once, too many to store, and to sketches that keep a few random numbers.

@@ -93,9 +93,9 @@ $\sqrt{101} \approx 10.05$ (true $10.0499$, error bound $\frac{1}{8000}$). $\sqr
 ::: example ex:rfc-pendulum (The pendulum clock)
 A pendulum of length $L$ swinging through small angles has period $T = 2\pi\sqrt{L/g}$, with $g = 9.81$ metres per second squared. For $L = 1$ m, $T = 2.006$ s. The formula itself rests on the [[small-angle-approximation|small-angle approximation]] $\sin\theta \approx \theta$ for the pull of gravity.
 
-On a warm day the rod grows longer by $0.1\%$. The new period is
-$$ T\sqrt{1.001} \approx T\left(1 + \frac{0.001}{2}\right) = 1.0005\,T. $$
-The clock runs $0.05\%$ slow. A day has $86\,400$ seconds, so the clock loses about $0.0005 \cdot 86\,400 = 43$ seconds a day.
+On a warm day the rod grows longer by $0.01\%$. The new period is
+$$ T\sqrt{1.0001} \approx T\left(1 + \frac{0.0001}{2}\right) = 1.00005\,T. $$
+The clock runs $0.005\%$ slow. A day has $86\,400$ seconds, so the clock loses about $0.00005 \cdot 86\,400 = 4.32$ seconds a day.
 :::
 
 ::: example ex:rfc-interest (Compound interest and the rule of 70)

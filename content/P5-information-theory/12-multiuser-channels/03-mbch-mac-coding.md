@@ -76,7 +76,7 @@ For one sender we could throw out the bad half of the messages and pass to a sma
 
 ::: check chk:mbch-mac-coding
 1. Where does the proof use that $X_1^n$ and $X_2^n$ are drawn independently?
-2. For the adder with fair bits, which of the three exponents is 0 at the point $(1, \frac12)$?
+2. For the adder with fair bits, which of the three exponents are 0 at the point $(1, \frac12)$?
 3. Two senders share the time with $\lambda = \frac13$ and $n = 100$. How many places does each code get, and how many are left?
 4. In the lemma let $X = Y$ and let $U$ be constant. What does the bound say?
 :::

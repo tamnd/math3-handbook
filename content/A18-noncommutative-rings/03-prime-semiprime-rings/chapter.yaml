@@ -1,0 +1,5 @@
+title: Prime and semiprime rings
+budget: 26
+concepts: [noncommutative-prime-ideal, prime-ring, semiprime-ring, m-system, prime-radical, levitzki-theorem]
+figures: [a18-prsr-opening, a18-prsr-triangular, a18-prsr-msystem, a18-prsr-minimal, a18-prsr-levitzki, a18-prsr-radicals, a18-prsr-matrices]
+sources: [lam2001, goodearlwarfield2004, kothe1930, krull1928c, levitzki1950, mccoy1949, levitzki1951, utumi1963, levitzki1945, amitsur1956, greenfeld2017, mathlib2026]

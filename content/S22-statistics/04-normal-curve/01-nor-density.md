@@ -61,7 +61,7 @@ The mirror in the line $x = c$ sends the point $(c - t, y)$ to the point $(c + t
 :::
 
 ::: remark rem:nor-mean
-A density curve also has a mean: the point on the $x$-axis where the region under the curve would balance, if it were cut out of a flat sheet of metal. Its exact definition needs calculus, which you meet in N1. For a list of data whose histogram follows the curve closely, the mean of the list is close to the mean of the curve. For a symmetric curve, the balance point is the centre, so the mean and the median are equal. On a curve with a long tail to the right, the mean lies to the right of the median, as for data in Chapter 2.
+Each density curve of this book also has a mean: the point on the $x$-axis where the region under the curve would balance, if it were cut out of a flat sheet of metal. Its exact definition needs calculus, which you meet in N1. For a list of data whose histogram follows the curve closely, the mean of the list is close to the mean of the curve. For a symmetric curve, the balance point is the centre, so the mean and the median are equal. On a curve with a long tail to the right, the mean lies to the right of the median, as for data in Chapter 2.
 :::
 
 ::: check chk:nor-density

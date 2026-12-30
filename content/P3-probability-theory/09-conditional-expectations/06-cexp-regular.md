@@ -13,6 +13,9 @@ Let $(E, \mathcal{E})$ and $(D, \mathcal{D})$ be measurable spaces. A **probabil
 We write $\kappa(y, dx)$ for the law $\kappa(y, \cdot)$.
 :::
 
+::: lean def:cexp-kernel
+:::
+
 The transition matrix $P$ of a Markov chain on $S$ is a kernel from $S$ to $S$, with $\kappa(i, B) = \sum_{j \in B} P(i, j)$. In the example above, $\kappa(y, dx) = y e^{-yx} \, dx$ on $(0, \infty)$, and $y \mapsto \kappa(y, (x, \infty)) = e^{-yx}$ is continuous. @fig:cexp-kernel draws this kernel as a family of densities.
 
 ::: figure fig:cexp-kernel {fig=p3-cexp-kernel width=1.0 panels=2}
@@ -23,6 +26,9 @@ A two-step model: $Y$ has the density $y e^{-y}$, and given $Y = y$ the variable
 Let $X$ be a random element of $(D, \mathcal{D})$ and $Y$ a random element of $(E, \mathcal{E})$. A **regular conditional law** of $X$ given $Y$ is a probability kernel $\kappa$ from $E$ to $D$ with
 $$ \kappa(Y, B) = \mathbb{P}(X \in B \mid Y) \qquad \text{almost surely, for each } B \in \mathcal{D} . $$
 It is also called a regular conditional distribution.
+:::
+
+::: lean def:cexp-regular
 :::
 
 So a regular conditional law is a choice of versions of all the conditional probabilities $\mathbb{P}(X \in B \mid Y)$ that is a probability for each value of $Y$, the good joint choice that @ex:cexp-bad-versions asked for. By @eq:cexp-defining and the Doob-Dynkin lemma, $\kappa$ is a regular conditional law exactly when
@@ -51,6 +57,9 @@ For $B = (-\infty, x]$, the function $y \mapsto \kappa(y, B)$ is the limit of $g
 For the uniqueness, $\kappa(Y, (-\infty, q]) = \kappa'(Y, (-\infty, q])$ almost surely for each rational $q$. So the distribution functions of $\kappa(y, \cdot)$ and $\kappa'(y, \cdot)$ agree at all rationals, outside a $\mathbb{P}_Y$-null set. They are right-continuous, so they agree everywhere, and the laws are equal.
 :::
 
+::: lean thm:cexp-regular-exists
+:::
+
 The same proof, with small changes, works for $X$ with values in $\mathbb{R}^d$. It also works in each space that is in a bijection with a Borel subset of $\mathbb{R}$ that is measurable with a measurable inverse, such as a complete separable metric space. Conditioning on $\mathcal{G}$ in place of $Y$ is the case $(E, \mathcal{E}) = (\Omega, \mathcal{G})$ with $Y(\omega) = \omega$.
 
 ## Disintegration
@@ -65,6 +74,9 @@ If $f(Y, X)$ is integrable, then $\mathbb{E}[f(Y, X) \mid Y] = h(Y)$, with $h(y)
 
 ::: proof
 Let $\mathcal{C}$ be the class of the sets $C \in \mathcal{E} \otimes \mathcal{D}$ for which $y \mapsto \kappa(y, C_y)$ is measurable, where $C_y = \{x : (y, x) \in C\}$, and for which @eq:cexp-disintegration holds with $f = \mathbf{1}_C$. For a rectangle $C = A \times B$, $\kappa(y, C_y) = \mathbf{1}_A(y) \kappa(y, B)$, and @eq:cexp-disintegration is @eq:cexp-regular. The class $\mathcal{C}$ is closed under proper differences and increasing unions, by linearity and monotone convergence. The rectangles form a π-system that generates $\mathcal{E} \otimes \mathcal{D}$, so $\mathcal{C} = \mathcal{E} \otimes \mathcal{D}$ by the π-λ theorem. By linearity @eq:cexp-disintegration holds for simple $f \ge 0$, then by monotone convergence for measurable $f \ge 0$, and for integrable $f(Y, X)$ by splitting $f = f^+ - f^-$. Here $h$ is measurable as a limit of measurable functions. For the conditional form, apply @eq:cexp-disintegration to $f(y, x) \mathbf{1}_A(y)$. This gives $\mathbb{E}[f(Y, X) \mathbf{1}_{\{Y \in A\}}] = \mathbb{E}[h(Y) \mathbf{1}_{\{Y \in A\}}]$, which is @eq:cexp-defining for $\sigma(Y)$.
+:::
+
+::: lean thm:cexp-disintegration
 :::
 
 In the language of measures, @eq:cexp-disintegration with $f = \mathbf{1}_C$ says that the joint law of $(Y, X)$ is $\mathbb{P}_Y \otimes \kappa$, the measure $C \mapsto \int \kappa(y, C_y) \, \mathbb{P}_Y(dy)$. This splitting of a law on a product into a law of the first coordinate and a kernel is a **disintegration**. For independent $X$ and $Y$ the constant kernel $\kappa(y, \cdot) = \mathbb{P}_X$ works, and the theorem is Tonelli's theorem for the product law.
@@ -88,6 +100,9 @@ Let $\kappa$ be a regular conditional law of $X$ given a real variable $Y$, and 
 1. The two kernels differ only on $\{y_0\}$, a $\mathbb{P}_Y$-null set, so the integrals in @eq:cexp-regular agree.
 
 2. By @eq:cexp-regular with $A = (y_0 - \varepsilon, y_0 + \varepsilon)$, the conditional probability is the average of $\kappa(y, B)$ over $A$ for the law $\mathbb{P}_Y$. For small $\varepsilon$ the integrand is within any given distance of $\kappa(y_0, B)$ on $A$, so the average is too.
+:::
+
+::: lean prop:cexp-borel-kolmogorov
 :::
 
 On the sphere of @rem:ce-borel-kolmogorov, the kernel of the longitude given the latitude is uniform for every latitude, and the kernel of the latitude given the longitude has the density $\frac12 \cos \varphi$ for every longitude. Both kernels are continuous, and part 2 selects the uniform law on the equator and the law $\frac12 \cos \varphi \, d\varphi$ on the meridian $\Lambda = 0$. These are the limits that P1 found. The two answers belong to two different variables, $\Phi$ and $\Lambda$, as @pit:ce-condition-on-variable warned.

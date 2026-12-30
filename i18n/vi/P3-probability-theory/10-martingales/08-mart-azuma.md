@@ -1,7 +1,7 @@
 ---
 title: Bất đẳng thức Azuma-Hoeffding
 source: content/P3-probability-theory/10-martingales/08-mart-azuma.md
-source_hash: "5b320b54"
+source_hash: "7caacc05"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bất đẳng thức Hoeffding (P1, @thm:hoeffding) cho một đuôi Gauss đố
 
 ## Martingale có số gia bị chặn
 
-::: proposition prop:mart-azuma (Bất đẳng thức Azuma-Hoeffding)
+::: proposition prop:mart-azuma (Bất đẳng thức Azuma-Hoeffding) {lean="none: chứng minh cần dạng có điều kiện của bổ đề Hoeffding, mà Mathlib không có và thư viện này chưa chứng minh"}
 1. Cho $(M_n)$ là một martingale với $\lvert M_k - M_{k-1} \rvert \le c_k$ cho các hằng số $c_k$ và mọi $k \ge 1$. Khi đó với mỗi $s > 0$,
 $$ \mathbb{P}(M_n - M_0 \ge s) \le \exp\Big(-\frac{s^2}{2 \sum_{k=1}^n c_k^2}\Big) , $$ {#eq:mart-azuma}
 và cùng cận đó đúng cho $\mathbb{P}(M_n - M_0 \le -s)$.

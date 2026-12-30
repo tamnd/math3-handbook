@@ -14,7 +14,7 @@ Let $A$ and $B$ be mutually exclusive events with $P(A) > 0$ and $P(B) > 0$. The
 Because $A$ and $B$ are mutually exclusive, $A \cap B = \emptyset$, so $P(A \cap B) = 0$. Because $P(A) > 0$ and $P(B) > 0$, the product $P(A) \cdot P(B)$ is positive. So $P(A \cap B) \neq P(A) \cdot P(B)$, and the events are not independent.
 :::
 
-The proof is short, but the meaning is strong. If $A$ and $B$ are mutually exclusive, then the news "$B$ happened" tells us that $A$ did not happen. So $P(A \mid B) = 0$, although $P(A) > 0$. This news changes the chances of $A$ as much as news can.
+The proof is short, but the meaning is strong. If $A$ and $B$ are mutually exclusive, then the news "$B$ happened" tells us that $A$ did not happen. So $P(A \mid B) = 0$, although $P(A) > 0$. This news takes away every chance of $A$.
 
 @fig:idp-square shows the two situations. Independent events must overlap, and the overlap must have the right size.
 

@@ -1,7 +1,7 @@
 ---
 title: "Các phép biến đổi"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/03-hygf-transformations.md
-source_hash: "512d0c52"
+source_hash: "87f7381c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,16 @@ reviewed_by: ""
 
 Nếu $a = -n$ là một số nguyên $\le 0$ thì chuỗi là một tổng hữu hạn, và tổng này có nghĩa tại $z = 1$ với mỗi $b$. Ở đây, $c$ chỉ cần tránh các số làm cho một mẫu số bằng 0.
 
-::: corollary cor:hygf-vandermonde (Tổng Vandermonde) {lean="none: Mathlib có đồng nhất thức này cho các số tự nhiên; dạng có tham số là mới"}
+::: corollary cor:hygf-vandermonde (Tổng Vandermonde)
 Cho $n \ge 0$ là một số nguyên, $b \in \mathbb{C}$, và $c \in \mathbb{C} \setminus \{0, -1, \dots, -(n - 1)\}$. Khi đó
 $$ F(-n, b; c; 1) = \sum_{k=0}^{n} \frac{(-n)_k (b)_k}{(c)_k \, k!} = \frac{(c - b)_n}{(c)_n} . $$ {#eq:hygf-vandermonde}
 :::
 
 ::: proof
 Với $\operatorname{Re} c > |\operatorname{Re} b|$, @thm:hygf-gauss cho giá trị $\frac{\Gamma(c) \, \Gamma(c + n - b)}{\Gamma(c + n) \, \Gamma(c - b)} = \frac{(c - b)_n}{(c)_n}$. Với $b$ cố định, cả hai vế của @eq:hygf-vandermonde là các hàm hữu tỉ của $c$, và chỉ có thể có cực điểm tại $0, -1, \dots, -(n - 1)$. Hai hàm hữu tỉ trùng nhau trên một nửa mặt phẳng thì bằng nhau.
+:::
+
+::: lean cor:hygf-vandermonde
 :::
 
 Hệ quả này tính được nhiều tổng của các hệ số nhị thức. Phương pháp có ba bước. Viết tổng dưới dạng $\sum_k t_k$ và tính $t_0$. Tính $\frac{t_{k+1}}{t_k}$, rồi phân tích tử số và mẫu số thành các thừa số dạng $k + {}$hằng số. Sau đó đọc ra các tham số. Thừa số $k + 1$ phải có mặt ở mẫu số; nếu thiếu thừa số này, hãy nhân cả tử số và mẫu số với nó.
@@ -33,7 +36,7 @@ Với $n = 3$, đây là $1 + 9 + 9 + 1 = 20$.
 
 Phép thế $t \to 1 - t$ trong tích phân Euler không làm thay đổi dạng của tích phân. Phép thế này làm thay đổi biến $z$.
 
-::: theorem thm:hygf-pfaff-euler (Các phép biến đổi Pfaff và Euler) {lean="none: Mathlib không có phép biến đổi nào của hàm siêu bội"}
+::: theorem thm:hygf-pfaff-euler (Các phép biến đổi Pfaff và Euler)
 Cho $a, b \in \mathbb{C}$, $c \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$ và $z \in \mathbb{C} \setminus [1, \infty)$. Khi đó $\frac{z}{z - 1}$ không thuộc $[1, \infty)$, và
 $$ F(a, b; c; z) = (1 - z)^{-a} \, F \Big( a, c - b; c; \frac{z}{z - 1} \Big) , $$ {#eq:hygf-pfaff}
 $$ F(a, b; c; z) = (1 - z)^{c - a - b} \, F(c - a, c - b; c; z) . $$ {#eq:hygf-euler}
@@ -51,6 +54,9 @@ Ta có $1 - z + zt = (1 - z)(1 - wt)$. Đối với các lôgarit, ta có $\oper
 *Phép biến đổi Euler.* Ta dùng @eq:hygf-pfaff một lần nữa cho $F(c - b, a; c; w)$. Vì $\frac{w}{w - 1} = z$ và $1 - w = (1 - z)^{-1}$,
 $$ F(a, c - b; c; w) = (1 - w)^{-(c - b)} F(c - b, c - a; c; z) = (1 - z)^{c - b} F(c - a, c - b; c; z) . $$
 Cùng với thừa số $(1 - z)^{-a}$, đây là @eq:hygf-euler.
+:::
+
+::: lean thm:hygf-pfaff-euler
 :::
 
 Điều kiện $|\frac{z}{z - 1}| < 1$ nói rằng $z$ gần 0 hơn gần 1, tức là $\operatorname{Re} z < \frac12$. Trong nửa mặt phẳng này, phép biến đổi Pfaff tính $F$ bằng một chuỗi hội tụ.

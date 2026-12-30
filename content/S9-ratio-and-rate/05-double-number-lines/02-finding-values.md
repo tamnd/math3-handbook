@@ -2,7 +2,7 @@
 title: Finding values on the lines
 ---
 
-A tap fills a tank at a steady rate: 12 L of water in 8 minutes. How much water comes out in 5 minutes? The number 5 is not a factor of 8, so no whole number of copies of the pair (8 min, 12 L) gives 5 min. A double number line lets you reach 5 min in small steps that you can trust.
+A tap fills a tank at a steady rate: 12 L of water in 8 minutes. How much water comes out in 5 minutes? The number 5 is not a multiple of 8, so no whole number of copies of the pair (8 min, 12 L) gives 5 min. A double number line lets you reach 5 min in small steps that you can trust.
 
 ## Four moves
 

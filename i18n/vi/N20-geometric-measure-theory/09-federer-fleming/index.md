@@ -1,7 +1,7 @@
 ---
 title: "Định lý compact của Federer và Fleming"
 source: content/N20-geometric-measure-theory/09-federer-fleming/index.md
-source_hash: "ea590d2f"
+source_hash: "45b7d11e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hãy cắt hình vuông đơn vị thành các dây mảnh nằm ngang. Lấy $k
 Các đoạn thẳng song song với số bội $\frac1k$ cho $k = 2, 5, 14$. Độ dày cho thấy số bội. Khối lượng bằng $1$ trong mỗi hình vuông, và giới hạn trải ra trên cả hình vuông.
 :::
 
-Điều này không thể xảy ra nếu mỗi dây mang một số nguyên. Năm 1960, Federer và Fleming chứng minh rằng một dãy bị chặn các dòng nguyên có một giới hạn cũng là dòng nguyên. Chương này chứng minh định lý của họ. Sau đó chương giải bài toán Plateau cho các dòng: mỗi biên đóng có một phần lấp với khối lượng nhỏ nhất. Với một số mặt, chẳng hạn tập không điểm của các đa thức phức, chỉ một dạng vi phân đã chứng minh rằng chúng là tốt nhất.
+Điều này không thể xảy ra nếu mỗi dây mang một số nguyên. Năm 1960, Federer và Fleming chứng minh rằng một dãy bị chặn các dòng nguyên có một dãy con với giới hạn cũng là dòng nguyên. Chương này chứng minh định lý của họ. Sau đó chương giải bài toán Plateau cho các dòng: mỗi biên đóng có một phần lấp với khối lượng nhỏ nhất. Với một số mặt, chẳng hạn tập không điểm của các đa thức phức, chỉ một dạng vi phân đã chứng minh rằng chúng là tốt nhất.
 
 ## Mục tiêu
 

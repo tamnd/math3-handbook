@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/F10-topos-theory/99-back/02-f10-where-next.md
-source_hash: "881492d4"
+source_hash: "2c29a8d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong cuốn sách này, hai tập hợp bên trong một topos bằng nhau ho�
 
 ## F11 Lý thuyết kiểu đồng luân
 
-Chương 6 đã cho mỗi topos một ngôn ngữ có các loại và các công thức. Trong F11 chỉ có một thứ duy nhất là kiểu, và một công thức cũng là một kiểu. Một chứng minh của một đẳng thức là một đường đi giữa hai điểm. Cuốn sách dự kiến F11 tính các nhóm đồng luân bằng ngôn ngữ này, và cột mốc của nó là nhóm $\pi_n(S^n)$ bằng $\mathbb{Z}$ với mỗi $n \ge 1$. Nó cũng cần F7 và G5.
+Chương 6 đã cho mỗi topos một ngôn ngữ có các loại và các công thức. Trong F11 chỉ có một thứ duy nhất là kiểu, và một công thức cũng là một kiểu. Một chứng minh của một đẳng thức là một đường đi giữa hai điểm. F11 tính các nhóm đồng luân bằng ngôn ngữ này, và cột mốc của nó là nhóm $\pi_n(S^n)$ bằng $\mathbb{Z}$ với mỗi $n \ge 1$. Nó cũng cần F7 và G5.
 
 ## F9 Phương pháp forcing
 

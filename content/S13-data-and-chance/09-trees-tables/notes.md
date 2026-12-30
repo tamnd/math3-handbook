@@ -14,7 +14,7 @@ Did you know? Galileo's text was not printed in his lifetime. The translation th
 
 ## Where this leads
 
-Chapter 10 uses tables and trees to decide whether a game is fair. In @ex:tre-no-multiply we multiplied $\tfrac{2}{3}$ by $\tfrac{1}{2}$, the probability of a second red counter once the first one is out. A later volume calls this a conditional probability, and it shows that the probabilities along any path of a tree multiply, also when the stages depend on each other. A later volume on counting uses the product rule to count arrangements, codes and choices of many kinds.
+Chapter 10 uses tables and trees to decide whether a game is fair. In @ex:tre-no-multiply the right product is $\tfrac{2}{3}$ times $\tfrac{1}{2}$, and $\tfrac{1}{2}$ is the probability of a second red counter once the first one is out. A later volume calls this a conditional probability, and it shows that the probabilities along any path of a tree multiply, also when the stages depend on each other. A later volume on counting uses the product rule to count arrangements, codes and choices of many kinds.
 
 ## Other books
 

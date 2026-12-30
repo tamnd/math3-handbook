@@ -1,7 +1,7 @@
 ---
 title: "Tập đa diện nguyên"
 source: content/C7-combinatorial-optimization/02-polyhedra-duality/06-pldy-integral.md
-source_hash: "9b085c18"
+source_hash: "ac397f6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Hãy xét tập đa diện có các hàng $x_1 + x_2 \le 1$, $x_1 - x_2 \le 1$ v
 
 ::: definition def:pldy-integral-polyhedron (Tập đa diện nguyên)
 Một tập đa diện $P \subseteq \mathbb{R}^n$ là một **tập đa diện nguyên** nếu mỗi mặt cực tiểu của $P$ chứa một điểm của $\mathbb{Z}^n$.
+:::
+
+::: lean def:pldy-integral-polyhedron
 :::
 
 Với một đa diện lồi, điều này nói rằng mỗi góc là một điểm nguyên. Tập đa diện rỗng không có mặt cực tiểu nào, nên nó là nguyên. Một tập đa diện không có góc cũng có thể là nguyên: dải $0 \le x_1 \le 1$ trong mặt phẳng có các mặt cực tiểu $x_1 = 0$ và $x_1 = 1$, và cả hai đều chứa điểm nguyên. Đường thẳng $2x_1 = 1$ trong mặt phẳng không phải là nguyên.

@@ -1,7 +1,7 @@
 ---
 title: Hàng đợi M/M/1
 source: content/P3-probability-theory/12-markov-processes/07-mkv-queue.md
-source_hash: "217d57c7"
+source_hash: "c5208de5"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Khách hàng đến một người phục vụ theo một quá trình Poisson c�
 
 Các tỉ lệ tiến tới $\frac13 (\frac23)^k$, số khách trung bình tiến tới $2$, và thời gian trung bình tiến tới $1$. Trong cả hai lần chạy, tích của cường độ đến và $W$ lệch không quá $0.0002$ so với $L$. Mục này giải thích ba sự kiện đó.
 
-::: algorithm alg:mkv-mm1 (Một hàng đợi M/M/1 điều khiển bởi sự kiện)
+::: algorithm alg:mkv-mm1 (Một hàng đợi M/M/1 điều khiển bởi sự kiện) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/markov/markov.go region=mm1
 // MM1 runs an M/M/1 queue that starts empty, with arrivals at rate lambda
 // and service at rate mu, up to the time T. It serves the customers in
@@ -82,6 +82,9 @@ với trung bình $\rho / (1 - \rho) = \lambda / (\mu - \lambda)$. Nếu $\rho \
 Theo @prop:mkv-birth-death-stationary, một phân phối với $\pi Q = 0$ có $\pi(k) = \pi(0) \rho^k$. Tổng $\sum_k \rho^k$ hữu hạn đúng khi $\rho < 1$, và khi đó $\pi(0) = 1 - \rho$. Trung bình là $\sum_k k (1 - \rho) \rho^k = \rho / (1 - \rho)$.
 :::
 
+::: lean thm:mkv-mm1
+:::
+
 Với $\lambda = 2$ và $\mu = 3$, ta có $\rho = \frac23$, $\pi(k) = \frac13 (\frac23)^k$ và trung bình là $2$, như trong bảng. Người phục vụ bận trong tỉ lệ $1 - \pi(0) = \rho$ của thời gian. Với $\rho > 1$, hàng đợi tiến tới $\infty$. Với $\rho = 1$, nó quay về $0$ lặp đi lặp lại, nhưng thời gian trung bình để quay về là vô hạn. @fig:mkv-queue vẽ một quỹ đạo và các tỉ lệ thời gian.
 
 ::: figure fig:mkv-queue {fig=p3-mkv-queue width=1.0 panels=2}
@@ -90,7 +93,7 @@ Hàng đợi M/M/1 với $\lambda = 2$ và $\mu = 3$, từ hạt giống numpy $
 
 Các tỉ lệ thời gian của một lần chạy dài tiến tới $\pi$. Đây là định lý ergodic cho các xích thời gian liên tục, mà P4 chứng minh [@norris1997, Chapter 3]. Thời gian trung bình trong hệ thống suy ra từ một quy tắc đúng cho hầu như mọi hàng đợi.
 
-::: proposition prop:mkv-little (Định luật Little)
+::: proposition prop:mkv-little (Định luật Little) {lean="none: chứng minh cần các cận của diện tích dưới đường đi của hàng đợi, mà thư viện này chưa chứng minh"}
 Xét một hàng đợi bắt đầu từ trạng thái rỗng, trong đó các khách hàng rời đi theo thứ tự đến của họ, như khi có một người phục vụ. Gọi $a_n$ là thời điểm đến và $W_n$ là thời gian trong hệ thống của khách hàng thứ $n$, và gọi $Q_t$ là số khách trong hệ thống tại thời điểm $t$. Giả sử rằng, dọc theo một quỹ đạo, $a_n / n \to 1 / \lambda$ và $\frac1n \sum_{i=1}^{n} W_i \to W$ với $0 < \lambda, W < \infty$. Khi đó
 $$ L = \lim_{T \to \infty} \frac1T \int_0^T Q_t \, dt \quad \text{tồn tại, và} \quad L = \lambda W . $$
 :::

@@ -383,7 +383,7 @@ level: graduate
 prereqs: [C4, N7]
 pages: 477
 msc: [90C, 49J, 52A, 65K]
-status: writing
+status: released
 ```
 
 **Why read it.** Convex analysis is the theory behind duality, nonsmooth optimization and interior point methods. This volume develops conjugate functions, subdifferentials and monotone operators, then conic programming and the theory of self-concordant barriers that gives polynomial-time algorithms.
@@ -533,7 +533,7 @@ level: graduate
 prereqs: [N9, N10, P4]
 pages: 450
 msc: [92D, 92C, 92B, 35K]
-status: planned
+status: writing
 ```
 
 **Why read it.** Populations grow, epidemics spread, nerves fire and patterns form, and each of these processes has a model with mathematics of its own. This volume treats ODE, stochastic and PDE models of populations, epidemics, genetics, neurons and morphogenesis, and proves the main theorems about them.
@@ -558,7 +558,7 @@ level: graduate
 prereqs: [N10, C4, P4]
 pages: 450
 msc: [93B, 93C, 93D, 93E, 49K, 49L]
-status: planned
+status: writing
 ```
 
 **Why read it.** Control theory asks how to steer a system to a goal and keep it there despite noise. This volume treats linear systems, stability, optimal control, filtering and nonlinear controllability, and ends with the control of PDEs.

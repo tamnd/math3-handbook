@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-skch-misra-gries.py in Vietnamese.
+alt:
+  d15-skch-misra-gries: "Đồ thị của các bộ đếm theo vị trí j từ 1 đến 20. Một đường liền nét cho bộ đếm của a: nó bắt đầu tại 1, giảm sau mỗi bước giảm, và lên tới 4 khi kết thúc. Các chấm rỗng ở độ cao 1 cho bộ đếm của cặp thứ hai, mỗi chấm được ghi chữ cái của nó: b tại 2 và 3, d tại 6, e tại 9 và 10, c tại 12 và 13, b tại 16 và 17, e tại 20. Các thanh màu xám đứng tại các vị trí 4, 7, 11, 14 và 18."

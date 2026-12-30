@@ -1,7 +1,7 @@
 ---
 title: "Đôi lời với giáo viên và cha mẹ"
 source: content/S12-geometry-and-transformations/00-front/03-s12-for-parents.md
-source_hash: "eeba1add"
+source_hash: "3fb2671f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cuốn sách này dành cho học sinh lớp 7 và lớp 8, và cho người l�
 
 ## Cuốn sách dạy gì
 
-Các cuốn sách trước dạy hình học bằng cách đo. Học sinh đo các góc của tam giác bằng thước đo góc và thấy rằng chúng có tổng khoảng $180^\circ$. Cuốn sách này đưa ra những chứng minh đầu tiên bằng lời. Một chứng minh bắt đầu từ những sự kiện ta đã có, và mỗi bước nêu một lý do. Sự kiện đầu tiên là về đường thẳng song song: khi một đường thẳng cắt hai đường thẳng song song, nó tạo với chúng các góc bằng nhau. Từ sự kiện này, Chương 1 và Chương 2 chứng minh rằng các góc đối đỉnh bằng nhau và các góc của mọi tam giác có tổng bằng $180^\circ$. Các chương sau chứng minh các trường hợp bằng nhau của tam giác, các trường hợp đồng dạng của tam giác và định lý Pythagore. Các chứng minh đều ngắn, và mỗi chứng minh chỉ dùng các sự kiện đứng trước nó. Về sau, S16 Hình học Euclid xây dựng lại cùng các kết quả này từ một danh sách tiên đề.
+Các cuốn sách trước dạy hình học bằng cách đo. Học sinh đo các góc của tam giác bằng thước đo góc và thấy rằng chúng có tổng khoảng $180^\circ$. Cuốn sách này đưa ra những chứng minh đầu tiên bằng lời. Một chứng minh bắt đầu từ những sự kiện ta đã có, và mỗi bước nêu một lý do. Sự kiện đầu tiên là về đường thẳng song song: khi một đường thẳng cắt hai đường thẳng song song, nó tạo với chúng các góc bằng nhau. Từ sự kiện này và các góc trên một đường thẳng, Chương 1 và Chương 2 chứng minh rằng các góc đối đỉnh bằng nhau và các góc của mọi tam giác có tổng bằng $180^\circ$. Các chương sau chứng minh các trường hợp bằng nhau của tam giác, các trường hợp đồng dạng của tam giác và định lý Pythagore. Các chứng minh đều ngắn, và mỗi chứng minh chỉ dùng các sự kiện đứng trước nó. Về sau, S16 Hình học Euclid xây dựng lại cùng các kết quả này từ một danh sách tiên đề.
 
 Các phép biến đổi của mặt phẳng gắn kết cuốn sách lại với nhau. Một phép trượt, một phép lật và một phép quay di chuyển một hình và giữ nguyên các độ dài và các góc của nó. Hai hình bằng nhau khi một trong những phép biến đổi này đưa hình này trùng với hình kia. Một phép kéo giãn từ một điểm giữ nguyên các góc và nhân các độ dài với một số. Hai hình đồng dạng khi một phép kéo giãn và một phép biến đổi đưa hình này trùng với hình kia. Với các tam giác đồng dạng, học sinh có thể tìm một chiều cao từ một cái bóng, hoặc bề rộng của một con sông từ một bờ.
 

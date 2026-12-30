@@ -11,7 +11,7 @@ title: Summary
 - A factor does not move as a term: from $3x = 12$ you divide by 3.
 - Always check the answer by substitution in the first equation.
 - In a table of values of both sides, a solution is a column where the rows agree. On a graph, it is the first coordinate of the point where the two lines cross.
-- Two lines with the same steepness never cross, and the equation has no solution.
+- Two different lines with the same steepness never cross, and then the equation has no solution.
 
 ## Symbols
 

@@ -1,0 +1,12 @@
+key: chowrobbins1965
+type: article
+authors: [Yuan Shih Chow, Herbert Robbins]
+title: On the asymptotic theory of fixed-width sequential confidence intervals for the mean
+journal: Annals of Mathematical Statistics
+volume: 36
+number: 2
+pages: 457-462
+year: 1965
+doi: 10.1214/aoms/1177700156
+open: true
+note: Proves that the sequential rule which stops when the estimated half width falls below a fixed width d has asymptotic coverage and asymptotic efficiency as d tends to 0.

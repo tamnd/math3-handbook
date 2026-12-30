@@ -1,0 +1,11 @@
+key: ljungstrommortberg2023
+type: article
+authors: [Axel Ljungström, Anders Mörtberg]
+title: "Formalizing π_4(S^3) ≅ Z/2Z and computing a Brunerie number in Cubical Agda"
+journal: 2023 38th Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)
+volume: "LICS 2023"
+year: 2023
+pages: 1-13
+doi: 10.1109/LICS56636.2023.10175833
+open: false
+note: Formalizes π_4(S^3) ≅ ℤ/2ℤ in Cubical Agda, with a new and simpler proof that the Brunerie number is ±2, and a simpler Brunerie number that normalizes to -2.

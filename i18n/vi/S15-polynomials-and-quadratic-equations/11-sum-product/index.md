@@ -1,14 +1,14 @@
 ---
 title: "Tổng và tích các nghiệm"
 source: content/S15-polynomials-and-quadratic-equations/11-sum-product/index.md
-source_hash: "ce2b33a6"
+source_hash: "ef780d66"
 translator: agent
 reviewed_by: ""
 ---
 
 Hãy tìm hai số có tổng bằng 10 và tích bằng 21. Thử vài lần sẽ ra câu trả lời: $1 \cdot 9 = 9$, $2 \cdot 8 = 16$, $3 \cdot 7 = 21$. Hai số đó là 3 và 7. Nhưng không phải lúc nào thử cũng được. Hai số nào có tổng bằng 10 và tích bằng 20? Hai số nào có tổng bằng 10 và tích bằng 26?
 
-Có một phương pháp không cần thử. Lấy một nửa của tổng, $5$, rồi bình phương nó: $25$. Trừ đi tích: $25 - 21 = 4$. Căn bậc hai của $4$ là $2$. Hai số đó là $5 + 2 = 7$ và $5 - 2 = 3$. @fig:vieta-opening cho thấy vì sao phương pháp này đúng. Cắt hình chữ nhật có các cạnh 7 và 3 tại điểm giữa của chu vi của nó, rồi chuyển dải cắt ra. Kết quả là một hình vuông cạnh 5 bị thiếu một góc vuông cạnh 2.
+Có một phương pháp không cần thử. Lấy một nửa của tổng, $5$, rồi bình phương nó: $25$. Trừ đi tích: $25 - 21 = 4$. Căn bậc hai của $4$ là $2$. Hai số đó là $5 + 2 = 7$ và $5 - 2 = 3$. @fig:vieta-opening cho thấy vì sao phương pháp này đúng. Cắt hình chữ nhật có các cạnh 7 và 3 ở khoảng cách 5 dọc theo cạnh dài của nó, rồi chuyển dải cắt ra. Kết quả là một hình vuông cạnh 5 bị thiếu một góc vuông cạnh 2.
 
 ::: figure fig:vieta-opening {fig=s15-vieta-opening width=1}
 (a) Một hình chữ nhật có các cạnh 7 và 3, nên có nửa chu vi bằng 10 và diện tích bằng 21. Đường nét đứt cắt ra một dải 2 nhân 3. (b) Dải đó chuyển lên phía trên. Hình nhận được là một hình vuông cạnh 5 thiếu một hình vuông nhỏ cạnh 2 ở góc: $25 - 4 = 21$.

@@ -7,7 +7,7 @@ Inverses follow a few rules, like the rules for the reciprocals of numbers. In t
 ## The inverse of the inverse
 
 ::: theorem thm:finv-double (The inverse of the inverse)
-Let $f$ be one-to-one with the domain $A$ and the range $B$. Then $f^{-1}$ is one-to-one with the range $A$, and $(f^{-1})^{-1} = f$.
+Let $f$ be one-to-one with the domain $A$ and the range $B$, and let $B$ also be the codomain of $f$. Then $f^{-1}$ is one-to-one with the range $A$, and $(f^{-1})^{-1} = f$.
 :::
 
 ::: proof
