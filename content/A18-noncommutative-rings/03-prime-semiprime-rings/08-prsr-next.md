@@ -6,7 +6,7 @@ The upper nilradical leads to an old question of Köthe. Semiprime rings lead to
 
 ## Köthe's question
 
-In 1930 G. Köthe asked a question about nil one-sided ideals [@kothe1930]. In the words of this chapter it is the following: if a ring has no nonzero nil ideal, can it have a nonzero nil left ideal? An equivalent form asks whether every nil left ideal of a ring $R$ lies in $\operatorname{Nil}^*(R)$. A nil left ideal $L$ lies in the ideal $LR$, and the question is whether $LR$ is nil.
+In 1930 G. Köthe asked a question about nil one-sided ideals [@kothe1930]. In the words of this chapter it is the following: if a ring has no nonzero nil ideal, must every nil left ideal of it be zero? An equivalent form asks whether every nil left ideal of a ring $R$ lies in $\operatorname{Nil}^*(R)$. A nil left ideal $L$ lies in the ideal $LR$, and the question is whether $LR$ is nil.
 
 For a left Noetherian ring the answer is yes. By @thm:prsr-levitzki, every nil left ideal lies in $\operatorname{Nil}_*(R)$, which is a nil ideal. Levitzki presents his theorem as the solution of a problem of Köthe [@levitzki1950]. For algebras over an uncountable field the answer is also yes. Amitsur proved this in 1956 [@amitsur1956], and Chapter 12 gives a proof. For rings in general, and for algebras over countable fields, no refereed answer is known to us on 2026-12-29. Chapter 12 gives four equivalent forms of the question, and it reports preprints of 2026 that claim answers and were not refereed on that day.
 

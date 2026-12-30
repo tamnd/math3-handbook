@@ -1,7 +1,7 @@
 ---
 title: "Tiếp theo là gì"
 source: content/A18-noncommutative-rings/03-prime-semiprime-rings/08-prsr-next.md
-source_hash: "b150a694"
+source_hash: "9fbc65e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Căn nil trên dẫn tới một câu hỏi cũ của Köthe. Các vành nửa n
 
 ## Câu hỏi của Köthe
 
-Năm 1930, G. Köthe đặt ra một câu hỏi về các iđêan một phía nil [@kothe1930]. Theo ngôn ngữ của chương này, câu hỏi như sau: nếu một vành không có iđêan nil khác không nào, thì nó có thể có một iđêan trái nil khác không hay không? Một dạng tương đương hỏi rằng mọi iđêan trái nil của một vành $R$ có nằm trong $\operatorname{Nil}^*(R)$ hay không. Một iđêan trái nil $L$ nằm trong iđêan $LR$, và câu hỏi là $LR$ có là nil hay không.
+Năm 1930, G. Köthe đặt ra một câu hỏi về các iđêan một phía nil [@kothe1930]. Theo ngôn ngữ của chương này, câu hỏi như sau: nếu một vành không có iđêan nil khác không nào, thì mọi iđêan trái nil của nó có phải bằng không hay không? Một dạng tương đương hỏi rằng mọi iđêan trái nil của một vành $R$ có nằm trong $\operatorname{Nil}^*(R)$ hay không. Một iđêan trái nil $L$ nằm trong iđêan $LR$, và câu hỏi là $LR$ có là nil hay không.
 
 Với một vành Noether trái, câu trả lời là có. Theo @thm:prsr-levitzki, mọi iđêan trái nil đều nằm trong $\operatorname{Nil}_*(R)$, và đây là một iđêan nil. Levitzki trình bày định lý của mình như lời giải của một bài toán của Köthe [@levitzki1950]. Với các đại số trên một trường không đếm được, câu trả lời cũng là có. Amitsur chứng minh điều này năm 1956 [@amitsur1956], và Chương 12 đưa ra một chứng minh. Với các vành tổng quát, và với các đại số trên các trường đếm được, chúng tôi không biết câu trả lời nào đã qua phản biện, tính đến ngày 2026-12-29. Chương 12 đưa ra bốn dạng tương đương của câu hỏi, và nó kể ra các bản thảo năm 2026 khẳng định có câu trả lời và chưa qua phản biện vào ngày đó.
 
