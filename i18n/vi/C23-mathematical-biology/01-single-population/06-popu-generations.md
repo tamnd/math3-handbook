@@ -17,7 +17,7 @@ và **ánh xạ Ricker** là
 $$ f(x) = x \, e^{r(1 - x)} . $$ {#eq:popu-ricker}
 :::
 
-Trong cả hai ánh xạ, số con non trên mỗi con trưởng thành giảm khi số con trưởng thành tăng. Trong ánh xạ Beverton-Holt, số này giảm về $0$ một cách chậm chạp, như $RM/x$, nên thế hệ lớn hơn luôn có nhiều con non hơn. Trong ánh xạ Ricker, số này giảm về $0$ theo hàm mũ, nên một thế hệ lớn có ít con non. Ricker nghiên cứu quan hệ giữa một đàn cá và số con non mà nó sinh ra [@ricker1954]. Ánh xạ Ricker có sức chứa đã được co giãn về $1$; ánh xạ $x e^{r(1 - x/K)}$ trở thành @eq:popu-ricker với biến $x/K$.
+Trong cả hai ánh xạ, số con non trên mỗi con trưởng thành giảm khi số con trưởng thành tăng. Trong ánh xạ Beverton-Holt, số này giảm về $0$ một cách chậm chạp, như $RM/x$, nên thế hệ lớn hơn luôn có nhiều con non hơn. Trong ánh xạ Ricker, số này giảm về $0$ theo hàm mũ, nên một thế hệ lớn có ít con non. Ricker nghiên cứu quan hệ giữa một đàn cá và số con non mà nó sinh ra [@ricker1954]. Ánh xạ Ricker có sức chứa được đưa về $1$ bằng cách đổi thang đo; ánh xạ $x e^{r(1 - x/K)}$ trở thành @eq:popu-ricker với biến $x/K$.
 
 ::: proposition prop:popu-beverton-holt (Ánh xạ Beverton-Holt có dáng điệu đơn giản) {lean="none: chứng minh là một hệ thức truy hồi tuyến tính cho 1/x; Mathlib có các cấp số nhân, nhưng chưa có ánh xạ này"}
 Cho $x_0 > 0$ và $x_{n+1} = B(x_n)$. Nếu $R > 1$ thì $x_n$ tiến đơn điệu tới $M(R - 1)$. Nếu $R \le 1$ thì $x_n \to 0$.
@@ -42,7 +42,7 @@ Cho $0 < r \le 2$. Khi đó $x < f(x) < 2 - x$ với $0 < x < 1$, và $2 - x < f
 :::
 
 ::: proof
-Với $x \ne 1$, $f(x) > x$ đúng khi $x < 1$, vì $e^{r(1 - x)} > 1$ đúng khi đó. Với bất đẳng thức còn lại, đặt $y = \lvert 1 - x \rvert \in (0, 1)$. Chuỗi lũy thừa của lôgarit cho
+Với $x \ne 1$, $f(x) > x$ khi và chỉ khi $x < 1$, vì $e^{r(1 - x)} > 1$ trong đúng trường hợp đó. Với bất đẳng thức còn lại, đặt $y = \lvert 1 - x \rvert \in (0, 1)$. Chuỗi lũy thừa của lôgarit cho
 $$ \ln \frac{1 + y}{1 - y} = 2 \Big( y + \frac{y^3}{3} + \frac{y^5}{5} + \cdots \Big) > 2y \ge r y . $$ {#eq:popu-artanh}
 Nếu $x = 1 - y < 1$, thì $f(x) < 2 - x$ có nghĩa là $(1 - y) e^{ry} < 1 + y$, tức là $ry < \ln((1 + y)/(1 - y))$, và đó là @eq:popu-artanh. Nếu $x = 1 + y > 1$, thì $f(x) > 2 - x$ có nghĩa là $(1 + y) e^{-ry} > 1 - y$, tức là lại có $ry < \ln((1 + y)/(1 - y))$.
 :::
@@ -64,11 +64,11 @@ Hàm $V$ trong chứng minh này là một [[lyapunov-function|hàm Lyapunov]] r
 :::
 
 ::: example ex:popu-ricker (Ba tốc độ tăng trưởng)
-Với $r = 1.5$, quỹ đạo của $0.2$ là $0.664$, $1.099$, $0.947$, $1.025$, $0.987$, v.v., với $x_{10} = 1.0004$. Sai số co lại khoảng $\lvert f'(1) \rvert = 0.5$ lần sau mỗi bước.
+Với $r = 1.5$, quỹ đạo của $0.2$ là $0.664$, $1.099$, $0.947$, $1.025$, $0.987$, v.v., với $x_{10} = 1.0004$. Sau mỗi bước, sai số được nhân với khoảng $\lvert f'(1) \rvert = 0.5$.
 
 Với $r = 2$, quỹ đạo của $0.5$ bắt đầu bằng $1.359$, $0.663$, $1.301$, $0.713$, và $x_{10} = 0.7825$. Quỹ đạo vẫn tiến tới $1$, như định lý khẳng định, nhưng chậm: $\lvert x_{100} - 1 \rvert = 0.083$ và $\lvert x_{1000} - 1 \rvert = 0.027$. Với nhân tử $-1$, sai số giảm như một lũy thừa của $n$, chứ không giảm theo cấp số nhân.
 
-Với $r = 2.3$, điểm bất động đẩy, vì $f'(1) = -1.3$. Một chu trình chu kỳ $2$ $\{p, q\}$ có $q = p e^{r(1-p)}$ và $p = q e^{r(1-q)}$. Nhân hai đẳng thức với nhau cho $e^{r(2 - p - q)} = 1$, nên $p + q = 2$. Với $p = 1 - y$, điều kiện trở thành $\ln((1 + y)/(1 - y)) = ry$, có nghiệm $y = 0.5922$. Vậy chu trình là $\{0.4078, 1.5922\}$, với nhân tử $f'(p) f'(q) = -0.165$, và nó hút.
+Với $r = 2.3$, điểm bất động đẩy, vì $f'(1) = -1.3$. Một chu trình có chu kỳ $2$, gọi là $\{p, q\}$, có $q = p e^{r(1-p)}$ và $p = q e^{r(1-q)}$. Nhân hai đẳng thức với nhau cho $e^{r(2 - p - q)} = 1$, nên $p + q = 2$. Với $p = 1 - y$, điều kiện trở thành $\ln((1 + y)/(1 - y)) = ry$, có nghiệm $y = 0.5922$. Vậy chu trình là $\{0.4078, 1.5922\}$, với nhân tử $f'(p) f'(q) = -0.165$, và nó hút.
 :::
 
 Chu trình tại $r = 2.3$ sinh ra tại $r = 2$ bởi một [[flip-bifurcation|rẽ nhánh nhân đôi chu kỳ]]. Đặt $x = 1 + \xi$ và $r = 2 + \mu$. Tại $\mu = 0$,

@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/C23-mathematical-biology/99-back/02-c23-where-next.md
-source_hash: "799e7742"
+source_hash: "3cdd5a58"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Một người quản lý nên khai thác khi nào, và một thị trấn nên 
 
 ## Phương pháp Monte Carlo
 
-Phân phối chính xác của một dịch bệnh trong Chương 5 nằm ngoài tầm tính toán với một thị trấn lớn có nhiều nhóm. Một máy tính có thể rút ra các dịch bệnh ngẫu nhiên, và nó có thể so sánh chúng với dữ liệu. C13 chứng minh các phép tính như vậy hội tụ nhanh đến mức nào. Nó cần P4 và C1 Giải tích số.
+Phân phối chính xác của một dịch bệnh trong Chương 5 nằm ngoài tầm tính toán với một thị trấn lớn có nhiều nhóm. Một máy tính có thể mô phỏng các dịch bệnh ngẫu nhiên, và nó có thể so sánh chúng với dữ liệu. C13 chứng minh các phép tính như vậy hội tụ nhanh đến mức nào. Nó cần P4 và C1 Giải tích số.
 
 ## Các sách khác
 

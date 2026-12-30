@@ -65,7 +65,7 @@ Lấy luật Gompertz với một cường độ khai thác cố định, $x' = 
 Cho $x^*$ là nghiệm tuần hoàn của @thm:popu-periodic, và viết $\langle f \rangle$ cho trung bình trên một chu kỳ.
 
 1. Chứng minh rằng $\langle r (1 - x^*/K) \rangle = 0$ và $\langle r/x^* \rangle = \langle r/K \rangle$.
-2. Cho $r > 0$ ở mọi nơi, và cho $K$ liên tục. Chứng minh rằng $x^*$ tăng đúng ở nơi $x^* < K$, và rằng $x^*(t_0) = K(t_0)$ với một $t_0$.
+2. Cho $r > 0$ ở mọi nơi, và cho $K$ liên tục. Chứng minh rằng $x^*$ tăng ở những nơi $x^* < K$ và chỉ ở đó, và rằng $x^*(t_0) = K(t_0)$ với một $t_0$.
 3. Suy ra rằng giá trị lớn nhất và giá trị nhỏ nhất của $x^*$ nằm trên đồ thị của $K$. Kiểm tra điều này với các con số của @ex:popu-seasons.
 :::
 
@@ -74,7 +74,7 @@ Lấy $T = 1$ và $K(t) = 100(1 + 0.5 \sin 2\pi t)$, như trong @ex:popu-seasons
 
 1. Tính ánh xạ $P$ qua một chu kỳ bằng hàm `Periodic` của phần ví dụ, hoặc bằng chương trình Runge-Kutta của bạn, và tìm $x^*(0)$ từ điểm bất động của nó.
 2. Lặp $P$ bốn lần từ $x(0) = 50$, và so sánh tốc độ tiến gần với hệ số $e^{-r}$.
-3. Tìm giá trị lớn nhất, giá trị nhỏ nhất và trung bình của $x^*$. So sánh trung bình với các chặn $86.60$ và $100$ của @prop:popu-variable-capacity, và giải thích xu hướng khi $r$ tăng.
+3. Tìm giá trị lớn nhất, giá trị nhỏ nhất và trung bình của $x^*$. So sánh trung bình với các cận $86.60$ và $100$ của @prop:popu-variable-capacity, và giải thích xu hướng khi $r$ tăng.
 :::
 
 ::: exercise exr:popu-ricker-two-cycle {level=2}
@@ -86,7 +86,7 @@ Chứng minh trực tiếp rằng ánh xạ Ricker @eq:popu-ricker không có ch
 :::
 
 ::: exercise exr:popu-critical-colony {level=2}
-Lấy quá trình sinh và tử tuyến tính với $\lambda = \mu$.
+Lấy quá trình sinh tử tuyến tính với $\lambda = \mu$.
 
 1. Giải phương trình Riccati $p' = \lambda (1 - p)^2$, $p(0) = 0$, bằng cách tách biến, và nhờ đó suy ra công thức $p(t) = \lambda t/(1 + \lambda t)$ của @prop:popu-extinct-by.
 2. Với $m$ cá thể gốc, tìm trung vị của thời gian đến lúc tuyệt chủng, tức là thời điểm $t$ có $p(t)^m = 1/2$. Tính nó với $\lambda = 1$ và $m = 1$ và $m = 10$.
@@ -103,7 +103,7 @@ Lấy phương trình có trễ tuyến tính $v'(s) = -\alpha v(s - 1)$ với $
 :::
 
 ::: exercise exr:popu-periodic-effort {level=3}
-Một đội tàu làm việc với một cường độ $E(t) \ge 0$ liên tục có chu kỳ $T$, nên $x' = r x (1 - x/K) - E(t) x$ với $r, K > 0$. Cho $\bar E = \frac1T \int_0^T E(t) \, dt$. Tốc độ $r - E(t)$ có thể âm trong một phần của năm.
+Một đội tàu làm việc với một cường độ khai thác $E(t) \ge 0$ liên tục có chu kỳ $T$, nên $x' = r x (1 - x/K) - E(t) x$ với $r, K > 0$. Cho $\bar E = \frac1T \int_0^T E(t) \, dt$. Tốc độ $r - E(t)$ có thể âm trong một phần của năm.
 
 1. Cho $\bar E < r$. Chứng minh rằng có đúng một nghiệm dương $x^*$ với chu kỳ $T$, và rằng $x(t) - x^*(t) \to 0$ với mọi nghiệm có $x(0) > 0$. Dùng $y = 1/x$, như trong chứng minh của @thm:popu-periodic, nhưng không giả sử $r - E(t) \ge 0$.
 2. Chứng minh rằng trung bình của $x^*$ trên một chu kỳ là $K(1 - \bar E/r)$.
@@ -111,7 +111,7 @@ Một đội tàu làm việc với một cường độ $E(t) \ge 0$ liên tụ
 :::
 
 ::: exercise exr:popu-variance {level=3}
-Lấy quá trình sinh và tử tuyến tính với $\lambda \ne \mu$, và cho $F(s, t) = \mathbb{E}[s^{N(t)}]$ với $N(0) = 1$ và $0 \le s < 1$.
+Lấy quá trình sinh tử tuyến tính với $\lambda \ne \mu$, và cho $F(s, t) = \mathbb{E}[s^{N(t)}]$ với $N(0) = 1$ và $0 \le s < 1$.
 
 1. Chứng minh rằng $F$ là nghiệm của $\partial_t F = \mu + \lambda F^2 - (\lambda + \mu) F$ với $F(s, 0) = s$. Dùng phương trình lùi, như trong chứng minh của @prop:popu-extinct-by, cho mọi trạng thái đích.
 2. Giải phương trình này, và chứng minh rằng $\mathbb{E}[N(t)] = e^{\rho t}$ và $\mathbb{E}[N(t)(N(t) - 1)] = 2\lambda e^{\rho t}(e^{\rho t} - 1)/\rho$, trong đó $\rho = \lambda - \mu$.
@@ -119,7 +119,7 @@ Lấy quá trình sinh và tử tuyến tính với $\lambda \ne \mu$, và cho $
 :::
 
 ::: exercise exr:popu-allee-chance {level=3}
-Lấy một quá trình sinh và tử trên $\{0, 1, 2, \dots\}$ với các cường độ $q(n, n + 1) = \lambda_n > 0$ và $q(n, n - 1) = \mu_n > 0$ với $n \ge 1$, trong đó trạng thái $0$ là trạng thái hấp thụ. Cho $L > m \ge 1$.
+Lấy một quá trình sinh tử trên $\{0, 1, 2, \dots\}$ với các tốc độ $q(n, n + 1) = \lambda_n > 0$ và $q(n, n - 1) = \mu_n > 0$ với $n \ge 1$, trong đó trạng thái $0$ là trạng thái hấp thụ. Cho $L > m \ge 1$.
 
 1. Cho $h(n)$ là xác suất để xích xuất phát từ $n$ tới $L$ trước khi tới $0$. Chứng minh rằng
 $$ h(m) = \frac{\sum_{k=0}^{m-1} \pi_k}{\sum_{k=0}^{L-1} \pi_k} , \qquad \pi_0 = 1 , \quad \pi_k = \prod_{i=1}^{k} \frac{\mu_i}{\lambda_i} . $$
@@ -133,7 +133,7 @@ Chứng minh trong Lean, với Mathlib, bất đẳng thức $x e^{2(1 - x)} < 2
 
 ## Cùng thảo luận
 
-- Pearl và Reed khớp ba con số và gọi kết quả là một luật tăng trưởng. Điều gì làm bạn tin một luật tăng trưởng hơn là một sự khớp tốt với các số đếm trong quá khứ?
+- Pearl và Reed khớp ba con số và gọi kết quả là một luật tăng trưởng. Điều gì khiến bạn tin vào một luật tăng trưởng, chứ không chỉ vào việc nó khớp tốt với các số đếm trong quá khứ?
 - Một hạn ngạch và một cường độ khai thác có thể lấy cùng một sản lượng từ một đàn cá. Hãy giải thích cho một người quản lý nghề cá vì sao hai quy tắc này cho kết quả khác nhau sau một năm xấu.
-- Phương trình logistic nói rằng mười cá thể gốc với $\lambda = 1.2$ và $\mu = 1$ luôn thành công, còn quá trình sinh và tử nói rằng chúng thất bại với xác suất $0.16$. Mô hình nào đúng, và khi nào thì sự khác biệt là quan trọng?
+- Phương trình logistic nói rằng mười cá thể gốc với $\lambda = 1.2$ và $\mu = 1$ luôn thành công, còn quá trình sinh tử nói rằng chúng thất bại với xác suất $0.16$. Mô hình nào đúng, và khi nào thì sự khác biệt là quan trọng?
 - Mô hình sâu cuốn chồi có một đợt bùng phát mà một thay đổi nhỏ của $r$ có thể gây ra và chỉ một thay đổi lớn mới dập được. Bạn có thể nêu một hệ khác trong tự nhiên hay xã hội có dáng điệu như vậy không?

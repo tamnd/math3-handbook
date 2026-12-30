@@ -20,7 +20,7 @@ Let $q > 0$ and $r > 0$.
 1. If $q \le 3\sqrt3$, then @eq:popu-budworm has exactly one positive equilibrium.
 2. If $q > 3\sqrt3$, there are numbers $0 < r_-(q) < r_+(q)$ such that @eq:popu-budworm has three positive equilibria for $r_- < r < r_+$, two for $r = r_\pm$, and one for the other $r$.
 3. The fold curve is
-$$ q = \frac{2x^3}{x^2 - 1} , \qquad r = \frac{2x^3}{(1 + x^2)^2} , \qquad x > 1 , $$ {#eq:popu-fold}
+$$ q = \frac{2x^3}{x^2 - 1} , \qquad r = \frac{2x^3}{(1 + x^2)^2} , \qquad x > 1 . $$ {#eq:popu-fold}
 Its points with $1 < x < \sqrt3$ are the points $(q, r_+(q))$ for $q > 3\sqrt3$, and its points with $x > \sqrt3$ are the points $(q, r_-(q))$. At each of these points the slope is $dr/dq = -(x^2 - 1)^2/(1 + x^2)^3$. The two branches meet at $x = \sqrt3$, in the cusp $(q, r) = (3\sqrt3, 3\sqrt3/8)$, and both slopes tend to $-1/16$ there.
 :::
 

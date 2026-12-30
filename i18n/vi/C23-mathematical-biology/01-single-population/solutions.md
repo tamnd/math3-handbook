@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:popu-generations
 1. Giới hạn là $M(R - 1) = 100$. Quỹ đạo của $200$ giảm tới nó; chẳng hạn $B(200) = 600/5 = 120$.
 2. $f(0.5) = 0.5e = 1.359$, nằm giữa $0.5$ và $2 - 0.5 = 1.5$. Ngoài ra $f(1.5) = 1.5/e = 0.5518$, nằm giữa $2 - 1.5 = 0.5$ và $1.5$.
-3. $f'(x) = (1 - rx) e^{r(1 - x)}$, nên $f'(1) = 1 - r$, và $\lvert 1 - r \rvert < 1$ đúng khi $0 < r < 2$.
+3. $f'(x) = (1 - rx) e^{r(1 - x)}$, nên $f'(1) = 1 - r$, và $\lvert 1 - r \rvert < 1$ khi và chỉ khi $0 < r < 2$.
 :::
 
 ::: answer chk:popu-delay
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:popu-birth-death
 1. Theo @thm:popu-extinction, gia đình chết hết với xác suất $\mu/\lambda = 1/2$. Theo @eq:popu-extinct-by với $e^{(\lambda - \mu) t} = e$, xác suất tuyệt chủng cho đến $t = 1$ là $(e - 1)/(2e - 1) = 0.3873$.
 2. Ta cần $(5/6)^m < 0.01$, tức là $m > \ln 100/\ln 1.2 = 25.26$. Vậy 26 cá thể gốc là đủ, còn 25 thì không.
-3. Ở trạng thái $n$, cường độ sinh là $\lambda n$ và cường độ toàn phần là $(\lambda + \mu) n$. Thừa số $n$ bị triệt tiêu trong thương.
+3. Ở trạng thái $n$, tốc độ sinh là $\lambda n$ và tốc độ rời khỏi trạng thái là $(\lambda + \mu) n$. Thừa số $n$ bị triệt tiêu trong thương.
 :::
 
 ## Bài tập
@@ -91,8 +91,8 @@ $x_1 = 20/1.2 = 16.667$, $x_2 = 33.333/1.3333 = 25$, $x_3 = 50/1.5 = 33.333$ và
 
 ::: solution exr:popu-slow-collapse
 1. Đặt $z_0 = x_0 - K/2 > 0$. Khi $\delta \to 0$, $\sqrt{a/\delta} \to \infty$, nên cả hai giá trị arctan trong @eq:popu-collapse-time tiến tới $\pi/2$. Do đó $T(\delta) \sqrt{a\delta} \to \pi$.
-2. Ở đây $a = 0.0004$, $\delta = 1$, $\sqrt{a/\delta} = \sqrt{a\delta} = 0.02$ và $z_0 = 500$. Vậy $T = 2\arctan(10)/0.02 = 2 \cdot 1.4711/0.02 = 147.1$ năm. Chặn của phần 3 của @prop:popu-quota là $\pi/0.02 = 157.1$ năm.
-3. Trong chứng minh của @prop:popu-quota, $w = \arctan(z\sqrt{a/\delta})$ giảm với tốc độ không đổi $\sqrt{a\delta} = 0.02$. Đàn cá nằm giữa $450$ và $550$ đúng khi $\lvert z \rvert \le 50$, tức là khi $\lvert w \rvert \le \arctan 1 = \pi/4$. Vậy đàn cá ở trong dải này $(\pi/2)/0.02 = 78.5$ năm, hơn một nửa toàn bộ thời gian. Ở đó $\lvert x' \rvert = a z^2 + \delta \le 2$ tấn mỗi năm, nên hai mươi năm làm đàn cá thay đổi nhiều nhất 40 tấn. Một người quản lý thấy một đàn cá ổn định gần $K/2$ và một sản lượng gần mức tối đa, và không có gì trông bất thường.
+2. Ở đây $a = 0.0004$, $\delta = 1$, $\sqrt{a/\delta} = \sqrt{a\delta} = 0.02$ và $z_0 = 500$. Vậy $T = 2\arctan(10)/0.02 = 2 \cdot 1.4711/0.02 = 147.1$ năm. Cận trên trong phần 3 của @prop:popu-quota là $\pi/0.02 = 157.1$ năm.
+3. Trong chứng minh của @prop:popu-quota, $w = \arctan(z\sqrt{a/\delta})$ giảm với tốc độ không đổi $\sqrt{a\delta} = 0.02$. Đàn cá nằm giữa $450$ và $550$ khi và chỉ khi $\lvert z \rvert \le 50$, tức là khi $\lvert w \rvert \le \arctan 1 = \pi/4$. Vậy đàn cá ở trong dải này $(\pi/2)/0.02 = 78.5$ năm, hơn một nửa toàn bộ thời gian. Ở đó $\lvert x' \rvert = a z^2 + \delta \le 2$ tấn mỗi năm, nên hai mươi năm làm đàn cá thay đổi nhiều nhất 40 tấn. Một người quản lý thấy một đàn cá ổn định gần $K/2$ và một sản lượng gần mức tối đa, và không có gì trông bất thường.
 :::
 
 ::: solution exr:popu-budworm-scaling

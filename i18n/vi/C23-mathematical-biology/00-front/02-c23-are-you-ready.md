@@ -35,6 +35,6 @@ Các câu 6 và 7 thuộc N10, cho các Chương 1 và 8. Câu 8 thuộc A2, cho
 ## Quá trình ngẫu nhiên
 
 12. Trong một quá trình phân nhánh, một cá thể có 0, 1 hoặc 2 con với các xác suất $\frac14$, $\frac14$ và $\frac12$. Hãy tìm số con trung bình. Hãy tìm xác suất để dòng của một cá thể bị tuyệt chủng.
-13. Hai đồng hồ reo sau các thời gian độc lập có phân phối mũ với các cường độ $a$ và $b$. Hãy tìm phân phối của thời điểm reo đầu tiên, và xác suất để đồng hồ thứ nhất reo trước. Một quần thể gồm $n$ cá thể tăng lên $n + 1$ với cường độ $\lambda n$. Cỡ trung bình của nó tại thời điểm $t$ là bao nhiêu, nếu nó bắt đầu với một cá thể?
+13. Hai đồng hồ reo sau các thời gian độc lập có phân phối mũ với các cường độ $a$ và $b$. Hãy tìm phân phối của thời điểm reo đầu tiên, và xác suất để đồng hồ thứ nhất reo trước. Một quần thể gồm $n$ cá thể tăng lên $n + 1$ với tốc độ $\lambda n$. Cỡ trung bình của nó tại thời điểm $t$ là bao nhiêu, nếu nó bắt đầu với một cá thể?
 14. Một bóng đèn được thay khi nó hỏng. Các tuổi thọ độc lập, có phân phối đều trên $[0, 2]$, tính theo năm. Trung bình có khoảng bao nhiêu bóng đèn hỏng giữa năm thứ 100 và năm thứ 101? Với những phân phối nào của tuổi thọ thì loại câu trả lời này không còn đúng?
 15. Một trò chơi công bằng thay đổi vốn của bạn thêm $+1$ hoặc $-1$. Bạn bắt đầu với 3 và dừng tại 0 hoặc tại 10. Hãy tìm xác suất để bạn dừng tại 10. Bây giờ, cho bước $+1$ có xác suất $p \ne \frac12$. Khi đó xác suất ấy là bao nhiêu?

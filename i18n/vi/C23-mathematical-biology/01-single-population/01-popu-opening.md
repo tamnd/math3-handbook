@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hoa Kỳ đếm dân số của mình mười năm một lần. Bảng dưới đây cho ba trong các số liệu mà Raymond Pearl và Lowell Reed dùng năm 1920, và bốn số liệu về sau. Cả bảy số đều lấy từ Cục Điều tra Dân số Hoa Kỳ [@census2002, page A-1], và Pearl và Reed in cùng ba số đầu tiên [@pearlreed1920, page 277]. Ba con số có thể cho bạn biết sự tăng trưởng sẽ dừng ở đâu không?
+Hoa Kỳ đếm dân số của mình mười năm một lần. Bảng dưới đây cho ba trong các số liệu mà Raymond Pearl và Lowell Reed dùng năm 1920, và bốn số liệu về sau. Cả bảy số đều lấy từ Cục Điều tra Dân số Hoa Kỳ [@census2002, page A-1], và Pearl và Reed cũng in đúng ba số đầu tiên ấy [@pearlreed1920, page 277]. Ba con số có thể cho bạn biết sự tăng trưởng sẽ dừng ở đâu không?
 
 | Năm | 1790 | 1850 | 1910 | 1920 | 1950 | 1960 | 1970 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ Hoa Kỳ đếm dân số của mình mười năm một lần. Bảng dưới �
 
 Từ 1790 đến 1850 dân số tăng 5.9 lần trong sáu mươi năm, còn từ 1850 đến 1910 nó tăng 4.0 lần. Sự tăng trưởng chậm lại. Pearl và Reed dùng [[logistic-equation|phương trình logistic]]
 $$ x' = r x \Big( 1 - \frac{x}{K} \Big) , \qquad r > 0 , \ K > 0 , $$ {#eq:popu-logistic}
-trong đó tốc độ tăng trưởng trên mỗi đầu người giảm theo một đường thẳng từ $r$ tại $x = 0$ xuống $0$ tại $x = K$. Các nghiệm của nó với $0 < x(0) < K$ là
+trong đó tốc độ tăng trưởng trên mỗi cá thể giảm theo một đường thẳng từ $r$ tại $x = 0$ xuống $0$ tại $x = K$. Các nghiệm của nó với $0 < x(0) < K$ là
 $$ x(t) = \frac{K}{1 + c e^{-rt}} , \qquad c = \frac{K}{x(0)} - 1 > 0 . $$ {#eq:popu-logistic-solution}
 Đường cong có ba hằng số $K$, $r$ và $c$, nên ba số liệu có thể xác định nó. Mẹo là nhìn vào $1/x$, bằng $1/K + (c/K) e^{-rt}$: một hàm mũ tiến tới một hằng số.
 
@@ -35,7 +35,7 @@ Nhân tử số và mẫu số với $p_0 p_1^2 p_2$, rồi lấy nghịch đả
 :::
 
 ::: example ex:popu-census (Dự báo của năm 1920)
-Với $h = 60$ năm và các số liệu của 1790, 1850 và 1910, @eq:popu-three-points cho $K = 197.27$ triệu, và $e^{-60r} = 0.1525$ cho $r = 0.0313$ mỗi năm. Pearl và Reed tìm thấy cùng giới hạn đó, "197,274,000 roughly" (khoảng 197,274,000) [@pearlreed1920, page 285]. Đường cong dốc nhất tại $x = K/2$ (@sec:popu-growth-laws), và nó đi qua điểm này vào thời điểm 1914.3. Bảng sau so sánh đường cong với các số liệu về sau [@census2002, page A-1].
+Với $h = 60$ năm và các số liệu của 1790, 1850 và 1910, @eq:popu-three-points cho $K = 197.27$ triệu, và $e^{-60r} = 0.1525$ cho $r = 0.0313$ mỗi năm. Pearl và Reed tìm thấy cùng giới hạn đó, "197,274,000 roughly" (khoảng 197 274 000) [@pearlreed1920, page 285]. Đường cong dốc nhất tại $x = K/2$ (@sec:popu-growth-laws), và nó đi qua điểm này vào thời điểm 1914.3. Bảng sau so sánh đường cong với các số liệu về sau [@census2002, page A-1].
 
 | Năm | 1920 | 1950 | 1960 | 1970 | 1990 |
 | --- | --- | --- | --- | --- | --- |
@@ -56,10 +56,10 @@ func ThreePoint(p0, p1, p2, h float64) (k, r float64) {
 :::
 
 ::: pitfall pit:popu-census-digits (Một giới hạn từ ba con số rất mong manh)
-Với các số liệu đầy đủ 3,929,214, 23,191,876 và 91,972,266, công thức cho $K = 197.30$ triệu. Một bảng khác của Cục Điều tra Dân số cho 92,228,496 người vào năm 1910 [@census2011, Table 1], và với số này $K = 198.95$. Một thay đổi 0.3 phần trăm trong một số liệu làm $K$ thay đổi 0.8 phần trăm. Tệ hơn nữa, hai điều kiện của @prop:popu-three-points có thể sai. Các số liệu 10, 20 và 40 tăng theo một hệ số cố định, nên $d_2^2 = (d_1 - d_2) u_2$, và không có đường cong logistic nào đi qua chúng.
+Với các số liệu đầy đủ 3 929 214, 23 191 876 và 91 972 266, công thức cho $K = 197.30$ triệu. Một bảng khác của Cục Điều tra Dân số cho 92 228 496 người vào năm 1910 [@census2011, Table 1], và với số này $K = 198.95$. Một thay đổi 0.3 phần trăm trong một số liệu làm $K$ thay đổi 0.8 phần trăm. Tệ hơn nữa, hai điều kiện của @prop:popu-three-points có thể không thỏa mãn. Các số liệu 10, 20 và 40 tăng theo một hệ số cố định, nên $d_2^2 = (d_1 - d_2) u_2$, và không có đường cong logistic nào đi qua chúng.
 :::
 
-Đường cong logistic chỉ biết cỡ của quần thể. Nó không có tuổi, không có nhập cư, và không có thay đổi nào trong điều kiện sống: $r$ và $K$ cố định. Một số liệu vượt xa $K$ cho biết một điều cố định như vậy đã thay đổi, nhưng đường cong không nói được đó là điều gì. Phần còn lại của chương vẫn dùng một con số cho cỡ quần thể. Nó hỏi điều gì xảy ra khi tốc độ tăng trưởng trên mỗi cá thể phụ thuộc vào nhiều thứ hơn là cỡ.
+Đường cong logistic chỉ biết cỡ của quần thể. Nó không tính đến tuổi, không có nhập cư, và không có thay đổi nào trong điều kiện sống: $r$ và $K$ cố định. Một số liệu vượt xa $K$ cho biết một điều cố định như vậy đã thay đổi, nhưng đường cong không nói được đó là điều gì. Phần còn lại của chương vẫn dùng một con số cho cỡ quần thể. Nó hỏi điều gì xảy ra khi tốc độ tăng trưởng trên mỗi cá thể phụ thuộc vào nhiều thứ hơn là cỡ.
 
 ::: check chk:popu-opening
 1. Chứng tỏ rằng đường cong @eq:popu-logistic-solution là nghiệm của @eq:popu-logistic.

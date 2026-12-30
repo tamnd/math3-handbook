@@ -8461,6 +8461,12 @@ Words that need a choice:
 | monostable; bistable | đơn ổn định; song ổn định |
 | forms: reproduction number of a vaccinated population; quasi-stationary distribution | số sinh sản của quần thể đã tiêm chủng; phân phối tựa dừng |
 | forms: canard; depolarization; resting state | canard; sự khử cực; trạng thái nghỉ |
+| scaled model; scaled units | mô hình đã đổi thang đo; đơn vị đã đổi thang đo, never co giãn, which is elasticity in Chapter 3 |
+| birth rate; death rate; jump rate of a chain | tốc độ sinh; tốc độ chết; tốc độ nhảy, as in P4; cường độ is the fishing effort (cường độ khai thác) or the rate of an exponential law |
+| linear birth and death process | quá trình sinh tử tuyến tính |
+| stock; recruitment | đàn cá; sự bổ sung con non |
+| overshoot of the capacity (Chapter 1) | sự vượt quá sức chứa; vượt lên tới; sự vượt ngưỡng is only the epidemic overshoot of Chapter 4 |
+| founder of a colony; line of a founder | cá thể gốc; dòng dõi |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 | Paramecium, Drosophila, Dictyostelium and other species | the Latin names in italics as in the English text |
 | Malthus, Verhulst, Allee, Ricker, Beverton, Holt, Hutchinson, Wright, Lotka, Volterra, Gause, Rosenzweig, MacArthur, May, Leonard, Leslie, Euler, Kermack, McKendrick, Sellke, Bartlett, Hardy, Weinberg, Fisher, Haldane, Moran, Kimura, Kingman, Hodgkin, Huxley, FitzHugh, Nagumo, Turing, Schnakenberg, Keller, Segel, Kolmogorov, Petrovsky, Piskunov, Skellam, McKean, Bramson | the names as in the English text, without Vietnamese spelling |

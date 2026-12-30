@@ -51,7 +51,7 @@ Với $H = 105$ ta có $\delta = 5$ và $\sqrt{a\delta} = 0.04472$. Từ $x_0 = 
 :::
 
 ::: pitfall pit:popu-msy-quota (Sản lượng tối đa không phải là một hạn ngạch an toàn)
-Tại $H = rK/4$ đàn cá có một điểm cân bằng, nên hạn ngạch trông có vẻ bền vững. Nhưng giả thiết $\delta < 0$ của phần 1 không đúng, và điểm cân bằng $K/2$ chỉ nửa ổn định. Chỉ một năm xấu đưa đàn cá xuống dưới $K/2$ là dẫn tới sụp đổ sau thời gian hữu hạn, như trường hợp bắt đầu từ 400 tấn cho thấy. Một hạn ngạch phải thấp hơn sản lượng tối đa, với một khoảng đủ để bù cho các năm xấu.
+Tại $H = rK/4$ đàn cá có một điểm cân bằng, nên hạn ngạch trông có vẻ bền vững. Nhưng giả thiết $\delta < 0$ của phần 1 không đúng, và điểm cân bằng $K/2$ chỉ nửa ổn định. Chỉ một năm xấu đưa đàn cá xuống dưới $K/2$ là dẫn tới sụp đổ sau thời gian hữu hạn, như trường hợp bắt đầu từ 400 tấn cho thấy. Một hạn ngạch phải thấp hơn sản lượng tối đa, với một khoảng dự phòng đủ cho các năm xấu.
 :::
 
 ## Cường độ khai thác cố định

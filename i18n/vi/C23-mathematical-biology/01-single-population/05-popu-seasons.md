@@ -48,7 +48,7 @@ $$ \lvert x(t) - x^*(t) \rvert = \frac{\lvert y^*(t) - y(t) \rvert}{y(t) \, y^*(
 ::: example ex:popu-seasons-hand (Một sức chứa mà nghiệm làm phẳng đi)
 Lấy $r = 1$, $T = 1$ và $1/K(t) = (1 + 0.5 \sin 2\pi t)/100$, sao cho $K$ dao động giữa $66.7$ và $200$. Khi đó @eq:popu-seasonal-linear là $y' = -y + (1 + 0.5 \sin 2\pi t)/100$. Thử $y^* = A + B \sin 2\pi t + C \cos 2\pi t$, và so sánh các hệ số:
 $$ A = 0.01 , \qquad B = \frac{0.005}{1 + 4\pi^2} , \qquad C = -2\pi B . $$
-Dao động của $y^*$ quanh $0.01$ có biên độ $\sqrt{B^2 + C^2} = 0.005/\sqrt{1 + 4\pi^2} = 0.000786$. Vậy $x^* = 1/y^*$ chỉ dao động giữa $92.71$ và $108.53$. Quần thể không theo kịp các thay đổi nhanh của sức chứa, và nó đi sau chúng.
+Dao động của $y^*$ quanh $0.01$ có biên độ $\sqrt{B^2 + C^2} = 0.005/\sqrt{1 + 4\pi^2} = 0.000786$. Vậy $x^* = 1/y^*$ chỉ dao động giữa $92.71$ và $108.53$. Quần thể không theo kịp các thay đổi nhanh của sức chứa, và các dao động của nó đến muộn hơn.
 :::
 
 ::: pitfall pit:popu-zero-mean (Tốc độ tăng trưởng trung bình bằng không)
@@ -68,7 +68,7 @@ và đẳng thức xảy ra ở một trong hai phía chỉ khi $K$ là hằng s
 :::
 
 ::: proof
-Ta có ba trung bình nhờ việc đạo hàm của một hàm tuần hoàn có trung bình $0$. Từ $y^* = 1/x^*$ và @eq:popu-seasonal-linear, $0 = \langle (y^*)' \rangle = -r \langle y^* \rangle + r \langle 1/K \rangle$, nên $\langle 1/x^* \rangle = \langle 1/K \rangle$. Từ @eq:popu-seasonal, $0 = \langle (x^*)' \rangle = r \langle x^* \rangle - r \langle (x^*)^2/K \rangle$, nên $\langle x^* \rangle = \langle (x^*)^2/K \rangle$. Từ $(\ln x^*)' = r(1 - x^*/K)$ ta được $\langle x^*/K \rangle = 1$.
+Ba đẳng thức về trung bình suy ra từ một sự kiện: đạo hàm của một hàm tuần hoàn có trung bình $0$. Từ $y^* = 1/x^*$ và @eq:popu-seasonal-linear, $0 = \langle (y^*)' \rangle = -r \langle y^* \rangle + r \langle 1/K \rangle$, nên $\langle 1/x^* \rangle = \langle 1/K \rangle$. Từ @eq:popu-seasonal, $0 = \langle (x^*)' \rangle = r \langle x^* \rangle - r \langle (x^*)^2/K \rangle$, nên $\langle x^* \rangle = \langle (x^*)^2/K \rangle$. Từ $(\ln x^*)' = r(1 - x^*/K)$ ta được $\langle x^*/K \rangle = 1$.
 
 Với cận trên, bất đẳng thức Cauchy-Schwarz cho tích phân cho ta
 $$ \langle x^* \rangle = \Big\langle \frac{x^*}{\sqrt K} \sqrt K \Big\rangle \le \Big\langle \frac{(x^*)^2}{K} \Big\rangle^{1/2} \langle K \rangle^{1/2} = \langle x^* \rangle^{1/2} \langle K \rangle^{1/2} , $$
@@ -86,5 +86,5 @@ Lấy $r = 1$, $T = 1$ và $K(t) = 100(1 + 0.5 \sin 2\pi t)$. Hàm `Periodic` tr
 ::: check chk:popu-seasons
 1. Với $r > 0$ và $K$ là hằng số, nghiệm tuần hoàn của @thm:popu-periodic là gì?
 2. Trong @ex:popu-seasons-hand, hãy tìm trung bình của $1/x^*$ trong một năm mà không tính $x^*$.
-3. Một quần thể có $r = 2$ và sức chứa $K(t) = 100 + 40 \sin 2\pi t$. Trung bình của $1/(1 + 0.4 \sin 2\pi t)$ trong một năm là $1/\sqrt{0.84}$. @prop:popu-variable-capacity cho các cận nào cho trung bình của nhịp?
+3. Một quần thể có $r = 2$ và sức chứa $K(t) = 100 + 40 \sin 2\pi t$. Trung bình của $1/(1 + 0.4 \sin 2\pi t)$ trong một năm là $1/\sqrt{0.84}$. Theo @prop:popu-variable-capacity, trung bình của nhịp nằm giữa những cận nào?
 :::

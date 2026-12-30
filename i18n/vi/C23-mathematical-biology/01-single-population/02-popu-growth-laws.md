@@ -58,10 +58,10 @@ Lấy $g(x) = (1 - x/1000)(x/100 - 1)$ mỗi năm, sao cho $A = 100$ và $K = 10
 :::
 
 ::: pitfall pit:popu-not-decreasing (Ở dưới sức chứa là chưa đủ)
-Trong @thm:popu-carrying-capacity không thể bỏ giả thiết rằng $g$ giảm. Luật của @ex:popu-allee có $g(1000) = 0$ và $g < 0$ phía trên $1000$, và $1000$ là một sức chứa. Thế nhưng đàn 80 con bắt đầu dưới mức đó và bị tuyệt chủng. Định lý không đúng ở đây vì $g(0) < 0$ và $g$ tăng trên $[0, 550]$.
+Trong @thm:popu-carrying-capacity không thể bỏ giả thiết rằng $g$ giảm. Luật của @ex:popu-allee có $g(1000) = 0$ và $g < 0$ phía trên $1000$, và $1000$ là một sức chứa. Thế nhưng đàn 80 con bắt đầu dưới mức đó và bị tuyệt chủng. Kết luận của định lý không đúng ở đây vì $g(0) < 0$ và $g$ tăng trên $[0, 550]$.
 :::
 
-## Một luật không có giá trị tại không
+## Một luật không xác định tại không
 
 ::: example ex:popu-gompertz (Luật Gompertz)
 Luật Gompertz là $g(x) = r \ln(K/x)$. Nó giảm ngặt với $g(K) = 0$, nhưng nó không xác định tại $0$, và $g(x) \to \infty$ khi $x \to 0$. Vì vậy @thm:popu-carrying-capacity không áp dụng được theo đúng phát biểu, và ta giải phương trình trực tiếp. Đặt $u = \ln(x/K)$. Khi đó
