@@ -39,7 +39,7 @@ So $F$ is continuous at each point of $A$, and $F$ is continuous.
 
 Dugundji covers $X \setminus A$ by open sets whose diameter is less than half their distance to $A$, and he chooses points $a_U$ of $A$ in the same way [@dugundji1951, Theorem 4.1]. He proved the theorem for each locally convex space $E$, and @exr:anrs-locally-convex asks you to do the same.
 
-Let $C$ be a nonempty convex set of $E$, and let $f \colon A \to C$. Then $\operatorname{conv} f(A) \subseteq C$, so the extension $F$ takes its values in $C$. If $A = \emptyset$, a constant map with a value in $C$ extends $f$. So each nonempty convex set of a normed space is an AE. Section 9.5 uses this fact for balls, cubes and simplices.
+Let $C$ be a nonempty convex set of $E$, and let $f \colon A \to C$. Then $\operatorname{conv} f(A) \subseteq C$, so the extension $F$ takes its values in $C$. If $A = \emptyset$, a constant map with a value in $C$ extends $f$. So each nonempty convex set of a normed space is an AE. @sec:anrs-examples uses this fact for balls, cubes and simplices.
 
 ::: check chk:anrs-dugundji
 1. Let $X = \mathbb{R}$, $A = \{ 0, 1 \}$, $E = \mathbb{R}$, $f(0) = -1$ and $f(1) = 1$. Which values can the extension $F$ of the proof take?

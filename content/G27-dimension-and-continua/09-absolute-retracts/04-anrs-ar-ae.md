@@ -40,7 +40,7 @@ The distance between them is $\max(1, 1) = 1 = d(p, q)$. The hull $\operatorname
 
 The set $j(Y)$ need not be closed in the whole space $\ell^\infty(Y)$. The space $\ell^\infty(Y)$ is complete, so a closed set of it is complete. For $Y = (0, 1)$ the image $j(Y)$ is an isometric copy of a space that is not complete. This is why the theorem works in $\operatorname{conv} j(Y)$.
 
-The proof of part 3 shows more. Each ANR $Y$ is homeomorphic to a retract of an open set of a convex set of a normed space, namely $j(Y) \subseteq W \subseteq C$. Section 9.5 proves the converse, and later proofs use the open set $W$ many times. From now on we use the two descriptions of each class freely.
+The proof of part 3 shows more. Each ANR $Y$ is homeomorphic to a retract of an open set of a convex set of a normed space, namely $j(Y) \subseteq W \subseteq C$. @sec:anrs-examples proves the converse, and later proofs use the open set $W$ many times. From now on we use the two descriptions of each class freely.
 
 ::: check chk:anrs-ar-ae
 1. In @ex:anrs-two-points take $x_0 = q$ in place of $p$. What are $j(p)$ and $j(q)$?
