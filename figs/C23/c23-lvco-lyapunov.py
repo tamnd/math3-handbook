@@ -64,7 +64,7 @@ for x, y in ((0.1, 0.9), (1.3, 0.2), (0.5, 1.7)):
     u, v = x - S, y - S
     dV = (1 - S / x) * fx + (1 - S / y) * fy
     assert abs(dV - (-(u * u + u * v + v * v))) < 1e-12, (x, y)
-LEVELS = (0.02, 0.1, 0.3, vs[0])
+LEVELS = (0.04, 0.12, 0.3, vs[0])
 assert abs(vs[0] - 0.7313) < 5e-5
 
 ALT = ("Axes x across and y up, both from 0 to 2.4. Four closed curves around the point E = (2/3, 2/3), one "
