@@ -3507,6 +3507,8 @@ symbols:
     concept: harmonic-series
     volume: D1
     local:
+      - scope: A17/01-unitary-similarity
+        meaning: the Hermitian matrix H_theta = (e^{-i theta} A + e^{i theta} A^*)/2 of a matrix A and an angle theta
       - scope: A17/02-weyl-inequalities
         meaning: 'the real vector space of the Hermitian n by n matrices, as H_n'
       - scope: C3/10-arnoldi-lanczos
@@ -5589,6 +5591,8 @@ symbols:
     concept: winding-number
     volume: N2
     local:
+      - scope: A17
+        meaning: the numerical radius of a matrix A, the largest |z| for z in W(A), as w(A)
       - scope: D13/01-chains-and-antichains
         meaning: 'the width of a poset P, the number of elements of a largest antichain, as w(P)'
       - scope: P8/08-gaussian-comparison
@@ -7189,6 +7193,8 @@ symbols:
     concept: lambert-w-function
     volume: D2
     local:
+      - scope: A17
+        meaning: the numerical range of a complex matrix A, the set of <x, Ax> over the unit vectors x, as W(A)
       - scope: P5/02-divergence-information
         meaning: 'the chance that the channel W gives the output y for the input x, as W(y \mid x)'
       - scope: N12/12-scattering
@@ -24364,3 +24370,8 @@ symbols:
     meaning: 'the lollipop graph with a clique of $k$ vertices and a path of $l$ edges, as $\operatorname{Lol}(k, l)$'
     concept: lollipop-graph
     volume: D15
+  # A17 Matrix Analysis, Chapter 1
+  - latex: 'D_{.}'
+    meaning: 'the defect (I - A^* A)^{1/2} of a contraction A, as D_A'
+    concept: unitary-dilation
+    volume: A17

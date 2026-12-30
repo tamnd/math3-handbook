@@ -30,7 +30,7 @@ $$ \lambda_1(B)|x_h| = \Big| \sum_{g \in H} B_{hg}x_g \Big| \le \sum_{g \in H} |
 where $d$ is the number of neighbors of $h$ in $H$, since $|B_{hg}|$ is $1$ for those $g$ and $0$ for the others. So $d \ge \lambda_1(B) \ge \sqrt{n}$.
 :::
 
-The even vertices show that the size $2^{n - 1} + 1$ cannot be smaller. Huang also shows that the bound $\sqrt{n}$ cannot be raised in general [@huang2019].
+The even vertices show that the size $2^{n - 1} + 1$ cannot be smaller. The bound $\sqrt{n}$ cannot be raised when $n$ is a perfect square. In 1988 F. Chung, Z. Füredi, R. Graham and P. Seymour gave a set of $2^{n - 1} + 1$ vertices in which no vertex has more than $\lceil \sqrt{n} \, \rceil$ neighbors in the set [@chungetal1988].
 
 ::: example
 Take $n = 4$. The $8$ even vertices are $0000$, $1100$, $1010$, $1001$, $0110$, $0101$, $0011$ and $1111$, and no two of them are neighbors. Add the vertex $1000$. All four of its neighbors $0000$, $1100$, $1010$ and $1001$ are in the set, and $4 \ge \sqrt{4}$.

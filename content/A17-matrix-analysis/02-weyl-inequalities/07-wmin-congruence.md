@@ -34,14 +34,16 @@ For a complex $m \times n$ matrix $A$, the Jordan-Wielandt matrix is the Hermiti
 $$ J(A) = \begin{pmatrix} 0 & A \\ A^* & 0 \end{pmatrix} \in H_{m + n} . $$
 
 ::: lemma lem:wmin-jordan-wielandt (Singular values as eigenvalues) {lean="none: Mathlib has no theorem on the spectrum of this block matrix"}
-Let $A$ be a complex $m \times n$ matrix of rank $r$. The eigenvalues of $J(A)$ are $\pm\sigma_1(A), \dots, \pm\sigma_r(A)$ and $0$ with multiplicity $m + n - 2r$. In particular $\lambda_i(J(A)) = \sigma_i(A)$ for $i \le \min(m, n)$, and $\sigma_i(A^*) = \sigma_i(A)$ for all $i$.
+Let $A$ be a complex $m \times n$ matrix of rank $r$. There are orthonormal vectors $f_1, \dots, f_r$ in $\mathbb{C}^m$ and $v_1, \dots, v_r$ in $\mathbb{C}^n$ with $A = \sum_{i = 1}^r \sigma_i(A) f_iv_i^*$. The eigenvalues of $J(A)$ are $\pm\sigma_1(A), \dots, \pm\sigma_r(A)$ and $0$ with multiplicity $m + n - 2r$. In particular $\lambda_i(J(A)) = \sigma_i(A)$ for $i \le \min(m, n)$, and $\sigma_i(A^*) = \sigma_i(A)$ for all $i$.
 :::
 
 ::: proof
-Since $x^*A^*Ax = \lVert Ax \rVert^2$, the matrices $A^*A$ and $A$ have the same kernel. So $A^*A$ has rank $r$, and $\sigma_i = \sigma_i(A) > 0$ exactly for $i \le r$. Let $v_1, \dots, v_n$ be an orthonormal eigenbasis of $A^*A$ with $A^*Av_i = \sigma_i^2 v_i$, and put $f_i = Av_i/\sigma_i$ for $i \le r$. Then $f_i^*f_l = v_i^*A^*Av_l/(\sigma_i\sigma_l) = \delta_{il}$, and $A^*f_i = \sigma_i v_i$. So
+Since $x^*A^*Ax = \lVert Ax \rVert^2$, the matrices $A^*A$ and $A$ have the same kernel. So $A^*A$ has rank $r$, and $\sigma_i = \sigma_i(A) > 0$ exactly for $i \le r$. Let $v_1, \dots, v_n$ be an orthonormal eigenbasis of $A^*A$ with $A^*Av_i = \sigma_i^2 v_i$, and put $f_i = Av_i/\sigma_i$ for $i \le r$. Then $f_i^*f_l = v_i^*A^*Av_l/(\sigma_i\sigma_l) = \delta_{il}$, and $A^*f_i = \sigma_i v_i$. The matrix $\sum_{i \le r} \sigma_i f_iv_i^*$ sends $v_i$ to $\sigma_if_i = Av_i$ for $i \le r$ and to $0 = Av_i$ for $i > r$, so it equals $A$. Next,
 $$ J(A) \begin{pmatrix} f_i \\ \pm v_i \end{pmatrix} = \begin{pmatrix} \pm A v_i \\ A^*f_i \end{pmatrix} = \pm\sigma_i \begin{pmatrix} f_i \\ \pm v_i \end{pmatrix} . $$
 These $2r$ vectors are orthogonal, since $f_i^*f_l \pm v_i^*v_l$ is $0$ for $i \ne l$, and $1 - 1 = 0$ for the two signs with $i = l$. The kernel of $J(A)$ is the set of the $(y, x)$ with $Ax = 0$ and $A^*y = 0$. It has dimension $(n - r) + (m - r)$, since $A^*$ also has rank $r$. These counts add up to $m + n$. For $i \le \min(m, n)$ we have $i \le m + n - r$, so the list in decreasing order gives $\lambda_i(J(A)) = \sigma_i(A)$, with both sides $0$ for $i > r$. Finally, $J(A^*)$ is $J(A)$ with the two blocks of rows and of columns exchanged, so it has the same eigenvalues.
 :::
+
+The formula for $A$ is the singular value decomposition of a complex $m \times n$ matrix. @cor:spec-svd is the case $m = n$.
 
 ::: lemma lem:wmin-low-rank (A matrix of low rank is far away) {lean="none: Mathlib has no theorem on singular values and rank"}
 Let $M$ and $F$ be complex $m \times n$ matrices, and let $F$ have rank at most $r$. Then $\sigma_{r + 1}(M) \le \lVert M - F \rVert$.
@@ -66,7 +68,7 @@ Part 2. Let $v_1, \dots, v_n$ be an orthonormal eigenbasis of $A^*A$ as in the l
 $$ F = AB - (A - A')(B - B') = A'B + (A - A')B' $$
 has rank at most $i + j - 2$. By @lem:wmin-low-rank, $\sigma_{i + j - 1}(AB) \le \lVert (A - A')(B - B') \rVert \le \sigma_i(A)\sigma_j(B)$, since $\lVert XY \rVert \le \lVert X \rVert \lVert Y \rVert$ for operator norms.
 
-Part 3. Let $B$ be $A$ without column $c$. Then $B^*B$ is $A^*A$ without row $c$ and column $c$, a compression of $A^*A$. By @thm:wmin-interlacing, $\lambda_i(A^*A) \ge \lambda_i(B^*B) \ge \lambda_{i + 1}(A^*A)$ for $i \le n - 1$, so $\sigma_i(A) \ge \sigma_i(B) \ge \sigma_{i + 1}(A)$. For $i \ge n$ all three numbers $\sigma_i(B)$, $\sigma_{i + 1}(A)$ are $0$, and $\sigma_i(A) \ge 0$. If $B$ is $A$ without a row, then $B^*$ is $A^*$ without a column, and $\sigma_i(A^*) = \sigma_i(A)$ by @lem:wmin-jordan-wielandt. For $r$ deletions, delete one row or column at a time and add up the steps.
+Part 3. Let $B$ be $A$ without column $c$. Then $B^*B$ is $A^*A$ without row $c$ and column $c$, a compression of $A^*A$. By @thm:wmin-interlacing, $\lambda_i(A^*A) \ge \lambda_i(B^*B) \ge \lambda_{i + 1}(A^*A)$ for $i \le n - 1$, so $\sigma_i(A) \ge \sigma_i(B) \ge \sigma_{i + 1}(A)$. For $i \ge n$ the numbers $\sigma_i(B)$ and $\sigma_{i + 1}(A)$ are $0$, and $\sigma_i(A) \ge 0$. If $B$ is $A$ without a row, then $B^*$ is $A^*$ without a column, and $\sigma_i(A^*) = \sigma_i(A)$ by @lem:wmin-jordan-wielandt. For $r$ deletions, delete one row or column at a time and add up the steps.
 :::
 
 ::: corollary cor:wmin-singular-sum (Sums of singular values) {lean="none: Mathlib has no theorem on the order of singular values"}
