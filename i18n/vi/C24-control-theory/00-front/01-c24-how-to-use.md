@@ -16,12 +16,12 @@ Mười hai chương của cuốn sách này, với tên ngắn, trong các khun
 
 Một câu hỏi chạy suốt cuốn sách này: ta có thể làm cho một hệ làm gì, nếu ta được đẩy nó một chút tại mỗi thời điểm? Một cây chổi dựng trên bàn tay, một vệ tinh, một căn phòng có lò sưởi, một chiếc xe bên lề đường và một dây đàn ghi-ta là những hệ như vậy. Mỗi hệ thay đổi theo một quy luật, và quy luật đó có một đầu vào tự do. Mỗi chương hỏi đầu vào có thể đưa hệ tới đâu, đầu ra cho biết gì, và đầu vào tốt nhất tốn bao nhiêu. Mỗi lần, cuốn sách tìm một phép kiểm tra mà bạn tính được: một hạng, một bất đẳng thức giữa các ma trận, một phương trình Riccati, một đối trạng thái (costate), một móc của các trường vectơ, hoặc thời gian mà một sóng cần.
 
-Cột mốc của cuốn sách là nguyên lý cực đại Pontryagin, với chứng minh đầy đủ. Nguyên lý này nói rằng một điều khiển tối ưu, tại hầu khắp các thời điểm, làm cực đại một hàm của trạng thái và của một biến thứ hai, đối trạng thái, biến này là nghiệm của phương trình vi phân riêng của nó. Chiếc xe ở trên tuân theo nguyên lý đó: đối trạng thái đổi dấu một lần, và điều khiển nhảy một lần từ $1$ sang $-1$.
+Cột mốc của cuốn sách là nguyên lý cực đại Pontryagin, với chứng minh đầy đủ. Nguyên lý này nói rằng một điều khiển tối ưu, tại hầu khắp các thời điểm, làm cực đại một hàm của trạng thái và của một biến thứ hai, đối trạng thái, biến này thỏa một phương trình vi phân của riêng nó. Chiếc xe ở trên tuân theo nguyên lý đó: đối trạng thái đổi dấu một lần, và điều khiển nhảy một lần từ $1$ sang $-1$.
 
 Khi đọc xong cuốn sách, bạn có thể:
 
 - viết một cỗ máy dưới dạng một hệ điều khiển, tuyến tính hóa nó, và nói khi nào có nghiệm;
-- quyết định tính điều khiển được và tính quan sát được bằng một hạng, và tính điều khiển rẻ nhất;
+- quyết định tính điều khiển được và tính quan sát được bằng một hạng, và tìm điều khiển rẻ nhất;
 - đặt các cực điểm của một vòng kín, và dựng một bộ quan sát;
 - chứng minh tính ổn định bằng một hàm Lyapunov, và dựng một luật điều khiển từ hàm đó;
 - nêu một hệ mà không luật điều khiển liên tục nào ổn định hóa được, và nói vì sao;
@@ -35,7 +35,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên sau đại học đã học xong N10 Hệ động lực, C4 Tối ưu hóa và P4 Quá trình ngẫu nhiên. Nó cũng dành cho người lớn tự học. Bạn không cần biết kỹ thuật. Mỗi chương giải thích các từ của kỹ thuật mà nó dùng. Cuốn sách dự kiến về học tăng cường bắt đầu từ cuốn sách này.
+Cuốn sách dành cho sinh viên sau đại học đã học xong N10 Hệ động lực, C4 Tối ưu hóa và P4 Quá trình ngẫu nhiên. Nó cũng dành cho người lớn tự học. Bạn không cần biết kỹ thuật. Mỗi chương giải thích các thuật ngữ kỹ thuật mà nó dùng. Cuốn sách dự kiến về học tăng cường bắt đầu từ cuốn sách này.
 
 Phần lớn công việc dựa trên các cuốn sách đứng sau ba cuốn đó. Từ N4 Phương trình vi phân thường, cả bốn phần dùng hàm mũ của một ma trận trong Mục 2.2 và 2.3. Chúng cũng dùng các hệ cưỡng bức trong Mục 2.5 và các phương trình cấp $n$ trong Mục 2.6. Chúng cần sự tồn tại, các nghiệm cực đại và dòng trong các Mục 3.2 đến 3.4 và 3.6. Bất đẳng thức Grönwall và sự phụ thuộc vào dữ liệu đến từ các Mục 4.1, 4.2, 4.4 và 4.5. Mục 5.2 và 5.4 cho ma trận nghiệm chính và phương pháp biến thiên hằng số. Chương 2, 4, 5, 6, 8 và 11 dùng các hàm Lyapunov, phương trình Lyapunov và nguyên lý LaSalle trong các Mục 10.2 đến 10.5. Mục 4.7 dùng định lý Chetaev trong Mục 10.7. Chương 12 dùng khai triển theo các hàm riêng trong Mục 8.6.
 
@@ -43,7 +43,7 @@ Từ A2 Đại số tuyến tính nâng cao, Phần I dùng định lý Cayley-H
 
 Từ C4, bạn cần định lý tách các tập lồi, các siêu phẳng tựa, phép chiếu và định lý Carathéodory trong các Mục 1.2, 1.4 và 1.5. Các Mục 2.7, 5.8 và 9.4 của cuốn sách này dùng chúng. Mục 9.8 dùng các dưới gradient trong Mục 2.5 của C4, và Mục 6.9 dùng bất đẳng thức Polyak-Łojasiewicz trong Mục 12.2. Chương 7 dùng kỳ vọng có điều kiện và các vectơ Gauss của P3 Lý thuyết xác suất, trong các Mục 7.5, 9.2, 9.3, 9.6 và 9.7 của cuốn đó.
 
-Chương 1, 9 và 12 và một số mục của Phần I và Phần II dùng tích phân Lebesgue của N6 Độ đo. Bạn cần định lý hội tụ bị chặn trong Mục 6.4, định lý Fubini trong Mục 7.4 và định lý Lusin trong Mục 4.6. Các Mục 8.3, 8.4 và 8.7 của N6 cho $L^2$ như một không gian Hilbert, cùng định lý hình chiếu. Mục 10.4 và 10.6 cho các điểm Lebesgue và các hàm liên tục tuyệt đối. Từ N3 Giải tích thực, Chương 1 dùng các ánh xạ co trong Mục 8.1. Chương này cũng dùng đạo hàm trong không gian Banach, bất đẳng thức giá trị trung bình và định lý hàm ẩn trong các Mục 11.4, 11.5 và 11.7. Mục 5.7 và 9.4 dùng định lý Brouwer trong Mục 8.7, và Chương 9 đến 11 dùng định lý Arzelà-Ascoli trong Mục 10.3. Từ N2 Giải tích nhiều biến, bạn cần định lý hàm ngược và định lý hàm ẩn trong Mục 8.3 và 8.5, và số vòng quấn trong Mục 12.6. Cuốn sách nhắc lại mỗi định lý này tại chỗ dùng đến nó.
+Chương 1, 9 và 12 và một số mục của Phần I và Phần II dùng tích phân Lebesgue của N6 Độ đo. Bạn cần định lý hội tụ bị trội trong Mục 6.4, định lý Fubini trong Mục 7.4 và định lý Lusin trong Mục 4.6. Các Mục 8.3, 8.4 và 8.7 của N6 cho $L^2$ như một không gian Hilbert, cùng định lý hình chiếu. Mục 10.4 và 10.6 cho các điểm Lebesgue và các hàm liên tục tuyệt đối. Từ N3 Giải tích thực, Chương 1 dùng các ánh xạ co trong Mục 8.1. Chương này cũng dùng đạo hàm trong không gian Banach, bất đẳng thức giá trị trung bình và định lý hàm ẩn trong các Mục 11.4, 11.5 và 11.7. Mục 5.7 và 9.4 dùng định lý Brouwer trong Mục 8.7, và Chương 9 đến 11 dùng định lý Arzelà-Ascoli trong Mục 10.3. Từ N2 Giải tích nhiều biến, bạn cần định lý hàm ngược và định lý hàm ẩn trong Mục 8.3 và 8.5, và số vòng quấn trong Mục 12.6. Cuốn sách nhắc lại mỗi định lý này tại chỗ dùng đến nó.
 
 N10 và P4 cho một cái nhìn rộng hơn. N10 có các dòng của các hệ phi tuyến, và Mục 2.1 của nó có các chuẩn thích nghi cho các ánh xạ tuyến tính. P4 có các quá trình Gauss trong Chương 9 của nó, mà Chương 7 nhắc tên. Cuốn sách nhắc tên thêm vài ý tưởng của N10 và P4 trong các nhận xét.
 

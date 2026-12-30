@@ -1,5 +1,5 @@
 ---
-title: Hệ điều khiển và nghiệm của nó
+title: Các hệ điều khiển và nghiệm của chúng
 source: content/C24-control-theory/01-feedback/02-fbck-systems.md
 source_hash: "cadcd183"
 translator: agent
@@ -19,13 +19,13 @@ Cho $n, m \ge 1$, cho $X \subseteq \mathbb{R}^n$ mở và khác rỗng, và cho 
 Tập $U$ chỉ hạn chế các điều khiển, nên các định lý dưới đây đúng với mọi $U$, kể cả một $U$ chỉ có một điểm.
 
 ::: definition def:fbck-admissible (Điều khiển chấp nhận được) {lean="none: chưa có kế hoạch gắn với Lean"}
-Cho $J \subseteq \mathbb{R}$ là một khoảng có nhiều hơn một điểm. Một **điều khiển chấp nhận được** trên $J$ là một [[measurable-function|hàm đo được]] Lebesgue $u : J \to \mathbb{R}^m$ với $u(t) \in U$ với mọi $t \in J$, sao cho [[essential-supremum|cận trên cốt yếu]] $\operatorname{ess\,sup}_I |u|$ hữu hạn trên mọi khoảng bị chặn $I \subseteq J$.
+Cho $J \subseteq \mathbb{R}$ là một khoảng có nhiều hơn một điểm. Một **điều khiển chấp nhận được** trên $J$ là một [[measurable-function|hàm đo được]] Lebesgue $u : J \to \mathbb{R}^m$ sao cho $u(t) \in U$ với mọi $t \in J$, sao cho [[essential-supremum|cận trên cốt yếu]] $\operatorname{ess\,sup}_I |u|$ hữu hạn trên mọi khoảng bị chặn $I \subseteq J$.
 :::
 
-Cho $x : I \to X$ liên tục trên một khoảng $I \subseteq J$. Khi đó $t \mapsto f(x(t), u(t))$ đo được. Thật vậy, nghịch ảnh của một hộp mở qua $t \mapsto (x(t), u(t))$ là giao của các nghịch ảnh qua các tọa độ, và các hộp mở sinh ra các tập Borel. Vậy ánh xạ này đo được theo @prop:mfn-test-sets, và @prop:mfn-composition cho khẳng định. Nếu $I = [a, b]$ và $|u| \le r$ hầu khắp nơi trên $I$, thì với hầu hết $t$, $|f(x(t), u(t))|$ không vượt quá giá trị lớn nhất của $|f|$ trên tập compact $x(I) \times \overline{B}(0, r)$. Vậy hàm này khả tích trên $I$.
+Cho $x : I \to X$ liên tục trên một khoảng $I \subseteq J$. Khi đó $t \mapsto f(x(t), u(t))$ đo được. Thật vậy, nghịch ảnh của một hộp mở qua $t \mapsto (x(t), u(t))$ là giao của các nghịch ảnh qua các tọa độ, và các hộp mở sinh ra các tập Borel. Vậy ánh xạ này đo được theo @prop:mfn-test-sets, và @prop:mfn-composition cho khẳng định. Nếu $I = [a, b]$ và $|u| \le r$ hầu khắp nơi trên $I$, thì với hầu hết mọi $t$, $|f(x(t), u(t))|$ không vượt quá giá trị lớn nhất của $|f|$ trên tập compact $x(I) \times \overline{B}(0, r)$. Vậy hàm này khả tích trên $I$.
 
 ::: definition def:fbck-solution (Nghiệm Carathéodory) {lean="none: chưa có kế hoạch gắn với Lean"}
-Cho $u$ là một điều khiển chấp nhận được trên $J$, cho $t_0 \in J$ và $x^0 \in X$, và cho $I \subseteq J$ là một khoảng với $t_0 \in I$. Một **nghiệm Carathéodory** trên $I$ với $x(t_0) = x^0$ là một hàm $x : I \to X$ với $x(t_0) = x^0$, [[absolutely-continuous-function|liên tục tuyệt đối]] trên mọi khoảng compact trong $I$ và thỏa $x'(t) = f(x(t), u(t))$ với hầu hết $t \in I$.
+Cho $u$ là một điều khiển chấp nhận được trên $J$, cho $t_0 \in J$ và $x^0 \in X$, và cho $I \subseteq J$ là một khoảng với $t_0 \in I$. Một **nghiệm Carathéodory** trên $I$ với $x(t_0) = x^0$ là một hàm $x : I \to X$ với $x(t_0) = x^0$, [[absolutely-continuous-function|liên tục tuyệt đối]] trên mọi khoảng compact trong $I$ và thỏa $x'(t) = f(x(t), u(t))$ với hầu hết mọi $t \in I$.
 :::
 
 Để ngắn gọn, ta nói “nghiệm”. Theo @thm:ldiff-ftc, áp dụng cho từng tọa độ trên mỗi khoảng compact, một hàm liên tục $x : I \to X$ là một nghiệm với $x(t_0) = x^0$ khi và chỉ khi
@@ -81,7 +81,7 @@ Cho $J$ là một khoảng, và cho $A : J \to \mathbb{R}^{n \times n}$ và $b :
 1. Với mọi $t_0 \in J$ và $x^0 \in \mathbb{R}^n$, phương trình $x' = A(t) x + b(t)$ có đúng một nghiệm trên $J$ với $x(t_0) = x^0$, theo nghĩa của @def:fbck-solution.
 2. Với $s \in J$, cho $\Phi(\cdot, s)$ là nghiệm của $\partial_t \Phi(t, s) = A(t) \Phi(t, s)$ với $\Phi(s, s) = I$, từng cột một. [[principal-matrix-solution|Ma trận nghiệm chính]] này liên tục trên $J \times J$, và với mọi $t, s, r \in J$
 $$ \Phi(t, s) \Phi(s, r) = \Phi(t, r) , \qquad \Phi(t, s)^{-1} = \Phi(s, t) . $$
-Với mọi $t \in J$, $\partial_s \Phi(t, s) = -\Phi(t, s) A(s)$ với hầu hết $s \in J$.
+Với mọi $t \in J$, $\partial_s \Phi(t, s) = -\Phi(t, s) A(s)$ với hầu hết mọi $s \in J$.
 3. Nghiệm của phần 1 được cho bởi công thức [[variation-of-constants|biến thiên hằng số]]
 $$ x(t) = \Phi(t, t_0) x^0 + \int_{t_0}^t \Phi(t, s) b(s) \, ds . $$ {#eq:fbck-variation}
 :::
@@ -96,7 +96,7 @@ cho $\lVert \Psi(s')^{-1} - \Psi(s)^{-1} \rVert \le C^2 \lVert \Psi(s') - \Psi(s
 *Phần 3.* Đặt $c(t) = x^0 + \int_{t_0}^t \Psi(s)^{-1} b(s) \, ds$. Hàm này liên tục tuyệt đối với $c' = \Psi^{-1} b$ hầu khắp nơi. Tích của các hàm liên tục tuyệt đối trên một khoảng compact là liên tục tuyệt đối, nên $x = \Psi c$ cũng vậy, và $x' = \Psi' c + \Psi c' = A x + b$ hầu khắp nơi, với $x(t_0) = x^0$. Vậy $x$ là nghiệm của phần 1, và $\Psi(t) \Psi(s)^{-1} = \Phi(t, s)$ biến $x = \Psi c$ thành @eq:fbck-variation.
 :::
 
-Một thời gian có mặt trong $f$ trở thành một tọa độ. Với $x' = f(t, x, u)$, thêm trạng thái $x_{n+1}$ với $x_{n+1}' = 1$ và $x_{n+1}(t_0) = t_0$. Vế phải mới $(f(x_{n+1}, x, u), 1)$ thỏa @def:fbck-control-system khi $f$ và các đạo hàm của $f$ theo $t$ và theo $x$ liên tục.
+Nếu thời gian có mặt trong $f$ thì nó trở thành một tọa độ. Với $x' = f(t, x, u)$, thêm trạng thái $x_{n+1}$ với $x_{n+1}' = 1$ và $x_{n+1}(t_0) = t_0$. Vế phải mới $(f(x_{n+1}, x, u), 1)$ thỏa @def:fbck-control-system khi $f$ và các đạo hàm của $f$ theo $t$ và theo $x$ liên tục.
 
 ## Ví dụ
 

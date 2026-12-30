@@ -18,11 +18,11 @@ Chương 7 lọc một tín hiệu từ các quan sát có nhiễu đo trong th�
 
 ## Trò chơi
 
-Trong cuốn sách này, một bộ điều khiển tác động lên một hệ không biết lựa chọn. Khi hai hay nhiều người chơi mỗi người chọn một điều khiển, mỗi người chơi còn phải dự đoán lựa chọn của những người khác. Một cuốn sách dự kiến, Lý thuyết trò chơi, xử lý câu hỏi này cho các trò chơi hữu hạn và các trò chơi lồi. Cột mốc của nó là định lý Arrow-Debreu về sự tồn tại của một trạng thái cân bằng trong một nền kinh tế, với chứng minh bằng định lý điểm bất động Kakutani. Nó cần C4 Tối ưu hóa và P3 Lý thuyết xác suất.
+Trong cuốn sách này, một bộ điều khiển tác động lên một hệ không tự lựa chọn. Khi hai hay nhiều người chơi mỗi người chọn một điều khiển, mỗi người chơi còn phải dự đoán lựa chọn của những người khác. Một cuốn sách dự kiến, Lý thuyết trò chơi, xử lý câu hỏi này cho các trò chơi hữu hạn và các trò chơi lồi. Cột mốc của nó là định lý Arrow-Debreu về sự tồn tại của một trạng thái cân bằng trong một nền kinh tế, với chứng minh bằng định lý điểm bất động Kakutani. Nó cần C4 Tối ưu hóa và P3 Lý thuyết xác suất.
 
 ## Móc trên đa tạp
 
-Chương 11 dùng các móc của các trường vectơ trên một tập mở của $\mathbb{R}^n$. Nhiều hệ chuyển động trên một không gian cong, ví dụ hướng của một vật rắn. G4 Đa tạp đặt các trường vectơ, các dòng của chúng và các móc của chúng lên một đa tạp. Cột mốc của nó là định lý Stokes cùng đối đồng điều de Rham. Nó cần G1 Tôpô, A2 Đại số tuyến tính nâng cao và N2 Giải tích nhiều biến. G12 Nhóm Lie nghiên cứu các nhóm mà trên đó nhiều hệ như vậy chuyển động, và cột mốc của nó là phép phân loại các nhóm Lie compact cùng công thức đặc trưng Weyl. G12 cần G4, G5 Tôpô đại số, A9 Đại số Lie và N7. Trong Chương 9, nguyên lý cực đại Pontryagin cho một hệ Hamilton của trạng thái và nhân tử. G16 Hình học symplectic nghiên cứu hình học của các hệ này, và cột mốc của nó là định lý không nén của Gromov. G16 cần G5 và C8 Cơ học cổ điển.
+Chương 11 dùng các móc của các trường vectơ trên một tập mở của $\mathbb{R}^n$. Nhiều hệ chuyển động trên một không gian cong, ví dụ hướng của một vật rắn. G4 Đa tạp đặt các trường vectơ, các dòng của chúng và các móc của chúng lên một đa tạp. Cột mốc của nó là định lý Stokes cùng đối đồng điều de Rham. Nó cần G1 Tôpô, A2 Đại số tuyến tính nâng cao và N2 Giải tích nhiều biến. G12 Nhóm Lie nghiên cứu các nhóm mà trên đó nhiều hệ như vậy chuyển động, và cột mốc của nó là phép phân loại các nhóm Lie compact cùng công thức đặc trưng Weyl. G12 cần G4, G5 Tôpô đại số, A9 Đại số Lie và N7. Trong Chương 9, nguyên lý cực đại Pontryagin cho một hệ Hamilton của trạng thái và nhân tử. G16 Hình học symplectic nghiên cứu hình học của các hệ này, và cột mốc của nó là định lý không nén được của Gromov. G16 cần G5 và C8 Cơ học cổ điển.
 
 ## Phương trình trên miền
 
@@ -34,7 +34,7 @@ Chiếc xe, cây chổi và con lắc trong cuốn sách này tuân theo các đ
 
 ## Tín hiệu
 
-Chương 8 mô tả một hệ ổn định bằng đáp ứng của nó với các hàm sin của mỗi tần số. C6 Xử lý tín hiệu nghiên cứu các tín hiệu và các bộ lọc tác động lên chúng, trong thời gian rời rạc và trong thời gian liên tục. Cột mốc của nó là phép khôi phục một tín hiệu thưa từ ít phép đo bằng cách cực tiểu hóa một chuẩn $\ell^1$, dưới tính chất đẳng cự hạn chế, theo Candès, Romberg và Tao và theo Donoho (2006). C6 cần N8 Giải tích Fourier, C3 Đại số tuyến tính số, P1 Xác suất và C4.
+Chương 8 mô tả một hệ ổn định bằng đáp ứng của nó với các hàm sin của mỗi tần số. C6 Xử lý tín hiệu nghiên cứu các tín hiệu và các bộ lọc tác động lên chúng, trong thời gian rời rạc và trong thời gian liên tục. Cột mốc của nó là phép khôi phục một tín hiệu thưa từ ít phép đo bằng cách cực tiểu hóa một chuẩn $\ell^1$, khi có tính chất đẳng cự hạn chế, theo Candès, Romberg và Tao và theo Donoho (2006). C6 cần N8 Giải tích Fourier, C3 Đại số tuyến tính số, P1 Xác suất và C4.
 
 ## Các cuốn sách khác
 

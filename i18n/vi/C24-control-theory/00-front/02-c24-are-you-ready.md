@@ -8,9 +8,9 @@ reviewed_by: ""
 
 Bài kiểm tra này xem xét các kỹ năng mà cuốn sách dùng từ N4 Phương trình vi phân thường, A2 Đại số tuyến tính nâng cao, C4 Tối ưu hóa, N6 Độ đo và P3 Lý thuyết xác suất, và từ các cuốn sách đứng sau chúng. Bài có 15 câu hỏi. Hãy làm với bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng 60 phút. Đáp án nằm ở cuối sách, trong @sec:c24-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng từ 11 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới mục của cuốn sách này cần đến nó. Câu 1 cần cho Mục 1.4 và 2.2, Câu 2 cần cho Mục 1.2 và 2.2, và Câu 3 cần cho Mục 4.7 và 5.2. Câu 4 cần cho các Mục 2.8, 4.4 và 6.4, Câu 5 cần cho các Mục 2.2, 2.3 và 3.2, và Câu 6 cần cho Mục 2.5 và 4.2. Câu 7 cần cho các Mục 3.7, 6.5 và 7.2.
+Nếu bạn làm đúng từ 11 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới mục của cuốn sách này cần đến nó. Câu 1 cần cho các Mục 1.4 và 2.2, Câu 2 cần cho các Mục 1.2 và 2.2, và Câu 3 cần cho các Mục 4.7 và 5.2. Câu 4 cần cho các Mục 2.8, 4.4 và 6.4, Câu 5 cần cho các Mục 2.2, 2.3 và 3.2, và Câu 6 cần cho các Mục 2.5 và 4.2. Câu 7 cần cho các Mục 3.7, 6.5 và 7.2.
 
-Câu 8 và 9 cần cho các Mục 2.2, 2.7, 9.2 và 9.4. Câu 10 cần cho Mục 1.2 và 1.3, Câu 11 cần cho các Mục 2.2, 3.3 và 12.3, và Câu 12 cần cho Mục 9.3 và 9.4. Câu 13 và 14 cần cho Mục 7.2 và 7.3, và Câu 15 cần cho Mục 12.2. Bạn có thể đọc Phần I mà không cần Câu 12 đến 15.
+Câu 8 và 9 cần cho các Mục 2.2, 2.7, 9.2 và 9.4. Câu 10 cần cho các Mục 1.2 và 1.3, Câu 11 cần cho các Mục 2.2, 3.3 và 12.3, và Câu 12 cần cho các Mục 9.3 và 9.4. Câu 13 và 14 cần cho các Mục 7.2 và 7.3, và Câu 15 cần cho Mục 12.2. Bạn có thể đọc Phần I mà không cần Câu 12 đến 15.
 
 ## Phương trình vi phân tuyến tính
 

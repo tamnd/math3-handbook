@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các chứng minh của Mục 1.5 cho độ lợi lớn tùy ý. Một động cơ thật có một lực lớn nhất, và một cảm biến thật báo về muộn. Lấy $x' = x + u$ từ $x(0) = 2$. Ngay cả điều khiển mạnh nhất $u = -1$ cũng cho $x' = x - 1 \ge 1$ lúc ban đầu, và $x$ không bao giờ quay về. Mỗi giới hạn trong hai giới hạn này loại bỏ một số điểm xuất phát hoặc một số luật điều khiển, và ta có thể nói chính xác đó là những cái nào.
+Các chứng minh của Mục 1.5 cho phép độ lợi lớn tùy ý. Một động cơ thật có một lực lớn nhất, và một cảm biến thật báo về muộn. Lấy $x' = x + u$ từ $x(0) = 2$. Ngay cả điều khiển mạnh nhất $u = -1$ cũng cho $x' = x - 1 \ge 1$ lúc ban đầu, và $x$ không bao giờ quay về. Mỗi giới hạn trong hai giới hạn này loại bỏ một số điểm xuất phát hoặc một số luật điều khiển, và ta có thể nói chính xác đó là những cái nào.
 
 ## Một cận cho điều khiển
 
@@ -35,7 +35,7 @@ Hàm dưới dấu tích phân không âm, nên $x(t) \ge 1 / a$, và $x$ không
 Vậy tập $[-1 / a, 1 / a]$ các điểm xuất phát mà ta có thể giữ co lại khi $a$ tăng. Một sự mất ổn định nhanh hơn cần một động cơ mạnh hơn. Với $a = 1$ và $x^0 = 0.6$, thời gian nhỏ nhất là $T = \ln 2.5 = 0.91629$. @fig:fbck-bounded vẽ nghiệm này và hai nghiệm ở biên và ở trên biên.
 
 ::: figure fig:fbck-bounded {fig=c24-fbck-bounded width=0.8}
-Hệ $x' = x + u$ dưới điều khiển $u = -1$ từ các điểm xuất phát $0.6$, $1$ và $1.2$. Nghiệm thứ nhất tới $0$ tại $\ln 2.5$ và ở lại đó dưới $u = 0$. Nghiệm thứ hai ở lại tại $1$, và nghiệm thứ ba tăng. Dải tô màu chứa các điểm xuất phát $|x^0| \le 1$ có thể được giữ cho bị chặn.
+Hệ $x' = x + u$ với điều khiển $u = -1$ từ các điểm xuất phát $0.6$, $1$ và $1.2$. Nghiệm thứ nhất tới $0$ tại $\ln 2.5$ và ở lại đó với $u = 0$. Nghiệm thứ hai ở lại tại $1$, và nghiệm thứ ba tăng. Dải tô màu chứa các điểm xuất phát $|x^0| \le 1$ có thể được giữ cho bị chặn.
 :::
 
 Khi không có cận, ta có thể giữ mọi điểm xuất phát. Luật điều khiển $u = -2 a x$ cho $x(t) = x^0 e^{-a t}$, và điều khiển vòng hở $u(t) = -a x^0 (1 - t / T) - x^0 / T$ cho $x(t) = x^0 (1 - t / T)$, bằng $0$ tại thời điểm $T$. Cả hai đều dùng điều khiển có độ lớn lớn hơn $a |x^0|$ lúc ban đầu, nên chúng vi phạm cận khi $x^0$ lớn.
@@ -58,14 +58,14 @@ $$ \mu - a + \kappa e^{-\mu \tau} \cos \omega \tau = 0 , \qquad \omega = \kappa 
 
 *Nếu $a \tau < 1$.* Lấy $a < \kappa < 1 / \tau$, và cho $\mu \ge 0$. Nếu $\omega \ne 0$, thì $|\sin \omega \tau| < |\omega| \tau$, và phương trình thứ hai cho $|\omega| < \kappa \tau |\omega|$, nên $\kappa \tau > 1$. Điều này sai, nên $\omega = 0$. Với $\mu \ge 0$ thực, ta có $g(0) = \kappa - a > 0$ và $g'(\mu) = 1 - \kappa \tau e^{-\mu \tau} > 0$. Vậy $g(\mu) > 0$, và $g$ không có nghiệm nào với $\operatorname{Re} \lambda \ge 0$.
 
-*Nếu $a \tau \ge 1$ và $\kappa \tau \le e^{a \tau - 1}$.* Đặt $\mu_0 = a - 1 / \tau \ge 0$. Khi đó $\tau g(\mu_0) = \kappa \tau e^{1 - a \tau} - 1 \le 0$, và $g(\mu) \to \infty$ khi $\mu \to \infty$. Định lý giá trị trung gian cho một nghiệm thực của $g$ là $\mu \ge \mu_0 \ge 0$. Trường hợp này chứa mọi $\kappa \le 0$.
+*Nếu $a \tau \ge 1$ và $\kappa \tau \le e^{a \tau - 1}$.* Đặt $\mu_0 = a - 1 / \tau \ge 0$. Khi đó $\tau g(\mu_0) = \kappa \tau e^{1 - a \tau} - 1 \le 0$, và $g(\mu) \to \infty$ khi $\mu \to \infty$. Định lý giá trị trung gian cho một nghiệm thực $\mu \ge \mu_0 \ge 0$ của $g$. Trường hợp này chứa mọi $\kappa \le 0$.
 
 *Nếu $a \tau \ge 1$ và $\kappa \tau > e^{a \tau - 1}$.* Ta tìm một nghiệm của $g$ với $\theta = \omega \tau \in (0, \pi)$. Phương trình thứ hai của @eq:fbck-delay-parts nói rằng $\kappa e^{-\mu \tau} = \omega / \sin \theta$, và khi đó phương trình thứ nhất nói rằng $\mu = a - \omega \cot \theta$. Cả hai đều đúng khi và chỉ khi
 $$ h(\theta) = \frac{\theta e^{a \tau - \theta \cot \theta}}{\sin \theta} = \kappa \tau , \qquad \mu = a - \frac{\theta \cot \theta}{\tau} . $$
 Hàm $h$ liên tục trên $(0, \pi)$. Khi $\theta \to 0$, $\theta / \sin \theta \to 1$ và $\theta \cot \theta \to 1$, nên $h(\theta) \to e^{a \tau - 1}$. Khi $\theta \to \pi$, $\sin \theta \to 0$ từ phía trên và $\theta \cot \theta \to -\infty$, nên $h(\theta) \to \infty$. Vậy $h(\theta) = \kappa \tau$ với một $\theta$ nào đó trong $(0, \pi)$. Ngoài ra $\theta \cot \theta < 1$ trên $(0, \pi)$, vì $\tan \theta > \theta$ trên $(0, \pi / 2)$ và $\cot \theta \le 0$ trên $[\pi / 2, \pi)$. Vậy $\mu > a - 1 / \tau \ge 0$.
 :::
 
-Tại biên $a \tau = 1$, khoảng $a < \kappa < 1 / \tau$ là rỗng. Độ lợi $\kappa = a$ cho $g(0) = 0$, nên hằng số $x = 1$ là nghiệm của @eq:fbck-delay và không tắt dần. Với $a = 1$ và $\tau = 0.5$, chứng minh cho phép $1 < \kappa < 2$. Máy tính tìm được nghiệm của $g$ có phần thực lớn nhất: $-0.71557 \pm 1.28797 i$ với $\kappa = 1.5$, $-0.32582 \pm 1.94496 i$ với $\kappa = 2$, và $0.23217 \pm 2.55847 i$ với $\kappa = 3$. Một nghiệm của $g$ đi qua trục ảo tại $\omega = 2.331122$, nơi $\tan(\omega \tau) = \omega / a$ và $\kappa = (a^2 + \omega^2)^{1/2} = 2.536559$. Độ lợi lớn hơn không phải lúc nào cũng tốt hơn: trong ví dụ này, độ lợi $\kappa = 3$ cho các nghiệm của $g$ có phần thực dương, và vòng dao động và lớn dần.
+Tại biên $a \tau = 1$, khoảng $a < \kappa < 1 / \tau$ là rỗng. Độ lợi $\kappa = a$ cho $g(0) = 0$, nên hằng số $x = 1$ là nghiệm của @eq:fbck-delay và không tắt dần. Với $a = 1$ và $\tau = 0.5$, chứng minh cho phép $1 < \kappa < 2$. Máy tính tìm được nghiệm của $g$ có phần thực lớn nhất: $-0.71557 \pm 1.28797 i$ với $\kappa = 1.5$, $-0.32582 \pm 1.94496 i$ với $\kappa = 2$, và $0.23217 \pm 2.55847 i$ với $\kappa = 3$. Một nghiệm của $g$ đi qua trục ảo tại $\omega = 2.331122$, nơi $\tan(\omega \tau) = \omega / a$ và $\kappa = (a^2 + \omega^2)^{1/2} = 2.536559$. Độ lợi lớn hơn không phải lúc nào cũng tốt hơn: trong ví dụ này, độ lợi $\kappa = 3$ cho các nghiệm của $g$ có phần thực dương, và vòng kín dao động với biên độ lớn dần.
 
 ::: check chk:fbck-limits
 1. Với $x' = 2 x + u$ và $|u| \le 1$, những điểm xuất phát nào có thể được đưa về $0$? Điểm $x^0 = 0.25$ cần bao lâu?

@@ -21,8 +21,8 @@ Hệ vòng kín là một hệ điều khiển có một giá trị điều khi�
 ::: proposition prop:fbck-integral (Điều khiển tỉ lệ và điều khiển tích phân) {lean="none: chưa có kế hoạch gắn với Lean"}
 Cho $x' = a x + b u + d$ với các số thực $a$, $b \ne 0$, $\kappa$ và $\kappa_I$, và một hằng số $d$ chưa biết.
 
-1. Dưới luật điều khiển $u = -\kappa x$, nghiệm hội tụ với mọi điểm xuất phát $x^0$ và mọi $d$ khi và chỉ khi $b \kappa > a$. Khi đó giới hạn của nó là $d / (b \kappa - a)$.
-2. Dưới luật điều khiển $u(t) = -\kappa x(t) - \kappa_I \int_0^t x(s) \, ds$, ta có $x(t) \to 0$ với mọi $x^0$ và mọi $d$ khi và chỉ khi $b \kappa > a$ và $b \kappa_I > 0$. Khi đó $u(t) \to -d / b$.
+1. Với luật điều khiển $u = -\kappa x$, nghiệm hội tụ với mọi điểm xuất phát $x^0$ và mọi $d$ khi và chỉ khi $b \kappa > a$. Khi đó giới hạn của nó là $d / (b \kappa - a)$.
+2. Với luật điều khiển $u(t) = -\kappa x(t) - \kappa_I \int_0^t x(s) \, ds$, ta có $x(t) \to 0$ với mọi $x^0$ và mọi $d$ khi và chỉ khi $b \kappa > a$ và $b \kappa_I > 0$. Khi đó $u(t) \to -d / b$.
 :::
 
 ::: proof
@@ -49,10 +49,10 @@ Trong bể nước, $a = 0$, $b = 1$ và $d = -r$. Cho chỗ rò là $r = 1$ và
 Sai số của bể nước $x' = u - 1$ từ $x(0) = 0$. Luật điều khiển tỉ lệ $u = -2 x$ để lại sai số $-0.5$. Luật điều khiển tích phân với $\kappa = \kappa_I = 2$ cho $-e^{-t} \sin t$, dần tới $0$.
 :::
 
-Giả thiết $d$ là hằng là cần thiết. Cho $d(t) = d_0 + c t$, một nhiễu tác động trôi dần. Cùng chứng minh đó cho $x'' + p x' + q x = c$, và hằng số $c / q$ là một nghiệm của phương trình này. Với $p > 0$ và $q > 0$, mỗi nghiệm bằng $c / q$ cộng một nghiệm của $y'' + p y' + q y = 0$, nên $x(t) \to c / q$, khác $0$ khi $c \ne 0$. Với bể nước có chỗ rò $r(t) = 1 + 0.1 t$ và $\kappa_I = 2$, sai số dần tới $-0.05$.
+Giả thiết $d$ không đổi là cần thiết. Cho $d(t) = d_0 + c t$, một nhiễu tác động trôi dần. Cùng chứng minh đó cho $x'' + p x' + q x = c$, và hằng số $c / q$ là một nghiệm của phương trình này. Với $p > 0$ và $q > 0$, mỗi nghiệm bằng $c / q$ cộng một nghiệm của $y'' + p y' + q y = 0$, nên $x(t) \to c / q$, khác $0$ khi $c \ne 0$. Với bể nước có chỗ rò $r(t) = 1 + 0.1 t$ và $\kappa_I = 2$, sai số dần tới $-0.05$.
 
 ::: check chk:fbck-feedback
-1. Với $x' = x + u + d$ dưới $u = -3 x$, tìm giới hạn của $x$.
-2. Với $\kappa_I$ nào thì $x' = -x + u + d$ dưới $u = -\kappa_I \int_0^t x$ cho $x \to 0$?
+1. Với $x' = x + u + d$ và $u = -3 x$, tìm giới hạn của $x$.
+2. Với $\kappa_I$ nào thì $x' = -x + u + d$ với $u = -\kappa_I \int_0^t x$ cho $x \to 0$?
 3. Vì sao phần 2 cần $b \kappa_I > 0$ ngay cả khi $b \kappa > a$?
 :::

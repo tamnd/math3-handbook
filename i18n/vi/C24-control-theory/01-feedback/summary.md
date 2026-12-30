@@ -10,7 +10,7 @@ reviewed_by: ""
 - Một hệ điều khiển với các điều khiển đo được và bị chặn có đúng một nghiệm cực đại từ mỗi điểm xuất phát, và thời gian sống của nghiệm chỉ kết thúc sớm khi nghiệm thoát ra (@thm:fbck-caratheodory). Phương trình tuyến tính với dữ liệu khả tích có một nghiệm trên toàn bộ khoảng (@prop:fbck-linear).
 - Điểm cuối phụ thuộc liên tục vào điểm xuất phát và vào điều khiển trong $L^1$ (@prop:fbck-continuity). Ánh xạ điểm cuối thuộc lớp $C^1$, và đạo hàm của nó đến từ phương trình tuyến tính hóa dọc theo nghiệm (@thm:fbck-variational).
 - Tuyến tính hóa cho $x' = A x + B u$, và các điều khiển hằng trên từng bước cho $x_{k+1} = A_d x_k + B_d u_k$ (@prop:fbck-sampling).
-- Phản hồi tỉ lệ để lại một sai số dưới một nhiễu tác động hằng, và điều khiển tích phân khử sai số đó khi và chỉ khi $b \kappa > a$ và $b \kappa_I > 0$ (@prop:fbck-integral).
+- Phản hồi tỉ lệ để lại một sai số khi có một nhiễu tác động hằng, và điều khiển tích phân khử sai số đó khi và chỉ khi $b \kappa > a$ và $b \kappa_I > 0$ (@prop:fbck-integral).
 - Các nghiệm của một đa thức di chuyển liên tục, với các nghiệm tại vô cùng cho mỗi bậc bị mất (@lem:fbck-roots). Một bước Routh hạ bậc và giữ nguyên tính chất Hurwitz (@thm:fbck-routh), và các định thức con chính đầu của $H(p)$ quyết định tính chất đó (@cor:fbck-hurwitz-minors).
 - Với $|u| \le 1$, hệ $x' = a x + u$ với $a > 0$ giữ được đúng các điểm xuất phát $|x^0| \le 1 / a$ (@prop:fbck-bounded). Với một độ trễ $\tau$, một độ lợi làm mọi nghiệm mũ tắt dần tồn tại khi và chỉ khi $a \tau < 1$ (@prop:fbck-delay).
 

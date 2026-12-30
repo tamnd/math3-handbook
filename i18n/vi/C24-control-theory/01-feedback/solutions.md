@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:fbck-routh
 1. Ở đây $a_1 = 3$, $a_2 = 3$ và $a_3 = 1$, nên $\Delta_1 = 3$, $\Delta_2 = 9 - 1 = 8$ và $\Delta_3 = a_3 \Delta_2 = 8$. Mọi định thức con đều dương, và đa thức là đa thức Hurwitz. Thật vậy, nó bằng $(s + 1)^3$.
 2. Phép kiểm tra với $n = 3$ đòi hỏi $K > 0$ và $2 \cdot 3 > K$, nên $0 < K < 6$.
-3. Đa thức không có bậc, và mỗi số là một nghiệm của nó. Vậy các nghiệm của $p_k$ không cần đi theo điều gì: $p_k = (s - c) / k$ dần tới $0$ với mỗi $c$ cố định, và nghiệm của nó là $c$.
+3. Đa thức $0$ không có bậc, và mỗi số là một nghiệm của nó. Vậy các nghiệm của $p_k$ không cần đi theo điều gì: $p_k = (s - c) / k$ dần tới $0$ với mỗi $c$ cố định, và nghiệm của nó là $c$.
 :::
 
 ::: answer chk:fbck-limits
@@ -83,7 +83,7 @@ $A_d = e^{a h}$. Với $a \ne 0$, $B_d = \int_0^h e^{a s} \, ds = (e^{a h} - 1) 
 
 ::: solution exr:fbck-pendulum
 Với $x = (\theta, \theta')$, hệ là $x_1' = x_2$, $x_2' = -(g / \ell) \sin x_1 - c x_2 + u$. Cả hai điểm đều là điểm cân bằng với $u = 0$, và tại cả hai điểm ta có $B = (0, 1)^T$. Đạo hàm của $-(g / \ell) \sin x_1$ là $-(g / \ell) \cos x_1$, bằng $-g / \ell$ tại $0$ và bằng $g / \ell$ tại $\pi$. Vậy
-$$ A_{\mathrm{bottom}} = \begin{bmatrix} 0 & 1 \\ -g / \ell & -c \end{bmatrix} , \qquad A_{\mathrm{top}} = \begin{bmatrix} 0 & 1 \\ g / \ell & -c \end{bmatrix} . $$
+$$ A_{\text{dưới}} = \begin{bmatrix} 0 & 1 \\ -g / \ell & -c \end{bmatrix} , \qquad A_{\text{trên}} = \begin{bmatrix} 0 & 1 \\ g / \ell & -c \end{bmatrix} . $$
 Đa thức đặc trưng tại điểm cao nhất là $\lambda^2 + c \lambda - g / \ell$. Tích các nghiệm của nó là $-g / \ell < 0$, nên các nghiệm này là thực và trái dấu, và một nghiệm dương.
 :::
 

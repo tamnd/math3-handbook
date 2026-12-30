@@ -14,10 +14,10 @@ $$ \theta'' = \lambda^2 \theta , \qquad \lambda = \sqrt{g / \ell} , \quad g = 9.
 
 Một sai số $\theta_0 = 0.001$ rad, tức là một milimét ở đầu trên, đạt tới $1$ rad khi $\cosh \lambda t = 1000$, tức là tại
 $$ t = \frac{\operatorname{arccosh} 1000}{\lambda} = \frac{7.601}{3.132} \text{ s} = 2.43 \text{ s} . $$
-Với một cây bút chì dài $\ell = 0.15$ m ta được $\lambda = 8.087$ trên giây và $t = 0.94$ s. Một cây que ngắn đổ nhanh hơn, nên giữ nó khó hơn. @fig:fbck-broom vẽ cả hai góc theo thang logarit. Trên đó $\ln \theta$ sớm đi theo một đường thẳng có hệ số góc $\lambda$.
+Với một cây bút chì dài $\ell = 0.15$ m ta được $\lambda = 8.087$ trên giây và $t = 0.94$ s. Một cây que ngắn đổ nhanh hơn, nên giữ nó khó hơn. @fig:fbck-broom vẽ cả hai góc theo thang lôgarit. Trên đó $\ln \theta$ sớm đi theo một đường thẳng có hệ số góc $\lambda$.
 
 ::: figure fig:fbck-broom {fig=c24-fbck-broom}
-Góc $\theta(t) = 0.001 \cosh \lambda t$ của một cây chổi dài $1$ m và của một cây bút chì dài $0.15$ m, khi bàn tay đứng yên, theo thang logarit. Bút chì đạt tới $1$ rad tại $0.94$ s và cây chổi tại $2.43$ s.
+Góc $\theta(t) = 0.001 \cosh \lambda t$ của một cây chổi dài $1$ m và của một cây bút chì dài $0.15$ m, khi bàn tay đứng yên, theo thang lôgarit. Bút chì đạt tới $1$ rad tại $0.94$ s và cây chổi tại $2.43$ s.
 :::
 
 Góc $1$ rad nằm ngoài phạm vi áp dụng của @eq:fbck-broom. Con lắc đầy đủ $\theta'' = \lambda^2 \sin \theta$ đổ chậm hơn một chút, nhưng một nghiệm số cho $2.434$ s và $0.943$ s, cùng các thời gian đó đến hai chữ số thập phân.
