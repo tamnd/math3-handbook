@@ -57,7 +57,7 @@ so $M_T z = 0$.
 
 Step 2: $K_T = \ker \mathcal{O}(C, A)$. Let $z \in K_T$ and put $g(t) = C e^{At} z$. By @prop:lsys-exp-derivative, $g$ has the derivatives $g^{(k)}(t) = C A^k e^{At} z$, and they are continuous. Since $g = 0$ on $[0, T]$, all derivatives vanish on $(0, T)$. Let $t \to 0$: by continuity $C A^k z = 0$ for each $k \ge 0$, and in particular for $k \le n - 1$. Conversely, let $CA^k z = 0$ for $k = 0, \dots, n - 1$. By the theorem of Cayley and Hamilton (@thm:minp-cayley-hamilton), $A^n$ is a linear combination of $I, A, \dots, A^{n-1}$. Multiply by $A$ again and again: each power $A^k$ with $k \ge n$ is such a combination too. So $C A^k z = 0$ for all $k \ge 0$, and
 $$ C e^{At} z = \sum_{k=0}^{\infty} \frac{t^k}{k!} C A^k z = 0 \qquad \text{for all } t \in \mathbb{R} . $$
-So $z \in K_T$. This proves @eq:obsv-kernels. The middle set does not contain $T$, so the three sets are the same for each $T > 0$.
+So $z \in K_T$. This proves @eq:obsv-kernels. The middle set does not depend on $T$, so the three sets are the same for each $T > 0$.
 
 Step 3: the largest invariant subspace. Write $N = N(C, A)$. The first block of $\mathcal{O}(C, A)$ is $C$, so $N \subseteq \ker C$. Let $z \in N$. Step 2 showed that $CA^k z = 0$ for all $k \ge 0$. Then $C A^k (Az) = C A^{k+1} z = 0$ for all $k$, so $Az \in N$, and $N$ is invariant under $A$. Now let $V$ be a subspace with $AV \subseteq V$ and $V \subseteq \ker C$. For $z \in V$ each $A^k z$ is in $V$, so $C A^k z = 0$, and $z \in N$. So $V \subseteq N$.
 
@@ -93,9 +93,9 @@ By @eq:obsv-output, $z(t) = C e^{At} x^0$. So
 $$ \int_0^T e^{A^{\mathsf T} t} C^{\mathsf T} z(t) \, dt = \int_0^T e^{A^{\mathsf T} t} C^{\mathsf T} C e^{At} \, dt \, x^0 = M_T x^0 , $$
 and $M_T$ is invertible by @thm:obsv-kalman. This is @eq:obsv-recover.
 
-For functions $f, g \in L^2(0, T; \mathbb{R}^p)$ put $\langle f, g \rangle = \int_0^T f(t)^{\mathsf T} g(t) \, dt$. For each real $\mu$,
+For functions $f, g \in L^2(0, T; \mathbb{R}^p)$ put $\langle f, g \rangle = \int_0^T f(t)^{\mathsf T} g(t) \, dt$. This integral exists, because $|f^{\mathsf T} g| \le (|f|^2 + |g|^2)/2$ at each point. If $\lVert g \rVert_2 = 0$, then $g = 0$ almost everywhere, and $\langle f, g \rangle = 0$. Let $\lVert g \rVert_2 > 0$. For each real $\mu$,
 $$ 0 \le \lVert f - \mu g \rVert_2^2 = \lVert f \rVert_2^2 - 2 \mu \langle f, g \rangle + \mu^2 \lVert g \rVert_2^2 , $$
-and a quadratic polynomial in $\mu$ without two real zeros has a discriminant $\le 0$. So $|\langle f, g \rangle| \le \lVert f \rVert_2 \lVert g \rVert_2$, the inequality of Cauchy and Schwarz. With $g$ a constant unit vector it shows that each entry of $e$ is integrable, so the integrals below exist.
+and this quadratic polynomial in $\mu$ has no two real zeros, so its discriminant is $\le 0$. In both cases $|\langle f, g \rangle| \le \lVert f \rVert_2 \lVert g \rVert_2$, the inequality of Cauchy and Schwarz. With $g$ a constant unit vector it shows that each entry of $e$ is integrable, so the integrals below exist.
 
 The formula is linear in $y$, so $w = \hat x^0 - x^0 = M_T^{-1} \int_0^T e^{A^{\mathsf T} t} C^{\mathsf T} e(t) \, dt$. Put $g(t) = C e^{At} w$. Then $\lVert g \rVert_2^2 = w^{\mathsf T} M_T w$ by @eq:obsv-gramian-form, and
 $$ w^{\mathsf T} M_T w = \int_0^T w^{\mathsf T} e^{A^{\mathsf T} t} C^{\mathsf T} e(t) \, dt = \langle g, e \rangle \le \sqrt{w^{\mathsf T} M_T w} \; \delta . $$
