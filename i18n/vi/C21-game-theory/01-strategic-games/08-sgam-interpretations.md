@@ -34,12 +34,12 @@ Theo @prop:sgam-survive, mọi chiến lược trong giá của một cân bằn
 
 Vì sao các niềm tin phải đúng? Có bốn câu trả lời thường gặp, và các chương sau nghiên cứu từng câu trả lời.
 
-1. Một thỏa thuận tự thực thi. Các người chơi bàn bạc trước trò chơi và thỏa thuận về một bộ chiến lược sẽ giữ thỏa thuận đó chỉ khi không người chơi nào được lợi nhờ tự đổi chiến lược của mình. Vậy một thỏa thuận bền mà không cần hợp đồng là một cân bằng.
+1. Một thỏa thuận tự thực thi. Những người chơi bàn bạc trước trò chơi và thỏa thuận về một bộ chiến lược thì chỉ giữ thỏa thuận đó khi không người chơi nào được lợi nhờ tự đổi chiến lược của mình. Vậy một thỏa thuận bền mà không cần hợp đồng là một cân bằng.
 2. Một trạng thái dừng của một quần thể. Các quần thể lớn gặp nhau theo từng cặp và chơi trò chơi nhiều lần, và tỉ lệ của một chiến lược tăng khi chiến lược đó cho kết quả tốt. Một điểm cân bằng của một quá trình như vậy, nếu nó hút các trạng thái ở gần, là một cân bằng; Chương 11 nghiên cứu phương trình nhân bản.
-3. Giới hạn của việc học. Các người chơi chơi nhiều lần và thích nghi theo những gì mình thấy có thể đạt đến một cân bằng, hoặc một khái niệm yếu hơn. Chương 8 chỉ ra rằng các quy tắc học đơn giản dẫn đến các cân bằng tương quan và, trong các trò chơi tổng bằng không, đến các chiến lược minimax của Chương 2.
+3. Giới hạn của việc học. Những người chơi chơi nhiều lần và thích nghi theo những gì mình thấy thì có thể đạt đến một cân bằng, hoặc một khái niệm yếu hơn. Chương 8 chỉ ra rằng các quy tắc học đơn giản dẫn đến các cân bằng tương quan và, trong các trò chơi tổng bằng không, đến các chiến lược minimax của Chương 2.
 4. Chiến lược hỗn hợp như là niềm tin. Trong trò khớp đồng xu, một người chơi không cần tung đồng xu: cân bằng cho biết mỗi người chơi tin gì về người kia, và mỗi chiến lược thuần trong giá là một phản ứng tốt nhất với niềm tin này. Mục 6.6 trình bày một cách hiểu khác, bằng phép làm thuần: một cân bằng hỗn hợp là giới hạn của các cân bằng thuần của những trò chơi trong đó lợi ích của mỗi người chơi chịu một cú sốc riêng nhỏ.
 
-Không cách hiểu nào trong bốn cách hiểu phù hợp với mọi trò chơi. Một trò chơi chỉ chơi một lần giữa những người lạ phù hợp kém với cách hiểu thứ nhất, và một trò chơi có một người chơi duy nhất, chơi trong thời gian dài, phù hợp kém với cách hiểu thứ hai. Các định nghĩa của chương giữ nguyên dưới cả bốn cách hiểu.
+Không cách hiểu nào trong bốn cách hiểu phù hợp với mọi trò chơi. Một trò chơi chỉ chơi một lần giữa những người lạ phù hợp kém với cách hiểu thứ nhất, và một trò chơi với một người chơi đơn lẻ tồn tại lâu dài thì phù hợp kém với cách hiểu thứ hai. Các định nghĩa của chương giữ nguyên dưới cả bốn cách hiểu.
 
 ::: check chk:sgam-interpretations
 1. Trong trò chơi của @eq:sgam-elimination-game, các chiến lược nào là hợp lý hóa được?

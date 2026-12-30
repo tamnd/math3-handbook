@@ -14,7 +14,7 @@ $$ u_i(\sigma_i, \sigma_{-i}) \ge u_i(\tau_i, \sigma_{-i}) . $$
 Một cân bằng thuần là một cân bằng Nash trong đó mỗi $\sigma_i$ là một độ đo một điểm.
 :::
 
-Trong cuốn sách này, một cân bằng của một trò chơi dạng chiến lược là một cân bằng Nash. Một bộ chiến lược thuần $s$ là một cân bằng khi và chỉ khi $u_i(s) \ge u_i(t, s_{-i})$ với mỗi $i$ và mỗi $t \in S_i$, vì theo @prop:sgam-multilinear một chiến lược hỗn hợp $\tau_i$ không thể tốt hơn chiến lược thuần tốt nhất. Kết quả tiếp theo biến vô hạn bất đẳng thức của định nghĩa thành hữu hạn bất đẳng thức.
+Trong cuốn sách này, một cân bằng của một trò chơi dạng chiến lược là một cân bằng Nash. Một bộ chiến lược thuần $s$ là một cân bằng khi và chỉ khi $u_i(s) \ge u_i(t, s_{-i})$ với mỗi $i$ và mỗi $t \in S_i$, vì theo @prop:sgam-multilinear một chiến lược hỗn hợp $\tau_i$ không thể tốt hơn chiến lược thuần tốt nhất. Kết quả tiếp theo biến vô số bất đẳng thức của định nghĩa thành một số hữu hạn bất đẳng thức.
 
 ::: proposition prop:sgam-support (Điều kiện về giá) {lean="none: không dự định nối với Lean"}
 Một bộ chiến lược hỗn hợp $\sigma$ của một trò chơi hữu hạn là một cân bằng Nash khi và chỉ khi, với mỗi người chơi $i$, mỗi $t \in S_i$ với $\sigma_i(t) > 0$ là một phản ứng tốt nhất đối với $\sigma_{-i}$. Trong một trò chơi hai ma trận, $(x, y)$ là một cân bằng khi và chỉ khi
@@ -35,7 +35,7 @@ Cho $G$ là một trò chơi hữu hạn với tập $X^\infty$ của @thm:sgam-
 :::
 
 ::: proof
-Phần 1. Cho $X^0 \supsetneq \dots \supsetneq X^K = X^\infty$ là một dãy cực đại. Ta chứng minh bằng quy nạp rằng giá của mỗi $\sigma_i$ nằm trong $X^k_i$. Điều này đúng với $k = 0$. Giả sử nó đúng với $k$, và cho $\sigma_i(t) > 0$. Theo @prop:sgam-support, $t$ là một phản ứng tốt nhất trong $S_i$ đối với niềm tin tích của $\sigma_{-i}$, niềm tin sống trên $X^k_{-i}$. Theo nửa đầu của @thm:sgam-never-best-response trong trò chơi $G_{X^k}$, $t$ không bị trội ngặt ở đó, nên nó nằm trong $X^{k+1}_i$.
+Phần 1. Cho $X^0 \supsetneq \dots \supsetneq X^K = X^\infty$ là một dãy cực đại. Ta chứng minh bằng quy nạp rằng giá của mỗi $\sigma_i$ nằm trong $X^k_i$. Điều này đúng với $k = 0$. Giả sử nó đúng với $k$, và cho $\sigma_i(t) > 0$. Theo @prop:sgam-support, $t$ là một phản ứng tốt nhất trong $S_i$ đối với niềm tin tích của $\sigma_{-i}$, niềm tin này chỉ đặt xác suất lên $X^k_{-i}$. Theo nửa đầu của @thm:sgam-never-best-response trong trò chơi $G_{X^k}$, $t$ không bị trội ngặt ở đó, nên nó nằm trong $X^{k+1}_i$.
 
 Phần 2. Theo @thm:sgam-iterated-elimination, $s_i$ là một phản ứng tốt nhất trong $S_i$ đối với một niềm tin trên $X^\infty_{-i} = \{ s_{-i} \}$, tức là đối với $s_{-i}$. Vậy $s$ là một cân bằng thuần. Theo phần 1, mỗi cân bằng có các giá nằm trong $X^\infty$, nên nó là $s$.
 :::
@@ -45,7 +45,7 @@ Bây giờ dễ tìm các cân bằng của ba trò chơi ở @sec:sgam-opening.
 ::: example ex:sgam-bos-support (Cân bằng hỗn hợp của trận chiến giới tính)
 Các cân bằng thuần là $(O, O)$ và $(F, F)$. Hãy tìm một cân bằng trong đó cả hai người chơi đều trộn, với $x = (p, 1 - p)$ và $y = (q, 1 - q)$. Theo @eq:sgam-support, người chơi hàng bàng quan: $2 q = 1 - q$, nên $q = \frac13$. Người chơi cột bàng quan: $p = 2 (1 - p)$, nên $p = \frac23$. Mỗi người chơi được
 $$ u_1 = 2 \cdot \tfrac23 \cdot \tfrac13 + \tfrac13 \cdot \tfrac23 = \tfrac23 , \qquad u_2 = \tfrac23 \cdot \tfrac13 + 2 \cdot \tfrac13 \cdot \tfrac23 = \tfrac23 . $$
-Mỗi người chơi được ít hơn so với ở bất kỳ cân bằng thuần nào trong hai cân bằng thuần. Nếu đúng một người chơi trộn, người kia chơi một chiến lược thuần có một phản ứng tốt nhất duy nhất, và người chơi đang trộn không bàng quan. Vậy trò chơi có ba cân bằng.
+Mỗi người chơi được ít hơn phần mình được ở mỗi cân bằng thuần. Nếu đúng một người chơi trộn, người kia chơi một chiến lược thuần có một phản ứng tốt nhất duy nhất, và người chơi đang trộn không bàng quan. Vậy trò chơi có ba cân bằng.
 :::
 
 ## Liệt kê giá
@@ -82,7 +82,7 @@ Số các cặp giá tăng theo hàm mũ với kích thước của trò chơi. 
 Trò khớp đồng xu không có cân bằng thuần, nhưng nó có một cân bằng hỗn hợp. Điều này đúng một cách tổng quát.
 
 ::: theorem thm:sgam-nash (Định lý Nash, chỉ phát biểu) {lean="none: phát biểu ở đây, chứng minh ở Chương 3"}
-Mỗi trò chơi hữu hạn có một cân bằng Nash.
+Mọi trò chơi hữu hạn đều có một cân bằng Nash.
 :::
 
 Nash chứng minh điều này năm 1950 bằng định lý điểm bất động Kakutani [@nash1950]. Ta phát biểu nó ở đây và chứng minh nó ở Chương 3, bằng định lý Brouwer và bằng định lý Kakutani. Chứng minh không cho thuật toán nào, và Chương 4 nghiên cứu việc tìm kiếm khó đến mức nào.

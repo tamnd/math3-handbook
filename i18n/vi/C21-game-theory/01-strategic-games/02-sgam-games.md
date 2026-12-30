@@ -31,7 +31,7 @@ Cho $G$ là một trò chơi hữu hạn. **Mở rộng hỗn hợp** của $G$ 
 $$ u_i(\sigma) = \sum_{s \in S} \sigma_1(s_1) \cdots \sigma_n(s_n) \, u_i(s) . $$ {#eq:sgam-mixed-payoff}
 :::
 
-Vậy $u_i(\sigma)$ là [[expectation]] của $u_i(s)$ khi các tọa độ $s_j$ của $s$ được rút ra một cách độc lập, theo các luật $\sigma_j$. Ta dùng cùng chữ $u_i$, vì tại các độ đo một điểm @eq:sgam-mixed-payoff cho lại $u_i$ trên $S$. Trong một trò chơi hai ma trận, với $x \in \Delta_m$ và $y \in \Delta_n$,
+Vậy $u_i(\sigma)$ là [[expectation]] của $u_i(s)$ khi các tọa độ $s_j$ của $s$ được rút ra một cách độc lập, theo các phân phối $\sigma_j$. Ta dùng cùng chữ $u_i$, vì tại các độ đo một điểm @eq:sgam-mixed-payoff cho lại $u_i$ trên $S$. Trong một trò chơi hai ma trận, với $x \in \Delta_m$ và $y \in \Delta_n$,
 $$ u_1(x, y) = x^{\mathsf T} A y , \qquad u_2(x, y) = x^{\mathsf T} B y . $$
 
 ::: proposition prop:sgam-multilinear (Lợi ích hỗn hợp) {lean="none: không dự định nối với Lean"}
@@ -57,7 +57,7 @@ Với $q$ cố định, biểu thức này afin theo $p$, như phần 1 nói. N�
 
 ## Lợi ích là độ thỏa dụng
 
-Mở rộng hỗn hợp giả định rằng một người chơi so sánh các kết cục ngẫu nhiên bằng lợi ích kỳ vọng. Định lý von Neumann-Morgenstern cho biết khi nào điều này làm được. Cho $Z$ là một tập hữu hạn các kết cục, và cho một người chơi có một ưu tiên $\succsim$ trên các xổ số $\Delta(Z)$, với phần ngặt $\succ$ và quan hệ bàng quan $\sim$.
+Mở rộng hỗn hợp giả định rằng một người chơi so sánh các kết cục ngẫu nhiên bằng lợi ích kỳ vọng. Định lý von Neumann-Morgenstern cho biết khi nào có thể làm như vậy. Cho $Z$ là một tập hữu hạn các kết cục, và cho một người chơi có một ưu tiên $\succsim$ trên các xổ số $\Delta(Z)$, với phần ngặt $\succ$ và quan hệ bàng quan $\sim$.
 
 ::: proposition prop:sgam-expected-utility (Độ thỏa dụng kỳ vọng, chỉ phát biểu) {lean="none: chỉ phát biểu, không chứng minh"}
 Cho $\succsim$ đầy đủ và bắc cầu trên $\Delta(Z)$, và giả sử có hai tiên đề. Tính độc lập: với $p, q, r \in \Delta(Z)$ và $0 < \alpha \le 1$, ta có $p \succsim q$ khi và chỉ khi $\alpha p + (1 - \alpha) r \succsim \alpha q + (1 - \alpha) r$. Tính liên tục: nếu $p \succ q \succ r$, thì có $\alpha, \beta \in (0, 1)$ với $\alpha p + (1 - \alpha) r \succ q \succ \beta p + (1 - \beta) r$. Khi đó có một hàm $v : Z \to \mathbb{R}$ với

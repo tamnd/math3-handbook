@@ -20,7 +20,7 @@ Một niềm tin của người chơi $i$ là một [[probability-measure]] trê
 $$ u_i(t, \mu) = \sum_{s_{-i} \in S_{-i}} \mu(s_{-i}) \, u_i(t, s_{-i}) , \qquad u_i(\sigma_i, \mu) = \sum_{t \in S_i} \sigma_i(t) \, u_i(t, \mu) . $$
 
 ::: definition def:sgam-best-response (Phản ứng tốt nhất) {lean="none: không dự định nối với Lean"}
-Một chiến lược $t \in S_i$ là một **phản ứng tốt nhất** đối với niềm tin $\mu \in \Delta(S_{-i})$ nếu $u_i(t, \mu) \ge u_i(t', \mu)$ với mọi $t' \in S_i$. Ta viết $\mathrm{BR}_i(\mu)$ cho tập các $t$ như vậy. Một chiến lược $s_i$ là một **chiến lược không bao giờ là phản ứng tốt nhất** nếu không niềm tin $\mu \in \Delta(S_{-i})$ nào có $s_i \in \mathrm{BR}_i(\mu)$. Với một bộ chiến lược hỗn hợp $\sigma_{-i}$, ta viết $\mathrm{BR}_i(\sigma_{-i})$ cho $\mathrm{BR}_i(\mu)$ với niềm tin tích $\mu(s_{-i}) = \prod_{j \ne i} \sigma_j(s_j)$.
+Một chiến lược $t \in S_i$ là một **phản ứng tốt nhất** đối với niềm tin $\mu \in \Delta(S_{-i})$ nếu $u_i(t, \mu) \ge u_i(t', \mu)$ với mọi $t' \in S_i$. Ta viết $\mathrm{BR}_i(\mu)$ cho tập các $t$ như vậy. Một chiến lược $s_i$ là một **chiến lược không bao giờ là phản ứng tốt nhất** nếu không có niềm tin $\mu \in \Delta(S_{-i})$ nào thỏa $s_i \in \mathrm{BR}_i(\mu)$. Với một bộ chiến lược hỗn hợp $\sigma_{-i}$, ta viết $\mathrm{BR}_i(\sigma_{-i})$ cho $\mathrm{BR}_i(\mu)$ với niềm tin tích $\mu(s_{-i}) = \prod_{j \ne i} \sigma_j(s_j)$.
 :::
 
 Tập $\mathrm{BR}_i(\mu)$ không bao giờ rỗng, vì $S_i$ hữu hạn. Sau đây là một chiến lược không bao giờ là phản ứng tốt nhất, dù không chiến lược thuần nào trội nó. Người chơi hàng có các hàng $T$, $M$ và $B$, và người chơi cột có các cột $L$ và $R$:
@@ -40,7 +40,7 @@ Cho $\sigma_i$ trội ngặt $s_i$, và cho $\mu$ là một niềm tin. Lấy tr
 
 Ngược lại, cho $s_i$ là một chiến lược không bao giờ là phản ứng tốt nhất. Khi đó $S_i$ có phần tử thứ hai, vì một chiến lược duy nhất là một phản ứng tốt nhất đối với mỗi niềm tin. Cho $T = S_i \setminus \{ s_i \}$, và định nghĩa ma trận $P$ với các hàng $t \in T$ và các cột $c \in S_{-i}$ bởi
 $$ P_{t c} = u_i(t, c) - u_i(s_i, c) . $$
-Ta dùng các chữ của C4. Trong trò chơi ma trận $P$, người chơi hàng chọn $t \in T$, và một chiến lược hỗn hợp $x \in \Delta(S_{-i})$ của người chơi cột là một niềm tin của người chơi $i$, với $(P x)_t = u_i(t, x) - u_i(s_i, x)$. Vì $s_i$ không là một phản ứng tốt nhất đối với $x$, có một $t \in T$ với $(P x)_t > 0$. Vậy $\max_t (P x)_t > 0$ với mọi $x$. Theo @thm:lpsx-minimax có $y^* \in \Delta(T)$, $x^*$ và $v$ với
+Ta dùng các ký hiệu của C4. Trong trò chơi ma trận $P$, người chơi hàng chọn $t \in T$, và một chiến lược hỗn hợp $x \in \Delta(S_{-i})$ của người chơi cột là một niềm tin của người chơi $i$, với $(P x)_t = u_i(t, x) - u_i(s_i, x)$. Vì $s_i$ không là một phản ứng tốt nhất đối với $x$, có một $t \in T$ với $(P x)_t > 0$. Vậy $\max_t (P x)_t > 0$ với mọi $x$. Theo @thm:lpsx-minimax có $y^* \in \Delta(T)$, $x^*$ và $v$ với
 $$ \min_c \, (P^{\mathsf T} y^*)_c = v = \max_t \, (P x^*)_t > 0 . $$
 Đặt $\sigma_i(t) = y^*_t$ với $t \in T$ và $\sigma_i(s_i) = 0$. Với mỗi $c \in S_{-i}$,
 $$ u_i(\sigma_i, c) - u_i(s_i, c) = \sum_{t \in T} y^*_t P_{t c} \ge v > 0 , $$
@@ -95,7 +95,7 @@ Kế hoạch của chứng minh:
 ::: proof
 Bước 1. Cho $Z$ là tập cuối cùng của một dãy cực đại $X^0 \supsetneq \dots \supsetneq X^K$. Không chiến lược nào bị trội ngặt trong $G_Z$, nên theo @thm:sgam-never-best-response áp dụng cho $G_Z$, mỗi $z_i \in Z_i$ là một phản ứng tốt nhất trong $Z_i$ đối với một niềm tin $\mu \in \Delta(Z_{-i})$ nào đó.
 
-Bước 2. Cố định $z_i$ và $\mu$ như vậy, và cho $t^*$ cực đại hóa $u_i(\cdot, \mu)$ trên $S_i$. Ta chứng minh $t^* \in Z_i$. Nếu không, $t^*$ đã bị loại bỏ ở một bước $k$ nào đó, vì bị trội ngặt trong $G_{X^k}$ bởi một $\sigma$ nào đó trên $X^k_i$. Niềm tin $\mu$ sống trên $Z_{-i} \subseteq X^k_{-i}$, nên phép lấy trung bình ở nửa đầu của chứng minh @thm:sgam-never-best-response cho một $t \in X^k_i$ với $u_i(t, \mu) > u_i(t^*, \mu)$, trái với cách chọn $t^*$. Vậy $t^* \in Z_i$, và $u_i(z_i, \mu) \ge u_i(t^*, \mu) = \max_{S_i} u_i(\cdot, \mu)$. Điều này chứng minh khẳng định thứ hai của định lý cho $Z$.
+Bước 2. Cố định $z_i$ và $\mu$ như vậy, và cho $t^*$ cực đại hóa $u_i(\cdot, \mu)$ trên $S_i$. Ta chứng minh $t^* \in Z_i$. Nếu không, $t^*$ đã bị loại bỏ ở một bước $k$ nào đó, vì bị trội ngặt trong $G_{X^k}$ bởi một $\sigma$ nào đó trên $X^k_i$. Niềm tin $\mu$ chỉ đặt xác suất lên $Z_{-i} \subseteq X^k_{-i}$, nên phép lấy trung bình ở nửa đầu của chứng minh @thm:sgam-never-best-response cho một $t \in X^k_i$ với $u_i(t, \mu) > u_i(t^*, \mu)$, trái với cách chọn $t^*$. Vậy $t^* \in Z_i$, và $u_i(z_i, \mu) \ge u_i(t^*, \mu) = \max_{S_i} u_i(\cdot, \mu)$. Điều này chứng minh khẳng định thứ hai của định lý cho $Z$.
 
 Bước 3. Cho $Y^0 \supsetneq Y^1 \supsetneq \dots$ là một dãy loại bỏ bất kỳ. Ta chứng minh $Z \subseteq Y^l$ bằng quy nạp theo $l$. Với $l = 0$ điều này đúng, vì $Y^0 = S$. Cho $Z \subseteq Y^l$ và $z_i \in Z_i$. Theo bước 2, $z_i$ là một phản ứng tốt nhất trong $S_i$ đối với một niềm tin trên $Z_{-i} \subseteq Y^l_{-i}$. Theo nửa đầu của @thm:sgam-never-best-response, bây giờ trong trò chơi $G_{Y^l}$, chiến lược $z_i$ không bị trội ngặt ở đó. Vậy nó không bị loại bỏ, và $z_i \in Y^{l+1}_i$.
 
@@ -104,7 +104,7 @@ Bước 4. Cho $Z'$ là tập cuối cùng của một dãy cực đại thứ h
 
 Chứng minh này theo chứng minh của [@osborne1994, Proposition 61.2], và nhận xét ngay sau đó trong sách cho tính độc lập với thứ tự. Sau đây là một trò chơi mà phép loại bỏ cần một chiến lược trội hỗn hợp. Các hàng là $T$, $M$ và $B$, và các cột là $L$, $C$ và $R$:
 $$ A = \begin{pmatrix} 4 & 0 & 0 \\ 1 & 1 & 3 \\ 0 & 4 & 0 \end{pmatrix} , \qquad B = \begin{pmatrix} 2 & 3 & 1 \\ 3 & 0 & 2 \\ 1 & 2 & 0 \end{pmatrix} . $$ {#eq:sgam-elimination-game}
-Lúc đầu không hàng nào bị trội, vì $M$ là hàng tốt duy nhất đối với $R$. Cột $R$ bị trội ngặt bởi $L$. Trong trò chơi còn lại, hàng $M$ có các lợi ích $(1, 1)$, và tổ hợp $\frac12 T + \frac12 B$ cho $(2, 2)$; tự mình thì cả $T$ lẫn $B$ đều không trội $M$. Sau đó $L$ bị trội bởi $C$, và cuối cùng $T$ bị trội bởi $B$. Trò chơi kết thúc tại $(B, C)$, với các lợi ích $(4, 2)$. Hàm `Eliminate` loại bỏ mỗi lần một chiến lược, bằng phép thử `Dominated`, và nó kết thúc tại $(B, C)$ dù nó xét các hàng trước hay các cột trước, như định lý nói.
+Lúc đầu không hàng nào bị trội, vì $M$ là hàng tốt duy nhất đối với $R$. Cột $R$ bị trội ngặt bởi $L$. Trong trò chơi còn lại, hàng $M$ có các lợi ích $(1, 1)$, và tổ hợp $\frac12 T + \frac12 B$ cho $(2, 2)$; riêng $T$ hay riêng $B$ đều không trội $M$. Sau đó $L$ bị trội bởi $C$, và cuối cùng $T$ bị trội bởi $B$. Trò chơi kết thúc tại $(B, C)$, với các lợi ích $(4, 2)$. Hàm `Eliminate` loại bỏ mỗi lần một chiến lược, bằng phép thử `Dominated`, và nó kết thúc tại $(B, C)$ dù nó xét các hàng trước hay các cột trước, như định lý nói.
 
 ```go file=examples/C21/strategic/strategic.go region=eliminate
 for {

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giờ đây bạn tìm được các cân bằng của một trò chơi nhỏ, giải được một trò chơi tổng bằng không bằng quy hoạch tuyến tính, và chứng minh được rằng mỗi trò chơi hữu hạn có một cân bằng. Bạn theo dõi được một cây trò chơi, một trò chơi lặp và một trò chơi có các kiểu riêng. Bạn chia được giá trị của một liên minh, kiểm tra được một quy tắc bầu cử theo các điều kiện của Arrow, và chứng minh được rằng có các giá làm cân bằng mọi thị trường. Các kỹ năng này mở ra nhiều con đường. Một trong các cuốn dưới đây bắt đầu từ cuốn sách này. Các cuốn khác bắt đầu từ chỗ khác, và cuốn sách này làm cho một phần của chúng dễ hơn. Không cuốn nào trong số đó nằm trong danh sách các cuốn mà cuốn này dùng, nên văn bản nêu tên chúng bằng lời.
+Giờ đây bạn tìm được các cân bằng của một trò chơi nhỏ, giải được một trò chơi tổng bằng không bằng quy hoạch tuyến tính, và chứng minh được rằng mọi trò chơi hữu hạn đều có một cân bằng. Bạn theo dõi được một cây trò chơi, một trò chơi lặp và một trò chơi có các kiểu riêng. Bạn chia được giá trị của một liên minh, kiểm tra được một quy tắc bầu cử theo các điều kiện của Arrow, và chứng minh được rằng có các giá làm cân bằng mọi thị trường. Các kỹ năng này mở ra nhiều con đường. Một trong các cuốn dưới đây bắt đầu từ cuốn sách này. Các cuốn khác bắt đầu từ chỗ khác, và cuốn sách này làm cho một phần của chúng dễ hơn. Không cuốn nào trong số đó nằm trong danh sách các cuốn mà cuốn này dùng, nên văn bản nêu tên chúng bằng lời.
 
 ## Thiết kế cơ chế
 
@@ -18,7 +18,7 @@ Chương 2 chứng minh định lý minimax cho ma trận bằng sự tách, và
 
 ## Độ phức tạp tính toán
 
-Mục 4.6 định nghĩa lớp PPAD bằng bài toán END-OF-LINE, với một đoạn về các bài toán tìm kiếm cho bởi mạch. Mục đó phát biểu các định lý về độ phức tạp của cân bằng Nash cùng các nguồn của chúng. D14 đặt các bài toán này vào lý thuyết các bài toán tìm kiếm toàn phần, nơi một nghiệm luôn tồn tại và câu hỏi là tìm ra nó nhanh đến mức nào. Mục 2.8 của D14 định nghĩa lớp TFNP, và cho thấy vì sao các bài toán trong lớp đó có lẽ không NP-khó. Mục 3.8 của cuốn sách này, mục đi qua các ô của bổ đề Sperner, là một ví dụ của kiểu lập luận này.
+Mục 4.6 định nghĩa lớp PPAD bằng bài toán tìm điểm cuối của một đường, với một đoạn về các bài toán tìm kiếm cho bởi mạch. Mục đó phát biểu các định lý về độ phức tạp của cân bằng Nash cùng các nguồn của chúng. D14 đặt các bài toán này vào lý thuyết các bài toán tìm kiếm toàn phần, nơi một nghiệm luôn tồn tại và câu hỏi là tìm ra nó nhanh đến mức nào. Mục 2.8 của D14 định nghĩa lớp TFNP, và cho thấy vì sao các bài toán trong lớp đó có lẽ không NP-khó. Mục 3.8 của cuốn sách này, mục đi qua các ô của bổ đề Sperner, là một ví dụ của kiểu lập luận này.
 
 ## Trò chơi tổ hợp
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Mỗi trò chơi của mục này có hai người chơi, và mỗi người chơi có hai chiến lược. Người chơi hàng chọn một hàng và người chơi cột chọn một cột, cùng một lúc. Trong mỗi ô, số thứ nhất là lợi ích của người chơi hàng và số thứ hai là lợi ích của người chơi cột. Một lợi ích đo mức độ một người chơi ưa thích kết cục, và mỗi người chơi muốn một lợi ích lớn.
+Mỗi trò chơi của mục này có hai người chơi, và mỗi người chơi có hai chiến lược. Người chơi hàng chọn một hàng và người chơi cột chọn một cột, cùng một lúc. Trong mỗi ô, số thứ nhất là lợi ích của người chơi hàng và số thứ hai là lợi ích của người chơi cột. Lợi ích đo mức độ một người chơi ưa thích kết cục, và mỗi người chơi muốn một lợi ích lớn.
 
 ## Thế lưỡng nan của người tù
 
@@ -30,7 +30,7 @@ Hai người bạn muốn gặp nhau vào buổi tối, ở nhà hát opera $O$ 
 | $O$ | $(2, 1)$ | $(0, 0)$ |
 | $F$ | $(0, 0)$ | $(1, 2)$ |
 
-Ở đây không chiến lược nào tốt hơn trước mọi lựa chọn: $O$ là câu trả lời tốt hơn cho $O$, và $F$ là câu trả lời tốt hơn cho $F$. Các bộ chiến lược $(O, O)$ và $(F, F)$ ổn định: tại mỗi bộ đó, một người chơi đổi chiến lược của mình trong khi người kia giữ nguyên thì bị thiệt. Nhưng trò chơi không cho các người chơi biết phải chọn bộ nào trong hai bộ đó.
+Ở đây không chiến lược nào tốt hơn trước mọi lựa chọn: $O$ là câu trả lời tốt hơn cho $O$, và $F$ là câu trả lời tốt hơn cho $F$. Các bộ chiến lược $(O, O)$ và $(F, F)$ ổn định: tại mỗi bộ đó, một người chơi đổi chiến lược của mình trong khi người kia giữ nguyên thì bị thiệt. Nhưng trò chơi không cho hai người chơi biết phải chọn bộ nào trong hai bộ đó.
 
 ## Trò khớp đồng xu
 

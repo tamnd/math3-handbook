@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:sgam-continuous
 1. Theo @prop:sgam-cournot, mỗi hãng sản xuất $q^* = 9/4$, và giá là $(10 + 3)/4 = \frac{13}{4}$.
 2. Tại $(5, 5)$, hãng $2$ bán $\frac52$ và được $3 \cdot \frac52 = 7.5$. Ở giá $4$, hãng này bán $6$ và được $2 \cdot 6 = 12$.
-3. Không. Mỗi ứng cử viên nhận $\frac12$. Ứng cử viên $1$ dịch đến $\frac12$ và nhận $\frac58$; cũng vậy, ứng cử viên $2$ được lợi nhờ dịch đến $\frac12$.
+3. Không. Mỗi ứng viên nhận $\frac12$. Ứng viên $1$ dịch đến $\frac12$ và nhận $\frac58$; cũng vậy, ứng viên $2$ được lợi nhờ dịch đến $\frac12$.
 :::
 
 ::: answer chk:sgam-interpretations

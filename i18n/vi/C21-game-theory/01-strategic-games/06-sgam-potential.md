@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Những người lái xe chọn tuyến đường, và thời gian đi trên một con đường tăng theo số người lái xe trên đường đó. Các trò chơi loại này có cân bằng thuần, và một quá trình đơn giản tìm ra chúng: cho từng người chơi một, lần lượt, đổi sang một chiến lược tốt hơn. Lý do là có một hàm duy nhất đo mọi phần lợi của mọi người chơi.
+Những người lái xe chọn tuyến đường, và thời gian đi trên một con đường tăng theo số người lái xe trên đường đó. Các trò chơi loại này có cân bằng thuần, và một quá trình đơn giản tìm ra chúng: cho từng người chơi một, lần lượt, đổi sang một chiến lược tốt hơn. Lý do là có một hàm đo cùng lúc mọi phần lợi của mọi người chơi.
 
 ## Thế năng chính xác
 
@@ -50,7 +50,7 @@ $$ P(s') - P(s) = \sum_{r \in t \setminus s_i} c_r(n_r(s) + 1) - \sum_{r \in s_i
 Trong $C_i(s') - C_i(s)$, các số hạng của các tài nguyên trong $s_i \cap t$ triệt tiêu nhau, vì tải của chúng không đổi, và các số hạng còn lại giống như ở trên. Khẳng định cuối suy ra từ @prop:sgam-potential-pure.
 :::
 
-Định lý này là của [@rosenthal1973]; xem thêm [@monderershapley1996, Theorem 3.1]. Monderer và Shapley đã chứng minh một chiều ngược lại, mà ta phát biểu không chứng minh: mọi trò chơi thế năng hữu hạn đều đẳng cấu với một trò chơi tắc nghẽn [@monderershapley1996, Theorem 3.2]. Hàm `Potential` tính @eq:sgam-rosenthal từ các tải, và `BetterResponse` cho các người chơi lần lượt chuyển sang một tuyến đường rẻ hơn ngặt, cho đến khi không người chơi nào được lợi gì nữa.
+Định lý này là của [@rosenthal1973]; xem thêm [@monderershapley1996, Theorem 3.1]. Monderer và Shapley đã chứng minh một kết quả đảo, mà ta phát biểu không chứng minh: mọi trò chơi thế năng hữu hạn đều đẳng cấu với một trò chơi tắc nghẽn [@monderershapley1996, Theorem 3.2]. Hàm `Potential` tính @eq:sgam-rosenthal từ các tải, và `BetterResponse` cho các người chơi lần lượt chuyển sang một tuyến đường rẻ hơn ngặt, cho đến khi không người chơi nào được lợi gì nữa.
 
 ```go file=examples/C21/strategic/strategic.go region=potential
 n := g.Loads(s)
@@ -86,7 +86,7 @@ for idle, i := 0, 0; idle < p; i = (i + 1) % p {
 ```
 
 ::: example ex:sgam-three-routes (Ba người lái xe và ba tuyến đường)
-Ba người lái xe chọn giữa các tuyến đường $\{ a, b \}$, $\{ a, c \}$ và $\{ d \}$, với $c_a(k) = c_b(k) = c_c(k) = k$ và $c_d(k) = 3 + k$. Bắt đầu với cả ba người trên $\{ a, b \}$. Mỗi người trả $3 + 3 = 6$, và $P = 2 (1 + 2 + 3) = 12$. Người lái xe $1$ chuyển sang $\{ a, c \}$ và trả $3 + 1 = 4$, và $P$ giảm đúng bằng phần lợi $2$ của người đó, còn $10$. Người lái xe $2$ bây giờ trả $3 + 2 = 5$; người này chuyển sang $\{ d \}$ và trả $4$, và $P$ giảm còn $9$. Bây giờ các chi phí là $3$, $4$ và $3$, và không người lái xe nào được lợi gì. Các người lái xe trên $\{ a, c \}$ và trên $\{ a, b \}$ sẽ trả $4$ trên tuyến còn lại trong hai tuyến này và $5$ trên $\{ d \}$. Người lái xe $2$ sẽ trả $5$ trên mỗi tuyến khác. `BetterResponse` thực hiện đúng hai lần chuyển này rồi dừng.
+Ba người lái xe chọn giữa các tuyến đường $\{ a, b \}$, $\{ a, c \}$ và $\{ d \}$, với $c_a(k) = c_b(k) = c_c(k) = k$ và $c_d(k) = 3 + k$. Bắt đầu với cả ba người trên $\{ a, b \}$. Mỗi người trả $3 + 3 = 6$, và $P = 2 (1 + 2 + 3) = 12$. Người lái xe $1$ chuyển sang $\{ a, c \}$ và trả $3 + 1 = 4$, và $P$ giảm đúng bằng phần lợi $2$ của người đó, còn $10$. Người lái xe $2$ bây giờ trả $3 + 2 = 5$; người này chuyển sang $\{ d \}$ và trả $4$, và $P$ giảm còn $9$. Bây giờ các chi phí là $3$, $4$ và $3$, và không người lái xe nào được lợi gì. Những người lái xe trên $\{ a, c \}$ và trên $\{ a, b \}$ sẽ trả $4$ trên tuyến còn lại trong hai tuyến này và $5$ trên $\{ d \}$. Người lái xe $2$ sẽ trả $5$ trên cả hai tuyến còn lại. `BetterResponse` thực hiện đúng hai lần chuyển này rồi dừng.
 :::
 
 ## Hai mạng
@@ -108,5 +108,5 @@ Trước khi có đường mới, cho mỗi tuyến có $2000$ người lái xe 
 ::: check chk:sgam-potential
 1. Chứng minh rằng trận chiến giới tính là một trò chơi thế năng, và tìm một thế năng.
 2. Trong @ex:sgam-three-routes, tính $P$ tại bộ chiến lược trong đó các người lái xe $1$, $2$ và $3$ đi $\{ a, b \}$, $\{ a, c \}$ và $\{ d \}$.
-3. Trong mạng của Braess khi chưa có đường mới, cho $2100$ người lái xe đi $s \to A \to t$. Một người lái xe có thể được lợi gì nhờ đổi tuyến không?
+3. Trong mạng của Braess khi chưa có đường mới, cho $2100$ người lái xe đi $s \to A \to t$. Một người lái xe có được lợi khi đổi tuyến không?
 :::
