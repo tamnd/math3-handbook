@@ -242,10 +242,12 @@ func Degrees(d int64) *big.Float {
 }
 
 // region polygon
-// Polygon returns the number of sides n = 6*2^k and the perimeter n*s of the regular n-gon inscribed in a
-// circle of radius 1. It starts from the hexagon with side s = 1 and c = sqrt 3, where c is the chord of
-// the rest of the half circle, and doubles k times by c' = sqrt(2 + c), s' = s/c'.
-func Polygon(k int) (n int64, perimeter *big.Float) {
+// Polygon returns the number of sides n = 6*2^k and the perimeters of the regular n-gons inscribed in and
+// circumscribed about a circle of radius 1. It starts from the hexagon with side s = 1 and c = sqrt 3,
+// where c = 2cos(pi/n) is the chord of the rest of the half circle, and doubles k times by
+// c' = sqrt(2 + c), s' = s/c'. This is al-Kashi's k_2n = sqrt(60(120 + k_n)) with k_n = 60c. The outer
+// perimeter is 2/c times the inner one, as in his C/I = 120/k_n.
+func Polygon(k int) (n int64, inner, outer *big.Float) {
 	s := newF().SetInt64(1)
 	c := newF().Sqrt(newF().SetInt64(3))
 	n = 6
@@ -255,7 +257,9 @@ func Polygon(k int) (n int64, perimeter *big.Float) {
 		s = newF().Quo(s, c)
 		n *= 2
 	}
-	return n, newF().Mul(newF().SetInt64(n), s)
+	inner = newF().Mul(newF().SetInt64(n), s)
+	outer = newF().Quo(newF().Mul(two, inner), c)
+	return n, inner, outer
 }
 
 // endregion

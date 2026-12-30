@@ -145,7 +145,17 @@ func TestTusi(t *testing.T) {
 }
 
 func TestPolygon(t *testing.T) {
-	n, per := Polygon(27)
+	n, per, out := Polygon(27)
+	low, high := Sexagesimal(per, 10), Sexagesimal(out, 10)
+	t.Logf("2 pi lies between %v and %v", low, high)
+	for i, v := range []int64{6, 16, 59, 28, 1, 34, 51, 46, 14} {
+		if low[i] != v || high[i] != v {
+			t.Errorf("place %d of the bounds", i)
+		}
+	}
+	if low[9] != 49 || high[9] != 50 {
+		t.Errorf("ninth places %d and %d", low[9], high[9])
+	}
 	if n != 805306368 || n>>28 != 3 || n%(1<<28) != 0 {
 		t.Fatalf("n = %d", n)
 	}
