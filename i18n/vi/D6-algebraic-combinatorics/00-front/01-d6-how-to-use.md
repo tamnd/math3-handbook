@@ -62,7 +62,7 @@ Mỗi chương có một bài tập bằng Lean, một chương trình máy tín
 ## Các quy ước đúng trong cả cuốn sách
 
 - Các biểu đồ được vẽ theo ký hiệu Anh. Các hàng đi xuống theo trang, và hàng thứ nhất ở trên cùng. Ô $(i, j)$ nằm ở hàng $i$ và cột $j$.
-- Các số trong một bảng Young nửa chuẩn tăng không ngặt theo hàng và tăng ngặt theo cột từ trên xuống.
+- Các số trong một bảng Young nửa chuẩn không giảm theo hàng và tăng ngặt theo cột từ trên xuống.
 - Một bảng Young được đọc thành một từ theo một trong hai cách. Từ theo hàng đọc các hàng từ dưới lên trên, mỗi hàng từ trái sang phải. Từ đọc ngược là từ theo hàng viết ngược lại.
 - Một định lý về hàm đối xứng nói rõ nó đúng trên $\mathbb{Z}$ hay trên $\mathbb{Q}$, và số biến có quan trọng hay không.
 

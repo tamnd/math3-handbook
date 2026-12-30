@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D6-algebraic-combinatorics/01-partitions-tableaux/notes.md
-source_hash: "d78e2bc3"
+source_hash: "c13dbeca"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ H. Naruse công bố công thức của ông năm 2014. A. H. Morales, I. Pak v�
 
 ## Đi tiếp từ đây
 
-Chương 4 định nghĩa các hàm Schur bằng các bảng Young lệch và dùng phép đối hợp để chứng minh rằng chúng đối xứng. Chương 6 thay phép đếm của @cor:ptab-sum-squares bằng một song ánh, và Chương 12 đếm các bảng Young lệch mà các số của chúng lập thành một dãy lá phiếu. Hệ thức $DU - UD = 1$ là hệ thức xác định của đại số Weyl của A18, nên các tổng hữu hạn các phân hoạch với hệ số trong một trường là một môđun trên vành đó.
+Chương 4 định nghĩa các hàm Schur bằng các bảng Young lệch và dùng phép đối hợp để chứng minh rằng chúng đối xứng. Chương 6 thay phép đếm của @cor:ptab-sum-squares bằng một song ánh, và Chương 12 đếm các bảng Young lệch mà các số của chúng lập thành một dãy lá phiếu. Hệ thức $DU - UD = 1$ là hệ thức xác định của [[weyl-algebra|đại số Weyl]], nên các tổng hữu hạn các phân hoạch với hệ số trong một trường là một môđun trên vành đó.
 
 ## Sách khác
 

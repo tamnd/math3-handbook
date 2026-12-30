@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D6-algebraic-combinatorics/01-partitions-tableaux/solutions.md
-source_hash: "8dc7a9fa"
+source_hash: "4095897d"
 translator: agent
 reviewed_by: ""
 ---
