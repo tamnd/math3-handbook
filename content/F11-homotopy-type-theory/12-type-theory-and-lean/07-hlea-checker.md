@@ -79,7 +79,7 @@ func (c *Checker) path(t *Term, id, q *Value) (*Value, error) {
 }
 ```
 
-The universe $\mathcal{U}$ is a type, and it is not an element of itself. With $\mathcal{U} : \mathcal{U}$ every type would have an element, by the paradox of Girard, which F7 treats in its chapter on universes. There is no second universe above it, so the checker has no family into $\mathcal{U}$ that takes $\mathcal{U}$ as a value. There is no general recursion, so evaluation ends. The program implements the rules of a known theory, and it does not prove anything about this theory.
+The universe $\mathcal{U}$ is a type, and it is not an element of itself. With $\mathcal{U} : \mathcal{U}$ every type would have an element, by the paradox of Girard, which F7 treats in its chapter on universes. There is no second universe above it, so the checker has no family into $\mathcal{U}$ that takes $\mathcal{U}$ as a value. There is no general recursion. That evaluation ends on each well-typed term is the normalization theorem of this theory, which the program uses and does not prove. The program implements the rules of a known theory, and it does not prove anything about this theory.
 
 ## Twelve proofs
 
@@ -135,5 +135,5 @@ Be careful with the meaning of this answer. The checker rejects one term, and th
 
 1. Which kinds of terms can `Check` handle that `Infer` refuses?
 2. Why is `refl p` a proof of $p \bullet \mathrm{refl} = p$ in this checker?
-3. Which one line would you add to `Same` to give the checker the proof irrelevance of Lean for identity types? What would happen to `K`?
+3. What would you add to `Same` to give the checker the proof irrelevance of Lean for identity types, and which information does `Same` then need? What would happen to `K`?
 :::

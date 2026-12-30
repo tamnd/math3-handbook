@@ -14,7 +14,7 @@ The nerve and the horns are older than type theory and belong to the homotopy th
 
 The planned book F23 proves what this chapter states about models: the simplicial model, models of higher inductive types, and cubical type theory. The planned book G10 treats the homotopy theory of spaces with the classical tools that Mathlib is now collecting. F10 Topos Theory studies categories that behave like the category of sets, one level below the $\infty$-toposes of @sec:hlea-known.
 
-For work with a computer, a library with a kernel for this type theory is the best start. The three systems of @sec:hlea-known have libraries that follow the order of the subject, and many theorems of this volume can be found there under similar names.
+For work with a computer, a library with a kernel for this type theory is the best start. For Rocq and Agda, the libraries of @sec:hlea-known follow the order of the subject, and many theorems of this volume can be found there under similar names.
 
 ## Other books
 

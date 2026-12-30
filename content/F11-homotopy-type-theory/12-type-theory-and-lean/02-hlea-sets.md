@@ -56,7 +56,7 @@ theorem Ident.unique {α : Type u} {a b : α} (p q : Ident a b) : p = q :=
   (Ident.of_to p).symm.trans (Ident.of_to q)
 ```
 
-The step that matters is `Ident.ofEq`. It takes a proof, which carries no data, and returns data. Lean allows this for `Eq` by the rule of [[subsingleton-elimination]]: a proposition with at most one constructor, whose arguments are fixed by the statement, may be eliminated into `Type`. The same argument works for each family with a constructor and an induction principle like those of `Ident`. So a library for homotopy type theory inside Lean 3 or Lean 4 needs a second identity type, and also a check that no proof uses this elimination. @sec:hlea-known names two libraries of this kind.
+The step that matters is `Ident.ofEq`. It takes a proof, which carries no data, and returns data. Lean allows this for `Eq` by the rule of [[subsingleton-elimination]] (@def:univ-subsingleton-elim). A proposition with no constructor may be eliminated into `Type`. So may a proposition with one constructor whose arguments are all proofs or indices of the result type. The same argument works for each family with a constructor and an induction principle like those of `Ident`. So a library for homotopy type theory inside Lean 3 or Lean 4 needs a second identity type, and also a check that no proof uses this elimination. @sec:hlea-known names two libraries of this kind.
 
 ## False, trivial or useful
 
@@ -77,7 +77,7 @@ These are the reasons, in the order of the figure.
 7. In Hedberg's theorem the conclusion holds for every type, with or without decidable equality.
 8. An $n$-connected type $X$ with $n \ge 0$ has a contractible $n$-truncation. In Lean this truncation is $X$ itself, so $X$ has exactly one element. By @prop:hlea-suspension-collapse the suspension has one element too. So Freudenthal's $\sigma$ is a map between types with one element.
 9. Function extensionality is the theorem `funext`. Its proof uses quotients and the axiom `Quot.sound` (@thm:lkern-funext), and no univalence.
-10. A contractible fiber over $b$ means that exactly one $x$ satisfies $f(x) = b$. So the theorem of Chapter 3 says that $f$ is bijective if and only if it has a two-sided inverse. This is useful since it turns a property into a function.
+10. A contractible fiber over $b$ is an $x$ with $f(x) = b$, together with a proof that each other such $x$ is equal to it. So the theorem of Chapter 3 says that $f$ has these data for each $b$ if and only if it has a two-sided inverse. This is useful: the data give the inverse function with no axiom. From the proposition `Function.Bijective f` Lean gets the inverse only with `Classical.choice`.
 
 ::: pitfall pit:hlea-inconsistent (Which statement is refuted)
 Do not say that Lean refutes homotopy type theory. Lean refutes univalence for the equality `Eq`, and also for `Ident`. It says nothing against a type theory that Lean studies from outside, with its types as objects of a model. @sec:hlea-groupoids takes a step in this direction.

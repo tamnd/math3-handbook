@@ -50,7 +50,7 @@ title: Solutions
 
 1. The λ-terms and the pairs.
 2. Concatenation is induction on the second path. Here this path is $\mathrm{refl}$, so $p \bullet \mathrm{refl}$ computes to $p$, and both sides are the same value.
-3. The line returns `true` when the two values are proofs of one equality. For this `Same` must know the type of the values, which it does not get now. The term `K` still fails, since its motive is not a type. But its claim $p = \mathrm{refl}_a$ then has the proof `refl p`.
+3. Add a line that returns `true` when the two values are proofs of one equality. For this `Same` must know the type of the values, which it does not get now. The term `K` still fails, since its motive is not a type. But its claim $p = \mathrm{refl}_a$ then has the proof `refl p`.
 :::
 
 ::: answer chk:hlea-known
@@ -63,13 +63,13 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:hlea-two-proofs
-In lines 1 and 2 the type is a proposition, so `rfl` is accepted. In line 3 the claim is false: the elements with the values $1$ and $2$ are different. In line 4 the claim is true by @prop:hlea-own-identity, but Lean refuses `rfl`. The type `Ident a b` lives in `Type u`, and two variables of this type are different normal forms. The proof needs the induction principle.
+In lines 1 and 2 the type is a proposition, so `rfl` is accepted. In line 3 the claim is false, so `rfl` is refused too: the elements with the values $1$ and $2$ are different. In line 4 the claim is true by @prop:hlea-own-identity, but Lean refuses `rfl`. The type `Ident a b` lives in `Type u`, and two variables of this type are different normal forms. The proof needs the induction principle.
 :::
 
 ::: solution exr:hlea-true-in-lean
 1. True and useful. It says that exactly one $x$ satisfies $a = x$.
 2. False. `Type` is a type of `Type 1`, so it is a set by @prop:hlea-sets.
-3. True for a trivial reason. By @prop:hlea-suspension-collapse the two suspensions of a circle or of `Bool` have one element.
+3. True for a trivial reason. The $1$-truncation is read as the type itself, so the statement says that $S^2$ has exactly one element. Here $S^2$ is `Susp (Susp Bool)`. By part 2 of @prop:hlea-suspension-collapse, `Susp Bool` has one element, and so does `Susp (Susp Bool)`.
 4. True and useful. A map $f : A \to B$ is the surjection of $A$ onto the subtype of the values, followed by the inclusion.
 :::
 
@@ -126,9 +126,9 @@ So $f \circ h = h' \circ h = \mathrm{id}_Y$, and $h$ is a two-sided inverse of $
 :::
 
 ::: solution exr:hlea-eq-rec
-1. The rule is subsingleton elimination. `Eq` has one constructor, and this constructor takes no argument beyond the ones that stand in the statement. So a proof of `a = b` hides nothing, and the induction principle may have a motive in any universe.
-2. Let $h_1$ prove $0 < 1$ and let $h_2$ prove $0 < 2$. Both $\langle 1, h_1 \rangle$ and $\langle 2, h_2 \rangle$ are proofs of `∃ n : ℕ, 0 < n`, so they are equal by proof irrelevance. Apply $w$: $1 = w(\langle 1, h_1 \rangle) = w(\langle 2, h_2 \rangle) = 2$, a contradiction. The witness $n$ is an argument of the constructor that does not stand in the statement, so the rule does not apply to `∃`.
-3. Two proofs of `a = b` are equal, so `Ident.ofEq` must send them to equal elements of `Ident a b`. It does, since it has only one value to return, namely `refl`. No information about the proof comes out.
+1. The rule is subsingleton elimination. `Eq` has one constructor, `Eq.refl`, and it takes no argument beyond the parameters. So the condition of @def:univ-subsingleton-elim holds: each argument is a proof or an index. So a proof of `a = b` hides nothing, and the induction principle may have a motive in any universe.
+2. Let $h_1$ prove $0 < 1$ and let $h_2$ prove $0 < 2$. Both $\langle 1, h_1 \rangle$ and $\langle 2, h_2 \rangle$ are proofs of `∃ n : ℕ, 0 < n`, so they are equal by proof irrelevance. Apply $w$: $1 = w(\langle 1, h_1 \rangle) = w(\langle 2, h_2 \rangle) = 2$, a contradiction. The witness $n$ is an argument of the constructor that is neither a proof nor an index, so the rule does not apply to `∃`.
+3. Two proofs of `a = b` are equal, so `Ident.ofEq` must send them to equal elements of `Ident a b`. It does: the two proofs $p$ and $q$ are equal by definition, so `Ident.ofEq p` and `Ident.ofEq q` are equal by definition too. No information about the proof comes out.
 :::
 
 ::: solution exr:hlea-ring

@@ -2,7 +2,7 @@
 title: Equivalences in Lean
 ---
 
-Lean has no paths between types that carry data, and in their place Mathlib uses equivalences. For types `α` and `β` the structure `Equiv`, written `α ≃ β`, has four fields: a map `toFun`, a map `invFun`, and proofs `left_inv` and `right_inv` that the two maps are inverse to each other.
+Lean has no paths between types that carry data, and in their place Mathlib uses equivalences. For types `α` and `β` the structure `Equiv`, written `α ≃ β`, has four fields. They are a map `toFun`, a map `invFun`, and proofs `left_inv` and `right_inv` that the two maps are inverse to each other.
 
 In this book an equivalence is a [[bi-invertible-map|bi-invertible map]], and not a map with a two-sided inverse. For a map between sets the choice makes no difference. A two-sided inverse is fixed by the map, and the two equations are propositions, so the data `invFun`, `left_inv` and `right_inv` form a type with at most one element. For types in general the difference is real. By @rem:uafe-qinv, the two-sided inverses of the identity of $A$, with their homotopies, form a type equivalent to $\prod_{x : A} (x = x)$. This type can have many elements.
 
@@ -28,16 +28,16 @@ Part 2. Let $s$ be a term in the variables $v_1, \ldots, v_m$. Write $s_A$ and $
 $$ e\bigl(s_A(x_1, \ldots, x_m)\bigr) = s_B\bigl(e(x_1), \ldots, e(x_m)\bigr) . $$
 This goes by induction on $s$. For a variable both sides are $e(x_i)$. For an operation applied to smaller terms, it is part 1 and the induction hypothesis for these terms. Now let the equation of $s$ and $t$ hold in $B$. Then the right sides of the claim for $s$ and for $t$ agree, so $e(s_A(x)) = e(t_A(x))$ for all $x$. Apply $e^{-1}$.
 
-Part 3. A group is a set with a product, a unit and an inverse map that satisfy equations. Part 1 gives the three operations and part 2 the equations. The map $e$ is a bijection and respects the operations, so it is an isomorphism. If $e$ is an isomorphism for another group structure on $A$, then the operations of that structure satisfy the condition of part 1, so they are the ones of part 1. A ring is described by equations in the same way.
+Part 3. A group is a set with a product, a unit and an inverse map that satisfy equations. Part 1 gives the three operations and part 2 the equations. The map $e$ is a bijection and respects the operations, so it is an isomorphism. If $e$ is an isomorphism for another group structure on $A$, then it keeps the product, and so by the group laws also the unit and the inverse. So the operations of that structure satisfy the condition of part 1, and they are the ones of part 1. A ring is described by equations in the same way.
 :::
 
 Mathlib does exactly this. The definition `Equiv.group` takes `e : α ≃ β` and a group structure on `β`, and it returns a group structure on `α`. The lemma `Equiv.mul_def` states the formula of part 1 for the product:
 
 $$ x \cdot y = e^{-1}\bigl(e(x) \cdot e(y)\bigr) . $$
 
-There are more definitions of this kind, one for each structure, among them `Equiv.ring`. Each of them lists the operations and proves the laws again. Part 2 covers them in one sentence, but it is a theorem about terms, and Mathlib does not apply it to each structure by itself.
+There are more definitions of this kind, one for each structure, among them `Equiv.ring`. Each of them lists the operations, and a lemma such as `Function.Injective.group` proves the laws again for this one structure. Part 2 covers them in one sentence, but it is a theorem about terms, and Mathlib does not apply it to each structure by itself.
 
-Compare the price with @prop:uafe-transport-structure. There one path in the universe moves every structure, and with it every property $Q$ of the structure, whatever $Q$ is. Here part 2 moves equations only. A property like "$X = B$ as a type" is no equation. A rule that moves it along $e$ would turn every `Equiv` into an equality of types, and Lean has no such rule.
+Compare the price with @prop:uafe-transport-structure. There one path in the universe moves every structure, and with it every property $Q$ of the structure, whatever $Q$ is. Here part 2 moves equations only. The property of a type $X$ that $X = B$ is no equation. A rule that moves it along $e$ would turn every `Equiv` into an equality of types, and Lean has no such rule.
 
 ## What survives as a theorem on sets
 
@@ -45,11 +45,13 @@ Several results of Chapters 3 to 7 have a useful shadow in Lean, and Mathlib has
 
 | In this book | In Lean | Name |
 | --- | --- | --- |
-| contractible fibers give an equivalence | each $b$ has exactly one $x$ with $f(x) = b$ | `Function.bijective_iff_existsUnique` |
+| contractible fibers give an equivalence | a map whose fibers each have exactly one element has a two-sided inverse | `Function.bijective_iff_existsUnique`, `Function.bijective_iff_has_inverse` |
 | $f \sim g$ gives $f = g$ | the same | `funext` |
 | the propositional truncation $\lVert A \rVert_{-1}$ | a proposition | `Nonempty A` |
 | the image of a map | the subtype of the values | `Set.rangeFactorization` |
 | quotients are effective | $[a] = [b]$ gives $R(a, b)$ | `Quotient.exact` |
+
+The second lemma of the first row uses the axiom `Classical.choice`, since `∃!` hides the element.
 
 One result changes its nature. Type-theoretic choice (@thm:mltt-choice-map) is a theorem here, since "for each $x$ there is $y$" hands over a function. In Lean the statement `∀ x, ∃ y, R x y` hides the $y$, and the passage to a function is the theorem `Classical.axiomOfChoice`. It rests on the axiom `Classical.choice`.
 

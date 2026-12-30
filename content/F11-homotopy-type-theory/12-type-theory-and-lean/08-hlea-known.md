@@ -33,7 +33,13 @@ These are the theorems behind the names, from the left column to the right one.
 - *Function extensionality.* These are @thm:uafe-equivalence-property, @thm:ntyp-closure in its parts on Π-types, @thm:hits-circle-universal, @thm:hits-pushout-universal and @thm:trnc-join-connectivity.
 - *Univalence.* These are @thm:uafe-funext, @prop:uafe-universe-not-set, @thm:ntyp-type-of-types, @prop:hits-loop-nontrivial, @thm:hits-flattening, @thm:trnc-image-factorization, @thm:trnc-quotient-effective, @thm:scir-loops, @thm:scir-bouquet, @thm:hfib-coverings, @thm:hfib-long-exact, @thm:hfib-hopf, @thm:freu-freudenthal, @thm:freu-spheres and @cor:sipr-groups.
 
-The pattern has a reason. In Lean every type is a set, and the rules of Chapters 1 and 2 hold for `Ident`. So no proof from these rules can give a loop different from $\mathrm{refl}$, unless Lean itself has a contradiction. Function extensionality does not help, since it holds in Lean too. In this book each theorem that finds such a loop uses univalence. The code of the circle in Chapter 8 is a family of types that turns by $\mathrm{succ}$, and only univalence makes the turn a path. From this one family come the coverings, the Hopf fibration and, through the theorem of Freudenthal, the groups $\pi_n(S^n)$.
+The pattern has a reason. In Lean every type is a set, and the rules of Chapters 1 and 2 hold for `Ident`. Function extensionality holds in Lean too. The rules of Chapters 6 and 7 also hold there, in a collapsed form.
+
+- *The circle.* Read it as `Unit`, with `base := ()` and `loop := refl`. For a family $P$ over `Unit` and $b : P(\mathrm{base})$, the function with the value $b$ gives circle induction. Its rule for $\mathrm{loop}$ is an equation between two elements of one type `Ident x y`, so it holds by @prop:hlea-own-identity.
+- *Pushouts.* Read them as the quotients of @exr:hlea-set-pushout. The induction principle is that of the quotient, `Quot.rec`. It asks for the same condition on $\mathrm{glue}$. The rule for $\mathrm{glue}$ holds as for the circle. Suspensions, joins and coequalizers are pushouts.
+- *Truncations.* For $n \ge 0$ read $\lVert A \rVert_n$ as $A$, which is a set and so an $n$-type. Read $\lVert A \rVert_{-1}$ as the quotient of $A$ by the relation that always holds. Here `Quot.rec` asks that certain elements of a type $P(z)$ are equal. They are, since the rule is for families of propositions.
+
+So no proof from the rules of Chapters 1, 2, 6 and 7 and function extensionality can give a loop different from $\mathrm{refl}$, unless Lean itself has a contradiction. In this book each theorem that finds such a loop uses univalence. The code of the circle in Chapter 8 is a family of types that turns by $\mathrm{succ}$, and only univalence makes the turn a path. From this one family come the coverings, the Hopf fibration and, through the theorem of Freudenthal, the groups $\pi_n(S^n)$.
 
 ## What you can prove now, and what is open
 

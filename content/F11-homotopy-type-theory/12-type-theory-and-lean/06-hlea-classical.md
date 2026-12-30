@@ -4,7 +4,7 @@ title: The classical theorems
 
 There is another way to homotopy theory in Lean, the way of the textbooks. A space is a set with a topology. A path is a continuous map from the interval $[0, 1]$, and it is a piece of data. A loop of the circle can be different from the constant loop there, since the two are different functions. The equality `Eq` of Lean only compares such functions, and no rule makes two paths equal.
 
-This is called the analytic view. The view of this book is called synthetic. **Synthetic homotopy theory** is the study of paths, homotopy groups, fibrations and spheres in a type theory where types are the spaces, and identity types and higher inductive types are the basic notions. No topology and no real numbers occur in it. The two views prove similar theorems about different objects, so a proof in one is not a proof in the other.
+This is called the analytic view. The view of this book is called synthetic. **Synthetic homotopy theory** is the study of paths, homotopy groups, fibrations and spheres in a type theory where types are the spaces. In it, identity types and higher inductive types are the basic notions. No topology and no real numbers occur in it. The two views prove similar theorems about different objects, so a proof in one is not a proof in the other.
 
 ## What Mathlib has
 

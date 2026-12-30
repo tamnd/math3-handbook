@@ -90,9 +90,9 @@ Inverses occur only for $k = 0$ and $k = n$, and only in dimensions 2 and 3. So 
 
 ## Types as Kan complexes
 
-In a general Kan complex a horn can have many fillers, and this is where the higher paths live. The model of Voevodsky, written out by Kapulkin and Lumsdaine, reads the types of this book in this way [@kapulkin2021]. We state it in words, and this volume does not prove it. A closed type is a Kan complex in set theory, and its elements are the $0$-simplices. A family of types is a map that fills horns relative to its base. The identity type $x = y$ is the complex of the paths from $x$ to $y$. There is a universe of small Kan complexes, and it is univalent.
+In a general Kan complex a horn can have many fillers, and this is where the higher paths live. The model of Voevodsky, written out by Kapulkin and Lumsdaine, reads the types of this book in this way [@kapulkin2021]. We state it in words, and this volume does not prove it. A closed type is a Kan complex in ZFC with inaccessible cardinals for the universes, and its elements are the $0$-simplices. A family of types is a map that fills horns relative to its base. The identity type $x = y$ is the complex of the paths from $x$ to $y$. There is a universe of small Kan complexes, and it is univalent.
 
-The groupoids of this section sit in this picture as the types with no paths above the arrows. Types that are sets are the ones in which each path is an identity, up to equivalence, and the types of Lean stop there. So Lean cannot use its own types as the types of this book. It can define Kan complexes, as Mathlib does, and then prove theorems about the model. This is a formal proof about homotopy type theory, and not a proof in it.
+The groupoids of this section sit in this picture as the types with no paths above the arrows. The types that are sets are the Kan complexes that are equivalent to a discrete one, with no paths but identities. The types of Lean stop there. So Lean cannot use its own types as the types of this book. It can define Kan complexes, as Mathlib does, and then prove theorems about the model. This is a formal proof about homotopy type theory, and not a proof in it.
 
 ::: check chk:hlea-groupoids
 
