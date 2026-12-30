@@ -30,6 +30,6 @@ So this chapter states what a text says, with its page, and it gives modern proo
 
 ::: check chk:arch-transmission
 
-1. Which work of this chapter could we not read at all if the palimpsest had never been found?
+1. Which work of this chapter would we know only from an allusion and three quotations if the palimpsest had never been found?
 2. Why can the absence of a method in the surviving works not prove that Archimedes did not use it?
 :::

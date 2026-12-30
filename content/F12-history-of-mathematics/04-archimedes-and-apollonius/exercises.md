@@ -65,5 +65,5 @@ Read, open. Read Netz, Saito and Tchernetska [@netzsaitotchernetska2001, pp. 25-
 ## Talk about it
 
 1. Archimedes says that the lever "has given a sort of indication" and no proof. A computer that evaluates an integral to twenty decimals also gives an indication. What would turn either one into a proof?
-2. Miller's site reports that Fried and Toomer disagree on who named the parabola. How should a history book state a fact on which its sources disagree?
+2. Heath writes that all authorities give the three names to Apollonius, but the word for ellipse stands three times in the manuscripts of Archimedes, who lived earlier. Heath decides that the word does not belong there. What would you want to see before you agree with him, and how should a history book state such a fact?
 3. Before 1906 no one could read the Method. What would we believe about how Archimedes found his results if the palimpsest had stayed lost?

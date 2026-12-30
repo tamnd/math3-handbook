@@ -36,6 +36,6 @@ Heath thinks that a later Greek writer collected the propositions, and that some
 ::: check chk:arch-texts
 
 1. How many years lie between Heiberg's first look at the palimpsest and the sale of 1998?
-2. Which two works does the palimpsest hold that were not known in Greek before 1906?
+2. By Heath's account, which texts does the palimpsest hold besides the works that other manuscripts also hold?
 3. Why does the quotation of Archimedes' name inside the Book of Lemmas speak against his authorship of the text as we have it?
 :::

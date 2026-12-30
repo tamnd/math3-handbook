@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:arch-texts
 1. $1998 - 1906 = 92$ years.
-2. The Method, which was lost, and much of On Floating Bodies, which was known only in Latin.
+2. The Method, which was lost; much of On Floating Bodies, which was known only in Latin; and two short propositions and the preface of the Stomachion [@heath1912, p. 6].
 3. An author does not quote himself by name as an authority. The quotations show that a later writer put the text together and named Archimedes as a source.
 :::
 
@@ -54,7 +54,7 @@ title: Solutions
 :::
 
 ::: answer chk:arch-transmission
-1. The Method. On Floating Bodies was known in Latin before the palimpsest was found.
+1. The Method: Suidas alludes to it, and Heron's Metrica quotes three of its propositions [@heath1912, p. 6]. On Floating Bodies was known in Latin before the palimpsest was found.
 2. Only some of his works survive. Before 1906 no surviving work showed the mechanical method, but Archimedes used it.
 :::
 
