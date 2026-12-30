@@ -2,7 +2,7 @@
 title: "From the graph to the formula"
 ---
 
-So far we have gone from a formula to a graph. Now we go the other way. The roots and their multiplicities fix a polynomial up to one number, and one more point fixes that number. At the end we return to the box of the chapter opening.
+So far we have gone from a formula to a graph. Now we go the other way. When the multiplicities of the real roots add up to the degree, the roots and their multiplicities fix the polynomial up to one number. One more point fixes that number. At the end we return to the box of the chapter opening.
 
 ## Roots fix the polynomial up to a factor
 

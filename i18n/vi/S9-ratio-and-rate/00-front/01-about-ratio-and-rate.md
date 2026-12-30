@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S9-ratio-and-rate/00-front/01-about-ratio-and-rate.md
-source_hash: "8413a5bf"
+source_hash: "f1dca8ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Một cái thước, một tấm bản đồ có tỉ lệ và một cái cân n
 
 ## Tiền, đơn vị và tên gọi
 
-Cuốn sách dùng các đơn vị đo theo hệ mét: mét, ki-lô-gam, lít, giây và giờ. Tiền trong cuốn sách này không có tên. Một giá 36 nghĩa là 36 đơn vị tiền của nước bạn, và các đồng xu mà sách dùng có giá trị 1, 2, 5, 10, 20, 50 và 100. Vì vậy mọi giá tiền đều là số tự nhiên, và các số vẫn đúng ở mọi nước. Số thập phân đến từ độ dài, khối lượng và thời gian.
+Cuốn sách dùng các đơn vị đo theo hệ mét: mét, ki-lô-gam, lít, giây và giờ. Tiền trong cuốn sách này không có tên. Một giá 36 nghĩa là 36 đơn vị tiền của nước bạn, và các đồng xu mà sách dùng có giá trị 1, 2, 5, 10, 20, 50 và 100. Vì vậy hầu hết các giá tiền đều là số tự nhiên, và các số vẫn đúng ở mọi nước. Phần lớn các số thập phân đến từ độ dài, khối lượng và thời gian.
 
 Hai người bạn, Mai và Leo, xuất hiện trong nhiều chương. Hai bạn nấu ăn, đi xa, mua sắm và để dành tiền. Không phải lúc nào hai bạn cũng tìm ra đáp số đúng. Khi một bạn mắc lỗi, hãy tìm ra lỗi đó, nói điều gì đã sai, và nói cách sửa. Đây là một trong những cách học tốt nhất.
 

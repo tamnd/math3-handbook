@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D13-posets-lattices-matroids/00-front/01-d13-how-to-use.md
-source_hash: "0796b9d8"
+source_hash: "5156e539"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Bạn cần những phần sau của các cuốn sách trước.
 - Từ D2: tập sắp thứ tự, xích, phản xích và tập sắp thứ tự phân bậc ở Mục 9.1, dàn và dàn phân hoạch ở Mục 9.2, và đại số liên thuộc ở Mục 9.3. Hàm Möbius và giá trị của nó cho các tập con của một tập nằm ở Mục 9.4. Các giá trị của nó cho các ước, các không gian con và các phân hoạch nằm ở Mục 9.5, và định lý của Philip Hall về các xích nằm ở Mục 9.6. Các không gian con của một không gian vectơ trên $\mathbb{F}_p$ được đếm ở Mục 4.4.
 - Từ D3: đa thức sắc độ với phép xóa và phép co, và định lý Stanley về các phép định hướng không chu trình, ở Mục 5.6. Đồ thị hoàn hảo nằm ở Mục 5.7. Đồ thị phẳng đã vẽ và đối ngẫu của nó nằm ở Mục 12.1, và định lý Wagner nằm ở Mục 12.3.
 - Từ D1: định lý Erdős-Szekeres ở Mục 4.5, các định lý Hall và Kőnig ở Mục 12.2 và 12.3, và các đường tăng ở Mục 12.4. Cây khung nằm ở Chương 11, với thuật toán Kruskal ở Mục 11.4 và công thức Cayley ở Mục 11.6.
-- Từ A1: các trường khác với trường số thực ở Mục 4.7, số chiều ở Chương 5, định lý hạng và số khuyết ở Mục 6.3, và định thức ở Chương 7. Các Mục 4.4 và 4.6 và các Chương 8, 10, 11 và 12 của cuốn sách này cần chúng, còn Phần I thì không.
+- Từ A1: các trường khác với trường số thực ở Mục 4.7, số chiều ở Chương 5, định lý hạng và số khuyết ở Mục 6.3, và định thức ở Chương 7. Các Mục 4.4 và 4.6 và các Chương 8, 10, 12 và 13 của cuốn sách này cần chúng, còn Phần I thì không.
 
 Bạn không cần tôpô, lý thuyết trường hay các đa diện lồi. Chương 7 có nhắc tới các nhóm đồng điều, và Mục 9.8 có nhắc tới một định lý dùng hình học đại số, nhưng không chứng minh nào cần chúng. Nếu một chứng minh dùng thêm một sự kiện từ một cuốn sách trước, văn bản nêu chỗ của nó. Hãy làm bài kiểm tra @sec:d13-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -74,7 +74,7 @@ Mỗi chương có cùng các phần.
 6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Thư viện Mathlib của nó có xích và phản xích, dàn, đại số liên thuộc với hàm Möbius, và matroid với đối ngẫu và minor. Vào tháng 12 năm 2026 chúng tôi không tìm thấy ở đó các định lý Dilworth và Mirsky, cũng không tìm thấy đa thức Tutte, matroid của một đồ thị hay các sắp xếp siêu phẳng. Vì vậy nhiều định lý của cuốn sách này vẫn chờ một chứng minh hình thức. Mỗi chương có một bài tập bằng Lean.
 7. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
 8. Một bản tóm tắt.
-9. Từ 15 đến 18 bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) đánh dấu một bài toán dài hơn, đi từng bước tới một định lý nằm ngoài văn bản. Mỗi bài tập đều có lời giải.
+9. Từ 12 đến 18 bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) đánh dấu một bài toán dài hơn, đi từng bước tới một định lý nằm ngoài văn bản. Mỗi bài tập đều có lời giải.
 
 ## Ba loại phát biểu
 
@@ -127,10 +127,10 @@ Phần IV, các Chương 12 và 13, có các sắp xếp siêu phẳng. Chương
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các chứng minh trong các mục của nó dùng đến, và chương trình của @fig:d13-chapter-graph kiểm tra điều này theo từng mục. Các lộ trình bỏ qua mục đầu tiên của mỗi chương, mục có câu hỏi mở đầu. Bạn cũng nên đọc mục đó: nó không cần gì trước, và nó nói vì sao có chương ấy.
 
-- Lộ trình ngắn nhất tới cột mốc: Mục 4.2 đến 4.7, 6.2 và 6.5. Tiếp theo là Mục 8.2 đến 8.5, 8.8, 9.2, 12.2 đến 12.4, 13.2 và 13.3.
+- Lộ trình ngắn nhất tới cột mốc: Mục 4.2 đến 4.7, 6.2 và 6.5. Tiếp theo là Mục 8.2 đến 8.5, 8.8, 9.2, 9.3, 12.2 đến 12.4, 13.2 và 13.3.
 - Tập sắp thứ tự: các Chương 1 đến 3, rồi Mục 4.2, 4.4 đến 4.7 và 5.2 đến 5.6.
 - Dàn và hàm Möbius: Mục 2.2, 2.3, 2.5, 4.2 đến 4.7, 5.2, 5.3, 5.6 và 6.2 đến 6.8, rồi Chương 7.
 - Matroid: Mục 4.2 đến 4.7 và 6.2 đến 6.5, rồi các Chương 8 đến 10.
-- Đa thức Tutte: Mục 4.2 đến 4.7, 6.2 đến 6.5, 8.2 đến 8.5 và 8.8. Tiếp theo là Mục 9.2 đến 9.4, 10.2, 10.3, 10.5, 10.8 và 11.2 đến 11.8.
-- Sắp xếp siêu phẳng: lộ trình ngắn nhất tới cột mốc, cùng với Mục 6.3, 6.4, 9.3 đến 9.6, 12.5 đến 12.8, 13.4 đến 13.6 và 13.8.
+- Đa thức Tutte: Mục 4.2 đến 4.7, 6.2 đến 6.5, 8.2 đến 8.5 và 8.8. Tiếp theo là Mục 9.2 đến 9.4, 10.2, 10.3, 10.5, 10.6, 10.8 và 11.2 đến 11.8.
+- Sắp xếp siêu phẳng: lộ trình ngắn nhất tới cột mốc, cùng với Mục 6.3, 6.4, 9.4 đến 9.6, 12.5 đến 12.8, 13.4 đến 13.6 và 13.8.
 - Một khóa học một học kỳ: Mục 1.2 đến 1.4, 1.6, 2.2, 2.3, 4.2 đến 4.7, 5.2, 5.3 và 6.2 đến 6.5. Tiếp theo là Mục 8.2 đến 8.6, 8.8, 9.2 đến 9.5, 10.2, 10.3 và 10.8. Cuối cùng là Mục 11.2 đến 11.4, 12.2 đến 12.7 và 13.2 đến 13.5.

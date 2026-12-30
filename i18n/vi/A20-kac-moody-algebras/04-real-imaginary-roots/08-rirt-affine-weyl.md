@@ -1,7 +1,7 @@
 ---
 title: "Nhóm Weyl afin"
 source: content/A20-kac-moody-algebras/04-real-imaginary-roots/08-rirt-affine-weyl.md
-source_hash: "6875092e"
+source_hash: "5a1ecbcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Kế hoạch chứng minh có bốn ý.
 1. $t_\theta = r_0r_\theta$ nằm trong $W$, và các liên hợp $t_{\dot w\theta}$ của nó cũng vậy.
 2. Quy tắc hợp thành làm cho $T$ là một nhóm con đẳng cấu với $M$.
 3. $\dot W$ chuẩn hóa $T$, và $T\dot W$ chứa mọi $r_i$.
-4. $\dot W$ cố định $\Lambda_0$, còn không $t_\beta \neq 1$ nào cố định nó, nên $T \cap \dot W = 1$.
+4. $\dot W$ cố định $\Lambda_0$, còn không có $t_\beta \neq 1$ nào cố định nó, nên $T \cap \dot W = 1$.
 
 ::: proof
 Theo @lem:rirt-translations, $t_\theta \in W$, $t_{\dot w\theta} = \dot wt_\theta\dot w^{-1} \in W$, và $\beta \mapsto t_\beta$ là một đồng cấu từ $M$ vào $W$. Ảnh của nó là $T$. Vì $t_\beta\Lambda_0 = \Lambda_0 + \beta - \frac12(\beta \mid \beta)\delta$, hạt nhân là $0$. Theo phần 2 của bổ đề, $\dot W$ chuẩn hóa $T$, nên $T\dot W$ là một nhóm con. Nó chứa $r_1, \dots, r_\ell$ và $r_0 = t_\theta r_\theta$, nên $T\dot W = W$, và $T$ là chuẩn tắc trong $W$. Mỗi $\dot w$ cố định $\Lambda_0$, nên $T \cap \dot W = 1$. Bây giờ @thm:sdp-internal-semidirect cho $W = T \rtimes \dot W$.
@@ -88,13 +88,13 @@ Theo @lem:rirt-translations, $t_\theta \in W$, $t_{\dot w\theta} = \dot wt_\thet
 | $1$ | $\Lambda_0 + \alpha_1 - \delta$ | $-1$ | $2$ |
 | $2$ | $\Lambda_0 + 2\alpha_1 - 4\delta$ | $-3$ | $4$ |
 
-Với $A_1^{(1)}$, $\theta = \alpha_1$ và $M = \mathbb{Z}\alpha_1$, và $t_{m\alpha_1}\Lambda_0 = \Lambda_0 + m\alpha_1 - m^2\delta$. Bảng liệt kê các giá trị đầu tiên; chúng nằm trên parabol của @fig:ivbf-light-cone. Với $A_2$, quỹ đạo $\dot W\theta$ có đủ sáu nghiệm, nên $M = \dot Q$. Với $C_2$, nó có bốn nghiệm dài $\pm\alpha_2$ và $\pm(2\alpha_1 + \alpha_2)$, nên $M$ là tập các $x\alpha_1 + y\alpha_2$ có $x$ chẵn, với chỉ số $2$ trong $\dot Q$. Phép kiểm thử `TestLatticeM` kiểm tra cả hai quỹ đạo.
+Với $A_1^{(1)}$, $\theta = \alpha_1$ và $M = \mathbb{Z}\alpha_1$, và $t_{m\alpha_1}\Lambda_0 = \Lambda_0 + m\alpha_1 - m^2\delta$. Bảng liệt kê các giá trị đầu tiên; chúng nằm trên parabol của @fig:ivbf-light-cone. Với $A_2$, quỹ đạo $\dot W\theta$ có đủ sáu nghiệm, nên $M = \dot Q$. Với $C_2$, nó có bốn nghiệm dài $\pm\alpha_2$ và $\pm(2\alpha_1 + \alpha_2)$, nên $M$ là tập các $x\alpha_1 + y\alpha_2$ có $x$ chẵn, và dàn này có chỉ số $2$ trong $\dot Q$. Phép kiểm thử `TestLatticeM` kiểm tra cả hai quỹ đạo.
 
 ## Mức một
 
 Cho $\mathfrak{h}^*_{\mathbb{R}}$ là bao tuyến tính thực của $\alpha_0, \dots, \alpha_\ell, \Lambda_0$, và $V$ là bao tuyến tính thực của $\alpha_1, \dots, \alpha_\ell$, với dạng xác định dương. Vì $W$ cố định $K$ và $\delta$, nó đưa siêu phẳng $E_1 = \{\lambda : \langle \lambda, K \rangle = 1\}$ vào chính nó và tác động trên $E_1$ modulo $\mathbb{R}\delta$. Ta đồng nhất $E_1$ modulo $\mathbb{R}\delta$ với $V$ bằng $\Lambda_0 + x + c\delta \mapsto x$. Theo @eq:rirt-translation, $t_\beta$ tác động trên $V$ như $x \mapsto x + \beta$. Với $i \ge 1$, $r_i$ tác động như phép phản xạ qua $(x \mid \alpha_i) = 0$, và $r_0 = t_\theta r_\theta$ tác động như $x \mapsto x - ((x \mid \theta) - 1)\theta$, phép phản xạ qua siêu phẳng afin $(x \mid \theta) = 1$.
 
-Vậy $W$ tác động trên $V$ bằng các ánh xạ afin, với các phép tịnh tiến là $M$ và các phần tuyến tính là $\dot W$. Các trọng có $\langle \lambda, K \rangle = 0$ không cho thấy điều này: ở đó $t_\beta\lambda = \lambda - (\lambda \mid \beta)\delta$, và phần tử này bằng $\lambda$ modulo $\mathbb{R}\delta$. Trên $\langle \lambda, K \rangle = k \neq 0$, các phép tịnh tiến là theo $kM$, và $k = 1$ cho chính $M$.
+Vậy $W$ tác động trên $V$ bằng các ánh xạ afin, với các phép tịnh tiến theo các phần tử của $M$ và các phần tuyến tính là $\dot W$. Các trọng có $\langle \lambda, K \rangle = 0$ không cho thấy điều này: ở đó $t_\beta\lambda = \lambda - (\lambda \mid \beta)\delta$, và phần tử này bằng $\lambda$ modulo $\mathbb{R}\delta$. Trên $\langle \lambda, K \rangle = k \neq 0$, các phép tịnh tiến là theo $kM$, và $k = 1$ cho chính $M$.
 
 ## Các hốc
 

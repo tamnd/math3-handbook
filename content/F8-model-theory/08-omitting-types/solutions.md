@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:omty-vaught
 1. Let $\mathcal{L} = \{P_0, P_1, \dots\}$ with unary relations and $T = \emptyset$. For $X \subseteq \mathbb{N}$ the structure with one element $b$ and $P_n = \{b\}$ exactly for $n \in X$ realizes a type that contains $P_n(x)$ exactly for $n \in X$. These types are pairwise different, so $\lvert S_1(T) \rvert \geq 2^{\aleph_0}$. Equality holds, since a type is a set of formulas. The sentence $\exists x \, P_0(x)$ is true in some models and false in others, so $T$ is not complete.
-2. In the lower bound. A type $p$ is realized in a model $\mathfrak{N}$, which is infinite because $T$ is complete and has infinite models. So the countable elementary substructure is a countable infinite model of $T$, and it is one of the $\mathfrak{M}_i$.
+2. In the lower bound. A type $p$ is realized in a model $\mathfrak{N}$, which is infinite because $T$ is complete and has infinite models. So the countable elementary substructure is a countable infinite model of $T$, and it is isomorphic to one of the $\mathfrak{M}_i$.
 3. Morley's theorem allows $I(T, \aleph_0) = \aleph_1$. If the continuum hypothesis fails, then $\aleph_0 < \aleph_1 < 2^{\aleph_0}$, and this value would contradict Vaught's conjecture.
 :::
 

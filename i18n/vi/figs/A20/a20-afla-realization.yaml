@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-afla-realization.py in Vietnamese.
+alt:
+  a20-afla-realization: "Ba hàng chấm cho các tầng n = 1, 0, -1 của đại số vòng của sl_3, từ trên xuống dưới. Tọa độ ngang là bậc j = 3n + chiều cao. Mỗi hàng phủ năm bậc, từ 3n - 2 đến 3n + 2, với một, hai, hai, hai và một chấm xếp chồng. Một cột tô bóng tại j = 1 chứa hai chấm ở hàng 0, là e_1 và e_2, và một chấm ở hàng 1, mang nhãn e_0; một cột tô bóng tại j = -1 chứa f_1 và f_2 ở hàng 0 và chấm f_0 ở hàng -1. Hai dòng dưới cùng cho bậc j và tổng số chiều của mỗi bậc: 2 tại các bội của 3 và 3 tại các bậc khác."

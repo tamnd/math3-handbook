@@ -1,7 +1,7 @@
 ---
 title: "Từ hệ thức truy hồi trở về độ đo"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/05-opol-favard.md
-source_hash: "c1932c81"
+source_hash: "b4b8f3c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một độ đo cho hai dãy số, $a_n > 0$ và $b_n \in \mathbb{R}$. Bây gi�
 
 ## Một bổ đề chọn
 
-::: lemma lem:opol-selection (Bổ đề chọn) {lean="none: ta không tìm thấy định lý chọn nào cho các hàm đơn điệu trong Mathlib"}
+::: lemma lem:opol-selection (Bổ đề chọn)
 Cho $C \ge 0$, và cho $F_1, F_2, \dots$ là các hàm không giảm từ $\mathbb{R}$ vào $[-C, C]$. Khi đó có một dãy con hội tụ tại mỗi điểm của $\mathbb{R}$. Giới hạn là một hàm không giảm từ $\mathbb{R}$ vào $[-C, C]$.
 :::
 
@@ -24,16 +24,22 @@ Hàm $H$ không giảm.
 *Các điểm còn lại.* Một hàm đơn điệu có không quá đếm được điểm gián đoạn (@prop:monotone-discontinuities-countable). Ta áp dụng @prop:asc-diagonal một lần nữa, cho $(F_k)$ và tập đếm được các điểm này. Dãy con mới cũng hội tụ tại các điểm đó.
 :::
 
+::: lean lem:opol-selection
+:::
+
 Nếu các hàm chỉ được cho trên $[0, \infty)$ thì ta mở rộng mỗi hàm sang bên trái bằng hằng số $F_n(0)$. Vậy bổ đề cũng đúng với các hàm không giảm trên $[0, \infty)$. Chương 10 dùng bổ đề ở dạng này.
 
 ## Định lý Favard
 
-::: theorem thm:opol-favard (Favard) {lean="none: Mathlib không có đa thức trực giao của một độ đo"}
+::: theorem thm:opol-favard (Favard)
 Cho $b_0, b_1, \dots$ là các số thực và cho $a_1, a_2, \dots$ là các số dương. Đặt $p_{-1} = 0$, $p_0 = 1$, và gọi $p_1, p_2, \dots$ là các đa thức thỏa mãn
 $$ a_{n+1} \, p_{n+1}(x) = (x - b_n) \, p_n(x) - a_n \, p_{n-1}(x) \qquad (n \ge 0) . $$ {#eq:opol-favard}
 
 1. Có một độ đo $\mu$ với hai tính chất của @sec:opol-recurrence và $\mu(\mathbb{R}) = 1$, sao cho $p_0, p_1, \dots$ là các đa thức trực chuẩn của $\mu$.
 2. Nếu $a_n \le A$ và $|b_n| \le B$ với mọi $n$ thì chỉ có một độ đo như vậy. Giá của độ đo này chứa trong $[-L, L]$ với $L = B + 2A$.
+:::
+
+::: lean thm:opol-favard
 :::
 
 Đây là **định lý Favard**. Chứng minh xây dựng các độ đo $\mu_N$ chỉ có hữu hạn điểm. Sau đó chứng minh chỉ ra rằng các độ đo này có một giới hạn, và rằng không khối lượng nào và không mômen nào bị mất.
@@ -74,7 +80,7 @@ Bây giờ cho $\mu$ và $\nu$ là hai độ đo như vậy. Hai độ đo này 
 
 Đối với các dãy không bị chặn, độ đo không nhất thiết duy nhất. Stieltjes đã tìm ra ví dụ sau.
 
-::: proposition prop:opol-stieltjes (Ví dụ của Stieltjes) {lean="none: Mathlib không có ví dụ nào về bài toán mômen không xác định"}
+::: proposition prop:opol-stieltjes (Ví dụ của Stieltjes)
 Với $-1 \le \varepsilon \le 1$, đặt
 $$ w_\varepsilon(x) = x^{-\ln x} \big( 1 + \varepsilon \sin(2\pi \ln x) \big) \qquad (x > 0) . $$ {#eq:opol-stieltjes}
 Khi đó $w_\varepsilon \ge 0$, và với mỗi số nguyên $n \ge 0$ và mỗi $\varepsilon$
@@ -85,6 +91,9 @@ $$ \int_0^\infty x^n \, w_\varepsilon(x) \, dx = \sqrt\pi \; e^{(n+1)^2/4} . $$ 
 Ta thay $x = e^t$. Khi đó $x^{-\ln x} = e^{-t^2}$ và $dx = e^t \, dt$, và tích phân là
 $$ \int_{-\infty}^\infty e^{(n+1)t - t^2} \big( 1 + \varepsilon \sin(2\pi t) \big) \, dt . $$
 Bây giờ đặt $t = s + \frac{n+1}{2}$. Số mũ trở thành $-s^2 + \frac{(n+1)^2}{4}$, và $\sin(2\pi t) = \sin(2\pi s + (n+1)\pi) = (-1)^{n+1} \sin(2\pi s)$. Hàm $e^{-s^2} \sin(2\pi s)$ là hàm lẻ, nên có tích phân bằng 0. Phần còn lại là tích phân Gauss (@thm:gaussian-integral).
+:::
+
+::: lean prop:opol-stieltjes
 :::
 
 @fig:opol-stieltjes cho thấy hai trong số các hàm trọng này. Hai hàm trông khác nhau, nhưng không đa thức nào thấy được sự khác nhau. Mọi độ đo $w_\varepsilon(x) \, dx$ có cùng các đa thức $p_n$, cùng các số $a_n$ và $b_n$, và cùng các quy tắc Gauss. Ở đây $a_1 = 1.705$, $a_2 = 5.875$, $a_3 = 17.70$, $a_4 = 50.77$ và $a_5 = 142.2$, và các tỉ số giảm dần tới $e$. Vậy dãy không bị chặn, và phần 2 của @thm:opol-favard không áp dụng được.

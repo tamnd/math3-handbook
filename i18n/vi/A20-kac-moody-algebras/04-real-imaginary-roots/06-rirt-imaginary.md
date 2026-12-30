@@ -6,12 +6,12 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một nghiệm ảo dương vẫn dương dưới tác động của $W$. Trong mỗi quỹ đạo, một phần tử có chiều cao nhỏ nhất thỏa các bất đẳng thức tuyến tính lấy từ $A$, và mỗi phần tử khác không của $Q_+$ thỏa các bất đẳng thức này và có giá liên thông là một nghiệm.
+Một nghiệm ảo dương vẫn dương dưới tác động của $W$. Trong mỗi quỹ đạo, một phần tử có chiều cao nhỏ nhất thỏa các bất đẳng thức tuyến tính lấy từ $A$, và mọi phần tử khác không của $Q_+$ có giá liên thông và thỏa các bất đẳng thức này đều là nghiệm.
 
 ## Giá
 
 ::: lemma lem:rirt-support (Nghiệm có giá liên thông) {lean="none: planned for Math3/A20/Ch04Weyl.lean, which is not written yet"}
-Giá của mỗi nghiệm liên thông trong biểu đồ của $A$ (@def:gcmx-diagram).
+Giá của mỗi nghiệm liên thông trong sơ đồ của $A$ (@def:gcmx-diagram).
 :::
 
 ::: proof
@@ -63,7 +63,7 @@ Nếu $A$ thuộc kiểu hữu hạn, thì $\Delta^{\mathrm{im}} = \emptyset$, $
 Giả sử có $\alpha \in \mathcal{K}$ với giá $S$. Ma trận $A_S$ không phân tích được và nằm trong một khối của $A$, nên nó thuộc kiểu hữu hạn theo phần 3 của @cor:gcmx-contains. Với $i \in S$, $(A_S\alpha_S)_i = \langle \alpha, \alpha_i^\vee \rangle \le 0$. Vậy $A_S(-\alpha_S) \ge 0$, và @def:gcmx-types cho $-\alpha_S > 0$ hoặc $\alpha_S = 0$, cả hai đều sai. Vậy $\mathcal{K} = \emptyset$, và $\Delta^{\mathrm{im}}_+ = \emptyset$ theo @thm:rirt-imaginary. Vì $\Delta^{\mathrm{im}} = -\Delta^{\mathrm{im}}$, mọi nghiệm đều là nghiệm thực. Theo @cor:rirt-finite-weyl, $W$ hữu hạn, nên $\Delta = W\Pi$ hữu hạn. Mỗi nghiệm có bội $1$ theo @prop:rirt-real, nên $\dim \mathfrak{g}(A) = \dim \mathfrak{h} + |\Delta|$. Ngược lại, nếu $\dim \mathfrak{g}(A)$ hữu hạn, thì $\Delta^{\mathrm{re}}$ hữu hạn, $X = \mathfrak{h}_{\mathbb{R}}$ theo @prop:rirt-tits, và $A$ thuộc kiểu hữu hạn theo @cor:rirt-finite-weyl.
 :::
 
-Cùng với @thm:kmal-finite, các ma trận kiểu hữu hạn cho đúng các đại số Lie đơn và nửa đơn của A9, một kết quả mà Chương 2 đã báo trước.
+Cùng với @thm:kmal-finite, các ma trận kiểu hữu hạn cho các đại số Lie đơn và nửa đơn của A9, và chỉ các đại số ấy, một kết quả mà Chương 2 đã báo trước.
 
 ::: corollary cor:rirt-affine-imaginary (Kiểu afin) {lean="none: planned for Math3/A20/Ch04Weyl.lean, which is not written yet"}
 Cho $A$ là một ma trận afin không phân tích được, với nghiệm ảo cơ sở $\delta$. Khi đó $\mathcal{K} = \{n\delta : n \ge 1\}$ và $\Delta^{\mathrm{im}} = \{n\delta : n \in \mathbb{Z}, n \neq 0\}$.

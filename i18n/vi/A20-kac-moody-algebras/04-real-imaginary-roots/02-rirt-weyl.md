@@ -32,7 +32,7 @@ $$ \exp(X)\, Y \exp(-X) = \sum_{k \ge 0} \frac{(\operatorname{ad}X)^kY}{k!} . $$
 ::: lemma lem:rirt-integrable-invariant (Các trọng dưới một phép phản xạ đơn) {lean="none: planned for Math3/A20/Ch04Weyl.lean, which is not written yet"}
 Cho $\mathfrak{h}$ tác động trên một không gian vectơ $V$, và đặt $V_\lambda = \{v : hv = \langle \lambda, h \rangle v \text{ với mọi } h\}$. Cố định $i$, và cho $E$ và $F$ là các toán tử lũy linh địa phương trên $V$ thỏa
 $$ EF - FE = \alpha_i^\vee, \qquad hE - Eh = \langle \alpha_i, h \rangle E, \qquad hF - Fh = -\langle \alpha_i, h \rangle F \qquad (h \in \mathfrak{h}) . $$
-Khi đó $\sigma = \exp(F)\exp(-E)\exp(F)$ khả nghịch, và nó đưa $V_\lambda$ lên $V_{r_i\lambda}$ với mọi $\lambda$. Nếu có $E$ và $F$ như vậy với mọi $i$ và $V = \bigoplus_\lambda V_\lambda$, thì tập các trọng bất biến dưới $W$, và $V_{w\lambda}$ và $V_\lambda$ là các không gian vectơ đẳng cấu với mọi $w \in W$.
+Khi đó $\sigma = \exp(F)\exp(-E)\exp(F)$ khả nghịch, và nó đưa $V_\lambda$ lên $V_{r_i\lambda}$ với mọi $\lambda$. Nếu có $E$ và $F$ như vậy với mọi $i$ và $V = \bigoplus_\lambda V_\lambda$, thì tập các trọng ổn định dưới $W$, và $V_{w\lambda}$ và $V_\lambda$ là các không gian vectơ đẳng cấu với mọi $w \in W$.
 :::
 
 Các không gian $V_\lambda$ có thể có chiều vô hạn. Vì vậy “các bội bằng nhau” nghĩa là có một song ánh tuyến tính $V_\lambda \to V_{w\lambda}$.
@@ -65,7 +65,7 @@ Viết $w = r_{i_1}\cdots r_{i_s}$ và đặt $\sigma = \sigma_{i_1}\cdots\sigma
 Một **nghiệm thực** là một phần tử của $\Delta^{\mathrm{re}} = W\Pi$, tập các $w(\alpha_i)$ với $w \in W$. Một **nghiệm ảo** là một nghiệm không phải là nghiệm thực. Ta viết $\Delta^{\mathrm{im}} = \Delta \setminus \Delta^{\mathrm{re}}$ và $\Delta^{\mathrm{re}}_\pm = \Delta^{\mathrm{re}} \cap \Delta_\pm$, $\Delta^{\mathrm{im}}_\pm = \Delta^{\mathrm{im}} \cap \Delta_\pm$.
 :::
 
-Theo định lý, các nghiệm thực là nghiệm. Vì $-w(\alpha_i) = wr_i(\alpha_i)$, ta có $\Delta^{\mathrm{re}} = -\Delta^{\mathrm{re}}$. Phép đối hợp Chevalley cho $\Delta = -\Delta$ (@def:kmal-kac-moody), nên $\Delta^{\mathrm{im}} = -\Delta^{\mathrm{im}}$. Cả hai tập đều bất biến dưới $W$. Với $A_1^{(1)}$, mục mở đầu đã chỉ ra $\Delta^{\mathrm{re}} = \{\pm\alpha_1 + n\delta\}$, và @cor:rirt-affine-imaginary sẽ chỉ ra rằng các $n\delta$ với $n \neq 0$ là nghiệm ảo.
+Theo định lý, các nghiệm thực là nghiệm. Vì $-w(\alpha_i) = wr_i(\alpha_i)$, ta có $\Delta^{\mathrm{re}} = -\Delta^{\mathrm{re}}$. Phép đối hợp Chevalley cho $\Delta = -\Delta$ (@def:kmal-kac-moody), nên $\Delta^{\mathrm{im}} = -\Delta^{\mathrm{im}}$. Cả hai tập đều ổn định dưới $W$. Với $A_1^{(1)}$, mục mở đầu đã chỉ ra $\Delta^{\mathrm{re}} = \{\pm\alpha_1 + n\delta\}$, và @cor:rirt-affine-imaginary sẽ chỉ ra rằng các $n\delta$ với $n \neq 0$ là nghiệm ảo.
 
 ## Một phép phản xạ và các nghiệm dương
 
@@ -84,13 +84,13 @@ Cho $\beta \in \Delta$ và $\beta \neq \pm\alpha_i$. Các số nguyên $k$ có $
 :::
 
 ::: proof
-Vì $\beta \neq \pm\alpha_i$ và không bội nào khác của $\alpha_i$ là nghiệm, $\beta$ có một hệ số $k_j \neq 0$ với $j \neq i$. Mọi $\beta + k\alpha_i$ có cùng hệ số này. Vậy các nghiệm trong số đó cùng nằm trong $\Delta_+$ hoặc cùng nằm trong $\Delta_-$, và tập các $k$ của chúng bị chặn ở một phía. Theo @thm:rirt-weyl-roots, tập này bất biến dưới $k \mapsto -\langle \beta, \alpha_i^\vee \rangle - k$, là tác động của $r_i$, nên nó bị chặn ở cả hai phía.
+Vì $\beta \neq \pm\alpha_i$ và không bội nào khác của $\alpha_i$ là nghiệm, $\beta$ có một hệ số $k_j \neq 0$ với $j \neq i$. Mọi $\beta + k\alpha_i$ có cùng hệ số này. Vậy các nghiệm trong số đó cùng nằm trong $\Delta_+$ hoặc cùng nằm trong $\Delta_-$, và tập các $k$ của chúng bị chặn ở một phía. Theo @thm:rirt-weyl-roots, tập này ổn định dưới $k \mapsto -\langle \beta, \alpha_i^\vee \rangle - k$, là tác động của $r_i$, nên nó bị chặn ở cả hai phía.
 
 Các phần tử $e_i, f_i, \alpha_i^\vee$ thỏa các hệ thức của cơ sở chuẩn của $\mathfrak{sl}_2$. Vậy $U = \bigoplus_k \mathfrak{g}_{\beta + k\alpha_i}$ là một môđun trên $\mathfrak{sl}_2$, và nó có chiều hữu hạn, vì mỗi $\mathfrak{g}_\gamma$ có chiều hữu hạn. Trên $\mathfrak{g}_{\beta + k\alpha_i}$, phần tử $\alpha_i^\vee$ tác động bằng phép nhân với $\langle \beta, \alpha_i^\vee \rangle + 2k$. Theo @prop:sltw-complete-reducibility và @thm:sltw-classification, $U$ là một tổng của các môđun đơn, và các trị riêng của $\alpha_i^\vee$ trên một môđun đơn là $m, m - 2, \dots, -m$. Một hợp của các tập như vậy, tất cả có cùng tính chẵn lẻ, là một tập $\{M, M - 2, \dots, -M\}$ không có chỗ trống. Vậy các $k$ lập thành một đoạn $-p \le k \le q$, và $p \ge 0$, $q \ge 0$ vì $k = 0$ có mặt. Hai đầu cho $\langle \beta, \alpha_i^\vee \rangle - 2p = -(\langle \beta, \alpha_i^\vee \rangle + 2q)$, nên $p - q = \langle \beta, \alpha_i^\vee \rangle$. Cuối cùng, $r_i(\beta + k\alpha_i) = \beta - (p - q + k)\alpha_i$.
 :::
 
 ::: example ex:rirt-string (Một dây có năm nghiệm)
-Lấy $(2, -4; -1, 2)$ với các chỉ số $0$ và $1$, và dây theo $\alpha_0$ qua $\beta = \alpha_1$. Ở đây $\alpha_1 - \alpha_0$ không nằm trong $Q_+$ và cũng không nằm trong $-Q_+$, nên $p = 0$, và $q = p - \langle \alpha_1, \alpha_0^\vee \rangle = -a_{01} = 4$. Dây là $\alpha_1, \alpha_1 + \alpha_0, \dots, \alpha_1 + 4\alpha_0$, và trên đó $\alpha_0^\vee$ tác động với các trị riêng $-4, -2, 0, 2, 4$. Phần tử ở giữa là $\alpha_1 + 2\alpha_0 = \delta$, được $r_0$ cố định, và $r_0$ đổi chỗ hai đầu cho nhau (@fig:rirt-string). Chương trình của Chương 2 cho chiều $1$ ở mỗi bậc trong năm bậc ấy, nên $U$ là môđun đơn có chiều $5$.
+Lấy $(2, -4; -1, 2)$ với các chỉ số $0$ và $1$, và dây $\alpha_0$ qua $\beta = \alpha_1$. Ở đây $\alpha_1 - \alpha_0$ không nằm trong $Q_+$ và cũng không nằm trong $-Q_+$, nên $p = 0$, và $q = p - \langle \alpha_1, \alpha_0^\vee \rangle = -a_{01} = 4$. Dây là $\alpha_1, \alpha_1 + \alpha_0, \dots, \alpha_1 + 4\alpha_0$, và trên đó $\alpha_0^\vee$ tác động với các trị riêng $-4, -2, 0, 2, 4$. Phần tử ở giữa là $\alpha_1 + 2\alpha_0 = \delta$, được $r_0$ cố định, và $r_0$ đổi chỗ hai đầu cho nhau (@fig:rirt-string). Chương trình của Chương 2 cho chiều $1$ ở mỗi bậc trong năm bậc ấy, nên $U$ là môđun đơn có chiều $5$.
 :::
 
 ::: figure fig:rirt-string {fig=a20-rirt-string width=0.85}

@@ -3,7 +3,7 @@ title: Lý thuyết mô hình
 slug: model-theory
 level: graduate
 year: 5
-budget: 540
+budget: 547
 prerequisites: [F2, F3, A5]
 lean_lib: F8
 chapters:
@@ -21,6 +21,6 @@ chapters:
   - 12-stability-forking
   - 13-o-minimality
 source: content/F8-model-theory/volume.yaml
-source_hash: "1f1fc48d"
+source_hash: "d13f6114"
 translator: agent
 reviewed_by: ""

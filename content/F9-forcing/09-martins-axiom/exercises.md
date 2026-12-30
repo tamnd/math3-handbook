@@ -109,5 +109,5 @@ Prove in Lean the main part of @lem:itma-branches for sequences `x : ℕ → Boo
 ## Talk about it
 
 - *Explain to a friend.* Why does Martin's axiom ask for the ccc, and why for fewer than $2^{\aleph_0}$ dense sets?
-- Under $\mathbf{V} = \mathbf{L}$ there is a Suslin line, and under MA there is none. Is one of the two axioms closer to the truth? What would count as a reason?
+- Under $\mathbf{V} = \mathbf{L}$ there is a Suslin line, and under $\mathrm{MA}(\aleph_1)$ there is none. Is one of the two axioms closer to the truth? What would count as a reason?
 - *Teach it.* Draw a binary tree with five levels on the floor. Two people walk down from the root by coin tosses. Compare how long they stay together with the numbers of Section 9.9.

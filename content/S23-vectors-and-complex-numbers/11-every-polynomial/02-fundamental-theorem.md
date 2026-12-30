@@ -53,7 +53,7 @@ Let $p$ be a polynomial with real coefficients. If $c$ is a root of $p$, then $\
 :::
 
 ::: proof
-The conjugate of a sum is the sum of the conjugates, and the conjugate of a product is the product of the conjugates (Chapter 7). A real number $a$ has $\overline{a} = a$. So
+The conjugate of a sum is the sum of the conjugates, and the conjugate of a product is the product of the conjugates (Chapter 6, @prop:cx-conj-rules). A real number $a$ has $\overline{a} = a$. So
 $$ \overline{p(c)} = \overline{a_n}\,\overline{c}^{\,n} + \dots + \overline{a_1}\,\overline{c} + \overline{a_0} = a_n\,\overline{c}^{\,n} + \dots + a_1\,\overline{c} + a_0 = p(\overline{c}). $$
 If $p(c) = 0$, then $p(\overline{c}) = \overline{0} = 0$.
 :::

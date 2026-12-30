@@ -1,0 +1,3 @@
+# The alt text of figs/G27/g27-pcpt-canonical.py in Vietnamese.
+alt:
+  g27-pcpt-canonical: "Hai hình. (a) Đồ thị của bốn hàm với bốn màu trên khoảng từ 0 đến 3. Hàm thứ nhất bằng 1 cho tới một phần ba và giảm xuống 0 tại hai phần ba. Hai hàm ở giữa tăng lên, giữ giá trị 1 rồi giảm xuống, mỗi hàm trên một khoảng có độ dài 4/3. Hàm cuối cùng tăng từ 0 tại bảy phần ba lên 1 tại tám phần ba. Tại mỗi điểm, tổng các giá trị bằng 1. (b) Một đường đi gồm ba cạnh với bốn đỉnh có màu, từ U 0 đến U 3, xếp theo hình chữ chi. Sát mỗi đỉnh có ghi một khoảng giá trị của x: 0 đến 1/3, 2/3 đến 4/3, 5/3 đến 7/3, và 8/3 đến 3, là các điểm mà ánh xạ đưa tới đỉnh đó."

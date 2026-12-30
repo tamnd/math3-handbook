@@ -1,7 +1,7 @@
 ---
 title: Đi tiếp từ đây
 source: content/P3-probability-theory/13-brownian-motion/08-brown-next.md
-source_hash: "5acebde1"
+source_hash: "b9c232af"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ reviewed_by: ""
 
 ::: proposition prop:brown-donsker (Nguyên lý bất biến Donsker)
 Cho $\xi_1, \xi_2, \ldots$ độc lập cùng phân phối với trung bình $0$ và phương sai $1$. Khi đó các phân phối của $\widetilde{W}_n$ trên $C[0, 1]$ hội tụ yếu tới độ đo Wiener trên $C[0, 1]$.
+:::
+
+::: lean prop:brown-donsker
 :::
 
 Ta phát biểu kết quả này mà không chứng minh [@donsker1951; @billingsley1999, Theorem 8.2]. Chứng minh bổ sung tính chặt vào @prop:brown-walk-fdd: các quỹ đạo của $\widetilde{W}_n$ không được dao động quá nhiều, đều theo $n$. Định lý Prokhorov (@thm:wconv-prokhorov) khi đó cho giới hạn. P4 chứng minh kết quả này.

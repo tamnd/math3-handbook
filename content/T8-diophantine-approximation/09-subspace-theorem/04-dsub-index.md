@@ -19,9 +19,9 @@ The index does not depend on the $w_h$: replacing $w_h$ by $aw_h + s'_h$ with $a
 
 We write $P$ in the forms. The products $\prod_h\prod_iL_i(X_h)^{j_{hi}}$ with $\sum_ij_{hi} = r_h$ are a basis of the multihomogeneous polynomials of degree $r$, so
 $$ P = \sum_Ja_J\prod_{h=1}^m\prod_{i=1}^nL_i(X_h)^{j_{hi}} , \qquad J = (j_{hi}) . $$ {#eq:dsub-in-forms}
-Let $Q_1, \dots, Q_m \geq 1$, $E_h = r_h\log Q_h$, $\Lambda = \min_hE_h$, and assume $\beta_h = E_h/\Lambda \leq \rho$ for all $h$. Let $\beta = \sum\beta_h$, so $\beta \geq m$, and
+Let $Q_1, \dots, Q_m > 1$, $E_h = r_h\log Q_h$, $\Lambda = \min_hE_h$, and assume $\beta_h = E_h/\Lambda \leq \rho$ for all $h$. Let $\beta = \sum\beta_h$, so $\beta \geq m$, and
 $$ T_i(J) = \sum_{h=1}^m\beta_h\Bigl(\frac{j_{hi}}{r_h} - \frac1n\Bigr) . $$
-If $\lvert L_i(x_h)\rvert \leq Q_h^{c_i}$ for all $h$ and $i$, then the term of $J$ at $(x_1, \dots, x_m)$ is at most $\prod_hQ_h^{\sum_ic_ij_{hi}} = \exp(\Lambda\sum_ic_iT_i(J))$, since $\sum_ic_i = 0$. Few $J$ have a large $\lvert T_i(J)\rvert$, and Chebyshev's inequality is enough to show it.
+If $\lvert L_i(x_h)\rvert \leq Q_h^{c_i}$ for all $h$ and $i$, then the product of the forms in the term of $J$ at $(x_1, \dots, x_m)$ is in absolute value at most $\prod_hQ_h^{\sum_ic_ij_{hi}} = \exp(\Lambda\sum_ic_iT_i(J))$, since $\sum_ic_i = 0$. Few $J$ have a large $\lvert T_i(J)\rvert$, and Chebyshev's inequality is enough to show it.
 
 Take $J$ at random, uniform over all $J$, so that the blocks are independent. For fixed $i$ the mean of $j_{hi}$ is $r_h/n$ by symmetry, so $Y_h = \beta_h(j_{hi}/r_h - \frac1n)$ has the mean $0$. Its values lie in an interval of length $\beta_h$, at most $\beta_h/2$ from the middle, so its variance is at most $\beta_h^2/4$. Since $T_i = \sum_hY_h$, the variance of $T_i$ is at most $\frac14\sum\beta_h^2 \leq \frac14\rho\beta$. With $\beta \geq m$ we get for each form $L_i$
 $$ \operatorname{P}(\lvert T_i(J)\rvert > \varepsilon\beta) \leq \frac{\rho\beta}{4\varepsilon^2\beta^2} \leq \frac\rho{4\varepsilon^2m} . $$ {#eq:dsub-count}
@@ -51,13 +51,13 @@ Let $\varepsilon = \delta/(4n)$, let $P$ be as in @prop:dsub-polynomial, and $\t
 :::
 
 ::: proof
-For each $h$ choose a standard basis vector $w_h \notin S_h$. Put $X_h = \sum_ky_{hk}v_{hk} + t_hw_h$ in @eq:dsub-expansion. The result $G(y, t)$ has integer coefficients, and the coefficient of $t^j$ is $F_j$ in the coordinates $y$. We show that every coefficient of $G$ at $t^j$ with weight below $\theta$ is less than $1$, so it is $0$.
+For each $h$ choose a standard basis vector $w_h \notin S_h$. Put $X_h = \sum_ky_{hk}v_{hk} + t_hw_h$ in @eq:dsub-expansion. The result $G(y, t)$ has integer coefficients, and the coefficient of $t^j$ is $F_j$ in the coordinates $y$. We show that every coefficient of $G$ at $t^j$ with weight below $\theta$ is less than $1$ in absolute value, so it is $0$.
 
-Write $L_i(X_h) = Q_h^{c_i}(\sum_ky_{hk}u_{hik} + t_hz_{hi})$. Then $\lvert u_{hik}\rvert \leq Q_h^{-\delta}$ by the choice of the $v_{hk}$, and $\lvert z_{hi}\rvert \leq A'Q_h$ with a constant $A'$, since $\lvert c_i\rvert \leq 1$. Expand the term of $J$ in @eq:dsub-in-forms. Its coefficient at $y^\mu t^j$ is at most
+Write $L_i(X_h) = Q_h^{c_i}(\sum_ky_{hk}u_{hik} + t_hz_{hi})$. Then $\lvert u_{hik}\rvert \leq Q_h^{-\delta}$ by the choice of the $v_{hk}$, and $\lvert z_{hi}\rvert \leq A'Q_h$ with a constant $A'$, since $\lvert c_i\rvert \leq 1$. Expand the product of the forms in the term of $J$ in @eq:dsub-in-forms. Its coefficient at $y^\mu t^j$ is in absolute value at most
 $$ (nA')^{\sum r_h}\exp\Bigl(\Lambda\sum_ic_iT_i(J)\Bigr)\prod_hQ_h^{-\delta r_h}\prod_hQ_h^{2j_h} . $$
 The three factors after the first are at most $e^{\Lambda n\varepsilon\beta}$, $e^{-\Lambda\delta\beta}$ and $e^{2\Lambda\rho\theta}$, because $a_J \neq 0$ only for good $J$, $\sum_hE_h = \Lambda\beta$, and $\sum_hj_hE_h/r_h \leq \rho\Lambda\sum j_h/r_h < \rho\Lambda\theta$. Here $n\varepsilon\beta = \frac{\delta\beta}4$ and $2\rho\theta = \frac{\delta m}4 \leq \frac{\delta\beta}4$. So the product is at most $e^{-\Lambda\delta\beta/2} = \prod_hQ_h^{-\delta r_h/2}$.
 
-There are $N \leq 2^{n\sum r_h}$ terms, and $\lvert a_J\rvert \leq C^{\sum r_h}$. So the coefficient of $G$ is at most $(2^nCnA')^{\sum r_h}\,Q_1^{-\delta\sum r_h/2}$. This is less than $1$ for $Q_1 > C' = (2^nCnA')^{2/\delta}$.
+There are $N \leq 2^{n\sum r_h}$ terms, and $\lvert a_J\rvert \leq C^{\sum r_h}$. So the coefficient of $G$ is in absolute value at most $(2^nCnA')^{\sum r_h}\,Q_1^{-\delta\sum r_h/2}$. This bound is less than $1$ for $Q_1 > C' = (2^nCnA')^{2/\delta}$.
 :::
 
 ::: check chk:dsub-index

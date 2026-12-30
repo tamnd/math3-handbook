@@ -2,7 +2,7 @@
 title: Groups in other languages
 ---
 
-People all over the world write numbers with the same ten digits. But some languages read big numbers in groups of three digits, as English does, and some read them in groups of four.
+Most people in the world write numbers with the ten digits 0 to 9. But some languages read big numbers in groups of three digits, as English does, and some read them in groups of four.
 
 ## Vietnamese: groups of three, with a point
 

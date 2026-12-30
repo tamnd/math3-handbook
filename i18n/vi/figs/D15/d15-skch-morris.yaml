@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-skch-morris.py in Vietnamese.
+alt:
+  d15-skch-morris: "Hai đồ thị cạnh nhau. Bên trái: biểu đồ cột của xác suất để X_8 = x với x từ 0 đến 8, với trục đứng từ 0 đến 0.6. Cột tại 1 rất thấp, cột tại 2 khoảng 0.25, cột tại 3 cao nhất, trên 0.5 một chút, cột tại 4 khoảng 0.2, cột tại 5 nhỏ, và không thấy gì tại 0, 6, 7 và 8. Bên phải: theo n từ 1 đến 30, một đường thẳng đi lên từ 1 đến 30, bên trong một dải được tô màu, dải này rộng dần tới khoảng từ 9 đến 51 tại n = 30."

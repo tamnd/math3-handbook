@@ -1,7 +1,7 @@
 ---
 title: "Nhiệt trong một thanh, và thời gian lớn"
 source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/08-lopc-heat.md
-source_hash: "893a2795"
+source_hash: "b354bdf1"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một thanh dài có nhiệt độ 0. Tại thời điểm 0, đầu $x = 0$ c�
 $$ u_t = u_{xx} \quad (x > 0 , \ t > 0) , \qquad u(x, 0) = 0 , \qquad u(0, t) = 1 . $$ {#eq:lopc-heat-problem}
 Ta lấy biến đổi theo $t$ và chưa hỏi việc này có được phép không. Với $U(x, s) = \mathcal{L}\{u(x, \cdot)\}(s)$, phương trình trở thành $s U = U_{xx}$, và điều kiện ở đầu thanh trở thành $U(0, s) = \frac1s$. Nghiệm vẫn bị chặn khi $x$ lớn là $U = \frac1s e^{-x\sqrt s}$. Hàm nào có biến đổi này? Câu trả lời chứa hàm sai số bù (@def:gmfn-erf).
 
-::: proposition prop:lopc-heat (Hai biến đổi từ phương trình nhiệt) {lean="none: Mathlib không có biến đổi nào của hàm sai số bù"}
+::: proposition prop:lopc-heat (Hai biến đổi từ phương trình nhiệt)
 Cho $x > 0$, và cho $\sqrt s$ là căn chính. Với $\operatorname{Re} s > 0$,
 $$ \int_0^\infty e^{-st} \, \frac{x}{2\sqrt\pi \, t^{3/2}} \, e^{-x^2/(4t)} \, dt = e^{-x\sqrt s} , \qquad \int_0^\infty e^{-st} \operatorname{erfc}\Big( \frac{x}{2\sqrt t} \Big) \, dt = \frac{e^{-x\sqrt s}}{s} . $$ {#eq:lopc-heat}
 :::
@@ -30,6 +30,9 @@ Hàm $h$ khả tích trên $(0, \infty)$, với tích phân bằng 1. Vậy bi�
 *Công thức thứ hai.* Cùng phép thế ấy trên $(0, t]$ cho
 $$ \int_0^t h(w) \, dw = \frac{2}{\sqrt\pi} \int_{x/(2\sqrt t)}^\infty e^{-v^2} \, dv = \operatorname{erfc}\Big( \frac{x}{2\sqrt t} \Big) . $$ {#eq:lopc-heat-primitive}
 Theo quy tắc cho nguyên hàm, biến đổi của hàm này là $\frac1s e^{-x\sqrt s}$.
+:::
+
+::: lean prop:lopc-heat
 :::
 
 ::: example ex:lopc-heat (Nhiệt độ)

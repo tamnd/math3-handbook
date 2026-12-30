@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-dimr-k.py in Vietnamese.
+alt:
+  d15-dimr-k: "Đồ thị của số hàng k theo số điểm n, với n từ 10 mũ 2 đến 10 mũ 9 trên thang lôgarit và k từ 0 đến 18000. Ba đường thẳng đi lên từ bên trái. Đường của epsilon 0.1 dốc nhất và kết thúc gần 17800. Đường của 0.2 kết thúc gần 4800, và đường của 0.5 luôn ở dưới 1000. Các chấm đánh dấu các giá trị tại n bằng 10 mũ 3 và 10 mũ 6."

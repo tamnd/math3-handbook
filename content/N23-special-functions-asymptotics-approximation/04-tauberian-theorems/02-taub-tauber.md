@@ -12,12 +12,15 @@ To see this, let $x = 1 - \frac1N$ and write
 $$ s_N - f(x) = \sum_{n=1}^{N} a_n (1 - x^n) - \sum_{n > N} a_n x^n . $$
 In the first sum $0 \le 1 - x^n \le n (1 - x) = \frac nN$. In the second sum let $S$ be the supremum in @eq:taub-difference, and suppose that it is finite. Then $|a_n| \le \frac Sn \le \frac SN$ for $n > N$, so the sum is at most $\frac SN \sum_{n \ge 0} x^n = \frac{S}{N (1 - x)} = S$.
 
-::: theorem thm:taub-tauber-first (Tauber's first theorem) {lean="none: Mathlib has Abel's theorem on power series and no converse of it"}
+::: theorem thm:taub-tauber-first (Tauber's first theorem)
 Let $a_0, a_1, \dots$ be complex numbers such that $f(x) = \sum_{n \ge 0} a_n x^n$ converges for $0 \le x < 1$ and $f(x) \to s$ as $x \to 1-$. If $n a_n \to 0$ as $n \to \infty$, then $\sum_{n \ge 0} a_n$ converges and its sum is $s$.
 :::
 
 ::: proof
 Let $N \to \infty$ in @eq:taub-difference. The supremum tends to 0, because $n |a_n| \to 0$. The first term is the arithmetic mean of the first $N$ numbers of the sequence $n |a_n|$, and the means of a sequence with the limit 0 tend to 0. So $s_N - f(1 - \frac1N) \to 0$, and $f(1 - \frac1N) \to s$.
+:::
+
+::: lean thm:taub-tauber-first
 :::
 
 The same inequality gives another fact, which we need in @sec:taub-littlewood. If $n |a_n| \le C$ for all $n \ge 1$, then
@@ -28,7 +31,7 @@ So bounded Abel means give bounded partial sums, even when nothing converges.
 
 The condition $n a_n \to 0$ is strong. The proof uses the arithmetic mean of the numbers $n a_n$, and it turns out that this mean is what matters. Tauber himself found the exact condition.
 
-::: theorem thm:taub-tauber-second (Tauber's second theorem) {lean="none: Mathlib has Abel's theorem on power series and no converse of it"}
+::: theorem thm:taub-tauber-second (Tauber's second theorem)
 Let $a_0, a_1, \dots$ be complex numbers such that $f(x) = \sum_{n \ge 0} a_n x^n$ converges for $0 \le x < 1$ and $f(x) \to s$ as $x \to 1-$. Then $\sum_{n \ge 0} a_n = s$ if and only if
 $$ \frac1n \sum_{k=1}^{n} k a_k \to 0 \qquad (n \to \infty) . $$ {#eq:taub-tauber-mean}
 :::
@@ -46,6 +49,9 @@ $$ f(x) - a_0 = \sum_{k=1}^{\infty} \frac{w_k}{k (k + 1)} \, x^k + (1 - x) \sum_
 *The condition is necessary.* Let $s_n \to s$. Then
 $$ \frac{w_n}{n} = \frac1n \sum_{k=1}^{n} k (s_k - s_{k-1}) = s_n - \frac1n \sum_{k=0}^{n-1} s_k , $$
 and both parts on the right tend to $s$.
+:::
+
+::: lean thm:taub-tauber-second
 :::
 
 ::: example ex:taub-powers-of-two (Terms at the powers of 2)
@@ -66,9 +72,12 @@ Now take the signs $a_n = \frac{(-1)^k}{k}$ at $n = 2^k$. The series converges t
 
 The condition of the second theorem is exact, but it is hard to check: we must know all the sums $\sum_{k \le n} k a_k$. We want a condition that we can read from the size of single terms. It is best to state it for functions. The variable is $u = \ln t$, as in @sec:taub-opening.
 
-::: definition def:taub-slowly-decreasing (Slowly decreasing function) {lean="none: Mathlib has no slowly decreasing functions"}
+::: definition def:taub-slowly-decreasing (Slowly decreasing function)
 A function $h \colon \mathbb{R} \to \mathbb{R}$ is a **slowly decreasing function** at $+\infty$ if for each $\varepsilon > 0$ there are $\delta > 0$ and $X$ such that
 $$ h(y) - h(x) \ge -\varepsilon \qquad \text{whenever } X \le x \le y \le x + \delta . $$
+:::
+
+::: lean def:taub-slowly-decreasing
 :::
 
 The inequality has only one side. The function may jump upward by any amount, and it may not fall by more than $\varepsilon$ in a time $\delta$. Each nondecreasing function is slowly decreasing, and so is each function that is uniformly continuous on some $[X, \infty)$. @fig:taub-slowly shows a function that has infinitely many jumps and no limit.

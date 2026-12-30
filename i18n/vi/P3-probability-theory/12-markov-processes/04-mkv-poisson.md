@@ -1,7 +1,7 @@
 ---
 title: Quá trình Poisson
 source: content/P3-probability-theory/12-markov-processes/04-mkv-poisson.md
-source_hash: "4a003caa"
+source_hash: "d71dcddb"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,14 @@ Cho $\lambda > 0$. Một **quá trình Poisson** cường độ $\lambda$ là m�
 3. $N_t - N_s \sim \operatorname{Poisson}(\lambda (t - s))$ với $s < t$.
 :::
 
+::: lean def:mkv-poisson-process
+:::
+
 Các phân phối hữu hạn chiều được xác định bởi phần 2 và 3, nên mọi quá trình Poisson cường độ $\lambda$ có cùng một phân phối trên các quỹ đạo. Cách xây dựng chính là cách của quầy hàng. Cho $G_1, G_2, \ldots$ độc lập với phân phối $\operatorname{Exp}(\lambda)$, cho $T_n = G_1 + \cdots + G_n$ là các thời điểm đến, với $T_0 = 0$, và đặt
 $$ N_t = \#\{n \ge 1 : T_n \le t\} . $$ {#eq:mkv-gaps}
 Theo luật mạnh, $T_n / n \to 1 / \lambda$, nên hầu chắc chắn $T_n \to \infty$ và $N_t$ hữu hạn với mỗi $t$. Phần 1 đúng trên biến cố này.
 
-::: theorem thm:mkv-poisson-increments (Các số đếm có phân phối Poisson)
+::: theorem thm:mkv-poisson-increments (Các số đếm có phân phối Poisson) {lean="none: chứng minh cần luật đồng thời của các thời điểm đến của quá trình dựng từ các khoảng mũ độc lập, mà thư viện này chưa tính"}
 Quá trình @eq:mkv-gaps là một quá trình Poisson cường độ $\lambda$. Hơn nữa, với mỗi $t \ge 0$, quá trình dịch $N_{t+u} - N_t$, $u \ge 0$, là một quá trình Poisson cường độ $\lambda$ độc lập với $\mathcal{F}_t = \sigma(N_s : s \le t)$.
 :::
 
@@ -36,13 +39,13 @@ Mật độ @eq:mkv-poisson-density là một tích. Vậy khi biết $N_t = n$,
 
 Chứng minh còn cho nhiều hơn các số đếm. Trên $\{N_t = n\}$, mật độ của $(T_1, \ldots, T_n)$, sau khi lấy tích phân theo $R$, là $\lambda^n e^{-\lambda t}$ trên đơn hình, một hằng số. Chia cho $\mathbb{P}(N_t = n)$.
 
-::: proposition prop:mkv-order-statistics (Các thời điểm đến khi biết số đếm)
+::: proposition prop:mkv-order-statistics (Các thời điểm đến khi biết số đếm) {lean="none: chứng minh cần mật độ đồng thời của các thời điểm đến, mà thư viện này chưa tính"}
 Khi biết $N_t = n$, các thời điểm đến $(T_1, \ldots, T_n)$ có mật độ $n! / t^n$ trên $\{0 < t_1 < \cdots < t_n < t\}$. Đây là phân phối của $n$ điểm đều độc lập trên $[0, t]$, xếp theo thứ tự tăng dần.
 :::
 
 Thứ tự của $n$ điểm đều độc lập là đều trên $n!$ thứ tự, và vectơ đã sắp xếp có mật độ $n! / t^n$ trên đơn hình. Vậy cách thứ hai để xây dựng quá trình trên $[0, t]$ là rút $N_t \sim \operatorname{Poisson}(\lambda t)$, rồi rút $N_t$ điểm đều, và sắp xếp chúng. Mã Go xây dựng quá trình theo cả hai cách.
 
-::: algorithm alg:mkv-poisson (Quá trình Poisson bằng các khoảng cách và bằng thống kê thứ tự)
+::: algorithm alg:mkv-poisson (Quá trình Poisson bằng các khoảng cách và bằng thống kê thứ tự) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/markov/markov.go region=poisson
 // PoissonByGaps returns the arrival times in [0, T] of a Poisson process of
 // rate lambda, built from independent exponential gaps.

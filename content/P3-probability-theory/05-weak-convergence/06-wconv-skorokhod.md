@@ -38,10 +38,16 @@ Upper bound. Let $u < v < 1$, and choose a continuity point $y$ of $F$ with $F^{
 The function $F^{-1}$ is nondecreasing, so it has at most countably many points of discontinuity. A countable set has the length $0$, so $X_n \to X$ almost surely.
 :::
 
+::: lean prop:wconv-skorokhod-real
+:::
+
 On a general space there is no quantile function, but the result still holds. This is **Skorokhod's representation theorem**.
 
 ::: theorem thm:wconv-skorokhod (Skorokhod's representation theorem)
 Let $S$ be a Polish space, and let $\mu_n \Rightarrow \mu$ be laws on $S$. There are a probability space and random elements $X_n$ and $X$ of $S$ on it, such that $X_n$ has the law $\mu_n$, $X$ has the law $\mu$, and $X_n \to X$ almost surely.
+:::
+
+::: lean thm:wconv-skorokhod
 :::
 
 We do not prove the general case here. The proof splits $S$ into small sets that are continuity sets of $\mu$, and uses one uniform variable to choose the sets for all $n$ at once, as the quantile transform does on the line. Billingsley gives it in Section 6 of the second edition of his book [@billingsley1999]. On the line, @prop:wconv-skorokhod-real is all that we need.
@@ -63,6 +69,9 @@ Let $X_n \Rightarrow X$ be random variables, perhaps on different spaces, and le
 
 ::: proof
 Take $Y_n \to Y$ almost surely as in @prop:wconv-skorokhod-real. The family $(Y_n)$ is uniformly integrable, and almost sure convergence implies convergence in probability. By Vitali's theorem (@thm:pexp-vitali), $Y$ is integrable and $\mathbb{E}[Y_n] \to \mathbb{E}[Y]$. The means depend only on the laws, so $\mathbb{E}[X_n] \to \mathbb{E}[X]$.
+:::
+
+::: lean prop:wconv-ui-means
 :::
 
 ::: example ex:wconv-mean-abs (The mean absolute value of a standardized count)

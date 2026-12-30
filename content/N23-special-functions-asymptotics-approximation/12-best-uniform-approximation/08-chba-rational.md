@@ -6,8 +6,11 @@ title: Rational functions
 
 A quotient of two polynomials costs about as much as a polynomial with the same number of coefficients. For smooth functions it often gains only a little. Near a corner or a pole it gains much more.
 
-::: definition def:chba-type (Type) {lean="none: Mathlib has the field of rational functions as RatFunc, but no type in this sense; the definition comes with the Lean file of the volume"}
+::: definition def:chba-type (Type)
 Let $m, n \ge 0$. A rational function $r$ has the **type of a rational function** $(m, n)$ if $r = \frac pq$ with real polynomials $p$ of degree at most $m$ and $q \ne 0$ of degree at most $n$. The numerator comes first.
+:::
+
+::: lean def:chba-type
 :::
 
 A function of the type $(m, n)$ also has each type $(m', n')$ with $m' \ge m$ and $n' \ge n$. Let $r = \frac pq \ne 0$ in lowest terms, that is, $p$ and $q$ have no common factor of positive degree. The *defect* of $r$ in the type $(m, n)$ is $\min(m - \deg p, \; n - \deg q)$. The defect of $r = 0$ is $n$.
@@ -22,11 +25,14 @@ The function $f = |x|$ has the best polynomial $x^2 + \frac18$ of degree 2, with
 
 For polynomials the error $E_n(|x|)$ falls like $\frac1n$ and not faster, see Section 13.9. Newman showed in 1964 that rational functions do much better [@newman1964]. The idea is to choose a function that is equal to $|x|$ at 0 and at points $\pm \xi^k$ that accumulate at 0 like a geometric sequence.
 
-::: theorem thm:chba-newman (Newman) {lean="none: Mathlib has no theorem on rational approximation; the proof comes with the Lean file of the volume"}
+::: theorem thm:chba-newman (Newman)
 Let $n \ge 5$, $\xi = e^{-1/\sqrt n}$, and
 $$ p(x) = \prod_{k=1}^{n-1} (x + \xi^k) , \qquad r(x) = x \, \frac{p(x) - p(-x)}{p(x) + p(-x)} . $$ {#eq:chba-newman}
 Then $r$ is a rational function of the type $(n, n)$ without a pole on $\mathbb{R}$, and
 $$ \big| \, |x| - r(x) \, \big| \le 3 \, e^{-\sqrt n} \qquad (-1 \le x \le 1) . $$
+:::
+
+::: lean thm:chba-newman
 :::
 
 This is **Newman's theorem on rational approximation**.

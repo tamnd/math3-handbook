@@ -20,7 +20,7 @@ The Tits cone of $A$ is $X = \{h \in \mathfrak{h}_{\mathbb{R}} : \langle \delta,
 :::
 
 ::: proof
-@eq:rirt-affine-tits gives one inclusion, and $K \in C$. Let $\langle \delta, h \rangle > 0$ and $\gamma \in F$. If $\gamma + n\delta \in M^{\mathrm{re}}(h)$, then $\gamma + n\delta \in Q_+$, so $n \ge -\gamma_i/a_i$ for each $i$, and $\langle \gamma, h \rangle + n\langle \delta, h \rangle < 0$ bounds $n$ from above. So $M^{\mathrm{re}}(h)$ is finite, and $h \in X$ by @prop:rirt-tits.
+@eq:rirt-affine-tits gives one inclusion, and $\mathbb{R}K \subseteq C$. Let $\langle \delta, h \rangle > 0$ and $\gamma \in F$. If $\gamma + n\delta \in M^{\mathrm{re}}(h)$, then $\gamma + n\delta \in Q_+$, so $n \ge -\gamma_i/a_i$ for each $i$, and $\langle \gamma, h \rangle + n\langle \delta, h \rangle < 0$ bounds $n$ from above. So $M^{\mathrm{re}}(h)$ is finite, and $h \in X$ by @prop:rirt-tits.
 :::
 
 ## The untwisted case

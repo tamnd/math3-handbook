@@ -8,9 +8,9 @@ The opening of the chapter gave a pattern: 1, 2, 4, 8, 16. Each number is twice 
 Six points on a circle. (a) Points in general position give 31 regions. (b) At the corners of a regular hexagon, three lines meet at the centre, and there are only 30 regions.
 :::
 
-In panel (a) no three lines pass through one point, and there are 31 regions. In panel (b) the three long lines pass through the centre, and one small region in the middle has gone: 30 regions. Neither drawing gives 32. With 7 points in general position there are 57 regions, far from 64. @exr:prf-regions-formula finds the true rule.
+In panel (a) no three lines pass through one point inside the circle, and there are 31 regions. In panel (b) the three long lines pass through the centre, and one small region in the middle has gone: 30 regions. Neither drawing gives 32. With 7 points in general position there are 57 regions, far from 64. @exr:prf-regions-formula finds the true rule.
 
-This example teaches two things. First, a pattern that holds for five cases can fail in the sixth. Second, a drawing can show a special case without our knowing it. The hexagon of panel (b) looks like a nice choice, and it is the one choice that gives a different answer.
+This example teaches two things. First, a pattern that holds for five cases can fail in the sixth. Second, a drawing can show a special case without our knowing it. The hexagon of panel (b) looks like a nice choice, but it is a special one: three of its lines meet in one point inside the circle, and this changes the answer.
 
 ::: example ex:prf-euler-primes (A pattern of 40 cases that fails)
 Compute $n^2 + n + 41$ for $n = 0, 1, 2, 3, \dots$ The values are 41, 43, 47, 53, 61, 71, and so on. Each of them is a prime number, and this goes on up to $n = 39$, where the value is 1601, again a prime. Forty cases in a row agree. But for $n = 40$,
@@ -45,7 +45,7 @@ Some theorems of this book, such as the angle sum of a triangle, you already bel
 :::
 
 ::: check chk:prf-why
-1. Draw 5 points on a circle, with no three of the lines through one point, and count the regions. Do you get 16?
+1. Draw 5 points on a circle, with no three of the lines through one point inside the circle, and count the regions. Do you get 16?
 2. Compute $n^2 + n + 41$ for $n = 41$. Is it a prime?
 3. Is "I measured it" a reason in a proof? Is "it is the definition of a midpoint"?
 :::

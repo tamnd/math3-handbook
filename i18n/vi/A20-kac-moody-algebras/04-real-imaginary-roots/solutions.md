@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A20-kac-moody-algebras/04-real-imaginary-roots/solutions.md
-source_hash: "7d887751"
+source_hash: "8c54867d"
 translator: agent
 reviewed_by: ""
 ---
@@ -117,7 +117,7 @@ Theo @thm:rirt-imaginary, $\alpha = \pm w\gamma$ với $w \in W$ và $\gamma \in
 ::: solution exr:rirt-hyperbolic-general
 Viết $(\alpha_i \mid \alpha_j) = b_{ij}$ với $A = DB$. Với một tập con thực sự $T$ của tập chỉ số, mỗi khối không phân tích được của $A_T = D_TB_T$ thuộc kiểu hữu hạn hoặc kiểu afin, nên $B_T$ nửa xác định dương theo @thm:gcmx-form. Một khối kiểu hữu hạn không có vectơ đẳng hướng khác không, và trong một khối kiểu afin các vectơ đẳng hướng chỉ là các bội của $\delta$ của khối ấy.
 
-*Bước 1. Hai khối afin.* Không có hai tập rời nhau $T_1$, $T_2$ nào mà các khối của chúng thuộc kiểu afin và không có cạnh nào giữa chúng. Nếu có, thì $T_1 \cup T_2$ không phải là tập mọi chỉ số, vì $A$ không phân tích được, nên có một $k \notin T_1$ được nối với $T_1$, và $k \notin T_2$. Khi đó $T_1 \cup \{k\}$ là một tập con thực sự không phân tích được chứa tập afin $T_1$. Theo @cor:gcmx-contains và @prop:gcmx-affine-submatrix, nó thuộc kiểu bất định, trái với định nghĩa của hyperbolic.
+*Bước 1. Hai khối afin.* Không có hai tập rời nhau $T_1$, $T_2$ nào mà các khối của chúng thuộc kiểu afin và không có cạnh nào giữa chúng. Nếu có, thì $T_1 \cup T_2$ không phải là tập mọi chỉ số, vì $A$ không phân tích được, nên có một $k \notin T_1$ được nối với $T_1$, và $k \notin T_2$. Khi đó $T_1 \cup \{k\}$ là một tập con thực sự không phân tích được chứa tập afin $T_1$. Theo @cor:gcmx-contains và @prop:gcmx-affine-submatrix, nó thuộc kiểu bất định, trái với định nghĩa của ma trận hyperbolic.
 
 *Bước 2. $(\alpha \mid \alpha) \le 0$ và $\alpha \neq 0$ cho $\alpha \in Q_+$ hoặc $\alpha \in -Q_+$.* Giả sử ngược lại, và viết $\alpha = \alpha_+ - \alpha_-$ với $\alpha_\pm \in Q_+$ có các giá rời nhau, cả hai khác không. Các giá này là các tập con thực sự, nên $(\alpha_\pm \mid \alpha_\pm) \ge 0$, và $(\alpha_+ \mid \alpha_-) \le 0$. Vậy $0 \ge (\alpha \mid \alpha) \ge (\alpha_+ \mid \alpha_+) + (\alpha_- \mid \alpha_-) \ge 0$. Khi đó $(\alpha_+ \mid \alpha_-) = 0$, nên không có cạnh nào giữa hai giá, và mỗi khối của mỗi giá thuộc kiểu afin. Điều này mâu thuẫn với Bước 1.
 

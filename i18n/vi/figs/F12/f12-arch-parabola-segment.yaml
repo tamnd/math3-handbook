@@ -1,0 +1,8 @@
+# The labels of figs/F12/f12-arch-parabola-segment.py in Vietnamese.
+'$Q$': '$Q$'
+'$q$': '$q$'
+'$P$': '$P$'
+'$R$': '$R$'
+'$r$': '$r$'
+alt:
+  f12-arch-parabola-segment: "Parabol y bằng x bình phương và dây cung từ Q tại (-1, 1) tới q tại (1, 1). Tam giác lớn QPq, với P ở đỉnh, được tô màu. Mỗi phần trong hai phần còn lại của mảnh chứa một tam giác nhỏ hơn, với đỉnh thứ ba tại x = -1/2 và x = 1/2, được tô bằng một màu thứ hai."

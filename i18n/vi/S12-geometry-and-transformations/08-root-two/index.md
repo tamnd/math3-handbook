@@ -1,7 +1,7 @@
 ---
 title: '$\sqrt{2}$ có phải là một phân số không?'
 source: content/S12-geometry-and-transformations/08-root-two/index.md
-source_hash: "8c4dd670"
+source_hash: "888227ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Một viên gạch hình vuông có cạnh 1 m và đường chéo của nó. Đ
 Trong chương này, bạn thấy rằng độ dài đường chéo là $\sqrt{2}$ mét. Sau đó bạn tìm một phân số bằng $\sqrt{2}$, và bạn tìm được những phân số rất gần, nhưng không có phân số nào đúng bằng. Một cuộc tìm kiếm không thể chỉ ra rằng không có phân số nào đúng, nên tiếp theo bạn đọc một chứng minh. Chứng minh cho thấy không có cây thước nào, dù vạch chia mịn đến đâu, có một vạch tại $\sqrt{2}$. Cuối chương, bạn đặt các số như vậy lên trục số, và bạn gặp các số thực.
 
 ::: note {for=teachers}
-Chương này chứng minh rằng $\sqrt{2}$ không phải là một phân số. Đây là chứng minh phản chứng đầu tiên mà phần lớn người học đọc, nên chương phát biểu phương pháp bằng lời trước khi dùng nó. Chứng minh chỉ dùng số chẵn, số lẻ và phân số tối giản. Một chứng minh thứ hai bằng các hình vuông, và một chứng minh thứ ba bằng các thừa số nguyên tố, cho thấy cùng sự kiện từ những phía khác. Chứng minh thứ ba cho kết quả tổng quát: với một số tự nhiên $n$, căn $\sqrt{n}$ hoặc là một số tự nhiên hoặc là số vô tỉ. Người học thường nghĩ rằng một số có nhiều chữ số thập phân trên máy tính là số vô tỉ, hoặc mọi số vô tỉ đều là một căn. Mục cuối trả lời cả hai lỗi này. Kodaira [@kodaira1992b] trình bày số vô tỉ ở lớp 9 của chương trình Nhật Bản.
+Chương này chứng minh rằng $\sqrt{2}$ không phải là một phân số. Đây là một trong những chứng minh phản chứng đầu tiên mà phần lớn người học đọc, nên chương phát biểu phương pháp bằng lời trước khi dùng nó. Chứng minh chỉ dùng số chẵn, số lẻ và phân số tối giản. Một chứng minh thứ hai bằng các hình vuông, và một chứng minh thứ ba bằng các thừa số nguyên tố, cho thấy cùng sự kiện từ những phía khác. Chứng minh thứ ba cho kết quả tổng quát: với một số tự nhiên $n$, căn $\sqrt{n}$ hoặc là một số tự nhiên hoặc là số vô tỉ. Người học thường nghĩ rằng một số có nhiều chữ số thập phân trên máy tính là số vô tỉ, hoặc mọi số vô tỉ đều là một căn. Mục cuối trả lời cả hai lỗi này. Kodaira [@kodaira1992b] trình bày số vô tỉ ở lớp 9 của chương trình Nhật Bản.
 :::
 
 ## Mục tiêu

@@ -1,7 +1,7 @@
 ---
 title: Định lý cơ bản của đại số
 source: content/S23-vectors-and-complex-numbers/11-every-polynomial/02-fundamental-theorem.md
-source_hash: "0fc29895"
+source_hash: "c3ebe480"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Cho $p$ là một đa thức với hệ số thực. Nếu $c$ là một nghiệ
 :::
 
 ::: proof
-Liên hợp của một tổng bằng tổng các liên hợp, và liên hợp của một tích bằng tích các liên hợp (Chương 7). Một số thực $a$ có $\overline{a} = a$. Vậy
+Liên hợp của một tổng bằng tổng các liên hợp, và liên hợp của một tích bằng tích các liên hợp (Chương 6, @prop:cx-conj-rules). Một số thực $a$ có $\overline{a} = a$. Vậy
 $$ \overline{p(c)} = \overline{a_n}\,\overline{c}^{\,n} + \dots + \overline{a_1}\,\overline{c} + \overline{a_0} = a_n\,\overline{c}^{\,n} + \dots + a_1\,\overline{c} + a_0 = p(\overline{c}). $$
 Nếu $p(c) = 0$ thì $p(\overline{c}) = \overline{0} = 0$.
 :::

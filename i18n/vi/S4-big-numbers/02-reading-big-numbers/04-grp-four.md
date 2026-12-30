@@ -1,12 +1,12 @@
 ---
 title: Các nhóm chữ số trong những ngôn ngữ khác
 source: content/S4-big-numbers/02-reading-big-numbers/04-grp-four.md
-source_hash: "77e4b2da"
+source_hash: "0498ab2e"
 translator: agent
 reviewed_by: ""
 ---
 
-Mọi người trên khắp thế giới viết các số bằng cùng mười chữ số. Nhưng có những ngôn ngữ đọc các số lớn theo nhóm ba chữ số, như tiếng Anh, và có những ngôn ngữ đọc theo nhóm bốn.
+Phần lớn mọi người trên thế giới viết các số bằng mười chữ số từ 0 đến 9. Nhưng có những ngôn ngữ đọc các số lớn theo nhóm ba chữ số, như tiếng Anh, và có những ngôn ngữ đọc theo nhóm bốn.
 
 ## Tiếng Việt: nhóm ba, có dấu chấm
 

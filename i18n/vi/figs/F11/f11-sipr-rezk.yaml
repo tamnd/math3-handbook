@@ -1,0 +1,6 @@
+# The labels of figs/F11/f11-sipr-rezk.py in Vietnamese.
+'$\mathrm{isotoid}(0)$': '$\mathrm{isotoid}(0)$'
+'$\mathrm{isotoid}(1)$': '$\mathrm{isotoid}(1)$'
+'$\mathrm{isotoid}(2)$': '$\mathrm{isotoid}(2)$'
+alt:
+  f11-sipr-rezk: "Bên trái là một ngôi sao với ba vòng liền nét có nhãn 0, 1 và 2, hướng lên trên, xuống dưới bên trái và xuống dưới bên phải. Một mũi tên có nhãn I đi sang phải, tới vật I của ngôi sao, vật này có ba vòng nét đứt có nhãn isotoid 0, isotoid 1 và isotoid 2 theo cùng các hướng đó."

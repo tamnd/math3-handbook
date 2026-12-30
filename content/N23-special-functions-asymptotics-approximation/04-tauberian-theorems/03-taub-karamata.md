@@ -6,9 +6,12 @@ title: Karamata's method
 
 Hardy and Littlewood proved in 1914 that the condition $n a_n \ge -C$ is enough to go back from the Abel means to convergence. In 1930 Jovan Karamata found a proof in two pages [@karamata1930]. Its idea is to look at one sum with terms $d_n \ge 0$ and to change the weights $x^n$ into other weights.
 
-::: theorem thm:taub-karamata (Karamata's theorem for power series) {lean="none: Mathlib has no Tauberian theorem for power series with nonnegative terms"}
+::: theorem thm:taub-karamata (Karamata's theorem for power series)
 Let $d_n \ge 0$ for all $n \ge 0$, let $D(x) = \sum_{n \ge 0} d_n x^n$ converge for $0 \le x < 1$, and let $(1 - x) D(x) \to A$ as $x \to 1-$. Then
 $$ \frac1N \sum_{n=0}^{N} d_n \to A \qquad (N \to \infty) . $$
+:::
+
+::: lean thm:taub-karamata
 :::
 
 The hypothesis is about the weights $x^n$, and the conclusion is about weights that are 1 for $n \le N$ and 0 for $n > N$. Let $x = e^{-1/N}$. Then $n \le N$ if and only if $x^n \ge \frac1e$. So the sharp cut is a function of $x^n$: we have
@@ -56,7 +59,7 @@ The integrals tend to 1, but slowly. The method proves the limit, and it says li
 
 ## The theorem of Hardy and Littlewood
 
-::: theorem thm:taub-hardy-littlewood (Hardy-Littlewood Tauberian theorem) {lean="none: Mathlib has Abel's theorem on power series and no converse of it"}
+::: theorem thm:taub-hardy-littlewood (Hardy-Littlewood Tauberian theorem)
 Let $a_0, a_1, \dots$ be real numbers such that $f(x) = \sum_{n \ge 0} a_n x^n$ converges for $0 \le x < 1$ and $f(x) \to s$ as $x \to 1-$. Let $C$ be a constant with $n a_n \ge -C$ for all $n \ge 1$. Then $\sum_{n \ge 0} a_n$ converges and its sum is $s$.
 :::
 
@@ -85,16 +88,22 @@ $$ \frac1n \sum_{k=1}^{n} k a_k = \frac1n \sum_{k=0}^{n} d_k - C \, \frac{n + 1}
 *Step 3.* By @thm:taub-tauber-second the series $\sum a_n$ converges to $s$.
 :::
 
+::: lean thm:taub-hardy-littlewood
+:::
+
 This is the **Hardy-Littlewood Tauberian theorem**. It has no hypothesis on how fast $f(x)$ tends to $s$, and it gives no rate for $s_n \to s$. The condition is one-sided. For $C = 0$, when all $a_n$ with $n \ge 1$ are not negative, the theorem is easy: the partial sums increase, and $\sum_{n \le N} a_n x^n \le f(x)$ shows that they are bounded. The strength of the theorem is that terms of both signs are allowed, if the negative ones are not larger than $\frac Cn$ in size.
 
 Three years earlier Littlewood had proved the theorem with a condition from both sides, and for complex terms.
 
-::: corollary cor:taub-littlewood (Littlewood's theorem) {lean="none: Mathlib has Abel's theorem on power series and no converse of it"}
+::: corollary cor:taub-littlewood (Littlewood's theorem)
 Let $a_0, a_1, \dots$ be complex numbers such that $f(x) = \sum_{n \ge 0} a_n x^n$ converges for $0 \le x < 1$ and $f(x) \to s$ as $x \to 1-$. Let $C$ be a constant with $n |a_n| \le C$ for all $n \ge 1$. Then $\sum_{n \ge 0} a_n$ converges and its sum is $s$.
 :::
 
 ::: proof
 For real $x$ the real part of $f(x)$ is $\sum (\operatorname{Re} a_n) x^n$, and it tends to $\operatorname{Re} s$. Since $n \operatorname{Re} a_n \ge -C$, @thm:taub-hardy-littlewood gives $\sum \operatorname{Re} a_n = \operatorname{Re} s$. The imaginary parts have the same proof.
+:::
+
+::: lean cor:taub-littlewood
 :::
 
 Is there a weaker bound than $\frac Cn$ that still works? Littlewood showed that there is none: if $\varphi(n) \to \infty$, no matter how slowly, then the condition $n |a_n| \le \varphi(n)$ is not enough. @exr:taub-littlewood-best leads to the proof.
