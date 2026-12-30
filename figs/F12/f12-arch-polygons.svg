@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.16pt" height="183.04pt" viewBox="0 0 172.16 183.04">
-<!-- figure f12-arch-polygons from figs/F12/f12-arch-polygons.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arch-polygons", "source": "figs/F12/f12-arch-polygons.py", "function": "draw", "labels": [], "sha256": "587d24adad5b4239a3f8c3516d10260c48a7fe9c7274cfc05234c3cb9a366241", "alt": "A circle with center O. Around it are a regular hexagon and a regular 12-gon, and inside it is a regular hexagon. On the right, the tangent at A is vertical. The point C is a vertex of the outer hexagon, so the angle AOC is 30 degrees. The line OD bisects the angle AOC, and D is a vertex of the outer 12-gon."}</metadata>
+<!-- figure f12-arch-polygons from figs/F12/f12-arch-polygons.py, function draw; fig:arch-polygons -->
+<metadata id="m3-figure">{"name": "f12-arch-polygons", "source": "figs/F12/f12-arch-polygons.py", "function": "draw", "labels": ["fig:arch-polygons"], "sha256": "587d24adad5b4239a3f8c3516d10260c48a7fe9c7274cfc05234c3cb9a366241", "alt": "A circle with center O. Around it are a regular hexagon and a regular 12-gon, and inside it is a regular hexagon. On the right, the tangent at A is vertical. The point C is a vertex of the outer hexagon, so the angle AOC is 30 degrees. The line OD bisects the angle AOC, and D is a vertex of the outer 12-gon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

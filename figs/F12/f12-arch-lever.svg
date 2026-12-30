@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.43pt" height="154.32pt" viewBox="0 0 273.43 154.32">
-<!-- figure f12-arch-lever from figs/F12/f12-arch-lever.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arch-lever", "source": "figs/F12/f12-arch-lever.py", "function": "draw", "labels": [], "sha256": "a00a0262a140f306f0836c7a4781303289a6e94081f9d68b02048472b1658b22", "alt": "A parabola arch over the chord AC, with top point B. The tangent at C rises to F, above A. K is the midpoint of AF, and the line CK goes on to H, with KH equal to CK. A vertical slice at O meets the arch at P and the tangent at M. At H hangs a short segment TG as long as OP."}</metadata>
+<!-- figure f12-arch-lever from figs/F12/f12-arch-lever.py, function draw; fig:arch-lever -->
+<metadata id="m3-figure">{"name": "f12-arch-lever", "source": "figs/F12/f12-arch-lever.py", "function": "draw", "labels": ["fig:arch-lever"], "sha256": "4d7d1431047b077782879e80ecc4e42f5c006c55a948e05750e36a10330b6d62", "alt": "A parabola arch over the chord AC, with top point B. The tangent at C rises to F, above A. K is the midpoint of AF, and the line CK goes on to H, with KH equal to CK. A vertical slice at O meets the arch at P and the tangent at M. At H hangs a short segment TG as long as OP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,7 +75,7 @@
 <use xlink:href="#glyph-0-2" x="125.326" y="10.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="123.88" y="72.719"/>
+<use xlink:href="#glyph-0-3" x="123.88" y="86.514"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="5.926" y="9.246"/>
@@ -87,7 +87,7 @@
 <use xlink:href="#glyph-0-6" x="219.09" y="150.084"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="226.032" y="122.842"/>
+<use xlink:href="#glyph-0-7" x="213.37" y="108.477"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="226.991" y="104.604"/>

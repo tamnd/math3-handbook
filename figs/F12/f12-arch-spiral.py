@@ -40,5 +40,5 @@ def draw(cv):
     cv.segment(O, (3 * R[0], 3 * R[1]), color="ink", width=style.CTRL)
     cv.angle(O, (1.0, 0.0), R, r=34)
     cv.point(O, "O", pos="below left")
-    cv.point(Q, "Q", pos="left")
+    cv.point(Q, "Q", pos="below left")
     cv.point(R, "R", pos="below right")

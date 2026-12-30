@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.72pt" height="101.67pt" viewBox="0 0 183.72 101.67">
-<!-- figure f12-arch-parabola-segment from figs/F12/f12-arch-parabola-segment.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arch-parabola-segment", "source": "figs/F12/f12-arch-parabola-segment.py", "function": "draw", "labels": [], "sha256": "953bf0fda2b6035a0c503e41dc9bfa523c3ba025a85bb9c0f52e2612fac5d659", "alt": "The parabola y = x squared and the chord from Q at (-1, 1) to q at (1, 1). The large triangle QPq, with P at the vertex, is tinted. The two pieces of the segment left over each hold a smaller triangle, with third vertices at x = -1/2 and x = 1/2, tinted in a second color."}</metadata>
+<!-- figure f12-arch-parabola-segment from figs/F12/f12-arch-parabola-segment.py, function draw; fig:arch-parabola-segment -->
+<metadata id="m3-figure">{"name": "f12-arch-parabola-segment", "source": "figs/F12/f12-arch-parabola-segment.py", "function": "draw", "labels": ["fig:arch-parabola-segment"], "sha256": "953bf0fda2b6035a0c503e41dc9bfa523c3ba025a85bb9c0f52e2612fac5d659", "alt": "The parabola y = x squared and the chord from Q at (-1, 1) to q at (1, 1). The large triangle QPq, with P at the vertex, is tinted. The two pieces of the segment left over each hold a smaller triangle, with third vertices at x = -1/2 and x = 1/2, tinted in a second color."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -48,7 +48,7 @@ def draw(cv):
         cv.point(P, "P", pos="left")
         cv.point(L, "L", pos="left")
         cv.point(V, "V", pos="below right")
-        cv.point(Q, "Q", pos="above right")
+        cv.point(Q, "Q", pos="above left")
         cv.text((shift + 1.0, -1.75), name)
         if c < 0:
             cv.point((shift + D, 0.0), "P'", pos="right")

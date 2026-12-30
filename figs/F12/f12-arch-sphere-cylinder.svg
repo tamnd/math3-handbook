@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.56pt" height="140.56pt" viewBox="0 0 140.56 140.56">
-<!-- figure f12-arch-sphere-cylinder from figs/F12/f12-arch-sphere-cylinder.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arch-sphere-cylinder", "source": "figs/F12/f12-arch-sphere-cylinder.py", "function": "draw", "labels": [], "sha256": "f2d3e4d19e6d13ab960e131a379b15eb0359f1d1225a89f619672f4535d6261e", "alt": "A cross-section through the axis. A square of side 2r stands for the cylinder. A circle of radius r touches all four sides and stands for the sphere. A triangle with its base on the bottom side and its apex at the middle of the top side stands for the cone."}</metadata>
+<!-- figure f12-arch-sphere-cylinder from figs/F12/f12-arch-sphere-cylinder.py, function draw; fig:arch-sphere-cylinder -->
+<metadata id="m3-figure">{"name": "f12-arch-sphere-cylinder", "source": "figs/F12/f12-arch-sphere-cylinder.py", "function": "draw", "labels": ["fig:arch-sphere-cylinder"], "sha256": "f2d3e4d19e6d13ab960e131a379b15eb0359f1d1225a89f619672f4535d6261e", "alt": "A cross-section through the axis. A square of side 2r stands for the cylinder. A circle of radius r touches all four sides and stands for the sphere. A triangle with its base on the bottom side and its apex at the middle of the top side stands for the cone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
