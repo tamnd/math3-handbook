@@ -14,7 +14,7 @@ So $F = {}_2F_1$ and $M = {}_1F_1$. By the ratio test the series converges for a
 
 At $z = 1$ there is no formula for a general ${}_3F_2$. Some special cases have one.
 
-::: theorem thm:hygf-saalschutz (Theorem of Pfaff and Saalschütz) {lean="none: Mathlib does not have this sum"}
+::: theorem thm:hygf-saalschutz (Theorem of Pfaff and Saalschütz)
 Let $n \ge 0$ be an integer and $a, b, c \in \mathbb{C}$. Suppose that neither $c$ nor $c - a - b$ is in $\{0, -1, \dots, -(n - 1)\}$. Then
 $$ {}_3F_2(-n, a, b; c, 1 + a + b - c - n; 1) = \frac{(c - a)_n (c - b)_n}{(c)_n (c - a - b)_n} . $$ {#eq:hygf-saalschutz}
 :::
@@ -27,6 +27,9 @@ $$ \sum_{k=0}^{n} \frac{(a)_k (b)_k}{(c)_k \, k!} \cdot \frac{(e)_{n-k}}{(n - k)
 We have $\frac{n!}{(n - k)!} = (-1)^k (-n)_k$. If we reverse the order of the last $k$ factors of $(e)_n$, we find $(e)_n = (e)_{n-k} \, (-1)^k (1 - e - n)_k$. By hypothesis $(e)_n \ne 0$, so we can divide by $\frac{(e)_n}{n!}$, and the sum becomes
 $$ \sum_{k=0}^{n} \frac{(-n)_k (a)_k (b)_k}{(c)_k (1 - e - n)_k \, k!} = \frac{(c - a)_n (c - b)_n}{(c)_n (e)_n} . $$
 Since $1 - e - n = 1 + a + b - c - n$, this is @eq:hygf-saalschutz. Both sides are rational functions of $c$, so the equation also holds for $c = -n, -n - 1, \dots$.
+:::
+
+::: lean thm:hygf-saalschutz
 :::
 
 The parameters of the sum satisfy one relation: the sum of the two lower ones is $1$ plus the sum of the three upper ones. One should test this condition first when a sum of this type appears.

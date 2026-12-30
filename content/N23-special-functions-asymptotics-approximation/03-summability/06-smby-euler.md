@@ -52,7 +52,7 @@ Now let $q = 1$ and $c_k = (-1)^k a_k$. The transform has the terms $b_m = 2^{-m
 $$ \delta_m = \sum_{k=0}^{m} (-1)^k \binom mk a_k . $$ {#eq:smby-differences}
 So $\delta_0 = a_0$, $\delta_1 = a_0 - a_1$ and $\delta_2 = a_0 - 2 a_1 + a_2$. For a slowly decreasing sequence such as $a_k = \frac{1}{k + 1}$ these numbers are small, and the factors $2^{-m-1}$ make the terms smaller still. The next theorem turns this into a bound. It is for sequences of the form $a_k = \int_0^1 x^k w(x) \, dx$ with $w \ge 0$. For $\frac{1}{k + 1}$ we take $w = 1$, and for $\frac{1}{2k + 1}$ we take $w(x) = \frac{1}{2 \sqrt x}$.
 
-::: theorem thm:smby-euler-acceleration (The Euler transform of an alternating series) {lean="none: Mathlib has no Euler transform of a series"}
+::: theorem thm:smby-euler-acceleration (The Euler transform of an alternating series)
 Let $w \ge 0$ be integrable on $(0, 1)$, and let $a_k = \int_0^1 x^k w(x) \, dx$ for $k \ge 0$. Then $\sum (-1)^k a_k$ converges. With its sum $s$ and $E_n = \sum_{m=0}^{n-1} 2^{-m-1} \delta_m$,
 $$ 0 \le s - E_n \le \frac{a_0}{2^n} , \qquad n \ge 0 . $$ {#eq:smby-euler-bound}
 The number $E_n$ uses only $a_0, \dots, a_{n-1}$.
@@ -68,6 +68,9 @@ $$ E_n = \int_0^1 w(x) \sum_{m=0}^{n-1} \frac{(1 - x)^m}{2^{m+1}} \, dx = \int_0
 Therefore
 $$ s - E_n = \int_0^1 \frac{w(x)}{1 + x} \Big( \frac{1 - x}{2} \Big)^n \, dx . $$ {#eq:smby-euler-error}
 For $0 < x < 1$ the factor of $w(x)$ lies between 0 and $2^{-n}$. This gives @eq:smby-euler-bound.
+:::
+
+::: lean thm:smby-euler-acceleration
 :::
 
 ::: example ex:smby-ln2 (The numbers ln 2 and π/4 from eleven terms)

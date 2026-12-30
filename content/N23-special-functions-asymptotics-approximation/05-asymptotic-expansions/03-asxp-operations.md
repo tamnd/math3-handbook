@@ -39,7 +39,7 @@ A quotient with $b_0 = 0$ is no problem if some $b_m \ne 0$: take out the factor
 
 ## Integration
 
-::: proposition prop:asxp-integration (Integration term by term) {lean="none: Mathlib has no asymptotic expansions"}
+::: proposition prop:asxp-integration (Integration term by term)
 Let $f \colon [x_0, \infty) \to \mathbb{C}$ be continuous, with $x_0 > 0$, and let $f(x) \sim \sum_{n \ge 2} a_n x^{-n}$ as $x \to \infty$. Then $\int_x^\infty f(t) \, dt$ converges absolutely for $x \ge x_0$, and
 $$ \int_x^\infty f(t) \, dt \sim \sum_{n=2}^{\infty} \frac{a_n}{n - 1} \, x^{1-n} , \qquad x \to \infty . $$ {#eq:asxp-integration}
 :::
@@ -48,6 +48,9 @@ $$ \int_x^\infty f(t) \, dt \sim \sum_{n=2}^{\infty} \frac{a_n}{n - 1} \, x^{1-n
 The condition for the first error says that $f(t) = O(t^{-2})$, so the integral converges absolutely. Let $N \ge 2$. There are constants $C$ and $X \ge x_0$ with $\big| f(t) - \sum_{n=2}^{N-1} a_n t^{-n} \big| \le C t^{-N}$ for $t \ge X$. For $x \ge X$ we integrate over $(x, \infty)$. Since $\int_x^\infty t^{-n} \, dt = \frac{x^{1-n}}{n - 1}$ for $n \ge 2$, we get
 $$ \Big| \int_x^\infty f(t) \, dt - \sum_{n=2}^{N-1} \frac{a_n}{n - 1} \, x^{1-n} \Big| \le C \int_x^\infty t^{-N} \, dt = \frac{C}{N - 1} \, x^{1-N} . $$
 This is @eq:asxp-integration.
+:::
+
+::: lean prop:asxp-integration
 :::
 
 The terms with $n = 0$ and $n = 1$ need another treatment. Let $f \sim \sum_{n \ge 0} a_n x^{-n}$ and $h(t) = f(t) - a_0 - \frac{a_1}{t}$. Then $\int_{x_0}^x f(t) \, dt = a_0 (x - x_0) + a_1 \ln \frac{x}{x_0} + \int_{x_0}^\infty h \, dt - \int_x^\infty h \, dt$. So the integral has an expansion with a logarithm and with a constant. The constant depends on all values of $f$, and the coefficients $a_n$ do not determine it.
@@ -64,7 +67,7 @@ For holomorphic functions we can. The derivative at $z$ is an integral over a ci
 The sector $\alpha < \arg z < \beta$ outside the circle $|z| = R$ (light), with $\alpha = -40^\circ$ and $\beta = 65^\circ$, and a smaller closed sector $\alpha' \le \arg z \le \beta'$ with $\alpha' = -15^\circ$ and $\beta' = 40^\circ$ (dark). The circle around a point $z$ on the border of the smaller sector has the radius $\varepsilon |z|$ with $\varepsilon = \frac12 \sin 25^\circ = 0.21$, and it stays in the larger sector.
 :::
 
-::: theorem thm:asxp-differentiation (Differentiation in a sector) {lean="none: Mathlib has no asymptotic expansions"}
+::: theorem thm:asxp-differentiation (Differentiation in a sector)
 Let $\alpha < \beta \le \alpha + 2\pi$ and $R \ge 0$, and let $f$ be holomorphic for $|z| > R$, $\alpha < \arg z < \beta$. Suppose that $f(z) \sim \sum_{n \ge 0} a_n z^{-n}$ as $z \to \infty$, uniformly in this sector. Then
 $$ f'(z) \sim - \sum_{n=1}^{\infty} n \, a_n z^{-n-1} , \qquad z \to \infty , $$ {#eq:asxp-differentiation}
 uniformly in each smaller closed sector $\alpha' \le \arg z \le \beta'$ with $\alpha < \alpha' \le \beta' < \beta$.
@@ -78,18 +81,24 @@ $$ |r_N'(z)| \le \frac{2^N C |z|^{-N}}{\varepsilon |z|} = \frac{2^N C}{\varepsil
 Since $r_N'(z) = f'(z) + \sum_{n=1}^{N-1} n \, a_n z^{-n-1}$, this is the condition for the error of @eq:asxp-differentiation before the power $z^{-N-1}$. The constant is the same in the whole smaller sector.
 :::
 
+::: lean thm:asxp-differentiation
+:::
+
 The same proof works as $z \to 0$. If $f$ is holomorphic for $0 < |z| < r$ and $\alpha < \arg z < \beta$, with $f(z) \sim \sum a_n z^n$ uniformly in this sector, then $f'(z) \sim \sum_{n \ge 1} n a_n z^{n-1}$, uniformly in each smaller closed sector. In particular we may differentiate an expansion on the real axis if it holds in some sector around the axis.
 
 ## All directions
 
 A sector cannot be the whole neighborhood of infinity, if the series diverges.
 
-::: proposition prop:asxp-convergent (All directions) {lean="none: Mathlib has no asymptotic expansions"}
+::: proposition prop:asxp-convergent (All directions)
 Let $f$ be holomorphic for $|z| > R$, with $R \ge 0$, and let $f(z) \sim \sum_{n \ge 0} a_n z^{-n}$ as $z \to \infty$, uniformly in all directions. Then the series converges to $f(z)$ for each $z$ with $|z| > R$.
 :::
 
 ::: proof
 The function $h(w) = f(1/w)$ is holomorphic for $0 < |w| < \frac1R$, or for all $w \ne 0$ if $R = 0$. The condition for $N = 0$ says that $h$ is bounded near 0. So 0 is a removable singularity (@thm:laur-riemann-removable). After we define $h(0)$ correctly, $h$ is the sum of its Taylor series $\sum c_n w^n$ for $|w| < \frac1R$. A convergent power series is an expansion as $w \to 0$, so $f(z) \sim \sum c_n z^{-n}$. By @prop:asxp-unique, $a_n = c_n$ for all $n$.
+:::
+
+::: lean prop:asxp-convergent
 :::
 
 The contrapositive form is the useful one. If the series diverges for all $z$, then no function that is holomorphic for all large $|z|$ has it as an expansion in all directions. So a function with a divergent expansion has a cut, or the expansion fails in some direction. @sec:asxp-stokes shows this for the function $S$.

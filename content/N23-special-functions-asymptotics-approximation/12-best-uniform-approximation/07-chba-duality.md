@@ -49,7 +49,7 @@ $$ 0 \le \frac{\lVert e - tq \rVert_1 - \lVert e \rVert_1}{t} \to D(q) \qquad (t
 
 If $f = p$ only on a set of measure 0, the condition is $\int q \operatorname{sgn}(f - p) \, dx = 0$ for all $q \in V$. It depends only on the places where $f - p$ changes its sign, and not on the size of $f - p$. For polynomials there is one choice of these places that works for many functions $f$ at once: the zeros of $U_{n+1}$. These are $x_k = \cos \frac{k\pi}{n + 2}$ for $1 \le k \le n + 1$, since $U_{n+1}(\cos \theta) = \frac{\sin (n+2)\theta}{\sin \theta}$.
 
-::: corollary cor:chba-canonical (Interpolation at the zeros of $U_{n+1}$) {lean="none: Mathlib has the zeros of the Chebyshev polynomials of the second kind, but no criterion for best approximation in the space L1"}
+::: corollary cor:chba-canonical (Interpolation at the zeros of $U_{n+1}$)
 Let $n \ge 0$.
 
 1. For each polynomial $q$ of degree at most $n$, $\int_{-1}^1 q \, \operatorname{sgn} U_{n+1} \, dx = 0$.
@@ -64,6 +64,9 @@ $$ \lVert f - p \rVert_1 = \Big| \int_{-1}^1 f \, \operatorname{sgn} U_{n+1} \, 
 *Part 2.* There is a sign $\sigma$ with $\operatorname{sgn}(f - p) = \sigma \operatorname{sgn} U_{n+1}$ outside a finite set. By part 1 the left side of @eq:chba-mean is 0 for all $q \in \mathcal{P}_n$. So $p$ is best. Moreover $\lVert f - p \rVert_1 = \sigma \int (f - p) \operatorname{sgn} U_{n+1} \, dx$, and by part 1 the term with $p$ is 0.
 
 *Part 3.* The function $e = f - p$ has the $n + 1$ zeros $x_k$. If it had one more zero in $(-1, 1)$, then by Rolle's theorem $e'$ would have at least $n + 1$ zeros, $e''$ at least $n$, and so on, and $e^{(n+1)} = f^{(n+1)}$ at least one. If $e$ did not change its sign at some $x_k$, then $e'(x_k) = 0$, and $e'$ would have this zero and $n$ others between the $x_k$. This gives the same contradiction.
+:::
+
+::: lean cor:chba-canonical
 :::
 
 @fig:chba-mean shows the case $n = 3$.

@@ -76,8 +76,11 @@ For $\varepsilon = 0.005$ this is positive for all $x > 0$, as @exr:gmfn-digamma
 
 In the complex plane there is no convexity. A bound takes its place.
 
-::: theorem thm:gmfn-wielandt (Wielandt) {lean="none: Mathlib does not have this theorem"}
+::: theorem thm:gmfn-wielandt (Wielandt)
 Let $F$ be holomorphic on the half-plane $\operatorname{Re} z > 0$ with $F(z + 1) = z F(z)$ there, and let $F$ be bounded on the strip $1 \le \operatorname{Re} z < 2$. Then $F(z) = F(1) \Gamma(z)$ for $\operatorname{Re} z > 0$.
+:::
+
+::: lean thm:gmfn-wielandt
 :::
 
 The plan is to look at the difference $v = F - F(1) \Gamma$. Its value at 1 is 0, and this removes all the poles that $\Gamma$ has. So $v$ is entire. Then we build from $v$ an entire function that is bounded on the whole plane, and Liouville's theorem finishes the proof. @fig:gmfn-strip shows how the bound moves from strip to strip.

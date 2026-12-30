@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Euler như một công cụ tăng tốc"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/06-smby-euler.md
-source_hash: "f8cf96b9"
+source_hash: "8e66b145"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Bây giờ cho $q = 1$ và $c_k = (-1)^k a_k$. Biến đổi Euler có các số
 $$ \delta_m = \sum_{k=0}^{m} (-1)^k \binom mk a_k . $$ {#eq:smby-differences}
 Vậy $\delta_0 = a_0$, $\delta_1 = a_0 - a_1$ và $\delta_2 = a_0 - 2 a_1 + a_2$. Với một dãy giảm chậm như $a_k = \frac{1}{k + 1}$, các số này nhỏ, và các thừa số $2^{-m-1}$ còn làm cho các số hạng nhỏ hơn nữa. Định lý tiếp theo biến nhận xét này thành một cận. Định lý dành cho các dãy có dạng $a_k = \int_0^1 x^k w(x) \, dx$ với $w \ge 0$. Với $\frac{1}{k + 1}$ ta lấy $w = 1$, và với $\frac{1}{2k + 1}$ ta lấy $w(x) = \frac{1}{2 \sqrt x}$.
 
-::: theorem thm:smby-euler-acceleration (Biến đổi Euler của một chuỗi đan dấu) {lean="none: Mathlib không có biến đổi Euler của một chuỗi"}
+::: theorem thm:smby-euler-acceleration (Biến đổi Euler của một chuỗi đan dấu)
 Cho $w \ge 0$ khả tích trên $(0, 1)$, và cho $a_k = \int_0^1 x^k w(x) \, dx$ với $k \ge 0$. Khi đó $\sum (-1)^k a_k$ hội tụ. Với tổng $s$ của chuỗi này và $E_n = \sum_{m=0}^{n-1} 2^{-m-1} \delta_m$,
 $$ 0 \le s - E_n \le \frac{a_0}{2^n} , \qquad n \ge 0 . $$ {#eq:smby-euler-bound}
 Số $E_n$ chỉ dùng $a_0, \dots, a_{n-1}$.
@@ -72,6 +72,9 @@ $$ E_n = \int_0^1 w(x) \sum_{m=0}^{n-1} \frac{(1 - x)^m}{2^{m+1}} \, dx = \int_0
 Do đó
 $$ s - E_n = \int_0^1 \frac{w(x)}{1 + x} \Big( \frac{1 - x}{2} \Big)^n \, dx . $$ {#eq:smby-euler-error}
 Với $0 < x < 1$, thừa số đứng cùng $w(x)$ nằm giữa 0 và $2^{-n}$. Từ đó có @eq:smby-euler-bound.
+:::
+
+::: lean thm:smby-euler-acceleration
 :::
 
 ::: example ex:smby-ln2 (Các số ln 2 và π/4 từ mười một số hạng)

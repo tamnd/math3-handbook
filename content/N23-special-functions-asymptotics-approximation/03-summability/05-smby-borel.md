@@ -45,7 +45,7 @@ By @eq:smby-borel-derivative, $e^{-T} S(T) - a_0 = \int_0^T e^{-t} a'(t) \, dt$,
 
 ## The geometric series
 
-::: proposition prop:smby-borel-geometric (The Borel sum of the geometric series) {lean="none: Mathlib has no Borel summation"}
+::: proposition prop:smby-borel-geometric (The Borel sum of the geometric series)
 Let $z \in \mathbb{C}$. The series $\sum_{n \ge 0} z^n$ is Borel summable exactly if $\operatorname{Re} z < 1$, and then its Borel sum is $\frac{1}{1 - z}$. The exponential form sums it for the same $z$.
 :::
 
@@ -55,6 +55,9 @@ $$ I(T) = \int_0^T e^{(z - 1) t} \, dt = \frac{1 - e^{(z - 1) T}}{1 - z} . $$
 If $\operatorname{Re} z < 1$, then $e^{(z-1)T} \to 0$, and the limit is $\frac{1}{1 - z}$. If $\operatorname{Re} z > 1$, then $|e^{(z-1)T}| \to \infty$. If $\operatorname{Re} z = 1$ and $z \ne 1$, then $e^{(z-1)T}$ goes around the unit circle with the constant speed $|z - 1| > 0$, and it has no limit.
 
 By @eq:smby-borel-forms the exponential form has $E(T) = I(T) + e^{(z-1)T}$. For $\operatorname{Re} z < 1$ it has the same limit. If $E$ has a limit, then $I$ has one too, so no other $z$ is possible.
+:::
+
+::: lean prop:smby-borel-geometric
 :::
 
 The series $1 + z + z^2 + \cdots$ converges only for $|z| < 1$, and Abel's method sums it for $|z| \le 1$, $z \ne 1$. Borel's method sums it in a half-plane. In this half-plane the sum is always the value of the holomorphic continuation $\frac{1}{1 - z}$. @fig:smby-regions shows this set together with the disc of an Euler method from @sec:smby-euler.

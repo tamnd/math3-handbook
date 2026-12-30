@@ -1,7 +1,7 @@
 ---
 title: "Tổng điều hòa"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/05-melh-sums.md
-source_hash: "c648399b"
+source_hash: "a4aa999e"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Ta lấy @thm:eums-zeta với $N = 1$. Tổng thứ nhất là tổng rỗng. C�
 
 ## Các tổng theo ước
 
-::: proposition prop:melh-divisors (Tổng theo các ước) {lean="none: Mathlib không có khai triển tại 0 của một chuỗi Lambert"}
+::: proposition prop:melh-divisors (Tổng theo các ước)
 Khi $x \to 0+$,
 $$ \sum_{n=1}^\infty d(n) \, e^{-nx} = \frac{\gamma - \ln x}{x} + \frac14 - \frac{x}{144} + O(x^3) . $$ {#eq:melh-divisors}
 :::
@@ -50,6 +50,9 @@ $$ \sum_{n=1}^\infty d(n) \, e^{-nx} = \frac{\gamma - \ln x}{x} + \frac14 - \fra
 *Độ lớn.* Theo @eq:melh-zeta-bound với $m = 3$, ta có $|\zeta(s)|^2 \le K_3^2 \, |s|^{12}$ với $-\frac72 \le \operatorname{Re} s \le 2$ và $|t| \ge 1$, trong đó $t = \operatorname{Im} s$. Theo @cor:eums-vertical, $|\Gamma(s)| \le K |t|^{3/2} e^{-\pi|t|/2}$ trong cùng miền này. Tích không vượt quá một hằng số nhân với $|s|^{-2}$.
 
 Vậy $D(x)$ là tổng các thặng dư tại $1$, $0$, $-1$ và $-3$ cộng với $O(x^{7/2})$. Ba thặng dư đầu có trong @sec:melh-opening. Thặng dư cuối cùng là $-\frac{x^3}{86400}$, và cùng với sai số, thặng dư này là $O(x^3)$.
+:::
+
+::: lean prop:melh-divisors
 :::
 
 Với $M$ lớn hơn ta được nhiều số hạng hơn. Với $j \ge 1$, cực điểm tại $1 - 2j$ cho số hạng $-\frac{1}{(2j - 1)!} \big( \frac{B_{2j}}{2j} \big)^2 x^{2j-1}$, do $\zeta(1 - 2j) = -\frac{B_{2j}}{2j}$. Với mỗi $x$ cố định, các số hạng này tiến tới $\infty$ về môđun, vì $|B_{2j}|$ tăng như $\frac{2 \, (2j)!}{(2\pi)^{2j}}$. Vậy tổng của tất cả các thặng dư phân kỳ. Khai triển này là khai triển tiệm cận, theo nghĩa của @def:asxp-expansion, và @thm:melh-converse chỉ cho khai triển này với từng $M$ hữu hạn.

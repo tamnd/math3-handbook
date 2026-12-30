@@ -1,7 +1,7 @@
 ---
 title: "Các tổng có ba tham số, và việc tính toán"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/09-hygf-saalschutz.md
-source_hash: "641136b3"
+source_hash: "d1da25a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Vậy $F = {}_2F_1$ và $M = {}_1F_1$. Theo tiêu chuẩn tỉ số, chuỗi h�
 
 Tại $z = 1$, không có công thức nào cho một ${}_3F_2$ tổng quát. Một số trường hợp đặc biệt có công thức.
 
-::: theorem thm:hygf-saalschutz (Định lý Pfaff-Saalschütz) {lean="none: Mathlib không có tổng này"}
+::: theorem thm:hygf-saalschutz (Định lý Pfaff-Saalschütz)
 Cho $n \ge 0$ là một số nguyên và $a, b, c \in \mathbb{C}$. Giả sử cả $c$ và $c - a - b$ đều không thuộc $\{0, -1, \dots, -(n - 1)\}$. Khi đó
 $$ {}_3F_2(-n, a, b; c, 1 + a + b - c - n; 1) = \frac{(c - a)_n (c - b)_n}{(c)_n (c - a - b)_n} . $$ {#eq:hygf-saalschutz}
 :::
@@ -31,6 +31,9 @@ $$ \sum_{k=0}^{n} \frac{(a)_k (b)_k}{(c)_k \, k!} \cdot \frac{(e)_{n-k}}{(n - k)
 Ta có $\frac{n!}{(n - k)!} = (-1)^k (-n)_k$. Nếu đảo ngược thứ tự của $k$ thừa số cuối của $(e)_n$ thì ta được $(e)_n = (e)_{n-k} \, (-1)^k (1 - e - n)_k$. Theo giả thiết, $(e)_n \ne 0$, nên ta có thể chia cho $\frac{(e)_n}{n!}$, và tổng trở thành
 $$ \sum_{k=0}^{n} \frac{(-n)_k (a)_k (b)_k}{(c)_k (1 - e - n)_k \, k!} = \frac{(c - a)_n (c - b)_n}{(c)_n (e)_n} . $$
 Vì $1 - e - n = 1 + a + b - c - n$, đây là @eq:hygf-saalschutz. Cả hai vế là các hàm hữu tỉ của $c$, nên đẳng thức cũng đúng với $c = -n, -n - 1, \dots$.
+:::
+
+::: lean thm:hygf-saalschutz
 :::
 
 Các tham số của tổng thỏa mãn một hệ thức: tổng của hai tham số dưới bằng $1$ cộng với tổng của ba tham số trên. Khi gặp một tổng thuộc loại này, trước hết nên kiểm tra điều kiện đó.

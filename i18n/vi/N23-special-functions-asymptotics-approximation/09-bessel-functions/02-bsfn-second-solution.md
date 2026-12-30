@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm thứ hai"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/02-bsfn-second-solution.md
-source_hash: "1ef79e7b"
+source_hash: "a2aa1455"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,13 +50,16 @@ Vậy $J_\nu$ và $J_{-\nu}$ cho mọi nghiệm nếu $\nu$ không phải là s�
 
 ## Các hàm Bessel loại hai
 
-::: definition def:bsfn-second (Hàm Bessel loại hai) {lean="none: Mathlib không có hàm Bessel loại hai"}
+::: definition def:bsfn-second (Hàm Bessel loại hai)
 Cho $z$ thuộc mặt phẳng có vết cắt. Nếu $\nu$ không phải là số nguyên thì
 $$ Y_\nu(z) = \frac{J_\nu(z) \cos \nu\pi - J_{-\nu}(z)}{\sin \nu\pi} . $$ {#eq:bsfn-second}
 Với $n$ nguyên, ta đặt $Y_n(z) = \lim_{\nu \to n} Y_\nu(z)$. Hàm $Y_\nu$ là hàm Bessel loại hai cấp $\nu$.
 :::
 
-::: theorem thm:bsfn-second-solution (Nghiệm thứ hai) {lean="none: Mathlib không có hàm Bessel loại hai"}
+::: lean def:bsfn-second
+:::
+
+::: theorem thm:bsfn-second-solution (Nghiệm thứ hai)
 
 1. Giới hạn trong @def:bsfn-second tồn tại, và với mỗi $z$ trong mặt phẳng có vết cắt, $\nu \mapsto Y_\nu(z)$ là hàm nguyên.
 2. Với mỗi $\nu \in \mathbb{C}$, hàm $Y_\nu$ chỉnh hình trên mặt phẳng có vết cắt và là nghiệm của @eq:bsfn-equation, và
@@ -80,6 +83,9 @@ $$ \partial_\nu \, \frac{(z/2)^{\nu + 2m}}{\Gamma(\nu + m + 1)} \bigg|_{\nu = 0}
 Ta nhân với $(-1)^m/m!$ rồi lấy tổng:
 $$ Y_0(z) = \frac2\pi \bigg[ \Big( \operatorname{Log} \frac z2 + \gamma \Big) J_0(z) - \sum_{m=1}^{\infty} \frac{(-1)^m H_m}{(m!)^2} \Big( \frac z2 \Big)^{2m} \bigg] . $$ {#eq:bsfn-y0}
 Với $z = x > 0$, từng số hạng của công thức này trùng với số hạng của @eq:frob-y0.
+:::
+
+::: lean thm:bsfn-second-solution
 :::
 
 @fig:bsfn-first cho thấy các hàm đầu tiên của cả hai loại. Khi $x \to 0$, các hàm $Y_n$ tiến tới $-\infty$, và mặt trống không thể dùng chúng.

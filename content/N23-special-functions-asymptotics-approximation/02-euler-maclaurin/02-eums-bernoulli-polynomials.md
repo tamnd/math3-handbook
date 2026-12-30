@@ -93,7 +93,7 @@ Each step of integration makes the function smoother, as @fig:eums-periodic show
 The periodic functions $\tilde B_1$, $\tilde B_2$ and $\tilde B_3$ on $[-1, 3]$. The first one jumps at the integers, and the dots mark its values there. The second one has corners at the integers. The third one has a continuous derivative.
 :::
 
-::: proposition prop:eums-fourier (Fourier series of the periodic Bernoulli functions) {lean="none: Mathlib has the case n at least 2; the tie comes with the Lean module"}
+::: proposition prop:eums-fourier (Fourier series of the periodic Bernoulli functions)
 Let $n \ge 1$. Then
 $$ \tilde B_n(x) = - \frac{n!}{(2\pi i)^n} \sum_{k \ne 0} \frac{e^{2\pi i k x}}{k^n} $$ {#eq:eums-fourier}
 in the following sense.
@@ -114,6 +114,9 @@ $$ S_K(x) = x - \frac12 - \int_{1/2}^{x} \frac{\sin (2K + 1) \pi u}{\sin \pi u} 
 For $x \in [\delta, 1 - \delta]$ we have $\sin \pi u \ge \sin \pi \delta$ on the path of integration. Integration by parts takes $\sin (2K + 1) \pi u$ to $-\cos((2K + 1) \pi u) / ((2K + 1) \pi)$. So the integral is at most
 $$ \frac{1}{(2K + 1) \pi} \Big( \frac{2}{\sin \pi \delta} + \frac{\pi}{2 \sin^2 \pi \delta} \Big) $$
 in absolute value, and this tends to 0. The limit $x - \frac12$ is $\tilde B_1(x)$.
+:::
+
+::: lean prop:eums-fourier
 :::
 
 At an integer the partial sums for $n = 1$ have the limit 0, the mean of the two one-sided limits of $\tilde B_1$, and not the value $-\frac12$. In an integral this makes no difference.

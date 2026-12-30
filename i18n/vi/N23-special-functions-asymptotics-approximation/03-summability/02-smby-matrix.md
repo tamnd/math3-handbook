@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp cho bởi một ma trận"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/02-smby-matrix.md
-source_hash: "2021fa2b"
+source_hash: "5a1f899c"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Các hàng $n = 0, \dots, 9$ của ba ma trận tam giác, với $n$ hướng xu
 
 Một ma trận chính quy có thể lấy được tổng của mọi dãy bị chặn không? Nếu có, ta sẽ không cần phương pháp nào khác cho các dãy bị chặn. Câu trả lời là “không”, và dù ta chọn ma trận khéo đến đâu, câu trả lời cũng không đổi.
 
-::: theorem thm:smby-steinhaus (Định lý Steinhaus) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: theorem thm:smby-steinhaus (Định lý Steinhaus)
 Với mỗi ma trận chính quy $A$, có một dãy gồm các số không và số một mà phương pháp của $A$ không lấy được tổng.
 :::
 
@@ -80,6 +80,9 @@ Với $k_{j-1} < k \le k_j$, đặt $s_k = 1$ nếu $j$ lẻ, và $s_k = 0$ nế
 Xét $j$ lẻ. Số $1 - s_k$ bằng 0 trên khối $j$, và bằng 0 hoặc 1 ở những chỗ khác. Vậy
 $$ | t_{n_j} - 1 | \le \Big| \sum_{k=0}^{\infty} a_{n_j k} - 1 \Big| + \Big| \sum_{k=0}^{\infty} a_{n_j k} (1 - s_k) \Big| \le \frac18 + \frac18 + \frac18 = \frac38 . $$
 Xét $j$ chẵn. Khi đó $s_k = 0$ trên khối $j$, và $|t_{n_j}| \le \frac18 + \frac18 = \frac14$. Vậy có vô số $t_n$ nằm trong đĩa $|t| \le \frac14$, và có vô số $t_n$ nằm trong đĩa $|t - 1| \le \frac38$. Khoảng cách giữa hai đĩa này là $\frac38$, nên $(t_n)$ không hội tụ.
+:::
+
+::: lean thm:smby-steinhaus
 :::
 
 Một phương pháp chính quy cũng không thể đưa một dãy bị chặn ra khỏi phạm vi của nó, nếu mọi trọng số đều $\ge 0$. Đối với các trung bình Cesàro, điều này là hiển nhiên. Đối với một ma trận tổng quát, các tổng hàng không nhất thiết bằng 1, và phát biểu nói về các giới hạn.

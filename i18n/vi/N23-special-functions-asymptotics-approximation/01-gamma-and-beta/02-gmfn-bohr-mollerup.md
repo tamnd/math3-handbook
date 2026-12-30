@@ -1,7 +1,7 @@
 ---
 title: "Hai định lý về tính duy nhất"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/02-gmfn-bohr-mollerup.md
-source_hash: "dbd758a7"
+source_hash: "150ef618"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,8 +80,11 @@ Với $\varepsilon = 0.005$ biểu thức này dương với mọi $x > 0$, như
 
 Trong mặt phẳng phức không có tính lồi. Một cận thay chỗ cho tính chất này.
 
-::: theorem thm:gmfn-wielandt (Wielandt) {lean="none: Mathlib không có định lý này"}
+::: theorem thm:gmfn-wielandt (Wielandt)
 Cho $F$ là hàm chỉnh hình trên nửa mặt phẳng $\operatorname{Re} z > 0$ với $F(z + 1) = z F(z)$ trên nửa mặt phẳng đó, và giả sử $F$ bị chặn trong dải $1 \le \operatorname{Re} z < 2$. Khi đó $F(z) = F(1) \Gamma(z)$ với $\operatorname{Re} z > 0$.
+:::
+
+::: lean thm:gmfn-wielandt
 :::
 
 Kế hoạch là xét hiệu $v = F - F(1) \Gamma$. Giá trị của hiệu này tại 1 bằng 0, và nhờ vậy mọi cực điểm mà $\Gamma$ có đều mất đi. Vậy $v$ là hàm nguyên. Sau đó từ $v$ ta dựng một hàm nguyên bị chặn trên toàn mặt phẳng, và định lý Liouville kết thúc chứng minh. @fig:gmfn-strip cho thấy cận được chuyển từ dải này sang dải khác như thế nào.

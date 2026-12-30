@@ -29,7 +29,7 @@ For $p_n = 2^n$ we have $\frac{p_n}{P_n} \to \frac12$, and the method is not reg
 
 Suppose that one Nörlund method gives a series the sum $s$, and another one gives it the sum $s'$. Could $s$ and $s'$ be different? Neither of the two methods needs to contain the other one. The idea is to find a third method that contains both.
 
-::: theorem thm:smby-norlund-consistent (Regular Nörlund methods agree) {lean="none: Mathlib has no summability methods for divergent series"}
+::: theorem thm:smby-norlund-consistent (Regular Nörlund methods agree)
 Let the Nörlund methods with the weights $p$ and $q$ be regular. If they sum a sequence $(s_n)$ to $s$ and to $s'$, then $s = s'$.
 :::
 
@@ -43,6 +43,9 @@ $$ t_n^r = \sum_{j=0}^{n} \gamma_{nj} \, t_j^q , \qquad \gamma_{nj} = \frac{p_{n
 The numbers $\gamma_{nj}$ are $\ge 0$, and their sum over $j$ is 1. For fixed $j$ we use $R_n \ge q_0 P_n \ge q_0 P_{n-j}$ and get
 $$ 0 \le \gamma_{nj} \le \frac{Q_j}{q_0} \cdot \frac{p_{n-j}}{P_{n-j}} \to 0 , \qquad n \to \infty , $$
 since the method of $p$ is regular. So $(\gamma_{nj})$ is a regular matrix, and $t_n^r \to s'$. If we exchange $p$ and $q$, the numbers $t_n^r$ do not change, and the same argument gives $t_n^r \to s$. So $s = s'$.
+:::
+
+::: lean thm:smby-norlund-consistent
 :::
 
 We did not need to know that the method of $r$ is regular. (It is, as a product of two regular matrices, see @exr:smby-product.)

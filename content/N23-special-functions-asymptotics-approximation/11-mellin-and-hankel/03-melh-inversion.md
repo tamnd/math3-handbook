@@ -29,7 +29,7 @@ The integrand is much smaller than one may expect. For $x = 1$ and $c = 1$ the p
 
 The Fourier transform is defined on $L^2(\mathbb{R})$ as a limit. This gives a Mellin transform for functions whose integral @eq:melh-transform need not converge at any point.
 
-::: theorem thm:melh-parseval (Parseval's formula) {lean="none: Mathlib has Plancherel's theorem for the Fourier transform but not for mellin"}
+::: theorem thm:melh-parseval (Parseval's formula)
 Let $c$ be real, and let $f$ be measurable on $(0, \infty)$ with $\int_0^\infty |f(x)|^2 x^{2c-1} \, dx < \infty$. Then the functions
 $$ t \mapsto \int_{1/N}^{N} f(x) \, x^{c + it - 1} \, dx \qquad (N = 1, 2, 3, \dots) $$ {#eq:melh-truncated}
 converge in $L^2(\mathbb{R})$ to a function, which we call $f^*(c + it)$, and
@@ -41,6 +41,9 @@ If $f(x) x^{c-1}$ is also integrable on $(0, \infty)$, then this $f^*(c + it)$ i
 Let $h(u) = f(e^{-u}) e^{-cu}$. With $x = e^{-u}$ we have $\int |h(u)|^2 \, du = \int_0^\infty |f(x)|^2 x^{2c-1} \, dx$. So $h \in L^2(\mathbb{R})$. Let $h_N$ be $h$ on $[-\ln N, \ln N]$ and 0 elsewhere. It is in $L^1 \cap L^2$, and $h_N \to h$ in $L^2(\mathbb{R})$ by @thm:mct-dominated. As in @eq:melh-fourier the function @eq:melh-truncated is $\hat h_N(\frac{t}{2\pi})$. By @thm:plch-plancherel, $\hat h_N$ converges in $L^2(\mathbb{R})$ to the Plancherel transform $\mathcal{F}h$, and $\int |\mathcal{F}h(\xi)|^2 \, d\xi = \int |h(u)|^2 \, du$. With $\xi = \frac{t}{2\pi}$ this is @eq:melh-parseval.
 
 If $h$ is integrable too, then $\mathcal{F}h = \hat h$ almost everywhere, by the second part of the same theorem.
+:::
+
+::: lean thm:melh-parseval
 :::
 
 As for every unitary operator, there is a version with two functions. If $f$ and $g$ satisfy the condition with the same $c$, then

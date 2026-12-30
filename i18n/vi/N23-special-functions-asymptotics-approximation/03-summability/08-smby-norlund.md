@@ -1,7 +1,7 @@
 ---
 title: "Trung bình Nörlund và sự trùng nhau của các tổng"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/08-smby-norlund.md
-source_hash: "9966b099"
+source_hash: "5c40e82d"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Với $p_n = 2^n$, ta có $\frac{p_n}{P_n} \to \frac12$, và phương pháp khô
 
 Giả sử một phương pháp Nörlund gán cho một chuỗi tổng $s$, và một phương pháp Nörlund khác gán cho chuỗi đó tổng $s'$. Liệu $s$ và $s'$ có thể khác nhau không? Trong hai phương pháp này, không nhất thiết có phương pháp nào bao hàm phương pháp kia. Ý tưởng là tìm một phương pháp thứ ba bao hàm cả hai.
 
-::: theorem thm:smby-norlund-consistent (Các phương pháp Nörlund chính quy cho cùng một tổng) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: theorem thm:smby-norlund-consistent (Các phương pháp Nörlund chính quy cho cùng một tổng)
 Cho các phương pháp Nörlund với các trọng số $p$ và $q$ là chính quy. Nếu chúng lấy được tổng của một dãy $(s_n)$ với các tổng lần lượt là $s$ và $s'$ thì $s = s'$.
 :::
 
@@ -47,6 +47,9 @@ $$ t_n^r = \sum_{j=0}^{n} \gamma_{nj} \, t_j^q , \qquad \gamma_{nj} = \frac{p_{n
 Các số $\gamma_{nj}$ đều $\ge 0$, và tổng của chúng theo $j$ bằng 1. Với $j$ cố định, ta dùng $R_n \ge q_0 P_n \ge q_0 P_{n-j}$ và được
 $$ 0 \le \gamma_{nj} \le \frac{Q_j}{q_0} \cdot \frac{p_{n-j}}{P_{n-j}} \to 0 , \qquad n \to \infty , $$
 vì phương pháp của $p$ là chính quy. Vậy $(\gamma_{nj})$ là một ma trận chính quy, và $t_n^r \to s'$. Nếu ta đổi chỗ $p$ và $q$ thì các số $t_n^r$ không thay đổi, và cùng lập luận đó cho $t_n^r \to s$. Vậy $s = s'$.
+:::
+
+::: lean thm:smby-norlund-consistent
 :::
 
 Ta không cần biết rằng phương pháp của $r$ là chính quy. (Thật ra nó chính quy, vì là tích của hai ma trận chính quy, xem @exr:smby-product.)

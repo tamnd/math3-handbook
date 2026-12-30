@@ -10,7 +10,7 @@ The partial sum $\sum_{n \le N} n = \frac{N^2}{2} + \frac N2$ ends suddenly at $
 $$ \sum_{n=1}^{\infty} a_n \, \eta \Big( \frac nN \Big) $$ {#eq:smby-smooth-sum}
 is a **smooth cutoff sum** of the series. This is the mean of @sec:smby-kernel with $\varepsilon = \frac1N$. For a convergent series it tends to the sum: we apply @thm:smby-cutoff-regular to the real functions $\operatorname{Re} \eta$ and $\operatorname{Re} \eta + \operatorname{Im} \eta$. Both have the value 1 at 0, and they have bounded variation, since $\eta'$ is bounded and $\eta$ has compact support. For a divergent series it need not have a limit, but we can ask how it grows.
 
-::: theorem thm:smby-smooth-cutoff (Smooth cutoff of the sum of all n) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: theorem thm:smby-smooth-cutoff (Smooth cutoff of the sum of all n)
 Let $\eta \colon [0, \infty) \to \mathbb{C}$ have compact support, four continuous derivatives (one-sided at 0) and $\eta(0) = 1$. Then
 $$ \sum_{n=1}^{\infty} n \, \eta \Big( \frac nN \Big) = N^2 \int_0^\infty x \, \eta(x) \, dx - \frac{1}{12} + O \Big( \frac{1}{N^2} \Big) , \qquad N \to \infty . $$ {#eq:smby-smooth-cutoff}
 The number $N$ need not be an integer. The constant in $O$ depends on $\eta$. For the error $\rho_N$ we have
@@ -27,6 +27,9 @@ Here $B_2 = \frac16$ and $B_4 = -\frac1{30}$.
 The remainder is $-\frac{1}{4!} \int_0^b \tilde B_4 f^{(4)} \, dx$. By @eq:eums-bernoulli-size, $|\tilde B_4| \le |B_4| = \frac{1}{30}$, so it is at most
 $$ \frac{1}{720} \int_0^b |f^{(4)}(x)| \, dx = \frac{1}{720 \, N^2} \int_0^\infty |4 \eta'''(u) + u \, \eta^{(4)}(u)| \, du . $$
 The last integral is finite, because $\eta$ has compact support.
+:::
+
+::: lean thm:smby-smooth-cutoff
 :::
 
 The three parts of @eq:smby-smooth-cutoff have different roles. The first part is large, and its factor $C_\eta = \int_0^\infty x \eta(x) \, dx$ depends on the cutoff. The last part tends to 0. The constant $-\frac{1}{12}$ is the same for all $\eta$. It is $\zeta(-1)$ by @prop:gz-zeta-bernoulli, and it comes from $B_2$. In the same way $\sum n^3 \eta(\frac nN)$ has the constant $\zeta(-3) = \frac{1}{120}$, see @exr:smby-zeta-3.

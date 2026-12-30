@@ -50,7 +50,7 @@ We need the error after the correction $T_m$, for $f$ with $2m + 2$ derivatives.
 $$ E_m = \sum_{k=a}^{b} f(k) - \int_a^b f(x) \, dx - \frac{f(a) + f(b)}{2} - \sum_{j=1}^{m} T_j , \qquad m \ge 0 . $$ {#eq:eums-error}
 The *first omitted term* is $T_{m+1}$.
 
-::: corollary cor:eums-remainder (The remainder) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: corollary cor:eums-remainder (The remainder)
 Let $a < b$ be integers, let $m \ge 0$, and let $f \colon [a, b] \to \mathbb{C}$ have $2m + 2$ continuous derivatives. Then
 $$ E_m = \frac{1}{(2m + 2)!} \int_a^b \big( B_{2m+2} - \tilde B_{2m+2}(x) \big) f^{(2m+2)}(x) \, dx , $$ {#eq:eums-remainder}
 and
@@ -61,11 +61,14 @@ $$ |E_m| \le \frac{2 |B_{2m+2}|}{(2m + 2)!} \int_a^b |f^{(2m+2)}(x)| \, dx \le \
 Use @eq:eums-even-form with $m + 1$ in place of $m$. It says that $E_m$ is $T_{m+1}$ minus the integral of $\tilde B_{2m+2} f^{(2m+2)} / (2m + 2)!$. The difference of $f^{(2m+1)}$ at $b$ and $a$ is the integral of $f^{(2m+2)}$, so $T_{m+1} = \frac{B_{2m+2}}{(2m + 2)!} \int_a^b f^{(2m+2)} \, dx$. This proves @eq:eums-remainder. The bound follows from @eq:eums-bernoulli-size, where $\zeta(2m + 2) < 2$.
 :::
 
+::: lean cor:eums-remainder
+:::
+
 For $m = 1$ and the step $h$ the remainder is $\frac{h^4}{24} \int_a^b (B_4 - \tilde B_4) f^{(4)} \, dx$. By @exr:eums-b4, $B_4 - B_4(x) = -x^2 (1 - x)^2$, and this is at most $\frac1{16}$ in absolute value on $[0, 1]$. So the error is at most $\frac{(b - a) h^4}{384} \max |f^{(4)}|$. This is a little better than the bound with $\frac{1}{288}$ in @prop:num-trapezoid-expansion. But N1 did not need that $f^{(4)}$ is continuous.
 
 The function $B_{2m+2} - \tilde B_{2m+2}$ does not change its sign, by @lem:eums-sign. If $f^{(2m+2)}$ does not change its sign either, there is no cancellation in @eq:eums-remainder, and we get a statement on the sign of the error.
 
-::: theorem thm:eums-sign-of-error (The sign of the error) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: theorem thm:eums-sign-of-error (The sign of the error)
 Let $a < b$ be integers, let $m \ge 0$, and let $f \colon [a, b] \to \mathbb{R}$.
 
 1. Let $f$ have $2m + 2$ continuous derivatives, with $f^{(2m+2)} \ge 0$ on $[a, b]$ or $f^{(2m+2)} \le 0$ on $[a, b]$. Then $E_m T_{m+1} \ge 0$ and $|E_m| \le 2 |T_{m+1}|$. So the error is 0 or it has the sign of the first omitted term.
@@ -80,6 +83,9 @@ are $\ge 0$. By @eq:eums-bernoulli-size, $|B_{2m+2} - \tilde B_{2m+2}| \le 2 |B_
 *Part 2.* We use part 1 for $m$ and for $m + 1$. By the first step, $(-1)^m T_{m+1}$ and $(-1)^{m+1} T_{m+2}$ have the same sign, or one of them is 0. So $T_{m+1} T_{m+2} \le 0$. The definition @eq:eums-error gives $E_m = T_{m+1} + E_{m+1}$. The number $E_{m+1}$ is 0 or has the sign of $T_{m+2}$, and it is 0 if $T_{m+2} = 0$. Therefore $E_{m+1} T_{m+1} \le 0$, and
 $$ 0 \le E_m T_{m+1} = T_{m+1}^2 + E_{m+1} T_{m+1} \le T_{m+1}^2 . $$
 If $T_{m+1} \ne 0$, we divide by $T_{m+1}^2$ and get $\theta = E_m / T_{m+1} \in [0, 1]$. If $T_{m+1} = 0$, then $E_m = 0$ by part 1, and each $\theta$ is possible.
+:::
+
+::: lean thm:eums-sign-of-error
 :::
 
 The second part applies to many functions. For $f(x) = x^{-s}$ with $s > 0$ and for $f(x) = e^{-x}$, all derivatives of even order are positive on $(0, \infty)$. For $f(x) = \ln x$ they are all negative. For such functions the partial sums of the corrections are lower and upper bounds in turn. This explains the signs in the table of @ex:eums-basel.

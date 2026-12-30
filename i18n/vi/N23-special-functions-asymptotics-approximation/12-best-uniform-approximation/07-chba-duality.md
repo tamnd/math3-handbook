@@ -1,7 +1,7 @@
 ---
 title: "Tính đối ngẫu và xấp xỉ trung bình"
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/07-chba-duality.md
-source_hash: "89d84b36"
+source_hash: "ac0e6eb8"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $$ 0 \le \frac{\lVert e - tq \rVert_1 - \lVert e \rVert_1}{t} \to D(q) \qquad (t
 
 Nếu $f = p$ chỉ trên một tập có độ đo 0, thì điều kiện là $\int q \operatorname{sgn}(f - p) \, dx = 0$ với mọi $q \in V$. Điều kiện này chỉ phụ thuộc những chỗ mà $f - p$ đổi dấu, và không phụ thuộc độ lớn của $f - p$. Đối với các đa thức, có một cách chọn những chỗ này dùng được cho nhiều hàm $f$ cùng một lúc: đó là các không điểm của $U_{n+1}$. Các không điểm này là $x_k = \cos \frac{k\pi}{n + 2}$ với $1 \le k \le n + 1$, vì $U_{n+1}(\cos \theta) = \frac{\sin (n+2)\theta}{\sin \theta}$.
 
-::: corollary cor:chba-canonical (Nội suy tại các không điểm của $U_{n+1}$) {lean="none: Mathlib có các không điểm của các đa thức Chebyshev loại hai, nhưng không có tiêu chuẩn nào cho xấp xỉ tốt nhất trong không gian L1"}
+::: corollary cor:chba-canonical (Nội suy tại các không điểm của $U_{n+1}$)
 Cho $n \ge 0$.
 
 1. Với mỗi đa thức $q$ bậc nhiều nhất là $n$, ta có $\int_{-1}^1 q \, \operatorname{sgn} U_{n+1} \, dx = 0$.
@@ -68,6 +68,9 @@ $$ \lVert f - p \rVert_1 = \Big| \int_{-1}^1 f \, \operatorname{sgn} U_{n+1} \, 
 *Phần 2.* Có một dấu $\sigma$ với $\operatorname{sgn}(f - p) = \sigma \operatorname{sgn} U_{n+1}$ bên ngoài một tập hữu hạn. Theo phần 1, vế trái của @eq:chba-mean bằng 0 với mọi $q \in \mathcal{P}_n$. Vậy $p$ là tốt nhất. Hơn nữa $\lVert f - p \rVert_1 = \sigma \int (f - p) \operatorname{sgn} U_{n+1} \, dx$, và theo phần 1 số hạng chứa $p$ bằng 0.
 
 *Phần 3.* Hàm $e = f - p$ có $n + 1$ không điểm $x_k$. Nếu hàm này có thêm một không điểm trong $(-1, 1)$, thì theo định lý Rolle, $e'$ có ít nhất $n + 1$ không điểm, $e''$ có ít nhất $n$ không điểm, và cứ thế, và $e^{(n+1)} = f^{(n+1)}$ có ít nhất một không điểm. Nếu $e$ không đổi dấu tại một $x_k$ nào đó, thì $e'(x_k) = 0$, và $e'$ có không điểm này cùng với $n$ không điểm khác ở giữa các $x_k$. Điều này cho cùng mâu thuẫn như trên.
+:::
+
+::: lean cor:chba-canonical
 :::
 
 @fig:chba-mean cho thấy trường hợp $n = 3$.

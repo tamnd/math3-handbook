@@ -8,7 +8,7 @@ On a pond the wave $J_0(|x|)$ has its center at 0. The same wave with its center
 
 For real $a$, $b$ and $\theta$ put $\rho = \sqrt{a^2 + b^2 - 2ab \cos \theta}$. For $a, b \ge 0$ this is the distance between two points at the distances $a$ and $b$ from 0, with the angle $\theta$ between them. The number under the root is $|a - b e^{-i\theta}|^2 \ge 0$. The function $J_0$ is even, so $J_0(\rho)$ would be the same with the other root.
 
-::: theorem thm:bsfn-addition (Neumann's addition theorem) {lean="none: Mathlib has no addition theorem for Complex.besselJ"}
+::: theorem thm:bsfn-addition (Neumann's addition theorem)
 For all real $a$, $b$ and $\theta$,
 $$ J_0 \big( \sqrt{a^2 + b^2 - 2ab \cos \theta} \big) = \sum_{n=-\infty}^{\infty} J_n(a) \, J_n(b) \, e^{in\theta} = J_0(a) J_0(b) + 2 \sum_{n=1}^{\infty} J_n(a) \, J_n(b) \cos n\theta , $$ {#eq:bsfn-neumann}
 and the series converge absolutely, uniformly in $\theta$.
@@ -22,6 +22,9 @@ $$ J_0(\rho) = \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{i\rho \sin(\varphi + \alpha)}
 We put in the two series $e^{ia \sin \varphi} = \sum_n J_n(a) \, e^{in\varphi}$ and $e^{-ib \sin(\varphi - \theta)} = \sum_m J_m(b) \, e^{-im(\varphi - \theta)}$. The second one is the complex conjugate of @eq:bsfn-fourier. By @eq:bsfn-bound both converge absolutely and uniformly in $\varphi$, and so does their product. Term by term only the pairs with $m = n$ remain, and they give $\sum_n J_n(a) J_n(b) \, e^{in\theta}$. For the last form we use $J_{-n}(a) J_{-n}(b) = J_n(a) J_n(b)$.
 :::
 
+::: lean thm:bsfn-addition
+:::
+
 The convergence is fast as soon as $n$ is larger than $a$ and $b$. For $a = 2$, $b = 1$ and $\theta = \frac\pi3$ we have $\rho = \sqrt3$ and $J_0(\sqrt3) = 0.379439$. The terms with $n = 0, \dots, 4$ of the last form are $0.171321$, $0.253788$, $-0.040542$, $-0.005045$ and $-0.000084$, with the sum $0.379438$.
 
 There is a version for all orders, due to Graf. Let $0 < b < a$, let $\theta$ be real, and let $\psi \in (-\frac\pi2, \frac\pi2)$ be the angle with $a - b \cos \theta = \rho \cos \psi$ and $b \sin \theta = \rho \sin \psi$. Then for each complex $\nu$, and for $C = J$ as well as for $C = Y$,
@@ -32,10 +35,13 @@ The proof is in [@watson1922, Section 11.3]. We use the formula nowhere in this 
 
 For waves in space the orders $n + \frac12$ come up, with a factor $z^{-1/2}$. In @eq:bsfn-series this factor removes the only root, so we get functions on the whole plane.
 
-::: definition def:bsfn-spherical (Spherical Bessel functions) {lean="none: Mathlib has no spherical Bessel functions"}
+::: definition def:bsfn-spherical (Spherical Bessel functions)
 Let $n \ge 0$ be an integer. The **spherical Bessel function** $j_n$ is the entire function
 $$ j_n(z) = \frac{\sqrt\pi}{2} \sum_{m=0}^{\infty} \frac{(-1)^m}{m! \, \Gamma(n + m + \frac32)} \Big( \frac z2 \Big)^{n + 2m} . $$ {#eq:bsfn-spherical}
 In the slit plane this is $j_n(z) = \sqrt{\pi/(2z)} \; J_{n+1/2}(z)$.
+:::
+
+::: lean def:bsfn-spherical
 :::
 
 At $z = 0$ the series gives $j_0(0) = 1$ and $j_n(0) = 0$ for $n \ge 1$. The letter $j$ now has two uses. With one index, $j_n(z)$ is a function. With two indices, $j_{\nu,k}$ is a number, a zero of $J_\nu$. For example, the positive zeros of the function $j_0$ are the numbers $j_{1/2,k} = k\pi$.
@@ -52,10 +58,13 @@ For small $z$ the large terms cancel, and the series is the better formula there
 
 In space the wave $e^{i x \cdot \eta}$ with $|\eta| = 1$ moves in the direction $\eta$. At a point $x$ with $|x| = r$ and the angle $\theta$ between $x$ and $\eta$ it is $e^{ir \cos \theta}$. The next theorem writes it as a sum of waves around the origin. Each term is a function of $r$ times a [[legendre-polynomial-ode|Legendre polynomial]] of $\cos \theta$.
 
-::: theorem thm:bsfn-plane-wave (Expansion of a plane wave) {lean="none: Mathlib has no spherical Bessel functions"}
+::: theorem thm:bsfn-plane-wave (Expansion of a plane wave)
 For real $r \ge 0$ and real $\theta$,
 $$ e^{ir \cos \theta} = \sum_{n=0}^{\infty} (2n + 1) \, i^n \, j_n(r) \, P_n(\cos \theta) , $$ {#eq:bsfn-plane-wave}
 and the series converges uniformly in $\theta$, and uniformly for $r$ in each interval $[0, R]$.
+:::
+
+::: lean thm:bsfn-plane-wave
 :::
 
 The plan: with $t = \cos \theta$ we compute the integral of $e^{irt} P_n(t)$. The integral is the coefficient of $P_n$ if a uniformly convergent expansion exists. Then we show that the series with these coefficients converges, and that its sum is $e^{irt}$, because both have the same moments.

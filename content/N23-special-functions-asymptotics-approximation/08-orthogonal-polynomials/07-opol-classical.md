@@ -73,7 +73,7 @@ For example, $L_1^{(\alpha)}(x) = \alpha + 1 - x$ and $L_2^{(0)}(x) = 1 - 2x + \
 
 ## Differential equations
 
-::: proposition prop:opol-classical-ode (The equations of order two) {lean="none: Mathlib has no differential equations for these families"}
+::: proposition prop:opol-classical-ode (The equations of order two)
 1. The polynomials $y = P_n^{(\alpha,\beta)}$, $y = L_n^{(\alpha)}$ and $y = H_n$ satisfy, in this order,
 $$ (1 - x^2) \, y'' + \big( \beta - \alpha - (\alpha + \beta + 2) x \big) \, y' + n (n + \alpha + \beta + 1) \, y = 0 , $$ {#eq:opol-ode-jacobi}
 $$ x \, y'' + (\alpha + 1 - x) \, y' + n \, y = 0 , \qquad y'' - 2x \, y' + 2n \, y = 0 . $$ {#eq:opol-ode}
@@ -89,6 +89,9 @@ Let $y$ be the polynomial of degree $n$ of the family, and let $q$ have a degree
 *Part 2.* Let $x = 1 - 2t$ and $u(t) = y(x)$ with $y = P_n^{(\alpha,\beta)}$. Then $u' = -2y'$, $u'' = 4y''$ and $1 - x^2 = 4t(1 - t)$. The equation @eq:opol-ode-jacobi becomes
 $$ t (1 - t) \, u'' + \big( \alpha + 1 - (\alpha + \beta + 2) t \big) \, u' + n (n + \alpha + \beta + 1) \, u = 0 . $$
 This is the hypergeometric equation with $a = -n$, $b = n + \alpha + \beta + 1$ and $c = \alpha + 1 > 0$. By @prop:hygf-ode a solution that is holomorphic near 0 is a multiple of $F(a, b; c; t)$. The value at $t = 0$ is $y(1) = \frac{(\alpha + 1)_n}{n!}$.
+:::
+
+::: lean prop:opol-classical-ode
 :::
 
 The two formulas for the value at $-1$ check each other. In @eq:opol-hypergeometric the sum of Vandermonde (@cor:hygf-vandermonde) gives $F(-n, n + \alpha + \beta + 1; \alpha + 1; 1) = \frac{(-n - \beta)_n}{(\alpha + 1)_n} = (-1)^n \frac{(\beta + 1)_n}{(\alpha + 1)_n}$, and this agrees with @eq:opol-jacobi-symmetry.

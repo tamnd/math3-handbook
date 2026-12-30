@@ -1,7 +1,7 @@
 ---
 title: "Các đa thức Bernoulli"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/02-eums-bernoulli-polynomials.md
-source_hash: "d322c985"
+source_hash: "4f554eaf"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Mỗi lần lấy tích phân làm cho hàm trơn hơn, như @fig:eums-periodic 
 Các hàm tuần hoàn $\tilde B_1$, $\tilde B_2$ và $\tilde B_3$ trên $[-1, 3]$. Hàm thứ nhất có bước nhảy tại các số nguyên, và các chấm đánh dấu giá trị của nó tại đó. Hàm thứ hai có các điểm góc tại các số nguyên. Hàm thứ ba có đạo hàm liên tục.
 :::
 
-::: proposition prop:eums-fourier (Chuỗi Fourier của các hàm Bernoulli tuần hoàn) {lean="none: Mathlib có trường hợp n ít nhất bằng 2; mối liên hệ sẽ có cùng với mô-đun Lean"}
+::: proposition prop:eums-fourier (Chuỗi Fourier của các hàm Bernoulli tuần hoàn)
 Cho $n \ge 1$. Khi đó
 $$ \tilde B_n(x) = - \frac{n!}{(2\pi i)^n} \sum_{k \ne 0} \frac{e^{2\pi i k x}}{k^n} $$ {#eq:eums-fourier}
 theo nghĩa sau đây.
@@ -118,6 +118,9 @@ $$ S_K(x) = x - \frac12 - \int_{1/2}^{x} \frac{\sin (2K + 1) \pi u}{\sin \pi u} 
 Với $x \in [\delta, 1 - \delta]$, ta có $\sin \pi u \ge \sin \pi \delta$ trên đường lấy tích phân. Trong tích phân từng phần, $\sin (2K + 1) \pi u$ có nguyên hàm $-\cos((2K + 1) \pi u) / ((2K + 1) \pi)$. Vậy đại lượng
 $$ \frac{1}{(2K + 1) \pi} \Big( \frac{2}{\sin \pi \delta} + \frac{\pi}{2 \sin^2 \pi \delta} \Big) $$
 là một cận trên cho giá trị tuyệt đối của tích phân, và cận này tiến tới 0. Giới hạn $x - \frac12$ là $\tilde B_1(x)$.
+:::
+
+::: lean prop:eums-fourier
 :::
 
 Tại một số nguyên, các tổng riêng với $n = 1$ có giới hạn 0, trung bình của hai giới hạn một phía của $\tilde B_1$, chứ không phải giá trị $-\frac12$. Trong một tích phân, sự khác nhau này không ảnh hưởng gì.

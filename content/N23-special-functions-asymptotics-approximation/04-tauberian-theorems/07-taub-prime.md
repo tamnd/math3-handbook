@@ -30,7 +30,7 @@ To use Wiener's theorem we need a function as kernel, and not a sum. So we take 
 $$ h(u) = \begin{cases} e^{-u} \psi(e^u) & (u \ge 0) , \\ 0 & (u < 0) , \end{cases} \qquad k(v) = \begin{cases} e^{-v} \lfloor e^v \rfloor & (v \ge 0) , \\ 0 & (v < 0) . \end{cases} $$ {#eq:taub-prime-functions}
 Both functions are bounded, and both are 0 on the negative axis. So $(h * k)(u) = \int_0^u h(u - v) k(v) \, dv$ is a finite integral for $u \ge 0$, and it is 0 for $u < 0$.
 
-::: lemma lem:taub-ingham (The mean of ψ) {lean="none: Mathlib has the bound of Chebyshev and no convolution of this kind"}
+::: lemma lem:taub-ingham (The mean of ψ)
 For $u \ge 0$ we have
 $$ | (h * k)(u) - (u - 2) | \le e^{-u} \Big( 2 + u + \frac{u^2}{2} \Big) . $$
 :::
@@ -41,6 +41,9 @@ $$ \int_1^x T(t) \, \frac{dt}{t} = \sum_{n \le x} \int_n^x \psi \Big( \frac tn \
 In the last integral we put $y = x e^{-v}$. It becomes $\int_0^u \lfloor e^v \rfloor \, \psi(e^{u - v}) \, dv = e^u (h * k)(u)$. Therefore
 $$ (h * k)(u) = \frac1x \int_1^x T(t) \, \frac{dt}{t} . $$
 By @eq:taub-factorial-size, $\frac{T(t)}{t}$ differs from $\ln t - 1 + \frac1t$ by at most $\frac{\ln t}{t}$. The integral of $\ln t - 1 + \frac1t$ over $[1, x]$ is $x \ln x - 2x + 2 + \ln x$, and the integral of $\frac{\ln t}{t}$ is $\frac12 (\ln x)^2$. We divide by $x = e^u$ and get the claim.
+:::
+
+::: lean lem:taub-ingham
 :::
 
 The function $k$ is not integrable, because $k(v) \to 1$. This agrees with the growth of $h * k$. We remove the growth by a combination of shifted copies. Let
@@ -57,7 +60,7 @@ The kernel $K$ on $[0, 6]$. For $n = 1, 2, 3, \dots$ it jumps upward by $\frac2n
 
 ## The transform of the kernel
 
-::: lemma lem:taub-kernel-transform (The transform of K) {lean="none: Mathlib has no transform of this kernel, but it has riemannZeta_ne_zero_of_one_le_re"}
+::: lemma lem:taub-kernel-transform (The transform of K)
 Let $\xi \in \mathbb{R}$ and $z = 2\pi i \xi$. Then $\hat K(0) = 1 + \sqrt2$, and for $\xi \ne 0$
 $$ \hat K(\xi) = \big( 2 - e^{-z} - e^{-\sqrt2 \, z} \big) \, \frac{\zeta(1 + z)}{1 + z} . $$ {#eq:taub-kernel-transform}
 Moreover $\hat K(\xi) \ne 0$ for all $\xi \in \mathbb{R}$.
@@ -71,6 +74,9 @@ The interchange is allowed by @thm:fub-fubini, because the same calculation with
 *The limit.* Let $z = \sigma + 2\pi i \xi$ and $\sigma \to 0+$. On the left, $|K(v) e^{-zv}| \le |K(v)|$, so dominated convergence (@thm:mct-dominated) gives $\hat K(\xi)$. On the right, let first $\xi \ne 0$. Then $\zeta$ is continuous at $1 + 2\pi i \xi$ by @thm:gz-zeta-continuation, and we get the formula. For $\xi = 0$ the same theorem says that $z \, \zeta(1 + z) \to 1$ as $z \to 0$. Moreover $\frac1z (2 - e^{-z} - e^{-\sqrt2 z}) \to 1 + \sqrt2$. So $\hat K(0) = 1 + \sqrt2$.
 
 *No zero.* Let $\xi \ne 0$. By @thm:gz-no-zeros-line, $\zeta(1 + 2\pi i \xi) \ne 0$. Suppose that $e^{-iy} + e^{-i \sqrt2 y} = 2$ with $y = 2\pi \xi$. Two numbers of absolute value 1 have the sum 2 only if both are 1. So $y = 2\pi m$ and $\sqrt2 \, y = 2\pi n$ with integers $m, n$, and $m \ne 0$. Then $\sqrt2 = \frac nm$, and this is false.
+:::
+
+::: lean lem:taub-kernel-transform
 :::
 
 Now we see why $K$ has two different shifts. With $2k(v) - 2k(v - 1)$ the factor would be $2 (1 - e^{-z})$, and it is 0 at each integer $\xi$. A second shift that is not a rational multiple of the first one removes all these zeros except the one at $\xi = 0$, where the pole of $\zeta$ cancels it. But near a point where both numbers $e^{-z}$ and $e^{-\sqrt2 z}$ are close to 1 the factor is small.

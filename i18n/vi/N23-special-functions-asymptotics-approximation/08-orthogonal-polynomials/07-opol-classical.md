@@ -1,7 +1,7 @@
 ---
 title: "Các họ cổ điển"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/07-opol-classical.md
-source_hash: "374ce074"
+source_hash: "0d583c28"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Ví dụ, $L_1^{(\alpha)}(x) = \alpha + 1 - x$ và $L_2^{(0)}(x) = 1 - 2x + \fra
 
 ## Các phương trình vi phân
 
-::: proposition prop:opol-classical-ode (Các phương trình cấp hai) {lean="none: Mathlib không có phương trình vi phân của các họ này"}
+::: proposition prop:opol-classical-ode (Các phương trình cấp hai)
 1. Các đa thức $y = P_n^{(\alpha,\beta)}$, $y = L_n^{(\alpha)}$ và $y = H_n$ lần lượt thỏa mãn
 $$ (1 - x^2) \, y'' + \big( \beta - \alpha - (\alpha + \beta + 2) x \big) \, y' + n (n + \alpha + \beta + 1) \, y = 0 , $$ {#eq:opol-ode-jacobi}
 $$ x \, y'' + (\alpha + 1 - x) \, y' + n \, y = 0 , \qquad y'' - 2x \, y' + 2n \, y = 0 . $$ {#eq:opol-ode}
@@ -93,6 +93,9 @@ Cho $y$ là đa thức bậc $n$ của họ, và cho $q$ có bậc nhỏ hơn $n
 *Phần 2.* Đặt $x = 1 - 2t$ và $u(t) = y(x)$ với $y = P_n^{(\alpha,\beta)}$. Khi đó $u' = -2y'$, $u'' = 4y''$ và $1 - x^2 = 4t(1 - t)$. Phương trình @eq:opol-ode-jacobi trở thành
 $$ t (1 - t) \, u'' + \big( \alpha + 1 - (\alpha + \beta + 2) t \big) \, u' + n (n + \alpha + \beta + 1) \, u = 0 . $$
 Đây là phương trình siêu bội với $a = -n$, $b = n + \alpha + \beta + 1$ và $c = \alpha + 1 > 0$. Theo @prop:hygf-ode, một nghiệm chỉnh hình ở gần 0 là một bội của $F(a, b; c; t)$. Giá trị tại $t = 0$ là $y(1) = \frac{(\alpha + 1)_n}{n!}$.
+:::
+
+::: lean prop:opol-classical-ode
 :::
 
 Hai công thức cho giá trị tại $-1$ kiểm tra lẫn nhau. Trong @eq:opol-hypergeometric, tổng Vandermonde (@cor:hygf-vandermonde) cho $F(-n, n + \alpha + \beta + 1; \alpha + 1; 1) = \frac{(-n - \beta)_n}{(\alpha + 1)_n} = (-1)^n \frac{(\beta + 1)_n}{(\alpha + 1)_n}$, và kết quả này phù hợp với @eq:opol-jacobi-symmetry.

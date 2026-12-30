@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Borel"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/05-smby-borel.md
-source_hash: "05829bc9"
+source_hash: "40ee8908"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Theo @eq:smby-borel-derivative, $e^{-T} S(T) - a_0 = \int_0^T e^{-t} a'(t) \, dt
 
 ## Chuỗi hình học
 
-::: proposition prop:smby-borel-geometric (Tổng Borel của chuỗi hình học) {lean="none: Mathlib không có phép lấy tổng Borel"}
+::: proposition prop:smby-borel-geometric (Tổng Borel của chuỗi hình học)
 Cho $z \in \mathbb{C}$. Chuỗi $\sum_{n \ge 0} z^n$ khả tổng Borel khi và chỉ khi $\operatorname{Re} z < 1$, và khi đó tổng Borel của nó là $\frac{1}{1 - z}$. Dạng mũ lấy được tổng của chuỗi này với đúng những $z$ đó.
 :::
 
@@ -59,6 +59,9 @@ $$ I(T) = \int_0^T e^{(z - 1) t} \, dt = \frac{1 - e^{(z - 1) T}}{1 - z} . $$
 Nếu $\operatorname{Re} z < 1$ thì $e^{(z-1)T} \to 0$, và giới hạn là $\frac{1}{1 - z}$. Nếu $\operatorname{Re} z > 1$ thì $|e^{(z-1)T}| \to \infty$. Nếu $\operatorname{Re} z = 1$ và $z \ne 1$ thì $e^{(z-1)T}$ chạy quanh đường tròn đơn vị với tốc độ không đổi $|z - 1| > 0$, và không có giới hạn.
 
 Theo @eq:smby-borel-forms, dạng mũ có $E(T) = I(T) + e^{(z-1)T}$. Với $\operatorname{Re} z < 1$, hàm này có cùng giới hạn. Nếu $E$ có giới hạn thì $I$ cũng có giới hạn, nên không thể có $z$ nào khác.
+:::
+
+::: lean prop:smby-borel-geometric
 :::
 
 Chuỗi $1 + z + z^2 + \cdots$ chỉ hội tụ với $|z| < 1$, và phương pháp Abel lấy được tổng của chuỗi này với $|z| \le 1$, $z \ne 1$. Phương pháp Borel lấy được tổng của nó trong một nửa mặt phẳng. Trong nửa mặt phẳng này, tổng luôn là giá trị của thác triển chỉnh hình $\frac{1}{1 - z}$. @fig:smby-regions cho thấy tập này cùng với đĩa của một phương pháp Euler trong @sec:smby-euler.

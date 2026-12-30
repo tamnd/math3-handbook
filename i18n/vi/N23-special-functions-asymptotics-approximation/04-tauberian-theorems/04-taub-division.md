@@ -1,7 +1,7 @@
 ---
 title: "Phép chia trên một tập compact các tần số"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/04-taub-division.md
-source_hash: "9c587162"
+source_hash: "bab04f20"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Tam giác $\hat F_r$ (nét chấm), tam giác $2 \hat F_{2r}$ (nét đứt), và
 
 Hàm $\hat k$ liên tục, nên trên một khoảng ngắn quanh $\xi_0$, hàm này gần với hằng số $\hat k(\xi_0)$. Ta cần điều đó theo một nghĩa mạnh hơn: theo chuẩn của $L^1$, chứ không chỉ cho các giá trị của các biến đổi.
 
-::: lemma lem:taub-local (Một hình thang hẹp) {lean="none: Mathlib không có các nhân có biến đổi Fourier là hình thang"}
+::: lemma lem:taub-local (Một hình thang hẹp)
 Cho $k \in L^1(\mathbb{R})$ và $\xi_0 \in \mathbb{R}$. Khi đó
 $$ \lVert k * V_{r, \xi_0} - \hat k(\xi_0) V_{r, \xi_0} \rVert_1 \to 0 \qquad (r \to 0+) . $$
 :::
@@ -48,11 +48,14 @@ $$ (k * V_{r, \xi_0})(x) - \hat k(\xi_0) V_{r, \xi_0}(x) = \int k(y) \, e^{2\pi 
 Đặt $\omega(a) = \int |V_1(x - a) - V_1(x)| \, dx$. Vì $V_r(x) = r V_1(rx)$, tích phân của $|V_r(x - y) - V_r(x)|$ theo $x$ là $\omega(ry)$. Theo @thm:fub-tonelli, chuẩn trong bổ đề không vượt quá $\int |k(y)| \, \omega(ry) \, dy$. Ở đây $\omega \le 6$, và với mỗi $y$, $\omega(ry) \to 0$ khi $r \to 0+$ theo @prop:lsp-translation. Vậy định lý hội tụ bị trội với cận $6 |k|$ cho giới hạn 0.
 :::
 
+::: lean lem:taub-local
+:::
+
 Chứng minh dùng sự kiện là $V_r$ trở nên rộng và thoải khi $r \to 0$. Một hàm rộng thay đổi ít khi bị tịnh tiến, và $k * V_r$ là một trung bình của các bản tịnh tiến.
 
 ## Phép chia
 
-::: lemma lem:taub-division (Bổ đề chia của Wiener) {lean="none: Mathlib không có định lý chia nào cho biến đổi Fourier của các hàm khả tích"}
+::: lemma lem:taub-division (Bổ đề chia của Wiener)
 Cho $A \ge 0$, và cho $g \in L^1(\mathbb{R})$ với $\hat g(\xi) = 0$ khi $|\xi| > A$.
 
 1. Cho $k \in L^1(\mathbb{R})$ thỏa mãn $\hat k(\xi) \ne 0$ với mọi $\xi \in [-A, A]$. Khi đó có $u \in L^1(\mathbb{R})$ sao cho $g = k * u$.
@@ -77,6 +80,9 @@ $$ \hat G_m(\xi) = \max \Big( 0, 1 - \frac{|\xi - m \eta|}{\eta} \Big) \, \hat g
 Với $|\xi| \le A$, điểm $\xi$ nằm giữa hai điểm kề nhau $m\eta$ và $(m + 1)\eta$. Hai tam giác ứng với hai điểm đó có tổng bằng 1, và mọi tam giác khác bằng 0 tại $\xi$ (@fig:taub-division). Vậy $\sum_m \hat G_m = \hat g$, và $\sum_m G_m = g$ theo @cor:ftr-injective.
 
 Mỗi điểm $m \eta$ thuộc một trong các khoảng đã chọn, nên $|m \eta - c_j| < \frac12 r_{c_j}$ với một chỉ số $j = j(m)$ nào đó. Khi đó $\hat G_m$ bằng 0 ở ngoài $[c_j - r_{c_j}, c_j + r_{c_j}]$, vì $\eta \le \frac12 r_{c_j}$. Theo bước 1, $G_m = k_{c_j} * v_m$ với $v_m \in L^1(\mathbb{R})$. Ta cộng theo $m$ và gom các số hạng có cùng $j$. Như vậy ta được khẳng định với $k_j = k_{c_j}$ và $u_j = \sum_{j(m) = j} v_m$.
+:::
+
+::: lean lem:taub-division
 :::
 
 ::: figure fig:taub-division {fig=n23-taub-division width=0.85}
