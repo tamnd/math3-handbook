@@ -6,7 +6,7 @@ We start with a fixed number $n \ge 1$ of variables. This section defines the sy
 
 ## The action of the symmetric group
 
-A monomial in $x_1, \dots, x_n$ is $x^\alpha = x_1^{\alpha_1} x_2^{\alpha_2} \cdots x_n^{\alpha_n}$, where the exponent $\alpha = (\alpha_1, \dots, \alpha_n)$ is a vector of integers $\alpha_i \ge 0$. Its degree is $\lvert \alpha \rvert = \alpha_1 + \dots + \alpha_n$. A permutation $\sigma$ in the [[symmetric-group|symmetric group]] $S_n$ acts on the [[polynomial-ring|polynomial ring]] $\mathbb{Z}[x_1, \dots, x_n]$ by the rule $\sigma \cdot x_i = x_{\sigma(i)}$. This extends in one way to a ring homomorphism, and
+A monomial in $x_1, \dots, x_n$ is $x^\alpha = x_1^{\alpha_1} x_2^{\alpha_2} \cdots x_n^{\alpha_n}$, where the exponent $\alpha = (\alpha_1, \dots, \alpha_n)$ is a vector of integers $\alpha_i \ge 0$. Its degree is $\lvert \alpha \rvert = \alpha_1 + \dots + \alpha_n$. A permutation $\sigma$ in the symmetric group $S_n$ acts on the polynomial ring $\mathbb{Z}[x_1, \dots, x_n]$ by the rule $\sigma \cdot x_i = x_{\sigma(i)}$. This extends in one way to a ring homomorphism, and
 
 $$ \sigma \cdot x^\alpha = x_{\sigma(1)}^{\alpha_1} \cdots x_{\sigma(n)}^{\alpha_n} . $$
 
