@@ -1,0 +1,7 @@
+# The labels of figs/F10/f10-cotp-collapse.py in Vietnamese.
+'$\text{decides } 0 \in X$': '$\text{quyết định } 0 \in X$'
+'$\text{decides } 1 \in X$': '$\text{quyết định } 1 \in X$'
+'$\text{decides } 2 \in X$': '$\text{quyết định } 2 \in X$'
+'the union': 'hợp'
+alt:
+  f10-cotp-collapse: "Năm hàng, mỗi hàng mười hai ô, cho các vị trí 0 đến 11 của omega 1. Các hàng q0 đến q3: q0 có vị trí 0 với chữ a; q1 thêm vị trí 3 với b; q2 thêm các vị trí 4 và 9 với c và d; q3 thêm vị trí 1 với e. Bên phải, q1, q2 và q3 quyết định xem 0, 1 và 2 có thuộc X hay không. Tiếp theo là một khoảng chấm chấm, và hàng cuối cùng, hợp q, có các vị trí 0, 1, 3, 4 và 9 với các chữ a, e, b, c và d."

@@ -621,7 +621,7 @@ level: graduate
 prereqs: [G5]
 pages: 350
 msc: [54F, 54D]
-status: planned
+status: writing
 ```
 
 **Why read it.** Peano's curve fills a square, so what does dimension mean? This volume gives three answers, shows that they agree for separable metric spaces, and proves that R^n has dimension n. Then it opens the strange compact spaces that topology has found: the pseudo-arc, the Hilbert cube and the spaces built from them.

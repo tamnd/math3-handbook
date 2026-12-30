@@ -9884,6 +9884,67 @@
     vi: [các nhóm tựa mảnh]
   home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [characteristic-two-type-group]
+- id: higher-weyl-algebra
+  term:
+    en: Weyl algebra in n variables
+    vi: đại số Weyl n biến
+  forms:
+    en: [Weyl algebras in n variables]
+  home: A18/01-weyl-algebra/02-weya-basis
+  prerequisites: [weyl-algebra, polynomial-ring, commutator]
+- id: filtered-ring
+  term:
+    en: filtered ring
+    vi: vành lọc
+  forms:
+    en: [filtered rings]
+    vi: [các vành lọc]
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [ring]
+- id: symbol-of-operator
+  term:
+    en: symbol of a differential operator
+    vi: ký hiệu của toán tử vi phân
+  forms:
+    en: [symbol, symbols]
+    vi: [ký hiệu]
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [filtered-ring, higher-weyl-algebra]
+- id: bernstein-filtration
+  term:
+    en: Bernstein filtration
+    vi: lọc Bernstein
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [filtered-ring, higher-weyl-algebra]
+- id: differential-operator-ring
+  term:
+    en: ring of differential operators
+    vi: vành các toán tử vi phân
+  forms:
+    en: [rings of differential operators, differential operator, differential operators]
+    vi: [toán tử vi phân]
+  home: A18/01-weyl-algebra/06-weya-operators
+  prerequisites: [higher-weyl-algebra, polynomial-ring, commutator]
+- id: stafford-theorem
+  term:
+    en: Stafford's theorem
+    vi: định lý Stafford
+  home: A18/01-weyl-algebra/07-weya-left-ideals
+  prerequisites: [higher-weyl-algebra]
+- id: dixmier-conjecture
+  term:
+    en: Dixmier conjecture
+    vi: giả thuyết Dixmier
+  forms:
+    en: [conjecture of Dixmier, problem of Dixmier]
+  home: A18/01-weyl-algebra/08-weya-dixmier
+  prerequisites: [higher-weyl-algebra, simple-ring]
+- id: jacobian-conjecture
+  term:
+    en: Jacobian conjecture
+    vi: giả thuyết Jacobi
+  home: A18/01-weyl-algebra/08-weya-dixmier
+  prerequisites: [jacobian-determinant, polynomial-ring]
 # A20 Kac-Moody Algebras, Chapter 1: generalized Cartan matrices.
 # generalized-cartan-matrix generalizes cartan-matrix (A9): each Cartan matrix of A9, transposed, is a generalized Cartan matrix of finite type.
 - id: generalized-cartan-matrix
@@ -9958,3 +10019,68 @@
     vi: [các ma trận hyperbolic]
   home: A20/01-generalized-cartan-matrices/08-gcmx-hyperbolic
   prerequisites: [indefinite-cartan-matrix, affine-cartan-matrix]
+# A20 Kac-Moody Algebras, Chapter 2: Kac-Moody algebras by generators and relations.
+# kac-moody-algebra generalizes semisimple-lie-algebra (A9): a semisimple algebra with Cartan matrix C is g(C^T).
+- id: realization-of-matrix
+  term:
+    en: realization of a matrix
+    vi: thể hiện của ma trận
+  forms:
+    en: [realization, realizations, realizations of a matrix]
+    vi: [các thể hiện của ma trận]
+  home: A20/02-kac-moody-by-generators/02-kmal-realization
+  prerequisites: [generalized-cartan-matrix, dual-space]
+- id: kac-moody-algebra
+  term:
+    en: Kac-Moody algebra
+    vi: đại số Kac-Moody
+  forms:
+    en: [Kac-Moody algebras]
+    vi: [các đại số Kac-Moody]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [realization-of-matrix, free-lie-algebra, lie-ideal, semisimple-lie-algebra]
+- id: chevalley-generators
+  term:
+    en: Chevalley generators
+    vi: các phần tử sinh Chevalley
+  forms:
+    en: [Chevalley generator]
+    vi: [phần tử sinh Chevalley]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [kac-moody-algebra]
+- id: chevalley-involution
+  term:
+    en: Chevalley involution
+    vi: phép đối hợp Chevalley
+  forms:
+    en: [Chevalley involutions]
+    vi: [các phép đối hợp Chevalley]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [kac-moody-algebra, chevalley-generators]
+- id: lie-triangular-decomposition
+  term:
+    en: triangular decomposition
+    vi: phân tích tam giác
+  forms:
+    en: [triangular decompositions]
+    vi: [các phân tích tam giác]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [kac-moody-algebra, root-space-decomposition]
+- id: kac-moody-root-multiplicity
+  term:
+    en: multiplicity of a root
+    vi: bội của một nghiệm
+  forms:
+    en: [root multiplicity, root multiplicities, multiplicities of roots]
+    vi: [bội của nghiệm, các bội của nghiệm]
+  home: A20/02-kac-moody-by-generators/04-kmal-algebra
+  prerequisites: [kac-moody-algebra, root-space]
+- id: locally-nilpotent-operator
+  term:
+    en: locally nilpotent operator
+    vi: toán tử lũy linh địa phương
+  forms:
+    en: [locally nilpotent operators, locally nilpotent]
+    vi: [các toán tử lũy linh địa phương, lũy linh địa phương]
+  home: A20/02-kac-moody-by-generators/06-kmal-serre
+  prerequisites: [nilpotent-operator]
