@@ -23,7 +23,7 @@ Put $H(x, s) = G(x, u(x) s)$. The point $(x, u(x) s)$ lies in $U$: for $x \in N$
 :::
 
 ::: figure fig:anrs-borsuk {fig=g27-anrs-borsuk width=0.85}
-The product $X \times I$ with $X$ an interval drawn across and $I$ drawn upwards. The closed set $Z = X \times \{ 0 \} \cup A \times I$ is dark, the open set $U$ on which the map extends is light grey, and the tube $N \times I$ round $A \times I$ is shaded. The extension $H$ follows $G$ at the height $u(x) s$, which is $0$ outside $N$.
+The product $X \times I$ with $X$ an interval drawn across and $I$ drawn upwards. The closed set $Z = X \times \{ 0 \} \cup A \times I$ is dark, the open set $U$ on which the map extends is light grey, and the tube $N \times I$ round $A \times I$ is shaded. The dashed curve is the graph of $u$. The extension $H$ follows $G$ at the height $u(x) s$, which is $0$ outside $N$.
 :::
 
 Compare @thm:cw-hep. There the pair $(X, A)$ is a CW pair and $Y$ is any space. Here $A$ is any closed set of a metrizable space, for example $\{ 0 \} \cup \{ 1/n : n \ge 1 \} \subseteq I$, which is no subcomplex of a CW structure on $I$. The price is that $Y$ must be an ANR.

@@ -1298,6 +1298,9 @@ symbols:
         meaning: 'the total charge of a group of points'
       - scope: A15/09-classical-groups
         meaning: 'a nondegenerate quadratic form on a space over a finite field'
+      - scope: G27/09-absolute-retracts
+        meaning: 'the Hilbert cube [0, 1]^N'
+        concept: hilbert-cube
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -2538,6 +2541,9 @@ symbols:
       - scope: N23/13-jackson-and-bernstein
         meaning: 'the Fejér kernel of order n'
         concept: fejer-kernel
+      - scope: G27/09-absolute-retracts
+        meaning: 'the free group on a_1, ..., a_n'
+        concept: free-group
   - latex: '\binom{.}{.}'
     meaning: the binomial coefficient n choose k
     concept: binomial-coefficient
@@ -12423,6 +12429,9 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'the almost complex structure of a Riemann surface'
         concept: almost-complex-structure
+      - scope: G27/09-absolute-retracts
+        meaning: 'the Kuratowski-Wojdysławski embedding of a metric space into the bounded functions on it'
+        concept: kuratowski-wojdyslawski-embedding
   # T4 Elliptic Curves, Chapter 3
   - latex: '\psi_{.}'
     meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
@@ -13414,6 +13423,9 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the sum of the weights w_i of k dates'
         concept: inverse-variance-weighted-mean
+      - scope: G27/09-absolute-retracts
+        meaning: 'the Hawaiian earring, the union of the circles C_n of radius 1/n with centre (1/n, 0)'
+        concept: hawaiian-earring
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})

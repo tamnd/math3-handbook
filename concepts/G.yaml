@@ -15424,3 +15424,83 @@
   home: G27/02-paracompact-spaces/06-pcpt-nerves
   prerequisites: [nerve-of-cover, partition-of-unity]
   mathlib: none
+- id: absolute-retract
+  term:
+    en: absolute retract
+    vi: co rút tuyệt đối
+  forms:
+    en: [absolute retracts, AR, ARs]
+    vi: [các co rút tuyệt đối]
+  home: G27/09-absolute-retracts/02-anrs-definitions
+  prerequisites: [topological-retraction, metrizable-space]
+  mathlib: none
+- id: absolute-neighborhood-retract
+  term:
+    en: absolute neighbourhood retract
+    vi: co rút lân cận tuyệt đối
+  forms:
+    en: [absolute neighbourhood retracts, ANR, ANRs]
+    vi: [các co rút lân cận tuyệt đối]
+  home: G27/09-absolute-retracts/02-anrs-definitions
+  prerequisites: [topological-retraction, metrizable-space]
+  mathlib: none
+- id: absolute-extensor
+  term:
+    en: absolute extensor
+    vi: không gian mở rộng tuyệt đối
+  forms:
+    en: [absolute extensors, AE, ANE, absolute neighbourhood extensor]
+    vi: [các không gian mở rộng tuyệt đối]
+  home: G27/09-absolute-retracts/02-anrs-definitions
+  prerequisites: [metrizable-space, closed-set]
+  mathlib: none
+- id: dugundji-extension-theorem
+  term:
+    en: Dugundji's extension theorem
+    vi: định lý mở rộng Dugundji
+  forms:
+    en: [Dugundji extension theorem]
+    vi: [định lý Dugundji]
+  home: G27/09-absolute-retracts/03-anrs-dugundji
+  prerequisites: [metric-space, normed-space, convex-set, partition-of-unity]
+  mathlib: none
+- id: kuratowski-wojdyslawski-embedding
+  term:
+    en: Kuratowski-Wojdysławski embedding
+    vi: phép nhúng Kuratowski-Wojdysławski
+  forms:
+    en: [Kuratowski embedding]
+    vi: [phép nhúng Kuratowski]
+  home: G27/09-absolute-retracts/04-anrs-ar-ae
+  prerequisites: [metric-space, normed-space, convex-set]
+  mathlib: none
+- id: locally-contractible
+  term:
+    en: locally contractible space
+    vi: không gian co rút được địa phương
+  forms:
+    en: [locally contractible, locally contractible spaces]
+    vi: [co rút được địa phương]
+  home: G27/09-absolute-retracts/05-anrs-examples
+  prerequisites: [contractible-space, homotopy]
+  mathlib: LocallyContractibleSpace
+- id: borsuk-homotopy-extension
+  term:
+    en: Borsuk's homotopy extension theorem
+    vi: định lý mở rộng đồng luân Borsuk
+  forms:
+    en: [Borsuk homotopy extension theorem]
+    vi: [định lý Borsuk về mở rộng đồng luân]
+  home: G27/09-absolute-retracts/06-anrs-borsuk
+  prerequisites: [homotopy-extension-property, absolute-neighborhood-retract]
+  mathlib: none
+- id: hawaiian-earring
+  term:
+    en: Hawaiian earring
+    vi: bông tai Hawaii
+  forms:
+    en: [Hawaiian earrings]
+    vi: [các bông tai Hawaii]
+  home: G27/09-absolute-retracts/08-anrs-earring
+  prerequisites: [fundamental-group, absolute-neighborhood-retract]
+  mathlib: none
