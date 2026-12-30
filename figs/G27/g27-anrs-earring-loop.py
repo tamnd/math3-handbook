@@ -24,7 +24,7 @@ S = {n for n in range(1, 11) if n % 2 == 1}
 ALT = ("Two panels. (a) A horizontal segment from 0 to 1, cut at 1/2, 3/4, 7/8 and so on into pieces J 1, J 2, J 3 "
        "and more, each half as long as the one before. The pieces J 1, J 3, J 5, J 7 are dark and the even ones are "
        "light. (b) Ten circles that touch at one point 0 and shrink, as in the Hawaiian earring. The first, third, "
-       "fifth, seventh and ninth circles are dark, and the others are grey.")
+       "fifth, seventh and ninth circles are dark, and the others are grey. The largest is labelled C 1.")
 
 
 @figure("g27-anrs-earring-loop", size=(FULL * 0.9, 1.7), panels=2, share=False, alt=ALT)

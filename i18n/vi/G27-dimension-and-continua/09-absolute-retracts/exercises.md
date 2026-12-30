@@ -19,7 +19,7 @@ Chỉ ra rằng mỗi không gian mêtric hữu hạn là một ANR, và nó là
 :::
 
 ::: exercise exr:anrs-close-sphere {level=2}
-Cho $f, g \colon T \to S^n$ là các ánh xạ với $|f(t) - g(t)| < 2$ với mọi $t$. Chỉ ra rằng $f \simeq g$.
+Cho $f, g \colon T \to S^n$ là các ánh xạ sao cho $|f(t) - g(t)| < 2$ với mọi $t$. Chỉ ra rằng $f \simeq g$.
 :::
 
 ::: exercise exr:anrs-contractible {level=2}

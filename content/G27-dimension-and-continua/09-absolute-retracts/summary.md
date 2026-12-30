@@ -5,7 +5,7 @@ title: Summary
 - A metrizable space is an AR when each closed copy of it is a retract of the whole space, and an ANR when each closed copy is a retract of a neighbourhood (@def:anrs-ar, @def:anrs-anr).
 - Dugundji's theorem extends maps from closed sets of metric spaces into normed spaces, with values in the convex hull (@thm:anrs-dugundji).
 - The Kuratowski-Wojdysławski embedding makes each metric space a closed set of a convex set. So ARs are the AEs and ANRs are the ANEs (@thm:anrs-ar-ae).
-- Convex sets, $Q$ and cones over compact ANRs are ARs, and finite polyhedra are ANRs. Retracts, open sets and finite products keep these classes, and ANRs are locally contractible (@thm:anrs-polyhedra, @prop:anrs-permanence, @prop:anrs-locally-contractible).
+- Convex sets, $Q$ and cones over compact ANRs are ARs, and finite polyhedra are ANRs. Retracts and finite products keep both classes, open sets of ANRs are ANRs, and ANRs are locally contractible (@thm:anrs-polyhedra, @prop:anrs-permanence, @prop:anrs-locally-contractible).
 - Homotopies into ANRs extend from closed sets, and close maps into ANRs are homotopic (@thm:anrs-homotopy-extension, @prop:anrs-close-maps).
 - A compact ANR is dominated by a finite polyhedron, and compact ARs have the fixed point property (@thm:anrs-domination, @prop:anrs-fixed-point).
 - The Hawaiian earring is not an ANR, and its fundamental group is uncountable (@prop:anrs-earring-not-anr, @prop:anrs-earring-uncountable).

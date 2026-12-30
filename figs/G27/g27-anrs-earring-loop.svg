@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.05pt" height="119.15pt" viewBox="0 0 320.05 119.15">
 <!-- figure g27-anrs-earring-loop from figs/G27/g27-anrs-earring-loop.py, function plot; fig:anrs-earring-loop -->
-<metadata id="m3-figure">{"name": "g27-anrs-earring-loop", "source": "figs/G27/g27-anrs-earring-loop.py", "function": "plot", "labels": ["fig:anrs-earring-loop"], "sha256": "fa785765b59b7f8085b6e2b482bb489e4b7ba2327108cff658329adecd35d863", "alt": "Two panels. (a) A horizontal segment from 0 to 1, cut at 1/2, 3/4, 7/8 and so on into pieces J 1, J 2, J 3 and more, each half as long as the one before. The pieces J 1, J 3, J 5, J 7 are dark and the even ones are light. (b) Ten circles that touch at one point 0 and shrink, as in the Hawaiian earring. The first, third, fifth, seventh and ninth circles are dark, and the others are grey."}</metadata>
+<metadata id="m3-figure">{"name": "g27-anrs-earring-loop", "source": "figs/G27/g27-anrs-earring-loop.py", "function": "plot", "labels": ["fig:anrs-earring-loop"], "sha256": "83f3dffbc718ddff1e5c8d95d77e67c8aba98af9cb9e1924f3b727c4b8b6b62b", "alt": "Two panels. (a) A horizontal segment from 0 to 1, cut at 1/2, 3/4, 7/8 and so on into pieces J 1, J 2, J 3 and more, each half as long as the one before. The pieces J 1, J 3, J 5, J 7 are dark and the even ones are light. (b) Ten circles that touch at one point 0 and shrink, as in the Hawaiian earring. The first, third, fifth, seventh and ninth circles are dark, and the others are grey. The largest is labelled C 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

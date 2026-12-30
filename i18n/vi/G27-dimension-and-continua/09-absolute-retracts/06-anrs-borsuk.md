@@ -1,5 +1,5 @@
 ---
-title: "Định lý mở rộng đồng luân của Borsuk"
+title: "Định lý mở rộng đồng luân Borsuk"
 source: content/G27-dimension-and-continua/09-absolute-retracts/06-anrs-borsuk.md
 source_hash: "4c634ab9"
 translator: agent
@@ -8,8 +8,8 @@ reviewed_by: ""
 
 Một cặp CW có tính chất mở rộng đồng luân với mọi không gian đích. Với không gian đích là một ANR, điều tương tự đúng cho mỗi tập đóng của một không gian khả mêtric.
 
-::: theorem thm:anrs-homotopy-extension (Định lý mở rộng đồng luân của Borsuk) {lean="none: Mathlib has no absolute neighbourhood retracts; the tie waits for Math3/G27/Ch09Retracts.lean"}
-Cho $X$ khả mêtric, cho $A \subseteq X$ là một tập đóng và cho $Y$ là một ANR. Cho $f \colon X \to Y$ là một ánh xạ và cho $h \colon A \times I \to Y$ là một đồng luân với $h(a, 0) = f(a)$ với $a \in A$. Khi đó có một đồng luân $H \colon X \times I \to Y$ với $H(x, 0) = f(x)$ với $x \in X$ và $H = h$ trên $A \times I$.
+::: theorem thm:anrs-homotopy-extension (Định lý mở rộng đồng luân Borsuk) {lean="none: Mathlib has no absolute neighbourhood retracts; the tie waits for Math3/G27/Ch09Retracts.lean"}
+Cho $X$ khả mêtric, cho $A \subseteq X$ là một tập đóng và cho $Y$ là một ANR. Cho $f \colon X \to Y$ là một ánh xạ và cho $h \colon A \times I \to Y$ là một đồng luân sao cho $h(a, 0) = f(a)$ với mọi $a \in A$. Khi đó có một đồng luân $H \colon X \times I \to Y$ sao cho $H(x, 0) = f(x)$ với mọi $x \in X$ và $H = h$ trên $A \times I$.
 :::
 
 Kết quả này là **định lý mở rộng đồng luân Borsuk**. Kế hoạch của chứng minh gồm bốn bước. Tập $Z = X \times \{ 0 \} \cup A \times I$ đóng, và $f$ cùng $h$ tạo thành một ánh xạ trên tập này. Vì $Y$ là một ANR, ánh xạ này mở rộng lên một tập mở $U \supseteq Z$. Nhờ tính compact của $I$, có một tập mở $N \supseteq A$ với $N \times I \subseteq U$. Một hàm $u$ bằng $1$ trên $A$ và bằng $0$ ngoài $N$ làm thời gian chậm lại bên ngoài $A$.
@@ -38,7 +38,7 @@ Chính phép co rút $r \colon W \to Y$ như trong @sec:anrs-examples cũng ch�
 Cho $Y$ là một ANR.
 
 1. Có một phủ mở $\mathcal{V}$ của $Y$ sao cho với mỗi không gian $T$, hai ánh xạ $\mathcal{V}$-gần bất kỳ $f, g \colon T \to Y$ đều đồng luân.
-2. Nếu $Y$ compact với một mêtric $d$ thì có một $\varepsilon > 0$ sao cho hai ánh xạ bất kỳ $f, g \colon T \to Y$ với $d(f(t), g(t)) < \varepsilon$ với mọi $t \in T$ đều đồng luân.
+2. Nếu $Y$ compact với một mêtric $d$ thì có một $\varepsilon > 0$ sao cho hai ánh xạ bất kỳ $f, g \colon T \to Y$ sao cho $d(f(t), g(t)) < \varepsilon$ với mọi $t \in T$ đều đồng luân.
 :::
 
 ::: proof

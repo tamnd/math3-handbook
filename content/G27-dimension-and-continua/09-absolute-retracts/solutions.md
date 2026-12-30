@@ -82,7 +82,7 @@ Let $Y$ be an AR. It is not empty, so fix $y_0 \in Y$. By @thm:anrs-ar-ae we may
 :::
 
 ::: solution exr:anrs-contractible-anr
-Let $Y$ be a contractible ANR, and let $K \colon Y \times I \to Y$ be a homotopy from $\mathrm{id}_Y$ to a constant map $c$. We show that $Y$ is an AE. Let $A \subseteq X$ be closed and let $f \colon A \to Y$ be a map. Then $h(a, s) = K(f(a), 1 - s)$ is a homotopy from the constant map $c$ to $f$. The constant map $X \to Y$ with value $c$ extends its start. By @thm:anrs-homotopy-extension there is $H \colon X \times I \to Y$ with $H = h$ on $A \times I$, and $H(\cdot, 1)$ extends $f$. So $Y$ is an AE, and an AR by @thm:anrs-ar-ae.
+Let $Y$ be a contractible ANR, and let $K \colon Y \times I \to Y$ be a homotopy from $\mathrm{id}_Y$ to a constant map $c$. We show that $Y$ is an AE. Let $A \subseteq X$ be closed and let $f \colon A \to Y$ be a map. Then $h(a, s) = K(f(a), 1 - s)$ is a homotopy from the constant map $c$ to $f$. The constant map $X \to Y$ with value $c$ extends its start $h(\cdot, 0)$. By @thm:anrs-homotopy-extension there is $H \colon X \times I \to Y$ with $H = h$ on $A \times I$, and $H(\cdot, 1)$ extends $f$. So $Y$ is an AE, and an AR by @thm:anrs-ar-ae.
 :::
 
 ::: solution exr:anrs-cantor-cone

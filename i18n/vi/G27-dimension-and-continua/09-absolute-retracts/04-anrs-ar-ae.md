@@ -39,7 +39,7 @@ Ngược lại, cho $Y$ là một ANR, cho $A \subseteq X$ là một tập đón
 ::: example ex:anrs-two-points (Hai điểm)
 Cho $Y = \{ p, q \}$ với $d(p, q) = 1$, và lấy $x_0 = p$. Một hàm trên $Y$ là cặp $(u(p), u(q))$, nên $\ell^\infty(Y)$ là mặt phẳng $\mathbb{R}^2$ với chuẩn $\max(|u_1|, |u_2|)$. Công thức cho
 $$ j(p) = (0, 0) , \qquad j(q) = (d(q, p) - d(p, p), \, d(q, q) - d(p, q)) = (1, -1) . $$
-Khoảng cách giữa hai điểm này là $\max(1, 1) = 1 = d(p, q)$. Bao lồi $\operatorname{conv} j(Y)$ là đoạn thẳng từ $(0, 0)$ tới $(1, -1)$, và $j(Y)$ gồm hai đầu mút của nó. Đoạn thẳng liên thông, nên không có phép co rút nào của nó lên hai đầu mút, và $Y$ không phải là một AR. Nó là một ANR: hai nửa nửa mở của đoạn thẳng tạo thành một tập mở, và mỗi nửa có một phép co rút lên đầu mút của nó.
+Khoảng cách giữa hai điểm này là $\max(1, 1) = 1 = d(p, q)$. Bao lồi $\operatorname{conv} j(Y)$ là đoạn thẳng từ $(0, 0)$ tới $(1, -1)$, và $j(Y)$ gồm hai đầu mút của nó. Đoạn thẳng liên thông, nên không có phép co rút nào của nó lên hai đầu mút, và $Y$ không phải là một AR. Nó là một ANR: hai nửa của đoạn thẳng, mỗi nửa là một khoảng nửa mở, tạo thành một tập mở, và mỗi nửa có một phép co rút lên đầu mút của nó.
 :::
 
 Tập $j(Y)$ không nhất thiết đóng trong cả không gian $\ell^\infty(Y)$. Không gian $\ell^\infty(Y)$ đầy đủ, nên một tập đóng của nó là đầy đủ. Với $Y = (0, 1)$, ảnh $j(Y)$ là một bản sao đẳng cự của một không gian không đầy đủ. Đó là lý do định lý làm việc trong $\operatorname{conv} j(Y)$.

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G27-dimension-and-continua/09-absolute-retracts/solutions.md
-source_hash: "e487f005"
+source_hash: "3b6b3b0d"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:anrs-earring
 1. Ánh xạ $\rho_n \circ \ell_S$ chạy $\gamma_k$ trên $J_k$ với các $k \in S$ có $k \le n$, và là hằng ở những chỗ khác. Theo @lem:fgrp-reparametrize, lớp của nó là tích của các $a_k$ này theo thứ tự tăng dần của $k$. Chẳng hạn, với tập các số lẻ và $n = 4$, lớp này là $a_1 a_3$.
 2. Nó chuyển động trên $J_2 = [\tfrac12, \tfrac34]$, và trên đó nó chạy một lần quanh $C_2$. Theo @lem:fgrp-reparametrize, lớp của nó là lớp của $\gamma_2$.
-3. Có. Mỗi $C_n \setminus \{ 0 \}$ mở trong $W \setminus \{ 0 \}$, vì phần bù của nó trong không gian này là tập đóng gồm các đường tròn khác bỏ đi $0$. Vậy $W \setminus \{ 0 \}$ là hợp rời của các cung mở $C_n \setminus \{ 0 \}$, và mỗi cung đồng phôi với $\mathbb{R}$. Nó đồng phôi với tập gồm các đường thẳng $\{ n \} \times \mathbb{R}$, $n \ge 1$, trong $\mathbb{R}^2$. Ánh xạ $(x, y) \mapsto (n, y)$ trên dải $|x - n| < \tfrac13$ là một phép co rút của hợp các dải mở này lên tập đó, nên tập đó là một ANR theo @prop:anrs-permanence.
+3. Có. Mỗi $C_n \setminus \{ 0 \}$ mở trong $W \setminus \{ 0 \}$, vì phần bù của nó trong không gian này là tập đóng gồm các đường tròn khác bỏ đi $0$. Vậy $W \setminus \{ 0 \}$ là hợp rời của các cung mở $C_n \setminus \{ 0 \}$, và mỗi cung đồng phôi với $\mathbb{R}$. Vậy $W \setminus \{ 0 \}$ đồng phôi với tập gồm các đường thẳng $\{ n \} \times \mathbb{R}$, $n \ge 1$, trong $\mathbb{R}^2$. Ánh xạ $(x, y) \mapsto (n, y)$ trên dải $|x - n| < \tfrac13$ là một phép co rút của hợp các dải mở này lên tập đó, nên tập đó là một ANR theo @prop:anrs-permanence.
 :::
 
 ::: answer chk:anrs-next
@@ -86,7 +86,7 @@ Cho $Y$ là một AR. Nó khác rỗng, nên ta cố định một $y_0 \in Y$. 
 :::
 
 ::: solution exr:anrs-contractible-anr
-Cho $Y$ là một ANR co rút được, và cho $K \colon Y \times I \to Y$ là một đồng luân từ $\mathrm{id}_Y$ tới một ánh xạ hằng $c$. Ta chỉ ra rằng $Y$ là một AE. Cho $A \subseteq X$ là một tập đóng và cho $f \colon A \to Y$ là một ánh xạ. Khi đó $h(a, s) = K(f(a), 1 - s)$ là một đồng luân từ ánh xạ hằng $c$ tới $f$. Ánh xạ hằng $X \to Y$ với giá trị $c$ mở rộng điểm đầu của đồng luân này. Theo @thm:anrs-homotopy-extension, có một $H \colon X \times I \to Y$ với $H = h$ trên $A \times I$, và $H(\cdot, 1)$ mở rộng $f$. Vậy $Y$ là một AE, và theo @thm:anrs-ar-ae nó là một AR.
+Cho $Y$ là một ANR co rút được, và cho $K \colon Y \times I \to Y$ là một đồng luân từ $\mathrm{id}_Y$ tới một ánh xạ hằng $c$. Ta chỉ ra rằng $Y$ là một AE. Cho $A \subseteq X$ là một tập đóng và cho $f \colon A \to Y$ là một ánh xạ. Khi đó $h(a, s) = K(f(a), 1 - s)$ là một đồng luân từ ánh xạ hằng $c$ tới $f$. Ánh xạ hằng $X \to Y$ với giá trị $c$ mở rộng ánh xạ đầu $h(\cdot, 0)$ của đồng luân này. Theo @thm:anrs-homotopy-extension, có một $H \colon X \times I \to Y$ với $H = h$ trên $A \times I$, và $H(\cdot, 1)$ mở rộng $f$. Vậy $Y$ là một AE, và theo @thm:anrs-ar-ae nó là một AR.
 :::
 
 ::: solution exr:anrs-cantor-cone

@@ -24,7 +24,7 @@ Cho $V$ là một lân cận của $0$ trong $W$, và giả sử $H \colon V \ti
 
 Bông tai liên thông đường và liên thông đường địa phương (@prop:covr-hawaiian), nên chứng minh cần tính chất tinh tế hơn là tính co rút được địa phương. Bây giờ ta xét các vòng tại $0$. Cho
 $$ \gamma_n(u) = \bigl( \tfrac1n - \tfrac1n \cos 2\pi u, \; \tfrac1n \sin 2\pi u \bigr) \qquad (u \in I) , $$
-tức là vòng tại $0$ chạy một lần quanh $C_n$. Chia $[0, 1)$ thành các đoạn $J_n = [1 - 2^{-(n - 1)}, 1 - 2^{-n}]$ với $n \ge 1$, nên $J_1 = [0, \tfrac12]$ và $J_2 = [\tfrac12, \tfrac34]$. Với một tập $S$ gồm các số nguyên dương, cho $\ell_S \colon I \to W$ là đường đi chạy $\gamma_n$ trên $J_n$ với $n \in S$, với tốc độ vừa khớp với $J_n$, đứng yên tại $0$ trên $J_n$ với $n \notin S$, và đặt $\ell_S(1) = 0$ (@fig:anrs-earring-loop).
+tức là vòng tại $0$ chạy một lần quanh $C_n$. Chia $[0, 1)$ thành các đoạn $J_n = [1 - 2^{-(n - 1)}, 1 - 2^{-n}]$ với $n \ge 1$, nên $J_1 = [0, \tfrac12]$ và $J_2 = [\tfrac12, \tfrac34]$. Với một tập $S$ gồm các số nguyên dương, cho $\ell_S \colon I \to W$ là đường đi chạy $\gamma_n$ trên $J_n$ khi $n \in S$, theo tốc độ vừa khớp với $J_n$, đứng yên tại $0$ trên $J_n$ khi $n \notin S$, và đặt $\ell_S(1) = 0$ (@fig:anrs-earring-loop).
 
 ::: proposition prop:anrs-earring-uncountable (Một nhóm không đếm được) {lean="none: Mathlib has no Hawaiian earring; the tie waits for Math3/G27/Ch09Retracts.lean"}
 Mỗi $\ell_S$ là một vòng tại $0$, và $[\ell_S] \ne [\ell_{S'}]$ trong $\pi_1(W, 0)$ với $S \ne S'$. Vậy $\pi_1(W, 0)$ không đếm được.
