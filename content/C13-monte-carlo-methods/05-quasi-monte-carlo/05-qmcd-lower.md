@@ -6,7 +6,7 @@ Halton points reach $D^*_n = O((\log n)^d/n)$. Can a cleverer set reach $O(1/n)$
 
 ## Haar functions on dyadic rectangles
 
-For a dyadic interval $I = [k 2^{-r}, (k + 1) 2^{-r})$ with $r \ge 0$ and $0 \le k < 2^r$, let $s_I$ be the function that is $+1$ on the left half of $I$, $-1$ on the right half, and $0$ outside $I$. A dyadic rectangle is $R = I \times J$ with $I$ and $J$ dyadic intervals, and its Haar function is
+For a dyadic interval $I = [k 2^{-r}, (k + 1) 2^{-r})$ with $r \ge 0$ and $0 \le k < 2^r$, let $s_I$ be $+1$ on the left half of $I$, $-1$ on the right half, and $0$ outside $I$. A dyadic rectangle is $R = I \times J$ with $I$ and $J$ dyadic intervals, and its Haar function is
 
 $$ h_R(x_1, x_2) = s_I(x_1) \, s_J(x_2) . $$
 
@@ -41,11 +41,11 @@ $$ D_2 \ge \frac{\sqrt{m + 1}}{64 \sqrt{2} \, n} \ge c \, \frac{\sqrt{\ln n}}{n}
 :::
 
 ::: proof
-*Plan.* For each shape $r$ of area $2^{-m}$, more than half of the $2^m$ rectangles hold no point. On an empty rectangle the count $A([0, a))$ is a sum of a function of $a_1$ and a function of $a_2$, so its Haar coefficient is $0$, and the coefficient of $\delta$ comes from the volume term alone. Sum the Haar functions of the empty rectangles of all shapes into one test function $F$, and apply the inequality of Cauchy and Schwarz to $\langle \delta, F \rangle$.
+*Plan.* For each shape $r$ of area $2^{-m}$, more than half of the $2^m$ rectangles hold no point. On an empty rectangle, $A([0, a))$ is a function of $a_1$ plus a function of $a_2$, so its Haar coefficient is $0$ and only the volume term counts. Sum the Haar functions of the empty rectangles of all shapes into one test function $F$, and apply the inequality of Cauchy and Schwarz to $\langle \delta, F \rangle$.
 
 *Step 1.* Since $2n < 2^m$, we have $n < 2^{m-1}$. The $2^m$ rectangles of shape $r$ are disjoint, and at most $n$ of them hold a point. So the number $E_r$ of empty rectangles of shape $r$ satisfies $E_r \ge 2^m - n > 2^{m-1}$.
 
-*Step 2.* Let $R = I \times J$ be empty and $a \in R$. For each point $x_i$, the term $\mathbb{1}\{x_{i1} < a_1\} \mathbb{1}\{x_{i2} < a_2\}$ of $A([0, a))$ has one of two forms. If $x_{i1} \notin I$, then $\mathbb{1}\{x_{i1} < a_1\}$ is the same for all $a_1 \in I$, because $x_{i1}$ lies left of $I$ or at or right of its end; so the term is a function of $a_2$ alone. If $x_{i1} \in I$, then $x_{i2} \notin J$, since $R$ is empty, and the term is a function of $a_1$ alone. By part 3 of @lem:qmcd-haar, $\langle h_R, A([0, \cdot)) \rangle = 0$, and by part 2,
+*Step 2.* Let $R = I \times J$ be empty and $a \in R$. For each point $x_i$, the term $\mathbb{1}\{x_{i1} < a_1\} \mathbb{1}\{x_{i2} < a_2\}$ of $A([0, a))$ has one of two forms. If $x_{i1} \notin I$, then $\mathbb{1}\{x_{i1} < a_1\}$ is the same for all $a_1 \in I$, because $x_{i1}$ lies left of $I$ or at or right of its end. So the term is a function of $a_2$ only. If $x_{i1} \in I$, then $x_{i2} \notin J$, since $R$ is empty, and the term is a function of $a_1$ only. By part 3 of @lem:qmcd-haar, $\langle h_R, A([0, \cdot)) \rangle = 0$, and by part 2,
 
 $$ \langle \delta, h_R \rangle = -\langle a_1 a_2, h_R \rangle = -\frac{2^{-2m}}{16} . $$
 
@@ -80,7 +80,7 @@ Schmidt's theorem of 1972 says: there is a $c > 0$ such that every list of $n \g
 
 This is sharp. The net bound of @sec:qmcd-nets gives $n D^*_n \le \log_2 n + 1$ for the Hammersley points $(\varphi_2(i), i/2^m)$ with $n = 2^m$. For $d \ge 3$ there is a gap. The classical constructions, such as the nets of @sec:qmcd-nets, have $n D^*_n = O((\log n)^{d-1})$, and Roth's bound gives only $(\log n)^{(d-1)/2}$. Bilyk, Lacey and Vagharshakyan proved a gain over Roth: for each $d \ge 3$ there is $\eta(d) > 0$ with $n D^*_n \ge c_d (\log n)^{(d-1)/2 + \eta(d)}$ [@bilyk2008, Theorem 2.4]. They state the conjecture that $n D^*_n \ge c_d (\log n)^{d/2}$ for all sets [@bilyk2008, Conjecture 2.3].
 
-The order of $D^*_n$ for $d \ge 3$ is open on 2026-12-30. A preprint of N. Wengiel (November 2026) claims a proof of the conjectured bound $n D^*_n \ge c (\log n)^{3/2}$ in $d = 3$ and of $(\log n)^{d/2}$ up to a power of $\log \log n$ in $d \ge 4$, and claims sets with $n D^*_n = O_d((\log n)^{d - 1 - 1/16})$ for $d \ge 3$ [@wengiel2026]; it was not refereed on 2026-12-30. The second claim would show that the classical order $(\log n)^{d-1}$ is not optimal. Even if the claims hold, the order stays open, since in $d = 3$ the exponents $3/2$ and $2 - 1/16$ still differ.
+The order of $D^*_n$ for $d \ge 3$ is open on 2026-12-30. A preprint of N. Wengiel (November 2026) claims that $n D^*_n \ge c (\log n)^{3/2}$ in $d = 3$, and that some sets have $n D^*_n = O_d((\log n)^{d - 1 - 1/16})$ [@wengiel2026]; it was not refereed on 2026-12-30. The second claim would show that the classical order $(\log n)^{d-1}$ is not optimal. Even if both claims hold, the order stays open in $d = 3$, since the exponents $3/2$ and $2 - 1/16$ differ.
 
 ::: pitfall pit:qmcd-roth-star (A lower bound for $D_2$ is not the order of $D^*_n$)
 Roth's theorem bounds $D_2$, and $D^*_n \ge D_2$ transfers the bound to $D^*_n$. But the order of $D^*_n$ can be larger: in $d = 2$ it is $(\log n)/n$, not $\sqrt{\log n}/n$. Do not read the exponent $(d - 1)/2$ as the true order of the star discrepancy.

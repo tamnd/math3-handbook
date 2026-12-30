@@ -32,7 +32,7 @@ Since $\lvert \delta \rvert \le D^*_n$ everywhere, $D_2 \le D^*_n$. The word "st
 
 ## One dimension
 
-In $d = 1$ the boxes are the intervals $[0, a)$, and the star discrepancy has a closed form. Take the $n$ midpoints $(2i - 1)/(2n)$. An interval $[0, a)$ with $a$ just above a midpoint holds one point more than $na$ by about $1/2$, so $D^*_n = 1/(2n)$. The next result says that every other set does worse, by its largest distance from the midpoints.
+In $d = 1$ the boxes are the intervals $[0, a)$, and the star discrepancy has a closed form. Take the $n$ midpoints $(2i - 1)/(2n)$. An interval $[0, a)$ with $a$ slightly above a midpoint holds one point more than $na$ by about $1/2$, so $D^*_n = 1/(2n)$. The next result says that every other set does worse, by its largest distance from the midpoints.
 
 ::: proposition prop:qmcd-one-dimension (Star discrepancy in one dimension) {lean="none: not in Mathlib"}
 Let $d = 1$, and let $x_{(1)} \le x_{(2)} \le \dots \le x_{(n)}$ be the points in increasing order. Then

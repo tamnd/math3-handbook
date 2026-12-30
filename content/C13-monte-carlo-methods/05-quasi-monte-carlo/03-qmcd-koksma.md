@@ -19,14 +19,14 @@ Let $G = g(1)$, so $0 \le g \le G$. For each $x$, $g(x) = \int_0^G \mathbb{1}\{g
 
 $$ Q_n(g) - \int_0^1 g = \int_0^G \Big( Q_n(\mathbb{1}_{U_t}) - \lambda(U_t) \Big) \, dt . $$
 
-If $U_t = (c, 1]$, then $\mathbb{1}_{U_t} = 1 - \mathbb{1}_{[0, c]}$ on $[0,1]$. The indicators of $[0, a)$ decrease to the indicator of $[0, c]$ as $a$ decreases to $c$ (for $c = 1$, all points and all of $[0,1)$ lie in $[0, c]$, and the error is $0$). So the error of $\mathbb{1}_{[0, c]}$ is a limit of local discrepancies, and its absolute value is at most $D^*_n$. If $U_t = [c, 1]$, the error of $\mathbb{1}_{U_t}$ is $-\delta(c)$. In each case the integrand above is at most $D^*_n$ in absolute value, so $\lvert Q_n(g) - \int g \rvert \le G D^*_n$.
+If $U_t = (c, 1]$, then $\mathbb{1}_{U_t} = 1 - \mathbb{1}_{[0, c]}$ on $[0,1]$. The indicators of $[0, a)$ decrease to the indicator of $[0, c]$ as $a$ decreases to $c$. (For $c = 1$, all points and all of $[0,1)$ lie in $[0, c]$, and the error is $0$.) So the error of $\mathbb{1}_{[0, c]}$ is a limit of local discrepancies, and its absolute value is at most $D^*_n$. If $U_t = [c, 1]$, the error of $\mathbb{1}_{U_t}$ is $-\delta(c)$. In each case the integrand above is at most $D^*_n$ in absolute value, so $\lvert Q_n(g) - \int g \rvert \le G D^*_n$.
 :::
 
 The inequality cannot be improved. For $0 < a < 1$ the indicator of $[0, a)$ has the variation $1$ and the error $\delta(a)$, so the supremum of the error over the functions with $V(f) \le 1$ is exactly $D^*_n$.
 
 ## The identity of Hlawka and Zaremba
 
-In $d$ dimensions the variation of Jordan has several analogues. The one that fits the star discrepancy measures each mixed derivative on the face of the cube where the other coordinates are $1$. For $u \subseteq \{1, \dots, d\}$ we write $(x_u; 1)$ for the point with the coordinates $x_j$ for $j \in u$ and $1$ for $j \notin u$. The derivative $\partial^u f$ is taken once in each coordinate of $u$, in the order of decreasing index; by Schwarz's theorem the order does not matter, but we do not need this.
+In $d$ dimensions the variation of Jordan has several analogues. The one that fits the star discrepancy measures each mixed derivative on the face of the cube where the other coordinates are $1$. For $u \subseteq \{1, \dots, d\}$ we write $(x_u; 1)$ for the point with the coordinates $x_j$ for $j \in u$ and $1$ for $j \notin u$. The derivative $\partial^u f$ is taken once in each coordinate of $u$, in the order of decreasing index. By Schwarz's theorem the order does not matter, but we do not need this.
 
 ::: definition def:qmcd-hardy-krause (Variation in the sense of Hardy and Krause) {lean="none: a definition of this chapter; not in Mathlib"}
 Let $f$ have continuous derivatives $\partial^u f$ on $[0, 1]^d$ for all $u \subseteq \{1, \dots, d\}$. The **variation in the sense of Hardy and Krause** of $f$ is
@@ -34,7 +34,7 @@ Let $f$ have continuous derivatives $\partial^u f$ on $[0, 1]^d$ for all $u \sub
 $$ V_{\mathrm{HK}}(f) = \sum_{\emptyset \ne u \subseteq \{1, \dots, d\}} \int_{[0, 1]^{\lvert u \rvert}} \lvert \partial^u f(x_u; 1) \rvert \, dx_u . $$
 :::
 
-For general $f$ the definition uses the variation of Vitali, a supremum over grids of sums of alternating sums of $f$ at the corners of the cells, on each face with the anchor $1$; for $f$ as above the two definitions agree [@dick2013, Section 3.5]. Before the general identity, here is the smallest case. Take $d = 2$, $f(x) = x_1 x_2$ with $\theta = 1/4$, and the four points
+For general $f$ the definition uses the variation of Vitali on each face with the anchor $1$. It is a supremum over grids of sums of alternating sums of $f$ at the corners of the cells. For $f$ as above the two definitions agree [@dick2013, Section 3.5]. Before the general identity, here is the smallest case. Take $d = 2$, $f(x) = x_1 x_2$ with $\theta = 1/4$, and the four points
 
 $$ (0, 0), \quad (1/2, 1/3), \quad (1/4, 2/3), \quad (3/4, 1/9) . $$
 

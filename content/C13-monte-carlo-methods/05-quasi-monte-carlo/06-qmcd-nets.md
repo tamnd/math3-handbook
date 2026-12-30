@@ -24,7 +24,7 @@ Let $0 \le t \le m$ be integers.
 3. Let $b$ be prime, and let $C_1, \dots, C_d$ be $m \times m$ matrices over the field $\mathbb{Z}_b$. For $0 \le i < b^m$ write $i = i_1 + i_2 b + \dots + i_m b^{m-1}$, compute $y = C_j (i_1, \dots, i_m)^{\mathsf{T}}$ modulo $b$, and put $x_{ij} = y_1 b^{-1} + \dots + y_m b^{-m}$. The points $x_0, \dots, x_{b^m - 1}$ form a **digital net** with the generating matrices $C_j$.
 :::
 
-These definitions follow Dick, Kuo and Sloan [@dick2013, Definitions 2.11 to 2.13]. The number $t$ measures the quality: a small $t$ means that the counts are exact on small boxes. The van der Corput sequence in base $b$ is a $(0, 1)$-sequence (@exr:qmcd-vdc-sequence); it is the digital sequence whose matrix is the identity. For a digital net, the point $x_i$ lies in an elementary interval exactly when some digits of the coordinates have given values. These are linear equations in the digits of $i$, and the net is a $(t, m, d)$-net exactly when, for all $k_1 + \dots + k_d = m - t$, the first $k_1$ rows of $C_1$, the first $k_2$ rows of $C_2$, and so on, are linearly independent over $\mathbb{Z}_b$ [@dick2013, Lemma 2.14].
+These definitions follow Dick, Kuo and Sloan [@dick2013, Definitions 2.11 to 2.13]. The number $t$ measures the quality: a small $t$ means that the counts are exact on small boxes. The van der Corput sequence in base $b$ is a $(0, 1)$-sequence (@exr:qmcd-vdc-sequence); it is the digital sequence whose matrix is the identity. For a digital net, the point $x_i$ lies in an elementary interval exactly when some digits of the coordinates have given values. These are linear equations in the digits of $i$. Fix $k_1 + \dots + k_d = m - t$, and take the first $k_1$ rows of $C_1$, the first $k_2$ rows of $C_2$, and so on. The net is a $(t, m, d)$-net exactly when, for each such choice, these rows are linearly independent over $\mathbb{Z}_b$ [@dick2013, Lemma 2.14].
 
 ## A net with sixteen points
 
@@ -108,7 +108,7 @@ For coordinate 2 the polynomial is $x + 1$, and the recurrence $m_k = 2 m_{k-1} 
 
 $$ \begin{aligned} & (0, 0, 0), (\tfrac{1}{2}, \tfrac{1}{2}, \tfrac{1}{2}), (\tfrac{1}{4}, \tfrac{3}{4}, \tfrac{3}{4}), (\tfrac{3}{4}, \tfrac{1}{4}, \tfrac{1}{4}), \\ & (\tfrac{1}{8}, \tfrac{5}{8}, \tfrac{3}{8}), (\tfrac{5}{8}, \tfrac{1}{8}, \tfrac{7}{8}), (\tfrac{3}{8}, \tfrac{3}{8}, \tfrac{5}{8}), (\tfrac{7}{8}, \tfrac{7}{8}, \tfrac{1}{8}) . \end{aligned} $$
 
-A Sobol' sequence built from primitive polynomials of the degrees $e_j$ is a $(t, d)$-sequence with $t = \sum_j (e_j - 1)$, for every choice of the $m_k$ [@dick2013, Example 2.18]. The table of Joe and Kuo puts the van der Corput sequence in front as coordinate 1, and the degrees of the coordinates 2 to 5 are 1, 2, 3 and 3. The program finds the smallest $t$ of the first $2^m$ points directly, with the test of every elementary interval:
+A Sobol' sequence built from primitive polynomials of the degrees $e_j$ is a $(t, d)$-sequence with $t = \sum_j (e_j - 1)$, for every choice of the $m_k$ [@dick2013, Example 2.18]. The table of Joe and Kuo puts the van der Corput sequence in front as coordinate 1. The degrees of the coordinates 2 to 5 are 1, 2, 3 and 3. The program finds the smallest $t$ of the first $2^m$ points directly, with the test of every elementary interval:
 
 | $d$ | $\sum_{j=2}^d (e_j - 1)$ | $m = 4$ | $m = 6$ | $m = 8$ | $m = 10$ |
 | --- | --- | --- | --- | --- | --- |

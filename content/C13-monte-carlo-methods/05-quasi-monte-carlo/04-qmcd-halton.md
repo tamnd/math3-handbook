@@ -42,7 +42,7 @@ The program gives $D^*_{12} = 0.25$ and $D_2 = 0.0917$.
 
 ## The bound in one dimension
 
-The proof rests on one fact about digits: the points that fall into an interval of length $b^{-k}$ with endpoints on the grid $b^{-k} \mathbb{Z}$ have indices in one residue class modulo $b^k$.
+The proof rests on one fact about digits. The points that fall into an interval of length $b^{-k}$ with endpoints on the grid $b^{-k} \mathbb{Z}$ have indices in one residue class modulo $b^k$.
 
 ::: proposition prop:qmcd-van-der-corput (Discrepancy of the van der Corput sequence) {lean="none: not in Mathlib"}
 For the first $n \ge 1$ points of the van der Corput sequence in base $b$,
@@ -81,7 +81,7 @@ $$ n D^*_n \le d + \prod_{j=1}^d (b_j - 1) \Big( \frac{\log n}{\log b_j} + 1 \Bi
 :::
 
 ::: proof
-*Plan.* For a box $[0, u)$, approximate each $u_j$ from below and from above by sums of numbers $c b_j^{-k}$. Each product of elementary intervals $\prod_j [c_j b_j^{-k_j}, (c_j + 1) b_j^{-k_j})$ is hit by the indices of one residue class modulo $\prod_j b_j^{k_j}$, by the Chinese remainder theorem, so its count is off by less than $1$. Count the boxes in the approximation.
+*Plan.* For a box $[0, u)$, approximate each $u_j$ from below and from above by sums of numbers $c b_j^{-k}$. Each product of elementary intervals $\prod_j [c_j b_j^{-k_j}, (c_j + 1) b_j^{-k_j})$ is hit by the indices of one residue class modulo $\prod_j b_j^{k_j}$, by the Chinese remainder theorem. So its count is off by less than $1$. Count the boxes in the approximation.
 
 Let $m_j = \max(1, \lceil \log n/\log b_j \rceil)$, so $b_j^{m_j} \ge n$. For $u \in [0, 1]^d$ let $v_j = \lfloor b_j^{m_j} u_j \rfloor b_j^{-m_j}$ and $w_j = \min(1, v_j + b_j^{-m_j})$, and let $V = [0, v)$ and $W = [0, w)$. Then $V \subseteq [0, u) \subseteq W$.
 
