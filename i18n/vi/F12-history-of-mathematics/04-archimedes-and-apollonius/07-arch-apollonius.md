@@ -1,7 +1,7 @@
 ---
 title: Apollonius và các tính chất đặc trưng của đường cônic
 source: content/F12-history-of-mathematics/04-archimedes-and-apollonius/07-arch-apollonius.md
-source_hash: "15473b01"
+source_hash: "70a6df6a"
 translator: agent
 reviewed_by: ""
 ---

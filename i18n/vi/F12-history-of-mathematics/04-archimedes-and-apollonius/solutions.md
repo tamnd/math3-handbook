@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F12-history-of-mathematics/04-archimedes-and-apollonius/solutions.md
-source_hash: "9e726119"
+source_hash: "d09d0ad7"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ reviewed_by: ""
 
 ::: answer chk:arch-transmission
 1. Method: Suidas nhắc tới nó, và Metrica của Heron trích dẫn ba mệnh đề của nó [@heath1912, p. 6]. On Floating Bodies đã được biết bằng tiếng Latinh trước khi bản viết đè được tìm thấy.
-2. Chỉ một số tác phẩm của ông còn lại. Trước năm 1906, không tác phẩm còn lại nào cho thấy phương pháp cơ học, nhưng Archimedes đã dùng nó.
+2. Chỉ một số tác phẩm của ông còn lại. Trước năm 1906, không tác phẩm còn lại nào cho thấy phương pháp cơ học như một cách tìm ra kết quả, nhưng Archimedes đã dùng nó.
 :::
 
 ## Bài tập

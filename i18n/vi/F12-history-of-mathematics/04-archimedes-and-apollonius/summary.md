@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F12-history-of-mathematics/04-archimedes-and-apollonius/summary.md
-source_hash: "9e1c9b54"
+source_hash: "169fcaa4"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,4 +23,4 @@ reviewed_by: ""
 | $S$ | diện tích của một mảnh parabol | @sec:arch-quadrature |
 | $\Pi_k$ | diện tích của đa giác nội tiếp sau $k$ vòng | @sec:arch-quadrature |
 | $\ell$ | latus rectum của một đường cônic | @sec:arch-apollonius |
-| $d$ | độ dài của đường kính PP' của một đường elip hoặc một đường hypebol | @sec:arch-apollonius |
+| $d$ | độ dài của đường kính $PP'$ của một đường elip hoặc một đường hypebol | @sec:arch-apollonius |
