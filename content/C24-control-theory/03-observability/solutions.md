@@ -119,7 +119,7 @@ Let $c = \cos h$ and $\sigma = \sin h$. Then $x_1(h) = c x_1^0 + \sigma x_2^0$ a
 :::
 
 ::: solution exr:obsv-square
-Let $z \in N(C, A)$. Then $C A^k z = 0$ for $k = 0, \dots, n - 1$, and by @thm:obsv-kalman for each $k \ge 0$, since $N(C, A)$ is invariant under $A$. In particular $C (A^2)^k z = C A^{2k} z = 0$ for each $k$, so $z \in N(C, A^2)$. So $N(C, A) \subseteq N(C, A^2)$, and the second space is $0$ when $(C, A^2)$ is observable. For the converse fails, take $A = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}$ and $C = \begin{bmatrix} 1 & 0 \end{bmatrix}$. Then $CA = (0, 1)$, so $(C, A)$ is observable. But $A^2 = -I$, and the rows $C$ and $-C$ have the rank $1$.
+Let $z \in N(C, A)$. Then $C A^k z = 0$ for $k = 0, \dots, n - 1$, and by @thm:obsv-kalman for each $k \ge 0$, since $N(C, A)$ is invariant under $A$. In particular $C (A^2)^k z = C A^{2k} z = 0$ for each $k$, so $z \in N(C, A^2)$. So $N(C, A) \subseteq N(C, A^2)$, and the second space is $0$ when $(C, A^2)$ is observable. The converse fails. Take $A = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}$ and $C = \begin{bmatrix} 1 & 0 \end{bmatrix}$. Then $CA = (0, 1)$, so $(C, A)$ is observable. But $A^2 = -I$, and the rows $C$ and $-C$ have the rank $1$.
 :::
 
 ::: solution exr:obsv-cube
