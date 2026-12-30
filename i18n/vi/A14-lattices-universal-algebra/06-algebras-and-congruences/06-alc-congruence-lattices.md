@@ -38,10 +38,10 @@ Với mỗi dàn đại số $L$, có một đại số $A$ thỏa mãn $L \cong
 
 Đây là **định lý Grätzer-Schmidt**. Burris và Sankappanavar phát biểu định lý này và ghi công cho Grätzer và Schmidt vào năm 1963 [@burrissankappanavar1981, Chapter II, Section 5, p. 39]. Sách này không chứng minh định lý đó.
 
-Định lý không cho cận nào cho số phần tử của $A$, kể cả khi $L$ hữu hạn.
+Định lý không đưa ra cận nào cho số phần tử của $A$, kể cả khi $L$ hữu hạn.
 
 ::: remark rem:alc-flrp (Bài toán biểu diễn dàn hữu hạn)
-Mỗi dàn hữu hạn có đẳng cấu với $\operatorname{Con} A$ với một đại số hữu hạn $A$ nào đó không? Đây là **bài toán biểu diễn dàn hữu hạn**. Ngày 29 tháng 12 năm 2026, sách này không tìm thấy bài báo nào đã được phản biện giải quyết bài toán này. Một bản thảo của OpenAI ngày 24 tháng 9 năm 2026 khẳng định rằng câu trả lời là không [@openai2026flrp]. Bản thảo này chưa được phản biện. Không có chứng minh nào trong sách này dùng khẳng định đó hoặc phủ định của nó.
+Mỗi dàn hữu hạn có đẳng cấu với $\operatorname{Con} A$ của ít nhất một đại số hữu hạn $A$ không? Đây là **bài toán biểu diễn dàn hữu hạn**. Ngày 29 tháng 12 năm 2026, sách này không tìm thấy bài báo nào đã được phản biện giải quyết bài toán này. Một bản thảo của OpenAI ngày 24 tháng 9 năm 2026 khẳng định rằng câu trả lời là không [@openai2026flrp]. Bản thảo này chưa được phản biện. Không có chứng minh nào trong sách này dùng khẳng định đó hoặc phủ định của nó.
 :::
 
 Định lý tiếp theo chuyển bài toán vào lý thuyết nhóm hữu hạn. Với các nhóm con $H \subseteq K$ của một nhóm, các nhóm con nằm giữa $H$ và $K$ lập thành một khoảng của dàn các nhóm con (@def:cos-subgroup-lattice).
@@ -49,7 +49,7 @@ Mỗi dàn hữu hạn có đẳng cấu với $\operatorname{Con} A$ với mộ
 ::: theorem thm:alc-palfy-pudlak (Pálfy và Pudlák) {lean="none: Mathlib has no form of this theorem at commit fc4f59e577f; the tie waits for Math3/A14/Ch06Congruences.lean"}
 Các khẳng định sau là tương đương:
 
-1. mỗi dàn hữu hạn đẳng cấu với $\operatorname{Con} A$ với một đại số hữu hạn $A$ nào đó;
+1. mỗi dàn hữu hạn đẳng cấu với $\operatorname{Con} A$ của ít nhất một đại số hữu hạn $A$;
 2. mỗi dàn hữu hạn đẳng cấu với một khoảng trong dàn các nhóm con của một nhóm hữu hạn nào đó.
 :::
 

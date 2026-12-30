@@ -117,7 +117,7 @@ Let $G$ have more than one element. By @exr:alc-group-class, $\operatorname{Con}
 
 Let $G = \langle g \rangle$ be cyclic of order $p^n$ with $n \ge 1$. By @thm:cos-cyclic-subgroups, $G$ has exactly one subgroup $P$ of order $p$. Let $H \ne \{0\}$ be a subgroup. It is cyclic of order $p^k$ with $k \ge 1$, so by @thm:cos-cyclic-subgroups again it has a subgroup of order $p$. That subgroup is $P$, so $P \subseteq H$. So $G$ is subdirectly irreducible.
 
-Conversely, let $G$ be subdirectly irreducible. Since $G$ is finite, @thm:fab-structure gives $G \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ with $t \ge 1$ and each $d_i \ge 2$. If $t \ge 2$, then $G \cong B \times C$ with $|B|, |C| \ge 2$. The kernels of the two projections are then congruences other than $\Delta$ that meet in $\Delta$, so there is no monolith. So $G$ is cyclic of order $d = d_1$. Suppose $d = mn$ with $m, n \ge 2$ coprime. The subgroups of orders $m$ and $n$ meet in a subgroup whose order divides $m$ and $n$, by Lagrange's theorem. So they meet in $\{0\}$, and again there is no monolith. So $d$ is a power of a prime.
+Conversely, let $G$ be subdirectly irreducible. Since $G$ is finite, @thm:fab-structure gives $G \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ with $t \ge 1$ and each $d_i \ge 2$. If $t \ge 2$, then $G \cong B \times C$ with $|B|, |C| \ge 2$. The kernels of the two projections are then congruences other than $\Delta$ that meet in $\Delta$, so there is no monolith. So $G$ is cyclic of order $d = d_1$. Suppose $d = rs$ with $r, s \ge 2$ coprime. The subgroups of orders $r$ and $s$ meet in a subgroup whose order divides $r$ and $s$, by Lagrange's theorem. So they meet in $\{0\}$, and again there is no monolith. So $d$ is a power of a prime.
 :::
 
 ::: solution exr:alc-prufer
@@ -250,7 +250,7 @@ Put $\tau = \theta \circ \varphi = \varphi \circ \theta$. It is reflexive, and i
 
 (2) For groups, $x x^{-1} y = y$ and $x y^{-1} y = x$. For rings, $x - x + y = y$ and $x - y + y = x$.
 
-(3) In $\mathbf{2}$, $\theta \circ \Delta = \theta = \Delta \circ \theta$ and $\nabla \circ \nabla = \nabla$, so the congruences permute. Each lattice term operation keeps the order in each argument, by induction on the term: variables do, and so do $\wedge$ and $\vee$. Suppose that $p(x, x, y) = y$ and $p(x, y, y) = x$ in $\mathbf{2}$. Then $p(0, 0, 1) = 1$ and $p(0, 1, 1) = 0$. But $(0, 0, 1) \le (0, 1, 1)$, so $p(0, 0, 1) \le p(0, 1, 1)$, which is false. A later chapter shows that for varieties such a term is equivalent to commuting congruences in all members. Burris and Sankappanavar give this theorem of Mal'cev [@burrissankappanavar1981, Chapter II, Theorem 12.2, pp. 78-79].
+(3) In $\mathbf{2}$, $\theta \circ \Delta = \theta = \Delta \circ \theta$ and $\nabla \circ \nabla = \nabla$, so the congruences permute. Each lattice term operation keeps the order in each argument, by induction on the term: variables do, and so do $\wedge$ and $\vee$. Suppose that $p(x, x, y) = y$ and $p(x, y, y) = x$ in $\mathbf{2}$. Then $p(0, 0, 1) = 1$ and $p(0, 1, 1) = 0$. But $(0, 0, 1) \le (0, 1, 1)$, so $p(0, 0, 1) \le p(0, 1, 1)$, which is false. A later chapter shows that for varieties such a term is equivalent to permuting congruences in all members. Burris and Sankappanavar give this theorem of Mal'cev [@burrissankappanavar1981, Chapter II, Theorem 12.2, pp. 78-79].
 :::
 
 ::: solution exr:alc-lean

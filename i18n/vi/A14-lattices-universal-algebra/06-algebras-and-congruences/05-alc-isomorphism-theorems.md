@@ -33,7 +33,7 @@ $$ (A/\theta)/(\varphi/\theta) \cong A/\varphi . $$ {#eq:alc-third}
 ::: proof
 (1) Áp dụng @lem:alc-factor-through với $\theta = \ker h$. Ánh xạ $g$ là đơn ánh, và ảnh của nó là $h(A)$.
 
-(2) Tập $B^\theta$ chứa $B$. Cho $a_i \in B^\theta$, với $a_i \mathrel{\theta} b_i$ và $b_i \in B$. Khi đó $F(a_1, \dots, a_n) \mathrel{\theta} F(b_1, \dots, b_n) \in B$, nên $B^\theta$ là một tập con đóng. Đặt $\theta' = \theta \cap (B^\theta)^2$, và cho $h \colon B \to B^\theta/\theta'$ biến $b$ thành $b/\theta'$. Nó là một đồng cấu, vì nó là phép bao hàm của $B$ rồi đến $\nu_{\theta'}$. Nó là toàn ánh: với $a \in B^\theta$, lấy $b \in B$ thỏa mãn $a \mathrel{\theta} b$, khi đó $a/\theta' = h(b)$. Hạt nhân của nó là $\theta \cap B^2$. Áp dụng (1).
+(2) Tập $B^\theta$ chứa $B$. Cho $a_i \in B^\theta$, với $a_i \mathrel{\theta} b_i$ và $b_i \in B$. Khi đó $F(a_1, \dots, a_n) \mathrel{\theta} F(b_1, \dots, b_n) \in B$, nên $B^\theta$ là một tập con đóng. Đặt $\theta' = \theta \cap (B^\theta)^2$, và cho $h \colon B \to B^\theta/\theta'$ biến $b$ thành $b/\theta'$. Nó là một đồng cấu, vì nó là hợp thành của ánh xạ bao hàm $B \to B^\theta$ với $\nu_{\theta'}$. Nó là toàn ánh: với $a \in B^\theta$, lấy $b \in B$ thỏa mãn $a \mathrel{\theta} b$, khi đó $a/\theta' = h(b)$. Hạt nhân của nó là $\theta \cap B^2$. Áp dụng (1).
 
 (3) Áp dụng @lem:alc-factor-through cho $h = \nu_\varphi$, có hạt nhân $\varphi$ chứa $\theta$. Ta được $g \colon A/\theta \to A/\varphi$ với $g(a/\theta) = a/\varphi$, và $g$ là toàn ánh. Hạt nhân của nó là tập các cặp $(a/\theta, b/\theta)$ với $(a, b) \in \varphi$, tức là $\varphi/\theta$. Vậy $\varphi/\theta$ là một tương đẳng, và (1) cho @eq:alc-third.
 :::
@@ -51,7 +51,7 @@ Vì $\nu_\theta$ là toàn ánh, $\psi^*/\theta = \psi$. Tiếp theo, $\varphi \
 :::
 
 ::: example ex:alc-iso-groups (Các định lý của A3 và A4)
-Cho $G$ là một nhóm, $H$ là một nhóm con và $N$ là một nhóm con chuẩn tắc, với tương đẳng $\theta$ có các lớp là các lớp kề $gN$. Khi đó $H^\theta = HN$, và lớp của $1$ của $\theta \cap H^2$ là $H \cap N$. Vậy @eq:alc-second là đẳng cấu $H/(H \cap N) \cong HN/N$ của @thm:hom-second-isomorphism. Với các nhóm con chuẩn tắc $K \subseteq N$, @eq:alc-third là $(G/K)/(N/K) \cong G/N$. Cùng với @prop:alc-rings-ideals, cùng những lập luận đó cho @thm:rquo-first-isomorphism và @thm:rquo-correspondence với các vành.
+Cho $G$ là một nhóm, $H$ là một nhóm con và $N$ là một nhóm con chuẩn tắc, với tương đẳng $\theta$ có các lớp là các lớp kề $gN$. Khi đó $H^\theta = HN$, và lớp chứa $1$ của $\theta \cap H^2$ là $H \cap N$. Vậy @eq:alc-second là đẳng cấu $H/(H \cap N) \cong HN/N$ của @thm:hom-second-isomorphism. Với các nhóm con chuẩn tắc $K \subseteq N$, @eq:alc-third là $(G/K)/(N/K) \cong G/N$. Kết hợp với @prop:alc-rings-ideals, những lập luận đó cũng cho @thm:rquo-first-isomorphism và @thm:rquo-correspondence với các vành.
 :::
 
 ::: check chk:alc-isomorphism-theorems

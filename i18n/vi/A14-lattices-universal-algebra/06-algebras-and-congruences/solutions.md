@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A14-lattices-universal-algebra/06-algebras-and-congruences/solutions.md
-source_hash: "b5608363"
+source_hash: "c196614e"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:alc-subdirect
 
 1. Không. Giao của các tương đẳng theo môđun $2$ và theo môđun $3$ là $\Delta$. Theo @lem:alc-subdirect-congruences, $n \mapsto (n \bmod 2, n \bmod 3)$ là một phép nhúng trực tiếp con vào $\mathbb{Z}/2 \times \mathbb{Z}/3$. Không phép chiếu nào là đơn ánh, vì $2 < 6$ và $3 < 6$.
-2. Xích $\mathbf{2}$ là đơn, nên tương đẳng tối tiểu của nó là $\nabla$. Các nhóm con của $\mathbb{Z}/4$ là $\{0\}$, $\{0, 2\}$ và $\mathbb{Z}/4$, lập thành một xích. Vậy tương đẳng tối tiểu của $\mathbb{Z}/4$ có các lớp $\{0, 2\}$ và $\{1, 3\}$.
+2. Xích $\mathbf{2}$ là đơn, nên monolith của nó là $\nabla$. Các nhóm con của $\mathbb{Z}/4$ là $\{0\}$, $\{0, 2\}$ và $\mathbb{Z}/4$, lập thành một xích. Vậy monolith của $\mathbb{Z}/4$ có các lớp $\{0, 2\}$ và $\{1, 3\}$.
 :::
 
 ::: answer chk:alc-next
@@ -65,7 +65,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:alc-kernel
-Gọi quan hệ đó là $\rho$. Nó có tính phản xạ, đối xứng và bắc cầu, vì $\psi$ có các tính chất đó. Cho $F$ là một phép toán $n$ ngôi, và cho $(a_i, a_i') \in \rho$ với $i \le n$. Khi đó
+Gọi quan hệ đó là $\rho$. Nó có tính phản xạ, đối xứng và bắc cầu, vì $\psi$ có các tính chất đó. Cho $F$ là một phép toán $n$-ngôi, và cho $(a_i, a_i') \in \rho$ với $i \le n$. Khi đó
 $$ h(F^A(a_1, \dots, a_n)) = F^B(h(a_1), \dots, h(a_n)) \mathrel{\psi} F^B(h(a_1'), \dots, h(a_n')) = h(F^A(a_1', \dots, a_n')) . $$
 Vậy $\rho$ là một tương đẳng. Với $\psi = \Delta_B$, ta được $\rho = \ker h$.
 
@@ -83,7 +83,7 @@ Vậy $1/\theta_N = N$. Theo @sec:alc-congruences, $a \mathrel{\theta} b$ khi v�
 :::
 
 ::: solution exr:alc-two-simple
-Ở đây $s^k(x) = x + k$, với $k$ được đọc theo môđun $n$. Cho $\theta$ là một tương đẳng, và đặt $H = 0/\theta$. Áp dụng $s^{-b}$ và $s^b$ cho thấy rằng $a \mathrel{\theta} b$ khi và chỉ khi $a - b \in H$. Nếu $h, k \in H$, thì $s^k$ cho $h + k \mathrel{\theta} k \mathrel{\theta} 0$. Vậy $H$ là một tập con hữu hạn khác rỗng của $\mathbb{Z}/n$ đóng với $+$. Nó là một nhóm con, vì các bội của mỗi phần tử quay trở về $0$. Ngược lại, với một nhóm con $H$, quan hệ $a - b \in H$ là một quan hệ tương đương, như trong @exr:alc-group-class, có lớp tại $0$ là $H$. Ngoài ra $s$ tương thích với quan hệ này, vì $(a + 1) - (b + 1) = a - b$. Vậy $\theta \mapsto 0/\theta$ là một song ánh lên tập các nhóm con.
+Ở đây $s^k(x) = x + k$, với $k$ được đọc theo môđun $n$. Cho $\theta$ là một tương đẳng, và đặt $H = 0/\theta$. Áp dụng $s^{-b}$ và $s^b$ cho thấy rằng $a \mathrel{\theta} b$ khi và chỉ khi $a - b \in H$. Nếu $h, k \in H$, thì $s^k$ cho $h + k \mathrel{\theta} k \mathrel{\theta} 0$. Vậy $H$ là một tập con hữu hạn khác rỗng của $\mathbb{Z}/n$ đóng với $+$. Nó là một nhóm con, vì các bội của mỗi phần tử quay trở về $0$. Ngược lại, với một nhóm con $H$, quan hệ $a - b \in H$ là một quan hệ tương đương, như trong @exr:alc-group-class, có lớp chứa $0$ là $H$. Ngoài ra $s$ tương thích với quan hệ này, vì $(a + 1) - (b + 1) = a - b$. Vậy $\theta \mapsto 0/\theta$ là một song ánh lên tập các nhóm con.
 
 Theo @thm:cos-cyclic-subgroups, $\mathbb{Z}/n$ có một nhóm con với mỗi ước của $n$. Vậy $(\mathbb{Z}/n, s)$ có đúng hai tương đẳng khi và chỉ khi $n$ là số nguyên tố. Nhóm $\mathbb{Z}/p$ có cùng các tương đẳng đó. Thật vậy, $s$ là một phép tịnh tiến cơ bản của nhóm, và mỗi quan hệ $a - b \in H$ là một tương đẳng nhóm theo @exr:alc-group-class. Vậy nhóm này là đơn.
 :::
@@ -95,7 +95,7 @@ Các lớp của $\theta$ là $\{0, 2, 4\}, \{1, 3, 5\}$, và các lớp của $
 :::
 
 ::: solution exr:alc-m3
-Cho $a, b, c$ là các nguyên tử của $M_3$. Phép giao của hai nguyên tử khác nhau là $0$, và phép hội của chúng là $1$. Cho $\theta \ne \Delta$. Theo @prop:alc-lattice-classes, $\theta$ chứa một cặp $x < y$. Một cặp như thế là $(0, 1)$, hoặc $(0, u)$ hoặc $(u, 1)$ với một nguyên tử $u$. Trong trường hợp thứ nhất, $\theta = \nabla$, theo tính lồi. Theo tính đối xứng của các nguyên tử, cho $u = a$.
+Cho $a, b, c$ là các nguyên tử của $M_3$. Hai nguyên tử khác nhau có giao là $0$ và hội là $1$. Cho $\theta \ne \Delta$. Theo @prop:alc-lattice-classes, $\theta$ chứa một cặp $x < y$. Một cặp như thế là $(0, 1)$, hoặc $(0, u)$ hoặc $(u, 1)$ với một nguyên tử $u$. Trong trường hợp thứ nhất, $\theta = \nabla$, theo tính lồi. Theo tính đối xứng của các nguyên tử, cho $u = a$.
 
 Nếu $0 \mathrel{\theta} a$, thì phép hội với $b$ cho $b \mathrel{\theta} 1$. Sau đó phép giao với $c$ cho $0 \mathrel{\theta} c$, và phép hội với $a$ cho $a \mathrel{\theta} 1$. Vậy $0 \mathrel{\theta} a \mathrel{\theta} 1$, và $\theta = \nabla$. Nếu $a \mathrel{\theta} 1$, thì phép giao với $b$ cho $0 \mathrel{\theta} b$, và trường hợp thứ nhất với $b$ cho $\theta = \nabla$. Vậy $\operatorname{Con} M_3 = \{\Delta, \nabla\}$.
 
@@ -121,7 +121,7 @@ Cho $G$ có nhiều hơn một phần tử. Theo @exr:alc-group-class, $\operato
 
 Cho $G = \langle g \rangle$ là nhóm cyclic cấp $p^n$ với $n \ge 1$. Theo @thm:cos-cyclic-subgroups, $G$ có đúng một nhóm con $P$ cấp $p$. Cho $H \ne \{0\}$ là một nhóm con. Nó là nhóm cyclic cấp $p^k$ với $k \ge 1$, nên lại theo @thm:cos-cyclic-subgroups, nó có một nhóm con cấp $p$. Nhóm con đó là $P$, nên $P \subseteq H$. Vậy $G$ là bất khả quy trực tiếp con.
 
-Ngược lại, cho $G$ là bất khả quy trực tiếp con. Vì $G$ hữu hạn, @thm:fab-structure cho $G \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ với $t \ge 1$ và mỗi $d_i \ge 2$. Nếu $t \ge 2$, thì $G \cong B \times C$ với $|B|, |C| \ge 2$. Khi đó các hạt nhân của hai phép chiếu là các tương đẳng khác $\Delta$ có giao là $\Delta$, nên không có tương đẳng tối tiểu. Vậy $G$ là nhóm cyclic cấp $d = d_1$. Giả sử $d = mn$ với $m, n \ge 2$ nguyên tố cùng nhau. Giao của các nhóm con cấp $m$ và cấp $n$ là một nhóm con có cấp chia hết $m$ và $n$, theo định lý Lagrange. Vậy giao của chúng là $\{0\}$, và một lần nữa không có tương đẳng tối tiểu. Vậy $d$ là một lũy thừa của một số nguyên tố.
+Ngược lại, cho $G$ là bất khả quy trực tiếp con. Vì $G$ hữu hạn, @thm:fab-structure cho $G \cong \mathbb{Z}/d_1 \times \dots \times \mathbb{Z}/d_t$ với $t \ge 1$ và mỗi $d_i \ge 2$. Nếu $t \ge 2$, thì $G \cong B \times C$ với $|B|, |C| \ge 2$. Khi đó các hạt nhân của hai phép chiếu là các tương đẳng khác $\Delta$ có giao là $\Delta$, nên không có monolith. Vậy $G$ là nhóm cyclic cấp $d = d_1$. Giả sử $d = rs$ với $r, s \ge 2$ nguyên tố cùng nhau. Giao của các nhóm con cấp $r$ và cấp $s$ là một nhóm con có cấp chia hết $r$ và $s$, theo định lý Lagrange. Vậy giao của chúng là $\{0\}$, và một lần nữa không có monolith. Vậy $d$ là một lũy thừa của một số nguyên tố.
 :::
 
 ::: solution exr:alc-prufer
@@ -129,7 +129,7 @@ Tập $C_n$ có $p^n$ phần tử $e^{2\pi i k/p^n}$ với $0 \le k < p^n$. Nó 
 
 Mỗi $z \in \mathbb{Z}(p^\infty)$ nằm trong một $C_m$ nào đó, nên cấp của nó chia hết $p^m$ và bằng $p^k$ với một $k$ nào đó. Nếu $z$ có cấp $p^k$, thì $\langle z \rangle$ là một nhóm con của $C_k$ có $p^k$ phần tử, nên $\langle z \rangle = C_k$. Cho $H$ là một nhóm con. Nếu các cấp của các phần tử của $H$ không bị chặn, thì $H$ chứa vô hạn $C_k$, nên $H = \mathbb{Z}(p^\infty)$. Trong trường hợp còn lại, cho $p^n$ là cấp lớn nhất trong $H$. Khi đó $C_n \subseteq H$. Mỗi $z \in H$ có cấp $p^k$ với $k \le n$, nên $z \in C_k \subseteq C_n$. Vậy $H = C_n$.
 
-Vậy các nhóm con lập thành xích $C_0 \subset C_1 \subset \cdots$ với $\mathbb{Z}(p^\infty)$ ở trên cùng. Theo @exr:alc-group-class, các tương đẳng lập thành một xích có cùng hình dạng. Tương đẳng nhỏ nhất khác $\Delta$ tương ứng với $C_1$. Theo @prop:alc-si-monolith, $\mathbb{Z}(p^\infty)$ là bất khả quy trực tiếp con, với tương đẳng tối tiểu $\{ (z, w) : z^{-1} w \in C_1 \}$. Nó không đơn, vì $C_1 \ne C_2$ cho một tương đẳng thứ ba.
+Vậy các nhóm con lập thành xích $C_0 \subset C_1 \subset \cdots$ với $\mathbb{Z}(p^\infty)$ ở trên cùng. Theo @exr:alc-group-class, các tương đẳng lập thành một xích có cùng hình dạng. Tương đẳng nhỏ nhất khác $\Delta$ tương ứng với $C_1$. Theo @prop:alc-si-monolith, $\mathbb{Z}(p^\infty)$ là bất khả quy trực tiếp con, với monolith $\{ (z, w) : z^{-1} w \in C_1 \}$. Nó không đơn, vì $C_1 \ne C_2$ cho một tương đẳng thứ ba.
 :::
 
 ::: solution exr:alc-finite-sd
@@ -214,7 +214,7 @@ Với $x \in L$, đặt $J_x = \{ j \in J : j \le x \}$. Theo @prop:mdi-finite-b
 
 *Mỗi $\theta_Q$ là một tương đẳng.* Ánh xạ $x \mapsto J_x \cap Q$ là một đồng cấu dàn từ $L$ vào $\mathcal{P}(Q)$, theo hai quy tắc ở trên. Hạt nhân của nó là $\theta_Q$.
 
-*Các phần tử bị phủ.* Cho $j \in J$, và cho $j_*$ là hội của các phần tử nhỏ hơn $j$ và khác $j$. Các phần tử này gồm cả phần tử nhỏ nhất, vì $j$ không phải là phần tử nhỏ nhất. Nếu $j_* = j$, thì $j$ là hội của hữu hạn phần tử nhỏ hơn, và tính bất khả quy đối với hội cho một mâu thuẫn bằng quy nạp theo số số hạng. Vậy $j_* < j$, và mỗi $x < j$ thỏa mãn $x \le j_*$. Do đó $J_j = J_{j_*} \cup \{j\}$, với $j \notin J_{j_*}$. Vậy $(j_*, j) \in \theta_Q$ khi và chỉ khi $j \notin Q$.
+*Các phần tử bị phủ.* Cho $j \in J$, và cho $j_*$ là hội của các phần tử nhỏ hơn $j$. Các phần tử này gồm cả phần tử nhỏ nhất, vì $j$ không phải là phần tử nhỏ nhất. Nếu $j_* = j$, thì $j$ là hội của hữu hạn phần tử nhỏ hơn, và tính bất khả quy đối với hội cho một mâu thuẫn bằng quy nạp theo số các số hạng. Vậy $j_* < j$, và mỗi $x < j$ thỏa mãn $x \le j_*$. Do đó $J_j = J_{j_*} \cup \{j\}$, với $j \notin J_{j_*}$. Vậy $(j_*, j) \in \theta_Q$ khi và chỉ khi $j \notin Q$.
 
 *Ánh xạ bảo toàn và phản ánh thứ tự.* Nếu $Q \supseteq Q'$, thì $\theta_Q \subseteq \theta_{Q'}$ là hiển nhiên. Cho $\theta_Q \subseteq \theta_{Q'}$ và $j \in Q'$. Khi đó $(j_*, j) \notin \theta_{Q'}$, nên $(j_*, j) \notin \theta_Q$, và $j \in Q$. Vậy $Q \supseteq Q'$.
 
@@ -228,7 +228,7 @@ Vậy $Q \mapsto \theta_Q$ là một đẳng cấu thứ tự từ $(\mathcal{P}
 ::: solution exr:alc-malcev-x
 Cho $\rho$ là tập các cặp $(c, d)$ được nối bởi một xích như thế. Mỗi bước nằm trong $\operatorname{Cg}(X)$ theo @lem:alc-polynomial, vì $(a_i, b_i) \in X$. Vậy $\rho \subseteq \operatorname{Cg}(X)$, theo tính bắc cầu.
 
-Với bao hàm thức kia, $\rho$ chứa $X$, nhờ xích $a, b$ với $p_1(x) = x$. Nó chứa $\Delta_A$, nhờ các xích với $m = 0$. Nó có tính đối xứng, vì có thể đảo ngược một xích, và có tính bắc cầu, vì có thể nối hai xích nối tiếp nhau. Cho $s$ là một phép tịnh tiến cơ bản và $(c, d) \in \rho$. Khi đó $s(z_0), \dots, s(z_m)$ là một xích từ $s(c)$ đến $s(d)$, với cùng các cặp và các đa thức một ngôi $s \circ p_i$. Theo @lem:alc-one-place, $\rho$ là một tương đẳng. Nó chứa $X$, nên $\operatorname{Cg}(X) \subseteq \rho$.
+Với bao hàm thức kia, $\rho$ chứa $X$, nhờ xích $a, b$ với $p_1(x) = x$. Nó chứa $\Delta_A$, nhờ các xích với $m = 0$. Nó có tính đối xứng, vì có thể đảo ngược một xích, và có tính bắc cầu, vì có thể ghép hai xích nối đuôi nhau. Cho $s$ là một phép tịnh tiến cơ bản và $(c, d) \in \rho$. Khi đó $s(z_0), \dots, s(z_m)$ là một xích từ $s(c)$ đến $s(d)$, với cùng các cặp và các đa thức một ngôi $s \circ p_i$. Theo @lem:alc-one-place, $\rho$ là một tương đẳng. Nó chứa $X$, nên $\operatorname{Cg}(X) \subseteq \rho$.
 :::
 
 ::: solution exr:alc-si-distributive
@@ -240,7 +240,7 @@ Các bước này dùng luật hấp thụ, rồi $x \vee a = y \vee a$, rồi l
 $$ (x \wedge y) \vee (x \wedge a) = (x \wedge y) \vee (y \wedge a) = y \wedge (x \vee a) = y \wedge (y \vee a) = y . $$
 Các bước này dùng $x \wedge a = y \wedge a$, rồi luật phân phối, rồi $x \vee a = y \vee a$, rồi luật hấp thụ. Vậy $\ker f \cap \ker g = \Delta_L$.
 
-(2) Cho $L$ là bất khả quy trực tiếp con, với tương đẳng tối tiểu $\mu$, và cho $a \in L$. Nếu không hạt nhân nào là $\Delta_L$, thì cả hai đều chứa $\mu$, và giao của chúng cũng vậy. Vậy $\ker f = \Delta_L$ hoặc $\ker g = \Delta_L$. Nếu $f$ là đơn ánh, thì $f(x \wedge a) = f(x)$ cho $x \wedge a = x$ với mọi $x$, nên $a$ là phần tử lớn nhất. Nếu $g$ là đơn ánh, thì theo cùng cách đó $a$ là phần tử nhỏ nhất. Vậy mỗi phần tử là phần tử lớn nhất hoặc phần tử nhỏ nhất. Khi đó $L$ có nhiều nhất hai phần tử, và nó có nhiều hơn một phần tử. Vậy $L \cong \mathbf{2}$.
+(2) Cho $L$ là bất khả quy trực tiếp con, với monolith $\mu$, và cho $a \in L$. Nếu không hạt nhân nào là $\Delta_L$, thì cả hai đều chứa $\mu$, và giao của chúng cũng vậy. Vậy $\ker f = \Delta_L$ hoặc $\ker g = \Delta_L$. Nếu $f$ là đơn ánh, thì $f(x \wedge a) = f(x)$ cho $x \wedge a = x$ với mọi $x$, nên $a$ là phần tử lớn nhất. Nếu $g$ là đơn ánh, thì theo cùng cách đó $a$ là phần tử nhỏ nhất. Vậy mỗi phần tử là phần tử lớn nhất hoặc phần tử nhỏ nhất. Khi đó $L$ có nhiều nhất hai phần tử, và nó có nhiều hơn một phần tử. Vậy $L \cong \mathbf{2}$.
 
 (3) Một dàn có một phần tử là dàn con $\{\varnothing\}$ của $\mathcal{P}(\varnothing)$. Cho $L$ có nhiều hơn một phần tử. Theo @thm:alc-birkhoff-subdirect, $L$ là một tích trực tiếp con của các đại số thương bất khả quy trực tiếp con $L/\theta_i$, $i \in I$. Một dàn thương của một dàn phân phối là phân phối, vì các phép toán của nó được tính trên các phần tử đại diện. Theo (2), mỗi $L/\theta_i \cong \mathbf{2}$. Vậy $L$ nhúng được vào $\mathbf{2}^I$, và $\mathbf{2}^I \cong \mathcal{P}(I)$ qua $u \mapsto \{ i : u_i = 1 \}$. Đây lại là @thm:mdi-representation, lần này qua bổ đề Zorn.
 
@@ -250,11 +250,11 @@ Burris và Sankappanavar nêu (2) như một bài tập, và ghi công cho Birkh
 ::: solution exr:alc-malcev-term
 (1) Cho $x \mathrel{\theta} y \mathrel{\varphi} z$, và đặt $w = p(x, y, z)$. Ánh xạ $u \mapsto p(x, y, u)$ là một đa thức một ngôi, nên @lem:alc-polynomial cho $w \mathrel{\varphi} p(x, y, y) = x$. Theo cùng cách đó, $w \mathrel{\theta} p(y, y, z) = z$. Vậy $x \mathrel{\varphi} w \mathrel{\theta} z$, và $\theta \circ \varphi \subseteq \varphi \circ \theta$. Đổi chỗ $\theta$ và $\varphi$ cho bao hàm thức kia.
 
-Đặt $\tau = \theta \circ \varphi = \varphi \circ \theta$. Nó có tính phản xạ, và nó chứa $\theta$ và $\varphi$. Quan hệ ngược của nó là $\varphi \circ \theta = \tau$. Nó có tính bắc cầu, vì $\tau \circ \tau = \theta \circ (\varphi \circ \theta) \circ \varphi = \theta \circ \theta \circ \varphi \circ \varphi = \tau$. Cho $F$ là $n$ ngôi, với $x_i \mathrel{\theta} y_i \mathrel{\varphi} z_i$ với $i \le n$. Khi đó $F(x_1, \dots, x_n) \mathrel{\theta} F(y_1, \dots, y_n) \mathrel{\varphi} F(z_1, \dots, z_n)$. Vậy $\tau$ là một tương đẳng chứa $\theta$ và $\varphi$, và $\theta \vee \varphi \subseteq \tau$. Mỗi tương đẳng chứa $\theta$ và $\varphi$ đều chứa $\theta \circ \varphi$, nên $\tau = \theta \vee \varphi$.
+Đặt $\tau = \theta \circ \varphi = \varphi \circ \theta$. Nó có tính phản xạ, và nó chứa $\theta$ và $\varphi$. Quan hệ ngược của nó là $\varphi \circ \theta = \tau$. Nó có tính bắc cầu, vì $\tau \circ \tau = \theta \circ (\varphi \circ \theta) \circ \varphi = \theta \circ \theta \circ \varphi \circ \varphi = \tau$. Cho $F$ là $n$-ngôi, với $x_i \mathrel{\theta} y_i \mathrel{\varphi} z_i$ với $i \le n$. Khi đó $F(x_1, \dots, x_n) \mathrel{\theta} F(y_1, \dots, y_n) \mathrel{\varphi} F(z_1, \dots, z_n)$. Vậy $\tau$ là một tương đẳng chứa $\theta$ và $\varphi$, và $\theta \vee \varphi \subseteq \tau$. Mỗi tương đẳng chứa $\theta$ và $\varphi$ đều chứa $\theta \circ \varphi$, nên $\tau = \theta \vee \varphi$.
 
 (2) Với các nhóm, $x x^{-1} y = y$ và $x y^{-1} y = x$. Với các vành, $x - x + y = y$ và $x - y + y = x$.
 
-(3) Trong $\mathbf{2}$, $\theta \circ \Delta = \theta = \Delta \circ \theta$ và $\nabla \circ \nabla = \nabla$, nên các tương đẳng giao hoán. Mỗi phép toán hạng thức dàn bảo toàn thứ tự theo từng đối số, bằng quy nạp theo hạng thức: các biến có tính chất này, và $\wedge$ và $\vee$ cũng vậy. Giả sử $p(x, x, y) = y$ và $p(x, y, y) = x$ trong $\mathbf{2}$. Khi đó $p(0, 0, 1) = 1$ và $p(0, 1, 1) = 0$. Nhưng $(0, 0, 1) \le (0, 1, 1)$, nên $p(0, 0, 1) \le p(0, 1, 1)$, và điều này sai. Một chương sau chứng minh rằng với các đa tạp, một hạng thức như thế tương đương với việc mọi thành viên có các tương đẳng giao hoán. Burris và Sankappanavar cho định lý này của Mal'cev [@burrissankappanavar1981, Chapter II, Theorem 12.2, pp. 78-79].
+(3) Trong $\mathbf{2}$, $\theta \circ \Delta = \theta = \Delta \circ \theta$ và $\nabla \circ \nabla = \nabla$, nên các tương đẳng giao hoán với nhau. Mỗi phép toán hạng thức dàn bảo toàn thứ tự theo từng đối số, bằng quy nạp theo hạng thức: các biến có tính chất này, và $\wedge$ và $\vee$ cũng vậy. Giả sử $p(x, x, y) = y$ và $p(x, y, y) = x$ trong $\mathbf{2}$. Khi đó $p(0, 0, 1) = 1$ và $p(0, 1, 1) = 0$. Nhưng $(0, 0, 1) \le (0, 1, 1)$, nên $p(0, 0, 1) \le p(0, 1, 1)$, và điều này sai. Một chương sau chứng minh rằng với các đa tạp, một hạng thức như thế tương đương với việc các tương đẳng của mỗi thành viên giao hoán với nhau. Burris và Sankappanavar cho định lý này của Mal'cev [@burrissankappanavar1981, Chapter II, Theorem 12.2, pp. 78-79].
 :::
 
 ::: solution exr:alc-lean

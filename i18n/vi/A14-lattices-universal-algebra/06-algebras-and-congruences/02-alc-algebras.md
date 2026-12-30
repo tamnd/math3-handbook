@@ -1,7 +1,7 @@
 ---
 title: "Đại số"
 source: content/A14-lattices-universal-algebra/06-algebras-and-congruences/02-alc-algebras.md
-source_hash: "4ab489c2"
+source_hash: "f01f35a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Ta xem một hằng là một phép toán có $0$ đối số, và ta nói "mộ
 4. Một tựa nhóm là một đại số $(Q, \cdot, \backslash, /)$ với ba phép toán hai ngôi và các luật $x \backslash (x y) = y$, $x (x \backslash y) = y$, $(x y)/y = x$ và $(x/y) y = x$. Mỗi nhóm là một tựa nhóm, với $x \backslash y = x^{-1} y$ và $x/y = x y^{-1}$.
 :::
 
-Việc chọn ngôn ngữ là quan trọng. Một nhóm chỉ với phép nhân cũng là một đại số. Các đại số con của nó, được định nghĩa ngay sau đây, không nhất thiết chứa $1$: trong $(\mathbb{Z}, +)$, tập $\{1, 2, 3, \dots\}$ đóng với phép toán.
+Việc chọn ngôn ngữ là quan trọng. Một nhóm chỉ với phép nhân cũng là một đại số. Các đại số con của nó, được định nghĩa ngay sau đây, không nhất thiết chứa phần tử trung hòa: trong $(\mathbb{Z}, +)$, tập $\{1, 2, 3, \dots\}$ đóng với phép toán và không chứa $0$.
 
 ::: definition def:alc-subalgebra (Đại số con) {lean="none: Mathlib has FirstOrder.Language.Substructure, which may be empty, at commit fc4f59e577f; the tie waits for Math3/A14/Ch06Congruences.lean"}
 Cho $A$ là một đại số. Một *tập con đóng* của $A$ là một tập con $B \subseteq A$ thỏa mãn $F(b_1, \dots, b_n) \in B$ với mỗi ký hiệu phép toán $n$-ngôi $F$ và mọi $b_1, \dots, b_n \in B$. Một *đại số con* là một tập con đóng khác rỗng cùng với các phép toán thu hẹp, tức là một [[first-order-substructure|cấu trúc con]] (@def:fol-substructure). Với $X \subseteq A$, tập con đóng *sinh bởi* $X$ là giao $\operatorname{Sg}^A(X)$ của mọi tập con đóng chứa $X$.
