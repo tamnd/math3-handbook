@@ -7183,6 +7183,9 @@ symbols:
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Dikin ellipsoid of a self-concordant function at x, the set of y with \lVert y - x \rVert_x < r, as W(x, r), with W(x) = W(x, 1)'
         concept: dikin-ellipsoid
+      - scope: C24/02-controllability
+        meaning: 'the controllability Gramian of a time-varying system on [t_0, t_1], as W(t_0, t_1)'
+        concept: controllability-gramian
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -24233,8 +24236,4 @@ symbols:
   - latex: 'A_c'
     meaning: 'the companion matrix of the controller form of a single-input pair, with ones above the diagonal'
     concept: controller-canonical-form
-    volume: C24
-  - latex: 'W(., .)'
-    meaning: 'the controllability Gramian of a time-varying system on [t_0, t_1], as W(t_0, t_1)'
-    concept: controllability-gramian
     volume: C24

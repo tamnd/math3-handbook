@@ -10,3 +10,15 @@ title: Summary
 - A system that changes with time is controllable on an interval if and only if its Gramian is invertible (@prop:ctrb-interval). The matrices $B_{i+1} = A B_i - B_i'$ give a test at one time, and an exact one for analytic data (@thm:ctrb-silverman). A controllable linearization gives local controllability of a nonlinear system (@cor:ctrb-local).
 - With $|u_i| \le 1$, each state goes to $0$ if and only if the pair is controllable and no eigenvalue has a positive real part (@thm:ctrb-bounded).
 - The smallest eigenvalue of $W_T$ behaves like $T^{2k+1}$ for small $T$ (@prop:ctrb-short-time). For a stable $A$ the Gramian over $[0, \infty)$ is the only solution of $AW + WA^{\mathsf T} + BB^{\mathsf T} = 0$ (@prop:ctrb-infinite-gramian).
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $R_T(x^0)$ | the reachable set at the time $T$ from $x^0$ | @sec:ctrb-gramian |
+| $W_T$ | the controllability Gramian on $[0, T]$ | @sec:ctrb-gramian |
+| $\mathcal{C}(A, B)$ | the matrix $[B, AB, \dots, A^{n-1} B]$ | @sec:ctrb-kalman |
+| $A_c$ | the companion matrix of the controller form | @sec:ctrb-single-input |
+| $W(t_0, t_1)$ | the Gramian of a time-varying system on $[t_0, t_1]$ | @sec:ctrb-time-varying |
+| $\mathcal{N}_T$ | the states that controls with $\lvert u_i \rvert \le 1$ steer to $0$ in the time $T$ | @sec:ctrb-bounded |
+| $W_\infty$ | the Gramian on $[0, \infty)$ for a Hurwitz matrix $A$ | @sec:ctrb-cost |

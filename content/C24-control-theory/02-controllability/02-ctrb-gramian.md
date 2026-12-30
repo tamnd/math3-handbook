@@ -14,15 +14,15 @@ Let $u$ be integrable on $[0, T]$. Then $b(t) = Bu(t)$ is integrable, and by @pr
 $$ x(t) = e^{At} x^0 + \int_0^t e^{A(t - s)} B u(s) \, ds . $$ {#eq:ctrb-solution}
 A control $u$ steers $x^0$ to $x^1$ in the time $T$ if this solution has $x(T) = x^1$.
 
-::: definition def:ctrb-reachable (Reachable set)
+::: definition def:ctrb-reachable (Reachable set) {lean="none: no Lean tie is planned"}
 Let $T > 0$ and $x^0 \in \mathbb{R}^n$. The **reachable set** $R_T(x^0)$ is the set of the points $x(T)$, where $x$ is the solution of @eq:ctrb-system with $x(0) = x^0$ and $u$ runs over the admissible controls on $[0, T]$.
 :::
 
-::: definition def:ctrb-controllable (Controllable pair)
+::: definition def:ctrb-controllable (Controllable pair) {lean="none: no Lean tie is planned"}
 The pair $(A, B)$ is controllable if for each two states $x^0$ and $x^1$ there are a time $T > 0$ and an admissible control on $[0, T]$ that steers $x^0$ to $x^1$ in the time $T$. This property is the **controllability** of the pair.
 :::
 
-::: definition def:ctrb-gramian (Controllability Gramian)
+::: definition def:ctrb-gramian (Controllability Gramian) {lean="none: no Lean tie is planned"}
 For $T > 0$ the **controllability Gramian** of $(A, B)$ is the $n \times n$ matrix
 $$ W_T = \int_0^T e^{As} B B^{\mathsf T} e^{A^{\mathsf T} s} \, ds . $$ {#eq:ctrb-gramian}
 The controllability matrix of the pair is the $n \times nm$ matrix $\mathcal{C}(A, B) = [B, AB, \dots, A^{n-1} B]$.
