@@ -1,7 +1,7 @@
 ---
 title: "Một mô hình ở mỗi cỡ"
 source: content/F8-model-theory/01-structures-theories/06-mstr-sizes.md
-source_hash: "b1c1e0d7"
+source_hash: "ed0ebda9"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,9 @@ Cho $X \subseteq M$. Tiêu chuẩn Tarski-Vaught (@thm:lsk-tarski-vaught) cho bi
 Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc, cho $X \subseteq M$, và cho $\kappa$ là một bản số với
 $$ \lvert X \rvert + \lvert \mathcal{L} \rvert \leq \kappa \leq \lvert M \rvert . $$
 Khi đó có một cấu trúc con sơ cấp $\mathfrak{N}$ của $\mathfrak{M}$ với $X \subseteq N$ và $\lvert N \rvert = \kappa$.
+:::
+
+::: lean thm:mstr-downward
 :::
 
 Vì $\lvert \mathcal{L} \rvert \geq \aleph_0$, bản số $\kappa$ là vô hạn, và một cấu trúc có một bản số $\kappa$ như vậy cũng là vô hạn.
@@ -49,6 +52,9 @@ Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc vô hạn và cho $\kappa
 
 ::: proof
 Đặt $\mu = \max(\kappa, \lvert M \rvert)$. Theo @thm:lsk-upward có một cấu trúc $\mathfrak{M}_1$ có cỡ $\mu$ và một phép nhúng sơ cấp của $\mathfrak{M}$ vào $\mathfrak{M}_1$, nên $\mathfrak{M}_1 \equiv \mathfrak{M}$. Vì $\lvert \mathcal{L} \rvert \leq \kappa \leq \mu$, @thm:mstr-downward với $X = \emptyset$ cho $\mathfrak{N} \preccurlyeq \mathfrak{M}_1$ có cỡ $\kappa$. Khẳng định thứ hai suy ra từ đó, vì các cấu trúc tương đương sơ cấp là mô hình của cùng các câu.
+:::
+
+::: lean cor:mstr-each-size
 :::
 
 Dưới $\lvert \mathcal{L} \rvert$, kết quả có thể không đúng. Một ngôn ngữ có một hằng cho mỗi số thực có một lý thuyết có mô hình vô hạn nhưng không có mô hình đếm được (@exr:mstr-uncountable-language).

@@ -59,7 +59,7 @@ We take $\frac{1}{s^2 + 1}$, with $f(1) = \sin 1 = 0.8414709848$, and $\frac1s e
 | 24 | $1.2 \cdot 10^{-10}$ | $-1.6 \cdot 10^{-14}$ |
 | 32 | $-1.7 \cdot 10^{-13}$ | $-3.5 \cdot 10^{-19}$ |
 
-In the second column 8 more nodes divide the error by a factor between $4 \cdot 10^4$ and $5 \cdot 10^4$. This agrees with $e^{1.36 \cdot 8} \approx 5 \cdot 10^4$. The first column is worse, because the poles $\pm i$ are not on the negative axis. The contour has the size $\frac Nt$, and for small $N$ the poles are close to it, compared with this size.
+In the second error column 8 more nodes divide the error by a factor between $4 \cdot 10^4$ and $5 \cdot 10^4$. This agrees with $e^{1.36 \cdot 8} \approx 5 \cdot 10^4$. The first error column is worse, because the poles $\pm i$ are not on the negative axis. The contour has the size $\frac Nt$, and for small $N$ the poles are close to it, compared with this size.
 :::
 
 What happens in ordinary arithmetic with 53 binary digits? The largest term has the size $e^{0.17 N}$, because the contour crosses the real axis at $0.1708 \, \frac Nt$. So the rounding error grows with $N$. With our program the error for $\frac{1}{s^2 + 1}$ was below $10^{-12}$ in modulus at $N = 32$ and at $N = 48$, and it was $4 \cdot 10^{-9}$ at $N = 128$. These are observations, and other machines can give other digits. About 24 to 32 nodes are a good choice in this arithmetic, and more nodes do harm.

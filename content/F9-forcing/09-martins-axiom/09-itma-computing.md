@@ -68,5 +68,5 @@ such pairs: $64$, $32$, $16$ and $8$ for $k = 0, 1, 2, 3$. The program counts th
 ::: check chk:itma-computing
 1. Which task is treated at turn $30$? At which turn is the task $(5, 2)$ treated?
 2. A friend uses the walk along the diagonals $\beta + \gamma = 0, 1, 2, \dots$, from $(0, d)$ to $(d, 0)$. Is each task treated after it appears?
-3. Which branch contains the node with the number $11$, and what is its next node on the branch that continues with zeros?
+3. Which finite sequence is the node with the number $11$? What is the number of the next node on the branch that continues with zeros?
 :::

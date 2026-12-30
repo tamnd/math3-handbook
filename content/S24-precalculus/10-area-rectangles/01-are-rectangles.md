@@ -79,7 +79,7 @@ We saw above that $R_n - L_n = \big(f(b) - f(a)\big)\Delta x$, since all the oth
 On the left, the slivers by which the right sum of $x^2$ on $[0, 1]$ with six strips exceeds the left sum. On the right, the same slivers slid into the last strip. They fill one column of width $\frac16$ and height $f(1) - f(0) = 1$.
 :::
 
-The gap shrinks like $\frac1n$: ten times as many strips give a gap ten times as small. For $x^2$ on $[0, 1]$, the gap is $\frac1n$, as the table showed. To get the area within $0.001$ from these sums, we need $n \ge 1000$. A spreadsheet adds a thousand numbers in no time, but by hand this is slow. @sec:are-midpoint-trapezoid finds sums that do much better.
+The gap shrinks like $\frac1n$: ten times as many strips give a gap ten times as small. For $x^2$ on $[0, 1]$, the gap is $\frac1n$, as the table showed. If we use only this gap, we need $n \ge 1000$ to be sure of the area within $0.001$. A spreadsheet adds a thousand numbers in no time, but by hand this is slow. @sec:are-midpoint-trapezoid finds sums that do much better.
 
 ::: pitfall pit:are-left-lower (The left sum is not always the lower one)
 For an increasing function, the left sum is too small and the right sum too large. For a decreasing function it is the other way round: the left rectangles stick out above the curve. And for a function that goes up and down, such as $\sin x$ on $[0, \pi]$, neither sum is a bound in general. Then cut the interval at the top or the bottom of the graph, and treat each part on its own, where the function is increasing or decreasing.

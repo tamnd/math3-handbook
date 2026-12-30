@@ -39,8 +39,8 @@ Một đại số $A$ có nhiều hơn một phần tử là **bất khả quy t
 
 Burris và Sankappanavar coi các đại số có một phần tử là bất khả quy trực tiếp con [@burrissankappanavar1981, Chapter II, proof of Theorem 8.6, p. 59]. Họ cũng coi chúng là đơn [@burrissankappanavar1981, Chapter II, Definition 8.8, p. 59]. Sách này không làm như vậy trong cả hai trường hợp. Theo @prop:alc-rings-ideals, một vành là đơn khi và chỉ khi $0 \ne 1$ và các iđêan duy nhất của nó là $\{0\}$ và $R$.
 
-::: proposition prop:alc-si-monolith (Tương đẳng tối tiểu) {lean="none: the tie waits for Math3/A14/Ch06Congruences.lean"}
-Một đại số $A$ có nhiều hơn một phần tử là bất khả quy trực tiếp con khi và chỉ khi $\operatorname{Con} A \setminus \{\Delta_A\}$ có một phần tử nhỏ nhất $\mu$, là **tương đẳng tối tiểu** của $A$. Khi đó $\mu = \operatorname{Cg}(a, b)$ với mỗi cặp $(a, b) \in \mu$ thỏa mãn $a \ne b$.
+::: proposition prop:alc-si-monolith (Monolith) {lean="none: the tie waits for Math3/A14/Ch06Congruences.lean"}
+Một đại số $A$ có nhiều hơn một phần tử là bất khả quy trực tiếp con khi và chỉ khi $\operatorname{Con} A \setminus \{\Delta_A\}$ có một phần tử nhỏ nhất $\mu$, là **monolith** của $A$ (tương đẳng nhỏ nhất khác $\Delta_A$). Khi đó $\mu = \operatorname{Cg}(a, b)$ với mỗi cặp $(a, b) \in \mu$ thỏa mãn $a \ne b$.
 :::
 
 ::: proof
@@ -51,7 +51,7 @@ Bây giờ cho $\operatorname{Con} A \setminus \{\Delta_A\}$ không có phần t
 Cuối cùng, cho $(a, b) \in \mu$ với $a \ne b$. Khi đó $\operatorname{Cg}(a, b) \subseteq \mu$, và $\operatorname{Cg}(a, b) \ne \Delta_A$ cho $\mu \subseteq \operatorname{Cg}(a, b)$.
 :::
 
-Một đại số đơn là bất khả quy trực tiếp con, với tương đẳng tối tiểu $\nabla_A$. Dàn $N_5$ là bất khả quy trực tiếp con với tương đẳng tối tiểu $\alpha$, theo @ex:alc-n5-congruences. Xích $\mathbf{3}$ thì không: giao của hai tương đẳng có hai lớp của nó là $\Delta$. Thật vậy, $0 \mapsto (0, 0)$, $1 \mapsto (1, 0)$, $2 \mapsto (1, 1)$ là một phép nhúng trực tiếp con của $\mathbf{3}$ vào $\mathbf{2} \times \mathbf{2}$. Vành $\mathbb{Z}$ cũng không bất khả quy trực tiếp con. Một tương đẳng tối tiểu sẽ nằm trong mỗi $\theta_p$ của @ex:alc-z-subdirect, và do đó nằm trong $\Delta$.
+Một đại số đơn là bất khả quy trực tiếp con, với monolith $\nabla_A$. Dàn $N_5$ là bất khả quy trực tiếp con với monolith $\alpha$, theo @ex:alc-n5-congruences. Xích $\mathbf{3}$ thì không: giao của hai tương đẳng có hai lớp của nó là $\Delta$. Thật vậy, $0 \mapsto (0, 0)$, $1 \mapsto (1, 0)$, $2 \mapsto (1, 1)$ là một phép nhúng trực tiếp con của $\mathbf{3}$ vào $\mathbf{2} \times \mathbf{2}$. Vành $\mathbb{Z}$ cũng không bất khả quy trực tiếp con. Nếu có monolith, nó sẽ nằm trong mỗi $\theta_p$ của @ex:alc-z-subdirect, và do đó nằm trong $\Delta$.
 
 ::: theorem thm:alc-birkhoff-subdirect (Định lý biểu diễn trực tiếp con của Birkhoff) {lean="none: Mathlib has no form of this theorem at commit fc4f59e577f; the tie waits for Math3/A14/Ch06Congruences.lean"}
 Mỗi đại số $A$ đẳng cấu với một tích trực tiếp con của các đại số bất khả quy trực tiếp con, mỗi đại số đó là một đại số thương của $A$.
@@ -80,15 +80,15 @@ Với một đại số hữu hạn, $\operatorname{Con} A$ hữu hạn, và ch�
 ::: example ex:alc-si-boolean (Các đại số Boole bất khả quy trực tiếp con)
 Mỗi đại số có hai phần tử là đơn, vì tập của nó chỉ có hai quan hệ tương đương. Cho $B$ là một đại số Boole có nhiều hơn hai phần tử, và chọn $a \notin \{0, 1\}$. Cho $\kappa_a$ là hạt nhân của $x \mapsto x \wedge a$. Nó tương thích với $\wedge$, và nó tương thích với $\vee$ theo luật phân phối. Nó tương thích với ${}'$, vì
 $$ x' \wedge a = (x' \wedge a) \vee (a' \wedge a) = (x' \vee a') \wedge a = (x \wedge a)' \wedge a . $$
-Vậy $\kappa_a$ là một tương đẳng, và $\kappa_{a'}$ cũng vậy. Nếu $x \wedge a = y \wedge a$ và $x \wedge a' = y \wedge a'$, thì $x = (x \wedge a) \vee (x \wedge a') = y$. Vậy $\kappa_a \cap \kappa_{a'} = \Delta$. Ngoài ra $(0, a') \in \kappa_a$ và $(0, a) \in \kappa_{a'}$, với $a \ne 0$ và $a' \ne 0$. Một tương đẳng tối tiểu sẽ nằm trong cả hai. Vậy $B$ không bất khả quy trực tiếp con.
+Vậy $\kappa_a$ là một tương đẳng, và $\kappa_{a'}$ cũng vậy. Nếu $x \wedge a = y \wedge a$ và $x \wedge a' = y \wedge a'$, thì $x = (x \wedge a) \vee (x \wedge a') = y$. Vậy $\kappa_a \cap \kappa_{a'} = \Delta$. Ngoài ra $(0, a') \in \kappa_a$ và $(0, a) \in \kappa_{a'}$, với $a \ne 0$ và $a' \ne 0$. Nếu có monolith, nó sẽ nằm trong cả hai. Vậy $B$ không bất khả quy trực tiếp con.
 
-Nếu $|B| = 2$, thì $0 \ne 1$, vì $0 = 1$ cho $x = x \wedge 1 = x \wedge 0 = 0$ với mọi $x$. Vậy $B = \{0, 1\}$, và @def:bool-algebra cùng với @prop:bool-laws xác định các phép toán. Vậy các đại số Boole bất khả quy trực tiếp con là các bản sao của $\mathbf{2}$. Các luật của @def:bool-algebra khác với $0 \ne 1$ là các đồng nhất thức, và các đồng cấu bảo toàn giá trị của các hạng thức. Vậy mỗi đại số thương của một đại số Boole là một đại số Boole theo nghĩa của @sec:stn-recall. Theo @thm:alc-birkhoff-subdirect, mỗi đại số Boole nhúng được vào một lũy thừa $\mathbf{2}^I$. Chương 3 chứng minh một kết quả mạnh hơn bằng các không gian Stone (@thm:stn-stone-space).
+Nếu $|B| = 2$, thì $0 \ne 1$, vì $0 = 1$ cho $x = x \wedge 1 = x \wedge 0 = 0$ với mọi $x$. Vậy $B = \{0, 1\}$, và @def:bool-algebra cùng với @prop:bool-laws xác định các phép toán. Vậy các đại số Boole bất khả quy trực tiếp con là các bản sao của $\mathbf{2}$. Các luật của @def:bool-algebra, trừ $0 \ne 1$, là các đồng nhất thức, và các đồng cấu bảo toàn giá trị của các hạng thức. Vậy mỗi đại số thương của một đại số Boole là một đại số Boole theo nghĩa của @sec:stn-recall. Theo @thm:alc-birkhoff-subdirect, mỗi đại số Boole nhúng được vào một lũy thừa $\mathbf{2}^I$. Chương 3 chứng minh một kết quả mạnh hơn bằng các không gian Stone (@thm:stn-stone-space).
 :::
 
-Cùng phương pháp đó tìm ra các dàn phân phối bất khả quy trực tiếp con (@exr:alc-si-distributive) và các nhóm abel hữu hạn bất khả quy trực tiếp con (@exr:alc-finite-si-abelian). Với một ví dụ vô hạn, cố định một số nguyên tố $p$ và cho $\mathbb{Z}(p^\infty)$ là nhóm các số phức $z$ thỏa mãn $z^{p^n} = 1$ với ít nhất một $n$. Nhóm này là bất khả quy trực tiếp con (@exr:alc-prufer). Burris và Sankappanavar cho các ví dụ này với các nhóm abel [@burrissankappanavar1981, Chapter II, Section 8, p. 58].
+Cùng phương pháp đó tìm ra các dàn phân phối bất khả quy trực tiếp con (@exr:alc-si-distributive) và các nhóm abel hữu hạn bất khả quy trực tiếp con (@exr:alc-finite-si-abelian). Để có một ví dụ vô hạn, cố định một số nguyên tố $p$ và cho $\mathbb{Z}(p^\infty)$ là nhóm các số phức $z$ thỏa mãn $z^{p^n} = 1$ với ít nhất một $n$. Nhóm này là bất khả quy trực tiếp con (@exr:alc-prufer). Burris và Sankappanavar cho các ví dụ này với các nhóm abel [@burrissankappanavar1981, Chapter II, Section 8, p. 58].
 
 ::: check chk:alc-subdirect
 
 1. Nhóm $\mathbb{Z}/6$ có bất khả quy trực tiếp con không? Hãy tìm một phép nhúng trực tiếp con.
-2. Hãy tìm tương đẳng tối tiểu của xích $\mathbf{2}$ và của nhóm $\mathbb{Z}/4$.
+2. Hãy tìm monolith của xích $\mathbf{2}$ và của nhóm $\mathbb{Z}/4$.
 :::

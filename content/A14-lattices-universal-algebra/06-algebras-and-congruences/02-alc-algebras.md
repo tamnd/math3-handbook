@@ -17,7 +17,7 @@ We treat a constant as an operation with $0$ arguments, and we say "an $n$-ary o
 4. A quasigroup is an algebra $(Q, \cdot, \backslash, /)$ with three binary operations and the laws $x \backslash (x y) = y$, $x (x \backslash y) = y$, $(x y)/y = x$ and $(x/y) y = x$. Each group is one, with $x \backslash y = x^{-1} y$ and $x/y = x y^{-1}$.
 :::
 
-The choice of language matters. A group with only the multiplication is an algebra too. Its subalgebras, defined next, need not contain $1$: in $(\mathbb{Z}, +)$ the set $\{1, 2, 3, \dots\}$ is closed under the operation.
+The choice of language matters. A group with only the multiplication is an algebra too. Its subalgebras, defined next, need not contain the identity element: in $(\mathbb{Z}, +)$ the set $\{1, 2, 3, \dots\}$ is closed under the operation, and it does not contain $0$.
 
 ::: definition def:alc-subalgebra (Subalgebra) {lean="none: Mathlib has FirstOrder.Language.Substructure, which may be empty, at commit fc4f59e577f; the tie waits for Math3/A14/Ch06Congruences.lean"}
 Let $A$ be an algebra. A *subuniverse* of $A$ is a subset $B \subseteq A$ with $F(b_1, \dots, b_n) \in B$ for each $n$-ary operation symbol $F$ and all $b_1, \dots, b_n \in B$. A *subalgebra* is a nonempty subuniverse with the restricted operations, that is, a [[first-order-substructure|substructure]] (@def:fol-substructure). For $X \subseteq A$, the subuniverse *generated* by $X$ is the intersection $\operatorname{Sg}^A(X)$ of all subuniverses that contain $X$.

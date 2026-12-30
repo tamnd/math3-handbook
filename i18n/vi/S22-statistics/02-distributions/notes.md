@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S22-statistics/02-distributions/notes.md
-source_hash: "d7547037"
+source_hash: "c8af556c"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Thời gian chờ của Old Faithful trở thành một bộ dữ liệu chuẩn
 
 ## Đi tiếp đến đâu
 
-Chương 3 đo độ phân tán của một phân phối bằng độ lệch chuẩn, và cho thấy trung bình làm tổng bình phương các độ lệch nhỏ nhất, giống như trung vị làm với các khoảng cách. Chương 4 thay biểu đồ tần số ghép nhóm của một dãy lớn bằng một đường cong mật độ trơn, ở đó diện tích lại là phần trăm. Chương 5 mô tả mối liên hệ giữa hai biến, và trung bình của mỗi biến là điểm xuất phát của nó.
+Chương 3 đo độ phân tán của một phân phối bằng độ lệch chuẩn, và cho thấy trung bình làm tổng bình phương các độ lệch nhỏ nhất, giống như trung vị làm với các khoảng cách. Chương 4 thay biểu đồ tần số ghép nhóm của một dãy lớn bằng một đường cong mật độ trơn, ở đó diện tích lại là phần trăm. Chương 6 mô tả mối liên hệ giữa hai biến, và trung bình của mỗi biến là điểm xuất phát của nó.
 
 ## Các sách khác
 

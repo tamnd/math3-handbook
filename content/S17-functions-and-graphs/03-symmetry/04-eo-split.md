@@ -1,5 +1,5 @@
 ---
-title: "Every function has an even part and an odd part"
+title: "The even part and the odd part of a function"
 ---
 
 The polynomial $x^3 + x^2 - 2x + 1$ is neither even nor odd. But it splits into two parts in a natural way: the terms with even exponents, $x^2 + 1$, and the terms with odd exponents, $x^3 - 2x$. The first part is even and the second is odd. In this section we show that every function with a symmetric domain splits in this way, even when it has no terms to sort.

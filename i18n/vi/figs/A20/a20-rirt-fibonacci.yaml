@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-rirt-fibonacci.py in Vietnamese.
+alt:
+  a20-rirt-fibonacci: "Góc phần tư thứ nhất với các trục x và y đến 9. Hai đường thẳng nét đứt từ gốc tọa độ có hệ số góc khoảng 0,38 và 2,62. Hai đường cong, là hai nhánh của hyperbol q = 1, nằm ngoài miền giữa hai đường nét đứt và tiến gần đến chúng. Sáu chấm lớn nằm trên hai đường cong: (1, 0), (3, 1), (8, 3) trên nhánh dưới và (0, 1), (1, 3), (3, 8) trên nhánh trên. Các chấm nhỏ lấp đầy miền giữa hai đường nét đứt cho tới x + y = 12, bắt đầu từ (1, 1)."

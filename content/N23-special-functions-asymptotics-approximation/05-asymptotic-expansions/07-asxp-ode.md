@@ -21,12 +21,15 @@ The solutions of $w'' = (1 + \frac2x) w$ do not behave like $e^{\pm x}$. Here $\
 
 The partial sums of the series satisfy the equation up to a small error.
 
-::: lemma lem:asxp-partial-sums (Partial sums in the equation) {lean="none: Mathlib has no asymptotic expansions"}
+::: lemma lem:asxp-partial-sums (Partial sums in the equation)
 Let $q$ be a function with the expansion in @eq:asxp-ansatz as $x \to \infty$, and let $\rho$ and $a_k$ be as in @eq:asxp-ode-recurrence. For $N \ge 1$ let $W_N(x) = e^{\kappa x} x^\rho \sum_{k=0}^{N-1} a_k x^{-k}$. Then $W_N'' - q W_N = e^{\kappa x} x^\rho g_N(x)$ with $g_N(x) = O(x^{-N-1})$ as $x \to \infty$.
 :::
 
 ::: proof
 We have $q(x) - \kappa^2 = \sum_{j=1}^{N} q_j x^{-j} + O(x^{-N-1})$. We put this and $W_N$ into the equation. Up to $e^{\kappa x} x^\rho \, O(x^{-N-1})$, $W_N'' - q W_N$ is then a finite sum of terms $e^{\kappa x} x^{\rho - k - 1}$ with constant coefficients. For $k < N$ the coefficient is the difference of the two sides of @eq:asxp-compare, and it is 0. The terms with $k \ge N$ are $e^{\kappa x} x^\rho \, O(x^{-N-1})$.
+:::
+
+::: lean lem:asxp-partial-sums
 :::
 
 ## Solutions with this expansion

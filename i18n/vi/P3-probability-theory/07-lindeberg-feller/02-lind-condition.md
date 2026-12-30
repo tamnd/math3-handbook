@@ -1,7 +1,7 @@
 ---
 title: Điều kiện Lindeberg
 source: content/P3-probability-theory/07-lindeberg-feller/02-lind-condition.md
-source_hash: "24d9dab3"
+source_hash: "5ea48364"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,9 +14,12 @@ $$ L_n(\varepsilon) = \sum_{k=1}^{k_n} \mathbb{E}\big[ X_{n,k}^2 \, \mathbf{1}\{
 Mảng thỏa **điều kiện Lindeberg** khi $L_n(\varepsilon) \to 0$ khi $n \to \infty$, với mỗi $\varepsilon > 0$.
 :::
 
+::: lean def:lind-lindeberg
+:::
+
 Với mảng @eq:lind-sequence-array, $\lvert X_{n,k} \rvert > \varepsilon$ nghĩa là $\lvert Y_k - \mu_k \rvert > \varepsilon s_n$, và $L_n(\varepsilon)$ là tổng của @eq:clt-lindeberg trong P1. Vì $\sum_k \sigma_{n,k}^2 = 1$, tổng $L_n(\varepsilon)$ là phần của phương sai đến từ các giá trị lớn hơn $\varepsilon$. Nó nằm trong $[0, 1]$, và nó giảm khi $\varepsilon$ tăng.
 
-::: algorithm alg:lind-lindeberg (Tổng Lindeberg cho các phân phối rời rạc)
+::: algorithm alg:lind-lindeberg (Tổng Lindeberg cho các phân phối rời rạc) {lean="none: được các phép thử Go kiểm tra"}
 Cho các phân phối của $Y_1, \ldots, Y_n$, mỗi phân phối có hữu hạn giá trị, tính các kỳ vọng $\mu_k$ và phương sai tổng $s_n^2$. Sau đó cộng $\mathbb{P}(Y_k = y)(y - \mu_k)^2$ trên các giá trị có $\lvert y - \mu_k \rvert > \varepsilon s_n$, rồi chia cho $s_n^2$.
 
 ```go file=examples/P3/clt/clt.go region=lindeberg
@@ -71,6 +74,9 @@ Một mảng tam giác thỏa **điều kiện Lyapunov** khi với một $\delt
 $$ \sum_{k=1}^{k_n} \mathbb{E} \lvert X_{n,k} \rvert^{2 + \delta} \to 0 . $$
 :::
 
+::: lean def:lind-lyapunov
+:::
+
 ::: proposition prop:lind-lyapunov-implies (Hệ quả của các điều kiện)
 Cho $(X_{n,k})$ là một mảng tam giác.
 
@@ -92,6 +98,9 @@ $$ L_n(\varepsilon) = \frac{n}{nv} \mathbb{E}\big[ (Y_1 - \mu)^2 \, \mathbf{1}\{
 Biến ở bên trong tiến tới $0$ theo từng điểm và bị chặn bởi $(Y_1 - \mu)^2$, là một biến khả tích. Theo định lý hội tụ bị trội, $L_n(\varepsilon) \to 0$.
 
 4. Khi $c_n \le \varepsilon$, mọi số hạng của $L_n(\varepsilon)$ đều bằng $0$.
+:::
+
+::: lean prop:lind-lyapunov-implies
 :::
 
 Phần 4 bao gồm các chu trình và các kỷ lục, với $c_n = 1/s_n$. Phần 2 cho thấy vì sao mảng nặng không thỏa: phương sai lớn nhất của nó là $\frac34$. Điều kiện Lyapunov với $\delta = 1$ là điều kiện được dùng nhiều nhất: nó đòi hỏi $\sum_k \mathbb{E} \lvert X_{n,k} \rvert^3 \to 0$, và cùng tổng đó xuất hiện trong cận Berry-Esseen của @sec:lind-berry-esseen.

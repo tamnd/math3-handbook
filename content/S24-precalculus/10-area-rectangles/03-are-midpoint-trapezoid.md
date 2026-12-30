@@ -56,7 +56,7 @@ $$ \sum_{k=1}^{n} (2k - 1)^2 = \frac{2n(2n + 1)(4n + 1)}{6} - 4 \cdot \frac{n(n 
 So $M_n = \frac{4n^3 - n}{12n^3} = \frac13 - \frac{1}{12n^2}$.
 :::
 
-The errors of the new sums shrink like $\frac{1}{n^2}$, not like $\frac1n$. Double the number of strips, and the error falls to a quarter. Multiply it by ten, and the error falls a hundredfold. For an error below $0.001$, the trapezoid sum needs $\frac{1}{6n^2} < 0.001$, so $n \ge 13$, and the midpoint sum needs $n \ge 10$. The left sum needed $n = 1000$.
+The errors of the new sums shrink like $\frac{1}{n^2}$, not like $\frac1n$. Double the number of strips, and the error falls to a quarter. Multiply it by ten, and the error falls a hundredfold. For an error below $0.001$, the trapezoid sum needs $\frac{1}{6n^2} < 0.001$, so $n \ge 13$, and the midpoint sum needs $n \ge 10$. The left sum has the error $\frac{1}{2n} - \frac{1}{6n^2}$, so it needs $n \ge 500$.
 
 There is more in the formulas. The trapezoid error is twice the midpoint error, with the other sign. So the mixture $\frac{2M_n + T_n}{3}$ has the error $\frac{2}{3}\left(-\frac{1}{12n^2}\right) + \frac13 \cdot \frac{1}{6n^2} = 0$: it gives $\frac13$ exactly, for every $n$. This mixture is called *Simpson's rule*, and @exr:are-simpson shows that it is exact for every cubic polynomial.
 

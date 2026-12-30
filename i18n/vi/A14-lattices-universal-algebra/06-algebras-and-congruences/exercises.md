@@ -11,7 +11,7 @@ Cho $h \colon A \to B$ là một đồng cấu và $\psi \in \operatorname{Con} 
 :::
 
 ::: exercise exr:alc-group-class {level=1}
-Cho $G$ là một nhóm, xem như đại số $(G, \cdot, {}^{-1}, 1)$. Hãy chứng minh rằng $1/\theta$ là một nhóm con chuẩn tắc với mỗi $\theta \in \operatorname{Con} G$. Hãy chứng minh rằng với mỗi nhóm con chuẩn tắc $N$, quan hệ $a^{-1} b \in N$ là một tương đẳng có lớp tại $1$ là $N$. Suy ra rằng $\theta \mapsto 1/\theta$ là một đẳng cấu dàn từ $\operatorname{Con} G$ lên dàn các nhóm con chuẩn tắc.
+Cho $G$ là một nhóm, xem như đại số $(G, \cdot, {}^{-1}, 1)$. Hãy chứng minh rằng $1/\theta$ là một nhóm con chuẩn tắc với mỗi $\theta \in \operatorname{Con} G$. Hãy chứng minh rằng với mỗi nhóm con chuẩn tắc $N$, quan hệ $a^{-1} b \in N$ là một tương đẳng có lớp chứa $1$ là $N$. Suy ra rằng $\theta \mapsto 1/\theta$ là một đẳng cấu dàn từ $\operatorname{Con} G$ lên dàn các nhóm con chuẩn tắc.
 :::
 
 ::: exercise exr:alc-two-simple {level=1}
@@ -39,7 +39,7 @@ Cho $G$ là một nhóm abel hữu hạn, xem như đại số $(G, +, -, 0)$. H
 :::
 
 ::: exercise exr:alc-prufer {level=2}
-Cho $p$ là một số nguyên tố, và cho $C_n$ là nhóm các số phức $z$ thỏa mãn $z^{p^n} = 1$. Hãy chứng minh rằng các nhóm con của $\mathbb{Z}(p^\infty) = \bigcup_n C_n$ khác $\mathbb{Z}(p^\infty)$ là các $C_n$. Suy ra rằng $\mathbb{Z}(p^\infty)$ là bất khả quy trực tiếp con và không đơn, và tìm tương đẳng tối tiểu của nó.
+Cho $p$ là một số nguyên tố, và cho $C_n$ là nhóm các số phức $z$ thỏa mãn $z^{p^n} = 1$. Hãy chứng minh rằng các nhóm con của $\mathbb{Z}(p^\infty) = \bigcup_n C_n$ khác $\mathbb{Z}(p^\infty)$ là các $C_n$. Suy ra rằng $\mathbb{Z}(p^\infty)$ là bất khả quy trực tiếp con và không đơn, và tìm monolith của nó.
 :::
 
 ::: exercise exr:alc-finite-sd {level=2}
@@ -51,7 +51,7 @@ Hãy dùng gói `examples/A14/algebra` để tính số tương đẳng của m�
 :::
 
 ::: exercise exr:alc-compact {level=2}
-Cho $A$ là một tập, xem như một đại số của ngôn ngữ rỗng, sao cho $\operatorname{Con} A = \operatorname{Eq}(A)$. Hãy chứng minh rằng $\theta$ là compact trong $\operatorname{Eq}(A)$ khi và chỉ khi chỉ có hữu hạn phần tử của $A$ nằm trong các lớp của $\theta$ có nhiều hơn một phần tử. Suy ra rằng $\nabla_{\mathbb{N}}$ không compact, và viết nó thành hợp của một xích các phần tử compact.
+Cho $A$ là một tập, xem như một đại số của ngôn ngữ rỗng, nên $\operatorname{Con} A = \operatorname{Eq}(A)$. Hãy chứng minh rằng $\theta$ là compact trong $\operatorname{Eq}(A)$ khi và chỉ khi chỉ có hữu hạn phần tử của $A$ nằm trong các lớp của $\theta$ có nhiều hơn một phần tử. Suy ra rằng $\nabla_{\mathbb{N}}$ không compact, và viết nó thành hợp của một xích các phần tử compact.
 :::
 
 ::: exercise exr:alc-con-distributive {level=3}
@@ -96,6 +96,6 @@ example {M P : Type*} [Monoid M] [Monoid P] (f : M →* P) :
 ## Cùng trao đổi
 
 - Với các nhóm và các vành, một lớp xác định một tương đẳng, còn với các dàn thì không. Luật nào của nhóm tạo ra sự khác biệt đó?
-- Chứng minh của @thm:alc-birkhoff-subdirect dùng bổ đề Zorn. Bạn có thể tìm một đại số vô hạn mà ở đó bạn gọi tên được các tương đẳng $\theta_{a, b}$ mà không cần bổ đề đó không?
+- Chứng minh của @thm:alc-birkhoff-subdirect dùng bổ đề Zorn. Bạn có thể tìm một đại số vô hạn, trong đó bạn gọi tên được các tương đẳng $\theta_{a, b}$ mà không cần bổ đề đó không?
 - *Dạy lại cho người khác.* Hãy tính $\operatorname{Con} N_5$ trên bảng, bằng các xích Mal'cev. Sau đó giải thích vì sao $N_5$ là bất khả quy trực tiếp con.
 - Dự án: Mở rộng gói này để liệt kê các đại số thương bất khả quy trực tiếp con của một đại số hữu hạn. Hãy chạy nó trên các dàn có nhiều nhất $6$ phần tử.

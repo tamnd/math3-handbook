@@ -20,7 +20,7 @@ title: Solutions
 
 ::: answer chk:ctr-incentre
 1. $s = 15$ cm, so $r = 30 / 15 = 2$ cm.
-2. To use @thm:iso-angle-bisector (b) at $A$, the feet on the lines $AB$ and $AC$ must lie on the arms. For an angle less than $90^\circ$ this holds by @exr:iso-feet-on-arms. For an obtuse angle it can fail (@rem:iso-feet).
+2. To use @thm:iso-angle-bisector (b) at $A$, the feet on the lines $AB$ and $AC$ must lie on the arms. For an angle less than $90^\circ$ this holds by @exr:iso-feet-on-arms. For an obtuse angle, a foot of a point in the interior can fall outside the arms, and a further argument is needed (@rem:iso-feet).
 3. $\angle BIC = 90^\circ + 40^\circ = 130^\circ$.
 4. The circumcircle passes through the vertices. The incircle touches the sides.
 :::
@@ -127,7 +127,7 @@ By @ex:ctr-isosceles-centres, the four centres lie on the line $AD$, where $D$ i
 :::
 
 ::: solution exr:ctr-student-gap
-Part (b) needs the feet of $I$ on the lines $AB$ and $AC$ to lie on the rays $AB$ and $AC$ and to differ from $A$. For an obtuse angle this can fail. @rem:iso-feet describes a point in the interior near one arm whose foot on the other line falls on the opposite ray; it is equally far from the two lines but not on the bisector. The text names the vertices so that $\angle A$ is acute, and uses part (b) only at that vertex. At the other two vertices it uses part (a), which has no such condition.
+Part (b) needs the feet of $I$ on the lines $AB$ and $AC$ to lie on the rays $AB$ and $AC$ and to differ from $A$. For an obtuse angle a point in the interior can fail this test: when the point is near one arm, its foot on the other line falls on the opposite ray. For $120^\circ$ this happens when the angle between the ray to the point and one arm is more than $90^\circ$. Then the proof of part (b) does not work. The conclusion of the student is still true, because @rem:iso-feet shows that such a point is not equally far from the two lines. But the student has to give this argument. The text names the vertices so that $\angle A$ is acute, and uses part (b) only at that vertex. At the other two vertices it uses part (a), which has no such condition.
 :::
 
 ::: solution exr:ctr-circumcentre-position

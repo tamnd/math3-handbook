@@ -2,7 +2,7 @@
 title: Square roots and surds
 ---
 
-A family wants a square garden with an area of 50 m². How long is each side? The side $s$ must satisfy $s^2 = 50$. Since $7^2 = 49$, the side is a little more than 7 m. A calculator says 7.0710678, but this is not exact either: $7.0710678^2 = 49.99999986\ldots$. The exact side is the square root of 50, written $\sqrt{50}$.
+A family wants a square garden with an area of 50 m². How long is each side? The side $s$ must satisfy $s^2 = 50$. Since $7^2 = 49$, the side is a little more than 7 m. A calculator says 7.0710678, but this is not exact either: $7.0710678^2 = 49.99999983\ldots$. The exact side is the square root of 50, written $\sqrt{50}$.
 
 There is a second way to see this side. Draw the square with its corners at four points of a grid of squares of side 1 m, as in @fig:surd-opening. The tilted square in panel (b) is made of 25 small tilted squares, in 5 rows of 5. Each small square is made of four half grid squares, so its area is 2 m². Its side is the diagonal of a grid square, which is $\sqrt{1^2 + 1^2} = \sqrt{2}$ m long. So the side of the garden is 5 small sides: $\sqrt{50} = 5\sqrt{2}$.
 

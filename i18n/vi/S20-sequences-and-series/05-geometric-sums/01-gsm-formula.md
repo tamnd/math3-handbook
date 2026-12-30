@@ -1,7 +1,7 @@
 ---
 title: "Tổng của một cấp số nhân"
 source: content/S20-sequences-and-series/05-geometric-sums/01-gsm-formula.md
-source_hash: "e1a4e4a8"
+source_hash: "9932b28a"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Tom thấy $1536 = 3 \cdot 2^9$ và thay $n = 9$ vào công thức. Bạn ấy �
 
 ## Các tổng tăng như thế nào
 
-Các tổng $S_1, S_2, S_3, \dots$ của một cấp số nhân tạo thành một dãy số mới. @fig:gsm-sums so sánh hai trường hợp. Với $r = 2$, các tổng $1, 3, 7, 15, \dots$ tăng gấp đôi và tăng mãi không dừng. Với $r = \frac12$, các tổng $1, 1.5, 1.75, 1.875, \dots$ cũng tăng, nhưng chúng luôn nhỏ hơn 2. Công thức cho thấy lý do: $S_n = 2\left(1 - \frac{1}{2^n}\right)$, và biểu thức trong ngoặc nhỏ hơn 1. Chương 11 hỏi điều gì xảy ra khi ta cộng tất cả các số hạng của một dãy số như vậy.
+Các tổng $S_1, S_2, S_3, \dots$ của một cấp số nhân tạo thành một dãy số mới. @fig:gsm-sums so sánh hai trường hợp. Với $r = 2$, các tổng là $1, 3, 7, 15, \dots$ Mỗi tổng bằng hai lần tổng đứng trước cộng 1, nên các tổng tăng mãi không dừng. Với $r = \frac12$, các tổng $1, 1.5, 1.75, 1.875, \dots$ cũng tăng, nhưng chúng luôn nhỏ hơn 2. Công thức cho thấy lý do: $S_n = 2\left(1 - \frac{1}{2^n}\right)$, và biểu thức trong ngoặc nhỏ hơn 1. Chương 11 hỏi điều gì xảy ra khi ta cộng tất cả các số hạng của một dãy số như vậy.
 
 ::: figure fig:gsm-sums {fig=s20-gsm-sums width=0.9}
 Các tổng $S_n$ với $n = 1$ đến 6. (a) Dãy số $1, 2, 4, \dots$ với công bội 2: các tổng $2^n - 1$ tăng ngày càng nhanh. (b) Dãy số $1, \frac12, \frac14, \dots$ với công bội $\frac12$: các tổng $2 - \frac{1}{2^{n-1}}$ nhích dần lên tới đường nét đứt tại 2 và luôn nằm dưới đường đó.

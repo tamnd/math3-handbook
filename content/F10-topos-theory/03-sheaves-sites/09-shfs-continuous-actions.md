@@ -8,7 +8,7 @@ A topological group $G$ acts continuously on a set when each point is fixed by a
 
 Let $G$ be a topological group (@def:spq-topological-group). We use left actions (@def:act-action) and write $G_x$ for the stabilizer of $x$ (@def:act-stabilizer).
 
-::: definition def:shfs-continuous-g-set (Continuous G-set) {lean="none: Mathlib has continuous actions as ContinuousSMul, which does not fix the discrete topology on the set, and this chapter has no Lean ties"}
+::: definition def:shfs-continuous-g-set (Continuous G-set) {lean="none: Mathlib has this notion as DiscreteContAction in the file CategoryTheory/Action/Continuous, and this chapter has no Lean ties"}
 Let $G$ be a topological group. A **continuous $G$-set** is a set $X$ with a left action of $G$ such that each stabilizer $G_x$ is an open subgroup. The continuous $G$-sets and the maps that commute with the action form the category $\mathsf{B} G$.
 :::
 

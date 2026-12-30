@@ -10,6 +10,9 @@ The field $\mathbb{K}$ is infinite, and it satisfies each sentence that all fini
 A **pseudofinite structure** is an infinite $\mathcal{L}$-structure $\mathfrak{M}$ such that each $\mathcal{L}$-sentence that is true in $\mathfrak{M}$ has a finite model. A **pseudofinite field** is a field that is a pseudofinite structure in the language of rings.
 :::
 
+::: lean def:ulpr-pseudofinite
+:::
+
 Take negations: an infinite $\mathfrak{M}$ is pseudofinite if and only if each sentence that is true in all finite $\mathcal{L}$-structures is true in $\mathfrak{M}$. For a pseudofinite field the finite models can be taken to be fields, because we may add the finitely many axioms of fields to the sentence.
 
 ::: proposition prop:ulpr-pseudofinite-ultraproduct (Pseudofinite means close to an ultraproduct)
@@ -20,6 +23,9 @@ An infinite $\mathcal{L}$-structure is pseudofinite if and only if it is element
 Let $\mathfrak{M} \equiv \prod_{i \in I} \mathfrak{M}_i / U$ with finite $\mathfrak{M}_i$, and let $\sigma$ be true in $\mathfrak{M}$. Then $\{i : \mathfrak{M}_i \models \sigma\}$ lies in $U$, so it is not empty, and $\sigma$ has a finite model.
 
 Conversely, let $\mathfrak{M}$ be pseudofinite. For each finite $\Delta \subseteq \operatorname{Th}(\mathfrak{M})$ the conjunction of $\Delta$ is true in $\mathfrak{M}$, so $\Delta$ has a finite model. As in the proof of @thm:ulpr-elementary-class, an ultraproduct $\mathfrak{N}$ of these models satisfies $\mathfrak{N} \equiv \mathfrak{M}$. The index set is the set of the finite subsets of $\operatorname{Th}(\mathfrak{M})$, and the language can have any size.
+:::
+
+::: lean prop:ulpr-pseudofinite-ultraproduct
 :::
 
 So $\mathbb{K}$ is a pseudofinite field, and the graph $G$ of @ex:ulpr-cycles is a pseudofinite structure. An infinite vector space over a finite field $F$ is pseudofinite. Indeed, an ultraproduct of the spaces $F^n$ for $n \geq 1$ by a nonprincipal ultrafilter is an infinite vector space over $F$, and the theory of the infinite vector spaces over $F$ is complete (@prop:mstr-spectra). Models of $\operatorname{DLO}$ are not pseudofinite, because a finite nonempty linear order has a largest element.
@@ -40,6 +46,9 @@ Let $\mathfrak{M}$ be a pseudofinite structure, let $D \subseteq M^k$ be definab
 
 ::: proof
 Let $D = \varphi(\mathfrak{M}, a)$, and let $\psi(x, y, a)$ define the graph of $f$, with one tuple $a$ for all parameters. Let $\alpha(z)$ be the formula that says: $\psi(x, y, z)$ is the graph of a map from the set $\varphi(x, z)$ into itself, and this map is injective. Let $\beta(z)$ say that this map is onto. The sentence $\forall z \, (\alpha(z) \to \beta(z))$ is true in each finite structure, so it is true in $\mathfrak{M}$. Hence $f$ is onto if it is injective. For the other direction, exchange "injective" and "onto".
+:::
+
+::: lean prop:ulpr-pigeonhole
 :::
 
 ::: example ex:ulpr-not-pseudofinite (The integers and the real numbers)
@@ -63,6 +72,9 @@ $$ \forall u \, \forall w \, \bigl( \iota_n(u) \wedge \iota_n(w) \to \exists t \
 *Finite fields.* Let $F$ have $q$ elements. There is a field with $q^n$ elements that contains $F$ (@thm:ffld-existence, @thm:ffld-subfields, @thm:ffld-uniqueness). It has degree $n$ over $F$, and a generator of its multiplicative group has a minimal polynomial of degree $n$ over $F$. So $\alpha_n$ is true in $F$. For $\beta_n$ let $f_u$ and $f_w$ be irreducible of degree $n$. The fields $E = F[x] / (f_u)$ and $F[x] / (f_w)$ have $q^n$ elements. The second one contains a root of $f_w$, and this root satisfies $x^{q^n} = x$ (@prop:ffld-roots-xq). So $f_w$ divides $x^{q^n} - x$ in $F[x]$. In $E[x]$ the polynomial $x^{q^n} - x$ is a product of linear factors, so $f_w$ has a root in $E$. This is $\beta_n$.
 
 *Conclusion.* The sentences $\alpha_n$ and $\beta_n$ are true in $K$. By $\alpha_n$ there is an irreducible $f_u$ of degree $n$, and $K[x] / (f_u)$ is an extension of degree $n$. Let $E$ and $E'$ be extensions of degree $n$. Since $K$ is perfect, both are separable, so $E \cong K[x] / (f_u)$ and $E' \cong K[x] / (f_w)$ over $K$ for irreducible polynomials $f_u$ and $f_w$ of degree $n$ (@thm:sepn-primitive-element). By $\beta_n$ the polynomial $f_w$ has a root in $E$. This gives a homomorphism $E' \to E$ over $K$. It is injective, and both fields have degree $n$ over $K$, so it is an isomorphism.
+:::
+
+::: lean prop:ulpr-field-extensions
 :::
 
 So $\mathbb{K}$ has exactly one extension of each degree.

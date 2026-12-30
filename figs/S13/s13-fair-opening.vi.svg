@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.79pt" height="165.56pt" viewBox="0 0 284.79 165.56">
 <!-- figure s13-fair-opening from figs/S13/s13-fair-opening.py, function opening; fig:fair-opening -->
-<metadata id="m3-figure">{"name": "s13-fair-opening", "source": "figs/S13/s13-fair-opening.py", "function": "opening", "labels": ["fig:fair-opening"], "sha256": "6908ed209d208cede203a9b48736382b3a7ebcb6554b5c20ef08378ec07c993e", "alt": "(a) A table with the first die from 1 to 6 down the left and the second die from 1 to 6 across the top. Each cell holds the product of the two dice. The 27 cells with an even product are shaded; the 9 cells with an odd product, where both dice are odd, are white. (b) A bar graph of the points after 20 games: Mai 16, Leo 4."}</metadata>
+<metadata id="m3-figure">{"name": "s13-fair-opening", "source": "figs/S13/s13-fair-opening.py", "function": "opening", "labels": ["fig:fair-opening"], "sha256": "1501169662a4136346ed13149fa1cd593b45ff2b619eab5ce7afc780f09fbd13", "alt": "(a) A table with the first die from 1 to 6 down the left and the second die from 1 to 6 across the top. Each cell holds the product of the two dice. The 27 cells with an even product are shaded; the 9 cells with an odd product, where both dice are odd, are white. (b) A bar graph of the points after 20 games: Mai 16, Leo 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -197,8 +197,8 @@
 </g>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 226.69 -130.91 L 226.69 -16.3 " transform="matrix(0.997, 0, 0, -0.997, -46.691, -0.043)"/>
 <path fill="#1f2328" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.48 0 L 1.15 0.85 L 1.94 0 L 1.15 -0.85 Z M 3.48 0 " transform="matrix(0, -0.997, -0.997, 0, 179.398, 17.972)"/>
-<path fill="#dcc0df" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 239.73 -130.91 L 265.81 -130.91 L 265.81 -55.78 L 239.73 -55.78 Z M 239.73 -130.91 " transform="matrix(0.997, 0, 0, -0.997, -46.691, -0.043)"/>
-<path fill="#dcc0df" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 265.81 -130.91 L 291.89 -130.91 L 291.89 -112.11 L 265.81 -112.11 Z M 265.81 -130.91 " transform="matrix(0.997, 0, 0, -0.997, -46.691, -0.043)"/>
+<path fill="#dcc0df" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 243.64 -130.91 L 261.9 -130.91 L 261.9 -55.78 L 243.64 -55.78 Z M 243.64 -130.91 " transform="matrix(0.997, 0, 0, -0.997, -46.691, -0.043)"/>
+<path fill="#dcc0df" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 269.72 -130.91 L 287.97 -130.91 L 287.97 -112.11 L 269.72 -112.11 Z M 269.72 -130.91 " transform="matrix(0.997, 0, 0, -0.997, -46.691, -0.043)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="10.143" y="35.896"/>
 </g>

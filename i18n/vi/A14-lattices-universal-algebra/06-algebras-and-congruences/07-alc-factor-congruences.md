@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một tích $B \times C$ có hai tương đẳng, là các hạt nhân của các phép chiếu của nó. Giao của chúng là $\Delta$, và cùng nhau chúng nối mỗi cặp qua hai bước. Tính chất này tìm ra các tích nằm bên trong một đại số.
+Một tích $B \times C$ có hai tương đẳng, là các hạt nhân của các phép chiếu của nó. Giao của chúng là $\Delta$, và cùng nhau chúng nối mỗi cặp qua hai bước. Tính chất này giúp nhận ra các tích bên trong một đại số.
 
 ::: proposition prop:alc-factor (Tích và các cặp tương đẳng) {lean="none: the tie waits for Math3/A14/Ch06Congruences.lean"}
 Cho $A$, $B$ và $C$ là các đại số của cùng một ngôn ngữ. Khi đó $A \cong B \times C$ khi và chỉ khi có $\theta, \varphi \in \operatorname{Con} A$ thỏa mãn
@@ -25,14 +25,14 @@ Quan hệ ngược của $\theta \circ \varphi$ là $\varphi \circ \theta$, vì 
 Một cặp $\theta, \varphi \in \operatorname{Con} A$ thỏa mãn $\theta \cap \varphi = \Delta_A$ và $\theta \circ \varphi = \nabla_A$ là một *cặp tương đẳng nhân tử*. Một **tương đẳng nhân tử** là một thành viên của một cặp như thế. Một đại số $A$ có nhiều hơn một phần tử là **không phân tích trực tiếp được** khi từ $A \cong B \times C$ suy ra $B$ hoặc $C$ có một phần tử.
 :::
 
-Burris và Sankappanavar thay vào đó yêu cầu $\theta \cap \varphi = \Delta_A$, $\theta \vee \varphi = \nabla_A$, và $\theta$ giao hoán với $\varphi$ [@burrissankappanavar1981, Chapter II, Definition 7.4, p. 52]. Hai dạng này là như nhau. Cặp của ta giao hoán, và $\theta \circ \varphi \subseteq \theta \vee \varphi$. Ngược lại, nếu $\theta$ và $\varphi$ giao hoán, thì $\theta \circ \varphi \circ \theta \circ \varphi = \theta \circ \varphi$. Vậy $\theta \circ \varphi$ là một quan hệ tương đương chứa $\theta$ và $\varphi$, và nó chứa $\theta \vee \varphi = \nabla_A$.
+Burris và Sankappanavar thay vào đó yêu cầu $\theta \cap \varphi = \Delta_A$, $\theta \vee \varphi = \nabla_A$, và $\theta$ giao hoán với $\varphi$ [@burrissankappanavar1981, Chapter II, Definition 7.4, p. 52]. Hai dạng này tương đương. Cặp của ta giao hoán, và $\theta \circ \varphi \subseteq \theta \vee \varphi$. Ngược lại, nếu $\theta$ và $\varphi$ giao hoán, thì $\theta \circ \varphi \circ \theta \circ \varphi = \theta \circ \varphi$. Vậy $\theta \circ \varphi$ là một quan hệ tương đương chứa $\theta$ và $\varphi$, và nó chứa $\theta \vee \varphi = \nabla_A$.
 
 Cặp $\Delta_A, \nabla_A$ là một cặp tương đẳng nhân tử. Trong một cặp, $\theta = \Delta_A$ cho $\varphi = \theta \circ \varphi = \nabla_A$, và $\varphi = \nabla_A$ cho $\theta = \theta \cap \varphi = \Delta_A$. Ngoài ra $A/\theta$ có một phần tử khi và chỉ khi $\theta = \nabla_A$.
 
 Cho $|A| > 1$. Khi đó $A$ không phân tích trực tiếp được khi và chỉ khi các tương đẳng nhân tử duy nhất của nó là $\Delta_A$ và $\nabla_A$. Trước hết, cho $A$ không phân tích trực tiếp được, và cho $\theta, \varphi$ là một cặp tương đẳng nhân tử. Khi đó $A \cong A/\theta \times A/\varphi$ theo @prop:alc-factor. Vậy $A/\theta$ hoặc $A/\varphi$ có một phần tử. Do đó $\theta = \nabla_A$, hoặc $\varphi = \nabla_A$ và $\theta = \Delta_A$. Ngược lại, cho $A \cong B \times C$. Chứng minh của @prop:alc-factor cho một cặp $\theta, \varphi$ thỏa mãn $A/\theta \cong B$ và $A/\varphi \cong C$. Theo giả thiết, $\theta$ là $\Delta_A$ hoặc $\nabla_A$. Nếu $\theta = \nabla_A$, thì $B$ có một phần tử. Nếu $\theta = \Delta_A$, thì $\varphi = \nabla_A$, và $C$ có một phần tử.
 
 ::: example ex:alc-z4 (Một nhóm cyclic không tách được)
-Các nhóm con của $\mathbb{Z}/4$ là $\{0\} \subset \{0, 2\} \subset \mathbb{Z}/4$, nên các tương đẳng của nó lập thành một xích, theo @sec:alc-congruences. Trong một xích, $\theta \cap \varphi$ là phần tử nhỏ hơn trong hai phần tử. Vậy $\theta \cap \varphi = \Delta$ buộc $\theta = \Delta$ hoặc $\varphi = \Delta$, và $\mathbb{Z}/4$ không phân tích trực tiếp được. Ngược lại, $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$, như @exr:alc-z6 chỉ ra bằng các tương đẳng nhân tử.
+Các nhóm con của $\mathbb{Z}/4$ là $\{0\} \subset \{0, 2\} \subset \mathbb{Z}/4$, nên các tương đẳng của nó lập thành một xích, theo @sec:alc-congruences. Trong một xích, $\theta \cap \varphi$ là phần tử nhỏ hơn trong hai phần tử. Vậy $\theta \cap \varphi = \Delta$ buộc $\theta = \Delta$ hoặc $\varphi = \Delta$, và $\mathbb{Z}/4$ không phân tích trực tiếp được. Trái lại, $\mathbb{Z}/6 \cong \mathbb{Z}/2 \times \mathbb{Z}/3$, như @exr:alc-z6 chỉ ra bằng các tương đẳng nhân tử.
 :::
 
 ::: proposition prop:alc-finite-product (Các đại số hữu hạn tách được) {lean="none: the tie waits for Math3/A14/Ch06Congruences.lean"}
@@ -40,7 +40,7 @@ Mỗi đại số hữu hạn đẳng cấu với một tích của hữu hạn 
 :::
 
 ::: proof
-Quy nạp theo $|A|$. Nếu $|A| = 1$, thì $A$ đẳng cấu với tích rỗng, tích này có một phần tử. Nếu $A$ không phân tích trực tiếp được, thì nó là một tích có một nhân tử. Trong các trường hợp còn lại, $A \cong B \times C$ với $|B|, |C| \ge 2$. Khi đó $|B|, |C| < |A|$, nên $B \cong \prod_{i \in I} B_i$ và $C \cong \prod_{j \in J} C_j$ với $I$, $J$ hữu hạn và rời nhau, và các nhân tử không phân tích trực tiếp được. Chứng minh dùng sự kiện là tích có tính kết hợp sai khác một đẳng cấu. Ở đây $B \times C \cong \prod_{k \in I \cup J} D_k$ với $D_k$ là nhân tử $B_k$ hoặc $C_k$, qua ánh xạ giữ nguyên mỗi tọa độ. Ánh xạ này là một đồng cấu, vì các phép toán tác động theo từng tọa độ.
+Bằng quy nạp theo $|A|$. Nếu $|A| = 1$, thì $A$ đẳng cấu với tích rỗng, tích này có một phần tử. Nếu $A$ không phân tích trực tiếp được, thì nó là một tích có một nhân tử. Trong các trường hợp còn lại, $A \cong B \times C$ với $|B|, |C| \ge 2$. Khi đó $|B|, |C| < |A|$, nên $B \cong \prod_{i \in I} B_i$ và $C \cong \prod_{j \in J} C_j$ với $I$, $J$ hữu hạn và rời nhau, và các nhân tử không phân tích trực tiếp được. Chứng minh dùng sự kiện là tích có tính kết hợp sai khác một đẳng cấu. Ở đây $B \times C \cong \prod_{k \in I \cup J} D_k$ với $D_k$ là nhân tử $B_k$ hoặc $C_k$, qua ánh xạ giữ nguyên mỗi tọa độ. Ánh xạ này là một đồng cấu, vì các phép toán tác động theo từng tọa độ.
 :::
 
 Burris và Sankappanavar chứng minh kết quả này bằng quy nạp theo $|A|$ [@burrissankappanavar1981, Chapter II, Theorem 7.10, p. 54]. Họ coi một đại số có một phần tử là không phân tích trực tiếp được [@burrissankappanavar1981, Chapter II, Definition 7.6, p. 53], nên phép quy nạp của họ bắt đầu từ đó. Hệ quả 7.7 của họ ở trang 53 là tiêu chuẩn ở trên.

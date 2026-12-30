@@ -55,7 +55,7 @@ $$ x_{n+1} - \sqrt2 = \frac{\left(x_n - \sqrt2\right)^2}{2x_n}. $$
 The right side is never negative, so from $x_1$ on every guess is at least $\sqrt2$, and then $2x_n > 2$. The new error is less than half the square of the old one. An error of $0.002$ becomes less than $0.000\,002$, and an error of $10^{-6}$ becomes less than $10^{-12}$. The number of correct digits about doubles at each step.
 
 ::: pitfall pit:sql-table (The first terms can mislead)
-A table of the first terms suggests where a sequence goes, but it proves nothing. The terms $a_n = \frac{1000^n}{n!}$ are $1000$, $500\,000$, about $1.7 \cdot 10^8$, and they keep growing up to $n = 999$, where they have more than 430 digits. Yet from $n = 1000$ on each term is less than the one before, and we shall see in @sec:sql-growth that they close in on 0. Only an argument for every $n$ settles the question.
+A table of the first terms suggests where a sequence goes, but it proves nothing. The terms $a_n = \frac{1000^n}{n!}$ are $1000$, $500\,000$, about $1.7 \cdot 10^8$, and they keep growing up to $n = 999$, where they have more than 430 digits. The next term, $a_{1000}$, is equal to $a_{999}$. Yet from $n = 1001$ on each term is less than the one before, and we shall see in @sec:sql-growth that they close in on 0. Only an argument for every $n$ settles the question.
 :::
 
 ::: check chk:sql-tables

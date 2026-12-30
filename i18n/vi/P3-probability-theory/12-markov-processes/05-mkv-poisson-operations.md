@@ -1,14 +1,14 @@
 ---
 title: Phép tỉa, phép chồng chất và nghịch lý kiểm tra
 source: content/P3-probability-theory/12-markov-processes/05-mkv-poisson-operations.md
-source_hash: "9717adf1"
+source_hash: "924a8a2e"
 translator: agent
 reviewed_by: ""
 ---
 
 Khách hàng đến với cường độ $\lambda = 5$, và mỗi người mua hàng với xác suất $0.3$, theo một lần tung đồng xu độc lập. Những người mua có tạo thành một quá trình Poisson không, và họ có cho ta biết gì về những người còn lại không? Hàm Go `ThinStats` chạy việc này $10^5$ lần trên $[0, 1]$ với hạt giống $5$. Những người mua có số đếm trung bình $1.4980$ và phương sai $1.4991$, còn những người còn lại có $3.5013$ và $3.5089$. Hai số đếm có hiệp phương sai $-0.0081$. Vậy cả hai số đếm trông như có phân phối Poisson, với trung bình $1.5$ và $3.5$, và hai số đếm trông như độc lập, dù chúng đến từ cùng một dòng.
 
-::: theorem thm:mkv-thinning (Phép tỉa)
+::: theorem thm:mkv-thinning (Phép tỉa) {lean="none: chứng minh cần luật của các số gia của quá trình Poisson, mà thư viện này chưa chứng minh"}
 Cho $(N_t)$ là một quá trình Poisson cường độ $\lambda$ với các thời điểm đến $T_1 < T_2 < \cdots$, và cho $\xi_1, \xi_2, \ldots$ là các đồng xu độc lập với $\mathbb{P}(\xi_n = 1) = p$, độc lập với $(N_t)$. Cho $N^1_t$ đếm các $n$ với $T_n \le t$ và $\xi_n = 1$, và đặt $N^2_t = N_t - N^1_t$. Khi đó $N^1$ và $N^2$ là các quá trình Poisson độc lập với cường độ $p \lambda$ và $(1 - p) \lambda$.
 :::
 
@@ -20,7 +20,7 @@ vì $e^{-\lambda \Delta_j} = e^{-p \lambda \Delta_j} e^{-q \lambda \Delta_j}$. V
 
 Đây là **phép tỉa**. Với $m$ màu có các xác suất $p_1, \ldots, p_m$ thay cho một đồng xu, cùng phép tính đó cho $m$ quá trình Poisson độc lập với cường độ $p_i \lambda$. Đây là định lý tô màu [@kingman1993, Chapter 5]. Phép toán ngược lại gộp các quá trình.
 
-::: proposition prop:mkv-superposition (Phép chồng chất)
+::: proposition prop:mkv-superposition (Phép chồng chất) {lean="none: chứng minh cần luật đồng thời của các số gia của hai quá trình, mà thư viện này chưa chứng minh"}
 Cho $N^1$ và $N^2$ là các quá trình Poisson độc lập với cường độ $\lambda_1$ và $\lambda_2$. Khi đó $N = N^1 + N^2$ là một quá trình Poisson cường độ $\lambda_1 + \lambda_2$. Lần đến đầu tiên của nó đến từ $N^1$ với xác suất $\lambda_1 / (\lambda_1 + \lambda_2)$.
 :::
 
@@ -40,7 +40,7 @@ Phép tỉa và phép chồng chất trên $[0, 4]$, từ hạt giống numpy $5
 
 Xe buýt đến theo một quá trình Poisson cường độ $1$, nên khoảng cách trung bình giữa hai xe là $1$. Bạn đến vào thời điểm $t = 10$. Độ dài trung bình của khoảng cách mà bạn rơi vào là bao nhiêu? Hàm Go `Inspection` chạy $10^5$ quá trình với hạt giống $6$. Khoảng cách đầu tiên có trung bình $1.0004$, nhưng khoảng cách phủ thời điểm $10$ có trung bình $2.0028$. Một khoảng cách dài dễ phủ một thời điểm cố định hơn một khoảng cách ngắn, nên khoảng cách bạn thấy bị lệch về phía các khoảng dài.
 
-::: proposition prop:mkv-inspection (Nghịch lý kiểm tra)
+::: proposition prop:mkv-inspection (Nghịch lý kiểm tra) {lean="none: chứng minh cần luật đồng thời của các thời điểm đến quanh một thời điểm cố định, mà thư viện này chưa chứng minh"}
 Cho $(N_t)$ là một quá trình Poisson cường độ $\lambda$, cố định $t > 0$, và cho $L_t = T_{N_t + 1} - T_{N_t}$ là độ dài của khoảng cách phủ $t$. Khi đó $L_t = A_t + R_t$, với $A_t = t - T_{N_t}$ và $R_t = T_{N_t + 1} - t$, và
 
 1. $R_t \sim \operatorname{Exp}(\lambda)$ độc lập với $A_t$, và $A_t$ có phân phối của $\min(E, t)$ với $E \sim \operatorname{Exp}(\lambda)$;

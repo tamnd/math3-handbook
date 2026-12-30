@@ -1,7 +1,7 @@
 ---
 title: "Định lý Wiener-Ikehara"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/08-taub-ikehara.md
-source_hash: "fe02e9f1"
+source_hash: "b495f2ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trong mục trước, các số nguyên tố đi vào qua các giai thừa. Có một con đường trực tiếp hơn từ $\zeta$ đến $\psi$, và con đường này dùng được cho nhiều hàm số học. Ta chỉ biết một hàm $S$ qua biến đổi Laplace của $S$, và biến đổi này có một cực điểm. Ta muốn biết $S$ tăng như thế nào.
 
-::: theorem thm:taub-wiener-ikehara (Định lý Wiener-Ikehara) {lean="none: Mathlib có dạng cho chuỗi Dirichlet, trong đó một cận của các tổng là giả thiết"}
+::: theorem thm:taub-wiener-ikehara (Định lý Wiener-Ikehara)
 Cho $S \colon [0, \infty) \to [0, \infty)$ là một hàm không giảm, và giả sử $f(s) = \int_0^\infty S(t) e^{-st} \, dt$ hội tụ với $\operatorname{Re} s > 1$. Cho $c \ge 0$. Giả sử với mỗi $\lambda > 0$, các hàm
 $$ \tau \mapsto f(1 + \sigma + i\tau) - \frac{c}{\sigma + i\tau} , \qquad \sigma > 0 , $$
 hội tụ đều trên $|\tau| \le \lambda$ khi $\sigma \to 0+$. Khi đó $e^{-t} S(t) \to c$ khi $t \to \infty$.
@@ -41,6 +41,9 @@ Theo @eq:taub-ikehara-mean, vế trái không vượt quá $c + \int_{-1}^{1} |G
 *Bước 4.* Hàm $h$ đo được, vì $S$ đơn điệu. Ta dùng điều kiện 2 của @thm:taub-pitt với $\mathcal{K} = \{F_\lambda : \lambda > 0\}$. Với mỗi $\xi$, một nhân có $\lambda > |\xi|$ thỏa mãn $\hat F_\lambda(\xi) > 0$. Theo bước 1, $(F_\lambda * h)(x) \to c = c \, \hat F_\lambda(0)$ với mỗi $\lambda$. Vậy $h(x) \to c$.
 :::
 
+::: lean thm:taub-wiener-ikehara
+:::
+
 Đây là **định lý Wiener-Ikehara**. Giá trị của $S$ tại một bước nhảy không quan trọng, vì chứng minh chỉ dùng việc $S$ không giảm.
 
 Ta đã dùng bao nhiêu từ định lý Wiener? Chỉ dạng cho một họ nhân, và chỉ cho các nhân $F_\lambda$. Với họ này, phép chia rất dễ. Cho $g \in L^1(\mathbb{R})$ với $\hat g = 0$ ở ngoài $[-A, A]$, trong đó $A > 0$. Khi đó $\hat V_A = 1$ trên đoạn này, nên
@@ -49,7 +52,7 @@ $$ g = V_A * g = F_{2A} * (2g) - F_A * g . $$
 
 ## Chuỗi Dirichlet
 
-::: corollary cor:taub-ikehara-dirichlet (Dạng cho chuỗi Dirichlet) {lean="none: định lý tương ứng của Mathlib giả thiết thêm một cận của các tổng"}
+::: corollary cor:taub-ikehara-dirichlet (Dạng cho chuỗi Dirichlet)
 Cho $a_n \ge 0$ với $n \ge 1$, giả sử $F(s) = \sum_{n \ge 1} a_n n^{-s}$ hội tụ với $\operatorname{Re} s > 1$, và cho $c$ là một số sao cho $F(s) - \frac{c}{s - 1}$ mở rộng được thành một hàm liên tục trên $\operatorname{Re} s \ge 1$. Khi đó $c \ge 0$ và
 $$ \frac1x \sum_{n \le x} a_n \to c \qquad (x \to \infty) . $$
 :::
@@ -60,6 +63,9 @@ $$ f(s) = \int_0^\infty S(t) e^{-st} \, dt = \sum_{n=1}^{\infty} a_n \int_{\ln n
 Gọi $H$ là mở rộng liên tục của $F(s) - \frac{c}{s - 1}$. Khi đó
 $$ f(s) - \frac{c}{s - 1} = \frac1s \Big( F(s) - \frac{c}{s - 1} \Big) - \frac cs = \frac{H(s) - c}{s} . $$
 Vế phải liên tục với $\operatorname{Re} s \ge 1$. Vậy vế phải liên tục đều trên tập compact $1 \le \operatorname{Re} s \le 2$, $|\operatorname{Im} s| \le \lambda$, và từ đó ta có sự hội tụ đều cần cho @thm:taub-wiener-ikehara. Do đó $e^{-t} S(t) \to c$, và ta đặt $x = e^t$.
+:::
+
+::: lean cor:taub-ikehara-dirichlet
 :::
 
 ::: example ex:taub-ikehara-primes (Lại định lý số nguyên tố)

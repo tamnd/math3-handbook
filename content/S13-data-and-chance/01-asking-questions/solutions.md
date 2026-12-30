@@ -25,7 +25,7 @@ title: Solutions
 
 ::: answer chk:ask-plan
 1. Ask a statistical question, collect the data, show the data, and answer the question.
-2. A person with 2 pets fits two options, and a person with 0 or 3 pets fits none. Better options: "0", "1", "2", "3" and "4 or more".
+2. A person with 2 pets fits two options, and a person with 0 pets fits none. Better options: "0", "1", "2", "3" and "4 or more".
 3. For example: "What do you think of the food in the canteen: good, all right or bad?"
 4. Here $7 \times 30 = 210$ and $8 \times 25 = 200$. Since $210 > 200$, class C has the larger part with glasses: 28% against about 26.7%.
 :::

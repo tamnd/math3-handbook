@@ -16,10 +16,10 @@ với mỗi ký hiệu phép toán $n$-ngôi $F$. Tập các tương đẳng c�
 
 Hạt nhân của một đồng cấu $h \colon A \to B$ là một tương đẳng. Nó là một quan hệ tương đương, và $h(a_i) = h(b_i)$ với mọi $i$ cho $h(F(a_1, \dots, a_n)) = h(F(b_1, \dots, b_n))$ theo @eq:alc-hom.
 
-Với $F$ là $n$-ngôi, $n \ge 1$, một vị trí $j$ và các phần tử $e_1, \dots, e_n$, ánh xạ $x \mapsto F(e_1, \dots, e_{j-1}, x, e_{j+1}, \dots, e_n)$ là một *phép tịnh tiến cơ bản* của $A$.
+Với một ký hiệu phép toán $n$-ngôi $F$ có $n \ge 1$, một vị trí $j$ và các phần tử $e_1, \dots, e_n$, ánh xạ $x \mapsto F(e_1, \dots, e_{j-1}, x, e_{j+1}, \dots, e_n)$ là một *phép tịnh tiến cơ bản* của $A$.
 
 ::: lemma lem:alc-one-place (Mỗi lần một vị trí) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch06Congruences.lean"}
-Một quan hệ tương đương $\theta$ trên $A$ là một tương đẳng khi và chỉ khi $a \mathrel{\theta} b$ cho $s(a) \mathrel{\theta} s(b)$ với mỗi phép tịnh tiến cơ bản $s$.
+Một quan hệ tương đương $\theta$ trên $A$ là một tương đẳng khi và chỉ khi, với mỗi phép tịnh tiến cơ bản $s$, từ $a \mathrel{\theta} b$ suy ra $s(a) \mathrel{\theta} s(b)$.
 :::
 
 ::: proof
@@ -38,7 +38,7 @@ Các phép toán được định nghĩa tốt theo @eq:alc-compatible và @prop
 
 ## Nhóm, vành và dàn
 
-Cho $G$ là một nhóm và $\theta \in \operatorname{Con} G$. Khi đó $a \mathrel{\theta} b$ khi và chỉ khi $a^{-1} b \mathrel{\theta} 1$: nhân bên trái với $a^{-1}$, và nhân ngược lại với $a$. Vậy lớp $1/\theta$ xác định $\theta$. Ngoài ra $\theta \subseteq \varphi$ khi và chỉ khi $1/\theta \subseteq 1/\varphi$. @exr:alc-group-class chỉ ra rằng các lớp $1/\theta$ chính là các nhóm con chuẩn tắc (@def:hom-normal). Với các vành, ta cho chứng minh đầy đủ.
+Cho $G$ là một nhóm và $\theta \in \operatorname{Con} G$. Khi đó $a \mathrel{\theta} b$ khi và chỉ khi $a^{-1} b \mathrel{\theta} 1$: nhân bên trái với $a^{-1}$, và nhân trở lại bên trái với $a$. Vậy lớp $1/\theta$ xác định $\theta$. Ngoài ra $\theta \subseteq \varphi$ khi và chỉ khi $1/\theta \subseteq 1/\varphi$. @exr:alc-group-class chỉ ra rằng các lớp $1/\theta$ chính là các nhóm con chuẩn tắc (@def:hom-normal). Với các vành, ta cho chứng minh đầy đủ.
 
 ::: proposition prop:alc-rings-ideals (Tương đẳng của một vành) {lean="none: Mathlib has RingCon and Ideal.Quotient.mk at commit fc4f59e577f; the tie waits for Math3/A14/Ch06Congruences.lean"}
 Cho $R$ là một vành và $\theta \in \operatorname{Con} R$. Khi đó $0/\theta$ là một iđêan, và $a \mathrel{\theta} b$ khi và chỉ khi $a - b \in 0/\theta$. Với một iđêan $I$, quan hệ $\theta_I = \{ (a, b) : a - b \in I \}$ là một tương đẳng thỏa mãn $0/\theta_I = I$. Vậy $\theta \mapsto 0/\theta$ là một song ánh từ $\operatorname{Con} R$ lên tập các iđêan của $R$, và $\theta \subseteq \varphi$ khi và chỉ khi $0/\theta \subseteq 0/\varphi$.
@@ -59,7 +59,7 @@ Các iđêan của $\mathbb{Z}$ là các nhóm con $n\mathbb{Z}$ với $n \ge 0$
 
 Nhóm $(\mathbb{Z}, +, -, 0)$ có cùng các tương đẳng đó, theo @exr:alc-group-class, vì các nhóm con của nó là cùng các tập $n\mathbb{Z}$.
 
-Trong vị nhóm $(\mathbb{N}, +)$, vốn không phải là một nhóm, lớp của $0$ không xác định $\theta$. Đặt $a \mathrel{\theta} b$ khi $a = b$ hoặc $a, b \ge 5$. Nếu $a, b \ge 5$, thì $a + c, b + c \ge 5$, nên $\theta$ là một tương đẳng. Lớp của $0$ của nó là $\{0\}$, giống như với $\Delta_{\mathbb{N}}$.
+Trong vị nhóm $(\mathbb{N}, +)$, vốn không phải là một nhóm, lớp của $0$ không xác định $\theta$. Đặt $a \mathrel{\theta} b$ khi $a = b$ hoặc $a, b \ge 5$. Nếu $a, b \ge 5$, thì $a + c, b + c \ge 5$, nên $\theta$ là một tương đẳng. Lớp chứa $0$ của $\theta$ là $\{0\}$, giống như với $\Delta_{\mathbb{N}}$.
 :::
 
 Giao của các tương đẳng là một tương đẳng, vì mỗi điều kiện của @def:alc-congruence vẫn đúng khi lấy giao. Vậy $\operatorname{Con} A$ là một hệ tập đóng trên $A^2$ (@def:ltc-closure-system), và là một dàn đầy đủ có phép giao là giao của các tập (@thm:ltc-closure-correspondence).
@@ -68,7 +68,7 @@ Giao của các tương đẳng là một tương đẳng, vì mỗi điều ki�
 Với $X \subseteq A^2$, tương đẳng *sinh bởi* $X$ là tương đẳng nhỏ nhất $\operatorname{Cg}^A(X)$ chứa $X$. **Tương đẳng chính** của $a, b \in A$ là $\operatorname{Cg}^A(a, b) = \operatorname{Cg}^A(\{(a, b)\})$.
 :::
 
-Với các dàn, hai sự kiện làm giảm khối lượng công việc.
+Với các dàn, có hai sự kiện giúp giảm bớt công việc.
 
 ::: proposition prop:alc-lattice-classes (Các lớp trong một dàn) {lean="none: the tie waits for Math3/A14/Ch06Congruences.lean"}
 Cho $L$ là một dàn và $\theta \in \operatorname{Con} L$.
@@ -81,7 +81,7 @@ Cho $L$ là một dàn và $\theta \in \operatorname{Con} L$.
 (1) Ở đây $y = y \vee x \mathrel{\theta} y \vee z = z$, nên $y \mathrel{\theta} z \mathrel{\theta} x$. (2) Nếu $a \mathrel{\theta} b$, thì $a \vee b \mathrel{\theta} a \vee a = a$, và theo đối ngẫu $a \wedge b \mathrel{\theta} a$. Vậy $a \wedge b \mathrel{\theta} a \mathrel{\theta} a \vee b$. Ngược lại, $a$ và $b$ nằm giữa $a \wedge b$ và $a \vee b$, nên (1) đặt chúng vào cùng một lớp.
 :::
 
-Cho $C$ là một xích. Mỗi phân hoạch của $C$ thành các khoảng là hạt nhân của ánh xạ lên xích các khối của nó. Ánh xạ này bảo toàn thứ tự, nên nó bảo toàn phần tử lớn nhất và phần tử nhỏ nhất của mỗi cặp. Theo (1), các tương đẳng của $C$ chính là các phân hoạch của nó thành các khoảng. Xích có $n$ phần tử có $2^{n-1}$ tương đẳng: chọn những cặp phần tử kề nhau nào cùng một lớp.
+Cho $C$ là một xích. Mỗi phân hoạch của $C$ thành các khoảng là hạt nhân của ánh xạ lên xích các khối của nó. Ánh xạ này bảo toàn thứ tự, nên nó bảo toàn phần tử lớn nhất và phần tử nhỏ nhất của mỗi cặp. Theo (1), các tương đẳng của $C$ chính là các phân hoạch của nó thành các khoảng. Xích có $n$ phần tử có $2^{n-1}$ tương đẳng: chọn những cặp phần tử kề nhau nào nằm trong cùng một lớp.
 
 ::: example ex:alc-n5-congruences (Năm tương đẳng của N5)
 Cho $N_5$ có $0 < a < b < 1$ và $c$, với $a \wedge c = b \wedge c = 0$ và $a \vee c = b \vee c = 1$. Một ánh xạ từ $N_5$ bảo toàn thứ tự là một đồng cấu dàn nếu nó bảo toàn $x \vee c$ và $x \wedge c$ với $x = a, b$. Các cặp khác so sánh được với nhau. Ba ánh xạ sau thỏa mãn kiểm tra này:
@@ -99,7 +99,7 @@ Theo @prop:alc-lattice-classes, mỗi $\theta \ne \Delta$ chứa một cặp $x 
 
 Một tương đẳng là hội của các tương đẳng chính của các cặp của nó. Vậy mỗi $\theta \ne \Delta$ là hội của một số tương đẳng trong $\alpha$, $\beta$, $\gamma$ và $\nabla$. Bốn tương đẳng này đóng với phép hội. Thật vậy, $\alpha \subseteq \beta$ và $\alpha \subseteq \gamma$, nên $\alpha \vee \beta = \beta$ và $\alpha \vee \gamma = \gamma$. Ngoài ra $\beta \vee \gamma$ chứa $(0, a)$ và $(a, 1)$, nên nó chứa $(0, 1)$ và bằng $\nabla$ theo tính lồi. Cuối cùng, $\beta \cap \gamma$ có các lớp của $\alpha$. Vậy $\operatorname{Con} N_5 = \{\Delta, \alpha, \beta, \gamma, \nabla\}$, với $\Delta < \alpha < \beta, \gamma < \nabla$ (@fig:alc-n5-congruences).
 
-Iđêan của dàn $\{0\}$ là lớp của $0$ với cả $\Delta$ và $\alpha$. Iđêan $\{0, a\}$ không là lớp của tương đẳng nào. Vậy các iđêan và các tương đẳng của một dàn không tương ứng với nhau.
+Iđêan $\{0\}$ của dàn là lớp của $0$ với cả $\Delta$ và $\alpha$. Iđêan $\{0, a\}$ không là lớp của tương đẳng nào. Vậy các iđêan và các tương đẳng của một dàn không tương ứng với nhau.
 :::
 
 ::: figure fig:alc-quotient {fig=a14-alc-quotient width=0.7}
@@ -125,7 +125,7 @@ Cho $\theta \in \operatorname{Con} A$ và $a \mathrel{\theta} b$. Khi đó $p(a)
 :::
 
 ::: proof
-Quy nạp theo hạng thức $t$, với @prop:fol-term-value cho các giá trị của nó. Với $t = x$, khẳng định là $a \mathrel{\theta} b$. Với $t = y_j$, khẳng định là $c_j \mathrel{\theta} c_j$. Với $t = F(t_1, \dots, t_n)$, khẳng định suy ra từ các khẳng định cho các $t_i$ và @eq:alc-compatible.
+Bằng quy nạp theo hạng thức $t$, với @prop:fol-term-value cho các giá trị của nó. Với $t = x$, khẳng định là $a \mathrel{\theta} b$. Với $t = y_j$, khẳng định là $c_j \mathrel{\theta} c_j$. Với $t = F(t_1, \dots, t_n)$, khẳng định suy ra từ các khẳng định cho các $t_i$ và @eq:alc-compatible.
 :::
 
 ::: proposition prop:alc-principal (Mô tả của Mal'cev) {lean="none: the tie waits for Math3/A14/Ch06Congruences.lean"}
@@ -136,7 +136,7 @@ $$ \{ z_{i-1}, z_i \} = \{ p_i(a), p_i(b) \} \quad \text{với } 1 \le i \le m .
 ::: proof
 Cho $\rho$ là tập các cặp $(c, d)$ được nối bởi một xích như thế. Mỗi bước của một xích nằm trong $\operatorname{Cg}(a, b)$ theo @lem:alc-polynomial, nên $\rho \subseteq \operatorname{Cg}(a, b)$ theo tính bắc cầu. Với bao hàm thức kia, ta chứng minh rằng $\rho$ là một tương đẳng chứa $(a, b)$.
 
-Xích $a, b$ với $p_1(x) = x$ cho $(a, b) \in \rho$. Xích với $m = 0$ cho $(c, c) \in \rho$. Đảo ngược một xích cho tính đối xứng, và nối hai xích nối tiếp nhau cho tính bắc cầu. Vậy $\rho$ là một quan hệ tương đương. Cho $s$ là một phép tịnh tiến cơ bản và $(c, d) \in \rho$, với một xích như trong @eq:alc-malcev. Khi đó $s(z_0), \dots, s(z_m)$ là một xích từ $s(c)$ đến $s(d)$, với các đa thức một ngôi $s \circ p_i$. Vậy $(s(c), s(d)) \in \rho$. Theo @lem:alc-one-place, $\rho$ là một tương đẳng.
+Xích $a, b$ với $p_1(x) = x$ cho $(a, b) \in \rho$. Xích với $m = 0$ cho $(c, c) \in \rho$. Đảo ngược một xích cho tính đối xứng, và ghép hai xích nối đuôi nhau cho tính bắc cầu. Vậy $\rho$ là một quan hệ tương đương. Cho $s$ là một phép tịnh tiến cơ bản và $(c, d) \in \rho$, với một xích như trong @eq:alc-malcev. Khi đó $s(z_0), \dots, s(z_m)$ là một xích từ $s(c)$ đến $s(d)$, với các đa thức một ngôi $s \circ p_i$. Vậy $(s(c), s(d)) \in \rho$. Theo @lem:alc-one-place, $\rho$ là một tương đẳng.
 :::
 
 Burris và Sankappanavar chứng minh mô tả này bằng các hạng thức và một danh sách tham số [@burrissankappanavar1981, Chapter V, Lemma 3.1, p. 221].

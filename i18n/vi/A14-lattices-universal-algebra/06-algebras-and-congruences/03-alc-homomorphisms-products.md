@@ -24,12 +24,12 @@ $$ \ker h = \{ (a, a') \in A^2 : h(a) = h(a') \} . $$
 Với một đồng cấu nhóm, A3 gọi lớp của $1$ là hạt nhân. Trong chương này, $\ker h$ luôn là quan hệ.
 
 ::: definition def:alc-product (Tích trực tiếp) {lean="none: Mathlib puts the structures of groups, rings and modules on Pi types at commit fc4f59e577f; the tie waits for Math3/A14/Ch06Congruences.lean"}
-Cho $(A_i)_{i \in I}$ là một họ các đại số của $\mathcal{L}$. **Tích trực tiếp các đại số** của họ này là tập $\prod_{i \in I} A_i$ gồm các họ $a = (a_i)_{i \in I}$ thỏa mãn $a_i \in A_i$ với mỗi $i$. Các phép toán tác động theo từng tọa độ:
+Cho $(A_i)_{i \in I}$ là một họ các đại số của $\mathcal{L}$. **Tích trực tiếp của các đại số** trong họ này là tập $\prod_{i \in I} A_i$ gồm các họ $a = (a_i)_{i \in I}$ thỏa mãn $a_i \in A_i$ với mỗi $i$. Các phép toán tác động theo từng tọa độ:
 $$ F(a^1, \dots, a^n)_i = F^{A_i}(a^1_i, \dots, a^n_i) . $$
 *Phép chiếu* $\pi_i \colon \prod_{j \in I} A_j \to A_i$ biến $a$ thành $a_i$.
 :::
 
-Với hữu hạn đại số, ta viết $A_1 \times \cdots \times A_k$ và dùng các bộ. Với $I = \varnothing$, tích có một phần tử, là họ rỗng. Một đại số phải khác rỗng. Với $I$ vô hạn, tích khác rỗng theo [[axiom-of-choice|tiên đề chọn]], tiên đề này chọn một phần tử của mỗi $A_i$. Khi tích đã khác rỗng, mỗi $\pi_i$ là toàn ánh: lấy một $a$ bất kỳ trong tích và thay đổi tọa độ $i$ của nó.
+Với một số hữu hạn đại số, ta viết $A_1 \times \cdots \times A_k$ và dùng các bộ. Với $I = \varnothing$, tích có một phần tử, là họ rỗng. Một đại số phải khác rỗng. Với $I$ vô hạn, tích khác rỗng theo [[axiom-of-choice|tiên đề chọn]], tiên đề này chọn một phần tử của mỗi $A_i$. Khi tích đã khác rỗng, mỗi $\pi_i$ là toàn ánh: lấy một $a$ bất kỳ trong tích và thay đổi tọa độ $i$ của nó.
 
 ::: proposition prop:alc-product-universal (Ánh xạ vào một tích) {lean="none: Mathlib has MonoidHom.pi for monoids at commit fc4f59e577f; the tie waits for Math3/A14/Ch06Congruences.lean"}
 Cho $f_i \colon C \to A_i$ là các đồng cấu với $i \in I$. Khi đó có đúng một đồng cấu $f \colon C \to \prod_{i \in I} A_i$ thỏa mãn $\pi_i \circ f = f_i$ với mọi $i$. Hạt nhân của nó là $\bigcap_{i \in I} \ker f_i$.

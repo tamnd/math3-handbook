@@ -71,7 +71,7 @@ Now we can read the data of the opening. The table gives the counts for the six 
 | F | 22 | 373 | 5.9% | 24 | 341 | 7.0% |
 | All | 1198 | 2691 | 44.5% | 557 | 1835 | 30.4% |
 
-@fig:mis-shares shows the weights, the shares of the applicants who applied to each department. Of the 2691 men, 825 + 560 = 1385, or 51.5%, applied to A and B. These departments admitted more than 60% of their applicants. Of the 1835 women, only 133, or 7.2%, applied to A and B. The other women applied mostly to C, D, E and F, which admitted at most 35% of their applicants.
+@fig:mis-shares shows the weights, the shares of the applicants who applied to each department. Of the 2691 men, 825 + 560 = 1385, or 51.5%, applied to A and B. These departments admitted more than 60% of their applicants. Of the 1835 women, only 133, or 7.2%, applied to A and B. The other women applied to C, D, E and F, which admitted about 35% of their applicants or less.
 
 ::: figure fig:mis-shares {fig=s22-mis-shares width=1}
 The percent of all male applicants (white bars) and of all female applicants (shaded bars) who applied to each of the six departments of Berkeley in 1973 [@bickel1975]. Under each department is its admission rate for men and women together.

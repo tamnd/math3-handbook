@@ -10,7 +10,7 @@ Jerzy Neyman (1894 to 1981) put forward the theory of confidence intervals in Lo
 
 ## Where it goes
 
-Chapter 10 asks the opposite question. Instead of all the values of $p$ that fit the data, it asks whether one claimed value fits. @thm:cfi-cover returns there: a test at the level 5% rejects a value exactly when the 95% interval does not contain it. In P1 the central limit theorem gets a proof, and the method of this chapter becomes exact in the limit.
+Chapter 10 asks the opposite question. Instead of all the values of $p$ that fit the data, it asks whether one claimed value fits. @thm:cfi-cover returns there: a two-sided test at the level 5% rejects a value when the 95% interval does not contain it. For a mean this is exact, and for a proportion it is close. In P1 the central limit theorem gets a proof, and the method of this chapter becomes exact in the limit.
 
 ## Other books
 
