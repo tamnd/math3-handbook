@@ -8,7 +8,7 @@ A satellite moves on a circular orbit of radius $1$ with the angular speed $\ome
 
 We use coordinates that turn with the orbit, as in @fig:obsv-satellite. Let $r$ be the error of the radius and $s$ the error of the angle. For small errors and no push, the equations of motion are
 $$ r'' = 3 \omega^2 r + 2 \omega s' , \qquad s'' = -2 \omega r' , $$ {#eq:obsv-hill}
-where the prime is the derivative with respect to the time $t$. Put $\tau = \omega t$. Then $d/dt = \omega \, d/d\tau$, so each derivative with respect to $t$ is $\omega$ times the derivative with respect to $\tau$. Divide the equations by $\omega^2$. With the derivatives in $\tau$ they become
+where the prime is the derivative with respect to the time $t$. Put $\tau = \omega t$. Then $d/dt = \omega \, d/d\tau$. Divide the equations by $\omega^2$. With the derivatives in $\tau$ they become
 $$ r'' = 3r + 2s' , \qquad s'' = -2r' . $$
 These are the equations of @ex:ctrb-satellite with $u = 0$. In the unit of time $1/\omega$ one orbit takes the time $2\pi$. From now on we use this unit. With the state $x = (r, r', s, s')$ the system is $x' = Ax$ with
 $$ A = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 3 & 0 & 0 & 2 \\ 0 & 0 & 0 & 1 \\ 0 & -2 & 0 & 0 \end{bmatrix} . $$
@@ -42,7 +42,7 @@ Two motions with the same radius. (a) The paths in the plane of $s$ and $r$ for 
 Take the start $x^0 = (0.1, 0, 0, -0.2)$. Then $k = -0.2 + 0.2 = 0$, so $r(t) = 0.1 \cos t$ and $s(t) = -0.2 \sin t$. The satellite moves on a small ellipse about its planned position, and it returns after each orbit. The start $x^0 + 0.3 e_3$ gives the same $r$ and the angle $0.3 - 0.2 \sin t$. The station that measures the angle sees the shift of $0.3$ at once. The station that measures the distance sees the same function $0.1 \cos t$ for both starts. These are the two motions of @fig:obsv-same-output.
 :::
 
-The pattern is the same for each linear system. The derivatives of the output at $t = 0$ are $C x^0$, $CA x^0$, $CA^2 x^0$, and so on. The station sees the whole state when these rows have the rank $n$. The next section proves this, and it shows that the length of the record does not matter.
+The pattern is the same for each linear system: the station sees the whole state when the rows $C, CA, \dots, CA^{n-1}$ have the rank $n$. The next section proves this, and it shows that the length of the record does not matter.
 
 ::: check chk:obsv-opening
 1. The station that measures the distance cannot compute $s_0$. Can it compute $r_0$, $r_0'$ and $s_0'$ from the output?

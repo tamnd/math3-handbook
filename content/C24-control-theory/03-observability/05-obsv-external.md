@@ -39,7 +39,7 @@ The products. $C A^k B = \tilde C \tilde A^k \tilde B$, and the columns of $\til
 The last sentence holds because only $(A, B, C)$ enters the definitions of $R$ and $N$.
 :::
 
-The four parts are: $V_1$ reached and not seen, $V_2$ reached and seen, $V_3$ neither reached nor seen, $V_4$ not reached and seen. The blocks of @eq:obsv-four-parts say how they act on each other. @fig:obsv-four-parts draws the result. A control enters the parts $1$ and $2$. The parts $2$ and $4$ act on the output. The only way from $u$ to $y$ goes through part $2$.
+The four parts are: $V_1$ reached and not seen, $V_2$ reached and seen, $V_3$ neither reached nor seen, $V_4$ not reached and seen. The blocks of @eq:obsv-four-parts say how they act on each other. @fig:obsv-four-parts draws the result. A control enters the parts $1$ and $2$. The parts $2$ and $4$ act on the output.
 
 ::: figure fig:obsv-four-parts {fig=c24-obsv-four-parts width=0.75}
 The four parts of @thm:obsv-four-parts as boxes. An arrow from box $j$ to box $i$ stands for a block $A_{ij}$, $B_i$ or $C_j$ that can be different from $0$. The only path from the control $u$ to the output $y$, through box $2$, is in colour.

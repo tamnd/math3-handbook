@@ -42,7 +42,7 @@ For the energy, take $x^0 = 0$ and $x^1 = d$ in @thm:ctrb-energy. The least ener
 
 The correspondence of Part 1 is the **duality of controllability and observability**. It turns each statement about one property into a statement about the other: the pair $(C, A)$ is observable if and only if $(A^{\mathsf T}, C^{\mathsf T})$ is controllable, and $M_T(C, A)$ is the controllability Gramian of $(A^{\mathsf T}, C^{\mathsf T})$. The dual pair $(B^{\mathsf T}, A^{\mathsf T})$ has the output $B^{\mathsf T} e^{A^{\mathsf T} t} p$ from the start $p$, so @eq:obsv-inequality bounds a start by the energy of its output. An inequality of this kind is an **observability inequality**. This duality is a statement about a pair of matrices and its transpose. It stays apart from the dualities of dual spaces and dual problems in A2, C4 and C17.
 
-When $F$ is not onto, the inequality fails for each $c$. Then $\operatorname{im} W_T \ne \mathbb{R}^n$, and each $p \ne 0$ in $\ker W_T$, the orthogonal complement of $\operatorname{im} W_T$, has $p^{\mathsf T} W_T p = 0 < c^{-1} |p|^2$. Such a $p$ is a direction that the controls cannot reach, and the dual output from the start $p$ is $0$. Part 3 is the form of the theorem that survives in infinite dimension, where no rank test exists. Chapter 12 proves an inequality of this kind for a vibrating string.
+When $F$ is not onto, the inequality fails for each $c$, because some $p \ne 0$ has $W_T p = 0$. Such a $p$ is a direction that the controls cannot reach, and the dual output from the start $p$ is $0$. Part 3 is the form of the theorem that survives in infinite dimension, where no rank test exists. Chapter 12 proves an inequality of this kind for a vibrating string.
 
 ::: example ex:obsv-double-integrator-dual (The double integrator and its dual)
 Take $A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ and $B = e_2$. By @ex:ctrb-double-integrator,
@@ -51,7 +51,7 @@ The dual pair is $B^{\mathsf T} = \begin{bmatrix} 0 & 1 \end{bmatrix}$ and $A^{\
 $$ \int_0^1 (t p_1 + p_2)^2 \, dt = \tfrac13 p_1^2 + p_1 p_2 + p_2^2 = p^{\mathsf T} W_1 p . $$
 The trace of $W_1$ is $4/3$ and its determinant is $1/12$, so its eigenvalues are $(4 \pm \sqrt{13})/6$. The least $c$ in @eq:obsv-inequality is
 $$ c = \frac{6}{4 - \sqrt{13}} = 8 + 2 \sqrt{13} \approx 15.211 . $$
-To reach the place $1$ at rest costs the energy $12$, and to reach the speed $1$ at the place $0$ costs $4$. The worst unit target is the eigenvector $d \approx (0.8817, -0.4719)$ of the least eigenvalue: a place ahead and a speed backward. It costs the energy $15.211$. $W_1$ is the matrix $M_1$ of @ex:obsv-car with both rows and both columns swapped, so it has the same eigenvalues: $c$ is the square of the bound $3.900$ of @ex:obsv-car-error.
+The worst unit target is the eigenvector $d \approx (0.8817, -0.4719)$ of the least eigenvalue: a place ahead and a speed backward. It costs the energy $15.211$. $W_1$ is the matrix $M_1$ of @ex:obsv-car with both rows and both columns swapped, so it has the same eigenvalues: $c$ is the square of the bound $3.900$ of @ex:obsv-car-error.
 :::
 
 ::: example ex:obsv-dual-fails (A push on the place)

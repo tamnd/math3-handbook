@@ -66,8 +66,6 @@ Multiply by $L$ on the left and by $Q$ on the right: $TA = \tilde A T$. The firs
 *Step 4.* Let a complex invertible $T'$ satisfy @eq:obsv-similar. Then $T' A^k B = \tilde A^k T' B = \tilde A^k \tilde B$ for each $k$, so $T' \mathcal{C} = \tilde{\mathcal{C}} = T \mathcal{C}$. Multiply by $Q$ on the right: $T' = T$.
 :::
 
-So the state of a minimal realization is not a free choice of the modeller. The behaviour from rest fixes it up to a change of coordinates, and the change of coordinates is unique.
-
 ::: example ex:obsv-two-entries (Two entries with two denominators)
 Take $G(s) = \begin{bmatrix} 1/(s + 1) & 1/(s + 2) \end{bmatrix}$, with $p = 1$ and $m = 2$. Here $D = 0$, $d(s) = (s + 1)(s + 2) = s^2 + 3s + 2$, and the numerator is $\begin{bmatrix} s + 2 & s + 1 \end{bmatrix} = N_0 + N_1 s$ with $N_0 = \begin{bmatrix} 2 & 1 \end{bmatrix}$ and $N_1 = \begin{bmatrix} 1 & 1 \end{bmatrix}$. @prop:obsv-realization gives the realization of dimension $4$
 $$ A = \begin{bmatrix} 0 & I \\ -2I & -3I \end{bmatrix} , \qquad B = \begin{bmatrix} 0 \\ I \end{bmatrix} , \qquad C = \begin{bmatrix} 2 & 1 & 1 & 1 \end{bmatrix} , $$

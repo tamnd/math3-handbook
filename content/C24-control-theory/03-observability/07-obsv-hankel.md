@@ -2,7 +2,7 @@
 title: A model from data
 ---
 
-An experiment gives the response of a system with one input and one output to a short strong push, sampled as the numbers $h_1, h_2, h_3, \dots$. For example, $h_k = 2^{k-1}$ is the response of $x' = 2x + u$, $y = x$, since then $h_k = C A^{k-1} B$ with $A = 2$ and $B = C = 1$. Which sequences come from a system in this way, and what is the least dimension of such a system? The answer uses the matrices $H_{K,K}$ of @eq:obsv-factor.
+An experiment gives the response of a system with one input and one output to a short strong push, sampled as the numbers $h_1, h_2, h_3, \dots$. Which sequences come from a system in this way, and what is the least dimension of such a system? The answer uses the matrices $H_{K,K}$ of @eq:obsv-factor.
 
 ## The rank test
 
