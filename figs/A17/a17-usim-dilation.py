@@ -54,7 +54,7 @@ def dilation(a, b):
     t = np.linspace(0, 2 * np.pi, 200)
     b.path(list(zip(np.cos(t), np.sin(t))), closed=True, color="muted", width=style.CTRL)
     b.line((0, 0), (np.cos(alpha), np.sin(alpha)), color="muted", width=style.CONSTR, dash="dashed")
-    b.arrow((0, 0), (1, 0), color="ink", label=r"e_1", pos="below")
+    b.arrow((0, 0), (1, 0), color="ink", label=r"e_1", pos="right")
     b.arrow((0, 0), tuple(u), color="accent", label=r"Ue_1", pos="above")
     b.segment(tuple(u), (0.6, 0), color="ink", width=style.CONSTR, dash="dashed")
     b.point((0.6, 0), r"\tfrac35", pos="below left", r=1.6)

@@ -1,7 +1,7 @@
 ---
 title: "Hàm digamma tại các điểm hữu tỉ"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/05-gmfn-gauss-digamma.md
-source_hash: "eebe36dd"
+source_hash: "a26dab59"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,12 @@ reviewed_by: ""
 
 Tại $z = \frac12$ chuỗi của hàm digamma có giá trị $-\gamma - 2 \ln 2$ (@ex:gmfn-digamma-values). Gauss đã chỉ ra rằng $\psi$ có một công thức hữu hạn tại mọi số hữu tỉ không phải là cực điểm. Vì $\psi(z + 1) = \psi(z) + \frac1z$, chỉ cần biết $\psi(\frac pq)$ với $0 < p < q$.
 
-::: theorem thm:gmfn-gauss-digamma (Gauss) {lean="none: Mathlib không có định lý này"}
+::: theorem thm:gmfn-gauss-digamma (Gauss)
 Cho $p$ và $q$ là các số nguyên với $0 < p < q$. Khi đó
 $$ \psi \Big( \frac pq \Big) = -\gamma - \ln q - \frac\pi2 \cot \frac{\pi p}{q} + \frac12 \sum_{k=1}^{q-1} \cos \frac{2\pi k p}{q} \, \ln \Big( 2 - 2 \cos \frac{2\pi k}{q} \Big) . $$ {#eq:gmfn-gauss-digamma}
+:::
+
+::: lean thm:gmfn-gauss-digamma
 :::
 
 Đây là **định lý Gauss về hàm digamma**. Kế hoạch như sau. Số $\psi(\frac pq) + \gamma$ là tổng của một chuỗi. Ta đưa các lũy thừa của $y$ vào chuỗi này, và với $y < 1$ ta có thể tách nó thành hai chuỗi. Cả hai chuỗi đều là lôgarit: chuỗi thứ nhất một cách trực tiếp, còn chuỗi thứ hai nhờ các căn bậc $q$ của đơn vị. Khi đó giới hạn $y \to 1$ tồn tại đối với từng số hạng. Cuối cùng ta lấy phần thực.
@@ -54,7 +57,7 @@ Với $q = 7$ và $p = 2$ tổng có sáu số hạng, và một chương trình
 
 Một chuỗi hội tụ $\sum \frac{P(n)}{Q(n)}$ với các đa thức $P$ và $Q$ là tổng của các phân thức đơn giản. Nếu các không điểm của $Q$ đều đơn, thì hàm digamma cho giá trị của chuỗi.
 
-::: corollary cor:gmfn-rational-series (Tổng của các hàm hữu tỉ) {lean="none: Mathlib không có công thức này"}
+::: corollary cor:gmfn-rational-series (Tổng của các hàm hữu tỉ)
 Cho $b_1, \dots, b_r$ là các số phức khác nhau từng đôi một và không thuộc $\{0, -1, -2, \dots\}$. Cho $c_1, \dots, c_r$ là các số phức với $\sum_i c_i = 0$. Khi đó
 $$ \sum_{n=0}^{\infty} \sum_{i=1}^{r} \frac{c_i}{n + b_i} = -\sum_{i=1}^{r} c_i \, \psi(b_i) , $$ {#eq:gmfn-rational-series}
 và chuỗi theo $n$ hội tụ tuyệt đối.
@@ -62,6 +65,9 @@ và chuỗi theo $n$ hội tụ tuyệt đối.
 
 ::: proof
 Vì $\sum_i c_i = 0$, số hạng thứ $n$ là $\sum_i c_i \big( \frac{1}{n + b_i} - \frac{1}{n + 1} \big)$. Với mỗi $i$, chuỗi có số hạng $\frac{1}{n + b_i} - \frac{1}{n + 1}$ hội tụ tuyệt đối, và tổng của nó là $-(\psi(b_i) + \gamma)$ theo @eq:gmfn-digamma-shifted. Ta nhân với $c_i$ và cộng theo $i$. Tổng của các số $c_i \gamma$ bằng 0.
+:::
+
+::: lean cor:gmfn-rational-series
 :::
 
 Nếu tất cả các $b_i$ đều hữu tỉ, thì @thm:gmfn-gauss-digamma biến tổng thành một biểu thức hữu hạn với $\pi$ và với các lôgarit. Hằng số Euler triệt tiêu. Nếu $Q$ có các không điểm cấp cao hơn, thì các phân thức đơn giản $\frac{1}{(n + b)^{m+1}}$ cho các giá trị của [[polygamma-function|các hàm polygamma]] theo @eq:gmfn-polygamma.

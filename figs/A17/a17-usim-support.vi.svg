@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.64pt" height="212.47pt" viewBox="0 0 245.64 212.47">
 <!-- figure a17-usim-support from figs/A17/a17-usim-support.py, function fig; fig:usim-support -->
-<metadata id="m3-figure">{"name": "a17-usim-support", "source": "figs/A17/a17-usim-support.py", "function": "fig", "labels": ["fig:usim-support"], "sha256": "15cd3b5bc73ef3cb91653e819f0cbf7ad83646bcc0b9857e4dd88fa3fbc60007", "alt": "Một miền lồi được tô bóng, là miền giá trị số của một ma trận cỡ 3 nhân 3, nằm trong một hình bát giác tạo bởi tám đường thẳng. Mỗi đường thẳng chạm miền tại một chấm. Ba chấm rỗng bên trong miền đánh dấu các trị riêng 1, i và -1."}</metadata>
+<metadata id="m3-figure">{"name": "a17-usim-support", "source": "figs/A17/a17-usim-support.py", "function": "fig", "labels": ["fig:usim-support"], "sha256": "15cd3b5bc73ef3cb91653e819f0cbf7ad83646bcc0b9857e4dd88fa3fbc60007", "alt": "Một miền lồi được tô bóng, là miền giá trị số của một ma trận cỡ 3 nhân 3, nằm trong một hình bát giác tạo bởi tám đường thẳng. Mỗi đường thẳng chạm miền tại một chấm. Ba chấm rỗng bên trong miền đánh dấu các trị riêng 1, i và trừ 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

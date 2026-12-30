@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S13-data-and-chance/04-range-quartiles/exercises.md
-source_hash: "e4dd9387"
+source_hash: "29f181d5"
 translator: agent
 reviewed_by: ""
 ---

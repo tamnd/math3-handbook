@@ -1,7 +1,7 @@
 ---
 title: "Ki-lô-gam và lít"
 source: content/S6-decimals-and-percent/08-metric-system/04-metric-kilo.md
-source_hash: "a9552c2f"
+source_hash: "215d2c59"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Một lít nước có khối lượng khoảng 1 kg. Một cái kẹp giấy c�
 Mặt đồng hồ của một cái cân nhà bếp từ 0 đến 1 kg. Có một vạch ở mỗi 50 g và một số ở mỗi 0.2 kg. Kim cân chỉ qua vạch 0.6 kg một vạch.
 :::
 
-Các số trên mặt cân tăng dần theo từng bước 0.2 kg. Giữa hai số có 4 vạch, nên mỗi vạch là $0.2 \div 4 = 0.05$ kg, tức là 50 g. Kim cân chỉ qua 0.6 một vạch, nên nó chỉ $0.6 + 0.05 = 0.65$ kg. Theo gam, đó là $0.65 \times 1000 = 650$ g.
+Các số trên mặt cân tăng dần theo từng bước 0.2 kg. Giữa hai số có 4 khoảng nhỏ bằng nhau, nên mỗi khoảng nhỏ là $0.2 \div 4 = 0.05$ kg, tức là 50 g. Kim cân chỉ qua 0.6 một vạch, nên nó chỉ $0.6 + 0.05 = 0.65$ kg. Theo gam, đó là $0.65 \times 1000 = 650$ g.
 
 ::: example ex:metric-flour (Một túi bột mì)
 Một túi bột mì có khối lượng 1.5 kg. Kim dùng 400 g để làm một cái bánh. Còn lại bao nhiêu bột mì? Trước hết, hãy viết cả hai khối lượng theo gam: 1.5 kg là 1500 g. Rồi còn lại $1500 - 400 = 1100$ g, tức là 1.1 kg.

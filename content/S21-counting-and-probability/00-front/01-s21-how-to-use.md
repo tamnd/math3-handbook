@@ -18,7 +18,7 @@ The twelve chapters make three groups.
 2. Patterns in the counts. Chapter 4 puts the binomial coefficients in Pascal's triangle and proves its patterns. Chapter 5 proves the binomial theorem. Chapter 6 counts the complement of a set, and counts a union with the inclusion-exclusion principle.
 3. Probability. Chapter 7 uses counting to find probabilities when all outcomes are equally likely. Chapter 8 defines conditional probability, and Chapter 9 independent events. Chapter 10 turns a conditional probability around with Bayes' rule, and explains the medical test. Chapter 11 gives a number to each outcome, and finds its expected value and its variance. Chapter 12 counts the successes in repeated trials with the binomial distribution.
 
-Read the chapters in this order. Of the probability chapters, only Chapter 12 needs Chapters 4 and 5. So a reader in a hurry can read Chapters 1, 2, 3, 6 and 7 first, and come back to Chapters 4 and 5 before Chapter 12.
+Read the chapters in this order. Of the probability chapters, only Chapter 12 needs Chapters 4 and 5. In Chapter 6, one proof uses the binomial theorem of Chapter 5: the proof of the rule for any number of sets. So a reader in a hurry can read Chapters 1, 2, 3, 6 and 7 first and leave out this proof. Come back to it, and to Chapters 4 and 5, before Chapter 12.
 
 ## How a chapter goes
 

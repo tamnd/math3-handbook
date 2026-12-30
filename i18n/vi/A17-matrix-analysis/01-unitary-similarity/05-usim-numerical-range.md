@@ -62,17 +62,17 @@ $$ \operatorname{Re}(e^{-i\theta}\langle x, Ax \rangle) = \langle x, H_\theta x 
 Dấu bằng xảy ra đúng khi $y_i = 0$ với mỗi $i$ mà $\mu_i < \mu_1$, tức là khi $x$ là một vectơ riêng của $H_\theta$ ứng với $\mu_1$.
 :::
 
-Mỗi góc $\theta$ cho một nửa mặt phẳng chứa $W(A)$, và một điểm của $W(A)$ nằm trên bờ của nó. @fig:usim-support cho thấy tám nửa mặt phẳng như vậy. Các điểm $\langle x_\theta, Ax_\theta \rangle$ nằm trên biên của $W(A)$, và đa giác qua các điểm này với nhiều góc cho thấy hình dạng của nó. Gói `examples/A17/numrange` vẽ một miền giá trị số theo cách này, với phương pháp Jacobi để tìm vectơ riêng ở đỉnh của $H_\theta$.
+Mỗi góc $\theta$ cho một nửa mặt phẳng chứa $W(A)$, và một điểm của $W(A)$ nằm trên bờ của nó. @fig:usim-support cho thấy tám nửa mặt phẳng như vậy. Các điểm $\langle x_\theta, Ax_\theta \rangle$ nằm trên biên của $W(A)$, và đa giác qua các điểm này với nhiều góc cho thấy hình dạng của nó. Gói `examples/A17/numrange` vẽ một miền giá trị số theo cách này, với phương pháp Jacobi để tìm vectơ riêng ứng với trị riêng lớn nhất của $H_\theta$.
 
 ::: figure fig:usim-support {fig=a17-usim-support width=0.7}
-Miền giá trị số của $A = \begin{pmatrix} 1 & 2 & 0 \\ 0 & i & 1 \\ 0 & 0 & -1 \end{pmatrix}$ (tô bóng) cùng các đường thẳng tựa của nó với tám góc $\theta = k\pi/4$. Mỗi chấm là điểm $\langle x_\theta, Ax_\theta \rangle$ với vectơ riêng ở đỉnh $x_\theta$ của $H_\theta$. Các vòng tròn nhỏ là các trị riêng $1$, $i$ và $-1$.
+Miền giá trị số của $A = \begin{pmatrix} 1 & 2 & 0 \\ 0 & i & 1 \\ 0 & 0 & -1 \end{pmatrix}$ (tô bóng) cùng các đường thẳng tựa của nó với tám góc $\theta = k\pi/4$. Mỗi chấm là điểm $\langle x_\theta, Ax_\theta \rangle$ với vectơ riêng $x_\theta$ của $H_\theta$ ứng với trị riêng lớn nhất. Các vòng tròn nhỏ là các trị riêng $1$, $i$ và $-1$.
 :::
 
 ## Các ma trận cấp hai
 
 Với $n = 2$, miền giá trị số có một công thức tường minh. Trục nhỏ dưới đây là số $\operatorname{dep}(A)$ của @sec:usim-schur-inequality.
 
-::: proposition prop:usim-ellipse (Định lý miền giá trị elip) {lean="none: Mathlib không có miền giá trị số"}
+::: proposition prop:usim-ellipse (Định lý miền giá trị số hình elip) {lean="none: Mathlib không có miền giá trị số"}
 Cho $A \in M_2$ có các trị riêng $\lambda_1, \lambda_2$, và đặt
 $$ c = \bigl( \operatorname{tr} A^*A - |\lambda_1|^2 - |\lambda_2|^2 \bigr)^{1/2} . $$
 Khi đó $W(A)$ là hình elip đặc đóng có các tiêu điểm $\lambda_1$ và $\lambda_2$, trục nhỏ có độ dài $c$, và trục lớn có độ dài $\bigl( |\lambda_1 - \lambda_2|^2 + c^2 \bigr)^{1/2}$. Nếu $c = 0$ thì hình elip đặc này là đoạn thẳng từ $\lambda_1$ đến $\lambda_2$, và đoạn này là một điểm khi $\lambda_1 = \lambda_2$.

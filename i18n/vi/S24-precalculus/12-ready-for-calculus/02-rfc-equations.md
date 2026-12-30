@@ -1,7 +1,7 @@
 ---
 title: "Những phương trình mà đại số không giải được"
 source: content/S24-precalculus/12-ready-for-calculus/02-rfc-equations.md
-source_hash: "bf176995"
+source_hash: "f27ce699"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Lập luận cuối cùng là công cụ thứ hai: hiệu $2^x - x - 2$ đổi 
 
 ## Định lý đổi dấu
 
-S17 đã dùng @thm:pgr-ivt cho các đa thức: một đa thức đổi dấu thì có một nghiệm ở giữa. Điều tương tự đúng với mọi hàm số có đồ thị không bị đứt, theo nghĩa sau. Một hàm số $f$ *liên tục* trên $[a, b]$ nếu mỗi khi một dãy $x_n$ trong $[a, b]$ dần tới $c$ thì các giá trị $f(x_n)$ dần tới $f(c)$. Mọi hàm số dựng từ các hàm số cơ bản của Chương 1 bằng tổng, tích, thương và phép hợp đều có tính chất này tại mọi điểm của tập xác định của nó. Hàm phần nguyên thì không: $\lfloor x \rfloor$ nhảy tại mỗi số nguyên.
+S17 đã dùng @thm:pgr-ivt cho các đa thức: một đa thức đổi dấu thì có một nghiệm ở giữa. Điều tương tự đúng với mọi hàm số có đồ thị không bị đứt, theo nghĩa sau. Một hàm số $f$ *liên tục* trên $[a, b]$ nếu mỗi khi một dãy $x_n$ trong $[a, b]$ dần tới $c$ thì các giá trị $f(x_n)$ dần tới $f(c)$. Lấy các hàm số cơ bản của Chương 1, trừ hàm phần nguyên. Mọi hàm số dựng từ chúng bằng tổng, tích, thương và phép hợp đều có tính chất này tại mọi điểm của tập xác định của nó. Hàm phần nguyên thì không có: $\lfloor x \rfloor$ nhảy tại mỗi số nguyên.
 
 ::: theorem thm:rfc-sign-change (Một sự đổi dấu bẫy được một nghiệm)
 Cho $f$ liên tục trên $[a, b]$ với $f(a)$ và $f(b)$ trái dấu. Khi đó $f(c) = 0$ với một $c$ nào đó thỏa mãn $a < c < b$.

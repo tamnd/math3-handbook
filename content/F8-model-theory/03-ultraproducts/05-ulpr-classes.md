@@ -12,6 +12,9 @@ A class $\mathcal{C}$ of $\mathcal{L}$-structures is *closed under ultraproducts
 A class $\mathcal{C}$ of $\mathcal{L}$-structures is axiomatizable if and only if it is closed under ultraproducts and under elementary equivalence.
 :::
 
+::: lean thm:ulpr-elementary-class
+:::
+
 The proof uses one operation after the other, as in @fig:ulpr-classes.
 
 ::: figure fig:ulpr-classes {fig=f8-ulpr-classes width=0.9}
@@ -38,6 +41,9 @@ Let $\mathcal{C}$ be a class of $\mathcal{L}$-structures, and let $\mathcal{C}'$
 If $\mathcal{C}$ is the class of the models of $\sigma$, then $\mathcal{C}'$ is the class of the models of $\neg \sigma$, and the theorem applies to both.
 
 Conversely, let $\mathcal{C}$ be the class of the models of $T$, and $\mathcal{C}'$ the class of the models of $T'$, by the theorem. No structure is a model of $T \cup T'$. By compactness there is a finite $T_0 \subseteq T$ such that $T_0 \cup T'$ has no model. Let $\sigma$ be the conjunction of $T_0$, or $\forall x \, (x = x)$ if $T_0$ is empty. Each member of $\mathcal{C}$ is a model of $\sigma$. A model of $\sigma$ is no model of $T'$, so it is not in $\mathcal{C}'$, and hence it is in $\mathcal{C}$.
+:::
+
+::: lean cor:ulpr-finite-axioms
 :::
 
 For example, the class of all infinite sets has the axioms $\lambda_n$ of @prop:fol-at-least-n, and no finite list of axioms. Its complement, the finite sets, is not closed under ultraproducts by @thm:ulpr-size-countable.

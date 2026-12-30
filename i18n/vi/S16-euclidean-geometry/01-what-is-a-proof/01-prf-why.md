@@ -1,7 +1,7 @@
 ---
 title: Vì sao phải chứng minh?
 source: content/S16-euclidean-geometry/01-what-is-a-proof/01-prf-why.md
-source_hash: "32e34615"
+source_hash: "e15b79fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Phần mở đầu của chương đưa ra một quy luật: 1, 2, 4, 8, 16. M�
 Sáu điểm trên một đường tròn. (a) Các điểm ở vị trí tổng quát cho 31 miền. (b) Tại các đỉnh của một lục giác đều, ba đường thẳng gặp nhau tại tâm, và chỉ có 30 miền.
 :::
 
-Ở hình (a), không có ba đường thẳng nào đi qua một điểm, và có 31 miền. Ở hình (b), ba đường thẳng dài đi qua tâm, và một miền nhỏ ở giữa biến mất: còn 30 miền. Không hình nào cho 32. Với 7 điểm ở vị trí tổng quát, có 57 miền, khác xa 64. @exr:prf-regions-formula tìm ra quy luật đúng.
+Ở hình (a), không có ba đường thẳng nào đi qua một điểm bên trong đường tròn, và có 31 miền. Ở hình (b), ba đường thẳng dài đi qua tâm, và một miền nhỏ ở giữa biến mất: còn 30 miền. Không hình nào cho 32. Với 7 điểm ở vị trí tổng quát, có 57 miền, khác xa 64. @exr:prf-regions-formula tìm ra quy luật đúng.
 
-Ví dụ này dạy ta hai điều. Thứ nhất, một quy luật đúng với năm trường hợp có thể sai ở trường hợp thứ sáu. Thứ hai, một hình vẽ có thể cho thấy một trường hợp đặc biệt mà ta không hay biết. Lục giác ở hình (b) trông như một lựa chọn đẹp, và đó lại chính là lựa chọn duy nhất cho một đáp số khác.
+Ví dụ này dạy ta hai điều. Thứ nhất, một quy luật đúng với năm trường hợp có thể sai ở trường hợp thứ sáu. Thứ hai, một hình vẽ có thể cho thấy một trường hợp đặc biệt mà ta không hay biết. Lục giác ở hình (b) trông như một lựa chọn đẹp, nhưng đó là một lựa chọn đặc biệt: ba đường thẳng của nó gặp nhau tại một điểm bên trong đường tròn, và điều này làm thay đổi đáp số.
 
 ::: example ex:prf-euler-primes (Một quy luật đúng 40 lần rồi sai)
 Tính $n^2 + n + 41$ với $n = 0, 1, 2, 3, \dots$ Các giá trị là 41, 43, 47, 53, 61, 71, và cứ thế. Mỗi giá trị đều là số nguyên tố, và điều này kéo dài đến $n = 39$, khi giá trị là 1601, lại là số nguyên tố. Bốn mươi trường hợp liên tiếp đều khớp. Nhưng với $n = 40$,
@@ -49,7 +49,7 @@ Bạn đã tin một số định lý của sách này, chẳng hạn định l�
 :::
 
 ::: check chk:prf-why
-1. Vẽ 5 điểm trên một đường tròn, sao cho không có ba đường thẳng nào đi qua một điểm, rồi đếm số miền. Bạn có được 16 không?
+1. Vẽ 5 điểm trên một đường tròn, sao cho không có ba đường thẳng nào đi qua một điểm bên trong đường tròn, rồi đếm số miền. Bạn có được 16 không?
 2. Tính $n^2 + n + 41$ với $n = 41$. Đó có phải là số nguyên tố không?
 3. “Tôi đã đo” có phải là một lý do trong chứng minh không? Còn “đó là định nghĩa của trung điểm” thì sao?
 :::

@@ -1,0 +1,13 @@
+# The labels of figs/F12/f12-arch-lever.py in Vietnamese.
+'$A$': '$A$'
+'$C$': '$C$'
+'$F$': '$F$'
+'$K$': '$K$'
+'$H$': '$H$'
+'$B$': '$B$'
+'$O$': '$O$'
+'$P$': '$P$'
+'$M$': '$M$'
+'TG': 'TG'
+alt:
+  f12-arch-lever: "Một vòm parabol trên dây cung AC, với điểm cao nhất B. Tiếp tuyến tại C đi lên tới F, phía trên A. K là trung điểm của AF, và đường thẳng CK kéo dài tới H, với KH bằng CK. Một lát thẳng đứng tại O cắt vòm tại P và cắt tiếp tuyến tại M. Tại H treo một đoạn thẳng ngắn TG dài bằng OP."

@@ -1,7 +1,7 @@
 ---
 title: Căn bậc n của một số bất kỳ
 source: content/S23-vectors-and-complex-numbers/10-roots-of-unity/02-nth-roots.md
-source_hash: "f1fc2122"
+source_hash: "3368a687"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Hai nghiệm này không phải là liên hợp của nhau. Các cặp nghiệm 
 :::
 
 ::: pitfall pit:uni-root-sign (Dấu căn)
-Với một số thực dương $\rho$, $\sqrt{\rho}$ là căn bậc hai dương. Với các số phức khác, không có căn bậc hai nào tốt hơn căn kia, và cuốn sách này không dùng dấu $\sqrt{\phantom{x}}$ cho chúng. Quy tắc $\sqrt{a}\,\sqrt{b} = \sqrt{ab}$ đúng với $a$ và $b$ dương và nói chung là sai: với $\sqrt{-1} = i$, nó sẽ cho $i \cdot i = \sqrt{(-1)(-1)} = \sqrt{1} = 1$, nhưng $i \cdot i = -1$.
+Với một số thực dương $\rho$, $\sqrt{\rho}$ là căn bậc hai dương. Với $a > 0$, Chương 6 đã chọn $\sqrt{-a} = i\sqrt{a}$ (@def:cx-sqrt-negative). Với các số phức khác, không có căn bậc hai nào tốt hơn căn kia, và cuốn sách này không dùng dấu $\sqrt{\phantom{x}}$ cho chúng. Quy tắc $\sqrt{a}\,\sqrt{b} = \sqrt{ab}$ đúng với $a$ và $b$ dương và nói chung là sai: với $\sqrt{-1} = i$, nó sẽ cho $i \cdot i = \sqrt{(-1)(-1)} = \sqrt{1} = 1$, nhưng $i \cdot i = -1$.
 :::
 
 ::: check chk:uni-nth-roots

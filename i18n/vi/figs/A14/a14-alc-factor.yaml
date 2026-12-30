@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-alc-factor.py in Vietnamese.
+alt:
+  a14-alc-factor: "Một lưới sáu điểm xếp thành hai hàng, mỗi hàng ba điểm. Mỗi hàng nằm trong một dải có màu, đó là các lớp của theta. Mỗi cột nằm trong một dải có màu thứ hai, đó là các lớp của phi. Các đường nối các điểm kề nhau trong lưới."

@@ -1,7 +1,7 @@
 ---
 title: Martingale ngược và luật mạnh
 source: content/P3-probability-theory/11-martingale-convergence/07-mconv-backward.md
-source_hash: "a86a6a3b"
+source_hash: "d548f6bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,9 +17,12 @@ Cho $\mathcal{G}_0 \supseteq \mathcal{G}_1 \supseteq \mathcal{G}_2 \supseteq \cd
 $$ \mathbb{E}[X_n \mid \mathcal{G}_{n+1}] = X_{n+1} \qquad \text{với mỗi } n \ge 0 . $$
 :::
 
+::: lean def:mconv-backward
+:::
+
 Theo quy tắc tháp, $X_n = \mathbb{E}[X_0 \mid \mathcal{G}_n]$ với mỗi $n$. Vậy một martingale ngược đóng bởi $X_0$, và nó khả tích đều theo @prop:mconv-cexp-ui. Với mỗi $N$, dãy hữu hạn $X_N, X_{N-1}, \ldots, X_0$ là một martingale đối với $\mathcal{G}_N \subseteq \cdots \subseteq \mathcal{G}_0$.
 
-::: theorem thm:mconv-backward (Sự hội tụ của martingale ngược)
+::: theorem thm:mconv-backward (Sự hội tụ của martingale ngược) {lean="none: Mathlib không có định lý hội tụ cho martingale ngược, và thư viện này chưa chứng minh nó"}
 Cho $(X_n)$ là một martingale ngược. Khi đó $X_n \to \mathbb{E}[X_0 \mid \mathcal{G}_\infty]$ hầu chắc chắn và trong $L^1$.
 :::
 
@@ -47,11 +50,14 @@ Với $k \le n$, các cặp $(X_k, S_n)$ và $(X_1, S_n)$ có cùng phân phối
 Theo @thm:mconv-backward, $S_n / n \to L$ hầu chắc chắn và trong $L^1$. Với mỗi $k$, $L = \lim_n (X_{k+1} + \cdots + X_n)/n$, nên $L$ là một biến đuôi của dãy. Theo @prop:indep-tail-constant, nó là một hằng số $c$, và $c = \mathbb{E}[L] = \lim_n \mathbb{E}[S_n / n] = \mu$ nhờ sự hội tụ trong $L^1$.
 :::
 
+::: lean prop:mconv-slln
+:::
+
 Mỗi biến cố của $\mathcal{G}_\infty$ đều hoán đổi được (@def:indep-exchangeable), vì một hoán vị của $X_1, \ldots, X_n$ không làm thay đổi $S_n$ hay các biến sau đó. Vậy luật Hewitt-Savage (@thm:indep-hewitt-savage) cũng chỉ ra rằng $\mathcal{G}_\infty$ là tầm thường, và cho $L = \mu$ theo một cách thứ hai.
 
 Cùng phương pháp đó chứng minh một định lý của de Finetti [@definetti1937]. Bình Pólya không phải là một dãy độc lập cùng phân phối, nhưng các lần rút của nó hoán đổi được: theo @eq:mconv-mixture, khi $M_\infty = \theta$, chúng là các đồng xu độc lập với xác suất ra bi đỏ là $\theta$. Định lý de Finetti nói rằng mỗi dãy vô hạn hoán đổi được gồm các số $0$ và $1$ đều có dạng này.
 
-::: proposition prop:mconv-de-finetti (Định lý de Finetti)
+::: proposition prop:mconv-de-finetti (Định lý de Finetti) {lean="none: chứng minh cần luật có điều kiện của một dãy hoán đổi được khi biết tần suất giới hạn của nó, mà Mathlib không có"}
 Cho $X_1, X_2, \ldots$ là các biến ngẫu nhiên nhận giá trị trong $\{0, 1\}$ có phân phối đồng thời không thay đổi qua các hoán vị hữu hạn của các số hạng. Khi đó có một biến ngẫu nhiên $\Theta$ nhận giá trị trong $[0, 1]$ sao cho, khi $\Theta = \theta$, các $X_k$ độc lập với $\mathbb{P}(X_k = 1) = \theta$.
 :::
 

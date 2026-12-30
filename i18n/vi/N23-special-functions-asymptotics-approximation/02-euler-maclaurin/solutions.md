@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/solutions.md
-source_hash: "1c996b69"
+source_hash: "faf98d91"
 translator: agent
 reviewed_by: ""
 ---

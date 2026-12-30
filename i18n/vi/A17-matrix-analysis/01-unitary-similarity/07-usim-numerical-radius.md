@@ -62,7 +62,7 @@ Ngược lại, cho $y$ là một vectơ đơn vị với $\langle y, Ay \rangle
 :::
 
 ::: lemma lem:usim-roots-of-unity (Một trung bình trên các căn của đơn vị) {lean="none: một bổ đề phụ cho một chứng minh"}
-Cho $k \ge 1$ và $\omega = e^{2\pi i/k}$. Như các đa thức theo $u$,
+Cho $k \ge 1$ và $\omega = e^{2\pi i/k}$. Xem như đa thức theo $u$, ta có
 $$ \prod_{l=0}^{k-1} (1 - \omega^l u) = 1 - u^k , \qquad \frac{1}{k} \sum_{j=0}^{k-1} \prod_{l \ne j} (1 - \omega^l u) = 1 . $$
 :::
 
@@ -75,7 +75,7 @@ Nếu $A = 0$ thì không có gì phải chứng minh. Trong trường hợp cò
 
 Cho $|\zeta| < 1$, và chọn $z$ với $z^k = \zeta$. Khi đó $|\omega^j z| < 1$, nên mỗi $I - \omega^j zB$ khả nghịch theo @lem:usim-radius-resolvent. Đặt $u = zB$ trong @lem:usim-roots-of-unity; các đẳng thức vẫn đúng, vì mọi thừa số đều là đa thức theo $B$. Đẳng thức thứ nhất cho $\prod_l (I - \omega^l zB) = I - \zeta B^k$, nên $I - \zeta B^k$ khả nghịch. Nhân đẳng thức thứ hai với $(I - \zeta B^k)^{-1}$; theo đẳng thức thứ nhất, mỗi tích trên các $l \ne j$ trở thành $(I - \omega^j zB)^{-1}$:
 $$ (I - \zeta B^k)^{-1} = \frac{1}{k} \sum_{j=0}^{k-1} (I - \omega^j zB)^{-1} . $$
-Với mỗi $x$ và $j$, $\operatorname{Re} \langle x, (I - \omega^j zB)^{-1}x \rangle \ge 0$ theo @lem:usim-radius-resolvent. Vậy $\operatorname{Re} \langle x, (I - \zeta B^k)^{-1}x \rangle \ge 0$. Điều này đúng với mọi $|\zeta| < 1$, và bổ đề áp dụng cho $B^k$ cho $w(B^k) \le 1$.
+Với mỗi $x$ và $j$, $\operatorname{Re} \langle x, (I - \omega^j zB)^{-1}x \rangle \ge 0$ theo @lem:usim-radius-resolvent. Vậy $\operatorname{Re} \langle x, (I - \zeta B^k)^{-1}x \rangle \ge 0$. Điều này đúng với mọi $|\zeta| < 1$, nên theo bổ đề, áp dụng cho $B^k$, ta có $w(B^k) \le 1$.
 :::
 
 Định lý này có một ứng dụng trong giải tích số. Một lược đồ $u_{m+1} = Au_m$ ổn định khi các lũy thừa $A^k$ bị chặn. Nếu $w(A) \le 1$ thì @eq:usim-radius-bounds và bất đẳng thức lũy thừa cho $\lVert A^k \rVert \le 2\,w(A^k) \le 2\,w(A)^k \le 2$ với mọi $k \ge 1$.

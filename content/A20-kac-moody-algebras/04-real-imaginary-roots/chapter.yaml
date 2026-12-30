@@ -1,0 +1,5 @@
+title: Real and imaginary roots and the Weyl group
+budget: 30
+concepts: [kac-moody-weyl-group, real-root, imaginary-root, tits-cone, affine-root-system, affine-weyl-group, affine-weyl-alcove]
+figures: [a20-rirt-opening, a20-rirt-string, a20-rirt-tits, a20-rirt-imaginary, a20-rirt-alcoves, a20-rirt-translation, a20-rirt-fibonacci]
+sources: [kac1990, carter2005, kac1968, moody1968, coxeter1934, humphreys1990, bourbaki1968, carbonefreynlee2014, sharmaviswanath2012, kanade2022, kleinschmidtmalchanicolai2025, mathlib2026]

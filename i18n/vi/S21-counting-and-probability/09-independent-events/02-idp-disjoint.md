@@ -1,7 +1,7 @@
 ---
 title: "Xung khắc không phải là độc lập"
 source: content/S21-counting-and-probability/09-independent-events/02-idp-disjoint.md
-source_hash: "a30f5b52"
+source_hash: "62432bd1"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cho $A$ và $B$ là các biến cố xung khắc với $P(A) > 0$ và $P(B) > 0$
 Vì $A$ và $B$ xung khắc, $A \cap B = \emptyset$, nên $P(A \cap B) = 0$. Vì $P(A) > 0$ và $P(B) > 0$, tích $P(A) \cdot P(B)$ là số dương. Vì vậy $P(A \cap B) \neq P(A) \cdot P(B)$, và các biến cố không độc lập.
 :::
 
-Chứng minh thì ngắn, nhưng ý nghĩa thì mạnh. Nếu $A$ và $B$ xung khắc, thì tin “$B$ đã xảy ra” cho ta biết rằng $A$ đã không xảy ra. Vì vậy $P(A \mid B) = 0$, mặc dù $P(A) > 0$. Tin này thay đổi khả năng của $A$ nhiều nhất mà một tin có thể làm.
+Chứng minh thì ngắn, nhưng ý nghĩa thì mạnh. Nếu $A$ và $B$ xung khắc, thì tin “$B$ đã xảy ra” cho ta biết rằng $A$ đã không xảy ra. Vì vậy $P(A \mid B) = 0$, mặc dù $P(A) > 0$. Tin này lấy đi mọi khả năng xảy ra của $A$.
 
 @fig:idp-square cho thấy hai tình huống. Các biến cố độc lập phải chồng lên nhau, và phần chung phải có đúng kích thước.
 

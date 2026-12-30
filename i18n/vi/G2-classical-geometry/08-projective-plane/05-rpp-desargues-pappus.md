@@ -1,7 +1,7 @@
 ---
 title: Desargues và Pappus
 source: content/G2-classical-geometry/08-projective-plane/05-rpp-desargues-pappus.md
-source_hash: "5ff1c7de"
+source_hash: "fa794524"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Ta cũng gọi phát biểu của @thm:rpp-desargues là **định lý Desargues
 Mặt phẳng Moulton mở rộng là một mặt phẳng xạ ảnh trong đó định lý Desargues sai. Vậy nó không đẳng cấu với $\mathbf{P}^2(F)$ với bất kỳ trường $F$ nào.
 :::
 
-Ta không đưa ra chứng minh rằng mặt phẳng Moulton là một mặt phẳng afin [@moulton1902]. @fig:rpp-moulton cho thấy một cấu hình hỏng, và @exr:rpp-moulton-fails kiểm tra một cấu hình với các số chính xác. Phía trên trục $x$, các đường thẳng của mặt phẳng Moulton là các đường thẳng thông thường, nên một cấu hình ở đó không thể hỏng. Muốn hỏng, cần một cặp cạnh có hệ số góc âm gặp nhau phía dưới trục.
+Ta không đưa ra chứng minh rằng mặt phẳng Moulton là một mặt phẳng afin [@moulton1902]. @fig:rpp-moulton cho thấy một cấu hình hỏng, và @exr:rpp-moulton-fails kiểm tra một cấu hình với các số chính xác. Phía trên trục $x$, các đường thẳng của mặt phẳng Moulton là các đường thẳng thông thường, nên một cấu hình ở đó không thể hỏng. Điều này cũng đúng ở phía dưới trục, nơi mọi đường thẳng cũng là các phần của các đường thẳng thông thường. Vậy một cấu hình hỏng, tính cả $P$, $Q$ và $R$, phải có điểm ở cả hai phía của trục.
 
 ::: figure fig:rpp-moulton {fig=g2-rpp-moulton width=0.85}
 Một cấu hình Desargues hỏng trong mặt phẳng Moulton. Các tam giác phối cảnh từ $O$. Các cạnh có hệ số góc âm bị bẻ gãy tại trục $x$. Đường thẳng Moulton qua $P$ và $Q$, vẽ nét đứt, không đi qua $R$.

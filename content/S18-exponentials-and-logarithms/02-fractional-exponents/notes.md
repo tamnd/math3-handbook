@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Square roots and cube roots are old. In his Metrica, Heron of Alexandria found the cube root of 100 to a good approximation, with a rule that works for any number [@heath1921]. Roots of higher order came with the algebra of the Renaissance. Each writer had his own sign. Nicolas Chuquet wrote $R^3$ for a cube root in 1484, and the sign $\sqrt{\ }$ appeared in print in the algebra of Christoff Rudolff in 1525 [@cajori1928].
+Square roots and cube roots are old. In his Metrica, Heron of Alexandria found the cube root of 100 to a good approximation, with a rule that works for any number [@heath1921]. In Europe, roots of higher order came with the algebra of the Renaissance. Each writer had his own sign. Nicolas Chuquet wrote $R^3$ for a cube root in 1484, and the sign $\sqrt{\ }$ appeared in print in the algebra of Christoff Rudolff in 1525 [@cajori1928].
 
 The idea of a fractional exponent is older than its notation. In the 14th century Nicole Oresme studied ratios of ratios in his book De proportionibus proportionum. It contains the first use of a fractional exponent, written in words and not in symbols [@oconnor2003o]. John Wallis used fractional and negative exponents freely in his Arithmetica Infinitorum of 1656, to find the areas under curves such as $y = x^{1/2}$ [@wallis1656]. Isaac Newton wrote the powers in the modern form. In a letter of 1676 he explained that, as $aa$ and $aaa$ are written $a^2$ and $a^3$, he wrote $a^{1/2}$ and $a^{3/2}$ for $\sqrt{a}$ and $\sqrt{a^3}$, and $a^{-1}$ for $\frac{1}{a}$ [@cajori1928].
 

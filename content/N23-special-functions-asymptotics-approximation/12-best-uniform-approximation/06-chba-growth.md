@@ -6,7 +6,7 @@ title: Extreme polynomials
 
 A polynomial of degree at most $n$ is between $-1$ and $1$ on $[-1, 1]$. How large can it be at the point $1.5$? The [[chebyshev-polynomial|Chebyshev polynomial]] $T_n$ satisfies the condition, and it takes the values $\pm 1$ with alternate signs at the $n + 1$ points $\cos \frac{i\pi}{n}$. No polynomial of the same degree grows faster, and the same is true for each derivative.
 
-::: theorem thm:chba-growth (Growth outside the interval) {lean="none: Mathlib has the case of real polynomials that are bounded on the whole interval and x ≥ 1, as Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one; the form here comes with the Lean file of the volume"}
+::: theorem thm:chba-growth (Growth outside the interval)
 Let $n \ge 1$, and let $p$ be a polynomial of degree at most $n$ with real or complex coefficients and $|p(\xi_i)| \le 1$ at the points $\xi_i = \cos \frac{i\pi}{n}$, $0 \le i \le n$. Then
 $$ |p^{(k)}(x)| \le |T_n^{(k)}(x)| \qquad \text{for all real } x \text{ with } |x| \ge 1 \text{ and all } k \ge 0 . $$
 :::
@@ -17,6 +17,9 @@ $$ \ell_i(x) = \prod_{j \ne i} \frac{x - \xi_j}{\xi_i - \xi_j} . $$
 The $n$ zeros of $\ell_i$ are different points of $[-1, 1]$. By Rolle's theorem (@thm:rolle) the $n - 1$ zeros of $\ell_i'$ are different points there too, and so on for each derivative. So $\ell_i^{(k)}$ has no zero to the right of 1. It has the sign of the leading coefficient of $\ell_i$ there, or it is 0 at 1. This sign is $(-1)^i$, because $\xi_i - \xi_j < 0$ exactly for the $i$ indices $j < i$. Since $T_n(\xi_i) = \cos i\pi = (-1)^i$, we get
 $$ |p^{(k)}(x)| \le \sum_{i=0}^n |\ell_i^{(k)}(x)| = \sum_{i=0}^n (-1)^i \ell_i^{(k)}(x) = \sum_{i=0}^n T_n(\xi_i) \, \ell_i^{(k)}(x) = T_n^{(k)}(x) . $$
 For $x \le -1$ we use this for the polynomial $p(-x)$ and $T_n(-x) = (-1)^n T_n(x)$. For $k > n$ both sides are 0.
+:::
+
+::: lean thm:chba-growth
 :::
 
 @fig:chba-growth compares $T_5$ with three other polynomials.
@@ -40,7 +43,7 @@ At the end point the theorem gives $|p^{(k)}(1)| \le T_n^{(k)}(1)$, for example 
 For almost no function does one know the best polynomials in closed form. The functions with one simple pole are an exception. Let $a > 1$ and
 $$ \rho = a - \sqrt{a^2 - 1} , \qquad \text{so} \quad 0 < \rho < 1 , \quad a = \frac{1 + \rho^2}{2 \rho} , \quad a^2 - 1 = \frac{(1 - \rho^2)^2}{4 \rho^2} . $$ {#eq:chba-rho}
 
-::: proposition prop:chba-pole (A simple pole) {lean="none: Mathlib has no theorem on best uniform approximation; the proof comes with the Lean file of the volume"}
+::: proposition prop:chba-pole (A simple pole)
 For $a > 1$ and $n \ge 0$ and $f(x) = \frac{1}{x - a}$ on $[-1, 1]$,
 $$ E_n(f) = \frac{\rho^n}{a^2 - 1} = \frac{\big( a - \sqrt{a^2 - 1} \big)^n}{a^2 - 1} . $$
 :::
@@ -59,6 +62,9 @@ $$ \operatorname{Re} g(z) = P(x) - \frac{\rho^{-n} (a^2 - 1)}{x - a} . $$
 Let $d = \frac{\rho^n}{a^2 - 1}$ and $p = dP$. Then $f(x) - p(x) = - d \operatorname{Re} g(z)$, and $\lVert f - p \rVert \le d$.
 
 *The alternation.* For $0 \le \theta \le \pi$ let $\alpha(\theta) \in (-\frac\pi2, \frac\pi2)$ be the argument of $1 - \rho e^{-i\theta}$. It is continuous, and $\alpha(0) = \alpha(\pi) = 0$. Since $z - \rho = z (1 - \rho \bar z)$, we have $g(e^{i\theta}) = e^{i\varphi(\theta)}$ with $\varphi(\theta) = (n + 1) \theta + 2 \alpha(\theta)$. The continuous function $\varphi$ is 0 at 0 and $(n + 1)\pi$ at $\pi$. Let $\theta_k$ be the least $\theta$ with $\varphi(\theta) = k\pi$, $0 \le k \le n + 1$. By the intermediate value theorem $\theta_0 < \theta_1 < \dots < \theta_{n+1}$. At these $n + 2$ points $\operatorname{Re} g = (-1)^k$. By @thm:chba-alternation $p$ is the best polynomial, and $E_n(f) = d$.
+:::
+
+::: lean prop:chba-pole
 :::
 
 ::: example ex:chba-pole (Two functions)

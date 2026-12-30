@@ -6,7 +6,7 @@ P1, @thm:wald-identity found the mean of a sum with a random number of terms, in
 
 In this section $\xi_1, \xi_2, \ldots$ are i.i.d. and integrable, $S_n = \xi_1 + \cdots + \xi_n$, and each $\xi_n$ is $\mathcal{F}_n$-measurable and independent of $\mathcal{F}_{n-1}$.
 
-::: theorem thm:mart-wald (Wald's identities)
+::: theorem thm:mart-wald (Wald's identities) {lean="none: this library has not proved the optional stopping with the sum of the absolute steps as the bound yet"}
 Let $\tau$ be a stopping time with $\mathbb{E}[\tau] < \infty$.
 
 1. $S_\tau$ is integrable and $\mathbb{E}[S_\tau] = \mathbb{E}[\xi_1] \, \mathbb{E}[\tau]$.
@@ -29,7 +29,7 @@ Let $\tau$ be the first time the fair walk reaches $1$. If $\mathbb{E}[\tau]$ we
 
 With steps $\pm 1$, @prop:mart-gambler-ruin gives the mean time $i(N - i)$ to leave $(0, N)$. For other steps the walk jumps over the end by an unknown overshoot. Wald's second identity still gives bounds.
 
-::: proposition prop:mart-exit-time (Mean exit time)
+::: proposition prop:mart-exit-time (Mean exit time) {lean="none: the proof needs the second identity of Wald, which this library has not proved yet"}
 Let $\mathbb{E}[\xi_1] = 0$, $\operatorname{Var}(\xi_1) = \sigma^2 > 0$ and $\lvert \xi_1 \rvert \le c$. For $a, b > 0$ let $\tau = \min\{n : S_n \notin (-a, b)\}$. Then $\mathbb{E}[\tau] < \infty$ and
 $$ \frac{ab}{\sigma^2} \le \mathbb{E}[\tau] \le \frac{(a + c)(b + c)}{\sigma^2} . $$
 :::

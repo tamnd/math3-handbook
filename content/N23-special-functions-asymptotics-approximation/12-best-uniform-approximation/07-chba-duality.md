@@ -6,7 +6,7 @@ title: Duality and the mean
 
 The distance from $f$ to $V$ is a minimum over $V$. It is also a maximum over certain weights. Each approximation gives an upper bound for the distance, each list of weights gives a lower bound, and the best ones meet.
 
-::: theorem thm:chba-duality (Duality) {lean="none: Mathlib has no theorem on best uniform approximation; the proof comes with the Lean file of the volume"}
+::: theorem thm:chba-duality (Duality)
 Let $V \subseteq C(K)$ be a linear space of dimension $n \ge 1$, and let $f \in C(K)$ with $f \notin V$. Then
 $$ \operatorname{dist}(f, V) = \max \sum_{i=1}^k c_i \, f(x_i) . $$
 Here the maximum is over all choices of $k \le n + 1$ points $x_i \in K$ and real numbers $c_i$ with $\sum_i |c_i| = 1$ and $\sum_i c_i v(x_i) = 0$ for all $v \in V$.
@@ -15,6 +15,9 @@ Here the maximum is over all choices of $k \le n + 1$ points $x_i \in K$ and rea
 ::: proof
 For such points and numbers and $u \in V$ we have $\sum c_i f(x_i) = \sum c_i (f - u)(x_i) \le \lVert f - u \rVert$. So each of the sums is at most the distance. Now let $p$ be a best approximation (@prop:chba-existence) and $e = f - p$, and take the points and the numbers $\lambda_i$ of @prop:chba-certificate. With $c_i = \lambda_i \operatorname{sgn} e(x_i)$ we have $\sum |c_i| = 1$, and by @eq:chba-certificate
 $$ \sum_i c_i f(x_i) = \sum_i c_i e(x_i) = \sum_i \lambda_i |e(x_i)| = \lVert e \rVert = \operatorname{dist}(f, V) . $$
+:::
+
+::: lean thm:chba-duality
 :::
 
 In functional analysis the distance from a point to a subspace of a normed space is the largest value of a functional of norm 1 that vanishes on the subspace (@prop:hahn-distance). The theorem says that here a finite sum of at most $n + 1$ point values is enough.
@@ -31,7 +34,7 @@ For $e^x$ and $n = 2$ the points are $1$, $\frac12$, $-\frac12$, $-1$, and the b
 
 If the error may be large on a small set, one measures it with the integral of its absolute value. For $f \in L^1[-1, 1]$ let $\lVert f \rVert_1 = \int_{-1}^1 |f(x)| \, dx$. A best approximation in this norm is called a best approximation *in the mean*. The criterion has the same form as Kolmogorov's, with an integral in place of the extreme points.
 
-::: theorem thm:chba-mean (Best approximation in the mean) {lean="none: Mathlib has no criterion for best approximation in the space L1; the proof comes with the Lean file of the volume"}
+::: theorem thm:chba-mean (Best approximation in the mean)
 Let $V$ be a linear subspace of $L^1[-1, 1]$, let $f \in L^1[-1, 1]$ and $p \in V$. Then $\lVert f - p \rVert_1 \le \lVert f - u \rVert_1$ for all $u \in V$ if and only if
 $$ \Big| \int_{-1}^1 q \, \operatorname{sgn}(f - p) \, dx \Big| \le \int_{\{f = p\}} |q| \, dx \qquad \text{for all } q \in V . $$ {#eq:chba-mean}
 :::
@@ -47,9 +50,12 @@ Conversely let $p$ be best and $q \in V$. For $0 < t \le 1$ the quotient $\frac{
 $$ 0 \le \frac{\lVert e - tq \rVert_1 - \lVert e \rVert_1}{t} \to D(q) \qquad (t \to 0+) . $$
 :::
 
+::: lean thm:chba-mean
+:::
+
 If $f = p$ only on a set of measure 0, the condition is $\int q \operatorname{sgn}(f - p) \, dx = 0$ for all $q \in V$. It depends only on the places where $f - p$ changes its sign, and not on the size of $f - p$. For polynomials there is one choice of these places that works for many functions $f$ at once: the zeros of $U_{n+1}$. These are $x_k = \cos \frac{k\pi}{n + 2}$ for $1 \le k \le n + 1$, since $U_{n+1}(\cos \theta) = \frac{\sin (n+2)\theta}{\sin \theta}$.
 
-::: corollary cor:chba-canonical (Interpolation at the zeros of $U_{n+1}$) {lean="none: Mathlib has the zeros of the Chebyshev polynomials of the second kind, but no criterion for best approximation in the space L1"}
+::: corollary cor:chba-canonical (Interpolation at the zeros of $U_{n+1}$)
 Let $n \ge 0$.
 
 1. For each polynomial $q$ of degree at most $n$, $\int_{-1}^1 q \, \operatorname{sgn} U_{n+1} \, dx = 0$.
@@ -64,6 +70,9 @@ $$ \lVert f - p \rVert_1 = \Big| \int_{-1}^1 f \, \operatorname{sgn} U_{n+1} \, 
 *Part 2.* There is a sign $\sigma$ with $\operatorname{sgn}(f - p) = \sigma \operatorname{sgn} U_{n+1}$ outside a finite set. By part 1 the left side of @eq:chba-mean is 0 for all $q \in \mathcal{P}_n$. So $p$ is best. Moreover $\lVert f - p \rVert_1 = \sigma \int (f - p) \operatorname{sgn} U_{n+1} \, dx$, and by part 1 the term with $p$ is 0.
 
 *Part 3.* The function $e = f - p$ has the $n + 1$ zeros $x_k$. If it had one more zero in $(-1, 1)$, then by Rolle's theorem $e'$ would have at least $n + 1$ zeros, $e''$ at least $n$, and so on, and $e^{(n+1)} = f^{(n+1)}$ at least one. If $e$ did not change its sign at some $x_k$, then $e'(x_k) = 0$, and $e'$ would have this zero and $n$ others between the $x_k$. This gives the same contradiction.
+:::
+
+::: lean cor:chba-canonical
 :::
 
 @fig:chba-mean shows the case $n = 3$.

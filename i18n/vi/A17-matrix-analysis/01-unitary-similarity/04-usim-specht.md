@@ -26,7 +26,7 @@ Chúng tôi không chứng minh **định lý Specht**, và không chứng minh 
 
 Với $n = 2$, ba vết là đủ, và chứng minh ngắn.
 
-::: proposition prop:usim-two-by-two (Tính đồng dạng unita của các ma trận cấp 2) {lean="none: Mathlib không có dạng Schur"}
+::: proposition prop:usim-two-by-two (Tính đồng dạng unita của các ma trận cỡ 2) {lean="none: Mathlib không có dạng Schur"}
 Hai ma trận $A, B \in M_2$ đồng dạng unita khi và chỉ khi
 $$ \operatorname{tr} A = \operatorname{tr} B, \qquad \operatorname{tr} A^2 = \operatorname{tr} B^2, \qquad \operatorname{tr} A^*A = \operatorname{tr} B^*B . $$
 :::
@@ -39,7 +39,7 @@ $$ U^*AU = \begin{pmatrix} \lambda_1 & a \\ 0 & \lambda_2 \end{pmatrix}, \qquad 
 Một ma trận unita chéo $\operatorname{diag}(1, e^{i\varphi})$ nhân phần tử ở góc với $e^{i\varphi}$, nên ta có thể lấy $a \ge 0$ và $b \ge 0$. Bây giờ @eq:usim-departure cho $a^2 = \operatorname{tr} A^*A - |\lambda_1|^2 - |\lambda_2|^2 = b^2$. Vậy $a = b$, và $A$ và $B$ đồng dạng unita với cùng một ma trận.
 :::
 
-::: corollary cor:usim-transpose (Một ma trận cấp 2 và chuyển vị của nó) {lean="none: Mathlib không có dạng Schur"}
+::: corollary cor:usim-transpose (Một ma trận cỡ 2 và chuyển vị của nó) {lean="none: Mathlib không có dạng Schur"}
 Mọi $A \in M_2$ đều đồng dạng unita với chuyển vị $A^{\mathsf T}$ của nó.
 :::
 

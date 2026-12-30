@@ -1,7 +1,7 @@
 ---
 title: "Trung bình Cesàro mọi cấp"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/03-smby-cesaro-order.md
-source_hash: "316b22cb"
+source_hash: "fe0b0a66"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,13 @@ $$ \sum_{j=0}^{n} A_{n-j}^{a} A_j^{b} = A_n^{a + b + 1} , \qquad a, b \in \mathb
 Để biết độ lớn của các số này, ta dùng giới hạn Gauss @eq:gz-gauss tại $z = k + 1$. Giới hạn này cho
 $$ A_n^k \sim \frac{n^k}{\Gamma(k + 1)} , \qquad n \to \infty , \quad k \ne -1, -2, \dots $$ {#eq:smby-binomial-size}
 
-::: definition def:smby-cesaro-order (Trung bình Cesàro cấp k) {lean="none: Mathlib chỉ có trung bình Cesàro cấp 1"}
+::: definition def:smby-cesaro-order (Trung bình Cesàro cấp k)
 Cho $k > -1$ là một số thực. **Trung bình Cesàro cấp $k$** của chuỗi $\sum a_n$ là
 $$ \sigma_n^k = \frac{1}{A_n^k} \sum_{j=0}^{n} A_{n-j}^k a_j . $$ {#eq:smby-cesaro-order}
 Chuỗi này *khả tổng $(C, k)$* với tổng $s$ nếu $\sigma_n^k \to s$ khi $n \to \infty$.
+:::
+
+::: lean def:smby-cesaro-order
 :::
 
 Chỉ số $k$ trong $\sigma_n^k$ là cấp chứ không phải một số mũ. Ta viết $S_n^k = \sum_{j \le n} A_{n-j}^k a_j$ cho tử số, nên $S_n^0 = s_n$ là tổng riêng. Hàm sinh cho thấy các tử số này thay đổi ra sao. Nếu $\sum a_n x^n$ hội tụ với $|x|$ nhỏ thì
@@ -43,7 +46,7 @@ Các trung bình $\sigma_n^k$ của $1 - 2 + 3 - 4 + \cdots$ với $0 \le n \le 
 
 ## Cấp lớn hơn lấy được tổng của nhiều chuỗi hơn
 
-::: theorem thm:smby-cesaro-inclusion (Sự bao hàm giữa các cấp) {lean="none: Mathlib chỉ có trung bình Cesàro cấp 1"}
+::: theorem thm:smby-cesaro-inclusion (Sự bao hàm giữa các cấp)
 Cho $-1 < k < l$. Nếu một chuỗi khả tổng $(C, k)$ với tổng $s$ thì chuỗi đó khả tổng $(C, l)$ với tổng $s$.
 :::
 
@@ -55,13 +58,16 @@ $$ c_{nj} \sim A_j^k \, \frac{\Gamma(l + 1)}{\Gamma(l - k)} \cdot \frac{(n - j)^
 và biểu thức này có cỡ $n^{-k-1}$. Nó tiến tới 0 vì $k > -1$, kể cả khi $l < 1$ hoặc $k < 0$. Vậy ma trận là chính quy, và $\sigma_n^l \to s$.
 :::
 
+::: lean thm:smby-cesaro-inclusion
+:::
+
 Với $k = 0$, định lý nói rằng $(C, l)$ là chính quy với mỗi $l > 0$. Với $-1 < k < 0$, sự bao hàm có chiều ngược lại: một chuỗi khả tổng $(C, k)$ thì hội tụ, nhưng không phải chuỗi hội tụ nào cũng khả tổng $(C, k)$. Thật vậy, trọng số của $s_n$ trong @eq:smby-cesaro-partial là $\frac{1}{A_n^k}$. Trọng số này tiến tới vô cùng, vì $A_n^k \to 0$ với $k < 0$. Vậy điều kiện 1 của @thm:smby-silverman-toeplitz không đúng.
 
 ## Trung bình Cesàro và giới hạn Abel
 
 N8 chỉ ra rằng các trung bình Cesàro thông thường và các trung bình Abel cho cùng một tổng (@prop:fejr-cesaro-abel). Điều tương tự đúng với mỗi cấp.
 
-::: theorem thm:smby-cesaro-abel (Khả tổng Cesàro cấp bất kỳ thì khả tổng Abel) {lean="none: Mathlib chỉ có trung bình Cesàro cấp 1"}
+::: theorem thm:smby-cesaro-abel (Khả tổng Cesàro cấp bất kỳ thì khả tổng Abel)
 Cho $k > -1$, và cho $\sum a_n$ khả tổng $(C, k)$ với tổng $s$. Khi đó $\sum a_n x^n$ hội tụ tuyệt đối với $|x| < 1$, và tổng của nó tiến tới $s$ khi $x \to 1-$.
 :::
 
@@ -74,9 +80,12 @@ $$ \sum_{n=0}^{\infty} a_n x^n - s = \sum_{n=0}^{\infty} w_n(x) (\sigma_n^k - s)
 Các trọng số $w_n(x)$ đều dương và có tổng bằng 1. Với $n$ cố định, chúng tiến tới 0 khi $x \to 1-$, vì $k + 1 > 0$. Với mỗi dãy $x_m \to 1$ trong $(0, 1)$, ma trận $(w_n(x_m))_{m, n}$ thỏa mãn các điều kiện 1 và 2 của @thm:smby-silverman-toeplitz, và $\sigma_n^k - s$ là một dãy hội tụ về 0. Vậy tổng này tiến tới 0.
 :::
 
+::: lean thm:smby-cesaro-abel
+:::
+
 Như vậy phương pháp Abel mạnh hơn tất cả các phương pháp $(C, k)$ gộp lại. Nó thực sự mạnh hơn: @exr:smby-abel-not-cesaro có một chuỗi có tổng Abel nhưng không khả tổng $(C, k)$ với bất kỳ giá trị $k$ nào. Kết quả tiếp theo cho một cách kiểm tra nhanh những khẳng định như vậy.
 
-::: proposition prop:smby-cesaro-growth (Độ lớn của các số hạng) {lean="none: Mathlib chỉ có trung bình Cesàro cấp 1"}
+::: proposition prop:smby-cesaro-growth (Độ lớn của các số hạng)
 Cho $k \ge 0$ là một số nguyên. Nếu $\sum a_n$ khả tổng $(C, k)$ thì $a_n = o(n^k)$ khi $n \to \infty$.
 :::
 
@@ -84,6 +93,9 @@ Cho $k \ge 0$ là một số nguyên. Nếu $\sum a_n$ khả tổng $(C, k)$ th�
 Gọi $s$ là tổng, và viết $S_n^k = A_n^k (s + \varepsilon_n)$ với $\varepsilon_n \to 0$. Trong chứng minh trước, ta đã thấy rằng $a_n = \sum_{j=0}^{n} A_j^{-k-2} S_{n-j}^k$. Ở đây $A_j^{-k-2} = (-1)^j \binom{k+1}{j}$, và số này bằng 0 với $j > k + 1$. Vậy với $n \ge k + 1$
 $$ a_n = s \sum_{j=0}^{k+1} (-1)^j \binom{k + 1}{j} A_{n-j}^k + \sum_{j=0}^{k+1} (-1)^j \binom{k + 1}{j} A_{n-j}^k \, \varepsilon_{n-j} . $$
 Tổng thứ nhất là $\sum_j A_j^{-k-2} A_{n-j}^k = A_n^{-1} = 0$ theo @eq:smby-convolution. Tổng thứ hai có $k + 2$ số hạng. Mỗi số hạng là một hằng số nhân với $A_{n-j}^k \, \varepsilon_{n-j}$, và $A_{n-j}^k \le A_n^k = O(n^k)$. Vậy mỗi số hạng là $o(n^k)$.
+:::
+
+::: lean prop:smby-cesaro-growth
 :::
 
 Với $k = 0$, đây là sự kiện quen thuộc rằng các số hạng của một chuỗi hội tụ tiến tới 0. Với $k = 1$, mệnh đề cho một chứng minh mới rằng $\sum (-1)^n (n + 1)$ không khả tổng $(C, 1)$, vì $n + 1$ không phải là $o(n)$. Tổng quát, $\sum (-1)^n (n + 1)^m$ với số nguyên $m \ge 0$ không khả tổng $(C, m)$.

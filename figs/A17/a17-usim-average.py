@@ -31,6 +31,6 @@ def fig(cv):
     cv.segment((um.real, um.imag), (up.real, up.imag), color="ink", width=style.VECTOR)
     cv.right_angle((a.real, a.imag), (0, 0), (up.real, up.imag))
     cv.point((0, 0), r"0", pos="below left", r=1.6)
-    cv.point((a.real, a.imag), r"a", pos="below right", r=1.8)
+    cv.point((a.real, a.imag), r"a", pos=-16, r=1.8, gap=5)
     cv.point((up.real, up.imag), r"u_+", pos="above left", r=1.8)
     cv.point((um.real, um.imag), r"u_-", pos="below right", r=1.8)

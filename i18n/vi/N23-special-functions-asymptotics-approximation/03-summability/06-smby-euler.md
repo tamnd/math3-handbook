@@ -1,24 +1,27 @@
 ---
 title: "Phương pháp Euler như một công cụ tăng tốc"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/06-smby-euler.md
-source_hash: "f8cf96b9"
+source_hash: "dd99b79d"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Trung bình với trọng số nhị thức
 
-::: definition def:smby-euler (Các trung bình Euler) {lean="none: Mathlib không có phép lấy tổng Euler"}
+::: definition def:smby-euler (Các trung bình Euler)
 Cho $q > 0$ là một số thực. Các trung bình $(E, q)$ của chuỗi $\sum a_n$ có các tổng riêng $s_n$ là
 $$ t_n = \frac{1}{(1 + q)^n} \sum_{k=0}^{n} \binom nk q^{n-k} s_k . $$ {#eq:smby-euler-means}
 Nếu $t_n \to s$ thì chuỗi *khả tổng $(E, q)$*, và $s$ là **tổng Euler** của nó.
+:::
+
+::: lean def:smby-euler
 :::
 
 Tên gọi này còn có một cách dùng thứ hai không liên quan gì đến cách dùng ở đây: lý thuyết số gọi các chuỗi như $\sum_n \frac{1}{n^2} (1 + \frac12 + \dots + \frac1n)$ là các tổng Euler.
 
 Các trung bình này là chính quy với mỗi $q > 0$. Các trọng số đều $\ge 0$, và tổng của chúng là $(1 + q)^{-n} (1 + q)^n = 1$. Trong cột $k$, trọng số không vượt quá $n^k q^{-k} \big( \frac{q}{1 + q} \big)^n$, và biểu thức này tiến tới 0. Vậy ta áp dụng được @thm:smby-silverman-toeplitz. Các trọng số là các trọng số của phân phối nhị thức với $n$ phép thử và xác suất $\frac{1}{1 + q}$. Phần lớn trọng số nằm gần $k = \frac{n}{1 + q}$, nên khi $q$ lớn, trung bình chủ yếu dựa vào các tổng riêng ở đầu dãy.
 
-::: proposition prop:smby-euler-geometric (Các trung bình Euler của chuỗi hình học) {lean="none: Mathlib không có phép lấy tổng Euler"}
+::: proposition prop:smby-euler-geometric (Các trung bình Euler của chuỗi hình học)
 Cho $q > 0$. Chuỗi $\sum_{n \ge 0} z^n$ khả tổng $(E, q)$ khi và chỉ khi $|z + q| < 1 + q$, và khi đó tổng của nó là $\frac{1}{1 - z}$.
 :::
 
@@ -28,6 +31,9 @@ $$ t_n = \frac{1}{1 - z} \Big( 1 - z \Big( \frac{z + q}{1 + q} \Big)^n \Big) . $
 Đặt $r = \frac{z + q}{1 + q}$. Nếu $|r| < 1$ thì $t_n \to \frac{1}{1 - z}$. Nếu $|r| \ge 1$ thì $z \ne 0$, và $r \ne 1$ vì $z \ne 1$. Vậy $r^n$ không có giới hạn, nên $t_n$ cũng không có giới hạn.
 
 Điểm $z = 1$ nằm trên biên của đĩa $|z + q| < 1 + q$. Tại điểm này, $s_k = k + 1$ và $t_n = 1 + \frac{n}{1 + q} \to \infty$.
+:::
+
+::: lean prop:smby-euler-geometric
 :::
 
 Đĩa này có tâm $-q$, và biên của nó đi qua 1. Khi $q \to 0$, ta được đĩa đơn vị, và khi $q$ tăng, các đĩa lớn dần. Ta có $|z + q| < 1 + q$ khi và chỉ khi $|z|^2 - 1 < 2q \, (1 - \operatorname{Re} z)$. Vậy mỗi $z$ với $\operatorname{Re} z < 1$ thuộc đĩa này với mọi $q$ đủ lớn, và hợp của các đĩa là nửa mặt phẳng của Borel. Thật ra, mỗi chuỗi khả tổng $(E, q)$ đều khả tổng Borel với cùng tổng (@exr:smby-euler-borel).
@@ -56,7 +62,7 @@ Bây giờ cho $q = 1$ và $c_k = (-1)^k a_k$. Biến đổi Euler có các số
 $$ \delta_m = \sum_{k=0}^{m} (-1)^k \binom mk a_k . $$ {#eq:smby-differences}
 Vậy $\delta_0 = a_0$, $\delta_1 = a_0 - a_1$ và $\delta_2 = a_0 - 2 a_1 + a_2$. Với một dãy giảm chậm như $a_k = \frac{1}{k + 1}$, các số này nhỏ, và các thừa số $2^{-m-1}$ còn làm cho các số hạng nhỏ hơn nữa. Định lý tiếp theo biến nhận xét này thành một cận. Định lý dành cho các dãy có dạng $a_k = \int_0^1 x^k w(x) \, dx$ với $w \ge 0$. Với $\frac{1}{k + 1}$ ta lấy $w = 1$, và với $\frac{1}{2k + 1}$ ta lấy $w(x) = \frac{1}{2 \sqrt x}$.
 
-::: theorem thm:smby-euler-acceleration (Biến đổi Euler của một chuỗi đan dấu) {lean="none: Mathlib không có biến đổi Euler của một chuỗi"}
+::: theorem thm:smby-euler-acceleration (Biến đổi Euler của một chuỗi đan dấu)
 Cho $w \ge 0$ khả tích trên $(0, 1)$, và cho $a_k = \int_0^1 x^k w(x) \, dx$ với $k \ge 0$. Khi đó $\sum (-1)^k a_k$ hội tụ. Với tổng $s$ của chuỗi này và $E_n = \sum_{m=0}^{n-1} 2^{-m-1} \delta_m$,
 $$ 0 \le s - E_n \le \frac{a_0}{2^n} , \qquad n \ge 0 . $$ {#eq:smby-euler-bound}
 Số $E_n$ chỉ dùng $a_0, \dots, a_{n-1}$.
@@ -72,6 +78,9 @@ $$ E_n = \int_0^1 w(x) \sum_{m=0}^{n-1} \frac{(1 - x)^m}{2^{m+1}} \, dx = \int_0
 Do đó
 $$ s - E_n = \int_0^1 \frac{w(x)}{1 + x} \Big( \frac{1 - x}{2} \Big)^n \, dx . $$ {#eq:smby-euler-error}
 Với $0 < x < 1$, thừa số đứng cùng $w(x)$ nằm giữa 0 và $2^{-n}$. Từ đó có @eq:smby-euler-bound.
+:::
+
+::: lean thm:smby-euler-acceleration
 :::
 
 ::: example ex:smby-ln2 (Các số ln 2 và π/4 từ mười một số hạng)

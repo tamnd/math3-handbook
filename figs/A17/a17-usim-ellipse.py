@@ -54,8 +54,11 @@ def fig(cv):
             zero="")
     cv.path([(z.real, z.imag) for z in bd], closed=True, color=None, fill=tint("accent", 0.85), layer=FILL)
     cv.path([(z.real, z.imag) for z in bd], closed=True, color="accent", width=style.CURVE)
-    cv.scatter([(z.real, z.imag) for z in vals], color="muted", r=0.6)
+    # A dot under one of the two labels is not drawn.
+    free = [z for z in vals if not (0.98 < z.real < 1.4 and abs(z.imag - 1) < 0.2)
+            and not (1.6 < z.real < 2.02 and abs(z.imag + 1) < 0.2)]
+    cv.scatter([(z.real, z.imag) for z in free], color="muted", r=0.6)
     for p, q in (ends_major, ends_minor):
         cv.segment((p.real, p.imag), (q.real, q.imag), color="ink", width=style.CTRL, dash="dashed")
-    cv.point((l1.real, l1.imag), r"\lambda_1", pos="above right", r=1.8)
-    cv.point((l2.real, l2.imag), r"\lambda_2", pos="below left", r=1.8)
+    cv.point((l1.real, l1.imag), r"\lambda_1", pos="right", r=1.8, gap=5)
+    cv.point((l2.real, l2.imag), r"\lambda_2", pos="left", r=1.8, gap=5)

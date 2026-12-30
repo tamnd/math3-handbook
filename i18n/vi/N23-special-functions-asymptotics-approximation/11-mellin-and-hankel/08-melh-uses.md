@@ -1,7 +1,7 @@
 ---
 title: "Đĩa và lớp điện môi"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/08-melh-uses.md
-source_hash: "5fad6d7d"
+source_hash: "dbabb270"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các bài toán có đối xứng quanh trục $z$ dẫn đến các tích phân theo $k > 0$ của $e^{-k|z|} J_0(kr)$. Ở đây $r$ là khoảng cách đến trục. Tích phân đơn giản nhất có dạng đóng.
 
-::: proposition prop:melh-lipschitz (Tích phân Lipschitz) {lean="none: Mathlib không có tích phân nào của các hàm Bessel"}
+::: proposition prop:melh-lipschitz (Tích phân Lipschitz)
 Cho $\operatorname{Re} a > 0$, và cho $b$ thực. Với căn bậc hai chính
 $$ \int_0^\infty e^{-ax} J_0(bx) \, dx = \frac{1}{\sqrt{a^2 + b^2}} , $$ {#eq:melh-lipschitz}
 và tích phân hội tụ tuyệt đối.
@@ -18,6 +18,9 @@ và tích phân hội tụ tuyệt đối.
 
 ::: proof
 Tích phân hội tụ tuyệt đối, vì $|J_0| \le 1$ (@ex:lopc-bessel). Với $b = 0$, cả hai vế là $\frac1a$. Vì $J_0$ là hàm chẵn, ta có thể lấy $b > 0$. Với $t = bx$, tích phân là $\frac1b (\mathcal{L}J_0)(\frac ab)$. Theo @eq:lopc-bessel, số này là $\frac1b \big( \frac{a^2}{b^2} + 1 \big)^{-1/2}$. Thừa số $b$ dương, nên có thể đưa vào dưới dấu căn bậc hai chính.
+:::
+
+::: lean prop:melh-lipschitz
 :::
 
 Với $a = 1$ và $b = 2$, giá trị là $\frac{1}{\sqrt5} = 0.4472135955$. Theo ngôn ngữ của @sec:melh-hankel, hàm $\frac{e^{-ax}}{x}$ có biến đổi Hankel cấp 0 là $\frac{1}{\sqrt{a^2 + y^2}}$.
@@ -34,7 +37,7 @@ Vì $-1 < A(k) \le 0$, tích phân hội tụ tuyệt đối với $z > 0$, $z \
 
 ## Một bài toán với điều kiện hỗn hợp
 
-::: proposition prop:melh-disc (Tích phân cho một đĩa) {lean="none: Mathlib không có tích phân nào của các hàm Bessel"}
+::: proposition prop:melh-disc (Tích phân cho một đĩa)
 Cho $r \ge 0$. Hiểu theo nghĩa tích phân suy rộng, ta có
 $$ \int_0^\infty \frac{\sin x}{x} \, J_0(rx) \, dx = \begin{cases} \dfrac\pi2 , & 0 \le r \le 1 , \\[1ex] \arcsin \dfrac1r , & r > 1 . \end{cases} $$ {#eq:melh-disc}
 Với $r > 0$, tích phân hội tụ tuyệt đối.
@@ -51,6 +54,9 @@ $$ I_a = \int_0^1 \operatorname{Re} \frac{1}{\sqrt{(a - it)^2 + r^2}} \, dt . $$
 *Giới hạn.* Ta có $(a - it)^2 + r^2 = r^2 - t^2 + a^2 - 2iat$. Cho $a \to 0+$. Với $t < r$, căn tiến tới $\sqrt{r^2 - t^2} > 0$. Với $t > r$, căn tiến tới $-i \sqrt{t^2 - r^2}$, và phần thực của nghịch đảo tiến tới 0. Hơn nữa
 $$ \big| (a - it)^2 + r^2 \big| = \big| a - i(t - r) \big| \cdot \big| a - i(t + r) \big| \ge r \, |t - r| , $$
 nên hàm dưới dấu tích phân không vượt quá $\big( r |t - r| \big)^{-1/2}$ về môđun, và hàm chặn này khả tích trên $(0, 1)$ và không phụ thuộc $a$. Theo định lý hội tụ bị trội, $I_a \to \int_0^{\min(1, r)} \frac{dt}{\sqrt{r^2 - t^2}} = \arcsin \frac{\min(1, r)}{r}$.
+:::
+
+::: lean prop:melh-disc
 :::
 
 @fig:melh-disc cho thấy hàm này của $r$.

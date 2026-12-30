@@ -1,0 +1,7 @@
+# The labels of figs/D13/d13-har-cuts.py in Vietnamese.
+'$\text{case } 1$': '$\text{trường hợp } 1$'
+'$\text{case } 2$': '$\text{trường hợp } 2$'
+'$\text{case } 3$': '$\text{trường hợp } 3$'
+'$\text{case } 4$': '$\text{trường hợp } 4$'
+alt:
+  d13-har-cuts: "Hai hàng, mỗi hàng bốn ô. Hàng trên: ba đường thẳng a, b, c ở bốn vị trí. Trường hợp 1: đường thẳng a nằm ngang, b và c cắt nó và cắt nhau, có ba giao điểm. Trường hợp 2: ba đường thẳng đi qua một điểm. Trường hợp 3: a và b nằm ngang và song song, còn c cắt cả hai. Trường hợp 4: ba đường thẳng song song. Hàng dưới: trong mỗi trường hợp có mặt phẳng R^2 ở dưới cùng, các đường thẳng a, b, c ở bên trên, mỗi đường thẳng được nối với mặt phẳng, và trên cùng là các giao điểm, mỗi điểm được nối với các đường thẳng đi qua nó: ab, ac, bc trong trường hợp 1; abc trong trường hợp 2, nối với cả ba đường thẳng; ac và bc trong trường hợp 3; không có điểm nào trong trường hợp 4."
