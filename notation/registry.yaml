@@ -25201,3 +25201,7 @@ symbols:
     meaning: "the leading principal minor of order k of the matrix of coefficients H(p), as Delta_k(p)"
     concept: routh-hurwitz-criterion
     volume: C24
+    local:
+      - scope: A4/09-pid-modules
+        meaning: 'the determinantal divisor Delta_k(A), a gcd of the k by k minors of a matrix A over a principal ideal domain'
+        concept: smith-normal-form
