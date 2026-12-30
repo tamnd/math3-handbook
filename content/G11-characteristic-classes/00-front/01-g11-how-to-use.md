@@ -100,7 +100,7 @@ Some bundles and manifolds come back in many chapters. Test each new theorem on 
 
 ## Notation
 
-The letters $B$, $X$ and $Y$ are spaces, and $M$, $N$ and $W$ are manifolds. $E$, $F$ and $V$ are vector bundles, and $E_b$ is the fibre at the point $b$. The trivial bundle of rank $k$ is $\varepsilon^k$. The word "base" has a fixed meaning, which Section 1.9 gives. All manifolds and all CW complexes with countably many cells are bases, so you can think of these.
+The letters $B$, $X$ and $Y$ are spaces, and $M$, $N$ and $W$ are manifolds. $E$, $F$ and $V$ are vector bundles, and $E_b$ is the fibre at the point $b$. The trivial bundle of rank $k$ is $\varepsilon^k$. The word "base" has a fixed meaning, which Section 1.2 gives. All manifolds and all CW complexes are bases, so you can think of these.
 
 $\operatorname{Gr}_k(\mathbb{R}^N)$ is the space of the $k$-planes in $\mathbb{R}^N$, and $\operatorname{Gr}_k$ is the union of these spaces over all $N$. The planes with an orientation form $\widetilde{\operatorname{Gr}}_k$. The tautological bundle is $\gamma_k$, or $\gamma$ for lines.
 

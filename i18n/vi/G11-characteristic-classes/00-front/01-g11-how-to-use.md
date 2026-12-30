@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G11-characteristic-classes/00-front/01-g11-how-to-use.md
-source_hash: "4a07de7c"
+source_hash: "a18aeb6f"
 translator: agent
 reviewed_by: ""
 ---
@@ -104,7 +104,7 @@ Một số phân thớ và đa tạp trở lại trong nhiều chương. Hãy th
 
 ## Ký hiệu
 
-Các chữ $B$, $X$ và $Y$ chỉ các không gian, và $M$, $N$ và $W$ là các đa tạp. $E$, $F$ và $V$ là các phân thớ vectơ, và $E_b$ là thớ tại điểm $b$. Phân thớ tầm thường hạng $k$ là $\varepsilon^k$. Cụm từ “đáy tốt” có một nghĩa cố định, cho ở Mục 1.9. Mọi đa tạp và mọi phức CW có đếm được ô đều là đáy tốt, nên bạn có thể nghĩ tới chúng.
+Các chữ $B$, $X$ và $Y$ chỉ các không gian, và $M$, $N$ và $W$ là các đa tạp. $E$, $F$ và $V$ là các phân thớ vectơ, và $E_b$ là thớ tại điểm $b$. Phân thớ tầm thường hạng $k$ là $\varepsilon^k$. Cụm từ “đáy tốt” có một nghĩa cố định, cho ở Mục 1.2. Mọi đa tạp và mọi phức CW đều là đáy tốt, nên bạn có thể nghĩ tới chúng.
 
 $\operatorname{Gr}_k(\mathbb{R}^N)$ là không gian các mặt phẳng $k$ chiều trong $\mathbb{R}^N$, và $\operatorname{Gr}_k$ là hợp của các không gian này theo mọi $N$. Các mặt phẳng có định hướng tạo thành $\widetilde{\operatorname{Gr}}_k$. Phân thớ tự nhiên là $\gamma_k$, hoặc $\gamma$ với các đường thẳng.
 
