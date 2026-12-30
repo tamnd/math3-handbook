@@ -1,0 +1,13 @@
+key: allamigeonbenchimolgaubertjoswig2018
+type: article
+authors: [Xavier Allamigeon, Pascal Benchimol, Stéphane Gaubert, Michael Joswig]
+title: Log-barrier interior point methods are not strongly polynomial
+journal: SIAM Journal on Applied Algebra and Geometry
+volume: 2
+number: 1
+year: 2018
+pages: 140-178
+doi: 10.1137/17M1142132
+url: https://arxiv.org/abs/1708.01544
+open: true
+note: Gives linear programs with 3r+1 inequalities in dimension 2r on which every path-following method with the logarithmic barrier needs at least 2^(r-1) iterations, through the tropical limit of the central path.

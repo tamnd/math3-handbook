@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-mdm-interval.py in Vietnamese.
+alt:
+  d13-mdm-interval: "Một biểu đồ Hasse có bốn hàng. Hàng dưới cùng: tập rỗng. Hàng thứ hai: sáu cạnh 12, 13, 23, 14, 24, 34. Hàng thứ ba: bảy phẳng 123, 12|34, 124, 14|23, 134, 13|24, 234. Hàng trên cùng: E. Các đường thẳng nối mỗi phẳng với các phẳng phủ nó. Các phẳng 14, 124, 14|23, 134 và E cùng các đường thẳng giữa chúng được vẽ đậm."

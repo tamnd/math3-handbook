@@ -6,7 +6,7 @@ title: Inverse theorems
 
 Now we know $E_n^*(f)$ and ask about $f$. The idea is to write $f$ as a sum of differences of best approximations. The degrees $2^k$ are the right choice. Then a block has a degree at most $2^k$, and Bernstein's inequality costs only a factor $2^k$ for its derivative.
 
-::: lemma lem:jkbn-blocks (Sums of blocks) {lean="none: Mathlib has no such lemma; it comes with the Lean file of the volume"}
+::: lemma lem:jkbn-blocks (Sums of blocks)
 Let $0 < \alpha \le 1$ and $A \ge 0$. For $k \ge 0$ let $P_k$ be a trigonometric polynomial of degree at most $2^k$ with $\lVert P_k \rVert \le A \, 2^{-k\alpha}$. Then $g = \sum_{k \ge 0} P_k$ is continuous. If $\alpha < 1$, there is a $C$ that depends only on $\alpha$ with $\omega(g, h) \le C A h^\alpha$ for $0 < h \le 1$. If $\alpha = 1$, then $\omega_2(g, h) \le 10 A h$ for $h > 0$.
 :::
 
@@ -22,13 +22,19 @@ $$ \omega_2(g, h) \le A h^2 \sum_{k=0}^m 2^k + 4A \sum_{k > m} 2^{-k} \le 2^{m+1
 For $h > 1$ we have $\omega_2(g, h) \le 4 \lVert g \rVert \le 8A$.
 :::
 
+::: lean lem:jkbn-blocks
+:::
+
 ## The two theorems together
 
-::: theorem thm:jkbn-inverse (Bernstein, Zygmund) {lean="none: Mathlib has no inverse theorem of approximation; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-inverse (Bernstein, Zygmund)
 Let $f$ be continuous of period $2\pi$.
 
 1. Let $0 < \alpha < 1$. Then $E_n^*(f) = O(n^{-\alpha})$ for $n \to \infty$ if and only if $f$ is Hölder continuous with the exponent $\alpha$.
 2. $E_n^*(f) = O(n^{-1})$ for $n \to \infty$ if and only if $f$ is in the Zygmund class.
+:::
+
+::: lean thm:jkbn-inverse
 :::
 
 The part that goes from the rate to the function is the **inverse theorem of approximation**.
@@ -53,7 +59,7 @@ Let $f(t) = \sum 2^{-k} \cos 2^k t$ as in @ex:jkbn-lacunary, and let $2^m$ be th
 
 ## Higher derivatives
 
-::: corollary cor:jkbn-inverse-smooth (Rates with derivatives) {lean="none: Mathlib has no inverse theorem of approximation; the proof comes with the Lean file of the volume"}
+::: corollary cor:jkbn-inverse-smooth (Rates with derivatives)
 Let $f$ be continuous of period $2\pi$, let $r \ge 1$ be an integer and $0 < \alpha \le 1$. Then $E_n^*(f) = O(n^{-r-\alpha})$ for $n \to \infty$ if and only if $f$ has a continuous derivative $f^{(r)}$ that is Hölder continuous with the exponent $\alpha$ (for $\alpha < 1$) or in the Zygmund class (for $\alpha = 1$).
 :::
 
@@ -61,6 +67,9 @@ Let $f$ be continuous of period $2\pi$, let $r \ge 1$ be an integer and $0 < \al
 *From $f$ to the rate.* If $f^{(r)}$ is continuous, then $r$ steps with @eq:jkbn-favard-step give $E_n^*(f) \le (\frac{\pi}{2(n+1)})^r E_n^*(f^{(r)})$. The last factor is $O(n^{-\alpha})$ by @thm:jkbn-inverse.
 
 *From the rate to $f$.* We take the blocks of the last proof. Now $\lVert P_k \rVert \le A \, 2^{-k(r + \alpha)}$ for some $A$. By Bernstein's inequality $\lVert P_k^{(j)} \rVert \le 2^{kj} \lVert P_k \rVert \le A \, 2^{-k(r - j + \alpha)}$ for $0 \le j \le r$. So the series $\sum_k P_k^{(j)}$ converge uniformly for all $j \le r$. By @thm:uniform-limit-derivative, used $r$ times, $f^{(r)}$ exists and is $\sum_k P_k^{(r)}$. The blocks $P_k^{(r)}$ satisfy the condition of @lem:jkbn-blocks with $\alpha$.
+:::
+
+::: lean cor:jkbn-inverse-smooth
 :::
 
 So for periodic functions the rate and the smoothness are the same information. In particular $f$ has derivatives of all orders if and only if $n^s E_n^*(f) \to 0$ for each $s$.

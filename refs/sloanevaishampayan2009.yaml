@@ -1,0 +1,13 @@
+key: sloanevaishampayan2009
+type: article
+authors: [N. J. A. Sloane, Vinay A. Vaishampayan]
+title: "Generalizations of Schöbi's Tetrahedral Dissection"
+journal: Discrete & Computational Geometry
+volume: 41
+number: 2
+year: 2009
+pages: 232-248
+doi: 10.1007/s00454-008-9086-6
+arxiv: "0710.3857"
+open: true
+note: Theorem 2 cuts a Hill simplex into pieces that form a prism. For n = 3 these are the three pieces of Schöbi.

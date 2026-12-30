@@ -1,7 +1,7 @@
 ---
 title: "Những lớp nào có tiên đề"
 source: content/F8-model-theory/03-ultraproducts/05-ulpr-classes.md
-source_hash: "9d1c3fe7"
+source_hash: "1112e852"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Một lớp $\mathcal{C}$ các $\mathcal{L}$-cấu trúc là *đóng đối vớ
 
 ::: theorem thm:ulpr-elementary-class (Các lớp có tiên đề)
 Một lớp $\mathcal{C}$ các $\mathcal{L}$-cấu trúc là tiên đề hóa được khi và chỉ khi $\mathcal{C}$ đóng đối với siêu tích và đóng đối với quan hệ tương đương sơ cấp.
+:::
+
+::: lean thm:ulpr-elementary-class
 :::
 
 Chứng minh dùng lần lượt hai phép toán, như ở @fig:ulpr-classes.
@@ -42,6 +45,9 @@ Cho $\mathcal{C}$ là một lớp các $\mathcal{L}$-cấu trúc, và gọi $\ma
 Nếu $\mathcal{C}$ là lớp các mô hình của $\sigma$, thì $\mathcal{C}'$ là lớp các mô hình của $\neg \sigma$, và định lý áp dụng được cho cả hai lớp.
 
 Ngược lại, theo định lý, $\mathcal{C}$ là lớp các mô hình của một tập câu $T$, và $\mathcal{C}'$ là lớp các mô hình của một tập câu $T'$. Không cấu trúc nào là mô hình của $T \cup T'$. Theo tính compact, có một tập hữu hạn $T_0 \subseteq T$ sao cho $T_0 \cup T'$ không có mô hình. Gọi $\sigma$ là hội của $T_0$, hoặc là $\forall x \, (x = x)$ nếu $T_0$ rỗng. Mỗi phần tử của $\mathcal{C}$ là một mô hình của $\sigma$. Một mô hình của $\sigma$ không phải là mô hình của $T'$, nên mô hình ấy không thuộc $\mathcal{C}'$, và do đó thuộc $\mathcal{C}$.
+:::
+
+::: lean cor:ulpr-finite-axioms
 :::
 
 Chẳng hạn, lớp mọi tập vô hạn có các tiên đề $\lambda_n$ của @prop:fol-at-least-n, và không có danh sách tiên đề hữu hạn nào. Phần bù của lớp này, tức là các tập hữu hạn, không đóng đối với siêu tích, theo @thm:ulpr-size-countable.

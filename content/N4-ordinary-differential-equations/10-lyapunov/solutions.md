@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:lyap-linear
-1. For a diagonal $A$ the equation reads $2 a_i p_{ij}$ on the diagonal and $(a_i + a_j) p_{ij}$ off it. So $P = \operatorname{diag}(\frac12, \frac16)$.
+1. For a diagonal $A$ with the entries $a_i$, the left side of the equation has the entries $2 a_i p_{ii}$ on the diagonal and $(a_i + a_j) p_{ij}$ off it. So $P = \operatorname{diag}(\frac12, \frac16)$.
 2. The eigenvalues of $A$ are $a$ and $-1$. By @thm:lyap-equation a positive definite solution exists exactly when $a < 0$. For $a = 1$ the equation has no solution at all, since $a + (-1) = 0$ (@exr:lyap-sylvester).
 3. Transpose the equation: $P^{\mathsf T}$ solves $A^{\mathsf T} P^{\mathsf T} + P^{\mathsf T} A = -Q^{\mathsf T} = -Q$. If the solution is unique, then $P^{\mathsf T} = P$.
 :::

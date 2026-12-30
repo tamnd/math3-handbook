@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-eftp-opening.py in Vietnamese.
+'$\text{tag}$': '$\text{nhãn}$'
+'$\text{check}$': '$\text{kiểm tra}$'
+alt:
+  f10-eftp-opening: "Ở trên cùng là câu: với mỗi n có m sao cho n = 2m hoặc n = 2m + 1. Bên dưới là một bảng có tám cột, cho n = 0 đến 7. Hàng thứ hai cho nhãn: tt khi n chẵn và ff khi n lẻ. Hàng thứ ba cho nhân chứng m: 0, 0, 1, 1, 2, 2, 3, 3. Hàng thứ tư cho phương trình mà cặp làm cho đúng, chẳng hạn 5 = 2 nhân 2 cộng 1."

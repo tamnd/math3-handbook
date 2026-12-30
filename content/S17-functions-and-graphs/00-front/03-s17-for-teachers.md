@@ -24,11 +24,11 @@ Students who have used the distributive law for years expect every bracket to "o
 
 ### Reading $f^{-1}$ as $\frac{1}{f}$
 
-The notation $f^{-1}$ looks like a power, and in S15 the exponent $-1$ meant one over the number. Chapter 6 shows both functions for $f(x) = 2x$: the inverse $f^{-1}(x) = \frac{x}{2}$ and the reciprocal $\frac{1}{2x}$, which differ at $x = 1$. The inverse undoes the machine; the reciprocal is a new machine. Ask the students to check an inverse by composing: $f\left(f^{-1}(x)\right)$ must give $x$ back.
+The notation $f^{-1}$ looks like a power, and in S15 the exponent $-1$ meant one over the number. Chapter 6 shows both functions for $f(x) = 2x$: the inverse $f^{-1}(x) = \frac{x}{2}$ and the reciprocal $\frac{1}{2x}$, which differ at $x = 4$: the values are 2 and $\frac{1}{8}$. The inverse undoes the machine; the reciprocal is a new machine. Ask the students to check an inverse by composing: $f\left(f^{-1}(x)\right)$ must give $x$ back.
 
 ### A shift that seems to go the wrong way
 
-The graph of $y = f(x - 2)$ is the graph of $y = f(x)$ moved 2 to the right, not to the left. Chapter 2 explains this with a table: the new function reaches each value 2 units later than the old one. It also proves the rule with the points of the graphs. When a student is in doubt, ask where the new graph has the value that the old graph has at 0.
+The graph of $y = f(x - 2)$ is the graph of $y = f(x)$ moved 2 to the right, not to the left. Chapter 2 explains this with a lamp that is switched on later: the new function reaches each value 2 units later than the old one. It also proves the rule with the points of the graphs. When a student is in doubt, ask where the new graph has the value that the old graph has at 0.
 
 ### Cancelling a common factor and losing a hole
 

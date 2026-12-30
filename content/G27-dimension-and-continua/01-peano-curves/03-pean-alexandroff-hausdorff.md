@@ -76,6 +76,6 @@ So every nonempty compactum is a quotient of $C$, and continuous maps onto a spa
 
 ::: check chk:pean-alexandroff-hausdorff
 1. Find $\lambda(\tfrac14)$, where $\tfrac14 = 0.0202\dots$ in base $3$.
-2. In the proof of @thm:pean-alexandroff-hausdorff, why does each block end with a $0$ and not with a $2$?
+2. In the proof of @thm:pean-alexandroff-hausdorff, why can the digits of a code be cut into blocks in only one way?
 3. Let $F = \{ 0, 1 \} \subseteq C$. Describe the retraction $r$ of @lem:pean-cantor-retract.
 :::

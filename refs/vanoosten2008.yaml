@@ -1,0 +1,13 @@
+key: vanoosten2008
+type: book
+authors: [Jaap van Oosten]
+last_names: [van Oosten]
+title: "Realizability: An Introduction to its Categorical Side"
+publisher: Elsevier
+series: Studies in Logic and the Foundations of Mathematics
+volume: 152
+year: 2008
+isbn: 978-0-444-51584-1
+doi: 10.1016/S0049-237X(08)X8001-2
+open: false
+note: The standard text on realizability toposes, with partial combinatory algebras, triposes, assemblies and the effective topos.

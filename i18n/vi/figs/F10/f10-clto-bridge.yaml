@@ -1,0 +1,8 @@
+# The labels of figs/F10/f10-clto-bridge.py in Vietnamese.
+'theory $\mathbb{T}_\infty$': 'lý thuyết $\mathbb{T}_\infty$'
+'Schanuel topos': 'topos Schanuel'
+'7 patterns of two injective pairs': '7 mẫu của hai cặp đơn ánh'
+'7 orbits of $G$ on pairs of injective pairs': '7 quỹ đạo của $G$ trên các cặp gồm hai cặp đơn ánh'
+'$(\mathsf{FinInj}^{\mathrm{op}}, J_{\mathrm{at}})$': '$(\mathsf{FinInj}^{\mathrm{op}}, J_{\mathrm{at}})$'
+alt:
+  f10-clto-bridge: "Ba hộp trên một hàng. Hộp giữa là topos Schanuel. Hộp trái chứa site các tập hữu hạn với các đơn ánh, phạm trù đối, với tôpô nguyên tử, và lý thuyết T vô cùng; hộp phải chứa site O G của nhóm các hoán vị. Các mũi tên có nhãn Sh, tức là các bó, đi từ cả hai hộp bên vào hộp giữa. Dưới hộp trái: 7 mẫu của hai cặp điểm phân biệt. Dưới hộp phải: 7 quỹ đạo của G trên các cặp gồm hai cặp."

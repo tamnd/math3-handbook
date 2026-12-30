@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Borel"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/05-smby-borel.md
-source_hash: "05829bc9"
+source_hash: "e8738526"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,12 +10,15 @@ reviewed_by: ""
 
 Công thức $n! = \int_0^\infty e^{-t} t^n \, dt$ cho $a_n = \int_0^\infty e^{-t} \frac{a_n t^n}{n!} \, dt$. Nếu ta đổi được thứ tự của tổng và tích phân thì tổng của chuỗi sẽ là $\int_0^\infty e^{-t} \sum \frac{a_n t^n}{n!} \, dt$. Đối với một chuỗi phân kỳ, việc đổi thứ tự này là sai. Nhưng tích phân mới vẫn có thể hội tụ, vì phép chia cho $n!$ làm các số hạng nhỏ đi. Borel đã dùng con số này làm định nghĩa của một tổng.
 
-::: definition def:smby-borel (Tổng Borel) {lean="none: Mathlib không có phép lấy tổng Borel"}
+::: definition def:smby-borel (Tổng Borel)
 Cho $\sum a_n$ là một chuỗi sao cho
 $$ a(t) = \sum_{n=0}^{\infty} \frac{a_n t^n}{n!} $$
 hội tụ với mọi $t \ge 0$. Chuỗi này *khả tổng Borel* nếu giới hạn
 $$ s = \lim_{T \to \infty} \int_0^T e^{-t} a(t) \, dt $$ {#eq:smby-borel}
 tồn tại. Số $s$ là **tổng Borel** của chuỗi.
+:::
+
+::: lean def:smby-borel
 :::
 
 Một chuỗi lũy thừa hội tụ với mọi $t \ge 0$ thì hội tụ với mọi $t$ phức, nên $a(t)$ là một hàm nguyên.
@@ -35,12 +38,15 @@ Vậy hai dạng khác nhau một lượng $e^{-T} a(T)$. Ký hiệu tích phân
 
 Vậy dạng tích phân lấy được tổng của nhiều chuỗi hơn, và không bao giờ mâu thuẫn với dạng mũ. Ở đây, cụm từ “khả tổng Borel” luôn chỉ dạng tích phân.
 
-::: theorem thm:smby-borel-regular (Phương pháp Borel là chính quy) {lean="none: Mathlib không có phép lấy tổng Borel"}
+::: theorem thm:smby-borel-regular (Phương pháp Borel là chính quy)
 Cho $\sum a_n$ hội tụ với tổng $s$. Khi đó $a(t)$ hội tụ với mọi $t$, $e^{-T} S(T) \to s$ khi $T \to \infty$, và chuỗi khả tổng Borel với tổng $s$.
 :::
 
 ::: proof
 Các số hạng $a_n$ bị chặn, nên $a(t)$ hội tụ với mọi $t$. Cho $T_m \to \infty$ là một dãy số dương. Ma trận $a_{mn} = e^{-T_m} \frac{T_m^n}{n!}$ có các phần tử dương và các tổng hàng bằng 1. Với $n$ cố định, các phần tử tiến tới 0 khi $m \to \infty$. Theo @thm:smby-silverman-toeplitz, ma trận này chính quy, nên $e^{-T_m} S(T_m) \to s$. Điều này đúng với mỗi dãy $(T_m)$, do đó $E(T) = e^{-T} S(T) \to s$ khi $T \to \infty$. Theo điểm thứ nhất ở trên, $I(T) \to s$.
+:::
+
+::: lean thm:smby-borel-regular
 :::
 
 ::: remark rem:smby-borel-shift (Dạng tích phân không ổn định)
@@ -49,7 +55,7 @@ Theo @eq:smby-borel-derivative, $e^{-T} S(T) - a_0 = \int_0^T e^{-t} a'(t) \, dt
 
 ## Chuỗi hình học
 
-::: proposition prop:smby-borel-geometric (Tổng Borel của chuỗi hình học) {lean="none: Mathlib không có phép lấy tổng Borel"}
+::: proposition prop:smby-borel-geometric (Tổng Borel của chuỗi hình học)
 Cho $z \in \mathbb{C}$. Chuỗi $\sum_{n \ge 0} z^n$ khả tổng Borel khi và chỉ khi $\operatorname{Re} z < 1$, và khi đó tổng Borel của nó là $\frac{1}{1 - z}$. Dạng mũ lấy được tổng của chuỗi này với đúng những $z$ đó.
 :::
 
@@ -59,6 +65,9 @@ $$ I(T) = \int_0^T e^{(z - 1) t} \, dt = \frac{1 - e^{(z - 1) T}}{1 - z} . $$
 Nếu $\operatorname{Re} z < 1$ thì $e^{(z-1)T} \to 0$, và giới hạn là $\frac{1}{1 - z}$. Nếu $\operatorname{Re} z > 1$ thì $|e^{(z-1)T}| \to \infty$. Nếu $\operatorname{Re} z = 1$ và $z \ne 1$ thì $e^{(z-1)T}$ chạy quanh đường tròn đơn vị với tốc độ không đổi $|z - 1| > 0$, và không có giới hạn.
 
 Theo @eq:smby-borel-forms, dạng mũ có $E(T) = I(T) + e^{(z-1)T}$. Với $\operatorname{Re} z < 1$, hàm này có cùng giới hạn. Nếu $E$ có giới hạn thì $I$ cũng có giới hạn, nên không thể có $z$ nào khác.
+:::
+
+::: lean prop:smby-borel-geometric
 :::
 
 Chuỗi $1 + z + z^2 + \cdots$ chỉ hội tụ với $|z| < 1$, và phương pháp Abel lấy được tổng của chuỗi này với $|z| \le 1$, $z \ne 1$. Phương pháp Borel lấy được tổng của nó trong một nửa mặt phẳng. Trong nửa mặt phẳng này, tổng luôn là giá trị của thác triển chỉnh hình $\frac{1}{1 - z}$. @fig:smby-regions cho thấy tập này cùng với đĩa của một phương pháp Euler trong @sec:smby-euler.

@@ -1,7 +1,7 @@
 ---
 title: "Các tiên đề"
 source: content/F10-topos-theory/05-elementary-toposes/02-etop-axioms.md
-source_hash: "db6f0136"
+source_hash: "45e5b277"
 translator: agent
 reviewed_by: ""
 ---

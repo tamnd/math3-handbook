@@ -52,7 +52,7 @@ The powers of $w = \cos 40^\circ + i\sin 40^\circ$. Each power turns $40^\circ$ 
 :::
 
 ::: remark rem:moivre-spiral
-By @eq:moivre-power, $|z^n| = |z|^n$. If $|z| > 1$, the powers move away from $0$ on a spiral. If $|z| = 1$, they stay on the unit circle. If $|z| < 1$, they move towards $0$ (@fig:moivre-spiral).
+By @eq:moivre-power, $|z^n| = |z|^n$. If $|z| > 1$, the powers move away from $0$. If $|z| = 1$, they stay on the unit circle. If $|z| < 1$, they move towards $0$. When $z$ is not real and $|z| \ne 1$, they go round $0$ on a spiral (@fig:moivre-spiral).
 :::
 
 ::: figure fig:moivre-spiral {fig=s23-moivre-spiral width=0.95}

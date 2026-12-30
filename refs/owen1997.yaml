@@ -1,0 +1,12 @@
+key: owen1997
+type: article
+authors: [Art B. Owen]
+title: Monte Carlo Variance of Scrambled Net Quadrature
+journal: SIAM Journal on Numerical Analysis
+volume: 34
+number: 5
+pages: 1884-1910
+year: 1997
+doi: 10.1137/S0036142994277468
+open: false
+note: Finds the variance of scrambled net quadrature for square-integrable integrands, and shows that it is never much worse than Monte Carlo; Latin hypercube sampling is the special case of nets with one point in each interval of each coordinate.

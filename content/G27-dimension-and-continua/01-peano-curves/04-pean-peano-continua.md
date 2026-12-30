@@ -56,7 +56,7 @@ So $f$ is uniformly continuous on $T$. As $X$ is complete, $f$ extends to a map 
 :::
 
 ::: figure fig:pean-chains {fig=g27-pean-chains width=0.9}
-Two stages of the proof of @lem:pean-small-paths. Stage 0 joins $x$ to $y$. Stage 1 puts a chain of close points between them inside a connected set of small diameter (grey), and stage 2 does the same between each pair of consecutive points. The limit of the polygons is a path.
+The first three stages of the proof of @lem:pean-small-paths. Stage 0 joins $x$ to $y$. Stage 1 puts a chain of close points between them inside a connected set of small diameter (grey), and stage 2 does the same between each pair of consecutive points. The limit of the polygons is a path.
 :::
 
 ::: corollary cor:pean-locally-path-connected (Peano continua are locally path-connected) {lean="none: this library has not stated it yet"}
@@ -90,7 +90,7 @@ Let $X$ be a metric space and $g \colon I \to X$ a map whose nonempty fibres are
 :::
 
 ::: proof
-Let $Y = g(I)$. Since the fibres are intervals, if $u \le s \le s'$ and $g(u) = g(s')$, then $g(s) = g(s')$. Let $z_1, z_2, \dots$ be dense in the compact metric space $Y \setminus \{ g(0) \}$, which is nonempty. For $z \in Y$ and $s \in I$ let $l_z(s) = \min \{ d(g(u), z) : 0 \le u \le s \}$, and let
+Let $Y = g(I)$. Since the fibres are intervals, if $u \le s \le s'$ and $g(u) = g(s')$, then $g(s) = g(s')$. Let $z_1, z_2, \dots$ be dense in $Y \setminus \{ g(0) \}$, which is nonempty and separable, as a subspace of the compact metric space $Y$. For $z \in Y$ and $s \in I$ let $l_z(s) = \min \{ d(g(u), z) : 0 \le u \le s \}$, and let
 
 $$ \psi(s) = \sum_{k \ge 1} 2^{-k} \Big( 1 - \frac{l_{z_k}(s)}{l_{z_k}(0)} \Big) . $$
 

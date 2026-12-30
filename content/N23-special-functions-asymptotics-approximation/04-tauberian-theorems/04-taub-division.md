@@ -6,9 +6,12 @@ title: Division on a compact set of frequencies
 
 Wiener's theorem starts from a mean $k * h$ and needs other means $g * h$, for a bounded measurable function $h$ and for $k, g \in L^1(\mathbb{R})$. If $g = k * u$ with $u \in L^1(\mathbb{R})$, then $g * h = u * (k * h)$, and we know enough. So the question is: which functions $g$ in $L^1(\mathbb{R})$ are of the form $k * u$? For the transforms the equation is $\hat g = \hat k \hat u$, so we must divide by $\hat k$ and stay among the transforms of functions in $L^1(\mathbb{R})$. This section does the division when $\hat g$ is 0 outside a compact interval. First we need functions whose transforms are triangles and trapezoids.
 
-::: definition def:taub-fejer-kernel (Fejér kernel on the line) {lean="none: Mathlib has no Fejér kernel"}
+::: definition def:taub-fejer-kernel (Fejér kernel on the line)
 For $\lambda > 0$ let
 $$ F_\lambda(x) = \lambda \Big( \frac{\sin \pi \lambda x}{\pi \lambda x} \Big)^2 \quad (x \ne 0) , \qquad F_\lambda(0) = \lambda . $$
+:::
+
+::: lean def:taub-fejer-kernel
 :::
 
 This is the analog on $\mathbb{R}$ of the [[fejer-kernel]] on the circle. It satisfies
@@ -33,7 +36,7 @@ The triangle $\hat F_r$ (dotted), the triangle $2 \hat F_{2r}$ (dashed), and the
 
 The function $\hat k$ is continuous, so on a short interval around $\xi_0$ it is close to the constant $\hat k(\xi_0)$. We need this in a stronger sense, in the norm of $L^1$ and not only for the values of the transforms.
 
-::: lemma lem:taub-local (A narrow trapezoid) {lean="none: Mathlib has no kernels with trapezoids as Fourier transforms"}
+::: lemma lem:taub-local (A narrow trapezoid)
 Let $k \in L^1(\mathbb{R})$ and $\xi_0 \in \mathbb{R}$. Then
 $$ \lVert k * V_{r, \xi_0} - \hat k(\xi_0) V_{r, \xi_0} \rVert_1 \to 0 \qquad (r \to 0+) . $$
 :::
@@ -44,11 +47,14 @@ $$ (k * V_{r, \xi_0})(x) - \hat k(\xi_0) V_{r, \xi_0}(x) = \int k(y) \, e^{2\pi 
 Let $\omega(a) = \int |V_1(x - a) - V_1(x)| \, dx$. Since $V_r(x) = r V_1(rx)$, the integral of $|V_r(x - y) - V_r(x)|$ over $x$ is $\omega(ry)$. By @thm:fub-tonelli the norm in the lemma is at most $\int |k(y)| \, \omega(ry) \, dy$. Here $\omega \le 6$, and $\omega(ry) \to 0$ as $r \to 0+$ for each $y$ by @prop:lsp-translation. So dominated convergence with the bound $6 |k|$ gives the limit 0.
 :::
 
+::: lean lem:taub-local
+:::
+
 The proof uses that $V_r$ becomes wide and flat as $r \to 0$. A wide function changes little when it is shifted, and $k * V_r$ is a mean of shifted copies.
 
 ## The division
 
-::: lemma lem:taub-division (Wiener's division lemma) {lean="none: Mathlib has no division theorem for Fourier transforms of integrable functions"}
+::: lemma lem:taub-division (Wiener's division lemma)
 Let $A \ge 0$, and let $g \in L^1(\mathbb{R})$ with $\hat g(\xi) = 0$ for $|\xi| > A$.
 
 1. Let $k \in L^1(\mathbb{R})$ with $\hat k(\xi) \ne 0$ for all $\xi \in [-A, A]$. Then there is $u \in L^1(\mathbb{R})$ with $g = k * u$.
@@ -73,6 +79,9 @@ $$ \hat G_m(\xi) = \max \Big( 0, 1 - \frac{|\xi - m \eta|}{\eta} \Big) \, \hat g
 For $|\xi| \le A$ the point $\xi$ lies between two neighbors $m\eta$ and $(m + 1)\eta$. The two triangles there have the sum 1, and all others are 0 (@fig:taub-division). So $\sum_m \hat G_m = \hat g$, and $\sum_m G_m = g$ by @cor:ftr-injective.
 
 Each point $m \eta$ lies in one of the chosen intervals, so $|m \eta - c_j| < \frac12 r_{c_j}$ for some $j = j(m)$. Then $\hat G_m$ is 0 outside $[c_j - r_{c_j}, c_j + r_{c_j}]$, because $\eta \le \frac12 r_{c_j}$. By step 1, $G_m = k_{c_j} * v_m$ with $v_m \in L^1(\mathbb{R})$. We add over $m$ and collect the terms with the same $j$. This gives the claim with $k_j = k_{c_j}$ and $u_j = \sum_{j(m) = j} v_m$.
+:::
+
+::: lean lem:taub-division
 :::
 
 ::: figure fig:taub-division {fig=n23-taub-division width=0.85}

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Hàm tử phẳng liên tục
 
-Một hàm tử $A \colon \mathcal{C} \to \mathcal{E}$ là *liên tục* nếu với mỗi $c$ và mỗi $S \in J(c)$, họ các ánh xạ $A(g) \colon A(\operatorname{dom} g) \to A(c)$, với $g \in S$, là toàn cấu đồng thời. Cho $\mathsf{Flat}_J(\mathcal{C}, \mathcal{E})$ là phạm trù con đầy đủ của $\mathsf{Flat}(\mathcal{C}, \mathcal{E})$ trên các hàm tử phẳng liên tục.
+Một hàm tử $A \colon \mathcal{C} \to \mathcal{E}$ là *liên tục* nếu với mỗi $c$ và mỗi $S \in J(c)$, họ các ánh xạ $A(g) \colon A(\operatorname{dom} g) \to A(c)$, với $g \in S$, là toàn cấu đồng thời. Cho $\mathsf{Flat}_J(\mathcal{C}, \mathcal{E})$ là phạm trù con đầy của $\mathsf{Flat}(\mathcal{C}, \mathcal{E})$ trên các hàm tử phẳng liên tục.
 
 ::: theorem thm:gmor-continuous (Cấu xạ hình học vào một topos các bó) {lean="none: chương này không có liên kết với Lean"}
 Hàm tử $f \mapsto f^\ast \mathbf{a} \mathsf{y}$, $\alpha \mapsto \alpha \mathbf{a} \mathsf{y}$, là một tương đương

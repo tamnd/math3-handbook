@@ -1,0 +1,11 @@
+key: tutte1954b
+type: article
+authors: [W. T. Tutte]
+title: A contribution to the theory of chromatic polynomials
+journal: Canadian Journal of Mathematics
+volume: 6
+year: 1954
+pages: 80-91
+doi: 10.4153/CJM-1954-010-9
+open: true
+note: Defines the dichromate of a graph as a sum over spanning trees by internal and external activities, proves that it does not depend on the order of the edges, relates it to the chromatic polynomial and to nowhere-zero flows, and conjectures that five values suffice for flows.

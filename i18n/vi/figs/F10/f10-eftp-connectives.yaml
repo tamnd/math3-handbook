@@ -1,0 +1,4 @@
+# The labels of figs/F10/f10-eftp-connectives.py in Vietnamese.
+'(c)~$\phi \Rightarrow \psi$: one $c$': '(c)~$\phi \Rightarrow \psi$: một $c$'
+alt:
+  f10-eftp-connectives: "Ba khung. Khung thứ nhất, phép hội: một lưới có các hàng a1, a2 và các cột b1, b2, b3, mỗi ô là một cặp p a b. Khung thứ hai, phép tuyển: hai nhóm, các cặp có nhãn tt với a1 hoặc a2, và các cặp có nhãn ff với b1, b2 hoặc b3. Khung thứ ba, phép kéo theo: a1 và a2 ở bên trái, b1, b2, b3 ở bên phải, và các mũi tên từ a1 và a2 đến b2, là các giá trị của một phần tử hiện thực hóa c."

@@ -1,0 +1,14 @@
+key: gehrkegrigorieffpin2008
+type: inproceedings
+authors: [Mai Gehrke, Serge Grigorieff, Jean-Éric Pin]
+title: "Duality and equational theory of regular languages"
+booktitle: "Automata, Languages and Programming, ICALP 2008, Part II"
+series: Lecture Notes in Computer Science
+volume: 5126
+publisher: Springer
+year: 2008
+pages: 246-257
+doi: 10.1007/978-3-540-70583-3_21
+url: https://www.irif.fr/~jep/PDF/DualityWeb.pdf
+open: true
+note: Read in the authors' preprint marked "To appear in ICALP 2008", page 1. It recalls the observation of Almeida and Pippenger that the Boolean algebra of the regular languages is dual to the Stone space of the profinite words, and states the two main results, on lattices of languages defined by profinite equations and on the product of profinite words as the dual of residuation.

@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-hfib-sequence.py in Vietnamese.
+'$\mathrm{inv} \circ \Omega(f)$': '$\mathrm{inv} \circ \Omega(f)$'
+alt:
+  f11-hfib-sequence: "Một hàng gồm dấu ba chấm, Omega E, Omega B, F, E, B, với các mũi tên từ mỗi kiểu tới kiểu tiếp theo. Các mũi tên có nhãn mang nhãn inv sau Omega(f), delta, i và f. Các dấu ngoặc gom F, E, B ở phía dưới hàng, Omega B, F, E ở phía trên hàng, và Omega E, Omega B, F ở phía dưới hàng."

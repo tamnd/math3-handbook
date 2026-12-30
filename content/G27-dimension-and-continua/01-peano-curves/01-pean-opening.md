@@ -16,7 +16,7 @@ The volume asks what the dimension of a space is, if it is not the number of its
 
 ## Conventions of the volume
 
-A map is a continuous function. A compactum is a compact metric space. A continuum is a nonempty, compact, connected metric space, and it is nondegenerate when it has more than one point. We write $I = [0, 1]$, $I^n$ for the cube, $D^n$ for the closed unit ball of $\mathbb{R}^n$ and $S^{n-1}$ for its boundary sphere. The Cantor set is $C$, as in N3. The Hilbert cube is $Q = I^{\mathbb{N}}$ with the metric $d(s, t) = \sum_{n \ge 1} 2^{-n} \lvert s_n - t_n \rvert$. Its topology is the product topology, and the map $s \mapsto (s_n / n)_n$ is a homeomorphism of $Q$ onto the cube $H \subseteq \ell^2$ of @def:cpt-hilbert-cube.
+A map is a continuous function. A compactum is a compact metric space. A continuum is a nonempty, compact, connected metric space, and it is nondegenerate when it has more than one point. We write $I = [0, 1]$, $I^n$ for the cube, $D^n$ for the closed unit ball of $\mathbb{R}^n$ and $S^{n-1}$ for its boundary sphere. The Cantor set is $C$, as in N3. The Hilbert cube is $Q = I^{\mathbb{N}}$ with the metric $d(s, t) = \sum_{n \ge 1} 2^{-n} \lvert s_n - t_n \rvert$. Its topology is the product topology, and the map $s \mapsto (s_n / n)_n$ is a homeomorphism of $Q$ onto the cube of @def:cpt-hilbert-cube in $\ell^2$.
 
 ::: check chk:pean-opening
 1. Use the formula for $P$ to find the first ternary digits $a_1, b_1$ of $P(t)$ for $t = 0.12\dots$ in base $3$, and the square of side $\tfrac13$ that contains $P(t)$.

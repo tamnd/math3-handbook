@@ -27,7 +27,7 @@ Let $(A_i)_{i \in I}$ be a family of subsets of a space $X$.
 3. It is a **σ-discrete family** when it is the union of countably many discrete families.
 :::
 
-A discrete family is locally finite, and a locally finite family is point-finite. A σ-discrete family is [[sigma-locally-finite|σ-locally finite]] (@def:metz-sigma-locally-finite). In $\mathbb{R}$ the intervals $[2n, 2n + 1]$ with $n \in \mathbb{Z}$ form a discrete family. The intervals $(n - 1, n + 1)$ form a locally finite family that is not discrete, since the point $n$ lies in two of them. The intervals $(0, 1/n)$ with $n \ge 1$ form a point-finite family in $\mathbb{R}$ that is not locally finite at $0$. Each countable family is σ-discrete, since a family with one member is discrete.
+A discrete family is locally finite, and a locally finite family is point-finite. A σ-discrete family is [[sigma-locally-finite|σ-locally finite]] (@def:metz-sigma-locally-finite). In $\mathbb{R}$ the intervals $[2n, 2n + 1]$ with $n \in \mathbb{Z}$ form a discrete family. The intervals $(n - 1, n + 1)$ form a locally finite family that is not discrete, since each neighbourhood of the point $n$ meets three of them. The intervals $(0, 1/n)$ with $n \ge 1$ form a point-finite family in $\mathbb{R}$ that is not locally finite at $0$. Each countable family is σ-discrete, since a family with one member is discrete.
 
 ## Shrinking a cover
 

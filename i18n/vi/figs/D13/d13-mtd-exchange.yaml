@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-mtd-exchange.py in Vietnamese.
+alt:
+  d13-mtd-exchange: "Bốn ô, mỗi ô là cùng một lưới sáu đỉnh xếp thành hai hàng, mỗi hàng ba đỉnh, với bảy cạnh: bốn cạnh nằm ngang và ba cạnh thẳng đứng. Các cạnh đậm tạo thành một cây khung. (a) Cây B1: hàng dưới, cạnh trên bên trái, và các cạnh thẳng đứng bên trái và bên phải; cạnh dưới bên trái có nhãn e. (b) Cây B2: cạnh dưới bên phải, hàng trên, cạnh thẳng đứng bên trái và cạnh thẳng đứng ở giữa, có nhãn f. (c) B1 bỏ e và thêm f: e được vẽ nét đứt và f được vẽ đậm. (d) B2 bỏ f và thêm e: f được vẽ nét đứt và e được vẽ đậm."

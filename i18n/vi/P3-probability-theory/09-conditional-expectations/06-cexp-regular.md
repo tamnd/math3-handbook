@@ -1,7 +1,7 @@
 ---
 title: Phân phối có điều kiện chính quy
 source: content/P3-probability-theory/09-conditional-expectations/06-cexp-regular.md
-source_hash: "469f59c0"
+source_hash: "509bc150"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $(E, \mathcal{E})$ và $(D, \mathcal{D})$ là các không gian đo được.
 Ta viết $\kappa(y, dx)$ cho phân phối $\kappa(y, \cdot)$.
 :::
 
+::: lean def:cexp-kernel
+:::
+
 Ma trận chuyển $P$ của một xích Markov trên $S$ là một hạch từ $S$ đến $S$, với $\kappa(i, B) = \sum_{j \in B} P(i, j)$. Trong ví dụ trên, $\kappa(y, dx) = y e^{-yx} \, dx$ trên $(0, \infty)$, và $y \mapsto \kappa(y, (x, \infty)) = e^{-yx}$ liên tục. @fig:cexp-kernel vẽ hạch này như một họ các hàm mật độ.
 
 ::: figure fig:cexp-kernel {fig=p3-cexp-kernel width=1.0 panels=2}
@@ -27,6 +30,9 @@ Một mô hình hai bước: $Y$ có hàm mật độ $y e^{-y}$, và khi $Y = y
 Cho $X$ là một phần tử ngẫu nhiên của $(D, \mathcal{D})$ và $Y$ là một phần tử ngẫu nhiên của $(E, \mathcal{E})$. Một **phân phối có điều kiện chính quy** của $X$ khi biết $Y$ là một hạch xác suất $\kappa$ từ $E$ đến $D$ với
 $$ \kappa(Y, B) = \mathbb{P}(X \in B \mid Y) \qquad \text{hầu chắc chắn, với mỗi } B \in \mathcal{D} . $$
 Nó còn được gọi là phân bố có điều kiện chính quy.
+:::
+
+::: lean def:cexp-regular
 :::
 
 Vậy một phân phối có điều kiện chính quy là một cách chọn các phiên bản của mọi xác suất có điều kiện $\mathbb{P}(X \in B \mid Y)$ sao cho ta được một độ đo xác suất với mỗi giá trị của $Y$, chính là cách chọn đồng thời tốt mà @ex:cexp-bad-versions đã đòi hỏi. Theo @eq:cexp-defining và bổ đề Doob-Dynkin, $\kappa$ là một phân phối có điều kiện chính quy khi và chỉ khi
@@ -55,6 +61,9 @@ Với $B = (-\infty, x]$, hàm $y \mapsto \kappa(y, B)$ là giới hạn của $
 Về tính duy nhất, $\kappa(Y, (-\infty, q]) = \kappa'(Y, (-\infty, q])$ hầu chắc chắn với mỗi số hữu tỉ $q$. Vậy các hàm phân phối của $\kappa(y, \cdot)$ và $\kappa'(y, \cdot)$ trùng nhau tại mọi số hữu tỉ, ở ngoài một tập $\mathbb{P}_Y$-không đáng kể. Chúng liên tục phải, nên chúng trùng nhau ở mọi nơi, và các phân phối bằng nhau.
 :::
 
+::: lean thm:cexp-regular-exists
+:::
+
 Cùng chứng minh này, với vài thay đổi nhỏ, đúng cho $X$ nhận giá trị trong $\mathbb{R}^d$. Nó cũng đúng trong mọi không gian có một song ánh lên một tập con Borel của $\mathbb{R}$ sao cho song ánh đó đo được và có nghịch đảo đo được, chẳng hạn một không gian mêtric khả li đầy đủ. Lấy điều kiện theo $\mathcal{G}$ thay cho $Y$ là trường hợp $(E, \mathcal{E}) = (\Omega, \mathcal{G})$ với $Y(\omega) = \omega$.
 
 ## Phép phân rã
@@ -69,6 +78,9 @@ Nếu $f(Y, X)$ khả tích, thì $\mathbb{E}[f(Y, X) \mid Y] = h(Y)$, với $h(
 
 ::: proof
 Gọi $\mathcal{C}$ là lớp các tập $C \in \mathcal{E} \otimes \mathcal{D}$ sao cho $y \mapsto \kappa(y, C_y)$ đo được, trong đó $C_y = \{x : (y, x) \in C\}$, và sao cho @eq:cexp-disintegration đúng với $f = \mathbf{1}_C$. Với một hình chữ nhật $C = A \times B$, ta có $\kappa(y, C_y) = \mathbf{1}_A(y) \kappa(y, B)$, và @eq:cexp-disintegration chính là @eq:cexp-regular. Lớp $\mathcal{C}$ đóng với các hiệu thực sự và các hợp tăng, nhờ tính tuyến tính và định lý hội tụ đơn điệu. Các hình chữ nhật tạo thành một π-hệ sinh ra $\mathcal{E} \otimes \mathcal{D}$, nên $\mathcal{C} = \mathcal{E} \otimes \mathcal{D}$ theo định lý π-λ. Nhờ tính tuyến tính, @eq:cexp-disintegration đúng với $f \ge 0$ đơn giản, rồi nhờ định lý hội tụ đơn điệu, nó đúng với $f \ge 0$ đo được, và với $f(Y, X)$ khả tích bằng cách tách $f = f^+ - f^-$. Ở đây $h$ đo được vì nó là giới hạn của các hàm đo được. Với dạng có điều kiện, áp dụng @eq:cexp-disintegration cho $f(y, x) \mathbf{1}_A(y)$. Điều này cho $\mathbb{E}[f(Y, X) \mathbf{1}_{\{Y \in A\}}] = \mathbb{E}[h(Y) \mathbf{1}_{\{Y \in A\}}]$, chính là @eq:cexp-defining cho $\sigma(Y)$.
+:::
+
+::: lean thm:cexp-disintegration
 :::
 
 Trong ngôn ngữ độ đo, @eq:cexp-disintegration với $f = \mathbf{1}_C$ nói rằng phân phối đồng thời của $(Y, X)$ là $\mathbb{P}_Y \otimes \kappa$, tức là độ đo $C \mapsto \int \kappa(y, C_y) \, \mathbb{P}_Y(dy)$. Việc tách một phân phối trên một tích thành một phân phối của tọa độ thứ nhất và một hạch như vậy là một **phép phân rã độ đo**. Với $X$ và $Y$ độc lập, hạch hằng $\kappa(y, \cdot) = \mathbb{P}_X$ thỏa mãn, và định lý trở thành định lý Tonelli cho phân phối tích.
@@ -92,6 +104,9 @@ Cho $\kappa$ là một phân phối có điều kiện chính quy của $X$ khi 
 1. Hai hạch chỉ khác nhau trên $\{y_0\}$, một tập $\mathbb{P}_Y$-không đáng kể, nên các tích phân trong @eq:cexp-regular bằng nhau.
 
 2. Theo @eq:cexp-regular với $A = (y_0 - \varepsilon, y_0 + \varepsilon)$, xác suất có điều kiện là trung bình của $\kappa(y, B)$ trên $A$ theo phân phối $\mathbb{P}_Y$. Với $\varepsilon$ nhỏ, hàm dưới dấu tích phân nằm trong một khoảng cách cho trước bất kỳ quanh $\kappa(y_0, B)$ trên $A$, nên trung bình cũng vậy.
+:::
+
+::: lean prop:cexp-borel-kolmogorov
 :::
 
 Trên mặt cầu của @rem:ce-borel-kolmogorov, hạch của kinh độ khi biết vĩ độ là phân phối đều với mọi vĩ độ, và hạch của vĩ độ khi biết kinh độ có hàm mật độ $\frac12 \cos \varphi$ với mọi kinh độ. Cả hai hạch đều liên tục, và phần 2 chọn ra phân phối đều trên xích đạo và phân phối $\frac12 \cos \varphi \, d\varphi$ trên kinh tuyến $\Lambda = 0$. Đây là các giới hạn mà P1 đã tìm được. Hai câu trả lời thuộc về hai biến khác nhau, $\Phi$ và $\Lambda$, như @pit:ce-condition-on-variable đã cảnh báo.
