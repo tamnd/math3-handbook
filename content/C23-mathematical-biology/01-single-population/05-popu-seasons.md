@@ -50,7 +50,7 @@ The swing of $y^*$ about $0.01$ has the amplitude $\sqrt{B^2 + C^2} = 0.005/\sqr
 ::: pitfall pit:popu-zero-mean (A mean growth rate of zero)
 The hypothesis $\bar r > 0$ cannot be dropped. Take $K = 1$ and $r(t) = \cos 2\pi t$, which has $\bar r = 0$ and is sometimes negative. With $s = R(t) = \sin(2\pi t)/(2\pi)$, the equation becomes $dx/ds = x(1 - x)$, so
 $$ x(t) = \frac{1}{1 + (1/x_0 - 1) \, e^{-R(t)}} . $$
-Every solution with $0 < x_0 \le 1$ has period $1$. So there are infinitely many periodic solutions, and none attracts the others. With $r(t) = \cos 2\pi t - 0.1$, so that $\bar r < 0$, the same formula with $R(t) = \sin(2\pi t)/(2\pi) - 0.1 t$ sends every solution with $0 < x_0 < 1$ to $0$. A solution with $x_0 > 1$ even blows up in finite time, when the denominator reaches $0$. This is why the theorem also asks $r \ge 0$.
+Every solution with $0 < x_0 \le 1$ has period $1$. So there are infinitely many periodic solutions, and none attracts the others. With $r(t) = \cos 2\pi t - 0.1$, so that $\bar r < 0$, the same formula with $R(t) = \sin(2\pi t)/(2\pi) - 0.1 t$ sends every solution with $0 < x_0 < 1$ to $0$. The hypothesis $r \ge 0$ cannot be dropped either. With $r(t) = \cos 2\pi t + 0.1$ the mean is $\bar r = 0.1 > 0$, but $R(3/4) = 0.075 - 1/(2\pi) = -0.0842$. A solution with $x_0 > 1$ blows up when the denominator reaches $0$, that is, when $e^{R(t)} = 1 - 1/x_0$. Every start $x_0 > 1/(1 - e^{-0.0842}) = 12.4$ blows up before the time $3/4$.
 :::
 
 ## The mean of the rhythm

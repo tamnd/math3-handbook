@@ -8740,7 +8740,7 @@
 - id: demographic-stochasticity
   term:
     en: demographic stochasticity
-    vi: tính ngẫu nhiên nhân khẩu
+    vi: tính ngẫu nhiên nhân khẩu học
   home: C23/01-single-population/08-popu-birth-death
   prerequisites: [continuous-time-markov-chain, kolmogorov-backward-equation]
   mathlib: none

@@ -8470,7 +8470,7 @@ Terms that the plan homes, by chapter:
 | Chapter | English | Vietnamese |
 |---|---|---|
 | 1 | per capita growth rate; carrying capacity; Allee effect; maximum sustainable yield | tốc độ tăng trưởng bình quân đầu cá thể; sức chứa của môi trường; hiệu ứng Allee; sản lượng bền vững tối đa |
-| 1 | Ricker map; Beverton-Holt map; Hutchinson's delay equation; demographic stochasticity | ánh xạ Ricker; ánh xạ Beverton-Holt; phương trình có trễ Hutchinson; tính ngẫu nhiên nhân khẩu |
+| 1 | Ricker map; Beverton-Holt map; Hutchinson's delay equation; demographic stochasticity | ánh xạ Ricker; ánh xạ Beverton-Holt; phương trình có trễ Hutchinson; tính ngẫu nhiên nhân khẩu học |
 | 2 | Lotka-Volterra competition model; competitive exclusion; competitive system; cooperative system; functional response | mô hình cạnh tranh Lotka-Volterra; loại trừ cạnh tranh; hệ cạnh tranh; hệ hợp tác; đáp ứng chức năng |
 | 2 | Rosenzweig-MacArthur model; paradox of enrichment; May-Leonard system; heteroclinic cycle | mô hình Rosenzweig-MacArthur; nghịch lý làm giàu; hệ May-Leonard; chu trình dị luân |
 | 3 | Leslie matrix; Euler-Lotka equation; population projection matrix; stable age distribution; reproductive value | ma trận Leslie; phương trình Euler-Lotka; ma trận dự phóng quần thể; phân bố tuổi ổn định; giá trị sinh sản |
