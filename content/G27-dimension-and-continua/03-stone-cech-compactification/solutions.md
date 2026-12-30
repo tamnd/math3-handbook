@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:stch-c-star
-1. In $\beta \mathbb{R}$ they do not meet: the sets are closed and disjoint in the normal space $\mathbb{R}$, so they are completely separated (@thm:ury-urysohn), and @thm:stch-c-star, part 3, gives $\overline{A} \cap \overline{B} = \varnothing$. In $[-\infty, \infty]$ both closures contain $+\infty$, since both sequences tend to $+\infty$.
+1. In $\beta \mathbb{R}$ they do not meet: the sets $A = \mathbb{N}$ and $B = \{ n + \frac{1}{n+2} : n \in \mathbb{N} \}$ are closed and disjoint in the normal space $\mathbb{R}$, so they are completely separated (@thm:ury-urysohn), and @thm:stch-c-star, part 3, gives $\overline{A} \cap \overline{B} = \varnothing$. In $[-\infty, \infty]$ both closures contain $+\infty$, since both sequences tend to $+\infty$.
 2. In a discrete space each set is closed, so the closure of an open set is the set itself, which is open. In $\mathbb{R}$ the closure of the open set $(0, 1)$ is $[0, 1]$, which is not open.
 3. No. Its terms are distinct, so it is not eventually constant, and @prop:stch-no-sequences says that it does not converge.
 :::
