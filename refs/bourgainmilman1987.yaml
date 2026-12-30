@@ -1,0 +1,12 @@
+key: bourgainmilman1987
+type: article
+authors: [Jean Bourgain, Vitali D. Milman]
+title: "New volume ratio properties for convex symmetric bodies in R^n"
+journal: Inventiones Mathematicae
+volume: 88
+number: 2
+year: 1987
+pages: 319-340
+doi: 10.1007/bf01388911
+open: false
+note: Proves that the volume product of a symmetric convex body in R^n is at least c^n times that of the ball, with a constant c > 0 that does not depend on n.

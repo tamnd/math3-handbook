@@ -1,0 +1,6 @@
+# The labels of figs/A18/a18-oreq-embeds.py in Vietnamese.
+'$D$, a division ring': '$D$, một vành chia'
+'$k(s)[t; \sigma]$: left Ore, not right Ore': '$k(s)[t; \sigma]$: Ore trái, không Ore phải'
+'$k\langle t, s t \rangle \cong k\langle x, y \rangle$: not Ore': '$k\langle t, s t \rangle \cong k\langle x, y \rangle$: không Ore'
+alt:
+  a18-oreq-embeds: "Ba ô lồng nhau. Ô ngoài cùng là vành chia các thương trái D. Bên trong nó là ô của k của s, t, sigma, vành này là Ore trái nhưng không phải là Ore phải. Bên trong ô đó là ô của đại số tự do sinh bởi t và s t, đại số này không phải là Ore."

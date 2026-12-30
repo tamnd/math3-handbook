@@ -1,0 +1,8 @@
+# The labels of figs/D13/d13-mdm-map.py in Vietnamese.
+'all matroids': 'mọi matroid'
+'representable over some field': 'biểu diễn được trên một trường nào đó'
+'binary': 'nhị phân'
+'ternary': 'tam phân'
+'regular': 'chính quy'
+alt:
+  d13-mdm-map: "Một hộp lớn ghi “mọi matroid” chứa một hộp nhỏ hơn ghi “biểu diễn được trên một trường nào đó”, với chấm V_8 nằm ngoài hộp nhỏ hơn. Trong hộp nhỏ hơn có hai hình bầu dục chồng lên nhau, “nhị phân” ở bên trái và “tam phân” ở bên phải, và chấm U_{2,5} nằm ngoài cả hai hình. Chấm F_7 chỉ nằm trong hình “nhị phân”, chấm U_{2,4} chỉ nằm trong hình “tam phân”. Phần chung của hai hình bầu dục được tô màu, ghi “chính quy”, và chứa chấm M(K_4)."

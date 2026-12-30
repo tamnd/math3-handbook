@@ -1,0 +1,9 @@
+# The labels of figs/A18/a18-oreq-dichotomy.py in Vietnamese.
+'a domain $R$ over $k$': 'một miền $R$ trên $k$'
+'$R a \cap R b \neq 0 \text{ for all } a, b \neq 0$': '$R a \cap R b \neq 0 \text{ với mọi } a, b \neq 0$'
+'$R a \cap R b = 0 \text{ for some } a, b \neq 0$': '$R a \cap R b = 0 \text{ với } a, b \neq 0 \text{ nào đó}$'
+'a division ring of left fractions': 'một vành chia các thương trái'
+'$a, b$ generate a free algebra': '$a, b$ sinh ra một đại số tự do'
+'Jategaonkar': 'Jategaonkar'
+alt:
+  a18-oreq-dichotomy: "Một cây. Ở trên cùng: một miền R trên k. Hai mũi tên đi xuống. Mũi tên bên trái dẫn tới R a giao R b khác 0 với mọi a, b khác 0, rồi đi xuống tới: một vành chia các thương trái. Mũi tên bên phải dẫn tới R a giao R b bằng 0 với a, b khác 0 nào đó, rồi đi xuống theo một mũi tên ghi Jategaonkar tới: a, b sinh ra một đại số tự do."

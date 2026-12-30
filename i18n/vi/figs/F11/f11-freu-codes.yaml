@@ -1,0 +1,3 @@
+# The labels of figs/F11/f11-freu-codes.py in Vietnamese.
+alt:
+  f11-freu-codes: "Ở phía dưới là hai cực N và S. Một vòng u tại N, kinh tuyến m_{x_1} là một cung từ N tới S ở phía trên, và một đường q nét đứt từ N tới S ở phía dưới. Ở phía trên cùng, Code_N(u) nằm trên N và Code_S(u . m_{x_1}) nằm trên S, với một mũi tên E_{x_1,u} giữa chúng. Bên dưới chúng là dữ liệu của một mã: một điểm x_2 với sigma(x_2) = u, và một điểm x với m_x = u . m_{x_1}."

@@ -1,0 +1,13 @@
+key: ellismonaghanmerino2011
+type: incollection
+authors: [Joanna A. Ellis-Monaghan, Criel Merino]
+title: "Graph polynomials and their applications I: the Tutte polynomial"
+booktitle: Structural Analysis of Complex Networks
+editors: [Matthias Dehmer]
+publisher: Birkhäuser
+year: 2011
+pages: 219-255
+doi: 10.1007/978-0-8176-4789-6_9
+arxiv: "0803.3079"
+open: true
+note: A survey of the Tutte polynomial of graphs, with its universal property, flows, reliability, the Potts model and the complexity of its values.
