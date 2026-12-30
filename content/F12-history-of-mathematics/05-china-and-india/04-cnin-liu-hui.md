@@ -10,7 +10,7 @@ Liu Hui starts from the hexagon in a circle of radius 10, and finds each new sid
 
 > If we add this sum to the area of the 96-gon, the result is greater than the circular area.
 
-Liu Hui then takes 314 as the area of the circle, which makes the ratio $157/50$, and adds that this value is too small (p. 49).
+Liu Hui then takes 314 as the area of the circle, which makes the ratio $157/50$. He adds that this value is too small (p. 49).
 
 Let $S_n$ be the area of the regular $n$-gon inscribed in a circle of area $A$. The two steps say that $S_{192} < A < S_{96} + 2(S_{192} - S_{96})$. @fig:cnin-liu-hui shows why the second inequality holds.
 

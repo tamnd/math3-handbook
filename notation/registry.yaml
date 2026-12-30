@@ -292,6 +292,8 @@ symbols:
         meaning: the Riesz potential of order 1 of f
       - scope: T5/09-witt-vectors
         meaning: the polynomial over Z for the n-th component of the negative of a Witt vector, as I_n
+      - scope: F12/05-china-and-india
+        meaning: 'the remainder I_n of the series for \pi/4 after n terms'
   - latex: 'I'
     meaning: the identity matrix, when its size is clear
     concept: identity-matrix
@@ -5983,6 +5985,8 @@ symbols:
         meaning: 'the scaled error \sqrt n (T_n - \psi(\theta_0)) of an estimator with the target at \theta_0'
       - scope: D13/03-order-dimension
         meaning: 'the standard example with 2n elements: a_i < b_j exactly when i != j'
+      - scope: F12/05-china-and-india
+        meaning: 'the area of the regular n-gon in a circle in Section 5.4, and the partial sum of the series for \pi/4 in Section 5.9'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -11345,6 +11349,8 @@ symbols:
         meaning: 'the Laurent coefficient of a function on a Reinhardt domain for \nu \in \mathbb{Z}^n, as c_\nu'
       - scope: D9/09-invariance-principle
         meaning: 'the constant c_4 = E|Z^3 - 3Z| = 1.5100'
+      - scope: F12/05-china-and-india
+        meaning: 'the first end correction c_n = n/(4n^2 + 1) of the series for \pi/4'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -15555,6 +15561,8 @@ symbols:
     local:
       - scope: P8/09-vc-dimension
         meaning: 'independent random signs, independent of the sample'
+      - scope: F12/05-china-and-india
+        meaning: 'for i = 1 and 2, the numbers 355 - 113\pi and 106\pi - 333'
   # C8 Classical Mechanics, Chapter 2
   - latex: '\boldsymbol{\Omega}'
     meaning: the vector Omega n of a turning frame, with the axis n and the rate Omega
@@ -18928,6 +18936,8 @@ symbols:
         meaning: 'the sum of the absolute values of the charges, and a half axis of an ellipse'
       - scope: P6/12-feynman-kac
         meaning: 'the generator of a Feller semigroup'
+      - scope: F12/05-china-and-india
+        meaning: 'the area of a disc'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12

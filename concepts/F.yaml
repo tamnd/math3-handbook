@@ -10743,3 +10743,15 @@
     vi: kuttaka
   home: F12/05-china-and-india/06-cnin-kuttaka
   prerequisites: [extended-euclidean-algorithm]
+- id: bhavana-composition
+  term:
+    en: bhavana
+    vi: bhavana (phép hợp)
+  home: F12/05-china-and-india/08-cnin-bhavana
+  prerequisites: []
+- id: madhava-correction
+  term:
+    en: Madhava's end correction
+    vi: số hạng hiệu chỉnh cuối của Madhava
+  home: F12/05-china-and-india/09-cnin-kerala
+  prerequisites: [alternating-series]

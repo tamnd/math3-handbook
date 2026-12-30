@@ -68,7 +68,7 @@ At 9 each there are 11 too many, and at 6 each there are 16 too few. So $a = 9$,
 
 Mikami's own display has a slip: it prints the sum as $ab + a^{\prime}b$ (p. 16). The quoted rule and the numbers of both problems agree with $ab^{\prime} + a^{\prime}b$. A translation is one more layer, with its own errors.
 
-*What the restatement loses.* The rule speaks of rates, a surplus and a deficiency, and keeps the two kinds of excess apart. In @prop:cnin-surplus, $b$ and $b^{\prime}$ are any numbers, so two surpluses are the same case with one sign changed, which the rule's words do not show. The proposition says nothing about whole numbers, but the text chooses its numbers so that $x$ is a positive integer.
+*What the restatement loses.* The rule speaks of rates, a surplus and a deficiency, and keeps the two kinds of excess apart. In @prop:cnin-surplus, $b$ and $b^{\prime}$ are any numbers. So two surpluses are the same case with one sign changed, which the rule's words do not show. The proposition says nothing about whole numbers, but the text chooses its numbers so that $x$ is a positive integer.
 
 ::: check chk:cnin-nine-chapters
 
