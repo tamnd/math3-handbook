@@ -1,7 +1,7 @@
 ---
 title: "Định lý Tauber của Wiener"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/05-taub-wiener.md
-source_hash: "2acfcbca"
+source_hash: "c050a222"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $h$ là một hàm đo được bị chặn trên $\mathbb{R}$, nhận giá trị thực hoặc phức, và cho $k \in L^1(\mathbb{R})$. Tích chập $(k * h)(x) = \int k(x - y) h(y) \, dy$ tồn tại với mỗi $x$. Nếu $h(x) \to c$ khi $x \to \infty$ thì $(k * h)(x) = \int k(y) h(x - y) \, dy \to c \int k = c \hat k(0)$ theo định lý hội tụ bị trội. Định lý Wiener đi từ một nhân đến mọi nhân khác.
 
-::: theorem thm:taub-wiener (Định lý Tauber của Wiener) {lean="none: Mathlib không có định lý Tauber của Wiener cho các hàm khả tích trên đường thẳng thực"}
+::: theorem thm:taub-wiener (Định lý Tauber của Wiener)
 Cho $k \in L^1(\mathbb{R})$ thỏa mãn $\hat k(\xi) \ne 0$ với mọi $\xi \in \mathbb{R}$, cho $h \colon \mathbb{R} \to \mathbb{C}$ bị chặn và đo được, và cho $c \in \mathbb{C}$. Nếu
 $$ (k * h)(x) \to c \, \hat k(0) \qquad (x \to \infty) , $$
 thì $(g * h)(x) \to c \, \hat g(0)$ khi $x \to \infty$ với mỗi $g \in L^1(\mathbb{R})$.
@@ -20,7 +20,10 @@ thì $(g * h)(x) \to c \, \hat g(0)$ khi $x \to \infty$ với mỗi $g \in L^1(\
 Đây là @cor:taub-wiener-family cho tập $\mathcal{K} = \{k\}$. Ta chứng minh trực tiếp hệ quả này, và chứng minh đó không dùng đến định lý.
 :::
 
-::: corollary cor:taub-wiener-family (Định lý Wiener cho một họ nhân) {lean="none: Mathlib không có định lý Tauber của Wiener cho các hàm khả tích trên đường thẳng thực"}
+::: lean thm:taub-wiener
+:::
+
+::: corollary cor:taub-wiener-family (Định lý Wiener cho một họ nhân)
 Cho $\mathcal{K} \subseteq L^1(\mathbb{R})$ là một tập sao cho với mỗi $\xi \in \mathbb{R}$ có $k \in \mathcal{K}$ thỏa mãn $\hat k(\xi) \ne 0$. Cho $h \colon \mathbb{R} \to \mathbb{C}$ bị chặn và đo được, và cho $c \in \mathbb{C}$. Nếu $(k * h)(x) \to c \, \hat k(0)$ khi $x \to \infty$ với mỗi $k \in \mathcal{K}$ thì $(g * h)(x) \to c \, \hat g(0)$ khi $x \to \infty$ với mỗi $g \in L^1(\mathbb{R})$.
 :::
 
@@ -41,6 +44,9 @@ Kế hoạch gồm bốn dòng.
 *Bước 4. Hàm $g$ tổng quát.* Cho $\varepsilon > 0$. Theo @eq:taub-fejer-approximation, có $\lambda$ sao cho $\lVert F_\lambda * g - g \rVert_1 \le \varepsilon$. Biến đổi của $F_\lambda * g$ bằng 0 ở ngoài $[-\lambda, \lambda]$, nên bước 3 áp dụng được cho hàm này. Vì $|(g * h)(x) - ((F_\lambda * g) * h)(x)| \le M \varepsilon$ với mọi $x$, giới hạn trên của $|(g * h)(x)|$ khi $x \to \infty$ không vượt quá $M \varepsilon$. Cận này đúng với mỗi $\varepsilon > 0$.
 :::
 
+::: lean cor:taub-wiener-family
+:::
+
 Đây là **định lý Tauber của Wiener**. Điều kiện đối với $\hat k$ là không thể bỏ, dù chỉ tại một điểm.
 
 ::: example ex:taub-zero (Một nhân mà biến đổi có không điểm)
@@ -55,7 +61,7 @@ Phần thực $\cos 2\pi x$ bị chặn, liên tục đều, và do đó giảm 
 
 Định lý có một dạng tương đương không chứa $h$. Dạng này nói về các tịnh tiến $k(\cdot - y)$ của một hàm.
 
-::: theorem thm:taub-closure (Định lý Wiener về các tịnh tiến) {lean="none: Mathlib không có định lý của Wiener về bao đóng của không gian sinh bởi các tịnh tiến trong L^1"}
+::: theorem thm:taub-closure (Định lý Wiener về các tịnh tiến)
 Cho $k \in L^1(\mathbb{R})$. Các tổ hợp tuyến tính hữu hạn, với hệ số phức, của các tịnh tiến $k(\cdot - y)$, $y \in \mathbb{R}$, trù mật trong $L^1(\mathbb{R})$ khi và chỉ khi $\hat k(\xi) \ne 0$ với mọi $\xi \in \mathbb{R}$.
 :::
 
@@ -67,13 +73,16 @@ $$ (k * v)(x) - \sum_{j=1}^{n} \frac{b - a}{n} \, k(x - y_j) = \sum_{j=1}^{n} \i
 Theo @thm:fub-tonelli, chuẩn trong $L^1(\mathbb{R})$ của hiệu này không vượt quá $(b - a) \sup \{ \lVert k(\cdot - z) - k \rVert_1 : |z| \le \frac{b - a}{n} \}$. Cận này tiến tới 0 khi $n \to \infty$ theo @prop:lsp-translation.
 :::
 
+::: lean thm:taub-closure
+:::
+
 Chương 11 của N7 phát biểu định lý này mà không chứng minh, và suy ra định lý Tauber từ đó. Con đường ở đó đi qua các iđêan tối đại của một [[banach-algebra|đại số Banach]]. Trong $L^2(\mathbb{R})$, câu hỏi dễ hơn nhiều và câu trả lời khác hẳn: $\hat k$ được phép có không điểm, miễn là các không điểm tạo thành một tập có độ đo 0 (@exr:taub-closure-l2).
 
 ## Dạng của Pitt
 
 Định lý Wiener cho giới hạn của mọi trung bình của $h$. Để có giới hạn của chính $h$, ta dùng các trung bình trên những khoảng ngắn, và ta cần $h$ không đi xuống nhanh.
 
-::: theorem thm:taub-pitt (Định lý Pitt) {lean="none: Mathlib không có định lý Tauber của Wiener cho các hàm khả tích trên đường thẳng thực"}
+::: theorem thm:taub-pitt (Định lý Pitt)
 Cho $h \colon \mathbb{R} \to \mathbb{R}$ bị chặn, đo được và giảm chậm tại $+\infty$, và cho $c \in \mathbb{R}$. Giả sử một trong các điều kiện sau đúng.
 
 1. Có $k \in L^1(\mathbb{R})$ thỏa mãn $\hat k(\xi) \ne 0$ với mọi $\xi \in \mathbb{R}$ và $(k * h)(x) \to c \, \hat k(0)$ khi $x \to \infty$.
@@ -86,6 +95,9 @@ Khi đó $h(x) \to c$ khi $x \to \infty$.
 Cho $\varepsilon > 0$, và lấy $\delta$ và $X$ như trong @def:taub-slowly-decreasing. Theo @thm:taub-wiener hoặc @cor:taub-wiener-family, ta biết các giới hạn đối với các nhân $\frac1\delta \mathbf{1}_{[-\delta, 0]}$ và $\frac1\delta \mathbf{1}_{[0, \delta]}$, vốn có tích phân bằng 1:
 $$ \frac1\delta \int_x^{x + \delta} h(y) \, dy \to c , \qquad \frac1\delta \int_{x - \delta}^{x} h(y) \, dy \to c \qquad (x \to \infty) . $$
 Với $x \ge X$ và $x \le y \le x + \delta$ ta có $h(x) \le h(y) + \varepsilon$. Lấy trung bình theo $y$, ta được $h(x) \le \frac1\delta \int_x^{x+\delta} h \, dy + \varepsilon$, nên giới hạn trên của $h$ không vượt quá $c + \varepsilon$. Với $x \ge X + \delta$ và $x - \delta \le y \le x$ ta có $h(x) \ge h(y) - \varepsilon$. Cũng như vậy, giới hạn dưới của $h$ ít nhất là $c - \varepsilon$. Vì $\varepsilon$ tùy ý, $h(x) \to c$.
+:::
+
+::: lean thm:taub-pitt
 :::
 
 Đây là **định lý Pitt**, ở dạng mà ta cần. Muốn dùng định lý cho một bài toán cụ thể, ta kiểm tra ba điều: $h$ bị chặn, $h$ giảm chậm, và $\hat k$ không có không điểm. Điều thứ nhất rất dễ bị quên.

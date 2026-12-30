@@ -20,7 +20,7 @@ title: Solutions
 :::
 
 ::: answer chk:logl-change-base
-1. $\log_7 100 = \frac{2}{\log 7} \approx 2.367$, and $7^{2.367} \approx 100.0$.
+1. $\log_7 100 = \frac{2}{\log 7} \approx 2.367$, and $7^{2.367} \approx 100.1$.
 2. $\log_{27} 3 = \frac13$, since $27^{1/3} = 3$. Next, $\log_9 27 = \frac{\log_3 27}{\log_3 9} = \frac32$.
 3. $\log_{25} x = \frac{\log_5 x}{\log_5 25} = \frac12 \log_5 x$.
 4. $\frac{\ln 5}{\ln 2} \cdot \frac{\ln 8}{\ln 5} = \frac{\ln 8}{\ln 2} = \log_2 8 = 3$.
@@ -117,7 +117,7 @@ Since $\log_2 3 > 0$, suppose that $\log_2 3 = \frac{p}{q}$ with $p, q \ge 1$. T
 :::
 
 ::: hint exr:logl-squares-scale
-The mark $x^2$ of the A scale is at the distance $\frac{k}{2} \log x^2 = k \log x$. For $\sqrt{20}$, find 20 on the right half of the A scale, and read about 4.47 on the D scale.
+The mark $x^2$ of the A scale is at the distance $\frac{k}{2} \log x^2 = k \log x$. For $\sqrt{20}$, find 20 on the right half of the A scale, and read about 4.47 on the D scale. The left half of the A scale runs from 1 to 10, and the right half from 10 to 100.
 :::
 
 ::: hint exr:logl-product-base

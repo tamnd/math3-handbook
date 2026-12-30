@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S18-exponentials-and-logarithms/01-doubling/exercises.md
-source_hash: "b988e648"
+source_hash: "a74f198f"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Với những $r \ge -1$ và những số tự nhiên $n \ge 0$ nào thì bất 
 :::
 
 ::: exercise exr:dbl-slow-factor {level=3}
-Hãy dùng @prop:dbl-wins để đưa ra một số tự nhiên $n$ với $1.01^n > 1000n$. Một máy tính tìm ra rằng $n$ nhỏ nhất như vậy là 1424. Vì sao $n$ của bạn lớn hơn nhiều đến thế?
+Hãy dùng @prop:dbl-wins để đưa ra một số tự nhiên $n$ với $1.01^n > 1000n$. Một máy tính tìm ra rằng $n \ge 1$ nhỏ nhất như vậy là 1424. Vì sao $n$ của bạn lớn hơn nhiều đến thế?
 :::
 
 ::: exercise exr:dbl-squaring {level=3 source=biruni1879}

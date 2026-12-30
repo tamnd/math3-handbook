@@ -22,6 +22,9 @@ An element $x \in {}^*\mathbb{R}$ is *finite* if $\lvert x \rvert < r$ for some 
 2. Let $x = r + \delta$ and $y = s + \delta'$ with real $r$, $s$ and infinitely small $\delta$, $\delta'$. Then $(x + y) - (r + s) = \delta + \delta'$, and this is infinitely small. Next, $xy - rs = r \delta' + s \delta + \delta \delta'$. For each real $t$ with $0 < t < 1$ we have $\lvert \delta \rvert < t$ and $\lvert \delta' \rvert < t$, so the absolute value is less than $(\lvert r \rvert + \lvert s \rvert + 1) t$. Since $t$ is arbitrary, $xy \approx rs$. A number that is infinitely near a real number is finite. Finally, suppose $r > s$ and let $t = (r - s)/2$. Then $x > r - t = s + t > y$. So $x \leq y$ implies $r \leq s$.
 :::
 
+::: lean prop:ulpr-standard-part
+:::
+
 The number $1/\varepsilon$ can serve as a magnification, as in @fig:ulpr-hyperreal.
 
 ::: figure fig:ulpr-hyperreal {fig=f8-ulpr-hyperreal width=0.95}
@@ -45,6 +48,9 @@ Conversely, suppose that $f$ is not uniformly continuous. Then there are a real 
 The proof of part 1 is the same, with the real number $a$ in place of $v$, $y$ and $y(i)$.
 :::
 
+::: lean thm:ulpr-continuity
+:::
+
 In part 1 one of the points is a real number in $A$. In part 2 both points run through ${}^*A$, and they need not be near any point of $A$.
 
 ::: example ex:ulpr-one-over-x (The function $1/x$ on $(0, 1)$)
@@ -61,6 +67,9 @@ A continuous function $f \colon [a, b] \to \mathbb{R}$ is uniformly continuous.
 
 ::: proof
 Let $x \approx y$ in ${}^*[a, b]$. By transfer $a \leq x \leq b$, so $x$ is finite. Let $r = \operatorname{st}(x) = \operatorname{st}(y)$. Then $a \leq r \leq b$ by @prop:ulpr-standard-part. Since $f$ is continuous at $r$, we get ${}^*f(x) \approx f(r) \approx {}^*f(y)$.
+:::
+
+::: lean cor:ulpr-heine-cantor
 :::
 
 ::: check chk:ulpr-hyperreals

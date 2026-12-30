@@ -1,0 +1,11 @@
+key: glasserman2003
+type: book
+authors: [Paul Glasserman]
+title: Monte Carlo Methods in Financial Engineering
+publisher: Springer
+series: Stochastic Modelling and Applied Probability
+year: 2003
+doi: 10.1007/978-0-387-21617-1
+isbn: 978-0-387-21617-1
+open: false
+note: A book on Monte Carlo methods for the pricing of financial derivatives; Chapter 4 treats variance reduction.

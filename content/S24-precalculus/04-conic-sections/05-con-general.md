@@ -15,7 +15,7 @@ Find the curve $4x^2 + 9y^2 - 16x + 18y - 11 = 0$. Group and take out the leadin
 $$ 4\left(x^2 - 4x\right) + 9\left(y^2 + 2y\right) = 11. $$
 Complete the squares inside the brackets: $x^2 - 4x = (x - 2)^2 - 4$ and $y^2 + 2y = (y + 1)^2 - 1$. Then
 $$ 4(x - 2)^2 - 16 + 9(y + 1)^2 - 9 = 11, \quad\text{so}\quad 4(x - 2)^2 + 9(y + 1)^2 = 36. $$
-Divide by 36: $\frac{(x - 2)^2}{9} + \frac{(y + 1)^2}{4} = 1$. This is the ellipse of @ex:con-ellipse-read with the semi-axes 3 and 2, shifted so that its centre is $(2, -1)$. Its vertices are $(2 \pm 3, -1)$, that is, $(-1, -1)$ and $(5, -1)$, and with $c = \sqrt{9 - 4} = \sqrt{5}$ its foci are $\left(2 \pm \sqrt{5}, -1\right)$.
+Divide by 36: $\frac{(x - 2)^2}{9} + \frac{(y + 1)^2}{4} = 1$. This is an ellipse as in @ex:con-ellipse-read, but with the semi-axes 3 and 2, and shifted so that its centre is $(2, -1)$. Its vertices are $(2 \pm 3, -1)$, that is, $(-1, -1)$ and $(5, -1)$, and with $c = \sqrt{9 - 4} = \sqrt{5}$ its foci are $\left(2 \pm \sqrt{5}, -1\right)$.
 :::
 
 ::: example ex:con-general-hyperbola (A hyperbola in disguise)

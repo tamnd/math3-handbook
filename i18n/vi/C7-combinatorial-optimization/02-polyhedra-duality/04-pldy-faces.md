@@ -1,7 +1,7 @@
 ---
 title: "Các mặt"
 source: content/C7-combinatorial-optimization/02-polyhedra-duality/04-pldy-faces.md
-source_hash: "16e4fd93"
+source_hash: "b4e2347b"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,16 +19,22 @@ Cho $P$ là một tập đa diện trong $\mathbb{R}^n$, $c$ là một vectơ h�
 2. Một **mặt của tập đa diện** $P$ là một tập $\{x \in P : cx = \delta\}$, trong đó $cx \le \delta$ là một bất đẳng thức hợp lệ của $P$. Ta nói rằng bất đẳng thức *xác định* mặt này.
 :::
 
+::: lean def:pldy-face
+:::
+
 Hàng $c = 0$ được phép dùng. Bất đẳng thức $0x \le 0$ xác định mặt $P$, và $0x \le 1$ xác định mặt rỗng. *Vậy trong tập sách này, $P$ và $\emptyset$ là các mặt của $P$.* Các mặt còn lại là các mặt *thực sự*. Với $P$ khác rỗng, bất đẳng thức cũng có thể quá yếu: $x_1 \le 5$ hợp lệ với hình lập phương và xác định mặt rỗng.
 
 Các bất đẳng thức hợp lệ của một tập đa diện là những bất đẳng thức mà các hàng của nó chứng minh được.
 
-::: corollary cor:pldy-valid (Mọi bất đẳng thức hợp lệ) {lean="none: một hệ quả ngắn của tính đối ngẫu"}
+::: corollary cor:pldy-valid (Mọi bất đẳng thức hợp lệ)
 Cho $P = \{x : Ax \le b\}$ khác rỗng. Khi đó $cx \le \delta$ hợp lệ với $P$ khi và chỉ khi có $y \ge 0$ với $yA = c$ và $yb \le \delta$.
 :::
 
 ::: proof
 Nếu $y$ là một vectơ như thế và $x \in P$, thì $cx = yAx \le yb \le \delta$. Ngược lại, cho bất đẳng thức hợp lệ. Khi đó $\max \{cx : x \in P\}$ hữu hạn, và dạng chính của tính đối ngẫu (@prop:pldy-duality) cho $y \ge 0$ với $yA = c$ và $yb = \max \{cx : x \in P\} \le \delta$.
+:::
+
+::: lean cor:pldy-valid
 :::
 
 Với một $P$ rỗng, mọi bất đẳng thức đều hợp lệ, và hệ quả có thể sai. Chẳng hạn, không bội nào của $0x \le -1$ cho $c = 1$.

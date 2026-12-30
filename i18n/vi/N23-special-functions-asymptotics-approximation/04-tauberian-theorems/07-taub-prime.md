@@ -1,7 +1,7 @@
 ---
 title: "Định lý số nguyên tố"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/07-taub-prime.md
-source_hash: "6ddbd17d"
+source_hash: "a466b7fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mặt khác, $T(x) = \sum_{m \le x} \ln m$ gần bằng một tích phân. Với
 $$ |T(x) - (x \ln x - x + 1)| \le \ln x , \qquad x \ge 1 . $$ {#eq:taub-factorial-size}
 Hai công thức này chứng minh @eq:taub-factorial-mean. Ứng dụng đầu tiên của @eq:taub-factorial-identity là một cận của $\psi$.
 
-::: lemma lem:taub-chebyshev (Cận Chebyshev) {lean="none: Mathlib có bổ đề này; mối liên hệ sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:taub-chebyshev (Cận Chebyshev)
 Với mọi $x > 0$ ta có $\psi(x) \le 3x$.
 :::
 
@@ -26,6 +26,9 @@ $$ \psi(x) - \psi \Big( \frac x2 \Big) \le x \ln 2 + \ln x . $$
 Ta áp dụng cận này cho $x, \frac x2, \frac x4, \dots$ chừng nào số đó còn ít nhất bằng 2. Có nhiều nhất $\frac{\ln x}{\ln 2}$ số như vậy, và $\psi$ bằng 0 tại số tiếp theo. Vậy $\psi(x) \le 2x \ln 2 + \frac{(\ln x)^2}{\ln 2}$. Hàm $\frac{(\ln x)^2}{x}$ đạt giá trị lớn nhất $\frac{4}{e^2}$ tại $x = e^2$. Từ đó $\psi(x) \le (1.387 + 0.782) \, x < 3x$.
 :::
 
+::: lean lem:taub-chebyshev
+:::
+
 Hằng số 3 còn xa giá trị thật, nhưng với ta thì hằng số nào cũng đủ. Theo một chương trình, giá trị lớn nhất của $\psi(n)/n$ với $n \le 10^6$ là $1.0388$, đạt tại $n = 113$.
 
 ## Một tích chập có giới hạn đã biết
@@ -34,7 +37,7 @@ Hằng số 3 còn xa giá trị thật, nhưng với ta thì hằng số nào c
 $$ h(u) = \begin{cases} e^{-u} \psi(e^u) & (u \ge 0) , \\ 0 & (u < 0) , \end{cases} \qquad k(v) = \begin{cases} e^{-v} \lfloor e^v \rfloor & (v \ge 0) , \\ 0 & (v < 0) . \end{cases} $$ {#eq:taub-prime-functions}
 Cả hai hàm bị chặn, và cả hai bằng 0 trên nửa trục âm. Vậy $(h * k)(u) = \int_0^u h(u - v) k(v) \, dv$ là một tích phân hữu hạn với $u \ge 0$, và bằng 0 với $u < 0$.
 
-::: lemma lem:taub-ingham (Trung bình của ψ) {lean="none: Mathlib có cận Chebyshev, và không có tích chập nào thuộc loại này"}
+::: lemma lem:taub-ingham (Trung bình của ψ)
 Với $u \ge 0$ ta có
 $$ | (h * k)(u) - (u - 2) | \le e^{-u} \Big( 2 + u + \frac{u^2}{2} \Big) . $$
 :::
@@ -45,6 +48,9 @@ $$ \int_1^x T(t) \, \frac{dt}{t} = \sum_{n \le x} \int_n^x \psi \Big( \frac tn \
 Trong tích phân cuối, ta đặt $y = x e^{-v}$. Tích phân này trở thành $\int_0^u \lfloor e^v \rfloor \, \psi(e^{u - v}) \, dv = e^u (h * k)(u)$. Do đó
 $$ (h * k)(u) = \frac1x \int_1^x T(t) \, \frac{dt}{t} . $$
 Theo @eq:taub-factorial-size, $\frac{T(t)}{t}$ khác $\ln t - 1 + \frac1t$ một lượng không vượt quá $\frac{\ln t}{t}$. Tích phân của $\ln t - 1 + \frac1t$ trên $[1, x]$ là $x \ln x - 2x + 2 + \ln x$, và tích phân của $\frac{\ln t}{t}$ là $\frac12 (\ln x)^2$. Chia cho $x = e^u$, ta được khẳng định.
+:::
+
+::: lean lem:taub-ingham
 :::
 
 Hàm $k$ không khả tích, vì $k(v) \to 1$. Điều đó phù hợp với sự tăng của $h * k$. Ta khử sự tăng này bằng một tổ hợp các bản tịnh tiến. Đặt
@@ -61,7 +67,7 @@ Nhân $K$ trên $[0, 6]$. Với $n = 1, 2, 3, \dots$, nhân này nhảy lên $\f
 
 ## Biến đổi của nhân
 
-::: lemma lem:taub-kernel-transform (Biến đổi của K) {lean="none: Mathlib không có biến đổi của nhân này, nhưng có định lý nói rằng hàm zeta khác 0 khi phần thực ít nhất bằng 1"}
+::: lemma lem:taub-kernel-transform (Biến đổi của K)
 Cho $\xi \in \mathbb{R}$ và $z = 2\pi i \xi$. Khi đó $\hat K(0) = 1 + \sqrt2$, và với $\xi \ne 0$,
 $$ \hat K(\xi) = \big( 2 - e^{-z} - e^{-\sqrt2 \, z} \big) \, \frac{\zeta(1 + z)}{1 + z} . $$ {#eq:taub-kernel-transform}
 Hơn nữa, $\hat K(\xi) \ne 0$ với mọi $\xi \in \mathbb{R}$.
@@ -75,6 +81,9 @@ Theo @thm:fub-fubini, ta được phép đổi thứ tự, vì cùng phép tính
 *Giới hạn.* Đặt $z = \sigma + 2\pi i \xi$ và cho $\sigma \to 0+$. Ở vế trái, $|K(v) e^{-zv}| \le |K(v)|$, nên định lý hội tụ bị trội (@thm:mct-dominated) cho $\hat K(\xi)$. Ở vế phải, trước hết xét $\xi \ne 0$. Khi đó $\zeta$ liên tục tại $1 + 2\pi i \xi$ theo @thm:gz-zeta-continuation, và ta được công thức. Với $\xi = 0$, cũng định lý ấy nói rằng $z \, \zeta(1 + z) \to 1$ khi $z \to 0$. Hơn nữa, $\frac1z (2 - e^{-z} - e^{-\sqrt2 z}) \to 1 + \sqrt2$. Vậy $\hat K(0) = 1 + \sqrt2$.
 
 *Không có không điểm.* Cho $\xi \ne 0$. Theo @thm:gz-no-zeros-line, $\zeta(1 + 2\pi i \xi) \ne 0$. Giả sử $e^{-iy} + e^{-i \sqrt2 y} = 2$ với $y = 2\pi \xi$. Hai số có giá trị tuyệt đối 1 chỉ có tổng bằng 2 nếu cả hai bằng 1. Vậy $y = 2\pi m$ và $\sqrt2 \, y = 2\pi n$ với các số nguyên $m, n$, và $m \ne 0$. Khi đó $\sqrt2 = \frac nm$, và đẳng thức này sai.
+:::
+
+::: lean lem:taub-kernel-transform
 :::
 
 Bây giờ ta thấy vì sao $K$ có hai độ dời khác nhau. Với $2k(v) - 2k(v - 1)$, thừa số sẽ là $2 (1 - e^{-z})$, và thừa số này bằng 0 tại mỗi số nguyên $\xi$. Một độ dời thứ hai không phải là bội hữu tỉ của độ dời thứ nhất loại bỏ mọi không điểm này, trừ không điểm tại $\xi = 0$, nơi cực điểm của $\zeta$ triệt tiêu nó. Nhưng ở gần một điểm mà cả hai số $e^{-z}$ và $e^{-\sqrt2 z}$ đều gần 1, thừa số nhỏ.
@@ -121,7 +130,7 @@ for i := 1; i < n; i++ {
 
 ## Định lý
 
-::: theorem thm:taub-prime-number (Định lý số nguyên tố) {lean="none: Mathlib có định lý này; mối liên hệ sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:taub-prime-number (Định lý số nguyên tố)
 Khi $x \to \infty$,
 $$ \frac{\psi(x)}{x} \to 1 \qquad \text{và} \qquad \frac{\pi(x) \ln x}{x} \to 1 . $$
 :::
@@ -143,6 +152,9 @@ Vậy $h$ giảm chậm, với $\delta = \frac\varepsilon3$ và $X = 0$.
 *Bước 3. Từ $\psi$ đến $\pi$.* Một số nguyên tố $p \le x$ đóng góp $\ln p$ vào $\psi(x)$ với mỗi lũy thừa $p^j \le x$. Với mỗi $p$, tổng các đóng góp này không vượt quá $\ln x$. Vậy $\psi(x) \le \pi(x) \ln x$, và giới hạn dưới của $\pi(x) \ln x/x$ ít nhất bằng 1. Để có chiều còn lại, cho $0 < \alpha < 1$ và $x > 1$. Khi đó
 $$ \psi(x) \ge \sum_{x^\alpha < p \le x} \ln p \ge \alpha \ln x \, \big( \pi(x) - x^\alpha \big) , \qquad \text{nên} \qquad \frac{\pi(x) \ln x}{x} \le \frac{\psi(x)}{\alpha x} + \frac{\ln x}{x^{1 - \alpha}} . $$ {#eq:taub-pi-from-psi}
 Giới hạn trên của vế trái không vượt quá $\frac1\alpha$ với mỗi $\alpha < 1$, nên không vượt quá 1.
+:::
+
+::: lean thm:taub-prime-number
 :::
 
 N5 phát biểu định lý này mà không chứng minh (@thm:gz-prime-number). T3 chứng minh định lý bằng tích phân chu tuyến của Newman, và mục Liên kết của chương này so sánh hai chứng minh. Cả hai dùng cùng những thông tin về $\zeta$: hàm này chỉnh hình ở gần đường thẳng $\operatorname{Re} s = 1$, trừ cực điểm đơn tại 1, và không có không điểm nào trên đường thẳng này. Trong chứng minh của ta, sự kiện thứ nhất có mặt trong công thức của $\hat K$, còn sự kiện thứ hai nói rằng ta được phép chia cho $\hat K$. Ta không cần cận nào cho độ lớn của $\zeta$. Bước đi từ trung bình đến $\psi$ là @thm:taub-wiener, và chương này có chứng minh đầy đủ của định lý đó.

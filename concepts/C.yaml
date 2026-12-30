@@ -8718,6 +8718,85 @@
   home: C13/01-monte-carlo-integration/07-mcin-sequential
   prerequisites: [stopping-time, confidence-interval]
   mathlib: none
+- id: antithetic-variates
+  term:
+    en: antithetic variates
+    vi: biến đối nghịch
+  forms:
+    en: [antithetic variate, antithetic pair, antithetic pairs]
+    vi: [cặp đối nghịch]
+  home: C13/03-variance-reduction/02-vred-antithetic
+  prerequisites: [monte-carlo-estimator, covariance]
+  mathlib: none
+- id: control-variate
+  term:
+    en: control variate
+    vi: biến điều khiển
+  forms:
+    en: [control variates]
+    vi: [các biến điều khiển]
+  home: C13/03-variance-reduction/03-vred-control
+  prerequisites: [monte-carlo-estimator, covariance]
+  mathlib: none
+- id: regression-estimator
+  term:
+    en: regression estimator
+    vi: ước lượng hồi quy
+  forms:
+    en: [regression estimators]
+    vi: [các ước lượng hồi quy]
+  home: C13/03-variance-reduction/08-vred-compare
+  prerequisites: [control-variate]
+  mathlib: none
+- id: stratified-estimator
+  term:
+    en: stratified estimator
+    vi: ước lượng phân tầng
+  forms:
+    en: [stratified estimators]
+    vi: [các ước lượng phân tầng]
+  home: C13/03-variance-reduction/04-vred-stratified
+  prerequisites: [monte-carlo-estimator, variance]
+  mathlib: none
+- id: neyman-allocation
+  term:
+    en: Neyman allocation
+    vi: phân bổ Neyman
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/04-vred-stratified
+  prerequisites: [stratified-estimator]
+  mathlib: none
+- id: latin-hypercube-sampling
+  term:
+    en: Latin hypercube sampling
+    vi: lấy mẫu siêu lập phương Latin
+  forms:
+    en: [Latin hypercube sample, Latin hypercube]
+    vi: [mẫu siêu lập phương Latin]
+  home: C13/03-variance-reduction/06-vred-latin
+  prerequisites: [stratified-estimator, uniform-distribution]
+  mathlib: none
+- id: conditional-monte-carlo
+  term:
+    en: conditional Monte Carlo
+    vi: Monte Carlo có điều kiện
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/07-vred-conditional
+  prerequisites: [conditional-expectation, monte-carlo-estimator]
+  mathlib: none
+- id: common-random-numbers
+  term:
+    en: common random numbers
+    vi: số ngẫu nhiên chung
+  forms:
+    en: []
+    vi: []
+  home: C13/03-variance-reduction/07-vred-conditional
+  prerequisites: [monte-carlo-estimator, covariance]
 # C13 Monte Carlo Methods, Chapter 2
 - id: linear-congruential-generator
   term:

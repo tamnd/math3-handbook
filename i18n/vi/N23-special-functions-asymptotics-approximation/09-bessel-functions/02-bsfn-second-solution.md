@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm thứ hai"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/02-bsfn-second-solution.md
-source_hash: "1ef79e7b"
+source_hash: "29d22c29"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Nếu $c \ne 0$ thì $f$ và $g$ cho mọi nghiệm. Thật vậy, với một n
 $$ w \, W(f, g) = W(w, g) \, f + W(f, w) \, g $$
 đúng với mọi hàm, và mỗi định thức Wronski trong ba định thức này là một hằng số chia cho $z$. Vậy $w = \alpha f + \beta g$ với các hằng số $\alpha$ và $\beta$.
 
-::: proposition prop:bsfn-wronskian (Định thức Wronski của $J_\nu$ và $J_{-\nu}$) {lean="none: Mathlib có hàm Bessel loại một nhưng không có phương trình vi phân nào cho nó; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:bsfn-wronskian (Định thức Wronski của $J_\nu$ và $J_{-\nu}$)
 Với mỗi $\nu \in \mathbb{C}$ và mỗi $z$ trong mặt phẳng có vết cắt,
 $$ W(J_\nu, J_{-\nu})(z) = - \frac{2 \sin \nu\pi}{\pi z} . $$ {#eq:bsfn-wronskian}
 :::
@@ -46,17 +46,23 @@ $$ c = \frac{-\nu - \nu}{\Gamma(1 + \nu) \, \Gamma(1 - \nu)} = - \frac{2 \nu}{\G
 Theo công thức phản xạ (@thm:gz-reflection), $\Gamma(1 + \nu) \Gamma(1 - \nu) = \nu \, \Gamma(\nu) \Gamma(1 - \nu) = \frac{\nu\pi}{\sin \nu\pi}$. Từ đó $c = -\frac{2 \sin \nu\pi}{\pi}$.
 :::
 
+::: lean prop:bsfn-wronskian
+:::
+
 Vậy $J_\nu$ và $J_{-\nu}$ cho mọi nghiệm nếu $\nu$ không phải là số nguyên. Khi $\nu$ là số nguyên, mỗi hàm là một bội của hàm kia, và ta còn thiếu một nghiệm. Một tổ hợp của hai hàm này với thừa số $1/\sin \nu\pi$ khắc phục được điều đó.
 
 ## Các hàm Bessel loại hai
 
-::: definition def:bsfn-second (Hàm Bessel loại hai) {lean="none: Mathlib không có hàm Bessel loại hai"}
+::: definition def:bsfn-second (Hàm Bessel loại hai)
 Cho $z$ thuộc mặt phẳng có vết cắt. Nếu $\nu$ không phải là số nguyên thì
 $$ Y_\nu(z) = \frac{J_\nu(z) \cos \nu\pi - J_{-\nu}(z)}{\sin \nu\pi} . $$ {#eq:bsfn-second}
 Với $n$ nguyên, ta đặt $Y_n(z) = \lim_{\nu \to n} Y_\nu(z)$. Hàm $Y_\nu$ là hàm Bessel loại hai cấp $\nu$.
 :::
 
-::: theorem thm:bsfn-second-solution (Nghiệm thứ hai) {lean="none: Mathlib không có hàm Bessel loại hai"}
+::: lean def:bsfn-second
+:::
+
+::: theorem thm:bsfn-second-solution (Nghiệm thứ hai)
 
 1. Giới hạn trong @def:bsfn-second tồn tại, và với mỗi $z$ trong mặt phẳng có vết cắt, $\nu \mapsto Y_\nu(z)$ là hàm nguyên.
 2. Với mỗi $\nu \in \mathbb{C}$, hàm $Y_\nu$ chỉnh hình trên mặt phẳng có vết cắt và là nghiệm của @eq:bsfn-equation, và
@@ -80,6 +86,9 @@ $$ \partial_\nu \, \frac{(z/2)^{\nu + 2m}}{\Gamma(\nu + m + 1)} \bigg|_{\nu = 0}
 Ta nhân với $(-1)^m/m!$ rồi lấy tổng:
 $$ Y_0(z) = \frac2\pi \bigg[ \Big( \operatorname{Log} \frac z2 + \gamma \Big) J_0(z) - \sum_{m=1}^{\infty} \frac{(-1)^m H_m}{(m!)^2} \Big( \frac z2 \Big)^{2m} \bigg] . $$ {#eq:bsfn-y0}
 Với $z = x > 0$, từng số hạng của công thức này trùng với số hạng của @eq:frob-y0.
+:::
+
+::: lean thm:bsfn-second-solution
 :::
 
 @fig:bsfn-first cho thấy các hàm đầu tiên của cả hai loại. Khi $x \to 0$, các hàm $Y_n$ tiến tới $-\infty$, và mặt trống không thể dùng chúng.

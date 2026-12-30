@@ -8936,6 +8936,72 @@
   home: A14/04-priestley-duality/08-prd-spectral
   prerequisites: [priestley-space]
   mathlib: SpectralSpace
+# A14 Lattices and Universal Algebra, Chapter 5: ordered groups and Hölder's theorem.
+- id: partially-ordered-group
+  term:
+    en: partially ordered group
+    vi: nhóm sắp thứ tự bộ phận
+  forms:
+    en: [partially ordered groups]
+    vi: [các nhóm sắp thứ tự bộ phận]
+  home: A14/05-ordered-groups-holder/02-ogh-po-groups
+  prerequisites: [group, partial-order]
+- id: positive-cone
+  term:
+    en: positive cone
+    vi: nón dương
+  forms:
+    en: [positive cones]
+    vi: [các nón dương]
+  home: A14/05-ordered-groups-holder/02-ogh-po-groups
+  prerequisites: [partially-ordered-group]
+- id: ordered-group
+  term:
+    en: ordered group
+    vi: nhóm sắp thứ tự
+  forms:
+    en: [ordered groups, totally ordered group, totally ordered groups]
+    vi: [các nhóm sắp thứ tự, nhóm sắp thứ tự toàn phần, các nhóm sắp thứ tự toàn phần]
+  home: A14/05-ordered-groups-holder/02-ogh-po-groups
+  prerequisites: [partially-ordered-group, total-order]
+- id: lattice-ordered-group
+  term:
+    en: lattice-ordered group
+    vi: nhóm sắp thứ tự dàn
+  forms:
+    en: [lattice-ordered groups, l-group, l-groups]
+    vi: [các nhóm sắp thứ tự dàn, l-nhóm, các l-nhóm]
+  home: A14/05-ordered-groups-holder/03-ogh-l-groups
+  prerequisites: [partially-ordered-group, lattice-order]
+- id: archimedean-ordered-group
+  term:
+    en: Archimedean ordered group
+    vi: nhóm sắp thứ tự Archimedes
+  forms:
+    en: [Archimedean ordered groups, Archimedean group, Archimedean groups]
+    vi: [các nhóm sắp thứ tự Archimedes, nhóm Archimedes, các nhóm Archimedes]
+  home: A14/05-ordered-groups-holder/04-ogh-archimedean
+  prerequisites: [ordered-group, archimedean-property]
+  mathlib: MulArchimedean
+- id: holder-theorem
+  term:
+    en: Hölder's theorem
+    vi: định lý Hölder
+  forms:
+    en: [theorem of Hölder]
+    vi: [định lý của Hölder]
+  home: A14/05-ordered-groups-holder/05-ogh-holder
+  prerequisites: [archimedean-ordered-group, complete-ordered-field]
+  mathlib: Archimedean.exists_orderAddMonoidHom_real_injective
+- id: convex-subgroup
+  term:
+    en: convex subgroup
+    vi: nhóm con lồi
+  forms:
+    en: [convex subgroups]
+    vi: [các nhóm con lồi]
+  home: A14/05-ordered-groups-holder/06-ogh-convex
+  prerequisites: [ordered-group, subgroup]
 - id: semiregular-action
   term:
     en: semiregular action

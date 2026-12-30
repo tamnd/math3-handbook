@@ -1,7 +1,7 @@
 ---
 title: Tổng và tích của các căn của đơn vị
 source: content/S23-vectors-and-complex-numbers/10-roots-of-unity/03-sums-and-products.md
-source_hash: "8fcd11be"
+source_hash: "39dcf088"
 translator: agent
 reviewed_by: ""
 ---

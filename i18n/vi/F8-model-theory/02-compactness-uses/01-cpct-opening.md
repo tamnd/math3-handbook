@@ -1,7 +1,7 @@
 ---
 title: "Một bản đồ vô hạn với bốn màu"
 source: content/F8-model-theory/02-compactness-uses/01-cpct-opening.md
-source_hash: "762703b2"
+source_hash: "c07c4621"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,9 @@ Nếu $V$ rỗng thì không có gì để tô. Cho $V$ khác rỗng.
 *Bước 4, một mô hình của phần hữu hạn.* Lấy một cách tô $k$ màu cho đồ thị con cảm sinh trên $W$. Cho miền là $V$, cho $c_v$ có giá trị $v$, và cho $P_i$ là tập các đỉnh trong $W$ có màu $i$. Các câu của phần hữu hạn chỉ nói về các đỉnh trong $W$, và với các đỉnh ấy chúng đúng.
 
 Theo tính compact (@thm:lsk-compactness), tập $\Sigma$ có một mô hình $\mathfrak{M}$. Cho đỉnh $v$ màu $i$ nhỏ nhất có $\mathfrak{M} \models P_i(c_v)$. Theo loại câu thứ nhất, có một $i$ như vậy. Theo loại câu thứ hai, hai đầu của một cạnh không bao giờ nhận cùng một $i$. Vậy đây là một cách tô $k$ màu của $G$.
+:::
+
+::: lean thm:cpct-de-bruijn-erdos
 :::
 
 Mô hình $\mathfrak{M}$ có thể có những phần tử không phải là đỉnh. Ta chỉ nhìn vào các tên $c_v$, và mỗi đỉnh đều có một tên.

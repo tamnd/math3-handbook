@@ -1,7 +1,7 @@
 ---
-title: "Mọi hàm số có một phần chẵn và một phần lẻ"
+title: "Phần chẵn và phần lẻ của một hàm số"
 source: content/S17-functions-and-graphs/03-symmetry/04-eo-split.md
-source_hash: "1541372d"
+source_hash: "ea23211c"
 translator: agent
 reviewed_by: ""
 ---

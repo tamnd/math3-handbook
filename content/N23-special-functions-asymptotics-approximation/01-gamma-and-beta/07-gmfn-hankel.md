@@ -58,7 +58,7 @@ The modulus of the exponential factor is $e^{\mu (1 - u^2)}$. So the integrand d
 
 The Hankel contour is also useful when it is opened to a vertical line. This needs $\operatorname{Re} a > 1$, since the exponential function does not decay on a vertical line.
 
-::: proposition prop:gmfn-cauchy-beta (Cauchy's beta integral) {lean="none: Mathlib does not have this integral"}
+::: proposition prop:gmfn-cauchy-beta (Cauchy's beta integral)
 Let $a, b \in \mathbb{C}$ with $\operatorname{Re}(a + b) > 1$. Then, with principal powers,
 $$ \int_{-\infty}^{\infty} (1 + it)^{-a} (1 - it)^{-b} \, dt = \pi \, 2^{2-a-b} \, \frac{\Gamma(a + b - 1)}{\Gamma(a) \, \Gamma(b)} , $$ {#eq:gmfn-cauchy-beta}
 and the integral converges absolutely. If $a$ or $b$ is in $\{0, -1, -2, \dots\}$, the right side is 0.
@@ -77,6 +77,9 @@ Fubini's theorem (@thm:fub-fubini) allows the exchange, because $\int |(1 + it)^
 $$ \frac{2\pi}{\Gamma(a)} \int_0^\infty s^{a + b - 2} e^{-2s} \, ds = \frac{2\pi}{\Gamma(a)} \, 2^{1-a-b} \, \Gamma(a + b - 1) . $$
 
 *The general case.* By the bound at the start and @lem:gmfn-parameter, both sides of @eq:gmfn-cauchy-beta are holomorphic in $a$ for fixed $b$, and in $b$ for fixed $a$, on the half-plane $\operatorname{Re}(a + b) > 1$. First fix $b$ with $\operatorname{Re} b > 0$. The two sides agree for $\operatorname{Re} a > 1$, so by @thm:cif-identity they agree for $\operatorname{Re} a > 1 - \operatorname{Re} b$. Now fix any $a \in \mathbb{C}$. The two sides agree for all $b$ with $\operatorname{Re} b > \max(0, 1 - \operatorname{Re} a)$, so they agree for $\operatorname{Re} b > 1 - \operatorname{Re} a$.
+:::
+
+::: lean prop:gmfn-cauchy-beta
 :::
 
 ::: example ex:gmfn-cauchy-numbers (Two tests)

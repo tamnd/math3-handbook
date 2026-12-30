@@ -1,7 +1,7 @@
 ---
 title: "Đó là đường cônic nào?"
 source: content/S24-precalculus/04-conic-sections/05-con-general.md
-source_hash: "75683db1"
+source_hash: "68b88fb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Tìm đường cong $4x^2 + 9y^2 - 16x + 18y - 11 = 0$. Nhóm lại và đặt c
 $$ 4\left(x^2 - 4x\right) + 9\left(y^2 + 2y\right) = 11. $$
 Hoàn thành các bình phương trong ngoặc: $x^2 - 4x = (x - 2)^2 - 4$ và $y^2 + 2y = (y + 1)^2 - 1$. Khi đó
 $$ 4(x - 2)^2 - 16 + 9(y + 1)^2 - 9 = 11, \quad\text{nên}\quad 4(x - 2)^2 + 9(y + 1)^2 = 36. $$
-Chia cho 36: $\frac{(x - 2)^2}{9} + \frac{(y + 1)^2}{4} = 1$. Đây là đường elip của @ex:con-ellipse-read với các bán trục 3 và 2, được tịnh tiến để tâm của nó là $(2, -1)$. Các đỉnh của nó là $(2 \pm 3, -1)$, tức là $(-1, -1)$ và $(5, -1)$, và với $c = \sqrt{9 - 4} = \sqrt{5}$, các tiêu điểm của nó là $\left(2 \pm \sqrt{5}, -1\right)$.
+Chia cho 36: $\frac{(x - 2)^2}{9} + \frac{(y + 1)^2}{4} = 1$. Đây là một đường elip như trong @ex:con-ellipse-read, nhưng với các bán trục 3 và 2, và được tịnh tiến để tâm của nó là $(2, -1)$. Các đỉnh của nó là $(2 \pm 3, -1)$, tức là $(-1, -1)$ và $(5, -1)$, và với $c = \sqrt{9 - 4} = \sqrt{5}$, các tiêu điểm của nó là $\left(2 \pm \sqrt{5}, -1\right)$.
 :::
 
 ::: example ex:con-general-hyperbola (Một đường hypebol trá hình)

@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc tính toán
 source: content/P3-probability-theory/09-conditional-expectations/03-cexp-properties.md
-source_hash: "be121dba"
+source_hash: "f8210ad7"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ vì $G_0 \cap G \in \mathcal{G}$. Theo tính tuyến tính, điều này cũng �
 5. Đẳng thức thứ nhất là N6, @prop:radn-tower. Với đẳng thức thứ hai, $\mathbb{E}[X \mid \mathcal{H}]$ là $\mathcal{H}$-đo được, nên nó là $\mathcal{G}$-đo được, và phần 4 áp dụng cho biến $1$, với $Z = \mathbb{E}[X \mid \mathcal{H}]$, cho ta khẳng định.
 :::
 
+::: lean thm:cexp-properties
+:::
+
 Trên con xúc xắc, phần 4 nói rằng $\mathbb{E}[X \mathbf{1}_{\text{chẵn}} \mid \mathcal{G}] = \mathbf{1}_{\text{chẵn}} \, \mathbb{E}[X \mid \mathcal{G}]$, bằng $4$ trên các kết quả chẵn và bằng $0$ trên các kết quả lẻ. Phần 3 nói rằng $\frac12 \cdot 3 + \frac12 \cdot 4 = 3.5$. Theo ngôn ngữ dự đoán, quy tắc tháp nói rằng một dự đoán dựa trên ít thông tin hơn, lập từ một dự đoán dựa trên nhiều thông tin hơn, chính là dự đoán dựa trên ít thông tin hơn. σ-đại số nhỏ hơn luôn thắng.
 
 ## Tính độc lập
@@ -53,6 +56,9 @@ Nếu thông tin không liên quan đến $X$ thì nó không làm thay đổi d
 2. Đặt $Y = \mathbb{E}[X \mid \mathcal{G}]$, biến này là $\sigma(\mathcal{G}, \mathcal{K})$-đo được. Trước hết cho $X \ge 0$ với $\mathbb{E}[X] > 0$. Với $G \in \mathcal{G}$ và $K \in \mathcal{K}$, biến $\mathbf{1}_K$ độc lập với $X \mathbf{1}_G$ và với $Y \mathbf{1}_G$, nên
 $$ \mathbb{E}[X \mathbf{1}_{G \cap K}] = \mathbb{E}[X \mathbf{1}_G] \, \mathbb{P}(K) = \mathbb{E}[Y \mathbf{1}_G] \, \mathbb{P}(K) = \mathbb{E}[Y \mathbf{1}_{G \cap K}] . $$
 Các tập $G \cap K$ tạo thành một π-hệ sinh ra $\sigma(\mathcal{G}, \mathcal{K})$ và chứa $\Omega$. Các ánh xạ $A \mapsto \mathbb{E}[X \mathbf{1}_A]/\mathbb{E}[X]$ và $A \mapsto \mathbb{E}[Y \mathbf{1}_A]/\mathbb{E}[X]$ là các xác suất trùng nhau trên π-hệ đó, nên chúng trùng nhau trên $\sigma(\mathcal{G}, \mathcal{K})$ theo @thm:pspace-law-unique. Đây chính là @eq:cexp-defining cho $\sigma(\mathcal{G}, \mathcal{K})$. Nếu $\mathbb{E}[X] = 0$ thì $X = 0$ hầu chắc chắn, và không có gì phải chứng minh. Với $X$ tổng quát, tách $X = X^+ - X^-$.
+:::
+
+::: lean prop:cexp-independent
 :::
 
 Phần 2 được dùng cho xích Markov và martingale: nhiễu độc lập với quá khứ và với $X$ có thể được thêm vào thông tin.
@@ -76,6 +82,9 @@ Với mỗi số hữu tỉ $q$, đặt $\ell_q(x) = \varphi(q) + \varphi'_+(q)(
 Theo các phần 1 và 2 của @thm:cexp-properties, $\ell_q(\mathbb{E}[X \mid \mathcal{G}]) = \mathbb{E}[\ell_q(X) \mid \mathcal{G}] \le \mathbb{E}[\varphi(X) \mid \mathcal{G}]$ bên ngoài một tập có độ đo không $N_q$. Bên ngoài tập có độ đo không $\bigcup_q N_q$, điều này đúng đồng thời với mọi số hữu tỉ $q$, và lấy cận trên đúng theo $q$ cho ta khẳng định.
 :::
 
+::: lean thm:cexp-conditional-jensen
+:::
+
 Họ đếm được các đường thẳng là điểm mấu chốt của chứng minh. Mỗi bất đẳng thức giữa các kỳ vọng có điều kiện chỉ đúng bên ngoài tập có độ đo không riêng của nó, và hợp của không đếm được tập có độ đo không thì không nhất thiết có độ đo không.
 
 ::: proposition prop:cexp-contraction (Tính co trong $L^p$)
@@ -84,6 +93,9 @@ Cho $1 \le p < \infty$ và $X \in L^p$. Khi đó $\mathbb{E}\big[\lvert \mathbb{
 
 ::: proof
 Áp dụng @thm:cexp-conditional-jensen với hàm lồi $\lvert x \rvert^p$, và lấy kỳ vọng nhờ phần 3 của @thm:cexp-properties. Với khẳng định thứ hai, áp dụng khẳng định thứ nhất cho $X_n - X$, cùng với tính tuyến tính.
+:::
+
+::: lean prop:cexp-contraction
 :::
 
 ::: proposition prop:cexp-convergence (Các định lý hội tụ có điều kiện)
@@ -102,6 +114,9 @@ Mọi khẳng định đều đúng hầu chắc chắn.
 2. Đặt $V_n = \inf_{m \ge n} X_m$. Khi đó $0 \le V_n \uparrow \liminf_m X_m$, và $V_n \le X_m$ với $m \ge n$. Theo phần 1 và tính đơn điệu, $\mathbb{E}[\liminf_m X_m \mid \mathcal{G}] = \lim_n \mathbb{E}[V_n \mid \mathcal{G}] \le \liminf_m \mathbb{E}[X_m \mid \mathcal{G}]$.
 
 3. Áp dụng phần 2 cho $W + X_n \ge 0$ và cho $W - X_n \ge 0$. Ta được $\mathbb{E}[W \mid \mathcal{G}] \pm \mathbb{E}[X \mid \mathcal{G}] \le \mathbb{E}[W \mid \mathcal{G}] + \liminf_n \big(\pm \mathbb{E}[X_n \mid \mathcal{G}]\big)$. Trừ đi giá trị hữu hạn $\mathbb{E}[W \mid \mathcal{G}]$.
+:::
+
+::: lean prop:cexp-convergence
 :::
 
 ::: check chk:cexp-properties
