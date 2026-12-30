@@ -6,7 +6,7 @@ G2 described the plane of Moulton and showed that a figure of Desargues stays op
 $$ y = m (x - a) \ \text{ for } y \ge 0, \qquad y = \tfrac{m}{2} (x - a) \ \text{ for } y \le 0 . $$ {#eq:plax-bent}
 We call $m$ the slope of the bent line. It is the slope of its upper half. The two halves meet in the point $(a, 0)$ of the $x$-axis.
 
-Two points on the same side of the $x$-axis are easy to join. The interesting case is a point above the axis and a point below it, with the upper one on the left. The line must bend somewhere between them, and we do not know where. One map settles all cases together.
+Two points on the same side of the $x$-axis have a line through them as in the usual plane. The other case is a point above the axis and a point below it, with the upper one on the left. The line must bend somewhere between them, and we do not know where. One map settles all cases together.
 
 ::: theorem thm:plax-moulton (Moulton's plane is a plane) {lean="none: this library has not defined the plane of Moulton yet"}
 1. The points and lines of Moulton's plane form an affine plane.

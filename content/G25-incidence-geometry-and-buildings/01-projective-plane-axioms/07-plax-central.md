@@ -26,9 +26,6 @@ Suppose that $\alpha$ has no fixed point off $l$. Let $P$ be a point off $l$ and
 A **central collineation** is a collineation $\alpha \ne 1$ with an axis $l$ and a centre $C$. It is an **elation** if $C$ lies on $l$, and a **homology** if $C$ does not lie on $l$.
 :::
 
-::: lean def:plax-central
-:::
-
 The identity is neither an elation nor a homology. We say so each time when a group needs it. The word homology has another meaning in topology, and the two have nothing to do with each other.
 
 ::: example ex:plax-elation-three (Elations and homologies over $\mathbb{F}_3$)

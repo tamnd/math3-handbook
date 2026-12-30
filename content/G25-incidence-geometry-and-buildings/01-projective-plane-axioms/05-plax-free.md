@@ -17,9 +17,6 @@ Let $X$ be a partial plane. Its stages $X_0 \subseteq X_1 \subseteq X_2 \subsete
 The **free completion** $F(X)$ is the union of all stages. A point lies on a line in $F(X)$ if this is so in some stage.
 :::
 
-::: lean def:plax-free-completion
-:::
-
 Each stage is a partial plane. A new line joins two points that had no line. Two lines that get a new common point had none before. A stage adds only points or only lines, so two new elements never lie on each other. The relation between old elements does not change.
 
 ::: proposition prop:plax-free-plane (The free completion is a plane) {lean="none: this library has not stated it yet"}
@@ -73,10 +70,7 @@ Stages 1, 2, 3 and 4 of the free completion of four points. The new elements of 
 A figure that closes needs a point or a line that has more incidences than the construction gives it. We make this precise.
 
 ::: definition def:plax-confined (Confined configuration) {lean="none: the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
-A **confined configuration** of a partial plane is a finite set $C$ of points and lines, not empty, such that each point of $C$ lies on at least three lines of $C$ and each line of $C$ contains at least three points of $C$.
-:::
-
-::: lean def:plax-confined
+A **confined configuration** of a partial plane is a finite nonempty set $C$ of points and lines with two properties. Each point of $C$ lies on at least three lines of $C$, and each line of $C$ contains at least three points of $C$.
 :::
 
 Each finite projective plane is a confined configuration of itself. The figure of Desargues has ten points and ten lines, with three points on each line and three lines through each point. If the ten points and the ten lines are different, then it is confined.

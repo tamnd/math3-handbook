@@ -9,19 +9,13 @@ The deck has pictures and cards, and the plane has points and lines. We need a w
 ::: definition def:plax-geometry (Point-line geometry) {lean="none: Mathlib uses a Membership instance between two types; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 A **point-line geometry** is a triple $(\mathcal{P}, \mathcal{L}, I)$ of a set $\mathcal{P}$ of points, a set $\mathcal{L}$ of lines that is disjoint from $\mathcal{P}$, and a relation $I \subseteq \mathcal{P} \times \mathcal{L}$. If $(P, L) \in I$, then we say that $P$ lies on $L$, or that $L$ contains $P$. Its dual is the geometry with $\mathcal{L}$ as points, $\mathcal{P}$ as lines, and the same relation read backwards.
 
-An isomorphism from one geometry to another is a bijection of the points together with a bijection of the lines, such that $P$ lies on $L$ if and only if the image of $P$ lies on the image of $L$. An isomorphism of a geometry with itself is called a collineation.
-:::
-
-::: lean def:plax-geometry
+An isomorphism from one geometry to another consists of a bijection of the points and a bijection of the lines. It keeps incidence in both directions, so $P$ lies on $L$ if and only if the image of $P$ lies on the image of $L$. An isomorphism of a geometry with itself is called a collineation.
 :::
 
 A line need not be a set of points. Two different lines can contain the same points, and a line can contain no point. In most geometries of this book this does not happen.
 
 ::: definition def:plax-partial-linear (Partial linear space) {lean="none: Mathlib has the class Configuration.Nondegenerate, which also asks for a point off each line; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 A **partial linear space** is a point-line geometry in which each line contains at least two points, and two different points lie on at most one common line.
-:::
-
-::: lean def:plax-partial-linear
 :::
 
 In a partial linear space two different lines have at most one common point, since two common points would lie on two common lines. A line is known from the set of its points, so we often treat the lines as sets of points. A collineation is then a bijection of the points that maps the set of lines onto itself. For a projective plane this agrees with @def:pmap-collineation. Let $\alpha$ be a bijection of the points that maps each line onto a line. The line through $\alpha(P)$ and $\alpha(Q)$ is the image of $PQ$, so each line is an image.
@@ -36,9 +30,6 @@ Draw a dot for each point and a dot for each line of a geometry. Join the dots o
 The **incidence graph** of a point-line geometry has the points and the lines as its vertices. An edge joins a point and a line if the point lies on the line.
 
 A path of length $m$ from $x$ to $y$ is a sequence $x = x_0, x_1, \dots, x_m = y$ of vertices in which consecutive ones are joined by an edge. The graph is connected if there is a path between any two vertices. The distance $d(x, y)$ is then the least length of a path from $x$ to $y$, and the diameter is the largest distance, if there is one. A cycle of length $m \ge 3$ is a sequence of $m$ different vertices $x_1, \dots, x_m$ in which consecutive ones are joined, and also $x_m$ and $x_1$. The girth is the least length of a cycle, and it is $\infty$ if there is none.
-:::
-
-::: lean def:plax-incidence-graph
 :::
 
 On a path, points and lines alternate. So the distance between two points is even, the distance between two lines is even, and the distance between a point and a line is odd. For the same reason each cycle has an even length. A cycle of length $4$ is $P, L, Q, M$ with two points on two common lines. So a geometry whose lines have at least two points is a partial linear space if and only if its incidence graph has no cycle of length $4$. A cycle of length $6$ is a triangle: three points $P, Q, R$ and three different lines that join them in pairs.

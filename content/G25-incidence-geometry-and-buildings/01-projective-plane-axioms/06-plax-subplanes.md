@@ -8,9 +8,6 @@ The points of $\mathbf{P}^2(\mathbb{C})$ with real coordinates form a copy of $\
 Let $\Pi$ be a projective plane. A **subplane** $\Pi_0$ of $\Pi$ is a set of points and lines of $\Pi$ with three properties. The line through two different points of $\Pi_0$ is in $\Pi_0$. The common point of two different lines of $\Pi_0$ is in $\Pi_0$. There are four points of $\Pi_0$ of which no three lie on one line. The subplane is proper if $\Pi_0 \ne \Pi$.
 :::
 
-::: lean def:plax-subplane
-:::
-
 With the incidence of $\Pi$, a subplane satisfies P1, P2 and P3. So it is a projective plane. A line of $\Pi_0$ contains at least three points of $\Pi_0$, and a line of $\Pi$ that is not in $\Pi_0$ contains at most one. Dually, a point of $\Pi$ that is not in $\Pi_0$ lies on at most one line of $\Pi_0$. The points and lines of $\Pi_0$ form a subplane of the dual of $\Pi$ too: no three of the lines $AB, BC, CD, DA$ of a quadrangle go through one point.
 
 ## The theorem of Bruck
@@ -37,9 +34,6 @@ For $m = 2$ the theorem allows $n = 4$ and $n \ge 6$. For $m = 3$ it allows $n =
 
 ::: definition def:plax-baer (Baer subplane) {lean="none: Mathlib has no subplanes; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Let $\Pi$ be a projective plane, finite or infinite. A **Baer subplane** of $\Pi$ is a proper subplane $\Pi_0$ such that each line of $\Pi$ contains a point of $\Pi_0$ and each point of $\Pi$ lies on a line of $\Pi_0$.
-:::
-
-::: lean def:plax-baer
 :::
 
 By @thm:plax-bruck a proper subplane of order $m$ of a plane of finite order $n$ is a Baer subplane if and only if $n = m^2$. Baer subplanes are the largest proper subplanes of finite planes. A line that is not in the Baer subplane contains exactly one of its points, and a point that is not in it lies on exactly one of its lines.

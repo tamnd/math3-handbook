@@ -27,7 +27,7 @@ Find a linear space with six points and seven lines, and show that any two of th
 :::
 
 ::: exercise exr:plax-moulton-factor {level=2}
-For $c > 0$ let $M_c$ be the geometry on $\mathbb{R}^2$ with the vertical lines, the usual lines of slope $m \ge 0$, and the bent lines $y = m(x - a)$ for $y \ge 0$, $y = cm(x - a)$ for $y \le 0$, for all $m < 0$ and all $a$. So $M_{1/2}$ is Moulton's plane and $M_1$ is the usual plane.
+For $c > 0$ let $M_c$ be the geometry on $\mathbb{R}^2$ with three kinds of lines. They are the vertical lines, the usual lines of slope $m \ge 0$, and the bent lines. A bent line is $y = m(x - a)$ for $y \ge 0$, $y = cm(x - a)$ for $y \le 0$, with $m < 0$ and any $a$. So $M_{1/2}$ is Moulton's plane and $M_1$ is the usual plane.
 
 1. Show that $M_c$ is an affine plane.
 2. Show that $M_c$ and $M_{1/c}$ are isomorphic.

@@ -4,17 +4,17 @@ title: The questions of this book
 
 The chapter has shown what three axioms give. They fix the numbers of points and lines, they bound subplanes, and they sort the collineations with an axis and the involutions. They do not give the figure of Desargues. This section proves nothing. It lists the questions that are left, with the chapters that answer them.
 
-| Question | Object | Extra condition | Main theorem | Chapter |
+| Question | Object | Condition | Main theorem | Chapter |
 | --- | --- | --- | --- | --- |
 | When has a plane coordinates? | plane | Desargues closes | $\Pi \cong \mathbf{P}^2(D)$ | 2 |
 | What about higher dimension? | projective space | a third dimension | Veblen and Young | 3 |
-| Which maps keep lines? | $\mathbf{P}(V)$ | dimension at least 2 | the fundamental theorem | 4 |
+| Which maps keep lines? | $\mathbf{P}(V)$ | dimension at least 2 | fundamental theorem | 4 |
 | Which orders occur? | finite plane | order 1 or 2 modulo 4 | Bruck and Ryser | 5 |
-| Are there other planes? | finite plane | few central collineations | planes of order 9 | 6 |
-| What if not all points are joined? | polar space | one or all | quadrics and forms | 7 |
-| What replaces a triangle? | generalized polygon | diameter $n$, girth $2n$ | Tits systems of examples | 8 |
+| Are there other planes? | finite plane | coordinates from a quasifield | planes of Hall and Hughes | 6 |
+| What if not all points are joined? | polar space | a point is joined to one or all points of a line | Witt index, two families | 7 |
+| What replaces a triangle? | generalized polygon | diameter $n$, girth $2n$ | two orders $s$ and $t$ | 8 |
 | For which $n$? | finite polygon | thick | Feit and Higman | 9 |
-| What do reflections generate? | Coxeter group | generators of order 2 | the exchange condition | 10 |
+| What do reflections generate? | Coxeter group | generators of order 2 | exchange condition | 10 |
 | What do all these share? | building | apartments | BN-pairs | 11 |
 | Is there an infinite example? | tree | a valuation | an amalgam for $\operatorname{SL}_2$ | 12 |
 

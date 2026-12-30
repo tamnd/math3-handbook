@@ -10,9 +10,6 @@ A **linear space of points and lines** is a partial linear space in which any tw
 A **near-pencil** is a linear space with at least three points in which some line $L$ contains all points but one. If $Q$ is the other point, then the lines are $L$ and the lines $\{P, Q\}$ with $P$ on $L$.
 :::
 
-::: lean def:plax-linear-space
-:::
-
 A linear space in this sense is not a vector space. It has no sum and no scalars. The points and lines of an affine or a projective plane form a linear space. So do the points of any set $S$ of at least two points in a plane, with the sets $L \cap S$ that have at least two points as lines. A near-pencil with $v$ points has $v$ lines. For $v = 3$ it is a triangle.
 
 The five points above show how two lines of a linear space can miss each other. If they never do, then the geometry is already known.
@@ -38,8 +35,8 @@ P1 and P2 hold. If P3 holds too, then the space is a projective plane. If P3 fai
 ## The theorem of de Bruijn and Erdős
 
 For a point $p$ let $r_p$ be the number of lines through $p$. For a line $L$ let $k_L$ be the number of points on $L$. If $p$ is not on $L$, then the lines that join $p$ to the points of $L$ are all different: a line that contains two points of $L$ is $L$, and $p$ is not on it. So
-$$ r_p \ge k_L \qquad \text{if } p \text{ is not on } L, $$ {#eq:plax-degree}
-and equality holds exactly when each line through $p$ meets $L$. The next theorem of de Bruijn and Erdős [@debruijnerdos1948] is called the **de Bruijn-Erdős theorem**.
+$$ r_p \ge k_L \qquad \text{if } p \text{ is not on } L. $$ {#eq:plax-degree}
+Equality holds exactly when each line through $p$ meets $L$. The next theorem of de Bruijn and Erdős [@debruijnerdos1948] is called the **de Bruijn-Erdős theorem**.
 
 ::: theorem thm:plax-de-bruijn-erdos (De Bruijn and Erdős) {lean="none: Mathlib has the inequality as Configuration.HasLines.card_le; the tie waits for Math3/G25/Ch01ProjectivePlaneAxioms.lean"}
 Let a finite linear space have $v$ points and $b \ge 2$ lines. Then $b \ge v$. Moreover, $b = v$ if and only if any two lines have a common point, and then the space is a projective plane or a near-pencil.

@@ -165,9 +165,9 @@ open Configuration
 theorem seven_points {P L : Type*} [Membership P L] [ProjectivePlane P L]
     [Fintype P] [Finite L] (h : ProjectivePlane.order P L = 2) :
     Fintype.card P = 7 ∧ ∀ l : L, pointCount P l = 3 := by
-  haveI : Finite P := Finite.of_fintype P
+  have : Finite P := Finite.of_fintype P
   refine ⟨?_, fun l => ?_⟩
-  · rw [ProjectivePlane.card_points P L, h]
+  · rw [ProjectivePlane.card_points P L, h]; norm_num
   · rw [ProjectivePlane.pointCount_eq P l, h]
 ```
 :::
