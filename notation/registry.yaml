@@ -645,6 +645,8 @@ symbols:
         meaning: 'the normal cone of a convex body K at a point x, as N(K, x)'
       - scope: G26/03-polytopes
         meaning: 'the normal cone of a polytope P at a face F, the u with F in F(P, u), as N(P, F)'
+      - scope: C23/01-single-population
+        meaning: 'the size at time t of a population with random births and deaths'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -1352,6 +1354,8 @@ symbols:
       - scope: G16/08-contact-manifolds
         meaning: 'the Reeb field of a contact form \alpha, with \alpha(R) = 1 and i_R d\alpha = 0'
         concept: reeb-vector-field
+      - scope: C23/01-single-population
+        meaning: 'the growth factor of the Beverton-Holt map at small sizes'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1422,6 +1426,8 @@ symbols:
         concept: frobenius-complement
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the open cone of the vectors h(K) of the polytopes K of a class'
+      - scope: C23/01-single-population
+        meaning: 'the harvest quota, a catch per unit of time'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1786,6 +1792,8 @@ symbols:
         meaning: 'a positive measure on the line with finite moments and an infinite support'
       - scope: N23/10-laplace-transform
         meaning: 'the positive measure on [0, \infty) in Bernstein''s theorem'
+      - scope: C23/01-single-population
+        meaning: 'the death rate of one individual'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1844,6 +1852,8 @@ symbols:
         meaning: 'the resolvent kernel of a Wiener-Hopf operator, as r(x, y)'
       - scope: D15/03-randomized-hashing
         meaning: 'the number of cells of each cuckoo table'
+      - scope: C23/01-single-population
+        meaning: 'the intrinsic growth rate, the per capita growth rate of a small population'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -1946,6 +1956,8 @@ symbols:
         meaning: 'a Markov control, a feedback u_s = \alpha(s, X_s)'
       - scope: D15/03-randomized-hashing
         meaning: 'the load factor \alpha = n/m'
+      - scope: C23/01-single-population
+        meaning: 'the product of the growth rate and the delay'
 
   # S22 Chapter 11
 
@@ -4211,6 +4223,8 @@ symbols:
         meaning: 'the solution of the Riccati equation of the regulator, as p(t)'
       - scope: P6/12-feynman-kac
         meaning: 'the transition density, as p(t, x, y)'
+      - scope: C23/01-single-population
+        meaning: 'the probability that the line of one individual has died out by time t'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -8069,6 +8083,8 @@ symbols:
         concept: inverse-variance-weighted-mean
       - scope: D15/02-balls-into-bins
         meaning: 'the number of balls until no bin is empty'
+      - scope: C23/01-single-population
+        meaning: 'the period of a season; also the time to collapse or to extinction'
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -8314,6 +8330,8 @@ symbols:
         meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
       - scope: D9/08-sharp-thresholds
         meaning: 'the smaller of p and 1 - p, for a biased bit with parameter p'
+      - scope: C23/01-single-population
+        meaning: 'the birth rate of one individual; in the delay section a root of the characteristic equation'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -11272,6 +11290,8 @@ symbols:
         meaning: 'the value cone of a conic program, the points (A x, \langle c, x \rangle + s) with x \in K and s \ge 0'
       - scope: D15/03-randomized-hashing
         meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
+      - scope: C23/01-single-population
+        meaning: 'the size at which the Beverton-Holt map halves its growth factor'
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -11895,6 +11915,8 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'a compact operator'
         concept: compact-operator
+      - scope: C23/01-single-population
+        meaning: 'the carrying capacity of a population'
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -11948,6 +11970,8 @@ symbols:
       - scope: G16/12-generating-functions-arnold
         meaning: 'a function that is quadratic at infinity, E = Q + g'
         concept: generating-function-at-infinity
+      - scope: C23/01-single-population
+        meaning: 'the fishing effort, the fraction of the stock caught per unit of time'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -13587,6 +13611,8 @@ symbols:
         meaning: 'the quotient of Goemans and Williamson, the cut probability arccos(rho)/pi over (1 - rho)/2, as q(rho)'
       - scope: D15/03-randomized-hashing
         meaning: 'the ratio q = n/r of keys to cells of one table'
+      - scope: C23/01-single-population
+        meaning: 'the scaled carrying capacity of the budworm model'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -13857,6 +13883,8 @@ symbols:
         concept: conventional-radiocarbon-age
       - scope: D13/09-geometric-lattices
         meaning: 'a permutation of a geometric lattice with x \vee \tau(x) = \hat{1} for each x'
+      - scope: C23/01-single-population
+        meaning: 'the delay of a delay equation'
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -15121,6 +15149,8 @@ symbols:
         meaning: 'a vector with independent standard normal entries'
       - scope: N23/11-mellin-and-hankel
         meaning: 'the base function of a harmonic sum'
+      - scope: C23/01-single-population
+        meaning: 'the growth law, the per capita growth rate as a function of the size'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -18730,6 +18760,8 @@ symbols:
         meaning: 'the sum of the absolute values of the charges, and a half axis of an ellipse'
       - scope: P6/12-feynman-kac
         meaning: 'the generator of a Feller semigroup'
+      - scope: C23/01-single-population
+        meaning: 'the threshold of an Allee effect'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -23774,3 +23806,7 @@ symbols:
   - latex: '\mathrm{pt}'
     meaning: 'the point of the bouquet W_A'
     volume: F11
+  # C23 Mathematical Biology, Chapter 1
+  - latex: 'x'
+    meaning: 'the size of a population at time t, a real number'
+    volume: C23
