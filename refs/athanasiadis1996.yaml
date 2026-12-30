@@ -1,0 +1,11 @@
+key: athanasiadis1996
+type: article
+authors: [Christos A. Athanasiadis]
+title: Characteristic polynomials of subspace arrangements and finite fields
+journal: Advances in Mathematics
+volume: 122
+year: 1996
+pages: 193-233
+doi: 10.1006/aima.1996.0059
+open: false
+note: Counts the points off an arrangement over a finite field. Stanley's notes on hyperplane arrangements name it as the first systematic use of this method.
