@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một mẫu thô có thể đặt quá nhiều điểm vào một phần của không gian và quá ít điểm vào một phần khác. Phân tầng loại bỏ khả năng này. Ta cắt không gian thành các mảnh có xác suất đã biết, lấy mẫu riêng trên từng mảnh, rồi lấy trọng số của mỗi mảnh bằng xác suất của nó.
+Một mẫu thô có thể đặt quá nhiều điểm vào một phần của không gian và quá ít điểm vào một phần khác. Phân tầng loại bỏ khả năng này. Ta cắt không gian thành các mảnh có xác suất đã biết, lấy mẫu riêng trên từng mảnh, rồi gán cho mỗi mảnh một trọng số bằng xác suất của nó.
 
 ::: definition def:vred-stratified-estimator (Ước lượng phân tầng) {lean="none: a definition of this chapter with no counterpart in Mathlib"}
 Cho $A_1, \dots, A_K$ là các tập đo được rời nhau phủ toàn bộ không gian, với các xác suất đã biết $p_k = \pi(A_k) > 0$. Chúng là các *tầng*. Cho $f \in L^2(\pi)$, và cho $\pi_k = \pi(\cdot \mid A_k)$ là phân phối $\pi$ thu hẹp trên $A_k$ rồi chia cho $p_k$. Chọn các số nguyên $n_k \ge 1$ với $\sum_k n_k = n$, và cho mọi $X_{k,i}$, $1 \le i \le n_k$, độc lập với $X_{k,i} \sim \pi_k$. **Ước lượng phân tầng** là
@@ -22,7 +22,7 @@ $$ \operatorname{Var} \hat{\theta}_{\mathrm{str}} = \sum_{k=1}^{K} \frac{p_k^2 \
 
 ## Phân bổ tỉ lệ
 
-Cách chọn đơn giản nhất cho mỗi tầng phần điểm tương ứng với xác suất của nó.
+Cách chọn đơn giản nhất là chia cho mỗi tầng một phần số điểm bằng xác suất của nó.
 
 ::: proposition prop:vred-proportional (Phân bổ tỉ lệ không bao giờ thua) {lean="none: elementary; not stated in Mathlib"}
 Cho $n_k = p_k n$ với mọi $k$. Khi đó
