@@ -62,7 +62,7 @@ Let $Y$ be an ANR, let $y \in Y$ and let $U$ be a neighbourhood of $y$. Then $y$
 A space with the property of the proposition at each point is a **locally contractible space**.
 
 ::: proof
-By @thm:anrs-ar-ae we may take $Y \subseteq W \subseteq C$, where $C$ is a convex set of a normed space, $W$ is open in $C$ and $r \colon W \to Y$ is a retraction. The set $r^{-1}(U)$ is open in $C$ and contains $y$. So it contains the ball $B_C(y, \varepsilon)$ of $C$ for some $\varepsilon > 0$. This ball is convex. Let $V = B_C(y, \varepsilon) \cap Y$ and $H(v, s) = r((1 - s) v + s y)$ for $v \in V$ and $s \in I$. Then $H$ is a homotopy in $U$ from the inclusion of $V$ to the constant map $y$.
+By @thm:anrs-ar-ae we may take $Y \subseteq W \subseteq C$, where $C$ is a convex set of a normed space, $W$ is open in $C$ and $r \colon W \to Y$ is a retraction. The set $r^{-1}(\operatorname{int} U)$ is open in $C$ and contains $y$. So it contains the ball $B_C(y, \varepsilon)$ of $C$ for some $\varepsilon > 0$. This ball is convex. Let $V = B_C(y, \varepsilon) \cap Y$ and $H(v, s) = r((1 - s) v + s y)$ for $v \in V$ and $s \in I$. Then $H$ is a homotopy in $U$ from the inclusion of $V$ to the constant map $y$.
 :::
 
 Here are the worked examples of the section.
