@@ -8,7 +8,7 @@ By @thm:ctrb-energy, the least energy that steers $x^0$ to $x^1$ in the time $T$
 
 In @ex:ctrb-double-integrator we found $W_T$ and $\det W_T = T^4/12$ for $x_1' = x_2$, $x_2' = u$. So
 $$ W_T^{-1} = \begin{bmatrix} 12/T^3 & -6/T^2 \\ -6/T^2 & 4/T \end{bmatrix} . $$
-A move over the distance $1$ from rest to rest has $x^0 = 0$ and $x^1 = d = (1, 0)$, and it costs $12/T^3$. In half the time it costs $8$ times as much. To reach the speed $1$ from rest, with $d = (0, 1)$, costs only $4/T$. The position is expensive, since the control reaches it through two integrations, and the speed through one.
+A move over the distance $1$ from rest to rest has $x^0 = 0$ and $x^1 = d = (1, 0)$, and it costs $12/T^3$. In half the time it costs $8$ times as much. To reach the speed $1$ from rest and be back at the start place at the time $T$, with $d = (0, 1)$, costs only $4/T$. The position is expensive, since the control reaches it through two integrations, and the speed through one.
 
 The eigenvalues of $W_T$ show the same exponent. The larger eigenvalue $\lambda_{\max}$ is at least $e_2^{\mathsf T} W_T e_2 = T$ and at most the trace $T + T^3/3 \le 4T/3$, for $0 < T \le 1$. The smaller one is $\lambda_{\min} = \det W_T / \lambda_{\max}$, so
 $$ \frac{T^3}{16} \le \lambda_{\min}(W_T) \le \frac{T^3}{12} \qquad (0 < T \le 1) . $$
@@ -47,7 +47,7 @@ The lower bound on $[T_0, 1]$. For $T_0 \le T \le 1$ the matrix $W_T - W_{T_0} =
 So $c_1 = \gamma \sigma^2 T_0^{2k+1} / 4$ serves on all of $(0, 1]$. Let $c_2$ be the constant of the upper bound. At $T = 1$ both bounds hold, so $c_1 \le \lambda_{\min}(W_1) \le c_2$.
 :::
 
-For the double integrator, $\operatorname{rank} B = 1$ and $\operatorname{rank} [B, AB] = 2$, so $k = 1$ and the exponent is $3$, as we computed. For three integrators in a row the exponent is $5$. The rate $T^{-(2k+1)}$ holds only for the worst direction. In the double integrator the speed costs $4/T$.
+For the double integrator, $\operatorname{rank} B = 1$ and $\operatorname{rank} [B, AB] = 2$, so $k = 1$ and the exponent is $3$, as we computed. For three integrators in a row the exponent is $5$. The rate $T^{-(2k+1)}$ holds only for the worst direction. In the double integrator the speed with the position back at the start costs only $4/T$.
 
 ## The Gramian over an infinite time
 
@@ -82,7 +82,7 @@ The limit has a meaning for the cost. Let $(A, B)$ be controllable, and let $x^1
 ::: example ex:ctrb-satellite (A satellite with one thruster)
 A satellite moves on a circular orbit with the angular speed $\omega$. Chapter 3 uses the same equations for the small deviations, in coordinates that turn with the orbit. With the unit of time $1/\omega$ they are $r'' = 3r + 2s'$ and $s'' = -2r' + u$. Here $r$ is the error of the radius, $s$ is the error of the angle along the orbit, and $u$ is a push along the orbit. One orbit takes the time $2\pi$. With the state $x = (r, r', s, s')$,
 $$ A = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 3 & 0 & 0 & 2 \\ 0 & 0 & 0 & 1 \\ 0 & -2 & 0 & 0 \end{bmatrix} , \qquad b = e_4 . $$
-Then $Ab = (0, 2, 1, 0)$, $A^2 b = (2, 0, 0, -4)$ and $A^3 b = (0, -2, 0, 0)$. The determinant of $\mathcal{C}(A, b)$ is $4$, and the first three columns have rank $3$. So the pair is controllable, with $k = 3$ in @prop:ctrb-short-time.
+Then $Ab = (0, 2, 1, 0)$, $A^2 b = (2, 0, 0, -4)$ and $A^3 b = (0, -2, -4, 0)$. The determinant of $\mathcal{C}(A, b)$ is $-12$, and the first three columns have rank $3$. So the pair is controllable, with $k = 3$ in @prop:ctrb-short-time.
 
 A push along the radius, with $b = e_2$, gives a pair that is not controllable. Here $w = (2, 0, 0, 1)$ satisfies $w^{\mathsf T} A = 0$ and $w^{\mathsf T} e_2 = 0$, so $2r + s'$ never changes, whatever the control does. Indeed, $(2r + s')' = 2r' + (-2r') = 0$. The rank of $\mathcal{C}(A, e_2)$ is $3$.
 
@@ -96,7 +96,7 @@ The least energy against the time $T$, on logarithmic scales. The line is $12/T^
 :::
 
 ::: check chk:ctrb-cost
-1. For the double integrator, what does a move over the distance $1$ from rest to rest cost in the time $2$? What does the speed $1$ from rest cost in the time $2$?
+1. For the double integrator, what does a move over the distance $1$ from rest to rest cost in the time $2$? What does it cost in the time $2$ to reach the speed $1$ from rest and be back at the start place?
 2. Let $m = n$ and let $B$ be invertible. What is $k$ in @prop:ctrb-short-time, and how does $\lambda_{\min}(W_T)$ behave for small $T$?
 3. Solve @eq:ctrb-lyapunov for $A = \operatorname{diag}(-1, -2)$ and $B = (1, 1)^{\mathsf T}$. Is the solution positive definite?
 :::

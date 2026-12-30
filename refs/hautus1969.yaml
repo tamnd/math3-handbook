@@ -7,4 +7,4 @@ volume: 72
 year: 1969
 pages: 443-448
 open: false
-note: Gives the test of controllability by the rank of [λI − A, B] at the eigenvalues, and its use for stabilizability. Data checked in zbMATH and in the bibliography of Sontag's book.
+note: Gives the test of controllability by the rank of [λI − A, B] at the eigenvalues. Data checked in zbMATH and in the bibliography of Sontag's book.
