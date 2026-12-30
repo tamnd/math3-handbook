@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-rirt-alcoves.py in Vietnamese.
+alt:
+  a20-rirt-alcoves: "Một lục giác đều được ba họ đường thẳng song song chia thành 24 tam giác đều nhỏ, là các hốc. Một tam giác có một đỉnh tại tâm của lục giác được tô bóng: A_0. Mỗi tam giác mang một số: 0 trong A_0, 1 trong ba tam giác kề nó, và các số lớn hơn khi ra xa hơn, nhiều nhất là 5. Ba đường thẳng chứa các cạnh của A_0 được vẽ dài hơn một chút và có ghi r_1, r_2 và r_0 ở đầu."

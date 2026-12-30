@@ -8678,6 +8678,72 @@
   home: C17/12-path-following/08-pfol-limits
   prerequisites: [central-path, linear-program]
   mathlib: none
+# C23 Mathematical Biology, Chapter 1 Growth of a single population
+- id: per-capita-growth-rate
+  term:
+    en: per capita growth rate
+    vi: tốc độ tăng trưởng bình quân đầu cá thể
+  forms:
+    en: [per capita growth rates]
+    vi: [các tốc độ tăng trưởng bình quân đầu cá thể]
+  home: C23/01-single-population/02-popu-growth-laws
+  prerequisites: [autonomous-equation]
+  mathlib: none
+- id: carrying-capacity
+  term:
+    en: carrying capacity
+    vi: sức chứa của môi trường
+  forms:
+    en: [carrying capacities]
+    vi: [sức chứa]
+  home: C23/01-single-population/02-popu-growth-laws
+  prerequisites: [per-capita-growth-rate, phase-line]
+  mathlib: none
+- id: allee-effect
+  term:
+    en: Allee effect
+    vi: hiệu ứng Allee
+  forms:
+    en: [Allee effects]
+    vi: [các hiệu ứng Allee]
+  home: C23/01-single-population/02-popu-growth-laws
+  prerequisites: [per-capita-growth-rate, carrying-capacity]
+  mathlib: none
+- id: maximum-sustainable-yield
+  term:
+    en: maximum sustainable yield
+    vi: sản lượng bền vững tối đa
+  home: C23/01-single-population/03-popu-harvest
+  prerequisites: [logistic-equation, carrying-capacity]
+  mathlib: none
+- id: beverton-holt-map
+  term:
+    en: Beverton-Holt map
+    vi: ánh xạ Beverton-Holt
+  home: C23/01-single-population/06-popu-generations
+  prerequisites: [attracting-fixed-point, carrying-capacity]
+  mathlib: none
+- id: ricker-map
+  term:
+    en: Ricker map
+    vi: ánh xạ Ricker
+  home: C23/01-single-population/06-popu-generations
+  prerequisites: [attracting-fixed-point, flip-bifurcation, lyapunov-function]
+  mathlib: none
+- id: hutchinson-delay-equation
+  term:
+    en: Hutchinson's delay equation
+    vi: phương trình có trễ Hutchinson
+  home: C23/01-single-population/07-popu-delay
+  prerequisites: [logistic-equation, carrying-capacity]
+  mathlib: none
+- id: demographic-stochasticity
+  term:
+    en: demographic stochasticity
+    vi: tính ngẫu nhiên nhân khẩu học
+  home: C23/01-single-population/08-popu-birth-death
+  prerequisites: [continuous-time-markov-chain, kolmogorov-backward-equation]
+  mathlib: none
 - id: work-normalized-variance
   term:
     en: work-normalized variance
