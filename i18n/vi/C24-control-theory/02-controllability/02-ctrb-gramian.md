@@ -1,7 +1,7 @@
 ---
 title: Tập tới được và ma trận Gram
 source: content/C24-control-theory/02-controllability/02-ctrb-gramian.md
-source_hash: "679bda7f"
+source_hash: "92559a8c"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ $$ u^*(t) = -\frac{12 (T - t)}{T^3} + \frac{6}{T^2} = \frac{6 (2t - T)}{T^3} . $
 Lúc đầu xe bị đẩy lùi, và lúc cuối xe được đẩy tới. Kiểm tra bằng @eq:ctrb-solution: $x_2(T) = \int_0^T u^* = 0$ và $x_1(T) = 1 + \int_0^T (T - s) u^*(s) \, ds = 1 - 1 = 0$. Năng lượng nhỏ nhất là $d^{\mathsf T} W_T^{-1} d = 12 / T^3$.
 :::
 
-Khi $W_T$ không khả nghịch, công thức không có nghĩa. Với một $d$ trong ảnh của $W_T$, chứng minh vẫn đúng với mọi $v$ có $W_T v = d$: khi đó $u(t) = B^{\mathsf T} e^{A^{\mathsf T}(T - t)} v$ là điều khiển duy nhất có năng lượng nhỏ nhất, sai khác một tập có độ đo không, và năng lượng này là $d^{\mathsf T} v$. Với một $d$ nằm ngoài ảnh, không điều khiển nào làm được. Lấy $A = 0$ và $B = e_1$ trong $\mathbb{R}^2$. Khi đó $W_T = \operatorname{diag}(T, 0)$, và $R_T(0)$ là trục $x_1$. Tọa độ thứ hai không bao giờ thay đổi, và không điều khiển nào đưa $0$ tới $e_2$.
+Khi $W_T$ không khả nghịch, công thức không có nghĩa. Với một $d$ trong ảnh của $W_T$, chứng minh vẫn đúng với mọi $v$ có $W_T v = d$. Khi đó $u(t) = B^{\mathsf T} e^{A^{\mathsf T}(T - t)} v$ là điều khiển duy nhất có năng lượng nhỏ nhất, sai khác một tập có độ đo không, và năng lượng này là $d^{\mathsf T} v$. Với một $d$ nằm ngoài ảnh, không điều khiển nào làm được. Lấy $A = 0$ và $B = e_1$ trong $\mathbb{R}^2$. Khi đó $W_T = \operatorname{diag}(T, 0)$, và $R_T(0)$ là trục $x_1$. Tọa độ thứ hai không bao giờ thay đổi, và không điều khiển nào đưa $0$ tới $e_2$.
 
 ::: check chk:ctrb-gramian
 1. Với $x' = u$ trong $\mathbb{R}^1$, tính $W_T$, điều khiển $u^*$ đưa $0$ tới $1$, và năng lượng của nó.

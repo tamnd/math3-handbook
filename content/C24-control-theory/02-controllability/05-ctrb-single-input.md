@@ -10,7 +10,7 @@ Here $\mathcal{C} = \begin{bmatrix} 0 & 1 \\ 1 & -a_1 \end{bmatrix}$ has the det
 
 For $m = 1$ we write $b$ for the column $B$. Let the characteristic polynomial of $A$ be
 $$ \chi_A(s) = \det(sI - A) = s^n + a_1 s^{n-1} + \dots + a_{n-1} s + a_n , $$
-and let $A_c$ be the $n \times n$ matrix with ones above the diagonal, the last row $(-a_n, -a_{n-1}, \dots, -a_1)$, and zeros elsewhere. Recall a cyclic vector from @def:rcf-cyclic-subspace: $b$ is cyclic for $A$ if $b, Ab, A^2 b, \dots$ span $\mathbb{R}^n$.
+and let $A_c$ be the $n \times n$ matrix with ones just above the diagonal, the last row $(-a_n, -a_{n-1}, \dots, -a_1)$, and zeros elsewhere. Recall a cyclic vector from @def:rcf-cyclic-subspace: $b$ is cyclic for $A$ if $b, Ab, A^2 b, \dots$ span $\mathbb{R}^n$.
 
 ::: theorem thm:ctrb-companion (Controller form) {lean="none: no Lean tie is planned"}
 Let $b \in \mathbb{R}^n$.
