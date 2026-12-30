@@ -1,0 +1,13 @@
+key: asmussen2007
+type: book
+authors: [Søren Asmussen, Peter W. Glynn]
+title: "Stochastic Simulation: Algorithms and Analysis"
+series: Stochastic Modelling and Applied Probability
+volume: 57
+publisher: Springer
+address: New York
+year: 2007
+isbn: 978-0-387-30679-7
+doi: 10.1007/978-0-387-69033-9
+open: false
+note: A graduate text on simulation, with chapters on variance reduction and on rare event simulation.
