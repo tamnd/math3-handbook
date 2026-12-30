@@ -21,7 +21,7 @@ After this chapter you can:
 1. state a null hypothesis and an alternative hypothesis for a question about a population;
 2. compute a p-value by counting, by simulation and with the normal curve, for a proportion and for a mean;
 3. say in one sentence what a p-value is, and explain what it is not;
-4. prove that a two-sided test at the level 5% rejects a value exactly when the 95% confidence interval does not contain it;
+4. prove that a two-sided test for a mean at the level 5% rejects a value exactly when the 95% confidence interval does not contain it;
 5. name the two kinds of error, and compute the power of a test;
 6. tell a statistically significant result from an important one, and explain the danger of many tests.
 

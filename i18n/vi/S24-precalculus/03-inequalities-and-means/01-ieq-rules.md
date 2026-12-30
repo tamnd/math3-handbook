@@ -1,7 +1,7 @@
 ---
 title: "Các quy tắc về thứ tự"
 source: content/S24-precalculus/03-inequalities-and-means/01-ieq-rules.md
-source_hash: "3ee23d43"
+source_hash: "87d58815"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cho $a$, $b$, $c$ và $d$ là các số thực.
 6. $\frac{1}{a} - \frac{1}{b} = \frac{b - a}{ab}$. Tử số dương, và mẫu số $ab$ dương theo quy tắc thứ tư. Một số dương chia cho một số dương là số dương, nên $\frac{1}{a} > \frac{1}{b}$. Còn $\frac{1}{b} > 0$ vì $b \cdot \frac{1}{b} = 1 > 0$ và $b > 0$.
 :::
 
-Các quy tắc trên vẫn đúng khi thay $<$ bằng $\le$, với cùng các chứng minh. S11 đã dùng các quy tắc thứ hai, thứ tư và thứ năm để giải bất phương trình bậc nhất. Quy tắc thứ ba nói rằng các bất đẳng thức cùng chiều có thể cộng vế theo vế. Không có quy tắc nào cho phép trừ chúng, và @pit:ieq-subtract cho thấy lý do.
+Các quy tắc trên vẫn đúng khi thay $<$ bằng $\le$, với cùng các chứng minh. Riêng trong quy tắc thứ sáu, $a$ vẫn phải dương: nếu $0 < a \le b$ thì $\frac{1}{a} \ge \frac{1}{b} > 0$. S11 đã dùng các quy tắc thứ hai, thứ tư và thứ năm để giải bất phương trình bậc nhất. Quy tắc thứ ba nói rằng các bất đẳng thức cùng chiều có thể cộng vế theo vế. Không có quy tắc nào cho phép trừ chúng, và @pit:ieq-subtract cho thấy lý do.
 
 Quy tắc thứ tư có một hệ quả cho bình phương và căn bậc hai. Với các số không âm, phép bình phương và phép lấy căn bậc hai giữ nguyên thứ tự.
 

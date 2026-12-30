@@ -18,6 +18,9 @@ Let $\Theta$ be the set of all $\mathcal{L}_0$-sentences $\theta$ with $\sigma \
 Suppose that the claim is false. Then $\Theta \cup \{\neg \tau\}$ has a model $\mathfrak{N}$. Let $T_0$ be the set of all $\mathcal{L}_0$-sentences that are true in $\mathfrak{N}$. It is a complete theory. The theory $T_2 = T_0 \cup \{\neg \tau\}$ has the model $\mathfrak{N}$. We show that $T_1 = T_0 \cup \{\sigma\}$ has a model too. If not, then by compactness $\sigma \models \neg \rho$ for a conjunction $\rho$ of finitely many sentences in $T_0$. So $\neg \rho \in \Theta$, and $\mathfrak{N} \models \neg \rho$, against $\rho \in T_0$. By @thm:cpct-robinson the theory $T_1 \cup T_2$ has a model. In this model $\sigma$ is true and $\tau$ is false, against $\sigma \models \tau$.
 :::
 
+::: lean thm:cpct-craig
+:::
+
 If $\sigma$ has no model, $\exists x \, (x \neq x)$ is an interpolant. If $\tau$ is always true, $\forall x \, (x = x)$ is one.
 
 ::: example ex:cpct-interpolant (An order and a coloring)
@@ -38,10 +41,16 @@ Let $\mathcal{L}$ be a language, $R$ a predicate with $n \geq 1$ places that is 
 An **explicit definition** of $R$ in $T$ is an $\mathcal{L}$-formula $\varphi(x)$ with $T \models \forall x \, (R(x) \leftrightarrow \varphi(x))$. The theory $T$ is an **implicit definition** of $R$ if each $\mathcal{L}$-structure has at most one expansion to a model of $T$. We also say that $T$ *defines $R$ implicitly*.
 :::
 
+::: lean def:cpct-definitions
+:::
+
 The formula $\varphi$ is an $\mathcal{L}$-formula without parameters. It has to work in all models of $T$ at the same time. An implicit definition says only that two models of $T$ with the same universe and the same meaning of the symbols of $\mathcal{L}$ have the same $R$.
 
 ::: theorem thm:cpct-beth (Beth's definability theorem)
 $T$ defines $R$ implicitly if and only if $R$ has an explicit definition in $T$.
+:::
+
+::: lean thm:cpct-beth
 :::
 
 This is the **Beth definability theorem**.

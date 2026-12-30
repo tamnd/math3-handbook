@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.67pt" height="183.67pt" viewBox="0 0 183.67 183.67">
 <!-- figure a17-usim-average from figs/A17/a17-usim-average.py, function fig; fig:usim-average -->
-<metadata id="m3-figure">{"name": "a17-usim-average", "source": "figs/A17/a17-usim-average.py", "function": "fig", "labels": ["fig:usim-average"], "sha256": "198027f46b94436617144792003e8781fab4d0f006fd5bf21de9b9dc9bc6ef05", "alt": "The unit circle with a point a inside it at distance 0.6 from the center. A dashed radius passes through a. The chord through a at right angles to this radius ends at two points u plus and u minus of the circle, and a is its midpoint."}</metadata>
+<metadata id="m3-figure">{"name": "a17-usim-average", "source": "figs/A17/a17-usim-average.py", "function": "fig", "labels": ["fig:usim-average"], "sha256": "b5a3703281e4f95690054b79f117ff4dd70dd0638beb316db04c8ab860238f2f", "alt": "The unit circle with a point a inside it at distance 0.6 from the center. A dashed radius passes through a. The chord through a at right angles to this radius ends at two points u plus and u minus of the circle, and a is its midpoint."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -33,7 +33,7 @@
 <use xlink:href="#glyph-0-0" x="83.572" y="101.069"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="133.304" y="79.166"/>
+<use xlink:href="#glyph-0-1" x="135.681" y="74.447"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="89.334" y="15.037"/>

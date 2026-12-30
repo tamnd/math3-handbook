@@ -1,7 +1,7 @@
 ---
 title: Định lý ánh xạ liên tục
 source: content/P3-probability-theory/05-weak-convergence/03-wconv-mapping.md
-source_hash: "0a4cbe97"
+source_hash: "48935ec9"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,6 +43,9 @@ Cho $x$ thuộc bao đóng của $h^{-1}(F)$, và giả sử $h$ liên tục t�
 Bây giờ áp dụng định lý portmanteau cho tập đóng $\overline{h^{-1}(F)}$:
 $$ \limsup_n \mu_n\big(h^{-1}(F)\big) \le \limsup_n \mu_n\big(\overline{h^{-1}(F)}\big) \le \mu\big(\overline{h^{-1}(F)}\big) \le \mu\big(h^{-1}(F)\big) + \mu(D_h) = \mu\big(h^{-1}(F)\big) . $$
 Đây là dạng tập đóng cho các phân phối $\mu_n \circ h^{-1}$ và $\mu \circ h^{-1}$.
+:::
+
+::: lean thm:wconv-mapping
 :::
 
 Một chứng minh thứ hai qua biểu diễn Skorokhod có trong @sec:wconv-skorokhod. Các phân phối $\mu_n$ có thể gán khối lượng cho $D_h$. Chỉ giới hạn $\mu$ phải gán cho nó khối lượng $0$.

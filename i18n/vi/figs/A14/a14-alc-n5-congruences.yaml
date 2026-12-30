@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-alc-n5-congruences.py in Vietnamese.
+alt:
+  a14-alc-n5-congruences: "Sáu hình nhỏ. Mỗi hình trong năm hình đầu cho thấy hình ngũ giác N5, với 0 ở dưới cùng, a và b ở bên trái, c ở bên phải và 1 ở trên cùng. Các lớp có nhiều hơn một phần tử là các vùng có màu. Delta không có vùng nào. Alpha có một vùng quanh a và b. Beta có các vùng {0, a, b} và {c, 1}. Gamma có các vùng {0, c} và {a, b, 1}. Nabla có một vùng quanh cả năm phần tử. Hình thứ sáu cho thấy Con N5: Delta ở dưới cùng, alpha ở trên Delta, beta và gamma cạnh nhau ở trên alpha, và nabla ở trên cùng."

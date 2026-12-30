@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Siegel với các cực tiểu liên tiếp"
 source: content/T8-diophantine-approximation/07-siegels-lemma/02-dsie-siegel.md
-source_hash: "647c3499"
+source_hash: "c1609506"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Vì $\lvert x\rvert_\infty \leq \lvert x\rvert_2$, cùng cận đó đúng cho t
 
 Hằng số $c(N)$ chỉ phụ thuộc vào $N$. Vectơ $x_i$ nhỏ nhất không quá trung bình nhân của tất cả chúng, nên có một nghiệm $x \neq 0$ với
 $$ \lvert x\rvert_\infty \leq \Bigl(c(N)\sqrt{\det(AA^{\mathsf T})}/D\Bigr)^{1/(N-M)} . $$ {#eq:dsie-one-solution}
-Nếu mọi hệ số không quá $a$, thì $\sqrt{\det(AA^{\mathsf T})} \leq (\sqrt N\,a)^M$, tức là tích các độ dài của các hàng. Vậy với $a$ lớn, cận này có cùng lũy thừa của $a$ như bổ đề đơn giản. Cái lợi nằm ở các nghiệm khác, và ở các hệ có đối thể tích nhỏ.
+Nếu mọi hệ số có giá trị tuyệt đối không quá $a$, thì $\sqrt{\det(AA^{\mathsf T})} \leq (\sqrt N\,a)^M$, vì căn này không quá tích các độ dài của $M$ hàng, và mỗi độ dài không quá $\sqrt N\,a$. Vậy với $a$ lớn, cận này có cùng lũy thừa của $a$ như bổ đề đơn giản. Cái lợi nằm ở các nghiệm khác, và ở các hệ có đối thể tích nhỏ.
 
 ::: pitfall pit:dsie-not-a-basis (Các nghiệm độc lập không nhất thiết là một cơ sở)
 Các vectơ $x_i$ sinh ra không gian $V$, nhưng chúng không nhất thiết sinh ra dàn $\Lambda$. Trong @ex:dgeo-not-a-basis, không có cơ sở nào đạt các cực tiểu. Với một cơ sở, ta cần một hằng số lớn hơn.
@@ -69,7 +69,7 @@ Cho $A$ có các hàng $(3, -7, 2, 9, -4, 1)$ và $(5, 1, -8, 2, 6, -3)$. Khi đ
 $$ AA^{\mathsf T} = \begin{pmatrix} 160 & -17 \\ -17 & 139 \end{pmatrix}, \qquad \det(AA^{\mathsf T}) = 21951 . $$
 Hai trong $15$ định thức con là $38$, từ các cột $1, 2$, và $-39$, từ các cột $1, 4$. Vậy $D = 1$, và đối thể tích là $\sqrt{21951} = 148.158\ldots$. Bốn nghiệm sau độc lập:
 $$ \begin{aligned} b_1 &= (1, 1, 0, 0, -1, 0) , & b_2 &= (1, 0, 1, 0, 2, 3) , \\ b_3 &= (2, -2, 2, -2, 1, -2) , & b_4 &= (0, 2, 3, 2, 2, -2) . \end{aligned} $$
-Ma trận các tích vô hướng của chúng có định thức $21951$. Vậy $b_1, \dots, b_4$ là một cơ sở của $\Lambda$. Các độ dài $\sqrt3$, $\sqrt{15}$, $\sqrt{21}$ và $5$ của chúng là bốn cực tiểu. Tích của chúng là $153.704\ldots$, còn @thm:dsie-siegel cho phép đến $\frac{32}{\pi^2}\sqrt{21951} = 480.371\ldots$. Theo chuẩn sup, tích là $1 \cdot 3 \cdot 2 \cdot 3 = 18$.
+Ma trận các tích vô hướng của chúng có định thức $21951$. Vậy $b_1, \dots, b_4$ là một cơ sở của $\Lambda$. Các độ dài $\sqrt3$, $\sqrt{15}$, $\sqrt{21}$ và $5$ của chúng là bốn cực tiểu. Tích của chúng là $153.704\ldots$. Các nghiệm sinh ra một không gian có số chiều $r = 4$, nên chứng minh của @thm:dsie-siegel cho phép thừa số $\frac{2^4}{V_4} = \frac{32}{\pi^2}$ và tích đến $\frac{32}{\pi^2}\sqrt{21951} = 480.371\ldots$. Theo chuẩn sup, tích là $1 \cdot 3 \cdot 2 \cdot 3 = 18$.
 :::
 
 Hàm `Kernel` trong `examples/T8/auxiliary` tìm các cơ sở như vậy bằng thuật toán Euclid, lần lượt từng phương trình.

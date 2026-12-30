@@ -6,9 +6,12 @@ title: Incomplete gamma functions and the error function
 
 Many integrals of probability and physics are integrals of $e^{-t} t^{a-1}$ over a part of the half-line.
 
-::: definition def:gmfn-incomplete (Incomplete gamma functions) {lean="none: Mathlib has no name for the upper function"}
+::: definition def:gmfn-incomplete (Incomplete gamma functions)
 Let $x > 0$. The lower and the upper **incomplete gamma function** are
 $$ \gamma(a, x) = \int_0^x e^{-t} t^{a-1} \, dt \quad (\operatorname{Re} a > 0) , \qquad \Gamma(a, x) = \int_x^\infty e^{-t} t^{a-1} \, dt \quad (a \in \mathbb{C}) . $$ {#eq:gmfn-incomplete}
+:::
+
+::: lean def:gmfn-incomplete
 :::
 
 The letter $\gamma$ with two arguments is a function, and $\gamma$ without arguments is still Euler's constant. For $\operatorname{Re} a > 0$ we have
@@ -20,7 +23,7 @@ For $a \in \mathbb{C}$ and an integer $n \ge 0$ the **Pochhammer symbol** is
 $$ (a)_n = a (a + 1) \cdots (a + n - 1) , \qquad (a)_0 = 1 . $$ {#eq:gmfn-pochhammer}
 So $(1)_n = n!$, and $(a)_n = \Gamma(a + n)/\Gamma(a)$ if $a$ is not in $\{0, -1, -2, \dots\}$. This is the rising product. Other volumes of the handbook write it in another way, and some books use the same symbol for the product $a (a - 1) \cdots (a - n + 1)$.
 
-::: proposition prop:gmfn-incomplete-series (Series for the lower function) {lean="none: Mathlib does not have this series"}
+::: proposition prop:gmfn-incomplete-series (Series for the lower function)
 For $\operatorname{Re} a > 0$ and $x > 0$,
 $$ \gamma(a, x) = x^a e^{-x} \sum_{n=0}^{\infty} \frac{x^n}{(a)_{n+1}} . $$ {#eq:gmfn-incomplete-series}
 :::
@@ -29,6 +32,9 @@ $$ \gamma(a, x) = x^a e^{-x} \sum_{n=0}^{\infty} \frac{x^n}{(a)_{n+1}} . $$ {#eq
 The first recurrence says $\gamma(a, x) = \frac1a \big( x^a e^{-x} + \gamma(a + 1, x) \big)$. We use it $N$ times:
 $$ \gamma(a, x) = x^a e^{-x} \sum_{n=0}^{N-1} \frac{x^n}{(a)_{n+1}} + \frac{\gamma(a + N, x)}{(a)_N} . $$
 Let $\alpha = \operatorname{Re} a > 0$. Then $|\gamma(a + N, x)| \le \int_0^x t^{\alpha + N - 1} \, dt = \frac{x^{\alpha + N}}{\alpha + N}$, and $|(a)_N| \ge (\alpha)_N$, because $|a + k| \ge \alpha + k$. So the last term is at most $x^{\alpha + N} / (\alpha)_{N+1}$. This tends to 0, since the quotient of two consecutive terms is $\frac{x}{\alpha + N + 1} \to 0$.
+:::
+
+::: lean prop:gmfn-incomplete-series
 :::
 
 For an integer $a = n \ge 1$ the upper function is elementary. From $\Gamma(1, x) = e^{-x}$ and the second recurrence, induction gives
@@ -40,9 +46,12 @@ For $n = 3$ and $x = 2$, @eq:gmfn-incomplete-integer gives $\Gamma(3, 2) = 2 e^{
 
 ## The error function
 
-::: definition def:gmfn-erf (Error function) {lean="none: Mathlib has no name for this function"}
+::: definition def:gmfn-erf (Error function)
 For $x \in \mathbb{R}$ the **error function** and the complementary error function are
 $$ \operatorname{erf}(x) = \frac{2}{\sqrt\pi} \int_0^x e^{-t^2} \, dt , \qquad \operatorname{erfc}(x) = 1 - \operatorname{erf}(x) = \frac{2}{\sqrt\pi} \int_x^\infty e^{-t^2} \, dt . $$ {#eq:gmfn-erf}
+:::
+
+::: lean def:gmfn-erf
 :::
 
 The two expressions for $\operatorname{erfc}$ agree by @thm:gaussian-integral. The function $\operatorname{erf}$ is odd and increases from $-1$ to $1$. For $x > 0$ the substitution $s = t^2$ gives
@@ -53,7 +62,7 @@ All terms have the same sign, so nothing cancels. The power series of the integr
 
 For large $x$ the number $\operatorname{erfc}(x)$ is so small that $1 - \operatorname{erf}(x)$ loses its digits. Two simple functions enclose it.
 
-::: proposition prop:gmfn-erfc-bounds (Bounds for the complementary error function) {lean="none: Mathlib has no error function"}
+::: proposition prop:gmfn-erfc-bounds (Bounds for the complementary error function)
 For all $x > 0$,
 $$ \frac{x \, e^{-x^2}}{\sqrt\pi \, (x^2 + \frac12)} < \operatorname{erfc}(x) < \frac{e^{-x^2}}{x \sqrt\pi} . $$ {#eq:gmfn-erfc-bounds}
 :::
@@ -66,6 +75,9 @@ Let $V(x)$ be the right side. Then $V'(x) = -\frac{e^{-x^2}}{\sqrt\pi} \big( 2 +
 Let $W(x)$ be the left side. Its derivative is
 $$ W'(x) = \frac{e^{-x^2}}{\sqrt\pi} \Big( \frac{\frac12 - x^2}{(x^2 + \frac12)^2} - \frac{2x^2}{x^2 + \frac12} \Big) = \frac{e^{-x^2}}{\sqrt\pi} \Big( \frac{1}{(x^2 + \frac12)^2} - 2 \Big) . $$
 For the second equality we write $\frac{2x^2}{x^2 + 1/2} = 2 - \frac{1}{x^2 + 1/2}$. So $(\operatorname{erfc} - W)'(x) = -\frac{e^{-x^2}}{\sqrt\pi \, (x^2 + \frac12)^2} < 0$.
+:::
+
+::: lean prop:gmfn-erfc-bounds
 :::
 
 The upper bound divided by the lower bound is $1 + \frac{1}{2x^2}$. So the relative error of each bound is less than $\frac{1}{2x^2}$. @fig:gmfn-erfc shows this on a logarithmic scale.

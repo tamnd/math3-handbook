@@ -1,7 +1,7 @@
 ---
 title: "Độ lệch chuẩn của một dãy"
 source: content/S22-statistics/03-standard-deviation/02-sdv-sd.md
-source_hash: "4415737d"
+source_hash: "f3e7c618"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Trong tổng $\sum_{i=1}^{n} (x_i - \bar{x})^2$, mỗi giá trị trong $f_j$ gi
 :::
 
 ::: example ex:sdv-grouped (Độ lệch chuẩn từ các thời gian chờ đã ghép nhóm)
-Trong @ex:dst-geyser-table, các thời gian chờ được chia thành các lớp 10 phút với các tần số 16, 60, 32, 81, 90, 19 và 1. Đặt mỗi thời gian chờ ở giữa lớp của nó: 45, 55, ..., 105. Khi đó $\frac{1}{299} \sum f_j v_j^2 = \frac{1637475}{299} \approx 5476.51$, và trung bình là khoảng 72.69. Vậy $\sigma^2 \approx 5476.51 - 72.69^2 \approx 192.33$, và $\sigma \approx 13.87$ phút. Kết quả này khớp với độ lệch chuẩn thật đến hai chữ số thập phân. Với các bảng khác, ước lượng có thể kém sát hơn, vì các giá trị không nằm ở giữa lớp.
+Trong @ex:dst-geyser-table, các thời gian chờ được chia thành các lớp 10 phút với các tần số 16, 60, 32, 81, 90, 19 và 1. Đặt mỗi thời gian chờ ở giữa lớp của nó: 45, 55, ..., 105. Khi đó $\frac{1}{299} \sum f_j v_j^2 = \frac{1637475}{299} \approx 5476.505$, và trung bình là $\frac{21735}{299} \approx 72.6923$. Vậy $\sigma^2 \approx 5476.505 - 72.6923^2 \approx 192.33$, và $\sigma \approx 13.87$ phút. Kết quả này khớp với độ lệch chuẩn thật đến hai chữ số thập phân. Với các bảng khác, ước lượng có thể kém sát hơn, vì các giá trị không nằm ở giữa lớp.
 :::
 
 ::: pitfall pit:sdv-rounding (Làm tròn trong công thức rút gọn)

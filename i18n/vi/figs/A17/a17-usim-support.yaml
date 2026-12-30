@@ -3,4 +3,4 @@
 '$i$': '$i$'
 '$-1$': '$-1$'
 alt:
-  a17-usim-support: "Một miền lồi được tô bóng, là miền giá trị số của một ma trận cỡ 3 nhân 3, nằm trong một hình bát giác tạo bởi tám đường thẳng. Mỗi đường thẳng chạm miền tại một chấm. Ba chấm rỗng bên trong miền đánh dấu các trị riêng 1, i và -1."
+  a17-usim-support: "Một miền lồi được tô bóng, là miền giá trị số của một ma trận cỡ 3 nhân 3, nằm trong một hình bát giác tạo bởi tám đường thẳng. Mỗi đường thẳng chạm miền tại một chấm. Ba chấm rỗng bên trong miền đánh dấu các trị riêng 1, i và trừ 1."

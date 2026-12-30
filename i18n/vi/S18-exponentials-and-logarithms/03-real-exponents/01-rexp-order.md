@@ -1,7 +1,7 @@
 ---
-title: "Số mũ lớn hơn cho lũy thừa lớn hơn"
+title: "Số mũ lớn hơn và lũy thừa lớn hơn"
 source: content/S18-exponentials-and-logarithms/03-real-exponents/01-rexp-order.md
-source_hash: "6d53bc04"
+source_hash: "9f6f8917"
 translator: agent
 reviewed_by: ""
 ---

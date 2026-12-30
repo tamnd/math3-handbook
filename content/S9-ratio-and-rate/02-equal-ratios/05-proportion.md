@@ -2,7 +2,7 @@
 title: Proportion
 ---
 
-Mai's usual squash has 3 cups of squash for every 5 cups of water. For a school party she has a large bowl, and she wants to use 40 cups of water. How many cups of squash must she put in? She needs a ratio ? : 40 that is the same mix as $3 : 5$. A statement that two ratios are equal has its own name.
+For a school party Mai makes a squash that is weaker than her usual one, with 3 cups of squash for every 5 cups of water. She has a large bowl, and she wants to use 40 cups of water. How many cups of squash must she put in? She needs a ratio ? : 40 that is the same mix as $3 : 5$. A statement that two ratios are equal has its own name.
 
 ## Two equal ratios
 

@@ -1,7 +1,7 @@
 ---
 title: "Độ cao của các mặt phẳng"
 source: content/T8-diophantine-approximation/09-subspace-theorem/05-dsub-heights.md
-source_hash: "73875429"
+source_hash: "294d7e53"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Mặt phẳng $3x - 5y + 2z = 0$ cùng các điểm nguyên của nó ở gần 
 
 Cho các dạng như trong @sec:dsub-index, với $\lvert c_i\rvert \leq 1$. Với $Q$ có $\lambda_{n-1}(Q) \leq Q^{-\delta}$, cho $v_1, \dots, v_{n-1}$ đạt $n - 1$ cực tiểu đầu tiên của $\Pi_c(Q)$, gọi $S(Q)$ là không gian sinh bởi chúng, và $N(Q)$ là pháp vectơ nguyên thủy của nó.
 
-Tích có hướng nối $N(Q)$ với các dạng đối ngẫu $L^*_i$ của @sec:dsub-parametric. Với mỗi ma trận $M$, ta có $Mv_1 \times \dots \times Mv_{n-1} = (\det M)\,M^{-\mathsf T}(v_1 \times \dots \times v_{n-1})$, vì cả hai vế có tích vô hướng với $y$ bằng $\det M\det(M^{-1}y, v_1, \dots)$. Tọa độ $i$ của vế trái là một định thức con của ma trận $(L_l(v_j))$ bỏ hàng $l = i$. Vì $\lvert L_l(v_j)\rvert \leq \lambda_jQ^{c_l}$ và $\sum_{l\neq i}c_l = -c_i$,
+Tích có hướng nối $N(Q)$ với các dạng đối ngẫu $L^*_i$ của @sec:dsub-parametric. Với mỗi ma trận khả nghịch $M$, ta có $Mv_1 \times \dots \times Mv_{n-1} = (\det M)\,M^{-\mathsf T}(v_1 \times \dots \times v_{n-1})$, vì cả hai vế có tích vô hướng với $y$ bằng $\det M\det(M^{-1}y, v_1, \dots)$. Tọa độ $i$ của vế trái là một định thức con của ma trận $(L_l(v_j))$ bỏ hàng $l = i$. Vì $\lvert L_l(v_j)\rvert \leq \lambda_jQ^{c_l}$ và $\sum_{l\neq i}c_l = -c_i$,
 $$ \lvert L^*_i(N(Q))\rvert \leq \frac{(n-1)!}{\lvert D\rvert}\,\lambda_1\cdots\lambda_{n-1}\,Q^{-c_i} \leq C_1Q^{-c_i-\eta} , \qquad \eta = (n - 1)\delta . $$ {#eq:dsub-normal}
 Đặt $I = \{i : c_i \geq -\eta/2\}$. Tập này khác rỗng, vì có một $c_i \geq 0$. Với $i \in I$, cận là $C_1Q^{-\eta/2}$. Gọi $V(I)$ là không gian con của $\mathbb{Q}^n$ sinh bởi các điểm nguyên $y$ với $L^*_i(y) = 0$ với mọi $i \in I$. Nó phụ thuộc vào các dạng, $c$ và $\delta$, nhưng không phụ thuộc vào $Q$.
 

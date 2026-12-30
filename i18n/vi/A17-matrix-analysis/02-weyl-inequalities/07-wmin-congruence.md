@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Với $A \in H_n$ và một ma trận khả nghịch $S$, ma trận $S^*AS$ [[congruent-matrices|tương đẳng]] với $A$. Luật quán tính Sylvester (@thm:form-hermitian-inertia) nói rằng $S^*AS$ và $A$ có cùng số trị riêng dương, cùng số trị riêng âm và cùng số trị riêng bằng không. Một định lý của A. Ostrowski từ năm 1959 đo xem mỗi trị riêng có thể dịch đi bao xa [@ostrowski1959]. Phần thứ hai đưa các định lý ở trên từ trị riêng sang [[singular-value|giá trị kỳ dị]].
 
-Với một ma trận phức $m \times n$ $A$, đặt $p = \min(m, n)$. Ma trận $A^*A$ [[positive-semidefinite|nửa xác định dương]], và với $i \le p$ ta đặt $\sigma_i(A) = \sqrt{\lambda_i(A^*A)}$, như trong @def:singular-value. Với $i > p$ ta đặt $\sigma_i(A) = 0$. Vì $\lambda_i(A^*A) = 0$ với $p < i \le n$, ta có $\sigma_i(A) = \sqrt{\lambda_i(A^*A)}$ với mọi $i \le n$. Theo @lem:wmin-rayleigh với $k = 1$ và $k = n$,
+Với một ma trận phức $A$ cỡ $m \times n$, đặt $p = \min(m, n)$. Ma trận $A^*A$ [[positive-semidefinite|nửa xác định dương]], và với $i \le p$ ta đặt $\sigma_i(A) = \sqrt{\lambda_i(A^*A)}$, như trong @def:singular-value. Với $i > p$ ta đặt $\sigma_i(A) = 0$. Vì $\lambda_i(A^*A) = 0$ với $p < i \le n$, ta có $\sigma_i(A) = \sqrt{\lambda_i(A^*A)}$ với mọi $i \le n$. Theo @lem:wmin-rayleigh với $k = 1$ và $k = n$,
 $$ \sigma_n(A) \lVert x \rVert \le \lVert Ax \rVert \le \sigma_1(A) \lVert x \rVert \quad \text{với } x \in \mathbb{C}^n , $$ {#eq:wmin-sigma-bounds}
 vì $\lVert Ax \rVert^2 = x^*A^*Ax$. Đẳng thức ở vế phải xảy ra với một vectơ riêng của $A^*A$ ứng với $\lambda_1$. Vậy chuẩn toán tử $\lVert A \rVert = \max_{\lVert x \rVert = 1} \lVert Ax \rVert$, mà @def:man-operator-norm định nghĩa cho ma trận vuông, bằng $\sigma_1(A)$.
 
@@ -34,7 +34,7 @@ Cho $A = \operatorname{diag}(1, -1)$ và $S = \operatorname{diag}(2, 1/2)$. Khi 
 
 ## Giá trị kỳ dị như các trị riêng
 
-Với một ma trận phức $m \times n$ $A$, ma trận Jordan-Wielandt là ma trận Hermite
+Với một ma trận phức $A$ cỡ $m \times n$, ma trận Jordan-Wielandt là ma trận Hermite
 $$ J(A) = \begin{pmatrix} 0 & A \\ A^* & 0 \end{pmatrix} \in H_{m + n} . $$
 
 ::: lemma lem:wmin-jordan-wielandt (Giá trị kỳ dị như các trị riêng) {lean="none: Mathlib không có định lý nào về phổ của ma trận khối này"}
@@ -44,7 +44,7 @@ Cho $A$ là một ma trận phức $m \times n$ có hạng $r$. Có các vectơ 
 ::: proof
 Vì $x^*A^*Ax = \lVert Ax \rVert^2$, hai ma trận $A^*A$ và $A$ có cùng hạt nhân. Vậy $A^*A$ có hạng $r$, và $\sigma_i = \sigma_i(A) > 0$ khi và chỉ khi $i \le r$. Cho $v_1, \dots, v_n$ là một cơ sở riêng trực chuẩn của $A^*A$ với $A^*Av_i = \sigma_i^2 v_i$, và đặt $f_i = Av_i/\sigma_i$ với $i \le r$. Khi đó $f_i^*f_l = v_i^*A^*Av_l/(\sigma_i\sigma_l) = \delta_{il}$, và $A^*f_i = \sigma_i v_i$. Ma trận $\sum_{i \le r} \sigma_i f_iv_i^*$ biến $v_i$ thành $\sigma_if_i = Av_i$ với $i \le r$ và thành $0 = Av_i$ với $i > r$, nên nó bằng $A$. Tiếp theo,
 $$ J(A) \begin{pmatrix} f_i \\ \pm v_i \end{pmatrix} = \begin{pmatrix} \pm A v_i \\ A^*f_i \end{pmatrix} = \pm\sigma_i \begin{pmatrix} f_i \\ \pm v_i \end{pmatrix} . $$
-$2r$ vectơ này trực giao với nhau, vì $f_i^*f_l \pm v_i^*v_l$ bằng $0$ với $i \ne l$, và bằng $1 - 1 = 0$ với hai dấu khác nhau khi $i = l$. Hạt nhân của $J(A)$ là tập các $(y, x)$ với $Ax = 0$ và $A^*y = 0$. Nó có số chiều $(n - r) + (m - r)$, vì $A^*$ cũng có hạng $r$. Các số đếm này cộng lại thành $m + n$. Với $i \le \min(m, n)$ ta có $i \le m + n - r$, nên dãy trị riêng theo thứ tự giảm dần cho $\lambda_i(J(A)) = \sigma_i(A)$, với cả hai vế bằng $0$ khi $i > r$. Cuối cùng, $J(A^*)$ là $J(A)$ sau khi đổi chỗ hai khối hàng và hai khối cột, nên nó có cùng các trị riêng.
+Các $2r$ vectơ này trực giao với nhau, vì $f_i^*f_l \pm v_i^*v_l$ bằng $0$ với $i \ne l$, và bằng $1 - 1 = 0$ với hai dấu khác nhau khi $i = l$. Hạt nhân của $J(A)$ là tập các $(y, x)$ với $Ax = 0$ và $A^*y = 0$. Nó có số chiều $(n - r) + (m - r)$, vì $A^*$ cũng có hạng $r$. Các số đếm này cộng lại thành $m + n$. Với $i \le \min(m, n)$ ta có $i \le m + n - r$, nên dãy trị riêng theo thứ tự giảm dần cho $\lambda_i(J(A)) = \sigma_i(A)$, với cả hai vế bằng $0$ khi $i > r$. Cuối cùng, $J(A^*)$ là $J(A)$ sau khi đổi chỗ hai khối hàng và hai khối cột, nên nó có cùng các trị riêng.
 :::
 
 Công thức cho $A$ là phân tích giá trị kỳ dị của một ma trận phức $m \times n$. @cor:spec-svd là trường hợp $m = n$.
@@ -62,7 +62,7 @@ Cho $A$ và $B$ là các ma trận phức, và cho $i, j \ge 1$.
 
 1. Nếu $A$ và $B$ có cỡ $m \times n$, thì $\sigma_{i + j - 1}(A + B) \le \sigma_i(A) + \sigma_j(B)$.
 2. Nếu $A$ có cỡ $m \times n$ và $B$ có cỡ $n \times q$, thì $\sigma_{i + j - 1}(AB) \le \sigma_i(A)\sigma_j(B)$.
-3. Nếu $B$ nhận được từ ma trận $m \times n$ $A$ khi xóa tổng cộng $r$ hàng và cột, thì $\sigma_i(A) \ge \sigma_i(B) \ge \sigma_{i + r}(A)$.
+3. Nếu $B$ nhận được từ ma trận $A$ cỡ $m \times n$ khi xóa tổng cộng $r$ hàng và cột, thì $\sigma_i(A) \ge \sigma_i(B) \ge \sigma_{i + r}(A)$.
 :::
 
 ::: proof
@@ -76,7 +76,7 @@ Phần 3. Cho $B$ là $A$ đã bỏ cột $c$. Khi đó $B^*B$ là $A^*A$ đã b
 :::
 
 ::: corollary cor:wmin-singular-sum (Tổng các giá trị kỳ dị) {lean="none: Mathlib không có định lý nào về thứ tự của các giá trị kỳ dị"}
-Với các ma trận phức $m \times n$ $A$ và $B$ và $k \le \min(m, n)$,
+Với các ma trận phức $A$ và $B$ cỡ $m \times n$ và với $k \le \min(m, n)$,
 $$ \sum_{i = 1}^k \sigma_i(A + B) \le \sum_{i = 1}^k \sigma_i(A) + \sum_{i = 1}^k \sigma_i(B) . $$
 :::
 

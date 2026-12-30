@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-har-points.py in Vietnamese.
+alt:
+  d13-har-points: "Một lưới vuông gồm 7 nhân 7 điểm, với các cột x = 0 đến 6 từ trái sang phải và các hàng y = 0 đến 6 từ dưới lên trên. Các điểm của cột bên trái, của hàng dưới cùng và bảy điểm có x + y = 1 modulo 7, tức là (0, 1), (1, 0), (2, 6), (3, 5), (4, 4), (5, 3) và (6, 2), được vẽ rỗng. 31 điểm còn lại được tô đặc."

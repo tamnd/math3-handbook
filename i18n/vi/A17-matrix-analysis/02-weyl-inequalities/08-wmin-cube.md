@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các đỉnh của hình lập phương $n$ chiều $Q_n$ là $2^n$ vectơ trong $\{0, 1\}^n$, và hai đỉnh là đỉnh kề khi chúng khác nhau ở đúng một tọa độ. Ta gọi một đỉnh là đỉnh chẵn khi nó có một số chẵn phần tử $1$. Hai đỉnh kề không bao giờ cùng chẵn, nên $2^{n - 1}$ đỉnh chẵn tạo thành một tập trong đó không đỉnh nào có đỉnh kề. Chỉ thêm một đỉnh là tình hình thay đổi hẳn.
+Các đỉnh của hình lập phương $n$ chiều $Q_n$ là $2^n$ vectơ trong $\{0, 1\}^n$, và hai đỉnh kề nhau khi chúng khác nhau ở đúng một tọa độ. Ta gọi một đỉnh là đỉnh chẵn khi nó có một số chẵn phần tử $1$. Hai đỉnh kề không bao giờ cùng chẵn, nên $2^{n - 1}$ đỉnh chẵn tạo thành một tập trong đó không đỉnh nào có đỉnh kề trong tập. Chỉ thêm một đỉnh là tình hình thay đổi hẳn.
 
 ::: theorem thm:wmin-cube (Định lý Huang về hình lập phương) {lean="none: Mathlib chỉ có định lý này trong thư mục Archive, dưới tên huang_degree_theorem trong Archive/Sensitivity.lean"}
 Cho $n \ge 1$, và cho $H$ là một tập gồm $2^{n - 1} + 1$ đỉnh của $Q_n$. Khi đó có một đỉnh của $H$ có ít nhất $\sqrt{n}$ đỉnh kề trong $H$.
@@ -37,7 +37,7 @@ trong đó $d$ là số đỉnh kề của $h$ trong $H$, vì $|B_{hg}|$ bằng 
 Các đỉnh chẵn cho thấy cỡ $2^{n - 1} + 1$ không thể nhỏ hơn. Cận $\sqrt{n}$ không thể nâng lên khi $n$ là một số chính phương. Năm 1988, F. Chung, Z. Füredi, R. Graham và P. Seymour đưa ra một tập gồm $2^{n - 1} + 1$ đỉnh, trong đó không đỉnh nào có quá $\lceil \sqrt{n} \, \rceil$ đỉnh kề trong tập [@chungetal1988].
 
 ::: example
-Lấy $n = 4$. $8$ đỉnh chẵn là $0000$, $1100$, $1010$, $1001$, $0110$, $0101$, $0011$ và $1111$, và không có hai đỉnh nào trong số đó kề nhau. Thêm đỉnh $1000$. Cả bốn đỉnh kề của nó là $0000$, $1100$, $1010$ và $1001$ đều nằm trong tập, và $4 \ge \sqrt{4}$.
+Lấy $n = 4$. Tám đỉnh chẵn là $0000$, $1100$, $1010$, $1001$, $0110$, $0101$, $0011$ và $1111$, và không có hai đỉnh nào trong số đó kề nhau. Thêm đỉnh $1000$. Cả bốn đỉnh kề của nó là $0000$, $1100$, $1010$ và $1001$ đều nằm trong tập, và $4 \ge \sqrt{4}$.
 :::
 
 @fig:wmin-cube vẽ $A_3$ trên hình lập phương. Quanh mỗi mặt vuông, tích của bốn dấu bằng $-1$, và vì vậy các phần tử ngoài đường chéo của $A_n^2$ triệt tiêu nhau.

@@ -1,0 +1,5 @@
+title: "Zero-sum games and the minimax theorem"
+budget: 28
+concepts: [zero-sum-game, game-saddle-point, lower-value, upper-value, value-of-a-game, optimal-strategy, equalizing-strategy, colonel-blotto-game, game-on-the-square, stochastic-game, shapley-operator, stationary-strategy, fictitious-play]
+figures: [c21-zsum-opening, c21-zsum-separation, c21-zsum-two-by-n, c21-zsum-square, c21-zsum-stochastic, c21-zsum-fictitious-play]
+sources: [karlinperes2017, komiya1988, sion1958, vonneumannmorgenstern2007, shapley1953a, mertensneyman1981, robinson1951, daskalakispan2014]

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A17-matrix-analysis/02-weyl-inequalities/solutions.md
-source_hash: "f05818a7"
+source_hash: "5c0fcf39"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:wmin-rank-one
 1. $A + vv^* = \begin{pmatrix} 3 & 1 \\ 1 & 1 \end{pmatrix}$ có vết $4$ và định thức $2$, nên các trị riêng của nó là $2 \pm \sqrt{2}$. Dãy bất đẳng thức là $3.414 \ge 2 \ge 0.586 \ge 0$.
 2. Không. @eq:wmin-rank-one đòi hỏi $\lambda_2(B) \ge \lambda_2(A) = 2$, và $1 < 2$. Các vết cũng không khớp: $5 + 1 = 6$ sẽ cho $\lVert v \rVert^2 = 0$, nhưng khi đó các trị riêng là $4$ và $2$.
-3. Với $n = 1$, hàm là $\varphi(x) = 1 + |v_1|^2/(\alpha_1 - x)$. Nghiệm của nó là $x = \alpha_1 + |v_1|^2$, phần tử duy nhất của ma trận $1 \times 1$ $A + vv^*$.
+3. Với $n = 1$, hàm là $\varphi(x) = 1 + |v_1|^2/(\alpha_1 - x)$. Nghiệm của nó là $x = \alpha_1 + |v_1|^2$, phần tử duy nhất của ma trận $A + vv^*$ cỡ $1 \times 1$.
 :::
 
 ::: answer chk:wmin-wielandt
@@ -56,7 +56,7 @@ với $\dim S_1 = 2$ và $\dim S_2 = 3$. Vậy $S_2 = \mathbb{C}^3$. Với $A = 
 1. Theo @eq:wmin-signed-cube,
 $$ A_2 = \begin{pmatrix} 0 & 1 & 1 & 0 \\ 1 & 0 & 0 & 1 \\ 1 & 0 & 0 & -1 \\ 0 & 1 & -1 & 0 \end{pmatrix} . $$
 Mỗi hàng có hai phần tử $\pm 1$, nên mỗi phần tử chéo của $A_2^2$ bằng $2$. Hai hàng khác nhau hoặc không có chung vị trí nào của một phần tử khác không, hoặc có chung hai vị trí. Trong trường hợp thứ hai, các tích là $1$ và $-1$, chẳng hạn $1 \cdot 1 + 1 \cdot (-1) = 0$ với hàng $1$ và hàng $4$. Vậy $A_2^2 = 2I$.
-2. $Q_2$ là một chu trình độ dài $4$. $3$ đỉnh bất kỳ của nó tạo thành một đường đi, và đỉnh giữa của đường đi có $2$ đỉnh kề trong tập, với $2 \ge \sqrt{2}$. Chẳng hạn, trong tập $00$, $10$, $01$, đỉnh $00$ có $2$ đỉnh kề.
+2. $Q_2$ là một chu trình độ dài $4$. Ba đỉnh bất kỳ của nó tạo thành một đường đi, và đỉnh giữa của đường đi có $2$ đỉnh kề trong tập, với $2 \ge \sqrt{2}$. Chẳng hạn, trong tập $00$, $10$, $01$, đỉnh $00$ có $2$ đỉnh kề.
 3. Chứng minh chặn mỗi $|x_g|$ bởi $|x_h|$. Điều này đúng với mọi $g$ chỉ khi $|x_h|$ là phần tử lớn nhất. Tại một đỉnh khác, các đỉnh kề có thể mang các phần tử lớn hơn, và cận $d|x_h|$ có thể sai.
 :::
 
@@ -67,7 +67,7 @@ Mỗi hàng có hai phần tử $\pm 1$, nên mỗi phần tử chéo của $A_2
 :::
 
 ::: solution exr:wmin-three-corners
-Các khối góc với các hàng và cột $\{1, 2\}$ và $\{2, 3\}$ đều là $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, với các trị riêng $3$ và $1$. Khối góc với $\{1, 3\}$ là $2I$, với các trị riêng $2$ và $2$. Với $\lambda(A) \approx (3.414, 2, 0.586)$, @eq:wmin-interlacing với $m = 2$ đòi hỏi $\lambda_1 \ge \mu_1 \ge \lambda_2 \ge \mu_2 \ge \lambda_3$. Với hai khối góc đầu, điều này là $3.414 \ge 3 \ge 2 \ge 1 \ge 0.586$. Với khối góc thứ ba, nó là $3.414 \ge 2 \ge 2 \ge 2 \ge 0.586$, với hai đẳng thức.
+Các ma trận con chính với các hàng và cột $\{1, 2\}$ và $\{2, 3\}$ đều là $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, với các trị riêng $3$ và $1$. Ma trận con chính với $\{1, 3\}$ là $2I$, với các trị riêng $2$ và $2$. Với $\lambda(A) \approx (3.414, 2, 0.586)$, @eq:wmin-interlacing với $m = 2$ đòi hỏi $\lambda_1 \ge \mu_1 \ge \lambda_2 \ge \mu_2 \ge \lambda_3$. Với hai ma trận con chính đầu, điều này là $3.414 \ge 3 \ge 2 \ge 1 \ge 0.586$. Với ma trận thứ ba, nó là $3.414 \ge 2 \ge 2 \ge 2 \ge 0.586$, với hai đẳng thức.
 :::
 
 ::: solution exr:wmin-ky-fan-two
@@ -162,7 +162,7 @@ $$ \theta_1 = \lambda_1(S^*AS) = s_1^2 \cos^2\phi + s_2^2 \sin^2\phi . $$
 ::: solution exr:wmin-converse-compression
 Bước 1. Với $i \le m$, $\nu_i \ge \lambda_{i + 1}$ theo định nghĩa, và $\nu_i \le \lambda_i$ vì $\mu_i \le \lambda_i$ và $\lambda_{i + 1} \le \lambda_i$. Với $m < i \le n - 1$, $\nu_i = \lambda_{i + 1}$. Vậy $\lambda_i \ge \nu_i \ge \lambda_{i + 1}$ với mỗi $i$, và đây là dãy bất đẳng thức của @thm:wmin-inverse-interlacing. Tiếp theo, $\nu_i \ge \mu_i$ với $i \le m$ theo định nghĩa. Đặt $l = i + n - 1 - m$. Nếu $l > m$, thì $\nu_l = \lambda_{i + n - m} \le \mu_i$. Nếu $l \le m$, thì $\nu_l = \max(\mu_l, \lambda_{i + n - m})$, và cả hai số đều không quá $\mu_i$, vì $l \ge i$. Vậy $\nu_l \le \mu_i$.
 
-Bước 2. Ta dùng quy nạp theo $n - m$. Với $n = m$, giả thiết buộc $\mu = \lambda$, và $\operatorname{diag}(\lambda_1, \dots, \lambda_n)$ là một nghiệm của bài toán. Cho $n > m$. Theo bước 1, dãy $\nu$ có độ dài $n - 1$ và dãy $\mu$ thỏa giả thiết với $n - 1$ thay cho $n$. Theo giả thiết quy nạp, có một ma trận đối xứng thực $(n - 1) \times (n - 1)$ $C$ có các trị riêng $\nu_i$ mà khối góc trên trái $m \times m$ của nó có các trị riêng $\mu_i$. Theo @thm:wmin-inverse-interlacing, có một ma trận đối xứng thực $n \times n$ $A_1$ có các trị riêng $\lambda_i$ mà khối góc trên trái $(n - 1) \times (n - 1)$ $C_1$ của nó có các trị riêng $\nu_i$.
+Bước 2. Ta dùng quy nạp theo $n - m$. Với $n = m$, giả thiết buộc $\mu = \lambda$, và $\operatorname{diag}(\lambda_1, \dots, \lambda_n)$ là một nghiệm của bài toán. Cho $n > m$. Theo bước 1, dãy $\nu$ có độ dài $n - 1$ và dãy $\mu$ thỏa giả thiết với $n - 1$ thay cho $n$. Theo giả thiết quy nạp, có một ma trận đối xứng thực $C$ cỡ $(n - 1) \times (n - 1)$ có các trị riêng $\nu_i$ mà khối góc trên trái $m \times m$ của nó có các trị riêng $\mu_i$. Theo @thm:wmin-inverse-interlacing, có một ma trận đối xứng thực $A_1$ cỡ $n \times n$ có các trị riêng $\lambda_i$ mà khối góc trên trái $C_1$ cỡ $(n - 1) \times (n - 1)$ của nó có các trị riêng $\nu_i$.
 
 Hai ma trận $C$ và $C_1$ là các ma trận đối xứng thực có cùng các trị riêng. Theo định lý phổ, $C = Q\Lambda Q^{\mathsf T}$ và $C_1 = Q_1 \Lambda Q_1^{\mathsf T}$ với các ma trận trực giao $Q$, $Q_1$ và $\Lambda = \operatorname{diag}(\nu_1, \dots, \nu_{n - 1})$. Vậy $W = Q_1Q^{\mathsf T}$ là ma trận trực giao, và $W^{\mathsf T}C_1W = C$. Đặt $\widetilde{W} = W \oplus (1)$ và $A = \widetilde{W}^{\mathsf T}A_1\widetilde{W}$. Ma trận này đối xứng thực và có các trị riêng của $A_1$, tức là các $\lambda_i$. Khối góc trên trái $(n - 1) \times (n - 1)$ của nó là $W^{\mathsf T}C_1W = C$. Vậy khối góc trên trái $m \times m$ của $A$ là khối góc đó của $C$, với các trị riêng $\mu_i$.
 :::

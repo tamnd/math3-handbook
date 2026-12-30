@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:mtd-transversals
 
-1. Hạng là 3, với cơ sở $\{1, 2, 3\}$. Phần tử $4$ không thuộc tập nào, nên nó là một khuyên. Không có cặp song song: $\{1, 2\}$ độc lập, vì $1 \in A_1$ và $2 \in A_2$.
+1. Hạng là 3, với cơ sở $\{1, 2, 3\}$. Phần tử $4$ không thuộc tập nào, nên nó là một phần tử khuyên. Không có cặp song song: $\{1, 2\}$ độc lập, vì $1 \in A_1$ và $2 \in A_2$.
 2. Các phần tử $3$ và $4$ chỉ thuộc $A_2$, nên $\{3, 4\}$ là một mạch. Các phần tử của $\{1, 2, 3\}$ và của $\{1, 2, 4\}$ chỉ thuộc $A_1$ và $A_2$, nên cả hai tập đều phụ thuộc, và chúng là các mạch. Mọi tập phụ thuộc đều chứa một trong ba tập này, nên đó là tất cả các mạch. Phần tử $5$ không thuộc mạch nào.
 3. Thứ tự là $1, 2, 5, 4, 3$. Thuật toán lấy $1$, $2$ và $5$, với $1 \mapsto A_1$, $2 \mapsto A_2$, $5 \mapsto A_3$, và loại $4$ và $3$. Giá trị là $20$.
 :::
@@ -79,11 +79,11 @@ Các mạch là các chu trình của đồ thị. Các cạnh $a$ và $a'$ tạ
 :::
 
 ::: solution exr:mtd-vector-loops
-Phần tử $2$ là một khuyên. Các vectơ của $1$, $3$, $6$ là các bội khác không của $(1, 2, 0)$, nên $\{1, 3\}$, $\{1, 6\}$ và $\{3, 6\}$ là các cặp song song. Vectơ của $5$ là $(1, 2, 0) + (0, 1, 1)$, nên mọi vectơ đều nằm trong không gian sinh bởi $(1, 2, 0)$ và $(0, 1, 1)$, và hạng là 2. Các mạch là $\{2\}$, ba cặp song song, và các tập $\{x, 4, 5\}$ với $x \in \{1, 3, 6\}$. Một tập không có khuyên và không có cặp song song thì có nhiều nhất một phần tử của $\{1, 3, 6\}$, nên nó nằm trong một tập $\{x, 4, 5\}$ nào đó. Mỗi tập như vậy có ba phần tử thì phụ thuộc, vì hạng là 2, và các cặp của nó đều độc lập.
+Phần tử $2$ là một phần tử khuyên. Các vectơ của $1$, $3$, $6$ là các bội khác không của $(1, 2, 0)$, nên $\{1, 3\}$, $\{1, 6\}$ và $\{3, 6\}$ là các cặp song song. Vectơ của $5$ là $(1, 2, 0) + (0, 1, 1)$, nên mọi vectơ đều nằm trong không gian sinh bởi $(1, 2, 0)$ và $(0, 1, 1)$, và hạng là 2. Các mạch là $\{2\}$, ba cặp song song, và các tập $\{x, 4, 5\}$ với $x \in \{1, 3, 6\}$. Một tập không có phần tử khuyên và không có cặp song song thì có nhiều nhất một phần tử của $\{1, 3, 6\}$, nên nó nằm trong một tập $\{x, 4, 5\}$ nào đó. Mỗi tập như vậy có ba phần tử thì phụ thuộc, vì hạng là 2, và các cặp của nó đều độc lập.
 :::
 
 ::: solution exr:mtd-uniform-flats
-Cho $k \ge 1$. Một tập $A$ với $\lvert A \rvert < k$ có hạng $\lvert A \rvert$, và mỗi $e \notin A$ làm tăng hạng lên $\lvert A \rvert + 1 \le k$. Vậy $A$ là một phẳng. Một tập có ít nhất $k$ phần tử có hạng $k = r(E)$, nên bao đóng của nó là $E$. Các phẳng là các tập có ít hơn $k$ phần tử, và $E$. Các siêu phẳng là các tập có $k - 1$ phần tử. Với $k = 0$ mỗi phần tử là một khuyên, phẳng duy nhất là $E$, và không có siêu phẳng nào.
+Cho $k \ge 1$. Một tập $A$ với $\lvert A \rvert < k$ có hạng $\lvert A \rvert$, và mỗi $e \notin A$ làm tăng hạng lên $\lvert A \rvert + 1 \le k$. Vậy $A$ là một phẳng. Một tập có ít nhất $k$ phần tử có hạng $k = r(E)$, nên bao đóng của nó là $E$. Các phẳng là các tập có ít hơn $k$ phần tử, và $E$. Các siêu phẳng là các tập có $k - 1$ phần tử. Với $k = 0$ mỗi phần tử là một phần tử khuyên, phẳng duy nhất là $E$, và không có siêu phẳng nào.
 :::
 
 ::: solution exr:mtd-symmetric-exchange
@@ -99,7 +99,7 @@ Theo @sec:mtd-closure, một cạnh $e \notin A$ thuộc $\operatorname{cl}(A)$ 
 :::
 
 ::: solution exr:mtd-parallel-classes
-Cho $e \notin L$. Khi đó $r(\{e\}) = 1$, và $\operatorname{cl}(\{e\})$ là một phẳng hạng 1 chứa $e$. Nếu $F$ là một phẳng hạng 1 với $e \in F$ thì $\operatorname{cl}(\{e\}) \subseteq F$, và cả hai phẳng đều có hạng 1. Theo @prop:mtd-flats, một phẳng nằm thực sự trong $F$ có hạng nhỏ hơn, nên $F = \operatorname{cl}(\{e\})$. Vậy mỗi phần tử ngoài $L$ nằm trong đúng một phẳng hạng 1. Mỗi phẳng hạng 1 $F$ chứa $L = \operatorname{cl}(\emptyset)$ và khác $L$, vì $r(L) = 0$. Vậy các tập $F \setminus L$ khác rỗng, và chúng tạo thành một phân hoạch của $E \setminus L$. Với các phần tử khác nhau $e, f \notin L$: chúng nằm trong cùng một phần khi và chỉ khi $f \in \operatorname{cl}(\{e\})$, tức là $r(\{e, f\}) = 1$. Điều này có nghĩa là $\{e, f\}$ phụ thuộc, và vì không phần tử nào trong hai phần tử đó là khuyên, có nghĩa là $\{e, f\}$ là một mạch. Khi $M$ là matroid đơn, $L = \emptyset$ và mỗi phần có một phần tử.
+Cho $e \notin L$. Khi đó $r(\{e\}) = 1$, và $\operatorname{cl}(\{e\})$ là một phẳng hạng 1 chứa $e$. Nếu $F$ là một phẳng hạng 1 với $e \in F$ thì $\operatorname{cl}(\{e\}) \subseteq F$, và cả hai phẳng đều có hạng 1. Theo @prop:mtd-flats, một phẳng nằm thực sự trong $F$ có hạng nhỏ hơn, nên $F = \operatorname{cl}(\{e\})$. Vậy mỗi phần tử ngoài $L$ nằm trong đúng một phẳng hạng 1. Mỗi phẳng hạng 1 $F$ chứa $L = \operatorname{cl}(\emptyset)$ và khác $L$, vì $r(L) = 0$. Vậy các tập $F \setminus L$ khác rỗng, và chúng tạo thành một phân hoạch của $E \setminus L$. Với các phần tử khác nhau $e, f \notin L$: chúng nằm trong cùng một phần khi và chỉ khi $f \in \operatorname{cl}(\{e\})$, tức là $r(\{e, f\}) = 1$. Điều này có nghĩa là $\{e, f\}$ phụ thuộc, và vì không phần tử nào trong hai phần tử đó là phần tử khuyên, có nghĩa là $\{e, f\}$ là một mạch. Khi $M$ là matroid đơn, $L = \emptyset$ và mỗi phần có một phần tử.
 :::
 
 ::: solution exr:mtd-partition-transversal
@@ -123,7 +123,7 @@ Giả sử $M(K_4)$ là matroid hoành của $A_1, \dots, A_m$. Với một tậ
 
 Cho $T$ là một tam giác. Nó phụ thuộc, và các tập con thực sự của nó đều độc lập. Vậy tập con $S'$ vi phạm điều kiện Hall chính là $T$, và $\lvert N(T) \rvert \le 2$. Mỗi cặp trong $T$ đều độc lập, nên $\lvert N(T) \rvert \ge 2$. Vậy $P_T = N(T)$ là một tập gồm hai chỉ số.
 
-Giả sử một cạnh nào đó, chẳng hạn $12$, có $\lvert N(12) \rvert = 2$. Cạnh đó nằm trong các tam giác $T = \{12, 13, 23\}$ và $T' = \{12, 14, 24\}$, nên từ $N(12) \subseteq P_T \cap P_{T'}$ suy ra $P_T = P_{T'} = N(12)$. Khi đó các chỉ số của các cạnh $13$, $14$, $23$ đều nằm trong tập hai chỉ số này. Nhưng $\{13, 14, 23\}$ là một đường đi, nên là một cây khung, và một tập độc lập ba cạnh cần ba chỉ số; đó là một mâu thuẫn. Do tính đối xứng, mỗi cạnh có nhiều nhất một chỉ số, và có đúng một chỉ số, vì không có khuyên. Bây giờ ba cạnh của một tam giác $T$ có các chỉ số đôi một khác nhau, vì mỗi cặp đều độc lập. Đó là ba chỉ số nằm trong tập $P_T$ gồm hai chỉ số, một mâu thuẫn.
+Giả sử một cạnh nào đó, chẳng hạn $12$, có $\lvert N(12) \rvert = 2$. Cạnh đó nằm trong các tam giác $T = \{12, 13, 23\}$ và $T' = \{12, 14, 24\}$, nên từ $N(12) \subseteq P_T \cap P_{T'}$ suy ra $P_T = P_{T'} = N(12)$. Khi đó các chỉ số của các cạnh $13$, $14$, $23$ đều nằm trong tập hai chỉ số này. Nhưng $\{13, 14, 23\}$ là một đường đi, nên là một cây khung, và một tập độc lập ba cạnh cần ba chỉ số; đó là một mâu thuẫn. Do tính đối xứng, mỗi cạnh có nhiều nhất một chỉ số, và có đúng một chỉ số, vì không có phần tử khuyên. Bây giờ ba cạnh của một tam giác $T$ có các chỉ số đôi một khác nhau, vì mỗi cặp đều độc lập. Đó là ba chỉ số nằm trong tập $P_T$ gồm hai chỉ số, một mâu thuẫn.
 :::
 
 ::: solution exr:mtd-greedy-bottleneck

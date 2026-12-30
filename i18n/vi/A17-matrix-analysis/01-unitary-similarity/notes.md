@@ -18,4 +18,4 @@ Chương 8 dùng các ma trận unita của @prop:usim-complete-isometry cho b�
 
 ## Sách khác
 
-Horn và Johnson [@hornjohnson2013, Chapter 2] trình bày tính đồng dạng unita, bất đẳng thức Schur, định lý Specht và các phép kiểm tra tính chuẩn tắc. Cuốn sách đi kèm [@hornjohnson1991, Chapter 1] là tài liệu chuẩn về miền giá trị số, mà cuốn đó gọi là trường giá trị. Bhatia [@bhatia1997, Chapter I] ôn lại ngắn gọn phần đại số tuyến tính của chương này.
+Horn và Johnson [@hornjohnson2013, Chapter 2] trình bày tính đồng dạng unita, bất đẳng thức Schur, định lý Specht và các phép kiểm tra tính chuẩn tắc. Cuốn sách đi kèm [@hornjohnson1991, Chapter 1] là tài liệu chuẩn về miền giá trị số, mà cuốn đó gọi là trường giá trị (field of values). Bhatia [@bhatia1997, Chapter I] ôn lại ngắn gọn phần đại số tuyến tính của chương này.

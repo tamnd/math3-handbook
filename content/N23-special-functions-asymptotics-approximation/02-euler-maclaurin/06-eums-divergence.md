@@ -6,7 +6,7 @@ title: When to stop
 
 For a fixed number $m$ of terms the error of Stirling's formula tends to 0 as $z \to \infty$. What happens for a fixed $z$ as the number of terms grows?
 
-::: proposition prop:eums-divergence (Divergence and the least term) {lean="none: Mathlib has no asymptotic result for the Bernoulli numbers"}
+::: proposition prop:eums-divergence (Divergence and the least term)
 1. As $j \to \infty$, $|B_{2j}| \Big/ \dfrac{2 (2j)!}{(2\pi)^{2j}} \to 1$. The Stirling series $\sum_{j \ge 1} \frac{B_{2j}}{2j (2j - 1) z^{2j-1}}$ diverges for each $z \ne 0$, and its terms are not bounded.
 2. For $x > 0$ let $A(x) = \min_{j \ge 1} \frac{|B_{2j}|}{2j(2j - 1) x^{2j-1}}$ be the least absolute value of a term. Then
 $$ A(x) \Big/ \frac{e^{-2\pi x}}{\pi \sqrt x} \to 1 \qquad (x \to \infty) . $$ {#eq:eums-least-term}
@@ -26,6 +26,9 @@ Here $(1 + \frac sy)^{y+s} = e^{s + O(1/y)}$, uniformly for $0 \le s < 1$. Hence
 *Odd $u$ and the factor.* One of the numbers $v$ and $v + 1$ is odd. We call it $u_0 = 2j_0 - 1$. By the quotient formula $b_{u_0} \le \frac{v}{y} b_v \le (1 + \frac1y) b_v$. Since $\zeta(2j) \ge 1$ for all $j$,
 $$ \frac{b_v}{\pi} \le A(x) \le \frac{\zeta(2j_0)}{\pi} \, b_{u_0} \le \frac{\zeta(2j_0)}{\pi} \Big( 1 + \frac1y \Big) b_v . $$
 For $x \to \infty$ also $j_0 \to \infty$ and $\zeta(2j_0) \to 1$. Both sides, divided by $\frac{e^{-2\pi x}}{\pi \sqrt x}$, tend to 1.
+:::
+
+::: lean prop:eums-divergence
 :::
 
 The proof also shows where the least term is: $2j - 1$ is about $2\pi x$, so $j$ is about $\pi x$. Up to this place the terms decrease, and after it they grow without bound. @fig:eums-terms shows the terms for three values of $x$.

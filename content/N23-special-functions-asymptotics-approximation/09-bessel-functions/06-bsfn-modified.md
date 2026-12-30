@@ -6,12 +6,15 @@ In a problem with waves the radial equation is $u'' + \frac1r u' + \big( 1 - \fr
 
 ## Definition
 
-::: definition def:bsfn-modified (Modified Bessel functions) {lean="none: Mathlib has no modified Bessel function"}
+::: definition def:bsfn-modified (Modified Bessel functions)
 Let $\nu \in \mathbb{C}$ and let $z$ be in the slit plane. The **modified Bessel function** of the first kind is
 $$ I_\nu(z) = \sum_{m=0}^{\infty} \frac{1}{m! \, \Gamma(\nu + m + 1)} \Big( \frac z2 \Big)^{\nu + 2m} . $$ {#eq:bsfn-i-series}
 The one of the second kind is
 $$ K_\nu(z) = \frac\pi2 \, \frac{I_{-\nu}(z) - I_\nu(z)}{\sin \nu\pi} $$ {#eq:bsfn-k-definition}
 if $\nu$ is no integer, and $K_n(z) = \lim_{\nu \to n} K_\nu(z)$ for an integer $n$.
+:::
+
+::: lean def:bsfn-modified
 :::
 
 So $I_\nu(z) = \big( \frac z2 \big)^\nu G_\nu(-z^2)$, and all that we did in @sec:bsfn-second-solution works with $-z^2$ in place of $z^2$. The numerator of @eq:bsfn-k-definition is entire in $\nu$, and it is 0 at the integers because $I_{-n} = I_n$. So the limits exist, $K_\nu(z)$ is entire in $\nu$, and $K_{-\nu} = K_\nu$. Both functions solve the *modified Bessel equation*
@@ -97,7 +100,7 @@ $$ \begin{aligned} \sqrt{x} \; I_{-1/3}(\zeta) &= \frac{3^{1/3}}{\Gamma(\frac23)
 In the last step $\Gamma(\frac43) = \frac13 \Gamma(\frac13)$. Since $\sin \frac\pi3 = \frac{\sqrt3}{2}$, we have $K_{1/3} = \frac{\pi}{\sqrt3} (I_{-1/3} - I_{1/3})$. So the right side of @eq:bsfn-airy is $\frac{\sqrt x}{3} (I_{-1/3} - I_{1/3})(\zeta) = c_1 y_1 - c_2 y_2$.
 :::
 
-With @eq:bsfn-k-expansion and $a_1(\frac13) = -\frac{5}{72}$ this gives $\mathrm{Ai}(x) = \frac{e^{-\zeta}}{2 \sqrt\pi \, x^{1/4}} \big( 1 - \frac{5}{72 \zeta} + O(\zeta^{-2}) \big)$. In @sec:sdpt-examples the saddle points gave the first term.
+With @eq:bsfn-k-expansion and $a_1(\frac13) = -\frac{5}{72}$ this gives $\mathrm{Ai}(x) = \frac{e^{-\zeta}}{2 \sqrt\pi \, x^{1/4}} \big( 1 - \frac{5}{72 \zeta} + O(\zeta^{-2}) \big)$. In @sec:sdpt-airy the saddle points gave the same expansion.
 
 ::: check chk:bsfn-modified
 1. Write $I_{1/2}(z)$ in closed form.

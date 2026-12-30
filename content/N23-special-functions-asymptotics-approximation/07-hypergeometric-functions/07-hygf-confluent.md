@@ -6,11 +6,14 @@ title: Confluent functions
 
 In $F(a, b; c; \frac zb)$ we let $b \to \infty$. The singular point $z = b$ of the equation moves to infinity, where another singular point already is. In the series $\frac{(b)_n}{b^n} \to 1$, and one parameter disappears.
 
-::: definition def:hygf-confluent (Confluent hypergeometric functions) {lean="none: Mathlib has the series of M, divided by a gamma factor, as a case of Complex.regularizedHGFun, but not U"}
+::: definition def:hygf-confluent (Confluent hypergeometric functions)
 For $a \in \mathbb{C}$, $c \in \mathbb{C} \setminus \{0, -1, -2, \dots\}$ and $z \in \mathbb{C}$ the **confluent hypergeometric function** $M$ is
 $$ M(a, c, z) = \sum_{n=0}^{\infty} \frac{(a)_n}{(c)_n \, n!} \, z^n . $$ {#eq:hygf-kummer-m}
 For $\operatorname{Re} a > 0$, $c \in \mathbb{C}$ and $\operatorname{Re} z > 0$ let
 $$ U(a, c, z) = \frac{1}{\Gamma(a)} \int_0^\infty e^{-zt} t^{a-1} (1 + t)^{c-a-1} \, dt . $$ {#eq:hygf-kummer-u}
+:::
+
+::: lean def:hygf-confluent
 :::
 
 The quotient of two terms of $M$ is $\frac{(n + a) \, z}{(n + c)(n + 1)}$. It tends to 0, so $M$ is entire in $z$. The names are Kummer's function for $M$ and Tricomi's function for $U$. Some functions that we know are cases of $M$:
@@ -22,7 +25,7 @@ $$ z w'' + (c - z) w' - a w = 0 . $$ {#eq:hygf-kummer-equation}
 The function $U$ satisfies it too. Let $\varphi(t) = e^{-zt} t^{a-1} (1 + t)^{c-a-1}$. For $w = \int_0^\infty \varphi(t) \, dt$, @lem:gmfn-parameter allows us to differentiate under the integral, and the left side of @eq:hygf-kummer-equation is
 $$ \int_0^\infty \varphi(t) \, \big( z t^2 - (c - z) t - a \big) \, dt = -\int_0^\infty \frac{d}{dt} \Big( e^{-zt} t^a (1 + t)^{c-a} \Big) \, dt = 0 . $$
 
-::: proposition prop:hygf-kummer (Kummer's transformation) {lean="none: Mathlib has the series as a case of Complex.regularizedHGFun, but no transformation"}
+::: proposition prop:hygf-kummer (Kummer's transformation)
 For $c \notin \{0, -1, -2, \dots\}$, $\; M(a, c, z) = e^z M(c - a, c, -z)$.
 :::
 
@@ -30,6 +33,9 @@ For $c \notin \{0, -1, -2, \dots\}$, $\; M(a, c, z) = e^z M(c - a, c, -z)$.
 By the product of the two series, the coefficient of $z^n$ on the right is
 $$ \sum_{k=0}^{n} \frac{(-1)^k (c - a)_k}{(c)_k \, k! \, (n - k)!} = \frac{1}{n!} \sum_{k=0}^{n} \frac{(-n)_k (c - a)_k}{(c)_k \, k!} = \frac{1}{n!} \cdot \frac{(a)_n}{(c)_n} . $$
 Here we used $\frac{n!}{(n - k)!} = (-1)^k (-n)_k$ and then Vandermonde's sum (@cor:hygf-vandermonde) with $b = c - a$.
+:::
+
+::: lean prop:hygf-kummer
 :::
 
 For $a = -n$ with an integer $n \ge 0$, $M(a, c, z)$ is a polynomial. For $c = 1$ these are the polynomials of Laguerre, which Chapter 8 studies. @fig:hygf-confluent shows three of them, and one function that is not a polynomial.
@@ -42,7 +48,7 @@ The functions $M(a, 1, x)$ for $a = -1, -2, -3$ and $a = \frac12$. For $a = -n$ 
 
 Watson's lemma is the tool for $U$. The exponents in @thm:asxp-watson are real. Here $a$ is complex, so we first prove a version with complex exponents. The proof is the same.
 
-::: lemma lem:hygf-watson (Watson's lemma with a complex exponent) {lean="none: Mathlib has the gamma integral but no expansion of a Laplace integral"}
+::: lemma lem:hygf-watson (Watson's lemma with a complex exponent)
 Let $\operatorname{Re} \alpha > 0$. Let $f \colon (0, \infty) \to \mathbb{C}$ be piecewise continuous, with $|f(t)| \le C e^{\kappa t}$ for $t \ge 1$. Suppose that $f(t) = \sum_{n < N} h_n t^{\alpha + n - 1} + O(t^{\operatorname{Re} \alpha + N - 1})$ as $t \to 0$, for each $N \ge 1$. Let $0 < \delta < \frac\pi2$. Then, uniformly for $|\operatorname{Arg} \zeta| \le \frac\pi2 - \delta$,
 $$ \int_0^\infty e^{-\zeta t} f(t) \, dt \sim \zeta^{-\alpha} \sum_{n=0}^{\infty} h_n \, \Gamma(\alpha + n) \, \zeta^{-n} \qquad (\zeta \to \infty) . $$
 :::
@@ -51,6 +57,9 @@ $$ \int_0^\infty e^{-\zeta t} f(t) \, dt \sim \zeta^{-\alpha} \sum_{n=0}^{\infty
 Let $N \ge 1$, and let $f_N$ be $f$ minus the first $N$ terms. For $t \ge 1$ each term is at most $|h_n| \, t^{\operatorname{Re} \alpha + N - 1}$. So there is a constant $B$ with $|f_N(t)| \le B \, t^{\operatorname{Re} \alpha + N - 1} e^{\kappa_1 t}$ for all $t > 0$, where $\kappa_1 = \max(\kappa, 0)$. For $|\operatorname{Arg} \zeta| \le \frac\pi2 - \delta$ we have $\operatorname{Re} \zeta \ge |\zeta| \sin \delta$. If $|\zeta| \sin \delta \ge 2 \kappa_1$, then
 $$ \bigg| \int_0^\infty e^{-\zeta t} f_N(t) \, dt \bigg| \le B \, \frac{\Gamma(\operatorname{Re} \alpha + N)}{(\operatorname{Re} \zeta - \kappa_1)^{\operatorname{Re} \alpha + N}} \le B \, \Gamma(\operatorname{Re} \alpha + N) \Big( \frac{2}{|\zeta| \sin \delta} \Big)^{\operatorname{Re} \alpha + N} . $$
 This is $O(|\zeta^{-\alpha - N}|)$, because $|\zeta^{-\alpha}|$ and $|\zeta|^{-\operatorname{Re} \alpha}$ differ by a bounded factor. The first $N$ terms give $h_n \Gamma(\alpha + n) \zeta^{-\alpha - n}$. This formula is the gamma integral for $\zeta > 0$, and both sides are holomorphic for $\operatorname{Re} \zeta > 0$.
+:::
+
+::: lean lem:hygf-watson
 :::
 
 ::: theorem thm:hygf-confluent-asymptotic (Confluent functions at infinity) {lean="none: Mathlib has the series of M as a case of Complex.regularizedHGFun, but no expansion at infinity"}

@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ttp-plane.py in Vietnamese.
+alt:
+  d13-ttp-plane: "Mặt phẳng x, y từ trừ 1,5 đến 3 theo cả hai chiều. Trục x và trục y được vẽ đậm bằng màu nhấn. Năm chấm: (1, 1), (2, 1), (1, 2) và (2, 2) tạo thành một hình vuông đơn vị, và (2, 0) nằm trên trục x. Một hypebol có tâm (1, 1) có hai nhánh: một nhánh đi qua (2, 3) và (3, 2) ở phía trên bên phải, nhánh kia đi qua (0, trừ 1) và (trừ 1, 0) ở phía dưới bên trái."

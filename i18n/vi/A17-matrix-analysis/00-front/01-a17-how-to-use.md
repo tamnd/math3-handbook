@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A17-matrix-analysis/00-front/01-a17-how-to-use.md
-source_hash: "65632286"
+source_hash: "4935406e"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Vậy ta biết câu trả lời đầy đủ cho các ma trận có hai hàng. 
 Con đường tới đó đi qua phần lớn lý thuyết ma trận. @fig:a17-chapter-graph cho thấy mười ba chương.
 
 ::: figure fig:a17-chapter-graph {fig=a17-front-chapter-graph width=0.95}
-Mười ba chương của cuốn sách này, với tên ngắn, nằm trong các khung cho năm phần. Hai ô tô nền của Chương 10 và 11 có cột mốc. Một mũi tên từ chương này tới chương kia nói rằng chương thứ hai dùng chương thứ nhất. Hình chỉ vẽ những mũi tên mà không đường đi nào khác theo các mũi tên cho sẵn. Một chương không có mũi tên đi vào chỉ cần các cuốn sách trước.
+Mười ba chương của cuốn sách này, với tên ngắn, nằm trong các khung cho năm phần. Chương 10 và 11, ở hai ô được tô nền, chứa cột mốc. Một mũi tên từ chương này tới chương kia nói rằng chương thứ hai dùng chương thứ nhất. Hình chỉ vẽ một mũi tên khi không có đường đi nào khác theo các mũi tên nối hai chương đó. Một chương không có mũi tên đi vào chỉ cần các cuốn sách trước.
 :::
 
 ## Vì sao nên đọc
@@ -26,7 +26,7 @@ Nhiều khi ta không biết chính xác một ma trận. Các phần tử của
 
 Khi học xong cuốn sách, bạn có thể:
 
-- quyết định hai ma trận cấp 2 có như nhau hay không, sai khác một phép đổi cơ sở trực chuẩn, và vẽ một miền giá trị số;
+- quyết định hai ma trận cỡ 2 có như nhau hay không, sai khác một phép đổi cơ sở trực chuẩn, và vẽ một miền giá trị số;
 - chặn các trị riêng của một tổng và của một phần của ma trận, và nói khi nào cận đạt được;
 - tìm một ma trận có đường chéo cho trước và các trị riêng cho trước, hoặc chỉ ra rằng không có ma trận nào như vậy;
 - chứng minh một bất đẳng thức cho mọi chuẩn bất biến unita cùng một lúc;
@@ -59,7 +59,7 @@ Mỗi chương có cùng các phần.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Trước hết là một ví dụ nhỏ, rồi đến các định lý với chứng minh đầy đủ. Một chứng minh dài bắt đầu bằng kế hoạch của nó, nói bằng lời. Một khung có tên “Lỗi hay gặp” chỉ ra một lỗi dễ mắc.
-5. Thuật toán. Các chương có những chương trình viết bằng ngôn ngữ Go. Chúng vẽ các miền giá trị số, dựng một ma trận có các trị riêng và đường chéo cho trước, và liệt kê các bất đẳng thức Horn. Chúng nằm trong thư mục `examples/A17` của mã nguồn cuốn sách, cùng các phép thử kiểm tra các số của chúng.
+5. Thuật toán. Các chương có những chương trình viết bằng ngôn ngữ Go. Chúng vẽ các miền giá trị số, dựng một ma trận có các trị riêng và đường chéo cho trước, và liệt kê các bất đẳng thức Horn. Chúng nằm trong thư mục `examples/A17` của mã nguồn cuốn sách, cùng các bài kiểm thử để kiểm tra các con số của chúng.
 6. Lean. Lean là một chương trình máy tính kiểm tra từng bước của một chứng minh. Mỗi chương có nhiều nhất một bài tập trong Lean, và bạn có thể bỏ qua bài đó. F1 dạy cách đọc Lean, bắt đầu từ Mục 1.6.
 7. “Tự kiểm tra” ở cuối mỗi mục: các câu hỏi ngắn, có đáp án ở cuối chương.
 8. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và các sách khác.
@@ -72,7 +72,7 @@ Với một kết quả mới chỉ có dưới dạng bản thảo, cuốn sác
 
 ## Cách đọc
 
-Hãy cầm bút chì, và tính trường hợp có hai hàng trước khi đọc một chứng minh. Với một ma trận Hermite có hai hàng, vết và định thức cho các trị riêng, và phần lớn các định lý của cuốn sách đã thấy được ở đó.
+Hãy cầm bút chì, và tính trường hợp có hai hàng trước khi đọc một chứng minh. Với một ma trận Hermite có hai hàng, vết và định thức cho các trị riêng, và phần lớn các định lý của cuốn sách đều thấy được ở đó.
 
 Ba thói quen sẽ có ích.
 
@@ -105,11 +105,11 @@ Phần I, Chương 1 và 2, xem các trị riêng như các giá trị cực tr�
 
 Phần II, Chương 3 đến 6, có ngôn ngữ trong đó các bất đẳng thức như vậy trở nên ngắn gọn. Chương 3 nói khi nào một danh sách số phân tán hơn một danh sách khác. Chương 4 tìm các đường chéo có thể có của một ma trận Hermite có các trị riêng cho trước. Chương 5 so sánh các ma trận trong mọi chuẩn bất biến cùng một lúc, và Chương 6 đo ảnh hưởng của một sai số.
 
-Phần III, Chương 7 đến 9, nói về tính dương. Chương 7 làm việc với các ma trận nửa xác định dương và với các ánh xạ bảo toàn chúng. Chương 8 chứng minh định lý Loewner về các hàm tôn trọng thứ tự của chúng. Chương 9 nói về các ma trận có mọi định thức con đều dương.
+Phần III, Chương 7 đến 9, nói về tính dương. Chương 7 làm việc với các ma trận nửa xác định dương và với các ánh xạ bảo toàn chúng. Chương 8 chứng minh định lý Loewner về các hàm tôn trọng thứ tự giữa các ma trận Hermite. Chương 9 nói về các ma trận có mọi định thức con đều dương.
 
 Phần IV, Chương 10 và 11, có cột mốc. Chương 10 chứng minh rằng một số bất đẳng thức nhất định quyết định những trị riêng nào có thể xảy ra với một tổng. Chương 11 chứng minh rằng danh sách của Horn cho cùng các bất đẳng thức ấy, và giải một bài toán về số nguyên bằng cùng các công cụ.
 
-Phần V, Chương 12 và 13, chọn các ma trận với sự giúp đỡ của đa thức. Chương 12 tìm các dấu tốt cho các cạnh của một đồ thị. Chương 13 chia một tập vectơ thành hai phần có độ lớn gần như bằng nhau theo mỗi phương, và điều này giải bài toán Kadison-Singer.
+Phần V, Chương 12 và 13, chọn các ma trận nhờ các đa thức. Chương 12 tìm các dấu tốt cho các cạnh của một đồ thị. Chương 13 chia một tập vectơ thành hai phần có độ lớn gần như bằng nhau theo mỗi phương, và điều này giải bài toán Kadison-Singer.
 
 ## Các lộ trình đọc
 

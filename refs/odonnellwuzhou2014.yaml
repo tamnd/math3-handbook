@@ -1,0 +1,13 @@
+key: odonnellwuzhou2014
+type: article
+authors: [Ryan O'Donnell, Yi Wu, Yuan Zhou]
+title: "Optimal lower bounds for locality-sensitive hashing (except when q is tiny)"
+journal: ACM Transactions on Computation Theory
+volume: 6
+number: 1
+year: 2014
+pages: 1-13
+doi: 10.1145/2578221
+url: https://arxiv.org/abs/0912.0250
+open: true
+note: Proves that every locality-sensitive family for the Hamming distance has the exponent at least 1/c - o(1), unless the collision probability of far points is exponentially small.

@@ -1,0 +1,9 @@
+title: "Bài toán Minkowski"
+budget: 34
+concepts: [minkowski-problem, surface-area-measure, minkowski-existence-theorem, blaschke-sum, kneser-suss-inequality, cosine-transform, projection-body, alexandrov-projection-theorem]
+figures: [g26-mnkp-edges, g26-mnkp-normals, g26-mnkp-level, g26-mnkp-caps, g26-mnkp-shadow, g26-mnkp-projection]
+sources: [hugweil2011, hugweil2020, alexandrovkoptevakutateladze2005, klain2004, minkowski1903, chengyau1976, loftinwangyang2010, boroczkylutwakyangzhang2013, lutwakyangzhang2000, huglutwakyangzhang2005, lutwak1993, petty1972, openai2026petty, openai2026logbm]
+source: content/G26-convex-geometry/11-minkowski-problem/chapter.yaml
+source_hash: "2b2bc020"
+translator: agent
+reviewed_by: ""

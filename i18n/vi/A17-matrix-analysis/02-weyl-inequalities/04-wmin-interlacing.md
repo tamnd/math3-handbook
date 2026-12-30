@@ -9,10 +9,10 @@ reviewed_by: ""
 Một ma trận con chính của $A$ giữ lại một số hàng và các cột có cùng chỉ số. Nó là ma trận của dạng $x^*Ax$ trên không gian con gồm các vectơ bằng không ngoài các chỉ số được giữ lại. Ta có thể làm như vậy với mọi không gian con.
 
 ::: definition def:wmin-compression (Phép nén ma trận) {lean="none: Mathlib có tích các ma trận, nhưng không có tên cho phép dựng này"}
-Cho $A \in H_n$, $1 \le m \le n$, và cho $V$ là một ma trận $n \times m$ với $V^*V = I_m$. **Phép nén ma trận** $A$ lên không gian cột của $V$ cho ma trận $m \times m$ $V^*AV$, và ta gọi $V^*AV$ là ma trận nén của $A$ lên không gian cột của $V$.
+Cho $A \in H_n$, $1 \le m \le n$, và cho $V$ là một ma trận $n \times m$ với $V^*V = I_m$. **Phép nén ma trận** $A$ lên không gian cột của $V$ cho ma trận $V^*AV$ cỡ $m \times m$. Ta gọi ma trận này là ma trận nén của $A$ lên không gian đó.
 :::
 
-Ma trận nén là ma trận Hermite. Với một ma trận unita $m \times m$ $W$, ma trận $VW$ có cùng không gian cột, và $(VW)^*A(VW) = W^*(V^*AV)W$ có cùng các trị riêng. Vậy các trị riêng chỉ phụ thuộc vào không gian con. Với các cột $e_{j_1}, \dots, e_{j_m}$, ma trận nén là một ma trận con chính, và với $j_i = i$ nó là khối góc trên trái $m \times m$.
+Ma trận nén là ma trận Hermite. Với một ma trận unita $W$ cỡ $m \times m$, ma trận $VW$ có cùng không gian cột, và $(VW)^*A(VW) = W^*(V^*AV)W$ có cùng các trị riêng. Vậy các trị riêng chỉ phụ thuộc vào không gian con. Với các cột $e_{j_1}, \dots, e_{j_m}$, ma trận nén là một ma trận con chính, và với $j_i = i$ nó là khối góc trên trái $m \times m$.
 
 ::: theorem thm:wmin-interlacing (Tính đan xen cho ma trận nén) {lean="none: Mathlib không có định lý đan xen nào"}
 Cho $A \in H_n$ và cho $V$ là một ma trận $n \times m$ với $V^*V = I_m$. Khi đó với $i = 1, \dots, m$,
@@ -80,7 +80,7 @@ $$ A = \begin{pmatrix} 2 & 0 & 2/\sqrt{3} \\ 0 & 1/2 & \sqrt{15}/6 \\ 2/\sqrt{3}
 có các trị riêng $3$, $1$ và $0$, và khối góc của nó có các trị riêng $2$ và $1/2$. Hai phép thử: $\det A = 2(3/4 - 5/12) - (2/\sqrt{3})(1/\sqrt{3}) = 0$, và $\operatorname{tr}(A^2) = 4 + 1/4 + 9/4 + 2(4/3 + 5/12) = 10 = 3^2 + 1^2 + 0^2$.
 :::
 
-Chiều đảo của @thm:wmin-interlacing với $m < n - 1$ cũng đúng: nếu $\lambda_i \ge \mu_i \ge \lambda_{i + n - m}$ với mỗi $i$, thì có một ma trận nén lên một không gian con có số chiều $m$ có các trị riêng $\mu_i$. @exr:wmin-converse-compression hướng dẫn bạn qua một chứng minh theo từng bước, mỗi bước một chiều.
+Chiều đảo của @thm:wmin-interlacing với $m < n - 1$ cũng đúng: nếu $\lambda_i \ge \mu_i \ge \lambda_{i + n - m}$ với mỗi $i$, thì một ma trận nén nào đó lên một không gian con $m$ chiều có các trị riêng $\mu_i$. @exr:wmin-converse-compression hướng dẫn bạn qua một chứng minh theo từng bước, mỗi bước một chiều.
 
 ::: check chk:wmin-interlacing
 1. Một ma trận Hermite $5 \times 5$ có các trị riêng $5, 4, 3, 2, 1$. Các trị riêng của một ma trận con chính $3 \times 3$ có thể nằm ở đâu?

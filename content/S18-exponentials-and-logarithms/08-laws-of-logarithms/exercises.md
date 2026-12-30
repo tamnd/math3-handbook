@@ -83,7 +83,7 @@ Prove that $\log_2 3$ is not a fraction $\frac{p}{q}$ of whole numbers. Then pro
 :::
 
 ::: exercise exr:logl-squares-scale {level=3}
-Many slide rules have an A scale above the D scale. The A scale runs from 1 to 100 over the same length as the D scale runs from 1 to 10. Show that each mark $x$ of the D scale is below the mark $x^2$ of the A scale. Explain how to find $\sqrt{20}$ with the two scales, and why $\sqrt{2}$ and $\sqrt{20}$ are on different halves of the A scale.
+Many slide rules have an A scale above the D scale. The A scale runs from 1 to 100 over the same length as the D scale runs from 1 to 10. Show that each mark $x$ of the D scale is below the mark $x^2$ of the A scale. Explain how to find $\sqrt{20}$ with the two scales, and why you find 2 and 20 on different halves of the A scale.
 :::
 
 ::: exercise exr:logl-product-base {level=3}

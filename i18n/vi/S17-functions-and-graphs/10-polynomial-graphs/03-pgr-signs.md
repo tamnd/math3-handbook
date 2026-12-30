@@ -1,7 +1,7 @@
 ---
 title: "Dấu giữa các nghiệm"
 source: content/S17-functions-and-graphs/10-polynomial-graphs/03-pgr-signs.md
-source_hash: "6a44ef5f"
+source_hash: "5177b90a"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Ta dùng định lý này mà không chứng minh. Với một đa thức phân 
 ::: example ex:pgr-ivt (Khoanh vùng một nghiệm)
 Chứng minh rằng $p(x) = x^3 - 2x - 5$ có một nghiệm nằm giữa 2 và 3, và tìm nghiệm đó chính xác đến một chữ số thập phân.
 
-Theo định lý về nghiệm hữu tỉ (@thm:rrt-rational-root), các nghiệm khả dĩ duy nhất là $\pm 1$ và $\pm 5$, và không số nào trong đó là nghiệm. Vậy ta không thể phân tích $p$ thành nhân tử nhờ các nghiệm hữu tỉ. Nhưng $p(2) = 8 - 4 - 5 = -1 < 0$ và $p(3) = 27 - 6 - 5 = 16 > 0$. Theo @thm:pgr-ivt có một nghiệm nằm giữa 2 và 3. Bây giờ chia đôi khoảng: $p(2.1) = 9.261 - 4.2 - 5 = 0.061 > 0$. Vậy nghiệm nằm giữa 2 và 2.1, và $p(2.09) \approx -0.051 < 0$ đặt nó vào giữa 2.09 và 2.1. Chính xác đến một chữ số thập phân, nghiệm là 2.1. @fig:pgr-ivt cho thấy đồ thị.
+Theo định lý về nghiệm hữu tỉ (@thm:rrt-rational-root), các nghiệm khả dĩ duy nhất là $\pm 1$ và $\pm 5$, và không số nào trong đó là nghiệm. Vậy ta không thể phân tích $p$ thành nhân tử nhờ các nghiệm hữu tỉ. Nhưng $p(2) = 8 - 4 - 5 = -1 < 0$ và $p(3) = 27 - 6 - 5 = 16 > 0$. Theo @thm:pgr-ivt có một nghiệm nằm giữa 2 và 3. Bây giờ thu hẹp khoảng: $p(2.1) = 9.261 - 4.2 - 5 = 0.061 > 0$. Vậy nghiệm nằm giữa 2 và 2.1, và $p(2.09) \approx -0.051 < 0$ đặt nó vào giữa 2.09 và 2.1. Chính xác đến một chữ số thập phân, nghiệm là 2.1. @fig:pgr-ivt cho thấy đồ thị.
 :::
 
 ::: figure fig:pgr-ivt {fig=s17-pgr-ivt width=0.6}

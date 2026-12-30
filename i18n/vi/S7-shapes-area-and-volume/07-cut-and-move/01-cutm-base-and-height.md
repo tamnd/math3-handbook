@@ -1,12 +1,12 @@
 ---
 title: Đáy và chiều cao
 source: content/S7-shapes-area-and-volume/07-cut-and-move/01-cutm-base-and-height.md
-source_hash: "7d53af73"
+source_hash: "e836b5b5"
 translator: agent
 reviewed_by: ""
 ---
 
-Một hình chữ nhật có chiều dài và chiều rộng, và chúng gặp nhau tạo thành một góc vuông. Một hình bình hành hay một hình tam giác thì nghiêng, nên các cạnh của nó không gặp nhau tạo thành góc vuông. Để tìm diện tích của nó, ta cần hai từ mới: đáy và chiều cao.
+Một hình chữ nhật có chiều dài và chiều rộng, và chúng gặp nhau tạo thành một góc vuông. Trong phần lớn các hình bình hành và hình tam giác, không có hai cạnh nào gặp nhau tạo thành góc vuông. Để tìm diện tích của một hình như vậy, ta cần hai từ mới: đáy và chiều cao.
 
 ## Chọn một đáy
 

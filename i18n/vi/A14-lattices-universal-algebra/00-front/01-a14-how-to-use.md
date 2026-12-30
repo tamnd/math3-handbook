@@ -29,7 +29,7 @@ Mười hai chương của cuốn sách này, với tên ngắn. Các khung củ
 
 ## Vì sao nên đọc
 
-Một dàn là một tập sắp thứ tự trong đó hai phần tử bất kỳ có một cận trên nhỏ nhất và một cận dưới lớn nhất. Các nhóm con của một nhóm lập thành một dàn, và các iđêan của một vành, các tập đóng của một không gian và các lý thuyết của một lôgic cũng vậy. Đại số phổ dụng nghiên cứu những điểm chung của nhóm, vành, dàn và đại số Boole. Nó chứng minh các định lý đẳng cấu một lần cho tất cả chúng. Sau đó nó hỏi một phương trình mô tả được những lớp đại số nào, và một tập quan hệ cho phép những phép toán nào.
+Một dàn là một tập sắp thứ tự trong đó hai phần tử bất kỳ có một cận trên nhỏ nhất và một cận dưới lớn nhất. Các nhóm con của một nhóm lập thành một dàn, và các iđêan của một vành, các tập đóng của một không gian và các lý thuyết của một logic cũng vậy. Đại số phổ dụng nghiên cứu những điểm chung của nhóm, vành, dàn và đại số Boole. Nó chứng minh các định lý đẳng cấu một lần cho tất cả chúng. Sau đó nó hỏi một phương trình mô tả được những lớp đại số nào, và một tập quan hệ cho phép những phép toán nào.
 
 Cuốn sách bắt đầu với thứ tự. Phần I có các dàn, các toán tử bao đóng và các điểm bất động, luật môđula và luật phân phối, và các đối ngẫu Stone và Priestley. Các đối ngẫu này biến một đại số Boole hay một dàn phân phối thành một không gian. Các nhóm sắp thứ tự và định lý Hölder kết thúc Phần I. Phần II xây dựng đại số phổ dụng đến định lý Birkhoff và các điều kiện Mal'cev và Jónsson. Phần III có các clone (lớp đóng các phép toán), liên thông Galois giữa các phép toán và các quan hệ, và dàn Post gồm các clone trên hai phần tử. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ Phần III.
 
@@ -41,7 +41,7 @@ Khi học xong cuốn sách, bạn có thể:
 - đi từ một đại số Boole đến không gian Stone của nó và ngược lại, và từ một dàn phân phối đến không gian Priestley của nó và ngược lại;
 - chứng minh định lý Hölder, và nói được những nhóm nào sắp thứ tự được;
 - chứng minh các định lý đẳng cấu một lần cho mọi đại số, và viết một đại số dưới dạng một tích trực tiếp con của các đại số bất khả quy trực tiếp con;
-- chứng minh định lý Birkhoff và tính đầy đủ của lôgic đẳng thức, và quyết định xem một lớp có phải là một đa tạp các đại số hay không;
+- chứng minh định lý Birkhoff và tính đầy đủ của logic đẳng thức, và quyết định xem một lớp có phải là một đa tạp các đại số hay không;
 - chứng minh các đặc trưng Mal'cev và Jónsson bằng hạng thức, và dùng bổ đề Jónsson để tìm các đa tạp con của một đa tạp;
 - tính clone của một đại số và các quan hệ bất biến của nó, và chuyển qua lại giữa chúng;
 - chứng minh định lý Taylor ở dạng với các đồng nhất thức độ cao một, dạng mà A22 dùng;
@@ -49,7 +49,7 @@ Khi học xong cuốn sách, bạn có thể:
 
 ## Cuốn sách này dành cho ai
 
-Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao học đã học xong A4 Vành, F2 Lôgic và G1 Tôpô. Sinh viên đại số, sinh viên lôgic và sinh viên khoa học máy tính đều dùng được. Người lớn học ở nhà cũng dùng được sách, vì mỗi bài tập đều có lời giải. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ cuốn sách này.
+Cuốn sách dành cho sinh viên năm thứ nhất hoặc năm thứ hai cao học đã học xong A4 Vành, F2 Logic và G1 Tôpô. Sinh viên đại số, sinh viên logic và sinh viên khoa học máy tính đều dùng được. Người lớn học ở nhà cũng dùng được sách, vì mỗi bài tập đều có lời giải. A22 Bài toán thỏa mãn ràng buộc bắt đầu từ cuốn sách này.
 
 Bạn cần những phần sau của các cuốn sách trước.
 
@@ -95,7 +95,7 @@ Hãy thử mỗi định lý trên các trường hợp nhỏ. Cuốn sách dùn
 - 15 phân hoạch của một tập có bốn phần tử.
 - 6 nhóm con của nhóm đối xứng $S_3$, và 10 nhóm con của nhóm nhị diện cấp 8.
 - Các đại số Boole có nhiều nhất 16 phần tử.
-- Nhóm $\mathbb{Z}$ và các thương của nó, và các dàn đồng dư của tất cả các ví dụ này.
+- Nhóm $\mathbb{Z}$ và các thương của nó, và các dàn tương đẳng của tất cả các ví dụ này.
 - Các clone gồm các phép toán trên $\{0, 1\}$.
 
 Ba thói quen sẽ có ích. Thứ nhất, hãy vẽ biểu đồ Hasse của một dàn nhỏ trước khi đọc một định lý về nó. Phần tử lớn hơn nằm cao hơn, và mỗi hình nêu tên phần tử nhỏ nhất và phần tử lớn nhất. Thứ hai, hãy thử mỗi phát biểu trên các trường hợp biên: đại số có một phần tử, xích 2, một tập không có phép toán nào, và tích của hai bản sao của một đại số. Thứ ba, hãy viết đầy đủ mỗi đồng nhất thức cùng các biến của nó. Từ Chương 7 trở đi, dấu $\approx$ đánh dấu một đồng nhất thức, đúng với mọi giá trị của các biến của nó. Dấu $=$ nói rằng hai phần tử bằng nhau.
@@ -106,7 +106,7 @@ Một đại số có một tập nền khác rỗng, như một cấu trúc c�
 
 $L$ và $M$ là các dàn, còn $K$ luôn là một lớp đại số. Hội và giao của hai phần tử là $a \vee b$ và $a \wedge b$, như trong F2 cho đại số Boole. Hội và giao của một tập $S$ là $\bigvee S$ và $\bigwedge S$. Phần tử nhỏ nhất và phần tử lớn nhất là 0 và 1, khi chúng tồn tại. Xích có $n$ phần tử được viết là $n$, không in đậm, và văn bản nói “xích 3” ở lần dùng đầu tiên trong một mục. Hình thoi và ngũ giác là $M_3$ và $N_5$. Burris và Sankappanavar viết $M_5$ cho hình thoi, và Mục 2.2 nhắc lại điều này. Tập dưới chính và tập trên chính của $a$ là $\mathord{\downarrow} a$ và $\mathord{\uparrow} a$. Đoạn $[a, b]$ là tập các $x$ với $a \le x \le b$.
 
-Một toán tử bao đóng là $C$ hoặc $\operatorname{cl}$. G1 viết bao đóng của một tập trong một không gian bằng một gạch ngang ở trên, và Mục 1.6 nói rằng đó là một toán tử bao đóng trong số nhiều toán tử bao đóng. Đại số con sinh bởi một tập $X$ là $\operatorname{Sg}(X)$. Dàn đồng dư của một đại số $A$ là $\operatorname{Con} A$, và $\operatorname{Cg}(a, b)$ là đồng dư sinh bởi một cặp. Đồng dư nhỏ nhất và đồng dư lớn nhất là $\Delta_A$ và $\nabla_A$. Thương là $A/\theta$, và $a/\theta$ là lớp của $a$. F1 viết $[a]$ cho cùng lớp đó, và Mục 6.4 nói điều này.
+Một toán tử bao đóng là $C$ hoặc $\operatorname{cl}$. G1 viết bao đóng của một tập trong một không gian bằng một gạch ngang ở trên, và Mục 1.6 nói rằng đó là một toán tử bao đóng trong số nhiều toán tử bao đóng. Đại số con sinh bởi một tập $X$ là $\operatorname{Sg}(X)$. Dàn tương đẳng của một đại số $A$ là $\operatorname{Con} A$, và $\operatorname{Cg}(a, b)$ là tương đẳng sinh bởi một cặp. Tương đẳng nhỏ nhất và tương đẳng lớn nhất là $\Delta_A$ và $\nabla_A$. Thương là $A/\theta$, và $a/\theta$ là lớp của $a$. F1 viết $[a]$ cho cùng lớp đó, và Mục 6.4 nói điều này.
 
 Tích quan hệ $\theta \circ \varphi$ là $\theta$ trước, rồi đến $\varphi$: một cặp $(a, c)$ thuộc nó khi $a \mathrel{\theta} b$ và $b \mathrel{\varphi} c$ với một $b$ nào đó. A3 lấy hợp thành các ánh xạ theo thứ tự ngược lại, và Chương 8 nói điều này một lần. Các toán tử lớp là $H$, $S$, $P$ và $P_u$, cho ảnh, đại số con, tích và siêu tích. Đa tạp sinh bởi $K$ là $V(K)$. Đại số hạng thức trên một tập biến $X$ là $T(X)$, và $F_K(X)$ là đại số tự do của $K$ trên $X$. Một đồng nhất thức là $s \approx t$. Các đồng nhất thức của $K$ là $\operatorname{Id} K$, và các mô hình của một tập đồng nhất thức $\Sigma$ là $\operatorname{Mod} \Sigma$. Phép toán hạng thức của một hạng thức $t$ trên $A$ là $t^A$.
 
@@ -118,7 +118,7 @@ Một chỉ dẫn như “A4, Mục 2.2” trỏ tới một mục của A4.
 
 Phần I, các Chương 1 đến 5, có các dàn và thứ tự. Chương 1 đưa ra hai định nghĩa của dàn, chứng minh định lý điểm bất động của Knaster và Tarski, và xây dựng các dàn từ các toán tử bao đóng và các phép đối cực. Chương 2 chứng minh các tiêu chuẩn Dedekind và Birkhoff cho dàn môđula và dàn phân phối, và biểu diễn mỗi dàn phân phối bằng các tập. Chương 3 chứng minh đối ngẫu Stone giữa các đại số Boole và các không gian Hausdorff compact có một cơ sở gồm các tập vừa đóng vừa mở. Chương 4 mở rộng nó cho các dàn phân phối bằng đối ngẫu Priestley. Chương 5 sắp thứ tự các nhóm và chứng minh định lý Hölder: mỗi nhóm sắp thứ tự Archimedes đẳng cấu, như một nhóm sắp thứ tự, với một nhóm con của tập số thực.
 
-Phần II, các Chương 6 đến 9, có đại số phổ dụng. Chương 6 chứng minh các định lý đẳng cấu cho mọi đại số và định lý Birkhoff về tích trực tiếp con. Chương 7 xây dựng các đại số tự do và chứng minh cột mốc, cùng với tính đầy đủ của lôgic đẳng thức. Chương 8 chứng minh định lý Mal'cev về các đa tạp có đồng dư giao hoán. Chương 9 chứng minh bổ đề Jónsson và định lý Baker và Pixley.
+Phần II, các Chương 6 đến 9, có đại số phổ dụng. Chương 6 chứng minh các định lý đẳng cấu cho mọi đại số và định lý Birkhoff về tích trực tiếp con. Chương 7 xây dựng các đại số tự do và chứng minh cột mốc, cùng với tính đầy đủ của logic đẳng thức. Chương 8 chứng minh định lý Mal'cev về các đa tạp mà các tương đẳng giao hoán với nhau. Chương 9 chứng minh bổ đề Jónsson và định lý Baker và Pixley.
 
 Phần III, các Chương 10 đến 12, có các clone và các quan hệ. Chương 10 định nghĩa clone và đa cấu, và chứng minh định lý Taylor. Chương 11 làm việc trên một tập hữu hạn. Nó chứng minh rằng các ánh xạ Pol và Inv cho tương ứng các clone với các tập quan hệ đóng đối với phép định nghĩa bằng công thức dương nguyên thủy. Chương 12 chứng minh tiêu chuẩn Post và vẽ dàn Post gồm các clone trên $\{0, 1\}$.
 

@@ -1,0 +1,13 @@
+key: chatterjee2018
+type: article
+authors: [Sourav Chatterjee, Persi Diaconis]
+title: The sample size required in importance sampling
+journal: Annals of Applied Probability
+volume: 28
+number: 2
+pages: 1099-1135
+year: 2018
+doi: 10.1214/17-aap1326
+url: https://arxiv.org/abs/1511.01437
+open: true
+note: Theorem 1.1 shows that importance sampling needs about exp(L) samples, where L is the relative entropy of the target with respect to the proposal, when the log of the weight is concentrated. Section 4 has the proof.

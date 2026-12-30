@@ -1,7 +1,7 @@
 ---
 title: Tổng các số hạng có phân phối khác nhau
 source: content/P3-probability-theory/07-lindeberg-feller/01-lind-arrays.md
-source_hash: "b313ec58"
+source_hash: "454e3875"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,6 +25,9 @@ $$ \frac{x (x + 1) \cdots (x + n - 1)}{n!} = \prod_{k=1}^{n} \frac{x + k - 1}{k}
 Thừa số $1 - 1/k + x/k$ là hàm sinh của $I_k$. Theo @thm:pgf-sum-independent, tích là hàm sinh của $I_1 + \cdots + I_n$. Hai phân phối trên $\{0, \ldots, n\}$ có cùng đa thức sinh thì có cùng các khối lượng, nên hai phân phối trùng nhau. Kỳ vọng và phương sai cộng lại qua các số hạng độc lập.
 :::
 
+::: lean prop:lind-cycles
+:::
+
 Số kỷ lục của @ex:clt-records có cùng phân phối với $K_n$, vì vị trí thứ $k$ là một kỷ lục với xác suất $1/k$, độc lập với các vị trí khác. Chương trình Go cũng đếm các kỷ lục trong $20\,000$ lần xáo ở đầu chương, và trung bình của chúng là $7.5049$, gần với $H_{1000} = 7.4855$.
 
 Bảng cho kỳ vọng và độ lệch chuẩn chính xác, lấy từ phân phối do @alg:lind-cycles tính.
@@ -36,7 +39,7 @@ Bảng cho kỳ vọng và độ lệch chuẩn chính xác, lấy từ phân ph
 
 Hai đại lượng tăng như $\log n$ và $\sqrt{\log n}$, vì $H_n = \log n + 0.5772 + O(1/n)$ và $\sum 1/k^2 \to \pi^2/6$. Phương sai tăng không bị chặn, điều này làm cho một giới hạn chuẩn trở nên khả dĩ, nhưng nó tăng chậm.
 
-::: algorithm alg:lind-cycles (Phân phối chính xác của một tổng các biến chỉ thị)
+::: algorithm alg:lind-cycles (Phân phối chính xác của một tổng các biến chỉ thị) {lean="none: được các phép thử Go kiểm tra"}
 Cho $n$, bắt đầu với phân phối $p = (1)$ của tổng rỗng. Với $k = 1, \ldots, n$, thay $p_j$ bằng $(1 - q) p_j + q p_{j-1}$ với $q = 1/k$, đi từ chỉ số cao nhất xuống. Trả về $p_0, \ldots, p_n$, phân phối của $I_1 + \cdots + I_n$.
 
 ```go file=examples/P3/clt/clt.go region=cycles
@@ -63,6 +66,9 @@ Số chu trình đã chuẩn hóa là $(K_n - H_n)/s_n = \sum_k (I_k - 1/k)/s_n$
 Một **mảng tam giác** là một họ các biến ngẫu nhiên $X_{n,k}$, với $n \ge 1$ và $1 \le k \le k_n$, sao cho với mỗi $n$, hàng $X_{n,1}, \ldots, X_{n,k_n}$ là độc lập, và
 $$ \mathbb{E} X_{n,k} = 0 , \qquad \sigma_{n,k}^2 = \mathbb{E} X_{n,k}^2 < \infty , \qquad \sum_{k=1}^{k_n} \sigma_{n,k}^2 = 1 . $$
 Tổng theo hàng là $S_n = X_{n,1} + \cdots + X_{n,k_n}$, có kỳ vọng $0$ và phương sai $1$.
+:::
+
+::: lean def:lind-array
 :::
 
 Các số hạng của các hàng khác nhau không cần độc lập, và chúng có thể nằm trên các không gian xác suất khác nhau, vì chỉ phân phối của mỗi $S_n$ là quan trọng. Trong trường hợp thường gặp, một dãy $Y_1, Y_2, \ldots$ các biến độc lập có kỳ vọng $\mu_k$ và phương sai $v_k$ cho mảng

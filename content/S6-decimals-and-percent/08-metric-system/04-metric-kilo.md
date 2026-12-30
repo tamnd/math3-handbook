@@ -21,7 +21,7 @@ A litre of water has a mass of about 1 kg. A paper clip has a mass of about 1 g.
 The dial of a kitchen scale from 0 to 1 kg. There is a mark at each 50 g and a number at each 0.2 kg. The pointer is 1 mark past 0.6 kg.
 :::
 
-The numbers on the dial go up in steps of 0.2 kg. Between two numbers there are 4 marks, so each mark is $0.2 \div 4 = 0.05$ kg, which is 50 g. The pointer is 1 mark past 0.6, so it shows $0.6 + 0.05 = 0.65$ kg. In grams that is $0.65 \times 1000 = 650$ g.
+The numbers on the dial go up in steps of 0.2 kg. Between two numbers there are 4 equal small steps, so each small step is $0.2 \div 4 = 0.05$ kg, which is 50 g. The pointer is 1 mark past 0.6, so it shows $0.6 + 0.05 = 0.65$ kg. In grams that is $0.65 \times 1000 = 650$ g.
 
 ::: example ex:metric-flour (A bag of flour)
 A bag of flour has a mass of 1.5 kg. Kim uses 400 g for a cake. How much flour is left? Write both masses in grams first: 1.5 kg is 1500 g. Then $1500 - 400 = 1100$ g are left, which is 1.1 kg.

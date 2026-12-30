@@ -1,12 +1,12 @@
 ---
 title: Các bất đẳng thức Weyl
 source: content/A17-matrix-analysis/02-weyl-inequalities/03-wmin-weyl.md
-source_hash: "c418898d"
+source_hash: "2b3381bb"
 translator: agent
 reviewed_by: ""
 ---
 
-Cận của @cor:man-weyl chỉ dùng các trị riêng ở hai đầu của $B$. Các bất đẳng thức năm 1912 của H. Weyl [@weyl1912] dùng mỗi trị riêng của $B$: một chỉ số $i$ cho $A$ và một chỉ số $j$ cho $B$ cho một cận ở chỉ số $i + j - 1$ của tổng.
+Cận của @cor:man-weyl chỉ dùng các trị riêng ở hai đầu của $B$. Các bất đẳng thức năm 1912 của H. Weyl [@weyl1912] dùng mỗi trị riêng của $B$: mỗi chỉ số $i$ của $A$ và mỗi chỉ số $j$ của $B$ cho một cận của trị riêng có chỉ số $i + j - 1$ của tổng.
 
 ::: theorem thm:wmin-weyl (Các bất đẳng thức Weyl) {lean="none: Mathlib không có định lý Courant và Fischer cho mọi trị riêng, nên cũng không có bất đẳng thức nào trong số này"}
 Cho $A, B \in H_n$ và $C = A + B$.
@@ -33,7 +33,7 @@ Với phần 3, trước hết giả sử đẳng thức xảy ra trong phần 1
 
 Với $j = 1$ và $i = k$, phần 1 là cận trên của @cor:man-weyl. Với $j = n$ và $i = k$, phần 2 là cận dưới.
 
-Mỗi cặp $(i, j)$ với $i + j - 1 \le n$ cho một cận trên, và mỗi cặp với $i + j \ge n + 1$ cho một cận dưới. @fig:wmin-weyl cho thấy các cặp với $n = 4$. Các cặp trên cùng một đường chéo $i + j = \text{hằng số}$ cho các cận của cùng một trị riêng của $C$, và cận tốt nhất là cận nhỏ nhất trong số đó.
+Mỗi cặp $(i, j)$ với $i + j - 1 \le n$ cho một cận trên, và mỗi cặp với $i + j \ge n + 1$ cho một cận dưới. @fig:wmin-weyl cho thấy các cặp với $n = 4$. Trên một đường chéo $i + j = \text{hằng số}$, các cận trên đều ứng với cùng một trị riêng của $C$, và cận tốt nhất là cận nhỏ nhất. Các cận dưới trên đường chéo đó cũng ứng với cùng một trị riêng, và cận tốt nhất là cận lớn nhất.
 
 ::: figure fig:wmin-weyl {fig=a17-wmin-weyl width=0.9}
 Các cặp $(i, j)$ của các bất đẳng thức Weyl với $n = 4$. Một chấm đặc tại $(i, j)$ cho cận trên $\lambda_{i + j - 1}(C) \le \lambda_i(A) + \lambda_j(B)$, và số của nó là $i + j - 1$. Một vòng tròn cho cận dưới $\lambda_{i + j - 4}(C) \ge \lambda_i(A) + \lambda_j(B)$, và số của nó là $i + j - 4$. Các điểm trên đường chéo $i + j = 5$ cho cả hai cận, của $\lambda_4(C)$ và của $\lambda_1(C)$.

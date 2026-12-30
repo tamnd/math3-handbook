@@ -13,7 +13,7 @@ reviewed_by: ""
 - Các trị riêng của $A$ và $A + vv^*$ đan xen, và mỗi cặp dãy như vậy đều xảy ra (@thm:wmin-rank-one).
 - Nguyên lý minimax Wielandt viết một tổng bất kỳ của các trị riêng dưới dạng max-min trên các xích không gian con (@thm:wmin-wielandt).
 - $\lambda_k(S^*AS) = \theta_k\lambda_k(A)$ với $\sigma_n(S)^2 \le \theta_k \le \sigma_1(S)^2$ (@thm:wmin-ostrowski).
-- Các giá trị kỳ dị của $A$ là các trị riêng của $J(A)$ (@lem:wmin-jordan-wielandt). Chúng thỏa các bất đẳng thức Weyl cho tổng và cho tích, và chúng đan xen khi xóa hàng hoặc cột (@thm:wmin-singular).
+- Các giá trị kỳ dị của $A$ đều là trị riêng của $J(A)$ (@lem:wmin-jordan-wielandt). Chúng thỏa các bất đẳng thức Weyl cho tổng và cho tích, và chúng đan xen khi xóa hàng hoặc cột (@thm:wmin-singular).
 - Mỗi tập gồm $2^{n - 1} + 1$ đỉnh của hình lập phương $n$ chiều có một đỉnh có ít nhất $\sqrt{n}$ đỉnh kề trong tập (@thm:wmin-cube).
 
 ## Ký hiệu

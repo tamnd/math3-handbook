@@ -86,7 +86,7 @@ because $e^{2\pi i(k - j)} = 1$. For $j = k$ the integrand is 1, so $\langle e_k
 
 ## The other order of the slots
 
-Many books, Axler [@axler2024] and Halmos [@halmos1958] among them, put the conjugate on the second vector. Their product $(u, v)$ is linear in the first slot, and $(u, v) = \langle v, u \rangle$. We use the second slot for three reasons. Physics writes $\langle u | v \rangle$ with the conjugate on the left, after Dirac [@dirac1939]. The Lean library Mathlib uses the same order. And $\langle z, w \rangle = z^*w$ reads from left to right.
+Many books, Axler [@axler2024] and Halmos [@halmos1958] among them, put the conjugate on the second vector. Their product $(u, v)$ is linear in the first slot, and $(u, v) = \langle v, u \rangle$. We make the product linear in the second slot, for three reasons. Physics writes $\langle u | v \rangle$ with the conjugate on the left, after Dirac [@dirac1939]. The Lean library Mathlib uses the same order. And $\langle z, w \rangle = z^*w$ reads from left to right.
 
 ::: pitfall pit:cip-order (Mixing the two orders)
 In a book with the other order, $(cu, v) = c\,(u, v)$. Copied with no change, it would say $\langle cu, v \rangle = c\langle u, v \rangle$, which is false for $c = i$. Before you copy a formula, rewrite each $(x, y)$ as $\langle y, x \rangle$.

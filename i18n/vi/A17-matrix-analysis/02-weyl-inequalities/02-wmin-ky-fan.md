@@ -54,7 +54,7 @@ Cố định $U$ với $U^*U = I_k$. Khi đó $\operatorname{tr}(U^*(A + B)U) = 
 Phần 1 nói rằng $\lambda(A + B)$ có các tổng riêng không vượt quá các tổng riêng của $\lambda(A) + \lambda(B)$, với cùng tổng toàn bộ. Chương 3 gọi quan hệ này là tính trội. Nói chung, các trị riêng ở giữa không lồi cũng không lõm, và @exr:wmin-lambda2-not-convex cho một ví dụ.
 
 ::: check chk:wmin-ky-fan
-1. Cho $A = \operatorname{diag}(3, 1, -2)$. Hãy viết ra một ma trận $3 \times 2$ $U$ với $U^*U = I$ và $\operatorname{tr}(U^*AU) = 4$, và một ma trận như vậy với $\operatorname{tr}(U^*AU) = 1$.
+1. Cho $A = \operatorname{diag}(3, 1, -2)$. Hãy viết ra một ma trận $U$ cỡ $3 \times 2$ với $U^*U = I$ và $\operatorname{tr}(U^*AU) = 4$, và một ma trận như vậy với $\operatorname{tr}(U^*AU) = 1$.
 2. Một ma trận Hermite $3 \times 3$ có các phần tử chéo $4$, $1$ và $1$. Ví dụ trên cho những cận dưới nào của $\lambda_1(A)$ và của $\lambda_1(A) + \lambda_2(A)$?
 3. Dùng @cor:wmin-fan-sum với $k = 1$ để chứng minh $\lambda_1(A + B) \le \lambda_1(A) + \lambda_1(B)$, và so sánh với @cor:man-weyl.
 :::
