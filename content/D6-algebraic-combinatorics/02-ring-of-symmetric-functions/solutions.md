@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:symf-elementary
-1. A $0$-$1$ matrix with row sums $(2, 2)$ and column sums $(2, 1, 1)$ has $1, 1$ in column 1, and one $1$ in each of the two other columns, in row 1 or row 2 so that each row has the sum 2. That gives $M_{(2,2),(2,1,1)} = 2$. For the column sums $(1, 1, 1, 1)$ we choose the two columns of row 1, so $M = \binom{4}{2} = 6$. With $M_{(2,2),(2,2)} = 1$ and $M_{(2,2),\mu} = 0$ for $\mu = (4), (3, 1)$, we get $e_{22} = m_{22} + 2 m_{211} + 6 m_{1111}$.
+1. A $0$-$1$ matrix with row sums $(2, 2)$ and column sums $(2, 1, 1)$ has $1, 1$ in column 1. Each of the two other columns has one $1$, in row 1 or in row 2, and each row has the sum 2. That gives $M_{(2,2),(2,1,1)} = 2$. For the column sums $(1, 1, 1, 1)$ we choose the two columns of row 1, so $M = \binom{4}{2} = 6$. With $M_{(2,2),(2,2)} = 1$ and $M_{(2,2),\mu} = 0$ for $\mu = (4), (3, 1)$, we get $e_{22} = m_{22} + 2 m_{211} + 6 m_{1111}$.
 2. $m_{21} = e_1 e_2 - 3 e_3$. Multiply $e_1$ by $e_2$ as in the last question of @sec:symf-opening.
 3. Step 2 subtracts $c \, e_{\lambda'}$ to remove the term $c \, m_\lambda$. With a $2$ on the diagonal it needs $\frac{c}{2} e_{\lambda'}$, which has coefficients outside $\mathbb{Z}$ if $c$ is odd.
 :::

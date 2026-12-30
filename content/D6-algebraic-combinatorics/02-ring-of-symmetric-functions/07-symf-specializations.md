@@ -11,7 +11,7 @@ Let $f \in \Lambda$ and $n \ge 1$. Put $x_i = q^{i-1}$ for $i \le n$ and $x_i = 
 We can also put $x_i = q^{i-1}$ for all $i$. The result is a formal power series in $q$. Its coefficient at $q^m$ is a finite sum. Indeed, let $f$ have degree at most $d$. A monomial $x^\alpha$ becomes $q^{\sum_i (i-1) \alpha_i}$. For this to be $q^m$ we need $\alpha_i = 0$ for $i > m + 1$, and $\alpha_1 \le d$. So only finitely many $\alpha$ contribute. Bounded degree is necessary here: the sum $\sum_k h_k$, which is not in $\Lambda$, would give the coefficient $1 + 1 + 1 + \cdots$ at $q^0$, one $1$ from each $x_1^k$.
 
 ::: definition def:symf-principal (Principal specialization) {lean="none: no ring of symmetric functions in Mathlib"}
-The **principal specialization** of $f \in \Lambda$ is the power series $f(1, q, q^2, \dots) \in \mathbb{Z}[[q]]$. Its finite form in $n$ variables is the polynomial $f(1, q, \dots, q^{n-1})$.
+The **principal specialization** of $f \in \Lambda$ is the power series $f(1, q, q^2, \dots) \in \mathbb{Z}[\![q]\!]$. Its finite form in $n$ variables is the polynomial $f(1, q, \dots, q^{n-1})$.
 :::
 
 The variables $x_i$ with $i > m + 1$ change only the coefficients at $q^{m+1}$ and beyond. So the coefficient of $q^m$ in $f(1, q, \dots, q^{n-1})$ is the same for all $n \ge m + 1$, and it equals the coefficient in $f(1, q, q^2, \dots)$. Both specializations are ring homomorphisms. For the finite one this holds because $\pi_n$ and a substitution are ring homomorphisms. The infinite one inherits it in each coefficient from the finite ones.
@@ -29,7 +29,7 @@ $$ h_k(1, q, q^2, \dots) = \frac{1}{(q)_k} , \qquad e_k(1, q, q^2, \dots) = \fra
 Here $\binom{n}{k}_q$ is the Gaussian binomial coefficient of @def:qan-gaussian-binomial, and $(q)_k = (1 - q) \cdots (1 - q^k)$ as in @def:ptid-q-pochhammer. For $k > n$ both sides of the first formula are $0$: D2 sets $\binom{n}{k}_q = 0$, and $e_k$ vanishes in $n$ variables. The second formula has no such case, since $h_k$ does not vanish in $n$ variables.
 
 ::: proof
-In $n$ variables, $\prod_{i=1}^n (1 + x_i t) = \sum_k e_k t^k$, as in @eq:symf-vieta. Substitute $x_i = q^{i-1}$ in each coefficient. The left side becomes $\prod_{i=0}^{n-1} (1 + q^i t)$, and @thm:qan-q-binomial-theorem gives the first formula. In the same way $\prod_{i=1}^n (1 - x_i t)^{-1} = \sum_k h_k t^k$ in $\mathbb{Z}[x_1, \dots, x_n][[t]]$, as in the proof of @thm:symf-omega. After the substitution, @prop:qan-negative-q-binomial gives the second formula.
+In $n$ variables, $\prod_{i=1}^n (1 + x_i t) = \sum_k e_k t^k$, as in @eq:symf-vieta. Substitute $x_i = q^{i-1}$ in each coefficient. The left side becomes $\prod_{i=0}^{n-1} (1 + q^i t)$, and @thm:qan-q-binomial-theorem gives the first formula. In the same way $\prod_{i=1}^n (1 - x_i t)^{-1} = \sum_k h_k t^k$ in $\mathbb{Z}[x_1, \dots, x_n][\![t]\!]$, as in the proof of @thm:symf-omega. After the substitution, @prop:qan-negative-q-binomial gives the second formula.
 
 For the limits, fix $m$ and take $n \ge m + 1$. Then the coefficients of $q^m$ agree in the finite and the infinite specialization. By @cor:qan-box-limit with $a = k$, the coefficient of $q^m$ in $\binom{k + b}{k}_q$ is the coefficient in $1/(q)_k$ for all $b \ge m$. For $h_k$ take $b = n - 1$, and for $e_k$ take $b = n - k$. In both cases $b \ge m$ for large $n$.
 :::

@@ -59,7 +59,7 @@ Show that the $p_\lambda$ with $\lambda \vdash n$ generate a subgroup of $\Lambd
 :::
 
 ::: exercise exr:symf-graphs {level=3}
-Show that the coefficient of $m_\lambda$ in $h_n[e_2]$ is the number of graphs on the vertices $1, 2, \dots, \ell(\lambda)$ with $n$ edges and no loops, in which vertex $i$ has the degree $\lambda_i$. Two vertices can have more than one edge between them. Write $h_2[e_2]$ in the $m_\lambda$.
+Consider the graphs on the vertices $1, 2, \dots, \ell(\lambda)$ with $n$ edges and no loops, in which vertex $i$ has the degree $\lambda_i$. Show that their number is the coefficient of $m_\lambda$ in $h_n[e_2]$. Two vertices can have more than one edge between them. Write $h_2[e_2]$ in the $m_\lambda$.
 :::
 
 ::: exercise exr:symf-integer-values {level=3}
