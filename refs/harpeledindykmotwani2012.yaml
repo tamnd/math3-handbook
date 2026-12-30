@@ -1,0 +1,11 @@
+key: harpeledindykmotwani2012
+type: article
+authors: [Sariel Har-Peled, Piotr Indyk, Rajeev Motwani]
+title: "Approximate nearest neighbor: towards removing the curse of dimensionality"
+journal: Theory of Computing
+volume: 8
+year: 2012
+pages: 321-350
+doi: 10.4086/toc.2012.v008a014
+open: true
+note: Based on the papers of the authors at STOC 1998 and FOCS 2001; defines locality-sensitive families, builds the hash tables with n^rho points per query, and gives bit sampling for the Hamming distance.

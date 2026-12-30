@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-afla-cocycle.py in Vietnamese.
+alt:
+  a20-afla-cocycle: "Một lưới chấm hình vuông với tọa độ ngang m và tọa độ dọc n, cả hai từ -4 đến 4. Các chấm trên đường thẳng m + n = 0, từ (-4, 4) xuống (4, -4), là chấm đặc và mang các số -4, -3, ..., 4, là các giá trị của psi. Mọi chấm khác đều nhỏ và rỗng, ở đó psi bằng 0. Các trục mang nhãn m và n."
