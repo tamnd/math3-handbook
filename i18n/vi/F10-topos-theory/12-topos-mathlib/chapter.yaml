@@ -1,0 +1,9 @@
+title: "Topos trong Mathlib"
+budget: 28
+concepts: [sheaf-with-values, universe-of-site, cocontinuous-functor-of-sites]
+figures: [f10-tmlb-opening, f10-tmlb-import-graph, f10-tmlb-universes, f10-tmlb-point, f10-tmlb-map]
+sources: [mathlib2026, mathlib2020, johnstone2002, maclanemoerdijk1992, artingrothendieckverdier1972, waterhouse1975, lurie2009, shulman2019, barwickhaine2019, scholze2021, commelin2022, caramello2018, kamiohora2024, hora2024, horakamiomaehara2025, maruyama2026, petrowitsch2026, dheer2026]
+source: content/F10-topos-theory/12-topos-mathlib/chapter.yaml
+source_hash: "93444a78"
+translator: agent
+reviewed_by: ""

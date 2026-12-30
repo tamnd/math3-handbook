@@ -8286,6 +8286,78 @@
     en: [algorithm of Wilson]
   home: D15/05-random-walks-electrical/08-rwg-wilson
   prerequisites: [loop-erased-random-walk, spanning-tree]
+- id: streaming-model
+  term:
+    en: streaming model
+    vi: mô hình luồng dữ liệu
+  forms:
+    en: [streaming models]
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [randomized-algorithm, frequency]
+- id: frequency-moment
+  term:
+    en: frequency moment
+    vi: mômen tần số
+  forms:
+    en: [frequency moments]
+  home: D15/06-streaming-sketches/02-skch-model
+  prerequisites: [streaming-model, lp-norm]
+- id: ams-sketch
+  term:
+    en: AMS sketch
+    vi: bản phác thảo AMS
+  forms:
+    en: [AMS sketches]
+  home: D15/06-streaming-sketches/03-skch-ams
+  prerequisites: [frequency-moment, strongly-universal-hashing, finite-field, variance, median-trick]
+- id: count-min-sketch
+  term:
+    en: Count-Min sketch
+    vi: bản phác thảo Count-Min
+  forms:
+    en: [Count-Min sketches]
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [streaming-model, universal-hashing]
+- id: count-sketch
+  term:
+    en: Count Sketch
+    vi: Count Sketch
+  forms:
+    en: [Count Sketches]
+  home: D15/06-streaming-sketches/04-skch-count-min
+  prerequisites: [count-min-sketch, pairwise-independent, median-trick, euclidean-norm]
+- id: heavy-hitter
+  term:
+    en: heavy hitter
+    vi: phần tử xuất hiện nhiều
+  forms:
+    en: [heavy hitters]
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [streaming-model, frequency]
+- id: misra-gries-summary
+  term:
+    en: Misra-Gries summary
+    vi: bản tóm tắt Misra-Gries
+  forms:
+    en: [Misra-Gries summaries]
+  home: D15/06-streaming-sketches/05-skch-misra-gries
+  prerequisites: [heavy-hitter]
+- id: distinct-elements-estimator
+  term:
+    en: distinct elements estimator
+    vi: bộ ước lượng số phần tử phân biệt
+  forms:
+    en: [distinct elements estimators]
+  home: D15/06-streaming-sketches/06-skch-distinct
+  prerequisites: [frequency-moment, order-statistic, beta-distribution, hash-function]
+- id: morris-counter
+  term:
+    en: Morris counter
+    vi: bộ đếm Morris
+  forms:
+    en: [Morris counters]
+  home: D15/06-streaming-sketches/07-skch-morris
+  prerequisites: [streaming-model, expectation, variance, markov-chain]
 - id: order-dimension
   term:
     en: dimension of a poset
