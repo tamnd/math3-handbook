@@ -8691,20 +8691,20 @@
 - id: bimatrix-game
   term:
     en: bimatrix game
-    vi: trò chơi song ma trận
+    vi: trò chơi hai ma trận
   forms:
     en: [bimatrix games]
-    vi: [các trò chơi song ma trận]
+    vi: [các trò chơi hai ma trận]
   home: C21/01-strategic-games/02-sgam-games
   prerequisites: [strategic-game, matrix-game]
   mathlib: none
 - id: pure-strategy
   term:
     en: pure strategy
-    vi: chiến lược thuần túy
+    vi: chiến lược thuần
   forms:
     en: [pure strategies]
-    vi: [các chiến lược thuần túy]
+    vi: [các chiến lược thuần]
   home: C21/01-strategic-games/02-sgam-games
   prerequisites: [strategic-game]
   mathlib: none
@@ -8741,10 +8741,10 @@
 - id: strictly-dominated-strategy
   term:
     en: strictly dominated strategy
-    vi: chiến lược bị trội chặt
+    vi: chiến lược bị trội ngặt
   forms:
     en: [strictly dominated strategies]
-    vi: [các chiến lược bị trội chặt]
+    vi: [các chiến lược bị trội ngặt]
   home: C21/01-strategic-games/03-sgam-dominance
   prerequisites: [mixed-extension, pure-strategy]
   mathlib: none
@@ -8771,10 +8771,10 @@
 - id: iterated-strict-dominance
   term:
     en: iterated elimination of strictly dominated strategies
-    vi: loại bỏ lặp các chiến lược bị trội chặt
+    vi: loại bỏ lặp các chiến lược bị trội ngặt
   forms:
     en: [iterated strict dominance]
-    vi: [trội chặt lặp]
+    vi: [trội ngặt lặp]
   home: C21/01-strategic-games/03-sgam-dominance
   prerequisites: [strictly-dominated-strategy]
   mathlib: none
@@ -8801,10 +8801,10 @@
 - id: potential-game
   term:
     en: potential game
-    vi: trò chơi thế
+    vi: trò chơi thế năng
   forms:
     en: [potential games]
-    vi: [các trò chơi thế]
+    vi: [các trò chơi thế năng]
   home: C21/01-strategic-games/06-sgam-potential
   prerequisites: [strategic-game, nash-equilibrium]
   mathlib: none
