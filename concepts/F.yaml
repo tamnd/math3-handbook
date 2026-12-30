@@ -10661,3 +10661,48 @@
     vi: [miền ổn định của các mặt cầu]
   home: F11/10-freudenthal-suspension/08-freu-known
   prerequisites: [freudenthal-suspension-theorem, homotopy-group-of-type, sphere-type]
+# F12 History of Mathematics, Chapter 3
+- id: incommensurable-magnitudes
+  term:
+    en: incommensurable magnitudes
+    vi: các đại lượng vô ước
+  forms:
+    en: [incommensurable]
+    vi: [vô ước]
+  home: F12/03-greek-mathematics/03-eucl-incommensurable
+  prerequisites: [irrational-number]
+- id: anthyphairesis
+  term:
+    en: anthyphairesis
+    vi: anthyphairesis (phép trừ qua lại)
+  forms:
+    vi: [anthyphairesis, phép trừ qua lại]
+  home: F12/03-greek-mathematics/04-eucl-anthyphairesis
+  prerequisites: [euclidean-algorithm, incommensurable-magnitudes]
+- id: side-and-diagonal-numbers
+  term:
+    en: side and diagonal numbers
+    vi: số cạnh và số đường chéo
+  home: F12/03-greek-mathematics/04-eucl-anthyphairesis
+  prerequisites: [anthyphairesis]
+- id: eudoxan-proportion
+  term:
+    en: equal ratios (Eudoxus)
+    vi: tỉ số bằng nhau (Eudoxus)
+  forms:
+    en: [same ratio, equal ratios]
+    vi: [cùng tỉ số, tỉ số bằng nhau]
+  home: F12/03-greek-mathematics/05-eucl-eudoxus
+  prerequisites: [dedekind-cut, archimedes-axiom]
+- id: application-of-areas
+  term:
+    en: application of areas
+    vi: phép áp diện tích
+  home: F12/03-greek-mathematics/06-eucl-geometric-algebra
+  prerequisites: [completing-the-square]
+- id: method-of-exhaustion
+  term:
+    en: method of exhaustion
+    vi: phương pháp vét cạn
+  home: F12/03-greek-mathematics/07-eucl-exhaustion
+  prerequisites: [archimedes-axiom]

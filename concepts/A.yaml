@@ -9818,6 +9818,67 @@
     vi: [các nhóm tựa mảnh]
   home: A15/11-cfsg-classification/05-cfsg-outline
   prerequisites: [characteristic-two-type-group]
+- id: higher-weyl-algebra
+  term:
+    en: Weyl algebra in n variables
+    vi: đại số Weyl n biến
+  forms:
+    en: [Weyl algebras in n variables]
+  home: A18/01-weyl-algebra/02-weya-basis
+  prerequisites: [weyl-algebra, polynomial-ring, commutator]
+- id: filtered-ring
+  term:
+    en: filtered ring
+    vi: vành lọc
+  forms:
+    en: [filtered rings]
+    vi: [các vành lọc]
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [ring]
+- id: symbol-of-operator
+  term:
+    en: symbol of a differential operator
+    vi: ký hiệu của toán tử vi phân
+  forms:
+    en: [symbol, symbols]
+    vi: [ký hiệu]
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [filtered-ring, higher-weyl-algebra]
+- id: bernstein-filtration
+  term:
+    en: Bernstein filtration
+    vi: lọc Bernstein
+  home: A18/01-weyl-algebra/03-weya-filtrations
+  prerequisites: [filtered-ring, higher-weyl-algebra]
+- id: differential-operator-ring
+  term:
+    en: ring of differential operators
+    vi: vành các toán tử vi phân
+  forms:
+    en: [rings of differential operators, differential operator, differential operators]
+    vi: [toán tử vi phân]
+  home: A18/01-weyl-algebra/06-weya-operators
+  prerequisites: [higher-weyl-algebra, polynomial-ring, commutator]
+- id: stafford-theorem
+  term:
+    en: Stafford's theorem
+    vi: định lý Stafford
+  home: A18/01-weyl-algebra/07-weya-left-ideals
+  prerequisites: [higher-weyl-algebra]
+- id: dixmier-conjecture
+  term:
+    en: Dixmier conjecture
+    vi: giả thuyết Dixmier
+  forms:
+    en: [conjecture of Dixmier, problem of Dixmier]
+  home: A18/01-weyl-algebra/08-weya-dixmier
+  prerequisites: [higher-weyl-algebra, simple-ring]
+- id: jacobian-conjecture
+  term:
+    en: Jacobian conjecture
+    vi: giả thuyết Jacobi
+  home: A18/01-weyl-algebra/08-weya-dixmier
+  prerequisites: [jacobian-determinant, polynomial-ring]
 # A20 Kac-Moody Algebras, Chapter 1: generalized Cartan matrices.
 # generalized-cartan-matrix generalizes cartan-matrix (A9): each Cartan matrix of A9, transposed, is a generalized Cartan matrix of finite type.
 - id: generalized-cartan-matrix

@@ -1,0 +1,14 @@
+# The labels of figs/F12/f12-eucl-ii5.py in Vietnamese.
+'$A$': '$A$'
+'$B$': '$B$'
+'$C$': '$C$'
+'$D$': '$D$'
+'$E$': '$E$'
+'$F$': '$F$'
+'$G$': '$G$'
+'$H$': '$H$'
+'$K$': '$K$'
+'$L$': '$L$'
+'$M$': '$M$'
+alt:
+  f12-eucl-ii5: "Một đoạn thẳng AB với trung điểm C và một điểm D nằm giữa C và B. Bên dưới CB là một hình vuông CEFB với đường chéo BE. Một đường thẳng đứng đi từ D gặp BE tại H và gặp cạnh dưới tại G. Một đường nằm ngang qua H đi từ K bên dưới A đến M trên BF và gặp CE tại L. Hình chữ nhật AKHD có đường viền màu nét đứt. Gnomon, tức là hình vuông CEFB bỏ đi hình vuông nhỏ LEGH, được tô màu."
