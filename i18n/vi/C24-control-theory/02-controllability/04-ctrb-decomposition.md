@@ -1,7 +1,7 @@
 ---
 title: Phần mà ta không điều khiển được
 source: content/C24-control-theory/02-controllability/04-ctrb-decomposition.md
-source_hash: "4342761c"
+source_hash: "6545fd71"
 translator: agent
 reviewed_by: ""
 ---
