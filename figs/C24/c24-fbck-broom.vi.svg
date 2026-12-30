@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="151.47pt" viewBox="0 0 302.5 151.47">
 <!-- figure c24-fbck-broom from figs/C24/c24-fbck-broom.py, function broom; fig:fbck-broom -->
-<metadata id="m3-figure">{"name": "c24-fbck-broom", "source": "figs/C24/c24-fbck-broom.py", "function": "broom", "labels": ["fig:fbck-broom"], "sha256": "e750e155aca824ea4ea0eb0b26ff65e6309a719c6a002751dd10325413e997a1", "alt": "Các trục, với thời gian t từ 0 tới 2.6 giây theo chiều ngang và góc theo chiều dọc trên một thang logarit từ 0.001 tới 1 radian. Hai đường cong bắt đầu nằm ngang tại 0.001 rồi đi lên dọc theo các đường gần như thẳng. Đường dốc là cây bút chì, đạt tới 1 radian tại 0.94 giây; đường kia là cây chổi, đạt tới 1 radian tại 2.43 giây."}</metadata>
+<metadata id="m3-figure">{"name": "c24-fbck-broom", "source": "figs/C24/c24-fbck-broom.py", "function": "broom", "labels": ["fig:fbck-broom"], "sha256": "e750e155aca824ea4ea0eb0b26ff65e6309a719c6a002751dd10325413e997a1", "alt": "Các trục, với thời gian t từ 0 tới 2.6 giây theo chiều ngang và góc theo chiều dọc trên một thang lôgarit từ 0.001 tới 1 radian. Hai đường cong bắt đầu nằm ngang tại 0.001 rồi đi lên dọc theo các đường gần như thẳng. Đường dốc là cây bút chì, đạt tới 1 radian tại 0.94 giây; đường kia là cây chổi, đạt tới 1 radian tại 2.43 giây."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
