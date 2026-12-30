@@ -7910,6 +7910,17 @@ Words that need a choice:
 | report (of an algorithm); within a factor $c$ | giá trị báo, and báo for the verb; trong phạm vi thừa số $c$ |
 | sampling rate; buffer; halving; heads | tỷ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
 | pass (over a stream); high moments; communication (of two players) | lượt đọc; mômen bậc cao; truyền thông |
+| bucket; collision probability; to glue ($k$ hash functions) | thùng, as in D12; xác suất xung đột; ghép |
+| $(r, cr, p_1, p_2)$-sensitive family; exponent $\rho$ (of a family) | họ nhạy $(r, cr, p_1, p_2)$; số mũ |
+| hash evaluation; bucket lookup; distance computation; full search | lần tính giá trị băm; lần tra cứu thùng; phép tính khoảng cách; phép tìm kiếm toàn bộ |
+| near point; far point; query point; the answer "none" | điểm gần; điểm xa; điểm truy vấn; câu trả lời “không có” |
+| polarization; parallelogram law | đồng nhất thức phân cực; đẳng thức hình bình hành, as in A1 |
+| standard normal number; matrix of signs; spread out (vector) | số chuẩn tắc, as in C5; ma trận dấu; trải đều |
+| word of bits; Hamming space; Jaccard distance; near copy (of a document) | từ bit; không gian Hamming; khoảng cách Jaccard; bản gần giống |
+| fast Johnson-Lindenstrauss transform; Walsh-Hadamard matrix; sparse matrix | phép biến đổi Johnson-Lindenstrauss nhanh; ma trận Walsh-Hadamard; ma trận thưa |
+| data-independent family; data-dependent hashing | họ không phụ thuộc dữ liệu; phép băm phụ thuộc dữ liệu |
+| tuple (of indices); term by term; $95\%$ interval | bộ chỉ số; từng số hạng; khoảng tin cậy $95\%$ |
+| hollow point; shaded (bucket, sector) | chấm rỗng; được tô bóng |
 
 Terms that the plan homes, by chapter:
 
