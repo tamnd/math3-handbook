@@ -1,0 +1,3 @@
+# The labels of figs/F11/f11-hfib-figure-eight.py in Vietnamese.
+alt:
+  f11-hfib-figure-eight: "Ở phía dưới là một hình số tám: một vòng l_0 ở bên trái và một vòng l_1 ở bên phải, mỗi vòng một màu, gặp nhau tại pt. Phía trên nó là ba điểm 0, 1, 2 trên một hàng. Các cạnh màu thứ nhất nối 0 tới 1 và 1 tới 0, cùng một khuyên tại 2. Các cạnh màu thứ hai nối 1 tới 2 và 2 tới 1, cùng một khuyên tại 0. Một mũi tên chỉ từ hàng điểm xuống hình số tám."

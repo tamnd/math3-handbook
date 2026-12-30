@@ -17,7 +17,7 @@ title: Solutions
 
 ::: answer chk:pean-alexandroff-hausdorff
 1. The digits of $\tfrac14$ are $0$ at the odd places and $2$ at the even places. So $\lambda(\tfrac14) = (0, \sum_{k \ge 1} 2^{-k}) = (0, 1)$.
-2. The $0$ marks the end of a block, so the digits can be cut into blocks in only one way, and the path is read back from them. A block of the form $0 2 \dots 2$ would not mark its end. Also each sequence of blocks has infinitely many digits $0$, so it is the digit sequence of a point of $C$.
+2. Each block ends at its first digit $0$, so the cuts are the places of the digits $0$, and the path is read back from the blocks.
 3. A point $x \in [0, \tfrac13] \cap C$ has first digit $0$, so $\rho(x, 0) \le \tfrac14 < \tfrac12 = \rho(x, 1)$ when $x \ne 0$, and $r(x) = 0$. In the same way $r(x) = 1$ for $x \in [\tfrac23, 1] \cap C$. So $r$ is $0$ on the left half of $C$ and $1$ on the right half.
 :::
 
@@ -78,7 +78,7 @@ Let $p = (0, y)$ with $y > 0$, and let $0 < r < y$. The ball $B(p, r)$ misses th
 :::
 
 ::: solution exr:pean-warsaw-circle
-The set $W$ is closed and bounded, since the closure of $G$ is $G \cup J$ by @prop:mcon-sine-curve. The sets $G \cup J$ and $A$ are connected and meet in $(0, -1)$, so $W$ is a continuum.
+The set $W$ is closed and bounded, since the closure of $G$ is $G \cup J$, as in @prop:mcon-sine-curve. The sets $G \cup J$ and $A$ are connected and meet in $(0, -1)$, so $W$ is a continuum.
 
 The arc $A$ meets $G \cup J$ only in its end points: its vertical pieces meet $J$ only in $(0, -1)$ and $G$ only in $(\tfrac{1}{\pi}, 0)$, and its horizontal piece lies below $G \cup J$. So $J \cup A$ is an arc from $(0, 1)$ to $q = (\tfrac{1}{\pi}, 0)$. The set $G$ is the graph of a continuous function on $(0, \tfrac1\pi]$. If two points lie in $J \cup A$, or both in $G$, a part of $J \cup A$ or of the graph joins them as an arc. If $u \in J \cup A$ and $v \in G$, join $u$ to $q$ in $J \cup A$ and $q$ to $v$ in $G$. The two arcs meet only in $q$, so their union is an arc: paste the two homeomorphisms on $[0, \tfrac12]$ and $[\tfrac12, 1]$ by @thm:tmap-pasting, and use @thm:tcpt-homeomorphism.
 
@@ -90,7 +90,7 @@ Let $s < t$, and take $n \ge 0$ with $9^{-n-1} < t - s \le 9^{-n}$. The time $s$
 
 $$ \lvert \gamma(s) - \gamma(t) \rvert \le \sqrt{5} \cdot 3^{-n} = 3 \sqrt{5} \, (9^{-n-1})^{1/2} < 3 \sqrt{5} \, (t - s)^{1/2} . $$
 
-The program `curves` finds the largest value $7.714\dots$ of $\lvert P(s) - P(t) \rvert^2 / \lvert s - t \rvert$ on the times $k / 9^4$, below $(3 \sqrt{5})^2 = 45$.
+The program `curves` finds the largest value $7.714\dots$ of $\lvert P(s) - P(t) \rvert^2 / \lvert s - t \rvert$ on the times $k / 9^3$, below $(3 \sqrt{5})^2 = 45$.
 :::
 
 ::: solution exr:pean-no-injection
@@ -104,7 +104,7 @@ The program `curves` finds the largest value $7.714\dots$ of $\lvert P(s) - P(t)
 :::
 
 ::: solution exr:pean-ah-padding
-If $v$ has $m$ children, choose $j(v)$ with $2^{j(v)} \ge m$ and repeat the last child $2^{j(v)} - m$ times. The repeated children carry the same set, so the sets still cover $A_v$ and have small diameter. Let $x \in C$ have the digits $a_1, a_2, \dots$. The root has $2^{j}$ children with $j = j(\text{root})$, so the first $j$ digits choose a child $v^1$. Then the next $j(v^1)$ digits choose a child of $v^1$, and so on. This reads every $x$ as a path, and in only one way. Let $L_k$ be the sum, over the levels $1, \dots, k$, of the largest $j(v)$ for $v$ at the level before. Points that agree in the first $L_k$ digits have the same first $k$ nodes. The rest of the proof of @thm:pean-alexandroff-hausdorff gives a continuous map $\varphi$ of $C$ onto $X$. So $K = C$, and no retraction is needed.
+If $v$ has $m$ children, choose $j(v) \ge 1$ with $2^{j(v)} \ge m$ and repeat the last child $2^{j(v)} - m$ times. The repeated children carry the same set, so the sets still cover $A_v$ and have small diameter. Let $x \in C$ have the digits $a_1, a_2, \dots$. The root has $2^{j}$ children with $j = j(\text{root})$, so the first $j$ digits choose a child $v^1$. Then the next $j(v^1)$ digits choose a child of $v^1$, and so on. This reads every $x$ as a path, and in only one way. Let $L_k$ be the sum, over the levels $1, \dots, k$, of the largest $j(v)$ for $v$ at the level before. Points that agree in the first $L_k$ digits have the same first $k$ nodes. The rest of the proof of @thm:pean-alexandroff-hausdorff gives a continuous map $\varphi$ of $C$ onto $X$. So $K = C$, and no retraction is needed.
 :::
 
 ::: solution exr:pean-three-sets
@@ -145,7 +145,7 @@ An arc exists by @thm:pean-arcwise. Let $A$ and $B$ be arcs with the end points 
 1. In base $4$ the times are $\tfrac{5}{48} = 0.01222\dots$, $\tfrac{7}{48} = 0.02111\dots$, $\tfrac{41}{48} = 0.31222\dots$ and $\tfrac{43}{48} = 0.32111\dots$. For instance $4 \cdot \tfrac{5}{48} = \tfrac{20}{48}$ gives the digit $0$, then $4 \cdot \tfrac{20}{48} = 1 + \tfrac{32}{48}$ gives the digit $1$, and $\tfrac{32}{48} = \tfrac23 = 0.222\dots$ in base $4$. The value at $0.222\dots$ is the fixed point $(1, 1)$ of $w_2$, and the value at $0.111\dots$ is the fixed point $(0, 1)$ of $w_1$. By @eq:pean-self-similar,
 $$ \begin{aligned} H(\tfrac{5}{48}) &= w_0 w_1 (1, 1) = w_0(\tfrac12, 1) = (\tfrac12, \tfrac14), & H(\tfrac{7}{48}) &= w_0 w_2 (0, 1) = w_0(\tfrac12, 1) = (\tfrac12, \tfrac14), \\ H(\tfrac{41}{48}) &= w_3 w_1 (1, 1) = w_3(\tfrac12, 1) = (\tfrac12, \tfrac14), & H(\tfrac{43}{48}) &= w_3 w_2 (0, 1) = w_3(\tfrac12, 1) = (\tfrac12, \tfrac14). \end{aligned} $$
 The test `TestHilbertValues` of `curves` checks these values in exact arithmetic.
-2. Suppose that $H(t_1) = \dots = H(t_5) = p$ with $t_1 < \dots < t_5$. Take $n$ with $4^{-n}$ less than each gap $t_{j+1} - t_j$, and let $J_{u_j}$ be an interval of length $4^{-n}$ that contains $t_j$. Two of the times are more than $4^{-n}$ apart, so the five words $u_j$ are distinct. By @prop:pean-hilbert-onto the cells $Q_{u_j}$ are five distinct grid squares of side $2^{-n}$, and each contains $p = H(t_j)$. But each coordinate of $p$ lies in at most two intervals $[\tfrac{i}{2^n}, \tfrac{i+1}{2^n}]$, so $p$ lies in at most four grid squares. This is a contradiction.
+2. Suppose that $H(t_1) = \dots = H(t_5) = p$ with $t_1 < \dots < t_5$. Take $n$ with $4^{-n}$ less than each gap $t_{j+1} - t_j$, and let $J_{u_j}$ be an interval of length $4^{-n}$ that contains $t_j$. Any two of the times are more than $4^{-n}$ apart, so the five words $u_j$ are distinct. By @prop:pean-hilbert-onto the cells $Q_{u_j}$ are five distinct grid squares of side $2^{-n}$, and each contains $p = H(t_j)$. But each coordinate of $p$ lies in at most two intervals $[\tfrac{i}{2^n}, \tfrac{i+1}{2^n}]$, so $p$ lies in at most four grid squares. This is a contradiction.
 :::
 
 ::: solution exr:pean-binary-lean
@@ -162,9 +162,8 @@ theorem continuous_binaryMap : Continuous binaryMap := by
       if b n then (1 / 2 : ℝ) ^ (n + 1) else 0 := fun n =>
     (continuous_of_discreteTopology (f := fun x : Bool =>
       if x then (1 / 2 : ℝ) ^ (n + 1) else 0)).comp (continuous_apply n)
-  show Continuous fun b => ∑' n, (if b n then (1 / 2 : ℝ) ^ (n + 1) else 0)
+  show Continuous fun b : ℕ → Bool => ∑' n, (if b n then (1 / 2 : ℝ) ^ (n + 1) else 0)
   refine continuous_tsum hc summable_geometric_two (fun n b => ?_)
-  dsimp only
   have h1 : (0 : ℝ) ≤ (1 / 2) ^ (n + 1) := by positivity
   have h2 : ((1 : ℝ) / 2) ^ (n + 1) ≤ (1 / 2) ^ n :=
     pow_le_pow_of_le_one (by norm_num) (by norm_num) (Nat.le_succ n)

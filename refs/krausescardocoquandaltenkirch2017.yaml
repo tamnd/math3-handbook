@@ -1,0 +1,14 @@
+key: krausescardocoquandaltenkirch2017
+type: article
+authors: [Nicolai Kraus, Martín Hötzel Escardó, Thierry Coquand, Thorsten Altenkirch]
+last_names: [Kraus, Escardó, Coquand, Altenkirch]
+title: Notions of anonymous existence in Martin-Löf type theory
+journal: Logical Methods in Computer Science
+volume: 13
+number: 1
+pages: "15:1-15:36"
+year: 2017
+doi: 10.23638/LMCS-13(1:15)2017
+url: https://arxiv.org/abs/1610.03346
+open: true
+note: Studies the propositional truncation and weakly constant maps. Lemma 4.1 says that the fixed points of a weakly constant endomap form a proposition, Theorem 4.5 that a type has a weakly constant endomap exactly when it has a map from its truncation, and Theorem 5.4 that a weakly constant map into a set factors through the truncation.

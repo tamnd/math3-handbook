@@ -18,4 +18,4 @@ In Mathlib [@mathlib2026], the file `Mathlib/Topology/MetricSpace/HausdorffAlexa
 
 ## Other books
 
-Nadler [@nadler1992] gives a full course on continua, with Peano continua, the Hahn-Mazurkiewicz theorem, arcs and dendrites. Dudák and Vejnar cite his result 8.23 for the arc theorem of Section 1.4 [@dudak2023]. Hurewicz and Wallman [@hurewicz1941] is the classic account of the dimension of separable metric spaces, and Engelking [@engelking1978] treats the three dimension functions of the next chapters. Van Mill [@vanmill2001] treats absolute retracts, the Hilbert cube and infinite-dimensional examples.
+Nadler [@nadler1992] gives a full course on continua, with Peano continua, the Hahn-Mazurkiewicz theorem, arcs and dendrites. Dudák and Vejnar follow the proof of his Theorem 8.23 and cite his result 8.22 for the arc theorem of Section 1.4 [@dudak2023]. Hurewicz and Wallman [@hurewicz1941] is the classic account of the dimension of separable metric spaces, and Engelking [@engelking1978] treats the three dimension functions of the next chapters. Van Mill [@vanmill2001] treats absolute retracts, the Hilbert cube and infinite-dimensional examples.

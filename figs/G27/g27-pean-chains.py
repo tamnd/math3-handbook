@@ -52,7 +52,7 @@ for k, e in enumerate(SMALL):
     assert all(inside(e, P2[j]) for j in range(4 * k, 4 * k + 5))
     assert 2 * e[3] < BIG[3]
 
-ALT = ("Three panels. In each, a grey oval set and two points x and y. The first panel joins x and y by a segment. The "
+ALT = ("Three panels, each with two points x and y. In the first two panels a grey oval set contains them. The first panel joins x and y by a segment. The "
        "second puts three more points between them inside the grey set and joins the five points by a polygon. The "
        "third puts four small grey sets around consecutive points and a finer polygon of seventeen points inside them.")
 

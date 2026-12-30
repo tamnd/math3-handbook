@@ -9,4 +9,4 @@ year: 2012
 isbn: 978-1-107-60262-5
 url: https://math.mit.edu/~rstan/ec/
 open: false
-note: The standard graduate text on counting. Chapter 1 has the basic methods, the twelvefold way and many exercises; Chapter 4 counts the matrices with given row and column sums.
+note: The standard graduate text on counting. Chapter 1 has the basic methods, the twelvefold way and many exercises; Chapter 4 counts the matrices with given row and column sums. Chapter 3 treats posets and the Möbius function, and its Exercise 3.96 with the solution gives the permutation of a geometric lattice and the inequalities of Dowling and Wilson.

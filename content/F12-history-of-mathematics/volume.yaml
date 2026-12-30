@@ -7,3 +7,14 @@ prerequisites: [A5, N5, G2]
 lean_lib: F12
 chapters:
   - 01-sources-and-methods
+  - 02-mesopotamia-and-egypt
+  - 03-greek-mathematics
+  - 04-archimedes-and-apollonius
+  - 05-china-and-india
+  - 06-mathematics-in-arabic
+  - 07-fibonacci-and-the-cubic
+  - 08-analytic-geometry-and-calculus
+  - 09-century-of-euler
+  - 10-rigor-in-analysis
+  - 11-algebra-becomes-structure
+  - 12-geometry-and-the-infinite

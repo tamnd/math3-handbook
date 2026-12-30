@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-fing-poly.py in Vietnamese.
+alt:
+  d15-fing-poly: "Một hình vẽ với r từ 0 đến 10 trên trục ngang và số dư từ 0 đến 10 trên trục đứng. Các chấm đặc cho thấy A của r mod 11 và các chấm rỗng cho thấy B của r mod 11, mỗi r có một chấm mỗi loại. Tại r = 1, hai chấm trùng nhau ở độ cao 4, và tại r = 10 chúng trùng nhau ở độ cao 9; hai chỗ này được khoanh tròn. Tại mọi r khác, chấm đặc và chấm rỗng ở các độ cao khác nhau."

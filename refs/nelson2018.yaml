@@ -1,0 +1,13 @@
+key: nelson2018
+type: article
+authors: [Peter Nelson]
+title: Almost all matroids are nonrepresentable
+journal: Bulletin of the London Mathematical Society
+volume: 50
+number: 2
+year: 2018
+pages: 245-248
+doi: 10.1112/blms.12141
+arxiv: "1605.04288"
+open: true
+note: Proves that the proportion of representable matroids among the matroids on n elements tends to zero.

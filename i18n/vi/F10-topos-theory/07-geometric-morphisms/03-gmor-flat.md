@@ -71,7 +71,7 @@ Bên trái: một đồ thị và hiện thực của nó, một điểm cho m�
 ## Hàm tử phẳng
 
 ::: definition def:gmor-flat (Hàm tử phẳng) {lean="none: chương này không có liên kết với Lean"}
-Một hàm tử $A \colon \mathcal{C} \to \mathcal{E}$ là một **hàm tử phẳng** nếu $- \otimes_{\mathcal{C}} A \colon \mathsf{PSh}(\mathcal{C}) \to \mathcal{E}$ bảo toàn các giới hạn hữu hạn. Các hàm tử phẳng và mọi phép biến đổi tự nhiên giữa chúng tạo thành phạm trù con đầy đủ $\mathsf{Flat}(\mathcal{C}, \mathcal{E})$ của phạm trù các hàm tử $\mathcal{C} \to \mathcal{E}$.
+Một hàm tử $A \colon \mathcal{C} \to \mathcal{E}$ là một **hàm tử phẳng** nếu $- \otimes_{\mathcal{C}} A \colon \mathsf{PSh}(\mathcal{C}) \to \mathcal{E}$ bảo toàn các giới hạn hữu hạn. Các hàm tử phẳng và mọi phép biến đổi tự nhiên giữa chúng tạo thành phạm trù con đầy $\mathsf{Flat}(\mathcal{C}, \mathcal{E})$ của phạm trù các hàm tử $\mathcal{C} \to \mathcal{E}$.
 :::
 
 Hàm tử biểu diễn được $\mathcal{C}(c, -)$ là phẳng với $\mathcal{E} = \mathsf{Set}$. Hàm tử $P \mapsto P(c)$ bảo toàn các đối giới hạn và gửi $\mathsf{y}(d)$ đến $\mathsf{y}(d)(c)$, tức là đến $\mathcal{C}(c, d)$, giá trị của $\mathcal{C}(c, -)$ tại $d$. Theo phần 3 của @thm:kan-yoneda-extension, $P \otimes_{\mathcal{C}} \mathcal{C}(c, -) \cong P(c)$. Phép lấy giá trị bảo toàn mọi giới hạn.
