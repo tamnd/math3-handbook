@@ -40,6 +40,9 @@ $$ \varphi_X(t_0 + y) = \sum_{k=0}^{\infty} \frac{y^k}{k!} \mathbb{E}\big[(iX)^k
 2. By @thm:mgf-moments, $\mathbb{E} X^k = M_X^{(k)}(0) = M_Y^{(k)}(0) = \mathbb{E} Y^k$ for all $k$. So $\varphi_X^{(k)}(0) = i^k \mathbb{E} X^k = \varphi_Y^{(k)}(0)$, and part 1 at $t_0 = 0$ gives $\varphi_X = \varphi_Y$ on $(-h, h)$. Suppose now that $\varphi_X = \varphi_Y$ on an open interval $J$. At each $t_0 \in J$ all the derivatives agree, so part 1 at $t_0$ gives $\varphi_X = \varphi_Y$ on $(t_0 - h, t_0 + h)$. Taking $t_0$ at the distance $h/2$ inside the ends of $J$ makes the interval longer by $h/2$ at each end. Repeat this, and $\varphi_X = \varphi_Y$ on all of $\mathbb{R}$. By @thm:chf-uniqueness, $X$ and $Y$ have the same law.
 :::
 
+::: lean prop:chf-mgf-uniqueness
+:::
+
 The step of the proof is a form of analytic continuation: the values on a small interval fix all the derivatives, and the series carries them further. For the lognormal law part 1 fails at $t_0 = 0$, as the example showed.
 
 ## Continuity
@@ -58,6 +61,9 @@ which tends to $0$ as $a \to \infty$, uniformly in $n$.
 Step 2: the limit. Let $Z_{n_k} \Rightarrow W$ along a subsequence. Fix $t$ with $0 < \lvert t \rvert < s$, and let $p = s / \lvert t \rvert > 1$. Then $\mathbb{E}\big[(e^{tZ_n})^p\big] = M_{Z_n}(\pm s) \le C$, with the sign of $t$. By @prop:pexp-bounded-lp-ui, the variables $e^{tZ_n}$ are uniformly integrable. By the continuous mapping theorem (@thm:wconv-mapping), $e^{tZ_{n_k}} \Rightarrow e^{tW}$, and by @prop:wconv-ui-means,
 $$ M_W(t) = \lim_k \mathbb{E} e^{tZ_{n_k}} = \lim_k M_{Z_{n_k}}(t) = M_Z(t) . $$
 So $M_W = M_Z$ on $(-s, s)$, and by @prop:chf-mgf-uniqueness, $W$ has the law of $Z$. Every weakly convergent subsequence has the same limit, so @prop:wconv-tight-real gives $Z_n \Rightarrow Z$.
+:::
+
+::: lean prop:chf-mgf-continuity
 :::
 
 So the moment generating function proofs of the central limit theorem in P1 are complete. They need $M$ to be finite near $0$. The characteristic function needs no such condition, and the next section proves the central limit theorem with only a finite variance.

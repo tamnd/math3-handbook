@@ -26,7 +26,7 @@ This check is the last test of the book. It has 15 questions, at least one from 
 
 If you got 13 or more questions right, you have the milestone of this book. You can compute with powers, roots and polynomials, factor them, and solve every quadratic equation in more than one way. You can draw each parabola from its equation, and use it for problems of the largest and the least value. Go on to the next book.
 
-If you got fewer than 13 right, read the sections that the answers name, do their "Check yourself" questions, and then try the questions again. Most errors in this check come from three places. The first is a lost sign or a lost middle term in a square, such as $(3x - 2)^2 \ne 9x^2 + 4$ (questions 4 and 7). The second is a lost root: a square root has two signs, and $x^2 = 4$ has two solutions (questions 7, 9 and 13). The third is the zero-product property used with a number other than 0 (question 6). A check of each answer in the first equation finds most of them.
+If you got fewer than 13 right, read the sections that the answers name, do their "Check yourself" questions, and then try the questions again. Most errors in this check come from three places. The first is a lost sign or a lost middle term in a square, such as $(3x - 2)^2 \ne 9x^2 + 4$ (questions 4 and 7). The second is a lost root: the equation $x^2 = 4$ has two solutions, $2$ and $-2$ (questions 7, 8 and 9). The third is the zero-product property used with a number other than 0 (question 6). A check of each answer in the first equation finds most of them.
 
 ## Where to go next
 

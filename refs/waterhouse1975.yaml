@@ -1,0 +1,11 @@
+key: waterhouse1975
+type: article
+authors: [William C. Waterhouse]
+last_names: [Waterhouse]
+title: "Basically bounded functors and flat sheaves"
+venue: "Pacific Journal of Mathematics, 57(2)"
+year: 1975
+pages: 597-610
+doi: 10.2140/pjm.1975.57.597
+open: true
+note: Studies when a presheaf on a large category of algebras has an associated sheaf for the fpqc topology. Theorem 5.5 and Remark (c) on page 605 give a presheaf of sets with no associated sheaf for this topology. DOI checked with Crossref on 29 December 2026.

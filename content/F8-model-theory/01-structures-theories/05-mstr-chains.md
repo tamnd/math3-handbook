@@ -17,6 +17,9 @@ Let $\mathfrak{M}$ be the union of an elementary chain $(\mathfrak{M}_i)_{i \in 
 2. If $\mathfrak{N}$ is a structure with $\mathfrak{M}_i \preccurlyeq \mathfrak{N}$ for each $i \in I$, then $\mathfrak{M} \preccurlyeq \mathfrak{N}$.
 :::
 
+::: lean thm:mstr-elementary-chain
+:::
+
 A natural attempt fixes $i$ and uses induction on the formula. It fails at a quantifier: the witness in $M$ can lie outside $M_i$, and then the hypothesis about $\mathfrak{M}_i$ says nothing. So the induction treats all members at the same time.
 
 ::: proof

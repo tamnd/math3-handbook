@@ -1,7 +1,7 @@
 ---
 title: "Hàm số ngược"
 source: content/S17-functions-and-graphs/06-inverse/02-finv-inverse.md
-source_hash: "de23e4fb"
+source_hash: "6b1bcb0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $f$ là một hàm số đơn ánh có tập xác định $A$ và tập giá
 
 Số $x$ trong định nghĩa tồn tại, vì $y$ thuộc tập giá trị của $f$. Nó là duy nhất, vì $f$ là đơn ánh. Vậy $f^{-1}$ là một hàm số. Ta đọc $f^{-1}$ là “$f$ ngược”. **Hàm số ngược** của $f$ đổi vai trò của đầu vào và đầu ra cho nhau:
 $$ f^{-1}(y) = x \quad \text{khi và chỉ khi} \quad f(x) = y, $$
-với $x$ thuộc $A$ và $y$ thuộc $B$. Vậy tập xác định của $f^{-1}$ là tập giá trị của $f$, và tập giá trị của $f^{-1}$ là tập xác định của $f$. Một hàm số không là đơn ánh thì không có hàm số ngược: một đầu ra $y = f(x_1) = f(x_2)$ với $x_1 \ne x_2$ sẽ cần hai giá trị $f^{-1}(y)$.
+với $x$ thuộc $A$ và $y$ thuộc $B$. Vậy tập xác định của $f^{-1}$ là tập giá trị của $f$, và tập giá trị của $f^{-1}$ là tập xác định của $f$. Khi nói về hàm số ngược, ta lấy tập giá trị của mỗi hàm số làm tập đích của nó. Vậy $f$ có tập đích $B$, và $f^{-1}$ có tập đích $A$. Một hàm số không là đơn ánh thì không có hàm số ngược: một đầu ra $y = f(x_1) = f(x_2)$ với $x_1 \ne x_2$ sẽ cần hai giá trị $f^{-1}(y)$.
 
 Với một hàm số trên một tập hữu hạn, ta đảo chiều các mũi tên. @fig:finv-arrows cho thấy một hàm số đơn ánh $f$ trên $\{1, 2, 3, 4\}$ với $f(1) = 3$, $f(2) = 1$, $f(3) = 4$ và $f(4) = 2$. Các mũi tên đảo chiều cho $f^{-1}(3) = 1$, $f^{-1}(1) = 2$, $f^{-1}(4) = 3$ và $f^{-1}(2) = 4$.
 

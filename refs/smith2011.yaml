@@ -1,0 +1,11 @@
+key: smith2011
+type: book
+authors: [Hal Smith]
+title: An Introduction to Delay Differential Equations with Applications to the Life Sciences
+publisher: Springer
+series: Texts in Applied Mathematics
+year: 2011
+isbn: 978-1-4419-7645-1
+doi: 10.1007/978-1-4419-7646-8
+open: false
+note: A first text on delay differential equations, with examples from biology. Metadata checked in Crossref; used here as further reading only.

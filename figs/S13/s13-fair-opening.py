@@ -19,8 +19,9 @@ def opening(c):
               numbers=False, at=(3.4, -0.9))
     for k in range(4, 21, 4):
         c.label(P((0, k)), str(k), pos="left", size="scriptsize", gap=2)
-    assert histogram(c, P, [0.5, 1.5, 2.5], [MAI, LEO], k=0.7) == 20
+    # two categories: a gap between the bars
     for x, name, v in ((1, r"\text{Mai}", MAI), (2, r"\text{Leo}", LEO)):
+        histogram(c, P, [x - 0.35, x + 0.35], [v], k=0.7)
         c.label(P((x, 0)), name, pos="below", size="scriptsize", gap=2)
         c.label(P((x, v)), str(v), pos="above", size="scriptsize", gap=2)
     c.text(P((1.5, -4.2)), "(b) points after 20 games", pos="below", size="footnotesize")

@@ -1,12 +1,12 @@
 ---
 title: "Từ đồ thị đến công thức"
 source: content/S17-functions-and-graphs/10-polynomial-graphs/05-pgr-from-graph.md
-source_hash: "2860c403"
+source_hash: "99735b2f"
 translator: agent
 reviewed_by: ""
 ---
 
-Đến giờ ta đã đi từ một công thức đến một đồ thị. Bây giờ ta đi theo chiều ngược lại. Các nghiệm và bội của chúng xác định một đa thức chỉ sai khác một số, và thêm một điểm nữa xác định số đó. Ở cuối mục ta quay lại với cái hộp ở đầu chương.
+Đến giờ ta đã đi từ một công thức đến một đồ thị. Bây giờ ta đi theo chiều ngược lại. Khi tổng các bội của các nghiệm thực bằng bậc của đa thức, các nghiệm và bội của chúng xác định đa thức chỉ sai khác một số. Thêm một điểm nữa xác định số đó. Ở cuối mục ta quay lại với cái hộp ở đầu chương.
 
 ## Các nghiệm xác định đa thức chỉ sai khác một nhân tử
 

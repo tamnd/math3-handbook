@@ -2,7 +2,7 @@
 title: A random walk in little memory
 ---
 
-Is there a way from $s$ to $t$ in a graph? For directed graphs this problem is $\mathrm{NL}$-complete (@thm:spcx-path-nl-complete), and on 25 December 2026 no machine was known that solves it with $O(\log n)$ cells. In an undirected graph each step can be taken back, and no walk gets stuck. Then a walk that chooses its steps with coins comes to every vertex that it can reach. The question is how long it takes.
+Is there a way from $s$ to $t$ in a graph? For directed graphs this problem is $\mathrm{NL}$-complete (@thm:spcx-path-nl-complete), and on 25 December 2026 no deterministic machine was known that solves it with $O(\log n)$ cells. In an undirected graph each step can be taken back, and no walk gets stuck. Then a walk that chooses its steps with coins comes to every vertex that it can reach. The question is how long it takes.
 
 ## The walk and its matrix
 

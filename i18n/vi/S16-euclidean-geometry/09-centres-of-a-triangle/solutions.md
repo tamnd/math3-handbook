@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S16-euclidean-geometry/09-centres-of-a-triangle/solutions.md
-source_hash: "cfd9837c"
+source_hash: "28b582d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:ctr-incentre
 1. $s = 15$ cm, nên $r = 30 / 15 = 2$ cm.
-2. Để dùng @thm:iso-angle-bisector (b) tại $A$, chân các đường vuông góc trên các đường thẳng $AB$ và $AC$ phải nằm trên các cạnh của góc. Với một góc nhỏ hơn $90^\circ$, điều này đúng theo @exr:iso-feet-on-arms. Với một góc tù, điều này có thể sai (@rem:iso-feet).
+2. Để dùng @thm:iso-angle-bisector (b) tại $A$, chân các đường vuông góc trên các đường thẳng $AB$ và $AC$ phải nằm trên các cạnh của góc. Với một góc nhỏ hơn $90^\circ$, điều này đúng theo @exr:iso-feet-on-arms. Với một góc tù, chân đường vuông góc kẻ từ một điểm nằm trong góc có thể rơi ra ngoài hai cạnh, và ta cần thêm một lập luận (@rem:iso-feet).
 3. $\angle BIC = 90^\circ + 40^\circ = 130^\circ$.
 4. Đường tròn ngoại tiếp đi qua các đỉnh. Đường tròn nội tiếp tiếp xúc với các cạnh.
 :::
@@ -131,7 +131,7 @@ Theo @ex:ctr-isosceles-centres, bốn tâm nằm trên đường thẳng $AD$, t
 :::
 
 ::: solution exr:ctr-student-gap
-Phần (b) cần chân các đường vuông góc kẻ từ $I$ đến các đường thẳng $AB$ và $AC$ nằm trên các tia $AB$ và $AC$ và khác $A$. Với một góc tù, điều này có thể sai. @rem:iso-feet mô tả một điểm nằm trong góc, gần một cạnh của góc, mà chân đường vuông góc kẻ đến đường thẳng kia rơi vào tia đối; điểm đó cách đều hai đường thẳng nhưng không nằm trên đường phân giác. Bài viết đặt tên các đỉnh sao cho $\angle A$ là góc nhọn, và chỉ dùng phần (b) tại đỉnh đó. Tại hai đỉnh còn lại, bài viết dùng phần (a), là phần không có điều kiện như vậy.
+Phần (b) cần chân các đường vuông góc kẻ từ $I$ đến các đường thẳng $AB$ và $AC$ nằm trên các tia $AB$ và $AC$ và khác $A$. Với một góc tù, một điểm nằm trong góc có thể không thỏa mãn điều này: khi điểm ở gần một cạnh của góc, chân đường vuông góc kẻ đến đường thẳng kia rơi vào tia đối. Với góc $120^\circ$, điều này xảy ra khi góc giữa tia đi tới điểm đó và một cạnh lớn hơn $90^\circ$. Khi đó chứng minh của phần (b) không dùng được. Kết luận của bạn học sinh vẫn đúng, vì @rem:iso-feet cho thấy một điểm như vậy không cách đều hai đường thẳng. Nhưng bạn ấy phải nêu lập luận này. Bài viết đặt tên các đỉnh sao cho $\angle A$ là góc nhọn, và chỉ dùng phần (b) tại đỉnh đó. Tại hai đỉnh còn lại, bài viết dùng phần (a), là phần không có điều kiện như vậy.
 :::
 
 ::: solution exr:ctr-circumcentre-position

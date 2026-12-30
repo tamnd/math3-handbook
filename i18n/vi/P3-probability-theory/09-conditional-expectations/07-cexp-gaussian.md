@@ -1,7 +1,7 @@
 ---
 title: Lấy điều kiện cho vectơ Gauss và bộ lọc Kalman
 source: content/P3-probability-theory/09-conditional-expectations/07-cexp-gaussian.md
-source_hash: "a8941c57"
+source_hash: "b5554a5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,6 +47,9 @@ $$ \mathbb{P}(X \in B, Y \in A) = \int_A \mathbb{P}\big(W + h(y) \in B\big) \, \
 Phân phối của $W + h(y)$ là $N(h(y), v)$, nên đây chính là @eq:cexp-regular.
 :::
 
+::: lean prop:cexp-gaussian
+:::
+
 Với $m = 1$ và các biến chuẩn tắc có hệ số tương quan $\rho$, ta được $a = \rho$ và $v = 1 - \rho^2$. Với $\rho = 0.8$, đây là đường thẳng của bảng và phương sai $0.36$ của @fig:cexp-gaussian. Phương sai có điều kiện $v$ không phụ thuộc vào $y$, và nó nhỏ hơn $\operatorname{Var} X$ trừ khi $c = 0$. Một phép đo Gauss luôn có ích, và có ích cùng một mức dù kết quả đo là gì.
 
 Phần 1 cho thấy nhiều hơn thế. Vì $\mathbb{E}[X \mid Y]$ là afin theo $Y$, phép chiếu của @thm:cexp-l2-projection lên toàn bộ $L^2(\sigma(Y))$ trùng với phép chiếu lên không gian $m + 1$ chiều sinh bởi $1, Y_1, \ldots, Y_m$. Với các vectơ Gauss, dự đoán tốt nhất chính là dự đoán afin tốt nhất, và đại số tuyến tính tính được nó.
@@ -57,7 +60,7 @@ Một đại lượng ẩn chuyển động ngẫu nhiên, và ở mỗi bước
 $$ X_k = X_{k-1} + W_k , \qquad Y_k = X_k + V_k , \qquad k = 1, 2, \ldots $$
 Ở đây $X_0 \sim N(m_0, p_0)$, $W_k \sim N(0, q)$ và $V_k \sim N(0, r)$, với $q, r > 0$, tất cả đều độc lập. Đặt $\mathcal{Y}_k = \sigma(Y_1, \ldots, Y_k)$, với $\mathcal{Y}_0 = \{\emptyset, \Omega\}$. Mọi họ hữu hạn các $X_j$ và $Y_j$ là một ảnh afin của các biến chuẩn độc lập, nên nó là một vectơ Gauss. Mục tiêu là phân phối có điều kiện của $X_k$ theo $\mathcal{Y}_k$. Theo @prop:cexp-gaussian, phân phối đó là $N(m_k, p_k)$ với $m_k = \mathbb{E}[X_k \mid \mathcal{Y}_k]$ và một số $p_k$ nào đó.
 
-::: proposition prop:cexp-kalman (Công thức truy hồi Kalman)
+::: proposition prop:cexp-kalman (Công thức truy hồi Kalman) {lean="none: thư viện này chưa định nghĩa mô hình bước ngẫu nhiên ẩn với các nhiễu Gauss độc lập, nên chưa suy ra phép truy hồi từ phép lấy điều kiện của một vectơ Gauss"}
 Đặt $p_k^- = p_{k-1} + q$ và $g_k = p_k^-/(p_k^- + r)$. Khi đó
 $$ m_k = m_{k-1} + g_k (Y_k - m_{k-1}) , \qquad p_k = (1 - g_k) \, p_k^- . $$ {#eq:cexp-kalman}
 :::
@@ -74,7 +77,7 @@ Vì $Y_k = I + m_{k-1}$ và $m_{k-1}$ là một hàm afin của $Y_1, \ldots, Y_
 
 Mỗi bước gồm hai nửa. Bước dự đoán cộng thêm phương sai $q$ của bước di chuyển. Bước cập nhật dời ước lượng về phía số đo theo tỉ lệ $g_k$, gọi là hệ số Kalman, lớn khi dự đoán không chắc chắn và số đo chính xác. Đây là cảm biến của P1, Mục 8.5, được áp dụng một lần ở mỗi bước. @alg:cexp-kalman chạy công thức truy hồi.
 
-::: algorithm alg:cexp-kalman (Bộ lọc Kalman một chiều)
+::: algorithm alg:cexp-kalman (Bộ lọc Kalman một chiều) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/condexp/condexp.go region=kalman
 // Kalman runs the Kalman filter for the hidden walk X_k = X_{k-1} + W_k and
 // the observations Y_k = X_k + V_k, with W_k ~ N(0, q), V_k ~ N(0, r) and

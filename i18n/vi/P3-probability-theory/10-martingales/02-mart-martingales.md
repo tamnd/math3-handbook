@@ -1,7 +1,7 @@
 ---
 title: Martingale
 source: content/P3-probability-theory/10-martingales/02-mart-martingales.md
-source_hash: "05a01b6d"
+source_hash: "a3f682ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,6 +10,9 @@ Một trò chơi công bằng cần một bản ghi những gì người chơi b
 
 ::: definition def:mart-filtration (Bộ lọc)
 Một **bộ lọc** là một dãy $(\mathcal{F}_n)_{n \ge 0}$ các σ-đại số với $\mathcal{F}_0 \subseteq \mathcal{F}_1 \subseteq \cdots \subseteq \mathcal{F}$, và $\mathcal{F}_\infty = \sigma\big(\bigcup_n \mathcal{F}_n\big)$. Một quá trình $(X_n)_{n \ge 0}$ là **thích nghi** khi $X_n$ là $\mathcal{F}_n$-đo được với mỗi $n$. Bộ lọc tự nhiên của $(X_n)$ là $\mathcal{F}_n^X = \sigma(X_0, \ldots, X_n)$.
+:::
+
+::: lean def:mart-filtration
 :::
 
 $\mathcal{F}_n$ chứa các biến cố đã biết tại thời điểm $n$, và không có gì bị quên đi. @fig:mart-filtration cho thấy bộ lọc tự nhiên của ba lần tung một đồng xu.
@@ -22,6 +25,9 @@ Bộ lọc tự nhiên của ba lần tung một đồng xu. (a) Cây các lần
 Cho $(X_n)$ thích nghi với $(\mathcal{F}_n)$, với $\mathbb{E}\lvert X_n \rvert < \infty$ với mỗi $n$. Khi đó $(X_n)$ là một **martingale** nếu
 $$ \mathbb{E}[X_{n+1} \mid \mathcal{F}_n] = X_n \qquad \text{với mỗi } n \ge 0 , $$ {#eq:mart-property}
 là một **martingale dưới** nếu $\mathbb{E}[X_{n+1} \mid \mathcal{F}_n] \ge X_n$ với mỗi $n$, và là một **martingale trên** nếu $\mathbb{E}[X_{n+1} \mid \mathcal{F}_n] \le X_n$ với mỗi $n$, hầu chắc chắn.
+:::
+
+::: lean def:mart-martingale
 :::
 
 $(X_n)$ là một martingale trên khi và chỉ khi $(-X_n)$ là một martingale dưới. Khi ta không nêu bộ lọc, ta hiểu đó là bộ lọc tự nhiên. Trên cây của @fig:mart-filtration, một martingale là một cách gán nhãn cho các nút sao cho mỗi nhãn là trung bình của các nhãn của hai nút con của nó.
@@ -51,6 +57,9 @@ Các quá trình này đều thích nghi. Vì $\xi_{n+1}$ độc lập với $\m
 4. $\mathbb{E}\lvert M_n \rvert \le \mathbb{E}\lvert Y \rvert$ theo @thm:cexp-properties, và quy tắc tháp cho $\mathbb{E}[M_{n+1} \mid \mathcal{G}_n] = \mathbb{E}[Y \mid \mathcal{G}_n] = M_n$.
 :::
 
+::: lean prop:mart-examples
+:::
+
 Với bước ngẫu nhiên công bằng, $S_n$ và $S_n^2 - n$ là các martingale. Nếu các $\xi_k$ độc lập cùng phân phối với $\varphi(\theta) = \mathbb{E}[e^{\theta \xi_1}] < \infty$, thì phần 3 với các nhân tử $e^{\theta \xi_k} / \varphi(\theta)$ cho thấy $e^{\theta S_n} / \varphi(\theta)^n$ là một martingale. Các giá trị trung bình trên các khoảng nhị phân trong ví dụ mở đầu của Chương 9 là một martingale thuộc phần 4.
 
 ::: example ex:mart-polya (Bình Pólya)
@@ -65,6 +74,9 @@ Cho $\varphi \colon \mathbb{R} \to \mathbb{R}$ lồi, và cho $(X_n)$ thích ngh
 
 ::: proof
 $\varphi$ liên tục, nên $\varphi(X_n)$ thích nghi. Theo @thm:cexp-conditional-jensen, $\mathbb{E}[\varphi(X_{n+1}) \mid \mathcal{F}_n] \ge \varphi\big(\mathbb{E}[X_{n+1} \mid \mathcal{F}_n]\big)$, và vế phải bằng $\varphi(X_n)$ với một martingale, và ít nhất bằng $\varphi(X_n)$ trong trường hợp thứ hai.
+:::
+
+::: lean prop:mart-convex
 :::
 
 ::: check chk:mart-martingales

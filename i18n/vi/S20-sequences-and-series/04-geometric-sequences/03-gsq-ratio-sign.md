@@ -1,7 +1,7 @@
 ---
 title: "Công bội cho ta biết điều gì"
 source: content/S20-sequences-and-series/04-geometric-sequences/03-gsq-ratio-sign.md
-source_hash: "433c8340"
+source_hash: "8a664aed"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Quả bóng mở đầu có bao giờ dừng lại không? Trong mô hình, các
 S18 đã chứng minh rằng sự tăng theo một thừa số vượt mọi quy tắc bậc nhất (@prop:dbl-wins). Nói theo ngôn ngữ dãy số: nếu $a_n$ là cấp số nhân với $a_1 > 0$ và $r > 1$, và $b_n$ là một cấp số cộng bất kỳ, thì $a_n > b_n$ với mọi $n$ từ một $N$ nào đó trở đi.
 
 ::: example ex:gsq-race (Một cuộc đua)
-Sara tiết kiệm 1000 mỗi năm. Tom bắt đầu với 1 và nhân đôi tiền tiết kiệm mỗi năm. Sau $n$ năm, Sara có $1000n$ và Tom có $2^{n-1}$. Ai có nhiều hơn sau 10 năm, và sau 15 năm?
+Sara tiết kiệm 1000 mỗi năm. Tom có 1 sau năm đầu tiên, rồi mỗi năm nhân đôi tiền tiết kiệm. Sau $n$ năm, Sara có $1000n$ và Tom có $2^{n-1}$. Ai có nhiều hơn sau 10 năm, và sau 15 năm?
 
 Sau 10 năm, Sara có $10\,000$ và Tom có $2^9 = 512$. Sau 15 năm, Sara có $15\,000$ và Tom có $2^{14} = 16\,384$. Tom vượt Sara vào năm thứ 15. Kiểm tra: vào năm thứ 14, Sara có $14\,000$ và Tom chỉ có $2^{13} = 8192$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "So sánh các lời mời: lãi suất thực tế"
 source: content/S18-exponentials-and-logarithms/05-compound-interest/03-cmpd-effective.md
-source_hash: "5ad1abf7"
+source_hash: "0a6fe876"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Ngân hàng A: $i = 1.005^{12} - 1 \approx 0.06168$, tức 6,168 %. Ngân hàng 
 Ba lời mời của @ex:cmpd-three-banks. Mỗi cặp cột cho thấy lãi suất danh nghĩa (màu nhạt) và lãi suất thực tế hằng năm (màu đậm), tính theo phần trăm. Trục đứng bắt đầu từ 5,9 % để thấy rõ những chênh lệch nhỏ.
 :::
 
-Các chênh lệch trông có vẻ nhỏ: với 1000 trong một năm, ngân hàng C trả nhiều hơn ngân hàng B khoảng 0,89. Với những khoản tiền lớn hơn và qua nhiều năm, chúng lớn lên. Với 50 000 trong 20 năm, số tiền là $50\,000 \cdot 1.06189^{20} \approx 166\,162$ ở ngân hàng C và $50\,000 \cdot 1.061^{20} \approx 163\,410$ ở ngân hàng B.
+Các chênh lệch trông có vẻ nhỏ: với 1000 trong một năm, ngân hàng C trả nhiều hơn ngân hàng B khoảng 0,89. Với những khoản tiền lớn hơn và qua nhiều năm, chúng lớn lên. Với 50 000 trong 20 năm, số tiền là $50\,000 \cdot \left(1 + \frac{0.0605}{4}\right)^{80} \approx 166\,162$ ở ngân hàng C và $50\,000 \cdot 1.061^{20} \approx 163\,410$ ở ngân hàng B.
 
 ## Khoản vay và thẻ
 

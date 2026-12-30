@@ -1,9 +1,9 @@
 title: "Các phương pháp khả tổng"
-budget: 45
+budget: 46
 concepts: [summability-method, regular-summability-method, silverman-toeplitz-theorem, cesaro-mean-of-order, borel-sum, euler-sum, lambert-summability, norlund-mean, smooth-cutoff-sum]
 figures: [n23-smby-grandi, n23-smby-matrix, n23-smby-orders, n23-smby-abel, n23-smby-regions, n23-smby-euler, n23-smby-cutoffs, n23-smby-map, n23-smby-parabola]
 sources: [hardy1949, korevaar2004, knopp1990, borel1899, toeplitz1911, holder1882a, cesaro1890, mazurorlicz1954, silverman1913, steinhaus1911, woronoi1932, mathlib2026]
 source: content/N23-special-functions-asymptotics-approximation/03-summability/chapter.yaml
-source_hash: "a93b795a"
+source_hash: "baa8d96f"
 translator: agent
 reviewed_by: ""

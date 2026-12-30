@@ -569,7 +569,7 @@ level: graduate
 prereqs: [G2, A7]
 pages: 400
 msc: [51A, 51E, 20E]
-status: planned
+status: writing
 ```
 
 **Why read it.** Which axioms on points and lines force a projective plane to come from a field? This volume answers that question, then goes on to finite planes and to buildings, the geometries that Tits made for every group of Lie type. You will see a theorem of algebra, the fundamental theorem of projective geometry, come out of axioms about incidence and nothing else.
@@ -621,7 +621,7 @@ level: graduate
 prereqs: [G5]
 pages: 350
 msc: [54F, 54D]
-status: planned
+status: writing
 ```
 
 **Why read it.** Peano's curve fills a square, so what does dimension mean? This volume gives three answers, shows that they agree for separable metric spaces, and proves that R^n has dimension n. Then it opens the strange compact spaces that topology has found: the pseudo-arc, the Hilbert cube and the spaces built from them.

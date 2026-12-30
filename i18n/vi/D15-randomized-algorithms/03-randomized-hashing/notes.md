@@ -30,7 +30,7 @@ Bloom đề xuất bộ lọc của ông năm 1970 [@bloom1970]. Theo bài tổn
 
 ## Đi tiếp từ đây
 
-Chương 4 ánh xạ cả một đối tượng tới một số ngắn. Chương 6 lấy các dấu ngẫu nhiên từ một họ độc lập 4-bộ, như @prop:hash-polynomial cho ta, và nó dựng bản phác Count-Min với các hàm độc lập từng đôi. Chương 7 dùng phép băm nhạy địa phương, trong đó các điểm gần nhau phải xung đột thường xuyên. C9 có các hàm băm của mật mã học, những hàm phải khó tính ngược.
+Chương 4 ánh xạ cả một đối tượng tới một số ngắn. Chương 6 lấy các dấu ngẫu nhiên từ một họ độc lập 4-bộ, như @prop:hash-polynomial cho ta, và nó dựng bản phác thảo Count-Min với các hàm độc lập từng đôi. Chương 7 dùng phép băm nhạy địa phương, trong đó các điểm gần nhau phải xung đột thường xuyên. C9 có các hàm băm của mật mã học, những hàm phải khó tính ngược.
 
 ## Sách khác
 

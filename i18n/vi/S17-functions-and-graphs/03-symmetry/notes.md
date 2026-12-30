@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S17-functions-and-graphs/03-symmetry/notes.md
-source_hash: "c69fa7c3"
+source_hash: "bd1721f7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các tên gọi đến từ các lũy thừa: $x^n$ là chẵn khi $n$ chẵn v�
 
 ## Kiến thức này dẫn tới đâu
 
-Trong S19, hàm côsin là một hàm số chẵn và hàm sin là một hàm số lẻ. Nhiều đẳng thức lượng giác đến từ hai sự thật này. Trong S18, phần chẵn và phần lẻ của một hàm số mũ là những hàm số mới có vai trò riêng. Trong N1, diện tích dưới đồ thị của một hàm số lẻ từ $-a$ tới $a$ bằng 0.
+Trong S19, hàm côsin là một hàm số chẵn và hàm sin là một hàm số lẻ. Nhiều đẳng thức lượng giác đến từ hai sự thật này. Trong S18, phần chẵn và phần lẻ của một hàm số mũ là những hàm số mới có vai trò riêng. Trong N1, tích phân của một hàm số lẻ từ $-a$ tới $a$ bằng 0. Tích phân tính phần diện tích nằm dưới trục $x$ là âm, và hai nửa triệt tiêu nhau.
 
 Phép đổi biến $x = t - \frac p3$, làm mất hạng tử bình phương của một đa thức bậc ba, cũng là bước đầu tiên của cách giải cổ điển phương trình bậc ba. Phép đối xứng qua một đường thẳng đứng trở lại trong Chương 4 với các đồ thị của $|x - a|$.
 

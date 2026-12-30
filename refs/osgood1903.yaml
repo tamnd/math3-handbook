@@ -1,0 +1,12 @@
+key: osgood1903
+type: article
+authors: [William F. Osgood]
+title: "A Jordan curve of positive area"
+journal: Transactions of the American Mathematical Society
+volume: 4
+number: 1
+year: 1903
+pages: 107-112
+doi: 10.1090/S0002-9947-1903-1500628-5
+open: true
+note: Builds a simple closed curve in the plane whose outer content is positive, so that no finite set of squares of small total area covers it.

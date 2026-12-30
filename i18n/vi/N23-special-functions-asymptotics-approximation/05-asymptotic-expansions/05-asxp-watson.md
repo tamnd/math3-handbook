@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Watson"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/05-asxp-watson.md
-source_hash: "cc4199a5"
+source_hash: "a3ba684c"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,12 +18,15 @@ Nếu $f$ là một lũy thừa của $t$ thì ta biết tích phân. Với $\la
 $$ \int_0^\infty e^{-zt} \, t^{\lambda - 1} \, dt = \Gamma(\lambda) \, z^{-\lambda} . $$ {#eq:asxp-laplace-power}
 Với $z > 0$, phép thế $u = zt$ cho tích phân Euler. Cả hai vế đều chỉnh hình với $\operatorname{Re} z > 0$ (@lem:gmfn-parameter), nên theo @thm:cif-identity chúng trùng nhau trên miền này. Nếu $f$ có khai triển theo các lũy thừa của $t$ ở gần 0, ta có thể dùng công thức này cho từng số hạng.
 
-::: theorem thm:asxp-watson (Bổ đề Watson) {lean="none: Mathlib có tích phân gamma nhưng không có khai triển nào cho tích phân Laplace"}
+::: theorem thm:asxp-watson (Bổ đề Watson)
 Cho $f \colon (0, \infty) \to \mathbb{C}$ khả tích địa phương, với $\int_0^\infty |f(t)| \, e^{-ct} \, dt < \infty$ đối với một $c \ge 0$ nào đó. Giả sử
 $$ f(t) \sim \sum_{n=0}^{\infty} a_n t^{\lambda_n - 1} \qquad (t \to 0+) , $$ {#eq:asxp-watson-hypothesis}
 trong đó $0 < \lambda_0 < \lambda_1 < \cdots$ và $\lambda_n \to \infty$. Khi đó với mỗi $\delta \in (0, \frac\pi2)$
 $$ \int_0^\infty e^{-zt} f(t) \, dt \sim \sum_{n=0}^{\infty} a_n \Gamma(\lambda_n) \, z^{-\lambda_n} \qquad (z \to \infty) , $$ {#eq:asxp-watson}
 đều với $|\operatorname{Arg} z| \le \frac\pi2 - \delta$.
+:::
+
+::: lean thm:asxp-watson
 :::
 
 Đây là **bổ đề Watson**. Chứng minh có hai bước. Ở gần 0, sai số của khai triển @eq:asxp-watson-hypothesis không vượt quá một hằng số nhân với một lũy thừa của $t$, và tích phân của nó chính là sai số mà ta muốn có. Ở xa 0, thừa số $e^{-zt}$ nhỏ cỡ hàm mũ.
@@ -48,7 +51,7 @@ Một số hạng $a t^\mu$ của $f$ ứng với $\lambda = \mu + 1$. Vậy $\s
 
 ## Một cận cho sai số
 
-::: proposition prop:asxp-watson-bound (Một cận sai số cho bổ đề Watson) {lean="none: Mathlib có tích phân gamma nhưng không có khai triển nào cho tích phân Laplace"}
+::: proposition prop:asxp-watson-bound (Một cận sai số cho bổ đề Watson)
 Cho $f$, $c$, $a_n$ và $\lambda_n$ như trong @thm:asxp-watson, cho $N \ge 0$, và giả sử có một hằng số $K$ sao cho
 $$ \Big| f(t) - \sum_{n=0}^{N-1} a_n t^{\lambda_n - 1} \Big| \le K \, t^{\lambda_N - 1} e^{ct} \qquad \text{với mọi } t > 0 . $$
 Khi đó với $\operatorname{Re} z > c$
@@ -57,6 +60,9 @@ $$ \Big| \int_0^\infty e^{-zt} f(t) \, dt - \sum_{n=0}^{N-1} a_n \Gamma(\lambda_
 
 ::: proof
 Như trong chứng minh trước, vế trái là môđun của $\int_0^\infty e^{-zt} r_N(t) \, dt$. Môđun này không vượt quá $\int_0^\infty e^{-(\operatorname{Re} z - c) t} K t^{\lambda_N - 1} \, dt$, và @eq:asxp-laplace-power cho giá trị của tích phân này.
+:::
+
+::: lean prop:asxp-watson-bound
 :::
 
 ::: example ex:asxp-watson (Một căn bậc hai)

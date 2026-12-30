@@ -1,0 +1,12 @@
+key: pearlreed1920
+type: article
+authors: [Raymond Pearl, Lowell J. Reed]
+title: "On the Rate of Growth of the Population of the United States since 1790 and Its Mathematical Representation"
+journal: Proceedings of the National Academy of Sciences
+volume: 6
+number: 6
+year: 1920
+pages: 275-288
+doi: 10.1073/pnas.6.6.275
+open: true
+note: Fits the curve y = b/(e^{-ax} + c) to the census counts of the United States from 1790 to 1910 by making it pass through the counts of 1790, 1850 and 1910. The upper limit is about 197,274,000 (page 285) and the point of inflection falls about April 1, 1914 (page 284).

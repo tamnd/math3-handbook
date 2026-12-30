@@ -1,0 +1,12 @@
+key: matthews1988
+type: article
+authors: [Peter Matthews]
+title: Covering problems for Markov chains
+journal: The Annals of Probability
+volume: 16
+number: 3
+year: 1988
+pages: 1215-1228
+doi: 10.1214/aop/1176991686
+open: true
+note: Bounds on the cover time of a Markov chain by the largest and the smallest mean hitting time, times the harmonic number of the number of states.

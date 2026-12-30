@@ -1,7 +1,7 @@
 ---
 title: "Mã hóa cho hai bên gửi"
 source: content/P5-information-theory/12-multiuser-channels/03-mbch-mac-coding.md
-source_hash: "86859037"
+source_hash: "c5f02bdc"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Với một bên gửi, ta có thể bỏ đi nửa xấu của các thông đi�
 
 ::: check chk:mbch-mac-coding
 1. Chứng minh dùng ở đâu việc $X_1^n$ và $X_2^n$ được lấy độc lập với nhau?
-2. Với kênh cộng và các bit cân đối, số mũ nào trong ba số mũ bằng 0 tại điểm $(1, \frac12)$?
+2. Với kênh cộng và các bit cân đối, những số mũ nào trong ba số mũ bằng 0 tại điểm $(1, \frac12)$?
 3. Hai bên gửi chia sẻ thời gian với $\lambda = \frac13$ và $n = 100$. Mỗi mã được bao nhiêu vị trí, và còn lại bao nhiêu vị trí?
 4. Trong bổ đề, cho $X = Y$ và cho $U$ là hằng số. Cận nói gì?
 :::

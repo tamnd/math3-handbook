@@ -9,7 +9,7 @@ The transform of $e^{-x}$ is $\Gamma(s)$ for $\operatorname{Re} s > 0$, but $\Ga
 We need one integral. For $\operatorname{Re} s > -\lambda$ and an integer $k \ge 0$ the substitution $x = e^{-u}$ gives
 $$ \int_0^1 x^\lambda (\ln x)^k \, x^{s-1} \, dx = (-1)^k \int_0^\infty u^k e^{-(s + \lambda) u} \, du = \frac{(-1)^k \, k!}{(s + \lambda)^{k+1}} . $$ {#eq:melh-term-integral}
 
-::: theorem thm:melh-direct (Poles from an expansion at 0) {lean="none: Mathlib has no continuation of mellin from an expansion at 0"}
+::: theorem thm:melh-direct (Poles from an expansion at 0)
 Let $f$ be locally integrable on $(0, \infty)$, and let $a < b$ be real with $f(x) = O(x^{-a})$ as $x \to 0+$ and $f(x) = O(x^{-b})$ as $x \to \infty$. Let $M > -a$ be real, and suppose that
 $$ f(x) = \sum_{j=1}^{J} c_j \, x^{\lambda_j} (\ln x)^{k_j} + O(x^M) \qquad (x \to 0+) $$ {#eq:melh-expansion}
 with complex numbers $c_j \ne 0$, real numbers $\lambda_j < M$, integers $k_j \ge 0$, and pairs $(\lambda_j, k_j)$ that are all different. Then $f^*$ has a meromorphic continuation to the strip $-M < \operatorname{Re} s < b$, and the difference
@@ -23,6 +23,9 @@ Let $S(x)$ be the sum in @eq:melh-expansion. First we show $\lambda_j \ge -a$ fo
 Now let $a < \operatorname{Re} s < b$. Then
 $$ f^*(s) = \int_0^1 \big( f(x) - S(x) \big) x^{s-1} \, dx + \int_0^1 S(x) \, x^{s-1} \, dx + \int_1^\infty f(x) \, x^{s-1} \, dx . $$
 The first integral is the Mellin transform of a locally integrable function that is $O(x^M)$ at 0 and 0 for $x > 1$. By @prop:melh-strip it is holomorphic for $\operatorname{Re} s > -M$. In the same way the third integral is holomorphic for $\operatorname{Re} s < b$. The second is the sum in @eq:melh-singular-parts, by @eq:melh-term-integral, because $\operatorname{Re} s > a \ge -\lambda_j$. So the right side is meromorphic for $-M < \operatorname{Re} s < b$, and it is the continuation.
+:::
+
+::: lean thm:melh-direct
 :::
 
 If $f$ has an expansion of this kind for each $M$, then $f^*$ is meromorphic for $\operatorname{Re} s < b$. The next line is the dictionary:

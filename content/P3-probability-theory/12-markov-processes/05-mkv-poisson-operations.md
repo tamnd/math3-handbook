@@ -4,7 +4,7 @@ title: Thinning, superposition and the inspection paradox
 
 Customers arrive at the rate $\lambda = 5$, and each one buys with the probability $0.3$, by an independent coin. Do the buyers form a Poisson process, and do they tell us anything about the others? The Go function `ThinStats` runs this $10^5$ times on $[0, 1]$ with seed $5$. The buyers have the mean count $1.4980$ and the variance $1.4991$, and the others $3.5013$ and $3.5089$. The two counts have the covariance $-0.0081$. So both counts look Poisson, with the means $1.5$ and $3.5$, and the two look independent, although they come from one stream.
 
-::: theorem thm:mkv-thinning (Thinning)
+::: theorem thm:mkv-thinning (Thinning) {lean="none: the proof needs the law of the increments of the Poisson process, which this library has not proved yet"}
 Let $(N_t)$ be a Poisson process of rate $\lambda$ with the arrival times $T_1 < T_2 < \cdots$, and let $\xi_1, \xi_2, \ldots$ be independent coins with $\mathbb{P}(\xi_n = 1) = p$, independent of $(N_t)$. Let $N^1_t$ count the $n$ with $T_n \le t$ and $\xi_n = 1$, and let $N^2_t = N_t - N^1_t$. Then $N^1$ and $N^2$ are independent Poisson processes of the rates $p \lambda$ and $(1 - p) \lambda$.
 :::
 
@@ -16,7 +16,7 @@ since $e^{-\lambda \Delta_j} = e^{-p \lambda \Delta_j} e^{-q \lambda \Delta_j}$.
 
 This is **thinning**. With $m$ colours of the probabilities $p_1, \ldots, p_m$ in place of a coin, the same computation gives $m$ independent Poisson processes of the rates $p_i \lambda$. This is the colouring theorem [@kingman1993, Chapter 5]. The converse operation merges processes.
 
-::: proposition prop:mkv-superposition (Superposition)
+::: proposition prop:mkv-superposition (Superposition) {lean="none: the proof needs the joint law of the increments of the two processes, which this library has not proved yet"}
 Let $N^1$ and $N^2$ be independent Poisson processes of the rates $\lambda_1$ and $\lambda_2$. Then $N = N^1 + N^2$ is a Poisson process of rate $\lambda_1 + \lambda_2$. Its first arrival comes from $N^1$ with the probability $\lambda_1 / (\lambda_1 + \lambda_2)$.
 :::
 
@@ -36,7 +36,7 @@ Thinning and superposition on $[0, 4]$, from numpy seed $5$. (a) The arrivals of
 
 Buses come as a Poisson process of rate $1$, so the mean gap between buses is $1$. You arrive at the time $t = 10$. What is the mean length of the gap that you fall into? The Go function `Inspection` runs $10^5$ processes with seed $6$. The mean first gap is $1.0004$, but the mean gap that covers the time $10$ is $2.0028$. A long gap is more likely to cover a fixed time than a short one, so the gap you see is biased toward long ones.
 
-::: proposition prop:mkv-inspection (The inspection paradox)
+::: proposition prop:mkv-inspection (The inspection paradox) {lean="none: the proof needs the joint law of the arrival times around a fixed time, which this library has not proved yet"}
 Let $(N_t)$ be a Poisson process of rate $\lambda$, fix $t > 0$, and let $L_t = T_{N_t + 1} - T_{N_t}$ be the length of the gap that covers $t$. Then $L_t = A_t + R_t$, with $A_t = t - T_{N_t}$ and $R_t = T_{N_t + 1} - t$, and
 
 1. $R_t \sim \operatorname{Exp}(\lambda)$ is independent of $A_t$, and $A_t$ has the law of $\min(E, t)$ for $E \sim \operatorname{Exp}(\lambda)$;

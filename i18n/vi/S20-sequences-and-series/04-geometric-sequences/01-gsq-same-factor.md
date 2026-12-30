@@ -1,7 +1,7 @@
 ---
 title: "Các dãy số có cùng một thừa số"
 source: content/S20-sequences-and-series/04-geometric-sequences/01-gsq-same-factor.md
-source_hash: "ec78802d"
+source_hash: "8df43ffd"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ và $\frac{c \, a_{n+1}}{c \, a_n} = r$. Theo @prop:gsq-ratio-test, ba dãy số
 
 Tổng của hai cấp số nhân thường không phải là cấp số nhân. Các dãy số $1, 2, 4, 8, \dots$ và $1, 3, 9, 27, \dots$ cộng lại thành $2, 5, 13, 35, \dots$, với các tỉ số $\frac52$ và $\frac{13}{5}$, khác nhau.
 
-Dãy hằng $7, 7, 7, \dots$ vừa là cấp số cộng với công sai 0 vừa là cấp số nhân với công bội 1. Không có ví dụ nào khác.
+Dãy hằng $7, 7, 7, \dots$ vừa là cấp số cộng với công sai 0 vừa là cấp số nhân với công bội 1. Tương tự, mọi dãy hằng trừ dãy $0, 0, 0, \dots$ đều là cả hai. Không có ví dụ nào khác.
 
 ::: proposition prop:gsq-both (Vừa là cấp số cộng vừa là cấp số nhân)
 Một dãy số vừa là cấp số cộng vừa là cấp số nhân thì là dãy hằng.

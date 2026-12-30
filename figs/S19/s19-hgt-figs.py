@@ -138,7 +138,7 @@ def bearing_panel(cv, b, r=1.5):
     cv.segment((0, -r), (0, 0), color="muted", dash="dashed")
 
 
-@figure("s19-hgt-bearing", size=(FULL, 2.4), panels=2, alt="Two panels. In each, an arrow points north from A. In the first, the ray to B is turned 60 degrees clockwise from north, so the bearing of B is 060 degrees. In the second, the ray to B is turned 300 degrees clockwise from north, so it points to the north west, and the bearing is 300 degrees.")
+@figure("s19-hgt-bearing", size=(FULL, 2.4), panels=2, alt="Two panels. In each, an arrow points north from A. In the first, the ray to B is turned 60 degrees clockwise from north, so the bearing of B is 060 degrees. In the second, the ray to B is turned 300 degrees clockwise from north, so it points between west and north west, and the bearing is 300 degrees.")
 def bearing(p, q):
     bearing_panel(p, 60)
     p.caption = r"the bearing $060^\circ$"

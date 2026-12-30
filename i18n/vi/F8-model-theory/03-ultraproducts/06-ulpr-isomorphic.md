@@ -1,7 +1,7 @@
 ---
 title: "Các siêu lũy thừa đẳng cấu"
 source: content/F8-model-theory/03-ultraproducts/06-ulpr-isomorphic.md
-source_hash: "050da125"
+source_hash: "c583aaec"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Nếu $\mathfrak{M}$ và $\mathfrak{N}$ có các siêu lũy thừa đẳng cấu
 
 ::: theorem thm:ulpr-isomorphic-ch (Các siêu lũy thừa đẳng cấu dưới giả thuyết continuum)
 Giả sử $2^{\aleph_0} = \aleph_1$. Cho $\mathcal{L}$ là một ngôn ngữ đếm được, cho $\mathfrak{M} \equiv \mathfrak{N}$ là các $\mathcal{L}$-cấu trúc có nhiều nhất $2^{\aleph_0}$ phần tử, và cho $U$ là một siêu lọc không chính trên $\mathbb{N}$. Khi đó $\mathfrak{M}^{\mathbb{N}} / U \cong \mathfrak{N}^{\mathbb{N}} / U$.
+:::
+
+::: lean thm:ulpr-isomorphic-ch
 :::
 
 Khi cả hai cấu trúc vô hạn, cả hai siêu lũy thừa có $\aleph_1$ phần tử. Vì thế ta có thể liệt kê các phần tử của cả hai thành các dãy có độ dài $\omega_1$, và xử lý chúng lần lượt. Ở mỗi bước chỉ có một số đếm được các phần tử đã được xử lý, và khi đó @thm:ulpr-countable-saturation tìm được một phần tử tương ứng cho phần tử tiếp theo (@fig:ulpr-back-forth).
