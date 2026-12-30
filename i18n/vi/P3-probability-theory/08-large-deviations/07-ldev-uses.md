@@ -1,7 +1,7 @@
 ---
 title: Biến cố hiếm trong thực tế
 source: content/P3-probability-theory/08-large-deviations/07-ldev-uses.md
-source_hash: "4093e0a2"
+source_hash: "37767ddf"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ Trung bình của $N$ giá trị ghi lại độc lập có độ lệch chuẩn
 
 ::: proof
 Theo phần 2 của @prop:ldev-tilted-mean, $\mathbb{P}_\theta$ có hàm mật độ $1/W$ đối với $\mathbb{P}$. Vậy $\mathbb{E}_\theta[R^2] = \mathbb{E}_\theta[W \cdot W \mathbf{1}_A] = \mathbb{E}[W \mathbf{1}_A]$. Trên $A$, $-\theta S_n \le -\theta n x$, nên $W \le e^{-n(\theta x - \Lambda(\theta))} = e^{-nI(x)}$, vì $\theta$ đạt cận trên đúng trong @eq:ldev-rate khi $\Lambda'(\theta) = x$. Vậy $\mathbb{E}_\theta[R^2] \le e^{-nI(x)} \mathbb{P}(A) = e^{-nI(x)} p$, và $\operatorname{Var}_\theta(R) = \mathbb{E}_\theta[R^2] - p^2$. Khẳng định cuối cùng là phương sai của trung bình các biến độc lập cùng phân phối.
+:::
+
+::: lean prop:ldev-importance
 :::
 
 Với ước lượng thông thường, một giá trị ghi lại là $\mathbf{1}_A$ dưới $\mathbb{P}$, và tỉ số là $(1 - p)/p$. Tỉ số này tăng như $e^{nI(x)}$. Với giá trị ghi lại nghiêng, cận dưới của @eq:ldev-coin-bounds cho $e^{-nI(x)}/p \le n + 1$ với đồng xu khi $nx$ là một số nguyên. Vậy tỉ số tăng không nhanh hơn $n$, chứ không theo cấp mũ. Với $N = 10^4$ và $x = 0.6$, @eq:ldev-importance cho:
@@ -64,6 +67,9 @@ $$ \mathbb{E}[e^{RZ_1}] = \mathbb{E}[e^{RY_1}] \, \mathbb{E}[e^{-RcT_1}] = \math
 theo @eq:ldev-lundberg. Cho $\psi_k(u)$ là xác suất để bước ngẫu nhiên vượt lên trên $u$ trong $k$ bước đầu tiên của nó. Ta chứng minh $\psi_k(u) \le e^{-Ru}$ với mọi $u$ bằng quy nạp theo $k$. Với $k = 0$, $\psi_0 = 0$. Sau bước đầu tiên, bước ngẫu nhiên $Z_2, Z_2 + Z_3, \ldots$ độc lập với $Z_1$ và có cùng phân phối với cả bước ngẫu nhiên ban đầu. Vậy
 $$ \psi_{k+1}(u) = \mathbb{P}(Z_1 > u) + \mathbb{E}\big[ \psi_k(u - Z_1) \mathbf{1}\{Z_1 \le u\} \big] . $$
 Trên $\{Z_1 > u\}$, $1 \le e^{-R(u - Z_1)}$. Trên $\{Z_1 \le u\}$, $\psi_k(u - Z_1) \le e^{-R(u - Z_1)}$ theo giả thiết quy nạp. Vậy $\psi_{k+1}(u) \le \mathbb{E}[e^{-R(u - Z_1)}] = e^{-Ru}$. Các biến cố tăng theo $k$, nên $\psi(u) = \lim_k \psi_k(u) \le e^{-Ru}$ theo tính liên tục của $\mathbb{P}$.
+:::
+
+::: lean prop:ldev-lundberg
 :::
 
 Phương trình @eq:ldev-lundberg nói rằng $\Lambda_Z(R) = 0$, trong đó $\Lambda_Z$ là hàm sinh tích lũy của một bước. Nó lồi với $\Lambda_Z(0) = 0$ và $\Lambda_Z'(0) = \mathbb{E}[Z_1] < 0$, nên nó có nhiều nhất một nghiệm dương. Với các khoản bồi thường $\operatorname{Exp}(1)$, $\mathbb{E}[e^{RY_1}] = 1/(1 - R)$, và phương trình trở thành $\lambda/(1 - R) = c$, tức là $R = 1 - \lambda/c$. Với $c = 1.2$ ta được $R = \frac16$. Với các khoản bồi thường có phân phối mũ, giá trị chính xác là $\psi(u) = \frac{\lambda}{c} e^{-Ru}$ [@feller1971], nên cận chỉ sai lệch một thừa số hằng $\frac{\lambda}{c}$. Hàm Go `Ruined` mô phỏng bước ngẫu nhiên với hạt giống $7$:

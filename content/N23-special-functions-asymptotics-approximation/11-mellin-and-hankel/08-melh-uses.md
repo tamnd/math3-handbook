@@ -6,7 +6,7 @@ title: Discs and layers
 
 Problems with a symmetry around the $z$-axis lead to integrals over $k > 0$ of $e^{-k|z|} J_0(kr)$. Here $r$ is the distance from the axis. The simplest one has a closed form.
 
-::: proposition prop:melh-lipschitz (Lipschitz's integral) {lean="none: Mathlib has no integral for Complex.besselJ"}
+::: proposition prop:melh-lipschitz (Lipschitz's integral)
 Let $\operatorname{Re} a > 0$, and let $b$ be real. With the principal root
 $$ \int_0^\infty e^{-ax} J_0(bx) \, dx = \frac{1}{\sqrt{a^2 + b^2}} , $$ {#eq:melh-lipschitz}
 and the integral converges absolutely.
@@ -14,6 +14,9 @@ and the integral converges absolutely.
 
 ::: proof
 The integral converges absolutely, because $|J_0| \le 1$ (@ex:lopc-bessel). For $b = 0$ both sides are $\frac1a$. Since $J_0$ is even, we can take $b > 0$. With $t = bx$ the integral is $\frac1b (\mathcal{L}J_0)(\frac ab)$. By @eq:lopc-bessel this is $\frac1b \big( \frac{a^2}{b^2} + 1 \big)^{-1/2}$. The factor $b$ is positive, so it can go under the principal root.
+:::
+
+::: lean prop:melh-lipschitz
 :::
 
 For $a = 1$ and $b = 2$ the value is $\frac{1}{\sqrt5} = 0.4472135955$. In the language of @sec:melh-hankel, the function $\frac{e^{-ax}}{x}$ has the Hankel transform $\frac{1}{\sqrt{a^2 + y^2}}$ of order 0.
@@ -30,7 +33,7 @@ Since $-1 < A(k) \le 0$, the integral converges absolutely for $z > 0$, $z \ne h
 
 ## A problem with mixed conditions
 
-::: proposition prop:melh-disc (The integral for a disc) {lean="none: Mathlib has no integral for Complex.besselJ"}
+::: proposition prop:melh-disc (The integral for a disc)
 Let $r \ge 0$. As an improper integral
 $$ \int_0^\infty \frac{\sin x}{x} \, J_0(rx) \, dx = \begin{cases} \dfrac\pi2 , & 0 \le r \le 1 , \\[1ex] \arcsin \dfrac1r , & r > 1 . \end{cases} $$ {#eq:melh-disc}
 For $r > 0$ the integral converges absolutely.
@@ -47,6 +50,9 @@ $$ I_a = \int_0^1 \operatorname{Re} \frac{1}{\sqrt{(a - it)^2 + r^2}} \, dt . $$
 *The limit.* We have $(a - it)^2 + r^2 = r^2 - t^2 + a^2 - 2iat$. Let $a \to 0+$. For $t < r$ the root tends to $\sqrt{r^2 - t^2} > 0$. For $t > r$ it tends to $-i \sqrt{t^2 - r^2}$, and the real part of the inverse tends to 0. Moreover
 $$ \big| (a - it)^2 + r^2 \big| = \big| a - i(t - r) \big| \cdot \big| a - i(t + r) \big| \ge r \, |t - r| , $$
 so the integrand is at most $\big( r |t - r| \big)^{-1/2}$, which is integrable on $(0, 1)$ and does not depend on $a$. By dominated convergence $I_a \to \int_0^{\min(1, r)} \frac{dt}{\sqrt{r^2 - t^2}} = \arcsin \frac{\min(1, r)}{r}$.
+:::
+
+::: lean prop:melh-disc
 :::
 
 @fig:melh-disc shows this function of $r$.

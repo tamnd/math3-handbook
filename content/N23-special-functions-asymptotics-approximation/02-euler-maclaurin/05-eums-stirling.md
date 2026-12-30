@@ -17,7 +17,7 @@ $$ \operatorname{Log} \Gamma(z) = \lim_{n \to \infty} \Big( z \ln n + \ln n! - \
 
 ## The formula and its error
 
-::: theorem thm:eums-stirling (Stirling's formula in the slit plane) {lean="none: Mathlib has Stirling's formula only for factorials"}
+::: theorem thm:eums-stirling (Stirling's formula in the slit plane)
 Let $z \in \mathbb{C} \setminus (-\infty, 0]$, let $\theta = \operatorname{Arg} z \in (-\pi, \pi)$, and let $m \ge 1$. Then
 $$ \operatorname{Log} \Gamma(z) = \Big( z - \frac12 \Big) \operatorname{Log} z - z + \frac12 \ln 2\pi + \sum_{j=1}^{m-1} \frac{B_{2j}}{2j (2j - 1) z^{2j-1}} + R_m(z) , $$ {#eq:eums-stirling}
 with
@@ -44,6 +44,9 @@ The integral of $(z + x)^{-2m}$ over $[0, \infty)$ is $\frac{1}{(2m - 1) z^{2m-1
 $$ |z + x|^2 = r^2 + 2 r x \cos \theta + x^2 = (r + x)^2 - 4 r x \sin^2 \frac\theta2 \ge (r + x)^2 \cos^2 \frac\theta2 , $$ {#eq:eums-sector-inequality}
 because $4 r x \le (r + x)^2$. Here $\cos \frac\theta2 > 0$. The numerator in $R_m$ has a constant sign, so
 $$ |R_m(z)| \le \frac{\sec^{2m}(\theta/2)}{2m} \int_0^\infty \frac{|B_{2m} - \tilde B_{2m}(x)|}{(r + x)^{2m}} \, dx = \sec^{2m} \Big( \frac\theta2 \Big) \, |R_m(r)| \le \sec^{2m} \Big( \frac\theta2 \Big) \, |T_m| . $$
+:::
+
+::: lean thm:eums-stirling
 :::
 
 The series $\sum_{j \ge 1} \frac{B_{2j}}{2j(2j-1) z^{2j-1}}$ is the **Stirling series**. It begins with
@@ -74,7 +77,7 @@ The remainder without any term of the series has a name. **Binet's function** is
 $$ \mu(z) = R_1(z) = \operatorname{Log} \Gamma(z) - \Big( z - \frac12 \Big) \operatorname{Log} z + z - \frac12 \ln 2\pi , \qquad z \in \mathbb{C} \setminus (-\infty, 0] . $$ {#eq:eums-binet-definition}
 It is holomorphic, and $|\mu(z)| \le \frac{\sec^2(\theta/2)}{12 |z|}$. In the right half-plane it is a Laplace transform.
 
-::: proposition prop:eums-binet (Binet's first formula) {lean="none: Mathlib has Stirling's formula only for factorials"}
+::: proposition prop:eums-binet (Binet's first formula)
 For $\operatorname{Re} z > 0$,
 $$ \mu(z) = \int_0^\infty \Big( \frac{1}{e^t - 1} - \frac1t + \frac12 \Big) \frac{e^{-zt}}{t} \, dt . $$ {#eq:eums-binet}
 :::
@@ -87,11 +90,14 @@ $$ G(t) = \frac{1}{1 - e^{-t}} \int_0^1 (u - u^2) \, e^{-ut} \, du = \frac{t (1 
 The factor $\frac t2 G(t)$ is $\frac1t$ times the bracket in @eq:eums-binet.
 :::
 
+::: lean prop:eums-binet
+:::
+
 The bracket divided by $t$ is continuous on $[0, \infty)$ with the value $\frac{B_2}{2} = \frac1{12}$ at 0. Its power series at 0 has the coefficients $\frac{B_{2j}}{(2j)!}$ at $t^{2j-2}$. If we integrate this series term by term against $e^{-zt}$, we get the Stirling series again. But the power series converges only for $|t| < 2\pi$, and the integral goes to infinity. This is the reason why the Stirling series diverges, as the next section shows.
 
 ## Quotients and vertical lines
 
-::: corollary cor:eums-ratio (Quotients of gamma functions) {lean="none: Mathlib has Stirling's formula only for factorials"}
+::: corollary cor:eums-ratio (Quotients of gamma functions)
 Let $a, b \in \mathbb{C}$ and $0 < \delta < \pi$. There are numbers $r_0$ and $K$ that depend only on $a$, $b$ and $\delta$ such that for $|z| \ge r_0$ and $|\operatorname{Arg} z| \le \pi - \delta$
 $$ \frac{\Gamma(z + a)}{\Gamma(z + b)} = z^{a-b} \Big( 1 + \frac{(a - b)(a + b - 1)}{2z} + \rho(z) \Big) , \qquad |\rho(z)| \le \frac{K}{|z|^2} . $$ {#eq:eums-ratio}
 :::
@@ -111,9 +117,12 @@ $$ \operatorname{Log} \Gamma(z + a) - \operatorname{Log} \Gamma(z + b) = (a - b)
 The exponential of this is @eq:eums-ratio, because $e^w = 1 + w + O(|w|^2)$ for bounded $w$.
 :::
 
+::: lean cor:eums-ratio
+:::
+
 For example, $\frac{\Gamma(x + \frac12)}{\Gamma(x)} = \sqrt x \, (1 - \frac{1}{8x} + O(x^{-2}))$ as $x \to \infty$. A factorial grows faster than any power, but a quotient of two gamma functions with a fixed difference of the arguments behaves like a power.
 
-::: corollary cor:eums-vertical (The size on vertical lines) {lean="none: Mathlib has Stirling's formula only for factorials"}
+::: corollary cor:eums-vertical (The size on vertical lines)
 Let $\sigma_1 \le \sigma_2$ be real. There is a constant $K$ that depends only on $\sigma_1$ and $\sigma_2$ such that for $\sigma_1 \le \sigma \le \sigma_2$ and real $t$ with $|t| \ge 1$
 $$ |\Gamma(\sigma + it)| = \sqrt{2\pi} \, |t|^{\sigma - 1/2} \, e^{-\pi |t|/2} \, (1 + \rho) , \qquad |\rho| \le \frac{K}{|t|} . $$ {#eq:eums-vertical}
 :::
@@ -124,6 +133,9 @@ $$ \ln |\Gamma(z)| = \Big( \sigma - \frac12 \Big) \ln |z| - t \theta - \sigma + 
 because the real part of $(z - \frac12) \operatorname{Log} z$ is $(\sigma - \frac12) \ln |z| - t \theta$. All constants depend only on $\sigma_1$ and $\sigma_2$. Here $\ln |z| = \ln t + \frac12 \ln(1 + \sigma^2/t^2) = \ln t + O(t^{-2})$. From $|\arctan u - u| \le \frac13 |u|^3$ we get $t \theta = \frac{\pi t}{2} - \sigma + O(t^{-2})$. So
 $$ \ln |\Gamma(\sigma + it)| = \Big( \sigma - \frac12 \Big) \ln t - \frac{\pi t}{2} + \frac12 \ln 2\pi + O \Big( \frac1t \Big) , $$
 and the exponential of a term $O(1/t)$ is $1 + O(1/t)$ for $t \ge 1$.
+:::
+
+::: lean cor:eums-vertical
 :::
 
 So $\Gamma$ decreases exponentially on each vertical line, and the real part of the argument changes only the power of $|t|$. Many integrals along vertical lines converge for this reason. For $\sigma = \frac12$ and $t = 20$ the main part of the formula is $\sqrt{2\pi} \, e^{-10\pi}$, and its logarithm is $-30.496988$. The agreement with @ex:eums-critical-line to all these digits is special to the critical line: there $|\Gamma(\frac12 + it)|^2 = \frac{\pi}{\cosh \pi t}$ by the reflection formula (@thm:gz-reflection), so $\rho$ is about $-\frac12 e^{-2\pi t}$.

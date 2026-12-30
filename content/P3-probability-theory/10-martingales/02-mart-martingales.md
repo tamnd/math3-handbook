@@ -8,6 +8,9 @@ A fair game needs a record of what the player knows at each time, and a rule tha
 A **filtration** is a sequence $(\mathcal{F}_n)_{n \ge 0}$ of σ-algebras with $\mathcal{F}_0 \subseteq \mathcal{F}_1 \subseteq \cdots \subseteq \mathcal{F}$, and $\mathcal{F}_\infty = \sigma\big(\bigcup_n \mathcal{F}_n\big)$. A process $(X_n)_{n \ge 0}$ is **adapted** when $X_n$ is $\mathcal{F}_n$-measurable for each $n$. The natural filtration of $(X_n)$ is $\mathcal{F}_n^X = \sigma(X_0, \ldots, X_n)$.
 :::
 
+::: lean def:mart-filtration
+:::
+
 $\mathcal{F}_n$ holds the events known at time $n$, and nothing is forgotten. @fig:mart-filtration shows the natural filtration of three tosses of a coin.
 
 ::: figure fig:mart-filtration {fig=p3-mart-filtration width=1.0 panels=2}
@@ -18,6 +21,9 @@ The natural filtration of three tosses of a coin. (a) The tree of the tosses: a 
 Let $(X_n)$ be adapted to $(\mathcal{F}_n)$, with $\mathbb{E}\lvert X_n \rvert < \infty$ for each $n$. Then $(X_n)$ is a **martingale** if
 $$ \mathbb{E}[X_{n+1} \mid \mathcal{F}_n] = X_n \qquad \text{for each } n \ge 0 , $$ {#eq:mart-property}
 a **submartingale** if $\mathbb{E}[X_{n+1} \mid \mathcal{F}_n] \ge X_n$ for each $n$, and a **supermartingale** if $\mathbb{E}[X_{n+1} \mid \mathcal{F}_n] \le X_n$ for each $n$, almost surely.
+:::
+
+::: lean def:mart-martingale
 :::
 
 $(X_n)$ is a supermartingale exactly when $(-X_n)$ is a submartingale. When we name no filtration, we mean the natural one. On the tree of @fig:mart-filtration, a martingale is a labelling of the nodes in which each label is the average of the labels of its two children.
@@ -47,6 +53,9 @@ The processes are adapted. Since $\xi_{n+1}$ is independent of $\mathcal{F}_n$, 
 4. $\mathbb{E}\lvert M_n \rvert \le \mathbb{E}\lvert Y \rvert$ by @thm:cexp-properties, and the tower rule gives $\mathbb{E}[M_{n+1} \mid \mathcal{G}_n] = \mathbb{E}[Y \mid \mathcal{G}_n] = M_n$.
 :::
 
+::: lean prop:mart-examples
+:::
+
 For the fair walk, $S_n$ and $S_n^2 - n$ are martingales. If the $\xi_k$ are i.i.d. with $\varphi(\theta) = \mathbb{E}[e^{\theta \xi_1}] < \infty$, part 3 with the factors $e^{\theta \xi_k} / \varphi(\theta)$ shows that $e^{\theta S_n} / \varphi(\theta)^n$ is a martingale. The dyadic averages of the opening example of Chapter 9 are a martingale of part 4.
 
 ::: example ex:mart-polya (Pólya's urn)
@@ -61,6 +70,9 @@ Let $\varphi \colon \mathbb{R} \to \mathbb{R}$ be convex, and let $(X_n)$ be ada
 
 ::: proof
 $\varphi$ is continuous, so $\varphi(X_n)$ is adapted. By @thm:cexp-conditional-jensen, $\mathbb{E}[\varphi(X_{n+1}) \mid \mathcal{F}_n] \ge \varphi\big(\mathbb{E}[X_{n+1} \mid \mathcal{F}_n]\big)$, and the right side is $\varphi(X_n)$ for a martingale, and at least $\varphi(X_n)$ in the second case.
+:::
+
+::: lean prop:mart-convex
 :::
 
 ::: check chk:mart-martingales

@@ -1,7 +1,7 @@
 ---
 title: "Các mặt tối đa"
 source: content/C7-combinatorial-optimization/02-polyhedra-duality/05-pldy-facets.md
-source_hash: "7e431bf4"
+source_hash: "c3f8a56c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Với các cặp ghép hoàn hảo của bốn thị trấn (@ex:pldy-k4), bốn
 
 ::: definition def:pldy-facet (Mặt tối đa)
 Một **mặt tối đa** của một tập đa diện $P$ là một mặt khác rỗng $F$ của $P$ với $\dim F = \dim P - 1$.
+:::
+
+::: lean def:pldy-facet
 :::
 
 Các mặt tối đa của một đa giác là các cạnh của nó, và các mặt tối đa của hình chóp là năm mặt hai chiều của nó. Gọi một hàng của một hệ $Ax \le b$ là *thừa* nếu hệ bỏ hàng này đi vẫn có cùng tập nghiệm.

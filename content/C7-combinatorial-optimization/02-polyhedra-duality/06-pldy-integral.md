@@ -10,6 +10,9 @@ Look at the polyhedron with the rows $x_1 + x_2 \le 1$, $x_1 - x_2 \le 1$ and $-
 A polyhedron $P \subseteq \mathbb{R}^n$ is an **integral polyhedron** if each minimal face of $P$ contains a point of $\mathbb{Z}^n$.
 :::
 
+::: lean def:pldy-integral-polyhedron
+:::
+
 For a polytope this says that each corner is an integer point. The empty polyhedron has no minimal face, so it is integral. A polyhedron without corners can be integral: the strip $0 \le x_1 \le 1$ in the plane has the minimal faces $x_1 = 0$ and $x_1 = 1$, and both contain integer points. The line $2x_1 = 1$ in the plane is not integral.
 
 The *integer hull* of a polyhedron $P$ is $P_I = \operatorname{conv}(P \cap \mathbb{Z}^n)$. A polytope is integral exactly when $P = P_I$. For if its corners are integer points, then $P$ is the hull of some points of $P \cap \mathbb{Z}^n$. Conversely, let $P = P_I$. Then $P$ is the hull of a finite set of integer points, and each corner of a hull is one of the points.

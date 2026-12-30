@@ -6,7 +6,7 @@ Hoeffding's inequality (P1, @thm:hoeffding) gives a Gaussian tail for a sum of i
 
 ## Martingales with bounded increments
 
-::: proposition prop:mart-azuma (Azuma-Hoeffding inequality)
+::: proposition prop:mart-azuma (Azuma-Hoeffding inequality) {lean="none: the proof needs the conditional form of the lemma of Hoeffding, which Mathlib does not have and this library has not proved yet"}
 1. Let $(M_n)$ be a martingale with $\lvert M_k - M_{k-1} \rvert \le c_k$ for constants $c_k$ and each $k \ge 1$. Then for each $s > 0$,
 $$ \mathbb{P}(M_n - M_0 \ge s) \le \exp\Big(-\frac{s^2}{2 \sum_{k=1}^n c_k^2}\Big) , $$ {#eq:mart-azuma}
 and the same bound holds for $\mathbb{P}(M_n - M_0 \le -s)$.

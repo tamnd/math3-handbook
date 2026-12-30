@@ -1,7 +1,7 @@
 ---
 title: Vectơ ngẫu nhiên, Cramér-Wold và Bochner
 source: content/P3-probability-theory/06-characteristic-functions/08-chf-vectors.md
-source_hash: "779da626"
+source_hash: "831d4a94"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,9 @@ tức là tích các hàm đặc trưng của hai dấu cân đối. Mục này 
 ::: definition def:chf-vector (Hàm đặc trưng của một vectơ ngẫu nhiên)
 Cho $X = (X_1, \ldots, X_d)$ là một vectơ ngẫu nhiên. Hàm đặc trưng của nó là hàm $\varphi_X : \mathbb{R}^d \to \mathbb{C}$,
 $$ \varphi_X(t) = \mathbb{E}\big[e^{i \langle t, X \rangle}\big] , \qquad \langle t, X \rangle = t_1 X_1 + \cdots + t_d X_d . $$
+:::
+
+::: lean def:chf-vector
 :::
 
 Như với $d = 1$, ta có $\varphi_X(0) = 1$, $\lvert \varphi_X \rvert \le 1$ và $\varphi_X$ liên tục đều. Hai sự kiện nối nó với trường hợp $d = 1$. Thứ nhất, $\varphi_X(st) = \varphi_{\langle t, X \rangle}(s)$ với $s$ thực: các giá trị của $\varphi_X$ trên đường thẳng qua $t$ tạo thành hàm đặc trưng của hình chiếu $\langle t, X \rangle$. Thứ hai, $\varphi_X(0, \ldots, 0, t_j, 0, \ldots, 0) = \varphi_{X_j}(t_j)$.
@@ -34,6 +37,9 @@ Như trong @thm:chf-uniqueness, tập các điểm $c$ với $\mathbb{P}(X_j = c
 2. Giả sử các tọa độ độc lập. Các biến $e^{it_j X_j}$ là các hàm phức bị chặn của các tọa độ độc lập. Lập luận trong chứng minh của @prop:chf-sum, cùng với quy nạp theo $d$, cho thấy trung bình của tích của chúng bằng tích các trung bình của chúng. Ngược lại, cho $\mu_1, \ldots, \mu_d$ là phân phối của các tọa độ, và cho $Y$ có phân phối tích $\mu_1 \otimes \cdots \otimes \mu_d$. Theo định lý Fubini, $\varphi_Y(t) = \prod_j \varphi_{X_j}(t_j) = \varphi_X(t)$. Theo phần 1, $X$ có phân phối tích, và theo @prop:indep-product-law các tọa độ của nó độc lập.
 :::
 
+::: lean prop:chf-vector-uniqueness
+:::
+
 ## Phương pháp Cramér-Wold
 
 Cặp trong @pit:wconv-marginals cho thấy sự hội tụ theo phân phối của từng tọa độ không kéo theo sự hội tụ của vectơ: với $X_n = Z$ và $Y_n = (-1)^n Z$, tổng $X_n + Y_n$ nhảy qua lại giữa $2Z$ và $0$. Tổng này là một hình chiếu $\langle t, (X_n, Y_n) \rangle$ với $t = (1, 1)$. Nếu mọi hình chiếu đều hội tụ, thì vectơ hội tụ.
@@ -44,6 +50,9 @@ Cho $X, X_1, X_2, \ldots$ là các vectơ ngẫu nhiên trong $\mathbb{R}^d$. C�
 1. $X_n \Rightarrow X$;
 2. $\langle t, X_n \rangle \Rightarrow \langle t, X \rangle$ với mỗi $t \in \mathbb{R}^d$;
 3. $\varphi_{X_n}(t) \to \varphi_X(t)$ với mỗi $t \in \mathbb{R}^d$.
+:::
+
+::: lean thm:chf-cramer-wold
 :::
 
 Ta gọi bước từ 2 đến 1 là **phương pháp Cramér-Wold**. Nó đưa sự hội tụ theo phân phối của các vectơ về sự hội tụ theo phân phối của các biến ngẫu nhiên thực.
@@ -67,6 +76,9 @@ Một hàm đặc trưng liên tục, có $\varphi(0) = 1$ và $\lvert \varphi \
 ::: proposition prop:chf-bochner (Định lý Bochner)
 Một hàm $g : \mathbb{R} \to \mathbb{C}$ là hàm đặc trưng của một phân phối khi và chỉ khi $g$ liên tục, $g(0) = 1$ và $g$ xác định dương: với mọi $n$, mọi số thực $t_1, \ldots, t_n$ và mọi số phức $z_1, \ldots, z_n$,
 $$ \sum_{j=1}^{n} \sum_{k=1}^{n} g(t_j - t_k) \, z_j \overline{z_k} \ge 0 . $$
+:::
+
+::: lean prop:chf-bochner
 :::
 
 Ta gọi kết quả này là **định lý Bochner**, và ở đây ta chỉ chứng minh chiều thứ nhất. Chiều còn lại cần thêm giải tích Fourier; tập thứ hai trong sách của Feller có một chứng minh [@feller1971].
@@ -93,6 +105,9 @@ $$ (1 - \lvert t \rvert)_+ = \int_{\mathbb{R}} e^{itx} \, \frac{1 - \cos x}{\pi 
 Tại $t = 0$, đẳng thức này cho thấy $\frac{1 - \cos x}{\pi x^2}$, vốn lớn hơn hoặc bằng $0$, có tích phân bằng $1$. Vậy nó là một mật độ, và đẳng thức trên là hàm đặc trưng của nó.
 2. Nếu $X$ có phân phối của phần 1, thì $X/s$ có hàm đặc trưng $(1 - \lvert t \rvert / s)_+$, theo @prop:chf-basic.
 3. Cho $S$ có phân phối $\nu$, độc lập với $X$. Phân phối của $(X, S)$ là phân phối tích (@prop:indep-product-law), nên định lý Fubini cho $\mathbb{E}\big[e^{itX/S}\big] = \int \varphi_X(t/s) \, d\nu(s) = g(t)$.
+:::
+
+::: lean prop:chf-polya
 :::
 
 ::: example ex:chf-cauchy-mixture (Phân phối Cauchy như một hỗn hợp)
