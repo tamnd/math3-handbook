@@ -4,7 +4,7 @@ A = [[1, 2, 0], [0, i, 1], [0, 0, -1]]. For theta = k pi/4 the program takes the
 eigenvector x_k of H_theta = (e^{-i theta} A + e^{i theta} A^*)/2. The line Re(e^{-i theta} z) = s_k supports W(A) at
 the point <x_k, A x_k>. The boundary of W(A) comes from 720 angles in the same way. The program checks that each
 support point lies on its line, that the boundary and 2000 random values <x, Ax> lie in every half-plane, and that
-the eigenvalues 1, i, -1 lie in W(A). The eight lines are drawn between their crossings with the two neighbours.
+the eigenvalues 1, i, -1 lie in W(A). The eight lines are drawn between their crossings with the two neighbors.
 """
 
 import numpy as np

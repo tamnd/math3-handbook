@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/A17-matrix-analysis/00-front/01-a17-how-to-use.md
-source_hash: "e9fa1c2a"
+source_hash: "65632286"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Cuốn sách dành cho sinh viên năm thứ nhất cao học đã học xong A2
 
 Bạn cần những phần sau của các cuốn sách trước.
 
-- Từ A2: Chương 9 về định lý phổ, phân tích cực và các giá trị kỳ dị, và Chương 13 về các chuẩn của ma trận, các đĩa Gershgorin và các bất đẳng thức đầu tiên cho trị riêng. Chương 12 về lũy thừa ngoài cần cho Chương 5, 9 và 10, và tích Kronecker ở Chương 11 cần cho Chương 6 đến 8.
+- Từ A2: Chương 9 về định lý phổ, phân tích cực và các giá trị kỳ dị, và Chương 13 về các chuẩn của ma trận, các đĩa Gershgorin và các bất đẳng thức đầu tiên cho trị riêng. Chương 1 còn dùng các ma trận unita và quá trình Gram-Schmidt của Chương 8, và một kết quả về các ma trận giao hoán của Chương 4. Chương 12 về lũy thừa ngoài cần cho Chương 5, 9 và 10, và tích Kronecker ở Chương 11 cần cho Chương 6 đến 8.
 - Từ N3: các tập compact trong không gian định chuẩn, đạo hàm của một ánh xạ giữa các không gian định chuẩn, và định lý hàm ngược. Chương 8 còn cần tích phân Stieltjes và các định lý Weierstrass và Arzelà-Ascoli.
 - Từ A1: phép khử, định thức, trị riêng và phép chiếu trực giao.
 
