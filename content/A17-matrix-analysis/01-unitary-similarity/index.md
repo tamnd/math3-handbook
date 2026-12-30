@@ -8,7 +8,7 @@ The two matrices of @fig:usim-opening have the same eigenvalues, 1 and 2, and ea
 The unit circle (grey) and its images (coloured) under $D = \operatorname{diag}(1, 2)$ and $A = \begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}$. The dashed lines are the eigenlines. The semi-axes of the ellipses are the singular values: $2$ and $1$ on the left, about $2.29$ and $0.87$ on the right. The sums of their squares are $5$ and $6$.
 :::
 
-This chapter studies matrices up to a unitary change of basis. It starts with an inequality of Schur that measures how far a matrix is from normal. Then it collects the many tests for normality, and it asks which numbers decide unitary similarity. The second half of the chapter studies the set of the numbers $\langle x, Ax \rangle$ for unit vectors $x$, the numerical range. This set is convex. It contains the eigenvalues, and it also sees the part of $A$ that the eigenvalues miss. The chapter ends with a contraction as a corner of a unitary matrix and with the inequality of von Neumann that follows from this.
+This chapter studies matrices up to a unitary change of basis. It starts with an inequality of Schur that measures how far a matrix is from normal, collects the tests for normality, and asks which numbers decide unitary similarity. The second half studies the numerical range, the set of the numbers $\langle x, Ax \rangle$ for unit vectors $x$. It ends with a contraction as a corner of a unitary matrix and with the inequality of von Neumann.
 
 ## Goals
 

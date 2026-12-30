@@ -6,23 +6,23 @@ Similarity has a complete answer: two matrices are similar exactly when they hav
 
 ## Traces of words
 
-A word is a finite product of the letters $s$ and $t$, such as $s^2ts$. We write $w(A, A^*)$ for the matrix that we get when we put $A$ for $s$ and $A^*$ for $t$. So $s^2ts$ gives $A^2A^*A$. The length of a word is its number of letters.
+A word is a finite product of the letters $s$ and $t$, such as $s^2ts$. We write $u(A, A^*)$ for the matrix that we get when we put $A$ for $s$ and $A^*$ for $t$. So $s^2ts$ gives $A^2A^*A$. The length of a word is its number of letters.
 
-If $B = U^*AU$ with $U$ unitary, then $B^* = U^*A^*U$, and the factors $UU^* = I$ cancel inside each product. So $w(B, B^*) = U^*w(A, A^*)U$, and
-$$ \operatorname{tr} w(B, B^*) = \operatorname{tr} w(A, A^*) \quad \text{for every word } w . $$ {#eq:usim-word-traces}
-The case $w = ts$ is @eq:usim-frobenius-invariant. The words in $s$ only give the traces of the powers of $A$, and these decide the eigenvalues. W. Specht proved in 1940 that the traces of all words decide unitary similarity.
+If $B = U^*AU$ with $U$ unitary, then $B^* = U^*A^*U$, and the factors $UU^* = I$ cancel inside each product. So $u(B, B^*) = U^*u(A, A^*)U$, and
+$$ \operatorname{tr} u(B, B^*) = \operatorname{tr} u(A, A^*) \quad \text{for every word } u . $$ {#eq:usim-word-traces}
+The case $u = ts$ is @eq:usim-frobenius-invariant. The words in $s$ only give the traces of the powers of $A$, and these decide the eigenvalues. W. Specht proved in 1940 that the traces of all words decide unitary similarity.
 
-::: theorem thm:usim-specht (Specht's theorem) {lean="none: stated here without proof"}
-Two matrices $A, B \in M_n$ are unitarily similar if and only if $\operatorname{tr} w(A, A^*) = \operatorname{tr} w(B, B^*)$ for every word $w$.
+::: theorem thm:usim-specht (Specht's theorem) {lean="none: stated without proof"}
+Two matrices $A, B \in M_n$ are unitarily similar if and only if $\operatorname{tr} u(A, A^*) = \operatorname{tr} u(B, B^*)$ for every word $u$.
 :::
 
-We do not prove **Specht's theorem**, and no proof in this book uses it. Its proof uses the structure of the algebra of the polynomials in $A$ and $A^*$ [@specht1940; @hornjohnson2013, Chapter 2]. The list of words is infinite, but a finite part of it is enough. C. Pearcy showed in 1962 that the words of length at most $2n^2$ suffice [@pearcy1962]. This is also stated here without proof.
+We do not prove **Specht's theorem**, and no proof in this book uses it. Its proof uses the structure of the algebra of the polynomials in $A$ and $A^*$ [@specht1940; @hornjohnson2013, Chapter 2]. C. Pearcy showed in 1962 that the words of length at most $2n^2$ suffice [@pearcy1962]; we state this without proof too.
 
 ## Two by two matrices
 
 For $n = 2$ three traces are enough, and the proof is short.
 
-::: proposition prop:usim-two-by-two (Unitary similarity of 2 by 2 matrices) {lean="none: Mathlib has no Schur triangular form to reduce a 2 by 2 matrix"}
+::: proposition prop:usim-two-by-two (Unitary similarity of 2 by 2 matrices) {lean="none: Mathlib has no Schur form"}
 Two matrices $A, B \in M_2$ are unitarily similar if and only if
 $$ \operatorname{tr} A = \operatorname{tr} B, \qquad \operatorname{tr} A^2 = \operatorname{tr} B^2, \qquad \operatorname{tr} A^*A = \operatorname{tr} B^*B . $$
 :::
@@ -35,14 +35,12 @@ $$ U^*AU = \begin{pmatrix} \lambda_1 & a \\ 0 & \lambda_2 \end{pmatrix}, \qquad 
 A diagonal unitary matrix $\operatorname{diag}(1, e^{i\varphi})$ multiplies the corner entry by $e^{i\varphi}$, so we may take $a \ge 0$ and $b \ge 0$. Now @eq:usim-departure gives $a^2 = \operatorname{tr} A^*A - |\lambda_1|^2 - |\lambda_2|^2 = b^2$. So $a = b$, and $A$ and $B$ are unitarily similar to the same matrix.
 :::
 
-::: corollary cor:usim-transpose (A 2 by 2 matrix and its transpose) {lean="none: follows from a result with no Lean form here"}
+::: corollary cor:usim-transpose (A 2 by 2 matrix and its transpose) {lean="none: Mathlib has no Schur form"}
 Every $A \in M_2$ is unitarily similar to its transpose $A^{\mathsf T}$.
 :::
 
 ::: proof
-The trace does not change under the transpose, so $\operatorname{tr} A^{\mathsf T} = \operatorname{tr} A$ and $\operatorname{tr} (A^{\mathsf T})^2 = \operatorname{tr} (A^2)^{\mathsf T} = \operatorname{tr} A^2$. The adjoint of $A^{\mathsf T}$ is $\overline{A}$, and
-$$ \operatorname{tr} \overline{A}A^{\mathsf T} = \operatorname{tr} (\overline{A}A^{\mathsf T})^{\mathsf T} = \operatorname{tr} AA^* = \operatorname{tr} A^*A . $$
-Now apply @prop:usim-two-by-two.
+The trace does not change under the transpose, so $\operatorname{tr} A^{\mathsf T} = \operatorname{tr} A$ and $\operatorname{tr} (A^{\mathsf T})^2 = \operatorname{tr} (A^2)^{\mathsf T} = \operatorname{tr} A^2$. The adjoint of $A^{\mathsf T}$ is $\overline{A}$, and $\operatorname{tr} \overline{A}A^{\mathsf T} = \operatorname{tr} (\overline{A}A^{\mathsf T})^{\mathsf T} = \operatorname{tr} AA^* = \operatorname{tr} A^*A$. Now apply @prop:usim-two-by-two.
 :::
 
 ## A three by three matrix and its transpose
@@ -52,11 +50,8 @@ $$ A = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 2 \\ 0 & 0 & 0 \end{pmatrix} . $$
 The permutation that reverses the order of the coordinates takes $A^{\mathsf T}$ to the matrix with the entries $2, 1$ above the diagonal. So the question is whether the weights $1, 2$ and $2, 1$ give unitarily similar matrices.
 
 ::: example ex:usim-word-six (One word of length 6)
-For $A$ above,
-$$ A^*A = \operatorname{diag}(0, 1, 4), \qquad AA^* = \operatorname{diag}(1, 4, 0) . $$
-For $A^{\mathsf T}$ the two products change places, since $A$ is real: $(A^{\mathsf T})^*A^{\mathsf T} = AA^{\mathsf T} = \operatorname{diag}(1, 4, 0)$ and $A^{\mathsf T}(A^{\mathsf T})^* = \operatorname{diag}(0, 1, 4)$. Take the word $w = tstsst$, so that $w(A, A^*) = (A^*A)^2 AA^*$. Then
-$$ \operatorname{tr} (A^*A)^2AA^* = 0 \cdot 1 + 1 \cdot 4 + 16 \cdot 0 = 4 , $$
-$$ \operatorname{tr} w(A^{\mathsf T}, \overline{A}) = 1 \cdot 0 + 16 \cdot 1 + 0 \cdot 4 = 16 . $$
+For $A$ above, $A^*A = \operatorname{diag}(0, 1, 4)$ and $AA^* = \operatorname{diag}(1, 4, 0)$. For $A^{\mathsf T}$ the two products change places, since $A$ is real: $(A^{\mathsf T})^*A^{\mathsf T} = AA^{\mathsf T} = \operatorname{diag}(1, 4, 0)$ and $A^{\mathsf T}(A^{\mathsf T})^* = \operatorname{diag}(0, 1, 4)$. Take the word $w = tstsst$, so that $u(A, A^*) = (A^*A)^2 AA^*$. Then
+$$ \operatorname{tr} (A^*A)^2AA^* = 0 \cdot 1 + 1 \cdot 4 + 16 \cdot 0 = 4 , \qquad \operatorname{tr} u(A^{\mathsf T}, \overline{A}) = 1 \cdot 0 + 16 \cdot 1 + 0 \cdot 4 = 16 . $$
 The traces differ, so $A$ and $A^{\mathsf T}$ are not unitarily similar.
 :::
 
@@ -65,5 +60,5 @@ Shorter words do not separate the two matrices. A small program computed the tra
 ::: check chk:usim-specht
 1. Show that $\begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$ and $\begin{pmatrix} 1 & 0 \\ 0 & 3 \end{pmatrix}$ are not unitarily similar.
 2. Let $A \in M_2$ be nilpotent. Which single number decides the class of $A$ under unitary similarity?
-3. Write the word $w$ with $w(A, A^*) = A^*A^2A^*$, and find its length.
+3. Write the word $u$ with $u(A, A^*) = A^*A^2A^*$, and find its length.
 :::
