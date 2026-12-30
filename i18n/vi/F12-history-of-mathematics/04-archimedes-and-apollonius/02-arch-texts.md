@@ -31,7 +31,7 @@ Bản viết đè biến mất khỏi Istanbul sau Heiberg. Netz, Saito và Tche
 
 ## Một tác phẩm qua tiếng Ả Rập
 
-Book of Lemmas là một tập hợp các mệnh đề đã đến với chúng ta qua tiếng Ả Rập. Heath nêu tên bản dịch của Thābit ibn Qurra và hai ấn bản tiếng Latinh, ở London năm 1659 và ở Firenze năm 1661 [@heath1897, p. xxxii]. Ông nghi ngờ rằng văn bản như ta có là của Archimedes:
+Book of Lemmas là một tập hợp các mệnh đề đã đến với chúng ta qua tiếng Ả Rập. Heath nêu tên bản dịch của Thābit ibn Qurra và hai ấn bản tiếng Latinh, ở London năm 1659 và ở Florence năm 1661 [@heath1897, p. xxxii]. Ông nghi ngờ rằng văn bản như ta có là của Archimedes:
 
 > “Tuy nhiên, Lemmas không thể do Archimedes viết ở dạng hiện nay của chúng, vì tên của ông được dẫn trong đó hơn một lần.”
 

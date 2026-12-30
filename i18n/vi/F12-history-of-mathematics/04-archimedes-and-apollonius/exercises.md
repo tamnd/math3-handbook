@@ -51,7 +51,7 @@ Lấy hình nón với $\tan\alpha = \frac34$ và điểm $P$ ở khoảng cách
 :::
 
 ::: exercise exr:arch-hyperbola {level=2}
-Đặt $\ell = 2b^2/a$ và $d = 2a$ trong tính chất đặc trưng của đường hypebol, $y^2 = \ell x + \frac{\ell}{d}x^2$. Chỉ ra rằng phép dời $X = x + a$ cho $X^2/a^2 - y^2/b^2 = 1$.
+Đặt $\ell = 2b^2/a$ và $d = 2a$ trong tính chất đặc trưng của đường hypebol, $y^2 = \ell x + \frac{\ell}{d}x^2$. Chỉ ra rằng phép đổi biến $X = x + a$ cho $X^2/a^2 - y^2/b^2 = 1$.
 :::
 
 ::: exercise exr:arch-fact3 {level=3}

@@ -41,7 +41,7 @@ Hình vẽ của Book of Lemmas, Mệnh đề 8. Dây cung $AB$ được kéo d�
 :::
 
 ::: proposition prop:arch-neusis-trisect (Book of Lemmas, Mệnh đề 8) {lean="none: the proof is a chain of angle facts about isosceles triangles, and the neusis that the trisection needs is not a construction in Euclid's sense"}
-Cho $O$ là tâm của một đường tròn bán kính $r$, và cho $A$ và $B$ là các điểm của đường tròn. Cho đường thẳng $AB$ cắt đường thẳng chứa một đường kính $DE$ tại một điểm $C$ ở phía bên kia của $B$, với $O$ nằm giữa $C$ và $E$. Nếu $BC = r$, thì $\angle AOE = 3\,\angle BCO$.
+Cho $O$ là tâm của một đường tròn bán kính $r$, và cho $A$ và $B$ là các điểm của đường tròn. Cho đường thẳng $AB$ cắt đường thẳng chứa một đường kính $DE$ tại một điểm $C$ trên phần kéo dài của $AB$ về phía $B$, với $O$ nằm giữa $C$ và $E$. Nếu $BC = r$, thì $\angle AOE = 3\,\angle BCO$.
 :::
 
 ::: proof

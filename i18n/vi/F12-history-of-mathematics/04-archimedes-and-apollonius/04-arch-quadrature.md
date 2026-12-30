@@ -31,7 +31,7 @@ Archimedes lập luận theo cùng một tinh thần (p. 250). Ông đặt $b = 
 
 ## Mảnh parabol
 
-@fig:arch-parabola-segment cho thấy phép dựng. Nội tiếp trong mảnh tam giác $QPq$ của @sec:arch-opening. Hai phần còn lại của mảnh lại là các mảnh, trên các dây cung $QP$ và $Pq$. Nội tiếp một tam giác trong mỗi mảnh đó, và tiếp tục. Chứng minh cần ba sự kiện. Ta chứng minh chúng cho $y = x^2$, rồi chuyển sang mọi parabol.
+@fig:arch-parabola-segment cho thấy phép dựng. Nội tiếp tam giác $QPq$ của @sec:arch-opening trong mảnh parabol. Hai phần còn lại của mảnh lại là các mảnh, trên các dây cung $QP$ và $Pq$. Nội tiếp một tam giác trong mỗi mảnh đó, và tiếp tục. Chứng minh cần ba sự kiện. Ta chứng minh chúng cho $y = x^2$, rồi chuyển sang mọi parabol.
 
 1. Tam giác trên dây cung ứng với $[a, b]$ có diện tích $T = (b - a)^3/8$. Đây là phép tính của @sec:arch-opening.
 2. Hai tam giác của bước tiếp theo có tổng diện tích $T/4$. Mỗi tam giác có một dây cung với bề rộng $(b - a)/2$, nên theo sự kiện 1, mỗi tam giác có diện tích $T/8$.
@@ -44,11 +44,11 @@ Gọi $S$ là diện tích của một mảnh parabol, và gọi $T$ là diện 
 ::: proof
 Trước hết cho parabol là $y = x^2$. Sau $k$ vòng của phép dựng, đa giác nội tiếp có diện tích
 $$ \Pi_k = T\Big(1 + \frac14 + \cdots + \frac{1}{4^k}\Big) = \frac43 T - \frac13 \cdot \frac{T}{4^k}, $$
-theo sự kiện 2 và @prop:arch-finite-sum. Đặt $K = \frac43 T$, sao cho $\Pi_k < K$ với mọi $k$. Gọi $R_k = S - \Pi_k$ là tổng các mảnh nhỏ còn lại sau vòng $k$. Vòng $k + 1$ lấy đi từ mỗi mảnh đó tam giác của nó, và theo sự kiện 3, tam giác này lớn hơn một nửa mảnh. Vậy $2R_{k+1} < R_k$.
+theo sự kiện 2 và @prop:arch-finite-sum. Đặt $K = \frac43 T$; khi đó $\Pi_k < K$ với mọi $k$. Gọi $R_k = S - \Pi_k$ là tổng các mảnh nhỏ còn lại sau vòng $k$. Vòng $k + 1$ lấy đi từ mỗi mảnh đó tam giác của nó, và theo sự kiện 3, tam giác này lớn hơn một nửa mảnh. Vậy $2R_{k+1} < R_k$.
 
 Giả sử $S > K$. Theo @lem:eucl-x1, có một $k$ với $R_k < S - K$. Khi đó $\Pi_k > K$, điều này không thể xảy ra.
 
-Giả sử $S < K$. Các số $a_k = T/(3 \cdot 4^k)$ thỏa mãn $2a_{k+1} < a_k$, nên @lem:eucl-x1 cho một $k$ với $a_k < K - S$. Khi đó $\Pi_k > S$. Nhưng đa giác nằm bên trong mảnh, nên $\Pi_k < S$. Điều này cũng không thể xảy ra, và vậy $S = K$.
+Giả sử $S < K$. Các số $a_k = T/(3 \cdot 4^k)$ thỏa mãn $2a_{k+1} < a_k$, nên @lem:eucl-x1 cho một $k$ với $a_k < K - S$. Khi đó $\Pi_k > S$. Nhưng đa giác nằm bên trong mảnh, nên $\Pi_k < S$. Điều này cũng không thể xảy ra, nên $S = K$.
 
 Bây giờ cho parabol là một parabol bất kỳ. Một phép quay và một phép tịnh tiến đưa nó về $y = cx^2$ với $c > 0$. Ánh xạ $(x, y) \mapsto (x, y/c)$ đưa parabol này về $y = x^2$ và nhân mọi diện tích với $1/c$. Các ánh xạ này đưa dây cung thành dây cung và tiếp tuyến thành tiếp tuyến, và chúng giữ các đường thẳng song song là song song. Vậy chúng đưa đỉnh của mảnh, nơi tiếp tuyến song song với dây cung, thành đỉnh của mảnh ảnh, và đưa tam giác thành tam giác. Tỉ số $S/T$ không đổi, nên $S = \frac43 T$ với mọi parabol.
 :::

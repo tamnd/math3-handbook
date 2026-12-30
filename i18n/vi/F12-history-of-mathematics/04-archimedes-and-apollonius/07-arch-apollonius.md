@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Apollonius sinh ở Perga, và ông sống dưới triều Ptolemy Euergetes, từ năm 247 tới năm 222 trước Công nguyên [@heath1896, p. lxviii]. Về tác phẩm Conics của ông, “Chỉ bảy Quyển trong tám Quyển còn lại tới nay, bốn Quyển bằng nguyên bản tiếng Hy Lạp, và ba Quyển trong một bản dịch tiếng Ả Rập” (p. lxviii). Quyển I cắt một hình nón bằng một mặt phẳng và tìm ra một tính chất của mỗi thiết diện trong mặt phẳng của thiết diện đó. Từ Hy Lạp *symptoma* xuất hiện trong một định nghĩa của Proclus, nơi Heath dịch nó là “tính chất” (p. xxxii).
+Apollonius sinh ở Perga, và ông sống dưới triều Ptolemy Euergetes, triều đại kéo dài từ năm 247 tới năm 222 trước Công nguyên [@heath1896, p. lxviii]. Về tác phẩm Conics của ông, “Chỉ bảy Quyển trong tám Quyển còn lại tới nay, bốn Quyển bằng nguyên bản tiếng Hy Lạp, và ba Quyển trong một bản dịch tiếng Ả Rập” (p. lxviii). Quyển I cắt một hình nón bằng một mặt phẳng và tìm ra một tính chất của mỗi thiết diện trong mặt phẳng của thiết diện đó. Từ Hy Lạp *symptoma* xuất hiện trong một định nghĩa của Proclus, nơi Heath dịch nó là “tính chất” (p. xxxii).
 
 ## Apollonius chứng minh điều gì
 
@@ -16,7 +16,7 @@ Các Mệnh đề I.11 tới I.13 lấy một hình nón, một tam giác qua tr
 - Trong I.12, đường kính cắt cạnh kia của tam giác ở phía bên kia của đỉnh hình nón, tại $P'$. Hình vuông trên tung độ là một hình chữ nhật trên $PL$ vượt ra ngoài $PL$, và thiết diện được gọi là đường hypebol (p. 10).
 - Trong I.13, đường kính cắt cả hai cạnh, tại $P$ và $P'$. Hình chữ nhật thiếu hụt so với $PL$, và thiết diện được gọi là đường elip (pp. 11-12).
 
-Heath viết: “Đường thẳng cố định PL được gọi là latus rectum” (p. 9). **Latus rectum (cạnh thẳng)** của một thiết diện là đường thẳng $PL$, và ta viết $\ell$ cho độ dài của nó; Heath viết $p$. Phương trình của một đường cônic ở dạng này, với hình vuông trên tung độ được so sánh với một hình chữ nhật trên latus rectum, là **tính chất đặc trưng của đường cônic**.
+Heath viết: “Đường thẳng cố định PL được gọi là latus rectum” (p. 9). **Latus rectum (cạnh thẳng)** của một thiết diện là đường thẳng $PL$, và ta viết $\ell$ cho độ dài của nó; Heath viết $p$. Phương trình của một đường cônic ở dạng này, với hình vuông trên tung độ được so sánh với một hình chữ nhật trên latus rectum, là **tính chất đặc trưng của đường cônic** (symptom of a conic).
 
 Ba cái tên đến từ [[application-of-areas|phép áp diện tích]] của @sec:eucl-geometric-algebra. Trong tiếng Hy Lạp, *parabole* nghĩa là sự áp vào, *hyperbole* nghĩa là sự vượt quá và *elleipsis* nghĩa là sự thiếu hụt. Trước Apollonius, các thiết diện có những tên khác. Archimedes gọi parabol là “thiết diện của một hình nón góc vuông” [@heath1912, p. 14]. Heath viết: “Mọi nhà nghiên cứu có thẩm quyền đều đồng ý gán cho Apollonius việc gọi ba đường cônic bằng các tên parabol, elip và hypebol” [@heath1896, p. lxxix]. Từ chỉ đường elip quả thật có ở ba chỗ trong các bản chép tay của Archimedes, nhưng Heath không nghi ngờ rằng “nó không có chỗ ở đó” [@heath1896, p. xlii]. Thuật ngữ *latus rectum* là tiếng Latinh; Heath cũng gọi đường thẳng này là tham số [@heath1896, p. lxxx].
 
@@ -50,7 +50,7 @@ Trong đường elip, $y = 0$ tại $x = d$, nên $d$ là đường kính $PP'$;
 Lấy $\alpha = 30^\circ$ và $s = 2$, và cắt song song với một đường sinh. Khi đó $\ell = 4 \cdot 2 \cdot \frac14 = 2$, và thiết diện là $y^2 = 2x$. Chương trình trong examples/F12/archimedes tính $\ell$ và $c$ từ một hình nón và kiểm tra các điểm của thiết diện theo @eq:arch-symptom.
 :::
 
-Đặt $\ell = 2b^2/a$ và $d = 2a$ trong tính chất đặc trưng của đường elip. Khi đó $y^2 = \frac{b^2}{a^2}(2ax - x^2)$, và phép dời $x = a + X$ cho $X^2/a^2 + y^2/b^2 = 1$. Đây là phương trình của @thm:con-ellipse-equation. S24 tìm parabol của một nhát cắt song song trong các tọa độ khác, với $1/p$ thay cho $\ell$ (@prop:con-parabola-cut). Các [[conic-section|đường cônic]] của @def:con-conic là các đường cong của Apollonius.
+Đặt $\ell = 2b^2/a$ và $d = 2a$ trong tính chất đặc trưng của đường elip. Khi đó $y^2 = \frac{b^2}{a^2}(2ax - x^2)$, và phép đổi biến $x = a + X$ cho $X^2/a^2 + y^2/b^2 = 1$. Đây là phương trình của @thm:con-ellipse-equation. S24 tìm parabol của một nhát cắt song song trong các tọa độ khác, với $1/p$ thay cho $\ell$ (@prop:con-parabola-cut). Các [[conic-section|đường cônic]] của @def:con-conic là các đường cong của Apollonius.
 
 ## Các tiêu điểm
 

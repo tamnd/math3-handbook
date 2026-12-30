@@ -18,7 +18,7 @@ Mọi kết quả của chương này đều đến với chúng ta qua các b�
 | Conics V tới VII | Tiếng Ả Rập | [@heath1896, p. lxviii] |
 | Conics VIII | Bị mất | [@heath1896, p. lxviii] |
 
-G. J. Toomer đã biên tập các Quyển V tới VII của Conics từ bản tiếng Ả Rập [@toomer1990]; chương này không mở ấn bản đó.
+G. J. Toomer đã biên tập các Quyển V tới VII của Conics từ bản tiếng Ả Rập [@toomer1990]; chương này chưa mở ấn bản đó.
 
 ## Điều này có nghĩa gì cho các khẳng định về Archimedes
 
