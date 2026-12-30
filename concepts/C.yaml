@@ -8780,3 +8780,43 @@
   home: C24/01-feedback/04-fbck-linear
   prerequisites: [control-system, matrix-exponential]
   mathlib: none
+- id: open-loop-control
+  term:
+    en: open-loop control
+    vi: điều khiển vòng hở
+  forms:
+    en: [open-loop controls, open loop]
+    vi: [vòng hở]
+  home: C24/01-feedback/05-fbck-feedback
+  prerequisites: [admissible-control]
+  mathlib: none
+- id: state-feedback
+  term:
+    en: state feedback
+    vi: phản hồi trạng thái
+  forms:
+    en: [state feedbacks, feedback law]
+    vi: [các phản hồi trạng thái]
+  home: C24/01-feedback/05-fbck-feedback
+  prerequisites: [control-system]
+  mathlib: none
+- id: closed-loop-system
+  term:
+    en: closed-loop system
+    vi: hệ vòng kín
+  forms:
+    en: [closed-loop systems, closed loop]
+    vi: [các hệ vòng kín, vòng kín]
+  home: C24/01-feedback/05-fbck-feedback
+  prerequisites: [state-feedback, caratheodory-solution]
+  mathlib: none
+- id: integral-control
+  term:
+    en: integral control
+    vi: điều khiển tích phân
+  forms:
+    en: [integral law]
+    vi: [luật điều khiển tích phân]
+  home: C24/01-feedback/05-fbck-feedback
+  prerequisites: [closed-loop-system, linear-system-constant-coefficients]
+  mathlib: none
