@@ -569,7 +569,7 @@ level: graduate
 prereqs: [G2, A7]
 pages: 400
 msc: [51A, 51E, 20E]
-status: planned
+status: writing
 ```
 
 **Why read it.** Which axioms on points and lines force a projective plane to come from a field? This volume answers that question, then goes on to finite planes and to buildings, the geometries that Tits made for every group of Lie type. You will see a theorem of algebra, the fundamental theorem of projective geometry, come out of axioms about incidence and nothing else.

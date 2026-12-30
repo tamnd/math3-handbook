@@ -1,0 +1,14 @@
+key: belovkanelkontsevich2005
+type: article
+authors: [Alexei Belov-Kanel, Maxim Kontsevich]
+title: Automorphisms of the Weyl algebra
+journal: Letters in Mathematical Physics
+volume: 74
+number: 2
+year: 2005
+pages: 181-199
+doi: 10.1007/s11005-005-0027-5
+arxiv: math/0512169
+url: https://arxiv.org/abs/math/0512169
+open: true
+note: Read in the arXiv version (v1). Conjecture 1 says that the automorphism group of A_n over C is isomorphic to the group of polynomial symplectomorphisms of affine 2n-space. Section 1.1 recalls that the group for P_1 is known from Jung, and that Dixmier and Makar-Limanov showed that the same formulas with noncommuting variables give Aut(A_1), so the two groups are isomorphic for n = 1. Theorem 1 gives the correspondence of the tame subgroups.

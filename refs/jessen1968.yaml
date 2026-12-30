@@ -1,0 +1,11 @@
+key: jessen1968
+type: article
+authors: [Børge Jessen]
+title: "The Algebra of Polyhedra and the Dehn-Sydler Theorem"
+journal: Mathematica Scandinavica
+volume: 22
+year: 1968
+pages: 241-256
+doi: 10.7146/math.scand.a-10888
+open: true
+note: Shows that two prisms of the same volume are equivalent (Section 3) and reduces the theorem of Sydler to equivalence modulo prisms (Section 4, Theorem 1).

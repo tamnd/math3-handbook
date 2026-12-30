@@ -1,0 +1,12 @@
+key: jaegervertiganwelsh1990
+type: article
+authors: [F. Jaeger, D. L. Vertigan, D. J. A. Welsh]
+title: On the computational complexity of the Jones and Tutte polynomials
+journal: Mathematical Proceedings of the Cambridge Philosophical Society
+volume: 108
+number: 1
+year: 1990
+pages: 35-53
+doi: 10.1017/S0305004100068936
+open: false
+note: Proves that evaluating the Tutte polynomial of a graph is #P-hard except on the hyperbola (x - 1)(y - 1) = 1 and at eight points, and that the Jones polynomial of an alternating link is #P-hard. Only the abstract was opened.

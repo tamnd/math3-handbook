@@ -1,0 +1,20 @@
+code: C21
+title: Game Theory
+slug: game-theory
+level: graduate
+budget: 400
+prerequisites: [C4, P3]
+lean_lib: C21
+chapters:
+  - 01-strategic-games
+  - 02-zero-sum-games
+  - 03-nash-fixed-points
+  - 04-computing-equilibria
+  - 05-extensive-games
+  - 06-bayesian-games
+  - 07-repeated-games
+  - 08-correlated-no-regret
+  - 09-cooperative-games
+  - 10-social-choice
+  - 11-evolutionary-games
+  - 12-general-equilibrium

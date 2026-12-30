@@ -8802,3 +8802,173 @@
   home: C13/02-generating-random-variables/08-rvgn-combinatorial
   prerequisites: [permutation, uniform-distribution]
   mathlib: none
+- id: strategic-game
+  term:
+    en: game in strategic form
+    vi: trò chơi dạng chiến lược
+  forms:
+    en: [games in strategic form, strategic game, strategic games]
+    vi: [các trò chơi dạng chiến lược, trò chơi chiến lược, các trò chơi chiến lược]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [function, cartesian-product]
+  mathlib: none
+- id: bimatrix-game
+  term:
+    en: bimatrix game
+    vi: trò chơi hai ma trận
+  forms:
+    en: [bimatrix games]
+    vi: [các trò chơi hai ma trận]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [strategic-game, matrix-game]
+  mathlib: none
+- id: pure-strategy
+  term:
+    en: pure strategy
+    vi: chiến lược thuần
+  forms:
+    en: [pure strategies]
+    vi: [các chiến lược thuần]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [strategic-game]
+  mathlib: none
+- id: mixed-extension
+  term:
+    en: mixed extension
+    vi: mở rộng hỗn hợp
+  forms:
+    en: [mixed extensions]
+    vi: [các mở rộng hỗn hợp]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [strategic-game, matrix-game, expectation]
+  mathlib: none
+- id: strategy-profile
+  term:
+    en: strategy profile
+    vi: bộ chiến lược
+  forms:
+    en: [strategy profiles]
+    vi: [các bộ chiến lược]
+  home: C21/01-strategic-games/02-sgam-games
+  prerequisites: [strategic-game]
+  mathlib: none
+- id: best-response
+  term:
+    en: best response
+    vi: phản ứng tốt nhất
+  forms:
+    en: [best responses]
+    vi: [các phản ứng tốt nhất]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [mixed-extension, strategy-profile]
+  mathlib: none
+- id: strictly-dominated-strategy
+  term:
+    en: strictly dominated strategy
+    vi: chiến lược bị trội ngặt
+  forms:
+    en: [strictly dominated strategies]
+    vi: [các chiến lược bị trội ngặt]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [mixed-extension, pure-strategy]
+  mathlib: none
+- id: weakly-dominated-strategy
+  term:
+    en: weakly dominated strategy
+    vi: chiến lược bị trội yếu
+  forms:
+    en: [weakly dominated strategies]
+    vi: [các chiến lược bị trội yếu]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [mixed-extension, pure-strategy]
+  mathlib: none
+- id: never-best-response
+  term:
+    en: never-best response
+    vi: chiến lược không bao giờ là phản ứng tốt nhất
+  forms:
+    en: [never-best responses]
+    vi: [các chiến lược không bao giờ là phản ứng tốt nhất]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [best-response, probability-measure]
+  mathlib: none
+- id: iterated-strict-dominance
+  term:
+    en: iterated elimination of strictly dominated strategies
+    vi: loại bỏ lặp các chiến lược bị trội ngặt
+  forms:
+    en: [iterated strict dominance]
+    vi: [trội ngặt lặp]
+  home: C21/01-strategic-games/03-sgam-dominance
+  prerequisites: [strictly-dominated-strategy]
+  mathlib: none
+- id: nash-equilibrium
+  term:
+    en: Nash equilibrium
+    vi: cân bằng Nash
+  forms:
+    en: [Nash equilibria]
+    vi: [các cân bằng Nash]
+  home: C21/01-strategic-games/04-sgam-nash
+  prerequisites: [best-response, mixed-extension, strategy-profile]
+  mathlib: none
+- id: prisoners-dilemma
+  term:
+    en: prisoner's dilemma
+    vi: thế lưỡng nan của người tù
+  forms:
+    en: [prisoner's dilemmas]
+    vi: [các thế lưỡng nan của người tù]
+  home: C21/01-strategic-games/01-sgam-opening
+  prerequisites: [strategic-game]
+  mathlib: none
+- id: potential-game
+  term:
+    en: potential game
+    vi: trò chơi thế năng
+  forms:
+    en: [potential games]
+    vi: [các trò chơi thế năng]
+  home: C21/01-strategic-games/06-sgam-potential
+  prerequisites: [strategic-game, nash-equilibrium]
+  mathlib: none
+- id: congestion-game
+  term:
+    en: congestion game
+    vi: trò chơi tắc nghẽn
+  forms:
+    en: [congestion games]
+    vi: [các trò chơi tắc nghẽn]
+  home: C21/01-strategic-games/06-sgam-potential
+  prerequisites: [potential-game]
+  mathlib: none
+- id: braess-paradox
+  term:
+    en: Braess's paradox
+    vi: nghịch lý Braess
+  forms:
+    en: [Braess paradox, paradox of Braess]
+    vi: [nghịch lý của Braess]
+  home: C21/01-strategic-games/06-sgam-potential
+  prerequisites: [congestion-game, nash-equilibrium]
+  mathlib: none
+- id: cournot-competition
+  term:
+    en: Cournot competition
+    vi: cạnh tranh Cournot
+  forms:
+    en: [Cournot game, Cournot duopoly, Cournot oligopoly]
+    vi: [trò chơi Cournot, song quyền Cournot, thiểu quyền Cournot]
+  home: C21/01-strategic-games/07-sgam-continuous
+  prerequisites: [nash-equilibrium, best-response]
+  mathlib: none
+- id: rationalizable-strategy
+  term:
+    en: rationalizable strategy
+    vi: chiến lược hợp lý hóa được
+  forms:
+    en: [rationalizable strategies]
+    vi: [các chiến lược hợp lý hóa được]
+  home: C21/01-strategic-games/08-sgam-interpretations
+  prerequisites: [never-best-response, iterated-strict-dominance]
+  mathlib: none
