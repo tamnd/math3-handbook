@@ -9007,3 +9007,80 @@
     vi: SimHash
   home: D15/07-dimension-reduction-nns/07-dimr-minhash
   prerequisites: [angle, standard-normal-distribution, locality-sensitive-hashing]
+
+# D6 Algebraic Combinatorics, Chapter 1
+- id: young-lattice
+  term:
+    en: "Young's lattice"
+    vi: dàn Young
+  home: D6/01-partitions-tableaux/02-ptab-lattice
+  prerequisites: [integer-partition, young-diagram, lattice-order]
+- id: skew-diagram
+  term:
+    en: skew diagram
+    vi: biểu đồ lệch
+  forms:
+    en: [skew diagrams, skew shape, skew shapes]
+    vi: [các biểu đồ lệch, hình dạng lệch, các hình dạng lệch]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [young-diagram, young-lattice]
+- id: horizontal-strip
+  term:
+    en: horizontal strip
+    vi: dải ngang
+  forms:
+    en: [horizontal strips]
+    vi: [các dải ngang]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram]
+- id: vertical-strip
+  term:
+    en: vertical strip
+    vi: dải dọc
+  forms:
+    en: [vertical strips]
+    vi: [các dải dọc]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram]
+- id: skew-tableau
+  term:
+    en: skew tableau
+    vi: bảng Young lệch
+  forms:
+    en: [skew tableaux]
+    vi: [các bảng Young lệch]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram, semistandard-tableau]
+- id: bender-knuth-involution
+  term:
+    en: Bender-Knuth involution
+    vi: phép đối hợp Bender-Knuth
+  forms:
+    en: [Bender-Knuth involutions]
+    vi: [các phép đối hợp Bender-Knuth]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-tableau, involution]
+- id: reverse-plane-partition
+  term:
+    en: reverse plane partition
+    vi: phân hoạch phẳng ngược
+  forms:
+    en: [reverse plane partitions]
+    vi: [các phân hoạch phẳng ngược]
+  home: D6/01-partitions-tableaux/05-ptab-hillman-grassl
+  prerequisites: [young-diagram, plane-partition]
+- id: hillman-grassl-correspondence
+  term:
+    en: Hillman-Grassl correspondence
+    vi: tương ứng Hillman-Grassl
+  home: D6/01-partitions-tableaux/05-ptab-hillman-grassl
+  prerequisites: [reverse-plane-partition, hook-length]
+- id: excited-diagram
+  term:
+    en: excited diagram
+    vi: biểu đồ kích thích
+  forms:
+    en: [excited diagrams]
+    vi: [các biểu đồ kích thích]
+  home: D6/01-partitions-tableaux/07-ptab-skew-counting
+  prerequisites: [skew-diagram]
