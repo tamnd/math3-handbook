@@ -1,0 +1,8 @@
+key: cagne2026
+type: preprint
+authors: [Pierre Cagne]
+title: "The James-Hopf invariant in univalent foundations: or how Brunerie's number is -2, yet again"
+year: 2026
+arxiv: "2612.07924"
+open: true
+note: Preprint, version 1 of 4 December 2026, not refereed. Its abstract claims a new proof that the Brunerie number is ±2, through the abelianized James-Hopf map, without cohomology rings or the Gysin sequence, formalized in Cubical Agda.

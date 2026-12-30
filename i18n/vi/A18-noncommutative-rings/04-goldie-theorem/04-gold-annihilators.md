@@ -13,7 +13,7 @@ Hai điều kiện của Goldie trên một vành là chiều đều hữu hạn
 Một iđêan trái có dạng $\ell(X)$ là **linh hóa tử trái của một tập**, cụ thể là của tập $X \subseteq R$. Ta gọi gọn nó là một linh hóa tử trái, và gọi $r(X)$ là một linh hóa tử phải. Nếu $X \subseteq Y$, thì $\ell(Y) \subseteq \ell(X)$ và $r(Y) \subseteq r(X)$. Mỗi $x \in X$ thỏa $\ell(X) x = 0$, nên $X \subseteq r(\ell(X))$. Tương tự, $X \subseteq \ell(r(X))$.
 
 ::: definition def:gold-goldie (Vành Goldie trái) {lean="none: Mathlib has no uniform dimension"}
-Một vành $R$ là một **vành Goldie** trái, hay $R$ là Goldie trái, khi nó thỏa hai điều kiện dưới đây.
+Một vành $R$ là một **vành Goldie trái**, hay $R$ là Goldie trái, khi nó thỏa hai điều kiện dưới đây.
 
 1. $\operatorname{u.dim} R < \infty$, khi xem $R$ là môđun trái trên chính nó.
 2. Mọi dây chuyền $\ell(X_1) \subseteq \ell(X_2) \subseteq \cdots$ các linh hóa tử trái đều dừng.

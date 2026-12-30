@@ -1,0 +1,9 @@
+title: "Bước ngẫu nhiên trên đồ thị: thời gian chạm, thời gian phủ và mạng điện"
+budget: 28
+concepts: [cover-time, electrical-network, effective-resistance, thomson-principle, rayleigh-monotonicity, commute-time, matthews-bound, lollipop-graph, schoning-algorithm, aldous-broder-algorithm, loop-erased-random-walk, wilson-algorithm]
+figures: [d15-rwg-c4, d15-rwg-network, d15-rwg-series, d15-rwg-lollipop, d15-rwg-sat, d15-rwg-loop-erase, d15-rwg-wilson]
+sources: [doylesnell1984, lyonsperes2016, aleliunas1979, chandraetal1996, tetali1991, matthews1988, feige1995, papadimitriou1991, schoning1999, broder1989, aldous1990, wilson1996, levin2017, brightwellwinkler1990, kirchhoff1847, openai2026am, mathlib2026]
+source: content/D15-randomized-algorithms/05-random-walks-electrical/chapter.yaml
+source_hash: "48a74bbc"
+translator: agent
+reviewed_by: ""

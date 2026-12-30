@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A18-noncommutative-rings/04-goldie-theorem/solutions.md
-source_hash: "98cafe7b"
+source_hash: "19596943"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:gold-uniform-dimension
 
 1. $\mathbb{Z}/12 \cong \mathbb{Z}/4 \oplus \mathbb{Z}/3$, và $\mathbb{Z}$ là đều. Vậy chiều đều là $1 + 1 + 1 = 3$.
-2. Chẳng hạn $2\mathbb{Z} \oplus \mathbb{Z}$. Nó cốt yếu theo @prop:gold-dimension-rules[1], vì $\operatorname{u.dim} \mathbb{Z}^2 = 2$.
+2. Chẳng hạn $2\mathbb{Z} \oplus \mathbb{Z}$. Nó cốt yếu theo @prop:gold-dimension-rules[1], vì chiều đều của nó bằng $2 = \operatorname{u.dim} \mathbb{Z}^2$.
 3. Có: với $u, v \in \mathbb{Q}$ khác không, có các số nguyên khác không $m, n$ với $mu = nv$, nên hai nhóm con khác không luôn có giao khác không. Không: $\mathbb{Q}(1, 0) \cap \mathbb{Q}(0, 1) = 0$.
 :::
 
@@ -65,7 +65,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:gold-domain-ideals
-Cho $I \neq 0$ là một iđêan và $J \neq 0$ là một môđun con của $R$, tức là một iđêan khác. Lấy $a \in I$ và $b \in J$ khác không. Khi đó $ab \neq 0$, vì $R$ là một miền, và $ab \in I \cap J$. Vậy $I \cap J \neq 0$, và $I \subseteq_e R$.
+Cho $I \neq 0$ là một iđêan và $J \neq 0$ là một môđun con của $R$, tức là cũng là một iđêan. Lấy $a \in I$ và $b \in J$ khác không. Khi đó $ab \neq 0$, vì $R$ là một miền, và $ab \in I \cap J$. Vậy $I \cap J \neq 0$, và $I \subseteq_e R$.
 :::
 
 ::: solution exr:gold-udim-zn
@@ -85,7 +85,7 @@ Vành $\mathbb{Z}[x_1, x_2, \ldots]$ là một miền, vì mỗi tích của hai
 :::
 
 ::: solution exr:gold-udim-additive
-Cho $U_1 \oplus \cdots \oplus U_m \subseteq_e M$ và $V_1 \oplus \cdots \oplus V_n \subseteq_e N$ với các $U_i$ và $V_j$ đều. Theo @prop:gold-essential-rules[4], tổng $E$ của mọi $U_i$ và $V_j$ cốt yếu trong $M \oplus N$.
+Cho $U_1 \oplus \cdots \oplus U_m \subseteq_e M$ và $V_1 \oplus \cdots \oplus V_n \subseteq_e N$ với các môđun con đều $U_i$ và $V_j$. Theo @prop:gold-essential-rules[4], tổng $E$ của mọi $U_i$ và $V_j$ cốt yếu trong $M \oplus N$.
 
 Chứng minh của @thm:gold-uniform-dimension[3] chỉ dùng một tổng trực tiếp cốt yếu của các môđun con đều, và không dùng giả thiết rằng không có tổng trực tiếp vô hạn nào. Áp dụng cho $E$, nó chỉ ra rằng mỗi tổng trực tiếp các môđun con khác không của $M \oplus N$ có không quá $m + n$ số hạng. Vậy $M \oplus N$ không chứa tổng trực tiếp vô hạn nào, và khẳng định cuối của @thm:gold-uniform-dimension cho $\operatorname{u.dim}(M \oplus N) = m + n$.
 :::

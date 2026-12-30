@@ -70,13 +70,13 @@ Logic của phần 1 trong @thm:gold-goldie. Hàng trên dùng @prop:gold-singul
 ::: example ex:gold-group-ring (Vành nhóm của một nhóm cấp 2)
 Cho $R = \mathbb{Z}[C_2] = \{ a + bg : a, b \in \mathbb{Z} \}$ với $g^2 = 1$. Ánh xạ $\pi(a + bg) = (a + b, a - b)$ là một đồng cấu vành đơn ánh vào $\mathbb{Q} \times \mathbb{Q}$, và ảnh của nó là tập các cặp số nguyên cùng tính chẵn lẻ. Vành $R$ giao hoán và Noether, và $(a + bg)^2 = 0$ buộc $a^2 + b^2 = 0$, nên $R$ là nửa nguyên tố.
 
-Một phần tử chính quy khi và chỉ khi cả hai tọa độ của ảnh của nó khác không, vì ảnh chứa $(2, 0)$ và $(0, 2)$. Chẳng hạn $1 + 2g \mapsto (3, -1)$ là chính quy, còn $(1 + g)(1 - g) = 0$. Một cặp $(x, y) \in \mathbb{Q} \times \mathbb{Q}$ có mẫu số chung $n$ bằng $(2n)^{-1}$ nhân với $2n(x, y)$, và cặp sau nằm trong ảnh. Vậy $\mathbb{Q} \times \mathbb{Q}$ là vành các thương $Q(R)$, theo @def:oreq-left-fractions và @thm:oreq-localization. Nó nửa đơn nhưng không đơn, và thật vậy, $R$ không nguyên tố: $(1 + g) R (1 - g) = 0$.
+Một phần tử là chính quy khi và chỉ khi cả hai tọa độ của ảnh của nó khác không, vì ảnh chứa $(2, 0)$ và $(0, 2)$. Chẳng hạn $1 + 2g \mapsto (3, -1)$ là chính quy, còn $(1 + g)(1 - g) = 0$. Một cặp $(x, y) \in \mathbb{Q} \times \mathbb{Q}$ có mẫu số chung $n$ bằng $(2n)^{-1}$ nhân với $2n(x, y)$, và cặp sau nằm trong ảnh. Vậy $\mathbb{Q} \times \mathbb{Q}$ là vành các thương $Q(R)$, theo @def:oreq-left-fractions và @thm:oreq-localization. Nó nửa đơn nhưng không đơn, và thật vậy, $R$ không nguyên tố: $(1 + g) R (1 - g) = 0$.
 :::
 
 ::: example ex:gold-triangular-fractions (Không có vành các thương nửa đơn)
-Gọi $T$ là vành các ma trận tam giác trên cỡ $2 \times 2$ trên $\mathbb{Z}$, tức là vành của @ex:prsr-triangular. Vành này Noether, nên nó là Goldie trái, nhưng iđêan $N$ gồm các ma trận có đường chéo bằng không thỏa $N^2 = 0$. Một ma trận có đường chéo $x, z$ với $xz \neq 0$ khả nghịch trên $\mathbb{Q}$, nên nó chính quy. Cho $M$ có hàng đầu $(x, y)$. Nếu $z = 0$, thì $E_{22} M = 0$. Nếu $x = 0$ và $z \neq 0$, thì $XM = 0$ với ma trận $X$ có các hàng $(z, -y)$ và $(0, 0)$.
+Gọi $T$ là vành gồm các ma trận tam giác trên cỡ $2 \times 2$ với phần tử trong $\mathbb{Z}$, tức là vành của @ex:prsr-triangular. Vành này Noether, nên nó là Goldie trái, nhưng iđêan $N$ gồm các ma trận có đường chéo bằng không thỏa $N^2 = 0$. Một ma trận có đường chéo $x, z$ với $xz \neq 0$ khả nghịch trên $\mathbb{Q}$, nên nó chính quy. Cho $M$ có hàng đầu $(x, y)$. Nếu $z = 0$, thì $E_{22} M = 0$. Nếu $x = 0$ và $z \neq 0$, thì $XM = 0$ với ma trận $X$ có các hàng $(z, -y)$ và $(0, 0)$.
 
-Vậy $C$ là tập các ma trận có $xz \neq 0$. Như trong @sec:gold-opening, vành $T_2(\mathbb{Q})$ các ma trận tam giác trên trên $\mathbb{Q}$ là $C^{-1} T$. Theo phần 1 của định lý, nó không nửa đơn, vì $T$ không nửa nguyên tố.
+Vậy $C$ là tập các ma trận có $xz \neq 0$. Như trong @sec:gold-opening, vành $T_2(\mathbb{Q})$ gồm các ma trận tam giác trên với phần tử trong $\mathbb{Q}$ là $C^{-1} T$. Theo phần 1 của định lý, nó không nửa đơn, vì $T$ không nửa nguyên tố.
 :::
 
 ::: check chk:gold-goldie

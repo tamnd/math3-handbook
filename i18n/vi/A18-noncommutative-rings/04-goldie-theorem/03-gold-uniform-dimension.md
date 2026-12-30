@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một không gian vectơ có số chiều vì mọi cơ sở của nó có cùng số phần tử. Một môđun không chứa tổng trực tiếp vô hạn nào có một loại số chiều yếu hơn: hai tổng trực tiếp cốt yếu bất kỳ của những môđun con đều luôn có cùng số số hạng.
+Một không gian vectơ có số chiều vì mọi cơ sở của nó có cùng số phần tử. Một môđun không chứa tổng trực tiếp vô hạn nào có một loại số chiều yếu hơn: hai tổng trực tiếp cốt yếu bất kỳ, có các số hạng là môđun con đều, thì có cùng số số hạng.
 
 ## Tổng trực tiếp
 
@@ -19,7 +19,7 @@ Cho $M$ là một môđun không chứa tổng trực tiếp vô hạn nào củ
 
 1. Nếu $M \neq 0$, thì $M$ có một môđun con đều.
 2. Có các môđun con đều $U_1, \ldots, U_n$ của $M$, với một $n \geq 0$ nào đó, sao cho $U_1 \oplus \cdots \oplus U_n \subseteq_e M$.
-3. Cho $U_1 \oplus \cdots \oplus U_n \subseteq_e M$ với mỗi $U_i$ đều. Nếu $V_1 \oplus \cdots \oplus V_m$ là một tổng trực tiếp của các môđun con khác không của $M$, thì $m \leq n$.
+3. Cho $U_1 \oplus \cdots \oplus U_n \subseteq_e M$ với mỗi $U_i$ là môđun đều. Nếu $V_1 \oplus \cdots \oplus V_m$ là một tổng trực tiếp của các môđun con khác không của $M$, thì $m \leq n$.
 
 Vậy số $n$ trong phần 2 như nhau với mọi cách chọn các $U_i$.
 :::
@@ -50,7 +50,7 @@ Các bước đổi trong phần 3 của @thm:gold-uniform-dimension, với $n =
 
 Nếu $M$ không chứa tổng trực tiếp vô hạn nào của các môđun con khác không, thì **chiều đều** (uniform dimension) của $M$ là số $n$ của @thm:gold-uniform-dimension, ký hiệu $\operatorname{u.dim} M$. Trong trường hợp ngược lại, ta đặt $\operatorname{u.dim} M = \infty$. Vậy $\operatorname{u.dim} M = 0$ khi và chỉ khi $M = 0$, và $\operatorname{u.dim} M = 1$ khi và chỉ khi $M$ là đều. Phần 3 nói rằng $\operatorname{u.dim} M$ chặn trên số số hạng của mọi tổng trực tiếp các môđun con khác không của $M$.
 
-Chứng minh không hề dùng một điều kiện dây chuyền nào trên các môđun con. Nó chỉ dùng sự kiện rằng các tổng trực tiếp của các môđun con khác không không thể vô hạn. Các phần 1 và 2 chọn vô hạn lần, mỗi lần sau lần trước; phần 3 không chọn lần nào.
+Chứng minh không hề dùng một điều kiện dây chuyền nào trên các môđun con. Nó chỉ dùng sự kiện rằng không có tổng trực tiếp vô hạn nào của các môđun con khác không. Các phần 1 và 2 chọn vô hạn lần, mỗi lần sau lần trước; phần 3 không chọn lần nào.
 
 ## Ví dụ
 
@@ -74,7 +74,7 @@ Cho $M$ là một môđun với $\operatorname{u.dim} M = n < \infty$.
 :::
 
 ::: proof
-1. Một tổng trực tiếp các môđun con của $N$ là một tổng trực tiếp trong $M$, nên $N$ không chứa tổng trực tiếp vô hạn nào. Theo @thm:gold-uniform-dimension[2], có $U_1 \oplus \cdots \oplus U_k \subseteq_e N$ với các $U_i$ đều. Đây là $k$ môđun con khác không của $M$ có tổng trực tiếp, nên $k \leq n$ theo @thm:gold-uniform-dimension[3]. Nếu $N \subseteq_e M$, thì $U_1 \oplus \cdots \oplus U_k \subseteq_e M$ theo @prop:gold-essential-rules[1], và khẳng định cuối của @thm:gold-uniform-dimension cho $k = n$. Nếu $N$ không cốt yếu, thì có một $X$ khác không với $X \cap N = 0$. Nó có một môđun con đều $U$, và $U_1 \oplus \cdots \oplus U_k \oplus U$ là một tổng trực tiếp của $k + 1$ môđun con khác không của $M$. Vậy $k + 1 \leq n$, và $k < n$.
+1. Một tổng trực tiếp các môđun con của $N$ là một tổng trực tiếp trong $M$, nên $N$ không chứa tổng trực tiếp vô hạn nào. Theo @thm:gold-uniform-dimension[2], có $U_1 \oplus \cdots \oplus U_k \subseteq_e N$ với các môđun con đều $U_i$. Đây là $k$ môđun con khác không của $M$ có tổng trực tiếp, nên $k \leq n$ theo @thm:gold-uniform-dimension[3]. Nếu $N \subseteq_e M$, thì $U_1 \oplus \cdots \oplus U_k \subseteq_e M$ theo @prop:gold-essential-rules[1], và khẳng định cuối của @thm:gold-uniform-dimension cho $k = n$. Nếu $N$ không cốt yếu, thì có một $X$ khác không với $X \cap N = 0$. Nó có một môđun con đều $U$, và $U_1 \oplus \cdots \oplus U_k \oplus U$ là một tổng trực tiếp của $k + 1$ môđun con khác không của $M$. Vậy $k + 1 \leq n$, và $k < n$.
 2. Ánh xạ $f$ là một đẳng cấu từ $M$ lên $f(M)$. Nó biến một tổng trực tiếp cốt yếu của $n$ môđun con đều của $M$ thành một tổng như vậy của $f(M)$, vì một đẳng cấu giữ nguyên các môđun con, các giao và các tổng. Vậy $\operatorname{u.dim} f(M) = n$, và $f(M) \subseteq_e M$ theo phần 1.
 :::
 

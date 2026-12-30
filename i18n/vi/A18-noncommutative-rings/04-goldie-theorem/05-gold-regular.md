@@ -28,7 +28,7 @@ Cho $R \neq 0$ là một vành nửa nguyên tố Goldie trái, và cho $E$ là 
 
 Chứng minh có bốn bước.
 
-1. Một iđêan trái khác không không nil, theo @lem:prsr-utumi, nên nó chứa một $a \neq 0$ với $\ell(a) = \ell(a^2)$.
+1. Một iđêan trái khác không thì không phải là nil, theo @lem:prsr-utumi, nên nó chứa một $a \neq 0$ với $\ell(a) = \ell(a^2)$.
 2. Chọn các phần tử như vậy $a_1, a_2, \ldots$, mỗi phần tử nằm trong $E$ và trong các linh hóa tử trái của những phần tử trước nó.
 3. Tổng của các $R a_j$ là tổng trực tiếp, nên có không quá $\operatorname{u.dim} R$ phần tử như vậy.
 4. Khi việc chọn dừng, $c = a_1 + \cdots + a_m$ có $\ell(c) = 0$, và @prop:gold-left-regular kết thúc chứng minh.
@@ -54,7 +54,7 @@ Bước 4. Đặt $c = a_1 + \cdots + a_m \in E$, và cho $sc = 0$. Khi đó $s 
 Các lần chọn trong chứng minh của @thm:gold-regular-element với $m = 3$. Mỗi $a_{j+1}$ nằm trong $K_j = E \cap \ell(a_1) \cap \cdots \cap \ell(a_j)$ nhưng không nằm trong $K_{j+1}$, theo @eq:gold-ra-meets. Quá trình dừng tại $K_3 = 0$, và $c = a_1 + a_2 + a_3$.
 :::
 
-Vành phải là nửa nguyên tố. Trong $\mathbb{Z}/4$, một vành Noether trái nhưng không nửa nguyên tố, iđêan trái $\{0, 2\}$ là cốt yếu, nhưng $2$ không chính quy. Ngược lại, nếu $\operatorname{u.dim} R < \infty$, thì một iđêan trái không cốt yếu không bao giờ chứa một phần tử chính quy $c$, vì $Rc$ cốt yếu theo @prop:gold-dimension-rules[2]. Không có chiều hữu hạn thì điều này sai. Trong $k\langle a, b \rangle$, phần tử chính quy $a$ nằm trong $Ra$, và $Ra$ không cốt yếu, vì $Ra \cap Rb = 0$ với $R = k\langle a, b \rangle$.
+Vành cần phải là nửa nguyên tố. Trong $\mathbb{Z}/4$, một vành Noether trái nhưng không nửa nguyên tố, iđêan trái $\{0, 2\}$ là cốt yếu, nhưng $2$ không chính quy. Ngược lại, nếu $\operatorname{u.dim} R < \infty$, thì một iđêan trái không cốt yếu không bao giờ chứa một phần tử chính quy $c$, vì $Rc$ cốt yếu theo @prop:gold-dimension-rules[2]. Không có chiều hữu hạn thì điều này sai. Trong $k\langle a, b \rangle$, phần tử chính quy $a$ nằm trong $Ra$, và $Ra$ không cốt yếu, vì $Ra \cap Rb = 0$ với $R = k\langle a, b \rangle$.
 
 ## Một ví dụ trong các ma trận nguyên
 

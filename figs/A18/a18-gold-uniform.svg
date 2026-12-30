@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.6pt" height="168.94pt" viewBox="0 0 210.6 168.94">
 <!-- figure a18-gold-uniform from figs/A18/a18-gold-uniform.py, function draw; fig:gold-uniform -->
-<metadata id="m3-figure">{"name": "a18-gold-uniform", "source": "figs/A18/a18-gold-uniform.py", "function": "draw", "labels": ["fig:gold-uniform"], "sha256": "8879eead89951d0315750d989f7b305a195c83040884a883e3e5581a8b157be1", "alt": "Three rows of boxes show families of submodules. Top: the essential sum of U 1, U 2 and U 3. Next row: V 1 and V 2. An arrow, marked W equals V 2 meets U 3 in 0, leads to the row U 3 and V 2. A second arrow, marked U 3 meets U 1 in 0, leads to the row U 3 and U 1."}</metadata>
+<metadata id="m3-figure">{"name": "a18-gold-uniform", "source": "figs/A18/a18-gold-uniform.py", "function": "draw", "labels": ["fig:gold-uniform"], "sha256": "429ca33371a3a54f8c00e7642ed7f961cfe5d9e8cb8ea839f5c56a0eaeb1f739", "alt": "Three rows of boxes show families of submodules. Top: the essential sum of U 1, U 2 and U 3. Next row: V 1 and V 2. An arrow, marked W equals V 2 and W meets U 3 in 0, leads to the row U 3 and V 2. A second arrow, marked W equals U 3 and W meets U 1 in 0, leads to the row U 3 and U 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
