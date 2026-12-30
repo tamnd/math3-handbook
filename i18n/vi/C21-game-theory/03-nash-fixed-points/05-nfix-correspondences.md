@@ -70,7 +70,7 @@ $m$ liên tục. Nếu không, có $\varepsilon > 0$ và $\theta_k \to \theta$ v
 ## Các phản ứng tốt nhất
 
 Cho $G$ là một trò chơi hữu hạn. **Ánh xạ phản ứng tốt nhất** của người chơi $i$ là
-$$ B_i(\sigma_{-i}) = \{ \sigma_i \in \Delta(S_i) : u_i(\sigma_i, \sigma_{-i}) \ge u_i(\tau_i, \sigma_{-i}) \text{ for all } \tau_i \in \Delta(S_i) \} . $$
+$$ B_i(\sigma_{-i}) = \{ \sigma_i \in \Delta(S_i) : u_i(\sigma_i, \sigma_{-i}) \ge u_i(\tau_i, \sigma_{-i}) \text{ với mọi } \tau_i \in \Delta(S_i) \} . $$
 Theo @prop:sgam-multilinear, phần 4, $B_i(\sigma_{-i})$ là tập các chiến lược hỗn hợp có giá nằm trong $\mathrm{BR}_i(\sigma_{-i})$ của @def:sgam-best-response. Nó là bao lồi của các chiến lược thuần này, nên nó khác rỗng, lồi và compact. Áp dụng @prop:nfix-maximum với $\Theta = \prod_{j \ne i} \Delta(S_j)$, với ánh xạ đa trị hằng $C(\sigma_{-i}) = \Delta(S_i)$, ánh xạ này nửa liên tục trên và nửa liên tục dưới theo Berge, và với $f = u_i$. Vậy $B_i$ nửa liên tục trên theo Berge, và theo @prop:nfix-closed-graph nó có đồ thị đóng.
 
 Đặt $B(\sigma) = B_1(\sigma_{-1}) \times \dots \times B_n(\sigma_{-n})$. Khi đó $B \colon \Sigma \rightrightarrows \Sigma$ có các giá trị lồi compact khác rỗng và có đồ thị đóng, vì một giới hạn trong tích là một giới hạn trong mỗi thừa số. Theo @def:sgam-nash-equilibrium, một bộ chiến lược $\sigma$ là một cân bằng khi và chỉ khi $\sigma \in B(\sigma)$. Vậy các cân bằng là các điểm bất động của $B$. Trong trò khớp đồng xu, đồ thị của $B_1$ là bậc thang của đoạn văn đầu, với một đoạn thẳng đứng tại $q = \frac12$. Đồ thị này đóng, và $B_1$ không nửa liên tục dưới theo Berge tại $q = \frac12$.

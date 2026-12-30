@@ -15,7 +15,7 @@ Cho $f \colon K \to K$ và $\delta > 0$. Một điểm $x \in K$ là một **đi
 ## Một điểm xuất phát cho phép đi
 
 Một đường đi qua các cửa bắt đầu tại một cửa trên mặt $v_n = 0$. Có thể có nhiều cửa như vậy, và để tìm một cửa ta có thể phải gán nhãn cho cả mặt. Cách thoát của Kuhn là thêm một lớp điểm có các nhãn cố định [@kuhn1968]. Ta dùng một dạng của cách này hợp với lưới của ta. Cho $n \ge 1$ và $k \ge 1$, và cho $\lambda$ là phép gán nhãn của Bước 1 của @thm:nfix-brouwer trên $V_k$. Trên $V_{k + 1}$, đặt
-$$ \mu(w) = \lambda(w - e_n) \ \text{ if } w_n \ge 1 , \qquad \mu(w) = \max \operatorname{supp} w \ \text{ if } w_n = 0 . $$
+$$ \mu(w) = \lambda(w - e_n) \ \text{ nếu } w_n \ge 1 , \qquad \mu(w) = \max \operatorname{supp} w \ \text{ nếu } w_n = 0 . $$
 Trong cả hai trường hợp $\mu(w) \in \operatorname{supp} w$, nên $\mu$ là một phép gán nhãn Sperner của $V_{k + 1}$. Nó có ba tính chất có ích.
 
 1. Mặt $w_n = 0$ có đúng một cửa. Một ô đủ nhãn của mặt có một điểm có nhãn $0$, đó là đỉnh $(k + 1) e_0$. Theo @eq:nfix-near, các điểm khác của ô có $w_0 \ge k$, nên chúng nằm trong số các điểm $k e_0 + e_j$, $j = 1, \dots, n - 1$, với các nhãn $j$. $n$ điểm này lập thành một ô Kuhn của mặt, với gốc $(k, \dots, k)$ và hoán vị $(n - 1, \dots, 1)$, và ô đó đủ nhãn. Theo @lem:nfix-doors, phần 2, nó là cửa duy nhất trên mặt, và nó nằm trong đúng một ô Kuhn của $V_{k + 1}$. Theo @lem:nfix-kuhn-cells, phần 3, đó là ô với $z = (k, \dots, k)$ và $\pi = (n, n - 1, \dots, 1)$.
@@ -54,7 +54,7 @@ Cận $n! (k + 1)^n$ tăng nhanh theo $n$, và với $n$ cố định nó tăng 
 Với một hàm Brouwer rời rạc trên lưới $\{ 1, \dots, m \}^d$, độ phức tạp truy vấn tất định của việc tìm một điểm bất động là $\Theta(m^{d - 1})$, và độ phức tạp truy vấn ngẫu nhiên là $\Omega(m)^{d - 1}$ [@chenteng2007].
 :::
 
-Hai mô hình rời rạc khác nhau, nhưng các cận gần nhau. Trên một lưới cạnh $m$ trong số chiều $d$, mọi phương pháp có thể cần cỡ $m^{d - 1}$ truy vấn. Phép đi trên $V_k$ dùng nhiều nhất $n! (k + 1)^n$, cỡ $k^n$ với $n$ cố định. Với các trò chơi hữu hạn, ánh xạ có một mô tả ngắn, và câu hỏi trở thành một câu hỏi về các lớp độ phức tạp. Chương 4 xét câu hỏi này cho các trò chơi hai ma trận.
+Hai mô hình rời rạc khác nhau, nhưng các cận gần nhau. Trên một lưới $d$ chiều có cạnh $m$, mọi phương pháp có thể cần cỡ $m^{d - 1}$ truy vấn. Phép đi trên $V_k$ dùng nhiều nhất $n! (k + 1)^n$, cỡ $k^n$ với $n$ cố định. Với các trò chơi hữu hạn, ánh xạ có một mô tả ngắn, và câu hỏi trở thành một câu hỏi về các lớp độ phức tạp. Chương 4 xét câu hỏi này cho các trò chơi hai ma trận.
 
 ## Trò chơi Hex
 

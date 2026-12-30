@@ -33,7 +33,7 @@ Lưới $V_3$ với $n = 2$, bên trái, và ảnh của nó qua các tổng ri�
 ## Các ô Kuhn
 
 ::: definition def:nfix-kuhn-cell (Ô Kuhn) {lean="none: không dự định nối với Lean"}
-Cho $n \ge 1$, cho $z \in \mathbb{Z}^n$, và cho $\pi$ là một [[permutation|hoán vị]] của $\{ 1, \dots, n \}$. Đặt $y^0 = z$ và $y^j = y^{j - 1} + e_{\pi(j)}$ với $j = 1, \dots, n$. Tập $\{ y^0, \dots, y^n \}$ là chuỗi của $(z, \pi)$. Nếu mọi điểm của nó nằm trong $Y_k$, thì $n + 1$ điểm tương ứng của $V_k$ lập thành một **ô Kuhn** của $V_k$. Một mặt bên của một chuỗi hay của một ô là một tập con gồm $n$ điểm của nó. Với $n = 0$, ô duy nhất là điểm $(k)$.
+Cho $n \ge 1$, cho $z \in \mathbb{Z}^n$, và cho $\pi$ là một [[permutation|hoán vị]] của $\{ 1, \dots, n \}$. Đặt $y^0 = z$ và $y^j = y^{j - 1} + e_{\pi(j)}$ với $j = 1, \dots, n$. Tập $\{ y^0, \dots, y^n \}$ là chuỗi của $(z, \pi)$. Nếu mọi điểm của nó nằm trong $Y_k$, thì $n + 1$ điểm tương ứng của $V_k$ lập thành một **ô Kuhn** của $V_k$. Một mặt tối đa của một chuỗi hay của một ô là một tập con gồm $n$ điểm của nó. Với $n = 0$, ô duy nhất là điểm $(k)$.
 :::
 
 Bước từ $y^{j - 1}$ đến $y^j$ cộng $1$ vào $y_{\pi(j)}$. Trong các tọa độ $v$, bước này cộng $1$ vào $v_{\pi(j) - 1}$ và trừ $1$ khỏi $v_{\pi(j)}$. Vậy hai điểm $y^a$ và $y^b$ với $a < b$ khác nhau bởi tổng các $e_j$ trên tập $J = \{ \pi(a + 1), \dots, \pi(b) \}$ gồm các chỉ số phân biệt. Khi đó $v_i$ thay đổi một lượng $[i + 1 \in J] - [i \in J]$, trong đó $[P]$ bằng $1$ nếu $P$ đúng và bằng $0$ nếu không. Điều này cho sự kiện mà ta dùng nhiều nhất: với hai điểm $u$, $u'$ của cùng một chuỗi,
@@ -49,8 +49,8 @@ Các ô Kuhn của $V_6$ với $n = 2$, trong các tọa độ $y$, bên trái, 
 Cho $n \ge 1$ và $k \ge 1$.
 
 1. Một chuỗi xác định $z$ và $\pi$.
-2. Cho $F$ là một mặt bên của chuỗi $C$ của $(z, \pi)$. Có đúng một chuỗi khác $C'$ chứa $F$. Nếu $C$ là một ô Kuhn của $V_k$ và $C'$ không phải, thì có một $i$ với $v_i = 0$ tại mọi điểm của $F$.
-3. Cho $F$ là một mặt bên của một ô Kuhn của $V_k$ với $v_n = 0$ tại mọi điểm của $F$. Bỏ tọa độ cuối của các điểm này. Khi đó $F$ trở thành một ô Kuhn của lưới $V_k$ có số chiều $n - 1$, mọi ô Kuhn của lưới đó đều có được theo cách này, và mỗi $F$ như vậy nằm trong đúng một ô Kuhn của $V_k$.
+2. Cho $F$ là một mặt tối đa của chuỗi $C$ của $(z, \pi)$. Có đúng một chuỗi khác $C'$ chứa $F$. Nếu $C$ là một ô Kuhn của $V_k$ và $C'$ không phải, thì có một $i$ với $v_i = 0$ tại mọi điểm của $F$.
+3. Cho $F$ là một mặt tối đa của một ô Kuhn của $V_k$ với $v_n = 0$ tại mọi điểm của $F$. Bỏ tọa độ cuối của các điểm này. Khi đó $F$ trở thành một ô Kuhn của lưới $V_k$ có số chiều $n - 1$, mọi ô Kuhn của lưới đó đều có được theo cách này, và mỗi $F$ như vậy nằm trong đúng một ô Kuhn của $V_k$.
 :::
 
 ::: proof
@@ -66,12 +66,12 @@ Bây giờ cho $C$ nằm trong $Y_k$ còn $C'$ thì không. Khi đó $w \notin Y
 
 3. Các điểm có $v_n = 0$ là các điểm có $y_n = k$. Cho $C$ là chuỗi của $(z, \pi)$ trong $Y_k$, và cho $\pi(j_0) = n$. Dọc theo chuỗi, $y_n$ bằng $z_n$ cho đến $y^{j_0 - 1}$ và bằng $z_n + 1$ từ $y^{j_0}$ trở đi. Vì $y_n \le k$ trên $C$, nhiều nhất $n + 1 - j_0$ điểm $y^{j_0}, \dots, y^n$ có $y_n = k$. Mặt bên $F$ có $n$ điểm như vậy, nên $j_0 = 1$, $z_n = k - 1$ và $F = \{ y^1, \dots, y^n \}$. Khi bỏ tọa độ cuối, $F$ là chuỗi của $(z_1, \dots, z_{n - 1})$ và $(\pi(2), \dots, \pi(n))$. $n - 1$ tổng riêng đầu tiên của $(v_0, \dots, v_{n - 1})$ là $y_1, \dots, y_{n - 1}$, nên $F$ là một ô Kuhn của lưới nhỏ hơn. Vậy $C$ được xác định bởi $F$: nó là chuỗi của $z = (z', k - 1)$ và $\pi = (n, \pi')$, trong đó $z'$ và $\pi'$ thuộc về $F$.
 
-Với $n = 1$, mặt là điểm $y_1 = k$, ô là $\{ k - 1, k \}$, và các khẳng định là rõ ràng. Cho $n \ge 2$. Ngược lại, cho $(z', \pi')$ cho một ô Kuhn của lưới nhỏ hơn. Điểm trên cùng $z' + (1, \dots, 1)$ của nó nằm trong $Y_k$ có số chiều $n - 1$, nên $z'_{n - 1} \le k - 1$. Khi đó điểm $(z', k - 1)$ nằm trong $Y_k$, và các điểm khác $(y', k)$ của chuỗi của $(z', k - 1)$ và $(n, \pi')$ cũng vậy. Chuỗi này là một ô Kuhn của $V_k$ có mặt bên $F$. Theo phần 2, chuỗi khác duy nhất đi qua $F$ thêm điểm $y^n + e_n$, mà tọa độ $y_n = k + 1$ của nó quá lớn. Vậy $F$ nằm trong đúng một ô Kuhn của $V_k$.
+Với $n = 1$, mặt là điểm $y_1 = k$, ô là $\{ k - 1, k \}$, và các khẳng định là rõ ràng. Cho $n \ge 2$. Ngược lại, cho $(z', \pi')$ cho một ô Kuhn của lưới nhỏ hơn. Điểm trên cùng $z' + (1, \dots, 1)$ của nó nằm trong $Y_k$ có số chiều $n - 1$, nên $z'_{n - 1} \le k - 1$. Khi đó điểm $(z', k - 1)$ nằm trong $Y_k$, và các điểm khác $(y', k)$ của chuỗi của $(z', k - 1)$ và $(n, \pi')$ cũng vậy. Chuỗi này là một ô Kuhn của $V_k$ có mặt tối đa $F$. Theo phần 2, chuỗi khác duy nhất đi qua $F$ thêm điểm $y^n + e_n$, mà tọa độ $y_n = k + 1$ của nó quá lớn. Vậy $F$ nằm trong đúng một ô Kuhn của $V_k$.
 :::
 
 ## Các cửa và bổ đề
 
-Cố định một phép gán nhãn Sperner $\lambda$ của $V_k$, với $n \ge 1$. Một **ô đủ nhãn** là một ô Kuhn mà $n + 1$ điểm của nó có các nhãn $0, 1, \dots, n$. Một cửa của một ô là một mặt bên mà $n$ nhãn của nó là $0, 1, \dots, n - 1$.
+Cố định một phép gán nhãn Sperner $\lambda$ của $V_k$, với $n \ge 1$. Một **ô đủ nhãn** là một ô Kuhn mà $n + 1$ điểm của nó có các nhãn $0, 1, \dots, n$. Một cửa của một ô là một mặt tối đa mà $n$ nhãn của nó là $0, 1, \dots, n - 1$.
 
 ::: lemma lem:nfix-doors (Các cửa) {lean="none: không dự định nối với Lean"}
 1. Một ô đủ nhãn có đúng một cửa. Mọi ô Kuhn khác không có cửa nào hoặc có hai cửa.
@@ -79,7 +79,7 @@ Cố định một phép gán nhãn Sperner $\lambda$ của $V_k$, với $n \ge 
 :::
 
 ::: proof
-1. Cho ô $C$ có một cửa $F = C \setminus \{ w \}$. Nếu $\lambda(w) = n$, thì $C$ đủ nhãn. Mọi mặt bên khác chứa $w$, nên có nhãn $n$ và không phải là một cửa. Nếu $\lambda(w) \ne n$, thì $\lambda(w)$ là nhãn của đúng một điểm $u \in F$, các nhãn khác của $F$ xuất hiện một lần, và các cửa của $C$ là $F$ và $C \setminus \{ u \}$. Một ô đủ nhãn có một cửa, là mặt bên không chứa điểm có nhãn $n$.
+1. Cho ô $C$ có một cửa $F = C \setminus \{ w \}$. Nếu $\lambda(w) = n$, thì $C$ đủ nhãn. Mọi mặt tối đa khác chứa $w$, nên có nhãn $n$ và không phải là một cửa. Nếu $\lambda(w) \ne n$, thì $\lambda(w)$ là nhãn của đúng một điểm $u \in F$, các nhãn khác của $F$ xuất hiện một lần, và các cửa của $C$ là $F$ và $C \setminus \{ u \}$. Một ô đủ nhãn có một cửa, là mặt tối đa không chứa điểm có nhãn $n$.
 
 2. Theo @lem:nfix-kuhn-cells, phần 2, có một $i$ với $v_i = 0$ trên cửa. Các nhãn của cửa nằm trong các giá, nên nhãn $i$ không xuất hiện trên cửa. Cửa có mọi nhãn $0, \dots, n - 1$, nên $i = n$. Trên mặt $v_n = 0$ ta có $\lambda(v) \in \operatorname{supp} v \subseteq \{ 0, \dots, n - 1 \}$, nên $\lambda$ là một phép gán nhãn Sperner của lưới nhỏ hơn, và cửa là đủ nhãn đối với nó. Chiều ngược lại là @lem:nfix-kuhn-cells, phần 3.
 :::

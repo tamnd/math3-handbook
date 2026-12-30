@@ -12,18 +12,18 @@ Mọi trò chơi hữu hạn đều có một cân bằng Nash. Chương này ch
 Ánh xạ Nash của trò khớp đồng xu. Điểm $(p, q)$ cho xác suất đưa ra mặt ngửa của hai người chơi. Mỗi mũi tên đi từ $(p, q)$ về phía ảnh của nó, với độ dài bằng một nửa. Các mũi tên quay theo chiều kim đồng hồ quanh điểm bất động duy nhất $(\frac12, \frac12)$.
 :::
 
-Chuỗi chứng minh ngắn. Bổ đề Sperner nói rằng một phép gán nhãn trên một lưới mịn trong một đơn hình có một ô nhỏ mang đủ mọi nhãn, và một đường đi qua các cửa từ ô này sang ô khác tìm ra ô đó. Một phép lấy giới hạn cho định lý Brouwer với mọi tập lồi compact, và khi đó ánh xạ Nash cho định lý Nash. Với các trò chơi có vô hạn chiến lược, các phản ứng tốt nhất lập thành một ánh xạ đa trị, và định lý điểm bất động Kakutani cho các cân bằng của các trò chơi lõm, như cạnh tranh Cournot có giới hạn công suất. Đường đi qua các cửa cũng là một thuật toán, và các mục cuối cho biết thuật toán đó tốn bao nhiêu và trò chơi Hex ẩn chứa cùng định lý đó như thế nào.
+Chuỗi chứng minh ngắn. Bổ đề Sperner nói rằng một phép gán nhãn trên một lưới mịn trong một đơn hình có một ô nhỏ mang đủ mọi nhãn, và một đường đi qua các cửa từ ô này sang ô khác tìm ra ô đó. Một phép lấy giới hạn cho định lý Brouwer với mọi tập lồi compact, và khi đó ánh xạ Nash cho định lý Nash. Với các trò chơi có vô hạn chiến lược, các phản ứng tốt nhất lập thành một ánh xạ đa trị, và định lý điểm bất động Kakutani cho các cân bằng của các trò chơi lõm, như cạnh tranh Cournot có giới hạn công suất. Phép đi qua các cửa cũng là một thuật toán, và các mục cuối cho biết thuật toán đó tốn bao nhiêu và trò chơi Hex ẩn chứa cùng định lý đó như thế nào.
 
 ## Mục tiêu
 
 Sau chương này bạn có thể:
 
-- chứng minh bổ đề Sperner trên lưới các ô Kuhn, và đi theo đường đi qua các cửa của nó bằng tay;
+- chứng minh bổ đề Sperner trên lưới các ô Kuhn, và đi theo phép đi qua các cửa của nó bằng tay;
 - chứng minh định lý điểm bất động Brouwer cho các tập lồi compact trong $\mathbb{R}^d$;
 - viết ra ánh xạ Nash của một trò chơi, và chứng minh rằng các điểm bất động của nó là các cân bằng Nash;
 - kiểm tra một ánh xạ đa trị có đồ thị đóng hay không, có nửa liên tục trên và nửa liên tục dưới theo Berge hay không, và áp dụng định lý cực đại;
 - chứng minh định lý điểm bất động Kakutani, và áp dụng nó cho các trò chơi lõm;
-- tính một điểm bất động xấp xỉ bằng đường đi qua các cửa, và nói vì sao trong trường hợp xấu nhất không phương pháp nào làm tốt hơn nhiều.
+- tính một điểm bất động xấp xỉ bằng phép đi qua các cửa, và nói vì sao trong trường hợp xấu nhất không phương pháp nào làm tốt hơn nhiều.
 
 ## Kiến thức cần có
 

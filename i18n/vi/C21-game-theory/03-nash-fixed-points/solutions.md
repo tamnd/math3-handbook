@@ -14,8 +14,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:nfix-sperner
-1. Các ô là $k$ đoạn thẳng $\{ (k - j, j), (k - j - 1, j + 1) \}$. Một mặt bên của một đoạn thẳng là một điểm, và một cửa là một điểm có nhãn $0$.
-2. Hai cửa. Các cửa là các mặt bên có các nhãn $\{ 0, 1 \}$, và mỗi điểm trong hai điểm có nhãn $0$ lập thành một cửa với điểm có nhãn $1$.
+1. Các ô là $k$ đoạn thẳng $\{ (k - j, j), (k - j - 1, j + 1) \}$. Một mặt tối đa của một đoạn thẳng là một điểm, và một cửa là một điểm có nhãn $0$.
+2. Hai cửa. Các cửa là các mặt tối đa có các nhãn $\{ 0, 1 \}$, và mỗi điểm trong hai điểm có nhãn $0$ lập thành một cửa với điểm có nhãn $1$.
 :::
 
 ::: answer chk:nfix-brouwer
@@ -92,7 +92,7 @@ Lấy $k = r$, nhãn $2$ tại các điểm có $v_2 \ge 1$, và nhãn $j \bmod 
 ::: solution exr:nfix-continuum
 Phản ứng tốt nhất của người chơi 1 đối với $y$ là $x = y$, và các phản ứng tốt nhất của người chơi 2 đối với $x$ cho $\max(x, 1 - x)^2 \ge \frac14$. Vậy một cân bằng thuần sẽ có $x = y$ và lợi ích $0$ cho người chơi 2, đây không phải là một phản ứng tốt nhất.
 
-Cho $\nu$ gán cho $0$ và $1$ xác suất $\frac12$ mỗi điểm. Đối với $x = \frac12$, mỗi $y$ được $(\frac12 - y)^2 \le \frac14$, bằng mức $\nu$ được. Đối với $\nu$, điểm $x$ được $-\frac12 (x^2 + (1 - x)^2) \le -\frac14$, với dấu bằng tại $x = \frac12$.
+Cho $\nu$ gán cho $0$ và $1$ xác suất $\frac12$ mỗi điểm. Đối với $x = \frac12$, mỗi $y$ được $(\frac12 - y)^2 \le \frac14$, không hơn mức mà $\nu$ được. Đối với $\nu$, điểm $x$ được $-\frac12 (x^2 + (1 - x)^2) \le -\frac14$, với dấu bằng tại $x = \frac12$.
 :::
 
 ::: solution exr:nfix-not-uhc

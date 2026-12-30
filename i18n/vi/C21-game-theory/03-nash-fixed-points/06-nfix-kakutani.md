@@ -20,7 +20,7 @@ Kế hoạch của chứng minh:
 - cho $\varepsilon \to 0$ dọc theo một dãy con: đồ thị đóng đưa các giới hạn của các $y_j$ vào $F(x)$, và tính lồi của $F(x)$ đưa $x$ vào $F(x)$.
 
 ::: proof
-Bước 1: một mạng hữu hạn. Cố định $\varepsilon > 0$ và đặt $s = \varepsilon / d$. Cắt $\mathbb{R}^d$ thành các khối lập phương $s m + [0, s)^d$ với $m \in \mathbb{Z}^d$. Chỉ hữu hạn khối trong số đó gặp tập bị chặn $K$. Chọn một điểm của $K$ trong mỗi khối này, và gọi các điểm đó là $x_1, \dots, x_N$. Hai điểm của cùng một khối khác nhau ít hơn $s$ ở mỗi tọa độ, nên khoảng cách giữa chúng nhỏ hơn $s \sqrt{d} \le \varepsilon$. Vậy mọi $x \in K$ có $|x - x_j| < \varepsilon$ với một $j$ nào đó.
+Bước 1: một ε-lưới hữu hạn. Cố định $\varepsilon > 0$ và đặt $s = \varepsilon / d$. Cắt $\mathbb{R}^d$ thành các khối lập phương $s m + [0, s)^d$ với $m \in \mathbb{Z}^d$. Chỉ hữu hạn khối trong số đó gặp tập bị chặn $K$. Chọn một điểm của $K$ trong mỗi khối này, và gọi các điểm đó là $x_1, \dots, x_N$. Hai điểm của cùng một khối khác nhau ít hơn $s$ ở mỗi tọa độ, nên khoảng cách giữa chúng nhỏ hơn $s \sqrt{d} \le \varepsilon$. Vậy mọi $x \in K$ có $|x - x_j| < \varepsilon$ với một $j$ nào đó.
 
 Bước 2: một ánh xạ liên tục. Đặt $\psi_j(x) = \max(0, \varepsilon - |x - x_j|)$. Mỗi $\psi_j$ liên tục, và $\sum_j \psi_j(x) > 0$ với mọi $x \in K$ theo Bước 1. Vậy
 $$ \phi_j = \frac{\psi_j}{\psi_1 + \dots + \psi_N} $$
