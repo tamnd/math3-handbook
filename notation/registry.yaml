@@ -555,6 +555,8 @@ symbols:
         meaning: 'the commute time $H(u, v) + H(v, u)$'
       - scope: F12/03-greek-mathematics
         meaning: 'the area of a circle of radius r'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the fundamental circuit of an element f outside a base B, as C(f, B)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -1186,6 +1188,9 @@ symbols:
         meaning: 'the circumradius of a convex body K, as R(K)'
       - scope: D15/05-random-walks-electrical
         meaning: 'the effective resistance between $u$ and $v$'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the rank generating polynomial T(M; u + 1, v + 1) of a matroid, as R(M; u, v)'
+        concept: rank-generating-polynomial
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -4928,6 +4933,8 @@ symbols:
         meaning: 'the polydisc of the z with \pi|z_j|^2 < a_j for all j, as P(a_1, ..., a_n)'
       - scope: G26/08-isoperimetric
         meaning: 'the perimeter of a Borel set E, as P(E)'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the chromatic polynomial of a multigraph G, as P(G, t)'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -5305,6 +5312,8 @@ symbols:
         meaning: 'the torsion of an h-cobordism W on V, an element of the Whitehead group, as \tau(W, V)'
       - scope: D15/05-random-walks-electrical
         meaning: 'the number of spanning trees of $G$'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the number of spanning trees of a multigraph G, as \tau(G)'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -6206,6 +6215,9 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'the Toeplitz operator f \mapsto P(af) on H^2, as T(a)'
         concept: toeplitz-operator
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the Tutte polynomial of a matroid M or a multigraph G, as T(M; x, y) and T(G; x, y)'
+        concept: tutte-polynomial
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -7313,6 +7325,8 @@ symbols:
         concept: stable-matching
       - scope: G26/10-polar-bodies
         meaning: 'the least value of vol((K - z)^\circ) over the interior points z of a convex body K, as M(K)'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the matroid of a linear code C, the matroid of the columns of a matrix whose rows form a basis of C, as M(C)'
   # D3 Graph Theory, Chapter 7
   - latex: '\operatorname{ch}(.)'
     meaning: the choice number of the graph G, the least k such that G is k-choosable
@@ -8252,6 +8266,8 @@ symbols:
         meaning: 'the number c = m/n of bits per key'
       - scope: G27/01-peano-curves
         meaning: the binary map of the Cantor set C onto I
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the number of components of a multigraph'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8373,6 +8389,8 @@ symbols:
         meaning: 'the drift of a controlled diffusion, as b(x, u), and the coefficient of the control in the regulator'
       - scope: F12/02-mesopotamia-and-egypt
         meaning: the short side of a row of Plimpton 322
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the weight of f(M / e) in the rule of a Tutte-Grothendieck invariant'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -8622,6 +8640,9 @@ symbols:
         meaning: 'a perturbation function of a problem, as F(x, u)'
       - scope: G26/02-convex-bodies
         meaning: 'the face of a convex body K in the direction u, as F(K, u)'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the number of nowhere-zero flows on G with values in an abelian group, as F(G; \Gamma), and the flow polynomial F(G, k)'
+        concept: flow-polynomial
   - latex: 'F_{.}'
     meaning: the upper alpha point F_{m,n,alpha} of the F distribution with m and n degrees of freedom
     concept: f-distribution
@@ -14103,6 +14124,8 @@ symbols:
         meaning: 'the entire function \sum a_n t^n/n! of Borel''s method for a series with the terms a_n, as a(t)'
       - scope: A15/03-schur-zassenhaus-hall
         meaning: 'the image a(g) of g in G under the automorphism that belongs to a in A'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the number of acyclic orientations of a multigraph G, as a(G)'
   - latex: '\langle ., . \rangle_\pi'
     meaning: the inner product of functions with the weights \pi
     volume: P4
@@ -15156,6 +15179,8 @@ symbols:
         meaning: 'the largest size of a set, and in Section 10.6 the number of different ends'
       - scope: D15/03-randomized-hashing
         meaning: 'the number of functions of a Bloom filter'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the order of a finite abelian group'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -15169,6 +15194,8 @@ symbols:
         meaning: 'the outer unit normal of the closed curve \Gamma, as n(y)'
       - scope: D15/05-random-walks-electrical
         meaning: 'the number of vertices'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the number of vertices of a multigraph'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -15225,6 +15252,8 @@ symbols:
         meaning: 'the half width of a strip about the real line in which a kernel is holomorphic'
       - scope: P6/12-feynman-kac
         meaning: 'the diffusion matrix \sigma \sigma^T'
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the weight of f(M \ e) in the rule of a Tutte-Grothendieck invariant'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -15857,6 +15886,8 @@ symbols:
       - scope: D13/07-order-complexes
         meaning: 'a complex, a family of finite sets closed under subsets'
         concept: reduced-euler-characteristic
+      - scope: D13/11-tutte-polynomial
+        meaning: 'a finite abelian group, the values of a flow'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -19361,6 +19392,9 @@ symbols:
   - latex: 'W_{.}(.)'
     meaning: 'the graph of the points of F_p^k and the lines with a direction (1, z, ..., z^{k-1}), as W_k(p)'
     volume: D7
+    local:
+      - scope: D13/11-tutte-polynomial
+        meaning: 'the weight enumerator of a linear code C, the sum of z^{wt(c)} over the codewords, as W_C(z)'
   - latex: 'u(.)'
     meaning: 'the number of pairs of points of a finite set P in the plane at distance 1, as u(P), and the largest such number for n points, as u(n)'
     concept: unit-distance-graph
@@ -24356,3 +24390,21 @@ symbols:
     meaning: 'the lollipop graph with a clique of $k$ vertices and a path of $l$ edges, as $\operatorname{Lol}(k, l)$'
     concept: lollipop-graph
     volume: D15
+  # D13 Posets, Lattices and Matroids, Chapter 11
+  - latex: '\operatorname{In}(.)'
+    meaning: 'the set of the internally active elements of a base B for a linear order of E, as \operatorname{In}(B)'
+    concept: basis-activity
+    volume: D13
+  - latex: '\operatorname{Ex}(.)'
+    meaning: 'the set of the externally active elements of a base B for a linear order of E, as \operatorname{Ex}(B)'
+    concept: basis-activity
+    volume: D13
+  - latex: '\operatorname{Rel}(.)'
+    meaning: 'the reliability of a matroid M: the probability that the working elements span when each works with probability p, as \operatorname{Rel}(M; p)'
+    volume: D13
+  - latex: 'x_0'
+    meaning: 'the value of a Tutte-Grothendieck invariant at a matroid with one coloop'
+    volume: D13
+  - latex: 'y_0'
+    meaning: 'the value of a Tutte-Grothendieck invariant at a matroid with one loop'
+    volume: D13
