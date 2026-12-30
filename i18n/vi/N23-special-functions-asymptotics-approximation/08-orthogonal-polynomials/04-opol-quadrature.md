@@ -1,7 +1,7 @@
 ---
 title: "Cầu phương Gauss"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/04-opol-quadrature.md
-source_hash: "8e0ad2b8"
+source_hash: "e73bdb16"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một quy tắc có $n$ nút thay một tích phân bằng một tổng hữu hạn, $\int f \, d\mu \approx \sum_{k=1}^n w_k f(x_k)$. Quy tắc này có $2n$ số tự do, là các nút và các trọng số. Vậy ta hy vọng rằng quy tắc có thể chính xác với $2n$ lũy thừa $1, x, \dots, x^{2n-1}$. Phép chia trong @sec:opol-opening cho thấy rằng điều đó làm được, và rằng các nút là các không điểm của $p_n$. Hàm Christoffel cho các trọng số.
 
-::: theorem thm:opol-gauss (Quy tắc Gauss) {lean="none: Mathlib không có cầu phương Gauss"}
+::: theorem thm:opol-gauss (Quy tắc Gauss)
 Cho $n \ge 1$, gọi $x_1 < \dots < x_n$ là các không điểm của $p_n$, và đặt $w_k = \lambda_n(x_k) > 0$.
 
 1. Với mỗi đa thức $f$ bậc không vượt quá $2n - 1$
@@ -27,6 +27,9 @@ Còn phải tìm $\omega_k$. Đặt $f(t) = K_n(x_k, t) \, \ell_k(t)$. Bậc c�
 *Phần 2.* Gọi $y_1, \dots, y_n$ là các nút và đặt $f(x) = (x - y_1)^2 \cdots (x - y_n)^2$. Quy tắc cho giá trị 0. Tích phân dương, vì $f \ge 0$ chỉ triệt tiêu tại hữu hạn điểm của giá.
 
 *Phần 3.* Gọi $y_k$ là các nút, $v_k$ là các trọng số, và đặt $q(x) = (x - y_1) \cdots (x - y_n)$. Với mỗi đa thức $g$ bậc nhỏ hơn $n$, ta có $\int q \, g \, d\mu = \sum v_k \, q(y_k) \, g(y_k) = 0$. Vậy $q$ trực giao với mọi đa thức bậc thấp hơn, và $q = p_n/\kappa_n$ như trong chứng minh tính duy nhất của @thm:opol-recurrence. Do đó các nút là các không điểm của $p_n$, và các đa thức $\ell_k$ cho $v_k = \omega_k$.
+:::
+
+::: lean thm:opol-gauss
 :::
 
 Đây là **quy tắc Gauss của một độ đo** $\mu$ với $n$ nút. Với $f = 1$ ta thấy rằng các trọng số có tổng bằng $\mu(\mathbb{R})$. Từ @eq:opol-cd-diagonal, với $n - 1$ thay cho $n$, ta được công thức thứ hai cho các trọng số:
@@ -58,7 +61,7 @@ Bây giờ ba nút cho sai số $1.3 \cdot 10^{-4}$.
 
 Đối với một hàm trơn, có một công thức chính xác chứa một điểm chưa biết. Chứng minh so sánh $f$ với một đa thức có cùng các giá trị và cùng các đạo hàm tại các nút.
 
-::: theorem thm:opol-gauss-error (Sai số của quy tắc Gauss) {lean="none: Mathlib không có cầu phương Gauss"}
+::: theorem thm:opol-gauss-error (Sai số của quy tắc Gauss)
 Giả sử giá của $\mu$ chứa trong một khoảng bị chặn $[a, b]$, và $f \colon [a, b] \to \mathbb{R}$ có đạo hàm liên tục đến cấp $2n$. Khi đó tồn tại $\xi \in [a, b]$ sao cho
 $$ \int f \, d\mu - \sum_{k=1}^n w_k \, f(x_k) = \frac{f^{(2n)}(\xi)}{(2n)! \; \kappa_n^2} . $$ {#eq:opol-gauss-error}
 :::
@@ -73,19 +76,25 @@ Tại một nút, mọi số hạng đều bằng 0. Cho $x$ là một điểm k
 *Tích phân.* Quy tắc chính xác với $h$, nên $\int h \, d\mu = \sum w_k \, h(x_k) = \sum w_k \, f(x_k)$. Ngoài ra $\int \pi_n^2 \, d\mu = \kappa_n^{-2}$. Ta lấy tích phân của @eq:opol-hermite-remainder. Vế trái của @eq:opol-gauss-error, nhân với $(2n)! \, \kappa_n^2$, nằm giữa $m$ và $M$. Theo định lý giá trị trung gian (@thm:intermediate-value), đó là một giá trị của $f^{(2n)}$.
 :::
 
+::: lean thm:opol-gauss-error
+:::
+
 ::: example ex:opol-error-bound (Cận khi có năm nút)
 Với hàm trọng Legendre, $\kappa_n = \sqrt{n + \frac12} \; \frac{(2n)!}{2^n n!^2}$. Khi $n = 5$, công thức này cho $\kappa_5^2 = 341.09$. Mọi đạo hàm của $f(x) = e^x$ nằm giữa $e^{-1}$ và $e$ trên $[-1, 1]$. Vậy tích phân trừ đi giá trị của quy tắc nằm giữa
 $$ \frac{e^{-1}}{10! \; \kappa_5^2} = 2.97 \cdot 10^{-10} \qquad \text{và} \qquad \frac{e}{10! \; \kappa_5^2} = 2.20 \cdot 10^{-9} . $$
 Giá trị đúng của hiệu này là $8.25 \cdot 10^{-10}$. Với $n = 3$, cũng công thức này cho các cận $2.34 \cdot 10^{-5}$ và $1.73 \cdot 10^{-4}$, và giá trị đúng là $6.55 \cdot 10^{-5}$.
 :::
 
-::: corollary cor:opol-gauss-convergence (Sự hội tụ) {lean="none: dựa trên thm:opol-gauss"}
+::: corollary cor:opol-gauss-convergence (Sự hội tụ)
 Giả sử giá của $\mu$ chứa trong một khoảng bị chặn $[a, b]$, và $f \colon [a, b] \to \mathbb{C}$ liên tục. Khi đó các giá trị của quy tắc Gauss với $n$ nút hội tụ đến $\int f \, d\mu$ khi $n \to \infty$.
 :::
 
 ::: proof
 Chỉ cần xét hàm thực $f$. Cho $\varepsilon > 0$. Theo định lý Weierstrass (@thm:weierstrass-approximation), có một đa thức $p$ sao cho $|f - p| \le \varepsilon$ trên $[a, b]$. Lấy $n$ sao cho $2n - 1 \ge \deg p$. Khi đó quy tắc chính xác với $p$. Mọi nút nằm trong $[a, b]$. Các trọng số dương và có tổng $\mu(\mathbb{R})$, nên
 $$ \Big| \int f \, d\mu - \sum_{k=1}^n w_k f(x_k) \Big| \le \int |f - p| \, d\mu + \sum_{k=1}^n w_k \, |p(x_k) - f(x_k)| \le 2 \varepsilon \, \mu(\mathbb{R}) . $$
+:::
+
+::: lean cor:opol-gauss-convergence
 :::
 
 Chứng minh này cần các trọng số dương. Các quy tắc với $n$ nút cách đều và các trọng số $\int \ell_k \, dx$ có những trọng số âm khi $n$ lớn, và chúng không hội tụ đối với mọi hàm liên tục. Giả thiết rằng khoảng bị chặn cũng quan trọng. Trong @sec:opol-favard ta sẽ thấy hai độ đo khác nhau trên $(0, \infty)$ có cùng các quy tắc Gauss. Vậy các quy tắc này không thể hội tụ đến cả hai tích phân.

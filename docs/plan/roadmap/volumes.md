@@ -9,21 +9,21 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
 | high | 11 | 3,614 |
-| undergraduate | 54 | 23,061 |
-| graduate | 86 | 38,268 |
+| undergraduate | 54 | 23,111 |
+| graduate | 86 | 38,320 |
 | research | 137 | 55,600 |
-| total | 302 | 123,729 |
+| total | 302 | 123,831 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
 | F Foundations | 25 | 10,374 |
 | A Algebra | 33 | 13,813 |
-| N Analysis | 52 | 22,569 |
+| N Analysis | 52 | 22,621 |
 | G Geometry and topology | 44 | 18,912 |
 | T Number theory | 22 | 9,350 |
 | D Discrete mathematics | 26 | 10,316 |
-| P Probability and statistics | 19 | 7,954 |
+| P Probability and statistics | 19 | 8,004 |
 | C Computation and applications | 42 | 17,745 |
 | X Frontiers | 15 | 6,250 |
 
@@ -109,7 +109,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G5](G-geometry.md#g5-algebraic-topology) | Algebraic Topology | 3 | G1, A4 | 500 |
 | [T4](T-number-theory.md#t4-elliptic-curves) | Elliptic Curves | 3 | T1, A5, N5 | 400 |
 | [D4](D-discrete.md#d4-probabilistic-method) | Probabilistic Method | 3 | D3, P3 | 400 |
-| [P3](P-probability.md#p3-probability-theory) | Probability Theory | 3 | P1, N6 | 507 |
+| [P3](P-probability.md#p3-probability-theory) | Probability Theory | 3 | P1, N6 | 557 |
 | [C3](C-computation.md#c3-numerical-linear-algebra) | Numerical Linear Algebra | 3 | C1 | 400 |
 | [C4](C-computation.md#c4-optimization) | Optimization | 3 | N2, N3, A2 | 450 |
 | [C5](C-computation.md#c5-data-analysis) | Data Analysis | 3 | P2, C3, C4, D3 | 400 |
@@ -158,7 +158,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
 | [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 530 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
-| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 685 |
+| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 737 |
 | [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 624 |
 | [N25](N-analysis.md#n25-differential-and-difference-equations-in-the-complex-domain) | Differential and Difference Equations in the Complex Domain | N23, N24, G5 | 400 |
 | [N26](N-analysis.md#n26-abstract-harmonic-analysis) | Abstract Harmonic Analysis | N14, G12 | 400 |

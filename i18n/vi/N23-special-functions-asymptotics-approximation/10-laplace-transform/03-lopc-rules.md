@@ -1,7 +1,7 @@
 ---
 title: "Quy tắc, tích và giới hạn"
 source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/03-lopc-rules.md
-source_hash: "14d5bed9"
+source_hash: "06a805fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Với các hàm $f$ và $g$ khả tích địa phương trên $[0, \infty)$, đ�
 $$ (f * g)(t) = \int_0^t f(t - u) \, g(u) \, du . $$ {#eq:lopc-convolution}
 Đây là tích chập của N6 (@def:fub-convolution) nếu ta mở rộng $f$ và $g$ bằng 0 lên nửa trục âm. Đối với hai hàm có điểm kỳ dị, tích phân này có thể bằng vô hạn tại một số điểm. Ví dụ, cho $f(t) = t^{-1/2}$ và $g(t) = |t - 1|^{-1/2}$. Khi đó $(f * g)(1) = \int_0^1 (1 - u)^{-1/2} (1 - u)^{-1/2} \, du = \infty$.
 
-::: theorem thm:lopc-convolution (Biến đổi của một tích chập) {lean="none: Mathlib có tích chập và không có định lý nào về biến đổi Laplace của tích chập"}
+::: theorem thm:lopc-convolution (Biến đổi của một tích chập)
 Cho $f$ và $g$ khả tích địa phương trên $[0, \infty)$.
 
 1. Tích phân @eq:lopc-convolution hội tụ tuyệt đối với hầu hết mọi $t \ge 0$. Hàm $f * g$ khả tích địa phương, và $f * g = g * f$ hầu khắp nơi.
@@ -61,6 +61,9 @@ $$ \mathcal{L}\{f * g\}(s) = F(s) \, G(s) . $$ {#eq:lopc-product}
 *Phần 1.* Cố định $T > 0$. Gọi $f_T$ và $g_T$ là các hàm bằng $f$ và $g$ trên $[0, T]$ và bằng 0 trên phần còn lại của $\mathbb{R}$. Hai hàm này khả tích trên $\mathbb{R}$. Theo @prop:fub-convolution-l1, tích phân $\int f_T(t - u) \, g_T(u) \, du$ hội tụ tuyệt đối với hầu hết mọi $t$, và là một hàm khả tích của $t$. Với $0 \le t \le T$, hàm dưới dấu tích phân bằng 0 trừ khi $0 \le u \le t$, và ở đó $f_T$ và $g_T$ bằng $f$ và $g$. Vậy tích phân bằng $(f * g)(t)$ với hầu hết mọi $t \in [0, T]$, và $\int_0^T |f * g| \, dt < \infty$. Số $T$ là tùy ý. Phép thế $u \to t - u$ cho $f * g = g * f$ ở mọi nơi tích phân hội tụ.
 
 *Phần 2.* Đặt $f_s(t) = e^{-st} f(t)$ và $g_s(t) = e^{-st} g(t)$ với $t \ge 0$, và đặt cả hai bằng 0 với $t < 0$. Theo giả thiết, cả hai khả tích trên $\mathbb{R}$. Vì $e^{-s(t - u)} e^{-su} = e^{-st}$, ta có $(f_s * g_s)(t) = e^{-st} (f * g)(t)$ với hầu hết mọi $t \ge 0$. Theo @prop:fub-convolution-l1, hàm này khả tích, và tích phân của nó là tích của các tích phân của $f_s$ và $g_s$. Đây chính là @eq:lopc-product.
+:::
+
+::: lean thm:lopc-convolution
 :::
 
 ::: example ex:lopc-bessel-convolution (Một tích phân không cần tính)
@@ -75,7 +78,7 @@ Với $t = 2$, cả hai vế là $0.909297$ với sáu chữ số.
 
 Giá trị $t$ lớn đi với $s$ nhỏ, và $t$ nhỏ đi với $s$ lớn. Lý do là $e^{-st}$ gần bằng 1 khi $t$ nhỏ hơn $\frac1s$ nhiều và gần bằng 0 khi $t$ lớn hơn $\frac1s$ nhiều.
 
-::: proposition prop:lopc-limits (Giới hạn ở hai đầu) {lean="none: Mathlib không có phát biểu nào về các giới hạn của một biến đổi Laplace"}
+::: proposition prop:lopc-limits (Giới hạn ở hai đầu)
 Cho $f$ khả tích địa phương trên $[0, \infty)$, và cho $s$ thực.
 
 1. Nếu $f(t) \to L$ khi $t \to \infty$, thì biến đổi hội tụ tuyệt đối với $s > 0$, và $s F(s) \to L$ khi $s \to 0+$.
@@ -92,6 +95,9 @@ $$ s F(s) - A = s \int_0^\delta e^{-st} \big( f(t) - A \big) \, dt - A e^{-s\del
 Số hạng đầu có môđun không vượt quá $\varepsilon$, và số hạng thứ hai tiến tới 0 khi $s \to \infty$. Tích phân thứ ba có thể chỉ hội tụ có điều kiện. Với $\rho$ lấy từ @eq:lopc-rest, $R = \sup_{t \ge 0} |\rho(t)|$ và $w = s - s_0 > 0$, @eq:lopc-parts với $T = \delta$ và $T' \to \infty$ cho
 $$ \Big| \int_\delta^\infty e^{-st} f(t) \, dt \Big| \le e^{-w\delta} R + w \int_\delta^\infty e^{-wt} R \, dt = 2 R e^{-(s - s_0) \delta} . $$ {#eq:lopc-tail}
 Đại lượng này nhân với $s$ tiến tới 0 khi $s \to \infty$. Vậy giới hạn trên của $|s F(s) - A|$ không vượt quá $\varepsilon$.
+:::
+
+::: lean prop:lopc-limits
 :::
 
 Phần 1 là một định lý kiểu Abel: hàm có một giới hạn, nên một trung bình của hàm ấy có cùng giới hạn. Số $s F(s)$ là một trung bình của $f$ với mật độ $s e^{-st}$. Mệnh đề đảo là sai, như @exr:lopc-no-converse cho thấy. Mệnh đề đảo trở thành đúng khi có thêm một điều kiện Tauber đối với $f$, như trong Chương 4.

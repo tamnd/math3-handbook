@@ -12,7 +12,7 @@ Oliver Heaviside solved differential equations of physics with a symbol $p$ for 
 
 Two further rules of Heaviside turn a function of $p$ into a function of $t$. The first expands in powers of $\frac1p$, and the second uses partial fractions.
 
-::: proposition prop:lopc-heaviside (Two expansions) {lean="none: Mathlib has no operational rules for the Laplace transform"}
+::: proposition prop:lopc-heaviside (Two expansions)
 1. Let $|a_n| \le C R^n$ for $n = 0, 1, 2, \dots$, with constants $C, R \ge 0$. Then $f(t) = \sum_{n \ge 0} a_n \frac{t^n}{n!}$ converges for all $t \ge 0$, and
 $$ F(s) = \sum_{n=0}^\infty \frac{a_n}{s^{n+1}} \qquad (\operatorname{Re} s > R) . $$ {#eq:lopc-heaviside-series}
 2. Let $P$ and $Q$ be polynomials with $\deg P < \deg Q$, and let $Q$ have only simple zeros $\alpha_1, \dots, \alpha_m$. Then $\frac{P(s)}{Q(s)}$ is the transform, for $\operatorname{Re} s > \max_k \operatorname{Re} \alpha_k$, of
@@ -23,6 +23,9 @@ $$ f(t) = \sum_{k=1}^m \frac{P(\alpha_k)}{Q'(\alpha_k)} \, e^{\alpha_k t} . $$ {
 *Part 1.* We have $\sum_n |a_n| \frac{t^n}{n!} \le C e^{Rt}$, and $\int_0^\infty e^{-t \operatorname{Re} s} \, C e^{Rt} \, dt < \infty$ for $\operatorname{Re} s > R$. By dominated convergence for the partial sums (@thm:mct-dominated) we can integrate term by term, and $\mathcal{L}\{t^n\} = n! \, s^{-n-1}$.
 
 *Part 2.* The function $\frac PQ - \sum_k \frac{P(\alpha_k)}{Q'(\alpha_k)} \frac{1}{s - \alpha_k}$ has only removable singularities, because the residue of $\frac PQ$ at a simple zero $\alpha_k$ of $Q$ is $\frac{P(\alpha_k)}{Q'(\alpha_k)}$. So it extends to an entire function. It tends to 0 as $|s| \to \infty$, and by Liouville's theorem (@thm:cif-liouville) it is 0. Each term $\frac{1}{s - \alpha_k}$ is the transform of $e^{\alpha_k t}$.
+:::
+
+::: lean prop:lopc-heaviside
 :::
 
 The first rule gives in one line the calculation of @ex:lopc-bessel for $\operatorname{Re} s > 1$. It also works in the other direction. A function that is holomorphic for $|s| > R$ with the value 0 at $\infty$ is the transform of an entire function. Compare @ex:lopc-bessel-loop, where the singularities lie in $|s| \le 1$.
@@ -37,15 +40,18 @@ The rule with $\frac1s$ can be used again. The function $s^{-n} F(s)$ belongs to
 $$ \frac{1}{\Gamma(\alpha)} \int_0^\infty t^{\alpha - 1} e^{-st} \, dt = s^{-\alpha} . $$ {#eq:lopc-power}
 The left side converges absolutely for $\operatorname{Re} s > 0$ and is holomorphic there (@thm:lopc-abscissa). The same is true for $s^{-\alpha}$ with the principal branch, $s^{-\alpha} = e^{-\alpha \operatorname{Log} s}$. By the identity theorem @eq:lopc-power holds for $\operatorname{Re} s > 0$. This leads to the next definition.
 
-::: definition def:lopc-fractional (Fractional integral) {lean="none: Mathlib has no integral of fractional order"}
+::: definition def:lopc-fractional (Fractional integral)
 Let $\alpha > 0$ and $T > 0$, and let $f \in L^1[0, T]$. The **fractional integral** of $f$ of order $\alpha$ is
 $$ I^\alpha f(t) = \frac{1}{\Gamma(\alpha)} \int_0^t (t - u)^{\alpha - 1} f(u) \, du $$ {#eq:lopc-fractional}
 for each $t \in [0, T]$ at which the integral converges absolutely.
 :::
 
+::: lean def:lopc-fractional
+:::
+
 For $\alpha = 1$ this is the integral $\int_0^t f$. The value at $t$ depends only on $f$ on $[0, t]$. So the definition also applies to a locally integrable function on $[0, \infty)$, and $T$ has no influence.
 
-::: proposition prop:lopc-fractional (Rules for fractional integrals) {lean="none: Mathlib has no integral of fractional order"}
+::: proposition prop:lopc-fractional (Rules for fractional integrals)
 Let $\alpha, \beta > 0$ and $f \in L^1[0, T]$.
 
 1. $I^\alpha f(t)$ exists for almost every $t \in [0, T]$, and
@@ -66,6 +72,9 @@ In the inner integral we put $v = u + (t - u) w$. It is $(t - u)^{\alpha + \beta
 *Part 3.* The function $I^\alpha f$ is the convolution of $f$ and $\frac{t^{\alpha - 1}}{\Gamma(\alpha)}$. The transform of the second function converges absolutely for $\operatorname{Re} s > 0$ and is $s^{-\alpha}$ by @eq:lopc-power. So the claim is @thm:lopc-convolution.
 :::
 
+::: lean prop:lopc-fractional
+:::
+
 If $f$ is continuous, part 2 holds at every $t$, because the values for $|f|$ are finite everywhere. The second part would also follow from the third and @cor:lopc-unique, after an extension of $f$ by 0 to $[0, \infty)$.
 
 ## Abel's equation
@@ -76,7 +85,7 @@ for an unknown $f$, with $0 < \alpha < 1$. The transform shows what the solution
 $$ F = s^\alpha G = s^{\alpha - 1} \cdot s G = s^{-(1 - \alpha)} \big( g(0) + \mathcal{L}\{g'\} \big) , $$
 and this is the transform of $g(0) \frac{t^{-\alpha}}{\Gamma(1 - \alpha)} + I^{1 - \alpha} g'$. The theorem says that this is right on a finite interval too, where no transform is needed.
 
-::: theorem thm:lopc-abel-equation (The solution of Abel's equation) {lean="none: Mathlib has no theorem on Abel's integral equation"}
+::: theorem thm:lopc-abel-equation (The solution of Abel's equation)
 Let $0 < \alpha < 1$, let $T > 0$, and let $g$ be absolutely continuous on $[0, T]$. Then there is exactly one $f \in L^1[0, T]$, up to values on a set of measure 0, with $I^\alpha f = g$ almost everywhere on $[0, T]$. It is
 $$ f(t) = \frac{1}{\Gamma(1 - \alpha)} \Big( g(0) \, t^{-\alpha} + \int_0^t (t - u)^{-\alpha} g'(u) \, du \Big) . $$ {#eq:lopc-abel-solution}
 It is also the derivative of $I^{1 - \alpha} g$, almost everywhere.
@@ -92,6 +101,9 @@ $$ I^\alpha \Big\{ \frac{u^{-\alpha}}{\Gamma(1 - \alpha)} \Big\}(t) = \frac{1}{\
 because the integral is $\Gamma(\alpha) \Gamma(1 - \alpha)$ by @prop:gz-beta-gamma. By part 2 of @prop:lopc-fractional $I^\alpha I^{1 - \alpha} g' = I^1 g'$ almost everywhere. Together
 $$ I^\alpha f(t) = g(0) + \int_0^t g'(u) \, du = g(t) $$
 for almost every $t \in [0, T]$, because $g$ is absolutely continuous (@thm:ldiff-ftc).
+:::
+
+::: lean thm:lopc-abel-equation
 :::
 
 ::: example ex:lopc-abel (Abel's problem)

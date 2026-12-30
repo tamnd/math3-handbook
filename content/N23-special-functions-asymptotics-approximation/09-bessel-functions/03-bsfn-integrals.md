@@ -6,7 +6,7 @@ A power series shows a function near one point. An integral over a path shows it
 
 ## Poisson's integral
 
-::: theorem thm:bsfn-poisson-integral (Poisson's integral) {lean="none: Mathlib has no integral for Complex.besselJ"}
+::: theorem thm:bsfn-poisson-integral (Poisson's integral)
 Let $\operatorname{Re} \nu > -\frac12$, and let $z$ be in the slit plane. Then
 $$ J_\nu(z) = \frac{(z/2)^\nu}{\sqrt\pi \, \Gamma(\nu + \frac12)} \int_0^\pi \cos(z \cos \theta) \, \sin^{2\nu} \theta \, d\theta , $$ {#eq:bsfn-poisson}
 where $\sin^{2\nu} \theta = e^{2\nu \ln \sin \theta}$ for $0 < \theta < \pi$.
@@ -20,6 +20,9 @@ $$ \int_0^\pi \cos^{2m} \theta \, \sin^{2\nu} \theta \, d\theta = \int_0^1 t^{m 
 Here $\Gamma(m + \frac12) = \frac{(2m)!}{4^m m!} \sqrt\pi$. So the integral of @eq:bsfn-poisson is
 $$ \sqrt\pi \; \Gamma(\nu + \tfrac12) \sum_{m=0}^{\infty} \frac{(-1)^m}{m! \, \Gamma(\nu + m + 1)} \Big( \frac z2 \Big)^{2m} , $$
 and the factor before the integral makes this the series of $J_\nu(z)$.
+:::
+
+::: lean thm:bsfn-poisson-integral
 :::
 
 With $t = \cos \theta$, and because the odd part of $e^{izt}$ has the integral 0, the theorem says

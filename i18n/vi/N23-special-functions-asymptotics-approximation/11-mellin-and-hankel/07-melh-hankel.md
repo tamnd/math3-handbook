@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Hankel"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/07-melh-hankel.md
-source_hash: "fa23c583"
+source_hash: "9448cc83"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,12 @@ reviewed_by: ""
 
 Theo @thm:bsfn-radial-fourier, biến đổi Fourier của một hàm của $|x|$ trong $\mathbb{R}^d$ là một tích phân trên $(0, \infty)$ với nhân $J_{d/2-1}$. Bây giờ ta nghiên cứu nhân này với mọi cấp $\nu > -1$, mà không có một số chiều nào đứng sau.
 
-::: definition def:melh-hankel (Biến đổi Hankel) {lean="none: Mathlib có các hàm Bessel phức nhưng không có biến đổi Hankel"}
+::: definition def:melh-hankel (Biến đổi Hankel)
 Cho $\nu > -1$ thực, và cho $f \colon (0, \infty) \to \mathbb{C}$ liên tục với giá compact trong $(0, \infty)$. **Biến đổi Hankel** cấp $\nu$ của $f$ là
 $$ \mathcal{H}_\nu f(y) = \int_0^\infty f(x) \, J_\nu(xy) \, x \, dx \qquad (y > 0) . $$ {#eq:melh-hankel}
+:::
+
+::: lean def:melh-hankel
 :::
 
 Ta dùng cùng công thức này cho các hàm khác nếu tích phân hội tụ tuyệt đối. Không gian tự nhiên là $L^2((0, \infty), x \, dx)$ với $\langle f, g \rangle = \int_0^\infty \overline{f(x)} \, g(x) \, x \, dx$. Với $\nu = \frac d2 - 1$, thừa số $x$ là phần còn lại của thể tích trong $\mathbb{R}^d$. Một số sách lấy nhân $\sqrt{xy} \, J_\nu(xy)$ và độ đo $dx$; đó cũng là toán tử ấy, viết cho hàm $\sqrt x \, f(x)$.

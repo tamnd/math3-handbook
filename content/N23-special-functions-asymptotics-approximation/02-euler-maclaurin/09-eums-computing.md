@@ -7,7 +7,7 @@ title: Computing with the formula
 @thm:eums-zeta has two free numbers, $N$ and $m$. For real $s > 0$ the error lies between 0 and the next term. For complex $s$ the function $x^{-s}$ is not real, and we need a bound of another kind. Let
 $$ T_j(s) = \frac{B_{2j}}{(2j)!} (s)_{2j-1} N^{-s-2j+1} , \qquad Z_m(s) = \sum_{n=1}^{N-1} \frac{1}{n^s} + \frac{N^{-s}}{2} + \frac{N^{1-s}}{s - 1} + \sum_{j=1}^{m} T_j(s) . $$ {#eq:eums-zeta-approximation}
 
-::: proposition prop:eums-zeta-error (An error bound for the zeta function) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: proposition prop:eums-zeta-error (An error bound for the zeta function)
 Let $N \ge 1$ and $m \ge 0$ be integers, and let $s = \sigma + it$ with $\sigma > -2m - 1$ and $s \ne 1$. Then
 $$ |\zeta(s) - Z_m(s)| \le \frac{|s + 2m + 1|}{\sigma + 2m + 1} \, |T_{m+1}(s)| . $$ {#eq:eums-zeta-error}
 :::
@@ -18,6 +18,9 @@ $$ \zeta(s) - Z_m(s) = \frac{(s)_{2M}}{(2M)!} \int_N^\infty \big( B_{2M} - \tild
 The bracket does not change its sign (@lem:eums-sign), so the absolute value of the integral is at most
 $$ \Big| \int_N^\infty \big( B_{2M} - \tilde B_{2M}(x) \big) x^{-\operatorname{Re} p} \, dx \Big| = \Big| \frac{B_{2M} N^{1 - \operatorname{Re} p}}{\operatorname{Re} p - 1} - \int_N^\infty \tilde B_{2M}(x) \, x^{-\operatorname{Re} p} \, dx \Big| . $$
 Two integrations by parts, with $\tilde B_{2M+1}(N) = 0$, turn the last integral into a negative multiple of $\int_N^\infty (B_{2M+2} - \tilde B_{2M+2}(x)) x^{-\operatorname{Re} p - 2} \, dx$. By @lem:eums-sign the last integral then has the sign opposite to that of $B_{2M+2}$, which is the sign of $B_{2M}$. The bracket has the sign of $B_{2M}$ too. So the integral makes the first fraction smaller without a change of its sign, and the difference is at most $\frac{|B_{2M}| N^{1 - \operatorname{Re} p}}{\operatorname{Re} p - 1}$ in absolute value. We multiply by $\frac{|(s)_{2M}|}{(2M)!}$ and use $(s)_{2M} = (s)_{2M-1} (s + 2m + 1)$.
+:::
+
+::: lean prop:eums-zeta-error
 :::
 
 For real $s$ the factor is 1. On the critical line and for $m$ at least about $|t|$ it is not much larger than 1. For small $m$ it can be large, up to about $|t|/(\sigma + 1)$.

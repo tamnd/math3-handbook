@@ -1,7 +1,7 @@
 ---
 title: "Ứng dụng, và trường hợp nhiều biến"
 source: content/N23-special-functions-asymptotics-approximation/06-steepest-descent/03-sdpt-laplace-use.md
-source_hash: "2fa20f77"
+source_hash: "87fdd0e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Tại $x = 10$, thương của $B(10)$ và $\sqrt{\frac{\pi}{20}} \, e^{10}$ là
 
 Phương pháp Laplace cần một tích phân có số mũ lớn. Các [[legendre-polynomial-ode|đa thức Legendre]] $P_n$ (@def:frob-legendre-poly) được cho bởi các đạo hàm cấp $n$. Công thức Cauchy biến các đạo hàm này thành một tích phân.
 
-::: proposition prop:sdpt-legendre-integral (Tích phân Laplace cho các đa thức Legendre) {lean="none: Mathlib có các đa thức này nhưng không có tích phân này"}
+::: proposition prop:sdpt-legendre-integral (Tích phân Laplace cho các đa thức Legendre)
 Cho $n \ge 0$ và $x \in \mathbb{C}$, và gọi $r$ là một trong hai số thỏa mãn $r^2 = x^2 - 1$. Khi đó
 $$ P_n(x) = \frac1\pi \int_0^\pi \big( x + r \cos\theta \big)^n \, d\theta . $$ {#eq:sdpt-legendre-integral}
 :::
@@ -47,13 +47,16 @@ $$ t^2 - 1 = r^2 + 2xr e^{i\theta} + r^2 e^{2i\theta} = 2r e^{i\theta} \big( x +
 nên $\frac{t^2 - 1}{2(t - x)} = x + r \cos\theta$. Tích phân bằng $\frac{1}{2\pi} \int_{-\pi}^\pi (x + r \cos\theta)^n \, d\theta$, và hàm dưới dấu tích phân là hàm chẵn theo $\theta$.
 :::
 
+::: lean prop:sdpt-legendre-integral
+:::
+
 Hai giá trị của $r$ cho cùng một tích phân, vì phép thế $\theta \mapsto \pi - \theta$ đổi dấu $\cos\theta$. Với $x = \cosh a > 1$ và $r = \sinh a$, hàm dưới dấu tích phân dương và có điểm cực đại tại $\theta = 0$, nên phương pháp Laplace áp dụng được. @exr:sdpt-legendre-large làm điều này. Với $x = \cos\alpha \in (-1, 1)$, số $x + r\cos\theta$ là số phức, và môđun $\sqrt{\cos^2 \alpha + \sin^2 \alpha \cos^2 \theta}$ của nó không vượt quá 1. Vậy $|P_n(x)| \le 1$ trên $[-1, 1]$.
 
 ## Nhiều biến
 
 Trong $\mathbb{R}^d$, đỉnh trở thành một hàm Gauss của $d$ biến. Ta chỉ tìm số hạng chính. Bù lại, các giả thiết về $\varphi$ và $g$ là yếu. [[hessian-matrix|Ma trận Hesse]] của $\varphi$ là ma trận các đạo hàm riêng cấp hai của hàm này.
 
-::: theorem thm:sdpt-laplace-many (Phương pháp Laplace cho nhiều biến) {lean="none: Mathlib có tích phân Gauss của một dạng toàn phương nhưng không có phương pháp Laplace"}
+::: theorem thm:sdpt-laplace-many (Phương pháp Laplace cho nhiều biến)
 Cho $\varphi \colon \mathbb{R}^d \to \mathbb{R}$ và $g \colon \mathbb{R}^d \to \mathbb{C}$ là các hàm đo được, giả sử $\int |g| \, e^{-x\varphi} \, dt < \infty$ với $x \ge x_0$, và cho $c \in \mathbb{R}^d$. Giả sử có các điều kiện sau.
 
 1. Với mỗi $\delta > 0$, cận dưới đúng của $\varphi$ trên tập $|t - c| \ge \delta$ lớn hơn $\varphi(c)$.
@@ -75,6 +78,9 @@ $$ x^{d/2} \int_{|t| \le \delta} g(t) \, e^{-x\varphi(t)} \, dt = \int_{|s| \le 
 Với $s$ cố định, hàm dưới dấu tích phân tiến tới $g(0) \, e^{-s^{\mathsf T} H s / 2}$, và môđun của hàm này không vượt quá $(|g(0)| + 1) \, e^{-\lambda |s|^2/4}$. Theo @thm:mct-dominated, giới hạn là $g(0) \int e^{-s^{\mathsf T} H s/2} \, ds$.
 
 *Tích phân Gauss.* Ta dùng @prop:gaussian-integral-rn với ma trận $\frac12 H$, có định thức bằng $2^{-d} \det H$. Tích phân bằng $\frac{(2\pi)^{d/2}}{\sqrt{\det H}}$.
+:::
+
+::: lean thm:sdpt-laplace-many
 :::
 
 ::: example ex:sdpt-trinomial (Ba phần bằng nhau)

@@ -1,7 +1,7 @@
 ---
 title: "Tính đối ngẫu ở dạng ta dùng"
 source: content/C7-combinatorial-optimization/02-polyhedra-duality/03-pldy-duality.md
-source_hash: "162f57be"
+source_hash: "9630e05f"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ trong đó $x$ là một cột và $y$ là một hàng. Đẳng thức này đú
 
 ## Mọi dạng
 
-::: proposition prop:pldy-duality (Tính đối ngẫu cho mọi dạng) {lean="none: C4 có định lý đối ngẫu cho dạng chuẩn"}
+::: proposition prop:pldy-duality (Tính đối ngẫu cho mọi dạng)
 Cho bài toán *gốc* là cực đại hóa $cx$, trong đó mỗi hàng $i$ có một trong các dạng $a_i x \le b_i$, $a_i x = b_i$, $a_i x \ge b_i$, và mỗi ẩn $x_j$ là không âm, tự do hoặc không dương. Cho bài toán *đối ngẫu* là cực tiểu hóa $yb$ với các quy tắc sau:
 
 1. ẩn $y_i$ không âm nếu hàng $i$ có dấu $\le$, tự do nếu hàng đó có dấu $=$, và không dương nếu hàng đó có dấu $\ge$;
@@ -35,6 +35,9 @@ Viết mọi điều kiện của bài toán gốc thành các bất đẳng th�
 Dạng chính cho bài toán đối ngẫu: cực tiểu hóa $y'b'$ với ràng buộc $y' \ge 0$ và $y'A' = c$. Đặt $y_i$ là hệ số nhân của hàng $i$ nếu hàng này có dấu $\le$. Đặt $y_i$ là số đối của hệ số nhân nếu hàng có dấu $\ge$, và là hiệu của hai hệ số nhân nếu hàng là một phương trình. Từ đó có các dấu của quy tắc 1, và mỗi $y_i$ có dấu như thế đều đến từ các hệ số nhân $y' \ge 0$. Các hàng cho dấu của $x$ có vế phải bằng 0. Vậy $y'b' = yb$. Gọi $v_j \ge 0$ là hệ số nhân của hàng cho dấu của $x_j$. Cột $j$ của $y'A' = c$ là
 $$ yA_j - v_j = c_j \ \text{ nếu } x_j \ge 0, \qquad yA_j = c_j \ \text{ nếu } x_j \text{ tự do}, \qquad yA_j + v_j = c_j \ \text{ nếu } x_j \le 0 . $$
 Có một số $v_j \ge 0$ với tính chất này khi và chỉ khi quy tắc 2 được thỏa mãn. Vậy hai bài toán đối ngẫu có cùng các giá trị chấp nhận được. Bây giờ các khẳng định suy ra từ @prop:lpsx-weak-duality, @thm:lpsx-duality và @prop:lpsx-four-cases cho dạng chính. Nếu một bài toán không bị chặn, thì một điểm chấp nhận được của bài toán kia sẽ cho một cận, điều này vô lý.
+:::
+
+::: lean prop:pldy-duality
 :::
 
 Cả hai bài toán có thể cùng không có nghiệm chấp nhận được. Chẳng hạn, hãy cực đại hóa $x$ với ràng buộc $0 \cdot x \le -1$. Ràng buộc đối ngẫu $0 \cdot y = 1$ cũng không thể thỏa mãn.
@@ -61,7 +64,7 @@ Bài toán nới lỏng của Mục 2.1 có các hàng với dấu $\le$ và cá
 
 Khi nào một hệ không có nghiệm? Một tổng của các hàng của nó có thể cho một mâu thuẫn như $0 \le -1$. Bổ đề Farkas nói rằng đó là lý do duy nhất. Mỗi dạng của hệ có một dạng riêng của bổ đề.
 
-::: theorem thm:pldy-farkas (Bổ đề Farkas, ba dạng) {lean="none: Mathlib có dạng cho nón, ProperCone.hyperplane_separation"}
+::: theorem thm:pldy-farkas (Bổ đề Farkas, ba dạng)
 Cho $A$ là một ma trận thực và $b$ là một cột thực.
 
 1. $Ax = b$ có một nghiệm $x \ge 0$ khi và chỉ khi $yb \ge 0$ với mỗi $y$ mà $yA \ge 0$.
@@ -77,6 +80,9 @@ Phần 1 là @thm:cvxs-farkas, và phần 2 là @cor:cvxs-farkas-inequalities. V
 Bây giờ cho $A$ và $b$ hữu tỉ. Cho một hệ $Ax = b$, $x \ge 0$ có nghiệm. Xóa các phương trình là tổ hợp của các phương trình khác. Việc này không làm thay đổi các nghiệm, và các hàng còn lại độc lập. Vậy có một nghiệm cơ sở chấp nhận được theo @thm:lpsx-fundamental. Các tọa độ khác 0 của nó là nghiệm duy nhất của các phương trình hữu tỉ, nên chúng hữu tỉ. Hai dạng kia là dạng thứ nhất viết bằng các chữ khác: viết $x = u - v$ với $u, v \ge 0$ ở chỗ $x$ tự do, và thêm các biến bù. Vậy cả ba phần đều có nghiệm hữu tỉ khi chúng có nghiệm thực. Bây giờ cho hệ không có nghiệm, và cho $y$ là một vectơ như trong phần tương ứng, với $yb < 0$. Nhân $y$ với một số dương để có $yb \le -1$. Các điều kiện đối với $y$ và $yb \le -1$ là các bất đẳng thức tuyến tính với hệ số hữu tỉ, và chúng có một nghiệm. Vậy chúng có một nghiệm hữu tỉ. Hãy nhân nghiệm đó với một mẫu số chung.
 :::
 
+::: lean thm:pldy-farkas
+:::
+
 Vậy với dữ liệu hữu tỉ, ta có thể viết ra bằng các số nguyên một chứng minh rằng hệ không có nghiệm. Theo @prop:gopt-lp-certificate, có một chứng minh có kích thước đa thức theo kích thước của dữ liệu.
 
 ::: example ex:pldy-farkas (Một hệ không có nghiệm)
@@ -85,7 +91,7 @@ Lấy $x_1 + x_2 \le 1$, $-x_1 \le -1$, $-x_2 \le -1$. Cộng ba hàng: $0 \le -
 
 ## Điều kiện bù
 
-::: proposition prop:pldy-slackness (Điều kiện bù, mọi dạng) {lean="none: C4 có mệnh đề này cho dạng chuẩn"}
+::: proposition prop:pldy-slackness (Điều kiện bù, mọi dạng)
 Cho $x$ và $y$ là các điểm chấp nhận được của bài toán gốc và bài toán đối ngẫu trong @prop:pldy-duality. Cả hai tối ưu khi và chỉ khi
 
 1. với mỗi hàng $i$, $y_i = 0$ hoặc $a_i x = b_i$;
@@ -96,6 +102,9 @@ Cho $x$ và $y$ là các điểm chấp nhận được của bài toán gốc v
 Chèn $yAx$ vào rồi sắp xếp theo hàng và theo cột:
 $$ yb - cx = (yb - yAx) + (yAx - cx) = \sum_{i} y_i (b_i - a_i x) + \sum_{j} (yA_j - c_j)\, x_j . $$
 Theo các quy tắc, hai thừa số của mỗi số hạng cùng dấu, hoặc một trong hai bằng 0. Vậy không số hạng nào âm. Tổng bằng 0 khi và chỉ khi mỗi số hạng bằng 0, và đó chính là hai điều kiện trên. Theo @prop:pldy-duality, hai điểm chấp nhận được cùng tối ưu khi và chỉ khi $yb = cx$.
+:::
+
+::: lean prop:pldy-slackness
 :::
 
 Với một phương trình và với một ẩn tự do, điều kiện tự nó đã đúng. Vậy ta chỉ phải kiểm tra các bất đẳng thức. Trong ví dụ có đủ các loại hàng, $y_1 = 2$ và $y_3 = -1$ khác 0, và các hàng 1 và 3 trở thành đẳng thức tại $x = (2, 1, 1)$. Ngoài ra $x_1 = 2$ và $x_2 = 1$ khác 0, và các ràng buộc đối ngẫu của chúng trở thành đẳng thức tại $y$.

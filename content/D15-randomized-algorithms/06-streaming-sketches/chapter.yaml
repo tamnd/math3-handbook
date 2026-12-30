@@ -1,0 +1,5 @@
+title: Streaming and sketching
+budget: 28
+concepts: [streaming-model, frequency-moment, ams-sketch, count-min-sketch, count-sketch, heavy-hitter, misra-gries-summary, distinct-elements-estimator, morris-counter]
+figures: [d15-skch-space, d15-skch-stream, d15-skch-signs, d15-skch-count-min, d15-skch-misra-gries, d15-skch-kmv, d15-skch-morris]
+sources: [alonmatiasszegedy1999, cormodemuthukrishnan2005, charikarchenfarachcolton2004, misragries1982, flajoletmartin1985, baryossefetal2002, kanenelsonwoodruff2010, chakrabortyvinodchandranmeel2022, morris1978, roughgarden2016, mathlib2026]

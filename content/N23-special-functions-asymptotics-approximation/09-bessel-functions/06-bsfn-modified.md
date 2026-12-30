@@ -6,12 +6,15 @@ In a problem with waves the radial equation is $u'' + \frac1r u' + \big( 1 - \fr
 
 ## Definition
 
-::: definition def:bsfn-modified (Modified Bessel functions) {lean="none: Mathlib has no modified Bessel function"}
+::: definition def:bsfn-modified (Modified Bessel functions)
 Let $\nu \in \mathbb{C}$ and let $z$ be in the slit plane. The **modified Bessel function** of the first kind is
 $$ I_\nu(z) = \sum_{m=0}^{\infty} \frac{1}{m! \, \Gamma(\nu + m + 1)} \Big( \frac z2 \Big)^{\nu + 2m} . $$ {#eq:bsfn-i-series}
 The one of the second kind is
 $$ K_\nu(z) = \frac\pi2 \, \frac{I_{-\nu}(z) - I_\nu(z)}{\sin \nu\pi} $$ {#eq:bsfn-k-definition}
 if $\nu$ is no integer, and $K_n(z) = \lim_{\nu \to n} K_\nu(z)$ for an integer $n$.
+:::
+
+::: lean def:bsfn-modified
 :::
 
 So $I_\nu(z) = \big( \frac z2 \big)^\nu G_\nu(-z^2)$, and all that we did in @sec:bsfn-second-solution works with $-z^2$ in place of $z^2$. The numerator of @eq:bsfn-k-definition is entire in $\nu$, and it is 0 at the integers because $I_{-n} = I_n$. So the limits exist, $K_\nu(z)$ is entire in $\nu$, and $K_{-\nu} = K_\nu$. Both functions solve the *modified Bessel equation*

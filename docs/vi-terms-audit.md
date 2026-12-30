@@ -7647,6 +7647,24 @@ Words that need a choice:
 | reindexing (of predicates) | phép đổi chỉ số |
 | $\neg\neg$-separated; $\neg\neg$-sheaf | tách đối với $\neg\neg$; bó đối với $\neg\neg$, after tiền bó tách |
 | decider; tag; witness | phần tử quyết định; nhãn; nhân chứng |
+| test machine; test (Lean test code); listing (Chapter 12) | máy thử nghiệm; đoạn mã thử; đoạn mã |
+| compile; import; search (our search of Mathlib) | biên dịch; nhập; phép tìm kiếm |
+| in Mathlib; in part; not found (status of a theorem) | có trong Mathlib; một phần; không tìm thấy. One form each, in the text, the table and the figure |
+| presieve; compatible family (Mathlib, on a presieve) | tiền sàng, after sàng; họ tương hợp, kept apart from họ tương thích (matching family) |
+| fork (cone of two parallel maps); docstring | nĩa; chuỗi tài liệu. No firm source: the first use in the volume has the English word |
+| top element (of a lattice); instance (of a lemma or a general notion) | phần tử lớn nhất; trường hợp riêng, so that thể hiện stays the Lean instance |
+| universe level; universe levels of a site | cấp vũ trụ; các cấp vũ trụ của site, as in F6 Chapter 13 and concepts/F.yaml |
+| continuous; cocontinuous (cover-lifting); cover-preserving (functors of sites) | liên tục; đối liên tục (nâng phủ); bảo toàn phủ. Four words for four ideas |
+| conservative family of points; jointly reflect isomorphisms | họ điểm bảo thủ, no firm source, the first use has the English word; đồng thời phản ánh đẳng cấu, after toàn cấu đồng thời and phản ánh đẳng cấu |
+| fiber of a point (`Point.fiber`); stalk at a point | thớ của điểm; thớ của bó (thớ của tiền bó) tại điểm, after the row stalk; fibre of a map |
+| initial functor; small initial subcategory; essentially small | hàm tử đầu, after vật đầu; phạm trù con đầu nhỏ; nhỏ cốt yếu, after ảnh cốt yếu |
+| representably flat; pushforward of a sieve | phẳng theo biểu diễn; phép đẩy tới, the pair of phép kéo lùi |
+| multiequalizer; reflector; cartesian monoidal structure; function object | bộ đa cân bằng, after bộ cân bằng; hàm tử phản xạ, as in the registry; cấu trúc monoidal Descartes; vật hàm |
+| bicategory; specializes (points of a space) | song phạm trù, after song phạm trù abel; đặc biệt hóa thành |
+| preprint; refereed; proposal | bản tiền ấn phẩm; được bình duyệt; đề xuất |
+| file header; copyright lines | phần đầu tệp; các dòng bản quyền |
+| pyknotic set; liquid tensor experiment; hyperconnected quotient | tập pyknotic, the coined word stays; thí nghiệm tensor lỏng, after không gian vectơ lỏng; thương siêu liên thông. The last two have no firm source, and their first use has the English word |
+| accent colour (in captions) | màu nhấn |
 
 The concepts that F10 homes, by chapter:
 
@@ -7674,7 +7692,7 @@ The concepts that F10 homes, by chapter:
 | 10 | classifying topos; generic model; coherent theory; Zariski topos; Morita equivalence of theories; Schanuel topos | topos phân loại; mô hình generic; lý thuyết mạch lạc; topos Zariski; tương đương Morita của các lý thuyết; topos Schanuel |
 | 11 | partial combinatory algebra; combinatory completeness; Kleene's first algebra; graph model; realizer; assembly | đại số tổ hợp tử bộ phận; tính đầy đủ tổ hợp; đại số thứ nhất của Kleene; mô hình đồ thị; phần tử hiện thực hóa; assembly |
 | 11 | modest set; partial equivalence relation; tripos; realizability topos; effective topos | tập khiêm tốn; quan hệ tương đương bộ phận; tripos; topos hiện thực hóa; topos hữu hiệu |
-| 12 | sheaf with values in a category; universe levels of a site; cocontinuous functor of sites | bó nhận giá trị trong một phạm trù; các mức vũ trụ của site; hàm tử đối liên tục giữa các site |
+| 12 | sheaf with values in a category; universe levels of a site; cocontinuous functor of sites | bó nhận giá trị trong một phạm trù; các cấp vũ trụ của site; hàm tử đối liên tục giữa các site |
 
 ### 5.57 Convex geometry (G26)
 
@@ -7818,7 +7836,7 @@ Terms that the plan homes, by chapter:
 
 ### 5.59 Randomized algorithms (D15)
 
-These words were decided from the plan (docs/plan/96_d15.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, D3, D4, D12, D14, C5, C7 and C9. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), thời gian trộn (mixing time), phân phối dừng (stationary distribution), phép ghép cặp (coupling), khe phổ (spectral gap), độ dẫn (conductance), thời gian chạm (hitting time), bước ngẫu nhiên (random walk), bước đi lười (lazy walk), khoảng cách biến phân toàn phần (total variation distance), thời điểm dừng (stopping time), cận Chernoff (Chernoff bound), bổ đề địa phương Lovász (Lovász local lemma), hàm băm (hash function), bảng băm (hash table), địa chỉ mở (open addressing), dấu vân tay (fingerprint), vĩnh thức (permanent), sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (FPRAS), lấy mẫu (sampling), tự quy dẫn xuống dưới (downward self-reducible), lát cắt nhỏ nhất (minimum cut), phép co cạnh (edge contraction), phép chiếu ngẫu nhiên (random projection), bản phác (sketch), láng giềng gần nhất (nearest neighbour), cặp ghép (matching), cặp ghép hoàn hảo (perfect matching), mạng điện (electrical network), điện trở (resistance), ma trận Laplace (Laplacian matrix), hàm điều hòa (harmonic function), bộ lấy mẫu loại bỏ (rejection sampler), bổ đề Johnson-Lindenstrauss (Johnson-Lindenstrauss lemma), phép kiểm tra Freivalds (Freivalds test) and bổ đề Schwartz-Zippel (Schwartz-Zippel lemma).
+These words were decided from the plan (docs/plan/96_d15.md) and compared with the registry and with the Vietnamese pages of P1, P3, P4, D3, D4, D12, D14, C5, C7 and C9. They hold for the whole volume. The words of those volumes stay: xích Markov (Markov chain), thời gian trộn (mixing time), phân phối dừng (stationary distribution), phép ghép cặp (coupling), khe phổ (spectral gap), độ dẫn (conductance), thời gian chạm (hitting time), bước ngẫu nhiên (random walk), bước đi lười (lazy walk), khoảng cách biến phân toàn phần (total variation distance), thời điểm dừng (stopping time), cận Chernoff (Chernoff bound), bổ đề địa phương Lovász (Lovász local lemma), hàm băm (hash function), bảng băm (hash table), địa chỉ mở (open addressing), dấu vân tay (fingerprint), vĩnh thức (permanent), sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (FPRAS), lấy mẫu (sampling), tự quy dẫn xuống dưới (downward self-reducible), lát cắt nhỏ nhất (minimum cut), phép co cạnh (edge contraction), phép chiếu ngẫu nhiên (random projection), bản phác thảo (sketch), láng giềng gần nhất (nearest neighbour), cặp ghép (matching), cặp ghép hoàn hảo (perfect matching), mạng điện (electrical network), điện trở (resistance), ma trận Laplace (Laplacian matrix), hàm điều hòa (harmonic function), bộ lấy mẫu loại bỏ (rejection sampler), bổ đề Johnson-Lindenstrauss (Johnson-Lindenstrauss lemma), phép kiểm tra Freivalds (Freivalds test) and bổ đề Schwartz-Zippel (Schwartz-Zippel lemma).
 
 These words have no firm source and wait for a native reader (#2560): hardcore model, Glauber dynamics, canonical path, congestion, cuckoo hashing, cuckoo graph, Bloom filter, coupon collector, heavy hitter, loop-erased random walk, cycle popping, entropy compression, partial rejection sampling, sink-free orientation, coupling from the past, monomer-dimer model, hole weight, annealing schedule, lollipop graph, layered induction and the power of two choices.
 
@@ -7853,7 +7871,7 @@ Words that need a choice:
 | isolation lemma | bổ đề cô lập |
 | cover time; commute time | thời gian phủ, as in P8; thời gian khứ hồi |
 | effective resistance | điện trở hiệu dụng. Điện trở tương đương is the word of school physics for the same number, and the text says once that the two agree |
-| stream; streaming algorithm; frequency moment | luồng dữ liệu; thuật toán luồng dữ liệu; mômen tần số |
+| stream; streaming algorithm; frequency moment | luồng dữ liệu at first use in a chapter, then luồng; thuật toán luồng dữ liệu; mômen tần số |
 | median trick | mẹo trung vị |
 | dimension reduction | giảm số chiều |
 | locality-sensitive hashing | băm nhạy địa phương |
@@ -7880,6 +7898,18 @@ Words that need a choice:
 | rooted tree: parent; out-edge; branch; first-entrance tree | cha; cạnh ra; nhánh; cây vào lần đầu |
 | round; move (of the walk on assignments) | lượt; nước đi |
 | edge expansion; uniform spanning tree; spanning forest | độ giãn nở cạnh; cây khung phân phối đều; rừng khung |
+| sketch; copy of a sketch; occurrence of an item | bản phác thảo; bản sao; lần xuất hiện, and lần đến for an arrival |
+| plain stream; stream of updates; update; item | luồng đơn giản; luồng cập nhật; lần cập nhật; phần tử |
+| cash register model; turnstile model | mô hình máy tính tiền; mô hình cửa xoay |
+| frequency vector; count; counter | vectơ tần số; số đếm; bộ đếm |
+| state; step map; output map; continuation | trạng thái; ánh xạ bước; ánh xạ đầu ra; phần nối tiếp |
+| point query; row; cell; width and depth (of a Count-Min table) | truy vấn điểm; hàng; ô; chiều rộng và độ sâu |
+| majority item; majority vote; candidate; decrement step | phần tử đa số; phép bỏ phiếu đa số; ứng viên; bước giảm |
+| $k$ minimum values sketch; fully random hash | bản phác thảo $k$ giá trị nhỏ nhất; hàm băm ngẫu nhiên hoàn toàn |
+| approximate counting; register; base (of a counter) | đếm gần đúng; thanh ghi; cơ số |
+| report (of an algorithm); within a factor $c$ | giá trị báo, and báo for the verb; trong phạm vi thừa số $c$ |
+| sampling rate; buffer; halving; heads | tỷ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
+| pass (over a stream); high moments; communication (of two players) | lượt đọc; mômen bậc cao; truyền thông |
 
 Terms that the plan homes, by chapter:
 
@@ -7898,8 +7928,8 @@ Terms that the plan homes, by chapter:
 | 5 | Thomson's principle; Rayleigh monotonicity; commute time | nguyên lý Thomson; tính đơn điệu Rayleigh; thời gian khứ hồi |
 | 5 | Matthews bound; lollipop graph; Schöning's algorithm | cận Matthews; đồ thị kẹo mút; thuật toán Schöning |
 | 5 | Aldous-Broder algorithm; loop-erased random walk; Wilson's algorithm | thuật toán Aldous-Broder; bước ngẫu nhiên xóa vòng; thuật toán Wilson |
-| 6 | streaming model; frequency moment; AMS sketch | mô hình luồng dữ liệu; mômen tần số; bản phác AMS |
-| 6 | Count-Min sketch; Count Sketch; heavy hitter | bản phác Count-Min; bản phác Count Sketch; phần tử xuất hiện nhiều |
+| 6 | streaming model; frequency moment; AMS sketch | mô hình luồng dữ liệu; mômen tần số; bản phác thảo AMS |
+| 6 | Count-Min sketch; Count Sketch; heavy hitter | bản phác thảo Count-Min; Count Sketch; phần tử xuất hiện nhiều |
 | 6 | Misra-Gries summary; distinct elements estimator; Morris counter | bản tóm tắt Misra-Gries; bộ ước lượng số phần tử phân biệt; bộ đếm Morris |
 | 7 | approximate near neighbour; locality-sensitive hashing; bit sampling | láng giềng gần xấp xỉ; băm nhạy địa phương; lấy mẫu bit |
 | 7 | Jaccard similarity; MinHash; SimHash | độ tương đồng Jaccard; MinHash; SimHash |
@@ -8773,3 +8803,73 @@ Terms that the plan homes, by chapter:
 | 11 | retraction onto an apartment; BN-pair; Bruhat decomposition; strongly transitive action; spherical building | phép gập lên một căn hộ; cặp BN; phân tích Bruhat; tác động bắc cầu mạnh; building cầu |
 | 12 | homothety class of lattices; Bruhat-Tits tree; Iwahori subgroup; end of a tree | lớp vị tự của các dàn; cây Bruhat-Tits; nhóm con Iwahori; đầu của một cây |
 | 12 | action without inversions; amalgam from an edge; Ihara's theorem; Nagao's theorem | tác động không đảo cạnh; tích tự do hỗn hợp từ một cạnh; định lý Ihara; định lý Nagao |
+
+### 5.72 Algebraic combinatorics (D6)
+
+These words were decided from the plan `docs/plan/109_d6.md` before the first chapter, and compared with the registry and with the words of A8, D1, D2, D13, A5, F14 and G12 in this file. Words of those volumes stay: phân hoạch, biểu đồ Young, bảng Young, bảng Young chuẩn, bảng Young nửa chuẩn, thứ tự trội, số Kostka, quy tắc Young, độ dài móc, công thức độ dài móc, dải biên, quy tắc Murnaghan-Nakayama, môđun Specht, môđun hoán vị Young, phân hoạch phẳng, phép đối hợp đổi dấu, điểm giảm, chỉ số chính, chỉ số chu trình, hoán vị luân phiên, đa thức đối xứng, đa thức đối xứng sơ cấp, đa thức Schur, hàm tử Schur, đa thức sắc độ, mở rộng tuyến tính, dàn, không gian trọng, vectơ trọng cao nhất, mẫu Gelfand-Tsetlin.
+
+For many of these words no firm Vietnamese source was found when the plan was written, so they wait for a native reader (#2560). The most doubtful are biểu đồ kích thích (excited diagram), phép plethysm (plethysm), điện tích của từ (charge), phép sơ tán (evacuation), phép nắn thẳng (rectification), từ dàn (lattice word), định thức luân phiên (alternant), dải băng (ribbon) and bàn tính của phân hoạch (abacus).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Algebraic Combinatorics (title of D6) | Tổ hợp đại số |
+| shape (of a tableau); skew; straight shape | hình dạng; lệch; hình dạng thẳng |
+| cell; row; column; corner; inner corner | ô; hàng; cột; góc; góc trong |
+| filling; entry; weight (of a tableau) | cách điền; số trong ô; trọng số. Trọng is the weight of a representation |
+| content (of a cell) | số nội dung c(ô). Nội dung alone is the content of a polynomial in A4 and A7 |
+| height (of a border strip); sign | chiều cao; dấu |
+| containment of diagrams; to cover | sự chứa nhau của biểu đồ; phủ |
+| up operator; down operator | toán tử lên; toán tử xuống |
+| symmetric function; symmetric polynomial | hàm đối xứng (infinitely many variables); đa thức đối xứng |
+| identity (of Cauchy, of Newton) | đẳng thức Cauchy; hằng đẳng thức Newton, as in A5 |
+| commutant; bicommutant theorem | tâm hóa tử, as in A6; định lý tâm hóa tử kép cho đại số nửa đơn. The short form định lý tâm hóa tử kép is the theorem of A6 on central simple algebras |
+| dual bases; adjoint (of a product) | hai cơ sở đối ngẫu; toán tử liên hợp |
+| specialization | phép đặc biệt hóa |
+| kernel (of Cauchy) | nhân Cauchy. Hạt nhân is the kernel of a homomorphism |
+| shuffle (of words); overlapping shuffle | cách trộn hai từ; cách trộn có chồng. Cách tráo and phép xáo are for cards |
+| ribbon | dải băng; the border strip stays dải biên |
+| to insert; to bump; row insertion | chèn; đẩy ra; phép chèn theo hàng |
+| two-line array | bảng hai dòng |
+| reading word; row word; reverse reading word | từ đọc; từ theo hàng; từ đọc ngược |
+| slide; hole; to rectify | bước trượt; lỗ trống; nắn thẳng |
+| jeu de taquin | jeu de taquin, with trò xếp hình trượt at the first use |
+| promotion; evacuation | phép thăng; phép sơ tán |
+| Frobenius characteristic; character | ánh xạ đặc trưng Frobenius; đặc trưng. Đặc số is the characteristic of a field |
+| bead; runner; abacus | hạt; thanh; bàn tính |
+| core; quotient (of a partition) | lõi; thương |
+| type (of a p-group); cotype | kiểu; kiểu của thương |
+| ballot; candidate; vote | cuộc bầu cử; ứng cử viên; phiếu |
+| tournament (of players) | vòng đấu |
+| plane partition in a box | phân hoạch phẳng trong hộp |
+| proper colouring; acyclic orientation; sink | cách tô màu đúng; định hướng không chu trình; đỉnh chìm |
+| saturated chain | xích bão hòa |
+| saturation theorem (home A17) | định lý bão hòa |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Young, Schur, Frobenius, Kostka, Pieri, Jacobi, Trudi, Bender, Knuth, Hillman, Grassl, Naruse, Robinson, Schensted, Greene, Gessel, Fomin, Schützenberger, Lascoux, Littlewood, Richardson, Murnaghan, Nakayama, Kronecker, Foulkes, Howe, Hall, Macdonald, Stembridge, Knutson, Tao | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Young's lattice; skew diagram; skew tableau; horizontal strip; vertical strip | dàn Young; biểu đồ lệch; bảng Young lệch; dải ngang; dải dọc |
+| 1 | Bender-Knuth involution; reverse plane partition; Hillman-Grassl correspondence; excited diagram | phép đối hợp Bender-Knuth; phân hoạch phẳng ngược; tương ứng Hillman-Grassl; biểu đồ kích thích |
+| 2 | ring of symmetric functions; monomial symmetric function; elementary symmetric function; complete homogeneous symmetric function; power sum symmetric function | vành các hàm đối xứng; hàm đối xứng đơn thức; hàm đối xứng sơ cấp; hàm đối xứng thuần nhất đầy đủ; hàm đối xứng tổng lũy thừa |
+| 2 | fundamental theorem of symmetric functions; omega involution; principal specialization; exponential specialization; plethysm | định lý cơ bản về hàm đối xứng; phép đối hợp omega; phép đặc biệt hóa chính; phép đặc biệt hóa mũ; phép plethysm |
+| 3 | Hall inner product; Cauchy kernel; forgotten symmetric function; skewing operator; contingency table | tích trong Hall; nhân Cauchy; hàm đối xứng bị quên; toán tử làm lệch; bảng có tổng biên cho trước |
+| 4 | Schur function; skew Schur function; alternant; bialternant formula; Cauchy determinant | hàm Schur; hàm Schur lệch; định thức luân phiên; công thức thương hai định thức luân phiên; định thức Cauchy |
+| 4 | Cauchy identity; dual Cauchy identity; Pieri rule; Jacobi-Trudi formula; hook-content formula | đẳng thức Cauchy; đẳng thức Cauchy đối ngẫu; quy tắc Pieri; công thức Jacobi-Trudi; công thức móc và nội dung |
+| 5 | quasisymmetric function; monomial quasisymmetric function; fundamental quasisymmetric function; P-partition; shuffle product | hàm tựa đối xứng; hàm tựa đối xứng đơn thức; hàm tựa đối xứng cơ bản; P-phân hoạch; tích trộn |
+| 5 | descent of a standard tableau; standardization; ribbon Schur function; chromatic symmetric function | điểm giảm của bảng Young chuẩn; phép đưa về bảng chuẩn; hàm Schur dải băng; hàm đối xứng sắc độ |
+| 6 | row insertion; recording tableau; Robinson-Schensted correspondence; RSK correspondence; dual RSK correspondence | phép chèn theo hàng; bảng ghi; tương ứng Robinson-Schensted; tương ứng RSK; tương ứng RSK đối ngẫu |
+| 6 | growth diagram; reading word; Knuth equivalence; Greene's theorem | sơ đồ tăng trưởng; từ đọc; tương đương Knuth; định lý Greene |
+| 7 | jeu de taquin; rectification; plactic monoid; product of tableaux; evacuation | jeu de taquin; phép nắn thẳng; vị nhóm plactic; tích các bảng Young; phép sơ tán |
+| 8 | Frobenius characteristic; induction product; Frobenius character formula; skew character | ánh xạ đặc trưng Frobenius; tích cảm sinh; công thức đặc trưng Frobenius; đặc trưng lệch |
+| 8 | Littlewood-Richardson coefficient; Kronecker coefficient; Foulkes's conjecture | hệ số Littlewood-Richardson; hệ số Kronecker; giả thuyết Foulkes |
+| 9 | border-strip tableau; beta-set; abacus of a partition; k-core; k-quotient | bảng dải biên; tập beta; bàn tính của phân hoạch; k-lõi; k-thương |
+| 10 | polynomial representation; rational representation; polynomial character; bicommutant theorem | biểu diễn đa thức; biểu diễn hữu tỉ; đặc trưng đa thức; định lý tâm hóa tử kép cho đại số nửa đơn |
+| 10 | Schur-Weyl duality; Howe duality for GL_m × GL_k; interlacing partitions | đối ngẫu Schur-Weyl; đối ngẫu Howe cho GL_m × GL_k; hai phân hoạch xen kẽ |
+| 11 | Hall-Littlewood polynomial; Kostka-Foulkes polynomial; charge | đa thức Hall-Littlewood; đa thức Kostka-Foulkes; điện tích của từ |
+| 11 | type of a finite abelian p-group; Hall polynomial; Hall algebra | kiểu của p-nhóm abel hữu hạn; đa thức Hall; đại số Hall |
+| 12 | lattice word; Littlewood-Richardson tableau; Littlewood-Richardson rule | từ dàn; bảng Littlewood-Richardson; quy tắc Littlewood-Richardson |

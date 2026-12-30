@@ -30,7 +30,7 @@ At $x = 10$ the quotient of $B(10)$ and $\sqrt{\frac{\pi}{20}} \, e^{10}$ is $1.
 
 Laplace's method needs an integral with a large exponent. The [[legendre-polynomial-ode|Legendre polynomials]] $P_n$ (@def:frob-legendre-poly) are given by derivatives of order $n$. Cauchy's formula makes an integral of them.
 
-::: proposition prop:sdpt-legendre-integral (Laplace's integral for the Legendre polynomials) {lean="none: Mathlib has the polynomials but not this integral"}
+::: proposition prop:sdpt-legendre-integral (Laplace's integral for the Legendre polynomials)
 Let $n \ge 0$ and $x \in \mathbb{C}$, and let $r$ be one of the two numbers with $r^2 = x^2 - 1$. Then
 $$ P_n(x) = \frac1\pi \int_0^\pi \big( x + r \cos\theta \big)^n \, d\theta . $$ {#eq:sdpt-legendre-integral}
 :::
@@ -43,13 +43,16 @@ $$ t^2 - 1 = r^2 + 2xr e^{i\theta} + r^2 e^{2i\theta} = 2r e^{i\theta} \big( x +
 so $\frac{t^2 - 1}{2(t - x)} = x + r \cos\theta$. The integral is $\frac{1}{2\pi} \int_{-\pi}^\pi (x + r \cos\theta)^n \, d\theta$, and the integrand is even in $\theta$.
 :::
 
+::: lean prop:sdpt-legendre-integral
+:::
+
 The two values of $r$ give the same integral, because $\theta \mapsto \pi - \theta$ changes the sign of $\cos\theta$. For $x = \cosh a > 1$ and $r = \sinh a$ the integrand is positive with its maximum at $\theta = 0$, and Laplace's method applies. @exr:sdpt-legendre-large does this. For $x = \cos\alpha \in (-1, 1)$ the number $x + r\cos\theta$ is complex, and its modulus $\sqrt{\cos^2 \alpha + \sin^2 \alpha \cos^2 \theta}$ is at most 1. So $|P_n(x)| \le 1$ on $[-1, 1]$.
 
 ## Several variables
 
 In $\mathbb{R}^d$ the peak becomes a Gaussian function of $d$ variables. We ask only for the leading term. In return the hypotheses on $\varphi$ and $g$ are weak. The [[hessian-matrix|Hessian matrix]] of $\varphi$ is the matrix of its second partial derivatives.
 
-::: theorem thm:sdpt-laplace-many (Laplace's method in several variables) {lean="none: Mathlib has the Gaussian integral of a quadratic form but no method of Laplace"}
+::: theorem thm:sdpt-laplace-many (Laplace's method in several variables)
 Let $\varphi \colon \mathbb{R}^d \to \mathbb{R}$ and $g \colon \mathbb{R}^d \to \mathbb{C}$ be measurable with $\int |g| \, e^{-x\varphi} \, dt < \infty$ for $x \ge x_0$, and let $c \in \mathbb{R}^d$. Suppose the following.
 
 1. For each $\delta > 0$ the infimum of $\varphi$ over $|t - c| \ge \delta$ is larger than $\varphi(c)$.
@@ -71,6 +74,9 @@ $$ x^{d/2} \int_{|t| \le \delta} g(t) \, e^{-x\varphi(t)} \, dt = \int_{|s| \le 
 For a fixed $s$ the integrand tends to $g(0) \, e^{-s^{\mathsf T} H s / 2}$, and its modulus is at most $(|g(0)| + 1) \, e^{-\lambda |s|^2/4}$. By @thm:mct-dominated the limit is $g(0) \int e^{-s^{\mathsf T} H s/2} \, ds$.
 
 *The Gaussian integral.* We use @prop:gaussian-integral-rn with the matrix $\frac12 H$, whose determinant is $2^{-d} \det H$. The integral is $\frac{(2\pi)^{d/2}}{\sqrt{\det H}}$.
+:::
+
+::: lean thm:sdpt-laplace-many
 :::
 
 ::: example ex:sdpt-trinomial (Three equal parts)

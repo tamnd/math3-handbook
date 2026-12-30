@@ -1,7 +1,7 @@
 ---
 title: "Xích"
 source: content/F8-model-theory/01-structures-theories/05-mstr-chains.md
-source_hash: "2eff1511"
+source_hash: "3bb6bb22"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,9 @@ Cho $\mathfrak{M}$ là hợp của một xích sơ cấp $(\mathfrak{M}_i)_{i \i
 
 1. Ta có $\mathfrak{M}_i \preccurlyeq \mathfrak{M}$ với mỗi $i \in I$.
 2. Nếu $\mathfrak{N}$ là một cấu trúc sao cho $\mathfrak{M}_i \preccurlyeq \mathfrak{N}$ với mỗi $i \in I$, thì $\mathfrak{M} \preccurlyeq \mathfrak{N}$.
+:::
+
+::: lean thm:mstr-elementary-chain
 :::
 
 Một cách thử tự nhiên là cố định $i$ rồi quy nạp theo công thức. Cách này thất bại khi gặp lượng từ: nhân chứng trong $M$ có thể nằm ngoài $M_i$, và khi đó giả thiết về $\mathfrak{M}_i$ không nói gì. Vì thế phép quy nạp phải xét đồng thời mọi cấu trúc của xích.

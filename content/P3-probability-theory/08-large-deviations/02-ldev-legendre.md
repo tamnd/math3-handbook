@@ -24,6 +24,9 @@ $$ \Lambda(\theta) = \log \mathbb{E}\big[e^{\theta X}\big] , \qquad \theta \in \
 with values in $(-\infty, \infty]$. Its domain is $D_\Lambda = \{\theta : \Lambda(\theta) < \infty\}$.
 :::
 
+::: lean def:ldev-cumulant
+:::
+
 So $\Lambda = \log M$ where $M$ is the moment generating function of @def:mgf, and $\Lambda(\theta) = \infty$ where $M$ is infinite. For independent $X$ and $Y$, $\Lambda_{X + Y} = \Lambda_X + \Lambda_Y$ by @thm:mgf-sum-independent, so a sum $S_n$ of $n$ independent copies of $X$ has the cumulant generating function $n \Lambda$. The name comes from the Taylor series at $0$: its coefficients are the cumulants, and the first two are the mean and the variance.
 
 ::: proposition prop:ldev-convex (Convexity of the cumulant generating function)
@@ -44,6 +47,9 @@ Take logarithms. If $\theta_1$ and $\theta_2$ are in $D_\Lambda$, the right side
 4. The function $e^{\theta x}$ is convex in $x$, so Jensen's inequality (@thm:jensen) gives $\mathbb{E}[e^{\theta X}] \ge e^{\theta \mathbb{E} X}$.
 :::
 
+::: lean prop:ldev-convex
+:::
+
 A law with $D_\Lambda = \{0\}$, such as the Cauchy law, has no exponential bounds of this kind. In the rest of the chapter we mostly assume that $0$ is an interior point of $D_\Lambda$, that is, that $\mathbb{E}[e^{\theta X}] < \infty$ for all $\theta$ in some interval $(-h, h)$. This holds when $X$ is bounded, and for the Poisson, normal, exponential and gamma laws.
 
 ## The Legendre transform
@@ -52,6 +58,9 @@ A law with $D_\Lambda = \{0\}$, such as the Cauchy law, has no exponential bound
 Let $\Lambda$ be the cumulant generating function of $X$. Its **Legendre transform** is
 $$ I(x) = \sup_{\theta \in \mathbb{R}} \big( \theta x - \Lambda(\theta) \big) , \qquad x \in \mathbb{R} , $$ {#eq:ldev-rate}
 with values in $[0, \infty]$. We call $I$ the **rate function** of $X$, or of its law.
+:::
+
+::: lean def:ldev-rate
 :::
 
 Since $\Lambda(\theta) = \infty$ outside $D_\Lambda$, the supremum is in effect over $D_\Lambda$. The P1 exponent $-\log \inf_{t \ge 0} e^{-ta} M(t)$ is $\sup_{t \ge 0} (ta - \Lambda(t))$, the same supremum over $t \ge 0$ only. Part 3 of the next proposition shows that the two agree when $a$ is above the mean.
@@ -70,6 +79,9 @@ Let $X$ have the cumulant generating function $\Lambda$, with $0$ in the interio
 2. By part 4 of @prop:ldev-convex, $\theta m - \Lambda(\theta) \le 0$ for each $\theta$, so $I(m) \le 0$, and $I(m) = 0$. Let $x > m$. Since $\Lambda(0) = 0$ and $\Lambda'(0) = m$, we have $\Lambda(\theta) = \theta m + o(\theta)$, so $\theta x - \Lambda(\theta) = \theta (x - m) + o(\theta) > 0$ for small $\theta > 0$. The case $x < m$ uses small $\theta < 0$.
 3. Let $x \ge m$ and $\theta < 0$. Then $\theta x - \Lambda(\theta) \le \theta m - \Lambda(\theta) \le 0$, so the negative $\theta$ do not raise the supremum above the value $0$ at $\theta = 0$. For $m \le x \le y$ and $\theta \ge 0$, $\theta x - \Lambda(\theta) \le \theta y - \Lambda(\theta)$, so $I(x) \le I(y)$. The case $x \le m$ is the same with the signs turned.
 4. The function $\theta \mapsto \theta x - \Lambda(\theta)$ is concave by @prop:ldev-convex, and its derivative is $0$ at the interior point $\theta$. A concave function on an interval has its maximum where its derivative is $0$, so the supremum is attained at $\theta$.
+:::
+
+::: lean prop:ldev-rate-properties
 :::
 
 Part 4 is the method for computing $I$: solve $\Lambda'(\theta) = x$ for $\theta$. Part 3 shows that the exponent of the Chernoff bound is $I(a)$ for $a \ge m$.
@@ -100,6 +112,9 @@ The moment generating functions are $1 - p + pe^\theta$, $e^{\lambda(e^\theta - 
 At the ends of the ranges, compute the supremum as a limit. For the Bernoulli law and $x = 1$, $\theta - \log(1 - p + pe^\theta)$ increases to $-\log p$ as $\theta \to \infty$, which is the formula at $x = 1$. The case $x = 0$ is the same with $\theta \to -\infty$, and the Poisson law at $x = 0$ gives $\lambda$ in the limit. Outside the ranges, the variable lies on one side of $x$. If $X \le c < x$ almost surely, then $\theta x - \Lambda(\theta) \ge \theta (x - c) \to \infty$ as $\theta \to \infty$. The case $X \ge c > x$ is the same. For the exponential law and $x = 0$, there is no such $c$, but $-\Lambda(\theta) = \log(1 - \theta/\lambda) \to \infty$ as $\theta \to -\infty$, so again $I(0) = \infty$.
 :::
 
+::: lean prop:ldev-rate-table
+:::
+
 @fig:ldev-rates draws the four rate functions for laws with the mean $1$ and the variance $1$. The Bernoulli law is moved to the values $0$ and $2$, so that its rate is $I(x/2)$ with $p = \frac12$. All four curves have the form $(x - 1)^2/2$ near $x = 1$. By part 4 of @prop:ldev-rate-properties, $I(\Lambda'(\theta)) = \theta \Lambda'(\theta) - \Lambda(\theta)$. Differentiate in $\theta$: $I'(\Lambda'(\theta)) = \theta$, so $I''(\Lambda'(\theta)) = 1/\Lambda''(\theta)$, and $I''(m) = 1/\sigma^2 = 1$ for each of them. Away from the mean they differ: the bounded law has $I = \infty$ beyond its range, and the exponential law has a slowly growing right tail, of the order $x$ and not $x^2$.
 
 ::: figure fig:ldev-rates {fig=p3-ldev-rates width=1.0}
@@ -108,7 +123,7 @@ The rate functions of four laws with the mean $1$ and the variance $1$. They are
 
 The Go function `Rate` computes $I(x)$ for any $\Lambda$ that a program can evaluate. The map $\theta \mapsto \theta x - \Lambda(\theta)$ is concave, so a golden section search on an interval $[\theta_{\min}, \theta_{\max}]$ finds its maximum. The search keeps four points $a < c < d < b$ and drops the end next to the lower of the two inner values.
 
-::: algorithm alg:ldev-rate (The rate function by a golden section search)
+::: algorithm alg:ldev-rate (The rate function by a golden section search) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/largedev/largedev.go region=rate
 // Rate returns I(x) = sup over theta in [lo, hi] of theta x - cgf(theta), and
 // the theta that attains it. The map theta -> theta x - cgf(theta) is concave,

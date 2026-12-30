@@ -10,6 +10,9 @@ Addition respects the order of the integers: from $x < y$ follows $u + x < u + y
 A linear order $<$ on a group $G$ is *invariant* if $x < y$ implies $uxv < uyv$ for all $x, y, u, v \in G$. A group is an **orderable group** if it has an invariant linear order.
 :::
 
+::: lean def:cpct-orderable-group
+:::
+
 So multiplication on the left and on the right must keep the order. For an abelian group the two conditions are the same. An invariant order is known if the elements larger than $1$ are known, since $x < y$ is the same as $1 < x^{-1}y$.
 
 ::: lemma lem:cpct-cone (Positive elements)
@@ -22,6 +25,9 @@ The map $< \; \mapsto P = \{x \in G : 1 < x\}$ is a bijection between the invari
 
 ::: proof
 Let $<$ be invariant. From $1 < x$ and $1 < y$ follows $1 < x = x \cdot 1 < xy$. Multiplication of $x < 1$ by $x^{-1}$ gives $1 < x^{-1}$, and conversely, so 2 holds. Multiplication of $1 < x$ by $g^{-1}$ on the left and $g$ on the right gives 3. Conversely let $P$ have the three properties, and let $x < y$ mean $x^{-1}y \in P$. Property 2 says that two different elements are comparable in exactly one way. Property 1 gives transitivity, since $x^{-1}z = (x^{-1}y)(y^{-1}z)$. For invariance, $(uxv)^{-1}(uyv) = v^{-1}(x^{-1}y)v$ is in $P$ by 3. The two constructions are inverse to each other.
+:::
+
+::: lean lem:cpct-cone
 :::
 
 ::: example ex:cpct-orders-z2 (Two kinds of orders on $\mathbb{Z}^2$)
@@ -59,12 +65,18 @@ $$ c_g \prec c_h \to c_{ugv} \prec c_{uhv} \qquad \text{for all } g, h, u, v \in
 By compactness there is a model $\mathfrak{M}$ of $\Sigma$. For $g, h \in G$ let $g < h$ if $\mathfrak{M} \models c_g \prec c_h$. As in @thm:cpct-order-extension this is a linear order on $G$, and the last sentences make it invariant.
 :::
 
+::: lean prop:cpct-order-local
+:::
+
 ::: theorem thm:cpct-levi (Levi)
 An abelian group is orderable if and only if it is torsion-free.
 :::
 
 ::: proof
 Each orderable group is torsion-free. Let $G$ be abelian and torsion-free. By @prop:cpct-order-local it is enough to order a finitely generated subgroup $H$. By @cor:fab-torsion-free, $H$ is isomorphic to $\mathbb{Z}^n$ for some $n$. Let $P$ be the set of the elements of $\mathbb{Z}^n$ that are not $0$ and whose first coordinate different from $0$ is positive. This is the lexicographic order. The sum of two elements of $P$ is in $P$: look at the first place where one of them is not $0$. Property 2 of @lem:cpct-cone holds, since $x$ and $-x$ have opposite coordinates, and property 3 holds because the group is abelian.
+:::
+
+::: lean thm:cpct-levi
 :::
 
 For example, the additive group of $\mathbb{C}$ is orderable, and so is each vector space over $\mathbb{Q}$. But the field $\mathbb{C}$ has no order that both operations respect, since $-1$ is a square.

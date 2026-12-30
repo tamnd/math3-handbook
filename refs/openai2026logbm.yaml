@@ -1,0 +1,11 @@
+key: openai2026logbm
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "The logarithmic Brunn-Minkowski conjecture"
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/paper.pdf
+open: true
+note: Claims the logarithmic Brunn-Minkowski inequality for all origin-symmetric convex bodies in every dimension, in Theorem 1.1. Not refereed.
