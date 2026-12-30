@@ -8,7 +8,7 @@ title: Solutions
 
 1. The relative variance of one term is $5.6773$, so the relative standard error is $\sqrt{5.6773/n}$. It equals $0.01$ for $n = 56\,773$.
 2. $w(x) > 1$ when $-5x + 12.5 > 0$, that is $x < 2.5$. Such points lie below 5, so the indicator is 0 and they add nothing.
-3. Under $\mathcal{N}(10, 1)$ most draws land near 10, where the weight $e^{-10x + 50}$ is tiny. Most of $p$ comes from points just above 5, which this proposal rarely visits, and there the weight is near $w(5) = 1$, far above $p$. By @exr:imps-shift-variance the relative variance is $e^{100}\bar{\Phi}(15)/p^2 - 1 = 1.2 \cdot 10^6$, against $5.68$ for the shift 5.
+3. Under $\mathcal{N}(10, 1)$ most draws land near 10, where the weight $e^{-10x + 50}$ is tiny. Most of $p$ comes from points a little above 5, which this proposal rarely visits, and there the weight is near $w(5) = 1$, far above $p$. By @exr:imps-shift-variance the relative variance is $e^{100}\bar{\Phi}(15)/p^2 - 1 = 1.2 \cdot 10^6$, against $5.68$ for the shift 5.
 :::
 
 ::: answer chk:imps-estimator
