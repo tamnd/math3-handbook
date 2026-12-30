@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-In 1971 Bernstein, Gelfand and Gelfand studied the modules of a semisimple Lie algebra that a vector of highest weight generates [@bernstein1971]. In 1976 they defined the category of modules that is now called $\mathcal{O}$ [@bernstein1976]. In 1974 Kac linked the affine algebras with the Macdonald identities and Dedekind's $\eta$-function [@kac1974]; Chapters 7 and 8 return to this. In 1978 Garland studied the loop algebras over the integers [@garland1978]. In 1984 Kac and Peterson related the characters of integrable highest weight modules of affine algebras to theta functions and modular forms [@kacpeterson1984]. For the order of the proofs we follow [@kac1990, Chapters 9 to 11].
+In 1971 Bernstein, Gelfand and Gelfand studied the modules of a semisimple Lie algebra that a vector of highest weight generates [@bernstein1971]. In 1976 they defined the category of modules that is now called $\mathcal{O}$ [@bernstein1976]. In 1974 Kac linked the affine algebras with the Macdonald identities and Dedekind's $\eta$-function [@kac1974]; Chapters 7 and 8 return to this. In 1984 Kac and Peterson found a contravariant hermitian form on $\mathfrak{g}(A)$, for symmetrizable $A$, that is positive definite on all root spaces. From it they deduced such a form on each integrable $L(\Lambda)$ [@kacpeterson1984b]. @sec:ihwm-unitary takes the same two steps. In another paper of 1984 they related the characters of integrable highest weight modules of affine algebras to theta functions and modular forms [@kacpeterson1984].
 
 ## Where it goes
 
@@ -14,7 +14,7 @@ In Mathlib [@mathlib2026], `IsSl2Triple h e f` says that $h$, $e$, $f$ satisfy t
 
 ## Other books
 
-[@kac1990, Chapters 9 to 11] treats the category $\mathcal{O}$, the integrable modules and the unitarity in the same generality as this chapter. [@carter2005] treats the integrable modules of the affine algebras. For a semisimple algebra the same objects are in A9: the Verma modules of @def:hwm-verma and the characters of @def:wchf-formal-character.
+[@kac1990, Chapter 3] is about integrable representations and the Weyl group. Its Chapter 9 is about highest weight modules, and its Chapters 10 and 11 are about the integrable ones: the character formula, the weights and the unitarity. [@carter2005, Chapters 19 and 20] is about representations of symmetrizable and of affine Kac-Moody algebras. For a semisimple algebra the same objects are in A9: the Verma modules of @def:hwm-verma and the characters of @def:wchf-formal-character.
 
 ## Talk about it
 
