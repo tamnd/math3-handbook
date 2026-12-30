@@ -81,6 +81,14 @@ func TestK(t *testing.T) {
 			}
 		}
 	}
+	// Section 7.4: inner products of n = 10^3 points use the 2n points +-x_i, so k = ceil(4 ln(2n)/D)
+	for i, w := range []int{6516, 1755, 365} {
+		k, gap := K(4, 2e3, eps[i][0], eps[i][1])
+		wantInt(t, "k for inner products", k, w)
+		if gap < 0.05 {
+			t.Errorf("inner products, eps=%d/%d: bound %g too close to an integer", eps[i][0], eps[i][1], gap)
+		}
+	}
 	k, _ := K(4, 100, 3, 10)
 	wantInt(t, "k(100, 0.3)", k, 512)
 	rel(t, "k(100, 0.3) real", KReal(4, 100, 3, 10), 511.686)
@@ -126,6 +134,16 @@ func TestOpening(t *testing.T) {
 	}
 	dc := distChange(AllChanges(sets, img))
 	wantInt(t, "pairs", len(dc), 499500)
+	// the squared distances of the sample lie between 88 and 100
+	lo, hi := 1<<30, 0
+	for i := range sets {
+		for j := i + 1; j < len(sets); j++ {
+			d2 := SymDiff(sets[i], sets[j])
+			lo, hi = min(lo, d2), max(hi, d2)
+		}
+	}
+	wantInt(t, "least squared distance", lo, 88)
+	wantInt(t, "largest squared distance", hi, 100)
 	m, sh := Stats(dc, 0.1)
 	near(t, "largest change", m, 0.1963, 5e-5)
 	near(t, "share below 10%", sh, 0.9868, 5e-5)

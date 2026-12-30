@@ -75,7 +75,7 @@ $1 - 3/16 = 13/16$, and $(13/16)^4 = 28561/65536 = 0.4358$.
 :::
 
 ::: solution exr:dimr-lower-vs-upper
-Let $g(\varepsilon) = \ln(1 + \varepsilon) - \ln(1 - \varepsilon) - 2\varepsilon$, the log of the quotient. Then $g(0) = 0$ and $g'(\varepsilon) = 2/(1 - \varepsilon^2) - 2 \ge 0$.
+Let $q(\varepsilon) = \ln(1 + \varepsilon) - \ln(1 - \varepsilon) - 2\varepsilon$, the log of the quotient of the right side by the left side. Then $q(0) = 0$ and $q'(\varepsilon) = 2/(1 - \varepsilon^2) - 2 \ge 0$. So $q \ge 0$, and the quotient is at least $1$.
 :::
 
 ::: solution exr:dimr-pairs
@@ -96,7 +96,7 @@ Let $x = e_1$, $y = e_2$, $a = (x + y)/\sqrt2$, $b = (x - y)/\sqrt2$, and $f(a) 
 
 ::: solution exr:dimr-minhash-rho
 
-1. By @prop:dimr-minhash the collision probability is $J$. With $x = 1 - s_1$ and $c = (1 - s_2)/(1 - s_1)$, the proof of @prop:dimr-bit-sampling gives $\rho \le 1/c$.
+1. By @prop:dimr-minhash the collision probability is $J$. With $a = 1 - s_1$ and $c = (1 - s_2)/(1 - s_1)$, the proof of @prop:dimr-bit-sampling gives $\rho \le 1/c$.
 2. $\rho = \ln 1.25/\ln 2.5 = 0.2435$; $\log_{2.5} 10^6 = 15.08$, so $k = 16$; $10^{6\rho}/0.8 = 36.15$, so $L = 37$.
 :::
 
@@ -113,7 +113,7 @@ All changes lie within $\pm\varepsilon$, as @thm:dimr-jl allows.
 :::
 
 ::: solution exr:dimr-fourth-moment
-In $\mathbb{E}[Q^4] = \sum x_a x_b x_c x_e \mathbb{E}[r_a r_b r_c r_e]$ only tuples whose indices pair up count. So $\mathbb{E}[Q^4] = \sum_j x_j^4 + 3\sum_{j \ne l} x_j^2 x_l^2 = 3(\sum_j x_j^2)^2 - 2\sum_j x_j^4$. For $x = \frac12(1, 1, 1, 1)$ this is $3 - \frac12 = \frac52$.
+In $\mathbb{E}[Q^4] = \sum x_{j_1} x_{j_2} x_{j_3} x_{j_4} \mathbb{E}[r_{j_1} r_{j_2} r_{j_3} r_{j_4}]$ only tuples whose indices pair up count. So $\mathbb{E}[Q^4] = \sum_j x_j^4 + 3\sum_{j \ne l} x_j^2 x_l^2 = 3(\sum_j x_j^2)^2 - 2\sum_j x_j^4$. For $x = \frac12(1, 1, 1, 1)$ this is $3 - \frac12 = \frac52$.
 :::
 
 ::: solution exr:dimr-tables
@@ -124,10 +124,10 @@ In $\mathbb{E}[Q^4] = \sum x_a x_b x_c x_e \mathbb{E}[r_a r_b r_c r_e]$ only tup
 
 ::: solution exr:dimr-simplex-lower
 
-1. Let $u_i = f(e_i)$. Polarization gives $\lvert \langle u_i, u_j \rangle \rvert \le \frac12(2(1 + \varepsilon) - 2(1 - \varepsilon)) = 2\varepsilon$, and $\lVert u_i \rVert^2 \ge 1 - \varepsilon$.
+1. Let $u_i = f(e_i)$. The map $f$ is linear, so $f(0) = 0$. By @eq:dimr-jl for the pairs $0, e_i$ and $e_i, e_j$, $\lVert u_i \rVert^2$ lies in $[1 - \varepsilon, 1 + \varepsilon]$ and $\lVert u_i - u_j \rVert^2$ in $[2(1 - \varepsilon), 2(1 + \varepsilon)]$. So $2\langle u_i, u_j \rangle = \lVert u_i \rVert^2 + \lVert u_j \rVert^2 - \lVert u_i - u_j \rVert^2$ lies in $[-4\varepsilon, 4\varepsilon]$. Since $\lVert u_i \rVert \lVert u_j \rVert \ge 1 - \varepsilon > 0$, $\lvert \langle v_i, v_j \rangle \rvert \le 2\varepsilon/(1 - \varepsilon) = \delta$. Since $\varepsilon < \frac13$, $\delta < 1$. The Gram matrix $(\langle v_i, v_j \rangle)$ of $n$ vectors of $\mathbb{R}^k$ is symmetric and positive semidefinite, its diagonal entries are $1$, and its rank is at most $k$.
 2. Let $\lambda_1, \dots, \lambda_r$ be the nonzero eigenvalues. Cauchy-Schwarz gives $n^2 = (\sum \lambda_i)^2 \le r \sum \lambda_i^2 = r \operatorname{tr}(A^2) \le r(n + n(n - 1)\eta^2)$.
-3. Apply part 2 with $\eta = \delta^t$. Since $\delta^{2t} \le 1/n$, the rank is more than $n/(1 + 1)$.
-4. Here $\delta = 2/9$. Part 2 gives $k \ge 20.25$, so $k \ge 21$. In part 3, $t = \lceil 4.59 \rceil = 5$ and $\binom{k + 4}{5} > 500000$; since $\binom{37}{5} = 435897$ and $\binom{38}{5} = 501942$, $k \ge 34$.
+3. The matrix $A_t$ with the entries $\langle v_i, v_j \rangle^t$ is symmetric and positive semidefinite, as a Gram matrix, with the diagonal entries $1$ and $\lvert a_{ij} \rvert \le \delta^t$ for $i \ne j$. By the multinomial theorem, $\langle v_i, v_j \rangle^t = \sum_\alpha \binom{t}{\alpha} v_i^\alpha v_j^\alpha$, a sum over the $\binom{k + t - 1}{t}$ exponents $\alpha \in \mathbb{N}^k$ with $\alpha_1 + \dots + \alpha_k = t$. Here $v_i^\alpha$ is the product of the coordinates of $v_i$ with the powers $\alpha_1, \dots, \alpha_k$. Each term is a matrix of rank at most $1$, so $\operatorname{rank} A_t \le \binom{k + t - 1}{t}$. The choice of $t$ gives $2t \ln(1/\delta) \ge \ln n$, so $\delta^{2t} \le 1/n$. Part 2 with $\eta = \delta^t$ gives $\operatorname{rank} A_t \ge n/(1 + (n - 1)/n) > n/2$.
+4. Here $\delta = 2/9$. Part 2 gives $k \ge 10^6/(1 + (10^6 - 1) \cdot \frac{4}{81})$, which is $20.2496$ to four places, so $k \ge 21$. In part 3, $t = \lceil 4.59 \rceil = 5$ and $\binom{k + 4}{5} > 500000$; since $\binom{37}{5} = 435897$ and $\binom{38}{5} = 501942$, $k \ge 34$.
 5. Since $t - 1 < \ln n/(2\ln(1/\delta))$, $(n/2)^{1/t} > \delta^{-2(t-1)/t} 2^{-1/t}$, which tends to $\delta^{-2}$. With $\delta \le 2/5$, $\delta^{-2}/e \ge 25/(4e) = 2.30$. So for large $n$, $(k + t - 1)/t > 2$, and $k > t \ge \ln n/(2\ln(1/\delta))$.
 
 The method gives Alon's bound $\Omega(\varepsilon^{-2} \log n/\log(1/\varepsilon))$ [@larsen2017]. It cannot give $\varepsilon^{-2} \log n$: Larsen and Nelson note that nearly orthogonal unit vectors exist in $o(\varepsilon^{-2} \log n)$ dimensions when $\varepsilon < 2^{-\omega(\sqrt{\log n})}$, and these embed the simplex.

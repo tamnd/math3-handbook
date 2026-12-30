@@ -185,7 +185,8 @@ func TestSolutions(t *testing.T) {
 	}
 }
 
-// Numbers of the text: the proof of thm:dimr-lsh, the amplification and the answer to chk:dimr-known.
+// Numbers of the text: the proof of thm:dimr-lsh, the amplification, the answer to chk:dimr-known and the
+// intervals of two runs.
 func TestTextNumbers(t *testing.T) {
 	fail := math.Exp(-1) + 0.25
 	near(t, "1/e + 1/4", fail, 0.6179, 5e-5)
@@ -197,4 +198,9 @@ func TestTextNumbers(t *testing.T) {
 	}
 	near(t, "0.62^10", math.Pow(0.62, 10), 0.0084, 5e-5)
 	near(t, "10^1.5", math.Pow(10, 1.5), 31.6, 5e-2)
+	// 95% intervals of the runs of Sections 7.6 and 7.7: 1.96 sqrt(p(1 - p)/runs)
+	near(t, "SimHash half-width", 1.96*math.Sqrt(0.3340*(1-0.3340)/100000), 0.0029, 5e-5)
+	pl := 865.0 / 880
+	near(t, "LSH share", pl, 0.983, 5e-4)
+	near(t, "LSH half-width", 1.96*math.Sqrt(pl*(1-pl)/880), 0.00855, 5e-5)
 }

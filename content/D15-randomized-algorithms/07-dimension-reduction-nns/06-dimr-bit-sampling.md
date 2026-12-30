@@ -11,10 +11,10 @@ Let $r \ge 1$, $c > 1$ and $cr < d$. Bit sampling is $(r, cr, 1 - r/d, 1 - cr/d)
 :::
 
 ::: proof
-The collision probability $1 - \operatorname{dist}(x, y)/d$ falls as the distance grows. So it is at least $1 - r/d$ for distances at most $r$, and less than $1 - cr/d$ for distances more than $cr$. Let $x = r/d$, so $0 < x < cx < 1$. Both $\ln(1 - x)$ and $\ln(1 - cx)$ are negative, so
-$$ \rho = \frac{\ln(1 - x)}{\ln(1 - cx)} \le \frac1c \iff c \ln(1 - x)
-    \ge \ln(1 - cx) \iff (1 - x)^c \ge 1 - cx . $$
-Let $\varphi(x) = (1 - x)^c - 1 + cx$. Then $\varphi(0) = 0$ and $\varphi'(x) = c\bigl(1 - (1 - x)^{c-1}\bigr) \ge 0$ for $0 \le x < 1$, since $c - 1 > 0$. So $\varphi \ge 0$.
+The collision probability $1 - \operatorname{dist}(x, y)/d$ falls as the distance grows. So it is at least $1 - r/d$ for distances at most $r$, and less than $1 - cr/d$ for distances more than $cr$. Let $a = r/d$, so $0 < a < ca < 1$. Both $\ln(1 - a)$ and $\ln(1 - ca)$ are negative, so
+$$ \rho = \frac{\ln(1 - a)}{\ln(1 - ca)} \le \frac1c \iff c \ln(1 - a)
+    \ge \ln(1 - ca) \iff (1 - a)^c \ge 1 - ca . $$
+Let $\varphi(t) = (1 - t)^c - 1 + ct$. Then $\varphi(0) = 0$ and $\varphi'(t) = c\bigl(1 - (1 - t)^{c-1}\bigr) \ge 0$ for $0 \le t < 1$, since $c - 1 > 0$. So $\varphi(a) \ge 0$.
 :::
 
 With @thm:dimr-lsh, bit sampling answers a query with $O(n^{1/c} \log n)$ hash evaluations and $O(n^{1/c})$ distance computations. Each hash evaluation reads one bit.
@@ -27,7 +27,7 @@ Let $d = 16$, $n = 1000$, $r = 2$ and $c = 2$. Then $p_1 = 7/8$, $p_2 = 3/4$ and
 Bit sampling on words of $16$ bits. The probability that a word at the distance $t$ from $q$ shares a bucket with $q$ in some table: dashed for one function $h_i$, solid for $k = 25$ and $L = 29$. Vertical lines mark $r = 2$ and $cr = 4$.
 :::
 
-We ran the tables on $1000$ random words of $16$ bits, with $1000$ random queries; the seeds are $(2026, 16)$ for the words, $(2026, 17)$ for the positions and $(2026, 18)$ for the queries. Of the $1000$ queries, $880$ had a word within the distance $2$, and the tables found a word within $4$ for $865$ of them. No answer was farther than $4$. A query computed on average $0.99$ distances and at most $2$, and on average $155$ hash values, against $1000$ distances for a full search. The theorem promises only success with probability $0.38$; here the share was $865/880 = 98.3\%$.
+We ran the tables on $1000$ random words of $16$ bits, with $1000$ random queries; the seeds are $(2026, 16)$ for the words, $(2026, 17)$ for the positions and $(2026, 18)$ for the queries. Of the $1000$ queries, $880$ had a word within the distance $2$, and the tables found a word within $4$ for $865$ of them. No answer was farther than $4$. A query computed on average $0.99$ distances and at most $2$, and on average $155$ hash values, against $1000$ distances for a full search. The theorem promises only success with probability $0.38$; here the share was $865/880 = 98.3\%$ ($95\%$ interval $\pm 0.9\%$).
 
 ::: check chk:dimr-bit-sampling
 

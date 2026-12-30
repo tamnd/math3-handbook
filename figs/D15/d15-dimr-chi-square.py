@@ -58,11 +58,13 @@ ALT = ("A plot of log10 of tail probabilities of a chi-squared variable with 100
        "from 0 to 0.6. Two solid curves show the exact upper tail, which falls to about 10 to the minus 4 at 0.6, "
        "and the exact lower tail, which falls faster, to about 10 to the minus 8. Two dashed curves of the same "
        "colours lie above them and show the bounds of the lemma. A dotted black curve lies above all the others and "
-       "shows e to the minus 50 D. A legend in the lower left names the curves.")
+       "shows e to the minus 50 D. A legend in the lower left names the five curves, each with a short line in its "
+       "own colour and dash.")
 
 LEG = [(r"\mathbb{P}(Y \ge (1+\varepsilon)100)", "series1", "solid"),
        (r"\mathbb{P}(Y \le (1-\varepsilon)100)", "series2", "solid"),
-       (r"((1\pm\varepsilon)e^{\mp\varepsilon})^{50}", "muted", "dashed"), (r"e^{-50D}", "ink", "dotted")]
+       (r"((1+\varepsilon)e^{-\varepsilon})^{50}", "series1", "dashed"),
+       (r"((1-\varepsilon)e^{\varepsilon})^{50}", "series2", "dashed"), (r"e^{-50D}", "ink", "dotted")]
 
 
 @figure("d15-dimr-chi-square", size=(4.55, 2.9), aspect="auto", alt=ALT)
@@ -76,6 +78,7 @@ def draw(c):
     c.curve(BL, color="series2", width=style.VECTOR, dash="dashed")
     c.curve(BD, color="ink", width=style.VECTOR, dash="dotted")
     for j, (name, col, dash) in enumerate(LEG):
-        y = -5.6 - 0.85 * j
-        c.segment((0.02, y), (0.06, y), color=col, width=style.VECTOR, dash=dash)
+        y = -5.0 - 0.8 * j
+        wd = style.CURVE if dash == "solid" else style.VECTOR
+        c.segment((0.02, y), (0.06, y), color=col, width=wd, dash=dash)
         c.label((0.065, y), name, pos="right", size="footnotesize", gap=1.0)

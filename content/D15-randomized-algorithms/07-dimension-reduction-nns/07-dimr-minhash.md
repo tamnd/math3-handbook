@@ -18,7 +18,7 @@ Let $m$ be the element of $A \cup B$ that comes first in the order. If $m \in A 
 The element $m$ is uniform on $A \cup B$. Indeed, let $u, v \in A \cup B$, and let $\tau$ swap $u$ and $v$ in each order. Then $\tau$ is a bijection of the orders, and it maps the orders with $m = u$ onto those with $m = v$. All orders have the same probability, so $\mathbb{P}(m = u) = \mathbb{P}(m = v)$. Hence $\mathbb{P}(m \in A \cap B) = \lvert A \cap B \rvert/\lvert A \cup B \rvert$.
 :::
 
-So MinHash is $(r, cr, 1 - r, 1 - cr)$-sensitive for the distance $1 - J$, when $cr < 1$. This distance is a metric, but the proof of @thm:dimr-lsh never uses the triangle inequality, so we do not prove it. @fig:dimr-minhash shows one order.
+So MinHash is $(r, cr, 1 - r, 1 - cr)$-sensitive for the distance $1 - J$, when $cr < 1$. This distance is a metric. It is symmetric, and $1 - J(A, B) = 0$ exactly when $A = B$. For the triangle inequality, take nonempty $A, B, C \subseteq U$ and one random order for all three. If $h(A) \ne h(C)$, then $h(A) \ne h(B)$ or $h(B) \ne h(C)$. So by @prop:dimr-minhash and @thm:union-bound, $1 - J(A, C) \le (1 - J(A, B)) + (1 - J(B, C))$. @fig:dimr-minhash shows one order.
 
 ::: figure fig:dimr-minhash {fig=d15-dimr-minhash width=0.85}
 MinHash for $A = \{1, 2, 3, 4, 5\}$ and $B = \{4, 5, 6, 7, 8\}$ in $U = \{1, \dots, 10\}$, with the order $10, 2, 7, 9, 4, 1, 8, 3, 6, 5$. The first element of $A$ is $2$, and the first element of $B$ is $7$. The first element of $A \cup B$ is $2$, which is not in $A \cap B$, so the hashes differ. Here $J(A, B) = 2/8$.
@@ -37,16 +37,16 @@ For nonzero $x, y \in \mathbb{R}^d$ with the angle $\theta$, $\mathbb{P}(h_g(x) 
 :::
 
 ::: proof
-By part 2 of @prop:lind-gaussian-linear, $\langle g, x \rangle \sim \mathcal{N}(0, \lVert x \rVert^2)$, so $\langle g, x \rangle = 0$ has probability $0$, and the same holds for $y$. If $y = \lambda x$ with $\lambda > 0$, then $\theta = 0$ and the signs always agree. If $\lambda < 0$, then $\theta = \pi$ and the signs differ unless $\langle g, x \rangle = 0$, so with probability $1$.
+By part 1 of @prop:lind-gaussian-linear with the $1 \times d$ matrix $x^{\mathsf T}$, $\langle g, x \rangle \sim \mathcal{N}(0, \lVert x \rVert^2)$, so $\langle g, x \rangle = 0$ has probability $0$, and the same holds for $y$. If $y = \lambda x$ with $\lambda > 0$, then $\theta = 0$ and the signs always agree. If $\lambda < 0$, then $\theta = \pi$ and the signs differ unless $\langle g, x \rangle = 0$, so with probability $1$.
 
-Otherwise $x$ and $y$ span a plane. Let $e_1 = x/\lVert x \rVert$, and let $e_2$ be the unit vector of this plane with $\langle e_1, e_2 \rangle = 0$ and $y/\lVert y \rVert = \cos\theta \, e_1 + \sin\theta \, e_2$. The vector $W = (\langle g, e_1 \rangle, \langle g, e_2 \rangle)$ is a linear image of $g$, so by part 2 of @prop:lind-gaussian-linear it has the law $\mathcal{N}(0, I_2)$. By @prop:lind-uncorrelated-independent its coordinates are independent and standard normal. Write $W = R(\cos\Phi, \sin\Phi)$ in polar coordinates. By @ex:jd-polar-normal, $\Phi$ is uniform on $(0, 2\pi)$. Now
+Otherwise $x$ and $y$ span a plane. Let $e_1 = x/\lVert x \rVert$, and let $e_2$ be the unit vector of this plane with $\langle e_1, e_2 \rangle = 0$ and $y/\lVert y \rVert = \cos\theta \, e_1 + \sin\theta \, e_2$. The vector $W = (\langle g, e_1 \rangle, \langle g, e_2 \rangle)$ is $Ag$ for the $2 \times d$ matrix $A$ with the rows $e_1$ and $e_2$. Since $AA^{\mathsf T} = I_2$, part 1 of @prop:lind-gaussian-linear gives $W \sim \mathcal{N}(0, I_2)$. By @prop:lind-uncorrelated-independent its coordinates are independent and standard normal. Write $W = R(\cos\Phi, \sin\Phi)$ in polar coordinates. By @ex:jd-polar-normal, $\Phi$ is uniform on $(0, 2\pi)$. Now
 $$ \langle g, x \rangle = \lVert x \rVert R \cos\Phi ,
     \qquad \langle g, y \rangle
     = \lVert y \rVert R \cos(\Phi - \theta) . $$
 So $h_g(x) = 1$ when $\Phi$ lies in a half circle of angles, and $h_g(y) = 1$ when $\Phi$ lies in the same half circle turned by $\theta$. Up to their end points, the two half circles differ on two arcs of length $\theta$ each. So the signs differ with probability $2\theta/(2\pi) = \theta/\pi$.
 :::
 
-@fig:dimr-simhash shows the two half circles. For $x$ and $y$ at $60$ degrees in $\mathbb{R}^{50}$, $100000$ draws of $g$ with the seed $(2026, 60)$ gave different hashes in a share of $0.3340$ of the draws, against $1/3$. The estimate $\pi$ times the share of different hashes gives the angle (@exr:dimr-angle-estimate).
+@fig:dimr-simhash shows the two half circles. For $x$ and $y$ at $60$ degrees in $\mathbb{R}^{50}$, $100000$ draws of $g$ with the seed $(2026, 60)$ gave different hashes in a share of $0.3340$ of the draws ($95\%$ interval $\pm 0.003$), against $1/3$. The estimate $\pi$ times the share of different hashes gives the angle (@exr:dimr-angle-estimate).
 
 ::: figure fig:dimr-simhash {fig=d15-dimr-simhash width=0.6}
 SimHash in the plane of $x$ and $y$, at the angle $\theta$. A random direction $g$ gives $h_g(x) = 1$ when $g$ lies in the half plane of $x$, and $h_g(y) = 1$ in the half plane of $y$. The hashes differ when $g$ lies in one of the two shaded sectors of angle $\theta$.

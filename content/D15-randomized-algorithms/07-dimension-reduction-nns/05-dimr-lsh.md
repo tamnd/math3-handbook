@@ -24,7 +24,7 @@ Let $r > 0$, $c > 1$ and $1 \ge p_1 > p_2 > 0$. A family $\mathcal{H}$ of functi
 Here $h$ is drawn from $\mathcal{H}$. Hashing with such a family is **locality-sensitive hashing**. Its exponent is $\rho = \ln(1/p_1)/\ln(1/p_2)$, and $0 \le \rho < 1$.
 :::
 
-One function separates near and far points only a little: the gap between $p_1$ and $p_2$ is fixed. Two steps widen it. First, glue $k$ functions together: $g(p) = (h_1(p), \dots, h_k(p))$ with independent $h_i$. Then near points collide with probability at least $p_1^k$ and far points with probability at most $p_2^k$, and $p_2^k$ falls much faster. Second, since $p_1^k$ is small too, use $L$ such functions $g_1, \dots, g_L$, drawn independently, and one hash table for each. Table $j$ stores each $p \in P$ in the bucket with the key $g_j(p)$, a $k$-tuple (D12 hash tables). Building the tables costs $nkL$ hash evaluations, and they hold $nL$ entries.
+One function separates near and far points only a little: the gap between $p_1$ and $p_2$ is fixed. Two steps widen it. First, glue $k$ functions together: $g(p) = (h_1(p), \dots, h_k(p))$ with independent $h_i$. Then near points collide with probability at least $p_1^k$ and far points with probability at most $p_2^k$, and $p_2^k$ falls much faster. Second, since $p_1^k$ is small too, use $L$ such functions $g_1, \dots, g_L$, drawn independently, and one hash table for each. Table $j$ stores each $p \in P$ in the bucket with the key $g_j(p)$, a $k$-tuple. The set $P$ does not change, so each table can be a perfect hash table of Chapter 3 (@thm:hash-fks) on the distinct keys. For this, write each $k$-tuple as one number by an injective map (@pit:hash-key-map). A lookup then costs $O(1)$ steps in the worst case. Building the tables costs $nkL$ hash evaluations, and they hold $nL$ entries.
 
 ::: algorithm alg:dimr-lsh-query (A query with $L$ tables)
 1. given a query $q$
@@ -59,7 +59,7 @@ The costs: line 2 computes $g_1(q), \dots, g_L(q)$, that is, $kL$ hash values, a
 
 Har-Peled, Indyk and Motwani stop after $3L$ points, and they bound the failure probability by $\frac13 + \frac1e$ [@harpeledindykmotwani2012, Theorem 3.4].
 
-With $p_1$ fixed, $L = O(n^\rho)$ and $k = O(\log n)$. So a query costs $O(n^\rho \log n)$ hash evaluations and $O(n^\rho)$ distance computations, against $n$ distance computations for a full search. The error is one-sided: a returned point is always correct. By @prop:mcut-amplify, $t$ independent copies of the structure, asked in turn, fail with probability at most $0.62^t$; $10$ copies give less than $0.01$.
+With $p_1$ fixed and $p_1 < 1$, $L = O(n^\rho)$ and $k = O(\log n)$, since $p_2 < p_1$ gives $k \le \lceil \log_{1/p_1} n \rceil$. So a query costs $O(n^\rho \log n)$ hash evaluations and $O(n^\rho)$ distance computations, against $n$ distance computations for a full search. This is a Monte Carlo algorithm: it fails with probability less than $0.62$, and a returned point is always correct. By @prop:mcut-amplify, $t$ independent copies of the structure, asked in turn, fail with probability at most $0.62^t$; $10$ copies give less than $0.01$.
 
 ::: check chk:dimr-lsh
 

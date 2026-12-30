@@ -14995,6 +14995,8 @@ symbols:
     concept: hermite-function
     volume: N8
     local:
+      - scope: D15/07-dimension-reduction-nns
+        meaning: 'the SimHash value, 1 if \langle g, x \rangle \ge 0 and 0 otherwise, as h_g(x)'
       - scope: P5/03-entropy-inequalities
         meaning: 'the mean entropy per variable of k variables, as h_k'
       - scope: A9
@@ -19810,6 +19812,9 @@ symbols:
     meaning: the move of the head of the tape j between blocks in the interval i, in the proof of the theorem of Williams
     concept: tree-evaluation-problem
     volume: D14
+    local:
+      - scope: D15/07-dimension-reduction-nns
+        meaning: 'the key (h_1(p), \dots, h_k(p)) of the point p in hash table j, as g_j(p)'
   # F9 Forcing, Chapter 6
   - latex: 'g_\alpha'
     meaning: 'the row \alpha of the generic table, a new real'
@@ -24329,13 +24334,4 @@ symbols:
   - latex: '\operatorname{Lol}(., .)'
     meaning: 'the lollipop graph with a clique of $k$ vertices and a path of $l$ edges, as $\operatorname{Lol}(k, l)$'
     concept: lollipop-graph
-    volume: D15
-  # D15 Randomized Algorithms, Chapter 7
-  - latex: 'g_j'
-    meaning: 'the key (h_1, \dots, h_k) of hash table j'
-    concept: locality-sensitive-hashing
-    volume: D15
-  - latex: 'h_g(.)'
-    meaning: 'the SimHash value, 1 if \langle g, x \rangle \ge 0 and 0 otherwise, as h_g(x)'
-    concept: simhash
     volume: D15

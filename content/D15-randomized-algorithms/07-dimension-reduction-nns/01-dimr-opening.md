@@ -2,7 +2,7 @@
 title: A thousand points
 ---
 
-Take $n = 1000$ points in $\mathbb{R}^{10000}$. Each point is the 0-1 vector of a set of $50$ coordinates, drawn uniformly at random. Two such points lie at a distance between $\sqrt{88}$ and $10$. Now draw a $300 \times 10000$ matrix $G$ of independent standard normal numbers, and map each point $x$ to $f(x) = Gx/\sqrt{300}$ in $\mathbb{R}^{300}$. The dimension falls by a factor of more than $33$. Do the distances survive? Make a guess before you read the table.
+Take $n = 1000$ points in $\mathbb{R}^{10000}$. Each point is the 0-1 vector of a set of $50$ coordinates, drawn uniformly at random. Two such points lie at a distance of at most $10$; in our sample every distance lies between $\sqrt{88}$ and $10$. Now draw a $300 \times 10000$ matrix $G$ of independent standard normal numbers, and map each point $x$ to $f(x) = Gx/\sqrt{300}$ in $\mathbb{R}^{300}$. The dimension falls by a factor of more than $33$. Do the distances survive? Make a guess before you read the table.
 
 | Pair | $\lVert x - y \rVert$ | $\lVert f(x) - f(y) \rVert$ | Change |
 | --- | --- | --- | --- |

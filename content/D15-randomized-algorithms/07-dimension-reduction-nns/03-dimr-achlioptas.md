@@ -29,7 +29,7 @@ $$ \mathbb{E}\bigl[e^{sQ^2}\bigr]
     = \sum_{m \ge 0} \frac{s^m \, \mathbb{E}[Q^{2m}]}{m!}
     \le \sum_{m \ge 0} \frac{s^m \, \mathbb{E}[N^{2m}]}{m!}
     = \mathbb{E}\bigl[e^{sN^2}\bigr] = (1 - 2s)^{-1/2} $$
-by @eq:dimr-mgf. Now the first half of the proof of @lem:dimr-chi-square applies word for word to $Q_1^2 + \dots + Q_k^2$ in place of $Y$, with the same $s = \varepsilon/(2(1 + \varepsilon))$.
+by @eq:dimr-mgf. The $Q_i$ are independent, so $\mathbb{E}[e^{s(Q_1^2 + \dots + Q_k^2)}] = \mathbb{E}[e^{sQ^2}]^k \le (1 - 2s)^{-k/2}$. Now the first half of the proof of @lem:dimr-chi-square applies to $Q_1^2 + \dots + Q_k^2$ in place of $Y$, with the same $s = \varepsilon/(2(1 + \varepsilon))$. The steps are the same, with $\le$ in place of $=$.
 :::
 
 The lower tail needs another argument, because $\mathbb{E}[e^{-sQ^2}]$ is not bounded by comparing moments: the series has terms of both signs. Achlioptas uses $e^{-y} \le 1 - y + y^2/2$ for $y \ge 0$, and so he needs only $\mathbb{E}[Q^2] = 1$ and $\mathbb{E}[Q^4] = 3 - 2\sum_j x_j^4 \le 3$ (@exr:dimr-fourth-moment).

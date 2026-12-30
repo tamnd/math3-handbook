@@ -21,8 +21,9 @@ assert Fraction(len(A & B), len(A | B)) == Fraction(2, 8)
 
 ALT = ("A row of ten boxes holds the order 10, 2, 7, 9, 4, 1, 8, 3, 6, 5 from left to right; the boxes of 4 and 5, "
        "the elements of both sets, are shaded. Below it, a row marked A has dots under 2, 4, 1, 3 and 5, and a row "
-       "marked B has dots under 7, 4, 8, 6 and 5. The first dot of row A, under 2, is circled and labelled h(A) = 2. "
-       "The first dot of row B, under 7, is circled and labelled h(B) = 7.")
+       "marked B has dots under 7, 4, 8, 6 and 5. The first dot of row A, under 2, is circled, and the label h(A) = 2 "
+       "stands at the right end of that row. The first dot of row B, under 7, is circled, and the label h(B) = 7 "
+       "stands at the right end of that row.")
 
 
 @figure("d15-dimr-minhash", size=(4.55, 1.7), aspect="equal", alt=ALT)

@@ -10,7 +10,7 @@ Indyk and Motwani defined locality-sensitive families in 1998 and built the hash
 
 ## The versions we read
 
-For the paper of Indyk and Motwani [@indyk1998] we read the journal version [@harpeledindykmotwani2012]; @thm:dimr-lsh follows its Theorem 3.4 with the constant $4$ in place of $3$. For Larsen and Nelson [@larsen2017] we read the version arXiv:1609.02094, and for O'Donnell, Wu and Zhou [@odonnellwuzhou2014] the version arXiv:0912.0250. We did not have the papers of Johnson and Lindenstrauss and of Broder [@broder1997], nor the papers of Welch, Levenshtein, Alon, Motwani, Naor and Panigrahy, and of Broder, Charikar, Frieze and Mitzenmacher. We state their content as Dasgupta and Gupta, Larsen and Nelson, Charikar, Andoni and Indyk, and O'Donnell, Wu and Zhou report it.
+For the paper of Indyk and Motwani [@indyk1998] we read the journal version [@harpeledindykmotwani2012]; @thm:dimr-lsh follows its Theorem 3.4 with the constant $4$ in place of $3$. For Larsen and Nelson [@larsen2017] we read the version arXiv:1609.02094, for O'Donnell, Wu and Zhou [@odonnellwuzhou2014] the version arXiv:0912.0250, and for Andoni and Razenshteyn [@andonirazenshteyn2015] the version arXiv:1501.01062v3. We did not have the papers of Johnson and Lindenstrauss and of Broder [@broder1997], nor the papers of Welch, Levenshtein, Alon, Motwani, Naor and Panigrahy, and of Broder, Charikar, Frieze and Mitzenmacher. We state their content as Dasgupta and Gupta, Larsen and Nelson, Charikar, Andoni and Indyk, and O'Donnell, Wu and Zhou report it.
 
 ## Where it goes
 
