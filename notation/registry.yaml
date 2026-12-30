@@ -4218,8 +4218,6 @@ symbols:
         meaning: 'an element of order 2n in Z_q, so a root of X^n + 1'
       - scope: N15/05-l2-estimates
         meaning: 'a smooth function with e^\psi at least the squares of the slopes of all cut-off functions'
-      - scope: C13/04-importance-sampling
-        meaning: 'the ruin probability $\mathbb{P}(\sup_n S_n > u)$ of a random walk, as \psi(u)'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -6744,6 +6742,8 @@ symbols:
         concept: collapsing-function
       - scope: D9/10-majority-is-stablest
         meaning: 'the rate (\ln\ln(1/\varepsilon))/\ln(1/\varepsilon) of the majority is stablest theorem, as \psi(\varepsilon)'
+      - scope: C13/04-importance-sampling
+        meaning: 'the ruin probability $\mathbb{P}(\sup_n S_n > u)$ of a random walk, as \psi(u)'
   - latex: 's_p(.)'
     meaning: the sum of the digits of n in base p
     concept: legendre-formula
@@ -23812,7 +23812,7 @@ symbols:
     meaning: 'the self-normalized importance sampling estimator of $\theta$ from $n$ draws'
     concept: self-normalized-importance-sampling
     volume: C13
-  - latex: '\mathrm{ESS}'
+  - latex: '\mathrm{ESS}_{.}'
     meaning: 'the effective sample size $(\sum w_i)^2/\sum w_i^2$ of $n$ weights, as \mathrm{ESS}_n'
     concept: effective-sample-size
     volume: C13
