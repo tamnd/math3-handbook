@@ -250,7 +250,7 @@ Put $\tau = \theta \circ \varphi = \varphi \circ \theta$. It is reflexive, and i
 
 (2) For groups, $x x^{-1} y = y$ and $x y^{-1} y = x$. For rings, $x - x + y = y$ and $x - y + y = x$.
 
-(3) In $\mathbf{2}$, $\theta \circ \Delta = \theta = \Delta \circ \theta$ and $\nabla \circ \nabla = \nabla$, so the congruences commute. Each lattice term operation keeps the order in each argument, by induction on the term: variables do, and so do $\wedge$ and $\vee$. Suppose that $p(x, x, y) = y$ and $p(x, y, y) = x$ in $\mathbf{2}$. Then $p(0, 0, 1) = 1$ and $p(0, 1, 1) = 0$. But $(0, 0, 1) \le (0, 1, 1)$, so $p(0, 0, 1) \le p(0, 1, 1)$, which is false. A later chapter shows that for varieties such a term is equivalent to commuting congruences in all members. Burris and Sankappanavar give this theorem of Mal'cev [@burrissankappanavar1981, Chapter II, Theorem 12.2, pp. 78-79].
+(3) In $\mathbf{2}$, $\theta \circ \Delta = \theta = \Delta \circ \theta$ and $\nabla \circ \nabla = \nabla$, so the congruences permute. Each lattice term operation keeps the order in each argument, by induction on the term: variables do, and so do $\wedge$ and $\vee$. Suppose that $p(x, x, y) = y$ and $p(x, y, y) = x$ in $\mathbf{2}$. Then $p(0, 0, 1) = 1$ and $p(0, 1, 1) = 0$. But $(0, 0, 1) \le (0, 1, 1)$, so $p(0, 0, 1) \le p(0, 1, 1)$, which is false. A later chapter shows that for varieties such a term is equivalent to commuting congruences in all members. Burris and Sankappanavar give this theorem of Mal'cev [@burrissankappanavar1981, Chapter II, Theorem 12.2, pp. 78-79].
 :::
 
 ::: solution exr:alc-lean

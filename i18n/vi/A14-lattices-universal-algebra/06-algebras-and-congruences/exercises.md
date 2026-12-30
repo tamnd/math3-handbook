@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A14-lattices-universal-algebra/06-algebras-and-congruences/exercises.md
-source_hash: "01aabde1"
+source_hash: "adc0abe5"
 translator: agent
 reviewed_by: ""
 ---

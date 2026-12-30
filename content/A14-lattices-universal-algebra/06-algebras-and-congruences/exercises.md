@@ -71,7 +71,7 @@ Let $A$ be an algebra with a term $p(x, y, z)$ such that $p(x, x, y) = y$ and $p
 
 1. Show that $\theta \circ \varphi = \varphi \circ \theta = \theta \vee \varphi$ for all $\theta, \varphi \in \operatorname{Con} A$.
 2. Check that $x y^{-1} z$ is such a term for groups and $x - y + z$ for rings.
-3. The congruences of the lattice $\mathbf{2}$ commute, since it is simple. Show that no lattice term $p$ satisfies both laws in $\mathbf{2}$.
+3. The congruences of the lattice $\mathbf{2}$ permute, since it is simple. Show that no lattice term $p$ satisfies both laws in $\mathbf{2}$.
 :::
 
 ::: exercise exr:alc-lean {level=2 lean=true}

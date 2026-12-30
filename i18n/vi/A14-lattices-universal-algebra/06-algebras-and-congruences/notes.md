@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A14-lattices-universal-algebra/06-algebras-and-congruences/notes.md
-source_hash: "c7dfdff7"
+source_hash: "2a28ef42"
 translator: agent
 reviewed_by: ""
 ---

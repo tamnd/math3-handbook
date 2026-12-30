@@ -8,7 +8,7 @@ Burris and Sankappanavar write that Whitehead and later Noether saw the need for
 
 ## Where it goes
 
-Chapter 7 uses congruences and subdirect products to build free algebras and to prove Birkhoff's theorem on classes defined by identities. Chapter 8 studies the algebras whose congruences commute or form a modular or distributive lattice.
+Chapter 7 uses congruences and subdirect products to build free algebras and to prove Birkhoff's theorem on classes defined by identities. Chapter 8 studies the algebras whose congruences permute or form a modular or distributive lattice.
 
 ## Other books
 

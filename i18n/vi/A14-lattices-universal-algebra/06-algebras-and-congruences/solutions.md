@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A14-lattices-universal-algebra/06-algebras-and-congruences/solutions.md
-source_hash: "9ed6c0b2"
+source_hash: "b5608363"
 translator: agent
 reviewed_by: ""
 ---

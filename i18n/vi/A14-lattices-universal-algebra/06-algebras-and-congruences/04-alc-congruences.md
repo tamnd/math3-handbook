@@ -1,7 +1,7 @@
 ---
 title: "Tương đẳng"
 source: content/A14-lattices-universal-algebra/06-algebras-and-congruences/04-alc-congruences.md
-source_hash: "32ccbdf4"
+source_hash: "3f912612"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Cho $L$ là một dàn và $\theta \in \operatorname{Con} L$.
 :::
 
 ::: proof
-(1) Ở đây $y = y \vee x \mathrel{\theta} y \vee z = z$, nên $y \mathrel{\theta} z \mathrel{\theta} x$. Nếu $a \mathrel{\theta} b$, thì $a \vee b \mathrel{\theta} a \vee a = a$, và theo đối ngẫu $a \wedge b \mathrel{\theta} a$. (2) Bước cuối cùng cho $a \wedge b \mathrel{\theta} a \mathrel{\theta} a \vee b$. Ngược lại, $a$ và $b$ nằm giữa $a \wedge b$ và $a \vee b$, nên (1) đặt chúng vào cùng một lớp.
+(1) Ở đây $y = y \vee x \mathrel{\theta} y \vee z = z$, nên $y \mathrel{\theta} z \mathrel{\theta} x$. (2) Nếu $a \mathrel{\theta} b$, thì $a \vee b \mathrel{\theta} a \vee a = a$, và theo đối ngẫu $a \wedge b \mathrel{\theta} a$. Vậy $a \wedge b \mathrel{\theta} a \mathrel{\theta} a \vee b$. Ngược lại, $a$ và $b$ nằm giữa $a \wedge b$ và $a \vee b$, nên (1) đặt chúng vào cùng một lớp.
 :::
 
 Cho $C$ là một xích. Mỗi phân hoạch của $C$ thành các khoảng là hạt nhân của ánh xạ lên xích các khối của nó. Ánh xạ này bảo toàn thứ tự, nên nó bảo toàn phần tử lớn nhất và phần tử nhỏ nhất của mỗi cặp. Theo (1), các tương đẳng của $C$ chính là các phân hoạch của nó thành các khoảng. Xích có $n$ phần tử có $2^{n-1}$ tương đẳng: chọn những cặp phần tử kề nhau nào cùng một lớp.

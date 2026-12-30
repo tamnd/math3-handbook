@@ -74,7 +74,7 @@ Let $L$ be a lattice and $\theta \in \operatorname{Con} L$.
 :::
 
 ::: proof
-(1) Here $y = y \vee x \mathrel{\theta} y \vee z = z$, so $y \mathrel{\theta} z \mathrel{\theta} x$. If $a \mathrel{\theta} b$, then $a \vee b \mathrel{\theta} a \vee a = a$, and dually $a \wedge b \mathrel{\theta} a$. (2) The last step gives $a \wedge b \mathrel{\theta} a \mathrel{\theta} a \vee b$. Conversely, $a$ and $b$ lie between $a \wedge b$ and $a \vee b$, so (1) puts them in one class.
+(1) Here $y = y \vee x \mathrel{\theta} y \vee z = z$, so $y \mathrel{\theta} z \mathrel{\theta} x$. (2) If $a \mathrel{\theta} b$, then $a \vee b \mathrel{\theta} a \vee a = a$, and dually $a \wedge b \mathrel{\theta} a$. So $a \wedge b \mathrel{\theta} a \mathrel{\theta} a \vee b$. Conversely, $a$ and $b$ lie between $a \wedge b$ and $a \vee b$, so (1) puts them in one class.
 :::
 
 Let $C$ be a chain. Each partition of $C$ into intervals is the kernel of the map onto the chain of its blocks. This map keeps the order, so it keeps maxima and minima. By (1), the congruences of $C$ are exactly its partitions into intervals. The chain with $n$ elements has $2^{n-1}$ congruences: choose which neighbours share a class.
