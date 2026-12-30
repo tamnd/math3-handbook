@@ -1,7 +1,7 @@
 ---
 title: Một đầu vào và dạng điều khiển được
 source: content/C24-control-theory/02-controllability/05-ctrb-single-input.md
-source_hash: "00000000"
+source_hash: "b76d9236"
 translator: agent
 reviewed_by: ""
 ---

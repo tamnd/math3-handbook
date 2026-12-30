@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C24-control-theory/02-controllability/notes.md
-source_hash: "00000000"
+source_hash: "ab753aec"
 translator: agent
 reviewed_by: ""
 ---

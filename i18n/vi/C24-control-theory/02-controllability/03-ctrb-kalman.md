@@ -1,7 +1,7 @@
 ---
 title: Điều kiện hạng Kalman
 source: content/C24-control-theory/02-controllability/03-ctrb-kalman.md
-source_hash: "00000000"
+source_hash: "aac29710"
 translator: agent
 reviewed_by: ""
 ---

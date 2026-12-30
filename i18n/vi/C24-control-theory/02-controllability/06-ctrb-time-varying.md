@@ -1,7 +1,7 @@
 ---
 title: Hệ số thay đổi theo thời gian
 source: content/C24-control-theory/02-controllability/06-ctrb-time-varying.md
-source_hash: "00000000"
+source_hash: "9983a08a"
 translator: agent
 reviewed_by: ""
 ---

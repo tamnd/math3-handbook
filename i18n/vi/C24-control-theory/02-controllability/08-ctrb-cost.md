@@ -1,7 +1,7 @@
 ---
 title: Thời gian ngắn tốn bao nhiêu
 source: content/C24-control-theory/02-controllability/08-ctrb-cost.md
-source_hash: "00000000"
+source_hash: "e18ecbde"
 translator: agent
 reviewed_by: ""
 ---

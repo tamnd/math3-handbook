@@ -1,7 +1,7 @@
 ---
 title: Hai cây chổi trên một chiếc xe
 source: content/C24-control-theory/02-controllability/01-ctrb-opening.md
-source_hash: "00000000"
+source_hash: "a6f17ac5"
 translator: agent
 reviewed_by: ""
 ---

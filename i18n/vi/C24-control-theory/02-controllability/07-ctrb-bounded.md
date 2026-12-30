@@ -1,7 +1,7 @@
 ---
 title: Điều khiển bị chặn
 source: content/C24-control-theory/02-controllability/07-ctrb-bounded.md
-source_hash: "00000000"
+source_hash: "968f9037"
 translator: agent
 reviewed_by: ""
 ---

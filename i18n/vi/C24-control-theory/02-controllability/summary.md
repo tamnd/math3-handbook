@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C24-control-theory/02-controllability/summary.md
-source_hash: "00000000"
+source_hash: "9ac3e430"
 translator: agent
 reviewed_by: ""
 ---
