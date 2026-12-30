@@ -49,6 +49,30 @@ For the cart, $A^2 = 0$, so the series of $e^{A s}$ stops after two terms and $e
 $$ A_d = \begin{pmatrix} 1 & h \\ 0 & 1 \end{pmatrix} , \qquad B_d = \int_0^h \begin{pmatrix} s \\ 1 \end{pmatrix} ds = \begin{pmatrix} h^2 / 2 \\ h \end{pmatrix} . $$
 This is the rule of a body under a constant force: the position gains $h$ times the velocity plus $h^2 / 2$ times the acceleration. Here $A$ is not invertible, and the formula $A^{-1} (e^{A h} - I) B$ has no meaning. The integral in @eq:fbck-sampled still gives $B_d$.
 
+A program gets both matrices from one exponential. Let $M$ be the square matrix with the blocks $A$ and $B$ in its first block row and zeros below. Then $M^k$ has the blocks $A^k$ and $A^{k - 1} B$ in its first block row for $k \ge 1$, and zeros below. Since $\sum_{k \ge 1} h^k A^{k - 1} / k! = \int_0^h e^{A s} \, ds$, the first block row of $e^{M h}$ is $(A_d, B_d)$. The function `Sample` uses this, and its tests check the cart for three steps $h$.
+
+```go file=examples/C24/simulate/sample.go region=sample
+func Sample(A, B Matrix, h float64) (Ad, Bd Matrix) {
+    n, m := len(A), len(B[0])
+    M := Zeros(n+m, n+m)
+    for i := 0; i < n; i++ {
+        for j := 0; j < n; j++ {
+            M[i][j] = A[i][j] * h
+        }
+        for j := 0; j < m; j++ {
+            M[i][n+j] = B[i][j] * h
+        }
+    }
+    E := Expm(M)
+    Ad, Bd = Zeros(n, n), Zeros(n, m)
+    for i := 0; i < n; i++ {
+        copy(Ad[i], E[i][:n])
+        copy(Bd[i], E[i][n:])
+    }
+    return Ad, Bd
+}
+```
+
 Now put the broom of Section 1.1 on a cart whose position is $p$ and whose acceleration $u$ we choose. Newton's law in the frame of the cart gives
 $$ p'' = u , \qquad \theta'' = \frac{g}{\ell} \sin \theta - \frac{u}{\ell} \cos \theta . $$
 With the state $x = (p, p', \theta, \theta')$, the upright broom at rest is the pair $\bar x = 0$, $\bar u = 0$. The derivatives of $\frac{g}{\ell} \sin \theta - \frac{u}{\ell} \cos \theta$ at $\theta = 0$, $u = 0$ are $g / \ell$ in $\theta$ and $-1 / \ell$ in $u$. So the linearized system has

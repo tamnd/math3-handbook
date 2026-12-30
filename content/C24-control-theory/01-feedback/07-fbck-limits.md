@@ -15,14 +15,14 @@ Let $x' = a x + u$ with $a > 0$ and $U = [-1, 1]$, so that the controls are the 
 :::
 
 ::: proof
-By @eq:fbck-linear-solution, $x(t) = e^{a t} w(t)$ with $w(t) = x^0 + \int_0^t e^{-a s} u(s) \, ds$. Since $|u| \le 1$,
+By @eq:fbck-variation with $\Phi(t, s) = e^{a (t - s)}$, $x(t) = e^{a t} w(t)$ with $w(t) = x^0 + \int_0^t e^{-a s} u(s) \, ds$. Since $|u| \le 1$,
 $$ \Big| \int_0^t e^{-a s} u(s) \, ds \Big| \le \int_0^t e^{-a s} \, ds = \frac{1 - e^{-a t}}{a} . $$ {#eq:fbck-bounded-integral}
 The map $x \mapsto -x$, $u \mapsto -u$ takes solutions to solutions. So we can assume $x^0 \ge 0$.
 
 *Large starts.* Let $x^0 > 1 / a$. By @eq:fbck-bounded-integral, $w(t) \ge x^0 - 1 / a > 0$, so $x(t) \ge e^{a t} (x^0 - 1 / a)$. Thus $x$ is never $0$ and is not bounded.
 
 *The border.* Let $x^0 = 1 / a$. Then
-$$ x(t) = e^{a t} \Big( \frac{e^{-a t}}{a} + \int_0^t e^{-a s} (1 + u(s)) \, ds \Big) = \frac{1}{a} + e^{a t} \int_0^t e^{-a s} (1 + u(s)) \, ds . $$
+$$ x(t) = e^{a t} (\frac{e^{-a t}}{a} + \int_0^t e^{-a s} (1 + u(s)) \, ds) = \frac{1}{a} + e^{a t} \int_0^t e^{-a s} (1 + u(s)) \, ds . $$
 The integrand is at least $0$, so $x(t) \ge 1 / a$, and $x$ never reaches $0$. If $1 + u$ is not $0$ almost everywhere, then the integral has a value $\eta > 0$ at some time $t_1$. For $t \ge t_1$ it is at least $\eta$, so $x(t) \ge 1 / a + e^{a t} \eta$, and $x$ is not bounded. If $u = -1$ almost everywhere, then $x(t) = 1 / a$ for all $t$. This proves part 3 and the border case of parts 1 and 2.
 
 *Small starts.* Let $0 \le x^0 < 1 / a$. The control $u = -1$ gives $x(t) = 1 / a - e^{a t} (1 / a - x^0)$, which decreases and is $0$ at the time $T$. After $T$ the control $u = 0$ holds $x = 0$. So $x$ stays in $[0, x^0]$. For each control, @eq:fbck-bounded-integral gives $x(t) \ge e^{a t} (x^0 - (1 - e^{-a t}) / a)$, which is the solution for $u = -1$. That solution is positive before $T$, so no control reaches $0$ earlier.
@@ -34,7 +34,7 @@ So the set $[-1 / a, 1 / a]$ of starts that we can hold shrinks as $a$ grows. A 
 The system $x' = x + u$ under the control $u = -1$ from the starts $0.6$, $1$ and $1.2$. The first solution reaches $0$ at $\ln 2.5$ and stays there under $u = 0$. The second stays at $1$, and the third grows. The band holds the starts $|x^0| \le 1$ that can be kept bounded.
 :::
 
-Without the bound, each start can be held. The law $u = -2 a x$ gives $x(t) = x^0 e^{-a t}$, and the open-loop control $u(t) = -a x^0 (1 - t / T) - x^0 / T$ gives $x(t) = x^0 (1 - t / T)$, which is $0$ at the time $T$. Both use controls of the size $a |x^0|$ at the start, so they break the bound for large $x^0$.
+Without the bound, each start can be held. The law $u = -2 a x$ gives $x(t) = x^0 e^{-a t}$, and the open-loop control $u(t) = -a x^0 (1 - t / T) - x^0 / T$ gives $x(t) = x^0 (1 - t / T)$, which is $0$ at the time $T$. Both use controls of a size greater than $a |x^0|$ at the start, so they break the bound for large $x^0$.
 
 ## A delay in the loop
 

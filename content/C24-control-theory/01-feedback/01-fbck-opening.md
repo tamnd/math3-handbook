@@ -22,7 +22,7 @@ The angle $1$ rad lies outside the range of @eq:fbck-broom. The full pendulum $\
 
 Let the hand move with the acceleration $a(t)$ to the side. For small angles the broom then obeys $\theta'' = \lambda^2 \theta - a / \ell$. Suppose that we compute a motion $a(t)$ in advance for the start $\theta_0$ that we believe. If the true start is $\theta_0 + \delta$, the difference $e$ of the two angles solves $e'' = \lambda^2 e$, whatever $a$ is. So $e(t) = \delta \cosh \lambda t$, and after $2.43$ s an error of $\delta = 0.001$ rad in our belief has grown to $1$ rad. No plan that ignores the broom during the motion can hold it.
 
-A child holds the broom because it looks at it. Let the hand use the angle and its rate, with $a = \ell \bigl( (\lambda^2 + 4) \theta + 4 \theta' \bigr)$. Then
+A child holds the broom because it looks at it. Let the hand use the angle and its rate, with $a = \ell ((\lambda^2 + 4) \theta + 4 \theta')$. Then
 $$ \theta'' + 4 \theta' + 4 \theta = 0 , $$
 with the double root $-2$, and $\theta(t) = \theta_0 (1 + 2 t) e^{-2 t}$ for $\theta'(0) = 0$. Now the same error $\delta$ decays like $(1 + 2t) e^{-2t}$, for each start. This is feedback: the control is a function of the state that we measure.
 
@@ -32,6 +32,6 @@ This chapter asks what looking gives, and how much of it is enough. Section 1.2 
 
 ::: check chk:fbck-opening
 1. Find $1 / \lambda$ and the time from $0.001$ rad to $1$ rad for a stick of $\ell = 2$ m.
-2. With $a = \ell \bigl( (\lambda^2 + 1) \theta + 2 \theta' \bigr)$, solve the closed loop for $\theta(0) = \theta_0$ and $\theta'(0) = 0$.
+2. With $a = \ell ((\lambda^2 + 1) \theta + 2 \theta')$, solve the closed loop for $\theta(0) = \theta_0$ and $\theta'(0) = 0$.
 3. Why does the error $e$ of a plan made in advance not depend on $a$?
 :::

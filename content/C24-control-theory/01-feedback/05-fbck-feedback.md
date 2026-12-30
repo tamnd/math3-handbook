@@ -12,10 +12,6 @@ Let $x' = f(x, u)$ be a control system. An **open-loop control** is an admissibl
 
 The closed-loop system is a control system with one control value, so @thm:fbck-caratheodory gives exactly one maximal solution from each start. Along it, the control is $u(t) = k(x(t))$. Later chapters also use laws with less smoothness, which are only continuous or locally Lipschitz, and they say there what a solution of the closed loop is. A controller can also carry a state $z$ of its own, with $z' = g(x, z)$ and $u = k(x, z)$. The closed loop is then a system for the pair $(x, z)$. @fig:fbck-loop shows the loop: the controller reads the state and sets the control, and the plant feels the control and the disturbance.
 
-::: figure fig:fbck-loop {fig=c24-fbck-loop width=0.8}
-A closed loop. The plant gets the control $u$ and the disturbance $d$, and gives the state $x$. The measurement takes $x$ back to the controller, which sets $u$.
-:::
-
 ## The proportional law and the integral law
 
 ::: proposition prop:fbck-integral (Proportional and integral control) {lean="none: no Lean tie is planned"}

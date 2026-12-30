@@ -4715,6 +4715,9 @@ symbols:
         meaning: 'the integral of e^{-s_0 u} f(u) over [0, t], as \Phi(t)'
       - scope: A15
         meaning: 'the Frattini subgroup of the group G, the intersection of its maximal subgroups'
+      - scope: C24/01-feedback
+        meaning: 'the principal matrix of Y'' = A(t) Y with \Phi(s, s) = I, as \Phi(t, s)'
+        concept: principal-matrix-solution
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -7498,6 +7501,9 @@ symbols:
         meaning: 'the Hamiltonian of a control problem, as H(x, p, A)'
       - scope: C17/07-polyhedra-complexity
         meaning: 'Hoffman''s number of a matrix A, as H(A)'
+      - scope: C24/01-feedback
+        meaning: the matrix of coefficients of a real polynomial p, the Hurwitz matrix, as H(p)
+        concept: hurwitz-matrix
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -24212,3 +24218,28 @@ symbols:
     meaning: 'the stable stem s, the group \pi_{n+s}(S^n) for n \ge s + 2'
     concept: stable-range
     volume: F11
+  # C24 Control Theory, Chapter 1
+  - latex: 'J_{\max}'
+    meaning: "the interval of the maximal solution of a control system for a given control"
+    concept: caratheodory-solution
+    volume: C24
+  - latex: 'E_T'
+    meaning: "the endpoint map of a control system, the start and the control on [0, T] to x(T)"
+    concept: endpoint-map
+    volume: C24
+  - latex: 'A_d'
+    meaning: "the matrix e^{A h} of the sampled system of x' = A x + B u with the step h"
+    concept: sampled-data-system
+    volume: C24
+  - latex: 'B_d'
+    meaning: "the matrix of the integral of e^{A s} over [0, h], times B, of a sampled system"
+    concept: sampled-data-system
+    volume: C24
+  - latex: '\kappa_I'
+    meaning: "the gain of the integral term of a feedback law"
+    concept: integral-control
+    volume: C24
+  - latex: '\Delta_k(.)'
+    meaning: "the leading principal minor of order k of the Hurwitz matrix H(p), as Delta_k(p)"
+    concept: hurwitz-matrix
+    volume: C24
