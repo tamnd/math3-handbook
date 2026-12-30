@@ -1246,6 +1246,8 @@ symbols:
     concept: projection-matrix
     volume: A1
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the integral weights'
       - scope: C21/01-strategic-games
         meaning: 'Rosenthal''s potential of a congestion game'
       - scope: P5/10-gaussian-channel
@@ -1383,6 +1385,8 @@ symbols:
     concept: householder-reflection
     volume: A1
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the contravariant hermitian form with H(v, v) = 1'
       - scope: N12/12-scattering
         meaning: the operator H_0 + V, the free operator -\Delta plus a potential V
       - meaning: the Hilbert cube, the sequences x with 0 ≤ x_n ≤ 1/n, with the metric of ℓ^2
@@ -3047,6 +3051,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the irreducible quotient of M(Lambda), as L(Lambda)'
       - scope: P7/02-decision-theory
         meaning: 'the loss of an action a when theta is the parameter, as L(\theta, a)'
       - scope: D14/02-np-revisited
@@ -4931,6 +4937,8 @@ symbols:
     concept: transition-matrix
     volume: P1
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the set of the weights of L(Lambda), as P(Lambda)'
       - meaning: the chromatic polynomial P(G, k) of the graph G, the number of proper colorings of G with k colors
         scope: D3
       - scope: D3/11-strongly-regular
@@ -6336,6 +6344,8 @@ symbols:
     meaning: the number of lattice points on the boundary of a lattice polygon
     volume: D11
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the form -(omega_0 x | y) on n_-'
       - scope: A20/01-generalized-cartan-matrices
         meaning: 'the symmetric factor of a symmetrization A = DB'
       - scope: C9/05-rsa-encryption
@@ -7324,6 +7334,8 @@ symbols:
     concept: mycielskian
     volume: D3
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the Verma module of highest weight Lambda, as M(Lambda)'
       - scope: D13/08-matroid-axioms
         meaning: 'the cycle matroid of a multigraph G, whose independent sets are the forests, as M(G)'
         concept: graphic-matroid
@@ -8835,6 +8847,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the cone of the mu <= lambda, as D(lambda)'
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the least depth of a decision tree that computes a Boolean function f, as D(f)'
       - scope: P5/02-divergence-information
@@ -8932,6 +8946,8 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the partition function with multiplicities, as K(beta)'
       - scope: F13/06-indp-unprovable
         meaning: 'the largest coefficient in the code \alpha of an ordinal, at any depth of the exponents, as K(\alpha)'
       - scope: P7/07-empirical-processes
@@ -9744,6 +9760,8 @@ symbols:
     concept: octahedral-group
     volume: G2
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the category O of the modules with weights in finitely many cones'
       - scope: T4/10-complex-multiplication
         meaning: an order in an imaginary quadratic field
       - scope: A7/05-integral-extensions
@@ -10329,6 +10347,8 @@ symbols:
     concept: typing-environment
     volume: F7
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the ring of formal sums with support in finitely many cones'
       - scope: C8/02-lagrangian-mechanics
         meaning: the components of the covector d/dt dL/dv - dL/dq along a curve
       - scope: C8/05-symmetry-noether
@@ -16796,6 +16816,8 @@ symbols:
     concept: bit-flipping-algorithm
     volume: D5
     local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the image of v_Lambda in L(Lambda)'
       - scope: N13/09-weights
         meaning: the dual weight w^(1-p') of a weight w in A_p
       - scope: N24/03-hilbert-schmidt-kernels
@@ -20824,6 +20846,9 @@ symbols:
   - latex: '\omega_0'
     meaning: 'the standard symplectic form of R^{2n}, the sum of dq_i \wedge dp_i'
     volume: G16
+    local:
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the antilinear involution with omega_0(e_i) = -f_i'
   - latex: '\operatorname{Sp}(.)'
     meaning: 'the group of the linear symplectic maps of R^{2n}, as \operatorname{Sp}(2n)'
     concept: real-symplectic-group
@@ -24629,4 +24654,8 @@ symbols:
   - latex: 'A_0'
     meaning: 'the fundamental alcove, (x | alpha_i) > 0 for i >= 1 and (x | theta) < 1'
     concept: affine-weyl-alcove
+    volume: A20
+  - latex: '\mathfrak{s}_i'
+    meaning: 'the copy of sl_2 spanned by e_i, alpha_i^vee and f_i'
+    concept: integrable-module
     volume: A20
