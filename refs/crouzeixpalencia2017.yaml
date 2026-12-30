@@ -1,0 +1,11 @@
+key: crouzeixpalencia2017
+type: article
+authors: [Michel Crouzeix, César Palencia]
+title: The numerical range is a (1+√2)-spectral set
+journal: SIAM Journal on Matrix Analysis and Applications
+volume: 38
+year: 2017
+pages: 649-655
+doi: 10.1137/17M1116672
+open: false
+note: Proves that the norm of p(A) is at most (1+√2) times the maximum of |p| on the numerical range of A.

@@ -8744,6 +8744,117 @@
   home: C23/01-single-population/08-popu-birth-death
   prerequisites: [continuous-time-markov-chain, kolmogorov-backward-equation]
   mathlib: none
+# C23 Mathematical Biology, Chapter 2 Competition and predation
+- id: lotka-volterra-competition
+  term:
+    en: Lotka-Volterra competition model
+    vi: mô hình cạnh tranh Lotka-Volterra
+  forms:
+    en: [Lotka-Volterra competition models, model of two competitors]
+    vi: [các mô hình cạnh tranh Lotka-Volterra, mô hình hai loài cạnh tranh]
+  home: C23/02-competing-species/02-lvco-two-competitors
+  prerequisites: [lotka-volterra-system, carrying-capacity, saddle-point]
+  mathlib: none
+- id: competitive-system
+  term:
+    en: competitive system
+    vi: hệ cạnh tranh
+  forms:
+    en: [competitive systems]
+    vi: [các hệ cạnh tranh]
+  home: C23/02-competing-species/03-lvco-planar-monotone
+  prerequisites: [jacobian-matrix, lotka-volterra-competition]
+  mathlib: none
+- id: cooperative-system
+  term:
+    en: cooperative system
+    vi: hệ hợp tác
+  forms:
+    en: [cooperative systems]
+    vi: [các hệ hợp tác]
+  home: C23/02-competing-species/03-lvco-planar-monotone
+  prerequisites: [jacobian-matrix]
+  mathlib: none
+- id: competitive-exclusion
+  term:
+    en: competitive exclusion
+    vi: loại trừ cạnh tranh
+  forms:
+    en: [principle of competitive exclusion]
+    vi: [nguyên lý loại trừ cạnh tranh]
+  home: C23/02-competing-species/04-lvco-exclusion
+  prerequisites: [column-space, lotka-volterra-competition]
+  mathlib: none
+- id: break-even-level
+  term:
+    en: break-even level
+    vi: mức hòa vốn
+  forms:
+    en: [break-even levels]
+    vi: [các mức hòa vốn]
+  home: C23/02-competing-species/04-lvco-exclusion
+  prerequisites: [competitive-exclusion]
+  mathlib: none
+- id: inner-equilibrium
+  term:
+    en: inner equilibrium
+    vi: điểm cân bằng trong
+  forms:
+    en: [inner equilibria]
+    vi: [các điểm cân bằng trong]
+  home: C23/02-competing-species/05-lvco-averages
+  prerequisites: [equilibrium-point, lotka-volterra-system]
+  mathlib: none
+- id: functional-response
+  term:
+    en: functional response
+    vi: đáp ứng chức năng
+  forms:
+    en: [functional responses]
+    vi: [các đáp ứng chức năng]
+  home: C23/02-competing-species/07-lvco-rosenzweig-macarthur
+  prerequisites: [lotka-volterra-system]
+  mathlib: none
+- id: rosenzweig-macarthur-model
+  term:
+    en: Rosenzweig-MacArthur model
+    vi: mô hình Rosenzweig-MacArthur
+  forms:
+    en: [Rosenzweig-MacArthur models]
+    vi: [các mô hình Rosenzweig-MacArthur]
+  home: C23/02-competing-species/07-lvco-rosenzweig-macarthur
+  prerequisites: [functional-response, carrying-capacity, dulac-function, limit-cycle]
+  mathlib: none
+- id: paradox-of-enrichment
+  term:
+    en: paradox of enrichment
+    vi: nghịch lý làm giàu
+  forms:
+    en: [paradoxes of enrichment]
+    vi: [các nghịch lý làm giàu]
+  home: C23/02-competing-species/07-lvco-rosenzweig-macarthur
+  prerequisites: [rosenzweig-macarthur-model, limit-cycle]
+  mathlib: none
+- id: may-leonard-system
+  term:
+    en: May-Leonard system
+    vi: hệ May-Leonard
+  forms:
+    en: [May-Leonard systems]
+    vi: [các hệ May-Leonard]
+  home: C23/02-competing-species/08-lvco-may-leonard
+  prerequisites: [competitive-system, inner-equilibrium]
+  mathlib: none
+- id: heteroclinic-cycle
+  term:
+    en: heteroclinic cycle
+    vi: chu trình dị luân
+  forms:
+    en: [heteroclinic cycles]
+    vi: [các chu trình dị luân]
+  home: C23/02-competing-species/08-lvco-may-leonard
+  prerequisites: [saddle-point, unstable-manifold, omega-limit-set]
+  mathlib: none
 - id: work-normalized-variance
   term:
     en: work-normalized variance
