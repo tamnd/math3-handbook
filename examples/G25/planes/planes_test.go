@@ -72,7 +72,7 @@ func TestFreeStages(t *testing.T) {
 			g = FreeStage(g, n)
 		}
 	}
-	for _, line := range g.Lines { // stage 6: each two of the 33 lines meet
+	for _, line := range g.Lines { // stage 6: each of the 33 lines has at least three points
 		if len(line) < 3 {
 			t.Error("a line with two points")
 		}

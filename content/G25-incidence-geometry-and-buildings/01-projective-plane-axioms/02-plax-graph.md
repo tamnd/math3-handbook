@@ -20,7 +20,7 @@ A **partial linear space** is a point-line geometry in which each line contains 
 
 In a partial linear space two different lines have at most one common point, since two common points would lie on two common lines. A line is known from the set of its points, so we often treat the lines as sets of points. A collineation is then a bijection of the points that maps the set of lines onto itself. For a projective plane this agrees with @def:pmap-collineation. Let $\alpha$ be a bijection of the points that maps each line onto a line. The line through $\alpha(P)$ and $\alpha(Q)$ is the image of $PQ$, so each line is an image.
 
-Each projective plane and each affine plane is a partial linear space. So is the grid: the nine points $(i, j)$ with $i, j \in \{1, 2, 3\}$, with the three rows and the three columns as lines. Here $(1, 1)$ and $(2, 2)$ lie on no common line. The circles and the points of $\mathbb{R}^2$ are no partial linear space, since two points lie on many circles.
+Each projective plane and each affine plane is a partial linear space. So is the grid: the nine points $(i, j)$ with $i, j \in \{1, 2, 3\}$, with the three rows and the three columns as lines. Here $(1, 1)$ and $(2, 2)$ lie on no common line. The circles and the points of $\mathbb{R}^2$ do not form a partial linear space, since two points lie on many circles.
 
 ## The incidence graph
 

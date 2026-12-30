@@ -82,7 +82,7 @@ $$ (\alpha \beta)^p = \alpha^p \beta^p = \beta^p . $$
 The left side is in $E_G$ and the right side is in $E_D$. So $\beta^p = 1$. This holds for each $\beta$ in $E$ whose centre is not $C$, and such a $\beta \ne 1$ exists. Now let $\alpha' \ne 1$ be any element of $E_C$. The same argument with $\beta$ in place of $\alpha$ gives $\alpha'^p = 1$. So each element of $E$ except $1$ has the order $p$.
 :::
 
-In a finite plane all elements of $E$ have finite order. So if two elations with axis $l$ have different centres, then $E$ is an abelian group in which each element except $1$ has the same prime order $p$. For $\mathbf{P}^2(\mathbb{F}_3)$ we saw the group with nine elements and $p = 3$. For the extended plane $\mathbf{P}^2(\mathbb{R})$ all elations have infinite order.
+In a finite plane all elements of $E$ have finite order. So if two elations with axis $l$ have different centres, then $E$ is an abelian group in which each element except $1$ has the same prime order $p$. For $\mathbf{P}^2(\mathbb{F}_3)$ we saw the group with nine elements and $p = 3$. For $\mathbf{P}^2(\mathbb{R})$ all elations have infinite order.
 
 ::: check chk:plax-central
 1. Find the axis and the centre of the collineation $[x : y : z] \mapsto [2x : y : z]$ of $\mathbf{P}^2(\mathbb{F}_5)$. Is it an elation or a homology?

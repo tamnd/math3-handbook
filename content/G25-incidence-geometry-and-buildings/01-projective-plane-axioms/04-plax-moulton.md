@@ -26,7 +26,7 @@ Let $\psi(y) = y$ for $y \ge 0$ and $\psi(y) = 2y$ for $y \le 0$. This is a stri
 
 Two different lines of the same slope miss each other. For $m < 0$ this follows with $\varphi$. Two lines with different slopes in $[0, \infty)$ meet, and so do two bent lines with different slopes, again with $\varphi$. A vertical line meets each other line, since each other line is the graph of a function on $\mathbb{R}$. The case of a line $y = f(x)$ of slope $m \ge 0$ and a bent line $y = g(x)$ is left. The function $f - g$ is continuous and strictly increasing, it tends to $-\infty$ for $x \to -\infty$ and to $\infty$ for $x \to \infty$. So it has a zero, and the lines meet.
 
-*Part 2.* The extended plane is a projective plane by @thm:rpp-affine-completion. By @thm:rpp-moulton the theorem of Desargues fails in it.
+*Part 2.* The extended plane is a projective plane by @thm:rpp-affine-completion. @exr:plax-moulton-desargues gives two triangles that are in perspective from a point. Its solution shows with exact numbers that the three common points of their sides do not lie on a line. So the theorem of Desargues fails in this plane, as @thm:rpp-moulton states.
 :::
 
 The proof also gives a formula. Let $x_1 < x_2$ and $y_1 > 0 > y_2$. The conditions $y_1 = m(x_1 - a)$ and $2 y_2 = m(x_2 - a)$ give
@@ -42,10 +42,10 @@ The points $(0, 2)$ and $(2, 1)$ are both above the axis. They lie on the usual 
 :::
 
 ::: figure fig:plax-moulton {fig=g25-plax-moulton width=0.8}
-Three lines of Moulton's plane, each through two marked points. Each has half of its slope below the $x$-axis. The two white dots are bends. The dashed line is the usual line through $(0, 2)$ and $(3, -1)$, and it meets the axis at another point. The grey line has a positive slope and is not bent.
+Three lines of Moulton's plane, each through two marked points. Each has half of its slope below the $x$-axis. The two white dots are bends, and the first line bends at its marked point $(-1, 0)$. The dashed line is the usual line through $(0, 2)$ and $(3, -1)$, and it meets the axis at another point. The grey line has a positive slope and is not bent.
 :::
 
-Each step of the proof uses the order of $\mathbb{R}$: increasing functions, and a zero of a continuous function. So this plane does not come from algebra. It shows that the theorem of Desargues does not follow from the axioms P1, P2 and P3. In fact much more is true. In Moulton's plane some figures of Desargues close and some do not. The next section builds a plane in which none closes.
+Each step of the proof uses the order of $\mathbb{R}$: increasing functions, and a zero of a continuous function. And no field gives this plane, since the theorem of Desargues holds in $\mathbf{P}^2(F)$ for each field $F$ (@thm:rpp-desargues). The plane shows that the theorem of Desargues does not follow from the axioms P1, P2 and P3. In fact much more is true. In Moulton's plane some figures of Desargues close and some do not. The next section builds a plane in which none closes.
 
 ::: check chk:plax-moulton
 1. Find the line of Moulton's plane through $(-1, 1)$ and $(1, -1)$.

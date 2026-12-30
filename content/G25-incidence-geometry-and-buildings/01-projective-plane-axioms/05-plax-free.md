@@ -32,7 +32,7 @@ For P3 take the four points of the hypothesis. Suppose that a line $L$ of $F(X)$
 ::: example ex:plax-free-stages (Four points)
 Let $X$ be four points $A, B, C, D$ with no line. Stage $1$ adds six lines. Three pairs of them have no common point, namely $AB$ and $CD$, $AC$ and $BD$, $AD$ and $BC$. Stage $2$ adds the three points $E_1, E_2, E_3$ where they meet. Now there are $7$ points and $6$ lines. In the Fano plane the three new points lie on a line. Here they do not, so stage $3$ adds the three lines $E_1 E_2$, $E_1 E_3$, $E_2 E_3$. Each point $E_i$ was already joined to $A, B, C, D$. So stage $3$ has $7$ points and $9$ lines.
 
-The line $E_1 E_2$ meets the two old lines through $E_1$ and the two old lines through $E_2$. It has no common point with the two old lines through $E_3$. So each of the three new lines gets two new points, and stage $4$ has $13$ points and $9$ lines. @fig:plax-free shows these stages. The program below continues: stage $5$ has $13$ points and $33$ lines, and stage $6$ has $295$ points.
+The line $E_1 E_2$ meets the two old lines through $E_1$ and the two old lines through $E_2$. It has no common point with the two old lines through $E_3$. So each of the three new lines gets two new points, and stage $4$ has $13$ points and $9$ lines. @fig:plax-free shows these stages. The program below continues, and its test finds $13$ points and $33$ lines in stage $5$ and $295$ points in stage $6$.
 :::
 
 ```go file=examples/G25/planes/planes.go region=free
@@ -75,6 +75,8 @@ A **confined configuration** of a partial plane is a finite nonempty set $C$ of 
 
 Each finite projective plane is a confined configuration of itself. The figure of Desargues has ten points and ten lines, with three points on each line and three lines through each point. If the ten points and the ten lines are different, then it is confined.
 
+The word "incident" is used here for both kinds: a point is incident with the lines on which it lies, and a line with its points.
+
 ::: theorem thm:plax-free (Confined configurations are old) {lean="none: this library has not stated it yet"}
 Let $X$ be a partial plane. Each confined configuration of $F(X)$ is contained in $X$.
 :::
@@ -82,8 +84,6 @@ Let $X$ be a partial plane. Each confined configuration of $F(X)$ is contained i
 ::: proof
 For an element $z$ of $F(X)$, a point or a line, let the height of $z$ be the least $n$ with $z \in X_n$. Let $C$ be a confined configuration that is not contained in $X$. The set $C$ is finite, so it has an element $z$ of largest height $n + 1 \ge 1$. The elements of height $n + 1$ are all points or all lines, so none of them is incident with $z$. So each element of $C$ that is incident with $z$ lies in $X_n$. But $z$ was added with exactly two incidences with elements of $X_n$. So $z$ has at most two incidences in $C$, and this is a contradiction.
 :::
-
-The word "incident" is used here for both kinds: a point is incident with the lines on which it lies, and a line with its points.
 
 ::: corollary cor:plax-free-desargues (The free plane on four points) {lean="none: this library has not stated it yet"}
 Let $F = F(X)$ where $X$ consists of four points and no line.
@@ -98,7 +98,7 @@ Let $F = F(X)$ where $X$ consists of four points and no line.
 
 *Part 2.* The plan: if the three points lie on a line $h$, then the ten points and the ten lines of the figure are all different, and they form a confined configuration. We first compare the lines, then the points.
 
-The three sides $BC, CA, AB$ are different, and so are $B'C', C'A', A'B'$, since the triangles do not lie on lines. Each side contains points of only two of the lines $a, b, c$ that are not $O$. For instance $BC$ is none of $a, b, c$: it contains $B$ and $C$, and $a, b, c$ have only the point $O$ in common. In particular $O$ is not on $BC$, since the line through $O$ and $B$ is $b$. If a side of the first triangle were a side of the second, then the common line would contain two different points of one of the lines $a, b, c$. For instance $BC = B'C'$ contains $B$ and $B'$, and $BC = C'A'$ contains $C$ and $C'$. So the common line would be $a$, $b$ or $c$, and we have excluded this.
+The three sides $BC, CA, AB$ are different, and so are $B'C', C'A', A'B'$, since the triangles do not lie on lines. No side is one of the lines $a, b, c$. For instance $BC$ contains the points $B$ and $C$ of two of these lines, and neither point is $O$. But two of the lines $a, b, c$ have only the point $O$ in common. In particular $O$ is not on $BC$, since the line through $O$ and $B$ is $b$. If a side of the first triangle were a side of the second, then the common line would contain two different points of one of the lines $a, b, c$. For instance $BC = B'C'$ contains $B$ and $B'$, and $BC = C'A'$ contains $C$ and $C'$. So the common line would be $a$, $b$ or $c$, and we have excluded this.
 
 So $P = BC \cap B'C'$, $Q = CA \cap C'A'$ and $R = AB \cap A'B'$ are defined. The point $P$ is not $O$. It is not $B$: otherwise $B'C'$ contains $B$ and $B'$, so it is $b$. For the same reason $P$ is none of $C, B', C'$. It is not $A$, since $A$ is not on $BC$, and it is not $A'$, since $A'$ is not on $B'C'$. If $P = Q$, then $P$ is on $BC$ and on $CA$, so $P = C$, which is excluded. By symmetry, the ten points $O, A, B, C, A', B', C', P, Q, R$ are different. In particular $P, Q, R$ are different.
 

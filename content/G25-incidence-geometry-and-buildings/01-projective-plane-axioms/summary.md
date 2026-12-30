@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - A deck with $k$ pictures on each card, any two cards sharing exactly one, and no picture on all cards has at most $k^2 - k + 1$ cards. A full deck with $k \ge 3$ is a projective plane of order $k - 1$ (@prop:plax-deck).
-- Take a geometry with at least three points on each line and at least three lines through each point. It is a projective plane exactly when its incidence graph has diameter $3$ and girth $6$ (@def:plax-incidence-graph, @prop:plax-graph).
+- Take a geometry with at least one point, at least three points on each line and at least three lines through each point. It is a projective plane exactly when its incidence graph has diameter $3$ and girth $6$ (@def:plax-incidence-graph, @prop:plax-graph).
 - A finite linear space with $v$ points and $b \ge 2$ lines has $b \ge v$. Equality holds exactly for the near-pencils and the projective planes (@prop:plax-meeting, @thm:plax-de-bruijn-erdos).
 - Moulton's plane satisfies the axioms, and the theorem of Desargues fails in it (@thm:plax-moulton).
 - The free completion of four points is an infinite projective plane. Each confined configuration of a free completion lies in the start, so no figure of Desargues closes there (@prop:plax-free-plane, @thm:plax-free, @cor:plax-free-desargues).

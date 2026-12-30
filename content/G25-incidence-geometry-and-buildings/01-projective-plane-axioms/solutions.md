@@ -64,7 +64,7 @@ The differences of two different elements of $\{0, 1, 3, 9\}$ are $1, 3, 9, 2, 8
 :::
 
 ::: solution exr:plax-pencil-five
-The lines are $\{1, 2, 3, 4\}$, $\{1, 5\}$, $\{2, 5\}$, $\{3, 5\}$, $\{4, 5\}$. The only line that misses $5$ is the long one, and $r_5 = 4 = k_L$. The point $1$ lies on two lines, and the lines that miss it are $\{2, 5\}$, $\{3, 5\}$, $\{4, 5\}$, with two points each. The points $2, 3, 4$ are the same as $1$.
+The lines are $\{1, 2, 3, 4\}$, $\{1, 5\}$, $\{2, 5\}$, $\{3, 5\}$, $\{4, 5\}$. The only line that misses $5$ is the long one, and $r_5 = 4 = k_L$. The point $1$ lies on two lines, and the lines that miss it are $\{2, 5\}$, $\{3, 5\}$, $\{4, 5\}$, with two points each. The points $2, 3, 4$ behave like $1$.
 :::
 
 ::: solution exr:plax-ngon
@@ -102,7 +102,7 @@ So the six points can be named by the pairs $\{i, j\}$ with $1 \le i < j \le 4$,
 :::
 
 ::: solution exr:plax-free-diagonal
-Let $E_1, E_2, E_3$ be the diagonal points, and suppose that they lie on a line $h$ of $F$. The seven points $A, B, C, D, E_1, E_2, E_3$ are different, and so are the six lines that join two of the points $A, B, C, D$, because no three of these lie on a line. The line $h$ is none of the six: the line $AB$ contains $E_1 = AB \cap CD$. If it contained $E_2 = AC \cap BD$ too, then $E_2$ would be $AB \cap AC = A$, but $A$ is not on $BD$. By symmetry the same holds for the other lines. So we have seven points and seven lines. Each line contains three of the points. Each point lies on three of the lines: $A$ on $AB, AC, AD$, and $E_1$ on $AB, CD, h$. This is a confined configuration of $F$. By @thm:plax-free it lies in the start, which has no line. This is a contradiction.
+Let $E_1, E_2, E_3$ be the diagonal points, and suppose that they lie on a line $h$ of $F$. The six lines that join two of the points $A, B, C, D$ are different, because no three of these points lie on a line. The seven points $A, B, C, D, E_1, E_2, E_3$ are different too. For instance $E_1 = A$ would put $A$ on $CD$. And $E_1 = E_2$ would lie on $AB$ and on $AC$, so it would be $A$. The line $h$ is none of the six: the line $AB$ contains $E_1 = AB \cap CD$. If it contained $E_2 = AC \cap BD$ too, then $E_2$ would be $AB \cap AC = A$, but $A$ is not on $BD$. By symmetry the same holds for the other lines. So we have seven points and seven lines. Each line contains three of the points. Each point lies on three of the lines: $A$ on $AB, AC, AD$, and $E_1$ on $AB, CD, h$. This is a confined configuration of $F$. By @thm:plax-free it lies in the start, which has no line. This is a contradiction.
 :::
 
 ::: solution exr:plax-stages

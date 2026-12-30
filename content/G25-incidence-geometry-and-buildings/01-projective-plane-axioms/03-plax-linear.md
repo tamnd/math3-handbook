@@ -34,7 +34,7 @@ P1 and P2 hold. If P3 holds too, then the space is a projective plane. If P3 fai
 
 ## The theorem of de Bruijn and Erdős
 
-For a point $p$ let $r_p$ be the number of lines through $p$. For a line $L$ let $k_L$ be the number of points on $L$. If $p$ is not on $L$, then the lines that join $p$ to the points of $L$ are all different: a line that contains two points of $L$ is $L$, and $p$ is not on it. So
+For a point $p$ let $r_p$ be the number of lines through $p$. For a line $L$ let $k_L$ be the number of points on $L$. If $p$ is not on $L$, then the lines that join $p$ to the points of $L$ are all different. A line that contains two points of $L$ is $L$, and $p$ is not on it. So
 $$ r_p \ge k_L \qquad \text{if } p \text{ is not on } L. $$ {#eq:plax-degree}
 Equality holds exactly when each line through $p$ meets $L$. The next theorem of de Bruijn and Erdős [@debruijnerdos1948] is called the **de Bruijn-Erdős theorem**.
 

@@ -23,10 +23,10 @@ Take a picture $x$. The $k$ cards with $x$ show $k(k - 1)$ other pictures. These
 Let $k \ge 3$. We check the axioms of @def:rpp-projective-plane. The last paragraph is P1, and the rule of the deck is P2. For P3 take two cards $c$ and $d$ and their common picture $x$. Take two more pictures $a, a'$ on $c$ and two more pictures $b, b'$ on $d$. Three of the pictures $a, a', b, b'$ always contain $a, a'$ or $b, b'$. The only card with $a$ and $a'$ is $c$, and $c$ shows neither $b$ nor $b'$. The only card with $b$ and $b'$ is $d$, and $d$ shows neither $a$ nor $a'$. So no card shows three of the four. A line has $k$ points, so the order is $k - 1$.
 :::
 
-The converse holds too. Let $\Pi$ be a projective plane of order $n$. By @thm:rpp-counts its lines are $n^2 + n + 1$ cards with $n + 1$ pictures on each. Any two share exactly one picture, and each picture is on $n + 1$ cards only. So with $k = n + 1$ this is a deck with $k^2 - k + 1$ cards. A full deck with $k$ pictures on a card and a projective plane of order $k - 1$ are the same thing.
+The converse holds too. Let $\Pi$ be a projective plane of order $n$. By @thm:rpp-counts its lines are $n^2 + n + 1$ cards with $n + 1$ pictures on each. Any two share exactly one picture, and each picture is on $n + 1$ cards only. So with $k = n + 1$ this is a deck with $k^2 - k + 1$ cards. For $k \ge 3$, a full deck with $k$ pictures on a card and a projective plane of order $k - 1$ are the same thing.
 
 ::: example ex:plax-small-decks (Small decks)
-For $k = 2$ the bound is $3$, and the cards $\{0, 1\}$, $\{1, 2\}$, $\{0, 2\}$ reach it. They form a triangle. This is no projective plane, since it has no four points.
+For $k = 2$ the bound is $3$, and the cards $\{0, 1\}$, $\{1, 2\}$, $\{0, 2\}$ reach it. They form a triangle: three points, and the three lines that join two of them. This is no projective plane, since it has no four points.
 
 For $k = 3$ the bound is $7$. Take the pictures $0, 1, \dots, 6$ as residues modulo $7$, and the cards
 $$ L_i = \{ i, \ i + 1, \ i + 3 \} \pmod 7, \qquad i = 0, 1, \dots, 6 . $$ {#eq:plax-fano-lines}

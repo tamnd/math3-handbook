@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-Moulton published his plane in 1902 [@moulton1902]. The title of his paper speaks of a simple geometry that is not Desarguesian. Hall gave free planes in 1943, in a long paper that also introduces coordinates for each projective plane [@hall1943]. He showed that a free plane contains no confined configuration, which is @thm:plax-free for a set $X$ that contains none.
+Moulton published his plane in 1902 [@moulton1902]. The title of his paper speaks of a simple geometry that is not Desarguesian. In his paper the lines of positive slope bend. The reflection $(x, y) \mapsto (-x, y)$ turns his planes into the planes $M_c$ of @exr:plax-moulton-factor. Hall gave free planes in 1943, in a long paper that also introduces coordinates for each projective plane [@hall1943]. He showed that a free plane contains no confined configuration, which is @thm:plax-free for a set $X$ that contains none.
 
-De Bruijn and Erdős published their theorem in 1948 as a statement on sets of a finite set, not on geometry [@debruijnerdos1948]. A footnote in the paper says that Szekeres proved it too. The proof with two sums of fractions is ascribed to Motzkin or Conway [@aigner2018, Chapter 11]. Section 1.3 has this proof, and @exr:plax-fisher gives another one with a matrix.
+De Bruijn and Erdős published their theorem in 1948 as a statement on subsets of a finite set [@debruijnerdos1948]. A corollary is about points of the real projective plane, and the paper also proves it in another way, from a theorem of Gallai. A footnote in the paper says that Szekeres proved it too. The proof with two sums of fractions is ascribed to Motzkin or Conway [@aigner2018, Chapter 11]. Section 1.3 has this proof, and @exr:plax-fisher gives another one with a matrix.
 
 Baer studied in 1946 the collineations that have a fixed point on each line, and those of order two among them [@baer1946b]. The name of Baer subplanes comes from this paper. Bruck proved the bound of @thm:plax-bruck in a paper on difference sets [@bruck1955, Lemma 3.1]. A difference set modulo $n^2 + n + 1$ is what we used in @ex:plax-small-decks and in @ex:plax-order-four.
 
