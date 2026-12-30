@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/D6-algebraic-combinatorics/00-front/01-d6-how-to-use.md
-source_hash: "cc929486"
+source_hash: "e2ea4941"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Một tích các đa thức, một nhóm ma trận và một trò xếp hình trượt có thể dẫn đến cùng một con số. Đây là một trường hợp nhỏ. Đa thức Schur $s_{21}(x_1, x_2, x_3)$ là một tổng của tám đơn thức, trong đó $x_1 x_2 x_3$ xuất hiện hai lần. Bình phương của nó là một tổng các đa thức Schur, và $s_{321}$ xuất hiện trong đó với hệ số $2$. Nhóm $\mathrm{GL}_3(\mathbb{C})$ tác động lên một không gian $W$ có số chiều $8$, và đặc trưng của nó là đa thức ấy. Tích tensor $W \otimes W$ có số chiều $64$ và tách thành các phần bất khả quy có số chiều $27$, $10$, $10$, $8$, $8$ và $1$. Phần bất khả quy có số chiều $8$ xuất hiện $2$ lần. Bây giờ hãy trượt các ô của hai bảng Young có hình dạng $(2, 1)$ vào nhau theo luật của một trò xếp hình trượt. Một bảng Young cố định có hình dạng $(3, 2, 1)$ đến từ đúng $2$ cặp bảng. Ba con số này trùng nhau với mọi hình dạng, và quy tắc Littlewood-Richardson tính chúng bằng cách đếm các cách điền. Quy tắc này, với một chứng minh đầy đủ, là cột mốc của cuốn sách. @fig:d6-chapter-graph cho thấy mười hai chương và cách chúng phụ thuộc vào nhau.
 
 ::: figure fig:d6-chapter-graph {fig=d6-front-chapter-graph width=0.95}
-Mười hai chương của cuốn sách này, với tên rút gọn. Màu của một hộp cho biết phần chứa nó, như bảng chú giải chỉ ra. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng các chứng minh của chương thứ nhất. Các mũi tên suy ra được từ các mũi tên khác bị bỏ đi, nên Chương 7 cũng dùng Chương 1. Mũi tên từ Chương 6 đến Chương 8 chỉ có mặt vì Mục 8.8. Các mũi tên từ Chương 10 và Chương 11 đến Chương 12 chỉ có mặt vì Mục 12.5. Chương 12 chứa cột mốc và có khung đậm.
+Mười hai chương của cuốn sách này, với tên rút gọn. Màu của một hộp cho biết phần chứa nó, như bảng chú giải chỉ ra. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng các chứng minh của chương thứ nhất. Các mũi tên suy ra được từ các mũi tên khác bị bỏ đi, nên Chương 7 cũng dùng Chương 1. Mũi tên từ Chương 6 đến Chương 8 chỉ có mặt vì Mục 8.8. Các mũi tên từ Chương 10 và Chương 11 đến Chương 12 chỉ có mặt vì Mục 12.5. Các Chương 8 đến 11 còn dùng các Chương 2 đến 4, Mục 11.6 dùng Chương 5, và Mục 12.7 dùng Chương 8. Chương 12 chứa cột mốc và có khung đậm.
 :::
 
 ## Vì sao nên đọc
@@ -37,7 +37,7 @@ Khi đọc xong cuốn sách, bạn có thể:
 
 Cuốn sách dành cho học viên sau đại học đã học xong D2 Tổ hợp và A8 Biểu diễn của nhóm hữu hạn. Nó cũng dành cho người lớn tự học, hoặc học cùng bạn bè, với bút chì và máy tính.
 
-Từ D2, bạn cần các phép đối hợp đổi dấu (Chương 1), bổ đề Lindström-Gessel-Viennot (Chương 2), điểm giảm và chỉ số chính (Chương 3) và các hệ số nhị thức Gauss (Chương 4). Bạn cũng cần các hàm sinh của phân hoạch (Chương 5) và chỉ số chu trình (Chương 10). Từ A8, bạn cần các đặc trưng và tích trong của chúng (Chương 3), biểu diễn cảm sinh và luật thuận nghịch Frobenius (Chương 5), và các đặc trưng của $S_n$ với bảng Young và môđun Specht (Chương 8 và Chương 9). Chương 10 của cuốn sách này còn dùng lũy thừa tensor, lũy thừa ngoài và lũy thừa đối xứng từ A2, và các môđun nửa đơn với các thành phần đẳng hình của chúng từ A6. Chương 11 dùng cấu trúc của các nhóm abel hữu hạn từ A3.
+Từ D1, bạn cần các phân hoạch của số nguyên và phân hoạch liên hợp của chúng (Chương 8). Từ D2, bạn cần các phép đối hợp đổi dấu (Chương 1), bổ đề Lindström-Gessel-Viennot (Chương 2), điểm giảm và chỉ số chính (Chương 3) và các hệ số nhị thức Gauss (Chương 4). Bạn cũng cần các hàm sinh của phân hoạch (Chương 5) và chỉ số chu trình (Chương 10). Từ A8, bạn cần các đặc trưng và tích trong của chúng (Chương 3), cùng biểu diễn cảm sinh và luật thuận nghịch Frobenius (Chương 5). Bạn cũng cần các đặc trưng của $S_n$ với bảng Young và môđun Specht (Chương 8 và Chương 9). Chương 10 của cuốn sách này còn dùng lũy thừa tensor, lũy thừa ngoài và lũy thừa đối xứng từ A2, và các môđun nửa đơn với các thành phần đẳng hình của chúng từ A6. Chương 11 dùng cấu trúc của các nhóm abel hữu hạn từ A3.
 
 Bốn phần cần những kiến thức này với mức độ khác nhau. Các Chương 1 đến 4 dùng D2 và chỉ dùng những sự kiện đầu tiên về bảng Young từ A8. Các Chương 5 đến 7 dùng từ, hoán vị và các Chương 1 đến 4. Các Chương 8 đến 10 dùng các đặc trưng của A8 ở mọi nơi. Các Chương 11 và 12 dùng mọi thứ trước chúng.
 

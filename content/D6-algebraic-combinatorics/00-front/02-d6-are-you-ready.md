@@ -4,18 +4,18 @@ title: Are you ready?
 
 This test checks the skills that this book uses from D1 Discrete Mathematics, D2 Combinatorics, A8 Representations of Finite Groups, A2 Advanced Linear Algebra and A6 Modules. It has fifteen questions. Do them with a pencil and no computer. Most people need about an hour. The answers are at the back of the book, in @sec:d6-answers, and each answer names the section that teaches the skill. After each question, the brackets name the first section of this book that needs it.
 
-If you get 11 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the section of this book that needs it. Questions 5 to 8 are needed only from Chapter 8 on, and questions 14 and 15 only in Chapter 10.
+If you get 11 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the section of this book that needs it. Question 5 is needed from Section 2.6 on, questions 6 to 8 only from Chapter 8 on, and questions 14 and 15 only in Chapter 10.
 
 ## Partitions and tableaux
 
 1. Draw the diagram of $\lambda = (4, 2, 1)$ and find the conjugate $\lambda'$. Then explain why the number of parts of $\lambda'$ is $\lambda_1$ for every partition $\lambda$. (Section 1.2)
 2. List all standard Young tableaux of shape $(2, 1, 1)$. (Section 1.2)
-3. Find the hook lengths of $(3, 1, 1)$, and use the hook length formula to count the standard Young tableaux of this shape. (Section 1.6)
+3. Find the hook lengths of $(3, 1, 1)$, and use the hook length formula to count the standard Young tableaux of this shape. (Section 1.5)
 4. Decide if $(3, 1, 1)$ dominates $(2, 2, 1)$. Then find two partitions of $6$ that the dominance order does not compare. (Section 2.4)
 
 ## Characters
 
-5. Find the cycle type of $w = (1\ 2\ 3)(4\ 5)$ in $S_5$, the order of the centralizer of $w$, and the number of conjugates of $w$. (Section 8.3)
+5. Find the cycle type of $w = (1\ 2\ 3)(4\ 5)$ in $S_5$, the order of the centralizer of $w$, and the number of conjugates of $w$. (Section 2.6)
 6. Write the character table of $S_3$ with the sizes of the classes. (Section 8.2)
 7. Let $\pi$ be the character of $S_3$ on $\mathbb{C}^3$ by permutation of the coordinates. Compute $\langle \pi, \pi \rangle$, and write $\pi$ as a sum of irreducible characters. (Section 8.2)
 8. Let $H = \{1, (1\ 2)\} \subset S_3$, and let $\psi$ be the character of $H$ with $\psi((1\ 2)) = -1$. Find the induced character $\operatorname{Ind}_H^{S_3} \psi$ and its irreducible parts. (Section 8.2)

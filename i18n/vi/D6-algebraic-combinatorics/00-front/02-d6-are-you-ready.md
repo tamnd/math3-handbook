@@ -1,25 +1,25 @@
 ---
 title: "Bạn đã sẵn sàng chưa?"
 source: content/D6-algebraic-combinatorics/00-front/02-d6-are-you-ready.md
-source_hash: "eef9fa28"
+source_hash: "6f60c61a"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ D1 Toán rời rạc, D2 Tổ hợp, A8 Biểu diễn của nhóm hữu hạn, A2 Đại số tuyến tính nâng cao và A6 Môđun. Bài có mười lăm câu hỏi. Hãy làm với bút chì và không dùng máy tính. Phần lớn mọi người cần khoảng một giờ. Các đáp án ở cuối sách, trong @sec:d6-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó. Sau mỗi câu hỏi, phần trong ngoặc ghi tên mục đầu tiên của cuốn sách này cần đến nó.
 
-Nếu bạn làm đúng từ 11 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn đến mục của cuốn sách này cần nó. Các câu 5 đến 8 chỉ cần từ Chương 8 trở đi, và các câu 14 và 15 chỉ cần trong Chương 10.
+Nếu bạn làm đúng từ 11 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn đến mục của cuốn sách này cần nó. Câu 5 cần từ Mục 2.6 trở đi, các câu 6 đến 8 chỉ cần từ Chương 8 trở đi, và các câu 14 và 15 chỉ cần trong Chương 10.
 
 ## Phân hoạch và bảng Young
 
 1. Vẽ biểu đồ của $\lambda = (4, 2, 1)$ và tìm phân hoạch liên hợp $\lambda'$. Sau đó giải thích vì sao số phần của $\lambda'$ là $\lambda_1$ với mọi phân hoạch $\lambda$. (Mục 1.2)
 2. Liệt kê mọi bảng Young chuẩn có hình dạng $(2, 1, 1)$. (Mục 1.2)
-3. Tìm các độ dài móc của $(3, 1, 1)$, và dùng công thức độ dài móc để đếm các bảng Young chuẩn có hình dạng này. (Mục 1.6)
+3. Tìm các độ dài móc của $(3, 1, 1)$, và dùng công thức độ dài móc để đếm các bảng Young chuẩn có hình dạng này. (Mục 1.5)
 4. Xác định xem $(3, 1, 1)$ có trội hơn $(2, 2, 1)$ hay không. Sau đó tìm hai phân hoạch của $6$ mà thứ tự trội không so sánh được. (Mục 2.4)
 
 ## Đặc trưng
 
-5. Tìm kiểu chu trình của $w = (1\ 2\ 3)(4\ 5)$ trong $S_5$, cấp của tâm hóa tử của $w$, và số phần tử liên hợp với $w$. (Mục 8.3)
+5. Tìm kiểu chu trình của $w = (1\ 2\ 3)(4\ 5)$ trong $S_5$, cấp của tâm hóa tử của $w$, và số phần tử liên hợp với $w$. (Mục 2.6)
 6. Viết bảng đặc trưng của $S_3$ cùng với cỡ của các lớp. (Mục 8.2)
 7. Cho $\pi$ là đặc trưng của $S_3$ trên $\mathbb{C}^3$ khi nhóm hoán vị các tọa độ. Tính $\langle \pi, \pi \rangle$, và viết $\pi$ thành một tổng các đặc trưng bất khả quy. (Mục 8.2)
 8. Cho $H = \{1, (1\ 2)\} \subset S_3$, và cho $\psi$ là đặc trưng của $H$ với $\psi((1\ 2)) = -1$. Tìm đặc trưng cảm sinh $\operatorname{Ind}_H^{S_3} \psi$ và các phần bất khả quy của nó. (Mục 8.2)

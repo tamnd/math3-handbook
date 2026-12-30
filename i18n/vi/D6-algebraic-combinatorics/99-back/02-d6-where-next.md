@@ -1,12 +1,12 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/D6-algebraic-combinatorics/99-back/02-d6-where-next.md
-source_hash: "cce1548b"
+source_hash: "5829387a"
 translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ bạn có thể đếm các bảng Young, tính toán với các hàm đối xứng trong năm cơ sở, và đưa một câu hỏi về các đặc trưng của $S_n$ hoặc của $\mathrm{GL}_m(\mathbb{C})$ về một câu hỏi về các ô. Bạn có thể chèn, trượt và nhân các bảng Young, và bạn có thể chứng minh quy tắc Littlewood-Richardson. Những kỹ năng này mở ra nhiều con đường. Chúng tôi nêu tên các cuốn sách mà không đặt liên kết, vì một số cuốn chưa có văn bản trong ấn bản này.
+Bây giờ bạn có thể đếm các bảng Young, tính toán với các hàm đối xứng trong năm cơ sở, và đưa một câu hỏi về các đặc trưng của $S_n$ hoặc của $\mathrm{GL}_m(\mathbb{C})$ về một câu hỏi về các ô. Bạn có thể chèn, trượt và nhân các bảng Young, và bạn có thể chứng minh quy tắc Littlewood-Richardson. Những kỹ năng này mở ra nhiều con đường. Chúng tôi nêu tên các cuốn sách mà không đặt liên kết. A11, A17, A31 và G25 đã có trong kế hoạch nhưng chưa có văn bản trong ấn bản này. Không chứng minh nào trong cuốn sách này dùng đến các cuốn ấy.
 
 ## A17 Giải tích ma trận
 
@@ -26,7 +26,7 @@ Các đặc trưng của các đại số Lie affine cho các đẳng thức gi�
 
 ## G7 Đa tạp đại số và G25 Hình học liên thuộc và building
 
-Các không gian con có số chiều $k$ của $\mathbb{C}^n$ tạo thành một đa tạp đại số, đa tạp Grassmann. Vành đối đồng điều của nó là một vành thương của vành các hàm đối xứng, và các hàm Schur ứng với các lớp của các đa tạp Schubert. Vậy một hệ số $c^\nu_{\lambda\mu}$ với $\nu$ nằm trong hộp của đa tạp Grassmann cũng đếm các điểm trong giao của ba đa tạp như vậy ở vị trí tổng quát. Đây là ý nghĩa thứ tư của các con số trong Chương 12. G7 và G25 có phần hình học đứng sau nó.
+Các không gian con có số chiều $k$ của $\mathbb{C}^n$ tạo thành một đa tạp đại số, đa tạp Grassmann. Vành đối đồng điều của nó là một vành thương của vành các hàm đối xứng, và các hàm Schur ứng với các lớp của các đa tạp Schubert. Giả sử $\nu$ nằm trong hộp của đa tạp Grassmann và $\lvert \nu \rvert = \lvert \lambda \rvert + \lvert \mu \rvert$. Khi đó $c^\nu_{\lambda\mu}$ cũng đếm các điểm trong giao của ba đa tạp Schubert ở vị trí tổng quát: đa tạp của $\lambda$, của $\mu$ và của phần bù của $\nu$ trong hộp. Đây là ý nghĩa thứ tư của các con số trong Chương 12. G7 và G25 có phần hình học đứng sau nó.
 
 ## F14 Phạm trù monoidal
 
@@ -38,7 +38,7 @@ Dàn Young của Chương 1 và các tập sắp thứ tự có gán nhãn của
 
 ## D14 Độ phức tạp tính toán
 
-Các Mục 8.7, 9.7 và 12.8 đã phát biểu rằng một số con số của cuốn sách này khó tính. D14 nêu ý nghĩa chính xác của các phát biểu ấy, với các lớp bài toán đếm và các bài toán đầy đủ của chúng.
+Các Mục 8.7, 9.7 và 12.8 phát biểu rằng một số câu hỏi về các con số của cuốn sách này là khó: một con số có dương hay không, có bằng không hay không, và giá trị của nó là bao nhiêu. D14 nêu ý nghĩa chính xác của các phát biểu ấy, với các lớp bài toán đếm và các bài toán đầy đủ của chúng.
 
 ## Các sách khác
 

@@ -12,7 +12,7 @@ $$
 U\lambda = \sum_{\nu \text{ covers } \lambda} \nu , \qquad D\lambda = \sum_{\lambda \text{ covers } \mu} \mu .
 $$ {#eq:ptab-up-down}
 
-So $U\lambda$ adds a cell in all possible ways, and $D\lambda$ removes a cell in all possible ways. We have $U\emptyset = (1)$ and $D\emptyset = 0$. The maps count chains: $U^n\emptyset$ is a sum over the chains with $n$ steps from $\emptyset$, and $D^n\lambda$ for $\lambda \vdash n$ is a sum over the chains from $\lambda$ down to $\emptyset$. Hence
+So $U\lambda$ adds a cell in all possible ways, and $D\lambda$ removes a cell in all possible ways. We have $U\emptyset = (1)$ and $D\emptyset = 0$. The maps count chains. The element $U^n\emptyset$ is a sum over the chains with $n$ steps from $\emptyset$. For $\lambda \vdash n$, the element $D^n\lambda$ is a sum over the chains from $\lambda$ down to $\emptyset$. Hence
 
 $$
 U^n \emptyset = \sum_{\lambda \vdash n} f^\lambda \lambda , \qquad D^n \lambda = f^\lambda \emptyset \quad (\lambda \vdash n) .
@@ -106,7 +106,7 @@ $$ D^{n+1} P = D^n U P + D^n P = U D^n P + n D^{n-1} P + D^n P . $$
 The coefficient of $\emptyset$ in $U D^n P$ is 0. So $s_{n+1} = n\, s_{n-1} + s_n$ for $n \geq 1$. Also $s_0 = s_1 = 1$, so $s_n = t_n$ for all $n$.
 :::
 
-The first values are $1, 1, 2, 4, 10, 26, 76, 232$ for $n = 0, \dots, 7$. For $n = 3$ the shapes $(3)$, $(2, 1)$ and $(1^3)$ give $1 + 2 + 1 = 4$, and the involutions of $S_3$ are the identity and three transpositions. In A8 the same equality came from characters: all irreducible representations of $S_n$ can be written with rational matrices, so the sum of the degrees counts the square roots of 1.
+The first values are $1, 1, 2, 4, 10, 26, 76, 232$ for $n = 0, \dots, 7$. For $n = 3$ the shapes $(3)$, $(2, 1)$ and $(1^3)$ give $1 + 2 + 1 = 4$, and the involutions of $S_3$ are the identity and three transpositions. In A8 the same equality came from characters. All irreducible representations of $S_n$ can be written with rational matrices, so the sum of the degrees counts the square roots of 1.
 
 ::: check chk:ptab-up-down
 1. Compute $DU(1^2)$ and $UD(1^2)$, and check their difference.

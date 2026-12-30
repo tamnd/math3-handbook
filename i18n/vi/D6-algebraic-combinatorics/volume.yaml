@@ -2,7 +2,7 @@ code: D6
 title: Tổ hợp đại số
 slug: algebraic-combinatorics
 level: graduate
-budget: 449
+budget: 451
 prerequisites: [D2, A8]
 lean_lib: D6
 chapters:

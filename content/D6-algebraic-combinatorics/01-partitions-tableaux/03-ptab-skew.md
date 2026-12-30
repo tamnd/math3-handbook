@@ -103,7 +103,7 @@ $$ \cdot\, \cdot\, 2\, 2\, 2\, 3\, 3 , \qquad 1\, 2\, 3\, 3 , \qquad 3\, 3 . $$
 Column 1 now holds 1 and 3. A second step brings the first tableau back.
 :::
 
-For straight shapes and partitions $\alpha$ the theorem also follows from A8: by [[young-rule|Young's rule]] the numbers $K_{\lambda\alpha}$ are multiplicities in a permutation module, and the module does not depend on the order of the parts. The proof above needs no module and holds for skew shapes.
+For straight shapes A8 gives a link: by [[young-rule|Young's rule]], $K_{\lambda\alpha}$ is the multiplicity of $\chi^\lambda$ in a permutation module when $\alpha$ is a partition. The proof above needs no module and holds for skew shapes and for all weights.
 
 The involutions for $i$ and for $j$ commute if $\lvert i - j \rvert \geq 2$. For $i$ and $i + 1$ they do not satisfy the relation $(1\ 2)(2\ 3)(1\ 2) = (2\ 3)(1\ 2)(2\ 3)$ of the transpositions in $S_3$: the tableau with the rows $1\,2$ and $3$ shows this for $i = 1$. So they do not give an action of a symmetric group on tableaux. The theorem needs only the numbers, so this does no harm.
 
