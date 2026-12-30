@@ -13351,6 +13351,8 @@ symbols:
     meaning: a random variable that the chapter names W, as a weight or a waiting time
     volume: P3
     local:
+      - scope: G27/03-stone-cech-compactification
+        meaning: 'the space [0, \omega_1) of the countable ordinals'
       - scope: P5/10-gaussian-channel
         meaning: 'the width of a band of frequencies, in Hz'
       - scope: T8/07-siegels-lemma
