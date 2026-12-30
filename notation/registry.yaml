@@ -1047,6 +1047,8 @@ symbols:
         meaning: 'the bit size of a system A x \le b'
       - scope: D15/03-randomized-hashing
         meaning: 'the bound 3\lceil 2\log_{1+\varepsilon} r \rceil + 3 on the placements of one insertion'
+      - scope: C13/04-importance-sampling
+        meaning: 'the relative entropy $H(\pi \mid q)$ of the target from the proposal'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -3238,6 +3240,8 @@ symbols:
         meaning: 'the relative risk aversion in Section 10.6, and 2 r / \sigma^2 in Section 10.7'
       - scope: D9/09-invariance-principle
         meaning: 'the noise rate in T_{1 - gamma} f'
+      - scope: C13/04-importance-sampling
+        meaning: 'the Cramér root, the positive root of $\mathbb{E} e^{\gamma X} = 1$'
   - latex: '\Gamma(x)'
     meaning: the gamma function, the integral of t^(x-1) e^(-t) over (0, ∞), with Γ(n + 1) = n!
     concept: gamma-function
@@ -4214,6 +4218,8 @@ symbols:
         meaning: 'an element of order 2n in Z_q, so a root of X^n + 1'
       - scope: N15/05-l2-estimates
         meaning: 'a smooth function with e^\psi at least the squares of the slopes of all cut-off functions'
+      - scope: C13/04-importance-sampling
+        meaning: 'the ruin probability $\mathbb{P}(\sup_n S_n > u)$ of a random walk, as \psi(u)'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -4493,6 +4499,8 @@ symbols:
         meaning: 'the error S(x) - s_N(x) after N terms of the series of Euler, as R_N'
       - scope: F14/09-representation-categories
         meaning: 'the copies R_{12}, R_{13} and R_{23} of an R-matrix in the third tensor power of A, its flip R_{21}, and the family R_b for the algebra of Sweedler'
+      - scope: C13/04-importance-sampling
+        meaning: 'the record of one run of a rare-event estimator, with the mean $p_n$, as R_n'
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -4730,6 +4738,9 @@ symbols:
     meaning: the chi-squared distribution with k degrees of freedom
     concept: chi-squared-distribution
     volume: P1
+    local:
+      - scope: C13/04-importance-sampling
+        meaning: 'the chi-square distance $\mathbb{E}_q w^2 - 1$ of $\pi$ from $q$, as \chi^2(\pi \| q)'
   - latex: '\operatorname{Cauchy}(.)'
     meaning: the Cauchy distribution with the centre x_0 and the scale gamma
     concept: cauchy-distribution
@@ -8388,6 +8399,8 @@ symbols:
         meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
       - scope: D9/08-sharp-thresholds
         meaning: 'the smaller of p and 1 - p, for a biased bit with parameter p'
+      - scope: C13/04-importance-sampling
+        meaning: 'the Lebesgue measure, as d\lambda, and in Section 4.6 the tilt of an exponential tilting, which P3 writes $\theta$'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -13674,6 +13687,8 @@ symbols:
         meaning: 'the quotient of Goemans and Williamson, the cut probability arccos(rho)/pi over (1 - rho)/2, as q(rho)'
       - scope: D15/03-randomized-hashing
         meaning: 'the ratio q = n/r of keys to cells of one table'
+      - scope: C13/04-importance-sampling
+        meaning: 'the proposal density, from which the draws come'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14633,6 +14648,9 @@ symbols:
     meaning: the conditional variance of y given x in a normal pair
     concept: bivariate-normal-distribution
     volume: C5
+    local:
+      - scope: C13/04-importance-sampling
+        meaning: 'the limit variance of $\sqrt{n}(\tilde{\theta}_n - \theta)$ for the self-normalized estimator'
   # D4 Probabilistic Method, Chapter 3
   - latex: 'k_0'
     meaning: the largest k with f(k) at least 1, where f(k) is the mean number of cliques of size k in G(n, 1/2)
@@ -16147,6 +16165,8 @@ symbols:
         meaning: the width of a box
       - scope: C9/08-digital-signatures
         meaning: 'the base of the Winternitz chains'
+      - scope: C13/04-importance-sampling
+        meaning: 'the importance weight $\pi/q$ of a proposal $q$ for the target $\pi$'
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial
@@ -23778,6 +23798,27 @@ symbols:
   - latex: 'C_\varepsilon'
     meaning: 'the sample size $z^2 \sigma^2/\varepsilon^2$ that a known $\sigma$ would give'
     concept: sequential-stopping-rule
+    volume: C13
+  # C13 Monte Carlo Methods, Chapter 4
+  - latex: 'w_u'
+    meaning: 'the importance weight $\pi_u/q$ of a target $\pi_u$ known up to a constant'
+    concept: importance-weight
+    volume: C13
+  - latex: '\sigma_q^2'
+    meaning: 'the variance of one term $w(X) f(X)$ of the importance sampling estimator under $q$'
+    concept: importance-sampling-estimator
+    volume: C13
+  - latex: '\tilde{\theta}_n'
+    meaning: 'the self-normalized importance sampling estimator of $\theta$ from $n$ draws'
+    concept: self-normalized-importance-sampling
+    volume: C13
+  - latex: '\mathrm{ESS}'
+    meaning: 'the effective sample size $(\sum w_i)^2/\sum w_i^2$ of $n$ weights, as \mathrm{ESS}_n'
+    concept: effective-sample-size
+    volume: C13
+  - latex: 'q_a'
+    meaning: 'the defensive mixture $a\pi + (1 - a) q$ of the target and a proposal'
+    concept: defensive-mixture
     volume: C13
   # D13 Posets, Lattices and Matroids, Chapter 8
   - latex: 'M[.]'
