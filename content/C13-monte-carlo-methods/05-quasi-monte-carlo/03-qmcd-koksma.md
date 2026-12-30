@@ -26,7 +26,7 @@ The inequality cannot be improved. For $0 < a < 1$ the indicator of $[0, a)$ has
 
 ## The identity of Hlawka and Zaremba
 
-In $d$ dimensions the variation of Jordan has several analogues. The one that fits the star discrepancy measures each mixed derivative on the face of the cube where the other coordinates are $1$. For $u \subseteq \{1, \dots, d\}$ we write $(x_u; 1)$ for the point with the coordinates $x_j$ for $j \in u$ and $1$ for $j \notin u$. The derivative $\partial^u f$ is taken once in each coordinate of $u$, in the order of decreasing index. By Schwarz's theorem the order does not matter, but we do not need this.
+In $d$ dimensions the variation of Jordan has several analogues. The one that fits the star discrepancy measures each mixed derivative on the face of the cube where the other coordinates are $1$. For $u \subseteq \{1, \dots, d\}$ we write $(x_u; 1)$ for the point with the coordinates $x_j$ for $j \in u$ and $1$ for $j \notin u$. The derivative $\partial^u f$ is taken once in each coordinate of $u$, in the order of decreasing index.
 
 ::: definition def:qmcd-hardy-krause (Variation in the sense of Hardy and Krause) {lean="none: a definition of this chapter; not in Mathlib"}
 Let $f$ have continuous derivatives $\partial^u f$ on $[0, 1]^d$ for all $u \subseteq \{1, \dots, d\}$. The variation in the sense of Hardy and Krause, or **Hardy-Krause variation**, of $f$ is
@@ -69,10 +69,6 @@ $$ Q_n(f) - \pi(f) = \sum_{u \ne \emptyset} (-1)^{\lvert u \rvert} \int_{[0,1]^{
 :::
 
 The inequality holds for every $f$ of bounded variation in the sense of Hardy and Krause, with the general definition. This is due to Hlawka [@hlawka1961], and the volume does not prove it [@dick2013, Section 3.5, (3.15)]. For the four points above, the program finds $D^*_4 = 0.5$, so the bound is $3 D^*_4 = 1.5$ against the error $7/48 = 0.145833$.
-
-::: pitfall pit:qmcd-infinite-variation (Many simple functions have infinite variation)
-The indicator of the triangle $\{x_1 + x_2 \le 1\}$ has $V_{\mathrm{HK}} = \infty$ (@exr:qmcd-hk-variation). So does every indicator of a set whose boundary is not made of faces parallel to the axes. For such functions the inequality says nothing, although quasi-Monte Carlo rules often still work well on them.
-:::
 
 ::: check chk:qmcd-koksma
 

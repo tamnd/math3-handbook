@@ -26,19 +26,11 @@ In base 2 the first eight points are
 
 $$ 0, \ \tfrac{1}{2}, \ \tfrac{1}{4}, \ \tfrac{3}{4}, \ \tfrac{1}{8}, \ \tfrac{5}{8}, \ \tfrac{3}{8}, \ \tfrac{7}{8} . $$
 
-In increasing order they are $(i - 1)/8$ for $i = 1, \dots, 8$, and each lies $1/16$ below the midpoint $(2i - 1)/16$. By @prop:qmcd-one-dimension, $D^*_8 = 1/16 + 1/16 = 1/8$. The program gives $n D^*_n$ for the first $n$ points:
-
-| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $n D^*_n$ | 1 | 1 | 1.5 | 1 | 1.75 | 1.5 | 1.75 | 1 |
-
-At $n = 2^k$ the points are the multiples of $2^{-k}$, and $n D^*_n = 1$. Between the powers of 2 the value grows a little, and the next result bounds it.
+In increasing order they are $(i - 1)/8$ for $i = 1, \dots, 8$, and each lies $1/16$ below the midpoint $(2i - 1)/16$. By @prop:qmcd-one-dimension, $D^*_8 = 1/16 + 1/16 = 1/8$. In general, at $n = 2^k$ the points are the multiples of $2^{-k}$, and $n D^*_n = 1$. Between the powers of 2 the value grows a little: the program gives $n D^*_n = 1.5$, $1.75$, $1.5$ and $1.75$ for $n = 3, 5, 6, 7$. The next result bounds it.
 
 The 12 Halton points in the bases 2 and 3 are the points of @fig:qmcd-local-discrepancy:
 
 $$ \begin{aligned} & (0, 0), \ (\tfrac{1}{2}, \tfrac{1}{3}), \ (\tfrac{1}{4}, \tfrac{2}{3}), \ (\tfrac{3}{4}, \tfrac{1}{9}), \ (\tfrac{1}{8}, \tfrac{4}{9}), \ (\tfrac{5}{8}, \tfrac{7}{9}), \\ & (\tfrac{3}{8}, \tfrac{2}{9}), \ (\tfrac{7}{8}, \tfrac{5}{9}), \ (\tfrac{1}{16}, \tfrac{8}{9}), \ (\tfrac{9}{16}, \tfrac{1}{27}), \ (\tfrac{5}{16}, \tfrac{10}{27}), \ (\tfrac{13}{16}, \tfrac{19}{27}) . \end{aligned} $$
-
-The program gives $D^*_{12} = 0.25$ and $D_2 = 0.0917$.
 
 ## The bound in one dimension
 
@@ -68,7 +60,7 @@ $$ A([0, u)) \ge A([0, v)) \ge nv - (b - 1) m \ge nu - 1 - (b - 1) m , $$
 and in the same way $A([0, u)) \le nw + (b - 1)m \le nu + 1 + (b - 1) m$. So $n \lvert \delta(u) \rvert \le 1 + (b - 1) m$, and the bound on $m$ gives the first claim. For $n \ge 3$, $\log n \ge 1$, so $1 + (b - 1) \le b \log n$, which gives the second claim.
 :::
 
-The test of the program checks the bound at each $n \le 2^{12}$ in the bases 2 and 3. At $n = 10^4$, for example, $n D^*_n = 3.420$, while the bound is $15.29$. The constant is not the best one, but the order $(\log n)/n$ is what matters here. @exr:qmcd-halton-one-dim proves the sharper bound $n D^*_n \le s_b(n)$, the sum of the digits of $n$ in base $b$.
+At $n = 10^4$, for example, $n D^*_n = 3.420$, while the bound is $15.29$. The constant is not the best one, but the order $(\log n)/n$ is what matters here. @exr:qmcd-halton-one-dim proves the sharper bound $n D^*_n \le s_b(n)$, the sum of the digits of $n$ in base $b$.
 
 ## Halton points
 
@@ -108,10 +100,6 @@ The constant grows like $\prod_j b_j$, and the $d$-th prime is about $d \log d$.
 
 ::: figure fig:qmcd-halton-projections {fig=c13-qmcd-halton-projections width=0.85}
 The first 256 Halton points projected on two coordinates. Left: the bases 2 and 3. Right: the bases 47 and 53, the 15th and 16th primes, where the points lie on a few lines.
-:::
-
-::: pitfall pit:qmcd-halton-high-bases (Halton points in high dimension)
-In high dimension the first points of a Halton sequence lie on lines in many two-dimensional projections. If the integrand depends mostly on two such coordinates, a run with a few thousand points can be worse than Monte Carlo. Skip the first points, permute the digits, or use the nets and lattices of the next sections.
 :::
 
 ::: check chk:qmcd-halton

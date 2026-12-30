@@ -54,7 +54,7 @@ Take the rule of @exr:qmcd-fibonacci-13 and $f(x) = 1 + \cos(2 \pi (5 x_1 + x_2)
 Let $P$ be a rank-1 lattice and $\Delta \in [0, 1)^d$.
 
 1. Show that $P + \Delta$ is a coset of the group $P$ in the torus $[0, 1)^d$.
-2. Under the assumption of @prop:qmcd-lattice-error, show that the error of the shifted rule is $\sum_{h \in L^\perp \setminus 0} \hat{f}(h) e^{2 \pi i h \cdot \Delta}$.
+2. Under the assumption of @prop:qmcd-lattice-error, show that the error of the shifted rule is $\sum_{h \in L^\perp \setminus \{0\}} \hat{f}(h) e^{2 \pi i h \cdot \Delta}$.
 3. Show that a shift can change the star discrepancy: compare $\{0, \frac{1}{2}\}$ with its shift by $\frac{1}{4}$.
 :::
 
@@ -67,7 +67,7 @@ Let $d = 1$ and $b \ge 2$. Write $n = \sum_k a_k b^k$ in base $b$, and let $s_b(
 :::
 
 ::: exercise exr:qmcd-roth-two {level=3}
-Let $n = 2$. Find $m$, the numbers $E_r$ and the bound (1) in the proof of @thm:qmcd-roth. Compute $D_2$ of the set $\{(\frac{1}{4}, \frac{3}{4}), (\frac{3}{4}, \frac{1}{4})\}$ by Warnock's formula, and compare both numbers with $c \sqrt{\ln 2}/2$.
+Let $n = 2$. Find $m$, the numbers $E_r$ and the bound (1) in the proof of @thm:qmcd-roth. Compute $D_2$ of the set $\{(\frac{1}{4}, \frac{3}{4}), (\frac{3}{4}, \frac{1}{4})\}$ by Warnock's formula, and compare both numbers with $c \sqrt{\log 2}/2$.
 :::
 
 ::: exercise exr:qmcd-schmidt-sequence {level=3 source=schmidt1972b}

@@ -8,7 +8,7 @@ title: Solutions
 
 1. The grid has only $k$ distinct values of $x_1$, the centres $(2i - 1)/(2k)$, each $k$ times. The $k^2$ random points have $k^2$ distinct values of $x_1$ with probability 1.
 2. $\sigma_5^2 = 0.482828$, so $\sigma_5 = 0.6949$, and the root mean square error is $0.6949/\sqrt{2^{14}} = 0.6949/128 = 5.43 \cdot 10^{-3}$.
-3. The factor is $1.05 \cdot 10^{-2}/2.04 \cdot 10^{-5} = 515$, while $n$ grows by $2^{10} = 1024$. Since $\ln 515/\ln 1024 = 0.90$, the error behaves like $n^{-0.90}$ over this range.
+3. The factor is $1.05 \cdot 10^{-2}/2.04 \cdot 10^{-5} = 515$, while $n$ grows by $2^{10} = 1024$. Since $\log 515/\log 1024 = 0.90$, the error behaves like $n^{-0.90}$ over this range.
 :::
 
 ::: answer chk:qmcd-discrepancy
@@ -29,7 +29,7 @@ title: Solutions
 
 1. $5 = 12_3$, so $\varphi_3(5) = 2/3 + 1/9 = 7/9$. $12 = 1100_2$, with the digits $0, 0, 1, 1$ from the lowest, so $\varphi_2(12) = 1/8 + 1/16 = 3/16$.
 2. The proof needs the Chinese remainder theorem: the conditions on $i$ modulo $b_1^{k_1}, \dots, b_d^{k_d}$ must combine to one condition modulo the product. With the bases 2 and 4 they do not. The point $i$ has $\varphi_2(i) < 1/2$ exactly when $i$ is even, and then the first base-4 digit of $i$ is 0 or 2. So no point lies in the box $[0, \frac{1}{2}) \times [\frac{1}{4}, \frac{1}{2})$ of area $1/8$, and the sequence is not equidistributed.
-3. For $n = 2^k$ the points are $0, 2^{-k}, \dots, 1 - 2^{-k}$ in another order, and @prop:qmcd-one-dimension gives $n D^*_n = 1$. The program finds $n D^*_n > 1$ for all other $n \le 1024$.
+3. For $n = 2^k$ the points are $0, 2^{-k}, \dots, 1 - 2^{-k}$ in another order, and @prop:qmcd-one-dimension gives $n D^*_n = 1$.
 :::
 
 ::: answer chk:qmcd-lower
@@ -82,7 +82,7 @@ The first 16 points are $\varphi_2(0), \dots, \varphi_2(15)$. They are the numbe
 
 $$ Q_{16}(f) = \frac{1}{16} \sum_{i=0}^{15} e^{i/16} = \frac{1}{16} \, \frac{e - 1}{e^{1/16} - 1} = 1.665145 . $$
 
-So the error is $1.665145 - 1.718282 = -0.053137$, and the bound is too large by the factor $2.02$. The points are the left end points of the 16 cells. The left rectangle rule has the error of about $-(f(1) - f(0))/(2n) = -0.0537$, which is half of the bound.
+So the error is $1.665145 - 1.718282 = -0.053137$, and the bound is too large by the factor $2.02$.
 :::
 
 ::: solution exr:qmcd-fibonacci-13
@@ -94,7 +94,7 @@ With $\alpha = 1$, $\gamma_1 = \gamma_2 = 1$ and $\omega(x) = 12 \zeta(2) (x^2 -
 
 $$ e_{13}^2(z) = -1 + \frac{1}{13} \sum_{k=0}^{12} \big( 1 + \omega(k/13) \big) \big( 1 + \omega(\{8k/13\}) \big) . $$
 
-The program gives $e_{13}^2(z) = 0.475864$, and the error of the rule on $f^\star$ is the same number.
+The program gives $e_{13}^2(z) = 0.475864$.
 :::
 
 ::: solution exr:qmcd-lower-half
@@ -110,11 +110,11 @@ With the middle term $-\frac{1}{n} \sum_i (1 - y_i^2) = -1 + \frac{1}{n} \sum_i 
 
 $$ D_2^2 = \frac{1}{3} + \frac{1}{n} \sum_{i=1}^n \Big( y_i^2 - \frac{(2i - 1) y_i}{n} \Big) = \frac{1}{3} + \frac{1}{n} \sum_{i=1}^n \Big( y_i - \frac{2i - 1}{2n} \Big)^2 - \frac{1}{4 n^3} \sum_{i=1}^n (2i - 1)^2 . $$
 
-Since $\sum_{i=1}^n (2i - 1)^2 = n (4n^2 - 1)/3$, the last term is $-\frac{1}{3} + \frac{1}{12 n^2}$, which gives the formula. The sum of squares is $0$ exactly when $y_i = (2i - 1)/(2n)$ for all $i$. So the midpoints are the only best set, and $D_2 = 1/(\sqrt{12} \, n)$. For one point at $1/2$ the program gives $D_2 = 0.288675 = 1/\sqrt{12}$.
+Since $\sum_{i=1}^n (2i - 1)^2 = n (4n^2 - 1)/3$, the last term is $-\frac{1}{3} + \frac{1}{12 n^2}$, which gives the formula. The sum of squares is $0$ exactly when $y_i = (2i - 1)/(2n)$ for all $i$. So the midpoints are the only best set, and $D_2 = 1/(\sqrt{12} \, n)$.
 :::
 
 ::: solution exr:qmcd-hk-variation
-For $f = x_1 x_2$: $\partial_1 f(x_1; 1) = x_2 = 1$ on the face $x_2 = 1$, with the integral 1. In the same way the term of $u = \{2\}$ is 1. Last, $\partial_1 \partial_2 f = 1$, with the integral 1. So $V_{\mathrm{HK}}(f) = 3$. The worked example of @sec:qmcd-koksma uses this value.
+For $f = x_1 x_2$: $\partial_1 f(x_1; 1) = x_2 = 1$ on the face $x_2 = 1$, with the integral 1. In the same way the term of $u = \{2\}$ is 1. Last, $\partial_1 \partial_2 f = 1$, with the integral 1. So $V_{\mathrm{HK}}(f) = 3$.
 
 For $g$, take the $k$ squares with the lower left corners $(a_1, a_2) = (i/k, (k - 1 - i)/k)$, $i = 0, \dots, k - 1$. They lie along the line $x_1 + x_2 = 1$, with $a_1 + a_2 = 1 - \frac{1}{k}$. At the four corners, $x_1 + x_2$ takes the values $1 + \frac{1}{k}$, $1$, $1$ and $1 - \frac{1}{k}$. So $g$ takes the values $0, 1, 1, 1$, and the term of the square is $\lvert 0 - 1 - 1 + 1 \rvert = 1$. The sum over all $k^2$ squares is at least $k$. As $k$ is arbitrary, the variation of Vitali is infinite, and so is $V_{\mathrm{HK}}(g)$.
 :::
@@ -139,7 +139,7 @@ For a trigonometric polynomial with frequencies $h$ of product $\max(1, \lvert h
 
 ::: solution exr:qmcd-shift-structure
 1. The torus $[0, 1)^d$ is a group under addition modulo 1. Since $\{kz/n\} + \{k'z/n\} = \{(k + k')z/n\}$ modulo 1, and $(k + k')$ can be taken modulo $n$, $P$ is a subgroup with $n$ elements. $P + \Delta$ is the set $\{p + \Delta : p \in P\}$ modulo 1, a coset of $P$.
-2. The series $\sum_h \hat{f}(h) e^{2 \pi i h \cdot y}$ has period 1 in each coordinate and equals $f$ on $[0, 1]^d$. So $g(x) = f(\{x + \Delta\})$ equals $\sum_h \hat{f}(h) e^{2 \pi i h \cdot \Delta} e^{2 \pi i h \cdot x}$, with $\hat{g}(h) = \hat{f}(h) e^{2 \pi i h \cdot \Delta}$ and $\sum_h \lvert \hat{g}(h) \rvert < \infty$. Also $\pi(g) = \hat{g}(0) = \hat{f}(0) = \pi(f)$. @prop:qmcd-lattice-error, applied to $g$, gives the error $\sum_{h \in L^\perp \setminus 0} \hat{f}(h) e^{2 \pi i h \cdot \Delta}$.
+2. The series $\sum_h \hat{f}(h) e^{2 \pi i h \cdot y}$ has period 1 in each coordinate and equals $f$ on $[0, 1]^d$. So $g(x) = f(\{x + \Delta\})$ equals $\sum_h \hat{f}(h) e^{2 \pi i h \cdot \Delta} e^{2 \pi i h \cdot x}$, with $\hat{g}(h) = \hat{f}(h) e^{2 \pi i h \cdot \Delta}$ and $\sum_h \lvert \hat{g}(h) \rvert < \infty$. Also $\pi(g) = \hat{g}(0) = \hat{f}(0) = \pi(f)$. @prop:qmcd-lattice-error, applied to $g$, gives the error $\sum_{h \in L^\perp \setminus \{0\}} \hat{f}(h) e^{2 \pi i h \cdot \Delta}$.
 3. By @prop:qmcd-one-dimension the set $\{0, \frac{1}{2}\}$ has $D^*_2 = \frac{1}{4} + \max(\frac{1}{4}, \frac{1}{4}) = \frac{1}{2}$. Its shift $\{\frac{1}{4}, \frac{3}{4}\}$ is the midpoint set, with $D^*_2 = \frac{1}{4}$.
 :::
 
@@ -148,7 +148,7 @@ The program gives
 
 $$ z = (1, 374, 428, 453, 240, 251, 311, 183, 149, 42, 487, 206, 357, 393, 286, 467, 76, 69, 347, 158) . $$
 
-It gives $e_n^2(z) = 3.9959 \cdot 10^{-3}$, so $e_n(z) = 6.3213 \cdot 10^{-2}$. At $\lambda = 1$ the bound of @thm:qmcd-cbc is $(\prod_{j \le 20} (1 + 2 \zeta(2)/j^2) - 1)/1020 = 2.0884 \cdot 10^{-2}$, so $e_n \le 0.14451$. On the grid $\lambda = 0.501, \dots, 1$ the bound is smallest at $\lambda = 1$. All 100 random vectors with $z_1 = 1$, drawn with the seed (2026, 20), have a larger $e_n$. The bound is about five times $e_n^2$: it is a bound for the mean over the choices of $z_s$, and the construction takes the best choice.
+It gives $e_n^2(z) = 3.9959 \cdot 10^{-3}$, so $e_n(z) = 6.3213 \cdot 10^{-2}$. At $\lambda = 1$ the bound of @thm:qmcd-cbc is $(\prod_{j \le 20} (1 + 2 \zeta(2)/j^2) - 1)/1020 = 2.0884 \cdot 10^{-2}$, so $e_n \le 0.14451$. All 100 random vectors with $z_1 = 1$, drawn with the seed (2026, 20), have a larger $e_n$. The bound is about five times $e_n^2$: it is a bound for the mean over the choices of $z_s$, and the construction takes the best choice.
 :::
 
 ::: solution exr:qmcd-halton-one-dim
@@ -156,7 +156,7 @@ Let $n = \sum_{k=0}^K a_k b^k$. Cut the indices $0, \dots, n - 1$ into consecuti
 
 Let $N = b^k$, let $B$ be a $(0, k, 1)$-net and $a \in [0, 1]$. Write $Na = q + \theta$ with $q$ an integer and $0 \le \theta < 1$. The intervals $[c/N, (c + 1)/N)$ with $c < q$ lie in $[0, a)$ and hold $q$ points. The interval with $c = q$ holds one more point, which may or may not lie in $[0, a)$; if $\theta = 0$, it lies outside $[0, a)$. So $A_B([0, a)) - Na$ is $-\theta$ or $1 - \theta$ when $\theta > 0$, and $0$ when $\theta = 0$. Its absolute value is at most 1.
 
-Sum over the blocks: $\lvert A([0, a)) - na \rvert \le \sum_B \lvert A_B([0, a)) - \lvert B \rvert a \rvert \le s_b(n)$. So $n D^*_n \le s_b(n)$. For $n = b^k$ the points are $0, b^{-k}, \dots, 1 - b^{-k}$ in another order, and @exr:qmcd-equal-spacing with $c = 0$ gives $n D^*_n = 1 = s_b(n)$. Since $s_b(n) \le (b - 1)(\log n/\log b + 1)$, this is sharper than @prop:qmcd-van-der-corput. The program checks the bound for all $n \le 1024$ in base 2, $n \le 729$ in base 3 and $n \le 625$ in base 5.
+Sum over the blocks: $\lvert A([0, a)) - na \rvert \le \sum_B \lvert A_B([0, a)) - \lvert B \rvert a \rvert \le s_b(n)$. So $n D^*_n \le s_b(n)$. For $n = b^k$ the points are $0, b^{-k}, \dots, 1 - b^{-k}$ in another order, and @exr:qmcd-equal-spacing with $c = 0$ gives $n D^*_n = 1 = s_b(n)$. Since $s_b(n) \le (b - 1)(\log n/\log b + 1)$, this is sharper than @prop:qmcd-van-der-corput.
 :::
 
 ::: solution exr:qmcd-roth-two
@@ -164,11 +164,11 @@ $2^2 = 4 \le 2n = 4 < 8$, so $m = 3$. The four shapes $r = 0, 1, 2, 3$ have rect
 
 $$ D_2 \ge \frac{2^{-9/2} \sqrt{24}}{16} = 0.01353 . $$
 
-The theorem itself gives $\sqrt{4}/(64 \sqrt{2} \cdot 2) = 0.01105$, and $c \sqrt{\ln 2}/2 = 0.00552$. For Warnock's formula: each point has $\frac{1 - x_1^2}{2} \cdot \frac{1 - x_2^2}{2} = \frac{15}{32} \cdot \frac{7}{32} = \frac{105}{1024}$. The terms $i = k$ of the double sum are $\frac{3}{4} \cdot \frac{1}{4} = \frac{3}{16}$, and the two terms $i \ne k$ are $\frac{1}{4} \cdot \frac{1}{4} = \frac{1}{16}$. So
+The theorem itself gives $\sqrt{4}/(64 \sqrt{2} \cdot 2) = 0.01105$, and $c \sqrt{\log 2}/2 = 0.00552$. For Warnock's formula: each point has $\frac{1 - x_1^2}{2} \cdot \frac{1 - x_2^2}{2} = \frac{15}{32} \cdot \frac{7}{32} = \frac{105}{1024}$. The terms $i = k$ of the double sum are $\frac{3}{4} \cdot \frac{1}{4} = \frac{3}{16}$, and the two terms $i \ne k$ are $\frac{1}{4} \cdot \frac{1}{4} = \frac{1}{16}$. So
 
 $$ D_2^2 = \frac{1}{9} - \frac{210}{1024} + \frac{1}{4} \cdot \frac{8}{16} = 0.031033 , \qquad D_2 = 0.17616 . $$
 
-The bound (1) is 13 times too small. The program searched all pairs of points on the grid $((i + \frac{1}{2})/40, (j + \frac{1}{2})/40)$. The smallest $D_2$ there is $0.14691$, at the points $(14.5, 14.5)/40$ and $(32.5, 33.5)/40$. So for $n = 2$ the inequality $D_2 \ge c' \sqrt{\ln n}/n$ can hold only with $c' \le 2 \cdot 0.14691/\sqrt{\ln 2} = 0.353$, against $c = 0.013$ in the theorem.
+The bound (1) is 13 times too small.
 :::
 
 ::: solution exr:qmcd-schmidt-sequence

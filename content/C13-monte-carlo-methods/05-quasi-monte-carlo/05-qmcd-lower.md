@@ -2,7 +2,7 @@
 title: Lower bounds
 ---
 
-Halton points reach $D^*_n = O((\log n)^d/n)$. Can a cleverer set reach $O(1/n)$, as the midpoints do in one dimension? Roth proved in 1954 that it cannot [@roth1954]. In two dimensions every set of $n$ points has $D_2 \ge c \sqrt{\log n}/n$, and so $D^*_n \ge D_2$ has the same lower bound. The proof uses Haar functions on small rectangles, and it is short enough to give in full.
+Halton points reach $D^*_n = O((\log n)^d/n)$. Can a cleverer set reach $O(1/n)$, as the midpoints do in one dimension? Roth proved in 1954 that it cannot [@roth1954]. In two dimensions every set of $n$ points has $D_2 \ge c \sqrt{\log n}/n$, and so $D^*_n \ge D_2$ has the same lower bound.
 
 ## Haar functions on dyadic rectangles
 
@@ -37,7 +37,7 @@ For 3, $\int_R \alpha(a_1) s_I(a_1) s_J(a_2) \, da = \int_I \alpha s_I \cdot \in
 ::: theorem thm:qmcd-roth (Roth's lower bound) {lean="none: not in Mathlib"}
 Let $n \ge 1$, and let $P$ be a list of $n$ points in $[0, 1)^2$. Let $m$ be the integer with $2^{m-1} \le 2n < 2^m$. Then
 
-$$ D_2 \ge \frac{\sqrt{m + 1}}{64 \sqrt{2} \, n} \ge c \, \frac{\sqrt{\ln n}}{n} , \qquad c = \frac{1}{64 \sqrt{2 \ln 2}} \approx 0.013271 . $$
+$$ D_2 \ge \frac{\sqrt{m + 1}}{64 \sqrt{2} \, n} \ge c \, \frac{\sqrt{\log n}}{n} , \qquad c = \frac{1}{64 \sqrt{2 \log 2}} \approx 0.013271 . $$
 :::
 
 ::: proof
@@ -57,7 +57,7 @@ $$ D_2 \ge \frac{E \, 2^{-2m}/16}{E^{1/2} 2^{-m/2}} = \frac{2^{-3m/2} E^{1/2}}{1
 
 $$ D_2 \ge \frac{2^{-3m/2} \, 2^{(m-1)/2} \sqrt{m + 1}}{16} = \frac{2^{-m} \sqrt{m + 1}}{16 \sqrt{2}} . $$
 
-Since $2^m \le 4n$, $2^{-m} \ge 1/(4n)$, and this gives the first inequality. For the second, $2^m > 2n$ gives $m + 1 > \log_2 (4n) \ge \log_2 n = \ln n/\ln 2$.
+Since $2^m \le 4n$, $2^{-m} \ge 1/(4n)$, and this gives the first inequality. For the second, $2^m > 2n$ gives $m + 1 > \log_2 (4n) \ge \log_2 n = \log n/\log 2$.
 :::
 
 @fig:qmcd-haar shows Step 1 for five points. With $n = 5$ we get $m = 4$. In the family $r = 2$ the 16 rectangles are squares of side $1/4$, and 11 of them are empty. The program finds $E_r = 11$ for each of the five shapes, so (1) gives $D_2 \ge 2^{-6} \sqrt{55}/16 = 0.00724$. The true value is $D_2 = 0.08114$, by Warnock's formula.
@@ -66,25 +66,13 @@ Since $2^m \le 4n$, $2^{-m} \ge 1/(4n)$, and this gives the first inequality. Fo
 Left: five points and the 16 dyadic squares of side $1/4$, the family $r = 2$ with $m = 4$. The 11 empty squares are shaded. Right: the Haar function $h_R$ of one empty square, with the sign $+1$ or $-1$ on each quarter.
 :::
 
-The constant is far from the truth. For the first $n$ Halton points in the bases 2 and 3, the program gives $n D_2 = 1.0920$ at $n = 16$, $1.3584$ at $n = 256$ and $1.7472$ at $n = 4096$, while $c \sqrt{\ln n} = 0.0221$, $0.0312$ and $0.0383$. What the theorem gives is the order: $n D_2$ must grow without bound, at least like $\sqrt{\log n}$. In one dimension it does not grow, since the midpoints have $n D^*_n = 1/2$.
+The constant is far from the truth: for the first 4096 Halton points in the bases 2 and 3 the program gives $n D_2 = 1.7472$, while $c \sqrt{\log n} = 0.0383$. What the theorem gives is the order: $n D_2$ must grow without bound, at least like $\sqrt{\log n}$. In one dimension it does not grow, since the midpoints have $n D^*_n = 1/2$.
 
 ## What is known in higher dimensions
 
-Roth proved the bound in every dimension, with the same method and Haar functions on boxes in $d$ coordinates. The number of shapes of area $2^{-m}$ is then of order $m^{d-1}$, and the result is the following.
-
-Roth's theorem in $d$ dimensions says: for each $d \ge 2$ there is a $c_d > 0$ such that every list of $n \ge 2$ points in $[0, 1)^d$ has $n D_2 \ge c_d (\log n)^{(d-1)/2}$ [@roth1954] [@bilyk2008, Theorem 2.2].
-
-For the star discrepancy in two dimensions the truth is larger by a power of $\log n$.
-
-Schmidt's theorem of 1972 says: there is a $c > 0$ such that every list of $n \ge 2$ points in $[0, 1)^2$ has $n D^*_n \ge c \log n$ [@schmidt1972b]; see [@bilyk2008, Section 2] for this statement.
-
-This is sharp. The net bound of @sec:qmcd-nets gives $n D^*_n \le \log_2 n + 1$ for the Hammersley points $(\varphi_2(i), i/2^m)$ with $n = 2^m$. For $d \ge 3$ there is a gap. The classical constructions, such as the nets of @sec:qmcd-nets, have $n D^*_n = O((\log n)^{d-1})$, and Roth's bound gives only $(\log n)^{(d-1)/2}$. Bilyk, Lacey and Vagharshakyan proved a gain over Roth: for each $d \ge 3$ there is $\eta(d) > 0$ with $n D^*_n \ge c_d (\log n)^{(d-1)/2 + \eta(d)}$ [@bilyk2008, Theorem 2.4]. They state the conjecture that $n D^*_n \ge c_d (\log n)^{d/2}$ for all sets [@bilyk2008, Conjecture 2.3].
+Roth proved the bound in every dimension with the same method, with Haar functions on boxes in $d$ coordinates, whose shapes of area $2^{-m}$ number of order $m^{d-1}$. For each $d \ge 2$ there is a $c_d > 0$ such that every list of $n \ge 2$ points in $[0, 1)^d$ has $n D_2 \ge c_d (\log n)^{(d-1)/2}$ [@roth1954] [@bilyk2008, Theorem 2.2]. For the star discrepancy in two dimensions the truth is larger. Schmidt proved in 1972 that there is a $c > 0$ such that every list of $n \ge 2$ points in $[0, 1)^2$ has $n D^*_n \ge c \log n$ [@schmidt1972b] [@bilyk2008, Section 2]. This is sharp. The net bound of @sec:qmcd-nets gives $n D^*_n \le \log_2 n + 1$ for the Hammersley points $(\varphi_2(i), i/2^m)$ with $n = 2^m$. For $d \ge 3$ there is a gap. The classical constructions, such as the nets of @sec:qmcd-nets, have $n D^*_n = O((\log n)^{d-1})$, and Roth's bound gives only $(\log n)^{(d-1)/2}$. Bilyk, Lacey and Vagharshakyan proved a gain over Roth: for each $d \ge 3$ there is $\eta(d) > 0$ with $n D^*_n \ge c_d (\log n)^{(d-1)/2 + \eta(d)}$ [@bilyk2008, Theorem 2.4]. They state the conjecture that $n D^*_n \ge c_d (\log n)^{d/2}$ for all sets [@bilyk2008, Conjecture 2.3].
 
 The order of $D^*_n$ for $d \ge 3$ is open on 2026-12-30. A preprint of N. Wengiel (November 2026) claims that $n D^*_n \ge c (\log n)^{3/2}$ in $d = 3$, and that some sets have $n D^*_n = O_d((\log n)^{d - 1 - 1/16})$ [@wengiel2026]; it was not refereed on 2026-12-30. The second claim would show that the classical order $(\log n)^{d-1}$ is not optimal. Even if both claims hold, the order stays open in $d = 3$, since the exponents $3/2$ and $2 - 1/16$ differ.
-
-::: pitfall pit:qmcd-roth-star (A lower bound for $D_2$ is not the order of $D^*_n$)
-Roth's theorem bounds $D_2$, and $D^*_n \ge D_2$ transfers the bound to $D^*_n$. But the order of $D^*_n$ can be larger: in $d = 2$ it is $(\log n)/n$, not $\sqrt{\log n}/n$. Do not read the exponent $(d - 1)/2$ as the true order of the star discrepancy.
-:::
 
 ::: check chk:qmcd-lower
 

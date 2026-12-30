@@ -32,7 +32,7 @@ Take $b = 2$, $m = 4$ and the points $x_i = (\varphi_2(i), i/16)$ for $i = 0, \d
 
 $$ \begin{aligned} & (0, 0), (8, 1), (4, 2), (12, 3), (2, 4), (10, 5), (6, 6), (14, 7), \\ & (1, 8), (9, 9), (5, 10), (13, 11), (3, 12), (11, 13), (7, 14), (15, 15) . \end{aligned} $$
 
-This is the digital net with $C_1$ the identity and $C_2$ the matrix with ones on the antidiagonal [@dick2013, Example 2.15]. Take an elementary interval of shape $2^{-k} \times 2^{k-4}$. The condition on $x_{i2} = i/16$ fixes the top $4 - k$ binary digits of $i$. The condition on $x_{i1} = \varphi_2(i)$ fixes the bottom $k$ digits, because the first $k$ binary digits of $\varphi_2(i)$ are the lowest $k$ digits of $i$ in reverse order. So exactly one $i$ satisfies both, and the points form a $(0, 4, 2)$-net. @fig:qmcd-nets shows the net with the boxes of two of the five shapes. The program confirms that $t = 0$ is the smallest $t$, and it finds $16 D^*_{16} = 2.75$.
+Take an elementary interval of shape $2^{-k} \times 2^{k-4}$. The condition on $x_{i2} = i/16$ fixes the top $4 - k$ binary digits of $i$. The condition on $x_{i1} = \varphi_2(i)$ fixes the bottom $k$ digits, because the first $k$ binary digits of $\varphi_2(i)$ are the lowest $k$ digits of $i$ in reverse order. So exactly one $i$ satisfies both, and the points form a $(0, 4, 2)$-net. @fig:qmcd-nets shows the net with the boxes of two of the five shapes. The program finds $16 D^*_{16} = 2.75$.
 
 ::: figure fig:qmcd-nets {fig=c13-qmcd-nets width=0.9}
 The $(0, 4, 2)$-net $(\varphi_2(i), i/16)$ in base 2. Left: the 16 elementary intervals of shape $\frac{1}{4} \times \frac{1}{4}$. Right: the 16 intervals of shape $\frac{1}{8} \times \frac{1}{2}$. Each interval holds exactly one point.
@@ -100,27 +100,15 @@ The choice of the $m_k$ matters for the quality of the two-dimensional projectio
 | 3 | 2 | 1 | 1, 3 |
 | 4 | 3 | 1 | 1, 3, 1 |
 | 5 | 3 | 2 | 1, 1, 1 |
-| 6 | 4 | 1 | 1, 1, 3, 3 |
-| 7 | 4 | 4 | 1, 3, 5, 13 |
-| 8 | 5 | 2 | 1, 1, 5, 5, 17 |
 
 For coordinate 2 the polynomial is $x + 1$, and the recurrence $m_k = 2 m_{k-1} \oplus m_{k-1}$ gives $1, 3, 5, 15, 17, 51, 85, 255$. For coordinate 3 the polynomial is $x^2 + x + 1$, and $m_3 = 2 \cdot 3 \oplus 4 \cdot 1 \oplus 1 = 6 \oplus 4 \oplus 1 = 3$. The first eight points in three dimensions are
 
 $$ \begin{aligned} & (0, 0, 0), (\tfrac{1}{2}, \tfrac{1}{2}, \tfrac{1}{2}), (\tfrac{1}{4}, \tfrac{3}{4}, \tfrac{3}{4}), (\tfrac{3}{4}, \tfrac{1}{4}, \tfrac{1}{4}), \\ & (\tfrac{1}{8}, \tfrac{5}{8}, \tfrac{3}{8}), (\tfrac{5}{8}, \tfrac{1}{8}, \tfrac{7}{8}), (\tfrac{3}{8}, \tfrac{3}{8}, \tfrac{5}{8}), (\tfrac{7}{8}, \tfrac{7}{8}, \tfrac{1}{8}) . \end{aligned} $$
 
-A Sobol' sequence built from primitive polynomials of the degrees $e_j$ is a $(t, d)$-sequence with $t = \sum_j (e_j - 1)$, for every choice of the $m_k$ [@dick2013, Example 2.18]. The table of Joe and Kuo puts the van der Corput sequence in front as coordinate 1. The degrees of the coordinates 2 to 5 are 1, 2, 3 and 3. The program finds the smallest $t$ of the first $2^m$ points directly, with the test of every elementary interval:
-
-| $d$ | $\sum_{j=2}^d (e_j - 1)$ | $m = 4$ | $m = 6$ | $m = 8$ | $m = 10$ |
-| --- | --- | --- | --- | --- | --- |
-| 2 | 0 | 0 | 0 | 0 | 0 |
-| 3 | 1 | 1 | 1 | 1 | 1 |
-| 4 | 3 | 2 | 2 | 3 | 2 |
-| 5 | 5 | 2 | 3 | 3 | 3 |
-
-Each measured $t$ is at most the sum in the second column, and some are smaller. For the first 256 points in $d = 2$ the program finds $256 D^*_{256} = 3.734$, against the bound $9$ of @prop:qmcd-net-bound.
+A Sobol' sequence built from primitive polynomials of the degrees $e_j$ is a $(t, d)$-sequence with $t = \sum_j (e_j - 1)$, for every choice of the $m_k$ [@dick2013, Example 2.18]. The table of Joe and Kuo puts the van der Corput sequence in front as coordinate 1, and the degrees of the coordinates 2 to 5 are 1, 2, 3 and 3, so the first five coordinates have $t \le 5$; the program finds the smaller $t = 2$ or $3$ for their first $2^m$ points, $m = 4, 6, 8, 10$. For the first 256 points in $d = 2$ it finds $256 D^*_{256} = 3.734$, against the bound $9$ of @prop:qmcd-net-bound.
 
 ::: pitfall pit:qmcd-sobol-n (Use $n = 2^m$ Sobol' points)
-The net property holds for blocks of $2^m$ points. A run with $n = 1000$ points has no such structure in its last 488 points, and its error is often visibly worse than at $n = 1024$. Use powers of 2, and do not drop the first point $x_0 = 0$; the first $2^m$ points form the net.
+The net property holds for blocks of $2^m$ points. The first 1000 points are not a net: only the first 512 are, and the other 488 split into smaller nets of 256, 128, 64, 32 and 8 points. The error at $n = 1000$ is often visibly worse than at $n = 1024$. Use powers of 2, and do not drop the first point $x_0 = 0$.
 :::
 
 ::: check chk:qmcd-nets

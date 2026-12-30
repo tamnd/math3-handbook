@@ -7,5 +7,6 @@ volume: 22
 year: 2013
 pages: 133-288
 doi: 10.1017/S0962492913000044
-open: false
-note: A survey of quasi-Monte Carlo methods for high dimensions, with weighted function spaces, lattice rules and the component-by-component construction, digital nets, randomization and applications. The data are those of Crossref.
+url: https://web.maths.unsw.edu.au/~josefdick/preprints/DKS2013_Acta_Num_Version.pdf
+open: true
+note: A survey of quasi-Monte Carlo methods for high dimensions, with weighted function spaces, lattice rules and the component-by-component construction, digital nets, randomization and applications. The data are those of Crossref. The url is the authors' copy of the published version, with the page numbers of the journal; the section, theorem and equation numbers cited in Chapter 5 of C13 are those of this copy.

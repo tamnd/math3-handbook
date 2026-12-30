@@ -4,7 +4,7 @@ title: Discrepancy
 
 To compare point sets we need one number that says how evenly a set spreads. The idea is to count. A box at the corner $0$ with the volume $0.3$ should hold about $30\%$ of the points, and the discrepancy measures how far the counts are from the volumes.
 
-Throughout the chapter $P = (x_0, \dots, x_{n-1})$ is a list of $n$ points in $[0, 1)^d$, and a point may occur more than once. The rule is $Q_n(f) = \frac{1}{n} \sum_{i < n} f(x_i)$, and the integral is $\theta = \pi(f) = \int_{[0,1]^d} f(x) \, dx$ with $\pi$ the uniform law. For $a \in [0, 1]^d$ we write $[0, a) = \prod_j [0, a_j)$, $\lvert a \rvert_\times = a_1 a_2 \cdots a_d$ for its volume, and $A([0, a))$ for the number of indices $i$ with $x_i \in [0, a)$.
+Throughout the chapter $P = (x_0, \dots, x_{n-1})$ is a list of $n$ points in $[0, 1)^d$, and a point may occur more than once. The rule is $Q_n(f) = \frac{1}{n} \sum_{i < n} f(x_i)$, and the integral is $\theta = \pi(f) = \int_{[0,1]^d} f(x) \, dx$ with $\pi$ the uniform law. For $a \in [0, 1]^d$ we write $[0, a) = \prod_j [0, a_j)$, $\lvert a \rvert_\times = a_1 a_2 \cdots a_d$ for its volume, and $A([0, a))$ for the number of indices $i$ with $x_i \in [0, a)$. Here $\log$ is the natural logarithm.
 
 ## Counting points in boxes
 
@@ -28,11 +28,11 @@ The **star discrepancy** of $P$ is $D^*_n = \sup_{a \in [0, 1]^d} \lvert \delta(
 The **L² discrepancy** of $P$ is $D_2 = \big( \int_{[0, 1]^d} \delta(a)^2 \, da \big)^{1/2}$.
 :::
 
-Since $\lvert \delta \rvert \le D^*_n$ everywhere, $D_2 \le D^*_n$. The word "star" says that the boxes have one corner at $0$. Other volumes use the word discrepancy for colourings of sets, which is a different notion.
+Since $\lvert \delta \rvert \le D^*_n$ everywhere, $D_2 \le D^*_n$. The word "star" says that the boxes have one corner at $0$.
 
 ## One dimension
 
-In $d = 1$ the boxes are the intervals $[0, a)$, and the star discrepancy has a closed form. Take the $n$ midpoints $(2i - 1)/(2n)$. An interval $[0, a)$ with $a$ slightly above a midpoint holds one point more than $na$ by about $1/2$, so $D^*_n = 1/(2n)$. The next result says that every other set does worse, by its largest distance from the midpoints.
+In $d = 1$ the boxes are the intervals $[0, a)$, and the star discrepancy has a closed form. Take the $n$ midpoints $(2i - 1)/(2n)$. An interval $[0, a)$ with $a$ slightly above a midpoint holds about $na + 1/2$ points, so $D^*_n = 1/(2n)$. The next result says that every other set does worse, by its largest distance from the midpoints.
 
 ::: proposition prop:qmcd-one-dimension (Star discrepancy in one dimension) {lean="none: not in Mathlib"}
 Let $d = 1$, and let $x_{(1)} \le x_{(2)} \le \dots \le x_{(n)}$ be the points in increasing order. Then
@@ -52,7 +52,7 @@ So $D^*_n \ge 1/(2n)$ for every set in one dimension, with equality only for the
 
 ## Discrepancy and convergence
 
-We now ask what $D^*_n \to 0$ means for an infinite sequence $x_0, x_1, \dots$, where $D^*_n$ belongs to its first $n$ points. A sequence in $[0, 1)^d$ is called equidistributed when, for each $a \in [0, 1]^d$, the fraction of its first $n$ points in $[0, a)$ tends to $a_1 \cdots a_d$. The next result says that this holds exactly when $D^*_n \to 0$, and exactly when the rule converges for every continuous integrand.
+We now ask what $D^*_n \to 0$ means for an infinite sequence $x_0, x_1, \dots$, where $D^*_n$ belongs to its first $n$ points. A sequence in $[0, 1)^d$ is called equidistributed when, for each $a \in [0, 1]^d$, the fraction of its first $n$ points in $[0, a)$ tends to $a_1 \cdots a_d$.
 
 ::: proposition prop:qmcd-convergence (Discrepancy and convergence of the rule) {lean="none: not in Mathlib"}
 For a sequence $x_0, x_1, \dots$ in $[0, 1)^d$, with $Q_n$ and $D^*_n$ formed from its first $n$ points, these three statements are equivalent:
@@ -69,7 +69,7 @@ $$ \lvert Q_n(f) - \pi(f) \rvert \le 2\varepsilon + \sum_k \lvert f(k/m) \rvert 
 
 So $\limsup_n \lvert Q_n(f) - \pi(f) \rvert \le 2\varepsilon$ for each $\varepsilon > 0$.
 
-2 implies 3. Fix $a$ with all $a_j > 0$; if some $a_j = 0$, then $\delta_n(a) = 0$. For $\eta > 0$ let $g^+_j$ be $1$ on $[0, a_j]$, $0$ on $[a_j + \eta, 1]$ and linear between, and let $g^-_j$ be $1$ on $[0, a_j - \eta]$, $0$ on $[a_j, 1]$ and linear between. The products $g^\pm(x) = \prod_j g^\pm_j(x_j)$ are continuous, and $g^- \le \mathbb{1}_{[0, a)} \le g^+$. The one-variable integrals of $g^+_j$ and $g^-_j$ lie in $[0, 1]$ and differ by at most $2\eta$. For numbers $u_j, w_j$ in $[0, 1]$ we have $\lvert \prod u_j - \prod w_j \rvert \le \sum_j \lvert u_j - w_j \rvert$, so $\pi(g^+) - \pi(g^-) \le 2d\eta$. From $Q_n(g^-) \le Q_n(\mathbb{1}_{[0, a)}) \le Q_n(g^+)$ and statement 2, the limits superior and inferior of $A_n([0, a))/n$ lie within $2d\eta$ of $a_1 \cdots a_d$.
+2 implies 3. Fix $a$ with all $a_j > 0$; if some $a_j = 0$, then $\delta_n(a) = 0$. For $0 < \eta < \min_j a_j$ let $g^+_j$ be $1$ on $[0, a_j]$, $0$ on $[a_j + \eta, 1]$ and linear between, and let $g^-_j$ be $1$ on $[0, a_j - \eta]$, $0$ on $[a_j, 1]$ and linear between. The products $g^\pm(x) = \prod_j g^\pm_j(x_j)$ are continuous, and $g^- \le \mathbb{1}_{[0, a)} \le g^+$. The one-variable integrals of $g^+_j$ and $g^-_j$ lie in $[0, 1]$ and differ by at most $2\eta$. For numbers $u_j, w_j$ in $[0, 1]$ we have $\lvert \prod u_j - \prod w_j \rvert \le \sum_j \lvert u_j - w_j \rvert$, so $\pi(g^+) - \pi(g^-) \le 2d\eta$. From $Q_n(g^-) \le Q_n(\mathbb{1}_{[0, a)}) \le Q_n(g^+)$ and statement 2, the limits superior and inferior of $A_n([0, a))/n$ lie within $2d\eta$ of $a_1 \cdots a_d$.
 
 3 implies 1. Fix $m$. For $a \in [0, 1]^d$ let $a^-$ and $a^+$ have the coordinates $\lfloor m a_j \rfloor/m$ and $\lceil m a_j \rceil/m$. Then $[0, a^-) \subseteq [0, a) \subseteq [0, a^+)$, and the volumes of $[0, a^+)$ and $[0, a^-)$ differ by at most $d/m$ by the same product inequality. So $\delta_n(a) \le \delta_n(a^+) + d/m$ and $\delta_n(a) \ge \delta_n(a^-) - d/m$, and
 
@@ -82,7 +82,7 @@ Weyl proved in 1916 that the sequence $\{k\alpha\}$, $k = 0, 1, \dots$, of fract
 
 ## A formula for the L² discrepancy
 
-The star discrepancy is a supremum over a continuum of boxes. The supremum is attained, or approached, at corners whose coordinates are coordinates of points or $1$, because $A([0, a))$ changes only there. So a direct computation looks at about $n^d$ corners and counts $n$ points at each, about $n^{d+1}$ steps. The $L^2$ discrepancy is an integral, and Warnock's formula computes it with $d n^2$ operations.
+The supremum in $D^*_n$ is attained or approached at corners whose coordinates are coordinates of points or $1$, since $A([0, a))$ changes only there. So a direct computation checks about $n^d$ corners with $n$ points each. Warnock's formula computes $D_2$ with $d n^2$ operations.
 
 ::: proposition prop:qmcd-l2-formula (Warnock's formula) {lean="none: not in Mathlib"}
 For points $x_i = (x_{i1}, \dots, x_{id})$,
