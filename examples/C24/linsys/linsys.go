@@ -4,7 +4,9 @@
 // It forms the controllability matrix [B, AB, ..., A^{n-1} B], its rank and
 // its determinant, the matrix exponential, the controllability Gramian W_T by
 // Simpson's rule, the least energy of a move, and the least eigenvalue of a
-// symmetric matrix by Jacobi rotations.
+// symmetric matrix by Jacobi rotations. The file exact.go has the exact part
+// with rational numbers: the rank, the decomposition into a controllable part
+// and the rest, and the controller form.
 package linsys
 
 import "math"
