@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.9pt" height="158.01pt" viewBox="0 0 299.9 158.01">
-<!-- figure c23-popu-harvest from figs/C23/c23-popu-harvest.py, function harvest; no label -->
-<metadata id="m3-figure">{"name": "c23-popu-harvest", "source": "figs/C23/c23-popu-harvest.py", "function": "harvest", "labels": [], "sha256": "07901036c77761b87ff24867961f0d1af0df2fb97142ea906d15fe3200b0e680", "alt": "A parabola over x from 0 to 1000 with its top at the point (500, 100). A horizontal line at height 100 touches the top, and a second horizontal line at height 105 lies wholly above the parabola. A straight line through the origin with slope 0.2 meets the parabola at its top."}</metadata>
+<!-- figure c23-popu-harvest from figs/C23/c23-popu-harvest.py, function harvest; fig:popu-harvest -->
+<metadata id="m3-figure">{"name": "c23-popu-harvest", "source": "figs/C23/c23-popu-harvest.py", "function": "harvest", "labels": ["fig:popu-harvest"], "sha256": "07901036c77761b87ff24867961f0d1af0df2fb97142ea906d15fe3200b0e680", "alt": "A parabola over x from 0 to 1000 with its top at the point (500, 100). A horizontal line at height 100 touches the top, and a second horizontal line at height 105 lies wholly above the parabola. A straight line through the origin with slope 0.2 meets the parabola at its top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
