@@ -41,7 +41,6 @@ func RootPowerSums(c []int64, K int) []*big.Int {
 // where A is the companion matrix. If mod is not nil, the work is done
 // modulo mod; otherwise the result is exact.
 func Perrin(n int64, mod *big.Int) *big.Int {
-	// region perrin
 	A := [3][3]*big.Int{}
 	R := [3][3]*big.Int{}
 	for i := range 3 {
@@ -54,6 +53,7 @@ func Perrin(n int64, mod *big.Int) *big.Int {
 	A[0][2].SetInt64(1)
 	A[1][0].SetInt64(1)
 	A[2][1].SetInt64(1)
+	// region perrin
 	for ; n > 0; n >>= 1 {
 		if n&1 == 1 {
 			R = mul3(R, A, mod)
@@ -62,10 +62,10 @@ func Perrin(n int64, mod *big.Int) *big.Int {
 	}
 	t := new(big.Int).Add(R[0][0], R[1][1])
 	t.Add(t, R[2][2])
+	// endregion
 	if mod != nil {
 		t.Mod(t, mod)
 	}
-	// endregion
 	return t
 }
 

@@ -73,6 +73,26 @@ $$ h_2[h_2] = m_4 + m_{31} + 2 m_{22} + 2 m_{211} + 3 m_{1111} . $$
 The package `symfun` gets the same result in the basis $p_\lambda$. Its plethysm replaces each $p_k$ in $f$ by $p_k[g]$, that is, by $g$ with each $p_\mu$ replaced by $p_{k\mu}$:
 
 ```go file=examples/D6/symfun/symfun.go region=pleth
+pk := map[int]Func{}
+var s Func
+for _, t := range f.t {
+    prod := Const(big.NewRat(1, 1))
+    for _, k := range t.part {
+        if _, ok := pk[k]; !ok {
+            var r Func
+            for _, u := range g.t {
+                ku := make(Partition, len(u.part))
+                for i, a := range u.part {
+                    ku[i] = k * a
+                }
+                r.add(ku, u.coeff)
+            }
+            pk[k] = r
+        }
+        prod = prod.Mul(pk[k])
+    }
+    s = s.Add(prod.Scale(t.coeff))
+}
 ```
 :::
 

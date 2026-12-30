@@ -96,6 +96,14 @@ Now take $f = p_1$, so $p_1^q - p_q = q g$ with $g \in \Lambda$. Put in the root
 The converse fails: $k \mid p_k$ does not force $k$ to be prime. A search over all $k < 271441$, with $p_k$ computed modulo $k$, finds no composite $k$ with $k \mid p_k$. But $k = 271441 = 521^2$ passes. The number $p_{271441}$ has $33150$ digits. Its value is exact. The matrix $A$ with the rows $(0, 1, 1)$, $(1, 0, 0)$ and $(0, 1, 0)$ has the characteristic polynomial $x^3 - x - 1$, so its eigenvalues are $a, b, c$, and $p_k$ is the trace of $A^k$. The package `symfun` computes $A^k$ by repeated squaring, with exact integers:
 
 ```go file=examples/D6/symfun/roots.go region=perrin
+for ; n > 0; n >>= 1 {
+    if n&1 == 1 {
+        R = mul3(R, A, mod)
+    }
+    A = mul3(A, A, mod)
+}
+t := new(big.Int).Add(R[0][0], R[1][1])
+t.Add(t, R[2][2])
 ```
 
 The test of the package computes $p_{271441}$ without a modulus and checks that $271441$ divides it.
