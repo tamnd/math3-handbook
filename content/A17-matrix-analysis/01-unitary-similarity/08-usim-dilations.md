@@ -62,11 +62,11 @@ $$ \lVert p(A) \rVert \le \max_{|z| \le 1} |p(z)| . $$
 :::
 
 ::: proof
-Let $N = \max(\deg p, 1)$ and take $U$ from @thm:usim-egervary. Let $E$ be the $(N+1)n \times n$ matrix with the blocks $I, 0, \dots, 0$. Then $E^*U^kE = A^k$ for $0 \le k \le N$, so $p(A) = E^*p(U)E$, and $\lVert p(A) \rVert \le \lVert p(U) \rVert$ since $\lVert E \rVert = 1$. The unitary $U$ is normal with eigenvalues $\mu_i$ of size $1$. So $p(U)$ is normal with the eigenvalues $p(\mu_i)$ (@thm:spec-complex), and by condition 6 of @thm:usim-normal-list
-$$ \lVert p(A) \rVert \le \lVert p(U) \rVert = \max_i |p(\mu_i)| \le \max_{|z| = 1} |p(z)| \le \max_{|z| \le 1} |p(z)| . $$
+Let $N = \max(\deg p, 1)$, with $N = 1$ for $p = 0$, and take $U$ from @thm:usim-egervary. Let $E$ be the $(N+1)n \times n$ matrix with the blocks $I, 0, \dots, 0$. Then $E^*U^kE = A^k$ for $0 \le k \le N$, so $p(A) = E^*p(U)E$, and $\lVert p(A) \rVert \le \lVert p(U) \rVert$ since $\lVert E \rVert = 1$. The unitary $U$ is normal with eigenvalues $\mu_i$ of size $1$. By @thm:spec-complex, $U = VMV^*$ with $V$ unitary and $M$ diagonal with the entries $\mu_i$. Then $p(U) = Vp(M)V^*$, and unitary factors do not change the norm, so
+$$ \lVert p(A) \rVert \le \lVert p(U) \rVert = \lVert p(M) \rVert = \max_i |p(\mu_i)| \le \max_{|z| = 1} |p(z)| \le \max_{|z| \le 1} |p(z)| . $$
 :::
 
-The result is **von Neumann's inequality**. Von Neumann proved it for contractions on every Hilbert space [@vonneumann1951b]. It says that the closed unit disc is a *spectral set* for each contraction: a polynomial that is small on the disc is small at $A$. For $\begin{pmatrix} 0 & 2 \\ 0 & 0 \end{pmatrix}$, whose numerical radius is $1$, it fails (@exr:usim-von-neumann-fails).
+The result is **von Neumann's inequality**. Von Neumann proved it for contractions on every Hilbert space [@vonneumann1951b]. It says that the closed unit disc is a *spectral set* for each contraction: a polynomial that is small on the disc is small at $A$. The theorem needs $\lVert A \rVert \le 1$, and $w(A) \le 1$ is not enough. The numerical range of $\begin{pmatrix} 0 & 2 \\ 0 & 0 \end{pmatrix}$ lies in the closed unit disc, since its numerical radius is $1$, but the inequality fails for this matrix (@exr:usim-von-neumann-fails).
 
 ## Averages of unitaries
 
@@ -99,7 +99,7 @@ Let $V \in \mathbb{C}^{mn \times n}$ be the block column with the blocks $A_i$. 
 
 Von Neumann's inequality compares $p(A)$ with $p$ on the disc. Crouzeix asked for a bound with $W(A)$ in place of the disc: is there a constant $C$ such that
 $$ \lVert p(A) \rVert \le C \max_{z \in W(A)} |p(z)| $$ {#eq:usim-crouzeix}
-for all $n$, all $A \in M_n$ and all polynomials $p$? The nilpotent $N$ with $p(z) = z$ shows that $C \ge 2$ (@exr:usim-crouzeix-two). Crouzeix proved in 2007 that $C = 11.08$ is enough [@crouzeix2007]. He and Palencia lowered the constant to $C = 1 + \sqrt 2$ [@crouzeixpalencia2017]. Crouzeix conjectured that $C = 2$ is enough. In August 2026 Lorist and Schwenninger posted a preprint that claims a proof with $C = 2$ [@lorist2026]; it has not been refereed. On 23 September 2026 OpenAI posted a manuscript that claims the constant $2$ for every bounded operator and for polynomials with matrix coefficients [@openai2026crouzeix]; it has not been refereed either. This is the state on 31 December 2026; the two claims are not theorems of this book.
+for all $n$, all $A \in M_n$ and all polynomials $p$? The nilpotent $N$ with $p(z) = z$ shows that $C \ge 2$ (@exr:usim-crouzeix-two). Crouzeix proved in 2007 that $C = 11.08$ is enough [@crouzeix2007]. He and Palencia lowered the constant to $C = 1 + \sqrt 2$ [@crouzeixpalencia2017]. We state these two bounds without proof. Crouzeix conjectured that $C = 2$ is enough. Three preprints of 2026 claim a proof with $C = 2$: one by Jin of 27 July [@jin2026], one by Lorist and Schwenninger of 4 August [@lorist2026], and one by Luo of 25 August [@luo2026]. On 23 September 2026 OpenAI posted a manuscript that claims the constant $2$ for every bounded operator and for polynomials with matrix coefficients [@openai2026crouzeix]. On 31 December 2026 we knew of no refereed version of these four works, so their claims are not theorems of this book.
 
 ::: check chk:usim-dilations
 1. Write down the Halmos dilation of the number $A = 0$ and of $A = 1$.

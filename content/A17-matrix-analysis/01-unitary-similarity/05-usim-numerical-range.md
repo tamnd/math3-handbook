@@ -71,7 +71,7 @@ For $n = 2$ the numerical range has a closed form. The minor axis below is the n
 ::: proposition prop:usim-ellipse (The elliptical range theorem) {lean="none: Mathlib has no numerical range"}
 Let $A \in M_2$ have the eigenvalues $\lambda_1, \lambda_2$, and let
 $$ c = \bigl( \operatorname{tr} A^*A - |\lambda_1|^2 - |\lambda_2|^2 \bigr)^{1/2} . $$
-Then $W(A)$ is the closed elliptical disc with the foci $\lambda_1$ and $\lambda_2$, the minor axis of length $c$, and the major axis of length $\bigl( |\lambda_1 - \lambda_2|^2 + c^2 \bigr)^{1/2}$. If $c = 0$, this disc is the segment from $\lambda_1$ to $\lambda_2$.
+Then $W(A)$ is the closed elliptical disc with the foci $\lambda_1$ and $\lambda_2$, the minor axis of length $c$, and the major axis of length $\bigl( |\lambda_1 - \lambda_2|^2 + c^2 \bigr)^{1/2}$. If $c = 0$, this disc is the segment from $\lambda_1$ to $\lambda_2$, which is one point when $\lambda_1 = \lambda_2$.
 :::
 
 ::: proof

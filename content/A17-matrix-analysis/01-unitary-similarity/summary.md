@@ -11,7 +11,7 @@ title: Summary
 - Each matrix of trace $0$ is unitarily similar to a matrix with zero diagonal, and so it is a commutator $XY - YX$ (Shoda).
 - The numerical radius $w(A)$ is a norm with $\tfrac12 \lVert A \rVert \le w(A) \le \lVert A \rVert$, and it satisfies the power inequality $w(A^k) \le w(A)^k$.
 - Each contraction is the corner of a unitary matrix of twice the size (Halmos), and $A, \dots, A^N$ are the corners of the powers of one unitary matrix (Egerváry). This gives von Neumann's inequality $\lVert p(A) \rVert \le \max_{|z| \le 1} |p(z)|$.
-- Each contraction is the average of two unitary matrices. Crouzeix and Palencia proved $\lVert p(A) \rVert \le (1 + \sqrt 2) \max_{W(A)} |p|$; the constant $2$ is the claim of two preprints of 2026 that are not refereed.
+- Each contraction is the average of two unitary matrices. Crouzeix and Palencia proved $\lVert p(A) \rVert \le (1 + \sqrt 2) \max_{W(A)} |p|$; the constant $2$ is the claim of several works of 2026 that are not refereed.
 
 ## Symbols
 

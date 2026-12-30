@@ -203,9 +203,12 @@ func Boundary(a Matrix, m int) ([]complex128, []float64, error) {
 
 // Radius returns the numerical radius w(A) = max over theta of
 // lambda_1(H_theta), taken over m equally spaced angles. The true value is
-// at least the result, and for m angles it is at most the result divided by
-// cos(pi/m).
+// at least the result, and for m >= 3 it is at most the result divided by
+// cos(pi/m). It returns an error for m < 1.
 func Radius(a Matrix, m int) (float64, error) {
+	if m < 1 {
+		return 0, errors.New("numrange: the number of angles must be at least 1")
+	}
 	_, sup, err := Boundary(a, m)
 	if err != nil {
 		return 0, err
