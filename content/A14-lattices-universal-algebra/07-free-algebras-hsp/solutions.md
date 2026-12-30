@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:hsp-equational-logic
 
 1. One application of rule 5, with $\sigma(x) = xx$ and $\sigma(y) = y$.
-2. The relation $\Delta$ on $T(X)$ is a fully invariant congruence, so $\theta_\varnothing = \Delta$ by @lem:hsp-derivable. The class $\operatorname{Mod} \varnothing$ holds all algebras. So by @thm:hsp-completeness, $s \approx t$ holds in all algebras only when $s = t$.
+2. The relation $\Delta$ on $T(X)$ is a fully invariant congruence, so $\theta^{\vdash}_\varnothing(X) = \Delta$ by @lem:hsp-derivable. The class $\operatorname{Mod} \varnothing$ consists of all algebras. So by @thm:hsp-completeness, $s \approx t$ holds in all algebras only when $s = t$.
 :::
 
 ::: answer chk:hsp-locally-finite
@@ -80,18 +80,22 @@ An algebra $A$ satisfies $x \approx y$ exactly when $h(x) = h(y)$ for all homomo
 The class $\mathsf{P}(\varnothing)$ consists of the copies of the empty product, that is, of the one-element algebras. Each subalgebra and each image of a one-element algebra has one element. So $\mathsf{V}(\varnothing) = \operatorname{Mod}\{x \approx y\}$. Each variety $\mathcal{V}$ contains $\varnothing$, so it contains $\mathsf{V}(\varnothing)$ by @thm:hsp-tarski.
 :::
 
-::: solution exr:hsp-sh
-Let $D \in \mathsf{SH}(\mathcal{K})$. So there are an embedding $e \colon D \to C$ and a homomorphism $h$ of some $A \in \mathcal{K}$ onto $C$. Let $B = e(D)$, a subalgebra of $C$ isomorphic to $D$. The set $A' = h^{-1}(B)$ is nonempty, since $h$ is onto. It is a subuniverse: if $a_1, \dots, a_n \in A'$, then
-$$ h(F(a_1, \dots, a_n)) = F(h(a_1), \dots, h(a_n)) \in B . $$
-So $A' \in \mathsf{S}(\mathcal{K})$. The restriction of $h$ maps $A'$ onto $B$, so $e^{-1} \circ h$ maps $A'$ onto $D$. Hence $D \in \mathsf{HS}(\mathcal{K})$.
+::: solution exr:hsp-hs-not-sh
+The ring $\mathbb{Z}$ is a subring of $\mathbb{Q}$, and reduction modulo $2$ maps it onto $\mathbb{Z}/2$. So $\mathbb{Z}/2 \in \mathsf{HS}(\mathcal{K})$.
+
+Let $h$ be a homomorphism of $\mathbb{Q}$ onto a ring $C$. Its kernel is an ideal of the field $\mathbb{Q}$, so it is $\{0\}$ or $\mathbb{Q}$. Thus $C$ is a copy of $\mathbb{Q}$, or it has one element. A subring of a one-element ring has one element. A subring of a copy of $\mathbb{Q}$ contains its $1$, and $1 + 1 \ne 0$ there. In $\mathbb{Z}/2$ we have $1 + 1 = 0$, and an embedding keeps $0$, $1$ and $+$. So $\mathbb{Z}/2$ embeds in no image of $\mathbb{Q}$, and $\mathbb{Z}/2 \notin \mathsf{SH}(\mathcal{K})$.
 :::
 
-::: solution exr:hsp-ph
-Let $D \cong \prod_{i \in I} B_i$ with each $B_i \in \mathsf{H}(\mathcal{K})$. For each $i$ choose $A_i \in \mathcal{K}$ and a homomorphism $h_i$ of $A_i$ onto $B_i$, as in @rem:hsp-witnesses. This is the first use of choice. The map $h \colon \prod A_i \to \prod B_i$ with $h(a)_i = h_i(a_i)$ is a homomorphism, coordinate by coordinate. It is onto: for $b \in \prod B_i$, choose $a_i \in h_i^{-1}(b_i)$ for each $i$. This is the second use of choice. So $\prod B_i \in \mathsf{HP}(\mathcal{K})$, and $D$ is its image under an isomorphism.
+::: solution exr:hsp-sp-not-ps
+A subring of $\mathbb{Z}/2$ contains $0$ and $1$, so it is $\mathbb{Z}/2$. So $\mathsf{PS}(\mathcal{K}) = \mathsf{P}(\mathcal{K})$, and its members are the copies of the powers $(\mathbb{Z}/2)^I$.
+
+The set $B$ contains the constant sequences $0$ and $1$. If $a$ is constant from place $m$ on and $b$ from place $n$ on, then $a + b$, $ab$ and $-a$ are constant from place $\max(m, n)$ on. So $B$ is a subring of $(\mathbb{Z}/2)^{\mathbb{N}}$, and $B \in \mathsf{SP}(\mathcal{K})$.
+
+For each $n$, at most $2^{n + 1}$ sequences are constant from place $n$ on, since the values at places $0, \dots, n$ fix them. So $B$ is a countable union of finite sets, and it is countable. It is infinite, since the sequence with $1$ at places $0, \dots, n - 1$ and $0$ after them lies in $B$ for each $n$. A power $(\mathbb{Z}/2)^I$ with $I$ finite is finite. If $I$ is infinite, it has a countably infinite subset $J$. Extension by $0$ embeds $(\mathbb{Z}/2)^J$ into $(\mathbb{Z}/2)^I$, and $(\mathbb{Z}/2)^J$ is uncountable by Cantor's theorem. So $B$ is isomorphic to no power of $\mathbb{Z}/2$, and $B \notin \mathsf{PS}(\mathcal{K})$.
 :::
 
 ::: solution exr:hsp-semilattice
-Let $\mathrm{SL}$ be the variety of the semilattices. Let $S_n$ be the set of the nonempty subsets of $X_n$ with the operation $\cup$. Union is associative, commutative and idempotent, so $S_n \in \mathrm{SL}$. By @thm:hsp-free-universal (2), a homomorphism $g \colon F_{\mathrm{SL}}(X_n) \to S_n$ has $g(\bar{x}_i) = \{x_i\}$. By induction on terms, $g(\bar{t})$ is the set $\operatorname{var}(t)$ of the variables in $t$. So $g$ is onto.
+Let $\mathrm{SL}$ be the variety of the semilattices. Let $P_n$ be the set of the nonempty subsets of $X_n$ with the operation $\cup$. Union is associative, commutative and idempotent, so $P_n \in \mathrm{SL}$. By @thm:hsp-free-universal (2), a homomorphism $g \colon F_{\mathrm{SL}}(X_n) \to P_n$ has $g(\bar{x}_i) = \{x_i\}$. By induction on terms, $g(\bar{t})$ is the set $\operatorname{var}(t)$ of the variables in $t$. So $g$ is onto.
 
 Let $\operatorname{var}(t) = \{x_{i_1}, \dots, x_{i_k}\}$ with $i_1 < \dots < i_k$, and put $p_t = x_{i_1}(x_{i_2}(\cdots x_{i_k}))$. By induction on $t$, $\mathrm{SL} \models t \approx p_t$. For $t = t_1 t_2$, associativity and commutativity sort the variables of $p_{t_1} p_{t_2}$, and $xx \approx x$ removes the repeated ones. Now let $g(\bar{s}) = g(\bar{t})$. Then $p_s = p_t$, so $\bar{s} = \bar{t}$ by @prop:hsp-free-identities. So $g$ is an isomorphism, and $F_{\mathrm{SL}}(X_n)$ has $2^n - 1$ elements.
 :::
@@ -162,7 +166,7 @@ func Free(a *algebra.Algebra, n int) [][]int {
 }
 ```
 
-For $n = 1, 2, 3$ the sizes are $1, 4, 18$ for the lattice $\mathbf{2}$, $1, 3, 7$ for the semilattice and $3, 9, 27$ for $\mathbb{Z}/3$. The first row agrees with @ex:hsp-free-distributive, and the second with the $2^n - 1$ of @exr:hsp-semilattice. For $\mathbb{Z}/3$ the elements are the maps $a \mapsto e_1 a_1 + \dots + e_n a_n$, so there are $3^n$. The tests in `free_test.go` also check $166$ for the lattice $\mathbf{2}$ with $n = 4$, and $4, 16, 256$ for the Boolean algebra $\mathbf{2}$.
+For $n = 1, 2, 3$ the sizes are $1, 4, 18$ for the lattice $\mathbf{2}$, $1, 3, 7$ for the semilattice and $3, 9, 27$ for $\mathbb{Z}/3$. The first row agrees with @ex:hsp-free-distributive, and the second with the $2^n - 1$ of @exr:hsp-semilattice. For the second, send a nonempty $U \subseteq X_n$ to the tuple with $0$ in place $i$ when $x_i \in U$ and $1$ otherwise. This embeds the semilattice $P_n$ of that solution into $(\{0, 1\}, \wedge)^n$, so $F_{\mathrm{SL}}(X_n) \in \mathsf{SP}((\{0, 1\}, \wedge))$. By @lem:hsp-identities-preserved and @prop:hsp-free-identities, $\theta_{\mathrm{SL}}(X_n) = \theta_{(\{0, 1\}, \wedge)}(X_n)$, so the two free algebras have the same size. For $\mathbb{Z}/3$ the elements are the maps $a \mapsto e_1 a_1 + \dots + e_n a_n$, so there are $3^n$. The tests in `free_test.go` also check $166$ for the lattice $\mathbf{2}$ with $n = 4$, and $4, 16, 256$ for the Boolean algebra $\mathbf{2}$.
 :::
 
 ::: solution exr:hsp-integers
@@ -178,13 +182,13 @@ The map $\mathbb{Z}/4 \to \mathbb{Z}/2$, $n \mapsto n \bmod 2$, is onto. So $\ma
 ::: solution exr:hsp-periodic
 If $x^n = 1$, then $h(x)^n = 1$ for each homomorphism $h$. So images and subgroups of periodic groups are periodic. The product $\prod_{n \geq 1} \mathbb{Z}/n$ is not periodic. Its element $a$ with $a_n = 1$ for all $n$ has $ka \ne 0$ for each $k \geq 1$, since $k \cdot 1 \ne 0$ in $\mathbb{Z}/(k + 1)$.
 
-Let $\mathcal{F}$ be the class of the finite groups, and let $\mathrm{Grp} \not\models s \approx t$ with $s, t \in T(X_n)$. We find a finite group in which $s \approx t$ fails. Then $\operatorname{Id} \mathcal{F} = \operatorname{Id} \mathrm{Grp}$, and @thm:hsp-birkhoff gives $\mathsf{V}(\mathcal{F}) = \operatorname{Mod} \operatorname{Id} \mathrm{Grp} = \mathrm{Grp}$. The periodic groups lie between $\mathcal{F}$ and $\mathrm{Grp}$, so they generate $\mathrm{Grp}$ too.
+Let $\mathrm{Grp}_{\mathrm{fin}}$ be the class of the finite groups, and let $\mathrm{Grp} \not\models s \approx t$ with $s, t \in T(X_n)$. We find a finite group in which $s \approx t$ fails. Then $\operatorname{Id} \mathrm{Grp}_{\mathrm{fin}} = \operatorname{Id} \mathrm{Grp}$, and @thm:hsp-birkhoff gives $\mathsf{V}(\mathrm{Grp}_{\mathrm{fin}}) = \operatorname{Mod} \operatorname{Id} \mathrm{Grp} = \mathrm{Grp}$. The periodic groups lie between $\mathrm{Grp}_{\mathrm{fin}}$ and $\mathrm{Grp}$, so they generate $\mathrm{Grp}$ too.
 
 By @prop:hsp-free-identities and @ex:hsp-free-groups, $s$ and $t$ have different images in the free group on $X_n$. So the reduced word $w = y_1^{\epsilon_1} \cdots y_m^{\epsilon_m}$ of $st^{-1}$ there has $m \geq 1$, with $y_j \in X_n$ and $\epsilon_j = \pm 1$. Let permutations act on the left on $\{0, \dots, m\}$. For each $x \in X_n$ define a partial map $p_x$. For each $j$ with $y_j = x$, put $p_x(j) = j - 1$ if $\epsilon_j = 1$, and $p_x(j - 1) = j$ if $\epsilon_j = -1$.
 
 Each $p_x$ is a well defined injective partial map. Two rules for $x$ at places $j < k$ can clash only when $k = j + 1$. With $\epsilon_j = 1$ and $\epsilon_{j + 1} = -1$, both rules define $p_x(j)$. With $\epsilon_j = -1$ and $\epsilon_{j + 1} = 1$, both give the value $j$. The two cases put $xx^{-1}$ or $x^{-1}x$ in $w$, which is reduced.
 
-Extend each $p_x$ to a permutation $q_x$ of $\{0, \dots, m\}$. By induction from the right, $y_j^{\epsilon_j} \cdots y_m^{\epsilon_m}$ sends $m$ to $j - 1$ when $x \mapsto q_x$. So $w$ sends $m$ to $0$. By @thm:pres-universal the free group has a homomorphism to $S_{m + 1}$ with $x \mapsto q_x$, and it sends $w$ to a permutation other than the identity. Compose it with the maps $T(X_n) \to F_{\mathrm{Grp}}(X_n) \to$ free group. The result is a homomorphism $h \colon T(X_n) \to S_{m + 1}$ with $h(s)h(t)^{-1} \ne 1$. So $S_{m + 1} \not\models s \approx t$.
+The domain and the image of $p_x$ have the same finite size, so their complements in $\{0, \dots, m\}$ do too. A bijection between the complements extends $p_x$ to a permutation $q_x$ of $\{0, \dots, m\}$. By induction from the right, $y_j^{\epsilon_j} \cdots y_m^{\epsilon_m}$ sends $m$ to $j - 1$ when $x \mapsto q_x$. So $w$ sends $m$ to $0$. By @thm:pres-universal the free group has a homomorphism to the group $\mathrm{Sym}(m + 1)$ of the permutations of $\{0, \dots, m\}$ with $x \mapsto q_x$, and it sends $w$ to a permutation other than the identity. Compose it with the maps $T(X_n) \to F_{\mathrm{Grp}}(X_n) \to$ free group. The result is a homomorphism $h \colon T(X_n) \to \mathrm{Sym}(m + 1)$ with $h(s)h(t)^{-1} \ne 1$. So $\mathrm{Sym}(m + 1) \not\models s \approx t$.
 :::
 
 ::: solution exr:hsp-group-varieties

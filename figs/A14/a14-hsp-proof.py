@@ -29,7 +29,7 @@ assert all(len(v) == 1 for v in IMAGE.values())           # k factors through nu
 assert set().union(*IMAGE.values()) == {0, 1}             # k is onto A
 
 ALT = ("A diagram of maps. Across the top: the term algebra T(Y), an arrow nu to the free algebra F_K(Y), and the "
-       "free algebra is a subset of a product of algebras A_p of K, marked S P. Below F_K(Y) is the algebra A. An "
+       "free algebra is a subset of a product of algebras A_p of K, marked as a member of P(K). Below F_K(Y) is the algebra A. An "
        "arrow k goes from T(Y) down to A, and an arrow g, marked onto, goes from F_K(Y) down to A.")
 
 
@@ -39,7 +39,7 @@ def proof(c):
     c.label((1.7, 1.2), r"F_{\mathcal{K}}(Y)", pos="center")
     c.label((2.55, 1.2), r"\subseteq", pos="center")
     c.label((3.4, 1.2), r"\prod_{p} A_p", pos="center")
-    c.label((3.4, 0.75), r"\mathsf{SP}(\mathcal{K})", pos="center", size="scriptsize", color="accent")
+    c.label((3.4, 0.75), r"\in \mathsf{P}(\mathcal{K})", pos="center", size="scriptsize", color="accent")
     c.label((1.7, 0), "A", pos="center")
     c.arrow((0.35, 1.2), (1.2, 1.2), label=r"\nu", pos="above", at=0.5)
     c.arrow((0.2, 1.02), (1.5, 0.1), label="k", pos="below left", at=0.5)

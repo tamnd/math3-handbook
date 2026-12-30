@@ -18,12 +18,12 @@ A group is torsion-free when $x^n = 1$ with $n \geq 1$ implies $x = 1$. Show tha
 Show that each variety contains a one-element algebra. Show that the one-element algebras form the variety $\operatorname{Mod}\{x \approx y\}$, that it equals $\mathsf{V}(\varnothing)$, and that it is contained in every variety.
 :::
 
-::: exercise exr:hsp-sh {level=2}
-Prove $\mathsf{SH} \leq \mathsf{HS}$. Let $h \colon A \to C$ be onto and $B$ a subalgebra of $C$, and look at $h^{-1}(B)$.
+::: exercise exr:hsp-hs-not-sh {level=2}
+Let $\mathcal{K} = \{\mathbb{Q}\}$, the field as a ring in the language $(+, \cdot, -, 0, 1)$. Show that $\mathbb{Z}/2 \in \mathsf{HS}(\mathcal{K})$ and $\mathbb{Z}/2 \notin \mathsf{SH}(\mathcal{K})$. So $\mathsf{HS} \leq \mathsf{SH}$ fails.
 :::
 
-::: exercise exr:hsp-ph {level=2}
-Prove $\mathsf{PH} \leq \mathsf{HP}$. Say where your proof uses the axiom of choice.
+::: exercise exr:hsp-sp-not-ps {level=2}
+Let $\mathcal{K} = \{\mathbb{Z}/2\}$, the field with two elements as a ring. Let $B$ be the set of the sequences in $(\mathbb{Z}/2)^{\mathbb{N}}$ that are constant from some place on. Show that $B \in \mathsf{SP}(\mathcal{K})$ and $B \notin \mathsf{PS}(\mathcal{K})$. So $\mathsf{SP} \leq \mathsf{PS}$ fails.
 :::
 
 ::: exercise exr:hsp-semilattice {level=2 source=burrissankappanavar1981}
@@ -63,7 +63,7 @@ Let $\Sigma$ be the ring axioms with $x^3 \approx x$ added, where $x^3 = (xx)x$.
 :::
 
 ::: exercise exr:hsp-lean {level=2 lean=true}
-In Lean, the language `magma` below has one binary function symbol. It makes $\mathbb{Z}$ a structure, with addition as the operation. Show that the term $x_0 \cdot x_1$ has the value $7$ at $(3, 4)$, and that $\mathbb{Z}$ satisfies $x_0 \cdot x_1 \approx x_1 \cdot x_0$.
+In Lean, the language `magma` below has one binary function symbol. It makes $\mathbb{Z}$ a structure, with addition as the operation. Lean numbers the variables from $0$. Show that the term $x_0 \cdot x_1$ has the value $7$ at $(3, 4)$, and that $\mathbb{Z}$ satisfies $x_0 \cdot x_1 \approx x_1 \cdot x_0$.
 
 ```lean
 import Mathlib.ModelTheory.Semantics

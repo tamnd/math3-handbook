@@ -26,7 +26,7 @@ Let $\mathcal{K}$ be a class and $X$ a nonempty set as above.
 (3) Let $x \ne y$ in $X$, and let $A \in \mathcal{K}$ have elements $a \ne b$. Let $h \colon T(X) \to A$ be the homomorphism with $h(x) = a$ and $h(z) = b$ for all $z \ne x$. Then $h(x) \ne h(y)$, so $(x, y) \notin \theta_{\mathcal{K}}(X)$.
 :::
 
-If each member of $\mathcal{K}$ has one element, then so does $F_{\mathcal{K}}(X)$, and the elements $\bar{x}$ coincide. Part (2) is why $F_{\mathcal{K}}(X)$ is called free: it is free over $\{\bar{x} : x \in X\}$ for the class $\mathsf{V}(\mathcal{K})$. @fig:hsp-free shows this universal property.
+If each member of $\mathcal{K}$ has one element, then so does $F_{\mathcal{K}}(X)$, and the elements $\bar{x}$ coincide. Part (2) is the reason for the name: $F_{\mathcal{K}}(X)$ is free over $X$ for the class $\mathsf{V}(\mathcal{K})$, through the map $x \mapsto \bar{x}$. @fig:hsp-free shows this universal property.
 
 ::: figure fig:hsp-free {fig=a14-hsp-free width=0.6}
 The universal property of @thm:hsp-free-universal. The map $f$ extends to $k$ on the term algebra. Since $A$ satisfies the identities of $\mathcal{K}$, the map $k$ factors through the natural map $\nu$ to $F_{\mathcal{K}}(X)$.
@@ -47,11 +47,13 @@ If $X$ is infinite, then $\operatorname{Id} F_{\mathcal{K}}(X) = \operatorname{I
 ::: proof
 (a) and (b) are equivalent by the definition of $\theta_{\mathcal{K}}(X)$. (a) implies (c) by @thm:hsp-free-universal (1) and @lem:hsp-identities-preserved. (c) implies (b): apply the natural map $\nu \colon T(X) \to F_{\mathcal{K}}(X)$, which is a homomorphism.
 
-Let $X$ be infinite. By (a) and (c), $\operatorname{Id} \mathcal{K} \subseteq \operatorname{Id} F_{\mathcal{K}}(X)$. Let $F_{\mathcal{K}}(X) \models s \approx t$ with $s, t \in T(X_n)$. Choose an injective map $\rho \colon X_n \to X$, with finitely many choices. By @lem:hsp-renaming, $F_{\mathcal{K}}(X) \models \bar\rho(s) \approx \bar\rho(t)$. So $\mathcal{K} \models \bar\rho(s) \approx \bar\rho(t)$ by (c) and (a), and $\mathcal{K} \models s \approx t$ by @lem:hsp-renaming again.
+Let $X$ be infinite. By @thm:hsp-free-universal (1) and @lem:hsp-identities-preserved, $\operatorname{Id} \mathcal{K} \subseteq \operatorname{Id} F_{\mathcal{K}}(X)$. Let $F_{\mathcal{K}}(X) \models s \approx t$ with $s, t \in T(X_n)$. Choose an injective map $\rho \colon X_n \to X$, with finitely many choices. By @lem:hsp-renaming, $F_{\mathcal{K}}(X) \models \bar\rho(s) \approx \bar\rho(t)$. So $\mathcal{K} \models \bar\rho(s) \approx \bar\rho(t)$ by (c) and (a), and $\mathcal{K} \models s \approx t$ by @lem:hsp-renaming again.
 :::
 
 ::: example ex:hsp-free-groups (Free groups)
 Let $\mathrm{Grp} = \operatorname{Mod} \Sigma_{\mathrm{Grp}}$ be the variety of the groups. Then $F_{\mathrm{Grp}}(X)$ is isomorphic to the free group on $X$ of @def:pres-free-group. Indeed, $F_{\mathrm{Grp}}(X)$ is a group by @thm:hsp-free-universal (1). Part (2) gives a homomorphism $g$ from $F_{\mathrm{Grp}}(X)$ to the free group with $g(\bar{x}) = x$. @thm:pres-universal gives a homomorphism $\varphi$ back with $\varphi(x) = \bar{x}$. The composite $g \circ \varphi$ fixes each $x$, so it is the identity by the uniqueness in @thm:pres-universal. The composite $\varphi \circ g$ fixes each $\bar{x}$, so it is the identity by the uniqueness in part (2).
+
+The last claim of @prop:hsp-free-identities needs an infinite $X$. The reduced words in one letter $x$ are the powers $x^n$ with $n \in \mathbb{Z}$, so the free group on $\{x\}$ is abelian. By the isomorphism above, $F_{\mathrm{Grp}}(\{x\})$ is abelian too, so it satisfies $xy \approx yx$. The permutations $(1\,2)$ and $(2\,3)$ of $\{1, 2, 3\}$ do not commute, so $\mathrm{Grp}$ does not satisfy $xy \approx yx$.
 :::
 
 ::: check chk:hsp-free-algebras
