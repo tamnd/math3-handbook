@@ -17,7 +17,7 @@ Họ $(R_n)$ có **sai số tương đối bị chặn** nếu $\sup_n \mathbb{E
 :::
 
 ::: definition def:imps-logarithmic-efficiency (Hiệu quả lôgarit) {lean="none: Mathlib has no name for this property"}
-Họ $(R_n)$ **có hiệu quả lôgarit** nếu
+Họ $(R_n)$ có **hiệu quả lôgarit** nếu
 
 $$ \lim_{n \to \infty} \frac{\log \mathbb{E} R_n^2}{2 \log p_n} = 1 . $$
 :::

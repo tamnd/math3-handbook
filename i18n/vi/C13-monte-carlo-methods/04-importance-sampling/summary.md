@@ -11,7 +11,7 @@ reviewed_by: ""
 - Cỡ mẫu phải vào khoảng $e^L$, với $L = H(\pi \mid q)$: nhiều mẫu hơn thì đủ, và ít mẫu hơn thì thất bại khi $\log w(Y)$ luôn gần kỳ vọng của nó (@thm:imps-chatterjee-diaconis).
 - Cỡ mẫu hiệu dụng thỏa $\mathrm{ESS}_n/n \to 1/(1 + \chi^2(\pi \| q))$ (@prop:imps-ess-limit). Nó không thể nhìn thấy một vùng mà $q$ không bao giờ đến.
 - Phép nghiêng với kỳ vọng $a$ có hiệu quả lôgarit cho $\mathbb{P}(S_n \ge na)$ (@thm:imps-log-efficiency). Ước lượng Siegmund $e^{-\gamma S_\tau}$ của một xác suất phá sản có phương sai tương đối không quá $e^{2\gamma b} - 1$ với mọi $u$ (@thm:imps-siegmund).
-- Một hỗn hợp phòng vệ chặn các trọng số bởi $1/a$ (@prop:imps-defensive). Lấy mẫu quan trọng nhiều đề xuất không chệch (@prop:imps-mis-unbiased), và quy tắc cân bằng gần với cách gán trọng số tốt nhất (@thm:imps-balance-heuristic).
+- Một hỗn hợp phòng vệ chặn các trọng số bởi $1/a$ (@prop:imps-defensive). Lấy mẫu quan trọng nhiều đề xuất không chệch (@prop:imps-mis-unbiased), và heuristic cân bằng gần với cách gán trọng số tốt nhất (@thm:imps-balance-heuristic).
 
 ## Ký hiệu
 

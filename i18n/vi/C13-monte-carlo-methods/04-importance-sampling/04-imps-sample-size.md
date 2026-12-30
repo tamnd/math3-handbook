@@ -80,7 +80,7 @@ Trung bình của $\lvert I_n(1) - 1 \rvert$ trên 100 lần chạy, theo $\log 
 :::
 
 ::: pitfall pit:imps-small-error-bar (Một mẫu nhỏ che giấu một phương sai lớn)
-Khi $n$ nhỏ hơn $e^L$, mẫu thường không chứa trọng số lớn nào. Khi đó lần chạy cho thấy một phương sai mẫu nhỏ của các số hạng, và một thanh sai số nhỏ hơn thực tế rất nhiều. Giá trị ước lượng $I_n(1)$ của 1 là phép kiểm tra tốt nhất: một giá trị nhỏ hơn 1 rất nhiều là dấu hiệu cho thấy $n$ quá nhỏ.
+Dưới mức $n = e^L$, mẫu thường không chứa trọng số lớn nào. Khi đó lần chạy cho thấy một phương sai mẫu nhỏ của các số hạng, và một thanh sai số nhỏ hơn thực tế rất nhiều. Giá trị ước lượng $I_n(1)$ của 1 là phép kiểm tra tốt nhất: một giá trị nhỏ hơn 1 rất nhiều là dấu hiệu cho thấy $n$ quá nhỏ.
 :::
 
 ::: check chk:imps-sample-size

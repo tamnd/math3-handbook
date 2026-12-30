@@ -20,7 +20,7 @@ Học xong chương này, bạn có thể:
 - dùng ước lượng tự chuẩn hóa khi chỉ biết $\pi$ sai khác một hằng số, và nêu phân phối giới hạn và độ chệch của nó;
 - tìm cỡ mẫu $e^L$ của Chatterjee và Diaconis từ entropy tương đối, và tính cỡ mẫu hiệu dụng và giới hạn của nó;
 - chứng minh rằng phép nghiêng mũ có hiệu quả lôgarit cho đuôi của một tổng, và rằng ước lượng Siegmund có sai số tương đối bị chặn;
-- chặn các trọng số bằng một hỗn hợp phòng vệ (defensive mixture), và kết hợp nhiều phân phối đề xuất bằng quy tắc cân bằng (balance heuristic).
+- chặn các trọng số bằng một hỗn hợp phòng vệ (defensive mixture), và kết hợp nhiều phân phối đề xuất bằng heuristic cân bằng (balance heuristic).
 
 ## Kiến thức cần có
 
