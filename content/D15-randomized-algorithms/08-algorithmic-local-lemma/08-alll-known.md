@@ -12,7 +12,7 @@ Two preprints of 2026 claim much weaker conditions. Liu, Wang, Yin, Zhang and Zh
 $$
 4\,e\,p\,(D + 1)^2 \le 1,
 $$
-where $p$ is the largest probability that a constraint is violated and $D$ is the largest degree of the dependency graph [@liuetal2026]. They also claim that this condition is tight up to constant factors unless NP = RP. Achlioptas claims an approximately uniform sampler under the same condition, with their counting algorithm as a part [@achlioptas2026]. As of 2026-12-29 neither preprint is refereed, so we give both results as claims.
+where $p$ is the largest probability that a constraint is violated and $D$ is the largest degree of the dependency graph [@liuetal2026]. They also claim that this condition is tight up to constant factors unless NP = RP. Achlioptas claims an approximately uniform sampler under the same condition, with the counting algorithm of Liu, Wang, Yin, Zhang and Zhou as a subroutine [@achlioptas2026]. As of 2026-12-29 neither preprint is refereed, so we give both results as claims.
 
 The next chapter, on Markov chains, gives a second way to sample: start anywhere, make many small random changes, and stop when the law is close to the target.
 

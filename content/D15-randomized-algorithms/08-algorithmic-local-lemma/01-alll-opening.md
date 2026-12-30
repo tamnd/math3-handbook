@@ -38,7 +38,7 @@ The new values of the four steps were $111$ for $(x_1, x_2, x_3)$, $110$ for $(x
 
 The algorithm is Las Vegas: when it stops, its output satisfies $\varphi$, and only its running time is random. How long is a run on average? The program `TestNumbersRing` makes $10^5$ runs with the generator `rand.NewPCG(2026, 81)`. The mean number of resamplings is $1.6541 \pm 0.0104$, with a 95% interval of the form mean $\pm 1.96\, s/\sqrt{\text{runs}}$, where $s$ is the sample standard deviation. In $28243$ of the runs the first values satisfy $\varphi$ and no resampling is necessary.
 
-This chapter explains these numbers in three ways. @sec:alll-resampling recalls the bound of Moser and Tardos, which gives at most $4$. @sec:alll-incompressible and @sec:alll-entropy give a second proof that the mean is finite, by counting bits. @sec:alll-beyond gives the exact form of Kolipaka and Szegedy, which gives $956/577 \approx 1.657$. And @sec:alll-prs shows that, because clauses that meet are never false together, a small change of the algorithm gives a uniform random satisfying assignment.
+This chapter explains these numbers in three ways. @sec:alll-resampling recalls the bound of Moser and Tardos, which gives at most $4$. @sec:alll-incompressible and @sec:alll-entropy give a second proof that the mean is finite, by counting bits. @sec:alll-beyond gives the sharper bound of Kolipaka and Szegedy, $956/577 \approx 1.657$ (@thm:alll-kolipaka-szegedy). The ring is extremal, so this is the exact mean (@thm:alll-prs-time). And @sec:alll-prs shows that, because clauses that meet are never false together, a small change of the algorithm gives a uniform random satisfying assignment.
 
 ::: check chk:alll-opening
 

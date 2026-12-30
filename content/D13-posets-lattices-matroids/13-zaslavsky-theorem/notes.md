@@ -16,7 +16,7 @@ The complement of a complex arrangement has a longer history in topology. Arnold
 
 ## Where it goes
 
-The Betti numbers of @thm:zsl-orlik-solomon are log-concave, as @thm:glt-log-concave states. The planned volume X11, Combinatorial Hodge Theory, will treat the proof. The planned volume D20, Linear Extensions and Order Dimension, will meet the regions $C_w$ of the braid arrangement again. For a poset $P$ on $[n]$, the region $C_w$ lies in the set $\{ x : x_i < x_j \text{ for } i <_P j \}$ exactly when $w$ is a linear extension of $P$. In the planned volume D11, Olympiad Combinatorics, the count of the pieces of the plane cut by lines is a classical problem, and @exr:zsl-planes gives the largest number of pieces.
+The Betti numbers of @thm:zsl-orlik-solomon are log-concave, as @thm:glt-log-concave states. The planned volume X11, Combinatorial Hodge Theory, will treat the proof. The planned volume D20, Linear Extensions and Order Dimension, will meet the regions $C_w$ of the braid arrangement again. For a poset $P$ on $[n]$, the region $C_w$ lies in the set $\{ x : x_i < x_j \text{ for } i <_P j \}$ exactly when $w$ is a linear extension of $P$. In volume D11, Olympiad Combinatorics, the count of the pieces of the plane cut by lines is a classical problem, and @exr:zsl-planes gives the largest number of pieces.
 
 ## Other books
 

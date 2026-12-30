@@ -1,0 +1,9 @@
+# The labels of figs/D15/d15-dimr-tables.py in Vietnamese.
+'table 1': 'bảng 1'
+'table 2': 'bảng 2'
+'table 3': 'bảng 3'
+'bits 1, 8': 'bit 1, 8'
+'bits 3, 6': 'bit 3, 6'
+'bits 4, 7': 'bit 4, 7'
+alt:
+  d15-dimr-tables: "Ba hàng, mỗi hàng gồm bốn ô, một hàng cho mỗi bảng băm. Phía trên các cột là các khóa 00, 01, 10 và 11, và chữ q đứng phía trên cột 00. Bảng 1 đọc các bit 1 và 8: thùng 00 được tô bóng và rỗng, thùng 01 chứa b, d, f và p, thùng 10 chứa a, c và e, và thùng 11 rỗng. Bảng 2 đọc các bit 3 và 6: thùng 00 được tô bóng chứa p, thùng 01 chứa b, d và e, thùng 10 chứa a, c và f, và thùng 11 rỗng. Bảng 3 đọc các bit 4 và 7: thùng 00 được tô bóng chứa e và p, thùng 01 chứa b và c, thùng 10 chứa a và d, và thùng 11 chứa f."

@@ -14,7 +14,7 @@ Then we ask for more than one good assignment: we want a uniform random one. If 
 
 After this chapter you can:
 
-- run the resampling algorithm and the procedure Fix by hand, and write the log of a run;
+- run the resampling algorithm and the procedure Fix by hand, and write the record of a run;
 - prove that random bits cannot be compressed, and use this to bound the time of an algorithm;
 - prove that Fix stops after fewer than $m + 1$ calls in the mean when each clause meets at most $2^{k-3} - 1$ others;
 - compute the sums $q_I$ of Shearer for small dependency graphs;
