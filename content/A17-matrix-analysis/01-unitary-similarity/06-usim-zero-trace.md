@@ -2,7 +2,7 @@
 title: Trace zero
 ---
 
-The trace is the sum of the diagonal entries, and it does not change under similarity. A unitary similarity keeps the sum of the diagonal entries, and this section shows that it can move them as far as the sum allows. The convexity of the numerical range does the work, and a classical question on commutators gets a short answer.
+The trace is the sum of the diagonal entries, and it does not change under similarity. A unitary similarity keeps the sum of the diagonal entries, and this section shows that it can make them all equal. The convexity of the numerical range does the work, and a classical question on commutators gets a short answer.
 
 ## A zero diagonal
 

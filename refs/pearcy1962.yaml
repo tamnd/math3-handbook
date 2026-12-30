@@ -8,4 +8,4 @@ year: 1962
 pages: 1405-1416
 doi: 10.2140/pjm.1962.12.1405
 open: true
-note: Shows that in Specht's theorem the words of length at most 2n^2 are enough for n x n matrices.
+note: Theorem 1 shows that in Specht's theorem the words of length at most 2n^2 are enough for n x n matrices.

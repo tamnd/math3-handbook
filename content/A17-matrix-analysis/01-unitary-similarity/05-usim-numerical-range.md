@@ -58,7 +58,7 @@ $$ \operatorname{Re}(e^{-i\theta}\langle x, Ax \rangle) = \langle x, H_\theta x 
 Equality holds exactly when $y_i = 0$ for each $i$ with $\mu_i < \mu_1$, that is, when $x$ is an eigenvector of $H_\theta$ for $\mu_1$.
 :::
 
-Each angle $\theta$ gives a half-plane that contains $W(A)$, and a point of $W(A)$ on its edge. @fig:usim-support shows eight of them. The points $\langle x_\theta, Ax_\theta \rangle$ for many angles trace the boundary of $W(A)$. The package `examples/A17/numrange` draws a numerical range in this way, with the Jacobi method for the top eigenvector of $H_\theta$.
+Each angle $\theta$ gives a half-plane that contains $W(A)$, and a point of $W(A)$ on its edge. @fig:usim-support shows eight of them. The points $\langle x_\theta, Ax_\theta \rangle$ lie on the boundary of $W(A)$, and the polygon through these points for many angles shows its shape. The package `examples/A17/numrange` draws a numerical range in this way, with the Jacobi method for the top eigenvector of $H_\theta$.
 
 ::: figure fig:usim-support {fig=a17-usim-support width=0.7}
 The numerical range of $A = \begin{pmatrix} 1 & 2 & 0 \\ 0 & i & 1 \\ 0 & 0 & -1 \end{pmatrix}$ (shaded) with its supporting lines for the eight angles $\theta = k\pi/4$. Each dot is the point $\langle x_\theta, Ax_\theta \rangle$ for the top eigenvector $x_\theta$ of $H_\theta$. The circles are the eigenvalues $1$, $i$ and $-1$.

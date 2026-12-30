@@ -16,7 +16,7 @@ The case $u = ts$ is @eq:usim-frobenius-invariant. The words in $s$ only give th
 Two matrices $A, B \in M_n$ are unitarily similar if and only if $\operatorname{tr} u(A, A^*) = \operatorname{tr} u(B, B^*)$ for every word $u$.
 :::
 
-We do not prove **Specht's theorem**, and no proof in this book uses it. Its proof uses the structure of the algebra of the polynomials in $A$ and $A^*$ [@specht1940; @hornjohnson2013, Chapter 2]. C. Pearcy showed in 1962 that the words of length at most $2n^2$ suffice [@pearcy1962]; we state this without proof too.
+We do not prove **Specht's theorem**, and no proof in this book uses it. Its proof uses the structure of the algebra of the polynomials in $A$ and $A^*$ [@specht1940; @hornjohnson2013, Chapter 2]. C. Pearcy showed in 1962 that the words of length at most $2n^2$ suffice [@pearcy1962, Theorem 1]; we state this without proof too.
 
 ## Two by two matrices
 
