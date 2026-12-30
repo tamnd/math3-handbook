@@ -51,7 +51,7 @@ Monte Carlo thô với cùng khối lượng tính toán, $N = 10 \cdot 1021 = 1
 @fig:qmcd-error-decay lặp lại phép so sánh với nhiều giá trị $n$. Các sai số Halton và sai số dàn giảm với tốc độ gần $n^{-1}$, so với $n^{-1/2}$ của Monte Carlo.
 
 ::: figure fig:qmcd-error-decay {fig=c13-qmcd-error-decay width=0.75}
-Các sai số với $h_5$ theo $n$, trên thang lôgarit. Monte Carlo: căn sai số bình phương trung bình chính xác $\sigma/\sqrt{n}$. Halton: sai số tuyệt đối của $n$ điểm Halton đầu tiên. Dàn: sai số chuẩn của mười phép dịch ngẫu nhiên của quy tắc dựng từng thành phần với $n$ nguyên tố. Các đường nét đứt có hệ số góc $-1/2$ và $-1$.
+Các sai số với $h_5$ theo $n$, trên thang lôgarit. Monte Carlo: căn sai số bình phương trung bình chính xác $\sigma/\sqrt{n}$. Halton: sai số tuyệt đối của $n$ điểm Halton đầu tiên. Dàn: sai số chuẩn của mười phép dịch ngẫu nhiên của quy tắc dàn theo cách dựng từng thành phần với $n$ nguyên tố. Các đường nét đứt có hệ số góc $-1/2$ và $-1$.
 :::
 
 ## Lưới xáo trộn

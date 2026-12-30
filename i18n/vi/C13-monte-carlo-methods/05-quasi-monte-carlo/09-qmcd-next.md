@@ -10,7 +10,7 @@ Các cận của @sec:qmcd-koksma và @sec:qmcd-halton tăng như $(\log n)^d/n$
 
 ## Số chiều hiệu dụng
 
-Nhiều hàm dưới dấu tích phân có số chiều danh nghĩa cao phụ thuộc vào các tọa độ của chúng theo một cách đơn giản. Mỗi tọa độ có thể ít quan trọng hơn tọa độ đứng trước nó, hoặc hàm có thể gần một tổng của các hàm chỉ phụ thuộc vào ít tọa độ. Caflisch, Morokoff và Owen [@caflisch1997] làm chính xác ý tưởng này bằng hai loại số chiều hiệu dụng; xem [@dick2013, Section 4.1]. Ta dùng một trong hai loại, cho các hàm dạng tích, khi nó có một dạng ngắn gọn.
+Nhiều hàm dưới dấu tích phân có số chiều danh nghĩa cao phụ thuộc vào các tọa độ của chúng theo một cách đơn giản. Mỗi tọa độ có thể ít quan trọng hơn tọa độ đứng trước nó, hoặc hàm có thể gần một tổng của các hàm chỉ phụ thuộc vào ít tọa độ. Caflisch, Morokoff và Owen [@caflisch1997] làm chính xác ý tưởng này bằng hai loại số chiều hiệu dụng; xem [@dick2013, Section 4.1]. Ta dùng một trong hai loại, cho các hàm dạng tích, vì với các hàm này nó có một dạng ngắn gọn.
 
 Cho $f(x) = \prod_{j=1}^d (1 + \phi_j(x_j))$ với $\int_0^1 \phi_j = 0$ và $v_j = \int_0^1 \phi_j^2 < \infty$. Khai triển tích:
 
@@ -30,7 +30,7 @@ Vậy $g_{100}$ là một hàm của 100 biến, nhưng hơn $99.9$ phần trăm
 
 ## Trọng số
 
-Sloan và Woźniakowski [@sloan1998] đưa ý tưởng này vào các không gian hàm. Họ gán cho tọa độ $j$ một trọng số $\gamma_j$, như trong không gian Korobov của @sec:qmcd-lattice. Theo dạng của [@dick2013, Theorem 4.1], với trọng dạng tích trong các không gian Sobolev có trọng của bài tổng quan đó, có những tập điểm có sai số xấu nhất bị chặn bởi một số không phụ thuộc vào $d$ khi và chỉ khi $\sum_j \gamma_j < \infty$. Với các trọng số bằng nhau, cận phải tăng theo $d$; các trọng số $\gamma_j = 1/j$ không thỏa mãn điều kiện, nhưng chỉ vừa sát. Để có một tốc độ gần $n^{-1}$ không phụ thuộc vào $d$, điều kiện mạnh hơn $\sum_j \gamma_j^{1/2} < \infty$ là đủ [@dick2013, Section 4.1]. @thm:qmcd-cbc là một kết quả cùng loại cho không gian Korobov, và cách dựng của nó là tường minh.
+Sloan và Woźniakowski [@sloan1998] đưa ý tưởng này vào các không gian hàm. Họ gán cho tọa độ $j$ một trọng số $\gamma_j$, như trong không gian Korobov của @sec:qmcd-lattice. Theo dạng của [@dick2013, Theorem 4.1], với trọng số dạng tích trong các không gian Sobolev có trọng của bài tổng quan đó, có những tập điểm có sai số xấu nhất bị chặn bởi một số không phụ thuộc vào $d$ khi và chỉ khi $\sum_j \gamma_j < \infty$. Với các trọng số bằng nhau, cận phải tăng theo $d$; các trọng số $\gamma_j = 1/j$ không thỏa mãn điều kiện, nhưng chỉ thiếu một chút. Để có một tốc độ gần $n^{-1}$ không phụ thuộc vào $d$, điều kiện mạnh hơn $\sum_j \gamma_j^{1/2} < \infty$ là đủ [@dick2013, Section 4.1]. @thm:qmcd-cbc là một kết quả cùng loại cho không gian Korobov, và cách dựng của nó là tường minh.
 
 Với $g_d$, hệ số của $x_j$ là $1/j$, nên ta dựng dàn với $\gamma_j = 1/j$. Chương trình chạy cách dựng của @sec:qmcd-lattice với $n = 1021$ và $\alpha = 1$, và áp dụng mười phép dịch ngẫu nhiên với hạt giống $(2026, 9)$. Nó cũng áp dụng $1021$ điểm Halton đầu tiên. Monte Carlo với cùng $10 \cdot 1021 = 10210$ giá trị sẽ có sai số chuẩn $\sigma(g_d)/\sqrt{10210}$.
 

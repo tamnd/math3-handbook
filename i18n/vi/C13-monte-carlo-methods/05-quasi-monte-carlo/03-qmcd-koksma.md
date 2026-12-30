@@ -30,10 +30,10 @@ Bất đẳng thức này không thể làm tốt hơn. Với $0 < a < 1$, hàm 
 
 ## Đồng nhất thức của Hlawka và Zaremba
 
-Trong $d$ chiều, biến phân Jordan có nhiều cách tương tự. Cách phù hợp với độ lệch sao đo mỗi đạo hàm riêng hỗn hợp trên mặt của hình lập phương mà tại đó các tọa độ còn lại bằng $1$. Với $u \subseteq \{1, \dots, d\}$, ta viết $(x_u; 1)$ cho điểm có tọa độ $x_j$ với $j \in u$ và tọa độ $1$ với $j \notin u$. Đạo hàm $\partial^u f$ lấy một lần theo mỗi tọa độ của $u$, theo thứ tự chỉ số giảm dần.
+Trong $d$ chiều, biến phân Jordan có nhiều cách mở rộng. Cách mở rộng hợp với độ lệch sao đo mỗi đạo hàm riêng hỗn hợp trên mặt của hình lập phương mà tại đó các tọa độ còn lại bằng $1$. Với $u \subseteq \{1, \dots, d\}$, ta viết $(x_u; 1)$ cho điểm có tọa độ $x_j$ với $j \in u$ và tọa độ $1$ với $j \notin u$. Đạo hàm $\partial^u f$ lấy một lần theo mỗi tọa độ của $u$, theo thứ tự chỉ số giảm dần.
 
 ::: definition def:qmcd-hardy-krause (Biến phân theo nghĩa Hardy và Krause) {lean="none: a definition of this chapter; not in Mathlib"}
-Cho $f$ có các đạo hàm $\partial^u f$ liên tục trên $[0, 1]^d$ với mọi $u \subseteq \{1, \dots, d\}$. Ta gọi đại lượng sau là **biến phân theo nghĩa Hardy và Krause** của $f$, hay biến phân Hardy-Krause của $f$:
+Cho $f$ có các đạo hàm $\partial^u f$ liên tục trên $[0, 1]^d$ với mọi $u \subseteq \{1, \dots, d\}$. Ta gọi đại lượng sau là **biến phân theo nghĩa Hardy và Krause** của $f$, gọi tắt là biến phân Hardy-Krause:
 
 $$ V_{\mathrm{HK}}(f) = \sum_{\emptyset \ne u \subseteq \{1, \dots, d\}} \int_{[0, 1]^{\lvert u \rvert}} \lvert \partial^u f(x_u; 1) \rvert \, dx_u . $$
 :::

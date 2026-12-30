@@ -47,7 +47,7 @@ $$ D_2 \ge \frac{\sqrt{m + 1}}{64 \sqrt{2} \, n} \ge c \, \frac{\sqrt{\log n}}{n
 ::: proof
 *Kế hoạch.* Với mỗi dạng $r$ có diện tích $2^{-m}$, hơn một nửa trong $2^m$ hình chữ nhật không chứa điểm nào. Trên một hình chữ nhật rỗng, $A([0, a))$ là một hàm của $a_1$ cộng với một hàm của $a_2$, nên hệ số Haar của nó bằng $0$ và chỉ còn số hạng thể tích. Cộng các hàm Haar của các hình chữ nhật rỗng thuộc mọi dạng thành một hàm thử $F$, và áp dụng bất đẳng thức Cauchy-Schwarz cho $\langle \delta, F \rangle$.
 
-*Bước 1.* Vì $2n < 2^m$, ta có $n < 2^{m-1}$. $2^m$ hình chữ nhật dạng $r$ rời nhau, và nhiều nhất $n$ hình trong số đó chứa một điểm. Vậy số $E_r$ các hình chữ nhật rỗng dạng $r$ thỏa mãn $E_r \ge 2^m - n > 2^{m-1}$.
+*Bước 1.* Vì $2n < 2^m$, ta có $n < 2^{m-1}$. $2^m$ hình chữ nhật dạng $r$ rời nhau, và nhiều nhất $n$ hình trong số đó chứa điểm. Vậy số $E_r$ các hình chữ nhật rỗng dạng $r$ thỏa mãn $E_r \ge 2^m - n > 2^{m-1}$.
 
 *Bước 2.* Cho $R = I \times J$ rỗng và $a \in R$. Với mỗi điểm $x_i$, số hạng $\mathbb{1}\{x_{i1} < a_1\} \mathbb{1}\{x_{i2} < a_2\}$ của $A([0, a))$ có một trong hai dạng. Nếu $x_{i1} \notin I$ thì $\mathbb{1}\{x_{i1} < a_1\}$ như nhau với mọi $a_1 \in I$, vì $x_{i1}$ nằm bên trái $I$, hoặc tại hay bên phải đầu mút phải của $I$. Khi đó số hạng chỉ là một hàm của $a_2$. Nếu $x_{i1} \in I$ thì $x_{i2} \notin J$, vì $R$ rỗng, và số hạng chỉ là một hàm của $a_1$. Theo phần 3 của @lem:qmcd-haar, $\langle h_R, A([0, \cdot)) \rangle = 0$, và theo phần 2,
 

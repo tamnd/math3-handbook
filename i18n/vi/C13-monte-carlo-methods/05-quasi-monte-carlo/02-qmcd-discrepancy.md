@@ -79,7 +79,7 @@ Vậy $\limsup_n \lvert Q_n(f) - \pi(f) \rvert \le 2\varepsilon$ với mọi $\v
 
 $$ D^*_n \le \max_{g} \lvert \delta_n(g) \rvert + \frac{d}{m} , $$
 
-trong đó $g$ chạy qua $(m + 1)^d$ điểm có mọi tọa độ thuộc $\{0, 1/m, \dots, 1\}$. Giá trị lớn nhất của hữu hạn dãy dần đến $0$ cũng dần đến $0$, nên $\limsup_n D^*_n \le d/m$ với mọi $m$.
+trong đó $g$ chạy qua $(m + 1)^d$ điểm có mọi tọa độ thuộc $\{0, 1/m, \dots, 1\}$. Giá trị lớn nhất của một số hữu hạn dãy dần đến $0$ cũng dần đến $0$, nên $\limsup_n D^*_n \le d/m$ với mọi $m$.
 :::
 
 Năm 1916, Weyl chứng minh rằng với mọi số vô tỉ $\alpha$, dãy các phần lẻ $\{k\alpha\}$, $k = 0, 1, \dots$, phân bố đều trong $[0, 1)$ [@weyl1916]. Mệnh đề trên không cho tốc độ hội tụ. Phần còn lại của chương nói về tốc độ, và bất đẳng thức của @sec:qmcd-koksma biến một tốc độ của $D^*_n$ thành một tốc độ của sai số.

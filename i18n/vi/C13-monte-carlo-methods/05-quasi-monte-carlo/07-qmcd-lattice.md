@@ -52,7 +52,7 @@ $$ Q_n(f) = \sum_{h \in \mathbb{Z}^d} \hat{f}(h) \, \frac{1}{n} \sum_{k=0}^{n-1}
 theo @prop:qmcd-character-sum. Trừ đi $\hat{f}(0)$.
 :::
 
-Vậy dàn là tốt khi $L^\perp$ không có vectơ khác không nào nhỏ, vì với một hàm trơn $f$, các hệ số $\hat{f}(h)$ chỉ lớn khi $h$ nhỏ. Một độ đo cổ điển khi $d = 2$ là chỉ số Zaremba $\rho = \min \{ \max(1, \lvert h_1 \rvert) \max(1, \lvert h_2 \rvert) : h \in L^\perp \setminus \{0\} \}$ [@zaremba1968]. Với $n = 55$ và $z = (1, 34)$, vectơ $(21, 1)$ thuộc $L^\perp$, vì $21 + 34 = 55$, và chương trình tìm được $\rho = 21$. Với vectơ xấu $z = (1, 1)$, cả 55 điểm nằm trên đường chéo, $(-1, 1) \in L^\perp$ và $\rho = 1$.
+Vậy dàn là tốt khi $L^\perp$ không có vectơ khác không nào nhỏ, vì với một hàm trơn $f$, các hệ số $\hat{f}(h)$ chỉ lớn khi $h$ nhỏ. Một thước đo cổ điển khi $d = 2$ là chỉ số Zaremba $\rho = \min \{ \max(1, \lvert h_1 \rvert) \max(1, \lvert h_2 \rvert) : h \in L^\perp \setminus \{0\} \}$ [@zaremba1968]. Với $n = 55$ và $z = (1, 34)$, vectơ $(21, 1)$ thuộc $L^\perp$, vì $21 + 34 = 55$, và chương trình tìm được $\rho = 21$. Với vectơ xấu $z = (1, 1)$, cả 55 điểm nằm trên đường chéo, $(-1, 1) \in L^\perp$ và $\rho = 1$.
 
 ::: figure fig:qmcd-lattice {fig=c13-qmcd-lattice width=0.85}
 Bên trái: dàn Fibonacci với $n = 55$ và $z = (1, 34)$. Bên phải: dàn đối ngẫu $L^\perp$ trong cửa sổ $[-25, 25]^2$, với gốc tọa độ vẽ rỗng. Mọi vectơ đối ngẫu khác không có $\max(1, \lvert h_1 \rvert) \max(1, \lvert h_2 \rvert) \ge 21$, nên quy tắc tính đúng tích phân của mọi tần số thấp.
@@ -60,7 +60,7 @@ Bên trái: dàn Fibonacci với $n = 55$ và $z = (1, 34)$. Bên phải: dàn �
 
 ## Không gian Korobov có trọng
 
-Để so sánh các vectơ sinh, ta cần một lớp hàm và sai số xấu nhất trên lớp đó. Ta dùng không gian Korobov có trọng của Dick, Kuo và Sloan [@dick2013, Section 5.8], với trọng dạng tích. Cho $\alpha > 1/2$ là độ trơn và $\gamma_1 \ge \gamma_2 \ge \dots > 0$ là các trọng số. Với $h \in \mathbb{Z}^d$, đặt
+Để so sánh các vectơ sinh, ta cần một lớp hàm và sai số xấu nhất trên lớp đó. Ta dùng không gian Korobov có trọng của Dick, Kuo và Sloan [@dick2013, Section 5.8], với trọng số dạng tích. Cho $\alpha > 1/2$ là độ trơn và $\gamma_1 \ge \gamma_2 \ge \dots > 0$ là các trọng số. Với $h \in \mathbb{Z}^d$, đặt
 
 $$ r(h) = \prod_{j : h_j \ne 0} \frac{\lvert h_j \rvert^{2\alpha}}{\gamma_j} , $$
 
@@ -88,7 +88,7 @@ Có $(n - 1)^d$ vectơ sinh, quá nhiều để tìm hết. Cách dựng tiếp 
 Trong **cách dựng từng thành phần** (component-by-component construction), ta đặt $z_1 = 1$. Với $s = 2, \dots, d$, ta giữ $z_1, \dots, z_{s-1}$ và chọn $z_s \in \{1, \dots, n - 1\}$ làm nhỏ nhất bình phương sai số xấu nhất $e_{n,s}^2(z_1, \dots, z_s)$ của quy tắc trong $s$ tọa độ đầu.
 :::
 
-Theo (1), nếu ta lưu các tích theo các tọa độ trước, thì một bước tốn $O(n^2)$ phép tính, nên cả cách dựng tốn $O(d n^2)$. Một phiên bản nhanh dùng phép biến đổi Fourier nhanh tốn $O(d n \log n)$ [@dick2013, Section 5.5]. Định lý tiếp theo là trường hợp $n$ nguyên tố và trọng dạng tích của [@dick2013, Theorem 5.12].
+Theo (1), nếu ta lưu các tích theo các tọa độ trước, thì một bước tốn $O(n^2)$ phép tính, nên cả cách dựng tốn $O(d n^2)$. Một phiên bản nhanh dùng phép biến đổi Fourier nhanh tốn $O(d n \log n)$ [@dick2013, Section 5.5]. Định lý tiếp theo là trường hợp $n$ nguyên tố và trọng số dạng tích của [@dick2013, Theorem 5.12].
 
 ::: theorem thm:qmcd-cbc (Cận sai số của cách dựng từng thành phần) {lean="none: not in Mathlib"}
 Cho $n$ nguyên tố, $\alpha > 1/2$, và cho $z$ đến từ cách dựng từng thành phần. Khi đó với mọi $s \le d$ và mọi $\lambda \in (1/(2\alpha), 1]$,
@@ -130,7 +130,7 @@ Hai tổng cùng nhau chạy qua mọi $u \subseteq \{1, \dots, s\}$ khác rỗn
 Lấy $\lambda$ gần $1/(2\alpha)$. Khi đó cận có bậc $n^{-1/\lambda}$, gần $n^{-2\alpha}$ với $e_n^2$ và gần $n^{-\alpha}$ với $e_n$. Hằng số không phụ thuộc vào $d$ khi $\sum_j \gamma_j^\lambda < \infty$, vì khi đó tích hội tụ khi $d \to \infty$. Đây là kết quả đầu tiên trong chương này mà cận sai số không tăng theo số chiều. Với $n = 31$, $d = 4$, $\alpha = 1$ và $\gamma_j = 1/j^2$, chương trình tìm được $z = (1, 12, 7, 5)$ với $e_{31,4}^2 = 0.127999$. Cận của @thm:qmcd-cbc tại $\lambda = 1$ là $0.395705$. Một phép tìm đầy đủ trên cả $30^3$ vectơ có $z_1 = 1$ cho cùng giá trị nhỏ nhất, tại 8 vectơ $(1, \pm 12, \pm 7, \pm 5)$ modulo 31.
 
 ::: pitfall pit:qmcd-lattice-periodic (Các quy tắc dàn cần hàm dưới dấu tích phân tuần hoàn)
-Công thức sai số cần một chuỗi Fourier hội tụ tuyệt đối. Một hàm trơn $f$ nhận các giá trị khác nhau trên hai mặt đối diện của hình lập phương có các hệ số chỉ giảm như $1/\lvert h_j \rvert$, và quy tắc mất bậc cao của nó. Hãy làm cho $f$ tuần hoàn bằng một phép đổi biến [@dick2013, Section 5.10], hoặc dùng một phép dịch ngẫu nhiên (@sec:qmcd-randomized). Với $f$ không tuần hoàn có các đạo hàm riêng hỗn hợp cấp một bình phương khả tích, một quy tắc dàn dựng từng thành phần với phép dịch ngẫu nhiên có sai số bình phương trung bình bậc gần $n^{-2}$ [@dick2013, Theorem 5.8].
+Công thức sai số cần một chuỗi Fourier hội tụ tuyệt đối. Một hàm trơn $f$ nhận các giá trị khác nhau trên hai mặt đối diện của hình lập phương có các hệ số chỉ giảm như $1/\lvert h_j \rvert$, và quy tắc mất bậc cao của nó. Hãy làm cho $f$ tuần hoàn bằng một phép đổi biến [@dick2013, Section 5.10], hoặc dùng một phép dịch ngẫu nhiên (@sec:qmcd-randomized). Với $f$ không tuần hoàn có các đạo hàm riêng hỗn hợp cấp một bình phương khả tích, một quy tắc dàn theo cách dựng từng thành phần, được dịch ngẫu nhiên, có sai số bình phương trung bình bậc gần $n^{-2}$ [@dick2013, Theorem 5.8].
 :::
 
 ::: check chk:qmcd-lattice

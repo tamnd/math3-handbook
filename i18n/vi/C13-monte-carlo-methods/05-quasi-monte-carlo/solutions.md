@@ -59,7 +59,7 @@ reviewed_by: ""
 
 ::: answer chk:qmcd-randomized
 
-1. $n$ giá trị $f(\{x_i + \Delta\})$ đến từ một phép dịch, nên chúng phụ thuộc nhau, và phương sai mẫu của chúng là một ước lượng của $\operatorname{Var} f(X)$ với một biến $X$ có phân phối đều. Đó là phương sai của Monte Carlo thông thường. Quy tắc có phương sai của phần 2, có thể nhỏ hơn nhiều. Một ước lượng trung thực cần các lần lặp độc lập.
+1. $n$ giá trị $f(\{x_i + \Delta\})$ đến từ một phép dịch, nên chúng phụ thuộc nhau, và phương sai mẫu của chúng là một ước lượng của $\operatorname{Var} f(X)$ với một biến $X$ có phân phối đều. Đó là phương sai của Monte Carlo thông thường. Quy tắc có phương sai của phần 2, có thể nhỏ hơn nhiều. Một ước lượng trung thực cần các bản sao độc lập.
 2. Mười phép dịch dùng $10 \cdot 1021 = 10210$ giá trị, và lần chạy Monte Carlo cũng dùng $N = 10210$ giá trị.
 3. Tính chất lưới phụ thuộc vào vị trí của các điểm so với biên của các khoảng sơ cấp, và một phép dịch đưa các điểm qua các biên đó. Phép xáo trộn Owen biến mỗi khoảng sơ cấp thành một khoảng sơ cấp cùng dạng, như một song ánh giữa các khoảng của mỗi dạng. Vậy số điểm trong mỗi khoảng của mỗi dạng được giữ nguyên.
 :::
@@ -67,7 +67,7 @@ reviewed_by: ""
 ::: answer chk:qmcd-next
 
 1. Chương trình cho tỉ phần $0.999671$ với các phần có cấp không quá 2, nên tỉ phần của cấp 3 trở lên là $1 - 0.999671 = 3.29 \cdot 10^{-4}$.
-2. Tọa độ $j$ của các điểm Halton dùng số nguyên tố thứ $j$ làm cơ số, và các cơ số lớn cho các phép chiếu hai chiều kém, như trong @fig:qmcd-halton-projections. Dàn dựng từng thành phần chọn mỗi tọa độ mới cho phù hợp với các trọng số.
+2. Tọa độ $j$ của các điểm Halton dùng số nguyên tố thứ $j$ làm cơ số, và các cơ số lớn cho các phép chiếu hai chiều kém, như trong @fig:qmcd-halton-projections. Dàn theo cách dựng từng thành phần chọn mỗi tọa độ mới cho phù hợp với các trọng số.
 3. $\sum_j 1/j^2 = \zeta(2) < \infty$, nên điều kiện đúng với $\gamma_j = 1/j^2$. Chuỗi điều hòa $\sum_j 1/j$ phân kỳ, nên điều kiện không đúng với $\gamma_j = 1/j$.
 :::
 

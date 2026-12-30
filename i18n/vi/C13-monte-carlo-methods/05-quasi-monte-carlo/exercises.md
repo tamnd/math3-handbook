@@ -43,7 +43,7 @@ Biến phân Vitali là cận trên đúng của những tổng như vậy theo 
 :::
 
 ::: exercise exr:qmcd-vdc-sequence {level=2}
-Chỉ ra rằng dãy van der Corput cơ số $b$ là một dãy $(0, 1)$ trong cơ số $b$. Dùng sự kiện rằng $m$ chữ số đầu của $\varphi_b(i)$ và $m$ chữ số của $i \bmod b^m$ xác định lẫn nhau.
+Chỉ ra rằng dãy van der Corput cơ số $b$ là một dãy $(0, 1)$ trong cơ số $b$. Dùng sự kiện rằng $m$ chữ số đầu của $\varphi_b(i)$ và $i \bmod b^m$ xác định lẫn nhau.
 :::
 
 ::: exercise exr:qmcd-dual-lattice {level=2}
@@ -103,4 +103,4 @@ example (b : ℕ) (hb : 2 ≤ b) : Function.Injective (radInv b) := by
 - Với các điểm Halton trong các cơ số 2 và 3 và $n = 1000$, cận của @thm:qmcd-halton-bound khoảng 24 lần giá trị thật của $n D^*_n$. Vì sao người ta vẫn dùng những cận như vậy? Chúng cho bạn biết điều gì, và không cho bạn biết điều gì?
 - Một đồng nghiệp báo cáo một ước lượng tựa Monte Carlo với “sai số $10^{-6}$”. Bạn hỏi lại câu gì? Phương pháp nào của @sec:qmcd-randomized cho một câu trả lời trung thực?
 - *Dạy lại cho người khác.* Vẽ @fig:qmcd-nets lên bảng. Chỉ ra rằng mỗi họ trong năm họ hộp có diện tích $1/16$ có một điểm trong mỗi hộp, rồi dịch các điểm theo một vectơ nhỏ và đếm lại.
-- Dự án: Với hàm dưới dấu tích phân của kho ví dụ $g_d$ của @sec:qmcd-next, hãy chạy một dàn dựng từng thành phần và các điểm Halton, mỗi tập với mười phép dịch ngẫu nhiên, cho $d = 5, 20, 50$. Vẽ các sai số chuẩn theo $n$ và khớp các hệ số góc.
+- Dự án: Với hàm dưới dấu tích phân của kho ví dụ $g_d$ của @sec:qmcd-next, hãy chạy một dàn theo cách dựng từng thành phần và các điểm Halton, mỗi tập với mười phép dịch ngẫu nhiên, cho $d = 5, 20, 50$. Vẽ các sai số chuẩn theo $n$ và khớp các hệ số góc.

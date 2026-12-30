@@ -39,7 +39,7 @@ $$ \begin{aligned} & (0, 0), (8, 1), (4, 2), (12, 3), (2, 4), (10, 5), (6, 6), (
 Lấy một khoảng sơ cấp dạng $2^{-k} \times 2^{k-4}$. Điều kiện trên $x_{i2} = i/16$ cố định $4 - k$ chữ số nhị phân cao nhất của $i$. Điều kiện trên $x_{i1} = \varphi_2(i)$ cố định $k$ chữ số thấp nhất, vì $k$ chữ số nhị phân đầu tiên của $\varphi_2(i)$ là $k$ chữ số thấp nhất của $i$ theo thứ tự ngược lại. Vậy có đúng một $i$ thỏa mãn cả hai điều kiện, và các điểm tạo thành một lưới $(0, 4, 2)$. @fig:qmcd-nets cho thấy lưới này cùng với các hộp thuộc hai trong năm dạng. Chương trình tìm được $16 D^*_{16} = 2.75$.
 
 ::: figure fig:qmcd-nets {fig=c13-qmcd-nets width=0.9}
-Lưới $(0, 4, 2)$ $(\varphi_2(i), i/16)$ trong cơ số 2. Bên trái: 16 khoảng sơ cấp dạng $\frac{1}{4} \times \frac{1}{4}$. Bên phải: 16 khoảng dạng $\frac{1}{8} \times \frac{1}{2}$. Mỗi khoảng chứa đúng một điểm.
+Lưới $(0, 4, 2)$ gồm các điểm $(\varphi_2(i), i/16)$ trong cơ số 2. Bên trái: 16 khoảng sơ cấp dạng $\frac{1}{4} \times \frac{1}{4}$. Bên phải: 16 khoảng dạng $\frac{1}{8} \times \frac{1}{2}$. Mỗi khoảng chứa đúng một điểm.
 :::
 
 ::: proposition prop:qmcd-net-exact (Lưới tính đúng tích phân trên các khoảng sơ cấp) {lean="none: not in Mathlib"}
@@ -96,7 +96,7 @@ $$ m_k = 2 a_1 m_{k-1} \oplus 2^2 a_2 m_{k-2} \oplus \dots \oplus 2^{e-1} a_{e-1
 
 trong đó $\oplus$ là phép hoặc loại trừ trên các chữ số nhị phân. Các số chỉ hướng là $v_k = m_k/2^k$. Với $i = i_0 + 2 i_1 + 4 i_2 + \dots$, tọa độ $j$ của $x_i$ là $i_0 v_1 \oplus i_1 v_2 \oplus i_2 v_3 \oplus \dots$, với $\oplus$ trên các chữ số nhị phân sau dấu chấm. Tọa độ thứ nhất có mọi $m_k = 1$; đó là dãy van der Corput.
 
-Cách chọn các $m_k$ quyết định chất lượng của các phép chiếu hai chiều. Joe và Kuo đã tìm các giá trị tốt [@joe2008]. Dưới đây là các dòng đầu của bảng `new-joe-kuo-6.21201` của họ, với $s = e$ là bậc và $a$ là số nhị phân $a_1 a_2 \cdots a_{e-1}$:
+Cách chọn các $m_k$ ảnh hưởng đến chất lượng của các phép chiếu hai chiều. Joe và Kuo đã tìm các giá trị tốt [@joe2008]. Dưới đây là các dòng đầu của bảng `new-joe-kuo-6.21201` của họ, với $s = e$ là bậc và $a$ là số nhị phân $a_1 a_2 \cdots a_{e-1}$:
 
 | tọa độ | $e$ | $a$ | $m_1, \dots, m_e$ |
 | --- | --- | --- | --- |

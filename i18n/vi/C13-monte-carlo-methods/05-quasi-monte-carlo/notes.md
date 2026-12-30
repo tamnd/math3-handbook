@@ -16,7 +16,7 @@ J. H. Halton dựng các dãy của mình với các cơ số nguyên tố cùng
 
 ## Đi tiếp từ đây
 
-Chương 6 rời hình lập phương: nó lấy mẫu những phân phối mà ta chỉ biết sai khác một hằng số, bằng các xích Markov. Cuốn sách dự kiến về định lượng độ bất định cần các quy tắc dàn với phép dịch ngẫu nhiên của @sec:qmcd-randomized cho các phương trình eliptic có hệ số phụ thuộc vào đếm được tham số có phân phối đều. Kuo, Schwab và Sloan chặn sai số của chúng bằng một hằng số không phụ thuộc vào số tham số [@kuo2012], và một phiên bản đa mức làm giảm chi phí [@kuo2015].
+Chương 6 rời hình lập phương: nó lấy mẫu những phân phối mà ta chỉ biết sai khác một hằng số, bằng các xích Markov. Cuốn sách dự kiến về định lượng độ bất định cần các quy tắc dàn với phép dịch ngẫu nhiên của @sec:qmcd-randomized cho các phương trình eliptic có hệ số phụ thuộc vào một họ đếm được các tham số có phân phối đều. Kuo, Schwab và Sloan chặn sai số của chúng bằng một hằng số không phụ thuộc vào số tham số [@kuo2012], và một phiên bản đa mức làm giảm chi phí [@kuo2015].
 
 ## Sách khác
 
