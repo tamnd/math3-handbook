@@ -69,7 +69,7 @@ We need $\frac{60 - c}{50 - c} = 3$, so $60 - c = 150 - 3c$ and $c = 45$. For th
 
 (b) Men: $\frac{825 + 560}{2691} \approx 51.5\%$. Women: $\frac{108 + 25}{1835} \approx 7.2\%$.
 
-(c) The total rate of the men is a weighted mean with about half of the weight on A and B, which admitted more than 60% of their applicants. The total rate of the women puts almost all the weight on departments that admitted at most 35%.
+(c) The total rate of the men is a weighted mean with about half of the weight on A and B, which admitted more than 60% of their applicants. The total rate of the women puts almost all the weight on departments that admitted about 35% or less.
 :::
 
 ::: solution exr:mis-make

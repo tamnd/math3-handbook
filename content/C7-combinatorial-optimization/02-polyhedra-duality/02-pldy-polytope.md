@@ -16,6 +16,9 @@ The three matchings cost 7, 4 and 6, so the second one is best. To use linear pr
 Let $E$ be a finite set and $F \subseteq E$. The **incidence vector** of $F$ is the vector $\chi^F \in \mathbb{R}^E$ with $\chi^F_e = 1$ for $e \in F$ and $\chi^F_e = 0$ for $e \in E \setminus F$. For $x \in \mathbb{R}^E$ we write $x(F) = \sum_{e \in F} x_e$.
 :::
 
+::: lean def:pldy-incidence-vector
+:::
+
 The coordinates of $\mathbb{R}^E$ have the elements of $E$ as names. In the example $E$ is the set of six roads, and the three matchings are
 $$ (1, 0, 0, 0, 0, 1), \qquad (0, 1, 0, 0, 1, 0), \qquad (0, 0, 1, 1, 0, 0) $$
 in the order $12, 13, 14, 23, 24, 34$. We write costs, multipliers and other coefficient vectors as rows and points as columns. So $cx = \sum_e c_e x_e$ is a number, and
@@ -28,9 +31,12 @@ $$ P_{\mathcal{F}} = \operatorname{conv} \{ \chi^F : F \in \mathcal{F} \} \subse
 It is empty if $\mathcal{F}$ is empty.
 :::
 
+::: lean def:pldy-polytope-of-problem
+:::
+
 This is a [[polytope|polytope]] as in C4, since $\mathcal{F}$ is a finite family. The next statement says that it is the right object for a problem with a linear cost.
 
-::: proposition prop:pldy-linear-over-hull (A linear function over a hull) {lean="none: exercise exr:pldy-lean-hull-min proves a part"}
+::: proposition prop:pldy-linear-over-hull (A linear function over a hull)
 1. Let $S \subseteq \mathbb{R}^n$ be finite and not empty, and let $c$ be a row vector. Then $\min \{cx : x \in \operatorname{conv} S\}$ exists, and it is equal to $\min \{cs : s \in S\}$. The points of $\operatorname{conv} S$ with the smallest value form the hull of the points of $S$ with this value. The same holds for the maximum.
 2. Let $\mathcal{F}$ be a family of subsets of a finite set $E$. The corners of $P_{\mathcal{F}}$ are the incidence vectors $\chi^F$ with $F \in \mathcal{F}$, and each of them is a corner.
 :::
@@ -40,6 +46,9 @@ This is a [[polytope|polytope]] as in C4, since $\mathcal{F}$ is a finite family
 $$ cx - \mu = \sum_{s \in S} \lambda_s (cs - \mu) \ge 0 , $$
 because each term is a product of two numbers that are at least 0. The value $\mu$ is attained at a point of $S$. The sum is 0 exactly when $\lambda_s = 0$ for each $s$ with $cs > \mu$. Then $x$ is in the hull of the points with $cs = \mu$. Conversely, $cx = \mu$ for each $x$ in this hull. For the maximum, take $-c$.
 2. First let $F \in \mathcal{F}$, and let $\chi^F$ be the midpoint of two points $p, q \in P_{\mathcal{F}}$. All points of $P_{\mathcal{F}}$ have coordinates from 0 to 1. A mean of two such numbers is 0 only if both are 0, and it is 1 only if both are 1. So $p = q = \chi^F$, and $\chi^F$ is a corner. Now let $x$ be a corner, and write $x = \sum_F \lambda_F \chi^F$ as a convex combination. Take a set $G$ with $\lambda_G > 0$. If $\lambda_G = 1$, then $x = \chi^G$. If $\lambda_G < 1$, then $x = \lambda_G \chi^G + (1 - \lambda_G) r$ with $r = \sum_{F \ne G} \frac{\lambda_F}{1 - \lambda_G} \chi^F \in P_{\mathcal{F}}$. Since $x$ is a corner, $\chi^G = r = x$.
+:::
+
+::: lean prop:pldy-linear-over-hull
 :::
 
 @fig:pldy-hull shows the example. Two of the incidence vectors differ in four coordinates by 1, so their distance is $\sqrt{4} = 2$. The polytope lies in a space with six dimensions, but it is a flat triangle.
@@ -52,12 +61,15 @@ The three perfect matchings of the complete graph with four vertices, as the cor
 
 We now look for the smallest value of $cx$ over a polytope. A linear program does this if we know a system of inequalities for the polytope. By @prop:cvxs-minkowski-weyl-bounded there is one with finitely many rows, but how do we find it for a whole family of problems? There is an easy half and a hard half. Write down linear conditions that each feasible set satisfies, and let $Q$ be the set of all $x$ with these conditions. Then $Q$ contains each $\chi^F$, and since $Q$ is convex, $P_{\mathcal{F}} \subseteq Q$. So the smallest value of $cx$ over $Q$ is the value of a relaxation (@def:gopt-relaxation). The hard half is $Q \subseteq P_{\mathcal{F}}$, "no inequality is missing". For the polyhedra of this volume we use the corners.
 
-::: corollary cor:pldy-right-system (When a system is right) {lean="none: a short consequence of the proposition"}
+::: corollary cor:pldy-right-system (When a system is right)
 Let $Q = \{x \in \mathbb{R}^E : Ax \le b\}$ be bounded, and let the corners of $Q$ be exactly the vectors $\chi^F$ with $F \in \mathcal{F}$. Then $Q = P_{\mathcal{F}}$. If each corner of $Q$ is an integer point, $Q \subseteq [0, 1]^E$, and the integer points of $Q$ are the vectors $\chi^F$ with $F \in \mathcal{F}$, then also $Q = P_{\mathcal{F}}$.
 :::
 
 ::: proof
 A bounded polyhedron is the hull of its corners by @prop:cvxs-minkowski-weyl-bounded. This gives the first claim. In the second case each corner of $Q$ is an integer point of $Q$, so it is some $\chi^F$, and $Q \subseteq P_{\mathcal{F}}$. The other inclusion holds since $Q$ is convex and contains each $\chi^F$.
+:::
+
+::: lean cor:pldy-right-system
 :::
 
 ::: example ex:pldy-k4 (Perfect matchings of four towns)

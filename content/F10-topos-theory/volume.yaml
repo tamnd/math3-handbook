@@ -3,7 +3,7 @@ title: Topos Theory
 slug: topos-theory
 level: graduate
 year: 5
-budget: 400
+budget: 450
 prerequisites: [F2, F6]
 lean_lib: F10
 chapters:
@@ -18,4 +18,4 @@ chapters:
   - 09-cohen-topos
   - 10-classifying-toposes
   - 11-effective-topos
-  - 12-mathlib
+  - 12-topos-mathlib

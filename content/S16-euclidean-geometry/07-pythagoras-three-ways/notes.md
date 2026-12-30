@@ -16,7 +16,7 @@ James A. Garfield published his proof in the *New England Journal of Education* 
 
 Chapter 8 uses the theorem for chords and tangents of a circle, and Chapter 10 returns to the area proofs of this chapter with a firm base under them. Chapter 12 uses the distance formula @eq:pyt-distance for proofs with coordinates. With it, the condition that two lines are perpendicular becomes a condition on their slopes.
 
-In S19 the formulas of @thm:pyt-acute-obtuse become the cosine rule $c^2 = a^2 + b^2 - 2ab\cos C$, which holds for every triangle and contains the theorem of Pythagoras as the case $\cos 90^\circ = 0$. In S23 the length of a vector $(x_1, x_2, \ldots, x_n)$ in a space of any dimension is defined by $\sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$, following @prop:pyt-box. In the theory of numbers, the question of whole-number solutions of $x^n + y^n = z^n$ for $n \ge 3$ was Fermat's last theorem. Andrew Wiles proved in 1994 that there are none [@wiles1995].
+In S19 the formulas of @thm:pyt-acute-obtuse become the cosine rule $c^2 = a^2 + b^2 - 2ab\cos C$, which holds for every triangle and contains the theorem of Pythagoras as the case $\cos 90^\circ = 0$. In S23 the length of a vector $(x_1, x_2, \ldots, x_n)$ in a space of any dimension is defined by $\sqrt{x_1^2 + x_2^2 + \cdots + x_n^2}$, following @prop:pyt-box. In the theory of numbers, the question of positive whole-number solutions of $x^n + y^n = z^n$ for $n \ge 3$ was Fermat's last theorem. Andrew Wiles proved in 1994 that there are none [@wiles1995].
 
 ## Other books
 

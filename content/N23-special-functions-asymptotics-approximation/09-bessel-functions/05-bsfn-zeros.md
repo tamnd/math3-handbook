@@ -8,9 +8,12 @@ In the opening the zeros of $J_n$ were the tones of the drum and the dark rings 
 
 By @eq:bsfn-series we have $z^{-\nu} J_\nu(z) = 2^{-\nu} G_\nu(z^2)$, and $G_\nu$ is entire with $G_\nu(0) = 1/\Gamma(\nu + 1) \ne 0$. So the zeros of $J_\nu$ are the square roots of the zeros of $G_\nu$.
 
-::: theorem thm:bsfn-zeros (The zeros of $J_\nu$) {lean="none: Mathlib has no theorem on the zeros of Complex.besselJ"}
+::: theorem thm:bsfn-zeros (The zeros of $J_\nu$)
 Let $\nu > -1$. All zeros of the entire function $z^{-\nu} J_\nu(z)$ are real and simple, and there are infinitely many. They are the numbers $\pm j_{\nu,k}$, where
 $$ 0 < j_{\nu,1} < j_{\nu,2} < \cdots , \qquad j_{\nu,k} \to \infty . $$
+:::
+
+::: lean thm:bsfn-zeros
 :::
 
 The plan: the function $J_\nu(ar)$ is an eigenfunction on $0 < r < 1$ with the eigenvalue $a^2$, if $a$ is a zero. As for a symmetric matrix, an identity for two eigenfunctions shows that the eigenvalues are real.
@@ -34,7 +37,7 @@ The left side is positive, so $G_\nu'(a^2) \ne 0$. For $z \ne 0$ the derivative 
 
 The condition $\nu > -1$ is needed. For $-2 < \nu < -1$ two of the zeros are not real, and @exr:bsfn-hurwitz asks why.
 
-::: proposition prop:bsfn-interlacing (Interlacing) {lean="none: Mathlib has no theorem on the zeros of Complex.besselJ"}
+::: proposition prop:bsfn-interlacing (Interlacing)
 For $\nu > -1$ and $k \ge 1$
 $$ j_{\nu,k} < j_{\nu+1,k} < j_{\nu,k+1} . $$
 :::
@@ -43,6 +46,9 @@ $$ j_{\nu,k} < j_{\nu+1,k} < j_{\nu,k+1} . $$
 For $\nu \ge 0$ this is @ex:frob-interlace, and the argument works for $\nu > -1$. By @eq:bsfn-derivative
 $$ (x^{-\nu} J_\nu)' = -x^{-\nu} J_{\nu+1} , \qquad (x^{\nu+1} J_{\nu+1})' = x^{\nu+1} J_\nu . $$ {#eq:bsfn-two-derivatives}
 By the first formula, $J_\nu$ and $J_{\nu+1}$ have no common positive zero, because the zeros of $J_\nu$ are simple. By Rolle's theorem $J_{\nu+1}$ has a zero between two consecutive zeros of $J_\nu$. The function $x^{\nu+1} J_{\nu+1}(x)$ is $x^{2\nu+2}$ times a continuous function, so for $\nu > -1$ it is 0 at 0. By the second formula $J_\nu$ has a zero between 0 and $j_{\nu+1,1}$, and one between two consecutive zeros of $J_{\nu+1}$. Hence the zeros alternate, and $j_{\nu,1}$ is the first one.
+:::
+
+::: lean prop:bsfn-interlacing
 :::
 
 ## Where is zero number $k$?

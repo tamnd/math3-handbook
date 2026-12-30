@@ -58,7 +58,7 @@ The equation $a^2 + b^2 = c^2$ holds when $c$ is the hypotenuse, the side opposi
 :::
 
 ::: remark rem:pyt-parallel (Where the parallel axiom enters)
-Every proof of the theorem of Pythagoras needs the parallel axiom (@def:pll-axiom-parallel). The proof above uses it through the test AA, which needs the angle sum, and through the intercept theorem. Without the axiom the theorem is false. On the surface of a sphere, with great circles as lines, take the north pole and two points on the equator a quarter of the equator apart. The triangle they form has three right angles and three equal sides, so $a^2 + b^2 = 2c^2$, not $c^2$. Chapter 3 showed that Axioms 1 to 5 cannot prove the angle sum. They cannot prove the theorem of Pythagoras either.
+Every proof of the theorem of Pythagoras needs the parallel axiom (@def:pll-axiom-parallel). The proof above uses it through the test AA, which needs the angle sum, and through the intercept theorem. Without the axiom the theorem is false. On the surface of a sphere, with great circles as lines, take the north pole and two points on the equator a quarter of the equator apart. The triangle they form has three right angles and three equal sides, so $a^2 + b^2 = 2c^2$, not $c^2$. On a sphere other axioms fail too: many great circles pass through two opposite points, against Axiom 1 (@rem:pll-sphere). In the hyperbolic geometry of the notes to Chapter 3, only the parallel axiom fails. There $a^2 + b^2 < c^2$ in every right triangle; we do not prove this here. Chapter 3 showed that Axioms 1 to 5 cannot prove the angle sum. They cannot prove the theorem of Pythagoras either.
 :::
 
 ::: check chk:pyt-similar

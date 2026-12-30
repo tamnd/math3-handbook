@@ -1,0 +1,13 @@
+code: C23
+title: Toán sinh học
+slug: mathematical-biology
+level: graduate
+budget: 450
+prerequisites: [N9, N10, P4]
+lean_lib: C23
+chapters:
+  - 01-single-population
+source: content/C23-mathematical-biology/volume.yaml
+source_hash: "eaebe61f"
+translator: agent
+reviewed_by: ""

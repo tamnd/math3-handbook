@@ -1,14 +1,14 @@
 ---
 title: "Tóm tắt"
 source: content/S17-functions-and-graphs/11-rational-functions/summary.md
-source_hash: "4d65cfbe"
+source_hash: "86d10430"
 translator: agent
 reviewed_by: ""
 ---
 
 1. Hàm phân thức là một thương $\frac{p(x)}{q(x)}$ của hai đa thức, với $q$ không phải là đa thức không. Tập xác định tự nhiên của nó gồm mọi $x$ với $q(x) \ne 0$.
 2. Hàm số nghịch đảo $\frac1x$ là hàm số lẻ và là hàm số ngược của chính nó, nghịch biến trên mỗi nhánh trong hai nhánh của nó, và tập giá trị của nó gồm mọi $y \ne 0$. Với $0 < |x| < \frac1M$ ta có $\left|\frac1x\right| > M$, và với $|x| > M$ ta có $\left|\frac1x\right| < \frac1M$.
-3. Với $c \ne 0$ và $ad - bc \ne 0$, đồ thị của $\frac{ax + b}{cx + d}$ là một bản sao đã được dịch chuyển và kéo giãn của đồ thị của $\frac1x$, có tâm $\left(-\frac dc, \frac ac\right)$. Tập giá trị của nó gồm mọi $y \ne \frac ac$.
+3. Với $c \ne 0$ và $ad - bc \ne 0$, đồ thị của $\frac{ax + b}{cx + d}$ là một bản sao đã được dịch chuyển và kéo giãn của đồ thị của $\frac1x$, có tâm $\left(-\frac dc, \frac ac\right)$. Với $ad - bc > 0$, nó còn được lấy đối xứng qua trục $x$ trước khi dịch chuyển. Tập giá trị của nó gồm mọi $y \ne \frac ac$.
 4. Đường thẳng $x = a$ là một tiệm cận đứng khi $|f(x)|$ trở nên lớn hơn mọi số $M$ với mọi $x \ne a$ đủ gần $a$.
 5. Nếu $q(a) = 0$ và $p(a) \ne 0$ thì $x = a$ là một tiệm cận đứng của $\frac pq$. Với $q(x) = (x - a)^k s(x)$, dấu gần $a$ là dấu của $\frac{p(a)}{s(a)}$ nhân với dấu của $(x - a)^k$: ngược nhau ở hai phía khi $k$ lẻ, như nhau khi $k$ chẵn.
 6. Mọi hàm phân thức đều bằng một phân thức tối giản $\frac{p_1}{q_1}$ trên tập xác định của nó. Một số nằm ngoài tập xác định với $q_1(a) \ne 0$ cho một điểm bị khuyết tại $\left(a, \frac{p_1(a)}{q_1(a)}\right)$; một số với $q_1(a) = 0$ cho một tiệm cận đứng.

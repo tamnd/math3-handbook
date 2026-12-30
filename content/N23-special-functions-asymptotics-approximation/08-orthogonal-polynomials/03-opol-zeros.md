@@ -12,7 +12,7 @@ The zeros of $p_1, \dots, p_8$ for the Legendre weight, one row for each degree.
 
 Let $I$ be the smallest closed interval that contains the support of $\mu$. It can be bounded, a half-line or $\mathbb{R}$. The support is infinite, so $I$ has interior points.
 
-::: theorem thm:opol-zeros (Zeros of orthonormal polynomials) {lean="none: Mathlib has no orthogonal polynomials of a measure"}
+::: theorem thm:opol-zeros (Zeros of orthonormal polynomials)
 Let $n \ge 1$.
 
 1. The polynomial $p_n$ has $n$ different real zeros. All of them are simple and lie in the interior of $I$.
@@ -25,6 +25,9 @@ Let $n \ge 1$.
 *Part 2.* By @eq:opol-cd-diagonal and $p_0^2 > 0$, for all real $x$
 $$ p_{n+1}'(x) \, p_n(x) - p_n'(x) \, p_{n+1}(x) > 0 . $$ {#eq:opol-wronskian}
 At a zero of $p_{n+1}$ this gives $p_{n+1}' \, p_n > 0$. Let $x < x'$ be two zeros of $p_{n+1}$ next to each other. The zeros are simple, so $p_{n+1}'(x)$ and $p_{n+1}'(x')$ have different signs. So $p_n(x)$ and $p_n(x')$ have different signs too, and $p_n$ has a zero in $(x, x')$. There are $n$ such intervals, and $p_n$ has $n$ zeros. So each interval has exactly one.
+:::
+
+::: lean thm:opol-zeros
 :::
 
 If the support has a gap, the zeros almost avoid it.
@@ -49,7 +52,7 @@ This is not the matrix of partial derivatives, which has the same name. All plac
 The Jacobi matrix $J_5$. The blocks $J_2$, $J_3$ and $J_4$ stand in its upper left corner. All places outside the three diagonals are 0.
 :::
 
-::: proposition prop:opol-jacobi-matrix (Zeros are eigenvalues) {lean="none: Mathlib has no orthogonal polynomials of a measure"}
+::: proposition prop:opol-jacobi-matrix (Zeros are eigenvalues)
 Let $n \ge 1$ and $v(x) = (p_0(x), p_1(x), \dots, p_{n-1}(x))^T$. Let $e_n$ be the last vector of the standard basis.
 
 1. For all complex $x$, $J_n v(x) = x \, v(x) - a_n \, p_n(x) \, e_n$.
@@ -59,6 +62,9 @@ Let $n \ge 1$ and $v(x) = (p_0(x), p_1(x), \dots, p_{n-1}(x))^T$. Let $e_n$ be t
 
 ::: proof
 Row number $j + 1$ of the vector $J_n v(x)$ is $a_j \, p_{j-1} + b_j \, p_j + a_{j+1} \, p_{j+1}$ for $j < n - 1$, and this is $x \, p_j$. In the last row the term $a_n \, p_n$ is missing. This is part 1. If $p_n(x_k) = 0$, then $J_n v(x_k) = x_k \, v(x_k)$, and $v(x_k) \ne 0$ because its first entry is $p_0 > 0$. So the $n$ different zeros are eigenvalues. An $n \times n$ matrix has at most $n$ eigenvalues, so these are all, and each eigenspace has the dimension 1 (@cor:distinct-eigenvalues). The length is the definition of $K_n$. In part 3 both $p_n/\kappa_n$ and $\det(x I - J_n)$ are polynomials of degree $n$ with the first coefficient 1 and with the same $n$ zeros (@thm:eigenvalue-root).
+:::
+
+::: lean prop:opol-jacobi-matrix
 :::
 
 ::: example ex:opol-three-nodes (Three nodes)
@@ -73,7 +79,7 @@ The numbers $a_n$ and $b_n$ say more than the polynomials seem to say. The vecto
 
 In @fig:opol-interlacing the zeros crowd near the ends. In the angle $\theta$ with $x = \cos\theta$ they are almost equally spaced. The comparison theorem of Sturm proves one half of this.
 
-::: proposition prop:opol-legendre-spacing (Spacing of the zeros of $P_n$) {lean="none: Mathlib has no comparison theorem of Sturm"}
+::: proposition prop:opol-legendre-spacing (Spacing of the zeros of $P_n$)
 Let $n \ge 2$, and let $0 < \theta_1 < \dots < \theta_n < \pi$ be the angles with $P_n(\cos\theta_k) = 0$. Then
 $$ \theta_{k+1} - \theta_k < \frac{\pi}{n + \frac12} \qquad (1 \le k \le n - 1) . $$ {#eq:opol-spacing}
 :::
@@ -84,6 +90,9 @@ $$ u'' + \Big( \big( n + \tfrac12 \big)^2 + \frac{1}{4 \sin^2\theta} \Big) u = 0
 The zeros of $u$ in $(0, \pi)$ are the angles $\theta_k$. Let $N = n + \frac12$. The function $\sin(N(\theta - \theta_k))$ solves $v'' + N^2 v = 0$, and its zeros $\theta_k$ and $\theta_k + \frac\pi N$ are consecutive.
 
 Suppose that $\theta_{k+1} - \theta_k \ge \frac\pi N$. Then both zeros lie in $(0, \pi)$. The coefficient in @eq:opol-legendre-angle is larger than $N^2$ everywhere. By @thm:strm-comparison the function $u$ has a zero in the open interval $(\theta_k, \theta_k + \frac\pi N)$. This interval is contained in $(\theta_k, \theta_{k+1})$, where $u$ has no zero. This is a contradiction.
+:::
+
+::: lean prop:opol-legendre-spacing
 :::
 
 For $n = 8$ the bound is $\frac{\pi}{8.5} = 0.369599$. The distances of the angles are between $0.366280$ at the ends and $0.368958$ in the middle, so the bound is almost reached. In $x$ the distances are then about $\frac{\pi}{n} \sqrt{1 - x^2}$. The function $\pi \sqrt{1 - x^2}$ is also the limit of $n \, \lambda_n(x)$ in @fig:opol-christoffel, and @sec:opol-quadrature explains why.

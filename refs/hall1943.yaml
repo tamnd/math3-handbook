@@ -1,0 +1,12 @@
+key: hall1943
+type: article
+authors: [Marshall Hall]
+title: Projective planes
+journal: Transactions of the American Mathematical Society
+volume: 54
+number: 2
+year: 1943
+pages: 229-277
+doi: 10.1090/s0002-9947-1943-0008892-4
+open: true
+note: Constructs free planes from partial planes in stages, and gives coordinates to each projective plane by a ternary operation.

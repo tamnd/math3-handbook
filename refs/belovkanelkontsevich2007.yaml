@@ -1,0 +1,13 @@
+key: belovkanelkontsevich2007
+type: article
+authors: [Alexei Belov-Kanel, Maxim Kontsevich]
+title: The Jacobian conjecture is stably equivalent to the Dixmier conjecture
+journal: Moscow Mathematical Journal
+volume: 7
+number: 2
+year: 2007
+pages: 209-218
+arxiv: math/0512171
+url: https://arxiv.org/abs/math/0512171
+open: true
+note: Proves that the Jacobian conjecture in dimension 2n implies the Dixmier conjecture for A_n over a field of characteristic 0, so that the two conjectures for all n together are equivalent. The abstract notes the earlier proof of Tsuchimoto.

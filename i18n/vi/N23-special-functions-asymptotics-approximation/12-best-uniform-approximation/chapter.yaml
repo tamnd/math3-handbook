@@ -1,9 +1,9 @@
 title: "Xấp xỉ đa thức tốt nhất và định lý luân phiên Chebyshev"
-budget: 44
+budget: 46
 concepts: [haar-space, kolmogorov-criterion, haar-alternation-theorem, strong-uniqueness, exchange-method, rational-function-type, newman-rational-theorem]
 figures: [n23-chba-exponential, n23-chba-haar, n23-chba-kolmogorov, n23-chba-alternation, n23-chba-exchange, n23-chba-growth, n23-chba-mean, n23-chba-newman, n23-chba-rates]
 sources: [cheney1966, trefethen2019, devorelorentz1993, chebyshev1854, delavalleepoussin1919, haar1918, remez1934, kolmogorov1948, mairhuber1956, curtis1959, newman1964, stahl1993a, stahl2003, nakatsukasasetetrefethen2018, filip2018, nakatsukasatrefethen2026, mathlib2026]
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/chapter.yaml
-source_hash: "0f5ceaf2"
+source_hash: "50acdeed"
 translator: agent
 reviewed_by: ""

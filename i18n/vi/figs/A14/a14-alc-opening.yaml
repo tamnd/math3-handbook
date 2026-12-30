@@ -1,0 +1,9 @@
+# The labels of figs/A14/a14-alc-opening.py in Vietnamese.
+'groups:': 'nhóm:'
+'class of 1, a normal subgroup': 'lớp của 1, một nhóm con chuẩn tắc'
+'rings:': 'vành:'
+'class of 0, an ideal': 'lớp của 0, một iđêan'
+'modules:': 'môđun:'
+'class of 0, a submodule': 'lớp của 0, một môđun con'
+alt:
+  a14-alc-opening: "Một tam giác các mũi tên. Ở góc trên bên trái là A, ở góc trên bên phải là B, và một mũi tên h đi từ A đến B. Một mũi tên nu đi xuống từ A đến đại số thương A trên ker h. Một mũi tên nét đứt, được đánh dấu là một đẳng cấu, đi lên từ đại số thương đến h(A) bên trong B. Bên phải có ba dòng: với các nhóm, lớp của 1 là một nhóm con chuẩn tắc; với các vành, lớp của 0 là một iđêan; và với các môđun, lớp của 0 là một môđun con."

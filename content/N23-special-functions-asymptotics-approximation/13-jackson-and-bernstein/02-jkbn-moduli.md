@@ -6,15 +6,18 @@ title: Measures of smoothness
 
 From now on a function lives on an interval $[a, b]$ or on the circle. A function on the circle is a function on $\mathbb{R}$ of period $2\pi$, and for it $x$ is any real number. We write $\lVert f \rVert$ for the maximum of $|f|$. The modulus of continuity compares two points. A second one compares the middle of an interval with its ends.
 
-::: definition def:jkbn-second-modulus (The second modulus) {lean="none: Mathlib has no modulus of smoothness; the definition comes with the Lean file of the volume"}
+::: definition def:jkbn-second-modulus (The second modulus)
 Let $f$ be continuous on $[a, b]$ or on the circle. The **second modulus of continuity** of $f$ is
 $$ \omega_2(f, \delta) = \sup_{0 < h \le \delta} \ \sup_x \ | f(x + h) - 2 f(x) + f(x - h) | \qquad (\delta > 0) , $$
 where $x$ is such that $x - h$ and $x + h$ are in the domain.
 :::
 
+::: lean def:jkbn-second-modulus
+:::
+
 On $[a, b]$ only $h \le \frac{b - a}{2}$ is possible. N3 shows that $\omega(f, \delta) \to 0$ for $\delta \to 0$ if $f$ is continuous (@prop:mcont-modulus). It also shows that $f$ is [[holder-continuous|Hölder continuous]] with the exponent $\alpha$ exactly if $\omega(f, \delta) \le C \delta^\alpha$. For $\alpha = 1$ such a function is a Lipschitz function.
 
-::: proposition prop:jkbn-moduli-rules (Rules for the moduli) {lean="none: Mathlib has no modulus of continuity as a function; the proof comes with the Lean file of the volume"}
+::: proposition prop:jkbn-moduli-rules (Rules for the moduli)
 Let $f$ be continuous on $[a, b]$ or on the circle, and let $\delta, \delta', \lambda > 0$.
 
 1. The functions $\omega(f, \cdot)$ and $\omega_2(f, \cdot)$ do not decrease, and $\omega(f, \delta + \delta') \le \omega(f, \delta) + \omega(f, \delta')$.
@@ -30,6 +33,9 @@ Let $f$ be continuous on $[a, b]$ or on the circle, and let $\delta, \delta', \l
 4. Let $x, y$ be two points with the distance $\lambda \delta_j$. By part 2, $|f(x) - f(y)| \le (1 + \lambda) \, \omega(f, \delta_j) = (\delta_j + |x - y|) \, \omega(f, \delta_j) / \delta_j \to 0$.
 :::
 
+::: lean prop:jkbn-moduli-rules
+:::
+
 Part 4 says that no function that is not constant has a modulus smaller than the size of $\delta$. The second modulus goes further, down to $\delta^2$ for smooth functions. It is 0 for linear functions. In @fig:jkbn-moduli the two moduli have different sizes for one of the three functions.
 
 ::: figure fig:jkbn-moduli {fig=n23-jkbn-moduli width=1}
@@ -40,7 +46,7 @@ The moduli $\omega$ (solid) and $\omega_2$ (dashed) near 0 on logarithmic scales
 
 To approximate a rough function, we first make it smooth. The mean over a short interval does this, and the moduli measure what it costs.
 
-::: lemma lem:jkbn-steklov (Steklov means) {lean="none: Mathlib has no such means; the lemma comes with the Lean file of the volume"}
+::: lemma lem:jkbn-steklov (Steklov means)
 Let $f$ be continuous with period $2\pi$, let $h > 0$, and let
 $$ f_h(x) = \frac1h \int_{-h/2}^{h/2} f(x + t) \, dt , \qquad f_{hh} = (f_h)_h . $$
 
@@ -61,10 +67,16 @@ $$ f_{hh}(x) - f(x) = \frac{1}{h^2} \int_0^h (h - t) \, \big( f(x + t) - 2 f(x) 
 So $|f_{hh}(x) - f(x)| \le \frac12 \, \omega_2(f, h)$.
 :::
 
+::: lean lem:jkbn-steklov
+:::
+
 ## The class of Zygmund
 
-::: definition def:jkbn-zygmund (Zygmund's class) {lean="none: Mathlib has no Zygmund class; the definition comes with the Lean file of the volume"}
+::: definition def:jkbn-zygmund (Zygmund's class)
 A continuous function $f$ of period $2\pi$ is in the **Zygmund class** if there is a $C$ with $\omega_2(f, h) \le C h$ for all $h > 0$.
+:::
+
+::: lean def:jkbn-zygmund
 :::
 
 Each Lipschitz function is in this class, by part 3 of @prop:jkbn-moduli-rules. The converse is false. The next function shows how far the class goes. It is the case $ab = 1$ of the sums $\sum a^k \cos b^k t$, and @thm:fwrk-nowhere needs $ab > 1$.

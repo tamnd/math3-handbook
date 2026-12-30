@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-har-seats.py in Vietnamese.
+alt:
+  d13-har-seats: "Một đường tròn có đánh dấu bảy ghế, đánh số từ 0 đến 6 theo chiều kim đồng hồ, bắt đầu từ đỉnh trên cùng. Các ghế 0, 1 và 4 là các chấm tô đặc, với những người 1, 3 và 2 được ghi bên trong đường tròn, cạnh các ghế đó. Các ghế 6, 2, 3 và 5 là các chấm vẽ rỗng, có tên là s_1, s_2, s_3 và s_4 ghi bên trong đường tròn."

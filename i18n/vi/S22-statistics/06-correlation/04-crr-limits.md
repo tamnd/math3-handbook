@@ -1,7 +1,7 @@
 ---
 title: "Những gì r không nhìn thấy"
 source: content/S22-statistics/06-correlation/04-crr-limits.md
-source_hash: "2e898559"
+source_hash: "dee9f2b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Bộ I là một đám mây quanh một đường thẳng, và $r$ mô tả nó 
 Trong S13, một [[outlier|giá trị ngoại lai]] là một giá trị nằm xa các giá trị khác của một dãy. Trong một biểu đồ phân tán, một điểm có thể nằm xa đám mây dù mỗi giá trị trong hai giá trị của nó đều bình thường.
 
 ::: example ex:crr-hot-day (Một ngày bán được ít)
-Thêm ngày thứ 13 vào số liệu đồ uống: một ngày 34 độ mà cửa hàng chỉ bán được 60 đồ uống, có lẽ vì con đường bị chặn. Nhiệt độ 34 nằm trong khoảng của các ngày khác, và số 60 cũng gần như vậy. Nhưng điểm này nằm thấp hơn hẳn đám mây. Tương quan giảm từ 0.966 xuống 0.469, như trong @fig:crr-outlier.
+Thêm ngày thứ 13 vào số liệu đồ uống: một ngày 34 độ mà cửa hàng chỉ bán được 60 đồ uống, có lẽ vì con đường bị chặn. Nhiệt độ 34 nằm trong khoảng của các ngày khác, nhưng 60 nhỏ hơn nhiều so với số nhỏ nhất của các ngày khác là 95. Điểm này nằm thấp hơn hẳn đám mây. Với 100 đồ uống, cả hai giá trị sẽ nằm trong khoảng của các ngày khác, mà điểm vẫn nằm thấp hơn hẳn đám mây. Tương quan giảm từ 0.966 xuống 0.469, như trong @fig:crr-outlier.
 :::
 
 ::: figure fig:crr-outlier {fig=s22-crr-outlier width=1}

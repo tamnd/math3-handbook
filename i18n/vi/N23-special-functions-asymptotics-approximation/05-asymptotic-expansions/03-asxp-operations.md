@@ -1,7 +1,7 @@
 ---
 title: "Các phép toán"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/03-asxp-operations.md
-source_hash: "5206adb3"
+source_hash: "230dfb88"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Những phép tính nào với chuỗi lũy thừa hội tụ vẫn đúng đối với khai triển? Các phép tính đại số thì vẫn đúng. Ta phát biểu chúng cho các lũy thừa của $\frac1z$ khi $z \to \infty$. Với $z$ thay cho $\frac1z$, chúng đúng khi $z \to 0$, và với $D$ là một hình quạt, chúng đúng đều trong hình quạt này.
 
-::: proposition prop:asxp-algebra (Tổng, tích và thương) {lean="none: Mathlib không có khai triển tiệm cận"}
+::: proposition prop:asxp-algebra (Tổng, tích và thương)
 Cho $f \sim \sum_{n \ge 0} a_n z^{-n}$ và $g \sim \sum_{n \ge 0} b_n z^{-n}$ khi $z \to \infty$ trong $D$.
 
 1. Với $\alpha, \beta \in \mathbb{C}$, ta có $\alpha f + \beta g \sim \sum_{n \ge 0} (\alpha a_n + \beta b_n) z^{-n}$.
@@ -31,6 +31,9 @@ $$ f - g q_N = (f - f_N) + (f_N - g_N q_N) - (g - g_N) q_N = O(z^{-N}) . $$
 Ta chia cho $g$, và $\frac1g$ bị chặn ở gần $\infty$. Vậy $\frac fg - q_N = O(z^{-N})$.
 :::
 
+::: lean prop:asxp-algebra
+:::
+
 ::: example ex:asxp-quotient (Thương 1/S)
 Đối với $S(x) \sim 1 - x + 2x^2 - 6x^3 + 24x^4 - 120 x^5 + \cdots$ khi $x \to 0+$, quy tắc @eq:asxp-quotient với $a_0 = 1$ và $a_n = 0$ với $n \ge 1$ cho $d_0 = 1$ và $d_n = -\sum_{k=1}^{n} (-1)^k k! \, d_{n-k}$. Vậy
 $$ d_1 = 1 , \quad d_2 = d_1 - 2 d_0 = -1 , \quad d_3 = d_2 - 2 d_1 + 6 d_0 = 3 , \quad d_4 = d_3 - 2 d_2 + 6 d_1 - 24 d_0 = -13 , $$
@@ -43,7 +46,7 @@ Thương với $b_0 = 0$ không gây khó khăn nếu có một $b_m \ne 0$: tr�
 
 ## Tích phân
 
-::: proposition prop:asxp-integration (Lấy tích phân từng số hạng) {lean="none: Mathlib không có khai triển tiệm cận"}
+::: proposition prop:asxp-integration (Lấy tích phân từng số hạng)
 Cho $f \colon [x_0, \infty) \to \mathbb{C}$ liên tục, với $x_0 > 0$, và giả sử $f(x) \sim \sum_{n \ge 2} a_n x^{-n}$ khi $x \to \infty$. Khi đó $\int_x^\infty f(t) \, dt$ hội tụ tuyệt đối với $x \ge x_0$, và
 $$ \int_x^\infty f(t) \, dt \sim \sum_{n=2}^{\infty} \frac{a_n}{n - 1} \, x^{1-n} , \qquad x \to \infty . $$ {#eq:asxp-integration}
 :::
@@ -52,6 +55,9 @@ $$ \int_x^\infty f(t) \, dt \sim \sum_{n=2}^{\infty} \frac{a_n}{n - 1} \, x^{1-n
 Điều kiện cho sai số đầu tiên nói rằng $f(t) = O(t^{-2})$, nên tích phân hội tụ tuyệt đối. Cho $N \ge 2$. Có các hằng số $C$ và $X \ge x_0$ sao cho $\big| f(t) - \sum_{n=2}^{N-1} a_n t^{-n} \big| \le C t^{-N}$ với $t \ge X$. Với $x \ge X$, ta lấy tích phân trên $(x, \infty)$. Vì $\int_x^\infty t^{-n} \, dt = \frac{x^{1-n}}{n - 1}$ với $n \ge 2$, ta được
 $$ \Big| \int_x^\infty f(t) \, dt - \sum_{n=2}^{N-1} \frac{a_n}{n - 1} \, x^{1-n} \Big| \le C \int_x^\infty t^{-N} \, dt = \frac{C}{N - 1} \, x^{1-N} . $$
 Đây chính là @eq:asxp-integration.
+:::
+
+::: lean prop:asxp-integration
 :::
 
 Các số hạng với $n = 0$ và $n = 1$ cần một cách xử lý khác. Cho $f \sim \sum_{n \ge 0} a_n x^{-n}$ và đặt $h(t) = f(t) - a_0 - \frac{a_1}{t}$. Khi đó $\int_{x_0}^x f(t) \, dt = a_0 (x - x_0) + a_1 \ln \frac{x}{x_0} + \int_{x_0}^\infty h \, dt - \int_x^\infty h \, dt$. Vậy tích phân có một khai triển chứa một lôgarit và một hằng số. Hằng số này phụ thuộc vào mọi giá trị của $f$, và các hệ số $a_n$ không xác định được nó.
@@ -68,7 +74,7 @@ không có giới hạn, nên đạo hàm này không có khai triển theo các
 Hình quạt $\alpha < \arg z < \beta$ ở ngoài đường tròn $|z| = R$ (nhạt), với $\alpha = -40^\circ$ và $\beta = 65^\circ$, và một hình quạt đóng nhỏ hơn $\alpha' \le \arg z \le \beta'$ với $\alpha' = -15^\circ$ và $\beta' = 40^\circ$ (đậm). Đường tròn quanh một điểm $z$ trên biên của hình quạt nhỏ có bán kính $\varepsilon |z|$ với $\varepsilon = \frac12 \sin 25^\circ = 0.21$, và nằm trong hình quạt lớn.
 :::
 
-::: theorem thm:asxp-differentiation (Lấy đạo hàm trong một hình quạt) {lean="none: Mathlib không có khai triển tiệm cận"}
+::: theorem thm:asxp-differentiation (Lấy đạo hàm trong một hình quạt)
 Cho $\alpha < \beta \le \alpha + 2\pi$ và $R \ge 0$, và cho $f$ chỉnh hình với $|z| > R$, $\alpha < \arg z < \beta$. Giả sử $f(z) \sim \sum_{n \ge 0} a_n z^{-n}$ khi $z \to \infty$, đều trong hình quạt này. Khi đó
 $$ f'(z) \sim - \sum_{n=1}^{\infty} n \, a_n z^{-n-1} , \qquad z \to \infty , $$ {#eq:asxp-differentiation}
 đều trong mỗi hình quạt đóng nhỏ hơn $\alpha' \le \arg z \le \beta'$ với $\alpha < \alpha' \le \beta' < \beta$.
@@ -82,18 +88,24 @@ $$ |r_N'(z)| \le \frac{2^N C |z|^{-N}}{\varepsilon |z|} = \frac{2^N C}{\varepsil
 Vì $r_N'(z) = f'(z) + \sum_{n=1}^{N-1} n \, a_n z^{-n-1}$, đây là điều kiện cho sai số của @eq:asxp-differentiation khi dừng trước lũy thừa $z^{-N-1}$. Hằng số là như nhau trên toàn bộ hình quạt nhỏ.
 :::
 
+::: lean thm:asxp-differentiation
+:::
+
 Cùng chứng minh đó dùng được khi $z \to 0$. Nếu $f$ chỉnh hình với $0 < |z| < r$ và $\alpha < \arg z < \beta$, và $f(z) \sim \sum a_n z^n$ đều trong hình quạt này, thì $f'(z) \sim \sum_{n \ge 1} n a_n z^{n-1}$, đều trong mỗi hình quạt đóng nhỏ hơn. Nói riêng, ta được phép lấy đạo hàm một khai triển trên trục thực nếu khai triển đó đúng trong một hình quạt nào đó quanh trục.
 
 ## Mọi hướng
 
 Một hình quạt không thể là toàn bộ lân cận của vô cùng nếu chuỗi phân kỳ.
 
-::: proposition prop:asxp-convergent (Mọi hướng) {lean="none: Mathlib không có khai triển tiệm cận"}
+::: proposition prop:asxp-convergent (Mọi hướng)
 Cho $f$ chỉnh hình với $|z| > R$, trong đó $R \ge 0$, và giả sử $f(z) \sim \sum_{n \ge 0} a_n z^{-n}$ khi $z \to \infty$, đều theo mọi hướng. Khi đó chuỗi hội tụ tới $f(z)$ với mỗi $z$ thỏa mãn $|z| > R$.
 :::
 
 ::: proof
 Hàm $h(w) = f(1/w)$ chỉnh hình với $0 < |w| < \frac1R$, hoặc với mọi $w \ne 0$ nếu $R = 0$. Điều kiện với $N = 0$ nói rằng $h$ bị chặn ở gần 0. Vậy 0 là một điểm kỳ dị bỏ được (@thm:laur-riemann-removable). Sau khi ta định nghĩa $h(0)$ cho đúng, $h$ là tổng của chuỗi Taylor $\sum c_n w^n$ của nó với $|w| < \frac1R$. Một chuỗi lũy thừa hội tụ là một khai triển khi $w \to 0$, nên $f(z) \sim \sum c_n z^{-n}$. Theo @prop:asxp-unique, $a_n = c_n$ với mọi $n$.
+:::
+
+::: lean prop:asxp-convergent
 :::
 
 Dạng phản đảo mới là dạng có ích. Nếu chuỗi phân kỳ với mọi $z$ thì không hàm nào chỉnh hình với mọi $|z|$ lớn nhận chuỗi đó làm khai triển theo mọi hướng. Vậy một hàm có khai triển phân kỳ thì có một vết cắt, hoặc khai triển không đúng theo một hướng nào đó. @sec:asxp-stokes cho thấy điều này đối với hàm $S$.

@@ -10661,3 +10661,159 @@
     vi: [miền ổn định của các mặt cầu]
   home: F11/10-freudenthal-suspension/08-freu-known
   prerequisites: [freudenthal-suspension-theorem, homotopy-group-of-type, sphere-type]
+# F12 History of Mathematics, Chapter 3
+- id: incommensurable-magnitudes
+  term:
+    en: incommensurable magnitudes
+    vi: các đại lượng vô ước
+  forms:
+    en: [incommensurable]
+    vi: [vô ước]
+  home: F12/03-greek-mathematics/03-eucl-incommensurable
+  prerequisites: [irrational-number]
+- id: anthyphairesis
+  term:
+    en: anthyphairesis
+    vi: anthyphairesis (phép trừ qua lại)
+  forms:
+    vi: [anthyphairesis, phép trừ qua lại]
+  home: F12/03-greek-mathematics/04-eucl-anthyphairesis
+  prerequisites: [euclidean-algorithm, incommensurable-magnitudes]
+- id: side-and-diagonal-numbers
+  term:
+    en: side and diagonal numbers
+    vi: số cạnh và số đường chéo
+  home: F12/03-greek-mathematics/04-eucl-anthyphairesis
+  prerequisites: [anthyphairesis]
+- id: eudoxan-proportion
+  term:
+    en: equal ratios (Eudoxus)
+    vi: tỉ số bằng nhau (Eudoxus)
+  forms:
+    en: [same ratio, equal ratios]
+    vi: [cùng tỉ số, tỉ số bằng nhau]
+  home: F12/03-greek-mathematics/05-eucl-eudoxus
+  prerequisites: [dedekind-cut, archimedes-axiom]
+- id: application-of-areas
+  term:
+    en: application of areas
+    vi: phép áp diện tích
+  home: F12/03-greek-mathematics/06-eucl-geometric-algebra
+  prerequisites: [completing-the-square]
+- id: method-of-exhaustion
+  term:
+    en: method of exhaustion
+    vi: phương pháp vét cạn
+  home: F12/03-greek-mathematics/07-eucl-exhaustion
+  prerequisites: [archimedes-axiom]
+# F10 Topos Theory, Chapter 12
+- id: sheaf-with-values
+  term:
+    en: sheaf with values in a category
+    vi: bó nhận giá trị trong một phạm trù
+  forms:
+    en: [sheaves with values in a category, sheaf with values]
+    vi: [các bó nhận giá trị trong một phạm trù]
+  home: F10/12-topos-mathlib/02-tmlb-topologies
+  prerequisites: [sheaf, site, locally-small-category]
+  mathlib: CategoryTheory.Presheaf.IsSheaf
+- id: universe-of-site
+  term:
+    en: universe levels of a site
+    vi: các cấp vũ trụ của một site
+  forms:
+    en: [universe levels of the site]
+    vi: [các cấp vũ trụ của site]
+  home: F10/12-topos-mathlib/03-tmlb-sheafification
+  prerequisites: [site, bundled-category]
+- id: cocontinuous-functor-of-sites
+  term:
+    en: cocontinuous functor of sites
+    vi: hàm tử đối liên tục giữa các site
+  forms:
+    en: [cocontinuous functors of sites, cocontinuous functor]
+    vi: [các hàm tử đối liên tục giữa các site]
+  home: F10/12-topos-mathlib/06-tmlb-functors
+  prerequisites: [site, functor, covering-sieve]
+  mathlib: CategoryTheory.Functor.IsCocontinuous
+- id: mechanical-method
+  term:
+    en: mechanical method
+    vi: phương pháp cơ học
+  home: F12/04-archimedes-and-apollonius/05-arch-method
+  prerequisites: [method-of-exhaustion, centre-of-mass]
+- id: neusis-construction
+  term:
+    en: neusis construction
+    vi: phép dựng neusis
+  home: F12/04-archimedes-and-apollonius/06-arch-spiral
+  prerequisites: [constructible-number]
+- id: symptom-of-conic
+  term:
+    en: symptom of a conic
+    vi: tính chất đặc trưng của đường cônic
+  home: F12/04-archimedes-and-apollonius/07-arch-apollonius
+  prerequisites: [conic-section, application-of-areas]
+- id: latus-rectum
+  term:
+    en: latus rectum
+    vi: latus rectum (cạnh thẳng)
+  home: F12/04-archimedes-and-apollonius/07-arch-apollonius
+  prerequisites: [symptom-of-conic, parabola]
+# F11 Homotopy Type Theory, Chapter 11
+# F11 Homotopy Type Theory, Chapter 11
+# F11 Homotopy Type Theory, Chapter 11
+- id: precategory
+  term:
+    en: precategory
+    vi: tiền phạm trù
+  forms:
+    en: [precategories]
+    vi: [tiền phạm trù]
+  home: F11/11-structure-identity-principle/02-sipr-precategories
+  prerequisites: [h-set]
+- id: univalent-category
+  term:
+    en: univalent category
+    vi: phạm trù đơn trị
+  forms:
+    en: [univalent categories]
+    vi: [phạm trù đơn trị]
+  home: F11/11-structure-identity-principle/03-sipr-univalent
+  prerequisites: [precategory, univalence-axiom]
+- id: standard-notion-of-structure
+  term:
+    en: standard notion of structure
+    vi: khái niệm cấu trúc chuẩn
+  forms:
+    en: [standard notions of structure, notion of structure]
+    vi: [khái niệm cấu trúc]
+  home: F11/11-structure-identity-principle/04-sipr-principle
+  prerequisites: [univalent-category, mere-proposition]
+- id: structure-identity-principle
+  term:
+    en: structure identity principle
+    vi: nguyên lý đồng nhất cấu trúc
+  forms:
+    en: [SIP]
+    vi: [nguyên lý SIP]
+  home: F11/11-structure-identity-principle/04-sipr-principle
+  prerequisites: [standard-notion-of-structure, univalent-category]
+- id: magma
+  term:
+    en: magma
+    vi: magma
+  forms:
+    en: [magmas]
+    vi: [các magma]
+  home: F11/11-structure-identity-principle/05-sipr-algebra
+  prerequisites: [h-set]
+- id: rezk-completion
+  term:
+    en: Rezk completion
+    vi: bổ sung đầy đủ Rezk
+  forms:
+    en: [Rezk completions]
+    vi: [phép bổ sung Rezk]
+  home: F11/11-structure-identity-principle/08-sipr-rezk
+  prerequisites: [univalent-category, precategory]

@@ -1,7 +1,7 @@
 ---
 title: "Trung bình Nörlund và sự trùng nhau của các tổng"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/08-smby-norlund.md
-source_hash: "9966b099"
+source_hash: "c84a982a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,14 +10,17 @@ reviewed_by: ""
 
 Các trung bình $(C, k)$ có các trọng số $A_{n-j}^{k-1}$ trong @eq:smby-cesaro-partial, tức là một dãy cố định được đọc ngược. Cách làm này cũng dùng được cho các dãy khác.
 
-::: definition def:smby-norlund (Trung bình Nörlund) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: definition def:smby-norlund (Trung bình Nörlund)
 Cho $p_0 > 0$, $p_n \ge 0$ với $n \ge 1$, và $P_n = p_0 + \dots + p_n$. **Trung bình Nörlund** của $(s_n)$ với các trọng số $p = (p_n)$ là
 $$ t_n = \frac{1}{P_n} \sum_{k=0}^{n} p_{n-k} \, s_k . $$ {#eq:smby-norlund}
 :::
 
+::: lean def:smby-norlund
+:::
+
 Với $k > 0$, các trọng số $p_n = A_n^{k-1}$ cho $P_n = A_n^k$ theo @eq:smby-convolution, và các trung bình Nörlund là các trung bình $(C, k)$. Điều này bao gồm cả các cấp $0 < k < 1$. Với $-1 < k < 0$, một số trọng số là số âm, và định nghĩa không áp dụng được. Với $p_n = 1$, ta có các trung bình Cesàro thông thường.
 
-::: theorem thm:smby-norlund-regular (Trung bình Nörlund chính quy) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: theorem thm:smby-norlund-regular (Trung bình Nörlund chính quy)
 Phương pháp Nörlund với các trọng số $p$ là chính quy khi và chỉ khi $\frac{p_n}{P_n} \to 0$.
 :::
 
@@ -27,13 +30,16 @@ $$ 0 \le \frac{p_{n-k}}{P_n} \le \frac{p_{n-k}}{P_{n-k}} \to 0 , $$
 vì $P_n \ge P_{n-k}$.
 :::
 
+::: lean thm:smby-norlund-regular
+:::
+
 Với $p_n = 2^n$, ta có $\frac{p_n}{P_n} \to \frac12$, và phương pháp không chính quy. Nó đặt quá nhiều trọng số vào $s_0$, với mọi $n$. Với $p_n = \frac{1}{n + 1}$, phương pháp là chính quy, vì $P_n \to \infty$.
 
 ## Hai phương pháp Nörlund cho cùng một tổng
 
 Giả sử một phương pháp Nörlund gán cho một chuỗi tổng $s$, và một phương pháp Nörlund khác gán cho chuỗi đó tổng $s'$. Liệu $s$ và $s'$ có thể khác nhau không? Trong hai phương pháp này, không nhất thiết có phương pháp nào bao hàm phương pháp kia. Ý tưởng là tìm một phương pháp thứ ba bao hàm cả hai.
 
-::: theorem thm:smby-norlund-consistent (Các phương pháp Nörlund chính quy cho cùng một tổng) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: theorem thm:smby-norlund-consistent (Các phương pháp Nörlund chính quy cho cùng một tổng)
 Cho các phương pháp Nörlund với các trọng số $p$ và $q$ là chính quy. Nếu chúng lấy được tổng của một dãy $(s_n)$ với các tổng lần lượt là $s$ và $s'$ thì $s = s'$.
 :::
 
@@ -47,6 +53,9 @@ $$ t_n^r = \sum_{j=0}^{n} \gamma_{nj} \, t_j^q , \qquad \gamma_{nj} = \frac{p_{n
 Các số $\gamma_{nj}$ đều $\ge 0$, và tổng của chúng theo $j$ bằng 1. Với $j$ cố định, ta dùng $R_n \ge q_0 P_n \ge q_0 P_{n-j}$ và được
 $$ 0 \le \gamma_{nj} \le \frac{Q_j}{q_0} \cdot \frac{p_{n-j}}{P_{n-j}} \to 0 , \qquad n \to \infty , $$
 vì phương pháp của $p$ là chính quy. Vậy $(\gamma_{nj})$ là một ma trận chính quy, và $t_n^r \to s'$. Nếu ta đổi chỗ $p$ và $q$ thì các số $t_n^r$ không thay đổi, và cùng lập luận đó cho $t_n^r \to s$. Vậy $s = s'$.
+:::
+
+::: lean thm:smby-norlund-consistent
 :::
 
 Ta không cần biết rằng phương pháp của $r$ là chính quy. (Thật ra nó chính quy, vì là tích của hai ma trận chính quy, xem @exr:smby-product.)

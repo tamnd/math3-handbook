@@ -22,6 +22,9 @@ By the induction hypothesis there is an infinite set $X_{i + 1} \subseteq X_i \s
 The $x_i$ are different, and $x_j \in X_{i + 1}$ for all $j > i$. One color $d$ is equal to $d_i$ for infinitely many $i$. Let $H = \{x_i : d_i = d\}$. Take $k + 1$ elements of $H$, and let $x_i$ be the one with the least index. The others form a set $s \subseteq X_{i + 1}$. So the color is $c_i(s) = d_i = d$.
 :::
 
+::: lean thm:cpct-infinite-ramsey
+:::
+
 ::: example ex:cpct-divides (Divides, or does not divide)
 Let $X = \{2, 3, 4, \dots\}$ and color a pair $x < y$ by the answer to the question "does $x$ divide $y$?". @fig:cpct-ramsey shows three steps of the proof. We take $x_0 = 2$. The multiples of 2 are infinitely many, and so are the odd numbers. We decide for the odd numbers, so $d_0$ is "no". Next we take the least number that is left and remove its multiples, and so on. This is the sieve of Eratosthenes, and $x_0, x_1, x_2, \dots$ are the prime numbers. No prime divides another one, so $H$ is the set of all primes. If we keep the multiples in each step, we get $2, 4, 8, 16, \dots$ and the color "yes". The theorem promises one of the colors, and here both occur.
 :::
@@ -48,6 +51,9 @@ We can assume $m \geq k$, since a subset of a homogeneous set is homogeneous. Su
 *Step 4, a model of the finite part.* Take the universe $\{1, \dots, n\}$, let $a_i$ be $i$, and read the $P_j$ from a coloring without a homogeneous set of $m$ elements.
 
 By compactness $\Sigma$ has a model. It gives a coloring of $[\mathbb{N}_{\geq 1}]^k$ with $r$ colors: the color of $\{i_1 < \dots < i_k\}$ is the $j$ for which $P_j$ is true. It has no homogeneous set with $m$ elements, against @thm:cpct-infinite-ramsey.
+:::
+
+::: lean cor:cpct-finite-ramsey
 :::
 
 The proof shows that $n$ exists, but it gives no bound, not even for $k = r = 2$ and $m = 3$, where $n = 6$ is the least number. D4 proves bounds by a count. F13 studies a small change of the finite statement, due to Paris and Harrington, for which Peano arithmetic has no proof at all.

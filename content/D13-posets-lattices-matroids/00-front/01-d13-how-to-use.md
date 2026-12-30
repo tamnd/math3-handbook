@@ -54,7 +54,7 @@ You need these parts of earlier books.
 - From D2: posets, chains, antichains and graded posets in Section 9.1, lattices and the partition lattice in Section 9.2, and the incidence algebra in Section 9.3. The Möbius function and its value for the subsets of a set are in Section 9.4. Its values for divisors, subspaces and partitions are in Section 9.5, and Philip Hall's theorem on chains is in Section 9.6. The subspaces of a vector space over $\mathbb{F}_p$ are counted in Section 4.4.
 - From D3: the chromatic polynomial with deletion and contraction, and Stanley's theorem on acyclic orientations, in Section 5.6. Perfect graphs are in Section 5.7. Plane graphs and their duals are in Section 12.1, and Wagner's theorem is in Section 12.3.
 - From D1: the theorem of Erdős and Szekeres in Section 4.5, the theorems of Hall and Kőnig in Sections 12.2 and 12.3, and augmenting paths in Section 12.4. Spanning trees are in Chapter 11, with Kruskal's algorithm in Section 11.4 and Cayley's formula in Section 11.6.
-- From A1: fields other than the real numbers in Section 4.7, dimension in Chapter 5, the rank-nullity theorem in Section 6.3, and determinants in Chapter 7. Sections 4.4 and 4.6 and Chapters 8, 10, 11 and 12 of this book need them, and Part I does not.
+- From A1: fields other than the real numbers in Section 4.7, dimension in Chapter 5, the rank-nullity theorem in Section 6.3, and determinants in Chapter 7. Sections 4.4 and 4.6 and Chapters 8, 10, 12 and 13 of this book need them, and Part I does not.
 
 You do not need topology, the theory of fields or convex polytopes. Chapter 7 names homology groups, and Section 9.8 names a theorem that uses algebraic geometry, but no proof needs them. If a proof uses one more fact from an earlier book, the text names its place. Take the test @sec:d13-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.
 
@@ -70,7 +70,7 @@ Each chapter has the same parts.
 6. Lean. Lean is a computer program that checks every step of a proof. Its library Mathlib has chains and antichains, lattices, the incidence algebra with the Möbius function, and matroids with duals and minors. In December 2026 we did not find the theorems of Dilworth and Mirsky there, nor the Tutte polynomial, the matroid of a graph or hyperplane arrangements. So many theorems of this book still wait for a formal proof. Each chapter has one exercise in Lean.
 7. Notes: the history of the ideas, where they go in later mathematics, and other books.
 8. A summary.
-9. Between 15 and 18 exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) mark a longer problem that goes in steps to a theorem beyond the text. Every exercise has a solution.
+9. Between 12 and 18 exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) mark a longer problem that goes in steps to a theorem beyond the text. Every exercise has a solution.
 
 ## Three kinds of statements
 
@@ -123,10 +123,10 @@ Part IV, Chapters 12 and 13, has arrangements of hyperplanes. Chapter 12 defines
 
 You can read the book in order. The paths below are shorter. Each path holds every section that the proofs of its sections use, and the program of @fig:d13-chapter-graph checks this section by section. The paths leave out the first section of each chapter, which has the opening question. Read it too: it needs nothing, and it says why the chapter exists.
 
-- The shortest path to the milestone: Sections 4.2 to 4.7, 6.2 and 6.5. Then come Sections 8.2 to 8.5, 8.8, 9.2, 12.2 to 12.4, 13.2 and 13.3.
+- The shortest path to the milestone: Sections 4.2 to 4.7, 6.2 and 6.5. Then come Sections 8.2 to 8.5, 8.8, 9.2, 9.3, 12.2 to 12.4, 13.2 and 13.3.
 - Posets: Chapters 1 to 3, then Sections 4.2, 4.4 to 4.7 and 5.2 to 5.6.
 - Lattices and Möbius functions: Sections 2.2, 2.3, 2.5, 4.2 to 4.7, 5.2, 5.3, 5.6 and 6.2 to 6.8, then Chapter 7.
 - Matroids: Sections 4.2 to 4.7 and 6.2 to 6.5, then Chapters 8 to 10.
-- The Tutte polynomial: Sections 4.2 to 4.7, 6.2 to 6.5, 8.2 to 8.5 and 8.8. Then come Sections 9.2 to 9.4, 10.2, 10.3, 10.5, 10.8 and 11.2 to 11.8.
-- Arrangements: the shortest path to the milestone, with Sections 6.3, 6.4, 9.3 to 9.6, 12.5 to 12.8, 13.4 to 13.6 and 13.8.
+- The Tutte polynomial: Sections 4.2 to 4.7, 6.2 to 6.5, 8.2 to 8.5 and 8.8. Then come Sections 9.2 to 9.4, 10.2, 10.3, 10.5, 10.6, 10.8 and 11.2 to 11.8.
+- Arrangements: the shortest path to the milestone, with Sections 6.3, 6.4, 9.4 to 9.6, 12.5 to 12.8, 13.4 to 13.6 and 13.8.
 - A course of one semester: Sections 1.2 to 1.4, 1.6, 2.2, 2.3, 4.2 to 4.7, 5.2, 5.3 and 6.2 to 6.5. Then come Sections 8.2 to 8.6, 8.8, 9.2 to 9.5, 10.2, 10.3 and 10.8. Last come Sections 11.2 to 11.4, 12.2 to 12.7 and 13.2 to 13.5.

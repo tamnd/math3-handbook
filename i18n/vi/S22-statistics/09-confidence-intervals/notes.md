@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S22-statistics/09-confidence-intervals/notes.md
-source_hash: "c0d8da6b"
+source_hash: "804134b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Jerzy Neyman (1894 đến 1981) đưa ra lý thuyết về khoảng tin cậy �
 
 ## Đi tiếp đến đâu
 
-Chương 10 hỏi câu hỏi ngược lại. Thay vì tìm mọi giá trị của $p$ phù hợp với số liệu, nó hỏi xem một giá trị được khẳng định có phù hợp không. @thm:cfi-cover sẽ trở lại ở đó: một phép kiểm định ở mức 5% bác bỏ một giá trị khi và chỉ khi khoảng 95% không chứa giá trị đó. Trong P1, định lý giới hạn trung tâm được chứng minh, và phương pháp của chương này trở thành chính xác khi qua giới hạn.
+Chương 10 hỏi câu hỏi ngược lại. Thay vì tìm mọi giá trị của $p$ phù hợp với số liệu, nó hỏi xem một giá trị được khẳng định có phù hợp không. @thm:cfi-cover sẽ trở lại ở đó: một phép kiểm định hai phía ở mức 5% bác bỏ một giá trị khi khoảng 95% không chứa giá trị đó. Với một trung bình, điều này đúng chính xác, còn với một tỉ lệ thì nó gần đúng. Trong P1, định lý giới hạn trung tâm được chứng minh, và phương pháp của chương này trở thành chính xác khi qua giới hạn.
 
 ## Các sách khác
 

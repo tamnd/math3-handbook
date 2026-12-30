@@ -1,7 +1,7 @@
 ---
 title: "Cũng chính là các phủ"
 source: content/F10-topos-theory/08-lawvere-tierney/03-lawt-grothendieck.md
-source_hash: "9e61c587"
+source_hash: "14eb9b71"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Các ánh xạ tiền bó bằng nhau khi chúng trùng nhau tại mỗi giai đ
 
 ## Các toán tử là các tôpô
 
-::: theorem thm:lawt-grothendieck (Các toán tử trên các tiền bó là các tôpô Grothendieck) {lean="none: chương này không có liên kết với Lean"}
+::: theorem thm:lawt-grothendieck (Các toán tử trên các tiền bó là các tôpô Grothendieck) {lean="none: Mathlib có song ánh với các toán tử bao đóng tự nhiên trên các sàng dưới tên CategoryTheory.topologyOfClosureOperator, và chương này không có liên kết với Lean"}
 Cho $\mathcal{C}$ là một phạm trù nhỏ. Các ánh xạ
 $$ j \longmapsto J_j , \quad J_j(c) = \{ S : j_c S = \top_c \} , \qquad J \longmapsto j_J , \quad (j_J)_c (S) = \{ f \colon d \to c : f^\ast S \in J(d) \} $$
 là các song ánh ngược nhau giữa các toán tử trên $\mathsf{PSh}(\mathcal{C})$ và các tôpô Grothendieck trên $\mathcal{C}$. Chúng bảo toàn thứ tự: $j_c S \subseteq k_c S$ với mọi $c$ và $S$ khi và chỉ khi $J_j(c) \subseteq J_k(c)$ với mỗi $c$. Với một tiền bó con $A$ của $P$, bao đóng đối với $j$ là

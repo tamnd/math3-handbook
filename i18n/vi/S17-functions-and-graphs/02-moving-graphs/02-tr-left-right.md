@@ -1,7 +1,7 @@
 ---
 title: "Sang trái và sang phải"
 source: content/S17-functions-and-graphs/02-moving-graphs/02-tr-left-right.md
-source_hash: "c8dbab0c"
+source_hash: "bc653d31"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Dạng đỉnh $y = a(x - h)^2 + k$ của S15 dùng cả hai phép tịnh tiến
 :::
 
 ::: example ex:tr-delay
-Một người đi xe đạp đi với tốc độ không đổi 6 m mỗi giây. Khoảng cách của người đó tới một cây cầu, tính bằng mét, sau 12 giờ trưa $t$ giây là $d(t) = 6t$. Người bạn của người đó đi với cùng tốc độ, nhưng xuất phát muộn hơn 3 giây và ở phía sau cây cầu 10 m. Khoảng cách của người bạn tại thời điểm $t$ là $6(t - 3) - 10 = 6t - 28$ với $t \ge 3$. Đồ thị của nó là đồ thị của $d$ được dịch sang phải 3 đơn vị và xuống dưới 10 đơn vị. Hai đường thẳng song song, nên khoảng cách giữa hai người luôn là $6t - (6t - 28) = 28$ mét.
+Một người đi xe đạp đi với tốc độ không đổi 6 m mỗi giây. Vị trí của người đó trên đường, tính bằng mét kể từ một cây cầu, sau 12 giờ trưa $t$ giây là $d(t) = 6t$. Một vị trí âm là một điểm ở phía sau cây cầu. Người bạn của người đó đi với cùng tốc độ, nhưng xuất phát muộn hơn 3 giây và ở phía sau cây cầu 10 m. Vị trí của người bạn tại thời điểm $t$ là $6(t - 3) - 10 = 6t - 28$ với $t \ge 3$. Đồ thị của nó là đồ thị của $d$ được dịch sang phải 3 đơn vị và xuống dưới 10 đơn vị. Hai đường thẳng song song, nên từ $t = 3$ trở đi khoảng cách giữa hai người luôn là $6t - (6t - 28) = 28$ mét.
 :::
 
 ::: pitfall pit:tr-inside-outside (Bên trong và bên ngoài)

@@ -1,7 +1,7 @@
 ---
 title: Sự tồn tại nhờ phép chiếu
 source: content/P3-probability-theory/09-conditional-expectations/02-cexp-projection.md
-source_hash: "50f2817a"
+source_hash: "f1759956"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,9 @@ Cho $X \in L^2$, và cho $Y$ là phép chiếu trực giao của $X$ lên $L^2(\
 Theo định lý phép chiếu (N6, @thm:lsp-projection, phần 3), $Y \in L^2(\mathcal{G})$, nên ta có thể chọn $Y$ là $\mathcal{G}$-đo được, và $X - Y$ trực giao với $L^2(\mathcal{G})$. Với $G \in \mathcal{G}$, hàm chỉ thị $\mathbf{1}_G$ nằm trong $L^2(\mathcal{G})$, nên $\mathbb{E}[(X - Y) \mathbf{1}_G] = 0$, và đó chính là @eq:cexp-defining. Cuối cùng $Y \in L^2 \subseteq L^1$, vì $\mathbb{E}\lvert Y \rvert \le (\mathbb{E}[Y^2])^{1/2}$.
 :::
 
+::: lean thm:cexp-l2-projection
+:::
+
 Định lý phép chiếu cũng nói rằng $Y$ là điểm của $L^2(\mathcal{G})$ gần $X$ nhất. Theo ngôn ngữ dự đoán:
 
 ::: proposition prop:cexp-best-predictor (Dự đoán tốt nhất theo bình phương trung bình)
@@ -32,6 +35,9 @@ Vậy $\mathbb{E}[X \mid \mathcal{G}]$ có sai số bình phương trung bình n
 
 ::: proof
 Đặt $Y = \mathbb{E}[X \mid \mathcal{G}]$. Khi đó $X - Y$ trực giao với $Y - Z \in L^2(\mathcal{G})$, và công thức là định lý Pythagore cho $X - Z = (X - Y) + (Y - Z)$. Số hạng cuối bằng $0$ chỉ khi $Z = Y$ hầu chắc chắn.
+:::
+
+::: lean prop:cexp-best-predictor
 :::
 
 Với $\mathcal{G} = \sigma(W)$, đây là @thm:best-predictor của P1. Bảng ở phần mở đầu cho các sai số nhỏ nhất với các σ-đại số $\mathcal{G}_k$. Khi $\mathcal{G}_k$ lớn lên, $L^2(\mathcal{G}_k)$ lớn lên, nên sai số chỉ có thể giảm.
@@ -50,6 +56,9 @@ $$ \mathbb{E}[Y \mathbf{1}_G] = \lim_n \mathbb{E}[Y_n \mathbf{1}_G] = \lim_n \ma
 Với $G = \Omega$, điều này cho thấy $\mathbb{E}[Y] = \mathbb{E}[X] < \infty$. Vậy $Y$ khả tích, và $Y$ là một phiên bản của $\mathbb{E}[X \mid \mathcal{G}]$.
 
 Với $X$ khả tích tổng quát, viết $X = X^+ - X^-$ và đặt $Y = \mathbb{E}[X^+ \mid \mathcal{G}] - \mathbb{E}[X^- \mid \mathcal{G}]$. Cả hai số hạng đều thỏa mãn @eq:cexp-defining, nên hiệu của chúng cũng vậy.
+:::
+
+::: lean thm:cexp-existence-l1
 :::
 
 Phép chứng minh này chỉ dùng định lý phép chiếu và các giới hạn đơn điệu. Nó là một phép chứng minh thứ hai cho @thm:radn-conditional-exists của N6 trong trường hợp các xác suất, và cho @thm:conditional-expectation-exists của P1. John von Neumann đã đi theo lập luận này theo chiều ngược lại, và thu được định lý Radon-Nikodym từ một phép chiếu trong $L^2$.

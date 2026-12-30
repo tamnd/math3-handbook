@@ -1,7 +1,7 @@
 ---
 title: "Biến đổi Mellin"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/02-melh-transform.md
-source_hash: "ed153cc9"
+source_hash: "743f29b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,17 +10,20 @@ reviewed_by: ""
 
 Một hàm $f \colon (0, \infty) \to \mathbb{C}$ là *khả tích địa phương* nếu $f$ đo được và khả tích trên mỗi khoảng $[\alpha, \beta]$ với $0 < \alpha < \beta < \infty$. Không có đòi hỏi gì ở gần 0 hay ở gần $\infty$.
 
-::: definition def:melh-transform (Biến đổi Mellin) {lean="none: Mathlib có biến đổi này và sự hội tụ của biến đổi; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: definition def:melh-transform (Biến đổi Mellin)
 Cho $f$ khả tích địa phương trên $(0, \infty)$. **Biến đổi Mellin** của $f$ là
 $$ f^*(s) = \int_0^\infty f(x) \, x^{s-1} \, dx $$ {#eq:melh-transform}
 tại mỗi $s \in \mathbb{C}$ mà tích phân hội tụ tuyệt đối. Nếu mọi điểm của một dải mở $a < \operatorname{Re} s < b$ đều như vậy, với $-\infty \le a < b \le \infty$, thì dải lớn nhất có tính chất này là **dải cơ bản** (fundamental strip) của $f$.
+:::
+
+::: lean def:melh-transform
 :::
 
 Ở đây dấu sao là một phần của tên gọi của biến đổi. Dấu sao không phải là ký hiệu của liên hợp phức, cũng không phải là ký hiệu của toán tử liên hợp. Vì $|x^{s-1}| = x^{\operatorname{Re} s - 1}$, sự hội tụ tuyệt đối chỉ phụ thuộc $\sigma = \operatorname{Re} s$. Với $\sigma_1 \le \sigma \le \sigma_2$ ta có
 $$ x^{\sigma - 1} \le x^{\sigma_1 - 1} + x^{\sigma_2 - 1} , $$ {#eq:melh-convex}
 vì số hạng thứ nhất lớn hơn hoặc bằng vế trái với $x \le 1$, còn số hạng thứ hai lớn hơn hoặc bằng vế trái với $x \ge 1$. Vậy tập các $\sigma$ tốt là một khoảng, và cụm từ “dải lớn nhất” có nghĩa. Các đầu mút của khoảng này có thể tốt hoặc không; chúng không thuộc dải.
 
-::: proposition prop:melh-strip (Sự hội tụ và tính chỉnh hình) {lean="none: Mathlib có tính chỉnh hình của biến đổi Mellin; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:melh-strip (Sự hội tụ và tính chỉnh hình)
 Cho $f$ khả tích địa phương trên $(0, \infty)$.
 
 1. Cho $a < b$ là các số thực sao cho $f(x) = O(x^{-a})$ khi $x \to 0+$ và $f(x) = O(x^{-b})$ khi $x \to \infty$. Khi đó tích phân @eq:melh-transform hội tụ tuyệt đối với $a < \operatorname{Re} s < b$.
@@ -31,6 +34,9 @@ Cho $f$ khả tích địa phương trên $(0, \infty)$.
 *Phần 1.* Đặt $\sigma = \operatorname{Re} s$. Có $0 < \alpha < \beta$ và $C$ sao cho $|f(x)| \le C x^{-a}$ với $x \le \alpha$ và $|f(x)| \le C x^{-b}$ với $x \ge \beta$. Tích phân của $x^{\sigma - a - 1}$ trên $(0, \alpha)$ và tích phân của $x^{\sigma - b - 1}$ trên $(\beta, \infty)$ hữu hạn, vì $\sigma > a$ và $\sigma < b$. Trên $[\alpha, \beta]$, hàm $f$ khả tích và $x^{\sigma - 1}$ bị chặn.
 
 *Phần 2.* Với $\sigma_1 \le \operatorname{Re} s \le \sigma_2$, hàm dưới dấu tích phân không vượt quá $|f(x)| (x^{\sigma_1 - 1} + x^{\sigma_2 - 1})$ về môđun, theo @eq:melh-convex. Hàm này khả tích và không phụ thuộc $s$. Tích phân của hàm này là một cận cho $f^*$, và theo @lem:gmfn-parameter, $f^*$ chỉnh hình và ta có thể lấy đạo hàm dưới dấu tích phân.
+:::
+
+::: lean prop:melh-strip
 :::
 
 Vậy dáng điệu ở gần 0 quyết định đầu bên trái của dải, còn dáng điệu ở gần $\infty$ quyết định đầu bên phải. Một hàm nhỏ ở gần $\infty$ có dải kéo xa về bên phải. @fig:melh-strips cho thấy sáu dải.

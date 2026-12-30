@@ -1,0 +1,5 @@
+title: Peano curves and the invariance of domain
+budget: 30
+concepts: [space-filling-curve, hilbert-curve, peano-continuum, hahn-mazurkiewicz-theorem, topological-arc, arcwise-connected, sperner-lemma, kkm-lemma]
+figures: [g27-pean-opening, g27-pean-hilbert, g27-pean-cantor-map, g27-pean-chains, g27-pean-sperner, g27-pean-kkm, g27-pean-lebesgue]
+sources: [cantor1878, peano1890b, hilbert1891, lebesgue1904, osgood1903, hahn1914, mazurkiewicz1920, sperner1928a, knaster1929, hurewicz1941, engelking1978, nadler1992, vanmill2001, tao2011a, dudak2023, mathlib2026]

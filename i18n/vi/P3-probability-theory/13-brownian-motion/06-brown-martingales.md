@@ -1,7 +1,7 @@
 ---
 title: Martingale, thời điểm thoát và cực đại
 source: content/P3-probability-theory/13-brownian-motion/06-brown-martingales.md
-source_hash: "6b955205"
+source_hash: "904f9053"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,6 +26,9 @@ Các quá trình $B_t$, $B_t^2 - t$ và, với mỗi $\theta \in \mathbb{R}$, $\
 Mọi mômen của các biến chuẩn đều hữu hạn, nên mỗi biến đều khả tích. Cho $s < t$ và $D = B_t - B_s$. Theo phần 3 của @thm:brown-invariance, $D \sim N(0, t - s)$ độc lập với $\mathcal{F}_s$. Theo @prop:cexp-independent, $\mathbb{E}[D \mid \mathcal{F}_s] = 0$ và $\mathbb{E}[D^2 \mid \mathcal{F}_s] = t - s$. Vậy $\mathbb{E}[B_t \mid \mathcal{F}_s] = B_s$. Tiếp theo, $B_t^2 = B_s^2 + 2 B_s D + D^2$. Quy tắc lấy ra phần đã biết (phần 4 của @thm:cexp-properties) cho $\mathbb{E}[B_s D \mid \mathcal{F}_s] = B_s \, \mathbb{E}[D \mid \mathcal{F}_s] = 0$, nên $\mathbb{E}[B_t^2 \mid \mathcal{F}_s] = B_s^2 + t - s$. Cuối cùng, $e^{\theta B_t} = e^{\theta B_s} e^{\theta D}$ và $\mathbb{E} e^{\theta D} = e^{\theta^2 (t - s)/2}$, nên $\mathbb{E}[e^{\theta B_t} \mid \mathcal{F}_s] = e^{\theta B_s} e^{\theta^2 (t - s)/2}$.
 :::
 
+::: lean prop:brown-martingales
+:::
+
 ## Thoát khỏi một khoảng
 
 ::: proposition prop:brown-exit (Thoát khỏi một khoảng)
@@ -41,6 +44,9 @@ $$ \mathbb{E}\big[B_{\sigma_n \wedge N}\big] = 0 , \qquad \mathbb{E}\big[B_{\sig
 Khi $n \to \infty$, $\sigma_n \downarrow \tau$, nên $B_{\sigma_n \wedge N} \to B_{\tau \wedge N}$ do tính liên tục. Các biến này bị chặn bởi $\sup_{s \le N} \lvert B_s \rvert$, biến này bình phương khả tích theo @eq:brown-doob. Định lý hội tụ bị trội cho $\mathbb{E}[B_{\tau \wedge N}] = 0$ và $\mathbb{E}[B_{\tau \wedge N}^2] = \mathbb{E}[\tau \wedge N]$.
 
 Bây giờ cho $N \to \infty$. Vì $\lvert B_{\tau \wedge N} \rvert \le \max(a, b)$ và $\tau < \infty$, định lý hội tụ bị trội ở vế trái và định lý hội tụ đơn điệu ở vế phải cho $\mathbb{E}[B_\tau] = 0$ và $\mathbb{E}[B_\tau^2] = \mathbb{E}[\tau]$. Đặt $q = \mathbb{P}(B_\tau = -a)$. Khi đó $-aq + b(1 - q) = 0$, nên $q = b/(a + b)$, và $\mathbb{E}[\tau] = a^2 q + b^2 (1 - q) = ab$.
+:::
+
+::: lean prop:brown-exit
 :::
 
 Chứng minh cho thấy một khuôn mẫu: dừng trên một lưới, dùng định lý rời rạc của Chương 10, và cho bước lưới tiến tới $0$ nhờ tính liên tục. Với một bước ngẫu nhiên có các bước bị chặn bởi $c$, @prop:mart-exit-time chỉ cho các cận của thời điểm thoát trung bình, vì bước ngẫu nhiên có thể nhảy vượt qua các đầu mút. Một quỹ đạo liên tục không có phần vượt quá, nên các cận trở thành một đẳng thức.
@@ -63,9 +69,12 @@ Do đó $\mathbb{P}(M_n \ge a) = \mathbb{P}(S_n \ge a) + \mathbb{P}(S_n > a)$ v�
 Với một quỹ đạo $(s_0, \ldots, s_n)$ có $\max_k s_k \ge a$, gọi $T$ là $k$ đầu tiên với $s_k = a$. Đặt $s'_k = s_k$ với $k \le T$ và $s'_k = 2a - s_k$ với $k > T$. Quỹ đạo mới cũng đến $a$ lần đầu tại $T$, nên ánh xạ này là nghịch đảo của chính nó. Nó là một song ánh trên các quỹ đạo có cực đại ít nhất bằng $a$, và nó biến điểm cuối $b$ thành $2a - b$. Mỗi quỹ đạo trong $2^n$ quỹ đạo có xác suất $2^{-n}$. Vậy các quỹ đạo có $M_n \ge a$ và $S_n = b$ có khả năng như các quỹ đạo có $M_n \ge a$ và $S_n = 2a - b$. Vì $2a - b \ge a$, điều kiện thứ hai kéo theo điều kiện thứ nhất, và công thức được suy ra. Lấy tổng theo $b < a$ cho $\mathbb{P}(M_n \ge a, S_n < a) = \mathbb{P}(S_n > a)$, từ đó có công thức thứ hai. Công thức thứ ba là hiệu của công thức thứ hai tại $a$ và tại $a + 1$.
 :::
 
+::: lean thm:brown-walk-reflection
+:::
+
 Đây là D1, @thm:reflection-principle, phát biểu bằng ngôn ngữ của bước ngẫu nhiên. Với $n = 10$, hàm Go `WalkMaxCount` duyệt qua tất cả $1024$ quỹ đạo. Số quỹ đạo có $M_{10} = 0, 1, \ldots, 10$ là $252, 210, 210, 120, 120, 45, 45, 10, 10, 1, 1$, đúng như công thức thứ ba dự đoán: $\binom{10}{5}$, rồi $\binom{10}{6}$ hai lần, và cứ thế tiếp tục.
 
-::: algorithm alg:brown-walk-max (Phân phối của cực đại của một bước ngẫu nhiên)
+::: algorithm alg:brown-walk-max (Phân phối của cực đại của một bước ngẫu nhiên) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/brownian/brownian.go region=walkmax
 // WalkMaxLaw returns P(M_n = a) for a = 0, ..., n, where M_n is the maximum
 // of S_0 = 0, S_1, ..., S_n. By the reflection principle P(M_n >= a) equals
@@ -101,6 +110,9 @@ Cùng phân phối này đúng cho chuyển động Brown, dưới dạng của 
 ::: proposition prop:brown-maximum (Cực đại của chuyển động Brown)
 Với $a > 0$ và $t > 0$,
 $$ \mathbb{P}\Big(\max_{s \le t} B_s \ge a\Big) = 2 \, \mathbb{P}(B_t \ge a) = \mathbb{P}(\lvert B_t \rvert \ge a) . $$
+:::
+
+::: lean prop:brown-maximum
 :::
 
 Ta phát biểu kết quả này mà không chứng minh. Một cách chứng minh là phản xạ quỹ đạo Brown tại lần đầu đến $a$, và cần tính Markov mạnh của P4. Một cách khác đi từ bước ngẫu nhiên sang chuyển động Brown nhờ định lý Donsker trong @sec:brown-next. Theo @eq:brown-max-scaling, chỉ cần xét $t = 1$, và khi đó công thức là giới hạn trong @eq:brown-walk-max-limit.

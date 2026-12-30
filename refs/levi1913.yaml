@@ -1,0 +1,12 @@
+key: levi1913
+type: article
+authors: [Friedrich Levi]
+title: "Arithmetische Gesetze im Gebiete diskreter Gruppen"
+journal: Rendiconti del Circolo Matematico di Palermo
+volume: 35
+year: 1913
+pages: 225-236
+doi: 10.1007/BF03015602
+url: https://zenodo.org/records/1791121
+open: true
+note: In German. Studies groups with a greatest common divisor, mostly abelian, after Dedekind. Section 1 gives the axioms and shows that no element other than the unit has finite order. Page 231 states that in an abelian group whose elements other than the unit have infinite order, the integral elements can be chosen so that any two elements have a greatest common divisor. Read in the scan at Zenodo.

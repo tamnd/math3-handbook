@@ -9,7 +9,7 @@ Three taxi companies work in one town. Company A charges 3 at the start and 2 fo
 All the lines $y = mx + 2$ pass through the point $(0, 2)$, whatever the slope $m$ is. @fig:yeq-same-b shows four of them.
 
 ::: figure fig:yeq-same-b {fig=s14-yeq-same-b width=0.55}
-The lines $y = 2x + 2$, $y = \tfrac{1}{2}x + 2$, $y = 2$ and $y = -x + 2$. They all pass through $(0, 2)$. A larger slope turns the line toward the vertical.
+The lines $y = 2x + 2$, $y = \tfrac{1}{2}x + 2$, $y = 2$ and $y = -x + 2$. They all pass through $(0, 2)$. When the slope is positive, a larger slope turns the line toward the vertical.
 :::
 
 When the slope grows, the line turns about the point $(0, b)$. To the right of the vertical axis it rises, and to the left it falls. Companies A and C have the same start charge, so their lines meet at $(0, 3)$. For each ride longer than 0 km, company C costs more, because its line is steeper: for a ride of $x$ km the difference of the fares is $(3x + 3) - (2x + 3) = x$.

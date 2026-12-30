@@ -1,0 +1,12 @@
+key: banhelyi2014
+type: article
+authors: [Balázs Bánhelyi, Tibor Csendes, Tibor Krisztin, Arnold Neumaier]
+title: "Global Attractivity of the Zero Solution for Wright's Equation"
+journal: SIAM Journal on Applied Dynamical Systems
+volume: 13
+number: 1
+year: 2014
+pages: 537-563
+doi: 10.1137/120904226
+open: false
+note: A computer-assisted proof that the zero solution of Wright's equation attracts all solutions for a in [1.5, pi/2 - 0.0001963], as van den Berg and Jaquette report. The text was not opened for this chapter.

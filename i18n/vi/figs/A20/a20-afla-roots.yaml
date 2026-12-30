@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-afla-roots.py in Vietnamese.
+alt:
+  a20-afla-roots: "Ba hình lục giác dẹt xếp chồng lên nhau, cho các tầng n = -1, 0, 1, được nối bởi một đường thẳng đứng đi qua tâm của chúng, mang nhãn delta. Sáu đỉnh của mỗi lục giác là các chấm đặc, là các nghiệm thực alpha cộng n delta. Tâm của lục giác trên cùng và của lục giác dưới cùng là các đường tròn rỗng mang nhãn 2, là nghiệm n delta có bội 2; tâm của lục giác giữa có một dấu chữ thập nhỏ, vì 0 không phải là một nghiệm. Ba chấm được tô màu nổi bật: alpha_1 và alpha_2 trên lục giác giữa và alpha_0 = delta - theta trên lục giác trên cùng."

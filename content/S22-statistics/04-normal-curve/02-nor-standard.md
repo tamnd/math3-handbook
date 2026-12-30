@@ -50,7 +50,7 @@ The number $e$ is larger than 1, since $2 < e < 3$. So @thm:expf-shape applies t
 4. Let $z \ne 0$. If $z > 0$, part 3 with $a = 0$ and $b = z$ gives $\varphi(0) > \varphi(z)$. If $z < 0$, then $\varphi(z) = \varphi(-z) < \varphi(0)$ by part 2 and the case $-z > 0$. Finally $e^0 = 1$, so $\varphi(0) = \frac{1}{\sqrt{2\pi}}$.
 :::
 
-By @prop:nor-symmetric-median and part 2, the median of the standard normal curve is 0. Its mean is 0 too, as for every symmetric curve (@rem:nor-mean).
+By @prop:nor-symmetric-median and part 2, the median of the standard normal curve is 0. Its mean is 0 too, as for every symmetric curve that has a mean (@rem:nor-mean).
 
 The curve never touches the axis, by part 1. But far from 0 it is so close to the axis that the area out there is tiny. In @sec:nor-areas we see that less than 0.3% of the area lies outside $[-3, 3]$.
 
