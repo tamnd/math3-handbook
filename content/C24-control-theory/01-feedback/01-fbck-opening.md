@@ -26,7 +26,7 @@ A child holds the broom because it looks at it. Let the hand use the angle and i
 $$ \theta'' + 4 \theta' + 4 \theta = 0 , $$
 with the double root $-2$, and $\theta(t) = \theta_0 (1 + 2 t) e^{-2 t}$ for $\theta'(0) = 0$. Now the same error $\delta$ decays like $(1 + 2t) e^{-2t}$, for each start. This is feedback: the control is a function of the state that we measure.
 
-The rate matters. With $a = \ell (\lambda^2 + 4) \theta$ alone we get $\theta'' = -4 \theta$ and $\theta(t) = \theta_0 \cos 2 t$. The broom swings for ever and never settles, and each disturbance adds to the swing. With $a = \ell k \theta$ and $k < \lambda^2$ the root $\sqrt{\lambda^2 - k}$ is positive, and the broom falls.
+The rate matters. With only the term $a = \ell (\lambda^2 + 4) \theta$ we get $\theta'' = -4 \theta$ and $\theta(t) = \theta_0 \cos 2 t$. The broom swings for ever and never settles, and each disturbance adds to the swing. With $a = \ell k \theta$ and $k < \lambda^2$ the root $\sqrt{\lambda^2 - k}$ is positive, and the broom falls.
 
 This chapter asks what looking gives, and how much of it is enough. Section 1.2 makes "system", "control" and "solution" exact, and Section 1.3 shows how the end of a motion depends on the control. Sections 1.4 and 1.5 bring linear models and feedback laws, and Section 1.6 decides when all roots lie in the left half plane. Section 1.7 shows two things that no controller can do, and Section 1.8 lists the questions of the book.
 

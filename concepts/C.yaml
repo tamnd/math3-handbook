@@ -8760,3 +8760,23 @@
   home: C24/01-feedback/03-fbck-endpoint
   prerequisites: [caratheodory-solution, lp-space, frechet-derivative]
   mathlib: none
+- id: linearized-control-system
+  term:
+    en: linearized control system
+    vi: hệ điều khiển tuyến tính hóa
+  forms:
+    en: [linearized control systems]
+    vi: [các hệ điều khiển tuyến tính hóa]
+  home: C24/01-feedback/04-fbck-linear
+  prerequisites: [control-system, linearization, jacobian-matrix]
+  mathlib: none
+- id: sampled-data-system
+  term:
+    en: sampled-data system
+    vi: hệ lấy mẫu
+  forms:
+    en: [sampled-data systems, sampled system]
+    vi: [các hệ lấy mẫu]
+  home: C24/01-feedback/04-fbck-linear
+  prerequisites: [control-system, matrix-exponential]
+  mathlib: none
