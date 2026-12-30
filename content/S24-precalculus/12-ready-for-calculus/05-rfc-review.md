@@ -70,7 +70,7 @@ Each task below uses one part of the book. If a task is hard, the chapter in the
 The four parts of this book and the three books that follow it. The functions, the curves and the questions of slope and area lead to N1 Calculus. The models lead to A1 Linear Algebra, which fits lines by least squares, and to F1 Proofs.
 :::
 
-*N1 Calculus* makes Chapters 8 to 10 exact: the slope becomes the derivative, and the area the integral. The linear approximation grows into the Taylor series, and bisection is joined by the method of Newton, which follows the tangent line to the axis. *A1 Linear Algebra* takes vectors and systems to many unknowns, and finds the best line through data by least squares. *F1 Proofs* makes the language of proof exact, such as the two quantifiers in "for every tolerance there is a point".
+*N1 Calculus* goes on from Chapters 8 to 10: the slope becomes the derivative, and the area the integral. The linear approximation grows into the Taylor series, and bisection is joined by the method of Newton, which follows the tangent line to the axis. *A1 Linear Algebra* takes vectors and systems to many unknowns, and finds the best line through data by least squares. *F1 Proofs* makes the language of proof exact, such as the two quantifiers in "for every tolerance there is a point".
 
 ::: check chk:rfc-review
 1. Write the circle $x^2 + y^2 = 4$ as a parametric curve and as a polar curve with its centre at the pole.
