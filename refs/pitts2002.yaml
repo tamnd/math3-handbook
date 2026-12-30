@@ -1,0 +1,12 @@
+key: pitts2002
+type: article
+authors: [Andrew M. Pitts]
+title: Tripos theory in retrospect
+journal: Mathematical Structures in Computer Science
+volume: 12
+issue: 3
+year: 2002
+pages: 265-279
+doi: 10.1017/S096012950200364X
+open: false
+note: Recalls the start of tripos theory in 1979. Shows that the construction from triposes to toposes works for each first-order hyperdoctrine, and gives a logos with effective equivalence relations. This logos is a topos exactly when the hyperdoctrine has a certain comprehension property.

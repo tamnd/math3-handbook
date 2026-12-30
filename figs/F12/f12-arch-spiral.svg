@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="80.94pt" viewBox="0 0 183.07 80.94">
-<!-- figure f12-arch-spiral from figs/F12/f12-arch-spiral.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arch-spiral", "source": "figs/F12/f12-arch-spiral.py", "function": "draw", "labels": [], "sha256": "252e6f3e8352bfe28d29afe00108ee9c9bb2c57c08a411a5be11bd258e423b5c", "alt": "The first half turn of a spiral that starts at O. The ray OQ points straight up, at 90 degrees from the starting line along the horizontal axis. A small circle about O, with radius one third of OQ, meets the spiral at R. The ray OR makes an angle of 30 degrees with the starting line."}</metadata>
+<!-- figure f12-arch-spiral from figs/F12/f12-arch-spiral.py, function draw; fig:arch-spiral -->
+<metadata id="m3-figure">{"name": "f12-arch-spiral", "source": "figs/F12/f12-arch-spiral.py", "function": "draw", "labels": ["fig:arch-spiral"], "sha256": "cfc264eb5390c51d9a7061b9f882adaa5b9ac9e50cf018644116c9e783abb6b6", "alt": "The first half turn of a spiral that starts at O. The ray OQ points straight up, at 90 degrees from the starting line along the horizontal axis. A small circle about O, with radius one third of OQ, meets the spiral at R. The ray OR makes an angle of 30 degrees with the starting line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -38,7 +38,7 @@
 <use xlink:href="#glyph-0-0" x="98.963" y="71.422"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="98.004" y="12.791"/>
+<use xlink:href="#glyph-0-1" x="98.963" y="20.656"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="127.475" y="62.926"/>

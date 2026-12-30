@@ -41,5 +41,5 @@ def draw(cv):
     cv.polygon([A, D, H, K], color="series1", width=style.CURVE, dash="dashed")
     for p, n, pos in ((A, "A", "above left"), (C, "C", "above"), (D, "D", "above"), (B, "B", "above right"),
                       (E, "E", "below left"), (G, "G", "below"), (F, "F", "below right"), (K, "K", "left"),
-                      (L, "L", "above left"), (H, "H", "above right"), (M, "M", "right")):
+                      (L, "L", "above left"), (H, "H", "below right"), (M, "M", "right")):
         cv.point(p, n, pos=pos, r=1.2)

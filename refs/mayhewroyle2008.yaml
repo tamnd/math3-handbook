@@ -1,0 +1,13 @@
+key: mayhewroyle2008
+type: article
+authors: [Dillon Mayhew, Gordon F. Royle]
+title: Matroids with nine elements
+journal: Journal of Combinatorial Theory, Series B
+volume: 98
+number: 2
+year: 2008
+pages: 415-431
+doi: 10.1016/j.jctb.2007.07.005
+arxiv: "math/0702316"
+open: true
+note: Lists all matroids on at most nine elements by computer. Up to isomorphism there are 1, 2, 4, 8, 17, 38, 98, 306, 1724 and 383172 matroids on 0 to 9 elements.

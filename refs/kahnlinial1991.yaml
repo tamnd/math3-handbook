@@ -1,0 +1,12 @@
+key: kahnlinial1991
+type: article
+authors: [Jeff Kahn, Nathan Linial]
+title: Balancing extensions via Brunn-Minkowski
+journal: Combinatorica
+volume: 11
+number: 4
+year: 1991
+pages: 363-368
+doi: 10.1007/bf01275670
+open: false
+note: Bounds the shares of linear extensions with the order polytope and inequalities on convex bodies.

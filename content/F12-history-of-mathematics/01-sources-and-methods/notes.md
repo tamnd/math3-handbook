@@ -8,7 +8,7 @@ The methods of this chapter have histories of their own, and each began with one
 
 Radiocarbon dating rests on the conventions that Stuiver and Polach set out in 1977 [@stuiver1977, p. 356]. The test of agreement goes back to a paper of Ward and Wilson of 1978, which we know only through the OxCal manual [@bronkramsey2025].
 
-The word "conformal" for a translation that keeps the words and the order is Høyrup's [@hoyrup2017, p. 24]. The debate on geometric algebra began with Unguru's paper of 1975, and Høyrup's survey follows it to 2012 [@hoyrup2017aims, pp. 150-155].
+We take the word "conformal", for a translation that keeps the words and the order, from Høyrup [@hoyrup2017, p. 24]. The debate on geometric algebra began with Unguru's paper of 1975, and Høyrup's survey follows it to 2012 [@hoyrup2017aims, pp. 150-155].
 
 ## Where it goes
 

@@ -123,7 +123,7 @@ For $x > 0$ the hyperbola gives $y = ab/x$. Then $y^2 = bx$ becomes $a^2 b^2/x^2
 ::: solution exr:eucl-def5-equivalence
 The relation holds when, for all $m, n$, the comparison of $na$ with $mb$ has the same result as that of $nc$ with $md$. "The same result" is reflexive, symmetric and transitive, so the relation is an equivalence.
 
-For positive reals, $na > mb$ means $a/b > m/n$. If $a/b = c/d$, the two comparisons agree for all $m, n$. If $a/b < c/d$, choose a rational $m/n$ with $a/b < m/n < c/d$. Then $na < mb$ but $nc > md$, so the ratios are not equal in the sense of Definition 5.
+For positive reals, $na > mb$ means $a/b > m/n$. If $a/b = c/d$, the two comparisons agree for all $m, n$. If $a/b < c/d$, choose a rational $m/n$ with $a/b < m/n < c/d$. Then $na < mb$ but $nc > md$, so the ratios are not equal in the sense of Definition 5. If $a/b > c/d$, the same argument with the two ratios exchanged gives $m, n$ with $na > mb$ but $nc < md$.
 :::
 
 ::: solution exr:eucl-pentagon

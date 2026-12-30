@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.83pt" height="129.48pt" viewBox="0 0 201.83 129.48">
-<!-- figure f12-arch-neusis from figs/F12/f12-arch-neusis.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arch-neusis", "source": "figs/F12/f12-arch-neusis.py", "function": "draw", "labels": [], "sha256": "12460ee735c445f81e2dd5659b96dec62f91c17067d20a6c354603fbae48da64", "alt": "A circle with center O. A chord AB, with A at the upper left, is produced beyond B to a point C outside the circle, with BC equal to the radius. The line from C through O meets the circle at D, near C, and again at E. The angle at C is marked x, and the angle AOE is marked 3x."}</metadata>
+<!-- figure f12-arch-neusis from figs/F12/f12-arch-neusis.py, function draw; fig:arch-neusis -->
+<metadata id="m3-figure">{"name": "f12-arch-neusis", "source": "figs/F12/f12-arch-neusis.py", "function": "draw", "labels": ["fig:arch-neusis"], "sha256": "a5f36a7117b683cb71a1623b5d91d9f6b745ad0d3ef7d9edf45c4612d491796f", "alt": "A circle with center O. A chord AB, with A at the upper left, is produced beyond B to a point C outside the circle, with BC equal to the radius. The line from C through O meets the circle at D, near C, and again at E. The angle at C is marked x, and the angle AOE is marked 3x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -43,9 +43,9 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 111.35 -59.78 L 109.31 -54.17 " transform="matrix(0.996, 0, 0, -0.996, -6.913, -1.288)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 166.42 -59.78 L 168.47 -54.17 " transform="matrix(0.996, 0, 0, -0.996, -6.913, -1.288)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="164.907" y="64.661"/>
+<use xlink:href="#glyph-0-0" x="157.087" y="63.306"/>
 </g>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 181.05 -61.94 L 180.96 -62.17 L 180.88 -62.39 L 180.8 -62.62 L 180.74 -62.84 L 180.68 -63.07 L 180.6 -63.33 L 180.54 -63.55 L 180.48 -63.78 L 180.43 -64.01 L 180.4 -64.26 L 180.34 -64.49 L 180.31 -64.74 L 180.26 -64.97 L 180.23 -65.2 L 180.2 -65.45 L 180.17 -65.68 L 180.15 -65.93 L 180.12 -66.16 L 180.12 -66.42 L 180.09 -66.64 L 180.09 -67.38 " transform="matrix(0.996, 0, 0, -0.996, -6.913, -1.288)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 173.54 -59.22 L 173.31 -59.9 L 173.2 -60.24 L 173.09 -60.58 L 173 -60.92 L 172.92 -61.29 L 172.8 -61.62 L 172.72 -61.99 L 172.66 -62.33 L 172.58 -62.7 L 172.52 -63.04 L 172.43 -63.41 L 172.38 -63.75 L 172.32 -64.12 L 172.29 -64.49 L 172.23 -64.86 L 172.21 -65.2 L 172.18 -65.57 L 172.15 -65.93 L 172.12 -66.3 L 172.12 -67.38 " transform="matrix(0.996, 0, 0, -0.996, -6.913, -1.288)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="52.48" y="57.711"/>
 <use xlink:href="#glyph-0-0" x="56.632" y="57.711"/>
@@ -64,7 +64,7 @@
 <use xlink:href="#glyph-0-3" x="33.938" y="9.345"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="128.786" y="40.12"/>
+<use xlink:href="#glyph-0-4" x="135.405" y="41.08"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="192.323" y="75.701"/>

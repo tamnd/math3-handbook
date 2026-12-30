@@ -66,7 +66,7 @@ Integrate over $[0, 2r]$. The left side gives $2r(V + \frac83\pi r^3)$, with $V$
 
 ## What Netz, Saito and Tchernetska read
 
-In 2001 Netz, Saito and Tchernetska published a new reading of Method Proposition 14, on a piece of a cylinder cut off by a plane [@heath1912, p. 43]. It rests on ultraviolet light and on digital images of one leaf [@netzsaitotchernetska2001, p. 12]. On that leaf Heiberg had found a long gap, and he wrote, in their translation, "I do not guess what was written in such a long lacuna" (p. 12).
+In 2001 Netz, Saito and Tchernetska published a new reading of Method Proposition 14, on a piece of a cylinder cut off by a plane [@heath1912, p. 43]. It rests on ultraviolet light and on digital images [@netzsaitotchernetska2001, p. 12]. On leaf 105r Heiberg had found a long gap, and he wrote, in their translation, "I do not guess what was written in such a long lacuna" (p. 12).
 
 In their reading, Archimedes takes three pairs of collections, each infinite in number. The lines in a rectangle are "equal in multitude" to the triangles in a prism, and so on for two more pairs (p. 25). In each pair the objects are matched one with one by the geometry. The authors call this "something rather like a one-to-one correspondence" (p. 25). They say that Archimedes "discusses actual infinities almost as if they possessed numbers" (p. 26).
 
@@ -76,11 +76,11 @@ This reading needs care, for three reasons.
 2. The authors write "rather like" and "almost as if". They do not say that Archimedes had a theory of infinite sets.
 3. The authors suspect that "there may be no other known places in Greek mathematics" with this use of the phrase (p. 25). So the reading rests on one passage.
 
-So we do not say that Archimedes counted infinite sets, only that three editors read one damaged passage in this way.
+So we do not say that Archimedes counted infinite sets, only that three scholars read one damaged passage in this way.
 
 ## The tomb
 
-Cicero reports that in his quaestorship he found the tomb of Archimedes, overgrown with shrubs and briers, when the people of Syracuse knew nothing of it [@yonge1888, p. 186]. He remembered verses which said that a sphere with a cylinder stood on the tomb. He knew it by "a small column standing out a little above the briers, with the figure of a sphere and a cylinder upon it" (p. 187). The MacTutor biography dates this to 75 BC, 137 years after the death of Archimedes in 212 BC [@oconnor1999ar]; we did not confirm the year in a primary source. The story is Cicero's report.
+Cicero reports that in his quaestorship he found the tomb of Archimedes, overgrown with shrubs and briers, when the people of Syracuse knew nothing of it [@yonge1888, p. 186]. He remembered verses which said that a sphere with a cylinder stood on the tomb. He knew it by "a small column standing out a little above the briers, with the figure of a sphere and a cylinder upon it" (p. 187). Heath writes that Cicero was then quaestor in Sicily [@heath1897, p. xviii]. No source that we opened gives the year. The story is Cicero's report.
 
 ## What the restatement loses
 

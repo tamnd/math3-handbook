@@ -1,0 +1,12 @@
+key: bakhvalov2015
+type: article
+authors: [Nikolai Sergeevich Bakhvalov]
+title: On the approximate calculation of multiple integrals
+journal: Journal of Complexity
+volume: 31
+number: 4
+pages: 502-516
+year: 2015
+doi: 10.1016/j.jco.2014.12.003
+open: false
+note: English translation of the paper of 1959 in Vestnik of Moscow University, in Russian. It gives the optimal order of the error of deterministic and of randomized rules on classes of smooth functions in d variables.

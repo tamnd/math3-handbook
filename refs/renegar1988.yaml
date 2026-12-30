@@ -9,4 +9,4 @@ year: 1988
 pages: 59-93
 doi: 10.1007/BF01580724
 open: false
-note: The first path-following method for linear programs, with Newton steps near the central path and a number of steps of order the square root of the number of constraints times the bit length.
+note: The first path-following method for linear programs with a polynomial bound, as Section 2 of the survey of Nemirovski and Todd (2008) says. We did not open the paper.

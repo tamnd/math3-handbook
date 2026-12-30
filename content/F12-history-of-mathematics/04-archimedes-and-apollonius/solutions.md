@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:arch-texts
 1. $1998 - 1906 = 92$ years.
-2. The Method, which no one could read before, and much of On Floating Bodies, which was known only in Latin.
+2. The Method, which was lost; much of On Floating Bodies, which was known only in Latin; and two short propositions and the preface of the Stomachion [@heath1912, p. 6].
 3. An author does not quote himself by name as an authority. The quotations show that a later writer put the text together and named Archimedes as a source.
 :::
 
@@ -54,7 +54,7 @@ title: Solutions
 :::
 
 ::: answer chk:arch-transmission
-1. The Method. On Floating Bodies was known in Latin before the palimpsest was found.
+1. The Method: Suidas alludes to it, and Heron's Metrica quotes three of its propositions [@heath1912, p. 6]. On Floating Bodies was known in Latin before the palimpsest was found.
 2. Only some of his works survive. Before 1906 no surviving work showed the mechanical method, but Archimedes used it.
 :::
 
@@ -115,7 +115,7 @@ By the fundamental theorem, $\int_{-1}^{1} (x + 1)(2 - 2x)\,dx = \int_{-1}^{1} 2
 ::: solution exr:arch-spiral-60
 The arm at $60^\circ$ meets the spiral where $\theta = \pi/3$, so $OQ = \frac13$. The circle has the radius $\frac19$, and it meets the first turn where $\theta/\pi = \frac19$, so at $\theta = \pi/9$, which is $20^\circ$.
 
-The point $O$, the starting line and the point $(1, 0)$ at the end of the first half turn give a unit. The circle of radius $\frac19$ is then constructible. Suppose that ruler and compass could find its point $R$ on the spiral. Then they could draw the ray $OR$ at $20^\circ$, and so trisect the constructible angle of $60^\circ$. By @thm:rcc-trisection this is impossible.
+The point $O$, the starting line and the point $(-1, 0)$ at the end of the first half turn give a unit. The circle of radius $\frac19$ is then constructible. Suppose that ruler and compass could find its point $R$ on the spiral. Then they could draw the ray $OR$ at $20^\circ$, and so trisect the constructible angle of $60^\circ$. By @thm:rcc-trisection this is impossible.
 :::
 
 ::: solution exr:arch-neusis-exists

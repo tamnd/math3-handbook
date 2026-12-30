@@ -1,0 +1,12 @@
+key: nesterovtodd1998
+type: article
+authors: [Yurii E. Nesterov, Michael J. Todd]
+title: Primal-dual interior-point methods for self-scaled cones
+journal: SIAM Journal on Optimization
+volume: 8
+number: 2
+year: 1998
+pages: 324-364
+doi: 10.1137/S1052623495290209
+open: false
+note: The sequel to the paper on self-scaled barriers, on primal-dual path-following and potential-reduction methods for self-scaled cones.

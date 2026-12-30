@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.81pt" height="177.01pt" viewBox="0 0 174.81 177.01">
-<!-- figure f12-meso-rhind50 from figs/F12/f12-meso-rhind50.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-meso-rhind50", "source": "figs/F12/f12-meso-rhind50.py", "function": "draw", "labels": [], "sha256": "1d665677405a7fa0211eaa10d9cdb07b2add1c53f0d57e3aa1c0e3351c3f9634", "alt": "A square of side 9 with a grid of unit cells. A circle of diameter 9 touches the four sides of this square. A square of side 8 with the same center lies over the circle: its corners stick out of the circle, and the circle bulges out past the middle of each side of the square."}</metadata>
+<!-- figure f12-meso-rhind50 from figs/F12/f12-meso-rhind50.py, function draw; fig:meso-rhind50 -->
+<metadata id="m3-figure">{"name": "f12-meso-rhind50", "source": "figs/F12/f12-meso-rhind50.py", "function": "draw", "labels": ["fig:meso-rhind50"], "sha256": "1d665677405a7fa0211eaa10d9cdb07b2add1c53f0d57e3aa1c0e3351c3f9634", "alt": "A square of side 9 with a grid of unit cells. A circle of diameter 9 touches the four sides of this square. A square of side 8 with the same center lies over the circle: its corners stick out of the circle, and the circle bulges out past the middle of each side of the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

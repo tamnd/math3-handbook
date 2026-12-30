@@ -1,0 +1,11 @@
+key: fourman1980
+type: article
+authors: [Michael P. Fourman]
+title: Sheaf models for set theory
+journal: Journal of Pure and Applied Algebra
+volume: 19
+year: 1980
+pages: 91-101
+doi: 10.1016/0022-4049(80)90096-1
+open: false
+note: Builds models of a set theory with a membership relation from a topos of sheaves.

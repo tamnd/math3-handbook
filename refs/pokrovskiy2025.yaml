@@ -1,0 +1,10 @@
+key: pokrovskiy2025
+type: article
+authors: [Alexey Pokrovskiy]
+title: "Rota's basis conjecture holds asymptotically"
+journal: Proceedings of the American Mathematical Society
+year: 2025
+doi: 10.1090/proc/16581
+arxiv: "2008.06045"
+open: true
+note: Finds n - o(n) disjoint rainbow independent sets of size n - o(n) for n bases of a matroid of rank n.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.22pt" height="135.18pt" viewBox="0 0 361.22 135.18">
-<!-- figure f12-srcm-timeline from figs/F12/f12-srcm-timeline.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-srcm-timeline", "source": "figs/F12/f12-srcm-timeline.py", "function": "draw", "labels": [], "sha256": "0b0979ae62e3c55d327b023295edfff0163355d629062f7cbb0beefd13a604b7", "alt": "A horizontal axis from 2000 BCE to 2000 CE with ticks and light vertical lines every 500 years. Above it, in four rows, marks with names: BM 13901 from 1800 to 1600 BCE, Plimpton 322 before 1762 BCE, Pythagoras about 572 to 497 BCE, Euclid about 300 BCE, Archimedes 287 to 212 BCE, Vitruvius in the first century BCE, Iamblichus and Theon in the fourth century CE, al-Khwarizmi in the early ninth century, the Bodleian Euclid of 888, the Bakhshali manuscript 889 to 979, Cardano 1545, Galois 1831 to 1846, and Heiberg 1883 to 1888."}</metadata>
+<!-- figure f12-srcm-timeline from figs/F12/f12-srcm-timeline.py, function draw; fig:srcm-timeline -->
+<metadata id="m3-figure">{"name": "f12-srcm-timeline", "source": "figs/F12/f12-srcm-timeline.py", "function": "draw", "labels": ["fig:srcm-timeline"], "sha256": "3ff525b1c30489f9e0051a7f0e1d496e4c384db1602c7ba8375400b2a5901071", "alt": "A horizontal axis from 2000 BCE to 2000 CE with ticks and light vertical lines every 500 years. Above it, in four rows, marks with names: BM 13901 from 1800 to 1600 BCE, Plimpton 322 from 1822 to 1762 BCE, Pythagoras about 572 to 497 BCE, Euclid about 300 BCE, Archimedes 287 to 212 BCE, Vitruvius in the first century BCE, Iamblichus and Theon in the fourth century CE, al-Khwarizmi in the early ninth century, the Bodleian Euclid of 888, the Bakhshali manuscript 889 to 979, Cardano 1545, Galois 1831 to 1846, and Heiberg 1883 to 1888."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,6 +146,7 @@
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 354.59 -121.92 L 354.59 -1.61 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 354.59 -123.42 L 354.59 -120.42 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
 <path fill="none" stroke-width="2.391" stroke="#962c8d" stroke-miterlimit="10" d="M 45.36 -94.57 L 61.63 -94.57 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
+<path fill="none" stroke-width="2.391" stroke="#962c8d" stroke-miterlimit="10" d="M 43.57 -67.24 L 48.44 -67.24 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
 <path fill="none" stroke-width="2.391" stroke="#962c8d" stroke-miterlimit="10" d="M 145.28 -39.88 L 151.4 -39.88 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
 <path fill="none" stroke-width="2.391" stroke="#962c8d" stroke-miterlimit="10" d="M 168.49 -67.24 L 174.59 -67.24 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
 <path fill="none" stroke-width="2.391" stroke="#962c8d" stroke-miterlimit="10" d="M 183.69 -12.56 L 191.77 -12.56 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
@@ -155,7 +156,6 @@
 <path fill="none" stroke-width="2.391" stroke="#962c8d" stroke-miterlimit="10" d="M 264.19 -94.57 L 271.5 -94.57 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
 <path fill="none" stroke-width="2.391" stroke="#962c8d" stroke-miterlimit="10" d="M 345.06 -67.24 L 347.02 -67.24 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
 <path fill="none" stroke-width="2.391" stroke="#962c8d" stroke-miterlimit="10" d="M 340.84 -12.56 L 342.8 -12.56 " transform="matrix(0.994, 0, 0, -0.994, -9.289, 0.571)"/>
-<path fill="#962c8d" d="M 40.55 67.41 C 40.55 66.48 39.79 65.72 38.86 65.72 C 37.93 65.72 37.18 66.48 37.18 67.41 C 37.18 68.34 37.93 69.09 38.86 69.09 C 39.79 69.09 40.55 68.34 40.55 67.41 Z M 40.55 67.41 "/>
 <path fill="#962c8d" d="M 158.8 94.57 C 158.8 93.64 158.05 92.88 157.12 92.88 C 156.19 92.88 155.43 93.64 155.43 94.57 C 155.43 95.5 156.19 96.25 157.12 96.25 C 158.05 96.25 158.8 95.5 158.8 94.57 Z M 158.8 94.57 "/>
 <path fill="#962c8d" d="M 254.91 67.41 C 254.91 66.48 254.16 65.72 253.23 65.72 C 252.3 65.72 251.54 66.48 251.54 67.41 C 251.54 68.34 252.3 69.09 253.23 69.09 C 254.16 69.09 254.91 68.34 254.91 67.41 Z M 254.91 67.41 "/>
 <path fill="#962c8d" d="M 308.05 94.57 C 308.05 93.64 307.3 92.88 306.37 92.88 C 305.44 92.88 304.68 93.64 304.68 94.57 C 304.68 95.5 305.44 96.25 306.37 96.25 C 307.3 96.25 308.05 95.5 308.05 94.57 Z M 308.05 94.57 "/>
@@ -213,21 +213,21 @@
 <use xlink:href="#glyph-0-5" x="56.047" y="91.604"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="17.458" y="62.684"/>
+<use xlink:href="#glyph-0-9" x="15.035" y="62.684"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="21.839" y="62.684"/>
-<use xlink:href="#glyph-0-11" x="23.93" y="62.684"/>
-<use xlink:href="#glyph-0-12" x="26.077" y="62.684"/>
-<use xlink:href="#glyph-0-13" x="32.336" y="62.684"/>
-<use xlink:href="#glyph-0-14" x="36.447" y="62.684"/>
-<use xlink:href="#glyph-0-15" x="38.951" y="62.684"/>
-<use xlink:href="#glyph-0-16" x="42.943" y="62.684"/>
+<use xlink:href="#glyph-0-10" x="19.416" y="62.684"/>
+<use xlink:href="#glyph-0-11" x="21.507" y="62.684"/>
+<use xlink:href="#glyph-0-12" x="23.654" y="62.684"/>
+<use xlink:href="#glyph-0-13" x="29.913" y="62.684"/>
+<use xlink:href="#glyph-0-14" x="34.024" y="62.684"/>
+<use xlink:href="#glyph-0-15" x="36.527" y="62.684"/>
+<use xlink:href="#glyph-0-16" x="40.52" y="62.684"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="49.218" y="62.684"/>
-<use xlink:href="#glyph-0-0" x="52.901" y="62.684"/>
-<use xlink:href="#glyph-0-0" x="56.585" y="62.684"/>
+<use xlink:href="#glyph-0-7" x="46.794" y="62.684"/>
+<use xlink:href="#glyph-0-0" x="50.478" y="62.684"/>
+<use xlink:href="#glyph-0-0" x="54.162" y="62.684"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="119.974" y="35.462"/>

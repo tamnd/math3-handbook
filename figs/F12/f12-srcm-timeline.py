@@ -13,7 +13,7 @@ from mhb.figlib import figure, style  # noqa: E402
 # (label, first year, last year, row). A single year has first == last.
 ITEMS = [
     ("BM 13901", -1800, -1600, 1),
-    ("Plimpton 322", -1762, -1762, 2),
+    ("Plimpton 322", -1822, -1762, 2),
     ("Pythagoras", -572, -497, 3),
     ("Euclid", -300, -300, 1),
     ("Archimedes", -287, -212, 2),
@@ -47,7 +47,7 @@ for r in (1, 2, 3, 4):
         assert m1 - m0 > (w0 + w1) / 2 + 0.05, (r, m0, m1)
 
 ALT = ("A horizontal axis from 2000 BCE to 2000 CE with ticks and light vertical lines every 500 years. Above it, in four rows, marks with "
-       "names: BM 13901 from 1800 to 1600 BCE, Plimpton 322 before 1762 BCE, Pythagoras about 572 to 497 BCE, Euclid "
+       "names: BM 13901 from 1800 to 1600 BCE, Plimpton 322 from 1822 to 1762 BCE, Pythagoras about 572 to 497 BCE, Euclid "
        "about 300 BCE, Archimedes 287 to 212 BCE, Vitruvius in the first century BCE, Iamblichus and Theon in the "
        "fourth century CE, al-Khwarizmi in the early ninth century, the Bodleian Euclid of 888, the Bakhshali "
        "manuscript 889 to 979, Cardano 1545, Galois 1831 to 1846, and Heiberg 1883 to 1888.")

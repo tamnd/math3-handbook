@@ -12,7 +12,7 @@ Proposition I.44 constructs, on a given straight line and with a given angle, a 
 
 ## Falling short by a square
 
-Elements VI.28 applies to a given line a parallelogram that falls short by a figure similar to a given one. It adds a condition: the given area must not be greater than the figure of that shape on the half of the line [@heath1908, vol. II, p. 261]. Heath singles out the case in which the defect is a square. It "corresponds to the equation" $ax - x^2 = b^2$, and it can be solved without Book VI by II.5 (p. 265).
+Elements VI.28 applies to a given line a parallelogram that falls short by a figure similar to a given one. It adds a condition: the given area must not be greater than the figure of that shape on the half of the line [@heath1908, vol. II, p. 260]. Heath singles out the case in which the defect is a square. It "corresponds to the equation" $ax - x^2 = b^2$, and it can be solved without Book VI by II.5 (p. 265).
 
 In this case the problem reads as follows. Given a line $AB$ of length $a$ and a square of side $c$, find a point $D$ on $AB$ such that the rectangle with sides $AD$ and $DB$ equals the square. The rectangle then falls short of the whole line by the square on $DB$.
 
@@ -38,11 +38,11 @@ The word "geometric algebra" did not start with Heath. Høyrup traces it to Zeut
 
 > It is important however to bear in mind that the whole procedure of Book II. is geometrical; rectangles and squares are shown in the figures, and the equality of certain combinations to other combinations is proved by those figures.
 
-Earlier in the same note, Heath says that Book II gives geometrical proofs of algebraic formulas. Høyrup argues that Unguru read this sentence as a claim about Euclid's intention. In Høyrup's reading Heath claims only that the propositions can serve in this way (p. 151).
+Earlier in the same note, Heath says that Book II gives geometrical proofs of algebraic formulas. Høyrup argues that Unguru read this sentence as a claim about Euclid's intention. In Høyrup's reading Heath claims only that the propositions can serve in this way [@hoyrup2017aims, p. 151].
 
 ## What each side explains
 
-The reading as algebra explains some facts about the texts. Van der Waerden argued that no geometric problem leads to propositions like II.1 to II.4 (pp. 152-153). Freudenthal called II.5 and VI.28 badly motivated as geometry, and saw them as algebraic tools inside Greek geometry (p. 154). He also pointed out that VI.28 is stated as a problem to solve, a quadratic problem for a magnitude and not for a number (pp. 154-155).
+The reading as algebra explains some facts about the texts. Van der Waerden wrote that he could find no interesting geometric problem that leads to propositions like II.1 to II.4 (p. 153). Freudenthal called II.5 and VI.28 badly motivated as geometry, and saw them as algebraic tools inside Greek geometry (p. 154). He also pointed out that VI.28 is stated as a problem to solve, a quadratic problem for a magnitude and not for a number (p. 155).
 
 The reading as geometry explains other facts. The texts speak of lines, rectangles and squares and prove their claims by figures, as Heath himself says. They do not write an equation. A problem like VI.28 comes with a condition of possibility and gives a figure, not a list of roots. Unguru held that to read such texts as algebra is "historically inadmissible" (p. 153).
 

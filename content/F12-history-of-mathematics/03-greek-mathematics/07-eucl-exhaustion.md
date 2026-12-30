@@ -56,7 +56,7 @@ Heath calls this pattern of proof the **method of exhaustion**, and he names it 
 Euclid's proof has the same two cases. In the first he assumes an area $S$ with the square on one diameter to the square on the other as the first circle to $S$. Heath points out that this assumes a fourth proportional to three areas. He reports Simson's view that it is enough that such an area can exist, though no construction gives it. Euclid then reduces the second case to the first, as we did (p. 375).
 
 ::: example ex:eucl-polygons (The polygons for radius 1)
-The regular polygon with $n$ sides in a circle of radius 1 has the area $(n/2) \sin(2\pi/n)$. So $P_1(1) = 2$, $P_2(1) = 2\sqrt 2 \approx 2.828427$ and $P_3(1) = 4\sqrt{2 - \sqrt 2} \approx 3.061467$. With the modern value $C(1) = \pi \approx 3.141593$, the parts left over are about $1.141593$, $0.313166$ and $0.080126$. Each is less than half of the one before. The program in examples/F12/anthyphairesis computes these areas and checks the rule of more than half.
+The regular polygon with $n$ sides in a circle of radius 1 has the area $(n/2) \sin(2\pi/n)$. So $P_1(1) = 2$, $P_2(1) = 2\sqrt 2 \approx 2.828427$ and $P_3(1) = 4\sqrt{2 - \sqrt 2} \approx 3.061467$. With the modern value $C(1) = \pi \approx 3.141593$, the parts left over are about $1.141593$, $0.313166$ and $0.080125$. Each is less than half of the one before. The program in examples/F12/anthyphairesis computes these areas and checks the rule of more than half.
 :::
 
 ## What the restatement loses

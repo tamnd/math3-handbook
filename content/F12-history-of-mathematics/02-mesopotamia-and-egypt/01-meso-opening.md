@@ -15,7 +15,7 @@ The Mesopotamian texts of this chapter come from the Old Babylonian epoch, which
 | BM 13901 | tablet of 24 problems | 1800 to 1600 BCE | [@hoyrup2017, pp. 8, 43] |
 | YBC 7289 | small round tablet, a square with its diagonals | first third of the second millennium BCE; place unknown | [@fowlerrobson1998, p. 366] |
 | Plimpton 322 | tablet of four columns, from Larsa | the 60 years or so before 1762 BCE | [@robson2001, p. 172] |
-| Rhind papyrus | copy of an older book of problems | 33rd year of King Apophis, between 1788 and 1580 BCE in Peet's dates | [@peet1923, p. 3] |
+| Rhind papyrus | copy of an older document | 33rd year of King Apophis, between 1788 and 1580 BCE in Peet's dates | [@peet1923, p. 3] |
 | Moscow papyrus | papyrus of 19 problems | late Middle Empire, in Touraeff's words | [@touraeff1917, p. 100] |
 
 The Rhind papyrus carries the year of a king. For the other four sources, the dates are estimates by the scholars in the last column. Peet's years for Egyptian kings are those of 1923, and later work may move them.

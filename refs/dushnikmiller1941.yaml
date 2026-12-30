@@ -1,0 +1,12 @@
+key: dushnikmiller1941
+type: article
+authors: [Ben Dushnik, E. W. Miller]
+title: Partially ordered sets
+journal: American Journal of Mathematics
+volume: 63
+number: 3
+year: 1941
+pages: 600-610
+doi: 10.2307/2371374
+open: false
+note: Defines the dimension of a partial order as the least number of linear orders whose intersection is the order, and characterizes dimension 2 by a complementary order.

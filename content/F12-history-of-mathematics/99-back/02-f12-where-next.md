@@ -38,5 +38,5 @@ Four books go further than this one, and the notes of each chapter name more.
 
 - John Stillwell, Mathematics and Its History [@stillwell2010]. It tells the history through the mathematics, and it suits a reader who wants more theorems with their history.
 - Eleanor Robson and Jacqueline Stedall, editors, The Oxford Handbook of the History of Mathematics, Oxford University Press. Its chapters are written by historians, each on one culture or one question, and it shows how the field works today.
-- Jens Høyrup, Algebra in Cuneiform, Edition Open Access, 2017, which is free to read. It is the source of the reading of BM 13901 in Chapters 1 and 2, and it teaches you to read a tablet step by step.
+- Jens Høyrup, Algebra in Cuneiform, Edition Open Access, 2017, which is free to read [@hoyrup2017]. It is the source of the reading of BM 13901 in Chapters 1 and 2, and it teaches you to read a tablet step by step.
 - Reviel Netz, A New History of Greek Mathematics, Cambridge University Press, 2022. A recent history of Greek mathematics, for Chapters 3 and 4.

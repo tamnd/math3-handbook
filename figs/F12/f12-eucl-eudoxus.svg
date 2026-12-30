@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.09pt" height="82.78pt" viewBox="0 0 306.09 82.78">
-<!-- figure f12-eucl-eudoxus from figs/F12/f12-eucl-eudoxus.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-eucl-eudoxus", "source": "figs/F12/f12-eucl-eudoxus.py", "function": "draw", "labels": [], "sha256": "74d8b4063b6e085787f9273189ef22839bc407e21370a2abbd1674dc57fbf905", "alt": "Two horizontal lines. On the upper line, ticks mark the multiples b, 2b, 3b and 4b of a diagonal b, and a dot marks 5a, five times the side a; the dot lies between 3b and 4b. On the lower line, ticks mark d, 2d, 3d and 4d for the diagonal d of a larger square, and the dot 5c lies between 3d and 4d."}</metadata>
+<!-- figure f12-eucl-eudoxus from figs/F12/f12-eucl-eudoxus.py, function draw; fig:eucl-eudoxus -->
+<metadata id="m3-figure">{"name": "f12-eucl-eudoxus", "source": "figs/F12/f12-eucl-eudoxus.py", "function": "draw", "labels": ["fig:eucl-eudoxus"], "sha256": "74d8b4063b6e085787f9273189ef22839bc407e21370a2abbd1674dc57fbf905", "alt": "Two horizontal lines. On the upper line, ticks mark the multiples b, 2b, 3b and 4b of a diagonal b, and a dot marks 5a, five times the side a; the dot lies between 3b and 4b. On the lower line, ticks mark d, 2d, 3d and 4d for the diagonal d of a larger square, and the dot 5c lies between 3d and 4d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

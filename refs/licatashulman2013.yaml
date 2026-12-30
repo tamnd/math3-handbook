@@ -1,0 +1,13 @@
+key: licatashulman2013
+type: inproceedings
+authors: [Daniel R. Licata, Michael Shulman]
+last_names: [Licata, Shulman]
+title: Calculating the fundamental group of the circle in homotopy type theory
+booktitle: 2013 28th Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)
+publisher: IEEE
+year: 2013
+pages: 223-232
+doi: 10.1109/LICS.2013.28
+url: https://arxiv.org/abs/1301.3443
+open: true
+note: Proves that the loop space of the circle is the integers by the encode-decode method, with a formalization in Agda. Cites the first proof through a contractible total space, a blog post of Shulman of April 2011, and reports the case of a bouquet of circles by Hou (Favonia), Kapulkin, Angiuli and Licata.

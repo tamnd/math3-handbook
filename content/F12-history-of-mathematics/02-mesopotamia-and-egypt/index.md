@@ -5,7 +5,7 @@ title: "Mesopotamia and Egypt: tablets, papyri and Plimpton 322"
 Some of the oldest mathematical texts that we can read come from Mesopotamia and Egypt. Mesopotamian scribes wrote on clay and counted in base sixty. Egyptian scribes wrote on papyrus and used sums of unit fractions. This chapter reads five of these texts. Three are tablets: BM 13901, YBC 7289 and Plimpton 322. Two are papyri: the Rhind papyrus with its table of 2/n, and the Moscow papyrus with its frustum. For each text we state and prove what the scribe computed, and we say what the proof adds. @fig:meso-plimpton-columns shows the four columns of Plimpton 322, the text with the most readings.
 
 ::: figure fig:meso-plimpton-columns {fig=f12-meso-plimpton-columns width=0.95}
-The four columns of Plimpton 322 with the values that the rule of @sec:meso-plimpton-numbers gives, in base sixty. Cells in color hold the right value where the tablet errs (@sec:srcm-recompute); in row 15 the error is in column II or III. The left edge is broken, and the first place of column I is damaged.
+The four columns of Plimpton 322 with the values that the rule of @sec:meso-plimpton-numbers gives, in base sixty. Cells in color hold the right value where the tablet errs (@sec:srcm-recompute); in row 15 the error is in column II or III. The left edge is broken, and the first place of column I is damaged. A schematic drawing after Robson 2001, not to scale.
 :::
 
 ## Goals

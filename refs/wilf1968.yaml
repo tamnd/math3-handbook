@@ -1,0 +1,12 @@
+key: wilf1968
+type: article
+authors: [Herbert S. Wilf]
+title: "Hadamard determinants, Möbius functions, and the chromatic number of a graph"
+journal: Bulletin of the American Mathematical Society
+volume: 74
+number: 5
+year: 1968
+pages: 960-964
+doi: 10.1090/S0002-9904-1968-12104-4
+open: true
+note: Evaluates determinants of matrices whose entries are values of a function at the meet of the row and the column, and applies them to the chromatic number of a graph.

@@ -1,0 +1,12 @@
+key: diaconescu1975b
+type: article
+authors: [Radu Diaconescu]
+title: Change of base for toposes with generators
+journal: Journal of Pure and Applied Algebra
+volume: 6
+number: 3
+pages: 191-218
+year: 1975
+doi: 10.1016/0022-4049(75)90015-8
+open: false
+note: Proves that the geometric morphisms from a topos to the presheaves on a small category are the flat functors from that category to the topos, and extends this to toposes over a base topos.

@@ -8,13 +8,13 @@ Every result of this chapter reached us through copies, and the copies decide wh
 | --- | --- | --- |
 | Sphere and Cylinder, Spirals, Measurement of a Circle, Equilibrium of Planes | Greek manuscripts, and also the palimpsest | [@heath1912, p. 6] |
 | Floating Bodies | Latin of Wilhelm von Mörbeke; Greek only in the palimpsest | [@heath1912, p. 6] |
-| The Method | Lost, known by one allusion; found in the palimpsest by Heiberg in 1906 | [@heath1912, pp. 5-6] |
+| The Method | Lost; found in the palimpsest by Heiberg in 1906 | [@heath1912, pp. 5-6] |
 | Book of Lemmas | Arabic, in Latin editions of 1659 and 1661 | [@heath1897, p. xxxii] |
 | Conics I to IV | Greek | [@heath1896, p. lxviii] |
 | Conics V to VII | Arabic | [@heath1896, p. lxviii] |
 | Conics VIII | Lost | [@heath1896, p. lxviii] |
 
-Heath writes that the Method "was formerly only known by an allusion to it in Suidas" [@heath1912, p. 6]. G. J. Toomer edited Books V to VII of the Conics from the Arabic [@toomer1990]; this chapter did not open that edition.
+G. J. Toomer edited Books V to VII of the Conics from the Arabic [@toomer1990]; this chapter did not open that edition.
 
 ## What this means for claims about Archimedes
 
@@ -30,6 +30,6 @@ So this chapter states what a text says, with its page, and it gives modern proo
 
 ::: check chk:arch-transmission
 
-1. Which work of this chapter could we not read at all if the palimpsest had never been found?
+1. Which work of this chapter would we know only from an allusion and three quotations if the palimpsest had never been found?
 2. Why can the absence of a method in the surviving works not prove that Archimedes did not use it?
 :::
