@@ -11152,6 +11152,8 @@ symbols:
         meaning: 'the category of the sheaves on a site (C, J), as \mathsf{Sh}(\mathcal{C}, J)'
       - scope: F10/07-geometric-morphisms
         meaning: 'the sheaves on a frame L with the join topology'
+      - scope: F10/12-topos-mathlib
+        meaning: 'the sheaves on the site (C, J) with values in the category A, as \mathsf{Sh}(\mathcal{C}, J; \mathcal{A})'
   - latex: 'F_x'
     meaning: the stalk of a presheaf F at a point x, the colimit of the sets F(U) over the open sets U that contain x
     concept: stalk

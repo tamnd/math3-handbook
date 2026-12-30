@@ -7647,6 +7647,24 @@ Words that need a choice:
 | reindexing (of predicates) | phép đổi chỉ số |
 | $\neg\neg$-separated; $\neg\neg$-sheaf | tách đối với $\neg\neg$; bó đối với $\neg\neg$, after tiền bó tách |
 | decider; tag; witness | phần tử quyết định; nhãn; nhân chứng |
+| test machine; test (Lean test code); listing (Chapter 12) | máy thử nghiệm; đoạn mã thử; đoạn mã |
+| compile; import; search (our search of Mathlib) | biên dịch; nhập; phép tìm kiếm |
+| in Mathlib; in part; not found (status of a theorem) | có trong Mathlib; một phần; không tìm thấy. One form each, in the text, the table and the figure |
+| presieve; compatible family (Mathlib, on a presieve) | tiền sàng, after sàng; họ tương hợp, kept apart from họ tương thích (matching family) |
+| fork (cone of two parallel maps); docstring | nĩa; chuỗi tài liệu. No firm source: the first use in the volume has the English word |
+| top element (of a lattice); instance (of a lemma or a general notion) | phần tử lớn nhất; trường hợp riêng, so that thể hiện stays the Lean instance |
+| universe level; universe levels of a site | cấp vũ trụ; các cấp vũ trụ của site, as in F6 Chapter 13 and concepts/F.yaml |
+| continuous; cocontinuous (cover-lifting); cover-preserving (functors of sites) | liên tục; đối liên tục (nâng phủ); bảo toàn phủ. Four words for four ideas |
+| conservative family of points; jointly reflect isomorphisms | họ điểm bảo thủ, no firm source, the first use has the English word; đồng thời phản ánh đẳng cấu, after toàn cấu đồng thời and phản ánh đẳng cấu |
+| fiber of a point (`Point.fiber`); stalk at a point | thớ của điểm; thớ của bó (thớ của tiền bó) tại điểm, after the row stalk; fibre of a map |
+| initial functor; small initial subcategory; essentially small | hàm tử đầu, after vật đầu; phạm trù con đầu nhỏ; nhỏ cốt yếu, after ảnh cốt yếu |
+| representably flat; pushforward of a sieve | phẳng theo biểu diễn; phép đẩy tới, the pair of phép kéo lùi |
+| multiequalizer; reflector; cartesian monoidal structure; function object | bộ đa cân bằng, after bộ cân bằng; hàm tử phản xạ, as in the registry; cấu trúc monoidal Descartes; vật hàm |
+| bicategory; specializes (points of a space) | song phạm trù, after song phạm trù abel; đặc biệt hóa thành |
+| preprint; refereed; proposal | bản tiền ấn phẩm; được bình duyệt; đề xuất |
+| file header; copyright lines | phần đầu tệp; các dòng bản quyền |
+| pyknotic set; liquid tensor experiment; hyperconnected quotient | tập pyknotic, the coined word stays; thí nghiệm tensor lỏng, after không gian vectơ lỏng; thương siêu liên thông. The last two have no firm source, and their first use has the English word |
+| accent colour (in captions) | màu nhấn |
 
 The concepts that F10 homes, by chapter:
 
@@ -7674,7 +7692,7 @@ The concepts that F10 homes, by chapter:
 | 10 | classifying topos; generic model; coherent theory; Zariski topos; Morita equivalence of theories; Schanuel topos | topos phân loại; mô hình generic; lý thuyết mạch lạc; topos Zariski; tương đương Morita của các lý thuyết; topos Schanuel |
 | 11 | partial combinatory algebra; combinatory completeness; Kleene's first algebra; graph model; realizer; assembly | đại số tổ hợp tử bộ phận; tính đầy đủ tổ hợp; đại số thứ nhất của Kleene; mô hình đồ thị; phần tử hiện thực hóa; assembly |
 | 11 | modest set; partial equivalence relation; tripos; realizability topos; effective topos | tập khiêm tốn; quan hệ tương đương bộ phận; tripos; topos hiện thực hóa; topos hữu hiệu |
-| 12 | sheaf with values in a category; universe levels of a site; cocontinuous functor of sites | bó nhận giá trị trong một phạm trù; các mức vũ trụ của site; hàm tử đối liên tục giữa các site |
+| 12 | sheaf with values in a category; universe levels of a site; cocontinuous functor of sites | bó nhận giá trị trong một phạm trù; các cấp vũ trụ của site; hàm tử đối liên tục giữa các site |
 
 ### 5.57 Convex geometry (G26)
 
