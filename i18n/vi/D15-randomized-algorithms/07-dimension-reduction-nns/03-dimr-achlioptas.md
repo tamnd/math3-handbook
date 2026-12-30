@@ -1,7 +1,7 @@
 ---
 title: "Các dấu thay cho các số Gauss"
 source: content/D15-randomized-algorithms/07-dimension-reduction-nns/03-dimr-achlioptas.md
-source_hash: "5f81b88b"
+source_hash: "26768d41"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Vậy @thm:dimr-jl đúng khi thay $G$ bằng $R$, với cùng $k$ và cùng cá
 Chúng tôi chứng minh đuôi trên. Achlioptas chứng minh đuôi dưới trong Mục 5 của bài báo, với cận $\mathbb{E}[Q^4] \le 3$ [@achlioptas2003]; @exr:dimr-achlioptas-lower đưa ra các bước của ông. Câu cuối của định lý khi đó suy ra như trong chứng minh của @thm:dimr-jl, vì mỗi cặp thất bại với xác suất nhiều nhất là $2e^{-kD/2}$.
 
 ::: proof
-Đặt $N = g_1 x_1 + \dots + g_d x_d$ với các $g_j$ chuẩn tắc độc lập. Khi đó $N$ là chuẩn tắc, như trong @sec:dimr-jl. Ta chỉ ra rằng $\mathbb{E}[Q^{2m}] \le \mathbb{E}[N^{2m}]$ với mọi $m \ge 1$. Khai triển cả hai lũy thừa:
+Đặt $N = g_1 x_1 + \dots + g_d x_d$ với các $g_j$ chuẩn tắc độc lập. Khi đó $N$ có phân phối chuẩn tắc, như trong @sec:dimr-jl. Ta chỉ ra rằng $\mathbb{E}[Q^{2m}] \le \mathbb{E}[N^{2m}]$ với mọi $m \ge 1$. Khai triển cả hai lũy thừa:
 $$ \mathbb{E}[Q^{2m}]
     = \sum_{j_1, \dots, j_{2m}} x_{j_1} \cdots x_{j_{2m}} \,
     \mathbb{E}[r_{j_1} \cdots r_{j_{2m}}] , $$
@@ -36,7 +36,7 @@ $$ \mathbb{E}\bigl[e^{sQ^2}\bigr]
 theo @eq:dimr-mgf. Các $Q_i$ độc lập, nên $\mathbb{E}[e^{s(Q_1^2 + \dots + Q_k^2)}] = \mathbb{E}[e^{sQ^2}]^k \le (1 - 2s)^{-k/2}$. Bây giờ nửa đầu của chứng minh của @lem:dimr-chi-square áp dụng được cho $Q_1^2 + \dots + Q_k^2$ thay cho $Y$, với cùng $s = \varepsilon/(2(1 + \varepsilon))$. Các bước vẫn như cũ, chỉ có $\le$ thay cho $=$.
 :::
 
-Đuôi dưới cần một lập luận khác, vì $\mathbb{E}[e^{-sQ^2}]$ không bị chặn bằng cách so sánh các mômen: chuỗi này có các số hạng mang cả hai dấu. Achlioptas dùng $e^{-y} \le 1 - y + y^2/2$ với $y \ge 0$, nên ông chỉ cần $\mathbb{E}[Q^2] = 1$ và $\mathbb{E}[Q^4] = 3 - 2\sum_j x_j^4 \le 3$ (@exr:dimr-fourth-moment).
+Đuôi dưới cần một lập luận khác, vì $\mathbb{E}[e^{-sQ^2}]$ không thể chặn được bằng cách so sánh các mômen: chuỗi này có các số hạng mang cả hai dấu. Achlioptas dùng $e^{-y} \le 1 - y + y^2/2$ với $y \ge 0$, nên ông chỉ cần $\mathbb{E}[Q^2] = 1$ và $\mathbb{E}[Q^4] = 3 - 2\sum_j x_j^4 \le 3$ (@exr:dimr-fourth-moment).
 
 Hãy chạy lại thí nghiệm mở đầu của @sec:dimr-opening với một ma trận dấu có $300$ hàng và hạt giống $(2026, 301)$. Thay đổi lớn nhất của một khoảng cách là $18.94\%$, và $98.71\%$ các cặp thay đổi ít hơn $10\%$. Ma trận Gauss cho $19.63\%$ và $98.68\%$. Một ma trận dấu cần một bit ngẫu nhiên cho mỗi phần tử, và các tích với nó chỉ cần các phép cộng và phép trừ.
 

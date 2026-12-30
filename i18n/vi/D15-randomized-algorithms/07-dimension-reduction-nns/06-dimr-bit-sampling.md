@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Họ nhạy địa phương đơn giản nhất sống trên các từ bit. Cho $M = \{0, 1\}^d$ với khoảng cách Hamming $\operatorname{dist}(x, y)$, tức là số các vị trí mà tại đó $x$ và $y$ khác nhau. Với $i \in \{1, \dots, d\}$, đặt $h_i(x) = x_i$, bit tại vị trí $i$, và rút $i$ ngẫu nhiên đều. Việc lấy mẫu một vị trí ngẫu nhiên đều theo cách này là **lấy mẫu bit** [@harpeledindykmotwani2012, Proposition 3.8]. Hai từ xung đột khi chúng trùng nhau tại vị trí được rút, nên
+Họ nhạy địa phương đơn giản nhất nằm trong các từ bit. Cho $M = \{0, 1\}^d$ với khoảng cách Hamming $\operatorname{dist}(x, y)$, tức là số các vị trí mà tại đó $x$ và $y$ khác nhau. Với $i \in \{1, \dots, d\}$, đặt $h_i(x) = x_i$, bit tại vị trí $i$, và rút $i$ ngẫu nhiên đều. Việc lấy mẫu một vị trí ngẫu nhiên đều theo cách này là **lấy mẫu bit** [@harpeledindykmotwani2012, Proposition 3.8]. Hai từ xung đột khi chúng trùng nhau tại vị trí được rút, nên
 $$ \mathbb{P}\bigl(h_i(x) = h_i(y)\bigr)
     = 1 - \frac{\operatorname{dist}(x, y)}{d} . $$
 

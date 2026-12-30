@@ -7914,7 +7914,7 @@ Words that need a choice:
 | $(r, cr, p_1, p_2)$-sensitive family; exponent $\rho$ (of a family) | họ nhạy $(r, cr, p_1, p_2)$; số mũ |
 | hash evaluation; bucket lookup; distance computation; full search | lần tính giá trị băm; lần tra cứu thùng; phép tính khoảng cách; phép tìm kiếm toàn bộ |
 | near point; far point; query point; the answer "none" | điểm gần; điểm xa; điểm truy vấn; câu trả lời “không có” |
-| polarization; parallelogram law | đồng nhất thức phân cực; đẳng thức hình bình hành, as in A1 |
+| polarization; parallelogram law | đẳng thức phân cực (as in A2); đẳng thức hình bình hành, as in A1 |
 | standard normal number; matrix of signs; spread out (vector) | số chuẩn tắc, as in C5; ma trận dấu; trải đều |
 | word of bits; Hamming space; Jaccard distance; near copy (of a document) | từ bit; không gian Hamming; khoảng cách Jaccard; bản gần giống |
 | fast Johnson-Lindenstrauss transform; Walsh-Hadamard matrix; sparse matrix | phép biến đổi Johnson-Lindenstrauss nhanh; ma trận Walsh-Hadamard; ma trận thưa |

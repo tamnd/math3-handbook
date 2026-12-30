@@ -32,7 +32,7 @@ $$ \mathbb{E}\bigl[e^{sQ^2}\bigr]
 by @eq:dimr-mgf. The $Q_i$ are independent, so $\mathbb{E}[e^{s(Q_1^2 + \dots + Q_k^2)}] = \mathbb{E}[e^{sQ^2}]^k \le (1 - 2s)^{-k/2}$. Now the first half of the proof of @lem:dimr-chi-square applies to $Q_1^2 + \dots + Q_k^2$ in place of $Y$, with the same $s = \varepsilon/(2(1 + \varepsilon))$. The steps are the same, with $\le$ in place of $=$.
 :::
 
-The lower tail needs another argument, because $\mathbb{E}[e^{-sQ^2}]$ is not bounded by comparing moments: the series has terms of both signs. Achlioptas uses $e^{-y} \le 1 - y + y^2/2$ for $y \ge 0$, and so he needs only $\mathbb{E}[Q^2] = 1$ and $\mathbb{E}[Q^4] = 3 - 2\sum_j x_j^4 \le 3$ (@exr:dimr-fourth-moment).
+The lower tail needs another argument, because $\mathbb{E}[e^{-sQ^2}]$ cannot be bounded by comparing moments: the series has terms of both signs. Achlioptas uses $e^{-y} \le 1 - y + y^2/2$ for $y \ge 0$, and so he needs only $\mathbb{E}[Q^2] = 1$ and $\mathbb{E}[Q^4] = 3 - 2\sum_j x_j^4 \le 3$ (@exr:dimr-fourth-moment).
 
 Run the opening of @sec:dimr-opening again with a matrix of signs with $300$ rows and the seed $(2026, 301)$. The largest change of a distance is $18.94\%$, and $98.71\%$ of the pairs change by less than $10\%$. The Gaussian matrix gave $19.63\%$ and $98.68\%$. A matrix of signs needs one random bit for each entry, and its products need only additions and subtractions.
 

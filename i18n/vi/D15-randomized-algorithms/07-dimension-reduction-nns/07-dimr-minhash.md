@@ -17,12 +17,12 @@ Với $A, B \subseteq U$ khác rỗng, $\mathbb{P}(h(A) = h(B)) = J(A, B)$.
 :::
 
 ::: proof
-Gọi $m$ là phần tử của $A \cup B$ đứng đầu tiên trong thứ tự. Nếu $m \in A \cap B$, thì $m$ đứng đầu tiên trong $A$ và trong $B$, nên $h(A) = h(B) = m$. Nếu $m \in A$ và $m \notin B$, thì $h(A) = m$, còn $h(B) \in B$ khác $m$; trường hợp $m \in B \setminus A$ cũng như vậy. Vậy $h(A) = h(B)$ đúng khi $m \in A \cap B$.
+Gọi $m$ là phần tử của $A \cup B$ đứng đầu tiên trong thứ tự. Nếu $m \in A \cap B$, thì $m$ đứng đầu tiên trong $A$ và trong $B$, nên $h(A) = h(B) = m$. Nếu $m \in A$ và $m \notin B$, thì $h(A) = m$, còn $h(B) \in B$ khác $m$; trường hợp $m \in B \setminus A$ cũng như vậy. Vậy $h(A) = h(B)$ khi và chỉ khi $m \in A \cap B$.
 
 Phần tử $m$ có phân phối đều trên $A \cup B$. Quả vậy, cho $u, v \in A \cup B$, và gọi $\tau$ là phép đổi chỗ $u$ và $v$ trong mỗi thứ tự. Khi đó $\tau$ là một song ánh trên các thứ tự, và nó ánh xạ các thứ tự có $m = u$ lên các thứ tự có $m = v$. Mọi thứ tự có cùng xác suất, nên $\mathbb{P}(m = u) = \mathbb{P}(m = v)$. Do đó $\mathbb{P}(m \in A \cap B) = \lvert A \cap B \rvert/\lvert A \cup B \rvert$.
 :::
 
-Vậy MinHash là nhạy $(r, cr, 1 - r, 1 - cr)$ với khoảng cách $1 - J$, khi $cr < 1$. Khoảng cách này là một mêtric. Nó đối xứng, và $1 - J(A, B) = 0$ đúng khi $A = B$. Với bất đẳng thức tam giác, lấy các tập $A, B, C \subseteq U$ khác rỗng và một thứ tự ngẫu nhiên chung cho cả ba tập. Nếu $h(A) \ne h(C)$, thì $h(A) \ne h(B)$ hoặc $h(B) \ne h(C)$. Vậy theo @prop:dimr-minhash và @thm:union-bound, $1 - J(A, C) \le (1 - J(A, B)) + (1 - J(B, C))$. @fig:dimr-minhash cho thấy một thứ tự.
+Vậy MinHash là nhạy $(r, cr, 1 - r, 1 - cr)$ với khoảng cách $1 - J$, khi $cr < 1$. Khoảng cách này là một mêtric. Nó đối xứng, và $1 - J(A, B) = 0$ khi và chỉ khi $A = B$. Với bất đẳng thức tam giác, lấy các tập $A, B, C \subseteq U$ khác rỗng và một thứ tự ngẫu nhiên chung cho cả ba tập. Nếu $h(A) \ne h(C)$, thì $h(A) \ne h(B)$ hoặc $h(B) \ne h(C)$. Vậy theo @prop:dimr-minhash và @thm:union-bound, $1 - J(A, C) \le (1 - J(A, B)) + (1 - J(B, C))$. @fig:dimr-minhash cho thấy một thứ tự.
 
 ::: figure fig:dimr-minhash {fig=d15-dimr-minhash width=0.85}
 MinHash cho $A = \{1, 2, 3, 4, 5\}$ và $B = \{4, 5, 6, 7, 8\}$ trong $U = \{1, \dots, 10\}$, với thứ tự $10, 2, 7, 9, 4, 1, 8, 3, 6, 5$. Phần tử đầu tiên của $A$ là $2$, và phần tử đầu tiên của $B$ là $7$. Phần tử đầu tiên của $A \cup B$ là $2$, và nó không thuộc $A \cap B$, nên hai giá trị băm khác nhau. Ở đây $J(A, B) = 2/8$.
@@ -50,7 +50,7 @@ $$ \langle g, x \rangle = \lVert x \rVert R \cos\Phi ,
 Vậy $h_g(x) = 1$ khi $\Phi$ nằm trong một nửa đường tròn các góc, và $h_g(y) = 1$ khi $\Phi$ nằm trong cùng nửa đường tròn đó sau khi quay một góc $\theta$. Không kể các điểm mút, hai nửa đường tròn khác nhau trên hai cung, mỗi cung có độ dài $\theta$. Vậy các dấu khác nhau với xác suất $2\theta/(2\pi) = \theta/\pi$.
 :::
 
-@fig:dimr-simhash cho thấy hai nửa đường tròn. Với $x$ và $y$ hợp với nhau góc $60$ độ trong $\mathbb{R}^{50}$, $100000$ lần rút $g$ với hạt giống $(2026, 60)$ cho các giá trị băm khác nhau trong một tỷ lệ $0.3340$ các lần rút (khoảng tin cậy $95\%$ là $\pm 0.003$), so với $1/3$. Ước lượng bằng $\pi$ nhân với tỷ lệ các giá trị băm khác nhau cho góc (@exr:dimr-angle-estimate).
+@fig:dimr-simhash cho thấy hai nửa đường tròn. Với $x$ và $y$ hợp với nhau góc $60$ độ trong $\mathbb{R}^{50}$, $100000$ lần rút $g$ với hạt giống $(2026, 60)$ cho hai giá trị băm khác nhau ở một tỷ lệ $0.3340$ số lần rút (khoảng tin cậy $95\%$ là $\pm 0.003$), so với $1/3$. Ước lượng bằng $\pi$ nhân với tỷ lệ các giá trị băm khác nhau cho góc (@exr:dimr-angle-estimate).
 
 ::: figure fig:dimr-simhash {fig=d15-dimr-simhash width=0.6}
 SimHash trong mặt phẳng của $x$ và $y$, hợp với nhau góc $\theta$. Một hướng ngẫu nhiên $g$ cho $h_g(x) = 1$ khi $g$ nằm trong nửa mặt phẳng của $x$, và cho $h_g(y) = 1$ khi $g$ nằm trong nửa mặt phẳng của $y$. Hai giá trị băm khác nhau khi $g$ nằm trong một trong hai hình quạt được tô bóng có góc $\theta$.

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Mô hình tính toán là máy RAM theo từ của D12 với một đồng xu cân đối có chi phí đơn vị (@def:mcut-random-ram). Trong mục này và trong @sec:dimr-minhash, ta cũng cho phép rút một số chuẩn tắc với chi phí đơn vị; P1, Chương 13 tạo ra một số như vậy từ hai số phân phối đều bằng phép biến đổi của Box và Muller (@thm:box-muller). Bổ đề của Johnson và Lindenstrauss nói như sau: với $0 < \varepsilon < 1$ và $n$ điểm của $\mathbb{R}^d$, có một ánh xạ tuyến tính vào $\mathbb{R}^k$ với $k = O(\log n/\varepsilon^2)$ làm mọi bình phương khoảng cách giữa các điểm thay đổi theo một thừa số thuộc $[1 - \varepsilon, 1 + \varepsilon]$. Tập C5 Phân tích dữ liệu chứng minh bổ đề này trong chương về các phép chiếu ngẫu nhiên, và tập P8 Xác suất nhiều chiều chứng minh nó trong chương về sự tập trung trên mặt cầu và trong không gian Gauss. Chúng tôi chứng minh nó bằng các hàm sinh mômen, như Dasgupta và Gupta đã làm [@dasgupta2003].
 
-Gọi $G$ là một ma trận $k \times d$ gồm các phần tử $\mathcal{N}(0, 1)$ độc lập, và đặt $f(x) = \frac{1}{\sqrt k} G x$. Cố định $x \ne 0$. Tọa độ thứ $i$ của $Gx$ là $\langle g_i, x \rangle$, trong đó $g_i$ là hàng thứ $i$ của $G$. Toàn bộ $kd$ phần tử của $G$ tạo thành một vectơ $W$ có các tọa độ chuẩn tắc độc lập, và $Gx = AW$ với một ma trận $A$ cỡ $k \times kd$. Hàng thứ $i$ của $A$ chứa các phần tử của $x$ tại các vị trí của hàng thứ $i$ của $G$, và chứa số $0$ ở các chỗ khác. Hai hàng của $A$ không có chung vị trí khác không nào, nên $AA^{\mathsf T} = \lVert x \rVert^2 I_k$, và theo phần 1 của @prop:lind-gaussian-linear, $Gx \sim \mathcal{N}(0, \lVert x \rVert^2 I_k)$. Theo @prop:lind-uncorrelated-independent, $k$ tọa độ này độc lập, và mỗi tọa độ có phân phối $\mathcal{N}(0, \lVert x \rVert^2)$. Theo @thm:normal-affine, $Z_i = \langle g_i, x \rangle/\lVert x \rVert$ là chuẩn tắc, và
+Gọi $G$ là một ma trận $k \times d$ gồm các phần tử $\mathcal{N}(0, 1)$ độc lập, và đặt $f(x) = \frac{1}{\sqrt k} G x$. Cố định $x \ne 0$. Tọa độ thứ $i$ của $Gx$ là $\langle g_i, x \rangle$, trong đó $g_i$ là hàng thứ $i$ của $G$. Toàn bộ $kd$ phần tử của $G$ tạo thành một vectơ $W$ có các tọa độ chuẩn tắc độc lập, và $Gx = AW$ với một ma trận $A$ cỡ $k \times kd$. Hàng thứ $i$ của $A$ chứa các phần tử của $x$ tại các vị trí của hàng thứ $i$ của $G$, và chứa số $0$ ở các chỗ khác. Hai hàng của $A$ không có chung vị trí khác không nào, nên $AA^{\mathsf T} = \lVert x \rVert^2 I_k$, và theo phần 1 của @prop:lind-gaussian-linear, $Gx \sim \mathcal{N}(0, \lVert x \rVert^2 I_k)$. Theo @prop:lind-uncorrelated-independent, $k$ tọa độ này độc lập, và mỗi tọa độ có phân phối $\mathcal{N}(0, \lVert x \rVert^2)$. Theo @thm:normal-affine, $Z_i = \langle g_i, x \rangle/\lVert x \rVert$ có phân phối chuẩn tắc, và
 $$ \lVert f(x) \rVert^2 = \frac{\lVert x \rVert^2}{k} \, Y , \qquad Y
     = Z_1^2 + \dots + Z_k^2 . $$ {#eq:dimr-length}
 Vì $\mathbb{E}[Y] = k$, ta được $\mathbb{E} \lVert f(x) \rVert^2 = \lVert x \rVert^2$. Thừa số $1/\sqrt k$ được dùng ở chỗ này: nếu không có nó, bình phương độ dài sẽ tăng trung bình $k$ lần.
@@ -19,7 +19,7 @@ $$ \mathbb{E}\bigl[e^{s Z^2}\bigr] = (1 - 2s)^{-1/2} ,
     = (1 - 2s)^{-k/2} , $$ {#eq:dimr-mgf}
 trong đó công thức thứ hai suy ra từ @thm:mgf-sum-independent.
 
-::: lemma lem:dimr-chi-square (Các đuôi của một tổng khi bình phương) {lean="none: planned for Math3/D15/Ch07DimensionReduction.lean, which is not written yet"}
+::: lemma lem:dimr-chi-square (Các đuôi của một tổng có phân phối khi bình phương) {lean="none: planned for Math3/D15/Ch07DimensionReduction.lean, which is not written yet"}
 Cho $Y = Z_1^2 + \dots + Z_k^2$ với các $Z_i$ chuẩn tắc độc lập, cho $0 < \varepsilon < 1$, và đặt $D = \varepsilon^2/2 - \varepsilon^3/3$. Khi đó
 $$ \begin{aligned} \mathbb{P}\bigl(Y \ge (1 + \varepsilon)k\bigr)
     &\le \bigl((1 + \varepsilon) e^{-\varepsilon}\bigr)^{k/2}
@@ -68,7 +68,7 @@ Phần 1 hứa xác suất $1/n$, không phải $1 - 1/n$. Đây là dạng củ
 4. Cận hợp trên $\binom{n}{2}$ cặp hoàn tất chứng minh.
 
 ::: proof
-Cố định $i < j$ với $x_i \ne x_j$; khi $x_i = x_j$ thì không có gì để chứng minh. Đặt $v = x_i - x_j$. Theo tính tuyến tính, $f(x_i) - f(x_j) = f(v)$, và theo @eq:dimr-length, $\lVert f(v) \rVert^2 = \lVert v \rVert^2 Y/k$. Cặp này thất bại đúng khi $Y < (1 - \varepsilon)k$ hoặc $Y > (1 + \varepsilon)k$. Theo @lem:dimr-chi-square và $\varepsilon^2/4 \ge D/2$, điều này có xác suất nhiều nhất là $2e^{-kD/2}$.
+Cố định $i < j$ với $x_i \ne x_j$; khi $x_i = x_j$ thì không có gì để chứng minh. Đặt $v = x_i - x_j$. Theo tính tuyến tính, $f(x_i) - f(x_j) = f(v)$, và theo @eq:dimr-length, $\lVert f(v) \rVert^2 = \lVert v \rVert^2 Y/k$. Cặp này thất bại khi và chỉ khi $Y < (1 - \varepsilon)k$ hoặc $Y > (1 + \varepsilon)k$. Theo @lem:dimr-chi-square và $\varepsilon^2/4 \ge D/2$, điều này có xác suất nhiều nhất là $2e^{-kD/2}$.
 
 Nếu $k \ge 4 \ln n/D$, thì $2e^{-kD/2} \le 2e^{-2 \ln n} = 2/n^2$. Theo @thm:union-bound trên $\binom{n}{2}$ cặp, có một cặp thất bại với xác suất nhiều nhất là $\frac{n(n-1)}{2} \cdot \frac{2}{n^2} = 1 - \frac{1}{n}$. Nếu $k \ge 6 \ln n/D$, thì mỗi cặp thất bại với xác suất nhiều nhất là $2/n^3$, và có một cặp thất bại với xác suất nhiều nhất là $(n - 1)/n^2 < 1/n$. Trong cả hai trường hợp, @eq:dimr-jl đúng với xác suất dương, nên có một ma trận $G$ cho một ánh xạ thỏa mãn @eq:dimr-jl.
 :::

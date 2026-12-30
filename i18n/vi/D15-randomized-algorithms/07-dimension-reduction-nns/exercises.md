@@ -87,7 +87,7 @@ Cho $d = mk$. Rút một ánh xạ $\pi : \{1, \dots, d\} \to \{1, \dots, k\}$ n
 :::
 
 ::: exercise exr:dimr-achlioptas-lower {level=4}
-Hãy chứng minh đuôi dưới của @thm:dimr-achlioptas theo các bước sau, theo Achlioptas [@achlioptas2003, Section 5].
+Hãy chứng minh đuôi dưới của @thm:dimr-achlioptas qua các bước sau, như Achlioptas đã làm [@achlioptas2003, Section 5].
 
 1. Hãy chỉ ra rằng $e^{-y} \le 1 - y + y^2/2$ với $y \ge 0$. Cùng với @exr:dimr-fourth-moment, hãy suy ra $\mathbb{E}[e^{-tQ^2}] \le 1 - t + 3t^2/2$ với $t > 0$.
 2. Hãy chỉ ra rằng $\mathbb{P}(Q_1^2 + \dots + Q_k^2 \le (1 - \varepsilon)k) \le \bigl((1 - t + 3t^2/2) e^{t(1 - \varepsilon)}\bigr)^k$.

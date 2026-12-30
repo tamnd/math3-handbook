@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:dimr-opening
 
-1. Theo thừa số $1.07021^2 = 1.1453$, tức là tăng $14.53\%$.
+1. Bình phương khoảng cách được nhân với $1.07021^2 = 1.1453$, tức là tăng $14.53\%$.
 2. Không. $G$ được rút mà không nhìn vào các điểm, và cùng một $G$ ánh xạ tất cả các điểm.
 :::
 
@@ -67,7 +67,7 @@ $D = 0.045 - 0.009 = 9/250$, và $4 \ln 100/D = 511.69$. Vậy $k = 512$.
 :::
 
 ::: solution exr:dimr-one-dim
-$f(x)$ là chuẩn tắc, nên xác suất là $2(\Phi(\sqrt{3/2}) - \Phi(\sqrt{1/2})) = 0.2588$. Một cặp giữ được bình phương khoảng cách của nó trong phạm vi $50\%$ chỉ với xác suất này, và với nhiều cặp thì các lần thất bại cộng dồn lại.
+$f(x)$ có phân phối chuẩn tắc, nên xác suất là $2(\Phi(\sqrt{3/2}) - \Phi(\sqrt{1/2})) = 0.2588$. Một cặp giữ được bình phương khoảng cách của nó trong phạm vi $50\%$ chỉ với xác suất này, và với nhiều cặp thì các lần thất bại cộng dồn lại.
 :::
 
 ::: solution exr:dimr-jaccard
@@ -89,7 +89,7 @@ $1 - 3/16 = 13/16$, và $(13/16)^4 = 28561/65536 = 0.4358$.
 :::
 
 ::: solution exr:dimr-sharp
-Đặt $x = e_1$, $y = e_2$, $a = (x + y)/\sqrt2$, $b = (x - y)/\sqrt2$, và $f(a) = \sqrt{1 + \varepsilon}\,a$, $f(b) = \sqrt{1 - \varepsilon}\,b$. Khi đó $\lVert f(x \pm y) \rVert^2 = 2(1 \pm \varepsilon)$, và đồng nhất thức phân cực cho $\langle f(x), f(y) \rangle = (2(1 + \varepsilon) - 2(1 - \varepsilon))/4 = \varepsilon$.
+Đặt $x = e_1$, $y = e_2$, $a = (x + y)/\sqrt2$, $b = (x - y)/\sqrt2$, và $f(a) = \sqrt{1 + \varepsilon}\,a$, $f(b) = \sqrt{1 - \varepsilon}\,b$. Khi đó $\lVert f(x \pm y) \rVert^2 = 2(1 \pm \varepsilon)$, và đẳng thức phân cực cho $\langle f(x), f(y) \rangle = (2(1 + \varepsilon) - 2(1 - \varepsilon))/4 = \varepsilon$.
 :::
 
 ::: solution exr:dimr-angle-estimate
