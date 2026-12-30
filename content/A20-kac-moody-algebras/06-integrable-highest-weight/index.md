@@ -2,7 +2,7 @@
 title: Integrable highest weight modules
 ---
 
-A simple Lie algebra of finite dimension has one irreducible module of finite dimension for each dominant integral weight. For a Kac-Moody algebra of infinite dimension the useful modules are infinite. This chapter studies the modules $L(\Lambda)$ on which each $e_i$ and each $f_i$ acts locally nilpotently, so that each copy of $\mathfrak{sl}_2$ sees a sum of modules of finite dimension. For symmetrizable $A$ we prove complete reducibility and find a positive definite hermitian form on each of them that has a real highest weight.
+A simple Lie algebra of finite dimension has one irreducible module of finite dimension for each dominant integral weight. For a Kac-Moody algebra of infinite dimension the useful modules are infinite. This chapter studies the modules $L(\Lambda)$ on which each $e_i$ and each $f_i$ acts locally nilpotently, so that each copy of $\mathfrak{sl}_2$ sees a sum of modules of finite dimension. For symmetrizable $A$ we prove complete reducibility and find a positive definite hermitian form on each of them whose highest weight is real.
 
 ::: figure fig:ihwm-opening {fig=a20-ihwm-opening width=0.85}
 The weights $\Lambda_0 + m\alpha_1 - n\delta$ of the module $L(\Lambda_0)$ of $\widehat{\mathfrak{sl}}_2$ for $n \le 4$, at the points $(m, -n)$, with their multiplicities. The weights fill the region under the parabola $n = m^2$.
