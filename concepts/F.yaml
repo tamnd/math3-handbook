@@ -9436,3 +9436,9 @@
     vi: quy tắc fangcheng
   home: F12/05-china-and-india/03-cnin-fangcheng
   prerequisites: [gaussian-elimination]
+- id: kuttaka
+  term:
+    en: kuttaka
+    vi: kuttaka
+  home: F12/05-china-and-india/06-cnin-kuttaka
+  prerequisites: [extended-euclidean-algorithm]
