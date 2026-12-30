@@ -76,7 +76,7 @@ Second, there is one. @thm:det-formula in @sec:permutations writes down a functi
 The proof of uniqueness is also a method. It computes $\det A$ from the row operations that reduce $A$, and @sec:by-elimination makes it fast. The existence needs more work, because the method does not show that two different reductions of $A$ give the same number. A formula that does not depend on any choice settles this.
 
 ::: remark rem:exchange-rule (Another form of rule 2)
-Many books take part 2 of @prop:axiom-consequences as a rule in place of rule 2: an exchange of two rows changes the sign. For real and complex numbers the two forms say the same. If two rows of $A$ are equal, their exchange leaves $A$ as it is and changes the sign of $D(A)$, so $D(A) = -D(A)$, and $D(A) = 0$. The last step divides by 2. In the field with the two elements 0 and 1 of @sec:general-solution, where $1 + 1 = 0$, the exchange form says nothing about equal rows, and rule 2 is the right one. @exr:lights-out computes in that field.
+Many books take part 2 of @prop:axiom-consequences as a rule in place of rule 2: an exchange of two rows changes the sign. For real and complex numbers the two forms say the same. If two rows of $A$ are equal, their exchange leaves $A$ as it is and changes the sign of $D(A)$, so $D(A) = -D(A)$, and $D(A) = 0$. The last step divides by 2. In the field with the two elements 0 and 1 of @sec:other-fields, where $1 + 1 = 0$, the exchange form says nothing about equal rows, and rule 2 is the right one. @exr:lights-out computes in that field.
 :::
 
 ::: pitfall pit:det-sum

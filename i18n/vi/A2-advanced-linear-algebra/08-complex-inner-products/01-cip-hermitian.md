@@ -1,7 +1,7 @@
 ---
 title: Tích trong Hermite
 source: content/A2-advanced-linear-algebra/08-complex-inner-products/01-cip-hermitian.md
-source_hash: "54f07831"
+source_hash: "bcbf6536"
 translator: agent
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ vì $e^{2\pi i(k - j)} = 1$. Với $j = k$ hàm dưới dấu tích phân bằng
 
 ## Thứ tự kia của các vị trí
 
-Nhiều sách, trong đó có Axler [@axler2024] và Halmos [@halmos1958], đặt phép liên hợp ở vectơ thứ hai. Tích $(u, v)$ của họ tuyến tính theo vị trí thứ nhất, và $(u, v) = \langle v, u \rangle$. Ta dùng vị trí thứ hai vì ba lý do. Vật lý viết $\langle u | v \rangle$ với phép liên hợp ở bên trái, theo Dirac [@dirac1939]. Thư viện Lean Mathlib dùng cùng thứ tự này. Và $\langle z, w \rangle = z^*w$ đọc từ trái sang phải.
+Nhiều sách, trong đó có Axler [@axler2024] và Halmos [@halmos1958], đặt phép liên hợp ở vectơ thứ hai. Tích $(u, v)$ của họ tuyến tính theo vị trí thứ nhất, và $(u, v) = \langle v, u \rangle$. Ta chọn tích tuyến tính theo vị trí thứ hai, vì ba lý do. Vật lý viết $\langle u | v \rangle$ với phép liên hợp ở bên trái, theo Dirac [@dirac1939]. Thư viện Lean Mathlib dùng cùng thứ tự này. Và $\langle z, w \rangle = z^*w$ đọc từ trái sang phải.
 
 ::: pitfall pit:cip-order (Trộn lẫn hai thứ tự)
 Trong một cuốn sách dùng thứ tự kia, $(cu, v) = c\,(u, v)$. Nếu chép nguyên văn, nó sẽ nói $\langle cu, v \rangle = c\langle u, v \rangle$, điều này sai với $c = i$. Trước khi chép một công thức, hãy viết lại mỗi $(x, y)$ thành $\langle y, x \rangle$.
