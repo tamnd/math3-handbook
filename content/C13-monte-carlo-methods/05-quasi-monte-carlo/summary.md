@@ -16,7 +16,7 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $Q_n(f)$ | the mean $\frac{1}{n} \sum_{i<n} f(x_i)$ over the points of $P$ | @sec:qmcd-discrepancy |
-| $A([0, a))$ | the number of points of $P$ in the box $[0, a)$ | @sec:qmcd-discrepancy |
+| $A(B)$ | the number of points of $P$ in a box $B$, as in $A([0, a))$ | @sec:qmcd-discrepancy |
 | $\lvert a \rvert_\times$ | the volume $a_1 \cdots a_d$ of the box $[0, a)$ | @sec:qmcd-discrepancy |
 | $\delta(a)$ | the local discrepancy $A([0, a))/n - \lvert a \rvert_\times$ | @sec:qmcd-discrepancy |
 | $D^*_n$ | the star discrepancy, the supremum of $\lvert \delta \rvert$ | @sec:qmcd-discrepancy |

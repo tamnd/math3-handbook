@@ -6921,6 +6921,8 @@ symbols:
         meaning: 'the least value of I(p, W) + s d(p, W) over all test channels W, as A(s)'
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the polynomial \sum_i a_i z^{n-i} of a string a of n bits, as A(z)'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the number of points of $P$ in a box $B$, as in $A([0, a))$'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -23808,9 +23810,6 @@ symbols:
     concept: sequential-stopping-rule
     volume: C13
   # C13 Monte Carlo Methods, Chapter 5
-  - latex: 'A(.)'
-    meaning: 'the number of points of $P$ in the box $[0, a)$'
-    volume: C13
   - latex: '\lvert a \rvert_\times'
     meaning: 'the volume $a_1 \cdots a_d$ of the box $[0, a)$'
     volume: C13
