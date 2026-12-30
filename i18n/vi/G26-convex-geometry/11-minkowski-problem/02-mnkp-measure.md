@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Độ đo này và các tính chất đầu tiên
 
-Cho $n \ge 2$ và cho $K$ là một vật thể lồi trong $\mathbb{R}^n$. Chương 6 gán cho $K$ độ đo $S_K = S(K, \dots, K, \cdot)$ trên $S^{n-1}$, độ đo diện tích hỗn hợp của $n - 1$ bản sao của $K$ (@def:mixv-area-measure). Theo phần 1 của @thm:mixv-area-measure, trong các độ đo Borel hữu hạn trên mặt cầu, chỉ có $S_K$ thỏa mãn
+Cho $n \ge 2$ và cho $K$ là một vật thể lồi trong $\mathbb{R}^n$. Chương 6 gán cho $K$ độ đo $S_K = S(K, \dots, K, \cdot)$ trên $S^{n-1}$, độ đo diện tích hỗn hợp của $n - 1$ bản sao của $K$ (@def:mixv-area-measure). Trong các độ đo Borel hữu hạn trên mặt cầu, chỉ có $S_K$ thỏa mãn
 $$ n V(K[n-1], L) = \int_{S^{n-1}} h_L \, dS_K \quad \text{với mọi vật thể lồi } L , $$ {#eq:mnkp-defining}
-và ta gọi $S_K$ là **độ đo diện tích mặt** của $K$. Với một đa diện lồi $P$ có điểm trong, phần 2 của cùng định lý đó cho
+theo phần 1 của @thm:mixv-area-measure. Ta gọi $S_K$ là **độ đo diện tích mặt** của $K$. Với một đa diện lồi $P$ có điểm trong, phần 2 của cùng định lý đó cho
 $$ S_P = \sum_{u \in U(P)} |F(P, u)|_{n-1} \, \delta_u , $$
 tức là tại pháp tuyến của mỗi mặt tối đa có một khối lượng điểm, bằng diện tích của mặt đó. Với hình cầu đơn vị, $S_B = \sigma$, độ đo mặt của mặt cầu (@prop:mixv-ball-measure). Trong mặt phẳng, $S_K$ chuyển độ dài của biên sang các pháp tuyến: một đa giác có khối lượng $|e|$ tại pháp tuyến ngoài của mỗi cạnh $e$, như trong Mục 11.1.
 
