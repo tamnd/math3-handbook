@@ -69,7 +69,7 @@ Left: the roots of $p_t = (1 - t) s^4 + 2 s^3 + (3 - 2 t) s^2 + 4 s + 1$ for $0 
 ## Hurwitz's minors
 
 Repeat the step: $p$ of degree $n$ gives $q$ of degree $n - 1$, and so on down to the degree $1$. So $p$ is Hurwitz if and only if each polynomial of this chain has a positive second coefficient. Hurwitz wrote the same test with determinants. The matrix of coefficients of $p$ is the $n \times n$ matrix $H(p)$ with the entries $H_{i j} = a_{2 j - i}$:
-$$ H(p) = \begin{pmatrix} a_1 & a_3 & a_5 & \cdots \\ a_0 & a_2 & a_4 & \cdots \\ 0 & a_1 & a_3 & \cdots \\ 0 & a_0 & a_2 & \cdots \\ \vdots & & & \ddots \end{pmatrix} . $$
+$$ H(p) = \begin{bmatrix} a_1 & a_3 & a_5 & \cdots \\ a_0 & a_2 & a_4 & \cdots \\ 0 & a_1 & a_3 & \cdots \\ 0 & a_0 & a_2 & \cdots \\ \vdots & & & \ddots \end{bmatrix} . $$
 Let $\Delta_k(p)$ be the determinant of its upper left $k \times k$ block.
 
 ::: corollary cor:fbck-hurwitz-minors (Hurwitz's criterion) {lean="none: no Lean tie is planned"}

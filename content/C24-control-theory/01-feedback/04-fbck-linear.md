@@ -3,7 +3,7 @@ title: Linear systems, exact and approximate
 ---
 
 The cart of Section 1.2 obeys $x_1' = x_2$, $x_2' = u$. In matrix form this is $x' = A x + B u$ with
-$$ A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix} , \qquad B = \begin{pmatrix} 0 \\ 1 \end{pmatrix} . $$
+$$ A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix} , \qquad B = \begin{bmatrix} 0 \\ 1 \end{bmatrix} . $$
 Most of this book works with such linear systems. They arise in two ways: as the exact law of a simple machine, and as the first-order part of a nonlinear system near a point of rest. A computer adds a third form, since it changes the control only at the steps of its clock.
 
 ## Linear systems
@@ -46,7 +46,7 @@ The pair of equations @eq:fbck-sampled is the **sampled-data system** of the ste
 ## Examples
 
 For the cart, $A^2 = 0$, so the series of $e^{A s}$ stops after two terms and $e^{A s} = I + A s$. Then
-$$ A_d = \begin{pmatrix} 1 & h \\ 0 & 1 \end{pmatrix} , \qquad B_d = \int_0^h \begin{pmatrix} s \\ 1 \end{pmatrix} ds = \begin{pmatrix} h^2 / 2 \\ h \end{pmatrix} . $$
+$$ A_d = \begin{bmatrix} 1 & h \\ 0 & 1 \end{bmatrix} , \qquad B_d = \int_0^h \begin{bmatrix} s \\ 1 \end{bmatrix} ds = \begin{bmatrix} h^2 / 2 \\ h \end{bmatrix} . $$
 This is the rule of a body under a constant force: the position gains $h$ times the velocity plus $h^2 / 2$ times the acceleration. Here $A$ is not invertible, and the formula $A^{-1} (e^{A h} - I) B$ has no meaning. The integral in @eq:fbck-sampled still gives $B_d$.
 
 A program gets both matrices from one exponential. Let $M$ be the square matrix with the blocks $A$ and $B$ in its first block row and zeros below. Then $M^k$ has the blocks $A^k$ and $A^{k - 1} B$ in its first block row for $k \ge 1$, and zeros below. Since $\sum_{k \ge 1} h^k A^{k - 1} / k! = \int_0^h e^{A s} \, ds$, the first block row of $e^{M h}$ is $(A_d, B_d)$. The function `Sample` uses this, and its tests check the cart for three steps $h$.
@@ -76,7 +76,7 @@ func Sample(A, B Matrix, h float64) (Ad, Bd Matrix) {
 Now put the broom of Section 1.1 on a cart whose position is $p$ and whose acceleration $u$ we choose. Newton's law in the frame of the cart gives
 $$ p'' = u , \qquad \theta'' = \frac{g}{\ell} \sin \theta - \frac{u}{\ell} \cos \theta . $$
 With the state $x = (p, p', \theta, \theta')$, the upright broom at rest is the pair $\bar x = 0$, $\bar u = 0$. The derivatives of $\frac{g}{\ell} \sin \theta - \frac{u}{\ell} \cos \theta$ at $\theta = 0$, $u = 0$ are $g / \ell$ in $\theta$ and $-1 / \ell$ in $u$. So the linearized system has
-$$ A = \begin{pmatrix} 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & g / \ell & 0 \end{pmatrix} , \qquad B = \begin{pmatrix} 0 \\ 1 \\ 0 \\ -1 / \ell \end{pmatrix} . $$
+$$ A = \begin{bmatrix} 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & g / \ell & 0 \end{bmatrix} , \qquad B = \begin{bmatrix} 0 \\ 1 \\ 0 \\ -1 / \ell \end{bmatrix} . $$
 If we measure the position and the angle, then $C$ has the rows $(1, 0, 0, 0)$ and $(0, 0, 1, 0)$, and $D = 0$.
 
 The linearization can lose what matters. The system $x' = u^3$ with $U = \mathbb{R}$ has $f(0, 0) = 0$, and $A = 0$ and $B = 0$ at $(0, 0)$. The linearized system $\xi' = 0$ cannot move, but the system itself reaches each point $x^1$ at the time $1$ with the constant control $u = (x^1 - x^0)^{1/3}$.

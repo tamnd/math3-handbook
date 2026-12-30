@@ -47,7 +47,7 @@ func Hurwitz(p Poly) (bool, []*big.Rat) {
 }
 
 // Minors returns the leading principal minors Delta_1, ..., Delta_n of the
-// Hurwitz matrix H(p), whose entry in row i and column j is a_(2j - i).
+// matrix of coefficients H(p), whose entry in row i and column j is a_(2j - i).
 func Minors(p Poly) []*big.Rat {
 	n := len(p) - 1
 	out := make([]*big.Rat, n)

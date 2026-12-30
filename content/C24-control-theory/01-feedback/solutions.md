@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:fbck-linear
-1. Here $A^2 = 0$, so $A_d = I + h A = \begin{pmatrix} 1 & 0.5 \\ 0 & 1 \end{pmatrix}$ and $B_d = (h^2 / 2, h)^T = (0.125, 0.5)^T$.
+1. Here $A^2 = 0$, so $A_d = I + h A = \begin{bmatrix} 1 & 0.5 \\ 0 & 1 \end{bmatrix}$ and $B_d = (h^2 / 2, h)^T = (0.125, 0.5)^T$.
 2. At $(0, 0)$: $A = 1 - 3 \cdot 0^2 = 1$ and $B = 1$, so $x' = x + u$. At $(1, 0)$, where $f(1, 0) = 0$: $A = 1 - 3 = -2$ and $B = 1$.
 3. $A_d = e^{-h}$ and $B_d = \int_0^h e^{-s} \, ds = 1 - e^{-h}$.
 :::
@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:fbck-map
-1. The second row, "Can we find the state from the output?", of Chapter Three. With only the angle measured, the law of Section 1.1 needs the rate and the cart's position and speed, so we must first find the state.
+1. The second row, "Can we find the state from the output?", of Chapter 3. With only the angle measured, the law of Section 1.1 needs the rate and the cart's position and speed, so we must first find the state.
 2. The sixth row, "What if the model is wrong?". The model $x' = a x + u$ has no delay, the true loop has one, and @prop:fbck-delay shows that this error can turn a stable loop into an unstable one.
 :::
 
@@ -55,7 +55,7 @@ title: Solutions
 
 ::: solution exr:fbck-spring
 With $x = (y, y')$ we get $x_1' = x_2$ and $x_2' = (F - k x_1 - c x_2) / m$. So
-$$ A = \begin{pmatrix} 0 & 1 \\ -k / m & -c / m \end{pmatrix} , \quad B = \begin{pmatrix} 0 \\ 1 / m \end{pmatrix} , \quad C = \begin{pmatrix} 1 & 0 \end{pmatrix} , \quad D = 0 . $$
+$$ A = \begin{bmatrix} 0 & 1 \\ -k / m & -c / m \end{bmatrix} , \quad B = \begin{bmatrix} 0 \\ 1 / m \end{bmatrix} , \quad C = \begin{bmatrix} 1 & 0 \end{bmatrix} , \quad D = 0 . $$
 :::
 
 ::: solution exr:fbck-time-constant
@@ -79,7 +79,7 @@ $A_d = e^{a h}$. For $a \ne 0$, $B_d = \int_0^h e^{a s} \, ds = (e^{a h} - 1) / 
 
 ::: solution exr:fbck-pendulum
 With $x = (\theta, \theta')$ the system is $x_1' = x_2$, $x_2' = -(g / \ell) \sin x_1 - c x_2 + u$. Both points are rest points for $u = 0$, and $B = (0, 1)^T$ at both. The derivative of $-(g / \ell) \sin x_1$ is $-(g / \ell) \cos x_1$, which is $-g / \ell$ at $0$ and $g / \ell$ at $\pi$. So
-$$ A_{\mathrm{bottom}} = \begin{pmatrix} 0 & 1 \\ -g / \ell & -c \end{pmatrix} , \qquad A_{\mathrm{top}} = \begin{pmatrix} 0 & 1 \\ g / \ell & -c \end{pmatrix} . $$
+$$ A_{\mathrm{bottom}} = \begin{bmatrix} 0 & 1 \\ -g / \ell & -c \end{bmatrix} , \qquad A_{\mathrm{top}} = \begin{bmatrix} 0 & 1 \\ g / \ell & -c \end{bmatrix} . $$
 The characteristic polynomial at the top is $\lambda^2 + c \lambda - g / \ell$. The product of its roots is $-g / \ell < 0$, so the roots are real with opposite signs, and one is positive.
 :::
 
@@ -112,8 +112,8 @@ The polynomial is $(s^5 - 1)/(s - 1)$, so its roots are $e^{2 \pi i k / 5}$ for 
 
 ::: solution exr:fbck-pendulum-sampled
 With $\omega = \sqrt{9.81} = 3.1321$ and $\omega h = 0.31321$, @prop:fbck-sampling gives
-$$ A_d = \begin{pmatrix} \cos \omega h & \sin(\omega h) / \omega \\ -\omega \sin \omega h & \cos \omega h \end{pmatrix} = \begin{pmatrix} 0.9513 & 0.0984 \\ -0.9650 & 0.9513 \end{pmatrix} , $$
-and $B_d = ((1 - \cos \omega h) / \omega^2, \sin(\omega h) / \omega)^T = (0.0050, 0.0984)^T$. The determinant is $\cos^2 \omega h + \sin^2 \omega h = 1$; with the rounded entries it is $0.9050 + 0.0949 = 0.9999$.
+$$ A_d = \begin{bmatrix} \cos \omega h & \sin(\omega h) / \omega \\ -\omega \sin \omega h & \cos \omega h \end{bmatrix} = \begin{bmatrix} 0.9513 & 0.0984 \\ -0.9650 & 0.9513 \end{bmatrix} , $$
+and $B_d = ((1 - \cos \omega h) / \omega^2, \sin(\omega h) / \omega)^T = (0.0050, 0.0984)^T$. The determinant is $\cos^2 \omega h + \sin^2 \omega h = 1$; with the rounded entries it is $0.90497 + 0.09496 = 0.99993$.
 :::
 
 ::: solution exr:fbck-affine

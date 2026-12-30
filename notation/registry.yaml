@@ -7502,8 +7502,8 @@ symbols:
       - scope: C17/07-polyhedra-complexity
         meaning: 'Hoffman''s number of a matrix A, as H(A)'
       - scope: C24/01-feedback
-        meaning: the matrix of coefficients of a real polynomial p, the Hurwitz matrix, as H(p)
-        concept: hurwitz-matrix
+        meaning: the matrix of coefficients of a real polynomial p, as H(p)
+        concept: routh-hurwitz-criterion
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -24240,6 +24240,6 @@ symbols:
     concept: integral-control
     volume: C24
   - latex: '\Delta_k(.)'
-    meaning: "the leading principal minor of order k of the Hurwitz matrix H(p), as Delta_k(p)"
-    concept: hurwitz-matrix
+    meaning: "the leading principal minor of order k of the matrix of coefficients H(p), as Delta_k(p)"
+    concept: routh-hurwitz-criterion
     volume: C24

@@ -50,7 +50,7 @@ Show that $s^4 + s^3 + s^2 + s + 1$ has positive coefficients and two roots with
 :::
 
 ::: exercise exr:fbck-pendulum-sampled {level=2 compute=true}
-Take the pendulum of @exr:fbck-pendulum at the bottom with $g / \ell = 9.81$ and $c = 0$. Compute $A_d$ and $B_d$ for $h = 0.1$ to four digits, and check that $\det A_d = 1$.
+Take the pendulum of @exr:fbck-pendulum at the bottom with $g / \ell = 9.81$ and $c = 0$. Compute $A_d$ and $B_d$ for $h = 0.1$ to four decimals, and check that $\det A_d = 1$.
 :::
 
 ::: exercise exr:fbck-affine {level=2}
