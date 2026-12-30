@@ -8963,3 +8963,47 @@
     vi: [các hàm đỗ xe]
   home: D13/13-zaslavsky-theorem/08-zsl-shi
   prerequisites: []
+
+# D15 Randomized Algorithms, Chapter 7
+- id: approximate-near-neighbour
+  term:
+    en: approximate near neighbour problem
+    vi: bài toán láng giềng gần xấp xỉ
+  forms:
+    en: [approximate near neighbour, approximate near neighbor, approximate near neighbour search]
+    vi: [láng giềng gần xấp xỉ]
+  home: D15/07-dimension-reduction-nns/05-dimr-lsh
+  prerequisites: [metric-space]
+- id: locality-sensitive-hashing
+  term:
+    en: locality-sensitive hashing
+    vi: băm nhạy địa phương
+  forms:
+    en: [locality-sensitive family, locality-sensitive families, LSH]
+    vi: [họ băm nhạy địa phương]
+  home: D15/07-dimension-reduction-nns/05-dimr-lsh
+  prerequisites: [hash-function, approximate-near-neighbour, metric-space]
+- id: bit-sampling-lsh
+  term:
+    en: bit sampling
+    vi: lấy mẫu bit
+  home: D15/07-dimension-reduction-nns/06-dimr-bit-sampling
+  prerequisites: [locality-sensitive-hashing, hamming-distance]
+- id: jaccard-similarity
+  term:
+    en: Jaccard similarity
+    vi: độ tương đồng Jaccard
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [intersection, union, finite-set]
+- id: minhash
+  term:
+    en: MinHash
+    vi: MinHash
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [jaccard-similarity, permutation, locality-sensitive-hashing]
+- id: simhash
+  term:
+    en: SimHash
+    vi: SimHash
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [angle, standard-normal-distribution, locality-sensitive-hashing]

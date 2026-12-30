@@ -1,0 +1,11 @@
+key: dataretal2004
+type: inproceedings
+authors: [Mayur Datar, Nicole Immorlica, Piotr Indyk, Vahab S. Mirrokni]
+title: Locality-sensitive hashing scheme based on p-stable distributions
+venue: Proceedings of the Twentieth Annual Symposium on Computational Geometry (SoCG '04)
+publisher: Association for Computing Machinery
+pages: 253-262
+year: 2004
+doi: 10.1145/997817.997857
+open: false
+note: Hashes points of R^d by cutting a random line into pieces of a fixed length, and finds by numerical computation an exponent below 1/c for the Euclidean distance.

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.56pt" height="140.56pt" viewBox="0 0 140.56 140.56">
+<!-- figure f12-arch-sphere-cylinder from figs/F12/f12-arch-sphere-cylinder.py, function draw; fig:arch-sphere-cylinder -->
+<metadata id="m3-figure">{"name": "f12-arch-sphere-cylinder", "source": "figs/F12/f12-arch-sphere-cylinder.py", "function": "draw", "labels": ["fig:arch-sphere-cylinder"], "sha256": "f2d3e4d19e6d13ab960e131a379b15eb0359f1d1225a89f619672f4535d6261e", "alt": "Một thiết diện qua trục. Một hình vuông cạnh 2r thay cho hình trụ. Một đường tròn bán kính r tiếp xúc với cả bốn cạnh và thay cho hình cầu. Một tam giác có đáy trên cạnh dưới và có đỉnh ở điểm giữa của cạnh trên thay cho hình nón."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 5.66 -2.94 C 5.69 -3.17 5.72 -3.39 5.72 -3.61 C 5.72 -5 4.77 -5.88 3.47 -5.88 C 1.94 -5.88 0.59 -4.52 0.25 -2.77 C 0.2 -2.53 0.17 -2.31 0.17 -2.09 C 0.17 -0.73 1.08 0.09 2.36 0.09 C 4 0.09 5.3 -1.16 5.66 -2.94 Z M 3.3 -5.58 C 4.27 -5.58 4.92 -4.94 4.92 -3.67 C 4.92 -3.39 4.89 -3.09 4.83 -2.77 C 4.52 -1.17 3.58 -0.22 2.59 -0.22 C 1.72 -0.22 0.98 -0.92 0.98 -2.19 C 0.98 -2.41 1.02 -2.66 1.08 -2.92 C 1.44 -4.8 2.52 -5.58 3.3 -5.58 Z M 3.3 -5.58 "/>
+</g>
+<g id="glyph-0-1">
+<path d="M 1.36 -2.55 L 1.44 -2.86 C 1.52 -3.2 1.58 -3.52 1.58 -3.67 C 1.58 -3.81 1.52 -3.89 1.39 -3.89 C 1.11 -3.89 0.73 -3.83 0.33 -3.78 C 0.27 -3.7 0.28 -3.61 0.33 -3.53 L 0.69 -3.5 C 0.8 -3.5 0.84 -3.42 0.84 -3.33 C 0.84 -3.25 0.84 -3.12 0.78 -2.88 L 0.3 -0.64 C 0.25 -0.45 0.17 -0.3 0.17 -0.16 C 0.17 -0.02 0.27 0.09 0.52 0.09 C 0.83 0.09 0.84 -0.3 0.92 -0.64 L 1.19 -1.69 C 1.62 -2.47 2.12 -3.3 2.33 -3.3 C 2.41 -3.3 2.45 -3.25 2.52 -3.19 C 2.58 -3.12 2.69 -3 2.81 -3 C 3.06 -3 3.22 -3.27 3.22 -3.5 C 3.22 -3.69 3.08 -3.92 2.75 -3.92 C 2.31 -3.92 1.78 -3.38 1.39 -2.53 Z M 1.36 -2.55 "/>
+</g>
+</g>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 0 0 L 140.12 0 L 140.12 140.12 L 0 140.12 Z M 0 0 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 0 0 L 140.12 0 L 140.12 140.12 L 0 140.12 Z M 0 0 "/>
+</clipPath>
+</defs>
+<path fill="#dde4f9" d="M 2.58 137.54 L 137.54 137.54 L 137.54 2.61 L 2.58 2.61 Z M 2.58 137.54 "/>
+<path fill="#f4e5da" d="M 2.58 137.54 L 137.54 137.54 L 70.06 2.61 Z M 2.58 137.54 "/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 139.69 -67.66 C 139.69 -30.28 109.39 0.03 72 0.03 C 34.61 0.03 4.31 -30.28 4.31 -67.66 C 4.31 -105.05 34.61 -135.35 72 -135.35 C 109.39 -135.35 139.69 -105.05 139.69 -67.66 Z M 139.69 -67.66 " transform="matrix(0.997, 0, 0, -0.997, -1.713, 2.607)"/>
+</g>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 4.31 -135.35 L 139.69 -135.35 L 139.69 0 L 4.31 0 Z M 4.31 -135.35 " transform="matrix(0.997, 0, 0, -0.997, -1.713, 2.607)"/>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 4.31 -135.35 L 139.69 -135.35 L 72 0 Z M 4.31 -135.35 " transform="matrix(0.997, 0, 0, -0.997, -1.713, 2.607)"/>
+</g>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 72 -67.66 L 72 -135.35 " transform="matrix(0.997, 0, 0, -0.997, -1.713, 2.607)"/>
+<path fill="#1f2328" d="M 71.75 70.06 C 71.75 69.13 71 68.37 70.06 68.37 C 69.13 68.37 68.38 69.13 68.38 70.06 C 68.38 70.99 69.13 71.75 70.06 71.75 C 71 71.75 71.75 70.99 71.75 70.06 Z M 71.75 70.06 "/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="74.069" y="65.965"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="73.928" y="105.718"/>
+</g>
+</svg>

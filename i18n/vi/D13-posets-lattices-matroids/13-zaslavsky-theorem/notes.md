@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/D13-posets-lattices-matroids/13-zaslavsky-theorem/notes.md
-source_hash: "6f7472ca"
+source_hash: "c0773b9c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Phần bù của một sắp xếp phức có một lịch sử dài hơn trong 
 
 ## Đi tiếp từ đây
 
-Các số Betti của @thm:zsl-orlik-solomon là lõm lôgarit, như @thm:glt-log-concave phát biểu. Cuốn X11 dự kiến, Combinatorial Hodge Theory (Lý thuyết Hodge tổ hợp), sẽ trình bày chứng minh. Cuốn D20 dự kiến, Linear Extensions and Order Dimension (Mở rộng tuyến tính và số chiều của thứ tự), sẽ gặp lại các miền $C_w$ của sắp xếp bện. Với một tập sắp thứ tự $P$ trên $[n]$, miền $C_w$ nằm trong tập $\{ x : x_i < x_j \text{ với } i <_P j \}$ khi và chỉ khi $w$ là một mở rộng tuyến tính của $P$. Trong cuốn D11 dự kiến, Olympiad Combinatorics (Tổ hợp Olympic), phép đếm các phần của mặt phẳng bị các đường thẳng cắt ra là một bài toán cổ điển, và @exr:zsl-planes cho số phần lớn nhất.
+Các số Betti của @thm:zsl-orlik-solomon là lõm lôgarit, như @thm:glt-log-concave phát biểu. Cuốn X11 dự kiến, Combinatorial Hodge Theory (Lý thuyết Hodge tổ hợp), sẽ trình bày chứng minh. Cuốn D20 dự kiến, Linear Extensions and Order Dimension (Mở rộng tuyến tính và số chiều của thứ tự), sẽ gặp lại các miền $C_w$ của sắp xếp bện. Với một tập sắp thứ tự $P$ trên $[n]$, miền $C_w$ nằm trong tập $\{ x : x_i < x_j \text{ với } i <_P j \}$ khi và chỉ khi $w$ là một mở rộng tuyến tính của $P$. Trong cuốn D11, Olympiad Combinatorics (Tổ hợp Olympic), phép đếm các phần của mặt phẳng bị các đường thẳng cắt ra là một bài toán cổ điển, và @exr:zsl-planes cho số phần lớn nhất.
 
 ## Sách khác
 

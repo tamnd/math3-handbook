@@ -1,0 +1,5 @@
+# The labels of figs/F12/f12-arch-sphere-cylinder.py in Vietnamese.
+'$O$': '$O$'
+'$r$': '$r$'
+alt:
+  f12-arch-sphere-cylinder: "Một thiết diện qua trục. Một hình vuông cạnh 2r thay cho hình trụ. Một đường tròn bán kính r tiếp xúc với cả bốn cạnh và thay cho hình cầu. Một tam giác có đáy trên cạnh dưới và có đỉnh ở điểm giữa của cạnh trên thay cho hình nón."
