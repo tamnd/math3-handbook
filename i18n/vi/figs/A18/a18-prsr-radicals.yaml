@@ -1,0 +1,5 @@
+# The labels of figs/A18/a18-prsr-radicals.py in Vietnamese.
+'left Artinian': 'Artin trái'
+'ring of words': 'vành các từ'
+alt:
+  a18-prsr-radicals: "Ba hàng. Hàng một, Artin trái: một chấm, mang nhãn Nil sao dưới bằng Nil sao trên bằng J. Hàng hai, vành các từ: một chấm mang nhãn Nil sao dưới bằng 0, một mũi tên, và một chấm mang nhãn Nil sao trên bằng J bằng I. Hàng ba, Z địa phương hóa tại p: một chấm mang nhãn Nil sao dưới bằng Nil sao trên bằng 0, một mũi tên, và một chấm mang nhãn J bằng p Z địa phương hóa tại p. Mỗi mũi tên là một bao hàm thực sự."

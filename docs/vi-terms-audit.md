@@ -8099,7 +8099,7 @@ Terms that the plan homes, by chapter:
 
 These words were decided from the plan (docs/plan/100_a18.md) and compared with the registry and with the Vietnamese pages of A3, A4, A6, A9 and A10. They hold for the whole volume. The words of those volumes stay: vành chia (division ring), vành đơn (simple ring), vành nửa đơn (semisimple ring), căn Jacobson (Jacobson radical), iđêan nil (nil ideal), iđêan lũy linh (nilpotent ideal), linh hóa tử (annihilator), vành đối (opposite ring), đại số nhóm (group algebra), đại số đơn tâm (central simple algebra), tập nhân (multiplicative set) and trường các thương (field of fractions).
 
-These words have no firm source and wait for a native reader (#2560): uniform dimension, singular ideal, m-system, symbol of an operator, noncrossed product, uniformly recurrent word, directly finite ring, unique product group, holonomic module.
+These words have no firm source and wait for a native reader (#2560): left reversible, uniform dimension, singular ideal, m-system, symbol of an operator, noncrossed product, uniformly recurrent word, directly finite ring, unique product group, holonomic module.
 
 Words that need a choice:
 
@@ -8111,6 +8111,7 @@ Words that need a choice:
 | division ring of fractions | vành chia các thương |
 | left denominator set | tập mẫu số trái |
 | regular element | phần tử chính quy (not a zero divisor on either side) |
+| left reversible; reversibility (of a multiplicative set) | thuận nghịch trái; tính thuận nghịch. Khả đảo and khả nghịch are only for invertible |
 | prime ring; semiprime ring | vành nguyên tố; vành nửa nguyên tố |
 | primitive ring; semiprimitive ring | vành nguyên thủy; vành nửa nguyên thủy. Phần tử nguyên thủy of a field extension is another notion |
 | prime radical; upper nilradical | căn nguyên tố; căn nil trên |
@@ -8633,3 +8634,142 @@ Terms that the plan homes, by chapter:
 | 11 | drift vector field; sub-Riemannian distance; nonholonomic integrator; return method | trường vectơ trôi; khoảng cách dưới Riemann; bộ tích phân không holonom; phương pháp quay về |
 | 12 | boundary control; exact controllability; approximate controllability; Hilbert uniqueness method | điều khiển trên biên; tính điều khiển được chính xác; tính điều khiển được xấp xỉ; phương pháp duy nhất Hilbert |
 | 12 | boundary damping; spectral inequality; Lebeau-Robbiano method | tắt dần trên biên; bất đẳng thức phổ; phương pháp Lebeau-Robbiano |
+
+### 5.70 Matrix analysis (A17)
+
+These words were decided from the plan `docs/plan/107_a17.md` before the first chapter, and compared with the registry and with the words of A1, A2, C1, C3, C5, C7, C17, D1, D2, D3, D7, G7, G16, G26, N7 and P8 in this file. Words of those volumes stay: trị riêng, giá trị kỳ dị, nửa xác định dương, ma trận ngẫu nhiên kép, tính đan xen, thứ tự Loewner, hàm đơn điệu toán tử, phần bù Schur, chuẩn Ky Fan k, chuẩn Schatten p, bất biến unita, hàm cỡ đối xứng, tỉ sai phân, miền giá trị số, đa thức hyperbolic, định lý Schur-Horn, định lý Davis-Kahan, định lý Lieb về tính lõm, cặp ghép, cờ, bảng Young nửa chuẩn and đồ thị giãn nở.
+
+For many of these words no firm Vietnamese source was found when the plan was written, so they wait for a native reader (#2560). The most doubtful are phép giữ khối chéo (pinching), phép giãn unita (unitary dilation), tổ ong (hive), phép lát (paving), ma trận dao động (oscillatory matrix), dãy tần số Pólya (Pólya frequency sequence) and nâng bậc hai (2-lift).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| x is majorized by y; y majorizes x | x bị trội bởi y; y trội x. Tính trội is the relation, as in D7 |
+| weakly; log (majorization) | yếu; theo lôgarit |
+| partial sum; decreasing order | tổng riêng; thứ tự giảm dần |
+| unitarily similar | đồng dạng unita |
+| compression of a matrix to a subspace | phép nén của ma trận lên một không gian con. The matrix is ma trận nén |
+| corner (of a matrix); principal submatrix | khối góc; ma trận con chính |
+| to interlace; common interlacing | đan xen; đan xen chung |
+| dilation | phép giãn. Phép vị tự is the dilation of geometry |
+| gap; separation (of a spectrum) | khe; độ tách |
+| sign change | lần đổi dấu |
+| minor; principal minor; initial minor | định thức con; định thức con chính; định thức con đầu |
+| network; source; sink; weight | mạng; đỉnh phát; đỉnh thu; trọng số |
+| position (of a subspace) | vị trí |
+| expected dimension; true dimension | số chiều kỳ vọng; số chiều thật. Neither is a mean value, and Chapter 10 says this |
+| generic | tổng quát, as in G7 and G13 |
+| slope; steepest subspace | độ dốc; không gian con dốc nhất. Hệ số góc stays for lines |
+| border (of a hive) | biên |
+| content (of a tableau); lattice word | nội dung; từ dàn |
+| zero (of a polynomial) | nghiệm, as in A3 |
+| real-rooted | chỉ có nghiệm thực |
+| signing (of a graph) | cách gán dấu |
+| barrier; above the zeros | hàm chắn; ở trên các nghiệm |
+| partition (of a set of vectors) | cách chia |
+| "stated"; "claim" | "chỉ phát biểu"; "được công bố nhưng chưa phản biện" with the date |
+| Weyl, Courant, Fischer, Ky Fan, Wielandt, Lidskii, Horn, Mirsky, Birkhoff, Hall, Muirhead, Loewner, Choi, Kadison, Singer, Klyachko, Belkale, Knutson, Tao, Heilmann, Lieb, Marcus, Spielman, Srivastava | the names stay |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | unitary similarity; numerical radius; unitary dilation | tính đồng dạng unita; bán kính số; phép giãn unita |
+| 1 | Specht's theorem; Toeplitz-Hausdorff theorem; von Neumann's inequality | định lý Specht; định lý Toeplitz-Hausdorff; bất đẳng thức von Neumann |
+| 2 | Ky Fan's maximum principle; Wielandt's minimax principle; matrix compression; inverse interlacing | nguyên lý cực đại Ky Fan; nguyên lý minimax Wielandt; phép nén ma trận; bài toán đan xen ngược |
+| 3 | majorization; weak majorization; log majorization | tính trội; tính trội yếu; tính trội theo lôgarit |
+| 3 | T-transform; Schur-convex function; doubly substochastic matrix | phép biến đổi T; hàm lồi Schur; ma trận dưới ngẫu nhiên kép |
+| 4 | pinching; Lidskii's theorem; unistochastic matrix | phép giữ khối chéo; định lý Lidskii; ma trận ngẫu nhiên unita |
+| 5 | Fan's dominance theorem; von Neumann's trace inequality; Mirsky's theorem on singular values | định lý so sánh chuẩn của Fan; bất đẳng thức vết von Neumann; định lý Mirsky về giá trị kỳ dị |
+| 5 | compound matrix; Weyl's majorant theorem; dual gauge function | ma trận phức hợp; định lý trội Weyl; hàm cỡ đối ngẫu |
+| 6 | matching distance; Sylvester equation | khoảng cách ghép cặp; phương trình Sylvester |
+| 6 | Hoffman-Wielandt theorem; separation of two parts of the spectrum | định lý Hoffman-Wielandt; độ tách giữa hai phần của phổ |
+| 7 | Schur product; Schur product theorem; Oppenheim's inequality; Cauchy matrix | tích Schur; định lý tích Schur; bất đẳng thức Oppenheim; ma trận Cauchy |
+| 7 | conditionally negative definite matrix; geometric mean of two matrices; parallel sum | ma trận xác định âm có điều kiện; trung bình nhân của hai ma trận; tổng song song |
+| 7 | positive linear map; completely positive map; Choi matrix | ánh xạ tuyến tính dương; ánh xạ dương hoàn toàn; ma trận Choi |
+| 8 | operator convex function; Loewner matrix; Loewner's theorem | hàm lồi toán tử; ma trận Loewner; định lý Loewner |
+| 8 | Daleckii-Krein formula; operator Jensen inequality; derivative of a matrix function | công thức Daleckii-Krein; bất đẳng thức Jensen toán tử; đạo hàm của hàm ma trận |
+| 9 | totally positive matrix; totally nonnegative matrix; oscillatory matrix | ma trận dương toàn phần; ma trận không âm toàn phần; ma trận dao động |
+| 9 | variation diminishing property; Pólya frequency sequence; initial minor; planar network | tính chất giảm số lần đổi dấu; dãy tần số Pólya; định thức con đầu; mạng phẳng |
+| 10 | Horn's problem; position of a subspace; expected dimension; intersecting tuple | bài toán Horn; vị trí của không gian con; số chiều kỳ vọng; bộ luôn giao nhau |
+| 10 | Hersch-Zwahlen inequality; Klyachko's theorem | bất đẳng thức Hersch-Zwahlen; định lý Klyachko |
+| 11 | Horn's inequalities; true dimension; Belkale's theorem; saturation theorem | các bất đẳng thức Horn; số chiều thật; định lý Belkale; định lý bão hòa |
+| 11 | hive; rhombus inequality; Littlewood-Richardson coefficient; Littlewood-Richardson tableau | tổ ong; bất đẳng thức hình thoi; hệ số Littlewood-Richardson; bảng Littlewood-Richardson |
+| 12 | common interlacing; interlacing family; real stable polynomial | đan xen chung; họ đan xen; đa thức ổn định thực |
+| 12 | mixed characteristic polynomial; matching polynomial; 2-lift; Ramanujan graph | đa thức đặc trưng hỗn hợp; đa thức cặp ghép; nâng bậc hai; đồ thị Ramanujan |
+| 13 | barrier function of a real stable polynomial; Marcus-Spielman-Srivastava theorem | hàm chắn của đa thức ổn định thực; định lý Marcus-Spielman-Srivastava |
+| 13 | Weaver's conjecture; paving; Kadison-Singer problem | giả thuyết Weaver; phép lát; bài toán Kadison-Singer |
+
+### 5.71 Incidence geometry and buildings (G25)
+
+These words were decided from the plan `docs/plan/108_g25.md` before the first chapter, and compared with the registry and with the words of G2, A3, A5, A6, A7, A9, A14, A15, D1, D3, D5, G5, G7, G12, G17 and T4 in this file. Words of those volumes stay: hình học liên thuộc, ma trận liên thuộc, mặt phẳng xạ ảnh, cấp của mặt phẳng xạ ảnh, mặt phẳng Fano, đối ngẫu xạ ảnh, định lý Desargues, mặt phẳng Desargues, định lý Pappus, phép cộng tuyến, phép phối cảnh, tứ đỉnh toàn phần, mục tiêu xạ ảnh, cônic xạ ảnh, liên hợp điều hòa, vành chia, không gian cực, gần trường, cờ, nhóm Weyl, phép phản xạ đơn, đồ thị Coxeter, mặt bậc hai Klein, tích tự do hỗn hợp, miền cơ bản, chu vi vòng, từ rút gọn, định giá rời rạc.
+
+For many of these words no firm Vietnamese source was found when the plan was written, so they wait for a native reader (#2560). The most doubtful are building (kept in English, as in A15), khung trải (spread of subspaces), căn hộ (apartment), phép elation (elation), phép vị tự xạ ảnh (homology), phép gập (retraction onto an apartment), phòng (chamber, beside buồng of A9) and tựa thể (quasifield).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Incidence Geometry and Buildings (title of G25) | Hình học liên thuộc và building, as A15 has it |
+| building | building, in roman type and without a plural s |
+| chamber; panel; gallery | phòng; vách; dãy phòng. Buồng Weyl stays for the open cones of A9 |
+| apartment | căn hộ |
+| residue (in a building, of a point) | phần dư. Thặng dư stays for functions, and trường thặng dư for valuation rings |
+| gate; retraction onto an apartment | cổng; phép gập lên một căn hộ. Phép co rút of topology is not used |
+| thick; thin; weak | dày; mỏng; yếu |
+| to lie on; to join; to meet | nằm trên; nối; cắt nhau |
+| collinear points | điểm cộng tuyến |
+| order (of a plane, of a polygon); order (of an element) | cấp; cấp, with the object named each time |
+| axis; centre (of a collineation) | trục; tâm |
+| elation; homology (of a plane) | phép elation; phép vị tự xạ ảnh. Đồng điều is homology of topology and is not used |
+| involution | phép đối hợp |
+| correlation (of a projective space); polarity | phép đối xạ; phép đối cực. Hệ số tương quan of P1 is another word |
+| absolute point | điểm tuyệt đối |
+| spread; regulus; ruling | khung trải; regulus; họ đường sinh |
+| arc; oval; hyperoval; nucleus; tangent | cung; oval; siêu oval; hạch; tiếp tuyến |
+| planar difference set; multiplier | tập hiệu phẳng; số nhân |
+| singular subspace; maximal singular subspace | không gian con kỳ dị; không gian con kỳ dị tối đại |
+| totally singular (for a form) | hoàn toàn kỳ dị |
+| generalized polygon; quadrangle; hexagon; octagon | đa giác suy rộng; tứ giác suy rộng; lục giác suy rộng; bát giác suy rộng |
+| ordinary polygon; opposite | đa giác thường; đối nhau |
+| flag; full flag | cờ; cờ đầy đủ |
+| exchange; deletion; braid move | trao đổi; xóa; phép biến đổi bện |
+| length; reduced word; longest element | độ dài; từ rút gọn; phần tử dài nhất |
+| end (of a tree); ray | đầu; tia, as in G17 |
+| amalgam | tích tự do hỗn hợp, as in G5 |
+| lattice (in K²) | dàn, as in T4. Lưới is not used |
+| deck of cards; card; picture | bộ bài; lá bài; hình |
+| schoolgirl; row; day | nữ sinh; hàng; ngày |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Desargues, Pappus, Moulton, Baer, Hessenberg, Veblen, Young, von Staudt, Birkhoff, von Neumann, Bruck, Ryser, Segre, Singer, Hall, Hughes, Moufang, Lenz, Barlotti, Klein, Higman, Cayley, Dickson, Feit, Coxeter, Tits, Matsumoto, Bruhat, Iwahori, Ihara, Nagao | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | point-line geometry; partial linear space; linear space of points and lines; incidence graph; near-pencil | hình học điểm-đường; không gian tuyến tính bộ phận; không gian tuyến tính của điểm và đường; đồ thị liên thuộc; gần chùm |
+| 1 | de Bruijn-Erdős theorem; free completion; confined configuration; subplane; Baer subplane | định lý de Bruijn-Erdős; bổ sung tự do; cấu hình khép; mặt phẳng con; mặt phẳng con Baer |
+| 1 | central collineation; elation; homology of a plane | phép cộng tuyến có tâm; phép elation; phép vị tự xạ ảnh của mặt phẳng |
+| 2 | (C, l)-transitive plane; Baer's theorem on (C, l)-transitivity; kernel of a translation group; coordinatization theorem | mặt phẳng (C, l)-bắc cầu; định lý Baer về tính (C, l)-bắc cầu; hạt nhân của nhóm tịnh tiến; định lý tọa độ hóa |
+| 2 | Pappian plane; Hessenberg's theorem; Fano's axiom | mặt phẳng Pappus; định lý Hessenberg; tiên đề Fano |
+| 3 | synthetic projective space; Veblen-Young axiom; subspace of a synthetic projective space; Veblen-Young theorem | không gian xạ ảnh tổng hợp; tiên đề Veblen-Young; không gian con của không gian xạ ảnh tổng hợp; định lý Veblen-Young |
+| 3 | spread of subspaces; central collineation of a space | khung trải gồm các không gian con; phép cộng tuyến có tâm của không gian |
+| 4 | semilinear map; fundamental theorem of projective geometry; projective semilinear group; von Staudt's theorem | ánh xạ nửa tuyến tính; định lý cơ bản của hình học xạ ảnh; nhóm nửa tuyến tính xạ ảnh; định lý von Staudt |
+| 4 | correlation of a projective space; polarity of a projective space; Birkhoff-von Neumann theorem on polarities | phép đối xạ của không gian xạ ảnh; phép đối cực của không gian xạ ảnh; định lý Birkhoff-von Neumann về phép đối cực |
+| 5 | Bruck-Ryser theorem; absolute point; arc in a projective plane; oval in a projective plane; hyperoval; nucleus of an oval | định lý Bruck-Ryser; điểm tuyệt đối; cung trong mặt phẳng xạ ảnh; oval trong mặt phẳng xạ ảnh; siêu oval; hạch của oval |
+| 5 | Segre's theorem on ovals; Singer cycle; planar difference set; code of a projective plane | định lý Segre về oval; chu trình Singer; tập hiệu phẳng; mã của mặt phẳng xạ ảnh |
+| 6 | planar ternary ring; quasifield; translation plane; regulus; Hall plane; Hughes plane | vành tam phân phẳng; tựa thể; mặt phẳng tịnh tiến; regulus; mặt phẳng Hall; mặt phẳng Hughes |
+| 6 | alternative division ring; Cayley-Dickson doubling; Moufang plane; Lenz-Barlotti classification | vành chia thay phiên; phép nhân đôi Cayley-Dickson; mặt phẳng Moufang; phân loại Lenz-Barlotti |
+| 7 | axiomatic polar space; one-or-all axiom; singular subspace; rank of a polar space | không gian cực theo tiên đề; tiên đề một hoặc tất cả; không gian con kỳ dị; hạng của không gian cực |
+| 7 | residue of a point; Klein correspondence; two families of maximal singular subspaces | phần dư của một điểm; tương ứng Klein; hai họ không gian con kỳ dị tối đại |
+| 8 | generalized polygon; weak generalized polygon; opposite elements; order of a generalized polygon; generalized quadrangle | đa giác suy rộng; đa giác suy rộng yếu; các phần tử đối nhau; cấp của đa giác suy rộng; tứ giác suy rộng |
+| 8 | Higman's inequality; free generalized polygon; split octonions; split Cayley hexagon; Moufang polygon | bất đẳng thức Higman; đa giác suy rộng tự do; các số octonion tách; lục giác Cayley tách; đa giác Moufang |
+| 9 | Feit-Higman theorem; flag operator; flag algebra of a generalized polygon; double of a generalized polygon | định lý Feit-Higman; toán tử cờ; đại số cờ của đa giác suy rộng; bản nhân đôi của đa giác suy rộng |
+| 10 | Coxeter group; Coxeter system; Coxeter matrix; length in a Coxeter group; geometric representation of a Coxeter group | nhóm Coxeter; hệ Coxeter; ma trận Coxeter; độ dài trong nhóm Coxeter; biểu diễn hình học của nhóm Coxeter |
+| 10 | root of a Coxeter group; exchange condition; braid move; Tits's solution of the word problem | nghiệm của nhóm Coxeter; điều kiện trao đổi; phép biến đổi bện; lời giải của Tits cho bài toán từ |
+| 10 | parabolic subgroup of a Coxeter group; chamber; chamber system | nhóm con parabolic của nhóm Coxeter; phòng; hệ phòng |
+| 11 | building; Weyl distance; apartment; residue in a building; gate property | building; khoảng cách Weyl; căn hộ; phần dư trong building; tính chất cổng |
+| 11 | retraction onto an apartment; BN-pair; Bruhat decomposition; strongly transitive action; spherical building | phép gập lên một căn hộ; cặp BN; phân tích Bruhat; tác động bắc cầu mạnh; building cầu |
+| 12 | homothety class of lattices; Bruhat-Tits tree; Iwahori subgroup; end of a tree | lớp vị tự của các dàn; cây Bruhat-Tits; nhóm con Iwahori; đầu của một cây |
+| 12 | action without inversions; amalgam from an edge; Ihara's theorem; Nagao's theorem | tác động không đảo cạnh; tích tự do hỗn hợp từ một cạnh; định lý Ihara; định lý Nagao |
