@@ -103,7 +103,7 @@ Let $m = \operatorname{char} F > 0$. Then $m \ge 2$, since $1 \cdot 1 = 1 \neq 0
 ::: lean prop:fld-char-prime
 :::
 
-In characteristic 2 the rule $1 + 1 = 0$ gives $a + a = 0$ and $-a = a$ for each $a$, so subtraction is addition. This is why the codes of A1 could add and subtract bits with one operation. It also breaks some proofs that divide by 2. Over $\mathbb{R}$, each matrix is the sum of a symmetric and a skew matrix, $A = \frac12(A + A^{\mathsf T}) + \frac12(A - A^{\mathsf T})$, but over $\mathbb{F}_2$ the fraction $\frac12$ does not exist.
+In characteristic 2 the rule $1 + 1 = 0$ gives $a + a = 0$ and $-a = a$ for each $a$, so subtraction is addition. This is why the codes of A1 could add and subtract bits with one operation. It also breaks some proofs that divide by 2. Over $\mathbb{R}$, each square matrix is the sum of a symmetric and a skew matrix, $A = \frac12(A + A^{\mathsf T}) + \frac12(A - A^{\mathsf T})$, but over $\mathbb{F}_2$ the fraction $\frac12$ does not exist.
 
 ::: pitfall pit:fld-char-not-size (The characteristic is not the size)
 A field of characteristic $p$ need not have $p$ elements, and it need not be finite. The field $\mathbb{F}_2(x)$ is infinite with characteristic 2. @sec:fld-change-of-field shows that a finite field of characteristic $p$ has $p^n$ elements for some $n$, and @exr:fld-four-elements builds one with four elements. It is not $\mathbb{Z}/4\mathbb{Z}$, which is no field.

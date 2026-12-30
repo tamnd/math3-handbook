@@ -1,5 +1,5 @@
 title: Total unimodularity and integer programs
-budget: 36
+budget: 38
 concepts: [integer-linear-program, integer-hull, totally-unimodular-matrix, network-matrix, chvatal-gomory-cut, cutting-plane-method, cover-inequality, lagrangian-relaxation, branch-and-cut]
 figures: [c7-tuni-opening, c7-tuni-hull, c7-tuni-minors, c7-tuni-two-colors, c7-tuni-network, c7-tuni-rounding, c7-tuni-cover, c7-tuni-lagrange, c7-tuni-tree]
 sources: [camion1965, chvatal1973a, crowderjohnsonpadberg1983, dantzigfulkersonjohnson1954, dilworth1950, eisenbrandschulz2003, geoffrion1974, ghouilahouri1962, gomory1958, hellertompkins1956, hoffmankruskal1956, kortevygen2018, land1960, lenstra1983, mathlib2026, meyer1974, padbergrinaldi1991, schrijver1980, schrijver1986, seymour1980, truemper1990, wolsey2020]

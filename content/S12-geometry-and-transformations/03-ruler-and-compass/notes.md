@@ -22,7 +22,7 @@ In 1796 the young Carl Friedrich Gauss found how to construct a regular polygon 
 
 Chapter 4 studies flips, and the two crossings $C$ and $C'$ of @fig:ruc-two-triangles are flips of each other in the line $AB$. Chapter 5 proves the facts that this chapter took on trust. Two triangles with the same three sides, or two sides and the angle between them, or a side and the two angles at its ends, are congruent. From these facts it proves @prop:ruc-copy-angle and @prop:ruc-equidistant, and so every construction of this chapter.
 
-The gardeners of the opening used ropes of 3 m, 4 m and 5 m, and their triangle has a right angle at $C$. Chapter 9 explains why, with the theorem of Pythagoras.
+The gardeners of the opening used ropes of 3 m and 4 m for a side of 5 m, and their triangle has a right angle at $C$. Chapter 9 explains why, with the theorem of Pythagoras.
 
 The perpendicular bisector and its property of equal distances come back in S14, together with the parallels and perpendiculars of Chapter 1. With them you can find the circle through three points, as in @exr:ruc-three-points.
 

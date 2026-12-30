@@ -1,7 +1,7 @@
 ---
 title: "Ký hiệu $f(x)$"
 source: content/S17-functions-and-graphs/01-function-machine/02-dom-notation.md
-source_hash: "7b3f95f5"
+source_hash: "6b07e30f"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Với mỗi số nguyên dương $n$, gọi $d(n)$ là số các ước dương 
 :::
 
 ::: example ex:dom-fare
-Một chiếc taxi tính 10 khi bắt đầu và 2 cho mỗi kilômét hoặc một phần của kilômét. Một chuyến đi 3 km tốn $10 + 2 \cdot 3 = 16$. Một chuyến đi 3.2 km được tính là 4 kilômét đã bắt đầu và tốn 18. Giá cước là một hàm số của quãng đường. Quy tắc của nó là một câu có chữ “đã bắt đầu”. Chương 4 viết các quy tắc như vậy bằng hàm phần nguyên.
+Một chiếc taxi tính 10 khi bắt đầu và 2 cho mỗi kilômét hoặc một phần của kilômét. Một chuyến đi 3 km tốn $10 + 2 \cdot 3 = 16$. Một chuyến đi 3.2 km được tính là 4 kilômét đã bắt đầu và tốn 18. Giá cước là một hàm số của quãng đường. Quy tắc của nó là một câu có chữ “đã bắt đầu”. Chương 4 viết các quy tắc như vậy bằng hàm phần nguyên trên.
 :::
 
 ::: check chk:dom-notation

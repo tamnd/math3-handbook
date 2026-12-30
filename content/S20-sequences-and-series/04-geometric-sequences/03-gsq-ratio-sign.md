@@ -57,7 +57,7 @@ Does the ball of the opening ever stop? In the model the heights $2 \cdot 0.75^k
 S18 proved that growth by a factor beats every linear rule (@prop:dbl-wins). In the language of sequences: if $a_n$ is geometric with $a_1 > 0$ and $r > 1$, and $b_n$ is any arithmetic sequence, then $a_n > b_n$ for every $n$ from some $N$ on.
 
 ::: example ex:gsq-race (A race)
-Sara saves 1000 each year. Tom starts with 1 and doubles the savings each year. After $n$ years Sara has $1000n$ and Tom has $2^{n-1}$. Who has more after 10 years, and after 15 years?
+Sara saves 1000 each year. Tom has 1 after the first year, and then he doubles the savings each year. After $n$ years Sara has $1000n$ and Tom has $2^{n-1}$. Who has more after 10 years, and after 15 years?
 
 After 10 years Sara has $10\,000$ and Tom $2^9 = 512$. After 15 years Sara has $15\,000$ and Tom $2^{14} = 16\,384$. Tom passes Sara in year 15. Check: in year 14, Sara has $14\,000$ and Tom only $2^{13} = 8192$.
 :::

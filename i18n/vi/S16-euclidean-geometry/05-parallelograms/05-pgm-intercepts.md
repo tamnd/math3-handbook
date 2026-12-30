@@ -1,7 +1,7 @@
 ---
 title: Các đoạn chắn bằng nhau và hình bình hành trung điểm
 source: content/S16-euclidean-geometry/05-parallelograms/05-pgm-intercepts.md
-source_hash: "adf19d37"
+source_hash: "3ddb075a"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Ta chia một đoạn thẳng $AB$ thành ba phần bằng nhau bằng thước 
 1. Vẽ một tia bất kỳ từ $A$ không nằm trên đường thẳng $AB$.
 2. Dùng compa, đánh dấu các điểm $P_1$, $P_2$ và $P_3$ trên tia với $AP_1 = P_1 P_2 = P_2 P_3$.
 3. Nối $P_3$ với $B$.
-4. Qua $P_1$ và $P_2$, vẽ các đường thẳng song song với $P_3 B$. Để vẽ một đường song song, hãy chép góc tại $P_3$ sang $P_2$ và sang $P_1$, như trong S12, Chương 1. Các góc đồng vị bằng nhau cho các đường thẳng song song theo @cor:pll-corresponding-parallel.
+4. Qua $P_1$ và $P_2$, vẽ các đường thẳng song song với $P_3 B$. Để vẽ một đường song song, hãy chép góc tại $P_3$ sang $P_2$ và sang $P_1$, như trong S12, Chương 3. Các góc đồng vị bằng nhau cho các đường thẳng song song theo @cor:pll-corresponding-parallel.
 5. Hai đường thẳng đó cắt $AB$ tại $Q_1$ và $Q_2$. Khi đó $AQ_1 = Q_1 Q_2 = Q_2 B$.
 
 Lý do: vẽ thêm đường thẳng qua $A$ song song với $P_3 B$. Bốn đường thẳng song song chắn trên tia những đoạn bằng nhau, nên theo @thm:pgm-equal-intercepts chúng chắn trên $AB$ những đoạn bằng nhau. Cùng phương pháp này chia một đoạn thẳng thành số phần bằng nhau bất kỳ.

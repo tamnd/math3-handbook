@@ -6,7 +6,7 @@ title: Littlewood's theorem again
 
 In @sec:taub-opening we wrote the Abel means of a series as a convolution. Now we can treat them with Pitt's theorem. We only have to look at one Fourier transform.
 
-::: proposition prop:taub-abel-kernel (The kernel of Abel's method) {lean="none: Mathlib has the gamma integral, and no Tauberian theorem that uses this kernel"}
+::: proposition prop:taub-abel-kernel (The kernel of Abel's method)
 Let $k(v) = e^{-v} \exp(-e^{-v})$ for $v \in \mathbb{R}$. Then $k > 0$, $\int_{\mathbb{R}} k \, dv = 1$, and
 $$ \hat k(\xi) = \Gamma(1 + 2\pi i \xi) \ne 0 \qquad (\xi \in \mathbb{R}) . $$
 :::
@@ -15,6 +15,9 @@ $$ \hat k(\xi) = \Gamma(1 + 2\pi i \xi) \ne 0 \qquad (\xi \in \mathbb{R}) . $$
 We substitute $y = e^{-v}$. Then $dy = -y \, dv$ and $e^{-2\pi i v \xi} = y^{2\pi i \xi}$, so
 $$ \int_{\mathbb{R}} k(v) \, e^{-2\pi i v \xi} \, dv = \int_0^\infty e^{-y} \, y^{2\pi i \xi} \, dy = \Gamma(1 + 2\pi i \xi) . $$
 The integral converges absolutely, because $|y^{2\pi i \xi}| = 1$. For $\xi = 0$ it is 1. The gamma function has no zeros (@cor:gz-gamma-no-zeros).
+:::
+
+::: lean prop:taub-abel-kernel
 :::
 
 By @eq:gmfn-one-line the absolute value is

@@ -103,7 +103,7 @@ $A$ and $B$ are on the same side of a line $\ell$, and $B$ and $C$ are on differ
 :::
 
 ::: exercise exr:prf-regions-formula {level=3}
-Put $n$ points on a circle so that no three of the joining lines pass through one point, and join each pair. Show that the number of regions is
+Put $n$ points on a circle so that no three of the joining lines pass through one point inside the circle, and join each pair. Show that the number of regions is
 $$ 1 + \binom{n}{2} + \binom{n}{4}, $$
 where $\binom{n}{2} = \frac{n(n - 1)}{2}$ is the number of lines and $\binom{n}{4}$ is the number of ways to choose 4 of the points. Check the formula for $n = 1$ to $6$, and find the number for $n = 7$.
 :::

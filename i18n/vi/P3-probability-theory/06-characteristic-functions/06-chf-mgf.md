@@ -1,7 +1,7 @@
 ---
 title: Hai lời hứa về hàm sinh mômen
 source: content/P3-probability-theory/06-characteristic-functions/06-chf-mgf.md
-source_hash: "b64b70c5"
+source_hash: "2e86c8b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,9 @@ $$ \varphi_X(t_0 + y) = \sum_{k=0}^{\infty} \frac{y^k}{k!} \mathbb{E}\big[(iX)^k
 2. Theo @thm:mgf-moments, $\mathbb{E} X^k = M_X^{(k)}(0) = M_Y^{(k)}(0) = \mathbb{E} Y^k$ với mọi $k$. Vậy $\varphi_X^{(k)}(0) = i^k \mathbb{E} X^k = \varphi_Y^{(k)}(0)$, và phần 1 tại $t_0 = 0$ cho $\varphi_X = \varphi_Y$ trên $(-h, h)$. Bây giờ giả sử $\varphi_X = \varphi_Y$ trên một khoảng mở $J$. Tại mỗi $t_0 \in J$ mọi đạo hàm đều trùng nhau, nên phần 1 tại $t_0$ cho $\varphi_X = \varphi_Y$ trên $(t_0 - h, t_0 + h)$. Lấy $t_0$ nằm bên trong $J$, cách mỗi đầu mút một khoảng $h/2$, sẽ làm khoảng dài thêm $h/2$ ở mỗi đầu. Lặp lại điều này, ta được $\varphi_X = \varphi_Y$ trên toàn bộ $\mathbb{R}$. Theo @thm:chf-uniqueness, $X$ và $Y$ có cùng phân phối.
 :::
 
+::: lean prop:chf-mgf-uniqueness
+:::
+
 Bước của chứng minh là một dạng thác triển giải tích: các giá trị trên một khoảng nhỏ xác định mọi đạo hàm, và chuỗi mang chúng đi xa hơn. Với phân phối lôga chuẩn, phần 1 không đúng tại $t_0 = 0$, như ví dụ đã cho thấy.
 
 ## Tính liên tục
@@ -62,6 +65,9 @@ và vế phải dần tới $0$ khi $a \to \infty$, đều theo $n$.
 Bước 2: giới hạn. Cho $Z_{n_k} \Rightarrow W$ theo một dãy con. Cố định $t$ với $0 < \lvert t \rvert < s$, và đặt $p = s / \lvert t \rvert > 1$. Khi đó $\mathbb{E}\big[(e^{tZ_n})^p\big] = M_{Z_n}(\pm s) \le C$, với dấu của $t$. Theo @prop:pexp-bounded-lp-ui, các biến $e^{tZ_n}$ khả tích đều. Theo định lý ánh xạ liên tục (@thm:wconv-mapping), $e^{tZ_{n_k}} \Rightarrow e^{tW}$, và theo @prop:wconv-ui-means,
 $$ M_W(t) = \lim_k \mathbb{E} e^{tZ_{n_k}} = \lim_k M_{Z_{n_k}}(t) = M_Z(t) . $$
 Vậy $M_W = M_Z$ trên $(-s, s)$, và theo @prop:chf-mgf-uniqueness, $W$ có phân phối của $Z$. Mọi dãy con hội tụ yếu đều có cùng giới hạn, nên @prop:wconv-tight-real cho $Z_n \Rightarrow Z$.
+:::
+
+::: lean prop:chf-mgf-continuity
 :::
 
 Vậy các chứng minh định lý giới hạn trung tâm bằng hàm sinh mômen trong P1 đã đầy đủ. Chúng cần $M$ hữu hạn gần $0$. Hàm đặc trưng không cần điều kiện nào như vậy, và mục tiếp theo chứng minh định lý giới hạn trung tâm chỉ với phương sai hữu hạn.

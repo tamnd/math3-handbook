@@ -44,7 +44,7 @@ So $a = 2$, $b = \sqrt{3}$ and $c = \sqrt{4 - 3} = 1$. The centre is $(1, 0)$, t
 :::
 
 ::: pitfall pit:fdx-ratio (A ratio, not a difference)
-The eccentricity compares the two distances by division: $PF = e \cdot d(P, \ell)$, so $e = \frac{PF}{d(P, \ell)}$ for every point of the curve. A curve with $PF - d(P, \ell)$ fixed is another curve, and only for the value 0 is it a conic.
+The eccentricity compares the two distances by division: $PF = e \cdot d(P, \ell)$, so $e = \frac{PF}{d(P, \ell)}$ for every point of the curve. If the difference $PF - d(P, \ell)$ is fixed and not 0, the ratio changes from point to point, and the curve has no such $e$ for this $F$ and this $\ell$. For example, $F = (0, 0)$, the directrix $x = -1$ and the difference $\frac{1}{2}$ give the curve $y^2 = 3x + \frac{9}{4}$. It is a parabola with the focus $F$, but its directrix is the line $x = -\frac{3}{2}$.
 :::
 
 ## The eccentricity decides the shape

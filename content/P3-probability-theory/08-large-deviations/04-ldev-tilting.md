@@ -22,6 +22,9 @@ $$ \mu_\theta(dy) = e^{\theta y - \Lambda(\theta)} \, \mu(dy) . $$
 The passage from $\mu$ to $\mu_\theta$ is called **exponential tilting**.
 :::
 
+::: lean def:ldev-tilted
+:::
+
 The density $e^{\theta y - \Lambda(\theta)}$ is positive and has the integral $\mathbb{E}[e^{\theta X}] e^{-\Lambda(\theta)} = 1$, so $\mu_\theta$ is a probability. It is the law of $X$ under the change of probability with the density $Z_\theta = e^{\theta X}/M(\theta)$ of @eq:pexp-tilt, by part 3 of @prop:pexp-change-law. For $\theta > 0$ it moves mass to the right, and for $\theta < 0$ to the left.
 
 ::: proposition prop:ldev-tilted-mean (The tilted law and its mean)
@@ -40,6 +43,9 @@ $$ \mathbb{P}_\theta(X_1 \in B_1, \ldots, X_n \in B_n) = \prod_{i=1}^n \mathbb{E
 The products of Borel sets determine the joint law, so the joint law under $\mathbb{P}_\theta$ is the product of $n$ copies of $\mu_\theta$.
 3. The density is positive, so by part 2 of @prop:pexp-change-law, $\mathbb{P}$ has the density $e^{-\theta S_n + n\Lambda(\theta)}$ with respect to $\mathbb{P}_\theta$.
 4. $\mu_\theta$ and $\mu$ have the same null sets, since the density is positive. So $\mu_\theta$ is a point mass only if $\mu$ is one, and otherwise its variance $\Lambda''(\theta)$ is positive.
+:::
+
+::: lean prop:ldev-tilted-mean
 :::
 
 So the tilt with $\Lambda'(\theta) = x$ makes $x$ the mean, and the sample mean concentrates at $x$ under $\mathbb{P}_\theta$ by the law of large numbers. By part 4, there is at most one such $\theta$. The tilted laws of the four laws of @prop:ldev-rate-table are again in the same families:
@@ -63,7 +69,7 @@ Exponential tilting. (a) The fair die (outlined bars) and its tilted law with th
 
 Formula @eq:ldev-coin-tilt gives a way to simulate a rare event. Toss the biased coin $n$ times, and record $W \mathbf{1}\{S_n \ge 0.6n\}$. The mean of these records over many runs estimates $\mathbb{P}(S_n \ge 0.6n)$ under the fair coin, since the expectation of each record is that probability. The plain method tosses the fair coin and counts the runs with $S_n \ge 0.6n$.
 
-::: algorithm alg:ldev-tilted (A rare tail by the tilted law)
+::: algorithm alg:ldev-tilted (A rare tail by the tilted law) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/largedev/largedev.go region=tilted
 // TiltedCoinTail estimates P(S_n >= x n) for a coin with success probability
 // p < x by importance sampling. It tosses a coin with success probability x,

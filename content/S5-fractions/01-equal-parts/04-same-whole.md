@@ -35,7 +35,7 @@ Four squares of the same size, each with one half shaded. (a) The left half. (b)
 So the four shaded parts have different shapes, but each is a half of the same square. They all have the same size. A half is about how much, not about the shape.
 
 ::: example ex:parts-triangle-rectangle (A triangle and a rectangle)
-Ben says, "The triangle in (c) is not a half, because it is not a rectangle like the half in (a)." Lan cuts the triangle into two smaller triangles and moves them. They cover the rectangle of (a) exactly. So the triangle and the rectangle have the same size. Both are halves of the square.
+Ben says, "The triangle in (c) is not a half, because it is not a rectangle like the half in (a)." Lan cuts the triangle straight up from the middle of its bottom side. She gets a small triangle and a piece with four sides. She turns the small triangle and puts its long side on the slanted side of the other piece. Together the two pieces cover the rectangle of (a) exactly. So the triangle and the rectangle have the same size. Both are halves of the square.
 :::
 
 ::: check chk:same-whole

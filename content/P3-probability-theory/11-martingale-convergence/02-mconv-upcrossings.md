@@ -12,9 +12,12 @@ $$ \sigma_j = \min\{k > \tau_{j-1} : x_k \le a\} , \qquad \tau_j = \min\{k > \si
 with $\min \emptyset = \infty$. Each pair $\sigma_j < \tau_j < \infty$ is an **upcrossing** of $[a, b]$. The number of upcrossings by time $n$ is $U_n[a, b] = \max\{j : \tau_j \le n\}$, with $\max \emptyset = 0$.
 :::
 
+::: lean def:mconv-upcrossing
+:::
+
 The sequence $0, 1, 2, 1, 0, 2$ makes two upcrossings of $[\frac12, 2]$, and $3, 0, 1, 0, 1$ makes none. For an adapted process $(X_n)$, each $\sigma_j$ and $\tau_j$ is a stopping time, since the first time after a stopping time at which $X$ enters a Borel set is a stopping time. The function `Upcrossings` of `examples/P3/mconv` counts them.
 
-::: algorithm alg:mconv-upcrossings (Counting upcrossings)
+::: algorithm alg:mconv-upcrossings (Counting upcrossings) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/mconv/mconv.go region=upcrossings
 // Upcrossings counts the completed upcrossings of [a, b] by the path x. An
 // upcrossing starts at a time when the path is at most a, and it ends at the
@@ -61,6 +64,9 @@ Let $Y_n = (X_n - a)^+$. The function $x \mapsto (x - a)^+$ is convex and nondec
 
 The process $1 - H$ is predictable with values in $\{0, 1\}$, so $((1 - H) \cdot Y)_n$ is a submartingale that starts at $0$ (@thm:mart-transform), and its mean is $\ge 0$. Since $(H \cdot Y)_n + ((1 - H) \cdot Y)_n = Y_n - Y_0$,
 $$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . $$
+:::
+
+::: lean thm:mconv-upcrossing
 :::
 
 This is the **upcrossing inequality**. The bound depends on the end point $X_n$ only. For the fair walk with $a = 0$ and $b = 2$, the bound at $n = 100$ is $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, from the value $7.9589$ of Chapter 10. The Go function `WalkUpcrossings` runs $200\,000$ walks with seed $4$ and finds the mean $1.9875$. Here the bound is an equality. The walk moves in steps of $1$, so it never overshoots $a$ or $b$, and at an even time an open trade ends at a point $\le 0$. For $[-2, 2]$ the mean is $0.7445$ against the bound $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$. @fig:mconv-strategy shows both sides of the proof on $10\,000$ walks: the gains of the strategy average $0$, and the mean count of upcrossings stays under the bound at each $n$.

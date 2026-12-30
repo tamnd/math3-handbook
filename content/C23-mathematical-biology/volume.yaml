@@ -1,0 +1,9 @@
+code: C23
+title: Mathematical Biology
+slug: mathematical-biology
+level: graduate
+budget: 450
+prerequisites: [N9, N10, P4]
+lean_lib: C23
+chapters:
+  - 01-single-population

@@ -38,7 +38,7 @@ Count the millimetres: the eraser ends at 57 mm and starts at 20 mm, so it is $5
 :::
 
 ::: pitfall pit:metric-ruler-edge (Start at the 0 mark)
-On many rulers the 0 mark is not at the end of the ruler. Kim puts the end of a ruler at the end of a glue stick and reads 5.3 cm at the other end of the glue stick. But the 0 mark is 3 mm in from the end of her ruler. So she must start at the 0 mark, or read both ends and subtract. The glue stick is 5 cm long.
+On many rulers the 0 mark is not at the end of the ruler. Kim puts the end of a ruler at the end of a glue stick and reads 5.3 cm at the other end of the glue stick. But the 0 mark is 3 mm in from the end of her ruler. So the glue stick is 3 mm longer than the number that she reads: it is $5.3 + 0.3 = 5.6$ cm long. To read the right length, she must start at the 0 mark, or read both ends and subtract.
 :::
 
 ## Which unit to choose

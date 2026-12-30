@@ -1,7 +1,7 @@
 ---
 title: Số phức là điểm
 source: content/S23-vectors-and-complex-numbers/07-complex-plane/01-numbers-as-points.md
-source_hash: "1f20cd0b"
+source_hash: "37839b9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Ta gọi **mặt phẳng phức** là một mặt phẳng có hệ tọa độ, 
 ::: lean def:plane-complex-plane
 :::
 
-Các điểm của trục thực là các số $a + 0i = a$, nên trục thực chính là trục số của các tập trước. Các điểm của trục ảo là các số thuần ảo $0 + bi = bi$. Số $0$ là gốc tọa độ, $1$ là điểm $(1, 0)$ và $i$ là điểm $(0, 1)$ (@fig:plane-points). Mỗi số phức là một điểm, và mỗi điểm là một số phức. Vì vậy ta thường nói “điểm $z$” để chỉ điểm biểu diễn số phức $z$.
+Các điểm của trục thực là các số $a + 0i = a$, nên trục thực chính là trục số của các tập trước. Các điểm của trục ảo là các số $0 + bi = bi$: số $0$ và các số thuần ảo. Số $0$ là gốc tọa độ, $1$ là điểm $(1, 0)$ và $i$ là điểm $(0, 1)$ (@fig:plane-points). Mỗi số phức là một điểm, và mỗi điểm là một số phức. Vì vậy ta thường nói “điểm $z$” để chỉ điểm biểu diễn số phức $z$.
 
 ::: figure fig:plane-points {fig=s23-plane-points width=0.62}
 Mặt phẳng phức. Số $3 + 2i$ là điểm $(3, 2)$: đi 3 đơn vị dọc theo trục thực rồi đi lên 2 đơn vị. Số thực $-1$ nằm trên trục thực, còn số thuần ảo $3i$ nằm trên trục ảo.

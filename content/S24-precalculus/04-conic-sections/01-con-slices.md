@@ -18,7 +18,7 @@ Three cases stand out at once. If $\theta < 90^\circ - \alpha$, the plane is fla
 
 ## The equation of a cut
 
-Let the plane pass through the point $D$ of the axis at the height $d > 0$ above $V$. In the plane, take $D$ as the origin. Let the $u$-axis run up the slope of the plane, and let the $v$-axis run across it, level and at right angles to the $u$-axis. A point $P$ of the plane with the coordinates $(u, v)$ then lies at the height
+Let the plane pass through the point $D$ of the axis at the height $d > 0$ above $V$, with the tilt $\theta < 90^\circ$. An upright plane through $D$ contains the whole axis, so it passes through $V$, and @prop:con-degenerate below describes its cut. In the plane, take $D$ as the origin. Let the $u$-axis run up the slope of the plane, and let the $v$-axis run across it, level and at right angles to the $u$-axis. A point $P$ of the plane with the coordinates $(u, v)$ then lies at the height
 $$ z = d + u \sin\theta $$
 above $V$. Its distance from the axis of the cone is the length of a right triangle's hypotenuse, with the legs $u \cos\theta$ along the side view and $v$ across it. So the square of this distance is $u^2 \cos^2\theta + v^2$.
 

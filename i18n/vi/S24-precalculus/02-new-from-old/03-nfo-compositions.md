@@ -1,7 +1,7 @@
 ---
 title: "Hàm hợp"
 source: content/S24-precalculus/02-new-from-old/03-nfo-compositions.md
-source_hash: "99fedb35"
+source_hash: "84e2542d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,11 +21,11 @@ Chuỗi này giải thích hình dạng của cái chuông. Cỗ máy thứ nh�
 Bước cuối của lập luận này là một quy tắc tổng quát.
 
 ::: proposition prop:nfo-monotone (Hợp của các hàm số đồng biến)
-Cho $g$ đồng biến trên một khoảng $I$, và cho $f$ đồng biến trên một khoảng chứa mọi giá trị $g(x)$ với $x$ thuộc $I$. Khi đó $f \circ g$ đồng biến trên $I$. Nếu thay vào đó một trong hai hàm $f$ và $g$ đồng biến còn hàm kia nghịch biến thì $f \circ g$ nghịch biến trên $I$.
+Cho $g$ đồng biến trên một khoảng $I$, và cho $f$ đồng biến trên một khoảng chứa mọi giá trị $g(x)$ với $x$ thuộc $I$. Khi đó $f \circ g$ đồng biến trên $I$. Nếu thay vào đó một trong hai hàm $f$ và $g$ đồng biến còn hàm kia nghịch biến thì $f \circ g$ nghịch biến trên $I$. Nếu cả $f$ và $g$ đều nghịch biến thì $f \circ g$ đồng biến trên $I$.
 :::
 
 ::: proof
-Cho $x_1 < x_2$ thuộc $I$. Nếu $g$ đồng biến thì $g(x_1) < g(x_2)$, và nếu $f$ cũng đồng biến thì $f(g(x_1)) < f(g(x_2))$. Nếu $g$ đồng biến còn $f$ nghịch biến thì bất đẳng thức thứ hai đổi chiều, và $f(g(x_1)) > f(g(x_2))$. Trường hợp $g$ nghịch biến còn $f$ đồng biến cũng vậy, chỉ là bất đẳng thức thứ nhất đổi chiều.
+Cho $x_1 < x_2$ thuộc $I$. Nếu $g$ đồng biến thì $g(x_1) < g(x_2)$, và nếu $f$ cũng đồng biến thì $f(g(x_1)) < f(g(x_2))$. Nếu $g$ đồng biến còn $f$ nghịch biến thì bất đẳng thức thứ hai đổi chiều, và $f(g(x_1)) > f(g(x_2))$. Trường hợp $g$ nghịch biến còn $f$ đồng biến cũng vậy, chỉ là bất đẳng thức thứ nhất đổi chiều. Nếu cả hai đều nghịch biến thì $g(x_1) > g(x_2)$, và $f$ làm bất đẳng thức này đổi chiều, nên $f(g(x_1)) < f(g(x_2))$.
 :::
 
 Với $e^{-x^2}$: trên $x \le 0$, hàm bên trong $-x^2$ đồng biến, và $e^u$ đồng biến, nên cái chuông đi lên. Trên $x \ge 0$, hàm bên trong nghịch biến, nên cái chuông đi xuống. Quy tắc này lại vận hành giống quy tắc dấu: đồng biến là $+$ và nghịch biến là $-$.

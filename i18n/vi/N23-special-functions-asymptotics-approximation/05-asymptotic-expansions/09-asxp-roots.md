@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm của phương trình"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/09-asxp-roots.md
-source_hash: "75f2f41c"
+source_hash: "a1e5979c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Các nghiệm của $x \tan x = 1$ nằm ở đâu? Ta viết phương trình th
 
 Phương pháp là phép lặp. Ta đưa phương trình về dạng $y = g(y)$ với một hàm $g$ chỉ thay đổi ít khi $y$ thay đổi. Sau đó ta bắt đầu với một giá trị thô của $y$ và thay giá trị này vào $g$. Mỗi bước làm sai số nhỏ đi theo một thừa số có cỡ $|g'|$. Trong một bài toán tiệm cận, thừa số này tiến tới 0, nên mỗi bước cũng cho một số hạng mới của khai triển.
 
-::: proposition prop:asxp-tangent-roots (Các nghiệm của x tan x = 1) {lean="none: Mathlib không có khai triển của nghiệm phương trình"}
+::: proposition prop:asxp-tangent-roots (Các nghiệm của x tan x = 1)
 Với $k \ge 1$, gọi $x_k$ là nghiệm của $x \tan x = 1$ trong $(k\pi, k\pi + \frac\pi2)$. Khi đó
 $$ x_k = k\pi + \frac{1}{k\pi} - \frac{4}{3 (k\pi)^3} + O(k^{-5}) \qquad (k \to \infty) . $$ {#eq:asxp-tangent-roots}
 :::
@@ -29,6 +29,9 @@ Mọi $O$ dưới đây đều ứng với $p \to \infty$. Vì $\arctan u < u$ v
 Ta lại thay kết quả này vào vế phải. Bây giờ
 $$ u = \frac1p \cdot \frac{1}{1 + y/p} = \frac1p - \frac{y}{p^2} + O(p^{-5}) = \frac1p - \frac{1}{p^3} + O(p^{-5}) , $$
 và $\arctan u = u - \frac{u^3}{3} + O(u^5)$ cho $y = \frac1p - \frac{1}{p^3} - \frac{1}{3p^3} + O(p^{-5})$.
+:::
+
+::: lean prop:asxp-tangent-roots
 :::
 
 | $k$ | $k\pi + \frac{1}{k\pi}$ | Với ba số hạng | $x_k$ |
@@ -69,7 +72,7 @@ func Lambert(y float64) (w float64, steps int) {
 
 Với $y > 0$, gọi $W(y) > 0$ là nghiệm của $W e^W = y$. Vế trái tăng từ 0 đến vô cùng, nên có đúng một nghiệm. Hàm $W$ được gọi là hàm $W$ của Lambert [@corless1996]. Hàm này xuất hiện mỗi khi một ẩn đứng cả trong số mũ lẫn ngoài số mũ. Với $y$ lớn, $W(y)$ lớn đến mức nào? Lôgarit của phương trình là $W + \ln W = \ln y$. Số $\ln W$ nhỏ hơn $W$ rất nhiều. Vì vậy ta lặp $W = \ln y - \ln W$.
 
-::: proposition prop:asxp-lambert (Hàm Lambert với đối số lớn) {lean="none: Mathlib không có khai triển của hàm này"}
+::: proposition prop:asxp-lambert (Hàm Lambert với đối số lớn)
 Gọi $W(y)$ là nghiệm của $W e^W = y$ với $y > e$. Khi $y \to \infty$
 $$ W(y) = \ln y - \ln \ln y + \frac{\ln \ln y}{\ln y} + O \Big( \Big( \frac{\ln \ln y}{\ln y} \Big)^2 \Big) . $$ {#eq:asxp-lambert}
 :::
@@ -82,6 +85,9 @@ $$ W(y) = \ln y - \ln \ln y + \frac{\ln \ln y}{\ln y} + O \Big( \Big( \frac{\ln 
 *Bước thứ hai.* Ta thay kết quả này vào vế phải:
 $$ \ln W = \ell + \ln \Big( 1 - \frac{\ell}{L} + O \Big( \frac{\ell}{L^2} \Big) \Big) = \ell - \frac\ell L + O \Big( \frac{\ell}{L^2} \Big) + O \Big( \frac{\ell^2}{L^2} \Big) . $$
 Với $y \ge e^e$, ta có $\ell \ge 1$, nên cả hai sai số đều là $O(\ell^2 / L^2)$. Bây giờ $W = L - \ln W$ chính là @eq:asxp-lambert.
+:::
+
+::: lean prop:asxp-lambert
 :::
 
 ::: example ex:asxp-lambert (Ba giá trị của W)

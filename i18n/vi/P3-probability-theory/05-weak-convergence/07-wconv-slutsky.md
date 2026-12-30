@@ -1,7 +1,7 @@
 ---
 title: Bổ đề Slutsky và khoảng cách giữa các phân phối
 source: content/P3-probability-theory/05-weak-convergence/07-wconv-slutsky.md
-source_hash: "ec10db6c"
+source_hash: "e9f225a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,6 +41,9 @@ với mỗi $\varepsilon > 0$. Số hạng cuối tiến tới $0$. Hàm $x \map
 Ba giới hạn @eq:wconv-slutsky suy ra từ @thm:wconv-mapping, như trong @ex:wconv-quotient. Với thương, đường thẳng $\{y = 0\}$ có khối lượng $0$ dưới phân phối của $(X, c)$ khi $c \ne 0$.
 :::
 
+::: lean thm:wconv-slutsky
+:::
+
 Bổ đề cần một giới hạn là hằng số. Nếu $Y_n \Rightarrow Y$ với một biến ngẫu nhiên $Y$, cặp đó không nhất thiết hội tụ, như @pit:wconv-marginals cho thấy.
 
 ::: example ex:wconv-t-general (Thống kê t cho mọi phân phối có phương sai)
@@ -60,6 +63,9 @@ Khoảng cách Kolmogorov $\sup_x |F_n(x) - F(x)|$ giữa hai hàm phân phối 
 $$ L(F, G) = \inf \big\{ \varepsilon > 0 : F(x - \varepsilon) - \varepsilon \le G(x) \le F(x + \varepsilon) + \varepsilon \text{ với mọi } x \in \mathbb{R} \big\} . $$ {#eq:wconv-levy}
 :::
 
+::: lean def:wconv-levy-distance
+:::
+
 Điều kiện này nói rằng đồ thị của $G$, với các bước nhảy được lấp bằng các đoạn thẳng đứng, nằm trong một dải quanh đồ thị của $F$. Dải này rộng $\varepsilon$ theo hướng $x$ và cao $\varepsilon$ theo hướng $y$. Vậy $L(F, G)$ là cạnh của hình vuông lớn nhất nằm vừa giữa hai đồ thị dọc theo một đường chéo có hệ số góc $-1$, như trong @fig:wconv-levy-distance. Điều kiện chỉ yếu đi khi $\varepsilon$ tăng, và nó đúng với $\varepsilon = 1$, nên $0 \le L(F, G) \le 1$. Nó đối xứng theo $F$ và $G$: bất đẳng thức bên phải với mọi $x$ chính là bất đẳng thức bên trái khi đổi chỗ $F$ và $G$, tại điểm $x + \varepsilon$.
 
 Với $\delta_0$ và $\delta_a$, $0 < a \le 1$, khoảng cách Lévy bằng $a$, nên $L(F_n, F) = 1/n$ ở trên.
@@ -70,7 +76,7 @@ Khoảng cách Lévy như một hình vuông giữa hai đồ thị. (a) Hàm ph
 
 Hai khoảng cách này dễ tính khi $G$ là một phân phối lưới và $F$ liên tục. Giữa hai nguyên tử, $G$ là hằng số, nên chỉ cần kiểm tra tại mỗi nguyên tử và tại các điểm ngay bên trái nó.
 
-::: algorithm alg:wconv-kolmogorov-distance (Khoảng cách Kolmogorov của một phân phối lưới)
+::: algorithm alg:wconv-kolmogorov-distance (Khoảng cách Kolmogorov của một phân phối lưới) {lean="none: được các phép thử Go kiểm tra"}
 Đi qua các nguyên tử theo thứ tự. Tại mỗi nguyên tử, so sánh $F$ với $G$ ngay bên trái bước nhảy và tại bước nhảy.
 
 ```go file=examples/P3/weakconv/weakconv.go region=kolmogorov
@@ -85,7 +91,7 @@ return d
 ```
 :::
 
-::: algorithm alg:wconv-levy-distance (Khoảng cách Lévy bằng phương pháp chia đôi)
+::: algorithm alg:wconv-levy-distance (Khoảng cách Lévy bằng phương pháp chia đôi) {lean="none: được các phép thử Go kiểm tra"}
 Điều kiện của @eq:wconv-levy không đúng tại $\varepsilon = 0$ với hai phân phối khác nhau và đúng tại $\varepsilon = 1$, và nó chỉ yếu đi khi $\varepsilon$ tăng. Vậy phương pháp chia đôi theo $\varepsilon$ tìm được $L$, và $60$ vòng cho giá trị đó với độ chính xác của số dấu phẩy động. Phép kiểm tra chạy qua các nguyên tử của $G$ và các điểm ngay bên trái chúng.
 
 ```go file=examples/P3/weakconv/weakconv.go region=levy
@@ -124,6 +130,9 @@ Cho $(S, d)$ là một không gian mêtric. Với một tập $A \subseteq S$ v�
 $$ \pi(\mu, \nu) = \inf \big\{ \varepsilon > 0 : \mu(A) \le \nu(A^\varepsilon) + \varepsilon \text{ và } \nu(A) \le \mu(A^\varepsilon) + \varepsilon \text{ với mọi tập Borel } A \big\} . $$ {#eq:wconv-prokhorov-metric}
 :::
 
+::: lean def:wconv-levy-prokhorov
+:::
+
 Trên $\mathbb{R}$, lấy $A$ là các nửa đường thẳng $(-\infty, x]$. Khi đó điều kiện trở thành điều kiện của @eq:wconv-levy, sai khác ở chỗ đầu mút đóng hay mở. Vậy $L(F, G) \le \pi(\mu, \nu)$ với các phân phối $\mu$ và $\nu$ của $F$ và $G$.
 
 ::: proposition prop:wconv-metric (Các mêtric cho hội tụ yếu)
@@ -136,6 +145,9 @@ Trên $\mathbb{R}$, lấy $A$ là các nửa đường thẳng $(-\infty, x]$. K
 Ta chứng minh rằng $L(F_n, F) \to 0$ kéo theo $\mu_n \Rightarrow \mu$. Cho $x$ là một điểm liên tục của $F$ và cho $\varepsilon > 0$. Với mọi $n$ đủ lớn, $L(F_n, F) < \varepsilon$, nên $F(x - \varepsilon) - \varepsilon \le F_n(x) \le F(x + \varepsilon) + \varepsilon$. Do đó
 $$ F(x - \varepsilon) - \varepsilon \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le F(x + \varepsilon) + \varepsilon . $$
 Cho $\varepsilon \to 0$. Vì $F$ liên tục tại $x$, ta có $F_n(x) \to F(x)$, và $\mu_n \Rightarrow \mu$ theo @prop:wconv-cdf. Chiều đảo và các tiên đề mêtric cho $L$ là @exr:wconv-levy-metric. Với các phần 2 và 3, xem Mục 6 trong lần xuất bản thứ hai của sách của Billingsley [@billingsley1999].
+:::
+
+::: lean prop:wconv-metric
 :::
 
 Mêtric $\pi$ biến hội tụ yếu thành hội tụ trong một không gian mêtric. Khi đó các tập compact của các phân phối là các tập chặt và đóng, theo @thm:wconv-prokhorov, và các công cụ của không gian mêtric áp dụng được. Mathlib định nghĩa mêtric này trên một bản sao của không gian các phân phối, và chứng minh rằng trên một không gian khả li, tôpô của nó là tôpô của hội tụ yếu.

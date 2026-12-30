@@ -27,14 +27,14 @@ Second, let $\Lambda'$ be the lattice of $v_1$ and $v_2$. Every point $w = sv_1 
 @fig:dsun-units shows the lattice.
 
 ::: figure fig:dsun-units {fig=t8-dsun-units width=0.8}
-The logarithmic vectors of the units $\varepsilon_1^a\varepsilon_2^b$ for $\lvert a\rvert, \lvert b\rvert \leq 3$, in the plane $H$ drawn with the first two coordinates. A solution of @eq:dsun-index-eq has one conjugate $\beta_{i_0}$ near $0$ and two of size at least $1.659$. So its vector lies in one of the three shaded sectors. The point $0$ is the solution $(1, 0)$.
+The logarithmic vectors of the units $\varepsilon_1^a\varepsilon_2^b$ for $\lvert a\rvert, \lvert b\rvert \leq 3$, in the plane $H$ drawn with the first two coordinates. A solution of @eq:dsun-index-eq with $t \neq 0$ has one conjugate $\beta_{i_0}$ near $0$ and two of size at least $1.658$. So its vector lies in one of the three shaded sectors. The point $0$ is the solution $(1, 0)$.
 :::
 
 ## The linear form
 
 Let $(s, t)$ be a solution with $t \neq 0$. Put $\beta_i = s - t\theta_i$, so that $\beta_1\beta_2\beta_3 = 1$, and $\beta = s - t\theta = \pm\varepsilon_1^a\varepsilon_2^b$ by @ex:dsun-units. Let $\lvert\beta_{i_0}\rvert$ be the smallest, and $\{i_0, j, k\} = \{1, 2, 3\}$. We follow @prop:dsun-to-logarithms with absolute values and explicit constants.
 
-*Sizes.* The smallest gap between two roots is $g = \lvert\theta_1 - \theta_2\rvert = 2.65856$. As $\lvert\beta_{i_0}\rvert \leq 1$, we get $\lvert\beta_l\rvert \geq g\lvert t\rvert - 1 \geq 1.659$ for $l \neq i_0$. So $\lvert\beta_{i_0}\rvert \leq 1/1.659^2 < 0.364$. Put $L = -\log\lvert\beta_{i_0}\rvert > 0$. The other two logarithms are positive with the sum $L$. So all three are at most $L$ in absolute value.
+*Sizes.* The smallest gap between two roots is $g = \lvert\theta_1 - \theta_2\rvert = 2.65856$. As $\lvert\beta_{i_0}\rvert \leq 1$, we get $\lvert\beta_l\rvert \geq g\lvert t\rvert - 1 \geq 1.658$ for $l \neq i_0$. So $\lvert\beta_{i_0}\rvert \leq 1/1.658^2 < 0.364$. Put $L = -\log\lvert\beta_{i_0}\rvert > 0$. The other two logarithms are positive with the sum $L$. So all three are at most $L$ in absolute value.
 
 *Exponents.* The vector $(\log\lvert\beta_1\rvert, \log\lvert\beta_2\rvert, \log\lvert\beta_3\rvert)$ equals $av_1 + bv_2$. Two coordinates and an inverse matrix give $\lvert a\rvert \leq \mu_aL$ and $\lvert b\rvert \leq \mu_bL$, where $\mu_a = 0.249606$ and $\mu_b = 0.199794$ are the smallest row sums of the absolute values in the three inverse matrices.
 

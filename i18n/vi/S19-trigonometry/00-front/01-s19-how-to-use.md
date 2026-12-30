@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S19-trigonometry/00-front/01-s19-how-to-use.md
-source_hash: "290c0847"
+source_hash: "548ebb80"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Chương nào cũng có cùng các phần.
 4. Các khung có tên “Lỗi hay gặp”. Đó là một lỗi mà nhiều học sinh mắc phải. Khi đã biết nó, bạn có thể đề phòng.
 5. Ghi chú. Phần này kể lịch sử của các ý tưởng, và cho biết các ý tưởng đó đi tiếp tới đâu trong những cuốn sách sau.
 6. Tóm tắt, và một bảng các ký hiệu mới.
-7. Bài tập. Một sao ★ chỉ một bài tập cơ bản, và hai sao ★★ chỉ một bài tập cần suy nghĩ đôi chút. Ba sao ★★★ chỉ một bài toán cần một ý tưởng. Bốn sao ★★★★ chỉ một thử thách, thường lấy từ một kỳ thi hoặc một cuốn sách kinh điển. Lời giải của mọi bài tập nằm ở cuối chương, và các bài ★★★ và ★★★★ có gợi ý trước lời giải.
+7. Bài tập. Một sao ★ chỉ một bài tập cơ bản, và hai sao ★★ chỉ một bài tập cần suy nghĩ đôi chút. Ba sao ★★★ chỉ một bài toán cần một ý tưởng. Bốn sao ★★★★ chỉ một thử thách, thường lấy từ một kỳ thi hoặc một cuốn sách kinh điển. Lời giải nằm ở cuối chương, và các bài ★★★ và ★★★★ có gợi ý trước lời giải. Ở các Chương 5 đến 8, những bài khó hơn này chỉ có gợi ý.
 8. Cùng trao đổi. Đây là những câu hỏi để trao đổi với một người bạn hoặc trong lớp, và một dự án nhỏ.
 
 ## Chứng minh
