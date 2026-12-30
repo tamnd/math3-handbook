@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-oreq-square.py in Vietnamese.
+alt:
+  a18-oreq-square: "Một hình vuông đứng trên một đỉnh. Từ đỉnh bên trái, một cạnh đi lên đỉnh trên cùng, mang nhãn r, và một cạnh đi xuống đỉnh dưới cùng, mang nhãn s. Từ đỉnh trên cùng, một cạnh đi tới đỉnh bên phải, mang nhãn s phẩy, và từ đỉnh dưới cùng, một cạnh mang nhãn r phẩy đi tới đỉnh bên phải. Các cạnh s và s phẩy được vẽ đậm. Ở đỉnh bên phải có dòng chữ s phẩy r bằng r phẩy s."

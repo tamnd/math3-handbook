@@ -1,0 +1,4 @@
+# The labels of figs/A18/a18-prsr-levitzki.py in Vietnamese.
+'$\text{equal: }\ell(b)\text{ is maximal}$': '$\text{bằng nhau: }\ell(b)\text{ tối đại}$'
+alt:
+  a18-prsr-levitzki: "Hàng trên: b và c bằng b r mũ m trừ 1, với một mũi tên từ b tới c mang nhãn c thuộc b R. Hàng dưới: hai ô, ell của b ở bên trái và ell của c ở bên phải, giữa chúng là dấu bao hàm, và dưới dấu đó là chữ bằng nhau, vì ell của b tối đại. Một chấm br nằm trong ô ell của c, vì br nhân c bằng b r mũ m, tức là bằng 0. Một mũi tên nét đứt đưa nó tới một chấm br trong ô ell của b."
