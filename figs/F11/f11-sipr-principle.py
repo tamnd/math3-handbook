@@ -34,9 +34,9 @@ assert np.isclose(A0[0] - X, F0[0] - X, atol=0.06) and LEVEL - YO > 0.8
 wpx = text_size("P(x)", "footnotesize")[0] * CM
 assert X - BOX - 0.05 - wpx > 0 and Y + BOX + 0.05 + wpx < W
 
-ALT = ("Two objects x and y at the bottom, with an arrow f from x to y. Above x a box labeled P(x) with three dots, "
-       "one of them alpha; above y a box labeled P(y) with two dots, one of them beta. Dashed lines join each box to "
-       "its object. An arrow labeled (f, h) goes from alpha to beta.")
+ALT = ("Two objects x and y at the bottom, in a row labeled A at the left, with an arrow f from x to y. "
+       "Above x a box labeled P(x) with three dots, one of them alpha; above y a box labeled P(y) with two dots, "
+       "one of them beta. Dashed lines join each box to its object. An arrow labeled (f, h) goes from alpha to beta.")
 
 
 @figure("f11-sipr-principle", size=(W, H), alt=ALT)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.66pt" height="147.67pt" viewBox="0 0 293.66 147.67">
 <!-- figure f11-sipr-principle from figs/F11/f11-sipr-principle.py, function principle; fig:sipr-principle -->
-<metadata id="m3-figure">{"name": "f11-sipr-principle", "source": "figs/F11/f11-sipr-principle.py", "function": "principle", "labels": ["fig:sipr-principle"], "sha256": "283fc37cd1bc5bdfdbfb60982a6adef52bd7d98e93fe3e0eb968169daeb80f29", "alt": "Two objects x and y at the bottom, with an arrow f from x to y. Above x a box labeled P(x) with three dots, one of them alpha; above y a box labeled P(y) with two dots, one of them beta. Dashed lines join each box to its object. An arrow labeled (f, h) goes from alpha to beta."}</metadata>
+<metadata id="m3-figure">{"name": "f11-sipr-principle", "source": "figs/F11/f11-sipr-principle.py", "function": "principle", "labels": ["fig:sipr-principle"], "sha256": "8a0c9c50318e3670b584cf1ea78e26eb0febc9457d1631da16a2a7bf99b1d276", "alt": "Two objects x and y at the bottom, in a row labeled A at the left, with an arrow f from x to y. Above x a box labeled P(x) with three dots, one of them alpha; above y a box labeled P(y) with two dots, one of them beta. Dashed lines join each box to its object. An arrow labeled (f, h) goes from alpha to beta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
