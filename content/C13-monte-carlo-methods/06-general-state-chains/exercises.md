@@ -43,7 +43,7 @@ Let $\theta \in (0, 1)$ be irrational, $E = [0, 1)$, and $P(x, \cdot) = \delta_{
 :::
 
 ::: exercise exr:gssc-independence-doeblin {level=2}
-Let $\pi$ and $q$ be probability densities on $E \subseteq \mathbb{R}^d$ with $w = \pi/q \le W$ where $q > 0$. The independence sampler moves from $x$ as follows: draw $Y$ from $q$, move to $Y$ with the probability $\min(1, w(Y)/w(x))$, and otherwise stay at $x$. Show that $P(x, B) \ge \pi(B)/W$ for all $x$ and $B$, and give the bound of @thm:gssc-doeblin.
+Let $\pi$ and $q$ be probability densities on $E \subseteq \mathbb{R}^d$ with $q > 0$ on $E$ and $w = \pi/q \le W$. The independence sampler moves from $x$ as follows: draw $Y$ from $q$, move to $Y$ with the probability $\min(1, w(Y)/w(x))$, and otherwise stay at $x$. Show that $P(x, B) \ge \pi(B)/W$ for all $x$ and $B$, and give the bound of @thm:gssc-doeblin.
 :::
 
 ::: exercise exr:gssc-cycle-variance {level=2 compute=true}
@@ -59,7 +59,7 @@ For the AR(1) chain and $V(x) = 1 + x^2$, show that $PV(x) - V(x) \le -3(1 - \rh
 :::
 
 ::: exercise exr:gssc-small-sets-exist {level=4 source=meyntweedie1993}
-This is the key step of the proof of @thm:gssc-small-sets-exist in [@meyntweedie1993, Theorem 5.2.1], on $E = \mathbb{R}$ with the Lebesgue measure $|\cdot|$. Let $P(x, dy) \ge p(x, y) \, dy$ with $p \ge 0$ measurable, let $A$ be a Borel set, and let the set of $(x, y, z) \in A^3$ with $p(x, y) > 0$ and $p(y, z) > 0$ have positive measure. (a) Find $\eta > 0$ such that $G = \{(x, y, z) \in A^3 : p(x, y) \ge \eta, \, p(y, z) \ge \eta\}$ has positive measure. (b) Let $H = \{(x, y) \in A^2 : p(x, y) \ge \eta\}$. Use the density theorem for dyadic squares to find dyadic intervals $I, J, K$ of one length with $|H \cap (I \times J)| \ge \frac34 |I| |J|$ and $|H \cap (J \times K)| \ge \frac34 |J| |K|$. (c) Show that there are sets $I' \subseteq I \cap A$ and $K' \subseteq K$ with $|I'| \ge \frac14 |I|$ and $|K'| \ge \frac14 |K|$, such that $P^2(x, \cdot) \ge \frac13 \eta^2 |J| \, \mathbf{1}_{K'}(z) \, dz$ for all $x \in I'$. So $I'$ is a small set with $m = 2$.
+This is the step of the proof of @thm:gssc-small-sets-exist in [@meyntweedie1993, Theorem 5.2.1] that builds the small set, on $E = \mathbb{R}$ with the Lebesgue measure $|\cdot|$. Let $P(x, dy) \ge p(x, y) \, dy$ with $p \ge 0$ measurable, let $A$ be a Borel set, and let the set of $(x, y, z) \in A^3$ with $p(x, y) > 0$ and $p(y, z) > 0$ have positive measure. (a) Find $\eta > 0$ such that $G = \{(x, y, z) \in A^3 : p(x, y) \ge \eta, \, p(y, z) \ge \eta\}$ has positive measure. (b) Let $H = \{(x, y) \in A^2 : p(x, y) \ge \eta\}$. Use the density theorem for dyadic squares to find dyadic intervals $I, J, K$ of one length with $|H \cap (I \times J)| \ge \frac34 |I| |J|$ and $|H \cap (J \times K)| \ge \frac34 |J| |K|$. (c) Show that there are sets $I' \subseteq I \cap A$ and $K' \subseteq K$ with $|I'| \ge \frac14 |I|$ and $|K'| \ge \frac14 |K|$, such that $P^2(x, \cdot) \ge \frac13 \eta^2 |J| \, \mathbf{1}_{K'}(z) \, dz$ for all $x \in I'$. So $I'$ is a small set with $m = 2$.
 :::
 
 ::: exercise exr:gssc-lean-reversible {level=2 lean=true}
