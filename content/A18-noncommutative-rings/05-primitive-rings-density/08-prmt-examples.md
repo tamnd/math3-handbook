@@ -24,7 +24,7 @@ By the universal property of the [[free-algebra|free algebra]] (A6, @def:talg-fr
 For every field $k$, the module $V$ of @eq:prmt-free-operators is a faithful simple left $k\langle x, y \rangle$-module. So $k\langle x, y \rangle$ is left primitive.
 :::
 
-We have not found these two operators in a source. The proof has two parts. First, words move every vector to $e_1$ and $e_1$ to every $e_m$. Second, on $e_i$ for large $i$ each word acts by a polynomial in $i$, and different words give different polynomials.
+We have not found these two operators in a source. The proof has two parts. First, words move every nonzero vector to a nonzero multiple of $e_1$, and $e_1$ to every $e_m$. Second, on $e_i$ for large $i$ each word acts by a polynomial in $i$, and different words give different polynomials.
 
 ::: proof
 Simple. Let $U \neq 0$ be a submodule and $v = \sum_{i \leq n} a_i e_i \in U$ with $a_n \neq 0$. The word $x^{n-1}$ kills $e_i$ for $i < n$ and sends $e_n$ to $e_1$. So $x^{n-1} v = a_n e_1$, and $e_1 \in U$. Let $t_0 = 1$ and $t_{j+1} = t_j^2 + 1$, so that $y^j e_1 = e_{t_j}$, and $t_0 < t_1 < t_2 < \dots$. For $m \geq 1$ choose $j$ with $t_j \geq m$. Then $x^{t_j - m} y^j e_1 = e_m$. So $U$ contains every $e_m$, and $U = V$.
