@@ -14,7 +14,7 @@ Các khổ thơ 65 và 66 kết hợp hai bộ ba (p. 363). “Số nhân” là
 
 > “Tích của [cặp] đầu, nhân với số nhân, cộng thêm tích của [cặp] cuối, là một căn ‘cuối’. Tổng các tích của phép nhân chéo là một căn ‘đầu’.”
 
-Số cộng mới là tích của hai số cộng. Ta gọi bộ ba mới là **bhavana** của hai bộ ba. Colebrooke dịch từ tiếng Phạn này là “composition” (phép hợp), trong một ghi chú cho *Bijaganita* của Bhaskara mà ông lấy từ nhà chú giải Krishna (p. 171).
+Số cộng mới là tích của hai số cộng. Ta gọi bộ ba mới là **bhavana (phép hợp)** của hai bộ ba. Colebrooke dịch từ tiếng Phạn này là “composition”, trong một ghi chú cho *Bijaganita* của Bhaskara mà ông lấy từ nhà chú giải Krishna (p. 171).
 
 ::: proposition prop:cnin-bhavana (Phép hợp) {lean="none: an identity of polynomials, checked by expanding both sides"}
 Với mọi số $x_1, y_1, x_2, y_2$ và $N$,

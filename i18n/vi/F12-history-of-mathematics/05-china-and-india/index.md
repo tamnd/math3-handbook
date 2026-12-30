@@ -20,7 +20,7 @@ Sau chương này bạn có thể:
 2. chứng minh bất đẳng thức của Liu Hui cho các đa giác nội tiếp, và nói vì sao 355/113 và các cận của Zu Chongzhi là hai kết quả;
 3. giải $ax - by = c$ bằng kuttaka, và giải bài toán của Sunzi bằng định lý phần dư Trung Hoa;
 4. hợp các nghiệm của $x^2 - Ny^2 = k$, và dùng các bổ đề của Brahmagupta và phương pháp vòng để đi tới $k = 1$;
-5. chặn phần dư của chuỗi cho $\pi/4$, và đo tác dụng của các số hạng hiệu chỉnh cuối của Madhava;
+5. chặn phần dư của chuỗi cho $\pi/4$, và đo tác dụng của các số hạng hiệu chỉnh cuối của Madhava (Madhava's end correction);
 6. nói mỗi niên đại của chương dựa trên bằng chứng nào, từ các tờ Bakhshali tới các chuỗi Kerala.
 
 ## Kiến thức cần có

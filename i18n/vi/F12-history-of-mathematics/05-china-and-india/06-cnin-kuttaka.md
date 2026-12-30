@@ -22,7 +22,7 @@ Quy tắc cho $62832/20000 = 3.1416$. Khoảng cách của nó tới $\pi$ là $
 
 ## Quy tắc của các khổ thơ 32 và 33
 
-Clark gọi quy tắc của các khổ thơ 32 và 33 là “phương pháp Ấn Độ nổi tiếng (kuttaka)”. Ông tìm thấy cùng các thuật ngữ ở Brahmagupta, XVIII, 3-5, và để ngỏ câu hỏi quy tắc nào có trước (p. xiv). **Kuttaka** giải $ax - by = c$ trong các số nguyên. Nó chia $b$ cho $a$, rồi chia mỗi số chia cho số dư của nó (*phép chia qua lại*), và từ các thương dựng một cột, gọi là *xích*. Quá trình này “chỉ được trình bày sơ lược” (p. 42), và các khổ thơ kết thúc bằng mục đích của nó (p. 43):
+Clark gọi quy tắc của các khổ thơ 32 và 33 là “phương pháp Ấn Độ nổi tiếng (kuttaka)”. Ông tìm thấy cùng các thuật ngữ ở Brahmagupta, XVIII, 3-5, và để ngỏ câu hỏi quy tắc nào có trước (p. xiv). Quy tắc **kuttaka** giải $ax - by = c$ trong các số nguyên. Nó chia $b$ cho $a$, rồi chia mỗi số chia cho số dư của nó (*phép chia qua lại*), và từ các thương dựng một cột, gọi là *xích*. Quá trình này “chỉ được trình bày sơ lược” (p. 42), và các khổ thơ kết thúc bằng mục đích của nó (p. 43):
 
 > “Kết quả là số sẽ thỏa mãn cả hai số chia và cả hai agra.”
 
