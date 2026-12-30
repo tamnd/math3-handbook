@@ -28,11 +28,11 @@ Cho bàn tay chuyển động sang ngang với gia tốc $a(t)$. Với các góc
 
 Một đứa trẻ giữ được cây chổi vì nó nhìn vào cây chổi. Cho bàn tay dùng góc và tốc độ thay đổi của góc, với $a = \ell ((\lambda^2 + 4) \theta + 4 \theta')$. Khi đó
 $$ \theta'' + 4 \theta' + 4 \theta = 0 , $$
-với nghiệm kép $-2$, và $\theta(t) = \theta_0 (1 + 2 t) e^{-2 t}$ khi $\theta'(0) = 0$. Bây giờ cùng sai số $\delta$ đó giảm như $(1 + 2t) e^{-2t}$, với mọi điểm xuất phát. Đây là phản hồi: điều khiển là một hàm của trạng thái mà ta đo.
+với nghiệm kép $-2$ của đa thức đặc trưng, và $\theta(t) = \theta_0 (1 + 2 t) e^{-2 t}$ khi $\theta'(0) = 0$. Bây giờ cùng sai số $\delta$ đó giảm như $(1 + 2t) e^{-2t}$, với mọi điểm xuất phát. Đây là phản hồi: điều khiển là một hàm của trạng thái mà ta đo.
 
-Tốc độ thay đổi của góc là cần thiết. Chỉ với số hạng $a = \ell (\lambda^2 + 4) \theta$, ta được $\theta'' = -4 \theta$ và $\theta(t) = \theta_0 \cos 2 t$. Cây chổi dao động mãi và không bao giờ dừng lại, và mỗi nhiễu tác động lại cộng thêm vào dao động. Với $a = \ell k \theta$ và $k < \lambda^2$, nghiệm $\sqrt{\lambda^2 - k}$ dương, và cây chổi đổ.
+Tốc độ thay đổi của góc là cần thiết. Chỉ với số hạng $a = \ell (\lambda^2 + 4) \theta$, ta được $\theta'' = -4 \theta$ và $\theta(t) = \theta_0 \cos 2 t$. Cây chổi dao động mãi và không bao giờ dừng lại, và mỗi nhiễu tác động lại cộng thêm vào dao động. Với $a = \ell k \theta$ và $k < \lambda^2$, đa thức đặc trưng có nghiệm dương $\sqrt{\lambda^2 - k}$, và cây chổi đổ.
 
-Chương này hỏi việc nhìn đem lại điều gì, và nhìn bao nhiêu thì đủ. Mục 1.2 làm cho các từ “hệ”, “điều khiển” và “nghiệm” chính xác, và Mục 1.3 chỉ ra điểm cuối của một chuyển động phụ thuộc vào điều khiển thế nào. Mục 1.4 và 1.5 đưa vào các mô hình tuyến tính và các luật điều khiển phản hồi, và Mục 1.6 quyết định khi nào mọi nghiệm nằm trong nửa mặt phẳng trái. Mục 1.7 chỉ ra hai điều mà không bộ điều khiển nào làm được, và Mục 1.8 liệt kê các câu hỏi của cuốn sách.
+Chương này hỏi việc nhìn đem lại điều gì, và nhìn bao nhiêu thì đủ. Mục 1.2 làm cho các từ “hệ”, “điều khiển” và “nghiệm” chính xác, và Mục 1.3 chỉ ra điểm cuối của một chuyển động phụ thuộc vào điều khiển thế nào. Mục 1.4 và 1.5 đưa vào các mô hình tuyến tính và các luật điều khiển phản hồi, và Mục 1.6 quyết định khi nào mọi nghiệm của một đa thức nằm trong nửa mặt phẳng trái. Mục 1.7 chỉ ra hai điều mà không bộ điều khiển nào làm được, và Mục 1.8 liệt kê các câu hỏi của cuốn sách.
 
 ::: check chk:fbck-opening
 1. Tìm $1 / \lambda$ và thời gian từ $0.001$ rad đến $1$ rad cho một cây que dài $\ell = 2$ m.

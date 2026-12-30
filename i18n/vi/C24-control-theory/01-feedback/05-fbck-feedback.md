@@ -34,7 +34,7 @@ Ngược lại, cho $y$ là nghiệm của $y'' + p y' + q y = 0$. Lấy $x^0 = 
 
 Cho $\lambda_1$ và $\lambda_2$ là các nghiệm của $s^2 + p s + q$. Theo @thm:lsys-order-n-basis, mỗi nghiệm của phương trình là một tổng các số hạng $c \, t^k e^{\lambda_j t}$. Nếu $\operatorname{Re} \lambda_1 < 0$ và $\operatorname{Re} \lambda_2 < 0$, thì mỗi số hạng dần tới $0$, và mỗi nghiệm cũng vậy. Nếu một nghiệm của đa thức có phần thực $\alpha \ge 0$, thì ta có thể viết nó là $\lambda = \alpha + i \beta$ với $\beta \ge 0$, vì các nghiệm của một đa thức thực đi thành từng cặp liên hợp. Nghiệm thực $e^{\alpha t} \cos \beta t$ của phương trình không nhỏ hơn $1$ tại các thời điểm $2 \pi k / \beta$, hoặc tại mọi thời điểm khi $\beta = 0$. Vậy nó không dần tới $0$.
 
-Còn phải chỉ ra rằng cả hai nghiệm của đa thức nằm trong $\operatorname{Re} s < 0$ khi và chỉ khi $p > 0$ và $q > 0$. Ta có $\lambda_1 + \lambda_2 = -p$ và $\lambda_1 \lambda_2 = q$. Nếu các nghiệm là thực, thì $q > 0$ nói rằng chúng cùng dấu, và $p > 0$ nói rằng dấu đó là âm. Nếu chúng là $\alpha \pm i \beta$ với $\beta \ne 0$, thì luôn có $q = \alpha^2 + \beta^2 > 0$, và $-p = 2 \alpha$.
+Còn phải chỉ ra rằng cả hai nghiệm của đa thức nằm trong $\operatorname{Re} s < 0$ khi và chỉ khi $p > 0$ và $q > 0$. Ta có $\lambda_1 + \lambda_2 = -p$ và $\lambda_1 \lambda_2 = q$. Nếu hai nghiệm của đa thức là thực, thì $q > 0$ nói rằng chúng cùng dấu, và $p > 0$ nói rằng dấu đó là âm. Nếu chúng là $\alpha \pm i \beta$ với $\beta \ne 0$, thì luôn có $q = \alpha^2 + \beta^2 > 0$, và $-p = 2 \alpha$.
 
 Cuối cùng, cho $x \to 0$. Hàm $x'$ cũng là một tổng các số hạng $c \, t^k e^{\lambda_j t}$, nên $x' \to 0$. Khi đó $q z = d - p x - x' \to d$, và $u = -\kappa x - \kappa_I z \to -\kappa_I d / (b \kappa_I) = -d / b$.
 :::
@@ -43,7 +43,7 @@ Luật điều khiển của phần 2 là **điều khiển tích phân**. Nó t
 
 ## Ví dụ
 
-Trong bể nước, $a = 0$, $b = 1$ và $d = -r$. Cho chỗ rò là $r = 1$ và điểm xuất phát là $x^0 = 0$. Luật điều khiển $u = -2 x$ cho $x(t) = -(1 - e^{-2 t}) / 2$, và mực nước ở lại dưới giá trị đặt $0.5$. Luật điều khiển với $\kappa = \kappa_I = 2$ cho $x'' + 2 x' + 2 x = 0$ với $x(0) = 0$ và $x'(0) = d = -1$. Các nghiệm của đa thức là $-1 \pm i$, nên $x(t) = -e^{-t} \sin t$. Điều khiển dần tới $-d / b = 1$, tức là lượng rò. @fig:fbck-integral vẽ hai sai số.
+Trong bể nước, $a = 0$, $b = 1$ và $d = -r$. Cho chỗ rò là $r = 1$ và điểm xuất phát là $x^0 = 0$. Luật điều khiển $u = -2 x$ cho $x(t) = -(1 - e^{-2 t}) / 2$, và mực nước ở lại thấp hơn giá trị đặt một lượng $0.5$. Luật điều khiển với $\kappa = \kappa_I = 2$ cho $x'' + 2 x' + 2 x = 0$ với $x(0) = 0$ và $x'(0) = d = -1$. Các nghiệm của đa thức đặc trưng là $-1 \pm i$, nên $x(t) = -e^{-t} \sin t$. Điều khiển dần tới $-d / b = 1$, tức là lượng rò. @fig:fbck-integral vẽ hai sai số.
 
 ::: figure fig:fbck-integral {fig=c24-fbck-integral width=0.8}
 Sai số của bể nước $x' = u - 1$ từ $x(0) = 0$. Luật điều khiển tỉ lệ $u = -2 x$ để lại sai số $-0.5$. Luật điều khiển tích phân với $\kappa = \kappa_I = 2$ cho $-e^{-t} \sin t$, dần tới $0$.

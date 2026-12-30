@@ -1,5 +1,5 @@
 ---
-title: Khi nào mọi nghiệm nằm trong nửa mặt phẳng trái?
+title: Khi nào mọi nghiệm của đa thức nằm trong nửa mặt phẳng trái?
 source: content/C24-control-theory/01-feedback/06-fbck-routh.md
 source_hash: "5b312381"
 translator: agent
