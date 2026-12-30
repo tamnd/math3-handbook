@@ -10760,3 +10760,60 @@
     vi: latus rectum (cạnh thẳng)
   home: F12/04-archimedes-and-apollonius/07-arch-apollonius
   prerequisites: [symptom-of-conic, parabola]
+# F11 Homotopy Type Theory, Chapter 11
+# F11 Homotopy Type Theory, Chapter 11
+# F11 Homotopy Type Theory, Chapter 11
+- id: precategory
+  term:
+    en: precategory
+    vi: tiền phạm trù
+  forms:
+    en: [precategories]
+    vi: [tiền phạm trù]
+  home: F11/11-structure-identity-principle/02-sipr-precategories
+  prerequisites: [h-set]
+- id: univalent-category
+  term:
+    en: univalent category
+    vi: phạm trù đơn trị
+  forms:
+    en: [univalent categories]
+    vi: [phạm trù đơn trị]
+  home: F11/11-structure-identity-principle/03-sipr-univalent
+  prerequisites: [precategory, univalence-axiom]
+- id: standard-notion-of-structure
+  term:
+    en: standard notion of structure
+    vi: khái niệm cấu trúc chuẩn
+  forms:
+    en: [standard notions of structure, notion of structure]
+    vi: [khái niệm cấu trúc]
+  home: F11/11-structure-identity-principle/04-sipr-principle
+  prerequisites: [univalent-category, mere-proposition]
+- id: structure-identity-principle
+  term:
+    en: structure identity principle
+    vi: nguyên lý đồng nhất cấu trúc
+  forms:
+    en: [SIP]
+    vi: [nguyên lý SIP]
+  home: F11/11-structure-identity-principle/04-sipr-principle
+  prerequisites: [standard-notion-of-structure, univalent-category]
+- id: magma
+  term:
+    en: magma
+    vi: magma
+  forms:
+    en: [magmas]
+    vi: [các magma]
+  home: F11/11-structure-identity-principle/05-sipr-algebra
+  prerequisites: [h-set]
+- id: rezk-completion
+  term:
+    en: Rezk completion
+    vi: bổ sung đầy đủ Rezk
+  forms:
+    en: [Rezk completions]
+    vi: [phép bổ sung Rezk]
+  home: F11/11-structure-identity-principle/08-sipr-rezk
+  prerequisites: [univalent-category, precategory]

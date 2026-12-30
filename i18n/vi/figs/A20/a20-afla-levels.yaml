@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-afla-levels.py in Vietnamese.
+alt:
+  a20-afla-levels: "Ba khung hình, (a) k = 1, (b) k = 2, (c) k = 3. Mỗi khung cho một tam giác đều với các đỉnh k Lambda_0 ở trên cùng, k Lambda_1 ở dưới bên trái và k Lambda_2 ở dưới bên phải. Các chấm đặc nằm tại các điểm có tọa độ trọng tâm m_i / k: ba đỉnh với k = 1, các đỉnh và các trung điểm của các cạnh với k = 2, và mười điểm với k = 3, gồm các đỉnh, hai điểm trên mỗi cạnh và tâm, tức là Lambda_0 + Lambda_1 + Lambda_2."

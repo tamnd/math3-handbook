@@ -1,0 +1,12 @@
+key: debruijnerdos1948
+type: article
+authors: [Nicolaas Govert de Bruijn, Paul Erdős]
+title: On a combinatorial problem
+journal: Proceedings of the Koninklijke Nederlandse Akademie van Wetenschappen
+volume: 51
+year: 1948
+pages: 1277-1279
+url: https://www.renyi.hu/~p_erdos/1948-01.pdf
+accessed: 2026-12-31
+open: true
+note: Proves that a finite set of n points, not all on one line, has at least n lines when each two points lie on exactly one line, and finds the cases of equality. Also printed in Indagationes Mathematicae 10 (1948), 421-423. A footnote says that G. Szekeres proved the theorem too.

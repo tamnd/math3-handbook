@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/F11-homotopy-type-theory/99-back/02-f11-where-next.md
-source_hash: "a63b840a"
+source_hash: "b596ec70"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Chương 8 đã tìm ra nhóm tự do dưới dạng các vòng của một bó 
 
 ## F6 Lý thuyết phạm trù
 
-Chương 11 đã định nghĩa các phạm trù với một kiểu các vật, và đòi hỏi các vật đẳng cấu phải bằng nhau. Cuốn sách F6 Lý thuyết phạm trù trình bày lý thuyết cổ điển: hàm tử, phép biến đổi tự nhiên, phép liên hợp và bổ đề Yoneda. Cuốn sách này không đòi hỏi bạn phải học F6 trước. Hãy đọc F6 với Chương 11 ở bên cạnh, và tại mỗi định nghĩa hãy hỏi tính đơn trị thay đổi điều gì.
+Chương 11 đã định nghĩa các tiền phạm trù với một kiểu các vật, và nghiên cứu các tiền phạm trù đơn trị, trong đó các vật đẳng cấu thì bằng nhau. Cuốn sách F6 Lý thuyết phạm trù trình bày lý thuyết cổ điển: hàm tử, phép biến đổi tự nhiên, phép liên hợp và bổ đề Yoneda. Cuốn sách này không đòi hỏi bạn phải học F6 trước. Hãy đọc F6 với Chương 11 ở bên cạnh, và tại mỗi định nghĩa hãy hỏi tính đơn trị thay đổi điều gì.
 
 ## Các sách khác
 
