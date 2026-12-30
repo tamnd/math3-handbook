@@ -39,7 +39,7 @@ The integers $0, \dots, 29$ placed by their residues modulo $2$ (columns) and mo
 The five classes of rings of this chapter and Chapter 3 are related as in @fig:prmt-implications. A simple ring is left primitive, and a left primitive ring is prime, by @prop:prmt-basic. A left primitive ring is semiprimitive, since $0$ is a primitive ideal. A prime ring is semiprime by its definition, and a semiprimitive ring is semiprime by @prop:prmt-radical.
 
 ::: figure fig:prmt-implications {fig=a18-prmt-implications width=0.9}
-The implications among five classes of rings, each named by its condition on $R$. The top row is simple, left primitive with a faithful simple module $V$, and prime. The bottom row is semiprimitive and semiprime, with the prime radical $\operatorname{Nil}_*(R)$ of Chapter 3. Each arrow is a theorem of this chapter or of Chapter 3. Next to each arrow is a ring for which the converse fails. The ring $\operatorname{End}_k(V)$ is for a space $V$ of countable dimension.
+The implications among five classes of rings, each named by its condition on $R$. The top row is simple, where $\mathcal{I}(R)$ is the set of ideals of $R$, then left primitive with a faithful simple module $V$, then prime. The bottom row is semiprimitive and semiprime, with the prime radical $\operatorname{Nil}_*(R)$ of Chapter 3. Each arrow is a theorem of this chapter or of Chapter 3. Next to each arrow is a ring for which the converse fails. The ring $\operatorname{End}_k(V)$ is for a space $V$ of countable dimension.
 :::
 
 None of the converses holds.

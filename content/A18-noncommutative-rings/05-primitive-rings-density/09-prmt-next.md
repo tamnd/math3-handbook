@@ -4,7 +4,7 @@ title: Where this leads
 
 Two later chapters of this volume return to the results of this chapter.
 
-Chapter 8 proves Kaplansky's theorem on rings that satisfy a polynomial identity. A left primitive ring with such an identity is a matrix ring over a division ring of finite dimension over its center. The proof applies part 2 of @thm:prmt-structure: if $\dim V_D$ were infinite, then every $M_m(D)$ would be a quotient of a subring of $R$, and large matrix rings satisfy no identity of a fixed degree.
+Chapter 8 proves Kaplansky's theorem on rings that satisfy a polynomial identity. A left primitive ring with such an identity is a matrix ring over a division ring of finite dimension over its center. The proof applies part 3 of @thm:prmt-structure: if $\dim V_D$ were infinite, then every $M_m(D)$ would be a quotient of a subring of $R$, and large matrix rings satisfy no identity of a fixed degree.
 
 Chapter 12 treats Köthe's problem on nil ideals. It returns to algebras over uncountable fields, the setting of @thm:prmt-amitsur-nil, and proves a case of the problem for them.
 

@@ -74,7 +74,7 @@ Let $k$ be a field, $V$ a $k$-space with basis $e_1, e_2, \dots$, $R = \operator
 2. Show that $R/F$ is a simple ring, so that it is left primitive.
 3. Show that $R/F$ is not left Artinian.
 
-This exercise is ours. Its facts are classical, and we did not open a source for them.
+We wrote this exercise ourselves. Its facts are classical, but we did not open a source for them.
 :::
 
 ::: exercise exr:prmt-lean {level=2 lean=true}
