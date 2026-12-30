@@ -1,7 +1,7 @@
 ---
 title: "Phân tầng"
 source: content/C13-monte-carlo-methods/03-variance-reduction/04-vred-stratified.md
-source_hash: "fd1b82bd"
+source_hash: "c3ddc04c"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ $$ \frac{1}{n} \sum_k p_k \sigma_k^2 - \frac{1}{n} \Big( \sum_k p_k \sigma_k \Bi
 
 Vậy phân bổ tỉ lệ loại bỏ phương sai giữa các tầng, còn phân bổ Neyman loại bỏ thêm độ phân tán của các $\sigma_k$. Nếu một số $\sigma_k = 0$, nhưng không phải tất cả, thì mệnh đề với $n_k > 0$ không có giá trị nhỏ nhất, nhưng cận dưới đúng vẫn là $(\sum_k p_k \sigma_k)^2/n$. Trong thực tế, một tầng với $\sigma_k = 0$ nhận một điểm, để ước lượng vẫn không chệch.
 
-## Hai ví dụ
+## Một ví dụ
 
 *Một hàm bậc thang.* Cho $f = \mathbf{1}\{x > 3/4\}$ trên $[0, 1]$, với các tầng $[0, \frac{1}{2})$ và $[\frac{1}{2}, 1]$. Khi đó $\theta = \frac{1}{4}$ và $\sigma^2 = \frac{3}{16}$. Trong tầng thứ nhất $f = 0$, nên $\sigma_1 = 0$. Trong tầng thứ hai, $f$ là hàm chỉ thị của một nửa tầng, nên $\sigma_2^2 = \frac{1}{4}$. Với $n$ điểm, phương sai nhân $n$ bằng $\frac{3}{16}$ cho lấy mẫu thô, bằng $\frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8}$ cho phân bổ tỉ lệ, và bằng $(\frac{1}{2} \cdot \frac{1}{2})^2 = \frac{1}{16}$ cho phân bổ Neyman. Phân bổ Neyman đặt tất cả các điểm vào tầng thứ hai. Với $n = 100$ chia thành 1 và 99, @eq:vred-stratified-variance cho $\frac{1}{4} \cdot \frac{1}{4}/99 = 0.000631$. Chương trình chạy $10^5$ giá trị ước lượng với hạt giống $(7, 1)$, và phương sai mẫu của chúng là $0.0006315 \pm 0.0000028$.
 

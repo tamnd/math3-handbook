@@ -58,7 +58,7 @@ $$ \frac{1}{n} \sum_k p_k \sigma_k^2 - \frac{1}{n} \Big( \sum_k p_k \sigma_k \Bi
 
 So proportional allocation removes the variance between the strata, and Neyman allocation also removes the spread of the $\sigma_k$. If some, but not all, $\sigma_k = 0$, the proposition with $n_k > 0$ has no minimum, but the infimum is still $(\sum_k p_k \sigma_k)^2/n$. In practice a stratum with $\sigma_k = 0$ gets one point, so that the estimator stays unbiased.
 
-## Two examples
+## An example
 
 *A step.* Let $f = \mathbf{1}\{x > 3/4\}$ on $[0, 1]$, with the strata $[0, \frac{1}{2})$ and $[\frac{1}{2}, 1]$. Then $\theta = \frac{1}{4}$ and $\sigma^2 = \frac{3}{16}$. In the first stratum $f = 0$, so $\sigma_1 = 0$. In the second, $f$ is the indicator of half of the stratum, so $\sigma_2^2 = \frac{1}{4}$. With $n$ points, the variance times $n$ is $\frac{3}{16}$ for crude sampling, $\frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8}$ for proportional allocation, and $(\frac{1}{2} \cdot \frac{1}{2})^2 = \frac{1}{16}$ for Neyman allocation. Neyman allocation puts all the points in the second stratum. With $n = 100$ split as 1 and 99, @eq:vred-stratified-variance gives $\frac{1}{4} \cdot \frac{1}{4}/99 = 0.000631$. The program ran $10^5$ estimates with the seed $(7, 1)$, and their sample variance was $0.0006315 \pm 0.0000028$.
 

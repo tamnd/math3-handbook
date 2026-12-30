@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.45pt" height="197.67pt" viewBox="0 0 366.45 197.67">
-<!-- figure c13-vred-compare from figs/C13/c13-vred-compare.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "c13-vred-compare", "source": "figs/C13/c13-vred-compare.py", "function": "draw", "labels": [], "sha256": "d0301d28a09643413446c88005870dd65cb0712a142901d39b32ae05a77382ee", "alt": "A plot of the work-normalized variance on a log scale from 0.001 to 2 against the dimension d from 1 to 10. Four curves rise with d: crude Monte Carlo on top, then antithetic pairs, then the control, and the Latin hypercube points lowest or close to the control. The gaps between the curves shrink as d grows."}</metadata>
+<!-- figure c13-vred-compare from figs/C13/c13-vred-compare.py, function draw; fig:vred-compare -->
+<metadata id="m3-figure">{"name": "c13-vred-compare", "source": "figs/C13/c13-vred-compare.py", "function": "draw", "labels": ["fig:vred-compare"], "sha256": "d0301d28a09643413446c88005870dd65cb0712a142901d39b32ae05a77382ee", "alt": "A plot of the work-normalized variance on a log scale from 0.001 to 2 against the dimension d from 1 to 10. Four curves rise with d: crude Monte Carlo on top, then antithetic pairs, then the control, and the Latin hypercube points lowest or close to the control. The gaps between the curves shrink as d grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

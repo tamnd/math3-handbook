@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.13pt" height="176.09pt" viewBox="0 0 372.13 176.09">
-<!-- figure c13-vred-opening from figs/C13/c13-vred-opening.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "c13-vred-opening", "source": "figs/C13/c13-vred-opening.py", "function": "draw", "labels": [], "sha256": "2e0b026be0740054842eb77a593d84081ecb97ef8b75b9e5652c2c8a29fd9fc8", "alt": "Four rows of dots on a common horizontal axis from 1.1 to 2.5, with a dashed vertical line at e - 1. The top row, crude Monte Carlo, is spread over most of the axis. The rows for antithetic pairs, the control x and four strata are narrow clusters around the dashed line; the control row is the narrowest."}</metadata>
+<!-- figure c13-vred-opening from figs/C13/c13-vred-opening.py, function draw; fig:vred-opening -->
+<metadata id="m3-figure">{"name": "c13-vred-opening", "source": "figs/C13/c13-vred-opening.py", "function": "draw", "labels": ["fig:vred-opening"], "sha256": "2e0b026be0740054842eb77a593d84081ecb97ef8b75b9e5652c2c8a29fd9fc8", "alt": "Four rows of dots on a common horizontal axis from 1.1 to 2.5, with a dashed vertical line at e - 1. The top row, crude Monte Carlo, is spread over most of the axis. The rows for antithetic pairs, the control x and four strata are narrow clusters around the dashed line; the control row is the narrowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
