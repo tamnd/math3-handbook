@@ -40,7 +40,7 @@ $$ \int_a^{a + L} |f| \, ds \ge \frac{LC}{2Q} - \frac{LC}{4Q} = \frac{LC}{4Q} . 
 The intervals $[a_0 + kL, a_0 + (k+1)L]$ with $k = 0, 1, 2, \dots$ then give $\int_0^\infty |f| = \infty$, a contradiction.
 :::
 
-By @thm:jor-existence, $e^{-As} = P e^{-Js} P^{-1}$ with a Jordan matrix $J$, and the entries of $e^{-Js}$ are $s^k e^{-\lambda s} / k!$ for the eigenvalues $\lambda$ of $A$. So each entry of $w^{\mathsf T} e^{-As} B$ has the form of the lemma with $\mu = -\lambda$. Jordan blocks of any size and pairs of complex eigenvalues are allowed.
+By @thm:jor-existence, $e^{-As} = P e^{-Js} P^{-1}$ with a Jordan matrix $J$, and each entry of $e^{-Js}$ is $0$ or $(-s)^k e^{-\lambda s} / k!$ for an eigenvalue $\lambda$ of $A$ and some $k \ge 0$. So each entry of $w^{\mathsf T} e^{-As} B$ has the form of the lemma with $\mu = -\lambda$. Jordan blocks of any size and pairs of complex eigenvalues are allowed.
 
 ## The theorem
 
