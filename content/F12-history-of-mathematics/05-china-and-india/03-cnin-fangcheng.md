@@ -2,7 +2,7 @@
 title: The fangcheng rule
 ---
 
-The eighth chapter of the Nine Chapters is called *fangcheng*, and its rule is the **fangcheng rule**: elimination on the columns of a counting board. You met the first moves in @sec:cnin-opening. This section gives the rest of the rule in Mikami's translation and proves that it works. Then it follows the rule into a problem where a number must be taken from nothing.
+The eighth chapter of the Nine Chapters is called *fangcheng*, and its rule is the **fangcheng rule**: elimination on the columns of a counting board. You met the first moves in @sec:cnin-opening.
 
 ## The rule in the text
 
@@ -10,7 +10,7 @@ Mikami translates the rule in short commands, each with his explanation [@mikami
 
 The text then finds the answer without fractions. In the last column, the 36 that is left at the top is the *fa*, the divisor. The 99 is the *shih*, the dividend for the third class (p. 19). For the second class, multiply the measure 24 of the middle column by the divisor and take away the dividend of the third class: $36 \cdot 24 - 99 = 765$. Divide by the 5 bundles of the second class, and the dividend is 153. For the first class, $36 \cdot 39 - 2 \cdot 153 - 99 = 999$, and $999/3 = 333$. Last, divide the three dividends by the divisor:
 $$ \frac{333}{36} = 9\tfrac14, \qquad \frac{153}{36} = 4\tfrac14, \qquad \frac{99}{36} = 2\tfrac34. $$
-In this problem every division before the last step is exact. That is a property of these numbers, and not of the method.
+The divisions before the last step are exact here, by the choice of numbers.
 
 ## The modern statement
 
@@ -50,9 +50,9 @@ So $25z = 4$, and back substitution gives
 $$ x = \frac{9}{25}, \qquad y = \frac{7}{25}, \qquad z = \frac{4}{25}, $$
 the answer that Mikami's translation gives (p. 20). Check: $18/25 + 7/25 = 1$, $21/25 + 4/25 = 1$ and $9/25 + 16/25 = 1$.
 
-@prop:cnin-fangcheng needs no change for this. Its proof uses only that the integers are closed under subtraction. The rule of signs in the text is the arithmetic that makes this true on a board of rods.
+@prop:cnin-fangcheng needs no change for this, since its proof uses only that the integers are closed under subtraction.
 
-*What the restatement loses.* The proposition has a hypothesis that the text never states: each pivot is not 0. The text gives problems, and its numbers do not meet a zero pivot. Mikami reports that Liu Hui allows any entry to be cleared, in any order (p. 21). The proposition fixes one order to make the induction short. The proposition also uses no determinant, and the text has none. The divisor 36 of the grain problem is 3 times the determinant 12 of its system, but nothing on the board says so. Last, the rule of the text is a sequence of actions with rods. A column is a place on a board, not a vector. "Make it negative" is an action: you change the color of a rod.
+*What the restatement loses.* The proposition has a hypothesis that the text never states: each pivot is not 0. Mikami reports that Liu Hui allows any entry to be cleared, in any order (p. 21), while the proposition fixes one order. The text has no determinant. The divisor 36 of the grain problem is 3 times the determinant 12 of its system, but nothing on the board says so. Last, the rule is a sequence of actions with rods, and "make it negative" is an action on a rod.
 
 ::: check chk:cnin-fangcheng
 

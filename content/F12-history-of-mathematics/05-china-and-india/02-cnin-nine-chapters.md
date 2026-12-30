@@ -2,7 +2,7 @@
 title: The Nine Chapters and their commentaries
 ---
 
-The Chinese title is *Jiuzhang suanshu*, in Mikami's spelling *Chiu-chang Suan-shu*, and Mikami translates it as "Arithmetic in Nine Sections". He puts it next in age to the *Zhoubi* (his *Chou-pei*), which he does not count as a work on arithmetic. So for him it is the oldest true arithmetical treatise that remains [@mikami1913, pp. 8-9]. This section says what the nine chapters contain, who touched the text, and why its date is a range and not a year. It ends with one rule from the seventh chapter, read in the same three steps as the rest of the chapter.
+The Chinese title is *Jiuzhang suanshu*, in Mikami's spelling *Chiu-chang Suan-shu*, and Mikami translates it as "Arithmetic in Nine Sections". He puts it next in age to the *Zhoubi* (his *Chou-pei*), which he does not count as a work on arithmetic. So for him it is the oldest true arithmetical treatise that remains [@mikami1913, pp. 8-9].
 
 ## The nine chapters
 
@@ -20,7 +20,7 @@ Mikami describes the chapters in order on pp. 10-22. The table gives each title 
 | 8 | fangcheng | fang-ch'eng | systems of linear equations in three or more unknowns | 18 |
 | 9 | gougu | kou-ku | the right triangle; twenty-four problems, most of them by the theorem of Pythagoras | 21 |
 
-Each chapter is a list of problems. A problem gives numbers, then the answer, then a rule that makes the answer from the numbers. The rule is general in its words, and the problems that Mikami quotes give no proof of it. You saw this form in @sec:cnin-opening, and you see it again at the end of this section.
+Each chapter is a list of problems. A problem gives numbers, the answer, and a rule that makes the answer from the numbers. The rule is general in its words, and the problems that Mikami quotes give no proof of it.
 
 ## Who wrote it
 
@@ -34,11 +34,9 @@ So the text that we read has layers:
 4. the commentary of Li Chunfeng, in the seventh century;
 5. the editions and translations through which a modern reader meets all of these.
 
-Each layer has its own date, and the layers do not carry labels. A date for a single problem is therefore a range, and the two ends of the range come from different kinds of evidence. The upper end is firm. A problem that Liu Hui comments on is older than 263, because his commentary is a dated text. The lower end is weak. For the Han editors we have only Liu Hui's own account, written about three centuries after them.
+The layers do not carry labels, so a date for a single problem is a range. The upper end is firm: a problem that Liu Hui comments on is older than 263, because his commentary is dated. The lower end is weak, since for the Han editors we have only Liu Hui's account, written three centuries later.
 
-This is the logic of the terminus post quem in @sec:srcm-dating, turned around. There a carbon date gives the earliest time at which a scribe could write on a leaf. Here a dated commentary gives the latest time at which a problem could enter the text. Neither tells you when the mathematics was first done.
-
-For this chapter the layers matter in a plain way. The rule of @sec:cnin-fangcheng is in the text, and the text does not prove it. The argument with limits in @sec:cnin-liu-hui is Liu Hui's, of 263.
+This is the logic of the terminus post quem in @sec:srcm-dating, turned around. There a carbon date gives the earliest time at which a scribe could write on a leaf. Here a dated commentary gives the latest time at which a problem could enter the text.
 
 ## A rule from the seventh chapter
 
@@ -68,9 +66,9 @@ The numerator $ab^{\prime} + a^{\prime}b$ is the rule's cross multiplication: ea
 At 9 each there are 11 too many, and at 6 each there are 16 too few. So $a = 9$, $b = 11$, $a^{\prime} = 6$ and $b^{\prime} = 16$. The *fa* is $11 + 16 = 27$, and the cross products give $9 \cdot 16 + 6 \cdot 11 = 210$. Divide by $9 - 6 = 3$: there are 9 persons, and the hens cost 70. Check: $9 \cdot 9 - 70 = 11$ and $70 - 6 \cdot 9 = 16$.
 :::
 
-Mikami's own display of the result has a slip. It prints the sum as $ab + a^{\prime}b$ and the price as $(ab^{\prime} + ab^{\prime})/(a - a^{\prime})$ (p. 16). The quoted rule and the numbers of both problems agree with $ab^{\prime} + a^{\prime}b$, as in @prop:cnin-surplus. A translation is one more layer, and it can add its own errors.
+Mikami's own display has a slip: it prints the sum as $ab + a^{\prime}b$ (p. 16). The quoted rule and the numbers of both problems agree with $ab^{\prime} + a^{\prime}b$. A translation is one more layer, with its own errors.
 
-*What the restatement loses.* @prop:cnin-surplus is a statement about two linear equations, and the price and the number of persons become $y$ and $x$. The rule speaks of rates, a surplus and a deficiency, and it keeps the two kinds of excess apart. In the proposition, $b$ and $b^{\prime}$ are any numbers, so two surpluses or two deficiencies are the same case with one sign changed. The rule's words do not show that. The proposition also says nothing about whole numbers. For the problem to make sense, $(b + b^{\prime})/(a - a^{\prime})$ must be a positive integer, and the text chooses its numbers so that it is.
+*What the restatement loses.* The rule speaks of rates, a surplus and a deficiency, and keeps the two kinds of excess apart. In @prop:cnin-surplus, $b$ and $b^{\prime}$ are any numbers, so two surpluses are the same case with one sign changed, which the rule's words do not show. The proposition says nothing about whole numbers, but the text chooses its numbers so that $x$ is a positive integer.
 
 ::: check chk:cnin-nine-chapters
 
