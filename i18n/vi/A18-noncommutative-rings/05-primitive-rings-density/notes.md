@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Năm 1945, N. Jacobson công bố ba bài báo mà chương này dùng. Trong “The radical and semi-simplicity for arbitrary rings”, ông định nghĩa căn của một vành không cần điều kiện dây chuyền và nghiên cứu các vành nửa nguyên thủy, mà ông gọi là semi-simple [@jacobson1945]. Định lý trù mật xuất hiện trong bài báo “Structure theory of simple rings without finiteness assumptions” của ông [@jacobson1945b]. Trong “Structure theory for algebraic algebras of bounded degree”, ông chứng minh rằng một vành mà trong đó mọi $x$ thỏa $x^{n(x)} = x$ là giao hoán [@jacobson1945c]. Một số tác giả gọi định lý trù mật là định lý trù mật Chevalley-Jacobson; L. Rowen dùng tên này cho chứng minh ngắn của định lý mà ông công bố năm 1978 [@rowen1978].
+Năm 1945, N. Jacobson công bố ba bài báo mà chương này dùng. Trong “The radical and semi-simplicity for arbitrary rings”, ông định nghĩa căn của một vành mà không cần đến điều kiện dây chuyền và nghiên cứu các vành nửa nguyên thủy, mà ông gọi là semi-simple [@jacobson1945]. Định lý trù mật xuất hiện trong bài báo “Structure theory of simple rings without finiteness assumptions” của ông [@jacobson1945b]. Trong “Structure theory for algebraic algebras of bounded degree”, ông chứng minh rằng một vành mà trong đó mọi $x$ thỏa $x^{n(x)} = x$ là giao hoán [@jacobson1945c]. Một số tác giả gọi định lý trù mật là định lý trù mật Chevalley-Jacobson; L. Rowen dùng tên này cho một chứng minh ngắn của định lý, công bố năm 1978 [@rowen1978].
 
-Năm 1956, S. A. Amitsur chứng minh rằng căn Jacobson của một đại số trên một trường lớn là nil [@amitsur1956]. Năm 1964, G. M. Bergman công bố ví dụ của ông về một vành chỉ nguyên thủy ở một phía [@bergman1964]. Một danh sách các chỗ sửa cho bài báo của ông đã in trong cùng tập đó.
+Năm 1956, S. A. Amitsur chứng minh rằng căn Jacobson của một đại số trên một trường lớn là nil [@amitsur1956]. Năm 1964, G. M. Bergman công bố ví dụ của ông về một vành chỉ nguyên thủy ở một phía [@bergman1964]. Một danh sách đính chính cho bài báo của ông đã được in trong cùng tập đó.
 
 Vành của @exr:prmt-cube thỏa $x^3 = x$, và chứng minh ở đó là một chuỗi các đẳng thức. Kế hoạch của Tập A14 dành chỗ cho các chứng minh như vậy trong Mục 7.7 của tập đó, về logic đẳng thức, với một bài tập suy ra tính giao hoán từ $x^3 = x$.
 

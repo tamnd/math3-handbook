@@ -39,7 +39,7 @@ Cho $D$ là một vành chia, $V$ là một $D$-không gian phải có số chi�
 :::
 
 ::: exercise exr:prmt-cube {level=2}
-Cho $R$ là một vành với $x^3 = x$ với mọi $x \in R$. Chứng minh rằng $R$ giao hoán chỉ bằng các đẳng thức, không dùng @thm:prmt-commutativity, theo các bước sau.
+Cho $R$ là một vành sao cho $x^3 = x$ với mọi $x \in R$. Chứng minh rằng $R$ giao hoán chỉ bằng các đẳng thức, không dùng @thm:prmt-commutativity, theo các bước sau.
 
 1. Chỉ ra rằng $6 = 0$ trong $R$, và $e = 3$ thỏa $e^2 = e$.
 2. Chỉ ra rằng $R \cong eR \times (1 - e)R$ như các vành, rằng $2 = 0$ trong $eR$ và $3 = 0$ trong $(1 - e)R$, và rằng cả hai nhân tử đều thỏa $x^3 = x$.
@@ -78,7 +78,7 @@ Cho $k$ là một trường, $V$ là một $k$-không gian với cơ sở $e_1, 
 2. Chỉ ra rằng $R/F$ là một vành đơn, và do đó nó nguyên thủy trái.
 3. Chỉ ra rằng $R/F$ không Artin trái.
 
-Chúng tôi tự viết bài tập này. Các sự kiện trong bài là cổ điển, nhưng chúng tôi chưa mở một nguồn nào cho chúng.
+Chúng tôi tự viết bài tập này. Các sự kiện trong bài là cổ điển, nhưng chúng tôi chưa tra một nguồn nào cho chúng.
 :::
 
 ::: exercise exr:prmt-lean {level=2 lean=true}
@@ -94,7 +94,7 @@ example {R M : Type*} [Ring R] [AddCommGroup M] [Module R M] [IsSemisimpleModule
 
 ## Cùng trao đổi
 
-- Định lý trù mật đòi hỏi các vectơ độc lập trên $D$, không phải trên $\mathbb{Z}$ hay trên một trường nằm trong $R$. Điều gì hỏng với các vectơ chỉ độc lập trên một vành nhỏ hơn?
+- Định lý trù mật đòi hỏi các vectơ độc lập trên $D$, không phải trên $\mathbb{Z}$ hay trên một trường nằm trong $R$. Điều gì không còn đúng với các vectơ chỉ độc lập trên một vành nhỏ hơn?
 - Vì sao định nghĩa vành nguyên thủy trái đòi hỏi một môđun trung thành? Những kết quả nào của chương này không còn đúng với một vành có một môđun đơn không trung thành?
 - Chứng minh của @thm:prmt-commutativity đưa về các vành chia. Những bước nào sẽ dễ hơn nếu có một số mũ $n$ dùng được cho mọi $x$?
 - *Dạy lại cho người khác.* Giải thích cho một người bạn vì sao $M_2(\mathbb{Q})$ đưa các vectơ $(1, 1)$ và $(1, -1)$ tới hai vectơ bất kỳ, và vì sao không phần tử nào của vành đưa $(1, 1)$ và $(2, 2)$ tới $(1, 0)$ và $(0, 1)$.

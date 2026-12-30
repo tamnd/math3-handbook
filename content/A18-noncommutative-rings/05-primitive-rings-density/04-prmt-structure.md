@@ -22,7 +22,7 @@ Let $R$, $V$ and $D$ be as above.
 
 The map $\pi$ is onto. Let $T \in \operatorname{End}(W_D)$ and let $w_1, \dots, w_m$ be a basis of $W$. By @thm:prmt-density there is $r \in R$ with $r w_i = T w_i$ for all $i$. Then $rW \subseteq W$, so $r \in R_W$, and $\pi(r) = T$. So $R_W / \operatorname{Ann}(W) \cong \operatorname{End}(W_D)$, and $\operatorname{End}(W_D) \cong M_m(D)$ by @eq:prmt-end-matrices for $W$.
 
-3. If $\dim V_D$ is infinite, then $V$ has a subspace $W$ of dimension $m$ for every $m$. Choose $v_1, \dots, v_m$ one after another, each outside the span of the earlier ones. That span is not $V$, since it has finite dimension. Take $W$ to be the span of $v_1, \dots, v_m$. Part 2 ends the proof.
+3. If $\dim V_D$ is infinite, then for every $m$ the space $V$ has a subspace $W$ of dimension $m$. Choose $v_1, \dots, v_m$ one after another, each outside the span of the earlier ones. That span is not $V$, since it has finite dimension. Take $W$ to be the span of $v_1, \dots, v_m$. Part 2 ends the proof.
 :::
 
 The proofs of @thm:fld-basis-exists and @thm:fld-dimension-invariant in A2 add, subtract and divide by nonzero scalars, and they never use that scalars commute. So they hold word for word for right vector spaces over a division ring, and we use them in this form.

@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: answer chk:prmt-amitsur
-1. A zero polynomial kills every element, so $p(a) = 0$ would say nothing about $a$. A term with $\lambda_i = 0$ has no factor $1/\lambda_i$, so the proof works with an index $i$ for which $\lambda_i \neq 0$ and $c_i \neq 0$.
+1. A zero polynomial kills every element, so $p(a) = 0$ would say nothing about $a$. A term with $\lambda_i = 0$ gives no point $t = 1/\lambda_i$ at which to evaluate, so the proof works with an index $i$ for which $\lambda_i \neq 0$ and $c_i \neq 0$.
 2. $R$ is local with maximal ideal $(t)$, so $J(R) = (t)$. Since $(1 - \lambda t)(1 + \lambda t) = 1 - \lambda^2 t^2 = 1$, we get $u_\lambda = 1 + \lambda t$. Then $u_0 - 2 u_1 + u_2 = 1 - 2 - 2t + 1 + 2t = 0$.
 3. The field $\mathbb{R}$ is not algebraically closed. Here $\dim_{\mathbb{R}} R = 2 < \lvert \mathbb{R} \rvert$, but $\operatorname{End}_{\mathbb{C}}(\mathbb{C})$ is the set of products by complex numbers, which is $\mathbb{C} \neq \mathbb{R}$.
 :::
@@ -49,7 +49,7 @@ title: Solutions
 ::: answer chk:prmt-examples
 1. $x^2 y e_2 = x^2 e_5 = e_3$. The word $x y^2$ sends $e_1$ to $e_2$, then to $e_5$, then to $e_4$.
 2. $p_{yx} = q \circ s$, so $p_{yx}(i) = (i - 1)^2 + 1 = i^2 - 2i + 2$. Directly, $yx e_3 = y e_2 = e_5$, and $p_{yx}(3) = 5$.
-3. For $g(S) = S - 1$ the lowest power is $S^0$ with coefficient $-1 \neq 0$, so $S - 1$ has infinite rank, by the argument of @ex:prmt-shift. Let $P$ be the set of $f + (S - 1) h(S)$ with $f \in F$ and $h(S) \in k[S, S^{-1}]$. It is the inverse image of the ideal $(t - 1)$ under $R \to R/F \cong k[t, t^{-1}]$, so it is an ideal. It contains $F$ and $S - 1 \notin F$.
+3. For $g(S) = S - 1$ the lowest power is $S^0$ with coefficient $-1 \neq 0$, so $S - 1$ has infinite rank, by the argument of @ex:prmt-shift. Let $P$ be the set of $f + (S - 1) h(S)$ with $f \in F$ and $h(S) \in k[S, S^{-1}]$. It is the inverse image of the ideal $(t - 1)$ under $R \to R/F \cong k[t, t^{-1}]$, so it is an ideal. It contains $F$, and it is not $F$, since $S - 1 \in P$ and $S - 1 \notin F$.
 :::
 
 ::: answer chk:prmt-next

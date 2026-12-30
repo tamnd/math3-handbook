@@ -1,7 +1,7 @@
 ---
 title: "Toán tử có các giá trị cho trước"
 source: content/A18-noncommutative-rings/05-primitive-rings-density/01-prmt-opening.md
-source_hash: "24ab4ac6"
+source_hash: "0888101c"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Hàm `Prescribe` trong `examples/A18/density` giải @eq:prmt-triangular bằng 
 
 ## Các đầu vào khác
 
-Các đầu vào $1, x, \dots, x^m$ có dạng đặc biệt. Cho $f_1, \dots, f_n$ là các đa thức bất kỳ và $g_1, \dots, g_n$ là các giá trị bất kỳ. Một toán tử là $\mathbb{Q}$-tuyến tính, nên một quan hệ tuyến tính giữa các $f_i$ buộc các $g_i$ phải thỏa cùng quan hệ đó. Vì vậy, ta đòi hỏi $f_1, \dots, f_n$ độc lập tuyến tính trên $\mathbb{Q}$. Với môđun này, hệ tam giác vẫn trả lời được: mở rộng các $f_i$ thành một cơ sở của không gian các đa thức có bậc không quá $M$, rồi cho trước các giá trị trên cơ sở đó. Định lý trù mật của @sec:prmt-density cho cùng một kiểu trả lời với mọi môđun đơn trên mọi vành, khi không có sẵn hệ tam giác nào. Trong @sec:prmt-examples, ta áp dụng nó cho $\mathbb{Q}[x]$ và cho đại số tự do.
+Các đầu vào $1, x, \dots, x^m$ có dạng đặc biệt. Cho $f_1, \dots, f_n$ là các đa thức bất kỳ và $g_1, \dots, g_n$ là các giá trị bất kỳ. Một toán tử là $\mathbb{Q}$-tuyến tính, nên một quan hệ tuyến tính giữa các $f_i$ buộc các $g_i$ phải thỏa cùng quan hệ đó. Vì vậy, ta đòi hỏi $f_1, \dots, f_n$ độc lập tuyến tính trên $\mathbb{Q}$. Với môđun này, hệ tam giác vẫn trả lời được: mở rộng các $f_i$ thành một cơ sở của không gian các đa thức có bậc không quá $M$, với $M$ là bậc lớn nhất của các $f_i$, rồi cho trước các giá trị trên cơ sở đó. Định lý trù mật của @sec:prmt-density cho cùng một kiểu trả lời với mọi môđun đơn trên mọi vành, khi không có sẵn hệ tam giác nào. Trong @sec:prmt-examples, ta áp dụng nó cho $\mathbb{Q}[x]$ và cho đại số tự do.
 
 ::: check chk:prmt-opening
 

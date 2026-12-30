@@ -10,7 +10,7 @@ Chapter 12 treats Köthe's problem on nil ideals. It returns to algebras over un
 
 The structure of the semiprimitive rings in @sec:prmt-semiprimitive reduces many questions to left primitive rings, and @thm:prmt-density then reduces them to linear maps of a space over a division ring. This is the path of @thm:prmt-commutativity.
 
-The primitive ideals of the enveloping algebras of Volume A9 and of group algebras are a subject of their own, and this volume does not treat them.
+The primitive ideals of the universal enveloping algebras of Volume A9 and of group algebras are a subject of their own, and this volume does not treat them.
 
 ::: check chk:prmt-next
 

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A18-noncommutative-rings/05-primitive-rings-density/solutions.md
-source_hash: "0278c408"
+source_hash: "59e7ef4f"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,13 +45,13 @@ reviewed_by: ""
 :::
 
 ::: answer chk:prmt-amitsur
-1. Đa thức không triệt tiêu mọi phần tử, nên khi đó $p(a) = 0$ không nói gì về $a$. Một số hạng có $\lambda_i = 0$ không có điểm $1/\lambda_i$, nên chứng minh dùng một chỉ số $i$ mà $\lambda_i \neq 0$ và $c_i \neq 0$.
+1. Đa thức $0$ triệt tiêu mọi phần tử, nên khi đó $p(a) = 0$ không nói gì về $a$. Một số hạng có $\lambda_i = 0$ không có điểm $1/\lambda_i$, nên chứng minh dùng một chỉ số $i$ mà $\lambda_i \neq 0$ và $c_i \neq 0$.
 2. $R$ là vành địa phương với iđêan tối đại $(t)$, nên $J(R) = (t)$. Vì $(1 - \lambda t)(1 + \lambda t) = 1 - \lambda^2 t^2 = 1$, ta được $u_\lambda = 1 + \lambda t$. Khi đó $u_0 - 2 u_1 + u_2 = 1 - 2 - 2t + 1 + 2t = 0$.
 3. Trường $\mathbb{R}$ không đóng đại số. Ở đây $\dim_{\mathbb{R}} R = 2 < \lvert \mathbb{R} \rvert$, nhưng $\operatorname{End}_{\mathbb{C}}(\mathbb{C})$ là tập các phép nhân với các số phức, tức là $\mathbb{C} \neq \mathbb{R}$.
 :::
 
 ::: answer chk:prmt-examples
-1. $x^2 y e_2 = x^2 e_5 = e_3$. Từ $x y^2$ đưa $e_1$ tới $e_2$, rồi tới $e_5$, rồi tới $e_4$.
+1. $x^2 y e_2 = x^2 e_5 = e_3$. Ta lấy từ $x y^2$: nó đưa $e_1$ tới $e_2$, rồi tới $e_5$, rồi tới $e_4$.
 2. $p_{yx} = q \circ s$, nên $p_{yx}(i) = (i - 1)^2 + 1 = i^2 - 2i + 2$. Tính trực tiếp, $yx e_3 = y e_2 = e_5$, và $p_{yx}(3) = 5$.
 3. Với $g(S) = S - 1$, lũy thừa thấp nhất là $S^0$ với hệ số $-1 \neq 0$, nên $S - 1$ có hạng vô hạn, theo lập luận của @ex:prmt-shift. Cho $P$ là tập các $f + (S - 1) h(S)$ với $f \in F$ và $h(S) \in k[S, S^{-1}]$. Nó là nghịch ảnh của iđêan $(t - 1)$ qua $R \to R/F \cong k[t, t^{-1}]$, nên nó là một iđêan. Nó chứa $F$, và nó khác $F$, vì $S - 1 \in P$ và $S - 1 \notin F$.
 :::
@@ -104,7 +104,7 @@ Ngược lại, cho $M_n(R)$ là nguyên thủy trái. Khi đó $M_n(R) \neq 0$,
 
 Cho $f : V \to D$ là một ánh xạ cộng tính với $f(ud) = f(u) d$, và cho $x \in V$. Khi đó $u \mapsto x f(u)$ thuộc $\operatorname{End}(V_D)$. Mỗi $G \in F$ là một tổng hữu hạn các ánh xạ như vậy: lấy một cơ sở $x_1, \dots, x_r$ của $GV$, và viết $Gu = \sum_i x_i f_i(u)$. Các hệ số $f_i(u)$ là duy nhất, nên mỗi $f_i$ có tính chất của $f$.
 
-Cho $I \neq 0$ là một iđêan, $T \in I$ và $v$ với $w = Tv \neq 0$. Đặt $B u = v f(u)$. Khi đó $T B u = w f(u)$. Mở rộng $\{w\}$ thành một cơ sở của $V$ (A2, @thm:fld-basis-exists; chứng minh bằng bổ đề Zorn vẫn đúng trên $D$). Đặt $A w = x$ và cho $A$ triệt tiêu các vectơ khác của cơ sở. Khi đó $A T B u = x f(u)$. Vậy mọi ánh xạ $u \mapsto x f(u)$ đều thuộc $I$, và $F \subseteq I$.
+Cho $I \neq 0$ là một iđêan, $T \in I$ và $v \in V$ sao cho $w = Tv \neq 0$. Đặt $B u = v f(u)$. Khi đó $T B u = w f(u)$. Mở rộng $\{w\}$ thành một cơ sở của $V$ (A2, @thm:fld-basis-exists; chứng minh bằng bổ đề Zorn vẫn đúng trên $D$). Đặt $A w = x$ và cho $A$ triệt tiêu các vectơ khác của cơ sở. Khi đó $A T B u = x f(u)$. Vậy mọi ánh xạ $u \mapsto x f(u)$ đều thuộc $I$, và $F \subseteq I$.
 :::
 
 ::: solution exr:prmt-cube
@@ -157,7 +157,7 @@ Giả sử $Q \neq 0$. Môđun $Q$ được sinh bởi ảnh của $(v_1, 0, \do
 ::: solution exr:prmt-end-quotient
 1. Gọi $V_j$ là không gian con sinh bởi $e_1, \dots, e_j$. Một không gian con $U$ của $V$ có một cơ sở đếm được: mở rộng một cơ sở của $U \cap V_j$ thành một cơ sở của $U \cap V_{j+1}$ với $j = 1, 2, \dots$, rồi lấy hợp. Cho $T$ có hạng vô hạn, và cho $w_1, w_2, \dots$ là một cơ sở của $TV$. Chọn $u_i$ với $T u_i = w_i$, và đặt $B e_i = u_i$. Mở rộng các $w_i$ thành một cơ sở của $V$ (A2, @thm:fld-basis-exists), rồi đặt $A w_i = e_i$ và cho $A$ triệt tiêu các vectơ khác của cơ sở. Khi đó $A T B e_i = A w_i = e_i$, nên $A T B = 1$. Vậy một iđêan chứa một ánh xạ có hạng vô hạn là $R$. Một iđêan khác không nằm trong $F$ là $F$, theo @exr:prmt-finite-rank. Vậy các iđêan là $0$, $F$ và $R$, và chúng khác nhau, vì $F$ chứa các ánh xạ hạng một và không chứa ánh xạ đồng nhất.
 2. Các iđêan của $R/F$ là ảnh của các iđêan của $R$ chứa $F$, nên chúng là $0$ và $R/F$, và $R/F \neq 0$. Vậy $R/F$ là vành đơn, và nó nguyên thủy trái theo @prop:prmt-basic, phần 1.
-3. Với $j \geq 1$, gọi $N_j$ là tập các $2^{j-1}(2l - 1)$ với $l \geq 1$. Các tập này vô hạn, và chúng phân hoạch tập các số nguyên dương. Gọi $E_j$ là ánh xạ giữ nguyên $e_i$ với $i \in N_{j+1} \cup N_{j+2} \cup \dots$ và triệt tiêu các $e_i$ khác, với $E_0 = 1$. Khi đó $E_{j+1} E_j = E_{j+1}$, nên các iđêan trái $L_j = (R E_j + F)/F$ của $R/F$ thỏa $L_{j+1} \subseteq L_j$. Giả sử $E_j = S E_{j+1} + G$ với $S \in R$ và $G \in F$. Với $i \in N_{j+1}$ ta có $E_{j+1} e_i = 0$ và $E_j e_i = e_i$, nên $G e_i = e_i$ với vô hạn $i$, và $G$ có hạng vô hạn. Điều này sai, nên $L_{j+1} \neq L_j$. Dây chuyền $L_0 \supsetneq L_1 \supsetneq \cdots$ không dừng, và $R/F$ không Artin trái.
+3. Với $j \geq 1$, gọi $N_j$ là tập các $2^{j-1}(2l - 1)$ với $l \geq 1$. Các tập này vô hạn, và chúng phân hoạch tập các số nguyên dương. Gọi $E_j$ là ánh xạ giữ nguyên $e_i$ với $i \in N_{j+1} \cup N_{j+2} \cup \dots$ và triệt tiêu các $e_i$ khác, với $E_0 = 1$. Khi đó $E_{j+1} E_j = E_{j+1}$, nên các iđêan trái $L_j = (R E_j + F)/F$ của $R/F$ thỏa $L_{j+1} \subseteq L_j$. Giả sử $E_j = S E_{j+1} + G$ với $S \in R$ và $G \in F$. Với $i \in N_{j+1}$ ta có $E_{j+1} e_i = 0$ và $E_j e_i = e_i$, nên $G e_i = e_i$ với vô hạn chỉ số $i$, và $G$ có hạng vô hạn. Điều này sai, nên $L_{j+1} \neq L_j$. Dây chuyền $L_0 \supsetneq L_1 \supsetneq \cdots$ không dừng, và $R/F$ không Artin trái.
 
 Theo @prop:prmt-artinian, một vành đơn không Artin trái thì không phải là một vành ma trận trên một vành chia. Vậy $R/F$ là một vành nguyên thủy trái mà mọi môđun đơn trung thành của nó đều có số chiều vô hạn trên vành chia của chúng.
 :::

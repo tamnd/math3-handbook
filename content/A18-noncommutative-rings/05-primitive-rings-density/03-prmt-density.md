@@ -41,7 +41,7 @@ $$ r v_j = \sum_i s_i r_i v_j = s_j r_j v_j = w_j . $$
 
 In terms of the module $V^n$ the theorem says this: if $v_1, \dots, v_n$ are independent over $D$, then the element $(v_1, \dots, v_n)$ generates the left $R$-module $V^n$.
 
-The name comes from a topology. Give $\operatorname{End}(V_D)$ the topology in which the maps that agree with $T$ on a finite set form the basic neighborhoods of $T$. A map $T$ is fixed on a subspace $W$ of finite dimension by its values on a basis of $W$. So the theorem says that the image $\rho(R)$ meets every neighborhood of every $T$, that is, $\rho(R)$ is dense in $\operatorname{End}(V_D)$.
+The name comes from a topology. Give $\operatorname{End}(V_D)$ the topology in which each basic neighborhood of $T$ is the set of the maps that agree with $T$ on a given finite set. A map $T$ is fixed on a subspace $W$ of finite dimension by its values on a basis of $W$. So the theorem says that the image $\rho(R)$ meets every neighborhood of every $T$, that is, $\rho(R)$ is dense in $\operatorname{End}(V_D)$.
 
 Independence over $D$ is the right condition. Let $R = \mathbb{C}$ and $V = \mathbb{C}$. Then $D = \mathbb{C}$. The vectors $1$ and $i$ are independent over $\mathbb{R}$, but no $r \in \mathbb{C}$ has $r \cdot 1 = 1$ and $r \cdot i = 0$.
 

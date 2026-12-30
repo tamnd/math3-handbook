@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Căn Jacobson là giao của các iđêan nguyên thủy. Vì vậy, một vành có căn bằng không nằm trong một tích các vành nguyên thủy trái và được chiếu lên từng nhân tử.
+Căn Jacobson là giao của các iđêan nguyên thủy. Vì vậy, một vành có căn bằng không nằm trong một tích các vành nguyên thủy trái và phép chiếu của nó lên mỗi nhân tử là toàn ánh.
 
 ::: definition def:prmt-semiprimitive (Vành nửa nguyên thủy) {lean="none: Mathlib has Ring.jacobson for ideals but no name for rings with zero radical"}
 Một vành $R$ là một **vành nửa nguyên thủy** khi [[jacobson-radical|căn Jacobson]] của nó bằng không, $J(R) = 0$.
@@ -23,7 +23,7 @@ Cho $R$ là một vành.
 :::
 
 ::: proof
-1. Theo A6, @thm:jrad-characterizations, điều kiện 2, $J(R)$ là giao của các iđêan $\operatorname{Ann}(S)$ với các môđun trái đơn $S$. Các iđêan này chính là các iđêan nguyên thủy.
+1. Theo A6, @thm:jrad-characterizations, điều kiện 2, $J(R)$ là giao của các iđêan $\operatorname{Ann}(S)$ với $S$ chạy trên mọi $R$-môđun trái đơn. Các iđêan này chính là các iđêan nguyên thủy.
 
 2. Cho $J(R) = 0$. Với mỗi iđêan nguyên thủy $P$, vành $R/P$ là nguyên thủy trái (@sec:prmt-primitive). Ánh xạ $r \mapsto (r + P)_P$ từ $R$ vào $\prod_P R/P$ có các thành phần là toàn ánh, và hạt nhân của nó là giao của mọi $P$, bằng $0$ theo phần 1. Ngược lại, cho $f : R \to \prod_i R_i$ là một đơn ánh có các thành phần $f_i$ là toàn ánh, với các vành $R_i$ nguyên thủy trái. Khi đó $R/\ker f_i \cong R_i$ là nguyên thủy trái, nên $\ker f_i$ là một iđêan nguyên thủy. Theo phần 1, $J(R) \subseteq \bigcap_i \ker f_i = \ker f = 0$.
 
@@ -33,7 +33,7 @@ Cho $R$ là một vành.
 Vì vậy, nếu một khẳng định truyền được xuống các vành con và lên các tích, và đúng trong mọi vành nguyên thủy trái, thì nó đúng trong mọi vành nửa nguyên thủy. Định lý của @sec:prmt-commutativity dùng điều này.
 
 ::: example ex:prmt-integers (Các số nguyên trong tích của các trường Z/p)
-Các iđêan nguyên thủy của $\mathbb{Z}$ là các iđêan $p\mathbb{Z}$ với các số nguyên tố $p$ (@sec:prmt-primitive). Giao của chúng là $0$, vì một số nguyên khác không có hữu hạn ước nguyên tố. Vậy $J(\mathbb{Z}) = 0$, và $n \mapsto (n \bmod p)_p$ nhúng $\mathbb{Z}$ vào tích của các trường $\mathbb{Z}/p$, với các thành phần là toàn ánh. Không tập hữu hạn các số nguyên tố nào là đủ: với các số nguyên tố $2$ và $3$, các số nguyên $n$ và $n + 6$ có cùng một ảnh, như @fig:prmt-subdirect cho thấy.
+Các iđêan nguyên thủy của $\mathbb{Z}$ là các iđêan $p\mathbb{Z}$ với các số nguyên tố $p$ (@sec:prmt-primitive). Giao của chúng là $0$, vì một số nguyên khác không chỉ có hữu hạn ước nguyên tố. Vậy $J(\mathbb{Z}) = 0$, và $n \mapsto (n \bmod p)_p$ nhúng $\mathbb{Z}$ vào tích của các trường $\mathbb{Z}/p$, với các thành phần là toàn ánh. Không tập hữu hạn các số nguyên tố nào là đủ: với các số nguyên tố $2$ và $3$, các số nguyên $n$ và $n + 6$ có cùng một ảnh, như @fig:prmt-subdirect cho thấy.
 :::
 
 ::: figure fig:prmt-subdirect {fig=a18-prmt-subdirect width=0.8}
@@ -43,10 +43,10 @@ Các số nguyên $0, \dots, 29$ được xếp theo thặng dư của chúng mo
 Năm lớp vành của chương này và của Chương 3 liên hệ với nhau như trong @fig:prmt-implications. Một vành đơn là nguyên thủy trái, và một vành nguyên thủy trái là nguyên tố, theo @prop:prmt-basic. Một vành nguyên thủy trái là nửa nguyên thủy, vì $0$ là một iđêan nguyên thủy. Một vành nguyên tố là nửa nguyên tố theo định nghĩa, và một vành nửa nguyên thủy là nửa nguyên tố theo @prop:prmt-radical.
 
 ::: figure fig:prmt-implications {fig=a18-prmt-implications width=0.9}
-Các phép kéo theo giữa năm lớp vành, mỗi lớp được ghi bằng điều kiện của nó trên $R$. Hàng trên là vành đơn, với $\mathcal{I}(R)$ là tập các iđêan của $R$, rồi vành nguyên thủy trái, với một môđun đơn trung thành $V$, rồi vành nguyên tố. Hàng dưới là vành nửa nguyên thủy và vành nửa nguyên tố, với căn nguyên tố $\operatorname{Nil}_*(R)$ của Chương 3. Mỗi mũi tên là một định lý của chương này hoặc của Chương 3. Bên cạnh mỗi mũi tên là một vành mà với nó chiều ngược lại sai. Vành $\operatorname{End}_k(V)$ ứng với một không gian $V$ có số chiều đếm được.
+Các phép kéo theo giữa năm lớp vành, mỗi lớp được ghi bằng điều kiện của nó trên $R$. Hàng trên là vành đơn, với $\mathcal{I}(R)$ là tập các iđêan của $R$, rồi vành nguyên thủy trái, với một môđun đơn trung thành $V$, rồi vành nguyên tố. Hàng dưới là vành nửa nguyên thủy và vành nửa nguyên tố, với căn nguyên tố $\operatorname{Nil}_*(R)$ của Chương 3. Mỗi mũi tên là một định lý của chương này hoặc của Chương 3. Bên cạnh mỗi mũi tên là một vành cho thấy chiều ngược lại sai. Vành $\operatorname{End}_k(V)$ ứng với một không gian $V$ có số chiều đếm được.
 :::
 
-Không chiều ngược lại nào đúng.
+Không có chiều ngược lại nào đúng.
 
 1. $\mathbb{Z}$ là nguyên tố và nửa nguyên thủy, nhưng nó không nguyên thủy trái.
 2. Vành $\mathbb{Z}_{(p)}$ các phân số $a/b$ với $p \nmid b$ là một miền, nên nó là nguyên tố và nửa nguyên tố. Căn Jacobson của nó là $p\mathbb{Z}_{(p)} \neq 0$ (@ex:prsr-local), nên nó không nửa nguyên thủy.
@@ -56,6 +56,6 @@ Không chiều ngược lại nào đúng.
 ::: check chk:prmt-semiprimitive
 
 1. Tìm $J(\mathbb{Z}/12)$ dưới dạng giao của các iđêan nguyên thủy.
-2. $\mathbb{Q}[t]$ có nửa nguyên thủy không?
+2. $\mathbb{Q}[t]$ có phải là vành nửa nguyên thủy không?
 3. Một vành con của một vành nửa nguyên thủy có nửa nguyên thủy không? Thử với vành con $\mathbb{Z}_{(p)}$ của $\mathbb{Q}$.
 :::

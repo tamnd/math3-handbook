@@ -31,7 +31,7 @@ The function `Prescribe` in `examples/A18/density` solves @eq:prmt-triangular wi
 
 ## Other inputs
 
-The inputs $1, x, \dots, x^m$ are special. Let $f_1, \dots, f_n$ be any polynomials and $g_1, \dots, g_n$ any values. An operator is $\mathbb{Q}$-linear, so a linear relation among the $f_i$ forces the same relation among the $g_i$. So we ask for $f_1, \dots, f_n$ that are linearly independent over $\mathbb{Q}$. For this module the triangular system still answers: extend the $f_i$ to a basis of the polynomials of degree at most $M$, and prescribe values on that basis. The density theorem of @sec:prmt-density gives the same kind of answer for every simple module over every ring, where no triangular system is at hand. In @sec:prmt-examples we apply it to $\mathbb{Q}[x]$ and to the free algebra.
+The inputs $1, x, \dots, x^m$ are special. Let $f_1, \dots, f_n$ be any polynomials and $g_1, \dots, g_n$ any values. An operator is $\mathbb{Q}$-linear, so a linear relation among the $f_i$ forces the same relation among the $g_i$. So we ask for $f_1, \dots, f_n$ that are linearly independent over $\mathbb{Q}$. For this module the triangular system still answers: extend the $f_i$ to a basis of the polynomials of degree at most $M$, where $M$ is the largest degree of the $f_i$, and prescribe values on that basis. The density theorem of @sec:prmt-density gives the same kind of answer for every simple module over every ring, where no triangular system is at hand. In @sec:prmt-examples we apply it to $\mathbb{Q}[x]$ and to the free algebra.
 
 ::: check chk:prmt-opening
 

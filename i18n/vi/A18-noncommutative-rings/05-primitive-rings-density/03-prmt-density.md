@@ -1,14 +1,14 @@
 ---
 title: "Định lý trù mật"
 source: content/A18-noncommutative-rings/05-primitive-rings-density/03-prmt-density.md
-source_hash: "b71321af"
+source_hash: "79929282"
 translator: agent
 reviewed_by: ""
 ---
 
 Một vành đưa mọi danh sách hữu hạn các vectơ của một môđun đơn, độc lập trên vành chia của môđun đó, tới bất kỳ danh sách nào khác có cùng độ dài. Chứng minh tìm các phần tử triệt tiêu một không gian con mà không triệt tiêu một vectơ cho trước.
 
-Trong mục này, $V$ là một $R$-môđun trái đơn và $D$ là vành chia của nó, tác động bên phải như trong @eq:prmt-right-action. Một không gian con là một $D$-không gian con của $V$. Với một không gian con $W$, iđêan trái $\operatorname{Ann}(W)$ triệt tiêu $W$. Bổ đề nói rằng iđêan này không triệt tiêu vectơ nào ngoài $W$, khi $W$ hữu hạn chiều.
+Trong mục này, $V$ là một $R$-môđun trái đơn và $D$ là vành chia của nó, tác động bên phải như trong @eq:prmt-right-action. Một không gian con là một $D$-không gian con của $V$. Với một không gian con $W$, iđêan trái $\operatorname{Ann}(W)$ triệt tiêu $W$. Bổ đề nói rằng, khi $W$ hữu hạn chiều, iđêan này không triệt tiêu vectơ nào nằm ngoài $W$.
 
 ::: lemma lem:prmt-annihilator (Linh hóa tử của các không gian con) {lean="none: Mathlib has jacobson_density but no lemma on annihilators of subspaces over the endomorphism ring"}
 Cho $W$ là một không gian con của $V$ có số chiều hữu hạn trên $D$, và cho $v \in V$ với $v \notin W$. Khi đó có $r \in \operatorname{Ann}(W)$ với $rv \neq 0$.
@@ -19,7 +19,7 @@ Ta quy nạp theo $\dim W$. Nếu $W = 0$, thì $v \neq 0$, và $r = 1$ thỏa y
 
 Cho $\dim W = m \geq 1$, và viết $W = W' + wD$ với $\dim W' = m - 1$ và $w \notin W'$. Giả thiết quy nạp đúng với $W'$ và mọi vectơ ngoài $W'$. Đặt $I = \operatorname{Ann}(W')$. Giả sử $rv = 0$ với mọi $r \in \operatorname{Ann}(W)$. Ta sẽ dẫn tới một mâu thuẫn.
 
-Giả thiết quy nạp cho $W'$ và $w$ cho $r \in I$ với $rw \neq 0$. Vậy $Iw$ là một môđun con khác không của $V$, vì $I$ là một iđêan trái, và $Iw = V$. Ta định nghĩa $\varphi : V \to V$ bởi
+Áp dụng giả thiết quy nạp cho $W'$ và $w$, ta được $r \in I$ với $rw \neq 0$. Vậy $Iw$ là một môđun con khác không của $V$, vì $I$ là một iđêan trái, và $Iw = V$. Ta định nghĩa $\varphi : V \to V$ bởi
 $$ \varphi(rw) = rv \qquad (r \in I) . $$
 Ánh xạ này được định nghĩa đúng đắn. Nếu $r, r' \in I$ và $rw = r'w$, thì $r - r'$ triệt tiêu $W'$ và $w$, nên nó triệt tiêu $W$. Theo điều đã giả sử, $(r - r')v = 0$, nên $rv = r'v$. Ánh xạ $\varphi$ cộng tính, và với $s \in R$ ta có $sr \in I$ và $\varphi(s \cdot rw) = \varphi((sr)w) = srv = s \, \varphi(rw)$. Vậy $\varphi$ là $R$-tuyến tính, và $\varphi$ là một phần tử $d$ của $D$ với $\varphi(u) = ud$. Với $r \in I$, điều này cho
 $$ rv = \varphi(rw) = (rw)d = r(wd) , \qquad \text{nên} \qquad r(v - wd) = 0 . $$
@@ -33,7 +33,7 @@ Bước quy nạp trong chứng minh của @lem:prmt-annihilator. Không gian co
 :::
 
 ::: theorem thm:prmt-density (Định lý trù mật Jacobson) {lean="none: Mathlib's jacobson_density is a form of this theorem for semisimple modules; the chapter uses the right action of D, which has no Mathlib name"}
-Cho $V$ là một $R$-môđun trái đơn với vành chia $D$. Cho $v_1, \dots, v_n \in V$ độc lập tuyến tính trên $D$, và cho $w_1, \dots, w_n \in V$. Khi đó có $r \in R$ với $r v_i = w_i$ với $i = 1, \dots, n$.
+Cho $V$ là một $R$-môđun trái đơn với vành chia $D$. Cho $v_1, \dots, v_n \in V$ độc lập tuyến tính trên $D$, và cho $w_1, \dots, w_n \in V$. Khi đó có $r \in R$ sao cho $r v_i = w_i$ với mọi $i = 1, \dots, n$.
 :::
 
 Đây là **định lý trù mật Jacobson**.
@@ -45,9 +45,9 @@ $$ r v_j = \sum_i s_i r_i v_j = s_j r_j v_j = w_j . $$
 
 Phát biểu theo môđun $V^n$, định lý nói rằng: nếu $v_1, \dots, v_n$ độc lập trên $D$, thì phần tử $(v_1, \dots, v_n)$ sinh ra $R$-môđun trái $V^n$.
 
-Tên gọi đến từ một tôpô. Trang bị cho $\operatorname{End}(V_D)$ tôpô mà trong đó các lân cận cơ sở của $T$ gồm các ánh xạ trùng với $T$ trên một tập hữu hạn. Trên một không gian con $W$ hữu hạn chiều, một ánh xạ $T$ được xác định bởi các giá trị của nó trên một cơ sở của $W$. Vậy định lý nói rằng ảnh $\rho(R)$ gặp mọi lân cận của mọi $T$, tức là $\rho(R)$ trù mật trong $\operatorname{End}(V_D)$.
+Tên gọi đến từ một tôpô. Trang bị cho $\operatorname{End}(V_D)$ tôpô mà trong đó mỗi lân cận cơ sở của $T$ là tập các ánh xạ trùng với $T$ trên một tập hữu hạn cho trước. Trên một không gian con $W$ hữu hạn chiều, một ánh xạ $T$ được xác định bởi các giá trị của nó trên một cơ sở của $W$. Vậy định lý nói rằng ảnh $\rho(R)$ giao với mọi lân cận của mọi $T$, tức là $\rho(R)$ trù mật trong $\operatorname{End}(V_D)$.
 
-Độc lập trên $D$ là điều kiện đúng. Cho $R = \mathbb{C}$ và $V = \mathbb{C}$. Khi đó $D = \mathbb{C}$. Các vectơ $1$ và $i$ độc lập trên $\mathbb{R}$, nhưng không có $r \in \mathbb{C}$ nào thỏa $r \cdot 1 = 1$ và $r \cdot i = 0$.
+Độc lập trên $D$ là điều kiện thích hợp. Cho $R = \mathbb{C}$ và $V = \mathbb{C}$. Khi đó $D = \mathbb{C}$. Các vectơ $1$ và $i$ độc lập trên $\mathbb{R}$, nhưng không có $r \in \mathbb{C}$ nào thỏa $r \cdot 1 = 1$ và $r \cdot i = 0$.
 
 ::: example ex:prmt-density-matrices (Tính trù mật với các ma trận cấp hai)
 Cho $R = M_2(\mathbb{Q})$ và $V = \mathbb{Q}^2$, với $D = \mathbb{Q}$ theo @ex:prmt-matrix. Cho $v_1 = (1, 1)^{\mathsf{T}}$, $v_2 = (1, -1)^{\mathsf{T}}$, $w_1 = e_1$ và $w_2 = 0$. Ta làm theo chứng minh. Linh hóa tử của $v_2$ là tập các ma trận có mỗi hàng là một bội của $(1, 1)$. Ta lấy
@@ -60,6 +60,6 @@ Với $R = M_n(D)$ và một cơ sở $v_1, \dots, v_n$ của $D^n$, định lý
 ::: check chk:prmt-density
 
 1. Trong @ex:prmt-density-matrices, tìm $r$ với $r v_1 = 0$ và $r v_2 = e_1$.
-2. Cho $V$ là đơn và $v \neq 0$. Đẳng thức $Rv = V$ là trường hợp nào của định lý?
+2. Cho $V$ là môđun đơn và $v \neq 0$. Đẳng thức $Rv = V$ là trường hợp nào của định lý?
 3. Cho $R = \mathbb{H}$, vành các quaternion, và $V = \mathbb{H}$. $D$ là gì? Có $r$ nào với $r \cdot 1 = 1$ và $r \cdot i = j$ không?
 :::
