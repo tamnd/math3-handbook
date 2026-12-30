@@ -1,0 +1,12 @@
+key: scott1976
+type: article
+authors: [Dana Scott]
+title: Data types as lattices
+journal: SIAM Journal on Computing
+volume: 5
+issue: 3
+year: 1976
+pages: 522-587
+doi: 10.1137/0205037
+open: false
+note: Introduces the graph model on the subsets of the natural numbers, where each continuous function is coded by a set of rules.

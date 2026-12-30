@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-prsr-opening.py in Vietnamese.
+alt:
+  a18-prsr-opening: "Hai phần. Bên trái: trên hai hàng, các lưới nhỏ hai nhân hai biểu diễn các ma trận đơn vị cơ sở, với ô chứa số 1 được tô màu. Hàng một: E 1 1 nhân E 2 2 bằng 0. Hàng hai: E 1 1 nhân E 1 2 nhân E 2 2 bằng E 1 2. Bên phải: bốn iđêan của M 2 của Z xếp thành hình thoi, M 2 của Z ở trên cùng, M 2 của 2 Z và M 2 của 3 Z ở giữa, và tích của chúng, M 2 của 6 Z, ở dưới cùng."

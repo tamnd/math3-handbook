@@ -1,7 +1,7 @@
 ---
 title: "Ánh xạ toàn ánh địa phương"
 source: content/F10-topos-theory/03-sheaves-sites/05-shfs-epis.md
-source_hash: "8c9f6e95"
+source_hash: "a090c157"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Theo @lem:shfs-unit-local, $\eta(p) = \eta(p')$ kéo theo $p$ và $p'$ trùng nh
 
 ## Đơn cấu và toàn cấu
 
-::: theorem thm:shfs-epi (Đơn cấu và toàn cấu của các bó) {lean="none: Mathlib có phần thứ hai dưới tên CategoryTheory.Sheaf.isLocallySurjective_iff_epi trong tệp Sites/LocallySurjective, và chương này không có liên kết với Lean"}
+::: theorem thm:shfs-epi (Đơn cấu và toàn cấu của các bó) {lean="none: Mathlib có hai phần dưới tên CategoryTheory.Sheaf.Hom.mono_iff_presheaf_mono và CategoryTheory.Sheaf.isLocallySurjective_iff_epi, và chương này không có liên kết với Lean"}
 Cho $\varphi \colon F \to G$ là một ánh xạ bó trên một site $(\mathcal{C}, J)$.
 
 1. $\varphi$ là một đơn cấu trong $\mathsf{Sh}(\mathcal{C}, J)$ khi và chỉ khi $\varphi$ là đơn ánh tại mỗi giai đoạn.

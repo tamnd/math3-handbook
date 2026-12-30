@@ -1,0 +1,6 @@
+# The labels of figs/G27/g27-pean-chains.py in Vietnamese.
+'stage 0': 'giai đoạn 0'
+'stage 1': 'giai đoạn 1'
+'stage 2': 'giai đoạn 2'
+alt:
+  g27-pean-chains: "Ba ô hình, mỗi ô có hai điểm x và y. Trong hai ô đầu, một tập hình bầu dục màu xám chứa hai điểm ấy. Ô thứ nhất nối x và y bằng một đoạn thẳng. Ô thứ hai đặt thêm ba điểm giữa chúng, bên trong tập màu xám, và nối năm điểm bằng một đường gấp khúc. Ô thứ ba đặt bốn tập nhỏ màu xám quanh các điểm liên tiếp và một đường gấp khúc mịn hơn gồm mười bảy điểm bên trong các tập đó."

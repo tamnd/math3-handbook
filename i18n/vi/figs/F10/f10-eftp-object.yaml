@@ -1,0 +1,3 @@
+# The labels of figs/F10/f10-eftp-object.py in Vietnamese.
+alt:
+  f10-eftp-object: "Hai lưới ô; một ô tô đậm chứa một tập khác rỗng các phần tử hiện thực hóa, một ô trắng chứa tập rỗng. Bên trái là đẳng thức bộ phận trên x1 đến x4: các ô của x1 và x2 đối với x1 và x2 được tô đậm, ô của x3 đối với x3 được tô đậm, và hàng và cột của x4 là trắng. Bên phải là quan hệ hàm từ x1 đến x4 vào y1 và y2: x1 và x2 gặp y1, x3 gặp y2, và hàng của x4 là trắng."

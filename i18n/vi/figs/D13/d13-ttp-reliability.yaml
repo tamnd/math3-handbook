@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-ttp-reliability.py in Vietnamese.
+alt:
+  d13-ttp-reliability: "Bên trái: ba mạng nhỏ ở trên các công thức của chúng: một đường đi gồm hai cạnh, với p^2; hai đỉnh được nối bởi hai cạnh song song, với 2p - p^2; một tam giác, với 3p^2 - 2p^3. Bên phải: đồ thị của ba hàm khi p chạy từ 0 đến 1. Cả ba đường cong bắt đầu tại 0 và kết thúc tại 1; đường cong của hai cạnh song song cao nhất, đường cong của tam giác ở giữa, và đường cong của hai cạnh nối tiếp thấp nhất."

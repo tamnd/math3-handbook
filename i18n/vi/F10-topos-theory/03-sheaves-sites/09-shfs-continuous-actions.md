@@ -1,7 +1,7 @@
 ---
 title: "Nhóm có một tôpô"
 source: content/F10-topos-theory/03-sheaves-sites/09-shfs-continuous-actions.md
-source_hash: "dd41c2f2"
+source_hash: "00374fca"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một nhóm tôpô $G$ tác động liên tục lên một tập khi mỗi đi�
 
 Cho $G$ là một nhóm tôpô (@def:spq-topological-group). Ta dùng các tác động trái (@def:act-action) và viết $G_x$ cho nhóm con ổn định của $x$ (@def:act-stabilizer).
 
-::: definition def:shfs-continuous-g-set (G-tập liên tục) {lean="none: Mathlib có các tác động liên tục dưới tên ContinuousSMul, khái niệm này không cố định tôpô rời rạc trên tập, và chương này không có liên kết với Lean"}
+::: definition def:shfs-continuous-g-set (G-tập liên tục) {lean="none: Mathlib có khái niệm này dưới tên DiscreteContAction trong tệp CategoryTheory/Action/Continuous, và chương này không có liên kết với Lean"}
 Cho $G$ là một nhóm tôpô. Một **$G$-tập liên tục** là một tập $X$ với một tác động trái của $G$ sao cho mỗi nhóm con ổn định $G_x$ là một nhóm con mở. Các $G$-tập liên tục và các ánh xạ giao hoán với tác động tạo thành phạm trù $\mathsf{B} G$.
 :::
 

@@ -15264,6 +15264,86 @@
   home: G26/07-alexandrov-fenchel/05-alfe-general
   prerequisites: [sequence, logarithm]
   mathlib: none
+- id: space-filling-curve
+  term:
+    en: space-filling curve
+    vi: đường cong lấp đầy
+  forms:
+    en: [space-filling curves, Peano curve, Peano curves]
+    vi: [các đường cong lấp đầy, đường cong Peano]
+  home: G27/01-peano-curves/01-pean-opening
+  prerequisites: [top-continuous-map, top-interior]
+  mathlib: none
+- id: hilbert-curve
+  term:
+    en: Hilbert curve
+    vi: đường cong Hilbert
+  forms:
+    en: [Hilbert's curve]
+    vi: [đường cong của Hilbert]
+  home: G27/01-peano-curves/02-pean-hilbert
+  prerequisites: [space-filling-curve, metric-contraction]
+  mathlib: none
+- id: peano-continuum
+  term:
+    en: Peano continuum
+    vi: continuum Peano
+  forms:
+    en: [Peano continua]
+    vi: [các continuum Peano]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [metric-space, top-compact-space, top-connected-space, locally-connected]
+  mathlib: none
+- id: topological-arc
+  term:
+    en: topological arc
+    vi: cung tôpô
+  forms:
+    en: [topological arcs]
+    vi: [các cung tôpô]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [top-homeomorphism, hausdorff-space]
+  mathlib: none
+- id: arcwise-connected
+  term:
+    en: arcwise connected
+    vi: liên thông cung
+  forms:
+    en: [arcwise connected space, arcwise connected spaces, arc-connected]
+    vi: [không gian liên thông cung]
+  home: G27/01-peano-curves/04-pean-peano-continua
+  prerequisites: [topological-arc, path-connected-space]
+  mathlib: none
+- id: hahn-mazurkiewicz-theorem
+  term:
+    en: Hahn-Mazurkiewicz theorem
+    vi: định lý Hahn-Mazurkiewicz
+  forms:
+    en: [theorem of Hahn and Mazurkiewicz]
+    vi: [định lý của Hahn và Mazurkiewicz]
+  home: G27/01-peano-curves/05-pean-hahn-mazurkiewicz
+  prerequisites: [peano-continuum, space-filling-curve, cantor-set]
+  mathlib: none
+- id: sperner-lemma
+  term:
+    en: Sperner's lemma
+    vi: bổ đề Sperner
+  forms:
+    en: [Sperner lemma, Sperner labelling, Sperner labellings]
+    vi: [cách gán nhãn Sperner]
+  home: G27/01-peano-curves/06-pean-sperner
+  prerequisites: [standard-simplex, barycentric-subdivision]
+  mathlib: none
+- id: kkm-lemma
+  term:
+    en: KKM lemma
+    vi: bổ đề KKM
+  forms:
+    en: [Knaster-Kuratowski-Mazurkiewicz lemma]
+    vi: [bổ đề Knaster-Kuratowski-Mazurkiewicz]
+  home: G27/01-peano-curves/06-pean-sperner
+  prerequisites: [sperner-lemma, top-closed-set]
+  mathlib: none
 - id: surface-area-of-convex-body
   term:
     en: surface area of a convex body
@@ -15389,3 +15469,131 @@
     vi: []
   home: G26/09-john-ellipsoid/06-jhne-ratio
   prerequisites: [isoperimetric-inequality, volume-ratio, surface-area]
+- id: volume-product
+  term:
+    en: volume product
+    vi: tích thể tích
+  forms:
+    en: [volume products]
+    vi: [các tích thể tích]
+  home: G26/10-polar-bodies/03-plbd-santalo-point
+  prerequisites: [convex-body, polar-polytope, lebesgue-measure]
+  mathlib: none
+- id: santalo-point
+  term:
+    en: Santaló point
+    vi: điểm Santaló
+  forms:
+    en: [Santaló points]
+    vi: [các điểm Santaló]
+  home: G26/10-polar-bodies/03-plbd-santalo-point
+  prerequisites: [convex-body, polar-polytope, centre-of-mass]
+  mathlib: none
+- id: blaschke-santalo-inequality
+  term:
+    en: Blaschke-Santaló inequality
+    vi: bất đẳng thức Blaschke-Santaló
+  forms:
+    en: [Blaschke-Santaló inequalities]
+    vi: [các bất đẳng thức Blaschke-Santaló]
+  home: G26/10-polar-bodies/04-plbd-inequality
+  prerequisites: [volume-product, santalo-point, steiner-symmetrization]
+  mathlib: none
+- id: unconditional-body
+  term:
+    en: unconditional body
+    vi: vật thể không điều kiện
+  forms:
+    en: [unconditional bodies]
+    vi: [các vật thể không điều kiện]
+  home: G26/10-polar-bodies/06-plbd-mahler
+  prerequisites: [convex-body]
+  mathlib: none
+- id: hanner-polytope
+  term:
+    en: Hanner polytope
+    vi: đa diện Hanner
+  forms:
+    en: [Hanner polytopes]
+    vi: [các đa diện Hanner]
+  home: G26/10-polar-bodies/06-plbd-mahler
+  prerequisites: [polar-polytope, convex-body]
+  mathlib: none
+- id: zonoid
+  term:
+    en: zonoid
+    vi: zonoid
+  forms:
+    en: [zonoids]
+    vi: [các zonoid]
+  home: G26/10-polar-bodies/07-plbd-cases
+  prerequisites: [zonotope, hausdorff-distance]
+  mathlib: none
+- id: surface-area-measure
+  term:
+    en: surface area measure
+    vi: độ đo diện tích mặt
+  forms:
+    en: [surface area measures]
+    vi: [các độ đo diện tích mặt]
+  home: G26/11-minkowski-problem/02-mnkp-measure
+  prerequisites: [mixed-area-measure, convex-body]
+  mathlib: none
+- id: minkowski-problem
+  term:
+    en: Minkowski problem
+    vi: bài toán Minkowski
+  home: G26/11-minkowski-problem/01-mnkp-opening
+  prerequisites: [surface-area-measure]
+  mathlib: none
+- id: minkowski-existence-theorem
+  term:
+    en: "Minkowski's existence theorem"
+    vi: định lý tồn tại Minkowski
+  home: G26/11-minkowski-problem/05-mnkp-general
+  prerequisites: [minkowski-problem, minkowski-first-inequality, weak-convergence-of-measures]
+  mathlib: none
+- id: blaschke-sum
+  term:
+    en: Blaschke sum
+    vi: tổng Blaschke
+  forms:
+    en: [Blaschke sums]
+    vi: [các tổng Blaschke]
+  home: G26/11-minkowski-problem/05-mnkp-general
+  prerequisites: [minkowski-existence-theorem]
+  mathlib: none
+- id: kneser-suss-inequality
+  term:
+    en: Kneser-Süss inequality
+    vi: bất đẳng thức Kneser-Süss
+  home: G26/11-minkowski-problem/05-mnkp-general
+  prerequisites: [blaschke-sum, minkowski-first-inequality]
+  mathlib: none
+- id: cosine-transform
+  term:
+    en: cosine transform
+    vi: biến đổi cosin
+  forms:
+    en: [cosine transforms]
+    vi: [các biến đổi cosin]
+  home: G26/11-minkowski-problem/06-mnkp-cosine
+  prerequisites: [finite-measure, sphere]
+  mathlib: none
+- id: projection-body
+  term:
+    en: projection body
+    vi: vật thể hình chiếu
+  forms:
+    en: [projection bodies]
+    vi: [các vật thể hình chiếu]
+  home: G26/11-minkowski-problem/07-mnkp-projections
+  prerequisites: [surface-area-measure, cosine-transform, support-function-convex-body]
+  mathlib: none
+- id: alexandrov-projection-theorem
+  term:
+    en: "Alexandrov's projection theorem"
+    vi: định lý hình chiếu của Alexandrov
+  home: G26/11-minkowski-problem/07-mnkp-projections
+  prerequisites: [projection-body, cosine-transform]
+  mathlib: none

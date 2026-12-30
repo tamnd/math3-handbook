@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/G26-convex-geometry/00-front/01-g26-how-to-use.md
-source_hash: "fb44585d"
+source_hash: "36e4d3bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,7 +134,7 @@ Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đ
 - Đa diện lồi và các mặt của chúng: Mục 1.2, 1.3, 1.6, 1.7, 3.2 đến 3.5 và 4.2 đến 4.9.
 - Bất đẳng thức đẳng chu: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7 và 3.2 đến 3.6. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7 và 8.2 đến 8.5.
 - Định lý John và tỉ số thể tích: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7 và 3.2 đến 3.6. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7, 8.2 và 9.2 đến 9.6.
-- Các vật thể cực: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7 và 3.2 đến 3.6. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7, 8.2, 8.4, 9.2 và 10.2 đến 10.6.
+- Các vật thể cực: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7 và 3.2 đến 3.6. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6 đến 6.8, 8.2, 8.4, 9.2 và 10.2 đến 10.6.
 - Bài toán Minkowski và các bóng: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7, 3.2 đến 3.6 và 3.8. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6 đến 6.8, 8.2 và 11.2 đến 11.7.
 - Bài toán thứ ba của Hilbert: Mục 1.2, 1.3, 1.6, 1.7, 3.2 đến 3.4 và 12.3.
 - Định lý Hadwiger: Mục 1.2, 1.3, 1.6, 1.7, 2.2 đến 2.7, 3.2 đến 3.6 và 3.8. Sau đó đọc Mục 5.2 đến 5.5, 6.2 đến 6.4, 6.6, 6.7, 11.6 và 12.2 đến 12.7.
