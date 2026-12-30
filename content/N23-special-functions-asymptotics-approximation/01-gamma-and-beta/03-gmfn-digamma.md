@@ -6,10 +6,13 @@ title: The digamma function
 
 Products are hard to differentiate, and sums are easy. The logarithmic derivative turns the product of $\Gamma$ into a sum. By @cor:gz-gamma-no-zeros, $\Gamma$ has no zeros, so the quotient in the next definition is holomorphic.
 
-::: definition def:gmfn-digamma (Digamma function) {lean="none: the tie to Complex.digamma comes with the Lean module"}
+::: definition def:gmfn-digamma (Digamma function)
 The **digamma function** is
 $$ \psi(z) = \frac{\Gamma'(z)}{\Gamma(z)} , \qquad z \in \mathbb{C} \setminus \{0, -1, -2, \dots\} . $$ {#eq:gmfn-digamma}
 Its derivatives $\psi', \psi'', \dots$ are the **polygamma functions**. We write $\psi^{(m)}$ for the derivative of order $m \ge 1$. The first one, $\psi'$, has the name *trigamma function*.
+:::
+
+::: lean def:gmfn-digamma
 :::
 
 ::: theorem thm:gmfn-digamma-series (The series of the digamma function)
@@ -65,13 +68,16 @@ This is the least value of $\Gamma$ on $(0, \infty)$.
 
 ## Reflection and the logarithm of the gamma function
 
-::: proposition prop:gmfn-digamma-reflection (Reflection for the digamma function) {lean="none: the tie to Complex.digamma_one_sub comes with the Lean module"}
+::: proposition prop:gmfn-digamma-reflection (Reflection for the digamma function)
 For $z \in \mathbb{C} \setminus \mathbb{Z}$,
 $$ \psi(1 - z) - \psi(z) = \pi \cot \pi z . $$ {#eq:gmfn-digamma-reflection}
 :::
 
 ::: proof
 Take the logarithmic derivative of both sides of $\Gamma(z) \Gamma(1 - z) = \pi / \sin \pi z$ (@thm:gz-reflection). The left side gives $\psi(z) - \psi(1 - z)$, and the right side gives $-\pi \cot \pi z$.
+:::
+
+::: lean prop:gmfn-digamma-reflection
 :::
 
 Both series of $\psi$ in this formula are series of fractions, and together they are the partial fractions of the cotangent (@prop:ent-cotangent).

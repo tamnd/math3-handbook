@@ -6,14 +6,17 @@ title: Nörlund means and agreement
 
 The means $(C, k)$ have the weights $A_{n-j}^{k-1}$ in @eq:smby-cesaro-partial, one fixed sequence that is read backward. This works for other sequences too.
 
-::: definition def:smby-norlund (Nörlund mean) {lean="none: Mathlib has no summability methods for divergent series"}
+::: definition def:smby-norlund (Nörlund mean)
 Let $p_0 > 0$, $p_n \ge 0$ for $n \ge 1$, and $P_n = p_0 + \dots + p_n$. The **Nörlund mean** of $(s_n)$ with the weights $p = (p_n)$ is
 $$ t_n = \frac{1}{P_n} \sum_{k=0}^{n} p_{n-k} \, s_k . $$ {#eq:smby-norlund}
 :::
 
+::: lean def:smby-norlund
+:::
+
 For $k > 0$ the weights $p_n = A_n^{k-1}$ give $P_n = A_n^k$ by @eq:smby-convolution, and the Nörlund means are the means $(C, k)$. This includes the orders $0 < k < 1$. For $-1 < k < 0$ some weights are negative, and the definition does not apply. With $p_n = 1$ we have the usual Cesàro means.
 
-::: theorem thm:smby-norlund-regular (Regular Nörlund means) {lean="none: Mathlib has no summability methods for divergent series"}
+::: theorem thm:smby-norlund-regular (Regular Nörlund means)
 The Nörlund method with the weights $p$ is regular if and only if $\frac{p_n}{P_n} \to 0$.
 :::
 
@@ -21,6 +24,9 @@ The Nörlund method with the weights $p$ is regular if and only if $\frac{p_n}{P
 The matrix is $a_{nk} = \frac{p_{n-k}}{P_n}$ for $k \le n$. Its entries are $\ge 0$ and each row has the sum 1. So conditions 1 and 3 of @thm:smby-silverman-toeplitz always hold, and the method is regular exactly if each column tends to 0. Column 0 is $\frac{p_n}{P_n}$. So the condition is necessary. If it holds, then for each $k$ and $n \ge k$
 $$ 0 \le \frac{p_{n-k}}{P_n} \le \frac{p_{n-k}}{P_{n-k}} \to 0 , $$
 because $P_n \ge P_{n-k}$.
+:::
+
+::: lean thm:smby-norlund-regular
 :::
 
 For $p_n = 2^n$ we have $\frac{p_n}{P_n} \to \frac12$, and the method is not regular. It gives too much weight to $s_0$, for every $n$. For $p_n = \frac{1}{n + 1}$ it is regular, because $P_n \to \infty$.

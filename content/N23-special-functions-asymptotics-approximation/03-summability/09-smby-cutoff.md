@@ -66,7 +66,7 @@ Could a cleverer method give the series $1 + 2 + 3 + \cdots$ the sum $-\frac{1}{
 
 A summability method $M$ is *linear* if the series that it sums form a vector space and its sum is a linear function on this space. It is *stable* if, for each series, $M$ sums $a_0 + a_1 + a_2 + \cdots$ to $s$ exactly if it sums $a_1 + a_2 + a_3 + \cdots$ to $s - a_0$. A method gives a series at most one sum, by definition.
 
-::: proposition prop:smby-no-sum (No sum for 1 + 2 + 3 + ...) {lean="none: Mathlib has no summability methods for divergent series"}
+::: proposition prop:smby-no-sum (No sum for 1 + 2 + 3 + ...)
 Let $M$ be a linear and stable summability method. Then $M$ gives no sum to $1 + 1 + 1 + \cdots$ and no sum to $1 + 2 + 3 + \cdots$.
 :::
 
@@ -74,6 +74,9 @@ Let $M$ be a linear and stable summability method. Then $M$ gives no sum to $1 +
 Suppose that $1 + 1 + 1 + \cdots$ has the sum $t$. Without its first term it is the same series, and by stability its sum is $t - 1$. So $t = t - 1$, which is false.
 
 Suppose that $1 + 2 + 3 + \cdots$ has the sum $s$. By stability $2 + 3 + 4 + \cdots$ has the sum $s - 1$. The difference of the two series, term by term, is $1 + 1 + 1 + \cdots$, and by linearity it has the sum $-1$. But we saw that it has no sum.
+:::
+
+::: lean prop:smby-no-sum
 :::
 
 The proposition does not need that $M$ is regular. It covers Abel's method, the methods of Cesàro and Euler and every other method with these two properties. The methods $(C, k)$ are stable because $A_{n+1}^k / A_n^k \to 1$. So the equation "$1 + 2 + 3 + \cdots = -\frac{1}{12}$" is false for every such notion of a sum. What is true are two other statements: $\zeta(-1) = -\frac{1}{12}$, where $\zeta$ is a holomorphic function that is not given by $\sum n^{-s}$ at $s = -1$, and @eq:smby-smooth-cutoff.

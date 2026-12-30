@@ -1,7 +1,7 @@
 ---
 title: "Trung bình Cesàro mọi cấp"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/03-smby-cesaro-order.md
-source_hash: "3484707d"
+source_hash: "fe0b0a66"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,10 +19,13 @@ $$ \sum_{j=0}^{n} A_{n-j}^{a} A_j^{b} = A_n^{a + b + 1} , \qquad a, b \in \mathb
 Để biết độ lớn của các số này, ta dùng giới hạn Gauss @eq:gz-gauss tại $z = k + 1$. Giới hạn này cho
 $$ A_n^k \sim \frac{n^k}{\Gamma(k + 1)} , \qquad n \to \infty , \quad k \ne -1, -2, \dots $$ {#eq:smby-binomial-size}
 
-::: definition def:smby-cesaro-order (Trung bình Cesàro cấp k) {lean="none: Mathlib chỉ có trung bình Cesàro cấp 1"}
+::: definition def:smby-cesaro-order (Trung bình Cesàro cấp k)
 Cho $k > -1$ là một số thực. **Trung bình Cesàro cấp $k$** của chuỗi $\sum a_n$ là
 $$ \sigma_n^k = \frac{1}{A_n^k} \sum_{j=0}^{n} A_{n-j}^k a_j . $$ {#eq:smby-cesaro-order}
 Chuỗi này *khả tổng $(C, k)$* với tổng $s$ nếu $\sigma_n^k \to s$ khi $n \to \infty$.
+:::
+
+::: lean def:smby-cesaro-order
 :::
 
 Chỉ số $k$ trong $\sigma_n^k$ là cấp chứ không phải một số mũ. Ta viết $S_n^k = \sum_{j \le n} A_{n-j}^k a_j$ cho tử số, nên $S_n^0 = s_n$ là tổng riêng. Hàm sinh cho thấy các tử số này thay đổi ra sao. Nếu $\sum a_n x^n$ hội tụ với $|x|$ nhỏ thì

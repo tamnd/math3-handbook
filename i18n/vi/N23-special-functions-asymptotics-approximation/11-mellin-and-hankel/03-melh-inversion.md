@@ -1,7 +1,7 @@
 ---
 title: "Phép nghịch đảo và công thức Parseval"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/03-melh-inversion.md
-source_hash: "ed8d2cd1"
+source_hash: "03be3efc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Nhờ @eq:melh-fourier, ta có thể dùng những gì đã biết về biến đổi Fourier. Việc duy nhất phải làm là theo dõi thừa số $2\pi$ và lũy thừa $x^{-c}$.
 
-::: theorem thm:melh-inversion (Định lý nghịch đảo Mellin) {lean="none: Mathlib có định lý nghịch đảo của biến đổi Mellin; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:melh-inversion (Định lý nghịch đảo Mellin)
 Cho $c$ thực. Cho $f$ liên tục trên $(0, \infty)$ với $\int_0^\infty |f(x)| \, x^{c-1} \, dx < \infty$, và giả sử $\int_{-\infty}^\infty |f^*(c + it)| \, dt < \infty$. Khi đó với mọi $x > 0$
 $$ f(x) = \frac{1}{2\pi i} \int_{c - i\infty}^{c + i\infty} f^*(s) \, x^{-s} \, ds . $$ {#eq:melh-inversion}
 :::
@@ -19,6 +19,9 @@ $$ f(x) = \frac{1}{2\pi i} \int_{c - i\infty}^{c + i\infty} f^*(s) \, x^{-s} \, 
 Hàm $h_c(u) = f(e^{-u}) e^{-cu}$ liên tục. Với $x = e^{-u}$ ta có $\int |h_c(u)| \, du = \int_0^\infty |f(x)| x^{c-1} \, dx < \infty$. Theo @eq:melh-fourier, $\hat h_c(\xi) = f^*(c + 2\pi i\xi)$, và hàm này khả tích theo $\xi$. Vậy @thm:ftr-inversion, phần 2, đúng tại mọi $u$:
 $$ f(e^{-u}) \, e^{-cu} = \int_{-\infty}^\infty f^*(c + 2\pi i\xi) \, e^{2\pi i u\xi} \, d\xi = \frac{1}{2\pi} \int_{-\infty}^\infty f^*(c + it) \, e^{iut} \, dt . $$
 Ta nhân với $e^{cu} = x^{-c}$ và dùng $e^{iut} = x^{-it}$. Với $s = c + it$, $ds = i \, dt$, đây chính là @eq:melh-inversion.
+:::
+
+::: lean thm:melh-inversion
 :::
 
 Tên gọi **định lý nghịch đảo Mellin** được dùng cho phát biểu này và cho các dạng có điều kiện yếu hơn của phát biểu này. Nếu $f^*$ không khả tích trên đường thẳng, ta có thể lấy giới hạn của các tích phân trên $|t| \le T$ tại những điểm mà ở gần đó $f$ có biến phân bị chặn, như trong @thm:lopc-bromwich. Một hệ quả của định lý là: hai hàm liên tục có cùng một biến đổi trên một đường thẳng $\operatorname{Re} s = c$ thì bằng nhau. Hiệu của hai hàm có biến đổi bằng 0, và hàm 0 khả tích.

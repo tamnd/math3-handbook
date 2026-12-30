@@ -6,7 +6,7 @@ title: The formula
 
 On one interval $[k - 1, k]$ we integrate by parts with the function $x - k + \frac12$, which is $\tilde B_1(x)$ except at $x = k$. The boundary terms are the values of $f$ at the two ends, each with the weight $\frac12$. All further steps are integrations by parts with $\tilde B_2, \tilde B_3, \dots$
 
-::: theorem thm:eums-euler-maclaurin (Euler-Maclaurin summation) {lean="none: Mathlib has no Euler-Maclaurin formula with a remainder of order m"}
+::: theorem thm:eums-euler-maclaurin (Euler-Maclaurin summation)
 Let $a < b$ be integers, let $m \ge 1$, and let $f \colon [a, b] \to \mathbb{C}$ have $m$ continuous derivatives. Then
 $$ \sum_{k=a+1}^{b} f(k) = \int_a^b f(x) \, dx + \sum_{j=1}^{m} \frac{(-1)^j B_j}{j!} \Big( f^{(j-1)}(b) - f^{(j-1)}(a) \Big) + \frac{(-1)^{m+1}}{m!} \int_a^b \tilde B_m(x) f^{(m)}(x) \, dx . $$ {#eq:eums-euler-maclaurin}
 :::
@@ -23,6 +23,9 @@ Since $(-1)^1 B_1 = \frac12$, this is the formula for $m = 1$.
 *From $m$ to $m + 1$.* Let $f$ have $m + 1$ continuous derivatives, and let the formula hold for $m$. The function $\frac{1}{m+1} \tilde B_{m+1}$ is continuous, because $m + 1 \ge 2$. By @eq:eums-periodic-derivative its derivative is $\tilde B_m$ except at the integers. So we can integrate by parts over each $[k - 1, k]$, and the boundary terms at the integers inside $(a, b)$ cancel:
 $$ \int_a^b \tilde B_m f^{(m)} \, dx = \frac{B_{m+1}}{m + 1} \Big( f^{(m)}(b) - f^{(m)}(a) \Big) - \frac{1}{m + 1} \int_a^b \tilde B_{m+1} f^{(m+1)} \, dx . $$
 We used that $\tilde B_{m+1}$ has the value $B_{m+1}$ at each integer. After multiplication by $\frac{(-1)^{m+1}}{m!}$ the first part is the term $j = m + 1$, and the second part is the new remainder.
+:::
+
+::: lean thm:eums-euler-maclaurin
 :::
 
 The method that replaces a sum by the right side of @eq:eums-euler-maclaurin is **Euler-Maclaurin summation**. The factor $(-1)^j$ matters only for $j = 1$, since the other $B_j$ with odd $j$ are 0. If we add $f(a)$ on both sides and take an even order $2m$, the formula has the form that we use most often:

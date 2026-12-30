@@ -6,7 +6,7 @@ title: Inversion and Parseval's formula
 
 By @eq:melh-fourier we can use what we know about the Fourier transform. The only work is to follow the factor $2\pi$ and the power $x^{-c}$.
 
-::: theorem thm:melh-inversion (Mellin inversion theorem) {lean="none: Mathlib has the theorem as mellinInv_mellin_eq; the tie comes with the Lean file of the volume"}
+::: theorem thm:melh-inversion (Mellin inversion theorem)
 Let $c$ be real. Let $f$ be continuous on $(0, \infty)$ with $\int_0^\infty |f(x)| \, x^{c-1} \, dx < \infty$, and let $\int_{-\infty}^\infty |f^*(c + it)| \, dt < \infty$. Then for every $x > 0$
 $$ f(x) = \frac{1}{2\pi i} \int_{c - i\infty}^{c + i\infty} f^*(s) \, x^{-s} \, ds . $$ {#eq:melh-inversion}
 :::
@@ -15,6 +15,9 @@ $$ f(x) = \frac{1}{2\pi i} \int_{c - i\infty}^{c + i\infty} f^*(s) \, x^{-s} \, 
 The function $h_c(u) = f(e^{-u}) e^{-cu}$ is continuous. With $x = e^{-u}$ we have $\int |h_c(u)| \, du = \int_0^\infty |f(x)| x^{c-1} \, dx < \infty$. By @eq:melh-fourier, $\hat h_c(\xi) = f^*(c + 2\pi i\xi)$, and this is integrable in $\xi$. So @thm:ftr-inversion, part 2, holds at every $u$:
 $$ f(e^{-u}) \, e^{-cu} = \int_{-\infty}^\infty f^*(c + 2\pi i\xi) \, e^{2\pi i u\xi} \, d\xi = \frac{1}{2\pi} \int_{-\infty}^\infty f^*(c + it) \, e^{iut} \, dt . $$
 We multiply by $e^{cu} = x^{-c}$ and use $e^{iut} = x^{-it}$. With $s = c + it$, $ds = i \, dt$ this is @eq:melh-inversion.
+:::
+
+::: lean thm:melh-inversion
 :::
 
 The name **Mellin inversion theorem** is used for this statement and for its versions with weaker conditions. If $f^*$ is not integrable on the line, one can take the limit of the integrals over $|t| \le T$ at points near which $f$ has bounded variation, as in @thm:lopc-bromwich. One consequence of the theorem is that two continuous functions with the same transform on one line $\operatorname{Re} s = c$ are equal. Their difference has the transform 0, which is integrable.

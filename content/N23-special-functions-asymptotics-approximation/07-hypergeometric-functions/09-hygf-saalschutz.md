@@ -4,10 +4,13 @@ title: Sums with three parameters, and computing
 
 ## More parameters
 
-::: definition def:hygf-general (The generalized hypergeometric series) {lean="none: Mathlib has the series divided by gamma factors as Complex.regularizedHGFun; the tie comes with the Lean file of the volume"}
+::: definition def:hygf-general (The generalized hypergeometric series)
 Let $p, q \ge 0$, and let no $c_j$ be in $\{0, -1, -2, \dots\}$. The **generalized hypergeometric series** is
 $$ {}_pF_q(a_1, \dots, a_p; c_1, \dots, c_q; z) = \sum_{n=0}^{\infty} \frac{(a_1)_n \cdots (a_p)_n}{(c_1)_n \cdots (c_q)_n \, n!} \, z^n $$ {#eq:hygf-general}
 for all $z$ for which it converges.
+:::
+
+::: lean def:hygf-general
 :::
 
 So $F = {}_2F_1$ and $M = {}_1F_1$. By the ratio test the series converges for all $z$ if $p \le q$, and for $|z| < 1$ if $p = q + 1$. If $p > q + 1$, it converges only at 0, unless it ends. If some $a_j = -n$ is an integer $\le 0$, the sum ends at the index $n$, and then we allow each $c_j$ that is not in $\{0, -1, \dots, -(n - 1)\}$. The method of @sec:hygf-transformations works for each sum in which the quotient of two terms is a rational function of $k$.

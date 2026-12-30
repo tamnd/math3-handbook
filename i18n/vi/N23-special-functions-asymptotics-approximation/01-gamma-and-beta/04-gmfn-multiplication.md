@@ -1,7 +1,7 @@
 ---
 title: "Công thức nhân Gauss"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/04-gmfn-multiplication.md
-source_hash: "e128118c"
+source_hash: "1a3bdcba"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,15 @@ $$ \prod_{k=0}^{m-1} \Gamma \Big( z + \frac km \Big) = (2\pi)^{\frac{m-1}{2}} \,
 
 Chứng minh cần một hằng số, và ta tính hằng số này trước.
 
-::: lemma lem:gmfn-sine-product (Một tích các sin) {lean="none: Mathlib không có tích này"}
+::: lemma lem:gmfn-sine-product (Một tích các sin)
 Với mỗi số nguyên $m \ge 1$, $\displaystyle \prod_{k=1}^{m-1} \sin \frac{\pi k}{m} = \frac{m}{2^{m-1}}$.
 :::
 
 ::: proof
 Đặt $\omega = e^{2\pi i/m}$. Các nghiệm của $w^m - 1$ là $m$ số khác nhau $\omega^k$ với $0 \le k < m$. Ta chia $w^m - 1 = \prod_{k=0}^{m-1} (w - \omega^k)$ cho $w - 1$ và được $1 + w + \dots + w^{m-1} = \prod_{k=1}^{m-1} (w - \omega^k)$. Tại $w = 1$ đẳng thức này trở thành $m = \prod_{k=1}^{m-1} (1 - \omega^k)$. Vì $|1 - e^{i\theta}| = 2 |\sin \frac\theta2|$, môđun của thừa số thứ $k$ là $2 \sin \frac{\pi k}{m} > 0$.
+:::
+
+::: lean lem:gmfn-sine-product
 :::
 
 ::: proof (của @thm:gmfn-multiplication)

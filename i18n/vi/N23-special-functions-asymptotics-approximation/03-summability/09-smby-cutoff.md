@@ -1,7 +1,7 @@
 ---
 title: "Con số -1/12"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/09-smby-cutoff.md
-source_hash: "2688803d"
+source_hash: "c24df354"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Liệu một phương pháp khéo léo hơn có thể gán cho chuỗi $1 + 2 + 
 
 Một phương pháp khả tổng $M$ là *tuyến tính* nếu các chuỗi mà nó lấy được tổng lập thành một không gian vectơ và tổng của nó là một hàm tuyến tính trên không gian này. Phương pháp là *ổn định* nếu, với mỗi chuỗi, $M$ gán cho $a_0 + a_1 + a_2 + \cdots$ tổng $s$ khi và chỉ khi nó gán cho $a_1 + a_2 + a_3 + \cdots$ tổng $s - a_0$. Theo định nghĩa, một phương pháp gán cho một chuỗi nhiều nhất một tổng.
 
-::: proposition prop:smby-no-sum (Không có tổng cho 1 + 2 + 3 + ...) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: proposition prop:smby-no-sum (Không có tổng cho 1 + 2 + 3 + ...)
 Cho $M$ là một phương pháp khả tổng tuyến tính và ổn định. Khi đó $M$ không gán tổng nào cho $1 + 1 + 1 + \cdots$ và không gán tổng nào cho $1 + 2 + 3 + \cdots$.
 :::
 
@@ -78,6 +78,9 @@ Cho $M$ là một phương pháp khả tổng tuyến tính và ổn định. Kh
 Giả sử $1 + 1 + 1 + \cdots$ có tổng $t$. Bỏ số hạng đầu tiên, ta vẫn được chính chuỗi đó, và theo tính ổn định, tổng của nó là $t - 1$. Vậy $t = t - 1$, và điều này sai.
 
 Giả sử $1 + 2 + 3 + \cdots$ có tổng $s$. Theo tính ổn định, $2 + 3 + 4 + \cdots$ có tổng $s - 1$. Hiệu của hai chuỗi này, lấy theo từng số hạng, là $1 + 1 + 1 + \cdots$, và theo tính tuyến tính, chuỗi hiệu có tổng $-1$. Nhưng ta đã thấy rằng chuỗi này không có tổng.
+:::
+
+::: lean prop:smby-no-sum
 :::
 
 Mệnh đề không cần giả thiết $M$ là chính quy. Mệnh đề áp dụng cho phương pháp Abel, các phương pháp Cesàro và Euler, và mọi phương pháp khác có hai tính chất này. Các phương pháp $(C, k)$ ổn định vì $A_{n+1}^k / A_n^k \to 1$. Vậy đẳng thức “$1 + 2 + 3 + \cdots = -\frac{1}{12}$” là sai đối với mọi khái niệm tổng như vậy. Điều đúng là hai phát biểu khác: $\zeta(-1) = -\frac{1}{12}$, trong đó $\zeta$ là một hàm chỉnh hình mà tại $s = -1$ không được cho bởi $\sum n^{-s}$, và @eq:smby-smooth-cutoff.

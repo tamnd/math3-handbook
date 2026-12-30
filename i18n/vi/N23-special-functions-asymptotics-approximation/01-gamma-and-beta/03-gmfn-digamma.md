@@ -1,7 +1,7 @@
 ---
 title: "Hàm digamma"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/03-gmfn-digamma.md
-source_hash: "3b078b7b"
+source_hash: "7240f670"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,10 +10,13 @@ reviewed_by: ""
 
 Tích thì khó lấy đạo hàm, còn tổng thì dễ. Đạo hàm lôgarit biến tích của $\Gamma$ thành một tổng. Theo @cor:gz-gamma-no-zeros, $\Gamma$ không có không điểm, nên thương trong định nghĩa sau đây chỉnh hình.
 
-::: definition def:gmfn-digamma (Hàm digamma) {lean="none: liên kết với định nghĩa tương ứng của Mathlib sẽ có cùng với mô-đun Lean"}
+::: definition def:gmfn-digamma (Hàm digamma)
 **Hàm digamma** là
 $$ \psi(z) = \frac{\Gamma'(z)}{\Gamma(z)} , \qquad z \in \mathbb{C} \setminus \{0, -1, -2, \dots\} . $$ {#eq:gmfn-digamma}
 Các đạo hàm $\psi', \psi'', \dots$ của nó là **các hàm polygamma**. Ta viết $\psi^{(m)}$ cho đạo hàm cấp $m \ge 1$. Hàm đầu tiên, $\psi'$, có tên là *hàm trigamma*.
+:::
+
+::: lean def:gmfn-digamma
 :::
 
 ::: theorem thm:gmfn-digamma-series (Chuỗi của hàm digamma)
@@ -69,13 +72,16 @@ $$ x_0 = 1.4616321450 , \qquad \Gamma(x_0) = 0.8856031944 . $$
 
 ## Công thức phản xạ và lôgarit của hàm gamma
 
-::: proposition prop:gmfn-digamma-reflection (Công thức phản xạ của hàm digamma) {lean="none: liên kết với kết quả tương ứng của Mathlib sẽ có cùng với mô-đun Lean"}
+::: proposition prop:gmfn-digamma-reflection (Công thức phản xạ của hàm digamma)
 Với $z \in \mathbb{C} \setminus \mathbb{Z}$,
 $$ \psi(1 - z) - \psi(z) = \pi \cot \pi z . $$ {#eq:gmfn-digamma-reflection}
 :::
 
 ::: proof
 Lấy đạo hàm lôgarit của cả hai vế của $\Gamma(z) \Gamma(1 - z) = \pi / \sin \pi z$ (@thm:gz-reflection). Vế trái cho $\psi(z) - \psi(1 - z)$, và vế phải cho $-\pi \cot \pi z$.
+:::
+
+::: lean prop:gmfn-digamma-reflection
 :::
 
 Cả hai chuỗi của $\psi$ trong công thức này là các chuỗi phân thức, và gộp lại chúng là khai triển của côtang thành phân thức đơn giản (@prop:ent-cotangent).

@@ -1,7 +1,7 @@
 ---
 title: "Các phép toán"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/03-asxp-operations.md
-source_hash: "9751787a"
+source_hash: "230dfb88"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Những phép tính nào với chuỗi lũy thừa hội tụ vẫn đúng đối với khai triển? Các phép tính đại số thì vẫn đúng. Ta phát biểu chúng cho các lũy thừa của $\frac1z$ khi $z \to \infty$. Với $z$ thay cho $\frac1z$, chúng đúng khi $z \to 0$, và với $D$ là một hình quạt, chúng đúng đều trong hình quạt này.
 
-::: proposition prop:asxp-algebra (Tổng, tích và thương) {lean="none: Mathlib không có khai triển tiệm cận"}
+::: proposition prop:asxp-algebra (Tổng, tích và thương)
 Cho $f \sim \sum_{n \ge 0} a_n z^{-n}$ và $g \sim \sum_{n \ge 0} b_n z^{-n}$ khi $z \to \infty$ trong $D$.
 
 1. Với $\alpha, \beta \in \mathbb{C}$, ta có $\alpha f + \beta g \sim \sum_{n \ge 0} (\alpha a_n + \beta b_n) z^{-n}$.
@@ -29,6 +29,9 @@ Cố định $N \ge 0$. Gọi $f_N$ và $g_N$ là tổng các số hạng với 
 *Phần 3.* Vì $g \to b_0 \ne 0$, có $r$ sao cho $|g(z)| \ge \frac12 |b_0|$ với mọi $z \in D$ thỏa mãn $|z| > r$. Định nghĩa $d_n$ bằng @eq:asxp-quotient, và đặt $q_N = \sum_{n<N} d_n z^{-n}$. Các số $d_n$ thỏa mãn $\sum_{k=0}^{n} b_k d_{n-k} = a_n$ với mọi $n$. Vậy đa thức $g_N q_N$ theo $\frac1z$ có các hệ số $a_n$ với $n < N$, và $g_N q_N = f_N + O(z^{-N})$. Vì $q_N$ bị chặn ở gần $\infty$,
 $$ f - g q_N = (f - f_N) + (f_N - g_N q_N) - (g - g_N) q_N = O(z^{-N}) . $$
 Ta chia cho $g$, và $\frac1g$ bị chặn ở gần $\infty$. Vậy $\frac fg - q_N = O(z^{-N})$.
+:::
+
+::: lean prop:asxp-algebra
 :::
 
 ::: example ex:asxp-quotient (Thương 1/S)

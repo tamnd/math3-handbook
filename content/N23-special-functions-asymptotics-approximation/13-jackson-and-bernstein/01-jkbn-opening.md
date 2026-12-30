@@ -22,7 +22,7 @@ To halve the error we must take $n$ four times as large. So the error has the si
 
 Two theorems explain the table. Let $\omega(f, \delta)$ be the [[modulus-of-continuity]] of $f$, that is, the largest value of $|f(x) - f(y)|$ for $|x - y| \le \delta$ (@def:mcont-modulus).
 
-::: theorem thm:jkbn-popoviciu (Popoviciu) {lean="none: Mathlib has the uniform convergence as bernsteinApproximation_uniform and no rate; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-popoviciu (Popoviciu)
 Let $f \in C[0, 1]$ and $n \ge 1$. Then $|B_n f(x) - f(x)| \le \frac32 \, \omega \big( f, n^{-1/2} \big)$ for all $x \in [0, 1]$.
 :::
 
@@ -33,9 +33,12 @@ By the inequality of Cauchy and Schwarz and @lem:fs-bernstein-moments the sum is
 $$ \Big( \sum_{k=0}^n \Big( \frac kn - x \Big)^2 b_{n,k}(x) \Big)^{1/2} = \Big( \frac{x (1 - x)}{n} \Big)^{1/2} \le \frac{1}{2 \sqrt n} . $$
 :::
 
+::: lean thm:jkbn-popoviciu
+:::
+
 For $|x - \frac12|$ the theorem gives the bound $\frac32 n^{-1/2}$, and the true error is about $0.4 \, n^{-1/2}$. A smoother function does better, but only up to a limit.
 
-::: theorem thm:jkbn-voronovskaya (Voronovskaya) {lean="none: Mathlib has no asymptotic formula for Bernstein polynomials; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-voronovskaya (Voronovskaya)
 Let $f$ be bounded on $[0, 1]$, and suppose that $f''(x)$ exists at a point $x \in [0, 1]$. Then
 $$ \lim_{n \to \infty} n \big( B_n f(x) - f(x) \big) = \frac{x (1 - x)}{2} f''(x) . $$
 :::
@@ -53,6 +56,9 @@ We put $r(x) = 0$. The function $r$ is small near $x$. Away from $x$ it is bound
 $$ n \big( B_n f(x) - f(x) \big) = \frac X2 f''(x) + n \sum_{k=0}^n r \Big( \frac kn \Big) \Big( \frac kn - x \Big)^2 b_{n,k}(x) . $$
 
 *The last sum.* Let $\varepsilon > 0$, and choose $\delta > 0$ with $|r(y)| \le \varepsilon$ for $|y - x| \le \delta$. The terms with $|\frac kn - x| \le \delta$ give at most $\varepsilon n \cdot \frac{\mu_2}{n^2} \le \varepsilon$. In the other terms $(\frac kn - x)^2 \le \delta^{-2} (\frac kn - x)^4$. So they give at most $n R \, \delta^{-2} \, \frac{\mu_4}{n^4} \le \frac{R}{n \delta^2}$, which tends to 0.
+:::
+
+::: lean thm:jkbn-voronovskaya
 :::
 
 ::: example ex:jkbn-voronovskaya (The exponential function at $\frac12$)

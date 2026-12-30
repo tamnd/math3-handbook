@@ -1,7 +1,7 @@
 ---
 title: "Phép chia trên một tập compact các tần số"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/04-taub-division.md
-source_hash: "bab04f20"
+source_hash: "68adce02"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,12 @@ reviewed_by: ""
 
 Định lý Wiener bắt đầu từ một trung bình $k * h$ và cần các trung bình $g * h$ khác, với $h$ là một hàm đo được bị chặn và $k, g \in L^1(\mathbb{R})$. Nếu $g = k * u$ với $u \in L^1(\mathbb{R})$ thì $g * h = u * (k * h)$, và ta biết đủ. Vậy câu hỏi là: những hàm $g$ nào trong $L^1(\mathbb{R})$ có dạng $k * u$? Đối với các biến đổi, phương trình là $\hat g = \hat k \hat u$, nên ta phải chia cho $\hat k$ mà vẫn ở trong tập các biến đổi của các hàm thuộc $L^1(\mathbb{R})$. Mục này thực hiện phép chia khi $\hat g$ bằng 0 ở ngoài một đoạn compact. Trước hết ta cần các hàm có biến đổi là hình tam giác và hình thang.
 
-::: definition def:taub-fejer-kernel (Nhân Fejér trên đường thẳng) {lean="none: Mathlib không có nhân Fejér"}
+::: definition def:taub-fejer-kernel (Nhân Fejér trên đường thẳng)
 Với $\lambda > 0$, đặt
 $$ F_\lambda(x) = \lambda \Big( \frac{\sin \pi \lambda x}{\pi \lambda x} \Big)^2 \quad (x \ne 0) , \qquad F_\lambda(0) = \lambda . $$
+:::
+
+::: lean def:taub-fejer-kernel
 :::
 
 Đây là hàm trên $\mathbb{R}$ tương tự với [[fejer-kernel|nhân Fejér]] trên đường tròn. Hàm này thỏa mãn

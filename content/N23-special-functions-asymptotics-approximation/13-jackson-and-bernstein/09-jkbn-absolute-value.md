@@ -6,7 +6,7 @@ title: The function $|x|$ and Bernstein's constant
 
 In @sec:chba-rational rational functions approximate $|x|$ with an error below $3 e^{-\sqrt n}$. We can now say precisely how much worse polynomials are.
 
-::: proposition prop:jkbn-absolute (The size of $E_n(|x|)$) {lean="none: Mathlib has no rate of approximation; the proof comes with the Lean file of the volume"}
+::: proposition prop:jkbn-absolute (The size of $E_n(|x|)$)
 For all $n \ge 0$
 $$ \frac{1}{4\pi (n+1)} \le E_n(|x|) \le \frac{\pi}{2(n+1)} . $$
 :::
@@ -27,6 +27,9 @@ $$ \frac2\pi \sum_{|l| \le n, \ l \text{ odd}} \Big( 1 - \frac{|l|}{n+1} \Big) \
 All terms have the same sign. The function $\frac{1}{x^2 - 1}$ is convex for $x > 1$. So the terms with $l$ and $-l$ together do not grow if we replace $l$ by 0 in the denominator, which becomes $(2n+1)^2 - 1 = 4n(n+1)$. The sum of the numbers $1 - \frac{|l|}{n+1}$ over odd $l$ is $\frac{n+1}{2}$ for odd $n$ and $\frac{n(n+2)}{2(n+1)}$ for even $n$. It is at least $\frac n2$. For $n \ge 1$ we get
 $$ E_n(|x|) \ge \frac2\pi \cdot \frac n2 \cdot \frac{1}{4n(n+1)} = \frac{1}{4\pi(n+1)} . $$
 For $n = 0$ the error is $\frac12$.
+:::
+
+::: lean prop:jkbn-absolute
 :::
 
 @cor:jkbn-inverse-smooth gives a weaker statement without a computation. If $E_n(|x|)$ were $O(n^{-1-\alpha})$ for some $\alpha > 0$, then $|\cos \theta|$ would have a derivative at $\frac\pi2$, and it has none.

@@ -4,9 +4,12 @@ title: The series, an integral, and the value at 1
 
 ## The definition
 
-::: definition def:hygf-gauss (The hypergeometric function) {lean="none: Mathlib has the function as ordinaryHypergeometric; the tie comes with the Lean file of the volume"}
+::: definition def:hygf-gauss (The hypergeometric function)
 Let $a, b, c \in \mathbb{C}$, and let $c$ not be in $\{0, -1, -2, \dots\}$. For $|z| < 1$ the **hypergeometric function** with the parameters $a$, $b$, $c$ is
 $$ F(a, b; c; z) = \sum_{n=0}^{\infty} \frac{(a)_n (b)_n}{(c)_n \, n!} \, z^n = 1 + \frac{ab}{c} \, z + \frac{a (a + 1) \, b (b + 1)}{c (c + 1) \cdot 2} \, z^2 + \cdots . $$ {#eq:hygf-gauss}
+:::
+
+::: lean def:hygf-gauss
 :::
 
 The condition on $c$ says that no denominator is 0. Many books write ${}_2F_1$ in place of $F$, for two parameters above and one below. Let $u_n$ be the coefficient of $z^n$. The quotient $\frac{u_{n+1}}{u_n} = \frac{(n + a)(n + b)}{(n + c)(n + 1)}$ tends to 1. So the radius of convergence is 1, with one exception. If $a$ or $b$ is one of the numbers $0, -1, -2, \dots$, then $u_n = 0$ from some $n$ on, and $F$ is a polynomial in $z$. For example,

@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp Borel"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/05-smby-borel.md
-source_hash: "40ee8908"
+source_hash: "e8738526"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,12 +10,15 @@ reviewed_by: ""
 
 Công thức $n! = \int_0^\infty e^{-t} t^n \, dt$ cho $a_n = \int_0^\infty e^{-t} \frac{a_n t^n}{n!} \, dt$. Nếu ta đổi được thứ tự của tổng và tích phân thì tổng của chuỗi sẽ là $\int_0^\infty e^{-t} \sum \frac{a_n t^n}{n!} \, dt$. Đối với một chuỗi phân kỳ, việc đổi thứ tự này là sai. Nhưng tích phân mới vẫn có thể hội tụ, vì phép chia cho $n!$ làm các số hạng nhỏ đi. Borel đã dùng con số này làm định nghĩa của một tổng.
 
-::: definition def:smby-borel (Tổng Borel) {lean="none: Mathlib không có phép lấy tổng Borel"}
+::: definition def:smby-borel (Tổng Borel)
 Cho $\sum a_n$ là một chuỗi sao cho
 $$ a(t) = \sum_{n=0}^{\infty} \frac{a_n t^n}{n!} $$
 hội tụ với mọi $t \ge 0$. Chuỗi này *khả tổng Borel* nếu giới hạn
 $$ s = \lim_{T \to \infty} \int_0^T e^{-t} a(t) \, dt $$ {#eq:smby-borel}
 tồn tại. Số $s$ là **tổng Borel** của chuỗi.
+:::
+
+::: lean def:smby-borel
 :::
 
 Một chuỗi lũy thừa hội tụ với mọi $t \ge 0$ thì hội tụ với mọi $t$ phức, nên $a(t)$ là một hàm nguyên.
@@ -35,12 +38,15 @@ Vậy hai dạng khác nhau một lượng $e^{-T} a(T)$. Ký hiệu tích phân
 
 Vậy dạng tích phân lấy được tổng của nhiều chuỗi hơn, và không bao giờ mâu thuẫn với dạng mũ. Ở đây, cụm từ “khả tổng Borel” luôn chỉ dạng tích phân.
 
-::: theorem thm:smby-borel-regular (Phương pháp Borel là chính quy) {lean="none: Mathlib không có phép lấy tổng Borel"}
+::: theorem thm:smby-borel-regular (Phương pháp Borel là chính quy)
 Cho $\sum a_n$ hội tụ với tổng $s$. Khi đó $a(t)$ hội tụ với mọi $t$, $e^{-T} S(T) \to s$ khi $T \to \infty$, và chuỗi khả tổng Borel với tổng $s$.
 :::
 
 ::: proof
 Các số hạng $a_n$ bị chặn, nên $a(t)$ hội tụ với mọi $t$. Cho $T_m \to \infty$ là một dãy số dương. Ma trận $a_{mn} = e^{-T_m} \frac{T_m^n}{n!}$ có các phần tử dương và các tổng hàng bằng 1. Với $n$ cố định, các phần tử tiến tới 0 khi $m \to \infty$. Theo @thm:smby-silverman-toeplitz, ma trận này chính quy, nên $e^{-T_m} S(T_m) \to s$. Điều này đúng với mỗi dãy $(T_m)$, do đó $E(T) = e^{-T} S(T) \to s$ khi $T \to \infty$. Theo điểm thứ nhất ở trên, $I(T) \to s$.
+:::
+
+::: lean thm:smby-borel-regular
 :::
 
 ::: remark rem:smby-borel-shift (Dạng tích phân không ổn định)

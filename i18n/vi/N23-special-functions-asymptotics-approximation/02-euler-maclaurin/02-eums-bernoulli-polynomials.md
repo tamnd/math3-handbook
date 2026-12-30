@@ -1,7 +1,7 @@
 ---
 title: "Các đa thức Bernoulli"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/02-eums-bernoulli-polynomials.md
-source_hash: "4f554eaf"
+source_hash: "5f824cc2"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,10 +10,13 @@ reviewed_by: ""
 
 Các số Bernoulli là các hệ số trong chuỗi lũy thừa của $\frac{t}{e^t - 1}$. Một thừa số $e^{xt}$ biến chúng thành các đa thức.
 
-::: definition def:eums-bernoulli-polynomial (Các đa thức Bernoulli) {lean="none: mối liên hệ với định nghĩa của Mathlib sẽ có cùng với mô-đun Lean"}
+::: definition def:eums-bernoulli-polynomial (Các đa thức Bernoulli)
 Cho $x \in \mathbb{C}$. Các số $B_n(x)$, $n = 0, 1, 2, \dots$, là các hệ số trong
 $$ \frac{t \, e^{xt}}{e^t - 1} = \sum_{n=0}^{\infty} \frac{B_n(x)}{n!} \, t^n , \qquad |t| < 2\pi , $$ {#eq:eums-generating}
 trong đó vế trái có giá trị 1 tại $t = 0$. Hàm $B_n$ là **đa thức Bernoulli** bậc $n$.
+:::
+
+::: lean def:eums-bernoulli-polynomial
 :::
 
 Vế trái chỉnh hình trong đĩa $|t| < 2\pi$, nên chuỗi lũy thừa tồn tại. Với $x = 0$, đẳng thức này là @eq:laur-bernoulli, và do đó $B_n(0) = B_n$. Ta nhân chuỗi đó với $e^{xt} = \sum_n x^n t^n / n!$ và so sánh các hệ số:
@@ -21,7 +24,7 @@ $$ B_n(x) = \sum_{k=0}^{n} \binom nk B_k \, x^{n-k} . $$ {#eq:eums-bernoulli-exp
 Vậy $B_n$ là một đa thức bậc $n$ với hệ số đầu $B_0 = 1$. Các đa thức đầu tiên là
 $$ B_0(x) = 1 , \qquad B_1(x) = x - \tfrac12 , \qquad B_2(x) = x^2 - x + \tfrac16 , \qquad B_3(x) = x^3 - \tfrac32 x^2 + \tfrac12 x . $$ {#eq:eums-first-polynomials}
 
-::: proposition prop:eums-bernoulli-rules (Các quy tắc cho đa thức Bernoulli) {lean="none: Mathlib có các phần 1 đến 3; mối liên hệ sẽ có cùng với mô-đun Lean"}
+::: proposition prop:eums-bernoulli-rules (Các quy tắc cho đa thức Bernoulli)
 Với mọi $x \in \mathbb{C}$:
 
 1. Ta có $B_n'(x) = n B_{n-1}(x)$ với $n \ge 1$.
@@ -47,6 +50,9 @@ Vế phải là @eq:eums-generating với $-t$ thay cho $t$, nên các hệ số
 *Phần 5.* Đặt $x = 0$ trong phần 2. Hiệu $B_n(1) - B_n(0)$ bằng 0 với $n \ge 2$ và bằng 1 với $n = 1$. Với $n = 0$, cả hai giá trị đều bằng 1.
 :::
 
+::: lean prop:eums-bernoulli-rules
+:::
+
 N8 định nghĩa một họ đa thức bằng giá trị $B_0(x) = 1$ và hai quy tắc trong phần 1 và phần 4 (@eq:ltwo-bernoulli-polynomials). Các quy tắc này xác định duy nhất họ đó, nên họ đó trùng với họ ở đây.
 
 Phần 2 là lý do khiến Jacob Bernoulli tìm ra các số này. Với các số nguyên $m \ge 1$ và $N \ge 1$, ta lấy $n = m + 1$ và cộng các đẳng thức với $x = 0, 1, \dots, N - 1$:
@@ -63,7 +69,7 @@ Các đa thức Bernoulli $B_1$ (nét liền), $B_2$ (nét đứt), $B_3$ (nét 
 
 Trong hình, $B_2$ có giá trị lớn nhất tại hai đầu mút, và $B_4$ có giá trị nhỏ nhất tại đó. Tình hình này tiếp diễn, lần lượt đổi vai giữa lớn nhất và nhỏ nhất, và đó là nguyên nhân của các cận sai số tốt trong mục tiếp theo.
 
-::: lemma lem:eums-sign (Dấu của một đa thức Bernoulli) {lean="none: Mathlib không có phát biểu nào về dấu của các đa thức Bernoulli"}
+::: lemma lem:eums-sign (Dấu của một đa thức Bernoulli)
 Với mỗi số nguyên $m \ge 1$:
 
 1. Ta có $(-1)^m B_{2m-1}(x) > 0$ với $0 < x < \frac12$.
@@ -83,6 +89,9 @@ $$ h''(x) = (2m + 1)(2m) \, (-1)^{m+1} B_{2m-1}(x) < 0 , \qquad 0 < x < \tfrac12
 Vậy $h$ lõm ngặt trên $[0, \frac12]$. Ta có $h(0) = (-1)^{m+1} B_{2m+1} = 0$ theo @prop:laur-bernoulli, và $h(\frac12) = 0$ theo tính đối xứng $B_{2m+1}(\frac12) = -B_{2m+1}(\frac12)$. Một hàm lõm ngặt bằng 0 tại cả hai đầu mút của một khoảng thì dương ở bên trong khoảng đó.
 
 *Phần 3.* Tích phân của $(-1)^m (B_{2m}(x) - B_{2m})$ trên $[0, 1]$ dương theo phần 2. Theo phần 4 của @prop:eums-bernoulli-rules, tích phân này bằng $-(-1)^m B_{2m}$.
+:::
+
+::: lean lem:eums-sign
 :::
 
 ## Mở rộng tuần hoàn

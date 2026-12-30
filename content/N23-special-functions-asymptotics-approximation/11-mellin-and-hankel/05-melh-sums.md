@@ -8,7 +8,7 @@ Let $g$ be a function on $(0, \infty)$, and let $\lambda_k \in \mathbb{C}$ and $
 $$ G(x) = \sum_k \lambda_k \, g(\mu_k x) $$ {#eq:melh-harmonic-sum}
 is a **harmonic sum** with the *base function* $g$, the *amplitudes* $\lambda_k$ and the *frequencies* $\mu_k$. The sum $D(x)$ of @sec:melh-opening has $g(x) = e^{-x}$, $\lambda_n = d(n)$ and $\mu_n = n$. The Mellin transform separates $g$ from the numbers $\lambda_k$ and $\mu_k$. The numbers go into a Dirichlet series.
 
-::: theorem thm:melh-harmonic (Transform of a harmonic sum) {lean="none: Mathlib has the transform of a sum of exponentials as hasSum_mellin; the general base function comes with the Lean file of the volume"}
+::: theorem thm:melh-harmonic (Transform of a harmonic sum)
 Let $g$ be locally integrable on $(0, \infty)$, and let $\sigma$ be a real number with
 $$ \int_0^\infty |g(x)| \, x^{\sigma - 1} \, dx < \infty , \qquad \sum_k |\lambda_k| \, \mu_k^{-\sigma} < \infty . $$ {#eq:melh-harmonic-condition}
 
@@ -23,6 +23,9 @@ $$ \int_0^\infty \sum_k |\lambda_k \, g(\mu_k x)| \, x^{\sigma - 1} \, dx = \sum
 Hence the series converges absolutely almost everywhere. By @thm:fub-fubini we may integrate term by term, and the rule for $g(\mu_k x)$ gives @eq:melh-harmonic.
 
 *Part 2.* For $x \ge \alpha > 0$ we have $|\lambda_k \, g(\mu_k x)| \le C \, |\lambda_k| \, \mu_k^{-\sigma} \max(\alpha^{-\sigma}, x^{-\sigma})$. So on each interval $[\alpha, \beta]$ the series has a convergent majorant, and its sum is continuous.
+:::
+
+::: lean thm:melh-harmonic
 :::
 
 If the conditions hold for all $\sigma$ in an interval $(a, b)$, then $a < \operatorname{Re} s < b$ is in the fundamental strip of $G$. Then @thm:melh-converse applies to $G$, if the product $\Lambda(s) g^*(s)$ is small enough on vertical lines. For $\mu_n = n$ and $\lambda_n = 1$ we have $\Lambda = \zeta$, and @exr:psum-zeta-general of N8 has this case for even Schwartz functions.

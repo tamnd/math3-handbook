@@ -1,16 +1,19 @@
 ---
 title: "Chuỗi, một tích phân, và giá trị tại 1"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/02-hygf-series.md
-source_hash: "044825b2"
+source_hash: "277a5540"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Định nghĩa
 
-::: definition def:hygf-gauss (Hàm siêu bội) {lean="none: Mathlib có hàm này; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: definition def:hygf-gauss (Hàm siêu bội)
 Cho $a, b, c \in \mathbb{C}$, trong đó $c$ không thuộc $\{0, -1, -2, \dots\}$. Với $|z| < 1$, **hàm siêu bội** với các tham số $a$, $b$, $c$ là
 $$ F(a, b; c; z) = \sum_{n=0}^{\infty} \frac{(a)_n (b)_n}{(c)_n \, n!} \, z^n = 1 + \frac{ab}{c} \, z + \frac{a (a + 1) \, b (b + 1)}{c (c + 1) \cdot 2} \, z^2 + \cdots . $$ {#eq:hygf-gauss}
+:::
+
+::: lean def:hygf-gauss
 :::
 
 Điều kiện về $c$ nói rằng không mẫu số nào bằng 0. Nhiều cuốn sách viết ${}_2F_1$ thay cho $F$, vì có hai tham số ở trên và một tham số ở dưới. Gọi $u_n$ là hệ số của $z^n$. Tỉ số $\frac{u_{n+1}}{u_n} = \frac{(n + a)(n + b)}{(n + c)(n + 1)}$ tiến tới 1. Vậy bán kính hội tụ bằng 1, trừ một ngoại lệ. Nếu $a$ hoặc $b$ là một trong các số $0, -1, -2, \dots$ thì $u_n = 0$ kể từ một $n$ nào đó, và $F$ là một đa thức của $z$. Chẳng hạn,

@@ -6,12 +6,15 @@ title: Borel's method
 
 The formula $n! = \int_0^\infty e^{-t} t^n \, dt$ gives $a_n = \int_0^\infty e^{-t} \frac{a_n t^n}{n!} \, dt$. If we could exchange the sum and the integral, the sum of the series would be $\int_0^\infty e^{-t} \sum \frac{a_n t^n}{n!} \, dt$. For a divergent series the exchange is wrong. But the new integral can still converge, because division by $n!$ makes the terms small. Borel used this number as the definition of a sum.
 
-::: definition def:smby-borel (Borel sum) {lean="none: Mathlib has no Borel summation"}
+::: definition def:smby-borel (Borel sum)
 Let $\sum a_n$ be a series such that
 $$ a(t) = \sum_{n=0}^{\infty} \frac{a_n t^n}{n!} $$
 converges for all $t \ge 0$. The series is *Borel summable* if the limit
 $$ s = \lim_{T \to \infty} \int_0^T e^{-t} a(t) \, dt $$ {#eq:smby-borel}
 exists. The number $s$ is the **Borel sum** of the series.
+:::
+
+::: lean def:smby-borel
 :::
 
 A power series that converges for all $t \ge 0$ converges for all complex $t$, so $a(t)$ is an entire function.
@@ -31,12 +34,15 @@ So the two forms differ by $e^{-T} a(T)$. Write $I(T)$ for the integral. Then $I
 
 So the integral form sums more series, and it never contradicts the exponential form. The word "Borel summable" always means the integral form here.
 
-::: theorem thm:smby-borel-regular (Borel's method is regular) {lean="none: Mathlib has no Borel summation"}
+::: theorem thm:smby-borel-regular (Borel's method is regular)
 Let $\sum a_n$ converge with the sum $s$. Then $a(t)$ converges for all $t$, $e^{-T} S(T) \to s$ as $T \to \infty$, and the series is Borel summable to $s$.
 :::
 
 ::: proof
 The terms $a_n$ are bounded, so $a(t)$ converges for all $t$. Let $T_m \to \infty$ be a sequence of positive numbers. The matrix $a_{mn} = e^{-T_m} \frac{T_m^n}{n!}$ has positive entries and the row sums 1. For fixed $n$ the entries tend to 0 as $m \to \infty$. By @thm:smby-silverman-toeplitz it is regular, so $e^{-T_m} S(T_m) \to s$. This holds for each sequence $(T_m)$, hence $E(T) = e^{-T} S(T) \to s$ as $T \to \infty$. By the first point above, $I(T) \to s$.
+:::
+
+::: lean thm:smby-borel-regular
 :::
 
 ::: remark rem:smby-borel-shift (The integral form is not stable)

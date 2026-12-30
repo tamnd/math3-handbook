@@ -15,10 +15,13 @@ $$ \sum_{j=0}^{n} A_{n-j}^{a} A_j^{b} = A_n^{a + b + 1} , \qquad a, b \in \mathb
 For the size of these numbers we use Gauss's limit @eq:gz-gauss at $z = k + 1$. It gives
 $$ A_n^k \sim \frac{n^k}{\Gamma(k + 1)} , \qquad n \to \infty , \quad k \ne -1, -2, \dots $$ {#eq:smby-binomial-size}
 
-::: definition def:smby-cesaro-order (Cesàro means of order k) {lean="none: Mathlib has only the Cesàro means of order 1"}
+::: definition def:smby-cesaro-order (Cesàro means of order k)
 Let $k > -1$ be a real number. The **Cesàro mean of order $k$** of the series $\sum a_n$ is
 $$ \sigma_n^k = \frac{1}{A_n^k} \sum_{j=0}^{n} A_{n-j}^k a_j . $$ {#eq:smby-cesaro-order}
 The series is *summable $(C, k)$* to $s$ if $\sigma_n^k \to s$ as $n \to \infty$.
+:::
+
+::: lean def:smby-cesaro-order
 :::
 
 The index $k$ in $\sigma_n^k$ is the order and not a power. We write $S_n^k = \sum_{j \le n} A_{n-j}^k a_j$ for the numerator, so $S_n^0 = s_n$ is the partial sum. The generating function shows what the numerators do. If $\sum a_n x^n$ converges for small $|x|$, then

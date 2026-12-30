@@ -1,17 +1,20 @@
 ---
 title: "Các tổng có ba tham số, và việc tính toán"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/09-hygf-saalschutz.md
-source_hash: "d1da25a0"
+source_hash: "cae171ad"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Thêm tham số
 
-::: definition def:hygf-general (Chuỗi siêu bội tổng quát) {lean="none: Mathlib có chuỗi này chia cho các thừa số gamma; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: definition def:hygf-general (Chuỗi siêu bội tổng quát)
 Cho $p, q \ge 0$, và giả sử không $c_j$ nào thuộc $\{0, -1, -2, \dots\}$. **Chuỗi siêu bội tổng quát** là
 $$ {}_pF_q(a_1, \dots, a_p; c_1, \dots, c_q; z) = \sum_{n=0}^{\infty} \frac{(a_1)_n \cdots (a_p)_n}{(c_1)_n \cdots (c_q)_n \, n!} \, z^n $$ {#eq:hygf-general}
 với mọi $z$ mà chuỗi hội tụ.
+:::
+
+::: lean def:hygf-general
 :::
 
 Vậy $F = {}_2F_1$ và $M = {}_1F_1$. Theo tiêu chuẩn tỉ số, chuỗi hội tụ với mọi $z$ nếu $p \le q$, và với $|z| < 1$ nếu $p = q + 1$. Nếu $p > q + 1$ thì chuỗi chỉ hội tụ tại 0, trừ khi chuỗi là hữu hạn. Nếu có một $a_j = -n$ là số nguyên $\le 0$ thì tổng dừng ở chỉ số $n$, và khi đó chỉ cần mỗi $c_j$ không thuộc $\{0, -1, \dots, -(n - 1)\}$. Phương pháp của @sec:hygf-transformations dùng được cho mỗi tổng mà tỉ số của hai số hạng liên tiếp là một hàm hữu tỉ của $k$.

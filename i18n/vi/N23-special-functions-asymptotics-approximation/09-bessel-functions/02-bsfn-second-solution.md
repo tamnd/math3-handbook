@@ -1,7 +1,7 @@
 ---
 title: "Nghiệm thứ hai"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/02-bsfn-second-solution.md
-source_hash: "a2aa1455"
+source_hash: "29d22c29"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Nếu $c \ne 0$ thì $f$ và $g$ cho mọi nghiệm. Thật vậy, với một n
 $$ w \, W(f, g) = W(w, g) \, f + W(f, w) \, g $$
 đúng với mọi hàm, và mỗi định thức Wronski trong ba định thức này là một hằng số chia cho $z$. Vậy $w = \alpha f + \beta g$ với các hằng số $\alpha$ và $\beta$.
 
-::: proposition prop:bsfn-wronskian (Định thức Wronski của $J_\nu$ và $J_{-\nu}$) {lean="none: Mathlib có hàm Bessel loại một nhưng không có phương trình vi phân nào cho nó; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:bsfn-wronskian (Định thức Wronski của $J_\nu$ và $J_{-\nu}$)
 Với mỗi $\nu \in \mathbb{C}$ và mỗi $z$ trong mặt phẳng có vết cắt,
 $$ W(J_\nu, J_{-\nu})(z) = - \frac{2 \sin \nu\pi}{\pi z} . $$ {#eq:bsfn-wronskian}
 :::
@@ -44,6 +44,9 @@ $$ J_{\pm\nu}(z) = \frac{(z/2)^{\pm\nu}}{\Gamma(1 \pm \nu)} \big( 1 + O(z^2) \bi
 Trong $z W = J_\nu \cdot z J_{-\nu}' - z J_\nu' \cdot J_{-\nu}$, các lũy thừa $(z/2)^\nu$ và $(z/2)^{-\nu}$ triệt tiêu nhau, và
 $$ c = \frac{-\nu - \nu}{\Gamma(1 + \nu) \, \Gamma(1 - \nu)} = - \frac{2 \nu}{\Gamma(1 + \nu) \, \Gamma(1 - \nu)} . $$
 Theo công thức phản xạ (@thm:gz-reflection), $\Gamma(1 + \nu) \Gamma(1 - \nu) = \nu \, \Gamma(\nu) \Gamma(1 - \nu) = \frac{\nu\pi}{\sin \nu\pi}$. Từ đó $c = -\frac{2 \sin \nu\pi}{\pi}$.
+:::
+
+::: lean prop:bsfn-wronskian
 :::
 
 Vậy $J_\nu$ và $J_{-\nu}$ cho mọi nghiệm nếu $\nu$ không phải là số nguyên. Khi $\nu$ là số nguyên, mỗi hàm là một bội của hàm kia, và ta còn thiếu một nghiệm. Một tổ hợp của hai hàm này với thừa số $1/\sin \nu\pi$ khắc phục được điều đó.

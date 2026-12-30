@@ -1,7 +1,7 @@
 ---
 title: "Trung bình Nörlund và sự trùng nhau của các tổng"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/08-smby-norlund.md
-source_hash: "5c40e82d"
+source_hash: "c84a982a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,14 +10,17 @@ reviewed_by: ""
 
 Các trung bình $(C, k)$ có các trọng số $A_{n-j}^{k-1}$ trong @eq:smby-cesaro-partial, tức là một dãy cố định được đọc ngược. Cách làm này cũng dùng được cho các dãy khác.
 
-::: definition def:smby-norlund (Trung bình Nörlund) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: definition def:smby-norlund (Trung bình Nörlund)
 Cho $p_0 > 0$, $p_n \ge 0$ với $n \ge 1$, và $P_n = p_0 + \dots + p_n$. **Trung bình Nörlund** của $(s_n)$ với các trọng số $p = (p_n)$ là
 $$ t_n = \frac{1}{P_n} \sum_{k=0}^{n} p_{n-k} \, s_k . $$ {#eq:smby-norlund}
 :::
 
+::: lean def:smby-norlund
+:::
+
 Với $k > 0$, các trọng số $p_n = A_n^{k-1}$ cho $P_n = A_n^k$ theo @eq:smby-convolution, và các trung bình Nörlund là các trung bình $(C, k)$. Điều này bao gồm cả các cấp $0 < k < 1$. Với $-1 < k < 0$, một số trọng số là số âm, và định nghĩa không áp dụng được. Với $p_n = 1$, ta có các trung bình Cesàro thông thường.
 
-::: theorem thm:smby-norlund-regular (Trung bình Nörlund chính quy) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: theorem thm:smby-norlund-regular (Trung bình Nörlund chính quy)
 Phương pháp Nörlund với các trọng số $p$ là chính quy khi và chỉ khi $\frac{p_n}{P_n} \to 0$.
 :::
 
@@ -25,6 +28,9 @@ Phương pháp Nörlund với các trọng số $p$ là chính quy khi và chỉ
 Ma trận là $a_{nk} = \frac{p_{n-k}}{P_n}$ với $k \le n$. Các phần tử của ma trận đều $\ge 0$ và mỗi hàng có tổng bằng 1. Vậy các điều kiện 1 và 3 của @thm:smby-silverman-toeplitz luôn đúng, và phương pháp là chính quy khi và chỉ khi mỗi cột tiến tới 0. Cột 0 là $\frac{p_n}{P_n}$. Vậy điều kiện là cần. Nếu điều kiện đúng thì với mỗi $k$ và $n \ge k$
 $$ 0 \le \frac{p_{n-k}}{P_n} \le \frac{p_{n-k}}{P_{n-k}} \to 0 , $$
 vì $P_n \ge P_{n-k}$.
+:::
+
+::: lean thm:smby-norlund-regular
 :::
 
 Với $p_n = 2^n$, ta có $\frac{p_n}{P_n} \to \frac12$, và phương pháp không chính quy. Nó đặt quá nhiều trọng số vào $s_0$, với mọi $n$. Với $p_n = \frac{1}{n + 1}$, phương pháp là chính quy, vì $P_n \to \infty$.

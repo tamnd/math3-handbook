@@ -6,9 +6,12 @@ title: Division on a compact set of frequencies
 
 Wiener's theorem starts from a mean $k * h$ and needs other means $g * h$, for a bounded measurable function $h$ and for $k, g \in L^1(\mathbb{R})$. If $g = k * u$ with $u \in L^1(\mathbb{R})$, then $g * h = u * (k * h)$, and we know enough. So the question is: which functions $g$ in $L^1(\mathbb{R})$ are of the form $k * u$? For the transforms the equation is $\hat g = \hat k \hat u$, so we must divide by $\hat k$ and stay among the transforms of functions in $L^1(\mathbb{R})$. This section does the division when $\hat g$ is 0 outside a compact interval. First we need functions whose transforms are triangles and trapezoids.
 
-::: definition def:taub-fejer-kernel (Fejér kernel on the line) {lean="none: Mathlib has no Fejér kernel"}
+::: definition def:taub-fejer-kernel (Fejér kernel on the line)
 For $\lambda > 0$ let
 $$ F_\lambda(x) = \lambda \Big( \frac{\sin \pi \lambda x}{\pi \lambda x} \Big)^2 \quad (x \ne 0) , \qquad F_\lambda(0) = \lambda . $$
+:::
+
+::: lean def:taub-fejer-kernel
 :::
 
 This is the analog on $\mathbb{R}$ of the [[fejer-kernel]] on the circle. It satisfies

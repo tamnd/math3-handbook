@@ -4,17 +4,20 @@ title: Euler's method as an accelerator
 
 ## Means with binomial weights
 
-::: definition def:smby-euler (Euler's means) {lean="none: Mathlib has no Euler summation"}
+::: definition def:smby-euler (Euler's means)
 Let $q > 0$ be a real number. The $(E, q)$ means of the series $\sum a_n$ with the partial sums $s_n$ are
 $$ t_n = \frac{1}{(1 + q)^n} \sum_{k=0}^{n} \binom nk q^{n-k} s_k . $$ {#eq:smby-euler-means}
 If $t_n \to s$, the series is *summable $(E, q)$*, and $s$ is its **Euler sum**.
+:::
+
+::: lean def:smby-euler
 :::
 
 The name has a second use that has nothing to do with this one: number theory calls series such as $\sum_n \frac{1}{n^2} (1 + \frac12 + \dots + \frac1n)$ Euler sums.
 
 The means are regular for each $q > 0$. The weights are $\ge 0$, and their sum is $(1 + q)^{-n} (1 + q)^n = 1$. In column $k$ the weight is at most $n^k q^{-k} \big( \frac{q}{1 + q} \big)^n$, and this tends to 0. So @thm:smby-silverman-toeplitz applies. The weights are those of the binomial distribution with $n$ trials and the probability $\frac{1}{1 + q}$. Most of the weight is near $k = \frac{n}{1 + q}$, so a large $q$ looks at early partial sums.
 
-::: proposition prop:smby-euler-geometric (Euler's means of the geometric series) {lean="none: Mathlib has no Euler summation"}
+::: proposition prop:smby-euler-geometric (Euler's means of the geometric series)
 Let $q > 0$. The series $\sum_{n \ge 0} z^n$ is summable $(E, q)$ exactly if $|z + q| < 1 + q$, and then its sum is $\frac{1}{1 - z}$.
 :::
 
@@ -24,6 +27,9 @@ $$ t_n = \frac{1}{1 - z} \Big( 1 - z \Big( \frac{z + q}{1 + q} \Big)^n \Big) . $
 Let $r = \frac{z + q}{1 + q}$. If $|r| < 1$, then $t_n \to \frac{1}{1 - z}$. If $|r| \ge 1$, then $z \ne 0$, and $r \ne 1$ because $z \ne 1$. So $r^n$ has no limit, and $t_n$ has none.
 
 The point $z = 1$ is on the border of the disc $|z + q| < 1 + q$. There $s_k = k + 1$ and $t_n = 1 + \frac{n}{1 + q} \to \infty$.
+:::
+
+::: lean prop:smby-euler-geometric
 :::
 
 The disc has the center $-q$, and its border goes through 1. For $q \to 0$ it is the unit disc, and for growing $q$ the discs grow. We have $|z + q| < 1 + q$ exactly if $|z|^2 - 1 < 2q \, (1 - \operatorname{Re} z)$. So each $z$ with $\operatorname{Re} z < 1$ lies in the disc for all large $q$, and the union of the discs is Borel's half-plane. In fact each series that is summable $(E, q)$ is Borel summable to the same sum (@exr:smby-euler-borel).

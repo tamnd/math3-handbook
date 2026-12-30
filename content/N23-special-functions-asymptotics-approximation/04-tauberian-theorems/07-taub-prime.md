@@ -10,7 +10,7 @@ On the other side $T(x) = \sum_{m \le x} \ln m$ is close to an integral. For $N 
 $$ |T(x) - (x \ln x - x + 1)| \le \ln x , \qquad x \ge 1 . $$ {#eq:taub-factorial-size}
 The two formulas prove @eq:taub-factorial-mean. The first use of @eq:taub-factorial-identity is a bound for $\psi$.
 
-::: lemma lem:taub-chebyshev (Chebyshev's bound) {lean="none: Mathlib has the lemma as Chebyshev.psi_le_const_mul_self; the tie comes with the Lean file of the volume"}
+::: lemma lem:taub-chebyshev (Chebyshev's bound)
 For all $x > 0$ we have $\psi(x) \le 3x$.
 :::
 
@@ -20,6 +20,9 @@ $$ T(x) - 2 T \Big( \frac x2 \Big) = \psi(x) - \psi \Big( \frac x2 \Big) + \psi 
 Here we used that $\psi$ is nondecreasing, so the terms after the second can be put in pairs with a sum $\ge 0$. If $\lfloor x \rfloor = 2m$, the left side is $\ln \binom{2m}{m} \le 2m \ln 2$. If $\lfloor x \rfloor = 2m + 1$, it is the logarithm of $\frac{(2m + 1)!}{m! \, m!} = (m + 1) \binom{2m+1}{m} \le (m + 1) 4^m$, because the binomial coefficient occurs twice in the sum $2^{2m+1}$. In both cases
 $$ \psi(x) - \psi \Big( \frac x2 \Big) \le x \ln 2 + \ln x . $$
 We apply this to $x, \frac x2, \frac x4, \dots$ as long as the number is at least 2. These are at most $\frac{\ln x}{\ln 2}$ numbers, and $\psi$ is 0 at the next one. So $\psi(x) \le 2x \ln 2 + \frac{(\ln x)^2}{\ln 2}$. The function $\frac{(\ln x)^2}{x}$ has its maximum $\frac{4}{e^2}$ at $x = e^2$. This gives $\psi(x) \le (1.387 + 0.782) \, x < 3x$.
+:::
+
+::: lean lem:taub-chebyshev
 :::
 
 The constant 3 is far from the truth, and any constant would do for us. By a program the largest value of $\psi(n)/n$ for $n \le 10^6$ is $1.0388$, at $n = 113$.
@@ -123,7 +126,7 @@ for i := 1; i < n; i++ {
 
 ## The theorem
 
-::: theorem thm:taub-prime-number (Prime number theorem) {lean="none: Mathlib has the theorem as Chebyshev.tendsto_psi_div_atTop; the tie comes with the Lean file of the volume"}
+::: theorem thm:taub-prime-number (Prime number theorem)
 As $x \to \infty$,
 $$ \frac{\psi(x)}{x} \to 1 \qquad \text{and} \qquad \frac{\pi(x) \ln x}{x} \to 1 . $$
 :::
@@ -145,6 +148,9 @@ So $h$ is slowly decreasing, with $\delta = \frac\varepsilon3$ and $X = 0$.
 *Step 3. From $\psi$ to $\pi$.* A prime $p \le x$ contributes $\ln p$ to $\psi(x)$ for each power $p^j \le x$. This is at most $\ln x$ for each $p$. So $\psi(x) \le \pi(x) \ln x$, and the lower limit of $\pi(x) \ln x/x$ is at least 1. For the other side let $0 < \alpha < 1$ and $x > 1$. Then
 $$ \psi(x) \ge \sum_{x^\alpha < p \le x} \ln p \ge \alpha \ln x \, \big( \pi(x) - x^\alpha \big) , \qquad \text{so} \qquad \frac{\pi(x) \ln x}{x} \le \frac{\psi(x)}{\alpha x} + \frac{\ln x}{x^{1 - \alpha}} . $$ {#eq:taub-pi-from-psi}
 The upper limit of the left side is at most $\frac1\alpha$ for each $\alpha < 1$, so it is at most 1.
+:::
+
+::: lean thm:taub-prime-number
 :::
 
 N5 states this theorem without a proof (@thm:gz-prime-number). T3 proves it with Newman's contour integral, and the Link section of this chapter compares the two proofs. Both use the same information about $\zeta$: it is holomorphic near the line $\operatorname{Re} s = 1$ except for the simple pole at 1, and it has no zero on this line. In our proof the first fact enters in the formula for $\hat K$, and the second one says that we may divide by $\hat K$. No bound for the size of $\zeta$ was needed. The step from the mean to $\psi$ is @thm:taub-wiener, and its proof is complete in this chapter.

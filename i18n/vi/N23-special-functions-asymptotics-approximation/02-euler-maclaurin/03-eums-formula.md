@@ -1,7 +1,7 @@
 ---
 title: "Công thức"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/03-eums-formula.md
-source_hash: "0e7ae227"
+source_hash: "4f5d1fe6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trên một khoảng $[k - 1, k]$, ta lấy tích phân từng phần với hàm $x - k + \frac12$, hàm này trùng với $\tilde B_1(x)$ trừ tại $x = k$. Các số hạng biên là các giá trị của $f$ tại hai đầu mút, mỗi giá trị có trọng số $\frac12$. Mọi bước sau đó là tích phân từng phần với $\tilde B_2, \tilde B_3, \dots$
 
-::: theorem thm:eums-euler-maclaurin (Phép lấy tổng Euler-Maclaurin) {lean="none: Mathlib không có công thức Euler-Maclaurin với số hạng dư cấp m"}
+::: theorem thm:eums-euler-maclaurin (Phép lấy tổng Euler-Maclaurin)
 Cho $a < b$ là các số nguyên, cho $m \ge 1$, và giả sử $f \colon [a, b] \to \mathbb{C}$ có $m$ đạo hàm liên tục. Khi đó
 $$ \sum_{k=a+1}^{b} f(k) = \int_a^b f(x) \, dx + \sum_{j=1}^{m} \frac{(-1)^j B_j}{j!} \Big( f^{(j-1)}(b) - f^{(j-1)}(a) \Big) + \frac{(-1)^{m+1}}{m!} \int_a^b \tilde B_m(x) f^{(m)}(x) \, dx . $$ {#eq:eums-euler-maclaurin}
 :::
@@ -27,6 +27,9 @@ Vì $(-1)^1 B_1 = \frac12$, đây là công thức với $m = 1$.
 *Từ $m$ đến $m + 1$.* Giả sử $f$ có $m + 1$ đạo hàm liên tục, và giả sử công thức đúng với $m$. Hàm $\frac{1}{m+1} \tilde B_{m+1}$ liên tục, vì $m + 1 \ge 2$. Theo @eq:eums-periodic-derivative, đạo hàm của nó là $\tilde B_m$ trừ tại các số nguyên. Vậy ta có thể lấy tích phân từng phần trên mỗi khoảng $[k - 1, k]$, và các số hạng biên tại những số nguyên bên trong $(a, b)$ triệt tiêu lẫn nhau:
 $$ \int_a^b \tilde B_m f^{(m)} \, dx = \frac{B_{m+1}}{m + 1} \Big( f^{(m)}(b) - f^{(m)}(a) \Big) - \frac{1}{m + 1} \int_a^b \tilde B_{m+1} f^{(m+1)} \, dx . $$
 Ở đây ta đã dùng sự kiện $\tilde B_{m+1}$ có giá trị $B_{m+1}$ tại mỗi số nguyên. Sau khi nhân với $\frac{(-1)^{m+1}}{m!}$, phần thứ nhất là số hạng $j = m + 1$, và phần thứ hai là số hạng dư mới.
+:::
+
+::: lean thm:eums-euler-maclaurin
 :::
 
 Phương pháp thay một tổng bằng vế phải của @eq:eums-euler-maclaurin là **phép lấy tổng Euler-Maclaurin**. Thừa số $(-1)^j$ chỉ có tác dụng với $j = 1$, vì các $B_j$ khác có $j$ lẻ đều bằng 0. Nếu ta cộng $f(a)$ vào cả hai vế và lấy cấp chẵn $2m$ thì công thức có dạng mà ta dùng nhiều nhất:

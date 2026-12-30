@@ -1,7 +1,7 @@
 ---
 title: "Định lý số nguyên tố"
 source: content/N23-special-functions-asymptotics-approximation/04-tauberian-theorems/07-taub-prime.md
-source_hash: "b2cf408f"
+source_hash: "a466b7fa"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mặt khác, $T(x) = \sum_{m \le x} \ln m$ gần bằng một tích phân. Với
 $$ |T(x) - (x \ln x - x + 1)| \le \ln x , \qquad x \ge 1 . $$ {#eq:taub-factorial-size}
 Hai công thức này chứng minh @eq:taub-factorial-mean. Ứng dụng đầu tiên của @eq:taub-factorial-identity là một cận của $\psi$.
 
-::: lemma lem:taub-chebyshev (Cận Chebyshev) {lean="none: Mathlib có bổ đề này; mối liên hệ sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:taub-chebyshev (Cận Chebyshev)
 Với mọi $x > 0$ ta có $\psi(x) \le 3x$.
 :::
 
@@ -24,6 +24,9 @@ $$ T(x) - 2 T \Big( \frac x2 \Big) = \psi(x) - \psi \Big( \frac x2 \Big) + \psi 
 Ở đây ta đã dùng việc $\psi$ không giảm: các số hạng sau số hạng thứ hai có thể ghép thành từng cặp có tổng $\ge 0$. Nếu $\lfloor x \rfloor = 2m$ thì vế trái là $\ln \binom{2m}{m} \le 2m \ln 2$. Nếu $\lfloor x \rfloor = 2m + 1$ thì vế trái là lôgarit của $\frac{(2m + 1)!}{m! \, m!} = (m + 1) \binom{2m+1}{m} \le (m + 1) 4^m$, vì hệ số nhị thức này xuất hiện hai lần trong tổng $2^{2m+1}$. Trong cả hai trường hợp,
 $$ \psi(x) - \psi \Big( \frac x2 \Big) \le x \ln 2 + \ln x . $$
 Ta áp dụng cận này cho $x, \frac x2, \frac x4, \dots$ chừng nào số đó còn ít nhất bằng 2. Có nhiều nhất $\frac{\ln x}{\ln 2}$ số như vậy, và $\psi$ bằng 0 tại số tiếp theo. Vậy $\psi(x) \le 2x \ln 2 + \frac{(\ln x)^2}{\ln 2}$. Hàm $\frac{(\ln x)^2}{x}$ đạt giá trị lớn nhất $\frac{4}{e^2}$ tại $x = e^2$. Từ đó $\psi(x) \le (1.387 + 0.782) \, x < 3x$.
+:::
+
+::: lean lem:taub-chebyshev
 :::
 
 Hằng số 3 còn xa giá trị thật, nhưng với ta thì hằng số nào cũng đủ. Theo một chương trình, giá trị lớn nhất của $\psi(n)/n$ với $n \le 10^6$ là $1.0388$, đạt tại $n = 113$.
@@ -127,7 +130,7 @@ for i := 1; i < n; i++ {
 
 ## Định lý
 
-::: theorem thm:taub-prime-number (Định lý số nguyên tố) {lean="none: Mathlib có định lý này; mối liên hệ sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:taub-prime-number (Định lý số nguyên tố)
 Khi $x \to \infty$,
 $$ \frac{\psi(x)}{x} \to 1 \qquad \text{và} \qquad \frac{\pi(x) \ln x}{x} \to 1 . $$
 :::
@@ -149,6 +152,9 @@ Vậy $h$ giảm chậm, với $\delta = \frac\varepsilon3$ và $X = 0$.
 *Bước 3. Từ $\psi$ đến $\pi$.* Một số nguyên tố $p \le x$ đóng góp $\ln p$ vào $\psi(x)$ với mỗi lũy thừa $p^j \le x$. Với mỗi $p$, tổng các đóng góp này không vượt quá $\ln x$. Vậy $\psi(x) \le \pi(x) \ln x$, và giới hạn dưới của $\pi(x) \ln x/x$ ít nhất bằng 1. Để có chiều còn lại, cho $0 < \alpha < 1$ và $x > 1$. Khi đó
 $$ \psi(x) \ge \sum_{x^\alpha < p \le x} \ln p \ge \alpha \ln x \, \big( \pi(x) - x^\alpha \big) , \qquad \text{nên} \qquad \frac{\pi(x) \ln x}{x} \le \frac{\psi(x)}{\alpha x} + \frac{\ln x}{x^{1 - \alpha}} . $$ {#eq:taub-pi-from-psi}
 Giới hạn trên của vế trái không vượt quá $\frac1\alpha$ với mỗi $\alpha < 1$, nên không vượt quá 1.
+:::
+
+::: lean thm:taub-prime-number
 :::
 
 N5 phát biểu định lý này mà không chứng minh (@thm:gz-prime-number). T3 chứng minh định lý bằng tích phân chu tuyến của Newman, và mục Liên kết của chương này so sánh hai chứng minh. Cả hai dùng cùng những thông tin về $\zeta$: hàm này chỉnh hình ở gần đường thẳng $\operatorname{Re} s = 1$, trừ cực điểm đơn tại 1, và không có không điểm nào trên đường thẳng này. Trong chứng minh của ta, sự kiện thứ nhất có mặt trong công thức của $\hat K$, còn sự kiện thứ hai nói rằng ta được phép chia cho $\hat K$. Ta không cần cận nào cho độ lớn của $\zeta$. Bước đi từ trung bình đến $\psi$ là @thm:taub-wiener, và chương này có chứng minh đầy đủ của định lý đó.

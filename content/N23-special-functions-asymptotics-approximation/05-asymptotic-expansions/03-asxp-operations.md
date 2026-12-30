@@ -6,7 +6,7 @@ title: Operations
 
 Which calculations with convergent power series are still right for expansions? The algebraic ones are. We state them for powers of $\frac1z$ as $z \to \infty$. With $z$ in place of $\frac1z$ they hold as $z \to 0$, and with $D$ equal to a sector they hold uniformly in this sector.
 
-::: proposition prop:asxp-algebra (Sums, products and quotients) {lean="none: Mathlib has no asymptotic expansions"}
+::: proposition prop:asxp-algebra (Sums, products and quotients)
 Let $f \sim \sum_{n \ge 0} a_n z^{-n}$ and $g \sim \sum_{n \ge 0} b_n z^{-n}$ as $z \to \infty$ in $D$.
 
 1. For $\alpha, \beta \in \mathbb{C}$, $\alpha f + \beta g \sim \sum_{n \ge 0} (\alpha a_n + \beta b_n) z^{-n}$.
@@ -25,6 +25,9 @@ Fix $N \ge 0$. Let $f_N$ and $g_N$ be the sums of the terms with $n < N$. All or
 *Part 3.* Since $g \to b_0 \ne 0$, there is an $r$ with $|g(z)| \ge \frac12 |b_0|$ for all $z \in D$ with $|z| > r$. Define $d_n$ by @eq:asxp-quotient, and let $q_N = \sum_{n<N} d_n z^{-n}$. The numbers $d_n$ solve $\sum_{k=0}^{n} b_k d_{n-k} = a_n$ for all $n$. So the polynomial $g_N q_N$ in $\frac1z$ has the coefficients $a_n$ for $n < N$, and $g_N q_N = f_N + O(z^{-N})$. Since $q_N$ is bounded near $\infty$,
 $$ f - g q_N = (f - f_N) + (f_N - g_N q_N) - (g - g_N) q_N = O(z^{-N}) . $$
 We divide by $g$, and $\frac1g$ is bounded near $\infty$. So $\frac fg - q_N = O(z^{-N})$.
+:::
+
+::: lean prop:asxp-algebra
 :::
 
 ::: example ex:asxp-quotient (The quotient 1/S)

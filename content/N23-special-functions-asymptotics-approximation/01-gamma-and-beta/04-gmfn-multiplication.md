@@ -18,12 +18,15 @@ This is the **Gauss multiplication formula**. The number $z + \frac km$ is an in
 
 The proof needs one constant, and we compute it first.
 
-::: lemma lem:gmfn-sine-product (A product of sines) {lean="none: Mathlib does not have this product"}
+::: lemma lem:gmfn-sine-product (A product of sines)
 For each integer $m \ge 1$, $\displaystyle \prod_{k=1}^{m-1} \sin \frac{\pi k}{m} = \frac{m}{2^{m-1}}$.
 :::
 
 ::: proof
 Let $\omega = e^{2\pi i/m}$. The roots of $w^m - 1$ are the $m$ different numbers $\omega^k$ with $0 \le k < m$. We divide $w^m - 1 = \prod_{k=0}^{m-1} (w - \omega^k)$ by $w - 1$ and get $1 + w + \dots + w^{m-1} = \prod_{k=1}^{m-1} (w - \omega^k)$. At $w = 1$ this says $m = \prod_{k=1}^{m-1} (1 - \omega^k)$. Since $|1 - e^{i\theta}| = 2 |\sin \frac\theta2|$, the modulus of the factor number $k$ is $2 \sin \frac{\pi k}{m} > 0$.
+:::
+
+::: lean lem:gmfn-sine-product
 :::
 
 ::: proof (of @thm:gmfn-multiplication)

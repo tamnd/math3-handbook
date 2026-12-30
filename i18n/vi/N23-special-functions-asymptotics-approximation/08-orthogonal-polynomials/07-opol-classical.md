@@ -1,7 +1,7 @@
 ---
 title: "Các họ cổ điển"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/07-opol-classical.md
-source_hash: "0d583c28"
+source_hash: "0beac2a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ba hàm trọng xuất hiện nhiều lần: một tích các lũy thừa trên 
 
 Trong mục này, $\alpha, \beta > -1$ là các số thực, nên các hàm trọng khả tích. [[pochhammer-symbol|Ký hiệu Pochhammer]] $(a)_n = a(a+1) \cdots (a+n-1)$ là ký hiệu của @eq:gmfn-pochhammer.
 
-::: definition def:opol-classical (Các họ cổ điển) {lean="none: Mathlib có các đa thức Hermite với một hàm trọng khác, các đa thức Legendre dịch chuyển và các đa thức Chebyshev, nhưng không có các họ này"}
+::: definition def:opol-classical (Các họ cổ điển)
 Với $n \ge 0$, các đa thức của bảng có bậc $n$. Mỗi đa thức trực giao, đối với hàm trọng của mình, với mọi đa thức bậc nhỏ hơn $n$. Cột cuối cố định thừa số hằng.
 
 | Tên | Ký hiệu | Hàm trọng | Chuẩn hóa |
@@ -23,6 +23,9 @@ Với $n \ge 0$, các đa thức của bảng có bậc $n$. Mỗi đa thức tr
 | Hermite | $H_n$ | $e^{-x^2}$ trên $\mathbb{R}$ | hệ số của $x^n$ là $2^n$ |
 
 Dòng đầu là một **đa thức Jacobi**, dòng thứ hai là một **đa thức Gegenbauer** và dòng thứ ba là một **đa thức Laguerre**.
+:::
+
+::: lean def:opol-classical
 :::
 
 Định nghĩa này có nghĩa. Theo @thm:opol-recurrence, đa thức cần tìm là một bội của $p_n$. Theo @thm:opol-zeros, $p_n$ không có không điểm tại đầu nào của khoảng, nên có đúng một bội nhận giá trị đã cho. Các giá trị đã cho khác 0. Các đa thức Hermite cũng là các đa thức trong N8, vì công thức @eq:plch-rodrigues của N8 có cùng hệ số đầu.
@@ -47,7 +50,7 @@ Trước khi dùng một công thức lấy từ một bảng, bạn hãy xem c�
 
 ## Các công thức Rodrigues
 
-::: theorem thm:opol-rodrigues (Các công thức Rodrigues) {lean="none: Mathlib có trường hợp Hermite với một hàm trọng khác; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:opol-rodrigues (Các công thức Rodrigues)
 Với $n \ge 0$, và $x$ thuộc khoảng mở của hàm trọng,
 $$ P_n^{(\alpha,\beta)}(x) = \frac{(-1)^n}{2^n \, n!} \, (1 - x)^{-\alpha} (1 + x)^{-\beta} \, \frac{d^n}{dx^n} \Big( (1 - x)^{\alpha + n} (1 + x)^{\beta + n} \Big) , $$ {#eq:opol-rodrigues-jacobi}
 $$ L_n^{(\alpha)}(x) = \frac{x^{-\alpha} e^x}{n!} \, \frac{d^n}{dx^n} \Big( x^{n + \alpha} e^{-x} \Big) , \qquad H_n(x) = (-1)^n \, e^{x^2} \, \frac{d^n}{dx^n} e^{-x^2} . $$ {#eq:opol-rodrigues}
@@ -67,6 +70,9 @@ và biểu thức trong ngoặc là một đa thức bậc không vượt quá $
 *Thừa số.* Đối với hàm trọng Jacobi, quy tắc đạo hàm của tích cho
 $$ R_n(x) = (1 - x)^{-\alpha} (1 + x)^{-\beta} \sum_{k=0}^n \binom nk \, \Big( (1 - x)^{\alpha + n} \Big)^{(k)} \Big( (1 + x)^{\beta + n} \Big)^{(n-k)} . $$
 Số hạng có chỉ số $k$ chứa thừa số $(1 - x)^{n-k}$. Vậy tại $x = 1$ chỉ còn lại số hạng $k = n$, và $R_n(1) = (-1)^n (\alpha + 1)_n \, 2^n$. Nhân với thừa số $\frac{(-1)^n}{2^n n!}$, ta được giá trị trong định nghĩa. Đối với hàm trọng Laguerre, tương tự, tại $x = 0$ chỉ còn lại số hạng mà mọi đạo hàm đều tác động lên $x^{n+\alpha}$, và $R_n(0) = (\alpha + 1)_n$. Đối với hàm trọng Hermite, @eq:opol-rodrigues-step cho $r_{j+1} = -2x \, r_j + r_j'$ với $r_0 = 1$. Vậy $r_n$ có hệ số đầu $(-2)^n$.
+:::
+
+::: lean thm:opol-rodrigues
 :::
 
 Trong @eq:opol-rodrigues-jacobi, ta thay $x$ bằng $-x$ và được tính đối xứng
@@ -102,7 +108,7 @@ Hai công thức cho giá trị tại $-1$ kiểm tra lẫn nhau. Trong @eq:opol
 
 ## Chuẩn và hệ thức truy hồi
 
-::: proposition prop:opol-norms (Chuẩn) {lean="none: Mathlib có trường hợp Chebyshev; mối liên kết sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:opol-norms (Chuẩn)
 Với $n \ge 1$
 $$ \int_{-1}^1 P_n^{(\alpha,\beta)}(x)^2 \, (1 - x)^\alpha (1 + x)^\beta \, dx = \frac{2^{\alpha+\beta+1}}{2n + \alpha + \beta + 1} \cdot \frac{\Gamma(n + \alpha + 1) \, \Gamma(n + \beta + 1)}{n! \; \Gamma(n + \alpha + \beta + 1)} . $$ {#eq:opol-norm-jacobi}
 Với $n = 0$, tích phân là $2^{\alpha+\beta+1} \frac{\Gamma(\alpha + 1) \, \Gamma(\beta + 1)}{\Gamma(\alpha + \beta + 2)}$. Với $n \ge 0$
@@ -122,6 +128,9 @@ Với $n = 0$, đây là khẳng định cần chứng minh. Với $n \ge 1$, s�
 *Laguerre.* Ở đây $c = \frac{1}{n!}$, $k_n = \frac{(-1)^n}{n!}$ theo @eq:opol-laguerre-sum, và $\int_0^\infty x^{n+\alpha} e^{-x} \, dx = \Gamma(n + \alpha + 1)$.
 
 *Hermite.* Ở đây $c = (-1)^n$, $k_n = 2^n$, và $\int e^{-x^2} \, dx = \sqrt\pi$.
+:::
+
+::: lean prop:opol-norms
 :::
 
 Các chuẩn và các hệ số đầu cho các số của hệ thức truy hồi.

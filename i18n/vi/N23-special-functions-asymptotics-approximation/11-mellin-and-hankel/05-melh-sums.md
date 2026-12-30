@@ -1,7 +1,7 @@
 ---
 title: "Tổng điều hòa"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/05-melh-sums.md
-source_hash: "a4aa999e"
+source_hash: "6b539cff"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Cho $g$ là một hàm trên $(0, \infty)$, và cho $\lambda_k \in \mathbb{C}$ v
 $$ G(x) = \sum_k \lambda_k \, g(\mu_k x) $$ {#eq:melh-harmonic-sum}
 là một **tổng điều hòa** (harmonic sum) với *hàm cơ sở* $g$, các *biên độ* $\lambda_k$ và các *tần số* $\mu_k$. Tổng $D(x)$ của @sec:melh-opening có $g(x) = e^{-x}$, $\lambda_n = d(n)$ và $\mu_n = n$. Biến đổi Mellin tách $g$ khỏi các số $\lambda_k$ và $\mu_k$. Các số này đi vào một chuỗi Dirichlet.
 
-::: theorem thm:melh-harmonic (Biến đổi của một tổng điều hòa) {lean="none: Mathlib có biến đổi của một tổng các hàm mũ; trường hợp hàm cơ sở tổng quát sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:melh-harmonic (Biến đổi của một tổng điều hòa)
 Cho $g$ khả tích địa phương trên $(0, \infty)$, và cho $\sigma$ là một số thực với
 $$ \int_0^\infty |g(x)| \, x^{\sigma - 1} \, dx < \infty , \qquad \sum_k |\lambda_k| \, \mu_k^{-\sigma} < \infty . $$ {#eq:melh-harmonic-condition}
 
@@ -27,6 +27,9 @@ $$ \int_0^\infty \sum_k |\lambda_k \, g(\mu_k x)| \, x^{\sigma - 1} \, dx = \sum
 Do đó chuỗi hội tụ tuyệt đối hầu khắp nơi. Theo @thm:fub-fubini, ta có thể lấy tích phân theo từng số hạng, và quy tắc cho $g(\mu_k x)$ dẫn tới @eq:melh-harmonic.
 
 *Phần 2.* Với $x \ge \alpha > 0$ ta có $|\lambda_k \, g(\mu_k x)| \le C \, |\lambda_k| \, \mu_k^{-\sigma} \max(\alpha^{-\sigma}, x^{-\sigma})$. Vậy trên mỗi khoảng $[\alpha, \beta]$, chuỗi có một chuỗi trội hội tụ, và tổng của chuỗi liên tục.
+:::
+
+::: lean thm:melh-harmonic
 :::
 
 Nếu các điều kiện đúng với mọi $\sigma$ trong một khoảng $(a, b)$, thì dải $a < \operatorname{Re} s < b$ nằm trong dải cơ bản của $G$. Khi đó @thm:melh-converse áp dụng được cho $G$, nếu tích $\Lambda(s) g^*(s)$ đủ nhỏ trên các đường thẳng đứng. Với $\mu_n = n$ và $\lambda_n = 1$ ta có $\Lambda = \zeta$, và @exr:psum-zeta-general của N8 xét trường hợp này cho các hàm Schwartz chẵn.

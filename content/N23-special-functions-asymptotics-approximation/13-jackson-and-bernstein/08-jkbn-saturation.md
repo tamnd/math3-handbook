@@ -6,7 +6,7 @@ title: Saturation, and slow convergence
 
 The error of the Bernstein polynomials has the size $\frac1n$ for $x^2$, and no smaller size for any function that is not linear (@exr:jkbn-bernstein-saturation). The means of Fejér show the same effect. Let $\sigma_n f = \frac{1}{n+1} \sum_{k=0}^n S_k f$ be the mean of the partial sums of the Fourier series (@def:fejr-cesaro-mean). It is a function of $\mathcal{T}_n$, and $\sigma_n f \to f$ uniformly (@thm:fejr-fejer).
 
-::: proposition prop:jkbn-saturation (Saturation of the Fejér means) {lean="none: Mathlib has the convergence of the Fejér means and no rate; the proof comes with the Lean file of the volume"}
+::: proposition prop:jkbn-saturation (Saturation of the Fejér means)
 Let $f$ be continuous of period $2\pi$.
 
 1. If $\lVert \sigma_n f - f \rVert = o(\frac1n)$ for $n \to \infty$, then $f$ is constant.
@@ -20,15 +20,21 @@ The mean $\sigma_n f$ has the Fourier coefficients $(1 - \frac{|k|}{n+1}) \hat f
 2. The condition implies $\sum |\hat f(k)| < \infty$. So $f$ is the sum of its Fourier series (@thm:fser-absolute-convergence), and we add the absolute values of the coefficients of $\sigma_n f - f$. They are $\frac{|k|}{n+1} |\hat f(k)|$ for $|k| \le n$, and $|\hat f(k)| \le \frac{|k|}{n+1} |\hat f(k)|$ for $|k| > n$.
 :::
 
+::: lean prop:jkbn-saturation
+:::
+
 Part 2 holds for example for each $f$ with two continuous derivatives. Then $f''$ has the coefficients $c_k = -k^2 \hat f(k)$, and $|k| \, |\hat f(k)| = \frac{|c_k|}{|k|} \le \frac12 \big( |c_k|^2 + \frac{1}{k^2} \big)$ for $k \ne 0$. The sum over $k$ is finite by Parseval's formula (@thm:ltwo-parseval-fejer). For $f(t) = \cos t$ the error is $\frac{1}{n+1}$, and $E_n^*(f) = 0$ for $n \ge 1$.
 
-::: definition def:jkbn-saturation (Saturation) {lean="none: Mathlib has no notion of saturation; the definition comes with the Lean file of the volume"}
+::: definition def:jkbn-saturation (Saturation)
 Let $A_1, A_2, \dots$ be linear maps from a space of continuous functions to itself, and let $\phi_n > 0$ with $\phi_n \to 0$. The sequence is *saturated* with the order $\phi_n$ if two things hold.
 
 1. If $\lVert A_n f - f \rVert = o(\phi_n)$, then $A_n f = f$ for all $n$.
 2. There is an $f$ with $\lVert A_n f - f \rVert = O(\phi_n)$ and $A_n f \ne f$ for some $n$.
 
 The **saturation class** is the set of all $f$ with $\lVert A_n f - f \rVert = O(\phi_n)$.
+:::
+
+::: lean def:jkbn-saturation
 :::
 
 So the means of Fejér are saturated with the order $\frac1n$. Their saturation class contains all functions with two continuous derivatives. The Bernstein polynomials are saturated with the order $\frac1n$ too. If $n(B_n f - f) \to 0$ uniformly, then $f$ is linear (@exr:jkbn-bernstein-saturation), and $B_n f = f$ for linear $f$.
@@ -39,8 +45,11 @@ The best approximation has no saturation: $E_n^*(f)$ can tend to 0 as fast as we
 
 In the other direction there is no limit at all.
 
-::: theorem thm:jkbn-lethargy (Bernstein's lethargy theorem) {lean="none: Mathlib has no such theorem; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-lethargy (Bernstein's lethargy theorem)
 Let $\varepsilon_0, \varepsilon_1, \dots$ be positive numbers with $\varepsilon_n \to 0$. There is an $f \in C[-1, 1]$ with $E_n(f) \ge \varepsilon_n$ for all $n \ge 0$.
+:::
+
+::: lean thm:jkbn-lethargy
 :::
 
 This is the **lethargy theorem**.

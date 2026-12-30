@@ -29,7 +29,7 @@ If $c \ne 0$, then $f$ and $g$ give all solutions. For a third solution $w$ the 
 $$ w \, W(f, g) = W(w, g) \, f + W(f, w) \, g $$
 holds for all functions, and each of the three Wronskians is a constant divided by $z$. So $w = \alpha f + \beta g$ with constants $\alpha$ and $\beta$.
 
-::: proposition prop:bsfn-wronskian (The Wronskian of $J_\nu$ and $J_{-\nu}$) {lean="none: Mathlib has the function as Complex.besselJ but no differential equation for it; the tie comes with the Lean file of the volume"}
+::: proposition prop:bsfn-wronskian (The Wronskian of $J_\nu$ and $J_{-\nu}$)
 For each $\nu \in \mathbb{C}$ and $z$ in the slit plane,
 $$ W(J_\nu, J_{-\nu})(z) = - \frac{2 \sin \nu\pi}{\pi z} . $$ {#eq:bsfn-wronskian}
 :::
@@ -40,6 +40,9 @@ $$ J_{\pm\nu}(z) = \frac{(z/2)^{\pm\nu}}{\Gamma(1 \pm \nu)} \big( 1 + O(z^2) \bi
 In $z W = J_\nu \cdot z J_{-\nu}' - z J_\nu' \cdot J_{-\nu}$ the powers $(z/2)^\nu$ and $(z/2)^{-\nu}$ cancel, and
 $$ c = \frac{-\nu - \nu}{\Gamma(1 + \nu) \, \Gamma(1 - \nu)} = - \frac{2 \nu}{\Gamma(1 + \nu) \, \Gamma(1 - \nu)} . $$
 By the reflection formula (@thm:gz-reflection), $\Gamma(1 + \nu) \Gamma(1 - \nu) = \nu \, \Gamma(\nu) \Gamma(1 - \nu) = \frac{\nu\pi}{\sin \nu\pi}$. This gives $c = -\frac{2 \sin \nu\pi}{\pi}$.
+:::
+
+::: lean prop:bsfn-wronskian
 :::
 
 So $J_\nu$ and $J_{-\nu}$ give all solutions if $\nu$ is no integer. For an integer they are multiples of each other, and one solution is missing. A combination of the two with a factor $1/\sin \nu\pi$ repairs this.

@@ -1,7 +1,7 @@
 ---
 title: "Tính đối ngẫu và xấp xỉ trung bình"
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/07-chba-duality.md
-source_hash: "ac0e6eb8"
+source_hash: "22f9447b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Khoảng cách từ $f$ đến $V$ là một giá trị nhỏ nhất trên $V$. Nó cũng là một giá trị lớn nhất trên những bộ trọng số nhất định. Mỗi xấp xỉ cho một cận trên của khoảng cách, mỗi bộ trọng số cho một cận dưới, và các cận tốt nhất ở hai phía trùng nhau.
 
-::: theorem thm:chba-duality (Tính đối ngẫu) {lean="none: Mathlib không có định lý nào về xấp xỉ đều tốt nhất; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-duality (Tính đối ngẫu)
 Cho $V \subseteq C(K)$ là một không gian tuyến tính có số chiều $n \ge 1$, và cho $f \in C(K)$ với $f \notin V$. Khi đó
 $$ \operatorname{dist}(f, V) = \max \sum_{i=1}^k c_i \, f(x_i) . $$
 Ở đây giá trị lớn nhất được lấy trên mọi cách chọn $k \le n + 1$ điểm $x_i \in K$ và các số thực $c_i$ sao cho $\sum_i |c_i| = 1$ và $\sum_i c_i v(x_i) = 0$ với mọi $v \in V$.
@@ -19,6 +19,9 @@ $$ \operatorname{dist}(f, V) = \max \sum_{i=1}^k c_i \, f(x_i) . $$
 ::: proof
 Với những điểm và số như vậy và với $u \in V$, ta có $\sum c_i f(x_i) = \sum c_i (f - u)(x_i) \le \lVert f - u \rVert$. Vậy mỗi tổng này không vượt quá khoảng cách. Bây giờ cho $p$ là một xấp xỉ tốt nhất (@prop:chba-existence) và $e = f - p$, rồi lấy các điểm và các số $\lambda_i$ của @prop:chba-certificate. Với $c_i = \lambda_i \operatorname{sgn} e(x_i)$ ta có $\sum |c_i| = 1$, và theo @eq:chba-certificate
 $$ \sum_i c_i f(x_i) = \sum_i c_i e(x_i) = \sum_i \lambda_i |e(x_i)| = \lVert e \rVert = \operatorname{dist}(f, V) . $$
+:::
+
+::: lean thm:chba-duality
 :::
 
 Trong giải tích hàm, khoảng cách từ một điểm đến một không gian con của một không gian định chuẩn là giá trị lớn nhất của một phiếm hàm có chuẩn 1 và triệt tiêu trên không gian con ấy (@prop:hahn-distance). Định lý trên nói rằng ở đây chỉ cần một tổng hữu hạn của nhiều nhất $n + 1$ giá trị tại các điểm.
@@ -35,7 +38,7 @@ $$ E_n(f) \ge \frac{1}{n + 1} \Big| \tfrac12 f(\eta_0) - f(\eta_1) + f(\eta_2) -
 
 Nếu sai số được phép lớn trên một tập nhỏ, ta đo sai số bằng tích phân của giá trị tuyệt đối của nó. Với $f \in L^1[-1, 1]$ đặt $\lVert f \rVert_1 = \int_{-1}^1 |f(x)| \, dx$. Một xấp xỉ tốt nhất theo chuẩn này được gọi là một *xấp xỉ trung bình* tốt nhất. Tiêu chuẩn ở đây có cùng dạng với tiêu chuẩn Kolmogorov, với một tích phân thay cho các điểm cực trị.
 
-::: theorem thm:chba-mean (Xấp xỉ trung bình tốt nhất) {lean="none: Mathlib không có tiêu chuẩn nào cho xấp xỉ tốt nhất trong không gian L1; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-mean (Xấp xỉ trung bình tốt nhất)
 Cho $V$ là một không gian con tuyến tính của $L^1[-1, 1]$, cho $f \in L^1[-1, 1]$ và $p \in V$. Khi đó $\lVert f - p \rVert_1 \le \lVert f - u \rVert_1$ với mọi $u \in V$ khi và chỉ khi
 $$ \Big| \int_{-1}^1 q \, \operatorname{sgn}(f - p) \, dx \Big| \le \int_{\{f = p\}} |q| \, dx \qquad \text{với mọi } q \in V . $$ {#eq:chba-mean}
 :::
@@ -49,6 +52,9 @@ Giả sử điều này đúng, và cho $u \in V$ và $q = u - p$. Bên ngoài $
 
 Ngược lại, giả sử $p$ là tốt nhất và $q \in V$. Với $0 < t \le 1$, thương $\frac{|e - tq| - |e|}{t}$ có giá trị tuyệt đối không vượt quá $|q|$. Khi $t \to 0$, thương này tiến tới $-q \operatorname{sgn} e$ bên ngoài $Z$ và tiến tới $|q|$ trên $Z$. Theo định lý hội tụ bị trội (@thm:mct-dominated)
 $$ 0 \le \frac{\lVert e - tq \rVert_1 - \lVert e \rVert_1}{t} \to D(q) \qquad (t \to 0+) . $$
+:::
+
+::: lean thm:chba-mean
 :::
 
 Nếu $f = p$ chỉ trên một tập có độ đo 0, thì điều kiện là $\int q \operatorname{sgn}(f - p) \, dx = 0$ với mọi $q \in V$. Điều kiện này chỉ phụ thuộc những chỗ mà $f - p$ đổi dấu, và không phụ thuộc độ lớn của $f - p$. Đối với các đa thức, có một cách chọn những chỗ này dùng được cho nhiều hàm $f$ cùng một lúc: đó là các không điểm của $U_{n+1}$. Các không điểm này là $x_k = \cos \frac{k\pi}{n + 2}$ với $1 \le k \le n + 1$, vì $U_{n+1}(\cos \theta) = \frac{\sin (n+2)\theta}{\sin \theta}$.
