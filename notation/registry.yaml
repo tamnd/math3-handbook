@@ -9872,6 +9872,8 @@ symbols:
     concept: polynomial-discriminant
     volume: A5
     local:
+      - scope: A20/03-kac-moody-invariant-form
+        meaning: 'the null root sum_i a_i alpha_i of an indecomposable affine matrix, with (delta | delta) = 0'
       - scope: A20/01-generalized-cartan-matrices
         meaning: 'the positive vector in the kernel of an affine matrix'
       - meaning: the connecting map of the Mayer-Vietoris sequence
@@ -15733,6 +15735,8 @@ symbols:
     local:
       - scope: C17/12-path-following
         meaning: 'the parameter of a self-concordant barrier'
+      - scope: A20/03-kac-moody-invariant-form
+        meaning: 'the isomorphism from h to h^* given by a nondegenerate invariant form, nu(h) = (h | .)'
       - scope: P5/10-gaussian-channel
         meaning: 'the water level of the best shares of a power among several channels'
       - scope: C8/10-liouville-arnold
