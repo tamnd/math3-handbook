@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-rwg-series.py in Vietnamese.
+alt:
+  d15-rwg-series: "Ba hình nhỏ cạnh nhau. Bên trái: một dây dẫn có hai điện trở, r1 và r2, cái này sau cái kia, và bên dưới là tổng r1 + r2. Ở giữa: hai dây dẫn cạnh nhau giữa cùng hai đầu, một dây có điện trở r1 và một dây có r2, và bên dưới là (1/r1 + 1/r2)^(-1). Bên phải: chu trình trên các đỉnh 0, 1, 2, 3 với một dây cung được tô màu từ 0 tới 2. Đường đi qua 1 và đường đi qua 3 được vẽ bằng một màu thứ hai và được ghi 2 ôm, dây cung được ghi 1 ôm, và bên dưới là R(0, 2) = 1/2."

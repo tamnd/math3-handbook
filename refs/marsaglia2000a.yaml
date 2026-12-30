@@ -1,0 +1,12 @@
+key: marsaglia2000a
+type: article
+authors: [George Marsaglia, Wai Wan Tsang]
+title: A simple method for generating gamma variables
+journal: ACM Transactions on Mathematical Software
+volume: 26
+number: 3
+year: 2000
+pages: 363-372
+doi: 10.1145/358407.358414
+open: false
+note: A rejection sampler for the gamma law from a cube of a shifted normal variable, with a squeeze.

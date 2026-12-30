@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-weya-basis.py in Vietnamese. The figure has no word to translate.
+alt:
+  a18-weya-basis: "Một lưới các điểm, với trục a hướng sang phải và trục b hướng lên trên; điểm (a, b) đại diện cho x mũ a ∂ mũ b. Một điểm được ghi x mũ a ∂ mũ b. Một mũi tên ghi móc của ∂ với một chấm đi từ điểm đó sang trái một bước, tới điểm được ghi a nhân x mũ a trừ 1 ∂ mũ b. Một mũi tên ghi móc của một chấm với x đi xuống một bước, tới điểm được ghi b nhân x mũ a ∂ mũ b trừ 1."

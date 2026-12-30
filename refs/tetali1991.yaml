@@ -1,0 +1,12 @@
+key: tetali1991
+type: article
+authors: [Prasad Tetali]
+title: Random walks and the effective resistance of networks
+journal: Journal of Theoretical Probability
+volume: 4
+number: 1
+year: 1991
+pages: 101-109
+doi: 10.1007/bf01046996
+open: false
+note: A formula for the mean hitting time between two vertices as a sum over the vertices of degrees times effective resistances.
