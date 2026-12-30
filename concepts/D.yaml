@@ -9166,3 +9166,14 @@
     vi: [các phép plethysm]
   home: D6/02-ring-of-symmetric-functions/08-symf-plethysm
   prerequisites: [power-sum-symmetric-function, ring-homomorphism]
+
+# D6 Algebraic Combinatorics, Chapter 3
+- id: contingency-table
+  term:
+    en: contingency table
+    vi: bảng có tổng biên cho trước
+  forms:
+    en: [contingency tables]
+    vi: [các bảng có tổng biên cho trước]
+  home: D6/03-hall-inner-product/01-hinn-opening
+  prerequisites: [integer-partition]
