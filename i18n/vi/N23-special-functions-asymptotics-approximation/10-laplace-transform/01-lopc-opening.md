@@ -1,7 +1,7 @@
 ---
 title: "Từ một bảng đến một định lý"
 source: content/N23-special-functions-asymptotics-approximation/10-laplace-transform/01-lopc-opening.md
-source_hash: "1a641adb"
+source_hash: "8d4e6922"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,13 @@ Bước cuối cùng đọc bảng từ phải sang trái. Việc này chỉ h�
 
 Chương này trả lời cả hai câu hỏi. Ta làm việc với lớp hàm rộng nhất mà đối với chúng tích phân có nghĩa ở gần mỗi điểm hữu hạn.
 
-::: definition def:lopc-transform (Biến đổi của một hàm khả tích địa phương) {lean="none: Mathlib có biến đổi Mellin nhưng không có biến đổi Laplace dưới dạng một giới hạn của các tích phân trên [0, T]"}
+::: definition def:lopc-transform (Biến đổi của một hàm khả tích địa phương)
 Một hàm $f \colon [0, \infty) \to \mathbb{C}$ là *khả tích địa phương* nếu hàm này đo được và $\int_0^T |f(t)| \, dt < \infty$ với mỗi $T > 0$. Cho $f$ là một hàm khả tích địa phương, và cho $s \in \mathbb{C}$. Nếu giới hạn
 $$ F(s) = \mathcal{L}f(s) = \lim_{T \to \infty} \int_0^T e^{-st} f(t) \, dt $$ {#eq:lopc-transform}
 tồn tại trong $\mathbb{C}$, ta nói rằng biến đổi *hội tụ* tại $s$. Nếu $\int_0^\infty e^{-t \operatorname{Re} s} |f(t)| \, dt < \infty$, biến đổi *hội tụ tuyệt đối* tại $s$.
+:::
+
+::: lean def:lopc-transform
 :::
 
 Hội tụ tuyệt đối kéo theo hội tụ. N4 đòi hỏi $f$ liên tục từng khúc với $|f(t)| \le M e^{\alpha t}$, và $s > \alpha$ thực (@def:lsys-laplace). Khi đó biến đổi hội tụ tuyệt đối, và cả hai định nghĩa cho cùng một số. Các hàm như $t^{-1/2}$ hay $\ln t$ là mới, vì chúng không bị chặn ở gần 0. Ta viết $\int_0^\infty e^{-st} f(t) \, dt$ cho giới hạn trong @eq:lopc-transform, kể cả ở những chỗ sự hội tụ không phải là tuyệt đối.
@@ -38,7 +41,7 @@ Với $0 < \delta < \frac\pi2$, gọi $S_\delta$ là hình quạt đóng gồm $
 Mặt phẳng của $s$ đối với một hàm có hoành độ hội tụ $\sigma_c = 0$ và hoành độ hội tụ tuyệt đối $\sigma_a = 1$, như trong @ex:lopc-abscissa. Biến đổi hội tụ trong cả phần nhạt lẫn phần đậm, và hội tụ tuyệt đối trong phần đậm. Từ một điểm hội tụ $s_0$, hình quạt $S_\delta$ mở về bên phải. Hai cạnh của hình quạt tạo góc $\delta$ với đường thẳng đứng đi qua $s_0$.
 :::
 
-::: theorem thm:lopc-abscissa (Nửa mặt phẳng hội tụ) {lean="none: Mathlib không có biến đổi Laplace nào chỉ hội tụ có điều kiện"}
+::: theorem thm:lopc-abscissa (Nửa mặt phẳng hội tụ)
 Cho $f$ khả tích địa phương trên $[0, \infty)$, và giả sử biến đổi của $f$ hội tụ tại $s_0 \in \mathbb{C}$.
 
 1. Biến đổi hội tụ tại mỗi $s$ có $\operatorname{Re} s > \operatorname{Re} s_0$. Với mỗi $\delta \in (0, \frac\pi2)$, sự hội tụ là đều trong $S_\delta$, và $F$ liên tục trên $S_\delta$.
@@ -55,6 +58,9 @@ Với $w = 0$, cận này cũng đúng. Vế phải không phụ thuộc $s$ hay
 *Các tích phân trên $[0, T]$.* Đặt $F_T(s) = \int_0^T e^{-st} f(t) \, dt$. Chuỗi $e^{-st} = \sum_k \frac{(-t)^k}{k!} s^k$ hội tụ đều với $0 \le t \le T$, nên $F_T(s) = \sum_k \frac{s^k}{k!} \int_0^T (-t)^k f(t) \, dt$ với mỗi $s$. Do đó $F_T$ là một hàm nguyên. Ta lấy đạo hàm chuỗi lũy thừa này $n$ lần và lại dùng chuỗi của hàm mũ: $F_T^{(n)}(s) = \int_0^T (-t)^n e^{-st} f(t) \, dt$. Nói riêng, $F_T$ liên tục, nên giới hạn đều $F$ của $F_T$ trên $S_\delta$ cũng liên tục.
 
 *Giới hạn.* Mỗi tập con compact của nửa mặt phẳng $\operatorname{Re} s > \operatorname{Re} s_0$ là tập con của một $S_\delta$ nào đó. Vậy $F_T \to F$ đều địa phương khi $T \to \infty$. Theo định lý Weierstrass (@thm:cif-weierstrass), $F$ chỉnh hình và $F_T^{(n)}(s) \to F^{(n)}(s)$ với mỗi $n$. Đây chính là @eq:lopc-derivative.
+:::
+
+::: lean thm:lopc-abscissa
 :::
 
 Với $T = 0$ và $T' \to \infty$, @eq:lopc-parts trở thành một công thức cho $F$ với một tích phân hội tụ tuyệt đối. Ta viết công thức này qua

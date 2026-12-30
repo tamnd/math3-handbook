@@ -1,7 +1,7 @@
 ---
 title: "Các hàm Bessel biến dạng"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/06-bsfn-modified.md
-source_hash: "f71f827a"
+source_hash: "c3e3e231"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,12 +10,15 @@ Trong một bài toán về sóng, phương trình theo bán kính là $u'' + \f
 
 ## Định nghĩa
 
-::: definition def:bsfn-modified (Hàm Bessel biến dạng) {lean="none: Mathlib không có hàm Bessel biến dạng"}
+::: definition def:bsfn-modified (Hàm Bessel biến dạng)
 Cho $\nu \in \mathbb{C}$ và cho $z$ thuộc mặt phẳng có vết cắt. **Hàm Bessel biến dạng** loại một là
 $$ I_\nu(z) = \sum_{m=0}^{\infty} \frac{1}{m! \, \Gamma(\nu + m + 1)} \Big( \frac z2 \Big)^{\nu + 2m} . $$ {#eq:bsfn-i-series}
 Hàm loại hai là
 $$ K_\nu(z) = \frac\pi2 \, \frac{I_{-\nu}(z) - I_\nu(z)}{\sin \nu\pi} $$ {#eq:bsfn-k-definition}
 nếu $\nu$ không phải là số nguyên, và $K_n(z) = \lim_{\nu \to n} K_\nu(z)$ với $n$ nguyên.
+:::
+
+::: lean def:bsfn-modified
 :::
 
 Vậy $I_\nu(z) = \big( \frac z2 \big)^\nu G_\nu(-z^2)$, và mọi điều ta đã làm trong @sec:bsfn-second-solution cũng dùng được với $-z^2$ thay cho $z^2$. Tử số của @eq:bsfn-k-definition là hàm nguyên theo $\nu$, và bằng 0 tại các số nguyên vì $I_{-n} = I_n$. Vậy các giới hạn tồn tại, $K_\nu(z)$ là hàm nguyên theo $\nu$, và $K_{-\nu} = K_\nu$. Cả hai hàm là nghiệm của *phương trình Bessel biến dạng*

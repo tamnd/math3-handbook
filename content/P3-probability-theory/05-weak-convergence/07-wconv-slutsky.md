@@ -37,6 +37,9 @@ for each $\varepsilon > 0$. The last term tends to $0$. The function $x \mapsto 
 The three limits @eq:wconv-slutsky follow from @thm:wconv-mapping, as in @ex:wconv-quotient. For the quotient, the line $\{y = 0\}$ has the mass $0$ under the law of $(X, c)$ when $c \ne 0$.
 :::
 
+::: lean thm:wconv-slutsky
+:::
+
 The lemma needs a constant limit. If $Y_n \Rightarrow Y$ for a random $Y$, the pair need not converge, as @pit:wconv-marginals shows.
 
 ::: example ex:wconv-t-general (The t statistic for any law with a variance)
@@ -56,6 +59,9 @@ The *Lévy distance* of two distribution functions $F$ and $G$ on $\mathbb{R}$ i
 $$ L(F, G) = \inf \big\{ \varepsilon > 0 : F(x - \varepsilon) - \varepsilon \le G(x) \le F(x + \varepsilon) + \varepsilon \text{ for all } x \in \mathbb{R} \big\} . $$ {#eq:wconv-levy}
 :::
 
+::: lean def:wconv-levy-distance
+:::
+
 The condition says that the graph of $G$, with the vertical jumps filled in, lies in a band around the graph of $F$. The band is $\varepsilon$ wide in the direction of $x$ and $\varepsilon$ high in the direction of $y$. So $L(F, G)$ is the side of the largest square that fits between the two graphs along a diagonal of the slope $-1$, as in @fig:wconv-levy-distance. The condition only gets weaker as $\varepsilon$ grows, and it holds for $\varepsilon = 1$, so $0 \le L(F, G) \le 1$. It is symmetric in $F$ and $G$: the right inequality for all $x$ is the left inequality with $F$ and $G$ exchanged, at the point $x + \varepsilon$.
 
 For $\delta_0$ and $\delta_a$ with $0 < a \le 1$, the Lévy distance is $a$, so $L(F_n, F) = 1/n$ above.
@@ -66,7 +72,7 @@ The Lévy distance as a square between two graphs. (a) The normal distribution f
 
 The two distances are easy to compute when $G$ is a lattice law and $F$ is continuous. Between two atoms $G$ is constant, so it is enough to check each atom and the points immediately to its left.
 
-::: algorithm alg:wconv-kolmogorov-distance (The Kolmogorov distance of a lattice law)
+::: algorithm alg:wconv-kolmogorov-distance (The Kolmogorov distance of a lattice law) {lean="none: checked by the Go tests"}
 Walk through the atoms in order. At each atom compare $F$ with $G$ immediately to the left of the jump and at the jump.
 
 ```go file=examples/P3/weakconv/weakconv.go region=kolmogorov
@@ -81,7 +87,7 @@ return d
 ```
 :::
 
-::: algorithm alg:wconv-levy-distance (The Lévy distance by bisection)
+::: algorithm alg:wconv-levy-distance (The Lévy distance by bisection) {lean="none: checked by the Go tests"}
 The condition of @eq:wconv-levy fails at $\varepsilon = 0$ for different laws and holds at $\varepsilon = 1$, and it only gets weaker as $\varepsilon$ grows. So bisection on $\varepsilon$ finds $L$, and $60$ rounds give it to the precision of the floating point numbers. The check runs over the atoms of $G$ and the points immediately to their left.
 
 ```go file=examples/P3/weakconv/weakconv.go region=levy
@@ -120,6 +126,9 @@ Let $(S, d)$ be a metric space. For a set $A \subseteq S$ and $\varepsilon > 0$,
 $$ \pi(\mu, \nu) = \inf \big\{ \varepsilon > 0 : \mu(A) \le \nu(A^\varepsilon) + \varepsilon \text{ and } \nu(A) \le \mu(A^\varepsilon) + \varepsilon \text{ for all Borel } A \big\} . $$ {#eq:wconv-prokhorov-metric}
 :::
 
+::: lean def:wconv-levy-prokhorov
+:::
+
 On $\mathbb{R}$, take for $A$ the half lines $(-\infty, x]$. Then the condition becomes the condition of @eq:wconv-levy, up to the closed or open end. So $L(F, G) \le \pi(\mu, \nu)$ for the laws $\mu$ and $\nu$ of $F$ and $G$.
 
 ::: proposition prop:wconv-metric (Metrics for weak convergence)
@@ -132,6 +141,9 @@ On $\mathbb{R}$, take for $A$ the half lines $(-\infty, x]$. Then the condition 
 We prove that $L(F_n, F) \to 0$ implies $\mu_n \Rightarrow \mu$. Let $x$ be a continuity point of $F$ and let $\varepsilon > 0$. For all large $n$, $L(F_n, F) < \varepsilon$, so $F(x - \varepsilon) - \varepsilon \le F_n(x) \le F(x + \varepsilon) + \varepsilon$. Hence
 $$ F(x - \varepsilon) - \varepsilon \le \liminf_n F_n(x) \le \limsup_n F_n(x) \le F(x + \varepsilon) + \varepsilon . $$
 Let $\varepsilon \to 0$. Since $F$ is continuous at $x$, $F_n(x) \to F(x)$, and $\mu_n \Rightarrow \mu$ by @prop:wconv-cdf. The converse and the metric axioms for $L$ are @exr:wconv-levy-metric. For parts 2 and 3 see Section 6 of the second edition of Billingsley's book [@billingsley1999].
+:::
+
+::: lean prop:wconv-metric
 :::
 
 The metric $\pi$ turns weak convergence into convergence in a metric space. Then the compact sets of laws are the closed tight sets, by @thm:wconv-prokhorov, and the tools of metric spaces apply. Mathlib defines this metric on a copy of the space of laws, and proves that on a separable space its topology is the topology of weak convergence.

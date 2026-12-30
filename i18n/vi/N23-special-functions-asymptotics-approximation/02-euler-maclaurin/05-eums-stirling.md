@@ -1,7 +1,7 @@
 ---
 title: "Công thức Stirling trong mặt phẳng"
 source: content/N23-special-functions-asymptotics-approximation/02-euler-maclaurin/05-eums-stirling.md
-source_hash: "b4ccd3d7"
+source_hash: "2a00a70d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ $$ \operatorname{Log} \Gamma(z) = \lim_{n \to \infty} \Big( z \ln n + \ln n! - \
 
 ## Công thức và sai số của nó
 
-::: theorem thm:eums-stirling (Công thức Stirling trong mặt phẳng có vết cắt) {lean="none: Mathlib chỉ có công thức Stirling cho giai thừa"}
+::: theorem thm:eums-stirling (Công thức Stirling trong mặt phẳng có vết cắt)
 Cho $z \in \mathbb{C} \setminus (-\infty, 0]$, đặt $\theta = \operatorname{Arg} z \in (-\pi, \pi)$, và cho $m \ge 1$. Khi đó
 $$ \operatorname{Log} \Gamma(z) = \Big( z - \frac12 \Big) \operatorname{Log} z - z + \frac12 \ln 2\pi + \sum_{j=1}^{m-1} \frac{B_{2j}}{2j (2j - 1) z^{2j-1}} + R_m(z) , $$ {#eq:eums-stirling}
 với
@@ -48,6 +48,9 @@ Tích phân của $(z + x)^{-2m}$ trên $[0, \infty)$ là $\frac{1}{(2m - 1) z^{
 $$ |z + x|^2 = r^2 + 2 r x \cos \theta + x^2 = (r + x)^2 - 4 r x \sin^2 \frac\theta2 \ge (r + x)^2 \cos^2 \frac\theta2 , $$ {#eq:eums-sector-inequality}
 vì $4 r x \le (r + x)^2$. Ở đây $\cos \frac\theta2 > 0$. Tử số trong $R_m$ có dấu không đổi, nên
 $$ |R_m(z)| \le \frac{\sec^{2m}(\theta/2)}{2m} \int_0^\infty \frac{|B_{2m} - \tilde B_{2m}(x)|}{(r + x)^{2m}} \, dx = \sec^{2m} \Big( \frac\theta2 \Big) \, |R_m(r)| \le \sec^{2m} \Big( \frac\theta2 \Big) \, |T_m| . $$
+:::
+
+::: lean thm:eums-stirling
 :::
 
 Chuỗi $\sum_{j \ge 1} \frac{B_{2j}}{2j(2j-1) z^{2j-1}}$ là **chuỗi Stirling**. Chuỗi này bắt đầu bằng
@@ -78,7 +81,7 @@ Số hạng dư khi không dùng số hạng nào của chuỗi có một tên r
 $$ \mu(z) = R_1(z) = \operatorname{Log} \Gamma(z) - \Big( z - \frac12 \Big) \operatorname{Log} z + z - \frac12 \ln 2\pi , \qquad z \in \mathbb{C} \setminus (-\infty, 0] . $$ {#eq:eums-binet-definition}
 Hàm này chỉnh hình, và $|\mu(z)| \le \frac{\sec^2(\theta/2)}{12 |z|}$. Trong nửa mặt phẳng phải, nó là một biến đổi Laplace.
 
-::: proposition prop:eums-binet (Công thức thứ nhất của Binet) {lean="none: Mathlib chỉ có công thức Stirling cho giai thừa"}
+::: proposition prop:eums-binet (Công thức thứ nhất của Binet)
 Với $\operatorname{Re} z > 0$,
 $$ \mu(z) = \int_0^\infty \Big( \frac{1}{e^t - 1} - \frac1t + \frac12 \Big) \frac{e^{-zt}}{t} \, dt . $$ {#eq:eums-binet}
 :::
@@ -91,11 +94,14 @@ $$ G(t) = \frac{1}{1 - e^{-t}} \int_0^1 (u - u^2) \, e^{-ut} \, du = \frac{t (1 
 Thừa số $\frac t2 G(t)$ bằng $\frac1t$ nhân với biểu thức trong ngoặc ở @eq:eums-binet.
 :::
 
+::: lean prop:eums-binet
+:::
+
 Biểu thức trong ngoặc chia cho $t$ là một hàm liên tục trên $[0, \infty)$ với giá trị $\frac{B_2}{2} = \frac1{12}$ tại 0. Chuỗi lũy thừa của hàm này tại 0 có các hệ số $\frac{B_{2j}}{(2j)!}$ ứng với $t^{2j-2}$. Nếu ta nhân chuỗi này với $e^{-zt}$ rồi lấy tích phân từng số hạng, ta lại được chuỗi Stirling. Nhưng chuỗi lũy thừa chỉ hội tụ với $|t| < 2\pi$, còn tích phân thì kéo dài đến vô cùng. Đó là lý do chuỗi Stirling phân kỳ, như mục tiếp theo cho thấy.
 
 ## Thương và các đường thẳng đứng
 
-::: corollary cor:eums-ratio (Thương của các hàm gamma) {lean="none: Mathlib chỉ có công thức Stirling cho giai thừa"}
+::: corollary cor:eums-ratio (Thương của các hàm gamma)
 Cho $a, b \in \mathbb{C}$ và $0 < \delta < \pi$. Có các số $r_0$ và $K$ chỉ phụ thuộc vào $a$, $b$ và $\delta$ sao cho với $|z| \ge r_0$ và $|\operatorname{Arg} z| \le \pi - \delta$
 $$ \frac{\Gamma(z + a)}{\Gamma(z + b)} = z^{a-b} \Big( 1 + \frac{(a - b)(a + b - 1)}{2z} + \rho(z) \Big) , \qquad |\rho(z)| \le \frac{K}{|z|^2} . $$ {#eq:eums-ratio}
 :::
@@ -115,9 +121,12 @@ $$ \operatorname{Log} \Gamma(z + a) - \operatorname{Log} \Gamma(z + b) = (a - b)
 Lấy hàm mũ hai vế, ta được @eq:eums-ratio, vì $e^w = 1 + w + O(|w|^2)$ với $w$ bị chặn.
 :::
 
+::: lean cor:eums-ratio
+:::
+
 Ví dụ, $\frac{\Gamma(x + \frac12)}{\Gamma(x)} = \sqrt x \, (1 - \frac{1}{8x} + O(x^{-2}))$ khi $x \to \infty$. Giai thừa tăng nhanh hơn mọi lũy thừa, nhưng thương của hai hàm gamma có hiệu hai đối số cố định thì có dáng điệu như một lũy thừa.
 
-::: corollary cor:eums-vertical (Độ lớn trên các đường thẳng đứng) {lean="none: Mathlib chỉ có công thức Stirling cho giai thừa"}
+::: corollary cor:eums-vertical (Độ lớn trên các đường thẳng đứng)
 Cho $\sigma_1 \le \sigma_2$ là các số thực. Có một hằng số $K$ chỉ phụ thuộc vào $\sigma_1$ và $\sigma_2$ sao cho với $\sigma_1 \le \sigma \le \sigma_2$ và $t$ thực thỏa mãn $|t| \ge 1$
 $$ |\Gamma(\sigma + it)| = \sqrt{2\pi} \, |t|^{\sigma - 1/2} \, e^{-\pi |t|/2} \, (1 + \rho) , \qquad |\rho| \le \frac{K}{|t|} . $$ {#eq:eums-vertical}
 :::
@@ -128,6 +137,9 @@ $$ \ln |\Gamma(z)| = \Big( \sigma - \frac12 \Big) \ln |z| - t \theta - \sigma + 
 vì phần thực của $(z - \frac12) \operatorname{Log} z$ là $(\sigma - \frac12) \ln |z| - t \theta$. Mọi hằng số chỉ phụ thuộc vào $\sigma_1$ và $\sigma_2$. Ở đây $\ln |z| = \ln t + \frac12 \ln(1 + \sigma^2/t^2) = \ln t + O(t^{-2})$. Từ $|\arctan u - u| \le \frac13 |u|^3$, ta được $t \theta = \frac{\pi t}{2} - \sigma + O(t^{-2})$. Vậy
 $$ \ln |\Gamma(\sigma + it)| = \Big( \sigma - \frac12 \Big) \ln t - \frac{\pi t}{2} + \frac12 \ln 2\pi + O \Big( \frac1t \Big) , $$
 và hàm mũ của một số hạng $O(1/t)$ là $1 + O(1/t)$ với $t \ge 1$.
+:::
+
+::: lean cor:eums-vertical
 :::
 
 Vậy $\Gamma$ giảm theo hàm mũ trên mỗi đường thẳng đứng, và phần thực của đối số chỉ làm thay đổi lũy thừa của $|t|$. Nhiều tích phân dọc theo các đường thẳng đứng hội tụ vì lý do này. Với $\sigma = \frac12$ và $t = 20$, phần chính của công thức là $\sqrt{2\pi} \, e^{-10\pi}$, và lôgarit của phần chính này là $-30.496988$. Việc kết quả khớp với @ex:eums-critical-line đến tất cả các chữ số ấy là điều riêng của đường tới hạn: trên đường này, $|\Gamma(\frac12 + it)|^2 = \frac{\pi}{\cosh \pi t}$ theo công thức phản xạ (@thm:gz-reflection), nên $\rho$ xấp xỉ bằng $-\frac12 e^{-2\pi t}$.

@@ -1,7 +1,7 @@
 ---
 title: "Các không điểm"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/05-bsfn-zeros.md
-source_hash: "de6d838a"
+source_hash: "68fe827c"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,9 +12,12 @@ Trong phần mở đầu, các không điểm của $J_n$ là các âm của m�
 
 Theo @eq:bsfn-series, ta có $z^{-\nu} J_\nu(z) = 2^{-\nu} G_\nu(z^2)$, và $G_\nu$ là hàm nguyên với $G_\nu(0) = 1/\Gamma(\nu + 1) \ne 0$. Vậy các không điểm của $J_\nu$ là các căn bậc hai của các không điểm của $G_\nu$.
 
-::: theorem thm:bsfn-zeros (Các không điểm của $J_\nu$) {lean="none: Mathlib không có định lý nào về các không điểm của hàm Bessel loại một"}
+::: theorem thm:bsfn-zeros (Các không điểm của $J_\nu$)
 Cho $\nu > -1$. Mọi không điểm của hàm nguyên $z^{-\nu} J_\nu(z)$ đều thực và đơn, và có vô hạn không điểm. Chúng là các số $\pm j_{\nu,k}$, trong đó
 $$ 0 < j_{\nu,1} < j_{\nu,2} < \cdots , \qquad j_{\nu,k} \to \infty . $$
+:::
+
+::: lean thm:bsfn-zeros
 :::
 
 Kế hoạch: hàm $J_\nu(ar)$ là một hàm riêng trên $0 < r < 1$ với trị riêng $a^2$, nếu $a$ là một không điểm. Cũng như đối với một ma trận đối xứng, một đồng nhất thức cho hai hàm riêng cho thấy các trị riêng là thực.
@@ -38,7 +41,7 @@ Vế trái là dương, nên $G_\nu'(a^2) \ne 0$. Với $z \ne 0$, đạo hàm c
 
 Điều kiện $\nu > -1$ là cần thiết. Với $-2 < \nu < -1$, có hai không điểm không thực, và @exr:bsfn-hurwitz hỏi tại sao.
 
-::: proposition prop:bsfn-interlacing (Tính xen kẽ) {lean="none: Mathlib không có định lý nào về các không điểm của hàm Bessel loại một"}
+::: proposition prop:bsfn-interlacing (Tính xen kẽ)
 Với $\nu > -1$ và $k \ge 1$
 $$ j_{\nu,k} < j_{\nu+1,k} < j_{\nu,k+1} . $$
 :::
@@ -47,6 +50,9 @@ $$ j_{\nu,k} < j_{\nu+1,k} < j_{\nu,k+1} . $$
 Với $\nu \ge 0$, đây là @ex:frob-interlace, và lập luận ấy dùng được với $\nu > -1$. Theo @eq:bsfn-derivative
 $$ (x^{-\nu} J_\nu)' = -x^{-\nu} J_{\nu+1} , \qquad (x^{\nu+1} J_{\nu+1})' = x^{\nu+1} J_\nu . $$ {#eq:bsfn-two-derivatives}
 Theo công thức thứ nhất, $J_\nu$ và $J_{\nu+1}$ không có không điểm dương chung, vì các không điểm của $J_\nu$ là đơn. Theo định lý Rolle, $J_{\nu+1}$ có một không điểm giữa hai không điểm liên tiếp của $J_\nu$. Hàm $x^{\nu+1} J_{\nu+1}(x)$ là $x^{2\nu+2}$ nhân với một hàm liên tục, nên với $\nu > -1$ hàm này bằng 0 tại 0. Theo công thức thứ hai, $J_\nu$ có một không điểm giữa 0 và $j_{\nu+1,1}$, và một không điểm giữa hai không điểm liên tiếp của $J_{\nu+1}$. Do đó các không điểm của hai hàm xen kẽ nhau, và $j_{\nu,1}$ là không điểm đầu tiên.
+:::
+
+::: lean prop:bsfn-interlacing
 :::
 
 ## Không điểm thứ $k$ nằm ở đâu?

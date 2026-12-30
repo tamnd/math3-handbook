@@ -1,7 +1,7 @@
 ---
 title: Xích chính tắc
 source: content/P3-probability-theory/12-markov-processes/02-mkv-canonical.md
-source_hash: "4630d68b"
+source_hash: "ffad2da2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,10 +14,16 @@ Với $n = 1$, vế phải là $\mathbb{E}[\mathbf{1}_{B_0}(X_0) P(X_0, B_1)]$, 
 Cho $\Omega = E^{\mathbb{N}}$ với σ-đại số tích, cho $X_n(\omega) = \omega_n$ là các tọa độ, và cho $\mathcal{F}_n = \sigma(X_0, \ldots, X_n)$. **Xích chính tắc** với hạch $P$ và phân phối ban đầu $\mu$ là dãy $(X_n)$ dưới một xác suất $\mathbb{P}_\mu$ trên $\Omega$ thỏa mãn @eq:mkv-fdd với mọi $n$ và $B_0, \ldots, B_n \in \mathcal{E}$. Ta viết $\mathbb{P}_x$ cho $\mathbb{P}_{\delta_x}$, và $\mathbb{E}_\mu$ và $\mathbb{E}_x$ cho các trung bình tương ứng.
 :::
 
+::: lean def:mkv-canonical
+:::
+
 Các tập $\{X_0 \in B_0, \ldots, X_n \in B_n\}$ tạo thành một π-hệ sinh ra σ-đại số tích. Vậy có nhiều nhất một $\mathbb{P}_\mu$ như vậy (@thm:pspace-law-unique), và mỗi xích với hạch $P$ và phân phối ban đầu $\mu$ có phân phối $\mathbb{P}_\mu$ trên $E^{\mathbb{N}}$. Sự tồn tại là định lý tiếp theo.
 
 ::: theorem thm:mkv-ionescu-tulcea (Định lý Ionescu-Tulcea)
 Cho $(E, \mathcal{E})$ là một không gian đo được, $\mu$ là một phân phối trên $E$, và $P$ là một hạch Markov trên $E$. Khi đó có đúng một xác suất $\mathbb{P}_\mu$ trên $E^{\mathbb{N}}$ thỏa mãn @eq:mkv-fdd. Điều tương tự đúng khi hạch của bước $n$ phụ thuộc vào toàn bộ quá khứ, như một hạch xác suất $P_n$ từ $E^{n+1}$ đến $E$.
+:::
+
+::: lean thm:mkv-ionescu-tulcea
 :::
 
 Đây là **định lý Ionescu-Tulcea**. Ta chỉ chứng minh nó cho một tập đếm được $S$. Đánh số các trạng thái, sao cho $S \subseteq \mathbb{N} \subseteq \mathbb{R}$. Cho $\nu_{n+1}$ là phân phối trên $\mathbb{R}^{n+1}$ gán cho điểm $(x_0, \ldots, x_n)$ của $S^{n+1}$ khối lượng $\mu(x_0) P(x_0, x_1) \cdots P(x_{n-1}, x_n)$. Vì mỗi hàng của $P$ có tổng bằng $1$, ta có $\nu_{n+2}(B \times \mathbb{R}) = \nu_{n+1}(B)$. Định lý mở rộng Kolmogorov (@thm:indep-kolmogorov-extension) cho một xác suất trên $\mathbb{R}^{\mathbb{N}}$ với các phân phối này, và nó tập trung trên $S^{\mathbb{N}}$. Với một $E$ tổng quát thì không có tôpô, nên các tập compact trong chứng minh của Kolmogorov không dùng được. Chứng minh của Ionescu Tulcea dùng các hạch thay cho chúng, và nó không cần điều kiện nào trên $E$ [@ionescutulcea1949].

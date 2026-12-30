@@ -10,8 +10,14 @@ The Go function `Gillespie` runs this rule up to the time $10^4$ with seed $7$. 
 Let $S$ be a countable set. A **Q-matrix** on $S$ is a matrix $Q = (q(x, y))_{x, y \in S}$ with $q(x, y) \ge 0$ for $x \ne y$ and $\sum_y q(x, y) = 0$ for each $x$. The number $q(x) = -q(x, x) = \sum_{y \ne x} q(x, y)$ is the rate of leaving $x$, and it is finite.
 :::
 
+::: lean def:mkv-q-matrix
+:::
+
 ::: definition def:mkv-jump-chain (Jump chain and holding times)
 The jump matrix of $Q$ has the entries $\Pi(x, y) = q(x, y) / q(x)$ for $y \ne x$ and $\Pi(x, x) = 0$ when $q(x) > 0$, and $\Pi(x, x) = 1$ when $q(x) = 0$. A Markov chain $(Y_n)$ with the matrix $\Pi$ is a **jump chain** of $Q$. Let $E_1, E_2, \ldots$ be independent with the law $\operatorname{Exp}(1)$, independent of $(Y_n)$. The **holding time** in the state $Y_{n-1}$ is $S_n = E_n / q(Y_{n-1})$, with $S_n = \infty$ when $q(Y_{n-1}) = 0$.
+:::
+
+::: lean def:mkv-jump-chain
 :::
 
 So $S_n$ has the law $\operatorname{Exp}(q(x))$ given $Y_{n-1} = x$. The jump times are $J_0 = 0$ and $J_n = S_1 + \cdots + S_n$.
@@ -22,9 +28,12 @@ $$ X_t = Y_n \quad \text{for } J_n \le t < J_{n+1} $$
 is the **Markov chain in continuous time** with the Q-matrix $Q$ and the initial law $\mu$.
 :::
 
+::: lean def:mkv-continuous-chain
+:::
+
 Since $S_n \ge E_n / \max_x q(x)$ and $\sum_n E_n = \infty$ by the strong law, $J_n \to \infty$ and $X_t$ is defined for all $t$. On an infinite set the jumps can pile up before a finite time, and then more care is needed [@norris1997, Chapter 2]. The construction is the algorithm of Gillespie [@gillespie1977].
 
-::: algorithm alg:mkv-gillespie (A chain in continuous time from its Q-matrix)
+::: algorithm alg:mkv-gillespie (A chain in continuous time from its Q-matrix) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/markov/markov.go region=gillespie
 // Gillespie runs the chain in continuous time with the Q-matrix q from the
 // state x0 up to the time T. In the state x it waits an exponential time of
@@ -71,7 +80,7 @@ The chain with the Q-matrix @eq:mkv-q3. (a) The three states with an arrow from 
 
 ## The matrix exponential
 
-::: theorem thm:mkv-matrix-exponential (Transition probabilities are $e^{tQ}$)
+::: theorem thm:mkv-matrix-exponential (Transition probabilities are $e^{tQ}$) {lean="none: this library has not computed the law of the chain built from the jump chain and the holding times yet"}
 Let $(X_t)$ be a Markov chain in continuous time with the Q-matrix $Q$ on a finite set $S$. Then
 $$ \mathbb{P}_x(X_t = y) = \big(e^{tQ}\big)(x, y) \quad \text{for all } x, y \in S \text{ and } t \ge 0 . $$
 So $P(t) = e^{tQ}$ is a stochastic matrix, and $P(s + t) = P(s) P(t)$.
@@ -93,6 +102,9 @@ On a finite set, $P(t) = e^{tQ}$ satisfies the backward equation $P'(t) = Q P(t)
 
 ::: proof
 The series $e^{tQ} = \sum_n t^n Q^n / n!$ can be differentiated term by term, and $Q$ commutes with each $Q^n$, so $P' = QP = PQ$. If $\pi Q = 0$, then $\frac{d}{dt} \pi P(t) = \pi Q P(t) = 0$, so $\pi P(t) = \pi P(0) = \pi$. If $\pi P(t) = \pi$ for all $t$, the derivative at $t = 0$ gives $\pi Q = 0$.
+:::
+
+::: lean prop:mkv-forward-backward
 :::
 
 The backward equation came from the first jump. The forward equation comes from the last jump before $t$: $\frac{d}{dt} p_t(x, y) = \sum_z p_t(x, z) q(z, y)$, the flow into $y$ minus the flow out of it. Kolmogorov wrote both equations in 1931 [@kolmogorov1931b].
@@ -121,6 +133,9 @@ that is, $\pi(k) = \pi(0) \prod_{j=1}^{k} \lambda_{j-1} / \mu_j$. So there is su
 The column $0$ of $\pi Q = 0$ reads $-\pi(0) \lambda_0 + \pi(1) \mu_1 = 0$, which is @eq:mkv-detailed-balance for $k = 0$. The column $k \ge 1$ reads
 $$ \pi(k - 1) \lambda_{k-1} - \pi(k) (\lambda_k + \mu_k) + \pi(k + 1) \mu_{k+1} = 0 . $$
 If @eq:mkv-detailed-balance holds for $k - 1$, the first term cancels $\pi(k) \mu_k$, and what is left is @eq:mkv-detailed-balance for $k$. So by induction $\pi Q = 0$ gives @eq:mkv-detailed-balance. Conversely, @eq:mkv-detailed-balance for $k - 1$ and $k$ gives the column $k$. The product formula follows, and $\pi(0)$ is fixed by $\sum_k \pi(k) = 1$.
+:::
+
+::: lean prop:mkv-birth-death-stationary
 :::
 
 The equation @eq:mkv-detailed-balance says that the flow from $k$ to $k + 1$ equals the flow back, as in the detailed balance of P1, @def:reversible-chain.

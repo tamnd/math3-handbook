@@ -1,7 +1,7 @@
 ---
 title: "Các đa thức cực trị"
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/06-chba-growth.md
-source_hash: "350492ac"
+source_hash: "31a6a01c"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Một đa thức bậc nhiều nhất là $n$ có giá trị giữa $-1$ và $1$ trên $[-1, 1]$. Giá trị của đa thức này tại điểm $1.5$ có thể lớn đến đâu? [[chebyshev-polynomial|Đa thức Chebyshev]] $T_n$ thỏa mãn điều kiện ấy, và nhận các giá trị $\pm 1$ với dấu xen kẽ tại $n + 1$ điểm $\cos \frac{i\pi}{n}$. Không đa thức nào cùng bậc tăng nhanh hơn, và điều này cũng đúng với mỗi đạo hàm.
 
-::: theorem thm:chba-growth (Độ tăng ở bên ngoài đoạn) {lean="none: Mathlib có trường hợp các đa thức thực bị chặn trên cả đoạn và x ≥ 1, dưới tên Polynomial.Chebyshev.eval_iterate_derivative_le_of_forall_abs_le_one; dạng ở đây sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-growth (Độ tăng ở bên ngoài đoạn)
 Cho $n \ge 1$, và cho $p$ là một đa thức bậc nhiều nhất là $n$ với hệ số thực hoặc phức và $|p(\xi_i)| \le 1$ tại các điểm $\xi_i = \cos \frac{i\pi}{n}$, $0 \le i \le n$. Khi đó
 $$ |p^{(k)}(x)| \le |T_n^{(k)}(x)| \qquad \text{với mọi số thực } x \text{ có } |x| \ge 1 \text{ và mọi } k \ge 0 . $$
 :::
@@ -21,6 +21,9 @@ $$ \ell_i(x) = \prod_{j \ne i} \frac{x - \xi_j}{\xi_i - \xi_j} . $$
 Cả $n$ không điểm của $\ell_i$ là các điểm khác nhau của $[-1, 1]$. Theo định lý Rolle (@thm:rolle), $n - 1$ không điểm của $\ell_i'$ cũng là các điểm khác nhau của đoạn này, và cứ thế với mỗi đạo hàm. Vậy $\ell_i^{(k)}$ không có không điểm nào ở bên phải 1. Ở đó $\ell_i^{(k)}$ có dấu của hệ số bậc cao nhất của $\ell_i$, còn tại 1 nó có cùng dấu ấy hoặc bằng 0. Dấu này là $(-1)^i$, vì $\xi_i - \xi_j < 0$ khi và chỉ khi $j < i$, và có $i$ chỉ số $j$ như vậy. Vì $T_n(\xi_i) = \cos i\pi = (-1)^i$, ta được
 $$ |p^{(k)}(x)| \le \sum_{i=0}^n |\ell_i^{(k)}(x)| = \sum_{i=0}^n (-1)^i \ell_i^{(k)}(x) = \sum_{i=0}^n T_n(\xi_i) \, \ell_i^{(k)}(x) = T_n^{(k)}(x) . $$
 Với $x \le -1$ ta dùng kết quả này cho đa thức $p(-x)$, cùng với $T_n(-x) = (-1)^n T_n(x)$. Với $k > n$, cả hai vế bằng 0.
+:::
+
+::: lean thm:chba-growth
 :::
 
 @fig:chba-growth so sánh $T_5$ với ba đa thức khác.
@@ -44,7 +47,7 @@ Tại đầu mút, định lý cho $|p^{(k)}(1)| \le T_n^{(k)}(1)$, chẳng hạ
 Hầu như không có hàm nào mà ta biết các đa thức tốt nhất ở dạng đóng. Các hàm có một cực điểm đơn là một ngoại lệ. Cho $a > 1$ và
 $$ \rho = a - \sqrt{a^2 - 1} , \qquad \text{nên} \quad 0 < \rho < 1 , \quad a = \frac{1 + \rho^2}{2 \rho} , \quad a^2 - 1 = \frac{(1 - \rho^2)^2}{4 \rho^2} . $$ {#eq:chba-rho}
 
-::: proposition prop:chba-pole (Một cực điểm đơn) {lean="none: Mathlib không có định lý nào về xấp xỉ đều tốt nhất; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:chba-pole (Một cực điểm đơn)
 Với $a > 1$ và $n \ge 0$, và với $f(x) = \frac{1}{x - a}$ trên $[-1, 1]$,
 $$ E_n(f) = \frac{\rho^n}{a^2 - 1} = \frac{\big( a - \sqrt{a^2 - 1} \big)^n}{a^2 - 1} . $$
 :::
@@ -63,6 +66,9 @@ $$ \operatorname{Re} g(z) = P(x) - \frac{\rho^{-n} (a^2 - 1)}{x - a} . $$
 Đặt $d = \frac{\rho^n}{a^2 - 1}$ và $p = dP$. Khi đó $f(x) - p(x) = - d \operatorname{Re} g(z)$, và $\lVert f - p \rVert \le d$.
 
 *Sự luân phiên.* Với $0 \le \theta \le \pi$, gọi $\alpha(\theta) \in (-\frac\pi2, \frac\pi2)$ là argument của $1 - \rho e^{-i\theta}$. Hàm này liên tục, và $\alpha(0) = \alpha(\pi) = 0$. Vì $z - \rho = z (1 - \rho \bar z)$, ta có $g(e^{i\theta}) = e^{i\varphi(\theta)}$ với $\varphi(\theta) = (n + 1) \theta + 2 \alpha(\theta)$. Hàm liên tục $\varphi$ bằng 0 tại 0 và bằng $(n + 1)\pi$ tại $\pi$. Gọi $\theta_k$ là số $\theta$ nhỏ nhất với $\varphi(\theta) = k\pi$, $0 \le k \le n + 1$. Theo định lý giá trị trung gian, $\theta_0 < \theta_1 < \dots < \theta_{n+1}$. Tại $n + 2$ điểm này $\operatorname{Re} g = (-1)^k$. Theo @thm:chba-alternation, $p$ là đa thức tốt nhất, và $E_n(f) = d$.
+:::
+
+::: lean prop:chba-pole
 :::
 
 ::: example ex:chba-pole (Hai hàm)

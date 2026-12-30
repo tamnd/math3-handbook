@@ -15,6 +15,9 @@ Let $\mathfrak{M}$ be an $\mathcal{L}$-structure.
 2. The **elementary diagram** $\operatorname{Diag}_{\mathrm{el}}(\mathfrak{M})$ of $\mathfrak{M}$ is the set $\operatorname{Th}(\mathfrak{M}_M)$ of all sentences of $\mathcal{L}(M)$ that are true in $\mathfrak{M}_M$.
 :::
 
+::: lean def:mstr-diagrams
+:::
+
 Equality is a logical symbol, so $c_a = c_b$ is an atomic sentence. For $a \neq b$ the atomic diagram contains $\neg (c_a = c_b)$.
 
 ::: example ex:mstr-cyclic-three (The group with three elements)
@@ -50,6 +53,9 @@ We call this the rule for names.
 *Part 1.* In the same way, $\mathfrak{N}'$ is a model of the atomic diagram if and only if this equivalence holds for all atomic $\varphi$. If $h$ is an embedding, it holds for atomic $\varphi$, by @prop:fol-substructure-qf and @thm:fol-isomorphism-invariance. Conversely, suppose that it holds for atomic $\varphi$. The formula $x = y$ shows that $h$ is injective. The formula $f(x) = y$ shows $h(f(a)) = f(h(a))$ for each function symbol $f$, and $c = y$ shows that $h$ sends the value of each constant $c$ to its value. So $h(M)$ is the universe of a substructure of $\mathfrak{N}$. The formulas $R(x)$ show that $h$ keeps each relation in both directions. So $h$ is an isomorphism onto this substructure.
 
 *Part 3.* Choose a set $N^*$ that contains $M$ and a bijection $k \colon N \to N^*$ with $k(h(a)) = a$ for $a \in M$. For example, let $N^*$ be the union of $M$ and a copy of $N \setminus h(M)$ that is disjoint from $M$. Give each symbol the meaning on $N^*$ that makes $k$ an isomorphism. Then the inclusion of $M$ in $N^*$ is the map $k \circ h$. It is an embedding, and it is elementary if $h$ is.
+:::
+
+::: lean prop:mstr-diagram
 :::
 
 Part 2 contains @lem:lsk-diagram. Part 3 is the meaning of the phrase "up to isomorphism". A model of the elementary diagram does not contain $M$ itself, but it contains a copy, and after renaming the copy is $M$.

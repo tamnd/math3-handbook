@@ -6,11 +6,14 @@ title: The best term, and a jump
 
 We return to $S(x)$ and the sums $s_N(x)$ of its first $N$ terms. Let $R_N(x) = S(x) - s_N(x)$ be the error. The formula @eq:asxp-euler-remainder gives its sign, a bound from above and a bound from below.
 
-::: proposition prop:asxp-euler-error (The error of Euler's series) {lean="none: Mathlib has the gamma integral but not this integral"}
+::: proposition prop:asxp-euler-error (The error of Euler's series)
 Let $x > 0$ and $N \ge 0$. Then $R_N(x)$ has the sign $(-1)^N$ of the first omitted term, and
 $$ \frac{N! \, x^N}{1 + (N + 1) x} \le |R_N(x)| < N! \, x^N . $$ {#eq:asxp-two-bounds}
 If $0 < x \le 1$ and $N = \lfloor \frac1x \rfloor$, then
 $$ |R_N(x)| < \frac{e}{\sqrt x} \, e^{-1/x} . $$ {#eq:asxp-best}
+:::
+
+::: lean prop:asxp-euler-error
 :::
 
 The number $N = \lfloor \frac1x \rfloor$ is the best choice in the bound $N! \, x^N$. The quotient of this bound for $N$ and for $N - 1$ is $Nx$. So the bound decreases while $N \le \frac1x$ and increases afterwards.
