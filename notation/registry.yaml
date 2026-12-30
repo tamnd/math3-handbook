@@ -6182,6 +6182,8 @@ symbols:
     local:
       - scope: A14/04-priestley-duality
         meaning: 'the set of the join-irreducible elements of a finite lattice L, as J(L)'
+      - scope: A18
+        meaning: 'the Jacobson radical of a ring R, the intersection of its primitive ideals, as J(R)'
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the set of the join-irreducible elements of a lattice L, as J(L)'
       - scope: P7/07-empirical-processes

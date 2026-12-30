@@ -10169,3 +10169,43 @@
     en: [Goldie ranks]
   home: A18/04-goldie-theorem/07-gold-rank
   prerequisites: [goldie-theorem, uniform-dimension]
+- id: primitive-ring
+  term:
+    en: left primitive ring
+    vi: vành nguyên thủy trái
+  forms:
+    en: [left primitive rings, primitive ring, primitive rings, right primitive ring, right primitive rings]
+  home: A18/05-primitive-rings-density/02-prmt-primitive
+  prerequisites: [simple-module, ring]
+- id: primitive-ideal
+  term:
+    en: primitive ideal
+    vi: iđêan nguyên thủy
+  forms:
+    en: [primitive ideals]
+  home: A18/05-primitive-rings-density/02-prmt-primitive
+  prerequisites: [primitive-ring, simple-module, ideal]
+- id: jacobson-density-theorem
+  term:
+    en: Jacobson density theorem
+    vi: định lý trù mật Jacobson
+  forms:
+    en: [Jacobson's density theorem, density theorem of Jacobson]
+  home: A18/05-primitive-rings-density/03-prmt-density
+  prerequisites: [simple-module, division-ring, schur-lemma]
+- id: semiprimitive-ring
+  term:
+    en: semiprimitive ring
+    vi: vành nửa nguyên thủy
+  forms:
+    en: [semiprimitive rings, semiprimitive]
+  home: A18/05-primitive-rings-density/05-prmt-semiprimitive
+  prerequisites: [jacobson-radical, primitive-ideal]
+- id: jacobson-commutativity-theorem
+  term:
+    en: Jacobson's commutativity theorem
+    vi: định lý giao hoán Jacobson
+  forms:
+    en: [Jacobson commutativity theorem]
+  home: A18/05-primitive-rings-density/06-prmt-commutativity
+  prerequisites: [jacobson-density-theorem, wedderburn-little-theorem, semiprimitive-ring]
