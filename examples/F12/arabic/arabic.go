@@ -49,7 +49,6 @@ func side(ts []Term) string {
 
 func (t Type) String() string { return side(t.Left) + " = " + side(t.Right) }
 
-// region types
 // Types lists the types whose terms have degree at most deg. A type is an unordered pair of disjoint,
 // nonempty sets of terms. Each term goes to the left side, to the right side or nowhere; both sides must
 // be nonempty, and the term of highest degree goes to the left, which counts each pair once. The list is
@@ -63,9 +62,10 @@ func Types(deg int) []Type {
 	}
 	for k := 2; k <= n; k++ { // the number of terms
 		for code := 0; code < codes; code++ {
+			// region types
 			var left, right []Term
 			c := code
-			for i := 0; i < n; i++ {
+			for i := 0; i < n; i++ { // term i goes left (1), right (2) or nowhere (0)
 				switch c % 3 {
 				case 1:
 					left = append(left, Term(i))
@@ -81,12 +81,11 @@ func Types(deg int) []Type {
 				continue // the same pair with the sides exchanged
 			}
 			out = append(out, Type{left, right})
+			// endregion
 		}
 	}
 	return out
 }
-
-// endregion
 
 // Count returns (3^n - 2*2^n + 1)/2, the number of unordered pairs of disjoint nonempty subsets of a set
 // with n elements.
@@ -99,7 +98,6 @@ func Count(n int) int {
 	return (p3 - 2*p2 + 1) / 2
 }
 
-// region rules
 // SquaresRoots returns the positive root of x^2 + bx = c for b, c > 0: halve the roots, square the half,
 // add the number, take the root and subtract the half.
 func SquaresRoots(b, c float64) float64 {
@@ -110,16 +108,18 @@ func SquaresRoots(b, c float64) float64 {
 // SquaresNumber returns the positive roots of x^2 + c = bx for b, c > 0 in increasing order: two roots
 // when (b/2)^2 > c, one when (b/2)^2 = c, and none when (b/2)^2 < c.
 func SquaresNumber(b, c float64) []float64 {
-	h := b / 2
-	d := h*h - c
+	// region rules
+	h := b / 2   // halve the roots
+	d := h*h - c // square the half and take away the number
 	switch {
 	case d < 0:
-		return nil
+		return nil // the problem is impossible
 	case d == 0:
-		return []float64{h}
+		return []float64{h} // the root is the half
 	}
 	r := math.Sqrt(d)
-	return []float64{h - r, h + r}
+	return []float64{h - r, h + r} // subtract the root, or add it
+	// endregion
 }
 
 // RootsNumber returns the positive root of bx + c = x^2 for b, c > 0.
@@ -128,16 +128,14 @@ func RootsNumber(b, c float64) float64 {
 	return math.Sqrt(h*h+c) + h
 }
 
-// endregion
-
-// region khayyam
-// Khayyam returns the point (x, y) with x > 0 where the parabola x^2 = by and the circle x^2 + y^2 = cx
-// meet, for b, c > 0. Its abscissa is the positive root of x^3 + b^2 x = b^2 c, which the program finds
-// by bisection on (0, c): the cubic is negative at 0 and equals c^3 > 0 at c.
-func Khayyam(b, c float64) (x, y float64) {
-	f := func(t float64) float64 { return t*t*t + b*b*t - b*b*c }
-	lo, hi := 0.0, c
-	for i := 0; i < 200 && hi-lo > 1e-16*c; i++ {
+// Khayyam returns the point (x, y) with x > 0 where the parabola x^2 = py and the circle x^2 + y^2 = qx
+// meet, for p, q > 0. Its abscissa is the positive root of x^3 + p^2 x = p^2 q, which the program finds
+// by bisection on (0, q): the cubic is negative at 0 and equals q^3 > 0 at q.
+func Khayyam(p, q float64) (x, y float64) {
+	// region khayyam
+	f := func(t float64) float64 { return t*t*t + p*p*t - p*p*q }
+	lo, hi := 0.0, q // f(0) < 0 < f(q)
+	for i := 0; i < 200 && hi-lo > 1e-16*q; i++ {
 		mid := (lo + hi) / 2
 		if f(mid) < 0 {
 			lo = mid
@@ -146,12 +144,10 @@ func Khayyam(b, c float64) (x, y float64) {
 		}
 	}
 	x = (lo + hi) / 2
-	return x, x * x / b
+	return x, x * x / p // D lies on the parabola x^2 = py
+	// endregion
 }
 
-// endregion
-
-// region tusi
 // TusiBound returns 2(b/3)^(3/2) for b > 0, the largest value of bx - x^3 for x > 0, which it takes at
 // m = sqrt(b/3).
 func TusiBound(b float64) (bound, m float64) {
@@ -163,13 +159,15 @@ func TusiBound(b float64) (bound, m float64) {
 // less than the bound, the double root m when a equals it (up to a relative error of 1e-12), and none
 // when a is greater. The roots come from bisection on (0, m) and on (m, sqrt b).
 func TusiRoots(a, b float64) []float64 {
-	bound, m := TusiBound(b)
+	// region tusi
+	bound, m := TusiBound(b) // bound = 2m^3 with m = sqrt(b/3)
 	switch {
 	case math.Abs(a-bound) <= 1e-12*bound:
-		return []float64{m}
+		return []float64{m} // the double root
 	case a > bound:
-		return nil
+		return nil // no positive root
 	}
+	// endregion
 	g := func(x float64) float64 { return b*x - x*x*x - a } // g(0) < 0 < g(m), g(sqrt b) < 0
 	bisect := func(lo, hi float64, rising bool) float64 {
 		for i := 0; i < 200; i++ {
@@ -184,8 +182,6 @@ func TusiRoots(a, b float64) []float64 {
 	}
 	return []float64{bisect(0, m, true), bisect(m, math.Sqrt(b), false)}
 }
-
-// endregion
 
 // Prec is the number of bits of the big floats in the computations of al-Kashi.
 const Prec = 320
@@ -241,7 +237,6 @@ func Degrees(d int64) *big.Float {
 	return r.Quo(r, newF().SetInt64(180))
 }
 
-// region polygon
 // Polygon returns the number of sides n = 6*2^k and the perimeters of the regular n-gons inscribed in and
 // circumscribed about a circle of radius 1. It starts from the hexagon with side s = 1 and c = sqrt 3,
 // where c = 2cos(pi/n) is the chord of the rest of the half circle, and doubles k times by
@@ -252,17 +247,17 @@ func Polygon(k int) (n int64, inner, outer *big.Float) {
 	c := newF().Sqrt(newF().SetInt64(3))
 	n = 6
 	two := newF().SetInt64(2)
+	// region polygon
 	for i := 0; i < k; i++ {
-		c = newF().Sqrt(newF().Add(two, c))
-		s = newF().Quo(s, c)
+		c = newF().Sqrt(newF().Add(two, c)) // c' = sqrt(2 + c)
+		s = newF().Quo(s, c)                // s' = s/c'
 		n *= 2
 	}
 	inner = newF().Mul(newF().SetInt64(n), s)
-	outer = newF().Quo(newF().Mul(two, inner), c)
+	outer = newF().Quo(newF().Mul(two, inner), c) // C/I = 2/c
+	// endregion
 	return n, inner, outer
 }
-
-// endregion
 
 // InnerError returns pi - n sin(pi/n) and the bound pi^3/(6n^2) of the chapter for it.
 func InnerError(n int64) (err, bound *big.Float) {
@@ -302,21 +297,20 @@ func FromSexagesimal(d []int64) *big.Rat {
 	return sum
 }
 
-// region iteration
 // KashiStep is the map x -> (s + 4x^3)/3. Its fixed point near 0 is sin 1 degree when s = sin 3 degrees,
 // by sin 3t = 3 sin t - 4 sin^3 t.
 func KashiStep(s, x float64) float64 { return (s + 4*x*x*x) / 3 }
 
 // KashiIterate returns x_0 = s/3, x_1, ..., x_steps with x_{i+1} = KashiStep(s, x_i), in float64.
 func KashiIterate(s float64, steps int) []float64 {
-	xs := []float64{s / 3}
+	// region iteration
+	xs := []float64{s / 3} // x_0 = s/3
 	for i := 0; i < steps; i++ {
-		xs = append(xs, KashiStep(s, xs[i]))
+		xs = append(xs, KashiStep(s, xs[i])) // (s + 4x^3)/3
 	}
+	// endregion
 	return xs
 }
-
-// endregion
 
 // KashiIterateRat runs the same iteration in exact rational arithmetic from a rational value s.
 func KashiIterateRat(s *big.Rat, steps int) []*big.Rat {
