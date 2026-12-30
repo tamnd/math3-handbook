@@ -43,6 +43,9 @@ $$ \mathbb{P}(X \in B, Y \in A) = \int_A \mathbb{P}\big(W + h(y) \in B\big) \, \
 The law of $W + h(y)$ is $N(h(y), v)$, so this is @eq:cexp-regular.
 :::
 
+::: lean prop:cexp-gaussian
+:::
+
 For $m = 1$ and standard variables with the correlation $\rho$, we get $a = \rho$ and $v = 1 - \rho^2$. For $\rho = 0.8$ this is the line of the table and the variance $0.36$ of @fig:cexp-gaussian. The conditional variance $v$ does not depend on $y$, and it is smaller than $\operatorname{Var} X$ unless $c = 0$. A Gaussian measurement always helps, and by the same amount whatever it shows.
 
 Part 1 shows more. Since $\mathbb{E}[X \mid Y]$ is affine in $Y$, the projection of @thm:cexp-l2-projection on all of $L^2(\sigma(Y))$ is the same as the projection on the space of dimension $m + 1$ spanned by $1, Y_1, \ldots, Y_m$. For Gaussian vectors the best guess is the best affine guess, and linear algebra computes it.
@@ -53,7 +56,7 @@ A hidden quantity moves at random, and we measure it with noise at each step:
 $$ X_k = X_{k-1} + W_k , \qquad Y_k = X_k + V_k , \qquad k = 1, 2, \ldots $$
 Here $X_0 \sim N(m_0, p_0)$, $W_k \sim N(0, q)$ and $V_k \sim N(0, r)$, with $q, r > 0$, all independent. Let $\mathcal{Y}_k = \sigma(Y_1, \ldots, Y_k)$, with $\mathcal{Y}_0 = \{\emptyset, \Omega\}$. Every finite family of the $X_j$ and $Y_j$ is an affine image of independent normal variables, so it is a Gaussian vector. The aim is the conditional law of $X_k$ given $\mathcal{Y}_k$. By @prop:cexp-gaussian it is $N(m_k, p_k)$ with $m_k = \mathbb{E}[X_k \mid \mathcal{Y}_k]$ and a number $p_k$.
 
-::: proposition prop:cexp-kalman (The Kalman recursion)
+::: proposition prop:cexp-kalman (The Kalman recursion) {lean="none: this library has not defined the model of a hidden walk with independent Gaussian noises yet, so it does not derive the recursion from the conditioning of a Gaussian vector"}
 Put $p_k^- = p_{k-1} + q$ and $g_k = p_k^-/(p_k^- + r)$. Then
 $$ m_k = m_{k-1} + g_k (Y_k - m_{k-1}) , \qquad p_k = (1 - g_k) \, p_k^- . $$ {#eq:cexp-kalman}
 :::
@@ -70,7 +73,7 @@ Since $Y_k = I + m_{k-1}$ and $m_{k-1}$ is an affine function of $Y_1, \ldots, Y
 
 The step has two halves. The prediction adds the variance $q$ of the move. The update moves the estimate towards the measurement by the fraction $g_k$, the gain, which is large when the prediction is uncertain and the measurement is precise. This is the sensor of P1, Section 8.5, applied once per step. @alg:cexp-kalman runs the recursion.
 
-::: algorithm alg:cexp-kalman (The Kalman filter in one dimension)
+::: algorithm alg:cexp-kalman (The Kalman filter in one dimension) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/condexp/condexp.go region=kalman
 // Kalman runs the Kalman filter for the hidden walk X_k = X_{k-1} + W_k and
 // the observations Y_k = X_k + V_k, with W_k ~ N(0, q), V_k ~ N(0, r) and

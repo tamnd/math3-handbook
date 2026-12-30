@@ -33,6 +33,9 @@ The language $\mathcal{L}^{\mathrm{eq}}$ is $\mathcal{L}$ with a new unary predi
 The elements of $M$ are *real*. An **imaginary element** of $\mathfrak{M}$ is an element $a / E$ of $\mathfrak{M}^{\mathrm{eq}}$.
 :::
 
+::: lean def:mstr-eq
+:::
+
 Let $T^{\mathrm{eq}}$ be the set of the $\mathcal{L}^{\mathrm{eq}}$-sentences that say the following.
 
 - $P$ is nonempty and closed under the functions of $\mathcal{L}$, and it contains the constants. The axioms of $T$ are true with all quantifiers restricted to $P$.
@@ -61,6 +64,9 @@ A *position* of some variables says for each of them which sort in $F$ it is in,
 "True" and "false" are written as $\forall x \, (x = x)$ and its negation. For the connectives we combine the formulas. Now let $\psi = \exists z \, \chi$. The element $z$ has one of finitely many positions relative to the other variables. It is in one of the sorts in $F$, or equal to one of the outside variables, or outside and different from all of them. So $\psi^*$ is the disjunction of the formulas $\chi^*$ for these positions, with a quantifier $\exists x$ over a tuple of representatives if $z$ is in a sort in $F$. For the last position no quantifier is needed, since such an element always exists and $\chi^*$ does not depend on it.
 :::
 
+::: lean prop:mstr-eq-formulas
+:::
+
 The proposition has three consequences.
 
 - *No new structure on $M$.* A set of real tuples that is definable in $\mathfrak{M}^{\mathrm{eq}}$ is definable in $\mathfrak{M}$, with representatives of the classes as parameters.
@@ -81,6 +87,9 @@ Let $e$ be an imaginary element of $\mathfrak{M}$. A *code* of $e$ is a finite t
 The structure $\mathfrak{M}$ has **elimination of imaginaries** if each imaginary element of $\mathfrak{M}$ has a code. A theory has elimination of imaginaries if each of its models has it.
 :::
 
+::: lean def:mstr-elimination-imaginaries
+:::
+
 ::: lemma lem:mstr-codes (A test for codes)
 Let $X \subseteq M^n$ be the class of $a$ for $E \in \mathcal{E}$, and let $d \in M^m$. Then $d$ is a code of $a / E$ if and only if there is an $\mathcal{L}$-formula $\psi(x, w)$ without parameters such that $d$ is the only $w \in M^m$ with $\psi(\mathfrak{M}, w) = X$.
 :::
@@ -89,6 +98,9 @@ Let $X \subseteq M^n$ be the class of $a$ for $E \in \mathcal{E}$, and let $d \i
 Let $e = a / E$. Suppose that $\psi$ is given. In $\mathfrak{M}^{\mathrm{eq}}$, $d$ is the only real tuple $w$ such that for all real $x$ the formulas $\psi(x, w)$ and $\pi_E(x) = e$ are equivalent. So $d$ is determined by a formula with the parameter $e$, and each entry of $d$ is in $\operatorname{dcl}(e)$. Also $e$ is the only $z$ such that $z = \pi_E(x)$ for some real $x$ with $\psi(x, d)$. So $e \in \operatorname{dcl}(d)$.
 
 Conversely, let $d$ be a code. There are $\mathcal{L}^{\mathrm{eq}}$-formulas $\theta(z, w)$ and $\eta(w, z)$ such that $e$ is the only solution of $\theta(z, d)$ and $d$ is the only solution of $\eta(w, e)$ in $M^m$. By @prop:mstr-eq-formulas there are $\mathcal{L}$-formulas $\theta^*(x, w)$ and $\eta^*(w, x)$ that say on real tuples the same as $\theta(\pi_E(x), w)$ and $\eta(w, \pi_E(x))$. Let $\psi(x, w)$ be $\theta^*(x, w) \wedge \eta^*(w, x)$. The formula $\theta^*(x, d)$ defines $X$, and $\eta^*(d, x)$ is true for all $x \in X$. So $\psi(\mathfrak{M}, d) = X$. If $\psi(\mathfrak{M}, w) = X$, then $\eta^*(w, a)$ is true, so $w = d$.
+:::
+
+::: lean lem:mstr-codes
 :::
 
 ::: example ex:mstr-codes-field (Codes in a field)
@@ -109,6 +121,9 @@ Let $M$ be an infinite set, in the language without symbols, and let $a \neq b$ 
 The class is $X = \{(a, b), (b, a)\}$. Suppose that $d$ is a code, and let $\psi$ be the formula of @lem:mstr-codes. A bijection $\sigma \colon M \to M$ is an automorphism, so it maps $\psi(\mathfrak{M}, d)$ onto $\psi(\mathfrak{M}, \sigma(d))$. Hence $\sigma(X) = \psi(\mathfrak{M}, \sigma(d))$. If $\sigma(X) = X$, then $\sigma(d) = d$, since $d$ is the only tuple that gives $X$.
 
 First let $\sigma$ exchange $a$ and $b$ and fix all other points. Then $\sigma(X) = X$, so $\sigma(d) = d$, and neither $a$ nor $b$ is an entry of $d$. Now choose $c \in M$ that is different from $a$, from $b$ and from all entries of $d$. Let $\tau$ exchange $a$ and $c$. Then $\tau(d) = d$, so $\tau(X) = X$. But $\tau(X) = \{(c, b), (b, c)\}$, a contradiction. The argument includes the empty tuple $d$.
+:::
+
+::: lean prop:mstr-pairs
 :::
 
 Chapter 5 proves that algebraically closed fields have elimination of imaginaries. Chapters 10 and 12 work in $T^{\mathrm{eq}}$ for this reason: there each definable set has a code.

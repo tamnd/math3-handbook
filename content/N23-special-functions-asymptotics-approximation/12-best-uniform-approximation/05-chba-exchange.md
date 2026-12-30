@@ -6,7 +6,7 @@ title: The exchange method
 
 Let $V$ be a Haar space of dimension $n$ on $K = [a, b]$, and let $f \in C[a, b]$ with $f \notin V$. We know that the best approximation has an alternation $x_0 < \dots < x_n$, but we do not know the points. So we begin with any points, and we improve them.
 
-::: lemma lem:chba-leveled (The leveled error) {lean="none: Mathlib has no exchange method; the lemma comes with the Lean file of the volume"}
+::: lemma lem:chba-leveled (The leveled error)
 Let $x_0 < \dots < x_n$ be points of $[a, b]$, with the weights $c_i$ of @lem:chba-weights and $c_0 > 0$. There are exactly one $p \in V$ and one $h \in \mathbb{R}$ with
 $$ f(x_i) - p(x_i) = (-1)^i \, h \qquad (0 \le i \le n) , \qquad \text{and} \quad h = \frac{\sum_i c_i f(x_i)}{\sum_i |c_i|} . $$ {#eq:chba-leveled}
 Moreover $|h| \le \operatorname{dist}(f, V)$.
@@ -14,6 +14,9 @@ Moreover $|h| \le \operatorname{dist}(f, V)$.
 
 ::: proof
 These are $n + 1$ linear equations for the $n$ coefficients of $p$ and for $h$. We multiply equation $i$ by $c_i$ and add. Since $(-1)^i c_i = |c_i|$, the sum is $\sum c_i f(x_i) = h \sum |c_i|$. So $h$ is determined, and then $p$ is the interpolation of the values $f(x_i) - (-1)^i h$ at $x_1, \dots, x_n$. The equations have at most one solution for each right side, so they have exactly one. The bound is @prop:chba-lower-bound.
+:::
+
+::: lean lem:chba-leveled
 :::
 
 We call $|h|$ the *level* of the points. The function $p$ is the best approximation of $f$ on the finite set $\{x_0, \dots, x_n\}$. If the error $e = f - p$ is nowhere larger than $|h|$, then $p$ is the best approximation on $[a, b]$ by @thm:chba-alternation. Otherwise the point with the largest error is the right one to put in. The **exchange method** repeats this step.
@@ -64,7 +67,7 @@ default:
 
 The new level is a mean of the numbers $|h|$ and $M$. So it is larger than the old one. To see how much larger, we need a lower bound for the weight of the new point.
 
-::: theorem thm:chba-exchange (Convergence of the exchange method) {lean="none: Mathlib has no exchange method; the proof comes with the Lean file of the volume"}
+::: theorem thm:chba-exchange (Convergence of the exchange method)
 Let $V$ be a Haar space of dimension $n$ on $[a, b]$, let $f \in C[a, b]$ with $f \notin V$, and let $d = \operatorname{dist}(f, V)$ and $p^* = Pf$. Run @alg:chba-exchange with $\tau = 0$ from any points. Let $p_k$ and $|h_k|$ be the approximation and the level in step $k = 0, 1, 2, \dots$, and let $M_k = \lVert f - p_k \rVert$. Then $|h_k| \le d \le M_k$. Either the method stops with $p_k = p^*$, or the levels increase strictly, and there are numbers $C$ and $q < 1$, which depend on $f$, $V$ and the first points, with
 $$ d - |h_k| \le C q^k , \qquad M_k - d \le C q^k , \qquad \lVert p_k - p^* \rVert \le C q^k \qquad (k \ge 0) . $$
 :::
@@ -85,6 +88,9 @@ $$ d - |h_{k+1}| \le (1 - \theta) \, (d - |h_k|) . $$
 Let $q = 1 - \theta$. Then $d - |h_k| \le d \, q^k$. Again by @eq:chba-new-level,
 $$ M_k - d \le M_k - |h_k| = \frac{|h_{k+1}| - |h_k|}{\theta_k} \le \frac{d - |h_k|}{\theta} \le \frac{d}{\theta} \, q^k . $$
 Finally $\gamma \lVert p_k - p^* \rVert \le M_k - d$ with the number $\gamma$ of $f$ (@thm:chba-strong). So the three bounds hold with a common $C$. Here $q < 1$, and $q > 0$ because the other weights are positive too.
+:::
+
+::: lean thm:chba-exchange
 :::
 
 The proof shows more than convergence. Each step gives the two bounds $|h_k| \le d \le M_k$, so the method says itself how far it is from the best. The same method and proof work for a Haar space on a circle. There a new point always lies between two neighbors, so the two other cases of step 3 do not occur.

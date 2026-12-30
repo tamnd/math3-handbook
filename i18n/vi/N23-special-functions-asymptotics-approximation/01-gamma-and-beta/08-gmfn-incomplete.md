@@ -1,7 +1,7 @@
 ---
 title: "Các hàm gamma không đầy đủ và hàm sai số"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/08-gmfn-incomplete.md
-source_hash: "a28267fa"
+source_hash: "3941b87e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,12 @@ reviewed_by: ""
 
 Nhiều tích phân của xác suất và vật lý là tích phân của $e^{-t} t^{a-1}$ trên một phần của nửa đường thẳng.
 
-::: definition def:gmfn-incomplete (Các hàm gamma không đầy đủ) {lean="none: Mathlib không có tên cho hàm gamma không đầy đủ trên"}
+::: definition def:gmfn-incomplete (Các hàm gamma không đầy đủ)
 Cho $x > 0$. **Hàm gamma không đầy đủ** dưới và trên là
 $$ \gamma(a, x) = \int_0^x e^{-t} t^{a-1} \, dt \quad (\operatorname{Re} a > 0) , \qquad \Gamma(a, x) = \int_x^\infty e^{-t} t^{a-1} \, dt \quad (a \in \mathbb{C}) . $$ {#eq:gmfn-incomplete}
+:::
+
+::: lean def:gmfn-incomplete
 :::
 
 Chữ $\gamma$ với hai đối số là một hàm, và chữ $\gamma$ không có đối số vẫn là hằng số Euler. Với $\operatorname{Re} a > 0$ ta có
@@ -24,7 +27,7 @@ Với $a \in \mathbb{C}$ và một số nguyên $n \ge 0$, **ký hiệu Pochhamm
 $$ (a)_n = a (a + 1) \cdots (a + n - 1) , \qquad (a)_0 = 1 . $$ {#eq:gmfn-pochhammer}
 Vậy $(1)_n = n!$, và $(a)_n = \Gamma(a + n)/\Gamma(a)$ nếu $a$ không thuộc $\{0, -1, -2, \dots\}$. Các thừa số của tích này tăng dần. Các cuốn khác của bộ sách viết tích này theo cách khác, và một số sách dùng cùng ký hiệu ấy cho tích $a (a - 1) \cdots (a - n + 1)$.
 
-::: proposition prop:gmfn-incomplete-series (Chuỗi cho hàm gamma không đầy đủ dưới) {lean="none: Mathlib không có chuỗi này"}
+::: proposition prop:gmfn-incomplete-series (Chuỗi cho hàm gamma không đầy đủ dưới)
 Với $\operatorname{Re} a > 0$ và $x > 0$,
 $$ \gamma(a, x) = x^a e^{-x} \sum_{n=0}^{\infty} \frac{x^n}{(a)_{n+1}} . $$ {#eq:gmfn-incomplete-series}
 :::
@@ -33,6 +36,9 @@ $$ \gamma(a, x) = x^a e^{-x} \sum_{n=0}^{\infty} \frac{x^n}{(a)_{n+1}} . $$ {#eq
 Hệ thức truy hồi thứ nhất nói rằng $\gamma(a, x) = \frac1a \big( x^a e^{-x} + \gamma(a + 1, x) \big)$. Ta dùng hệ thức này $N$ lần:
 $$ \gamma(a, x) = x^a e^{-x} \sum_{n=0}^{N-1} \frac{x^n}{(a)_{n+1}} + \frac{\gamma(a + N, x)}{(a)_N} . $$
 Đặt $\alpha = \operatorname{Re} a > 0$. Khi đó $|\gamma(a + N, x)| \le \int_0^x t^{\alpha + N - 1} \, dt = \frac{x^{\alpha + N}}{\alpha + N}$, và $|(a)_N| \ge (\alpha)_N$, vì $|a + k| \ge \alpha + k$. Vậy môđun của số hạng cuối không vượt quá $x^{\alpha + N} / (\alpha)_{N+1}$. Cận này tiến tới 0, vì thương của hai số hạng liên tiếp là $\frac{x}{\alpha + N + 1} \to 0$.
+:::
+
+::: lean prop:gmfn-incomplete-series
 :::
 
 Với một số nguyên $a = n \ge 1$, hàm gamma không đầy đủ trên là hàm sơ cấp. Từ $\Gamma(1, x) = e^{-x}$ và hệ thức truy hồi thứ hai, phép quy nạp cho
@@ -44,9 +50,12 @@ Với $n = 3$ và $x = 2$, @eq:gmfn-incomplete-integer cho $\Gamma(3, 2) = 2 e^{
 
 ## Hàm sai số
 
-::: definition def:gmfn-erf (Hàm sai số) {lean="none: Mathlib không có tên cho hàm này"}
+::: definition def:gmfn-erf (Hàm sai số)
 Với $x \in \mathbb{R}$, **hàm sai số** và hàm sai số bù là
 $$ \operatorname{erf}(x) = \frac{2}{\sqrt\pi} \int_0^x e^{-t^2} \, dt , \qquad \operatorname{erfc}(x) = 1 - \operatorname{erf}(x) = \frac{2}{\sqrt\pi} \int_x^\infty e^{-t^2} \, dt . $$ {#eq:gmfn-erf}
+:::
+
+::: lean def:gmfn-erf
 :::
 
 Hai biểu thức của $\operatorname{erfc}$ bằng nhau theo @thm:gaussian-integral. Hàm $\operatorname{erf}$ lẻ và tăng từ $-1$ đến $1$. Với $x > 0$, phép đổi biến $s = t^2$ cho
@@ -57,7 +66,7 @@ Mọi số hạng có cùng dấu, nên không có sự triệt tiêu nào. Chu�
 
 Với $x$ lớn, số $\operatorname{erfc}(x)$ nhỏ đến mức phép tính $1 - \operatorname{erf}(x)$ làm mất các chữ số đúng của kết quả. Hai hàm đơn giản kẹp số này.
 
-::: proposition prop:gmfn-erfc-bounds (Các cận cho hàm sai số bù) {lean="none: Mathlib không có hàm sai số"}
+::: proposition prop:gmfn-erfc-bounds (Các cận cho hàm sai số bù)
 Với mọi $x > 0$,
 $$ \frac{x \, e^{-x^2}}{\sqrt\pi \, (x^2 + \frac12)} < \operatorname{erfc}(x) < \frac{e^{-x^2}}{x \sqrt\pi} . $$ {#eq:gmfn-erfc-bounds}
 :::
@@ -70,6 +79,9 @@ Gọi $V(x)$ là vế phải. Khi đó $V'(x) = -\frac{e^{-x^2}}{\sqrt\pi} \big(
 Gọi $W(x)$ là vế trái. Đạo hàm của $W$ là
 $$ W'(x) = \frac{e^{-x^2}}{\sqrt\pi} \Big( \frac{\frac12 - x^2}{(x^2 + \frac12)^2} - \frac{2x^2}{x^2 + \frac12} \Big) = \frac{e^{-x^2}}{\sqrt\pi} \Big( \frac{1}{(x^2 + \frac12)^2} - 2 \Big) . $$
 Để có đẳng thức thứ hai ta viết $\frac{2x^2}{x^2 + 1/2} = 2 - \frac{1}{x^2 + 1/2}$. Vậy $(\operatorname{erfc} - W)'(x) = -\frac{e^{-x^2}}{\sqrt\pi \, (x^2 + \frac12)^2} < 0$.
+:::
+
+::: lean prop:gmfn-erfc-bounds
 :::
 
 Cận trên chia cho cận dưới bằng $1 + \frac{1}{2x^2}$. Vậy sai số tương đối của mỗi cận nhỏ hơn $\frac{1}{2x^2}$. @fig:gmfn-erfc cho thấy điều này trên thang lôgarit.

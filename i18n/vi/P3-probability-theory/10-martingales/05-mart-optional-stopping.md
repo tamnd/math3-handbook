@@ -1,7 +1,7 @@
 ---
 title: Định lý dừng tùy chọn
 source: content/P3-probability-theory/10-martingales/05-mart-optional-stopping.md
-source_hash: "c9427a82"
+source_hash: "2841ae58"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,13 +33,16 @@ $$ \lvert X_{\tau \wedge n} \rvert \le \lvert X_0 \rvert + \sum_{k=1}^{\tau \wed
 và vế phải khả tích. Trong trường hợp (b) cận là $K$. Trong cả hai trường hợp, hội tụ bị trội (N6, @thm:mct-dominated) cho $\mathbb{E}[X_\tau] = \lim_n \mathbb{E}[X_{\tau \wedge n}] \ge \mathbb{E}[X_0]$, và biến trội làm cho $X_\tau$ khả tích. Với một martingale trên, áp dụng định lý cho $-X$, và với một martingale, cho $X$ và $-X$.
 :::
 
+::: lean thm:mart-optional-stopping
+:::
+
 Với bước ngẫu nhiên dừng tại lần đầu tiên đến $1$, (a) không thỏa vì $\mathbb{E}[\tau] = \infty$, và (b) không thỏa vì bước ngẫu nhiên dừng không có cận dưới. Cả hai điều kiện đều làm cho $(X_{\tau \wedge n})$ khả tích đều (@prop:pexp-bounded-lp-ui), và Chương 11 chỉ ra rằng điều kiện này là đủ. Phương pháp là: tìm một martingale chứa đại lượng chưa biết, kiểm tra một điều kiện, và giải $\mathbb{E}[X_\tau] = \mathbb{E}[X_0]$.
 
 ## Bài toán phá sản của con bạc
 
 Một bước ngẫu nhiên bắt đầu tại $i \in \{0, \ldots, N\}$, và các bước $\xi_k$ của nó độc lập, bằng $+1$ với xác suất $p$ và $-1$ với xác suất $q = 1 - p$. Cho $\tau$ là thời điểm đầu tiên bước ngẫu nhiên $S_n = i + \xi_1 + \cdots + \xi_n$ bằng $0$ hoặc $N$. Đặt $r_i = \mathbb{P}(S_\tau = 0)$ và $k_i = \mathbb{E}[\tau]$. P1, @prop:gamblers-ruin đã tìm cả hai bằng phân tích bước đầu. Bốn martingale cho ta chúng mà không cần hệ thức truy hồi.
 
-::: proposition prop:mart-gambler-ruin (Phá sản qua martingale)
+::: proposition prop:mart-gambler-ruin (Phá sản qua martingale) {lean="none: thư viện này chưa định nghĩa mô hình phá sản của con bạc, một bước ngẫu nhiên dừng ở hai đầu"}
 Trong bài toán phá sản của con bạc với $0 < p < 1$, $\mathbb{E}[\tau] < \infty$, và với $\rho = q/p$:
 
 1. nếu $p = \frac12$, thì $r_i = 1 - \frac{i}{N}$ và $k_i = i(N - i)$;
@@ -72,7 +75,7 @@ Bài toán phá sản của con bạc với $N = 20$ cho $p = 0.5$, $0.49$ và $
 
 Những con khỉ gõ các chữ cái độc lập, mỗi chữ cái phân phối đều trên một bảng chữ cái gồm $m$ chữ cái. Cho $\tau$ là thời điểm đầu tiên mà $L$ chữ cái cuối cùng tạo thành một từ cho trước $w = w_1 \cdots w_L$. Một sòng bạc đầy con bạc tìm ra $\mathbb{E}[\tau]$. Gọi $j \in \{1, \ldots, L\}$ là một độ chồng của $w$ khi $j$ chữ cái đầu tiên của $w$ là $j$ chữ cái cuối cùng của nó, $w_1 \cdots w_j = w_{L-j+1} \cdots w_L$. Độ dài $L$ luôn là một độ chồng.
 
-::: proposition prop:mart-abracadabra (Thời gian chờ một từ)
+::: proposition prop:mart-abracadabra (Thời gian chờ một từ) {lean="none: thư viện này chưa định nghĩa sòng bạc gồm những con bạc đặt cược vào các chữ cái của từ"}
 $\mathbb{E}[\tau] = \sum_j m^j$, trong đó tổng chạy qua các độ chồng $j$ của $w$.
 :::
 
@@ -97,7 +100,7 @@ HH và HT có khả năng xuất hiện như nhau tại mỗi vị trí, nhưng 
 Từ ABRACADABRA tại thời điểm $\tau$ của lần xuất hiện đầu tiên, với các thời điểm $\tau - 10, \ldots, \tau$ dưới các chữ cái. Các dấu ngoặc đánh dấu ba con bạc vẫn còn tiền. Người đến trước chữ cái đầu tiên có $26^{11}$, người đến trước ABRA thứ hai có $26^4$, và người đến trước chữ A cuối cùng có $26$.
 :::
 
-::: algorithm alg:mart-waiting-word (Thời gian chờ một từ)
+::: algorithm alg:mart-waiting-word (Thời gian chờ một từ) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/martingale/martingale.go region=waiting-word
 // Overlaps returns the lengths j = 1, ..., len(w) for which the first j letters
 // of w equal its last j letters. The length len(w) is always one of them.

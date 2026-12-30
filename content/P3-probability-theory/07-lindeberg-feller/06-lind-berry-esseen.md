@@ -18,7 +18,7 @@ Let $S_n$ have the binomial law with the parameters $n$ and $p = 0.1$, and let $
 For the fair coin, $\rho/\sigma^3 = 1$ and $\sqrt{n} \, d_n$ is $0.3891$, $0.3979$, $0.3988$ and $0.3989$. So $d_n$ falls like $1/\sqrt{n}$, and the constant in front of $\rho/(\sigma^3 \sqrt{n})$ stays below $0.4$ in both cases.
 :::
 
-::: algorithm alg:lind-berry-esseen (The exact error for the binomial law)
+::: algorithm alg:lind-berry-esseen (The exact error for the binomial law) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/clt/clt.go region=berryesseen
 m, s := float64(n)*p, math.Sqrt(float64(n)*p*(1-p))
 return KolmogorovLattice(Binomial(n, p), m, s)
@@ -57,6 +57,9 @@ $$ \eta_T \ge \Delta_T(x_1) \ge \Big( \frac{\eta}{2} - \varepsilon \Big)(1 - q) 
 Since $1 - \cos Ty \le 2$, $q \le 2 \int_h^\infty \frac{2}{\pi T y^2} \, dy = \frac{4}{\pi T h}$, and $\frac{3\eta}{2} q \le \frac{6 \eta}{\pi T h} = \frac{12 m}{\pi T}$. Let $\varepsilon \to 0$: $\eta \le 2 \eta_T + 24m/(\pi T)$. If instead $\Delta(x_0) \le -\eta + \varepsilon$, the same steps with $s \le 0$, $x_1 = x_0 - h$, and the signs reversed give the same bound.
 :::
 
+::: lean prop:lind-smoothing
+:::
+
 ## The theorem
 
 ::: theorem thm:lind-berry-esseen (The Berry-Esseen theorem)
@@ -78,6 +81,9 @@ $$ \lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \rvert \le e^{-t^2/4} \Big( \frac{\
 Divide by $\lvert t \rvert$ and integrate over $\mathbb{R}$, with $\int t^2 e^{-t^2/4} \, dt = 4\sqrt{\pi}$ and $\int \lvert t \rvert^3 e^{-t^2/4} \, dt = 16$:
 $$ \frac{1}{\pi} \int_{-T}^{T} \frac{\lvert \varphi(t/\sqrt{n})^n - e^{-t^2/2} \rvert}{\lvert t \rvert} \, dt \le \frac{2}{3\sqrt{\pi}} \cdot \frac{\rho}{\sqrt{n}} + \frac{2}{\pi n} . $$
 Since $\rho \ge 1$ and $n \ge 10$, $\frac{2}{\pi n} \le \frac{2}{\pi \sqrt{10}} \cdot \frac{\rho}{\sqrt{n}}$. The three constants are $0.3761$, $0.2013$ and $2.2858$, and their sum is $2.8632 < 3$.
+:::
+
+::: lean thm:lind-berry-esseen
 :::
 
 The constant $3$ is not the best. Esseen's first proof gave $7.59$ [@esseen1942]. With much more work, Shevtsova reduced it to $0.4748$ [@shevtsova2011], and P1 quotes her result. No constant below $0.4097$ works for all laws.

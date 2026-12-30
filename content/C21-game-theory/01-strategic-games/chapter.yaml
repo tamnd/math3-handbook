@@ -1,0 +1,5 @@
+title: "Games in strategic form"
+budget: 30
+concepts: [strategic-game, bimatrix-game, pure-strategy, mixed-extension, strategy-profile, best-response, strictly-dominated-strategy, weakly-dominated-strategy, never-best-response, iterated-strict-dominance, nash-equilibrium, prisoners-dilemma, potential-game, congestion-game, braess-paradox, cournot-competition, rationalizable-strategy]
+figures: [c21-sgam-opening, c21-sgam-dominance, c21-sgam-weak-order, c21-sgam-two-by-two, c21-sgam-braess, c21-sgam-cournot]
+sources: [osborne1994, vonstengel2021, maschler2013, monderershapley1996, rosenthal1973, pearce1984, bernheim1984, braess1968, braess2005, nash1950, vonneumannmorgenstern2007]

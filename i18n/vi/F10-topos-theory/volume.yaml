@@ -18,8 +18,8 @@ chapters:
   - 09-cohen-topos
   - 10-classifying-toposes
   - 11-effective-topos
-  - 12-mathlib
+  - 12-topos-mathlib
 source: content/F10-topos-theory/volume.yaml
-source_hash: "65413d64"
+source_hash: "7f16b66a"
 translator: agent
 reviewed_by: ""

@@ -1,7 +1,7 @@
 ---
 title: "Một phép biến đổi bậc hai và trung bình cộng-nhân"
 source: content/N23-special-functions-asymptotics-approximation/07-hypergeometric-functions/06-hygf-quadratic.md
-source_hash: "6ba59e89"
+source_hash: "4107f8ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Các phép biến đổi Pfaff và Euler đúng với mọi tham số, và biến của chúng là một hàm phân tuyến tính của $z$. Với các tham số đặc biệt, còn có thêm những phép biến đổi khác. Một **phép biến đổi bậc hai** là một đồng nhất thức giữa hai hàm siêu bội, trong đó biến của một hàm là một hàm hữu tỉ bậc 2 của một biến của hàm kia. Có nhiều phép biến đổi như vậy, và mỗi phép đòi hỏi một hệ thức giữa $a$, $b$ và $c$. Ta chứng minh một phép biến đổi, ứng với $c = 2b$.
 
-::: theorem thm:hygf-quadratic (Một phép biến đổi bậc hai) {lean="none: Mathlib không có phép biến đổi nào của hàm siêu bội"}
+::: theorem thm:hygf-quadratic (Một phép biến đổi bậc hai)
 Cho $a, b \in \mathbb{C}$ với $2b \notin \{0, -1, -2, \dots\}$. Với $|z| < 1$, số $\frac{4z}{(1 + z)^2}$ không thuộc $[1, \infty)$, và
 $$ F \Big( a, b; 2b; \frac{4z}{(1 + z)^2} \Big) = (1 + z)^{2a} \, F \big( a, a - b + \tfrac12; b + \tfrac12; z^2 \big) . $$ {#eq:hygf-quadratic}
 :::
@@ -35,11 +35,14 @@ $$ (1 - z^2) \, \theta^2 h + \big( (2b - 1) - (4a - 2b + 1) z^2 \big) \, \theta 
 và đây là @eq:hygf-quadratic-ode. Vì $h(0) = f(0) = 1$, ta được $h = g$.
 :::
 
+::: lean thm:hygf-quadratic
+:::
+
 ## Phép biến đổi Landen
 
 Với $a = b = \frac12$, cả ba tham số ở vế phải lại là $\frac12, \frac12, 1$. Vậy phép biến đổi nối hai giá trị của cùng một hàm $K$.
 
-::: corollary cor:hygf-landen (Phép biến đổi Landen) {lean="none: Mathlib có trung bình cộng-nhân, nhưng không có tích phân eliptic nào"}
+::: corollary cor:hygf-landen (Phép biến đổi Landen)
 Với $0 \le k < 1$,
 $$ K \Big( \frac{2 \sqrt k}{1 + k} \Big) = (1 + k) \, K(k) . $$ {#eq:hygf-landen}
 Với $k' = \sqrt{1 - k^2}$ và [[arithmetic-geometric-mean|trung bình cộng-nhân]] $M$ của @def:ell-agm,
@@ -52,6 +55,9 @@ Theo @eq:hygf-members, $K(k) = \frac\pi2 F(\frac12, \frac12; 1; k^2)$. Vậy @eq
 Với $\alpha \ge \beta > 0$, đặt $I(\alpha, \beta) = \frac1\alpha K \big( \sqrt{1 - \beta^2/\alpha^2} \big)$. Ta chỉ ra rằng $I$ không đổi trong một bước của trung bình cộng-nhân. Đặt $\alpha_1 = \frac{\alpha + \beta}{2}$, $\beta_1 = \sqrt{\alpha \beta}$ và $k = \frac{\alpha - \beta}{\alpha + \beta}$. Khi đó
 $$ 1 + k = \frac{\alpha}{\alpha_1} , \qquad \frac{2 \sqrt k}{1 + k} = \frac{\sqrt{\alpha^2 - \beta^2}}{\alpha} , \qquad k^2 = 1 - \frac{4 \alpha \beta}{(\alpha + \beta)^2} = 1 - \frac{\beta_1^2}{\alpha_1^2} . $$
 Vậy @eq:hygf-landen nói rằng $I(\alpha, \beta) = \frac{1 + k}{\alpha} K(k) = \frac{1}{\alpha_1} K(k) = I(\alpha_1, \beta_1)$. Ta lặp lại bước này. Hai dãy có giới hạn chung $M(\alpha, \beta) > 0$, và $K$ liên tục với $K(0) = \frac\pi2$. Do đó $I(\alpha, \beta) = \frac{\pi}{2 M(\alpha, \beta)}$. Hệ quả là trường hợp $\alpha = 1$, $\beta = k'$.
+:::
+
+::: lean cor:hygf-landen
 :::
 
 Đây là một chứng minh thứ hai của @thm:ell-agm-period. N5 đã dùng một phép đổi biến trong tích phân, còn ở đây kết quả đến từ phương trình vi phân.
@@ -81,7 +87,7 @@ Với $0 < q < 1$, đặt
 $$ \vartheta_2(q) = \sum_{n \in \mathbb{Z}} q^{(n + 1/2)^2} , \qquad \vartheta_3(q) = \sum_{n \in \mathbb{Z}} q^{n^2} , \qquad \vartheta_4(q) = \sum_{n \in \mathbb{Z}} (-1)^n q^{n^2} . $$ {#eq:hygf-theta}
 Trong N8, hàm $\vartheta_3(e^{-\pi t})$ có tên là $\vartheta(t)$. Các chuỗi này giải chính xác hệ thức truy hồi của trung bình cộng-nhân.
 
-::: proposition prop:hygf-theta (Các hàm theta và K) {lean="none: Mathlib không có các đồng nhất thức này"}
+::: proposition prop:hygf-theta (Các hàm theta và K)
 Cho $0 < q < 1$.
 
 1. Ta có $\vartheta_3(q^2)^2 = \frac12 \big( \vartheta_3(q)^2 + \vartheta_4(q)^2 \big)$, $\; \vartheta_4(q^2)^2 = \vartheta_3(q) \, \vartheta_4(q)$, và $\vartheta_3(q)^4 = \vartheta_2(q)^4 + \vartheta_4(q)^4$.
@@ -100,6 +106,9 @@ $$ \vartheta_3(q)^4 - \vartheta_4(q)^4 = \big( 2 \vartheta_3(q^2)^2 \big) \big( 
 *Phần 2.* Khi $q \to 0$, cả $\vartheta_3(q)$ và $\vartheta_4(q)$ đều tiến tới 1. Ta có $\vartheta_3 > 0$, nên đồng nhất thức thứ hai cho $\vartheta_4(q) \ge 0$. Nếu $\vartheta_4(q) = 0$ thì $\vartheta_4(q^2) = 0$, $\vartheta_4(q^4) = 0$, và cứ tiếp tục như vậy. Điều này mâu thuẫn với giới hạn 1. Vậy $\vartheta_4 > 0$ trên $(0, 1)$. Đặt $a_n = \vartheta_3(q^{2^n})^2$ và $b_n = \vartheta_4(q^{2^n})^2$. Khi đó $a_0 \ge b_0 > 0$, và phần 1 nói rằng $a_{n+1} = \frac12 (a_n + b_n)$ và $b_{n+1} = \sqrt{a_n b_n}$. Giới hạn chung là 1, vì $q^{2^n} \to 0$.
 
 *Phần 3.* Đồng nhất thức cuối trong phần 1 cho $k^2 + \vartheta_4(q)^4/\vartheta_3(q)^4 = 1$, nên $0 < k < 1$ và $k' = \vartheta_4(q)^2/\vartheta_3(q)^2$. Trung bình cộng-nhân thỏa mãn $M(\lambda \alpha, \lambda \beta) = \lambda M(\alpha, \beta)$ với $\lambda > 0$. Vậy $M(1, k') = \vartheta_3(q)^{-2}$, và @eq:hygf-k-agm cho $K(k) = \frac\pi2 \vartheta_3(q)^2$.
+:::
+
+::: lean prop:hygf-theta
 :::
 
 Số $q$ nào ứng với một $k$ cho trước? Đặt $q = e^{-\pi t}$ và $\tilde q = e^{-\pi/t}$ với $t > 0$. Các quy luật biến đổi của N8 (@thm:psum-theta, và @prop:psum-theta-two với $x = \frac12$) nói rằng $\vartheta_3(\tilde q) = \sqrt t \, \vartheta_3(q)$ và $\vartheta_4(\tilde q) = \sqrt t \, \vartheta_2(q)$. Quy luật thứ hai với $\frac1t$ thay cho $t$ nói rằng $\vartheta_2(\tilde q) = \sqrt t \, \vartheta_4(q)$. Vậy việc chuyển từ $q$ sang $\tilde q$ đổi chỗ $k$ và $k'$, và $K(k') = \frac\pi2 \vartheta_3(\tilde q)^2 = t \, K(k)$. Do đó

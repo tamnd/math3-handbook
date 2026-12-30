@@ -10706,3 +10706,33 @@
     vi: phương pháp vét cạn
   home: F12/03-greek-mathematics/07-eucl-exhaustion
   prerequisites: [archimedes-axiom]
+# F10 Topos Theory, Chapter 12
+- id: sheaf-with-values
+  term:
+    en: sheaf with values in a category
+    vi: bó nhận giá trị trong một phạm trù
+  forms:
+    en: [sheaves with values in a category, sheaf with values]
+    vi: [các bó nhận giá trị trong một phạm trù]
+  home: F10/12-topos-mathlib/02-tmlb-topologies
+  prerequisites: [sheaf, site, locally-small-category]
+  mathlib: CategoryTheory.Presheaf.IsSheaf
+- id: universe-of-site
+  term:
+    en: universe levels of a site
+    vi: các cấp vũ trụ của một site
+  forms:
+    en: [universe levels of the site]
+    vi: [các cấp vũ trụ của site]
+  home: F10/12-topos-mathlib/03-tmlb-sheafification
+  prerequisites: [site, bundled-category]
+- id: cocontinuous-functor-of-sites
+  term:
+    en: cocontinuous functor of sites
+    vi: hàm tử đối liên tục giữa các site
+  forms:
+    en: [cocontinuous functors of sites, cocontinuous functor]
+    vi: [các hàm tử đối liên tục giữa các site]
+  home: F10/12-topos-mathlib/06-tmlb-functors
+  prerequisites: [site, functor, covering-sieve]
+  mathlib: CategoryTheory.Functor.IsCocontinuous

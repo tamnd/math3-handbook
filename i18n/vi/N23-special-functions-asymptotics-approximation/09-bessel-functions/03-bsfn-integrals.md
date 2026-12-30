@@ -1,7 +1,7 @@
 ---
 title: "Các tích phân cho hàm Bessel"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/03-bsfn-integrals.md
-source_hash: "b3a80ac1"
+source_hash: "2a9205a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một chuỗi lũy thừa cho thấy một hàm ở gần một điểm. Một t
 
 ## Tích phân Poisson
 
-::: theorem thm:bsfn-poisson-integral (Tích phân Poisson) {lean="none: Mathlib không có tích phân nào cho hàm Bessel loại một"}
+::: theorem thm:bsfn-poisson-integral (Tích phân Poisson)
 Cho $\operatorname{Re} \nu > -\frac12$, và cho $z$ thuộc mặt phẳng có vết cắt. Khi đó
 $$ J_\nu(z) = \frac{(z/2)^\nu}{\sqrt\pi \, \Gamma(\nu + \frac12)} \int_0^\pi \cos(z \cos \theta) \, \sin^{2\nu} \theta \, d\theta , $$ {#eq:bsfn-poisson}
 trong đó $\sin^{2\nu} \theta = e^{2\nu \ln \sin \theta}$ với $0 < \theta < \pi$.
@@ -24,6 +24,9 @@ $$ \int_0^\pi \cos^{2m} \theta \, \sin^{2\nu} \theta \, d\theta = \int_0^1 t^{m 
 Ở đây $\Gamma(m + \frac12) = \frac{(2m)!}{4^m m!} \sqrt\pi$. Vậy tích phân của @eq:bsfn-poisson là
 $$ \sqrt\pi \; \Gamma(\nu + \tfrac12) \sum_{m=0}^{\infty} \frac{(-1)^m}{m! \, \Gamma(\nu + m + 1)} \Big( \frac z2 \Big)^{2m} , $$
 và thừa số đứng trước tích phân biến biểu thức này thành chuỗi của $J_\nu(z)$.
+:::
+
+::: lean thm:bsfn-poisson-integral
 :::
 
 Với $t = \cos \theta$, và vì phần lẻ của $e^{izt}$ có tích phân bằng 0, định lý cho

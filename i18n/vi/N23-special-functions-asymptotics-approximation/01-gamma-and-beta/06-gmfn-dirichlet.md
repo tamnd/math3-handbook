@@ -1,7 +1,7 @@
 ---
 title: "Các tích phân trên một đơn hình"
 source: content/N23-special-functions-asymptotics-approximation/01-gamma-and-beta/06-gmfn-dirichlet.md
-source_hash: "2154f297"
+source_hash: "49b1909c"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,10 +16,13 @@ $$ S_d = \{ x \in \mathbb{R}^d : x_1 > 0, \dots, x_d > 0 , \; x_1 + \dots + x_d 
 Đơn hình $S_3$ với các đỉnh $0$, $(1, 0, 0)$, $(0, 1, 0)$ và $(0, 0, 1)$, và thiết diện tại độ cao $x_3 = y$ với $y = 0.4$ (tô đặc). Thiết diện này là tập $(1 - y) S_2$. Các cạnh của thiết diện trên các mặt phẳng tọa độ có độ dài $1 - y = 0.6$.
 :::
 
-::: theorem thm:gmfn-dirichlet (Tích phân Dirichlet) {lean="none: Mathlib không có tích phân thuộc loại này trên một đơn hình"}
+::: theorem thm:gmfn-dirichlet (Tích phân Dirichlet)
 Cho $d \ge 1$, và cho $a_0, a_1, \dots, a_d$ là các số phức với $\operatorname{Re} a_i > 0$. Khi đó
 $$ \int_{S_d} x_1^{a_1 - 1} \cdots x_d^{a_d - 1} \, (1 - x_1 - \dots - x_d)^{a_0 - 1} \, dx = \frac{\Gamma(a_0) \, \Gamma(a_1) \cdots \Gamma(a_d)}{\Gamma(a_0 + a_1 + \dots + a_d)} , $$ {#eq:gmfn-dirichlet}
 và tích phân hội tụ tuyệt đối.
+:::
+
+::: lean thm:gmfn-dirichlet
 :::
 
 Đây là **tích phân Dirichlet trên đơn hình**. Vế phải không thay đổi khi ta hoán vị $a_0, \dots, a_d$. Số $x_0 = 1 - x_1 - \dots - x_d$ có cùng vai trò như các tọa độ khác.
@@ -50,7 +53,7 @@ $$ B_p^d = \{ x \in \mathbb{R}^d : |x_1|^p + \dots + |x_d|^p \le 1 \} . $$ {#eq:
 Các đường cong $|x|^p + |y|^p = 1$ với $p = \frac12$, $1$, $2$ và $4$, từ trong ra ngoài. Diện tích của các miền bên trong là $\frac23$, $2$, $\pi$ và $3.7081$. Khi $p \to \infty$ các tập này lấp đầy hình vuông $|x| \le 1$, $|y| \le 1$ có diện tích $4$.
 :::
 
-::: corollary cor:gmfn-p-balls (Thể tích) {lean="none: Mathlib chỉ có trường hợp p ít nhất bằng 1"}
+::: corollary cor:gmfn-p-balls (Thể tích)
 Với $p > 0$ và mỗi số nguyên $d \ge 1$, thể tích của $B_p^d$ là
 $$ \frac{\big( 2 \, \Gamma(1 + \frac1p) \big)^d}{\Gamma(1 + \frac dp)} . $$ {#eq:gmfn-p-volume}
 :::
@@ -61,6 +64,9 @@ Các mặt phẳng tọa độ có thể tích 0. Tập tất cả các $x$ vớ
 Ta viết thể tích sau thành một tích phân lặp theo $x_1, \dots, x_d \in (0, \infty)$ của một hàm chỉ nhận các giá trị 0 và 1. Lần lượt theo từng biến, ta đổi biến $x_i = u_i^{1/p}$ với $dx_i = \frac1p u_i^{1/p - 1} \, du_i$ (@thm:cvar-change-of-variables cho một biến). Định lý Tonelli cho phép lấy tích phân theo mọi thứ tự, vì mọi đại lượng đều dương. Kết quả là
 $$ \frac{1}{p^d} \int_{S_d} u_1^{\frac1p - 1} \cdots u_d^{\frac1p - 1} \, du = \frac{1}{p^d} \cdot \frac{\Gamma(\frac1p)^d \, \Gamma(1)}{\Gamma(1 + \frac dp)} , $$
 theo @thm:gmfn-dirichlet với $a_0 = 1$ và $a_1 = \dots = a_d = \frac1p$. Ta nhân với $2^d$ và dùng $\frac1p \Gamma(\frac1p) = \Gamma(1 + \frac1p)$.
+:::
+
+::: lean cor:gmfn-p-balls
 :::
 
 Với $p = 2$ ta có $2 \Gamma(\frac32) = \sqrt\pi$, và thể tích là $\pi^{d/2} / \Gamma(1 + \frac d2)$. Kết quả này phù hợp với @thm:volume-ball: với $d = 2k$, thể tích là $\pi^k / k!$. Với $d = 2k + 1$, đó là công thức thứ hai trong định lý ấy, vì $\Gamma(k + \frac32) = \frac{1 \cdot 3 \cdots (2k + 1)}{2^{k+1}} \sqrt\pi$. Với $p = 1$ thể tích là $2^d / d!$. Với $d$ cố định và $p \to \infty$, thể tích tiến tới $2^d$, là thể tích của hình lập phương.

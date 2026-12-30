@@ -1,7 +1,7 @@
 ---
 title: "Phương pháp thay điểm"
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/05-chba-exchange.md
-source_hash: "f94bd9ba"
+source_hash: "a7b61a56"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Cho $V$ là một không gian Haar có số chiều $n$ trên $K = [a, b]$, và cho $f \in C[a, b]$ với $f \notin V$. Ta biết rằng xấp xỉ tốt nhất có một bộ điểm luân phiên $x_0 < \dots < x_n$, nhưng ta không biết các điểm này. Vì vậy ta bắt đầu với những điểm bất kỳ, rồi cải thiện chúng.
 
-::: lemma lem:chba-leveled (Sai số san bằng) {lean="none: Mathlib không có phương pháp thay điểm; bổ đề này sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:chba-leveled (Sai số san bằng)
 Cho $x_0 < \dots < x_n$ là các điểm của $[a, b]$, với các trọng số $c_i$ của @lem:chba-weights và $c_0 > 0$. Có đúng một $p \in V$ và đúng một $h \in \mathbb{R}$ với
 $$ f(x_i) - p(x_i) = (-1)^i \, h \qquad (0 \le i \le n) , \qquad \text{và} \quad h = \frac{\sum_i c_i f(x_i)}{\sum_i |c_i|} . $$ {#eq:chba-leveled}
 Hơn nữa $|h| \le \operatorname{dist}(f, V)$.
@@ -18,6 +18,9 @@ Hơn nữa $|h| \le \operatorname{dist}(f, V)$.
 
 ::: proof
 Đây là $n + 1$ phương trình tuyến tính cho $n$ hệ số của $p$ và cho $h$. Ta nhân phương trình thứ $i$ với $c_i$ rồi cộng lại. Vì $(-1)^i c_i = |c_i|$, tổng là $\sum c_i f(x_i) = h \sum |c_i|$. Vậy $h$ được xác định, và khi đó $p$ là hàm nội suy các giá trị $f(x_i) - (-1)^i h$ tại $x_1, \dots, x_n$. Hệ phương trình có nhiều nhất một nghiệm với mỗi vế phải, nên có đúng một nghiệm. Cận của $|h|$ có được từ @prop:chba-lower-bound.
+:::
+
+::: lean lem:chba-leveled
 :::
 
 Ta gọi $|h|$ là *mức* của các điểm. Hàm $p$ là xấp xỉ tốt nhất của $f$ trên tập hữu hạn $\{x_0, \dots, x_n\}$. Nếu tại mọi điểm, giá trị tuyệt đối của sai số $e = f - p$ không vượt quá $|h|$, thì $p$ là xấp xỉ tốt nhất trên $[a, b]$ theo @thm:chba-alternation. Nếu có chỗ lớn hơn, thì điểm có sai số lớn nhất là điểm nên đưa vào. **Phương pháp thay điểm** lặp lại bước này.
@@ -68,7 +71,7 @@ default:
 
 Mức mới là một trung bình có trọng số của các số $|h|$ và $M$. Vì vậy nó lớn hơn mức cũ. Để thấy nó lớn hơn bao nhiêu, ta cần một cận dưới cho trọng số của điểm mới.
 
-::: theorem thm:chba-exchange (Sự hội tụ của phương pháp thay điểm) {lean="none: Mathlib không có phương pháp thay điểm; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-exchange (Sự hội tụ của phương pháp thay điểm)
 Cho $V$ là một không gian Haar có số chiều $n$ trên $[a, b]$, cho $f \in C[a, b]$ với $f \notin V$, và đặt $d = \operatorname{dist}(f, V)$ và $p^* = Pf$. Chạy @alg:chba-exchange với $\tau = 0$ từ những điểm bất kỳ. Gọi $p_k$ và $|h_k|$ là xấp xỉ và mức trong bước $k = 0, 1, 2, \dots$, và đặt $M_k = \lVert f - p_k \rVert$. Khi đó $|h_k| \le d \le M_k$. Hoặc phương pháp dừng với $p_k = p^*$, hoặc các mức tăng nghiêm ngặt, và có các số $C$ và $q < 1$, phụ thuộc $f$, $V$ và các điểm đầu tiên, với
 $$ d - |h_k| \le C q^k , \qquad M_k - d \le C q^k , \qquad \lVert p_k - p^* \rVert \le C q^k \qquad (k \ge 0) . $$
 :::
@@ -89,6 +92,9 @@ $$ d - |h_{k+1}| \le (1 - \theta) \, (d - |h_k|) . $$
 Đặt $q = 1 - \theta$. Khi đó $d - |h_k| \le d \, q^k$. Lại theo @eq:chba-new-level,
 $$ M_k - d \le M_k - |h_k| = \frac{|h_{k+1}| - |h_k|}{\theta_k} \le \frac{d - |h_k|}{\theta} \le \frac{d}{\theta} \, q^k . $$
 Cuối cùng, $\gamma \lVert p_k - p^* \rVert \le M_k - d$ với số $\gamma$ của $f$ (@thm:chba-strong). Vậy ba cận đúng với một $C$ chung. Ở đây $q < 1$, và $q > 0$ vì các trọng số khác cũng dương.
+:::
+
+::: lean thm:chba-exchange
 :::
 
 Chứng minh này không chỉ cho thấy sự hội tụ. Mỗi bước cho hai cận $|h_k| \le d \le M_k$, nên bản thân phương pháp cho biết nó còn cách xấp xỉ tốt nhất bao xa. Cùng phương pháp và chứng minh này dùng được cho một không gian Haar trên một đường tròn. Trong trường hợp đó, một điểm mới luôn nằm giữa hai điểm kề nhau, nên hai trường hợp còn lại của bước 3 không xảy ra.

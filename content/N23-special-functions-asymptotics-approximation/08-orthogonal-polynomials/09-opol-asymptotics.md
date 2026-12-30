@@ -63,7 +63,7 @@ The asymptotic form fails for $\theta$ of the order $\frac1n$. There the zeros h
 Let $J_\alpha$ be the [[bessel-function|Bessel function]] of @def:frob-bessel. It is not the Jacobi matrix $J_n$ of @sec:opol-zeros, which has no argument. The function $(z/2)^{-\alpha} J_\alpha(z)$ is the sum of a power series in $z^2$ without a fractional power, so it is an entire function:
 $$ (z/2)^{-\alpha} J_\alpha(z) = \sum_{k=0}^\infty \frac{(-1)^k}{k! \; \Gamma(\alpha + k + 1)} \Big( \frac z2 \Big)^{2k} \qquad (z \in \mathbb{C}) . $$ {#eq:opol-bessel-entire}
 
-::: theorem thm:opol-mehler-heine (The formula of Mehler and Heine) {lean="none: Mathlib has neither Jacobi polynomials nor Bessel functions"}
+::: theorem thm:opol-mehler-heine (The formula of Mehler and Heine)
 Let $\alpha > -1$ and $\beta \in \mathbb{R}$. For $\beta \le -1$ let $P_n^{(\alpha,\beta)}$ be the polynomial of @eq:opol-hypergeometric. Then as $n \to \infty$
 $$ n^{-\alpha} \, P_n^{(\alpha,\beta)} \Big( \cos \frac zn \Big) \to (z/2)^{-\alpha} J_\alpha(z) $$ {#eq:opol-mehler-heine}
 uniformly on each compact subset of $\mathbb{C}$.
@@ -84,6 +84,9 @@ $$ n^{-\alpha} \, \frac{(\alpha + 1)_n}{n!} = \frac{n^{-\alpha}}{\Gamma(\alpha +
 Since $\Gamma(\alpha + 1) (\alpha + 1)_k = \Gamma(\alpha + k + 1)$, the product of the two limits is @eq:opol-bessel-entire.
 :::
 
+::: lean thm:opol-mehler-heine
+:::
+
 This is the **Mehler-Heine formula**. For $\alpha = \beta = 0$ it says $P_n(\cos\frac zn) \to J_0(z)$, and @fig:opol-heine shows it.
 
 ::: figure fig:opol-heine {fig=n23-opol-heine width=0.85}
@@ -100,13 +103,16 @@ The convergence is uniform on compact sets, so by the theorem of Hurwitz (@thm:a
 
 For a small $n$ the zeros of $p_n$ can be found by any method. For large $n$ the Jacobi matrix is the best start. By @prop:opol-jacobi-matrix its eigenvalues are the nodes. The eigenvectors give the weights.
 
-::: proposition prop:opol-golub-welsch (Weights from eigenvectors) {lean="none: Mathlib has no Gauss quadrature"}
+::: proposition prop:opol-golub-welsch (Weights from eigenvectors)
 Let $x_1, \dots, x_n$ be the eigenvalues of the Jacobi matrix $J_n$ of $\mu$, and let $u_1, \dots, u_n$ be eigenvectors with real entries and the length 1. Then the weights of the Gauss rule are
 $$ w_k = \mu(\mathbb{R}) \cdot (\text{first entry of } u_k)^2 . $$ {#eq:opol-golub-welsch}
 :::
 
 ::: proof
 By @prop:opol-jacobi-matrix the vector $v(x_k) = (p_0, p_1(x_k), \dots, p_{n-1}(x_k))^T$ spans the eigenspace of $x_k$, and $|v(x_k)|^2 = 1/\lambda_n(x_k) = 1/w_k$. So $u_k = \pm \sqrt{w_k} \; v(x_k)$. Its first entry has the square $w_k \, p_0^2 = w_k / \mu(\mathbb{R})$.
+:::
+
+::: lean prop:opol-golub-welsch
 :::
 
 ::: example ex:opol-three-weights (Three weights)
