@@ -44,7 +44,7 @@ All terms $u_i (C - B)_{ij} y_j$ are $\ge 0$ and $u > 0$, so $(C - B) y = 0$. So
 
 ## The theorem on $R_0$
 
-::: theorem thm:popm-r0 (Growth factor and R_0) {lean="none: the proof uses the theorem of Perron and Frobenius of A2, which has no Lean proof in this handbook"}
+::: theorem thm:popm-r0 (Growth factor and $R_0$) {lean="none: the proof uses the theorem of Perron and Frobenius of A2, which has no Lean proof in this handbook"}
 Let $A = F + S$ with $F \ge 0$, $F \ne 0$, $S \ge 0$ and $\rho(S) < 1$, and let $A$ be irreducible. Let $\lambda = \rho(A)$ and let $R_0$ be as in @eq:popm-r0. Then exactly one of the three cases holds:
 $$ 1 < \lambda \le R_0 , \qquad \lambda = R_0 = 1 , \qquad R_0 \le \lambda < 1 . $$
 If $S \ne 0$, the inequalities between $\lambda$ and $R_0$ are strict. If $S = 0$, then $\lambda = R_0$.
@@ -65,9 +65,9 @@ For $\mu > \rho(S)$ the series $(\mu I - S)^{-1} = \sum_{t \ge 0} \mu^{-t-1} S^t
 Li and Schneider prove the strict form for an irreducible matrix with $S \ne 0$, and a form with weak inequalities for reducible matrices [@lischneider2002, Theorems 3.1 and 3.3]. The test `TestR0Order` of the examples draws 1000 random irreducible matrices, with splits that give $F$ zero rows, and with some splits tuned to $R_0 = 1$. In all of them the three numbers $1$, $\lambda$ and $R_0$ come in one of the orders of @thm:popm-r0, with strict inequalities when $S \ne 0$.
 
 ::: example ex:popm-census-time (Births before or after survival)
-An animal breeds once a year and has $b$ daughters. A daughter lives to the age of one year with probability $s_0$, and an adult lives one more year with probability $s$. Count the animals just before the breeding season. Then there is one class, the adults, and $\lambda = s_0 b + s$, with $F = s_0 b$ and $S = s$. So $R_0 = s_0 b / (1 - s)$.
+An animal breeds once a year and has $b$ daughters. A daughter lives to the age of one year with probability $s_0$, and an adult lives one more year with probability $s$. Count the animals immediately before the breeding season. Then there is one class, the adults, and $\lambda = s_0 b + s$, with $F = s_0 b$ and $S = s$. So $R_0 = s_0 b / (1 - s)$.
 
-Count instead just after the breeding season. Now there are two classes, newborns and adults. A newborn becomes an adult with probability $s_0$ and then has $b$ daughters, and an adult lives on with probability $s$ and then has $b$ daughters:
+Count instead immediately after the breeding season. Now there are two classes, newborns and adults. A newborn becomes an adult with probability $s_0$ and then has $b$ daughters, and an adult lives on with probability $s$ and then has $b$ daughters:
 $$ A = \begin{pmatrix} s_0 b & s b \\ s_0 & s \end{pmatrix} = \underbrace{\begin{pmatrix} s_0 b & s b \\ 0 & 0 \end{pmatrix}}_{F} + \underbrace{\begin{pmatrix} 0 & 0 \\ s_0 & s \end{pmatrix}}_{S} . $$
 The trace is $s_0 b + s$ and the determinant is $0$, so $\lambda = s_0 b + s$ again. Also $(I - S)^{-1}$ has the first column $(1, s_0 / (1 - s))$, and $K_{11} = s_0 b + s b s_0 / (1 - s) = s_0 b / (1 - s)$, while the second row of $K$ is $0$. So $R_0 = s_0 b / (1 - s)$ again. With $b = 2$, $s_0 = 0.3$ and $s = 0.5$, both censuses give $\lambda = 1.1$ and $R_0 = 1.2$, in the order $1 < \lambda < R_0$.
 :::
@@ -78,7 +78,7 @@ The growth factor is a property of $A$, but $R_0$ is a property of the split $A 
 
 ## Continuous time
 
-In continuous time a structured population solves $n' = (F - V) n$. The matrix $F \ge 0$ holds the rates of births. The matrix $V$ holds the rates of death and of moves between classes: $V_{ii}$ is the rate of leaving class $i$, and $-V_{ij} \ge 0$ for $i \ne j$ is the rate of moves from class $j$ to class $i$. The growth rate of the population is the spectral abscissa $s(F - V)$, the largest real part of an eigenvalue. The entry $(V^{-1})_{kj}$ is the mean time that a member of class $j$ spends in class $k$ over its life, so $F V^{-1}$ is the next generation matrix.
+In continuous time a structured population solves $n' = (F - V) n$. The matrix $F \ge 0$ holds the rates of births. The matrix $V$ holds the rates of death and of moves between classes: $V_{ii}$ is the rate of leaving class $i$. For $i \ne j$, the number $-V_{ij} \ge 0$ is the rate of moves from class $j$ to class $i$. The growth rate of the population is the spectral abscissa $s(F - V)$, the largest real part of an eigenvalue. The entry $(V^{-1})_{kj}$ is the mean time that a member of class $j$ spends in class $k$ over its life, so $F V^{-1}$ is the next generation matrix.
 
 ::: theorem thm:popm-metzler (The threshold in continuous time) {lean="none: the proof reduces to @thm:popm-r0, which has no Lean proof here"}
 Let $F \ge 0$ with $F \ne 0$, and let $V$ be an invertible real matrix with $V_{ij} \le 0$ for $i \ne j$ and $V^{-1} \ge 0$. Assume that $F - V + cI$ is irreducible for some $c > 0$ that makes all its entries $\ge 0$. Then $s(F - V)$ and $\rho(F V^{-1}) - 1$ are both negative, both $0$ or both positive.

@@ -7,7 +7,7 @@ The beetle has three classes and one birth age. A real life table has many class
 ## Classes, fertilities and survival
 
 ::: definition def:popm-leslie (Projection matrix and Leslie matrix) {lean="none: a definition of a model, with no statement to check"}
-Split a population into $m \ge 1$ classes, and let $n(t) \in \mathbb{R}^m$ hold the numbers in the classes at the census of year $t$. A **population projection matrix** is a matrix $A \in \mathbb{R}^{m \times m}$ with entries $a_{ij} \ge 0$ such that $n(t + 1) = A n(t)$. The entry $a_{ij}$ is the mean number of members of class $i$ at the next census that come from one member of class $j$, by survival or by birth. The **life cycle graph** of $A$ has an arrow from class $j$ to class $i$ when $a_{ij} > 0$.
+Split a population into $m \ge 1$ classes, and let $n(t) \in \mathbb{R}^m$ hold the numbers in the classes at the census of year $t$. A **population projection matrix** is a matrix $A \in \mathbb{R}^{m \times m}$ with entries $a_{ij} \ge 0$ such that $n(t + 1) = A n(t)$. The entry $a_{ij}$ is the mean number of members of class $i$ at the next census that come from one member of class $j$, by survival or by birth. The *life cycle graph* of $A$ has an arrow from class $j$ to class $i$ when $a_{ij} > 0$.
 
 Let the classes be ages: class $i$ holds the females in their $i$-th year. Let $f_i \ge 0$ be the mean number of daughters of a female of class $i$ that are alive at the next census, the fertility of class $i$. Let $s_i \in [0, 1]$, for $1 \le i \le m - 1$, be the probability that a female of class $i$ lives to class $i + 1$. The **Leslie matrix** of these numbers is
 $$ L = \begin{pmatrix} f_1 & f_2 & \cdots & f_{m-1} & f_m \\ s_1 & 0 & \cdots & 0 & 0 \\ 0 & s_2 & \cdots & 0 & 0 \\ \vdots & & \ddots & & \vdots \\ 0 & 0 & \cdots & s_{m-1} & 0 \end{pmatrix} . $$ {#eq:popm-leslie}
@@ -84,7 +84,7 @@ func EulerLotka(f, s []float64) float64 {
 
 ## When is a Leslie matrix primitive?
 
-Recall from A2, Section 13.6, that a matrix $A \ge 0$ is [[irreducible-matrix|irreducible]] if its graph has a path of length at least 1 from each node to each node, and [[primitive-matrix|primitive]] if $A^t > 0$ for some $t$. For a Leslie matrix both properties can be read from the fertile ages.
+Recall from A2, Section 13.6, that a matrix $A \ge 0$ is [[irreducible-matrix|irreducible]] if its graph has a path of length at least 1 from each node to each node. It is [[primitive-matrix|primitive]] if $A^t > 0$ for some $t$. For a Leslie matrix both properties can be read from the fertile ages.
 
 ::: proposition prop:popm-primitive (Primitive Leslie matrices) {lean="none: the proof needs the paths of the graph of a Leslie matrix and a count of their lengths; Mathlib has no such count"}
 Let $L$ be the Leslie matrix @eq:popm-leslie with $s_1, \dots, s_{m-1} > 0$ and $f_m > 0$. Let $I = \{ i : f_i > 0 \}$ be the set of fertile ages, and let $d$ be the greatest common divisor of $I$. Then $L$ is irreducible, and $L$ is primitive if and only if $d = 1$.

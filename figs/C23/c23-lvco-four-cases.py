@@ -39,14 +39,14 @@ for ab, end in WANT.items():
 assert solve(1.5, 1.5, (0.3, 0.29), 50)[-1][0] > 0.99999
 assert solve(1.5, 1.5, (0.3, 0.31), 50)[-1][1] > 0.99999
 
-ALT = ("Four square panels with x across and y up, both from 0 to 2. Each panel has two straight lines, the sets where "
+ALT = ("Four panels with x across and y up, both from 0 to 2. Each panel has two straight lines, the sets where "
        "x' = 0 and y' = 0, and solution curves. In panel a the lines do not cross in the open quadrant and all curves "
        "go to the point (1, 0). In panel b all curves go to (0, 1). In panel c the lines cross at (2/3, 2/3) and all "
        "curves go to that point. In panel d the lines cross at the saddle (0.4, 0.4); a dashed diagonal through it "
        "divides the curves that go to (1, 0) from the curves that go to (0, 1).")
 
 
-@figure("c23-lvco-four-cases", size=(FULL, 3.6), panels=4, cols=2, aspect="equal", alt=ALT)
+@figure("c23-lvco-four-cases", size=(FULL, 3.6), panels=4, cols=2, aspect="auto", alt=ALT)
 def four(*cs):
     for c, (a, b) in zip(cs, CASES):
         c.axes(0, 2, 0, 2, xlabel="x", ylabel="y", xticks=[1, 2], yticks=[1, 2], over=0.2)

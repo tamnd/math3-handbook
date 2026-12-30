@@ -21,7 +21,7 @@ Expand $\det(zI - B)$ along row $i$. The cofactors of row $i$ do not depend on t
 
 Let $M = \lambda I - A$. The eigenvalue is simple, so the kernel of $M$ is spanned by $w$, the kernel of $M^{\mathsf T}$ by $v$, and $M$ has rank $m - 1$. From $M \operatorname{adj} M = 0$, each column of $\operatorname{adj} M$ is a multiple of $w$. From $(\operatorname{adj} M) M = 0$, each row is a multiple of $v^{\mathsf T}$. So $\operatorname{adj} M = c \, w v^{\mathsf T}$ for a number $c$. Since $\lambda$ is a simple root of $p(\cdot, A)$,
 $$ 0 \ne \frac{\partial p}{\partial z}(\lambda, A) = \operatorname{tr} \operatorname{adj} M = c \, v^{\mathsf T} w . $$
-So $c \ne 0$ and $v^{\mathsf T} w \ne 0$. Scale so that $v^{\mathsf T} w = 1$; then $c = \partial p / \partial z \ne 0$. By the implicit function theorem @thm:implicit-function, the equation $p(z, B) = 0$ has a $C^1$ solution $z = \lambda(B)$ near $(\lambda, A)$, and
+So $c \ne 0$ and $v^{\mathsf T} w \ne 0$. Scale so that $v^{\mathsf T} w = 1$; then $c = \partial p / \partial z \ne 0$. By @thm:implicit-function, the equation $p(z, B) = 0$ has a $C^1$ solution $z = \lambda(B)$ near $(\lambda, A)$, and
 $$ \frac{\partial \lambda}{\partial a_{ij}} = - \frac{\partial p / \partial a_{ij}}{\partial p / \partial z} = \frac{(\operatorname{adj} M)_{ji}}{c} = \frac{c \, w_j v_i}{c} = v_i w_j . $$
 Finally, $\sum_{i,j} a_{ij} v_i w_j = v^{\mathsf T} A w = \lambda v^{\mathsf T} w = \lambda$, so the elasticities have the sum 1. $\square$
 :::
@@ -56,7 +56,7 @@ Multiply by $f_i / \lambda$ and by $s_a / \lambda$. The sum in $e_a$ has fewer t
 
 The proof does not use irreducibility. The matrix can have classes after the last fertile age, as most life tables do, and then $L$ is reducible. The root of @eq:popm-euler-lotka is still $\rho(L)$ and still simple, by @prop:popm-euler-lotka, and that is all the proof needs.
 
-The growth rate is $r = \ln \lambda$, so $e_a = \partial r / \partial \ln s_a$. In the account of Baudisch, this derivative is Hamilton's indicator of the force of selection at age $a$, and "because H† declines as age increases, Hamilton concluded that the force of selection must decline with age" [@baudisch2005; @hamilton1966]. Baudisch also writes that the indicators "imply that the force of selection drops to zero when reproduction ceases". @thm:popm-hamilton is the form of both statements in a Leslie model.
+The growth rate is $r = \ln \lambda$, so $e_a = \partial r / \partial \ln s_a$. In the account of Baudisch, this derivative is Hamilton's indicator of the force of selection at age $a$. Baudisch writes that "because H† declines as age increases, Hamilton concluded that the force of selection must decline with age" [@baudisch2005; @hamilton1966]. Baudisch also writes that the indicators "imply that the force of selection drops to zero when reproduction ceases". @thm:popm-hamilton is the form of both statements in a Leslie model.
 
 ::: example ex:popm-force (A life table of twelve years)
 Take $m = 12$ ages, with the fertilities $f = (0, 0, 0.5, 1, 1, 1, 0.8, 0.5, 0, 0, 0, 0)$ and the survival $s = (0.5, 0.7, 0.8, \dots, 0.8)$. These numbers are made up for this example. The root of @eq:popm-euler-lotka is $\lambda = 1.00604$. The elasticities of survival are
@@ -91,7 +91,7 @@ func SurvivalElasticity(f, s []float64) []float64 {
 
 ## The loggerhead turtles
 
-Crouse, Crowder and Caswell built a model with seven stages from a life table of Frazer: eggs and hatchlings, small juveniles of 1 to 7 years, large juveniles of 8 to 15 years, subadults of 16 to 21 years, novice breeders of 22 years, first-year remigrants of 23 years, and mature breeders of 24 to 54 years [@crousecrowdercaswell1987, Table 3, page 1415]. The values assume a population that declines by 3% each year. The yearly survival of the stages is $0.6747$, $0.7857$, $0.6758$, $0.7425$ and $0.8091$ for the last three, and the fertilities are 127, 4 and 80 eggs per year for the three breeding stages.
+Crouse, Crowder and Caswell built a model with seven stages from a life table of Frazer [@crousecrowdercaswell1987, Table 3, page 1415]. The stages are eggs and hatchlings, small juveniles of 1 to 7 years, large juveniles of 8 to 15 years, and subadults of 16 to 21 years. The last three are novice breeders of 22 years, first-year remigrants of 23 years, and mature breeders of 24 to 54 years. The values assume a population that declines by 3% each year. The yearly survival of the stages is $0.6747$, $0.7857$, $0.6758$, $0.7425$ and $0.8091$ for the last three, and the fertilities are 127, 4 and 80 eggs per year for the three breeding stages.
 
 A stage of $d$ years with the yearly survival $p$ gives two entries: the probability $P$ to survive and stay, and the probability $G$ to survive and grow to the next stage [@crousecrowdercaswell1987, equations (1) and (2), page 1415]:
 $$ P = p \, \frac{1 - p^{d-1}}{1 - p^d} , \qquad G = \frac{p^d (1 - p)}{1 - p^d} . $$ {#eq:popm-stage}
@@ -133,7 +133,7 @@ The effects of large changes agree with this. With the survival of eggs and hatc
 | --- | --- | --- | --- | --- |
 | $\lambda$ | 0.9597 | 0.9902 | 1.0025 | 1.0208 |
 
-The paper reports that a rise of the survival of stage 3 "by just 14% (from 67.6 to 77%)" gives a stable population [@crousecrowdercaswell1987, page 1419]. At $p = 0.80$ the program gives $P = 0.7597$ and $G = 0.0403$, the values in Table 6 of the paper.
+The paper reports that a rise of the survival of stage 3 by 14%, from 67.6% to 77%, gives a stable population [@crousecrowdercaswell1987, page 1419]. At $p = 0.80$ the program gives $P = 0.7597$ and $G = 0.0403$, the values in Table 6 of the paper.
 :::
 
 The number $R_0$ of @eq:popm-r0, with the first row as births, is $0.3661$ for the turtles. So $R_0 < \lambda < 1$, as @thm:popm-r0 says for a matrix with $S \ne 0$.

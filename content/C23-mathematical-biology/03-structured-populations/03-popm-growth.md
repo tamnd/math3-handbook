@@ -33,7 +33,7 @@ $$ \frac1T \sum_{t=0}^{T-1} B^t = \frac{T-1}{T} P + \frac1T \sum_{t=0}^{T-1} Q^t
 So a primitive population grows like $\lambda^t$, with the fixed shares of $w$. The number $\ln \lambda$ is its growth rate per step, and $\lambda$ is its growth factor. For an irreducible matrix that is not primitive the census can oscillate, as for the beetle, but its averages over time settle. The beetle shows part 2 in its simplest form: $L^3 = I$ gives $\frac13 (I + L + L^2) = w v^{\mathsf T}$ exactly, with $w = (6, 3, 1)$ and $v = (1, 2, 6)/18$. This is @eq:popm-beetle-mean.
 
 ::: definition def:popm-stable-distribution (Stable distribution) {lean="none: a definition of a model, with no statement to check"}
-Let $A$ be an irreducible projection matrix with Perron root $\lambda$. The **stable distribution** of $A$ is its right Perron vector $w$, scaled so that $\sum_i w_i = 1$. If the classes are ages, it is the **stable age distribution**.
+Let $A$ be an irreducible projection matrix with Perron root $\lambda$. The *stable distribution* of $A$ is its right Perron vector $w$, scaled so that $\sum_i w_i = 1$. If the classes are ages, it is the **stable age distribution**.
 :::
 
 ::: definition def:popm-reproductive-value (Reproductive value) {lean="none: a definition of a model, with no statement to check"}
@@ -95,7 +95,7 @@ The power method in `Perron` iterates $I + A$ and not $A$. The matrix $I + A$ is
 @fig:popm-convergence shows the shares of the changed beetle on the triangle of all age distributions. Every path tends to $w$, and it turns around $w$ on its way, since the other two eigenvalues are complex.
 
 ::: figure fig:popm-convergence {fig=c23-popm-convergence width=0.7}
-The age distributions of the changed beetle @eq:popm-beetle-two on the triangle of all distributions of three classes. Each path starts at a corner or at the center and follows $t = 0, 1, \dots, 30$. All paths tend to the stable age distribution $w = (0.6444, 0.2765, 0.0791)$, the black dot.
+The age distributions of the changed beetle @eq:popm-beetle-two on the triangle of all distributions of three classes. One path starts at the corner of class 3 and visits the other two corners at $t = 1$ and $t = 2$. The other paths start at the center and at the middle of the side opposite the corner of class 1. Each path follows $t = 0, 1, \dots, 30$. All paths tend to the stable age distribution $w = (0.6444, 0.2765, 0.0791)$, the black dot.
 :::
 
 ::: pitfall pit:popm-two-scalings (Two scalings of the left vector)

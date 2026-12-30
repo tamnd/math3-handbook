@@ -141,7 +141,7 @@ The program below solves @eq:popm-lotka-renewal by the trapezoid rule with the s
 | 3 | 0.6095 | 0.0438 |
 | 4 | 0.6095 | 0.0127 |
 
-The error $c^* - e^{-rt} B(t)$ is $0.0083$ at $t = 1$ and $0.0004$ at $t = 2$, a factor of about $20$. The Laplace transform $\beta^2 / (\beta + p)^2$ of $\tilde k$ equals $1$ at $p = 0$ and at $p = -2\beta = -3$, and $e^3 \approx 20.1$. We do not prove this rate here. The total size satisfies $e^{-rt} N(t) \to c^* W = 0.6772$.
+The error $c^* - e^{-rt} B(t)$ is $0.0083$ at $t = 1$ and $0.0004$ at $t = 2$, a factor of about $20$. The Laplace transform $\beta^2 / (\beta + p)^2$ of $\tilde k$ equals $1$ at $p = 0$ and at $p = -2\beta = -3$, and $e^3 \approx 20.1$. We do not prove this rate here. The total size satisfies $e^{-rt} N(t) \to c^* W = 0.6772$. @fig:popm-births shows both columns of the table as curves.
 :::
 
 ```go file=examples/C23/structured/renewal.go region=renewal

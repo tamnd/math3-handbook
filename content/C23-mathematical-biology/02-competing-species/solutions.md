@@ -138,7 +138,7 @@ title: Solutions
 
 ::: solution exr:lvco-cooperation-bound
 1. $E = \big( (1 + a)/(1 - ab), (1 + b)/(1 - ab) \big)$, and $x^* - a y^* = 1$. At $x = \sigma x^*$ and $y \le \sigma y^*$, $1 - x + ay \le 1 - \sigma \le 0$, and in the same way for $y$. Each start lies in such a box.
-2. The equations $x = 1 + ay$, $y = 1 + bx$ give $x(1 - ab) = 1 + a$, which has no positive solution. A solution that stops in finite time is unbounded. If a positive solution existed for all $t \ge 0$ and were bounded, @cor:lvco-planar-convergence would give an equilibrium as its limit. At $(0, 0)$, $(1, 0)$ and $(0, 1)$ the absent species grows, so none is the limit.
+2. The equations $x = 1 + ay$, $y = 1 + bx$ give $x(1 - ab) = 1 + a$, which has no positive solution. A solution that exists only up to a finite time is unbounded. If a positive solution existed for all $t \ge 0$ and were bounded, @cor:lvco-planar-convergence would give an equilibrium as its limit. At $(0, 0)$, $(1, 0)$ and $(0, 1)$ the absent species grows, so none is the limit.
 :::
 
 ::: solution exr:lvco-waiting-times

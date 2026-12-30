@@ -41,6 +41,8 @@ func SeedRate(g, sigma float64, y, p []float64) float64 {
 	return s
 }
 
+// endregion
+
 // BestG returns the germination fraction in [0, 1] that maximizes SeedRate, by the golden
 // section search; SeedRate is concave in g.
 func BestG(sigma float64, y, p []float64) float64 {
@@ -57,5 +59,3 @@ func BestG(sigma float64, y, p []float64) float64 {
 	}
 	return (lo + hi) / 2
 }
-
-// endregion

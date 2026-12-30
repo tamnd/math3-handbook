@@ -48,7 +48,7 @@ ALT = ("Axes v1 across from 0 to 0.08 and v2 up from -0.04 to 0.05. A curve star
 
 @figure("c23-lvco-velocity", size=(WIDE, 2.6), aspect="auto", alt=ALT)
 def velocity(c):
-    c.axes(0, 0.08, -0.04, 0.05, xlabel="v_1", ylabel="v_2", xticks=[0.02, 0.04, 0.06, 0.08],
+    c.axes(0, 0.08, -0.04, 0.05, xlabel="v_1", ylabel="v_2", xticks=[0.02, 0.04, 0.08],
            yticks=[-0.04, -0.02, 0.02, 0.04], over=0.006)
     c.curve(VEL[::20], color="series1")
     c.point(VEL[0], label="t = 0", pos="left")

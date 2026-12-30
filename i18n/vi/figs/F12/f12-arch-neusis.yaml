@@ -1,0 +1,11 @@
+# The labels of figs/F12/f12-arch-neusis.py in Vietnamese.
+'$O$': '$O$'
+'$A$': '$A$'
+'$B$': '$B$'
+'$C$': '$C$'
+'$D$': '$D$'
+'$E$': '$E$'
+'$x$': '$x$'
+'$3x$': '$3x$'
+alt:
+  f12-arch-neusis: "Một đường tròn tâm O. Một dây cung AB, với A ở phía trên bên trái, được kéo dài quá B tới một điểm C bên ngoài đường tròn, với BC bằng bán kính. Đường thẳng từ C qua O cắt đường tròn tại D, gần C, và cắt lần nữa tại E. Góc tại C được đánh dấu x, và góc AOE được đánh dấu 3x."

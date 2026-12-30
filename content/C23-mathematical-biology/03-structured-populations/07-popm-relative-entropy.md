@@ -97,7 +97,7 @@ func Entropy(h func(float64) float64, n, v, w []float64, c float64) float64 {
 The test `TestEntropyDecreases` follows the changed beetle @eq:popm-beetle-two for 60 years and checks the discrete form for $H(x) = x^2$, $H(x) = \lvert x - 0.3 \rvert$ and $H(x) = x \ln x$.
 
 ::: pitfall pit:popm-entropy-constant (A decrease is not a convergence)
-For $A = I$, every $w > 0$ is a right vector, and every $u_i(t) = u_i(0)$ is constant. So every $\mathcal{H}$ is constant, and the shares of the classes never change. The matrix $I$ is not irreducible, and $e^{A}$ is not $> 0$. The proof of part 1 of @thm:popm-relative-entropy works for any $v, w > 0$ with $A w = \lambda w$ and $v^{\mathsf T} A = \lambda v^{\mathsf T}$, but part 2 of @cor:popm-convergence fails here. Convergence comes from $\delta > 0$, and not from the decrease alone.
+For $A = I$, every $w > 0$ is a right vector, and every $u_i(t) = u_i(0)$ is constant. So every $\mathcal{H}$ is constant, and the shares of the classes never change. The matrix $I$ is not irreducible, and $e^{A}$ is not $> 0$. The proof of part 1 of @thm:popm-relative-entropy works for any $v, w > 0$ with $A w = \lambda w$ and $v^{\mathsf T} A = \lambda v^{\mathsf T}$, but part 2 of @cor:popm-convergence fails here. Convergence comes from $\delta > 0$. The decrease of $\mathcal{H}$ does not give it.
 :::
 
 ::: check chk:popm-relative-entropy

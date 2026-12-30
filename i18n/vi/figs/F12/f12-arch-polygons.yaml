@@ -1,0 +1,7 @@
+# The labels of figs/F12/f12-arch-polygons.py in Vietnamese.
+'$O$': '$O$'
+'$A$': '$A$'
+'$C$': '$C$'
+'$D$': '$D$'
+alt:
+  f12-arch-polygons: "Một đường tròn tâm O. Bên ngoài nó là một hình lục giác đều và một đa giác đều 12 cạnh, và bên trong nó là một hình lục giác đều. Ở bên phải, tiếp tuyến tại A thẳng đứng. Điểm C là một đỉnh của hình lục giác bên ngoài, nên góc AOC bằng 30 độ. Đường thẳng OD chia đôi góc AOC, và D là một đỉnh của đa giác 12 cạnh bên ngoài."

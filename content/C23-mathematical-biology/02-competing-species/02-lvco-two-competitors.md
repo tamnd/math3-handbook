@@ -45,10 +45,10 @@ Take $\rho = 1$ and the four pairs below. The Jacobian matrix of @eq:lvco-compet
 
 | $(a, b)$ | $E$ | eigenvalues at $E$ | at $(1, 0)$ | at $(0, 1)$ | state at $t = 50$ |
 | --- | --- | --- | --- | --- | --- |
-| $(0.5, 1.5)$ | $(2, -2)$, outside | none | $-1$, $-0.5$ | $-1$, $0.5$ | $(1.00000, 0.00000)$ |
-| $(1.5, 0.5)$ | $(-2, 2)$, outside | none | $-1$, $0.5$ | $-1$, $-0.5$ | $(0.00000, 1.00000)$ |
-| $(0.5, 0.5)$ | $(0.6667, 0.6667)$ | $-1$, $-0.3333$ | $-1$, $0.5$ | $-1$, $0.5$ | $(0.66667, 0.66667)$ |
-| $(1.5, 1.5)$ | $(0.4, 0.4)$ | $-1$, $0.2$ | $-1$, $-0.5$ | $-1$, $-0.5$ | $(0.00000, 1.00000)$ |
+| $(0.5, 1.5)$ | $(2, -2)$, outside | none | $-1$, $-0.5$ | $-1$, $0.5$ | $(1.000, 0.000)$ |
+| $(1.5, 0.5)$ | $(-2, 2)$, outside | none | $-1$, $0.5$ | $-1$, $-0.5$ | $(0.000, 1.000)$ |
+| $(0.5, 0.5)$ | $(\frac23, \frac23)$ | $-1$, $-0.3333$ | $-1$, $0.5$ | $-1$, $0.5$ | $(0.667, 0.667)$ |
+| $(1.5, 1.5)$ | $(0.4, 0.4)$ | $-1$, $0.2$ | $-1$, $-0.5$ | $-1$, $-0.5$ | $(0.000, 1.000)$ |
 
 In the last row the stable curve of $E$ is the diagonal $y = x$, by the symmetry of the equations (@exr:lvco-diagonal-separatrix). The start $(0.2, 0.3)$ lies above it and the second species wins. From $(0.3, 0.29)$ the first species wins, and from $(0.3, 0.31)$ the second one wins, both at $t = 50$ to five decimals. @fig:lvco-four-cases shows the four phase portraits. The functions `Inner` and `Jacobian` of the examples compute the equilibria and the matrices.
 

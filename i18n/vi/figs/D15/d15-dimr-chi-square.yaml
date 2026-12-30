@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-dimr-chi-square.py in Vietnamese.
+alt:
+  d15-dimr-chi-square: "Đồ thị của log10 của các xác suất đuôi của một biến khi bình phương có 100 bậc tự do theo epsilon từ 0 đến 0.6. Hai đường cong nét liền cho đuôi trên chính xác, giảm xuống khoảng 10 mũ âm 4 tại 0.6, và đuôi dưới chính xác, giảm nhanh hơn, xuống khoảng 10 mũ âm 8. Hai đường cong nét đứt cùng màu nằm phía trên chúng và cho các cận của bổ đề. Một đường cong nét chấm màu đen nằm phía trên tất cả các đường khác và cho e mũ âm 50 D. Một chú giải ở góc dưới bên trái gọi tên năm đường cong, mỗi đường cong có một đoạn ngắn với màu và kiểu nét riêng của nó."
