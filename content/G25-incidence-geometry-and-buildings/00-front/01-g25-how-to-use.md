@@ -95,7 +95,7 @@ An axiom has a name in letters: P1 to P3 for planes, V1 to V3 for spaces, WD1 to
 
 ## The four parts
 
-Part I, Chapters 1 to 4, is about planes and spaces. Chapter 1 works with the axioms of a plane and nothing else: it bounds the number of lines, builds planes in which the theorem of Desargues fails, and studies maps with an axis and a centre. Chapter 2 finds a division ring in each Desarguesian plane. Chapter 3 proves the theorem of Veblen and Young: each projective space of dimension at least three comes from a vector space. Chapter 4 proves the fundamental theorem, which finds all maps that keep lines.
+Part I, Chapters 1 to 4, is about planes and spaces. Chapter 1 works with the axioms of a plane and nothing else. It bounds the number of lines, builds planes in which the theorem of Desargues fails, and studies maps with an axis and a centre. Chapter 2 finds a division ring in each Desarguesian plane. Chapter 3 proves the theorem of Veblen and Young: each projective space of dimension at least three comes from a vector space. Chapter 4 proves the fundamental theorem, which finds all maps that keep lines.
 
 Part II, Chapters 5 and 6, is about finite and strange planes. Chapter 5 proves the theorem of Bruck and Ryser and Segre's theorem on ovals, and it tells how the plane of order 10 was excluded. Chapter 6 gives coordinates to every plane, and it builds planes that are not Desarguesian.
 
@@ -108,7 +108,7 @@ Part IV, Chapters 10 to 12, is about Coxeter groups and buildings. Chapter 10 so
 You can read the book in order. The paths below are shorter. Each path holds every section that its sections use, and the program of @fig:g25-chapter-graph checks this.
 
 - The path to the milestone: Sections 1.2, 8.2, 8.3 and 9.2 to 9.5.
-- A course of one semester: Sections 1.2, 1.3, 1.7, 2.2 to 2.4, 2.6, 3.2 to 3.4, 4.2, 5.2 to 5.4, 7.2 to 7.5, 8.2, 8.3 and 9.2 to 9.5.
+- A course of one semester. From Part I: Sections 1.2, 1.3, 1.7, 2.2 to 2.4, 2.6, 3.2 to 3.4 and 4.2. From Parts II and III: Sections 5.2 to 5.4, 7.2 to 7.5, 8.2, 8.3 and 9.2 to 9.5.
 - Coordinates: Sections 1.2, 1.4, 1.7, 2.2 to 2.7, 3.2 to 3.6 and 4.2 to 4.8.
 - Finite planes: Sections 1.2, 1.3, 1.6 to 1.8, 2.2 to 2.4, 2.6, 2.7, 5.2 to 5.9 and 6.2 to 6.6.
 - Quadrics and polygons: Sections 1.2, 3.2, 3.3, 5.4, 6.7, 7.2 to 7.8 and 8.2 to 8.9.

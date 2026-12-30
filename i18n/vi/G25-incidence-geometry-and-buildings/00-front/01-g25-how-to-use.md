@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G25-incidence-geometry-and-buildings/00-front/01-g25-how-to-use.md
-source_hash: "fafc4182"
+source_hash: "51cb6716"
 translator: agent
 reviewed_by: ""
 ---
@@ -99,7 +99,7 @@ Mỗi tiên đề có một tên bằng chữ: P1 đến P3 cho mặt phẳng, V
 
 ## Bốn phần
 
-Phần I, các Chương 1 đến 4, nói về mặt phẳng và không gian. Chương 1 làm việc với các tiên đề của mặt phẳng và không dùng gì khác: nó chặn số đường thẳng, dựng các mặt phẳng trong đó định lý Desargues sai, và nghiên cứu các ánh xạ có một trục và một tâm. Chương 2 tìm một vành chia trong mỗi mặt phẳng Desargues. Chương 3 chứng minh định lý Veblen-Young: mỗi không gian xạ ảnh có chiều ít nhất ba đến từ một không gian vectơ. Chương 4 chứng minh định lý cơ bản, định lý tìm ra mọi ánh xạ bảo toàn các đường thẳng.
+Phần I, các Chương 1 đến 4, nói về mặt phẳng và không gian. Chương 1 làm việc với các tiên đề của mặt phẳng và không dùng gì khác. Nó chặn số đường thẳng, dựng các mặt phẳng trong đó định lý Desargues sai, và nghiên cứu các ánh xạ có một trục và một tâm. Chương 2 tìm một vành chia trong mỗi mặt phẳng Desargues. Chương 3 chứng minh định lý Veblen-Young: mỗi không gian xạ ảnh có chiều ít nhất ba đến từ một không gian vectơ. Chương 4 chứng minh định lý cơ bản, định lý tìm ra mọi ánh xạ bảo toàn các đường thẳng.
 
 Phần II, các Chương 5 và 6, nói về các mặt phẳng hữu hạn và các mặt phẳng lạ. Chương 5 chứng minh định lý Bruck-Ryser và định lý Segre về oval, và nó kể mặt phẳng cấp 10 đã bị loại trừ thế nào. Chương 6 gán tọa độ cho mọi mặt phẳng, và nó dựng những mặt phẳng không phải là mặt phẳng Desargues.
 
@@ -112,7 +112,7 @@ Phần IV, các Chương 10 đến 12, nói về nhóm Coxeter và building. Ch�
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các mục của nó dùng đến, và chương trình của @fig:g25-chapter-graph kiểm tra điều này.
 
 - Lộ trình tới cột mốc: Mục 1.2, 8.2, 8.3 và 9.2 đến 9.5.
-- Một khóa học một học kỳ: Mục 1.2, 1.3, 1.7, 2.2 đến 2.4, 2.6, 3.2 đến 3.4, 4.2, 5.2 đến 5.4, 7.2 đến 7.5, 8.2, 8.3 và 9.2 đến 9.5.
+- Một khóa học một học kỳ. Từ Phần I: Mục 1.2, 1.3, 1.7, 2.2 đến 2.4, 2.6, 3.2 đến 3.4 và 4.2. Từ các Phần II và III: Mục 5.2 đến 5.4, 7.2 đến 7.5, 8.2, 8.3 và 9.2 đến 9.5.
 - Tọa độ: Mục 1.2, 1.4, 1.7, 2.2 đến 2.7, 3.2 đến 3.6 và 4.2 đến 4.8.
 - Mặt phẳng hữu hạn: Mục 1.2, 1.3, 1.6 đến 1.8, 2.2 đến 2.4, 2.6, 2.7, 5.2 đến 5.9 và 6.2 đến 6.6.
 - Mặt bậc hai và đa giác: Mục 1.2, 3.2, 3.3, 5.4, 6.7, 7.2 đến 7.8 và 8.2 đến 8.9.
