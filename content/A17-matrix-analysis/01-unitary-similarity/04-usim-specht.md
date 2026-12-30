@@ -10,7 +10,7 @@ A word is a finite product of the letters $s$ and $t$, such as $s^2ts$. We write
 
 If $B = U^*AU$ with $U$ unitary, then $B^* = U^*A^*U$, and the factors $UU^* = I$ cancel inside each product. So $w(B, B^*) = U^*w(A, A^*)U$, and
 $$ \operatorname{tr} w(B, B^*) = \operatorname{tr} w(A, A^*) \quad \text{for every word } w . $$ {#eq:usim-word-traces}
-The case $w = ts$ is @eq:usim-frobenius-invariant. The words in $s$ alone give the traces of the powers of $A$, and these decide the eigenvalues. W. Specht proved in 1940 that the traces of all words decide unitary similarity.
+The case $w = ts$ is @eq:usim-frobenius-invariant. The words in $s$ only give the traces of the powers of $A$, and these decide the eigenvalues. W. Specht proved in 1940 that the traces of all words decide unitary similarity.
 
 ::: theorem thm:usim-specht (Specht's theorem) {lean="none: stated here without proof"}
 Two matrices $A, B \in M_n$ are unitarily similar if and only if $\operatorname{tr} w(A, A^*) = \operatorname{tr} w(B, B^*)$ for every word $w$.

@@ -9,7 +9,7 @@ If you get 12 or more right, start with Chapter 1. If you miss a question, read 
 ## Real matrices
 
 1. Let $A$ be the matrix with the rows $(2, 1)$ and $(1, 2)$. Find its eigenvalues and an orthonormal basis of eigenvectors. Write $A$ as $\lambda P + \mu Q$ with two orthogonal projections $P$ and $Q$.
-2. Find the matrix of the orthogonal projection of $\mathbb{R}^2$ onto the line through $(1, 2)$. What are its eigenvalues? What is the trace of an orthogonal projection onto a subspace of dimension $k$?
+2. Find the matrix of the orthogonal projection of $\mathbb{R}^2$ onto the line through 0 and $(1, 2)$. What are its eigenvalues? What is the trace of an orthogonal projection onto a subspace of dimension $k$?
 3. For which real numbers $t$ is the matrix with the rows $(1, t)$ and $(t, 4)$ positive definite? For $t = 1$ write it as $R^T R$ with an upper triangular matrix $R$ with a positive diagonal.
 
 ## Operators on complex spaces
