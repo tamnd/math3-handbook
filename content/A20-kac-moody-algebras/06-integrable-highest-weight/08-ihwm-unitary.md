@@ -69,7 +69,7 @@ Pair both sides of $\sum_s e_{-\beta}^{(s)} \otimes [e_\beta^{(s)}, y]$ and $\su
 $$ T = \sum_\beta \sum_s [e_{-\beta}^{(s)}, [e_\beta^{(s)}, y]] , \qquad c_\alpha y = T . $$ {#eq:ihwm-lower}
 Invariance gives $B(y, [e_{-\beta}^{(s)}, w]) = B([e_\beta^{(s)}, y], w)$. So
 $$ c_\alpha B(y, y) = B(y, T) = \sum_\beta \sum_s B([e_\beta^{(s)}, y], [e_\beta^{(s)}, y]) . $$
-Each $[e_\beta^{(s)}, y]$ lies in $\mathfrak{g}_{-(\alpha - \beta)}$, of smaller height, so each term is $\ge 0$. If $y \ne 0$, then $[e_i, y] \ne 0$ for some $i$ by @lem:kmal-vacuum, and the basis of $\mathfrak{g}_{-\alpha_i}$ is $f_i/\sqrt{\varepsilon_i}$ with $e_{\alpha_i}^{(1)} = e_i/\sqrt{\varepsilon_i}$. So the sum is $> 0$, and $B(y, y) > 0$ by @lem:ihwm-constant.
+Each $[e_\beta^{(s)}, y]$ lies in $\mathfrak{g}_{-(\alpha - \beta)}$, of smaller height, so each term is $\ge 0$. If $y \ne 0$, then $[e_i, y] \ne 0$ for some $i$ by @lem:kmal-vacuum. Then $\alpha - \alpha_i$ is a root, positive since $\alpha$ is not simple, so $\beta = \alpha_i$ occurs in the sum. The basis of $\mathfrak{g}_{-\alpha_i}$ is $f_i/\sqrt{\varepsilon_i}$ with $e_{\alpha_i}^{(1)} = e_i/\sqrt{\varepsilon_i}$. So the sum is $> 0$, and $B(y, y) > 0$ by @lem:ihwm-constant.
 :::
 
 For $\widehat{\mathfrak{sl}}_2$ with the normalized form, $\rho = 2\Lambda_0 + \tfrac12\alpha_1$, and @eq:ivbf-light-cone gives $c_\alpha = 2m + 4n - 2m^2$ for $\alpha = m\alpha_1 + n\delta$ (@fig:ihwm-unitary).
@@ -92,9 +92,9 @@ For $\Lambda \in \mathfrak{h}^*_{\mathbb{R}}$, $L(\Lambda)$ is a **unitary highe
 ::: proof
 *Part 1.* For each $\beta \in \Delta_+$ take the dual bases of @prop:ihwm-lower; they exist since $B$ is positive definite on $\mathfrak{g}_{-\beta}$. Then $\omega_0(e_\beta^{(s)}) = -e_{-\beta}^{(s)}$, so $H(e_\beta^{(s)} u, w) = H(u, e_{-\beta}^{(s)} w)$. Let $u \in L(\Lambda)_\lambda$. By @eq:ivbf-casimir and @cor:ivbf-value,
 $$ \big(|\Lambda + \rho|^2 - |\lambda + \rho|^2\big) H(u, u) = 2 \sum_{\beta \in \Delta_+} \sum_s H(e_\beta^{(s)} u, e_\beta^{(s)} u) , $$ {#eq:ihwm-unitary}
-a finite sum. The factor on the left is real and $> 0$ for $\lambda \ne \Lambda$. Indeed, let $\mu = w\lambda \in P_+$ (@cor:ihwm-dominant-orbit). Then $\lambda \le \mu \le \Lambda$, $|\lambda|^2 = |\mu|^2$ by part 5 of @prop:rirt-real, and
+a finite sum. The factor on the left is real and $> 0$ for $\lambda \ne \Lambda$. Indeed, let $\mu = w\lambda \in P_+$ (@cor:ihwm-dominant-orbit). Then $\lambda = w^{-1}\mu \le \mu$ by part 3 of that corollary, $\mu \le \Lambda$, $|\lambda|^2 = |\mu|^2$ by part 5 of @prop:rirt-real, and
 $$ |\Lambda + \rho|^2 - |\lambda + \rho|^2 = \big(|\Lambda + \rho|^2 - |\mu + \rho|^2\big) + 2(\rho \mid \mu - \lambda) . $$
-The first term is $> 0$ for $\mu \ne \Lambda$ by @lem:ihwm-dominant-length, and the second is $> 0$ for $\mu \ne \lambda$, since $(\rho \mid \alpha_j) = 1/\varepsilon_j$.
+Both terms are $\ge 0$. The first is $> 0$ for $\mu \ne \Lambda$ by @lem:ihwm-dominant-length, and the second is $> 0$ for $\mu \ne \lambda$, since $(\rho \mid \alpha_j) = 1/\varepsilon_j$. Since $\lambda \ne \Lambda$, one of them is $> 0$.
 
 Now prove $H > 0$ on $L(\Lambda)_\lambda$ by induction on $\operatorname{ht}(\Lambda - \lambda)$, starting from $H(v, v) = 1$. For $\lambda \ne \Lambda$ each $e_\beta^{(s)}u$ is closer to $\Lambda$, so the right side of @eq:ihwm-unitary is $\ge 0$. If $u \ne 0$, some $e_i u \ne 0$ by part 2 of @prop:ihwm-schur, and the term of $e_i/\sqrt{\varepsilon_i}$ is $> 0$. So $H(u, u) > 0$. Weight spaces are orthogonal, so $H$ is positive definite.
 

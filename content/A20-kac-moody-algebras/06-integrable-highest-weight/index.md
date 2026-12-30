@@ -2,7 +2,7 @@
 title: Integrable highest weight modules
 ---
 
-A simple Lie algebra of finite dimension has one irreducible module of finite dimension for each dominant integral weight. For a Kac-Moody algebra of infinite dimension the useful modules are infinite. This chapter studies the modules $L(\Lambda)$ on which each $e_i$ and each $f_i$ acts locally nilpotently, so that each copy of $\mathfrak{sl}_2$ sees a sum of modules of finite dimension. For symmetrizable $A$ we prove complete reducibility and find a positive definite hermitian form on each of them whose highest weight is real.
+A simple Lie algebra of finite dimension has one irreducible module of finite dimension for each dominant integral weight. For a Kac-Moody algebra of infinite dimension the useful modules are infinite. This chapter studies the modules $L(\Lambda)$ on which each $e_i$ and each $f_i$ acts locally nilpotently, so that each copy of $\mathfrak{sl}_2$ sees a sum of modules of finite dimension. For symmetrizable $A$ we prove complete reducibility and find a positive definite hermitian form on each of these $L(\Lambda)$ whose highest weight is real.
 
 ::: figure fig:ihwm-opening {fig=a20-ihwm-opening width=0.85}
 The weights $\Lambda_0 + m\alpha_1 - n\delta$ of the module $L(\Lambda_0)$ of $\widehat{\mathfrak{sl}}_2$ for $n \le 4$, at the points $(m, -n)$, with their multiplicities. The weights fill the region under the parabola $n = m^2$.
@@ -16,7 +16,7 @@ After this chapter you can:
 - prove that $L(\Lambda)$ is integrable exactly when $\Lambda$ is dominant integral, and that its weights are then invariant under $W$;
 - describe the weights of $L(\Lambda)$ for an affine algebra by the dominant weights below $\Lambda$, the strings $\lambda - n\delta$ and the paraboloid $|\lambda|^2 \le |\Lambda|^2$;
 - prove that an integrable module in $\mathcal{O}$ over a symmetrizable algebra is a direct sum of modules $L(\Lambda)$;
-- prove that the contravariant hermitian form on $L(\Lambda)$ is positive definite, and compute its Gram matrices;
+- prove that for symmetrizable $A$ the contravariant hermitian form on $L(\Lambda)$ is positive definite exactly when $\Lambda$ is dominant integral and real, and compute its Gram matrices;
 - compute the first weight multiplicities of $L(\Lambda_0)$, $L(2\Lambda_0)$ and $L(\Lambda_0 + \Lambda_1)$ of $\widehat{\mathfrak{sl}}_2$.
 
 ## Prerequisites

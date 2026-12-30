@@ -53,7 +53,7 @@ in the coordinates $(m, n)$. The $\alpha_1$-string through $\lambda$ is horizont
 :::
 
 ::: figure fig:ihwm-strings {fig=a20-ihwm-strings width=0.95}
-The weights $\Lambda_0 + m\alpha_1 - n\delta$ of $L(\Lambda_0)$ with $n \le 4$, at the points $(m, -n)$, with their multiplicities. Left: the horizontal $\alpha_1$-strings. Right: the $\alpha_0$-strings, in the direction $(1, -1)$. Along each string the multiplicities are symmetric (@cor:ihwm-dominant-orbit).
+The weights $\Lambda_0 + m\alpha_1 - n\delta$ of $L(\Lambda_0)$ with $n \le 4$, at the points $(m, -n)$, with their multiplicities. Left: the horizontal $\alpha_1$-strings. Right: the $\alpha_0$-strings, in the direction $(1, -1)$. Along each string the multiplicities are symmetric (@cor:ihwm-dominant-orbit). On the right some strings go on below $n = 4$, and only a part of them is drawn.
 :::
 
 ::: pitfall pit:ihwm-dominant-not-enough (Dominant is not enough for $M(\Lambda)$)

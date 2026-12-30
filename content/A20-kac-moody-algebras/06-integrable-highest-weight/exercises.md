@@ -37,7 +37,7 @@ Let $A$ be indecomposable of affine type. Show that $L(\Lambda)$ has finite dime
 :::
 
 ::: exercise exr:ihwm-strings-infinite {level=2}
-Let $A$ be indecomposable of affine type, and let $\Lambda \in P_+$ have level $k > 0$. Show that $\Lambda - n\delta$ is a weight of $L(\Lambda)$ for all $n \ge 0$, so that $L(\Lambda)$ has infinite dimension. Then show that $L(\Lambda)$ has only finitely many dominant maximal weights.
+Let $A$ be indecomposable of affine type, and let $\Lambda \in P_+$ have level $k > 0$. Show that $\Lambda - n\delta$ is a weight of $L(\Lambda)$ for all $n \ge 0$, so that $L(\Lambda)$ has infinite dimension.
 :::
 
 ::: exercise exr:ihwm-form-unique {level=2}

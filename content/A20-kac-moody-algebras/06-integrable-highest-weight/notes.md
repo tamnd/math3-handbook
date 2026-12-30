@@ -8,7 +8,7 @@ In 1971 Bernstein, Gelfand and Gelfand studied the modules of a semisimple Lie a
 
 ## Where it goes
 
-Chapter 7 proves the character formula of $L(\Lambda)$ for $\Lambda \in P_+$, and it explains the numbers $1, 1, 2, 3, 5, 7$ of @sec:ihwm-examples. Chapter 8 draws the identities of Macdonald and Jacobi from it. Chapter 9 builds the Virasoro algebra on the modules $L(\Lambda)$ of positive level. Chapter 10 turns their characters into functions. Chapter 11 builds $L(\Lambda_0)$ by vertex operators.
+Chapter 7 proves the character formula of $L(\Lambda)$ for $\Lambda \in P_+$. Chapter 8 draws the identities of Macdonald and Jacobi from it. Chapter 9 builds the Virasoro algebra on the modules $L(\Lambda)$ of positive level. Chapter 10 turns their characters into functions. Chapter 11 builds $L(\Lambda_0)$ by vertex operators.
 
 In Mathlib [@mathlib2026], `IsSl2Triple h e f` says that $h$, $e$, $f$ satisfy the relations of $\mathfrak{sl}_2$, and `IsSl2Triple.HasPrimitiveVectorWith` describes a vector killed by $e$ (@exr:ihwm-lean-primitive). Mathlib has no Verma modules and no category $\mathcal{O}$.
 

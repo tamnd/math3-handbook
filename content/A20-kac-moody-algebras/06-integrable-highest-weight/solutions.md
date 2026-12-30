@@ -110,12 +110,6 @@ The operator $\alpha_i^\vee = e_i f_i - f_i e_i$ on $L(\Lambda)$ has trace $0$, 
 
 ::: solution exr:ihwm-strings-infinite
 By part 2 of @prop:ihwm-weights with $\lambda = \Lambda$, and by induction on $n$, each $\Lambda - n\delta$ is a weight. These weights are distinct, so $L(\Lambda)$ has infinite dimension.
-
-Let $\mu$ be a dominant maximal weight, and $\beta = \Lambda - \mu = \sum_j b_j \alpha_j \in Q_+$. The values $\langle \mu, \alpha_j^\vee \rangle$ are integers $\ge 0$ with $\sum_j a_j^\vee \langle \mu, \alpha_j^\vee \rangle = k$. So they lie in a finite set. Since $\langle \delta, \alpha_j^\vee \rangle = 0$, also $\mu + \delta \in P_+$. As $\mu + \delta$ is not a weight, part 1 of @prop:ihwm-weights gives $\mu + \delta \not\le \Lambda$. So $\beta - \delta \notin Q_+$, that is, $b_j < a_j$ for some $j$.
-
-Fix the values of $\mu$. Then the values $\langle \beta, \alpha_j^\vee \rangle = \sum_i a_{ji} b_i$ are fixed, so the vector $b$ is fixed up to the kernel of $A$. This kernel is the line of the marks $(a_j)$, since $A$ has corank $1$ (@def:gcmx-types, @def:gcmx-marks). Choose one solution $b^0$. Then $b = b^0 + t\,a$ with a rational $t$. The vector $t\,a = b - b^0$ has integer entries, and the marks have greatest common divisor $1$, so $t$ is an integer.
-
-Put $s = \max_j(-b^0_j / a_j)$. The condition $b_j \ge 0$ for all $j$ gives $t \ge s$. The condition $b_j < a_j$ for some $j$ gives $t < 1 + s$. So $t$ is the one integer in $[s, s + 1)$. Hence each choice of the values gives at most one dominant maximal weight, and there are finitely many.
 :::
 
 ::: solution exr:ihwm-form-unique

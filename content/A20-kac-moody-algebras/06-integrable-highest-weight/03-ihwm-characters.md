@@ -37,7 +37,7 @@ The coefficient of $e^{-\beta}$ in $\prod_\alpha \prod_{s=1}^{\operatorname{mult
 :::
 
 ::: example ex:ihwm-kostant-affine (The function $K$ for $\widehat{\mathfrak{sl}}_2$)
-For $\widehat{\mathfrak{sl}}_2$ the positive roots of height at most $6$ are $\alpha_1 + n\delta$, $-\alpha_1 + (n + 1)\delta$ and $(n + 1)\delta$ with $n \ge 0$, each of multiplicity $1$, as the program of @sec:kmal-examples finds. The table gives $K(a, b)$ for $\beta = a\alpha_0 + b\alpha_1$. For example $\alpha_0 + 3\alpha_1$ is $\alpha_0 + 3 \cdot \alpha_1$, $\delta + 2 \cdot \alpha_1$ or $(\alpha_1 + \delta) + \alpha_1$, so $K(1, 3) = 3$.
+For $\widehat{\mathfrak{sl}}_2$ the positive roots of height at most $6$ are the $\alpha_1 + n\delta$, $-\alpha_1 + (n + 1)\delta$ and $(n + 1)\delta$ ($n \ge 0$) of height at most $6$, each of multiplicity $1$, as the program of @sec:kmal-examples finds. The table gives $K(a, b)$ for $\beta = a\alpha_0 + b\alpha_1$. For example $\alpha_0 + 3\alpha_1$ is $\alpha_0 + 3 \cdot \alpha_1$, $\delta + 2 \cdot \alpha_1$ or $(\alpha_1 + \delta) + \alpha_1$, so $K(1, 3) = 3$.
 
 | $K(a, b)$ | $b = 0$ | $b = 1$ | $b = 2$ | $b = 3$ |
 | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@ Let $V$ be in $\mathcal{O}$ and $\lambda \in \mathfrak{h}^*$.
 1. There are submodules $0 = V_0 \subseteq V_1 \subseteq \dots \subseteq V_t = V$ and a set $J \subseteq \{1, \dots, t\}$ such that $V_j / V_{j-1} \cong L(\mu_j)$ with $\mu_j \ge \lambda$ for $j \in J$, and $(V_j / V_{j-1})_\mu = 0$ for all $\mu \ge \lambda$ when $j \notin J$.
 2. For $\mu \ge \lambda$, the number of $j \in J$ with $\mu_j = \mu$ depends only on $V$ and $\mu$, not on the filtration and not on $\lambda$. We call it the *multiplicity* $[V : L(\mu)]$.
 3. $\dim V_\nu = \sum_\mu [V : L(\mu)] \dim L(\mu)_\nu$ for each $\nu$, with finitely many nonzero terms. So $\operatorname{ch} V = \sum_\mu [V : L(\mu)] \operatorname{ch} L(\mu)$, a sum that is finite in each coefficient.
+4. If $U \subseteq V$ is a submodule, then $[V : L(\mu)] = [U : L(\mu)] + [V/U : L(\mu)]$ for each $\mu$.
 :::
 
 ::: proof
@@ -71,6 +72,8 @@ Since $\dim L(\mu)_\mu = 1$, the equation for $\nu$ gives $n_\nu = \dim V_\nu - 
 If $\lambda' \le \lambda$, a filtration for $\lambda'$ is one for $\lambda$ after we remove from $J$ each $j$ with $\mu_j \not\ge \lambda$. So $\lambda$ and $\lambda'$ give the same $n_\mu$. Two weights $\lambda_1, \lambda_2 \le \mu$ have the common lower bound $\lambda_1 + \lambda_2 - \mu$, so they give the same $n_\mu$ too.
 
 *Part 3.* Take $\lambda = \nu$ in the formula of part 2. A term with $[V : L(\mu)] \ne 0$ has $V_\mu \ne 0$ and $\mu \ge \nu$, so there are finitely many.
+
+*Part 4.* Take $\lambda = \mu$. A filtration of $U$ as in part 1, followed by the preimages in $V$ of the terms of such a filtration of $V/U$, is one of $V$. Its factors are those of $U$ and those of $V/U$, so the numbers add up by part 2.
 :::
 
 ::: example ex:ihwm-local-affine (The first factors of $M(\Lambda_0)$)
