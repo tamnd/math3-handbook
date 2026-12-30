@@ -20,7 +20,7 @@ Với $l$ ở vô cực, phép dựng thứ hai vẽ một đường song song v
 ::: example ex:dsrg-two-times-three (Hai nhân ba)
 Cho $m$ là trục $x$ với $O = (0, 0)$, $I = (1, 0)$, $A = (2, 0)$ và $B = (3, 0)$, và chọn $P = (0, 1)$. Đường thẳng $IP$ là $x + y = 1$. Đường song song với nó qua $B$ là $x + y = 3$, và đường này cắt $OP$ tại $Q = (0, 3)$. Đường thẳng $PA$ là $x + 2y = 2$. Đường song song với nó qua $Q$ là $x + 2y = 6$, và đường này cắt $m$ tại $S = (6, 0)$. Vậy $2 \cdot 3 = 6$.
 
-Với tổng và cùng điểm $P$, đường thẳng $AY$ là $x = 2$, và $Q = (2, 1)$. Đường thẳng $PB$ là $x + 3y = 3$. Đường song song với nó qua $Q$ là $x + 3y = 5$, nên $S = (5, 0)$ và $2 + 3 = 5$.
+Với phép cộng và cùng điểm $P$, đường thẳng $AY$ là $x = 2$, và $Q = (2, 1)$. Đường thẳng $PB$ là $x + 3y = 3$. Đường song song với nó qua $Q$ là $x + 3y = 5$, nên $S = (5, 0)$ và $2 + 3 = 5$.
 :::
 
 ::: figure fig:dsrg-product {fig=g25-dsrg-product width=0.8}
@@ -35,7 +35,7 @@ Cho $\Pi$ là một mặt phẳng Desargues, với $m$, $l$, $O$ và $I$ như tr
 :::
 
 ::: proof
-*Tổng.* Theo @lem:dsrg-translations, có một $\tau \in T$ với $\tau(O) = A$. Phần tử này là $0$ hoặc có tâm $X$. Nó cố định $Y$ và đường thẳng $PX$. Vậy $\tau(P)$ nằm trên $PX$ và trên $\tau(OP) = \tau(OY) = AY$. Hai đường thẳng này khác nhau, vì $Y \ne X$, nên $\tau(P) = Q$. Đường thẳng $PB$ đi qua $Z$, nên $\tau(PB) = QZ$. Điểm $\tau(B)$ nằm trên đường thẳng này và trên $m$, nên nó là $S$. Vậy $S = \tau(B)$, và $P$ không đóng vai trò gì trong điều này.
+*Tổng.* Theo @lem:dsrg-translations, có đúng một $\tau \in T$ với $\tau(O) = A$. Phần tử này là $0$ hoặc có tâm $X$. Nó cố định $Y$ và đường thẳng $PX$. Vậy $\tau(P)$ nằm trên $PX$ và trên $\tau(OP) = \tau(OY) = AY$. Hai đường thẳng này khác nhau, vì $Y \ne X$, nên $\tau(P) = Q$. Đường thẳng $PB$ đi qua $Z$, nên $\tau(PB) = QZ$. Điểm $\tau(B)$ nằm trên đường thẳng này và trên $m$, nên nó là $S$. Vậy $S = \tau(B)$, và $P$ không đóng vai trò gì trong điều này.
 
 *Tích.* Trước hết cho $B \ne O$. Theo @cor:dsrg-all, có một $\delta \in \Gamma(O, l)$ với $\delta(I) = B$. Phần tử này là duy nhất. Nó cố định $W$, nên $\delta(IP) = BW$. Nó cố định đường thẳng $OP$, nên $\delta(P) = OP \cap BW = Q$. Nó cố định $Z$, nên $\delta(PA) = QZ$. Điểm $\delta(A)$ nằm trên đường thẳng này và trên $m$, nên nó là $S$. Vậy $S = \delta(A)$ không phụ thuộc vào $P$. Nếu $B = O$, thì $Q = O$. Đường thẳng $OZ$ không phải là $m$, vì $Z \ne X$. Vậy $S = O$ với mỗi $P$.
 
@@ -62,5 +62,5 @@ Vậy hai luật phân phối đến từ hai phép vị tự xạ ảnh khác n
 ::: check chk:dsrg-drawing
 1. Vẽ $3 \cdot 2$ với các điểm của @ex:dsrg-two-times-three và cùng điểm $P$. Bây giờ $Q$ là điểm nào?
 2. Đường thẳng $m$ là trục $x$ trên $\mathbb{F}_5$, và $P = (0, 1)$. Tìm $Q$ và $S$ cho tích của $3$ và $4$.
-3. Điểm $B$ nào có $A \cdot B = I$? Cho một hình vẽ bắt đầu với $P$ và $A$.
+3. Điểm $B$ nào có $A \cdot B = I$? Hãy nêu một cách vẽ bắt đầu từ $P$ và $A$.
 :::

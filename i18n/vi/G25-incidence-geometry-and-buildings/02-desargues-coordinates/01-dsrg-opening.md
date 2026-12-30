@@ -6,9 +6,9 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bạn có một tờ giấy với một đường thẳng $m$ và hai điểm $O$ và $I$ trên đó. Hai điểm này biểu diễn các số $0$ và $1$. Hai điểm khác $A$ và $B$ của $m$ biểu diễn các số $a$ và $b$. Bạn được vẽ các đường thẳng, và được vẽ đường song song với một đường thẳng qua một điểm. Điểm biểu diễn $a + b$ nằm ở đâu?
+Bạn có một tờ giấy với một đường thẳng $m$ và hai điểm $O$ và $I$ trên đó. Hai điểm này biểu diễn các số $0$ và $1$. Hai điểm khác $A$ và $B$ của $m$ biểu diễn các số $a$ và $b$. Bạn được vẽ các đường thẳng, và được vẽ qua một điểm đường song song với một đường thẳng. Điểm biểu diễn $a + b$ nằm ở đâu?
 
-Một đường song song với một đường thẳng $k$ đi qua điểm mà tại đó $k$ cắt đường thẳng ở vô cực. Vậy theo ngôn ngữ của các mặt phẳng, bạn có một đường thẳng $l$, là đường thẳng ở vô cực, và bạn nối các điểm và cắt các đường thẳng với nhau. Đường thẳng $m$ cắt $l$ tại một điểm $X$. Đây là các bước.
+Một đường song song với một đường thẳng $k$ đi qua điểm mà tại đó $k$ cắt đường thẳng ở vô cực. Vậy theo ngôn ngữ của các mặt phẳng, bạn có một đường thẳng $l$, là đường thẳng ở vô cực, và bạn nối các điểm và tìm giao điểm của các đường thẳng. Đường thẳng $m$ cắt $l$ tại một điểm $X$. Đây là các bước.
 
 1. Chọn một điểm phụ $P$ không nằm trên $m$ và không nằm trên $l$.
 2. Cho $Y = OP \cap l$. Các đường thẳng $PX$ và $AY$ cắt nhau tại một điểm $Q$.
