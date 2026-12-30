@@ -2,7 +2,7 @@
 title: Real and imaginary roots and the Weyl group
 ---
 
-A root system of A9 is finite, and its Weyl group permutes it. A Kac-Moody algebra of infinite dimension has infinitely many roots, and the reflections in the simple roots still permute them. But now some roots are not the image of a simple root. This chapter defines the Weyl group of $\mathfrak{g}(A)$, gives its presentation and its cone of chambers, and splits the roots into real and imaginary ones. Real roots behave like the roots of A9. Imaginary roots come from one cone of lattice points. For affine matrices we find all roots and the Weyl group as an extension of a finite Weyl group by a lattice of translations.
+A root system of A9 is finite, and its Weyl group permutes it. A Kac-Moody algebra of infinite dimension has infinitely many roots, and the reflections in the simple roots still permute them. But now some roots are not the image of a simple root. This chapter defines the Weyl group of $\mathfrak{g}(A)$, gives its presentation and its cone of chambers, and splits the roots into real and imaginary ones. Real roots behave like the roots of A9. Imaginary roots come from the lattice points of one cone that have connected support. For affine matrices we find all roots and the Weyl group as an extension of a finite Weyl group by a lattice of translations.
 
 ::: figure fig:rirt-opening {fig=a20-rirt-opening width=0.8}
 The roots of $(2, -2; -2, 2)$ at the points $(x, y)$, for $x\alpha_0 + y\alpha_1$ of height from $-9$ to $9$. Filled dots are the roots $\pm\alpha_1 + n\delta$ on the lines $y - x = \pm 1$. Hollow dots are the roots $n\delta$ on the diagonal. The arrows show $r_0r_1$, which moves $\alpha_1 + n\delta$ to $\alpha_1 + (n - 2)\delta$.

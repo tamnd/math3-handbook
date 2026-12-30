@@ -1,7 +1,7 @@
 ---
 title: "Matroid nhị phân"
 source: content/D13-posets-lattices-matroids/10-matroid-duality-minors/06-mdm-binary.md
-source_hash: "da5c72e7"
+source_hash: "b68c96c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trường $\mathbb{F}_2$ có hai phần tử $0$ và $1$, với $1 + 1 = 0$. M�
 
 Cho $M$ là một matroid trên $E$ với một cơ sở $B$. Với $e \notin B$ ta có mạch cơ bản $C(e, B)$ của @prop:mtd-fundamental. Về phía đối ngẫu, phần 2 của @thm:mdm-dual cho biết $E \setminus B$ là một cơ sở của $M^{*}$. Vậy mỗi $b \in B$ có một mạch cơ bản trong $M^{*}$ đối với $E \setminus B$. Ta viết $C^{*}(b, B)$ cho mạch đó và gọi nó là *đối mạch cơ bản* của $b$. Nó là một đối mạch của $M$, và $C^{*}(b, B) \cap B = \{b\}$.
 
-::: lemma lem:mdm-fundamental-pair (Mạch cơ bản và đối mạch cơ bản) {lean="none: Mathlib has `Matroid.fundCircuit` but no fundamental cocircuits at commit fc4f59e577f; planned for Math3/D13/Ch10Duality.lean, which is not written yet"}
+::: lemma lem:mdm-fundamental-pair (Mạch cơ bản và đối mạch cơ bản) {lean="none: Mathlib has `Matroid.fundCircuit` and `Matroid.fundCocircuit` but not this statement at commit fc4f59e577f; planned for Math3/D13/Ch10Duality.lean, which is not written yet"}
 Cho $B$ là một cơ sở của $M$, cho $b \in B$ và $e \notin B$. Khi đó $e \in C^{*}(b, B)$ khi và chỉ khi $b \in C(e, B)$.
 :::
 

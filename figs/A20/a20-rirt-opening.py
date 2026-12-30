@@ -33,7 +33,7 @@ def real_roots(bound):
 
 
 REAL = sorted(real_roots(H))
-IMAG = [(n, n) for n in range(-H // 2, H // 2 + 1) if n != 0]
+IMAG = [(n, n) for n in range(-(H // 2), H // 2 + 1) if n != 0]
 assert set(REAL) == {(x, y) for x in range(-H, H + 1) for y in range(-H, H + 1)
                      if abs(x + y) <= H and abs(y - x) == 1}
 assert refl(0, (1, 1)) == (1, 1) and refl(1, (1, 1)) == (1, 1)

@@ -1,0 +1,12 @@
+key: seymour1981
+type: article
+authors: [P. D. Seymour]
+title: Nowhere-zero 6-flows
+journal: Journal of Combinatorial Theory, Series B
+volume: 30
+number: 2
+year: 1981
+pages: 130-135
+doi: 10.1016/0095-8956(81)90058-7
+open: false
+note: Proves that each graph without a bridge has a nowhere-zero flow with six values, as reported by the survey of Ellis-Monaghan and Merino. Not opened for this handbook; the data were checked with Crossref and zbMATH.

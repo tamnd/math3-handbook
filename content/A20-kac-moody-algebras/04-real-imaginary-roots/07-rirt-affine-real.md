@@ -16,7 +16,7 @@ By @thm:gcmx-form, the form on the real span of $\Pi$ is positive semidefinite, 
 $$ \Delta^{\mathrm{re}} \subseteq \bigcup_{\gamma \in F} (\gamma + \mathbb{Z}\delta) . $$ {#eq:rirt-classes}
 
 ::: corollary cor:rirt-affine-tits (The affine Tits cone) {lean="none: planned for Math3/A20/Ch04Weyl.lean, which is not written yet"}
-The Tits cone of $A$ is $X = \{h \in \mathfrak{h}_\mathbb{R} : \langle \delta, h \rangle > 0\} \cup \mathbb{R}K$.
+The Tits cone of $A$ is $X = \{h \in \mathfrak{h}_{\mathbb{R}} : \langle \delta, h \rangle > 0\} \cup \mathbb{R}K$.
 :::
 
 ::: proof
@@ -54,7 +54,7 @@ Here $\dot\Delta$ is of type $C_2$, with $\alpha_1$ short, $\alpha_2$ long and $
 
 ## The other twisted matrices
 
-For the other twisted matrices the lists have the same form, but we do not prove them here. Let the twisted type be other than $A_{2\ell}^{(2)}$, with a finite root system $\mathring\Delta$ whose short roots have the squared length $2$. Then the positive real roots are the positive roots of $\mathring\Delta$ and the $\beta + j\frac{(\beta \mid \beta)}{2}\delta$ with $\beta \in \mathring\Delta$ and $j \ge 1$ [@sharmaviswanath2012, Section 2]. For $A_{2\ell}^{(2)}$ with $\ell > 1$, let $\mathring\Delta$ be of type $B_\ell$, with the short roots $\Phi_s$ and the long roots $\Phi_l$. Then the real roots are of three kinds, for all $m \in \mathbb{Z}$ [@kanade2022, Section 2.1]. The $2\beta + (2m + 1)\delta$ with $\beta \in \Phi_s$ have the squared length $4$. The $\beta + m\delta$ with $\beta \in \Phi_l$ have the squared length $2$. The $\beta + m\delta$ with $\beta \in \Phi_s$ have the squared length $1$.
+For the other twisted matrices the lists have the same form, but we do not prove them here. Let the twisted type be other than $A_{2\ell}^{(2)}$. Let $\mathring\Delta$ be the finite root system of the diagram without the vertex $0$, in $\mathbb{Z}\alpha_1 + \dots + \mathbb{Z}\alpha_\ell$. In the normalized form its short roots have the squared length $2$. Then the positive real roots are the positive roots of $\mathring\Delta$ and the $\beta + j\frac{(\beta \mid \beta)}{2}\delta$ with $\beta \in \mathring\Delta$ and $j \ge 1$ [@sharmaviswanath2012, Section 2]. For $A_{2\ell}^{(2)}$ with $\ell > 1$, let $\mathring\Delta$ be the root system of type $B_\ell$ of the diagram without the vertex $\ell$, in $\mathbb{Z}\alpha_0 + \dots + \mathbb{Z}\alpha_{\ell-1}$. Let $\Phi_s$ be its short roots and $\Phi_l$ its long roots. The source numbers the vertices in the opposite order. Then the real roots are of three kinds, for all $m \in \mathbb{Z}$ [@kanade2022, Section 2.1]. The $2\beta + (2m + 1)\delta$ with $\beta \in \Phi_s$ have the squared length $4$. The $\beta + m\delta$ with $\beta \in \Phi_l$ have the squared length $2$. The $\beta + m\delta$ with $\beta \in \Phi_s$ have the squared length $1$.
 
 ::: check chk:rirt-affine-real
 1. For $A_2^{(1)}$, write $r_0(\alpha_1 + 2\delta)$ in the form $\beta + n\delta$.

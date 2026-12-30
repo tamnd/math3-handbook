@@ -217,7 +217,7 @@ level: graduate
 prereqs: [D2, A8]
 pages: 400
 msc: [05E, 05A, 20C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Young tableaux, symmetric functions and the representations of the symmetric and general linear groups are one subject seen from three sides. This volume teaches the combinatorial side well enough that you can compute characters, tensor products and induced representations by moving boxes in tableaux.
