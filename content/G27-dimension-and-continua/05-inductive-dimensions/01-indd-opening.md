@@ -16,10 +16,6 @@ Their definition looks at boundaries of small neighbourhoods (@fig:indd-opening)
 
 A finite set of points should have dimension $0$, a circle dimension $1$, a sphere dimension $2$. So the dimension at $x$ is at most $n$ when $x$ has arbitrarily small neighbourhoods whose boundaries have dimension at most $n - 1$. The recursion starts with the empty set, which gets dimension $-1$.
 
-::: figure fig:indd-opening {fig=g27-indd-opening width=0.95}
-On the left, a curve and a point $x$ on it. A small open arc around $x$ has two boundary points. On the right, a small open disc around a point of the plane has a circle as its boundary.
-:::
-
 ## The rational points of the plane
 
 The test gives a surprise at once. Let $\mathbb{Q}^2$ be the set of the points of the plane with two rational coordinates. It is dense in the plane, so one might expect dimension $2$, or $1$ because it has many holes.
