@@ -30,9 +30,9 @@ For $n = 2$ the left side is $1/((1 - x_1 y_1)(1 - x_2 y_2)) - 1/((1 - x_1 y_2)(
 
 Now we expand the left side in another way. By @thm:det-formula,
 
-$$ \det \Bigl( \frac{1}{1 - x_i y_j} \Bigr) = \sum_{\sigma \in S_n} \operatorname{sgn}(\sigma) \prod_{j=1}^{n} \sum_{k_j \ge 0} x_{\sigma(j)}^{k_j} y_j^{k_j} = \sum_{k \in \mathbb{N}^n} a_k(x) \, y^k . $$
+$$ \det \Bigl( \frac{1}{1 - x_i y_j} \Bigr) = \sum_{\sigma \in S_n} \operatorname{sgn}(\sigma) \prod_{j=1}^{n} \sum_{\beta_j \ge 0} x_{\sigma(j)}^{\beta_j} y_j^{\beta_j} = \sum_{\beta \in \mathbb{N}^n} a_\beta(x) \, y^\beta . $$
 
-Each coefficient of a monomial is a finite sum, so the order of the sums does not matter. By fact 1 of @sec:schf-alternants, $a_k(x) = 0$ if two entries of $k$ are equal. The other $k$ are the vectors $(\alpha_{\tau(1)}, \dots, \alpha_{\tau(n)})$ with $\alpha = \lambda + \delta$, $\ell(\lambda) \le n$ and $\tau \in S_n$. For such $k$ we have $a_k(x) = \operatorname{sgn}(\tau) a_\alpha(x)$, and $\sum_\tau \operatorname{sgn}(\tau) y^k = a_\alpha(y)$ by @eq:schf-alternant. So
+Each coefficient of a monomial is a finite sum, so the order of the sums does not matter. By fact 1 of @sec:schf-alternants, $a_\beta(x) = 0$ if two entries of $\beta$ are equal. The other $\beta$ are the vectors $(\alpha_{\tau(1)}, \dots, \alpha_{\tau(n)})$ with $\alpha = \lambda + \delta$, $\ell(\lambda) \le n$ and $\tau \in S_n$. For such $\beta$ we have $a_\beta(x) = \operatorname{sgn}(\tau) a_\alpha(x)$, and $\sum_\tau \operatorname{sgn}(\tau) y^\beta = a_\alpha(y)$ by @eq:schf-alternant. So
 
 $$ \det \Bigl( \frac{1}{1 - x_i y_j} \Bigr)_{i, j = 1}^{n} = \sum_{\ell(\lambda) \le n} a_{\lambda + \delta}(x) \, a_{\lambda + \delta}(y) . $$ {#eq:schf-cauchy-expansion}
 
