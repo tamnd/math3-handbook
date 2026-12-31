@@ -9209,6 +9209,8 @@ symbols:
       - scope: A18/06-cyclic-algebras-crossed-products
         meaning: 'the ring of twisted Laurent series with t a = \sigma(a) t, as K((t; \sigma))'
         concept: twisted-laurent-series
+      - scope: A20/06-integrable-highest-weight
+        meaning: 'the partition function with multiplicities, as K(beta)'
       - scope: F13/06-indp-unprovable
         meaning: 'the largest coefficient in the code \alpha of an ordinal, at any depth of the exponents, as K(\alpha)'
       - scope: P7/07-empirical-processes
