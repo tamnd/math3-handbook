@@ -63,7 +63,7 @@ $$ A = \begin{pmatrix} 3 & 0 & 3 \\ 3 & 4 & 0 \\ 0 & 4 & 3 \end{pmatrix}, \qquad
 
 ::: solution exr:fprj-cubes-nine
 1. Yes. The map $\sigma(\alpha) = \alpha^3$ is the Frobenius automorphism of $\mathbb{F}_9$, and $\varphi = \mathbf{P}(\sigma)$ for the bijective $\sigma$-semilinear map $x \mapsto \sigma(x)$. Let $\varphi[x] = [x]$, and scale $x$ so that its first nonzero coordinate is $1$. Then $\sigma(x) = x\lambda$, and the first coordinate gives $\lambda = 1$. So $x_i^3 = x_i$, that is, $x_i \in \mathbb{F}_3$. Conversely these points are fixed. So $\varphi$ fixes the $13$ points of $\mathbf{P}^2(\mathbb{F}_3)$.
-2. The map is well defined, since $(\lambda x_i)^2 = \lambda^2x_i^2$. But $[1 : 1 : 0]$ and $[1 : -1 : 0]$ both go to $[1 : 1 : 0]$. So it is not a bijection and not a collineation. The program confirms both answers.
+2. The map is well defined, since $(\lambda x_i)^2 = \lambda^2x_i^2$. But $[1 : 1 : 0]$ and $[1 : -1 : 0]$ both go to $[1 : 1 : 0]$. So it is not a bijection and not a collineation. Its fixed points are found as in part 1: with the first nonzero coordinate $1$ we get $x_i^2 = x_i$, so each $x_i$ is $0$ or $1$. So the map fixes $7$ points. The program confirms both answers.
 :::
 
 ::: solution exr:fprj-frames-three
@@ -145,7 +145,7 @@ A conjugate $h t_a h^{-1}$ fixes only $h(\infty)$, so $h$ fixes $\infty$ and has
 :::
 
 ::: hint exr:fprj-quaternion-automorphisms
-The centre of $\mathbb{H}$ is $\mathbb{R}$, so $\tau$ maps $\mathbb{R}$ onto itself, and @lem:afg-real-automorphism applies. A quaternion $q$ has $q^2 \in \mathbb{R}$ and $q^2 \le 0$ if and only if its real part is $0$. For two such $u$, $v$ with $u^2 = v^2 = -1$ and $u + v \ne 0$, the element $c = u + v$ has $cu = vc$. First move $\tau(i)$ back to $i$ by such a $c$. Then $\tau(j)$ becomes $j\cos\theta + k\sin\theta$, and $x \mapsto cxc^{-1}$ with $c = \cos(\theta/2) + i\sin(\theta/2)$ maps $j$ to this element. For part 3 use part 3 of @thm:fprj-frames and $[cxc^{-1}] = [cx]$.
+The centre of $\mathbb{H}$ is $\mathbb{R}$, so $\tau$ maps $\mathbb{R}$ onto itself, and @lem:afg-real-automorphism applies. A quaternion $q$ has $q^2 \in \mathbb{R}$ and $q^2 \le 0$ if and only if its real part is $0$. For two such $u$, $v$ with $u^2 = v^2 = -1$ and $u + v \ne 0$, the element $c = u + v$ has $cu = vc$. First move $\tau(i)$ back to $i$ by such a $c$, or by $c = j$ if $\tau(i) = -i$. Then $\tau(j)$ becomes $j\cos\theta + k\sin\theta$, and $x \mapsto cxc^{-1}$ with $c = \cos(\theta/2) + i\sin(\theta/2)$ maps $j$ to this element. For part 3 use part 3 of @thm:fprj-frames and $[cxc^{-1}] = [cx]$.
 :::
 
 ::: hint exr:fprj-staudt-two

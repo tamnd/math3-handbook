@@ -131,6 +131,9 @@ func TestCubesNine(t *testing.T) {
 	if len(seen) == len(s.Points) {
 		t.Errorf("the squares give a bijection of P^2(F_9)")
 	}
+	if n := FixedPoints(sq); n != 7 {
+		t.Errorf("the squares on P^2(F_9): %d fixed points", n)
+	}
 }
 
 // Section 4.4: PGL is simply transitive on ordered frames over a field.

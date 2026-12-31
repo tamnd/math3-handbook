@@ -9,8 +9,8 @@ title: Summary
 - The matrices $I + tE_{ij}$ generate $\mathrm{SL}_m(F)$ (@lem:fprj-sl-generated). The elations of $\mathbf{P}^n(F)$ are the maps $\mathbf{P}(I + u\varphi)$ with $\varphi u = 0$, and they generate the image of $\mathrm{SL}_{n+1}(F)$ (@thm:fprj-elations).
 - Each bijection of $\mathbf{P}^1(D)$ is semilinear if and only if $|D| \le 4$ (@prop:fprj-line). If $2 \ne 0$, a bijection of lines that keeps harmonic quadruples is semilinear (@thm:fprj-von-staudt).
 - For $\dim V \ge 3$ each correlation is $U \mapsto U^{\perp}$ for a nondegenerate sesquilinear form, unique up to a factor on the left. It is a polarity if and only if the form is reflexive (@thm:fprj-correlation).
-- For $\dim V \ge 2$, a nondegenerate reflexive form is alternating, and then $D$ is a field and $\dim V$ is even. Otherwise it is a multiple of a Hermitian form for an anti-automorphism $\sigma'$ with $\sigma'^2 = 1$ (@thm:fprj-birkhoff-von-neumann).
-- For $|D| \ge 3$ each bijection $V \to V'$ that maps lines onto lines is $x \mapsto f(x) + b$ with $f$ semilinear (@thm:fprj-affine).
+- For $\dim V \ge 2$, if a nondegenerate reflexive form is alternating, then $D$ is a field and $\dim V$ is even. Otherwise it is a multiple of a Hermitian form for an anti-automorphism $\sigma'$ with $\sigma'^2 = 1$ (@thm:fprj-birkhoff-von-neumann).
+- For $\dim V \ge 2$ and $|D| \ge 3$ each bijection $V \to V'$ that maps lines onto lines is $x \mapsto f(x) + b$ with $f$ semilinear (@thm:fprj-affine).
 
 ## Symbols
 

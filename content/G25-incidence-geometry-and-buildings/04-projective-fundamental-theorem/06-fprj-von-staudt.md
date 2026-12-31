@@ -2,7 +2,7 @@
 title: The line needs another structure
 ---
 
-Let $\dim V = 2$. Then $\mathbf{P}(V) = \mathbf{P}^1(D)$ has only one line, so each bijection satisfies the hypothesis of @thm:fprj-fundamental. We write $\infty = [1 : 0]$ and $t = [t : 1]$ for $t \in D$.
+Let $\dim V = 2$. Then $\mathbf{P}(V) = \mathbf{P}^1(D)$ has only one line, so each bijection of its points maps lines onto lines. We write $\infty = [1 : 0]$ and $t = [t : 1]$ for $t \in D$.
 
 ::: proposition prop:fprj-line (Bijections of a line) {lean="none: this library has not stated it yet"}
 Let $D$ be a division ring.
@@ -12,7 +12,7 @@ Let $D$ be a division ring.
 :::
 
 ::: proof
-*Part 1.* Choose $x \ne y$ in $D$, both different from $0$ and $1$. Let $\beta$ exchange the points $x$ and $y$ and fix all other points. Suppose that $\beta = \mathbf{P}(f)$, where $f$ is $\sigma$-semilinear. Since $\beta$ fixes $\infty$, $0$ and $1$, we get $f(e_1) = e_1a$, $f(e_2) = e_2b$ and $f(e_1 + e_2) = (e_1 + e_2)c$, so $a = b = c$. The semilinear map $g(x) = f(x)a^{-1}$ has $\mathbf{P}(g) = \beta$ and fixes $e_1$ and $e_2$. Let $\tau$ be its automorphism. Then $g(e_1t + e_2) = e_1\tau(t) + e_2$, so $\beta(t) = \tau(t)$ for each $t \in D$. So $\tau$ fixes each element of $S = D \setminus \{x, y\}$, and $\tau(x) = y$. The elements that $\tau$ fixes form a subring, and it is $S$, since $x$ and $y$ are not fixed. So $S$ is an additive subgroup of $D$, and $D$ is the union of its cosets. The cosets other than $S$ lie in $\{x, y\}$, and there is at least one of them. So $|S| \le 2$, and $|D| \le |S| + 2 \le 4$. This is false for $|D| \ge 5$.
+*Part 1.* Choose $x \ne y$ in $D$, both different from $0$ and $1$. Let $\beta$ exchange the points $x$ and $y$ and fix all other points. Suppose that $\beta = \mathbf{P}(f)$, where $f$ is $\sigma$-semilinear. Since $\beta$ fixes $\infty$, $0$ and $1$, we get $f(e_1) = e_1a$, $f(e_2) = e_2b$ and $f(e_1 + e_2) = (e_1 + e_2)c$, so $a = b = c$. The semilinear map $g(v) = f(v)a^{-1}$ has $\mathbf{P}(g) = \beta$ and fixes $e_1$ and $e_2$. Let $\tau$ be its automorphism. Then $g(e_1t + e_2) = e_1\tau(t) + e_2$, so $\beta(t) = \tau(t)$ for each $t \in D$. So $\tau$ fixes each element of $S = D \setminus \{x, y\}$, and $\tau(x) = y$. The elements that $\tau$ fixes form a subring, and it is $S$, since $x$ and $y$ are not fixed. So $S$ is an additive subgroup of $D$, and $D$ is the union of its cosets. The cosets other than $S$ lie in $\{x, y\}$, and there is at least one of them. So $|S| \le 2$, and $|D| \le |S| + 2 \le 4$. This is false for $|D| \ge 5$.
 
 *Part 2.* A finite division ring is a field (@thm:csa-little-wedderburn). So $D$ is $\mathbb{F}_2$, $\mathbb{F}_3$ or $\mathbb{F}_4$, and $\mathbf{P}^1(D)$ has $3$, $4$ or $5$ points. By @cor:fprj-order the group $\mathrm{P}\Gamma\mathrm{L}_2(\mathbb{F}_q)$ has $e \cdot q(q^2 - 1)$ elements, that is $6 = 3!$, $24 = 4!$ and $2 \cdot 60 = 5!$. These are distinct bijections, so they are all of them.
 :::
@@ -32,7 +32,7 @@ Let $F$ and $F'$ be fields with $2 \ne 0$. Let $\varphi \colon \mathbf{P}^1(F) \
 This is **von Staudt's theorem**. The hypothesis goes in one direction only. @fig:fprj-harmonic shows the two harmonic quadruples of the proof.
 
 ::: figure fig:fprj-harmonic {fig=g25-fprj-harmonic width=0.95}
-Two harmonic quadruples on the real line, each with the quadrangle that constructs the fourth point. Left: $(a, b; c, \infty)$ with the midpoint $c$, where the line through $\infty$ is parallel to the axis. Right: $(x, -x; 1, x^2)$ for $x = 2$, so $x^2 = 4$.
+Two harmonic quadruples on the real line, each with the quadrangle that constructs one of its points (@prop:pmap-complete-quadrilateral). Left: $(a, b; c, \infty)$ with the midpoint $c$. The line $RS$ through $\infty$ is parallel to the axis, the lines $aS$ and $bR$ meet in $T$, and $PT$ meets the axis in $c$. Right: $(x, -x; 1, x^2)$ for $x = 2$, so $x^2 = 4$. Here the line $RS$ goes through $1$, and the same steps give $x^2$.
 :::
 
 ::: proof

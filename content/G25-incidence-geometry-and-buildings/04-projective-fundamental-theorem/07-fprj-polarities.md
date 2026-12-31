@@ -2,7 +2,7 @@
 title: Correlations and polarities
 ---
 
-In this section $V$ is a vector space over $D$ of finite dimension $n$. A subspace of $\mathbf{P}(V)$ is a subspace of $V$ (@prop:vebl-linear), and we include $0$ and $V$.
+In this section $V$ is a vector space over $D$ of finite dimension $n$. A subspace of $\mathbf{P}(V)$ is a subspace of $V$ (@prop:vebl-linear-dimension), and we include $0$ and $V$.
 
 ::: definition def:fprj-correlation (Correlation and polarity) {lean="none: this library has not stated it yet"}
 A **correlation of a projective space** $\mathbf{P}(V)$ is a bijection $\pi$ of the set of subspaces of $V$ onto itself such that $U \subseteq W$ if and only if $\pi(W) \subseteq \pi(U)$. A **polarity of a projective space** is a correlation $\pi$ with $\pi(\pi(U)) = U$ for each $U$. A point $P$ is absolute for $\pi$ if $P \subseteq \pi(P)$.
@@ -87,7 +87,7 @@ The proof does not divide by $2$. In characteristic $2$ an alternating form is a
 @fig:fprj-polarity shows two polarities. In the real plane the form $x_1y_1 + x_2y_2 - x_3y_3$ maps the point $(p, q)$ of the chart $x_3 = 1$ to the line $px + qy = 1$. The absolute points form the circle $x^2 + y^2 = 1$.
 
 ::: figure fig:fprj-polarity {fig=g25-fprj-polarity width=0.95}
-Left: the polarity of the real plane for the circle $x^2 + y^2 = 1$. A point $P$ outside the circle goes to the line through the two points of contact of the tangents from $P$. A point $Q$ inside goes to a line that misses the circle. Right: for an alternating form on $\mathbb{F}^4$, each point $P$ of $\mathbf{P}^3(\mathbb{F})$ lies on its polar plane $P^{\perp}$. If $Q$ is a point of $P^{\perp}$, then $P$ is a point of $Q^{\perp}$, and the two planes meet in the line $PQ$.
+Left: the polarity of the real plane for the circle $x^2 + y^2 = 1$. A point $P$ outside the circle goes to the line through the two points of contact of the tangents from $P$. A point $Q$ inside goes to a line that misses the circle. Right: for an alternating form on $F^4$ over a field $F$, each point $P$ of $\mathbf{P}^3(F)$ lies on its polar plane $P^{\perp}$. If $Q \ne P$ is a point of $P^{\perp}$, then $P$ is a point of $Q^{\perp}$, and the two planes meet in the line $PQ$.
 :::
 
 ::: example ex:fprj-polarity-small (Small polarities)

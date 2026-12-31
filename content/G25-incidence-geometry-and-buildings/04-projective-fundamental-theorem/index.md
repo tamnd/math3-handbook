@@ -2,7 +2,7 @@
 title: The fundamental theorem of projective geometry
 ---
 
-Square each coordinate. Over the field $\mathbb{F}_4$ with four elements this sends the point $[x : y : z]$ of the plane $\mathbf{P}^2(\mathbb{F}_4)$ to $[x^2 : y^2 : z^2]$. The map is a bijection of the $21$ points, and it maps lines onto lines. @fig:fprj-squares shows the seven points that it fixes. Four of them form a frame, so no matrix gives this map.
+Square each coordinate. Over the field $\mathbb{F}_4$ with four elements this sends the point $[x : y : z]$ of the plane $\mathbf{P}^2(\mathbb{F}_4)$ to $[x^2 : y^2 : z^2]$. The map is a bijection of the $21$ points, and it maps lines onto lines. @fig:fprj-squares shows the seven points that it fixes. Four of them form a frame, and a matrix that fixes each point of a frame over a field gives the identity. So no matrix gives this map.
 
 ::: figure fig:fprj-squares {fig=g25-fprj-squares width=0.85}
 The $21$ points of $\mathbf{P}^2(\mathbb{F}_4)$. The $16$ points $[x : y : 1]$ are in a square, with $x$ and $y$ in the order $0, 1, \omega, \omega^2$. The five points $[1 : m : 0]$ and $[0 : 1 : 0]$ of the line $z = 0$ are in the column at the right. The squaring map fixes the seven coloured points, and it exchanges the two ends of each arc.
