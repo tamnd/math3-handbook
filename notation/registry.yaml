@@ -2836,6 +2836,10 @@ symbols:
         meaning: the ring of the p-adic integers, the closed unit ball of Q_p
       - scope: A10/03-resolutions
         meaning: 'the subsheaf of the constant sheaf with stalk 0 outside the open set U, as Z_U'
+  - latex: '. \succeq .'
+    meaning: 'the Peskun order: P dominates Q off the diagonal, as P \succeq Q'
+    concept: peskun-order
+    volume: C13
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -3226,6 +3230,9 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the slice $\{f > u\}$ of the slice sampler, as $S(u)$'
+        concept: slice-sampler
       - scope: D13/01-chains-and-antichains
         meaning: 'the split graph of a poset P, with the vertices x^- and x^+ and the edges x^- y^+ for x < y, as S(P)'
       - scope: N12/12-scattering
@@ -3567,6 +3574,9 @@ symbols:
     concept: independent-set
     volume: D1
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the acceptance probability of a Metropolis-Hastings kernel, as $\alpha(x, y)$'
+        concept: acceptance-probability
       - scope: D12
         meaning: the inverse Ackermann function, the least k with A_k(1) >= n
       - scope: T4/04-mordell
@@ -12792,6 +12802,10 @@ symbols:
     meaning: the variance sigma^2(x) of the stochastic gradient at x
     concept: stochastic-gradient
     volume: C4
+    local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the asymptotic variance of $f$ for the chain $P$, as $\sigma^2(f, P)$'
+        concept: peskun-order
   - latex: '\bar a'
     meaning: the mean of the numbers a_1, ..., a_n of the mean example
     volume: C4

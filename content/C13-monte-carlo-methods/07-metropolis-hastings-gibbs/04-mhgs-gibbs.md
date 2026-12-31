@@ -13,7 +13,7 @@ $$ \pi_i(z \mid u) = \frac{\pi(u, z)}{\pi_{-i}(u)} \quad \text{for } u \notin N_
 It is measurable in $(u, z)$, and $\int \pi_i(z \mid u) \, \lambda_i(dz) = 1$ for every $u$. Since $\pi(\{x : x_{-i} \in N_i\}) = \int_{N_i} \pi_{-i} \, d\lambda_{-i} = 0$, the choice of $\nu_i$ does not matter.
 
 ::: definition def:mhgs-gibbs-sampler (Gibbs kernel) {lean="none: Mathlib has no Gibbs sampler"}
-The **Gibbs kernel** $K_i$ of $\pi$ for the coordinate $i$ keeps $x_{-i}$ and draws the coordinate $i$ from its conditional law:
+The *Gibbs kernel* $K_i$ of $\pi$ for the coordinate $i$ keeps $x_{-i}$ and draws the coordinate $i$ from its conditional law:
 $$ K_i(x, B) = \int \mathbf{1}_B(x_{-i}, z) \, \pi_i(z \mid x_{-i}) \, \lambda_i(dz) , \qquad B \in \mathcal{E} . $$ {#eq:mhgs-gibbs-kernel}
 A **Gibbs sampler** is a Markov chain whose steps are built from the kernels $K_1, \ldots, K_d$.
 :::

@@ -2,7 +2,7 @@
 title: Two blocks and data augmentation
 ---
 
-Often the target $\pi_X$ of interest is hard to sample, but it is the marginal of a joint law that has simple conditional laws. In a model with missing data, $x$ is the parameter and $y$ is the missing part. The Gibbs sampler on the pair then gives a chain for $x$ alone, and this chain has a structure that a general Metropolis-Hastings chain does not have.
+Often the target $\pi_X$ of interest is hard to sample, but it is the marginal of a joint law that has simple conditional laws. In a model with missing data, $x$ is the parameter and $y$ is the missing part. The Gibbs sampler on the pair then gives a chain for $x$, and this chain has a structure that a general Metropolis-Hastings chain does not have.
 
 ## The marginal chain
 
