@@ -1,7 +1,7 @@
 ---
 title: "Không có điểm kết thúc"
 source: content/D6-algebraic-combinatorics/02-ring-of-symmetric-functions/03-symf-ring.md
-source_hash: "f6f80154"
+source_hash: "aa1fc33a"
 translator: agent
 reviewed_by: ""
 ---

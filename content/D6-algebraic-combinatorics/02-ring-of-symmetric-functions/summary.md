@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The symmetric polynomials in $n$ variables form a ring $\Lambda_n$ with the $\mathbb{Z}$-basis $m_\lambda$, $\ell(\lambda) \le n$ (@prop:symf-monomial-basis). The ring $\Lambda$ of symmetric functions holds all $n$ at once. The map $\pi_n \colon \Lambda \to \Lambda_n$ is injective in each degree $d \le n$ (@prop:symf-truncation).
+- The symmetric polynomials in $n$ variables form a ring $\Lambda_n$ with the $\mathbb{Z}$-basis $m_\lambda$, $\ell(\lambda) \le n$ (@prop:symf-monomial-basis). The ring $\Lambda$ of symmetric functions works for all $n$ at once. The map $\pi_n \colon \Lambda \to \Lambda_n$ is injective in each degree $d \le n$ (@prop:symf-truncation).
 - The matrices with entries $0$ and $1$ give $e_\lambda = \sum_\mu M_{\lambda\mu} m_\mu$, triangular for the dominance order (@prop:symf-zero-one). So $\Lambda = \mathbb{Z}[e_1, e_2, \dots]$, with free generators (@thm:symf-fundamental).
 - The identity $\sum_i (-1)^i e_i h_{n-i} = 0$ has a proof by a sign-reversing involution. The involution $\omega$ exchanges $e_n$ and $h_n$ (@thm:symf-omega), and $\Lambda = \mathbb{Z}[h_1, h_2, \dots]$ (@cor:symf-complete-generators).
 - Newton's identities link $p_k$ to $e_k$ and $h_k$ over $\mathbb{Z}$ (@thm:symf-newton). Over $\mathbb{Q}$ the $p_k$ are free generators, and $h_n = \sum_{\lambda \vdash n} p_\lambda / z_\lambda$ is the cycle index of $S_n$ (@prop:symf-power-expansions). For a prime $q$, $f^q - f(x_1^q, x_2^q, \dots) \in q\Lambda$ (@prop:symf-prime).

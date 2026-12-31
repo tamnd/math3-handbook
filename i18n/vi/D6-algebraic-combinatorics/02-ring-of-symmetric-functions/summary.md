@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/D6-algebraic-combinatorics/02-ring-of-symmetric-functions/summary.md
-source_hash: "6f776f4f"
+source_hash: "013e0e94"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Lũy thừa của ba nghiệm"
 source: content/D6-algebraic-combinatorics/02-ring-of-symmetric-functions/01-symf-opening.md
-source_hash: "254268d8"
+source_hash: "991a2a22"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ (a + b + c)^q - p_q = q \cdot g(a, b, c) $$
 
 với một đa thức đối xứng $g$ có hệ số nguyên. Giá trị $g(a, b, c)$ là một số nguyên theo sự kiện thứ nhất, và $a + b + c = 0$. Vậy $q$ chia hết $p_q$.
 
-Lập luận này đúng với mỗi đa thức bậc ba, và với mỗi đa thức có bậc bất kỳ. Vậy ta muốn chứng minh các đẳng thức như vậy một lần, cho mọi số biến. Chương này xây dựng một vành chứa chúng: các phần tử của vành là các “đa thức” đối xứng theo vô hạn biến $x_1, x_2, x_3, \dots$. Một đẳng thức trong vành này đúng trong $n$ biến với mọi $n$, khi ta đặt $x_i = 0$ với $i > n$.
+Lập luận này đúng với mỗi đa thức monic có hệ số nguyên, bậc bất kỳ. Nếu $s$ là tổng các nghiệm của nó và $p_q$ là tổng các lũy thừa bậc $q$ của các nghiệm ấy, thì $q$ chia hết $s^q - p_q$. Vậy ta muốn chứng minh các đẳng thức như vậy một lần, cho mọi số biến. Chương này xây dựng một vành chứa chúng: các phần tử của vành là các “đa thức” đối xứng theo vô hạn biến $x_1, x_2, x_3, \dots$. Một đẳng thức trong vành này đúng trong $n$ biến với mọi $n$, khi ta đặt $x_i = 0$ với $i > n$.
 
 ::: check chk:symf-opening
 1. Tính $p_{12}$ và $p_{14}$ từ bảng. Số $12$ có chia hết $p_{12}$ không?
