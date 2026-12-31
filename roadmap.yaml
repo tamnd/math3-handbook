@@ -598,7 +598,7 @@ volumes:
     budget: 450
     prerequisites: [A9, A10, G7, F14]
     msc: ["20G", "14L"]
-    status: planned
+    status: writing
   - code: A12
     title: Geometric Representation Theory
     slug: geometric-representation-theory
