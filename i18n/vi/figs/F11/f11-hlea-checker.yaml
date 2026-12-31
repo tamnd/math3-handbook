@@ -1,0 +1,10 @@
+# The labels of figs/F11/f11-hlea-checker.py in Vietnamese.
+'text': 'văn bản'
+'term': 'hạng thức'
+'\texttt{Check}': '\texttt{Check}'
+'\texttt{Infer}': '\texttt{Infer}'
+'values': 'các giá trị'
+'\texttt{Same}': '\texttt{Same}'
+'yes / error': 'có / lỗi'
+alt:
+  f11-hlea-checker: "Các hộp được nối bằng các mũi tên. Một văn bản đi tới một hạng thức. Hạng thức đi tới Check và tới Infer, hai hộp này có mũi tên tới nhau. Infer có một mũi tên tới các giá trị. Check và các giá trị có mũi tên tới Same, và Same có một mũi tên tới câu trả lời, có hoặc lỗi."

@@ -8963,3 +8963,124 @@
     vi: [các hàm đỗ xe]
   home: D13/13-zaslavsky-theorem/08-zsl-shi
   prerequisites: []
+
+# D15 Randomized Algorithms, Chapter 7
+- id: approximate-near-neighbour
+  term:
+    en: approximate near neighbour problem
+    vi: bài toán láng giềng gần xấp xỉ
+  forms:
+    en: [approximate near neighbour, approximate near neighbor, approximate near neighbour search]
+    vi: [láng giềng gần xấp xỉ]
+  home: D15/07-dimension-reduction-nns/05-dimr-lsh
+  prerequisites: [metric-space]
+- id: locality-sensitive-hashing
+  term:
+    en: locality-sensitive hashing
+    vi: băm nhạy địa phương
+  forms:
+    en: [locality-sensitive family, locality-sensitive families, LSH]
+    vi: [họ băm nhạy địa phương]
+  home: D15/07-dimension-reduction-nns/05-dimr-lsh
+  prerequisites: [hash-function, approximate-near-neighbour, metric-space]
+- id: bit-sampling-lsh
+  term:
+    en: bit sampling
+    vi: lấy mẫu bit
+  home: D15/07-dimension-reduction-nns/06-dimr-bit-sampling
+  prerequisites: [locality-sensitive-hashing, hamming-distance]
+- id: jaccard-similarity
+  term:
+    en: Jaccard similarity
+    vi: độ tương đồng Jaccard
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [intersection, union, finite-set]
+- id: minhash
+  term:
+    en: MinHash
+    vi: MinHash
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [jaccard-similarity, permutation, locality-sensitive-hashing]
+- id: simhash
+  term:
+    en: SimHash
+    vi: SimHash
+  home: D15/07-dimension-reduction-nns/07-dimr-minhash
+  prerequisites: [angle, standard-normal-distribution, locality-sensitive-hashing]
+
+# D6 Algebraic Combinatorics, Chapter 1
+- id: young-lattice
+  term:
+    en: "Young's lattice"
+    vi: dàn Young
+  home: D6/01-partitions-tableaux/02-ptab-lattice
+  prerequisites: [integer-partition, young-diagram, lattice-order]
+- id: skew-diagram
+  term:
+    en: skew diagram
+    vi: biểu đồ lệch
+  forms:
+    en: [skew diagrams, skew shape, skew shapes]
+    vi: [các biểu đồ lệch, hình dạng lệch, các hình dạng lệch]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [young-diagram, young-lattice]
+- id: horizontal-strip
+  term:
+    en: horizontal strip
+    vi: dải ngang
+  forms:
+    en: [horizontal strips]
+    vi: [các dải ngang]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram]
+- id: vertical-strip
+  term:
+    en: vertical strip
+    vi: dải dọc
+  forms:
+    en: [vertical strips]
+    vi: [các dải dọc]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram]
+- id: skew-tableau
+  term:
+    en: skew tableau
+    vi: bảng Young lệch
+  forms:
+    en: [skew tableaux]
+    vi: [các bảng Young lệch]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-diagram, semistandard-tableau]
+- id: bender-knuth-involution
+  term:
+    en: Bender-Knuth involution
+    vi: phép đối hợp Bender-Knuth
+  forms:
+    en: [Bender-Knuth involutions]
+    vi: [các phép đối hợp Bender-Knuth]
+  home: D6/01-partitions-tableaux/03-ptab-skew
+  prerequisites: [skew-tableau, involution]
+- id: reverse-plane-partition
+  term:
+    en: reverse plane partition
+    vi: phân hoạch phẳng ngược
+  forms:
+    en: [reverse plane partitions]
+    vi: [các phân hoạch phẳng ngược]
+  home: D6/01-partitions-tableaux/05-ptab-hillman-grassl
+  prerequisites: [young-diagram, plane-partition]
+- id: hillman-grassl-correspondence
+  term:
+    en: Hillman-Grassl correspondence
+    vi: tương ứng Hillman-Grassl
+  home: D6/01-partitions-tableaux/05-ptab-hillman-grassl
+  prerequisites: [reverse-plane-partition, hook-length]
+- id: excited-diagram
+  term:
+    en: excited diagram
+    vi: biểu đồ kích thích
+  forms:
+    en: [excited diagrams]
+    vi: [các biểu đồ kích thích]
+  home: D6/01-partitions-tableaux/07-ptab-skew-counting
+  prerequisites: [skew-diagram]

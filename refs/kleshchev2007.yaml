@@ -1,0 +1,8 @@
+key: kleshchev2007
+type: notes
+authors: [Alexander Kleshchev]
+title: Lectures on Infinite Dimensional Lie Algebras
+year: 2007
+url: https://darkwing.uoregon.edu/~klesh/teaching/IDLALN3.pdf
+open: true
+note: Lecture notes of 159 pages; the year is the date of the PDF file. Theorem 7.2.1 realizes the untwisted affine algebra as the loop algebra with the central element and the derivation, Corollary 7.2.2 gives the multiplicity of the imaginary roots, and Proposition 8.2.1 identifies the fixed points of a twisted graph automorphism with the twisted affine algebras, with the proof for the type A of even rank left out.
