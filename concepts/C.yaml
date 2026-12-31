@@ -9607,3 +9607,133 @@
   home: C21/03-nash-fixed-points/08-nfix-complexity
   prerequisites: [fixed-point]
   mathlib: none
+- id: extensive-game
+  term:
+    en: extensive game
+    vi: trò chơi dạng mở rộng
+  forms:
+    en: [extensive games, game tree, game trees, extensive-form game]
+    vi: [các trò chơi dạng mở rộng, cây trò chơi]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [rooted-tree, strategic-game]
+  mathlib: none
+- id: terminal-history
+  term:
+    en: terminal history
+    vi: lịch sử kết thúc
+  forms:
+    en: [terminal histories]
+    vi: [các lịch sử kết thúc]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: perfect-information-game
+  term:
+    en: game with perfect information
+    vi: trò chơi thông tin hoàn hảo
+  forms:
+    en: [games with perfect information]
+    vi: [các trò chơi thông tin hoàn hảo]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: subgame
+  term:
+    en: subgame
+    vi: trò chơi con
+  forms:
+    en: [subgames]
+    vi: [các trò chơi con]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: subgame-perfect-equilibrium
+  term:
+    en: subgame perfect equilibrium
+    vi: cân bằng hoàn hảo trò chơi con
+  forms:
+    en: [subgame perfect equilibria]
+    vi: [các cân bằng hoàn hảo trò chơi con]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame, nash-equilibrium]
+  mathlib: none
+- id: backward-induction
+  term:
+    en: backward induction
+    vi: quy nạp lùi
+  forms:
+    en: [method of backward induction]
+    vi: [phương pháp quy nạp lùi]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: one-shot-deviation-principle
+  term:
+    en: one-shot deviation principle
+    vi: nguyên lý lệch một bước
+  forms:
+    en: [principle of one-shot deviations]
+    vi: [nguyên lý về các độ lệch một bước]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: centipede-game
+  term:
+    en: centipede game
+    vi: trò chơi con rết
+  forms:
+    en: [centipede games]
+    vi: [các trò chơi con rết]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [backward-induction]
+  mathlib: none
+- id: ultimatum-game
+  term:
+    en: ultimatum game
+    vi: trò chơi tối hậu thư
+  forms:
+    en: [ultimatum games]
+    vi: [các trò chơi tối hậu thư]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: information-set-game
+  term:
+    en: information set of a game
+    vi: tập thông tin của trò chơi
+  forms:
+    en: [information sets of a game]
+    vi: [các tập thông tin của trò chơi]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [extensive-game, partition]
+  mathlib: none
+- id: perfect-recall
+  term:
+    en: perfect recall
+    vi: nhớ hoàn hảo
+  forms:
+    en: [player with perfect recall]
+    vi: [người chơi nhớ hoàn hảo]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [information-set-game]
+  mathlib: none
+- id: behavior-strategy
+  term:
+    en: behavior strategy
+    vi: chiến lược hành vi
+  forms:
+    en: [behavior strategies]
+    vi: [các chiến lược hành vi]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [information-set-game, mixed-extension]
+  mathlib: none
+- id: kuhn-behavior-theorem
+  term:
+    en: 'Kuhn''s theorem'
+    vi: định lý Kuhn
+  forms:
+    en: [theorem of Kuhn]
+    vi: [định lý của Kuhn]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [behavior-strategy, perfect-recall]
+  mathlib: none
