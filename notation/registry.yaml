@@ -1999,6 +1999,9 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the acceptance probability $\alpha(x, y)$ of a Metropolis-Hastings kernel'
+        concept: acceptance-probability
       - scope: C13/06-general-state-chains
         meaning: 'the atom $C \times \{1\}$ of the split chain'
         concept: atom-of-chain
@@ -9398,6 +9401,9 @@ symbols:
     concept: bayes-risk
     volume: P2
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the rejection probability of a Metropolis-Hastings kernel at $x$, as $r(x)$'
+        concept: metropolis-hastings-chain
       - scope: D13/08-matroid-axioms
         meaning: 'the rank of a set A in a matroid, the size of a largest independent subset of A, as r(A); r(M) = r(E) is the rank of M'
         concept: matroid-rank-function
@@ -12664,6 +12670,9 @@ symbols:
     concept: lagrange-dual-function
     volume: C4
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the density of the proposal kernel $Q(x, \cdot)$, as $q(x, y)$'
+        concept: proposal-kernel
       - scope: A20/04-real-imaginary-roots
         meaning: 'the form x^2 - 3xy + y^2 of the matrix (2, -3; -3, 2), as q(x, y)'
       - meaning: the rate of a jump from x to y, and the rate out of x
@@ -15389,6 +15398,9 @@ symbols:
     concept: kepler-equation
     volume: C8
     local:
+      - scope: C13/07-metropolis-hastings-gibbs
+        meaning: 'the scaled step: random walk Metropolis in dimension $d$ uses the step $\ell/\sqrt{d}$'
+        concept: random-walk-metropolis
       - scope: C8/03-variational-principles
         meaning: the length of a closed curve or a rope, or half the distance of two rings
       - scope: C8/07-hamiltonian-mechanics
@@ -24720,6 +24732,11 @@ symbols:
   - latex: '\check{X}_n'
     meaning: 'the split chain $(X_n, Y_n)$, the state with its coin'
     concept: split-chain
+    volume: C13
+  # C13 Monte Carlo Methods, Chapter 7
+  - latex: 'K_i'
+    meaning: 'the Gibbs kernel that redraws the coordinate $i$ from its conditional law'
+    concept: gibbs-sampler
     volume: C13
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
