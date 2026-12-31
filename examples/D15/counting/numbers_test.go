@@ -303,7 +303,7 @@ func countIndependent(g *Graph) int {
 
 // TestNumbersExercises checks the values that the exercises, their solutions and the checks use.
 func TestNumbersExercises(t *testing.T) {
-	// exr:cntg-p4-ratio and exr:cntg-variance-exact.
+	// exr:cntg-p4-ratio.
 	rho := MatchingRatios(Path(4))
 	v := RelVar(rho, 10)
 	b := new(big.Rat).SetFrac64(1331-1000, 1000)

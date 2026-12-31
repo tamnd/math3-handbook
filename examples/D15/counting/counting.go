@@ -272,6 +272,7 @@ func MatchingRatios(g *Graph) []*big.Rat {
 	return r
 }
 
+// region product
 // ProductMatchings runs the product estimator for the number of matchings of g once, with s exact samples for
 // each ratio. It returns the estimate 1/Y and the product Y of the sample means.
 func ProductMatchings(g *Graph, s int, rng *rand.Rand) (float64, float64) {
@@ -292,6 +293,8 @@ func ProductMatchings(g *Graph, s int, rng *rand.Rand) (float64, float64) {
 	}
 	return 1 / y, y
 }
+
+// endregion
 
 // RelVar returns the exact value of Var Y/(E Y)^2 for the product estimator with exact samplers and s samples
 // for each ratio: the product of 1 + (1 - rho_i)/(s rho_i), minus 1.
