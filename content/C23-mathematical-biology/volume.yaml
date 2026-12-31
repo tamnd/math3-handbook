@@ -7,3 +7,4 @@ prerequisites: [N9, N10, P4]
 lean_lib: C23
 chapters:
   - 01-single-population
+  - 02-competing-species

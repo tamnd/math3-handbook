@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-lvco-lyapunov.py in Vietnamese.
+alt:
+  c23-lvco-lyapunov: "Trục x theo chiều ngang và trục y theo chiều dọc, cả hai từ 0 tới 2.4. Bốn đường cong đóng quanh điểm E = (2/3, 2/3), đường này nằm trong đường kia, các đường phía ngoài bị đẩy ra xa các trục. Một đường cong nghiệm bắt đầu tại (0.1, 0.9) trên đường cong ngoài cùng và chạy vào trong, cắt qua các đường cong khác, tới E."
