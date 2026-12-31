@@ -16,7 +16,7 @@ The hypotheses of this section and the next are:
 2. (H2) $\mathbb{P}_x(\tau_C < \infty) = 1$ for every $x \in E$;
 3. (H3) $M = \sup_{x \in C} \mathbb{E}_x \tau_C^+ < \infty$, where $\tau_C^+ = \inf\{n \ge 1 : X_n \in C\}$ is the return time.
 
-The function $x \mapsto \mathbb{E}_x \tau_C$ is measurable, since it is $\mathbb{E}_x[F]$ for the measurable function $F = \tau_C$ with values in $[0, \infty]$ (@def:mkv-canonical). The Markov property at the time $1$ gives
+The function $x \mapsto \mathbb{E}_x \tau_C$ is measurable: $x \mapsto \mathbb{E}_x[F]$ is measurable for every bounded measurable $F$ (the remark after @thm:mkv-ionescu-tulcea), and monotone convergence over $F = \min(\tau_C, k)$ gives it for $F = \tau_C$. In the same way, by monotone convergence, the strong Markov property @thm:mkv-strong-markov holds for every measurable $F$ with values in $[0, \infty]$. The Markov property at the time $1$ gives
 $$ \mathbb{E}_x \tau_C^+ = 1 + \int P(x, dz) \, \mathbb{E}_z \tau_C \quad \text{for all } x \in E . $$ {#eq:gssc-return-one-step}
 
 ::: theorem thm:gssc-invariant-from-cycles (The invariant law from the cycles) {lean="none: the split chain and the cycles are not in Mathlib"}
@@ -61,7 +61,7 @@ For a countable chain and $C = \{x\}$, the proof is the proof of @thm:cmc-invari
 
 For the AR(1) chain with $\rho = 0.9$ and $C = [-1, 1]$, (H1) holds with $\varepsilon = 0.03895$ (@prop:gssc-ar1-small). We check (H2) and (H3) in @sec:gssc-ergodic. Since $\pi = \mathcal{N}(0, 1)$ and $\pi(C) = 0.682689$, the mean cycle length is $1/(\varepsilon \pi(C)) = 37.610$. The program draws $10^5$ cycles with the seed $(2026, 66)$. Their mean length is $37.463$ with the standard error $0.124$, and the longest has $471$ steps. For a function $f$, let $Z_k$ be the sum of $f(X_n)$ over the cycle $\mathsf{C}_k$. The cycle formula suggests the ratio estimate
 $$ \hat{\theta} = \frac{\sum_k Z_k}{\sum_k L_k} , \qquad \widehat{\operatorname{se}} = \frac{1}{\sum_k L_k} \Bigl( \sum_k (Z_k - \hat{\theta} L_k)^2 \Bigr)^{1/2} , $$
-whose standard error comes from the i.i.d. pairs $(L_k, Z_k)$ by the delta method. For $f(x) = x^2$ it gives $0.9971$ with the standard error $0.0022$, against $\pi(f) = 1$. For $f = \mathbf{1}_C$, with the seed $(2026, 67)$, it gives $0.6831 \pm 0.0006$, against $0.6827$. @fig:gssc-cycles shows the pairs $(L_k, Z_k)$ for $f(x) = x^2$.
+whose standard error comes from the central limit theorem for the i.i.d. pairs $(L_k, Z_k)$. For $f(x) = x^2$ it gives $0.9971$ with the standard error $0.0022$, against $\pi(f) = 1$. For $f = \mathbf{1}_C$, with the seed $(2026, 67)$, it gives $0.6831 \pm 0.0006$, against $0.6827$. @fig:gssc-cycles shows the pairs $(L_k, Z_k)$ for $f(x) = x^2$.
 
 ::: figure fig:gssc-cycles {fig=c13-gssc-cycles width=0.85}
 The lengths $L_k$ and the sums $Z_k = \sum X_n^2$ over 400 cycles of the split AR(1) chain with $C = [-1, 1]$. The pairs are i.i.d. The line through $0$ has the slope $\pi(f) = 1$: by @eq:gssc-cycle-formula, $\mathbb{E} Z_k = \pi(f) \, \mathbb{E} L_k$.

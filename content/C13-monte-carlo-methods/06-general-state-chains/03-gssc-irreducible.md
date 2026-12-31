@@ -58,7 +58,7 @@ This is [@robertsrosenthal2004, Theorem 19], where it is credited to Jain and Ja
 
 The splitting of the next section needs a one-step condition. When only $P^m$ has a minorization, we apply the splitting to the *$m$-skeleton*, the chain $X_0, X_m, X_{2m}, \ldots$ with the kernel $P^m$. A law $\pi$ invariant for $P$ is invariant for $P^m$. A limit of averages along the skeleton gives a limit along the chain when we combine the $m$ skeletons that start at $X_0, \ldots, X_{m-1}$. In this chapter we state the theorems for $m = 1$.
 
-Small sets do not exist for every chain. The rotation of the circle by an irrational angle is a deterministic chain, so each of its small sets has one point (@exr:gssc-rotation).
+Small sets of positive measure need not exist. The rotation of the circle by an irrational angle is a deterministic chain, so each of its nonempty small sets has one point, and no small set has positive length (@exr:gssc-rotation).
 
 ::: check chk:gssc-irreducible
 

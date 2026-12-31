@@ -170,7 +170,7 @@ So $I'$ is $(2, \varepsilon, \nu)$-small with $\varepsilon = \frac13 \eta^2 |J| 
 :::
 
 ::: solution exr:gssc-lean-reversible
-With $A = E$, $\pi P(B) = \int_E P(x, B) \, \pi(dx) = \int_B P(x, E) \, \pi(dx) = \pi(B)$. This is @prop:gssc-reversible-invariant. In Mathlib, `Kernel.IsReversible κ π` is this equality of lower integrals for all measurable $A$ and $B$, and `Kernel.Invariant κ π` says `π.bind κ = π`. The theorem `IsReversible.invariant` proves the step. The writer checked its name and its hypotheses in the Mathlib source at the commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842, but did not compile the code.
+With $A = E$, $\pi P(B) = \int_E P(x, B) \, \pi(dx) = \int_B P(x, E) \, \pi(dx) = \pi(B)$. This is @prop:gssc-reversible-invariant. In Mathlib, `Kernel.IsReversible κ π` is this equality of lower integrals for all measurable $A$ and $B$, and `Kernel.Invariant κ π` says `π.bind κ = π`. The theorem `IsReversible.invariant` proves the step.
 
 ```lean
 import Mathlib
