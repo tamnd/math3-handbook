@@ -4661,6 +4661,9 @@ symbols:
         meaning: 'the copies R_{12}, R_{13} and R_{23} of an R-matrix in the third tensor power of A, its flip R_{21}, and the family R_b for the algebra of Sweedler'
       - scope: C13/04-importance-sampling
         meaning: 'the record of one run of a rare-event estimator, with the mean $p_n$, as R_n'
+      - scope: C24/02-controllability
+        meaning: 'the reachable set at the time T from the state x^0, as R_T(x^0)'
+        concept: reachable-set
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -7432,6 +7435,9 @@ symbols:
         concept: dikin-ellipsoid
       - scope: A17
         meaning: the numerical range of a complex matrix A, the set of <x, Ax> over the unit vectors x, as W(A)
+      - scope: C24/02-controllability
+        meaning: 'the controllability Gramian of a time-varying system on [t_0, t_1], as W(t_0, t_1)'
+        concept: controllability-gramian
   # D3 Graph Theory, Chapter 2
   - latex: '\operatorname{def}(.)'
     meaning: the deficiency of a graph G, the largest value of odd(G - S) - |S| over all sets S of vertices
@@ -8606,6 +8612,9 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'the Wiener-Hopf operator on the half-line with the symbol \sigma, as W_\sigma'
         concept: wiener-hopf-operator
+      - scope: C24/02-controllability
+        meaning: 'the controllability Gramian of a pair (A, B) on [0, T], as W_T'
+        concept: controllability-gramian
   - latex: 'b'
     meaning: the block size of a blocked algorithm
     concept: blocked-algorithm
@@ -11089,6 +11098,9 @@ symbols:
         meaning: the space of the class functions on a finite group G, as C(G)
       - scope: G17/10-mapping-class-groups
         meaning: 'the curve graph of the closed surface S_g, as \mathcal{C}(S_g)'
+      - scope: C24/02-controllability
+        meaning: 'the controllability matrix [B, AB, ..., A^{n-1} B] of a pair (A, B), as \mathcal{C}(A, B)'
+        concept: kalman-rank-condition
   - latex: '1_{.}'
     meaning: the identity morphism of an object X, as 1_X
     concept: identity-morphism
@@ -23324,6 +23336,10 @@ symbols:
     meaning: 'the normal sheaf of a closed subscheme Z of X, as \mathcal{N}_{Z/X}'
     concept: normal-sheaf
     volume: G14
+    local:
+      - scope: C24/02-controllability
+        meaning: 'the set of the states that a control with values in [-1, 1]^m steers to 0 in the time T, as \mathcal{N}_T'
+        concept: null-controllability
   - latex: 'X_m'
     meaning: 'the closed subscheme of X given by the power I^m of an ideal of the base, a thickening of a fibre'
     concept: formal-functions-theorem
@@ -25511,3 +25527,12 @@ symbols:
     meaning: 'the set of the events that occur at an assignment $\sigma$, as $\operatorname{occ}(\sigma)$'
     concept: partial-rejection-sampling
     volume: D15
+  # C24 Control Theory, Chapter 2
+  - latex: 'W_\infty'
+    meaning: 'the infinite controllability Gramian of a pair (A, B) with a Hurwitz matrix A'
+    concept: controllability-gramian
+    volume: C24
+  - latex: 'A_c'
+    meaning: 'the companion matrix of the controller form of a single-input pair, with ones above the diagonal'
+    concept: controller-canonical-form
+    volume: C24

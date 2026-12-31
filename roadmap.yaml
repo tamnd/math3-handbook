@@ -1371,7 +1371,7 @@ volumes:
     budget: 450
     prerequisites: [G5, A10]
     msc: ["55P", "55Q", "55S", "55T", "55U"]
-    status: planned
+    status: writing
   - code: G11
     title: Characteristic Classes
     slug: characteristic-classes

@@ -9738,3 +9738,84 @@
   home: C24/01-feedback/06-fbck-routh
   prerequisites: [hurwitz-polynomial, determinant]
   mathlib: none
+# C24 Control Theory, Chapter 2 Controllability and the Kalman rank condition
+- id: reachable-set
+  term:
+    en: reachable set
+    vi: tập tới được
+  forms:
+    en: [reachable sets]
+    vi: [các tập tới được]
+  home: C24/02-controllability/02-ctrb-gramian
+  prerequisites: [control-system, admissible-control]
+  mathlib: none
+- id: controllability
+  term:
+    en: controllability
+    vi: tính điều khiển được
+  forms:
+    en: [controllable]
+    vi: [điều khiển được]
+  home: C24/02-controllability/02-ctrb-gramian
+  prerequisites: [reachable-set, admissible-control]
+  mathlib: none
+- id: controllability-gramian
+  term:
+    en: controllability Gramian
+    vi: ma trận Gram của tính điều khiển được
+  forms:
+    en: [controllability Gramians, Gramian]
+    vi: [các ma trận Gram của tính điều khiển được]
+  home: C24/02-controllability/02-ctrb-gramian
+  prerequisites: [matrix-exponential, positive-semidefinite, controllability]
+  mathlib: none
+- id: kalman-rank-condition
+  term:
+    en: Kalman rank condition
+    vi: điều kiện hạng Kalman
+  forms:
+    en: [rank condition of Kalman]
+    vi: []
+  home: C24/02-controllability/03-ctrb-kalman
+  prerequisites: [controllability, rank-of-matrix, controllability-gramian]
+  mathlib: none
+- id: kalman-decomposition
+  term:
+    en: Kalman decomposition
+    vi: phân tích Kalman
+  forms:
+    en: [Kalman decompositions]
+    vi: [các phân tích Kalman]
+  home: C24/02-controllability/04-ctrb-decomposition
+  prerequisites: [kalman-rank-condition, invariant-subspace, similar-matrices]
+  mathlib: none
+- id: hautus-test
+  term:
+    en: Hautus test
+    vi: tiêu chuẩn Hautus
+  forms:
+    en: [Hautus tests]
+    vi: []
+  home: C24/02-controllability/04-ctrb-decomposition
+  prerequisites: [kalman-rank-condition, eigenvalue, kalman-decomposition]
+  mathlib: none
+- id: controller-canonical-form
+  term:
+    en: controller canonical form
+    vi: dạng chính tắc điều khiển được
+  forms:
+    en: [controller form, controller canonical forms]
+    vi: [dạng điều khiển được]
+  home: C24/02-controllability/05-ctrb-single-input
+  prerequisites: [kalman-rank-condition, companion-matrix, cyclic-subspace]
+  mathlib: none
+- id: null-controllability
+  term:
+    en: null controllability
+    vi: tính điều khiển được về không
+  forms:
+    en: [null controllable]
+    vi: [điều khiển được về không]
+  home: C24/02-controllability/07-ctrb-bounded
+  prerequisites: [controllability, convex-set]
+  mathlib: none
