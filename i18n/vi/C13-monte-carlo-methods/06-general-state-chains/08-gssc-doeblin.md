@@ -1,7 +1,7 @@
 ---
 title: "Định lý Doeblin"
 source: content/C13-monte-carlo-methods/06-general-state-chains/08-gssc-doeblin.md
-source_hash: "3428efa3"
+source_hash: "2334254a"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ và @eq:gssc-doeblin đúng với $m = 1$ và $\nu = g/\varepsilon$. Mật độ
 Tốc độ thật $0.05465$ tốt hơn tốc độ $1/12 = 0.0833$ của cận. Cận cho hai điểm xuất phát là chặt tại $n = 1$: các mật độ của $P(0, \cdot)$ và $P(1, \cdot)$ là $1$ và $(1 + y)/(3/2)$, nên $d_{TV}(P(0, \cdot), P(1, \cdot)) = \int_0^{1/2} \frac{1/2 - y}{3/2} \, dy = 1/12 = 1 - \varepsilon$. @fig:gssc-doeblin cho thấy một cặp được ghép và hai tốc độ.
 
 ::: figure fig:gssc-doeblin {fig=c13-gssc-doeblin width=0.95}
-(a) Hai bản sao của xích trên $[0, 1]$ xuất phát từ $0$ và từ $1$, được vẽ với điều kiện ba đồng xu đầu tiên ra mặt sấp, một biến cố có xác suất $12^{-3}$. Cho đến thời điểm $3$, mỗi bản sao di chuyển theo hạch phần dư của riêng nó; đồng xu thứ tư ra mặt ngửa, nên tại thời điểm $4$, cả hai bản sao nhận cùng một lần rút từ $\nu$, và sau đó chúng di chuyển cùng nhau. (b) Giá trị chính xác của $d_{TV}(P^n(0, \cdot), \pi)$ và cận $12^{-n}$, trên thang logarit.
+(a) Hai bản sao của xích trên $[0, 1]$ xuất phát từ $0$ và từ $1$, được vẽ với điều kiện ba đồng xu đầu tiên ra mặt sấp, một biến cố có xác suất $12^{-3}$. Cho đến thời điểm $3$, mỗi bản sao di chuyển theo hạch phần dư của riêng nó. Đồng xu thứ tư ra mặt ngửa, nên tại thời điểm $4$, cả hai bản sao nhận cùng một lần rút từ $\nu$, và sau đó chúng di chuyển cùng nhau. (b) Giá trị chính xác của $d_{TV}(P^n(0, \cdot), \pi)$ và cận $12^{-n}$, trên thang logarit.
 :::
 
 ::: check chk:gssc-doeblin

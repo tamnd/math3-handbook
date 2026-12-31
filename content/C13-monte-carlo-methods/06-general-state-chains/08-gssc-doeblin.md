@@ -55,7 +55,7 @@ Here the distance can be computed exactly. For laws with densities $p$ and $q$, 
 The true rate $0.05465$ is better than the rate $1/12 = 0.0833$ of the bound. The bound for two starts is sharp at $n = 1$: the densities of $P(0, \cdot)$ and $P(1, \cdot)$ are $1$ and $(1 + y)/(3/2)$, so $d_{TV}(P(0, \cdot), P(1, \cdot)) = \int_0^{1/2} \frac{1/2 - y}{3/2} \, dy = 1/12 = 1 - \varepsilon$. @fig:gssc-doeblin shows one coupled pair and the two rates.
 
 ::: figure fig:gssc-doeblin {fig=c13-gssc-doeblin width=0.95}
-(a) Two copies of the chain on $[0, 1]$ from $0$ and from $1$, drawn given that the first three coins come up tails, an event of the probability $12^{-3}$. Up to the time $3$ each copy moves by its own residual kernel; the fourth coin comes up heads, so at the time $4$ both copies take one draw from $\nu$, and then they move together. (b) The exact $d_{TV}(P^n(0, \cdot), \pi)$ and the bound $12^{-n}$, on a logarithmic scale.
+(a) Two copies of the chain on $[0, 1]$ from $0$ and from $1$, drawn given that the first three coins come up tails, an event of the probability $12^{-3}$. Up to the time $3$ each copy moves by its own residual kernel. The fourth coin comes up heads, so at the time $4$ both copies take one draw from $\nu$, and then they move together. (b) The exact $d_{TV}(P^n(0, \cdot), \pi)$ and the bound $12^{-n}$, on a logarithmic scale.
 :::
 
 ::: check chk:gssc-doeblin
