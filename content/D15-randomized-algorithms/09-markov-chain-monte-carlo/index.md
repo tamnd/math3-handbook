@@ -5,7 +5,7 @@ title: "Markov chain Monte Carlo: the Metropolis rule and Glauber dynamics"
 How do we draw a proper colouring of a large graph, with the same chance for each one? We cannot list the colourings, since there are too many. Instead we run a Markov chain whose stationary law is the uniform law on the colourings, and we stop it after some steps. Two questions come up. Is the stationary law the right one? And how many steps make the law of the state close to it?
 
 ::: figure fig:mcmc-c5 {fig=d15-mcmc-c5 width=0.9}
-The $30$ proper colourings of $C_5$ with $3$ colours, as the points of two rings. Two points are joined if one step of the local rule of @sec:mcmc-opening moves between them. Each colouring has two such neighbours, so each class of $15$ is a cycle. The marked edge is the step from $ababc$ to $abcbc$ of @ex:mcmc-c5.
+The $30$ proper colourings of $C_5$ with $3$ colours, as the points of two rings: (a) the class of $ababc$, with winding number $1$; (b) the class of $acbac$, with winding number $-1$. Two points are joined if one step of the local rule of @sec:mcmc-opening moves between them. Each colouring has two such neighbours, so each class of $15$ is a cycle. The marked edge is the step from $ababc$ to $abcbc$ of @ex:mcmc-c5.
 :::
 
 This chapter gives two general rules that answer the first question: the Metropolis rule and Glauber dynamics. For the second question it gives three tools. Path coupling proves that a chain is fast, and it needs a coupling only for states that differ a little. A bottleneck proves that a chain is slow. Coupling from the past removes the question, since it gives samples with exactly the stationary law. The examples are colourings, the hardcore model of independent sets and the Ising model of magnets.

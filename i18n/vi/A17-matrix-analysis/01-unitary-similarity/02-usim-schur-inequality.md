@@ -19,7 +19,7 @@ và dấu bằng xảy ra khi và chỉ khi $A$ chuẩn tắc.
 ::: proof
 Cho $T = U^*AU$ là một dạng Schur. Theo @eq:usim-frobenius-invariant, $\lVert A \rVert_F = \lVert T \rVert_F$. Tách tổng các bình phương môđun của các phần tử của $T$ thành phần trên đường chéo và phần phía trên đường chéo:
 $$ \lVert A \rVert_F^2 = \lVert T \rVert_F^2 = \sum_{i=1}^n |\lambda_i|^2 + \sum_{i < j} |t_{ij}|^2 . $$ {#eq:usim-departure}
-Điều này cho bất đẳng thức. Dấu bằng xảy ra đúng khi $t_{ij} = 0$ với mọi $i < j$, tức là khi $T$ là ma trận chéo. Nếu $T$ là ma trận chéo thì $A = UTU^*$ chuẩn tắc theo @thm:spec-complex. Ngược lại, nếu $A$ chuẩn tắc thì $T = U^*AU$ chuẩn tắc, vì $T^*T = U^*A^*AU = U^*AA^*U = TT^*$. Một ma trận tam giác trên chuẩn tắc là ma trận chéo (@lem:spec-triangular-normal).
+Điều này cho bất đẳng thức. Dấu bằng xảy ra khi và chỉ khi $t_{ij} = 0$ với mọi $i < j$, tức là khi $T$ là ma trận chéo. Nếu $T$ là ma trận chéo thì $A = UTU^*$ chuẩn tắc theo @thm:spec-complex. Ngược lại, nếu $A$ chuẩn tắc thì $T = U^*AU$ chuẩn tắc, vì $T^*T = U^*A^*AU = U^*AA^*U = TT^*$. Một ma trận tam giác trên chuẩn tắc là ma trận chéo (@lem:spec-triangular-normal).
 :::
 
 Chứng minh cho nhiều hơn bất đẳng thức. Số

@@ -9,7 +9,7 @@ Metropolis, Rosenbluth, Rosenbluth, Teller and Teller sent their paper from Los 
 ## The versions we read
 
 - For [@levin2017] we read the PDF of the second edition. Theorem 5.9 is the bound of @prop:mcmc-hardcore-fast, Theorem 14.10 is @thm:mcmc-colourings, Theorem 15.1 is @exr:mcmc-ising-high, and Remark 25.1 is the warning about new inputs.
-- For [@proppwilson1996] we read the PostScript file on Propp's home page. We cite its Theorem 5 and the bound on the mean time in Section 5.1.
+- For [@proppwilson1996] we read the PostScript file on Propp's home page. We cite its Theorem 5. Its Section 5.1 bounds the mean time, and @exr:mcmc-cftp-time proves a bound of the same form.
 - For [@luciermolloy2011] we read the version of 1 August 2010 on Molloy's home page, with Theorems 1.1 to 1.3 and the lower bound of Section 7.
 - For [@metropolis1953] we read the journal version.
 - For [@chenchenyinzhang2025] we read the arXiv version 2411.03413v3, and for [@carlsonvigoda2025] the arXiv version 2407.04870v3.

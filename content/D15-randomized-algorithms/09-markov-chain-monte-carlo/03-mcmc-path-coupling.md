@@ -7,7 +7,7 @@ The coupling bound of P4 (@thm:mixt-coupling-bound) asks for a coupling of the c
 Let $H$ be a connected graph with the vertex set $S$, and let $\rho(x, y)$ be the length of a shortest path from $x$ to $y$ in $H$. This is the path metric of $H$. It satisfies the triangle inequality, and $\rho(x, y) \ge 1$ for $x \ne y$. In the examples, $S$ is a set of vectors in $A^V$, and $xy$ is an edge of $H$ if $x$ and $y$ differ at exactly one site. Then $\rho$ is the Hamming distance, the number of sites where $x$ and $y$ differ.
 
 ::: theorem thm:mcmc-path-coupling (Path coupling) {lean="none: planned for Math3/D15/Ch09MarkovChainMonteCarlo.lean"}
-Let $P$ be a transition matrix on a finite set $S$. Let $\Omega \subseteq S$ be closed, with $P$ irreducible on $\Omega$ and the stationary law $\pi$ there. Let $H$ be a connected graph on $S$ with the path metric $\rho$, and $D = \max_{x, y \in \Omega} \rho(x, y)$. Let $0 < \alpha \le 1$. Suppose that for each edge $xy$ of $H$ there is a coupling $(X_1, Y_1)$ of $P(x, \cdot)$ and $P(y, \cdot)$ with
+Let $P$ be a transition matrix on a finite set $S$. Let $\Omega \subseteq S$ be closed with at least two states, with $P$ irreducible on $\Omega$ and the stationary law $\pi$ there. Let $H$ be a connected graph on $S$ with the path metric $\rho$, and $D = \max_{x, y \in \Omega} \rho(x, y)$. Let $0 < \alpha \le 1$. Suppose that for each edge $xy$ of $H$ there is a coupling $(X_1, Y_1)$ of $P(x, \cdot)$ and $P(y, \cdot)$ with
 $$
 \mathbb{E} \rho(X_1, Y_1) \le 1 - \alpha .
 $$

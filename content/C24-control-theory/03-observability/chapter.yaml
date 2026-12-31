@@ -1,0 +1,5 @@
+title: "Observability and duality"
+budget: 34
+concepts: [observability, observability-gramian, unobservable-subspace, duality-of-controllability, observability-inequality, detectability, minimal-realization, markov-parameters, block-hankel-matrix]
+figures: [c24-obsv-satellite, c24-obsv-same-output, c24-obsv-error, c24-obsv-four-parts, c24-obsv-hankel, c24-obsv-sampling]
+sources: [kalman1960, kalman1960b, kalman1963, hokalman1966, sontag1998, trentelmanstoorvogelhautus2001, hespanha2018, mathlib2026]
