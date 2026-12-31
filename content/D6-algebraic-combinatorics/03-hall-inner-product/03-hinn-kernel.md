@@ -69,7 +69,7 @@ Test two coefficients. The matrices with row sums $(2)$ and column sums $(2)$ ar
 The kernel also proves the symmetry of $N$ again. By @eq:hinn-kernel-hm and the symmetry of $K$, we have $\sum_\lambda h_\lambda(x) m_\lambda(y) = \sum_\lambda m_\lambda(x) h_\lambda(y)$. On the left the coefficient of $x^\mu y^\lambda$ is $N_{\lambda\mu}$, by @prop:hinn-transition. On the right it is $N_{\mu\lambda}$.
 
 ::: check chk:hinn-kernel
-1. Find the part of bidegree $(2, 2)$ of $L$ in the bases $e_\lambda(x) m_\lambda(y)$ and in the power sums.
+1. Find the part of bidegree $(2, 2)$ of $L$ in the products $e_\lambda(x) m_\lambda(y)$ and in the power sums.
 2. In the expansion of $K$, which terms contain the monomial $x_1^2 x_2 y_1 y_2 y_3$? Find its coefficient in two ways.
 3. Why is $\prod_{i, j \ge 1} (1 - x_i y_j)$ the inverse of $K$ in $\mathbb{Z}[\![x, y]\!]$?
 :::

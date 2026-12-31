@@ -1,7 +1,7 @@
 ---
 title: "Toán tử làm lệch"
 source: content/D6-algebraic-combinatorics/03-hall-inner-product/07-hinn-skewing.md
-source_hash: "2c9a8e4a"
+source_hash: "2b47251e"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Cho $f, g \in \Lambda$ và $k \ge 1$.
 
 2. Theo @prop:symf-power-expansions, các $p_k$ độc lập đại số, nên đạo hàm $\partial / \partial p_k$ được định nghĩa trên $\mathbb{Q}[p_1, p_2, \dots]$. Cả hai vế đều tuyến tính. Vậy chỉ cần so sánh $\langle \cdot , p_\mu \rangle$ của hai vế tại mỗi $p_\lambda$. Ở vế trái, $\langle p_k^\perp p_\lambda, p_\mu \rangle = \langle p_\lambda, p_k p_\mu \rangle$. Giá trị này bằng $z_\lambda$ nếu $\lambda = \mu \cup (k)$, và bằng $0$ trong các trường hợp khác. Ở vế phải, $k \, \partial p_\lambda / \partial p_k = k \, m_k(\lambda) \, p_{\lambda \setminus k}$, trong đó $\lambda \setminus k$ là $\lambda$ sau khi bỏ đi một phần $k$. Tích trong của nó với $p_\mu$ bằng $k \, m_k(\lambda) \, z_\mu$ nếu $\mu = \lambda \setminus k$, và bằng $0$ trong các trường hợp khác. Nếu $\lambda = \mu \cup (k)$, thì $\lambda$ có nhiều hơn $\mu$ một phần $k$. Vậy $z_\lambda = z_\mu \cdot k \cdot m_k(\lambda)$, theo định nghĩa của $z_\lambda$, và hai vế trùng nhau.
 
-3. Cho $u \in \Lambda$. Theo @thm:hinn-coproduct, $\langle h_k^\perp g, u \rangle = \langle g, u h_k \rangle = \langle g(x, y), u(x) h_k(y) \rangle$, ở đây với vô hạn biến $y_j$. Theo @eq:hinn-m-coproduct, ta có thể viết $g(x, y) = \sum_\nu a_\nu(x) m_\nu(y)$, một tổng hữu hạn với $a_\nu \in \Lambda$. Khi đó $\langle g(x, y), u(x) h_k(y) \rangle = \sum_\nu \langle a_\nu, u \rangle \langle m_\nu, h_k \rangle = \langle a_{(k)}, u \rangle$. Điều này đúng với mọi $u$, nên $h_k^\perp g = a_{(k)}$. Bây giờ đặt $y_1 = y$ và $y_j = 0$ với $j \ge 2$. Khi đó $m_\nu(y)$ trở thành $y^k$ khi $\nu = (k)$, và trở thành $0$ khi $\ell(\nu) \ge 2$. Vậy $g(x, y) = \sum_{k \ge 0} a_{(k)}(x) \, y^k$ với một biến $y$.
+3. Cho $u \in \Lambda$. Theo @thm:hinn-coproduct, $\langle h_k^\perp g, u \rangle = \langle g, u h_k \rangle = \langle g(x, y), u(x) h_k(y) \rangle$, ở đây với vô hạn biến $y_j$. Theo @eq:hinn-m-coproduct, ta có thể viết $g(x, y) = \sum_\nu a_\nu(x) m_\nu(y)$, một tổng hữu hạn với $a_\nu \in \Lambda$. Khi đó $\langle g(x, y), u(x) h_k(y) \rangle = \sum_\nu \langle a_\nu, u \rangle \langle m_\nu, h_k \rangle = \langle a_{(k)}, u \rangle$. Điều này đúng với mọi $u$, nên $h_k^\perp g = a_{(k)}$. Bây giờ đặt $y_1 = y$ và $y_j = 0$ với $j \ge 2$. Khi đó $m_\nu(y)$ trở thành $y^j$ khi $\nu = (j)$, và trở thành $0$ khi $\ell(\nu) \ge 2$. Vậy $g(x, y) = \sum_{j \ge 0} a_{(j)}(x) \, y^j$ với một biến $y$.
 
 4. Cho $u$ là $h$ hoặc $e$. Theo phần cuối của @sec:hinn-coproduct, $u_k(x, y) = \sum_i u_i(x) u_{k-i}(y)$. Cho $w \in \Lambda$, và viết $w(x, y) = \sum_j c_j(x) d_j(y)$. Ánh xạ $F \mapsto F(x, y)$ là một đồng cấu vành. Nhờ @thm:hinn-coproduct và tính đối xứng của cả hai dạng,
 $$ \begin{aligned} \langle u_k^\perp (fg), w \rangle &= \langle u_k w, f g \rangle = \langle u_k(x, y) \, w(x, y), \, f(x) g(y) \rangle \\ &= \sum_{i, j} \langle u_i c_j, f \rangle \, \langle u_{k-i} d_j, g \rangle \\ &= \sum_{i, j} \langle c_j, u_i^\perp f \rangle \, \langle d_j, u_{k-i}^\perp g \rangle \\ &= \sum_i \langle w(x, y), \, (u_i^\perp f)(x) \, (u_{k-i}^\perp g)(y) \rangle = \sum_i \langle w, \, (u_i^\perp f)(u_{k-i}^\perp g) \rangle . \end{aligned} $$

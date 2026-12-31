@@ -1,7 +1,7 @@
 ---
 title: "Nhân Cauchy"
 source: content/D6-algebraic-combinatorics/03-hall-inner-product/03-hinn-kernel.md
-source_hash: "f29aed92"
+source_hash: "840a38a4"
 translator: agent
 reviewed_by: ""
 ---

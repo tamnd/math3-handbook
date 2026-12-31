@@ -91,7 +91,7 @@ Put $x_i = 0$ for $i > a$ and $y_j = 0$ for $j > b$ in @eq:hinn-kernel-hm. As fo
 :::
 
 ::: solution exr:hinn-omega-skew
-By @cor:hinn-isometry and $\omega^2 = 1$, $\langle \omega u, w \rangle = \langle \omega^2 u, \omega w \rangle = \langle u, \omega w \rangle$. So for each $k$,
+By @cor:hinn-isometry and $\omega^2 = 1$, $\langle \omega u, w \rangle = \langle \omega^2 u, \omega w \rangle = \langle u, \omega w \rangle$. So for each $w \in \Lambda$,
 $$ \langle \omega(f^\perp g), w \rangle = \langle f^\perp g, \omega w \rangle = \langle g, f \, \omega w \rangle = \langle \omega g, \omega(f \, \omega w) \rangle = \langle \omega g, (\omega f) w \rangle = \langle (\omega f)^\perp \omega g, w \rangle . $$
 Here we used that $\omega$ is a ring homomorphism. Now apply $\omega$ to the rule for $h_k^\perp$ with $\omega f$ and $\omega g$ in place of $f$ and $g$. Since $\omega h_i = e_i$, this gives $e_k^\perp (fg) = \sum_i (e_i^\perp f)(e_{k-i}^\perp g)$.
 :::

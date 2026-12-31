@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D6-algebraic-combinatorics/03-hall-inner-product/solutions.md
-source_hash: "c1dd5b99"
+source_hash: "521ef5e7"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Viết $f = \sum_\mu c_\mu m_\mu$. Khi đó $\langle f, h_1^n \rangle = \langle 
 :::
 
 ::: solution exr:hinn-omega-skew
-Theo @cor:hinn-isometry và $\omega^2 = 1$, ta có $\langle \omega u, w \rangle = \langle \omega^2 u, \omega w \rangle = \langle u, \omega w \rangle$. Vậy với mỗi $k$,
+Theo @cor:hinn-isometry và $\omega^2 = 1$, ta có $\langle \omega u, w \rangle = \langle \omega^2 u, \omega w \rangle = \langle u, \omega w \rangle$. Vậy với mỗi $w \in \Lambda$,
 $$ \langle \omega(f^\perp g), w \rangle = \langle f^\perp g, \omega w \rangle = \langle g, f \, \omega w \rangle = \langle \omega g, \omega(f \, \omega w) \rangle = \langle \omega g, (\omega f) w \rangle = \langle (\omega f)^\perp \omega g, w \rangle . $$
 Ở đây ta đã dùng sự kiện rằng $\omega$ là một đồng cấu vành. Bây giờ áp dụng $\omega$ cho quy tắc của $h_k^\perp$, với $\omega f$ và $\omega g$ thay cho $f$ và $g$. Vì $\omega h_i = e_i$, ta được $e_k^\perp (fg) = \sum_i (e_i^\perp f)(e_{k-i}^\perp g)$.
 :::
