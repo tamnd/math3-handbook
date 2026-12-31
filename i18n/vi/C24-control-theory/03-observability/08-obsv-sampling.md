@@ -37,9 +37,9 @@ $$ E = \mu_j (I + M_j) , \qquad \mu_j = e^{\lambda_j h} , \qquad M_j = e^{h \nu_
 Câu cuối. Các mẫu là các khối của $\mathcal{O}(C, E) x^0$, và $\ker \mathcal{O}(C, E) = N' = N = \{0\}$.
 :::
 
-Giả thiết cho phép $\lambda = \mu$, nên một trị riêng kép không gây hại gì. Với chiếc xe của @ex:obsv-car, $A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ có trị riêng kép $0$, và $C = \begin{bmatrix} 1 & 0 \end{bmatrix}$. Khi đó $E = \begin{bmatrix} 1 & h \\ 0 & 1 \end{bmatrix}$, và $\mathcal{O}(C, E)$ có các hàng $(1, 0)$ và $(1, h)$, với định thức $h \ne 0$. Vì $|e^{\lambda h}| = e^{h \operatorname{Re} \lambda}$, hai trị riêng chỉ có thể gặp nhau nếu chúng có cùng phần thực và các phần ảo của chúng khác nhau một bội của $2\pi / h$. Với một cặp phức $a \pm ib$ có $b > 0$, điều này xảy ra khi và chỉ khi $hb$ là một bội của $\pi$.
+Giả thiết cho phép $\lambda = \mu$, nên một trị riêng kép không gây hại gì. Với chiếc xe của @ex:obsv-car, $A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ có trị riêng kép $0$, và $C = \begin{bmatrix} 1 & 0 \end{bmatrix}$. Khi đó $E = \begin{bmatrix} 1 & h \\ 0 & 1 \end{bmatrix}$, và $\mathcal{O}(C, E)$ có các hàng $(1, 0)$ và $(1, h)$, với định thức $h \ne 0$. Vì $|e^{\lambda h}| = e^{h \operatorname{Re} \lambda}$, hai trị riêng chỉ có thể cho cùng một giá trị $e^{\lambda h}$ nếu chúng có cùng phần thực và các phần ảo của chúng khác nhau một bội của $2\pi / h$. Với một cặp phức $a \pm ib$ có $b > 0$, điều này xảy ra khi và chỉ khi $hb$ là một bội của $\pi$.
 
-::: example ex:obsv-sampled-oscillator (Bộ dao động với ba bước lấy mẫu)
+::: example ex:obsv-sampled-oscillator (Bộ dao động với ba độ dài bước)
 Với bộ dao động của phần mở đầu, $A = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix}$ có các trị riêng $\pm i$, và $C = \begin{bmatrix} 1 & 0 \end{bmatrix}$. Ở đây
 $$ E = \begin{bmatrix} \cos h & \sin h \\ -\sin h & \cos h \end{bmatrix} , \qquad \mathcal{O}(C, E) = \begin{bmatrix} 1 & 0 \\ \cos h & \sin h \end{bmatrix} , $$
 với định thức $\sin h$. Với $h = 3$, định thức là $\sin 3 \approx 0.1411$, và $x^0_1 = y(0)$, $x^0_2 = (y(3) - y(0) \cos 3) / \sin 3$. Với $h = 3.3$, nó là $\sin 3.3 \approx -0.1577$, nên hai mẫu xác định điểm xuất phát, mặc dù giữa chúng có hơn nửa chu kỳ. Với $h = \pi$, định thức bằng $0$, và $(0, 1)$ là một điểm xuất phát mà các mẫu không thấy được. Điều này phù hợp với mệnh đề: $e^{i\pi} = e^{-i\pi}$. Gần $h = \pi$, thừa số $1 / |\sin h|$ làm cho việc khôi phục nhạy với các sai số trong các mẫu.
@@ -70,11 +70,11 @@ Con lắc $\theta'' = -\sin \theta$ có trạng thái $x = (\theta, \theta')$, v
 :::
 
 ::: example ex:obsv-pendulum-cosine (Một đầu ra đối xứng)
-Lấy cùng con lắc đó với đầu ra $g(x) = \cos x_1$, và $x^0 = 0$. Ở đây $f(-x) = -f(x)$, nên nếu $x(t)$ là một nghiệm thì $-x(t)$ cũng vậy. Đầu ra $\cos$ là hàm chẵn, nên các điểm xuất phát $a$ và $-a$ cho cùng một đầu ra với mọi $t$. Mỗi lân cận của $0$ chứa một cặp như vậy với $a \ne -a$, nên không có $X_0$ nào tồn tại. Giả thiết không thỏa, đúng như phải vậy: $g$ chẵn, $f$ lẻ, nên mỗi $L_f^k g$ chẵn, và đạo hàm của một hàm chẵn tại $0$ bằng $0$.
+Lấy cùng con lắc đó với đầu ra $g(x) = \cos x_1$, và $x^0 = 0$. Ở đây $f(-x) = -f(x)$, nên nếu $x(t)$ là một nghiệm thì $-x(t)$ cũng vậy. Đầu ra $\cos$ là hàm chẵn, nên các điểm xuất phát $a$ và $-a$ cho cùng một đầu ra với mọi $t$. Mỗi lân cận của $0$ chứa một cặp như vậy với $a \ne -a$, nên không có $X_0$ nào tồn tại. Giả thiết không thỏa mãn, đúng như phải vậy: $g$ chẵn, $f$ lẻ, nên mỗi $L_f^k g$ chẵn, và đạo hàm của một hàm chẵn tại $0$ bằng $0$.
 :::
 
 ::: check chk:obsv-sampling
 1. Lấy mẫu bộ dao động với $h = \pi / 2$. Các giá trị $y(0)$ và $y(\pi/2)$ có xác định điểm xuất phát không? Cho biết $x^0$.
 2. Với những $h > 0$ nào thì cặp $C = \begin{bmatrix} 1 & 0 \end{bmatrix}$, $A = \begin{bmatrix} 0 & 1 \\ -4 & 0 \end{bmatrix}$ quan sát được sau khi lấy mẫu?
-3. Tiêu chuẩn của @thm:obsv-nonlinear có thỏa tại $x^0 = 0$ với $x' = -x$ và $y = x + x^2$ không?
+3. Tiêu chuẩn của @thm:obsv-nonlinear có thỏa mãn tại $x^0 = 0$ với $x' = -x$ và $y = x + x^2$ không?
 :::

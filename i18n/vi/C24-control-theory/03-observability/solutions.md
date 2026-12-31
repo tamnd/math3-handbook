@@ -127,7 +127,7 @@ Cho $z \in N(C, A)$. Khi đó $C A^k z = 0$ với $k = 0, \dots, n - 1$, và the
 :::
 
 ::: solution exr:obsv-cube
-Ở đây $f = 0$ và $g(x) = x^3$. Vậy $L_f g = Dg \cdot f = 0$, và $L_f^k g = 0$ với mỗi $k \ge 1$. Tại $x^0 = 0$ cũng có $Dg(0) = 0$. Mọi đạo hàm $D(L_f^k g)(0)$ đều triệt tiêu, và không đạo hàm nào trong số đó độc lập tuyến tính, nên giả thiết không thỏa. Nhưng điểm xuất phát $a$ cho đầu ra hằng $y(t) = a^3$. Vì $t \mapsto t^3$ tăng ngặt, $a \ne b$ kéo theo $a^3 \ne b^3$, và các điểm xuất phát khác nhau cho các đầu ra khác nhau.
+Ở đây $f = 0$ và $g(x) = x^3$. Vậy $L_f g = Dg \cdot f = 0$, và $L_f^k g = 0$ với mỗi $k \ge 1$. Tại $x^0 = 0$ cũng có $Dg(0) = 0$. Mọi đạo hàm $D(L_f^k g)(0)$ đều triệt tiêu, và không đạo hàm nào trong số đó độc lập tuyến tính, nên giả thiết không thỏa mãn. Nhưng điểm xuất phát $a$ cho đầu ra hằng $y(t) = a^3$. Vì $t \mapsto t^3$ tăng ngặt, $a \ne b$ kéo theo $a^3 \ne b^3$, và các điểm xuất phát khác nhau cho các đầu ra khác nhau.
 :::
 
 ::: solution exr:obsv-harmonic

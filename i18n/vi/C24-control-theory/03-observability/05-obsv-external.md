@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Lấy $x' = Ax + bu$ và $y = cx$ với
 $$ A = \begin{bmatrix} 0 & 1 \\ -2 & -3 \end{bmatrix} , \qquad b = \begin{bmatrix} 0 \\ 1 \end{bmatrix} , \qquad c = \begin{bmatrix} 1 & 1 \end{bmatrix} . $$
-Các trị riêng của $A$ là $-1$ và $-2$, nên ta chờ đợi các mode $e^{-t}$ và $e^{-2t}$ trong đầu ra. Xuất phát tại $x(0) = 0$ và đẩy bằng điều khiển $u$. Đầu ra cho thấy những mode nào? Mục này chỉ ra rằng với những thí nghiệm như vậy, chỉ phần của trạng thái mà điều khiển tới được và đầu ra thấy được là có ý nghĩa, và nó tính câu trả lời: chỉ có $e^{-2t}$.
+Các trị riêng của $A$ là $-1$ và $-2$, nên ta dự đoán sẽ thấy các mode $e^{-t}$ và $e^{-2t}$ trong đầu ra. Xuất phát tại $x(0) = 0$ và đẩy bằng điều khiển $u$. Đầu ra cho thấy những mode nào? Mục này chỉ ra rằng với những thí nghiệm như vậy, chỉ phần của trạng thái mà điều khiển tới được và đầu ra thấy được là có ý nghĩa, và nó tính câu trả lời: chỉ có $e^{-2t}$.
 
 ## Bốn phần
 

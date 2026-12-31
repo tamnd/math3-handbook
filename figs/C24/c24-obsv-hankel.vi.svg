@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.15pt" height="158.1pt" viewBox="0 0 240.15 158.1">
 <!-- figure c24-obsv-hankel from figs/C24/c24-obsv-hankel.py, function hankel_fig; fig:obsv-hankel -->
-<metadata id="m3-figure">{"name": "c24-obsv-hankel", "source": "figs/C24/c24-obsv-hankel.py", "function": "hankel_fig", "labels": ["fig:obsv-hankel"], "sha256": "90d8ecf2535b9d3f587c4e86b73a87712bb34e8ee4aa421b0afbd3986a608084", "alt": "Một đồ thị với chỉ số i từ 1 tới 10 trên trục hoành và giá trị kỳ dị trên một trục tung theo thang logarit từ 10^-4 tới 10. Với dữ liệu chính xác, ba chấm rỗng nằm tại khoảng 4.6, 0.63 và 0.30, và các giá trị kỳ dị còn lại bằng 0. Với dữ liệu có nhiễu đo, ba chấm đặc đầu tiên nằm ở cùng các độ cao đó, và bảy chấm còn lại nằm giữa khoảng 0.0006 và 0.003. Một khoảng cách lớn tách chấm thứ ba khỏi chấm thứ tư."}</metadata>
+<metadata id="m3-figure">{"name": "c24-obsv-hankel", "source": "figs/C24/c24-obsv-hankel.py", "function": "hankel_fig", "labels": ["fig:obsv-hankel"], "sha256": "90d8ecf2535b9d3f587c4e86b73a87712bb34e8ee4aa421b0afbd3986a608084", "alt": "Một đồ thị với chỉ số i từ 1 tới 10 trên trục hoành và giá trị kỳ dị trên một trục tung theo thang lôgarit từ 10^-4 tới 10. Với dữ liệu chính xác, ba chấm rỗng nằm tại khoảng 4.6, 0.63 và 0.30, và các giá trị kỳ dị còn lại bằng 0. Với dữ liệu có nhiễu đo, ba chấm đặc đầu tiên nằm ở cùng các độ cao đó, và bảy chấm còn lại nằm giữa khoảng 0.0006 và 0.003. Một khoảng cách lớn tách chấm thứ ba khỏi chấm thứ tư."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

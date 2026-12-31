@@ -46,7 +46,7 @@ Về năng lượng, lấy $x^0 = 0$ và $x^1 = d$ trong @thm:ctrb-energy. Năng
 
 Sự tương ứng của Phần 1 là **đối ngẫu giữa tính điều khiển được và tính quan sát được**. Nó biến mỗi mệnh đề về một tính chất thành một mệnh đề về tính chất kia. Cặp $(C, A)$ quan sát được khi và chỉ khi $(A^{\mathsf T}, C^{\mathsf T})$ điều khiển được, và $M_T(C, A)$ là ma trận Gram của tính điều khiển được của $(A^{\mathsf T}, C^{\mathsf T})$. Cặp đối ngẫu $(B^{\mathsf T}, A^{\mathsf T})$ có đầu ra $B^{\mathsf T} e^{A^{\mathsf T} t} p$ từ điểm xuất phát $p$, nên @eq:obsv-inequality chặn một điểm xuất phát bởi năng lượng của đầu ra của nó. Một bất đẳng thức loại này là một **bất đẳng thức quan sát**.
 
-Khi $F$ không là toàn ánh, bất đẳng thức sai với mọi $c$, vì có một $p \ne 0$ với $W_T p = 0$. Một $p$ như vậy là một hướng mà các điều khiển không tới được, và đầu ra đối ngẫu từ điểm xuất phát $p$ bằng $0$. Phần 3 là dạng của định lý còn đúng trong số chiều vô hạn, nơi không có tiêu chuẩn hạng nào. Chương 12 chứng minh một bất đẳng thức loại này cho một sợi dây dao động.
+Khi $F$ không là toàn ánh, bất đẳng thức sai với mọi $c$, vì có một $p \ne 0$ với $W_T p = 0$. Một $p$ như vậy là một hướng mà các điều khiển không tới được, và đầu ra đối ngẫu từ điểm xuất phát $p$ bằng $0$. Phần 3 là dạng của định lý còn đúng trong không gian vô hạn chiều, nơi không có tiêu chuẩn hạng nào. Chương 12 chứng minh một bất đẳng thức loại này cho một sợi dây dao động.
 
 ::: example ex:obsv-double-integrator-dual (Bộ tích phân kép và cặp đối ngẫu của nó)
 Lấy $A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$ và $B = e_2$. Theo @ex:ctrb-double-integrator,
@@ -55,7 +55,7 @@ Cặp đối ngẫu là $B^{\mathsf T} = \begin{bmatrix} 0 & 1 \end{bmatrix}$ v�
 $$ \int_0^1 (t p_1 + p_2)^2 \, dt = \tfrac13 p_1^2 + p_1 p_2 + p_2^2 = p^{\mathsf T} W_1 p . $$
 Vết của $W_1$ là $4/3$ và định thức của nó là $1/12$, nên các trị riêng của nó là $(4 \pm \sqrt{13})/6$. Giá trị $c$ nhỏ nhất trong @eq:obsv-inequality là
 $$ c = \frac{6}{4 - \sqrt{13}} = 8 + 2 \sqrt{13} \approx 15.211 . $$
-Đích đơn vị xấu nhất là vectơ riêng $d \approx (0.8817, -0.4719)$ của trị riêng nhỏ nhất: một vị trí phía trước và một tốc độ hướng về phía sau. Nó tốn năng lượng $15.211$. $W_1$ là ma trận $M_1$ của @ex:obsv-car với cả hai hàng và cả hai cột đổi chỗ cho nhau, nên nó có cùng các trị riêng: $c$ là bình phương của cận $3.900$ của @ex:obsv-car-error.
+Đích đơn vị tệ nhất là vectơ riêng $d \approx (0.8817, -0.4719)$ của trị riêng nhỏ nhất: một vị trí phía trước và một tốc độ hướng về phía sau. Nó tốn năng lượng $15.211$. $W_1$ là ma trận $M_1$ của @ex:obsv-car với cả hai hàng và cả hai cột đổi chỗ cho nhau, nên nó có cùng các trị riêng: $c$ là bình phương của cận $3.900$ của @ex:obsv-car-error.
 :::
 
 ::: example ex:obsv-dual-fails (Một lực đẩy tác động lên vị trí)

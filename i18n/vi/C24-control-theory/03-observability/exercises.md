@@ -67,7 +67,7 @@ Chỉ ra rằng $(C, A)$ quan sát được nếu $(C, A^2)$ quan sát được.
 :::
 
 ::: exercise exr:obsv-cube {level=3}
-Cho $n = 1$, $x' = 0$ và $y = x^3$. Chỉ ra rằng giả thiết của @thm:obsv-nonlinear không thỏa tại $x^0 = 0$, và rằng các điểm xuất phát khác nhau vẫn cho các đầu ra khác nhau.
+Cho $n = 1$, $x' = 0$ và $y = x^3$. Chỉ ra rằng giả thiết của @thm:obsv-nonlinear không thỏa mãn tại $x^0 = 0$, và rằng các điểm xuất phát khác nhau vẫn cho các đầu ra khác nhau.
 :::
 
 ::: exercise exr:obsv-harmonic {level=3}

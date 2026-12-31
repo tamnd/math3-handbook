@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C24-control-theory/03-observability/notes.md
-source_hash: "4677f300"
+source_hash: "1b6ced92"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Theo phần ghi chú của Sontag ở Mục 6.9, người ta gọi điều kiệ
 
 ## Đi tiếp đến đâu
 
-Chương 4 xây dựng một bộ quan sát, tức là một hệ có trạng thái bám theo trạng thái của đối tượng điều khiển, và bộ quan sát đó tồn tại khi và chỉ khi cặp $(C, A)$ phát hiện được. Sau đó Chương 4 kết hợp nó với một phản hồi trạng thái. Chương 6 dùng tính phát hiện được để chỉ ra rằng phản hồi tối ưu của bộ điều chỉnh là ổn định. Chương 8 làm việc với các thể hiện ổn định hóa được và phát hiện được, và với các thể hiện cực tiểu của các ma trận hữu tỉ. Chương 12 chứng minh bất đẳng thức quan sát (@eq:obsv-inequality) cho một sợi dây, trong một không gian vô hạn chiều, và suy ra từ đó khả năng điều khiển chính xác.
+Chương 4 xây dựng một bộ quan sát, tức là một hệ có trạng thái bám theo trạng thái của đối tượng điều khiển, và bộ quan sát đó tồn tại khi và chỉ khi cặp $(C, A)$ phát hiện được. Sau đó Chương 4 kết hợp nó với một phản hồi trạng thái. Chương 6 dùng tính phát hiện được để chỉ ra rằng phản hồi tối ưu của bộ điều chỉnh là ổn định. Chương 8 làm việc với các thể hiện ổn định hóa được và phát hiện được, và với các thể hiện cực tiểu của các ma trận hữu tỉ. Chương 12 chứng minh bất đẳng thức quan sát (@eq:obsv-inequality) cho một sợi dây, trong một không gian vô hạn chiều, và suy ra từ đó tính điều khiển được chính xác.
 
 ## Sách khác
 

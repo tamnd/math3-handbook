@@ -10,7 +10,7 @@ Một thí nghiệm cho đáp ứng của một hệ có một đầu vào và m
 
 ## Tiêu chuẩn hạng
 
-Cho $h_1, h_2, \dots$ là các ma trận thực cỡ $p \times m$. Với $r, s \ge 1$, **ma trận Hankel khối** $H_{r,s}$ là ma trận cỡ $rp \times sm$ có khối $h_{i + j - 1}$ tại vị trí $(i, j)$. Khối này chỉ phụ thuộc vào $i + j$. Ta cho $H^\sigma_{r,s}$ là ma trận có khối $h_{i + j}$ tại vị trí $(i, j)$; nó là $H_{r,s}$ của dãy dịch $h_2, h_3, \dots$. Một hệ $(A, B, C)$ có số chiều $n$ là một thể hiện của dãy nếu $h_k = C A^{k-1} B$ với mọi $k \ge 1$.
+Cho $h_1, h_2, \dots$ là các ma trận thực cỡ $p \times m$. Với $r, s \ge 1$, **ma trận Hankel khối** $H_{r,s}$ là ma trận cỡ $rp \times sm$ có khối $h_{i + j - 1}$ tại vị trí $(i, j)$. Khối này chỉ phụ thuộc vào $i + j$. Ta cho $H^\sigma_{r,s}$ là ma trận có khối $h_{i + j}$ tại vị trí $(i, j)$; nó là $H_{r,s}$ của dãy đã dịch $h_2, h_3, \dots$. Một hệ $(A, B, C)$ có số chiều $n$ là một thể hiện của dãy nếu $h_k = C A^{k-1} B$ với mọi $k \ge 1$.
 
 ::: theorem thm:obsv-ho-kalman (Ho và Kalman) {lean="none: chưa có kế hoạch gắn với Lean"}
 Cho $h_1, h_2, \dots$ là các ma trận thực cỡ $p \times m$.
@@ -56,7 +56,7 @@ $$ A = \begin{bmatrix} 2 & -1 \\ -1 & 1 \end{bmatrix} \begin{bmatrix} 1 & 2 \\ 2
 Kiểm tra: $CB = 1$, $CAB = 1$ và $CA^2 B = 2$. Thể hiện quen thuộc $\tilde A = \begin{bmatrix} 1 & 1 \\ 1 & 0 \end{bmatrix}$, $\tilde B = e_1$, $\tilde C = e_1^{\mathsf T}$ cũng cho $F_k$, vì $\tilde A^k$ có các hàng $(F_{k+1}, F_k)$ và $(F_k, F_{k-1})$. Chứng minh của @thm:obsv-minimal cho $T = \tilde{\mathcal{O}}^{-1} \mathcal{O}$ với các hàng $(1, 1)$ và $(0, 1)$, và quả thật $T A T^{-1} = \tilde A$, $TB = e_1$ và $C T^{-1} = e_1^{\mathsf T}$.
 :::
 
-Định lý đòi hỏi $\operatorname{rank} H_{K,K} = \rho$, tức là hạng lớn nhất. Hữu hạn dữ liệu không bao giờ cho thấy được rằng $\rho$ đã đạt được, và một $K$ quá nhỏ cho một mô hình sai.
+Định lý đòi hỏi $\operatorname{rank} H_{K,K} = \rho$, tức là hạng lớn nhất. Một lượng dữ liệu hữu hạn không bao giờ cho thấy được rằng $\rho$ đã đạt được, và một $K$ quá nhỏ cho một mô hình sai.
 
 ::: example ex:obsv-hankel-short (Một ma trận quá nhỏ)
 Cho $h_3 = 1$ và $h_k = 0$ với $k \ne 3$. Ma trận $H_{2,2}$ có các hàng $(0, 0)$ và $(0, 1)$, có hạng $1$. Các thừa số $P = e_2$ và $Q = \begin{bmatrix} 0 & 1 \end{bmatrix}$ cho $B = 0$ và $C = 0$, một mô hình với $h_3 = 0$. Nhưng $H_{3,3}$ có các số $1$ trên đường chéo phụ của nó và có hạng $3$, và không có $H_{r,s}$ nào có hạng lớn hơn. Với $K = 3$ và các thừa số $P = H_{3,3}$, $Q = I$, cách xây dựng cho phép dịch với $A e_1 = e_2$, $A e_2 = e_3$, $A e_3 = 0$, với $B = e_1$ và $C = e_3^{\mathsf T}$. Đây là một thể hiện của $1/s^3$ có số chiều $3$.
@@ -65,7 +65,7 @@ Cho $h_3 = 1$ và $h_k = 0$ với $k \ne 3$. Ma trận $H_{2,2}$ có các hàng 
 Dữ liệu đo được chứa nhiễu đo, và khi đó $H_{K,K}$ thường có hạng đầy đủ. Một cách chọn $P$ và $Q$ trong thực hành dùng phân tích giá trị kỳ dị $H_{K,K} = U \Sigma V^{\mathsf T}$ của @thm:svd. Người ta giữ $\rho$ giá trị kỳ dị lớn nhất, tại chỗ danh sách có một khoảng cách lớn, và đặt $P = U_\rho \Sigma_\rho^{1/2}$ và $Q = \Sigma_\rho^{1/2} V_\rho^{\mathsf T}$, với $\rho$ cột đầu tiên của $U$ và $V$. Với dữ liệu chính xác có hạng $\rho$, đây là một phân tích thành tích như trong phần 3. Với dữ liệu có nhiễu đo, ta không chứng minh cận nào cho sai số của mô hình. @fig:obsv-hankel cho thấy khoảng cách đó với dữ liệu của một hệ có số chiều $3$.
 
 ::: figure fig:obsv-hankel {fig=c24-obsv-hankel width=0.6}
-Các giá trị kỳ dị của $H_{10,10}$ với dữ liệu $h_k = 2 (0.8)^{k-1} - (0.5)^{k-1} + 0.5 (-0.6)^{k-1}$, trên thang logarit. Chấm rỗng: dữ liệu chính xác, với ba giá trị kỳ dị khác $0$. Chấm đặc: cùng dữ liệu đó cộng với $10^{-3}$ nhân các số có phân phối chuẩn tắc từ bộ sinh `numpy.random.default_rng` với hạt giống $1$. Ba giá trị đầu tiên gần như không thay đổi, và bảy giá trị còn lại nằm gần $10^{-3}$.
+Các giá trị kỳ dị của $H_{10,10}$ với dữ liệu $h_k = 2 (0.8)^{k-1} - (0.5)^{k-1} + 0.5 (-0.6)^{k-1}$, trên thang lôgarit. Chấm rỗng: dữ liệu chính xác, với ba giá trị kỳ dị khác $0$. Chấm đặc: cùng dữ liệu đó cộng với $10^{-3}$ nhân các số có phân phối chuẩn tắc từ bộ sinh `numpy.random.default_rng` với hạt giống $1$. Ba giá trị đầu tiên gần như không thay đổi, và bảy giá trị còn lại nằm gần $10^{-3}$.
 :::
 
 ::: check chk:obsv-hankel
