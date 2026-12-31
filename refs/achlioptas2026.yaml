@@ -1,0 +1,8 @@
+key: achlioptas2026
+type: preprint
+authors: [Dimitris Achlioptas]
+title: A sampling Lovász local lemma
+year: 2026
+arxiv: "2609.18712"
+open: true
+note: First version of 16 September 2026, second version of 17 September 2026. Claims an approximately uniform sampler, within total variation distance epsilon, for the solutions of constraint satisfaction problems under 4ep(Delta + 1)^2 <= 1, with the counting algorithm of Liu, Wang, Yin, Zhang and Zhou as a subroutine. The arXiv page named no journal on 29 December 2026. Not refereed.
