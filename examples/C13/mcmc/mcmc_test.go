@@ -120,7 +120,22 @@ func TestPeskunExample(t *testing.T) {
 			}
 		}
 	}
+	// The matrices printed in Section 7.7.
+	wantM := [][]*big.Rat{RatRow(12, 0, 6, 6), RatRow(12, 3, 3, 6), RatRow(6, 1, 2, 3)}
+	wantB := [][]*big.Rat{RatRow(120, 35, 40, 45), RatRow(30, 5, 16, 9), RatRow(40, 5, 8, 27)}
+	for i := range M {
+		for j := range M {
+			if M[i][j].Cmp(wantM[i][j]) != 0 || B[i][j].Cmp(wantB[i][j]) != 0 {
+				t.Errorf("entry (%d,%d): M %v B %v", i, j, M[i][j], B[i][j])
+			}
+		}
+	}
 	pf := []float64{1.0 / 6, 2.0 / 6, 3.0 / 6}
+	mean := pf[1] + 2*pf[2]
+	near(t, "Var_pi(x)", pf[1]+4*pf[2]-mean*mean, 5.0/9, 1e-12)
+	near(t, "23/45", 23.0/45, 0.511, 5e-4)
+	near(t, "23/44", 23.0/44, 0.523, 5e-4)
+	near(t, "5/9", 5.0/9, 0.556, 5e-4)
 	r := src(2026, 77)
 	for k := 0; k < 200; k++ {
 		f := []float64{r.NormFloat64(), r.NormFloat64(), r.NormFloat64()}
@@ -368,6 +383,11 @@ func TestTextNumbers(t *testing.T) {
 	near(t, "sigma2(0.9)", (1+rho*rho)/(1-rho*rho), 9.53, 5e-3)
 	rho = 0.99
 	near(t, "sigma2(0.99)", (1+rho*rho)/(1-rho*rho), 99.50, 5e-3)
+	near(t, "conditional sd", math.Sqrt(1-rho*rho), 0.141, 5e-4)
+	near(t, "sqrt(1.99)", math.Sqrt(1+rho), 1.411, 5e-4)
+	near(t, "1+0.81", 1+0.9*0.9, 1.81, 1e-12)
+	near(t, "1-0.81", 1-0.9*0.9, 0.19, 1e-12)
+	near(t, "random scan per update", 28.97/2, 14.5, 5e-2)
 	near(t, "M", 4/math.E, 1.4715, 5e-5)
 	near(t, "eps", math.E/4, 0.6796, 5e-5)
 	near(t, "r(2), beta 2", IndepReject(2, 2, 60, 200000), 0.9013, 5e-5)
