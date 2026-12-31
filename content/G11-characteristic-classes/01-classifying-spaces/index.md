@@ -12,7 +12,7 @@ The result changes a question on bundles into a question on maps. Over a sphere 
 
 The Grassmannians are CW complexes, with cells that are counted by partitions. This structure is the tool of Chapter 2, which computes the cohomology of the Grassmannians from it. The homotopy groups of the Grassmannians are the homotopy groups of the orthogonal and unitary groups, shifted by one. This explains why large ranks behave in a stable way.
 
-If you read on your own, take Sections 1.2 to 1.6 first. Sections 1.7 and 1.8 have the homotopy groups, which Chapter 7 and Chapter 9 need. Section 1.9 shows that each manifold is a base, so the theorems hold for all manifolds.
+If you read on your own, take Sections 1.2 to 1.6 first. Sections 1.7 and 1.8 have the homotopy groups, which Chapters 7, 8 and 9 need. Section 1.9 shows that each manifold is a base, so the theorems hold for all manifolds.
 
 ## Goals
 

@@ -6,7 +6,7 @@ Chapters 2 to 5 prove their theorems for bases, the spaces of @def:clsp-base. Th
 
 ## Dyadic cubes
 
-For an integer $j$ let $s = 2^{-j}$. A *dyadic interval* of side $s$ is an interval $[m s, (m + 1) s]$ with $m \in \mathbb{Z}$. A *dyadic cube* of side $s$ is a product $Q = I_1 \times \dots \times I_N$ of dyadic intervals of side $s$. Its diameter is $s \sqrt{N}$. An *open face* of $Q = \prod_i [a_i, a_i + s]$ is a product $F = F_1 \times \dots \times F_N$ in which each factor $F_i$ is $\{ a_i \}$, $\{ a_i + s \}$ or the open interval $(a_i, a_i + s)$. Its dimension is the number of open intervals among the factors, and its closure $\overline{F}$ is a closed face of $Q$. Each point of $Q$ lies in exactly one open face of $Q$, and the open face of dimension $N$ is the interior of $Q$. We say that $F$ has *level* $s$. Each factor of a face of level $s$ is a point of $s \mathbb{Z}$ or an open interval $(m s, (m + 1) s)$.
+For an integer $j$ let $s = 2^{-j}$. A *dyadic interval* of side $s$ is an interval $[m s, (m + 1) s]$ with $m \in \mathbb{Z}$. A *dyadic cube* of side $s$ is a product $Q = I_1 \times \dots \times I_N$ of dyadic intervals of side $s$. Its diameter is $s \sqrt{N}$. An *open face* of $Q = \prod_i [a_i, a_i + s]$ is a product $F = F_1 \times \dots \times F_N$ in which each factor $F_i$ is $\{ a_i \}$, $\{ a_i + s \}$ or the open interval $(a_i, a_i + s)$. Its dimension is the number of open intervals among the factors, and its closure $\overline{F}$ is a closed face of $Q$. Each point of $Q$ lies in exactly one open face of $Q$, and the open face of dimension $N$ is the interior of $Q$. We say that $F$, as a face of a cube of side $s$, has *level* $s$. Each factor of a face of level $s$ is a point of $s \mathbb{Z}$ or an open interval $(m s, (m + 1) s)$.
 
 ::: lemma lem:clsp-dyadic (Dyadic cubes and faces are nested) {lean="none: Mathlib has Int.floor, but not this statement"}
 
@@ -36,7 +36,7 @@ Now fix an open set $U \subseteq \mathbb{R}^N$, and let $d(Y, Z)$ be the distanc
 
 *Part 2.* Let $x \in U$ and $\delta = d(x, \mathbb{R}^N \setminus U)$. Choose $s \leq 1$ with $2 s \sqrt{N} \leq \delta$, and a dyadic cube $D$ of side $s$ that contains $x$. Each point of $D$ has distance at most $s \sqrt{N}$ from $x$, so $d(D, \mathbb{R}^N \setminus U) \geq \delta - s \sqrt{N} \geq s \sqrt{N}$. So $D$ is small, and part 1 gives a cube of $\mathcal{Q}$ that contains $x$. If the interiors of two cubes of $\mathcal{Q}$ meet, then one lies in the other by @lem:clsp-dyadic, and they are equal by the choice of $\mathcal{Q}$.
 
-*Part 3.* If $U = \mathbb{R}^N$, each dyadic cube of side $1$ is small, and $\mathcal{Q}$ is the set of these unit cubes. Otherwise let $x \in U$, $\delta = d(x, \mathbb{R}^N \setminus U)$ and $r = \delta / 4$. Let $Q \in \mathcal{Q}$ meet the ball $B(x, r)$, and let $s < 1$ be its side. The dyadic cube $P$ of side $2 s$ that contains $Q$ is not small. It contains a point $y$ with $|y - x| < r$, so $d(P, \mathbb{R}^N \setminus U) \geq \delta - r - 2 s \sqrt{N}$. Since $P$ is not small, $2 s \sqrt{N} > 3 r - 2 s \sqrt{N}$, that is $s > 3 r / (4 \sqrt{N})$. So each cube of $\mathcal{Q}$ that meets $B(x, r)$ has a side of at least $s_0 = \min(1, 3 r / (4 \sqrt{N}))$, and it lies in the ball $B(x, r + \sqrt{N})$. These cubes have disjoint interiors and each has volume at least $s_0^N$, so there are finitely many of them.
+*Part 3.* If $U = \mathbb{R}^N$, each dyadic cube of side $1$ is small, and $\mathcal{Q}$ is the set of these unit cubes. Otherwise let $x \in U$, $\delta = d(x, \mathbb{R}^N \setminus U)$ and $r = \delta / 4$. Let $Q \in \mathcal{Q}$ meet the ball $B(x, r)$, and let $s$ be its side. We show that $s \geq s_0 = \min(1, 3 r / (4 \sqrt{N}))$. This holds if $s = 1$. If $s < 1$, the dyadic cube $P$ of side $2 s$ that contains $Q$ is not small. It contains a point $y$ with $|y - x| < r$, so $d(P, \mathbb{R}^N \setminus U) \geq \delta - r - 2 s \sqrt{N}$. Since $P$ is not small, $2 s \sqrt{N} > 3 r - 2 s \sqrt{N}$, that is $s > 3 r / (4 \sqrt{N})$. So each cube of $\mathcal{Q}$ that meets $B(x, r)$ has a side of at least $s_0$, and it lies in the ball $B(x, r + \sqrt{N})$. These cubes have disjoint interiors and each has volume at least $s_0^N$, so there are finitely many of them.
 :::
 
 Let $\mathcal{F}$ be the set of the open faces of the cubes of $\mathcal{Q}$. A *cell* of $U$ is a face $F \in \mathcal{F}$ such that no $G \in \mathcal{F}$ satisfies $G \subsetneq F$. In words, a cell contains no smaller face of the family.
@@ -49,7 +49,7 @@ Now let $N = 2$ and let $U$ be the upper half plane $y > 0$. Picture the plane w
 
 ## The cell structure
 
-::: proposition prop:clsp-bases (Manifolds are bases) {lean="none: Mathlib has smooth manifolds and TopCat, but no CW complexes as spaces with cells"}
+::: proposition prop:clsp-bases (Manifolds are bases) {lean="none: Mathlib has smooth manifolds and Topology.CWComplex, but not this statement"}
 
 1. Each open set $U \subseteq \mathbb{R}^N$ is a CW complex. Its cells are the cells above, and the closed cells are cubes of dimension at most $N$.
 2. Each smooth manifold without boundary is a base.
@@ -111,7 +111,7 @@ $$ \lVert \psi(y) - \phi(y) \rVert \leq \sum_x \rho_x(y) \, \lVert \sigma_x(y) -
 since only points $x$ with $y \in V_x$ count. So $\psi$ is invertible on each fibre, and it is a smooth isomorphism by @lem:vbd-fibrewise-iso.
 :::
 
-Part 2 is true for each manifold without boundary, also for a noncompact one, but we do not prove it here. Its proof needs a map into a finite Grassmannian, which takes more work. By parts 2 and 3, for a compact manifold the smooth bundles up to smooth isomorphism are the continuous bundles up to isomorphism. So @thm:clsp-classification also classifies the smooth bundles of G4 over a compact manifold.
+We prove part 2 only for compact manifolds, and the chapter uses no more. By parts 2 and 3, for a compact manifold the smooth bundles up to smooth isomorphism are the continuous bundles up to isomorphism. So @thm:clsp-classification also classifies the smooth bundles of G4 over a compact manifold.
 
 ::: check chk:clsp-bases
 

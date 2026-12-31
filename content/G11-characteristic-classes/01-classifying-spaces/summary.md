@@ -10,7 +10,7 @@ title: Summary
 - The complex bundles of rank $k$ over $S^n$ are the classes $[S^{n-1}, \mathrm{U}(k)]$ of clutching maps, and the oriented real ones are $[S^{n-1}, SO(k)]$ (@thm:clsp-clutching). Over $S^2$ the complex bundles have a number in $\mathbb{Z}$, and $TS^2$ has the number $2$ (@prop:clsp-over-s2).
 - A fibre bundle is a Serre fibration (@lem:clsp-lifting-cubes), and a fibration has a long exact sequence of homotopy groups (@thm:clsp-homotopy-sequence). Each map is a fibration up to homotopy (@prop:clsp-path-fibration).
 - The groups $\pi_i(\mathrm{O}(k))$ and $\pi_i(\mathrm{U}(k))$ do not change with $k$ in a stable range (@prop:clsp-stable-groups). A bundle of large rank over a CW complex of small dimension splits off a trivial line (@prop:clsp-stable-range).
-- The frames $V_k(\mathbb{F}^\infty)$ form a contractible bundle over $\operatorname{Gr}_k$, so $\pi_i(\operatorname{Gr}_k) \cong \pi_{i-1}(G(k))$ (@prop:clsp-frames). The Grassmannians are the classifying spaces $BO(k)$, $BSO(k)$ and $BU(k)$ (@def:clsp-classifying-space). Stated: each topological group has a classifying space (@thm:clsp-milnor).
+- The frames $V_k(\mathbb{F}^\infty)$ form a contractible bundle over $\operatorname{Gr}_k$, so $\pi_i(\operatorname{Gr}_k) \cong \pi_{i-1}(G(k))$ (@prop:clsp-frames). The Grassmannians are the classifying spaces $BO(k)$, $BSO(k)$ and $BU(k)$ (@def:clsp-classifying-space). Stated: each topological group has a classifying space (@prop:clsp-milnor).
 - Each bundle over a compact manifold is isomorphic to a smooth bundle, and isomorphic smooth bundles are smoothly isomorphic (@prop:clsp-smooth).
 
 ## Symbols

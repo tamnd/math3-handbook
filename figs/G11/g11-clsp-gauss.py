@@ -23,6 +23,13 @@ T1 = np.cross([0.0, 0.0, 1.0], X)
 T1 /= np.linalg.norm(T1)
 T2 = np.cross(X, T1)
 assert np.allclose([X @ T1, X @ T2, T1 @ T2], 0)
+# The label x^perp sits at the point of the plane x^perp that the camera puts at (-0.25, -0.6) in the picture: left of the
+# lower half of the drawn patch, above the outline and below the equator. A search of the picture gave about 3 pt from
+# each line there.
+XP_AT = np.array([-0.25, -0.6])
+_AB = np.linalg.solve(np.column_stack([CAM.project(T1)[:2], CAM.project(T2)[:2]]), XP_AT)
+XP = _AB[0] * T1 + _AB[1] * T2
+assert np.allclose(CAM.project(XP)[:2], XP_AT) and np.abs(_AB).max() > 0.75   # outside the patch
 
 
 def F(u, v):
@@ -66,9 +73,9 @@ def gauss(a, b):
                    opacity=0.7, edge=col)
     a.arrow3(X, X + 0.65 * X, color="ink", width=1.0, label="x", pos="right")
     a.point(X, color="series1")
-    a.point(np.zeros(3), "0", pos="below", color="series2")
+    a.point(np.zeros(3), "0", pos="left", color="series2", gap=3)
     a.label(X - 0.55 * (T1 + T2), r"x + x^\perp", pos="right", color="series1", gap=3)
-    a.label(-0.75 * (T1 + T2), r"x^\perp", pos="left", color="series2", gap=3)
+    a.label(XP, r"x^\perp", pos="center", color="series2")
     for cx in (-RR, RR):
         b.circle((cx, 0), r, color="ink", width=1.0)
     b.segment((0, -1.15), (0, 1.15), color="muted", width=0.6, dash="dashed")

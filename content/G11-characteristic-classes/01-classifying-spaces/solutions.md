@@ -121,7 +121,7 @@ Their sum is $35 = \binom{7}{3}$, and the top dimension is $12 = 3 \cdot 4$, as 
 ::: solution exr:clsp-tangent-gr
 *Part (a).* Let $P(t)$ be a smooth curve in $\mathcal{P}$ with $P(0) = P$ and $P'(0) = X$. Then $X$ is symmetric, and the derivative of $P(t)^2 = P(t)$ gives $X P + P X = X$. Multiply this equation by $P$ on both sides: $2 P X P = P X P$, so $P X P = 0$. Multiply it by $I - P$ on both sides: $0 = (I - P) X (I - P)$. So
 $$ X = P X P + P X (I - P) + (I - P) X P + (I - P) X (I - P) = P X (I - P) + (I - P) X P . $$
-Let $W_P$ be the space of the symmetric $X$ of this form. Such an $X$ is fixed by $A = (I - P) X P$, since $P X (I - P) = A^T$. Here $A$ is any linear map from $Q = P \mathbb{R}^N$ to $Q^\perp$, extended by $0$ on $Q^\perp$. So $\dim W_P = k (N - k)$. By the proof of @prop:clsp-smooth, $\dim \mathcal{P} = k (N - k)$. Hence the subspace $T_P \mathcal{P}$ of $W_P$ is all of $W_P$.
+Let $W_P$ be the space of the symmetric $X$ of this form. Such an $X$ is determined by $A = (I - P) X P$, since $P X (I - P) = A^T$. Here $A$ is any linear map from $Q = P \mathbb{R}^N$ to $Q^\perp$, extended by $0$ on $Q^\perp$. So $\dim W_P = k (N - k)$. By the proof of @prop:clsp-smooth, $\dim \mathcal{P} = k (N - k)$. Hence the subspace $T_P \mathcal{P}$ of $W_P$ is all of $W_P$.
 
 *Part (b).* For $X \in T_P \mathcal{P}$ and $u \in Q$ we get $X u = (I - P) X P u$, since $(I - P) u = 0$. So $X|_Q$ maps $Q$ into $Q^\perp$. If $X|_Q = 0$, then $A = 0$ and $A^T = 0$, so $X = 0$. The dimensions agree, so $X \mapsto X|_Q$ is an isomorphism on each fibre. Near a point $P_0$ choose continuous orthonormal frames $u_1, \dots, u_k$ of $\gamma_k$ and $w_1, \dots, w_{N-k}$ of $\gamma_k^\perp$. They come from local trivializations by Gram and Schmidt. The matrix of $X|_Q$ has the entries $\langle X u_j, w_i \rangle$, which are continuous in $(P, X)$. The inverse sends a matrix $(a_{ij})$ to $\sum_{i, j} a_{ij} (w_i u_j^T + u_j w_i^T)$, which is continuous too. So the map is an isomorphism of bundles.
 :::
@@ -237,5 +237,5 @@ is a continuous bijection $U \times V_{k-1}(\mathbb{R}^{N-1}) \to q^{-1}(U)$ ove
 
 *Part (c).* The same map $q$ goes to $S^{2N-1}$, with the fibre $V_{k-1}(\mathbb{C}^{N-1})$. For local triviality use the maps $\sigma(x) = T(w, x) A_w$ of the proof of @prop:clsp-stable-groups, on the sets $\operatorname{Re} \langle w, x \rangle > 0$, with $A_w \mathbf{e}_1 = w$. For $k = 1$ the space is $S^{2N-1}$, with $\pi_i = 0$ for $i \leq 2N - 2$. For $k \geq 2$ the fibre is $V_{k-1}(\mathbb{C}^{N-1})$ with $1 \leq k - 1 \leq N - 1$. By induction its groups $\pi_i$ are $0$ for $i \leq 2(N - 1) - 2(k - 1) = 2N - 2k$. The base has $\pi_i = 0$ for $i \leq 2N - 2$. So the exact sequence gives $\pi_i(V_k(\mathbb{C}^N)) = 0$ for $i \leq 2N - 2k$. For $k = N$ this says that $\mathrm{U}(N)$ is path connected.
 
-Hatcher proves both statements with the same bundles [@hatcher2002, Examples 4.53 and 4.54, pp. 382 and 383].
+Hatcher proves both statements with the same bundles [@hatcher2002, Examples 4.53 and 4.54, pp. 381 to 383].
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.23pt" height="159.08pt" viewBox="0 0 184.23 159.08">
 <!-- figure g11-clsp-lifting from figs/G11/g11-clsp-lifting.py, function lifting; fig:clsp-lifting -->
-<metadata id="m3-figure">{"name": "g11-clsp-lifting", "source": "figs/G11/g11-clsp-lifting.py", "function": "lifting", "labels": ["fig:clsp-lifting"], "sha256": "6147cab7e37db7177781920202f04952a610cdf58d5cb46689c65eda89c1543c", "alt": "A square cut by a 4 by 4 grid, with the horizontal side labelled I to the 1 and the vertical side t. The bottom row of small squares is shaded as done. In the second row, the five vertical grid lines are thick and marked 1 at their top ends, and the four small squares between them are marked 2."}</metadata>
+<metadata id="m3-figure">{"name": "g11-clsp-lifting", "source": "figs/G11/g11-clsp-lifting.py", "function": "lifting", "labels": ["fig:clsp-lifting"], "sha256": "1a42dd5727ffab53bf1f257f0aa69d4f100d2d09d9dc1bca99507a5ec5d73810", "alt": "A square cut by a 4 by 4 grid, with the horizontal side labelled I to the 1 and the vertical side t. The bottom row of small squares is shaded as done. In the second row, the five vertical grid lines are thick and marked 1 beside their top ends, and the four small squares between them are marked 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -64,19 +64,19 @@
 <path fill="none" stroke-width="2.192" stroke="#b45309" stroke-miterlimit="10" d="M 216.54 -105.42 L 216.54 -70.27 " transform="matrix(0.994, 0, 0, -0.994, -98.507, 2.332)"/>
 <path fill="none" stroke-width="2.192" stroke="#b45309" stroke-miterlimit="10" d="M 251.69 -105.42 L 251.69 -70.27 " transform="matrix(0.994, 0, 0, -0.994, -98.507, 2.332)"/>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="10.131" y="68.527"/>
+<use xlink:href="#glyph-0-0" x="15.772" y="68.415"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="45.08" y="68.527"/>
+<use xlink:href="#glyph-0-0" x="50.691" y="68.415"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="80.027" y="68.527"/>
+<use xlink:href="#glyph-0-0" x="85.639" y="68.415"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="114.947" y="68.527"/>
+<use xlink:href="#glyph-0-0" x="120.587" y="68.415"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="149.895" y="68.527"/>
+<use xlink:href="#glyph-0-0" x="144.255" y="68.415"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-1" x="27.605" y="92.083"/>

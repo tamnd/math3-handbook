@@ -6,7 +6,7 @@ The Grassmannian $\operatorname{Gr}_k(\mathbb{F}^\infty)$ classifies the bundles
 
 Let $V_k(\mathbb{F}^\infty) \subseteq (\mathbb{F}^\infty)^k$ be the set of the orthonormal lists of $k$ vectors, the union of the $V_k(\mathbb{F}^N)$. By @lem:clsp-union-products, $(\mathbb{F}^\infty)^k$ has the final topology of the spaces $(\mathbb{F}^N)^k$. Each $V_k(\mathbb{F}^N)$ is closed in $(\mathbb{F}^N)^k$, so $V_k(\mathbb{F}^\infty)$ is closed and has the final topology of the $V_k(\mathbb{F}^N)$. Let $q(x) = \operatorname{span}(x_1, \dots, x_k)$, and let $G(k)$ be $\mathrm{O}(k)$ or $\mathrm{U}(k)$. Let $\Gamma$ be Gram and Schmidt on the space $W_k$ of Section 1.5. It is continuous on each $W_k \cap (\mathbb{F}^N)^k$, so it is continuous.
 
-::: proposition prop:clsp-frames (The bundle of frames) {lean="none: Mathlib has HomotopyGroup and Matrix.unitaryGroup, but no Grassmannian"}
+::: proposition prop:clsp-frames (The bundle of frames) {lean="none: Mathlib has HomotopyGroup and Matrix.unitaryGroup, but no Grassmannian as a topological space"}
 
 1. The space $V_k(\mathbb{F}^\infty)$ is contractible, and all its homotopy groups are $0$.
 2. The map $q \colon V_k(\mathbb{F}^\infty) \to \operatorname{Gr}_k(\mathbb{F}^\infty)$ is a fibre bundle with the fibre $G(k)$.
@@ -37,13 +37,13 @@ By @thm:clsp-classification, the homotopy classes of maps from a paracompact Hau
 
 *Complex bundles as real bundles.* The map $\mathbb{C}^\infty \to \mathbb{R}^\infty$ that sends $(z_j)$ to $(\operatorname{Re} z_1, \operatorname{Im} z_1, \operatorname{Re} z_2, \dots)$ is $\mathbb{R}$-linear and injective. By @lem:clsp-injections for the real bundle under $\gamma_k$, it gives a map $BU(k) \to BO(2k)$, which views a complex plane as a real plane of dimension $2k$. This map classifies the real bundle under each complex bundle.
 
-The names come from a general theorem, which we state without proof and do not use.
+The names come from a general result, which we state without proof and do not use.
 
-::: theorem thm:clsp-milnor (Milnor) {lean="none: Mathlib has TopologicalGroup, but no classifying space of a topological group"}
+::: proposition prop:clsp-milnor (Milnor) {lean="none: Mathlib has IsTopologicalGroup, but no classifying space of a topological group"}
 For each topological group $G$ there is a fibre bundle $G \to EG \to BG$ with $EG$ contractible.
 :::
 
-Hatcher states the theorem in this form and attributes it to Milnor [@hatcher2002, Section 4.3, p. 409]; the paper is [@milnor1956b]. We do not prove it here. For $G = \mathrm{O}(k)$ and $G = \mathrm{U}(k)$, @prop:clsp-frames gives such a bundle, with $EG = V_k(\mathbb{F}^\infty)$ and $BG = \operatorname{Gr}_k(\mathbb{F}^\infty)$.
+Hatcher states the result in this form and attributes it to Milnor [@hatcher2002, Section 4.3, p. 409]; the paper has two parts [@milnor1956a; @milnor1956b]. We do not prove it here. For $G = \mathrm{O}(k)$ and $G = \mathrm{U}(k)$, @prop:clsp-frames gives such a bundle, with $EG = V_k(\mathbb{F}^\infty)$ and $BG = \operatorname{Gr}_k(\mathbb{F}^\infty)$.
 
 ::: check chk:clsp-classifying-spaces
 

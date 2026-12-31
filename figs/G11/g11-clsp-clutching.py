@@ -1,6 +1,6 @@
 """G11, Chapter 1, fig:clsp-clutching. Clutching a bundle from two trivial pieces over the discs D_+ and D_-.
 
-The discs are drawn as vertical intervals that meet the equator at a point x, and each trivial piece D x F^k as a rectangle with the
+The discs are drawn as vertical intervals that meet the equator at a point x, and each trivial piece D x F as a rectangle with the
 base vertical and the fibre horizontal, for k = 1. Over x the point v of the fibre of the lower piece is glued to the point f(x) v of
 the fibre of the upper piece, here with f(x) = -1, so the arrows cross. The program checks that the arrows join v to -v and that they
 all meet at the middle, the image of 0.
@@ -21,8 +21,8 @@ for (p, q), v in zip(ARROWS, VS):
     m = (np.array(p) + np.array(q)) / 2
     assert np.allclose(m, (0, 0))
 
-ALT = ("Two rectangles, one above the other with a small gap. The upper one is D plus times F to the k, the lower one D minus times F "
-       "to the k. Each has a vertical base interval at its left side. The two intervals end at two dots, joined by a dotted line, "
+ALT = ("Two rectangles, one above the other with a small gap. The upper one is D plus times F, the lower one D minus times F."
+       " Each has a vertical base interval at its left side. The two intervals end at two dots, joined by a dotted line, "
        "which are the same point x of the equator. "
        "Across the gap, arrows go from points of the top edge of the lower rectangle to the points on the opposite side of the "
        "bottom edge of the upper rectangle, and they cross in the middle. The gluing is f of x equal to minus 1.")
@@ -30,7 +30,7 @@ ALT = ("Two rectangles, one above the other with a small gap. The upper one is D
 
 @figure("g11-clsp-clutching", size=(FULL, 2.2), alt=ALT)
 def clutching(a):
-    for sgn, col, name in ((1, "series1", r"D_+ \times \mathbb{F}^k"), (-1, "series2", r"D_- \times \mathbb{F}^k")):
+    for sgn, col, name in ((1, "series1", r"D_+ \times \mathbb{F}"), (-1, "series2", r"D_- \times \mathbb{F}")):
         y0, y1 = sgn * GAP, sgn * TOP
         a.region([(-HW, y0), (HW, y0), (HW, y1), (-HW, y1)], color=col, k=0.88, edge=col)
         a.segment((0, y0), (0, y1), color=col, width=0.6, dash="dashed")             # the zero section
