@@ -101,8 +101,11 @@ def region(cv):
     for p, q, forms in EDGES:
         cv.segment(xy(p), xy(q), color="ink", dash="dashed" if forms == [0] else "solid")
         mid = ((p[0] + q[0]) / 2, (p[2] + q[2]) / 2)
-        out = np.array(mid) - np.array([MEAN[0], MEAN[2]])
+        # the outer normal of the edge on the page, where a unit of gamma_1 is about twice as long as one of gamma_3
+        t = np.array([2.0 * (q[0] - p[0]), q[2] - p[2]])
+        out = np.array([t[1], -t[0]])
+        out = out if out @ [2.0 * (mid[0] - MEAN[0]), mid[1] - MEAN[2]] > 0 else -out
         lab = ", ".join(str(f) for f in forms if f) or r"\gamma_2 = \gamma_3"
-        cv.label(mid, lab, pos=float(np.degrees(np.arctan2(out[1], out[0]))), size="footnotesize", halo=True)
+        cv.label(mid, lab, pos=float(np.degrees(np.arctan2(out[1], out[0]))), gap=5, size="footnotesize")
     for v in VERTS:
         cv.point(xy(v), color="ink", r=1.4)

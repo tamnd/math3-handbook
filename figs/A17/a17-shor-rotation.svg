@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.34pt" height="169.53pt" viewBox="0 0 376.34 169.53">
 <!-- figure a17-shor-rotation from figs/A17/a17-shor-rotation.py, function rotation; fig:shor-rotation -->
-<metadata id="m3-figure">{"name": "a17-shor-rotation", "source": "figs/A17/a17-shor-rotation.py", "function": "rotation", "labels": ["fig:shor-rotation"], "sha256": "64c8f3c679f45c88b2f3ab7b6cb754e6be17abd40bb1d67707fa771b17946a56", "alt": "Two panels with the angle theta from 0 to pi/2 on the horizontal axis. Left: two curves for the rotation in the coordinates 1 and 2. The entry (1, 1) falls from 3 to 1 and the entry (2, 2) rises from 1 to 3, and a dot marks the place where the entry (1, 1) is 8/3. A flat line at 0 is the entry (3, 3). Right: the rotation in the coordinates 1 and 3. The entry (1, 1) falls from 8/3 to 0 and the entry (3, 3) rises from 0 to 8/3; they cross at 4/3 at theta = pi/4, marked by a dot. A flat line at 4/3 is the entry (2, 2)."}</metadata>
+<metadata id="m3-figure">{"name": "a17-shor-rotation", "source": "figs/A17/a17-shor-rotation.py", "function": "rotation", "labels": ["fig:shor-rotation"], "sha256": "a7a21999e8b8fd138c3b8cb3f162b3bb7d06316a98be07b67c8768d0d51d075f", "alt": "Two panels with the angle theta from 0 to pi/2 on the horizontal axis. Left: two curves for the rotation in the coordinates 1 and 2. The entry (1, 1) falls from 3 to 1 and the entry (2, 2) rises from 1 to 3, and a dot marks the place where the entry (1, 1) is 8/3. A flat line at 0 is the entry (3, 3). Right: the rotation in the coordinates 1 and 3. The entry (1, 1) falls from 8/3 to 0 and the entry (3, 3) rises from 0 to 8/3; they cross at 4/3 at theta = pi/4, marked by a dot. A flat line at 4/3 is the entry (2, 2)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -131,13 +131,12 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="3.668" y="25.167"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 53.12 18.39 L 46.96 18.39 C 46.42 18.39 45.97 18.84 45.97 19.39 L 45.97 31.71 C 45.97 32.26 46.42 32.7 46.96 32.7 L 53.12 32.7 C 53.66 32.7 54.11 32.26 54.11 31.71 L 54.11 19.39 C 54.11 18.84 53.66 18.39 53.12 18.39 Z M 53.12 18.39 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="48.655" y="23.523"/>
+<use xlink:href="#glyph-1-3" x="48.457" y="23.749"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -73.37 71.83 L -70.59 71.83 " transform="matrix(0.997, 0, 0, -0.997, 121.822, 96.904)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -73.37 71.83 L -70.59 71.83 " transform="matrix(0.997, 0, 0, -0.997, 121.624, 97.13)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="48.655" y="31.154"/>
+<use xlink:href="#glyph-1-4" x="48.457" y="31.38"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="44.977" y="161.637"/>
@@ -222,13 +221,12 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="201.124" y="25.167"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 278.19 68.2 L 272.04 68.2 C 271.49 68.2 271.05 68.65 271.05 69.2 L 271.05 81.52 C 271.05 82.07 271.49 82.51 272.04 82.51 L 278.19 82.51 C 278.74 82.51 279.18 82.07 279.18 81.52 L 279.18 69.2 C 279.18 68.65 278.74 68.2 278.19 68.2 Z M 278.19 68.2 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="273.728" y="73.332"/>
+<use xlink:href="#glyph-1-1" x="267.143" y="65.699"/>
 </g>
-<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -73.37 71.83 L -70.59 71.83 " transform="matrix(0.997, 0, 0, -0.997, 346.895, 146.713)"/>
+<path fill="none" stroke-width="0.518" stroke="#1f2328" stroke-miterlimit="10" d="M -73.37 71.83 L -70.59 71.83 " transform="matrix(0.997, 0, 0, -0.997, 340.311, 139.08)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="273.728" y="80.963"/>
+<use xlink:href="#glyph-1-4" x="267.143" y="73.33"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="258.044" y="161.637"/>

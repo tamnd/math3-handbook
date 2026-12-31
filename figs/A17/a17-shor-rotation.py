@@ -51,18 +51,18 @@ ALT = ("Two panels with the angle theta from 0 to pi/2 on the horizontal axis. L
        "they cross at 4/3 at theta = pi/4, marked by a dot. A flat line at 4/3 is the entry (2, 2).")
 
 
-def panel(cv, E, j, k, other, mark_t, mark_v, lab):
+def panel(cv, E, j, k, other, mark_t, mark_v, lab, pos, gap):
     cv.axes(0, 1.7, 0, 3.2, xlabel=r"\theta", ylabel="", xticks=[np.pi / 4, np.pi / 2],
             xticklabels=[r"\tfrac{\pi}{4}", r"\tfrac{\pi}{2}"], yticks=[1, 2, 3])
     cv.curve(np.c_[TS, E[:, j]], color="accent")
     cv.curve(np.c_[TS, E[:, k]], color="ink")
     cv.curve(np.c_[TS, E[:, other]], color="muted", dash="dashed")
-    cv.point((mark_t, mark_v), lab, pos="above right", size="footnotesize", halo=True)
+    cv.point((mark_t, mark_v), lab, pos=pos, gap=gap, size="footnotesize")
 
 
 @figure("a17-shor-rotation", size=(FULL, 2.4), panels=2, aspect="auto", alt=ALT)
 def rotation(a, b):
-    panel(a, E1, 0, 1, 2, T1, 8 / 3, r"\tfrac83")
+    panel(a, E1, 0, 1, 2, T1, 8 / 3, r"\tfrac83", "above right", 3)
     a.caption = r"$R_{12}(\theta)$ on $\operatorname{diag}(3, 1, 0)$"
-    panel(b, E2, 0, 2, 1, np.pi / 4, 4 / 3, r"\tfrac43")
+    panel(b, E2, 0, 2, 1, np.pi / 4, 4 / 3, r"\tfrac43", "above", 10)
     b.caption = r"$R_{13}(\theta)$ on $A_1$"

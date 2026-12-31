@@ -37,7 +37,7 @@ The possible spectra $\gamma$ of $A + B$ for $\alpha = (4, 1, 0)$ and $\beta = (
 For $n = 4$ the three forms are not enough. Take
 $$ \alpha = (3, 1, 0, 0) , \qquad \beta = (2, 2, 0, 0) , \qquad \gamma = (3, 3, 1, 1) . $$
 The traces agree, since $4 + 4 = 8$. The three forms of @eq:shor-three hold:
-$$ \gamma - \alpha = (0, 2, 1, 1) \prec (2, 2, 0, 0) , \quad \gamma - \beta = (1, 1, 1, 1) \prec (3, 1, 0, 0) , \quad \alpha + \beta^\uparrow = (3, 1, 2, 2) \prec (3, 3, 1, 1) . $$
+$$ \begin{aligned} \gamma - \alpha &= (0, 2, 1, 1) \prec (2, 2, 0, 0) = \beta , \\ \gamma - \beta &= (1, 1, 1, 1) \prec (3, 1, 0, 0) = \alpha , \\ \alpha + \beta^\uparrow &= (3, 1, 2, 2) \prec (3, 3, 1, 1) = \gamma . \end{aligned} $$
 For the first one, the sorted list $(2, 1, 1, 0)$ has the partial sums $2, 3, 4, 4$, and those of $\beta$ are $2, 4, 4, 4$. The other two are checked in the same way. All inequalities of @thm:wmin-weyl hold too. For example, $\gamma_2 = 3 \le \alpha_2 + \beta_1 = 3$ and $\gamma_4 = 1 \le \alpha_2 + \beta_3 = 1$.
 
 But $\gamma$ is not the spectrum of a sum. Each $A, B \in H_4$ satisfy

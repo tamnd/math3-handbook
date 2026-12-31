@@ -62,8 +62,8 @@ LAB = {p: "(" + ", ".join(map(str, p)) + ")" for p in PERMS}
 
 ALT = ("A shaded hexagon in the plane with six corners labeled by the permutations of (3, 1, 0). Inside it lie 2000 "
        "small dots, the diagonals of random complex Hermitian matrices with the eigenvalues 3, 1 and 0. The dots fill "
-       "the hexagon, more thinly near its edges, and no dot lies outside. A hollow "
-       "dot marks the center (4/3, 4/3, 4/3).")
+       "the hexagon, more thinly near its edges, and no dot lies outside. A larger "
+       "black dot marks the center (4/3, 4/3, 4/3).")
 
 
 @figure("a17-shor-hexagon", size=(FULL, 2.6), alt=ALT)
@@ -74,4 +74,4 @@ def hexagon(cv):
         q = CORNERS[p]
         d = q - CEN
         cv.point(q, LAB[p], pos=float(np.degrees(np.arctan2(d[1], d[0]))), size="footnotesize")
-    cv.point(CEN, r"(\tfrac43, \tfrac43, \tfrac43)", pos="below", hollow=True, size="footnotesize", halo=True)
+    cv.point(CEN, color="ink", r=2.6)
