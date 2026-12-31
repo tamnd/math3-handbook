@@ -2,7 +2,7 @@
 title: Partitions and spheres
 ---
 
-Two tests of dimension avoid covers. One cuts the space between pairs of closed sets, and the other extends maps into spheres. Both rest on maps into cubes that we push off a point.
+Two tests of dimension avoid covers. One cuts the space between pairs of closed sets, and the other extends maps into spheres. Both rest on maps into cubes that we push off a point (@fig:covd-partitions, @fig:covd-spheres).
 
 Let $A$ and $B$ be disjoint closed sets of a space $X$. A closed set $L \subseteq X$ is a *partition* between $A$ and $B$ when $X \setminus L = U \cup W$ with $U$ and $W$ open and disjoint, $A \subseteq U$ and $B \subseteq W$. The next chapter studies partitions in detail. For an open set $V$, the boundary is $\operatorname{Fr} V = \overline{V} \setminus V$. If $A \subseteq V$ and $\overline{V} \cap B = \varnothing$, then $\operatorname{Fr} V$ is a partition between $A$ and $B$, with $U = V$ and $W = X \setminus \overline{V}$.
 
@@ -105,7 +105,7 @@ Conversely, assume the extension property, and let $(A_1, B_1), \dots, (A_{n+1},
 :::
 
 ::: figure fig:covd-spheres {fig=g27-covd-spheres width=0.9}
-(a) A disc $X$ and a closed set $A$ made of two arcs of its boundary. (b) A map $f$ of $A$ into $S^1$, drawn as the boundary of the square $[-1, 1]^2$. The extension in the proof sends a point to the boundary along the ray from a point $c$ near the centre.
+(a) A disc $X$ and a closed set $A$ made of two arcs of its boundary. (b) The sphere $S^1$, drawn as the boundary of the square $[-1, 1]^2$, and the radial map $\rho_c$. It sends each point $y \ne c$ along the ray from $c$ through $y$ to the boundary.
 :::
 
 ::: example ex:covd-s0 (A map into S⁰ that does not extend)

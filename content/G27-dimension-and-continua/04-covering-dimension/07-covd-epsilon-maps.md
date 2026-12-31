@@ -6,7 +6,7 @@ Partitions bound the dimension of a product of compact spaces, and so of the cub
 
 ## Products of compact spaces
 
-A product of two covers of order $1$ can have order $3$. This is why the proof below works with partitions and not with products of covers.
+A product of two covers of order $1$ can have order $3$ (@fig:covd-product, and @fig:covd-epsilon-map for ε-maps). This is why the proof below works with partitions and not with products of covers.
 
 ::: figure fig:covd-product {fig=g27-covd-product width=0.9}
 (a) Three intervals cover $[0, 1]$ with order $1$. (b) Their products cover the square by nine boxes. Near the point where four boxes meet, the order is $3$, and not $1 + 1 = 2$.
@@ -94,7 +94,7 @@ By @lem:covd-polyhedron and @prop:covd-closed, $\dim Y \le n$. So $(O_i)$ has a 
 :::
 
 ::: remark rem:covd-epsilon-where (Where the hypotheses enter)
-The metric gives meaning to diameters. Compactness enters three times: the finite subcover by balls makes the nerve a finite complex, the Lebesgue number turns small fibres into a refinement, and the closed map makes the sets $O_i$ open. For normal spaces Engelking proves a form with covers in place of ε [@engelking1978, Theorem 3.2.11]: $\dim X \le n$ exactly when for each finite open cover $\mathcal{U}$ there is a map $f$ into a polyhedron of dimension at most $n$ such that each point of the polyhedron has a neighbourhood whose preimage lies in a member of $\mathcal{U}$.
+The metric gives meaning to diameters. Compactness enters three times: the finite subcover by balls makes the nerve a finite complex, the Lebesgue number turns small fibres into a refinement, and the closed map makes the sets $O_i$ open. For normal spaces Engelking proves a form with covers in place of ε [@engelking1978, Theorem 3.2.11]. It says that $\dim X \le n$ exactly when each finite open cover $\mathcal{U}$ has a map $f$ into a polyhedron of dimension at most $n$ with one property. Each point of the polyhedron has a neighbourhood whose preimage lies in a member of $\mathcal{U}$.
 :::
 
 ::: check chk:covd-epsilon-maps

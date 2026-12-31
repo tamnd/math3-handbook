@@ -17,7 +17,7 @@ title: Summary
 |---|---|---|
 | $\operatorname{ord}(\mathcal{A})$ | the order of a family: the largest $n$ such that $n + 1$ members meet | @sec:covd-definition |
 | $\dim X$ | the covering dimension of a normal space $X$ | @sec:covd-definition |
-| $\operatorname{Fr} V$ | the boundary $\overline{V} \setminus V$ of an open set $V$ | @sec:covd-partitions |
+| $\operatorname{Fr}$ | the boundary $\operatorname{Fr} V = \overline{V} \setminus V$ of an open set $V$ | @sec:covd-partitions |
 | $S^n$ | the sphere $\{ y \in I^{n+1} : \lVert y \rVert_\infty = 1 \}$, the boundary of the cube | @sec:covd-partitions |
 | $\rho_c$ | the radial map from $\mathbb{R}^{n+1} \setminus \{ c \}$ onto $S^n$ | @sec:covd-partitions |
-| $\operatorname{diam} f^{-1}(y)$ | the diameter of a fibre, less than $\varepsilon$ for an ε-map | @sec:covd-epsilon-maps |
+

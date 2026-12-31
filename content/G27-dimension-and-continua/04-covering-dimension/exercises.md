@@ -69,7 +69,7 @@ Let $\mathbb{R}_{\ell}$ be the Sorgenfrey line, with the base of the intervals $
 :::
 
 ::: exercise exr:covd-ostrand {level=4 source=engelking1978}
-Let $X$ be a normal space and $n \ge 0$. Show that $\dim X \le n$ exactly when for each finite open cover $(U_1, \dots, U_k)$ there are $n + 1$ families $(V_{i, s})_{s = 1, \dots, k}$ of open sets, $i = 1, \dots, n + 1$, such that each family consists of pairwise disjoint sets, $V_{i, s} \subseteq U_s$, and all the sets $V_{i, s}$ together cover $X$. This is Ostrand's theorem (@rem:covd-ostrand) for finite covers. Start from a partition of unity $(\varphi_t)$ dominated by a refinement of order at most $n$, and compare the values $\varphi_t(x)$.
+Let $X$ be a normal space and $n \ge 0$. Show that $\dim X \le n$ exactly when for each finite open cover $(U_1, \dots, U_k)$ there are $n + 1$ families $(V_{i, s})_{s = 1, \dots, k}$ of open sets, $i = 1, \dots, n + 1$, with three properties. Each family consists of pairwise disjoint sets, $V_{i, s} \subseteq U_s$, and all the sets $V_{i, s}$ together cover $X$. This is Ostrand's theorem (@rem:covd-ostrand) for finite covers. Start from a partition of unity $(\varphi_t)$ dominated by a refinement of order at most $n$, and compare the values $\varphi_t(x)$.
 :::
 
 ::: exercise exr:covd-order-lean {level=2 lean=true}

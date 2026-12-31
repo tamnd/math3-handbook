@@ -109,7 +109,7 @@ A closed edge is homeomorphic to $[0, 1]$, by the map $t \mapsto t_v$ of @lem:co
 
 ::: solution exr:covd-open-stars
 1. A point $t$ lies in $\operatorname{St} v$ exactly when $t_v > 0$, so it lies in as many open stars as its carrier has vertices. The carrier is a simplex. So no point lies in more open stars than a simplex has vertices. Conversely, if $\sigma$ has $p + 1$ vertices, its barycentre, with $t_v = 1/(p + 1)$ for $v \in \sigma$, lies in $p + 1$ open stars. So the order is the largest number of vertices of a simplex, minus one.
-2. Each open star is open in $\lvert N(\mathcal{U}) \rvert$, and $\varphi$ is continuous (@thm:pcpt-nerve-map), so the sets $\varphi^{-1}(\operatorname{St} s)$ are open. They cover $X$, since some coordinate of $\varphi(x)$ is positive. By part 3 of @thm:pcpt-nerve-map, $\varphi^{-1}(\operatorname{St} s) \subseteq U_s$. A simplex of the nerve is a set of members with a common point, so it has at most $n + 1$ vertices, and by part 1 a point of $\lvert N(\mathcal{U}) \rvert$ lies in at most $n + 1$ open stars. Hence a point $x$ lies in at most $n + 1$ sets $\varphi^{-1}(\operatorname{St} s)$.
+2. Each open star is open in $\lvert N(\mathcal{U}) \rvert$, and $\varphi$ is continuous (@thm:pcpt-nerve-map), so the sets $\varphi^{-1}(\operatorname{St} s)$ are open. They cover $X$, since some coordinate of $\varphi(x)$ is positive. By part 3 of @thm:pcpt-nerve-map, $\varphi^{-1}(\operatorname{St} s) \subseteq U_s$. A simplex of the nerve is a set of members with a common point, so it has at most $n + 1$ vertices. By part 1 a point of $\lvert N(\mathcal{U}) \rvert$ then lies in at most $n + 1$ open stars. Hence a point $x$ lies in at most $n + 1$ sets $\varphi^{-1}(\operatorname{St} s)$.
 :::
 
 ::: solution exr:covd-open-union
@@ -121,7 +121,7 @@ For $m = 3$ the program gives the grid orders $1, 3, 7, 15$ and the brick orders
 
 By hand for the grid: a point $x$ lies in the open interval $(k - 1, k + 1)$ exactly when $\lvert x - k \rvert < 1$. If $x$ is not an integer this holds for two integers $k$, and otherwise for one. So a point lies in at most $2^n$ open cubes, and a point with no integer coordinate, such as $(\tfrac12, \dots, \tfrac12)$, lies in $2^n$ of them. The order is $2^n - 1$.
 
-For the bricks in the plane: a point inside a row lies in at most two bricks of the row, and a point on the line between two rows lies in at most two bricks of each row. A corner of the lower row lies inside a brick of the upper row, since the upper row is shifted by $\tfrac12$, and in the same way for a corner of the upper row. So no point lies in more than three bricks, and a corner lies in three. The order is $2$. The program finds the largest set of bricks that meet two by two; by Helly's theorem on the line, such boxes have a common point.
+For the bricks in the plane: a point inside a row lies in at most two bricks of the row. A point on the line between two rows lies in at most two bricks of each row. The upper row is shifted by $\tfrac12$, so a corner of the lower row lies inside an edge of one brick of the upper row. The same holds for a corner of the upper row. So no point lies in more than three bricks, and a corner lies in three. The order is $2$. The program finds the largest set of bricks that meet two by two; by Helly's theorem on the line, such boxes have a common point.
 :::
 
 ::: solution exr:covd-epsilon-compacta
@@ -156,7 +156,7 @@ Conversely, let the families exist for each finite open cover. The sets $V_{i, s
 :::
 
 ::: solution exr:covd-order-lean
-One direction: if $s$ has $n + 2$ elements and $x$ lies in all $U_i$ with $i \in s$, then $s$ is a subset of the set of the indices of the members that contain $x$, which has at most $n + 1$ elements. The other: if $x$ lies in more than $n + 1$ members, a subset of $n + 2$ of them has $x$ in its intersection. This proof compiled with Mathlib on server3, with no errors.
+One direction: let $s$ have $n + 2$ elements, and let $x$ lie in all $U_i$ with $i \in s$. Then $s$ is a subset of the set of the indices of the members that contain $x$, and this set has at most $n + 1$ elements. The other: if $x$ lies in more than $n + 1$ members, a subset of $n + 2$ of them has $x$ in its intersection. This proof compiled with Mathlib on server3, with no errors.
 
 ```lean
 import Mathlib
