@@ -1155,6 +1155,8 @@ symbols:
         meaning: 'the logarithm operator on the circle, with the kernel -(1/4\pi) log(4 sin^2((t - s)/2))'
       - scope: C23/03-structured-populations
         meaning: 'the long-run growth rate E ln(g Y + (1 - g) \sigma) of a seed bank'
+      - scope: C23/04-sir-model
+        meaning: 'the force of infection'
       - scope: D6
         meaning: 'the ring of symmetric functions over Z in the variables x_1, x_2, ...'
         concept: ring-of-symmetric-functions
@@ -1229,6 +1231,8 @@ symbols:
         concept: rank-generating-polynomial
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the number of regions of a real arrangement \mathcal{A}, as R(\mathcal{A})'
+      - scope: C23/04-sir-model
+        meaning: 'the reproduction number after the force $\Lambda$'
   - latex: '\operatorname{off}(.)'
     meaning: the square root of the sum of the squares of the entries of a matrix off its diagonal
     concept: rayleigh-quotient
@@ -1815,6 +1819,8 @@ symbols:
         meaning: 'the size of a circuit, its number of gates'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of bits of the state'
+      - scope: C23/04-sir-model
+        meaning: 'the susceptible fraction'
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -1890,6 +1896,8 @@ symbols:
         concept: h-space
       - scope: C23/01-single-population
         meaning: 'the death rate of one individual'
+      - scope: C23/04-sir-model
+        meaning: 'the rate of births and of deaths'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1903,6 +1911,8 @@ symbols:
         meaning: the given function of a renewal equation
       - scope: C13/01-monte-carlo-integration
         meaning: 'the normal quantile $\Phi^{-1}(1 - a/2)$ of an interval with the level $1 - a$'
+      - scope: C23/04-sir-model
+        meaning: 'the final size, the fraction infected in the end'
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -1954,6 +1964,8 @@ symbols:
         meaning: 'the intrinsic growth rate, the per capita growth rate of a small population'
       - scope: C23/03-structured-populations
         meaning: 'the growth rate \ln \lambda, or the root of the continuous Euler-Lotka equation'
+      - scope: C23/04-sir-model
+        meaning: 'the recovered fraction, and later the growth rate at the start'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -2105,6 +2117,8 @@ symbols:
         scope: A1
       - scope: D15/05-random-walks-electrical
         meaning: 'the current flow'
+      - scope: C23/04-sir-model
+        meaning: 'the infected fraction'
   - latex: '\mathbb{C}'
     macro: \C
     meaning: the complex numbers
@@ -2279,6 +2293,8 @@ symbols:
         meaning: 'the slice \{ z'' : (z'', 0) \in \Omega \} of an open set by the hyperplane z_n = 0'
       - scope: G24/08-complex-coordinates
         meaning: 'the cube root of unity \cos 120^\circ + i\sin 120^\circ'
+      - scope: C23/04-sir-model
+        meaning: 'the angular frequency of the swings'
       - scope: D6
         meaning: 'the involution of the ring of symmetric functions with \omega(e_n) = h_n'
         concept: omega-involution
@@ -3073,6 +3089,8 @@ symbols:
         meaning: 'the exponent sum of a braid; in the group algebra of a group, the neutral element'
       - scope: G16/10-non-squeezing
         meaning: 'the loop e(t) = (e^{-2\pi it}, 0, ..., 0)'
+      - scope: C23/04-sir-model
+        meaning: 'the efficacy of a vaccine'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -3326,6 +3344,8 @@ symbols:
         meaning: 'the surface area nV(K[n-1], B) of a convex body K, as S(K)'
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the sum of (-1)^{|A|} r_N(A) over the subsets A of the ground set of a matroid N, as S(N)'
+      - scope: C23/04-sir-model
+        meaning: 'the uninfected fraction after the force $\Lambda$'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -3392,6 +3412,8 @@ symbols:
         meaning: 'the noise rate in T_{1 - gamma} f'
       - scope: C23/03-structured-populations
         meaning: 'the stochastic growth rate of a product of random matrices'
+      - scope: C23/04-sir-model
+        meaning: 'the rate of recovery'
       - scope: C13/04-importance-sampling
         meaning: 'the Cramér root, the positive root of $\mathbb{E} e^{\gamma X} = 1$'
   - latex: '\Gamma(x)'
@@ -6520,6 +6542,8 @@ symbols:
       - scope: G26/10-polar-bodies
         meaning: 'the Santaló point of a convex body K, as s(K)'
         concept: santalo-point
+      - scope: C23/04-sir-model
+        meaning: 'the spectral abscissa, the largest real part of an eigenvalue'
   # D11 Olympiad Combinatorics, Chapter 10
   - latex: 'B'
     meaning: the number of lattice points on the boundary of a lattice polygon
@@ -7213,6 +7237,8 @@ symbols:
         meaning: 'the least value of I(p, W) + s d(p, W) over all test channels W, as A(s)'
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the polynomial \sum_i a_i z^{n-i} of a string a of n bits, as A(z)'
+      - scope: C23/04-sir-model
+        meaning: 'the rate of infection at the age $\tau$ of an infection'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -8423,6 +8449,8 @@ symbols:
         concept: bernstein-constant
       - scope: C23/02-competing-species
         meaning: 'the effect of the second next species in the May-Leonard system'
+      - scope: C23/04-sir-model
+        meaning: 'the rate of infection'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -12485,6 +12513,8 @@ symbols:
         meaning: 'the carrying capacity of a population'
       - scope: C23/03-structured-populations
         meaning: 'the next generation matrix F(I - S)^{-1}'
+      - scope: C23/04-sir-model
+        meaning: 'the next-generation matrix $F V^{-1}$'
       - scope: G25/02-desargues-coordinates
         meaning: the kernel of the translation group of a plane
         concept: kernel-of-translations
@@ -13050,6 +13080,8 @@ symbols:
         concept: conventional-radiocarbon-age
       - scope: C23/03-structured-populations
         meaning: 'the part of a projection matrix for births'
+      - scope: C23/04-sir-model
+        meaning: 'the matrix of the new infections'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -13146,6 +13178,8 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'the almost complex structure of a Riemann surface'
         concept: almost-complex-structure
+      - scope: C23/04-sir-model
+        meaning: 'the solution of the linear equation near $s = 1$'
   # T4 Elliptic Curves, Chapter 3
   - latex: '\psi_{.}'
     meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
@@ -13558,10 +13592,15 @@ symbols:
         meaning: 'the potential of the weight Z_s'
       - scope: C23/03-structured-populations
         meaning: 'the matrix of the rates of death and of moves in a stage model'
+      - scope: C23/04-sir-model
+        meaning: 'the matrix of the other changes'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
     volume: N7
+    local:
+      - scope: C23/04-sir-model
+        meaning: 'the susceptible part of the endemic equilibrium'
   # N7 Functional Analysis, Chapter 4
   - latex: 'X^{**}'
     meaning: the bidual of a normed space X, the dual of its dual
@@ -13837,6 +13876,8 @@ symbols:
         meaning: 'the constant pressure in a crack'
       - scope: N23/10-laplace-transform
         meaning: 'the symbol of Heaviside for the derivative d/dt'
+      - scope: C23/04-sir-model
+        meaning: 'the coverage of a vaccine'
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -14709,6 +14750,8 @@ symbols:
         meaning: 'a lift of Frobenius, an endomorphism of the sheaf of functions of a lift modulo p^2'
       - scope: C23/03-structured-populations
         meaning: 'the births G(t) to the females that are alive at the time 0'
+      - scope: C23/04-sir-model
+        meaning: 'the map of the final size in groups'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -15876,6 +15919,8 @@ symbols:
         meaning: 'the growth law, the per capita growth rate as a function of the size'
       - scope: C23/03-structured-populations
         meaning: 'the fraction of the seeds that germinate in a year'
+      - scope: C23/04-sir-model
+        meaning: 'the density of the generation interval'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -16216,6 +16261,8 @@ symbols:
         concept: canonical-solution-rh
       - scope: D15/03-randomized-hashing
         meaning: 'the number of bits of a Bloom filter that remain 0'
+      - scope: C23/04-sir-model
+        meaning: 'the susceptibility of a person chosen at random'
   - latex: 'h_s'
     meaning: a one-parameter group of maps of the configuration space, with the parameter s
     volume: C8
@@ -16995,6 +17042,8 @@ symbols:
         meaning: 'the region of \mathcal{S}_n where x_1 > x_2 > \dots > x_n > x_1 - 1'
       - scope: C23/03-structured-populations
         meaning: 'the net reproductive number \rho(F(I - S)^{-1}) of a projection matrix F + S'
+      - scope: C23/04-sir-model
+        meaning: 'the basic reproduction number'
   # N9 Partial Differential Equations, Chapter 3
   - latex: 'M_u(x, r)'
     meaning: the mean of u over the sphere of radius r with center x
@@ -17307,6 +17356,8 @@ symbols:
         meaning: 'the positive eigenfunction of the operator K^T with the transposed kernel'
       - scope: C23/03-structured-populations
         meaning: 'the reproductive values, the left Perron vector of a projection matrix'
+      - scope: C23/04-sir-model
+        meaning: 'the variance of $X$'
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -25676,6 +25727,16 @@ symbols:
     volume: C23
   - latex: 'c^*'
     meaning: 'the limit of e^{-rt} B(t) in the renewal theorem'
+    volume: C23
+  # C23 Mathematical Biology, Chapter 4
+  - latex: 'i_{.}'
+    meaning: 'the infected fraction at the time or in the limit that the index names, as i_0 at the time 0'
+    volume: C23
+  - latex: 'I^*'
+    meaning: 'the infected part of the endemic equilibrium'
+    volume: C23
+  - latex: 'z^*'
+    meaning: 'the positive solution of z = G(z)'
     volume: C23
   # D15 Randomized Algorithms, Chapter 8
   - latex: '\Gamma[.]'

@@ -8946,6 +8946,76 @@
   home: C23/03-structured-populations/08-popm-random-environment
   prerequisites: [kolmogorov-strong-law, jensen-inequality-measure]
   mathlib: none
+- id: final-size-equation
+  term:
+    en: final size equation
+    vi: phương trình quy mô cuối cùng
+  forms:
+    en: [final size equations]
+    vi: [các phương trình quy mô cuối cùng]
+  home: C23/04-sir-model/02-sirm-final-size
+  prerequisites: [sir-model, basic-reproduction-number]
+  mathlib: none
+- id: epidemic-overshoot
+  term:
+    en: epidemic overshoot
+    vi: sự vượt ngưỡng của dịch bệnh
+  forms:
+    en: [epidemic overshoots]
+    vi: [sự vượt ngưỡng]
+  home: C23/04-sir-model/02-sirm-final-size
+  prerequisites: [final-size-equation]
+  mathlib: none
+- id: age-of-infection-model
+  term:
+    en: age-of-infection model
+    vi: mô hình theo tuổi lây nhiễm
+  forms:
+    en: [age-of-infection models, age of infection model]
+    vi: [các mô hình theo tuổi lây nhiễm]
+  home: C23/04-sir-model/03-sirm-kermack-mckendrick
+  prerequisites: [sir-model, basic-reproduction-number]
+  mathlib: none
+- id: generation-interval
+  term:
+    en: generation interval
+    vi: khoảng thế hệ
+  forms:
+    en: [generation intervals]
+    vi: [các khoảng thế hệ]
+  home: C23/04-sir-model/04-sirm-growth-rate
+  prerequisites: [age-of-infection-model, renewal-equation]
+  mathlib: none
+- id: endemic-equilibrium
+  term:
+    en: endemic equilibrium
+    vi: điểm cân bằng lưu hành
+  forms:
+    en: [endemic equilibria]
+    vi: [các điểm cân bằng lưu hành]
+  home: C23/04-sir-model/05-sirm-endemic
+  prerequisites: [sir-model, lyapunov-function]
+  mathlib: none
+- id: next-generation-matrix
+  term:
+    en: next-generation matrix
+    vi: ma trận thế hệ kế tiếp
+  forms:
+    en: [next generation matrix, next-generation matrices, next generation matrices]
+    vi: [các ma trận thế hệ kế tiếp]
+  home: C23/04-sir-model/06-sirm-next-generation
+  prerequisites: [spectral-radius, irreducible-matrix, basic-reproduction-number, linearization]
+  mathlib: none
+- id: herd-immunity-threshold
+  term:
+    en: herd immunity threshold
+    vi: ngưỡng miễn dịch cộng đồng
+  forms:
+    en: [herd immunity thresholds]
+    vi: [các ngưỡng miễn dịch cộng đồng]
+  home: C23/04-sir-model/08-sirm-heterogeneity
+  prerequisites: [basic-reproduction-number, final-size-equation]
+  mathlib: none
 - id: work-normalized-variance
   term:
     en: work-normalized variance
