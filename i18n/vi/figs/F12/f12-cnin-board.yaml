@@ -1,0 +1,19 @@
+# The labels of figs/F12/f12-cnin-board.py in Vietnamese.
+'1': '1'
+'2': '2'
+'3': '3'
+'26': '26'
+'34': '34'
+'39': '39'
+'0': '0'
+'4': '4'
+'8': '8'
+'5': '5'
+'24': '24'
+'first class': 'loại thứ nhất'
+'second class': 'loại thứ hai'
+'third class': 'loại thứ ba'
+'measures': 'số đấu'
+'first move': 'bước thứ nhất'
+alt:
+  f12-cnin-board: "Hai bảng que tính đặt cạnh nhau, mỗi bảng có ba cột và bốn hàng. Từ trên xuống, các hàng là thóc loại thứ nhất, loại thứ hai và loại thứ ba, rồi đến số đấu. Trên bảng bên trái, các cột từ trái sang phải ghi 1, 2, 3, 26; rồi 2, 3, 1, 34; rồi 3, 2, 1, 39. Cột phải được tô màu. Trên bảng bên phải, sau bước thứ nhất, các cột ghi 0, 4, 8, 39; rồi 0, 5, 1, 24; rồi 3, 2, 1, 39. Một mũi tên đi từ bảng bên trái sang bảng bên phải."

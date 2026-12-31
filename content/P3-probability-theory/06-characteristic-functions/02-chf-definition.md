@@ -12,6 +12,9 @@ $$ \varphi_X(t) = \mathbb{E}\big[e^{itX}\big] = \mathbb{E}[\cos tX] + i \, \math
 We also write $\varphi_\mu$ for it, since it depends only on the law.
 :::
 
+::: lean def:chf-characteristic
+:::
+
 ::: proposition prop:chf-basic (Basic properties)
 Let $\varphi$ be the characteristic function of $X$. Then:
 
@@ -28,6 +31,9 @@ Let $\varphi$ be the characteristic function of $X$. Then:
 $$ \lvert \varphi(t + h) - \varphi(t) \rvert = \big\lvert \mathbb{E}\big[e^{itX} (e^{ihX} - 1)\big] \big\rvert \le \mathbb{E}\lvert e^{ihX} - 1 \rvert . $$
 The right side does not depend on $t$. As $h \to 0$, $e^{ihX} - 1 \to 0$ at each point, with $\lvert e^{ihX} - 1 \rvert \le 2$. By the bounded convergence theorem (@cor:mct-bounded), applied to $\lvert e^{ihX} - 1 \rvert$ along any sequence $h_n \to 0$, the right side tends to $0$.
 4. $e^{it(aX + b)} = e^{itb} e^{i(at)X}$, and $e^{itb}$ is a constant.
+:::
+
+::: lean prop:chf-basic
 :::
 
 Part 4 says that a shift multiplies $\varphi$ by a factor of the modulus $1$, and a scaling stretches the variable $t$. Part 2 shows that $\varphi$ is real when $X$ and $-X$ have the same law.
@@ -63,6 +69,9 @@ The second step uses $\phi'(x) = -x \phi(x)$, and the third integrates by parts 
 The Cauchy case needs the inversion formula, and @ex:chf-laplace-cauchy proves it.
 :::
 
+::: lean prop:chf-table
+:::
+
 With @prop:chf-basic, the table gives more laws. The normal law $N(m, s^2)$ is the law of $m + sZ$, so its characteristic function is $e^{itm - s^2 t^2/2}$. The uniform law on $[a, b]$ has $(e^{itb} - e^{ita}) / (it(b - a))$.
 
 @fig:chf-table shows two facts that hold in general. First, the smoother the density, the faster $\varphi$ falls: the uniform density has jumps and $\sin t / t$ falls like $1/t$, while the normal density is smooth and $e^{-t^2/2}$ falls fast. Second, a law that lives on the integers has $e^{2\pi i k} = 1$ for each integer $k$, so $\varphi(t + 2\pi) = \varphi(t)$. Its characteristic function never tends to $0$, and the Bernoulli and Poisson curves return to the modulus $1$ at $t = 2\pi$.
@@ -83,11 +92,14 @@ If $X$ and $Y$ are independent, then $\varphi_{X+Y} = \varphi_X \varphi_Y$. For 
 First let $Z = g(X)$ and $W = h(Y)$ be bounded complex random variables, with Borel functions $g$ and $h$. Write $Z = U + iV$ and $W = U' + iV'$. Then $ZW = UU' - VV' + i(UV' + VU')$. Each product pairs a bounded function of $X$ with a bounded function of $Y$, so by @prop:indep-mean-product its mean is the product of the means. Collecting the terms gives $\mathbb{E}[ZW] = \mathbb{E}[Z] \, \mathbb{E}[W]$. Apply this with $Z = e^{itX}$ and $W = e^{itY}$, since $e^{it(X+Y)} = e^{itX} e^{itY}$ by @lem:chf-complex-exp. For $n$ variables, use induction: $X_1 + \cdots + X_{n-1}$ is independent of $X_n$ by @thm:indep-grouping.
 :::
 
+::: lean prop:chf-sum
+:::
+
 So the sum of independent Poisson variables with the means $\lambda$ and $\kappa$ has the characteristic function $e^{(\lambda + \kappa)(e^{it} - 1)}$. Once we know that $\varphi$ fixes the law (@thm:chf-uniqueness), this proves that the sum is Poisson with the mean $\lambda + \kappa$.
 
 ## Checking the table by simulation
 
-::: algorithm alg:chf-empirical (The empirical characteristic function)
+::: algorithm alg:chf-empirical (The empirical characteristic function) {lean="none: checked by the Go tests"}
 Given a sample $x_1, \ldots, x_n$ and a real $t$, return the mean of the points $e^{itx_j}$, computed as the mean of $\cos tx_j$ plus $i$ times the mean of $\sin tx_j$.
 
 ```go file=examples/P3/charfn/charfn.go region=empirical

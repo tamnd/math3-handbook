@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/S6-decimals-and-percent/08-metric-system/solutions.md
-source_hash: "34e68bc3"
+source_hash: "6eda8e67"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Cây bút chì dài 63 mm hay 6.3 cm. Chiếc lá bắt đầu ở 10 mm và k�
 :::
 
 ::: solution exr:metric-order
-Theo xăng-ti-mét, các độ dài là 120, 105, 115, 90 và 130. Vậy thứ tự là 0.9 m, 105 cm, 1150 mm, 1.2 m, 1 m và 3 dm.
+Theo xăng-ti-mét, các độ dài là 120, 105, 115, 90 và 130. Vậy thứ tự là 0.9 m, 105 cm, 1150 mm, 1.2 m, 1 m 3 dm.
 :::
 
 ::: solution exr:metric-relay

@@ -75,7 +75,7 @@ We use this theorem without proof. For a polynomial that factors as in @thm:pgr-
 ::: example ex:pgr-ivt (Locating a root)
 Show that $p(x) = x^3 - 2x - 5$ has a root between 2 and 3, and find it to one decimal place.
 
-By the rational root theorem (@thm:rrt-rational-root) the only candidates are $\pm 1$ and $\pm 5$, and none of them is a root. So we cannot factor $p$ with rational roots. But $p(2) = 8 - 4 - 5 = -1 < 0$ and $p(3) = 27 - 6 - 5 = 16 > 0$. By @thm:pgr-ivt there is a root between 2 and 3. Now halve the interval: $p(2.1) = 9.261 - 4.2 - 5 = 0.061 > 0$. So the root lies between 2 and 2.1, and $p(2.09) \approx -0.051 < 0$ puts it between 2.09 and 2.1. To one decimal place, the root is 2.1. @fig:pgr-ivt shows the graph.
+By the rational root theorem (@thm:rrt-rational-root) the only candidates are $\pm 1$ and $\pm 5$, and none of them is a root. So we cannot factor $p$ with rational roots. But $p(2) = 8 - 4 - 5 = -1 < 0$ and $p(3) = 27 - 6 - 5 = 16 > 0$. By @thm:pgr-ivt there is a root between 2 and 3. Now make the interval smaller: $p(2.1) = 9.261 - 4.2 - 5 = 0.061 > 0$. So the root lies between 2 and 2.1, and $p(2.09) \approx -0.051 < 0$ puts it between 2.09 and 2.1. To one decimal place, the root is 2.1. @fig:pgr-ivt shows the graph.
 :::
 
 ::: figure fig:pgr-ivt {fig=s17-pgr-ivt width=0.6}

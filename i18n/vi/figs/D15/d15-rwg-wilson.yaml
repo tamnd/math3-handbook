@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-rwg-wilson.py in Vietnamese.
+alt:
+  d15-rwg-wilson: "Ba bản của lưới 3 nhân 3 cạnh nhau, với các đỉnh 0, 1, 2 ở hàng trên, 3, 4, 5 ở hàng giữa và 6, 7, 8 ở hàng dưới; gốc 4 ở trung tâm được khoanh tròn. Bên trái: các mũi tên màu xám cho thấy bước ngẫu nhiên 0, 3, 0, 1, 4, và các cạnh màu đen cho thấy nhánh 0, 1, 4. Ở giữa: các mũi tên màu xám cho thấy bước ngẫu nhiên 2, 5, 8, 7, 4, và cây màu đen bây giờ có thêm nhánh 2, 5, 8, 7, 4. Bên phải: các mũi tên màu xám cho thấy bước ngẫu nhiên 3, 6, 7, và cây màu đen, bây giờ có thêm nhánh 3, 6, 7, tới được cả chín đỉnh."

@@ -1,0 +1,11 @@
+key: crouzeix2007
+type: article
+authors: [Michel Crouzeix]
+title: Numerical range and functional calculus in Hilbert space
+journal: Journal of Functional Analysis
+volume: 244
+year: 2007
+pages: 668-690
+doi: 10.1016/j.jfa.2006.10.013
+open: false
+note: Proves that the norm of p(A) is at most 11.08 times the maximum of |p| on the numerical range of A.

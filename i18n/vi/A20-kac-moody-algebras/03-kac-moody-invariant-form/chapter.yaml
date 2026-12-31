@@ -1,0 +1,9 @@
+title: "Dạng song tuyến bất biến"
+budget: 22
+concepts: [standard-invariant-form, normalized-invariant-form, null-root, canonical-central-element, kac-moody-weyl-vector, restricted-module-kac-moody, kac-moody-casimir-operator]
+figures: [a20-ivbf-opening, a20-ivbf-cartan, a20-ivbf-induction, a20-ivbf-pairing, a20-ivbf-light-cone, a20-ivbf-casimir, a20-ivbf-singular]
+sources: [kac1990, carter2005, kac1974, casimir1931, killing1888]
+source: content/A20-kac-moody-algebras/03-kac-moody-invariant-form/chapter.yaml
+source_hash: "c6423410"
+translator: agent
+reviewed_by: ""

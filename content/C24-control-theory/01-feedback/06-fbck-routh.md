@@ -63,7 +63,7 @@ For $n = 1$, the root of $a_0 s + a_1$ is $-a_1 / a_0$, so $p$ is Hurwitz if and
 @fig:fbck-roots follows the roots of $p_t$ for $p = s^4 + 2 s^3 + 3 s^2 + 4 s + 1$.
 
 ::: figure fig:fbck-roots {fig=c24-fbck-roots width=0.85}
-Left: the roots of $p_t = (1 - t) s^4 + 2 s^3 + (3 - 2 t) s^2 + 4 s + 1$ for $0 \le t < 1$. The dots are the roots of $p$, at $t = 0$, and the rings are the roots of $q = 2 s^3 + s^2 + 4 s + 1$. One real root runs to $-\infty$. Right: the shaded box, enlarged. No path meets the imaginary axis.
+(a) The roots of $p_t = (1 - t) s^4 + 2 s^3 + (3 - 2 t) s^2 + 4 s + 1$ for $0 \le t < 1$. The dots are the roots of $p$, at $t = 0$, and the rings are the roots of $q = 2 s^3 + s^2 + 4 s + 1$. One real root runs to $-\infty$. (b) The shaded box, enlarged. No path meets the imaginary axis.
 :::
 
 ## Hurwitz's minors

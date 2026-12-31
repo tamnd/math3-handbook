@@ -2,7 +2,7 @@
 title: The doubling time
 ---
 
-In Chapter 1 a quantity doubled at each step: the grains of rice on a chessboard, or a culture of bacteria that split every 20 minutes. Most quantities in nature grow by another factor in each unit of time, such as 1.15 in an hour or 1.05 in a year. They still double, but after a time that we must compute. We prove that this time does not depend on the start.
+In Chapter 1 a quantity doubled at each step: the grains of rice on a chessboard, or a culture of bacteria that split every 20 minutes. Many quantities grow by another fixed factor in each unit of time, such as 1.15 in an hour or 1.05 in a year. They still double, but after a time that we must compute. We prove that this time does not depend on the start.
 
 ## The same time from every start
 
@@ -48,7 +48,7 @@ $$ Q(t) = a \cdot 2^{t/T} \qquad \text{for every real number } t. $$
 By @thm:hlf-doubling, $b^T = 2$. Raise both sides to the power $\frac1T$, and use the law of a power of a power (@thm:rexp-laws): $b = \left(b^T\right)^{1/T} = 2^{1/T}$. So $b^t = \left(2^{1/T}\right)^t = 2^{t/T}$, and $Q(t) = a \cdot 2^{t/T}$.
 :::
 
-The exponent $\frac{t}{T}$ counts the doublings in the time $t$. In 10 hours, the culture of @ex:hlf-culture doubles $\frac{10}{4.96} \approx 2.02$ times, and grows by the factor $2^{2.02} \approx 4.05$.
+The exponent $\frac{t}{T}$ counts the doublings in the time $t$. In 10 hours, the culture of @ex:hlf-culture doubles $\frac{10}{4.96} \approx 2.02$ times, and grows by the factor $2^{10/T} = 1.15^{10} \approx 4.05$.
 
 ## The doubling time from two measurements
 

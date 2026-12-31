@@ -8,7 +8,7 @@ A walk steps up with the probability $0.6$ and down with the probability $0.4$. 
 The walk with up steps of probability $0.6$, cut at its first visit $\tau$ to $3$, from numpy seed $13$. (a) One path: the part before $\tau$ in grey, and $20$ steps after $\tau$ in colour. (b) The frequencies of $X_{\tau + 20} - X_\tau$ in $10\,000$ runs, with the law of the walk after $20$ steps from $0$ as dots. They differ by at most $0.006$.
 :::
 
-::: theorem thm:mkv-strong-markov (Strong Markov property)
+::: theorem thm:mkv-strong-markov (Strong Markov property) {lean="none: the proof needs the shift of a path and the simple Markov property for the shifted path, which this library has not stated yet"}
 Let $(X_n)$ be the canonical chain with the kernel $P$ and the initial law $\mu$, and let $\tau$ be a stopping time for $(\mathcal{F}_n)$. For each bounded measurable $F$ on $\Omega$ and each $A \in \mathcal{F}_\tau$,
 $$ \mathbb{E}_\mu\big[F \circ \theta_\tau ; A \cap \{\tau < \infty\}\big] = \mathbb{E}_\mu\big[\mathbb{E}_{X_\tau}[F] ; A \cap \{\tau < \infty\}\big] . $$
 So given $\mathcal{F}_\tau$ and $\tau < \infty$, the path $X \circ \theta_\tau = (X_\tau, X_{\tau + 1}, \ldots)$ has the law $\mathbb{P}_{X_\tau}$.
@@ -39,6 +39,9 @@ is a martingale for $(\mathcal{F}_n)$.
 $M_n$ is bounded by $(2n + 2) \sup \lvert f \rvert$ and adapted. Its increment is $M_{n+1} - M_n = f(X_{n+1}) - Pf(X_n)$, and part 3 of @prop:mkv-kernel-compose gives $\mathbb{E}[f(X_{n+1}) \mid \mathcal{F}_n] = Pf(X_n)$.
 :::
 
+::: lean prop:mkv-chain-martingale
+:::
+
 The operator $P - I$ plays the part of a derivative: $f(X_n)$ drifts at the rate $(Pf - f)(X_n)$. A function with $Pf = f$ on a set $D$ is harmonic on $D$, and then $f(X_n)$ has no drift while the chain is in $D$.
 
 ::: proposition prop:mkv-harmonic-hitting (Harmonic functions and hitting)
@@ -48,6 +51,9 @@ $$ f(x) = \mathbb{E}_x\big[f(X_{H_A})\big] . $$
 
 ::: proof
 The increment $f(X_{(n+1) \wedge H_A}) - f(X_{n \wedge H_A})$ is $\mathbf{1}_{\{H_A > n\}} (M_{n+1} - M_n)$, with $M$ from @prop:mkv-chain-martingale, since $Pf(X_n) = f(X_n)$ on $\{H_A > n\}$. The event $\{H_A > n\}$ lies in $\mathcal{F}_n$, so this is a martingale transform (@thm:mart-transform). So $\mathbb{E}_x[f(X_{n \wedge H_A})] = f(x)$. As $n \to \infty$, $f(X_{n \wedge H_A}) \to f(X_{H_A})$ on $\{H_A < \infty\}$, and bounded convergence gives the formula.
+:::
+
+::: lean prop:mkv-harmonic-hitting
 :::
 
 For a walk on $\{0, \ldots, 6\}$ with up steps of probability $p$ and $A = \{0, 6\}$, let $f(0) = 0$ and $f(6) = 1$. With $r = (1 - p)/p \ne 1$, the function $f(i) = (r^i - 1)/(r^6 - 1)$ is harmonic on $\{1, \ldots, 5\}$, and the walk reaches $A$ almost surely. So $f(i) = \mathbb{P}_i(\text{reach } 6 \text{ before } 0)$, the gambler's ruin of P1, @prop:gamblers-ruin. The Go function `HitBefore` runs $10^5$ walks with $p = 0.4$ and seed $2$. It finds $0.0490$, $0.2285$ and $0.6355$ from $1$, $3$ and $5$, against the exact $0.04812$, $0.22857$ and $0.63459$ of `HitExact`.

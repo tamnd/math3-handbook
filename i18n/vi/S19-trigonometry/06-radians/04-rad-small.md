@@ -1,7 +1,7 @@
 ---
 title: "Góc nhỏ"
 source: content/S19-trigonometry/06-radians/04-rad-small.md
-source_hash: "cfeb104a"
+source_hash: "d6d19d5e"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Tam giác $OAP$ nằm bên trong hình quạt, và hình quạt nằm bên trong
 (a) Tam giác $OAP$ có diện tích $\frac12\sin x$. (b) Hình quạt $OAP$ có diện tích $\frac12 x$. (c) Tam giác $OAT$ có diện tích $\frac12\tan x$. Mỗi hình nằm bên trong hình kế tiếp.
 :::
 
-Chứng minh cần góc tính bằng radian, vì nó dùng diện tích $\frac12 x$ của hình quạt. Với đơn vị độ, phát biểu này sai: $\sin 30^\circ = 0.5$, nhỏ hơn 30 rất nhiều.
+Chứng minh cần góc tính bằng radian, vì nó dùng diện tích $\frac12 x$ của hình quạt. Với đơn vị độ, phát biểu này sai: $\tan 30^\circ \approx 0.577$, không lớn hơn 30.
 
 ::: corollary cor:rad-sin-bound (Sin không vượt quá góc)
 Với mọi số thực $x$, $|\sin x| \le |x|$, dấu bằng chỉ xảy ra khi $x = 0$.

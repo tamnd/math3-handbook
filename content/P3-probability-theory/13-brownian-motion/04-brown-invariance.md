@@ -23,6 +23,9 @@ The increments $B_n - B_{n-1}$ are independent $N(0, 1)$, so $B_n / n \to 0$ alm
 $$ \Big\lvert \frac{B_t}{t} \Big\rvert \le \frac{\lvert B_n \rvert + R_n}{n} \to 0 . $$
 :::
 
+::: lean prop:brown-lln
+:::
+
 ## The invariance theorem
 
 ::: theorem thm:brown-invariance (Invariance of Brownian motion)
@@ -43,6 +46,9 @@ In each case the new family is a linear image of $B$ at finitely many times, so 
 4. For $s, t > 0$, $st \min(1/s, 1/t) = st / \max(s, t) = \min(s, t)$. The path is continuous for $t > 0$. At $0$, put $u = 1/t$: then $X_t = B_u / u \to 0$ as $t \to 0$, almost surely, by @prop:brown-lln.
 :::
 
+::: lean thm:brown-invariance
+:::
+
 Part 2 is **Brownian scaling**, the fact behind @fig:brown-scaling. It turns questions about long times into questions on $[0, 1]$. For instance, let $M_t = \max_{s \le t} B_s$. Then $M_t = \sqrt{t} \max_{s \le 1} t^{-1/2} B_{ts}$, and the last maximum is that of a Brownian motion on $[0, 1]$. So
 $$ \mathbb{P}(M_t \ge a) = \mathbb{P}\big(M_1 \ge a / \sqrt{t}\big) . $$ {#eq:brown-max-scaling}
 In the same way, the time $\tau_a = \inf\{t : B_t = a\}$ of the first visit to $a > 0$ has the law of $a^2 \tau_1$. A level twice as far takes four times as long.
@@ -53,6 +59,9 @@ Time inversion moves the behaviour of $B$ near $t = 0$ to its behaviour near $t 
 
 ::: proposition prop:brown-blumenthal (Blumenthal's zero-one law)
 Let $\mathcal{F}_{0+} = \bigcap_{t > 0} \sigma(B_s : s \le t)$. Each event in $\mathcal{F}_{0+}$ has the probability $0$ or $1$.
+:::
+
+::: lean prop:brown-blumenthal
 :::
 
 We do not prove this here. The proof uses the Markov property at the time $0+$ and is in P4 [@morters2010, Theorem 2.7]. Compare it with Kolmogorov's zero-one law (@thm:indep-kolmogorov-01), which concerns independent variables.

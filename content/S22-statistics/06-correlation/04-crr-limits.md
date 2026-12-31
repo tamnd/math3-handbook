@@ -35,7 +35,7 @@ Set I is a cloud about a line, and $r$ describes it well. Set II lies on a smoot
 In S13 an [[outlier]] was a value that lies far from the other values of a list. In a scatter plot, a point can be far from the cloud although each of its two values is ordinary.
 
 ::: example ex:crr-hot-day (A day with few sales)
-Add a 13th day to the drinks data: a day of 34 degrees on which the shop sold only 60 drinks, perhaps because the road was closed. The temperature 34 is within the range of the other days, and so is the number 60 almost. But the point lies far below the cloud. The correlation falls from 0.966 to 0.469, as in @fig:crr-outlier.
+Add a 13th day to the drinks data: a day of 34 degrees on which the shop sold only 60 drinks, perhaps because the road was closed. The temperature 34 is within the range of the other days, but 60 is far below the smallest number of the other days, 95. The point lies far below the cloud. With 100 drinks, both values would be within the range of the other days, and the point would still lie far below the cloud. The correlation falls from 0.966 to 0.469, as in @fig:crr-outlier.
 :::
 
 ::: figure fig:crr-outlier {fig=s22-crr-outlier width=1}

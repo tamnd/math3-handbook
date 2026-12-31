@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S16-euclidean-geometry/01-what-is-a-proof/solutions.md
-source_hash: "dc3f0a92"
+source_hash: "79317825"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:prf-why
-1. Có, 16, miễn là không có ba đường thẳng nào đi qua cùng một điểm.
+1. Có, 16, miễn là không có ba đường thẳng nào đi qua cùng một điểm bên trong đường tròn.
 2. $41^2 + 41 + 41 = 41 \cdot 43 = 1763$. Đó không phải là số nguyên tố.
 3. Không: một phép đo không có trong danh sách các lý do. Có: một định nghĩa là một lý do.
 :::

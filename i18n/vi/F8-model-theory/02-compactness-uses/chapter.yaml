@@ -1,9 +1,9 @@
 title: "Tính compact và các ứng dụng đầu tiên"
-budget: 31
+budget: 36
 concepts: [universal-theory, inductive-theory, orderable-group, explicit-definition, implicit-definition, beth-definability, infinite-ramsey-theorem, indiscernible-sequence]
 figures: [f8-cpct-opening, f8-cpct-steps, f8-cpct-extension, f8-cpct-slope, f8-cpct-universal, f8-cpct-sandwich, f8-cpct-amalgam, f8-cpct-interpolant, f8-cpct-ramsey]
 sources: [ramsey1930, godel1930, szpilrajn1930, levi1942, debruijn1951, henkin1953, beth1953, robinson1956, ehrenfeuchtmostowski1956, losuszko1957, craig1957, chang1959, lyndon1959, appel1977, robertson1997, hodges1993, marker2002, tentziegler2012, mathlib2026]
 source: content/F8-model-theory/02-compactness-uses/chapter.yaml
-source_hash: "826be4af"
+source_hash: "918665de"
 translator: agent
 reviewed_by: ""

@@ -32,6 +32,9 @@ $$ n (1 - \varphi(t / n^{1/\alpha})) = c_\alpha \lvert t \rvert^\alpha - \alpha 
 since the integral over $[0, \lvert s \rvert]$ tends to $0$. By @prop:chf-sum and part 4 of @prop:chf-basic, $S_n / n^{1/\alpha}$ has the characteristic function $\varphi(t/n^{1/\alpha})^n = (1 - c_n/n)^n$ with $c_n \to c_\alpha \lvert t \rvert^\alpha$. By @lem:clt-exp-limit, this tends to $e^{-c_\alpha \lvert t \rvert^\alpha}$. The limit is continuous at $0$, so @thm:chf-levy-continuity gives the convergence in law. For the last claim, $e^{-c \lvert t \rvert^\alpha}$ is the characteristic function of $(c/c_\alpha)^{1/\alpha} W$ if $W$ is the limit.
 :::
 
+::: lean thm:lind-stable
+:::
+
 The constant has the closed form $c_\alpha = \Gamma(1 - \alpha) \cos(\pi \alpha / 2)$ for $\alpha \ne 1$, and $c_1 = \pi/2$ [@feller1971]. So $c_{1/2} = \sqrt{\pi/2}$ and $c_{3/2} = \sqrt{2\pi}$. The Go program computes @eq:lind-stable-constant with a series and Simpson's rule and checks these values.
 
 The proof also explains the slow convergence for $\alpha = 1.5$. On $[0, \lvert s \rvert]$, $1 - \cos u \approx u^2/2$, so the integral there is about $\lvert s \rvert^{2 - \alpha}/(2(2 - \alpha))$, and
@@ -42,6 +45,9 @@ The correction falls like $n^{1 - 2/\alpha}$, which is $n^{-1/3}$ for $\alpha = 
 
 ::: definition def:lind-stable (Stable law)
 Let $\mu$ be a law on $\mathbb{R}$ that is not a point mass. Then $\mu$ is a **stable law** if, for independent $X, X_1, X_2, \ldots$ with the law $\mu$ and for each $n \ge 1$, there are $a_n > 0$ and $b_n \in \mathbb{R}$ such that $X_1 + \cdots + X_n$ has the law of $a_n X + b_n$.
+:::
+
+::: lean def:lind-stable
 :::
 
 The normal laws are stable, with $a_n = \sqrt{n}$. The law with the characteristic function $e^{-c \lvert t \rvert^\alpha}$, $0 < \alpha \le 2$, is stable with $a_n = n^{1/\alpha}$ and $b_n = 0$, since $(e^{-c \lvert t \rvert^\alpha})^n = e^{-c \lvert n^{1/\alpha} t \rvert^\alpha}$. It is called the symmetric stable law with the index $\alpha$. For $\alpha = 2$ it is a normal law, and for $\alpha = 1$ it is a Cauchy law (@prop:chf-table). One can show that $a_n = n^{1/\alpha}$ for some $\alpha \in (0, 2]$ for every stable law [@feller1971]. @fig:lind-stable shows the densities, which we compute from @prop:chf-density.
@@ -56,6 +62,9 @@ Let $X$ have the characteristic function $e^{-c \lvert t \rvert^\alpha}$ with $c
 
 ::: proof
 If $\mathbb{E} X^2 < \infty$, then $\mathbb{E} X = 0$ by symmetry, and @cor:chf-second-order gives $(1 - \varphi(t))/t^2 \to \mathbb{E} X^2 / 2 < \infty$ as $t \to 0$. But $1 - e^{-c \lvert t \rvert^\alpha} \ge c \lvert t \rvert^\alpha / 2$ for small $t$, and $\lvert t \rvert^{\alpha - 2} \to \infty$. If $\mathbb{E} \lvert X \rvert < \infty$, then $\lvert 1 - \varphi(t) \rvert \le \lvert t \rvert \, \mathbb{E} \lvert X \rvert$, since $\lvert e^{iu} - 1 \rvert \le \lvert u \rvert$. For $\alpha < 1$ this contradicts the same lower bound, since $\lvert t \rvert^{\alpha - 1} \to \infty$.
+:::
+
+::: lean prop:lind-stable-moments
 :::
 
 More precisely, $\mathbb{P}(X > x)$ falls like $x^{-\alpha}$, as in panel (b), and so $\mathbb{E} \lvert X \rvert^p < \infty$ exactly when $p < \alpha$.

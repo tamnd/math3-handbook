@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-popu-ricker.py in Vietnamese.
+alt:
+  c23-popu-ricker: "Một khung từ 0 đến 3 theo x và từ 0 đến 2.2 theo y. Hai đường thẳng cắt nhau tại điểm (1, 1): đường chéo y = x và đường thẳng đi xuống y = 2 - x. Hai đường cong hình bướu bắt đầu tại gốc tọa độ, lên tới đỉnh rồi hạ về phía 0. Mỗi đường nằm trong hình nêm giữa hai đường thẳng ở cả hai phía của 1. Đường cong với r = 2 chạm đường thẳng đi xuống tại (1, 1). Một đường bậc thang từ x = 0.2 giữa đường cong với r = 1.5 và đường chéo xoắn vào điểm (1, 1)."

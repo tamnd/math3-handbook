@@ -1,7 +1,7 @@
 ---
 title: Tia phân giác là một quỹ tích
 source: content/S16-euclidean-geometry/04-isosceles-and-bisectors/06-iso-angle-bisector.md
-source_hash: "931a1c86"
+source_hash: "6bde5333"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,10 +43,12 @@ Cho $\angle AOB$ là một góc, và $P \ne O$ là một điểm. Gọi $F$ và 
 | 6. Tia $OP$ là tia phân giác | 5, $P$ nằm trong góc, và @exr:prf-bisector-unique |
 :::
 
-Vậy bên trong một góc, tia phân giác là quỹ tích các điểm cách đều hai cạnh của góc, miễn là các chân đường vuông góc rơi trên hai cạnh đó.
+Vậy bên trong một góc, tia phân giác là quỹ tích các điểm cách đều hai đường thẳng chứa hai cạnh của góc. Chứng minh của (b) dùng việc các chân đường vuông góc rơi trên hai cạnh. Nhận xét sau xét các điểm còn lại.
 
 ::: remark rem:iso-feet (Khi nào các chân rơi trên hai cạnh)
-Điều kiện về các chân trong (b) chỉ cần cho góc tù. Nếu $\angle AOB \le 90^\circ$ và $P$ nằm trong góc thì cả hai chân đều nằm trên hai cạnh; @exr:iso-feet-on-arms yêu cầu chứng minh điều này. Với một góc tù, lấy $P$ nằm trong góc, ở xa và gần cạnh $OA$. Chân đường vuông góc kẻ từ nó đến đường thẳng $OB$ có thể rơi trên tia đối của tia $OB$. Khi đó $P$ có thể cách đều hai đường thẳng mà không nằm trên tia phân giác.
+Điều kiện về các chân trong (b) làm cho chứng minh ngắn gọn. Nếu $\angle AOB \le 90^\circ$ và $P$ nằm trong góc thì cả hai chân đều nằm trên hai cạnh; @exr:iso-feet-on-arms yêu cầu chứng minh điều này. Với một góc tù, lấy $P$ nằm trong góc, gần cạnh $OA$. Khi đó chân $F$ của nó nằm trên cạnh $OA$, nhưng chân $G$ của nó trên đường thẳng $OB$ có thể rơi trên tia đối của tia $OB$, và bước 5 trong chứng minh của (b) không còn đúng.
+
+Một điểm như vậy không bao giờ cách đều hai đường thẳng, nên (b) cũng đúng khi không có điều kiện đó. Giả sử $PF = PG$. Các bước 1 đến 4 vẫn đúng, và $\angle FOP = \angle GOP$. Ở đây $\angle FOP = \angle AOP$, nhưng $\angle GOP$ là góc kề bù của $\angle POB$. Vậy $\angle AOP + \angle POB = 180^\circ$. Điều này sai, vì tổng đó bằng $\angle AOB < 180^\circ$. Nếu $G$ là điểm $O$ thì $PG = OP$ là cạnh huyền của tam giác vuông $OFP$, nên ta cũng có $PG \ne PF$.
 :::
 
 Nếu ta đo khoảng cách đến toàn bộ các đường thẳng $OA$ và $OB$, không phải đến các tia, thì quỹ tích lớn hơn. Hai đường thẳng cắt nhau tại $O$ tạo thành bốn góc, và các điểm cách đều hai đường thẳng là các điểm của hai đường thẳng chia đôi bốn góc này. Hai đường phân giác này vuông góc với nhau, vì nửa một góc cộng với nửa góc bù của nó bằng $90^\circ$.

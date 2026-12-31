@@ -1,7 +1,7 @@
 ---
 title: Giải bất phương trình
 source: content/S11-expressions-and-equations/10-inequalities/03-solving-inequalities.md
-source_hash: "d8728a48"
+source_hash: "05480129"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Hãy nghĩ một số. Nhân nó với $3$ rồi trừ đi $4$. Kết quả nh�
 ::: lean def:ine-linear
 :::
 
-Vậy $3x - 4 < 11$, $-2x + 1 \ge 7$ và $5 - x \ge 2x + 8$ là các bất phương trình bậc nhất. Ta giải chúng như giải phương trình bậc nhất, thêm một quy tắc: một bước biến đổi với số âm thì đảo dấu.
+Vậy $3x - 4 < 11$, $-2x + 1 \ge 7$ và $5 - x \ge 2x + 8$ là các bất phương trình bậc nhất. Ta giải chúng như giải phương trình bậc nhất, thêm một quy tắc: khi ta nhân hoặc chia hai vế cho một số âm, dấu bị đảo.
 
 ::: example ex:ine-solve-1 (Giải $3x - 4 < 11$)
 Bước 1. Cộng $4$ vào hai vế: $3x < 15$.

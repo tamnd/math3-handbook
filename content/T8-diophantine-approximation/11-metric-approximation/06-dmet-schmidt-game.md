@@ -35,7 +35,7 @@ Let $0 < \alpha < 1$. If $S_1, S_2, \dots$ are $\alpha$-winning, then $\bigcap_j
 :::
 
 ::: proof
-Let Bob play with $\beta$, and number the moves of Alice by $1, 2, 3, \dots$. Alice uses the moves $1, 3, 5, \dots$ for $S_1$, the moves $2, 6, 10, \dots$ for $S_2$, and in general the moves $k \equiv 2^{j-1} \pmod{2^j}$ for $S_j$. Between two moves for $S_j$ there are $2^j - 1$ other moves of Alice and $2^j$ moves of Bob. Together they multiply the radius by $\beta_j = \beta(\alpha\beta)^{2^j-1}$. So the moves for $S_j$ belong to a game for $S_j$ with the numbers $\alpha$ and $\beta_j$, in which everything between them counts as one move of Bob. Alice follows a winning strategy of this game. The games for all $j$ have the same result $\xi$, and it lies in every $S_j$.
+Let Bob play with $\beta$, and number the moves of Alice by $1, 2, 3, \dots$. Alice uses the moves $1, 3, 5, \dots$ for $S_1$, the moves $2, 6, 10, \dots$ for $S_2$, and in general the moves $k \equiv 2^{j-1} \pmod{2^j}$ for $S_j$. Between two consecutive moves for $S_j$ there are $2^j - 1$ other moves of Alice and $2^j$ moves of Bob. Together they multiply the radius by $\beta_j = \beta(\alpha\beta)^{2^j-1}$. So the moves for $S_j$ belong to a game for $S_j$ with the numbers $\alpha$ and $\beta_j$, in which everything between them counts as one move of Bob. Alice follows a winning strategy of this game. The games for all $j$ have the same result $\xi$, and it lies in every $S_j$.
 
 For $S + t$ Alice moves all intervals by $-t$, and plays for $S$.
 :::

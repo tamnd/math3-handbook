@@ -1,7 +1,7 @@
 ---
 title: "Các tam giác đặc biệt và các tam giác có cạnh nguyên"
 source: content/S16-euclidean-geometry/07-pythagoras-three-ways/05-pyt-special.md
-source_hash: "b95120e7"
+source_hash: "53231320"
 translator: agent
 reviewed_by: ""
 ---

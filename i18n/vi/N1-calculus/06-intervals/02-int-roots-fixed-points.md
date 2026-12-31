@@ -1,14 +1,14 @@
 ---
 title: Nghiệm và điểm bất động
 source: content/N1-calculus/06-intervals/02-int-roots-fixed-points.md
-source_hash: "6ed84446"
+source_hash: "eacf286c"
 translator: agent
 reviewed_by: ""
 ---
 
 Định lý giá trị trung gian biến một câu hỏi về sự tồn tại thành việc tìm hai giá trị trái dấu. Mục này dùng định lý ba lần: cho nghiệm của đa thức, cho điểm bất động của ánh xạ, và cho các dây cung nằm ngang của một đồ thị.
 
-Một đa thức bậc chẵn có thể không có nghiệm thực, như $x^2 + 1$. Một đa thức bậc lẻ thì luôn có. Với $p(x) = x^3 - 10x^2 - 5$, các giá trị tại $0$, $1$ và $5$ đều âm, nhưng khi $x$ lớn, số hạng $x^3$ lớn hơn tổng các số hạng còn lại, nên ở đó $p(x) > 0$. Khi $x$ âm và có trị tuyệt đối lớn, $x^3$ âm và một lần nữa lớn hơn phần còn lại, nên $p(x) < 0$.
+Một đa thức bậc chẵn có thể không có nghiệm thực, như $x^2 + 1$. Một đa thức bậc lẻ thì luôn có. Với $p(x) = x^3 - 10x^2 - 5$, các giá trị tại $0$, $1$ và $5$ đều âm, nhưng khi $x$ lớn, số hạng $x^3$ lớn hơn tổng các số hạng còn lại, nên ở đó $p(x) > 0$. Khi $x$ âm và có trị tuyệt đối lớn, $x^3$ âm và trị tuyệt đối của nó lại lớn hơn trị tuyệt đối của tổng các số hạng còn lại, nên $p(x) < 0$.
 
 ::: proposition prop:odd-degree-root (Đa thức bậc lẻ có nghiệm thực)
 Cho $p(x) = c_n x^n + c_{n-1} x^{n-1} + \dots + c_0$ với $n$ lẻ và $c_n \ne 0$. Khi đó $p(c) = 0$ với một số thực $c$ nào đó.

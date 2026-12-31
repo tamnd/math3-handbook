@@ -16,7 +16,7 @@ P. C. Fishburn chứng minh @thm:odm-fishburn năm 1970 [@fishburn1970]; cuốn 
 
 ## Đi tiếp từ đây
 
-Chương 4 chuyển sang dàn, và Chương 5 dùng số chiều và cận theo độ rộng của chương này. Ngoài cuốn sách này, cuốn D20 *Mở rộng tuyến tính và số chiều của tập sắp thứ tự*, đang được lên kế hoạch, đi tiếp từ chương này. Nó bàn về số chiều của các tập sắp thứ tự phẳng và của các tập sắp thứ tự có độ rộng cây bị chặn, và về số chiều địa phương và số chiều Boole.
+Chương 4 chuyển sang dàn, và Chương 5 dùng số chiều và cận theo độ rộng của chương này. Ngoài cuốn sách này, cuốn D20 *Mở rộng tuyến tính và số chiều của thứ tự*, đang được lên kế hoạch, đi tiếp từ chương này. Nó bàn về số chiều của các tập sắp thứ tự phẳng và của các tập sắp thứ tự có độ rộng cây bị chặn, và về số chiều địa phương và số chiều Boole.
 
 ## Sách khác
 

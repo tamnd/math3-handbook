@@ -1,0 +1,5 @@
+# The labels of figs/D15/d15-skch-count-min.py in Vietnamese.
+'row 1': 'hàng 1'
+'row 2': 'hàng 2'
+alt:
+  d15-skch-count-min: "Một bảng có 2 hàng và 3 cột, các cột được đánh số 0, 1, 2 ở phía trên và các hàng có tên hàng 1 và hàng 2 ở bên trái. Hàng 1 chứa 12 với các chữ cái a và c, 2 với e, và 6 với b và d. Hàng 2 chứa 4 với d và e, 7 với b và c, và 9 với a. Ô 12 của hàng 1 và ô 7 của hàng 2, tức là các ô của chữ cái c, được tô màu và có viền đậm."

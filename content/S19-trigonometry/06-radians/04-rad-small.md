@@ -23,7 +23,7 @@ The triangle $OAP$ lies inside the sector, and the sector lies inside the triang
 (a) The triangle $OAP$ with the area $\frac12\sin x$. (b) The sector $OAP$ with the area $\frac12 x$. (c) The triangle $OAT$ with the area $\frac12\tan x$. Each shape lies inside the next one.
 :::
 
-The proof needs the angle in radians, because it uses the area $\frac12 x$ of the sector. In degrees the statement is false: $\sin 30^\circ = 0.5$, which is much smaller than 30.
+The proof needs the angle in radians, because it uses the area $\frac12 x$ of the sector. In degrees the statement is false: $\tan 30^\circ \approx 0.577$, which is not larger than 30.
 
 ::: corollary cor:rad-sin-bound (The sine is at most the angle)
 For every real number $x$, $|\sin x| \le |x|$, with equality only for $x = 0$.

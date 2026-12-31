@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S22-statistics/01-studies-experiments/summary.md
-source_hash: "bb56a7cf"
+source_hash: "4e4b0578"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,4 +16,4 @@ reviewed_by: ""
 8. Trong một nghiên cứu quan sát, các đối tượng tự chọn nhóm của mình. Một biến gây nhiễu khác nhau giữa các nhóm và ảnh hưởng đến kết quả; nó có thể tạo ra sự khác biệt giữa các nhóm ngay cả khi can thiệp không tạo ra khác biệt nào.
 9. Tỉ lệ của một nhóm là trung bình có trọng số của các tỉ lệ trong từng mức của một biến. Hai nhóm có tỉ lệ bằng nhau trong từng mức thì chênh nhau $(a - b)(q_1 - q_2)$.
 10. Một thí nghiệm có đối chứng ngẫu nhiên hóa xếp các đối tượng vào các nhóm một cách ngẫu nhiên. Giả dược và thiết kế mù đôi loại bỏ tác động của sự kỳ vọng và của sự phán đoán.
-11. Phân nhóm ngẫu nhiên xếp trung bình một nửa số đối tượng có bất kỳ đặc điểm nào vào mỗi nhóm, cho mọi đặc điểm cùng một lúc. Vì vậy chỉ có thí nghiệm ngẫu nhiên hóa mới có thể chỉ ra quan hệ nhân quả.
+11. Phân nhóm ngẫu nhiên xếp trung bình một nửa số đối tượng có bất kỳ đặc điểm nào vào mỗi nhóm, cho mọi đặc điểm cùng một lúc. Vì vậy thí nghiệm ngẫu nhiên hóa là cách đáng tin cậy nhất để chỉ ra quan hệ nhân quả.

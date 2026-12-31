@@ -1,7 +1,7 @@
 ---
 title: "Phương vị"
 source: content/S19-trigonometry/03-heights-distances/03-hgt-bearings.md
-source_hash: "0d4e5d27"
+source_hash: "aa9dc327"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Trên bản đồ hoặc trên biển, một hướng được cho bởi một g
 Như vậy hướng đông có phương vị $090^\circ$, hướng nam có phương vị $180^\circ$ và hướng tây có phương vị $270^\circ$. @fig:hgt-bearing cho thấy các phương vị $060^\circ$ và $300^\circ$. Ba chữ số giúp tránh nhầm lẫn khi một số được đọc qua vô tuyến: “không sáu không” không thể bị nghe thành “sáu trăm”.
 
 ::: figure fig:hgt-bearing {fig=s19-hgt-bearing width=0.85}
-(a) Tia $AB$ được quay $60^\circ$ theo chiều kim đồng hồ từ hướng bắc: phương vị của $B$ từ $A$ là $060^\circ$. (b) Phương vị $300^\circ$ chỉ về hướng tây bắc, lệch $60^\circ$ về phía tây so với hướng bắc.
+(a) Tia $AB$ được quay $60^\circ$ theo chiều kim đồng hồ từ hướng bắc: phương vị của $B$ từ $A$ là $060^\circ$. (b) Phương vị $300^\circ$ chỉ về phía giữa hướng tây và hướng tây bắc, lệch $60^\circ$ về phía tây so với hướng bắc.
 :::
 
 ::: pitfall pit:hgt-clockwise (Phương vị và góc trong mặt phẳng)

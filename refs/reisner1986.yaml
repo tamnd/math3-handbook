@@ -1,0 +1,12 @@
+key: reisner1986
+type: article
+authors: [Shlomo Reisner]
+title: "Zonoids with minimal volume-product"
+journal: Mathematische Zeitschrift
+volume: 192
+number: 3
+year: 1986
+pages: 339-346
+doi: 10.1007/bf01164009
+open: false
+note: Proves the lower bound 4^n/n! for the volume product of zonoids.

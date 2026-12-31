@@ -1,0 +1,11 @@
+key: kanenelsonwoodruff2010
+type: inproceedings
+authors: [Daniel M. Kane, Jelani Nelson, David P. Woodruff]
+title: An optimal algorithm for the distinct elements problem
+booktitle: 29th ACM SIGMOD-SIGACT-SIGART Symposium on Principles of Database Systems (PODS)
+publisher: ACM
+year: 2010
+pages: 41-52
+doi: 10.1145/1807085.1807094
+open: false
+note: Estimates the number of distinct items within a factor 1 + epsilon in O(epsilon^-2 + log n) bits, which matches the known lower bounds.

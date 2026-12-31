@@ -1,0 +1,5 @@
+title: Growth of a single population
+budget: 36
+concepts: [per-capita-growth-rate, carrying-capacity, allee-effect, maximum-sustainable-yield, ricker-map, beverton-holt-map, hutchinson-delay-equation, demographic-stochasticity]
+figures: [c23-popu-census, c23-popu-harvest, c23-popu-cusp, c23-popu-ricker, c23-popu-delay, c23-popu-extinction]
+sources: [pearlreed1920, census2002, census2011, verhulst1838, malthus1798, murray2002, smith2011, cull1981, ludwigjonesholling1978, kendall1948, ricker1954, hutchinson1948, wright1955, may1976, vandenbergjaquette2018, banhelyi2014, mathlib2026]

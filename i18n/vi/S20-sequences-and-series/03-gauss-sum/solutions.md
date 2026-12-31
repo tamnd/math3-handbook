@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S20-sequences-and-series/03-gauss-sum/solutions.md
-source_hash: "a11435eb"
+source_hash: "42bf7718"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,7 +86,7 @@ $a_1 = S_1 = 3$, $a_2 = S_2 - S_1 = 4$ và $a_3 = S_3 - S_2 = 6$. Các hiệu 1 
 :::
 
 ::: solution exr:gau-pass
-$S_n = \frac{n(4 + 3(n - 1))}{2} = \frac{n(3n + 1)}{2}$. Từ $3n^2 + n - 2000 = 0$, nghiệm dương là $\frac{-1 + \sqrt{24\,001}}{6} \approx 25.6$. Vậy $n = 26$: $S_{25} = 950$ và $S_{26} = 1027$.
+$S_n = \frac{n(4 + 3(n - 1))}{2} = \frac{n(3n + 1)}{2}$. Từ $3n^2 + n - 2000 = 0$, nghiệm dương là $\frac{-1 + \sqrt{24\,001}}{6} \approx 25.65$. Vậy $n = 26$: $S_{25} = 950$ và $S_{26} = 1027$.
 :::
 
 ::: solution exr:gau-saving

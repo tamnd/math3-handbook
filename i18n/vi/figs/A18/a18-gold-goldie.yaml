@@ -1,0 +1,10 @@
+# The labels of figs/A18/a18-gold-goldie.py in Vietnamese.
+'$R\text{ semiprime, left Goldie}$': '$R\text{ nửa nguyên tố, Goldie trái}$'
+'$\text{regular } c \in E \subseteq_e R$': '$c\text{ chính quy} \in E \subseteq_e R$'
+'$\text{Ore condition}$': '$\text{điều kiện Ore}$'
+'$Q\text{ semisimple}$': '$Q\text{ nửa đơn}$'
+'$\text{Step 1}$': '$\text{Bước 1}$'
+'$\text{Step 2}$': '$\text{Bước 2}$'
+'$\text{Step 3}$': '$\text{Bước 3}$'
+alt:
+  a18-gold-goldie: "Một sơ đồ gồm năm ô. Hàng trên: R nửa nguyên tố và Goldie trái, rồi Sing của R bằng 0, rồi một phần tử chính quy c trong mỗi iđêan trái cốt yếu E. Một mũi tên mang nhãn Bước 1 đi xuống ô điều kiện Ore, và một mũi tên mang nhãn Bước 2 đi sang trái tới ô Q nửa đơn. Một mũi tên mang nhãn Bước 3 đi từ ô Q nửa đơn quay lại ô đầu tiên."

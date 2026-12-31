@@ -1,7 +1,7 @@
 ---
 title: Sự hội tụ của các biểu đồ tần suất
 source: content/P3-probability-theory/05-weak-convergence/01-wconv-histograms.md
-source_hash: "6e74da7d"
+source_hash: "b66db965"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,6 +33,9 @@ Cho $A$ là tập mọi giá trị $(k - np)/\sqrt{np(1-p)}$ với $n \ge 1$ và
 Mỗi $X_n$ nhận giá trị trong $A$. Tập $A$ đếm được, và phân phối chuẩn có mật độ, nên nó gán cho mỗi điểm, và do đó cho mỗi tập đếm được, xác suất $0$.
 :::
 
+::: lean prop:wconv-lattice
+:::
+
 Vậy các phân phối $\mu_n$ của $X_n$ không hội tụ đến phân phối chuẩn $\mu$ theo nghĩa $\mu_n(B) \to \mu(B)$ với mọi tập Borel $B$. Kỳ vọng của các hàm liên tục bị chặn mới là phép thử đúng.
 
 ## Định nghĩa
@@ -43,6 +46,9 @@ Cho $(S, d)$ là một không gian mêtric với σ-đại số Borel $\mathcal{
 Các phân phối $\mu_n$ trên $S$ *hội tụ yếu* đến một phân phối $\mu$, viết là $\mu_n \Rightarrow \mu$, nếu
 $$ \int_S f \, d\mu_n \to \int_S f \, d\mu \qquad \text{với mỗi } f \in C_b(S) . $$ {#eq:wconv-weak}
 Các phần tử ngẫu nhiên $X_n$ và $X$ của $S$ *hội tụ theo phân phối*, viết là $X_n \Rightarrow X$, nếu các phân phối của chúng hội tụ yếu: $\mathbb{E}[f(X_n)] \to \mathbb{E}[f(X)]$ với mỗi $f \in C_b(S)$.
+:::
+
+::: lean def:wconv-weak
 :::
 
 Các biến $X_n$ có thể nằm trên các không gian xác suất khác nhau, vì chỉ các phân phối của chúng tham gia vào định nghĩa. N6 định nghĩa sự hội tụ yếu của các độ đo hữu hạn theo cùng cách (@def:rmk-weak-convergence). Tên gọi “yếu” xuất phát từ giải tích hàm: đó là sự hội tụ của $\mu_n$ khi được thử với từng hàm $f$ một.
@@ -67,6 +73,9 @@ $$ g = \sum_{i=1}^k f(x_i) \, \mathbf{1}_{(x_{i-1}, x_i]} , \qquad \int g \, d\m
 Vế phải hội tụ đến $\int g \, d\mu$, vì mỗi $x_i$ nằm trong $D$. Trên $(a, b]$ ta có $|f - g| \le \varepsilon$, và bên ngoài khoảng đó $|f - g| = |f| \le M$. Vậy
 $$ \Big| \int f \, d\mu_n - \int g \, d\mu_n \Big| \le \varepsilon + M \big( F_n(a) + 1 - F_n(b) \big) , $$
 và điều tương tự đúng với $\mu$. Khi $n \to \infty$, vế phải hội tụ đến $\varepsilon + M(F(a) + 1 - F(b)) < \varepsilon + 2M\varepsilon$. Do đó $\limsup_n |\int f \, d\mu_n - \int f \, d\mu| \le 2\varepsilon(1 + 2M)$. Vì $\varepsilon$ tùy ý, $\int f \, d\mu_n \to \int f \, d\mu$.
+:::
+
+::: lean prop:wconv-cdf
 :::
 
 Vậy mọi kết quả của P1 về hội tụ theo phân phối đều đúng cho hội tụ yếu trên đường thẳng, và ngược lại. Định lý giới hạn trung tâm (@thm:clt) là một phát biểu về hội tụ yếu. Trong P1, @prop:clt-polya đã chỉ ra rằng sự hội tụ của $F_n$ là đều khi $F$ liên tục. Độ lớn của khoảng cách đều này, tức khoảng cách Kolmogorov, sẽ trở lại ở @sec:wconv-slutsky.

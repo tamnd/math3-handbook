@@ -1,7 +1,7 @@
 ---
 title: "Các tiêu chuẩn cho xấp xỉ tốt nhất"
 source: content/N23-special-functions-asymptotics-approximation/12-best-uniform-approximation/03-chba-alternation.md
-source_hash: "777a07aa"
+source_hash: "687e32dc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Khi nào $p \in V$ là xấp xỉ tốt nhất của $f$? Chỉ những điểm mà tại đó sai số đạt cực trị mới quyết định điều này. Nếu một hàm $q \in V$ có cùng dấu với sai số tại mọi điểm ấy, thì $p + tq$ tốt hơn với $t > 0$ nhỏ. Nếu không có hàm $q$ nào như vậy, thì $p$ là tốt nhất. Điều này đúng với mỗi không gian tuyến tính, dù có hay không có điều kiện Haar.
 
-::: theorem thm:chba-kolmogorov (Tiêu chuẩn Kolmogorov) {lean="none: Mathlib không có tiêu chuẩn nào cho xấp xỉ đều tốt nhất; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-kolmogorov (Tiêu chuẩn Kolmogorov)
 Cho $V \subseteq C(K)$ là một không gian tuyến tính, $f \in C(K)$ và $p \in V$. Đặt $E = \{ x \in K : |f(x) - p(x)| = \lVert f - p \rVert \}$. Khi đó $p$ là một xấp xỉ tốt nhất của $f$ trong $V$ khi và chỉ khi
 $$ \min_{x \in E} \, (f(x) - p(x)) \, q(x) \le 0 \qquad \text{với mỗi } q \in V . $$ {#eq:chba-kolmogorov}
 Đây là **tiêu chuẩn Kolmogorov**.
@@ -26,6 +26,9 @@ Vậy $\lVert f - u \rVert \ge d$, và $p$ là tốt nhất.
 Bây giờ giả sử @eq:chba-kolmogorov không đúng với một $q \in V$ nào đó. Khi đó $e q > 0$ trên $E$, và theo @lem:chba-descent ta có $\lVert f - (p + tq) \rVert < d$ với $t > 0$ nhỏ. Vậy $p$ không phải là tốt nhất.
 :::
 
+::: lean thm:chba-kolmogorov
+:::
+
 @fig:chba-kolmogorov minh họa tiêu chuẩn này cho các đường thẳng.
 
 ::: figure fig:chba-kolmogorov {fig=n23-chba-kolmogorov width=1}
@@ -34,7 +37,7 @@ Tiêu chuẩn Kolmogorov cho $f = e^x$ và các đường thẳng. (a) Sai số 
 
 Tiêu chuẩn nói về mọi $q \in V$. Đối với một không gian hữu hạn chiều, tiêu chuẩn này có một dạng hữu hạn. Ta cần một bổ đề về các tổ hợp lồi, tức là các tổng $\sum \lambda_i s_i$ với $\lambda_i \ge 0$ và $\sum \lambda_i = 1$.
 
-::: lemma lem:chba-hull (Một dạng tuyến tính hoặc một tổ hợp) {lean="none: Mathlib có định lý Carathéodory dưới tên convexHull_eq_union và định lý tách dưới tên geometric_hahn_banach_point_closed; bổ đề này sẽ có cùng với tệp Lean của tập này"}
+::: lemma lem:chba-hull (Một dạng tuyến tính hoặc một tổ hợp)
 Cho $S \subset \mathbb{R}^n$ compact và khác rỗng. Khi đó có đúng một trong hai điều sau xảy ra.
 
 1. Có một $y \in \mathbb{R}^n$ sao cho $y \cdot s > 0$ với mọi $s \in S$.
@@ -51,7 +54,10 @@ Cả hai điều không thể cùng xảy ra, vì khi đó $\sum \lambda_i \, y 
 Nếu $0 \in H$ thì điều 2 xảy ra. Nếu $0 \notin H$, gọi $y$ là một điểm của $H$ có chuẩn nhỏ nhất. Với $s \in S$ và $0 < t \le 1$, điểm $y + t(s - y)$ thuộc $H$, nên $|y|^2 \le |y + t(s - y)|^2 = |y|^2 + 2t \, y \cdot (s - y) + t^2 |s - y|^2$. Ta chia cho $t$ rồi cho $t \to 0$. Ta được $y \cdot s \ge |y|^2 > 0$, đó là điều 1.
 :::
 
-::: proposition prop:chba-certificate (Một chứng nhận hữu hạn) {lean="none: Mathlib không có tiêu chuẩn nào cho xấp xỉ đều tốt nhất; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: lean lem:chba-hull
+:::
+
+::: proposition prop:chba-certificate (Một chứng nhận hữu hạn)
 Cho $V \subseteq C(K)$ là một không gian tuyến tính có số chiều $n \ge 1$, cho $f \in C(K)$ với $f \notin V$, và cho $p \in V$. Đặt $e = f - p$ và $d = \lVert e \rVert$. Khi đó $p$ là một xấp xỉ tốt nhất khi và chỉ khi có $k \le n + 1$ điểm khác nhau $x_1, \dots, x_k$ với $|e(x_i)| = d$ và các số $\lambda_i > 0$ với $\sum_{i=1}^k \lambda_i = 1$ và
 $$ \sum_{i=1}^k \lambda_i \, \operatorname{sgn} e(x_i) \, v(x_i) = 0 \qquad \text{với mọi } v \in V . $$ {#eq:chba-certificate}
 Nếu $V$ là một không gian Haar thì $k = n + 1$.
@@ -65,13 +71,16 @@ Vậy $p$ là tốt nhất. Để chứng minh chiều ngược lại, cho $v_1,
 Cho $V$ là một không gian Haar, và giả sử $k \le n$. Theo @lem:chba-interpolation có một $v \in V$ sao cho $v(x_i) = \operatorname{sgn} e(x_i)$ với mọi $i$. Khi đó tổng trong @eq:chba-certificate là $\sum \lambda_i = 1$, một mâu thuẫn.
 :::
 
+::: lean prop:chba-certificate
+:::
+
 Các điểm và các số này là một chứng nhận. Ai có chúng thì có thể kiểm tra bằng một phép tính hữu hạn rằng $p$ là tốt nhất.
 
 ## Các trọng số có dấu xen kẽ
 
 Bây giờ cho $K = [a, b]$, hoặc cho $K$ là một đường tròn. Ta viết đường tròn là $[0, 2\pi)$ và nói rằng các điểm $0 \le x_0 < x_1 < \dots < x_n < 2\pi$ được xếp theo thứ tự. Trên đường tròn, cung đi tiếp từ $x_n$ đến $x_0$ không chứa $x_i$ nào khác.
 
-::: lemma lem:chba-weights (Các trọng số) {lean="none: Mathlib có các trọng số của phép nội suy Lagrange cho các đa thức dưới tên Lagrange.nodalWeight, nhưng không có cho các không gian Haar"}
+::: lemma lem:chba-weights (Các trọng số)
 Cho $V$ là một không gian Haar có số chiều $n$ trên $K$, và cho $x_0, \dots, x_n$ là các điểm khác nhau. Các số thực $c_0, \dots, c_n$ với
 $$ \sum_{i=0}^n c_i \, v(x_i) = 0 \qquad \text{với mọi } v \in V $$ {#eq:chba-weights}
 lập thành một không gian có số chiều 1, và nếu chúng không phải tất cả bằng 0 thì không số nào trong chúng bằng 0. Nếu $K$ là một đoạn hoặc một đường tròn và các điểm được xếp theo thứ tự, thì $c_i c_{i+1} < 0$ với $0 \le i < n$.
@@ -83,11 +92,14 @@ Có $n + 1$ ánh xạ tuyến tính $v \mapsto v(x_i)$ trên không gian $V$ có
 Bây giờ giả sử các điểm được xếp theo thứ tự và $0 \le i < n$. Theo @lem:chba-interpolation có một $v \in V$ với $v(x_i) = 1$ và $v(x_j) = 0$ cho $n - 1$ chỉ số $j$ khác $i$ và $i + 1$. Đó là tất cả các không điểm của $v$. Vậy $v$ không có không điểm nào giữa $x_i$ và $x_{i+1}$, và $v(x_{i+1}) > 0$ theo định lý giá trị trung gian (@thm:intermediate-value). Từ $c_i v(x_i) + c_{i+1} v(x_{i+1}) = 0$ ta được $c_i c_{i+1} < 0$.
 :::
 
+::: lean lem:chba-weights
+:::
+
 Đối với các đa thức bậc nhiều nhất là $n - 1$, các trọng số là $c_i = \prod_{j \ne i} (x_i - x_j)^{-1}$. Thật vậy, $\sum c_i v(x_i)$ là hệ số của $x^n$ trong đa thức nội suy của $v$ tại $n + 1$ điểm (@prop:dual-lagrange), và đa thức này chính là $v$. Các dấu xen kẽ, đúng như bổ đề nói.
 
 Trên một đường tròn, với $n \ge 2$, bổ đề cũng đúng cho cặp $x_n$, $x_0$, với cùng chứng minh. Vậy các dấu xen kẽ quanh cả đường tròn, và số điểm $n + 1$ là số chẵn. Một không gian Haar trên một đường tròn có số chiều lẻ.
 
-::: proposition prop:chba-lower-bound (Cận dưới) {lean="none: Mathlib không có cận dưới của de la Vallée Poussin; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: proposition prop:chba-lower-bound (Cận dưới)
 Cho $V$ là một không gian Haar có số chiều $n$ trên $[a, b]$ hoặc trên một đường tròn, cho $f \in C(K)$ và $q \in V$. Giả sử $f - q$ khác 0 tại các điểm $x_0 < \dots < x_n$ và có dấu xen kẽ tại các điểm này. Với các trọng số $c_i$ của @eq:chba-weights,
 $$ \min_i |f(x_i) - q(x_i)| \le \frac{\sum_i |c_i| \, |f(x_i) - q(x_i)|}{\sum_i |c_i|} = \frac{\big| \sum_i c_i f(x_i) \big|}{\sum_i |c_i|} \le \operatorname{dist}(f, V) . $$ {#eq:chba-lower-bound}
 Bất đẳng thức cuối cùng đúng với mọi bộ điểm, kể cả khi không có $q$.
@@ -98,6 +110,9 @@ Biểu thức thứ nhất không vượt quá biểu thức thứ hai, vì bi�
 $$ \Big| \sum_i c_i f(x_i) \Big| = \Big| \sum_i c_i (f - u)(x_i) \Big| \le \lVert f - u \rVert \sum_i |c_i| . $$
 :::
 
+::: lean prop:chba-lower-bound
+:::
+
 ::: example ex:chba-rounded (Một đa thức đã làm tròn)
 Cho $q(x) = 0.99 + 1.13 x + 0.554 x^2$. Tại các điểm $-1$, $-0.44$, $0.56$, $1$, sai số $e^x - q(x)$ là $-0.046121$, $0.043982$, $-0.045862$, $0.044282$. Các dấu xen kẽ, nên $E_2(e^x) \ge 0.04398$. Các trọng số $|c_i|$, chia cho tổng của chúng, là $0.141026$, $0.305556$, $0.358974$, $0.194444$, và trung bình có trọng số là $0.0450167$. Sai số lớn nhất của $q$ trên $[-1, 1]$ là $0.0461206$, tại $-1$. Vậy bốn giá trị của hàm mũ chỉ ra rằng
 $$ 0.0450167 \le E_2(e^x) \le 0.0461206 . $$
@@ -106,13 +121,16 @@ Giá trị đúng là $0.0450174$. Trung bình có trọng số gần giá trị
 
 ## Định lý luân phiên
 
-::: theorem thm:chba-alternation (Sự luân phiên) {lean="none: Mathlib không có định lý luân phiên; chứng minh sẽ có cùng với tệp Lean của tập này"}
+::: theorem thm:chba-alternation (Sự luân phiên)
 Cho $V$ là một không gian Haar có số chiều $n$ trên $K$, trong đó $K$ là $[a, b]$ hoặc một đường tròn. Cho $f \in C(K)$ với $f \notin V$, và cho $p \in V$. Khi đó $p$ là xấp xỉ tốt nhất của $f$ khi và chỉ khi có các điểm $x_0 < x_1 < \dots < x_n$ trong $K$ và một dấu $\sigma \in \{1, -1\}$ với
 $$ f(x_i) - p(x_i) = \sigma \, (-1)^i \, \lVert f - p \rVert \qquad (0 \le i \le n) . $$ {#eq:chba-alternation}
 :::
 
 ::: proof
 Nếu có các điểm ấy, thì @prop:chba-lower-bound với $q = p$ cho $\lVert f - p \rVert \le \operatorname{dist}(f, V)$. Vậy $p$ là tốt nhất. Bây giờ giả sử $p$ là tốt nhất. Theo @prop:chba-certificate có $n + 1$ điểm với $|e(x_i)| = \lVert e \rVert$, trong đó $e = f - p$, và các số $\lambda_i > 0$, sao cho $c_i = \lambda_i \operatorname{sgn} e(x_i)$ là nghiệm của @eq:chba-weights. Ta đánh số các điểm theo thứ tự. Theo @lem:chba-weights, dấu của các $c_i$ xen kẽ, nên dấu của các $e(x_i)$ cũng vậy.
+:::
+
+::: lean thm:chba-alternation
 :::
 
 Đây là **định lý luân phiên cho không gian Haar**. Với $V = \mathcal{P}_n$, định lý nói về $n + 2$ điểm và chính là định lý của N3. Các điểm như trong @eq:chba-alternation được gọi là một *bộ điểm luân phiên* của $p$. Đối với các đa thức lượng giác bậc nhiều nhất là $m$, một bộ điểm luân phiên có $2m + 2$ điểm. @fig:chba-alternation cho thấy một bộ điểm luân phiên với $V = \mathcal{P}_5$.

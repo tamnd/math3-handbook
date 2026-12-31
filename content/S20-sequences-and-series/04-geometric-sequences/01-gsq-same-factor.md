@@ -87,7 +87,7 @@ and $\frac{c \, a_{n+1}}{c \, a_n} = r$. By @prop:gsq-ratio-test, the three sequ
 
 A sum of two geometric sequences is usually not geometric. The sequences $1, 2, 4, 8, \dots$ and $1, 3, 9, 27, \dots$ add up to $2, 5, 13, 35, \dots$, with the ratios $\frac52$ and $\frac{13}{5}$, which differ.
 
-The constant sequence $7, 7, 7, \dots$ is arithmetic with difference 0 and geometric with ratio 1. There are no other examples.
+The constant sequence $7, 7, 7, \dots$ is arithmetic with difference 0 and geometric with ratio 1. In the same way, every constant sequence except $0, 0, 0, \dots$ is both. There are no other examples.
 
 ::: proposition prop:gsq-both (Arithmetic and geometric)
 A sequence that is both arithmetic and geometric is constant.

@@ -1,7 +1,7 @@
 ---
 title: "Các sơ đồ"
 source: content/F8-model-theory/01-structures-theories/03-mstr-diagrams.md
-source_hash: "79c08eb1"
+source_hash: "b808ea14"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,9 @@ Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc.
 
 1. **Sơ đồ nguyên tử** $\operatorname{Diag}(\mathfrak{M})$ của $\mathfrak{M}$ là tập mọi câu nguyên tử và mọi phủ định của câu nguyên tử của $\mathcal{L}(M)$ đúng trong $\mathfrak{M}_M$.
 2. **Sơ đồ sơ cấp** $\operatorname{Diag}_{\mathrm{el}}(\mathfrak{M})$ của $\mathfrak{M}$ là tập $\operatorname{Th}(\mathfrak{M}_M)$ gồm mọi câu của $\mathcal{L}(M)$ đúng trong $\mathfrak{M}_M$.
+:::
+
+::: lean def:mstr-diagrams
 :::
 
 Dấu bằng là một ký hiệu logic, nên $c_a = c_b$ là một câu nguyên tử. Với $a \neq b$, sơ đồ nguyên tử chứa $\neg (c_a = c_b)$.
@@ -54,6 +57,9 @@ Ta gọi đây là quy tắc về tên.
 *Phần 1.* Cũng như vậy, $\mathfrak{N}'$ là một mô hình của sơ đồ nguyên tử khi và chỉ khi sự tương đương này đúng với mọi $\varphi$ nguyên tử. Nếu $h$ là một phép nhúng, sự tương đương đúng với $\varphi$ nguyên tử, theo @prop:fol-substructure-qf và @thm:fol-isomorphism-invariance. Ngược lại, giả sử nó đúng với $\varphi$ nguyên tử. Công thức $x = y$ cho thấy $h$ là đơn ánh. Công thức $f(x) = y$ cho thấy $h(f(a)) = f(h(a))$ với mỗi ký hiệu hàm $f$, và $c = y$ cho thấy $h$ đưa giá trị của mỗi hằng $c$ trong $\mathfrak{M}$ tới giá trị của $c$ trong $\mathfrak{N}$. Vậy $h(M)$ là miền của một cấu trúc con của $\mathfrak{N}$. Các công thức $R(x)$ cho thấy $h$ giữ mỗi quan hệ theo cả hai chiều. Vậy $h$ là một đẳng cấu lên cấu trúc con này.
 
 *Phần 3.* Chọn một tập $N^*$ chứa $M$ và một song ánh $k \colon N \to N^*$ sao cho $k(h(a)) = a$ với $a \in M$. Chẳng hạn, lấy $N^*$ là hợp của $M$ và một bản sao của $N \setminus h(M)$ rời với $M$. Trên $N^*$, ta cho mỗi ký hiệu một nghĩa sao cho $k$ trở thành một đẳng cấu. Khi đó phép bao hàm của $M$ vào $N^*$ là ánh xạ $k \circ h$. Nó là một phép nhúng, và nó sơ cấp nếu $h$ sơ cấp.
+:::
+
+::: lean prop:mstr-diagram
 :::
 
 Phần 2 bao gồm @lem:lsk-diagram. Phần 3 là ý nghĩa của cụm từ “sai khác một đẳng cấu”. Một mô hình của sơ đồ sơ cấp không chứa chính $M$, nhưng nó chứa một bản sao, và sau khi đổi tên thì bản sao ấy là $M$.
