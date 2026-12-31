@@ -52,7 +52,7 @@ $$ \cdots \to \pi_n(A, x_0) \xrightarrow{i_*} \pi_n(X, x_0) \xrightarrow{j_*} \p
 is exact at each term except the last. At $\pi_1(X, A, x_0)$ this means that the classes with $\partial [f]$ equal to the component of $x_0$ are the classes $j_*[g]$. At $\pi_0(A, x_0)$ it means that the components of $A$ that lie in the component of $x_0$ in $X$ are the components $\partial [f]$.
 :::
 
-The sequence ends at $\pi_0(X, x_0)$, and the theorem says nothing there. The map $i_*$ to $\pi_0(X)$ is onto exactly when each path component of $X$ meets $A$, which is an extra condition.
+The sequence ends at $\pi_0(X, x_0)$, and the theorem says nothing there. The map $i_*$ to $\pi_0(X)$ is onto exactly when each path component of $X$ meets $A$, which is an extra condition. For example, let $X$ be a space of two points and $A$ one of them: the map $i_* \colon \pi_0(A) \to \pi_0(X)$ is not onto.
 
 ::: proof
 *Plan.* There are three kinds of terms. At $\pi_n(X)$ the compression criterion does the work. At $\pi_n(X, A)$ a null homotopy of the bottom face is glued below the cube. At $\pi_{n-1}(A)$ a null homotopy in $X$ is read as a map of triples.
