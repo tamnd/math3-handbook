@@ -1,0 +1,6 @@
+# The labels of figs/D15/d15-alll-prs.py in Vietnamese.
+'round 0: sinks 3 and 4': 'lượt 0: đỉnh hút 3 và 4'
+'round 1: sink 6': 'lượt 1: đỉnh hút 6'
+'round 2: no sink': 'lượt 2: không có đỉnh hút'
+alt:
+  d15-alll-prs: "Ba hình vẽ của hình lập phương, đặt cạnh nhau, với các đỉnh 0 đến 7. Đỉnh v nằm ở góc có các tọa độ là các chữ số nhị phân của v: 0, 1, 2, 3 trên hình vuông phía trước và 4, 5, 6, 7 trên hình vuông phía sau, được vẽ lệch lên trên và sang phải. Mỗi cạnh là một mũi tên. Ở lượt 0, các đỉnh 3 và 4 là các vòng tròn, vì chúng là đỉnh hút, và sáu cạnh tại chúng có màu. Ở lượt 1, đỉnh 6 là một vòng tròn, và ba cạnh của nó có màu. Ở lượt 2, không đỉnh nào là đỉnh hút và mọi mũi tên đều màu đen."

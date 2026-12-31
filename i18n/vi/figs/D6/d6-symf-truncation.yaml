@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-symf-truncation.py in Vietnamese.
+alt:
+  d6-symf-truncation: "Bốn hàng, từ trên xuống dưới: Lambda^3, rồi Lambda_3^3, Lambda_2^3 và Lambda_1^3, giữa các hàng có mũi tên chỉ xuống. Mỗi hàng có ba mục m_3, m_21, m_111. Ở hàng ba biến và hàng phía trên, cả ba mục đều màu đen. Với hai biến, m_111 trở thành số 0 màu xám. Với một biến, m_21 và m_111 trở thành các số 0 màu xám."

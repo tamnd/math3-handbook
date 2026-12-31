@@ -1,0 +1,12 @@
+key: fan1949
+type: article
+authors: [Ky Fan]
+title: On a theorem of Weyl concerning eigenvalues of linear transformations I
+journal: Proceedings of the National Academy of Sciences
+volume: 35
+number: 11
+year: 1949
+pages: 652-655
+doi: 10.1073/pnas.35.11.652
+open: false
+note: Proves that the sum of the k largest eigenvalues of a Hermitian matrix is a maximum over orthonormal lists of k vectors, and gets inequalities for the sums of the eigenvalues of A + B.

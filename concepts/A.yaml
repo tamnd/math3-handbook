@@ -10710,3 +10710,219 @@
     en: [Jacobson commutativity theorem]
   home: A18/05-primitive-rings-density/06-prmt-commutativity
   prerequisites: [jacobson-density-theorem, wedderburn-little-theorem, semiprimitive-ring]
+- id: category-o
+  term:
+    en: category $\mathcal{O}$
+    vi: phạm trù $\mathcal{O}$
+  forms:
+    en: [category O]
+    vi: [phạm trù O]
+  home: A20/06-integrable-highest-weight/02-ihwm-verma
+  prerequisites: [kac-moody-algebra, weight-space]
+- id: integrable-module
+  term:
+    en: integrable module
+    vi: môđun khả tích
+  forms:
+    en: [integrable modules, integrable]
+    vi: [các môđun khả tích, khả tích]
+  home: A20/06-integrable-highest-weight/04-ihwm-integrable
+  prerequisites: [kac-moody-algebra, locally-nilpotent-operator, weight-space]
+# kac-moody-dominant-weight generalizes dominant-weight (A9); the schema has no generalizes field, so dominant-weight is a prerequisite.
+- id: kac-moody-dominant-weight
+  term:
+    en: dominant integral weight of a Kac-Moody algebra
+    vi: trọng trội của đại số Kac-Moody
+  forms:
+    en: [dominant integral weight, dominant integral weights, dominant integral]
+    vi: [trọng trội, các trọng trội]
+  home: A20/06-integrable-highest-weight/04-ihwm-integrable
+  prerequisites: [dominant-weight, kac-moody-algebra]
+- id: maximal-weight
+  term:
+    en: maximal weight
+    vi: trọng cực đại
+  forms:
+    en: [maximal weights, maximal]
+    vi: [các trọng cực đại, cực đại]
+  home: A20/06-integrable-highest-weight/06-ihwm-weights
+  prerequisites: [kac-moody-dominant-weight, integrable-module]
+- id: contravariant-hermitian-form
+  term:
+    en: contravariant hermitian form
+    vi: dạng Hermite phản biến
+  forms:
+    en: [contravariant hermitian forms, contravariant form]
+    vi: [các dạng Hermite phản biến, dạng phản biến]
+  home: A20/06-integrable-highest-weight/08-ihwm-unitary
+  prerequisites: [hermitian-form, highest-weight-module, kac-moody-algebra]
+- id: unitary-highest-weight-module
+  term:
+    en: unitary highest weight module
+    vi: môđun trọng cao nhất unita
+  forms:
+    en: [unitary highest weight modules, unitary]
+    vi: [các môđun trọng cao nhất unita, unita]
+  home: A20/06-integrable-highest-weight/08-ihwm-unitary
+  prerequisites: [contravariant-hermitian-form, positive-definite]
+- id: unitary-similarity
+  term:
+    en: unitary similarity
+    vi: tính đồng dạng unita
+  forms:
+    en: [unitarily similar, unitarily similar matrices]
+    vi: [đồng dạng unita, các ma trận đồng dạng unita]
+  home: A17/01-unitary-similarity/01-usim-opening
+  prerequisites: [unitary-operator, similar-matrices]
+- id: specht-theorem
+  term:
+    en: Specht's theorem
+    vi: định lý Specht
+  forms:
+    en: [Specht theorem, theorem of Specht]
+    vi: [định lý của Specht]
+  home: A17/01-unitary-similarity/04-usim-specht
+  prerequisites: [unitary-similarity, trace]
+- id: toeplitz-hausdorff-theorem
+  term:
+    en: Toeplitz-Hausdorff theorem
+    vi: định lý Toeplitz-Hausdorff
+  forms:
+    en: [theorem of Toeplitz and Hausdorff]
+    vi: [định lý của Toeplitz và Hausdorff]
+  home: A17/01-unitary-similarity/05-usim-numerical-range
+  prerequisites: [numerical-range, convex-set]
+- id: numerical-radius
+  term:
+    en: numerical radius
+    vi: bán kính số
+  forms:
+    en: [numerical radii]
+    vi: [các bán kính số]
+  home: A17/01-unitary-similarity/07-usim-numerical-radius
+  prerequisites: [numerical-range, spectral-norm]
+- id: unitary-dilation
+  term:
+    en: unitary dilation
+    vi: phép giãn unita
+  forms:
+    en: [unitary dilations]
+    vi: [các phép giãn unita]
+  home: A17/01-unitary-similarity/08-usim-dilations
+  prerequisites: [unitary-operator, spectral-norm, operator-square-root]
+- id: von-neumann-inequality
+  term:
+    en: von Neumann's inequality
+    vi: bất đẳng thức von Neumann
+  forms:
+    en: [von Neumann inequality, inequality of von Neumann]
+    vi: [bất đẳng thức của von Neumann]
+  home: A17/01-unitary-similarity/08-usim-dilations
+  prerequisites: [unitary-dilation, spectral-norm, polynomial-of-operator]
+- id: ky-fan-maximum-principle
+  term:
+    en: Ky Fan's maximum principle
+    vi: nguyên lý cực đại Ky Fan
+  home: A17/02-weyl-inequalities/02-wmin-ky-fan
+  prerequisites: [rayleigh-quotient, trace]
+- id: matrix-compression
+  term:
+    en: matrix compression
+    vi: phép nén ma trận
+  forms:
+    en: [compression, compressions]
+    vi: [phép nén]
+  home: A17/02-weyl-inequalities/04-wmin-interlacing
+  prerequisites: [self-adjoint-operator, orthogonal-projection]
+- id: inverse-interlacing
+  term:
+    en: inverse interlacing
+    vi: bài toán đan xen ngược
+  home: A17/02-weyl-inequalities/04-wmin-interlacing
+  prerequisites: [matrix-compression]
+- id: wielandt-minimax
+  term:
+    en: Wielandt's minimax principle
+    vi: nguyên lý minimax Wielandt
+  home: A17/02-weyl-inequalities/06-wmin-wielandt
+  prerequisites: [ky-fan-maximum-principle, rayleigh-quotient]
+- id: cyclic-algebra
+  term:
+    en: cyclic algebra
+    vi: đại số cyclic
+  forms:
+    en: [cyclic algebras]
+    vi: [các đại số cyclic]
+  home: A18/06-cyclic-algebras-crossed-products/05-divr-cyclic
+  prerequisites: [crossed-product-algebra, central-simple-algebra, field-norm]
+- id: relative-brauer-group
+  term:
+    en: relative Brauer group
+    vi: nhóm Brauer tương đối
+  forms:
+    en: [relative Brauer groups]
+    vi: [các nhóm Brauer tương đối]
+  home: A18/06-cyclic-algebras-crossed-products/04-divr-factor-sets
+  prerequisites: [brauer-group, algebra-splitting-field, factor-set]
+- id: twisted-laurent-series
+  term:
+    en: twisted Laurent series
+    vi: chuỗi Laurent xoắn
+  home: A18/06-cyclic-algebras-crossed-products/07-divr-laurent
+  prerequisites: [laurent-series, division-ring, cyclic-algebra]
+- id: noncrossed-product
+  term:
+    en: noncrossed product
+    vi: đại số không phải tích chéo
+  forms:
+    en: [noncrossed products]
+  home: A18/06-cyclic-algebras-crossed-products/09-divr-next
+  prerequisites: [crossed-product-algebra, central-simple-algebra, division-ring]
+- id: majorization
+  term:
+    en: majorization
+    vi: tính trội
+  forms:
+    en: [majorized, majorizes, majorize]
+  home: A17/03-majorization/02-majz-order
+  prerequisites: [permutation-matrix]
+- id: t-transform
+  term:
+    en: T-transform
+    vi: phép biến đổi T
+  forms:
+    en: [T-transforms]
+  home: A17/03-majorization/03-majz-transfers
+  prerequisites: [majorization, permutation-matrix]
+- id: schur-convex-function
+  term:
+    en: Schur-convex function
+    vi: hàm lồi Schur
+  forms:
+    en: [Schur-convex, Schur-convex functions]
+  home: A17/03-majorization/06-majz-schur-convex
+  prerequisites: [majorization, convex-function]
+- id: weak-majorization
+  term:
+    en: weak majorization
+    vi: tính trội yếu
+  forms:
+    en: [weakly majorized]
+  home: A17/03-majorization/07-majz-weak
+  prerequisites: [majorization]
+- id: doubly-substochastic-matrix
+  term:
+    en: doubly substochastic matrix
+    vi: ma trận dưới ngẫu nhiên kép
+  forms:
+    en: [doubly substochastic matrices, doubly substochastic]
+  home: A17/03-majorization/07-majz-weak
+  prerequisites: [weak-majorization]
+- id: log-majorization
+  term:
+    en: log majorization
+    vi: tính trội theo lôgarit
+  forms:
+    en: [log-majorization, weakly log-majorized, log-majorized]
+  home: A17/03-majorization/07-majz-weak
+  prerequisites: [weak-majorization]
