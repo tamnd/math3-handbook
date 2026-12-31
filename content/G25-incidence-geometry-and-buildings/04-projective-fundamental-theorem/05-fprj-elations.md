@@ -32,7 +32,7 @@ Let $F$ be a field and $n \ge 1$. Let $u \ne 0$ be a column and $\varphi \ne 0$ 
 :::
 
 ::: proof
-*Part 1.* $(I + u\varphi)(I - u\varphi) = I - u(\varphi u)\varphi = I$. The kernel of $\varphi$ has dimension $n$ and contains $u$. Take a basis $u, b_2, \dots, b_n$ of this kernel and a vector $b_{n+1}$ with $\varphi b_{n+1} = 1$. Then $Tb_i = b_i$ for $i \le n$ and $Tb_{n+1} = b_{n+1} + u$. In this basis $T$ has the matrix $I + E_{1, n+1}$, so $\det T = 1$.
+*Part 1.* $(I + u\varphi)(I - u\varphi) = I - u(\varphi u)\varphi = I$. The kernel of $\varphi$ has dimension $n$ and contains $u$. Take a basis $b_1 = u, b_2, \dots, b_n$ of this kernel and a vector $b_{n+1}$ with $\varphi b_{n+1} = 1$. Then $Tb_i = b_i$ for $i \le n$ and $Tb_{n+1} = b_{n+1} + u$. In this basis $T$ has the matrix $I + E_{1, n+1}$, so $\det T = 1$.
 
 *Part 2.* The points $[x]$ of $H = \{[x] : \varphi x = 0\}$ are fixed, and $[u] \in H$. Each $Tx$ is in the span of $x$ and $u$, so $\mathbf{P}(T)$ maps each line through $[u]$ onto itself. If $\varphi x \ne 0$, then $x$ and $u$ are independent, so $Tx = x + u(\varphi x) \notin [x]$, and $\mathbf{P}(T) \ne 1$. For $n \ge 2$ this shows that $\mathbf{P}(T)$ is in $\Gamma([u], H)$, so it is an elation. For $n = 1$ the set $H$ is the point $[u]$, and each other point moves.
 
