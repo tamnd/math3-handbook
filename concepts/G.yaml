@@ -15976,3 +15976,43 @@
   home: G27/03-stone-cech-compactification/07-stch-wallman
   prerequisites: [t1-space, top-compact-space]
   mathlib: none
+- id: partition-between-sets
+  term:
+    en: partition between two sets
+    vi: vách ngăn giữa hai tập
+  forms:
+    en: [partition between, partitions between two sets]
+    vi: [các vách ngăn giữa hai tập]
+  home: G27/05-inductive-dimensions/02-indd-definitions
+  prerequisites: [open-set, topological-space]
+  mathlib: none
+- id: small-inductive-dimension
+  term:
+    en: small inductive dimension
+    vi: chiều quy nạp nhỏ
+  forms:
+    en: [small inductive dimensions]
+    vi: [các chiều quy nạp nhỏ]
+  home: G27/05-inductive-dimensions/02-indd-definitions
+  prerequisites: [regular-space, boundary]
+  mathlib: smallInductiveDimension
+- id: large-inductive-dimension
+  term:
+    en: large inductive dimension
+    vi: chiều quy nạp lớn
+  forms:
+    en: [large inductive dimensions]
+    vi: [các chiều quy nạp lớn]
+  home: G27/05-inductive-dimensions/02-indd-definitions
+  prerequisites: [normal-space, boundary]
+  mathlib: none
+- id: erdos-space
+  term:
+    en: Erdős space
+    vi: không gian Erdős
+  forms:
+    en: [Erdős spaces]
+    vi: [các không gian Erdős]
+  home: G27/05-inductive-dimensions/03-indd-zero-dimensional
+  prerequisites: [hilbert-space, totally-disconnected]
+  mathlib: none

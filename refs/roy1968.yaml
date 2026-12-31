@@ -1,0 +1,12 @@
+key: roy1968
+type: article
+authors: [Prabir Roy]
+title: Nonequality of dimensions for metric spaces
+journal: Transactions of the American Mathematical Society
+volume: 134
+number: 1
+year: 1968
+pages: 117-132
+doi: 10.1090/S0002-9947-1968-0227960-2
+open: true
+note: Constructs a metric space whose small and large inductive dimensions differ.

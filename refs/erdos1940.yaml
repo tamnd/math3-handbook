@@ -1,0 +1,12 @@
+key: erdos1940
+type: article
+authors: [Paul Erdős]
+title: The Dimension of the Rational Points in Hilbert Space
+journal: Annals of Mathematics
+volume: 41
+number: 4
+year: 1940
+pages: 734-736
+doi: 10.2307/1968851
+open: false
+note: Proves that the points of Hilbert space with all coordinates rational form a space that is totally disconnected but not zero-dimensional.
