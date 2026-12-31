@@ -62,7 +62,7 @@ title: Solutions
 
 ::: solution exr:agsc-gl2-antipode
 The adjugate of $x$ has the rows $(x_{22}, -x_{12})$ and $(-x_{21}, x_{11})$. So
-$$ S(x_{11}) = tx_{22} , \quad S(x_{12}) = -tx_{12} , \quad S(x_{21}) = -tx_{21} , \quad S(x_{22}) = tx_{11} , \quad S(t) = x_{11}x_{22} - x_{12}x_{21} . $$
+$$ \begin{aligned} S(x_{11}) &= tx_{22} , & S(x_{12}) &= -tx_{12} , & S(x_{21}) &= -tx_{21} , \\ S(x_{22}) &= tx_{11} , & S(t) &= x_{11}x_{22} - x_{12}x_{21} . \end{aligned} $$
 Then $\sum_l S(x_{1l})x_{l1} = tx_{22}x_{11} - tx_{12}x_{21} = t\det(x) = 1$, and $x_{11}(e) = 1$.
 :::
 

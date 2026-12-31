@@ -5,11 +5,11 @@ title: Exercises
 In all exercises $k$ is a field of characteristic exponent $p$, and $R$ is a commutative $k$-algebra.
 
 ::: exercise exr:agsc-gl2-antipode {level=1}
-Write the antipode of $\mathcal{O}(\mathrm{GL}_2)$ on the five generators $x_{11}, x_{12}, x_{21}, x_{22}, t$. Check the antipode law $\sum_l S(x_{1l})x_{l1} = x_{11}(e)$ with your formulas.
+Write the antipode of $\mathcal{O}(\mathrm{GL}_2)$ on the generators $x_{11}, x_{12}, x_{21}, x_{22}, t$, and check the law $\sum_l S(x_{1l})x_{l1} = x_{11}(e)$.
 :::
 
 ::: exercise exr:agsc-ga-gm-points {level=1}
-Show from the Hopf algebras of @prop:agsc-examples that $\mathbb{G}_a(R) = R$ with addition and $\mathbb{G}_m(R) = R^\times$ with multiplication. Use the product $gh = [g, h] \circ \Delta$ of @eq:tnag-group-law.
+Use the product $gh = [g, h] \circ \Delta$ of @eq:tnag-group-law to show that $\mathbb{G}_a(R) = R$ with addition and $\mathbb{G}_m(R) = R^\times$ with multiplication.
 :::
 
 ::: exercise exr:agsc-ker-det {level=1}
@@ -38,7 +38,7 @@ Show that the left invariant derivations of $\mathcal{O}(\mathbb{G}_a) = k[x]$ a
 :::
 
 ::: exercise exr:agsc-alpha-p-squared {level=2}
-Let $\operatorname{char} k = p$, and let $\mathbb{G}_a^2$ be the group scheme $R \mapsto R^2$ with the algebra $k[x, y]$, where $x$ and $y$ are primitive. Let $G \subseteq \mathbb{G}_a^2$ be given by $x^p = 0$ and $y^p = 0$. Show that $G$ is a closed subgroup scheme, that $\dim \mathcal{O}(G) = p^2$, that $G(K) = \{0\}$ for every field $K \supseteq k$, and that $\dim \operatorname{Lie}(G) = 2$.
+Let $\operatorname{char} k = p$, and let $G \subseteq \mathbb{G}_a^2$, with $\mathcal{O}(\mathbb{G}_a^2) = k[x, y]$ and $x, y$ primitive, be given by $x^p = 0$ and $y^p = 0$. Show that $G$ is a closed subgroup scheme, that $\dim \mathcal{O}(G) = p^2$, that $G(K) = \{0\}$ for every field $K \supseteq k$, and that $\dim \operatorname{Lie}(G) = 2$.
 :::
 
 ::: exercise exr:agsc-mu-p2 {level=2}
@@ -46,11 +46,11 @@ Let $\operatorname{char} k = p$. The groups $\mu_{p^2} = \mathbb{G}_{m,(2)}$ and
 :::
 
 ::: exercise exr:agsc-sl2-comodule {level=2}
-Let $\mathrm{SL}_2$ act on $V = k^2$ by matrices. Show that the comodule map is $\rho(e_j) = \sum_i e_i \otimes x_{ij}$, and check the two comodule axioms with the formula for $\Delta(x_{ij})$.
+Let $\mathrm{SL}_2$ act on $V = k^2$ by matrices. Show that the comodule map is $\rho(e_j) = \sum_i e_i \otimes x_{ij}$, and check the two comodule axioms.
 :::
 
 ::: exercise exr:agsc-sl2-kernel-f3 {level=2 compute=true}
-Use the package `examples/A11/hopf` to compute $\dim \mathcal{O}(\mathrm{SL}_{2,(1)})$ over $\mathbb{F}_3$. Then explain the answer $27$ by hand: with $y_{ij} = x_{ij} - \delta_{ij}$, find a basis of monomials in $y_{11}, y_{12}, y_{21}$, and find their largest degree.
+Use the package `examples/A11/hopf` to compute $\dim \mathcal{O}(\mathrm{SL}_{2,(1)})$ over $\mathbb{F}_3$. Then explain the answer $27$ by hand: with $y_{ij} = x_{ij} - \delta_{ij}$, find a basis of monomials in $y_{11}, y_{12}, y_{21}$.
 :::
 
 ::: exercise exr:agsc-perfect-smooth {level=3}
