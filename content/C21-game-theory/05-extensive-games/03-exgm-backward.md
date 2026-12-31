@@ -4,7 +4,7 @@ title: Backward induction
 
 A threat is credible only if the player would carry it out when the time comes. To say this exactly, we cut the tree at a history and look at the game that starts there.
 
-Let $\Gamma$ be a game with perfect information (@def:exgm-extensive-game) and let $h \in H \setminus Z$. The **subgame** $\Gamma(h)$ is the game whose histories are the sequences $g$ with $(h, g) \in H$, where $(h, g)$ is $h$ followed by $g$; it has the same players, and its player function, chance probabilities and payoffs at $g$ are those of $\Gamma$ at $(h, g)$. A pure strategy $s_i$ of $\Gamma$ gives a strategy $s_i|_h$ of $\Gamma(h)$, with $s_i|_h(g) = s_i((h, g))$, and $s|_h = (s_1|_h, \dots, s_n|_h)$. We write $U_i^h$ for the expected payoff @eq:exgm-expected-payoff in $\Gamma(h)$.
+Let $\Gamma$ be a game with perfect information (@def:exgm-extensive-game) and let $h \in H \setminus Z$. The **subgame** $\Gamma(h)$ is the game whose histories are the sequences $g$ with $(h, g) \in H$, where $(h, g)$ is $h$ followed by $g$. It has the same players, and its player function, chance probabilities and payoffs at $g$ are those of $\Gamma$ at $(h, g)$. A pure strategy $s_i$ of $\Gamma$ gives a strategy $s_i|_h$ of $\Gamma(h)$, with $s_i|_h(g) = s_i((h, g))$, and $s|_h = (s_1|_h, \dots, s_n|_h)$. We write $U_i^h$ for the expected payoff @eq:exgm-expected-payoff in $\Gamma(h)$.
 
 ::: definition def:exgm-subgame-perfect (Subgame perfect equilibrium) {lean="none: no Lean tie is planned"}
 A pure profile $s$ of a game with perfect information is a **subgame perfect equilibrium** if, for every $h \in H \setminus Z$, the profile $s|_h$ is a Nash equilibrium of $\Gamma(h)$.
@@ -47,14 +47,14 @@ Part 3. Let $s$ and $t$ be subgame perfect, so both are backward induction profi
 Part 3 needs both hypotheses. If player 1 chooses between the payoff $2$ and a fair coin that gives $1$ or $3$, then $u_1$ is one-to-one on the three leaves, but both moves are worth $2$ and both are subgame perfect. Ties also give mixed subgame perfect equilibria, which part 1 does not describe.
 
 ::: remark rem:exgm-chess (Chess)
-Let $\Gamma$ be a finite game of two players without chance moves in which each terminal history is a win for player 1, a draw or a win for player 2. Then exactly one of the following holds: player 1 has a strategy that wins against every strategy of player 2; player 2 has a strategy that wins against every strategy of player 1; each player has a strategy that gives her at least a draw against every strategy of the other. To see this, let $u_1$ be $1$, $0$ or $-1$ for a win of player 1, a draw or a win of player 2, let $u_2 = -u_1$, and let $s$ be a subgame perfect equilibrium. If $v_1^s(\varnothing) = 1$, then for each $t_2$ the Nash property gives $U_2(s_1, t_2) \le U_2(s) = -1$, so $s_1$ always wins. The cases $-1$ and $0$ are the same. At most one case holds, since the strategies of two cases would meet in a play with two different results.
+Let $\Gamma$ be a finite game of two players without chance moves in which each terminal history is a win for player 1, a draw or a win for player 2. Then exactly one of three cases holds. In case 1, player 1 has a strategy that wins against every strategy of player 2. In case 2, player 2 has a strategy that wins against every strategy of player 1. In case 3, each player has a strategy that gives her at least a draw against every strategy of the other. To see this, let $u_1$ be $1$, $0$ or $-1$ for a win of player 1, a draw or a win of player 2, let $u_2 = -u_1$, and let $s$ be a subgame perfect equilibrium. If $v_1^s(\varnothing) = 1$, then for each $t_2$ the Nash property gives $U_2(s_1, t_2) \le U_2(s) = -1$, so $s_1$ always wins. The cases $-1$ and $0$ are the same. At most one case holds, since the strategies of two cases would meet in a play with two different results.
 
 The rules of chess make it finite by a stopping rule; the usual rule ends the game when the same position has appeared three times [@schwalbe2001, footnote 6]. So chess is a determined game: one of the three cases holds, although nobody knows which. A strategy that always wins is a winning strategy. In D11 such games without payoffs, Nim among them, are played by backward induction, and in F9 infinite games of this kind lead to questions of set theory. Schwalbe and Walker show that most modern statements of "Zermelo's theorem" say more, or other things, than Zermelo's paper of 1913 [@schwalbe2001, Section 1]; the notes say more.
 :::
 
 ## Changes at one history
 
-To test a profile in a finite game, part 1 of @thm:exgm-zermelo looks at one history at a time. A *one-shot deviation* of player $i$ from $s_i$ at $h \in H_i$ is a strategy $t_i$ that differs from $s_i$ only at $h$. It is *profitable* if $U_i^h((t_i, s_{-i})|_h) > U_i^h(s|_h)$. The proof of part 1 shows that $s$ is a backward induction profile if and only if no player has a profitable one-shot deviation. For infinite games we need a condition: what happens very late must matter very little. For $z \in Z$ let $z|_T$ be the prefix of $z$ of length $T$, or $z$ itself if $z$ is shorter. The game is *continuous at infinity* if for each player $i$
+To test a profile in a finite game, part 1 of @thm:exgm-zermelo looks at one history at a time. A *one-shot deviation* of player $i$ from $s_i$ at $h \in H_i$ is a strategy $t_i$ that differs from $s_i$ only at $h$. It is *profitable* if $U_i^h((t_i, s_{-i})|_h) > U_i^h(s|_h)$. The proof of part 1 shows that $s$ is a backward induction profile if and only if no player has a profitable one-shot deviation. The **one-shot deviation principle** says that this test also works in many infinite games. These games need a condition: the moves after a long time must change the payoffs by only a small amount. For $z \in Z$ let $z|_T$ be the prefix of $z$ of length $T$, or $z$ itself if $z$ is shorter. The game is *continuous at infinity* if for each player $i$
 $$ w_i(T) = \sup \{ |u_i(z) - u_i(z')| : z, z' \in Z, \ z|_T = z'|_T \} \to 0 \qquad (T \to \infty) . $$ {#eq:exgm-continuity-infinity}
 
 ::: proposition prop:exgm-one-shot (One-shot deviation principle) {lean="none: no Lean tie is planned"}
@@ -84,7 +84,7 @@ Backward induction starts at move 6, where player 2 takes, since $1280 > 640$. A
 :::
 
 ::: figure fig:exgm-centipede {fig=c21-exgm-centipede width=0.75}
-The centipede game with six moves, payoffs in cents. Down means take, across means pass. Backward induction takes at every node.
+The centipede game with six moves, payoffs in cents. Down means take, across means pass. At each leaf the payoff of player 1 is above the payoff of player 2. The thick edges show that backward induction takes at every node.
 :::
 
 A game of this kind is a **centipede game**, after the shape of its tree. @sec:exgm-paradoxes reports what people do in it.

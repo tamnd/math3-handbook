@@ -103,7 +103,7 @@ An agreement on $(x_1, x_2)$ in period $t$ comes only if the talks did not break
 :::
 
 ::: solution exr:exgm-never-stop
-Every history where she moves is a list of $t$ moves "continue". Let $s$ stop at every time. At such a history, $s$ stops at once and gives $0$. A change at this history alone continues once and then stops, and gives $0$ too. So no single change helps. But $s$ is not a best response in the subgame at this history: the strategy "never stop" gives $1$. So $s$ is not subgame perfect. The game is not continuous at infinity: the play that stops at time $T$ and the play that never stops agree on their first $T$ moves, and their payoffs differ by $1$. So $w(T) = 1$ for every $T$.
+Every history where she moves is a list of $t$ moves "continue". Let $s$ stop at every time. At such a history, $s$ stops at once and gives $0$. A change at only this history continues once and then stops, and gives $0$ too. So no single change helps. But $s$ is not a best response in the subgame at this history: the strategy "never stop" gives $1$. So $s$ is not subgame perfect. The game is not continuous at infinity: the play that stops at time $T$ and the play that never stops agree on their first $T$ moves, and their payoffs differ by $1$. So $w(T) = 1$ for every $T$.
 :::
 
 ::: solution exr:exgm-undominated

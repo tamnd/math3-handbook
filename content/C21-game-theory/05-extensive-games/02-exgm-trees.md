@@ -26,7 +26,7 @@ Let $H_i = \{ h \in H \setminus Z : P(h) = i \}$ be the set of histories after w
 
 A *pure strategy* of player $i$ is a function $s_i$ on $H_i$ with $s_i(h) \in A(h)$ for each $h \in H_i$. We write $S_i$ for the set of pure strategies, $S = S_1 \times \dots \times S_n$, and $s = (s_1, \dots, s_n)$ for a profile.
 
-A strategy says what the player does after every history where she moves, also after histories that her own earlier moves exclude. This is more than a plan for the play that actually happens, and we need it: to test whether a move is good, we must know what everybody would do afterward.
+A strategy says what the player does after every history where she moves, also after histories that her own earlier moves exclude. This is more than a plan for the play that happens, and we need it: to test whether a move is good, we must know what everybody would do afterward.
 
 A profile $s$ and the chance moves together give a probability to each terminal history. A history $z \in Z$ is *consistent* with $s$ if $s_i(h)$ is the next move of $z$ after each prefix $h \in H_i$ of $z$, for every $i$. Let $p_c(z)$ be the product of the numbers $p_c(a \mid h)$ over the chance moves $a$ along $z$, with $p_c(z) = 1$ if there are none. Then $z$ has the probability
 $$ \mathbb{P}_s(z) = p_c(z) \ \text{if $z$ is consistent with $s$}, \qquad \mathbb{P}_s(z) = 0 \ \text{otherwise}. $$

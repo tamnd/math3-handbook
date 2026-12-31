@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Zermelo's paper of 1913 on chess is the usual starting point. Schwalbe and Walker read it closely and translate it [@schwalbe2001]. They show that Zermelo asked what a winning position is and how long a win can take, that he did not use backward induction, and that the statement "chess is determined" is only a small part of his paper; they also describe the later work of König and Kalmár. We did not open Zermelo's paper, and our @thm:exgm-zermelo is the modern statement.
+Zermelo's paper of 1913 on chess is the usual starting point. Schwalbe and Walker read it closely and translate it [@schwalbe2001]. They show that Zermelo asked what a winning position is and how long a win can take, that he did not use backward induction, and that the statement "chess is determined" is only a small part of his paper. They also describe the later work of König and Kalmár. We did not open Zermelo's paper, and our @thm:exgm-zermelo is the modern statement.
 
 Kuhn's theorem goes back to Kuhn's papers of 1950 and 1953, which we did not open; von Stengel derives it from realization plans [@vonstengel1996, Corollary 4.2]. The same paper develops the sequence form, and our @prop:exgm-sequence-form and its proof follow its Sections 3 to 5. Von Stengel reports there that, for a zero-sum game, finding an optimal mixed strategy for a player without perfect recall is NP-hard, a result of Koller and Megiddo [@vonstengel1996, Section 7]. Koller, Megiddo and von Stengel extend the method to games that are not zero-sum with Lemke's algorithm [@kollermegiddovonstengel1996]. Kuhn's poker is from a paper of Kuhn of 1950 that we did not open; our numbers come from the program of @exr:exgm-kuhn-compute.
 

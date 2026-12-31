@@ -11,7 +11,7 @@ A firm, the *entrant*, can stay out of a market or come in. If it stays out, it 
 The entrant has two strategies, $\mathrm{Out}$ and $\mathrm{In}$. The incumbent has two strategies too: $F$ (fight if the entrant comes in) and $A$ (accommodate if it comes in). A strategy is a complete plan. The incumbent must say what it will do at its node, also when it is not sure that the node will be reached. The pair of strategies fixes the leaf, so the game has a strategic form in the sense of @def:sgam-strategic-game:
 $$ \begin{array}{c|cc} & F & A \\ \hline \mathrm{Out} & (0, 2) & (0, 2) \\ \mathrm{In} & (-1, -1) & (1, 1) \end{array} $$ {#eq:exgm-entry-form}
 
-The table has two pure Nash equilibria. At $(\mathrm{In}, A)$ the entrant gets $1 > 0$ and the incumbent gets $1 > -1$, so no player gains by a change alone. At $(\mathrm{Out}, F)$ the entrant gets $0 > -1$, and the incumbent gets $2$ with each strategy, so it cannot gain either. There are also mixed equilibria. If the entrant stays out and the incumbent plays $F$ with the probability $q$, then $\mathrm{In}$ gives the entrant $-q + (1 - q) = 1 - 2 q$, so the profile is an equilibrium for every $q \ge \frac12$.
+The table has two pure Nash equilibria. At $(\mathrm{In}, A)$ the entrant gets $1 > 0$ and the incumbent gets $1 > -1$, so no player gains by a change of only its own strategy. At $(\mathrm{Out}, F)$ the entrant gets $0 > -1$, and the incumbent gets $2$ with each strategy, so it cannot gain either. There are also mixed equilibria. If the entrant stays out and the incumbent plays $F$ with the probability $q$, then $\mathrm{In}$ gives the entrant $-q + (1 - q) = 1 - 2 q$, so the profile is an equilibrium for every $q \ge \frac12$.
 
 ## The threat
 
@@ -19,11 +19,11 @@ The equilibrium $(\mathrm{Out}, F)$ asks us to believe a threat. The incumbent s
 
 But suppose that the entrant comes in all the same. Now the incumbent stands at its node, and the past is fixed. Fighting gives it $-1$, accommodating gives $1$. A rational incumbent accommodates. The entrant can see this before it moves, so the threat is not credible, and the entrant comes in. Only $(\mathrm{In}, A)$ survives this test.
 
-The test has a simple form. Start at the nodes just above the leaves, let the player there choose its best move, replace the node by the leaf it chooses, and go up. This method is backward induction. It gives the thick edges of @fig:exgm-opening. A strategy profile that passes the test at every node, also at the nodes that are not reached, is a subgame perfect equilibrium.
+The test has a simple form. Start at the nodes directly above the leaves, let the player there choose its best move, replace the node by the leaf it chooses, and go up. This method is backward induction. It gives the thick edges of @fig:exgm-opening. A strategy profile that passes the test at every node, also at the nodes that are not reached, is a subgame perfect equilibrium.
 
 ## The plan of the chapter
 
-@sec:exgm-trees makes the trees exact, also for chance moves and for games that can go on forever. @sec:exgm-backward proves Zermelo's theorem: every finite game with perfect information has a subgame perfect equilibrium in pure strategies, found by backward induction. It also proves the one-shot deviation principle, which reduces the test of a strategy to single moves, and it shows two games, the centipede game and the ultimatum game, where backward induction gives a sharp answer that people often do not follow.
+@sec:exgm-trees makes the trees exact, also for chance moves and for games that can go on forever. @sec:exgm-backward proves Zermelo's theorem: every finite game with perfect information has a subgame perfect equilibrium in pure strategies, found by backward induction. It also proves the one-shot deviation principle, which reduces the test of a strategy to single moves. It shows two games, the centipede game and the ultimatum game, where backward induction gives a sharp answer that people often do not follow.
 
 @sec:exgm-information lets players forget or not see: an information set collects the nodes that a player cannot tell apart. Kuhn's theorem says that, if the players do not forget their own moves, a mixed strategy can be replaced by random choices made one at a time at each information set. @sec:exgm-sequence-form uses this to solve zero-sum games in a tree by one linear program of the size of the tree, and it computes the value of Kuhn's poker.
 

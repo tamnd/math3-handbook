@@ -13,7 +13,7 @@ In the centipede game of @ex:exgm-centipede, backward induction says that player
 | Plays that reach the move | 281 | 279 | 261 | 205 | 97 | 26 |
 | Share that take | 0.01 | 0.06 | 0.21 | 0.53 | 0.73 | 0.85 |
 
-Only $1$ percent of the plays ended at move 1, and in $1.4$ percent both players passed at all six moves [@mckelveypalfrey1992, pp. 808--809]. McKelvey and Palfrey fit a model in which about $5$ percent of the players are altruists who always pass, so that a selfish player gains by passing for a while to look like an altruist [@mckelveypalfrey1992, pp. 804--805]. Games where players have private types are the subject of Chapter 6.
+Only $1$ percent of the plays ended at move 1, and in $1.4$ percent both players passed at all six moves [@mckelveypalfrey1992, pp. 808 and 809]. McKelvey and Palfrey fit a model in which about $5$ percent of the players are altruists who always pass, so that a selfish player gains by passing for a while to look like an altruist [@mckelveypalfrey1992, pp. 804 and 805]. Games where players have private types are the subject of Chapter 6.
 
 ## The chain store
 
