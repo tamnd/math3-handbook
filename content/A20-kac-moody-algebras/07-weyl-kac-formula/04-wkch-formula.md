@@ -2,7 +2,7 @@
 title: The formula
 ---
 
-Antisymmetry moves the coefficients of @eq:wkch-linkage around the orbits of $W$, and the sphere allows only one orbit. This proves the character formula for every symmetrizable matrix.
+Antisymmetry moves the coefficients of @eq:wkch-linkage around the orbits of $W$, and the sphere allows only one orbit. This proves the **Weyl-Kac character formula** for every symmetrizable matrix.
 
 ## The theorem
 

@@ -2,13 +2,13 @@
 title: Serre's relations are enough
 ---
 
-For symmetrizable $A$, the Serre relations generate the whole ideal $\mathfrak{r}$. The proof puts a part of $\mathfrak{r}$ into Verma modules, where the Casimir operator controls the weights.
+For symmetrizable $A$, the Serre relations generate the whole ideal $\mathfrak{r}$: this is the **Gabber-Kac theorem**. The proof puts a part of $\mathfrak{r}$ into Verma modules, where the Casimir operator controls the weights.
 
 ## The setting
 
 Let $A$ be a symmetrizable generalized Cartan matrix, with a standard invariant form and a Weyl vector $\rho$. Write $\tilde{\mathfrak{g}} = \tilde{\mathfrak{g}}(A)$, let $\mathfrak{r}$ be its ideal of @thm:kmal-big-algebra, and put $\mathfrak{r}_\pm = \mathfrak{r} \cap \tilde{\mathfrak{n}}_\pm$. Each $\mathfrak{g}(A)$-module is a $\tilde{\mathfrak{g}}$-module through the quotient map, and $\mathfrak{r}$ acts on it by $0$.
 
-The **Serre elements** are the elements $(\operatorname{ad} e_i)^{1 - a_{ij}} e_j$ and $(\operatorname{ad} f_i)^{1 - a_{ij}} f_j$ of $\tilde{\mathfrak{g}}$ with $i \neq j$. Let $\mathfrak{s}$ be the ideal of $\tilde{\mathfrak{g}}$ that they generate. By @thm:kmal-serre, $\mathfrak{s} \subseteq \mathfrak{r}$. Three small facts come first.
+The Serre elements are the elements $(\operatorname{ad} e_i)^{1 - a_{ij}} e_j$ and $(\operatorname{ad} f_i)^{1 - a_{ij}} f_j$ of $\tilde{\mathfrak{g}}$ with $i \neq j$. Let $\mathfrak{s}$ be the ideal of $\tilde{\mathfrak{g}}$ that they generate. By @thm:kmal-serre, $\mathfrak{s} \subseteq \mathfrak{r}$. Three small facts come first.
 
 1. *$\mathfrak{r}_+$ and $\mathfrak{r}_-$ are ideals of $\tilde{\mathfrak{g}}$.* Let $x \in \mathfrak{r}_+$ have the weight $\alpha$. Then $[e_j, x]$ and $[h, x]$ lie in $\mathfrak{r}_+$. The weight $\alpha - \alpha_j$ of $[f_j, x]$ is in $Q_+ \setminus \{0\}$, or it is $0$, or it is not a weight of $\tilde{\mathfrak{g}}$. So $[f_j, x]$ lies in $\mathfrak{r}_+$, or in $\mathfrak{r} \cap \mathfrak{h} = 0$, or it is $0$. By the Jacobi identity, the $y$ with $[y, \mathfrak{r}_+] \subseteq \mathfrak{r}_+$ form a subalgebra. It contains the generators, so it is $\tilde{\mathfrak{g}}$. The same holds for $\mathfrak{r}_-$.
 2. *$\mathfrak{r}$ has no part of weight $\pm\alpha_i$.* By part 4 of @thm:kmal-big-algebra, $\tilde{\mathfrak{g}}_{-\alpha_i} = \mathbb{C}f_i$. If $f_i \in \mathfrak{r}$, then $\alpha_i^\vee = [e_i, f_i] \in \mathfrak{r} \cap \mathfrak{h} = 0$, which is false. Apply $\tilde{\omega}$ for $e_i$.

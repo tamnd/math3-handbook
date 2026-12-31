@@ -13,7 +13,7 @@ $$ F_\Lambda(q) = F\big(e^{-\Lambda} \operatorname{ch} L(\Lambda)\big) = \sum_{k
 The coefficient of $q^k$ is the dimension of the sum of the weight spaces of depth $k$. @fig:wkch-principal shows these sums for $\widehat{\mathfrak{sl}}_2$ and $\Lambda_0$.
 
 ::: figure fig:wkch-principal {fig=a20-wkch-principal width=0.6}
-The dimensions of the weight spaces $L(\Lambda_0)_{\Lambda_0 - a\alpha_0 - b\alpha_1}$ of $\widehat{\mathfrak{sl}}_2$, at the points $(a, b)$. The sum along each line $a + b = k$ is the coefficient of $q^k$ in $F_{\Lambda_0}$: $1, 1, 1, 2, 2, 3, 4, 5, 6$ for $k \le 8$.
+The dimensions of the weight spaces $L(\Lambda_0)_{\Lambda_0 - a\alpha_0 - b\alpha_1}$ of $\widehat{\mathfrak{sl}}_2$, at the points $(a, b)$. The drawn lines separate the diagonals $a + b = k$. The coloured number at the lower end of each diagonal is the sum of the dimensions on it, and this sum is the coefficient of $q^k$ in $F_{\Lambda_0}$: $1, 1, 1, 2, 2, 3, 4, 5, 6$ for $k \le 8$.
 :::
 
 ## The transpose matrix
@@ -60,5 +60,5 @@ The coefficient of $q^k$ is the number of partitions of $k$ into odd parts. The 
 
 ::: check chk:wkch-principal
 1. Let $A = (2)$ and $\langle \Lambda, \alpha_1^\vee \rangle = m$. Find $F_\Lambda$ from @eq:wkch-principal, and check that $F_\Lambda(1) = \dim L(\Lambda)$.
-2. Find the coefficient of $q^5$ in @eq:wkch-odd-parts, and compare it with the line $a + b = 5$ in @fig:wkch-principal.
+2. Find the coefficient of $q^5$ in @eq:wkch-odd-parts, and compare it with the coloured sum of the diagonal $a + b = 5$ in @fig:wkch-principal.
 :::

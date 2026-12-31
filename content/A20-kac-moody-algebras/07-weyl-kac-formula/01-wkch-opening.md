@@ -2,7 +2,7 @@
 title: One product, one sum
 ---
 
-The trivial module of $\widehat{\mathfrak{sl}}_2$ has the character $1$. If Weyl's formula holds for it, then an infinite product of factors $1 - e^{-\alpha}$ is a sum with very few terms.
+The trivial module of $\widehat{\mathfrak{sl}}_2$ has the character $1$. If Weyl's formula holds for it, then an infinite product of factors $1 - e^{-\alpha}$ is a sum with few terms.
 
 Take $A = \begin{pmatrix} 2 & -2 \\ -2 & 2 \end{pmatrix}$ with the indices $0, 1$, as in @sec:ihwm-opening. We write $(a, b)$ for $a\alpha_0 + b\alpha_1$, and
 $$ u = e^{-\alpha_0}, \qquad v = e^{-\alpha_1}, \qquad \text{so that } e^{-(a, b)} = u^a v^b . $$
@@ -38,10 +38,6 @@ $$ 1 - u - v + u^3 v + u v^3 + u^2 v^2 $$
 remains. The last factor $1 - u^2 v^2$ removes $u^2 v^2$. So both sides agree up to height $4$: of the $15$ degrees, only $5$ survive.
 
 Our program multiplies the $18$ factors of height at most $12$. In all $91$ degrees $(a, b)$ with $a + b \le 12$, the two sides of @eq:wkch-opening agree. Only $7$ coefficients are not $0$, the ones of the table. @fig:wkch-opening shows them.
-
-::: figure fig:wkch-opening {fig=a20-wkch-opening width=0.8}
-The degrees $(a, b)$ with $a + b \le 12$. The small grey dots are the positive roots, one for each factor of the product. The black dots are the terms of the sum, with their signs. They lie on the parabola $(a - b)^2 = a + b$.
-:::
 
 ## What the chapter proves
 

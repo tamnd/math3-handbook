@@ -2,7 +2,7 @@
 title: The denominator identity
 ---
 
-For $\Lambda = 0$ the module is trivial, and the formula becomes an identity between the product $R$ and a sum over $W$. The identity determines all root multiplicities from the Weyl group and its action on $\mathfrak{h}^*$.
+For $\Lambda = 0$ the module is trivial, and the formula becomes an identity between the product $R$ and a sum over $W$, the **denominator identity of a Kac-Moody algebra**. The identity determines all root multiplicities from the Weyl group and its action on $\mathfrak{h}^*$.
 
 ## The identity
 
