@@ -326,20 +326,24 @@ func AsymVar(P [][]float64, pi, f []float64) float64 {
 func AccLimit(l float64) float64 { return 2 * NormCDF(-l/2) }
 
 // AccD is the exact stationary acceptance rate a_d(ℓ) = E[2Φ(-(ℓ/2) sqrt(R/d))] with R chi-squared with d
-// degrees of freedom, by the composite Simpson rule over R.
+// degrees of freedom. It integrates over S = sqrt(R), whose density 2 s^(d-1) e^(-s²/2) / (2^(d/2) Γ(d/2)) is
+// smooth on [0, ∞) for every d ≥ 1, by the composite Simpson rule.
 func AccD(l float64, d int) float64 {
 	k := float64(d) / 2
 	lg, _ := math.Lgamma(k)
-	dens := func(x float64) float64 {
-		if x <= 0 {
+	dens := func(s float64) float64 {
+		if s <= 0 {
+			if d == 1 {
+				return math.Exp(math.Log(2) - k*math.Log(2) - lg)
+			}
 			return 0
 		}
-		return math.Exp((k-1)*math.Log(x) - x/2 - k*math.Log(2) - lg)
+		return math.Exp(math.Log(2) + (float64(d)-1)*math.Log(s) - s*s/2 - k*math.Log(2) - lg)
 	}
-	sd := math.Sqrt(2 * float64(d))
-	a := math.Max(0, float64(d)-15*sd)
-	b := float64(d) + 25*sd
-	g := func(x float64) float64 { return dens(x) * 2 * NormCDF(-l/2*math.Sqrt(x/float64(d))) }
+	c := math.Sqrt(float64(d))
+	a := math.Max(0, c-12)
+	b := c + 12
+	g := func(s float64) float64 { return dens(s) * 2 * NormCDF(-l/2*s/c) }
 	return simpson(g, a, b, 20000)
 }
 

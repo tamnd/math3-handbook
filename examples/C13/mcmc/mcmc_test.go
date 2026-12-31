@@ -400,6 +400,24 @@ func TestTextNumbers(t *testing.T) {
 	near(t, "a_100(2.38)", AccD(2.38, 100), 0.2369, 5e-5)
 	near(t, "a_1000(2.38)", AccD(2.38, 1000), 0.2343, 5e-5)
 	near(t, "bound", 2.38/math.Sqrt(math.Pi*1000), 0.0425, 5e-5)
+	near(t, "h(lhat)", Speed(lh), 1.3257, 5e-5)
+	// For d = 1, a_1(ℓ) = (2/π) arctan(2/ℓ), the angle of a wedge for a pair of independent normal variables.
+	for _, l := range []float64{0.5, 1, 2.38, 4} {
+		near(t, "a_1 closed form", AccD(l, 1), 2/math.Pi*math.Atan(2/l), 1e-9)
+	}
+	// The table of Section 7.8: l, the limit, d = 1, 10, 100, 1000, and the bound for d = 1000.
+	for _, row := range [][7]float64{
+		{1, 0.6171, 0.7048, 0.6279, 0.6182, 0.6172, 0.0178},
+		{2.38, 0.2340, 0.4449, 0.2615, 0.2369, 0.2343, 0.0425},
+		{4, 0.0455, 0.2952, 0.0734, 0.0482, 0.0458, 0.0714},
+	} {
+		l := row[0]
+		near(t, "table limit", AccLimit(l), row[1], 5e-5)
+		for i, d := range []int{1, 10, 100, 1000} {
+			near(t, "table a_d", AccD(l, d), row[2+i], 5e-5)
+		}
+		near(t, "table bound", l/math.Sqrt(math.Pi*1000), row[6], 5e-5)
+	}
 }
 
 // TestSeededNumbers reproduces every number that the text quotes from a seeded run, at the printed precision.

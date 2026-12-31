@@ -26,7 +26,7 @@ For every such $a$, $a(x, y) \le \alpha(x, y)$ wherever $\pi(x) q(x, y) > 0$. He
 Let $\pi(x) q(x, y) > 0$. Since $a \le 1$, $\pi(x) q(x, y) a(x, y) \le \pi(x) q(x, y)$, and by the symmetry, $\pi(x) q(x, y) a(x, y) = \pi(y) q(y, x) a(y, x) \le \pi(y) q(y, x)$. So by @eq:mhgs-min,
 $$ \pi(x) q(x, y) a(x, y) \le \min\bigl( \pi(x) q(x, y), \pi(y) q(y, x) \bigr) = \pi(x) q(x, y) \alpha(x, y) , $$
 and we divide by $\pi(x) q(x, y)$. For $x$ with $\pi(x) > 0$, which is $\pi$-almost every $x$, and for $A \in \mathcal{E}$,
-$$ P_a(x, A \setminus \{x\}) = \int_{A \setminus \{x\}} a(x, y) q(x, y) \, \lambda(dy) \le \int_{A \setminus \{x\}} \alpha(x, y) q(x, y) \, \lambda(dy) = P(x, A \setminus \{x\}) , $$
+$$ \begin{aligned} P_a(x, A \setminus \{x\}) &= \int_{A \setminus \{x\}} a(x, y) q(x, y) \, \lambda(dy) \\ &\le \int_{A \setminus \{x\}} \alpha(x, y) q(x, y) \, \lambda(dy) = P(x, A \setminus \{x\}) , \end{aligned} $$
 since the integrands agree where $q(x, y) = 0$ and $a \le \alpha$ elsewhere.
 :::
 
