@@ -9737,3 +9737,53 @@
   home: C21/05-extensive-games/04-exgm-information
   prerequisites: [behavior-strategy, perfect-recall]
   mathlib: none
+- id: sequence-form
+  term:
+    en: sequence form
+    vi: dạng dãy
+  forms:
+    en: [sequence form of a game]
+    vi: [dạng dãy của trò chơi]
+  home: C21/05-extensive-games/05-exgm-sequence-form
+  prerequisites: [realization-plan, linear-program]
+  mathlib: none
+- id: realization-plan
+  term:
+    en: realization plan
+    vi: kế hoạch hiện thực hóa
+  forms:
+    en: [realization plans]
+    vi: [các kế hoạch hiện thực hóa]
+  home: C21/05-extensive-games/05-exgm-sequence-form
+  prerequisites: [behavior-strategy, perfect-recall]
+  mathlib: none
+- id: alternating-offers-bargaining
+  term:
+    en: bargaining by alternating offers
+    vi: mặc cả bằng đề nghị luân phiên
+  forms:
+    en: [game of alternating offers]
+    vi: [trò chơi đề nghị luân phiên]
+  home: C21/05-extensive-games/06-exgm-bargaining
+  prerequisites: [subgame-perfect-equilibrium, one-shot-deviation-principle]
+  mathlib: none
+- id: perfect-equilibrium
+  term:
+    en: perfect equilibrium
+    vi: cân bằng hoàn hảo
+  forms:
+    en: [perfect equilibria, trembling-hand perfect equilibrium]
+    vi: [các cân bằng hoàn hảo, cân bằng hoàn hảo bàn tay run]
+  home: C21/05-extensive-games/07-exgm-perfect
+  prerequisites: [nash-equilibrium, weakly-dominated-strategy]
+  mathlib: none
+- id: sequential-equilibrium
+  term:
+    en: sequential equilibrium
+    vi: cân bằng tuần tự
+  forms:
+    en: [sequential equilibria]
+    vi: [các cân bằng tuần tự]
+  home: C21/05-extensive-games/07-exgm-perfect
+  prerequisites: [behavior-strategy, conditional-probability, perfect-equilibrium]
+  mathlib: none
