@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F12-history-of-mathematics/06-mathematics-in-arabic/notes.md
-source_hash: "88d3c1a2"
+source_hash: "293783b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Chúng tôi chưa mở ấn bản năm 1986 của Rashed về al-Tusi, bài báo
 
 ## Đi tiếp từ đây
 
-Chương 7 bắt đầu từ Leonard xứ Pisa và theo phương trình bậc ba ở Ý, nơi một quy tắc bằng căn thức thay cho giao điểm của hai đường cônic. Chương 11 hỏi những phương trình nào giải được bằng căn thức, và những phép dựng nào làm được bằng thước kẻ và compa. Trong các cuốn sách phổ thông, S15 trình bày công thức nghiệm và S19 trình bày công thức nhân ba. N1 cho định lý điểm bất động đứng sau phép lặp của al-Kashi.
+Chương 7 bắt đầu từ Fibonacci và theo phương trình bậc ba ở Ý, nơi một quy tắc bằng căn thức thay cho giao điểm của hai đường cônic. Chương 11 hỏi những phương trình nào giải được bằng căn thức, và những phép dựng nào làm được bằng thước kẻ và compa. Trong các cuốn sách phổ thông, S15 trình bày công thức nghiệm và S19 trình bày công thức nhân ba. N1 cho định lý điểm bất động đứng sau phép lặp của al-Kashi.
 
 ## Sách khác
 

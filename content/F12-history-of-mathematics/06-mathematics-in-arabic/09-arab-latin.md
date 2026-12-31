@@ -20,11 +20,11 @@ Karpinski's list of abbreviations gives the Latin words for the three kinds of n
 > Squares equal to numbers, and
 > Roots equal to numbers.
 
-These are the first three of the six cases in Section 6.3 (@sec:arab-six-cases). Karpinski writes them as $ax^2 = bx$, $ax^2 = n$ and $bx = n$. He notes that Khayyam and Leonard of Pisa also call them simple (p. 69). The first example reads: "a square is equal to 5 roots. The root of the square then is 5, and 25 forms its square" (p. 69). In our notation this is $x^2 = 5x$, and the text gives the root 5 and not the root 0.
+These are the first three of the six cases in Section 6.3 (@sec:arab-six-cases). Karpinski writes them as $ax^2 = bx$, $ax^2 = n$ and $bx = n$. He notes that Khayyam and Leonardo of Pisa, called Fibonacci, also call them simple (p. 69). The first example reads: "a square is equal to 5 roots. The root of the square then is 5, and 25 forms its square" (p. 69). In our notation this is $x^2 = 5x$, and the text gives the root 5 and not the root 0.
 
-## Leonard of Pisa
+## Fibonacci
 
-Leonard of Pisa wrote before Roger Bacon. His Liber abaci has a chapter with the title Aljebra et almuchabala (pp. 33-34). The first draft dates from 1202, and a revised version of 1228 is dedicated to Michael Scotus (p. 34). Karpinski reports that Woepcke showed that Leonard took many problems from al-Khwarizmi. Some of them may have come through Abu Kamil (p. 34). Roger Bacon (1214-1294) mentions the algebra, but Karpinski judges that he "had but superficial familiarity with the subject" (p. 33).
+Fibonacci wrote before Roger Bacon. His Liber abaci has a chapter with the title Aljebra et almuchabala (pp. 33-34). The first draft dates from 1202, and a revised version of 1228 is dedicated to Michael Scotus (p. 34). Karpinski reports that Woepcke showed that Fibonacci took many problems from al-Khwarizmi. Some of them may have come through Abu Kamil (p. 34). Roger Bacon (1214-1294) mentions the algebra, but Karpinski judges that he "had but superficial familiarity with the subject" (p. 33).
 
 The table collects the dates that Karpinski gives. It rests on this one secondary source, and we did not check the dates in the manuscripts.
 
@@ -33,8 +33,8 @@ The table collects the dates that Karpinski gives. It rests on this one secondar
 | early twelfth century | a Latin translation of al-Khwarizmi's arithmetic | 13 |
 | 1145 | Robert of Chester's Latin algebra, made at Segovia | 13 |
 | probably soon after 1145 | the Latin version that Libri printed, probably by Gerard | 24, 33 |
-| 1202 and 1228 | the two versions of Leonard's Liber abaci | 34 |
-| the century after Leonard | William of Luna, said to put the algebra into Italian | 34 |
+| 1202 and 1228 | the two versions of Fibonacci's Liber abaci | 34 |
+| the century after Fibonacci | William of Luna, said to put the algebra into Italian | 34 |
 
 Section 4.9 showed Arabic as a carrier of Greek texts (@sec:arch-transmission). This section shows Latin as a carrier of Arabic texts. Chapter 7 starts from the Liber abaci and follows the cubic in Italy.
 

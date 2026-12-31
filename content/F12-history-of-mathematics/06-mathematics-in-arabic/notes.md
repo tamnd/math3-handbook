@@ -10,7 +10,7 @@ We did not open Rashed's edition of al-Tusi of 1986, Hogendijk's article of 1989
 
 ## Where it goes
 
-Chapter 7 starts from Leonard of Pisa and follows the cubic in Italy, where a rule in radicals replaces the meet of two conics. Chapter 11 asks which equations radicals can solve, and which constructions ruler and compass can do. In the school volumes, S15 treats the quadratic formula and S19 the triple-angle formula. N1 gives the fixed point theorem behind al-Kashi's iteration.
+Chapter 7 starts from Fibonacci and follows the cubic in Italy, where a rule in radicals replaces the meet of two conics. Chapter 11 asks which equations radicals can solve, and which constructions ruler and compass can do. In the school volumes, S15 treats the quadratic formula and S19 the triple-angle formula. N1 gives the fixed point theorem behind al-Kashi's iteration.
 
 ## Other books
 

@@ -1,7 +1,7 @@
 ---
 title: Sang tiếng Latinh
 source: content/F12-history-of-mathematics/06-mathematics-in-arabic/09-arab-latin.md
-source_hash: "7def2fa9"
+source_hash: "990827d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,11 +24,11 @@ Danh sách các chữ viết tắt của Karpinski cho các từ Latinh chỉ ba
 > Bình phương bằng số, và
 > Căn bằng số.”
 
-Đây là ba trường hợp đầu tiên trong sáu trường hợp ở Mục 6.3 (@sec:arab-six-cases). Karpinski viết chúng là $ax^2 = bx$, $ax^2 = n$ và $bx = n$. Ông ghi chú rằng Khayyam và Leonard xứ Pisa cũng gọi chúng là đơn (p. 69). Ví dụ đầu tiên viết: “một bình phương bằng 5 căn. Vậy căn của bình phương là 5, và 25 tạo thành bình phương của nó” (p. 69). Trong ký hiệu của chúng ta, đây là $x^2 = 5x$, và văn bản cho căn 5 chứ không cho căn 0.
+Đây là ba trường hợp đầu tiên trong sáu trường hợp ở Mục 6.3 (@sec:arab-six-cases). Karpinski viết chúng là $ax^2 = bx$, $ax^2 = n$ và $bx = n$. Ông ghi chú rằng Khayyam và Leonardo xứ Pisa, tức Fibonacci, cũng gọi chúng là đơn (p. 69). Ví dụ đầu tiên viết: “một bình phương bằng 5 căn. Vậy căn của bình phương là 5, và 25 tạo thành bình phương của nó” (p. 69). Trong ký hiệu của chúng ta, đây là $x^2 = 5x$, và văn bản cho căn 5 chứ không cho căn 0.
 
-## Leonard xứ Pisa
+## Fibonacci
 
-Leonard xứ Pisa viết trước Roger Bacon. Cuốn Liber abaci của ông có một chương với nhan đề Aljebra et almuchabala (pp. 33-34). Bản thảo đầu tiên có từ năm 1202, và một bản sửa lại năm 1228 được đề tặng Michael Scotus (p. 34). Karpinski kể rằng Woepcke đã chỉ ra rằng Leonard lấy nhiều bài toán từ al-Khwarizmi. Một vài bài trong số đó có thể đã đến qua Abu Kamil (p. 34). Roger Bacon (1214-1294) có nhắc tới cuốn đại số, nhưng Karpinski đánh giá rằng ông “chỉ quen biết hời hợt với môn này” (p. 33).
+Fibonacci viết trước Roger Bacon. Cuốn Liber abaci của ông có một chương với nhan đề Aljebra et almuchabala (pp. 33-34). Bản thảo đầu tiên có từ năm 1202, và một bản sửa lại năm 1228 được đề tặng Michael Scotus (p. 34). Karpinski kể rằng Woepcke đã chỉ ra rằng Fibonacci lấy nhiều bài toán từ al-Khwarizmi. Một vài bài trong số đó có thể đã đến qua Abu Kamil (p. 34). Roger Bacon (1214-1294) có nhắc tới cuốn đại số, nhưng Karpinski đánh giá rằng ông “chỉ quen biết hời hợt với môn này” (p. 33).
 
 Bảng sau gom các niên đại mà Karpinski đưa ra. Nó dựa trên một nguồn thứ cấp duy nhất này, và chúng tôi đã không kiểm tra các niên đại trong các bản chép tay.
 
@@ -37,8 +37,8 @@ Bảng sau gom các niên đại mà Karpinski đưa ra. Nó dựa trên một n
 | đầu thế kỷ 12 | một bản dịch tiếng Latinh cuốn số học của al-Khwarizmi | 13 |
 | 1145 | cuốn đại số tiếng Latinh của Robert xứ Chester, làm ở Segovia | 13 |
 | có lẽ không lâu sau 1145 | bản tiếng Latinh mà Libri đã in, có lẽ do Gerard làm | 24, 33 |
-| 1202 và 1228 | hai bản của cuốn Liber abaci của Leonard | 34 |
-| thế kỷ sau Leonard | William xứ Luna, được cho là đã đưa cuốn đại số sang tiếng Ý | 34 |
+| 1202 và 1228 | hai bản của cuốn Liber abaci của Fibonacci | 34 |
+| thế kỷ sau Fibonacci | William xứ Luna, được cho là đã đưa cuốn đại số sang tiếng Ý | 34 |
 
 Mục 4.9 đã cho thấy tiếng Ả Rập là một phương tiện mang các văn bản Hy Lạp (@sec:arch-transmission). Mục này cho thấy tiếng Latinh là một phương tiện mang các văn bản Ả Rập. Chương 7 bắt đầu từ Liber abaci và theo phương trình bậc ba ở Ý.
 
