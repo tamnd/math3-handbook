@@ -110,6 +110,8 @@ By @cor:rirt-finite-dimensional, $\mathfrak{g}(A)$ has finite dimension and $\De
 The space $\mathfrak{h}$ is toral, since each $\operatorname{ad} h$ is diagonal in a basis of root vectors. A toral subalgebra that contains $\mathfrak{h}$ is abelian (@prop:rtsp-toral-abelian), so it lies in $\mathfrak{g}_0 = \mathfrak{h}$. So $\mathfrak{h}$ is maximal, and its roots are the set $\Delta$, a root system (@thm:rsys-from-lie). Each root is in $Q_+$ or in $-Q_+$, and the $\alpha_i$ are linearly independent, so $\Pi$ is a base. The coroot of $\alpha_i$ is the element of $[\mathfrak{g}_{\alpha_i}, \mathfrak{g}_{-\alpha_i}]$ where $\alpha_i$ is $2$ (@def:rtsp-coroot), so it is $\alpha_i^\vee$. Hence the Cartan matrix of $\Pi$ has the entries $\langle \alpha_i, \alpha_j^\vee \rangle = a_{ji} = c_{ij}$. By @thm:dynk-cartan-determines, $\Delta$ is isomorphic to $\Phi$.
 :::
 
+The corollary closes a gap of A9. There @thm:dynk-serre is stated without proof, and the isomorphism theorem (@thm:dynk-isomorphism) and the existence of the five exceptional algebras rest on it. The argument is not a circle. From A9 the proof takes @prop:rtsp-toral-abelian, @thm:rsys-from-lie and @thm:dynk-cartan-determines, which come before Serre's theorem there. The results of the earlier chapters that lead to @thm:wkch-gabber-kac use neither Serre's theorem nor the isomorphism theorem.
+
 For $\mathfrak{sl}_3$ this says: six generators, the relations (S1) to (S3), and the four relations $(\operatorname{ad} e_1)^2 e_2 = (\operatorname{ad} e_2)^2 e_1 = 0$ and $(\operatorname{ad} f_1)^2 f_2 = (\operatorname{ad} f_2)^2 f_1 = 0$ give an algebra of dimension $8$. Without (S4) the algebra $\tilde{\mathfrak{g}}$ has infinite dimension.
 
 ::: check chk:wkch-serre
