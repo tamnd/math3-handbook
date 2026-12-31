@@ -1,0 +1,12 @@
+key: halton1960
+type: article
+authors: [John H. Halton]
+title: On the efficiency of certain quasi-random sequences of points in evaluating multi-dimensional integrals
+journal: Numerische Mathematik
+volume: 2
+number: 1
+year: 1960
+pages: 84-90
+doi: 10.1007/BF01386213
+open: false
+note: Introduces the sequences that carry Halton's name, built from radical inverses in coprime bases, and bounds their discrepancy. The data are those of Crossref.

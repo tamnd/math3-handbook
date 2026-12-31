@@ -10926,3 +10926,25 @@
     en: [log-majorization, weakly log-majorized, log-majorized]
   home: A17/03-majorization/07-majz-weak
   prerequisites: [weak-majorization]
+- id: unistochastic-matrix
+  term:
+    en: unistochastic matrix
+    vi: ma trận ngẫu nhiên unita
+  forms:
+    en: [unistochastic matrices, unistochastic]
+  home: A17/04-schur-horn/02-shor-schur
+  prerequisites: [unitary-operator, majorization]
+- id: pinching
+  term:
+    en: pinching
+    vi: phép giữ khối chéo
+  forms:
+    en: [pinchings]
+  home: A17/04-schur-horn/04-shor-pinching
+  prerequisites: [unitary-similarity, majorization]
+- id: lidskii-theorem
+  term:
+    en: Lidskii's theorem
+    vi: định lý Lidskii
+  home: A17/04-schur-horn/06-shor-lidskii
+  prerequisites: [majorization, ky-fan-maximum-principle]

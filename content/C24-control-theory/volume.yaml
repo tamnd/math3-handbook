@@ -2,7 +2,7 @@ code: C24
 title: Control Theory
 slug: control-theory
 level: graduate
-budget: 450
+budget: 454
 prerequisites: [N10, C4, P4]
 lean_lib: C24
 chapters:

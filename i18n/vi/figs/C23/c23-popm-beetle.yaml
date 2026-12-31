@@ -1,0 +1,7 @@
+# Labels and alt text of figs/C23/c23-popm-beetle.py in Vietnamese.
+'$\text{share}$': '$\text{tỉ phần}$'
+'$\text{class } 1$': '$\text{lớp } 1$'
+'$\text{class } 2$': '$\text{lớp } 2$'
+'$\text{class } 3$': '$\text{lớp } 3$'
+alt:
+  c23-popm-beetle: "Hai khung hình, thời gian t theo chiều ngang và tỉ phần của mỗi lớp theo chiều dọc, từ 0 đến 1. Ba đường gấp khúc, mỗi đường cho một lớp tuổi, bắt đầu tại 1/3. Ở bên trái, với ma trận L, các đường lặp lại cùng một hình mẫu sau mỗi ba năm: lớp 1 nhảy lên 0.88, rồi 0.39, rồi quay về 1/3. Ở bên phải, với ma trận đã thay đổi, các đường dao động ngày càng ít và dừng lại tại các mức nét đứt 0.64, 0.28 và 0.08 của phân bố ổn định."
