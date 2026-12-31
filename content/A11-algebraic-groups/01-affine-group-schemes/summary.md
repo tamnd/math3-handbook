@@ -22,7 +22,7 @@ title: Summary
 | $F_G$ | the Frobenius morphism of $G = G_0 \otimes k$ | @sec:agsc-subgroups |
 | $G_{(r)}$ | the $r$-th Frobenius kernel, the kernel of $F_G^r$ | @sec:agsc-subgroups |
 | $\rho_g$ | the action of $g \in G(R)$ on $V \otimes R$ for a comodule $V$ | @sec:agsc-representations |
-| $k[\varepsilon]$ | the dual numbers, with $\varepsilon^2 = 0$ | @sec:agsc-lie-algebra |
+| $k[\varepsilon]$ | the ring $k[x]/(x^2)$ of dual numbers, with the class $\varepsilon$ of $x$, so $\varepsilon^2 = 0$ | @sec:agsc-lie-algebra |
 | $k_e$ | the module $k$ over $\mathcal{O}(G)$ with $f \cdot c = f(e)c$ | @sec:agsc-lie-algebra |
 | $\operatorname{Lie}(G)$ | the Lie algebra of $G$ | @sec:agsc-lie-algebra |
 | $X_D$ | the left invariant derivation $(\mathrm{id} \otimes D) \circ \Delta$ | @sec:agsc-lie-algebra |

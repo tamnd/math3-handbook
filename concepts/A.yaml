@@ -11092,3 +11092,89 @@
     vi: [các đại số Weyl lượng tử]
   home: A18/07-skew-polynomial-rings/08-skpl-quantum-weyl
   prerequisites: [skew-polynomial-ring, weyl-algebra]
+# A11, Chapter 1. general-linear-group-scheme generalizes general-linear-group (A3); the schema has no generalizes
+# field, so general-linear-group is a prerequisite.
+- id: additive-group-scheme
+  term:
+    en: additive group
+    vi: nhóm cộng tính
+  forms:
+    en: [additive groups, additive group scheme]
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [affine-group-scheme, hopf-algebra]
+- id: multiplicative-group-scheme
+  term:
+    en: multiplicative group
+    vi: nhóm nhân tính
+  forms:
+    en: [multiplicative groups, multiplicative group scheme]
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [affine-group-scheme, hopf-algebra]
+- id: roots-of-unity-group-scheme
+  term:
+    en: group of $n$-th roots of unity
+    vi: nhóm các căn bậc $n$ của đơn vị
+  forms:
+    en: [groups of roots of unity, group of roots of unity]
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [multiplicative-group-scheme]
+- id: general-linear-group-scheme
+  term:
+    en: general linear group scheme
+    vi: lược đồ nhóm tuyến tính tổng quát
+  forms:
+    en: [general linear group schemes]
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [affine-group-scheme, general-linear-group]
+- id: alpha-p-group-scheme
+  term:
+    en: group scheme $\alpha_p$
+    vi: lược đồ nhóm $\alpha_p$
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [additive-group-scheme]
+- id: relative-frobenius-morphism
+  term:
+    en: Frobenius morphism of a group
+    vi: cấu xạ Frobenius của nhóm
+  forms:
+    en: [Frobenius morphism, Frobenius morphisms]
+  home: A11/01-affine-group-schemes/03-agsc-subgroups
+  prerequisites: [affine-group-scheme]
+- id: frobenius-kernel-group-scheme
+  term:
+    en: Frobenius kernel of a group scheme
+    vi: hạt nhân Frobenius của lược đồ nhóm
+  forms:
+    en: [Frobenius kernel of the group scheme, Frobenius kernels of group schemes]
+  home: A11/01-affine-group-schemes/03-agsc-subgroups
+  prerequisites: [relative-frobenius-morphism]
+- id: lie-algebra-of-group-scheme
+  term:
+    en: Lie algebra of a group scheme
+    vi: đại số Lie của lược đồ nhóm
+  forms:
+    en: [Lie algebra of the group scheme, Lie algebras of group schemes]
+  home: A11/01-affine-group-schemes/05-agsc-lie-algebra
+  prerequisites: [affine-group-scheme, hopf-algebra]
+- id: smooth-group-scheme
+  term:
+    en: smooth group scheme
+    vi: lược đồ nhóm trơn
+  forms:
+    en: [smooth group schemes]
+  home: A11/01-affine-group-schemes/06-agsc-smooth
+  prerequisites: [lie-algebra-of-group-scheme, krull-dimension]
+- id: cartier-theorem-group-schemes
+  term:
+    en: Cartier's theorem
+    vi: định lý Cartier
+  home: A11/01-affine-group-schemes/06-agsc-smooth
+  prerequisites: [smooth-group-scheme]
+- id: cartier-duality
+  term:
+    en: Cartier duality
+    vi: đối ngẫu Cartier
+  forms:
+    en: [Cartier dual, Cartier duals]
+  home: A11/01-affine-group-schemes/08-agsc-finite
+  prerequisites: [affine-group-scheme, hopf-algebra]

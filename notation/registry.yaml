@@ -325,6 +325,8 @@ symbols:
         meaning: 'the information matrix at the true parameter'
       - scope: D9/10-majority-is-stablest
         meaning: 'the Gaussian isoperimetric function, phi composed with the inverse of Phi, as I(a)'
+      - scope: A11/01-affine-group-schemes
+        meaning: 'the augmentation ideal of a Hopf algebra, the kernel of the counit of \mathcal{O}(G), as I or I_G'
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -18215,6 +18217,8 @@ symbols:
         meaning: the twisting sheaf on projective space, or the sheaf p^*O(a) \otimes q^*O(b) on a product of projective spaces, as O(a, b)
       - scope: F14/11-tannakian-categories
         meaning: 'the algebra of functions on an affine group scheme G, as \mathcal{O}(G), a commutative Hopf algebra'
+      - scope: A11
+        meaning: 'the Hopf algebra of an affine group scheme G, as \mathcal{O}(G)'
       - scope: N15/01-holomorphic-functions
         meaning: 'the holomorphic functions on an open set \Omega of \mathbb{C}^n, as \mathcal{O}(\Omega)'
   - latex: '\operatorname{Pic}(.)'
@@ -26236,3 +26240,25 @@ symbols:
     meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{C}^\infty) of the unitary group U(k), as BU(k)'
     concept: classifying-space
     volume: G11
+  # A11 Algebraic Groups, Chapter 1
+  - latex: 'G_{(r)}'
+    meaning: 'the r-th Frobenius kernel of a group scheme G, the kernel of the r-th power of its Frobenius morphism'
+    concept: frobenius-kernel-group-scheme
+    volume: A11
+  - latex: 'k_e'
+    meaning: 'the field k as a module over \mathcal{O}(G) through the counit, with f \cdot c = f(e)c'
+    volume: A11
+  - latex: '\operatorname{Lie}(.)'
+    meaning: 'the Lie algebra of an affine group scheme G, as \operatorname{Lie}(G)'
+    concept: lie-algebra-of-group-scheme
+    volume: A11
+  - latex: 'X_D'
+    meaning: 'the left invariant derivation (\mathrm{id} \otimes D) \circ \Delta of \mathcal{O}(G) for a derivation D into k_e'
+    volume: A11
+  - latex: 'G_{\mathrm{red}}'
+    meaning: 'the reduced subgroup scheme of G, defined by the nilradical of \mathcal{O}(G)'
+    volume: A11
+  - latex: 'G^D'
+    meaning: 'the Cartier dual of a finite commutative group scheme G'
+    concept: cartier-duality
+    volume: A11
