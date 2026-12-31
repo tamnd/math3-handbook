@@ -18,7 +18,7 @@ $$ f g = \sum_\gamma \Big( \sum_{\alpha + \beta = \gamma} a_\alpha b_\beta \Big)
 
 Tổng bên trong là hữu hạn: $\alpha + \beta = \gamma$ buộc $\alpha_i \le \gamma_i$ với mọi $i$, và chỉ có hữu hạn số mũ $\alpha$ thỏa mãn điều này. Nếu $f$ và $g$ có bậc không quá $d$ và $e$, thì $fg$ có bậc không quá $d + e$. Vậy các chuỗi có bậc bị chặn tạo thành một vành giao hoán. Ta gọi vành này là $P$, và $P_{\mathbb{Q}}$ là cùng vành đó với hệ số hữu tỉ.
 
-Một hoán vị $\sigma$ của các số nguyên dương tác động lên $P$ theo quy tắc $\sigma \cdot x_i = x_{\sigma(i)}$, như trong @sec:symf-polynomials. Về hệ số, $\sigma \cdot f$ có hệ số $c_\alpha$ tại số mũ $\beta$ sao cho $\beta_{\sigma(i)} = \alpha_i$. Đây lại là một tự đẳng cấu vành, theo @eq:symf-product. Ta dùng nhóm $S_\infty$ của các hoán vị chỉ di chuyển hữu hạn số.
+Một hoán vị $\sigma$ của các số nguyên dương tác động lên $P$ theo quy tắc $\sigma \cdot x_i = x_{\sigma(i)}$, như trong @sec:symf-polynomials. Về hệ số, $\sigma \cdot f$ có hệ số $c_\alpha$ tại số mũ $\beta$ sao cho $\beta_{\sigma(i)} = \alpha_i$. Đây lại là một tự đẳng cấu vành, theo @eq:symf-product. Ta dùng nhóm $S_\infty$ gồm các hoán vị chỉ di chuyển hữu hạn số.
 
 ::: definition def:symf-ring (Vành các hàm đối xứng) {lean="none: Mathlib không có vành các hàm đối xứng theo vô hạn biến"}
 Một **hàm đối xứng** là một chuỗi $f \in P$ có bậc bị chặn và hệ số nguyên, sao cho $\sigma \cdot f = f$ với mọi $\sigma \in S_\infty$. Các hàm đối xứng tạo thành **vành các hàm đối xứng** $\Lambda$. Với $n \ge 0$, nhóm $\Lambda^n$ gồm các hàm đối xứng thuần nhất bậc $n$, cùng với $0$. Vành $\Lambda_{\mathbb{Q}}$ được định nghĩa theo cùng một cách với hệ số hữu tỉ.
@@ -34,7 +34,7 @@ Một hàm đối xứng không phải là một hàm: nó là một chuỗi hì
 Với một phân hoạch $\lambda$, **hàm đối xứng đơn thức** $m_\lambda$ là tổng của mọi đơn thức $x^\alpha$ có các thành phần khác 0, sau khi sắp xếp, tạo thành $\lambda$. Ta đặt $m_\emptyset = 1$.
 :::
 
-Vậy $m_1 = x_1 + x_2 + \cdots$, và $m_{21} = \sum x_i^2 x_j$ trên mọi cặp $i \neq j$, và $m_{11} = \sum_{i < j} x_i x_j$. Mỗi $m_\lambda$ có bậc bị chặn bởi $\lvert \lambda \rvert$ và thuộc $\Lambda$.
+Vậy $m_1 = x_1 + x_2 + \cdots$, và $m_{21} = \sum x_i^2 x_j$ trên mọi cặp $i \neq j$, và $m_{11} = \sum_{i < j} x_i x_j$. Mỗi $m_\lambda$ có bậc bị chặn, bằng $\lvert \lambda \rvert$, và thuộc $\Lambda$.
 
 Hai chuỗi cho thấy định nghĩa loại trừ những gì. Tích $x_1 x_2 x_3 \cdots$ hoàn toàn không thuộc $P$: số mũ của nó sẽ có vô hạn thành phần khác 0. Tích $\prod_{i \ge 1} (1 + x_i)$ là một chuỗi hình thức, vì mỗi đơn thức không chứa bình phương xuất hiện một lần trong tích đó. Mọi hoán vị của các biến giữ nguyên tích này. Nhưng tích này là tổng của các $m_{1^k}$ trên mọi $k \ge 0$, nên bậc của nó không bị chặn, và nó không thuộc $\Lambda$.
 
@@ -43,7 +43,7 @@ $\Lambda$ là một vành con của $P$, và nó là tổng trực tiếp của 
 :::
 
 ::: proof
-Mỗi $\sigma \in S_\infty$ là một tự đẳng cấu vành của $P$ giữ nguyên bậc, nên các chuỗi bất biến tạo thành một vành con, và các thành phần thuần nhất của một chuỗi bất biến là bất biến. Một chuỗi có bậc bị chặn chỉ có hữu hạn thành phần thuần nhất khác 0, nên $\Lambda$ là tổng trực tiếp của các $\Lambda^n$. Một hàm thuần nhất $f \in \Lambda^n$ có hệ số $c_\lambda$ tại mọi đơn thức của lớp của $\lambda$, và chỉ các phân hoạch của $n$ xuất hiện. Vậy $f = \sum_{\lambda \vdash n} c_\lambda m_\lambda$, một tổng hữu hạn, và các hệ số là duy nhất vì các lớp khác nhau không giao nhau.
+Mỗi $\sigma \in S_\infty$ là một tự đẳng cấu vành của $P$ giữ nguyên bậc, nên các chuỗi bất biến tạo thành một vành con, và các phần thuần nhất của một chuỗi bất biến là bất biến. Một chuỗi có bậc bị chặn chỉ có hữu hạn phần thuần nhất khác 0, nên $\Lambda$ là tổng trực tiếp của các $\Lambda^n$. Một hàm thuần nhất $f \in \Lambda^n$ có hệ số $c_\lambda$ tại mọi đơn thức của lớp của $\lambda$, và chỉ các phân hoạch của $n$ xuất hiện. Vậy $f = \sum_{\lambda \vdash n} c_\lambda m_\lambda$, một tổng hữu hạn, và các hệ số là duy nhất vì các lớp khác nhau không giao nhau.
 :::
 
 ## Phép cắt cụt
@@ -67,7 +67,7 @@ Cho $f = \sum_{\lambda \vdash d} c_\lambda m_\lambda$. Khi đó $\pi_n(f) = \sum
 @fig:symf-truncation cho thấy cơ sở của $\Lambda^3$ và các ảnh của nó.
 
 ::: figure fig:symf-truncation {fig=d6-symf-truncation width=0.8}
-Cơ sở $m_3$, $m_{21}$, $m_{111}$ của $\Lambda^3$ và các ảnh của nó trong $\Lambda_3^3$, $\Lambda_2^3$ và $\Lambda_1^3$. Mũi tên thứ nhất đặt $x_4, x_5, \dots$ bằng $0$, và mỗi mũi tên sau đó đặt thêm một biến bằng $0$. Một phần tử cơ sở trở thành $0$ được thay bằng một số $0$ màu xám. Ánh xạ từ $\Lambda^3$ vào $\Lambda_n^3$ là đơn ánh chỉ khi $n \ge 3$.
+Cơ sở $m_3$, $m_{21}$, $m_{111}$ của $\Lambda^3$ và các ảnh của nó trong $\Lambda_3^3$, $\Lambda_2^3$ và $\Lambda_1^3$. Mũi tên thứ nhất đặt $x_4, x_5, \dots$ bằng $0$, và mỗi mũi tên sau đó đặt thêm một biến bằng $0$. Một phần tử cơ sở trở thành $0$ được thay bằng một số $0$ màu xám. Ánh xạ từ $\Lambda^3$ vào $\Lambda_n^3$ là đơn ánh khi và chỉ khi $n \ge 3$.
 :::
 
 Các phép cắt cụt khớp với nhau: đặt $x_n = 0$ trong $\pi_n(f)$ cho $\pi_{n-1}(f)$. Vậy $\Lambda$ ghi nhớ mọi vành $\Lambda_n$ cùng một lúc. Trong thực hành, @prop:symf-truncation cho một phương pháp chứng minh. Để chứng minh một đẳng thức giữa các hàm đối xứng bậc $d$, ta chứng minh nó trong $d$ biến.

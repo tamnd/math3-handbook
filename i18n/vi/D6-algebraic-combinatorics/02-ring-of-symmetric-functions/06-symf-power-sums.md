@@ -30,8 +30,8 @@ Với đẳng thức thứ nhất, vế trái có hệ số $n$. Ở vế phải
 Với đẳng thức thứ hai, một số hạng của $p_k e_{n-k}$ bằng $x^\alpha$ là $x_i^k$ nhân với một tích $x_S$ của $n - k$ biến khác nhau. Khi đó mọi số mũ của $x^\alpha$, có thể trừ $\alpha_i$, không quá $1$. Có ba trường hợp.
 
 1. Mọi $\alpha_j \le 1$. Khi đó $k = 1$ và $i \notin S$, và $i$ là một chỉ số bất kỳ trong $n$ chỉ số có $\alpha_i = 1$. Dấu là $+1$, nên hệ số là $n$, như trong $n e_n$.
-2. Có một $\alpha_i = a \ge 2$, và các $\alpha_j$ khác không quá $1$. Khi đó $i$ được xác định. Hoặc $i \notin S$ và $k = a$, với dấu $(-1)^{a-1}$, hoặc $i \in S$ và $k = a - 1$, với dấu $(-1)^{a-2}$. Hai số hạng triệt tiêu nhau, và $e_n$ không có đơn thức nào như vậy.
-3. Có hai số mũ ít nhất bằng $2$. Khi đó không có số hạng nào xuất hiện ở cả hai vế.
+2. Có một $\alpha_i = a \ge 2$, và các $\alpha_j$ còn lại không quá $1$. Khi đó $i$ được xác định duy nhất. Hoặc $i \notin S$ và $k = a$, với dấu $(-1)^{a-1}$, hoặc $i \in S$ và $k = a - 1$, với dấu $(-1)^{a-2}$. Hai số hạng triệt tiêu nhau, và $e_n$ không có đơn thức nào như vậy.
+3. Có hai số mũ ít nhất bằng $2$. Khi đó cả hai vế đều không có số hạng nào như vậy.
 
 Cuối cùng, $\pi_m$ là một đồng cấu vành với $\pi_m(e_n) = 0$ khi $n > m$.
 :::
@@ -63,7 +63,7 @@ $$ h_n = \sum_{\lambda \vdash n} \frac{p_\lambda}{z_\lambda} , \qquad e_n = \sum
 :::
 
 ::: proof
-Tính sinh. Bằng quy nạp theo $n$, đẳng thức thứ hai của @eq:symf-newton cho $e_n$ như một đa thức theo $p_1, \dots, p_n$ với hệ số hữu tỉ; ở đây ta chia cho $n$, và phép chia này được phép trong $\Lambda_{\mathbb{Q}}$. Mỗi phần tử của $\Lambda_{\mathbb{Q}}^n$ là một tổ hợp hữu tỉ của các $m_\lambda$, nên nó là một đa thức theo các $e_k$ theo @thm:symf-fundamental. Vậy $\Lambda_{\mathbb{Q}}^n$ là bao tuyến tính của các $p_\lambda$ với $\lambda \vdash n$. Có $p(n)$ phần tử như vậy, và số chiều là $p(n)$, nên chúng là một cơ sở. Tính độc lập của các $p_k$ suy ra như trong Bước 3 của chứng minh @thm:symf-fundamental.
+Tính sinh. Bằng quy nạp theo $n$, đẳng thức thứ hai của @eq:symf-newton cho $e_n$ như một đa thức theo $p_1, \dots, p_n$ với hệ số hữu tỉ; ở đây ta chia cho $n$, điều này được phép trong $\Lambda_{\mathbb{Q}}$. Mỗi phần tử của $\Lambda_{\mathbb{Q}}^n$ là một tổ hợp hữu tỉ của các $m_\lambda$, nên nó là một đa thức theo các $e_k$ theo @thm:symf-fundamental. Vậy $\Lambda_{\mathbb{Q}}^n$ là bao tuyến tính của các $p_\lambda$ với $\lambda \vdash n$. Có $p(n)$ phần tử như vậy, và số chiều là $p(n)$, nên chúng là một cơ sở. Tính độc lập của các $p_k$ suy ra như trong Bước 3 của chứng minh @thm:symf-fundamental.
 
 Công thức cho $h_n$. Đặt $c_n = \sum_{\lambda \vdash n} p_\lambda / z_\lambda$ và $c_0 = 1$. Khi đó $n! \, c_n = \sum_{\sigma} p_{\lambda(\sigma)}$ trên mọi hoán vị $\sigma$ của $\{1, \dots, n\}$, trong đó $\lambda(\sigma)$ là kiểu chu trình. Ta phân loại các hoán vị theo độ dài $k$ của chu trình chứa $n$. Có $(n-1)!/(n-k)!$ cách chọn chu trình này: ta liệt kê $k - 1$ phần tử đứng sau $n$ trong chu trình. Trên $n - k$ phần tử còn lại, ta lấy một hoán vị bất kỳ. Vậy
 

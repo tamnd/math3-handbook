@@ -20,7 +20,7 @@ Vậy $\sigma$ chuyển số mũ $\alpha_i$ từ vị trí $i$ đến vị trí 
 Một đa thức $f \in \mathbb{Z}[x_1, \dots, x_n]$ là đối xứng nếu $\sigma \cdot f = f$ với mọi $\sigma \in S_n$. Các đa thức đối xứng tạo thành tập $\Lambda_n$. Với $d \ge 0$, tập $\Lambda_n^d$ gồm các đa thức đối xứng thuần nhất bậc $d$, cùng với $0$.
 :::
 
-Vì mỗi $\sigma$ là một đồng cấu vành, tổng và tích của các đa thức đối xứng là đối xứng. Vậy $\Lambda_n$ là một vành con của $\mathbb{Z}[x_1, \dots, x_n]$, và nó chứa các số nguyên. Vì $\sigma$ giữ nguyên bậc, một đa thức là đối xứng khi và chỉ khi mỗi thành phần thuần nhất của nó là đối xứng. Vậy $\Lambda_n$ là tổng trực tiếp của các nhóm $\Lambda_n^d$, và $\Lambda_n^d \Lambda_n^e \subseteq \Lambda_n^{d+e}$.
+Vì mỗi $\sigma$ là một đồng cấu vành, tổng và tích của các đa thức đối xứng là đối xứng. Vậy $\Lambda_n$ là một vành con của $\mathbb{Z}[x_1, \dots, x_n]$, và nó chứa các số nguyên. Vì $\sigma$ giữ nguyên bậc, một đa thức là đối xứng khi và chỉ khi mỗi phần thuần nhất của nó là đối xứng. Vậy $\Lambda_n$ là tổng trực tiếp của các nhóm $\Lambda_n^d$, và $\Lambda_n^d \Lambda_n^e \subseteq \Lambda_n^{d+e}$.
 
 Các đa thức $x_1 + x_2 + x_3$ và $x_1 x_2 x_3$ thuộc $\Lambda_3$. Đa thức $x_1^2 x_2$ không thuộc $\Lambda_3$: chuyển vị $(2\,3)$ biến nó thành $x_1^2 x_3$. Tích các hiệu $v = (x_1 - x_2)(x_1 - x_3)(x_2 - x_3)$ cũng không đối xứng. Một chuyển vị đổi dấu của $v$, còn hoán vị vòng quanh $(1\,2\,3)$ giữ nguyên $v$. Nhưng $v^2$ là đối xứng. Lý thuyết Galois trong A5 gặp cùng các đa thức này, và chương này không cần gì từ lý thuyết đó.
 
@@ -56,7 +56,7 @@ $$ f = \sum_{\ell(\lambda) \le n} c_\lambda \, m_\lambda(x_1, \dots, x_n) , $$
 và tổng này hữu hạn, vì $f$ có hữu hạn đơn thức. Các hệ số trong một tổng như vậy là duy nhất: hệ số của $m_\lambda$ là hệ số của $x^\lambda$ trong tổng, vì các $\lambda$ khác nhau cho các quỹ đạo không giao nhau. Vậy các $m_\lambda$ tạo thành một cơ sở. Nếu $f$ thuần nhất bậc $d$, thì chỉ các phân hoạch của $d$ xuất hiện, và điều này cho cơ sở của $\Lambda_n^d$.
 :::
 
-Theo ngôn ngữ của Chương 1, hạng của $\Lambda_n^d$ là số phân hoạch của $d$ có biểu đồ với nhiều nhất $n$ hàng. Với $d \le n$, đây là số $p(d)$ của mọi phân hoạch của $d$.
+Theo ngôn ngữ của Chương 1, hạng của $\Lambda_n^d$ là số phân hoạch của $d$ có biểu đồ với nhiều nhất $n$ hàng. Với $d \le n$, đây là số $p(d)$ tất cả các phân hoạch của $d$.
 
 ::: check chk:symf-polynomials
 1. Những đa thức nào sau đây thuộc $\Lambda_3$: $x_1 x_2 + x_2 x_3 + x_3 x_1$, $x_1^2 x_2 + x_2^2 x_3 + x_3^2 x_1$, $(x_1 + x_2)(x_2 + x_3)(x_3 + x_1)$?

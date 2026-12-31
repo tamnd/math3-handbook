@@ -24,7 +24,7 @@ Bây giờ ta xét các chỉ số $k \ge 2$ chia hết $p_k$. Trong bảng, đ�
 
 Một nửa của điều này đúng. Nếu $q$ là một số nguyên tố, thì $q$ chia hết $p_q$. Một chương trình tìm các ngoại lệ đầu tiên của nửa kia. Chương trình tính $p_k$ theo môđun $k$ với mỗi $k$ sao cho $2 \le k < 271441 = 521^2$, và chỉ các số nguyên tố cho số dư $0$. Nhưng $271441$ chia hết $p_{271441}$, và $271441$ không là số nguyên tố. @sec:symf-power-sums chứng minh nửa đúng và kiểm tra ngoại lệ này.
 
-Hai sự kiện đứng sau nửa đúng. Sự kiện thứ nhất: $p_k$ là một đa thức theo $a, b, c$ với hệ số nguyên, và đa thức này không đổi khi ta đổi chỗ $a$, $b$ và $c$. Mỗi đa thức như vậy là một đa thức với hệ số nguyên theo $a + b + c$, $ab + ac + bc$ và $abc$. Sai khác một dấu, ba số này là các hệ số của đa thức bậc ba, nên giá trị của đa thức là một số nguyên. Đây là định lý cơ bản của @sec:symf-elementary. Sự kiện thứ hai: trong khai triển của $(a + b + c)^q$ với một số nguyên tố $q$, mọi số hạng trừ $a^q + b^q + c^q$ có hệ số chia hết cho $q$. Vậy
+Hai sự kiện đứng sau nửa đúng. Sự kiện thứ nhất: $p_k$ là một đa thức theo $a, b, c$ với hệ số nguyên, và đa thức này không đổi khi ta đổi chỗ $a$, $b$ và $c$. Mỗi đa thức như vậy là một đa thức với hệ số nguyên theo $a + b + c$, $ab + ac + bc$ và $abc$. Sai khác một dấu, ba số này là các hệ số của đa thức bậc ba, nên giá trị của $p_k$ là một số nguyên. Đây là định lý cơ bản của @sec:symf-elementary. Sự kiện thứ hai: trong khai triển của $(a + b + c)^q$ với một số nguyên tố $q$, mọi số hạng trừ $a^q + b^q + c^q$ có hệ số chia hết cho $q$. Vậy
 
 $$ (a + b + c)^q - p_q = q \cdot g(a, b, c) $$
 

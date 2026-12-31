@@ -127,7 +127,7 @@ và ma trận này đối xứng.
 ::: solution exr:symf-ex-m
 Cho $\lambda \vdash n$. Theo @prop:symf-exponential, $\operatorname{ex}(m_\lambda)$ bằng $t^n/n!$ nhân với hệ số của $x_1 x_2 \cdots x_n$ trong $m_\lambda$. Đơn thức đó có trong $m_\lambda$ khi và chỉ khi $\lambda = (1^n)$, và khi đó nó xuất hiện một lần. Vậy $\operatorname{ex}(m_{(1^n)}) = t^n/n!$, và $\operatorname{ex}(m_\lambda) = 0$ với mọi $\lambda$ khác.
 
-Theo @prop:symf-zero-one, $e_\lambda = \sum_\mu M_{\lambda\mu} m_\mu$, nên $\operatorname{ex}(e_\lambda) = M_{\lambda,(1^n)} \, t^n/n!$. Một ma trận $0$-$1$ có các tổng theo cột bằng $1$ có một số $1$ trong mỗi cột của $n$ cột. Hàng $i$ có $\lambda_i$ số $1$ như vậy. Vậy ma trận là một cách đặt $n$ cột vào các hàng có cỡ $\lambda_1, \lambda_2, \dots$, và $M_{\lambda,(1^n)} = n!/\prod_i \lambda_i!$. Điều này cho $\operatorname{ex}(e_\lambda) = t^n / \prod_i \lambda_i! = \prod_i t^{\lambda_i}/\lambda_i!$, đúng như tính chất đồng cấu cho biết.
+Theo @prop:symf-zero-one, $e_\lambda = \sum_\mu M_{\lambda\mu} m_\mu$, nên $\operatorname{ex}(e_\lambda) = M_{\lambda,(1^n)} \, t^n/n!$. Một ma trận $0$-$1$ có các tổng theo cột bằng $1$ có một số $1$ ở mỗi cột trong $n$ cột của nó. Hàng $i$ có $\lambda_i$ số $1$ như vậy. Vậy ma trận là một cách đặt $n$ cột vào các hàng có cỡ $\lambda_1, \lambda_2, \dots$, và $M_{\lambda,(1^n)} = n!/\prod_i \lambda_i!$. Điều này cho $\operatorname{ex}(e_\lambda) = t^n / \prod_i \lambda_i! = \prod_i t^{\lambda_i}/\lambda_i!$, đúng như tính chất đồng cấu cho biết.
 :::
 
 ::: solution exr:symf-fermat-roots
@@ -189,9 +189,9 @@ Với $n = 1, \dots, 6$, chỉ số là $1, 2, 6, 96, 2880, 9953280$.
 ::: solution exr:symf-graphs
 Hàm $e_2 = \sum_{i < j} x_i x_j$ là một tổng của các đơn thức $y_{ij} = x_i x_j$ có hệ số 1. Theo phần 2 của @prop:symf-plethysm, $h_n[e_2] = h_n(y_{12}, y_{13}, y_{23}, \dots)$. Đây là tổng của mọi đơn thức bậc $n$ theo các $y_{ij}$, mỗi đơn thức một lần. Một đơn thức như vậy là một danh sách $n$ cặp $\{i, j\}$ với $i \ne j$, có lặp và không kể thứ tự. Đó là một đồ thị $G$ có $n$ cạnh và không có khuyên, trong đó hai đỉnh có thể được nối bởi nhiều cạnh. Đơn thức này là $\prod_i x_i^{d_G(i)}$, trong đó $d_G(i)$ là bậc của đỉnh $i$.
 
-Hệ số của $m_\lambda$ là hệ số của $x_1^{\lambda_1} \cdots x_\ell^{\lambda_\ell}$, với $\ell = \ell(\lambda)$. Vậy nó là số các đồ thị như vậy sao cho $d_G(i) = \lambda_i$ với $i \le \ell$ và không có cạnh nào tại các đỉnh khác. Đó là các đồ thị trên các đỉnh $1, \dots, \ell$ của bài tập. Các đỉnh có tên, nên hai đồ thị chỉ khác nhau bởi một phép đổi tên được đếm hai lần.
+Hệ số của $m_\lambda$ là hệ số của $x_1^{\lambda_1} \cdots x_\ell^{\lambda_\ell}$, với $\ell = \ell(\lambda)$. Vậy nó là số các đồ thị như vậy sao cho $d_G(i) = \lambda_i$ với $i \le \ell$ và không có cạnh nào tại các đỉnh khác. Đó là các đồ thị trên các đỉnh $1, \dots, \ell$ của bài tập. Các đỉnh có tên, nên hai đồ thị chỉ khác nhau bởi một phép đổi tên được đếm là hai đồ thị khác nhau.
 
-Với $n = 2$, tổng các bậc là $4$. Không có đồ thị nào không có khuyên với hai cạnh có một đỉnh bậc $4$ hoặc bậc $3$. Các bậc $(2, 2)$ cần hai cạnh giữa 1 và 2. Các bậc $(2, 1, 1)$ cần các cạnh $\{1, 2\}$ và $\{1, 3\}$. Các bậc $(1, 1, 1, 1)$ cần hai cạnh rời nhau, và có 3 cách. Vậy $h_2[e_2] = m_{22} + m_{211} + 3 m_{1111}$.
+Với $n = 2$, tổng các bậc là $4$. Một đồ thị không có khuyên và có hai cạnh thì không có đỉnh nào bậc $4$ hoặc bậc $3$. Các bậc $(2, 2)$ cần hai cạnh giữa 1 và 2. Các bậc $(2, 1, 1)$ cần các cạnh $\{1, 2\}$ và $\{1, 3\}$. Các bậc $(1, 1, 1, 1)$ cần hai cạnh rời nhau, và có 3 cách. Vậy $h_2[e_2] = m_{22} + m_{211} + 3 m_{1111}$.
 :::
 
 ::: solution exr:symf-integer-values
@@ -205,7 +205,7 @@ Trong một biến, một đa thức thuần nhất là $c x^d$. Giá trị củ
 ::: solution exr:symf-quintic
 Đặt $D = \prod_{i < j} (x_i - x_j)^2$. Đa thức này không đổi dưới một hoán vị của các nghiệm, nên $D \in \Lambda_5$, và nó thuần nhất bậc 20. Theo @thm:symf-fundamental, nó là một đa thức theo $e_1, \dots, e_5$ với hệ số nguyên, và mỗi đơn thức $e_1^{a_1} \cdots e_5^{a_5}$ của nó có $\sum_k k a_k = 20$. Theo @eq:symf-vieta, các nghiệm của $x^5 + ax + b$ có $e_1 = e_2 = e_3 = 0$, $e_4 = a$ và $e_5 = -b$. Các đơn thức duy nhất còn lại là $e_4^5$ và $e_5^4$, vì $4 a_4 + 5 a_5 = 20$ chỉ có các nghiệm $(5, 0)$ và $(0, 4)$ trong $\mathbb{N}$. Vậy $D = \alpha a^5 + \beta b^4$ với các số nguyên $\alpha$ và $\beta$ không phụ thuộc vào $a$ và $b$.
 
-Gọi $f$ là đa thức này. Khi đó $f'(x_i) = \prod_{j \ne i} (x_i - x_j)$. Tích trên $i$ chứa mỗi cặp $i < j$ hai lần, một lần dưới dạng $x_i - x_j$ và một lần dưới dạng $x_j - x_i$. Vậy $\prod_i f'(x_i) = (-1)^{10} D = D$.
+Gọi $f$ là đa thức $x^5 + ax + b$. Khi đó $f'(x_i) = \prod_{j \ne i} (x_i - x_j)$. Tích trên $i$ chứa mỗi cặp $i < j$ hai lần, một lần dưới dạng $x_i - x_j$ và một lần dưới dạng $x_j - x_i$. Vậy $\prod_i f'(x_i) = (-1)^{10} D = D$.
 
 Với $a = 0$, ta được $f' = 5 x^4$ và $D = 5^5 (x_1 \cdots x_5)^4 = 3125 \, e_5^4 = 3125 \, b^4$. Vậy $\beta = 3125$.
 
