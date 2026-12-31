@@ -1,0 +1,9 @@
+# The labels of figs/F12/f12-cnin-liu-hui.py in Vietnamese.
+'$O$': '$O$'
+'$A$': '$A$'
+'$B$': '$B$'
+'$C$': '$C$'
+'$E$': '$E$'
+'$F$': '$F$'
+alt:
+  f12-cnin-liu-hui: "Một đường tròn đơn vị với tâm O và một lục giác đều nội tiếp. Trên cạnh trên AB của lục giác có một hình chữ nhật mỏng ABEF, có cạnh trên EF tiếp xúc với đường tròn tại C, trung điểm của cung AB. Tam giác ABC được tô đậm hơn bên trong hình chữ nhật, và cung từ A tới B chạy bên trong hình chữ nhật."

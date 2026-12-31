@@ -10823,3 +10823,28 @@
     vi: lý thuyết đồng luân tổng hợp
   home: F11/12-type-theory-and-lean/06-hlea-classical
   prerequisites: [homotopy-type-theory, higher-inductive-type, homotopy-group-of-type]
+# F12 Chapter 5: China and India
+- id: fangcheng-method
+  term:
+    en: fangcheng rule
+    vi: quy tắc fangcheng
+  home: F12/05-china-and-india/03-cnin-fangcheng
+  prerequisites: [gaussian-elimination]
+- id: kuttaka
+  term:
+    en: kuttaka
+    vi: kuttaka
+  home: F12/05-china-and-india/06-cnin-kuttaka
+  prerequisites: [extended-euclidean-algorithm]
+- id: bhavana-composition
+  term:
+    en: bhavana
+    vi: bhavana (phép hợp)
+  home: F12/05-china-and-india/08-cnin-bhavana
+  prerequisites: []
+- id: madhava-correction
+  term:
+    en: Madhava's end correction
+    vi: số hạng hiệu chỉnh cuối của Madhava
+  home: F12/05-china-and-india/09-cnin-kerala
+  prerequisites: [alternating-series]

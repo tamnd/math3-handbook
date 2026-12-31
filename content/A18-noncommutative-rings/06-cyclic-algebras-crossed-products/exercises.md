@@ -89,7 +89,7 @@ example (x y : Quaternion ℝ) (h : x * y = 0) : x = 0 ∨ y = 0 := by
 ## Talk about it
 
 - In @thm:divr-crossed-product we never needed to know that $F$ is the fixed field of a Galois group in the sense of A5. Which step of the proof would break if $G$ were only a set of automorphisms, not a group?
-- @thm:divr-norm-criterion turns a question about a noncommutative ring into a question about one field. Why is it easier to show that $2$ is not a norm than to show that every element of $A$ has an inverse?
+- @thm:divr-norm-criterion turns a question about a noncommutative ring into a question about one field. Why is it easier to show that $2$ is not a norm than to show that every nonzero element of $A$ has an inverse?
 - The algebra $\mathbb{C}((t; \sigma))$ has degree $2$ over $\mathbb{R}((t^2))$, like $\mathbb{H}$ over $\mathbb{R}$, but it does not contain $\mathbb{H}$ (@exr:divr-no-quaternions). What does this tell you about the center?
 - *Teach it.* Explain to a friend why $(c u)^n = N(c) \, b$ in a cyclic algebra, and why this shows that a cyclic algebra with $b$ a norm has zero divisors.
 - Project: extend `examples/A18/cyclic` to the field $\mathbb{Q}(\zeta_9 + \zeta_9^{-1})$ of degree $3$, find its automorphism, and test which of the numbers $2, 3, 5, 7$ are norms by the method of @prop:divr-degree-three.
