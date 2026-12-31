@@ -58,6 +58,6 @@ The kernel of @sec:hinn-kernel fits this picture. It is a series in $\mathbb{Z}[
 
 ::: check chk:hinn-coproduct
 1. Write $m_{211}(x, y)$ with @eq:hinn-m-coproduct. How many terms are there?
-2. Use $p_n(x, y) = p_n(x) + p_n(y)$ and @eq:hinn-coproduct to show that $\langle p_n, g k \rangle = 0$ if $g$ and $k$ are homogeneous of positive degree.
+2. Use $p_n(x, y) = p_n(x) + p_n(y)$ and @eq:hinn-coproduct to show that $\langle p_n, g w \rangle = 0$ if $g$ and $w$ are homogeneous of positive degree.
 3. Compute $\langle h_{21}, m_1 m_2 \rangle$ in two ways: from the coefficient of $x^{(2,1)}$ in $m_1 m_2$, and from $h_{21}(x, y)$.
 :::
