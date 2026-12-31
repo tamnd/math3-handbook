@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A20-kac-moody-algebras/06-integrable-highest-weight/exercises.md
-source_hash: "7dce4e11"
+source_hash: "e39ba7f4"
 translator: agent
 reviewed_by: ""
 ---

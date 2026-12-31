@@ -1,7 +1,7 @@
 ---
 title: "Ba môđun của sl2 afin"
 source: content/A20-kac-moody-algebras/06-integrable-highest-weight/09-ihwm-examples.md
-source_hash: "57eac2fc"
+source_hash: "eee6c2da"
 translator: agent
 reviewed_by: ""
 ---
