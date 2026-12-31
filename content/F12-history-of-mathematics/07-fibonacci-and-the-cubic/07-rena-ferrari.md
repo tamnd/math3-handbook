@@ -27,8 +27,8 @@ Let $R_y(x) = (2y + 6)x^2 + 60x + y^2 + 12y$.
 
 1. $R_y$ is the square of a polynomial in $x$ with complex coefficients if and only if $y^3 + 15y^2 + 36y = 450$.
 2. This cubic has exactly one real root $y_0$, and $4 < y_0 < 5$.
-3. With $\alpha = \sqrt{2y_0 + 6}$ and $\beta = 30/\alpha$, both real,
-$$ x^4 + 6x^2 + 36 - 60x = (x^2 - \alpha x + 6 + y_0 - \beta)(x^2 + \alpha x + 6 + y_0 + \beta) . $$
+3. With $\lambda = \sqrt{2y_0 + 6}$ and $\mu = 30/\lambda$, both real,
+$$ x^4 + 6x^2 + 36 - 60x = (x^2 - \lambda x + 6 + y_0 - \mu)(x^2 + \lambda x + 6 + y_0 + \mu) . $$
 :::
 
 ::: proof
@@ -36,7 +36,7 @@ For part 1, a square of a polynomial of degree at most 1 has the form $(ax + b)^
 
 For part 2, let $g(y) = y^3 + 15y^2 + 36y - 450$. Then $g(4) = -2$ and $g(5) = 230$, so a root lies between 4 and 5 (@thm:intermediate-value). The derivative $g^{\prime}(y) = 3y^2 + 30y + 36$ vanishes at $y = -5 \pm \sqrt{13}$. So $g$ increases up to $-5 - \sqrt{13}$, decreases to $-5 + \sqrt{13}$, and increases after it. At its local maximum $g(-5 - \sqrt{13}) = 26\sqrt{13} - 380 < 0$. So $g < 0$ for all $y \le -5 + \sqrt{13}$, and $g$ has one zero after that point.
 
-For part 3, $y_0 > 0$ gives $2y_0 + 6 > 0$, so $\alpha$ and $\beta$ are real, and part 1 gives $R_{y_0} = (\alpha x + \beta)^2$. By @eq:rena-ferrari-square the quartic $x^4 + 6x^2 + 36 - 60x$ equals $(x^2 + 6 + y_0)^2 - (\alpha x + \beta)^2$. The difference of two squares factors as stated.
+For part 3, $y_0 > 0$ gives $2y_0 + 6 > 0$, so $\lambda$ and $\mu$ are real, and part 1 gives $R_{y_0} = (\lambda x + \mu)^2$. By @eq:rena-ferrari-square the quartic $x^4 + 6x^2 + 36 - 60x$ equals $(x^2 + 6 + y_0)^2 - (\lambda x + \mu)^2$. The difference of two squares factors as stated.
 :::
 
 The cubic is the one that Cardano prints. He writes "2 cu. p: 30 quadratis p: 72 positionibus aequantur 900, quare 1 cubus p: 15 quadratis p: 36 positionibus aequantur 450" [@cardano1545, fol. 74r]. Two cubes and 30 squares and 72 things equal 900, so one cube and 15 squares and 36 things equal 450. This is the second display of the proof and its half.
@@ -45,7 +45,7 @@ The cubic is the one that Cardano prints. He writes "2 cu. p: 30 quadratis p: 72
 
 The cubic has a square term, so shift it. With $y = z - 5$ the terms in $z^2$ cancel, and $z^3 = 39z + 380$. This is chapter XII of @sec:rena-cardano, a cube equal to things and a number. Here $(q/2)^2 - (p/3)^3 = 190^2 - 13^3 = 33903 > 0$, so the rule needs only real roots, and
 $$ y_0 = \sqrt[3]{190 + \sqrt{33903}} + \sqrt[3]{190 - \sqrt{33903}} - 5 = 4.009791228535 . $$ {#eq:rena-resolvent-root}
-The two cube roots are $7.2056518964$ and $1.8041393321$. Then $\alpha = 3.7442732882$ and $\beta = 8.0122356705$. The first factor of part 3 has the discriminant $\alpha^2 - 4(6 + y_0 - \beta) = 6.0293602247 > 0$, and its roots are $x = 3.0998744240$ and $x = 0.6443988642$. The second factor has the discriminant $-58.0685251389$, so its roots are not real. Both real roots solve Colla's problem. For $x = 3.0998744240$ the parts $6/x$, $x$ and $x^3/6$ are $1.9355622775$, $3.0998744240$ and $4.9645632985$. For $x = 0.6443988642$ they are $9.3110033755$, $0.6443988642$ and $0.0445977602$. Each triple has the sum 10, and in each the first two parts have the product 6.
+The two cube roots are $7.2056518964$ and $1.8041393321$. Then $\lambda = 3.7442732882$ and $\mu = 8.0122356705$. The first factor of part 3 has the discriminant $\lambda^2 - 4(6 + y_0 - \mu) = 6.0293602247 > 0$, and its roots are $x = 3.0998744240$ and $x = 0.6443988642$. The second factor has the discriminant $-58.0685251389$, so its roots are not real. Both real roots solve Colla's problem. For $x = 3.0998744240$ the parts $6/x$, $x$ and $x^3/6$ are $1.9355622775$, $3.0998744240$ and $4.9645632985$. For $x = 0.6443988642$ they are $9.3110033755$, $0.6443988642$ and $0.0445977602$. Each triple has the sum 10, and in each the first two parts have the product 6.
 
 ## The value printed on fol. 74r
 

@@ -1877,6 +1877,8 @@ symbols:
         concept: h-space
       - scope: C23/01-single-population
         meaning: 'the death rate of one individual'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number 30/\lambda in Ferrari''s factors of the quartic'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -2055,6 +2057,8 @@ symbols:
         meaning: 'the product of the growth rate and the delay'
       - scope: C23/02-competing-species
         meaning: 'the effect of the next species in the May-Leonard system'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the real root of Fibonacci''s cubic x^3 + 2x^2 + 10x = 20'
 
   # S22 Chapter 11
 
@@ -5597,6 +5601,8 @@ symbols:
       - scope: D13/07-order-complexes
         meaning: 'a complex, a family of finite sets closed under subsets'
         concept: reduced-euler-characteristic
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the discriminant ((r_1 - r_2)(r_1 - r_3)(r_2 - r_3))^2 of a cubic'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -8572,7 +8578,7 @@ symbols:
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the affine bijection from \mathbb{R}^{n-1} onto the hyperplane parallel to H through a point p'
       - scope: F12/07-fibonacci-and-the-cubic
-        meaning: 'the angle with \cos\theta = (q/2)(3/p)^{3/2} in Viète''s rule'
+        meaning: 'the angle with \cos\theta = (q/2)(3/p)^{3/2} in the trigonometric rule'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -8742,6 +8748,8 @@ symbols:
         meaning: Lebesgue's map of the Cantor set C onto the square
       - scope: C23/01-single-population
         meaning: 'the birth rate of one individual; in the delay section a root of the characteristic equation'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number \sqrt{2y_0 + 6} in Ferrari''s factors of the quartic'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -9387,6 +9395,8 @@ symbols:
         meaning: 'the simple reflection for the index i, on h* and on h'
       - meaning: the ruin probability
         scope: P3/10-martingales
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'a root of the cubic t^3 + pt + q, for i = 1, 2, 3'
   - latex: '\hat{\boldsymbol{\beta}}_{(i)}'
     meaning: the least squares estimate from the data without observation i
     concept: cooks-distance
@@ -16749,6 +16759,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the conventional radiocarbon age of a sample, in years before 1950'
         concept: conventional-radiocarbon-age
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown of a real cubic t^3 + pt + q = 0, with p and q of any sign'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -25201,6 +25213,9 @@ symbols:
   - latex: 'y_0'
     meaning: 'the value of a Tutte-Grothendieck invariant at a matroid with one loop'
     volume: D13
+    local:
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the positive real root of Ferrari''s resolvent cubic'
   # D13 Posets, Lattices and Matroids, Chapter 12
   - latex: 'a_H'
     meaning: 'the normal vector of a chosen equation a_H \cdot x = b_H of a hyperplane H of an arrangement'

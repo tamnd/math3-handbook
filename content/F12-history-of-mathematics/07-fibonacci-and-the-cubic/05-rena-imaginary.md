@@ -31,8 +31,8 @@ Now $f^{\prime}(t) = 3t^2 + p$. Comparing the coefficients of $f$ gives $r_1 + r
 $$ \begin{aligned} \prod_{i=1}^{3}(3r_i^2 + p) &= 27(r_1r_2r_3)^2 + 9p \sum_{i<j} r_i^2r_j^2 + 3p^2 \sum_i r_i^2 + p^3 \\ &= 27q^2 + 9p^3 - 6p^3 + p^3 = 27q^2 + 4p^3 . \end{aligned} $$
 So $\Delta = -4p^3 - 27q^2$, and $-108D = -27q^2 - 4p^3$ is the same number.
 
-A real cubic has a real root, and its non-real roots come in conjugate pairs. If the three roots are real and distinct, $\Delta$ is the square of a nonzero real number, so $\Delta > 0$ and $D < 0$. If the roots are $r$ and $a \pm bi$ with $b \ne 0$, then
-$$ \Delta = \bigl((r - a)^2 + b^2\bigr)^2 (2bi)^2 = -4b^2\bigl((r - a)^2 + b^2\bigr)^2 < 0 , $$
+A real cubic has a real root, and its non-real roots come in conjugate pairs. If the three roots are real and distinct, $\Delta$ is the square of a nonzero real number, so $\Delta > 0$ and $D < 0$. If the roots are $r$ and $\sigma \pm \tau i$ with $\tau \ne 0$, then
+$$ \Delta = \bigl((r - \sigma)^2 + \tau^2\bigr)^2 (2\tau i)^2 = -4\tau^2\bigl((r - \sigma)^2 + \tau^2\bigr)^2 < 0 , $$
 so $D > 0$. If a root is repeated, $\Delta = 0$ and $D = 0$. These three cases cover all real cubics, so the sign of $D$ tells which case holds.
 :::
 
