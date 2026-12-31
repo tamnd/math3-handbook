@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.74pt" height="127.17pt" viewBox="0 0 319.74 127.17">
-<!-- figure d6-hinn-tables from figs/D6/d6-hinn-tables.py, function tables_figure; no label -->
-<metadata id="m3-figure">{"name": "d6-hinn-tables", "source": "figs/D6/d6-hinn-tables.py", "function": "tables_figure", "labels": [], "sha256": "5d926bcb75fb63fd930fcd9e575fd4d4e0219d50b4558606095ba4b555e8728c", "alt": "Two rows of small grids filled with the numbers 0, 1 and 2. The top row has four grids of two rows and three columns: every row sum is 2 and the column sums are 2, 1, 1, written at the right and below in grey. The bottom row has four grids of three rows and two columns, the transposes of the grids above them, with row sums 2, 1, 1 and column sums 2, 2. Cells that are not 0 are shaded, darker for 2."}</metadata>
+<!-- figure d6-hinn-tables from figs/D6/d6-hinn-tables.py, function tables_figure; fig:hinn-tables -->
+<metadata id="m3-figure">{"name": "d6-hinn-tables", "source": "figs/D6/d6-hinn-tables.py", "function": "tables_figure", "labels": ["fig:hinn-tables"], "sha256": "5d926bcb75fb63fd930fcd9e575fd4d4e0219d50b4558606095ba4b555e8728c", "alt": "Two rows of small grids filled with the numbers 0, 1 and 2. The top row has four grids of two rows and three columns: every row sum is 2 and the column sums are 2, 1, 1, written at the right and below in grey. The bottom row has four grids of three rows and two columns, the transposes of the grids above them, with row sums 2, 1, 1 and column sums 2, 2. Cells that are not 0 are shaded, darker for 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

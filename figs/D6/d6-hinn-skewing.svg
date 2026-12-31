@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.97pt" height="88.76pt" viewBox="0 0 299.97 88.76">
-<!-- figure d6-hinn-skewing from figs/D6/d6-hinn-skewing.py, function skewing; no label -->
-<metadata id="m3-figure">{"name": "d6-hinn-skewing", "source": "figs/D6/d6-hinn-skewing.py", "function": "skewing", "labels": [], "sha256": "0e6eb2d5ba5d1b5b345e873d2c30e5c36e02019fe104496c4eea3d100558da3b", "alt": "A box on the left holds m_21 in the variables y, x_1, x_2, and so on. Three arrows lead to three boxes on the right. The top box collects the terms without y and holds m_21 of x. The middle box collects the terms with y to the first power and holds y times m_2 of x, so h_1 perp m_21 = m_2. The bottom box collects the terms with y squared and holds y squared times m_1 of x, so h_2 perp m_21 = m_1."}</metadata>
+<!-- figure d6-hinn-skewing from figs/D6/d6-hinn-skewing.py, function skewing; fig:hinn-skewing -->
+<metadata id="m3-figure">{"name": "d6-hinn-skewing", "source": "figs/D6/d6-hinn-skewing.py", "function": "skewing", "labels": ["fig:hinn-skewing"], "sha256": "0e6eb2d5ba5d1b5b345e873d2c30e5c36e02019fe104496c4eea3d100558da3b", "alt": "A box on the left holds m_21 in the variables y, x_1, x_2, and so on. Three arrows lead to three boxes on the right. The top box collects the terms without y and holds m_21 of x. The middle box collects the terms with y to the first power and holds y times m_2 of x, so h_1 perp m_21 = m_2. The bottom box collects the terms with y squared and holds y squared times m_1 of x, so h_2 perp m_21 = m_1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -105,11 +105,11 @@ By @exr:hinn-hh-tables the Gram matrix of $h_2, h_{11}$ is $((1, 1), (1, 2))$. T
 :::
 
 ::: solution exr:hinn-lean-transpose
-The entry `Aᵀ j i` is `A i j`. So the claim is the exchange of two finite sums. This code is written but not compiled.
+The entry `Aᵀ j i` is `A i j`. So the claim is the exchange of two finite sums.
 
 ```lean
 import Mathlib.LinearAlgebra.Matrix.Defs
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+import Mathlib.Algebra.BigOperators.Fin
 
 open Finset Matrix
 

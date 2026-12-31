@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.81pt" height="103.15pt" viewBox="0 0 264.81 103.15">
-<!-- figure d6-hinn-bases from figs/D6/d6-hinn-bases.py, function bases; no label -->
-<metadata id="m3-figure">{"name": "d6-hinn-bases", "source": "figs/D6/d6-hinn-bases.py", "function": "bases", "labels": [], "sha256": "c4de24dd8fb2a57f9068d2803f12c7a30c1515cb69359f5ad3467ede070de9ab", "alt": "Six boxes in two columns. The left column holds h_lambda, p_lambda and e_lambda from top to bottom, the right column m_lambda, p_lambda divided by z_lambda, and f_lambda = omega(m_lambda). A dashed line marked dual joins the two boxes of each row. On each side a double arrow marked omega joins the top box with the bottom box, and the middle row carries the note omega(p_lambda) = epsilon_lambda p_lambda."}</metadata>
+<!-- figure d6-hinn-bases from figs/D6/d6-hinn-bases.py, function bases; fig:hinn-bases -->
+<metadata id="m3-figure">{"name": "d6-hinn-bases", "source": "figs/D6/d6-hinn-bases.py", "function": "bases", "labels": ["fig:hinn-bases"], "sha256": "c4de24dd8fb2a57f9068d2803f12c7a30c1515cb69359f5ad3467ede070de9ab", "alt": "Six boxes in two columns. The left column holds h_lambda, p_lambda and e_lambda from top to bottom, the right column m_lambda, p_lambda divided by z_lambda, and f_lambda = omega(m_lambda). A dashed line marked dual joins the two boxes of each row. On each side a double arrow marked omega joins the top box with the bottom box, and the middle row carries the note omega(p_lambda) = epsilon_lambda p_lambda."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

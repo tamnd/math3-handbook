@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.56pt" height="188.53pt" viewBox="0 0 188.56 188.53">
-<!-- figure d6-hinn-lattice from figs/D6/d6-hinn-lattice.py, function lattice; no label -->
-<metadata id="m3-figure">{"name": "d6-hinn-lattice", "source": "figs/D6/d6-hinn-lattice.py", "function": "lattice", "labels": [], "sha256": "933816dbb1429610dd7610c133be23961386e66fbb66866d0e27b5f1aa618315", "alt": "A square grid of dots, the lattice Lambda^2, with the vector h_2 pointing right and e_2 pointing up, both of length 1. A dashed circle of radius 1 passes through the four dots h_2, e_2, -h_2 and -e_2, the only vectors of norm 1. Further arrows show m_11 = e_2, m_2 = p_2 = h_2 - e_2 pointing down and right, and p_11 = h_2 + e_2 pointing up and right; the last two have norm 2."}</metadata>
+<!-- figure d6-hinn-lattice from figs/D6/d6-hinn-lattice.py, function lattice; fig:hinn-lattice -->
+<metadata id="m3-figure">{"name": "d6-hinn-lattice", "source": "figs/D6/d6-hinn-lattice.py", "function": "lattice", "labels": ["fig:hinn-lattice"], "sha256": "df576811075e6d49eb91a3f0bee41fe134503d156228ea4a49431dd2fcc02f74", "alt": "A square grid of dots, the lattice Lambda^2, with the vector h_2 pointing right and e_2 pointing up, both of length 1. A dashed circle of radius 1 passes through the four dots h_2, e_2, -h_2 and -e_2, the only vectors of norm 1. Further arrows show m_11 = e_2, m_2 = p_2 = h_2 - e_2 pointing down and right, and p_11 = h_2 + e_2 pointing up and right; the last two have norm 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -66,26 +66,26 @@
 <path fill="#96612c" d="M 96.43 48.59 C 96.43 47.27 95.36 46.21 94.05 46.21 C 92.73 46.21 91.66 47.27 91.66 48.59 C 91.66 49.91 92.73 50.98 94.05 50.98 C 95.36 50.98 96.43 49.91 96.43 48.59 Z M 96.43 48.59 "/>
 <path fill="#96612c" d="M 141.87 94.03 C 141.87 92.71 140.8 91.65 139.49 91.65 C 138.17 91.65 137.1 92.71 137.1 94.03 C 137.1 95.35 138.17 96.42 139.49 96.42 C 140.8 96.42 141.87 95.35 141.87 94.03 Z M 141.87 94.03 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="135.63" y="104.141"/>
+<use xlink:href="#glyph-0-0" x="143.354" y="96.208"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="140.075" y="106.02"/>
+<use xlink:href="#glyph-1-0" x="147.799" y="98.086"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="60.9" y="49.609"/>
+<use xlink:href="#glyph-0-1" x="79.407" y="42.834"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="63.923" y="51.488"/>
+<use xlink:href="#glyph-1-0" x="82.43" y="44.713"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="69.677" y="49.609"/>
+<use xlink:href="#glyph-0-2" x="88.184" y="42.834"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="77.95" y="49.609"/>
+<use xlink:href="#glyph-0-3" x="96.458" y="42.834"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="84.138" y="51.488"/>
-<use xlink:href="#glyph-1-1" x="86.91" y="51.488"/>
+<use xlink:href="#glyph-1-1" x="102.645" y="44.713"/>
+<use xlink:href="#glyph-1-1" x="105.418" y="44.713"/>
 </g>
 <g fill="#96612c">
 <use xlink:href="#glyph-0-3" x="142.732" y="147.08"/>

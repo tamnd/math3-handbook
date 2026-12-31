@@ -43,8 +43,8 @@ def lattice(c):
     c.circle((0, 0), U, color="muted", width=style.CONSTR, dash="dashed")
     for a, b in UNIT:
         c.point((a * U, b * U), color="accent", r=2.4)
-    c.arrow((0, 0), (U, 0), label="h_2", pos="below")
-    c.arrow((0, 0), (0, U), label="e_2 = m_{11}", pos="left")
+    c.arrow((0, 0), (U, 0), label="h_2", pos="right")
+    c.arrow((0, 0), (0, U), label="e_2 = m_{11}", pos="above")
     x, y = COORD["m_2"]
     c.arrow((0, 0), (x * U, y * U), color="accent", label="m_2 = p_2", pos="below right")
     x, y = COORD["p_{11}"]

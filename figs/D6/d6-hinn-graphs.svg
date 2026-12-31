@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.57pt" height="124.99pt" viewBox="0 0 376.57 124.99">
-<!-- figure d6-hinn-graphs from figs/D6/d6-hinn-graphs.py, function graphs; no label -->
-<metadata id="m3-figure">{"name": "d6-hinn-graphs", "source": "figs/D6/d6-hinn-graphs.py", "function": "graphs", "labels": [], "sha256": "dec5198d5cbbb411842bf7fe231fdad7fee09abbbc2f0283bb7b2fbc84c22181", "alt": "Twelve small pentagons in two rows of six. In each one the five corners carry the labels 1 to 5 in the same places, and five edges form one cycle through all five vertices. The twelve cycles are all different, and they are all the graphs on these five vertices in which each vertex has the degree 2."}</metadata>
+<!-- figure d6-hinn-graphs from figs/D6/d6-hinn-graphs.py, function graphs; fig:hinn-graphs -->
+<metadata id="m3-figure">{"name": "d6-hinn-graphs", "source": "figs/D6/d6-hinn-graphs.py", "function": "graphs", "labels": ["fig:hinn-graphs"], "sha256": "dec5198d5cbbb411842bf7fe231fdad7fee09abbbc2f0283bb7b2fbc84c22181", "alt": "Twelve small pentagons in two rows of six. In each one the five corners carry the labels 1 to 5 in the same places, and five edges form one cycle through all five vertices. The twelve cycles are all different, and they are all the graphs on these five vertices in which each vertex has the degree 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
