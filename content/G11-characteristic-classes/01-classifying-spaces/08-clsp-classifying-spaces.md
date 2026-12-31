@@ -43,7 +43,7 @@ The names come from a general theorem, which we state without proof and do not u
 For each topological group $G$ there is a fibre bundle $G \to EG \to BG$ with $EG$ contractible.
 :::
 
-Milnor proves this in [@milnor1956b], and Hatcher states it in this form [@hatcher2002, Section 4.3, p. 409]. For $G = \mathrm{O}(k)$ and $G = \mathrm{U}(k)$, @prop:clsp-frames gives such a bundle, with $EG = V_k(\mathbb{F}^\infty)$ and $BG = \operatorname{Gr}_k(\mathbb{F}^\infty)$.
+Hatcher states the theorem in this form and attributes it to Milnor [@hatcher2002, Section 4.3, p. 409]; the paper is [@milnor1956b]. We do not prove it here. For $G = \mathrm{O}(k)$ and $G = \mathrm{U}(k)$, @prop:clsp-frames gives such a bundle, with $EG = V_k(\mathbb{F}^\infty)$ and $BG = \operatorname{Gr}_k(\mathbb{F}^\infty)$.
 
 ::: check chk:clsp-classifying-spaces
 
