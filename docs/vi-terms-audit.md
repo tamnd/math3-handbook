@@ -8820,7 +8820,7 @@ Terms that the plan homes, by chapter:
 | 1 | point-line geometry; partial linear space; linear space of points and lines; incidence graph; near-pencil | hình học điểm-đường; không gian tuyến tính bộ phận; không gian tuyến tính của điểm và đường; đồ thị liên thuộc; gần chùm |
 | 1 | de Bruijn-Erdős theorem; free completion; confined configuration; subplane; Baer subplane | định lý de Bruijn-Erdős; bổ sung tự do; cấu hình khép; mặt phẳng con; mặt phẳng con Baer |
 | 1 | central collineation; elation; homology of a plane | phép cộng tuyến có tâm; phép elation; phép vị tự xạ ảnh của mặt phẳng |
-| 2 | (C, l)-transitive plane; Baer's theorem on (C, l)-transitivity; kernel of a translation group; coordinatization theorem | mặt phẳng (C, l)-bắc cầu; định lý Baer về tính (C, l)-bắc cầu; hạt nhân của nhóm tịnh tiến; định lý tọa độ hóa |
+| 2 | (C, l)-transitive plane; Baer's theorem on centre and axis; kernel of the translation group; coordinatization theorem | mặt phẳng (C, l)-bắc cầu; định lý Baer về tâm và trục; hạt nhân của nhóm phép tịnh tiến; định lý tọa độ hóa |
 | 2 | Pappian plane; Hessenberg's theorem; Fano's axiom | mặt phẳng Pappus; định lý Hessenberg; tiên đề Fano |
 | 3 | synthetic projective space; Veblen-Young axiom; subspace of a synthetic projective space; Veblen-Young theorem | không gian xạ ảnh tổng hợp; tiên đề Veblen-Young; không gian con của không gian xạ ảnh tổng hợp; định lý Veblen-Young |
 | 3 | spread of subspaces; central collineation of a space | khung trải gồm các không gian con; phép cộng tuyến có tâm của không gian |

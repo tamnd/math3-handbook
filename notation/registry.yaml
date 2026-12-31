@@ -569,6 +569,8 @@ symbols:
     concept: null-space
     volume: A1
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'the norm \prod_{\sigma \in G} \sigma(a) of an element a of K for a finite group G of automorphisms of K, as N(a)'
       - scope: A20/04-real-imaginary-roots
         meaning: 'the set of the positive roots alpha with w(alpha) negative, as N(w)'
       - scope: P7/07-empirical-processes
@@ -2345,6 +2347,8 @@ symbols:
         meaning: 'the number \varepsilon^2/2 - \varepsilon^3/3 in the bounds on k'
       - scope: D6/01-partitions-tableaux
         meaning: 'the map that removes a cell from a partition in all possible ways'
+      - scope: G25/02-desargues-coordinates
+        meaning: 'a division ring, often the opposite ring of the kernel K'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -3409,6 +3413,8 @@ symbols:
       - scope: F8/13-o-minimality
         meaning: 'the graph of the function f, as \Gamma(f)'
         concept: graph-of-function
+      - scope: G25/02-desargues-coordinates
+        meaning: 'the collineations that fix each point of the line l and each line through the point C, as \Gamma(C, l)'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -4453,6 +4459,9 @@ symbols:
     concept: stirling-first-kind
     volume: D1
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'a factor set, a function G \times G \to K^\times with the cocycle condition, as c(\sigma, \tau)'
+        concept: factor-set
       - scope: G14/13-chern-classes
         meaning: 'the total Chern class of a locally free sheaf \mathcal{E}, the sum of its Chern classes, as c(\mathcal{E})'
         concept: chern-class-chow
@@ -4639,6 +4648,8 @@ symbols:
         concept: tube-domain
       - scope: N24/12-numerical-methods
         meaning: 'the rule with N equal steps for a function with the period 2\pi, as T_N f'
+      - scope: G25/02-desargues-coordinates
+        meaning: 'the group of the translations with the centre C, as T_C'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -6176,6 +6187,8 @@ symbols:
     concept: order-of-element
     volume: A3
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'the order of a nonzero twisted Laurent series, the least i with a nonzero coefficient of t^i'
       - scope: A7/09-hilbert-samuel
         meaning: the order of g at the origin, the least degree of a term of its numerator
       - scope: G27/02-paracompact-spaces
@@ -8470,6 +8483,8 @@ symbols:
         meaning: 'the period of a season; also the time to collapse or to extinction'
       - scope: F12/04-archimedes-and-apollonius
         meaning: 'the area of the triangle inscribed in a segment of a parabola'
+      - scope: G25/02-desargues-coordinates
+        meaning: the group of the elations with a given axis, with the identity, written additively
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -9185,6 +9200,9 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'the ring of twisted Laurent series with t a = \sigma(a) t, as K((t; \sigma))'
+        concept: twisted-laurent-series
       - scope: F13/06-indp-unprovable
         meaning: 'the largest coefficient in the code \alpha of an ordinal, at any depth of the exponents, as K(\alpha)'
       - scope: P7/07-empirical-processes
@@ -12431,6 +12449,9 @@ symbols:
         concept: compact-operator
       - scope: C23/01-single-population
         meaning: 'the carrying capacity of a population'
+      - scope: G25/02-desargues-coordinates
+        meaning: the kernel of the translation group of a plane
+        concept: kernel-of-translations
       - scope: D6/03-hall-inner-product
         meaning: 'the Cauchy kernel, the product of the 1/(1 - x_i y_j)'
         concept: cauchy-kernel
@@ -15989,6 +16010,9 @@ symbols:
     concept: field-trace
     volume: D5
     local:
+      - scope: A18/06-cyclic-algebras-crossed-products
+        meaning: 'the trace \sum_{\sigma \in G} \sigma(a) of an element a of K for a finite group G of automorphisms of K, as \operatorname{Tr}(a)'
+        concept: field-trace
       - scope: G14/05-serre-duality
         meaning: 'the trace of a rational form \omega under a finite morphism of curves'
         concept: trace-of-differentials
@@ -24260,6 +24284,19 @@ symbols:
     meaning: 'the left singular ideal of a ring R, the set of a with essential left annihilator, as \operatorname{Sing}(R)'
     concept: singular-ideal
     volume: A18
+  # A18 Noncommutative Rings, Chapter 6
+  - latex: '(./., ., .)'
+    meaning: 'the cyclic algebra (K/F, \sigma, b), with the basis 1, u, ..., u^{n-1} over K, u a = \sigma(a) u and u^n = b'
+    concept: cyclic-algebra
+    volume: A18
+  - latex: 'K^G'
+    meaning: 'the fixed field of a group G of automorphisms of a field K'
+    concept: fixed-field
+    volume: A18
+  - latex: '\operatorname{Nrd}(.)'
+    meaning: 'the reduced norm of an element x of a cyclic algebra of degree 3, the determinant of y \mapsto yx over K, as \operatorname{Nrd}(x)'
+    concept: cyclic-algebra
+    volume: A18
   # A14 Lattices and Universal Algebra, Chapter 1
   - latex: '\bigvee .'
     meaning: 'the join, the least upper bound, of a subset S of a complete lattice, as \bigvee S'
@@ -25591,6 +25628,10 @@ symbols:
     meaning: 'the companion matrix of the controller form of a single-input pair, with ones above the diagonal'
     concept: controller-canonical-form
     volume: C24
+  # G25 Incidence Geometry and Buildings, Chapter 2
+  - latex: 'm^*'
+    meaning: the points of a line m that are not on a given second line
+    volume: G25
   # D6 Algebraic Combinatorics, Chapter 2
   - latex: '\Lambda^{.}'
     meaning: 'the part of degree n of the ring of symmetric functions, as \Lambda^n'

@@ -10791,3 +10791,35 @@
     vi: nguyên lý minimax Wielandt
   home: A17/02-weyl-inequalities/06-wmin-wielandt
   prerequisites: [ky-fan-maximum-principle, rayleigh-quotient]
+- id: cyclic-algebra
+  term:
+    en: cyclic algebra
+    vi: đại số cyclic
+  forms:
+    en: [cyclic algebras]
+    vi: [các đại số cyclic]
+  home: A18/06-cyclic-algebras-crossed-products/05-divr-cyclic
+  prerequisites: [crossed-product-algebra, central-simple-algebra, field-norm]
+- id: relative-brauer-group
+  term:
+    en: relative Brauer group
+    vi: nhóm Brauer tương đối
+  forms:
+    en: [relative Brauer groups]
+    vi: [các nhóm Brauer tương đối]
+  home: A18/06-cyclic-algebras-crossed-products/04-divr-factor-sets
+  prerequisites: [brauer-group, algebra-splitting-field, factor-set]
+- id: twisted-laurent-series
+  term:
+    en: twisted Laurent series
+    vi: chuỗi Laurent xoắn
+  home: A18/06-cyclic-algebras-crossed-products/07-divr-laurent
+  prerequisites: [laurent-series, division-ring, cyclic-algebra]
+- id: noncrossed-product
+  term:
+    en: noncrossed product
+    vi: đại số không phải tích chéo
+  forms:
+    en: [noncrossed products]
+  home: A18/06-cyclic-algebras-crossed-products/09-divr-next
+  prerequisites: [crossed-product-algebra, central-simple-algebra, division-ring]
