@@ -10676,3 +10676,42 @@
     vi: [các môđun trọng cao nhất unita, unita]
   home: A20/06-integrable-highest-weight/08-ihwm-unitary
   prerequisites: [contravariant-hermitian-form, positive-definite]
+# weyl-kac-character-formula generalizes weyl-character-formula (A9); the schema has no generalizes field, so weyl-character-formula is a prerequisite.
+- id: weyl-kac-character-formula
+  term:
+    en: Weyl-Kac character formula
+    vi: công thức đặc trưng Weyl-Kac
+  forms:
+    en: [Weyl-Kac formula, character formula of Weyl and Kac]
+    vi: [công thức Weyl-Kac]
+  home: A20/07-weyl-kac-formula/04-wkch-formula
+  prerequisites: [weyl-character-formula, integrable-module, kac-moody-weyl-vector, formal-character]
+# kac-moody-denominator-identity generalizes weyl-denominator (A9), whose forms already hold "denominator identity".
+- id: kac-moody-denominator-identity
+  term:
+    en: denominator identity of a Kac-Moody algebra
+    vi: đồng nhất thức mẫu thức của đại số Kac-Moody
+  forms:
+    en: [denominator identities of Kac-Moody algebras, Macdonald-Kac identity]
+    vi: [các đồng nhất thức mẫu thức của đại số Kac-Moody]
+  home: A20/07-weyl-kac-formula/05-wkch-denominator
+  prerequisites: [weyl-denominator, weyl-kac-character-formula]
+# gabber-kac-theorem generalizes serre-theorem-lie (A9).
+- id: gabber-kac-theorem
+  term:
+    en: Gabber-Kac theorem
+    vi: định lý Gabber-Kac
+  forms:
+    en: [theorem of Gabber and Kac]
+    vi: [định lý của Gabber và Kac]
+  home: A20/07-weyl-kac-formula/06-wkch-serre
+  prerequisites: [serre-theorem-lie, serre-relations, kac-moody-algebra, integrable-module]
+- id: principal-specialization-character
+  term:
+    en: principal specialization
+    vi: sự chuyên biệt hóa chính
+  forms:
+    en: [principal specializations, principally specialized character]
+    vi: [các sự chuyên biệt hóa chính, đặc trưng chuyên biệt hóa chính]
+  home: A20/07-weyl-kac-formula/08-wkch-principal
+  prerequisites: [weyl-kac-character-formula, formal-character]
