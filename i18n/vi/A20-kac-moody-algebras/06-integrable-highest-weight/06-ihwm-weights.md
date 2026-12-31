@@ -27,7 +27,7 @@ Cho $S$ là tập các $j$ với $b_j > 0$, và giả sử rằng $\langle \lamb
 
 *Trường hợp $S \ne \{0, \dots, \ell\}$.* Cho $C$ là một thành phần liên thông của sơ đồ của $A_S$, và cho $b_C$ là vectơ gồm các $b_i$ với $i \in C$. Với $j \in C$ và $i \in S \setminus C$ ta có $a_{ji} = 0$, và $b_i = 0$ ngoài $S$. Vậy $(A_C b_C)_j = \sum_i a_{ji} b_i \le 0$ với $j \in C$, nghĩa là $A_C(-b_C) \ge 0$. Theo @prop:gcmx-affine-submatrix, $A_C$ có kiểu hữu hạn, nên @def:gcmx-types cho $-b_C > 0$ hoặc $b_C = 0$. Cả hai đều sai, vì mọi thành phần của $b_C$ đều dương.
 
-*Trường hợp $S = \{0, \dots, \ell\}$.* Lúc này $A(-b) \ge 0$, và @def:gcmx-types cho kiểu afin cho $Ab = 0$. Vậy $\langle \lambda, \alpha_j^\vee \rangle = \langle \lambda + \beta, \alpha_j^\vee \rangle \le 0$ với mọi $j$. Do đó $\lambda$ bằng $0$ trên mọi $\alpha_j^\vee$, và mức của nó là $0$. Điều này sai.
+*Trường hợp $S = \{0, \dots, \ell\}$.* Lúc này $A(-b) \ge 0$, và @def:gcmx-types, áp dụng cho kiểu afin, cho $Ab = 0$. Vậy $\langle \lambda, \alpha_j^\vee \rangle = \langle \lambda + \beta, \alpha_j^\vee \rangle \le 0$ với mọi $j$. Do đó $\lambda$ bằng $0$ trên mọi $\alpha_j^\vee$, và mức của nó là $0$. Điều này sai.
 :::
 
 ## Mọi trọng
