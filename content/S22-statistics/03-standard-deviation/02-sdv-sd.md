@@ -65,7 +65,7 @@ In the sum $\sum_{i=1}^{n} (x_i - \bar{x})^2$, the $f_j$ values equal to $v_j$ e
 :::
 
 ::: example ex:sdv-grouped (The SD from the grouped waits)
-In @ex:dst-geyser-table the waits come in classes of 10 minutes with the frequencies 16, 60, 32, 81, 90, 19 and 1. Put each wait at the middle of its class: 45, 55, ..., 105. Then $\frac{1}{299} \sum f_j v_j^2 = \frac{1637475}{299} \approx 5476.51$, and the mean is about 72.69. So $\sigma^2 \approx 5476.51 - 72.69^2 \approx 192.33$, and $\sigma \approx 13.87$ minutes. This agrees with the true SD to two decimals. For other tables the estimate can be less close, because the values do not lie at the middles.
+In @ex:dst-geyser-table the waits come in classes of 10 minutes with the frequencies 16, 60, 32, 81, 90, 19 and 1. Put each wait at the middle of its class: 45, 55, ..., 105. Then $\frac{1}{299} \sum f_j v_j^2 = \frac{1637475}{299} \approx 5476.505$, and the mean is $\frac{21735}{299} \approx 72.6923$. So $\sigma^2 \approx 5476.505 - 72.6923^2 \approx 192.33$, and $\sigma \approx 13.87$ minutes. This agrees with the true SD to two decimals. For other tables the estimate can be less close, because the values do not lie at the middles.
 :::
 
 ::: pitfall pit:sdv-rounding (Rounding in the shortcut)

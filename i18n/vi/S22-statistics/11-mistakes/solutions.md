@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S22-statistics/11-mistakes/solutions.md
-source_hash: "a5ecbd46"
+source_hash: "d7143371"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Ta cần $\frac{60 - c}{50 - c} = 3$, nên $60 - c = 150 - 3c$ và $c = 45$. V�
 
 (b) Nam: $\frac{825 + 560}{2691} \approx 51.5\%$. Nữ: $\frac{108 + 25}{1835} \approx 7.2\%$.
 
-(c) Tỉ lệ chung của nam là một trung bình có trọng số với khoảng một nửa trọng số đặt vào A và B, là những khoa nhận hơn 60% số người nộp đơn. Tỉ lệ chung của nữ đặt gần như toàn bộ trọng số vào các khoa nhận nhiều nhất 35%.
+(c) Tỉ lệ chung của nam là một trung bình có trọng số với khoảng một nửa trọng số đặt vào A và B, là những khoa nhận hơn 60% số người nộp đơn. Tỉ lệ chung của nữ đặt gần như toàn bộ trọng số vào các khoa nhận khoảng 35% hoặc ít hơn.
 :::
 
 ::: solution exr:mis-make

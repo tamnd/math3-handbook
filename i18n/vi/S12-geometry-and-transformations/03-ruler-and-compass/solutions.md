@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S12-geometry-and-transformations/03-ruler-and-compass/solutions.md
-source_hash: "49b7096e"
+source_hash: "aa83a62f"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Gọi cạnh thứ ba là $x$ cm. Bất đẳng thức tam giác cho $9 < 4 + x$
 :::
 
 ::: solution exr:ruc-sas-asa
-1. $BC$ vào khoảng 5.9 cm.
+1. $BC$ vào khoảng 6.0 cm.
 2. Góc tại $R$ vào khoảng $70^\circ$. Chương 2 cho $180^\circ - 50^\circ - 60^\circ = 70^\circ$.
 :::
 

@@ -1,0 +1,7 @@
+# The labels of figs/A17/a17-usim-ellipse.py in Vietnamese.
+'$\operatorname{Re}$': '$\operatorname{Re}$'
+'$\operatorname{Im}$': '$\operatorname{Im}$'
+'$\lambda_1$': '$\lambda_1$'
+'$\lambda_2$': '$\lambda_2$'
+alt:
+  a17-usim-ellipse: "Một hình elip đặc được tô bóng, nằm nghiêng, với hai đoạn nét đứt là các trục của nó, có độ dài 3 và 2. Các tiêu điểm được đánh dấu là các trị riêng lamđa 1 = 1 + i ở phía trên bên trái và lamđa 2 = 2 trừ i ở phía dưới bên phải. Nhiều chấm xám phủ kín hình elip."

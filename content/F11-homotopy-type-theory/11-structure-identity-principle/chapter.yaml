@@ -1,0 +1,5 @@
+title: "Univalent mathematics: the structure identity principle"
+budget: 31
+concepts: [precategory, univalent-category, standard-notion-of-structure, structure-identity-principle, magma, rezk-completion]
+figures: [f11-sipr-tables, f11-sipr-precategory, f11-sipr-univalent, f11-sipr-principle, f11-sipr-order-four, f11-sipr-skeleton, f11-sipr-rezk]
+sources: [hottbook2013, hofmann1998, ahrens2015, coquanddanielsson2013, rezk2001, ahrensnorthshulmantsementzis2025, buchholtzvandoornrijke2018, rijke2025, unimath2026, agdaunimath2026]

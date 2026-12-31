@@ -1,0 +1,5 @@
+# The labels of figs/C24/c24-ctrb-energy.py in Vietnamese.
+alt:
+  c24-ctrb-energy: "Các trục với thang lôgarit: thời gian T theo chiều ngang, từ 0.1 tới 10, và năng lượng nhỏ nhất theo chiều dọc, từ 0.001 tới 1000000. Một đường thẳng có hệ số góc -3 ứng với bộ tích phân kép, từ khoảng 10000 tại T = 0.1 tới khoảng 0.01 tại T = 10. Một đường cong thứ hai ứng với vệ tinh bắt đầu gần 1000000 tại T = 0.5, đi xuống với hệ số góc gần -7, cắt đường thẳng gần T = 5, và bằng khoảng 0.001 tại T = 10. Ba chấm trên đường cong đánh dấu T = 1, 2 và 6."
+'$\text{energy}$': '$\text{năng lượng}$'
+'$\text{satellite}$': '$\text{vệ tinh}$'

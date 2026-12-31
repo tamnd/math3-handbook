@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-plax-heawood.py in Vietnamese.
+alt:
+  g25-plax-heawood: "Mười bốn chấm trên một đường tròn, xen kẽ chấm đen cho các điểm 0 đến 6 và chấm trắng cho các đường L_0 đến L_6. Các chấm kề nhau trên đường tròn được nối với nhau, và bảy dây cung nối mỗi đường L_i với điểm i + 3. Một đường khép kín gồm sáu cạnh đậm đi qua 0, L_0, 1, L_1, 2 và L_6."

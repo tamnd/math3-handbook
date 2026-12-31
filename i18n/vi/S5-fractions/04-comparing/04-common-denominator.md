@@ -1,7 +1,7 @@
 ---
 title: "Cắt lại các phần"
 source: content/S5-fractions/04-comparing/04-common-denominator.md
-source_hash: "7597c95a"
+source_hash: "64690e34"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Các cách nhanh không dùng được cho mọi cặp phân số. Hãy nhìn l�
 Dải giấy ở trên cho thấy $\frac{2}{3}$. Ở dải giấy bên dưới, mỗi phần ba được cắt thành 2 phần bằng nhau, nên nó cho thấy $\frac{4}{6}$. Phần tô màu có cùng độ dài.
 :::
 
-Ta không thêm vào hay bớt đi chút nào của dải giấy. Phần tô màu có cùng độ dài. Chỉ có tên của các phần là thay đổi. Vậy $\frac{2}{3}$ và $\frac{4}{6}$ là cùng một lượng: $\frac{2}{3} = \frac{4}{6}$. Khi ta cắt mỗi phần thành 2, số tất cả các phần tăng gấp đôi, và số phần tô màu cũng tăng gấp đôi. Trong Chương 3 bạn học thêm về các phân số chỉ cùng một lượng.
+Ta không thêm vào hay bớt đi chút nào của dải giấy. Phần tô màu có cùng độ dài. Chỉ có tên của các phần là thay đổi. Vậy $\frac{2}{3}$ và $\frac{4}{6}$ là cùng một lượng: $\frac{2}{3} = \frac{4}{6}$. Khi ta cắt mỗi phần thành 2, số tất cả các phần tăng gấp đôi, và số phần tô màu cũng tăng gấp đôi. Trong Chương 3 bạn đã học thêm về các phân số chỉ cùng một lượng.
 
 ## So sánh hai phần ba và ba phần tư
 

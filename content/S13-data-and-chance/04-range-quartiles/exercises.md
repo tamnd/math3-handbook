@@ -49,7 +49,7 @@ The shoe sizes of 20 pupils are: size 35: 3 pupils, size 36: 4, size 37: 6, size
 The data are 12, 15, 16, 18, 19, 21, 22, 25.
 
 1. Find the mean, the range and the interquartile range.
-2. The value 25 is a typing error for 61. Find the three numbers for the wrong data.
+2. The value 25 was typed as 61 by mistake. Find the three numbers for the wrong data.
 3. Which of the three changed? Explain with the propositions of this chapter.
 :::
 

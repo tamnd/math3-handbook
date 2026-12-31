@@ -1,7 +1,7 @@
 ---
 title: "Hiệu"
 source: content/S20-sequences-and-series/01-number-patterns/03-npt-differences.md
-source_hash: "ac92205b"
+source_hash: "f85e69be"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ $$ a_{n+1} - a_n = \left(a_1 + nd\right) - \left(a_1 + (n - 1)d\right) = d. $$
 
 Bây giờ giả sử mọi hiệu đều bằng $d$. Viết $a_n$ thành số hạng thứ nhất cộng với các bước đi tới $a_n$:
 $$ a_n = a_1 + (a_2 - a_1) + (a_3 - a_2) + \dots + (a_n - a_{n-1}). $$
-Đẳng thức này đúng, vì ở vế phải mỗi số hạng từ $a_2$ đến $a_{n-1}$ được cộng một lần và bị trừ một lần. Chỉ còn lại $a_n$. Có $n - 1$ dấu ngoặc, và mỗi ngoặc bằng $d$. Vậy $a_n = a_1 + (n - 1)d$.
+Đẳng thức này đúng, vì ở vế phải mỗi số hạng từ $a_1$ đến $a_{n-1}$ được cộng một lần và bị trừ một lần. Chỉ còn lại $a_n$. Có $n - 1$ dấu ngoặc, và mỗi ngoặc bằng $d$. Vậy $a_n = a_1 + (n - 1)d$.
 :::
 
 Công thức $a_1 + (n - 1)d$ bằng $dn + (a_1 - d)$, một công thức bậc nhất $pn + q$ với $p = d$. Theo chiều ngược lại, các hiệu của $pn + q$ đều bằng $p$. Vậy một dãy số có hiệu không đổi khi và chỉ khi công thức của nó là bậc nhất, và hệ số góc của các chấm chính là hiệu. Chương 2 nghiên cứu các dãy số này, các cấp số cộng (@thm:ari-linear).

@@ -1,0 +1,10 @@
+key: trentelmanstoorvogelhautus2001
+type: book
+authors: [Harry L. Trentelman, Anton A. Stoorvogel, Malo Hautus]
+title: Control Theory for Linear Systems
+publisher: Springer
+series: Communications and Control Engineering
+year: 2001
+doi: 10.1007/978-1-4471-0339-4
+open: false
+note: A text on linear systems in the language of subspaces. Chapter 3, Systems with inputs and outputs, treats controllability and its tests.

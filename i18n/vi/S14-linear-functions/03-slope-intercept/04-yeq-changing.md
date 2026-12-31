@@ -1,7 +1,7 @@
 ---
 title: Thay đổi m và thay đổi b
 source: content/S14-linear-functions/03-slope-intercept/04-yeq-changing.md
-source_hash: "a49b8990"
+source_hash: "ad4df9ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Ba hãng taxi hoạt động trong một thị trấn. Hãng A tính 3 lúc bắ
 Mọi đường thẳng $y = mx + 2$ đều đi qua điểm $(0, 2)$, dù hệ số góc $m$ là bao nhiêu. @fig:yeq-same-b cho thấy bốn đường thẳng như vậy.
 
 ::: figure fig:yeq-same-b {fig=s14-yeq-same-b width=0.55}
-Các đường thẳng $y = 2x + 2$, $y = \tfrac{1}{2}x + 2$, $y = 2$ và $y = -x + 2$. Chúng đều đi qua $(0, 2)$. Hệ số góc lớn hơn làm đường thẳng quay về phía thẳng đứng.
+Các đường thẳng $y = 2x + 2$, $y = \tfrac{1}{2}x + 2$, $y = 2$ và $y = -x + 2$. Chúng đều đi qua $(0, 2)$. Khi hệ số góc dương, hệ số góc lớn hơn làm đường thẳng quay về phía thẳng đứng.
 :::
 
 Khi hệ số góc tăng, đường thẳng quay quanh điểm $(0, b)$. Ở bên phải trục thẳng đứng, nó nâng lên, và ở bên trái, nó hạ xuống. Hãng A và hãng C có cùng khoản phí lúc bắt đầu, nên các đường thẳng của chúng gặp nhau tại $(0, 3)$. Với mỗi cuốc xe dài hơn 0 km, hãng C đắt hơn, vì đường thẳng của nó dốc hơn: với một cuốc xe dài $x$ km, hiệu của hai tiền cước là $(3x + 3) - (2x + 3) = x$.

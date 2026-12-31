@@ -19,7 +19,7 @@ The first inequality drops the terms of the values that are not far, and these t
 With $k = 2$, at most $\frac14$ of each list lies 2 or more SDs from the mean. So at least 75% lies within 2 SDs. With $k = 3$, at least $1 - \frac19 \approx 88.9$% lies within 3 SDs. For $k \leq 1$ the bound is 1 or more, and it says nothing.
 
 ::: example ex:sdv-ozone (The ozone readings)
-The 116 ozone readings have the mean 42.1 ppb and the SD 32.8 ppb. The mean minus 2 SDs is negative, and no reading is negative. The mean plus 2 SDs is 107.8 ppb. Only 7 days, or 6.0%, have 107.8 ppb or more (@fig:sdv-chebyshev). The theorem allows up to 25%.
+The 116 ozone readings have the mean 42.13 ppb and the SD 32.85 ppb. The mean minus 2 SDs is negative, and no reading is negative. The mean plus 2 SDs is 107.8 ppb. Only 7 days, or 6.0%, have 107.8 ppb or more (@fig:sdv-chebyshev). The theorem allows up to 25%.
 :::
 
 ::: figure fig:sdv-chebyshev {fig=s22-sdv-chebyshev width=1}
