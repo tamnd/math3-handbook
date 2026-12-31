@@ -1,0 +1,9 @@
+title: "Đa thức đối xứng và vành các hàm đối xứng"
+budget: 28
+concepts: [ring-of-symmetric-functions, monomial-symmetric-function, elementary-symmetric-function, fundamental-theorem-of-symmetric-functions, complete-homogeneous-symmetric-function, omega-involution, power-sum-symmetric-function, principal-specialization, exponential-specialization, plethysm]
+figures: [d6-symf-roots, d6-symf-orbit, d6-symf-truncation, d6-symf-matrices, d6-symf-involution, d6-symf-plethysm]
+sources: [macdonald1995, stanley1999, sagan2001, littlewood1944, girard1629, newton1707, jacobi1841b, mathlib2026]
+source: content/D6-algebraic-combinatorics/02-ring-of-symmetric-functions/chapter.yaml
+source_hash: "c0922dd0"
+translator: agent
+reviewed_by: ""
