@@ -1,0 +1,10 @@
+key: osborne1994
+type: book
+authors: [Martin J. Osborne, Ariel Rubinstein]
+title: A Course in Game Theory
+publisher: MIT Press
+address: Cambridge, Massachusetts
+year: 1994
+isbn: 0-262-65040-1
+open: false
+note: A graduate text on strategic, extensive and coalitional games. Chapter 4 treats rationalizability and iterated elimination of dominated actions, with correlated beliefs (Definitions 54.1 and 55.1), the equivalence of never-best responses and strictly dominated actions (Lemma 60.1), the equality of rationalizable and surviving actions (Proposition 61.2), and the order dependence of weak elimination (Section 4.3).

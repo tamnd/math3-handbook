@@ -1,0 +1,13 @@
+key: nash1950
+type: article
+authors: [John F. Nash]
+title: Equilibrium points in n-person games
+journal: Proceedings of the National Academy of Sciences
+volume: 36
+number: 1
+year: 1950
+pages: 48-49
+doi: 10.1073/pnas.36.1.48
+open: true
+url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1063129/
+note: A note of two pages. It defines equilibrium points of a finite game in mixed strategies and proves that one exists, with Kakutani's fixed point theorem; Nash thanks David Gale for the suggestion to use Kakutani's theorem.

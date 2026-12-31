@@ -1,7 +1,7 @@
 ---
 title: Tính chặt và định lý Prokhorov
 source: content/P3-probability-theory/05-weak-convergence/05-wconv-prokhorov.md
-source_hash: "042b85a8"
+source_hash: "75ec0bc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,9 @@ Trong @ex:wconv-escape, khối lượng của $\delta_n$ đi ra khỏi mọi kho
 
 ::: definition def:wconv-tight (Họ chặt)
 Một họ $\Pi$ các phân phối trên một không gian mêtric $S$ là **chặt** nếu với mỗi $\varepsilon > 0$ có một tập compact $K \subseteq S$ với $\mu(K) > 1 - \varepsilon$ với mọi $\mu \in \Pi$.
+:::
+
+::: lean def:wconv-tight
 :::
 
 Trên $\mathbb{R}$, các tập compact nằm trong các khoảng $[-a, a]$, nên một họ là chặt khi và chỉ khi $\sup_{\mu \in \Pi} \mu(\mathbb{R} \setminus [-a, a]) \to 0$ khi $a \to \infty$.
@@ -44,6 +47,9 @@ Vậy $G(-\infty) \le \varepsilon$ và $G(\infty) \ge 1 - \varepsilon$ với m�
 Với khẳng định thứ hai, giả sử $\mu_n \not\Rightarrow \mu$. Khi đó có $f \in C_b(\mathbb{R})$, $\delta > 0$ và một dãy con với $|\int f \, d\mu_{n_k} - \int f \, d\mu| \ge \delta$ với mọi $k$. Dãy con này chặt, nên theo khẳng định thứ nhất nó có một dãy con nữa hội tụ yếu, và theo giả thiết giới hạn là $\mu$. Điều này mâu thuẫn với cận $\delta$.
 :::
 
+::: lean prop:wconv-tight-real
+:::
+
 Khẳng định thứ hai là cách thông thường để chứng minh hội tụ yếu: chứng minh tính chặt, rồi nhận diện giới hạn của mỗi dãy con hội tụ. Chương 6 nhận diện giới hạn qua hàm đặc trưng, và định lý Lindeberg-Feller của Chương 7 được chứng minh theo cách này.
 
 ## Định lý Prokhorov
@@ -55,6 +61,9 @@ Cho $\Pi$ là một họ các phân phối trên một không gian mêtric $S$.
 
 1. Nếu $\Pi$ chặt thì $\Pi$ compact tương đối.
 2. Nếu $S$ là một không gian Ba Lan và $\Pi$ compact tương đối thì $\Pi$ chặt.
+:::
+
+::: lean thm:wconv-prokhorov
 :::
 
 Ta chứng minh phần thứ nhất qua ba bước: một không gian compact, phép nhúng vào một không gian compact, và phép chuyển ngược lại. Công cụ cho không gian compact là định lý biểu diễn Riesz của N6 (@thm:rmk-riesz). Định lý này nói rằng một phiếm hàm tuyến tính dương $\Lambda$ trên $C(K)$, với $K$ là một không gian mêtric compact, có dạng $\Lambda f = \int f \, d\mu$ với một độ đo Borel hữu hạn duy nhất $\mu$.

@@ -1,7 +1,7 @@
 ---
 title: "Các phương pháp cho bởi một ma trận"
 source: content/N23-special-functions-asymptotics-approximation/03-summability/02-smby-matrix.md
-source_hash: "2021fa2b"
+source_hash: "d5715b60"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Trung bình Cesàro $\sigma_n$ là một tổ hợp của $s_0, \dots, s_n$ với các hệ số $\frac{1}{n + 1}$. Bây giờ ta cho phép mọi bảng hệ số. Một phương pháp tác động lên *dãy* $(s_n)$. Ta nói rằng phương pháp lấy được tổng của *chuỗi* $\sum a_n$ nếu nó lấy được tổng của dãy các tổng riêng $s_n = a_0 + \dots + a_n$. Ta luôn viết $a_n$ với một chỉ số cho các số hạng của một chuỗi, và $a_{nk}$ với hai chỉ số cho các phần tử của một ma trận.
 
-::: definition def:smby-method (Phương pháp khả tổng) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: definition def:smby-method (Phương pháp khả tổng)
 Một **phương pháp khả tổng** là một quy tắc $M$ gán một số $s = M\text{-}\lim s_n$ cho mỗi dãy của một tập nào đó gồm các dãy số phức, gọi là *miền xác định* của $M$. Một dãy trong miền xác định là *khả tổng* theo $M$ với tổng $s$. Một **phương pháp khả tổng chính quy** là một phương pháp có miền xác định chứa mọi dãy hội tụ, sao cho $M\text{-}\lim s_n = \lim s_n$ với mỗi dãy hội tụ đó.
 
 Cho $A = (a_{nk})_{n, k \ge 0}$ là một ma trận vô hạn các số phức. Phương pháp của $A$ lấy được tổng của $(s_k)$ với tổng $s$ nếu chuỗi
@@ -18,9 +18,12 @@ $$ t_n = \sum_{k=0}^{\infty} a_{nk} s_k $$ {#eq:smby-transform}
 hội tụ với mỗi $n \ge 0$, và $t_n \to s$ khi $n \to \infty$. Ta gọi $A$ là *chính quy* nếu phương pháp của $A$ là chính quy.
 :::
 
+::: lean def:smby-method
+:::
+
 Một phương pháp loại này là tuyến tính, vì tổng và giới hạn đều tuyến tính. Ma trận của các trung bình Cesàro có $a_{nk} = \frac{1}{n + 1}$ với $k \le n$ và $a_{nk} = 0$ với $k > n$. Một ma trận như vậy, với các số không ở phía trên đường chéo, là ma trận *tam giác*, và khi đó @eq:smby-transform là một tổng hữu hạn.
 
-::: theorem thm:smby-silverman-toeplitz (Định lý Silverman-Toeplitz) {lean="none: Mathlib có định lý Banach-Steinhaus, nhưng không có phương pháp khả tổng nào"}
+::: theorem thm:smby-silverman-toeplitz (Định lý Silverman-Toeplitz)
 Ma trận phức $A = (a_{nk})$ là chính quy khi và chỉ khi ba điều kiện sau đúng.
 
 1. Có một số $C$ sao cho $\sum_{k=0}^{\infty} |a_{nk}| \le C$ với mọi $n \ge 0$.
@@ -44,6 +47,9 @@ Trước hết ta cố định $n$. Với $K \ge 0$, đặt $T_{n,K} x = \sum_{k
 Bây giờ đặt $T_n x = \sum_{k=0}^{\infty} a_{nk} x_k$, giới hạn của các số $T_{n,K} x$. Khi đó $|T_n x| \le \lVert x \rVert \sum_k |a_{nk}|$, và các dãy thử ở trên cho thấy $\lVert T_n \rVert \ge \sum_{k \le K} |a_{nk}|$ với mỗi $K$. Vậy $\lVert T_n \rVert = \sum_k |a_{nk}|$. Vì $A$ là chính quy, $T_n x = t_n$ hội tụ với mỗi $x \in c$ khi $n \to \infty$. Định lý Banach-Steinhaus cho $\sup_{n \ge 0} \lVert T_n \rVert < \infty$, và đây là điều kiện 1 cho mọi hàng, kể cả các hàng đầu tiên.
 :::
 
+::: lean thm:smby-silverman-toeplitz
+:::
+
 Kết quả này là **định lý Silverman-Toeplitz**. Nửa đầu là sơ cấp, và ta dùng nó nhiều lần. Nửa này có một biến thể cho các dãy hội tụ về 0 mà ta cũng cần đến: nếu các điều kiện 1 và 2 đúng và $s_k \to 0$ thì $t_n \to 0$. Chứng minh vẫn như trên với $s = 0$ trong @eq:smby-split, và không dùng điều kiện 3.
 
 ::: example ex:smby-three-matrices (Tổng hàng của ba ma trận)
@@ -64,7 +70,7 @@ Các hàng $n = 0, \dots, 9$ của ba ma trận tam giác, với $n$ hướng xu
 
 Một ma trận chính quy có thể lấy được tổng của mọi dãy bị chặn không? Nếu có, ta sẽ không cần phương pháp nào khác cho các dãy bị chặn. Câu trả lời là “không”, và dù ta chọn ma trận khéo đến đâu, câu trả lời cũng không đổi.
 
-::: theorem thm:smby-steinhaus (Định lý Steinhaus) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: theorem thm:smby-steinhaus (Định lý Steinhaus)
 Với mỗi ma trận chính quy $A$, có một dãy gồm các số không và số một mà phương pháp của $A$ không lấy được tổng.
 :::
 
@@ -82,9 +88,12 @@ $$ | t_{n_j} - 1 | \le \Big| \sum_{k=0}^{\infty} a_{n_j k} - 1 \Big| + \Big| \su
 Xét $j$ chẵn. Khi đó $s_k = 0$ trên khối $j$, và $|t_{n_j}| \le \frac18 + \frac18 = \frac14$. Vậy có vô số $t_n$ nằm trong đĩa $|t| \le \frac14$, và có vô số $t_n$ nằm trong đĩa $|t - 1| \le \frac38$. Khoảng cách giữa hai đĩa này là $\frac38$, nên $(t_n)$ không hội tụ.
 :::
 
+::: lean thm:smby-steinhaus
+:::
+
 Một phương pháp chính quy cũng không thể đưa một dãy bị chặn ra khỏi phạm vi của nó, nếu mọi trọng số đều $\ge 0$. Đối với các trung bình Cesàro, điều này là hiển nhiên. Đối với một ma trận tổng quát, các tổng hàng không nhất thiết bằng 1, và phát biểu nói về các giới hạn.
 
-::: proposition prop:smby-core (Các giới hạn nằm giữa lim inf và lim sup) {lean="none: Mathlib không có phương pháp khả tổng nào cho chuỗi phân kỳ"}
+::: proposition prop:smby-core (Các giới hạn nằm giữa lim inf và lim sup)
 Cho $A$ là một ma trận chính quy có $a_{nk} \ge 0$ với mọi $n, k$. Với mỗi dãy số thực bị chặn $(s_k)$,
 $$ \liminf_{k \to \infty} s_k \le \liminf_{n \to \infty} t_n \le \limsup_{n \to \infty} t_n \le \limsup_{k \to \infty} s_k . $$ {#eq:smby-core}
 :::
@@ -93,6 +102,9 @@ $$ \liminf_{k \to \infty} s_k \le \liminf_{n \to \infty} t_n \le \limsup_{n \to 
 Đặt $L = \limsup s_k$, giả sử $|s_k| \le H$, và cho $\varepsilon > 0$. Có một $K$ sao cho $s_k \le L + \varepsilon$ với mọi $k \ge K$. Với $k < K$ ta có $s_k \le (L + \varepsilon) + 2H$, vì $|L| \le H$. Các trọng số đều $\ge 0$, nên
 $$ t_n \le (L + \varepsilon) \sum_{k=0}^{\infty} a_{nk} + 2H \sum_{k < K} a_{nk} . $$
 Khi $n \to \infty$, vế phải tiến tới $L + \varepsilon$ theo các điều kiện 3 và 2. Vậy $\limsup t_n \le L + \varepsilon$ với mỗi $\varepsilon > 0$, và đây là bất đẳng thức cuối. Bất đẳng thức đầu chính là bất đẳng thức cuối áp dụng cho dãy $(-s_k)$. Bất đẳng thức ở giữa luôn đúng.
+:::
+
+::: lean prop:smby-core
 :::
 
 ::: example ex:smby-core (Các trọng số có dấu có thể đưa giới hạn ra khỏi phạm vi)

@@ -83,7 +83,7 @@ The mean is $\frac{785}{5} = 157$ g. The deviations are $-5$, 3, $-10$, 14 and $
 :::
 
 ::: solution exr:sdv-ozone-k
-It is $\frac{168 - 42.1}{32.8} \approx 3.83$ SDs above the mean. By @thm:sdv-chebyshev, at most the fraction $\frac{1}{3.83^2} \approx 0.068$ of the readings lies so far away, that is, at most $0.068 \cdot 116 \approx 7.9$, so at most 7 readings. In fact only the reading 168 itself does.
+It is $\frac{168 - 42.13}{32.85} \approx 3.83$ SDs above the mean. By @thm:sdv-chebyshev, at most the fraction $\frac{1}{3.83^2} \approx 0.068$ of the readings lies so far away, that is, at most $0.068 \cdot 116 \approx 7.9$, so at most 7 readings. In fact only the reading 168 itself does.
 :::
 
 ::: hint exr:sdv-two-groups

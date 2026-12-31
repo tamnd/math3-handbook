@@ -1,7 +1,7 @@
 ---
 title: "Kéo giãn và co lại"
 source: content/S17-functions-and-graphs/02-moving-graphs/03-tr-stretch.md
-source_hash: "190a17e8"
+source_hash: "a37ee0c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Phép biến đổi này là một **phép co giãn theo phương ngang** với 
 
 Với một số hàm số, một phép co giãn theo phương ngang và một phép co giãn theo phương thẳng đứng cho cùng một đồ thị. Với $f(x) = x^2$, ta có $f(2x) = (2x)^2 = 4x^2 = 4f(x)$. Vậy đồ thị của $y = 4x^2$ là parabol $y = x^2$ được co lại còn một nửa bề rộng, và cũng là chính parabol đó được kéo giãn tới gấp bốn chiều cao. Theo cùng cách đó, với $x \ge 0$,
 $$ \sqrt{4x} = \sqrt4 \cdot \sqrt x = 2\sqrt x. $$
-@fig:tr-squares cho thấy cả hai trường hợp. Sự kiện này giải thích vì sao mọi parabol $y = ax^2$ với $a > 0$ có cùng một hình dạng. Mỗi parabol đó là parabol $y = x^2$ được nhìn ở một tỉ lệ khác.
+@fig:tr-squares cho thấy cả hai trường hợp. Hơn nữa, mọi parabol $y = ax^2$ với $a > 0$ có cùng một hình dạng. Để thấy điều này, ta phóng parabol $y = x^2$ từ gốc tọa độ với hệ số $\frac1a$ theo cả hai phương. Điểm $(p, p^2)$ đi tới $\left(\frac pa, \frac{p^2}{a}\right)$. Với $u = \frac pa$, đó là điểm $(u, au^2)$, vì $a\left(\frac pa\right)^2 = \frac{p^2}{a}$. Vậy mỗi parabol đó là parabol $y = x^2$ được nhìn ở một tỉ lệ khác.
 
 ::: figure fig:tr-squares {fig=s17-tr-squares width=1}
 (a) $y = x^2$ (nét liền) và $y = (2x)^2 = 4x^2$ (nét đứt). Phép co lại còn một nửa bề rộng và phép kéo giãn tới gấp bốn chiều cao cho cùng một đường cong. (b) $y = \sqrt x$ (nét liền) và $y = \sqrt{4x} = 2\sqrt x$ (nét đứt).

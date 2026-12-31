@@ -1,0 +1,5 @@
+title: Importance sampling
+budget: 30
+concepts: [importance-weight, importance-sampling-estimator, optimal-importance-density, self-normalized-importance-sampling, effective-sample-size, bounded-relative-error, logarithmic-efficiency, siegmund-estimator, defensive-mixture, multiple-importance-sampling]
+figures: [c13-imps-opening, c13-imps-weights, c13-imps-sample-size, c13-imps-ess, c13-imps-tilting, c13-imps-siegmund, c13-imps-mixture]
+sources: [owen2013, asmussen2007, kahn1953, siegmund1976, kong1994, liu1996, hesterberg1995, veach1995, veach1997, chatterjee2018, mathlib2026]

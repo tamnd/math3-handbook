@@ -58,4 +58,4 @@ def broom(a):
     a.curve(curve(0.15), color="accent")
     a.curve(curve(1.0), color="ink", width=0.8)
     a.text((0.55, -1.0), "pencil", pos="left", color="accent")
-    a.text((1.75, -1.0), "broom", pos="right")
+    a.text((1.85, -1.15), "broom", pos="right")

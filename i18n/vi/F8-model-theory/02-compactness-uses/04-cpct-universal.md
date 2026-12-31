@@ -1,7 +1,7 @@
 ---
 title: "Cấu trúc con và câu phổ dụng"
 source: content/F8-model-theory/02-compactness-uses/04-cpct-universal.md
-source_hash: "78487138"
+source_hash: "dadfa3b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,9 @@ Các số nguyên là một cấu trúc con của $(\mathbb{Q}, +, -, 0)$. Ba s�
 
 ::: definition def:cpct-universal-theory (Lý thuyết phổ dụng)
 Một **lý thuyết phổ dụng** là một lý thuyết có cùng các mô hình như một tập câu phổ dụng nào đó. Với một lý thuyết $T$, cho $T_\forall$ là tập mọi câu phổ dụng $\sigma$ có $T \models \sigma$.
+:::
+
+::: lean def:cpct-universal-theory
 :::
 
 Chẳng hạn, lý thuyết các thứ tự tuyến tính là phổ dụng, còn $\operatorname{DLO}$ thì không, vì $\mathbb{Z}$ với thứ tự của nó là một cấu trúc con của $\mathbb{Q}$. Hai câu phổ dụng gộp lại tương đương với một câu phổ dụng: ta đổi tên các biến và viết mọi lượng từ ra phía trước.
@@ -38,6 +41,9 @@ Một cấu trúc con của một mô hình của $T$ thỏa mãn mọi câu ph�
 *Bước 4, một mô hình của phần hữu hạn.* Ta khẳng định rằng $T \cup \{\theta(c_m)\}$ có một mô hình. Nếu tập này không có mô hình, thì $T \models \neg \theta(c_m)$, nên $T \models \forall x \, \neg \theta(x)$ theo @lem:mstr-new-constants. Câu này thuộc $T_\forall$. Vậy nó đúng trong $\mathfrak{M}$, trái với $\mathfrak{M} \models \theta(m)$.
 
 Theo tính compact, tập $\Sigma$ có một mô hình. Theo @prop:mstr-diagram, sau khi đổi tên các phần tử, thu hẹp của mô hình ấy về $\mathcal{L}$ là một mở rộng của $\mathfrak{M}$, và đó là một mô hình của $T$.
+:::
+
+::: lean thm:cpct-universal-part
 :::
 
 ::: example ex:cpct-domains (Miền nguyên và trường)
@@ -68,6 +74,9 @@ Cho $T$ là một $\mathcal{L}$-lý thuyết.
    Ta khẳng định rằng $T \cup \Gamma \models \varphi(c)$. Cho $\mathfrak{M}$ là một mô hình của $T$ và $a$ là một bộ trong $M$ sao cho $\Gamma$ đúng nếu $c$ có giá trị $a$. Theo @thm:cpct-universal-part, có một mở rộng $\mathfrak{N} \supseteq \mathfrak{M}$ là một mô hình của $T$ với $\mathfrak{N} \models \varphi(a)$. Khi đó (a) cho $\mathfrak{M} \models \varphi(a)$.
 
    Theo tính compact (@cor:lsk-compactness-consequence), có các câu $\psi_1(c), \dots, \psi_r(c)$ trong $\Gamma$ sao cho $T$ cùng với các câu này kéo theo $\varphi(c)$. Cho $\psi$ là một công thức phổ dụng tương đương với $\psi_1 \wedge \dots \wedge \psi_r$. Với $r = 0$, cho $\psi$ là $\forall y \, (y = y)$. Khi đó $T \models \varphi(c) \leftrightarrow \psi(c)$, và @lem:mstr-new-constants bỏ các hằng đi.
+:::
+
+::: lean thm:cpct-los-tarski
 :::
 
 Định lý nói về từng lý thuyết $T$ một. Với $T = \emptyset$, định lý nói: một câu truyền từ mỗi cấu trúc xuống mọi cấu trúc con của nó thì tương đương logic với một câu phổ dụng.

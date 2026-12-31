@@ -42,7 +42,7 @@ Each round of the four steps is one row of @fig:s4-ldiv-share. To divide is to s
 ## Two more divisions
 
 ::: example ex:ldiv-168-paper (No digit over the first place)
-Find $168 \div 7$ on paper. Look at @fig:s4-ldiv-steps (a). The 1 hundred is too few for 7, so we write no digit over the 1. We start with 16 tens instead. Divide: $16 \div 7 = 2$, because $7 \times 2 = 14$ and $7 \times 3 = 21$ is too big. Write 2 over the 6. Multiply: 14. Subtract: $16 - 14 = 2$. Bring down the 8: 28. Divide: $28 \div 7 = 4$. Multiply: 28. Subtract: 0. So $168 \div 7 = 24$.
+Find $168 \div 7$ on paper. Look at @fig:s4-ldiv-steps (a). The 1 hundred is too few for 7, so we write no digit over the 1. We start with 16 tens instead. Divide: $16 \div 7 = 2 \text{ r } 2$, because $7 \times 2 = 14$ and $7 \times 3 = 21$ is too big. Write 2 over the 6. Multiply: 14. Subtract: $16 - 14 = 2$. Bring down the 8: 28. Divide: $28 \div 7 = 4$. Multiply: 28. Subtract: 0. So $168 \div 7 = 24$.
 :::
 
 ::: figure fig:s4-ldiv-steps {fig=s4-ldiv-steps width=0.85}
@@ -50,7 +50,7 @@ Two long divisions. (a) $168 \div 7 = 24$: no digit goes over the 1. (b) $757 \d
 :::
 
 ::: example ex:ldiv-757-paper (A remainder at the end)
-Find $757 \div 4$ on paper, as in @fig:s4-ldiv-steps (b). Divide: $7 \div 4 = 1$; multiply: 4; subtract: 3; bring down the 5: 35. Divide: $35 \div 4 = 8$; multiply: 32; subtract: 3; bring down the 7: 37. Divide: $37 \div 4 = 9$; multiply: 36; subtract: 1. No digit is left, so 1 is the remainder: $757 \div 4 = 189 \text{ r } 1$.
+Find $757 \div 4$ on paper, as in @fig:s4-ldiv-steps (b). Divide: $7 \div 4 = 1 \text{ r } 3$; multiply: 4; subtract: 3; bring down the 5: 35. Divide: $35 \div 4 = 8 \text{ r } 3$; multiply: 32; subtract: 3; bring down the 7: 37. Divide: $37 \div 4 = 9 \text{ r } 1$; multiply: 36; subtract: 1. No digit is left, so 1 is the remainder: $757 \div 4 = 189 \text{ r } 1$.
 :::
 
 ::: pitfall pit:ldiv-rest-too-big (The rest must be smaller than the divisor)

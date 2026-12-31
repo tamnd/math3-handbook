@@ -1,7 +1,7 @@
 ---
 title: Những lỗi hay gặp, và cách tránh chúng
 source: content/S18-exponentials-and-logarithms/08-laws-of-logarithms/04-logl-pitfalls.md
-source_hash: "2dcdb519"
+source_hash: "093d8b5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Quy tắc sai và quy tắc đúng chỉ cho cùng một số khi $a + b = ab$. 
 Đồ thị của $y = \log(x + 2)$ và $y = \log x + \log 2$. Chúng chỉ cắt nhau tại $x = 2$. Ở bên trái điểm này quy tắc sai cho một giá trị quá nhỏ, và ở bên phải cho một giá trị quá lớn.
 :::
 
-Một lỗi liên quan là viết $\log(ab) = \log a \cdot \log b$. Với $a = b = 10$ vế trái là 2 và vế phải là 1. Lôgarit của một tích là một tổng, không bao giờ là một tích.
+Một lỗi liên quan là viết $\log(ab) = \log a \cdot \log b$. Với $a = b = 10$ vế trái là 2 và vế phải là 1. Lôgarit của một tích là tổng của các lôgarit. Nó chỉ bằng tích của chúng một cách tình cờ, như với $a = b = 100$.
 
 ## Bình phương của một lôgarit
 

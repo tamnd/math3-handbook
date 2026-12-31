@@ -38,4 +38,4 @@ Năm cuốn sách đi qua phần lớn nội dung của cuốn này.
 - G. Grätzer, *Lattice Theory: Foundation*, là cuốn sách tra cứu lớn về dàn. Hãy dùng nó để tra một kết quả, sau Chương 2.
 - D. Lau, *Function Algebras on Finite Sets*, có các clone, liên thông Galois của Pol và Inv, và dàn Post với mọi clone của nó. Hãy đọc nó cùng với Phần III.
 
-Trước khi đi tiếp, hãy lấy một đại số nhỏ của cuốn sách, chẳng hạn dàn $M_3$ hoặc nhóm $\mathbb{Z}/4\mathbb{Z}$. Hãy viết trên một trang giấy xem mỗi chương nói gì về nó: các toán tử bao đóng, các đồng dư, đa tạp mà nó sinh ra, clone và các quan hệ bất biến của nó. Nếu một dòng còn trống, bạn biết cần đọc lại chương nào.
+Trước khi đi tiếp, hãy lấy một đại số nhỏ của cuốn sách, chẳng hạn dàn $M_3$ hoặc nhóm $\mathbb{Z}/4\mathbb{Z}$. Hãy viết trên một trang giấy xem mỗi chương nói gì về nó: các toán tử bao đóng, các tương đẳng, đa tạp mà nó sinh ra, clone và các quan hệ bất biến của nó. Nếu một dòng còn trống, bạn biết cần đọc lại chương nào.

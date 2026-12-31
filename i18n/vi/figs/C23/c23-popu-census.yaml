@@ -1,0 +1,6 @@
+# Labels and alt text of figs/C23/c23-popu-census.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'curve': 'đường cong'
+'census': 'tổng điều tra'
+alt:
+  c23-popu-census: "Các chấm cho dân số Hoa Kỳ theo triệu người tại mỗi cuộc tổng điều tra từ 1790 đến 1990, và một đường cong hình chữ S đi qua các chấm của năm 1790, 1850 và 1910. Một đường ngang nét đứt đánh dấu mức K = 197.27 mà đường cong tiến tới. Cho đến năm 1950 các chấm nằm gần đường cong. Sau năm 1950 chúng lên cao hơn nó, và từ năm 1970 chúng nằm trên đường nét đứt."

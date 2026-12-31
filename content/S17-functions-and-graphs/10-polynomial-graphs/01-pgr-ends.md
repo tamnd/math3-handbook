@@ -6,7 +6,7 @@ Far from the origin, the graph of a polynomial looks like the graph of its leadi
 
 ## Large inputs
 
-Take $p(x) = x^3 - 4x^2 + x + 6$. For $x = 10$ the terms are $1000$, $-400$, $10$ and $6$. For $x = 100$ they are $1\,000\,000$, $-40\,000$, $100$ and $6$. The cube wins, and its share of the sum grows with $x$. The next lemma says by how much.
+Take $p(x) = x^3 - 4x^2 + x + 6$. For $x = 10$ the terms are $1000$, $-400$, $10$ and $6$. For $x = 100$ they are $1\,000\,000$, $-40\,000$, $100$ and $6$. The cube wins: the sum divided by the cube is $0.616$ for $x = 10$ and about $0.96$ for $x = 100$, and it comes closer to 1 as $x$ grows. The next lemma says by how much the leading term wins.
 
 ::: lemma lem:pgr-tail (The leading term wins)
 Let $p(x) = a_n x^n + a_{n - 1} x^{n - 1} + \dots + a_1 x + a_0$ with $n \ge 1$ and $a_n \ne 0$. Let $C$ be the largest of the numbers $\left|\frac{a_k}{a_n}\right|$ for $k = 0, 1, \dots, n - 1$, and let $R$ be the larger of 1 and $2nC$. Then for every $x$ with $|x| \ge R$,

@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-weya-filtrations.py in Vietnamese. The figure has no word to translate.
+alt:
+  a18-weya-filtrations: "Hai lưới các điểm, mỗi lưới có trục a hướng sang phải và trục b hướng lên trên; điểm (a, b) đại diện cho x mũ a ∂ mũ b. Bên trái, ba hàng dưới cùng, b từ 0 đến 2, được tô màu và kéo dài sang phải; hàng b = 2 được tô đậm hơn. Vùng này được ghi F 2 A 1, b không quá 2. Bên phải, tam giác gồm 10 điểm với a + b không quá 3 được tô màu, và cạnh của nó gồm 4 điểm với a + b = 3 được tô đậm hơn. Vùng này được ghi B 3, a + b không quá 3."

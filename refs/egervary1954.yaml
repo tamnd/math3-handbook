@@ -1,0 +1,10 @@
+key: egervary1954
+type: article
+authors: [Jenő Egerváry]
+title: On the contractive linear transformations of n-dimensional vector space
+journal: Acta Scientiarum Mathematicarum (Szeged)
+volume: 15
+year: 1954
+pages: 178-182
+open: false
+note: Builds, for a contraction of size n and a number N, a unitary matrix of size (N+1)n whose first N powers have the contraction powers in a corner. zbMATH 0056.11004.

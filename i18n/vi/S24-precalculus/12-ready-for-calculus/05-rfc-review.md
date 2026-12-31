@@ -1,7 +1,7 @@
 ---
 title: "Nhìn lại, nhìn về phía trước"
 source: content/S24-precalculus/12-ready-for-calculus/05-rfc-review.md
-source_hash: "45c039db"
+source_hash: "f2819de0"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Mỗi nhiệm vụ dưới đây dùng một phần của cuốn sách. Nếu m�
 Bốn phần của cuốn sách này và ba cuốn sách tiếp nối nó. Các hàm số, các đường cong và các câu hỏi về hệ số góc và diện tích dẫn tới Cuốn N1 *Giải tích*. Các mô hình dẫn tới Cuốn A1 *Đại số tuyến tính*, cuốn sách khớp các đường thẳng bằng bình phương nhỏ nhất, và tới Cuốn F1 *Chứng minh*.
 :::
 
-Cuốn N1 *Giải tích* làm cho các chương 8 đến 10 trở nên chính xác: hệ số góc trở thành đạo hàm, và diện tích trở thành tích phân. Xấp xỉ tuyến tính phát triển thành chuỗi Taylor, và phép chia đôi có thêm phương pháp Newton, phương pháp đi theo tiếp tuyến tới trục. Cuốn A1 *Đại số tuyến tính* đưa vectơ và hệ phương trình tới nhiều ẩn, và tìm đường thẳng tốt nhất qua dữ liệu bằng bình phương nhỏ nhất. Cuốn F1 *Chứng minh* làm cho ngôn ngữ chứng minh trở nên chính xác, chẳng hạn hai lượng từ trong câu “với mọi dung sai có một điểm”.
+Cuốn N1 *Giải tích* đi tiếp từ các chương 8 đến 10: hệ số góc trở thành đạo hàm, và diện tích trở thành tích phân. Xấp xỉ tuyến tính phát triển thành chuỗi Taylor, và phép chia đôi có thêm phương pháp Newton, phương pháp đi theo tiếp tuyến tới trục. Cuốn A1 *Đại số tuyến tính* đưa vectơ và hệ phương trình tới nhiều ẩn, và tìm đường thẳng tốt nhất qua dữ liệu bằng bình phương nhỏ nhất. Cuốn F1 *Chứng minh* làm cho ngôn ngữ chứng minh trở nên chính xác, chẳng hạn hai lượng từ trong câu “với mọi dung sai có một điểm”.
 
 ::: check chk:rfc-review
 1. Viết đường tròn $x^2 + y^2 = 4$ dưới dạng một đường cong tham số và dưới dạng một đường cong trong tọa độ cực có tâm tại cực.

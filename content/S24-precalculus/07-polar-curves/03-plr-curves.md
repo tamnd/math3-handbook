@@ -19,7 +19,7 @@ To plot a polar curve, make a table of $\theta$ and $r$, and plot each point alo
 ::: example ex:plr-limacon (A curve with an inner loop)
 Plot $r = 1 + 2\cos\theta$ for $0 \le \theta \le 2\pi$. The table is
 $$ \begin{array}{c|cccccccccc} \theta & 0 & \frac{\pi}{3} & \frac{\pi}{2} & \frac{2\pi}{3} & \frac{5\pi}{6} & \pi & \frac{7\pi}{6} & \frac{4\pi}{3} & \frac{3\pi}{2} & \frac{5\pi}{3} \\ \hline r & 3 & 2 & 1 & 0 & -0.73 & -1 & -0.73 & 0 & 1 & 2 \end{array} $$
-For $\frac{2\pi}{3} < \theta < \frac{4\pi}{3}$ the radius is negative, so these points lie on the opposite rays, which point to the right. At $\theta = \pi$ the name $(-1, \pi)$ gives the Cartesian point $(1, 0)$. So while $\theta$ runs through the left half of the directions, the point draws a small loop on the right, inside the big one. @fig:plr-limacon shows the curve, called a limaçon, from the French word for a snail.
+For $\frac{2\pi}{3} < \theta < \frac{4\pi}{3}$ the radius is negative, so these points lie on the opposite rays, which point to the right. At $\theta = \pi$ the name $(-1, \pi)$ gives the Cartesian point $(1, 0)$. So while $\theta$ runs through these directions to the left, the point draws a small loop on the right, inside the big one. @fig:plr-limacon shows the curve, called a limaçon, from the French word for a snail.
 :::
 
 ::: figure fig:plr-limacon {fig=s24-plr-limacon width=0.45}

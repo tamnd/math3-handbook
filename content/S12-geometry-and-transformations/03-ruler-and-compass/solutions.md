@@ -61,7 +61,7 @@ Call the third side $x$ cm. The triangle inequality gives $9 < 4 + x$, so $x > 5
 :::
 
 ::: solution exr:ruc-sas-asa
-1. $BC$ is about 5.9 cm.
+1. $BC$ is about 6.0 cm.
 2. The angle at $R$ is about $70^\circ$. Chapter 2 gives $180^\circ - 50^\circ - 60^\circ = 70^\circ$.
 :::
 

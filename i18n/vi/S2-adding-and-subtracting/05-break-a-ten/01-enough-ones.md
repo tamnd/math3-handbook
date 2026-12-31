@@ -1,7 +1,7 @@
 ---
 title: Khi có đủ đơn vị
 source: content/S2-adding-and-subtracting/05-break-a-ten/01-enough-ones.md
-source_hash: "59013ef6"
+source_hash: "1deef4f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Nếu mỗi chữ số của số ở trên lớn hơn hoặc bằng chữ số 
 :::
 
 ::: example ex:brk-three-places (Ba hàng)
-$476 - 253$ bằng bao nhiêu? Đơn vị: $6 - 2 = 4$. Chục: $7 - 5 = 2$. Trăm: $4 - 2 = 2$. Vậy $476 - 253 = 223$. Kiểm tra bằng một phép cộng: $223 + 253 = 476$.
+$476 - 253$ bằng bao nhiêu? Đơn vị: $6 - 3 = 3$. Chục: $7 - 5 = 2$. Trăm: $4 - 2 = 2$. Vậy $476 - 253 = 223$. Kiểm tra bằng một phép cộng: $223 + 253 = 476$.
 :::
 
 Ở đây bạn có thể bắt đầu từ hàng đơn vị hoặc từ hàng chục. Cả hai cách cho cùng một kết quả. Nhưng bắt đầu từ hàng đơn vị là một thói quen tốt. Ở bài sau bạn sẽ thấy vì sao: hàng đơn vị cho bạn biết bạn có cần tách hay không.

@@ -1,7 +1,7 @@
 ---
 title: "Phương trình vi phân tuyến tính ở vô cùng"
 source: content/N23-special-functions-asymptotics-approximation/05-asymptotic-expansions/07-asxp-ode.md
-source_hash: "58cf7a99"
+source_hash: "ef10713a"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,12 +25,15 @@ Các nghiệm của $w'' = (1 + \frac2x) w$ không có dáng điệu như $e^{\p
 
 Các tổng riêng của chuỗi thỏa mãn phương trình với một sai số nhỏ.
 
-::: lemma lem:asxp-partial-sums (Các tổng riêng trong phương trình) {lean="none: Mathlib không có khai triển tiệm cận"}
+::: lemma lem:asxp-partial-sums (Các tổng riêng trong phương trình)
 Cho $q$ là một hàm có khai triển trong @eq:asxp-ansatz khi $x \to \infty$, và cho $\rho$ và $a_k$ như trong @eq:asxp-ode-recurrence. Với $N \ge 1$, đặt $W_N(x) = e^{\kappa x} x^\rho \sum_{k=0}^{N-1} a_k x^{-k}$. Khi đó $W_N'' - q W_N = e^{\kappa x} x^\rho g_N(x)$ với $g_N(x) = O(x^{-N-1})$ khi $x \to \infty$.
 :::
 
 ::: proof
 Ta có $q(x) - \kappa^2 = \sum_{j=1}^{N} q_j x^{-j} + O(x^{-N-1})$. Ta thay biểu thức này và $W_N$ vào phương trình. Sai khác một lượng $e^{\kappa x} x^\rho \, O(x^{-N-1})$, biểu thức $W_N'' - q W_N$ khi đó là một tổng hữu hạn các số hạng $e^{\kappa x} x^{\rho - k - 1}$ với hệ số hằng. Với $k < N$, hệ số là hiệu của hai vế của @eq:asxp-compare, và hiệu này bằng 0. Các số hạng với $k \ge N$ là $e^{\kappa x} x^\rho \, O(x^{-N-1})$.
+:::
+
+::: lean lem:asxp-partial-sums
 :::
 
 ## Các nghiệm có khai triển này

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/N4-ordinary-differential-equations/10-lyapunov/solutions.md
-source_hash: "8af61910"
+source_hash: "dc785305"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lyap-linear
-1. Với $A$ chéo, phương trình có dạng $2 a_i p_{ij}$ trên đường chéo và $(a_i + a_j) p_{ij}$ ngoài đường chéo. Vậy $P = \operatorname{diag}(\frac12, \frac16)$.
+1. Với $A$ chéo có các phần tử $a_i$, vế trái của phương trình có các phần tử $2 a_i p_{ii}$ trên đường chéo và $(a_i + a_j) p_{ij}$ ngoài đường chéo. Vậy $P = \operatorname{diag}(\frac12, \frac16)$.
 2. Các trị riêng của $A$ là $a$ và $-1$. Theo @thm:lyap-equation, một nghiệm xác định dương tồn tại khi và chỉ khi $a < 0$. Với $a = 1$ phương trình hoàn toàn vô nghiệm, vì $a + (-1) = 0$ (@exr:lyap-sylvester).
 3. Lấy chuyển vị phương trình: $P^{\mathsf T}$ là nghiệm của $A^{\mathsf T} P^{\mathsf T} + P^{\mathsf T} A = -Q^{\mathsf T} = -Q$. Nếu nghiệm là duy nhất, thì $P^{\mathsf T} = P$.
 :::

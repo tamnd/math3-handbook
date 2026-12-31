@@ -117,7 +117,7 @@ assert {c for c, _ in PATHS["milestone"]} == MILESTONE
 
 # The layout, in the units of the canvas: (x, y) is the center of a chapter box. There are five columns and three
 # rows: Part I on top, Part II in the middle, and Parts III and IV side by side at the bottom.
-W, H = 4.0, 1.0
+W, H = 4.15, 0.9
 XS = [2.25, 7.0, 11.75, 16.5, 21.25]
 YS = [0.7, 3.6, 6.5]
 AT = {1: (XS[0], YS[2]), 2: (XS[1], YS[2]), 3: (XS[2], YS[2]), 4: (XS[3], YS[2]),
@@ -203,7 +203,7 @@ ALT = ("Twelve small boxes, one for each chapter of the book, with its number an
 def chapter_graph(c):
     for p, (x0, y0, x1, y1) in FRAME.items():
         c.rounded_rect(x0, y0, x1, y1, 0.2, color="muted", width=0.5, fill="white")
-        c.text((x0 + 0.2, y1 - 0.4), f"Part {p}", pos="right", color="accent")
+        c.text((x0 + 0.2, y1 - 0.37), f"Part {p}", pos="right", color="accent")
     for n, (x0, y0, x1, y1) in BOX.items():
         core = n in MILESTONE
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="accent" if core else "ink", width=0.6,

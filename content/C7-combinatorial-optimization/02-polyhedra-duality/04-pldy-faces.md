@@ -15,16 +15,22 @@ Let $P$ be a polyhedron in $\mathbb{R}^n$, $c$ a row vector and $\delta$ a numbe
 2. A **face of a polyhedron** $P$ is a set $\{x \in P : cx = \delta\}$, where $cx \le \delta$ is a valid inequality for $P$. We say that the inequality *defines* this face.
 :::
 
+::: lean def:pldy-face
+:::
+
 The row $c = 0$ is allowed. The inequality $0x \le 0$ defines the face $P$, and $0x \le 1$ defines the empty face. *So $P$ and $\emptyset$ are faces of $P$ in this volume.* The other faces are the *proper* faces. For a nonempty $P$ the inequality can also be too weak: $x_1 \le 5$ is valid for the cube and defines the empty face.
 
 The valid inequalities of a polyhedron are the ones that its rows prove.
 
-::: corollary cor:pldy-valid (All valid inequalities) {lean="none: a short consequence of duality"}
+::: corollary cor:pldy-valid (All valid inequalities)
 Let $P = \{x : Ax \le b\}$ be nonempty. Then $cx \le \delta$ is valid for $P$ if and only if there is $y \ge 0$ with $yA = c$ and $yb \le \delta$.
 :::
 
 ::: proof
 If $y$ is such a vector and $x \in P$, then $cx = yAx \le yb \le \delta$. Conversely, let the inequality be valid. Then $\max \{cx : x \in P\}$ is finite, and the main form of duality (@prop:pldy-duality) gives $y \ge 0$ with $yA = c$ and $yb = \max \{cx : x \in P\} \le \delta$.
+:::
+
+::: lean cor:pldy-valid
 :::
 
 For an empty $P$ each inequality is valid, and the corollary can fail. For example, no multiple of $0x \le -1$ gives $c = 1$.

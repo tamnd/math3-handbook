@@ -1,0 +1,5 @@
+title: "Division algebras: cyclic algebras and crossed products"
+budget: 30
+concepts: [cyclic-algebra, relative-brauer-group, twisted-laurent-series, noncrossed-product]
+figures: [a18-divr-opening, a18-divr-artin, a18-divr-crossed, a18-divr-criterion, a18-divr-cubic, a18-divr-valuation, a18-divr-laurent]
+sources: [lam2001, pierce1982, gilleszamuely2017, albert1955, dickson1906, dickson1914, wedderburn1914, wedderburn1921, noether1933, brauerhassenoether1932, alberthasse1932, amitsur1972, saltman2024, belmansvandenbergh2026, openai2026kurosh, mathlib2026]

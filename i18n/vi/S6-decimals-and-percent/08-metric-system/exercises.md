@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/S6-decimals-and-percent/08-metric-system/exercises.md
-source_hash: "f0f03f78"
+source_hash: "d83337fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy viết mỗi lượng thành một số thập phân của đơn vị lớn
 :::
 
 ::: exercise exr:metric-order {level=2}
-Hãy sắp xếp các độ dài sau theo thứ tự từ ngắn nhất đến dài nhất: 1.2 m, 105 cm, 1150 mm, 0.9 m, 1 m và 3 dm.
+Hãy sắp xếp các độ dài sau theo thứ tự từ ngắn nhất đến dài nhất: 1.2 m, 105 cm, 1150 mm, 0.9 m, 1 m 3 dm.
 :::
 
 ::: exercise exr:metric-relay {level=2}

@@ -1,7 +1,7 @@
 ---
 title: Cận trên của Cramér
 source: content/P3-probability-theory/08-large-deviations/03-ldev-upper.md
-source_hash: "8df5ea9b"
+source_hash: "7a3a34e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,9 @@ Lấy infimum của vế phải theo $\theta \ge 0$. Theo phần 3 của @prop:l
 3. Nếu $m \in F$, thì $I(F) = I(m) = 0$, và cận $2$ hiển nhiên đúng. Trong trường hợp còn lại, tập mở $\mathbb{R} \setminus F$ chứa $m$. Đặt $x_+ = \inf (F \cap [m, \infty))$ và $x_- = \sup (F \cap (-\infty, m])$, với $x_+ = \infty$ hoặc $x_- = -\infty$ khi tập tương ứng rỗng. Vì $F$ đóng, $x_+$ và $x_-$ thuộc $F$ khi chúng hữu hạn, và $F \subseteq (-\infty, x_-] \cup [x_+, \infty)$. Theo phần 1 và phần 2,
 $$ \mathbb{P}(S_n / n \in F) \le \mathbb{P}(S_n \le n x_-) + \mathbb{P}(S_n \ge n x_+) \le e^{-n I(x_-)} + e^{-n I(x_+)} \le 2 e^{-n I(F)} , $$
 trong đó một số hạng có đầu mút vô hạn bằng $0$.
+:::
+
+::: lean thm:ldev-upper
 :::
 
 Chứng minh ngắn, nhưng nó cho nhiều hơn một giới hạn: cận đúng với mỗi $n$, với hằng số $1$ trong phần 1 và phần 2 và hằng số $2$ trong phần 3. Vậy đây là một sự bảo đảm mà một chương trình hay một nhà thống kê có thể dùng cho một mẫu hữu hạn. Với con xúc xắc, nó nói rằng $1000$ lần gieo có trung bình bằng $4$ trở lên với xác suất không quá $1.6 \times 10^{-19}$.

@@ -50,9 +50,9 @@ ALT = ("Axes with the time t from 0 to 6 across and the error x up, from -0.5 to
 
 @figure("c24-fbck-integral", size=(4.25, 2.0), aspect="auto", alt=ALT)
 def integral(a):
-    a.view(-0.7, 6.6, -0.72, 0.1)
+    a.view(-0.7, 6.6, -0.72, 0.17)
     a.axes(0, 6.2, -0.58, 0.06, xlabel="t", ylabel="x", xticks=[2, 4, 6], yticks=[-0.5, 0], yticklabels=["-0.5", "0"],
-           origin=(0, -0.58))
+           origin=(0, -0.58), over=0.05)
     a.segment((0, -0.5), (6.0, -0.5), color="muted", width=0.5, dash="dashed")
     a.segment((0, 0), (6.0, 0), color="muted", width=0.5)
     ts = np.linspace(0, T, 300)

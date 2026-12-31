@@ -1,7 +1,7 @@
 ---
 title: "Các mô hình bão hòa đếm được"
 source: content/F8-model-theory/08-omitting-types/05-omty-small.md
-source_hash: "1db72e6c"
+source_hash: "3194275b"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $$ \mathfrak{M}_{\mathrm{pr}} \longrightarrow \mathfrak{K} \longrightarrow \math
 trong đó các mũi tên là các phép nhúng sơ cấp. Mục 8.6 chỉ ra rằng hai đầu đẳng cấu với nhau khi và chỉ khi $T$ có một mô hình đếm được duy nhất.
 
 ::: example ex:omty-acf-models (Các trường đóng đại số đếm được)
-Đặt $T = \operatorname{ACF}_0$. Theo @prop:mtyp-prime-ideals, các $n$-kiểu trên trường nguyên tố $\mathbb{Q}$ của một mô hình tương ứng với các iđêan nguyên tố của $\mathbb{Q}[x_1, \dots, x_n]$. Mỗi số hữu tỉ là giá trị của một hạng thức không có tham số, nên các kiểu này chính là các kiểu trong $S_n(T)$. Mỗi iđêan được sinh bởi hữu hạn đa thức (@thm:noeth-hilbert-basis), và vành đa thức này đếm được, nên $T$ là nhỏ.
+Đặt $T = \operatorname{ACF}_0$. Theo @prop:mtyp-prime-ideals, các $n$-kiểu trên trường nguyên tố $\mathbb{Q}$ của một mô hình tương ứng với các iđêan nguyên tố của $\mathbb{Q}[x_1, \dots, x_n]$. Mỗi số hữu tỉ định nghĩa được không cần tham số, vì $\frac pq$ là nghiệm duy nhất của $qx = p$. Vậy các kiểu này chính là các kiểu trong $S_n(T)$. Mỗi iđêan được sinh bởi hữu hạn đa thức (@thm:noeth-hilbert-basis), và vành đa thức này đếm được, nên $T$ là nhỏ.
 
 Một trường đóng đại số đặc số $0$ được xác định, sai khác một đẳng cấu, bởi bậc siêu việt của trường ấy trên $\mathbb{Q}$ (@prop:aclo-closed-isomorphic). Một trường đếm được như vậy có một cơ sở siêu việt đếm được. Vậy các mô hình đếm được của $T$ là các trường $K_d$, tức là các bao đóng đại số của $\mathbb{Q}(t_1, \dots, t_d)$ với $d = 0, 1, 2, \dots$, và của $\mathbb{Q}(t_1, t_2, \dots)$ với $d = \aleph_0$. Có $\aleph_0$ trường như vậy. Mô hình nguyên tố là $K_0 = \overline{\mathbb{Q}}$, như trong Mục 8.4. Mô hình bão hòa là $K_{\aleph_0}$, vì một trường đóng đại số là bão hòa khi và chỉ khi bậc siêu việt của trường ấy là vô hạn (@prop:mtyp-acf-saturated). Với $d$ hữu hạn, trường $K_d$ bỏ qua kiểu của $d + 1$ phần tử siêu việt độc lập, và với $d \geq 1$, trường này thực hiện kiểu của $d$ phần tử như vậy.
 :::

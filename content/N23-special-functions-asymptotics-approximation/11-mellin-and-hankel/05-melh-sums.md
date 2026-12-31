@@ -8,7 +8,7 @@ Let $g$ be a function on $(0, \infty)$, and let $\lambda_k \in \mathbb{C}$ and $
 $$ G(x) = \sum_k \lambda_k \, g(\mu_k x) $$ {#eq:melh-harmonic-sum}
 is a **harmonic sum** with the *base function* $g$, the *amplitudes* $\lambda_k$ and the *frequencies* $\mu_k$. The sum $D(x)$ of @sec:melh-opening has $g(x) = e^{-x}$, $\lambda_n = d(n)$ and $\mu_n = n$. The Mellin transform separates $g$ from the numbers $\lambda_k$ and $\mu_k$. The numbers go into a Dirichlet series.
 
-::: theorem thm:melh-harmonic (Transform of a harmonic sum) {lean="none: Mathlib has the transform of a sum of exponentials as hasSum_mellin; the general base function comes with the Lean file of the volume"}
+::: theorem thm:melh-harmonic (Transform of a harmonic sum)
 Let $g$ be locally integrable on $(0, \infty)$, and let $\sigma$ be a real number with
 $$ \int_0^\infty |g(x)| \, x^{\sigma - 1} \, dx < \infty , \qquad \sum_k |\lambda_k| \, \mu_k^{-\sigma} < \infty . $$ {#eq:melh-harmonic-condition}
 
@@ -25,6 +25,9 @@ Hence the series converges absolutely almost everywhere. By @thm:fub-fubini we m
 *Part 2.* For $x \ge \alpha > 0$ we have $|\lambda_k \, g(\mu_k x)| \le C \, |\lambda_k| \, \mu_k^{-\sigma} \max(\alpha^{-\sigma}, x^{-\sigma})$. So on each interval $[\alpha, \beta]$ the series has a convergent majorant, and its sum is continuous.
 :::
 
+::: lean thm:melh-harmonic
+:::
+
 If the conditions hold for all $\sigma$ in an interval $(a, b)$, then $a < \operatorname{Re} s < b$ is in the fundamental strip of $G$. Then @thm:melh-converse applies to $G$, if the product $\Lambda(s) g^*(s)$ is small enough on vertical lines. For $\mu_n = n$ and $\lambda_n = 1$ we have $\Lambda = \zeta$, and @exr:psum-zeta-general of N8 has this case for even Schwartz functions.
 
 The bound for $\zeta$ comes from Chapter 2. For each integer $m \ge 1$ there is a constant $K_m$ with
@@ -33,7 +36,7 @@ Take @thm:eums-zeta with $N = 1$. The first sum is empty. The terms $\frac12$ an
 
 ## Sums over divisors
 
-::: proposition prop:melh-divisors (The sum over divisors) {lean="none: Mathlib has no expansion of a Lambert series at 0"}
+::: proposition prop:melh-divisors (The sum over divisors)
 As $x \to 0+$,
 $$ \sum_{n=1}^\infty d(n) \, e^{-nx} = \frac{\gamma - \ln x}{x} + \frac14 - \frac{x}{144} + O(x^3) . $$ {#eq:melh-divisors}
 :::
@@ -46,6 +49,9 @@ Let $g(x) = e^{-x}$, $\lambda_n = d(n)$, $\mu_n = n$. For each $\sigma > 1$ both
 *The size.* By @eq:melh-zeta-bound with $m = 3$, $|\zeta(s)|^2 \le K_3^2 \, |s|^{12}$ for $-\frac72 \le \operatorname{Re} s \le 2$ and $|t| \ge 1$, where $t = \operatorname{Im} s$. By @cor:eums-vertical, $|\Gamma(s)| \le K |t|^{3/2} e^{-\pi|t|/2}$ in the same region. The product is at most a constant times $|s|^{-2}$.
 
 So $D(x)$ is the sum of the residues at $1$, $0$, $-1$ and $-3$ plus $O(x^{7/2})$. The first three are in @sec:melh-opening. The last one is $-\frac{x^3}{86400}$, and with the error it is $O(x^3)$.
+:::
+
+::: lean prop:melh-divisors
 :::
 
 With larger $M$ we get more terms. For $j \ge 1$ the pole at $1 - 2j$ gives, with $\zeta(1 - 2j) = -\frac{B_{2j}}{2j}$, the term $-\frac{1}{(2j - 1)!} \big( \frac{B_{2j}}{2j} \big)^2 x^{2j-1}$. For each fixed $x$ these terms tend to $\infty$ in modulus, because $|B_{2j}|$ grows like $\frac{2 \, (2j)!}{(2\pi)^{2j}}$. So the full sum of residues diverges. The expansion is asymptotic, in the sense of @def:asxp-expansion, and @thm:melh-converse gives it for each finite $M$ only.

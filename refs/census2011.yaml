@@ -1,0 +1,10 @@
+key: census2011
+type: web
+authors: [U.S. Census Bureau]
+title: "Statistical Abstract of the United States: 2011, Table 1. Population and Area: 1790 to 2000"
+publisher: U.S. Census Bureau
+year: 2010
+url: https://www2.census.gov/library/publications/2010/compendia/statab/130ed/tables/11s0001.pdf
+accessed: 2026-12-29
+open: true
+note: The resident population at each census from 1790 to 2000, with the area and the density. Its counts for 1820, 1840, 1870 to 1940, 1990 and 2000 differ a little from those of Measuring America; for 1870 a footnote names an adjustment for undercounting in southern states.

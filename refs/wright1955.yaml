@@ -1,0 +1,11 @@
+key: wright1955
+type: article
+authors: [E. M. Wright]
+title: A non-linear difference-differential equation
+journal: Journal für die reine und angewandte Mathematik
+volume: 194
+year: 1955
+pages: 66-87
+doi: 10.1515/crll.1955.194.66
+open: false
+note: Studies y'(t) = -a y(t - 1) (1 + y(t)) and proves, as van den Berg and Jaquette report, that the zero solution attracts every solution with y > -1 when a <= 3/2. The text was not opened for this chapter.
