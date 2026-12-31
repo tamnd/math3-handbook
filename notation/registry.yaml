@@ -1088,6 +1088,9 @@ symbols:
         meaning: Lebesgue's curve, the map lambda extended linearly over the gaps of C
       - scope: G27/02-paracompact-spaces
         meaning: 'the long line, a copy of [0, 1) for each countable ordinal'
+      - scope: C24/04-stabilization
+        meaning: 'the gain matrix of a Luenberger observer, with the error matrix A - L C'
+        concept: luenberger-observer
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1313,6 +1316,9 @@ symbols:
         meaning: 'the polynomial ((x + y)^p - x^p - y^p)/p with integer coefficients'
       - scope: C23/02-competing-species
         meaning: 'the product of the three sizes in the May-Leonard system'
+      - scope: C24/04-stabilization
+        meaning: 'the positive definite unknown of the inequality A P + P A^T + B Y + Y^T B^T < 0, with K = Y P^{-1}'
+        concept: stabilizability
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1699,6 +1705,9 @@ symbols:
         meaning: 'the area of a segment of a parabola'
       - scope: C23/02-competing-species
         meaning: 'the sum of the three sizes in the May-Leonard system'
+      - scope: C24/04-stabilization
+        meaning: 'the set of the stabilizing static gains of a loop with one input and one output'
+        concept: static-output-feedback
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -6554,6 +6563,10 @@ symbols:
     meaning: the module over F[x] of an operator T
     concept: module-of-operator
     volume: A2
+    local:
+      - scope: C24/04-stabilization
+        meaning: 'the Gramian of the pair (-A, B) on [0, T], used in the gain -B^T V_T^{-1} of Kleinman and Bass'
+        concept: stabilizability
   - latex: 'Z(.)'
     meaning: the cyclic subspace of a vector v under T
     concept: cyclic-subspace
@@ -8379,6 +8392,9 @@ symbols:
     local:
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the sum Z_1^2 + \dots + Z_k^2 of squares of independent standard normal numbers'
+      - scope: C24/04-stabilization
+        meaning: 'the unknown Y = K P of the inequality A P + P A^T + B Y + Y^T B^T < 0'
+        concept: stabilizability
   - latex: 'T'
     meaning: the upper triangular matrix of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -9467,6 +9483,9 @@ symbols:
         meaning: 'the transform of a signal, the sum of x[n] e^{-in omega} over n, as hat x(omega)'
       - scope: C23/02-competing-species
         meaning: 'the break-even prey level of the predator'
+      - scope: C24/04-stabilization
+        meaning: 'the state of a Luenberger observer, an estimate of the state x'
+        concept: luenberger-observer
   # P2 Statistics, Chapter 6
   - latex: 'H_1'
     meaning: the alternative hypothesis of a test, the statement that the parameter lies in the set Theta_1
@@ -11779,6 +11798,9 @@ symbols:
         meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
       - scope: C23/01-single-population
         meaning: 'the size at which the Beverton-Holt map halves its growth factor'
+      - scope: C24/04-stabilization
+        meaning: 'the matrix of the closed loop of a plant with an observer, in the coordinates (x, e)'
+        concept: separation-principle
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -12406,6 +12428,9 @@ symbols:
         concept: compact-operator
       - scope: C23/01-single-population
         meaning: 'the carrying capacity of a population'
+      - scope: C24/04-stabilization
+        meaning: 'the gain matrix of a state feedback u = K x, with the matrix A + B K of the closed loop'
+        concept: pole-placement
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -13304,6 +13329,9 @@ symbols:
         concept: frobenius-kernel
       - scope: D15/06-streaming-sketches
         meaning: 'the length of a stream'
+      - scope: C24/04-stabilization
+        meaning: 'the matrix of the closed loop of a plant with a dynamic controller'
+        concept: dynamic-output-feedback
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -13536,6 +13564,9 @@ symbols:
         concept: milne-problem
       - scope: N24/11-index-theorems
         meaning: 'the reflection on L^2(\mathbb{T}), (Jf)(z) = z^{-1} f(z^{-1})'
+      - scope: C24/04-stabilization
+        meaning: 'the gain of a static output feedback u = J y'
+        concept: static-output-feedback
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -18749,6 +18780,9 @@ symbols:
     local:
       - scope: P8/06-random-matrices
         meaning: 'the mean of the random table A of a network'
+      - scope: C24/04-stabilization
+        meaning: 'the matrix [A 0; C 0] of a plant with the integral z of its error added to the state'
+        concept: integral-action
   # N11 Elliptic Equations, Chapter 10
   - latex: 'A : D^2 u'
     meaning: the sum of the products of the coefficients a_ij and the second derivatives of u
