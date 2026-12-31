@@ -33,7 +33,7 @@ $$
 Put $\alpha = (1 - (\Delta - 1)\lambda)/((1 + \lambda) n)$. Then $0 < \alpha \le 1$, and @thm:mcmc-path-coupling with $D \le n$ gives the bound.
 :::
 
-The condition is $\lambda < 1/(\Delta - 1)$ for $\Delta \ge 2$. @sec:mcmc-known compares it with the true threshold of the model, which is about $e/(\Delta - 2)$ for large $\Delta$.
+The condition is $\lambda < 1/(\Delta - 1)$ for $\Delta \ge 2$. @sec:mcmc-known compares it with the uniqueness threshold $\lambda_c(\Delta)$, which is about $e/(\Delta - 2)$ for large $\Delta$.
 
 ::: example ex:mcmc-hardcore-p3 (The path with three vertices)
 Let $G$ be the path $1, 2, 3$ with the middle vertex $2$, and $\lambda = \frac12$. The independent sets $\emptyset$, $\{1\}$, $\{2\}$, $\{3\}$, $\{1, 3\}$ have the weights $1, \frac12, \frac12, \frac12, \frac14$, so $Z = \frac{11}{4}$ and $\pi = (\frac{4}{11}, \frac{2}{11}, \frac{2}{11}, \frac{2}{11}, \frac{1}{11})$. In this order the transition matrix is

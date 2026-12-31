@@ -27,7 +27,7 @@ assert MEET - 8 == -3 and UP8[MEET] == 0 and UP8[MEET:] == LO8[MEET:] and UP8[-1
 
 ALT = ("Four rows, one for each round, labelled T = 1, T = 2, T = 4 and T = 8 from top to bottom, over a common "
        "time axis from -8 to 0. Light lines mark the levels 0 and 4 in each row, with the numbers 0 and 4 at the "
-       "left of the last row. In each row two lines run from the time -T to the time 0: the upper line is the "
+       "left end of each row. In each row two lines run from the time -T to the time 0: the upper line is the "
        "number of spins +1 of the top copy, which starts at 4, and the lower, dashed line is that of the bottom "
        "copy, which starts at 0. In the first three rows the lines end apart. In the last row the upper line "
        "falls step by step from 4 to 0 by the time -3, where a dot marks the meeting. From there both lines run "
@@ -52,8 +52,8 @@ def draw(c):
         c.path([(t, y0 + SCALE * b) for t, b in zip(ts, lo)], color="series2", width=style.CURVE, dash="dashed")
         if T == 8:
             c.point((-3, y0), r=2.4)
-    c.label((-8.2, bottom + 4 * SCALE), "4", pos="left", size="footnotesize", gap=3.0)
-    c.label((-8.2, bottom), "0", pos="left", size="footnotesize", gap=3.0)
+        c.label((-T - 0.2, y0 + 4 * SCALE), "4", pos="left", size="footnotesize", gap=3.0)
+        c.label((-T - 0.2, y0), "0", pos="left", size="footnotesize", gap=3.0)
     for t in range(-8, 1):
         c.segment((t, bottom - 0.12), (t, bottom - 0.02), color="muted", width=style.CTRL)
         c.label((t, bottom - 0.12), str(t), pos="below", size="footnotesize", gap=2.0)

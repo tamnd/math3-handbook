@@ -23,7 +23,7 @@ Show that $\lambda_c(3) = 4$ and $\lambda_c(4) = \frac{27}{16}$. For $\Delta = 4
 :::
 
 ::: exercise exr:mcmc-lean {level=2 lean=true}
-Let $0 \le p, q \le 1$ with $p + q > 0$. The chain on two states with $P(0, 1) = p$ and $P(1, 0) = q$ has the stationary law $\big(\frac{q}{p + q}, \frac{p}{p + q}\big)$. Prove this in Lean.
+Let $0 \le p, q \le 1$ with $p + q > 0$. The chain on two states with $P(0, 1) = p$ and $P(1, 0) = q$ has the stationary law $\big(\frac{q}{p + q}, \frac{p}{p + q}\big)$. Prove this in Lean. The Lean statement is the equation $\pi P = \pi$ for this vector; that its entries are nonnegative and add up to $1$ is clear.
 
 ```lean
 import Mathlib
@@ -58,7 +58,7 @@ Take the hardcore model with $\lambda = 1$ on $K_{n, n}$.
 
 1. For $n = 1$, compute $d(t)$ for $t = 1, 2, 3$, and show that $t_{\mathrm{mix}}(\frac14) = 3$.
 2. Find the least $n$ for which the bound of @prop:mcmc-bipartite-bottleneck is larger than $10^6$.
-3. For a general $\lambda$, show that the bound is at least $\frac12 (1 + \lambda)^n$ when $(1 + \lambda)^n \ge 2$.
+3. For a general $\lambda > 0$ and $n \ge 1$, show that the bound is at least $\frac12 (1 + \lambda)^n$.
 :::
 
 ::: exercise exr:mcmc-forward {level=2}
@@ -114,7 +114,7 @@ $$
 $$
 
 1. Show that the colouring at each time is uniform, and that given the colour of a vertex $v$ the subtrees of its children have independent colourings, with each child uniform on the other $k - 1$ colours.
-2. Say that the children of $v$ avoid a colour at the time $t$ if some colour other than that of $v$ is on none of them. Let $v$ have the height $i \ge 1$, and let $\gamma > 1$. Show by induction on $i$ that the children of $v$ avoid a colour in a time interval of length $T_i$ with the chance at most $\frac{1}{10(k - 1)}$. Cut the interval into pieces of length $T_{i-1}$, bound the chance for one piece and one colour by a product over the children, and use Markov's inequality on the number of bad pieces.
+2. Say that the children of $v$ avoid a colour at the time $t$ if some colour other than that of $v$ is on none of them. Let $v$ have the height $i \ge 1$, and let $\gamma > 1$. Show by induction on $i$ that, given the colour of $v$ at the start, the children of $v$ avoid a colour in a time interval of length $T_i$ with the chance at most $\frac{1}{10(k - 1)}$. Cut the interval into pieces of length $T_{i-1}$, bound the chance for one piece and one colour by a product over the children, and use Markov's inequality on the number of bad pieces.
 3. Conclude that the root keeps its colour up to the time $T_h$ with the chance at least $1 - \frac{1}{10(k - 1)}$, and that $d(T_h) > \frac13$. Show that $T_h$ is at least a power of $n$ whose exponent grows like $9b/(10 (k - 1) \ln b)$.
 :::
 

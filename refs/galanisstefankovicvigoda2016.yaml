@@ -10,4 +10,4 @@ pages: 500-559
 doi: 10.1017/s0963548315000401
 url: https://arxiv.org/abs/1203.2226
 open: true
-note: Proves that for the hardcore model with λ above the uniqueness threshold on graphs of maximum degree Δ the partition function has no polynomial-time approximation scheme unless NP = RP.
+note: Proves that for the hardcore model with λ above the uniqueness threshold on graphs of maximum degree Δ, and for the antiferromagnetic Ising model in its non-uniqueness range, the partition function has no polynomial-time approximation scheme unless NP = RP.

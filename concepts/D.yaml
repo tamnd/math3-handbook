@@ -8782,7 +8782,7 @@
 - id: glauber-dynamics
   term:
     en: Glauber dynamics
-    vi: động lực Glauber
+    vi: động lực học Glauber
   home: D15/09-markov-chain-monte-carlo/02-mcmc-rules
   prerequisites: [markov-chain, reversible-chain]
 - id: hardcore-model
@@ -8823,7 +8823,7 @@
 - id: uniqueness-threshold
   term:
     en: uniqueness threshold
-    vi: ngưỡng duy nhất
+    vi: ngưỡng tính duy nhất
   home: D15/09-markov-chain-monte-carlo/08-mcmc-known
   prerequisites: [hardcore-model]
 # D13 Posets, Lattices and Matroids, Chapter 11
