@@ -1,12 +1,12 @@
 ---
 title: "Tóm tắt"
 source: content/G25-incidence-geometry-and-buildings/03-projective-space-axioms/summary.md
-source_hash: "2c96f868"
+source_hash: "985e1d69"
 translator: agent
 reviewed_by: ""
 ---
 
-- Một không gian xạ ảnh tổng hợp có các điểm và các đường thẳng với ba tiên đề. Hai điểm nằm trên một đường thẳng. Một đường thẳng cắt hai cạnh của một tam giác, không tại đỉnh chung của hai cạnh đó, thì cắt cạnh thứ ba. Mỗi đường thẳng có ít nhất ba điểm (@def:vebl-space, @lem:vebl-triangle). Các không gian con có số chiều $1$ và $2$ của một không gian vectơ cho một không gian như vậy (@prop:vebl-linear).
+- Một không gian xạ ảnh tổng hợp có các điểm và các đường thẳng với ba tiên đề. Hai điểm khác nhau nằm trên đúng một đường thẳng. Một đường thẳng cắt hai cạnh của một tam giác, không tại đỉnh chung của hai cạnh đó, thì cắt cạnh thứ ba. Mỗi đường thẳng có ít nhất ba điểm (@def:vebl-space, @lem:vebl-triangle). Các không gian con có số chiều $1$ và $2$ của một không gian vectơ cho một không gian như vậy (@prop:vebl-linear).
 - Nếu $U$ là một không gian con khác rỗng và $P$ là một điểm nằm ngoài $U$, thì $\langle U, P \rangle$ là hợp của các đường thẳng từ $P$ đến các điểm của $U$ (@lem:vebl-join). Vậy các cơ sở có tính chất như trong đại số tuyến tính, và mỗi không gian con có một số chiều (@thm:vebl-basis).
 - Với các không gian con có số chiều hữu hạn, $\dim U + \dim W = \dim \langle U, W \rangle + \dim (U \cap W)$, trong đó tập rỗng có số chiều $-1$ (@thm:vebl-dimension-formula). Mỗi đường thẳng cắt mỗi siêu phẳng (@prop:vebl-hyperplane).
 - Trong một không gian có số chiều ít nhất là $3$, hình Desargues luôn khép kín, kể cả với hai tam giác trong một mặt phẳng (@thm:vebl-desargues). Vậy một mặt phẳng là một phần của một không gian như vậy khi và chỉ khi nó là một mặt phẳng trên một vành chia (@cor:vebl-embedding).
@@ -27,4 +27,4 @@ reviewed_by: ""
 | $\Gamma(C, H)$ | các phép cộng tuyến cố định mỗi điểm của $H$ và mỗi đường thẳng qua $C$ | @sec:vebl-central |
 | $T$, $T_C$ | các phép elation với trục $H$, và các phép elation với tâm $C$, mỗi tập cùng với $1$ | @sec:vebl-veblen-young |
 | $T_k$ | hợp của các nhóm $T_C$ với $C$ nằm trên đường thẳng $k$ | @sec:vebl-veblen-young |
-| $K$ | các tự đồng cấu của $T$ giữ nguyên mỗi $T_C$ | @sec:vebl-veblen-young |
+| $K$ | các tự đồng cấu của $T$ biến mỗi $T_C$ vào chính nó | @sec:vebl-veblen-young |

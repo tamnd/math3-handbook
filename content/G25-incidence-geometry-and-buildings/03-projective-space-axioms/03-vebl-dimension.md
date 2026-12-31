@@ -71,7 +71,7 @@ Let $V$ be a right vector space over a division ring. If $V'$ is a linear subspa
 The line through two points of $V'$ is contained in $V'$. So the points of $V'$ form a subspace. Conversely, let $U$ be a subspace of $\mathbf{P}(V)$, and let $V'$ be the set of the vectors $v$ with $v = 0$ or $[v] \in U$. It contains all multiples of its elements. If $[u]$ and $[v]$ are different points of $U$, then $[u + v]$ is on their line, so $u + v \in V'$. If they are equal, then $u + v$ is a multiple of $u$. So $V'$ is a linear subspace. This gives a bijection between the subspaces of $\mathbf{P}(V)$ and the linear subspaces of $V$, and it keeps inclusion. So the smallest subspace that contains some points $[v_i]$ belongs to the smallest linear subspace that contains the vectors $v_i$. In other words, the points $[v_i]$ generate $U$ if and only if the vectors $v_i$ span $V'$. So bases correspond to bases, with the same number of elements.
 :::
 
-So the letter $n$ in $\mathbf{P}^n(D)$ is the dimension of this section.
+So the letter $n$ in $\mathbf{P}^n(D)$ is the dimension in the sense of this section.
 
 ## Joins and meets
 

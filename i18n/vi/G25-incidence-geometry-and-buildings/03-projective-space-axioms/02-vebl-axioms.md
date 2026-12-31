@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các tiên đề của một không gian là gì? Hai điểm bất kỳ phải có một đường thẳng nối chúng. Hai đường thẳng không nhất thiết cắt nhau, vì không gian có các đường thẳng chéo nhau. Nhưng hai đường thẳng trong một mặt phẳng phải cắt nhau, và đây là chỗ khó. Các tiên đề chỉ nói về điểm và đường thẳng, và từ "mặt phẳng" không có ở đó. Lối thoát là nói rằng hai đường thẳng nằm trong một mặt phẳng bằng cách dùng các đường thẳng khác. Hãy xem @fig:vebl-axiom. Nếu các đường thẳng $AB$ và $CE$ có một điểm chung, thì cả bốn điểm nằm trong một mặt phẳng, và vậy $AC$ và $BE$ cũng phải cắt nhau.
+Các tiên đề của một không gian là gì? Hai điểm bất kỳ phải có một đường thẳng nối chúng. Hai đường thẳng không nhất thiết cắt nhau, vì không gian có các đường thẳng chéo nhau. Nhưng hai đường thẳng trong một mặt phẳng phải cắt nhau, và đây là chỗ khó. Các tiên đề chỉ nói về điểm và đường thẳng, và từ "mặt phẳng" không có ở đó. Cách giải quyết là diễn đạt việc hai đường thẳng nằm trong một mặt phẳng bằng các đường thẳng khác. Hãy xem @fig:vebl-axiom. Nếu các đường thẳng $AB$ và $CE$ có một điểm chung, thì cả bốn điểm nằm trong một mặt phẳng, nên $AC$ và $BE$ cũng phải cắt nhau.
 
 ::: figure fig:vebl-axiom {fig=g25-vebl-axiom width=0.85}
 Trái: tiên đề V2. Nếu $AB$ và $CE$ cắt nhau, thì $AC$ và $BE$ cắt nhau. Phải: dạng mà ta dùng nhiều nhất. Một đường thẳng cắt hai cạnh của một tam giác $PQR$ tại các điểm khác nhau không phải là $P$ thì cũng cắt cạnh thứ ba $QR$.
@@ -24,7 +24,7 @@ Tiên đề V2 là **tiên đề Veblen-Young**.
 
 Theo V1, hai đường thẳng khác nhau có nhiều nhất một điểm chung. Ta nói rằng hai đường thẳng cắt nhau nếu chúng có một điểm chung. Vậy một đường thẳng cắt chính nó.
 
-Nếu bốn điểm của V2 nằm trên một đường thẳng, thì V2 không nói gì mới. Nếu đúng ba điểm trong số đó nằm trên một đường thẳng, thì một trong hai đường thẳng $AC$ và $BE$ là đường thẳng này, và đường thẳng kia có một trong ba điểm đó. Vậy hai đường thẳng $AC$ và $BE$ cắt nhau, và V2 nói về bốn điểm mà không có ba điểm nào nằm trên một đường thẳng.
+Nếu bốn điểm của V2 nằm trên một đường thẳng, thì V2 không nói gì mới. Nếu đúng ba điểm trong số đó cùng nằm trên một đường thẳng, thì một trong hai đường thẳng $AC$ và $BE$ là đường thẳng này, và đường thẳng kia có một trong ba điểm đó. Vậy hai đường thẳng $AC$ và $BE$ cắt nhau, và V2 nói về bốn điểm mà không có ba điểm nào nằm trên một đường thẳng.
 
 ::: proposition prop:vebl-linear (Không gian của một không gian vectơ) {lean="none: this library has not stated it yet"}
 Cho $V$ là một không gian vectơ phải trên một vành chia $D$. Cho các điểm của $\mathbf{P}(V)$ là các không gian con có số chiều $1$ của $V$, và cho các đường thẳng của nó là các không gian con có số chiều $2$, mỗi không gian con được xem là tập các điểm của nó. Khi đó $\mathbf{P}(V)$ là một không gian xạ ảnh tổng hợp.
@@ -50,7 +50,7 @@ $\mathbf{P}^3(\mathbb{F}_2)$ có $15$ điểm và $35$ đường thẳng. @fig:v
 - $4$ đường thẳng qua ba điểm cạnh của một mặt, như $\{3, 5, 6\}$;
 - $6$ đường thẳng qua hai mặt và một cạnh, như $\{7, 11, 12\}$.
 
-Tổng là $6 + 12 + 4 + 3 + 4 + 6 = 35$. Hai loại cuối không thẳng trong hình vẽ. Mỗi mặt mang bảy điểm và bảy đường thẳng, và đây là một mặt phẳng Fano. Không gian có $15$ mặt phẳng, và mỗi mặt phẳng là một mặt phẳng Fano. Có một mặt phẳng với mỗi phương trình $ax + by + cz + dw = 0$ có các hệ số không đồng thời bằng $0$.
+Tổng là $6 + 12 + 4 + 3 + 4 + 6 = 35$. Hai loại cuối không thẳng trong hình vẽ. Mỗi mặt mang bảy điểm và bảy đường thẳng, và đây là một mặt phẳng Fano. Không gian có $15$ mặt phẳng, và mỗi mặt phẳng là một mặt phẳng Fano. Mỗi phương trình $ax + by + cz + dw = 0$ với các hệ số không đồng thời bằng $0$ cho đúng một mặt phẳng.
 :::
 
 ::: figure fig:vebl-fifteen {fig=g25-vebl-fifteen width=0.8}
@@ -78,10 +78,10 @@ Một mặt phẳng xạ ảnh là một không gian xạ ảnh tổng hợp. Ng
 :::
 
 ::: proof
-Trong một mặt phẳng xạ ảnh, hai đường thẳng bất kỳ cắt nhau, nên V2 đúng. V1 là P1, và theo @thm:rpp-counts, mỗi đường thẳng có ít nhất ba điểm. Ngược lại, cho hai đường thẳng bất kỳ cắt nhau, và cho $k \ne m$ là hai đường thẳng có điểm chung $O$. V1 cho P1, và hai đường thẳng khác nhau có đúng một điểm chung, và đây là P2. Theo V3, có hai điểm $A, B \ne O$ trên $k$ và hai điểm $A', B' \ne O$ trên $m$. Một đường thẳng chứa ba trong bốn điểm này thì chứa hai điểm của $k$ hoặc hai điểm của $m$, nên đường thẳng đó là $k$ hoặc $m$. Nhưng $k$ không chứa $A'$ và không chứa $B'$, và $m$ không chứa $A$ và không chứa $B$. Vậy không có ba điểm nào trong bốn điểm này nằm trên một đường thẳng, và đây là P3.
+Trong một mặt phẳng xạ ảnh, hai đường thẳng bất kỳ cắt nhau, nên V2 đúng. V1 là P1, và theo @thm:rpp-counts, mỗi đường thẳng có ít nhất ba điểm. Ngược lại, cho hai đường thẳng bất kỳ cắt nhau, và cho $k \ne m$ là hai đường thẳng có điểm chung $O$. V1 cho P1, và hai đường thẳng khác nhau có đúng một điểm chung, và đây là P2. Theo V3, có hai điểm $A, B \ne O$ trên $k$ và hai điểm $A', B' \ne O$ trên $m$. Một đường thẳng chứa ba trong bốn điểm này thì chứa hai điểm của $k$ hoặc hai điểm của $m$, nên đường thẳng đó là $k$ hoặc $m$. Nhưng $k$ không chứa $A'$ và không chứa $B'$, và $m$ không chứa $A$ và không chứa $B$. Vậy không có ba điểm nào trong bốn điểm này cùng nằm trên một đường thẳng, và đây là P3.
 :::
 
-Một tập có một điểm và không có đường thẳng nào cũng là một không gian xạ ảnh tổng hợp, và tập rỗng và một đường thẳng có ít nhất ba điểm cũng vậy. Các trường hợp nhỏ này trông lạ, nhưng chúng giúp ta nói ngắn hơn về sau: khi đó mỗi không gian con của một không gian là một không gian.
+Một tập có một điểm và không có đường thẳng nào cũng là một không gian xạ ảnh tổng hợp. Tập rỗng cũng vậy, và một đường thẳng có ít nhất ba điểm cũng vậy. Các trường hợp nhỏ này trông lạ, nhưng chúng giúp ta nói ngắn hơn về sau: khi đó mỗi không gian con của một không gian là một không gian.
 
 ::: check chk:vebl-axioms
 1. $\mathbf{P}^3(\mathbb{F}_3)$ có bao nhiêu điểm và bao nhiêu đường thẳng?

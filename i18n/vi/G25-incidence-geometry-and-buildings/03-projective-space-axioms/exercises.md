@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G25-incidence-geometry-and-buildings/03-projective-space-axioms/exercises.md
-source_hash: "d709d0e0"
+source_hash: "1b267ddc"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trong $\mathbf{P}^3(\mathbb{F}_3)$, cho $k$ là đường thẳng qua $[1 : 0 : 
 Lấy các điểm và các đường thẳng của không gian afin $\mathbb{F}_2^3$. Mỗi đường thẳng có hai điểm.
 
 1. Các tiên đề nào trong số V1, V2 và V3 đúng?
-2. Bây giờ thêm một điểm mới cho mỗi hướng, và đặt điểm mới đó trên mỗi đường thẳng có hướng này. Các điểm mới của các hướng trong một mặt phẳng tạo thành một đường thẳng mới. Bây giờ có bao nhiêu điểm và bao nhiêu đường thẳng?
+2. Bây giờ thêm một điểm mới cho mỗi phương, và đặt điểm mới đó trên mỗi đường thẳng có phương này. Các điểm mới của các phương trong một mặt phẳng tạo thành một đường thẳng mới. Bây giờ có bao nhiêu điểm và bao nhiêu đường thẳng?
 :::
 
 ::: exercise exr:vebl-join-dimension {level=1}
@@ -68,14 +68,14 @@ Cho $\mathcal{P}$ là một không gian xạ ảnh tổng hợp có số chiều
 
 1. Chứng minh rằng mọi đường thẳng có $q + 1$ điểm.
 2. Chứng minh rằng $\mathcal{P}$ có $1 + q + q^2 + \dots + q^d$ điểm.
-3. Cho $d = 3$, và cho $A_1, A_2, A_3, A_4$ là một cơ sở. Cho $H_i$ là mặt phẳng qua ba điểm $A_j$ với $j \ne i$. Có bao nhiêu điểm không nằm trong mặt phẳng nào trong bốn mặt phẳng này, và có bao nhiêu điểm nằm trong đúng một, hai hoặc ba mặt phẳng trong số đó? So sánh các số với $q = 2$ với @fig:vebl-fifteen.
+3. Cho $d = 3$, và cho $A_1, A_2, A_3, A_4$ là một cơ sở. Cho $H_i$ là mặt phẳng qua ba điểm $A_j$ với $j \ne i$. Có bao nhiêu điểm không nằm trong mặt phẳng nào trong bốn mặt phẳng này, và có bao nhiêu điểm nằm trong đúng một, hai hoặc ba mặt phẳng trong số đó? So sánh các số ứng với $q = 2$ với @fig:vebl-fifteen.
 :::
 
 ::: exercise exr:vebl-converse {level=2}
 Cho $\mathcal{P}$ là một không gian xạ ảnh tổng hợp.
 
 1. Cho $k$, $l$ và $m$ là ba đường thẳng khác nhau, và cho hai đường thẳng bất kỳ trong số đó cắt nhau. Chứng minh rằng ba đường thẳng này nằm trong một mặt phẳng, hoặc có một điểm chung.
-2. Cho $PQR$ và $P'Q'R'$ là các tam giác trong hai mặt phẳng khác nhau. Cho $PQ$ cắt $P'Q'$, cho $PR$ cắt $P'R'$, và cho $QR$ cắt $Q'R'$. Giả sử rằng $PP'$, $QQ'$ và $RR'$ là ba đường thẳng khác nhau. Chứng minh rằng ba đường thẳng này đi qua một điểm. Đây là đảo của định lý Desargues cho cái lều.
+2. Cho $PQR$ và $P'Q'R'$ là các tam giác trong hai mặt phẳng khác nhau. Giả sử $PQ$ cắt $P'Q'$, $PR$ cắt $P'R'$, và $QR$ cắt $Q'R'$. Giả sử rằng $PP'$, $QQ'$ và $RR'$ là ba đường thẳng khác nhau. Chứng minh rằng ba đường thẳng này cùng đi qua một điểm. Đây là định lý đảo của định lý Desargues cho cái lều.
 :::
 
 ::: exercise exr:vebl-complex-spread {level=2}
@@ -97,7 +97,7 @@ Dùng `Spreads` và `Packings` của examples/G25/spaces.
 ::: exercise exr:vebl-not-a-space {level=2}
 Vào ngày 1, mười lăm nữ sinh đi theo các hàng
 $$ \{1, 8, 15\}, \quad \{2, 3, 5\}, \quad \{4, 9, 13\}, \quad \{6, 12, 14\}, \quad \{7, 10, 11\} . $$
-Vào mỗi ngày mới, mỗi nữ sinh từ $1$ đến $7$ đứng vào chỗ của nữ sinh tiếp theo, và sau $7$ là $1$. Các nữ sinh từ $8$ đến $14$ làm như vậy, và sau $14$ là $8$. Nữ sinh $15$ giữ nguyên chỗ của mình. Vậy ngày 2 bắt đầu với các hàng $\{2, 9, 15\}$ và $\{3, 4, 6\}$.
+Vào mỗi ngày mới, mỗi số $i$ từ $1$ đến $7$ được thay bằng số tiếp theo, và sau $7$ là $1$. Các số từ $8$ đến $14$ cũng vậy, và sau $14$ là $8$. Nữ sinh $15$ giữ nguyên chỗ của mình. Vậy ngày 2 bắt đầu với các hàng $\{2, 9, 15\}$ và $\{3, 4, 6\}$.
 
 1. Chứng minh rằng đây là một lời giải của câu đố.
 2. Tìm các hàng chứa $1, 2$ và chứa $8, 14$, rồi tìm các hàng chứa $1, 8$ và chứa $2, 14$. Các hàng này cho biết gì về V2?
@@ -131,7 +131,7 @@ Một tập các đường thẳng rời nhau của một không gian được g
 :::
 
 ::: exercise exr:vebl-three-points {level=3}
-Cho $\mathcal{P}$ là một không gian xạ ảnh tổng hợp trong đó mỗi đường thẳng có đúng ba điểm. Số chiều có thể là bất kỳ. Cho $V$ gồm các điểm và một ký hiệu thêm $0$. Ta định nghĩa một phép cộng trên $V$. Cho $0 + A = A + 0 = A$ và $A + A = 0$. Với hai điểm $A \ne B$, cho $A + B$ là điểm thứ ba của đường thẳng $AB$.
+Cho $\mathcal{P}$ là một không gian xạ ảnh tổng hợp trong đó mỗi đường thẳng có đúng ba điểm. Số chiều có thể là bất kỳ. Cho $V$ gồm các điểm và một ký hiệu mới $0$. Ta định nghĩa một phép cộng trên $V$. Đặt $0 + A = A + 0 = A$ và $A + A = 0$. Với hai điểm $A \ne B$, cho $A + B$ là điểm thứ ba của đường thẳng $AB$.
 
 1. Chứng minh rằng $(A + B) + C = A + (B + C)$ với mọi $A, B, C \in V$. Bạn cần V2 ở đâu?
 2. Chứng minh rằng $V$ là một không gian vectơ trên $\mathbb{F}_2$, và $\mathcal{P} = \mathbf{P}(V)$.
@@ -149,8 +149,8 @@ Cho $\mathcal{P}$ là một không gian xạ ảnh tổng hợp có số chiều
 
 ## Cùng trao đổi
 
-- Desargues là một tiên đề cho các mặt phẳng và là một định lý cho các không gian. Một mặt phẳng thiếu điều gì mà một không gian có?
-- Tiên đề V2 nói về hai đường thẳng trong một mặt phẳng, nhưng từ "mặt phẳng" không xuất hiện trong tiên đề này. Bạn sẽ giải thích tiên đề này cho một người bạn với bốn cây bút chì như thế nào?
+- Tính chất Desargues là một tiên đề đối với mặt phẳng và là một định lý đối với không gian. Một mặt phẳng thiếu điều gì mà một không gian có?
+- Tiên đề V2 nói về hai đường thẳng trong một mặt phẳng, nhưng từ "mặt phẳng" không xuất hiện trong tiên đề này. Bạn sẽ dùng bốn cây bút chì để giải thích tiên đề này cho một người bạn như thế nào?
 - Một đường thẳng có bảy điểm là một không gian xạ ảnh tổng hợp, nhưng không có không gian có số chiều ba nào có các đường thẳng với bảy điểm. Ở đâu trong chương, số điểm trên một đường thẳng trở thành một lũy thừa nguyên tố?
 - *Dạy lại cho người khác.* Dựng cái lều của @fig:vebl-tent từ ba que, và đánh dấu hai tam giác trên các que bằng dây. Để người nghe tìm các điểm $X$, $Y$ và $Z$ bằng một cây thước trước khi bạn nói vì sao ba điểm này nằm trên một đường thẳng.
 - Dự án: Viết một chương trình tìm các lời giải của câu đố về mười lăm nữ sinh, và kiểm tra V2 với mỗi lời giải. Bạn tìm thấy $\mathbf{P}^3(\mathbb{F}_2)$ thường xuyên đến mức nào?

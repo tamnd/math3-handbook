@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A synthetic projective space has points and lines with three axioms. Two points are on one line. A line that meets two sides of a triangle, not at their common corner, meets the third side. Each line has at least three points (@def:vebl-space, @lem:vebl-triangle). The subspaces of dimension $1$ and $2$ of a vector space give one (@prop:vebl-linear).
+- A synthetic projective space has points and lines with three axioms. Two different points are on exactly one line. A line that meets two sides of a triangle, not at their common corner, meets the third side. Each line has at least three points (@def:vebl-space, @lem:vebl-triangle). The subspaces of dimension $1$ and $2$ of a vector space give one (@prop:vebl-linear).
 - If $U$ is a nonempty subspace and $P$ a point outside, then $\langle U, P \rangle$ is the union of the lines from $P$ to the points of $U$ (@lem:vebl-join). So bases behave as in linear algebra, and each subspace has a dimension (@thm:vebl-basis).
 - For subspaces of finite dimension $\dim U + \dim W = \dim \langle U, W \rangle + \dim (U \cap W)$, where the empty set has the dimension $-1$ (@thm:vebl-dimension-formula). Each line meets each hyperplane (@prop:vebl-hyperplane).
 - In a space of dimension at least $3$ the figure of Desargues always closes, also for two triangles in one plane (@thm:vebl-desargues). So a plane is a part of such a space if and only if it is a plane over a division ring (@cor:vebl-embedding).

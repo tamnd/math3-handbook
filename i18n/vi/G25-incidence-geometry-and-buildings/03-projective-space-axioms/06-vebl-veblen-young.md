@@ -6,12 +6,12 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bây giờ ta có thể nói các tiên đề V1, V2 và V3 mô tả điều gì. Trong số chiều ít nhất là $3$, chúng mô tả các không gian $\mathbf{P}(V)$ và không gì khác. Đây là @thm:vebl-veblen-young ở cuối mục. Ta chép lại chứng minh của @thm:dsrg-coordinates, với một siêu phẳng ở vô cực thay cho đường thẳng ở vô cực. Mọi bước khó đã được làm xong trong các mặt phẳng.
+Bây giờ ta có thể nói các tiên đề V1, V2 và V3 mô tả điều gì. Khi số chiều ít nhất là $3$, chúng mô tả các không gian $\mathbf{P}(V)$ và không gì khác. Đây là @thm:vebl-veblen-young ở cuối mục. Ta làm lại chứng minh của @thm:dsrg-coordinates, với một siêu phẳng ở vô cực thay cho đường thẳng ở vô cực. Mọi bước khó đã được làm xong trong các mặt phẳng.
 
-Cho số chiều của $\mathcal{P}$ ít nhất là $3$. Ta chọn một siêu phẳng $H$ và một điểm $O$ không thuộc $H$. Với $C \in H$, cho $T_C = \Gamma(C, H)$, và cho $T$ là hợp của mọi $T_C$. Các phần tử của $T$ là các phép elation với trục $H$, cùng với phép đồng nhất. Kế hoạch:
+Giả sử số chiều của $\mathcal{P}$ ít nhất là $3$. Ta chọn một siêu phẳng $H$ và một điểm $O$ không thuộc $H$. Với $C \in H$, cho $T_C = \Gamma(C, H)$, và cho $T$ là hợp của mọi $T_C$. Các phần tử của $T$ là các phép elation với trục $H$, cùng với phép đồng nhất. Kế hoạch:
 
 1. $T$ là một nhóm abel, và với hai điểm bất kỳ ngoài $H$, $T$ chuyển điểm thứ nhất tới điểm thứ hai theo đúng một cách.
-2. Các tự đồng cấu của $T$ giữ nguyên mỗi $T_C$ tạo thành một vành chia $K$, và mỗi $T_C$ có số chiều $1$ trên $K$.
+2. Các tự đồng cấu của $T$ biến mỗi $T_C$ vào chính nó tạo thành một vành chia $K$, và mỗi $T_C$ có số chiều $1$ trên $K$.
 3. Điểm $\tau(O)$ trở thành vectơ $(\tau, 1)$, và điểm $C$ của $H$ trở thành không gian con $T_C$.
 4. Các đường thẳng được biến thành các đường thẳng, vì điều này đúng trong mỗi mặt phẳng.
 
@@ -37,7 +37,7 @@ Cho $\gamma = \rho'^{-1} \rho$. Phép cộng tuyến này cố định mỗi đi
 *Phần 3.* Các phần tử của $T_k$ biến $E$ lên $E$, vì $E$ chứa các tâm của chúng. Một phần tử của $T_k$ được xác định bởi ảnh của $O$, nên phép thu hẹp là đơn ánh. Cho $\varepsilon$ là một phép elation của $E$ với trục $k$. Theo phần 1, có một $\tau \in T$ thỏa $\tau(O) = \varepsilon(O)$, và tâm của $\tau$ là $O \varepsilon(O) \cap H$, điểm này nằm trên $k$. Vậy $\tau \in T_k$, và trên $E$, $\tau$ trùng với $\varepsilon$, vì cả hai có cùng ảnh của $O$. Vậy phép thu hẹp là một song ánh lên nhóm các phép elation này. Nếu $\tau, \sigma \in T_k$ và $\sigma \tau \ne 1$, thì tâm của $\sigma \tau$ nằm trên đường thẳng $O \sigma \tau(O)$ của $E$, nên nó nằm trên $k$. Vậy $T_k$ là một nhóm con. Mệnh đề cuối là phần 3 của @lem:dsrg-translations cho mặt phẳng $E$.
 :::
 
-Từ đây trở đi, ta viết $T$ theo lối cộng. Cho $K$ là tập mọi tự đồng cấu $\kappa$ của $T$ với $\kappa(T_C) \subseteq T_C$ với mỗi $C \in H$. Với một mặt phẳng, đây là hạt nhân của @def:dsrg-kernel.
+Từ đây trở đi, ta viết $T$ theo lối cộng. Cho $K$ là tập mọi tự đồng cấu $\kappa$ của $T$ sao cho $\kappa(T_C) \subseteq T_C$ với mọi $C \in H$. Với một mặt phẳng, đây là hạt nhân của @def:dsrg-kernel.
 
 ::: lemma lem:vebl-kernel (Hạt nhân của một không gian) {lean="none: this library has not stated it yet"}
 $K$ là một vành chia, và mỗi $T_C$ là một không gian vectơ có số chiều $1$ trên $K$.
@@ -62,9 +62,9 @@ Cho $\mathcal{P}$ là một không gian xạ ảnh tổng hợp có số chiều
 Đây là **định lý Veblen-Young**. Một đẳng cấu là một song ánh trên các điểm biến các đường thẳng lên các đường thẳng, theo cả hai chiều.
 
 ::: proof
-Với một mặt phẳng Desargues, định lý là @thm:dsrg-coordinates. Cho số chiều ít nhất là $3$, và lấy $H$, $O$, $T$ và $K$ như trên.
+Với một mặt phẳng Desargues, định lý là @thm:dsrg-coordinates. Giả sử số chiều ít nhất là $3$, và lấy $H$, $O$, $T$ và $K$ như trên.
 
-*Phần 1, các điểm.* Cho $D = K^{\mathrm{op}}$. Như trong @thm:dsrg-coordinates, ta đọc $T$ như một không gian vectơ phải trên $D$, và ta đặt $V = T \oplus D$. Với một điểm $\tau(O)$ ngoài $H$, cho $f(\tau(O))$ là không gian con sinh bởi $(\tau, 1)$. Với $C \in H$, cho $f(C) = T_C \oplus 0$. Mỗi không gian con có số chiều $1$ của $V$ là $f(P)$ với đúng một điểm $P$. Nếu không gian con đó không nằm trong $T \oplus 0$, thì nó chứa đúng một vectơ $(\tau, 1)$, và các điểm ngoài $H$ tương ứng với các phần tử $\tau$ của $T$. Nếu không gian con đó được sinh bởi $(\tau, 0)$ với $\tau \ne 0$, thì nó là $T_C \oplus 0$ với tâm $C$ của $\tau$, vì $T_C$ có số chiều $1$.
+*Phần 1, các điểm.* Cho $D = K^{\mathrm{op}}$. Như trong @thm:dsrg-coordinates, ta xem $T$ là một không gian vectơ phải trên $D$, và ta đặt $V = T \oplus D$. Với một điểm $\tau(O)$ ngoài $H$, cho $f(\tau(O))$ là không gian con sinh bởi $(\tau, 1)$. Với $C \in H$, cho $f(C) = T_C \oplus 0$. Mỗi không gian con có số chiều $1$ của $V$ là $f(P)$ với đúng một điểm $P$. Nếu không gian con đó không nằm trong $T \oplus 0$, thì nó chứa đúng một vectơ $(\tau, 1)$, và các điểm ngoài $H$ tương ứng với các phần tử $\tau$ của $T$. Nếu không gian con đó được sinh bởi $(\tau, 0)$ với $\tau \ne 0$, thì nó là $T_C \oplus 0$ với tâm $C$ của $\tau$, vì $T_C$ có số chiều $1$.
 
 *Phần 1, các đường thẳng.* Cho $k$ là một đường thẳng không nằm trong $H$, cho $C$ là điểm của $k$ trong $H$, và cho $\tau(O)$ là một điểm khác của $k$. Các điểm của $k$ ngoài $H$ là các điểm $(\tau + \rho)(O)$ với $\rho \in T_C$. Ảnh của chúng là các không gian con sinh bởi các vectơ $(\tau + \rho, 1)$. Cùng với $f(C)$, đây là mọi điểm của đường thẳng ứng với không gian con sinh bởi $T_C \oplus 0$ và $(\tau, 1)$. Bây giờ cho $k$ là một đường thẳng trong $H$, và cho $C \ne G$ là hai điểm của nó. Theo @lem:vebl-translations, hợp của các $T_M$ với $M \in k$ là $T_k = T_C \oplus T_G$, một không gian con có số chiều $2$. Vậy $f(k)$ là đường thẳng ứng với $T_k \oplus 0$.
 
@@ -75,17 +75,17 @@ Mỗi đường thẳng của $\mathbf{P}(V)$ đều nhận được theo cách 
 *Phần 2.* Cho $\mathbf{P}(V)$ và $\mathbf{P}(V')$ đẳng cấu, với $V$ trên $D$ và $V'$ trên $D'$. Đẳng cấu biến một mặt phẳng của $\mathbf{P}(V)$ lên một mặt phẳng của $\mathbf{P}(V')$. Vậy $\mathbf{P}^2(D)$ và $\mathbf{P}^2(D')$ đẳng cấu. Theo phần 3 của @thm:dsrg-coordinates, $D$ và $D'$ đẳng cấu.
 :::
 
-Số chiều đã đi đâu? Số chiều ẩn trong bước đầu tiên. Các mặt phẳng có mọi hình Desargues thì có mọi phép cộng tuyến có tâm, và không gian làm cho các hình khép kín. Sau đó, phần còn lại của chứng minh không thấy $H$ là một đường thẳng hay là một siêu phẳng có số chiều vô hạn.
+Số chiều đã đi đâu? Số chiều ẩn trong bước đầu tiên. Các mặt phẳng có mọi hình Desargues thì có mọi phép cộng tuyến có tâm, và không gian làm cho các hình khép kín. Sau đó, phần còn lại của chứng minh không cần biết $H$ là một đường thẳng hay là một siêu phẳng có số chiều vô hạn.
 
 ::: corollary cor:vebl-finite (Các không gian hữu hạn) {lean="none: this library has not stated it yet"}
-Cho $\mathcal{P}$ là một không gian xạ ảnh tổng hợp hữu hạn có số chiều $d \ge 3$. Khi đó $\mathcal{P}$ đẳng cấu với $\mathbf{P}^d(\mathbb{F}_q)$ với một lũy thừa nguyên tố $q$. Mỗi đường thẳng có $q + 1$ điểm, và có $(q^{d + 1} - 1) / (q - 1)$ điểm.
+Cho $\mathcal{P}$ là một không gian xạ ảnh tổng hợp hữu hạn có số chiều $d \ge 3$. Khi đó $\mathcal{P}$ đẳng cấu với $\mathbf{P}^d(\mathbb{F}_q)$ với một lũy thừa nguyên tố $q$. Mỗi đường thẳng có $q + 1$ điểm, và $\mathcal{P}$ có $(q^{d + 1} - 1) / (q - 1)$ điểm.
 :::
 
 ::: proof
-Theo @thm:vebl-veblen-young, $\mathcal{P}$ đẳng cấu với $\mathbf{P}^d(D)$. Một đường thẳng có $|D| + 1$ điểm, nên $D$ hữu hạn. Theo @thm:csa-little-wedderburn, $D$ là một trường. Trường này là một không gian vectơ trên trường $\mathbb{F}_p$ của đặc số của nó, nên nó có $q = p^e$ phần tử, và theo @thm:ffld-uniqueness, $D \cong \mathbb{F}_q$. Không gian $\mathbb{F}_q^{d + 1}$ có $q^{d + 1} - 1$ vectơ khác không, và mỗi điểm chứa $q - 1$ vectơ trong số đó. Điều này cho số điểm.
+Theo @thm:vebl-veblen-young, $\mathcal{P}$ đẳng cấu với $\mathbf{P}^d(D)$. Một đường thẳng có $|D| + 1$ điểm, nên $D$ hữu hạn. Theo @thm:csa-little-wedderburn, $D$ là một trường. Trường này là một không gian vectơ trên trường con nguyên tố $\mathbb{F}_p$, với $p$ là đặc số của $D$, nên nó có $q = p^e$ phần tử, và theo @thm:ffld-uniqueness, $D \cong \mathbb{F}_q$. Không gian $\mathbb{F}_q^{d + 1}$ có $q^{d + 1} - 1$ vectơ khác không, và mỗi điểm chứa $q - 1$ vectơ trong số đó. Điều này cho số điểm.
 :::
 
-Vậy không có không gian nào có số chiều ít nhất là $3$ có bảy điểm trên mỗi đường thẳng, vì $6$ không phải là một lũy thừa nguyên tố. Với các mặt phẳng, khó hơn nhiều để nói những số điểm nào trên một đường thẳng là có thể, và Chương 5 bàn về câu hỏi này.
+Vậy không có không gian nào có số chiều ít nhất là $3$ mà mỗi đường thẳng có bảy điểm, vì $6$ không phải là một lũy thừa nguyên tố. Với các mặt phẳng, việc xác định số điểm trên một đường thẳng có thể bằng bao nhiêu khó hơn nhiều, và Chương 5 bàn về câu hỏi này.
 
 ::: example ex:vebl-polynomials (Một không gian có số chiều vô hạn)
 Cho $V$ là không gian của mọi đa thức thực một biến. Các điểm của $\mathbf{P}(V)$ là các đa thức $\ne 0$, sai khác một thừa số. Các điểm của đường thẳng qua $[1]$ và $[x]$ được cho bởi các hằng số và các đa thức bậc $1$. Không gian này không có cơ sở hữu hạn nào. Các điểm $[1], [x], [x^2], \dots$ là một cơ sở. Các đa thức với $p(0) = 0$ cho một siêu phẳng, và định lý tìm lại $\mathbb{R}$ từ các điểm và các đường thẳng.

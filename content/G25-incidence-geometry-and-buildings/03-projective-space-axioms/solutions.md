@@ -129,7 +129,7 @@ For $q = 2$ the numbers are $1$, $4$, $6$ and $4$ for none, one, two and three p
 ::: solution exr:vebl-spread-count
 1. The numbers are $8$, $2$ and $1$, for each choice of the lines.
 2. Each spread is in $30$ packings.
-3. A spread has $5$ lines, so there are $56 \cdot 5 = 280$ pairs of a line and a spread that contains it. This is $35 \cdot 8$. A line meets $3 \cdot 6 = 18$ other lines, so it is disjoint from $35 - 1 - 18 = 16$ lines. The number of spreads with two of their lines in an order is $56 \cdot 5 \cdot 4 = 1120 = 35 \cdot 16 \cdot 2$. The program also finds that $6$ lines are disjoint from two given disjoint lines. For three lines in an order we get $56 \cdot 5 \cdot 4 \cdot 3 = 3360 = 35 \cdot 16 \cdot 6 \cdot 1$. A packing has $7$ spreads, and $240 \cdot 7 = 1680 = 56 \cdot 30$.
+3. A spread has $5$ lines, so there are $56 \cdot 5 = 280$ pairs of a line and a spread that contains it. This is $35 \cdot 8$. A line meets $3 \cdot 6 = 18$ other lines, so it is disjoint from $35 - 1 - 18 = 16$ lines. The number of pairs of a spread and two of its lines in an order is $56 \cdot 5 \cdot 4 = 1120 = 35 \cdot 16 \cdot 2$. The program also finds that $6$ lines are disjoint from two given disjoint lines. For three lines in an order we get $56 \cdot 5 \cdot 4 \cdot 3 = 3360 = 35 \cdot 16 \cdot 6 \cdot 1$. A packing has $7$ spreads, and $240 \cdot 7 = 1680 = 56 \cdot 30$.
 :::
 
 ::: solution exr:vebl-not-a-space

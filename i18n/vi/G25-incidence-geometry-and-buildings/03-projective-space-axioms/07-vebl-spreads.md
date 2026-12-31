@@ -17,13 +17,13 @@ Một $2$-khung trải của $\mathbb{F}_q^4$ là một tập các đường th�
 ::: example ex:vebl-f4-spread (Ngày 1 từ trường có bốn phần tử)
 Cho $\mathbb{F}_4 = \{0, 1, \omega, \omega + 1\}$ với $\omega^2 = \omega + 1$. Như một không gian vectơ trên $\mathbb{F}_2$, trường này có số chiều $2$, nên $\mathbb{F}_4^2$ có số chiều $4$ trên $\mathbb{F}_2$. Viết $0, 1, 2, 3$ cho bốn phần tử, theo thứ tự này. Khi đó tổng là tổng của các chữ số nhị phân không có số nhớ, và $2 \cdot 2 = 3$ và $2 \cdot 3 = 1$. Viết cặp $(a, b)$ thành số $4a + b$.
 
-Các bội của một vectơ trên $\mathbb{F}_4$ là bốn vectơ, nên chúng là một không gian con có số chiều $2$ trên $\mathbb{F}_2$. Vectơ $(1, 2)$ có số $6$. Các bội của vectơ này với $2$ và $3$ là $(2, 3)$ và $(3, 1)$, với các số $11$ và $13$. Đây là hàng $6, 11, 13$ của ngày 1. Bốn hàng khác đến từ $(0, 1)$, $(1, 0)$, $(1, 1)$ và $(1, 3)$:
+Các bội của một vectơ trên $\mathbb{F}_4$ là bốn vectơ, nên chúng là một không gian con có số chiều $2$ trên $\mathbb{F}_2$. Vectơ $(1, 2)$ có số $6$. Tích của vectơ này với $2$ và với $3$ là $(2, 3)$ và $(3, 1)$, với các số $11$ và $13$. Đây là hàng $6, 11, 13$ của ngày 1. Bốn hàng khác đến từ $(0, 1)$, $(1, 0)$, $(1, 1)$ và $(1, 3)$:
 $$ \{1, 2, 3\}, \qquad \{4, 8, 12\}, \qquad \{5, 10, 15\}, \qquad \{7, 9, 14\} . $$
 Hai đường thẳng khác nhau qua $0$ trong $\mathbb{F}_4^2$ chỉ có chung $0$, và mỗi vectơ nằm trên một đường thẳng như vậy. Vậy đây là một khung trải. @fig:vebl-spread cho thấy khung trải này.
 :::
 
 ::: figure fig:vebl-spread {fig=g25-vebl-spread width=0.8}
-Một khung trải của $\mathbf{P}^3(\mathbb{F}_2)$, ngày 1 của câu đố. Năm đường thẳng rời nhau phủ mười lăm điểm. Chúng là năm điểm của đường thẳng $\mathbf{P}^1(\mathbb{F}_4)$, được nhìn trên $\mathbb{F}_2$. Hai trong các đường thẳng được vẽ với các chỗ gấp khúc.
+Một khung trải của $\mathbf{P}^3(\mathbb{F}_2)$, ngày 1 của câu đố. Năm đường thẳng rời nhau phủ mười lăm điểm. Chúng là năm điểm của đường thẳng $\mathbf{P}^1(\mathbb{F}_4)$, khi xét trên $\mathbb{F}_2$. Hai trong năm đường thẳng được vẽ với các chỗ gấp khúc.
 :::
 
 ::: theorem thm:vebl-spread (Khi nào khung trải tồn tại) {lean="none: this library has not stated it yet"}
@@ -31,9 +31,9 @@ Cho $q$ là một lũy thừa nguyên tố và $n, m \ge 1$. Không gian $\mathb
 :::
 
 ::: proof
-Cho có một $m$-khung trải với $N$ phần tử. Mỗi phần tử có $q^m - 1$ vectơ khác không, và tổng cộng các phần tử chứa mỗi vectơ khác không một lần. Vậy $N (q^m - 1) = q^n - 1$. Chia $n$ cho $m$ với số dư $r$, nên $n = am + r$ với $0 \le r < m$. Khi đó
+Giả sử có một $m$-khung trải với $N$ phần tử. Mỗi phần tử có $q^m - 1$ vectơ khác không, và tổng cộng các phần tử chứa mỗi vectơ khác không một lần. Vậy $N (q^m - 1) = q^n - 1$. Chia $n$ cho $m$ với số dư $r$, nên $n = am + r$ với $0 \le r < m$. Khi đó
 $$ q^n - 1 = q^r (q^{am} - 1) + (q^r - 1) . $$ {#eq:vebl-remainder}
-Theo công thức tổng của một chuỗi hình học, số $q^m - 1$ là một ước của $q^{am} - 1$. Vậy nó là một ước của $q^r - 1$. Nhưng $0 \le q^r - 1 < q^m - 1$, nên $q^r - 1 = 0$ và $r = 0$.
+Theo công thức tổng của một cấp số nhân, số $q^m - 1$ là một ước của $q^{am} - 1$. Vậy nó là một ước của $q^r - 1$. Nhưng $0 \le q^r - 1 < q^m - 1$, nên $q^r - 1 = 0$ và $r = 0$.
 
 Ngược lại, cho $n = am$. Theo @thm:ffld-existence, có một trường $L$ với $q^m$ phần tử, và theo @thm:ffld-subfields, trường này chứa một trường có $q$ phần tử, và ta lấy trường con này làm $\mathbb{F}_q$. Vậy $L$ là một không gian vectơ có số chiều $m$ trên $\mathbb{F}_q$. Không gian $L^a$ có số chiều $am = n$ trên $\mathbb{F}_q$, nên nó đẳng cấu với $\mathbb{F}_q^n$. Các không gian con có số chiều $1$ của $L^a$ trên $L$ có số chiều $m$ trên $\mathbb{F}_q$. Mỗi vectơ khác không của $L^a$ thuộc đúng một không gian con trong số đó. Vậy các không gian con này là một $m$-khung trải.
 :::
@@ -47,10 +47,10 @@ Một tập các khung trải dùng mỗi đường thẳng đúng một lần �
 :::
 
 ::: remark rem:vebl-other-solutions (Các lời giải khác)
-Câu đố không đòi hỏi rằng các hàng là các đường thẳng của $\mathbf{P}^3(\mathbb{F}_2)$. Một lời giải là một tập bất kỳ gồm $35$ bộ ba của mười lăm điểm, trong đó mỗi cặp nằm trong đúng một bộ ba, được chia thành bảy ngày. Một tập bộ ba như vậy thỏa V1 và V3, với ba điểm trên mỗi đường thẳng. Nếu tập đó cũng thỏa V2, thì nó là một không gian xạ ảnh tổng hợp với $15$ điểm. Số điểm này quá nhiều cho một đường thẳng có ba điểm, và quá nhiều cho một mặt phẳng, vì một mặt phẳng có ba điểm trên mỗi đường thẳng thì có bảy điểm (@thm:rpp-counts). Vậy số chiều của không gian đó ít nhất là $3$, và theo @cor:vebl-finite, không gian đó là $\mathbf{P}^3(\mathbb{F}_2)$. Có những lời giải trong đó V2 sai, và @exr:vebl-not-a-space cho một lời giải như vậy.
+Câu đố không đòi hỏi các hàng phải là các đường thẳng của $\mathbf{P}^3(\mathbb{F}_2)$. Một lời giải là một tập bất kỳ gồm $35$ bộ ba của mười lăm điểm, trong đó mỗi cặp nằm trong đúng một bộ ba, được chia thành bảy ngày. Một tập bộ ba như vậy thỏa V1 và V3, với ba điểm trên mỗi đường thẳng. Nếu tập đó cũng thỏa V2, thì nó là một không gian xạ ảnh tổng hợp với $15$ điểm. Số điểm này quá nhiều cho một đường thẳng có ba điểm, và quá nhiều cho một mặt phẳng, vì một mặt phẳng có ba điểm trên mỗi đường thẳng thì có bảy điểm (@thm:rpp-counts). Vậy số chiều của không gian đó ít nhất là $3$, và theo @cor:vebl-finite, không gian đó là $\mathbf{P}^3(\mathbb{F}_2)$. Có những lời giải trong đó V2 sai, và @exr:vebl-not-a-space cho một lời giải như vậy.
 :::
 
-Khung trải xuất hiện trở lại trong Chương 6. Ở đó, một khung trải của một không gian vectơ có số chiều $2m$ gồm các không gian con có số chiều $m$ cho một mặt phẳng afin. Các vectơ là các điểm, và các không gian con của khung trải cùng với các tịnh tiến của chúng là các đường thẳng. Các khung trải của @thm:vebl-spread cho các mặt phẳng trên các trường, và các khung trải khác cho các mặt phẳng trong đó Desargues sai.
+Khung trải xuất hiện trở lại trong Chương 6. Ở đó, một khung trải của một không gian vectơ có số chiều $2m$ gồm các không gian con có số chiều $m$ cho một mặt phẳng afin. Các vectơ là các điểm, và các không gian con của khung trải cùng với các ảnh tịnh tiến của chúng là các đường thẳng. Các khung trải của @thm:vebl-spread cho các mặt phẳng trên các trường, và các khung trải khác cho các mặt phẳng trong đó định lý Desargues sai.
 
 ::: check chk:vebl-spreads
 1. Một khung trải của $\mathbf{P}^3(\mathbb{F}_3)$ có bao nhiêu đường thẳng? Một $3$-khung trải của $\mathbb{F}_2^6$ có bao nhiêu mặt phẳng?

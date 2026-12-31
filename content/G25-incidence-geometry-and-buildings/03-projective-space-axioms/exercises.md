@@ -93,7 +93,7 @@ Use `Spreads` and `Packings` of examples/G25/spaces.
 ::: exercise exr:vebl-not-a-space {level=2}
 On day 1 the fifteen girls walk in the rows
 $$ \{1, 8, 15\}, \quad \{2, 3, 5\}, \quad \{4, 9, 13\}, \quad \{6, 12, 14\}, \quad \{7, 10, 11\} . $$
-On each new day each girl from $1$ to $7$ takes the place of the next one, and $7$ is followed by $1$. The girls from $8$ to $14$ do the same, and $14$ is followed by $8$. Girl $15$ keeps her place. So day 2 begins with the rows $\{2, 9, 15\}$ and $\{3, 4, 6\}$.
+On each new day each number $i$ from $1$ to $7$ is replaced by the next one, and $7$ is followed by $1$. The numbers from $8$ to $14$ do the same, and $14$ is followed by $8$. Girl $15$ keeps her place. So day 2 begins with the rows $\{2, 9, 15\}$ and $\{3, 4, 6\}$.
 
 1. Show that this is a solution of the puzzle.
 2. Find the rows with $1, 2$ and with $8, 14$, and then those with $1, 8$ and with $2, 14$. What do they say about V2?
