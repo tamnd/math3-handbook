@@ -244,3 +244,118 @@ func Example() {
 	// [6 3] -1
 	// [3 6] -1
 }
+
+// poly2 is a polynomial in u = e^{-α_0} and v = e^{-α_1}, keyed by the exponents (a, b).
+type poly2 map[[2]int]int64
+
+func fromSeries(s *Series, h int) poly2 {
+	p := poly2{}
+	for _, d := range Degrees(2, h) {
+		if c := s.Coef(d[0], d[1]); c != 0 {
+			p[[2]int{d[0], d[1]}] = c
+		}
+	}
+	return p
+}
+
+// mul multiplies p and q and drops the terms of height above h.
+func (p poly2) mul(q poly2, h int) poly2 {
+	r := poly2{}
+	for x, c := range p {
+		for y, e := range q {
+			if z := [2]int{x[0] + y[0], x[1] + y[1]}; z[0]+z[1] <= h {
+				r[z] += c * e
+			}
+		}
+	}
+	return r
+}
+
+// TestExerciseTableFour checks the table of the exercise exr:wkch-table-four: the multiplicities m(k, l), k ≤ l,
+// k + l ≤ 14, for a12 = a21 = -4, with the symmetry m(k, l) = m(k, 4k - l) under r_2.
+func TestExerciseTableFour(t *testing.T) {
+	mult := Multiplicities(sym(4), 14)
+	rows := map[int][]int64{
+		1: {1, 1, 1, 1}, 2: {1, 2, 2, 2, 1, 1}, 3: {3, 5, 6, 6, 6, 5, 3, 2, 1},
+		4: {8, 13, 16, 20, 20, 20, 16}, 5: {23, 36, 50, 63, 72}, 6: {64, 106, 151}, 7: {195},
+	}
+	for k := 1; k <= 7; k++ {
+		for l := k; k+l <= 14; l++ {
+			var want int64
+			if i := l - k; i < len(rows[k]) {
+				want = rows[k][i]
+			}
+			if got := mult[Deg{k, l}]; got != want {
+				t.Errorf("a = 4, (%d, %d): got %d, want %d", k, l, got, want)
+			}
+			if r := 4*k - l; r >= 0 && k+r <= 14 && mult[Deg{k, r}] != mult[Deg{k, l}] {
+				t.Errorf("a = 4: m(%d, %d) != m(%d, %d)", k, l, k, r)
+			}
+		}
+	}
+}
+
+// TestExerciseTensor checks the exercise exr:wkch-tensor: in R (e^{-Λ_0} ch L(Λ_0))^2 for affine sl2 the
+// coefficients of u^0, u and uv are 1, 1 and 0, and the coefficient of v is -1.
+func TestExerciseTensor(t *testing.T) {
+	const h = 6
+	r := fromSeries(Denominator(sym(2), h), h)
+	a := fromSeries(Character(sym(2), []int{1, 0}, h), h)
+	p := r.mul(a, h).mul(a, h)
+	for d, want := range map[[2]int]int64{{0, 0}: 1, {1, 0}: 1, {1, 1}: 0, {0, 1}: -1} {
+		if p[d] != want {
+			t.Errorf("tensor square, %v: got %d, want %d", d, p[d], want)
+		}
+	}
+}
+
+// TestExerciseLevelThree checks the exercise exr:wkch-principal-level-three: F for 2Λ_0 + Λ_1 is the product of
+// the series of partitions into odd parts and of partitions into parts ±1 mod 5, up to q^14.
+func TestExerciseLevelThree(t *testing.T) {
+	const n = 14
+	parts := func(ok func(int) bool) []int64 {
+		c := make([]int64, n+1)
+		c[0] = 1
+		for k := 1; k <= n; k++ {
+			if ok(k) {
+				for j := k; j <= n; j++ {
+					c[j] += c[j-k]
+				}
+			}
+		}
+		return c
+	}
+	odd := parts(func(k int) bool { return k%2 == 1 })
+	rr := parts(func(k int) bool { return k%5 == 1 || k%5 == 4 })
+	got := Specialize(Character(sym(2), []int{2, 1}, n))
+	want := []int64{1, 2, 3, 5, 8, 12, 18, 26, 36, 51, 70, 95, 128, 170, 224}
+	for k := 0; k <= n; k++ {
+		var c int64
+		for j := 0; j <= k; j++ {
+			c += odd[j] * rr[k-j]
+		}
+		if got[k] != c || got[k] != want[k] {
+			t.Errorf("level three, q^%d: got %d, product %d, want %d", k, got[k], c, want[k])
+		}
+	}
+}
+
+// TestExerciseLeanIdentity checks the polynomial identity of the exercise exr:wkch-lean-two-generators.
+func TestExerciseLeanIdentity(t *testing.T) {
+	p := poly2{{0, 0}: 1}
+	for _, g := range [][2]int{{1, 0}, {0, 1}, {1, 1}, {2, 1}, {1, 2}} {
+		p = p.mul(poly2{{0, 0}: 1, g: -1}, 20)
+	}
+	want := poly2{{0, 0}: 1, {1, 0}: -1, {0, 1}: -1, {3, 1}: 1, {1, 3}: 1, {2, 2}: 1, {3, 3}: -1,
+		{4, 2}: -1, {2, 4}: -1, {5, 4}: 1, {4, 5}: 1, {5, 5}: -1}
+	for d, c := range p {
+		if c != want[d] {
+			t.Errorf("lean identity, %v: got %d, want %d", d, c, want[d])
+		}
+	}
+	for d, c := range want {
+		if p[d] != c {
+			t.Errorf("lean identity, %v: got %d, want %d", d, p[d], c)
+		}
+	}
+}
