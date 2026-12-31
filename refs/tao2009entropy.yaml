@@ -1,0 +1,10 @@
+key: tao2009entropy
+type: web
+authors: [Terence Tao]
+title: "Moser's entropy compression argument"
+publisher: "What's new (blog)"
+year: 2009
+url: https://terrytao.wordpress.com/2009/08/05/mosers-entropy-compression-argument/
+accessed: 2026-12-29
+open: true
+note: The post of 5 August 2009. It gives the recursive procedure Fix for k-SAT, the invariant of a call, and the proof that rebuilds the random bits from a log of the calls, and it names this proof the entropy compression argument.

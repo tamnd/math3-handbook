@@ -8735,6 +8735,40 @@
   home: D13/10-matroid-duality-minors/08-mdm-connected
   prerequisites: [matroid, matroid-rank-function]
   mathlib: Matroid.disjointSum
+# D15 Randomized Algorithms, Chapter 8
+- id: entropy-compression
+  term:
+    en: entropy compression
+    vi: nén entropy
+  forms:
+    en: [entropy compression argument, entropy-compression argument]
+    vi: [lập luận nén entropy]
+  home: D15/08-algorithmic-local-lemma/04-alll-entropy
+  prerequisites: [lovasz-local-lemma, cnf-sat]
+- id: extremal-lll-instance
+  term:
+    en: extremal instance
+    vi: thể hiện cực biên của bổ đề địa phương
+  forms:
+    en: [extremal instances]
+    vi: [thể hiện cực biên]
+  home: D15/08-algorithmic-local-lemma/06-alll-prs
+  prerequisites: [event-dependency-graph, independent-random-variables]
+- id: partial-rejection-sampling
+  term:
+    en: partial rejection sampling
+    vi: lấy mẫu loại bỏ từng phần
+  home: D15/08-algorithmic-local-lemma/06-alll-prs
+  prerequisites: [rejection-sampler, extremal-lll-instance]
+- id: sink-free-orientation
+  term:
+    en: sink-free orientation
+    vi: định hướng không có đỉnh hút
+  forms:
+    en: [sink-free orientations]
+    vi: [các định hướng không có đỉnh hút]
+  home: D15/08-algorithmic-local-lemma/07-alll-sink-free
+  prerequisites: [graph-orientation, partial-rejection-sampling]
 # D13 Posets, Lattices and Matroids, Chapter 11
 - id: tutte-polynomial
   term:

@@ -1,0 +1,3 @@
+# The alt text of figs/G27/g27-stch-order.py in Vietnamese.
+alt:
+  g27-stch-order: "Bốn hình vẽ thành một hàng, nối với nhau bởi ba mũi tên chỉ sang phải. Thứ nhất, một đoạn thẳng với một đám mây nhỏ được tô bóng ở mỗi đầu, có nhãn beta của (0, 1). Thứ hai, đồ thị của sin của 1 trên t cùng với đoạn thẳng đứng của nó ở bên trái, có nhãn S. Thứ ba, một đoạn đóng từ 0 tới 1. Thứ tư, một đường tròn với một điểm được đánh dấu."
