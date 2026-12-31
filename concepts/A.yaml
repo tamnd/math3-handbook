@@ -9295,6 +9295,96 @@
     vi: [hạng thức Day]
   home: A14/08-malcev-conditions/06-mlc-modular
   prerequisites: [congruence-modular-variety, malcev-condition]
+- id: congruence-distributive-variety
+  term:
+    en: congruence distributive variety
+    vi: đa tạp phân phối tương đẳng
+  forms:
+    en: [congruence distributive varieties, congruence distributive]
+    vi: [các đa tạp phân phối tương đẳng]
+  home: A14/09-congruence-distributivity-jonsson/02-jns-cd-varieties
+  prerequisites: [variety-of-algebras, congruence-lattice]
+- id: majority-term
+  term:
+    en: majority term
+    vi: hạng thức đa số
+  forms:
+    en: [majority terms]
+    vi: [các hạng thức đa số]
+  home: A14/09-congruence-distributivity-jonsson/02-jns-cd-varieties
+  prerequisites: [term-operation, identity-of-algebras]
+- id: jonsson-terms
+  term:
+    en: Jónsson terms
+    vi: các hạng thức Jónsson
+  forms:
+    en: [Jónsson term]
+    vi: [hạng thức Jónsson]
+  home: A14/09-congruence-distributivity-jonsson/02-jns-cd-varieties
+  prerequisites: [congruence-distributive-variety, malcev-condition]
+- id: jonsson-lemma
+  term:
+    en: Jónsson's lemma
+    vi: bổ đề Jónsson
+  forms:
+    en: [lemma of Jónsson]
+    vi: [bổ đề của Jónsson]
+  home: A14/09-congruence-distributivity-jonsson/04-jns-jonsson-lemma
+  prerequisites: [congruence-distributive-variety, ultraproduct, subdirectly-irreducible-algebra]
+- id: arithmetical-variety
+  term:
+    en: arithmetical variety
+    vi: đa tạp số học
+  forms:
+    en: [arithmetical varieties]
+    vi: [các đa tạp số học]
+  home: A14/09-congruence-distributivity-jonsson/06-jns-arithmetical
+  prerequisites: [congruence-distributive-variety, congruence-permutable-variety]
+- id: pixley-term
+  term:
+    en: Pixley term
+    vi: hạng thức Pixley
+  forms:
+    en: [Pixley terms]
+    vi: [các hạng thức Pixley]
+  home: A14/09-congruence-distributivity-jonsson/06-jns-arithmetical
+  prerequisites: [arithmetical-variety, malcev-term, majority-term]
+- id: near-unanimity-term
+  term:
+    en: near-unanimity term
+    vi: hạng thức gần nhất trí
+  forms:
+    en: [near-unanimity terms]
+    vi: [các hạng thức gần nhất trí]
+  home: A14/09-congruence-distributivity-jonsson/07-jns-baker-pixley
+  prerequisites: [majority-term]
+- id: baker-pixley-theorem
+  term:
+    en: Baker-Pixley theorem
+    vi: định lý Baker-Pixley
+  forms:
+    en: [theorem of Baker and Pixley]
+    vi: [định lý của Baker và Pixley]
+  home: A14/09-congruence-distributivity-jonsson/07-jns-baker-pixley
+  prerequisites: [near-unanimity-term, term-operation]
+- id: primal-algebra
+  term:
+    en: primal algebra
+    vi: đại số nguyên thủy
+  forms:
+    en: [primal algebras]
+    vi: [các đại số nguyên thủy]
+  home: A14/09-congruence-distributivity-jonsson/08-jns-primal
+  prerequisites: [term-operation]
+- id: discriminator-term
+  term:
+    en: discriminator term
+    vi: hạng thức phân biệt
+  forms:
+    en: [discriminator terms]
+    vi: [các hạng thức phân biệt]
+  home: A14/09-congruence-distributivity-jonsson/08-jns-primal
+  prerequisites: [pixley-term, primal-algebra]
 - id: semiregular-action
   term:
     en: semiregular action
