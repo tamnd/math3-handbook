@@ -7920,6 +7920,9 @@ symbols:
         meaning: 'the largest distance of two points of a set T with the same measurements, as \Delta_A(T)'
       - scope: D7/12-hypergraph-containers
         meaning: 'the maximum codegree, the largest number of edges of a hypergraph that contain a set of l vertices, as \Delta_l(\mathcal{H})'
+      - scope: C24/01-feedback
+        meaning: 'the leading principal minor of order k of the matrix of coefficients H(p), as \Delta_k(p)'
+        concept: routh-hurwitz-criterion
   # F3 Set Theory, Chapter 4
   - latex: '\operatorname{pred}_{.}(.)'
     meaning: the set of the predecessors of x under a relation R
@@ -24289,10 +24292,6 @@ symbols:
   - latex: '\kappa_I'
     meaning: "the gain of the integral term of a feedback law"
     concept: integral-control
-    volume: C24
-  - latex: '\Delta_k(.)'
-    meaning: "the leading principal minor of order k of the matrix of coefficients H(p), as Delta_k(p)"
-    concept: routh-hurwitz-criterion
     volume: C24
   # C24 Control Theory, Chapter 2
   - latex: 'W_\infty'
