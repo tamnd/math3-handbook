@@ -57,7 +57,7 @@ The space $\operatorname{Fl}(E)$ need not be a base. It is paracompact and Hausd
 
 ## Uniqueness
 
-::: theorem thm:swhc-unique (The properties determine the classes) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
+::: proposition prop:swhc-unique (The properties determine the classes) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
 Suppose that each bundle $E$ over a base $X$ has classes $w'_i(E) \in H^i(X)$ that satisfy the four parts of @thm:swhc-axioms, for bundles over bases and maps of bases. Then $w'_i(E) = w_i(E)$ for all such $E$.
 :::
 

@@ -34,7 +34,7 @@ For $n = 2$, $w(T\mathbb{R}P^2) = (1 + a)^3 = 1 + a + a^2$. So $w_2(T\mathbb{R}P
 
 ## Parallelizable projective spaces
 
-::: theorem thm:swhc-parallelizable (Parallelizable projective spaces) {lean="none: Mathlib has no tangent bundle of the real projective space and no Stiefel-Whitney classes"}
+::: proposition prop:swhc-parallelizable (Parallelizable projective spaces) {lean="none: Mathlib has no tangent bundle of the real projective space and no Stiefel-Whitney classes"}
 If $\mathbb{R}P^n$ is parallelizable, with $n \geq 1$, then $n + 1$ is a power of $2$. More precisely, $w(T\mathbb{R}P^n) = 1$ exactly when $n + 1$ is a power of $2$.
 :::
 
@@ -46,7 +46,7 @@ If $m = 1$, this is $1 + a^{n+1} = 1$. If $m \geq 3$, then $2^r < n + 1$, so $a^
 
 The theorem says nothing about the converse. For $n = 1$ the space $\mathbb{R}P^1$ is a circle, which is parallelizable.
 
-::: theorem thm:swhc-division (Stiefel's theorem on division algebras) {lean="none: Mathlib has no tangent bundle of the real projective space and no Stiefel-Whitney classes"}
+::: proposition prop:swhc-division (Stiefel's theorem on division algebras) {lean="none: Mathlib has no tangent bundle of the real projective space and no Stiefel-Whitney classes"}
 Let $n \geq 1$, and let $\mu \colon \mathbb{R}^n \times \mathbb{R}^n \to \mathbb{R}^n$ be bilinear, with $\mu(x, y) \neq 0$ for $x \neq 0$ and $y \neq 0$. Then $n$ is a power of $2$.
 :::
 
@@ -55,7 +55,7 @@ The product need not be associative or commutative, and it need not have a unit.
 ::: proof
 For $n = 1$ there is nothing to prove, so let $n \geq 2$. Let $e_1, \dots, e_n$ be the standard basis. The linear map $R(z) = \mu(z, e_1)$ is injective, so it is invertible. Put $v_i(x) = \mu(R^{-1}(x), e_i)$. Then $v_1(x) = x$, each $v_i$ is linear, and for $x \neq 0$ the vectors $v_1(x), \dots, v_n(x)$ are independent: a relation $\sum_i c_i v_i(x) = \mu(R^{-1}(x), \sum_i c_i e_i) = 0$ forces $\sum_i c_i e_i = 0$.
 
-For $x \in S^{n-1}$ and $i \geq 2$ let $u_i(x) = v_i(x) - \langle v_i(x), x \rangle x$, a vector of $T_x S^{n-1} = x^\perp$. The vectors $x, u_2(x), \dots, u_n(x)$ are independent, since they come from $v_1(x), \dots, v_n(x)$ by adding multiples of $x = v_1(x)$. So $u_2(x), \dots, u_n(x)$ are independent. They are continuous in $x$, and $u_i(-x) = -u_i(x)$. As in part 1 of @prop:swhc-projective, $s_i(q(x)) = dq_x(u_i(x))$ is a well defined continuous vector field on $\mathbb{R}P^{n-1}$. The $n - 1$ fields $s_i$ are independent at each point, since $dq_x$ is an isomorphism. By @cor:swhc-sections, $w(T\mathbb{R}P^{n-1}) = 1$. So $n$ is a power of $2$ by @thm:swhc-parallelizable.
+For $x \in S^{n-1}$ and $i \geq 2$ let $u_i(x) = v_i(x) - \langle v_i(x), x \rangle x$, a vector of $T_x S^{n-1} = x^\perp$. The vectors $x, u_2(x), \dots, u_n(x)$ are independent, since they come from $v_1(x), \dots, v_n(x)$ by adding multiples of $x = v_1(x)$. So $u_2(x), \dots, u_n(x)$ are independent. They are continuous in $x$, and $u_i(-x) = -u_i(x)$. As in part 1 of @prop:swhc-projective, $s_i(q(x)) = dq_x(u_i(x))$ is a well defined continuous vector field on $\mathbb{R}P^{n-1}$. The $n - 1$ fields $s_i$ are independent at each point, since $dq_x$ is an isomorphism. By @cor:swhc-sections, $w(T\mathbb{R}P^{n-1}) = 1$. So $n$ is a power of $2$ by @prop:swhc-parallelizable.
 :::
 
 ## Immersions
@@ -72,7 +72,7 @@ The bundle $\nu$ is isomorphic to the quotient of $M \times \mathbb{R}^{n+k}$ by
 By @def:sie-immersion, $df_x$ is injective for each $x$. So $df \colon TM \to M \times \mathbb{R}^{n+k}$ is injective on the fibres, and as in the proof of @cor:swhc-sections its image is a subbundle of rank $n$. By @prop:clsp-metric its complement $\nu$ is a bundle of rank $k$, and $TM \oplus \nu \cong \varepsilon^{n+k}$. The manifold $M$ is paracompact and Hausdorff by @prop:clsp-bases. The Whitney formula gives $w(TM) \, w(\nu) = 1$, so $w(\nu) = w(TM)^{-1}$. Since $\nu$ has rank $k$, its classes vanish above degree $k$.
 :::
 
-::: theorem thm:swhc-immersion (Projective spaces that do not immerse) {lean="none: Mathlib has no Stiefel-Whitney classes"}
+::: proposition prop:swhc-immersion (Projective spaces that do not immerse) {lean="none: Mathlib has no Stiefel-Whitney classes"}
 Let $n = 2^r$ with $r \geq 1$. Then $\mathbb{R}P^n$ does not immerse in $\mathbb{R}^{2n-2}$.
 :::
 
@@ -91,6 +91,6 @@ Let $n = 9$. In $H^*(\mathbb{R}P^9)$ we have $(1 + a)^{16} = 1 + a^{16} = 1$. So
 ::: check chk:swhc-projective
 
 1. Compute $w(T\mathbb{R}P^4)$ and $\bar w(\mathbb{R}P^4)$.
-2. Why does @thm:swhc-division not say that a product exists for $n = 4$?
+2. Why does @prop:swhc-division not say that a product exists for $n = 4$?
 3. The sphere $S^n$ embeds in $\mathbb{R}^{n+1}$. What does @prop:swhc-dual-classes say about $w(TS^n)$?
 :::
