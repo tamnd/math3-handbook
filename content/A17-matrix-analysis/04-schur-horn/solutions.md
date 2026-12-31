@@ -111,7 +111,7 @@ theorem diag_im_eq_zero {n : Type*} [Fintype n] (A : Matrix n n ℂ)
   Complex.conj_eq_iff_im.mp (hA.apply i i)
 ```
 
-This proof has not been checked with Lean yet.
+This proof was checked with Lean 4.36.0 and Mathlib 4.36.0.
 :::
 
 ::: solution exr:shor-unitary-diagonal
