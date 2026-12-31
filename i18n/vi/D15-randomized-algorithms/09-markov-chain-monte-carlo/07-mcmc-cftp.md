@@ -1,7 +1,7 @@
 ---
 title: "Mẫu chính xác bằng ghép cặp từ quá khứ"
 source: content/D15-randomized-algorithms/09-markov-chain-monte-carlo/07-mcmc-cftp.md
-source_hash: "589313e5"
+source_hash: "b56ee5ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Trên $P_6$ với $r = 2$, ta có $\pi(\sigma) = \frac{16}{243} \, 2^{-d(\sigma)
 
 Thuật toán chạy mất bao lâu? Cho $\ell$ là độ dài của xích dài nhất trong thứ tự, chẳng hạn $\ell = n$ với các spin. Cho $T^{*}$ là thời điểm đầu tiên mà các bản sao chạy tiến từ $\hat 0$ và $\hat 1$ gặp nhau. Nó có cùng phân phối với $T$ nhỏ nhất sao cho $F^{0}_{-T}$ là hằng, vì các đầu vào độc lập và có cùng một phân phối. Propp và Wilson chứng minh $\mathbb{P}(T^{*} > k) \le \ell \, \bar d(k)$ [@proppwilson1996, Theorem 5]. Từ đó suy ra $\mathbb{E} T^{*} < 2 T_{\mathrm{mix}} \lceil 1 + \ln \ell \rceil$, trong đó $T_{\mathrm{mix}}$ là $k$ nhỏ nhất sao cho $\bar d(k) \le 1/e$ (@exr:mcmc-cftp-time). Việc nhân đôi dừng tại một $T$ cuối cùng nhỏ hơn hai lần $T$ nhỏ nhất như vậy, và các lượt cộng lại thực hiện ít hơn $2T$ nước đi của mỗi bản sao. Vậy số nước đi của mỗi bản sao nhỏ hơn bốn lần $T$ nhỏ nhất như vậy. Thuật toán cũng không cần cận nào của $t_{\mathrm{mix}}$, nhưng nó có thể chậm khi xích chậm [@levin2017, Section 25.2].
 
-Một thời điểm đạt phân phối dừng mạnh của P4 (@def:mixt-sst) cũng cho một mẫu chính xác: dừng một lần chạy tiến tại thời điểm này. Nó cũng cho một cận của thời gian trộn (@thm:mixt-sst-bound). Nhưng ta phải tìm một thời điểm như vậy cho mỗi xích. Ghép cặp đơn điệu từ quá khứ cần một quy tắc cập nhật đơn điệu cùng một trạng thái nhỏ nhất và một trạng thái lớn nhất; ghép cặp từ quá khứ tổng quát chỉ cần ánh xạ $F^{0}_{-L}$ là hằng với xác suất dương với một $L$ nào đó.
+Một thời điểm đạt phân phối dừng mạnh của P4 (@def:mixt-sst) cũng cho một mẫu chính xác: dừng một lần chạy tiến tại thời điểm này. Nó cũng cho một cận của thời gian trộn (@thm:mixt-sst-bound). Nhưng ta phải tìm một thời điểm như vậy cho mỗi xích. Ghép cặp đơn điệu từ quá khứ cần một quy tắc cập nhật đơn điệu cùng một trạng thái nhỏ nhất và một trạng thái lớn nhất. Ghép cặp từ quá khứ tổng quát chỉ cần ánh xạ $F^{0}_{-L}$ là hằng với xác suất dương với một $L$ nào đó.
 
 ::: check chk:mcmc-cftp
 
