@@ -26,10 +26,6 @@ The book writes no equation and no letter. Each step names an operation on a num
 $$ x = \sqrt{(b/2)^2 + c} - b/2 . $$ {#eq:arab-first-rule}
 This is the rule of the [[cut-and-paste-geometry|cut and paste]] of Chapter 2 (@prop:meso-cut-and-paste). A scribe of Old Babylonian times solved such problems one at a time. Al-Khwarizmi states the rule for a whole kind of problem, and he proves it with a figure. @fig:arab-first-figure shows his first figure for @eq:arab-first, with areas in place of his letters.
 
-::: figure fig:arab-first-figure {fig=f12-arab-first-figure width=0.45}
-The first figure of al-Khwarizmi for $x^2 + 10x = 39$. The square $x^2$ has a rectangle of breadth $\frac52$ on each side, and four corner squares of area $\frac{25}{4}$ complete a square of side $x + 5$. After [@rosen1831, pp. 13-15].
-:::
-
 The tinted part is $x^2 + 10x$, which is 39. The four corners add 25, so the whole square is 64 and its side is 8. Then $x = 8 - 5 = 3$. Section 6.4 turns this figure into a proof.
 
 ## The plan of the chapter

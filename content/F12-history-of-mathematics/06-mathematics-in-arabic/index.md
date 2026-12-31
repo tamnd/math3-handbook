@@ -2,7 +2,11 @@
 title: "Mathematics in Arabic: al-Khwarizmi, Khayyam's cubics and al-Kashi"
 ---
 
-Chapter 5 followed the quadratic equation in China and India. This chapter follows it, and then the cubic, in books written in Arabic. Al-Khwarizmi wrote his book on al-jabr and al-muqabala in the earlier ninth century. He states six kinds of equation in words, gives a rule for each kind, and proves the rules by figures. Omar Khayyam lists the twenty-five kinds of equation up to the cube. He finds a root of a cubic as the meet of two conic sections. Sharaf al-Din al-Tusi asks how many positive roots a cubic has. In 1424 al-Kashi computes $2\pi$ to sixteen decimal places with a polygon of $3 \cdot 2^{28}$ sides. The last section follows al-Khwarizmi's algebra into Latin. We read each writer in an English or French translation, or in a study by a historian, and we prove each method in modern notation.
+Chapter 5 followed the quadratic equation in China and India. This chapter follows it, and then the cubic, in books written in Arabic. Al-Khwarizmi wrote his book on al-jabr and al-muqabala in the earlier ninth century. He states six kinds of equation in words, gives a rule for each kind, and proves the rules by figures. Omar Khayyam lists the twenty-five kinds of equation up to the cube. He finds a root of a cubic as the meet of two conic sections. Sharaf al-Din al-Tusi asks how many positive roots a cubic has. In 1424 al-Kashi computes $2\pi$ to sixteen decimal places with a polygon of $3 \cdot 2^{28}$ sides. The last section follows al-Khwarizmi's algebra into Latin. We read each writer in an English or French translation, or in a study by a historian, and we prove each method in modern notation. @fig:arab-first-figure shows al-Khwarizmi's first figure, with which the chapter starts.
+
+::: figure fig:arab-first-figure {fig=f12-arab-first-figure width=0.45}
+The first figure of al-Khwarizmi for $x^2 + 10x = 39$. The square $x^2$ has a rectangle of breadth $\frac52$ on each side, and four corner squares of area $\frac{25}{4}$ complete a square of side $x + 5$. After [@rosen1831, pp. 13-15].
+:::
 
 ## Goals
 

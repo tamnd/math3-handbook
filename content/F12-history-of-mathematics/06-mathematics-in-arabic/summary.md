@@ -20,9 +20,9 @@ title: Summary
 | $c$ | the number, the constant term | @sec:arab-six-cases |
 | $a$ | the number of squares, the coefficient of $x^2$ | @sec:arab-khayyam-types |
 | $p$, $q$ | $\sqrt b$ and $c/b$, the parameter of the parabola and the diameter of the circle | @sec:arab-khayyam-conics |
-| $m$ | $\sqrt{b/3}$, the place of the maximum of $bx - x^3$ | @sec:arab-tusi |
+| $m$ | the number $\sqrt{b/3}$, where $bx - x^3$ is largest for $x > 0$ | @sec:arab-tusi |
 | $f(x)$ | $bx - x^3$ | @sec:arab-tusi |
 | $k_n$ | the chord $120\cos(180^\circ/n)$ in a circle of radius 60 | @sec:arab-kashi |
 | $s$ | $\sin 3^\circ$ | @sec:arab-kashi |
-| $g(x)$ | $(s + 4x^3)/3$, the map whose fixed point is $\sin 1^\circ$ | @sec:arab-kashi |
+| $g(x)$ | the map $g(x) = (s + 4x^3)/3$, whose fixed point is $\sin 1^\circ$ | @sec:arab-kashi |
 | $L$ | $0.0016$, the contraction constant of $g$ | @sec:arab-kashi |

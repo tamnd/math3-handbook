@@ -59,5 +59,5 @@ Let $c < 2m^3$ in @thm:arab-tusi, and let $u < v$ be the two positive roots. Pro
 :::
 
 ::: exercise exr:arab-khayyam-errors {level=4 source=woepcke1851}
-Woepcke writes that Khayyam discusses the number of positive roots with "une justesse parfaite", except for two errors, and that he does not count negative roots [@woepcke1851, p. xvi]. Take $x^3 + c = bx$. Describe how the parabola and the hyperbola of @prop:arab-khayyam-second meet for $x > 0$ in each case of @thm:arab-tusi. Then explain why a figure alone makes it hard to tell a double root from two close roots.
+Woepcke writes that Khayyam discusses the number of positive roots with "une justesse parfaite", except for two errors, and that he does not count negative roots [@woepcke1851, p. xvi]. Take $x^3 + c = bx$. Describe how the parabola and the hyperbola of @prop:arab-khayyam-second meet for $x > 0$ in each case of @thm:arab-tusi. Then explain why a drawing with no computation cannot tell a double root from two close roots.
 :::

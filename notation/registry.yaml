@@ -6810,6 +6810,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the numbers of elements of a down-set $D$ in the chains of a chain partition'
         concept: chain-partition
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the map g(x) = (s + 4x^3)/3, whose fixed point is \sin 1^\circ'
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -15620,8 +15622,6 @@ symbols:
         meaning: 'the number of means'
       - scope: C23/01-single-population
         meaning: 'the growth law, the per capita growth rate as a function of the size'
-      - scope: F12/06-mathematics-in-arabic
-        meaning: 'the map g(x) = (s + 4x^3)/3, whose fixed point is \sin 1^\circ'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx

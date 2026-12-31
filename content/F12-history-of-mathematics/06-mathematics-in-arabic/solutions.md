@@ -69,7 +69,7 @@ $12 + 4 = 16 = 4^2$. Next, $x^2 - 3x - 4 = (x - 4)(x + 1)$, so the other root is
 :::
 
 ::: solution exr:arab-four-terms
-Split the four terms into two nonempty sides. One term alone on a side gives $x^3 = ax^2 + bx + c$, $x^3 + bx + c = ax^2$, $x^3 + ax^2 + c = bx$ and $x^3 + ax^2 + bx = c$. Two terms on each side give $x^3 + ax^2 = bx + c$, $x^3 + bx = ax^2 + c$ and $x^3 + c = ax^2 + bx$. This is $\binom44(2^3 - 1) = 7$.
+Split the four terms into two nonempty sides. One term by itself on a side gives $x^3 = ax^2 + bx + c$, $x^3 + bx + c = ax^2$, $x^3 + ax^2 + c = bx$ and $x^3 + ax^2 + bx = c$. Two terms on each side give $x^3 + ax^2 = bx + c$, $x^3 + bx = ax^2 + c$ and $x^3 + c = ax^2 + bx$. This is $\binom44(2^3 - 1) = 7$.
 :::
 
 ::: solution exr:arab-double-root
