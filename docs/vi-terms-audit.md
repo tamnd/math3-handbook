@@ -8981,3 +8981,92 @@ Terms that the plan homes, by chapter:
 | 10 | L-genus; Â-genus; Todd class; Hirzebruch signature theorem | L-giống; Â-giống; lớp Todd; định lý ký số Hirzebruch |
 | 11 | topological index; analytic index of an elliptic operator | chỉ số tôpô; chỉ số giải tích của toán tử eliptic |
 | 11 | Atiyah-Singer index theorem | định lý chỉ số Atiyah-Singer |
+
+### 5.75 Homotopy theory (G10)
+
+These words were decided from the plan `docs/plan/112_g10.md` before the first chapter, and compared with the registry and with the words of G1, G5, A10, F6, F11, G11 and G27 in this file. Words of those volumes stay: đồng luân, tương đương đồng luân, kiểu đồng luân, không gian co rút được, phép co rút biến dạng, tính chất mở rộng đồng luân, trụ ánh xạ, phép treo, nón, nhóm cơ bản, không gian phủ, phức CW, ô, đồng điều kỳ dị, đồng điều tế bào, đồng điều rút gọn, đồng cấu Hurewicz, định lý cắt bỏ, định lý hệ số phổ dụng, tích cup, công thức Künneth, bất biến Hopf, không gian thấu kính, tổng nêm, ánh xạ thương, dãy phổ, trang của một dãy phổ, cặp khớp, phức có lọc, đồng cấu Bockstein, lớp cản trở, hàm tử Ext, hàm tử Tor, phạm trù tam giác, tiền bó, bổ đề Yoneda, phép liên hợp, mở rộng Kan trái, phạm trù abel, dãy khớp, bổ đề năm, nhóm abel, điểm gốc, thớ, dãy thớ, thân, thân ổn định, miền ổn định, H-không gian, định lý treo Freudenthal, ánh xạ n-liên thông, phân thớ, thớ hóa, thớ hóa Serre, không gian đáy, không gian toàn phần, tích smash, tương đương đồng luân yếu, không gian vòng, không gian đường, không gian Eilenberg-MacLane, bình phương Steenrod, đa tạp Stiefel, dãy Gysin.
+
+These words have no firm Vietnamese source or are doubtful, and they wait for a native reader (#2560): phép transgression (transgression), độ vượt (excess of a monomial), sừng (horn), tựa phạm trù (quasi-category), hệ phân tích yếu (weak factorization system), lập luận vật nhỏ (small object argument), vật đối thớ hóa được (cofibrant object), vật thớ hóa được (fibrant object), phổ con đối chung (cofinal subspectrum), k-bất biến (k-invariant).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Homotopy Theory (title of G10) | Lý thuyết đồng luân |
+| based space; based map; based homotopy | không gian có điểm gốc; ánh xạ bảo toàn điểm gốc, as in F11; đồng luân bảo toàn điểm gốc |
+| free homotopy; free homotopy classes [X, Y] | đồng luân tự do; các lớp đồng luân tự do. The text never drops "bảo toàn điểm gốc" or "tự do" where both kinds occur |
+| pointed set | tập có điểm gốc |
+| relative homotopy group; pair; triad | nhóm đồng luân tương đối; cặp; bộ ba không gian |
+| connecting map | ánh xạ nối; đồng cấu nối only where it is a homomorphism |
+| action of π_1; orbit | tác động của π_1; quỹ đạo |
+| n-connected (space, pair, map); n-connected cover | n-liên thông; phủ n-liên thông |
+| reduced suspension; unreduced suspension; suspension homomorphism | phép treo rút gọn; phép treo không rút gọn; đồng cấu treo |
+| X₊ | X thêm một điểm gốc rời |
+| Eckmann-Hilton argument | lập luận Eckmann-Hilton |
+| lift (noun); to lift | ánh xạ nâng; nâng |
+| fibration; Hurewicz fibration; Kan fibration; principal fibration | thớ hóa; thớ hóa Hurewicz; thớ hóa Kan; thớ hóa chính. A fibre bundle is phân thớ and never thớ hóa, as in G11; phân thớ chính is a principal bundle |
+| Hopf fibration, Hopf bundle | phân thớ Hopf, as phân thớ Hopf của các kiểu of F11 |
+| homotopy fibre; fibre homotopy equivalence | thớ đồng luân; tương đương đồng luân theo thớ. Tương đương theo từng thớ of F11 is another notion |
+| cofibration; cofibre; mapping cone; Puppe sequence | đối thớ hóa; đối thớ, as in F11; nón ánh xạ; dãy Puppe |
+| transport along a path; monodromy action | vận chuyển dọc một đường, as in F11; tác động đơn đạo |
+| homogeneous space; orthogonal, unitary, symplectic group | không gian thuần nhất; nhóm trực giao, nhóm unita, nhóm symplectic |
+| weak homotopy equivalence; weak equivalence (in a model category) | tương đương đồng luân yếu; tương đương yếu |
+| CW approximation; compression lemma | xấp xỉ CW; bổ đề nén |
+| homotopy excision | cắt bỏ đồng luân |
+| stable homotopy group | nhóm đồng luân ổn định |
+| Ω-spectrum; spectrum (of spaces) | Ω-phổ; phổ. Phổ of an operator and phổ nguyên tố of a ring are other notions, and the text says "phổ các không gian" where they could meet |
+| cohomology theory (reduced, unreduced); additivity axiom | lý thuyết đối đồng điều (rút gọn, không rút gọn); tiên đề cộng tính |
+| representable; Brown representability theorem | biểu diễn được; định lý biểu diễn được Brown |
+| Postnikov tower; stage of a tower | tháp Postnikov; tầng của tháp |
+| obstruction; obstruction class; obstruction theory | vật cản, as in G4, G9 and G11; lớp cản trở, the registry form of A10; lý thuyết vật cản |
+| local coefficient system; twisted coefficients | hệ hệ số địa phương; hệ số xoắn |
+| edge map; transgression | ánh xạ cạnh; phép transgression, as dạng transgression of G11. Siêu việt is transcendental |
+| Serre class of abelian groups; isomorphism mod 𝒞 | lớp Serre các nhóm abel; đẳng cấu theo modulo 𝒞 |
+| cohomology operation; stable operation | phép toán đối đồng điều; phép toán ổn định |
+| Cartan formula; Adem relation | công thức Cartan; hệ thức Adem |
+| admissible monomial; excess | đơn thức chấp nhận được; độ vượt |
+| Steenrod power | lũy thừa Steenrod |
+| stem; stable stem; the 3-stem | thân; thân ổn định, as in F11; thân thứ ba |
+| simplicial set; face map; degeneracy map; horn | tập đơn hình, as in F6; ánh xạ mặt; ánh xạ suy biến (các mặt, các suy biến of F6); sừng |
+| geometric realization; singular simplicial set; nerve | hiện thực hình học, as in F6; phức kỳ dị, as the singular complex of F6, with tập đơn hình kỳ dị in brackets at its first use; thần kinh, as in F6 |
+| left lifting property; right lifting property | tính chất nâng trái; tính chất nâng phải |
+| model category; cofibrant; fibrant | phạm trù mô hình; đối thớ hóa được; thớ hóa được |
+| homotopy category Ho(𝓜) | phạm trù đồng luân |
+| compactly generated space; weak Hausdorff | không gian sinh compact; Hausdorff yếu |
+| suspension spectrum; sphere spectrum | phổ treo; phổ mặt cầu |
+| cofinal subspectrum | phổ con đối chung |
+| Adams chart; Adams filtration; minimal resolution | biểu đồ Adams; lọc Adams; giải thức cực tiểu |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Hopf, Hurewicz, Whitehead, Freudenthal, Blakers, Massey, Eilenberg, MacLane, Brown, Postnikov, Moore, Serre, Wang, Leray, Steenrod, Adem, Cartan, Bockstein, Adams, Toda, James, Kan, Quillen, Puppe, Eckmann, Hilton, Milnor, Joyal, Lurie, Zeeman, Borel | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | homotopy group; relative homotopy group; n-connected space | nhóm đồng luân; nhóm đồng luân tương đối; không gian n-liên thông |
+| 1 | abelian space; loop space; reduced suspension | không gian abel; không gian vòng; phép treo rút gọn |
+| 1 | smash product; H-space; Whitehead product | tích smash; H-không gian; tích Whitehead |
+| 2 | Hurewicz fibration; Serre fibration; homotopy fibre | thớ hóa Hurewicz; thớ hóa Serre; thớ đồng luân |
+| 2 | fibre homotopy equivalence; Hopf fibration; cofibration | tương đương đồng luân theo thớ; phân thớ Hopf; đối thớ hóa |
+| 2 | mapping cone; Puppe sequence; principal fibration | nón ánh xạ; dãy Puppe; thớ hóa chính |
+| 3 | weak homotopy equivalence; Whitehead's theorem; CW approximation | tương đương đồng luân yếu; định lý Whitehead; xấp xỉ CW |
+| 3 | Blakers-Massey theorem; Freudenthal suspension theorem; stable homotopy group | định lý Blakers-Massey; định lý treo Freudenthal; nhóm đồng luân ổn định |
+| 3 | Hurewicz theorem; relative Hurewicz theorem; Moore space | định lý Hurewicz; định lý Hurewicz tương đối; không gian Moore |
+| 4 | Eilenberg-MacLane space; Ω-spectrum | không gian Eilenberg-MacLane; Ω-phổ |
+| 4 | cohomology theory; Brown representability theorem | lý thuyết đối đồng điều; định lý biểu diễn được Brown |
+| 5 | Postnikov tower; k-invariant; Whitehead tower | tháp Postnikov; k-bất biến; tháp Whitehead |
+| 5 | Moore-Postnikov tower; n-connected map | tháp Moore-Postnikov; ánh xạ n-liên thông |
+| 6 | local coefficient system; Serre spectral sequence; transgression | hệ hệ số địa phương; dãy phổ Serre; phép transgression |
+| 6 | Wang sequence; Serre class of abelian groups | dãy Wang; lớp Serre các nhóm abel |
+| 7 | cohomology operation; Steenrod square; Adem relations | phép toán đối đồng điều; bình phương Steenrod; các hệ thức Adem |
+| 7 | Steenrod algebra; admissible monomial | đại số Steenrod; đơn thức chấp nhận được |
+| 8 | Serre's theorem on homotopy groups of spheres | định lý Serre về các nhóm đồng luân của mặt cầu |
+| 8 | stable stem; James construction | thân ổn định; phép dựng James |
+| 9 | simplicial set; geometric realization; singular simplicial set | tập đơn hình; hiện thực hình học; phức kỳ dị |
+| 9 | Kan complex; Kan fibration; nerve of a category | phức Kan; thớ hóa Kan; thần kinh của một phạm trù |
+| 9 | quasi-category; weak factorization system; model category | tựa phạm trù; hệ phân tích yếu; phạm trù mô hình |
+| 9 | small object argument; Quillen adjunction; Quillen equivalence | lập luận vật nhỏ; phép liên hợp Quillen; tương đương Quillen |
+| 9 | Kan-Quillen model structure | cấu trúc mô hình Kan-Quillen |
+| 10 | spectrum; CW spectrum; suspension spectrum | phổ; phổ CW; phổ treo |
+| 10 | sphere spectrum; Eilenberg-MacLane spectrum; stable homotopy category | phổ mặt cầu; phổ Eilenberg-MacLane; phạm trù đồng luân ổn định |
+| 11 | Adams spectral sequence; minimal resolution; Adams filtration | dãy phổ Adams; giải thức cực tiểu; lọc Adams |
