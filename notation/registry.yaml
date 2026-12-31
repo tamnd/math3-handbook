@@ -1007,6 +1007,8 @@ symbols:
         meaning: 'the matrix e_i e_i^T with the entry 1 in place (i, i) and 0 elsewhere, as E_i'
       - scope: G25/01-projective-plane-axioms
         meaning: 'the group of the elations with a given axis and the centre C together with 1, as E_C'
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the matrix with 1 in the place (i, j) and 0 elsewhere, as E_ij'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -1283,6 +1285,8 @@ symbols:
         meaning: 'the subspace of the vectors that are orthogonal to a subset with respect to a form'
       - scope: A14/03-boolean-algebras-stone-duality
         meaning: 'the largest open set disjoint from an open set O, the complement of its closure, as O^\perp'
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the vectors y with B(x, y) = 0 for all x in U, for a sesquilinear form B, as U^\perp'
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -6081,6 +6085,9 @@ symbols:
     meaning: the dual space of a vector space
     concept: dual-space
     volume: A2
+    local:
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the dual space of a right vector space V over D, a left vector space over D'
   - latex: '\operatorname{ev}_{.}'
     meaning: the evaluation at a point or a vector, as a functional
     concept: double-dual
@@ -7746,6 +7753,8 @@ symbols:
         meaning: 'the product measure on {0, 1}^n in which each coordinate is 1 with probability p, as mu_p'
       - scope: G26/12-valuations
         meaning: 'the motion invariant measure on the q-flats of R^n, as \mu_q, and the part of degree j of a valuation, as \mu_j'
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the map x -> xc of a vector space over a division ring, as mu_c'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -9773,6 +9782,9 @@ symbols:
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
     volume: G2
+    local:
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the map [x] -> [f(x)] of the points for an injective semilinear map f, as P(f)'
   - latex: '\mathbf{P}^2(.)'
     meaning: the projective plane over a field F, the projective space of F^3
     concept: projective-plane
@@ -25843,3 +25855,20 @@ symbols:
     meaning: 'the entries of a real list x in increasing order, as x^\uparrow'
     concept: majorization
     volume: A17
+  # G25 Incidence Geometry and Buildings, Chapter 4
+  - latex: '\Gamma\mathrm{L}(.)'
+    meaning: 'the group of the bijective semilinear maps of a vector space V'
+    concept: semilinear-map
+    volume: G25
+  - latex: '\mathrm{P}\Gamma\mathrm{L}(.)'
+    meaning: 'the projective semilinear group, the collineations P(f) of P(V)'
+    concept: projective-semilinear-group
+    volume: G25
+  - latex: '\mathrm{PGL}(.)'
+    meaning: 'the group of the projective transformations P(A) of P(V) with A linear'
+    concept: projective-linear-group
+    volume: G25
+  - latex: '.^{\circ}'
+    meaning: 'the annihilator of a subspace in the dual space, or back in V'
+    concept: annihilator
+    volume: G25
