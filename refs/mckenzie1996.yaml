@@ -1,0 +1,12 @@
+key: mckenzie1996
+type: article
+authors: [Ralph McKenzie]
+title: "Tarski's finite basis problem is undecidable"
+journal: International Journal of Algebra and Computation
+volume: 6
+number: 1
+year: 1996
+pages: 49-104
+doi: 10.1142/s0218196796000040
+open: false
+note: "No algorithm decides whether a finite algebra of a finite language has a finite basis, as Drensky reports on p. 6 of arXiv:2602.18805. This book did not open the paper."

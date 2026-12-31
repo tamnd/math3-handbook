@@ -1,12 +1,12 @@
 ---
 title: "Định lý không gian con Schmidt"
 source: content/T8-diophantine-approximation/09-subspace-theorem/index.md
-source_hash: "097cf8d3"
+source_hash: "42cf60c6"
 translator: agent
 reviewed_by: ""
 ---
 
-Định lý Roth cho một cận của tích hai dạng tuyến tính tại các điểm nguyên. Định lý không gian con Schmidt cho một cận của tích $n$ dạng với $n$ biến: các điểm mà tại đó tích nhỏ hơn $\lvert x\rvert^{-\delta}$ nằm trong hữu hạn không gian con thực sự. Từ đó ta được các số mũ tốt nhất của phép xấp xỉ đồng thời các số đại số, và tính hữu hạn nghiệm của các phương trình dạng norm. Nó cũng cho tính siêu việt của các số có những khối chữ số lặp lại. @fig:dsub-planes cho thấy một ví dụ: gần như mọi giá trị nhỏ nằm trong ba mặt phẳng.
+Định lý Roth cho một cận của tích hai dạng tuyến tính tại các điểm nguyên. Định lý không gian con Schmidt cho một cận của tích $n$ dạng với $n$ biến: các điểm mà tại đó tích nhỏ hơn $\lvert x\rvert^{-\delta}$ nằm trong hữu hạn không gian con thực sự. Từ đó ta được các số mũ tốt nhất của phép xấp xỉ đồng thời các số đại số, và tính hữu hạn nghiệm của các phương trình dạng norm. Nó cũng cho tính siêu việt của các số vô tỉ có những khối chữ số dài lặp lại. @fig:dsub-planes cho thấy một ví dụ: gần như mọi giá trị nhỏ nằm trong ba mặt phẳng.
 
 ::: figure fig:dsub-planes {fig=t8-dsub-planes width=0.85}
 Các điểm nguyên $u = (x, y, z)$, gồm $24$ điểm, với $\lvert u\rvert = \max(\lvert x\rvert, \lvert y\rvert, \lvert z\rvert) \leq 60$ và $\lvert u\rvert\,\lvert L_1L_2L_3(u)\rvert < 1$ cho ba dạng $x + \sqrt2\,y + \sqrt3\,z$, $x + \sqrt2\,y - \sqrt3\,z$ và $x - \sqrt2\,y - \sqrt3\,z$. Hai mươi điểm trong số đó nằm trong các mặt phẳng $x = 0$, $y = 0$ và $z = 0$, vẽ màu xám. Bốn điểm còn lại nằm trên hai đường thẳng, vẽ nét đứt.

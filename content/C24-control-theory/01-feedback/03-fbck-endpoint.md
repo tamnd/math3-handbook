@@ -5,7 +5,7 @@ title: How the end depends on the control
 For $x' = u x$ with $x(0) = \xi$ the end is $x(T) = \xi e^{\int_0^T u}$. If two controls differ by $1$ on an interval of length $\varepsilon$ and agree elsewhere, their ends differ at most by the factor $e^{\varepsilon}$. So the end depends on the integral distance $\varepsilon$ of the controls, not on their largest distance $1$, at least under one common bound. @fig:fbck-needle shows this for another system. How does the end depend on the start and on the control, and when does it have a derivative?
 
 ::: figure fig:fbck-needle {fig=c24-fbck-needle width=0.9}
-The system $x' = -x + u$ from $x(0) = 1$. Left: the control $\bar u = 0$ and a control $u_\varepsilon$ equal to $1$ on $(0.7, 1]$ and to $0$ elsewhere. Right: the two solutions. The controls are $1$ apart on the short interval, and the solutions end $0.035$ apart at $T = 3$.
+The system $x' = -x + u$ from $x(0) = 1$. (a) The control $\bar u = 0$ and a control $u_\varepsilon$ equal to $1$ on $(0.7, 1]$ and to $0$ elsewhere. (b) The two solutions. The controls are $1$ apart on the short interval, and the solutions end $0.035$ apart at $T = 3$.
 :::
 
 ## Grönwall's inequality with an integrable factor

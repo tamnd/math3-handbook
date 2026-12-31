@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S22-statistics/03-standard-deviation/solutions.md
-source_hash: "1943d5eb"
+source_hash: "ad56571d"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Trung bình là $\frac{785}{5} = 157$ g. Các độ lệch là $-5$, 3, $-10$, 1
 :::
 
 ::: solution exr:sdv-ozone-k
-Nó nằm trên trung bình $\frac{168 - 42.1}{32.8} \approx 3.83$ độ lệch chuẩn. Theo @thm:sdv-chebyshev, nhiều nhất là phần $\frac{1}{3.83^2} \approx 0.068$ các số đo nằm xa như vậy, tức là nhiều nhất $0.068 \cdot 116 \approx 7.9$, vậy nhiều nhất 7 số đo. Thực tế chỉ có chính số đo 168.
+Nó nằm trên trung bình $\frac{168 - 42.13}{32.85} \approx 3.83$ độ lệch chuẩn. Theo @thm:sdv-chebyshev, nhiều nhất là phần $\frac{1}{3.83^2} \approx 0.068$ các số đo nằm xa như vậy, tức là nhiều nhất $0.068 \cdot 116 \approx 7.9$, vậy nhiều nhất 7 số đo. Thực tế chỉ có chính số đo 168.
 :::
 
 ::: hint exr:sdv-two-groups

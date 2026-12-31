@@ -1,0 +1,9 @@
+key: gao2026
+type: preprint
+authors: [Shuhong Gao]
+title: Counterexamples to the Jacobian conjecture in dimensions greater than two
+year: 2026
+arxiv: "2608.00222"
+url: https://arxiv.org/abs/2608.00222
+open: true
+note: Version 2 of November 4, 2026. Section 1 says that the Jacobian conjecture was raised by Keller and that a counterexample in dimension three was announced by L. Alpöge on July 19, 2026. Section 3.4 restates the map of degrees 7, 6, 4 in three variables, with Jacobian determinant -2 and three points in each general fiber (Theorem 3.3). The abstract says that the construction gives counterexamples in every dimension greater than two. The announcement itself, a post on x.com (status 2079028340955197566), returned HTTP 402 on 2026-12-29 and was not seen; the text takes the name and the date from Section 1 of this preprint and from ramoshulakdequeiroz2026. Not refereed on 2026-12-29.

@@ -1,7 +1,7 @@
 ---
 title: "Các không điểm"
 source: content/N23-special-functions-asymptotics-approximation/08-orthogonal-polynomials/03-opol-zeros.md
-source_hash: "047fd3ff"
+source_hash: "6acf4232"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Các không điểm của $p_1, \dots, p_8$ đối với hàm trọng Legendre, 
 
 Gọi $I$ là khoảng đóng nhỏ nhất chứa giá của $\mu$. Khoảng này có thể bị chặn, là một nửa đường thẳng hoặc là $\mathbb{R}$. Giá là tập vô hạn, nên $I$ có điểm trong.
 
-::: theorem thm:opol-zeros (Các không điểm của đa thức trực chuẩn) {lean="none: Mathlib không có đa thức trực giao của một độ đo"}
+::: theorem thm:opol-zeros (Các không điểm của đa thức trực chuẩn)
 Cho $n \ge 1$.
 
 1. Đa thức $p_n$ có $n$ không điểm thực phân biệt. Tất cả đều đơn và nằm ở phần trong của $I$.
@@ -29,6 +29,9 @@ Cho $n \ge 1$.
 *Phần 2.* Theo @eq:opol-cd-diagonal và $p_0^2 > 0$, với mọi $x$ thực
 $$ p_{n+1}'(x) \, p_n(x) - p_n'(x) \, p_{n+1}(x) > 0 . $$ {#eq:opol-wronskian}
 Tại một không điểm của $p_{n+1}$, bất đẳng thức này cho $p_{n+1}' \, p_n > 0$. Gọi $x < x'$ là hai không điểm liền nhau của $p_{n+1}$. Các không điểm đều đơn, nên $p_{n+1}'(x)$ và $p_{n+1}'(x')$ trái dấu. Vậy $p_n(x)$ và $p_n(x')$ cũng trái dấu, và $p_n$ có một không điểm trong $(x, x')$. Có $n$ khoảng như vậy, và $p_n$ có $n$ không điểm. Vậy mỗi khoảng chứa đúng một không điểm.
+:::
+
+::: lean thm:opol-zeros
 :::
 
 Nếu giá có một khe hở thì các không điểm gần như tránh khe hở đó.
@@ -53,7 +56,7 @@ $$ J_n = \begin{pmatrix} b_0 & a_1 & & & \\ a_1 & b_1 & a_2 & & \\ & a_2 & b_2 &
 Ma trận Jacobi $J_5$. Các khối $J_2$, $J_3$ và $J_4$ nằm ở góc trên bên trái của ma trận. Mọi vị trí ngoài ba đường chéo đều bằng 0.
 :::
 
-::: proposition prop:opol-jacobi-matrix (Không điểm là trị riêng) {lean="none: Mathlib không có đa thức trực giao của một độ đo"}
+::: proposition prop:opol-jacobi-matrix (Không điểm là trị riêng)
 Cho $n \ge 1$ và $v(x) = (p_0(x), p_1(x), \dots, p_{n-1}(x))^T$. Gọi $e_n$ là vectơ cuối cùng của cơ sở chính tắc.
 
 1. Với mọi $x$ phức, $J_n v(x) = x \, v(x) - a_n \, p_n(x) \, e_n$.
@@ -63,6 +66,9 @@ Cho $n \ge 1$ và $v(x) = (p_0(x), p_1(x), \dots, p_{n-1}(x))^T$. Gọi $e_n$ l�
 
 ::: proof
 Hàng thứ $j + 1$ của vectơ $J_n v(x)$ là $a_j \, p_{j-1} + b_j \, p_j + a_{j+1} \, p_{j+1}$ với $j < n - 1$, và biểu thức này bằng $x \, p_j$. Trong hàng cuối thiếu số hạng $a_n \, p_n$. Đây là phần 1. Nếu $p_n(x_k) = 0$ thì $J_n v(x_k) = x_k \, v(x_k)$, và $v(x_k) \ne 0$ vì phần tử đầu tiên của vectơ này là $p_0 > 0$. Vậy $n$ không điểm phân biệt là các trị riêng. Một ma trận $n \times n$ có không quá $n$ trị riêng, nên đó là tất cả các trị riêng, và mỗi không gian riêng có số chiều 1 (@cor:distinct-eigenvalues). Công thức cho độ dài là định nghĩa của $K_n$. Trong phần 3, cả $p_n/\kappa_n$ và $\det(x I - J_n)$ đều là đa thức bậc $n$ có hệ số đầu bằng 1 và có cùng $n$ không điểm (@thm:eigenvalue-root).
+:::
+
+::: lean prop:opol-jacobi-matrix
 :::
 
 ::: example ex:opol-three-nodes (Ba nút)
@@ -77,7 +83,7 @@ Các số $a_n$ và $b_n$ nói nhiều hơn những gì các đa thức dường
 
 Trong @fig:opol-interlacing, các không điểm dồn lại ở gần hai đầu. Theo góc $\theta$ với $x = \cos\theta$, chúng gần như cách đều nhau. Định lý so sánh Sturm chứng minh một nửa của nhận xét này.
 
-::: proposition prop:opol-legendre-spacing (Khoảng cách giữa các không điểm của $P_n$) {lean="none: Mathlib không có định lý so sánh Sturm"}
+::: proposition prop:opol-legendre-spacing (Khoảng cách giữa các không điểm của $P_n$)
 Cho $n \ge 2$, và gọi $0 < \theta_1 < \dots < \theta_n < \pi$ là các góc có $P_n(\cos\theta_k) = 0$. Khi đó
 $$ \theta_{k+1} - \theta_k < \frac{\pi}{n + \frac12} \qquad (1 \le k \le n - 1) . $$ {#eq:opol-spacing}
 :::
@@ -88,6 +94,9 @@ $$ u'' + \Big( \big( n + \tfrac12 \big)^2 + \frac{1}{4 \sin^2\theta} \Big) u = 0
 Các không điểm của $u$ trong $(0, \pi)$ là các góc $\theta_k$. Đặt $N = n + \frac12$. Hàm $\sin(N(\theta - \theta_k))$ là nghiệm của $v'' + N^2 v = 0$, và hai không điểm $\theta_k$ và $\theta_k + \frac\pi N$ của hàm này là liên tiếp.
 
 Giả sử $\theta_{k+1} - \theta_k \ge \frac\pi N$. Khi đó cả hai không điểm này nằm trong $(0, \pi)$. Hệ số trong @eq:opol-legendre-angle lớn hơn $N^2$ ở mọi nơi. Theo @thm:strm-comparison, hàm $u$ có một không điểm trong khoảng mở $(\theta_k, \theta_k + \frac\pi N)$. Khoảng này chứa trong $(\theta_k, \theta_{k+1})$, nơi $u$ không có không điểm nào. Đây là một mâu thuẫn.
+:::
+
+::: lean prop:opol-legendre-spacing
 :::
 
 Với $n = 8$, cận này là $\frac{\pi}{8.5} = 0.369599$. Khoảng cách giữa các góc nằm giữa $0.366280$ ở hai đầu và $0.368958$ ở giữa, nên gần như đạt đến cận. Theo $x$, các khoảng cách khi đó xấp xỉ $\frac{\pi}{n} \sqrt{1 - x^2}$. Hàm $\pi \sqrt{1 - x^2}$ cũng là giới hạn của $n \, \lambda_n(x)$ trong @fig:opol-christoffel, và @sec:opol-quadrature giải thích vì sao.

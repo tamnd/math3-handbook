@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S22-statistics/03-standard-deviation/exercises.md
-source_hash: "0e347944"
+source_hash: "0dc9a2ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Một mẫu 5 quả táo có khối lượng 152, 160, 147, 171 và 155 g. Tìm 
 :::
 
 ::: exercise exr:sdv-ozone-k {level=2}
-Các số đo ozone có trung bình 42.1 ppb và độ lệch chuẩn 32.8 ppb. Số đo cao nhất là 168 ppb. Nó nằm trên trung bình bao nhiêu độ lệch chuẩn? Bất đẳng thức Chebyshev nói gì về số các số đo nằm cách trung bình ít nhất xa như vậy, trong 116 số đo?
+Các số đo ozone có trung bình 42.13 ppb và độ lệch chuẩn 32.85 ppb. Số đo cao nhất là 168 ppb. Nó nằm trên trung bình bao nhiêu độ lệch chuẩn? Bất đẳng thức Chebyshev nói gì về số các số đo nằm cách trung bình ít nhất xa như vậy, trong 116 số đo?
 :::
 
 ::: exercise exr:sdv-two-groups {level=3}

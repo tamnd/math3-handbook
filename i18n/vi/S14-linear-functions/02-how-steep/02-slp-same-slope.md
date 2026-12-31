@@ -1,7 +1,7 @@
 ---
 title: Cùng một hệ số góc ở mọi chỗ
 source: content/S14-linear-functions/02-how-steep/02-slp-same-slope.md
-source_hash: "fac83841"
+source_hash: "931f8171"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Ta cũng dùng một sự kiện về các đường thẳng. Hai đường th�
 ## Định lý
 
 ::: theorem thm:slp-same (Mọi cặp điểm cho cùng một hệ số góc)
-Cho $L$ là một đường thẳng không thẳng đứng. Cho $A$ và $B$ là hai điểm khác nhau của $L$, và cho $C$ và $D$ là hai điểm khác nhau khác của $L$. Khi đó hệ số góc từ $A$ đến $B$ bằng hệ số góc từ $C$ đến $D$.
+Cho $L$ là một đường thẳng không thẳng đứng. Cho $A$ và $B$ là hai điểm khác nhau của $L$, và cho $C$ và $D$ cũng là hai điểm khác nhau của $L$. Khi đó hệ số góc từ $A$ đến $B$ bằng hệ số góc từ $C$ đến $D$.
 :::
 
 ::: proof
@@ -41,7 +41,7 @@ Bây giờ giả sử $L$ không nằm ngang. Các độ dời ngang khác 0, v�
 
 Vẽ tam giác hệ số góc của $A$ và $B$, như trong @fig:slp-similar. Đỉnh thứ ba của nó là $E$, điểm ở cùng độ cao với $A$ và nằm thẳng phía trên hoặc phía dưới $B$. Cạnh $AE$ nằm ngang, và độ dài của nó là độ dời ngang từ $A$ đến $B$. Cạnh $EB$ thẳng đứng, và độ dài của nó là độ dời dọc khi bỏ dấu. Góc tại $E$ là góc vuông. Tương tự, vẽ tam giác hệ số góc $C F D$ của $C$ và $D$.
 
-Các cạnh $AE$ và $CF$ nằm trên hai đường thẳng nằm ngang, và hai đường thẳng nằm ngang thì song song. Đường thẳng $L$ cắt cả hai. Góc tại $A$ giữa tia nằm ngang hướng sang phải và tia dọc theo $L$ hướng sang phải, về phía $B$, là góc đồng vị với góc tại $C$. Theo sự kiện 1, hai góc này bằng nhau. Vậy các tam giác $AEB$ và $CFD$ có hai góc bằng nhau: các góc vuông tại $E$ và $F$, và các góc tại $A$ và $C$. Theo sự kiện 2, hai tam giác đồng dạng, và
+Nếu $A$ và $C$ là cùng một điểm, hai tam giác có cùng một góc tại điểm đó. Nếu $A$ và $C$ là hai điểm khác nhau, các cạnh $AE$ và $CF$ nằm trên hai đường thẳng nằm ngang khác nhau, vì $L$ không nằm ngang. Hai đường thẳng này song song, và $L$ cắt cả hai. Góc tại $A$ giữa tia nằm ngang hướng sang phải và tia dọc theo $L$ hướng sang phải, về phía $B$, là góc đồng vị với góc tại $C$. Theo sự kiện 1, hai góc này bằng nhau. Vậy trong cả hai trường hợp, các tam giác $AEB$ và $CFD$ có hai góc bằng nhau: các góc vuông tại $E$ và $F$, và các góc tại $A$ và $C$. Theo sự kiện 2, hai tam giác đồng dạng, và
 $$\frac{EB}{AE} = \frac{FD}{CF}.$$
 Vế trái là độ dời dọc từ $A$ đến $B$ chia cho độ dời ngang, khi bỏ dấu của độ dời dọc. Vế phải là thương tương tự cho $C$ và $D$.
 
@@ -49,7 +49,7 @@ Còn phải kiểm tra các dấu. Các điểm $B$ và $D$ nằm trên $L$, ở
 :::
 
 ::: figure fig:slp-similar {fig=s14-slp-similar width=0.6}
-Hai tam giác hệ số góc trên cùng một đường thẳng. Tam giác nhỏ, từ $A$ đến $B$, có độ dời ngang 2 và độ dời dọc 3. Tam giác lớn, từ $C$ đến $D$, có độ dời ngang 4 và độ dời dọc 6. Các góc được đánh dấu tại $A$ và $C$ bằng nhau, nên hai tam giác đồng dạng, và $\tfrac{3}{2} = \tfrac{6}{4}$.
+Hai tam giác hệ số góc trên cùng một đường thẳng. Tam giác nhỏ, từ $A$ đến $B$, có độ dời ngang 2 và độ dời dọc 1. Tam giác lớn, từ $C$ đến $D$, có độ dời ngang 6 và độ dời dọc 3. Các góc được đánh dấu tại $A$ và $C$ bằng nhau, nên hai tam giác đồng dạng, và $\tfrac{1}{2} = \tfrac{3}{6}$.
 :::
 
 Định lý cho phép ta nói về hệ số góc của một đường thẳng, chứ không chỉ về hệ số góc giữa hai điểm. Để tìm nó, ta có thể lấy hai điểm bất kỳ của đường thẳng. Một đường thẳng nằm ngang có hệ số góc 0. Một đường thẳng đứng không có hệ số góc, vì mọi độ dời ngang trên nó đều bằng 0.

@@ -15,7 +15,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F7 | Type Theory | undergraduate | 3 | F2, F4 | 435 |
 | F8 | Model Theory | graduate | | F2, F3, A5 | 450 |
 | F9 | Forcing | graduate | | F2, G1 | 510 |
-| F10 | Topos Theory | graduate | | F2, F6 | 400 |
+| F10 | Topos Theory | graduate | | F2, F6 | 450 |
 | F11 | Homotopy Type Theory | graduate | | F7, G5 | 450 |
 | F12 | History of Mathematics | graduate | | A5, N5, G2 | 450 |
 | F13 | Proof Theory | graduate | | F3, F5, F7 | 525 |
@@ -32,7 +32,7 @@ Shelf F holds the language and the ground of all other shelves: proof, logic, se
 | F24 | Large-Scale Formalization | research | | F7, A10 | 400 |
 | F25 | Tensor Categories | research | | F14, A9 | 400 |
 
-Totals: 25 volumes, 10,374 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,259 pages; research 11 volumes, 4,350 pages.
+Totals: 25 volumes, 10,424 pages; by level: undergraduate 7 volumes, 2,765 pages (year 1: 1 volume, 363 pages; year 2: 3 volumes, 1,117 pages; year 3: 3 volumes, 1,285 pages); graduate 7 volumes, 3,309 pages; research 11 volumes, 4,350 pages.
 
 ## Undergraduate
 
@@ -264,9 +264,9 @@ title: Topos Theory
 slug: topos-theory
 level: graduate
 prereqs: [F2, F6]
-pages: 400
+pages: 450
 msc: [18B, 18F, 03G]
-status: writing
+status: review
 ```
 
 **Why read it.** A topos is a universe of sets that vary, over a space, a site or a logical theory. Sheaf theory in geometry and forcing in logic turn out to be one construction, and each topos has an internal logic in which you can reason as with sets. This volume is the base of F23 and of condensed mathematics (X6).
@@ -291,7 +291,7 @@ level: graduate
 prereqs: [F7, G5]
 pages: 450
 msc: [03B, 55U]
-status: writing
+status: review
 ```
 
 **Why read it.** In homotopy type theory a proof of an equality is a path, and types behave like spaces. You can compute homotopy groups of spheres by writing programs, and isomorphic structures are equal by an axiom. It is a second foundation of mathematics beside sets and the type theory of Lean.

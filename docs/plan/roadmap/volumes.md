@@ -9,21 +9,21 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | elementary | 8 | 1,546 |
 | middle | 6 | 1,640 |
 | high | 11 | 3,614 |
-| undergraduate | 54 | 23,061 |
-| graduate | 86 | 38,268 |
+| undergraduate | 54 | 23,111 |
+| graduate | 86 | 38,420 |
 | research | 137 | 55,600 |
-| total | 302 | 123,729 |
+| total | 302 | 123,931 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | S School | 24 | 6,446 |
-| F Foundations | 25 | 10,374 |
+| F Foundations | 25 | 10,424 |
 | A Algebra | 33 | 13,813 |
-| N Analysis | 52 | 22,569 |
+| N Analysis | 52 | 22,621 |
 | G Geometry and topology | 44 | 18,912 |
 | T Number theory | 22 | 9,350 |
-| D Discrete mathematics | 26 | 10,316 |
-| P Probability and statistics | 19 | 7,954 |
+| D Discrete mathematics | 26 | 10,366 |
+| P Probability and statistics | 19 | 8,004 |
 | C Computation and applications | 42 | 17,745 |
 | X Frontiers | 15 | 6,250 |
 
@@ -109,7 +109,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G5](G-geometry.md#g5-algebraic-topology) | Algebraic Topology | 3 | G1, A4 | 500 |
 | [T4](T-number-theory.md#t4-elliptic-curves) | Elliptic Curves | 3 | T1, A5, N5 | 400 |
 | [D4](D-discrete.md#d4-probabilistic-method) | Probabilistic Method | 3 | D3, P3 | 400 |
-| [P3](P-probability.md#p3-probability-theory) | Probability Theory | 3 | P1, N6 | 507 |
+| [P3](P-probability.md#p3-probability-theory) | Probability Theory | 3 | P1, N6 | 557 |
 | [C3](C-computation.md#c3-numerical-linear-algebra) | Numerical Linear Algebra | 3 | C1 | 400 |
 | [C4](C-computation.md#c4-optimization) | Optimization | 3 | N2, N3, A2 | 450 |
 | [C5](C-computation.md#c5-data-analysis) | Data Analysis | 3 | P2, C3, C4, D3 | 400 |
@@ -132,7 +132,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | --- | --- | --- | --- |
 | [F8](F-foundations.md#f8-model-theory) | Model Theory | F2, F3, A5 | 450 |
 | [F9](F-foundations.md#f9-forcing) | Forcing | F2, G1 | 510 |
-| [F10](F-foundations.md#f10-topos-theory) | Topos Theory | F2, F6 | 400 |
+| [F10](F-foundations.md#f10-topos-theory) | Topos Theory | F2, F6 | 450 |
 | [F11](F-foundations.md#f11-homotopy-type-theory) | Homotopy Type Theory | F7, G5 | 450 |
 | [F12](F-foundations.md#f12-history-of-mathematics) | History of Mathematics | A5, N5, G2 | 450 |
 | [F13](F-foundations.md#f13-proof-theory) | Proof Theory | F3, F5, F7 | 525 |
@@ -158,7 +158,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [N19](N-analysis.md#n19-microlocal-analysis) | Microlocal Analysis | N11, N13, G4 | 400 |
 | [N20](N-analysis.md#n20-geometric-measure-theory) | Geometric Measure Theory | N11, G4 | 530 |
 | [N22](N-analysis.md#n22-evolution-equations) | Evolution Equations | N11, N13 | 450 |
-| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 685 |
+| [N23](N-analysis.md#n23-special-functions,-asymptotics-and-approximation) | Special Functions, Asymptotics and Approximation | N4, N8 | 737 |
 | [N24](N-analysis.md#n24-integral-equations) | Integral Equations | N8 | 624 |
 | [N25](N-analysis.md#n25-differential-and-difference-equations-in-the-complex-domain) | Differential and Difference Equations in the Complex Domain | N23, N24, G5 | 400 |
 | [N26](N-analysis.md#n26-abstract-harmonic-analysis) | Abstract Harmonic Analysis | N14, G12 | 400 |
@@ -168,7 +168,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G8](G-geometry.md#g8-riemannian-geometry) | Riemannian Geometry | G3, G4, G5 | 450 |
 | [G9](G-geometry.md#g9-differential-topology) | Differential Topology | G4, G5 | 507 |
 | [G10](G-geometry.md#g10-homotopy-theory) | Homotopy Theory | G5, A10 | 450 |
-| [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G8 | 400 |
+| [G11](G-geometry.md#g11-characteristic-classes) | Characteristic Classes | G8, G9 | 400 |
 | [G12](G-geometry.md#g12-lie-groups) | Lie Groups | G4, G5, A9, N7 | 450 |
 | [G13](G-geometry.md#g13-schemes) | Schemes | G7, F6 | 502 |
 | [G14](G-geometry.md#g14-cohomology-of-schemes) | Cohomology of Schemes | G13, A10 | 513 |
@@ -180,7 +180,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G25](G-geometry.md#g25-incidence-geometry-and-buildings) | Incidence Geometry and Buildings | G2, A7 | 400 |
 | [G26](G-geometry.md#g26-convex-geometry) | Convex Geometry | N6 | 450 |
 | [G27](G-geometry.md#g27-dimension-and-continua) | Dimension and Continua | G5 | 350 |
-| [G28](G-geometry.md#g28-surgery-theory) | Surgery Theory | G9, G10, G11 | 400 |
+| [G28](G-geometry.md#g28-surgery-theory) | Surgery Theory | G10, G11 | 400 |
 | [G29](G-geometry.md#g29-singularities) | Singularities | G7, G9, N15 | 400 |
 | [T3](T-number-theory.md#t3-analytic-number-theory) | Analytic Number Theory | T1, N5 | 450 |
 | [T5](T-number-theory.md#t5-local-fields) | Local Fields | T2, G1 | 510 |
@@ -194,7 +194,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [D7](D-discrete.md#d7-extremal-combinatorics) | Extremal Combinatorics | D4 | 518 |
 | [D8](D-discrete.md#d8-additive-combinatorics) | Additive Combinatorics | D7, N8, N16, A3, P5 | 400 |
 | [D9](D-discrete.md#d9-boolean-functions) | Boolean Functions | D4 | 366 |
-| [D13](D-discrete.md#d13-posets,-lattices-and-matroids) | Posets, Lattices and Matroids | D2, D3 | 400 |
+| [D13](D-discrete.md#d13-posets,-lattices-and-matroids) | Posets, Lattices and Matroids | D2, D3 | 450 |
 | [D14](D-discrete.md#d14-computational-complexity) | Computational Complexity | F5, D4, D12 | 482 |
 | [D15](D-discrete.md#d15-randomized-algorithms) | Randomized Algorithms | D4, D12, P4 | 400 |
 | [D16](D-discrete.md#d16-pseudorandomness) | Pseudorandomness | D5, D14 | 400 |

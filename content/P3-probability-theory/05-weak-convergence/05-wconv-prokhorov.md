@@ -10,6 +10,9 @@ In @ex:wconv-escape the mass of $\delta_n$ moves out of each bounded interval. A
 A family $\Pi$ of laws on a metric space $S$ is **tight** if for each $\varepsilon > 0$ there is a compact set $K \subseteq S$ with $\mu(K) > 1 - \varepsilon$ for all $\mu \in \Pi$.
 :::
 
+::: lean def:wconv-tight
+:::
+
 On $\mathbb{R}$ the compact sets lie inside intervals $[-a, a]$, so a family is tight if and only if $\sup_{\mu \in \Pi} \mu(\mathbb{R} \setminus [-a, a]) \to 0$ as $a \to \infty$.
 
 ::: example ex:wconv-tight-normals (Normal laws with bounded parameters)
@@ -40,6 +43,9 @@ So $G(-\infty) \le \varepsilon$ and $G(\infty) \ge 1 - \varepsilon$ for each $\v
 For the second claim, suppose that $\mu_n \not\Rightarrow \mu$. Then there are $f \in C_b(\mathbb{R})$, $\delta > 0$ and a subsequence with $|\int f \, d\mu_{n_k} - \int f \, d\mu| \ge \delta$ for all $k$. This subsequence is tight, so by the first claim it has a further subsequence that converges weakly, and by the hypothesis the limit is $\mu$. This contradicts the bound $\delta$.
 :::
 
+::: lean prop:wconv-tight-real
+:::
+
 The second claim is the usual way to prove weak convergence: show tightness, and identify the limit of each convergent subsequence. Chapter 6 identifies the limit through characteristic functions, and the Lindeberg-Feller theorem of Chapter 7 is proved in this way.
 
 ## Prokhorov's theorem
@@ -51,6 +57,9 @@ Let $\Pi$ be a family of laws on a metric space $S$.
 
 1. If $\Pi$ is tight, then $\Pi$ is relatively compact.
 2. If $S$ is a Polish space and $\Pi$ is relatively compact, then $\Pi$ is tight.
+:::
+
+::: lean thm:wconv-prokhorov
 :::
 
 We prove the first part in three steps: a compact space, the embedding into a compact space, and the transfer back. The tool for the compact space is the Riesz representation theorem of N6 (@thm:rmk-riesz). It says that a positive linear functional $\Lambda$ on $C(K)$, for a compact metric space $K$, is $\Lambda f = \int f \, d\mu$ for a unique finite Borel measure $\mu$.

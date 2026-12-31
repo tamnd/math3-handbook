@@ -29,7 +29,7 @@ The numbers are chosen in this order. Each choice depends only on the earlier on
 
 We check the hypotheses in numbered steps.
 
-*Step 1: the degrees.* By step 6, $\log H_h \leq \log H_m \leq \frac\omega2r_1\log H_1$. So $r_h\log H_h$ lies between $(n - 1)r_1\log H_1$ and $nr_1\log H_1$. Also $r_h \geq (n - 1)r_1\log H_1/\log H_m \geq 2/\omega$. With step 5,
+*Step 1: the degrees.* By step 6, $\log H_h \leq \log H_m \leq \frac\omega2r_1\log H_1$. So for $h \geq 2$ the number $r_h\log H_h$ lies between $(n - 1)r_1\log H_1$ and $nr_1\log H_1$, and $r_h \geq (n - 1)r_1\log H_1/\log H_m \geq 2/\omega$. With step 5,
 $$ r_{h+1} \leq \frac{(n-1)r_1\log H_1}{\log H_{h+1}} + 1 \leq \frac\omega{2(n-1)}\cdot\frac{(n-1)r_1\log H_1}{\log H_h} + 1 \leq \frac\omega2r_h + 1 \leq \omega r_h . $$
 For $h \geq 2$ the fraction in the middle is at most $r_h$, and for $h = 1$ it is $(n - 1)r_1$. The last step uses $r_h \geq 2/\omega$, and $r_1 \geq 2/\omega$ holds by step 6. This is hypothesis 2 of @thm:dsub-roth-lemma, and $\sum r_h \leq 2r_1$.
 

@@ -1,7 +1,7 @@
 ---
 title: "Các thuật toán tổng quát"
 source: content/C9-cryptography/06-discrete-logarithms/06-dlgc-generic.md
-source_hash: "675374c8"
+source_hash: "d3cb0381"
 translator: agent
 reviewed_by: ""
 ---
@@ -125,7 +125,7 @@ Vậy một thuật toán tổng quát thành công với xác suất ít nhất
 Kế hoạch của chứng minh có ba bước.
 
 1. Mỗi xâu mà thuật toán giữ ứng với một đa thức $a + bX$ theo một biến chưa biết $X$, lấy giá trị tại $X = x$. Trong một trò chơi thứ hai, máy tiên tri trả lời theo các đa thức này và không bao giờ dùng $x$, và chỉ rút $x$ ở cuối.
-2. Hai trò chơi chỉ khác nhau khi hai đa thức khác nhau có cùng giá trị tại $x$. Một đa thức bậc không vượt quá 1 có nhiều nhất là một nghiệm, nên mỗi cặp tốn không quá $1/q$.
+2. Hai trò chơi chỉ khác nhau khi hai đa thức khác nhau có cùng giá trị tại $x$. Hiệu của chúng là một đa thức khác không, có bậc không vượt quá 1. Hiệu này có nhiều nhất là một nghiệm, nên mỗi cặp tốn không quá $1/q$.
 3. Trong trò chơi thứ hai, câu trả lời độc lập với $x$, nên câu trả lời đúng với xác suất $1/q$.
 
 ::: proof

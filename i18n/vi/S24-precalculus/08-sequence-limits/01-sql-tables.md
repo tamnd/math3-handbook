@@ -1,7 +1,7 @@
 ---
 title: "Dãy số như bảng và như các chấm"
 source: content/S24-precalculus/08-sequence-limits/01-sql-tables.md
-source_hash: "b0dd7cee"
+source_hash: "68804722"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $$ x_{n+1} - \sqrt2 = \frac{\left(x_n - \sqrt2\right)^2}{2x_n}. $$
 Vế phải không bao giờ âm, nên từ $x_1$ trở đi mọi số đoán đều ít nhất bằng $\sqrt2$, và khi đó $2x_n > 2$. Sai số mới nhỏ hơn một nửa bình phương của sai số cũ. Một sai số $0.002$ trở thành nhỏ hơn $0.000\,002$, và một sai số $10^{-6}$ trở thành nhỏ hơn $10^{-12}$. Số chữ số đúng tăng khoảng gấp đôi sau mỗi bước.
 
 ::: pitfall pit:sql-table (Các số hạng đầu có thể đánh lừa)
-Một bảng các số hạng đầu gợi ý dãy số đi về đâu, nhưng nó không chứng minh được gì. Các số hạng $a_n = \frac{1000^n}{n!}$ là $1000$, $500\,000$, khoảng $1.7 \cdot 10^8$, và chúng cứ tăng cho tới $n = 999$, khi đó chúng có hơn 430 chữ số. Thế nhưng từ $n = 1000$ trở đi, mỗi số hạng nhỏ hơn số hạng trước nó, và ta sẽ thấy trong @sec:sql-growth rằng chúng tiến sát về 0. Chỉ một lập luận cho mọi $n$ mới giải quyết được câu hỏi.
+Một bảng các số hạng đầu gợi ý dãy số đi về đâu, nhưng nó không chứng minh được gì. Các số hạng $a_n = \frac{1000^n}{n!}$ là $1000$, $500\,000$, khoảng $1.7 \cdot 10^8$, và chúng cứ tăng cho tới $n = 999$, khi đó chúng có hơn 430 chữ số. Số hạng tiếp theo, $a_{1000}$, bằng $a_{999}$. Thế nhưng từ $n = 1001$ trở đi, mỗi số hạng nhỏ hơn số hạng trước nó, và ta sẽ thấy trong @sec:sql-growth rằng chúng tiến sát về 0. Chỉ một lập luận cho mọi $n$ mới giải quyết được câu hỏi.
 :::
 
 ::: check chk:sql-tables

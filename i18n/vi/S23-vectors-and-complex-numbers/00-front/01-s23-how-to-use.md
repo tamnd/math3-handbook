@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/S23-vectors-and-complex-numbers/00-front/01-s23-how-to-use.md
-source_hash: "882fdf4c"
+source_hash: "d8dc42bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Chương nào cũng có cùng các phần.
 8. “Tự kiểm tra” ở cuối mỗi mục: những câu hỏi ngắn có đáp án ở cuối chương. Hãy làm chúng trước khi đọc tiếp.
 9. Ghi chú: lịch sử của các ý tưởng, nơi chúng đi tới trong toán học về sau, và những cuốn sách khác.
 10. Tóm tắt, cùng danh sách các ký hiệu mới.
-11. Bài tập theo một chiếc thang bốn bậc. Một sao (★) là dùng trực tiếp một mục. Hai sao (★★) cần chọn cách làm hoặc dùng hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là những bài khó hơn, một số lấy từ các cuốn sách kinh điển. Mọi bài tập đều có đáp số hoặc lời giải đầy đủ ở cuối chương của nó.
+11. Bài tập theo một chiếc thang bốn bậc. Một sao (★) là dùng trực tiếp một mục. Hai sao (★★) cần chọn cách làm hoặc dùng hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là những bài khó hơn, một số lấy từ các cuốn sách kinh điển. Mọi bài tập đều có đáp số hoặc lời giải đầy đủ ở cuối chương của nó, chỉ trừ một số bài bốn sao chỉ có gợi ý.
 12. “Cùng thảo luận”: những câu hỏi để bàn trong nhóm, một ý để giải thích cho người khác, và một dự án nhỏ.
 
 ## Cách đọc

@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-rwg-sat.py in Vietnamese.
+alt:
+  d15-rwg-sat: "Sáu vòng tròn trên một hàng, là các trạng thái từ 0 tới 5; trạng thái 5 có vòng tròn kép. Các mũi tên cong phía trên hàng đi từ mỗi trạng thái tới trạng thái tiếp theo: mũi tên từ 0 tới 1 được ghi 1, và các mũi tên từ 1, 2, 3 và 4 được ghi ít nhất 1/2. Các mũi tên cong phía dưới hàng đi từ 1, 2, 3 và 4 tới trạng thái đứng trước, mỗi mũi tên được ghi nhiều nhất 1/2. Bên dưới hàng, được tô màu, là các cận 25, 24, 21, 16, 9 và 0, mỗi cận dưới một trạng thái, với tên n bình phương trừ k bình phương ở bên trái."

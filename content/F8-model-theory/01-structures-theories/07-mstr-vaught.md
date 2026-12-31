@@ -16,6 +16,9 @@ Let $T$ be a set of $\mathcal{L}$-sentences that has a model and has no finite m
 Suppose that $T$ is not complete. Then there is a sentence $\sigma$ such that neither $T \models \sigma$ nor $T \models \neg \sigma$. So $T \cup \{\neg \sigma\}$ has a model, and $T \cup \{\sigma\}$ has a model. Both models are infinite, since $T$ has no finite models. By @cor:mstr-each-size both sets have models $\mathfrak{M}$ and $\mathfrak{N}$ of size $\kappa$. These are models of $T$, so they are isomorphic. But $\sigma$ is false in $\mathfrak{M}$ and true in $\mathfrak{N}$, a contradiction.
 :::
 
+::: lean thm:mstr-vaught
+:::
+
 The condition on finite models is necessary (@exr:mstr-finite-models).
 
 ## Counting models
@@ -51,6 +54,9 @@ Let $K$ be finite. An infinite space has an infinite $\delta$, and its size is $
 *Part 5.* Let $k$ be the prime field, $\mathbb{Q}$ or $\mathbb{F}_p$. An algebraically closed field $F$ of characteristic $p$ is determined up to isomorphism by the size $\delta$ of a transcendence basis $B$ over $k$ (@prop:aclo-closed-isomorphic), and $\delta$ does not depend on $B$ (@thm:aclo-degree-invariant). Each cardinal $\delta$ occurs: take an algebraic closure (@thm:aclo-existence) of a field of rational functions over $k$ in $\delta$ variables. The field $k(B)$ has size at most $\aleph_0 + \delta$. So there are at most $\aleph_0 + \delta$ polynomials over $k(B)$, and each element of $F$ is one of the finitely many roots of one of them. Since $F$ is infinite and contains $B$, its size is $\max(\aleph_0, \delta)$. So the size $\aleph_0$ is reached by $\delta = 0, 1, 2, \dots$ and by $\delta = \aleph_0$, and an uncountable size $\kappa$ by $\delta = \kappa$ only.
 
 *Complete.* The theories have models and no finite models. By @thm:mstr-vaught it is enough to find a size that is at least the size of the language, with one model. Take $\aleph_0$ for $T_\infty$, for $T_K$ with $K$ finite, and for $\operatorname{DLO}$. Take the next cardinal after $\lvert K \rvert$ for $T_K$ with $K$ infinite, and $\aleph_1$ for $\operatorname{ACF}_p$.
+:::
+
+::: lean prop:mstr-spectra
 :::
 
 So a sentence of $\mathcal{L}_K$ cannot distinguish a line from a plane over $\mathbb{Q}$, as Section 1.1 claimed.

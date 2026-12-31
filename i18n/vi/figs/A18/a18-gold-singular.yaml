@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-gold-singular.py in Vietnamese.
+alt:
+  a18-gold-singular: "Bốn hàng, mỗi hàng mười sáu chấm, ứng với các thặng dư từ 0 tới 15 của Z modulo 16. Trong hàng của ell của 2, các chấm 0 và 8 được tô kín. Trong hàng của ell của 4, các bội của 4 được tô kín. Trong hàng của ell của 8, các thặng dư chẵn được tô kín. Trong hàng của ell của 16, cả mười sáu chấm được tô kín. Số chấm được tô kín tăng dần từ hàng này sang hàng sau."

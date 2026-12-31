@@ -1,7 +1,7 @@
 ---
 title: Các đẳng thức Wald và thời điểm thoát
 source: content/P3-probability-theory/10-martingales/06-mart-wald.md
-source_hash: "cca61a90"
+source_hash: "0fc7f5a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ P1, @thm:wald-identity đã tìm kỳ vọng của một tổng có số số h�
 
 Trong mục này, $\xi_1, \xi_2, \ldots$ độc lập cùng phân phối và khả tích, $S_n = \xi_1 + \cdots + \xi_n$, và mỗi $\xi_n$ là $\mathcal{F}_n$-đo được và độc lập với $\mathcal{F}_{n-1}$.
 
-::: theorem thm:mart-wald (Các đẳng thức Wald)
+::: theorem thm:mart-wald (Các đẳng thức Wald) {lean="none: thư viện này chưa chứng minh phép dừng tùy chọn với tổng các giá trị tuyệt đối của các bước làm cận"}
 Cho $\tau$ là một thời điểm dừng với $\mathbb{E}[\tau] < \infty$.
 
 1. $S_\tau$ khả tích và $\mathbb{E}[S_\tau] = \mathbb{E}[\xi_1] \, \mathbb{E}[\tau]$.
@@ -33,7 +33,7 @@ Cho $\tau$ là thời điểm đầu tiên bước ngẫu nhiên công bằng đ
 
 Với các bước $\pm 1$, @prop:mart-gambler-ruin cho thời gian trung bình $i(N - i)$ để rời khỏi $(0, N)$. Với các bước khác, bước ngẫu nhiên nhảy qua đầu mút với một phần vượt quá chưa biết. Đẳng thức Wald thứ hai vẫn cho các cận.
 
-::: proposition prop:mart-exit-time (Thời điểm thoát trung bình)
+::: proposition prop:mart-exit-time (Thời điểm thoát trung bình) {lean="none: chứng minh cần đẳng thức thứ hai của Wald, mà thư viện này chưa chứng minh"}
 Cho $\mathbb{E}[\xi_1] = 0$, $\operatorname{Var}(\xi_1) = \sigma^2 > 0$ và $\lvert \xi_1 \rvert \le c$. Với $a, b > 0$, đặt $\tau = \min\{n : S_n \notin (-a, b)\}$. Khi đó $\mathbb{E}[\tau] < \infty$ và
 $$ \frac{ab}{\sigma^2} \le \mathbb{E}[\tau] \le \frac{(a + c)(b + c)}{\sigma^2} . $$
 :::

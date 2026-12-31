@@ -1,0 +1,11 @@
+key: fanpall1957
+type: article
+authors: [Ky Fan, Gordon Pall]
+title: Imbedding conditions for Hermitian and normal matrices
+journal: Canadian Journal of Mathematics
+volume: 9
+year: 1957
+pages: 298-304
+doi: 10.4153/CJM-1957-036-1
+open: false
+note: Shows that interlacing is the exact condition for a Hermitian matrix with given eigenvalues to be a principal submatrix of one with other given eigenvalues, and treats normal matrices too.

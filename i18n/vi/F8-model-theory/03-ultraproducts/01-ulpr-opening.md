@@ -1,7 +1,7 @@
 ---
 title: "Một trường được làm từ mọi trường nguyên tố"
 source: content/F8-model-theory/03-ultraproducts/01-ulpr-opening.md
-source_hash: "1103ed09"
+source_hash: "443a1552"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,6 +61,9 @@ Các số nguyên tố nhỏ hơn 60. Các ô được tô màu chứa những s
 1. Trong $\mathbb{F}_2$, ta có $-1 = 1 = 1^2$. Giả sử $p$ lẻ. Nhóm $\mathbb{F}_p^\times$ là nhóm cyclic có cấp chẵn $p - 1$ (@prop:ffld-generators), và $-1$ là phần tử duy nhất có cấp 2 của nhóm này. Nếu $s^2 = -1$, thì $s$ có cấp 4, nên 4 chia hết $p - 1$. Ngược lại, giả sử $p = 4k + 1$ và cho $g$ là một phần tử sinh. Khi đó $g^{2k}$ có cấp 2, nên $(g^k)^2 = -1$.
 2. Cho $n \geq 2$. Số $(n!)^2 + 1$ có một ước nguyên tố $p$. Khi đó $p > n$, và $n!$ là một căn bậc hai của $-1$ theo môđun $p$, nên $p \in S$. Số $4 \cdot n! - 1$ là số lẻ. Nếu mọi ước nguyên tố của số này có dạng $4k + 1$, thì tích của chúng cũng có dạng ấy, nhưng $4 \cdot n! - 1$ có dạng $4k + 3$. Vậy số này có một ước nguyên tố $p$ dạng $4k + 3$, và $p > n$. Vì $n$ là tùy ý, cả hai tập đều vô hạn.
 3. Gọi $\mathcal{X}$ là họ gồm $S$ và mọi tập con của $P$ có phần bù hữu hạn. Giao của hữu hạn phần tử của $\mathcal{X}$ chứa tập $S$ bỏ đi hữu hạn điểm, nên giao ấy không rỗng. Theo @lem:lsk-fip, có một siêu lọc $U \supseteq \mathcal{X}$. Siêu lọc $U$ chứa phần bù của mỗi điểm, nên $U$ không phải là siêu lọc chính. Theo định lý Łoś và $S \in U$, câu $\exists x \, (x \cdot x + 1 = 0)$ đúng trong siêu tích. Cùng lập luận ấy với $P \setminus S$ thay cho $S$ cho ta $V$.
+:::
+
+::: lean prop:ulpr-minus-one
 :::
 
 Vậy cụm từ “siêu tích của mọi $\mathbb{F}_p$” không có nghĩa nếu không nêu $U$, và hai trường ở phần 3 không đẳng cấu với nhau. Chứng minh rằng $U$ tồn tại dùng tiên đề chọn, và chứng minh ấy không cho quy tắc nào quyết định được, với mỗi tập số nguyên tố, tập ấy có nằm trong $U$ hay không.

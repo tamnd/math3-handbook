@@ -1,7 +1,7 @@
 ---
 title: "Tịnh tiến, co giãn và gập"
 source: content/S24-precalculus/02-new-from-old/04-nfo-transformations.md
-source_hash: "0c2f4909"
+source_hash: "993fe7e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Nếu $(u, v)$ là một điểm của đồ thị $f$ thì $\left(c + \frac{u}{
 
 Hãy đọc quy tắc thành hai nửa. Theo phương ngang, $u \mapsto c + \frac{u}{b}$ trước hết co giãn theo hệ số $\frac{1}{b}$ rồi tịnh tiến một đoạn $c$. Theo phương thẳng đứng, $v \mapsto a v + d$ trước hết co giãn theo hệ số $a$ rồi tịnh tiến một đoạn $d$. Một số $b$ âm lấy đối xứng đồ thị qua trục $y$, và một số $a$ âm lấy đối xứng nó qua trục $x$.
 
-::: example ex:nfo-population (Một số lượng có mức trần)
+::: example ex:nfo-population (Số hành khách có mức trần)
 Một thị trấn mở một tuyến xe buýt mới. Số hành khách mỗi ngày, $t$ tuần sau khi mở tuyến, được mô hình hóa bởi
 $$ R(t) = \frac{3000}{1 + e^{-0.5(t - 10)}}. $$
 Đây là $a L(b(t - c))$ với hàm logistic $L(x) = \frac{1}{1 + e^{-x}}$, $a = 3000$, $b = 0.5$, $c = 10$ và $d = 0$. Điểm $(0, \frac{1}{2})$ của $L$ đi đến $(10, 1500)$: sau 10 tuần, tuyến xe có một nửa số hành khách cuối cùng của nó. Phép co giãn theo phương ngang với hệ số $\frac{1}{b} = 2$ làm sự tăng trưởng chậm đi hai lần, và phép co giãn theo phương thẳng đứng đưa mức trần từ 1 lên 3000. @fig:nfo-transform vẽ hai đồ thị.

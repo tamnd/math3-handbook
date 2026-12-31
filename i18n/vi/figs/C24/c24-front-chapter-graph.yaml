@@ -1,0 +1,19 @@
+# The labels of figs/C24/c24-front-chapter-graph.py in Vietnamese.
+alt:
+  c24-front-chapter-graph: "Mười hai hộp nhỏ, mỗi hộp cho một chương của cuốn sách, với số chương và một tên ngắn, nằm trong bốn khung có nhãn cho bốn phần. Các hộp của Chương 1 và 9, hai chương chứa con đường ngắn nhất tới cột mốc, được tô bóng. Khung của Phần I ở trên cùng, với Chương 1, 2, 3 và 4 thành một hàng từ trái sang phải. Khung của Phần II ở bên dưới, với Chương 8, 7, 6 và 5 từ trái sang phải, sao cho 6 ở dưới 3 và 5 ở dưới 4. Ở dưới cùng, khung của Phần III có Chương 10 và 9, với 9 ở dưới 6, và khung của Phần IV ở bên phải nó có Chương 11 và 12, với 11 ở dưới 5. Các mũi tên đi sang phải từ 1 tới 2, từ 2 tới 3 và từ 3 tới 4. Các mũi tên đi xuống từ 4 tới 5, từ 5 tới 11 và từ 6 tới 9. Một mũi tên từ 4 rẽ sang trái và đi xuống vào 6. Từ 6, các mũi tên đi sang trái tới 7 và, bên dưới hàng, tới 8. Từ 9, các mũi tên đi sang trái tới 10 và sang phải tới 11. Một mũi tên dài từ 4 đi sang phải rồi đi xuống tới 12."
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'1 Feedback': '1 Phản hồi'
+'2 Controllability': '2 Điều khiển được'
+'3 Observability': '3 Quan sát được'
+'4 Stabilization': '4 Ổn định hóa'
+'5 Lyapunov': '5 Lyapunov'
+'6 Riccati': '6 Riccati'
+'7 Kalman filter': '7 Bộ lọc Kalman'
+'8 Frequencies': '8 Tần số'
+'9 Pontryagin': '9 Pontryagin'
+'10 Bellman': '10 Bellman'
+'11 Brackets': '11 Móc Lie'
+'12 Heat, waves': '12 Nhiệt, sóng'

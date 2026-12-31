@@ -1,0 +1,18 @@
+# The labels of figs/C21/c21-front-chapter-graph.py in Vietnamese.
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'1 Strategic games': '1 Dạng chiến lược'
+'2 Zero-sum games': '2 Tổng bằng không'
+'3 Fixed points': '3 Điểm bất động'
+'4 Computation': '4 Tính toán'
+'5 Extensive games': '5 Dạng mở rộng'
+'6 Bayesian games': '6 Trò chơi Bayes'
+'7 Repeated games': '7 Trò chơi lặp'
+'8 Correlation': '8 Tương quan'
+'9 Cooperation': '9 Hợp tác'
+'10 Social choice': '10 Lựa chọn xã hội'
+'11 Evolution': '11 Tiến hóa'
+'12 Arrow-Debreu': '12 Arrow-Debreu'
+alt:
+  c21-front-chapter-graph: "Mười hai ô nhỏ, mỗi ô cho một chương của cuốn sách, với số chương và một tên ngắn, nằm trong ba khung có ghi tên cho ba phần. Các ô của Chương 3 và 12, nơi có lộ trình ngắn nhất đến cột mốc, được tô nền. Khung của Phần I là một hàng với các Chương 2, 4, 1 và 3 từ trái sang phải. Phần II nằm phía trên nửa phải của hàng này, với các Chương 8, 5 và 6 thành một hàng và Chương 7 ở trên Chương 5. Phần III nằm phía dưới, với các Chương 10, 11, 9 và 12 thành một hàng. Từ Chương 1 các mũi tên đi sang trái đến 4, sang phải đến 3, lên đến 8 và xuống đến 11. Từ Chương 3 các mũi tên đi lên đến 5, xuống đến 9, và sang phải rồi xuống đến 12. Từ Chương 5 các mũi tên đi sang phải đến 6 và lên đến 7. Từ Chương 2 một mũi tên đi lên rồi sang phải đến 8, và một mũi tên dài đi lên phía trên Phần II rồi đi xuống đến 5. Chương 10 không có mũi tên nào."

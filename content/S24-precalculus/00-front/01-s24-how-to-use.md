@@ -38,7 +38,7 @@ Each chapter has the same parts.
 
 Each statement in this book comes with a proof. Some proofs use algebra, as when we complete a square to find the centre of an ellipse. Some use geometry, as when we show that a parabola reflects each ray parallel to its axis to its focus. Some use induction from S20.
 
-Chapters 8 to 10 are different. They ask what happens when a step gets smaller and smaller, or when a sequence goes on forever. The exact answer to such a question is a limit, and limits have their home in N1. In this book we work with tables of numbers and with pictures, and we prove what we can with the tools of algebra. When the book says that the slope of $y = x^2$ at $x = 3$ is 6, it shows that the slopes of the secant lines come as close to 6 as we like. N1 makes this exact.
+Chapters 8 to 10 are different. They ask what happens when a step gets smaller and smaller, or when a sequence goes on forever. The exact answer to such a question is a limit. Chapter 8 starts with tables of numbers and with pictures. Then it defines the limit of a sequence with a tolerance $\varepsilon$ and an index $N$, and it proves the rules for limits. Chapters 9 and 10 work with these limits. When the book says that the slope of $y = x^2$ at $x = 3$ is 6, it proves that the slopes of the secant lines tend to 6 when the steps tend to 0. So read Chapter 8 before Chapters 9 and 10. N1 goes on from there: it defines the limit of a function, and with it the derivative and the integral.
 
 ## What to have at hand
 

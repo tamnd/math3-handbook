@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S2-adding-and-subtracting/09-centimetres-and-metres/solutions.md
-source_hash: "c83bd9b8"
+source_hash: "5f9df9f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ $4 \text{ m } 60 \text{ cm} = 460 \text{ cm}$ và $2 \text{ m } 75 \text{ cm} = 
 :::
 
 ::: solution exr:len-shelf
-Khi đứng trên hộp, đỉnh đầu bạn ấy cách sàn $124 + 35 = 159$ cm. Tay bạn ấy với tới $159 + 20 = 179$ cm. Cái kệ ở độ cao $1 \text{ m } 70 \text{ cm} = 170 \text{ cm}$, và 179 lớn hơn 170. Vậy có, bạn ấy với tới được.
+Khi đứng trên hộp, đỉnh đầu bạn ấy cách sàn $118 + 35 = 153$ cm. Tay bạn ấy với tới $153 + 20 = 173$ cm. Cái kệ ở độ cao $1 \text{ m } 70 \text{ cm} = 170 \text{ cm}$, và 173 lớn hơn 170. Vậy có, bạn ấy với tới được.
 :::
 
 ::: solution exr:len-ribbon

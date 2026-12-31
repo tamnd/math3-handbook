@@ -14,13 +14,16 @@ How well can we approximate $f$ if $|f'| \le 1$? A wave with slope $\pm 1$ has t
 The triangle wave with slope $\pm 1$ and period $\frac{2\pi}{3}$ on $[0, 2\pi]$. It takes the values $\pm \frac\pi6$ with alternate signs at the 6 marked points of $[0, 2\pi)$. So 0 is a best approximation in $\mathcal{T}_2$, and $E_2^* = \frac\pi6$.
 :::
 
-::: theorem thm:jkbn-favard (Favard's inequality) {lean="none: Mathlib has no such inequality; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-favard (Favard's inequality)
 Let $f$ be absolutely continuous of period $2\pi$ with a bounded derivative, and let $n \ge 0$.
 
 1. $E_n^*(f) \le \dfrac{\pi}{2(n+1)} \, \lVert f' \rVert$.
 2. $E_n^*(f) \le \dfrac{\pi}{2(n+1)} \, \lVert f' - T \rVert$ for each $T \in \mathcal{T}_n$. If $f'$ is continuous, then
    $$ E_n^*(f) \le \frac{\pi}{2 (n + 1)} \, E_n^*(f') . $$ {#eq:jkbn-favard-step}
 3. In part 1 equality holds for the triangle wave of period $\frac{2\pi}{n+1}$ with slope $\pm 1$.
+:::
+
+::: lean thm:jkbn-favard
 :::
 
 This is **Favard's inequality**. It has nothing to do with Favard's theorem on orthogonal polynomials in Chapter 8.
@@ -36,7 +39,7 @@ This is **Favard's inequality**. It has nothing to do with Favard's theorem on o
 
 Let $B$ have the period $2\pi$, with $B(t) = \frac{\pi - t}{2}$ for $0 < t < 2\pi$ and $B(0) = 0$. This is the sum of the series $\sum_{k \ge 1} \frac{\sin kt}{k}$, but the proof does not use the series.
 
-::: lemma lem:jkbn-kernel (The kernel in the mean) {lean="none: Mathlib has no such lemma; it comes with the Lean file of the volume"}
+::: lemma lem:jkbn-kernel (The kernel in the mean)
 Let $n \ge 0$ and $N = n + 1$. There is a $\tau \in \mathcal{T}_n$ with
 $$ \int_0^{2\pi} |B(t) - \tau(t)| \, dt = \frac{\pi^2}{2N} . $$
 :::
@@ -52,6 +55,9 @@ $$ \int_0^{2\pi} B(t) \, s(t) \, dt = N \cdot \frac{\pi}{2N} \cdot \frac{\pi}{N}
 *The signs.* Let $g = B - \tau$ on $(0, 2\pi)$. Since $g(2\pi - t) = -g(t)$, the function $g$ is 0 at the $2n + 1$ points $\frac{j\pi}{N}$ with $1 \le j \le 2n + 1$. Suppose that $g$ has another zero, or that one of these zeros is not simple. Then $g'$ has at least $2n + 1$ zeros in $(0, 2\pi)$ by Rolle's theorem. But $g' = -\frac12 - \tau'$ is in $\mathcal{T}_n$, and its mean is $-\frac12$. So it is not 0 and has at most $2n$ zeros, a contradiction.
 
 So $g$ changes its sign exactly where $s$ does, and $|g| = \pm g s$ with one sign on $(0, 2\pi)$. Therefore $\int |g| = \big| \int g s \big| = \big| \int B s \big| = \frac{\pi^2}{2N}$.
+:::
+
+::: lean lem:jkbn-kernel
 :::
 
 @fig:jkbn-kernel shows $B$ and $\tau$. In the words of @thm:chba-duality, $\tau$ is a best approximation of $B$ in the mean. The proof does not need this.
@@ -92,7 +98,7 @@ Both rows fall like $\frac1n$. The bound is larger by a factor between 4 and 5, 
 
 For a function without a derivative we first take a Steklov mean.
 
-::: theorem thm:jkbn-jackson (Jackson's theorem) {lean="none: Mathlib has no rate of approximation; the proof comes with the Lean file of the volume"}
+::: theorem thm:jkbn-jackson (Jackson's theorem)
 Let $f$ be continuous of period $2\pi$, and let $n \ge 0$. Then
 $$ E_n^*(f) \le 2 \, \omega \Big( f, \frac{\pi}{2(n+1)} \Big) . $$
 :::
@@ -102,11 +108,14 @@ Let $h = \frac{\pi}{2(n+1)}$. By @lem:jkbn-steklov and @thm:jkbn-favard,
 $$ E_n^*(f) \le \lVert f - f_h \rVert + E_n^*(f_h) \le \omega \Big( f, \frac h2 \Big) + h \cdot \frac{\omega(f, h)}{h} \le 2 \, \omega(f, h) . $$
 :::
 
+::: lean thm:jkbn-jackson
+:::
+
 This is **Jackson's theorem**. Jackson used another method of approximation [@jackson1912]. The Bernstein polynomials give $\omega(f, n^{-1/2})$, and the best polynomials give $\omega(f, \frac1n)$ up to a constant factor.
 
 On an interval we use $x = \cos \theta$, as for the [[chebyshev-polynomial|Chebyshev polynomials]]. Let $E_n(f)$ be the distance from $f$ to $\mathcal{P}_n$ on $[-1, 1]$ as in Chapter 12.
 
-::: corollary cor:jkbn-jackson-interval (Jackson's theorem on an interval) {lean="none: Mathlib has no rate of approximation; the proof comes with the Lean file of the volume"}
+::: corollary cor:jkbn-jackson-interval (Jackson's theorem on an interval)
 Let $f \in C[-1, 1]$ and $g(\theta) = f(\cos \theta)$, and let $n \ge 0$.
 
 1. $E_n(f) = E_n^*(g)$.
@@ -118,6 +127,9 @@ Let $f \in C[-1, 1]$ and $g(\theta) = f(\cos \theta)$, and let $n \ge 0$.
 1. If $p \in \mathcal{P}_n$, then $p(\cos \theta)$ is in $\mathcal{T}_n$, so $E_n^*(g) \le E_n(f)$. Conversely let $T \in \mathcal{T}_n$ be a best approximation of $g$. Since $g$ is even, $T(-\theta)$ is one too, and so is $\frac12 (T(\theta) + T(-\theta))$. This function has only cosines, so it is $p(\cos \theta)$ with a $p \in \mathcal{P}_n$. Hence $E_n(f) \le E_n^*(g)$.
 2. Since $|\cos \theta - \cos \theta'| \le |\theta - \theta'|$, we have $\omega(g, \delta) \le \omega(f, \delta)$. Now @thm:jkbn-jackson for $g$ gives the bound.
 3. Here $f$ is a Lipschitz function with the constant $\lVert f' \rVert$. So $g$ is one too, and $g$ is absolutely continuous with $\lVert g' \rVert \le \lVert f' \rVert$. We use part 1 of @thm:jkbn-favard for $g$.
+:::
+
+::: lean cor:jkbn-jackson-interval
 :::
 
 ::: check chk:jkbn-jackson

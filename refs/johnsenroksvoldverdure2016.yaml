@@ -1,0 +1,13 @@
+key: johnsenroksvoldverdure2016
+type: article
+authors: [Trygve Johnsen, Jan Roksvold, Hugues Verdure]
+title: A generalization of weight polynomials to matroids
+journal: Discrete Mathematics
+volume: 339
+number: 2
+year: 2016
+pages: 632-645
+doi: 10.1016/j.disc.2015.10.005
+arxiv: "1311.6291"
+open: true
+note: Extends the weight polynomials of linear codes to matroids, and states that Greene first related the weight enumerator of a code to the Tutte polynomial.

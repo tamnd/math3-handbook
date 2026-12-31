@@ -1,0 +1,5 @@
+title: Affine algebras as central extensions of loop algebras
+budget: 28
+concepts: [central-extension-of-lie-algebra, lie-algebra-two-cocycle, loop-algebra, affine-lie-algebra, level-of-weight, twisted-loop-algebra, homogeneous-heisenberg-subalgebra, evaluation-module]
+figures: [a20-afla-opening, a20-afla-extension, a20-afla-cocycle, a20-afla-realization, a20-afla-roots, a20-afla-levels, a20-afla-twisted]
+sources: [kac1990, kleshchev2007, chari2010, sun2010, moody1969, mathlib2026]

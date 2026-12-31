@@ -54,7 +54,7 @@ Let $r = N - M$, and identify $V$ with $\mathbb{R}^r$ by an isometry. Let $K$ be
 
 The constant $c(N)$ depends only on $N$. The smallest $x_i$ is at most the geometric mean of all of them, so there is a solution $x \neq 0$ with
 $$ \lvert x\rvert_\infty \leq \Bigl(c(N)\sqrt{\det(AA^{\mathsf T})}/D\Bigr)^{1/(N-M)} . $$ {#eq:dsie-one-solution}
-If all coefficients are at most $a$, then $\sqrt{\det(AA^{\mathsf T})} \leq (\sqrt N\,a)^M$, the product of the lengths of the rows. So for large $a$ the bound has the same power of $a$ as the simple lemma. The gain is in the other solutions, and in systems with a small covolume.
+If all coefficients are at most $a$ in absolute value, then $\sqrt{\det(AA^{\mathsf T})} \leq (\sqrt N\,a)^M$, because the root is at most the product of the lengths of the $M$ rows, and each length is at most $\sqrt N\,a$. So for large $a$ the bound has the same power of $a$ as the simple lemma. The gain is in the other solutions, and in systems with a small covolume.
 
 ::: pitfall pit:dsie-not-a-basis (Independent solutions need not be a basis)
 The vectors $x_i$ span $V$, but they need not generate $\Lambda$. In @ex:dgeo-not-a-basis no basis attains the minima. A basis needs a larger constant.
@@ -65,7 +65,7 @@ Let $A$ have the rows $(3, -7, 2, 9, -4, 1)$ and $(5, 1, -8, 2, 6, -3)$. Then
 $$ AA^{\mathsf T} = \begin{pmatrix} 160 & -17 \\ -17 & 139 \end{pmatrix}, \qquad \det(AA^{\mathsf T}) = 21951 . $$
 Two of the $15$ minors are $38$, from the columns $1, 2$, and $-39$, from the columns $1, 4$. So $D = 1$, and the covolume is $\sqrt{21951} = 148.158\ldots$ These four solutions are independent:
 $$ \begin{aligned} b_1 &= (1, 1, 0, 0, -1, 0) , & b_2 &= (1, 0, 1, 0, 2, 3) , \\ b_3 &= (2, -2, 2, -2, 1, -2) , & b_4 &= (0, 2, 3, 2, 2, -2) . \end{aligned} $$
-The matrix of their scalar products has the determinant $21951$. So $b_1, \dots, b_4$ are a basis of $\Lambda$. Their lengths $\sqrt3$, $\sqrt{15}$, $\sqrt{21}$ and $5$ are the four minima. Their product is $153.704\ldots$, and @thm:dsie-siegel allows $\frac{32}{\pi^2}\sqrt{21951} = 480.371\ldots$ In the sup norm the product is $1 \cdot 3 \cdot 2 \cdot 3 = 18$.
+The matrix of their scalar products has the determinant $21951$. So $b_1, \dots, b_4$ are a basis of $\Lambda$. Their lengths $\sqrt3$, $\sqrt{15}$, $\sqrt{21}$ and $5$ are the four minima. Their product is $153.704\ldots$ The solutions span a space of dimension $r = 4$, so the proof of @thm:dsie-siegel allows the factor $\frac{2^4}{V_4} = \frac{32}{\pi^2}$ and the product $\frac{32}{\pi^2}\sqrt{21951} = 480.371\ldots$ In the sup norm the product is $1 \cdot 3 \cdot 2 \cdot 3 = 18$.
 :::
 
 The function `Kernel` in `examples/T8/auxiliary` finds such bases with the Euclidean algorithm, one equation after the other.

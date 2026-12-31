@@ -1,12 +1,12 @@
 ---
 title: Tỉ lệ thức
 source: content/S9-ratio-and-rate/02-equal-ratios/05-proportion.md
-source_hash: "c4f94345"
+source_hash: "f4dccc25"
 translator: agent
 reviewed_by: ""
 ---
 
-Cốc siro thường ngày của Mai có 3 cốc siro cho mỗi 5 cốc nước. Cho một bữa tiệc ở trường, Mai có một cái âu lớn, và bạn ấy muốn dùng 40 cốc nước. Bạn ấy phải cho vào bao nhiêu cốc siro? Mai cần một tỉ số ? : 40 có cùng cách pha với $3 : 5$. Một khẳng định rằng hai tỉ số bằng nhau có một tên riêng.
+Cho một bữa tiệc ở trường, Mai pha siro loãng hơn siro thường ngày, với 3 cốc siro cho mỗi 5 cốc nước. Mai có một cái âu lớn, và bạn ấy muốn dùng 40 cốc nước. Bạn ấy phải cho vào bao nhiêu cốc siro? Mai cần một tỉ số ? : 40 có cùng cách pha với $3 : 5$. Một khẳng định rằng hai tỉ số bằng nhau có một tên riêng.
 
 ## Hai tỉ số bằng nhau
 

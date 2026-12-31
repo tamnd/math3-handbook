@@ -8,7 +8,7 @@ A string at time 0 can have any shape, and Fourier series write the shape as a s
 
 We work in the Hilbert space $L^2((0, 1), r \, dr)$ with the inner product $\langle f, g \rangle = \int_0^1 \overline{f(r)} \, g(r) \, r \, dr$. The weight $r$ comes from the area $r \, dr \, d\theta$ of the disc. As in the whole volume the first place is conjugated. In N4 the second place is conjugated (@eq:strm-weighted), but for the real functions $J_\nu(j_k r)$ this makes no difference.
 
-::: proposition prop:bsfn-orthogonality (Orthogonality) {lean="none: Mathlib has no theorem on the zeros of Complex.besselJ"}
+::: proposition prop:bsfn-orthogonality (Orthogonality)
 Let $\nu > -1$. Then
 $$ \int_0^1 J_\nu(j_k r) \, J_\nu(j_l r) \, r \, dr = \begin{cases} 0 , & k \ne l , \\ \frac12 J_{\nu+1}(j_k)^2 , & k = l . \end{cases} $$ {#eq:bsfn-orthogonality}
 :::
@@ -17,6 +17,9 @@ $$ \int_0^1 J_\nu(j_k r) \, J_\nu(j_l r) \, r \, dr = \begin{cases} 0 , & k \ne 
 We use @eq:bsfn-lommel with $u_a(r) = a^{-\nu} J_\nu(ar)$ for $a > 0$. For $a = j_k$ and $b = j_l$ with $k \ne l$ the right side is 0. For $a = j_k$ and $b \to a$ we divide by $b^2 - a^2$. Here $u_a'(1) = a^{1-\nu} J_\nu'(a)$, and $u_b(1) = b^{-\nu} J_\nu(b)$ has at $b = a$ the value 0 and the derivative $a^{-\nu} J_\nu'(a)$. So
 $$ a^{-2\nu} \int_0^1 J_\nu(ar)^2 \, r \, dr = \frac{a^{1-\nu} J_\nu'(a) \; a^{-\nu} J_\nu'(a)}{2a} = \frac{a^{-2\nu}}{2} J_\nu'(a)^2 . $$
 At a zero of $J_\nu$, @eq:bsfn-two-derivatives gives $J_\nu'(a) = -J_{\nu+1}(a)$.
+:::
+
+::: lean prop:bsfn-orthogonality
 :::
 
 So if $f = \sum_k c_k J_\nu(j_k r)$ in the norm of the space, the coefficients must be

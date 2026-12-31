@@ -352,10 +352,10 @@ volumes:
     slug: topos-theory
     shelf: F
     level: graduate
-    budget: 400
+    budget: 450
     prerequisites: [F2, F6]
     msc: ["18B", "18F", "03G"]
-    status: writing
+    status: review
   - code: F11
     title: Homotopy Type Theory
     slug: homotopy-type-theory
@@ -364,7 +364,7 @@ volumes:
     budget: 450
     prerequisites: [F7, G5]
     msc: ["03B", "55U"]
-    status: writing
+    status: review
   - code: F12
     title: History of Mathematics
     slug: history-of-mathematics
@@ -652,7 +652,7 @@ volumes:
     budget: 400
     prerequisites: [A2, N3]
     msc: ["15A", "15B", "47A"]
-    status: planned
+    status: writing
   - code: A18
     title: Noncommutative Rings
     slug: noncommutative-rings
@@ -1010,7 +1010,7 @@ volumes:
     slug: special-functions-asymptotics-approximation
     shelf: N
     level: graduate
-    budget: 685
+    budget: 737
     prerequisites: [N4, N8]
     msc: ["33B", "33C", "40E", "40G", "41A", "44A", "42C"]
     status: released
@@ -1378,9 +1378,9 @@ volumes:
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G8]
+    prerequisites: [G8, G9]
     msc: ["55R", "57R", "19L"]
-    status: planned
+    status: writing
   - code: G12
     title: Lie Groups
     slug: lie-groups
@@ -1507,7 +1507,7 @@ volumes:
     budget: 400
     prerequisites: [G2, A7]
     msc: ["51A", "51E", "20E"]
-    status: planned
+    status: writing
   - code: G26
     title: Convex Geometry
     slug: convex-geometry
@@ -1525,14 +1525,14 @@ volumes:
     budget: 350
     prerequisites: [G5]
     msc: ["54F", "54D"]
-    status: planned
+    status: writing
   - code: G28
     title: Surgery Theory
     slug: surgery-theory
     shelf: G
     level: graduate
     budget: 400
-    prerequisites: [G9, G10, G11]
+    prerequisites: [G10, G11]
     msc: ["57R", "19J"]
     status: planned
   - code: G29
@@ -1938,7 +1938,7 @@ volumes:
     budget: 400
     prerequisites: [D2, A8]
     msc: ["05E", "05A", "20C"]
-    status: planned
+    status: writing
   - code: D7
     title: Extremal Combinatorics
     slug: extremal-combinatorics
@@ -2000,10 +2000,10 @@ volumes:
     slug: posets-lattices-matroids
     shelf: D
     level: graduate
-    budget: 400
+    budget: 450
     prerequisites: [D2, D3]
     msc: ["06A", "06B", "06C", "05B", "52C"]
-    status: writing
+    status: review
   - code: D14
     title: Computational Complexity
     slug: computational-complexity
@@ -2147,7 +2147,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 507
+    budget: 557
     prerequisites: [P1, N6]
     msc: ["60A", "60F", "60G"]
     status: released
