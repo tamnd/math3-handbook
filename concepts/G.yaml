@@ -15775,4 +15775,133 @@
     vi: []
   home: G26/12-valuations/07-vltn-kinematic
   prerequisites: [crofton-formula]
+- id: point-line-geometry
+  term:
+    en: point-line geometry
+    vi: hình học điểm-đường
+  forms:
+    en: [point-line geometries]
+    vi: []
+  home: G25/01-projective-plane-axioms/02-plax-graph
+  prerequisites: [incidence-geometry]
+  mathlib: none
+- id: partial-linear-space
+  term:
+    en: partial linear space
+    vi: không gian tuyến tính bộ phận
+  forms:
+    en: [partial linear spaces]
+    vi: []
+  home: G25/01-projective-plane-axioms/02-plax-graph
+  prerequisites: [point-line-geometry]
+  mathlib: none
+- id: incidence-graph
+  term:
+    en: incidence graph
+    vi: đồ thị liên thuộc
+  forms:
+    en: [incidence graphs]
+    vi: []
+  home: G25/01-projective-plane-axioms/02-plax-graph
+  prerequisites: [point-line-geometry]
+  mathlib: none
+- id: linear-space-of-points
+  term:
+    en: linear space of points and lines
+    vi: không gian tuyến tính của điểm và đường
+  forms:
+    en: []
+    vi: []
+  home: G25/01-projective-plane-axioms/03-plax-linear
+  prerequisites: [partial-linear-space]
+  mathlib: Configuration.HasLines
+- id: near-pencil
+  term:
+    en: near-pencil
+    vi: gần chùm
+  forms:
+    en: [near-pencils]
+    vi: []
+  home: G25/01-projective-plane-axioms/03-plax-linear
+  prerequisites: [linear-space-of-points]
+  mathlib: none
+- id: de-bruijn-erdos-theorem
+  term:
+    en: de Bruijn-Erdős theorem
+    vi: định lý de Bruijn-Erdős
+  forms:
+    en: [theorem of de Bruijn and Erdős]
+    vi: [định lý de Bruijn và Erdős]
+  home: G25/01-projective-plane-axioms/03-plax-linear
+  prerequisites: [linear-space-of-points, near-pencil, projective-plane]
+  mathlib: Configuration.HasLines.card_le
+- id: free-completion
+  term:
+    en: free completion
+    vi: bổ sung tự do
+  forms:
+    en: [free completions]
+    vi: []
+  home: G25/01-projective-plane-axioms/05-plax-free
+  prerequisites: [projective-plane, point-line-geometry]
+  mathlib: none
+- id: confined-configuration
+  term:
+    en: confined configuration
+    vi: cấu hình khép
+  forms:
+    en: [confined configurations]
+    vi: []
+  home: G25/01-projective-plane-axioms/05-plax-free
+  prerequisites: [free-completion]
+  mathlib: none
+- id: subplane
+  term:
+    en: subplane
+    vi: mặt phẳng con
+  forms:
+    en: [subplanes]
+    vi: []
+  home: G25/01-projective-plane-axioms/06-plax-subplanes
+  prerequisites: [projective-plane, order-of-projective-plane]
+  mathlib: none
+- id: baer-subplane
+  term:
+    en: Baer subplane
+    vi: mặt phẳng con Baer
+  forms:
+    en: [Baer subplanes]
+    vi: []
+  home: G25/01-projective-plane-axioms/06-plax-subplanes
+  prerequisites: [subplane]
+  mathlib: none
+- id: central-collineation
+  term:
+    en: central collineation
+    vi: phép cộng tuyến có tâm
+  forms:
+    en: [central collineations]
+    vi: []
+  home: G25/01-projective-plane-axioms/07-plax-central
+  prerequisites: [collineation, projective-plane]
+  mathlib: none
+- id: elation
+  term:
+    en: elation
+    vi: phép elation
+  forms:
+    en: [elations]
+    vi: []
+  home: G25/01-projective-plane-axioms/07-plax-central
+  prerequisites: [central-collineation]
+  mathlib: none
+- id: homology-of-plane
+  term:
+    en: homology of a plane
+    vi: phép vị tự xạ ảnh của mặt phẳng
+  forms:
+    en: [homology, homologies]
+    vi: [phép vị tự xạ ảnh]
+  home: G25/01-projective-plane-axioms/07-plax-central
+  prerequisites: [central-collineation]
   mathlib: none

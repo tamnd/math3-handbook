@@ -16,7 +16,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G8 | Riemannian Geometry | graduate | | G3, G4, G5 | 450 |
 | G9 | Differential Topology | graduate | | G4, G5 | 507 |
 | G10 | Homotopy Theory | graduate | | G5, A10 | 450 |
-| G11 | Characteristic Classes | graduate | | G8 | 400 |
+| G11 | Characteristic Classes | graduate | | G8, G9 | 400 |
 | G12 | Lie Groups | graduate | | G4, G5, A9, N7 | 450 |
 | G13 | Schemes | graduate | | G7, F6 | 502 |
 | G14 | Cohomology of Schemes | graduate | | G13, A10 | 513 |
@@ -33,7 +33,7 @@ Shelf G holds the mathematics of space: Euclidean, projective, hyperbolic, incid
 | G25 | Incidence Geometry and Buildings | graduate | | G2, A7 | 400 |
 | G26 | Convex Geometry | graduate | | N6 | 450 |
 | G27 | Dimension and Continua | graduate | | G5 | 350 |
-| G28 | Surgery Theory | graduate | | G9, G10, G11 | 400 |
+| G28 | Surgery Theory | graduate | | G10, G11 | 400 |
 | G29 | Singularities | graduate | | G7, G9, N15 | 400 |
 | G30 | Lattices and Rigidity | research | | G8, G17, A11, X8 | 450 |
 | G31 | Hyperbolic 3-Manifolds | research | | G6, G18 | 450 |
@@ -341,10 +341,10 @@ code: G11
 title: Characteristic Classes
 slug: characteristic-classes
 level: graduate
-prereqs: [G8]
+prereqs: [G8, G9]
 pages: 400
 msc: [55R, 57R, 19L]
-status: planned
+status: writing
 ```
 
 **Why read it.** Can you comb the hair on a sphere, or embed the real projective plane in R^3? Characteristic classes answer such questions: they are cohomology classes that measure how a vector bundle twists. This volume builds them in topology and in differential geometry, and you will use them to prove the signature theorem.
@@ -643,7 +643,7 @@ code: G28
 title: Surgery Theory
 slug: surgery-theory
 level: graduate
-prereqs: [G9, G10, G11]
+prereqs: [G10, G11]
 pages: 400
 msc: [57R, 19J]
 status: planned
@@ -1203,7 +1203,7 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G3 Curves and Surfaces: old chapters 1 and 2 merge into one chapter that recalls the curvature and Frenet frame of N2 (chapter 3), where they have their home now.
 - G4 Manifolds: N2 is a new prerequisite ([32_g4.md](../32_g4.md)), because the change of variables, the forms on open sets of R^n and Stokes' theorem for cubes, on which G4 builds, have their home in N2. Chapters 3 and 4 swap, since the Whitney embedding theorem needs immersions and Sard's theorem; chapter 7 adds Riemannian metrics.
 - G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone. G5 is a new prerequisite ([62_g8.md](../62_g8.md)), because the fundamental group, covering maps and the universal cover have their home there, and the milestone is about a fundamental group.
-- G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem. The prerequisites are [G8] in place of [G5, G8]: G5 is redundant since G8 takes it, and it stays in the closure.
+- G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem. The prerequisites are [G8, G9] in place of [G5, G8]. G5 is redundant since G8 takes it, and it stays in the closure. G9 is new ([110_g11.md](../110_g11.md)): the cobordism groups, the theorem of Pontryagin and Thom and the cobordism invariance of the signature have their home there, and Chapters 2, 5, 7 and 10 use them. So G28 Surgery Theory names only G10 and G11, and G9 stays in its closure.
 - G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30. G5 and N7 are new prerequisites ([67_g12.md](../67_g12.md)). The fundamental group and the universal cover have their home in G5, and the classification of compact groups rests on them. The Peter-Weyl theorem rests on the spectral theorem for compact operators of N7, which also brings the measures of N6.
 - G16 Symplectic Geometry: Hamiltonian and Lagrangian Floer homology (old chapters 10 and 11) move to the new G36. New chapters on capacities and the Hofer metric, on the convexity theorem, and on generating functions with the Arnold conjecture for the torus.
 - G17 Geometric Group Theory: Agol's virtual Haken theorem moves to G31; chapter 11 keeps special cube complexes. G3 and N7 are new prerequisites ([71_g17.md](../71_g17.md)). The hyperbolic plane, its trigonometry and its isometries have their home in G3, and the hyperbolic groups and the surface groups rest on them. The mean ergodic theorem, weak convergence and the spectrum of a bounded operator have their home in N7, and property (T) and Kesten's criterion rest on them.
