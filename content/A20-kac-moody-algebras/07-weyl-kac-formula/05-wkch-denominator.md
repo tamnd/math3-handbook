@@ -65,11 +65,11 @@ The roots $(n, n - 1)$, $(n - 1, n)$, $(n, n)$ have multiplicity $1$. On the str
 - $n = 2$: $K(2, 2) - K(0, 2) - K(2, 1) = 6 - 1 - 3 = 2$;
 - $n = 3$: $K(3, 3) - K(1, 3) - K(3, 2) = 14 - 3 - 8 = 3$.
 
-For example $K(1, 3) = 3$ counts $(1, 2) + (0, 1)$, $(1, 1) + 2(0, 1)$ and $(1, 0) + 3(0, 1)$. The program continues the string:
+For example $K(1, 3) = 3$ counts $(1, 2) + (0, 1)$, $(1, 1) + 2(0, 1)$ and $(1, 0) + 3(0, 1)$. The program continues the string of the dimensions $\dim L(\Lambda_0)_{\Lambda_0 - n\delta}$:
 
 | $n$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ |
 |---|---|---|---|---|---|---|---|---|
-| $\dim L(\Lambda_0)_{\Lambda_0 - n\delta}$ | $1$ | $1$ | $2$ | $3$ | $5$ | $7$ | $11$ | $15$ |
+| dimension | $1$ | $1$ | $2$ | $3$ | $5$ | $7$ | $11$ | $15$ |
 
 These are the partition numbers $p(n)$ for $n \le 7$, the numbers of @sec:ihwm-examples. So the formula gives them, one $n$ at a time, by a finite computation. That the string is $p(n)$ for every $n$ needs more: Chapter 10 gets it from the string functions.
 
