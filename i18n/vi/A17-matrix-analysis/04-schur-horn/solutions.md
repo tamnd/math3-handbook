@@ -95,11 +95,11 @@ Hàm $e^t$ lồi trên $I = \mathbb{R}$, và $H_n(\mathbb{R}) = H_n$. Với $f(t
 :::
 
 ::: solution exr:shor-frames
-Cho $V$ là ma trận $k \times n$ có các cột $v_i$. Khi đó $\sum_i v_iv_i^* = VV^*$.
+Cho $V$ là ma trận cỡ $k \times n$ có các cột $v_i$. Khi đó $\sum_i v_iv_i^* = VV^*$.
 
-Giả sử $VV^* = I_k$, và đặt $P = V^*V$, một ma trận $n \times n$. Khi đó $P^* = P$ và $P^2 = V^*(VV^*)V = P$, nên $P$ là một phép chiếu trực giao. Hạng của nó là $\operatorname{tr} P = \operatorname{tr}(VV^*) = k$, và các phần tử chéo của nó là $p_{ii} = v_i^*v_i = a_i^2$. Theo @cor:shor-projection, $0 \le a_i^2 \le 1$ và $\sum_i a_i^2 = k$.
+Giả sử $VV^* = I_k$, và đặt $P = V^*V$, một ma trận cỡ $n \times n$. Khi đó $P^* = P$ và $P^2 = V^*(VV^*)V = P$, nên $P$ là một phép chiếu trực giao. Hạng của nó là $\operatorname{tr} P = \operatorname{tr}(VV^*) = k$, và các phần tử chéo của nó là $p_{ii} = v_i^*v_i = a_i^2$. Theo @cor:shor-projection, $0 \le a_i^2 \le 1$ và $\sum_i a_i^2 = k$.
 
-Ngược lại, giả sử $a_i \le 1$ và $\sum_i a_i^2 = k$. Theo @cor:shor-projection, có một phép chiếu trực giao $P$ hạng $k$ trên $\mathbb{C}^n$ với đường chéo $(a_1^2, \dots, a_n^2)$. Cho $W$ là ma trận $n \times k$ mà các cột của nó là một cơ sở trực chuẩn của ảnh của $P$. Theo @prop:orth-projection-formula, $P = WW^*$, và $W^*W = I_k$. Đặt $V = W^*$ và cho $v_i$ là các cột của nó. Khi đó $VV^* = W^*W = I_k$, và $\|v_i\|^2 = (V^*V)_{ii} = p_{ii} = a_i^2$.
+Ngược lại, giả sử $a_i \le 1$ và $\sum_i a_i^2 = k$. Theo @cor:shor-projection, có một phép chiếu trực giao $P$ hạng $k$ trên $\mathbb{C}^n$ với đường chéo $(a_1^2, \dots, a_n^2)$. Cho $W$ là ma trận cỡ $n \times k$ mà các cột của nó là một cơ sở trực chuẩn của ảnh của $P$. Theo @prop:orth-projection-formula, $P = WW^*$, và $W^*W = I_k$. Đặt $V = W^*$ và cho $v_i$ là các cột của nó. Khi đó $VV^* = W^*W = I_k$, và $\|v_i\|^2 = (V^*V)_{ii} = p_{ii} = a_i^2$.
 :::
 
 ::: solution exr:shor-lean-diagonal
@@ -127,7 +127,7 @@ là unita. Các cột của nó là các vectơ đơn vị, và tích trong củ
 :::
 
 ::: solution exr:shor-rank-one-sum
-Viết $A = \alpha uu^*$ và $B = \beta vv^*$ với các vectơ đơn vị $u, v$, và cho $M$ là ma trận $n \times 2$ có các cột $\sqrt\alpha \, u$ và $\sqrt\beta \, v$. Khi đó $A + B = MM^*$, và
+Viết $A = \alpha uu^*$ và $B = \beta vv^*$ với các vectơ đơn vị $u, v$, và cho $M$ là ma trận cỡ $n \times 2$ có các cột $\sqrt\alpha \, u$ và $\sqrt\beta \, v$. Khi đó $A + B = MM^*$, và
 $$ M^*M = \begin{pmatrix} \alpha & \sqrt{\alpha\beta}\,\langle u, v \rangle \\ \sqrt{\alpha\beta}\,\langle v, u \rangle & \beta \end{pmatrix} $$
 có vết $\alpha + \beta$ và định thức $\alpha\beta(1 - c^2)$. Các trị riêng của nó là
 $$ \gamma = \frac{\alpha + \beta + \sqrt{(\alpha - \beta)^2 + 4\alpha\beta c^2}}2 \quad \text{và} \quad \alpha + \beta - \gamma . $$
