@@ -1,0 +1,12 @@
+key: stanley1988
+type: article
+authors: [Richard P. Stanley]
+title: Differential posets
+journal: Journal of the American Mathematical Society
+volume: 1
+number: 4
+year: 1988
+pages: 919-961
+doi: 10.1090/S0894-0347-1988-0941434-9
+open: true
+note: Introduces the posets in which the operators that go up and down satisfy DU - UD = r. Young's lattice is the main example, with r = 1. The paper counts chains and walks in these posets.

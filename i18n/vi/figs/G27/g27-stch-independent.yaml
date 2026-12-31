@@ -1,0 +1,3 @@
+# The alt text of figs/G27/g27-stch-independent.py in Vietnamese.
+alt:
+  g27-stch-independent: "Một lưới chấm gồm ba hàng, có nhãn X chỉ số A, X chỉ số B và X chỉ số C, và tám cột. Trong mỗi cột, một số chấm được tô đặc và các chấm còn lại để rỗng, và tám cột cho thấy cả tám cách tô ba chấm. Dưới mỗi cột là họ các vết của cặp đó, từ họ rỗng đến họ gồm a, b và c."

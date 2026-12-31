@@ -1,0 +1,12 @@
+key: hewitt1948
+type: article
+authors: [Edwin Hewitt]
+title: Rings of real-valued continuous functions. I
+journal: Transactions of the American Mathematical Society
+volume: 64
+number: 1
+year: 1948
+pages: 45-99
+doi: 10.1090/S0002-9947-1948-0026239-9
+open: true
+note: Studies the ring of continuous real functions on a completely regular space, its ideals and its link with the Stone-Čech compactification, and defines the Q-spaces, now called realcompact spaces.

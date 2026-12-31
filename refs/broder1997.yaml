@@ -1,0 +1,11 @@
+key: broder1997
+type: inproceedings
+authors: [Andrei Z. Broder]
+title: On the resemblance and containment of documents
+venue: Proceedings of Compression and Complexity of SEQUENCES 1997
+publisher: IEEE Computer Society
+pages: 21-29
+year: 1997
+doi: 10.1109/SEQUEN.1997.666900
+open: false
+note: Compares documents by the resemblance of their sets of features, the Jaccard similarity, and estimates it with the first element of a random order; one of the works on min-wise permutations.

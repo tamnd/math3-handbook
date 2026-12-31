@@ -1,0 +1,10 @@
+key: kolipakaszegedy2011
+type: inproceedings
+authors: [Kashyap Babu Rao Kolipaka, Mario Szegedy]
+title: Moser and Tardos meet Lovász
+venue: Proceedings of the Forty-Third Annual ACM Symposium on Theory of Computing (STOC '11)
+pages: 235-244
+year: 2011
+doi: 10.1145/1993636.1993669
+open: false
+note: Shows that the resampling algorithm of Moser and Tardos stops fast under the criterion of Shearer, with a bound on the mean number of resamplings by the independence polynomial of the dependency graph.
