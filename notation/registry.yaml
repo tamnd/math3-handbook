@@ -3287,6 +3287,8 @@ symbols:
         meaning: 'the surface area nV(K[n-1], B) of a convex body K, as S(K)'
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the sum of (-1)^{|A|} r_N(A) over the subsets A of the ground set of a matroid N, as S(N)'
+      - scope: A17/04-schur-horn
+        meaning: 'the entropy -\operatorname{tr} A \log A of a positive semidefinite matrix A, as S(A)'
   - latex: '\operatorname{mesh}(.)'
     meaning: the mesh of a partition, the largest width of its pieces
     concept: mesh
@@ -11040,6 +11042,9 @@ symbols:
         meaning: the space of the class functions on a finite group G, as C(G)
       - scope: G17/10-mapping-class-groups
         meaning: 'the curve graph of the closed surface S_g, as \mathcal{C}(S_g)'
+      - scope: A17/04-schur-horn
+        meaning: 'the pinching of a matrix A for a fixed partition into blocks, the block diagonal part of A, as \mathcal{C}(A)'
+        concept: pinching
   - latex: '1_{.}'
     meaning: the identity morphism of an object X, as 1_X
     concept: identity-morphism
