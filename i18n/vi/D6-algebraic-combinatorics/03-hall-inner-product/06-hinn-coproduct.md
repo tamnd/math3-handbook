@@ -18,7 +18,7 @@ lấy tổng theo các cặp phân hoạch $(\mu, \nu)$ mà các phần của ch
 
 ## Tích của hai dạng
 
-Gọi $\Lambda \otimes \Lambda$ là tập các tổng hữu hạn $\sum_i a_i(x) b_i(y)$ với $a_i, b_i \in \Lambda$; đó là một vành con của $\mathbb{Z}[\![x, y]\!]$. Các tích $m_\mu(x) m_\nu(y)$ sinh ra nó. Chúng độc lập tuyến tính theo @lem:hinn-independent, nên chúng tạo thành một $\mathbb{Z}$-cơ sở. Theo cùng cách, các tích $h_\rho(x) h_\sigma(y)$ tạo thành một $\mathbb{Z}$-cơ sở khác. Đây là bức tranh của A2, ở đó @thm:tp-basis xây dựng một cơ sở của một [[tensor-product|tích tensor]] từ các cơ sở của các nhân tử, và các đa thức theo hai bộ biến là mô hình của tích tensor của hai vành đa thức. Ở đây $a(x) b(y)$ đóng vai trò của $a \otimes b$. Với hệ số hữu tỉ, ta được $\Lambda_{\mathbb{Q}} \otimes \Lambda_{\mathbb{Q}}$ theo cùng cách.
+Gọi $\Lambda \otimes \Lambda$ là tập các tổng hữu hạn $\sum_i a_i(x) b_i(y)$ với $a_i, b_i \in \Lambda$; đó là một vành con của $\mathbb{Z}[\![x, y]\!]$. Nó là bao tuyến tính của các tích $m_\mu(x) m_\nu(y)$. Các tích này độc lập tuyến tính theo @lem:hinn-independent, nên chúng tạo thành một $\mathbb{Z}$-cơ sở. Theo cùng cách, các tích $h_\rho(x) h_\sigma(y)$ tạo thành một $\mathbb{Z}$-cơ sở khác. Đây là bức tranh của A2, ở đó @thm:tp-basis xây dựng một cơ sở của một [[tensor-product|tích tensor]] từ các cơ sở của các nhân tử, và các đa thức theo hai bộ biến là mô hình của tích tensor của hai vành đa thức. Ở đây $a(x) b(y)$ đóng vai trò của $a \otimes b$. Với hệ số hữu tỉ, ta được $\Lambda_{\mathbb{Q}} \otimes \Lambda_{\mathbb{Q}}$ theo cùng cách.
 
 Trên $\Lambda \otimes \Lambda$, ta định nghĩa một dạng song tuyến tính, cũng viết là $\langle \cdot , \cdot \rangle$, bằng các giá trị của nó trên hai cơ sở:
 

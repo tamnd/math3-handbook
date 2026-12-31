@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Tích trong có thể đếm những đối tượng mà thoạt nhìn không liên quan gì đến tính đối xứng. Ở đây một đồ thị trên các đỉnh $1, \dots, n$ là một tập cạnh, và một cạnh là một tập $\{i, j\}$ gồm hai đỉnh khác nhau. Vậy các đỉnh có nhãn, và đồ thị không có khuyên và không có cạnh bội. Đồ thị là $k$-chính quy nếu mỗi đỉnh nằm trên đúng $k$ cạnh. Gọi $r_k(n)$ là số đồ thị $k$-chính quy trên $1, \dots, n$, và đặt $r_k(0) = 1$.
 
-Tổng các bậc bằng hai lần số cạnh. Vậy $r_k(n) = 0$ nếu $n k$ lẻ. Một đồ thị $1$-chính quy là một cặp ghép hoàn hảo, và $r_1(2m) = 1 \cdot 3 \cdots (2m - 1)$. Một đồ thị $2$-chính quy là một tập các chu trình rời nhau, mỗi chu trình có ít nhất $3$ đỉnh, phủ mọi đỉnh.
+Tổng các bậc bằng hai lần số cạnh. Vậy $r_k(n) = 0$ nếu $n k$ lẻ. Một đồ thị $1$-chính quy là một cặp ghép hoàn hảo, và $r_1(2m) = 1 \cdot 3 \cdots (2m - 1)$. Một đồ thị $2$-chính quy là một tập các chu trình rời nhau phủ mọi đỉnh, trong đó mỗi chu trình có ít nhất $3$ đỉnh.
 
 ## Chuỗi của mọi đồ thị
 
@@ -20,9 +20,9 @@ Gọi $G$ là tổng của các $x^\Gamma$ lấy theo mọi đồ thị như v�
 
 $$ \pi_N(G) = \prod_{1 \le i < j \le N} (1 + x_i x_j) , \qquad G = \prod_{1 \le i < j} (1 + x_i x_j) . $$
 
-Một hoán vị các đỉnh gửi đồ thị thành đồ thị và giữ nguyên số cạnh. Vậy phần $G_d$ bậc $d$ là một chuỗi đối xứng có bậc bị chặn với hệ số nguyên, và $G_d \in \Lambda^d$. Bản thân chuỗi $G$ không có bậc bị chặn, và nó không nằm trong $\Lambda$. Để dùng tích trong, ta phải lấy một phần $G_d$.
+Một hoán vị các đỉnh biến đồ thị thành đồ thị và giữ nguyên số cạnh. Vậy phần $G_d$ bậc $d$ là một chuỗi đối xứng có bậc bị chặn với hệ số nguyên, và $G_d \in \Lambda^d$. Bản thân chuỗi $G$ không có bậc bị chặn, và nó không nằm trong $\Lambda$. Để dùng tích trong, ta phải lấy một phần $G_d$.
 
-Chứng minh dùng hàm mũ trong $\mathbb{Q}[\![x]\!]$. Với một chuỗi $A$ có số hạng tự do bằng $0$, đặt $\exp A = \sum_{j \ge 0} A^j / j!$. Mỗi số hạng của $A^j$ có bậc ít nhất là $j$, nên mỗi hệ số của $\exp A$ là một tổng hữu hạn. Chứng minh phần 1 của @lem:smb-exp-log chỉ dùng định lý nhị thức và các tổng hữu hạn của các hệ số. Nó đúng nguyên văn trong $\mathbb{Q}[\![x]\!]$: $\exp(A + B) = \exp A \cdot \exp B$.
+Chứng minh dùng hàm mũ trong $\mathbb{Q}[\![x]\!]$. Với một chuỗi $A$ có hệ số tự do bằng $0$, đặt $\exp A = \sum_{j \ge 0} A^j / j!$. Mỗi số hạng của $A^j$ có bậc ít nhất là $j$, nên mỗi hệ số của $\exp A$ là một tổng hữu hạn. Chứng minh phần 1 của @lem:smb-exp-log chỉ dùng định lý nhị thức và các tổng hữu hạn của các hệ số. Chứng minh đó vẫn đúng nguyên văn trong $\mathbb{Q}[\![x]\!]$: $\exp(A + B) = \exp A \cdot \exp B$.
 
 ::: theorem thm:hinn-regular-graphs (Đồ thị chính quy) {lean="none: Mathlib không có vành các hàm đối xứng theo vô hạn biến"}
 Cho $n \ge 1$ và $k \ge 0$.
@@ -51,7 +51,7 @@ Bước 3. Cố định $i < j$. Ánh xạ $\varphi$ thay $t$ bằng $x_i x_j$ g
 
 $$ 1 + x_i x_j = \exp \Bigl( \sum_{m \ge 1} (-1)^{m-1} \frac{x_i^m x_j^m}{m} \Bigr) . $$
 
-Nhân hữu hạn nhân tử này với $1 \le i < j \le N$. Theo $\exp(A + B) = \exp A \cdot \exp B$, tích là hàm mũ của tổng các số mũ. Ở mỗi bậc, tổng này hữu hạn, nên ta có thể lấy tổng theo các cặp trước:
+Nhân với nhau hữu hạn nhân tử này, ứng với $1 \le i < j \le N$. Theo $\exp(A + B) = \exp A \cdot \exp B$, tích là hàm mũ của tổng các số mũ. Ở mỗi bậc, tổng này hữu hạn, nên ta có thể lấy tổng theo các cặp trước:
 
 $$ \pi_N(G) = \exp \Bigl( \sum_{m \ge 1} \frac{(-1)^{m-1}}{m} \sum_{1 \le i < j \le N} x_i^m x_j^m \Bigr) . $$
 
@@ -71,7 +71,7 @@ for i := 0; i < n; i++ {
 return symfun.Inner(g, hk)
 ```
 
-Tệp kiểm thử so sánh các số này với một phép đếm trực tiếp. Hàm `Direct` nhân từng nhân tử $1 + x_i x_j$ một và chỉ giữ các bậc $\le k$. Cả hai cách đều cho các giá trị sau.
+Tệp kiểm thử so sánh các số này với một phép đếm trực tiếp. Hàm `Direct` nhân lần lượt từng nhân tử $1 + x_i x_j$ và chỉ giữ các bậc $\le k$. Cả hai cách đều cho các giá trị sau.
 
 | $n$ | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Cùng phép tính đó dùng được với mỗi $n$, khi thay $5$ bằng $n$. 
 
 $$ \sum_{n \ge 0} r_2(n) \frac{t^n}{n!} = \frac{e^{-t/2 - t^2/4}}{\sqrt{1 - t}} . $$
 
-Công thức mũ của D2 (@thm:lbl-exponential-formula) cho các tập chu trình có ít nhất $3$ đỉnh cho cùng chuỗi này. Ở đây chuỗi đó đến từ tích trong Hall.
+Áp dụng cho các tập chu trình có ít nhất $3$ đỉnh, công thức mũ của D2 (@thm:lbl-exponential-formula) cho cùng chuỗi này. Ở đây chuỗi đó đến từ tích trong Hall.
 
 ::: check chk:hinn-regular-graphs
 1. Dùng định lý để chỉ ra rằng $G_2 = e_2$. Sau đó tìm $r_1(2)$ như là $\langle h_1^2, e_2 \rangle$.

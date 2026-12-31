@@ -11,12 +11,12 @@ reviewed_by: ""
 ::: answer chk:hinn-opening
 1. Viết bảng dưới dạng $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$. Khi đó $c + d = 1$. Nếu $c = 0$, thì $a = 2$, $b = 1$, $d = 1$. Nếu $c = 1$, thì $a = 1$, $b = 2$, $d = 0$. Vậy có hai bảng, và các ma trận chuyển vị của chúng là hai bảng có tổng theo hàng $(2, 2)$ và tổng theo cột $(3, 1)$.
 2. Mỗi hàng và mỗi cột có tổng $1$, nên mỗi hàng có một phần tử $1$, và các phần tử này nằm ở các cột khác nhau. Các bảng này là sáu ma trận hoán vị cỡ $3$.
-3. Đặt $a_{11} = \min(\lambda_1, \mu_1)$. Khi đó hàng thứ nhất hoặc cột thứ nhất đã đầy. Bỏ nó đi, giảm tổng còn lại tương ứng đi $a_{11}$, và tiếp tục với bảng nhỏ hơn. Hai tổng toàn phần vẫn bằng nhau ở mỗi bước, nên quá trình kết thúc khi mọi tổng đều bằng $0$.
+3. Đặt $a_{11} = \min(\lambda_1, \mu_1)$. Khi đó hàng thứ nhất hoặc cột thứ nhất đã đầy. Bỏ nó đi, giảm tổng kia trong hai tổng $\lambda_1$, $\mu_1$ đi $a_{11}$, và tiếp tục với bảng nhỏ hơn. Hai tổng toàn phần vẫn bằng nhau ở mỗi bước, nên quá trình kết thúc khi mọi tổng đều bằng $0$.
 :::
 
 ::: answer chk:hinn-transition
 1. Với $R_{(2,1,1),(2,2)}$, phần $2$ đi đến một vị trí, và hai phần $1$ đi đến vị trí kia. Có hai cách chọn vị trí đó, nên $R = 2$. Với $R_{(2,2),(3,1)}$, vị trí có tổng $1$ không thể nhận một phần $2$, nên $R = 0$.
-2. $p_{22} = m_4 + 2 m_{22}$. Hai phần có thể đi đến cùng một vị trí, theo $1$ cách, hoặc đến hai vị trí, theo $2! = 2$ cách. Không có $\mu$ nào khác là có thể.
+2. $p_{22} = m_4 + 2 m_{22}$. Hai phần có thể đi đến cùng một vị trí, theo $1$ cách, hoặc đến hai vị trí, theo $2! = 2$ cách. Không có $\mu$ nào khác.
 3. Mọi phần của $\lambda$ đều đi đến vị trí duy nhất, và tổng của chúng là $n$. Đây là một cách.
 :::
 
@@ -125,7 +125,7 @@ theorem sum_transpose_eq {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℕ) :
 :::
 
 ::: solution exr:hinn-gram-det
-Các $h_\lambda$ và các $m_\lambda$ với $\lambda \vdash n$ đều là $\mathbb{Z}$-cơ sở của $\Lambda^n$ (@cor:symf-complete-generators, @prop:symf-ring-basis). Vậy $h_\lambda = \sum_\nu A_{\lambda\nu} m_\nu$ với một ma trận nguyên $A$ có ma trận nghịch đảo cũng là một ma trận nguyên. Khi đó $\det A \cdot \det A^{-1} = 1$ với hai số nguyên, nên $\det A = \pm 1$. Theo định nghĩa của dạng, $\langle h_\lambda, h_\mu \rangle = A_{\mu\lambda}$, nên ma trận Gram là $A^{\mathsf{T}}$, có định thức $\pm 1$. Dạng này xác định dương theo @cor:hinn-isometry. Một ma trận đối xứng thực của một dạng xác định dương có các giá trị riêng dương, nên định thức của nó dương. Do đó định thức bằng $1$. Với $n = 3$: $\det((1, 1, 1), (1, 2, 3), (1, 3, 6)) = 3 - 3 + 1 = 1$.
+Các $h_\lambda$ và các $m_\lambda$ với $\lambda \vdash n$ đều là $\mathbb{Z}$-cơ sở của $\Lambda^n$ (@cor:symf-complete-generators, @prop:symf-ring-basis). Vậy $h_\lambda = \sum_\nu A_{\lambda\nu} m_\nu$ với một ma trận nguyên $A$ có ma trận nghịch đảo cũng là một ma trận nguyên. Khi đó $\det A \cdot \det A^{-1} = 1$ với hai số nguyên, nên $\det A = \pm 1$. Theo định nghĩa của dạng, $\langle h_\lambda, h_\mu \rangle = A_{\mu\lambda}$, nên ma trận Gram là $A^{\mathsf{T}}$, có định thức $\pm 1$. Dạng này xác định dương theo @cor:hinn-isometry. Một ma trận đối xứng thực của một dạng xác định dương có các trị riêng dương, nên định thức của nó dương. Do đó định thức bằng $1$. Với $n = 3$: $\det((1, 1, 1), (1, 2, 3), (1, 3, 6)) = 3 - 3 + 1 = 1$.
 :::
 
 ::: solution exr:hinn-cycle-recursion
@@ -133,7 +133,7 @@ Các $h_\lambda$ và các $m_\lambda$ với $\lambda \vdash n$ đều là $\math
 
 Nếu $\ell = 3$, chu trình là $\{n, i, j\}$ với một trong $\binom{n-1}{2}$ cặp $i < j$ nhỏ hơn $n$. Các chu trình còn lại tạo thành một đồ thị $2$-chính quy trên $n - 3$ đỉnh còn lại, sau khi ta đánh số lại các đỉnh này thành $1, \dots, n - 3$ theo thứ tự của chúng. Trường hợp này cho $\binom{n-1}{2} a_{n-3}$ đồ thị. Với $n = 3$, phần còn lại là rỗng, và $a_0 = 1$ đếm nó.
 
-Nếu $\ell \ge 4$, gọi $u$ và $w$ là hai đỉnh kề của $n$. Chúng không được nối với nhau trong $\Gamma$, vì một chu trình có độ dài ít nhất $4$ không có dây cung. Bỏ $n$ cùng với hai cạnh của nó, và thêm cạnh $\{u, w\}$. Kết quả $\Gamma'$ là một đồ thị $2$-chính quy trên $1, \dots, n - 1$ với một cạnh được đánh dấu $\{u, w\}$. Ngược lại, lấy một đồ thị $2$-chính quy trên $1, \dots, n - 1$ và một cạnh của nó. Đặt $n$ vào giữa cạnh này. Ta được một chu trình qua $n$ có độ dài ít nhất $4$, và hai ánh xạ này là nghịch đảo của nhau. Một đồ thị $2$-chính quy trên $n - 1$ đỉnh có $n - 1$ cạnh, nên trường hợp này cho $(n - 1) a_{n-1}$ đồ thị. Tổng của hai trường hợp là công thức truy hồi.
+Nếu $\ell \ge 4$, gọi $u$ và $w$ là hai đỉnh kề của $n$. Hai đỉnh này không kề nhau trong $\Gamma$, vì một chu trình có độ dài ít nhất $4$ không có dây cung. Bỏ $n$ cùng với hai cạnh của nó, và thêm cạnh $\{u, w\}$. Kết quả $\Gamma'$ là một đồ thị $2$-chính quy trên $1, \dots, n - 1$ với một cạnh được đánh dấu $\{u, w\}$. Ngược lại, lấy một đồ thị $2$-chính quy trên $1, \dots, n - 1$ và một cạnh của nó. Đặt $n$ vào giữa cạnh này. Ta được một chu trình qua $n$ có độ dài ít nhất $4$, và hai ánh xạ này là nghịch đảo của nhau. Một đồ thị $2$-chính quy trên $n - 1$ đỉnh có $n - 1$ cạnh, nên trường hợp này cho $(n - 1) a_{n-1}$ đồ thị. Tổng của hai trường hợp là công thức truy hồi.
 :::
 
 ::: solution exr:hinn-multigraphs
@@ -145,9 +145,9 @@ Với $k = 2$, một đa đồ thị như vậy là một tập các chu trình 
 :::
 
 ::: solution exr:hinn-lattice-norm-one
-Nếu $u_1, \dots, u_r$ là một $\mathbb{Z}$-cơ sở trực chuẩn, thì các vectơ này có chuẩn $1$ và sinh ra $V$.
+Nếu $u_1, \dots, u_r$ là một $\mathbb{Z}$-cơ sở trực chuẩn, thì các vectơ này có chuẩn $1$ và $V$ là bao tuyến tính của chúng.
 
 Ngược lại, gọi $S$ là tập các vectơ có chuẩn $1$, và cho $u, v \in S$. Trước hết cho $u, v$ phụ thuộc tuyến tính, nên $c v = d u$ với các số nguyên $c, d$ không đồng thời bằng $0$. Khi đó $c^2 = c^2 \langle v, v \rangle = d^2 \langle u, u \rangle = d^2$, nên $v = \pm u$. Bây giờ cho $u, v$ độc lập tuyến tính, và đặt $b = \langle u, v \rangle \in \mathbb{Z}$. Khi đó $u - b v \ne 0$, nên $0 < \langle u - b v, u - b v \rangle = 1 - 2b^2 + b^2 = 1 - b^2$. Do đó $b = 0$.
 
-Vậy $S$ là hợp của các cặp $\{u, -u\}$, và các vectơ thuộc các cặp khác nhau trực giao với nhau. Lấy một vectơ từ mỗi cặp. Các vectơ trực giao $w_1, \dots, w_s$ có chuẩn $1$ thì độc lập tuyến tính: nếu $\sum c_i w_i = 0$, ghép với $w_j$ để được $c_j = 0$. Vậy $s \le r$, và các vectơ đã chọn tạo thành một tập hữu hạn. Theo giả thiết, chúng sinh ra $V$, nên chúng là một $\mathbb{Z}$-cơ sở, và cơ sở đó trực chuẩn. Với $\Lambda^n$ và dạng Hall, điều này cho lại @prop:hinn-orthonormal-unique: cơ sở đó là tập $S$, sai khác dấu.
+Vậy $S$ là hợp của các cặp $\{u, -u\}$, và các vectơ thuộc các cặp khác nhau trực giao với nhau. Lấy một vectơ từ mỗi cặp. Các vectơ trực giao $w_1, \dots, w_s$ có chuẩn $1$ thì độc lập tuyến tính: nếu $\sum c_i w_i = 0$, ghép với $w_j$ để được $c_j = 0$. Vậy $s \le r$, và các vectơ đã chọn tạo thành một tập hữu hạn. Theo giả thiết, $V$ là bao tuyến tính của chúng, nên chúng là một $\mathbb{Z}$-cơ sở, và cơ sở đó trực chuẩn. Với $\Lambda^n$ và dạng Hall, điều này cho lại @prop:hinn-orthonormal-unique: cơ sở đó là tập $S$, sai khác dấu.
 :::

@@ -71,5 +71,5 @@ Bây giờ cho phép có cạnh bội, nhưng không có khuyên. Chỉ ra rằn
 :::
 
 ::: exercise exr:hinn-lattice-norm-one {level=3}
-Cho $V$ là một nhóm abel tự do có hạng hữu hạn, với một dạng song tuyến tính đối xứng $V \times V \to \mathbb{Z}$ xác định dương. Chỉ ra rằng $V$ có một $\mathbb{Z}$-cơ sở trực chuẩn khi và chỉ khi các vectơ có chuẩn $1$ sinh ra $V$.
+Cho $V$ là một nhóm abel tự do có hạng hữu hạn, với một dạng song tuyến tính đối xứng $V \times V \to \mathbb{Z}$ xác định dương. Chỉ ra rằng $V$ có một $\mathbb{Z}$-cơ sở trực chuẩn khi và chỉ khi $V$ là bao tuyến tính của các vectơ có chuẩn $1$.
 :::

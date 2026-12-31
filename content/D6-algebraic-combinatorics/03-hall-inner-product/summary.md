@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The coefficients of $h_\lambda$ and $p_\lambda$ in the basis $m_\mu$ count tables and placements: $N_{\lambda\mu}$ and $R_{\lambda\mu}$. The matrix $R$ is triangular for the dominance order (@prop:hinn-transition).
+- The coefficients of $h_\lambda$ and $p_\lambda$ in the basis $m_\mu$ count tables and maps that fit: $N_{\lambda\mu}$ and $R_{\lambda\mu}$. The matrix $R$ is triangular for the dominance order (@prop:hinn-transition).
 - The Cauchy kernel $\prod 1/(1 - x_i y_j)$ is $\sum_\lambda h_\lambda(x) m_\lambda(y) = \sum_\lambda p_\lambda(x) p_\lambda(y)/z_\lambda$, and the dual kernel has the same form with $e_\lambda$ and the signs $\varepsilon_\lambda$ (@thm:hinn-cauchy-kernel).
 - The Hall inner product makes $h$ and $m$ dual bases (@def:hinn-hall-inner-product). Two families are dual bases if and only if they expand the kernel (@thm:hinn-dual-bases). The form is symmetric and positive definite, the $p_\lambda$ are orthogonal with the norms $z_\lambda$, and $\omega$ is an isometry (@cor:hinn-isometry).
 - An orthonormal $\mathbb{Z}$-basis of $\Lambda^n$ is unique up to order and signs (@prop:hinn-orthonormal-unique). The forgotten functions $f_\lambda = \omega(m_\lambda)$ are dual to the $e_\lambda$ (@prop:hinn-forgotten).

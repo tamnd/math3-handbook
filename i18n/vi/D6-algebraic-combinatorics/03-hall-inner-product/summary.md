@@ -1,12 +1,12 @@
 ---
 title: "Tóm tắt"
 source: content/D6-algebraic-combinatorics/03-hall-inner-product/summary.md
-source_hash: "44a81d5a"
+source_hash: "c9c49eb4"
 translator: agent
 reviewed_by: ""
 ---
 
-- Các hệ số của $h_\lambda$ và $p_\lambda$ theo cơ sở $m_\mu$ đếm các bảng và các cách đặt: $N_{\lambda\mu}$ và $R_{\lambda\mu}$. Ma trận $R$ có dạng tam giác đối với thứ tự trội (@prop:hinn-transition).
+- Các hệ số của $h_\lambda$ và $p_\lambda$ theo cơ sở $m_\mu$ đếm các bảng và các ánh xạ khớp: $N_{\lambda\mu}$ và $R_{\lambda\mu}$. Ma trận $R$ có dạng tam giác đối với thứ tự trội (@prop:hinn-transition).
 - Nhân Cauchy $\prod 1/(1 - x_i y_j)$ bằng $\sum_\lambda h_\lambda(x) m_\lambda(y) = \sum_\lambda p_\lambda(x) p_\lambda(y)/z_\lambda$, và nhân Cauchy đối ngẫu có cùng dạng với $e_\lambda$ và các dấu $\varepsilon_\lambda$ (@thm:hinn-cauchy-kernel).
 - Tích trong Hall làm cho $h$ và $m$ là hai cơ sở đối ngẫu (@def:hinn-hall-inner-product). Hai họ là hai cơ sở đối ngẫu khi và chỉ khi chúng khai triển nhân Cauchy (@thm:hinn-dual-bases). Dạng này đối xứng và xác định dương, các $p_\lambda$ trực giao với nhau với các chuẩn $z_\lambda$, và $\omega$ là một phép đẳng cự (@cor:hinn-isometry).
 - Một $\mathbb{Z}$-cơ sở trực chuẩn của $\Lambda^n$ là duy nhất, sai khác thứ tự và dấu (@prop:hinn-orthonormal-unique). Các hàm bị quên $f_\lambda = \omega(m_\lambda)$ đối ngẫu với các $e_\lambda$ (@prop:hinn-forgotten).

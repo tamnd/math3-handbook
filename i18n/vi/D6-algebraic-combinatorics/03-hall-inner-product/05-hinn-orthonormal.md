@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Theo @cor:hinn-isometry, tích trong Hall đối xứng và xác định dương, và trên $\Lambda$ nó nhận giá trị trong $\mathbb{Z}$. Vậy ta có thể hỏi về một $\mathbb{Z}$-cơ sở $u_1, \dots, u_r$ của $\Lambda^n$ với $\langle u_i, u_j \rangle = 1$ khi $i = j$ và bằng $0$ khi $i \ne j$. Ta gọi nó là một $\mathbb{Z}$-cơ sở trực chuẩn. Ở bậc $1$, ta có $h_1 = e_1 = m_1 = p_1$, có chuẩn $1$. Với $n \ge 2$, không cơ sở nào trong bốn cơ sở của ta là trực chuẩn. Các $h_\lambda$ và các $m_\lambda$ đối ngẫu với nhau, còn các $p_\lambda$ trực giao với nhau với các chuẩn $z_\lambda$, nhưng chúng không phải là một $\mathbb{Z}$-cơ sở.
+Theo @cor:hinn-isometry, tích trong Hall đối xứng và xác định dương, và trên $\Lambda$ nó nhận giá trị trong $\mathbb{Z}$. Vậy ta có thể hỏi về một $\mathbb{Z}$-cơ sở $u_1, \dots, u_r$ của $\Lambda^n$ với $\langle u_i, u_j \rangle = 1$ khi $i = j$ và bằng $0$ khi $i \ne j$. Ta gọi nó là một $\mathbb{Z}$-cơ sở trực chuẩn. Ở bậc $1$, ta có $h_1 = e_1 = m_1 = p_1$, và phần tử này có chuẩn $1$. Với $n \ge 2$, không cơ sở nào trong bốn cơ sở của ta là trực chuẩn. Các $h_\lambda$ và các $m_\lambda$ đối ngẫu với nhau, còn các $p_\lambda$ trực giao với nhau với các chuẩn $z_\lambda$, nhưng chúng không phải là một $\mathbb{Z}$-cơ sở.
 
 Bậc $2$ cho thấy điều có thể xảy ra. Ở đây $h_2 = \frac{1}{2}(p_{11} + p_2)$ và $e_2 = \frac{1}{2}(p_{11} - p_2)$, với $z_{11} = z_2 = 2$. Vậy
 

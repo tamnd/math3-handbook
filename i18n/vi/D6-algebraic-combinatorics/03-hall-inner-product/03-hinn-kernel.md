@@ -51,7 +51,7 @@ Trước hết là khai triển theo $h_\lambda$. Với một $j$, tích $\prod_
 
 $$ \pi_N(K) = \prod_{j=1}^{N} \sum_{k \ge 0} h_k(x_{\le N}) \, y_j^k = \sum_{\beta} h_{\beta_1}(x_{\le N}) \cdots h_{\beta_N}(x_{\le N}) \, y^\beta , $$
 
-lấy tổng theo các $\beta$ với $\beta_j = 0$ khi $j > N$. Tích $h_{\beta_1} \cdots h_{\beta_N}$ là $h_\lambda$, trong đó $\lambda$ là $\beta$ sau khi sắp lại theo thứ tự giảm dần. Các đơn thức $y^\beta$ có cùng dạng đã sắp $\lambda$ cộng lại thành $m_\lambda(y_{\le N})$. Vậy $\pi_N(K) = \sum_\lambda h_\lambda(x_{\le N}) \, m_\lambda(y_{\le N})$, và đây là $\pi_N$ của vế phải. Khai triển của $L$ cũng như vậy, với $\prod_{i \le N} (1 + x_i y_j) = \sum_k e_k(x_{\le N}) \, y_j^k$.
+lấy tổng theo các $\beta$ với $\beta_j = 0$ khi $j > N$. Tích $h_{\beta_1} \cdots h_{\beta_N}$ là $h_\lambda$, trong đó $\lambda$ là $\beta$ sau khi sắp lại theo thứ tự giảm dần. Các đơn thức $y^\beta$ mà $\beta$ sắp lại thành $\lambda$ cộng lại thành $m_\lambda(y_{\le N})$. Vậy $\pi_N(K) = \sum_\lambda h_\lambda(x_{\le N}) \, m_\lambda(y_{\le N})$, và đây là $\pi_N$ của vế phải. Khai triển của $L$ cũng như vậy, với $\prod_{i \le N} (1 + x_i y_j) = \sum_k e_k(x_{\le N}) \, y_j^k$.
 
 Bây giờ đến các tổng lũy thừa. Lấy $N^2$ biến mới $w_{ij}$ với $i, j \le N$, và xếp chúng theo một thứ tự nào đó thành $N^2$ biến đầu tiên của một bộ biến thứ ba. Tích $\prod_{i,j} \sum_k w_{ij}^k$ là tổng của mọi đơn thức theo các $w_{ij}$, nên nó bằng $\sum_{n \ge 0} h_n(w)$. Theo @eq:symf-power-expansions và đồng cấu cắt cụt, $h_n(w) = \sum_{\lambda \vdash n} p_\lambda(w)/z_\lambda$. Vậy
 
