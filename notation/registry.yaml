@@ -9204,8 +9204,6 @@ symbols:
     concept: peano-kernel
     volume: C1
     local:
-      - scope: A20/06-integrable-highest-weight
-        meaning: 'the partition function with multiplicities, as K(beta)'
       - scope: A18/06-cyclic-algebras-crossed-products
         meaning: 'the ring of twisted Laurent series with t a = \sigma(a) t, as K((t; \sigma))'
         concept: twisted-laurent-series
