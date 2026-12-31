@@ -18,20 +18,7 @@ func main() {
 	}
 
 	fmt.Println("== Section 7.2: Metropolis kernel for N(0,1) with proposal N(x, 1) at x = 1: r(x)")
-	{
-		x := 1.0
-		g := func(y float64) float64 {
-			q := math.Exp(-(y-x)*(y-x)/2) / math.Sqrt(2*math.Pi)
-			return q * math.Min(1, math.Exp(-(y*y-x*x)/2))
-		}
-		s, m := 0.0, 200000
-		a, b := -15.0, 17.0
-		hh := (b - a) / float64(m)
-		for i := 0; i < m; i++ {
-			s += g(a + (float64(i)+0.5)*hh)
-		}
-		fmt.Printf("r(1) %.4f\n", 1-s*hh)
-	}
+	fmt.Printf("r(1) %.4f\n", mcmc.GaussRWReject(1))
 
 	fmt.Println("== Section 7.3: independence sampler, gamma target x e^-x, proposal Exp(beta), from x = 1, n = 100000, seed (2026, 73)")
 	fmt.Printf("beta 1/2: M = 4/e = %.4f  eps = e/4 = %.4f\n", 4/math.E, math.E/4)

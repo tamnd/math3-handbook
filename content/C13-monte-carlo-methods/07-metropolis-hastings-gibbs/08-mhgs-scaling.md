@@ -2,7 +2,7 @@
 title: Scaling in high dimension
 ---
 
-The opening example showed that the step of random walk Metropolis must be neither too short nor too long. In dimension $d$ we can compute the answer. Let $\pi = N(0, I_d)$ and propose $Y = x + (\ell / \sqrt{d}) Z$, with $Z \sim N(0, I_d)$ and a scaled step $\ell > 0$. Let $a_d(\ell) = \mathbb{E}[\alpha(X, Y)]$ with $X \sim \pi$, the mean acceptance rate of the stationary chain.
+In dimension $d$ we can compute the best step of random walk Metropolis for a normal target. Let $\pi = \mathcal{N}(0, I_d)$ and propose $Y = x + (\ell / \sqrt{d}) Z$, with $Z \sim \mathcal{N}(0, I_d)$ and a scaled step $\ell > 0$. Let $a_d(\ell) = \mathbb{E}[\alpha(X, Y)]$ with $X \sim \pi$, the mean acceptance rate of the stationary chain.
 
 ::: proposition prop:mhgs-gaussian-acceptance (The acceptance rate in high dimension) {lean="none: Mathlib has no Metropolis-Hastings kernel"}
 Let $R \sim \chi^2_d$. For all $d \ge 1$ and $\ell > 0$,
@@ -43,13 +43,13 @@ $$ \begin{aligned} dU_t &= \sqrt{h(\ell)} \, dB_t + h(\ell) \frac{f'(U_t)}{2 f(U
 Here $B$ is a Brownian motion and $U_0 \sim f$. The mean acceptance rate tends to $a(\ell) = 2 \Phi(-\ell \sqrt{I} / 2)$.
 :::
 
-This is Theorem 1.1 and Corollary 1.2 of [@roberts1997]; we do not prove it here. The limit runs at the speed $h(\ell)$: in time $t$ it does what the diffusion with $h = 1$ does in time $h(\ell) t$. So the best $\ell$ maximizes $h$. For $f = N(0, 1)$, $I = 1$, and the acceptance limit agrees with @prop:mhgs-gaussian-acceptance. Golden section search gives the maximum at $\hat\ell = 2.381$, with $a(\hat\ell) = 0.2338$ and $h(\hat\ell) = 1.3257$. For a general $f$, let $m = \ell \sqrt{I}$. Then $I h(\ell) = m^2 \cdot 2 \Phi(-m/2)$ and $a(\ell) = 2 \Phi(-m/2)$ do not depend on $f$, so the best acceptance rate is $0.234$ for every such $f$.
+This is Theorem 1.1 and Corollary 1.2 of [@roberts1997]; we do not prove it here. The limit runs at the speed $h(\ell)$: in time $t$ it does what the diffusion with $h = 1$ does in time $h(\ell) t$. So the best $\ell$ maximizes $h$. For $f = \mathcal{N}(0, 1)$, $I = 1$, and the acceptance limit agrees with @prop:mhgs-gaussian-acceptance. Golden section search gives the maximum at $\hat\ell = 2.381$, with $a(\hat\ell) = 0.2338$ and $h(\hat\ell) = 1.3257$. For a general $f$, let $m = \ell \sqrt{I}$. Then $I h(\ell) = m^2 \cdot 2 \Phi(-m/2)$ and $a(\ell) = 2 \Phi(-m/2)$ do not depend on $f$, so the best acceptance rate is $0.234$ for every such $f$.
 
 ::: figure fig:mhgs-scaling {fig=c13-mhgs-scaling width=0.8}
 The speed $h = \ell^2 \cdot 2\Phi(-\ell/2)$ of the diffusion limit against the acceptance rate $a = 2\Phi(-\ell/2)$, for $\ell$ from $0$ to $8$. Short steps are almost all accepted but move little; long steps are almost all rejected. The best rate is $0.234$.
 :::
 
-The rule "tune the step until about a quarter of the proposals are accepted" comes from this theorem. It is a guide, not a law: the theorem needs a product target, and the best rate differs for other targets and other proposals. In practice one tunes the step during a first run and then fixes it. The chain after this point is a plain Metropolis chain, and all results of this chapter hold for it. *Adaptive* MCMC keeps changing the step with the past of the path. The process is then no longer a Markov chain, and it needs other conditions to converge to $\pi$; this book does not treat them.
+The rule "tune the step until about a quarter of the proposals are accepted" comes from this theorem. It is a guide: the theorem needs a product target and a random walk proposal. In practice one tunes the step during a first run and then fixes it, so that the results of this chapter hold for the rest of the run. *Adaptive* MCMC keeps changing the step with the past of the path. The process is then not a Markov chain, and it needs other conditions to converge to $\pi$; this book does not treat them.
 
 ::: check chk:mhgs-scaling
 

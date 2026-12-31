@@ -12,7 +12,7 @@ Let $(E, \mathcal{E})$ be a measurable space with a σ-finite measure $\lambda$,
 A **proposal kernel** is a measurable function $q : E \times E \to [0, \infty)$ with $\int q(x, y) \, \lambda(dy) = 1$ for every $x \in E$. Its kernel is $Q(x, dy) = q(x, y) \, \lambda(dy)$.
 :::
 
-By Tonelli's theorem, $x \mapsto Q(x, B) = \int \mathbf{1}_B(y) q(x, y) \, \lambda(dy)$ is measurable for each $B$, so $Q$ is a Markov kernel. Tonelli's theorem needs $\lambda$ to be σ-finite, and this is why we ask for it.
+By Tonelli's theorem, $x \mapsto Q(x, B) = \int \mathbf{1}_B(y) q(x, y) \, \lambda(dy)$ is measurable for each $B$, so $Q$ is a Markov kernel.
 
 ::: definition def:mhgs-acceptance-probability (Acceptance probability) {lean="none: a definition of this chapter with no counterpart in Mathlib"}
 The **acceptance probability** of $\pi$ and $q$ is the function $\alpha : E \times E \to [0, 1]$ with
@@ -62,7 +62,7 @@ By @eq:mhgs-min, $h(x, y) = h(y, x)$. By Tonelli's theorem we may swap the order
 
 The proof used only one property of $\alpha$: the function $h$ is symmetric. Any function $a$ with $\pi(x) q(x, y) a(x, y)$ symmetric in $x$ and $y$ gives a reversible kernel. @sec:mhgs-peskun shows that the choice @eq:mhgs-alpha is the best of them. On a finite set with a symmetric $q$, the theorem is @thm:metropolis-stationary of P1, which we only compare with here.
 
-Reversibility gives invariance and nothing more. It does not say that the chain reaches every set, or that its averages converge. If $q(x, y) = 0$ whenever $x$ and $y$ lie in different halves of $E$, the chain never leaves its half, although $\pi$ is invariant. Section 7.3 gives conditions for the chain to reach every set.
+Reversibility gives invariance only. If $q(x, y) = 0$ whenever $x$ and $y$ lie in different halves of $E$, the chain never leaves its half, although $\pi$ is invariant. Section 7.3 gives conditions for the chain to reach every set.
 
 ## Without densities
 

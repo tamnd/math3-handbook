@@ -54,7 +54,7 @@ and elsewhere $\alpha = 1$ by convention. So $r = 0$, and the Metropolis-Hasting
 
 Part 3 says that a Gibbs update is an independence proposal on the fiber, with the target itself as the proposal (@def:mhgs-independence-sampler). By @prop:mhgs-independence-form, the weight $w = \pi_i / q$ is constant, so every proposal is accepted. Part 3 does not apply @thm:mhgs-detailed-balance on all of $E$, because $K_i$ has no density with respect to $\lambda$: it moves one coordinate only. Part 1 proves reversibility directly.
 
-The same proof shows more. If each $K_i$ is replaced by any kernel that moves the coordinate $i$ only and is reversible with respect to $\pi_i(\cdot \mid u)$ on each fiber, the kernel is still reversible with respect to $\pi$. This is *Metropolis within Gibbs*: a coordinate whose conditional law cannot be sampled gets a Metropolis-Hastings step on its fiber.
+The same proof works for any kernel that moves the coordinate $i$ only and is reversible for $\pi_i(\cdot \mid u)$ on each fiber. With a Metropolis-Hastings step on the fiber, this is *Metropolis within Gibbs*.
 
 The systematic scan is not reversible in general. Its time reversal is the scan $K_d \cdots K_1$ in the opposite order, and the scan $K_1 \cdots K_d K_d \cdots K_1$ is reversible (@exr:mhgs-palindrome).
 
@@ -69,8 +69,6 @@ with independent standard normal $\xi_1, \xi_2$. Each step changes one coordinat
 ::: figure fig:mhgs-gibbs-path {fig=c13-mhgs-gibbs-path width=0.9 panels=2}
 The systematic scan Gibbs sampler @eq:mhgs-gibbs-normal for the bivariate normal law, from $(-2.5, -2.5)$, over $50$ sweeps, for $\rho = 0.9$ (a) and $\rho = 0.99$ (b). Each sweep makes one horizontal and one vertical move. The ellipses hold $50$, $90$ and $99$ percent of the mass. For $\rho = 0.99$ the moves are short, and the path creeps along the diagonal.
 :::
-
-Geman and Geman named the sampler after the Gibbs distributions of statistical physics, and they used it to restore images [@geman1984]. Gelfand and Smith brought it into Bayesian statistics [@gelfand1990c].
 
 ::: check chk:mhgs-gibbs
 

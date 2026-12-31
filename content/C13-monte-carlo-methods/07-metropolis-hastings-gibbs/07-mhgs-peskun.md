@@ -2,15 +2,15 @@
 title: Comparing chains
 ---
 
-Many kernels leave the same $\pi$ invariant: Metropolis-Hastings kernels with different acceptance rules, or Gibbs samplers with different scans. A chain is better when its averages have a smaller asymptotic variance. Peskun found an order on kernels that decides this without computing any variance.
+Many kernels leave the same $\pi$ invariant. A chain is better when its averages have a smaller asymptotic variance. Peskun found an order on kernels that decides this without computing any variance.
 
 ::: definition def:mhgs-peskun-order (Peskun order) {lean="none: Mathlib has no Peskun order"}
 Let $P$ and $Q$ be Markov kernels on $E$ that leave $\pi$ invariant. The kernel $P$ *dominates $Q$ off the diagonal*, written $P \succeq Q$, if for $\pi$-almost every $x$,
 $$ P(x, A \setminus \{x\}) \ge Q(x, A \setminus \{x\}) \quad \text{for all } A \in \mathcal{E} . $$
-This partial order is the **Peskun order**. On a finite set it says $P(x, y) \ge Q(x, y)$ for all $x \ne y$.
+This relation is the **Peskun order**. On a finite set it says $P(x, y) \ge Q(x, y)$ for all $x \ne y$.
 :::
 
-The chain of $P$ leaves each point at least as often as the chain of $Q$, toward every set. The definition follows Tierney [@tierney1998, Section 3]; Peskun stated it for finite sets [@peskun1973].
+The definition follows Tierney [@tierney1998, Section 3]; Peskun stated it for finite sets [@peskun1973].
 
 ## The Metropolis rule is the largest
 
@@ -88,7 +88,7 @@ On a general space, Tierney proved the same order for the limit $v(f, P) = \lim_
 
 Let $E = \{0, 1, 2\}$, $\pi = (1, 2, 3)/6$, and $q(x, y) = 1/2$ for $x \ne y$. The Metropolis and Barker rules give the kernels
 $$ P_M = \begin{pmatrix} 0 & 1/2 & 1/2 \\ 1/4 & 1/4 & 1/2 \\ 1/6 & 1/3 & 1/2 \end{pmatrix} , \qquad P_B = \begin{pmatrix} 7/24 & 1/3 & 3/8 \\ 1/6 & 8/15 & 3/10 \\ 1/8 & 1/5 & 27/40 \end{pmatrix} . $$
-Each entry of $P_M$ off the diagonal is at least the entry of $P_B$, so $P_M \succeq P_B$. The program builds both kernels in exact rational arithmetic and solves the Poisson equation. For $f(x) = x$ it gets $\sigma^2(f, P_M) = 23/45 \approx 0.511$ and $\sigma^2(f, P_B) = 1$; for $f = \mathbf{1}_{\{2\}}$ it gets $1/4$ and $23/44 \approx 0.523$. Here $\operatorname{Var}_\pi(x) = 5/9 \approx 0.556$, so for $f(x) = x$ the Metropolis chain beats independent draws. A data augmentation chain can never do that, since its autocovariances are nonnegative (@sec:mhgs-data-augmentation).
+Each entry of $P_M$ off the diagonal is at least the entry of $P_B$, so $P_M \succeq P_B$. The program builds both kernels in exact rational arithmetic and solves the Poisson equation. For $f(x) = x$ it gets $\sigma^2(f, P_M) = 23/45 \approx 0.511$ and $\sigma^2(f, P_B) = 1$; for $f = \mathbf{1}_{\{2\}}$ it gets $1/4$ and $23/44 \approx 0.523$. Since $\operatorname{Var}_\pi(x) = 5/9 \approx 0.556$, the Metropolis chain beats independent draws for $f(x) = x$. A data augmentation chain never does, by @thm:mhgs-two-block.
 
 ::: check chk:mhgs-peskun
 

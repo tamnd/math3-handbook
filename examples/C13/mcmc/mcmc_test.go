@@ -392,6 +392,18 @@ func TestTextNumbers(t *testing.T) {
 	near(t, "eps", math.E/4, 0.6796, 5e-5)
 	near(t, "r(2), beta 2", IndepReject(2, 2, 60, 200000), 0.9013, 5e-5)
 	near(t, "r(8), beta 2", IndepReject(8, 2, 60, 200000), 0.999916, 5e-7)
+	near(t, "r(5), beta 2", IndepReject(5, 2, 60, 200000), 0.9974, 5e-5)
+	near(t, "holding time at 8", 1/(1-IndepReject(8, 2, 60, 200000)), 11944, 1)
+	near(t, "se ratio", 0.093/0.006, 15, 0.6)
+	// Section 7.2: r(1) for π = N(0, 1) and the proposal N(1, 1). In closed form, the accepted mass is
+	// P(-1 <= Y <= 1) for Y ~ N(1, 1) plus e^{1/4}/√2 times the mass of {|y| > 1} under N(1/2, 1/2).
+	acc1 := NormCDF(0) - NormCDF(-2) + math.Exp(0.25)/math.Sqrt2*(NormCDF(-0.5/math.Sqrt(0.5))+NormCDF(-1.5/math.Sqrt(0.5)))
+	near(t, "r(1) closed form", GaussRWReject(1), 1-acc1, 1e-8)
+	near(t, "r(1)", GaussRWReject(1), 0.2897, 5e-5)
+	near(t, "rho^4", math.Pow(0.9, 4), 0.6561, 1e-12)
+	// Solutions: the bound 2Φ(-3) of the mixture exercise, and the 180 moves of the opening check.
+	near(t, "2Phi(-3)", 2*NormCDF(-3), 0.0027, 5e-5)
+	near(t, "moves at h = 30", 0.0018*1e5, 180, 1e-9)
 	lh := ArgmaxSpeed(0.5, 5)
 	near(t, "lhat", lh, 2.381, 5e-4)
 	near(t, "a(lhat)", AccLimit(lh), 0.2338, 5e-5)

@@ -408,3 +408,19 @@ func ACF(x []float64, maxLag int) []float64 {
 	}
 	return c
 }
+
+// GaussRWReject is the rejection probability r(x) of the Metropolis chain for π = N(0, 1) with the proposal
+// N(x, 1), by the midpoint rule with 200000 cells on [x - 16, x + 16].
+func GaussRWReject(x float64) float64 {
+	g := func(y float64) float64 {
+		q := math.Exp(-(y-x)*(y-x)/2) / math.Sqrt(2*math.Pi)
+		return q * math.Min(1, math.Exp(-(y*y-x*x)/2))
+	}
+	s, m := 0.0, 200000
+	a, b := x-16, x+16
+	h := (b - a) / float64(m)
+	for i := 0; i < m; i++ {
+		s += g(a + (float64(i)+0.5)*h)
+	}
+	return 1 - s*h
+}

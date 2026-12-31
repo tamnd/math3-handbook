@@ -73,7 +73,7 @@ The program runs $10^5$ steps of both chains from $x = 1$ with the seed $(2026, 
 | $1/2$ | $0.758$ | $2.007$ | $0.006$ | $9$ |
 | $2$ | $0.216$ | $2.028$ | $0.093$ | $1486$ |
 
-Both means are close to $2$, but the standard error for $\beta = 2$ is fifteen times larger. The chain with $\beta = 2$ is still $\pi$-invariant and still converges. It spends most of its time in the bulk of $\pi$, where it moves, and then it sits at a point in the tail for a long time. Under $\pi$ the set $(8, \infty)$ has the mass $9e^{-8} = 0.0030$, so a path of $10^5$ steps should spend about $300$ steps there. One visit there lasts thousands of steps. So the estimates of this chain are dominated by a few long stays. The batch means estimate of the error is unreliable for such a chain, and the true error can be larger. @fig:mhgs-trace shows both paths.
+Both means are close to $2$, but the standard error for $\beta = 2$ is fifteen times larger. The chain with $\beta = 2$ is still $\pi$-invariant and still converges. It spends most of its time in the bulk of $\pi$, where it moves, and then it sits at a point in the tail for a long time. Under $\pi$ the set $(8, \infty)$ has the mass $9e^{-8} = 0.0030$, so a path of $10^5$ steps should spend about $300$ steps there. One visit there lasts thousands of steps. A few long stays dominate the estimates, and the batch means error can be too small. @fig:mhgs-trace shows both paths.
 
 ::: check chk:mhgs-proposals
 
