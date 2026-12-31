@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:hinn-coproduct
 1. $m_{211}(x, y) = m_{211}(x) + m_{21}(x) m_1(y) + m_{11}(x) m_2(y) + m_2(x) m_{11}(y) + m_1(x) m_{21}(y) + m_{211}(y)$. The multiset $\{2, 1, 1\}$ has six submultisets, so there are $6$ terms.
-2. $\langle p_n, g k \rangle = \langle p_n(x) \cdot 1 + 1 \cdot p_n(y), \, g(x) k(y) \rangle = \langle p_n, g \rangle \langle 1, k \rangle + \langle 1, g \rangle \langle p_n, k \rangle$. Both terms are $0$, since $1$ is orthogonal to each homogeneous function of positive degree.
+2. $\langle p_n, g w \rangle = \langle p_n(x) \cdot 1 + 1 \cdot p_n(y), \, g(x) w(y) \rangle = \langle p_n, g \rangle \langle 1, w \rangle + \langle 1, g \rangle \langle p_n, w \rangle$. Both terms are $0$, since $1$ is orthogonal to each homogeneous function of positive degree.
 3. $m_1 m_2 = m_3 + m_{21}$, so the value is $1$. In the other way, the terms of $h_{21}(x, y) = (h_2(x) + h_1(x) h_1(y) + h_2(y))(h_1(x) + h_1(y))$ of bidegree $(1, 2)$ are $h_1(x) h_2(y)$ and $h_1(x) h_{11}(y)$. They pair with $m_1(x) m_2(y)$ to $1 \cdot 1 + 1 \cdot 0 = 1$.
 :::
 
@@ -92,7 +92,7 @@ Put $x_i = 0$ for $i > a$ and $y_j = 0$ for $j > b$ in @eq:hinn-kernel-hm. As fo
 
 ::: solution exr:hinn-omega-skew
 By @cor:hinn-isometry and $\omega^2 = 1$, $\langle \omega u, w \rangle = \langle \omega^2 u, \omega w \rangle = \langle u, \omega w \rangle$. So for each $k$,
-$$ \langle \omega(f^\perp g), k \rangle = \langle f^\perp g, \omega k \rangle = \langle g, f \, \omega k \rangle = \langle \omega g, \omega(f \, \omega k) \rangle = \langle \omega g, (\omega f) k \rangle = \langle (\omega f)^\perp \omega g, k \rangle . $$
+$$ \langle \omega(f^\perp g), w \rangle = \langle f^\perp g, \omega w \rangle = \langle g, f \, \omega w \rangle = \langle \omega g, \omega(f \, \omega w) \rangle = \langle \omega g, (\omega f) w \rangle = \langle (\omega f)^\perp \omega g, w \rangle . $$
 Here we used that $\omega$ is a ring homomorphism. Now apply $\omega$ to the rule for $h_k^\perp$ with $\omega f$ and $\omega g$ in place of $f$ and $g$. Since $\omega h_i = e_i$, this gives $e_k^\perp (fg) = \sum_i (e_i^\perp f)(e_{k-i}^\perp g)$.
 :::
 
@@ -121,7 +121,7 @@ theorem sum_transpose_eq {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℕ) :
 :::
 
 ::: solution exr:hinn-gram-det
-The $h_\lambda$ and the $m_\lambda$ with $\lambda \vdash n$ are both $\mathbb{Z}$-bases of $\Lambda^n$ (@cor:symf-complete-generators, @prop:symf-monomial-basis). So $h_\lambda = \sum_\nu A_{\lambda\nu} m_\nu$ with an integer matrix $A$ whose inverse is also an integer matrix. Then $\det A \cdot \det A^{-1} = 1$ with two integers, so $\det A = \pm 1$. By the definition of the form, $\langle h_\lambda, h_\mu \rangle = A_{\mu\lambda}$, so the Gram matrix is $A^{\mathsf{T}}$, with the determinant $\pm 1$. The form is positive definite by @cor:hinn-isometry. A real symmetric matrix of a positive definite form has positive eigenvalues, so its determinant is positive. Hence it is $1$. For $n = 3$: $\det((1, 1, 1), (1, 2, 3), (1, 3, 6)) = 3 - 3 + 1 = 1$.
+The $h_\lambda$ and the $m_\lambda$ with $\lambda \vdash n$ are both $\mathbb{Z}$-bases of $\Lambda^n$ (@cor:symf-complete-generators, @prop:symf-ring-basis). So $h_\lambda = \sum_\nu A_{\lambda\nu} m_\nu$ with an integer matrix $A$ whose inverse is also an integer matrix. Then $\det A \cdot \det A^{-1} = 1$ with two integers, so $\det A = \pm 1$. By the definition of the form, $\langle h_\lambda, h_\mu \rangle = A_{\mu\lambda}$, so the Gram matrix is $A^{\mathsf{T}}$, with the determinant $\pm 1$. The form is positive definite by @cor:hinn-isometry. A real symmetric matrix of a positive definite form has positive eigenvalues, so its determinant is positive. Hence it is $1$. For $n = 3$: $\det((1, 1, 1), (1, 2, 3), (1, 3, 6)) = 3 - 3 + 1 = 1$.
 :::
 
 ::: solution exr:hinn-cycle-recursion
@@ -141,9 +141,9 @@ For $k = 2$ a multigraph is a set of cycles of length at least $3$ and of double
 :::
 
 ::: solution exr:hinn-lattice-norm-one
-If $u_1, \dots, u_r$ is an orthonormal $\mathbb{Z}$-basis, then these vectors have norm $1$ and span $L$.
+If $u_1, \dots, u_r$ is an orthonormal $\mathbb{Z}$-basis, then these vectors have norm $1$ and span $V$.
 
 Conversely, let $S$ be the set of vectors of norm $1$, and let $u, v \in S$. First let $u, v$ be linearly dependent, so $c v = d u$ with integers $c, d$, not both $0$. Then $c^2 = c^2 \langle v, v \rangle = d^2 \langle u, u \rangle = d^2$, so $v = \pm u$. Now let $u, v$ be linearly independent, and put $b = \langle u, v \rangle \in \mathbb{Z}$. Then $u - b v \ne 0$, so $0 < \langle u - b v, u - b v \rangle = 1 - 2b^2 + b^2 = 1 - b^2$. Hence $b = 0$.
 
-So $S$ is a union of pairs $\{u, -u\}$, and vectors from different pairs are orthogonal. Take one vector from each pair. Orthogonal vectors $w_1, \dots, w_s$ of norm $1$ are linearly independent: if $\sum c_i w_i = 0$, pair with $w_j$ to get $c_j = 0$. So $s \le r$, and the chosen vectors are a finite set. They span $L$ by the hypothesis, so they are a $\mathbb{Z}$-basis, and it is orthonormal. For $\Lambda^n$ with the Hall form this gives again @prop:hinn-orthonormal-unique: the basis is the set $S$ up to signs.
+So $S$ is a union of pairs $\{u, -u\}$, and vectors from different pairs are orthogonal. Take one vector from each pair. Orthogonal vectors $w_1, \dots, w_s$ of norm $1$ are linearly independent: if $\sum c_i w_i = 0$, pair with $w_j$ to get $c_j = 0$. So $s \le r$, and the chosen vectors are a finite set. They span $V$ by the hypothesis, so they are a $\mathbb{Z}$-basis, and it is orthonormal. For $\Lambda^n$ with the Hall form this gives again @prop:hinn-orthonormal-unique: the basis is the set $S$ up to signs.
 :::

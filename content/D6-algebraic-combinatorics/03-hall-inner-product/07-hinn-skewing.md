@@ -7,18 +7,18 @@ In a space with an inner product, each linear map has an adjoint. We apply this 
 ::: definition def:hinn-skewing (Skewing operator) {lean="none: Mathlib has no ring of symmetric functions in infinitely many variables"}
 Let $f \in \Lambda$. The **skewing operator** $f^\perp \colon \Lambda \to \Lambda$ is the map with
 
-$$ \langle f^\perp g, \, k \rangle = \langle g, \, f k \rangle \qquad \text{for all } g, k \in \Lambda . $$
+$$ \langle f^\perp g, \, w \rangle = \langle g, \, f w \rangle \qquad \text{for all } g, w \in \Lambda . $$
 
 For $f \in \Lambda_{\mathbb{Q}}$ the map $f^\perp \colon \Lambda_{\mathbb{Q}} \to \Lambda_{\mathbb{Q}}$ is defined by the same rule.
 :::
 
-We must show that exactly one such map exists. If $\langle u, k \rangle = 0$ for all $k$, then $u = 0$: pair $u = \sum_\lambda c_\lambda h_\lambda$ with $m_\mu$ to get $c_\mu = 0$. So $f^\perp g$ is unique. For existence, put
+We must show that exactly one such map exists. If $\langle u, w \rangle = 0$ for all $w$, then $u = 0$: pair $u = \sum_\lambda c_\lambda h_\lambda$ with $m_\mu$ to get $c_\mu = 0$. So $f^\perp g$ is unique. For existence, put
 
 $$ f^\perp g = \sum_{\lambda} \langle g, f m_\lambda \rangle \, h_\lambda . $$
 
-The sum is finite. If $g$ has degree at most $d$, then $\langle g, f m_\lambda \rangle = 0$ for $\lvert \lambda \rvert > d$, since every term of $f m_\lambda$ has a degree greater than $d$. The coefficients are integers, since the form is integral on $\Lambda$. By the definition of the form, $\langle f^\perp g, m_\mu \rangle = \langle g, f m_\mu \rangle$ for each $\mu$, and both sides are linear in $k$, so the rule holds for every $k$. The same formula shows that $f^\perp g$ is linear in $f$ and in $g$.
+The sum is finite. If $g$ has degree at most $d$, then $\langle g, f m_\lambda \rangle = 0$ for $\lvert \lambda \rvert > d$, since every term of $f m_\lambda$ has a degree greater than $d$. The coefficients are integers, since the form is integral on $\Lambda$. By the definition of the form, $\langle f^\perp g, m_\mu \rangle = \langle g, f m_\mu \rangle$ for each $\mu$, and both sides are linear in $w$, so the rule holds for every $w$. The same formula shows that $f^\perp g$ is linear in $f$ and in $g$.
 
-Here $f$ need not be homogeneous. If $f = f_0 + f_1 + \dots + f_e$ with $f_j \in \Lambda^j$, then $f^\perp = f_0^\perp + \dots + f_e^\perp$. If $f$ is homogeneous of degree $e$ and $g \in \Lambda^d$, then $f^\perp g \in \Lambda^{d - e}$. If $e > d$, then $f^\perp g = 0$: each $f k$ has only terms of degree at least $e > d$, so $\langle g, f k \rangle = 0$ for all $k$. For example, $1^\perp$ is the identity, and $h_\lambda^\perp g$ has degree $\deg g - \lvert \lambda \rvert$.
+Here $f$ need not be homogeneous. If $f = f_0 + f_1 + \dots + f_e$ with $f_j \in \Lambda^j$, then $f^\perp = f_0^\perp + \dots + f_e^\perp$. If $f$ is homogeneous of degree $e$ and $g \in \Lambda^d$, then $f^\perp g \in \Lambda^{d - e}$. If $e > d$, then $f^\perp g = 0$: each $f w$ has only terms of degree at least $e > d$, so $\langle g, f w \rangle = 0$ for all $w$. For example, $1^\perp$ is the identity, and $h_\lambda^\perp$ maps $\Lambda^d$ to $\Lambda^{d - \lvert \lambda \rvert}$ for $d \ge \lvert \lambda \rvert$.
 
 ::: proposition prop:hinn-skewing (Rules for skewing) {lean="none: Mathlib has no ring of symmetric functions in infinitely many variables"}
 Let $f, g \in \Lambda$ and $k \ge 1$.

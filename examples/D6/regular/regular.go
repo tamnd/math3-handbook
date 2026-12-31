@@ -9,23 +9,23 @@ import (
 )
 
 // G returns the parts G_0, ..., G_d of G = prod_{i<j} (1 + x_i x_j). It uses
-// G = exp L with L = sum over m of (-1)^{m-1} (p_m^2 - p_{2m}) / (2m), in the
-// form n G_n = sum over j of j L_j G_{n-j}.
+// G = exp Phi with Phi = sum over m of (-1)^{m-1} (p_m^2 - p_{2m}) / (2m), in the
+// form n G_n = sum over j of j Phi_j G_{n-j}.
 func G(d int) []symfun.Func {
-	L := make([]symfun.Func, d+1)
+	phi := make([]symfun.Func, d+1)
 	for m := 1; 2*m <= d; m++ {
 		s := big.NewRat(1, int64(2*m))
 		if m%2 == 0 {
 			s.Neg(s)
 		}
-		L[2*m] = symfun.P(m).Mul(symfun.P(m)).Sub(symfun.P(2 * m)).Scale(s)
+		phi[2*m] = symfun.P(m).Mul(symfun.P(m)).Sub(symfun.P(2 * m)).Scale(s)
 	}
 	g := make([]symfun.Func, d+1)
 	g[0] = symfun.Const(big.NewRat(1, 1))
 	for n := 1; n <= d; n++ {
 		var s symfun.Func
 		for j := 1; j <= n; j++ {
-			s = s.Add(L[j].Mul(g[n-j]).Scale(big.NewRat(int64(j), 1)))
+			s = s.Add(phi[j].Mul(g[n-j]).Scale(big.NewRat(int64(j), 1)))
 		}
 		g[n] = s.Scale(big.NewRat(1, int64(n)))
 	}

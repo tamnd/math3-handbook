@@ -19,7 +19,7 @@ Let $r = \ell(\lambda)$. Since $h_\lambda$ is symmetric, its coefficient of $m_\
 
 For $p_\lambda$, write $p_{\lambda_i} = \sum_{j \ge 1} x_j^{\lambda_i}$. A term of the product $p_{\lambda_1} \cdots p_{\lambda_r}$ comes from a choice of an index $f(i) \ge 1$ for each $i$, and it is $\prod_i x_{f(i)}^{\lambda_i}$. The exponent of $x_j$ in this term is the sum of the $\lambda_i$ with $f(i) = j$. So the term is $x^\mu$ if and only if this sum is $\mu_j$ for all $j$. Then no $i$ has $f(i) > \ell(\mu)$, since $\lambda_i > 0$. So the coefficient of $x^\mu$ in $p_\lambda$ is $R_{\lambda\mu}$.
 
-Now let $f$ fit, and fix $k \ge 1$. The parts $\lambda_1, \dots, \lambda_k$ go to a set $T$ of at most $k$ places of $\mu$. Each of these parts is a summand of $\mu_{f(i)}$, and different parts are different summands. So $\lambda_1 + \dots + \lambda_k \le \sum_{j \in T} \mu_j$. A sum of at most $k$ parts of $\mu$ is at most $\mu_1 + \dots + \mu_k$. So $\lambda \le \mu$ if a map fits.
+Now let $f$ fit, and fix $k$ with $1 \le k \le r$. The parts $\lambda_1, \dots, \lambda_k$ go to a set $T$ of at most $k$ places of $\mu$. Each of these parts is a summand of $\mu_{f(i)}$, and different parts are different summands. So $\lambda_1 + \dots + \lambda_k \le \sum_{j \in T} \mu_j$. A sum of at most $k$ parts of $\mu$ is at most $\mu_1 + \dots + \mu_k$. For $k > r$, the case of $r$ parts gives $\lambda_1 + \dots + \lambda_k = n \le \mu_1 + \dots + \mu_r \le \mu_1 + \dots + \mu_k$. So $\lambda \le \mu$ if a map fits.
 
 Last, let $\mu = \lambda$ and let $f$ fit. Each place $j$ of $\lambda$ has $\lambda_j > 0$, so some $i$ has $f(i) = j$. So $f$ is a surjection of a set of $r$ elements onto a set of $r$ elements, and it is a bijection. Then $\lambda_i = \lambda_{f(i)}$ for all $i$. So $f$ permutes the places with equal parts among themselves, and each such permutation fits. There are $\prod_i m_i(\lambda)!$ of them.
 :::
@@ -30,7 +30,7 @@ The two matrices behave in different ways. The table with one row is the only ta
 The matrix $R$ for $n = 5$, with the row $\lambda$ and the column $\mu$. The entry is the coefficient of $m_\mu$ in $p_\lambda$. The entries above the diagonal are $0$, and the diagonal holds $\prod_i m_i(\lambda)!$. Two entries below the diagonal are $0$ as well.
 :::
 
-The figure has two zeros below the diagonal. For $\lambda = (3, 2)$ and $\mu = (4, 1)$, we have $\lambda \le \mu$. But no set of parts of $\lambda$ has the sum $1$, so no map fits. The test $\lambda \le \mu$ is necessary for $R_{\lambda\mu} \ne 0$, but it is not sufficient.
+The figure has two zeros below the diagonal. For $\lambda = (3, 2)$ and $\mu = (4, 1)$, we have $\lambda \le \mu$. But no set of parts of $\lambda$ has the sum $1$, so no map fits. For $\lambda = (2, 2, 1)$ and $\mu = (3, 1, 1)$, the two parts $1$ of $\mu$ need two parts $1$ of $\lambda$, and $\lambda$ has only one. The test $\lambda \le \mu$ is necessary for $R_{\lambda\mu} \ne 0$, but it is not sufficient.
 
 ::: example ex:hinn-matrices-three (The three matrices for $n = 3$) {lean="none: a worked example"}
 Order the partitions of $3$ as $(3), (2, 1), (1, 1, 1)$. The rows are $\lambda$, and the columns are $\mu$. The matrix $M$ of @prop:symf-zero-one counts the tables with entries $0$ and $1$. The matrices are

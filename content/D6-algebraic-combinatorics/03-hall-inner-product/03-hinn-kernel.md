@@ -8,7 +8,7 @@ $$ \Bigl( \sum a_{\alpha\beta} x^\alpha y^\beta \Bigr) \Bigl( \sum b_{\alpha\bet
 
 The inner sum is finite, since $\gamma$ and $\delta$ have only finitely many splittings. So $\mathbb{Z}[\![x, y]\!]$ is a commutative ring, and $\mathbb{Q}[\![x, y]\!]$ is the same ring with rational coefficients. For $f \in \Lambda$ we write $f(x)$ for $f$ in the variables $x_i$, and $f(y)$ for $f$ in the variables $y_j$. Both lie in $\mathbb{Z}[\![x, y]\!]$.
 
-For $N \ge 1$ let $\pi_N$ put $x_i = 0$ and $y_j = 0$ for all $i, j > N$. It keeps the terms in the first $N$ variables of each kind and removes the others. As for the truncation of @prop:symf-truncation, $\pi_N$ is a ring homomorphism onto the series in $x_1, \dots, x_N, y_1, \dots, y_N$. Each monomial contains only finitely many variables. So two series $F$ and $G$ are equal if $\pi_N(F) = \pi_N(G)$ for all $N$.
+For $N \ge 1$ let $\pi_N$ put $x_i = 0$ and $y_j = 0$ for all $i, j > N$. It keeps the terms in the first $N$ variables of each kind and removes the others. As for the map $\pi_n$ of @prop:symf-truncation, $\pi_N$ is a ring homomorphism onto the series in $x_1, \dots, x_N, y_1, \dots, y_N$. Each monomial contains only finitely many variables. So two series $F$ and $G$ are equal if $\pi_N(F) = \pi_N(G)$ for all $N$.
 
 ## The two products
 
