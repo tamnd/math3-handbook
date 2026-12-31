@@ -1,0 +1,6 @@
+# The labels of figs/A17/a17-majz-level.py in Vietnamese.
+'$(1, 0, 0)$': '$(1, 0, 0)$'
+'$(0, 1, 0)$': '$(0, 1, 0)$'
+'$(0, 0, 1)$': '$(0, 0, 1)$'
+alt:
+  a17-majz-level: "Một tam giác đều có các đỉnh ghi (1, 0, 0), (0, 1, 0) và (0, 0, 1). Bốn đường mức khép kín của entropy bao quanh tâm (1/3, 1/3, 1/3), được đánh dấu bằng một chấm. Các đường cong tròn ở gần tâm và càng ra xa càng giống tam giác. Một hình lục giác tô bóng có các đỉnh tại sáu hoán vị của (1/2, 1/3, 1/6) nằm bên trong đường cong thứ ba tính từ ngoài vào. Đường cong này có màu và đi qua sáu đỉnh của hình lục giác."

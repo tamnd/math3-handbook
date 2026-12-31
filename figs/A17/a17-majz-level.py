@@ -71,7 +71,7 @@ LEVELS = [0.8, 0.95, H0, 1.08]
 ALT = ("An equilateral triangle with the corners labeled (1, 0, 0), (0, 1, 0) and (0, 0, 1). Four closed level "
        "curves of the entropy circle the center (1/3, 1/3, 1/3), which is marked by a dot. The curves are round near the "
        "center and become more like the triangle further out. A shaded hexagon with corners at the six permutations "
-       "of (1/2, 1/3, 1/6) sits inside the third curve, which is in color and passes through its six corners.")
+       "of (1/2, 1/3, 1/6) sits inside the third curve from the outside. This curve is in color and passes through the six corners.")
 
 
 @figure("a17-majz-level", size=(FULL, 2.6), alt=ALT)

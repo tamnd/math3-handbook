@@ -23,7 +23,7 @@ We have shown the direction "only if". For the other direction we use induction 
 
 Case 1: no set $S$ is tight. Then $|N(S)| \ge |S| + 1$ for each nonempty $S \ne \{1, \dots, n\}$. Choose any $r_n \in A_n$, and put $A_i' = A_i \setminus \{r_n\}$ for $i < n$. For nonempty $S \subseteq \{1, \dots, n - 1\}$, the union of the sets $A_i'$ with $i \in S$ is $N(S)$ with at most one element removed, so it has at least $|S|$ elements. By induction the sets $A_1', \dots, A_{n - 1}'$ have distinct representatives, and none of them is $r_n$.
 
-Case 2: some $S_0$ is tight. By induction the sets $A_i$ with $i \in S_0$ have distinct representatives. These are $|S_0|$ distinct elements of $N(S_0)$, so they use all of $N(S_0)$. Let $T$ be the complement of $S_0$, and put $A_i'' = A_i \setminus N(S_0)$ for $i \in T$. For $S \subseteq T$ the union of the sets $A_i''$ is $N(S \cup S_0) \setminus N(S_0)$, which has at least
+Case 2: some $S_0$ is tight. By induction the sets $A_i$ with $i \in S_0$ have distinct representatives. These are $|S_0|$ distinct elements of $N(S_0)$, so they use all of $N(S_0)$. Let $T$ be the complement of $S_0$, and put $A_i'' = A_i \setminus N(S_0)$ for $i \in T$. For $S \subseteq T$ the union of the sets $A_i''$ with $i \in S$ is $N(S \cup S_0) \setminus N(S_0)$, which has at least
 $$ |N(S \cup S_0)| - |N(S_0)| \ge |S| + |S_0| - |S_0| = |S| $$
 elements. By induction the sets $A_i''$ with $i \in T$ have distinct representatives. They lie outside $N(S_0)$, so together with the first choice they are distinct representatives of all $n$ sets.
 :::
@@ -70,7 +70,7 @@ Let $C$ be a real $n \times n$ matrix. Among the doubly stochastic $n \times n$ 
 :::
 
 ::: proof
-Put $f(D) = \sum_{i, j} c_{ij}d_{ij}$. Of the finitely many permutation matrices, let $P_0$ give the smallest value of $f$. Write $D = \sum_k \theta_kP_k$ by @thm:majz-birkhoff. Then $f(D) = \sum_k \theta_kf(P_k) \ge \sum_k \theta_kf(P_0) = f(P_0)$, since $f$ is linear. The largest value is the smallest value of $-f$.
+Put $f(D) = \sum_{i, j} c_{ij}d_{ij}$. Of the finitely many permutation matrices, let $P_0$ give the smallest value of $f$. Write $D = \sum_k \theta_kP_k$ by @thm:majz-birkhoff. Then $f(D) = \sum_k \theta_kf(P_k) \ge \sum_k \theta_kf(P_0) = f(P_0)$, since $f$ is linear. For the largest value, apply this to $-f$.
 :::
 
 ::: check chk:majz-birkhoff
