@@ -1,0 +1,9 @@
+# The labels of figs/A17/a17-wmin-weyl.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$i$': '$i$'
+'$j$': '$j$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$4$': '$4$'
+alt:
+  a17-wmin-weyl: "Một lưới 4 nhân 4 điểm, với i theo chiều ngang và j theo chiều dọc. Mười điểm nằm ở phía dưới đường chéo i + j = 5 hoặc nằm trên đường chéo đó là các chấm đặc mang số i + j - 1. Mười điểm nằm trên đường chéo đó hoặc ở phía trên nó là các vòng tròn mang số i + j - 4. Bốn điểm trên đường chéo mang cả một chấm và một vòng tròn, với các số 4 và 1."

@@ -1,0 +1,5 @@
+title: "Free algebras and Birkhoff's HSP theorem"
+budget: 24
+concepts: [variety-of-algebras, term-algebra, term-operation, identity-of-algebras, equational-theory, relatively-free-algebra, birkhoff-hsp-theorem, fully-invariant-congruence, birkhoff-completeness-theorem, locally-finite-variety]
+figures: [a14-hsp-opening, a14-hsp-operators, a14-hsp-term-tree, a14-hsp-polarity, a14-hsp-free, a14-hsp-proof, a14-hsp-derivation]
+sources: [burrissankappanavar1981, birkhoff1935a, tarski1946, lyndon1954b, oatespowell1964, mckenzie1996, drensky2026, mathlib2026]
