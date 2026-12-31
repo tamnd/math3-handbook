@@ -9,7 +9,7 @@ From now on $f(e)$ is the counit of $A = \mathcal{O}(G)$, and $\varepsilon$ is t
 ## Points over the dual numbers
 
 ::: definition def:agsc-lie-algebra (Lie algebra of a group scheme) {lean="none: Mathlib has no Lie algebra of a group scheme defined by points over the dual numbers"}
-Let $G$ be an affine group scheme. The **Lie algebra** of $G$ is the kernel
+Let $G$ be an affine group scheme. The **Lie algebra of the group scheme** $G$ is the kernel
 $$ \operatorname{Lie}(G) = \ker\big(G(\pi) \colon G(k[\varepsilon]) \to G(k)\big) . $$
 :::
 

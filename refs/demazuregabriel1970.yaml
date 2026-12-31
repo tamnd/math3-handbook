@@ -1,0 +1,9 @@
+key: demazuregabriel1970
+type: book
+authors: [Michel Demazure, Pierre Gabriel]
+title: "Groupes algébriques. Tome I : Géométrie algébrique, généralités, groupes commutatifs"
+publisher: Masson et Cie, Paris; North-Holland, Amsterdam
+year: 1970
+isbn: 978-0-7204-2034-0
+open: false
+note: In French, xxvi and 700 pages, with an appendix on local class fields by Michiel Hazewinkel (review Zbl 0203.23401). It builds schemes as functors on rings, then treats group schemes over a field, their smoothness, Lie p-algebras and the Frobenius morphism, quotients by sheaf methods, and the structure of commutative affine groups.

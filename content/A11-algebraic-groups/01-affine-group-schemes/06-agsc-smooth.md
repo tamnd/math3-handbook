@@ -7,7 +7,7 @@ The group $\mu_p$ in characteristic $p$ has a Lie algebra of dimension $1$, whil
 ## Smoothness
 
 ::: definition def:agsc-smooth (Smooth group scheme) {lean="none: Mathlib has smooth algebras, but no statement that ties them to the Lie algebra of a group scheme"}
-An algebraic group scheme $G$ over $k$ is **smooth** if the algebra $\mathcal{O}(G) \otimes \overline{k}$ is reduced.
+An algebraic group scheme $G$ over $k$ is a **smooth group scheme**, or smooth, if the algebra $\mathcal{O}(G) \otimes \overline{k}$ is reduced.
 :::
 
 The groups $\mathbb{G}_a$, $\mathbb{G}_m$ and $\mathrm{GL}_n$ are smooth. Their algebras over $\overline{k}$ are a polynomial ring and localizations of polynomial rings, which are domains. The groups $\mu_p$ and $\alpha_p$ in characteristic $p$ are not smooth: the element $x - 1$, respectively $x$, is nilpotent and not $0$. For the next proposition recall that $\dim A$ is the Krull dimension of $A$, and that $\dim \operatorname{Lie}(G) = \dim I/I^2$ by part 1 of @thm:agsc-lie-algebra. For $g \in G(k)$ let $\mathfrak{m}_g = \ker g$, a maximal ideal of $A$. So $\mathfrak{m}_e = I$.
