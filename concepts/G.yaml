@@ -15905,3 +15905,74 @@
   home: G25/01-projective-plane-axioms/07-plax-central
   prerequisites: [central-collineation]
   mathlib: none
+# G27 Dimension and Continua, Chapter 3: The Stone-Čech compactification.
+- id: compactification
+  term:
+    en: compactification
+    vi: compact hóa
+  forms:
+    en: [compactifications]
+    vi: [các compact hóa]
+  home: G27/03-stone-cech-compactification/02-stch-compactifications
+  prerequisites: [top-compact-space, hausdorff-space, top-embedding, dense-set]
+  mathlib: none
+- id: stone-cech-remainder
+  term:
+    en: remainder of the Stone-Čech compactification
+    vi: phần dư của compact hóa Stone-Čech
+  forms:
+    en: [remainders of the Stone-Čech compactification, remainder of the Stone-Čech compactification of]
+    vi: [các phần dư của compact hóa Stone-Čech]
+  home: G27/03-stone-cech-compactification/02-stch-compactifications
+  prerequisites: [stone-cech-compactification]
+  mathlib: none
+- id: c-star-embedded
+  term:
+    en: C*-embedded
+    vi: nhúng C*
+  forms:
+    en: [C*-embedded set, C*-embedded sets, C*-embedded subset]
+    vi: [tập nhúng C*]
+  home: G27/03-stone-cech-compactification/02-stch-compactifications
+  prerequisites: [subspace-topology, top-continuous-map]
+  mathlib: none
+- id: zero-set
+  term:
+    en: zero set
+    vi: tập không điểm
+  forms:
+    en: [zero sets]
+    vi: [các tập không điểm]
+  home: G27/03-stone-cech-compactification/02-stch-compactifications
+  prerequisites: [top-continuous-map]
+  mathlib: none
+- id: z-filter
+  term:
+    en: z-filter
+    vi: z-bộ lọc
+  forms:
+    en: [z-filters]
+    vi: [các z-bộ lọc]
+  home: G27/03-stone-cech-compactification/03-stch-z-ultrafilters
+  prerequisites: [zero-set, set-filter]
+  mathlib: none
+- id: z-ultrafilter
+  term:
+    en: z-ultrafilter
+    vi: z-siêu lọc
+  forms:
+    en: [z-ultrafilters]
+    vi: [các z-siêu lọc]
+  home: G27/03-stone-cech-compactification/03-stch-z-ultrafilters
+  prerequisites: [z-filter, set-ultrafilter]
+  mathlib: none
+- id: wallman-compactification
+  term:
+    en: Wallman compactification
+    vi: compact hóa Wallman
+  forms:
+    en: [Wallman compactifications]
+    vi: [các compact hóa Wallman]
+  home: G27/03-stone-cech-compactification/07-stch-wallman
+  prerequisites: [t1-space, top-compact-space]
+  mathlib: none
