@@ -24540,6 +24540,7 @@ symbols:
   - latex: 'Q_n^\Delta(.)'
     meaning: 'the randomly shifted rule $\frac{1}{n} \sum_{i<n} f(\{x_i + \Delta\})$'
     concept: random-shift
+    volume: C13
   # C13 Monte Carlo Methods, Chapter 4
   - latex: 'w_u'
     meaning: 'the importance weight $\pi_u/q$ of a target $\pi_u$ known up to a constant'
