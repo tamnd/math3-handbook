@@ -12,4 +12,4 @@ Chapter 4 finds the orthonormal basis of the Schur functions, and it uses the ke
 
 ## Other books
 
-[@macdonald1995, Sections I.4 to I.6] defines the form by $\langle h_\lambda, m_\mu \rangle = \delta_{\lambda\mu}$, as we do, and proves the test for dual bases with a matrix argument. Example 3 of its Section I.5 treats skewing. [@stanley1999, Chapter 7] has the form in Section 7.9 and many exercises on counting with it. Mathlib has no ring $\Lambda$ in infinitely many variables, and so no Hall inner product.
+[@macdonald1995, Chapter I] is the standard reference for the form and its rules. [@stanley1999, Chapter 7] has the form in Section 7.9. Mathlib has no ring $\Lambda$ in infinitely many variables, and so no Hall inner product.

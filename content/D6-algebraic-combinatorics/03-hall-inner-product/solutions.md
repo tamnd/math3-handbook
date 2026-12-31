@@ -108,9 +108,10 @@ By @exr:hinn-hh-tables the Gram matrix of $h_2, h_{11}$ is $((1, 1), (1, 2))$. T
 The entry `Aᵀ j i` is `A i j`. So the claim is the exchange of two finite sums. This code is written but not compiled.
 
 ```lean
-import Mathlib
+import Mathlib.LinearAlgebra.Matrix.Defs
+import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
 
-open Finset
+open Finset Matrix
 
 theorem sum_transpose_eq {m n : ℕ} (A : Matrix (Fin m) (Fin n) ℕ) :
     ∑ j, ∑ i, Aᵀ j i = ∑ i, ∑ j, A i j := by
