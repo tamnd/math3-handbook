@@ -145,7 +145,7 @@ Step 1. Let $r = \operatorname{rank} E$ and $x_i = \lambda_i(X)$. Then $\min(x_i
 Step 2. Let $E_P$ be the projection onto the span of the eigenvectors of $P$ with eigenvalues $> s$, and $E_Q$ the same for $Q$. Let $E$ be the projection onto the sum of their ranges. Then $\operatorname{rank} E \le \operatorname{rank} E_P + \operatorname{rank} E_Q$, and $\operatorname{rank} E_P$ is the number of $i$ with $\lambda_i(P) > s$. The range of $E_P$ lies in that of $E$, so $(I - E)E_P = 0$. Write $P = P_h + P_l$ with $P_h = PE_P$ and $P_l = P(I - E_P)$, both positive semidefinite, since $P$ commutes with $E_P$. Then $(I - E)P_h(I - E) = 0$, and
 $$ \operatorname{tr}((I - E)P) = \operatorname{tr}((I - E)P_l(I - E)) = \operatorname{tr}(P_l^{1/2}(I - E)P_l^{1/2}) \le \operatorname{tr} P_l = \sum_{\lambda_i(P) \le s} \lambda_i(P) . $$
 The same holds for $Q$. Step 1 for $X = P + Q$ gives
-$$ g_{P + Q}(s) \le s\,\#\{i : \lambda_i(P) > s\} + \sum_{\lambda_i(P) \le s} \lambda_i(P) + s\,\#\{i : \lambda_i(Q) > s\} + \sum_{\lambda_i(Q) \le s} \lambda_i(Q) = g_P(s) + g_Q(s) . $$
+$$ \begin{aligned} g_{P + Q}(s) &\le s\,\#\{i : \lambda_i(P) > s\} + \sum_{\lambda_i(P) \le s} \lambda_i(P) + s\,\#\{i : \lambda_i(Q) > s\} + \sum_{\lambda_i(Q) \le s} \lambda_i(Q) \\ &= g_P(s) + g_Q(s) . \end{aligned} $$
 
 Step 3. For $t > 0$,
 $$ \int_0^\infty \min(t, s)s^{p - 2}\,ds = \int_0^t s^{p - 1}\,ds + t\int_t^\infty s^{p - 2}\,ds = \frac{t^p}{p} + \frac{t^p}{1 - p} = \frac{t^p}{p(1 - p)} , $$
