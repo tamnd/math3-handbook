@@ -1,0 +1,19 @@
+# The labels of figs/F12/f12-cnin-madhava.py in Vietnamese.
+'$n$': '$n$'
+'$\log_{10}|\mathrm{error}|$': '$\log_{10}|\text{sai số}|$'
+'$1$': '$1$'
+'$10$': '$10$'
+'$20$': '$20$'
+'$30$': '$30$'
+'$40$': '$40$'
+'$50$': '$50$'
+'$-12$': '$-12$'
+'$-9$': '$-9$'
+'$-6$': '$-6$'
+'$-3$': '$-3$'
+'$0$': '$0$'
+'none': 'không'
+'first': 'thứ nhất'
+'second': 'thứ hai'
+alt:
+  f12-cnin-madhava: "Một đồ thị của log10 của sai số tuyệt đối theo n từ 1 tới 50, với trục dọc từ -13 tới 0. Ba đường cong đi xuống. Khi không hiệu chỉnh, sai số giảm chậm từ khoảng 0.86 tại n = 1 tới khoảng 0.02 tại n = 50. Với số hạng hiệu chỉnh thứ nhất, nó giảm tới khoảng 8e-10 tại n = 50. Với số hạng hiệu chỉnh thứ hai, nó giảm tới khoảng 7e-13 tại n = 50, nên 50 số hạng cho pi tới 11 chữ số thập phân."

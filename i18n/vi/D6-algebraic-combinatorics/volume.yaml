@@ -1,0 +1,24 @@
+code: D6
+title: Tổ hợp đại số
+slug: algebraic-combinatorics
+level: graduate
+budget: 451
+prerequisites: [D2, A8]
+lean_lib: D6
+chapters:
+  - 01-partitions-tableaux
+  - 02-ring-of-symmetric-functions
+  - 03-hall-inner-product
+  - 04-schur-functions
+  - 05-quasisymmetric-functions
+  - 06-rsk-correspondence
+  - 07-jeu-de-taquin
+  - 08-frobenius-characteristic
+  - 09-murnaghan-nakayama
+  - 10-polynomial-characters-gln
+  - 11-hall-littlewood-polynomials
+  - 12-littlewood-richardson-rule
+source: content/D6-algebraic-combinatorics/volume.yaml
+source_hash: "3649c8e8"
+translator: agent
+reviewed_by: ""

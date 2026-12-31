@@ -1,0 +1,12 @@
+key: benderknuth1972
+type: article
+authors: [Edward A. Bender, Donald E. Knuth]
+title: Enumeration of plane partitions
+journal: Journal of Combinatorial Theory, Series A
+volume: 13
+number: 1
+year: 1972
+pages: 40-54
+doi: 10.1016/0097-3165(72)90007-6
+open: true
+note: Counts plane partitions by the number of their rows and columns and the size of their parts. The source of the involution that exchanges the numbers of entries i and i + 1 in a semistandard tableau.

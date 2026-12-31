@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-lvco-times.py in Vietnamese.
+alt:
+  c23-lvco-times: "Thời gian t theo chiều ngang từ 0 tới 400 và ln x theo chiều dọc từ -60 tới 0. Ba đường cong, mỗi loài một đường. Lần lượt, mỗi đường cong ở gần 0 trong một khoảng thời gian, và các khoảng ở lại này ngày càng dài: các khoảng cuối kéo dài khoảng 80 và 150 đơn vị thời gian. Giữa các khoảng ở lại, mỗi đường cong giảm theo một độ dốc thẳng tới một cực tiểu rồi lại tăng, và các cực tiểu ngày càng sâu, xuống tới khoảng -58."

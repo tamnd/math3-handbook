@@ -1,0 +1,3 @@
+# The labels of figs/F11/f11-hlea-horn.py in Vietnamese.
+alt:
+  f11-hlea-horn: "Ba tam giác với các đỉnh 0 ở bên trái, 1 ở trên cùng và 2 ở bên phải. Với k = 1, các mũi tên từ 0 tới 1 và từ 1 tới 2 là nét liền, và mũi tên từ 0 tới 2 là nét đứt với nhãn f12 sau f01. Với k = 0, mũi tên từ 1 tới 2 là nét đứt với nhãn f02 sau nghịch đảo của f01. Với k = 2, mũi tên từ 0 tới 1 là nét đứt với nhãn nghịch đảo của f12 sau f02."

@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-hsp-term-tree.py in Vietnamese.
+alt:
+  a14-hsp-term-tree: "Một cây có gốc ở trên cùng, là một nút tích có giá trị 3. Con trái của gốc là lá x có giá trị 1. Con phải của gốc là một nút tích có giá trị 2, và hai con của nút này là một nút nghịch đảo có giá trị 3 và lá z có giá trị 4. Nút nghịch đảo có một con, là lá y có giá trị 2."

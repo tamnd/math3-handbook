@@ -1,0 +1,9 @@
+title: Các nguyên lý biến phân và bất đẳng thức Weyl
+budget: 28
+concepts: [ky-fan-maximum-principle, matrix-compression, inverse-interlacing, wielandt-minimax]
+figures: [a17-wmin-opening, a17-wmin-weyl, a17-wmin-interlacing, a17-wmin-secular, a17-wmin-chain, a17-wmin-cube]
+sources: [hornjohnson2013, bhatia1997, fischer1905, weyl1912, courant1920, fan1949, wielandt1955, fanpall1957, ostrowski1959, chungetal1988, nisanszegedy1994, huang2019]
+source: content/A17-matrix-analysis/02-weyl-inequalities/chapter.yaml
+source_hash: "ce58dd07"
+translator: agent
+reviewed_by: ""

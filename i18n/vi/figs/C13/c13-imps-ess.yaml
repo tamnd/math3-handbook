@@ -1,0 +1,3 @@
+# The alt text of figs/C13/c13-imps-ess.py in Vietnamese.
+alt:
+  c13-imps-ess: "Một đồ thị của tỉ số giữa cỡ mẫu hiệu dụng và n, từ 0 đến 1, theo n từ 10 đến 10 mũ 6 trên thang lôgarit. Đường cong cho N(0, 2) ổn định tại đường nét đứt 0.866, và đường cong cho N(1.5, 1) ổn định tại đường nét đứt 0.105. Đường cong cho N(0, 0.4) giảm theo từng bậc."
