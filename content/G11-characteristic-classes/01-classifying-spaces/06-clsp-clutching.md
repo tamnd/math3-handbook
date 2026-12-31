@@ -29,8 +29,9 @@ The space $Y \times I$ is compact and metric, so $c$ is uniformly continuous. Ch
 :::
 
 ::: lemma lem:clsp-groups (Connectedness and loops of unitary matrices) {lean="none: Mathlib has Matrix.unitaryGroup and ContinuousMap.Homotopic, but not this lemma"}
+
 1. The group $K_k$ is path connected.
-2. There is a continuous map $\varrho \colon \mathrm{GL}_k \to \mathrm{GL}_k$ with image in $\mathrm{U}(k)$ or $\mathrm{O}(k)$, equal to the identity there, with $\det \varrho(A)$ of the sign of $\det A$ in the real case, and homotopic to the identity through invertible maps. So $\mathrm{GL}_k(\mathbb{C})$ and the group $\mathrm{GL}_k^+(\mathbb{R})$ of the real matrices with $\det > 0$ are path connected.
+2. There is a continuous map $\varrho \colon \mathrm{GL}_k \to \mathrm{GL}_k$ with image in $\mathrm{U}(k)$ or $\mathrm{O}(k)$, equal to the identity there, and homotopic to the identity through invertible maps. In the real case $\det \varrho(A)$ has the sign of $\det A$. So $\mathrm{GL}_k(\mathbb{C})$ and the group $\mathrm{GL}_k^+(\mathbb{R})$ of the real matrices with $\det > 0$ are path connected.
 3. The map $\gamma \mapsto \deg(\det \circ \gamma)$ is a bijection from the free homotopy classes $[S^1, \mathrm{U}(k)]$ onto $\mathbb{Z}$.
 :::
 
@@ -69,11 +70,12 @@ Let $n \geq 1$ and $k \geq 1$, and let $[\cdot, \cdot]$ be free homotopy classes
 
 For the real bundles of rank $k$ over $S^1$ we drop the orientations. The halves $D_\pm$ are arcs, and $S^0 = \{ \pm \mathbf{e}_1 \}$. As in the proof, each bundle is $E_f$ for a map $f \colon S^0 \to \mathrm{O}(k)$. Let $\epsilon(f)$ be the product of the signs of $\det f(\mathbf{e}_1)$ and $\det f(-\mathbf{e}_1)$. An isomorphism changes $f$ to $a_+ f a_-^{-1}$, and $\det a_\pm$ has one sign on the connected arc $D_\pm$. So $\epsilon(f)$ depends only on the bundle. If $\epsilon(f) = 1$, a change of sign of the first vector of $h_-$, if needed, puts $f$ into $SO(k)$, so the bundle is trivial. If $\epsilon(f) = -1$, the same change, if needed, gives $\det f(\mathbf{e}_1) < 0 < \det f(-\mathbf{e}_1)$. The sets $\mathrm{GL}_k^+(\mathbb{R})$ and $\rho \, \mathrm{GL}_k^+(\mathbb{R})$, with $\rho = \operatorname{diag}(-1, 1, \dots, 1)$, are path connected by @lem:clsp-groups. So two such maps are homotopic through such maps. As in the step *Well defined*, the homotopy gives a bundle over $S^1 \times I$, and part 2 of @thm:clsp-homotopy makes the two bundles isomorphic. For the Möbius band of Section 1.1 take the frame $u(t)$ on both arcs. Then $f(-\mathbf{e}_1) = 1$, and $f(\mathbf{e}_1) = -1$ since $u(2\pi) = -u(0)$. So there are exactly two real bundles of rank $k$ over $S^1$, the trivial bundle and the sum of the Möbius band and $\varepsilon^{k-1}$. For $k = 1$ these are the cylinder and the Möbius band, as in the smooth case of @thm:vbd-line-bundles-circle.
 
-::: figure fig:clsp-clutching {fig=g11-clsp-clutching width=1.0}
-Clutching. The upper disc $D_+$ and the lower disc $D_-$ each carry a trivial bundle, drawn as a product. Over a point $x$ of the equator the fibre of the lower piece is glued to the fibre of the upper piece by the matrix $f(x)$.
+::: figure fig:clsp-clutching {fig=g11-clsp-clutching width=0.97}
+Clutching. The upper disc $D_+$ and the lower disc $D_-$ each carry a trivial bundle, drawn as a product. Over a point $x$ of the equator the fibre of the lower piece is glued to the fibre of the upper piece by the matrix $f(x)$. Here $k = 1$ and $f(x) = -1$, so the arrows cross.
 :::
 
 ::: proposition prop:clsp-over-s2 (Bundles over the sphere $S^2$) {lean="none: Mathlib has no fundamental group of the unitary and rotation groups"}
+
 1. The map $E_f \mapsto \deg \det f$ is a bijection from the complex bundles of rank $k \geq 1$ over $S^2$ onto $\mathbb{Z}$.
 2. Each real bundle over $S^2$ is orientable. There is one oriented bundle of rank $1$. The oriented bundles of rank $2$ correspond to $\mathbb{Z}$, by the degree of $f \colon S^1 \to SO(2) = S^1$. For each rank $k \geq 3$ there are two, by $\pi_1(SO(k)) = \mathbb{Z}/2$.
 3. Without orientations, the bundles of rank $2$ with the numbers $m$ and $-m$ are isomorphic, and no others. For $k \geq 3$ there are still two.
@@ -97,6 +99,7 @@ Let $TS^n = \{ (x, v) \in S^n \times \mathbb{R}^{n+1} : \langle x, v \rangle = 0
 :::
 
 ::: check chk:clsp-clutching
+
 1. Which complex line bundle over $S^2$ has the clutching map $z \mapsto \bar{z}^3$?
 2. Why is $\rho f \rho$ in $SO(k)$ when $f$ is? Compute it for $k = 2$ and the rotation by the angle $a$.
 3. In the proof of @thm:clsp-clutching, where do we use that $K_k$ is path connected, and where that $D_\pm$ is contractible?

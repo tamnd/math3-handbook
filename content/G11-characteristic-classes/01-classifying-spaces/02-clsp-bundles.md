@@ -21,7 +21,7 @@ The definitions of G4 go over with the word "smooth" replaced by "continuous". F
 
 These four proofs of G4 hold word for word, if we leave out the steps that make a total space a manifold.
 
-1. The cocycle theorem @thm:vbd-cocycle: continuous maps $g_{\alpha\beta}$ with the cocycle condition @eq:vbd-cocycle on an open cover of $B$ are the transition functions of a bundle.
+1. The cocycle theorem of G4 (@thm:vbd-cocycle): continuous maps $g_{\alpha\beta}$ with the cocycle condition @eq:vbd-cocycle on an open cover of $B$ are the transition functions of a bundle.
 2. The pullback $f^*E$ is a bundle with the transition functions $g_{\alpha\beta} \circ f$ (@def:vbd-pullback).
 3. A homomorphism over $B$ that is a linear isomorphism on each fibre is an isomorphism (@lem:vbd-fibrewise-iso). In a local trivialization the inverse is $(b, w) \mapsto (b, A(b)^{-1} w)$, and the inverse matrix depends continuously on $A(b)$.
 4. A frame over $U$ gives exactly one local trivialization over $U$ that maps it to the standard basis (@thm:vbd-frame-trivial).
@@ -68,6 +68,7 @@ A natural isomorphism of two constructions gives an isomorphism of the bundles, 
 A *metric* on $E$ is a continuous function $\langle \cdot, \cdot \rangle$ on the set of the pairs $(v, w) \in E \times E$ with $p(v) = p(w)$, which is an inner product on each fibre. In the complex case it is linear in the first variable and conjugate linear in the second one. On $\mathbb{F}^k$ the standard product is $\langle x, y \rangle = \sum_i x_i \bar y_i$, and we use this side in the whole chapter.
 
 ::: proposition prop:clsp-metric (Metrics and orthogonal complements) {lean="none: Mathlib has PartitionOfUnity and the class of a Riemannian bundle, not this statement for VectorBundle"}
+
 1. Each bundle over a paracompact Hausdorff space has a metric.
 2. Let $E$ have a metric. Each point has a local trivialization $\Phi$ that is an isometry from each fibre onto $\mathbb{F}^k$. The transition functions between such maps take values in $\mathrm{O}(k)$ for $\mathbb{F} = \mathbb{R}$ and in $\mathrm{U}(k)$ for $\mathbb{F} = \mathbb{C}$.
 3. Let $E$ have a metric, and let $F \subseteq E$ be a subbundle. Then the set $F^\perp$ of the vectors orthogonal to the fibres of $F$ is a subbundle, and $(v, w) \mapsto v + w$ is an isomorphism $F \oplus F^\perp \to E$.
@@ -150,6 +151,7 @@ Let $x \neq y$. Then $X \setminus \{ x \}$ and $X \setminus \{ y \}$ form an ope
 :::
 
 ::: check chk:clsp-bundles
+
 1. Let $E$ have the transition functions $g_{\alpha\beta}$. Write the transition functions of $E^*$, of $\Lambda^k E$ for the rank $k$ of $E$, and of $\operatorname{Hom}(E, E)$.
 2. Why do we not choose an inner product on each fibre of $E$ separately? What can fail?
 3. In the proof of @prop:clsp-cw-paracompact, suppose that the old functions were extended by $\lambda_j(\Phi_\gamma(r y)) = \lambda_j(\Phi_\gamma(y))$, without the cutoff $\rho$. Which two properties would fail?

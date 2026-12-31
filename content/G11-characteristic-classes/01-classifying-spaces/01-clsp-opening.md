@@ -16,11 +16,7 @@ Each fibre of $E$ is a point of the projective line $\mathbb{R}P^1$, the space o
 
 $$ g \colon S^1 \to \mathbb{R}P^1 , \qquad z \mapsto L(z) . $$ {#eq:clsp-mobius-loop}
 
-As $t$ goes from $0$ to $2\pi$, the line turns by the angle $\pi$. A line that turns by $\pi$ is back at its start, so the loop goes once round $\mathbb{R}P^1$, which is a circle. @fig:clsp-mobius shows the band and the turning line.
-
-::: figure fig:clsp-mobius {fig=g11-clsp-mobius width=1.0}
-(a) The Möbius band as the set of the pairs $(z, v)$ with $v$ in the line $L(z)$. (b) The lines $L(z)$ for eight points $z$ of the circle, all drawn through $0$. When $z$ goes once round, the line turns by half a turn.
-:::
+As $t$ goes from $0$ to $2\pi$, the line turns by the angle $\pi$. A line that turns by $\pi$ is back at its start, so the loop goes once round $\mathbb{R}P^1$, which is a circle. @fig:clsp-mobius in the opening of the chapter shows the band and the turning line.
 
 The tautological bundle $\gamma$ over $\mathbb{R}P^1$ has the line $L$ itself as its fibre at the point $L$ (@def:vbd-tautological). The set @eq:clsp-mobius is the set of the pairs $(z, v)$ with $v$ in the fibre of $\gamma$ at $g(z)$. That is the pullback $g^* \gamma$ of @def:vbd-pullback. The map $g$ knows the bundle.
 
@@ -42,6 +38,7 @@ The example raises the questions of the chapter.
 Over a sphere the answer to the last question is a count of maps from the equator to a group of matrices. Section 1.6 gives this count.
 
 ::: check chk:clsp-opening
+
 1. Let $L'(z)$ be the line spanned by $z = (\cos t, \sin t)$ itself. Which bundle over $S^1$ is the set of the pairs $(z, v)$ with $v \in L'(z)$? How many times does its loop turn round $\mathbb{R}P^1$?
 2. Why does the vector $u(t)$ itself not give a map from $S^1$ to $\mathbb{R}^2$?
 3. Give a nowhere zero section of the cylinder and explain why the band @eq:clsp-mobius has none.

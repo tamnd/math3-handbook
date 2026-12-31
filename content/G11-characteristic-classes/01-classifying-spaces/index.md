@@ -2,7 +2,11 @@
 title: Vector bundles and classifying spaces
 ---
 
-A vector bundle over a space $X$ puts a vector space over each point, and the spaces change continuously. If all the fibres lie in one big space $\mathbb{R}^N$, each fibre is a point of the space of $k$-planes in $\mathbb{R}^N$. So the bundle gives a map from $X$ to a Grassmannian. This chapter turns the idea around. A map to a Grassmannian gives a bundle, homotopic maps give isomorphic bundles, and each bundle comes from a map that is unique up to homotopy.
+A vector bundle over a space $X$ puts a vector space over each point, and the spaces change continuously. If all the fibres lie in one big space $\mathbb{R}^N$, each fibre is a point of the space of $k$-planes in $\mathbb{R}^N$. So the bundle gives a map from $X$ to a Grassmannian. This chapter turns the idea around. A map to a Grassmannian gives a bundle, homotopic maps give isomorphic bundles, and each bundle comes from a map that is unique up to homotopy. @fig:clsp-mobius shows the first example, the Möbius band. Its fibres are lines in the plane, so the band gives a loop in the space of the lines.
+
+::: figure fig:clsp-mobius {fig=g11-clsp-mobius width=0.97}
+(a) The Möbius band. Over each point $z$ of the circle it has a line $L(z)$, drawn as a short segment. (b) The lines $L(z)$ for eight points $z$ of the circle, all drawn through $0$. When $z$ goes once round, the line turns by half a turn. @sec:clsp-opening gives the formulas.
+:::
 
 The result changes a question on bundles into a question on maps. Over a sphere the maps can be counted, since a bundle over $S^n$ is two trivial bundles over two discs, glued along the equator by a map $S^{n-1} \to \mathrm{U}(k)$ or $S^{n-1} \to SO(k)$. Over $S^2$ the complex bundles are counted by the integers. The oriented real bundles of rank at least $3$ have only two classes.
 

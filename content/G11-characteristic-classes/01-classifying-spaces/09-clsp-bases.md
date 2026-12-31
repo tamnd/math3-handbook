@@ -9,6 +9,7 @@ Chapters 2 to 5 prove their theorems for bases, the spaces of @def:clsp-base. Th
 For an integer $j$ let $s = 2^{-j}$. A *dyadic interval* of side $s$ is an interval $[m s, (m + 1) s]$ with $m \in \mathbb{Z}$. A *dyadic cube* of side $s$ is a product $Q = I_1 \times \dots \times I_N$ of dyadic intervals of side $s$. Its diameter is $s \sqrt{N}$. An *open face* of $Q = \prod_i [a_i, a_i + s]$ is a product $F = F_1 \times \dots \times F_N$ in which each factor $F_i$ is $\{ a_i \}$, $\{ a_i + s \}$ or the open interval $(a_i, a_i + s)$. Its dimension is the number of open intervals among the factors, and its closure $\overline{F}$ is a closed face of $Q$. Each point of $Q$ lies in exactly one open face of $Q$, and the open face of dimension $N$ is the interior of $Q$. We say that $F$ has *level* $s$. Each factor of a face of level $s$ is a point of $s \mathbb{Z}$ or an open interval $(m s, (m + 1) s)$.
 
 ::: lemma lem:clsp-dyadic (Dyadic cubes and faces are nested) {lean="none: Mathlib has Int.floor, but not this statement"}
+
 1. Let $Q$ and $Q'$ be dyadic cubes of sides $s \leq t$ whose interiors meet. Then $Q \subseteq Q'$.
 2. Let $F$ and $G$ be open faces of levels $s$ and $t$ that meet. Then $F \subseteq G$ or $G \subseteq F$. If $F \subsetneq G$, then $s < t$.
 :::
@@ -24,6 +25,7 @@ Two factors that meet are nested. Two points that meet are equal, a point that m
 Now fix an open set $U \subseteq \mathbb{R}^N$, and let $d(Y, Z)$ be the distance between two sets, with $d(Y, \varnothing) = \infty$. A dyadic cube $Q$ of side $s$ is *small* if $s \leq 1$ and $s \sqrt{N} \leq d(Q, \mathbb{R}^N \setminus U)$. A small cube lies in $U$, since its distance to the complement is positive. A dyadic cube in a small cube is small. Let $\mathcal{Q}$ be the set of the small cubes that lie in no larger small cube.
 
 ::: lemma lem:clsp-cube-cover (A cover by cubes) {lean="none: Mathlib has Metric.infDist, but not this statement"}
+
 1. Each small cube lies in a cube of $\mathcal{Q}$.
 2. The cubes of $\mathcal{Q}$ cover $U$, and two different cubes of $\mathcal{Q}$ have disjoint interiors.
 3. Each point of $U$ has a neighbourhood that meets only finitely many cubes of $\mathcal{Q}$.
@@ -48,6 +50,7 @@ Now let $N = 2$ and let $U$ be the upper half plane $y > 0$. Picture the plane w
 ## The cell structure
 
 ::: proposition prop:clsp-bases (Manifolds are bases) {lean="none: Mathlib has smooth manifolds and TopCat, but no CW complexes as spaces with cells"}
+
 1. Each open set $U \subseteq \mathbb{R}^N$ is a CW complex. Its cells are the cells above, and the closed cells are cubes of dimension at most $N$.
 2. Each smooth manifold without boundary is a base.
 :::
@@ -111,6 +114,7 @@ since only points $x$ with $y \in V_x$ count. So $\psi$ is invertible on each fi
 Part 2 is true for each manifold without boundary, also for a noncompact one, but we do not prove it here. Its proof needs a map into a finite Grassmannian, which takes more work. By parts 2 and 3, for a compact manifold the smooth bundles up to smooth isomorphism are the continuous bundles up to isomorphism. So @thm:clsp-classification also classifies the smooth bundles of G4 over a compact manifold.
 
 ::: check chk:clsp-bases
+
 1. In @ex:clsp-unit-interval with $U = (0, 1)$, which cube of $\mathcal{Q}$ contains the point $3/8$? Which cells lie in this cube?
 2. For $U = \mathbb{R}^N$, why does the definition of a small cube need the condition $s \leq 1$?
 3. In the half plane of @ex:clsp-unit-interval, list the cells in the closure of the open square $(0, 1/2) \times (1, 3/2)$.

@@ -12,7 +12,7 @@ Let $I^n$ be the cube $[0, 1]^n$ and $\partial I^n$ its boundary, with $I^0$ a p
 Let $X$ be a space with a point $x_0$, and let $n \geq 0$. The set $\pi_n(X, x_0)$ is the set of the homotopy classes of the maps $f \colon I^n \to X$ with $f(\partial I^n) = x_0$, where the homotopies are through such maps. For $n = 0$ it is the set of the path components of $X$, with the component of $x_0$ as its base point. For $n \geq 1$ the sum $f + g$ is $f(2 s_1, s_2, \dots, s_n)$ for $s_1 \leq \tfrac12$ and $g(2 s_1 - 1, s_2, \dots, s_n)$ for $s_1 \geq \tfrac12$.
 :::
 
-A map $h \colon X \to Y$ with $h(x_0) = y_0$ gives $h_*[f] = [h f]$. If two such maps are homotopic through maps that send $x_0$ to $y_0$, they give the same $h_*$. A sequence of maps of pointed sets is *exact* at a place if the image of the incoming map is the set of the elements that the outgoing map sends to the base point.
+A map $h \colon X \to Y$ with $h(x_0) = y_0$ gives $h_*[f] = [h f]$. If two such maps are homotopic through maps that send $x_0$ to $y_0$, they give the same $h_*$. A sequence of maps of pointed sets is *exact* at a place if two sets agree there. These are the image of the incoming map and the set of the elements that the outgoing map sends to the base point.
 
 ::: proposition prop:clsp-group-laws (The homotopy groups are groups) {lean="none: Mathlib has the group structure on HomotopyGroup and its commutativity for n at least 2; the chapter uses no Lean form"}
 For $n \geq 1$ the sum makes $\pi_n(X, x_0)$ a group, with the constant map as its unit, and each $h_*$ is a homomorphism. For $n = 1$ this is the group of @def:fgrp-fundamental-group. For $n \geq 2$ the group is abelian.
@@ -33,6 +33,7 @@ Let $p \colon E \to B$ be a map, $Z$ a space and $A \subseteq Z$. The map $p$ ha
 A *fibre bundle* with fibre $F$ is a map $p \colon E \to B$ such that each point of $B$ has an open neighbourhood $U$ and a homeomorphism $p^{-1}(U) \to U \times F$ over $U$. A vector bundle is an example, and so is a covering map with a discrete fibre.
 
 ::: lemma lem:clsp-lifting-cubes (Lifting over cubes) {lean="none: Mathlib has homotopy lifting for IsCoveringMap, but not this lemma"}
+
 1. There is a homeomorphism $\varphi$ of $I^m \times I$ onto itself with $\varphi(I^m \times \{ 0 \}) = I^m \times \{ 0 \} \cup \partial I^m \times I$.
 2. If $p$ has the homotopy lifting property for $Z \times I^m$, then it has it for the pair $(Z \times I^m, Z \times \partial I^m)$. So a Serre fibration has it for $(I^m, \partial I^m)$, and a Hurewicz fibration for $(Z \times I, Z \times \partial I)$.
 3. Each fibre bundle is a Serre fibration.
@@ -48,8 +49,8 @@ A *fibre bundle* with fibre $F$ is a map $p \colon E \to B$ such that each point
 
 @fig:clsp-lifting shows the order of these steps.
 
-::: figure fig:clsp-lifting {fig=g11-clsp-lifting width=1.0}
-Lifting over a square $I^1 \times I$. The grid has small squares that each map into a set where the bundle is a product. The lift is built strip by strip in time, and in each strip first over the vertices of the grid, then over the edges, each time from the bottom and the sides that are already done.
+::: figure fig:clsp-lifting {fig=g11-clsp-lifting width=0.97}
+Lifting over a square $I^1 \times I$. The grid has small squares that each map into a set where the bundle is a product. The lift is built strip by strip in time. In each strip it is built first over the vertices of the grid and then over the edges, each time from the parts already done.
 :::
 
 Let $p \colon E \to B$ be a Serre fibration, $b_0 \in B$, $F = p^{-1}(b_0)$ and $e_0 \in F$. In $I^n$ let $T = I^{n-1} \times \{ 1 \}$ be the top face and $J = I^{n-1} \times \{ 0 \} \cup \partial I^{n-1} \times I$ the other faces. For $[f] \in \pi_n(B, b_0)$ with $n \geq 1$, part 2 of @lem:clsp-lifting-cubes gives a lift $\tilde{f} \colon I^n \to E$ of $f$ with $\tilde{f}(J) = e_0$. It maps $T$ into $F$ and $\partial T$ to $e_0$. Put $\partial [f] = [\tilde{f}|_T] \in \pi_{n-1}(F, e_0)$.
@@ -77,11 +78,11 @@ At the end the sets need not be groups. Exactness at $\pi_0(E)$ says that a path
 Let $Y^I$ be the space of the paths in $Y$, with the compact-open topology of @def:fsp-compact-open. By @thm:fsp-exponential-law, since $I$ is compact Hausdorff, a map $Z \to Y^I$ is continuous exactly when the map $(z, t) \mapsto w_z(t)$ on $Z \times I$ is continuous.
 
 ::: proposition prop:clsp-path-fibration (Each map is a fibration up to homotopy) {lean="none: Mathlib has ContinuousMap.compactOpen and Path, but not this statement"}
-Let $f \colon X \to Y$ be a map, let $E_f = \{ (x, w) \in X \times Y^I : w(0) = f(x) \}$, and let $p(x, w) = w(1)$.
+Let $f \colon X \to Y$ be a map, let $P_f = \{ (x, w) \in X \times Y^I : w(0) = f(x) \}$, and let $p(x, w) = w(1)$.
 
-1. The map $p \colon E_f \to Y$ is a Hurewicz fibration.
+1. The map $p \colon P_f \to Y$ is a Hurewicz fibration.
 2. Let $j(x) = (x, c_{f(x)})$, with $c_y$ the constant path, and let $r(x, w) = x$. Then $r j = \mathrm{id}$, $p j = f$, and $j r \simeq \mathrm{id}$ by a homotopy that fixes each point $(x, c_{f(x)})$.
-3. The fibre over $y_0$ is the *homotopy fibre* $F_f = \{ (x, w) : w(0) = f(x), \ w(1) = y_0 \}$. For a point $X$ with $f(X) = y_0$ the space $E_f$ is the space $PY$ of the paths from $y_0$. It is contractible, and the fibre is the space $\Omega Y$ of the loops at $y_0$.
+3. The fibre over $y_0$ is the *homotopy fibre* $F_f = \{ (x, w) : w(0) = f(x), \ w(1) = y_0 \}$. For a point $X$ with $f(X) = y_0$ the space $P_f$ is the space $PY$ of the paths from $y_0$. It is contractible, and the fibre is the space $\Omega Y$ of the loops at $y_0$.
 :::
 
 ::: proof
@@ -105,7 +106,7 @@ is exact at each place but the last. Here $\pi_n(X) \to \pi_n(X, A)$ views a map
 :::
 
 ::: proof
-Apply @thm:clsp-homotopy-sequence to the Hurewicz fibration $p \colon E_i \to X$ of @prop:clsp-path-fibration, with the fibre $F_i$. By part 2 of that proposition, $j_*$ and $r_*$ are inverse bijections between $\pi_n(A)$ and $\pi_n(E_i)$, since the homotopy fixes the base point. Since $p j = i$, the map $p_*$ becomes $i_*$. The inclusion of $F_i$ followed by $r$ sends $(a, w)$ to $a = w(0)$, which is the restriction to the face $s_n = 0$. For $f$ in $\pi_n(X)$ the lift $\tilde{f}(s', u) = (x_0, t \mapsto f(s', u t))$ is $(x_0, c_{x_0})$ on $J$. So $\partial [f]$ is the class of $s' \mapsto (x_0, t \mapsto f(s', t))$, which is $f$ itself as a map of the new kind.
+Apply @thm:clsp-homotopy-sequence to the Hurewicz fibration $p \colon P_i \to X$ of @prop:clsp-path-fibration, with the fibre $F_i$. By part 2 of that proposition, $j_*$ and $r_*$ are inverse bijections between $\pi_n(A)$ and $\pi_n(P_i)$, since the homotopy fixes the base point. Since $p j = i$, the map $p_*$ becomes $i_*$. The inclusion of $F_i$ followed by $r$ sends $(a, w)$ to $a = w(0)$, which is the restriction to the face $s_n = 0$. For $f$ in $\pi_n(X)$ the lift $\tilde{f}(s', u) = (x_0, t \mapsto f(s', u t))$ is $(x_0, c_{x_0})$ on $J$. So $\partial [f]$ is the class of $s' \mapsto (x_0, t \mapsto f(s', t))$, which is $f$ itself as a map of the new kind.
 :::
 
 ::: lemma lem:clsp-fibre-disc (Fibrations over homotopic maps) {lean="none: Mathlib has ContinuousMap.Homotopic, but not this lemma"}
@@ -154,7 +155,7 @@ Let $X$ be a CW complex of dimension $d$, and let $E$ and $E'$ have rank $k$ ove
 ::: proof
 *Plan.* We build a section of unit vectors cell by cell. The obstruction on each cell is a map of a sphere into a larger sphere.
 
-*Extension over a cell.* Let $C$ be $D^n$ or $D^n \times I$, a compact convex set with centre $c$, and let $G$ be a bundle of rank $r$ over $C$ with a metric. It has an orthonormal frame by @cor:clsp-homotopy-equivalence and Gram and Schmidt. So a section $s$ of unit vectors on $\partial C$ is a map from $\partial C$ to the unit sphere $S$ of $\mathbb{F}^r$. Its domain is a sphere of dimension $n - 1$ or $n$. If this is less than $\dim S$, then @cor:cell-spheres-homotopy gives a homotopy $H$ from $s$ to a constant. Then $c + \lambda (y - c) \mapsto H(y, 1 - \lambda)$ extends $s$ to $C$, and it is continuous as in the proof of @lem:clsp-lifting-cubes. For $C = D^0$ take any unit vector.
+*Extension over a cell.* Let $C$ be $D^n$ or $D^n \times I$, a compact convex set with centre $c$. Let $G$ be a bundle of rank $r$ over $C$ with a metric. It has an orthonormal frame by @cor:clsp-homotopy-equivalence and Gram and Schmidt. So a section $s$ of unit vectors on $\partial C$ is a map from $\partial C$ to the unit sphere $S$ of $\mathbb{F}^r$. Its domain is a sphere of dimension $n - 1$ or $n$. If this is less than $\dim S$, then @cor:cell-spheres-homotopy gives a homotopy $H$ from $s$ to a constant. Then $c + \lambda (y - c) \mapsto H(y, 1 - \lambda)$ extends $s$ to $C$, and it is continuous as in the proof of @lem:clsp-lifting-cubes. For $C = D^0$ take any unit vector.
 
 *Part 1.* Choose a metric on $E$ (@prop:clsp-metric). Build a section $s$ of unit vectors over the skeleta $X^n$, $n \leq d$, through the characteristic maps $\Phi_\alpha \colon D^n \to X$. Here $\dim S - (n - 1)$ is $k - n > 0$ or $2k - n > 0$. The section on $X^n$ is continuous by part 3 of @lem:cw-topology. The map $(x, t) \mapsto t s(x)$ is an isomorphism from $\varepsilon^1$ onto its image. As in the proof of @prop:clsp-complement this image is a subbundle. Then part 3 of @prop:clsp-metric gives $E \cong \varepsilon^1 \oplus E_1$.
 
@@ -162,6 +163,7 @@ Let $X$ be a CW complex of dimension $d$, and let $E$ and $E'$ have rank $k$ ove
 :::
 
 ::: check chk:clsp-homotopy-groups
+
 1. For the covering $\mathbb{R} \to S^1$ with the fibre $\mathbb{Z}$ over $1$, which elements of $\pi_0(\mathbb{Z})$ does $\partial \colon \pi_1(S^1) \to \pi_0(\mathbb{Z})$ hit?
 2. In the proof of @prop:clsp-stable-groups, where does $\operatorname{Re} \langle w, v \rangle > 0$ come in?
 3. Why does part 2 of @prop:clsp-stable-range allow $d = 2k$ for complex bundles, while part 1 does not?

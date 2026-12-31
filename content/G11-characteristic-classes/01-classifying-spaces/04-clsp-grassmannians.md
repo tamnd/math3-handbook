@@ -30,6 +30,7 @@ A constant sequence $Y_n = Y$ is allowed.
 :::
 
 ::: proposition prop:clsp-tautological (The tautological bundles) {lean="none: Mathlib has Bundle.Trivialization, but no Grassmannian with its tautological bundle"}
+
 1. $\operatorname{Gr}_k(\mathbb{F}^N)$ is compact and Hausdorff. The map $q(x) \mapsto P(x)$ is a homeomorphism onto a closed set of matrices.
 2. $\gamma_k(\mathbb{F}^N)$ is a vector bundle of rank $k$ over $\operatorname{Gr}_k(\mathbb{F}^N)$.
 3. Each $\operatorname{Gr}_k(\mathbb{F}^N)$ is a closed subspace of $\operatorname{Gr}_k(\mathbb{F}^\infty)$. The total space of $\gamma_k$ is a closed subspace of $\operatorname{Gr}_k(\mathbb{F}^\infty) \times \mathbb{F}^\infty$, and $\gamma_k$ is a vector bundle of rank $k$ over $\operatorname{Gr}_k(\mathbb{F}^\infty)$.
@@ -74,6 +75,7 @@ $$ E(\sigma) = \{ x \in V_k(\mathbb{F}^N) : x_i \in H_{\sigma_i} \text{ for } i 
 the *echelon frames*, and let $E^\circ(\sigma)$ be its subset where each coordinate $(x_i)_{\sigma_i}$ is positive.
 
 ::: theorem thm:clsp-schubert (Schubert cells) {lean="none: Mathlib has Topology.CWComplex, but no Grassmannian and no Schubert cells"}
+
 1. For each symbol $\sigma$ there is a homeomorphism from the closed ball $D^{n(\sigma)}$ onto $E(\sigma)$ that maps the open ball onto $E^\circ(\sigma)$. The map $q$ sends $E^\circ(\sigma)$ bijectively onto $e(\sigma)$, and it sends $E(\sigma) \setminus E^\circ(\sigma)$ into the union of the cells $e(\tau)$ with $\tau \leq \sigma$ and $\tau \neq \sigma$.
 2. With these characteristic maps, $\operatorname{Gr}_k(\mathbb{F}^N)$ is a finite CW complex with the cells $e(\sigma)$, of dimensions $n(\sigma)$. Its dimension is $d k (N - k)$. It is a subcomplex of $\operatorname{Gr}_k(\mathbb{F}^{N+1})$.
 3. $\operatorname{Gr}_k(\mathbb{F}^\infty)$ is a CW complex with the cells $e(\sigma)$ for all symbols, and its topology is the final topology of the stages. Each compact subset lies in some $\operatorname{Gr}_k(\mathbb{F}^N)$. It is paracompact and Hausdorff.
@@ -105,7 +107,7 @@ $$ \begin{pmatrix} s & 1 & 0 & 0 \\ t & 0 & w & 1 \end{pmatrix} , \qquad (s, t, 
 so the points of the cell correspond to the points of $\mathbb{R}^3$. Gram and Schmidt turn the two rows into the echelon frame of the cell. The boundary of $E(2, 4)$ goes into the cells of the symbols below $(2, 4)$, which are $(1, 2)$, $(1, 3)$, $(2, 3)$ and $(1, 4)$.
 :::
 
-::: figure fig:clsp-cells {fig=g11-clsp-cells width=1.0}
+::: figure fig:clsp-cells {fig=g11-clsp-cells width=0.97}
 The six Schubert cells of $\operatorname{Gr}_2(\mathbb{R}^4)$, in the order $(1, 2)$, $(1, 3)$, $(2, 3)$, $(1, 4)$, $(2, 4)$, $(3, 4)$ from left to right. Each cell shows the pattern of its reduced echelon matrix, with $1$ at the places $\sigma_i$ and a star at each free entry, and its dimension below. A line joins $\tau$ to $\sigma$ when $\tau \leq \sigma$ and the dimensions differ by $1$, so the boundary of each cell lies in the cells below it.
 :::
 
@@ -128,6 +130,7 @@ The space $\widetilde{\operatorname{Gr}}_k(\mathbb{R}^N)$ is compact, and $\rho$
 The maps $\tilde{q}$ and $x \mapsto \tilde{q}(x')$ on $E(\sigma)$ give two cells over each Schubert cell. Their open cells are disjoint, together they form $\rho^{-1}(e(\sigma))$, and their boundaries go into $\rho^{-1}$ of the smaller cells. So the proof of @thm:clsp-schubert makes $\widetilde{\operatorname{Gr}}_k(\mathbb{R}^N)$ a finite CW complex with $2 \binom{N}{k}$ cells, and the union $\widetilde{\operatorname{Gr}}_k$ over all $N$ a CW complex. The bundle $\tilde{\gamma}_k = \rho^* \gamma_k$ has the fibre $P$ over an oriented plane $P$, with its orientation. The frame $s$ over one sheet and the frame $s'$ over the other give local trivializations that preserve the orientations. So $\tilde{\gamma}_k$ is an oriented bundle. For $k = 1$ the space $\widetilde{\operatorname{Gr}}_1(\mathbb{R}^N)$ is the sphere $S^{N-1}$, the double cover of $\mathbb{R}P^{N-1}$.
 
 ::: check chk:clsp-grassmannians
+
 1. Find the Schubert symbol of the plane in $\mathbb{R}^4$ spanned by $(1, 1, 0, 0)$ and $(0, 0, 1, 1)$, and its reduced echelon basis.
 2. Why does the proof of @thm:clsp-schubert need $\langle x_1, e_s \rangle \neq -1$, and why does it hold on $E(\sigma)$?
 3. How many cells of dimension $4$ does $\operatorname{Gr}_2(\mathbb{C}^\infty)$ have, and which symbols give them?

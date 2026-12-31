@@ -30,7 +30,7 @@ and by $u_i(y, e) = (y, e)$ for $y$ outside $\operatorname{supp} \varphi_i \time
 *Step 6.* For part 3, let $\sigma(x, t) = 1$ if $u$ preserves the orientation of the fibre at $(x, t)$, and $\sigma(x, t) = -1$ otherwise. In local trivializations that preserve the orientations, $u$ is a matrix that depends continuously on the point, and $\sigma$ is the sign of its determinant. So $\sigma$ is locally constant. It is constant on the connected set $\{ x \} \times I$, and it is $1$ at $t = 0$.
 :::
 
-::: figure fig:clsp-homotopy {fig=g11-clsp-homotopy width=1.0}
+::: figure fig:clsp-homotopy {fig=g11-clsp-homotopy width=0.97}
 The square $X \times I$ for an interval $X$, with the graphs of $\psi_1$, $\psi_2$ and $\psi_3 = 1$ for three functions $\varphi_i$ of a partition of unity. The map $f_i$ moves each point above the graph of $\psi_i$ down to the graph. The isomorphism $u_i$ changes the bundle only over the support of $\varphi_i$, where $E$ is trivial.
 :::
 
@@ -55,6 +55,7 @@ Let $X$ and $Y$ be paracompact Hausdorff spaces, and let $E$ be a bundle over a 
 The cube $I^n$ and the disc $D^n$ are contractible and compact Hausdorff. So each bundle over them is trivial, a fact that Sections 1.6 and 1.7 use. Two trivializations of the same bundle differ by a map to $\mathrm{GL}_k(\mathbb{F})$, and Section 1.6 studies such maps over the sphere $S^{n-1}$.
 
 ::: check chk:clsp-homotopy
+
 1. Where does the proof of @thm:clsp-homotopy use that $X$ is paracompact and Hausdorff? Why does step 4 need a countable family of open sets, and not only the cover $(U_\alpha)$ of step 2?
 2. Let $E$ be the Möbius band over $S^1$, and let $F$ be a bundle over $S^1 \times I$ with $F_0 \cong E$. What is $F_1$? Can $F$ be trivial over $S^1 \times \{ \tfrac12 \}$?
 3. Use @cor:clsp-homotopy-equivalence to show that each bundle over $\mathbb{R}^n$ is trivial.

@@ -7,6 +7,7 @@ The Grassmannian $\operatorname{Gr}_k(\mathbb{F}^\infty)$ classifies the bundles
 Let $V_k(\mathbb{F}^\infty) \subseteq (\mathbb{F}^\infty)^k$ be the set of the orthonormal lists of $k$ vectors, the union of the $V_k(\mathbb{F}^N)$. By @lem:clsp-union-products, $(\mathbb{F}^\infty)^k$ has the final topology of the spaces $(\mathbb{F}^N)^k$. Each $V_k(\mathbb{F}^N)$ is closed in $(\mathbb{F}^N)^k$, so $V_k(\mathbb{F}^\infty)$ is closed and has the final topology of the $V_k(\mathbb{F}^N)$. Let $q(x) = \operatorname{span}(x_1, \dots, x_k)$, and let $G(k)$ be $\mathrm{O}(k)$ or $\mathrm{U}(k)$. Let $\Gamma$ be Gram and Schmidt on the space $W_k$ of Section 1.5. It is continuous on each $W_k \cap (\mathbb{F}^N)^k$, so it is continuous.
 
 ::: proposition prop:clsp-frames (The bundle of frames) {lean="none: Mathlib has HomotopyGroup and Matrix.unitaryGroup, but no Grassmannian"}
+
 1. The space $V_k(\mathbb{F}^\infty)$ is contractible, and all its homotopy groups are $0$.
 2. The map $q \colon V_k(\mathbb{F}^\infty) \to \operatorname{Gr}_k(\mathbb{F}^\infty)$ is a fibre bundle with the fibre $G(k)$.
 3. The space $\operatorname{Gr}_k(\mathbb{F}^\infty)$ is path connected. The map $\partial \colon \pi_1(\operatorname{Gr}_k) \to \pi_0(G(k))$ is a bijection, and $\partial \colon \pi_i(\operatorname{Gr}_k) \to \pi_{i-1}(G(k))$ is an isomorphism for $i \geq 2$.
@@ -45,6 +46,7 @@ For each topological group $G$ there is a fibre bundle $G \to EG \to BG$ with $E
 Milnor proves this in [@milnor1956b], and Hatcher states it in this form [@hatcher2002, Section 4.3, p. 409]. For $G = \mathrm{O}(k)$ and $G = \mathrm{U}(k)$, @prop:clsp-frames gives such a bundle, with $EG = V_k(\mathbb{F}^\infty)$ and $BG = \operatorname{Gr}_k(\mathbb{F}^\infty)$.
 
 ::: check chk:clsp-classifying-spaces
+
 1. Use part 3 of @prop:clsp-frames to show that $\pi_2(BU(1)) \cong \pi_1(S^1)$.
 2. In the proof of part 1, why does the second homotopy start from $\mathrm{od}(x)$ and not from $x$?
 3. What is the plane $\mu(\mathbb{R} \mathbf{e}_1, \mathbb{R} \mathbf{e}_1)$?

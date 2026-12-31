@@ -70,8 +70,8 @@ $$ \big( (2 + \cos v) \cos u , \ (2 + \cos v) \sin u , \ \sin v \big) $$
 the outer unit normal is $n(u, v) = (\cos v \cos u, \cos v \sin u, \sin v)$, and the Gauss map is $x \mapsto n(x)^\perp$. The map $n$ sends the outer part, where $\cos v > 0$, bijectively onto $S^2$ without its two poles, and the inner part, where $\cos v < 0$, too. The fields $\partial / \partial u$ and $\partial / \partial v$ form a frame of the tangent bundle of the torus, so this bundle is trivial by @thm:vbd-frame-trivial. By @cor:clsp-compact its Gauss map is homotopic to a constant map in $\operatorname{Gr}_2(\mathbb{R}^6)$. Section 1.6 shows that $TS^2$ is not trivial, so the Gauss map of $S^2$ is homotopic to a constant in no $\operatorname{Gr}_2(\mathbb{R}^N)$.
 :::
 
-::: figure fig:clsp-gauss {fig=g11-clsp-gauss width=1.0}
-Gauss maps. (a) The sphere $S^2$, with the tangent plane at a point $x$ and the normal $x$. The Gauss map sends $x$ to the plane $x^\perp$ through $0$. (b) The torus of revolution, with an outer point and an inner point that have the same normal $n$, so the same tangent plane $n^\perp$.
+::: figure fig:clsp-gauss {fig=g11-clsp-gauss width=0.97}
+Gauss maps. (a) The sphere $S^2$, with the tangent plane at a point $x$ and the normal $x$. The Gauss map sends $x$ to the plane $x^\perp$ through $0$. (b) A section of the torus of revolution through its axis, with an outer point and an inner point that have the same normal $n$, so the same tangent plane $n^\perp$.
 :::
 
 The classes in the cohomology of $\operatorname{Gr}_k$ now become invariants of all bundles. Fix an abelian group $\Lambda$ of coefficients, for example $\mathbb{Z}$ or $\mathbb{Z}/2$, a degree $n$, and the singular cohomology of @def:coh-cohomology. A characteristic class $c$ of rank $k$ and degree $n$ assigns to each bundle $E$ of rank $k$ over a base $X$ of @def:clsp-base a class $c(E) \in H^n(X; \Lambda)$. It must satisfy $c(E) = c(E')$ if $E \cong E'$, and $c(h^* E) = h^* c(E)$ for each map $h \colon X' \to X$ of bases.
@@ -85,6 +85,7 @@ The space $\operatorname{Gr}_k$ is a CW complex, so it is a base by @thm:clsp-sc
 :::
 
 ::: check chk:clsp-classification
+
 1. Give a map $g \colon \gamma_1(\mathbb{R}^2) \to \mathbb{R}^\infty$, injective on the fibres, that is not the inclusion, and the classifying map that it gives.
 2. Why is $A_t$ injective for $t = \tfrac12$ on the vector $x = (1, -1, 0, 0, \dots)$? Compute $A_{1/2} x$.
 3. Over a point, what does @thm:clsp-classification say about $\operatorname{Gr}_k(\mathbb{F}^\infty)$?
