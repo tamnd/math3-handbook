@@ -97,7 +97,7 @@ The circle $S^1$ has $\operatorname{ind} S^1 = 1$ by the same argument with smal
 
 ## Zero-dimensional spaces
 
-A regular space $X$ has $\operatorname{ind} X \le 0$ exactly when each point has arbitrarily small neighbourhoods with empty boundary, that is, open and closed. We call a set that is open and closed **clopen** here. So $\operatorname{ind} X \le 0$ exactly when the clopen sets of $X$ form a base of the topology. A nonempty space with this property is called zero-dimensional. A $T_1$ space with a base of clopen sets is regular: if $x \notin F$ with $F$ closed, a clopen $U$ with $x \in U \subseteq X \setminus F$ and its complement separate $x$ and $F$.
+A regular space $X$ has $\operatorname{ind} X \le 0$ exactly when each point has arbitrarily small neighbourhoods with empty boundary, that is, open and closed. A set that is open and closed is called clopen. So $\operatorname{ind} X \le 0$ exactly when the clopen sets of $X$ form a base of the topology. A nonempty space with this property is called zero-dimensional. A $T_1$ space with a base of clopen sets is regular: if $x \notin F$ with $F$ closed, a clopen $U$ with $x \in U \subseteq X \setminus F$ and its complement separate $x$ and $F$.
 
 The next lemma lets us replace a base by a countable one.
 

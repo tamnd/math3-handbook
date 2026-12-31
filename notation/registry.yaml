@@ -12458,6 +12458,9 @@ symbols:
         meaning: the group of the elations with a given axis together with 1
       - scope: C23/02-competing-species
         meaning: 'the inner equilibrium of a planar model'
+      - scope: G27/05-inductive-dimensions
+        meaning: 'Erdős space, the points of \ell^2 with all coordinates rational'
+        concept: erdos-space
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
