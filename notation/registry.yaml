@@ -3762,6 +3762,8 @@ symbols:
       - scope: C17/11-self-concordant-barriers
         meaning: 'the local norm of h at a point x for a self-concordant function phi, as \lVert h \rVert_x, the square root of h^T \nabla^2 \phi(x) h'
         concept: local-norm
+      - scope: A17/05-invariant-norms
+        meaning: 'a unitarily invariant norm named by its subscript, \Phi(\sigma(A)) with \Phi, the Ky Fan norm with (k), the Schatten norm with p and the Frobenius norm with F'
   - latex: 'B_{.} .'
     meaning: the Bernstein polynomial of degree n of a function f on [0, 1], as B_n f
     concept: bernstein-polynomial
@@ -4938,6 +4940,8 @@ symbols:
       - scope: C24/01-feedback
         meaning: 'the principal matrix of Y'' = A(t) Y with \Phi(s, s) = I, as \Phi(t, s)'
         concept: principal-matrix-solution
+      - scope: A17/05-invariant-norms
+        meaning: a symmetric gauge function, a norm on R^n that is invariant under permutations and changes of sign, as \Phi(x)
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
