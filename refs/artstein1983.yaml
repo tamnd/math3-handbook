@@ -1,0 +1,12 @@
+key: artstein1983
+type: article
+authors: [Zvi Artstein]
+title: Stabilization with relaxed controls
+journal: "Nonlinear Analysis: Theory, Methods & Applications"
+volume: 7
+number: 11
+year: 1983
+pages: 1163-1173
+doi: 10.1016/0362-546X(83)90049-4
+open: false
+note: Shows that a system affine in the control with a smooth control Lyapunov function has a feedback law that is continuous off the equilibrium. Not opened here; the content is as reported by Sontag (1989) and by Sontag (1998, Section 5.10).
