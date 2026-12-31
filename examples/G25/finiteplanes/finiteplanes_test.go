@@ -1,6 +1,7 @@
 package finiteplanes
 
 import (
+	"maps"
 	"slices"
 	"testing"
 )
@@ -205,5 +206,38 @@ func TestCode(t *testing.T) {
 	}
 	if e := g4.EvenSets(6); e != 168 {
 		t.Errorf("order 4: %d sets of 6 points that meet each line evenly, want 168", e)
+	}
+}
+
+// TestTangentCounts counts the points off the conic y^2 = xz by the number of tangents through them (Section 5.4).
+func TestTangentCounts(t *testing.T) {
+	for _, q := range []int{3, 4, 5, 7, 8, 9} {
+		g := NewPG(q)
+		o := g.Zeros(Form{0, 1, 0, 0, g.F.Neg[1], 0})
+		on := make([]bool, len(g.Pts))
+		for _, x := range o {
+			on[x] = true
+		}
+		count := make([]int, len(g.Pts))
+		for _, ls := range g.Tangents(o) {
+			for _, l := range ls {
+				for _, x := range g.Lines[l] {
+					count[x]++
+				}
+			}
+		}
+		hist := map[int]int{}
+		for x, c := range count {
+			if !on[x] {
+				hist[c]++
+			}
+		}
+		want := map[int]int{0: q * (q - 1) / 2, 2: q * (q + 1) / 2}
+		if q%2 == 0 {
+			want = map[int]int{1: q*q - 1, q + 1: 1}
+		}
+		if !maps.Equal(hist, want) {
+			t.Errorf("q = %d: points by tangents %v, want %v", q, hist, want)
+		}
 	}
 }
