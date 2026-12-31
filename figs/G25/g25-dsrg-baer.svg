@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.38pt" height="180.69pt" viewBox="0 0 302.38 180.69">
 <!-- figure g25-dsrg-baer from figs/G25/g25-dsrg-baer.py, function plot; fig:dsrg-baer -->
-<metadata id="m3-figure">{"name": "g25-dsrg-baer", "source": "figs/G25/g25-dsrg-baer.py", "function": "plot", "labels": ["fig:dsrg-baer"], "sha256": "39ac58e021d9abd97a5f31117aa18e65a5b0eb307cea1336e07f273f16eae28d", "alt": "A horizontal line l with the points Z, Y and X, and a point C at the right above it. Three lines go from C to the vertices of a triangle PQR and contain the vertices of a second triangle P'Q'R'. The sides PQ and P'Q' meet in X, the sides PR and P'R' in Y, and the sides QR and Q'R' in Z, all on the line l."}</metadata>
+<metadata id="m3-figure">{"name": "g25-dsrg-baer", "source": "figs/G25/g25-dsrg-baer.py", "function": "plot", "labels": ["fig:dsrg-baer"], "sha256": "f896a085f159976162bb5f59f34293232c4848fe9bdb1ff8f7df0920cf7f1c91", "alt": "A horizontal line l with the points Z, Y and X, and a point C at the right above it. Three lines go from C to the vertices of a triangle PQR and contain the vertices of a second triangle P'Q'R'. The sides PQ and P'Q' meet in X, the sides PR and P'R' in Y, and the sides QR and Q'R' in Z, all on the line l."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -73,16 +73,16 @@
 <use xlink:href="#glyph-0-2" x="135.595" y="122.689"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="68.825" y="73.407"/>
+<use xlink:href="#glyph-0-3" x="69.872" y="65.32"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="98.697" y="10.494"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-2" x="189.645" y="92.01"/>
+<use xlink:href="#glyph-0-2" x="189.73" y="94.161"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-1-0" x="194.996" y="88.655"/>
+<use xlink:href="#glyph-1-0" x="195.081" y="90.805"/>
 </g>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-3" x="163.958" y="40.058"/>

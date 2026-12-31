@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244pt" height="128.51pt" viewBox="0 0 244 128.51">
 <!-- figure g25-dsrg-translation from figs/G25/g25-dsrg-translation.py, function plot; fig:dsrg-translation -->
-<metadata id="m3-figure">{"name": "g25-dsrg-translation", "source": "figs/G25/g25-dsrg-translation.py", "function": "plot", "labels": ["fig:dsrg-translation"], "sha256": "2bb5669e4d45d2f9cc31acb36b3e669b4fd1183597b1fc3d5a632c831b027790", "alt": "A parallelogram with the corner O at the lower left. An arrow tau goes from O to the right, and an arrow sigma from O up to the right. The same two arrows start again at the ends of the first two and meet in the fourth corner. An arrow along the diagonal is tau plus sigma. Thin lines go on in the three directions."}</metadata>
+<metadata id="m3-figure">{"name": "g25-dsrg-translation", "source": "figs/G25/g25-dsrg-translation.py", "function": "plot", "labels": ["fig:dsrg-translation"], "sha256": "f1a7cd22645a2cc4f3dad6ab2144fbca3df40e45e6d1e64255d1c12e0227cba6", "alt": "A parallelogram with the corner O at the lower left. An arrow tau goes from O to the right, and an arrow sigma from O up to the right. The same two arrows start again at the ends of the first two and meet in the fourth corner. An arrow along the diagonal is tau plus sigma. Thin lines go on in the three directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,7 +74,7 @@
 <use xlink:href="#glyph-0-1" x="117.672" y="58.754"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="28.438" y="115.967"/>
+<use xlink:href="#glyph-0-3" x="42.754" y="115.967"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-4" x="205.383" y="108.755"/>
