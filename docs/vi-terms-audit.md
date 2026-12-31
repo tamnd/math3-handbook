@@ -8985,6 +8985,78 @@ Terms that the plan homes, by chapter:
 | 11 | topological index; analytic index of an elliptic operator | chỉ số tôpô; chỉ số giải tích của toán tử eliptic |
 | 11 | Atiyah-Singer index theorem | định lý chỉ số Atiyah-Singer |
 
+### 5.74 Algebraic groups (A11)
+
+These words were decided from the plan `docs/plan/111_a11.md` before the first chapter, and compared with the registry and with the words of A9, A10, A15, F14, G7, G12 and G13 in this file. Words of those volumes stay: lược đồ nhóm afin, lược đồ nhóm hằng, nhóm cộng tính, nhóm nhân tính, iđêan Hopf, đại số Hopf, đối tác động, hệ số ma trận, đối môđun chính quy, phần lũy đơn, phần nửa đơn, phần lũy linh, nghiệm, trọng, đối nghiệm, đối đặc trưng, nhóm các đặc trưng, hệ nghiệm, nhóm Weyl, thành phần đơn vị, biểu diễn phụ hợp, đa tạp cờ, cờ đầy đủ, không gian thuần nhất, xuyến tối đại (G12), biểu diễn cảm sinh, luật thuận nghịch Frobenius, đối đồng điều Galois, đẳng giống, chẻ ra (split), tách được (separable), phép hạ xuống, định lý Lang.
+
+These words have no firm Vietnamese source or are doubtful, and they wait for a native reader (#2560): nhóm reductive (reductive group), bộ ghim (pinning), xoắn Frobenius (Frobenius twist), phép gấp (folding of a root system), nguyên lý liên kết (linkage principle), dữ liệu nghiệm có cơ sở (based root datum), xuyến phi đẳng hướng (anisotropic torus), phép hạn chế Weil (Weil restriction), tác động sao (star action), nhóm tựa chẻ ra (quasi-split group), dàn chấp nhận được (admissible lattice).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Algebraic Groups (title of A11) | Nhóm đại số |
+| linear algebraic group; algebraic group; group scheme | nhóm đại số tuyến tính; nhóm đại số; lược đồ nhóm. The text never writes lược đồ nhóm for a linear algebraic group |
+| reductive; reduced | reductive, as in the texts that use nhóm reductive; rút gọn. A reduced root datum is dữ liệu nghiệm rút gọn, and a reduced ring is vành rút gọn |
+| split (group, torus); separable (extension, morphism) | chẻ ra; tách được. A11 never writes tách for split |
+| root (of a group); root of a polynomial; n-th root of unity | nghiệm; nghiệm của đa thức; căn bậc n của đơn vị. μ_n is nhóm các căn bậc n của đơn vị |
+| radical (of a group); radical of an ideal | căn của nhóm; căn của iđêan. The text writes the full name where both occur |
+| unipotent; nilpotent | lũy đơn; lũy linh |
+| character; characteristic (of a field) | đặc trưng; đặc số |
+| torus (algebraic); torus (topological, of N2 and G12) | xuyến, with xuyến đại số at the first use; xuyến tôpô where both occur |
+| form (of a group); form (bilinear, quadratic) | dạng của nhóm; dạng song tuyến tính, dạng toàn phương |
+| inner form; inner automorphism | dạng trong; tự đẳng cấu trong |
+| cell; big cell | ô; ô lớn. Ô Bruhat is already in use |
+| twist (Frobenius); torsion | xoắn Frobenius; xoắn. The text writes xoắn Frobenius in full each time |
+| smooth (group scheme); smooth point | trơn; điểm trơn |
+| kernel; Frobenius kernel | hạt nhân; hạt nhân Frobenius |
+| morphism; Frobenius morphism | cấu xạ; cấu xạ Frobenius |
+| homogeneous variety; homogeneous space | đa tạp thuần nhất; không gian thuần nhất |
+| simply connected (group); adjoint (group) | đơn liên; phụ hợp. Đơn liên for a group is defined by its root datum, not by topology |
+| pinning | bộ ghim |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Hopf, Cartier, Frobenius, Chevalley, Kolchin, Lie, Borel, Cartan, Weyl, Levi, Bruhat, Tits, Steinberg, Kostant, Rosenlicht, Burnside, Jantzen, Curtis, Kempf, Lusztig, Galois, Speiser, Lang, Langlands, Weil, Satake | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | additive group; multiplicative group; group of n-th roots of unity | nhóm cộng tính; nhóm nhân tính; nhóm các căn bậc n của đơn vị |
+| 1 | general linear group scheme; the group scheme α_p | lược đồ nhóm tuyến tính tổng quát; lược đồ nhóm α_p |
+| 1 | Frobenius morphism of a group; Frobenius kernel | cấu xạ Frobenius của nhóm; hạt nhân Frobenius |
+| 1 | Lie algebra of a group scheme; smooth group scheme | đại số Lie của lược đồ nhóm; lược đồ nhóm trơn |
+| 1 | Cartier's theorem; Cartier duality | định lý Cartier; đối ngẫu Cartier |
+| 2 | linear algebraic group; homomorphism of algebraic groups; rational module | nhóm đại số tuyến tính; đồng cấu nhóm đại số; môđun hữu tỉ |
+| 2 | identity component; closed orbit lemma | thành phần đơn vị; bổ đề quỹ đạo đóng |
+| 2 | Lie algebra of an algebraic group; adjoint representation of a group; separable morphism | đại số Lie của nhóm đại số; biểu diễn phụ hợp của nhóm; cấu xạ tách được |
+| 3 | Jordan decomposition in an algebraic group; semisimple element; unipotent element | phân tích Jordan trong nhóm đại số; phần tử nửa đơn; phần tử lũy đơn |
+| 3 | unipotent group; Kolchin's theorem; Burnside's theorem on matrix algebras | nhóm lũy đơn; định lý Kolchin; định lý Burnside về đại số ma trận |
+| 4 | character of an algebraic group; torus; cocharacter; rigidity of tori | đặc trưng của nhóm đại số; xuyến; đối đặc trưng; tính cứng của xuyến |
+| 5 | Chevalley's theorem on stabilizers; homogeneous variety; quotient G/H | định lý Chevalley về nhóm con ổn định; đa tạp thuần nhất; thương G/H |
+| 5 | solvable algebraic group; theorem of Lie and Kolchin | nhóm đại số giải được; định lý Lie-Kolchin |
+| 5 | Borel's fixed point theorem; theorem of Kostant and Rosenlicht | định lý điểm bất động Borel; định lý Kostant-Rosenlicht |
+| 6 | Borel subgroup; parabolic subgroup; maximal torus; Cartan subgroup | nhóm con Borel; nhóm con parabolic; xuyến tối đại; nhóm con Cartan |
+| 6 | Weyl group of G and T; normalizer theorem | nhóm Weyl của G đối với T; định lý chuẩn hóa tử |
+| 6 | radical; unipotent radical; reductive group; semisimple group | căn; căn lũy đơn; nhóm reductive; nhóm nửa đơn |
+| 7 | root datum; reduced root datum; dual root datum | dữ liệu nghiệm; dữ liệu nghiệm rút gọn; dữ liệu nghiệm đối ngẫu |
+| 7 | based root datum; semisimple root datum; semisimple rank | dữ liệu nghiệm có cơ sở; dữ liệu nghiệm nửa đơn; hạng nửa đơn |
+| 7 | root of a reductive group; root subgroup | nghiệm của nhóm reductive; nhóm con nghiệm |
+| 8 | Bruhat decomposition of a reductive group; Bruhat cell; Bruhat order | phân tích Bruhat của nhóm reductive; ô Bruhat; thứ tự Bruhat |
+| 8 | big cell; standard parabolic subgroup; Levi subgroup; Levi decomposition | ô lớn; nhóm con parabolic chuẩn; nhóm con Levi; phân tích Levi |
+| 9 | pinning; Chevalley commutator formula; Steinberg presentation | bộ ghim; công thức giao hoán tử Chevalley; phép trình bày Steinberg |
+| 9 | isomorphism theorem for reductive groups; isogeny of algebraic groups; central isogeny | định lý đẳng cấu cho nhóm reductive; đẳng giống của nhóm đại số; đẳng giống tâm |
+| 9 | simply connected semisimple group; adjoint semisimple group; fundamental group of a reductive group | nhóm nửa đơn đơn liên; nhóm nửa đơn phụ hợp; nhóm cơ bản của nhóm reductive |
+| 10 | Chevalley basis; cocycle on a root lattice; folding of a root system | cơ sở Chevalley; đối chu trình trên dàn nghiệm; phép gấp hệ nghiệm |
+| 10 | Kostant ℤ-form; admissible lattice; Chevalley group | dạng ℤ của Kostant; dàn chấp nhận được; nhóm Chevalley |
+| 10 | existence theorem for reductive groups | định lý tồn tại cho nhóm reductive |
+| 11 | induced module of an algebraic group; Weyl module; Frobenius twist | môđun cảm sinh của nhóm đại số; môđun Weyl; xoắn Frobenius |
+| 11 | restricted weight; Steinberg tensor product theorem; Steinberg module; linkage principle | trọng hạn chế; định lý tích tenxơ Steinberg; môđun Steinberg; nguyên lý liên kết |
+| 12 | Galois descent for vector spaces; nonabelian Galois cohomology; Speiser's lemma | phép hạ xuống Galois cho không gian vectơ; đối đồng điều Galois không giao hoán; bổ đề Speiser |
+| 12 | form of an algebraic group; inner form | dạng của nhóm đại số; dạng trong |
+| 12 | split torus; anisotropic torus; Weil restriction | xuyến chẻ ra; xuyến phi đẳng hướng; phép hạn chế Weil |
+| 12 | split reductive group; quasi-split group; star action of Galois | nhóm reductive chẻ ra; nhóm tựa chẻ ra; tác động sao của Galois |
+| 12 | Lang's theorem; Langlands dual group; L-group | định lý Lang; nhóm đối ngẫu Langlands; nhóm L |
+
 ### 5.75 Homotopy theory (G10)
 
 These words were decided from the plan `docs/plan/112_g10.md` before the first chapter, and compared with the registry and with the words of G1, G5, A10, F6, F11, G11 and G27 in this file. Words of those volumes stay: đồng luân, tương đương đồng luân, kiểu đồng luân, không gian co rút được, phép co rút biến dạng, tính chất mở rộng đồng luân, trụ ánh xạ, phép treo, nón, nhóm cơ bản, không gian phủ, phức CW, ô, đồng điều kỳ dị, đồng điều tế bào, đồng điều rút gọn, đồng cấu Hurewicz, định lý cắt bỏ, định lý hệ số phổ dụng, tích cup, công thức Künneth, bất biến Hopf, không gian thấu kính, tổng nêm, ánh xạ thương, dãy phổ, trang của một dãy phổ, cặp khớp, phức có lọc, đồng cấu Bockstein, lớp cản trở, hàm tử Ext, hàm tử Tor, phạm trù tam giác, tiền bó, bổ đề Yoneda, phép liên hợp, mở rộng Kan trái, phạm trù abel, dãy khớp, bổ đề năm, nhóm abel, điểm gốc, thớ, dãy thớ, thân, thân ổn định, miền ổn định, H-không gian, định lý treo Freudenthal, ánh xạ n-liên thông, phân thớ, thớ hóa, thớ hóa Serre, không gian đáy, không gian toàn phần, tích smash, tương đương đồng luân yếu, không gian vòng, không gian đường, không gian Eilenberg-MacLane, bình phương Steenrod, đa tạp Stiefel, dãy Gysin.
