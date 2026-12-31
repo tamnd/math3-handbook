@@ -94,8 +94,9 @@ ALT = ("A graph with gamma_1 from 4 to 7 on the horizontal axis and gamma_3 from
 
 @figure("a17-shor-region", size=(FULL, 2.6), aspect="auto", alt=ALT)
 def region(cv):
-    cv.axes(3.4, 7.6, 0, 3.4, xlabel=r"\gamma_1", ylabel=r"\gamma_3", xticks=[4, 5, 6, 7], yticks=[1, 2, 3],
-            origin=(3.4, 0))
+    # the horizontal axis is below 0, so that the label of the bottom edge does not look like a tick label
+    cv.axes(3.4, 7.6, -0.6, 3.4, xlabel=r"\gamma_1", ylabel=r"\gamma_3", xticks=[4, 5, 6, 7], yticks=[0, 1, 2, 3],
+            origin=(3.4, -0.6))
     cv.region([xy(v) for v in VERTS], color="accent", k=0.9)
     cv.scatter([xy(g) for g in SPEC], color="accent", r=0.6)
     for p, q, forms in EDGES:

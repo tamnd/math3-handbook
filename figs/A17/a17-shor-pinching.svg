@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="106.97pt" viewBox="0 0 377.76 106.97">
 <!-- figure a17-shor-pinching from figs/A17/a17-shor-pinching.py, function pinching; fig:shor-pinching -->
-<metadata id="m3-figure">{"name": "a17-shor-pinching", "source": "figs/A17/a17-shor-pinching.py", "function": "pinching", "labels": ["fig:shor-pinching"], "sha256": "2a2e9e76f64d537651462b42067365a8ce66f0e6facbc1ea9c3e2088b8144946", "alt": "Three 4 by 4 matrices side by side, labeled A, W A W and C(A) = (A + W A W)/2. In each matrix the two 2 by 2 blocks on the diagonal are shaded and hold the entries 2, 1, 1, 2. Outside these blocks A has the entries 1 and 0, W A W has the entries -1 and 0, and C(A) has only zeros."}</metadata>
+<metadata id="m3-figure">{"name": "a17-shor-pinching", "source": "figs/A17/a17-shor-pinching.py", "function": "pinching", "labels": ["fig:shor-pinching"], "sha256": "4972fbb7b55c09307f7313bebd3d1ebb1305301f4fd3bb8e035f806b905357ef", "alt": "Three 4 by 4 matrices side by side, labeled A, W A W* and C(A) = (A + W A W*)/2. In each matrix the two 2 by 2 blocks on the diagonal are shaded and hold the entries 2, 1, 1, 2. Outside these blocks A has the entries 1 and 0, W A W* has the entries -1 and 0, and C(A) has only zeros."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

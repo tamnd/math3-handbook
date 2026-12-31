@@ -136,9 +136,7 @@ By the Cauchy-Schwarz inequality, $0 \le c \le 1$. The formula for $\gamma$ is i
 :::
 
 ::: solution exr:shor-equality
-Write $\alpha = \lambda(A)$, $\beta = \lambda(B)$ and $C = A + B$. We use induction on $n$, and $n = 1$ is clear. Let $x$ be a unit eigenvector of $C$ for $\lambda_1(C) = \alpha_1 + \beta_1$. By @lem:wmin-rayleigh, $x^*Ax \le \alpha_1$ and $x^*Bx \le \beta_1$, and the two numbers add up to $x^*Cx = \alpha_1 + \beta_1$. So $x^*Ax = \alpha_1$ and $x^*Bx = \beta_1$.
-
-The matrix $P = \alpha_1 I - A$ is positive semidefinite with $x^*Px = 0$. Write $P = \sum_i \mu_iw_iw_i^*$ with an orthonormal eigenbasis $w_i$ and $\mu_i \ge 0$. Then $0 = x^*Px = \sum_i \mu_i|w_i^*x|^2$, so $\mu_iw_i^*x = 0$ for each $i$, and $Px = \sum_i \mu_iw_i(w_i^*x) = 0$. Thus $Ax = \alpha_1x$, and in the same way $Bx = \beta_1x$.
+Write $\alpha = \lambda(A)$, $\beta = \lambda(B)$ and $C = A + B$. We use induction on $n$, and $n = 1$ is clear. Let $x$ be a unit eigenvector of $C$ for $\lambda_1(C) = \alpha_1 + \beta_1$. By @lem:wmin-rayleigh, $x^*Ax \le \alpha_1$ and $x^*Bx \le \beta_1$, and the two numbers add up to $x^*Cx = \alpha_1 + \beta_1$. So $x^*Ax = \alpha_1$ and $x^*Bx = \beta_1$. By the equality case of the same lemma, $Ax = \alpha_1x$ and $Bx = \beta_1x$.
 
 Let $Q = (x, q_2, \dots, q_n)$ be unitary. For $w \perp x$ we have $x^*Aw = (Ax)^*w = \alpha_1x^*w = 0$, so $A$ maps $x^\perp$ into itself, and the same holds for $B$. Thus
 $$ Q^*AQ = \begin{pmatrix} \alpha_1 & 0 \\ 0 & A' \end{pmatrix} , \qquad Q^*BQ = \begin{pmatrix} \beta_1 & 0 \\ 0 & B' \end{pmatrix} $$

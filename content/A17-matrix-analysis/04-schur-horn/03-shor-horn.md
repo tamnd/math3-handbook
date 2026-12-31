@@ -62,16 +62,16 @@ The two steps of the method for the eigenvalues $3, 1, 0$ and the diagonal $(4/3
 Schur's theorem and Horn's theorem together describe all diagonals at once.
 
 ::: corollary cor:shor-image (The set of all diagonals) {lean="none: Mathlib has no majorization"}
-Let $\lambda \in \mathbb{R}^n$. The diagonals of the Hermitian matrices with the eigenvalues $\lambda_1, \dots, \lambda_n$ are exactly the lists $d \prec \lambda$. These are the points of the convex hull of the $n!$ permutations of $\lambda$. The real symmetric matrices with these eigenvalues give the same set of diagonals.
+Let $\lambda \in \mathbb{R}^n$. The diagonals of the Hermitian matrices with the eigenvalues $\lambda_1, \dots, \lambda_n$ are exactly the lists $d \prec \lambda$. These are the points of the convex hull of the permutations of $\lambda$, that is, the averages of these permutations with weights $\ge 0$ and the sum $1$. The real symmetric matrices with these eigenvalues give the same set of diagonals.
 :::
 
 ::: proof
 Let $D_{\mathbb{C}}$ and $D_{\mathbb{R}}$ be the sets of the diagonals of the Hermitian and of the real symmetric matrices with these eigenvalues. Let $M$ be the set of the lists $d \prec \lambda$. Each real symmetric matrix is Hermitian, so $D_{\mathbb{R}} \subseteq D_{\mathbb{C}}$. @thm:shor-schur gives $D_{\mathbb{C}} \subseteq M$, and @thm:shor-horn gives $M \subseteq D_{\mathbb{R}}$. So the three sets are equal. By part 4 of @thm:majz-hlp, $M$ is the convex hull of the lists $P\lambda$ with $P$ a permutation matrix.
 :::
 
-So the set of all diagonals is the permutahedron of $\lambda$ from Chapter 3, and @fig:shor-hexagon shows it for $\lambda = (3, 1, 0)$. Its corners are the diagonals of the diagonal matrices $P \operatorname{diag}(\lambda) P^T$.
+So the set of all diagonals is the permutahedron of $\lambda$, as in @sec:majz-equivalences, and @fig:shor-hexagon shows it for $\lambda = (3, 1, 0)$. Its corners are the diagonals of the diagonal matrices $P \operatorname{diag}(\lambda) P^T$.
 
-The projections are a special case. Let $W$ be a subspace of dimension $k$. A Hermitian matrix $P$ is the orthogonal projection onto $W$ exactly when its eigenvalues are $1$, $k$ times, and $0$, $n - k$ times. Indeed, an orthonormal basis of $W$ followed by one of $W^\perp$ is an eigenbasis of the projection with these eigenvalues. Conversely, if $P = \sum_{i \le k} u_iu_i^*$ for an orthonormal eigenbasis $u_1, \dots, u_n$, then $P$ is the projection onto the span of $u_1, \dots, u_k$ by @prop:orth-projection-formula.
+The projections are a special case. A Hermitian matrix $P$ is the orthogonal projection onto some subspace of dimension $k$ exactly when its eigenvalues are $1$, $k$ times, and $0$, $n - k$ times. Indeed, for the projection onto a subspace $W$, an orthonormal basis of $W$ followed by one of $W^\perp$ is an eigenbasis with these eigenvalues. Conversely, if $P = \sum_{i \le k} u_iu_i^*$ for an orthonormal eigenbasis $u_1, \dots, u_n$, then $P$ is the projection onto the span of $u_1, \dots, u_k$ by @prop:orth-projection-formula.
 
 ::: corollary cor:shor-projection (The diagonal of a projection) {lean="none: Mathlib has orthogonal projections, but no majorization"}
 Let $0 \le k \le n$ and $d \in \mathbb{R}^n$. There is an orthogonal projection of rank $k$ on $\mathbb{C}^n$ with the diagonal $d$ if and only if $0 \le d_i \le 1$ for each $i$ and $d_1 + \dots + d_n = k$. The same holds on $\mathbb{R}^n$.

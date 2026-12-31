@@ -27,9 +27,9 @@ assert np.all(np.cumsum(LC) <= np.cumsum(LA) + 1e-12) and np.isclose(LC.sum(), L
 S = 0.42          # the side of a cell
 STEP = 4 * S + 1.3
 
-ALT = ("Three 4 by 4 matrices side by side, labeled A, W A W and C(A) = (A + W A W)/2. In each matrix the two 2 by 2 "
+ALT = ("Three 4 by 4 matrices side by side, labeled A, W A W* and C(A) = (A + W A W*)/2. In each matrix the two 2 by 2 "
        "blocks on the diagonal are shaded and hold the entries 2, 1, 1, 2. Outside these blocks A has the entries "
-       "1 and 0, W A W has the entries -1 and 0, and C(A) has only zeros.")
+       "1 and 0, W A W* has the entries -1 and 0, and C(A) has only zeros.")
 
 
 def grid(cv, x0, M, name):

@@ -10,7 +10,7 @@ V. B. Lidskii stated the theorem of @sec:shor-lidskii in 1950, in a short note i
 
 ## Where it goes
 
-Chapter 5 uses @thm:shor-lidskii for the matrix $\begin{pmatrix} 0 & A \\ A^* & 0 \end{pmatrix}$ of size $2n$, and so obtains Mirsky's inequalities for singular values. Chapter 6 uses Lidskii's theorem for the inequality of Hoffman and Wielandt for Hermitian matrices. Chapter 10 returns to @prop:shor-two and to the example with $n = 4$ of @sec:shor-missing, and it proves the inequalities of Horn that the example needs. Outside this volume, G16 explains the Schur-Horn theorem with the moment map of a group action, and P8 uses the entropy of a matrix.
+Chapter 5 uses @thm:shor-lidskii for the matrix $\begin{pmatrix} 0 & A \\ A^* & 0 \end{pmatrix}$ of size $2n$, and so obtains Mirsky's inequalities for singular values. Chapter 10 returns to @prop:shor-two and to the example with $n = 4$ of @sec:shor-missing, and it proves the inequalities of Horn that the example needs. Outside this volume, G16 explains the Schur-Horn theorem with the moment map of a group action, and P8 uses the entropy of a matrix.
 
 ## Other books
 

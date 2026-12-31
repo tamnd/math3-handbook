@@ -48,15 +48,18 @@ ALT = ("Two panels with the angle theta from 0 to pi/2 on the horizontal axis. L
        "the coordinates 1 and 2. The entry (1, 1) falls from 3 to 1 and the entry (2, 2) rises from 1 to 3, and a "
        "dot marks the place where the entry (1, 1) is 8/3. A flat line at 0 is the entry (3, 3). Right: the rotation "
        "in the coordinates 1 and 3. The entry (1, 1) falls from 8/3 to 0 and the entry (3, 3) rises from 0 to 8/3; "
-       "they cross at 4/3 at theta = pi/4, marked by a dot. A flat line at 4/3 is the entry (2, 2).")
+       "they cross at 4/3 at theta = pi/4, marked by a dot. A flat line at 4/3 is the entry (2, 2). "
+       "The name of its entry stands at the right end of each curve.")
 
 
 def panel(cv, E, j, k, other, mark_t, mark_v, lab, pos, gap):
-    cv.axes(0, 1.7, 0, 3.2, xlabel=r"\theta", ylabel="", xticks=[np.pi / 4, np.pi / 2],
-            xticklabels=[r"\tfrac{\pi}{4}", r"\tfrac{\pi}{2}"], yticks=[1, 2, 3])
+    cv.axes(0, 2.05, -0.3, 3.2, xlabel=r"\theta", ylabel="", xticks=[np.pi / 4, np.pi / 2],
+            xticklabels=[r"\tfrac{\pi}{4}", r"\tfrac{\pi}{2}"], yticks=[0, 1, 2, 3], origin=(0, -0.3))
     cv.curve(np.c_[TS, E[:, j]], color="accent")
     cv.curve(np.c_[TS, E[:, k]], color="ink")
     cv.curve(np.c_[TS, E[:, other]], color="muted", dash="dashed")
+    for i, c in ((j, "accent"), (k, "ink"), (other, "muted")):
+        cv.label((TS[-1], E[-1, i]), r"(%d,%d)" % (i + 1, i + 1), pos="right", gap=3, size="footnotesize", color=c)
     cv.point((mark_t, mark_v), lab, pos=pos, gap=gap, size="footnotesize")
 
 

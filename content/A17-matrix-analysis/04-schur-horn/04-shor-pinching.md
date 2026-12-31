@@ -28,12 +28,12 @@ Since $W^k = I$, the matrices $I, W, \dots, W^{k - 1}$ form a group, and the pin
 
 ## An example with two blocks
 
-For $k = 2$ we have $\omega = -1$, so $W = \operatorname{diag}(I_{n_1}, -I_{n_2})$ and $\mathcal{C}(A) = \tfrac12 (A + WAW)$. Take
+For $k = 2$ we have $\omega = -1$, so $W = \operatorname{diag}(I_{n_1}, -I_{n_2})$ and $\mathcal{C}(A) = \tfrac12 (A + WAW^*)$. Take
 $$ A = \begin{pmatrix} 2 & 1 & 1 & 0 \\ 1 & 2 & 0 & 1 \\ 1 & 0 & 2 & 1 \\ 0 & 1 & 1 & 2 \end{pmatrix} $$
 with two blocks of size $2$, as in @fig:shor-pinching. Here $A = 2I + G$, where $G$ is the adjacency matrix of a cycle of length $4$. The vectors $(1, 1, 1, 1)$, $(1, -1, -1, 1)$, $(1, 0, 0, -1)$ and $(0, 1, -1, 0)$ are eigenvectors of $A$, and its eigenvalues are $4, 0, 2, 2$. The pinching consists of two copies of $\begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, so $\lambda(\mathcal{C}(A)) = (3, 3, 1, 1)$. The partial sums $3, 6, 7, 8$ are at most $4, 6, 8, 8$, as the proposition says.
 
 ::: figure fig:shor-pinching {fig=a17-shor-pinching width=0.95}
-The matrix $A$ of the example, the conjugate $WAW$ with $W = \operatorname{diag}(1, 1, -1, -1)$, and their average $\mathcal{C}(A)$. The two shaded blocks on the diagonal are the same in all three matrices. The entries off the diagonal blocks change sign in $WAW$, and they cancel in the average.
+The matrix $A$ of the example, the conjugate $WAW^*$ with $W = \operatorname{diag}(1, 1, -1, -1)$, and their average $\mathcal{C}(A)$. The two shaded blocks on the diagonal are the same in all three matrices. The entries off the diagonal blocks change sign in $WAW^*$, and they cancel in the average.
 :::
 
 With more blocks an average of two conjugates is not enough in general. Take $n = 3$, blocks of size $1$, and $A = \tfrac13 \mathbf{1}\mathbf{1}^T$, of rank $1$. Then $\mathcal{C}(A) = \tfrac13 I$ has rank $3$. An average $tUAU^* + (1 - t)VAV^*$ has rank at most $2$, so it is never $\mathcal{C}(A)$. The proposition uses three conjugates here.
@@ -57,7 +57,7 @@ and each $U_i$ is unitary.
 
 The matrices $D = (|u_{ij}|^2)$ of Schur's theorem are doubly stochastic, but not every doubly stochastic matrix has this form. Take
 $$ M = \frac12 \begin{pmatrix} 1 & 1 & 0 \\ 1 & 0 & 1 \\ 0 & 1 & 1 \end{pmatrix} , $$
-which is doubly stochastic. Let $U$ be a $3 \times 3$ matrix with $|u_{ij}|^2 = m_{ij}$. Then $u_{13} = u_{31} = 0$, so rows $1$ and $3$ of $U$ have nonzero entries in common only in column $2$. Their inner product is $\overline{u_{12}}\,u_{32}$, of absolute value $1/2$. So these rows are not orthogonal, and $U$ is not unitary. Thus $M$ is not unistochastic.
+which is doubly stochastic. Let $U$ be a $3 \times 3$ matrix with $|u_{ij}|^2 = m_{ij}$. Then $u_{13} = u_{31} = 0$, so in rows $1$ and $3$ of $U$ only the entries of column $2$ can both be nonzero. Their inner product is $\overline{u_{12}}\,u_{32}$, of absolute value $1/2$. So these rows are not orthogonal, and $U$ is not unitary. Thus $M$ is not unistochastic.
 
 ::: check chk:shor-pinching
 1. Find the pinching of $\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 5 \\ 3 & 5 & 6 \end{pmatrix}$ for the blocks of sizes $1$ and $2$, and the matrix $W$ of the proposition.

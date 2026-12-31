@@ -44,7 +44,7 @@ But $\gamma$ is not the spectrum of a sum. Each $A, B \in H_4$ satisfy
 $$ \gamma_2 + \gamma_4 \le \alpha_2 + \alpha_3 + \beta_1 + \beta_3 . $$ {#eq:shor-horn-four}
 We state @eq:shor-horn-four without proof, and Chapter 10 proves it. Here the left side is $3 + 1 = 4$, and the right side is $1 + 0 + 2 + 0 = 3$. So no $A$ and $B$ have these spectra.
 
-Why can Lidskii's theorem not give @eq:shor-horn-four? In each of the three forms of @eq:shor-three, written out as in @eq:shor-lidskii, one of the three lists enters with the indices $1, \dots, k$. In @eq:shor-horn-four the lists enter with the index sets $\{2, 4\}$, $\{2, 3\}$ and $\{1, 3\}$, and none of them is $\{1, 2\}$. Inequalities of this new kind are the subject of Chapter 10.
+So @eq:shor-horn-four does not follow from Lidskii's theorem, since $\gamma$ satisfies all three forms of @eq:shor-three and fails @eq:shor-horn-four. The shape shows the difference too. In each form, written out as in @eq:shor-lidskii, one of the three lists enters with the indices $1, \dots, k$. In @eq:shor-horn-four the index sets are $\{2, 4\}$, $\{2, 3\}$ and $\{1, 3\}$. Inequalities of this new kind are the subject of Chapter 10.
 
 ::: check chk:shor-missing
 1. For $\alpha = (2, 0)$ and $\beta = (1, -1)$, find all possible $\gamma$, and find $\theta$ in the proof that gives $\gamma = (2, 0)$.
