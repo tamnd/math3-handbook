@@ -31,7 +31,7 @@ Một tập $C \in \mathcal{E}$ là một **tập nhỏ** nếu nó thỏa mãn 
 Lấy $B = E$ trong @eq:gssc-minorization: khi đó $\varepsilon \le 1$. Trên một không gian đếm được, mỗi trạng thái đơn lẻ $x$ là tập nhỏ, với $m = 1$, $\varepsilon = 1$ và $\nu = P(x, \cdot)$. Một tập con của một tập nhỏ là tập nhỏ. Trên một không gian tổng quát, các điểm quá nhỏ để có ích, và một tập nhỏ đóng vai trò của một trạng thái. Từ mọi $x \in C$, một phần khối lượng $\varepsilon$ của phân phối của $X_m$ là cùng một độ đo $\varepsilon \nu$. @fig:gssc-kernel cho thấy phần này đối với xích AR(1).
 
 ::: figure fig:gssc-kernel {fig=c13-gssc-kernel width=0.85}
-Các mật độ của $P(x, \cdot) = \mathcal{N}(0.9x, 0.19)$ với $x = -1, 0, 1$, và hàm $g$ của @prop:gssc-ar1-small với $C = [-1, 1]$, được tô đậm. Mỗi mật độ nằm trên $g$. Diện tích phần tô đậm là $\varepsilon = 0.03895$, và $g/\varepsilon$ là phân phối $\nu$.
+Các mật độ của $P(x, \cdot) = \mathcal{N}(0.9x, 0.19)$ với $x = -1, 0, 1$, và hàm $g$ của @prop:gssc-ar1-small với $C = [-1, 1]$, được tô bóng. Mỗi mật độ nằm trên $g$. Diện tích phần tô bóng là $\varepsilon = 0.03895$, và $g/\varepsilon$ là phân phối $\nu$.
 :::
 
 ::: proposition prop:gssc-ar1-small (Các tập compact là tập nhỏ đối với AR(1)) {lean="none: the AR(1) kernel is not in Mathlib"}

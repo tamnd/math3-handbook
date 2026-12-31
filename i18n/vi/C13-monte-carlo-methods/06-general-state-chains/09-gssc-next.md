@@ -17,7 +17,7 @@ $$ \frac{1}{n} \sum_{k=0}^{n-1} f(X_k) \to \frac12 \int_0^1 f(y) \, dy + \frac12
 Xích này cũng thỏa mãn các giả thiết của Mục 6.6 với $C = [0, 1]$: $P(x, \cdot)$ là phân phối đều trên $[2, 3]$ với mọi $x \in C$, và thời điểm quay lại $C$ là $2$. Không lũy thừa $P^m$ nào thỏa mãn điều kiện Doeblin, vì $P^m(x, \cdot)$ và $P^m(x', \cdot)$ nằm trên các đoạn khác nhau khi $x \in [0, 1]$ và $x' \in [2, 3]$. @fig:gssc-periodic cho thấy một quỹ đạo và trung bình chạy của nó.
 
 ::: figure fig:gssc-periodic {fig=c13-gssc-periodic width=0.95}
-(a) 30 bước đầu của xích trên $[0, 1] \cup [2, 3]$ xuất phát từ $X_0 = 0.5$; quỹ đạo nhảy giữa hai dải tô đậm ở mỗi bước. (b) Trung bình chạy của $X_k$ trên 2000 bước theo $\log_{10} n$, với giới hạn $\pi(f) = \frac32$ cho $f(x) = x$.
+(a) 30 bước đầu của xích trên $[0, 1] \cup [2, 3]$ xuất phát từ $X_0 = 0.5$; quỹ đạo nhảy giữa hai dải tô bóng ở mỗi bước. (b) Trung bình chạy của $X_k$ trên 2000 bước theo $\log_{10} n$, với giới hạn $\pi(f) = \frac32$ cho $f(x) = x$.
 :::
 
 ## Tính không tuần hoàn
@@ -32,11 +32,11 @@ Cho $P$ có một xác suất bất biến $\pi$. Hạch $P$ là *tuần hoàn* 
 Cho σ-đại số $\mathcal{E}$ là sinh đếm được. Cho $P$ là hồi quy Harris và không tuần hoàn, với một xác suất bất biến $\pi$. Khi đó $d_{TV}(P^n(x, \cdot), \pi) \to 0$ khi $n \to \infty$, với mọi $x \in E$.
 :::
 
-Roberts và Rosenthal chứng minh giới hạn này với $\pi$-hầu mọi $x$ cho một xích φ-tối giản không tuần hoàn [@robertsrosenthal2004, Theorem 4], và họ lưu ý rằng tính hồi quy Harris cho giới hạn đó với mọi $x$. Trong sách của Meyn và Tweedie, nó là một phần của định lý ergodic không tuần hoàn [@meyntweedie1993, Theorem 13.0.1], với khái niệm chu kỳ của Meyn và Tweedie. Roberts và Rosenthal lưu ý rằng định nghĩa tính không tuần hoàn của họ là đủ cho các xích φ-tối giản có một phân phối bất biến, và dẫn tới [@meyntweedie1993, Theorem 5.4.4]. Chứng minh lại dùng một phép ghép cặp hai bản sao, nhưng bây giờ chúng chỉ gặp nhau tại một thời điểm ngẫu nhiên mà phần đuôi của nó không có cận nào. Dưới các giả thiết của Mục 6.6, xích là hồi quy Harris với một xác suất bất biến, nên định lý áp dụng được khi xích không tuần hoàn.
+Roberts và Rosenthal chứng minh giới hạn này với $\pi$-hầu mọi $x$ cho một xích φ-tối giản không tuần hoàn [@robertsrosenthal2004, Theorem 4], và họ lưu ý rằng tính hồi quy Harris cho giới hạn đó với mọi $x$. Trong sách của Meyn và Tweedie, nó là một phần của định lý ergodic không tuần hoàn [@meyntweedie1993, Theorem 13.0.1], với khái niệm chu kỳ tuần hoàn của Meyn và Tweedie. Roberts và Rosenthal lưu ý rằng định nghĩa tính không tuần hoàn của họ là đủ cho các xích φ-tối giản có một phân phối bất biến, và dẫn chiếu tới [@meyntweedie1993, Theorem 5.4.4]. Chứng minh lại dùng một phép ghép cặp hai bản sao, nhưng bây giờ chúng chỉ gặp nhau tại một thời điểm ngẫu nhiên mà phần đuôi của nó không có cận nào. Dưới các giả thiết của Mục 6.6, xích là hồi quy Harris với một xác suất bất biến, nên định lý áp dụng được khi xích không tuần hoàn.
 
 ## Những gì tiếp theo
 
-Chương 7 đảo ngược câu hỏi. Ở đó $\pi$ được cho trước, chẳng hạn như một mật độ đã biết sai khác một hằng số, và ta dựng một hạch $P$ với $\pi P = \pi$ dễ mô phỏng: thuật toán Metropolis và bộ lấy mẫu Gibbs. Tính khả nghịch cho ngay tính bất biến. Một mật độ bị chặn dưới cho các tập nhỏ, và khi đó định lý ergodic của chương này nói rằng các trung bình của quỹ đạo mô phỏng ước lượng $\pi(f)$. Chương 8 hỏi nhanh đến mức nào. Các hàm độ trôi, như trong Mục 6.7, và các phép ghép cặp, như trong Mục 6.8, cho các tốc độ cho phân phối của $X_n$ và một định lý giới hạn trung tâm cho các trung bình.
+Chương 7 đảo ngược câu hỏi. Ở đó $\pi$ được cho trước, chẳng hạn như một mật độ đã biết sai khác một hằng số, và ta dựng một hạch $P$ với $\pi P = \pi$ dễ mô phỏng: thuật toán Metropolis và bộ lấy mẫu Gibbs. Tính khả nghịch cho ngay tính bất biến. Một mật độ bị chặn dưới cho các tập nhỏ, và khi đó định lý ergodic của chương này nói rằng các trung bình của quỹ đạo mô phỏng ước lượng $\pi(f)$. Chương 8 hỏi nhanh đến mức nào. Các hàm độ trôi, như trong Mục 6.7, và các phép ghép cặp, như trong Mục 6.8, cho các tốc độ đối với phân phối của $X_n$ và một định lý giới hạn trung tâm cho các trung bình.
 
 ::: check chk:gssc-next
 

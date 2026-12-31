@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="162.03pt" viewBox="0 0 373.66 162.03">
 <!-- figure c13-gssc-doeblin from figs/C13/c13-gssc-doeblin.py, function draw; fig:gssc-doeblin -->
-<metadata id="m3-figure">{"name": "c13-gssc-doeblin", "source": "figs/C13/c13-gssc-doeblin.py", "function": "draw", "labels": ["fig:gssc-doeblin"], "sha256": "1115d2bae210f6f0e28edd51badd6c4919cbae73c69a62947a8c1773f28cb548", "alt": "Hai khung. Bên trái: hai quỹ đạo gồm 8 bước trên đoạn từ 0 đến 1, một quỹ đạo từ 0 và một quỹ đạo từ 1; chúng đi riêng trong 3 bước, nhập vào nhau tại thời điểm 4 rồi chạy như một quỹ đạo. Bên phải: hai đường thẳng đi xuống trên thang logarit với n từ 1 đến 6; khoảng cách chính xác bắt đầu tại 0.05 và giảm nhanh hơn cận, vốn bắt đầu tại 1/12."}</metadata>
+<metadata id="m3-figure">{"name": "c13-gssc-doeblin", "source": "figs/C13/c13-gssc-doeblin.py", "function": "draw", "labels": ["fig:gssc-doeblin"], "sha256": "1115d2bae210f6f0e28edd51badd6c4919cbae73c69a62947a8c1773f28cb548", "alt": "Hai khung. Bên trái: hai quỹ đạo gồm 8 bước trên đoạn từ 0 đến 1, một quỹ đạo từ 0 và một quỹ đạo từ 1; chúng đi riêng trong 3 bước, nhập vào nhau tại thời điểm 4 rồi chạy như một quỹ đạo. Bên phải: hai đường thẳng đi xuống trên thang lôgarit với n từ 1 đến 6; khoảng cách chính xác bắt đầu tại 0.05 và giảm nhanh hơn cận, vốn bắt đầu tại 1/12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

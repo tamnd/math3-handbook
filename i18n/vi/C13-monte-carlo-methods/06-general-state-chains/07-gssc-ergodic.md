@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bảng của @sec:gssc-opening cho thấy các trung bình dọc theo một quỹ đạo của xích AR(1) tiến gần tới $\pi(f)$. Bây giờ ta chứng minh rằng điều này xảy ra với mọi $f$ khả tích và từ mọi điểm xuất phát, dưới các giả thiết (H1), (H2) và (H3) của @sec:gssc-harris. Sau đó ta đưa ra một phép thử cho (H2) và (H3) bằng một hàm giảm theo trung bình ở ngoài $C$, và ta áp dụng nó cho xích AR(1).
+Bảng của @sec:gssc-opening cho thấy các trung bình dọc theo một quỹ đạo của xích AR(1) tiến gần tới $\pi(f)$. Bây giờ ta chứng minh rằng điều này xảy ra với mọi $f$ khả tích và từ mọi điểm xuất phát, dưới các giả thiết (H1), (H2) và (H3) của @sec:gssc-harris. Sau đó ta đưa ra một tiêu chuẩn cho (H2) và (H3) bằng một hàm giảm theo trung bình ở ngoài $C$, và ta áp dụng nó cho xích AR(1).
 
 ::: theorem thm:gssc-ergodic-theorem (Định lý ergodic cho xích Harris) {lean="none: the split chain and the cycles are not in Mathlib"}
 Giả sử có (H1), (H2) và (H3), và cho $\pi$ là xác suất bất biến của @thm:gssc-invariant-from-cycles. Khi đó với mọi $f \in L^1(\pi)$ và mọi phân phối $\mu$ trên $E$,
@@ -22,7 +22,7 @@ $$ \frac{1}{n} \sum_{k=0}^{n-1} f(X_k) \to \pi(f) \qquad \mathbb{P}_\mu\text{-h�
 
 *Bước 2: các tổng trên chu kỳ.* Theo Bước 3 của chứng minh @thm:gssc-invariant-from-cycles, xích tách thăm $\alpha$ vô số lần, và @prop:gssc-cycles-iid áp dụng được. Cho
 $$ Z_k = \sum_{n = T_k}^{T_{k+1} - 1} f(X_n) , \qquad k \ge 0 , $$
-là tổng của $f$ trên chu kỳ $\mathsf{C}_k$. Mỗi $Z_k$ là một tổng hữu hạn, nên $Z_0 < \infty$ hầu chắc chắn. Các cặp $(L_k, Z_k)$ với $k \ge 1$ là i.i.d., với phân phối của $(T_1, Z_0)$ dưới $\check{\mathbb{P}}_{\check{\nu}}$. Cho $\lambda = m \pi$ là độ đo ở Bước 4 của chứng minh đó. Với một hàm chỉ tiêu $f = \mathbf{1}_A$, định nghĩa của $\lambda$ cho $\check{\mathbb{E}}_{\check{\nu}}[Z_0] = \lambda(A)$. Nhờ tính tuyến tính, điều này mở rộng cho các hàm đơn giản, và nhờ hội tụ đơn điệu, cho mọi $f \ge 0$ đo được. Vậy
+là tổng của $f$ trên chu kỳ $\mathsf{C}_k$. Mỗi $Z_k$ là một tổng hữu hạn, nên $Z_0 < \infty$ hầu chắc chắn. Các cặp $(L_k, Z_k)$ với $k \ge 1$ là i.i.d., với phân phối của $(T_1, Z_0)$ dưới $\check{\mathbb{P}}_{\check{\nu}}$. Cho $\lambda = m \pi$ là độ đo ở Bước 4 của chứng minh đó. Với một hàm chỉ thị $f = \mathbf{1}_A$, định nghĩa của $\lambda$ cho $\check{\mathbb{E}}_{\check{\nu}}[Z_0] = \lambda(A)$. Nhờ tính tuyến tính, điều này mở rộng cho các hàm đơn giản, và nhờ hội tụ đơn điệu, cho mọi $f \ge 0$ đo được. Vậy
 $$ \check{\mathbb{E}}[Z_1] = \check{\mathbb{E}}_{\check{\nu}}[Z_0] = m \pi(f) < \infty , \qquad \check{\mathbb{E}}[L_1] = m < \infty . $$
 
 *Bước 3: số chu kỳ.* Cho $N(n) = \max\{k \ge 0 : T_k \le n\}$, tức là số thời điểm tái sinh trong $\{1, \ldots, n\}$. Các thời điểm $S_j = L_1 + \cdots + L_j$ tạo thành một quá trình đổi mới với các khoảng cách $L_j \ge 1$ và trung bình $m$ (@def:renw-process), và $T_{j+1} = T_1 + S_j$. Cho $N'_t$ là quá trình đếm @eq:renw-count của nó. Với $n \ge T_1$, ta có $N(n) = 1 + N'_{n - T_1}$. Vì $T_1$ hữu hạn, @eq:renw-rate cho
@@ -40,7 +40,7 @@ Bước 4 là nửa hầu chắc chắn của đổi mới có thưởng: phần
 
 Cận (H3) chỉ được dùng qua $m < \infty$. Không có nó, các chu kỳ vẫn có thể là i.i.d. trong khi độ dài trung bình của chúng là vô hạn. Khi đó $N(n)/n \to 0$, và các trung bình không nhất thiết dần tới giá trị của một xác suất bất biến nào (@exr:gssc-null-recurrent). Định lý cũng không cần tính không tuần hoàn: một xích luân phiên giữa hai tập vẫn có các trung bình hội tụ. @sec:gssc-next quay lại điểm này.
 
-## Một phép thử bằng hàm độ trôi
+## Một tiêu chuẩn bằng hàm độ trôi
 
 Các điều kiện (H2) và (H3) nói về các thời điểm quay lại, vốn khó tính. Bổ đề sau thay chúng bằng một bước của hạch. Đó là lập luận của tiêu chuẩn Foster trong P4, viết cho một không gian tổng quát.
 

@@ -16,7 +16,7 @@ $$ P(x, B) \ge \varepsilon \, \nu(B) \quad \text{với mọi } x \in C \text{ v�
 
 Ngoài $C$ không có gì để tách. Trên $C$, ta viết $P(x, \cdot)$ thành một hỗn hợp của $\nu$ và phần còn lại. *Hạch phần dư* là
 $$ R(x, B) = \frac{P(x, B) - \varepsilon \nu(B)}{1 - \varepsilon} \quad \text{với } x \in C , \qquad R(x, B) = P(x, B) \quad \text{với } x \notin C . $$
-Nó là một hạch Markov (@exr:gssc-residual-kernel), và $P(x, \cdot) = \varepsilon \nu + (1 - \varepsilon) R(x, \cdot)$ với $x \in C$. Vậy một bước từ $x \in C$ có thể được thực hiện trong hai giai đoạn. Trước hết, tung một đồng xu $Y$ với $\mathbb{P}(Y = 1) = \varepsilon$. Trên $Y = 1$, rút trạng thái kế tiếp từ $\nu$, và trên $Y = 0$, rút nó từ $R(x, \cdot)$. @fig:gssc-splitting cho thấy hai nhánh.
+Nó là một hạch Markov (@exr:gssc-residual-kernel), và $P(x, \cdot) = \varepsilon \nu + (1 - \varepsilon) R(x, \cdot)$ với $x \in C$. Vậy một bước từ $x \in C$ có thể được thực hiện trong hai giai đoạn. Trước hết, tung một đồng xu $Y$ với $\mathbb{P}(Y = 1) = \varepsilon$. Khi $Y = 1$, rút trạng thái kế tiếp từ $\nu$, và khi $Y = 0$, rút nó từ $R(x, \cdot)$. @fig:gssc-splitting cho thấy hai nhánh.
 
 ::: figure fig:gssc-splitting {fig=c13-gssc-splitting width=0.9}
 Một bước của xích tách. Trong $C$, đồng xu $Y_n$ chọn giữa $\nu$, vốn không phụ thuộc vào $X_n$, và hạch phần dư $R(X_n, \cdot)$. Ngoài $C$, đồng xu là $0$ và bước đi dùng $P$. Sau bước đi, một đồng xu mới $Y_{n+1}$ được tung nếu $X_{n+1} \in C$.
@@ -60,7 +60,7 @@ $$ \check{\mathbb{E}}[G \, h(\check{X}_n)] = \check{\mathbb{E}}[G \, \check{P}h(
 
 *Phần 1.* Ta chỉ ra bằng quy nạp theo $n$ rằng $\check{\mathbb{E}}[f_0(X_0) \cdots f_n(X_n)] = \mathbb{E}_\mu[f_0(X_0) \cdots f_n(X_n)]$ với mọi $f_0, \ldots, f_n$ đo được bị chặn trên $E$. Với $n = 0$, cả hai vế là $\int f_0 \, d\mu$. Giả sử khẳng định đúng với $n$, và cho $G = f_0(X_0) \cdots f_{n-1}(X_{n-1})$. Theo tính Markov, $\check{\mathbb{E}}[G f_n(X_n) f_{n+1}(X_{n+1})] = \check{\mathbb{E}}[G \, h(\check{X}_n)]$ với $h(x, y) = f_n(x) \, Q f_{n+1}(x, y)$. Theo @eq:gssc-mixture, $\beta h = f_n \cdot P f_{n+1}$. Phần 2 và khẳng định với $n$ cho
 $$ \check{\mathbb{E}}[G \, h(\check{X}_n)] = \check{\mathbb{E}}[G \, f_n(X_n) P f_{n+1}(X_n)] = \mathbb{E}_\mu[G \, f_n(X_n) P f_{n+1}(X_n)] = \mathbb{E}_\mu[G \, f_n(X_n) f_{n+1}(X_{n+1})] , $$
-trong đó bước cuối là tính Markov của $P$-xích. Với các hàm chỉ tiêu $f_k = \mathbf{1}_{B_k}$, điều này cho các phân phối @eq:mkv-fdd, và chúng xác định phân phối trên $E^{\mathbb{N}}$ theo @thm:mkv-ionescu-tulcea.
+trong đó bước cuối là tính Markov của $P$-xích. Với các hàm chỉ thị $f_k = \mathbf{1}_{B_k}$, điều này cho các phân phối @eq:mkv-fdd, và chúng xác định phân phối trên $E^{\mathbb{N}}$ theo @thm:mkv-ionescu-tulcea.
 
 *Phần 3.* Ánh xạ $u(\check{x}) = \check{\mathbb{E}}_{\check{x}}[F]$ đo được (@def:mkv-canonical). Theo tính Markov đơn giản @eq:mkv-simple-markov tại thời điểm $n + 1$ rồi tính Markov tại thời điểm $n$,
 $$ \check{\mathbb{E}}[F \circ \theta_{n+1} ; A \cap \{\check{X}_n \in \alpha\}] = \check{\mathbb{E}}[\check{P}u(\check{X}_n) ; A \cap \{\check{X}_n \in \alpha\}] . $$
@@ -70,7 +70,7 @@ Trên $\alpha$, $\check{P}u = \int u \, d\check{\nu} = \check{\mathbb{E}}_{\chec
 Quá trình $(X_n)$ là một $P$-xích đối với lọc của chính nó, nhưng không phải đối với $(\check{\mathcal{F}}_n)$: đồng xu $Y_n$ cho biết một điều gì đó về $X_{n+1}$. Ta cũng cần xích xuất phát từ một điểm cố định $\check{x} \in \check{E}$. Vì $\check{P}(\check{x}, \cdot)$ là phân phối $Q(\check{x}, \cdot)$ theo sau bởi một đồng xu, tính Markov tại thời điểm $1$ và Phần 1 cho:
 $$ \text{dưới } \check{\mathbb{P}}_{\check{x}}, \ (X_{1+n})_{n \ge 0} \text{ có phân phối } \mathbb{P}_{Q(\check{x}, \cdot)} . $$ {#eq:gssc-restart}
 
-Với xích AR(1) và $C = [-1, 1]$, chương trình rút từ $\nu$ bằng phương pháp loại bỏ: nó rút một biến chuẩn tắc $Z$ cho đến khi $|Z| > |\rho|/s$, và trả về $\operatorname{sign}(Z)(s|Z| - |\rho|)$. Nó rút từ $R(x, \cdot)$ bằng cách rút $y$ từ $P(x, \cdot)$ và giữ $y$ với xác suất $1 - g(y)/p(x, y)$, trong đó $p(x, \cdot)$ là mật độ của $P(x, \cdot)$. Phép kiểm `TestSplitMixtureIsP` kiểm tra @eq:gssc-mixture tại $x = 0.7$ bằng trung bình và phương sai của hỗn hợp.
+Với xích AR(1) và $C = [-1, 1]$, chương trình rút từ $\nu$ bằng phương pháp loại bỏ: nó rút một biến chuẩn tắc $Z$ cho đến khi $|Z| > |\rho|/s$, và trả về $\operatorname{sign}(Z)(s|Z| - |\rho|)$. Nó rút từ $R(x, \cdot)$ bằng cách rút $y$ từ $P(x, \cdot)$ và giữ $y$ với xác suất $1 - g(y)/p(x, y)$, trong đó $p(x, \cdot)$ là mật độ của $P(x, \cdot)$. Bài kiểm thử `TestSplitMixtureIsP` kiểm tra @eq:gssc-mixture tại $x = 0.7$ bằng trung bình và phương sai của hỗn hợp.
 
 ::: check chk:gssc-splitting
 

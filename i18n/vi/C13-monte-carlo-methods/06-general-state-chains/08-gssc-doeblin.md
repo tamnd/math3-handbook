@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý ergodic kiểm soát các trung bình dọc theo một quỹ đạo. Nó không nói gì về chính phân phối của $X_n$. Khi điều kiện chặn dưới đúng trên toàn bộ không gian, các đồng xu của @sec:gssc-splitting cho ta nhiều hơn hẳn: phân phối của $X_n$ hội tụ tới $\pi$ với tốc độ cấp số nhân, từ mọi điểm xuất phát, với một hằng số tường minh.
+Định lý ergodic kiểm soát các trung bình dọc theo một quỹ đạo. Nó không nói gì về chính phân phối của $X_n$. Khi điều kiện chặn dưới đúng trên toàn bộ không gian, các đồng xu của @sec:gssc-splitting cho ta nhiều hơn hẳn: phân phối của $X_n$ hội tụ tới $\pi$ với tốc độ hình học, từ mọi điểm xuất phát, với một hằng số tường minh.
 
 ::: definition def:gssc-doeblin-condition (Điều kiện Doeblin) {lean="none: a definition of this chapter with no counterpart in Mathlib"}
 Một hạch Markov $P$ trên $(E, \mathcal{E})$ thỏa mãn **điều kiện Doeblin** nếu tồn tại $m \ge 1$, $\varepsilon \in (0, 1]$ và một xác suất $\nu$ với
@@ -15,7 +15,7 @@ $$ P^m(x, B) \ge \varepsilon \, \nu(B) \quad \text{với mọi } x \in E \text{ 
 
 Như vậy toàn bộ không gian là một tập nhỏ. Xích AR(1) không thỏa mãn điều kiện này. Lấy $a$ với $\nu([-a, a]) > 0$; với mỗi $m$ cố định, $P^m(x, [-a, a]) \to 0$ khi $|x| \to \infty$ (@exr:gssc-ar1-two-step).
 
-Trên một không gian tổng quát, ta lấy cận trên đúng theo $B \in \mathcal{E}$ trong @def:total-variation: $d_{TV}(\mu, \mu') = \sup_{B \in \mathcal{E}} |\mu(B) - \mu'(B)|$. Ta cần hai sự kiện. Thứ nhất, cho $(X, X')$ là các phần tử ngẫu nhiên của $E$ với các phân phối $\mu$ và $\mu'$, và cho $X = X'$ trên một biến cố $G$. Chứng minh của @lem:coupling-inequality, với $G^c$ thay cho $\{X \ne X'\}$, cho
+Trên một không gian tổng quát, ta lấy cận trên đúng theo $B \in \mathcal{E}$ trong @def:total-variation: $d_{TV}(\mu, \mu') = \sup_{B \in \mathcal{E}} |\mu(B) - \mu'(B)|$. Ta cần hai kết quả. Thứ nhất, cho $(X, X')$ là các phần tử ngẫu nhiên của $E$ với các phân phối $\mu$ và $\mu'$, và cho $X = X'$ trên một biến cố $G$. Chứng minh của @lem:coupling-inequality, với $G^c$ thay cho $\{X \ne X'\}$, cho
 $$ d_{TV}(\mu, \mu') \le \mathbb{P}(G^c) . $$ {#eq:gssc-coupling}
 Thứ hai, với $h$ đo được có $0 \le h \le 1$, viết $h = \int_0^1 \mathbf{1}_{\{h > t\}} \, dt$. Theo định lý Fubini, $\mu(h) - \mu'(h) = \int_0^1 (\mu - \mu')(\{h > t\}) \, dt$, nên
 $$ |\mu(h) - \mu'(h)| \le d_{TV}(\mu, \mu') . $$ {#eq:gssc-tv-functions}
@@ -59,7 +59,7 @@ và @eq:gssc-doeblin đúng với $m = 1$ và $\nu = g/\varepsilon$. Mật độ
 Tốc độ thật $0.05465$ tốt hơn tốc độ $1/12 = 0.0833$ của cận. Cận cho hai điểm xuất phát là chặt tại $n = 1$: các mật độ của $P(0, \cdot)$ và $P(1, \cdot)$ là $1$ và $(1 + y)/(3/2)$, nên $d_{TV}(P(0, \cdot), P(1, \cdot)) = \int_0^{1/2} \frac{1/2 - y}{3/2} \, dy = 1/12 = 1 - \varepsilon$. @fig:gssc-doeblin cho thấy một cặp được ghép và hai tốc độ.
 
 ::: figure fig:gssc-doeblin {fig=c13-gssc-doeblin width=0.95}
-(a) Hai bản sao của xích trên $[0, 1]$ xuất phát từ $0$ và từ $1$, được vẽ với điều kiện ba đồng xu đầu tiên ra mặt sấp, một biến cố có xác suất $12^{-3}$. Cho đến thời điểm $3$, mỗi bản sao di chuyển theo hạch phần dư của riêng nó. Đồng xu thứ tư ra mặt ngửa, nên tại thời điểm $4$, cả hai bản sao nhận cùng một lần rút từ $\nu$, và sau đó chúng di chuyển cùng nhau. (b) Giá trị chính xác của $d_{TV}(P^n(0, \cdot), \pi)$ và cận $12^{-n}$, trên thang logarit.
+(a) Hai bản sao của xích trên $[0, 1]$ xuất phát từ $0$ và từ $1$, được vẽ với điều kiện ba đồng xu đầu tiên ra mặt sấp, một biến cố có xác suất $12^{-3}$. Cho đến thời điểm $3$, mỗi bản sao di chuyển theo hạch phần dư của riêng nó. Đồng xu thứ tư ra mặt ngửa, nên tại thời điểm $4$, cả hai bản sao nhận cùng một lần rút từ $\nu$, và sau đó chúng di chuyển cùng nhau. (b) Giá trị chính xác của $d_{TV}(P^n(0, \cdot), \pi)$ và cận $12^{-n}$, trên thang lôgarit.
 :::
 
 ::: check chk:gssc-doeblin
