@@ -4,7 +4,7 @@ title: Alternants
 
 Now fix $n \ge 1$ and work with polynomials in $x_1, \dots, x_n$. A polynomial is symmetric if each exchange of two variables leaves it unchanged. It is skew-symmetric if each exchange of two variables changes its sign. Determinants give skew-symmetric polynomials, because an exchange of two variables exchanges two rows.
 
-::: definition def:schf-alternant (Alternant) {lean="none: Matrix.det of the matrix x_i^{α_j} is available, but the theory of alternants is not in Mathlib"}
+::: definition def:schf-alternant (Alternant) {lean="none: Matrix.det of the matrix of the powers of the x_i is available, but the theory of alternants is not in Mathlib"}
 For $\alpha = (\alpha_1, \dots, \alpha_n) \in \mathbb{N}^n$ the **alternant** $a_\alpha$ is the determinant of size $n$
 
 $$ a_\alpha = \det \bigl( x_i^{\alpha_j} \bigr)_{i, j = 1}^{n} = \sum_{\sigma \in S_n} \operatorname{sgn}(\sigma) \prod_{j=1}^{n} x_{\sigma(j)}^{\alpha_j} . $$ {#eq:schf-alternant}
@@ -33,7 +33,7 @@ In $n$ variables over $\mathbb{Z}$:
 :::
 
 ::: proof
-Let $F = \sum_\beta c_\beta x^\beta$ be skew-symmetric. If $\beta'$ comes from $\beta$ by an exchange of the entries in the places $i$ and $j$, then the exchange of $x_i$ and $x_j$ shows $c_{\beta'} = -c_\beta$. If $\beta_i = \beta_j$, then $\beta' = \beta$ and so $c_\beta = 0$.
+Let $F = \sum_\beta c_\beta x^\beta$ be skew-symmetric. Let $\beta'$ come from $\beta$ by the exchange of the entries in the places $i$ and $j$. The exchange of $x_i$ and $x_j$ shows $c_{\beta'} = -c_\beta$. If $\beta_i = \beta_j$, then $\beta' = \beta$ and so $c_\beta = 0$.
 
 1. Each $\beta$ with distinct entries is a rearrangement of exactly one strictly decreasing $\lambda + \delta$. By the rule above, the coefficient of $x^{\sigma(\lambda+\delta)}$ in $F$ is $\operatorname{sgn}(\sigma) c_{\lambda + \delta}$, and by @eq:schf-alternant the same holds in $c_{\lambda+\delta} a_{\lambda+\delta}$. So $F - \sum_\lambda c_{\lambda+\delta} a_{\lambda+\delta}$ has no monomial with distinct exponents, and no monomial with two equal exponents either. It is $0$. The alternants are independent, because $a_{\lambda+\delta}$ contains $x^{\lambda + \delta}$ with coefficient $1$ and different $\lambda$ give disjoint sets of monomials.
 2. Fix $i < j$ and put $x_i = x_j$ in $F$. The result $F_0$ does not change when we exchange $x_i$ and $x_j$, but $F$ changes its sign, so $F_0 = -F_0$ and $F_0 = 0$. By the factor theorem (@prop:pring-factor-theorem) over the ring of the other variables, $x_i - x_j$ divides $F$. The factors $x_i - x_j$ have degree $1$, so they are irreducible, and no two of them differ by a unit. Since $\mathbb{Z}[x_1, \dots, x_n]$ is a UFD (@cor:pring-z-ufd), their product $a_\delta$ divides $F$. Write $F = a_\delta g$. An exchange of two variables changes the sign of $F$ and of $a_\delta$, so it leaves $g$ unchanged, because the ring is a domain. So $g$ is symmetric. Conversely, $a_\delta g$ is skew-symmetric for symmetric $g$.
@@ -77,7 +77,7 @@ For $e_k$ the sum in @eq:schf-alternant-product runs over the $\beta \in \{0, 1\
 
 $$ \gamma_i - \gamma_{i+1} = (\mu_i - \mu_{i+1}) + 1 + \beta_i - \beta_{i+1} \ge 0 + 1 + 0 - 1 = 0 , $$
 
-so the entries of $\gamma$ stay weakly decreasing. If two neighbors are equal, then $a_\gamma = 0$. Otherwise $\gamma$ is strictly decreasing, so $\gamma = \lambda + \delta$ with the partition $\lambda = \mu + \beta$. Since $\beta$ has entries $0$ and $1$, the shape $\lambda/\mu$ has at most one cell in each row: it is a vertical strip of $k$ cells. Conversely, each such $\lambda$ with $\ell(\lambda) \le n$ gives $\beta = \lambda - \mu \in \{0, 1\}^n$.
+so the entries of $\gamma$ stay weakly decreasing. If two neighbors are equal, then $a_\gamma = 0$. Otherwise $\gamma$ is strictly decreasing, so $\gamma = \lambda + \delta$ with the partition $\lambda = \mu + \beta$. Since $\beta$ has entries $0$ and $1$, the shape $\lambda/\mu$ has at most one cell in each row. So it is a vertical strip of $k$ cells. Conversely, each such $\lambda$ with $\ell(\lambda) \le n$ gives $\beta = \lambda - \mu \in \{0, 1\}^n$.
 :::
 
 @fig:schf-involution shows the pair for $k = 3$. Before the exchange, $\beta = (0, 0, 3)$ and row $3$ of $\mu + \beta$ has $3$ cells, more than the $1$ cell of row $2$ of $\mu$. After the exchange, $\beta' = (0, 1, 2)$, and row $3$ is still too long.

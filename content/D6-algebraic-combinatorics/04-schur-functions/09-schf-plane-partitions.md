@@ -2,7 +2,7 @@
 title: Boxes in a corner
 ---
 
-A plane partition in the $a \times b \times c$ box (@def:lgv-plane-partition) is an $a \times b$ array $\pi$ of integers from $0$ to $c$ that decrease weakly along the rows and down the columns. Put $\pi_{ij}$ cubes on the square $(i, j)$ of the floor. Then the cubes form a pile in the corner of the box, and its volume is $\lvert \pi \rvert = \sum_{i,j} \pi_{ij}$. D2 counted these piles with @thm:lgv-macmahon-box. Now we count them by volume.
+A plane partition in the $a \times b \times c$ box (@def:lgv-plane-partition) is an $a \times b$ array $\pi$ of integers from $0$ to $c$. Its entries decrease weakly along the rows and down the columns. Put $\pi_{ij}$ cubes on the square $(i, j)$ of the floor. Then the cubes form a pile in the corner of the box, and its volume is $\lvert \pi \rvert = \sum_{i,j} \pi_{ij}$. D2 counted these piles with @thm:lgv-macmahon-box. Now we count them by volume.
 
 The count comes from a bijection with tableaux of the rectangle $(b^a)$, the shape with $a$ rows of length $b$. We first carry it out on one example. Let $a = b = c = 2$ and
 
@@ -54,7 +54,7 @@ So the $20$ piles in this box have the volumes $0$ to $8$, with the numbers $1, 
 
 ## All plane partitions
 
-A plane partition without a box is an array $(\pi_{ij})_{i, j \ge 1}$ of integers $\pi_{ij} \ge 0$, with only finitely many $\pi_{ij} \ne 0$, that decrease weakly along the rows and down the columns.
+A plane partition without a box is an array $(\pi_{ij})_{i, j \ge 1}$ of integers $\pi_{ij} \ge 0$ with only finitely many $\pi_{ij} \ne 0$. Its entries decrease weakly along the rows and down the columns.
 
 ::: corollary cor:schf-macmahon (MacMahon's generating function) {lean="none: rests on the box formula and on limits of power series"}
 In $\mathbb{Z}[\![q]\!]$,

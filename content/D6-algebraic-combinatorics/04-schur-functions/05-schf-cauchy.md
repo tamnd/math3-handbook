@@ -38,8 +38,6 @@ For each $d \ge 0$:
 4. Expand both functions by part 3 and use part 1.
 :::
 
-In degree $2$ the corollary gives back the basis of @sec:hinn-orthonormal. There $s_{(2)} = h_2$ and $s_{(1,1)} = e_2$, because the tableaux of one row are the multisets and those of one column are the sets. Part 3 says $h_{(1,1)} = s_{(2)} + s_{(1,1)}$, and indeed $h_1^2 = h_2 + e_2$.
-
 By @eq:hinn-transition, $\langle h_\mu, h_\nu \rangle = N_{\mu\nu}$ is the number of contingency tables with row sums $\mu$ and column sums $\nu$. So part 4 says that these tables are as many as the pairs of tableaux of one shape, with the weights $\mu$ and $\nu$. For $\mu = \nu = (1^d)$ the tables are the permutation matrices, and the count is $d! = \sum_{\lambda \vdash d} (f^\lambda)^2$, where $f^\lambda = K_{\lambda, (1^d)}$ counts the standard tableaux. Chapter 6 gives a bijection behind this count.
 
 ::: check chk:schf-cauchy

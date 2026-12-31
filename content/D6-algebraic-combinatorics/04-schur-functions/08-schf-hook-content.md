@@ -77,6 +77,16 @@ Step 4. Let $\ell(\lambda) > n$. Then $s_\lambda(x_1, \dots, x_n) = 0$ by @lem:s
 The package checks the formula against the count of tableaux. It forms both sides as polynomials in $q$.
 
 ```go file=examples/D6/schur/hooks.go region=hook-content
+num := make(QPoly, lam.N()+1)
+num[lam.N()] = 1
+den := QPoly{1}
+for i := 1; i <= len(lam); i++ {
+    for j := 1; j <= lam.Part(i); j++ {
+        num = num.Mul(QInt(n + j - i)) // the content of (i, j) is j - i
+        den = den.Mul(QInt(lam.Hook(i, j)))
+    }
+}
+q, ok := num.Div(den)
 ```
 
 ::: corollary cor:schf-stable-hook (Two specializations) {lean="none: rests on the hook-content formula"}

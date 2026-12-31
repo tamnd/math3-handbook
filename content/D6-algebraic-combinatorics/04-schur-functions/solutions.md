@@ -55,7 +55,7 @@ title: Solutions
 ::: answer chk:schf-plane-partitions
 1. The turn gives the rows $0, 1$ and $1, 1$. Adding $1$ to row $1$ and $2$ to row $2$ gives the tableau with rows $1, 2$ and $3, 3$. Its weight is $q^{0 + 1 + 2 + 2} = q^5 = q^{\lvert \pi \rvert + n(\lambda)}$, with $\lvert \pi \rvert = 3$ and $n(\lambda) = 2$.
 2. For $a = b = 1$ the formula gives $[c + 1] = 1 + q + \dots + q^c$. It counts the piles of $0, 1, \dots, c$ cubes on one cell, one pile of each volume.
-3. The plane partitions of $3$ are the rows $3$, and $2, 1$, and $1, 1, 1$; the columns $2 \mid 1$ and $1 \mid 1 \mid 1$; and the shape with the rows $1, 1$ and $1$.
+3. The plane partitions of $3$ with one row are $3$, then $2, 1$ and $1, 1, 1$. Those with one column are $2 \mid 1$ and $1 \mid 1 \mid 1$. The sixth one has the two rows $1, 1$ and $1$.
 :::
 
 ## Exercises
@@ -149,7 +149,7 @@ Rows $0$ and $1$ of the matrix are equal, and the two indices are different. The
 
 ```lean
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.Data.Matrix.Notation
+import Mathlib.LinearAlgebra.Matrix.Notation
 
 open Matrix
 

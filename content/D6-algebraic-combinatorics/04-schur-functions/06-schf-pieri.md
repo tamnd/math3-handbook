@@ -13,7 +13,7 @@ Let $\mu$ be a partition and $k \ge 0$. In $\Lambda$,
 
 $$ s_\mu \, h_k = \sum_{\lambda} s_\lambda , \qquad s_\mu \, e_k = \sum_{\nu} s_\nu , $$ {#eq:schf-pieri}
 
-where $\lambda$ runs over the partitions for which $\lambda/\mu$ is a horizontal strip of $k$ cells, and $\nu$ over the partitions for which $\nu/\mu$ is a vertical strip of $k$ cells. In $n$ variables the same holds for every $n \ge 1$, with the sums restricted to $\ell(\lambda) \le n$ and $\ell(\nu) \le n$.
+where $\lambda$ runs over the partitions for which $\lambda/\mu$ is a horizontal strip of $k$ cells. In the second sum $\nu$ runs over the partitions for which $\nu/\mu$ is a vertical strip of $k$ cells. In $n$ variables the same holds for every $n \ge 1$, with the sums restricted to $\ell(\lambda) \le n$ and $\ell(\nu) \le n$.
 :::
 
 ::: proof

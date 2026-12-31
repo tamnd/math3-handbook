@@ -34,7 +34,7 @@ The plan of the proof has four steps:
 3. Match the nonintersecting families with the tableaux of shape $\lambda/\mu$, and apply the path lemma.
 4. Pass from $n$ variables to $\Lambda$, and apply $\omega$ for the second formula.
 
-Step 1. Fix $n \ge 1$. Let $Z_0 = \min(\mu_r - r, \lambda_r - r)$ and $Z_1 = \max(\lambda_1, \mu_1) - 1$, so that all $A_j$ and $B_i$ below are points of the graph. The graph $G$ has the points $(z, v)$ with integers $Z_0 \le z \le Z_1$ and $1 \le v \le n$. Its edges are the east steps $(z, v) \to (z + 1, v)$ with the weight $x_v$, and the north steps $(z, v) \to (z, v + 1)$ with the weight $1$. The weights lie in the commutative ring $\mathbb{Z}[x_1, \dots, x_n]$. The graph is finite, and it is acyclic because $z + v$ increases along each edge. The sources are $A_j = (\mu_j - j, 1)$ and the sinks are $B_i = (\lambda_i - i, n)$, for $i, j = 1, \dots, r$. A path from height $1$ to height $n$ is fixed by its start and by the numbers $c_1, \dots, c_n \ge 0$ of its east steps at the heights $1, \dots, n$. It ends $c_1 + \dots + c_n$ places east of its start, and its weight is $x_1^{c_1} \cdots x_n^{c_n}$. Each such choice gives a path inside $G$. So the paths from $(z, 1)$ to $(z + k, n)$ have the total weight $h_k(x_1, \dots, x_n)$. This holds also for $k < 0$, where there is no path. So the entry of the path matrix (@def:lgv-path-matrix) for $A_j$ and $B_i$ is $h_{\lambda_i - \mu_j - i + j}$. The path matrix is the transpose of the matrix in @eq:schf-jacobi-trudi-h, and it has the same determinant by @prop:det-transpose.
+Step 1. Fix $n \ge 1$. Let $Z_0 = \min(\mu_r - r, \lambda_r - r)$ and $Z_1 = \max(\lambda_1, \mu_1) - 1$, so that all $A_j$ and $B_i$ below are points of the graph. The graph $G$ has the points $(z, v)$ with integers $Z_0 \le z \le Z_1$ and $1 \le v \le n$. Its edges are the east steps $(z, v) \to (z + 1, v)$ with the weight $x_v$, and the north steps $(z, v) \to (z, v + 1)$ with the weight $1$. The weights lie in the commutative ring $\mathbb{Z}[x_1, \dots, x_n]$. The graph is finite, and it is acyclic because $z + v$ increases along each edge. The sources are $A_j = (\mu_j - j, 1)$ and the sinks are $B_i = (\lambda_i - i, n)$, for $i, j = 1, \dots, r$. Take a path from height $1$ to height $n$. It is fixed by its start and by the numbers $c_1, \dots, c_n \ge 0$ of its east steps at the heights $1, \dots, n$. It ends $c_1 + \dots + c_n$ places east of its start, and its weight is $x_1^{c_1} \cdots x_n^{c_n}$. Each such choice gives a path inside $G$. So the paths from $(z, 1)$ to $(z + k, n)$ have the total weight $h_k(x_1, \dots, x_n)$. This holds also for $k < 0$, where there is no path. So the entry of the path matrix (@def:lgv-path-matrix) for $A_j$ and $B_i$ is $h_{\lambda_i - \mu_j - i + j}$. The path matrix is the transpose of the matrix in @eq:schf-jacobi-trudi-h, and it has the same determinant by @prop:det-transpose.
 
 Step 2. Let $(\sigma, \mathbf{P})$ be a nonintersecting family, with $P_j$ from $A_j$ to $B_{\sigma(j)}$. At height $v$ the path $P_j$ occupies the points $(z, v)$ with $z$ in an interval $[L_j(v), R_j(v)]$. Here $L_j(1) = \mu_j - j$, the path leaves height $v$ at $R_j(v)$, and $L_j(v + 1) = R_j(v)$. We prove by induction on $v$ that $R_{j+1}(v) < L_j(v)$ for each $j < r$. At $v = 1$ we have $L_{j+1}(1) < L_j(1)$, since $\mu_j - j$ decreases strictly. If $R_{j+1}(1) \ge L_j(1)$, then $L_j(1)$ lies in the interval of $P_{j+1}$, and the two paths meet at $(L_j(1), 1)$. That is false. For the step from $v$ to $v + 1$, the hypothesis gives $L_{j+1}(v+1) = R_{j+1}(v) < L_j(v) \le R_j(v) = L_j(v+1)$. The same argument as at $v = 1$ gives $R_{j+1}(v+1) < L_j(v+1)$. At $v = n$ this says that the ends $R_j(n) = \lambda_{\sigma(j)} - \sigma(j)$ decrease strictly in $j$. The numbers $\lambda_i - i$ decrease strictly in $i$, so $\sigma$ is increasing. Hence $\sigma = \mathrm{id}$.
 
@@ -56,6 +56,14 @@ Pieri's rule gives $h_2^2 = s_4 + s_{31} + s_{22}$, so $s_{32/1} = s_{31} + s_{2
 The package computes $s_\lambda$ by the determinant in the $h_k$. It expands the determinant by rows and stores the minors that it has already met.
 
 ```go file=examples/D6/schur/schur.go region=jacobi-trudi
+a := make([][]Poly, r)
+for i := 1; i <= r; i++ {
+    a[i-1] = make([]Poly, r)
+    for j := 1; j <= r; j++ {
+        a[i-1][j-1] = Complete(lam.Part(i)-mu.Part(j)-i+j, n)
+    }
+}
+return det(a)
 ```
 
 ## Counting standard tableaux

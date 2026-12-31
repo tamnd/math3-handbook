@@ -14,7 +14,7 @@ Now count something else. A semistandard tableau of shape $(2, 1)$ has a first r
 
 $$ x_1^2 x_2, \; x_1^2 x_3, \; x_1 x_2^2, \; x_1 x_2 x_3, \; x_1 x_2 x_3, \; x_1 x_3^2, \; x_2^2 x_3, \; x_2 x_3^2 , $$
 
-for the rows $11 \mid 2$, $11 \mid 3$, $12 \mid 2$, $12 \mid 3$ and $13 \mid 2$, $13 \mid 3$, $22 \mid 3$, $23 \mid 3$. Their sum is the polynomial @eq:schf-opening-sum. @fig:schf-tournaments puts each tournament beside a tableau with the same product.
+for the rows $11 \mid 2$, $11 \mid 3$, $12 \mid 2$, $12 \mid 3$ and $13 \mid 2$, $13 \mid 3$, $22 \mid 3$, $23 \mid 3$. Their sum is the polynomial @eq:schf-opening-sum. @fig:schf-tournaments puts each tournament above a tableau with the same product.
 
 Is this a coincidence? Take $n$ players. A tournament is again a choice of a winner for each of the $\binom{n}{2}$ games, so there are $2^{n(n-1)/2}$ tournaments. The sum of their products is
 

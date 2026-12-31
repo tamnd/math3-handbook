@@ -10218,6 +10218,8 @@ symbols:
     concept: polynomial-discriminant
     volume: A5
     local:
+      - scope: D6
+        meaning: 'the staircase partition (n - 1, n - 2, ..., 1, 0) in n variables'
       - scope: A20/03-kac-moody-invariant-form
         meaning: 'the null root sum_i a_i alpha_i of an indecomposable affine matrix, with (delta | delta) = 0'
       - scope: A20/01-generalized-cartan-matrices
@@ -16792,6 +16794,8 @@ symbols:
     concept: weyl-group-length
     volume: A9
     local:
+      - scope: D6
+        meaning: 'the sum of (i - 1) \lambda_i over the parts of a partition \lambda, as n(\lambda)'
       - scope: G9/06-morse-theory
         meaning: the sum of the weights of the paths of a discrete gradient from a critical cell sigma to a critical cell tau, as n(\sigma, \tau)
       - scope: C17/11-self-concordant-barriers
@@ -22570,6 +22574,10 @@ symbols:
   - latex: 's_\lambda'
     meaning: 'the soft threshold, which moves a number by \lambda in the direction of 0 and stops there'
     volume: P7
+    local:
+      - scope: D6
+        meaning: 'the Schur function of a partition \lambda, the sum of x^T over the semistandard tableaux T of shape \lambda, and s_{\lambda/\mu} for a skew shape'
+        concept: schur-function
   - latex: '\mathrm{CV}(h)'
     meaning: 'the criterion of cross-validation for the bandwidth h of a kernel density estimate'
     concept: cross-validation
@@ -25603,4 +25611,16 @@ symbols:
   - latex: '\operatorname{ex}'
     meaning: 'the exponential specialization, the ring homomorphism with ex(p_1) = t and ex(p_k) = 0 for k >= 2'
     concept: exponential-specialization
+    volume: D6
+  # D6 Algebraic Combinatorics, Chapter 4
+  - latex: '\nu^\vee'
+    meaning: 'the complement (N - \nu_m, ..., N - \nu_1) of a partition \nu in the box with m rows of length N'
+    volume: D6
+  - latex: '\tilde{s}_\lambda'
+    meaning: 'the quotient a_{\lambda + \delta}/a_\delta of two alternants in n variables'
+    concept: bialternant-formula
+    volume: D6
+  - latex: '\operatorname{ct}(.)'
+    meaning: 'the content j - i of the cell c = (i, j) of a diagram, as ct(c)'
+    concept: hook-content-formula
     volume: D6

@@ -48,4 +48,4 @@ def strips(c):
             x, y = x0 + j * B, -i * B
             c.polygon([(x, y), (x + B, y), (x + B, y - B), (x, y - B)], width=0.6,
                       fill=None if (i, j) in MUC else tint("accent", 0.6))
-        c.label((x0 + 2 * B, -3 * B - 0.2), "(" + ", ".join(map(str, lam)) + ")", pos="center", size="small")
+        c.label((x0 + lam[0] * B / 2, -3 * B - 0.2), "(" + ", ".join(map(str, lam)) + ")", pos="center", size="small")
