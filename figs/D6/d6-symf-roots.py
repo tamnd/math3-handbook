@@ -26,8 +26,8 @@ for k in range(1, 11):
 X0, W, S = 2.35, 0.27, 0.105        # the start of the right panel, the step in k, the vertical scale
 
 ALT = ("Two panels. Left: the complex plane with the unit circle. The real root a, about 1.32, lies on the real axis. "
-       "The roots b and c lie left of the imaginary axis, above and below the real axis. Two dotted spirals start at b "
-       "and c and wind toward 0: they are the powers of b and of c up to the tenth. Right: for k from 1 to 10, a dot "
+       "The roots b and c lie left of the imaginary axis, above and below the real axis. Two chains of straight "
+       "segments start at b and c, turn around 0 and come closer to it: they join the powers of b and of c up to the tenth. Right: for k from 1 to 10, a dot "
        "at the integer p_k and a bar up to a to the power k. The dots are 0, 2, 3, 2, 5, 5, 7, 10, 12, 17, and from "
        "k = 5 on they lie close to the tops of the bars.")
 
@@ -43,8 +43,8 @@ def roots(c):
         for p in pts[1:]:
             c.point(p, r=1.0)
     c.point((A, 0), label="a", pos="above", color="accent")
-    c.point((B.real, B.imag), label="b", pos="above left", color="accent")
-    c.point((C.real, C.imag), label="c", pos="below left", color="accent")
+    c.point((B.real, B.imag), label="b", pos="above right", color="accent")
+    c.point((C.real, C.imag), label="c", pos="below right", color="accent")
     c.label((1.0, 0), "1", pos="below right", size="small", color="muted")
     c.segment((X0, 0), (X0 + 10.6 * W, 0), color="muted", width=style.AXIS)
     c.segment((X0, 0), (X0, 18 * S), color="muted", width=style.AXIS)

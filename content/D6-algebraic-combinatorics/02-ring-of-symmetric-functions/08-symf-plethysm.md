@@ -48,7 +48,7 @@ The plan of the proof has four steps:
 3. Use Newton's identity for part 3 and $\omega$ for part 4.
 4. Combine parts 2 to 4 with the basis $h_\lambda$ for part 5.
 
-Step 1. The map $u \mapsto u(x_1^k, x_2^k, \dots)$ is a ring homomorphism of $\Lambda_{\mathbb{Q}}$, and so is $u \mapsto u[p_k]$. Both send $p_m$ to $p_{mk}$, so they agree: $u[p_k] = u(x_1^k, \dots) = p_k[u]$. Now fix $k$ and $h$, and compare $g \mapsto (p_k[g])[h]$ with $g \mapsto p_k[g[h]]$. Both are ring homomorphisms in $g$, since $p_k[g]$ is a ring homomorphism in $g$. At $g = p_m$ the first gives $p_{mk}[h] = h(x_1^{mk}, \dots)$. The second gives $p_k[h(x_1^m, \dots)] = h(x_1^{mk}, \dots)$. So $(p_k[g])[h] = p_k[g[h]]$ for all $g$. Finally both sides of part 1 are ring homomorphisms in $f$ that agree at each $p_k$.
+Step 1. The map $u \mapsto u(x_1^k, x_2^k, \dots)$ is a ring homomorphism of $\Lambda_{\mathbb{Q}}$, and so is $u \mapsto u[p_k]$. Both send $p_m$ to $p_{mk}$, so they agree: $u[p_k] = u(x_1^k, \dots) = p_k[u]$. Now fix $k$ and $h$, and compare $g \mapsto (p_k[g])[h]$ with $g \mapsto p_k[g[h]]$. The first is $g \mapsto p_k[g]$ followed by $u \mapsto u[h]$. The second is $g \mapsto g[h]$ followed by $u \mapsto p_k[u]$. These maps are plethysms with a fixed right side or substitutions $x_i \mapsto x_i^k$. So all of them are ring homomorphisms. For a general $f$, the map $g \mapsto f[g]$ is not even additive. At $g = p_m$ the first gives $p_{mk}[h] = h(x_1^{mk}, \dots)$. The second gives $p_k[h(x_1^m, \dots)] = h(x_1^{mk}, \dots)$. So $(p_k[g])[h] = p_k[g[h]]$ for all $g$. Finally both sides of part 1 are ring homomorphisms in $f$ that agree at each $p_k$.
 
 Step 2. Substitution of the $y_j$ for the variables is a ring homomorphism from $\Lambda_{\mathbb{Q}}$ to $P_{\mathbb{Q}}$, since each coefficient of a product is a finite sum. It sends $p_k$ to $\sum_j y_j^k$. Since each $y_j$ is a monomial with coefficient $1$, $y_j^k$ is $y_j$ with each $x_i$ replaced by $x_i^k$. So $\sum_j y_j^k = g(x_1^k, \dots) = p_k[g]$. The two homomorphisms agree on generators, so they agree.
 
@@ -70,28 +70,16 @@ By part 2, $h_2[h_2]$ is the sum of all products $y_a y_b$ with $a \le b$ of two
 
 $$ h_2[h_2] = m_4 + m_{31} + 2 m_{22} + 2 m_{211} + 3 m_{1111} . $$
 
-The package `symfun` gets the same result in the basis $p_\lambda$. Its plethysm replaces each $p_k$ in $f$ by $p_k[g]$, that is, by $g$ with each $p_\mu$ replaced by $p_{k\mu}$:
+The package `symfun` gets the same result in the basis $p_\lambda$. Its plethysm replaces each $p_k$ in $f$ by $p_k[g]$. To compute $p_k[g]$ from $g$, it multiplies each part of each $p_\mu$ by $k$:
 
 ```go file=examples/D6/symfun/symfun.go region=pleth
-pk := map[int]Func{}
-var s Func
-for _, t := range f.t {
-    prod := Const(big.NewRat(1, 1))
-    for _, k := range t.part {
-        if _, ok := pk[k]; !ok {
-            var r Func
-            for _, u := range g.t {
-                ku := make(Partition, len(u.part))
-                for i, a := range u.part {
-                    ku[i] = k * a
-                }
-                r.add(ku, u.coeff)
-            }
-            pk[k] = r
-        }
-        prod = prod.Mul(pk[k])
+var r Func
+for _, u := range g.t {
+    ku := make(Partition, len(u.part))
+    for i, a := range u.part {
+        ku[i] = k * a
     }
-    s = s.Add(prod.Scale(t.coeff))
+    r.add(ku, u.coeff)
 }
 ```
 :::

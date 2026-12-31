@@ -8744,6 +8744,117 @@
   home: C23/01-single-population/08-popu-birth-death
   prerequisites: [continuous-time-markov-chain, kolmogorov-backward-equation]
   mathlib: none
+# C23 Mathematical Biology, Chapter 2 Competition and predation
+- id: lotka-volterra-competition
+  term:
+    en: Lotka-Volterra competition model
+    vi: mô hình cạnh tranh Lotka-Volterra
+  forms:
+    en: [Lotka-Volterra competition models, model of two competitors]
+    vi: [các mô hình cạnh tranh Lotka-Volterra, mô hình hai loài cạnh tranh]
+  home: C23/02-competing-species/02-lvco-two-competitors
+  prerequisites: [lotka-volterra-system, carrying-capacity, saddle-point]
+  mathlib: none
+- id: competitive-system
+  term:
+    en: competitive system
+    vi: hệ cạnh tranh
+  forms:
+    en: [competitive systems]
+    vi: [các hệ cạnh tranh]
+  home: C23/02-competing-species/03-lvco-planar-monotone
+  prerequisites: [jacobian-matrix, lotka-volterra-competition]
+  mathlib: none
+- id: cooperative-system
+  term:
+    en: cooperative system
+    vi: hệ hợp tác
+  forms:
+    en: [cooperative systems]
+    vi: [các hệ hợp tác]
+  home: C23/02-competing-species/03-lvco-planar-monotone
+  prerequisites: [jacobian-matrix]
+  mathlib: none
+- id: competitive-exclusion
+  term:
+    en: competitive exclusion
+    vi: loại trừ cạnh tranh
+  forms:
+    en: [principle of competitive exclusion]
+    vi: [nguyên lý loại trừ cạnh tranh]
+  home: C23/02-competing-species/04-lvco-exclusion
+  prerequisites: [column-space, lotka-volterra-competition]
+  mathlib: none
+- id: break-even-level
+  term:
+    en: break-even level
+    vi: mức hòa vốn
+  forms:
+    en: [break-even levels]
+    vi: [các mức hòa vốn]
+  home: C23/02-competing-species/04-lvco-exclusion
+  prerequisites: [competitive-exclusion]
+  mathlib: none
+- id: inner-equilibrium
+  term:
+    en: inner equilibrium
+    vi: điểm cân bằng trong
+  forms:
+    en: [inner equilibria]
+    vi: [các điểm cân bằng trong]
+  home: C23/02-competing-species/05-lvco-averages
+  prerequisites: [equilibrium-point, lotka-volterra-system]
+  mathlib: none
+- id: functional-response
+  term:
+    en: functional response
+    vi: đáp ứng chức năng
+  forms:
+    en: [functional responses]
+    vi: [các đáp ứng chức năng]
+  home: C23/02-competing-species/07-lvco-rosenzweig-macarthur
+  prerequisites: [lotka-volterra-system]
+  mathlib: none
+- id: rosenzweig-macarthur-model
+  term:
+    en: Rosenzweig-MacArthur model
+    vi: mô hình Rosenzweig-MacArthur
+  forms:
+    en: [Rosenzweig-MacArthur models]
+    vi: [các mô hình Rosenzweig-MacArthur]
+  home: C23/02-competing-species/07-lvco-rosenzweig-macarthur
+  prerequisites: [functional-response, carrying-capacity, dulac-function, limit-cycle]
+  mathlib: none
+- id: paradox-of-enrichment
+  term:
+    en: paradox of enrichment
+    vi: nghịch lý làm giàu
+  forms:
+    en: [paradoxes of enrichment]
+    vi: [các nghịch lý làm giàu]
+  home: C23/02-competing-species/07-lvco-rosenzweig-macarthur
+  prerequisites: [rosenzweig-macarthur-model, limit-cycle]
+  mathlib: none
+- id: may-leonard-system
+  term:
+    en: May-Leonard system
+    vi: hệ May-Leonard
+  forms:
+    en: [May-Leonard systems]
+    vi: [các hệ May-Leonard]
+  home: C23/02-competing-species/08-lvco-may-leonard
+  prerequisites: [competitive-system, inner-equilibrium]
+  mathlib: none
+- id: heteroclinic-cycle
+  term:
+    en: heteroclinic cycle
+    vi: chu trình dị luân
+  forms:
+    en: [heteroclinic cycles]
+    vi: [các chu trình dị luân]
+  home: C23/02-competing-species/08-lvco-may-leonard
+  prerequisites: [saddle-point, unstable-manifold, omega-limit-set]
+  mathlib: none
 - id: work-normalized-variance
   term:
     en: work-normalized variance
@@ -8784,6 +8895,105 @@
   home: C13/01-monte-carlo-integration/07-mcin-sequential
   prerequisites: [stopping-time, confidence-interval]
   mathlib: none
+- id: importance-weight
+  term:
+    en: importance weight
+    vi: trọng số quan trọng
+  forms:
+    en: [importance weights]
+    vi: [các trọng số quan trọng]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [density, radon-nikodym-derivative]
+  mathlib: none
+- id: importance-sampling-estimator
+  term:
+    en: importance sampling estimator
+    vi: ước lượng lấy mẫu quan trọng
+  forms:
+    en: [importance sampling estimators, importance sampling]
+    vi: [các ước lượng lấy mẫu quan trọng, lấy mẫu quan trọng]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [importance-weight, monte-carlo-estimator]
+  mathlib: none
+- id: optimal-importance-density
+  term:
+    en: optimal importance density
+    vi: mật độ quan trọng tối ưu
+  forms:
+    en: [optimal importance densities, zero-variance density]
+    vi: [các mật độ quan trọng tối ưu]
+  home: C13/04-importance-sampling/02-imps-estimator
+  prerequisites: [importance-sampling-estimator, variance]
+  mathlib: none
+- id: self-normalized-importance-sampling
+  term:
+    en: self-normalized importance sampling
+    vi: lấy mẫu quan trọng tự chuẩn hóa
+  forms:
+    en: [self-normalized estimator, self-normalized estimators]
+    vi: [ước lượng tự chuẩn hóa]
+  home: C13/04-importance-sampling/03-imps-self-normalized
+  prerequisites: [importance-sampling-estimator, monte-carlo-estimator]
+  mathlib: none
+- id: effective-sample-size
+  term:
+    en: effective sample size
+    vi: cỡ mẫu hiệu dụng
+  forms:
+    en: [effective sample sizes, ESS]
+    vi: [các cỡ mẫu hiệu dụng]
+  home: C13/04-importance-sampling/05-imps-ess
+  prerequisites: [self-normalized-importance-sampling, importance-weight]
+  mathlib: none
+- id: bounded-relative-error
+  term:
+    en: bounded relative error
+    vi: sai số tương đối bị chặn
+  forms:
+    en: [bounded relative errors]
+    vi: [các sai số tương đối bị chặn]
+  home: C13/04-importance-sampling/06-imps-tilting
+  prerequisites: [importance-sampling-estimator, variance]
+  mathlib: none
+- id: logarithmic-efficiency
+  term:
+    en: logarithmic efficiency
+    vi: hiệu quả lôgarit
+  forms:
+    en: [logarithmically efficient]
+    vi: [hiệu quả lôgarit]
+  home: C13/04-importance-sampling/06-imps-tilting
+  prerequisites: [bounded-relative-error, exponential-tilting, cramer-theorem]
+  mathlib: none
+- id: siegmund-estimator
+  term:
+    en: Siegmund's estimator
+    vi: ước lượng Siegmund
+  forms:
+    en: [Siegmund estimator, Siegmund's algorithm]
+    vi: [thuật toán Siegmund]
+  home: C13/04-importance-sampling/07-imps-siegmund
+  prerequisites: [exponential-tilting, stopping-time, cumulant-generating-function]
+  mathlib: none
+- id: defensive-mixture
+  term:
+    en: defensive mixture
+    vi: hỗn hợp phòng vệ
+  forms:
+    en: [defensive mixtures, defensive importance sampling]
+    vi: [các hỗn hợp phòng vệ]
+  home: C13/04-importance-sampling/08-imps-mixtures
+  prerequisites: [importance-sampling-estimator, convex-combination]
+  mathlib: none
+- id: multiple-importance-sampling
+  term:
+    en: multiple importance sampling
+    vi: lấy mẫu quan trọng nhiều đề xuất
+  forms:
+    en: [balance heuristic]
+    vi: [quy tắc kinh nghiệm cân bằng]
+  home: C13/04-importance-sampling/08-imps-mixtures
+  prerequisites: [importance-sampling-estimator, defensive-mixture]
 - id: antithetic-variates
   term:
     en: antithetic variates

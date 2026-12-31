@@ -72,7 +72,7 @@ The map $\omega$. Apply $\omega$ to the first identity of @eq:symf-newton. By @t
 
 The formula for $h_n$ is the cycle index of the symmetric group. D2 writes it as $Z(S_n) = \sum_m p_1^{m_1} p_2^{m_2} \cdots / z_m$ in @eq:pol-symmetric, where $p_k$ are variables and $m$ is a vector of cycle counts (@def:pol-cycle-index). Here the vector $m$ is the partition $\lambda$ with $m_i$ parts $i$, and $z_m = z_\lambda$. So $h_n$ is $Z(S_n)$ with the power sums put in for the variables. @thm:pol-symmetric-cycle-index then reads $H(t) = \exp \sum_{k \ge 1} p_k t^k / k$. For $n = 2$, we get $h_2 = (p_1^2 + p_2)/2$ and $e_2 = (p_1^2 - p_2)/2$.
 
-The coefficients $1/z_\lambda$ are not integers, and this is necessary. The $p_\lambda$ are not a basis of $\Lambda^n$ over $\mathbb{Z}$ for $n \ge 2$: for example $h_2$ is not an integer combination of $p_2$ and $p_1^2$.
+The coefficients $1/z_\lambda$ are not integers, and this is necessary. The $p_\lambda$ are not a basis of $\Lambda^n$ over $\mathbb{Z}$ for $n \ge 2$. The expansion of $h_n$ in the basis $p_\lambda$ of $\Lambda_{\mathbb{Q}}^n$ is unique, and its coefficient at $p_1^n$ is $1/n!$. For example $h_2 = (p_1^2 + p_2)/2$.
 
 ## Divisibility by a prime
 
@@ -85,15 +85,13 @@ Let $q$ be a prime and $f \in \Lambda$. Then $f^q - f(x^q) \in q \Lambda$.
 ::: proof
 Let $g = f^q - f(x^q)$. Then $g \in \Lambda$. We show that each coefficient of $g$ is divisible by $q$. Then $g / q$ has integer coefficients, bounded degree and the same symmetry, so $g / q \in \Lambda$.
 
-Take a monomial $x^\alpha$, and choose $n$ so large that $x^\alpha$ uses only $x_1, \dots, x_n$. The truncation $\pi_n$ keeps the coefficient of $x^\alpha$. Since $f$ has bounded degree, $F = \pi_n(f)$ is a polynomial, a finite sum $\sum_\beta c_\beta x^\beta$. By the multinomial theorem, $F^q$ is the sum over all ways to choose $q$ terms with repetition, with multinomial coefficients $q!/(k_1! k_2! \cdots)$. If no $k_j$ equals $q$, every $k_j$ is less than $q$, and $q$ divides this coefficient, since $q$ divides $q!$ but not the denominator. So $F^q \equiv \sum_\beta c_\beta^q x^{q\beta}$ modulo $q$. By [[fermat-little-theorem|Fermat's little theorem]] (@cor:pol-fermat), $c_\beta^q \equiv c_\beta$, so $F^q \equiv F(x_1^q, \dots, x_n^q)$. This is $\pi_n(g) \equiv 0$ modulo $q$, coefficient by coefficient.
+Take a monomial $x^\alpha$, and choose $n$ so large that $x^\alpha$ uses only $x_1, \dots, x_n$. The truncation $\pi_n$ keeps the coefficient of $x^\alpha$. Since $f$ has bounded degree, $F = \pi_n(f)$ is a polynomial, a finite sum $\sum_\beta c_\beta x^\beta$. By the multinomial theorem, $F^q$ is the sum over all ways to choose $q$ terms with repetition, with multinomial coefficients $q!/(k_1! k_2! \cdots)$. If no $k_j$ equals $q$, every $k_j$ is less than $q$, and $q$ divides this coefficient, since $q$ divides $q!$ but not the denominator. So $F^q \equiv \sum_\beta c_\beta^q x^{q\beta}$ modulo $q$. Now $c^q \equiv c$ for every integer $c$: for $c \ge 1$ this is [[fermat-little-theorem|Fermat's little theorem]] (@cor:pol-fermat), and each integer is congruent modulo $q$ to a positive one. So $c_\beta^q \equiv c_\beta$ and $F^q \equiv F(x_1^q, \dots, x_n^q)$. This is $\pi_n(g) \equiv 0$ modulo $q$, coefficient by coefficient.
 :::
 
-The proof used the bounded degree once: it made $\pi_n(f)$ a finite sum, so that the multinomial theorem applies.
-
-Now take $f = p_1$, so $p_1^q - p_q = q g$ with $g \in \Lambda$. Put in the roots $a, b, c$ of $x^3 - x - 1$. By @sec:symf-elementary, $\pi_3(g)$ takes an integer value $G$ there. So $p_1(a, b, c)^q - p_q(a, b, c) = qG$. Here we use $p_1(a, b, c) = 0$: it gives $p_q(a, b, c) = -qG$, and $q$ divides $p_q$. For a general monic integer polynomial, the same argument gives $p_q \equiv p_1^q \equiv p_1$ modulo $q$.
+Now take $f = p_1$, so $p_1^q - p_q = q g$ with $g \in \Lambda$. Put in the roots $a, b, c$ of $x^3 - x - 1$. By @sec:symf-elementary, $\pi_3(g)$ takes an integer value $G$ there. So $p_1(a, b, c)^q - p_q(a, b, c) = qG$. Here we use $p_1(a, b, c) = 0$: it gives $p_q(a, b, c) = -qG$, and $q$ divides $p_q$. @exr:symf-fermat-roots treats every monic integer polynomial.
 
 ::: example ex:symf-271441 (A composite number that passes) {lean="none: a computation by a program"}
-The converse fails: $k \mid p_k$ does not force $k$ to be prime. A search over all $k < 271441$, with $p_k$ computed modulo $k$, finds no composite $k$ with $k \mid p_k$. But $k = 271441 = 521^2$ passes. The number $p_{271441}$ has $33150$ digits. Its value is exact. The matrix $A$ with the rows $(0, 1, 1)$, $(1, 0, 0)$ and $(0, 1, 0)$ has the characteristic polynomial $x^3 - x - 1$, so its eigenvalues are $a, b, c$, and $p_k$ is the trace of $A^k$. The package `symfun` computes $A^k$ by repeated squaring, with exact integers:
+The converse fails: $k \mid p_k$ does not force $k$ to be prime. A search over all $k < 271441$, with $p_k$ computed modulo $k$, finds no composite $k$ with $k \mid p_k$. But $k = 271441 = 521^2$ passes. The number $p_{271441}$ has $33150$ digits. The matrix $A$ with the rows $(0, 1, 1)$, $(1, 0, 0)$ and $(0, 1, 0)$ has the characteristic polynomial $x^3 - x - 1$, so its eigenvalues are $a, b, c$, and $p_k$ is the trace of $A^k$. The package `symfun` computes $A^k$ by repeated squaring, with exact integers, or modulo `mod` if this number is given:
 
 ```go file=examples/D6/symfun/roots.go region=perrin
 for ; n > 0; n >>= 1 {

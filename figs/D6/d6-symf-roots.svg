@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.72pt" height="168.64pt" viewBox="0 0 359.72 168.64">
 <!-- figure d6-symf-roots from figs/D6/d6-symf-roots.py, function roots; fig:symf-roots -->
-<metadata id="m3-figure">{"name": "d6-symf-roots", "source": "figs/D6/d6-symf-roots.py", "function": "roots", "labels": ["fig:symf-roots"], "sha256": "aa9c730f38b9add79b2d96091e80220c7dcf2a76098d0cdf5c3abb7db75e6e5b", "alt": "Two panels. Left: the complex plane with the unit circle. The real root a, about 1.32, lies on the real axis. The roots b and c lie left of the imaginary axis, above and below the real axis. Two dotted spirals start at b and c and wind toward 0: they are the powers of b and of c up to the tenth. Right: for k from 1 to 10, a dot at the integer p_k and a bar up to a to the power k. The dots are 0, 2, 3, 2, 5, 5, 7, 10, 12, 17, and from k = 5 on they lie close to the tops of the bars."}</metadata>
+<metadata id="m3-figure">{"name": "d6-symf-roots", "source": "figs/D6/d6-symf-roots.py", "function": "roots", "labels": ["fig:symf-roots"], "sha256": "38a083728cdc657854366ec517bb3732591a5055b129f511d850225867176d65", "alt": "Two panels. Left: the complex plane with the unit circle. The real root a, about 1.32, lies on the real axis. The roots b and c lie left of the imaginary axis, above and below the real axis. Two chains of straight segments start at b and c, turn around 0 and come closer to it: they join the powers of b and of c up to the tenth. Right: for k from 1 to 10, a dot at the integer p_k and a bar up to a to the power k. The dots are 0, 2, 3, 2, 5, 5, 7, 10, 12, 17, and from k = 5 on they lie close to the tops of the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -88,10 +88,10 @@
 <use xlink:href="#glyph-0-0" x="138.346" y="102.489"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-0-1" x="21.771" y="72.109"/>
+<use xlink:href="#glyph-0-1" x="33.673" y="72.109"/>
 </g>
 <g fill="#96612c">
-<use xlink:href="#glyph-0-2" x="22.254" y="146.8"/>
+<use xlink:href="#glyph-0-2" x="33.673" y="146.8"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-3" x="125.519" y="116.207"/>

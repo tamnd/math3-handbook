@@ -16,9 +16,9 @@ $$ a + b + c = 0 , \qquad ab + ac + bc = -1 , \qquad abc = 1 . $$
 
 So $p_0 = 3$ and $p_1 = 0$. Also $p_2 = (a + b + c)^2 - 2(ab + ac + bc) = 2$.
 
-Now look at the indices $k$ that divide $p_k$. They are $k = 2, 3, 5, 7$ in the table, and the recursion adds $p_{11} = 22$ and $p_{13} = 39 = 3 \cdot 13$. The numbers $4, 6, 8, 9, 10$ fail: $p_8 = 10$ is not a multiple of $8$, and $p_9 = 12$ is not a multiple of $9$. It looks as if $k$ divides $p_k$ exactly when $k$ is prime.
+Now look at the indices $k \ge 2$ that divide $p_k$. They are $k = 2, 3, 5, 7$ in the table, and the recursion adds $p_{11} = 22$ and $p_{13} = 39 = 3 \cdot 13$. The numbers $4, 6, 8, 9, 10$ fail: $p_8 = 10$ is not a multiple of $8$, and $p_9 = 12$ is not a multiple of $9$. It looks as if $k$ divides $p_k$ exactly when $k$ is prime.
 
-Half of this is true. If $q$ is a prime, then $q$ divides $p_q$. A program finds the first exceptions to the other half. It computes $p_k$ modulo $k$ for each $k$ below $271441 = 521^2$, and only primes give the remainder $0$. But $271441$ divides $p_{271441}$, and $271441$ is not prime. @sec:symf-power-sums proves the true half and checks the exception.
+Half of this is true. If $q$ is a prime, then $q$ divides $p_q$. A program finds the first exceptions to the other half. It computes $p_k$ modulo $k$ for each $k$ with $2 \le k < 271441 = 521^2$, and only primes give the remainder $0$. But $271441$ divides $p_{271441}$, and $271441$ is not prime. @sec:symf-power-sums proves the true half and checks the exception.
 
 Two facts stand behind the true half. The first one: $p_k$ is a polynomial in $a, b, c$ with integer coefficients that does not change when we exchange $a$, $b$ and $c$. Each such polynomial is a polynomial with integer coefficients in $a + b + c$, $ab + ac + bc$ and $abc$. These are, up to sign, the coefficients of the cubic, so its value is an integer. This is the fundamental theorem of @sec:symf-elementary. The second fact: in the expansion of $(a + b + c)^q$ for a prime $q$, all terms except $a^q + b^q + c^q$ have a coefficient divisible by $q$. So
 

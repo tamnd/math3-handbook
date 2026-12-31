@@ -6,7 +6,7 @@ An identity such as $(x_1 + x_2 + x_3)(x_1 x_2 + x_1 x_3 + x_2 x_3) = m_{21} + 3
 
 ## Series of bounded degree
 
-Take the variables $x_1, x_2, x_3, \dots$, one for each positive integer. An exponent is now a sequence $\alpha = (\alpha_1, \alpha_2, \dots)$ of integers $\alpha_i \ge 0$ with only finitely many $\alpha_i \neq 0$. It gives the monomial $x^\alpha = \prod_{\alpha_i > 0} x_i^{\alpha_i}$ of degree $\lvert \alpha \rvert = \sum_i \alpha_i$. A formal series $f = \sum_\alpha c_\alpha x^\alpha$ is any choice of one integer $c_\alpha$ for each exponent, as in @def:formal-power-series. It has bounded degree if there is a number $d$ with $c_\alpha = 0$ for all $\lvert \alpha \rvert > d$.
+Take the variables $x_1, x_2, x_3, \dots$, one for each positive integer. An exponent is now a sequence $\alpha = (\alpha_1, \alpha_2, \dots)$ of integers $\alpha_i \ge 0$ with only finitely many $\alpha_i \neq 0$. It gives the monomial $x^\alpha = \prod_{\alpha_i > 0} x_i^{\alpha_i}$ of degree $\lvert \alpha \rvert = \sum_i \alpha_i$. A formal series $f = \sum_\alpha c_\alpha x^\alpha$ is any choice of one integer $c_\alpha$ for each exponent. The series of @def:formal-power-series in D1 have one variable and real coefficients. Here too, a series is only the list of its coefficients. We use series over any commutative ring of coefficients in the same way. It has bounded degree if there is a number $d$ with $c_\alpha = 0$ for all $\lvert \alpha \rvert > d$.
 
 The series $x_1 + x_2 + x_3 + \cdots$ has bounded degree, but it is not a polynomial: it has infinitely many terms. We add series coefficient by coefficient. The product of $f = \sum a_\alpha x^\alpha$ and $g = \sum b_\beta x^\beta$ is
 
@@ -60,10 +60,10 @@ A permutation in $S_n$ is also a permutation in $S_\infty$ that fixes all $i > n
 Let $f = \sum_{\lambda \vdash d} c_\lambda m_\lambda$. Then $\pi_n(f) = \sum_{\ell(\lambda) \le n} c_\lambda m_\lambda(x_1, \dots, x_n)$, and this is $0$ exactly when $c_\lambda = 0$ for all $\lambda$ with $\ell(\lambda) \le n$. If $d \le n$, every $\lambda \vdash d$ has $\ell(\lambda) \le d \le n$, so $\pi_n(f) = 0$ forces $f = 0$. If $d > n$, the partition $(1^d)$ has $d > n$ parts, so $m_{1^d} \neq 0$ lies in the kernel.
 :::
 
-The bound is sharp already at $d = n + 1$: $\pi_n(m_{1^{n+1}}) = 0$, since a product of $n + 1$ different variables needs $n + 1$ variables. @fig:symf-truncation shows the basis of $\Lambda^3$ and its images.
+@fig:symf-truncation shows the basis of $\Lambda^3$ and its images.
 
 ::: figure fig:symf-truncation {fig=d6-symf-truncation width=0.8}
-The basis $m_3$, $m_{21}$, $m_{111}$ of $\Lambda^3$ and its images in $\Lambda_3^3$, $\Lambda_2^3$ and $\Lambda_1^3$. Each arrow puts one more variable equal to $0$. A basis element that becomes $0$ is replaced by a grey $0$. The map from $\Lambda^3$ to $\Lambda_n^3$ is injective for $n \ge 3$ only.
+The basis $m_3$, $m_{21}$, $m_{111}$ of $\Lambda^3$ and its images in $\Lambda_3^3$, $\Lambda_2^3$ and $\Lambda_1^3$. The first arrow puts $x_4, x_5, \dots$ equal to $0$, and each later arrow one more variable. A basis element that becomes $0$ is replaced by a grey $0$. The map from $\Lambda^3$ to $\Lambda_n^3$ is injective for $n \ge 3$ only.
 :::
 
 The truncations fit together: putting $x_n = 0$ in $\pi_n(f)$ gives $\pi_{n-1}(f)$. So $\Lambda$ remembers all the rings $\Lambda_n$ at once. In practice, @prop:symf-truncation gives a method of proof. To prove an identity between symmetric functions of degree $d$, prove it in $d$ variables.

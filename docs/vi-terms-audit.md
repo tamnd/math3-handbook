@@ -8576,6 +8576,14 @@ Words that need a choice:
 | linear birth and death process | quá trình sinh tử tuyến tính |
 | stock; recruitment | đàn cá; sự bổ sung con non |
 | overshoot of the capacity (Chapter 1) | sự vượt quá sức chứa; vượt lên tới; sự vượt ngưỡng is only the epidemic overshoot of Chapter 4 |
+| chemostat (Chapter 2) | bình nuôi cấy liên tục |
+| open orthant; closed orthant | góc tọa độ mở; góc tọa độ đóng |
+| hump (of the prey nullcline) | đỉnh |
+| visit; waiting time, wait; arriving species; the species that the solution left | lượt ghé; thời gian chờ; loài đang đến; loài mà nghiệm đã rời |
+| trapping of the velocity; eventually monotone | nhốt vận tốc; đơn điệu từ một thời điểm trở đi |
+| trophic exploitation | khai thác giữa các bậc dinh dưỡng |
+| replicator equation | phương trình nhân bản, as in C21 |
+| basin of attraction; node; focus | miền hút, as in N4, not lưu vực; điểm nút; điểm tiêu |
 | founder of a colony; line of a founder | cá thể gốc; dòng dõi |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 | Paramecium, Drosophila, Dictyostelium and other species | the Latin names in italics as in the English text |
