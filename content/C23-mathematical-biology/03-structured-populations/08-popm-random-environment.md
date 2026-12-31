@@ -60,7 +60,7 @@ Let $A_1, A_2, \ldots$ be i.i.d. random real $m \times m$ matrices with $\mathbb
 
 1. Each $a_t$ lies in $[-\infty, \infty)$, and $\frac1t a_t \to \gamma = \inf_t a_t / t$, with $-\infty \le \gamma < \infty$.
 2. (Stated.) Almost surely, $\frac1t \ln \lVert P_t \rVert \to \gamma$.
-3. Let all $A_t \ge 0$, let $n(0) > 0$, and take the norm $\lVert x \rVert_1 = \sum_i \lvert x_i \rvert$. Then $\frac1t \ln \lVert n(t) \rVert_1 - \frac1t \ln \lVert P_t \rVert \to 0$ for every path.
+3. Let all $A_t \ge 0$, let $n(0) > 0$, and take the norm $\lVert x \rVert_1 = \sum_i \lvert x_i \rvert$. Then $\frac1t \ln \lVert n(t) \rVert_1 - \frac1t \ln \lVert P_t \rVert \to 0$ for every path, where the difference is read as $0$ if $P_t = 0$.
 :::
 
 Part 2 is a theorem of Furstenberg and Kesten. We take it from Cohen, who states it for stationary sequences and gives its form for i.i.d. matrices [@cohen1988, Theorem C, page 72]. We do not prove part 2 here. The number $\gamma$ is the stochastic growth rate of the population, and $e^\gamma$ takes the place of $\lambda$.
@@ -70,7 +70,7 @@ Part 2 is a theorem of Furstenberg and Kesten. We take it from Cohen, who states
 
 *Part 3.* For a matrix $M \ge 0$ the operator norm for $\lVert \cdot \rVert_1$ is the largest column sum, $\max_j (\mathbf{1}^{\mathsf T} M)_j$. Let $c_1 = \min_j n_j(0) > 0$ and $c_2 = \sum_j n_j(0)$. Since $n(t) = P_t n(0) \ge 0$,
 $$ c_1 \lVert P_t \rVert \le \mathbf{1}^{\mathsf T} P_t \, n(0) = \lVert n(t) \rVert_1 \le c_2 \lVert P_t \rVert . $$
-Take logarithms and divide by $t$. If $P_t = 0$, both sides are $-\infty$, and we read the difference as $0$.
+Take logarithms and divide by $t$. If $P_t = 0$, both logarithms are $-\infty$, and the difference is $0$ by our rule.
 :::
 
 For $m = 1$ the proposition gives $\gamma = \mathbb{E} \ln \lambda_1$, as in @thm:popm-geometric-mean. If $\mathbb{E} A_1$ is finite, the means $\mathbb{E} P_t = (\mathbb{E} A_1)^t$ grow like $\rho(\mathbb{E} A_1)^t$ by @thm:man-gelfand, while the typical path grows like $e^{\gamma t}$.

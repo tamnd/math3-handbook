@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now work with vector spaces over any field, with their quotients and their duals. You can find the Jordan form and the rational canonical form of a matrix, and decide if two matrices are similar. You can use the spectral theorem for normal operators, classify quadratic forms, and compute with tensor products and exterior powers. You can bound eigenvalues and errors, and choose an algorithm for a large matrix. Ten written books start from this one, and the sections below say what each of them uses. One more book, A17 Matrix Analysis, will start from this book and N3 Real Analysis. It is not written yet.
+You can now work with vector spaces over any field, with their quotients and their duals. You can find the Jordan form and the rational canonical form of a matrix, and decide if two matrices are similar. You can use the spectral theorem for normal operators, classify quadratic forms, and compute with tensor products and exterior powers. You can bound eigenvalues and errors, and choose an algorithm for a large matrix. Ten written books start from this one, and the sections below say what each of them uses. One more book, A17 Matrix Analysis, starts from this book and N3 Real Analysis, and uses Chapters 9 and 13 most. It begins with unitary similarity and normal matrices. Then it studies inequalities for eigenvalues and singular values, majorization, unitarily invariant norms, positive semidefinite matrices, matrix monotone functions and sums of Hermitian matrices, up to the Horn inequalities and interlacing families.
 
 ## A4 Rings and A6 Modules
 

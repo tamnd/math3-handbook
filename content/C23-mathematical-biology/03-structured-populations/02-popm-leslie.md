@@ -107,7 +107,7 @@ So $L^t > 0$ for $t \ge N^2 + 2m$, and $L$ is primitive.
 We call $d$ the period of the Leslie matrix. For the beetle $I = \{3\}$ and $d = 3$, which is the period of three years of @sec:popm-opening. For the changed beetle $I = \{2, 3\}$ and $d = 1$. Here $1 = 3 - 2$, so $N = 2$, and the proof gives $\tilde L^t > 0$ for $t \ge 10$. A direct computation shows that $\tilde L^5$ is the first positive power.
 
 ::: pitfall pit:popm-last-class (Years after the last births)
-@prop:popm-primitive needs $f_m > 0$. Take $f = (1, 1, 0)$ and $s_1 = s_2 = 1/2$. The fertile ages $\{1, 2\}$ have the divisor 1, but the third column of $L$ is $0$: a female in her third year has no daughters and dies. So every power $L^t$ has a zero third column, and $L$ is neither irreducible nor primitive. The growth factor is still the root $\lambda$ of $\lambda^{-1} + \frac12 \lambda^{-2} = 1$, by @prop:popm-euler-lotka, which needs no irreducibility.
+@prop:popm-primitive needs $f_m > 0$. Take $f = (1, 1, 0)$ and $s_1 = s_2 = 1/2$. The fertile ages $\{1, 2\}$ have the divisor 1, but the third column of $L$ is $0$: a female in her third year has no daughters and dies. So every power $L^t$ has a zero third column, and $L$ is neither irreducible nor primitive. A start with females of class 3 only dies out in one step. For the other starts the growth factor is still the root $\lambda$ of $\lambda^{-1} + \frac12 \lambda^{-2} = 1$, by @prop:popm-euler-lotka, which needs no irreducibility.
 :::
 
 ::: check chk:popm-leslie

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.85pt" height="136.94pt" viewBox="0 0 270.85 136.94">
 <!-- figure c23-popm-life-cycle from figs/C23/c23-popm-life-cycle.py, function life_cycle; fig:popm-life-cycle -->
-<metadata id="m3-figure">{"name": "c23-popm-life-cycle", "source": "figs/C23/c23-popm-life-cycle.py", "function": "life_cycle", "labels": ["fig:popm-life-cycle"], "sha256": "e1159416e76f5da322f07ec281379a1819fbae6578a90df3bd06451d5dbed87a", "alt": "Three circles in a row, labelled 1, 2 and 3, with the words young, juveniles and adults at the bottom. Straight arrows go from 1 to 2 (a21) and from 2 to 3 (a32). Loops above circles 2 and 3 carry a22 and a33. Two curved arrows below go back to circle 1: from 2 (a12) and from 3 (a13); these are the births."}</metadata>
+<metadata id="m3-figure">{"name": "c23-popm-life-cycle", "source": "figs/C23/c23-popm-life-cycle.py", "function": "life_cycle", "labels": ["fig:popm-life-cycle"], "sha256": "4417647f6e57a02f2af80957b6a964e1b5aaab40d0e6d568325d47652c1d1e68", "alt": "Three circles in a row, labelled 1, 2 and 3, with the words young, juveniles and adults at the bottom. Straight arrows go from 1 to 2 (a21) and from 2 to 3 (a32). Loops above circles 2 and 3 carry a22 and a33. Two curved arrows below go back to circle 1: from 2 (a12) and from 3 (a13); these are the births."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -137,11 +137,11 @@
 <use xlink:href="#glyph-1-10" x="246.767" y="131.612"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-0" x="69.506" y="95.014"/>
+<use xlink:href="#glyph-2-0" x="69.506" y="82.055"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-0" x="72.915" y="96.687"/>
-<use xlink:href="#glyph-3-1" x="75.693" y="96.687"/>
+<use xlink:href="#glyph-3-0" x="72.915" y="83.728"/>
+<use xlink:href="#glyph-3-1" x="75.693" y="83.728"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-0" x="124.78" y="115.752"/>

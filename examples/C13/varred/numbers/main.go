@@ -141,7 +141,9 @@ func main() {
 	}
 	// f = x1 x2 for the exercise
 	for _, n := range []int{2, 4, 10} {
-		_, vv := rep(func(r *rand.Rand) float64 { return varred.Latin(func(x []float64) float64 { return x[0] * x[1] }, 2, n, r) }, 1000000, rng(12, uint64(n)))
+		_, vv := rep(func(r *rand.Rand) float64 {
+			return varred.Latin(func(x []float64) float64 { return x[0] * x[1] }, 2, n, r)
+		}, 1000000, rng(12, uint64(n)))
 		nn := float64(n)
 		// exact formula derived in the solution
 		exact := lhsx1x2(nn)

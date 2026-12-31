@@ -291,7 +291,7 @@ level: graduate
 prereqs: [F7, G5]
 pages: 450
 msc: [03B, 55U]
-status: writing
+status: review
 ```
 
 **Why read it.** In homotopy type theory a proof of an equality is a path, and types behave like spaces. You can compute homotopy groups of spheres by writing programs, and isomorphic structures are equal by an axiom. It is a second foundation of mathematics beside sets and the type theory of Lean.

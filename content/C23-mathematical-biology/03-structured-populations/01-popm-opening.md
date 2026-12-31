@@ -17,7 +17,7 @@ $$ L^2 = \begin{pmatrix} 0 & 2 & 0 \\ 0 & 0 & 3 \\ 1/6 & 0 & 0 \end{pmatrix} , \
 So $n(t + 3) = n(t)$ for every start and every $t$. The population neither grows nor dies out, but it does not stand still either.
 
 ::: example ex:popm-beetle-sixty (Sixty in each class)
-Boardman and his coauthors start with 60 females in each class [@boardman2007, page 6]. By @eq:popm-beetle the next three censuses are
+Boardman and his coauthors start with 60 females in each class [@boardman2007, page 7]. By @eq:popm-beetle the next three censuses are
 $$ \begin{pmatrix} 60 \\ 60 \\ 60 \end{pmatrix} \to \begin{pmatrix} 360 \\ 30 \\ 20 \end{pmatrix} \to \begin{pmatrix} 120 \\ 180 \\ 10 \end{pmatrix} \to \begin{pmatrix} 60 \\ 60 \\ 60 \end{pmatrix} . $$
 The totals are 180, 410, 310 and 180. The mix of ages changes each year, and it comes back after three years.
 :::

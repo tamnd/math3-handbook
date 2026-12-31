@@ -47,9 +47,9 @@ where $\bar T$ is the generation time of @eq:popm-leslie-vectors. So $e_a$ does 
 :::
 
 ::: proof
-Let $\varphi(x; f, s) = \sum_i \ell_i f_i x^{-i}$ for $x > 0$, $f_i \ge 0$ and $s_a > 0$. Here $\ell_i = s_1 \cdots s_{i-1}$, so $\partial \ell_i / \partial s_a = \ell_i / s_a$ for $i > a$ and $0$ for $i \le a$. The root $\lambda$ solves $\varphi(\lambda; f, s) = 1$, and
+Let $\varphi(x; f, s) = \sum_i \ell_i f_i x^{-i}$ for $x > 0$, $f \in \mathbb{R}^m$ and $s \in \mathbb{R}^{m-1}$, where $\ell_i = s_1 \cdots s_{i-1}$. This is an open set, and $\varphi$ is a polynomial in $x^{-1}$, $f$ and $s$, so it is $C^1$ there. At a point with $s_a > 0$, $\partial \ell_i / \partial s_a = \ell_i / s_a$ for $i > a$ and $0$ for $i \le a$. The root $\lambda$ solves $\varphi(\lambda; f, s) = 1$, and
 $$ \frac{\partial \varphi}{\partial x}(\lambda) = - \sum_i i \, \ell_i f_i \lambda^{-i-1} = - \frac{\bar T}{\lambda} < 0 . $$
-The function $\varphi$ is a polynomial in $x^{-1}$, $f$ and $s$, so it is $C^1$ for $x > 0$. By @thm:implicit-function for the equation $\varphi = 1$ in the unknown $x$, the root is a $C^1$ function of $(f, s)$, with
+By @thm:implicit-function for the equation $\varphi = 1$ in the unknown $x$, the root near $\lambda$ is a $C^1$ function of $(f, s)$. Where all $f_i \ge 0$, this root is the only positive root, by @prop:popm-euler-lotka. Its derivatives are
 $$ \frac{\partial \lambda}{\partial f_i} = \frac{\ell_i \lambda^{-i}}{\bar T / \lambda} , \qquad \frac{\partial \lambda}{\partial s_a} = \frac{\sum_{i > a} \ell_i f_i \lambda^{-i} / s_a}{\bar T / \lambda} . $$
 Multiply by $f_i / \lambda$ and by $s_a / \lambda$. The sum in $e_a$ has fewer terms as $a$ grows, and all terms are $\ge 0$. For $a \ge \omega$ all its terms have $f_i = 0$.
 :::
@@ -125,7 +125,7 @@ The stable distribution has 21% eggs and hatchlings, 67% small juveniles, 11% la
 | $a_{44}$ | 0.1385 | $a_{16}$ | 0.0003 |
 | | | $a_{17}$ | 0.0386 |
 
-Their sum is 1, as in the paper [@crousecrowdercaswell1987, page 1417]. The four steps $a_{21}$, $a_{32}$, $a_{43}$ and $a_{54}$ have the same elasticity, since every line of descent passes each of them once. The survival of the eggs enters only through $a_{21}$, and it has one of the smallest elasticities. The stays of the juveniles and of the mature breeders, $a_{22}$, $a_{33}$, $a_{44}$ and $a_{77}$, have the largest ones.
+Their sum is 1, as in the paper [@crousecrowdercaswell1987, page 1417]. The four steps $a_{21}$, $a_{32}$, $a_{43}$ and $a_{54}$ have the same elasticity, since every line of descent passes each of them once. The survival of the eggs enters only through $a_{21}$, and its elasticity $0.0510$ is less than a quarter of that of $a_{77}$. The stays of the juveniles and of the mature breeders, $a_{22}$, $a_{33}$, $a_{44}$ and $a_{77}$, have the largest ones.
 
 The effects of large changes agree with this. With the survival of eggs and hatchlings raised to 1, the program gives $\lambda = 0.96496$ and $r = -0.03567$, and the paper reports $r = -0.0357$ [@crousecrowdercaswell1987, page 1419]. The population still declines. Raise instead the yearly survival of the large juveniles from $0.6758$ in @eq:popm-stage, with $d = 8$:
 

@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:popm-renewal
 1. $\int_0^\infty c \, a e^{-(1 + s) a} \, da$ is finite only for $s > -1$, so $I = (-1, \infty)$ and $\psi(s) = c/(1 + s)^2$ there. The number $-1 - \sqrt c$ is not in $I$. The root is $r = \sqrt c - 1$.
 2. $R_0 = 3 \int_1^2 e^{-a} \, da = 3(e^{-1} - e^{-2}) = 0.698 < 1$. By part 4 of @lem:popm-lotka-root the root exists, and by part 3 it is negative. So no.
-3. The bound $h \le C$ gives $z \le C K$, so $z$ is directly Riemann integrable. It also gives $c^* \le C$ and bounds the part $a > t$ of the distance. With $\omega(a) = e^{-ra} \ell(a)$, $W < \infty$ gives $\int_t^\infty \omega \to 0$ and the integrable bound $(M_Z + C) \omega$.
+3. The bound $h \le C$ gives $z \le C \tilde K$, so $z$ is directly Riemann integrable. It also gives $c^* \le C$ and bounds the part $a > t$ of the distance. With $\tilde\ell(a) = e^{-ra} \ell(a)$, $W < \infty$ gives $\int_t^\infty \tilde\ell \to 0$ and the integrable bound $(M_Z + C) \tilde\ell$.
 4. Only in part 2: under a density the set $\{d, 2d, \ldots\}$ has probability $0$, so the law is not arithmetic, and part 1 of @thm:renw-key applies.
 :::
 

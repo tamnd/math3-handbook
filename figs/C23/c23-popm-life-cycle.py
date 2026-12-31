@@ -58,7 +58,8 @@ def life_cycle(c):
             assert min(y for _, y in pts) < -R - 0.5
             c.path(pts, arrow="->", color="series1")
             lo = min(pts, key=lambda t: t[1])
-            c.label(lo, "a_{%d%d}" % (i, j), pos="below", size="footnotesize", color="series1")
+            # The label of a_12 stands above its arc, since the arc of a_13 passes below it.
+            c.label(lo, "a_{%d%d}" % (i, j), pos="above" if j == 2 else "below", size="footnotesize", color="series1")
     for k in sorted(LOOPS):
         x, y = NODE[k]
         c.arc((x, y + R + 0.28), 0.28, -60, 240, arrow="->")

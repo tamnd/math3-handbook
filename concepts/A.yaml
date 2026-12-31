@@ -9146,6 +9146,95 @@
     vi: định lý biểu diễn trực tiếp con của Birkhoff
   home: A14/06-algebras-and-congruences/08-alc-subdirect
   prerequisites: [subdirectly-irreducible-algebra, zorn-lemma]
+- id: variety-of-algebras
+  term:
+    en: variety of algebras
+    vi: đa tạp các đại số
+  forms:
+    en: [variety, varieties, varieties of algebras]
+    vi: [đa tạp, các đa tạp]
+  home: A14/07-free-algebras-hsp/02-hsp-operators
+  prerequisites: [general-algebra, direct-product-of-algebras, proper-class]
+- id: term-algebra
+  term:
+    en: term algebra
+    vi: đại số hạng thức
+  forms:
+    en: [term algebras]
+    vi: [các đại số hạng thức]
+  home: A14/07-free-algebras-hsp/03-hsp-terms
+  prerequisites: [first-order-term, general-algebra]
+  mathlib: FirstOrder.Language.Term
+- id: term-operation
+  term:
+    en: term operation
+    vi: phép toán hạng thức
+  forms:
+    en: [term operations]
+    vi: [các phép toán hạng thức]
+  home: A14/07-free-algebras-hsp/03-hsp-terms
+  prerequisites: [term-algebra]
+  mathlib: FirstOrder.Language.Term.realize
+- id: identity-of-algebras
+  term:
+    en: identity of algebras
+    vi: đồng nhất thức
+  forms:
+    en: [identity, identities]
+    vi: [các đồng nhất thức]
+  home: A14/07-free-algebras-hsp/04-hsp-identities
+  prerequisites: [term-algebra]
+- id: equational-theory
+  term:
+    en: equational theory
+    vi: lý thuyết đẳng thức
+  forms:
+    en: [equational theories]
+    vi: [các lý thuyết đẳng thức]
+  home: A14/07-free-algebras-hsp/04-hsp-identities
+  prerequisites: [identity-of-algebras, polarity]
+- id: relatively-free-algebra
+  term:
+    en: free algebra of a class
+    vi: đại số tự do của một lớp
+  forms:
+    en: [free algebra of the class, free algebras of a class]
+    vi: [đại số tự do của lớp, các đại số tự do của một lớp]
+  home: A14/07-free-algebras-hsp/05-hsp-free-algebras
+  prerequisites: [term-algebra, algebra-congruence, identity-of-algebras]
+- id: birkhoff-hsp-theorem
+  term:
+    en: 'Birkhoff''s HSP theorem'
+    vi: định lý HSP của Birkhoff
+  home: A14/07-free-algebras-hsp/06-hsp-birkhoff
+  prerequisites: [variety-of-algebras, relatively-free-algebra]
+- id: fully-invariant-congruence
+  term:
+    en: fully invariant congruence
+    vi: tương đẳng bất biến hoàn toàn
+  forms:
+    en: [fully invariant, fully invariant congruences]
+    vi: [bất biến hoàn toàn, các tương đẳng bất biến hoàn toàn]
+  home: A14/07-free-algebras-hsp/07-hsp-equational-logic
+  prerequisites: [algebra-congruence, term-algebra]
+- id: birkhoff-completeness-theorem
+  term:
+    en: completeness of equational logic
+    vi: tính đầy đủ của logic đẳng thức
+  forms:
+    en: ['Birkhoff''s completeness theorem']
+    vi: [định lý đầy đủ của Birkhoff]
+  home: A14/07-free-algebras-hsp/07-hsp-equational-logic
+  prerequisites: [fully-invariant-congruence, equational-theory]
+- id: locally-finite-variety
+  term:
+    en: locally finite variety
+    vi: đa tạp hữu hạn địa phương
+  forms:
+    en: [locally finite varieties]
+    vi: [các đa tạp hữu hạn địa phương]
+  home: A14/07-free-algebras-hsp/08-hsp-locally-finite
+  prerequisites: [variety-of-algebras, relatively-free-algebra]
 - id: semiregular-action
   term:
     en: semiregular action
@@ -10621,3 +10710,84 @@
     en: [Jacobson commutativity theorem]
   home: A18/05-primitive-rings-density/06-prmt-commutativity
   prerequisites: [jacobson-density-theorem, wedderburn-little-theorem, semiprimitive-ring]
+- id: unitary-similarity
+  term:
+    en: unitary similarity
+    vi: tính đồng dạng unita
+  forms:
+    en: [unitarily similar, unitarily similar matrices]
+    vi: [đồng dạng unita, các ma trận đồng dạng unita]
+  home: A17/01-unitary-similarity/01-usim-opening
+  prerequisites: [unitary-operator, similar-matrices]
+- id: specht-theorem
+  term:
+    en: Specht's theorem
+    vi: định lý Specht
+  forms:
+    en: [Specht theorem, theorem of Specht]
+    vi: [định lý của Specht]
+  home: A17/01-unitary-similarity/04-usim-specht
+  prerequisites: [unitary-similarity, trace]
+- id: toeplitz-hausdorff-theorem
+  term:
+    en: Toeplitz-Hausdorff theorem
+    vi: định lý Toeplitz-Hausdorff
+  forms:
+    en: [theorem of Toeplitz and Hausdorff]
+    vi: [định lý của Toeplitz và Hausdorff]
+  home: A17/01-unitary-similarity/05-usim-numerical-range
+  prerequisites: [numerical-range, convex-set]
+- id: numerical-radius
+  term:
+    en: numerical radius
+    vi: bán kính số
+  forms:
+    en: [numerical radii]
+    vi: [các bán kính số]
+  home: A17/01-unitary-similarity/07-usim-numerical-radius
+  prerequisites: [numerical-range, spectral-norm]
+- id: unitary-dilation
+  term:
+    en: unitary dilation
+    vi: phép giãn unita
+  forms:
+    en: [unitary dilations]
+    vi: [các phép giãn unita]
+  home: A17/01-unitary-similarity/08-usim-dilations
+  prerequisites: [unitary-operator, spectral-norm, operator-square-root]
+- id: von-neumann-inequality
+  term:
+    en: von Neumann's inequality
+    vi: bất đẳng thức von Neumann
+  forms:
+    en: [von Neumann inequality, inequality of von Neumann]
+    vi: [bất đẳng thức của von Neumann]
+  home: A17/01-unitary-similarity/08-usim-dilations
+  prerequisites: [unitary-dilation, spectral-norm, polynomial-of-operator]
+- id: ky-fan-maximum-principle
+  term:
+    en: Ky Fan's maximum principle
+    vi: nguyên lý cực đại Ky Fan
+  home: A17/02-weyl-inequalities/02-wmin-ky-fan
+  prerequisites: [rayleigh-quotient, trace]
+- id: matrix-compression
+  term:
+    en: matrix compression
+    vi: phép nén ma trận
+  forms:
+    en: [compression, compressions]
+    vi: [phép nén]
+  home: A17/02-weyl-inequalities/04-wmin-interlacing
+  prerequisites: [self-adjoint-operator, orthogonal-projection]
+- id: inverse-interlacing
+  term:
+    en: inverse interlacing
+    vi: bài toán đan xen ngược
+  home: A17/02-weyl-inequalities/04-wmin-interlacing
+  prerequisites: [matrix-compression]
+- id: wielandt-minimax
+  term:
+    en: Wielandt's minimax principle
+    vi: nguyên lý minimax Wielandt
+  home: A17/02-weyl-inequalities/06-wmin-wielandt
+  prerequisites: [ky-fan-maximum-principle, rayleigh-quotient]

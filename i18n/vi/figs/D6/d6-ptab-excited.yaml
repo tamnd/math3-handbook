@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-ptab-excited.py in Vietnamese.
+alt:
+  d6-ptab-excited: "Năm bản sao của biểu đồ 4 3 2 1, mỗi bản có ba ô tô màu. Bản thứ nhất có các ô của 2 1. Hai mũi tên đi ra từ bản này, một mũi tên đến bản trong đó ô (1, 2) đã chuyển đến (2, 3), và một mũi tên đến bản trong đó (2, 1) đã chuyển đến (3, 2). Các mũi tên từ cả hai bản này dẫn đến bản có (1, 1), (2, 3) và (3, 2). Mũi tên cuối cùng dẫn đến bản có (2, 2), (2, 3) và (3, 2). Các tích bên dưới là 27, 135, 135, 675 và 1575."

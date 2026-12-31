@@ -4,13 +4,20 @@ Written by `mhb figs --index --volume F12`; do not edit. Each picture is drawn f
 
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
-| <img src="f12-arch-lever.svg" width="220" alt="f12-arch-lever"><br>f12-arch-lever | [f12-arch-lever.py `draw`](f12-arch-lever.py#L43) |  |  |
-| <img src="f12-arch-neusis.svg" width="220" alt="f12-arch-neusis"><br>f12-arch-neusis | [f12-arch-neusis.py `draw`](f12-arch-neusis.py#L28) |  |  |
+| <img src="f12-arch-lever.svg" width="220" alt="f12-arch-lever"><br>f12-arch-lever | [f12-arch-lever.py `draw`](f12-arch-lever.py#L43) | fig:arch-lever | [F12-history-of-mathematics/04-archimedes-and-apollonius/05-arch-method.md:15](../../content/F12-history-of-mathematics/04-archimedes-and-apollonius/05-arch-method.md#L15) |
+| <img src="f12-arch-neusis.svg" width="220" alt="f12-arch-neusis"><br>f12-arch-neusis | [f12-arch-neusis.py `draw`](f12-arch-neusis.py#L28) | fig:arch-neusis | [F12-history-of-mathematics/04-archimedes-and-apollonius/06-arch-spiral.md:35](../../content/F12-history-of-mathematics/04-archimedes-and-apollonius/06-arch-spiral.md#L35) |
 | <img src="f12-arch-parabola-segment.svg" width="220" alt="f12-arch-parabola-segment"><br>f12-arch-parabola-segment | [f12-arch-parabola-segment.py `draw`](f12-arch-parabola-segment.py#L35) | fig:arch-parabola-segment | [F12-history-of-mathematics/04-archimedes-and-apollonius/index.md:7](../../content/F12-history-of-mathematics/04-archimedes-and-apollonius/index.md#L7) |
-| <img src="f12-arch-polygons.svg" width="220" alt="f12-arch-polygons"><br>f12-arch-polygons | [f12-arch-polygons.py `draw`](f12-arch-polygons.py#L40) |  |  |
-| <img src="f12-arch-sphere-cylinder.svg" width="220" alt="f12-arch-sphere-cylinder"><br>f12-arch-sphere-cylinder | [f12-arch-sphere-cylinder.py `draw`](f12-arch-sphere-cylinder.py#L27) |  |  |
-| <img src="f12-arch-spiral.svg" width="220" alt="f12-arch-spiral"><br>f12-arch-spiral | [f12-arch-spiral.py `draw`](f12-arch-spiral.py#L34) |  |  |
-| <img src="f12-arch-symptoms.svg" width="220" alt="f12-arch-symptoms"><br>f12-arch-symptoms | [f12-arch-symptoms.py `draw`](f12-arch-symptoms.py#L38) |  |  |
+| <img src="f12-arch-polygons.svg" width="220" alt="f12-arch-polygons"><br>f12-arch-polygons | [f12-arch-polygons.py `draw`](f12-arch-polygons.py#L40) | fig:arch-polygons | [F12-history-of-mathematics/04-archimedes-and-apollonius/03-arch-circle.md:37](../../content/F12-history-of-mathematics/04-archimedes-and-apollonius/03-arch-circle.md#L37) |
+| <img src="f12-arch-sphere-cylinder.svg" width="220" alt="f12-arch-sphere-cylinder"><br>f12-arch-sphere-cylinder | [f12-arch-sphere-cylinder.py `draw`](f12-arch-sphere-cylinder.py#L27) | fig:arch-sphere-cylinder | [F12-history-of-mathematics/04-archimedes-and-apollonius/05-arch-method.md:55](../../content/F12-history-of-mathematics/04-archimedes-and-apollonius/05-arch-method.md#L55) |
+| <img src="f12-arch-spiral.svg" width="220" alt="f12-arch-spiral"><br>f12-arch-spiral | [f12-arch-spiral.py `draw`](f12-arch-spiral.py#L34) | fig:arch-spiral | [F12-history-of-mathematics/04-archimedes-and-apollonius/06-arch-spiral.md:21](../../content/F12-history-of-mathematics/04-archimedes-and-apollonius/06-arch-spiral.md#L21) |
+| <img src="f12-arch-symptoms.svg" width="220" alt="f12-arch-symptoms"><br>f12-arch-symptoms | [f12-arch-symptoms.py `draw`](f12-arch-symptoms.py#L38) | fig:arch-symptoms | [F12-history-of-mathematics/04-archimedes-and-apollonius/07-arch-apollonius.md:23](../../content/F12-history-of-mathematics/04-archimedes-and-apollonius/07-arch-apollonius.md#L23) |
+| <img src="f12-cnin-bakhshali.svg" width="220" alt="f12-cnin-bakhshali"><br>f12-cnin-bakhshali | [f12-cnin-bakhshali.py `draw`](f12-cnin-bakhshali.py#L37) | fig:cnin-bakhshali | [F12-history-of-mathematics/05-china-and-india/07-cnin-zero.md:43](../../content/F12-history-of-mathematics/05-china-and-india/07-cnin-zero.md#L43) |
+| <img src="f12-cnin-board.svg" width="220" alt="f12-cnin-board"><br>f12-cnin-board | [f12-cnin-board.py `draw`](f12-cnin-board.py#L49) | fig:cnin-board | [F12-history-of-mathematics/05-china-and-india/index.md:7](../../content/F12-history-of-mathematics/05-china-and-india/index.md#L7) |
+| <img src="f12-cnin-kuttaka.svg" width="220" alt="f12-cnin-kuttaka"><br>f12-cnin-kuttaka | [f12-cnin-kuttaka.py `draw`](f12-cnin-kuttaka.py#L43) | fig:cnin-kuttaka | [F12-history-of-mathematics/05-china-and-india/06-cnin-kuttaka.md:59](../../content/F12-history-of-mathematics/05-china-and-india/06-cnin-kuttaka.md#L59) |
+| <img src="f12-cnin-liu-hui.svg" width="220" alt="f12-cnin-liu-hui"><br>f12-cnin-liu-hui | [f12-cnin-liu-hui.py `draw`](f12-cnin-liu-hui.py#L39) | fig:cnin-liu-hui | [F12-history-of-mathematics/05-china-and-india/04-cnin-liu-hui.md:17](../../content/F12-history-of-mathematics/05-china-and-india/04-cnin-liu-hui.md#L17) |
+| <img src="f12-cnin-madhava.svg" width="220" alt="f12-cnin-madhava"><br>f12-cnin-madhava | [f12-cnin-madhava.py `draw`](f12-cnin-madhava.py#L52) | fig:cnin-madhava | [F12-history-of-mathematics/05-china-and-india/09-cnin-kerala.md:34](../../content/F12-history-of-mathematics/05-china-and-india/09-cnin-kerala.md#L34) |
+| <img src="f12-cnin-pell.svg" width="220" alt="f12-cnin-pell"><br>f12-cnin-pell | [f12-cnin-pell.py `draw`](f12-cnin-pell.py#L50) | fig:cnin-pell | [F12-history-of-mathematics/05-china-and-india/08-cnin-bhavana.md:42](../../content/F12-history-of-mathematics/05-china-and-india/08-cnin-bhavana.md#L42) |
+| <img src="f12-cnin-pi-values.svg" width="220" alt="f12-cnin-pi-values"><br>f12-cnin-pi-values | [f12-cnin-pi-values.py `draw`](f12-cnin-pi-values.py#L48) | fig:cnin-pi-values | [F12-history-of-mathematics/05-china-and-india/04-cnin-liu-hui.md:48](../../content/F12-history-of-mathematics/05-china-and-india/04-cnin-liu-hui.md#L48) |
 | <img src="f12-eucl-anthyphairesis.svg" width="220" alt="f12-eucl-anthyphairesis"><br>f12-eucl-anthyphairesis | [f12-eucl-anthyphairesis.py `draw`](f12-eucl-anthyphairesis.py#L44) | fig:eucl-anthyphairesis | [F12-history-of-mathematics/03-greek-mathematics/04-eucl-anthyphairesis.md:46](../../content/F12-history-of-mathematics/03-greek-mathematics/04-eucl-anthyphairesis.md#L46) |
 | <img src="f12-eucl-descent.svg" width="220" alt="f12-eucl-descent"><br>f12-eucl-descent | [f12-eucl-descent.py `draw`](f12-eucl-descent.py#L36) | fig:eucl-descent | [F12-history-of-mathematics/03-greek-mathematics/index.md:7](../../content/F12-history-of-mathematics/03-greek-mathematics/index.md#L7) |
 | <img src="f12-eucl-eudoxus.svg" width="220" alt="f12-eucl-eudoxus"><br>f12-eucl-eudoxus | [f12-eucl-eudoxus.py `draw`](f12-eucl-eudoxus.py#L28) | fig:eucl-eudoxus | [F12-history-of-mathematics/03-greek-mathematics/05-eucl-eudoxus.md:23](../../content/F12-history-of-mathematics/03-greek-mathematics/05-eucl-eudoxus.md#L23) |
@@ -36,9 +43,4 @@ Written by `mhb figs --index --volume F12`; do not edit. Each picture is drawn f
 
 ## Figures no text uses
 
-- f12-arch-lever
-- f12-arch-neusis
-- f12-arch-polygons
-- f12-arch-sphere-cylinder
-- f12-arch-spiral
-- f12-arch-symptoms
+None.

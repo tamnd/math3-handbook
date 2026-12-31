@@ -47,7 +47,7 @@ By part 3 of @thm:popm-growth, the total reproductive value $v^{\mathsf T} n(t)$
 ::: corollary cor:popm-leslie-vectors (Vectors of a Leslie matrix) {lean="none: the proof checks two eigenvector equations by sums over the ages; Mathlib has no Leslie matrices"}
 Let $L$ be the Leslie matrix @eq:popm-leslie with $s_1, \dots, s_{m-1} > 0$ and $\ell_i f_i > 0$ for some $i$, and let $\lambda$ be the root of @eq:popm-euler-lotka. Put
 $$ w_i = \ell_i \lambda^{-(i-1)} , \qquad v_i = \frac{\lambda^{i-1}}{\ell_i} \sum_{k=i}^m \ell_k f_k \lambda^{-k} , \qquad \bar T = \sum_{k=1}^m k \, \ell_k f_k \lambda^{-k} . $$ {#eq:popm-leslie-vectors}
-Then $L w = \lambda w$, $v^{\mathsf T} L = \lambda v^{\mathsf T}$, $v_1 = 1$ and $v^{\mathsf T} w = \bar T$. If also $f_m > 0$, then $v > 0$ and $w > 0$ are the Perron vectors of $L$, and the limit in @thm:popm-growth is $(v^{\mathsf T} n_0 / \bar T) \, w$.
+Then $L w = \lambda w$, $v^{\mathsf T} L = \lambda v^{\mathsf T}$, $v_1 = 1$ and $v^{\mathsf T} w = \bar T$. If also $f_m > 0$, then $v > 0$ and $w > 0$ are the Perron vectors of $L$, and the limit of the averages in @thm:popm-growth is $(v^{\mathsf T} n_0 / \bar T) \, w$. If $L$ is primitive, this is also the limit of $\lambda^{-t} L^t n_0$.
 :::
 
 ::: proof

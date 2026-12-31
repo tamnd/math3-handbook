@@ -72,7 +72,7 @@ Let $\tilde k(a) = e^{-ra} k(a)$. Then $\tilde k \ge 0$, $\int_0^\infty \tilde k
 
 For a measurable, locally bounded $B$, put $Z(t) = e^{-rt} B(t)$. Since $e^{-rt} = e^{-ra} e^{-r(t - a)}$, we have $e^{-rt} k(a) B(t - a) = \tilde k(a) Z(t - a)$. So $B$ solves the equation of part 1 if and only if
 $$ Z(t) = z(t) + \int_0^t \tilde k(a) \, Z(t - a) \, da = z(t) + \mathbb{E}\big[ Z(t - X) \, \mathbf{1}_{\{X \le t\}} \big] , $$
-which is @eq:renw-equation. The functions $e^{rt}$ and $e^{-rt}$ are bounded on each $[0, T]$, so $B \mapsto Z$ is a bijection of the measurable, locally bounded functions. A directly Riemann integrable function is bounded, since $\delta \sum_k \sup \lvert z \rvert < \infty$ in @def:renw-dri, so $z$ is measurable and locally bounded. By @prop:renw-equation there is exactly one measurable, locally bounded $Z$, and this proves part 1.
+which is @eq:renw-equation. The functions $e^{rt}$ and $e^{-rt}$ are bounded on each $[0, T]$, so $B \mapsto Z$ is a bijection of the measurable, locally bounded functions. Since $G$ is measurable and locally bounded, so is $z(t) = e^{-rt} G(t)$. By @prop:renw-equation there is exactly one measurable, locally bounded $Z$, and this proves part 1.
 
 For part 2, let $d > 0$. The set $\{d, 2d, \ldots\}$ is countable, so it has probability $0$ under a density, and the law of $X$ is not arithmetic (@def:renw-arithmetic). Part 1 of @thm:renw-key gives $Z(t) \to \frac{1}{\kappa} \int_0^\infty z$.
 :::
@@ -88,48 +88,48 @@ Let $z : [0, \infty) \to \mathbb{R}$ be continuous, and let $\lvert z \rvert \le
 ::: proof
 Let $\delta > 0$, and let $\overline z_k$ and $\underline z_k$ be the supremum and the infimum of $z$ on $[k\delta, (k+1)\delta)$. Since $M$ is nonincreasing, $\sup \lvert z \rvert \le M(k\delta)$ there, and $\delta M(k \delta) \le \int_{(k-1)\delta}^{k\delta} M$ for $k \ge 1$. So
 $$ \delta \sum_{k \ge 0} M(k\delta) \le \delta M(0) + \int_0^\infty M < \infty . $$
-Let $\varepsilon > 0$, and choose $X$ with $\int_X^\infty M < \varepsilon$. Let $\delta \le 1$. For $k \delta \ge X + 1$ we have $\overline z_k - \underline z_k \le 2 M(k\delta)$ and $(k - 1)\delta \ge X$, so these $k$ give at most $2 \int_X^\infty M < 2 \varepsilon$ in $\delta \sum_k (\overline z_k - \underline z_k)$. The function $z$ is uniformly continuous on $[0, X + 2]$. So there is $\eta \in (0, 1]$ with $\lvert z(s) - z(u) \rvert < \varepsilon / (X + 2)$ for $s, u \in [0, X + 2]$ with $\lvert s - u \rvert \le \eta$. Let $\delta \le \eta$. For $k \delta < X + 1$ the interval $[k\delta, (k+1)\delta)$ lies in $[0, X + 2]$, so $\overline z_k - \underline z_k \le \varepsilon / (X + 2)$. There are at most $(X + 1)/\delta + 1$ such $k$, so they give at most $(X + 1 + \delta) \, \varepsilon / (X + 2) \le \varepsilon$. Hence $\delta \sum_k (\overline z_k - \underline z_k) < 3 \varepsilon$ for all $\delta \le \eta$, and @eq:renw-dri holds.
+Let $\varepsilon > 0$, and choose $T$ with $\int_T^\infty M < \varepsilon$. Let $\delta \le 1$. For $k \delta \ge T + 1$ we have $\overline z_k - \underline z_k \le 2 M(k\delta)$ and $(k - 1)\delta \ge T$, so these $k$ give at most $2 \int_T^\infty M < 2 \varepsilon$ in $\delta \sum_k (\overline z_k - \underline z_k)$. The function $z$ is uniformly continuous on $[0, T + 2]$. So there is $\eta \in (0, 1]$ with $\lvert z(s) - z(u) \rvert < \varepsilon / (T + 2)$ for $s, u \in [0, T + 2]$ with $\lvert s - u \rvert \le \eta$. Let $\delta \le \eta$. For $k \delta < T + 1$ the interval $[k\delta, (k+1)\delta)$ lies in $[0, T + 2]$, so $\overline z_k - \underline z_k \le \varepsilon / (T + 2)$. There are at most $(T + 1)/\delta + 1$ such $k$, so they give at most $(T + 1 + \delta) \, \varepsilon / (T + 2) \le \varepsilon$. Hence $\delta \sum_k (\overline z_k - \underline z_k) < 3 \varepsilon$ for all $\delta \le \eta$, and @eq:renw-dri holds.
 :::
 
 ## The stable age distribution
 
-The theorem speaks of births. The age density follows from @eq:popm-age-density. Let $\omega(a) = e^{-ra} \ell(a)$ and $W = \int_0^\infty \omega$. A start of the form $n_0 = h \, \omega$, with $h$ bounded, is at most a multiple of the stable shape.
+The theorem speaks of births. The age density follows from @eq:popm-age-density. Let $\tilde\ell(a) = e^{-ra} \ell(a)$ and $W = \int_0^\infty \tilde\ell$. A start of the form $n_0 = h \, \tilde\ell$, with $h$ bounded, is at most a multiple of the stable shape.
 
 ::: corollary cor:popm-stable-age (The ages settle down) {lean="none: the proof uses the key renewal theorem of P4, which has no Lean proof in this handbook"}
-Let $\ell$, $f$ and $k$ be as in @def:popm-maternity. Let $r$ be a real root of @eq:popm-lotka with $\kappa < \infty$, and let $W < \infty$. Let $n_0(b) = h(b) \, e^{-rb} \ell(b)$, where $h$ is measurable with $0 \le h \le C$. Let $\tilde k(a) = e^{-ra} k(a)$ and $K(b) = \int_b^\infty \tilde k$.
+Let $\ell$, $f$ and $k$ be as in @def:popm-maternity. Let $r$ be a real root of @eq:popm-lotka with $\kappa < \infty$, and let $W < \infty$. Let $n_0(b) = h(b) \, e^{-rb} \ell(b)$, where $h$ is measurable with $0 \le h \le C$. Let $\tilde k(a) = e^{-ra} k(a)$ and $\tilde K(b) = \int_b^\infty \tilde k$.
 
 1. The equation @eq:popm-lotka-renewal has exactly one measurable, locally bounded solution $B$. It is $\ge 0$, and $e^{-rt} B(t) \to c^*$ with
-$$ c^* = \frac{1}{\kappa} \int_0^\infty h(b) \, K(b) \, db \in [0, C] . $$ {#eq:popm-stable-constant}
+$$ c^* = \frac{1}{\kappa} \int_0^\infty h(b) \, \tilde K(b) \, db \in [0, C] . $$ {#eq:popm-stable-constant}
 2. With $n$ from @eq:popm-age-density, $\int_0^\infty \lvert e^{-rt} n(t, a) - c^* e^{-ra} \ell(a) \rvert \, da \to 0$ as $t \to \infty$.
 3. Let $N(t) = \int_0^\infty n(t, a) \, da$. If $c^* > 0$, then $N(t) > 0$ for large $t$, and $n(t, \cdot) / N(t)$ tends in $L^1$ to the stable age distribution $e^{-ra} \ell(a) / W$.
 :::
 
 ::: proof
 *The function $z$.* Where $\ell(b) > 0$, the integrand of $G$ is $h(b) e^{-rb} k(b + t)$. Where $\ell(b) = 0$, also $\ell(b + t) = 0$, so $k(b + t) = 0$ and $n_0(b) = 0$. Hence
-$$ z(t) = e^{-rt} G(t) = \int_0^\infty h(b) \, \tilde k(b + t) \, db , \qquad 0 \le z(t) \le C \int_t^\infty \tilde k = C \, K(t) . $$
-The function $K$ is nonincreasing with $K(0) = 1$, and by Tonelli's theorem $\int_0^\infty K(t) \, dt = \int_0^\infty \tilde k(a) \int_0^a dt \, da = \kappa$.
+$$ z(t) = e^{-rt} G(t) = \int_0^\infty h(b) \, \tilde k(b + t) \, db , \qquad 0 \le z(t) \le C \int_t^\infty \tilde k = C \, \tilde K(t) . $$
+The function $\tilde K$ is nonincreasing with $\tilde K(0) = 1$, and by Tonelli's theorem $\int_0^\infty \tilde K(t) \, dt = \int_0^\infty \tilde k(a) \int_0^a dt \, da = \kappa$.
 
 *Continuity.* Extend $\tilde k$ by $0$ to $\mathbb{R}$, so that $\tilde k \in L^1(\mathbb{R})$. For $t, t' \ge 0$, with $x = b + t'$,
 $$ \lvert z(t) - z(t') \rvert \le C \int_0^\infty \lvert \tilde k(b + t) - \tilde k(b + t') \rvert \, db \le C \int_{\mathbb{R}} \lvert \tilde k(x + t - t') - \tilde k(x) \rvert \, dx . $$
 By @prop:lsp-translation with $p = 1$, the right side tends to $0$ as $t - t' \to 0$. So $z$ is continuous.
 
-*The births.* By @lem:popm-dri-bound with $M = C K$, the function $z$ is directly Riemann integrable. The function $G = e^{rt} z$ is continuous, so it is measurable and locally bounded. @thm:popm-renewal gives $B$ and the limit, and by Tonelli's theorem $\int_0^\infty z = \int_0^\infty h(b) K(b) \, db$. Since $\int K = \kappa$, we get $c^* \le C$. The solution is @eq:renw-solution for $Z = e^{-rt} B$, a mean of sums of values of $z \ge 0$, so $B \ge 0$.
+*The births.* By @lem:popm-dri-bound with $M = C \tilde K$, the function $z$ is directly Riemann integrable. The function $G = e^{rt} z$ is continuous, so it is measurable and locally bounded. @thm:popm-renewal gives $B$ and the limit, and by Tonelli's theorem $\int_0^\infty z = \int_0^\infty h(b) \tilde K(b) \, db$. Since $\int \tilde K = \kappa$, we get $c^* \le C$. The solution is @eq:renw-solution for $Z = e^{-rt} B$, a mean of sums of values of $z \ge 0$, so $B \ge 0$.
 
-*The ages.* Let $Z(t) = e^{-rt} B(t)$ and $\omega(a) = e^{-ra} \ell(a)$. For $a < t$, @eq:popm-age-density gives $e^{-rt} n(t, a) = Z(t - a) \, \omega(a)$. For $a \ge t$ with $\ell(a - t) > 0$, it gives $e^{-rt} h(a - t) e^{-r(a - t)} \ell(a) = h(a - t) \, \omega(a)$. If $\ell(a - t) = 0$, then $\ell(a) = 0$, and both sides are $0$. So the integral of part 2 is
-$$ \int_0^t \lvert Z(t - a) - c^* \rvert \, \omega(a) \, da + \int_t^\infty \lvert h(a - t) - c^* \rvert \, \omega(a) \, da . $$
-For $a > t$: both $h$ and $c^*$ lie in $[0, C]$, so the second integral is at most $C \int_t^\infty \omega$, which tends to $0$ since $W < \infty$. For $a < t$: $Z$ is locally bounded and has a limit, so $\lvert Z \rvert \le M_Z$ for a number $M_Z$. Let $t_n \to \infty$. The functions $g_n(a) = \mathbf{1}_{\{a < t_n\}} \lvert Z(t_n - a) - c^* \rvert \, \omega(a)$ tend to $0$ at each $a$, and $g_n \le (M_Z + C) \, \omega$. By dominated convergence $\int g_n \to 0$. This proves part 2.
+*The ages.* Let $Z(t) = e^{-rt} B(t)$ and $\tilde\ell(a) = e^{-ra} \ell(a)$. For $a < t$, @eq:popm-age-density gives $e^{-rt} n(t, a) = Z(t - a) \, \tilde\ell(a)$. For $a \ge t$ with $\ell(a - t) > 0$, it gives $e^{-rt} h(a - t) e^{-r(a - t)} \ell(a) = h(a - t) \, \tilde\ell(a)$. If $\ell(a - t) = 0$, then $\ell(a) = 0$, and both sides are $0$. So the integral of part 2 is
+$$ \int_0^t \lvert Z(t - a) - c^* \rvert \, \tilde\ell(a) \, da + \int_t^\infty \lvert h(a - t) - c^* \rvert \, \tilde\ell(a) \, da . $$
+For $a > t$: both $h$ and $c^*$ lie in $[0, C]$, so the second integral is at most $C \int_t^\infty \tilde\ell$, which tends to $0$ since $W < \infty$. For $a < t$: $Z$ is locally bounded and has a limit, so $\lvert Z \rvert \le M_Z$ for a number $M_Z$. Let $t_n \to \infty$. The functions $g_n(a) = \mathbf{1}_{\{a < t_n\}} \lvert Z(t_n - a) - c^* \rvert \, \tilde\ell(a)$ tend to $0$ at each $a$, and $g_n \le (M_Z + C) \, \tilde\ell$. By dominated convergence $\int g_n \to 0$. This proves part 2.
 
-*The shares.* Let $u = e^{-rt} n(t, \cdot) \ge 0$ and $v = c^* \omega$, with the $L^1$ norms $\lVert u \rVert = e^{-rt} N(t)$ and $\lVert v \rVert = c^* W > 0$. By part 2, $\lVert u - v \rVert \to 0$, so $\lVert u \rVert \to \lVert v \rVert$ and $N(t) > 0$ for large $t$. Then
+*The shares.* Let $u = e^{-rt} n(t, \cdot) \ge 0$ and $v = c^* \tilde\ell$, with the $L^1$ norms $\lVert u \rVert = e^{-rt} N(t)$ and $\lVert v \rVert = c^* W > 0$. By part 2, $\lVert u - v \rVert \to 0$, so $\lVert u \rVert \to \lVert v \rVert$ and $N(t) > 0$ for large $t$. Then
 $$ \Big\lVert \frac{u}{\lVert u \rVert} - \frac{v}{\lVert v \rVert} \Big\rVert \le \frac{\lVert u - v \rVert}{\lVert v \rVert} + \lVert u \rVert \, \Big\lvert \frac{1}{\lVert u \rVert} - \frac{1}{\lVert v \rVert} \Big\rvert \le \frac{2 \lVert u - v \rVert}{\lVert v \rVert} \to 0 . $$
 :::
 
-The corollary needs no bound on $f$ and no continuity of $k$. The survival $\ell$ may reach $0$ at a greatest age. The condition $W < \infty$ holds if $\ell = 0$ above some age, or if $r \ge 0$ and $\int_0^\infty \ell < \infty$.
+The corollary needs no bound on $f$ and no continuity of $k$. The survival $\ell$ may reach $0$ at a greatest age. The condition $W < \infty$ holds if $r > 0$, since then $W \le 1/r$. It also holds if $r = 0$ and $\int_0^\infty \ell < \infty$, or if $\ell = 0$ above some age. By @eq:popm-stable-constant, $c^* > 0$ if and only if the ages $b$ with $h(b) > 0$ and $\tilde K(b) > 0$ have positive measure: some females of the start can still have daughters.
 
 ::: example ex:popm-gamma-births (A maternity function of gamma form)
 Let $\ell(a) = (1 + a) e^{-a}$ and $f(a) = c a / (1 + a)$ with $c > 0$. Then $\ell$ is nonincreasing, since $\ell'(a) = -a e^{-a}$, and $k(a) = c \, a e^{-a}$. For $s > -1$, $\psi(s) = c / (1 + s)^2$, and $I = (-1, \infty)$. So $R_0 = c$, $r = \sqrt c - 1$, and $\kappa = 2 c / (1 + r)^3 = 2 / \sqrt c$. The equation $c / (1 + s)^2 = 1$ has the second root $s = -1 - \sqrt c$, but it is not in $I$.
 
-Take $c = 2.25$ and $\beta = \sqrt c = 1.5$. Then $r = 0.5$, $\kappa = 4/3$, $W = 1/\beta + 1/\beta^2 = 10/9$, and the stable age density is $0.9 \, (1 + a) e^{-1.5 a}$. Here $\tilde k(a) = \beta^2 a e^{-\beta a}$ and $K(t) = (1 + \beta t) e^{-\beta t}$. Start with the stable shape on the ages below $1$: $h = \mathbf{1}_{[0, 1)}$ and $C = 1$. Then $z(t) = K(t) - K(t + 1)$, and @eq:popm-stable-constant gives
-$$ c^* = \frac{1}{\kappa} \int_0^1 K = 1 - e^{-\beta} \big( 1 + \tfrac{\beta}{2} \big) = 0.60952 . $$
+Take $c = 2.25$ and $\beta = \sqrt c = 1.5$. Then $r = 0.5$, $\kappa = 4/3$, $W = 1/\beta + 1/\beta^2 = 10/9$, and the stable age density is $0.9 \, (1 + a) e^{-1.5 a}$. Here $\tilde k(a) = \beta^2 a e^{-\beta a}$ and $\tilde K(t) = (1 + \beta t) e^{-\beta t}$. Start with the stable shape on the ages below $1$: $h = \mathbf{1}_{[0, 1)}$ and $C = 1$. Then $z(t) = \tilde K(t) - \tilde K(t + 1)$, and @eq:popm-stable-constant gives
+$$ c^* = \frac{1}{\kappa} \int_0^1 \tilde K = 1 - e^{-\beta} \big( 1 + \tfrac{\beta}{2} \big) = 0.60952 . $$
 The program below solves @eq:popm-lotka-renewal by the trapezoid rule with the step $0.002$:
 
 | $t$ | $e^{-rt} B(t)$ | $e^{-rt} G(t)$ |
@@ -141,7 +141,9 @@ The program below solves @eq:popm-lotka-renewal by the trapezoid rule with the s
 | 3 | 0.6095 | 0.0438 |
 | 4 | 0.6095 | 0.0127 |
 
-The error $c^* - e^{-rt} B(t)$ is $0.0083$ at $t = 1$ and $0.0004$ at $t = 2$, a factor of about $20$. The Laplace transform $\beta^2 / (\beta + p)^2$ of $\tilde k$ equals $1$ at $p = 0$ and at $p = -2\beta = -3$, and $e^3 \approx 20.1$. We do not prove this rate here. The total size satisfies $e^{-rt} N(t) \to c^* W = 0.6772$. @fig:popm-births shows both columns of the table as curves.
+The error $c^* - e^{-rt} B(t)$ is $0.0083$ at $t = 1$ and $0.0004$ at $t = 2$, a factor of about $20$. Here the exact solution is known,
+$$ e^{-rt} B(t) = c^* - \tfrac{\beta}{2} e^{-\beta} e^{-2 \beta t} = 0.60952 - 0.16735 \, e^{-3t} , $$
+as one checks by putting it into the equation, and $e^3 \approx 20.1$. The rate $2\beta$ comes from the second root: the formula $\beta^2 / (\beta + p)^2$ for the Laplace transform of $\tilde k$ is $1$ at $p = 0$ and, continued to $p < -\beta$, again at $p = -2\beta$. The total size satisfies $e^{-rt} N(t) \to c^* W = 0.6772$. @fig:popm-births shows both columns of the table as curves.
 :::
 
 ```go file=examples/C23/structured/renewal.go region=renewal
