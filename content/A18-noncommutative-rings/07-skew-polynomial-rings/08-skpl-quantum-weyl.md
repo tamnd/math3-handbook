@@ -8,7 +8,7 @@ The quantum Weyl algebra deforms the rule $\partial x - x \partial = 1$ to $y x 
 
 Let $k$ be a field and $q \in k$. Let $\sigma$ be the endomorphism of $k[x]$ over $k$ with $\sigma(x) = q x$. For $q = 0$ it sends $f$ to the constant $f(0)$. Let $\delta : k[x] \to k[x]$ be the $k$-linear map with $\delta(1) = 0$ and $\delta(x^n) = [n]_q \, x^{n-1}$ for $n \geq 1$, with $[n]_q = 1 + q + \dots + q^{n-1}$ as in @sec:skpl-binomial. For $q = 1$ this is $d/dx$. The rule @eq:skpl-twisted-leibniz holds for $r = x^m$ and $u = x^n$, since
 $$ \sigma(x^m) \, \delta(x^n) + \delta(x^m) \, x^n = \bigl( q^m [n]_q + [m]_q \bigr) x^{m+n-1} = [m + n]_q \, x^{m+n-1} . $$
-For $m = 0$ or $n = 0$ it holds since $\delta(1) = 0$. Both sides of @eq:skpl-twisted-leibniz are additive in $r$ and in $u$, so $\delta$ is a $\sigma$-derivation.
+For $m = 0$ or $n = 0$ it holds since $\delta(1) = 0$. Both sides of @eq:skpl-twisted-leibniz are $k$-linear in $r$ and in $u$, so $\delta$ is a $\sigma$-derivation.
 
 ::: definition def:skpl-quantum-weyl-algebra (Quantum Weyl algebra) {lean="none: Mathlib has no quantum Weyl algebra"}
 Let $k$ be a field and $q \in k$. The **quantum Weyl algebra** is $A_1^q(k) = k[x][y; \sigma, \delta]$, with $\sigma(x) = q x$ and $\delta$ as above.

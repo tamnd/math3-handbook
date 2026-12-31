@@ -6,7 +6,7 @@ When $y x = q x y$, the coefficients of $(x + y)^n$ are Gaussian binomials evalu
 
 ## Gaussian binomials
 
-The Gaussian binomials are a concept of D2. Here we define them by a recursion. For integers $n \geq 0$ and $i$, the Gaussian binomial $\binom{n}{i}_{q}$ is the polynomial in $\mathbb{Z}[q]$ with $\binom{0}{0}_{q} = 1$, $\binom{n}{i}_{q} = 0$ for $i < 0$ or $i > n$, and
+Volume D2 also treats the Gaussian binomials. Here we define them by a recursion. For integers $n \geq 0$ and $i$, the Gaussian binomial $\binom{n}{i}_{q}$ is the polynomial in $\mathbb{Z}[q]$ with $\binom{0}{0}_{q} = 1$, $\binom{n}{i}_{q} = 0$ for $i < 0$ or $i > n$, and
 $$ \binom{n}{i}_{q} = \binom{n-1}{i-1}_{q} + q^i \binom{n-1}{i}_{q} \qquad (n \geq 1) . $$ {#eq:skpl-gauss-recursion}
 For example $\binom{n}{0}_{q} = \binom{n}{n}_{q} = 1$, $\binom{3}{1}_{q} = 1 + q + q^2$ and $\binom{4}{2}_{q} = 1 + q + 2 q^2 + q^3 + q^4$. At $q = 1$ the recursion is Pascal's rule, so $\binom{n}{i}_{1}$ is the binomial coefficient. For an element $q$ of a field $k$ we use the value in $k$ of the polynomial at $q$.
 
@@ -33,7 +33,7 @@ The coefficient of $x^i y^{n-i}$ is $\binom{n-1}{i-1}_{q} + q^i \binom{n-1}{i}_{
 2. Since $q \neq 1$, we have $[m]_q = (q^m - 1)/(q - 1)$. For $1 \leq m < l$ this is not $0$, since $q^m \neq 1$, and $[l]_q = 0$. Let $0 < i < l$. Evaluate @eq:skpl-gauss-factorial at $q$ with $n = l$. The right side is $[l]_q! = 0$. On the left, $[i]_q!$ and $[l-i]_q!$ are products of factors $[m]_q$ with $1 \leq m < l$, so they are not $0$. Since $k$ is a field, $\binom{l}{i}_{q} = 0$. Only the terms $i = 0$ and $i = l$ of part 1 remain.
 :::
 
-Part 2 excludes $l = 1$. Then $q = 1$, and $(x + y)^1 = x^1 + y^1$ holds with no content. The proof needs $[l]_q = 0$, but $[1]_q = 1$.
+For $l = 1$, that is $q = 1$, the formula of part 2 is $x + y = x + y$ and has no content. For $q = 1$ in characteristic $p > 0$ there is another formula. Here $[m]_1 = m$ is $0$ in $k$ for $m = p$, but not for $1 \leq m < p$. So the proof of part 2 gives $(x + y)^p = x^p + y^p$.
 
 ::: example ex:skpl-cubes (Cubes)
 By part 1, $(x + y)^3 = x^3 + [3]_q \, x^2 y + [3]_q \, x y^2 + y^3$, since $\binom{3}{1}_{q} = \binom{3}{2}_{q} = 1 + q + q^2$.

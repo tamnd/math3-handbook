@@ -67,7 +67,7 @@ ALT = ("Three boxes side by side. The left box, headed delta equal to 0, lists t
        "the ring K t sigma with s mapped to s squared, and C x sigma with complex conjugation. The middle box, "
        "headed sigma equal to 1, lists the Weyl algebra A 1, the Weyl algebras A n, and k y modulo y to the p "
        "with x d by d y. The right box, headed sigma and delta, lists the quantum Weyl algebra, its rule y x minus "
-       "q x y equals 1, and the case q equal to 0 with y x equal to 1. A curved arrow labelled q equal to 1 goes "
+       "q x y equals 1, and the case q equal to 0 with y x equal to 1. A curved arrow labeled q equal to 1 goes "
        "from the right box to the middle box.")
 
 SIZE = (4.8, 2.1)

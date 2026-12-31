@@ -41,14 +41,14 @@ Let $D$ be a division ring, $\sigma$ a ring endomorphism of $D$, $\delta$ a $\si
 
 1. *Existence.* We use induction on the degree of $f$. If $f = 0$ or $\deg f < \deg g$, take $q = 0$ and $r = f$. Otherwise let $a x^m$ and $b x^n$ be the leading terms of $f$ and $g$, with $m \geq n$. Then $\sigma^{m-n}(b) \neq 0$, and we put $c = a \, \sigma^{m-n}(b)^{-1}$. By @prop:skpl-domain, $c x^{m-n} g$ has the leading term $c \sigma^{m-n}(b) x^m = a x^m$. So $f - c x^{m-n} g$ is $0$ or has degree $< m$. By induction it is $q_1 g + r$ with $r$ as required, and $f = (c x^{m-n} + q_1) g + r$.
 
-*Uniqueness.* Let $q g + r = q_1 g + r_1$, both with remainders as required. Then $(q - q_1) g = r_1 - r$. If $q \neq q_1$, the left side has degree $\geq \deg g$ by @prop:skpl-domain, and the right side is $0$ or has degree $< \deg g$. This is impossible, so $q = q_1$ and $r = r_1$.
+   *Uniqueness.* Let $q g + r = q_1 g + r_1$, both with remainders as required. Then $(q - q_1) g = r_1 - r$. If $q \neq q_1$, the left side has degree $\geq \deg g$ by @prop:skpl-domain, and the right side is $0$ or has degree $< \deg g$. This is impossible, so $q = q_1$ and $r = r_1$.
 
 2. Let $L$ be a left ideal. If $L = 0$, then $L = S \cdot 0$. Otherwise let $g \in L$ be nonzero of least degree. For $f \in L$, part 1 gives $f = q g + r$, and $r = f - q g \in L$. By the choice of $g$, $r = 0$. So $L = S g$. Every left ideal is finitely generated, so $S$ is left Noetherian (A4, @thm:noeth-equivalent, for left ideals).
 
 3. The proof of part 1 works on the other side with one change. The leading term of $g \, c x^{m-n}$ is $b \sigma^n(c) x^m$ by @prop:skpl-domain. We need $b \sigma^n(c) = a$, that is, $\sigma^n(c) = b^{-1} a$. Since $\sigma$ is onto, so is $\sigma^n$, and such a $c$ exists. Uniqueness and the right ideals follow as in parts 1 and 2.
 :::
 
-If $\sigma$ is not onto, division on the right can fail. In the ring $K[t; \sigma]$ of Chapter 2, with $K = k(s)$ and $\sigma(s) = s^2$, try to write $s t = t q' + r'$ with $r' \in K$. Then $q'$ has degree $0$, and $t q' = \sigma(q') t$. So $\sigma(q') = s$, but $s$ is not of the form $c(s^2)$ with $c \in K$, since $\sigma(K) = k(s^2)$ consists of the even rational functions. @prop:oreq-one-sided is the case $\delta = 0$ of part 1.
+If $\sigma$ is not onto, division on the right can fail. In the ring $K[t; \sigma]$ of Chapter 2, with $K = k(s)$ and $\sigma(s) = s^2$, try to write $s t = t q' + r'$ with $r' \in K$. Then $q'$ has degree $0$, and $t q' = \sigma(q') t$. So $\sigma(q') = s$. But $\sigma(K) = k(s^2)$, and $s \notin k(s^2)$ by @eq:oreq-even-odd. @prop:oreq-one-sided is the case $\delta = 0$ of part 1.
 
 ## Conjugation as the twist
 

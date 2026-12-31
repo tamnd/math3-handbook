@@ -91,7 +91,7 @@ With the rule: $(x + y)^2 = x^2 + x y + y x + y^2 = x^2 + y^2$, since $y x = -x 
 $$ \begin{aligned} \sigma(r) \delta(u) + \delta(r) u &= \sigma(r) a u - \sigma(r) \sigma(u) a + a r u - \sigma(r) a u \\ &= a r u - \sigma(r u) a = \delta(r u) . \end{aligned} $$
 2. $x' r = x r - a r = \sigma(r) x + a r - \sigma(r) a - a r = \sigma(r) (x - a) = \sigma(r) x'$. By @prop:skpl-domain part 1, $x'^n$ has degree $n$ and leading coefficient $1$. So a sum $\sum_{i \leq n} r_i x'^i$ with $r_n \neq 0$ has degree $n$ and is not $0$, and the $x'^i$ are independent over $R$. Every $f$ is a combination of them, by induction on the degree: if $f$ has degree $n$ and leading coefficient $r$, then $f - r x'^n$ is $0$ or has degree $< n$. So $S$, with $x'$, satisfies @def:skpl-skew-polynomial-ring for $\sigma$ and $\delta = 0$, and $S$ is $R[x'; \sigma]$. By part 3 of @prop:skpl-existence it is isomorphic to every other ring $R[x; \sigma]$.
 
-`TestInnerChange` checks $(x - a) r = \sigma(r)(x - a)$ for $\sigma(t) = t^2$ and $a = t + 1$, and that $x + a$ fails.
+`TestInnerChange` checks $(x - a) r = \sigma(r)(x - a)$ for $\sigma(t) = 2 t$ and $a = t + 1$, and that $x + a$ fails.
 :::
 
 ::: solution exr:skpl-conj-centre
@@ -143,14 +143,14 @@ Let $f g = 1$. The largest and the smallest pair of $f g$ are both $(0, 0)$. So 
 ::: solution exr:skpl-binomial-compute
 Store an element as a map from words to coefficients. To reduce a word, find a factor $y x$, replace it by $x y$, and multiply the coefficient by $q$. Each move lowers $\operatorname{inv}(w)$ by one, so the reduction stops after $\operatorname{inv}(w)$ moves, at a multiple of $x^i y^{n-i}$. Compute $(x + y)^n$ in this way, and compare the coefficient of $x^i y^{n-i}$ with $\binom{n}{i}_{q}$ from @eq:skpl-gauss-recursion.
 
-The package works in $\mathbb{F}_P$ with $P = 10^9 + 9$, and it multiplies with @eq:skpl-plane-product. `TestBinomial` checks part 1 of @prop:skpl-binomial for $n \leq 8$ and $q = 1, -1, 2, 3, 0$, and elements of order $3$ and $4$. It also checks $\mathbb{F}_2, \mathbb{F}_3, \mathbb{F}_5, \mathbb{F}_7$ with $q = 1, -1, 2, 3$. As a control, it checks that the formula fails at $n = 2$ with $q^{-1}$ in place of $q$, and with the order $y^{n-i} x^i$. `TestGaussIdentities` checks @eq:skpl-gauss-factorial in $\mathbb{Z}[q]$ for $n \leq 9$.
+The package works in $\mathbb{F}_P$ with $P = 10^9 + 9$, and it multiplies with @eq:skpl-plane-product. `TestBinomial` checks part 1 of @prop:skpl-binomial for $n \leq 8$ and $q = 1, -1, 2, 3, 0$, and elements of order $3$ and $4$. It also checks $\mathbb{F}_2$ with $q = 1$, $\mathbb{F}_3$ with $q = -1$, $\mathbb{F}_5$ with $q = 2$ and $\mathbb{F}_7$ with $q = 3$. As a control, it checks that the formula fails at $n = 2$ with $q^{-1}$ in place of $q$, and with the order $y^{n-i} x^i$. `TestGaussIdentities` checks @eq:skpl-gauss-factorial in $\mathbb{Z}[q]$ for $n \leq 9$.
 :::
 
 ::: solution exr:skpl-matrix-units
 
 1. $z x = x - x (y x) = x - x = 0$, $y z = y - (y x) y = 0$, and $z^2 = z - (z x) y = z$.
 2. From $y x = 1$ we get $y^j x^j = 1$, so $y^j x^l = y^{j-l}$ for $j \geq l$ and $y^j x^l = x^{l-j}$ for $j \leq l$. If $j = l$, then $e_{ij} e_{lm} = x^i z^2 y^m = e_{im}$. If $j > l$, then $e_{ij} e_{lm} = x^i z \, y^{j-l} z \, y^m = 0$, since $y z = 0$. If $j < l$, then $e_{ij} e_{lm} = x^i z \, x^{l-j} z \, y^m = 0$, since $z x = 0$.
-3. $e_{ab} = x^a y^b - x^{a+1} y^{b+1} \neq 0$, since the $x^i y^j$ form a basis. If $\sum c_{ij} e_{ij} = 0$, then by part 2, $0 = e_{aa} \bigl( \sum c_{ij} e_{ij} \bigr) e_{bb} = c_{ab} e_{ab}$, so $c_{ab} = 0$. For $n \geq 1$ the linear map $M_n(k) \to S$ that sends the matrix unit $E_{ij}$ to $e_{ij}$, for $i, j < n$, is one to one, and it preserves products by part 2. Its image is a ring with the identity $\sum_{i < n} e_{ii} = 1 - x^n y^n$. This is not the identity $1$ of $S$, so the copy of $M_n(k)$ is a subring with its own identity.
+3. $e_{ab} = x^a y^b - x^{a+1} y^{b+1} \neq 0$, since the $x^i y^j$ form a basis. If $\sum c_{ij} e_{ij} = 0$, then by part 2, $0 = e_{aa} \bigl( \sum c_{ij} e_{ij} \bigr) e_{bb} = c_{ab} e_{ab}$, so $c_{ab} = 0$. For $n \geq 1$ the linear map $M_n(k) \to S$ that sends the matrix unit $E_{ij}$ to $e_{ij}$, for $i, j < n$, is one to one, and it preserves products by part 2. Its image is a ring with the identity $\sum_{i < n} e_{ii} = 1 - x^n y^n$. This is not the identity $1$ of $S$, so this copy of $M_n(k)$ is not a subring of $S$ in the sense of A4, @def:rng-subring.
 :::
 
 ::: solution exr:skpl-primes-generic

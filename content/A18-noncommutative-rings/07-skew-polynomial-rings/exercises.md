@@ -77,7 +77,7 @@ Let $q = 0$, so that $S = A_1^0(k)$ has $y x = 1$. Let $z = 1 - x y$ and $e_{ij}
 
 1. Show that $z x = 0$, $y z = 0$ and $z^2 = z$.
 2. Show that $e_{ij} e_{lm} = e_{im}$ if $j = l$, and $e_{ij} e_{lm} = 0$ if $j \neq l$.
-3. Show that the $e_{ij}$ are linearly independent, and conclude that $S$ contains a copy of $M_n(k)$ for every $n$.
+3. Show that the $e_{ij}$ are linearly independent. Conclude that for every $n \geq 1$ the span of the $e_{ij}$ with $i, j < n$ is, under the operations of $S$, a ring isomorphic to $M_n(k)$. Show that its identity is $1 - x^n y^n$.
 :::
 
 ::: exercise exr:skpl-primes-generic {level=3}

@@ -9,4 +9,4 @@ year: 1933
 pages: 480-508
 doi: 10.2307/1968173
 open: false
-note: Builds the polynomials over a division ring with the rule x a = a' x + a'' for a conjugate a' and a derivative a'' of a, and proves division on one side and unique factorization up to similarity. Contents checked in the review JFM 59.0925.01 on 2026-12-31.
+note: Builds the polynomials over a division ring with the rule x a = ā x + a' for the conjugate ā and the derivative a' of a. Division on one side always works, and division on the other side works exactly when a -> ā is onto. Factorization is unique up to similarity. Contents checked in the review JFM 59.0925.01 on 2026-12-31.
