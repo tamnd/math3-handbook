@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:obsv-opening
-1. Yes, all three. The output gives $r_0 = y(0)$ and $r_0' = y'(0)$. By @eq:obsv-hill-radius, $y(\pi) = 4k - r_0$, so $k = (y(0) + y(\pi))/4$, and then $s_0' = k - 2 r_0$.
+1. Yes, all three. The output gives $r_0 = y(0)$ and $r_0' = y'(0)$. By the first equation of motion $y''(0) = 3 r_0 + 2 s_0'$, so $s_0' = \tfrac12 (y''(0) - 3 y(0))$. A short piece of the output is enough.
 2. $C = e_4^{\mathsf T}$, $CA = (0, -2, 0, 0)$, $CA^2 = (-6, 0, 0, -4)$ and $CA^3 = (0, 2, 0, 0)$. These rows span the space of $e_1$, $e_2$ and $e_4$, so the rank is $3$. The station misses $s_0$.
 3. $k = s_0' + 2 r_0 = 0.2$ and $r(t) = 0.4 - 0.3 \cos t$. Then $s' = k - 2r = -0.6 + 0.6 \cos t$ and $s(t) = -0.6 t + 0.6 \sin t$. The angle drifts, so the satellite does not return.
 :::
@@ -133,7 +133,7 @@ This is positive unless $q = 0$, that is, unless $v = 0$. So $H_{r,r}$ is positi
 :::
 
 ::: solution exr:obsv-lean-kernel
-For a $2 \times 2$ matrix, $A^2 = (\operatorname{tr} A) A - (\det A) I$, the theorem of Cayley and Hamilton. So $CA(Av) = C A^2 v = (\operatorname{tr} A) \, CAv - (\det A) \, Cv = 0$. If $v$ lies in the kernel, then $C(Av) = CAv = 0$ and $CA(Av) = 0$, so $Av$ lies in the kernel. A proof in Lean follows.
+For a $2 \times 2$ matrix, $A^2 = (\operatorname{tr} A) A - (\det A) I$, the theorem of Cayley and Hamilton. So $CA(Av) = C A^2 v = (\operatorname{tr} A) \, CAv - (\det A) \, Cv = 0$. If $v$ lies in the kernel, then $C(Av) = CAv = 0$ and $CA(Av) = 0$, so $Av$ lies in the kernel. Lean with Mathlib accepts this proof.
 
 ```lean
 import Mathlib

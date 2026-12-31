@@ -5,7 +5,7 @@ title: "Observability and duality"
 Chapter 2 asked which states a control can reach. This chapter asks the opposite question: what can we learn about the state when we see only an output $y = Cx + Du$? For the linear system $x' = Ax + Bu$ the answer again depends on the rank of one matrix, now with the blocks $C, CA, \dots, CA^{n-1}$. The opening example is a satellite that a station follows from the ground. A station that measures the angle sees the whole state, and a station that measures the distance does not.
 
 ::: figure fig:obsv-satellite {fig=c24-obsv-satellite width=0.5}
-The planned position $P$ moves on the circle of radius $1$. The satellite $Q$ has the error $r$ of the radius and the error $s$ of the angle. One station measures the angle $s$, the other station measures the distance $r$.
+The planned position $P$ moves on the circle of radius $1$. The satellite $Q$ has the error $r$ of the radius and the error $s$ of the angle. One station measures the angle $s$, the other station measures the distance, and so the error $r$ of the radius.
 :::
 
 ## Goals

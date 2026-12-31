@@ -43,30 +43,30 @@ with the determinant $\sin h$. For $h = 3$ the determinant is $\sin 3 \approx 0.
 
 ## A nonlinear test
 
-Let $U \subseteq \mathbb{R}^n$ be open, and let $f \colon U \to \mathbb{R}^n$ and $g \colon U \to \mathbb{R}^p$ be of class $C^\infty$. We study $x' = f(x)$ with the output $y = g(x)$, and no control. We write $g$ for the output map, because $h$ is the step of the samples. For a $C^\infty$ function $\varphi \colon U \to \mathbb{R}$ put
+Let $X \subseteq \mathbb{R}^n$ be open, and let $f \colon X \to \mathbb{R}^n$ and $g \colon X \to \mathbb{R}^p$ be of class $C^\infty$. We study $x' = f(x)$ with the output $y = g(x)$, and no control. We write $g$ for the output map, because $h$ is the step of the samples. For a $C^\infty$ function $\varphi \colon X \to \mathbb{R}$ put
 $$ L_f \varphi = D\varphi \cdot f , $$ {#eq:obsv-lie-derivative}
 and $L_f^0 \varphi = \varphi$, $L_f^{k+1} \varphi = L_f (L_f^k \varphi)$. For the linear case $f(x) = Ax$ and $g(x) = Cx$ the rows of the derivatives $D(L_f^k g)$ are the rows of $CA^k$.
 
 ::: theorem thm:obsv-nonlinear (A rank test for nonlinear systems) {lean="none: no Lean tie is planned"}
-Let $x^0 \in U$. Assume that among the derivatives $D(L_f^k g_j)(x^0)$ for $k \ge 0$ and $j = 1, \dots, p$ there are $n$ linearly independent ones. Then $x^0$ has an open neighbourhood $U_0 \subseteq U$ with this property: let $a, b \in U_0$, let $\varepsilon > 0$, and let $x_a$, $x_b$ be solutions on $[0, \varepsilon]$ with $x_a(0) = a$ and $x_b(0) = b$. If $g(x_a(t)) = g(x_b(t))$ for all $t \in [0, \varepsilon]$, then $a = b$. The set $U_0$ does not depend on $\varepsilon$.
+Let $x^0 \in X$. Assume that among the derivatives $D(L_f^k g_j)(x^0)$ for $k \ge 0$ and $j = 1, \dots, p$ there are $n$ linearly independent ones. Then $x^0$ has an open neighbourhood $X_0 \subseteq X$ with this property: let $a, b \in X_0$, let $\varepsilon > 0$, and let $x_a$, $x_b$ be solutions on $[0, \varepsilon]$ with $x_a(0) = a$ and $x_b(0) = b$. If $g(x_a(t)) = g(x_b(t))$ for all $t \in [0, \varepsilon]$, then $a = b$. The set $X_0$ does not depend on $\varepsilon$.
 :::
 
 ::: proof
-*Derivatives of the output.* Let $x$ be a solution on $[0, \varepsilon]$ and let $\varphi$ be of class $C^\infty$ on $U$. By the chain rule $t \mapsto \varphi(x(t))$ has the derivative $D\varphi(x(t)) \, x'(t) = (L_f \varphi)(x(t))$, one-sided at $t = 0$. This derivative is again continuous. By induction, the output $y_j = g_j(x)$ has the derivatives $y_j^{(k)}(t) = (L_f^k g_j)(x(t))$ for all $k$, so the right derivatives at $0$ are $y_j^{(k)}(0) = (L_f^k g_j)(a)$ for $x(0) = a$.
+*Derivatives of the output.* Let $x$ be a solution on $[0, \varepsilon]$ and let $\varphi$ be of class $C^\infty$ on $X$. By the chain rule $t \mapsto \varphi(x(t))$ has the derivative $D\varphi(x(t)) \, x'(t) = (L_f \varphi)(x(t))$, one-sided at $t = 0$. This derivative is again continuous. By induction, the output $y_j = g_j(x)$ has the derivatives $y_j^{(k)}(t) = (L_f^k g_j)(x(t))$ for all $k$, so the right derivatives at $0$ are $y_j^{(k)}(0) = (L_f^k g_j)(a)$ for $x(0) = a$.
 
-*The map.* Choose $n$ pairs $(k_i, j_i)$ for which the derivatives $D(L_f^{k_i} g_{j_i})(x^0)$ are linearly independent, and let $\Phi \colon U \to \mathbb{R}^n$ have the components $L_f^{k_i} g_{j_i}$. Then $\Phi$ is of class $C^\infty$, and $D\Phi(x^0)$ is invertible. By @thm:inverse-function there is an open set $U_0$ with $x^0 \in U_0 \subseteq U$ on which $\Phi$ is one to one.
+*The map.* Choose $n$ pairs $(k_i, j_i)$ for which the derivatives $D(L_f^{k_i} g_{j_i})(x^0)$ are linearly independent, and let $\Phi \colon X \to \mathbb{R}^n$ have the components $L_f^{k_i} g_{j_i}$. Then $\Phi$ is of class $C^\infty$, and $D\Phi(x^0)$ is invertible. By @thm:inverse-function there is an open set $X_0$ with $x^0 \in X_0 \subseteq X$ on which $\Phi$ is one to one.
 
-*The conclusion.* Let the outputs agree on $[0, \varepsilon]$. Their difference is $0$ on $[0, \varepsilon]$, so all its right derivatives at $0$ are $0$. By the first step, $\Phi(a) = \Phi(b)$. Since $\Phi$ is one to one on $U_0$, $a = b$. The set $U_0$ depends only on $\Phi$, so it does not depend on $\varepsilon$.
+*The conclusion.* Let the outputs agree on $[0, \varepsilon]$. Their difference is $0$ on $[0, \varepsilon]$, so all its right derivatives at $0$ are $0$. By the first step, $\Phi(a) = \Phi(b)$. Since $\Phi$ is one to one on $X_0$, $a = b$. The set $X_0$ depends only on $\Phi$, so it does not depend on $\varepsilon$.
 :::
 
-For the linear case the hypothesis says that $\mathcal{O}(C, A)$ has the rank $n$, and then the conclusion holds with $U_0 = \mathbb{R}^n$ by @thm:obsv-kalman. The test is sufficient and not necessary: for $x' = 0$ and $y = x^3$ all derivatives vanish at $0$, and still different starts give different outputs (@exr:obsv-cube).
+For the linear case the hypothesis says that $\mathcal{O}(C, A)$ has the rank $n$, and then the conclusion holds with $X_0 = \mathbb{R}^n$ by @thm:obsv-kalman. The test is sufficient and not necessary: for $x' = 0$ and $y = x^3$ all derivatives vanish at $0$, and still different starts give different outputs (@exr:obsv-cube).
 
 ::: example ex:obsv-pendulum (The pendulum seen through its angle)
-The pendulum $\theta'' = -\sin \theta$ has the state $x = (\theta, \theta')$, with $f(x) = (x_2, -\sin x_1)$ and the output $g(x) = x_1$. Then $L_f g = x_2$. The derivatives $Dg = (1, 0)$ and $D(L_f g) = (0, 1)$ are independent at every point, so every start has a neighbourhood $U_0$ as in the theorem. Here $\Phi(x) = x$, so $U_0 = \mathbb{R}^2$ works: the angle and its derivative at $t = 0$ are the state.
+The pendulum $\theta'' = -\sin \theta$ has the state $x = (\theta, \theta')$, with $f(x) = (x_2, -\sin x_1)$ and the output $g(x) = x_1$. Then $L_f g = x_2$. The derivatives $Dg = (1, 0)$ and $D(L_f g) = (0, 1)$ are independent at every point, so every start has a neighbourhood $X_0$ as in the theorem. Here $\Phi(x) = x$, so $X_0 = \mathbb{R}^2$ works: the angle and its derivative at $t = 0$ are the state.
 :::
 
 ::: example ex:obsv-pendulum-cosine (A symmetric output)
-Take the same pendulum with the output $g(x) = \cos x_1$, and $x^0 = 0$. Here $f(-x) = -f(x)$, so if $x(t)$ is a solution, then so is $-x(t)$. The output $\cos$ is even, so the starts $a$ and $-a$ give the same output for all $t$. Each neighbourhood of $0$ contains such a pair with $a \ne -a$, so no $U_0$ exists. The hypothesis fails as it must: $g$ is even, $f$ is odd, so each $L_f^k g$ is even, and the derivative of an even function at $0$ is $0$.
+Take the same pendulum with the output $g(x) = \cos x_1$, and $x^0 = 0$. Here $f(-x) = -f(x)$, so if $x(t)$ is a solution, then so is $-x(t)$. The output $\cos$ is even, so the starts $a$ and $-a$ give the same output for all $t$. Each neighbourhood of $0$ contains such a pair with $a \ne -a$, so no $X_0$ exists. The hypothesis fails as it must: $g$ is even, $f$ is odd, so each $L_f^k g$ is even, and the derivative of an even function at $0$ is $0$.
 :::
 
 ::: check chk:obsv-sampling

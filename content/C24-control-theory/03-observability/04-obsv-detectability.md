@@ -32,7 +32,7 @@ The complex kernel. Let $z = v + iw$ with real $v$ and $w$. The matrix $\mathcal
 The last statement. By @thm:obsv-kalman, $(C, A)$ is observable if and only if $d = 0$. If $d \ge 1$, the characteristic polynomial of $A_N$ has a complex zero $\lambda$, and (c) gives an eigenvector of $A$ in $\ker C$. If $d = 0$, then $A_N$ has no eigenvalue, and by (c) no eigenvector of $A$ lies in $\ker C$. An eigenvector in $\ker C$ for $\lambda$ is a vector as in (b), so it exists exactly when the rank in (a) is less than $n$.
 :::
 
-By @thm:obsv-duality the proposition is also the test of Hautus for controllability (@thm:ctrb-hautus), applied to the dual pair $(A^{\mathsf T}, C^{\mathsf T})$. A row vector $q$ with $q A^{\mathsf T} = \lambda q$ and $q C^{\mathsf T} = 0$ is the transpose of a vector $z$ as in (b). The proof above gives more: the eigenvalues of rank loss are the eigenvalues of $A_N$, the motions that the output cannot see.
+By @thm:obsv-duality the proposition is also the test of Hautus (@thm:ctrb-hautus) for the dual pair $(A^{\mathsf T}, C^{\mathsf T})$. The proof above gives more: the eigenvalues of rank loss are the eigenvalues of $A_N$, the motions that the output cannot see.
 
 ## Detectability
 

@@ -35,7 +35,7 @@ The theorem describes $N(C, A)$ in four ways: by the powers $CA^k$, by the outpu
 ::: theorem thm:obsv-kalman (Kalman rank condition for observability) {lean="none: no Lean tie is planned"}
 Let $T > 0$. Then
 $$ \ker M_T = \ker \mathcal{O}(C, A) = \{ z \in \mathbb{R}^n : C e^{At} z = 0 \text{ for all } t \in [0, T] \} , $$ {#eq:obsv-kernels}
-and $N(C, A)$ is the largest [[invariant-subspace|invariant subspace]] of $A$ in $\ker C$: it is invariant under $A$, it lies in $\ker C$, and it contains each subspace with these two properties. In particular $N(C, A)$ does not depend on $T$. These statements are equivalent:
+and $N(C, A)$ is the largest [[invariant-subspace|invariant subspace]] of $A$ in $\ker C$: it is invariant under $A$, it lies in $\ker C$, and it contains each subspace with these two properties. In particular $\ker M_T$ does not depend on $T$. These statements are equivalent:
 
 (a) The pair $(C, A)$ is observable.
 

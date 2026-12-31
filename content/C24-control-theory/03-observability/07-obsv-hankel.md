@@ -12,7 +12,7 @@ Let $h_1, h_2, \dots$ be real $p \times m$ matrices. For $r, s \ge 1$ the **bloc
 Let $h_1, h_2, \dots$ be real $p \times m$ matrices.
 
 1. A system realizes the sequence if and only if the ranks of all $H_{r,s}$ have a common bound.
-2. Let $\rho$ be the largest of these ranks. Then $\rho$ is the least dimension of a system that realizes the sequence.
+2. Let $\rho$ be the largest of these ranks (not the spectral radius $\rho(A)$ of @sec:obsv-external). Then $\rho$ is the least dimension of a system that realizes the sequence.
 3. Let $K \ge 1$ with $\operatorname{rank} H_{K,K} = \rho \ge 1$. Write $H_{K,K} = PQ$ with a $Kp \times \rho$ matrix $P$ and a $\rho \times Km$ matrix $Q$, both of the rank $\rho$. Put $P^L = (P^{\mathsf T} P)^{-1} P^{\mathsf T}$ and $Q^R = Q^{\mathsf T} (Q Q^{\mathsf T})^{-1}$. Let $B$ be the first $m$ columns of $Q$, and let $C$ be the first $p$ rows of $P$. With
 $$ A = P^L H^\sigma_{K,K} Q^R $$ {#eq:obsv-ho-kalman}
 the system $(A, B, C)$ of dimension $\rho$ realizes the sequence.
@@ -55,10 +55,10 @@ Check: $CB = 1$, $CAB = 1$ and $CA^2 B = 2$. The familiar realization $\tilde A 
 The theorem asks for $\operatorname{rank} H_{K,K} = \rho$, the largest rank. Finitely many data can never show that $\rho$ is reached, and a $K$ that is too small gives a wrong model.
 
 ::: example ex:obsv-hankel-short (A matrix that is too small)
-Let $h_3 = 1$ and $h_k = 0$ for $k \ne 3$. The matrix $H_{2,2}$ has the rows $(0, 0)$ and $(0, 1)$, of the rank $1$. The factors $P = e_2$ and $Q = \begin{bmatrix} 0 & 1 \end{bmatrix}$ give $B = 0$ and $C = 0$, a model with $h_3 = 0$. But $H_{3,3}$ has the ones on its antidiagonal and the rank $3$, and no $H_{r,s}$ has a larger rank. With $K = 3$ the construction gives the shift with $A e_1 = e_2$, $A e_2 = e_3$, $A e_3 = 0$, with $B = e_1$ and $C = e_3^{\mathsf T}$. This is a realization of $1/s^3$ of dimension $3$.
+Let $h_3 = 1$ and $h_k = 0$ for $k \ne 3$. The matrix $H_{2,2}$ has the rows $(0, 0)$ and $(0, 1)$, of the rank $1$. The factors $P = e_2$ and $Q = \begin{bmatrix} 0 & 1 \end{bmatrix}$ give $B = 0$ and $C = 0$, a model with $h_3 = 0$. But $H_{3,3}$ has the ones on its antidiagonal and the rank $3$, and no $H_{r,s}$ has a larger rank. With $K = 3$ and the factors $P = H_{3,3}$, $Q = I$ the construction gives the shift with $A e_1 = e_2$, $A e_2 = e_3$, $A e_3 = 0$, with $B = e_1$ and $C = e_3^{\mathsf T}$. This is a realization of $1/s^3$ of dimension $3$.
 :::
 
-Measured data carry noise, and then $H_{K,K}$ has full rank as a rule. A practical choice of $P$ and $Q$ uses the singular value decomposition $H_{K,K} = U \Sigma V^{\mathsf T}$ of @thm:svd. One keeps the $\rho$ largest singular values, where the list shows a wide gap, and puts $P = U_\rho \Sigma_\rho^{1/2}$ and $Q = \Sigma_\rho^{1/2} V_\rho^{\mathsf T}$, with the first $\rho$ columns of $U$ and $V$. For exact data of rank $\rho$ this is a factorization as in part 3. @fig:obsv-hankel shows the gap for data of a system of dimension $3$.
+Measured data carry noise, and then $H_{K,K}$ has full rank as a rule. A practical choice of $P$ and $Q$ uses the singular value decomposition $H_{K,K} = U \Sigma V^{\mathsf T}$ of @thm:svd. One keeps the $\rho$ largest singular values, where the list shows a wide gap, and puts $P = U_\rho \Sigma_\rho^{1/2}$ and $Q = \Sigma_\rho^{1/2} V_\rho^{\mathsf T}$, with the first $\rho$ columns of $U$ and $V$. For exact data of rank $\rho$ this is a factorization as in part 3. For data with noise we prove no bound on the error of the model. @fig:obsv-hankel shows the gap for data of a system of dimension $3$.
 
 ::: figure fig:obsv-hankel {fig=c24-obsv-hankel width=0.6}
 The singular values of $H_{10,10}$ for the data $h_k = 2 (0.8)^{k-1} - (0.5)^{k-1} + 0.5 (-0.6)^{k-1}$, on a logarithmic scale. Hollow dots: exact data, with three singular values that are not $0$. Filled dots: the same data plus $10^{-3}$ times standard normal numbers from the generator `numpy.random.default_rng` with the seed $1$. The first three values hardly change, and the other seven stay near $10^{-3}$.

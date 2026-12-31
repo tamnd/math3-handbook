@@ -9,7 +9,7 @@ The system of @ex:obsv-cancel has the state dimension $2$, but its rational matr
 A system $(A, B, C, D)$ is a realization of a $p \times m$ matrix $G$ of rational functions if $G(s) = C(sI - A)^{-1} B + D$ for all $s \in \mathbb{C}$ outside a finite set. By @eq:obsv-g each realization gives a proper $G$. The converse holds too. For a proper rational function the limit at infinity exists, and we write $G(\infty)$ for the matrix of these limits.
 
 ::: proposition prop:obsv-realization (Realization of a proper rational matrix) {lean="none: no Lean tie is planned"}
-Let $G$ be a $p \times m$ matrix whose entries are proper rational functions with real coefficients. Then $G$ has a realization with real matrices. One realization is built as follows. Let $D = G(\infty)$. If $G = D$, take $n = 0$. Otherwise let $d(s) = s^r + a_{r-1} s^{r-1} + \dots + a_0$ be a monic common denominator of the entries of $G - D$, and write
+Let $G$ be a $p \times m$ matrix whose entries are proper rational functions with real coefficients. Then $G$ has a realization with real matrices. One realization is built as follows. Let $D = G(\infty)$. If $G = D$, take $n = 0$. Otherwise let $d(s) = s^r + a_{r-1} s^{r-1} + \dots + a_0$ be a monic common denominator with real coefficients of the entries of $G - D$, and write
 $$ G(s) - D = \frac{N_0 + N_1 s + \dots + N_{r-1} s^{r-1}}{d(s)} $$ {#eq:obsv-numerator}
 with real $p \times m$ matrices $N_j$. Put $n = rm$ and, with blocks of the size $m \times m$,
 $$ A = \begin{bmatrix} 0 & I & & \\ & \ddots & \ddots & \\ & & 0 & I \\ -a_0 I & -a_1 I & \cdots & -a_{r-1} I \end{bmatrix} , \qquad B = \begin{bmatrix} 0 \\ \vdots \\ 0 \\ I \end{bmatrix} , $$ {#eq:obsv-block-companion}
@@ -17,7 +17,7 @@ and $C = \begin{bmatrix} N_0 & N_1 & \cdots & N_{r-1} \end{bmatrix}$.
 :::
 
 ::: proof
-Each entry of $G$ is $q/e$ with real polynomials and $\deg q \le \deg e$. So its limit at infinity is the quotient of the leading coefficients if the degrees are equal, and $0$ otherwise. So $D$ is real. Each entry of $G - D$ is then a quotient $q'/e$ with $\deg q' < \deg e$. Let $d$ be the monic product of the denominators $e$ of all entries; it has real coefficients. Multiply the numerator and the denominator of each entry by the product of the other denominators. Each entry becomes a real polynomial of degree less than $r = \deg d$, divided by $d$. Collect the coefficients of $s^j$ in the matrix $N_j$. This gives @eq:obsv-numerator.
+Each entry of $G$ is $q/e$ with real polynomials and $\deg q \le \deg e$. So its limit at infinity is the quotient of the leading coefficients if the degrees are equal, and $0$ otherwise. So $D$ is real. Each entry of $G - D$ is then a quotient $q'/e$ of real polynomials with $\deg q' < \deg e$, and we take it in lowest terms with $e$ monic. A common denominator $d$ as in the statement exists, for example the product of all these $e$. For any such $d$ and each entry, $e$ divides $d$, so the entry is $q' (d/e) / d$. The numerator $q' (d/e)$ is a real polynomial of degree less than $\deg e + (r - \deg e) = r$. Collect the coefficients of $s^j$ in the matrix $N_j$. This gives @eq:obsv-numerator.
 
 Let $X(s)$ be the $rm \times m$ matrix with the blocks $I, sI, \dots, s^{r-1} I$. For each block row $i < r$ of $(sI - A) X(s)$ we get $s \cdot s^{i-1} I - s^i I = 0$. The last block row is
 $$ s \cdot s^{r-1} I + a_0 I + a_1 s I + \dots + a_{r-1} s^{r-1} I = d(s) I . $$
@@ -30,7 +30,7 @@ For $m = p = 1$ the matrix $A$ is the companion matrix of $d$, and $(A, B)$ is t
 
 ## The least dimension
 
-A realization of $G$ is a **minimal realization** if no realization of $G$ has a smaller dimension. For a realization of dimension $n$ and for $K \ge 1$ let $\mathcal{O}_K$ be the matrix with the blocks $C, CA, \dots, CA^{K-1}$, and let $\mathcal{C}_K = [B, AB, \dots, A^{K-1} B]$. By @prop:obsv-external the Markov parameters $h_k = CA^{k-1} B$ depend only on $G$, and so does the $Kp \times Km$ matrix
+A realization of $G$ is a **minimal realization** if no realization of $G$ has a smaller dimension. For a realization of dimension $n$ and a whole number $K \ge 1$, which counts blocks and is not a gain, let $\mathcal{O}_K$ be the matrix with the blocks $C, CA, \dots, CA^{K-1}$, and let $\mathcal{C}_K = [B, AB, \dots, A^{K-1} B]$. By @prop:obsv-external the Markov parameters $h_k = CA^{k-1} B$ depend only on $G$, and so does the $Kp \times Km$ matrix
 $$ H_{K,K} = \mathcal{O}_K \mathcal{C}_K , $$ {#eq:obsv-factor}
 whose block at the place $(i, j)$ is $C A^{i + j - 2} B = h_{i + j - 1}$.
 

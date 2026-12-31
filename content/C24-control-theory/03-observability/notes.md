@@ -10,7 +10,7 @@ Kalman's paper of 1963 on the description of linear systems [@kalman1963] has an
 
 The construction of @thm:obsv-ho-kalman carries the names of Ho and Kalman, after their paper of 1966 [@hokalman1966]. Its title speaks of the effective construction of linear models with a state from functions of the input and the output.
 
-By Sontag's notes in Section 6.9, one calls the eigenvalue condition for sampling the sampling theorem, or the theorem of Shannon, and it is a basis of digital signal processing. The same notes warn about @sec:obsv-hankel: a small change of the Markov parameters gives, as a rule, a sequence that no system realizes. The procedures as stated are numerically unstable, though modified forms are stable.
+By Sontag's notes in Section 6.9, one calls the eigenvalue condition for sampling the sampling theorem, or the theorem of Shannon. It is a basis of digital signal processing. The same notes warn about @sec:obsv-hankel: a small change of the Markov parameters gives, as a rule, a sequence that no system realizes. They also say that the realization procedures of that book are numerically unstable as stated, and that modified forms are stable.
 
 ## Where it goes
 
@@ -18,6 +18,6 @@ Chapter 4 builds an observer, a system whose state follows the state of the plan
 
 ## Other books
 
-Chapter 6 of the book of Sontag [@sontag1998], with the title "Outputs", treats observability, also for nonlinear systems by linearization, and the theory of realizations, with partial and abstract realizations. Chapter 3 of the book of Trentelman, Stoorvogel and Hautus [@trentelmanstoorvogelhautus2001], "Systems with inputs and outputs", treats these questions in a book that works with subspaces. Its Chapter 5, "Conditioned invariant subspaces", continues with subspaces that come from an output. The book of Hespanha [@hespanha2018] has parts with the titles "Observability" and "Minimal realizations", in the language of the state.
+Chapter 6 of the book of Sontag [@sontag1998], with the title "Outputs", treats observability, also for nonlinear systems by linearization, and the theory of realizations, with partial and abstract realizations. Chapter 3 of the book of Trentelman, Stoorvogel and Hautus [@trentelmanstoorvogelhautus2001], "Systems with inputs and outputs", treats these questions with subspaces. Its Chapter 5, "Conditioned invariant subspaces", continues with subspaces that come from an output. The book of Hespanha [@hespanha2018] has the chapters "Observability" and "Minimal realizations", in the language of the state.
 
 In Mathlib [@mathlib2026], `Matrix.rank_transpose` says that a matrix and its transpose have the same rank, the step from $\mathcal{C}(A, B)$ to $\mathcal{O}(B^{\mathsf T}, A^{\mathsf T})$ in @thm:obsv-duality. `Matrix.aeval_self_charpoly` is the theorem of Cayley and Hamilton, which turns the condition for all powers $A^k$ into one for $k < n$ in @thm:obsv-kalman.
