@@ -53,13 +53,13 @@ Với $\widehat{\mathfrak{sl}}_2$, các nghiệm dương có chiều cao không 
 
 ## Các nhân tử xuống đến một trọng
 
-Một môđun thuộc $\mathcal{O}$ không nhất thiết có một dãy hợp thành (@exr:ihwm-no-composition), nhưng xuống đến một trọng cố định nó có một lọc tốt.
+Một môđun thuộc $\mathcal{O}$ không nhất thiết có một dãy hợp thành (@exr:ihwm-no-composition), nhưng xuống đến một trọng cố định nó có một bộ lọc tốt.
 
 ::: lemma lem:ihwm-local-series (Dãy hợp thành địa phương) {lean="none: planned for Math3/A20/Ch06Integrable.lean, which is not written yet"}
 Cho $V$ thuộc $\mathcal{O}$ và $\lambda \in \mathfrak{h}^*$.
 
 1. Có các môđun con $0 = V_0 \subseteq V_1 \subseteq \dots \subseteq V_t = V$ và một tập $J \subseteq \{1, \dots, t\}$ sao cho $V_j / V_{j-1} \cong L(\mu_j)$ với $\mu_j \ge \lambda$ khi $j \in J$, và $(V_j / V_{j-1})_\mu = 0$ với mọi $\mu \ge \lambda$ khi $j \notin J$.
-2. Với $\mu \ge \lambda$, số các $j \in J$ với $\mu_j = \mu$ chỉ phụ thuộc vào $V$ và $\mu$, không phụ thuộc vào lọc và không phụ thuộc vào $\lambda$. Ta gọi số đó là *bội* $[V : L(\mu)]$.
+2. Với $\mu \ge \lambda$, số các $j \in J$ với $\mu_j = \mu$ chỉ phụ thuộc vào $V$ và $\mu$, không phụ thuộc vào bộ lọc và không phụ thuộc vào $\lambda$. Ta gọi số đó là *bội* $[V : L(\mu)]$.
 3. $\dim V_\nu = \sum_\mu [V : L(\mu)] \dim L(\mu)_\nu$ với mỗi $\nu$, với hữu hạn số hạng khác không. Vậy $\operatorname{ch} V = \sum_\mu [V : L(\mu)] \operatorname{ch} L(\mu)$, một tổng hữu hạn ở mỗi hệ số.
 4. Nếu $U \subseteq V$ là một môđun con, thì $[V : L(\mu)] = [U : L(\mu)] + [V/U : L(\mu)]$ với mỗi $\mu$.
 :::
@@ -67,25 +67,25 @@ Cho $V$ thuộc $\mathcal{O}$ và $\lambda \in \mathfrak{h}^*$.
 ::: proof
 *Phần 1.* Cho $a(V) = \sum_{\mu \ge \lambda} \dim V_\mu$. Số này hữu hạn, vì chỉ có hữu hạn trọng $\ge \lambda$, như trong chứng minh phần 3 của @prop:ihwm-verma. Ta quy nạp theo $a(V)$. Nếu $a(V) = 0$, lấy $t = 1$ và $J = \emptyset$.
 
-Cho $a(V) > 0$. Chọn một trọng $\mu \ge \lambda$ của $V$ cực đại đối với thứ tự, và $u \ne 0$ trong $V_\mu$; như ở đó, $u$ là một vectơ trọng cao nhất. Cho $U = U(\mathfrak{g})u$, với môđun con thực sự lớn nhất $U'$, nên $U/U' \cong L(\mu)$ theo @prop:ihwm-verma. Vì $U'_\mu = 0$ và $U_\mu = \mathbb{C}u$, ta có $a(U') < a(U) \le a(V)$ và $a(V/U) = a(V) - a(U) < a(V)$. Theo giả thiết quy nạp, $U'$ và $V/U$ có các lọc như vậy. Đặt lọc của $U'$ trước, sau đó là $U$, rồi đến nghịch ảnh của lọc của $V/U$, và thêm chỉ số của $U/U'$ vào $J$.
+Cho $a(V) > 0$. Chọn một trọng $\mu \ge \lambda$ của $V$ cực đại đối với thứ tự, và $u \ne 0$ trong $V_\mu$; như ở đó, $u$ là một vectơ trọng cao nhất. Cho $U = U(\mathfrak{g})u$, với môđun con thực sự lớn nhất $U'$, nên $U/U' \cong L(\mu)$ theo @prop:ihwm-verma. Vì $U'_\mu = 0$ và $U_\mu = \mathbb{C}u$, ta có $a(U') < a(U) \le a(V)$ và $a(V/U) = a(V) - a(U) < a(V)$. Theo giả thiết quy nạp, $U'$ và $V/U$ có các bộ lọc như vậy. Đặt bộ lọc của $U'$ trước, sau đó là $U$, rồi đến nghịch ảnh của bộ lọc của $V/U$, và thêm chỉ số của $U/U'$ vào $J$.
 
-*Phần 2.* Cố định một lọc cho $\lambda$, và cho $n_\mu$ là số các $j \in J$ với $\mu_j = \mu$. Với mỗi trọng $\nu \ge \lambda$ các số chiều cộng lại dọc theo lọc, và các nhân tử với $j \notin J$ cho $0$. Vậy
+*Phần 2.* Cố định một bộ lọc cho $\lambda$, và cho $n_\mu$ là số các $j \in J$ với $\mu_j = \mu$. Với mỗi trọng $\nu \ge \lambda$ các số chiều cộng lại dọc theo bộ lọc, và các nhân tử với $j \notin J$ cho $0$. Vậy
 $$ \dim V_\nu = \sum_{\mu \ge \nu} n_\mu \dim L(\mu)_\nu \qquad (\nu \ge \lambda) . $$
 Vì $\dim L(\mu)_\mu = 1$, phương trình cho $\nu$ cho $n_\nu = \dim V_\nu - \sum_{\mu > \nu} n_\mu \dim L(\mu)_\nu$. Đi xuống từ các trọng cực đại, điều này xác định mọi $n_\mu$ qua các số chiều của các $V_\nu$.
 
-Nếu $\lambda' \le \lambda$, thì một lọc cho $\lambda'$ là một lọc cho $\lambda$ sau khi ta bỏ khỏi $J$ mỗi $j$ với $\mu_j \not\ge \lambda$. Vậy $\lambda$ và $\lambda'$ cho cùng các $n_\mu$. Hai trọng $\lambda_1, \lambda_2 \le \mu$ có cận dưới chung $\lambda_1 + \lambda_2 - \mu$, nên chúng cũng cho cùng $n_\mu$.
+Nếu $\lambda' \le \lambda$, thì một bộ lọc cho $\lambda'$ là một bộ lọc cho $\lambda$ sau khi ta bỏ khỏi $J$ mỗi $j$ với $\mu_j \not\ge \lambda$. Vậy $\lambda$ và $\lambda'$ cho cùng các $n_\mu$. Hai trọng $\lambda_1, \lambda_2 \le \mu$ có cận dưới chung $\lambda_1 + \lambda_2 - \mu$, nên chúng cũng cho cùng $n_\mu$.
 
 *Phần 3.* Lấy $\lambda = \nu$ trong công thức của phần 2. Một số hạng với $[V : L(\mu)] \ne 0$ có $V_\mu \ne 0$ và $\mu \ge \nu$, nên chỉ có hữu hạn số hạng như vậy.
 
-*Phần 4.* Lấy $\lambda = \mu$. Một lọc của $U$ như trong phần 1, tiếp theo là các nghịch ảnh trong $V$ của các số hạng của một lọc như vậy của $V/U$, là một lọc của $V$. Các nhân tử của nó là các nhân tử của $U$ và các nhân tử của $V/U$, nên theo phần 2 các số cộng lại.
+*Phần 4.* Lấy $\lambda = \mu$. Một bộ lọc của $U$ như trong phần 1, tiếp theo là các nghịch ảnh trong $V$ của các số hạng của một bộ lọc như vậy của $V/U$, là một bộ lọc của $V$. Các nhân tử của nó là các nhân tử của $U$ và các nhân tử của $V/U$, nên theo phần 2 các số cộng lại.
 :::
 
 ::: example ex:ihwm-local-affine (Các nhân tử đầu tiên của $M(\Lambda_0)$)
-Lấy $V = M(\Lambda_0)$ cho $\widehat{\mathfrak{sl}}_2$ và $\lambda = \Lambda_0 - 2\delta$, bậc $(2, 2)$. Chương trình của ta tìm ra ba nhân tử, $L(\Lambda_0)$, $L(\Lambda_0 - \alpha_1)$ và $L(\Lambda_0 - 2\alpha_0)$, mỗi nhân tử một lần, từ các vectơ của @ex:ihwm-verma-affine. Ở bậc $(2, 2)$ chúng có các số chiều $2$, $3$ và $1$, với tổng $6 = K(2, 2)$. @fig:ihwm-local-series cho thấy ba đỉnh.
+Lấy $V = M(\Lambda_0)$ cho $\widehat{\mathfrak{sl}}_2$ và $\lambda = \Lambda_0 - 2\delta$, bậc $(2, 2)$. Chương trình của ta tìm ra ba nhân tử, $L(\Lambda_0)$, $L(\Lambda_0 - \alpha_1)$ và $L(\Lambda_0 - 2\alpha_0)$, mỗi nhân tử một lần, từ các vectơ của @ex:ihwm-verma-affine. Ở bậc $(2, 2)$ chúng có các số chiều $2$, $3$ và $1$, với tổng $6 = K(2, 2)$. @fig:ihwm-local-series cho thấy các trọng cao nhất của ba nhân tử.
 :::
 
 ::: figure fig:ihwm-local-series {fig=a20-ihwm-local-series width=0.8}
-Các bậc $(a, b)$ với $a, b \le 2$ của $M(\Lambda_0)$ cho $\widehat{\mathfrak{sl}}_2$, với các số $K(a, b) = \dim M(\Lambda_0)_{\Lambda_0 - (a, b)}$. Ba hình vuông đánh dấu các đỉnh của các nhân tử $L(\Lambda_0)$, $L(\Lambda_0 - \alpha_1)$ và $L(\Lambda_0 - 2\alpha_0)$ của @lem:ihwm-local-series. Mỗi số là tổng các số chiều của ba nhân tử ở bậc đó.
+Các bậc $(a, b)$ với $a, b \le 2$ của $M(\Lambda_0)$ cho $\widehat{\mathfrak{sl}}_2$, với các số $K(a, b) = \dim M(\Lambda_0)_{\Lambda_0 - (a, b)}$. Ba hình vuông đánh dấu các trọng cao nhất của các nhân tử $L(\Lambda_0)$, $L(\Lambda_0 - \alpha_1)$ và $L(\Lambda_0 - 2\alpha_0)$ của @lem:ihwm-local-series. Mỗi số là tổng các số chiều của ba nhân tử ở bậc đó.
 :::
 
 ::: pitfall pit:ihwm-multiplicity (Hai nghĩa của bội)

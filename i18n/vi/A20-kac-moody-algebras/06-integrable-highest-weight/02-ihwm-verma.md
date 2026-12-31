@@ -76,7 +76,7 @@ Với $\widehat{\mathfrak{sl}}_2$ như trong @sec:ihwm-opening, $e_0 f_1 v_{\Lam
 
 Phát biểu tiếp theo thay cho bổ đề Schur (@thm:ssm-schur).
 
-::: proposition prop:ihwm-schur (Tự đồng cấu và vectơ đỉnh) {lean="none: planned for Math3/A20/Ch06Integrable.lean, which is not written yet"}
+::: proposition prop:ihwm-schur (Tự đồng cấu và vectơ trọng cao nhất) {lean="none: planned for Math3/A20/Ch06Integrable.lean, which is not written yet"}
 Cho $V$ là một môđun trọng cao nhất với trọng cao nhất $\Lambda$ và vectơ trọng cao nhất $v$.
 
 1. Mỗi tự đồng cấu của $\mathfrak{g}$-môđun $V$ là một vô hướng. Nói riêng điều này đúng cho $L(\Lambda)$.
@@ -89,7 +89,7 @@ Cho $V$ là một môđun trọng cao nhất với trọng cao nhất $\Lambda$ 
 *Phần 2.* Mỗi $e_i$ đưa các không gian trọng vào các không gian trọng, nên mỗi thành phần trọng của $u$ cũng bị mọi $e_i$ triệt tiêu. Cho $u \ne 0$ là một thành phần như vậy, có trọng $\mu \ne \Lambda$. Theo @thm:pbw-theorem với thứ tự $\mathfrak{n}_-$, $\mathfrak{h}$, $\mathfrak{n}_+$, ta có $U(\mathfrak{g}) = U(\mathfrak{n}_-)U(\mathfrak{h})U(\mathfrak{n}_+)$, nên $U(\mathfrak{g})u = U(\mathfrak{n}_-)u$. Các trọng của nó $\le \mu$, và $\Lambda \not\le \mu$ vì $\mu < \Lambda$. Vậy $U(\mathfrak{g})u$ là một môđun con thực sự khác không của môđun bất khả quy $L(\Lambda)$, điều này không thể xảy ra. Do đó $u$ chỉ có thành phần trọng $\Lambda$, và $u \in L(\Lambda)_\Lambda = \mathbb{C}v$.
 :::
 
-::: pitfall pit:ihwm-top-vector (Một vectơ đỉnh không nhất thiết cho một môđun bất khả quy)
+::: pitfall pit:ihwm-top-vector (Một vectơ trọng cao nhất không nhất thiết cho một môđun bất khả quy)
 Phần 2 của @prop:ihwm-schur nói về $L(\Lambda)$. Trong $M(\Lambda_0)$, vectơ $f_1 v_{\Lambda_0}$ của @ex:ihwm-verma-affine bị mọi $e_i$ triệt tiêu, nhưng nó không phải là một bội của $v_{\Lambda_0}$.
 :::
 

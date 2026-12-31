@@ -47,7 +47,7 @@ Cho $\Lambda \in P_+$, và cho $P(\Lambda)$ là tập các trọng của $L(\Lam
 :::
 
 ::: proof
-Phần 1 suy ra từ @thm:ihwm-integrable và @prop:ihwm-weyl-invariance. Với phần 2, mọi $w\lambda$ nằm trong $P(\Lambda) \subseteq D(\Lambda)$, nên các chiều cao $\operatorname{ht}(\Lambda - w\lambda)$ là các số nguyên $\ge 0$. Chọn $w$ có chiều cao nhỏ nhất, và cho $\mu = w\lambda$. Nếu $\langle \mu, \alpha_i^\vee \rangle < 0$ với một $i$ nào đó, thì $r_i\mu = \mu - \langle \mu, \alpha_i^\vee \rangle \alpha_i$ có chiều cao nhỏ hơn, điều này không thể xảy ra. Vậy $\mu \in P_+$, vì $\mu \in P$ theo @prop:ihwm-weyl-invariance. Với phần 3, $L(\mu)$ khả tích, nên $w\mu$ là một trọng của nó theo phần 1, và mọi trọng của nó đều $\le \mu$.
+Phần 1 suy ra từ @thm:ihwm-integrable và @prop:ihwm-weyl-invariance. Với phần 2, mọi $w\lambda$ nằm trong $P(\Lambda) \subseteq D(\Lambda)$, nên các chiều cao $\operatorname{ht}(\Lambda - w\lambda)$ là các số nguyên $\ge 0$. Chọn $w$ sao cho chiều cao này nhỏ nhất, và cho $\mu = w\lambda$. Nếu $\langle \mu, \alpha_i^\vee \rangle < 0$ với một $i$ nào đó, thì $r_i\mu = \mu - \langle \mu, \alpha_i^\vee \rangle \alpha_i$ có chiều cao nhỏ hơn, điều này không thể xảy ra. Vậy $\mu \in P_+$, vì $\mu \in P$ theo @prop:ihwm-weyl-invariance. Với phần 3, $L(\mu)$ khả tích, nên $w\mu$ là một trọng của nó theo phần 1, và mọi trọng của nó đều $\le \mu$.
 :::
 
 ::: example ex:ihwm-strings (Các dây trong $L(\Lambda_0)$)
