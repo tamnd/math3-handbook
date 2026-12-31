@@ -44,7 +44,7 @@ Với nhiều khối hơn, nói chung một trung bình của hai liên hợp l�
 
 ## Trung bình và tính trội
 
-Chứng minh của @prop:shor-pinching chỉ dùng sự kiện $\mathcal{C}(A)$ là một trung bình của các liên hợp unita của $A$. Với hai ma trận Hermite, là một trung bình như vậy cũng chính là tính trội của các trị riêng.
+Chứng minh của @prop:shor-pinching chỉ dùng sự kiện $\mathcal{C}(A)$ là một trung bình của các liên hợp unita của $A$. Với hai ma trận Hermite, việc là một trung bình như vậy tương đương với tính trội của các trị riêng.
 
 ::: theorem thm:shor-uhlmann (Trung bình của các liên hợp unita) {lean="none: Mathlib không có tính trội"}
 Cho $A, B \in H_n$. Khi đó $\lambda(A) \prec \lambda(B)$ khi và chỉ khi có các ma trận unita $U_1, \dots, U_m$ và các số $t_1, \dots, t_m \ge 0$ với $t_1 + \dots + t_m = 1$ và

@@ -11,7 +11,7 @@ $(3, 3, 0)$ có phải là đường chéo của một ma trận đối xứng t
 :::
 
 ::: exercise exr:shor-two-by-two {level=1}
-Tìm mọi ma trận đối xứng thực $2 \times 2$ có đường chéo $(4, 4)$ và các trị riêng $7$ và $1$. Sau đó tìm mọi ma trận Hermite phức như vậy.
+Tìm mọi ma trận đối xứng thực cỡ $2 \times 2$ có đường chéo $(4, 4)$ và các trị riêng $7$ và $1$. Sau đó tìm mọi ma trận Hermite phức như vậy.
 :::
 
 ::: exercise exr:shor-pinch-three {level=1}
@@ -33,7 +33,7 @@ Cho $A \in H_n$. Chứng minh rằng đường chéo của $A$ là một danh s�
 ::: exercise exr:shor-unistochastic-three {level=2}
 1. Chứng minh rằng ma trận ngẫu nhiên kép $\frac12 \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{pmatrix}$ không phải là ngẫu nhiên unita.
 2. Chứng minh rằng $\frac13 \mathbf{1}\mathbf{1}^T$ là ngẫu nhiên unita. Dùng $U = \frac{1}{\sqrt 3}(\omega^{(j - 1)(l - 1)})_{j, l}$ với $\omega = e^{2\pi i/3}$.
-3. Chứng minh rằng không có ma trận trực giao thực $3 \times 3$ nào $Q$ có $q_{jl}^2 = 1/3$ với mọi $j, l$.
+3. Chứng minh rằng không có ma trận trực giao thực $Q$ cỡ $3 \times 3$ nào có $q_{jl}^2 = 1/3$ với mọi $j, l$.
 :::
 
 ::: exercise exr:shor-trace-exp {level=2}
@@ -46,7 +46,7 @@ $$ \sum_{i = 1}^n |\lambda_i(A) - \lambda_i(B)| \le \sum_{i = 1}^n \sigma_i(A - 
 :::
 
 ::: exercise exr:shor-frames {level=2}
-Cho $1 \le k \le n$ và $a_1, \dots, a_n \ge 0$. Chứng minh rằng có các vectơ $v_1, \dots, v_n \in \mathbb{C}^k$ với $\|v_i\| = a_i$ và $\sum_i v_iv_i^* = I_k$ khi và chỉ khi $a_i \le 1$ với mỗi $i$ và $a_1^2 + \dots + a_n^2 = k$. Dùng ma trận $k \times n$ $V$ có các cột $v_i$ và @cor:shor-projection.
+Cho $1 \le k \le n$ và $a_1, \dots, a_n \ge 0$. Chứng minh rằng có các vectơ $v_1, \dots, v_n \in \mathbb{C}^k$ với $\|v_i\| = a_i$ và $\sum_i v_iv_i^* = I_k$ khi và chỉ khi $a_i \le 1$ với mỗi $i$ và $a_1^2 + \dots + a_n^2 = k$. Dùng ma trận $V$ cỡ $k \times n$ có các cột $v_i$ và @cor:shor-projection.
 :::
 
 ::: exercise exr:shor-lean-diagonal {level=2 lean=true}
@@ -54,7 +54,7 @@ Chứng minh trong Lean, với `Matrix.IsHermitian` của Mathlib, rằng mỗi 
 :::
 
 ::: exercise exr:shor-unitary-diagonal {level=3}
-Chứng minh rằng $(d_1, d_2) \in \mathbb{C}^2$ là đường chéo của một ma trận unita $2 \times 2$ khi và chỉ khi $|d_1| = |d_2| \le 1$.
+Chứng minh rằng $(d_1, d_2) \in \mathbb{C}^2$ là đường chéo của một ma trận unita cỡ $2 \times 2$ khi và chỉ khi $|d_1| = |d_2| \le 1$.
 :::
 
 ::: exercise exr:shor-rank-one-sum {level=3}

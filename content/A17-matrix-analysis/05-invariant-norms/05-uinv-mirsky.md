@@ -29,7 +29,7 @@ $$ \sum_{i = 1}^n (\sigma_i(A) - \sigma_i(B))^2 \le \lVert A - B \rVert_F^2 . $$
 
 The first use is the best approximation of low rank. By @lem:wmin-jordan-wielandt, a matrix $A$ of rank $r$ can be written as $A = \sum_{i = 1}^r \sigma_i(A) f_iv_i^*$ with orthonormal vectors $f_1, \dots, f_r$ and orthonormal vectors $v_1, \dots, v_r$. For $k \ge 0$ put
 $$ A_k = \sum_{i = 1}^{\min(k, r)} \sigma_i(A) f_iv_i^* , $$
-so $A_0 = 0$ and $A_k = A$ for $k \ge r$. The lemma also says that $\sigma_i(B) = 0$ for $i > \operatorname{rank} B$.
+so $A_0 = 0$ and $A_k = A$ for $k \ge r$. Also $\sigma_i(B) = 0$ for $i > \operatorname{rank} B$, since $B^*B$ has the same rank as $B$.
 
 ::: corollary cor:uinv-low-rank (Best approximation of low rank) {lean="none: Mathlib has no singular value decomposition of a complex matrix"}
 Let $A \in M_n$ and $k \ge 0$. Then $\operatorname{rank} A_k \le k$, and for every $B \in M_n$ with $\operatorname{rank} B \le k$ and every symmetric gauge function $\Phi$,
@@ -45,7 +45,7 @@ $$ \Phi(z) = \Phi(y) \le \Phi(\sigma(A) - \sigma(B)) \le \lVert A - B \rVert_\Ph
 For $k \ge n$ the list $z$ is $0$, and the claim is clear.
 :::
 
-So one matrix $A_k$ is a best approximation of rank at most $k$ in all unitarily invariant norms at once. For the Frobenius norm and real matrices this is the theorem of Eckart and Young (@thm:eckart-young). In Section 5.1 we saw that other best approximations can exist in some norms.
+So one matrix $A_k$ is a best approximation of rank at most $k$ in all unitarily invariant norms at once. For real matrices and the operator norm or the Frobenius norm, this is the theorem of Eckart and Young (@thm:eckart-young). In Section 5.1 we saw that other best approximations can exist in some norms.
 
 ::: example ex:uinv-rank-one-three (A best approximation of rank 1)
 Let

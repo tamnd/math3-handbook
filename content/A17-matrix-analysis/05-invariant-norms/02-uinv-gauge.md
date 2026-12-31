@@ -28,7 +28,7 @@ Let $\Phi$ be a symmetric gauge function on $\mathbb{R}^n$, and let $x, y \in \m
 :::
 
 ::: proof
-Part 1. Since $\Phi(x) = \Phi(|x|)$, we may assume $0 \le x \le y$. First let $x$ and $y$ differ only in the entry $i$, so $0 \le x_i \le y_i$, and $y_i > 0$. Let $y'$ be $y$ with the entry $i$ replaced by $-y_i$, so $\Phi(y') = \Phi(y)$. Put $t = x_i/y_i \in [0, 1]$. Then
+Part 1. Since $\Phi(x) = \Phi(|x|)$, we may assume $0 \le x \le y$. First let $x$ and $y$ differ only in the entry $i$, so $0 \le x_i \le y_i$. If $y_i = 0$, then $x = y$, and there is nothing to prove. So let $y_i > 0$. Let $y'$ be $y$ with the entry $i$ replaced by $-y_i$, so $\Phi(y') = \Phi(y)$. Put $t = x_i/y_i \in [0, 1]$. Then
 $$ x = \frac{1 + t}{2} \, y + \frac{1 - t}{2} \, y' , $$
 since the entry $i$ of the right side is $\frac{1 + t}2 y_i - \frac{1 - t}2 y_i = ty_i = x_i$, and the other entries are those of $y$. By the triangle inequality, $\Phi(x) \le \frac{1 + t}2 \Phi(y) + \frac{1 - t}2 \Phi(y') = \Phi(y)$. In general, let $z^{(j)}$ have the entries $y_1, \dots, y_j, x_{j + 1}, \dots, x_n$, so $z^{(0)} = x$ and $z^{(n)} = y$. The lists $z^{(j - 1)}$ and $z^{(j)}$ differ only in the entry $j$, and $0 \le x_j \le y_j$. So $\Phi(z^{(j - 1)}) \le \Phi(z^{(j)})$ for each $j$, and $\Phi(x) \le \Phi(y)$.
 

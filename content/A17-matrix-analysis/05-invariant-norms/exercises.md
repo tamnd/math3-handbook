@@ -23,7 +23,7 @@ and check that $\det C_2(E) = (\det E)^2$.
 :::
 
 ::: exercise exr:uinv-nearest-two {level=1}
-Find the nearest unitary matrix to $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ in every unitarily invariant norm, and its distance from $A$ in the Frobenius norm. For a positive semidefinite $2 \times 2$ matrix $M \ne 0$ you can use $M^{1/2} = (M + \sqrt{\det M} \, I)/\sqrt{\operatorname{tr} M + 2\sqrt{\det M}}$.
+Find a unitary matrix that is nearest to $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ in every unitarily invariant norm, and its distance from $A$ in the Frobenius norm. For a positive semidefinite $2 \times 2$ matrix $M \ne 0$ you can use $M^{1/2} = (M + \sqrt{\det M} \, I)/\sqrt{\operatorname{tr} M + 2\sqrt{\det M}}$.
 :::
 
 ::: exercise exr:uinv-unitary-hull {level=2}
@@ -57,7 +57,7 @@ Let $\mathcal{C}(A)$ be a pinching of $A \in M_n$, as in Chapter 4. Prove that $
 :::
 
 ::: exercise exr:uinv-lean-diagonal {level=2 lean=true}
-Prove in Lean, with Mathlib, that $\operatorname{diag}(d)^*\operatorname{diag}(d) = \operatorname{diag}(\bar d_1 d_1, \dots, \bar d_n d_n)$ for $d \in \mathbb{C}^n$, and that $\bar z z = |z|^2$ for $z \in \mathbb{C}$. Explain why this gives $\lVert \operatorname{diag}(d) \rVert_1 = |d_1| + \dots + |d_n|$.
+Prove in Lean, with Mathlib, that $\operatorname{diag}(d)^*\operatorname{diag}(d) = \operatorname{diag}(\bar d_1 d_1, \dots, \bar d_n d_n)$ for $d \in \mathbb{C}^n$, and that $\bar z z = |z|^2$ for $z \in \mathbb{C}$. Then explain in words, without Lean, why this gives $\lVert \operatorname{diag}(d) \rVert_1 = |d_1| + \dots + |d_n|$.
 :::
 
 ::: exercise exr:uinv-p-less-one {level=3}
@@ -86,7 +86,7 @@ Let $\lambda \in \mathbb{C}^n$ with $|\lambda_1| \ge \dots \ge |\lambda_n|$, and
 
 1. If $\lambda_1 = 0$, use the matrix with $\sigma_1, \dots, \sigma_{n - 1}$ above the diagonal. If $0 < |\lambda_1| \le \sigma_n$, prove that all $|\lambda_i|$ and all $\sigma_i$ are equal.
 2. Otherwise let $j$ be the largest index with $\sigma_j \ge |\lambda_1|$, put $\mu = \sigma_j\sigma_{j + 1}/|\lambda_1|$, and show that $(\lambda_2, \dots, \lambda_n)$ and $\sigma' = (\sigma_1, \dots, \sigma_{j - 1}, \mu, \sigma_{j + 2}, \dots, \sigma_n)$ satisfy the same conditions.
-3. Let $A' = U'D'V'^*$ be the matrix that the induction gives for these lists, with $D' = \operatorname{diag}(\sigma')$. Take $M = \begin{pmatrix} \lambda_1 & y^* \\ 0 & A' \end{pmatrix}$ with $y = cV'e_j$ and a suitable $c \ge 0$, and use @exr:uinv-weyl-two.
+3. Let $A' = U'D'V'^*$ be the matrix that the induction gives for these lists, with $D' = \operatorname{diag}(\sigma')$. Take $M = \begin{pmatrix} \lambda_1 & y^* \\ 0 & A' \end{pmatrix}$ with $y = cV'e_j$ and a suitable $c \ge 0$, and use @exr:uinv-weyl-two. The number $\mu$ can be larger than $|\lambda_1|$. Show first that the singular values of $\begin{pmatrix} a & c \\ 0 & b \end{pmatrix}$ do not change when you exchange $a$ and $b$.
 :::
 
 ## Talk about it

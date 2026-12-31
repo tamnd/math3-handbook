@@ -8,5 +8,5 @@ number: 1
 year: 1955
 pages: 111-116
 doi: 10.1090/s0002-9939-1955-0067841-7
-open: false
-note: Cited by its title only. The metadata was confirmed with Crossref, but the paper itself was not opened.
+open: true
+note: Theorem 1 finds a nearest and a farthest unitary matrix in each unitarily invariant norm, and Theorem 2 a nearest Hermitian matrix.

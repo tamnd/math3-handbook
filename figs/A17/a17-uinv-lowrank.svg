@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="179.57pt" viewBox="0 0 372.91 179.57">
 <!-- figure a17-uinv-lowrank from figs/A17/a17-uinv-lowrank.py, function lowrank; fig:uinv-lowrank -->
-<metadata id="m3-figure">{"name": "a17-uinv-lowrank", "source": "figs/A17/a17-uinv-lowrank.py", "function": "lowrank", "labels": ["fig:uinv-lowrank"], "sha256": "c6bb936aea813def5f4d86f45eed6a680c09e28b6ea0bc9dd737f14f275ed4a1", "alt": "A graph with t from 0 to 6 on the horizontal axis and the distance on the vertical axis. Three V-shaped curves have their lowest point 1 at t = 3, marked by a black dot. The trace norm curve is a V with straight sides from 4 down to 1 and back to 4. The Frobenius curve is a smooth valley from 3.16 to 1 and back. The operator norm curve is flat at height 1 from t = 2 to t = 4 and rises to 3 at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "a17-uinv-lowrank", "source": "figs/A17/a17-uinv-lowrank.py", "function": "lowrank", "labels": ["fig:uinv-lowrank"], "sha256": "732690e72e2f20984270ba5e9cfe6d6fd996d0da7350b94ca5355c23afa8413b", "alt": "A graph with t from 0 to 6 on the horizontal axis and the distance on the vertical axis. Three curves have their smallest value 1 at t = 3, marked by a black dot. The trace norm curve is a V with straight sides from 4 down to 1 and back to 4. The Frobenius curve is a smooth valley from 3.16 to 1 and back. The operator norm curve is flat at height 1 from t = 2 to t = 4 and rises to 3 at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

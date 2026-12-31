@@ -26,4 +26,4 @@ From A1 you need [[singular-value|singular values]] (@def:singular-value), [[per
 
 From Chapter 2 you need the singular values of the block matrix $J(A)$ (@lem:wmin-jordan-wielandt), Weyl's inequalities for singular values (@thm:wmin-singular) and the monotone eigenvalues (@prop:wmin-monotone). From Chapter 3 you need [[weak-majorization|weak majorization]] (@thm:majz-weak), the theorem of Hardy, Littlewood and Pólya (@thm:majz-hlp) and [[log-majorization|log-majorization]] (@prop:majz-log). From Chapter 4 you need [[lidskii-theorem|Lidskii's theorem]] (@thm:shor-lidskii) and the diagonal of a matrix (@prop:shor-singular-diagonal).
 
-Sections 5.1 to 5.5 are the core. Section 5.7 does not use the earlier sections of this chapter, so you can read it after Chapter 3. Chapter 6 uses Sections 5.2, 5.4 and 5.5, and Chapter 9 uses Section 5.7.
+Sections 5.1 to 5.5 are the core. Section 5.7 does not use the earlier sections of this chapter, so you can read it after Chapter 3. The proofs of Chapter 6 use Sections 5.2 and 5.4, and Chapter 9 uses Section 5.7.

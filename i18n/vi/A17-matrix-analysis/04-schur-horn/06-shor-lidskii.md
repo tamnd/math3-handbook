@@ -25,7 +25,7 @@ Kế hoạch như sau. Một phép dịch bởi một bội của $I$ thay đổ
 ::: proof
 Đặt $C = A - B$, và cho $f_k(X) = \lambda_1(X) + \dots + \lambda_k(X)$. Với $k = n$, vế trái của @eq:shor-lidskii là $\operatorname{tr} A - \operatorname{tr} B = \operatorname{tr} C$, chính là vế phải. Bây giờ cho $1 \le k \le n - 1$, và cố định các chỉ số $i_1 < \dots < i_k$. Viết $J = \{i_1, \dots, i_k\}$.
 
-Trước hết ta dịch. Đặt $c = \lambda_k(C)$ và $A' = A - cI$. Khi đó $\lambda_i(A') = \lambda_i(A) - c$, và $A' - B = C - cI$ có các trị riêng $\lambda_i(C) - c$. Vậy cả hai vế của @eq:shor-lidskii giảm đi $kc$ khi $A$ trở thành $A'$. Do đó chỉ cần chứng minh @eq:shor-lidskii cho $A'$, và ta có thể giả sử $\lambda_k(C) = 0$.
+Trước hết ta thực hiện phép dịch. Đặt $c = \lambda_k(C)$ và $A' = A - cI$. Khi đó $\lambda_i(A') = \lambda_i(A) - c$, và $A' - B = C - cI$ có các trị riêng $\lambda_i(C) - c$. Vậy cả hai vế của @eq:shor-lidskii giảm đi $kc$ khi $A$ trở thành $A'$. Do đó chỉ cần chứng minh @eq:shor-lidskii cho $A'$, và ta có thể giả sử $\lambda_k(C) = 0$.
 
 Tiếp theo ta lấy phần dương. Cho $u_1, \dots, u_n$ là một cơ sở riêng trực chuẩn của $C$ với $Cu_i = \lambda_i(C)u_i$. Đặt
 $$ C_+ = \sum_{i : \lambda_i(C) > 0} \lambda_i(C)u_iu_i^* , \qquad C_+ - C = \sum_{i : \lambda_i(C) < 0} \big(-\lambda_i(C)\big)u_iu_i^* . $$
@@ -42,7 +42,7 @@ Cuối cùng, tổng của $k$ phần tử lớn nhất của $\lambda(A) - \lam
 ## Chứng minh thứ hai từ nguyên lý Wielandt
 
 ::: proof
-Lại đặt $C = A - B$, nên $A = B + C$, và cố định $i_1 < \dots < i_k$. Theo @thm:wmin-wielandt cho $A$, có một xích $S_1 \subset \dots \subset S_k$ với $\dim S_j = i_j$ mà giá trị nhỏ nhất của nó trong @eq:wmin-wielandt là $\sum_j \lambda_{i_j}(A)$. Với $B$, cùng xích đó cho một giá trị nhỏ nhất nhiều nhất bằng $\sum_j \lambda_{i_j}(B)$, vì $\sum_j \lambda_{i_j}(B)$ là giá trị lớn nhất trên mọi xích. Chọn các vectơ trực chuẩn $x_j \in S_j$ mà tại đó $\sum_j x_j^*Bx_j$ bằng giá trị nhỏ nhất này. Khi đó
+Lại đặt $C = A - B$, nên $A = B + C$, và cố định $i_1 < \dots < i_k$. Theo @thm:wmin-wielandt cho $A$, có một xích $S_1 \subset \dots \subset S_k$ với $\dim S_j = i_j$ mà giá trị nhỏ nhất của nó trong @eq:wmin-wielandt là $\sum_j \lambda_{i_j}(A)$. Với $B$, cùng xích đó cho một giá trị nhỏ nhất không vượt quá $\sum_j \lambda_{i_j}(B)$, vì $\sum_j \lambda_{i_j}(B)$ là giá trị lớn nhất trên mọi xích. Chọn các vectơ trực chuẩn $x_j \in S_j$ mà tại đó $\sum_j x_j^*Bx_j$ bằng giá trị nhỏ nhất này. Khi đó
 $$ \sum_{j = 1}^k \lambda_{i_j}(A) \le \sum_{j = 1}^k x_j^*Ax_j = \sum_{j = 1}^k x_j^*Bx_j + \sum_{j = 1}^k x_j^*Cx_j \le \sum_{j = 1}^k \lambda_{i_j}(B) + f_k(C) . $$
 Bước thứ nhất đúng vì dãy $x_1, \dots, x_k$ là một trong các dãy trong giá trị nhỏ nhất cho $A$. Bước cuối dùng @thm:wmin-ky-fan với $U = (x_1, \dots, x_k)$, mà với nó $\operatorname{tr}(U^*CU) = \sum_j x_j^*Cx_j$. Đây là @eq:shor-lidskii với $k < n$, và trường hợp $k = n$ là vết như trước.
 :::
@@ -75,7 +75,7 @@ $$ \lambda(A) = (3.41421356, 2, 0.58578644) , \qquad \lambda(A') = (3.80193774, 
 Các thay đổi là $(0.38772417, 0.44504187, 0.16723396)$, và tổng của chúng là $1$. Theo @eq:shor-lidskii-sum, các thay đổi tạo thành một danh sách bị trội bởi $\lambda(E) = (1, 0, 0)$. Với một danh sách $x$ có ba phần tử, điều này nghĩa là $x_i \le 1$ với mỗi $i$, $x_i + x_j \le 1$ với $i \ne j$, và $x_1 + x_2 + x_3 = 1$. Hai điều kiện cuối cho $x_l \ge 0$ với mỗi $l$. Vậy định lý Lidskii nói rằng: mọi trị riêng đều dịch lên, và tổng các dịch chuyển bằng $1$. @fig:shor-lidskii theo dõi các trị riêng của $A + sE$ với $0 \le s \le 1$. Trị riêng ở giữa dịch chuyển nhiều nhất, nên các dịch chuyển không nhất thiết theo thứ tự của các trị riêng.
 
 ::: figure fig:shor-lidskii {fig=a17-shor-lidskii width=0.95}
-Ba trị riêng của $A + sE$ với $0 \le s \le 1$, với $A$ và $E = e_1e_1^T$ như trong ví dụ. Cả ba đường cong đều đi lên, và tại mỗi $s$, tổng độ tăng của chúng là $s$, như định lý Lidskii đòi hỏi. Các đường nét đứt bắt đầu tại $\lambda_i(A)$ với độ dốc $1$. Chúng là các cận trên $\lambda_i(A) + s$ của các bất đẳng thức Weyl.
+Ba trị riêng của $A + sE$ với $0 \le s \le 1$, với $A$ và $E = e_1e_1^T$ như trong ví dụ. Cả ba đường cong đều đi lên, và tại mỗi $s$, tổng độ tăng của chúng là $s$, như định lý Lidskii đòi hỏi. Các đường nét đứt bắt đầu tại $\lambda_i(A)$ với hệ số góc $1$. Chúng là các cận trên $\lambda_i(A) + s$ của các bất đẳng thức Weyl.
 :::
 
 Với $n = 3$, điều kiện $x \prec y$ chỉ nói rằng $y_3 \le x_i \le y_1$ với mỗi $i$ và các tổng bằng nhau, như trong @sec:shor-opening. Vậy với $n = 3$, định lý không cho gì hơn các bất đẳng thức Weyl $\lambda_n(E) \le \lambda_i(A + E) - \lambda_i(A) \le \lambda_1(E)$ và vết. Với $n \ge 4$, nó cho nhiều hơn. Cho $\lambda(E) = (1, 0, 0, -1)$. Các bất đẳng thức Weyl và vết cho phép các thay đổi $(1, 1, -1, -1)$, vì mỗi phần tử nằm trong $[-1, 1]$ và tổng là $0$. Định lý Lidskii loại trừ chúng, vì $1 + 1 > \lambda_1(E) + \lambda_2(E) = 1$.

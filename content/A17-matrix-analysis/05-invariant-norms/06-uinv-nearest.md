@@ -22,7 +22,7 @@ If $A$ is invertible, then $U = AP^{-1}$ is unique. If $A$ is singular, there ar
 Let $A = \begin{pmatrix} 2 & 0 \\ 0 & 0 \end{pmatrix}$. Then $P = A$, and $A = U_\theta P$ for each $U_\theta = \operatorname{diag}(1, e^{i\theta})$ with $\theta$ real. The difference $A - U_\theta = \operatorname{diag}(1, -e^{i\theta})$ has the singular values $1, 1$. So all the matrices $U_\theta$ are at the same distance from $A$, and by the theorem they are all nearest unitary matrices in every unitarily invariant norm. The farthest ones are the matrices $-U_\theta$, with $\sigma(A + U_\theta) = (3, 1)$.
 :::
 
-For a real $2 \times 2$ matrix $A$ with $\det A > 0$ the polar factor $U$ is a rotation. Indeed $U = AP^{-1}$ is real orthogonal, and $\det U = \det A/\det P > 0$. @fig:uinv-nearest shows the distance from such a matrix to all rotations.
+For a real $2 \times 2$ matrix $A$ with $\det A > 0$ the polar factor $U$ is a rotation. Indeed $P$ is real, since it is the positive square root of the real matrix $A^TA$. So $U = AP^{-1}$ is real orthogonal, and $\det U = \det A/\det P > 0$. @fig:uinv-nearest shows the distance from such a matrix to all rotations.
 
 ::: figure fig:uinv-nearest {fig=a17-uinv-nearest width=0.95}
 The distance from $A = \begin{pmatrix} 2 & 1 \\ 0 & 1 \end{pmatrix}$ to the rotation $R(\theta)$ by the angle $\theta$, in the operator norm (blue) and the Frobenius norm (orange). The vertical line marks the angle of the polar factor $U$, where both curves have their smallest value. The dashed lines are at the heights $\lVert A - U \rVert = \sigma_1(A) - 1$ and $\lVert A + U \rVert = \sigma_1(A) + 1$. See that the largest value is at $-U$, half a turn away, as @thm:uinv-nearest-unitary says.

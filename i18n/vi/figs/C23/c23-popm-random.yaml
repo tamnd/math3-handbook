@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-popm-random.py in Vietnamese.
+alt:
+  c23-popm-random: "Thời gian t từ 0 đến 100 theo chiều ngang, ln N theo chiều dọc từ -25 đến 20. Hai mươi đường zíc zắc mảnh màu xám bắt đầu tại 0 và tỏa ra; hầu hết trôi xuống. Một đường thẳng đi lên từ 0 tới 20.3 tại t = 100: lôgarit của trung bình. Một đường thẳng thứ hai đi xuống từ 0 tới -5.3: đường đi điển hình. Các đường zíc zắc ở quanh đường thẳng dưới và nằm xa bên dưới đường thẳng trên."

@@ -37,10 +37,10 @@ In particular $\lVert A \rVert \le \lVert A \rVert_\Phi$ when $\Phi(e_1) = 1$, a
 :::
 
 ::: proof
-Apply @eq:uinv-gauge-bounds to $x = \sigma(A)$. Then $\max_i |x_i| = \sigma_1(A) = \lVert A \rVert$ and $\sum_i |x_i| = \lVert A \rVert_1$. For the continuity, $|\lVert A \rVert_\Phi - \lVert B \rVert_\Phi| \le \lVert A - B \rVert_\Phi \le \Phi(e_1)\lVert A - B \rVert_1$, and $\lVert A - B \rVert_1 \le n \lVert A - B \rVert$, which is small when all entries of $A - B$ are small.
+Apply @eq:uinv-gauge-bounds to $x = \sigma(A)$. Then $\max_i |x_i| = \sigma_1(A) = \lVert A \rVert$ and $\sum_i |x_i| = \lVert A \rVert_1$. For the continuity, $|\lVert A \rVert_\Phi - \lVert B \rVert_\Phi| \le \lVert A - B \rVert_\Phi \le \Phi(e_1)\lVert A - B \rVert_1$, and $\lVert A - B \rVert_1 \le n \lVert A - B \rVert \le n \lVert A - B \rVert_F$, which is small when all entries of $A - B$ are small.
 :::
 
-All the norms $\Phi_p$ and $\Phi_{(k)}$ have $\Phi(e_1) = 1$. For them the operator norm is the smallest unitarily invariant norm, and the trace norm is the largest.
+All the norms $\Phi_p$ and $\Phi_{(k)}$ have $\Phi(e_1) = 1$. Among all the unitarily invariant norms with $\Phi(e_1) = 1$, the operator norm is the smallest and the trace norm is the largest.
 
 ::: check chk:uinv-dominance
 1. Is $\operatorname{diag}(2, 2)$ at most $\operatorname{diag}(3, 1/2)$ in every unitarily invariant norm?

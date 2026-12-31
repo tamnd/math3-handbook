@@ -8,5 +8,5 @@ number: 1
 year: 1954
 pages: 4-7
 doi: 10.1090/s0002-9939-1954-0061573-6
-open: false
-note: Cited by its title only. The metadata was confirmed with Crossref, but the paper itself was not opened.
+open: true
+note: Proves that the conditions of Weyl on the products are the only ones for the eigenvalues of a matrix with given singular values.

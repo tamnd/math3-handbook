@@ -8,5 +8,5 @@ number: 7
 year: 1950
 pages: 374-375
 doi: 10.1073/pnas.36.7.374
-open: false
-note: Cited by its title only. The metadata was confirmed with Crossref, but the paper itself was not opened.
+open: true
+note: Proves the inequalities between the products of the k largest singular values of a product of two compact operators and those of the factors.

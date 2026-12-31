@@ -33,8 +33,8 @@ END = VALS[-1]
 assert np.allclose(END, [3, np.sqrt(10), 4])
 LABY = [2.75, 3.4, 4.0]
 
-ALT = ("A graph with t from 0 to 6 on the horizontal axis and the distance on the vertical axis. Three V-shaped "
-       "curves have their lowest point 1 at t = 3, marked by a black dot. The trace norm curve is a V with straight "
+ALT = ("A graph with t from 0 to 6 on the horizontal axis and the distance on the vertical axis. Three "
+       "curves have their smallest value 1 at t = 3, marked by a black dot. The trace norm curve is a V with straight "
        "sides from 4 down to 1 and back to 4. The Frobenius curve is a smooth valley from 3.16 to 1 and back. The "
        "operator norm curve is flat at height 1 from t = 2 to t = 4 and rises to 3 at both ends.")
 
