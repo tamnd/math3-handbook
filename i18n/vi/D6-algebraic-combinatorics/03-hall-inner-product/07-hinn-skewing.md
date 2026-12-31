@@ -30,7 +30,7 @@ Cho $f, g \in \Lambda$ và $k \ge 1$.
 1. $(f g)^\perp = f^\perp g^\perp = g^\perp f^\perp$.
 2. Trên $\Lambda_{\mathbb{Q}} = \mathbb{Q}[p_1, p_2, \dots]$, ta có $p_k^\perp = k \, \partial / \partial p_k$.
 3. Cho $y$ là một biến. Khi đó $h_k^\perp g$ là hệ số của $y^k$ trong $g(x, y) = g(x_1, x_2, \dots, y)$.
-4. $h_k^\perp (f g) = \sum_{i=0}^{k} (h_i^\perp f)(h_{k-i}^\perp g)$, và cùng quy tắc đó đúng khi thay $h$ bằng $e$.
+4. $h_k^\perp (f g) = \sum_{i=0}^{k} (h_i^\perp f)(h_{k-i}^\perp g)$, và cùng quy tắc đó vẫn đúng nếu thay $h$ bằng $e$.
 :::
 
 ::: proof
