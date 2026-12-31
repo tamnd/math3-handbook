@@ -136,18 +136,18 @@ ALT = ("A 3 by 3 grid of dots at (a, b) with a, b from 0 to 2, each with a numbe
 @figure("a20-ihwm-local-series", size=(4.2, 2.4), panels=1, aspect="equal", alt=ALT)
 def draw(c):
     c.view(-2.3, 3.2, -0.8, 2.7)
-    c.segment((-0.3, 0), (2.6, 0), color="muted", width=0.5)
+    c.segment((-0.2, 0), (2.6, 0), color="muted", width=0.5)
     c.segment((0, -0.3), (0, 2.5), color="muted", width=0.5)
     c.label((2.6, 0), "a", pos="right", size="footnotesize")
     c.label((0, 2.5), "b", pos="above", size="footnotesize")
     for (a, b) in DEG:
         c.point((a, b), r=1.6)
-        c.label((a, b), str(K[a, b]), pos="above right", size="scriptsize", gap=4.0)
+        c.label((a, b), str(K[a, b]), pos="above right", size="scriptsize", gap=7.0)
     for (t, name) in TOPS:
         d = 0.13
         c.polygon([(t[0] - d, t[1] - d), (t[0] + d, t[1] - d), (t[0] + d, t[1] + d), (t[0] - d, t[1] + d)],
                   color="accent", width=0.8)
         if t[0] == 0:
-            c.label((t[0] - 0.2, t[1]), name, pos="left", size="scriptsize", color="accent")
+            c.label((t[0] - 0.25, t[1]), name, pos="left", size="scriptsize", color="accent")
         else:
             c.label((t[0], t[1] - 0.2), name, pos="below", size="scriptsize", color="accent")
