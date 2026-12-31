@@ -6330,7 +6330,7 @@ symbols:
     volume: A2
     local:
       - scope: C24/04-stabilization
-        meaning: 'the Gramian of the pair (-A, B) on [0, T], used in the gain -B^T V_T^{-1} of Kleinman and Bass'
+        meaning: 'the Gramian of the pair (-A, B) on [0, T], used in the stabilizing gain -B^T V_T^{-1}'
         concept: stabilizability
   - latex: 'Z(.)'
     meaning: the cyclic subspace of a vector v under T
@@ -11393,7 +11393,7 @@ symbols:
       - scope: D15/03-randomized-hashing
         meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
       - scope: C24/04-stabilization
-        meaning: 'the matrix of the closed loop of a plant with an observer, in the coordinates (x, e)'
+        meaning: 'the matrix of the closed loop of a plant with an observer, in the coordinates (x, \hat x)'
         concept: separation-principle
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'

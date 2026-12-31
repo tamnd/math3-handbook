@@ -47,7 +47,7 @@ The set $S = \{ j \in \mathbb{R} : A + jbc \text{ is a Hurwitz matrix} \}$ is th
 ::: proof
 By @cor:fbck-hurwitz-minors with $a_0 = 1$, a number $j$ lies in $S$ if and only if $\Delta_k(p_j) > 0$ for $k = 1, \dots, n$. Each $\Delta_k(p_j)$ is a determinant with the entries $0$, $1$ and $a_i(j)$, so it is a real polynomial $q_k(j)$.
 
-If some $q_k$ is the zero polynomial, then $S$ is empty. Otherwise let $R$ be the set of the real roots of $q_1, \dots, q_n$. It is finite, since a nonzero polynomial of degree $d$ has at most $d$ roots. The points of $R$ cut $\mathbb{R}$ into finitely many open intervals, two of them unbounded. On each interval no $q_k$ has a root, so by the intermediate value theorem each $q_k$ has a constant sign there. Hence each interval lies in $S$ or does not meet $S$. A point $r \in R$ is a root of some $q_k$, so $q_k(r) = 0$ and $r \notin S$. So $S$ is the union of some of these intervals, and they are disjoint.
+If some $q_k$ is the zero polynomial, then $S$ is empty. Otherwise let $R$ be the set of the real roots of $q_1, \dots, q_n$. It is finite, since a nonzero polynomial of degree $d$ has at most $d$ roots. The points of $R$ cut $\mathbb{R}$ into finitely many open intervals. If $R$ is empty, the only interval is $\mathbb{R}$. On each interval no $q_k$ has a root, so by the intermediate value theorem each $q_k$ has a constant sign there. Hence each interval lies in $S$ or does not meet $S$. A point $r \in R$ is a root of some $q_k$, so $q_k(r) = 0$ and $r \notin S$. So $S$ is the union of some of these intervals, and they are disjoint.
 :::
 
 ::: example ex:stbz-intervals

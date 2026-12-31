@@ -24,7 +24,7 @@ title: Solutions
 ::: answer chk:stbz-stabilizable
 1. No. The eigenvalues are $0$ and $1$, and at $\lambda = 1$ the matrix $[\lambda I - A, b]$ has the rows $(1, -1, 1)$ and $(0, 0, 0)$, so its rank is $1 < 2$.
 2. $K = -(6 / T^2, 4 / T) = -(\tfrac32, 2)$, and $\det(sI - A - bK) = s^2 + 2 s + \tfrac32$.
-3. Here $x_1' = x_1 + c e^{-t}$ gives $x_1(t) = (x_1^0 + c/2) e^t - (c/2) e^{-t}$, so $c = -2 x_1^0$. Then $x_1(t) = x_1^0 e^{-t}$ and $u(t) = -2 x_1(t)$, while $x_2 \to 0$ for each control that tends to $0$. So the law $u = Kx$ with $K = (-2, 0)$ gives this control for every start.
+3. Here $x_1' = x_1 + c e^{-t}$ gives $x_1(t) = (x_1^0 + c/2) e^t - (c/2) e^{-t}$, so $c = -2 x_1^0$. Then $x_1(t) = x_1^0 e^{-t}$ and $u(t) = -2 x_1(t)$, while $x_2(t) = x_2^0 e^{-t} \to 0$ for every control. So the law $u = Kx$ with $K = (-2, 0)$ gives this control for every start.
 :::
 
 ::: answer chk:stbz-observer
@@ -124,7 +124,7 @@ For large $a$ it grows like $0.1 \, a^4 / \lambda^2$. The largest distance of th
 ::: solution exr:stbz-cubic-input
 $\partial f / \partial x = 2x$ and $\partial f / \partial u = 3u^2$ vanish at the origin, so $A = 0$ and $B = 0$. The eigenvalue $0$ has real part $0$, and @thm:stbz-linearization says nothing.
 
-Let $k$ be $C^1$ with $k(0) = 0$. Then there is a $c \ge 1$ with $|k(x)| \le c |x|$ for $|x| \le 1$. So $x' = x^2 + k(x)^3 \ge x^2 - c^3 |x|^3 > 0$ for $0 < |x| < \delta$, with $\delta = c^{-3}$. Let a solution start at $x_0 \in (0, \delta/2)$. On $[x_0, \delta/2]$ the function $x^2 - c^3 x^3$ has a minimum $m > 0$, so $x(t) \ge x_0 + m t$ while $x(t) \le \delta/2$. So the solution reaches $\delta/2$ for each $x_0 > 0$, and the origin is unstable.
+Let $k$ be $C^1$ with $k(0) = 0$. Then there are $\rho \in (0, 1]$ and $c \ge 1$ with $|k(x)| \le c |x|$ for $|x| \le \rho$. So $x' = x^2 + k(x)^3 \ge x^2 - c^3 |x|^3 > 0$ for $0 < |x| < \delta$, with $\delta = \min(\rho, c^{-3})$. Let a solution start at $x_0 \in (0, \delta/2)$. On $[x_0, \delta/2]$ the function $x^2 - c^3 x^3$ has a minimum $m > 0$, so $x(t) \ge x_0 + m t$ while $x(t) \le \delta/2$. So the solution reaches $\delta/2$ for each $x_0 > 0$, and the origin is unstable.
 
 The law $u = -(x^2 + x^3)^{1/3}$ is continuous, and it gives $x' = -x^3$. With $V = x^2$, $\dot V = -2 x^4 < 0$ for $x \ne 0$, so the origin is asymptotically stable by @thm:lyap-asymptotic. The law is not $C^1$ at $0$, since $k(x) / x$ is unbounded there.
 :::
@@ -144,7 +144,7 @@ For one input and $n = 2$ the set of stabilizing gains is convex. For a controll
 ::: solution exr:stbz-varying-gain
 The matrix $A + B G(t)$ is measurable and bounded on bounded intervals, so each start has exactly one solution on $[0, \infty)$ by @prop:fbck-linear. Since $B = \begin{bmatrix} B_1 \\ 0 \end{bmatrix}$, the lower block of the closed loop is $x_2' = A_{22} x_2$, whatever $G$ is.
 
-Let $\lambda = a + ib$ with $a \ge 0$ and $A_{22} v = \lambda v$, $v = v_r + i v_i \ne 0$, with $v$ real if $b = 0$. Start at $x(0) = (0, v_r)$ if $v_r \ne 0$. Then $x_2(t) = \operatorname{Re}(e^{\lambda t} v) = e^{at} (\cos(bt) \, v_r - \sin(bt) \, v_i)$. If $b = 0$, $|x_2(t)| = e^{at} |v| \ge |v|$. If $b \ne 0$, then $v_r$ and $v_i$ are linearly independent, since a non-real $\lambda$ has no real eigenvector. The continuous function $\theta \mapsto |\cos \theta \, v_r - \sin \theta \, v_i|$ is then positive on $[0, 2\pi]$, so it has a minimum $m > 0$, and $|x_2(t)| \ge m$. So $x(t) \not\to 0$.
+Let $\lambda = \sigma + i \omega$ with $\sigma \ge 0$ and $A_{22} v = \lambda v$, $v = v_r + i v_i \ne 0$, with $v$ real if $\omega = 0$. Start at $x(0) = (0, v_r)$ if $v_r \ne 0$. Then $x_2(t) = \operatorname{Re}(e^{\lambda t} v) = e^{\sigma t} (\cos(\omega t) \, v_r - \sin(\omega t) \, v_i)$. If $\omega = 0$, $|x_2(t)| = e^{\sigma t} |v| \ge |v|$. If $\omega \ne 0$, then $v_r$ and $v_i$ are linearly independent, since a non-real $\lambda$ has no real eigenvector. The continuous function $\theta \mapsto |\cos \theta \, v_r - \sin \theta \, v_i|$ is then positive on $[0, 2\pi]$, so it has a minimum $m > 0$, and $|x_2(t)| \ge m$. So $x(t) \not\to 0$.
 :::
 
 ::: solution exr:stbz-reduced-observer
