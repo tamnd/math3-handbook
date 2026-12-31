@@ -2,7 +2,7 @@
 title: Pieri's rules
 ---
 
-Pieri's rules multiply a Schur function by $h_k$ or by $e_k$. We first see the answer in one example. Take $\mu = (2, 1)$ and $k = 2$. The partitions $\lambda$ for which $\lambda/(2, 1)$ is a horizontal strip of two cells are $(4, 1)$, $(3, 2)$, $(3, 1, 1)$ and $(2, 2, 1)$. These are the four $\lambda$ of the worked example in @sec:schf-alternants. @fig:schf-strips shows the four strips.
+**Pieri's rules** multiply a Schur function by $h_k$ or by $e_k$. We first see the answer in one example. Take $\mu = (2, 1)$ and $k = 2$. The partitions $\lambda$ for which $\lambda/(2, 1)$ is a horizontal strip of two cells are $(4, 1)$, $(3, 2)$, $(3, 1, 1)$ and $(2, 2, 1)$. These are the four $\lambda$ of the worked example in @sec:schf-alternants. @fig:schf-strips shows the four strips.
 
 ::: figure fig:schf-strips {fig=d6-schf-strips width=0.9}
 The four horizontal strips of two cells on the shape $(2, 1)$. White cells form $(2, 1)$, and the two shaded cells form the strip. The labels give the shapes $(4, 1)$, $(3, 2)$, $(3, 1, 1)$ and $(2, 2, 1)$. No two shaded cells lie in one column.
@@ -28,6 +28,8 @@ The rules contain the formulas of @cor:schf-orthonormal again. Start from $s_\va
 
 $$ e_\mu = \sum_{\lambda \vdash \lvert \mu \rvert} K_{\lambda\mu} \, s_{\lambda'} . $$ {#eq:schf-e-in-s}
 
+The next theorem also gives the **dual Cauchy identity**.
+
 ::: theorem thm:schf-omega (Omega and the dual Cauchy identity) {lean="none: Mathlib has no ring of symmetric functions in infinitely many variables"}
 For every partition $\lambda$, $\omega(s_\lambda) = s_{\lambda'}$. In $\mathbb{Z}[\![x, y]\!]$,
 
@@ -47,8 +49,6 @@ $$ \prod_{i, j \ge 1} (1 + x_i y_j) = \sum_\mu e_\mu(x) \, m_\mu(y) = \sum_\lamb
 
 with @eq:schf-kostka in the last step. As $\lambda$ runs over all partitions, so does $\lambda'$. Put $\lambda'$ for $\lambda$, and @eq:schf-dual-cauchy follows. Each coefficient is a finite sum, as in @thm:schf-cauchy.
 :::
-
-For $\lambda = (n)$ the theorem says $\omega(h_n) = e_n$, since $s_{(n)} = h_n$ and $s_{(1^n)} = e_n$.
 
 ## The skew functions as adjoints
 

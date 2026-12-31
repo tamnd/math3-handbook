@@ -2,7 +2,7 @@
 title: Hooks and contents
 ---
 
-Now we put $x_i = q^{i-1}$ for $i = 1, \dots, n$. The polynomial $s_\lambda(1, q, \dots, q^{n-1})$ counts the tableaux of shape $\lambda$ with entries at most $n$ by the sum of their entries. A tableau $T$ gives $q^{\sum (T(c) - 1)}$, where $T(c)$ is the entry in the cell $c$. We write the $q$-integers of D2 (@def:qan-q-integer) as $[m] = [m]_q$. The content of the cell $c = (i, j)$ is $\operatorname{ct}(c) = j - i$.
+Now we put $x_i = q^{i-1}$ for $i = 1, \dots, n$. The polynomial $s_\lambda(1, q, \dots, q^{n-1})$ counts the tableaux of shape $\lambda$ with entries at most $n$ by the sum of their entries. A tableau $T$ gives $q^{\sum (T(c) - 1)}$, where $T(c)$ is the entry in the cell $c$. We write the $q$-integers of D2 (@def:qan-q-integer) as $[m] = [m]_q$. The content of the cell $c = (i, j)$ is $\operatorname{ct}(c) = j - i$. Its hook length $h(c)$ is given by @eq:ptab-hook, and we put $n(\lambda) = \sum_i (i - 1) \lambda_i$.
 
 Take $\lambda = (2, 1)$ and $n = 3$. The eight tableaux of @sec:schf-opening have the entry sums $4, 5, 5, 6, 6, 7, 7, 8$. With the shift by $\lvert \lambda \rvert = 3$ this gives
 
@@ -12,7 +12,7 @@ The cells $(1, 1)$, $(1, 2)$ and $(2, 1)$ have the hook lengths $3, 1, 1$ and th
 
 $$ q^{n(\lambda)} \prod_{c \in \lambda} \frac{[n + \operatorname{ct}(c)]}{[h(c)]} = q \, \frac{[3] \, [4] \, [2]}{[3] \, [1] \, [1]} = q \, [4] \, [2] . $$
 
-The theorem of this section says that this happens for every $\lambda$ and $n$. Its heart is a lemma on one row of hooks.
+The theorem of this section, the **hook-content formula**, says that this happens for every $\lambda$ and $n$. Its heart is a lemma on one row of hooks.
 
 ::: lemma lem:schf-row-hooks (The hooks of one row) {lean="none: a statement on hook lengths of Young diagrams, not in Mathlib"}
 Let $\ell(\lambda) \le n$, and put $l_k = \lambda_k + n - k$ for $k = 1, \dots, n$. Fix $i \le n$. Then the $\lambda_i$ hook lengths $h(i, j)$ with $1 \le j \le \lambda_i$, together with the $n - i$ numbers $l_i - l_k$ with $i < k \le n$, are the numbers $1, 2, \dots, l_i$, each once.
@@ -95,7 +95,7 @@ $$ s_\lambda(1, q, \dots, q^{n-1}) \prod_{c \in \lambda} (1 - q^{h(c)}) = q^{n(\
 Let $n \ge \ell(\lambda)$, and put $M = n + 1 - \ell(\lambda)$. Every content is at least $1 - \ell(\lambda)$, so every $n + \operatorname{ct}(c) \ge M$, and the right side is $q^{n(\lambda)}$ modulo $q^M$. On the left, a monomial of $s_\lambda$ that contains some $x_i$ with $i > n$ becomes a power $q^e$ with $e \ge n \ge M$ in $s_\lambda(1, q, q^2, \dots)$ (@def:symf-principal). So the left side agrees modulo $q^M$ with $s_\lambda(1, q, q^2, \dots) \prod_c (1 - q^{h(c)})$. Hence this series and $q^{n(\lambda)}$ have the same coefficients of $q^e$ for $e < M$. As $n$ grows, $M$ grows without bound, so they are equal. The product $\prod_c (1 - q^{h(c)})$ is a unit in $\mathbb{Z}[\![q]\!]$, and @eq:schf-stable-hook follows.
 :::
 
-For $\lambda = (k)$ part 2 gives $h_k(1, q, q^2, \dots) = 1/((1 - q) \cdots (1 - q^k))$, as in @prop:symf-specializations. For $\lambda = (1^k)$ it gives $e_k(1, q, q^2, \dots) = q^{\binom{k}{2}}/((1 - q) \cdots (1 - q^k))$. For the staircase $\delta$, part 1 gives the count $2^{n(n-1)/2}$ of @sec:schf-bialternant in a second way, and @exr:schf-staircase asks for the details.
+For the staircase $\delta$, part 1 gives the count $2^{n(n-1)/2}$ of @sec:schf-bialternant in a second way, and @exr:schf-staircase asks for the details.
 
 Part 1 gives the count of D2 (@thm:lgv-tableau-count) in the form of a product. The hook length formula of A8 is its exponential shadow. Indeed, let $d = \lvert \lambda \rvert$. By @eq:schf-kostka, $s_\lambda(1^n) = \sum_\mu K_{\lambda\mu} m_\mu(1^n)$. Here $m_\mu(1^n)$ counts the rearrangements of $\mu$ with $n$ entries, a polynomial in $n$ of degree $\ell(\mu)$. Only $\mu = (1^d)$ has the degree $d$, with $m_{(1^d)}(1^n) = \binom{n}{d}$ and $K_{\lambda, (1^d)} = f^\lambda$. So the leading coefficient of $s_\lambda(1^n)$ is $f^\lambda/d!$. In @eq:schf-hook-content-one the leading coefficient is $1/\prod_c h(c)$, and so $f^\lambda = d!/\prod_c h(c)$.
 

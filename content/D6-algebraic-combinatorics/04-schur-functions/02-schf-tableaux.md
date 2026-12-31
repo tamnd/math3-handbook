@@ -80,11 +80,9 @@ Let $T$ be a tableau of shape $\lambda/\mu$ with entries at most $2N$. By @lem:p
 Conversely, take $\nu$, $T_1$ and $T_2$, and add $N$ to the entries of $T_2$. In each row and each column the cells of $\nu/\mu$ come before the cells of $\lambda/\nu$, and their entries are smaller. So the union is a tableau of shape $\lambda/\mu$. The two maps are inverse to each other. Summing over $T$ gives $\pi_N$ of both sides of @eq:schf-two-sets.
 :::
 
-For $\mu = \varnothing$ and one variable $y$, the shape $\lambda/\nu$ must be a horizontal strip, since a column of two cells needs two different entries (@lem:schf-first-column). Then $s_{\lambda/\nu}(y) = y^{\lvert \lambda/\nu \rvert}$. So $s_\lambda(x, y)$ is the sum of $s_\nu(x) \, y^{\lvert \lambda/\nu \rvert}$ over the $\nu$ for which $\lambda/\nu$ is a horizontal strip.
-
 ## Turning a shape around
 
-Turn the diagram of $(3, 2, 1)/(1)$ by $180$ degrees inside the square with $3$ rows of length $3$. The cell $(i, j)$ goes to $(4 - i, 4 - j)$. The result is the shape $(3, 3, 2)/(2, 1)$. Its rows have the lengths $1, 2, 2$ from the top, and the rows of $(3, 2, 1)/(1)$ have the lengths $2, 2, 1$. The two Schur functions are equal. In general we use a box with $r$ rows of length $N$ that holds $\lambda$.
+Turn the diagram of $(3, 2, 1)/(1)$ by $180$ degrees inside the square with $3$ rows of length $3$. The cell $(i, j)$ goes to $(4 - i, 4 - j)$, and the result is the shape $(3, 3, 2)/(2, 1)$. The two Schur functions are equal. In general we use a box with $r$ rows of length $N$ that holds $\lambda$.
 
 ::: proposition prop:schf-rotation (A shape turned by 180 degrees) {lean="none: rests on the definition by tableaux and on the symmetry"}
 Let $\mu \subseteq \lambda$, let $r \ge \ell(\lambda)$ and let $N \ge \lambda_1$. Put

@@ -2,7 +2,7 @@
 title: The quotient of two determinants
 ---
 
-In this section $n \ge 1$ is fixed, and $R_n$ is the ring of formal power series in $x_1, \dots, x_n, y_1, \dots, y_n$ with integer coefficients. It is the image of $\pi_n$ on $\mathbb{Z}[\![x, y]\!]$ (@sec:hinn-kernel), with the same product. In $R_n$ each $1 - x_i y_j$ has the inverse $\sum_{k \ge 0} x_i^k y_j^k$. The rules for determinants hold over every commutative ring, because they follow from the formula of @thm:det-formula by identities of polynomials in the entries.
+In this section $n \ge 1$ is fixed, and $R_n$ is the ring of formal power series in $x_1, \dots, x_n, y_1, \dots, y_n$ with integer coefficients. It is the image of $\pi_n$ on $\mathbb{Z}[\![x, y]\!]$ (@sec:hinn-kernel), with the same product. In $R_n$ each $1 - x_i y_j$ has the inverse $\sum_{k \ge 0} x_i^k y_j^k$. The rules for determinants hold over every commutative ring, because they follow from the formula of @thm:det-formula by identities of polynomials in the entries. The next lemma evaluates the **Cauchy determinant** $\det \bigl( 1/(1 - x_i y_j) \bigr)$.
 
 ::: lemma lem:schf-cauchy-determinant (Cauchy's determinant) {lean="none: needs matrices over a ring of power series and induction with row operations, long"}
 In $R_n$,
@@ -36,7 +36,7 @@ Each coefficient of a monomial is a finite sum, so the order of the sums does no
 
 $$ \det \Bigl( \frac{1}{1 - x_i y_j} \Bigr)_{i, j = 1}^{n} = \sum_{\ell(\lambda) \le n} a_{\lambda + \delta}(x) \, a_{\lambda + \delta}(y) . $$ {#eq:schf-cauchy-expansion}
 
-For a partition $\lambda$ with $\ell(\lambda) \le n$ write $\tilde{s}_\lambda = a_{\lambda + \delta}/a_\delta$. By @prop:schf-alternants it lies in $\Lambda_n$, and the $\tilde{s}_\lambda$ form a $\mathbb{Z}$-basis of $\Lambda_n$.
+For a partition $\lambda$ with $\ell(\lambda) \le n$ write $\tilde{s}_\lambda = a_{\lambda + \delta}/a_\delta$. By @prop:schf-alternants it lies in $\Lambda_n$, and the $\tilde{s}_\lambda$ form a $\mathbb{Z}$-basis of $\Lambda_n$. The **bialternant formula** says that $\tilde{s}_\lambda$ is the Schur polynomial.
 
 ::: theorem thm:schf-bialternant (The bialternant formula) {lean="none: Mathlib has SemistandardYoungTableau and Matrix.det_vandermonde, but no Schur polynomials"}
 Let $n \ge 1$ and let $\lambda$ be a partition. If $\ell(\lambda) \le n$, then
@@ -76,12 +76,6 @@ We may cancel $a_\delta(x) a_\delta(y)$, because a nonzero polynomial is not a z
 
 Step 4. Steps 2 and 3 give $\sum_\lambda \tilde{s}_\lambda(x) \bigl( s_\lambda(y) - \tilde{s}_\lambda(y) \bigr) = 0$. Fix $\beta \in \mathbb{N}^n$, and let $c_\lambda$ be the coefficient of $y^\beta$ in $s_\lambda(y) - \tilde{s}_\lambda(y)$. It is $0$ unless $\lvert \lambda \rvert = \lvert \beta \rvert$. The coefficient of $y^\beta$ in the whole sum is the finite sum $\sum_\lambda c_\lambda \tilde{s}_\lambda(x)$, and it is $0$. The $\tilde{s}_\lambda$ are independent by @prop:schf-alternants, so each $c_\lambda = 0$. This holds for each $\beta$, so $s_\lambda = \tilde{s}_\lambda$ in $n$ variables.
 :::
-
-For $n = 2$ and $\lambda = (\lambda_1, \lambda_2)$ the theorem gives
-
-$$ \begin{aligned} s_\lambda(x_1, x_2) &= \frac{x_1^{\lambda_1 + 1} x_2^{\lambda_2} - x_2^{\lambda_1 + 1} x_1^{\lambda_2}}{x_1 - x_2} \\ &= (x_1 x_2)^{\lambda_2} \bigl( x_1^{m} + x_1^{m-1} x_2 + \dots + x_2^{m} \bigr) , \end{aligned} $$
-
-with $m = \lambda_1 - \lambda_2$. The tableaux say the same thing. A column of two cells must contain $1$ above $2$, and this gives the factor $(x_1 x_2)^{\lambda_2}$. The other $m$ cells of row $1$ hold $1$s and then $2$s, in $m + 1$ ways.
 
 ## The tournaments again
 

@@ -50,7 +50,7 @@ For the $2 \times 2 \times 2$ box the formula gives
 
 $$ \frac{[3]}{[1]} \cdot \frac{[4]}{[2]} \cdot \frac{[4]}{[2]} \cdot \frac{[5]}{[3]} = (1 + q^2)^2 \, [5] = 1 + q + 3q^2 + 3q^3 + 4q^4 + 3q^5 + 3q^6 + q^7 + q^8 . $$
 
-So the $20$ piles in this box have the volumes $0$ to $8$, with the numbers $1, 1, 3, 3, 4, 3, 3, 1, 1$. The four piles of volume $4$ are the arrays with rows $2, 2$ and $0, 0$, with rows $2, 0$ and $2, 0$, with rows $2, 1$ and $1, 0$, and with rows $1, 1$ and $1, 1$. At $q = 1$ the formula gives the count of @thm:lgv-macmahon-box. Our test program checked @eq:schf-macmahon-box and the bijection for all $a, b, c \le 4$ with $abc \le 32$.
+So the $20$ piles in this box have the volumes $0$ to $8$, with the numbers $1, 1, 3, 3, 4, 3, 3, 1, 1$. At $q = 1$ the formula gives the count of @thm:lgv-macmahon-box. Our test program checked @eq:schf-macmahon-box and the bijection for all $a, b, c \le 4$ with $abc \le 32$.
 
 ## All plane partitions
 
@@ -72,7 +72,7 @@ Fix $d \ge 1$. Let $\pi$ be a plane partition with $\lvert \pi \rvert = d$. If $
 Now take $a = b = c = d$ and work modulo $q^{d+1}$ on the right of @eq:schf-macmahon-box. Write each factor as $(1 - q^{i+j+c-1})/(1 - q^{i+j-1})$. The numerator is $1$ modulo $q^{d+1}$, since $i + j + c - 1 > d$. The factor is $1$ also if $i + j - 1 > d$. For each $m \le d$ there are exactly $m$ pairs $(i, j)$ with $i + j - 1 = m$, and all of them have $i, j \le d$. So the right side is $\prod_{m \le d} (1 - q^m)^{-m}$ modulo $q^{d+1}$. The two sides of @eq:schf-macmahon have the same coefficient of $q^d$ for every $d$, and both have the constant term $1$.
 :::
 
-The first coefficients of @eq:schf-macmahon are $1, 1, 3, 6, 13, 24, 48$. For instance, the three plane partitions of $2$ are a single entry $2$, a row $1, 1$, and a column $1, 1$.
+The first coefficients of @eq:schf-macmahon are $1, 1, 3, 6, 13, 24, 48$.
 
 ::: check chk:schf-plane-partitions
 1. Apply the bijection to the plane partition with rows $1, 1$ and $1, 0$ in the $2 \times 2 \times 2$ box.
