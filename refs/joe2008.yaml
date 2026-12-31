@@ -1,0 +1,13 @@
+key: joe2008
+type: article
+authors: [Stephen Joe, Frances Y. Kuo]
+title: Constructing Sobol sequences with better two-dimensional projections
+journal: SIAM Journal on Scientific Computing
+volume: 30
+number: 5
+year: 2008
+pages: 2635-2654
+doi: 10.1137/070709359
+url: https://web.maths.unsw.edu.au/~fkuo/sobol/
+open: true
+note: Gives the tables of direction numbers for Sobol' sequences that are used in practice, chosen for good two-dimensional projections. The tables are free from the web page of F. Y. Kuo. The data are those of Crossref.

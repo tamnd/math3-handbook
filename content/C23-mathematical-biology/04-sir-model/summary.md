@@ -29,7 +29,7 @@ title: Summary
 | $z$ | the final size, the fraction infected in the end | @sec:sirm-final-size |
 | $i_{\max}$ | the peak of $i$ | @sec:sirm-final-size |
 | $A(\tau)$ | the rate of infection at the age $\tau$ of an infection | @sec:sirm-kermack-mckendrick |
-| $\Lambda$ | the force of infection | @sec:sirm-kermack-mckendrick |
+| $\Lambda$ | the force of infection, and in Section 4.8 this force added up over the time | @sec:sirm-kermack-mckendrick |
 | $\Lambda_0$ | the force of infection from the first infections | @sec:sirm-kermack-mckendrick |
 | $g$ | the density of the generation interval | @sec:sirm-growth-rate |
 | $T_g$ | the mean generation time | @sec:sirm-growth-rate |

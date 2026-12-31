@@ -57,14 +57,12 @@ The last integral is at most $\lVert A \rVert_\infty (\int_0^h s - \int_t^{t + h
 So $s$ is unique among the continuous functions, and it is $C^1$ although $A$ need not be continuous. The final relation @eq:sirm-kermack-final contains $A$ only through $R_0 = \int A$. Miller reaches the same conclusion for a wide class of models: the final size depends on the chance of transmission, not on its timing [@miller2012]. For the SIR model, @eq:sirm-kermack-final with $\int \Lambda_0 = R_0 i_0$ is @eq:sirm-final-relation. For a small first infection, the proof of @prop:sirm-final-equation applies again, and gives @eq:sirm-final-size.
 
 ::: example ex:sirm-three-laws (Three laws, one final size)
-Take $R_0 = 2$ and three kernels with the time unit one day. First, the SIR model with a mean illness of 7 days, $A(\tau) = \frac27 e^{-\tau/7}$. Second, an illness of exactly 7 days, $A = \frac27$ on $[0, 7)$ and $0$ after. Third, $A(\tau) = \frac{8}{49} \tau e^{-2\tau/7}$, which @sec:sirm-growth-rate calls a gamma law of shape 2 for the time between two cases. Let the fraction $i_0 = 10^{-4}$ be infected at time $0$, so $\Lambda_0 = i_0 A$ and $s_0 = 1 - i_0$. A numerical solution of @eq:sirm-kermack-integral gives $s_\infty = 0.20315$ for all three, the value of @sec:sirm-opening. The day when half of the population is infected differs:
+Take $R_0 = 2$ and three kernels with the time unit one day. First, the SIR model with a mean illness of 7 days, $A(\tau) = \frac27 e^{-\tau/7}$. Second, an illness of exactly 7 days, $A = \frac27$ on $[0, 7)$ and $0$ after. Third, $A(\tau) = \frac{8}{49} \tau e^{-2\tau/7}$, which @sec:sirm-growth-rate calls a gamma law of shape 2 for the time between two cases. Let the fraction $i_0 = 10^{-4}$ be infected at time $0$, so $\Lambda_0 = i_0 A$ and $s_0 = 1 - i_0$. By @eq:sirm-kermack-final, $s_\infty = 0.20315$ for all three, the value of @sec:sirm-opening. The day when half of the population is infected differs. It comes from a numerical solution of @eq:sirm-kermack-integral:
 
 | Kernel | exponential | fixed 7 days | gamma |
 | --- | --- | --- | --- |
 | day with $s = 1/2$ | 63.5 | 39.5 | 75.9 |
-| $s_\infty$ | 0.20315 | 0.20315 | 0.20316 |
-
-The last digit of the third value is an error of the numerical method.
+| $s_\infty$ | 0.20315 | 0.20315 | 0.20315 |
 :::
 
 The program solves @eq:sirm-kermack-integral on a grid. The new value $s(t)$ occurs on both sides, with the weight $h A(0)/2$, so each step makes four steps of a fixed-point iteration. The test `TestThreeLaws` compares the last value for three kernels with `FinalSize`.

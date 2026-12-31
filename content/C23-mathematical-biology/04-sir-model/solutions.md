@@ -55,7 +55,7 @@ title: Solutions
 ## Exercises
 
 ::: solution exr:sirm-r0-time
-$\gamma = 1/5 = 0.2$ per day and $R_0 = 0.4/0.2 = 2$. With $3$ days less, $\gamma = 0.4$, and $\beta = 0.8$ per day keeps $R_0 = 2$.
+$\gamma = 1/5 = 0.2$ per day and $R_0 = 0.4/0.2 = 2$. With $2.5$ days, $\gamma = 0.4$, and $\beta = 0.8$ per day keeps $R_0 = 2$.
 :::
 
 ::: solution exr:sirm-iterate
@@ -135,12 +135,12 @@ Let $c = z(r_{\max})$. As $r_{\max} \ge \rho(K) > 1$, $c > 0$, and $G(c \mathbf 
 ::: solution exr:sirm-measles-period
 1. At $(S^*, I^*)$ a susceptible person is infected at the rate $\beta I^* = \mu(R_0 - 1) = 1/L$.
 2. $\mu(\gamma + \mu)(R_0 - 1) = 1/(L D)$, so $T_0 = 2\pi\sqrt{L D}$.
-3. $\mu = 1/75$ per year and $R_0 - 1 = 15$ give $L = 5$ years. With $D = 7/365.25$ years, $T_0 = 2\pi \sqrt{0.0958} = 1.945$ years.
+3. $\mu = 1/75$ per year and $R_0 - 1 = 15$ give $L = 5$ years. With $D = 1/(\gamma + \mu) = 6.998$ days, $L D = 0.09587$ in years squared, and $T_0 = 2\pi \sqrt{0.09587} = 1.945$ years.
 :::
 
 ::: solution exr:sirm-bbt
 1. After the first epidemic, group $i$ has the susceptible fraction $1 - z_i$. So the linear system for a new seed is $i_i' = (1 - z_i) \sum_j \beta_{ij} i_j - \gamma i_i$, with the matrix $\operatorname{diag}(1 - z) K = (\beta/\gamma) ((1 - z) \circ a) \, b^{\mathsf T}$, where $\circ$ multiplies entry by entry. It has rank $1$, and its spectral radius is $(\beta/\gamma) \sum_i \pi_i a_i^2 (1 - z_i)$. By @thm:sirm-next-generation a second epidemic can grow if and only if this is $> 1$.
-2. By @exr:sirm-activity, $z_i = 1 - e^{-a_i \theta}$. For $\alpha' > \alpha$, the map $G$ of $\alpha' K$ sends $z^*(\alpha)$ to a vector $\ge z^*(\alpha)$, and its iterates increase to $z^*(\alpha')$. So $z^*$ grows with $\alpha$, the spectral radius falls, and by continuity the largest $\alpha$ gives the radius $1$. With $\beta/\gamma = R_0/\mathbb{E} X^2 = 2$ this is $\frac14 y + \frac94 y^3 = 1$, that is $y + 9y^3 = 4$, and $h_D = \frac12 (z_1 + z_2) = 1 - \frac12 (y + y^3)$.
+2. By @exr:sirm-activity, $z_i = 1 - e^{-a_i \theta}$. For $\alpha' > \alpha$, the map $G$ of $\alpha' K$ sends $z^*(\alpha)$ to a vector $\ge z^*(\alpha)$, and its iterates increase to $z^*(\alpha')$. So $z^*$ grows with $\alpha$, the spectral radius falls, and by continuity the smallest $\alpha$ without a second epidemic gives the radius $1$. With $\beta/\gamma = R_0/\mathbb{E} X^2 = 2$ this is $\frac14 y + \frac94 y^3 = 1$, that is $y + 9y^3 = 4$, and $h_D = \frac12 (z_1 + z_2) = 1 - \frac12 (y + y^3)$.
 3. $y = 0.71468$, $\theta = 0.6718$, $z = (0.2853, 0.6350)$ and $h_D = 0.460$. Then $\alpha = \theta / (2 \sum_j \pi_j a_j z_j) = 0.613$. So $h_D$ is $46$ percent, against $60$ percent for equal people, and close to the $46.3$ of the three activity levels of Britton, Ball and Trapman.
 :::
 

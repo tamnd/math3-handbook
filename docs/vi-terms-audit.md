@@ -8549,7 +8549,8 @@ Words that need a choice:
 | consumer; resource; break-even level | loài tiêu thụ; tài nguyên; mức hòa vốn. Người tiêu dùng of C21 is not used |
 | age class; stage; survival rate; fertility | lớp tuổi; giai đoạn; tỉ lệ sống sót; độ mắn đẻ |
 | elasticity; sensitivity | độ co giãn; độ nhạy |
-| susceptible; infectious; removed; infected | nhạy cảm; đang lây nhiễm; đã loại khỏi quá trình lây; đã nhiễm. The letters S, I and R stay |
+| susceptible; susceptibility; infectious; removed | dễ nhiễm, as in P4; độ dễ nhiễm; đang lây nhiễm; đã loại khỏi quá trình lây. The letters S, I and R stay. Độ nhạy is the sensitivity of Chapter 3 |
+| infected | đang nhiễm for a person in the class I now, as in P4; đã nhiễm for a person who caught the infection at some time |
 | infection; transmission; contact | sự lây nhiễm; sự truyền bệnh; tiếp xúc |
 | epidemic; endemic; outbreak | dịch bệnh; lưu hành địa phương; đợt bùng phát. Bùng nổ stays for blow-up |
 | herd immunity; vaccination | miễn dịch cộng đồng; tiêm chủng |

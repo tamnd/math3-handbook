@@ -9056,6 +9056,135 @@
   home: C13/01-monte-carlo-integration/07-mcin-sequential
   prerequisites: [stopping-time, confidence-interval]
   mathlib: none
+- id: star-discrepancy
+  term:
+    en: star discrepancy
+    vi: độ lệch sao
+  forms:
+    en: [star discrepancies]
+    vi: [các độ lệch sao]
+  home: C13/05-quasi-monte-carlo/02-qmcd-discrepancy
+  prerequisites: [supremum, uniform-distribution]
+  mathlib: none
+- id: l2-discrepancy
+  term:
+    en: L² discrepancy
+    vi: độ lệch L²
+  forms:
+    en: [L² discrepancies]
+    vi: [các độ lệch L²]
+  home: C13/05-quasi-monte-carlo/02-qmcd-discrepancy
+  prerequisites: [star-discrepancy, lebesgue-measure]
+  mathlib: none
+- id: hardy-krause-variation
+  term:
+    en: Hardy-Krause variation
+    vi: biến phân theo nghĩa Hardy và Krause
+  forms:
+    en: [variation in the sense of Hardy and Krause, Hardy-Krause variations]
+    vi: [biến phân Hardy-Krause]
+  home: C13/05-quasi-monte-carlo/03-qmcd-koksma
+  prerequisites: [bounded-variation, mixed-partial-derivative]
+  mathlib: none
+- id: koksma-hlawka-inequality
+  term:
+    en: Koksma-Hlawka inequality
+    vi: bất đẳng thức Koksma-Hlawka
+  forms:
+    en: [Koksma-Hlawka bound]
+    vi: [cận Koksma-Hlawka]
+  home: C13/05-quasi-monte-carlo/03-qmcd-koksma
+  prerequisites: [star-discrepancy, hardy-krause-variation]
+  mathlib: none
+- id: van-der-corput-sequence
+  term:
+    en: van der Corput sequence
+    vi: dãy van der Corput
+  forms:
+    en: [van der Corput sequences]
+    vi: [các dãy van der Corput]
+  home: C13/05-quasi-monte-carlo/04-qmcd-halton
+  prerequisites: [star-discrepancy]
+  mathlib: none
+- id: halton-sequence
+  term:
+    en: Halton sequence
+    vi: dãy Halton
+  forms:
+    en: [Halton sequences, Halton points]
+    vi: [các dãy Halton, các điểm Halton]
+  home: C13/05-quasi-monte-carlo/04-qmcd-halton
+  prerequisites: [van-der-corput-sequence, chinese-remainder-theorem]
+  mathlib: none
+- id: low-discrepancy-sequence
+  term:
+    en: low-discrepancy sequence
+    vi: dãy có độ lệch thấp
+  forms:
+    en: [low-discrepancy sequences]
+    vi: [các dãy có độ lệch thấp]
+  home: C13/05-quasi-monte-carlo/04-qmcd-halton
+  prerequisites: [star-discrepancy]
+  mathlib: none
+- id: digital-net
+  term:
+    en: digital net
+    vi: lưới chữ số
+  forms:
+    en: [digital nets]
+    vi: [các lưới chữ số]
+  home: C13/05-quasi-monte-carlo/06-qmcd-nets
+  prerequisites: [low-discrepancy-sequence]
+  mathlib: none
+- id: rank-one-lattice-rule
+  term:
+    en: rank-1 lattice rule
+    vi: quy tắc dàn hạng 1
+  forms:
+    en: [rank-1 lattice rules, lattice rule, lattice rules]
+    vi: [các quy tắc dàn hạng 1, quy tắc dàn]
+  home: C13/05-quasi-monte-carlo/07-qmcd-lattice
+  prerequisites: [coset]
+  mathlib: none
+- id: component-by-component-construction
+  term:
+    en: component-by-component construction
+    vi: cách dựng từng thành phần
+  forms:
+    en: [CBC construction]
+    vi: [cách dựng CBC]
+  home: C13/05-quasi-monte-carlo/07-qmcd-lattice
+  prerequisites: [rank-one-lattice-rule, worst-case-quadrature-error]
+  mathlib: none
+- id: randomized-quasi-monte-carlo
+  term:
+    en: randomized quasi-Monte Carlo
+    vi: tựa Monte Carlo ngẫu nhiên hóa
+  forms:
+    en: [RQMC]
+    vi: [RQMC]
+  home: C13/05-quasi-monte-carlo/08-qmcd-randomized
+  prerequisites: [randomized-quadrature-rule, low-discrepancy-sequence]
+  mathlib: none
+- id: random-shift
+  term:
+    en: random shift
+    vi: phép dịch ngẫu nhiên
+  forms:
+    en: [random shifts, randomly shifted]
+    vi: [các phép dịch ngẫu nhiên]
+  home: C13/05-quasi-monte-carlo/08-qmcd-randomized
+  prerequisites: [rank-one-lattice-rule, uniform-distribution]
+  mathlib: none
+- id: scrambled-net
+  term:
+    en: scrambled net
+    vi: lưới xáo trộn
+  forms:
+    en: [scrambled nets, Owen scrambling]
+    vi: [các lưới xáo trộn]
+  home: C13/05-quasi-monte-carlo/08-qmcd-randomized
+  prerequisites: [digital-net, permutation]
 - id: importance-weight
   term:
     en: importance weight

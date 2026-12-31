@@ -57,11 +57,11 @@ and $\lvert e^{tA} x_0 \rvert \le C' \lvert x_0 \rvert$ for a constant $C'$. Thi
 
 Let the whole model be $x' = f(x, y)$ and $y' = g(x, y)$, with an equilibrium $(0, y^*)$. Without infected people there are no new infections, so $f(0, y) = 0$ for all $y$. So the derivative of $f$ in $y$ is $0$ at $(0, y^*)$, and the Jacobian matrix there has the blocks
 $$ J = \begin{pmatrix} F - V & 0 \\ J_3 & J_4 \end{pmatrix} . $$
-So $\det(\mu I - J) = \det(\mu I - F + V) \det(\mu I - J_4)$, and the eigenvalues of $J$ are those of $F - V$ and those of $J_4$. Let all eigenvalues of $J_4$ have negative real part: without infection, the other variables settle. If $R_0 < 1$, all eigenvalues of $J$ have negative real part by part 1, and @thm:lzn-attracting shows that $(0, y^*)$ attracts all solutions near it. If $R_0 > 1$, then $J$ has the eigenvalue $\lambda > 0$, and $(0, y^*)$ is unstable by @exr:lzn-unstable-not-stable. This is Theorem 2 of van den Driessche and Watmough [@vandendriessche2002].
+So $\det(\mu I - J) = \det(\mu I - F + V) \det(\mu I - J_4)$, and the eigenvalues of $J$ are those of $F - V$ and those of $J_4$. Let $F$ and $V$ satisfy the hypotheses of @thm:sirm-next-generation, or those of @exr:sirm-ngm-general. Let all eigenvalues of $J_4$ have negative real part: without infection, the other variables settle. If $R_0 < 1$, all eigenvalues of $J$ have negative real part, and @thm:lzn-attracting shows that $(0, y^*)$ attracts all solutions near it. If $R_0 > 1$, then $J$ has an eigenvalue with positive real part, and $(0, y^*)$ is unstable by @exr:lzn-unstable-not-stable. This is Theorem 2 of van den Driessche and Watmough [@vandendriessche2002].
 
 In the endemic model @eq:sirm-endemic, take $x = I$ and $y = S$, with the equilibrium $(0, 1)$. Then $F = \beta$, $V = \gamma + \mu$ and $J_4 = -\mu < 0$, so $R_0 = \beta/(\gamma + \mu)$ as in Section 4.5. In the SIR model of Section 4.2 every point $(s, 0)$ is an equilibrium, and $J_4 = 0$. There the argument says nothing, and Section 4.2 decides the matter directly.
 
-At $R_0 = 1$ the linearization decides nothing. Van den Driessche and Watmough find models where equilibria with infection exist for $R_0 < 1$ near $1$. Then a small seed of infection near $(0, y^*)$ can still start an epidemic [@vandendriessche2002]. So $R_0 < 1$ is a statement about small numbers of infected people only.
+At $R_0 = 1$ the linearization decides nothing. Van den Driessche and Watmough find models where equilibria with infection exist for $R_0 < 1$ near $1$. Then a seed of infection that is not small enough can still start an epidemic [@vandendriessche2002]. So $R_0 < 1$ is a statement about small numbers of infected people only.
 
 ## A disease with a mosquito
 

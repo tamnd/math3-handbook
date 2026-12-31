@@ -85,7 +85,7 @@ Let a population have $n$ groups with the fractions $\pi_i > 0$ and the activiti
 :::
 
 ::: exercise exr:sirm-two-group-bounds {level=3}
-Let $K \ge 0$ be irreducible, let $r_{\min}$ and $r_{\max}$ be its smallest and largest row sums, and let $z(R)$ be the root of $1 - z = e^{-R z}$ in $[0, 1)$. Use @thm:sirm-final-groups to show that $z(r_{\min}) \le z_i^* \le z(r_{\max})$ for each $i$ if $\rho(K) > 1$. Check this for @ex:sirm-two-groups.
+Let $K \ge 0$ be irreducible, let $r_{\min}$ and $r_{\max}$ be its smallest and largest row sums, and let $z(R)$ be the largest root of $1 - z = e^{-R z}$ in $[0, 1)$. Use @thm:sirm-final-groups to show that $z(r_{\min}) \le z_i^* \le z(r_{\max})$ for each $i$ if $\rho(K) > 1$. Check this for @ex:sirm-two-groups.
 :::
 
 ::: exercise exr:sirm-measles-period {level=3}

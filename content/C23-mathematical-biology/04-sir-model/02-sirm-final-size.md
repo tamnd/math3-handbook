@@ -43,7 +43,7 @@ Then $f''(x) = x^{-2} > 0$, so $f$ is strictly convex, and $f(s_0) = -R_0 i_0 < 
 In the plane of $s$ and $i$, the parts of the theorem can be seen on the orbits of @fig:sirm-plane.
 
 ::: figure fig:sirm-plane {fig=c23-sirm-plane width=0.7}
-Orbits of @eq:sirm-sir with $R_0 = 2.5$ in the triangle $s, i \ge 0$, $s + i \le 1$, from starts on the line $s + i = 1$. Each orbit has its top on the dashed line $s = 1/R_0$ and ends on the axis $i = 0$ to the left of it, as part 4 of @thm:sirm-final-size says.
+Orbits of @eq:sirm-sir with $R_0 = 2.5$ in the triangle $s, i \ge 0$, $s + i \le 1$, from starts on the line $s + i = 1$. An orbit that starts to the right of the dashed line $s = 1/R_0$ has its top on this line, and the orbit that starts to the left of it only falls. All orbits end on the axis $i = 0$ to the left of the line, as part 4 of @thm:sirm-final-size says.
 :::
 
 For the town, $s_0 = 0.9999$, $i_0 = 0.0001$ and $R_0 = 2$. Then @eq:sirm-peak gives $i_{\max} = 1 - (1 + \ln 1.9998)/2 = 0.15348$, the 1 535 people of @sec:sirm-opening. The root of @eq:sirm-final-relation is $s_\infty = 0.20315$.
@@ -108,7 +108,7 @@ So the epidemic avoids the root $x = \sigma$ when $R_0 \sigma > 1$ for a reason 
 | overshoot | 0.1470 | 0.2495 | 0.2968 | 0.2926 | 0.2738 | 0.2302 |
 
 ::: figure fig:sirm-final {fig=c23-sirm-final width=0.7}
-The final size $z$, the root of $1 - z = e^{-R_0 z}$ in $(0, 1)$, against $R_0$. The dashed curve is $1 - 1/R_0$. The gap between the two curves is the overshoot. It is largest near $R_0 = 2$.
+The final size $z$, the root of $1 - z = e^{-R_0 z}$ in $(0, 1)$, against $R_0$. The dashed curve is $1 - 1/R_0$. The gap between the two curves is the overshoot. It is largest near $R_0 = 2.15$.
 :::
 
 The overshoot tells something about interventions. Suppose that a measure lowers $\beta$ for some weeks and then ends while many people are still susceptible. After it ends, the model again runs with the old $R_0$, from a new start. If $R_0 s > 1$ at that time, a second wave follows. An intervention reduces the final size most when it makes $s$ end near $1/R_0$ with few people ill. @exr:sirm-lockdown computes this for the town.

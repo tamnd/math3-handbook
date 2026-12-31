@@ -276,6 +276,9 @@ symbols:
     meaning: the product of the matrices A and B, the matrix of the map "first B, then A"
     concept: matrix-product
     volume: A1
+    local:
+      - scope: G25/03-projective-space-axioms
+        meaning: the line through the points A and B
   - latex: 'I_{.}'
     meaning: the n by n identity matrix
     concept: identity-matrix
@@ -485,6 +488,9 @@ symbols:
         meaning: 'a predictor, the adversary of the next-bit test'
       - scope: C9/09-zero-knowledge
         meaning: the honest prover
+      - scope: G25/03-projective-space-axioms
+        meaning: a synthetic projective space
+        concept: synthetic-projective-space
   - latex: '\mathcal{F}(.)'
     meaning: the vector space of the functions from a set S to the real numbers
     concept: vector-space
@@ -1156,7 +1162,7 @@ symbols:
       - scope: C23/03-structured-populations
         meaning: 'the long-run growth rate E ln(g Y + (1 - g) \sigma) of a seed bank'
       - scope: C23/04-sir-model
-        meaning: 'the force of infection'
+        meaning: 'the force of infection, and in Section 4.8 this force added up over the time'
       - scope: D6
         meaning: 'the ring of symmetric functions over Z in the variables x_1, x_2, ...'
         concept: ring-of-symmetric-functions
@@ -1911,6 +1917,8 @@ symbols:
         meaning: the given function of a renewal equation
       - scope: C13/01-monte-carlo-integration
         meaning: 'the normal quantile $\Phi^{-1}(1 - a/2)$ of an interval with the level $1 - a$'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the generating vector of a rank-1 lattice rule'
       - scope: C23/04-sir-model
         meaning: 'the final size, the fraction infected in the end'
   - latex: 'z_p'
@@ -2074,6 +2082,8 @@ symbols:
         meaning: 'a Markov control, a feedback u_s = \alpha(s, X_s)'
       - scope: D15/03-randomized-hashing
         meaning: 'the load factor \alpha = n/m'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the smoothness $\alpha > 1/2$ of the Korobov space'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'the seat of person 1 in a seating at a round table'
       - scope: C23/01-single-population
@@ -2298,6 +2308,8 @@ symbols:
       - scope: D6
         meaning: 'the involution of the ring of symmetric functions with \omega(e_n) = h_n'
         concept: omega-involution
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the kernel $2\pi^2 (x^2 - x + 1/6)$ of the worst-case error of a lattice rule'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2370,6 +2382,8 @@ symbols:
         meaning: 'the map that removes a cell from a partition in all possible ways'
       - scope: G25/02-desargues-coordinates
         meaning: 'a division ring, often the opposite ring of the kernel K'
+      - scope: G25/03-projective-space-axioms
+        meaning: 'a division ring, often the opposite ring of K'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2925,6 +2939,9 @@ symbols:
         scope: N6/12-riesz-representation
       - scope: T8/04-lindemann-weierstrass
         meaning: 'z has a smaller real part than w, or the same real part and a smaller imaginary part'
+      - scope: A17
+        meaning: 'majorization between two real lists, x \prec y: the sums of the k largest entries of x are at most those of y, and the full sums are equal'
+        concept: majorization
   - latex: '\forall .'
     meaning: for all, the universal quantifier
     concept: universal-quantifier
@@ -3344,6 +3361,8 @@ symbols:
         meaning: 'the surface area nV(K[n-1], B) of a convex body K, as S(K)'
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the sum of (-1)^{|A|} r_N(A) over the subsets A of the ground set of a matroid N, as S(N)'
+      - scope: A17/04-schur-horn
+        meaning: 'the entropy -\operatorname{tr} A \log A of a positive semidefinite matrix A, as S(A)'
       - scope: C23/04-sir-model
         meaning: 'the uninfected fraction after the force $\Lambda$'
   - latex: '\operatorname{mesh}(.)'
@@ -3444,6 +3463,8 @@ symbols:
         concept: graph-of-function
       - scope: G25/02-desargues-coordinates
         meaning: 'the collineations that fix each point of the line l and each line through the point C, as \Gamma(C, l)'
+      - scope: G25/03-projective-space-axioms
+        meaning: 'the collineations that fix each point of the hyperplane H and each line through the point C, as \Gamma(C, H)'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -4329,6 +4350,8 @@ symbols:
       - scope: D13/10-matroid-duality-minors
         meaning: 'the set of the edges at a vertex v of a graph, as \delta(v)'
         concept: graph-bond
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the local discrepancy $A([0, a))/n - \lvert a \rvert_\times$'
   - latex: '\Delta(.)'
     meaning: the largest degree of a vertex of a graph G
     concept: vertex-degree
@@ -4604,6 +4627,9 @@ symbols:
         concept: phi-type
       - scope: N24/12-numerical-methods
         meaning: 'the sum with N equal steps for a Cauchy integral, as S_N(z)'
+      - scope: A17/03-majorization
+        meaning: 'the sum of the k largest entries of a real list x, as S_k(x)'
+        concept: majorization
   # N1 Calculus, Chapter 9
   - latex: 'T_{.}'
     meaning: the Taylor polynomial of degree n of f at a point a, as T_n, T_n f or T_{n,a} f
@@ -4681,6 +4707,8 @@ symbols:
         meaning: 'the rule with N equal steps for a function with the period 2\pi, as T_N f'
       - scope: G25/02-desargues-coordinates
         meaning: 'the group of the translations with the centre C, as T_C'
+      - scope: G25/03-projective-space-axioms
+        meaning: 'the group of the elations with the centre C, as T_C, or with a centre on the line k, as T_k'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -5650,6 +5678,8 @@ symbols:
       - scope: D13/07-order-complexes
         meaning: 'a complex, a family of finite sets closed under subsets'
         concept: reduced-euler-characteristic
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'a random shift, uniform on $[0, 1)^d$'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -6243,6 +6273,9 @@ symbols:
         meaning: 'the sieve generated by an arrow f, as \langle f \rangle'
       - scope: F10/02-topologies-sites
         meaning: 'the sieve generated by a family F of arrows, as \langle F \rangle'
+      - scope: G25/03-projective-space-axioms
+        meaning: the smallest subspace of a synthetic projective space that contains a set of points
+        concept: projective-subspace-lattice
   - latex: 'n\mathbb{Z}'
     meaning: the multiples of n, a subgroup of the integers
     volume: A3
@@ -7237,6 +7270,8 @@ symbols:
         meaning: 'the least value of I(p, W) + s d(p, W) over all test channels W, as A(s)'
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the polynomial \sum_i a_i z^{n-i} of a string a of n bits, as A(z)'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the number of points of $P$ in a box $B$, as in $A([0, a))$'
       - scope: C23/04-sir-model
         meaning: 'the rate of infection at the age $\tau$ of an infection'
   - latex: 'A_{.}(.)'
@@ -8357,6 +8392,8 @@ symbols:
     concept: standard-model-floating-point
     volume: C1
     local:
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the weight $\gamma_j$ of the coordinate $j$ in a weighted function space, and the product weight $\gamma_u = \prod_{j \in u} \gamma_j$ of a set $u$ of coordinates'
       - scope: C3/11-gmres
         meaning: the entry gamma_k of the rotated beta e_1 in GMRES, with ||r_k|| = |gamma_{k+1}|
       - scope: C8/10-liouville-arnold
@@ -8531,6 +8568,8 @@ symbols:
         meaning: 'the area of the triangle inscribed in a segment of a parabola'
       - scope: G25/02-desargues-coordinates
         meaning: the group of the elations with a given axis, with the identity, written additively
+      - scope: G25/03-projective-space-axioms
+        meaning: the group of the elations of a space with a given axis, with the identity
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -8801,6 +8840,8 @@ symbols:
         meaning: 'the rate in the value e^{\lambda (T - t)} \Psi(x) of the Merton problem'
       - scope: D9/08-sharp-thresholds
         meaning: 'the smaller of p and 1 - p, for a biased bit with parameter p'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the exponent in $(1/(2\alpha), 1]$ of the bound of the component-by-component construction'
       - scope: C13/04-importance-sampling
         meaning: 'the Lebesgue measure, as d\lambda, and in Section 4.6 the tilt of an exponential tilting, which P3 writes $\theta$'
       - scope: G27/01-peano-curves
@@ -9247,6 +9288,8 @@ symbols:
     local:
       - scope: N11/10-krylov-safonov
         meaning: the closed cube with center x_0 and side l, as Q_l(x_0)
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the mean $\frac{1}{n} \sum_{i<n} f(x_i)$ over the points of $P$'
   - latex: 'K(.)'
     meaning: the Peano kernel of a quadrature error functional, as K(t)
     concept: peano-kernel
@@ -9647,6 +9690,8 @@ symbols:
         meaning: 'the resolvent kernel of a Wiener-Hopf operator, as r(x, y)'
       - scope: G26/08-isoperimetric
         meaning: 'the inradius of a convex body K, as r(K)'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the weight $\prod_{j : h_j \ne 0} \lvert h_j \rvert^{2\alpha}/\gamma_j$ in the norm of the Korobov space'
       - scope: D15/05-random-walks-electrical
         meaning: 'the resistance of the edge $e$'
       - scope: A18
@@ -9750,6 +9795,8 @@ symbols:
         meaning: 'the Lovász extension of f'
       - scope: N24/09-wiener-hopf
         meaning: 'the transform \int f(x) e^{i\omega x} dx of a function on the line, as \hat f(\omega)'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the Fourier coefficients of a function on $[0, 1)^d$'
   - latex: '\mathbf{P}(.)'
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
@@ -9957,6 +10004,8 @@ symbols:
         meaning: 'the mollifier'
       - scope: C23/03-structured-populations
         meaning: 'the mean age of the mothers at the births in the stable population'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the constant $2 \zeta(2 \alpha \lambda)$ of the bound of the component-by-component construction'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -10361,6 +10410,8 @@ symbols:
       - scope: F11/09-covering-types-hopf-fibration
         meaning: 'the map \Omega(B, b_0) \to \mathrm{fib}_f(b_0), q \mapsto (e_0, f_0 \bullet q), of a pointed map f'
         concept: fibre-sequence
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the local discrepancy $A([0, a))/n - \lvert a \rvert_\times$ of a point set'
       - scope: D15/06-streaming-sketches
         meaning: 'the failure probability'
   - latex: '\tau F'
@@ -11218,6 +11269,9 @@ symbols:
       - scope: C24/02-controllability
         meaning: 'the controllability matrix [B, AB, ..., A^{n-1} B] of a pair (A, B), as \mathcal{C}(A, B)'
         concept: kalman-rank-condition
+      - scope: A17/04-schur-horn
+        meaning: 'the pinching of a matrix A for a fixed partition into blocks, the block diagonal part of A, as \mathcal{C}(A)'
+        concept: pinching
   - latex: '1_{.}'
     meaning: the identity morphism of an object X, as 1_X
     concept: identity-morphism
@@ -12518,6 +12572,8 @@ symbols:
       - scope: G25/02-desargues-coordinates
         meaning: the kernel of the translation group of a plane
         concept: kernel-of-translations
+      - scope: G25/03-projective-space-axioms
+        meaning: the endomorphisms of the group T of elations that keep the elations with each centre
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -13106,6 +13162,8 @@ symbols:
         meaning: 'the quadratic model $m_k(p)$ of $f$ around the point $x_k$'
       - scope: P3/09-conditional-expectations
         meaning: the conditional mean of the state in the Kalman filter
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the integers of the Sobol'' recurrence, with $v_k = m_k/2^k$'
   - latex: 'v_k'
     meaning: the mean with exponential weights of the squares of the gradients in Adam
     concept: adam-method
@@ -14372,6 +14430,8 @@ symbols:
         meaning: 'the probability that a query for a fixed y \notin S gets the answer "yes"'
       - scope: C13/01-monte-carlo-integration
         meaning: 'the third absolute central moment $\mathbb{E} \lvert f(X) - \theta \rvert^3$'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the Zaremba index of a lattice rule in two dimensions'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the exponent \ln(1/p_1)/\ln(1/p_2) of a locality-sensitive family'
   - latex: 'k_i'
@@ -16738,6 +16798,8 @@ symbols:
         meaning: 'the squared distance to $[a, b]$'
       - scope: G24/08-complex-coordinates
         meaning: 'the root of unity e^{i360^\circ/n} in an exercise on a regular polygon'
+      - scope: C13/05-quasi-monte-carlo
+        meaning: 'the Riemann zeta function'
   - latex: '\partial'
     meaning: the point outside S where the minimal chain is after \zeta
     concept: minimal-chain
@@ -24834,6 +24896,44 @@ symbols:
     meaning: 'the sample size $z^2 \sigma^2/\varepsilon^2$ that a known $\sigma$ would give'
     concept: sequential-stopping-rule
     volume: C13
+  # C13 Monte Carlo Methods, Chapter 5
+  - latex: '\lvert a \rvert_\times'
+    meaning: 'the volume $a_1 \cdots a_d$ of the box $[0, a)$'
+    volume: C13
+  - latex: 'D^*_n'
+    meaning: 'the star discrepancy of $n$ points, the supremum of the local discrepancy over boxes $[0, a)$'
+    concept: star-discrepancy
+    volume: C13
+  - latex: 'D_2'
+    meaning: 'the $L^2$ discrepancy, the $L^2$ norm of the local discrepancy'
+    concept: l2-discrepancy
+    volume: C13
+  - latex: 'V_{\mathrm{HK}}(.)'
+    meaning: 'the variation of a function in the sense of Hardy and Krause, anchored at $1$'
+    concept: hardy-krause-variation
+    volume: C13
+  - latex: '\varphi_b(.)'
+    meaning: 'the radical inverse in base $b$, which mirrors the digits of $i$ at the point'
+    concept: van-der-corput-sequence
+    volume: C13
+  - latex: 's_b(.)'
+    meaning: 'the sum of the digits of $n$ in base $b$'
+    volume: C13
+  - latex: 'h_R'
+    meaning: 'the Haar function of a dyadic rectangle $R$, with the values $\pm 1$ on its four quarters'
+    volume: C13
+  - latex: 'L^\perp'
+    meaning: 'the dual lattice $\{ h \in \mathbb{Z}^d : h \cdot z \equiv 0 \pmod n \}$ of a rank-1 lattice rule'
+    concept: rank-one-lattice-rule
+    volume: C13
+  - latex: 'e_n(.)'
+    meaning: 'the worst-case error of the rank-1 lattice rule with $n$ points and the generating vector $z$'
+    concept: component-by-component-construction
+    volume: C13
+  - latex: 'Q_n^\Delta(.)'
+    meaning: 'the randomly shifted rule $\frac{1}{n} \sum_{i<n} f(\{x_i + \Delta\})$'
+    concept: random-shift
+    volume: C13
   # C13 Monte Carlo Methods, Chapter 4
   - latex: 'w_u'
     meaning: 'the importance weight $\pi_u/q$ of a target $\pi_u$ known up to a constant'
@@ -25784,3 +25884,23 @@ symbols:
     meaning: 'the exponential specialization, the ring homomorphism with ex(p_1) = t and ex(p_k) = 0 for k >= 2'
     concept: exponential-specialization
     volume: D6
+  - latex: '. \prec_w .'
+    meaning: 'weak majorization between two real lists, x \prec_w y: the sums of the k largest entries of x are at most those of y'
+    concept: weak-majorization
+    volume: A17
+  - latex: '. \prec_{w \log} .'
+    meaning: 'weak log-majorization between two lists with entries >= 0, x \prec_{w \log} y: the products of the k largest entries of x are at most those of y'
+    concept: log-majorization
+    volume: A17
+  - latex: '. \prec_{\log} .'
+    meaning: 'log-majorization between two lists with entries >= 0, x \prec_{\log} y: weak log-majorization with equal full products'
+    concept: log-majorization
+    volume: A17
+  - latex: '.^\downarrow'
+    meaning: 'the entries of a real list x in decreasing order, as x^\downarrow'
+    concept: majorization
+    volume: A17
+  - latex: '.^\uparrow'
+    meaning: 'the entries of a real list x in increasing order, as x^\uparrow'
+    concept: majorization
+    volume: A17

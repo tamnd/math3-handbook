@@ -2,7 +2,7 @@
 title: The growth rate and $R_0$
 ---
 
-At the start of an epidemic the cases grow like $e^{rt}$, and the rate $r$ can be read from the counts of the first weeks. The number $R_0$ cannot be counted so directly. How does $r$ determine $R_0$, and what else does it need?
+At the start of an epidemic the cases grow like $e^{rt}$, and the rate $r$ can be read from the counts of the first weeks. From here on $r$ is this rate, and not the recovered fraction of the sections before. The number $R_0$ cannot be counted so directly. How does $r$ determine $R_0$, and what else does it need?
 
 ## The linear equation of the start
 
@@ -45,7 +45,7 @@ The upper bound is sharp: for the uniform law on $[T - h, T + h]$, with $0 < h \
 :::
 
 ::: proof
-Let $m = T_g$ and $\phi(\tau) = e^{-r\tau}$. Since $\phi(\tau) < 1$ for $\tau > 0$ and $g$ is a density, $\int \phi g < \int g = 1$, so $R_0 > 1$. The function $\phi$ is strictly convex, so $\phi(\tau) \ge \phi(m) + \phi'(m)(\tau - m)$, with equality only at $\tau = m$. Integrate against $g$. The term with $\phi'(m)$ gives $0$, since $\int \tau g = m$. The difference of the two sides is positive except at one point, and a single point has the measure $0$ under a density. So $\int \phi g > \phi(m) = e^{-rm}$, that is $R_0 < e^{rm}$. For the uniform law, $\int \phi g = (e^{-r(T - h)} - e^{-r(T + h)}) / (2h) = e^{-rT} \sinh(rh) / (rh)$.
+Let $m = T_g$ and $\phi(\tau) = e^{-r\tau}$. Since $\phi(\tau) < 1$ for $\tau > 0$ and $g$ is a density, $\int \phi g < \int g = 1$, so $R_0 > 1$. The function $\phi$ is strictly convex, so $\phi(\tau) \ge \phi(m) + \phi'(m)(\tau - m)$, with equality only at $\tau = m$. Integrate against $g$. The term with $\phi'(m)$ gives $0$, since $\int \tau g = m$. The difference of the two sides is positive except at one point, and a single point has the measure $0$ under a density. So $\int \phi g > \phi(m) = e^{-rm}$, that is $R_0 < e^{rm}$. For the uniform law, $\int \phi g = (e^{-r(T - h)} - e^{-r(T + h)}) / (2rh) = e^{-rT} \sinh(rh) / (rh)$.
 :::
 
 The lower bound is the limit of short generations. The upper bound is the case of a fixed generation time, which no density has. For the usual laws, @eq:sirm-wallinga has a closed form.
