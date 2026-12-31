@@ -24,9 +24,9 @@ Let $J, K \subseteq I$.
 (2), (3) and (4) follow from the definition: $J \cup K \subseteq \lVert a = b \rVert$ holds exactly when $J$ and $K$ both lie in $\lVert a = b \rVert$.
 :::
 
-The proof of (1) chooses an element of $A_i$ for each $i \notin J$, by the axiom of choice. Only the congruence property of $\theta_J$ is used later, and it holds without choice: it is the kernel of the restriction map into $\prod_{i \in J} A_i$, onto or not.
+The proof of (1) chooses an element of $A_i$ for each $i \notin J$, by the axiom of choice. Only the congruence property of $\theta_J$ is used later. It holds without choice, because it is the kernel of the restriction map into $\prod_{i \in J} A_i$, onto or not.
 
-Recall from F3 that a filter on $I$ is a family $\mathcal{F}$ of subsets of $I$ with $I \in \mathcal{F}$ and $\varnothing \notin \mathcal{F}$, closed under supersets and under intersections of two members (@def:club-filter). It is an ultrafilter when it contains $J$ or $I \setminus J$ for each $J \subseteq I$ (@def:club-ultrafilter).
+Recall from F3 that a filter on $I$ is a family $\mathcal{F}$ of subsets of $I$ with $I \in \mathcal{F}$ and $\varnothing \notin \mathcal{F}$ (@def:club-filter). It is closed under supersets and under intersections of two members. It is an ultrafilter when it contains $J$ or $I \setminus J$ for each $J \subseteq I$ (@def:club-ultrafilter).
 
 ::: proposition prop:jns-filter-congruence (The congruence of a filter) {lean="none: Mathlib has Filter.Germ at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Let $\mathcal{F}$ be a filter on $I$. The relation
@@ -45,7 +45,7 @@ and the right side lies in $\mathcal{F}$. For $r = 0$ the left side is $I$. So $
 ::: definition def:jns-reduced-product (Reduced product, ultraproduct) {lean="none: Mathlib has Filter.Product at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Let $\mathcal{F}$ be a filter on $I$. The *reduced product* of the $A_i$ by $\mathcal{F}$ is
 $$ \prod_{i \in I} A_i / \mathcal{F} = P / \theta_{\mathcal{F}} , $$
-and $[a]$ denotes the class of $a \in P$. When $\mathcal{U}$ is an ultrafilter on $I$, the reduced product $\prod_{i \in I} A_i / \mathcal{U}$ is an *ultraproduct*. When all $A_i$ equal one algebra $A$, it is an *ultrapower* $A^I / \mathcal{U}$. For a class $\mathcal{K}$ of algebras, $\mathsf{P}_{\mathrm{u}}(\mathcal{K})$ is the class of the algebras isomorphic to an ultraproduct $\prod_{i \in I} A_i / \mathcal{U}$, where $I$ is a nonempty set and each $A_i \in \mathcal{K}$.
+and $[a]$ denotes the class of $a \in P$. When $\mathcal{U}$ is an ultrafilter on $I$, the reduced product $\prod_{i \in I} A_i / \mathcal{U}$ is an *ultraproduct*. When all $A_i$ equal one algebra $A$, it is an *ultrapower* $A^I / \mathcal{U}$. For a class $\mathcal{K}$ of algebras, $\mathsf{P}_{\mathrm{u}}(\mathcal{K})$ is the class of the algebras isomorphic to an ultraproduct $\prod_{i \in I} A_i / \mathcal{U}$ of members $A_i$ of $\mathcal{K}$. Here $I$ is a nonempty set.
 :::
 
 A filter on the empty set does not exist, since it would contain $\varnothing = I$. This is why $I$ is nonempty. An algebra is a structure whose language has no relation symbols. For such a structure, the relation $\sim_U$ of @def:lsk-ultraproduct is $\theta_{\mathcal{U}}$, and its operations are those of $P / \theta_{\mathcal{U}}$. So the two definitions give the same ultraproduct, and Łoś's theorem (@thm:lsk-los) applies to it.
@@ -55,12 +55,12 @@ As with the other operators, we write $\mathsf{HSP}_{\mathrm{u}}(\mathcal{K})$ f
 ::: example ex:jns-chains (An ultraproduct of finite chains)
 For $n \geq 1$ let $C_n$ be the chain $\{1, \dots, n\}$ as a lattice, and let $\mathcal{U}$ be a nonprincipal ultrafilter on $\mathbb{N}_{\geq 1}$. Such an ultrafilter exists by the ultrafilter lemma applied to the filter of the cofinite sets (@thm:club-ultrafilter-exists), which uses the axiom of choice. By @prop:club-finite-principal it contains each cofinite set. Let $C = \prod_n C_n / \mathcal{U}$.
 
-The sentence $\forall x \forall y\, (x \wedge y \approx x \lor x \wedge y \approx y)$ holds in each $C_n$. By Łoś's theorem it holds in $C$, so $C$ is a chain. For $k \geq 1$, the sentence that says "there are at least $k$ elements" holds in $C_n$ for all $n \geq k$. This is a cofinite set, so the sentence holds in $C$. So $C$ is an infinite chain, and $\mathsf{P}_{\mathrm{u}}$ produces algebras that are not in $\mathsf{I}(\mathcal{K})$.
+The sentence $\forall x \forall y\, (x \wedge y \approx x \;\text{or}\; x \wedge y \approx y)$ holds in each $C_n$. By Łoś's theorem it holds in $C$, so $C$ is a chain. For $k \geq 1$, the sentence that says "there are at least $k$ elements" holds in $C_n$ for all $n \geq k$. This is a cofinite set, so the sentence holds in $C$. So $C$ is an infinite chain, and $\mathsf{P}_{\mathrm{u}}$ produces algebras that are not in $\mathsf{I}(\mathcal{K})$.
 :::
 
 Finite algebras behave differently. The next proposition follows Burris and Sankappanavar [@burrissankappanavar1981, Chapter IV, Lemma 6.5, pp. 146-147], and it needs neither Łoś's theorem nor the axiom of choice.
 
-::: proposition prop:jns-finite-ultraproduct (Ultraproducts of finitely many finite algebras) {lean="none: Mathlib has FirstOrder.Language.Ultraproduct at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
+::: proposition prop:jns-finite-ultraproduct (Ultraproducts of finitely many finite algebras) {lean="none: Mathlib has the instance FirstOrder.Language.Ultraproduct.structure on Filter.Product at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Let $\mathcal{K} = \{B_1, \dots, B_m\}$ be a finite set of finite algebras. Then each member of $\mathsf{P}_{\mathrm{u}}(\mathcal{K})$ is isomorphic to some $B_k$.
 :::
 

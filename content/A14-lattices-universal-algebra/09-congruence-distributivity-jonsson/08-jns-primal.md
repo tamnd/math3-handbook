@@ -23,7 +23,7 @@ This is the definition of Burris and Sankappanavar [@burrissankappanavar1981, Ch
 
 Conversely, let $\Delta_A$ and $A^2$ be the only subalgebras of $A^2$, and let $f \colon A^n \to A$. Then $f$ preserves $A^2$, and it preserves $\Delta_A$, since $f((a_1, a_1), \dots, (a_n, a_n)) = (f(a), f(a))$ with $a = (a_1, \dots, a_n)$. A majority term is a near-unanimity term of arity $3$. So $f$ is a term operation by @thm:jns-baker-pixley with $d = 2$.
 
-(3) Let $A = \mathbb{Z}/p$, and put $q = 1 - (x - y)^{p-1}$ and $m = q x + (1 - q) z$. By Fermat's little theorem, $q^A(a, b) = 1$ if $a = b$ and $q^A(a, b) = 0$ if $a \ne b$. So $m^A(a, b, c) = a$ if $a = b$, and $m^A(a, b, c) = c$ if $a \ne b$. This gives $m(x, x, y) \approx x$ and $m(x, y, x) \approx x$. Also $m(y, x, x) \approx x$: if $y = x$ the value is $y = x$, and otherwise it is $x$. So $m$ is a majority term for $A$.
+(3) Let $A = \mathbb{Z}/p$, and put $\chi = 1 - (x - y)^{p-1}$ and $m = \chi x + (1 - \chi) z$. By Fermat's little theorem, $\chi^A(a, b) = 1$ if $a = b$ and $\chi^A(a, b) = 0$ if $a \ne b$. So $m^A(a, b, c) = a$ if $a = b$, and $m^A(a, b, c) = c$ if $a \ne b$. This gives $m(x, x, y) \approx x$ and $m(x, y, x) \approx x$. Also $m(y, x, x) \approx x$: if $y = x$ the value is $y = x$, and otherwise it is $x$. So $m$ is a majority term for $A$.
 
 Let $R$ be a subalgebra of $A^2$ with $R \ne \Delta_A$. It contains $1 = (1, 1)$, so it contains $\Delta_A$, the set of the sums $1 + \dots + 1$. Take $(a, b) \in R$ with $a \ne b$. Then $(a - b, 0) = (a, b) - (b, b) \in R$, and $(a - b, 0)^{p-1} = (1, 0) \in R$ by Fermat's little theorem. So $(0, 1) = (1, 1) - (1, 0) \in R$. For $(c, d) \in A^2$, we get $(c, d) = (c, c)(1, 0) + (d, d)(0, 1) \in R$. So $R = A^2$, and $A$ is primal by (2).
 :::
@@ -50,7 +50,7 @@ The second paragraph is part (b) of a lemma of Burris and Sankappanavar [@burris
 
 > A finite algebra $A$ is quasiprimal exactly when $\mathsf{V}(A)$ is arithmetical and each subalgebra of $A$ is simple [@burrissankappanavar1981, Chapter IV, Definition 10.5 and Theorem 10.7, p. 173].
 
-@ex:jns-discriminator proves one direction, apart from the one-element subalgebras. Their proof of the other direction uses the majority case of @thm:jns-baker-pixley. Burris and Sankappanavar also derive the theorem of Foster and Pixley: a finite algebra is primal exactly when it is quasiprimal, its only subalgebra is itself, and its only automorphism is the identity [@burrissankappanavar1981, Chapter IV, Corollary 10.8, p. 174]. Pixley introduced the discriminator in 1971 [@pixley1971]; this book did not open that paper.
+@ex:jns-discriminator proves one direction, apart from the one-element subalgebras. Their proof of the other direction uses the majority case of @thm:jns-baker-pixley. Burris and Sankappanavar also derive a criterion for primality [@burrissankappanavar1981, Chapter IV, Corollary 10.8, p. 174]. A finite algebra is primal exactly when it is quasiprimal, its only subalgebra is itself, and its only automorphism is the identity. Burris and Sankappanavar credit the quasiprimal algebras to Pixley [@burrissankappanavar1981, Chapter IV, §10, p. 169]. Their references for that section include his paper of 1971 [@pixley1971]; this book did not open that paper.
 
 ::: check chk:jns-primal
 

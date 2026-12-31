@@ -195,6 +195,8 @@ symbols:
       - scope: F8/03-ultraproducts
         meaning: 'the set of the indices i for which the factor \mathfrak{M}_i satisfies \varphi(a(i)), as \lVert \varphi(a) \rVert'
         concept: ultraproduct
+      - scope: A14/09-congruence-distributivity-jonsson
+        meaning: 'the set of the indices i with a(i) = b(i), for two elements a and b of a product, as \lVert a = b \rVert'
       - scope: G16/10-non-squeezing
         meaning: 'the norm of a loop with |x|^2 = |x_0|^2 + 2\pi times the sum of |k||x_k|^2'
       - scope: G16/11-capacities-hofer
@@ -8250,6 +8252,8 @@ symbols:
     concept: standard-model-floating-point
     volume: C3
     local:
+      - scope: A14/09-congruence-distributivity-jonsson
+        meaning: 'the congruence of a product that relates two elements when they agree on each index in J, as \theta_J'
       - scope: C3/10-arnoldi-lanczos
         meaning: a Ritz value theta_i, an eigenvalue of H_k or T_k
       - meaning: the shift of a path by n steps, as \theta_n
@@ -24269,6 +24273,15 @@ symbols:
   - latex: 's^{*}'
     meaning: 'the term s with each symbol f_j replaced by the term t_j, as s^{*}'
     concept: malcev-condition
+    volume: A14
+  # A14 Lattices and Universal Algebra, Chapter 9
+  - latex: '\mathsf{P}_{\mathrm{u}}(.)'
+    meaning: 'the class of the algebras isomorphic to ultraproducts of members of a class K, as \mathsf{P}_{\mathrm{u}}(\mathcal{K})'
+    concept: jonsson-lemma
+    volume: A14
+  - latex: '\prod_{i \in I} A_i / \mathcal{F}'
+    meaning: 'the reduced product of the algebras A_i by a filter F on I, the quotient of the product by theta_F'
+    concept: ultraproduct
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'

@@ -39,7 +39,8 @@ The congruences $\xi$ and $\zeta$ of $F$ permute, since $F \in \mathcal{V}$. So 
 So $p$ is a Pixley term.
 
 (c) $\Rightarrow$ (b). Let $p$ be a Pixley term. Its first and third identities say that $p$ is a Mal'cev term. Put $m = p(x, p(x, y, z), z)$. Then, by @eq:jns-pixley,
-$$ m(x, x, y) = p(x, p(x, x, y), y) = p(x, y, y) = x , \qquad m(x, y, x) = p(x, p(x, y, x), x) = p(x, x, x) = x , $$
+$$ m(x, x, y) = p(x, p(x, x, y), y) = p(x, y, y) = x , $$
+$$ m(x, y, x) = p(x, p(x, y, x), x) = p(x, x, x) = x , $$
 $$ m(y, x, x) = p(y, p(y, x, x), x) = p(y, y, x) = x . $$
 So $m$ is a majority term.
 
@@ -51,6 +52,12 @@ Pixley proved the theorem in 1963 [@pixley1963]; this book did not open that pap
 The name comes from the integers. For an algebra $A$, the *Chinese remainder condition* asks the following. Let $n \ge 1$, let $\varphi_1, \dots, \varphi_n \in \operatorname{Con} A$, and let $a_1, \dots, a_n \in A$ with
 $$ (a_i, a_j) \in \varphi_i \vee \varphi_j \qquad (1 \le i, j \le n) . $$ {#eq:jns-crt-hyp}
 Then some $a \in A$ has $(a, a_i) \in \varphi_i$ for $i = 1, \dots, n$. The condition @eq:jns-crt-hyp is needed for such an $a$ to exist: $a_i \mathrel{\varphi_i} a \mathrel{\varphi_j} a_j$ gives $(a_i, a_j) \in \varphi_i \vee \varphi_j$.
+
+@fig:jns-crt shows the case $n = 3$.
+
+::: figure fig:jns-crt {fig=a14-jns-crt width=0.6}
+The Chinese remainder condition for $n = 3$. Each two of the points $a_1$, $a_2$, $a_3$ are related by the join $\varphi_i \vee \varphi_j$ on the side between them. A solution $a$ in the centre is related to each $a_i$ by $\varphi_i$.
+:::
 
 ::: proposition prop:jns-crt (The Chinese remainder condition) {lean="none: this book found no form for general algebras at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 An algebra is arithmetical exactly when it satisfies the Chinese remainder condition.
@@ -71,9 +78,9 @@ Next let $(a, c) \in \theta \cap (\varphi \vee \psi)$. Take $n = 3$, with $\varp
 So each member of an arithmetical variety satisfies the Chinese remainder condition. The condition concerns one algebra, not a variety. Baker and Pixley put the Chinese remainder theorem into the title of their paper on interpolation [@bakerpixley1975], the subject of @sec:jns-baker-pixley.
 
 ::: example ex:jns-integers (The integers)
-Let $A = \mathbb{Z}$ as a ring. Rings form a congruence permutable variety, with the Mal'cev term $x - y + z$. By @prop:alc-rings-ideals, $\operatorname{Con} \mathbb{Z}$ is isomorphic to the lattice of the ideals $m\mathbb{Z}$ with $m \ge 0$. Here $m\mathbb{Z} \cap k\mathbb{Z} = \operatorname{lcm}(m, k)\mathbb{Z}$ and $m\mathbb{Z} + k\mathbb{Z} = \gcd(m, k)\mathbb{Z}$. For $m, k \ge 1$ and a prime $q$, the exponent of $q$ in the lcm is the maximum of the two exponents, and in the gcd it is the minimum. The maximum and the minimum on the chain $\mathbb{N}$ satisfy @eq:mdi-d1, and the ideal $0$ is the least element. A lattice stays distributive when a least element is added. So $\operatorname{Con} \mathbb{Z}$ is distributive, and $\mathbb{Z}$ is arithmetical.
+Let $A = \mathbb{Z}$ as a ring. Rings form a congruence permutable variety, with the Mal'cev term $x - y + z$. By @prop:alc-rings-ideals, $\operatorname{Con} \mathbb{Z}$ is isomorphic to the lattice of the ideals $m\mathbb{Z}$ with $m \ge 0$. Here $m\mathbb{Z} \cap k\mathbb{Z} = \operatorname{lcm}(m, k)\mathbb{Z}$ and $m\mathbb{Z} + k\mathbb{Z} = \gcd(m, k)\mathbb{Z}$. For $m, k \ge 1$, the exponent of each prime in the lcm is the maximum of its exponents in $m$ and in $k$. In the gcd it is the minimum. The maximum and the minimum on the chain $\mathbb{N}$ satisfy @eq:mdi-d1, and the ideal $0$ is the least element. A lattice stays distributive when a least element is added. So $\operatorname{Con} \mathbb{Z}$ is distributive, and $\mathbb{Z}$ is arithmetical.
 
-By @prop:jns-crt, a system $x \equiv a_i \pmod{m_i}$ with $m_1, \dots, m_n \ge 1$ has a solution exactly when $a_i \equiv a_j \pmod{\gcd(m_i, m_j)}$ for all $i, j$. For pairwise coprime $m_i$ the condition always holds, and we get back the Chinese remainder theorem for $\mathbb{Z}$ (@thm:rcrt-crt). But the variety of rings is not arithmetical: @exr:jns-rings-not-cd gives a ring whose congruence lattice is $M_3$.
+By @prop:jns-crt, a system $x \equiv a_i \pmod{m_i}$ with $m_1, \dots, m_n \ge 1$ has a solution exactly when $a_i \equiv a_j \pmod{\gcd(m_i, m_j)}$ for all $i, j$. For pairwise coprime $m_i$ the condition always holds, and we get back the Chinese remainder theorem for $\mathbb{Z}$ (@thm:rcrt-crt). But the variety of rings is not arithmetical: @exr:jns-rings-not-cd gives a ring whose congruence lattice has a sublattice isomorphic to $M_3$.
 :::
 
 ::: check chk:jns-arithmetical

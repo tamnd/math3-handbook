@@ -2,7 +2,7 @@
 title: "Congruence distributive varieties and Jónsson's terms"
 ---
 
-As in Chapter 8, $x$, $y$ and $z$ are distinct variables, and we read a term $t \in T(\{x, y, z\})$ as a term in three variables, in this order. For an algebra $A$ and $a, b, c \in A$ we write $t(a, b, c)$ for $t^A(a, b, c)$. Meets in $\operatorname{Con} A$ are intersections, by @thm:alc-con-algebraic (1).
+As in Chapter 8, $x$, $y$ and $z$ are distinct variables. We read a term $t \in T(\{x, y, z\})$ as a term in three variables, in this order. For an algebra $A$ and $a, b, c \in A$ we write $t(a, b, c)$ for $t^A(a, b, c)$. Meets in $\operatorname{Con} A$ are intersections, by @thm:alc-con-algebraic (1).
 
 ::: definition def:jns-cd-variety (Congruence distributive variety) {lean="none: Mathlib has DistribLattice at commit fc4f59e577f, but no congruence lattice of an algebra; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 An algebra $A$ is *congruence distributive* when $\operatorname{Con} A$ is a distributive lattice (@def:mdi-distributive). A variety $\mathcal{V}$ is a **congruence distributive variety** when each member of $\mathcal{V}$ is congruence distributive.
@@ -12,7 +12,7 @@ In every lattice, $x \wedge (y \vee z) \geq (x \wedge y) \vee (x \wedge z)$, sin
 $$ \theta \cap (\varphi \vee \psi) \subseteq (\theta \cap \varphi) \vee (\theta \cap \psi) \qquad\text{for all } \theta, \varphi, \psi \in \operatorname{Con} A . $$ {#eq:jns-cd-inclusion}
 
 ::: example ex:jns-groups (Groups are not congruence distributive)
-Let $V = \{1, u, v, uv\}$ be the Klein four-group. By @exr:alc-group-class, $\operatorname{Con} V$ is isomorphic to the lattice of the normal subgroups of $V$. Since $V$ is abelian, these are all of its subgroups, and they form $M_3$ (@ex:mdi-klein). So $\operatorname{Con} V$ is not distributive, and neither the groups nor the abelian groups form a congruence distributive variety. The same holds for rings: @exr:jns-rings-not-cd gives a ring whose ideals form $M_3$.
+Let $V = \{1, u, v, uv\}$ be the Klein four-group. By @exr:alc-group-class, $\operatorname{Con} V$ is isomorphic to the lattice of the normal subgroups of $V$. Since $V$ is abelian, these are all of its subgroups, and they form $M_3$ (@ex:mdi-klein). So $\operatorname{Con} V$ is not distributive, and neither the groups nor the abelian groups form a congruence distributive variety. The same holds for rings: @exr:jns-rings-not-cd gives a ring whose ideals include a copy of $M_3$.
 :::
 
 ## Majority terms
