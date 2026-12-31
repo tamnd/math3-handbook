@@ -39,7 +39,7 @@ $$ d_{TV}(\mu P^n, \mu' P^n) \le (1 - \varepsilon)^{\lfloor n/m \rfloor} \quad \
 *Bước 4: tính bất biến và tính duy nhất.* Với $B \in \mathcal{E}$, hàm $h = P(\cdot, B)$ lấy giá trị trong $[0, 1]$. Theo @eq:gssc-tv-functions, $|\pi P(B) - \mu P^{n+1}(B)| = |\pi(h) - \mu P^n(h)| \le \delta_n$. Cho $n \to \infty$: $\pi P(B) = \pi(B)$. Nếu $\pi'$ là một xác suất bất biến khác, thì $d_{TV}(\pi', \pi) = d_{TV}(\pi' P^n, \pi P^n) \le \delta_n \to 0$ theo @eq:gssc-two-starts-m. Cuối cùng, với mọi $\mu$, $d_{TV}(\mu P^n, \pi) = d_{TV}(\mu P^n, \pi P^n) \le \delta_n$.
 :::
 
-Hằng số không phụ thuộc vào điểm xuất phát: phép ghép cặp bỏ qua vị trí của hai bản sao, và chờ một đồng xu. Thời điểm gặp nhau $T = \min\{n : D_n = 1\}$ có phân phối hình học, $\mathbb{P}(T > n) = (1 - \varepsilon)^n$. Một $\varepsilon$ nhỏ cho một cận yếu, và trên một không gian lớn, $\varepsilon$ tốt nhất thường rất nhỏ. Chương 8 quay lại các cận như vậy cho các bộ lấy mẫu của Chương 7.
+Hằng số này không phụ thuộc vào điểm xuất phát: phép ghép cặp bỏ qua vị trí của hai bản sao, và chờ một đồng xu. Thời điểm gặp nhau $T = \min\{n : D_n = 1\}$ có phân phối hình học, $\mathbb{P}(T > n) = (1 - \varepsilon)^n$. Một $\varepsilon$ nhỏ cho một cận yếu, và trên một không gian lớn, $\varepsilon$ tốt nhất thường rất nhỏ. Chương 8 quay lại các cận như vậy cho các bộ lấy mẫu của Chương 7.
 
 ## Một xích trên đoạn đơn vị
 

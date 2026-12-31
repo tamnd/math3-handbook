@@ -62,7 +62,7 @@ Cho $\mathcal{E}$ là sinh đếm được, và cho $P$ là φ-tối giản. Khi
 
 Phép tách của mục sau cần một điều kiện một bước. Khi chỉ $P^m$ có một điều kiện chặn dưới, ta áp dụng phép tách cho *khung $m$ bước*, tức là xích $X_0, X_m, X_{2m}, \ldots$ với hạch $P^m$. Một phân phối $\pi$ bất biến đối với $P$ thì bất biến đối với $P^m$. Một giới hạn của các trung bình dọc theo khung cho một giới hạn dọc theo xích khi ta kết hợp $m$ khung xuất phát tại $X_0, \ldots, X_{m-1}$. Trong chương này ta phát biểu các định lý với $m = 1$.
 
-Tập nhỏ có độ đo dương không nhất thiết tồn tại. Phép quay đường tròn một góc vô tỉ là một xích tất định, nên mỗi tập nhỏ khác rỗng của nó có một điểm, và không tập nhỏ nào có độ dài dương (@exr:gssc-rotation).
+Tập nhỏ có độ đo dương không nhất thiết tồn tại. Phép quay đường tròn một góc vô tỉ là một xích tất định, nên mỗi tập nhỏ khác rỗng của nó chỉ có một điểm, và không tập nhỏ nào có độ dài dương (@exr:gssc-rotation).
 
 ::: check chk:gssc-irreducible
 

@@ -128,7 +128,7 @@ Cho $x = 0$, và cho $A$ là phần bù của tập đếm được $\{t^n(0) : 
 ::: solution exr:gssc-uniqueness-direct
 (a) Dưới $\mathbb{P}_{\pi'}$, mỗi $X_k$ có phân phối $\pi'$, vì $\pi'$ là bất biến. Vậy $\mathbb{E}_{\pi'}\bigl[\frac1n \sum_{k<n} \mathbf{1}_A(X_k)\bigr] = \pi'(A)$. Theo @thm:gssc-ergodic-theorem với $\mu = \pi'$, các trung bình này dần tới $\pi(A)$ hầu chắc chắn. Chúng nằm trong $[0, 1]$, nên hội tụ bị chặn cho $\pi'(A) = \pi(A)$.
 
-(b) Các phân phối đều trên $[0, 1]$ và trên $[2, 3]$ đều bất biến: mỗi đoạn là đóng, và trên đó xích rút các điểm đều i.i.d. Với $C = [0, 1]$, (H1) đúng với $\nu$ đều trên $[0, 1]$ và mọi $\varepsilon \in (0, 1)$, và (H3) đúng với $\tau_C^+ = 1$ trên $C$. (H2) không thỏa mãn, vì từ $x \in [2, 3]$ xích không bao giờ thăm $C$. Không có $\varphi \ne 0$ σ-hữu hạn nào dùng được. Nếu $\varphi([0, 1]) > 0$, thì $P^n(x, [0, 1]) = 0$ với $x \in [2, 3]$ và mọi $n$. Nếu $\varphi([2, 3]) > 0$, điều tương tự đúng khi đổi chỗ hai đoạn.
+(b) Các phân phối đều trên $[0, 1]$ và trên $[2, 3]$ đều bất biến: mỗi đoạn là đóng, và trên đó xích rút các điểm đều i.i.d. Với $C = [0, 1]$, (H1) đúng với $\nu$ đều trên $[0, 1]$ và mọi $\varepsilon \in (0, 1)$, và (H3) đúng với $\tau_C^+ = 1$ trên $C$. (H2) không thỏa mãn, vì từ $x \in [2, 3]$ xích không bao giờ thăm $C$. Không có $\varphi \ne 0$ σ-hữu hạn nào dùng được. Nếu $\varphi([0, 1]) > 0$, thì $P^n(x, [0, 1]) = 0$ với $x \in [2, 3]$ và mọi $n$. Nếu $\varphi([2, 3]) > 0$, điều tương tự cũng đúng nếu ta đổi chỗ hai đoạn.
 :::
 
 ::: solution exr:gssc-independence-doeblin
