@@ -9235,6 +9235,66 @@
     vi: [các đa tạp hữu hạn địa phương]
   home: A14/07-free-algebras-hsp/08-hsp-locally-finite
   prerequisites: [variety-of-algebras, relatively-free-algebra]
+- id: congruence-permutable-variety
+  term:
+    en: congruence permutable variety
+    vi: đa tạp hoán vị tương đẳng
+  forms:
+    en: [congruence permutable varieties, congruence permutable]
+    vi: [các đa tạp hoán vị tương đẳng]
+  home: A14/08-malcev-conditions/02-mlc-permuting
+  prerequisites: [variety-of-algebras, congruence-lattice]
+- id: malcev-term
+  term:
+    en: Mal'cev term
+    vi: hạng thức Mal'cev
+  forms:
+    en: [Mal'cev terms]
+    vi: [các hạng thức Mal'cev]
+  home: A14/08-malcev-conditions/03-mlc-malcev
+  prerequisites: [term-operation, identity-of-algebras]
+- id: malcev-theorem
+  term:
+    en: Mal'cev's theorem
+    vi: định lý Mal'cev
+  home: A14/08-malcev-conditions/03-mlc-malcev
+  prerequisites: [congruence-permutable-variety, malcev-term, relatively-free-algebra]
+- id: n-permutable-variety
+  term:
+    en: n-permutable variety
+    vi: đa tạp n-hoán vị
+  forms:
+    en: [n-permutable varieties, n-permutable]
+    vi: [các đa tạp n-hoán vị]
+  home: A14/08-malcev-conditions/04-mlc-n-permutable
+  prerequisites: [congruence-permutable-variety]
+- id: malcev-condition
+  term:
+    en: Mal'cev condition
+    vi: điều kiện Mal'cev
+  forms:
+    en: [Mal'cev conditions]
+    vi: [các điều kiện Mal'cev]
+  home: A14/08-malcev-conditions/05-mlc-conditions
+  prerequisites: [identity-of-algebras, variety-of-algebras]
+- id: congruence-modular-variety
+  term:
+    en: congruence modular variety
+    vi: đa tạp modular tương đẳng
+  forms:
+    en: [congruence modular varieties, congruence modular]
+    vi: [các đa tạp modular tương đẳng]
+  home: A14/08-malcev-conditions/06-mlc-modular
+  prerequisites: [variety-of-algebras, congruence-lattice]
+- id: day-terms
+  term:
+    en: Day terms
+    vi: các hạng thức Day
+  forms:
+    en: [Day term]
+    vi: [hạng thức Day]
+  home: A14/08-malcev-conditions/06-mlc-modular
+  prerequisites: [congruence-modular-variety, malcev-condition]
 - id: semiregular-action
   term:
     en: semiregular action

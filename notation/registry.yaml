@@ -2600,6 +2600,8 @@ symbols:
     local:
       - scope: A14/06-algebras-and-congruences
         meaning: 'the relational product of two relations, first the left one and then the right one'
+      - scope: A14/08-malcev-conditions
+        meaning: 'the relational product of two relations, first the left one and then the right one'
       - meaning: the composite of two morphisms of a category, first the right one and then the left one
         scope: F6
       - scope: F14/08-coends-day-convolution
@@ -2983,6 +2985,8 @@ symbols:
     local:
       - scope: A14/04-priestley-duality
         meaning: 'the largest c with a \wedge c <= b in a Heyting algebra, as a \to b'
+      - scope: A14/08-malcev-conditions
+        meaning: 'the implication of two elements of a Boolean algebra, as a \to b'
       - meaning: the connective of implication inside a formula
         scope: F2
   - latex: '\infty'
@@ -24248,6 +24252,23 @@ symbols:
   - latex: '\theta^{\vdash}_\Sigma(.)'
     meaning: 'the set of the identities over X derivable from a set Sigma of identities, as \theta^{\vdash}_\Sigma(X)'
     concept: fully-invariant-congruence
+    volume: A14
+  # A14 Lattices and Universal Algebra, Chapter 8
+  - latex: '. \circ_{n} .'
+    meaning: 'the n-fold alternating relational product theta o phi o theta o ..., with n factors, as \theta \circ_n \varphi'
+    concept: n-permutable-variety
+    volume: A14
+  - latex: '\mathbf{2}_\to'
+    meaning: 'the implication algebra on the two-element set {0, 1}, with the operation a \to b'
+    concept: n-permutable-variety
+    volume: A14
+  - latex: '. \backslash .'
+    meaning: 'the left division of a quasigroup, the unique z with x z = y, as x \backslash y'
+    concept: malcev-term
+    volume: A14
+  - latex: 's^{*}'
+    meaning: 'the term s with each symbol f_j replaced by the term t_j, as s^{*}'
+    concept: malcev-condition
     volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
