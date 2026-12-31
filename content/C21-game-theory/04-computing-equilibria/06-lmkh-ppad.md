@@ -6,7 +6,7 @@ The proof of @thm:lmkh-lemke-howson and the door walk of @prop:nfix-door-walk ha
 
 ## The model
 
-The input of a search problem in this section is a pair of Boolean circuits $\operatorname{succ}, \operatorname{pred} \colon \{ 0, 1 \}^n \to \{ 0, 1 \}^n$, built from gates AND, OR and NOT. The size of the input is the number of gates plus $n$, and an algorithm is fast if its time is bounded by a polynomial in this size. A circuit with polynomially many gates describes a graph on $2^n$ nodes, so a fast algorithm cannot look at every node. A nondegenerate bimatrix game fits this model: a node of $G_k$ is a pair of sets of labels, a string of $2(m + n)$ bits, and a circuit of size polynomial in the bit length of $A$ and $B$ can do the pivots of @sec:lmkh-algorithm in exact rational arithmetic.
+The input of a search problem in this section is a pair of Boolean circuits $\operatorname{succ}, \operatorname{pred} \colon \{ 0, 1 \}^n \to \{ 0, 1 \}^n$, built from gates AND, OR and NOT. The size of the input is the number of gates plus $n$, and an algorithm is fast if its time is bounded by a polynomial in this size. A circuit with polynomially many gates describes a graph on $2^n$ nodes, so a fast algorithm cannot look at every node. A nondegenerate bimatrix game fits this model. A node of $G_k$ is a pair of sets of labels, a string of $2(m + n)$ bits, and a circuit of size polynomial in the bit length of $A$ and $B$ can do the pivots of @sec:lmkh-algorithm in exact rational arithmetic.
 
 ::: definition def:lmkh-end-of-line (END-OF-LINE) {lean="none: no Lean tie is planned"}
 An instance of **END-OF-LINE** is a pair of circuits $\operatorname{succ}, \operatorname{pred} \colon \{ 0, 1 \}^n \to \{ 0, 1 \}^n$ with $\operatorname{pred}(0^n) = 0^n \ne \operatorname{succ}(0^n)$. A solution is a string $x$ with
@@ -34,7 +34,7 @@ The graph of an instance of END-OF-LINE with $n = 4$. Each node has at most one 
 ## The class PPAD
 
 ::: definition def:lmkh-ppad (PPAD) {lean="none: no Lean tie is planned"}
-A search problem $R$ reduces to a search problem $R'$ if there are two maps $f$ and $g$, computable in polynomial time, such that $f$ maps each instance $I$ of $R$ to an instance $f(I)$ of $R'$, and $g(I, z)$ is a solution of $I$ for each solution $z$ of $f(I)$. The class **PPAD** is the set of the search problems that reduce to END-OF-LINE. A problem is PPAD-complete if it is in PPAD and END-OF-LINE reduces to it.
+A search problem $R$ reduces to a search problem $R'$ if there are two maps $f$ and $g$, computable in polynomial time, with two properties. The map $f$ sends each instance $I$ of $R$ to an instance $f(I)$ of $R'$, and $g(I, z)$ is a solution of $I$ for each solution $z$ of $f(I)$. The class **PPAD** is the set of the search problems that reduce to END-OF-LINE. A problem is PPAD-complete if it is in PPAD and END-OF-LINE reduces to it.
 :::
 
 Papadimitriou defined the class [@papadimitriou1994a], and the name stands for "polynomial parity argument with direction" [@veghvonstengel2015, Section 1]. We write [[ppad]] for it. The word direction matters. In the graph $G_k$ of @thm:lmkh-lemke-howson a node knows its two neighbors but not which one comes next. A walk remembers where it came from, but the circuits $\operatorname{succ}$ and $\operatorname{pred}$ see only one node.

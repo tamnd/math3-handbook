@@ -30,6 +30,7 @@ The pair $(0, 0)$ is completely labeled too, but it is no equilibrium. It is oft
 
 ::: lemma lem:lmkh-simple (The polytopes of a nondegenerate game) {lean="none: no Lean tie is planned"}
 Let $(A, B)$ be a nondegenerate game with $A > 0$ and $B > 0$.
+
 1. Every point of $P$ has at most $m$ labels.
 2. A point of $P$ is a vertex if and only if it has exactly $m$ labels. The normals of its $m$ inequalities are linearly independent, and the vertex is the only point with these labels.
 3. Let $u$ be a vertex of $P$ and $k \in L(u)$. The points of $P$ whose labels include $L(u) \setminus \{ k \}$ form a segment from $u$ to a second vertex $u'$, and $L(u') = (L(u) \setminus \{ k \}) \cup \{ \ell \}$ for one label $\ell \notin L(u)$.

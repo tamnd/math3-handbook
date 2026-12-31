@@ -29,6 +29,29 @@ since $B_{il} \le B_{ij}$ by the choice of $j$, and $B_{kl} \le 1$. Her regret i
 The method reads one row of $B$ and one column of $A$, so it takes $O(m + n)$ steps. Deligkas, Fasoulakis and Markakis credit the bound $\frac12$ to Daskalakis, Mehta and Papadimitriou [@daskalakismehtapapadimitriou2009; @deligkasfasoulakismarkakis2023, Section 1]. Divide the game @eq:lmkh-opening-game by $4$ and start at row $1$. The first row of $B$ is $(3, 4, 1)$, so $j = 2$; the second column of $A$ is $(2, 2, 4)$, so $k = 3$. With $x = (\frac12, 0, \frac12)$ and $y = e_2$ the row player gets $\frac34$ and could get $1$, so his regret is $\frac14$. The column player gets $\frac34$ from each of the columns $1$ and $2$ and $\frac58$ from column $3$, so her regret is $0$. The pair is a $\frac14$-equilibrium, better than the proposition promises. From row $2$ the method finds the pure equilibrium (row $2$, column $3$). @exr:lmkh-half-tight gives a game in which $\frac12$ is the best that the method can do.
 
 ```go file=examples/C21/lemke/lemke.go region=half
+// Half is the 1/2 method: from the row i it takes a best response j of the column player and a best response
+// k of the row player to j, and returns x = (e_i + e_k)/2 and y = e_j. With payoffs in [0, 1] this is a
+// 1/2-equilibrium.
+func Half(A, B [][]float64, i int) ([]float64, []float64) {
+    m, n := len(A), len(A[0])
+    j := 0
+    for c := 1; c < n; c++ {
+        if B[i][c] > B[i][j] {
+            j = c
+        }
+    }
+    k := 0
+    for r := 1; r < m; r++ {
+        if A[r][j] > A[k][j] {
+            k = r
+        }
+    }
+    x, y := make([]float64, m), make([]float64, n)
+    x[i] += 0.5
+    x[k] += 0.5
+    y[j] = 1
+    return x, y
+}
 ```
 
 ## Small supports
@@ -54,6 +77,24 @@ The theorem is Theorem 1 of [@liptonmarkakismehta2003], with the same constant. 
 For small games the bound is useless. For $n = 100$ and $\varepsilon = 0.1$ we get $k = \lceil 12 \ln 100 / 0.01 \rceil = 5527$, and a multiset of $5527$ rows is no simpler than a mixed strategy on $100$ rows. The game has only $10^4$ cells. The constant $12$ is generous, and @exr:lmkh-lmm-constant lowers it, but no constant makes $k$ small for $n = 100$. The theorem is still the right one, for two reasons. First, $k$ grows like $\ln n$ for a fixed $\varepsilon$, so for large $n$ the supports are a vanishing part of the strategies. Second, the next result says that the time $n^{O(\log n)}$ cannot be much improved.
 
 ```go file=examples/C21/lemke/lemke.go region=lmm
+// SampleSize is the k = ⌈12 ln n / ε²⌉ of the theorem of Lipton, Markakis and Mehta.
+func SampleSize(n int, eps float64) int {
+    return int(math.Ceil(12 * math.Log(float64(n)) / (eps * eps)))
+}
+
+// Sample draws k pure strategies from the mixed strategy p and returns the uniform strategy on this multiset.
+func Sample(rng *rand.Rand, p []float64, k int) []float64 {
+    out := make([]float64, len(p))
+    for t := 0; t < k; t++ {
+        u, i := rng.Float64(), 0
+        for i < len(p)-1 && u >= p[i] {
+            u -= p[i]
+            i++
+        }
+        out[i] += 1 / float64(k)
+    }
+    return out
+}
 ```
 
 ::: proposition prop:lmkh-eth-lower (Rubinstein, stated) {lean="none: stated only"}

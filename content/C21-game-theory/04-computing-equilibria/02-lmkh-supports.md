@@ -5,13 +5,14 @@ title: Supports and nondegenerate games
 The count of @sec:lmkh-opening needs two facts: the two supports of an equilibrium have the same size, and a pair of supports carries at most one equilibrium. Both facts fail for some games, and this section names the games for which they hold. For a mixed strategy $x \in \Delta_m$ of the row player, let $\mathrm{BR}_2(x) = \{ j : (B^{\mathsf T} x)_j = \max_l \, (B^{\mathsf T} x)_l \}$ be the set of pure best responses of the column player. For $y \in \Delta_n$, let $\mathrm{BR}_1(y) = \{ i : (A y)_i = \max_l \, (A y)_l \}$. The support of $x$ is $\operatorname{supp} x = \{ i : x_i > 0 \}$.
 
 ::: definition def:lmkh-nondegenerate (Nondegenerate game) {lean="none: no Lean tie is planned"}
-A bimatrix game $(A, B)$ is **nondegenerate** if $|\mathrm{BR}_2(x)| \le |\operatorname{supp} x|$ for every $x \in \Delta_m$ and $|\mathrm{BR}_1(y)| \le |\operatorname{supp} y|$ for every $y \in \Delta_n$. In words: no mixed strategy with a support of size $k$ has more than $k$ pure best responses. A game that is not nondegenerate is degenerate.
+A bimatrix game $(A, B)$ is a **nondegenerate bimatrix game**, or nondegenerate for short, if $|\mathrm{BR}_2(x)| \le |\operatorname{supp} x|$ for every $x \in \Delta_m$ and $|\mathrm{BR}_1(y)| \le |\operatorname{supp} y|$ for every $y \in \Delta_n$. In words: no mixed strategy with a support of size $k$ has more than $k$ pure best responses. A game that is not nondegenerate is degenerate.
 :::
 
-We call such a game a [[nondegenerate-bimatrix-game]]. For a pure strategy the condition says that the best response is unique. So a game is degenerate if some row of $B$ has two equal largest entries, or some column of $A$ has two equal largest entries. In the game @eq:lmkh-opening-game the rows of $B$ have the largest entries $4$, $4$ and $4$, each once, and the columns of $A$ have $3$, $4$ and $4$, each once. The condition for all mixed strategies is harder to test, and @sec:lmkh-polytopes turns it into a finite test on the vertices of two polytopes. @exr:lmkh-degenerate gives a degenerate game with infinitely many equilibria.
+For a pure strategy the condition says that the best response is unique. So a game is degenerate if some row of $B$ has two equal largest entries, or some column of $A$ has two equal largest entries. In the game @eq:lmkh-opening-game the rows of $B$ have the largest entries $4$, $4$ and $4$, each once, and the columns of $A$ have $3$, $4$ and $4$, each once. The condition for all mixed strategies is harder to test, and @sec:lmkh-polytopes turns it into a finite test on the vertices of two polytopes. @exr:lmkh-degenerate gives a degenerate game with infinitely many equilibria.
 
 ::: proposition prop:lmkh-supports (Supports in a nondegenerate game) {lean="none: no Lean tie is planned"}
 Let $(A, B)$ be a nondegenerate $m \times n$ bimatrix game.
+
 1. If $(x, y)$ is an equilibrium, then $|\operatorname{supp} x| = |\operatorname{supp} y|$.
 2. Let $I \subseteq [m]$ and $J \subseteq [n]$ with $|I| = |J|$. There is at most one $x \in \Delta_m$ with $\operatorname{supp} x = I$ and $J \subseteq \mathrm{BR}_2(x)$, and at most one $y \in \Delta_n$ with $\operatorname{supp} y = J$ and $I \subseteq \mathrm{BR}_1(y)$.
 3. So each pair $(I, J)$ carries at most one equilibrium with these supports, and the game has at most $\sum_{k} \binom{m}{k} \binom{n}{k}$ equilibria, a finite number.
@@ -41,9 +42,30 @@ Input: a nondegenerate $m \times n$ bimatrix game $(A, B)$ with rational entries
 4. | | output $(x, y)$
 :::
 
-By @prop:sgam-support each output is an equilibrium, and by @prop:lmkh-supports each equilibrium is output exactly once. So @alg:lmkh-support-enumeration lists all equilibria of a nondegenerate game, and it shows again that their number is finite. We call this method [[support-enumeration]]. The program of this chapter has it in exact rational arithmetic, and the body of its loop is short.
+By @prop:sgam-support each output is an equilibrium, and by @prop:lmkh-supports each equilibrium is output exactly once. So @alg:lmkh-support-enumeration lists all equilibria of a nondegenerate game, and it shows again that their number is finite. We call this method **support enumeration**. The program of this chapter has it in exact rational arithmetic, and the body of its loop is short.
 
 ```go file=examples/C21/lemke/lemke.go region=support
+xI, ok1 := mix(I, J, func(i, j int) *big.Rat { return g.B[i][j] })
+yJ, ok2 := mix(J, I, func(j, i int) *big.Rat { return g.A[i][j] })
+if !ok1 || !ok2 {
+    continue
+}
+e := Equilibrium{make([]*big.Rat, m), make([]*big.Rat, n)}
+for i := range e.X {
+    e.X[i] = new(big.Rat)
+}
+for j := range e.Y {
+    e.Y[j] = new(big.Rat)
+}
+for c, i := range I {
+    e.X[i].Set(xI[c])
+}
+for c, j := range J {
+    e.Y[j].Set(yJ[c])
+}
+if IsEquilibrium(g, e) { // no strategy outside the supports does better
+    out = append(out, e)
+}
 ```
 
 The cost depends on the model. Take an $n \times n$ game with integer entries, and count arithmetic operations on rationals. A pair of size $k$ costs two systems of $k + 1$ equations, which Gaussian elimination solves with $O(k^3)$ operations, and the test in step 3 costs $O(n^2)$ more. By @sec:lmkh-opening there are $\binom{2n}{n} - 1 \ge 4^n / (2n + 1) - 1$ pairs. A game with one equilibrium whose supports come last in the order of the loop makes the algorithm try them all, and @exr:lmkh-late-support asks for one. So in the worst case the cost is of the order of $4^n$ linear systems, up to a factor polynomial in $n$. The numbers in the systems stay small: by Cramer's rule each solution is a ratio of determinants of the entries, with a polynomial number of bits.

@@ -14,7 +14,7 @@ Input: a nondegenerate $m \times n$ game $(A, B)$ with $A, B > 0$, and a label $
 6. return $\bar x = u / \mathbf 1^{\mathsf T} u$ and $\bar y = v / \mathbf 1^{\mathsf T} v$
 :::
 
-The label $\ell$ of step 4 is a duplicate. Before the move, every label other than $k$ was a label of $u$ or of $v$. The new label is not a label of the vertex that moved, since it is new there, so if $\ell \ne k$ it is a label of the other vertex. Step 3 of the next round drops it there. We call this method the [[lemke-howson-algorithm]]. To prove that it stops at an equilibrium, we look at all the pairs that it could visit.
+The label $\ell$ of step 4 is a duplicate. Before the move, every label other than $k$ was a label of $u$ or of $v$. The new label is not a label of the vertex that moved, since it is new there, so if $\ell \ne k$ it is a label of the other vertex. Step 3 of the next round drops it there. We call this method the **Lemke-Howson algorithm**. To prove that it stops at an equilibrium, we look at all the pairs that it could visit.
 
 ::: theorem thm:lmkh-lemke-howson (Lemke and Howson) {lean="none: the theorem is not formalized"}
 Let $(A, B)$ be nondegenerate with $A, B > 0$, and let $k \in [m + n]$. Let $G_k$ be the graph whose nodes are the pairs $(u, v)$ of vertices of $P$ and $Q$ with
@@ -25,7 +25,7 @@ Join $(u, v)$ to $(u', v)$ if $u'$ is the other end of the edge of $P$ that drop
 ::: proof
 First, the joins are symmetric. Let the edge that drops $h$ at $u$ end at $u'$, where the new label is $h'$. The points of the edge are the points of $P$ with the labels $L(u) \setminus \{ h \} = L(u') \setminus \{ h' \}$, so it is also the edge that drops $h'$ at $u'$, and the condition for the join is the same at both ends. By @lem:lmkh-simple, part 3, at a vertex $u$ each label $h \in L(u)$ gives exactly one edge, and different labels give different edges, since the edges carry different sets of labels.
 
-Let $(u, v)$ be a node. By @lem:lmkh-simple, part 2, $u$ has exactly $m$ labels and $v$ has exactly $n$. A join at $(u, v)$ drops one label $h$ of $u$ or of $v$, and it is allowed exactly when $h = k$ or $h$ is a label of both $u$ and $v$: otherwise $h$ is a label other than $k$ that the new pair lacks.
+Let $(u, v)$ be a node. By @lem:lmkh-simple, part 2, $u$ has exactly $m$ labels and $v$ has exactly $n$. A join at $(u, v)$ drops one label $h$ of $u$ or of $v$, and it is allowed exactly when $h = k$ or $h$ is a label of both $u$ and $v$. Otherwise $h$ is a label other than $k$ that the new pair lacks.
 
 Let $(u, v)$ be completely labeled. Then $m + n$ labels with multiplicity give all $m + n$ labels, so each label belongs to exactly one of $L(u)$ and $L(v)$. No label is shared, so the only allowed join drops $k$, in $P$ if $k \in L(u)$ and in $Q$ if $k \in L(v)$. The degree is $1$. This covers $(0, 0)$.
 
@@ -55,6 +55,28 @@ with $x, r, y, s \ge 0$. The variables $x_i$ and $s_i$ carry the label $i$, and 
 In a nondegenerate game the minimum of the ratio test is attained only once, since a tie would give a vertex with $m + 1$ labels. The program also breaks ties by the lexicographic ratio test, which simulates a small perturbation of the right side $\mathbf 1$. Lemke and Howson suggested it, and with it the method works for degenerate games too [@vonstengel2002, Section 2.6]. The program uses exact rational arithmetic, and this is its main loop.
 
 ```go file=examples/C21/lemke/lemke.go region=lh
+steps := 0
+inP := k <= m // the polytope where the next label is dropped
+drop := k
+for {
+    var left int
+    if inP {
+        e := varP(drop)
+        r := P.leaving(e)
+        left = labelP(P.basis[r])
+        P.pivot(r, e)
+    } else {
+        e := varQ(drop)
+        r := Q.leaving(e)
+        left = labelQ(Q.basis[r])
+        Q.pivot(r, e)
+    }
+    steps++
+    if left == k { // the missing label is picked up
+        break
+    }
+    drop, inP = left, !inP // the duplicate label is dropped in the other polytope
+}
 ```
 
 ## The example

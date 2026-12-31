@@ -4,7 +4,7 @@ title: Equilibria by hand
 
 Take the bimatrix game (@def:sgam-bimatrix-game) with the payoff matrices
 $$ A = \begin{pmatrix} 3 & 2 & 3 \\ 2 & 2 & 4 \\ 0 & 4 & 2 \end{pmatrix}, \qquad B = \begin{pmatrix} 3 & 4 & 1 \\ 3 & 3 & 4 \\ 3 & 2 & 4 \end{pmatrix}. $$ {#eq:lmkh-opening-game}
-The row player picks a row and gets the entry of $A$; the column player picks a column and gets the entry of $B$. We want all Nash equilibria (@def:sgam-nash-equilibrium). By the support condition (@prop:sgam-support), a pair $(x, y)$ of mixed strategies is an equilibrium exactly when every row in the support of $x$ is a best response to $y$, and every column in the support of $y$ is a best response to $x$.
+The row player picks a row and gets the entry of $A$; the column player picks a column and gets the entry of $B$. We want all Nash equilibria (@def:sgam-nash-equilibrium). By the support condition (@prop:sgam-support), a pair $(x, y)$ of mixed strategies is an equilibrium exactly when two conditions hold. Every row in the support of $x$ is a best response to $y$, and every column in the support of $y$ is a best response to $x$.
 
 So we guess the supports, as in @sec:sgam-nash. Suppose the row player uses the rows $1$ and $3$, and the column player the columns $1$ and $2$. Then the column player must be indifferent between her two columns against $x$:
 $$ 3 x_1 + 3 x_3 = 4 x_1 + 2 x_3 , $$

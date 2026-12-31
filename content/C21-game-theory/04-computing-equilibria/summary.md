@@ -15,13 +15,13 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $P$ | the best-response polytope of the row player, the points x >= 0 with B^T x <= 1 | @sec:lmkh-polytopes |
-| $Q$ | the best-response polytope of the column player, the points y >= 0 with A y <= 1 | @sec:lmkh-polytopes |
-| $L(x)$ | the set of the labels of a point of P or Q | @sec:lmkh-polytopes |
-| $G_k$ | the graph of the pairs of vertices with all labels except possibly k | @sec:lmkh-algorithm |
-| $f_t$ | the Fibonacci numbers with f_0 = 1, f_1 = 2 | @sec:lmkh-long-paths |
-| $N(d, k)$ | the length of the path with the dropped label k | @sec:lmkh-long-paths |
+| $P$ | the best-response polytope of the row player, the points $x \ge 0$ with $B^{\mathsf T} x \le 1$ | @sec:lmkh-polytopes |
+| $Q$ | the best-response polytope of the column player, the points $y \ge 0$ with $A y \le 1$ | @sec:lmkh-polytopes |
+| $L(x)$ | the set of the labels of a point of $P$ or $Q$ | @sec:lmkh-polytopes |
+| $G_k$ | the graph of the pairs of vertices with all labels except possibly $k$ | @sec:lmkh-algorithm |
+| $f_t$ | the Fibonacci numbers with $f_0 = 1$, $f_1 = 2$ | @sec:lmkh-long-paths |
+| $N(d, k)$ | the length of the path with the dropped label $k$ | @sec:lmkh-long-paths |
 | $\varphi$ | the golden ratio | @sec:lmkh-long-paths |
 | $\operatorname{succ}$, $\operatorname{pred}$ | the successor and predecessor circuits | @sec:lmkh-ppad |
-| $0^n$ | the string of n zeros | @sec:lmkh-ppad |
-| $\varepsilon$ | the bound on the regret of each player in an ε-Nash equilibrium | @sec:lmkh-approximate |
+| $0^n$ | the string of $n$ zeros | @sec:lmkh-ppad |
+| $\varepsilon$ | the bound on the regret of each player in an $\varepsilon$-Nash equilibrium | @sec:lmkh-approximate |

@@ -62,7 +62,7 @@ Let $n = 2$, and let $\lambda$ be a Sperner labeling of $V_k$, given by a circui
 :::
 
 ::: exercise exr:lmkh-symmetric {level=3}
-Let $C > 0$ be an $n \times n$ matrix such that the symmetric game $(C, C^{\mathsf T})$ is nondegenerate. Let $S = \{ z \ge 0 : C z \le \mathbf 1 \}$, and give $z \in S$ the label $i$ if $z_i = 0$ or $(C z)_i = 1$. Show that a point $z \ne 0$ of $S$ with all $n$ labels gives a symmetric equilibrium $(\bar z, \bar z)$, and that the path of @thm:lmkh-lemke-howson on the vertices of $S$ only, from $0$ with a dropped label $k$, ends at such a point [@savanivonstengel2006, Section 2].
+Let $C > 0$ be an $n \times n$ matrix such that the symmetric game $(C, C^{\mathsf T})$ is nondegenerate. Let $S = \{ z \ge 0 : C z \le \mathbf 1 \}$, and give $z \in S$ the label $i$ if $z_i = 0$ or $(C z)_i = 1$. Show that a point $z \ne 0$ of $S$ with all $n$ labels gives a symmetric equilibrium $(\bar z, \bar z)$. Then show that the path of @thm:lmkh-lemke-howson on the vertices of $S$ only, from $0$ with a dropped label $k$, ends at such a point [@savanivonstengel2006, Section 2].
 :::
 
 ::: exercise exr:lmkh-index {level=4 source=veghvonstengel2015}
