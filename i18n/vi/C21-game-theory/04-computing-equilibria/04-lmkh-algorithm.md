@@ -45,7 +45,7 @@ Một trò chơi hai ma trận không suy biến có một số lẻ cân bằng
 :::
 
 ::: proof
-Cộng một hằng số vào các lợi ích để $A, B > 0$; điều này không làm thay đổi các cân bằng hay tính không suy biến. Lấy $k = 1$ trong @thm:lmkh-lemke-howson. Tổng các bậc của các nút của $G_1$ bằng hai lần số phép nối, nên nó chẵn, và vậy số nút bậc lẻ là chẵn. Các nút này là $(0, 0)$ và các cặp đủ nhãn khác $(0, 0)$. Mỗi cặp đủ nhãn là một nút. Theo @lem:lmkh-simple, phần 1, các điểm của nó có nhiều nhất $m$ và $n$ nhãn, nên có đúng $m$ và $n$ nhãn, và theo phần 2 chúng là các đỉnh. Theo @prop:lmkh-labels, các cặp đủ nhãn còn lại tương ứng một-một với các cân bằng. Vậy số cân bằng cộng một là số chẵn.
+Cộng một hằng số vào các lợi ích để $A, B > 0$; điều này không làm thay đổi các cân bằng hay tính không suy biến. Lấy $k = 1$ trong @thm:lmkh-lemke-howson. Tổng các bậc của các nút của $G_1$ bằng hai lần số phép nối, nên nó chẵn, và vậy số nút bậc lẻ là chẵn. Các nút này là $(0, 0)$ và các cặp đủ nhãn khác $(0, 0)$. Mỗi cặp đủ nhãn là một nút. Theo @lem:lmkh-simple, phần 1, các điểm của nó có nhiều nhất $m$ và $n$ nhãn, nên có đúng $m$ và $n$ nhãn, và theo phần 2 chúng là các đỉnh. Theo @prop:lmkh-labels, các cặp đủ nhãn khác $(0, 0)$ tương ứng một-một với các cân bằng. Vậy số cân bằng cộng một là số chẵn.
 :::
 
 Trò chơi @eq:lmkh-opening-game có ba cân bằng, và trò chơi @eq:lmkh-example cũng có ba. @prop:sgam-two-by-two-odd đã chứng minh cùng sự kiện này cho các trò chơi $2 \times 2$ bằng cách xét từng trường hợp.
@@ -56,7 +56,7 @@ Một chương trình không đi dọc theo các cạnh bằng hình học. Nó 
 $$ B^{\mathsf T} x + r = \mathbf 1 , \qquad A y + s = \mathbf 1 , $$
 với $x, r, y, s \ge 0$. Các biến $x_i$ và $s_i$ mang nhãn $i$, và $r_j$ và $y_j$ mang nhãn $m + j$. Một đỉnh của $P$ là một cơ sở của hệ thứ nhất, và các nhãn của nó là các biến phi cơ sở của nó. Tại $(0, 0)$, các biến bù $r$ và $s$ là biến cơ sở. Để bỏ một nhãn trong $P$, biến mang nhãn này đi vào cơ sở của hệ thứ nhất. Phép thử tỉ số của @prop:lpsx-ratio-test, không có hàng chi phí, chọn biến đi ra, và phép xoay của @prop:lpsx-pivot cho bảng đơn hình của đỉnh tiếp theo. Nhãn của biến đi ra là nhãn mới. Rồi biến mang nhãn đó đi vào trong hệ kia, và cứ thế tiếp tục. Thuật toán giữ $x_i s_i = 0$ và $r_j y_j = 0$ với mọi nhãn trừ một nhãn, và nó được gọi là phép xoay bù.
 
-Trong một trò chơi không suy biến, giá trị nhỏ nhất của phép thử tỉ số chỉ đạt được một lần, vì nếu có hai tỉ số bằng nhau thì sẽ có một đỉnh với $m + 1$ nhãn. Chương trình còn phá các trường hợp bằng nhau bằng phép thử tỉ số theo thứ tự từ điển, phép thử này mô phỏng một nhiễu nhỏ của vế phải $\mathbf 1$. Lemke và Howson đã đề xuất nó, và với nó, phương pháp cũng chạy được cho các trò chơi suy biến [@vonstengel2002, Section 2.6]. Chương trình dùng số học hữu tỉ chính xác, và đây là vòng lặp chính của nó.
+Trong một trò chơi không suy biến, giá trị nhỏ nhất của phép thử tỉ số chỉ đạt được một lần, vì nếu có hai tỉ số bằng nhau thì sẽ có một đỉnh với $m + 1$ nhãn. Chương trình còn tách các tỉ số bằng nhau bằng phép thử tỉ số theo thứ tự từ điển, phép thử này mô phỏng một nhiễu nhỏ của vế phải $\mathbf 1$. Lemke và Howson đã đề xuất nó, và với nó, phương pháp cũng chạy được cho các trò chơi suy biến [@vonstengel2002, Section 2.6]. Chương trình dùng số học hữu tỉ chính xác, và đây là vòng lặp chính của nó.
 
 ```go file=examples/C21/lemke/lemke.go region=lh
 steps := 0
@@ -90,7 +90,7 @@ Với trò chơi @eq:lmkh-example, @fig:lmkh-path cho thấy đường đi với
 | $k$ | Số bước | Điểm cuối | Các đỉnh của $P$ và $Q$ trên đường đi |
 | --- | --- | --- | --- |
 | $1$ | $2$ | $E_1$ | $u = (\frac15, 0, 0)$, rồi $v = (\frac16, 0)$ |
-| $2$ | $4$ | $E_3$ | như trong bài |
+| $2$ | $4$ | $E_3$ | như trong phần chính văn |
 | $3$ | $3$ | $E_1$ | $u = (0, 0, \frac13)$, $v = (\frac16, 0)$, $u = (\frac15, 0, 0)$ |
 | $4$ | $2$ | $E_1$ | $v = (\frac16, 0)$, rồi $u = (\frac15, 0, 0)$ |
 | $5$ | $4$ | $E_3$ | $v = (0, \frac13)$, $u = (0, 0, \frac13)$, $v = (\frac1{10}, \frac3{10})$, $u = (0, \frac2{11}, \frac1{11})$ |
