@@ -44,7 +44,7 @@ By the theorem, $x = \sum_k \theta_k P_k y$. The entries of each $P_ky$ are entr
 
 ## The hexagon
 
-Let $y = (3, 1, 0)$. Its six permutations lie in the plane $x_1 + x_2 + x_3 = 4$, and their convex hull is a hexagon, as in @fig:majz-hexagon. By part 4 the hexagon is the set of all $x \prec y$. Its six edges come from $x_i \le 3$ and from $x_i + x_j \le 4$, that is $x_l \ge 0$ for the third index $l$. For example, $(2, 1, 1) = \tfrac12 (3, 1, 0) + \tfrac12 (1, 1, 2)$ lies in the hexagon, and $(3, 3/2, -1/2)$ does not, since $S_2 = 9/2 > 4$. The convex hull of the permutations of a list is called a permutahedron. @exr:majz-hull asks for its description by inequalities for each $n$.
+Let $y = (3, 1, 0)$. Its six permutations lie in the plane $x_1 + x_2 + x_3 = 4$, and their convex hull is a hexagon, as in @fig:majz-hexagon. By part 4 the hexagon is the set of all $x \prec y$. Its six edges come from $x_i \le 3$ and from $x_i + x_j \le 4$, that is $x_l \ge 0$ for the third index $l$. For example, $(2, 1, 1)$ is the average of the four permutations $(3, 1, 0)$, $(3, 0, 1)$, $(1, 3, 0)$ and $(1, 0, 3)$, so it lies in the hexagon. The point $(3, 3/2, -1/2)$ does not, since $S_2 = 9/2 > 4$. The convex hull of the permutations of a list is called a permutahedron. @exr:majz-hull asks for its description by inequalities for each $n$.
 
 ::: figure fig:majz-hexagon {fig=a17-majz-hexagon width=0.95}
 The six permutations of $y = (3, 1, 0)$ in the plane $x_1 + x_2 + x_3 = 4$, seen from the direction $(1, 1, 1)$. Their convex hull is a hexagon, the set of the lists majorized by $y$. The center is the even list $(4/3, 4/3, 4/3)$. The point $(2, 1, 1)$ is inside, and the point $(3, 3/2, -1/2)$ lies outside.

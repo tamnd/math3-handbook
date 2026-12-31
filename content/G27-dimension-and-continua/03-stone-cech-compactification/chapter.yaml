@@ -1,0 +1,5 @@
+title: The Stone-Čech compactification
+budget: 24
+concepts: [compactification, zero-set, c-star-embedded, z-filter, z-ultrafilter, stone-cech-remainder, wallman-compactification]
+figures: [g27-stch-opening, g27-stch-order, g27-stch-z-sets, g27-stch-independent, g27-stch-half-line, g27-stch-omega-one]
+sources: [tychonoff1930, cech1937, stone1937, pospisil1937, wallman1938, hewitt1948, rudin1956, gleason1958, gillmanjerison1960, parovicenko1963, bellamy1971, walker1974, vandouwenvanmill1978, shelah1982, engelking1978, engelking1989, dowhart2001, hartvanmill2025, mathlib2026]

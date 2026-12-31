@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.03pt" height="180.81pt" viewBox="0 0 235.03 180.81">
 <!-- figure a17-majz-level from figs/A17/a17-majz-level.py, function entropy_levels; fig:majz-level -->
-<metadata id="m3-figure">{"name": "a17-majz-level", "source": "figs/A17/a17-majz-level.py", "function": "entropy_levels", "labels": ["fig:majz-level"], "sha256": "bfb0c1aed42500bb57860b8d4fa642399392e914e7c6d20e3deb2bcac4236c19", "alt": "An equilateral triangle with the corners labeled (1, 0, 0), (0, 1, 0) and (0, 0, 1). Four closed level curves of the entropy circle the center (1/3, 1/3, 1/3), which is marked by a dot. The curves are round near the center and become more like the triangle further out. A shaded hexagon with corners at the six permutations of (1/2, 1/3, 1/6) sits inside the third curve, which is in color and passes through its six corners."}</metadata>
+<metadata id="m3-figure">{"name": "a17-majz-level", "source": "figs/A17/a17-majz-level.py", "function": "entropy_levels", "labels": ["fig:majz-level"], "sha256": "c485c2cc4b71f583932d0f5654639d0a9dd68e3b0f3aab111c9f8ad9db399580", "alt": "An equilateral triangle with the corners labeled (1, 0, 0), (0, 1, 0) and (0, 0, 1). Four closed level curves of the entropy circle the center (1/3, 1/3, 1/3), which is marked by a dot. The curves are round near the center and become more like the triangle further out. A shaded hexagon with corners at the six permutations of (1/2, 1/3, 1/6) sits inside the third curve from the outside. This curve is in color and passes through the six corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

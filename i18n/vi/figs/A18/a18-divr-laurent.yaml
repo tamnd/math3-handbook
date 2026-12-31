@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-divr-laurent.py in Vietnamese.
+alt:
+  a18-divr-laurent: "Một lưới chấm tại các điểm (i, j) với i từ trừ 1 tới 3 và j từ 0 tới 4. Mỗi chấm ứng với số hạng a i sigma mũ i của b j. Các đường có hệ số góc trừ 1 nối các chấm có i cộng j bằng k, với k từ trừ 1 tới 3; mỗi đường chứa hữu hạn chấm."

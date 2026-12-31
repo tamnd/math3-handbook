@@ -99,7 +99,7 @@ On $J^n$ with $J = (0, \infty)$ the number $e_{k - 2}(x^{(ij)})$ is $\ge 0$. So 
 :::
 
 ::: solution exr:majz-caratheodory
-1. Let $A \in V$ have the upper left block $B = (a_{ij})_{i, j < n}$. The sums of the first $n - 1$ rows give $a_{in} = -\sum_{j < n} a_{ij}$, the sums of the first $n - 1$ columns give $a_{nj} = -\sum_{i < n} a_{ij}$, and the last row gives $a_{nn} = \sum_{i, j < n} a_{ij}$. Conversely, these formulas make a matrix in $V$ from each $B$, and the last column then has the sum $0$ too. So $A \mapsto B$ is a linear bijection from $V$ to the space of $(n - 1) \times (n - 1)$ matrices, and $\dim V = (n - 1)^2$.
+1. Let $V$ be this space, and let $A \in V$ have the upper left block $B = (a_{ij})_{i, j < n}$. The sums of the first $n - 1$ rows give $a_{in} = -\sum_{j < n} a_{ij}$, the sums of the first $n - 1$ columns give $a_{nj} = -\sum_{i < n} a_{ij}$, and the last row gives $a_{nn} = \sum_{i, j < n} a_{ij}$. Conversely, these formulas make a matrix in $V$ from each $B$, and the last column then has the sum $0$ too. So $A \mapsto B$ is a linear bijection from $V$ to the space of $(n - 1) \times (n - 1)$ matrices, and $\dim V = (n - 1)^2$.
 2. The $m - 1$ matrices $P_k - P_1$ with $k \ge 2$ lie in $V$, and $m - 1 > (n - 1)^2$. So they are linearly dependent: $\sum_{k \ge 2} \mu_k(P_k - P_1) = 0$ with some $\mu_k \ne 0$. Put $\lambda_k = \mu_k$ for $k \ge 2$ and $\lambda_1 = -\sum_{k \ge 2} \mu_k$. Since $\sum_k \lambda_k = 0$ and not all $\lambda_k$ are $0$, some $\lambda_k$ is positive. Let $\alpha$ be the least of the numbers $\theta_k/\lambda_k$ with $\lambda_k > 0$, reached at $k_0$. Then $D = \sum_k (\theta_k - \alpha\lambda_k)P_k$. The new weights are $\ge 0$, their sum is $1$, and the weight at $k_0$ is $0$. Repeat this step until $m \le (n - 1)^2 + 1$.
 :::
 
@@ -119,7 +119,7 @@ Use induction on $k$. Part 1 of @thm:majz-birkhoff gives a permutation $\sigma$ 
 
 ::: solution exr:majz-degree
 1. The set of $i$ with $d_i \ge j + 1$ lies in the set with $d_i \ge j$, so $d^*$ is decreasing. The sum $\sum_{j \le k} d^*_j$ counts the pairs $(i, j)$ with $j \le k$ and $j \le d_i$. For a fixed $i$ there are $\min(d_i, k)$ such $j$.
-2. Let $e(T)$ be the number of edges inside $T$, and $e(T, T')$ the number of edges from $T$ to its complement $T'$. Then $S_k(d) = \sum_{i \in T} d_i = 2e(T) + e(T, T')$. A vertex $i \in T$ has at most $\min(d_i, k - 1)$ neighbors in $T$, so $2e(T) \le \sum_{i \le k} \min(d_i, k - 1)$. A vertex $i \notin T$ has at most $\min(d_i, k)$ neighbors in $T$, so $e(T, T') \le \sum_{i > k} \min(d_i, k)$.
+2. Let $T = \{1, \dots, k\}$. Let $e(T)$ be the number of edges inside $T$, and $e(T, T')$ the number of edges from $T$ to its complement $T'$. Then $S_k(d) = \sum_{i \in T} d_i = 2e(T) + e(T, T')$. A vertex $i \in T$ has at most $\min(d_i, k - 1)$ neighbors in $T$, so $2e(T) \le \sum_{i \le k} \min(d_i, k - 1)$. A vertex $i \notin T$ has at most $\min(d_i, k)$ neighbors in $T$, so $e(T, T') \le \sum_{i > k} \min(d_i, k)$.
 3. With $\min(d_i, k - 1) \le \min(d_i, k)$ and part 1, $S_k(d) \le \sum_i \min(d_i, k) = S_k(d^*)$. For $k = n$, each $d_i \le n - 1$, so $\sum_j d^*_j = \sum_i \min(d_i, n) = \sum_i d_i$. So $d \prec d^*$. For the path with the edges $\{1, 2\}$ and $\{2, 3\}$, $d = (2, 1, 1)$ and $d^* = (3, 1, 0)$.
 :::
 

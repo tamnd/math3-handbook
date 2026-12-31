@@ -40,7 +40,7 @@ The traces agree, since $4 + 4 = 8$. The three forms of @eq:shor-three hold:
 $$ \begin{aligned} \gamma - \alpha &= (0, 2, 1, 1) \prec (2, 2, 0, 0) = \beta , \\ \gamma - \beta &= (1, 1, 1, 1) \prec (3, 1, 0, 0) = \alpha , \\ \alpha + \beta^\uparrow &= (3, 1, 2, 2) \prec (3, 3, 1, 1) = \gamma . \end{aligned} $$
 For the first one, the sorted list $(2, 1, 1, 0)$ has the partial sums $2, 3, 4, 4$, and those of $\beta$ are $2, 4, 4, 4$. The other two are checked in the same way. All inequalities of @thm:wmin-weyl hold too. For example, $\gamma_2 = 3 \le \alpha_2 + \beta_1 = 3$ and $\gamma_4 = 1 \le \alpha_2 + \beta_3 = 1$.
 
-But $\gamma$ is not the spectrum of a sum. Each $A, B \in H_4$ satisfy
+But $\gamma$ is not the spectrum of a sum. All $A, B \in H_4$ satisfy
 $$ \gamma_2 + \gamma_4 \le \alpha_2 + \alpha_3 + \beta_1 + \beta_3 . $$ {#eq:shor-horn-four}
 We state @eq:shor-horn-four without proof, and Chapter 10 proves it. Here the left side is $3 + 1 = 4$, and the right side is $1 + 0 + 2 + 0 = 3$. So no $A$ and $B$ have these spectra.
 

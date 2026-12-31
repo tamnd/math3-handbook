@@ -1,0 +1,10 @@
+key: fortnow2009kolmogorov
+type: web
+authors: [Lance Fortnow]
+title: A Kolmogorov complexity proof of the Lovász local lemma
+publisher: Computational Complexity (blog)
+year: 2009
+url: https://blog.computationalcomplexity.org/2009/06/kolmogorov-complexity-proof-of-lov.html
+accessed: 2026-12-29
+open: true
+note: The post of 2 June 2009. It reports the talk of Moser at STOC 2009 and sketches the proof that he gave there, which writes the random bits of a long run in fewer bits.
