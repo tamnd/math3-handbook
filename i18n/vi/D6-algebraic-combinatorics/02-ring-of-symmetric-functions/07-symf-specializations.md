@@ -46,7 +46,7 @@ Sáu đơn thức bậc $2$ tại $1, q, q^2$ là $1, q, q^2, q^2, q^3, q^4$, t�
 
 ## Phép đặc biệt hóa mũ
 
-Theo @prop:symf-power-expansions, các $p_k$ là các phần tử sinh tự do của $\Lambda_{\mathbb{Q}}$. Vậy ta có thể gửi chúng đến bất kỳ đâu.
+Theo @prop:symf-power-expansions, các $p_k$ là các phần tử sinh tự do của $\Lambda_{\mathbb{Q}}$. Vậy ta có thể chọn ảnh của chúng một cách tùy ý.
 
 ::: definition def:symf-ex (Phép đặc biệt hóa mũ) {lean="none: Mathlib không có vành các hàm đối xứng"}
 **Phép đặc biệt hóa mũ** là đồng cấu vành $\operatorname{ex} \colon \Lambda_{\mathbb{Q}} \to \mathbb{Q}[t]$ sao cho $\operatorname{ex}(c) = c$ với $c \in \mathbb{Q}$, $\operatorname{ex}(p_1) = t$ và $\operatorname{ex}(p_k) = 0$ với $k \ge 2$.
@@ -62,7 +62,7 @@ Với $n = 0$, đơn thức $x_1 \cdots x_n$ là tích rỗng $1$, và mệnh đ
 Cả hai vế là tuyến tính theo $f$, nên chỉ cần kiểm tra chúng trên cơ sở $p_\lambda$ với $\lambda \vdash n$. Nếu $\lambda = (1^n)$, thì $\operatorname{ex}(p_1^n) = t^n$. Hệ số của $x_1 \cdots x_n$ trong $p_1^n = (x_1 + x_2 + \cdots)^n$ là $n!$, mỗi thứ tự của $n$ biến cho một, và $n! \, t^n / n! = t^n$. Nếu $\lambda$ có một phần $\lambda_i \ge 2$, thì $\operatorname{ex}(p_\lambda) = 0$. Mỗi đơn thức của $p_\lambda$ chứa một $x_j^{\lambda_i}$ nào đó, nên hệ số của $x_1 \cdots x_n$ cũng bằng $0$. Với $n = 0$, $p_\emptyset = 1$ và cả hai vế bằng $1$. Cuối cùng, $x_1 \cdots x_n$ có hệ số $1$ trong $h_n$ và trong $e_n$.
 :::
 
-Vậy $\operatorname{ex}(h_\lambda) = \operatorname{ex}(e_\lambda) = t^n / (\lambda_1! \lambda_2! \cdots)$ với $\lambda \vdash n$, và $\operatorname{ex}(H(u)) = \sum_n t^n u^n / n! = e^{tu}$, và điều này giải thích tên gọi. Cũng có một giới hạn. Đặt $x_1 = \dots = x_N = t/N$ và các biến khác bằng $0$. Khi đó $p_k$ trở thành $N (t/N)^k = t^k N^{1-k}$, và số này tiến tới $t$ khi $k = 1$ và tiến tới $0$ khi $k \ge 2$. Một đa thức theo các $p_k$ đi theo chúng, nên $f(t/N, \dots, t/N, 0, \dots)$ tiến tới $\operatorname{ex}(f)$, theo từng hệ số theo $t$.
+Vậy $\operatorname{ex}(h_\lambda) = \operatorname{ex}(e_\lambda) = t^n / (\lambda_1! \lambda_2! \cdots)$ với $\lambda \vdash n$, và $\operatorname{ex}(H(u)) = \sum_n t^n u^n / n! = e^{tu}$, và điều này giải thích tên gọi. Cũng có một giới hạn. Đặt $x_1 = \dots = x_N = t/N$ và các biến khác bằng $0$. Khi đó $p_k$ trở thành $N (t/N)^k = t^k N^{1-k}$, và số này tiến tới $t$ khi $k = 1$ và tiến tới $0$ khi $k \ge 2$. Vậy mỗi đa thức theo các $p_k$ cũng hội tụ, nên $f(t/N, \dots, t/N, 0, \dots)$ tiến tới $\operatorname{ex}(f)$, theo từng hệ số theo $t$.
 
 ::: check chk:symf-specializations
 1. Tính $e_2(1, q, q^2)$ trực tiếp và bằng @prop:symf-specializations.

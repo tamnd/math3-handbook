@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Các đa thức đối xứng theo $n$ biến tạo thành một vành $\Lambda_n$ có $\mathbb{Z}$-cơ sở $m_\lambda$, $\ell(\lambda) \le n$ (@prop:symf-monomial-basis). Vành $\Lambda$ các hàm đối xứng chứa mọi $n$ cùng một lúc. Ánh xạ $\pi_n \colon \Lambda \to \Lambda_n$ là đơn ánh trên mỗi bậc $d \le n$ (@prop:symf-truncation).
+- Các đa thức đối xứng theo $n$ biến tạo thành một vành $\Lambda_n$ có $\mathbb{Z}$-cơ sở $m_\lambda$, $\ell(\lambda) \le n$ (@prop:symf-monomial-basis). Vành $\Lambda$ các hàm đối xứng dùng được cho mọi $n$ cùng một lúc. Ánh xạ $\pi_n \colon \Lambda \to \Lambda_n$ là đơn ánh trên mỗi bậc $d \le n$ (@prop:symf-truncation).
 - Các ma trận có phần tử $0$ và $1$ cho $e_\lambda = \sum_\mu M_{\lambda\mu} m_\mu$, một khai triển tam giác theo thứ tự trội (@prop:symf-zero-one). Vậy $\Lambda = \mathbb{Z}[e_1, e_2, \dots]$, với các phần tử sinh tự do (@thm:symf-fundamental).
 - Đẳng thức $\sum_i (-1)^i e_i h_{n-i} = 0$ có một chứng minh bằng một phép đối hợp đổi dấu. Phép đối hợp $\omega$ đổi chỗ $e_n$ và $h_n$ (@thm:symf-omega), và $\Lambda = \mathbb{Z}[h_1, h_2, \dots]$ (@cor:symf-complete-generators).
 - Các hằng đẳng thức Newton nối $p_k$ với $e_k$ và $h_k$ trên $\mathbb{Z}$ (@thm:symf-newton). Trên $\mathbb{Q}$, các $p_k$ là các phần tử sinh tự do, và $h_n = \sum_{\lambda \vdash n} p_\lambda / z_\lambda$ là chỉ số chu trình của $S_n$ (@prop:symf-power-expansions). Với một số nguyên tố $q$, $f^q - f(x_1^q, x_2^q, \dots) \in q\Lambda$ (@prop:symf-prime).

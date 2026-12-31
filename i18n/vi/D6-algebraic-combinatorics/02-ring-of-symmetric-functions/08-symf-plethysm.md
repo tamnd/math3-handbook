@@ -69,7 +69,7 @@ $$ h_n[g] = \sum_{i=0}^{n} (-1)^{n-i} \, h_i[g^+] \, e_{n-i}[g^-] . $$
 Theo phần 2, $h_i[g^+]$ và $e_j[g^-]$ là các phép thế đơn thức vào các chuỗi có hệ số nguyên. Vậy các hệ số của chúng là số nguyên, và $h_n[g] \in \Lambda$.
 :::
 
-::: example ex:symf-h2h2 (Mười đơn thức, lấy hai đơn thức một lần) {lean="none: một ví dụ tính cụ thể"}
+::: example ex:symf-h2h2 (Mười đơn thức, lấy từng cặp) {lean="none: một ví dụ tính cụ thể"}
 Theo phần 2, $h_2[h_2]$ là tổng của mọi tích $y_a y_b$ với $a \le b$ của hai đơn thức của $h_2$. Theo @prop:symf-truncation, chỉ cần làm việc trong bốn biến. Hệ số của $m_\mu$ là số cách viết $x^\mu$ thành một tích như vậy. Đơn thức $x_1^4$ là $x_1^2 \cdot x_1^2$, và $x_1^3 x_2$ là $x_1^2 \cdot x_1 x_2$. Tiếp theo, $x_1^2 x_2^2$ là $x_1^2 \cdot x_2^2$ hoặc $x_1 x_2 \cdot x_1 x_2$, và $x_1^2 x_2 x_3$ là $x_1^2 \cdot x_2 x_3$ hoặc $x_1 x_2 \cdot x_1 x_3$. Cuối cùng, @fig:symf-plethysm cho thấy ba cách cho $x_1 x_2 x_3 x_4$. Vậy
 
 $$ h_2[h_2] = m_4 + m_{31} + 2 m_{22} + 2 m_{211} + 3 m_{1111} . $$

@@ -50,7 +50,7 @@ Ta gọi $\omega$ là **phép đối hợp omega**. Vì mỗi phần tử của 
 Từ $e_1^2 = m_2 + 2 m_{11}$, ta được $m_2 = e_1^2 - 2 e_2$. Vậy $\omega(m_2) = h_1^2 - 2 h_2 = (m_2 + 2 m_{11}) - 2(m_2 + m_{11}) = -m_2$. Mặt khác, $\omega(m_{11}) = \omega(e_2) = h_2 = m_2 + m_{11}$. Vậy $\omega$ không biến cơ sở $m_\lambda$ thành chính nó, kể cả khi bỏ qua dấu.
 :::
 
-Ánh xạ $\omega$ sống trên $\Lambda$, không sống trên các vành $\Lambda_n$. Không có đồng cấu vành $\omega_1$ nào của $\Lambda_1$ sao cho $\omega_1 \circ \pi_1 = \pi_1 \circ \omega$: ta có $\pi_1(e_2) = 0$, nhưng $\pi_1(\omega(e_2)) = \pi_1(h_2) = x_1^2 \neq 0$.
+Ánh xạ $\omega$ chỉ có trên $\Lambda$, không có trên các vành $\Lambda_n$. Không có đồng cấu vành $\omega_1$ nào của $\Lambda_1$ sao cho $\omega_1 \circ \pi_1 = \pi_1 \circ \omega$: ta có $\pi_1(e_2) = 0$, nhưng $\pi_1(\omega(e_2)) = \pi_1(h_2) = x_1^2 \neq 0$.
 
 ## Các hàm đầy đủ là phần tử sinh
 

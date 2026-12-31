@@ -137,7 +137,7 @@ Theo @prop:symf-prime, có một $g \in \Lambda$ sao cho $p_1^q - p_q = q g$. T�
 :::
 
 ::: solution exr:symf-perrin-compute
-Với mỗi $k$, chạy quy tắc $p_j = p_{j-2} + p_{j-3}$ của @exr:symf-newton-short theo môđun $k$, từ $p_1 = 0$, $p_2 = 2$, $p_3 = 3$, đến $j = k$. Việc này mất khoảng $k$ phép cộng các số nhỏ hơn $k$, nên khoảng $500\,000$ bước cho mọi $k \le 1000$. Các số không bao giờ vượt quá $2k$.
+Với mỗi $k$, chạy quy tắc $p_j = p_{j-2} + p_{j-3}$ của @exr:symf-newton-short theo môđun $k$, từ $p_1 = 0$, $p_2 = 2$, $p_3 = 3$, đến $j = k$. Việc này mất khoảng $k$ phép cộng các số nhỏ hơn $k$, nên khoảng $500\,000$ bước cho mọi $k \le 1000$. Không số nào vượt quá $2k$.
 
 Với $k = 1, \dots, 12$, các số dư là $0, 0, 0, 2, 0, 5, 0, 2, 3, 7, 0, 5$. Đến $1000$, các số $k$ sao cho $k \mid p_k$ là $k = 1$ và $168$ số nguyên tố không quá $1000$. Không có hợp số nào không quá $1000$ chia hết $p_k$ tương ứng. Điều này phù hợp với @ex:symf-271441, trong đó hợp số $k$ đầu tiên sao cho $k \mid p_k$ là $271441$.
 :::
