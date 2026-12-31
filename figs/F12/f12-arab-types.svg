@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="188.41pt" viewBox="0 0 301.77 188.41">
-<!-- figure f12-arab-types from figs/F12/f12-arab-types.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arab-types", "source": "figs/F12/f12-arab-types.py", "function": "draw", "labels": [], "sha256": "7fd2f4246b56d15756bfc528278706f4bb437c7c1e10990c788427494b4de5c0", "alt": "Three columns of equations headed two terms (6), three terms (12) and four terms (7). The first column has x = c, x^2 = c and x^2 = bx, then x^3 = c, x^3 = bx and x^3 = ax^2. The second has the three compound kinds of al-Khwarizmi, then nine kinds with a cube, such as x^3 + bx = c and x^3 + c = bx. The third has the seven kinds with all four terms. The six kinds without a cube are in one color, and the nineteen with a cube are in another."}</metadata>
+<!-- figure f12-arab-types from figs/F12/f12-arab-types.py, function draw; fig:arab-types -->
+<metadata id="m3-figure">{"name": "f12-arab-types", "source": "figs/F12/f12-arab-types.py", "function": "draw", "labels": ["fig:arab-types"], "sha256": "df2121350117b3d360e694f8ad35f1c55a6fa8d35272c9317de40ec214b595d0", "alt": "Three columns of equations headed two terms (6), three terms (12) and four terms (7). The first column has x = c, x^2 = bx and x^2 = c, then x^3 = ax^2, x^3 = bx and x^3 = c. The second has the three compound kinds of al-Khwarizmi, then nine kinds with a cube, such as x^3 + bx = c and x^3 + c = bx. The third has the seven kinds with all four terms. The six kinds without a cube are in one color, and the nineteen with a cube are in another."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
