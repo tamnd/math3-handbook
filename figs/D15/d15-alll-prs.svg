@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.03pt" height="119pt" viewBox="0 0 352.03 119">
-<!-- figure d15-alll-prs from figs/D15/d15-alll-prs.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-alll-prs", "source": "figs/D15/d15-alll-prs.py", "function": "draw", "labels": [], "sha256": "a35fa2714e0552f4537156ed27b324feb287be7d5d6e9b83a896827bc5687752", "alt": "Three drawings of the cube, side by side, with the vertices 0 to 7. The vertex v sits at the corner whose coordinates are the binary digits of v: 0, 1, 2, 3 on the front square and 4, 5, 6, 7 on the back square, drawn up and to the right. Each edge is an arrow. In round 0 the vertices 3 and 4 are rings, since they are sinks, and the six edges at them are in colour. In round 1 the vertex 6 is a ring, and its three edges are in colour. In round 2 no vertex is a sink and all arrows are black."}</metadata>
+<!-- figure d15-alll-prs from figs/D15/d15-alll-prs.py, function draw; fig:alll-prs -->
+<metadata id="m3-figure">{"name": "d15-alll-prs", "source": "figs/D15/d15-alll-prs.py", "function": "draw", "labels": ["fig:alll-prs"], "sha256": "a35fa2714e0552f4537156ed27b324feb287be7d5d6e9b83a896827bc5687752", "alt": "Three drawings of the cube, side by side, with the vertices 0 to 7. The vertex v sits at the corner whose coordinates are the binary digits of v: 0, 1, 2, 3 on the front square and 4, 5, 6, 7 on the back square, drawn up and to the right. Each edge is an arrow. In round 0 the vertices 3 and 4 are rings, since they are sinks, and the six edges at them are in colour. In round 1 the vertex 6 is a ring, and its three edges are in colour. In round 2 no vertex is a sink and all arrows are black."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

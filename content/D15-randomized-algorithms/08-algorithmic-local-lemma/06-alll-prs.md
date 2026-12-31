@@ -38,7 +38,7 @@ Input: an extremal instance. Output: an assignment $\sigma$ at which no event oc
 3. Return $\sigma$.
 :::
 
-This is a Las Vegas algorithm: its output is always good, and its number of rounds is random. Guo, Jerrum and Liu call it **partial rejection sampling**, a name of Cohn, Pemantle and Propp [@guojerrumliu2019]. Plain rejection sampling draws all variables again. This algorithm draws again only the variables of the events that occur. For an extremal instance the set $\operatorname{occ}(\sigma)$ is independent, so a round is the parallel step of @rem:alll-parallel with the largest possible set. In the program, an `Instance` gives the domain of each variable and the events, and `Resample` returns the variables of the events that occur.
+This is a Las Vegas algorithm: its output is always good, and its number of rounds is random. Guo, Jerrum and Liu call it **partial rejection sampling**, a name due to Cohn, Pemantle and Propp [@guojerrumliu2019]. Plain rejection sampling draws all variables again. This algorithm draws again only the variables of the events that occur. For an extremal instance the set $\operatorname{occ}(\sigma)$ is independent, so a round is the parallel step of @rem:alll-parallel with the largest possible set. In the program, an `Instance` gives the domain of each variable and the events, and `Resample` returns the variables of the events that occur.
 
 ```go file=examples/D15/lll/lll.go region=prs
 // PRS draws all variables. While some event happens, it draws again all variables of all events that happen.
@@ -70,7 +70,7 @@ The proof has four steps.
 
 1. Split the event $\operatorname{occ} = I$ into a part on the variables $S(I)$ and a part on the other variables.
 2. Show that after a round from a state with $\operatorname{occ} = I$, the state has the law $\mu(\,\cdot \mid B_I)$ for an event $B_I$ on the other variables.
-3. Show by induction on the rounds that, given the sets of occurring events so far, the state has the law $\mu$ given its last set.
+3. Show by induction on the rounds that, given the sets of occurring events so far, the state has the law $\mu(\,\cdot \mid \operatorname{occ} = I)$, where $I$ is the last of these sets.
 4. Bound the probability that a round is the last one.
 
 ::: proof

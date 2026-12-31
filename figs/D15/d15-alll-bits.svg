@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.2pt" height="161.79pt" viewBox="0 0 298.2 161.79">
-<!-- figure d15-alll-bits from figs/D15/d15-alll-bits.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "d15-alll-bits", "source": "figs/D15/d15-alll-bits.py", "function": "draw", "labels": [], "sha256": "da328d73a49e08c518484ccbb6fb6399d14da8fa9bb0c683b382c95bd1bd596c", "alt": "A plot against t from 0 to 4000, with the vertical axis in thousands of bits from 0 to 42. A solid line rises from 1.2 at t = 0 to 41.2 at t = 4000. A dashed line starts higher, at 2.2, and rises more slowly, to 38.2. They meet at t = 1015, at the height 11.35, marked by a dot and a dotted vertical line. Right of this point the dashed line is below the solid one."}</metadata>
+<!-- figure d15-alll-bits from figs/D15/d15-alll-bits.py, function draw; fig:alll-bits -->
+<metadata id="m3-figure">{"name": "d15-alll-bits", "source": "figs/D15/d15-alll-bits.py", "function": "draw", "labels": ["fig:alll-bits"], "sha256": "da328d73a49e08c518484ccbb6fb6399d14da8fa9bb0c683b382c95bd1bd596c", "alt": "A plot against t from 0 to 4000, with the vertical axis in thousands of bits from 0 to 42. A solid line rises from 1.2 at t = 0 to 41.2 at t = 4000. A dashed line starts higher, at 2.2, and rises more slowly, to 38.2. They meet at t = 1015, at the height 11.35, marked by a dot and a dotted vertical line. Right of this point the dashed line is below the solid one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
