@@ -59,7 +59,7 @@ Giá trị lớn nhất đạt được tại $z = \langle x, Ax \rangle$ với 
 ::: proof
 Viết $H_\theta = \sum_i \mu_i u_iu_i^*$ với một cơ sở trực chuẩn gồm các vectơ riêng $u_i$ và $\mu_1 = \lambda_1(H_\theta) \ge \mu_2 \ge \dots \ge \mu_n$ (@thm:spec-complex). Với một vectơ đơn vị $x$ có các tọa độ $y_i = \langle u_i, x \rangle$,
 $$ \operatorname{Re}(e^{-i\theta}\langle x, Ax \rangle) = \langle x, H_\theta x \rangle = \sum_i \mu_i |y_i|^2 \le \mu_1 \sum_i |y_i|^2 = \mu_1 . $$
-Dấu bằng xảy ra đúng khi $y_i = 0$ với mỗi $i$ mà $\mu_i < \mu_1$, tức là khi $x$ là một vectơ riêng của $H_\theta$ ứng với $\mu_1$.
+Dấu bằng xảy ra khi và chỉ khi $y_i = 0$ với mỗi $i$ mà $\mu_i < \mu_1$, tức là khi $x$ là một vectơ riêng của $H_\theta$ ứng với $\mu_1$.
 :::
 
 Mỗi góc $\theta$ cho một nửa mặt phẳng chứa $W(A)$, và một điểm của $W(A)$ nằm trên bờ của nó. @fig:usim-support cho thấy tám nửa mặt phẳng như vậy. Các điểm $\langle x_\theta, Ax_\theta \rangle$ nằm trên biên của $W(A)$, và đa giác qua các điểm này với nhiều góc cho thấy hình dạng của nó. Gói `examples/A17/numrange` vẽ một miền giá trị số theo cách này, với phương pháp Jacobi để tìm vectơ riêng ứng với trị riêng lớn nhất của $H_\theta$.
