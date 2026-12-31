@@ -26,7 +26,7 @@ Một thể hiện của END-OF-LINE với $n = 3$ có các mạch sau, cho bở
 | $\operatorname{succ}(x)$ | 011 | 001 | 111 | 101 | 100 | 100 | 001 | 010 |
 | $\operatorname{pred}(x)$ | 000 | 110 | 111 | 000 | 100 | 011 | 110 | 010 |
 
-Vẽ đồ thị, tìm mọi lời giải, và chạy phép đi của @prop:lmkh-end-of-line-total.
+Vẽ đồ thị, tìm mọi nghiệm, và chạy phép đi của @prop:lmkh-end-of-line-total.
 :::
 
 ::: exercise exr:lmkh-support-three {level=2}
@@ -42,7 +42,7 @@ Cho $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$ và $B = \begin{pmatrix} 
 :::
 
 ::: exercise exr:lmkh-dominant {level=2}
-Cho $(A, B)$ không suy biến, và cho hàng $1$ trội thực sự so với mọi hàng khác: $A_{1j} > A_{ij}$ với mọi $i \ne 1$ và mọi $j$. Chứng tỏ rằng trò chơi có đúng một cân bằng và cân bằng đó là thuần.
+Cho $(A, B)$ không suy biến, và cho hàng $1$ trội ngặt so với mọi hàng khác: $A_{1j} > A_{ij}$ với mọi $i \ne 1$ và mọi $j$. Chứng tỏ rằng trò chơi có đúng một cân bằng và cân bằng đó là thuần.
 :::
 
 ::: exercise exr:lmkh-half-tight {level=2}
@@ -62,7 +62,7 @@ Trong chứng minh của @thm:lmkh-lmm, chứng tỏ rằng mọi số nguyên $
 :::
 
 ::: exercise exr:lmkh-sperner-eol {level=3}
-Cho $n = 2$, và cho $\lambda$ là một phép gán nhãn Sperner của $V_k$, cho bởi một mạch, có đúng một cửa trên cạnh $v_2 = 0$, như $\mu$ có trong @alg:nfix-door-walk. Vẽ lưới với cạnh này ở dưới và điểm có nhãn $0$ của cửa của nó ở bên trái. Đi qua mỗi cửa sao cho điểm có nhãn $0$ của cửa nằm ở bên trái của bạn. Dựng một thể hiện của END-OF-LINE có các nút là các ô Kuhn và phần bên ngoài, với phần bên ngoài được mã hóa bằng xâu gồm toàn số 0, và chứng tỏ rằng mỗi lời giải của nó là một ô đủ nhãn. Suy ra rằng số ô đủ nhãn kết thúc một đường nhiều hơn số ô đủ nhãn bắt đầu một đường đúng một.
+Cho $n = 2$, và cho $\lambda$ là một phép gán nhãn Sperner của $V_k$, cho bởi một mạch, có đúng một cửa trên cạnh $v_2 = 0$, như $\mu$ có trong @alg:nfix-door-walk. Vẽ lưới với cạnh này ở dưới và điểm có nhãn $0$ của cửa của nó ở bên trái. Đi qua mỗi cửa sao cho điểm có nhãn $0$ của cửa nằm ở bên trái của bạn. Dựng một thể hiện của END-OF-LINE có các nút là các ô Kuhn và phần bên ngoài, với phần bên ngoài được mã hóa bằng xâu gồm toàn số 0, và chứng tỏ rằng mỗi nghiệm của nó là một ô đủ nhãn. Suy ra rằng số ô đủ nhãn kết thúc một đường nhiều hơn số ô đủ nhãn bắt đầu một đường đúng một.
 :::
 
 ::: exercise exr:lmkh-symmetric {level=3}
@@ -74,7 +74,7 @@ Viết mỗi bất đẳng thức của $P$ và $Q$ ở dạng $a^{\mathsf T} z 
 :::
 
 ::: exercise exr:lmkh-lean-eol {level=2 lean=true}
-Trên một kiểu hữu hạn, một đơn ánh là một toàn ánh (`Finite.injective_iff_surjective`). Chứng minh trong Lean rằng một ánh xạ $s$ từ một kiểu hữu hạn vào chính nó mà bỏ sót một điểm thì không phải là đơn ánh. Rồi giải thích vì sao điều này cho một chứng minh thứ hai rằng một thể hiện của END-OF-LINE có một lời giải loại thứ nhất.
+Trên một kiểu hữu hạn, một đơn ánh là một toàn ánh (`Finite.injective_iff_surjective`). Chứng minh trong Lean rằng một ánh xạ $s$ từ một kiểu hữu hạn vào chính nó mà bỏ sót một điểm thì không phải là đơn ánh. Rồi giải thích vì sao điều này cho một chứng minh thứ hai rằng một thể hiện của END-OF-LINE có một nghiệm loại thứ nhất.
 :::
 
 ## Cùng trao đổi

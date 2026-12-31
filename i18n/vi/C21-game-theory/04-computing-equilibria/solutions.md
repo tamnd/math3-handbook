@@ -39,8 +39,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lmkh-ppad
-1. Với $x \ne 0^n$, cả hai phương trình trong định nghĩa lời giải đều đúng. Với $x = 0^n$, ta được $\operatorname{pred}(\operatorname{succ}(0^n)) = \operatorname{succ}(0^n) \ne 0^n$. Vậy $0^n$ là lời giải duy nhất: nó là điểm cuối của một đường không có cạnh nào.
-2. Cùng với $\operatorname{succ}(0^n) \ne 0^n$, điều kiện này bảo đảm rằng không cạnh nào đi vào $0^n$, để $0^n$ là một điểm đầu đã biết. Nếu không có nó, một hoán vị vòng quanh $\operatorname{succ}$ của mọi xâu cùng với nghịch đảo $\operatorname{pred}$ của nó sẽ là một thể hiện không có lời giải.
+1. Với $x \ne 0^n$, cả hai phương trình trong định nghĩa nghiệm đều đúng. Với $x = 0^n$, ta được $\operatorname{pred}(\operatorname{succ}(0^n)) = \operatorname{succ}(0^n) \ne 0^n$. Vậy $0^n$ là nghiệm duy nhất: nó là điểm cuối của một đường không có cạnh nào.
+2. Cùng với $\operatorname{succ}(0^n) \ne 0^n$, điều kiện này bảo đảm rằng không cạnh nào đi vào $0^n$, để $0^n$ là một điểm đầu đã biết. Nếu không có nó, một hoán vị vòng quanh $\operatorname{succ}$ của mọi xâu cùng với nghịch đảo $\operatorname{pred}$ của nó sẽ là một thể hiện không có nghiệm.
 3. Ánh xạ $g$: nó đọc cặp $(u, v)$ từ xâu và trả về $(\bar x, \bar y)$.
 :::
 
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:lmkh-classes
 1. Quy hoạch tuyến tính của @alg:lpsx-game dùng sự kiện rằng cái được của một người chơi là cái mất của người kia. Trong một trò chơi tổng quát, hai bài toán của hai người chơi không đối ngẫu với nhau, và điều kiện rằng mỗi chiến lược được dùng là một phản ứng tốt nhất không phải là tuyến tính.
-2. Một lời giải tồn tại, vì tập các cân bằng là compact và tổng lợi ích là liên tục. Nhưng chưa biết phép kiểm tra nhanh nào cho biết một cân bằng đã cho có tổng lớn nhất, nên chưa biết bài toán có thuộc TFNP hay không.
+2. Một nghiệm tồn tại, vì tập các cân bằng là compact và tổng lợi ích là liên tục. Nhưng chưa biết phép kiểm tra nhanh nào cho biết một cân bằng đã cho có tổng lớn nhất, nên chưa biết bài toán có thuộc TFNP hay không.
 :::
 
 ::: answer chk:lmkh-next
@@ -75,7 +75,7 @@ Hàng $1$ cho $2$ đối với mọi $y$ và hàng $2$ cho $y_1 \le 1$, nên hà
 :::
 
 ::: solution exr:lmkh-eol-eight
-Các cạnh là $000 \to 011 \to 101$, $110 \to 001$ và chu trình $010 \to 111 \to 010$. Xâu $100$ có $\operatorname{succ}(100) = \operatorname{pred}(100) = 100$ và là một nút đơn lẻ. Các lời giải là $001$ và $101$, với $\operatorname{pred}(\operatorname{succ}(x)) \ne x$, và $110$, với $\operatorname{succ}(\operatorname{pred}(110)) = 001 \ne 110$. Phép đi đi qua $000$, $011$, $101$ và dừng tại $101$ sau hai bước.
+Các cạnh là $000 \to 011 \to 101$, $110 \to 001$ và chu trình $010 \to 111 \to 010$. Xâu $100$ có $\operatorname{succ}(100) = \operatorname{pred}(100) = 100$ và là một nút đơn lẻ. Các nghiệm là $001$ và $101$, với $\operatorname{pred}(\operatorname{succ}(x)) \ne x$, và $110$, với $\operatorname{succ}(\operatorname{pred}(110)) = 001 \ne 110$. Phép đi đi qua $000$, $011$, $101$ và dừng tại $101$ sau hai bước.
 :::
 
 ::: solution exr:lmkh-support-three
@@ -94,7 +94,7 @@ Các cột tốt nhất đối với các hàng $1, 2, 3$ là $2, 3, 3$, và cá
 :::
 
 ::: solution exr:lmkh-by-hand
-$P$ có $x_1 + x_2 + 3 x_3 \le 1$ (nhãn $4$) và $4 x_1 + 2 x_2 + 2 x_3 \le 1$ (nhãn $5$). Các đỉnh của nó là $0$ $\{ 1, 2, 3 \}$, $(\frac14, 0, 0)$ $\{ 2, 3, 5 \}$, $(0, \frac12, 0)$ $\{ 1, 3, 5 \}$, $(0, 0, \frac13)$ $\{ 1, 2, 4 \}$, $(\frac1{10}, 0, \frac3{10})$ $\{ 2, 4, 5 \}$ và $(0, \frac14, \frac14)$ $\{ 1, 4, 5 \}$. $Q$ có $3 y_1 + y_2 \le 1$, $4 y_1 + 3 y_2 \le 1$ và $2 y_1 + 5 y_2 \le 1$ (các nhãn $1, 2, 3$), với các đỉnh $0$ $\{ 4, 5 \}$, $(\frac14, 0)$ $\{ 2, 5 \}$, $(0, \frac15)$ $\{ 3, 4 \}$ và $(\frac17, \frac17)$ $\{ 2, 3 \}$. Hàng $2$ trội thực sự so với hàng $1$, nên $(A y)_1 < (A y)_2 \le 1$ với $y \ne 0$, và không điểm nào của $Q$ có nhãn $1$. Cân bằng duy nhất là $\bar x = (0, \frac12, \frac12)$, $\bar y = (\frac12, \frac12)$. Các đường đi, với nhãn mới sau mỗi đỉnh:
+$P$ có $x_1 + x_2 + 3 x_3 \le 1$ (nhãn $4$) và $4 x_1 + 2 x_2 + 2 x_3 \le 1$ (nhãn $5$). Các đỉnh của nó là $0$ $\{ 1, 2, 3 \}$, $(\frac14, 0, 0)$ $\{ 2, 3, 5 \}$, $(0, \frac12, 0)$ $\{ 1, 3, 5 \}$, $(0, 0, \frac13)$ $\{ 1, 2, 4 \}$, $(\frac1{10}, 0, \frac3{10})$ $\{ 2, 4, 5 \}$ và $(0, \frac14, \frac14)$ $\{ 1, 4, 5 \}$. $Q$ có $3 y_1 + y_2 \le 1$, $4 y_1 + 3 y_2 \le 1$ và $2 y_1 + 5 y_2 \le 1$ (các nhãn $1, 2, 3$), với các đỉnh $0$ $\{ 4, 5 \}$, $(\frac14, 0)$ $\{ 2, 5 \}$, $(0, \frac15)$ $\{ 3, 4 \}$ và $(\frac17, \frac17)$ $\{ 2, 3 \}$. Hàng $2$ trội ngặt so với hàng $1$, nên $(A y)_1 < (A y)_2 \le 1$ với $y \ne 0$, và không điểm nào của $Q$ có nhãn $1$. Cân bằng duy nhất là $\bar x = (0, \frac12, \frac12)$, $\bar y = (\frac12, \frac12)$. Các đường đi, với nhãn mới sau mỗi đỉnh:
 
 | $k$ | Số bước | Đường đi |
 | --- | --- | --- |
@@ -132,13 +132,13 @@ Giá trị trung bình là $3.795$. Trên $20000$ đường đi, độ dài có 
 :::
 
 ::: solution exr:lmkh-lmm-constant
-Mỗi biến cố trong $2n$ biến cố có xác suất nhiều nhất là $2 e^{-k \varepsilon^2 / 2}$, nên hợp của chúng có xác suất nhiều nhất là $4 n e^{-k \varepsilon^2 / 2}$. Số này nhỏ hơn $1$ khi và chỉ khi $k > 2 \ln(4n) / \varepsilon^2$, và phần còn lại của chứng minh không đổi. Với $n \ge 3$, ta có $4 < n^2$, nên $2 \ln(4n) < 6 \ln n$, và mọi $k \ge 6 \ln n / \varepsilon^2$ đều dùng được. Với $n = 100$ và $\varepsilon = 0.1$, các cận là $k = 1199$ từ $200 \ln 400 \approx 1198.3$, $k = 2764$ từ $600 \ln 100 \approx 2763.1$, và $k = 5527$ từ bài.
+Mỗi biến cố trong $2n$ biến cố có xác suất nhiều nhất là $2 e^{-k \varepsilon^2 / 2}$, nên hợp của chúng có xác suất nhiều nhất là $4 n e^{-k \varepsilon^2 / 2}$. Số này nhỏ hơn $1$ khi và chỉ khi $k > 2 \ln(4n) / \varepsilon^2$, và phần còn lại của chứng minh không đổi. Với $n \ge 3$, ta có $4 < n^2$, nên $2 \ln(4n) < 6 \ln n$, và mọi $k \ge 6 \ln n / \varepsilon^2$ đều dùng được. Với $n = 100$ và $\varepsilon = 0.1$, các cận là $k = 1199$ từ $200 \ln 400 \approx 1198.3$, $k = 2764$ từ $600 \ln 100 \approx 2763.1$, và $k = 5527$ từ phần chính văn.
 :::
 
 ::: solution exr:lmkh-sperner-eol
 Gọi một cửa của một ô là một lối vào của ô nếu phép đi qua cửa đi vào ô, và là một lối ra nếu ngược lại. Một cửa nằm trong hai ô là lối ra của một ô và lối vào của ô kia. Theo @lem:nfix-doors, phần 2, cửa duy nhất chỉ nằm trong một ô là cửa ở cạnh dưới, và cách vẽ làm cho nó là một lối vào. Đi quanh một ô ngược chiều kim đồng hồ. Nếu các nhãn trên một cạnh đọc là $0$ rồi $1$, thì cạnh đó là một lối vào, và nếu chúng đọc là $1$ rồi $0$, thì cạnh đó là một lối ra. Một ô có các nhãn $0, 0, 1$ hoặc $0, 1, 1$ có một cạnh của mỗi loại và một cạnh có hai nhãn bằng nhau. Một ô đủ nhãn có một cửa: một lối vào nếu các nhãn của nó đọc là $0, 1, 2$ và một lối ra nếu chúng đọc là $0, 2, 1$.
 
-Mã hóa một ô bằng gốc và hoán vị của nó, như trong @lem:nfix-kuhn-cells. Cho $\operatorname{succ}(C)$ là ô ở bên kia lối ra của $C$ và $\operatorname{pred}(C)$ là ô ở bên kia lối vào của nó, và cho $\operatorname{succ}(O)$ là ô của cửa ở cạnh dưới và $\operatorname{pred}(O) = O$ với phần bên ngoài $O$. Ở chỗ thiếu một cửa, và trên các xâu không mã hóa ô nào, ánh xạ trả về đối số của nó. Các mạch tính $\lambda$ tại ba điểm và áp dụng các quy tắc của @lem:nfix-kuhn-cells, nên cỡ của chúng là đa thức theo $\log k$ và theo cỡ của $\lambda$. Các cạnh là các phép đi qua cửa. Một ô có hai cửa có một cạnh đi vào và một cạnh đi ra, và một ô không có cửa là một nút đơn lẻ. Vậy một lời giải là một ô có đúng một cửa, và theo @lem:nfix-doors, nó là đủ nhãn. Đồ thị là hợp của các đường đi và các chu trình. Đường đi từ $O$ và mỗi đường đi khác đều có một điểm cuối, và chỉ các đường đi khác mới có một điểm đầu khác $O$. Vậy số điểm cuối nhiều hơn số điểm đầu đúng một.
+Mã hóa một ô bằng gốc và hoán vị của nó, như trong @lem:nfix-kuhn-cells. Cho $\operatorname{succ}(C)$ là ô ở bên kia lối ra của $C$ và $\operatorname{pred}(C)$ là ô ở bên kia lối vào của nó, và cho $\operatorname{succ}(O)$ là ô của cửa ở cạnh dưới và $\operatorname{pred}(O) = O$ với phần bên ngoài $O$. Ở chỗ thiếu một cửa, và trên các xâu không mã hóa ô nào, ánh xạ trả về đối số của nó. Các mạch tính $\lambda$ tại ba điểm và áp dụng các quy tắc của @lem:nfix-kuhn-cells, nên cỡ của chúng là đa thức theo $\log k$ và theo cỡ của $\lambda$. Các cạnh là các phép đi qua cửa. Một ô có hai cửa có một cạnh đi vào và một cạnh đi ra, và một ô không có cửa là một nút đơn lẻ. Vậy một nghiệm là một ô có đúng một cửa, và theo @lem:nfix-doors, nó là đủ nhãn. Đồ thị là hợp của các đường đi và các chu trình. Đường đi từ $O$ và mỗi đường đi khác đều có một điểm cuối, và chỉ các đường đi khác mới có một điểm đầu khác $O$. Vậy số điểm cuối nhiều hơn số điểm đầu đúng một.
 :::
 
 ::: solution exr:lmkh-symmetric
@@ -152,7 +152,7 @@ Cho $w$ là một đỉnh của một đa diện lồi đơn trong $\mathbb{R}^d
 :::
 
 ::: solution exr:lmkh-lean-eol
-Giả sử không xâu nào là lời giải loại thứ nhất, tức là $\operatorname{pred}(\operatorname{succ}(x)) = x$ với mọi $x$. Khi đó $\operatorname{succ}$ là đơn ánh, vì $\operatorname{succ}(x) = \operatorname{succ}(x')$ cho $x = \operatorname{pred}(\operatorname{succ}(x)) = \operatorname{pred}(\operatorname{succ}(x')) = x'$. Và $\operatorname{succ}$ bỏ sót $0^n$: $\operatorname{succ}(x) = 0^n$ cho $x = \operatorname{pred}(0^n) = 0^n$, và khi đó $\operatorname{succ}(0^n) = 0^n$, điều mà thể hiện loại trừ. Điều này mâu thuẫn với định lý dưới đây, với $V = \{ 0, 1 \}^n$ và điểm $0^n$. Lean 4 với Mathlib chấp nhận tệp này.
+Giả sử không xâu nào là nghiệm loại thứ nhất, tức là $\operatorname{pred}(\operatorname{succ}(x)) = x$ với mọi $x$. Khi đó $\operatorname{succ}$ là đơn ánh, vì $\operatorname{succ}(x) = \operatorname{succ}(x')$ cho $x = \operatorname{pred}(\operatorname{succ}(x)) = \operatorname{pred}(\operatorname{succ}(x')) = x'$. Và $\operatorname{succ}$ bỏ sót $0^n$: $\operatorname{succ}(x) = 0^n$ cho $x = \operatorname{pred}(0^n) = 0^n$, và khi đó $\operatorname{succ}(0^n) = 0^n$, điều mà thể hiện loại trừ. Điều này mâu thuẫn với định lý dưới đây, với $V = \{ 0, 1 \}^n$ và điểm $0^n$. Lean 4 với Mathlib chấp nhận tệp này.
 ```lean
 import Mathlib
 

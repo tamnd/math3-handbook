@@ -10,7 +10,7 @@ Nếu các cân bằng chính xác khó tìm, ta có thể đòi hỏi ít hơn:
 
 ::: definition def:lmkh-epsilon-equilibrium (ε-cân bằng Nash) {lean="none: không dự định nối với Lean"}
 Cho $(A, B)$ là một trò chơi $m \times n$ với các phần tử trong $[0, 1]$, và cho $\varepsilon \ge 0$. Một cặp $(x, y) \in \Delta_m \times \Delta_n$ là một **ε-cân bằng Nash** nếu
-$$ x'^{\mathsf T} A y \le x^{\mathsf T} A y + \varepsilon \quad \text{and} \quad x^{\mathsf T} B y' \le x^{\mathsf T} B y + \varepsilon $$
+$$ x'^{\mathsf T} A y \le x^{\mathsf T} A y + \varepsilon \quad \text{và} \quad x^{\mathsf T} B y' \le x^{\mathsf T} B y + \varepsilon $$
 với mọi $x' \in \Delta_m$ và $y' \in \Delta_n$.
 :::
 
@@ -69,7 +69,7 @@ Cho $(A, B)$ là một trò chơi $n \times n$ với các phần tử trong $[0,
 ::: proof
 Cho $(x^*, y^*)$ là một cân bằng Nash, cân bằng này tồn tại theo @thm:nfix-nash. Cho $v_1 = x^{*\mathsf T} A y^*$ và $v_2 = x^{*\mathsf T} B y^*$. Theo @prop:sgam-support, $(A y^*)_r = v_1$ với mỗi $r \in \operatorname{supp} x^*$, $(A y^*)_i \le v_1$ với mọi $i$, và tương tự $(x^{*\mathsf T} B)_c = v_2$ với $c \in \operatorname{supp} y^*$ và $(x^{*\mathsf T} B)_j \le v_2$ với mọi $j$.
 
-Rút các hàng $r_1, \dots, r_k$ một cách độc lập theo luật $x^*$, và các cột $c_1, \dots, c_k$ một cách độc lập theo luật $y^*$. Cho $\hat x = \frac1k \sum_t e_{r_t}$ và $\hat y = \frac1k \sum_t e_{c_t}$. Với một hàng $i$ cố định, $(A \hat y)_i = \frac1k \sum_t A_{i c_t}$ là trung bình của $k$ biến độc lập trong $[0, 1]$ có kỳ vọng $(A y^*)_i$. Theo @thm:hoeffding với $\varepsilon / 2$,
+Rút các hàng $r_1, \dots, r_k$ một cách độc lập theo phân phối $x^*$, và các cột $c_1, \dots, c_k$ một cách độc lập theo phân phối $y^*$. Cho $\hat x = \frac1k \sum_t e_{r_t}$ và $\hat y = \frac1k \sum_t e_{c_t}$. Với một hàng $i$ cố định, $(A \hat y)_i = \frac1k \sum_t A_{i c_t}$ là trung bình của $k$ biến độc lập trong $[0, 1]$ có kỳ vọng $(A y^*)_i$. Theo @thm:hoeffding với $\varepsilon / 2$,
 $$ \mathbb{P}\big( |(A \hat y)_i - (A y^*)_i| \ge \tfrac{\varepsilon}{2} \big) \le 2 e^{-k \varepsilon^2 / 2} \le 2 n^{-6} , $$
 vì $k \varepsilon^2 / 2 \ge 6 \ln n$. Cùng cận đó đúng với $(\hat x^{\mathsf T} B)_j$ và mỗi cột $j$. Có $2n$ biến cố như vậy, và tổng các xác suất của chúng nhiều nhất là $4 n^{-5} < 1$. Vậy với xác suất dương, không biến cố nào trong số đó xảy ra, và ta cố định một lần rút như vậy.
 
