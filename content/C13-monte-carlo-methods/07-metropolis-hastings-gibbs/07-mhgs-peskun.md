@@ -82,7 +82,7 @@ $$ \langle u, D u \rangle_\pi = -\frac{1}{2} \sum_{x \ne y} \pi(x) D(x, y) \bigl
 because $D(x, y) = P(x, y) - Q(x, y) \ge 0$ for $x \ne y$. So $V$ is nonincreasing on $[0, 1]$, and by Step 1, $\sigma^2(f, P) = 2V(1) - \langle \bar f, \bar f \rangle_\pi \le 2V(0) - \langle \bar f, \bar f \rangle_\pi = \sigma^2(f, Q)$.
 :::
 
-On a general space, Tierney proved the same order for the limit $v(f, P) = \lim_n n^{-1} \operatorname{Var}(\sum_{i=1}^n f(X_i))$ of a stationary chain, for $\pi$-reversible $P \succeq Q$ and $f \in L^2(\pi)$ with $\pi(f) = 0$: the limits exist in $[0, \infty]$, and $v(f, P) \le v(f, Q)$ [@tierney1998, Theorem 4]. We do not prove it here; @exr:mhgs-tierney-peskun follows his proof. Chapter 8 treats the asymptotic variance of general chains in Section 8.8.
+On a general space, Tierney proved the same order for the limit $v(f, P) = \lim_n n^{-1} \operatorname{Var}(\sum_{i=1}^n f(X_i))$ of a stationary chain. Let $P \succeq Q$ be $\pi$-reversible, and let $f \in L^2(\pi)$ with $\pi(f) = 0$. Then the limits exist in $[0, \infty]$, and $v(f, P) \le v(f, Q)$ [@tierney1998, Theorem 4]. We do not prove it here; @exr:mhgs-tierney-peskun follows his proof. Chapter 8 treats the asymptotic variance of general chains in Section 8.8.
 
 ## Metropolis against Barker
 

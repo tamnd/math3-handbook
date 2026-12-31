@@ -15,7 +15,7 @@ $$ \alpha(x, y) = \min\Bigl( 1, \frac{\pi(y)}{\pi(x)} \Bigr) . $$
 The chain of @sec:mhgs-opening is [[random-walk-metropolis|random walk Metropolis]] with the normal step density of the covariance $h^2 I$. In Chapter 6 a density bounded below gave small sets for the AR(1) chain (@prop:gssc-ar1-small). For random walk Metropolis the same idea works, with one more step: the rejections can make the density of $P(x, \cdot)$ small, so we need bounds on $\pi$ too.
 
 ::: proposition prop:mhgs-rwm-irreducible (Random walk Metropolis reaches every set) {lean="none: Mathlib has no Metropolis-Hastings kernel and no small sets"}
-Let $\pi$ be a continuous probability density on $\mathbb{R}^d$ with $\pi(x) > 0$ for all $x$. Let $g$ be a symmetric step density, and let $c > 0$ and $\delta > 0$ be such that $g(z) \ge c$ for $|z| < \delta$. Then random walk Metropolis is $\lambda$-irreducible and aperiodic. Each compact set $K$ is small: if $K \subseteq B(0, \rho_0)$ for a $\rho_0 > 0$, then $K$ is $(m, \varepsilon, \nu)$-small with $m$ the least integer with $m > 4 \rho_0 / \delta$, with $\nu$ the uniform law on $B(0, \rho_0)$ and with some $\varepsilon > 0$.
+Let $\pi$ be a continuous probability density on $\mathbb{R}^d$ with $\pi(x) > 0$ for all $x$. Let $g$ be a symmetric step density, and let $c > 0$ and $\delta > 0$ be such that $g(z) \ge c$ for $|z| < \delta$. Then random walk Metropolis is $\lambda$-irreducible and aperiodic. Each compact set $K$ is small. If $K \subseteq B(0, \rho_0)$ for a $\rho_0 > 0$, then $K$ is $(m, \varepsilon, \nu)$-small with $m$ the least integer with $m > 4 \rho_0 / \delta$, with $\nu$ the uniform law on $B(0, \rho_0)$ and with some $\varepsilon > 0$.
 :::
 
 ::: proof

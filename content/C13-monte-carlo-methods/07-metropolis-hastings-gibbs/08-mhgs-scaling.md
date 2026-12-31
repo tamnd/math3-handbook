@@ -31,7 +31,7 @@ The program computes $a_d(\ell)$ by quadrature against the $\chi^2_d$ density.
 | $2.38$ | $0.2340$ | $0.4449$ | $0.2615$ | $0.2369$ | $0.2343$ | $0.0425$ |
 | $4$ | $0.0455$ | $0.2952$ | $0.0734$ | $0.0482$ | $0.0458$ | $0.0714$ |
 
-The true error is far below the bound. A chain of $20000$ steps in dimension $1000$ with $\ell = 2.38$, started from a draw of $\pi$ with the seed $(2026, 78)$, accepts $0.240$ of its proposals, with a standard error of $0.0031$ by batch means.
+The true error is far below the bound. We start a chain in dimension $1000$ with $\ell = 2.38$ from a draw of $\pi$, with the seed $(2026, 78)$. In $20000$ steps it accepts $0.240$ of its proposals, with a standard error of $0.0031$ by batch means.
 
 ## The diffusion limit
 
