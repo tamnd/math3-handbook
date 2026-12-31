@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-fbck-bounded.py in Vietnamese.
+alt:
+  c24-fbck-bounded: "Các trục, với thời gian t từ 0 tới 2.3 theo chiều ngang và x theo chiều dọc từ -1 tới 3. Một dải được tô bóng phủ từ -1 tới 1. Một đường cong xuất phát từ 0.6 đi xuống tới 0 tại t = 0.92 rồi chạy dọc theo 0. Một đường thẳng xuất phát từ 1 ở lại tại 1, trên cạnh trên của dải. Một đường cong xuất phát từ 1.2 đi lên tới khoảng 2.99 tại t = 2.3."

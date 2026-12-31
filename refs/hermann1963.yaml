@@ -1,0 +1,11 @@
+key: hermann1963
+type: incollection
+authors: [Robert Hermann]
+title: On the accessibility problem in control theory
+booktitle: International Symposium on Nonlinear Differential Equations and Nonlinear Mechanics
+publisher: Academic Press
+year: 1963
+pages: 325-332
+doi: 10.1016/b978-0-12-395651-4.50035-0
+open: false
+note: An early paper on the accessibility problem, the states that a nonlinear control system reaches. Data checked in Crossref and zbMATH.

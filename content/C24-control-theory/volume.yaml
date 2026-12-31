@@ -1,0 +1,20 @@
+code: C24
+title: Control Theory
+slug: control-theory
+level: graduate
+budget: 450
+prerequisites: [N10, C4, P4]
+lean_lib: C24
+chapters:
+  - 01-feedback
+  - 02-controllability
+  - 03-observability
+  - 04-stabilization
+  - 05-lyapunov-control
+  - 06-linear-quadratic-regulator
+  - 07-kalman-filter
+  - 08-frequency-domain
+  - 09-maximum-principle
+  - 10-dynamic-programming
+  - 11-nonlinear-controllability
+  - 12-heat-wave-control
