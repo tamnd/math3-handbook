@@ -1,7 +1,7 @@
 ---
 title: Lũy thừa của một số phức
 source: content/S23-vectors-and-complex-numbers/09-de-moivre/01-powers.md
-source_hash: "c8706997"
+source_hash: "65f879c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Các lũy thừa của $w = \cos 40^\circ + i\sin 40^\circ$. Mỗi lũy thừa q
 :::
 
 ::: remark rem:moivre-spiral
-Theo @eq:moivre-power, $|z^n| = |z|^n$. Nếu $|z| > 1$, các lũy thừa đi ra xa $0$ theo một đường xoắn ốc. Nếu $|z| = 1$, chúng nằm yên trên đường tròn đơn vị. Nếu $|z| < 1$, chúng tiến dần về $0$ (@fig:moivre-spiral).
+Theo @eq:moivre-power, $|z^n| = |z|^n$. Nếu $|z| > 1$, các lũy thừa đi ra xa $0$. Nếu $|z| = 1$, chúng nằm yên trên đường tròn đơn vị. Nếu $|z| < 1$, chúng tiến dần về $0$. Khi $z$ không phải là số thực và $|z| \ne 1$, chúng đi vòng quanh $0$ theo một đường xoắn ốc (@fig:moivre-spiral).
 :::
 
 ::: figure fig:moivre-spiral {fig=s23-moivre-spiral width=0.95}

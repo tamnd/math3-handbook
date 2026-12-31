@@ -31,7 +31,7 @@ Each chapter has the same parts.
 4. Boxes with the name "Pitfall". A pitfall is a mistake that many students make. When you know it, you can look out for it.
 5. Notes. They tell the history of the ideas, and where the ideas go in later books.
 6. A summary, and a table of the new symbols.
-7. Exercises. One star ★ shows a routine exercise, and two stars ★★ show an exercise that needs some thought. Three stars ★★★ show a problem that needs an idea. Four stars ★★★★ show a challenge, often from a competition or a classic book. The solutions to all exercises are at the end of the chapter, and the ★★★ and ★★★★ exercises have a hint before the solution.
+7. Exercises. One star ★ shows a routine exercise, and two stars ★★ show an exercise that needs some thought. Three stars ★★★ show a problem that needs an idea. Four stars ★★★★ show a challenge, often from a competition or a classic book. The solutions are at the end of the chapter, and the ★★★ and ★★★★ exercises have a hint before the solution. In Chapters 5 to 8 these harder exercises have only the hint.
 8. Talk about it. These are questions to talk about with a friend or in a class, and a small project.
 
 ## Proofs

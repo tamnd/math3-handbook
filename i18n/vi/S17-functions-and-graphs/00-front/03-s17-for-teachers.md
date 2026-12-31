@@ -1,7 +1,7 @@
 ---
 title: "Đôi lời gửi thầy cô và cha mẹ"
 source: content/S17-functions-and-graphs/00-front/03-s17-for-teachers.md
-source_hash: "18ae00e5"
+source_hash: "14e6e37b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,11 +28,11 @@ Học sinh đã dùng tính chất phân phối nhiều năm nên chờ đợi m
 
 ### Đọc $f^{-1}$ thành $\frac{1}{f}$
 
-Ký hiệu $f^{-1}$ trông giống một lũy thừa, và trong S15 số mũ $-1$ có nghĩa là một chia cho số đó. Chương 6 cho thấy cả hai hàm số với $f(x) = 2x$: hàm số ngược $f^{-1}(x) = \frac{x}{2}$ và số nghịch đảo $\frac{1}{2x}$, hai hàm này khác nhau tại $x = 1$. Hàm số ngược làm ngược lại việc của cỗ máy; số nghịch đảo là một cỗ máy mới. Hãy yêu cầu học sinh kiểm tra một hàm số ngược bằng cách lấy hợp: $f\left(f^{-1}(x)\right)$ phải trả lại $x$.
+Ký hiệu $f^{-1}$ trông giống một lũy thừa, và trong S15 số mũ $-1$ có nghĩa là một chia cho số đó. Chương 6 cho thấy cả hai hàm số với $f(x) = 2x$: hàm số ngược $f^{-1}(x) = \frac{x}{2}$ và số nghịch đảo $\frac{1}{2x}$, hai hàm này khác nhau tại $x = 4$: các giá trị là 2 và $\frac{1}{8}$. Hàm số ngược làm ngược lại việc của cỗ máy; số nghịch đảo là một cỗ máy mới. Hãy yêu cầu học sinh kiểm tra một hàm số ngược bằng cách lấy hợp: $f\left(f^{-1}(x)\right)$ phải trả lại $x$.
 
 ### Một phép tịnh tiến có vẻ đi sai hướng
 
-Đồ thị của $y = f(x - 2)$ là đồ thị của $y = f(x)$ dịch sang phải 2 đơn vị, không phải sang trái. Chương 2 giải thích điều này bằng một bảng: hàm số mới đạt mỗi giá trị muộn hơn hàm số cũ 2 đơn vị. Chương này cũng chứng minh quy tắc bằng các điểm của đồ thị. Khi một học sinh còn băn khoăn, hãy hỏi đồ thị mới nhận ở đâu giá trị mà đồ thị cũ nhận tại 0.
+Đồ thị của $y = f(x - 2)$ là đồ thị của $y = f(x)$ dịch sang phải 2 đơn vị, không phải sang trái. Chương 2 giải thích điều này bằng một chiếc đèn được bật muộn hơn: hàm số mới đạt mỗi giá trị muộn hơn hàm số cũ 2 đơn vị. Chương này cũng chứng minh quy tắc bằng các điểm của đồ thị. Khi một học sinh còn băn khoăn, hãy hỏi đồ thị mới nhận ở đâu giá trị mà đồ thị cũ nhận tại 0.
 
 ### Giản ước một nhân tử chung và làm mất một lỗ hổng
 

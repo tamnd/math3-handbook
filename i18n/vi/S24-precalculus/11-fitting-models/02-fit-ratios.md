@@ -1,7 +1,7 @@
 ---
 title: "Tỉ số không đổi và đồ thị nửa lôgarit"
 source: content/S24-precalculus/11-fitting-models/02-fit-ratios.md
-source_hash: "59ab0976"
+source_hash: "7381b73a"
 translator: agent
 reviewed_by: ""
 ---
@@ -91,7 +91,7 @@ Tỉ số của các nhiệt độ là $0.884$, $0.884$, $0.896$, $0.894$, $0.90
 $$ m = \frac{1.423 - 1.845}{30} = -0.0141 \text{ mỗi phút}, $$
 nên $b = 10^{-0.0141} = 0.968$. Phần vượt quá mất 3.2 phần trăm của chính nó mỗi phút, và chu kỳ bán rã của nó là $\frac{0.301}{0.0141} = 21$ phút. Mô hình là
 $$ T = 20 + 70 \cdot 0.968^t. $$
-Tại $t = 15$ nó cho $63.1$ độ, đúng giá trị đo được.
+Tại $t = 15$ nó cho $63.0$ độ, gần với giá trị đo được $63.1$.
 :::
 
 @fig:fit-cooling cho thấy vì sao mức nền quan trọng. Lôgarit của $T - 20$ nằm trên một đường thẳng, còn lôgarit của $T$ thì cong.

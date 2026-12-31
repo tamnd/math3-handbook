@@ -1,0 +1,12 @@
+key: monderershapley1996
+type: article
+authors: [Dov Monderer, Lloyd S. Shapley]
+title: Potential Games
+journal: Games and Economic Behavior
+volume: 14
+number: 1
+year: 1996
+pages: 124-143
+doi: 10.1006/game.1996.0044
+open: false
+note: Defines ordinal, weighted and exact potentials. Lemma 2.5 shows that a finite game has the finite improvement property if and only if it has a generalized ordinal potential. Theorem 3.1 shows, after Rosenthal, that every congestion game is a potential game, and Theorem 3.2 that every finite potential game is isomorphic to a congestion game.

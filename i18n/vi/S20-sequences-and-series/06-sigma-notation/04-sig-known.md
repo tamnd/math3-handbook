@@ -1,7 +1,7 @@
 ---
 title: "Những tổng bạn đã biết"
 source: content/S20-sequences-and-series/06-sigma-notation/04-sig-known.md
-source_hash: "b2c8c79d"
+source_hash: "9edf1d21"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Với $n$ nào thì $\sum_{k=1}^{n} (2k + 3) = 165$? Theo các quy tắc, tổng
 Với tổng 160, phương trình là $n^2 + 4n - 160 = 0$, với các nghiệm $-2 \pm \sqrt{164}$. Chúng không phải là số tự nhiên, nên không có $n$ nào cho tổng 160. Các tổng nhảy từ 140 khi $n = 10$ lên 165 khi $n = 11$.
 :::
 
-Bảng chưa có dòng nào cho $\sum k^2$ hay $\sum k^3$. Chương 9 sẽ tìm các tổng này. Khi đó các quy tắc cho ta tổng của mọi đa thức theo $k$.
+Bảng chưa có dòng nào cho $\sum k^2$ hay $\sum k^3$. Chương 9 sẽ tìm các tổng này. Khi đó các quy tắc cho ta tổng của mọi đa thức theo $k$ có bậc không quá 3.
 
 ::: check chk:sig-known
 1. Tính $\sum_{k=1}^{40} (5k - 2)$.

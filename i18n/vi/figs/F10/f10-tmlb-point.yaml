@@ -1,0 +1,5 @@
+# The labels of figs/F10/f10-tmlb-point.py in Vietnamese.
+'(a)~a cover of $U$ and the point $p$': '(a)~một phủ của $U$ và điểm $p$'
+'(b)~the fiber $F$ and a lift of $*$': '(b)~thớ $F$ và một phép nâng của $*$'
+alt:
+  f10-tmlb-point: "Hai khung. Bên trái: ba khoảng mở vẽ thành các thanh, U từ 0 đến 3 ở trên cùng, rồi U 1 từ 0 đến 2 và U 2 từ 1 đến 3, với một chấm tại điểm p bằng 0,5. Bên phải: các thớ, một tập có một phần tử tại U và tại U 1 và tập rỗng tại U 2, với các mũi tên từ các thớ tại U 1 và U 2 đến thớ tại U; mũi tên từ U 1 gửi ngôi sao đến ngôi sao và được vẽ bằng màu nhấn."

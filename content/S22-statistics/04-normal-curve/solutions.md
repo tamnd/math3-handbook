@@ -85,7 +85,7 @@ Take the area from 189.5 to 210.5. The ends have $z = \pm\frac{10.5}{10} = \pm 1
 
 (b) Within one standard deviation, from 14.52 to 25.48, lie the 8 values from 15 to 24: 80%. Within two, from 9.05 to 30.95, lie 9 values: 90%. The rule predicts 68% and 95%.
 
-(c) With 10 values, one value moves a percent by 10, so the comparison says little. The value 33 lies far from the others, and the other nine values are roughly symmetric about 19.5. We cannot decide; we need more data.
+(c) With 10 values, one value moves a percent by 10, so the comparison says little. The value 33 lies far from the others, and the other nine values are roughly symmetric about 18.5. We cannot decide; we need more data.
 :::
 
 ::: solution exr:nor-rule-reverse

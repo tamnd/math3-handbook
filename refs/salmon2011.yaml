@@ -1,0 +1,11 @@
+key: salmon2011
+type: inproceedings
+authors: [John K. Salmon, Mark A. Moraes, Ron O. Dror, David E. Shaw]
+title: "Parallel random numbers: as easy as 1, 2, 3"
+booktitle: Proceedings of the 2011 International Conference for High Performance Computing, Networking, Storage and Analysis (SC '11)
+publisher: ACM
+year: 2011
+pages: 1-12
+doi: 10.1145/2063384.2063405
+open: false
+note: Counter-based generators, among them Philox and Threefry, which pass the BigCrush battery of TestU01.

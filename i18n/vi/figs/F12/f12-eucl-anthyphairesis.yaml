@@ -1,0 +1,7 @@
+# The labels of figs/F12/f12-eucl-anthyphairesis.py in Vietnamese.
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$\sqrt{2}$': '$\sqrt{2}$'
+alt:
+  f12-eucl-anthyphairesis: "Một hình chữ nhật có chiều rộng là căn bậc hai của 2 và chiều cao là 1, được cắt thành các hình vuông. Một hình vuông cạnh 1 lấp đầy phần bên trái. Phần còn lại là một dải có chiều rộng căn bậc hai của 2 trừ 1; nó chứa hai hình vuông có cạnh bằng chiều rộng đó, hình này nằm trên hình kia. Phần còn lại nhỏ chứa hai hình vuông nhỏ hơn, và phần còn lại tiếp theo chứa hai hình vuông nhỏ hơn nữa. Mỗi hình vuông, trừ hai hình nhỏ nhất, mang số thứ tự của bước, và còn thừa lại một hình chữ nhật nhỏ."

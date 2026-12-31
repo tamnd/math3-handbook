@@ -79,7 +79,7 @@ $A_d = e^{a h}$. For $a \ne 0$, $B_d = \int_0^h e^{a s} \, ds = (e^{a h} - 1) / 
 
 ::: solution exr:fbck-pendulum
 With $x = (\theta, \theta')$ the system is $x_1' = x_2$, $x_2' = -(g / \ell) \sin x_1 - c x_2 + u$. Both points are rest points for $u = 0$, and $B = (0, 1)^T$ at both. The derivative of $-(g / \ell) \sin x_1$ is $-(g / \ell) \cos x_1$, which is $-g / \ell$ at $0$ and $g / \ell$ at $\pi$. So
-$$ A_{\mathrm{bottom}} = \begin{bmatrix} 0 & 1 \\ -g / \ell & -c \end{bmatrix} , \qquad A_{\mathrm{top}} = \begin{bmatrix} 0 & 1 \\ g / \ell & -c \end{bmatrix} . $$
+$$ A_{\text{bottom}} = \begin{bmatrix} 0 & 1 \\ -g / \ell & -c \end{bmatrix} , \qquad A_{\text{top}} = \begin{bmatrix} 0 & 1 \\ g / \ell & -c \end{bmatrix} . $$
 The characteristic polynomial at the top is $\lambda^2 + c \lambda - g / \ell$. The product of its roots is $-g / \ell < 0$, so the roots are real with opposite signs, and one is positive.
 :::
 

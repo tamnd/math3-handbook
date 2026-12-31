@@ -1,0 +1,10 @@
+# The labels of figs/F12/f12-eucl-descent.py in Vietnamese.
+'$A$': '$A$'
+'$B$': '$B$'
+'$C$': '$C$'
+'$D$': '$D$'
+'$E$': '$E$'
+'$F$': '$F$'
+'$G$': '$G$'
+alt:
+  f12-eucl-descent: "Một hình vuông ABCD với đường chéo AC. Điểm E trên AC có AE bằng cạnh AB. Một đoạn thẳng đi từ E, vuông góc với AC, gặp cạnh BC tại F. Một hình vuông nhỏ được tô màu CEFG có cạnh EC và đường chéo CF; góc G của nó nằm ngoài hình vuông lớn. Các dấu bằng nhau cho thấy BF, FE và EC bằng nhau."

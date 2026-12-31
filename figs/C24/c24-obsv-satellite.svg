@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.05pt" height="183.67pt" viewBox="0 0 190.05 183.67">
-<!-- figure c24-obsv-satellite from figs/C24/c24-obsv-satellite.py, function satellite; no label -->
-<metadata id="m3-figure">{"name": "c24-obsv-satellite", "source": "figs/C24/c24-obsv-satellite.py", "function": "satellite", "labels": [], "sha256": "cf3f7f8afd941d06cb52688764f6c4faa896c77242b837d85bc2bef2725d453e", "alt": "A circle of radius 1 about a small disc, the Earth, at the centre. A point P on the circle marks the planned position. A second point Q lies a little outside the circle and a little further counterclockwise. A thin line goes from the Earth to P and a line goes from the Earth to Q, and the angle between them is marked s. The short piece of the line to Q between the circle and Q is marked r. An arrow on the circle, marked omega, shows the direction of the motion."}</metadata>
+<!-- figure c24-obsv-satellite from figs/C24/c24-obsv-satellite.py, function satellite; fig:obsv-satellite -->
+<metadata id="m3-figure">{"name": "c24-obsv-satellite", "source": "figs/C24/c24-obsv-satellite.py", "function": "satellite", "labels": ["fig:obsv-satellite"], "sha256": "cf3f7f8afd941d06cb52688764f6c4faa896c77242b837d85bc2bef2725d453e", "alt": "A circle of radius 1 about a small disc, the Earth, at the centre. A point P on the circle marks the planned position. A second point Q lies a little outside the circle and a little further counterclockwise. A thin line goes from the Earth to P and a line goes from the Earth to Q, and the angle between them is marked s. The short piece of the line to Q between the circle and Q is marked r. An arrow on the circle, marked omega, shows the direction of the motion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

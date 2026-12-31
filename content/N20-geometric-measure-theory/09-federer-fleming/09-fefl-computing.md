@@ -17,7 +17,7 @@ Take a box in $\mathbb{R}^{m+1}$ that is cut into unit cubes $s$ with facets $e$
 2. The function is piecewise linear and bounded below, so it has a minimum at some real $y$. For $t \in [0, 1)$ let $y^t_s$ be the largest whole number that is at most $y_s + t$. Each facet lies in at most two cubes, and then with opposite signs. So $(c + Dy)_e = \pm (a - b)$, where $a = y_s \pm c_e$ and $b = y_{s'}$, or $b = 0$. Because $c_e$ is whole, $(c + Dy^t)_e = \pm (a^t - b^t)$. For all $t$ this difference has the same sign or is $0$, and its mean over $t$ is $\pm (a - b)$. So the mean over $t$ of the masses of $c + Dy^t$ is the mass of $c + Dy$. Hence some $y^t$ is as good as $y$.
 :::
 
-The form $w$ is a calibration on the grid. The condition $D^{\mathsf T} w = 0$ says that it is closed, and $|w_e| \le 1$ is its comass. In part 2 each row of $D$ has at most one entry $1$ and one entry $-1$. Such a matrix is *totally unimodular*: each square block has the determinant $0$ or $\pm 1$ (@exr:fefl-unimodular).
+The form $w$ is a calibration on the grid. The condition $D^{\mathsf T} w = 0$ says that it is closed, and $|w_e| \le 1$ says that its comass is at most $1$. In part 2 each row of $D$ has at most one entry $1$ and one entry $-1$. Such a matrix is *totally unimodular*: each square block has the determinant $0$ or $\pm 1$ (@exr:fefl-unimodular).
 
 ::: algorithm alg:fefl-lp (Least mass by a linear program)
 Input: $D$ and a whole chain $c$. Output: a chain $c + Dy$ of least mass, and a form $w$ that proves it.

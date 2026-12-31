@@ -55,7 +55,7 @@ A sample of 5 apples has the masses 152, 160, 147, 171 and 155 g. Find the sampl
 :::
 
 ::: exercise exr:sdv-ozone-k {level=2}
-The ozone readings have the mean 42.1 ppb and the SD 32.8 ppb. The highest reading is 168 ppb. How many SDs above the mean is it? What does the inequality of Chebyshev say about the number of readings at least this far from the mean, among the 116?
+The ozone readings have the mean 42.13 ppb and the SD 32.85 ppb. The highest reading is 168 ppb. How many SDs above the mean is it? What does the inequality of Chebyshev say about the number of readings at least this far from the mean, among the 116?
 :::
 
 ::: exercise exr:sdv-two-groups {level=3}

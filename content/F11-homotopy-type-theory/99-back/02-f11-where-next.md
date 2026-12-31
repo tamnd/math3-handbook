@@ -22,7 +22,7 @@ Chapter 8 found the free group as the loops of a bouquet of circles, and Chapter
 
 ## F6 Category Theory
 
-Chapter 11 defined categories with a type of objects, and asked that isomorphic objects be equal. The book F6 Category Theory does the classical theory: functors, natural transformations, adjunctions and the lemma of Yoneda. It is not one of the books that this book needs. Read it with Chapter 11 at hand, and ask at each definition what univalence changes.
+Chapter 11 defined precategories with a type of objects, and studied the univalent ones, in which isomorphic objects are equal. The book F6 Category Theory does the classical theory: functors, natural transformations, adjunctions and the lemma of Yoneda. It is not one of the books that this book needs. Read it with Chapter 11 at hand, and ask at each definition what univalence changes.
 
 ## Other books
 

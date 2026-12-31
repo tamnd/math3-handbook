@@ -1,0 +1,13 @@
+key: vandenbergjaquette2018
+type: article
+authors: [Jan Bouwe van den Berg, Jonathan Jaquette]
+title: "A proof of Wright's conjecture"
+journal: Journal of Differential Equations
+volume: 264
+number: 12
+year: 2018
+pages: 7412-7462
+doi: 10.1016/j.jde.2018.02.018
+arxiv: "1704.00029"
+open: true
+note: Proves Wright's conjecture (Theorem 1.5 of the arXiv version) that for 0 < a <= pi/2 every solution of y'(t) = -a y(t - 1)(1 + y(t)) with y > -1 tends to 0. The proof joins a computer-assisted estimate near pi/2 to earlier work of Wright and of Banhelyi, Csendes, Krisztin and Neumaier.

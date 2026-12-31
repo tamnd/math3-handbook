@@ -19,7 +19,7 @@ Let $\lambda \in \mathbb{C}$. These statements are equivalent:
 
 (c) The number $\lambda$ is an eigenvalue of $A_N$.
 
-Each $z$ as in (b) lies in $N_{\mathbb{C}}$, and $N_{\mathbb{C}}$ is the complex kernel of $\mathcal{O}(C, A)$. The pair $(C, A)$ is observable if and only if no eigenvector of $A$, real or complex, lies in $\ker C$, that is, if and only if the matrix in (a) has the rank $n$ for each eigenvalue $\lambda$ of $A$.
+Each $z$ as in (b) lies in $N_{\mathbb{C}}$, and $N_{\mathbb{C}}$ is the complex kernel of $\mathcal{O}(C, A)$. The pair $(C, A)$ is observable if and only if no eigenvector of $A$, real or complex, lies in $\ker C$. Equivalently, the matrix in (a) has the rank $n$ for each eigenvalue $\lambda$ of $A$.
 :::
 
 ::: proof
@@ -32,7 +32,7 @@ The complex kernel. Let $z = v + iw$ with real $v$ and $w$. The matrix $\mathcal
 The last statement. By @thm:obsv-kalman, $(C, A)$ is observable if and only if $d = 0$. If $d \ge 1$, the characteristic polynomial of $A_N$ has a complex zero $\lambda$, and (c) gives an eigenvector of $A$ in $\ker C$. If $d = 0$, then $A_N$ has no eigenvalue, and by (c) no eigenvector of $A$ lies in $\ker C$. An eigenvector in $\ker C$ for $\lambda$ is a vector as in (b), so it exists exactly when the rank in (a) is less than $n$.
 :::
 
-By @thm:obsv-duality the proposition is also the test of Hautus for controllability (@thm:ctrb-hautus), applied to the dual pair $(A^{\mathsf T}, C^{\mathsf T})$: a row vector $q$ with $q A^{\mathsf T} = \lambda q$ and $q C^{\mathsf T} = 0$ is the transpose of a vector $z$ as in (b). The proof above gives more: the eigenvalues of rank loss are the eigenvalues of $A_N$, the motions that the output cannot see.
+By @thm:obsv-duality the proposition is also the test of Hautus (@thm:ctrb-hautus) for the dual pair $(A^{\mathsf T}, C^{\mathsf T})$. The proof above gives more: the eigenvalues of rank loss are the eigenvalues of $A_N$, the motions that the output cannot see.
 
 ## Detectability
 
@@ -40,7 +40,7 @@ By @thm:obsv-duality the proposition is also the test of Hautus for controllabil
 The pair $(C, A)$ is detectable if each solution of $x' = Ax$ with $Cx(t) = 0$ for all $t \ge 0$ satisfies $x(t) \to 0$ as $t \to \infty$. This property is the **detectability** of the pair.
 :::
 
-For the system @eq:obsv-system the condition reads: $u = 0$ and $y = 0$ on $[0, \infty)$ imply $x(t) \to 0$. Each observable pair is detectable, because then $y = 0$ forces $x^0 = 0$. A detectable pair can still hide motions, but only motions that die out by themselves. Then an estimate of the state, built from the output, can still converge, and the next chapters use this.
+For the system @eq:obsv-system the condition reads: $u = 0$ and $y = 0$ on $[0, \infty)$ imply $x(t) \to 0$. Each observable pair is detectable, because then $y = 0$ forces $x^0 = 0$. A detectable pair can still hide motions, but only motions that die out by themselves.
 
 ::: theorem thm:obsv-detectable (Detectability by eigenvalues) {lean="none: no Lean tie is planned"}
 These statements are equivalent:
@@ -69,10 +69,8 @@ Take the state $x = (x_1, x_2, x_3, x_4)$ with $x_1'' = -x_1$, $x_3'' = -x_3$, $
 $$ \mathcal{O}(C, A) = \begin{bmatrix} 1 & 0 & 1 & 0 \\ 0 & 1 & 0 & 1 \\ -1 & 0 & -1 & 0 \\ 0 & -1 & 0 & -1 \end{bmatrix} , $$
 with the rank $2$. Its kernel $N$ has the basis $v_1 = (1, 0, -1, 0)$ and $v_2 = (0, 1, 0, -1)$, the motions against each other. Since $A v_1 = -v_2$ and $A v_2 = v_1$,
 $$ A_N = \begin{bmatrix} 0 & 1 \\ -1 & 0 \end{bmatrix} , $$
-with the eigenvalues $\pm i$. The vector $z = v_1 + i v_2 = (1, i, -1, -i)$ satisfies $Az = iz$ and $Cz = 0$. The matrix of @prop:obsv-hautus has the rank $3$ at $\lambda = \pm i$, and the pair is not observable. The real parts of $\pm i$ are $0$, so by @thm:obsv-detectable the pair is not detectable either. Indeed $x_1 = \cos t$, $x_3 = -\cos t$ gives $y = 0$ and does not die out.
+with the eigenvalues $\pm i$. The vector $z = v_1 + i v_2 = (1, i, -1, -i)$ satisfies $Az = iz$ and $Cz = 0$. The matrix of @prop:obsv-hautus has the rank $3$ at $\lambda = \pm i$, and the pair is not observable. The real parts of $\pm i$ are $0$, so by @thm:obsv-detectable the pair is not detectable either.
 :::
-
-The example also shows why the test needs complex vectors. Here $A$ has no real eigenvector, because its eigenvalues $\pm i$ are not real. A test that looks only at real eigenvectors in $\ker C$ finds none, and it would call the pair observable.
 
 ::: example ex:obsv-friction (A detectable pair that is not observable)
 Now let the second mass have friction, $x_3'' = -x_3 - x_3'$, and let the sensor measure only $y = x_1$. Then $A$ has the blocks $J$ and $\begin{bmatrix} 0 & 1 \\ -1 & -1 \end{bmatrix}$ on its diagonal, and $C = e_1^{\mathsf T}$. The rows $C$, $CA$, $CA^2$, $CA^3$ are $e_1^{\mathsf T}$, $e_2^{\mathsf T}$, $-e_1^{\mathsf T}$, $-e_2^{\mathsf T}$, so the rank is $2$ and $N$ is the span of $e_3$ and $e_4$. On $N$ the matrix is $A_N = \begin{bmatrix} 0 & 1 \\ -1 & -1 \end{bmatrix}$, with the characteristic polynomial $\lambda^2 + \lambda + 1$ and the eigenvalues $(-1 \pm i\sqrt{3})/2$. Their real parts are $-1/2$, so the pair is detectable and not observable. The sensor never sees the second mass, but that mass comes to rest by itself.

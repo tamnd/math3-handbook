@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S13-data-and-chance/09-trees-tables/notes.md
-source_hash: "f73dee6e"
+source_hash: "8b7d0437"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bạn có biết? Văn bản của Galileo không được in khi ông còn số
 
 ## Kiến thức này dẫn tới đâu
 
-Chương 10 dùng bảng và sơ đồ cây để quyết định một trò chơi có công bằng hay không. Trong @ex:tre-no-multiply, ta đã nhân $\tfrac{2}{3}$ với $\tfrac{1}{2}$, xác suất được thẻ đỏ thứ hai khi thẻ thứ nhất đã ở ngoài. Một tập sau gọi đây là xác suất có điều kiện, và chỉ ra rằng các xác suất dọc theo mọi đường đi của sơ đồ cây được nhân với nhau, kể cả khi các giai đoạn phụ thuộc vào nhau. Một tập sau về phép đếm dùng quy tắc nhân để đếm các cách sắp xếp, các mã và các cách chọn thuộc nhiều loại.
+Chương 10 dùng bảng và sơ đồ cây để quyết định một trò chơi có công bằng hay không. Trong @ex:tre-no-multiply, tích đúng là $\tfrac{2}{3}$ nhân với $\tfrac{1}{2}$, và $\tfrac{1}{2}$ là xác suất được thẻ đỏ thứ hai khi thẻ thứ nhất đã ở ngoài. Một tập sau gọi đây là xác suất có điều kiện, và chỉ ra rằng các xác suất dọc theo mọi đường đi của sơ đồ cây được nhân với nhau, kể cả khi các giai đoạn phụ thuộc vào nhau. Một tập sau về phép đếm dùng quy tắc nhân để đếm các cách sắp xếp, các mã và các cách chọn thuộc nhiều loại.
 
 ## Sách tham khảo
 

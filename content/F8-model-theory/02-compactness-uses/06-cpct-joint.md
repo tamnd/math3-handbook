@@ -16,6 +16,9 @@ for each $\mathcal{L}$-formula $\varphi(x)$ and each finite tuple $a$ in $A$. Th
 The assumption says that the inclusion of $A$ in $N$ is a partial elementary map from $\mathfrak{M}$ to $\mathfrak{N}$ (@def:mstr-partial-elementary). So @thm:mstr-extend-map gives $\mathfrak{K}$ and $g$. The four steps of the method are in the proof of that theorem. If $\mathfrak{A} \preccurlyeq \mathfrak{M}$ and $\mathfrak{A} \preccurlyeq \mathfrak{N}$, then both sides of the equivalence say $\mathfrak{A} \models \varphi(a)$.
 :::
 
+::: lean thm:cpct-amalgamation
+:::
+
 @fig:cpct-amalgam shows the form in which we use the theorem most. If embeddings of $\mathfrak{A}$ are given in place of inclusions, rename the elements.
 
 ::: figure fig:cpct-amalgam {fig=f8-cpct-amalgam width=0.6}
@@ -48,6 +51,9 @@ We repeat the proof of @thm:mstr-extend-map and look at the languages.
 By compactness $\Sigma$ has a model. We can take its reduct to $\mathcal{L}_2$ as an elementary extension $\mathfrak{N}'$ of $\mathfrak{N}$, and $g(m)$ is the value of $d_m$. Since $\Sigma$ contains $\varphi(d_m)$ or $\neg \varphi(d_m)$ for each $\mathcal{L}_0$-formula, $g$ is $\mathcal{L}_0$-elementary.
 :::
 
+::: lean lem:cpct-two-languages
+:::
+
 ::: theorem thm:cpct-robinson (Robinson's joint consistency theorem)
 Let $T_1$ be an $\mathcal{L}_1$-theory and $T_2$ an $\mathcal{L}_2$-theory, and let each of them have a model. Let $T_0$ be a complete theory in $\mathcal{L}_0 = \mathcal{L}_1 \cap \mathcal{L}_2$ with $T_1 \models T_0$ and $T_2 \models T_0$. Then $T_1 \cup T_2$ has a model.
 :::
@@ -61,6 +67,9 @@ $$ M_0 \xrightarrow{g_0} N_1 \xrightarrow{h_0} M_1 \xrightarrow{g_1} N_2 \xright
 The $\mathfrak{M}_i$ form an elementary chain in the language $\mathcal{L}_1$, and the $\mathfrak{N}_i$ one in $\mathcal{L}_2$. Let $\mathfrak{M}$ and $\mathfrak{N}$ be the unions. By @thm:mstr-elementary-chain, $\mathfrak{M}$ is a model of $T_1$ and $\mathfrak{N}$ is a model of $T_2$. For $m \in M_i$ we have $g_{i + 1}(m) = g_{i + 1}(h_i(g_i(m))) = g_i(m)$. So the $g_i$ together are one map $g \colon M \to N$. It is onto, since $n \in N_{i + 1}$ is the value of $g_{i + 1}$ at $h_i(n)$. Each $g_i$ is injective and keeps the symbols of $\mathcal{L}_0$. So $g$ is an isomorphism between the reducts to $\mathcal{L}_0$.
 
 Now give each symbol of $\mathcal{L}_2$ that is not in $\mathcal{L}_1$ the meaning on $M$ that it has on $N$, moved by $g^{-1}$. The result is a structure for $\mathcal{L}_1 \cup \mathcal{L}_2$. Its reduct to $\mathcal{L}_1$ is $\mathfrak{M}$, and its reduct to $\mathcal{L}_2$ is isomorphic to $\mathfrak{N}$ by $g$. So it is a model of $T_1 \cup T_2$.
+:::
+
+::: lean thm:cpct-robinson
 :::
 
 The single maps $g_i$ need not be onto. Only the back and forth between the two chains makes the union onto.

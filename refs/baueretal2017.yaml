@@ -1,0 +1,14 @@
+key: baueretal2017
+type: chapter
+authors: [Andrej Bauer, Jason Gross, Peter LeFanu Lumsdaine, Michael Shulman, Matthieu Sozeau, Bas Spitters]
+last_names: [Bauer, Gross, Lumsdaine, Shulman, Sozeau, Spitters]
+title: "The HoTT library: a formalization of homotopy type theory in Coq"
+booktitle: Proceedings of the 6th ACM SIGPLAN Conference on Certified Programs and Proofs (CPP 2017)
+publisher: ACM
+pages: 164-172
+year: 2017
+doi: 10.1145/3018610.3018615
+arxiv: "1610.04591"
+url: https://arxiv.org/abs/1610.04591
+open: true
+note: Describes the HoTT library for Coq, with univalence, higher inductive types and synthetic homotopy theory.

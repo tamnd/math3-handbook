@@ -55,7 +55,7 @@ A triangle with sides twice as long does not have twice the area. Both the base 
 :::
 
 ::: remark rem:smr-polygons-area (Other similar figures)
-Every polygon can be cut into triangles by diagonals from one vertex. If two polygons are similar with the ratio $k$, the matching triangles are similar with the ratio $k$ too, so each area changes by $k^2$, and so does the sum. For solids the same idea gives $k^3$: a cube with twice the edge is made of $2^3 = 8$ cubes of the original size.
+Every polygon can be cut into triangles by diagonals (@rem:ara-diagonal). If two polygons are similar with the ratio $k$, the matching triangles are similar with the ratio $k$ too, so each area changes by $k^2$, and so does the sum. For solids the same idea gives $k^3$: a cube with twice the edge is made of $2^3 = 8$ cubes of the original size.
 :::
 
 ::: check chk:smr-area

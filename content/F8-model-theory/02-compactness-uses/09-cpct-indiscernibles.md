@@ -12,6 +12,9 @@ $$ \mathfrak{M} \models \varphi(a_{i_1}, \dots, a_{i_n}) \iff \mathfrak{M} \mode
 for all $n$, all $\mathcal{L}(A)$-formulas $\varphi(x_1, \dots, x_n)$, and all $i_1 < \dots < i_n$ and $j_1 < \dots < j_n$ in $I$. Without "over $A$" we mean $A = \emptyset$.
 :::
 
+::: lean def:cpct-indiscernible
+:::
+
 The formula $x_1 = x_2$ shows that the members are all equal or all different. A constant sequence is indiscernible, but not interesting. The definition compares only tuples in increasing order. If the equivalence holds for all tuples of different indices, we say that the sequence is *indiscernible in each order*.
 
 ::: example ex:cpct-indiscernibles (Three examples and one failure)
@@ -28,6 +31,9 @@ The last example shows that we must go to an elementary extension.
 
 ::: theorem thm:cpct-indiscernibles (Indiscernible sequences exist)
 Let $\mathfrak{M}$ be an $\mathcal{L}$-structure, $A \subseteq M$, $(b_n)_{n \in \mathbb{N}}$ a sequence in $M$, and $I$ a linear order. Then there are an elementary extension $\mathfrak{N}$ of $\mathfrak{M}$ and a sequence $(a_i)_{i \in I}$ in $N$ that is indiscernible over $A$, with the following property. If an $\mathcal{L}(A)$-formula $\varphi$ is true in $\mathfrak{M}$ of $(b_{m_1}, \dots, b_{m_n})$ for all $m_1 < \dots < m_n$, then it is true in $\mathfrak{N}$ of $(a_{i_1}, \dots, a_{i_n})$ for all $i_1 < \dots < i_n$ in $I$.
+:::
+
+::: lean thm:cpct-indiscernibles
 :::
 
 In particular, if the $b_n$ are different, then so are the $a_i$.

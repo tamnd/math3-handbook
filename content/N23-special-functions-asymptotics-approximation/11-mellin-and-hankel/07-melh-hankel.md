@@ -6,9 +6,12 @@ title: The Hankel transform
 
 By @thm:bsfn-radial-fourier the Fourier transform of a function of $|x|$ in $\mathbb{R}^d$ is an integral over $(0, \infty)$ with the kernel $J_{d/2-1}$. We now study this kernel for every order $\nu > -1$, without a dimension behind it.
 
-::: definition def:melh-hankel (Hankel transform) {lean="none: Mathlib has the Bessel functions as Complex.besselJ but no Hankel transform"}
+::: definition def:melh-hankel (Hankel transform)
 Let $\nu > -1$ be real, and let $f \colon (0, \infty) \to \mathbb{C}$ be continuous with compact support in $(0, \infty)$. The **Hankel transform** of order $\nu$ of $f$ is
 $$ \mathcal{H}_\nu f(y) = \int_0^\infty f(x) \, J_\nu(xy) \, x \, dx \qquad (y > 0) . $$ {#eq:melh-hankel}
+:::
+
+::: lean def:melh-hankel
 :::
 
 We use the same formula for other functions if the integral converges absolutely. The natural space is $L^2((0, \infty), x \, dx)$ with $\langle f, g \rangle = \int_0^\infty \overline{f(x)} \, g(x) \, x \, dx$. For $\nu = \frac d2 - 1$ the factor $x$ is what is left of the volume in $\mathbb{R}^d$. Some books take the kernel $\sqrt{xy} \, J_\nu(xy)$ and the measure $dx$ instead, which is the same operator for the function $\sqrt x \, f(x)$.

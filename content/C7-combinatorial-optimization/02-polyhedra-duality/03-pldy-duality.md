@@ -16,7 +16,7 @@ where $x$ is a column and $y$ is a row. It holds when one of the two sides is fi
 
 ## All forms
 
-::: proposition prop:pldy-duality (Duality for all forms) {lean="none: C4 has the duality theorem for the standard form"}
+::: proposition prop:pldy-duality (Duality for all forms)
 Let the *primal* program be to maximize $cx$, where each row $i$ is one of $a_i x \le b_i$, $a_i x = b_i$, $a_i x \ge b_i$, and each unknown $x_j$ is nonnegative, free or nonpositive. Let the *dual* program be to minimize $yb$ with these rules:
 
 1. the unknown $y_i$ is nonnegative if row $i$ has $\le$, free if it has $=$, and nonpositive if it has $\ge$;
@@ -31,6 +31,9 @@ Write all conditions of the primal as inequalities $A'x \le b'$ with the sign $\
 The main form gives the dual: minimize $y'b'$ subject to $y' \ge 0$ and $y'A' = c$. Let $y_i$ be the multiplier of row $i$ if the row has $\le$. Let $y_i$ be the negative of the multiplier if the row has $\ge$, and the difference of the two multipliers if it is an equation. This gives the signs of rule 1, and each $y_i$ with such a sign comes from multipliers $y' \ge 0$. The rows for the signs of $x$ have the right side 0. So $y'b' = yb$. Let $v_j \ge 0$ be the multiplier of the row for the sign of $x_j$. Column $j$ of $y'A' = c$ is
 $$ yA_j - v_j = c_j \ \text{ if } x_j \ge 0, \qquad yA_j = c_j \ \text{ if } x_j \text{ is free}, \qquad yA_j + v_j = c_j \ \text{ if } x_j \le 0 . $$
 A number $v_j \ge 0$ with this property exists exactly when rule 2 holds. So the two dual programs have the same feasible values. The claims now follow from @prop:lpsx-weak-duality, @thm:lpsx-duality and @prop:lpsx-four-cases for the main form. If one program is unbounded, a feasible point of the other one would give a bound.
+:::
+
+::: lean prop:pldy-duality
 :::
 
 Both programs can be infeasible. For example, maximize $x$ subject to $0 \cdot x \le -1$. The dual constraint $0 \cdot y = 1$ is impossible too.
@@ -57,7 +60,7 @@ The relaxation of Section 2.1 has rows with $\le$ and unknowns $x \ge 0$. So its
 
 When does a system have no solution? A sum of its rows can give a contradiction such as $0 \le -1$. The lemma of Farkas says that this is the only way to fail. Each form of a system has its own form of the lemma.
 
-::: theorem thm:pldy-farkas (Lemma of Farkas, three forms) {lean="none: Mathlib has the version for cones, ProperCone.hyperplane_separation"}
+::: theorem thm:pldy-farkas (Lemma of Farkas, three forms)
 Let $A$ be a real matrix and $b$ a real column.
 
 1. $Ax = b$ has a solution $x \ge 0$ if and only if $yb \ge 0$ for each $y$ with $yA \ge 0$.
@@ -73,6 +76,9 @@ Part 1 is @thm:cvxs-farkas, and part 2 is @cor:cvxs-farkas-inequalities. For par
 Now let $A$ and $b$ be rational. Let a system $Ax = b$, $x \ge 0$ have a solution. Delete the equations that are combinations of the others. This does not change the solutions, and the rows that stay are independent. So there is a basic feasible solution by @thm:lpsx-fundamental. Its nonzero coordinates are the unique solution of rational equations, so they are rational. The other two forms are the first form in other letters: write $x = u - v$ with $u, v \ge 0$ where $x$ is free, and add slacks. So all three parts have rational solutions when they have real ones. Now let the system have no solution, and let $y$ be a vector as in its part with $yb < 0$. Multiply $y$ by a positive number so that $yb \le -1$. The conditions on $y$ and $yb \le -1$ are linear inequalities with rational coefficients, and they have a solution. So they have a rational solution. Multiply it by a common denominator.
 :::
 
+::: lean thm:pldy-farkas
+:::
+
 So a proof of infeasibility for rational data can be written down with integers. By @prop:gopt-lp-certificate there is one whose size is polynomial in the size of the data.
 
 ::: example ex:pldy-farkas (A system without a solution)
@@ -81,7 +87,7 @@ Take $x_1 + x_2 \le 1$, $-x_1 \le -1$, $-x_2 \le -1$. Add the three rows: $0 \le
 
 ## Complementary slackness
 
-::: proposition prop:pldy-slackness (Complementary slackness, all forms) {lean="none: C4 has the statement for the standard form"}
+::: proposition prop:pldy-slackness (Complementary slackness, all forms)
 Let $x$ and $y$ be feasible for the primal and the dual program of @prop:pldy-duality. Both are optimal if and only if
 
 1. for each row $i$, $y_i = 0$ or $a_i x = b_i$;
@@ -92,6 +98,9 @@ Let $x$ and $y$ be feasible for the primal and the dual program of @prop:pldy-du
 Insert $yAx$ and sort by rows and by columns:
 $$ yb - cx = (yb - yAx) + (yAx - cx) = \sum_{i} y_i (b_i - a_i x) + \sum_{j} (yA_j - c_j)\, x_j . $$
 By the rules, the two factors of each term have the same sign, or one of them is 0. So no term is negative. The sum is 0 exactly when each term is 0, and this is the pair of conditions. By @prop:pldy-duality, two feasible points are both optimal exactly when $yb = cx$.
+:::
+
+::: lean prop:pldy-slackness
 :::
 
 For an equation and for a free unknown the condition holds without a test. So we test only the inequalities. In the example with the mixed rows, $y_1 = 2$ and $y_3 = -1$ are not 0, and the rows 1 and 3 hold with equality at $x = (2, 1, 1)$. Also $x_1 = 2$ and $x_2 = 1$ are not 0, and their dual constraints are equations at $y$.

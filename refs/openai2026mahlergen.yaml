@@ -1,0 +1,11 @@
+key: openai2026mahlergen
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: The Mahler Conjecture for General Convex Bodies
+series: Preprint of September 22, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/tree/main/preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026
+open: true
+note: Claims that every convex body in R^n has volume product at least (n+1)^(n+1)/(n!)^2 at its Santaló point, with equality exactly for simplices. Not refereed.

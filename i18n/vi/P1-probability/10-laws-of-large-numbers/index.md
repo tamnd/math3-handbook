@@ -1,7 +1,7 @@
 ---
 title: Các bất đẳng thức và luật số lớn
 source: content/P1-probability/10-laws-of-large-numbers/index.md
-source_hash: "ee6a8dff"
+source_hash: "6ec68813"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Chương này phát biểu chính xác và chứng minh các khẳng định đ�
 
 Học xong chương này, bạn có thể:
 
-- định nghĩa hội tụ theo xác suất, hội tụ hầu chắc chắn và hội tụ theo phân phối, chứng minh rằng mỗi kiểu kéo theo kiểu tiếp theo, và đưa ra các ví dụ cho thấy các chiều ngược lại sai;
+- định nghĩa hội tụ hầu chắc chắn, hội tụ theo xác suất và hội tụ theo phân phối, chứng minh rằng mỗi kiểu kéo theo kiểu tiếp theo, và đưa ra các ví dụ cho thấy các chiều ngược lại sai;
 - chứng minh luật yếu số lớn từ bất đẳng thức Chebyshev, và từ đó tính một cỡ mẫu;
 - chứng minh và sử dụng các cận của Chernoff và Hoeffding, và so sánh chúng với cận Chebyshev;
 - chứng minh luật mạnh cho các biến có mômen bậc bốn, và giải thích “hầu chắc chắn” thêm gì vào luật yếu;

@@ -1,7 +1,7 @@
 ---
 title: "Gần một điểm, đường cong gần như là một đường thẳng"
 source: content/S24-precalculus/12-ready-for-calculus/04-rfc-approximation.md
-source_hash: "bc925110"
+source_hash: "bbffa169"
 translator: agent
 reviewed_by: ""
 ---
@@ -97,9 +97,9 @@ $\sqrt{101} \approx 10.05$ (giá trị đúng $10.0499$, cận sai số $\frac{1
 ::: example ex:rfc-pendulum (Đồng hồ quả lắc)
 Một con lắc có chiều dài $L$ dao động với các góc nhỏ có chu kỳ $T = 2\pi\sqrt{L/g}$, với $g = 9.81$ mét trên giây bình phương. Với $L = 1$ m, $T = 2.006$ s. Chính công thức này dựa trên [[small-angle-approximation|xấp xỉ góc nhỏ]] $\sin\theta \approx \theta$ cho lực kéo của trọng trường.
 
-Vào một ngày ấm, thanh treo dài thêm $0.1\%$. Chu kỳ mới là
-$$ T\sqrt{1.001} \approx T\left(1 + \frac{0.001}{2}\right) = 1.0005\,T. $$
-Đồng hồ chạy chậm $0.05\%$. Một ngày có $86\,400$ giây, nên đồng hồ chậm đi khoảng $0.0005 \cdot 86\,400 = 43$ giây mỗi ngày.
+Vào một ngày ấm, thanh treo dài thêm $0.01\%$. Chu kỳ mới là
+$$ T\sqrt{1.0001} \approx T\left(1 + \frac{0.0001}{2}\right) = 1.00005\,T. $$
+Đồng hồ chạy chậm $0.005\%$. Một ngày có $86\,400$ giây, nên đồng hồ chậm đi khoảng $0.00005 \cdot 86\,400 = 4.32$ giây mỗi ngày.
 :::
 
 ::: example ex:rfc-interest (Lãi kép và quy tắc 70)

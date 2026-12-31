@@ -1,7 +1,7 @@
 ---
 title: Trường
 source: content/A2-advanced-linear-algebra/01-vector-spaces/01-fld-fields.md
-source_hash: "65b2b072"
+source_hash: "155bfcae"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Vậy $\operatorname{char} \mathbb{F}_p = p$, còn $\mathbb{Q}$, $\mathbb{R}$, $
 ::: lean prop:fld-char-prime
 :::
 
-Trong đặc số 2, quy tắc $1 + 1 = 0$ cho $a + a = 0$ và $-a = a$ với mọi $a$, nên phép trừ trùng với phép cộng. Đó là lý do các mã của A1 có thể cộng và trừ các bit bằng một phép toán. Điều này cũng làm hỏng một số chứng minh có chia cho 2. Trên $\mathbb{R}$, mỗi ma trận là tổng của một ma trận đối xứng và một ma trận phản đối xứng, $A = \frac12(A + A^{\mathsf T}) + \frac12(A - A^{\mathsf T})$, nhưng trên $\mathbb{F}_2$ phân số $\frac12$ không tồn tại.
+Trong đặc số 2, quy tắc $1 + 1 = 0$ cho $a + a = 0$ và $-a = a$ với mọi $a$, nên phép trừ trùng với phép cộng. Đó là lý do các mã của A1 có thể cộng và trừ các bit bằng một phép toán. Điều này cũng làm hỏng một số chứng minh có chia cho 2. Trên $\mathbb{R}$, mỗi ma trận vuông là tổng của một ma trận đối xứng và một ma trận phản đối xứng, $A = \frac12(A + A^{\mathsf T}) + \frac12(A - A^{\mathsf T})$, nhưng trên $\mathbb{F}_2$ phân số $\frac12$ không tồn tại.
 
 ::: pitfall pit:fld-char-not-size (Đặc số không phải là số phần tử)
 Một trường có đặc số $p$ không nhất thiết có $p$ phần tử, và cũng không nhất thiết hữu hạn. Trường $\mathbb{F}_2(x)$ là vô hạn và có đặc số 2. @sec:fld-change-of-field chỉ ra rằng một trường hữu hạn có đặc số $p$ có $p^n$ phần tử với một $n$ nào đó, và @exr:fld-four-elements xây dựng một trường có bốn phần tử. Trường đó không phải là $\mathbb{Z}/4\mathbb{Z}$, vì vành này không phải là trường.

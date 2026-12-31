@@ -1,7 +1,7 @@
 ---
 title: "Các định lý cộng và sóng"
 source: content/N23-special-functions-asymptotics-approximation/09-bessel-functions/08-bsfn-addition.md
-source_hash: "058bee61"
+source_hash: "1ec73774"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Trên mặt một cái ao, sóng $J_0(|x|)$ có tâm tại 0. Cùng sóng ấy v
 
 Với $a$, $b$ và $\theta$ thực, đặt $\rho = \sqrt{a^2 + b^2 - 2ab \cos \theta}$. Khi $a, b \ge 0$, đây là khoảng cách giữa hai điểm cách 0 những khoảng $a$ và $b$, với góc $\theta$ giữa chúng. Số dưới dấu căn là $|a - b e^{-i\theta}|^2 \ge 0$. Hàm $J_0$ là hàm chẵn, nên $J_0(\rho)$ sẽ không đổi nếu lấy căn kia.
 
-::: theorem thm:bsfn-addition (Định lý cộng của Neumann) {lean="none: Mathlib không có định lý cộng cho hàm Bessel loại một"}
+::: theorem thm:bsfn-addition (Định lý cộng của Neumann)
 Với mọi $a$, $b$ và $\theta$ thực,
 $$ J_0 \big( \sqrt{a^2 + b^2 - 2ab \cos \theta} \big) = \sum_{n=-\infty}^{\infty} J_n(a) \, J_n(b) \, e^{in\theta} = J_0(a) J_0(b) + 2 \sum_{n=1}^{\infty} J_n(a) \, J_n(b) \cos n\theta , $$ {#eq:bsfn-neumann}
 và các chuỗi hội tụ tuyệt đối, đều theo $\theta$.
@@ -26,6 +26,9 @@ $$ J_0(\rho) = \frac{1}{2\pi} \int_{-\pi}^{\pi} e^{i\rho \sin(\varphi + \alpha)}
 Ta đưa vào hai chuỗi $e^{ia \sin \varphi} = \sum_n J_n(a) \, e^{in\varphi}$ và $e^{-ib \sin(\varphi - \theta)} = \sum_m J_m(b) \, e^{-im(\varphi - \theta)}$. Chuỗi thứ hai là liên hợp phức của @eq:bsfn-fourier. Theo @eq:bsfn-bound, cả hai hội tụ tuyệt đối và đều theo $\varphi$, và tích của chúng cũng vậy. Khi lấy tích phân từng số hạng, chỉ còn lại các cặp có $m = n$, và chúng cho $\sum_n J_n(a) J_n(b) \, e^{in\theta}$. Đối với dạng cuối cùng, ta dùng $J_{-n}(a) J_{-n}(b) = J_n(a) J_n(b)$.
 :::
 
+::: lean thm:bsfn-addition
+:::
+
 Chuỗi hội tụ nhanh ngay khi $n$ lớn hơn $a$ và $b$. Với $a = 2$, $b = 1$ và $\theta = \frac\pi3$, ta có $\rho = \sqrt3$ và $J_0(\sqrt3) = 0.379439$. Các số hạng với $n = 0, \dots, 4$ của dạng cuối cùng là $0.171321$, $0.253788$, $-0.040542$, $-0.005045$ và $-0.000084$, có tổng là $0.379438$.
 
 Có một dạng cho mọi cấp, do Graf tìm ra. Cho $0 < b < a$, cho $\theta$ thực, và gọi $\psi \in (-\frac\pi2, \frac\pi2)$ là góc với $a - b \cos \theta = \rho \cos \psi$ và $b \sin \theta = \rho \sin \psi$. Khi đó với mỗi $\nu$ phức, và với cả $C = J$ lẫn $C = Y$,
@@ -36,10 +39,13 @@ Chứng minh có trong [@watson1922, Mục 11.3]. Ta không dùng công thức n
 
 Đối với sóng trong không gian, các cấp $n + \frac12$ xuất hiện, cùng với một thừa số $z^{-1/2}$. Trong @eq:bsfn-series, thừa số này khử căn duy nhất, nên ta được các hàm trên toàn mặt phẳng.
 
-::: definition def:bsfn-spherical (Hàm Bessel cầu) {lean="none: Mathlib không có hàm Bessel cầu"}
+::: definition def:bsfn-spherical (Hàm Bessel cầu)
 Cho $n \ge 0$ là một số nguyên. **Hàm Bessel cầu** $j_n$ là hàm nguyên
 $$ j_n(z) = \frac{\sqrt\pi}{2} \sum_{m=0}^{\infty} \frac{(-1)^m}{m! \, \Gamma(n + m + \frac32)} \Big( \frac z2 \Big)^{n + 2m} . $$ {#eq:bsfn-spherical}
 Trong mặt phẳng có vết cắt, $j_n(z) = \sqrt{\pi/(2z)} \; J_{n+1/2}(z)$.
+:::
+
+::: lean def:bsfn-spherical
 :::
 
 Tại $z = 0$, chuỗi cho $j_0(0) = 1$ và $j_n(0) = 0$ với $n \ge 1$. Chữ $j$ bây giờ có hai cách dùng. Với một chỉ số, $j_n(z)$ là một hàm. Với hai chỉ số, $j_{\nu,k}$ là một số, một không điểm của $J_\nu$. Ví dụ, các không điểm dương của hàm $j_0$ là các số $j_{1/2,k} = k\pi$.
@@ -56,10 +62,13 @@ Với $z$ nhỏ, các số hạng lớn triệt tiêu nhau, và ở đó chuỗi
 
 Trong không gian, sóng $e^{i x \cdot \eta}$ với $|\eta| = 1$ di chuyển theo hướng $\eta$. Tại một điểm $x$ với $|x| = r$ và với góc $\theta$ giữa $x$ và $\eta$, sóng này là $e^{ir \cos \theta}$. Định lý sau đây viết sóng ấy thành một tổng các sóng quanh gốc tọa độ. Mỗi số hạng là một hàm của $r$ nhân với một [[legendre-polynomial-ode|đa thức Legendre]] của $\cos \theta$.
 
-::: theorem thm:bsfn-plane-wave (Khai triển của một sóng phẳng) {lean="none: Mathlib không có hàm Bessel cầu"}
+::: theorem thm:bsfn-plane-wave (Khai triển của một sóng phẳng)
 Với $r \ge 0$ thực và $\theta$ thực,
 $$ e^{ir \cos \theta} = \sum_{n=0}^{\infty} (2n + 1) \, i^n \, j_n(r) \, P_n(\cos \theta) , $$ {#eq:bsfn-plane-wave}
 và chuỗi hội tụ đều theo $\theta$, và đều với $r$ trong mỗi khoảng $[0, R]$.
+:::
+
+::: lean thm:bsfn-plane-wave
 :::
 
 Kế hoạch: với $t = \cos \theta$, ta tính tích phân của $e^{irt} P_n(t)$. Tích phân này cho hệ số của $P_n$ nếu tồn tại một khai triển hội tụ đều. Sau đó ta chỉ ra rằng chuỗi với các hệ số ấy hội tụ, và tổng của nó là $e^{irt}$, vì cả hai có cùng các mômen.

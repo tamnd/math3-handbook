@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F9-forcing/09-martins-axiom/exercises.md
-source_hash: "a578a48f"
+source_hash: "0d233a65"
 translator: agent
 reviewed_by: ""
 ---
@@ -113,5 +113,5 @@ Chứng minh trong Lean phần chính của @lem:itma-branches cho các dãy `x 
 ## Cùng trao đổi
 
 - *Giải thích cho một người bạn.* Vì sao tiên đề Martin đòi hỏi ccc, và vì sao tiên đề này chỉ nói về ít hơn $2^{\aleph_0}$ tập trù mật?
-- Với giả thiết $\mathbf{V} = \mathbf{L}$, có một đường thẳng Suslin, còn khi có MA thì không có. Có phải một trong hai tiên đề gần với sự thật hơn không? Điều gì sẽ được coi là một lý do?
+- Với giả thiết $\mathbf{V} = \mathbf{L}$, có một đường thẳng Suslin, còn khi có $\mathrm{MA}(\aleph_1)$ thì không có. Có phải một trong hai tiên đề gần với sự thật hơn không? Điều gì sẽ được coi là một lý do?
 - *Dạy lại.* Vẽ một cây nhị phân có năm tầng trên sàn nhà. Hai người đi từ gốc xuống theo kết quả của việc tung đồng xu. So sánh thời gian họ đi chung với nhau với các số của Mục 9.9.

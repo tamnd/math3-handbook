@@ -1,13 +1,13 @@
 ---
 title: Ghi chú
 source: content/S3-multiplying-and-dividing/11-stories-in-two-steps/notes.md
-source_hash: "32fbc01b"
+source_hash: "95d52e0c"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: note {for=history}
-Bạn có biết? Cách đây khoảng 3,500 năm, ở Ai Cập, một người viết thuê tên là Ahmes đã chép lại một cuộn giấy gồm các bài toán mà ngày nay chúng ta gọi là cuộn giấy cói Rhind. Nhiều bài toán trong đó là những câu chuyện có nhiều bước. Trong một bài, có 7 ngôi nhà, và trong mỗi ngôi nhà có 7 con mèo. Mỗi con mèo ăn 7 con chuột. Có bao nhiêu con chuột? Bước 1: $7 \times 7 = 49$ con mèo. Bước 2: $49 \times 7 = 343$ con chuột [@robins1987].
+Bạn có biết? Cách đây khoảng 3700 năm, ở Ai Cập, một người viết thuê tên là Ahmes đã chép lại một cuộn giấy gồm các bài toán mà ngày nay chúng ta gọi là cuộn giấy cói Rhind. Nhiều bài toán trong đó là những câu chuyện có nhiều bước. Trong một bài, có 7 ngôi nhà, và trong mỗi ngôi nhà có 7 con mèo. Mỗi con mèo ăn 7 con chuột. Có bao nhiêu con chuột? Bước 1: $7 \times 7 = 49$ con mèo. Bước 2: $49 \times 7 = 343$ con chuột [@robins1987].
 :::
 
 ## Kiến thức này dẫn tới đâu

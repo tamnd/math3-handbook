@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-ihwm-cones.py in Vietnamese.
+alt:
+  a20-ihwm-cones: "Hai phần tư mặt phẳng mở xuống dưới và sang trái, có góc lần lượt là lambda_1 tại gốc tọa độ và lambda_2 tại (2.5, -1.5). Các chấm đặc lấp đầy phần thứ nhất, tại các điểm nguyên; các chấm rỗng lấp đầy phần thứ hai, tại các điểm có tọa độ là nửa số nguyên. Một hình chữ nhật tô màu từ mu = (-3, -2) đến lambda_1 chứa 12 chấm: các trọng lớn hơn hoặc bằng mu."

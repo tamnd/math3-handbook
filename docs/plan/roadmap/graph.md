@@ -87,15 +87,15 @@ The volumes with the most dependents (volumes that have them in their prerequisi
 | middle | S9 (292), S10 (291), S11 (290), S12 (289), S13 (289), S14 (288) |
 | high | S15 (287), S17 (285), S18 (283), S20 (282), S16 (281), S19 (280), S21 (280), S23 (279) |
 | undergraduate | F1 (275), A1 (261), N1 (261), N3 (238), A2 (231), F3 (225), G1 (222), N2 (202) |
-| graduate | A10 (58), N11 (46), G8 (31), G13 (28), G14 (26), N13 (22), G11 (20), N12 (20) |
+| graduate | A10 (58), N11 (46), G8 (31), G13 (28), G9 (26), G14 (26), N13 (22), G11 (20) |
 | research | T12 (6), X1 (6), G23 (4), A12 (3), C16 (3), N21 (3), F25 (2), G21 (2) |
 
 The largest prerequisite closures, in pages (the honest size of the road to a volume):
 
-- X12 Quantum Topology: 75 volumes, 29,362 pages before it.
-- X14 Arithmetic Quantum Chaos: 74 volumes, 28,731 pages before it.
+- X12 Quantum Topology: 75 volumes, 29,412 pages before it.
+- X14 Arithmetic Quantum Chaos: 74 volumes, 28,781 pages before it.
 - X4 Geometric Langlands: 71 volumes, 27,618 pages before it.
 - X3 The Langlands Program: 65 volumes, 24,918 pages before it.
-- X11 Combinatorial Hodge Theory: 64 volumes, 24,335 pages before it.
+- X11 Combinatorial Hodge Theory: 65 volumes, 24,842 pages before it.
 
 The longest chain sets the pace of the writing. A university volume is not released before its university prerequisites, so the 13 university volumes of the chain (F1 to X12) need 13 releases in sequence. The pilot is the one exception: A2 is released before F1 and N1, and its references to them stay open promises (C009) until phase 2. The edges from S24 to A1, F1 and G24 carry no Lean import and do not order the writing ([lean.md](../../lean.md)): the school track and the university track run in parallel (phases.md). The dependents column sets the order inside a phase: F1, A1 and N1 first, as more than 250 volumes stand on each. The closure sizes are the honest promise to a reader who starts from zero: more than 28,000 pages lie before the deepest research volumes.

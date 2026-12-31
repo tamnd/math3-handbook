@@ -18,7 +18,7 @@ Mục 9.8 đã phát biểu rằng giá trị tuyệt đối của các hệ s�
 
 ## A14 Dàn và đại số phổ dụng
 
-Cuốn sách này chỉ có các dàn hữu hạn, và nó xem chúng là các tập sắp thứ tự. A14 xem các dàn là các đại số với hai phép toán. Nó có các quan hệ đồng dư, các dàn tự do, các dàn phân phối vô hạn và các phép đối ngẫu của Stone và Priestley, đưa định lý Birkhoff ở Chương 5 tới các dàn vô hạn. Bạn cần các Chương 4 và 5.
+Cuốn sách này chỉ có các dàn hữu hạn, và nó xem chúng là các tập sắp thứ tự. A14 xem các dàn là các đại số với hai phép toán. Nó có các quan hệ tương đẳng, các dàn tự do, các dàn phân phối vô hạn và các phép đối ngẫu của Stone và Priestley, đưa định lý Birkhoff ở Chương 5 tới các dàn vô hạn. Bạn cần các Chương 4 và 5.
 
 ## C7 Tối ưu tổ hợp
 

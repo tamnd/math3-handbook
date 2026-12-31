@@ -1,13 +1,13 @@
 ---
 title: "Tóm tắt"
 source: content/F8-model-theory/13-o-minimality/summary.md
-source_hash: "1a689633"
+source_hash: "b736e225"
 translator: agent
 reviewed_by: ""
 ---
 
 - Một cấu trúc có một thứ tự trù mật không có điểm đầu mút là o-cực tiểu nếu mỗi tập con định nghĩa được của đường thẳng là một hợp hữu hạn của các điểm và các khoảng (@def:omin-structure). Các thứ tự trù mật, các nhóm abel chia được có thứ tự và các trường đóng thực là các ví dụ (@ex:omin-examples). Một nhóm có thứ tự o-cực tiểu là abel và chia được, và một trường sắp thứ tự o-cực tiểu là đóng thực (@thm:omin-groups-fields).
-- Trong một mở rộng ngôn ngữ của một nhóm có thứ tự, mỗi họ định nghĩa được gồm các tập khác rỗng có một phép chọn điểm định nghĩa được (@thm:omin-choice). Một điểm thuộc bao đóng của một tập định nghĩa được là giới hạn của một đường cong định nghĩa được trong tập ấy (@cor:omin-curve-selection).
+- Trong một mở rộng ngôn ngữ o-cực tiểu của một nhóm có thứ tự, mỗi họ định nghĩa được gồm các tập khác rỗng có một phép chọn điểm định nghĩa được (@thm:omin-choice). Một điểm thuộc bao đóng của một tập định nghĩa được là giới hạn của một đường cong định nghĩa được trong tập ấy (@cor:omin-curve-selection).
 - Sau hữu hạn chỗ cắt, một hàm định nghĩa được trên một khoảng là hằng, hoặc đơn điệu ngặt và liên tục (@thm:omin-monotonicity). Các giới hạn của hàm tại các đầu mút tồn tại (@cor:omin-limits).
 - Với hữu hạn tập định nghĩa được, có một phép phân tích của $M^n$ thành hữu hạn ô sao cho mỗi tập là một hợp của các ô. Một hàm định nghĩa được là liên tục trên các ô của một phép phân tích nào đó (@thm:omin-cell-decomposition). Nếu mọi thớ của một tập định nghĩa được đều hữu hạn, thì cỡ của chúng có một cận chung (@lem:omin-finiteness).
 - Một tập định nghĩa được có hữu hạn thành phần liên thông định nghĩa được (@cor:omin-components), với một cận chung trong một họ định nghĩa được (@cor:omin-uniform). Một cấu trúc thỏa mãn cùng các câu với một cấu trúc o-cực tiểu là o-cực tiểu (@cor:omin-elementary).

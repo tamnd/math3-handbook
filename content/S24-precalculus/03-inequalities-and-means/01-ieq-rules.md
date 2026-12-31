@@ -26,7 +26,7 @@ Let $a$, $b$, $c$ and $d$ be real numbers.
 6. $\frac{1}{a} - \frac{1}{b} = \frac{b - a}{ab}$. The top is positive, and the bottom $ab$ is positive by the fourth rule. A positive number divided by a positive number is positive, so $\frac{1}{a} > \frac{1}{b}$. And $\frac{1}{b} > 0$ because $b \cdot \frac{1}{b} = 1 > 0$ and $b > 0$.
 :::
 
-The same rules hold with $\le$ in place of $<$, with the same proofs. S11 used the second, fourth and fifth rules to solve linear inequalities. The third rule says that inequalities that point the same way may be added. There is no rule for subtracting them, and @pit:ieq-subtract shows why.
+The same rules hold with $\le$ in place of $<$, with the same proofs. Only in the sixth rule $a$ must still be positive: if $0 < a \le b$, then $\frac{1}{a} \ge \frac{1}{b} > 0$. S11 used the second, fourth and fifth rules to solve linear inequalities. The third rule says that inequalities that point the same way may be added. There is no rule for subtracting them, and @pit:ieq-subtract shows why.
 
 The fourth rule has a consequence for squares and roots. For numbers that are not negative, squaring and taking the square root keep the order.
 

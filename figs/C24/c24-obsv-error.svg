@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.9pt" height="152.27pt" viewBox="0 0 226.9 152.27">
-<!-- figure c24-obsv-error from figs/C24/c24-obsv-error.py, function error; no label -->
-<metadata id="m3-figure">{"name": "c24-obsv-error", "source": "figs/C24/c24-obsv-error.py", "function": "error", "labels": [], "sha256": "6a51f5f8218fdc2f15380585c6b0be6a1a4a7db6500be1336211493c7edfd3df", "alt": "A graph with the length T of the record from 0.6 to 4 on the horizontal axis and the bound on the vertical axis. The curve falls from about 7.8 at T = 0.6 to about 1.1 at T = 4. A dot marks the point T = 1 with the value 3.9."}</metadata>
+<!-- figure c24-obsv-error from figs/C24/c24-obsv-error.py, function error; fig:obsv-error -->
+<metadata id="m3-figure">{"name": "c24-obsv-error", "source": "figs/C24/c24-obsv-error.py", "function": "error", "labels": ["fig:obsv-error"], "sha256": "6a51f5f8218fdc2f15380585c6b0be6a1a4a7db6500be1336211493c7edfd3df", "alt": "A graph with the length T of the record from 0.6 to 4 on the horizontal axis and the bound on the vertical axis. The curve falls from about 7.8 at T = 0.6 to about 1.1 at T = 4. A dot marks the point T = 1 with the value 3.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-ogh-holder.py in Vietnamese.
+alt:
+  a14-ogh-holder: "Mười hai hàng chấm, mỗi hàng cho một n từ 1 đến 12, dọc theo một thang nằm ngang từ 1 đến 1.45. Trong mỗi hàng, các chấm là các phân số m trên n nằm giữa 1 và căn bậc hai của 2, và chấm ở xa nhất bên phải có màu. Một đường thẳng đứng có màu tại căn bậc hai của 2 chặn tất cả các chấm."

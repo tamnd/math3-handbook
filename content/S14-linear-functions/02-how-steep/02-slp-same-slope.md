@@ -27,7 +27,7 @@ We also use a fact about lines. Two different lines that are not parallel meet a
 ## The theorem
 
 ::: theorem thm:slp-same (Every pair of points gives the same slope)
-Let $L$ be a line that is not vertical. Let $A$ and $B$ be two different points of $L$, and let $C$ and $D$ be two other different points of $L$. Then the slope from $A$ to $B$ is equal to the slope from $C$ to $D$.
+Let $L$ be a line that is not vertical. Let $A$ and $B$ be two different points of $L$, and let $C$ and $D$ also be two different points of $L$. Then the slope from $A$ to $B$ is equal to the slope from $C$ to $D$.
 :::
 
 ::: proof
@@ -37,7 +37,7 @@ Now suppose that $L$ is not horizontal. The runs are not 0, because $L$ is not v
 
 Draw the slope triangle of $A$ and $B$, as in @fig:slp-similar. Its third corner is $E$, the point at the height of $A$ and straight above or below $B$. The side $AE$ is horizontal, and its length is the run from $A$ to $B$. The side $EB$ is vertical, and its length is the rise without its sign. The angle at $E$ is a right angle. In the same way, draw the slope triangle $C F D$ of $C$ and $D$.
 
-The sides $AE$ and $CF$ lie on two horizontal lines, and two horizontal lines are parallel. The line $L$ crosses both of them. The angle at $A$ between the horizontal ray to the right and the ray along $L$ to the right, toward $B$, is a corresponding angle of the angle at $C$. By fact 1 the two angles are equal. So the triangles $AEB$ and $CFD$ have two equal angles: the right angles at $E$ and $F$, and the angles at $A$ and $C$. By fact 2 the triangles are similar, and
+If $A$ and $C$ are the same point, the two triangles have the same angle at this point. If $A$ and $C$ are different points, the sides $AE$ and $CF$ lie on two different horizontal lines, because $L$ is not horizontal. These two lines are parallel, and $L$ crosses both of them. The angle at $A$ between the horizontal ray to the right and the ray along $L$ to the right, toward $B$, is a corresponding angle of the angle at $C$. By fact 1 the two angles are equal. So in both cases the triangles $AEB$ and $CFD$ have two equal angles: the right angles at $E$ and $F$, and the angles at $A$ and $C$. By fact 2 the triangles are similar, and
 $$\frac{EB}{AE} = \frac{FD}{CF}.$$
 The left side is the rise from $A$ to $B$ divided by the run, without the sign of the rise. The right side is the same for $C$ and $D$.
 
@@ -45,7 +45,7 @@ It remains to check the signs. The points $B$ and $D$ lie on $L$ to the right of
 :::
 
 ::: figure fig:slp-similar {fig=s14-slp-similar width=0.6}
-Two slope triangles on the same line. The small one, from $A$ to $B$, has the run 2 and the rise 3. The large one, from $C$ to $D$, has the run 4 and the rise 6. The marked angles at $A$ and $C$ are equal, so the triangles are similar, and $\tfrac{3}{2} = \tfrac{6}{4}$.
+Two slope triangles on the same line. The small one, from $A$ to $B$, has the run 2 and the rise 1. The large one, from $C$ to $D$, has the run 6 and the rise 3. The marked angles at $A$ and $C$ are equal, so the triangles are similar, and $\tfrac{1}{2} = \tfrac{3}{6}$.
 :::
 
 The theorem lets us speak of the slope of a line, not only of the slope between two points. To find it, we may take any two points of the line. A line that is horizontal has the slope 0. A vertical line has no slope, because each run on it is 0.

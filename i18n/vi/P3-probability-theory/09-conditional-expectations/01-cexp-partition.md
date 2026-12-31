@@ -1,7 +1,7 @@
 ---
 title: Giá trị trung bình trên các ô của một phân hoạch
 source: content/P3-probability-theory/09-conditional-expectations/01-cexp-partition.md
-source_hash: "8bd39d34"
+source_hash: "f8472a07"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,9 +28,12 @@ Khi đó $Y$ là $\mathcal{G}$-đo được, khả tích, và thỏa mãn @eq:ce
 Một biến $\mathcal{G}$-đo được thì không đổi trên mỗi $B_i$, vì nếu không thì $\{Y' \le c\}$ sẽ chia cắt một ô nào đó với một $c$ thích hợp. Vậy $Y'$ có một giá trị $y_i$ trên $B_i$, và @eq:cexp-defining với $G = B_i$ cho $y_i \mathbb{P}(B_i) = \mathbb{E}[X \mathbf{1}_{B_i}]$. Điều này xác định $y_i$, nên $Y' = Y$. Ngược lại, $Y$ thỏa mãn @eq:cexp-defining với mỗi ô, và với một hợp $G = \bigcup_{i \in I} B_i$, cả hai vế của @eq:cexp-defining là các tổng theo $i \in I$. Tổng cho $X$ hội tụ tuyệt đối, vì $\sum_i \mathbb{E}[\lvert X \rvert \mathbf{1}_{B_i}] = \mathbb{E}\lvert X \rvert$ theo định lý hội tụ đơn điệu, và do đó tổng cho $Y$ cũng vậy. Nói riêng, $\mathbb{E}\lvert Y \rvert \le \sum_i \lvert \mathbb{E}[X \mathbf{1}_{B_i}] \rvert \le \mathbb{E}\lvert X \rvert$.
 :::
 
+::: lean prop:cexp-partition
+:::
+
 @alg:cexp-partition tính $Y$ trên một không gian hữu hạn và đo xem một ứng viên cách @eq:cexp-defining bao xa. Với phân hoạch $\{1, 2\}, \{3, 4\}, \{5, 6\}$, các giá trị trung bình là $1.5$, $3.5$ và $5.5$. Phân hoạch thô hơn $\{1, 2\}, \{3, 4, 5, 6\}$ gộp hai ô lại, và trung bình của $3.5$ và $5.5$ là $4.5$, như ở trên. Lấy trung bình theo hai bước cho cùng kết quả như lấy trung bình một lần. Đây là quy tắc tháp, và các phép thử của gói kiểm tra quy tắc này.
 
-::: algorithm alg:cexp-partition (Kỳ vọng có điều kiện theo một phân hoạch)
+::: algorithm alg:cexp-partition (Kỳ vọng có điều kiện theo một phân hoạch) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/condexp/condexp.go region=partition
 // CondExp returns E[X | G] on a finite probability space. The outcome i has
 // the probability p[i] and the value x[i], and lies in the cell cell[i] of the
