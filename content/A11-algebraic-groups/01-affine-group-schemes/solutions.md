@@ -138,7 +138,7 @@ By part 3 of @thm:tnag-hopf an endomorphism $\varphi$ is a Hopf algebra homomorp
 ```lean
 import Mathlib
 
-example : HopfAlgebra ℚ (LaurentPolynomial ℚ) := by
+noncomputable example : HopfAlgebra ℚ (LaurentPolynomial ℚ) := by
   infer_instance
 
 example (n : ℤ) :

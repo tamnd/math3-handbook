@@ -84,7 +84,7 @@ So $\hat{e}_a \hat{e}_b = \hat{e}_{a + b}$, $\Delta(\hat{e}_a) = \hat{e}_a \otim
 3. Let $A = k[x]/(x^p)$ and let $(\xi_i)$ be the basis of $A^*$ dual to $(x^i)$. Then $(\xi_i \xi_j)(x^m) = (\xi_i \otimes \xi_j)\big(\sum_l \binom{m}{l} x^l \otimes x^{m - l}\big)$ is $\binom{i + j}{i}$ for $m = i + j$ and $0$ otherwise. So $\xi_i \xi_j = \binom{i + j}{i} \xi_{i + j}$ if $i + j < p$, and $\xi_i \xi_j = 0$ if $i + j \geq p$. Let $y = \xi_1$. By induction $y^i = i! \, \xi_i$ for $i < p$, and $y^p = (p - 1)! \, \xi_1 \xi_{p - 1} = 0$. Next $\Delta(y)(x^a \otimes x^b) = y(x^{a + b})$ is $1$ for $a + b = 1$ and $0$ otherwise, so $\Delta(y) = y \otimes 1 + 1 \otimes y$, with the unit $\xi_0$. Also $y(1) = 0$, and $S(y)(x^m) = y((-x)^m)$ gives $S(y) = -y$. So $x \mapsto y$ gives an algebra map $k[x]/(x^p) \to A^*$ that sends $x^i$ to $i! \, \xi_i$, so it is bijective. It respects $\Delta$, the counit and $S$ on $x$ by item 8 of @prop:agsc-examples, and as in part 2 it is an isomorphism of Hopf algebras.
 :::
 
-Part 3 is [@milne2015a, Example 13.32]. Milne also shows that $G^D(R)$ is the group of homomorphisms $G_R \to \mathbb{G}_{m, R}$ [@milne2015a, Theorem 13.30], and that over $\overline{k}$ each group of order $p$ is $\mathbb{Z}/p$, $\mu_p$ or $\alpha_p$ [@milne2015a, Proposition 13.36]. See @fig:agsc-order-p.
+Part 3 is [@milne2015a, Example 13.32]. Over $\overline{k}$ each group of order $p$ is $\mathbb{Z}/p$, $\mu_p$ or $\alpha_p$ [@milne2015a, Proposition 13.36]. See @fig:agsc-order-p.
 
 ::: figure fig:agsc-order-p {fig=a11-agsc-order-p width=0.95}
 The three groups of order $p$ with their algebras. Cartier duality exchanges $\mu_p$ and $\mathbb{Z}/p$ and sends $\alpha_p$ to itself.

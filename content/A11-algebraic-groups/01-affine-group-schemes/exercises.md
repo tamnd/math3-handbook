@@ -74,7 +74,7 @@ In Mathlib the algebra $\mathcal{O}(\mathbb{G}_m) = \mathbb{Q}[x, x^{-1}]$ is `L
 ```lean
 import Mathlib
 
-example : HopfAlgebra ℚ (LaurentPolynomial ℚ) := by
+noncomputable example : HopfAlgebra ℚ (LaurentPolynomial ℚ) := by
   sorry
 
 example (n : ℤ) :
