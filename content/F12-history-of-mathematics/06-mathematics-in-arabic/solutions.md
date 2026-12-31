@@ -11,7 +11,7 @@ title: Solutions
 :::
 
 ::: answer chk:arab-context
-1. All three come from Woepcke's preface. The dates of Khayyam's birth and death are not known with precision (p. iv). He was an astronomer of Malik Shah and a main author of the calendar reform of 1079 (p. v). His Persian verses gave him the name of an atheist (p. v).
+1. All three come from Woepcke's preface. The dates of Khayyam's birth and death are not known with precision (p. iv). He was an astronomer of Malik Shah and a main author of the calendar reform of 1079 (pp. iv-v). His Persian verses gave him the name of an atheist (p. v).
 2. A quotation keeps the words of its translator. Our own text uses one spelling for the whole chapter.
 3. A modern proof can show that a rule gives a root of the equation. It cannot show how the writer found the rule or what he knew.
 :::
@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:arab-kashi
 1. $k_6 = \sqrt{60 \cdot 180} = 60\sqrt3 \approx 103.92$ and $k_{12} = \sqrt{60(120 + 103.92)} \approx 115.91$.
-2. It is enough that $\pi^3/(6n^2) < 10^{-6}$, that is $n^2 > 5{,}167{,}713$. Since $2273^2 = 5{,}166{,}529$ and $2274^2 = 5{,}171{,}076$, every $n \ge 2274$ will do.
+2. The proposition gives it when $\pi^3/(6n^2) < 10^{-6}$, that is $n^2 > 5{,}167{,}712.8$. Since $2273^2 = 5{,}166{,}529$ and $2274^2 = 5{,}171{,}076$, these are the $n \ge 2274$.
 3. $805{,}306{,}368 = 1,2,8,16,12,48$ in base sixty: $777{,}600{,}000 + 25{,}920{,}000 + 1{,}728{,}000 + 57{,}600 + 720 + 48$.
 :::
 
@@ -115,7 +115,7 @@ Choose the $k$ terms that occur, in $\binom nk$ ways. Each of them goes to the l
 :::
 
 ::: solution exr:arab-iteration-rate
-We have $x_{k+1} - r = g(x_k) - g(r) = \frac43(x_k - r)(x_k^2 + x_k r + r^2)$. All errors in Section 6.8 are negative, so $x_k \ne r$, and the ratio is $\frac43(x_k^2 + x_k r + r^2)$. Since $x_k \to r$, it tends to $\frac43 \cdot 3r^2 = 4r^2 \approx 0.0012183$. The ratios of the errors in Section 6.8 lie near $0.0012$.
+We have $x_{k+1} - r = g(x_k) - g(r) = \frac43(x_k - r)(x_k^2 + x_k r + r^2)$. Here $s = 3r - 4r^3 < 3r$, so $x_0 < r$. If $x_k < r$, the identity gives $x_{k+1} < r$, since $x_k^2 + x_k r + r^2 > 0$. By induction $x_k < r$ for every $k$, so $x_k \ne r$, and the ratio $(x_{k+1} - r)/(x_k - r)$ is $\frac43(x_k^2 + x_k r + r^2)$. Since $x_k \to r$, it tends to $\frac43 \cdot 3r^2 = 4r^2 \approx 0.0012183$. The ratios of the errors in Section 6.8 lie near $0.0012$.
 :::
 
 ::: solution exr:arab-tusi-third-root

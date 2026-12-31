@@ -8,11 +8,11 @@ The algebra of al-Khwarizmi reached Europe in Latin in the twelfth century. Our 
 
 Robert of Chester made his translation while he lived in Segovia, in the year 1183 of the Spanish Era, that is 1145 A.D. [@karpinski1915, p. 13]. Karpinski writes: "Undoubtedly the earliest translation of the Arabic algebra, although not the most widely used, was that made by Robert of Chester" (p. 33).
 
-Gerard of Cremona went to Spain to read Ptolemy in Arabic, and he gave his life to translations from Arabic. An early list of his translations includes the algebra of al-Khwarizmi. Karpinski adds that "it seems probable that the Latin version published by Libri is from his hand" (p. 24). Gerard uses the words res and census for the unknown and its square (p. 24).
+Gerard of Cremona went to Spain to read Ptolemy in Arabic, and he gave his life to translations from Arabic. An early list of his translations includes the algebra of al-Khwarizmi. Karpinski adds that "it seems probable that the Latin version published by Libri is from his hand" (p. 24). In another of his translations Gerard uses the words res and census for the unknown and its square (p. 24).
 
 ## The words in Latin
 
-The heading of the Latin text in the edition says that the book was "Written some time ago in Arabic by an unknown author" (p. 67). The first sentence of the text then names "Mohammed Al-Khowarizmi, the son of Moses" (p. 67). Karpinski's note explains the title. Algebra and almucabola "are transliterations of Arabic words meaning 'the restoration,' or 'making whole,' and 'the opposition,' or 'balancing'" (p. 67). These are the two steps of @def:arab-jabr.
+The heading of the text, in Karpinski's English, says that the book was "Written some time ago in Arabic by an unknown author" (p. 67). The first sentence of the text then names "Mohammed Al-Khowarizmi, the son of Moses" (p. 67). Karpinski's note explains the title. Algebra and almucabola "are transliterations of Arabic words meaning 'the restoration,' or 'making whole,' and 'the opposition,' or 'balancing'" (p. 67). These are the two steps of @def:arab-jabr.
 
 Karpinski's list of abbreviations gives the Latin words for the three kinds of number: numerus, radix (or res) and substantia (p. 65). A note says that substantia means "substances" and translates the Arabic word mal, and that Gerard uses census instead (p. 69). The text then lists the three simple cases (p. 69).
 

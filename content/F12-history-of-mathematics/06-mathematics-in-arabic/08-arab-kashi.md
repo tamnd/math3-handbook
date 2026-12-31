@@ -2,7 +2,7 @@
 title: Al-Kashi and the circumference
 ---
 
-Jamshid al-Kashi finished his treatise on the circumference of the circle at Samarkand in July 1424 (Section 6.2). Our source for its content is Hogendijk's study of 2007. We did not open the Arabic text. Al-Kashi asks that the circumference of a circle of radius 600,000 earth radii be exact to the breadth of a hair [@hogendijk2007, p. 192]. For this he uses regular polygons with $3 \cdot 2^{28}$ sides.
+Jamshid al-Kashi's treatise on the circumference of the circle has a colophon dated to July 1424 (Section 6.2). Our source for its content is Hogendijk's study of 2007. We did not open the Arabic text. Al-Kashi asks that the circumference of a circle of radius 600,000 earth radii be exact to the breadth of a hair [@hogendijk2007, p. 192]. For this he uses regular polygons with $3 \cdot 2^{28}$ sides.
 
 ## Doubling the polygons
 
@@ -21,7 +21,7 @@ $$ 0 < \pi - n \sin\frac{\pi}{n} < \frac{\pi^3}{6n^2} . $$
 Let $0 < t \le \pi/2$. The function $t - \sin t$ has the derivative $1 - \cos t > 0$ on this interval and is $0$ at $t = 0$. So $\sin t < t$ by @prop:derivative-sign-monotone. Next, $h(t) = \cos t - 1 + t^2/2$ has $h(0) = 0$ and $h'(t) = t - \sin t > 0$, so $h(t) > 0$. Then $g(t) = \sin t - t + t^3/6$ has $g(0) = 0$ and $g'(t) = h(t) > 0$, so $\sin t > t - t^3/6$. Put $t = \pi/n$ and multiply $t - t^3/6 < \sin t < t$ by $n$.
 :::
 
-The inner perimeter in a circle of radius 1 is $2n\sin(\pi/n)$, so it falls short of $2\pi$ by less than $\pi^3/(3n^2)$. For $n = 3 \cdot 2^{28} = 805{,}306{,}368$ this bound is $1.59 \cdot 10^{-17}$. One unit of the ninth place in base sixty is $60^{-9} \approx 9.92 \cdot 10^{-17}$. The Go program gives $\pi - n\sin(\pi/n) = 7.968491 \cdot 10^{-18}$, and the bound agrees to seven digits. @fig:arab-kashi shows the error after each doubling.
+The inner perimeter in a circle of radius 1 is $2n\sin(\pi/n)$, so it falls short of $2\pi$ by less than $\pi^3/(3n^2)$. For $n = 3 \cdot 2^{28} = 805{,}306{,}368$ this bound is $1.59 \cdot 10^{-17}$. One unit of the ninth place in base sixty is $60^{-9} \approx 9.92 \cdot 10^{-17}$. The Go program gives $\pi - n\sin(\pi/n) = 7.968491 \cdot 10^{-18}$, and the bound $\pi^3/(6n^2)$ agrees with it in the first sixteen digits. @fig:arab-kashi shows the error after each doubling.
 
 ::: figure fig:arab-kashi {fig=f12-arab-kashi width=0.6}
 The error $\pi - n\sin(\pi/n)$ for $n = 6 \cdot 2^k$, $k = 0, \dots, 27$, on a logarithmic scale, with the bound of @prop:arab-kashi-error. Archimedes stops at $k = 4$, and al-Kashi goes to $k = 27$.
@@ -31,7 +31,7 @@ The error $\pi - n\sin(\pi/n)$ for $n = 6 \cdot 2^k$, $k = 0, \dots, 27$, on a l
 
 Al-Kashi finds the bounds [@hogendijk2007, p. 195]
 $$ 6;16,59,28,1,34,51,46,14,49,45 < 2\pi < 6;16,59,28,1,34,51,46,14,50,15 . $$
-The manuscript first has 46 as the last place of the lower bound, corrected to 45. He takes $6;16,59,28,1,34,51,46,14,50$ as the value, and he converts it to the decimal fraction $6.28318\,53071\,79586\,5$ [@hogendijk2007, p. 195].
+Al-Kashi first found 46 as the last place of the lower bound, and he corrected it to 45. He takes $6;16,59,28,1,34,51,46,14,50$ as the value, and he converts it to the decimal fraction $6.28318\,53071\,79586\,5$ [@hogendijk2007, p. 195].
 
 The program recomputes both perimeters of the $3 \cdot 2^{28}$-gon with numbers of 320 bits. It doubles from the hexagon, which is @eq:arab-kashi-double with $c = k_n/60$.
 
@@ -70,11 +70,11 @@ for i := 0; i < steps; i++ {
 }
 ```
 
-The errors of $x_1, \dots, x_5$ are about $-8.6 \cdot 10^{-9}$, $-1.1 \cdot 10^{-11}$, $-1.3 \cdot 10^{-14}$, $-1.6 \cdot 10^{-17}$ and $-1.9 \cdot 10^{-20}$. So four steps give nine places in base sixty. In exact fractions the denominator of $x_5$ has 9578 digits, so a computation by hand must round at each step.
+In exact fractions, from $\sin 3^\circ$ cut to 40 decimals, the errors of $x_1, \dots, x_5$ are about $-8.6 \cdot 10^{-9}$, $-1.1 \cdot 10^{-11}$, $-1.3 \cdot 10^{-14}$, $-1.6 \cdot 10^{-17}$ and $-1.9 \cdot 10^{-20}$. So four steps give nine places in base sixty. The denominator of $x_5$ has 9578 digits, so a computation by hand must round at each step.
 
 ::: check chk:arab-kashi
 
 1. Compute $k_6$ and $k_{12}$ from $k_3 = 60$ by @eq:arab-kashi-double.
-2. By @prop:arab-kashi-error, which $n$ make $\pi - n\sin(\pi/n) < 10^{-6}$?
+2. For which $n$ does @prop:arab-kashi-error guarantee $\pi - n\sin(\pi/n) < 10^{-6}$?
 3. Write $805{,}306{,}368$ in base sixty.
 :::

@@ -2,7 +2,7 @@
 title: How many positive roots
 ---
 
-Khayyam's figure for $x^3 + c = bx$ shows that the kind has two, one or no positive roots. It does not say which case occurs for given $b$ and $c$. Woepcke notes that other Arabic geometers did better at this limit. Starting from the fact that $(a - x)x^2$ is largest at $x = \frac23 a$, they expressed the limits of solvability of problems of the third degree [@woepcke1851, pp. xvii-xviii]. One of the texts that he adds states the exact condition $4c^3 = 27a$ for $x^3 - cx^2 + a = 0$ [@woepcke1851, p. xviii].
+Khayyam's figure for $x^3 + c = bx$ shows that the kind has two, one or no positive roots. It does not say which case occurs for given $b$ and $c$. Woepcke notes that other geometers who wrote in Arabic did better at this limit. Starting from the fact that $(a - x)x^2$ is largest at $x = \frac23 a$, they expressed the limits of solvability of problems of the third degree [@woepcke1851, pp. xvii-xviii]. One of the texts that he adds states the exact condition $4c^3 = 27a$ for $x^3 - cx^2 + a = 0$ [@woepcke1851, p. xviii].
 
 ## Sharaf al-Din al-Tusi
 
