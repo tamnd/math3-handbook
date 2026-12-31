@@ -98,6 +98,7 @@ func JVVSamples(l int, eps float64) (float64, int) {
 	return eps / (6 * float64(l)), int(math.Ceil(1152 * float64(l) / (eps * eps)))
 }
 
+// region colour-estimate
 // ProductColourings estimates the number of proper q-colourings of g as q^N times the product of the sample
 // means. For each i it draws s colourings of G_{i-1} and counts those that are proper on the edge e_i. If chain is
 // true, a sample of G_{i-1} with i >= 2 is the state of Glauber dynamics after T steps from the greedy colouring,
@@ -139,3 +140,5 @@ func ProductColourings(g *Graph, q, s int, tol float64, chain bool, rng *rand.Ra
 	}
 	return est
 }
+
+// endregion
