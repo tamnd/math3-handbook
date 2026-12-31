@@ -6,21 +6,19 @@ Fibonacci's book on reckoning begins in Boncompagni's edition with the words "In
 
 ## The rabbits
 
-The best known problem of the Liber abaci has the heading "Quot paria coniculorum in uno anno ex uno pario germinentur", how many pairs of rabbits one pair brings forth in one year [@boncompagni1857, p. 283]. A man puts one pair in a place with a wall on all sides. In the words of the print, "cum natura eorum sit per singulum mensem aliud par germinare; et in secundo mense ab eorum natiuitate germinant": it is their nature to bring forth another pair each month, and they bring forth in the second month after their birth.
+The best known problem of the Liber abaci has the heading "Quot paria coniculorum in uno anno ex uno pario germinentur" [@boncompagni1857, p. 283]. It asks how many pairs of rabbits one pair brings forth in one year. A man puts one pair in a place with a wall on all sides. The print gives the rule of growth: "cum natura eorum sit per singulum mensem aliud par germinare". It is their nature to bring forth another pair each month. And "in secundo mense ab eorum natiuitate germinant": they bring forth in the second month after their birth.
 
-Fibonacci counts month by month. The first pair bears at once, so there are 2 pairs after the first month. After the second month there are 3, since only the first pair bears. After the third month there are 5. He ends: "in ultimo mense, erunt paria 377", in the last month there will be 377 pairs [@boncompagni1857, p. 284]. A table in the margin lists the counts, and the text adds each count to the one after it. The twelve counts are
-$$ 2, \; 3, \; 5, \; 8, \; 13, \; 21, \; 34, \; 55, \; 89, \; 144, \; 233, \; 377 . $$
-Each count is the sum of the two before it. The pairs at the end of a month are the pairs of the month before, together with one new pair for each pair that was alive two months before. The function Rabbits in examples/F12/cubic gives the same twelve numbers.
+Fibonacci counts month by month. The first pair bears at once, so there are 2 pairs after the first month. After the second month there are 3, since only the first pair bears. After the third month there are 5. He ends: "in ultimo mense, erunt paria 377", in the last month there will be 377 pairs [@boncompagni1857, p. 284]. A table in the margin lists the counts, and the text adds each count to the one after it. The twelve counts are 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233 and 377. Each count is the sum of the two before it. The pairs at the end of a month are the pairs of the month before, together with one new pair for each pair that was alive two months before. The function Rabbits in examples/F12/cubic gives the same twelve numbers.
 
 ## The Flos and its cubic
 
-The Flos is a shorter work. Its first line in Boncompagni's second volume is "Incipit flos Leonardi bigolli pisani super solutionibus quarumdam questionum ad numerum et ad geometriam" [@boncompagni1862, p. 227]: the flower of Leonardo Bigollo of Pisa, on the solutions of some questions of number and geometry. He writes to "gloriosissime princeps Frederice", most glorious prince Frederick. Master John of Palermo, "phylosophus uester", the prince's philosopher, had discussed many questions of numbers with him at Pisa. One question asked "vt inueniretur quidam cubus numerus, qui cum suis duobus quadratis et decem radicibus in unum collectis essent uiginti" [@boncompagni1862, p. 228]: find a cube that, with two of its squares and ten of its roots, makes twenty. In modern terms,
+The Flos is a shorter work. Its first line in Boncompagni's second volume is "Incipit flos Leonardi bigolli pisani super solutionibus quarumdam questionum ad numerum et ad geometriam" [@boncompagni1862, p. 227]. In English: the flower of Leonardo Bigollo of Pisa, on the solutions of some questions of number and geometry. He writes to "gloriosissime princeps Frederice", most glorious prince Frederick. Master John of Palermo, "phylosophus uester", the prince's philosopher, had discussed many questions of numbers with him at Pisa. One question asked "vt inueniretur quidam cubus numerus, qui cum suis duobus quadratis et decem radicibus in unum collectis essent uiginti" [@boncompagni1862, p. 228]. It asks for a cube that, with two of its squares and ten of its roots, makes twenty. In modern terms,
 $$ x^3 + 2x^2 + 10x = 20 . $$ {#eq:rena-flos}
 The Flos does not give a date on the pages that we opened.
 
 Fibonacci then compares the root with the irrational lines of Euclid's Book X (@sec:eucl-incommensurable). He goes through them and finds "nullum ipsorum congruere posse uni ex .x. radicibus supradictis", that none of them can be the root [@boncompagni1862, p. 228]. Later he sums up: "linea ab., ut demonstratum est, non est aliqua ex quindecim lineis, de quibus fit mentio in .xº euclidis" [@boncompagni1862, p. 234]. The line $ab$, as he has shown, is none of the fifteen lines of which Book X speaks.
 
-In modern terms each line of Book X is made from a rational line with ruler and compass, since Euclid makes it as the side of a square of a given area. So the modern form of the claim is that the root is not constructible. We prove this from @thm:rcc-wantzel, which says that a constructible number has a degree over $\mathbb{Q}$ that is a power of 2.
+In modern terms each line of Book X is made from a rational line with ruler and compass. Euclid makes it as the side of a square of a given area. So the modern form of the claim is that the root is not constructible. We prove this from @thm:rcc-wantzel, which says that a constructible number has a degree over $\mathbb{Q}$ that is a power of 2.
 
 ::: proposition prop:rena-flos (Fibonacci's claim in modern form) {lean="none: a statement about one cubic, proved here from the rational root theorem and the degree of a constructible number"}
 Let $f(x) = x^3 + 2x^2 + 10x - 20$. Then:
@@ -66,9 +64,7 @@ For $a = 2$, $b = 10$ and $c = -20$ it returns $p = \frac{26}3$ and $q = -\frac{
 $$ y^3 + \frac{26}{3}\,y = \frac{704}{27}, \qquad \left(\frac{352}{27}\right)^2 + \left(\frac{26}{9}\right)^3 = \frac{5240}{27} . $$ {#eq:rena-flos-depressed}
 This is a cube and things equal to a number, the kind of @eq:rena-six-twenty, and the number under the square root of the rule is positive. The rule of @thm:rena-cardano gives
 $$ y = \sqrt[3]{\sqrt{5240/27} + 352/27} - \sqrt[3]{\sqrt{5240/27} - 352/27} = 2.0354747745 , $$
-and $\alpha = y - \frac23 = 1.3688081078214$. Twelve steps of Newton's method from $x = 1$ give the same digits. In sexagesimal places the root is
-$$ \alpha = 1;22,7,42,33,4,38,30, \dots $$
-So Fibonacci's first five places are right, and his sixth place is 40 where the true digit is 38. As a number, @eq:rena-fib-root minus $\alpha$ is $3.2 \cdot 10^{-11}$. This is about one and a half units of the sixth place, since $60^{-6} = 2.1 \cdot 10^{-11}$.
+and $\alpha = y - \frac23 = 1.3688081078214$. Twelve steps of Newton's method from $x = 1$ give the same digits. In sexagesimal places the root is $\alpha = 1;22,7,42,33,4,38,30, \dots$. So Fibonacci's first five places are right, and his sixth place is 40 where the true digit is 38. As a number, @eq:rena-fib-root minus $\alpha$ is $3.2 \cdot 10^{-11}$. This is about one and a half units of the sixth place, since $60^{-6} = 2.1 \cdot 10^{-11}$.
 
 ::: check chk:rena-fibonacci
 
