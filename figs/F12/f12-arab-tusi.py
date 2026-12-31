@@ -52,4 +52,4 @@ def draw(cv):
         cv.label((X1, c), f"c={c}", pos="right", size="footnotesize")
     cv.point((r1, 11))
     cv.point((r2, 11))
-    cv.point((m, 16), "m", pos="above")
+    cv.point((m, 16), "m", pos="below")

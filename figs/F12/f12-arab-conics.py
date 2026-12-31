@@ -43,6 +43,7 @@ def draw(cv):
     cv.segment(D, E, color="ink", width=style.CTRL, dash="dashed")
     cv.segment(D, Z, color="ink", width=style.CTRL, dash="dashed")
     cv.right_angle(B, C, A)
-    for P, n, pos in ((A, "A", "left"), (B, "B", "below left"), (C, "C", "below"), (D, "D", "above right"),
-                      (E, "E", "below"), (Z, "Z", "left"), (H, "H", "left")):
+    for P, n, pos in ((A, "A", "left"), (B, "B", "below left"), (C, "C", "below"), (E, "E", "below"),
+                      (Z, "Z", "left"), (H, "H", "left")):
         cv.point(P, n, pos=pos)
+    cv.point(D, "D", pos="above left", gap=5.5)  # clear of the parabola and of the half circle
