@@ -101,7 +101,9 @@ Day proved the theorem in 1969 [@day1969, Theorem 1, p. 168]. Our proof follows 
 
 ::: example ex:mlc-day-malcev (Day terms from a Mal'cev term)
 Let $p$ be a Mal'cev term for $\mathcal{V}$. Put $n = 2$, $m_0 = x$, $m_1 = p(u, z, y)$ and $m_2 = u$. Then
-$$ m_1(x, y, y, x) = p(x, y, y) \approx x , \qquad m_1(x, x, u, u) = p(u, u, x) \approx x , \qquad m_1(x, y, y, u) = p(u, y, y) \approx u . $$
+$$ m_1(x, y, y, x) = p(x, y, y) \approx x , \qquad m_1(x, x, u, u) = p(u, u, x) \approx x , $$
+and
+$$ m_1(x, y, y, u) = p(u, y, y) \approx u . $$
 The second identity is the case $i = 0$ of @eq:mlc-day, and the third is the case $i = 1$. The identities for $m_0$ and $m_2$ are immediate. So $m_0, m_1, m_2$ are Day terms. With @thm:mlc-day (2), this gives a second proof that congruence permutable varieties are congruence modular.
 :::
 
