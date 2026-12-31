@@ -112,7 +112,7 @@ func KleinmanBass(a, b linsys.Matrix, T float64) linsys.Matrix {
 
 ## Khi thiếu một giả thiết
 
-Mệnh đề này cần tính điều khiển được, chứ không chỉ tính ổn định hóa được. Với $A = \operatorname{diag}(1, -1)$ và $b = e_1$, cặp này ổn định hóa được, nhưng $e^{-As} b = (e^{-s}, 0)$, nên $V_T$ có hàng thứ hai bằng $0$ và không có nghịch đảo. Định lý cần $\operatorname{Re} \lambda \ge 0$ trong (b) chứ không phải mọi $\lambda$: cặp ở đầu mục này không thỏa tiêu chuẩn hạng tại $\lambda = -1$ mà vẫn ổn định hóa được. Với $A = \operatorname{diag}(1, 1)$ và $b = e_1$, tiêu chuẩn không thỏa tại $\lambda = 1$, và không độ lợi nào, cũng không điều khiển nào, đưa được $x_2(t) = e^t x_2(0)$ về $0$.
+Mệnh đề này cần tính điều khiển được, chứ không chỉ tính ổn định hóa được. Với $A = \operatorname{diag}(1, -1)$ và $b = e_1$, cặp này ổn định hóa được, nhưng $e^{-As} b = (e^{-s}, 0)$, nên $V_T$ có hàng thứ hai bằng $0$ và không có nghịch đảo. Định lý cần $\operatorname{Re} \lambda \ge 0$ trong (b) chứ không phải mọi $\lambda$: cặp ở đầu mục này không thỏa tiêu chuẩn hạng tại $\lambda = -1$ mà vẫn ổn định hóa được. Với $A = \operatorname{diag}(1, 1)$ và $b = e_1$, tiêu chuẩn không thỏa mãn tại $\lambda = 1$, và không độ lợi nào, cũng không điều khiển nào, đưa được $x_2(t) = e^t x_2(0)$ về $0$.
 
 ::: check chk:stbz-stabilizable
 1. Cặp $A = \begin{bmatrix} 0 & 1 \\ 0 & 1 \end{bmatrix}$, $b = e_1$ có ổn định hóa được không? Dùng tiêu chuẩn (b).
