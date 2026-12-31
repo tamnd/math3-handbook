@@ -3,12 +3,12 @@ title: Summary
 ---
 
 - The classical groups, $\mu_n$, $\alpha_p$ and the constant groups have the Hopf algebras of @prop:agsc-examples.
-- A kernel is a closed subgroup scheme (@prop:agsc-kernel). A Frobenius kernel has one point over every field, and $\mathcal{O}(\mathrm{GL}_{n,(r)})$ has dimension $p^{rn^2}$ (@prop:agsc-frobenius-kernel).
-- A representation lies in a sum of copies of the regular one (@prop:agsc-regular), and a closed subgroup scheme is a stabilizer for every $R$ (@prop:agsc-stabilizer).
-- $\operatorname{Lie}(G) = \ker(G(k[\varepsilon]) \to G(k))$ is the space of derivations into $k_e$, of $(I/I^2)^*$ and of the left invariant derivations; for $\mathrm{GL}_n$ it is $\mathfrak{gl}_n$ (@thm:agsc-lie-algebra).
+- Kernels are closed subgroup schemes (@prop:agsc-kernel). Frobenius kernels have one point over every field, and $\dim \mathcal{O}(\mathrm{GL}_{n,(r)}) = p^{rn^2}$ (@prop:agsc-frobenius-kernel).
+- Representations embed in sums of the regular one (@prop:agsc-regular), and closed subgroup schemes are stabilizers (@prop:agsc-stabilizer).
+- $\operatorname{Lie}(G) = \ker(G(k[\varepsilon]) \to G(k))$ is the space of derivations into $k_e$, $(I/I^2)^*$, and the left invariant derivations; $\operatorname{Lie}(\mathrm{GL}_n) = \mathfrak{gl}_n$ (@thm:agsc-lie-algebra).
 - $\dim \operatorname{Lie}(G) \geq \dim \mathcal{O}(G)$, with equality exactly for smooth $G$ (@prop:agsc-smooth); in characteristic $0$ every $G$ is smooth (@thm:agsc-cartier).
 - Over $k = \overline{k}$, smooth group schemes are affine algebraic groups (@thm:agsc-points), and $G_{\mathrm{red}}(k) = G(k)$ (@prop:agsc-reduced).
-- $\operatorname{Lie}(G_{(r)}) = \operatorname{Lie}(G)$ (@prop:agsc-frobenius-lie). The groups $\mu_p$, $\alpha_p$ and $\mathbb{Z}/p$ are pairwise not isomorphic (@prop:agsc-order-p), and Cartier duality exchanges $\mu_n$ and $\mathbb{Z}/n$ and fixes $\alpha_p$ (@prop:agsc-cartier-duality).
+- $\operatorname{Lie}(G_{(r)}) = \operatorname{Lie}(G)$ (@prop:agsc-frobenius-lie). The groups $\mu_p$, $\alpha_p$, $\mathbb{Z}/p$ are pairwise not isomorphic (@prop:agsc-order-p); Cartier duality exchanges $\mu_n$ and $\mathbb{Z}/n$ and fixes $\alpha_p$ (@prop:agsc-cartier-duality).
 
 ## Symbols
 

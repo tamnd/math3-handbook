@@ -22,8 +22,6 @@ $$ (\psi \otimes \mathrm{id})\rho(e_j) = \sum_l \psi(e_l) \otimes c_{lj} = \Big(
 which is the coaction of $A^m$ applied to $\psi(e_j)$. So $\psi$ is a map of comodules, and by part 2 of @thm:tnag-comodules a map of representations. The counit law $(\mathrm{id} \otimes \varepsilon)\rho = \mathrm{id}$ gives $\varepsilon(c_{ij}) = \delta_{ij}$. So $\varepsilon$ applied to the coordinates of $\psi(v)$ gives $(\xi_1(v), \dots, \xi_m(v))$, and $\psi(v) = 0$ implies $v = 0$.
 :::
 
-By @thm:tnag-algebraic an algebraic group scheme has a faithful representation of finite dimension, so it is a closed subgroup scheme of some $\mathrm{GL}_m$.
-
 ## Stabilizers
 
 For a representation $V$ and a subspace $W$, the $g \in G(R)$ with $g(W \otimes R) = W \otimes R$ form the *stabilizer* of $W$. For example, in $\mathrm{SL}_2$ the space $V = kc + kd$ is stable under $\Delta$ by @ex:agsc-sl2-hopf, and $\rho_g(c \otimes 1) = c \otimes a(g) + d \otimes c(g)$. So the stabilizer of $kc$ is the upper triangular group $V((c))$, since $a(g)d(g) = 1$ when $c(g) = 0$. We follow the proof of [@milne2015a, Theorem 4.19].

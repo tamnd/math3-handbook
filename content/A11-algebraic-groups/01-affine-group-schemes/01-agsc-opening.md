@@ -22,8 +22,6 @@ For other groups the points over fields tell almost nothing. Let $\operatorname{
 
 What does the algebra see that the points do not see? It sees a Lie algebra at $e$ (Section 1.5) and whether the group is smooth (Section 1.6). It sees finite groups with one point, such as $\mu_p$, $\alpha_p$ and the Frobenius kernels (Sections 1.3 and 1.8). Over an algebraically closed field the points determine exactly the smooth groups (Section 1.7).
 
-From Chapter 2 to Chapter 11 the field $k$ is algebraically closed, and the groups are linear algebraic groups, which @thm:agsc-points identifies with the smooth affine group schemes of finite type. Group schemes that are not smooth come back in Chapters 11 and 12.
-
 ::: check chk:agsc-opening
 1. Which matrices $1 + \varepsilon X$ lie in $\mathrm{GL}_2(k[\varepsilon])$?
 2. Find all $x \in \mathbb{F}_3[\varepsilon]$ with $x^3 = 1$.
