@@ -63,10 +63,10 @@ Xuất phát với một con cái mới sinh, $n(0) = (1, 0, 0)$. Các tổng v�
 | $t$ | 7 | 8 | 9 | 10 | 11 | 12 | |
 | $N(t)$ | 1.479 | 2.125 | 2.406 | 2.542 | 3.328 | 3.677 | |
 
-Tại $t = 12$, các tỉ phần là $(0.6161, 0.3144, 0.0694)$. Vectơ riêng của $\lambda$ có tổng các phần tử bằng 1 là $w = (0.6444, 0.2765, 0.0791)$, và các tỉ phần dần tới nó. Khoảng cách tới $w$ giảm đi khoảng $0.9264/1.16537 = 0.795$ lần mỗi năm. Theo @thm:popm-growth, mọi điểm xuất phát đều quên phân bố tuổi của nó theo cách này. Hàm `Leslie` của phần ví dụ dựng cả hai ma trận, và phép thử `TestBeetle` kiểm tra $L^3 = I$, nghiệm $\lambda$ và các tỉ phần.
+Tại $t = 12$, các tỉ phần là $(0.6161, 0.3144, 0.0694)$. Vectơ riêng của $\lambda$ có tổng các phần tử bằng 1 là $w = (0.6444, 0.2765, 0.0791)$, và các tỉ phần dần tới nó. Mỗi năm, khoảng cách tới $w$ được nhân với khoảng $0.9264/1.16537 = 0.795$. Theo @thm:popm-growth, mọi điểm xuất phát đều quên phân bố tuổi của nó theo cách này. Hàm `Leslie` của phần ví dụ dựng cả hai ma trận, và phép thử `TestBeetle` kiểm tra $L^3 = I$, nghiệm $\lambda$ và các tỉ phần.
 :::
 
-Điều gì đã thay đổi? Trong $L$, mỗi con cái non có mẹ của nó đúng ba năm trước nó. Một dòng dõi chỉ đi qua lớp thứ nhất tại các bội của 3 năm. Trong $\tilde L$, một con cái có thể làm mẹ ở tuổi 2 hoặc ở tuổi 3, và ước chung lớn nhất của 2 và 3 là 1. @prop:popm-primitive chứng minh rằng ước số này quyết định vấn đề cho mọi ma trận Leslie.
+Điều gì đã thay đổi? Trong $L$, mỗi con cái được sinh ra đúng ba năm sau mẹ của nó. Một dòng dõi chỉ đi qua lớp thứ nhất tại các bội của 3 năm. Trong $\tilde L$, một con cái có thể làm mẹ ở tuổi 2 hoặc ở tuổi 3, và ước chung lớn nhất của 2 và 3 là 1. @prop:popm-primitive chứng minh rằng ước số này quyết định vấn đề cho mọi ma trận Leslie.
 
 ::: pitfall pit:popm-fixed-not-stable (Một phân bố cố định nhưng không hút)
 Con bọ có một vectơ dương $w = (6, 3, 1)$ với $L w = w$. Ta dễ muốn nói rằng mọi điểm xuất phát đều dần tới phân bố này. Điều đó sai: từ $(1, 0, 0)$, các tỉ phần là $(1, 0, 0)$, $(0, 1, 0)$, $(0, 0, 1)$ rồi lại như vậy. Một vectơ riêng dương của một ma trận có các phần tử $\ge 0$ chỉ hút các điểm xuất phát khác nếu trị riêng của nó có môđun lớn hơn hẳn môđun của mọi trị riêng khác. Với $L$, cả ba trị riêng đều có môđun 1.

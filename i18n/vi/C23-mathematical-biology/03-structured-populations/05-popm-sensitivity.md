@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Rùa biển đầu to đẻ trứng trên các bãi biển, và gần như mọi công sức bảo vệ chúng đều dồn vào các trứng này. Năm 1987, Crouse, Crowder và Caswell hỏi đây có phải là cách dùng công sức tốt nhất không [@crousecrowdercaswell1987, page 1412]. Một thay đổi của một phần tử của ma trận dự phóng làm thay đổi $\lambda$. Với cùng một thay đổi nhỏ, phần tử nào làm $\lambda$ thay đổi nhiều nhất?
+Rùa quản đồng đẻ trứng trên các bãi biển, và gần như mọi công sức bảo vệ chúng đều dồn vào các trứng này. Năm 1987, Crouse, Crowder và Caswell hỏi đây có phải là cách dùng công sức tốt nhất không [@crousecrowdercaswell1987, page 1412]. Một thay đổi của một phần tử của ma trận dự phóng làm thay đổi $\lambda$. Với cùng một thay đổi nhỏ, phần tử nào làm $\lambda$ thay đổi nhiều nhất?
 
 ## Đạo hàm của một trị riêng đơn
 
@@ -44,7 +44,7 @@ Tổng bằng 1. Sự sống sót trong năm thứ nhất có độ co giãn l�
 
 Trong một ma trận Leslie, các độ co giãn có một dạng đơn giản. Gọi $\omega$ là tuổi sinh đẻ cuối cùng, tức là $i$ lớn nhất với $f_i > 0$.
 
-::: theorem thm:popm-hamilton (Độ co giãn theo tỉ lệ sống sót theo tuổi) {lean="none: chứng minh lấy đạo hàm của tổng Euler-Lotka; Mathlib có định lý hàm ẩn, nhưng không có ma trận Leslie"}
+::: theorem thm:popm-hamilton (Độ co giãn theo sự sống sót ở từng tuổi) {lean="none: chứng minh lấy đạo hàm của tổng Euler-Lotka; Mathlib có định lý hàm ẩn, nhưng không có ma trận Leslie"}
 Cho $L$ là ma trận Leslie @eq:popm-leslie với mọi $s_a > 0$ và một $\ell_i f_i > 0$ nào đó, và cho $\lambda$ là nghiệm của @eq:popm-euler-lotka. Khi đó $\lambda$ là một hàm thuộc lớp $C^1$ của $f_1, \dots, f_m$ và $s_1, \dots, s_{m-1}$, với
 $$ \frac{f_i}{\lambda} \frac{\partial \lambda}{\partial f_i} = \frac{\ell_i f_i \lambda^{-i}}{\bar T} , \qquad e_a = \frac{s_a}{\lambda} \frac{\partial \lambda}{\partial s_a} = \frac{1}{\bar T} \sum_{i > a} \ell_i f_i \lambda^{-i} , $$ {#eq:popm-hamilton}
 trong đó $\bar T$ là thời gian thế hệ của @eq:popm-leslie-vectors. Vậy $e_a$ không tăng theo $a$, $e_a - e_{a+1}$ là độ co giãn theo $f_{a+1}$, và $e_a = 0$ với $a \ge \omega$.
@@ -60,7 +60,7 @@ Nhân với $f_i / \lambda$ và với $s_a / \lambda$. Tổng trong $e_a$ có í
 
 Chứng minh không dùng tính bất khả quy. Ma trận có thể có các lớp sau tuổi sinh đẻ cuối cùng, như phần lớn các bảng sống, và khi đó $L$ khả quy. Nghiệm của @eq:popm-euler-lotka vẫn là $\rho(L)$ và vẫn là nghiệm đơn, theo @prop:popm-euler-lotka, và chứng minh chỉ cần có vậy.
 
-Tốc độ tăng trưởng là $r = \ln \lambda$, nên $e_a = \partial r / \partial \ln s_a$. Trong bài viết của Baudisch, đạo hàm này là chỉ số của Hamilton cho lực chọn lọc ở tuổi $a$. Baudisch viết: "because H† declines as age increases, Hamilton concluded that the force of selection must decline with age" (vì H† giảm khi tuổi tăng, Hamilton kết luận rằng lực chọn lọc phải giảm theo tuổi) [@baudisch2005; @hamilton1966]. Baudisch cũng viết rằng các chỉ số này "imply that the force of selection drops to zero when reproduction ceases" (kéo theo rằng lực chọn lọc giảm về không khi sự sinh sản dừng lại). @thm:popm-hamilton là dạng của cả hai phát biểu này trong một mô hình Leslie.
+Tốc độ tăng trưởng là $r = \ln \lambda$, nên $e_a = \partial r / \partial \ln s_a$. Trong bài viết của Baudisch, đạo hàm này là chỉ số của Hamilton cho lực chọn lọc ở tuổi $a$. Baudisch viết: "because H† declines as age increases, Hamilton concluded that the force of selection must decline with age" (vì H† giảm khi tuổi tăng, Hamilton kết luận rằng lực chọn lọc phải giảm theo tuổi) [@baudisch2005; @hamilton1966]. Baudisch cũng viết rằng các chỉ số này "imply that the force of selection drops to zero when reproduction ceases" (kéo theo rằng lực chọn lọc giảm về 0 khi sự sinh sản dừng lại). @thm:popm-hamilton là dạng của cả hai phát biểu này trong một mô hình Leslie.
 
 ::: example ex:popm-force (Một bảng sống mười hai năm)
 Lấy $m = 12$ tuổi, với các độ mắn đẻ $f = (0, 0, 0.5, 1, 1, 1, 0.8, 0.5, 0, 0, 0, 0)$ và các tỉ lệ sống sót $s = (0.5, 0.7, 0.8, \dots, 0.8)$. Các số này được đặt ra cho ví dụ này. Nghiệm của @eq:popm-euler-lotka là $\lambda = 1.00604$. Các độ co giãn theo tỉ lệ sống sót là
@@ -93,9 +93,9 @@ func SurvivalElasticity(f, s []float64) []float64 {
 }
 ```
 
-## Rùa biển đầu to
+## Rùa quản đồng
 
-Crouse, Crowder và Caswell dựng một mô hình có bảy giai đoạn từ một bảng sống của Frazer [@crousecrowdercaswell1987, Table 3, page 1415]. Các giai đoạn là trứng và rùa con mới nở, rùa non nhỏ từ 1 đến 7 tuổi, rùa non lớn từ 8 đến 15 tuổi, và rùa gần trưởng thành từ 16 đến 21 tuổi. Ba giai đoạn cuối là rùa sinh sản lần đầu 22 tuổi, rùa quay lại sinh sản năm đầu 23 tuổi, và rùa sinh sản trưởng thành từ 24 đến 54 tuổi. Các giá trị giả định một quần thể giảm 3% mỗi năm. Tỉ lệ sống sót hằng năm của các giai đoạn là $0.6747$, $0.7857$, $0.6758$, $0.7425$, và $0.8091$ cho ba giai đoạn cuối, còn các độ mắn đẻ là 127, 4 và 80 trứng mỗi năm cho ba giai đoạn sinh sản.
+Crouse, Crowder và Caswell dựng một mô hình có bảy giai đoạn từ một bảng sống của Frazer [@crousecrowdercaswell1987, Table 3, page 1415]. Các giai đoạn là trứng và rùa con mới nở, rùa non nhỏ từ 1 đến 7 tuổi, rùa non lớn từ 8 đến 15 tuổi, và rùa gần trưởng thành từ 16 đến 21 tuổi. Ba giai đoạn cuối là rùa sinh sản lần đầu 22 tuổi, rùa lần đầu quay lại bãi đẻ ở 23 tuổi, và rùa sinh sản trưởng thành từ 24 đến 54 tuổi. Các giá trị giả định một quần thể giảm 3% mỗi năm. Tỉ lệ sống sót hằng năm của các giai đoạn là $0.6747$, $0.7857$, $0.6758$, $0.7425$, và $0.8091$ cho ba giai đoạn cuối, còn các độ mắn đẻ là 127, 4 và 80 trứng mỗi năm cho ba giai đoạn sinh sản.
 
 Một giai đoạn kéo dài $d$ năm với tỉ lệ sống sót hằng năm $p$ cho hai phần tử: xác suất $P$ để sống sót và ở lại, và xác suất $G$ để sống sót và lớn lên sang giai đoạn tiếp theo [@crousecrowdercaswell1987, equations (1) and (2), page 1415]:
 $$ P = p \, \frac{1 - p^{d-1}}{1 - p^d} , \qquad G = \frac{p^d (1 - p)}{1 - p^d} . $$ {#eq:popm-stage}

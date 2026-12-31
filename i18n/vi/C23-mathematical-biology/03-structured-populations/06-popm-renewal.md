@@ -22,7 +22,7 @@ Số $k(a) \, da$ là số trung bình các con cái mà một con cái mới si
 
 Thay @eq:popm-age-density vào tốc độ sinh. Với $a < t$, hàm dưới dấu tích phân là $k(a) B(t - a)$. Với $a \ge t$, đặt $b = a - t$, và dùng $f(a) \ell(a) = k(a)$. Khi đó
 $$ B(t) = G(t) + \int_0^t k(a) \, B(t - a) \, da , \qquad G(t) = \int_0^\infty n_0(b) \, \frac{k(b + t)}{\ell(b)} \, db , $$ {#eq:popm-lotka-renewal}
-với hàm dưới dấu tích phân bằng $0$ ở những nơi $\ell(b) = 0$. Hàm $G(t)$ là tốc độ sinh tại thời điểm $t$ từ các con cái đã sống tại thời điểm $0$. Đây là phương trình đổi mới của Lotka. Nếu tích phân chạy trên mọi $a \ge 0$ và không có $G$, thì $B(t) = e^{rt}$ là nghiệm của $B(t) = \int_0^\infty k(a) B(t - a) \, da$ khi và chỉ khi
+với hàm dưới dấu tích phân bằng $0$ ở những nơi $\ell(b) = 0$. Hàm $G(t)$ là tốc độ sinh tại thời điểm $t$ từ các con cái còn sống tại thời điểm $0$. Đây là phương trình đổi mới của Lotka. Nếu tích phân chạy trên mọi $a \ge 0$ và không có $G$, thì $B(t) = e^{rt}$ là nghiệm của $B(t) = \int_0^\infty k(a) B(t - a) \, da$ khi và chỉ khi
 $$ \psi(r) = \int_0^\infty e^{-ra} \, k(a) \, da = 1 . $$ {#eq:popm-lotka}
 Đây là phương trình Euler-Lotka trong thời gian liên tục. Thay $k$ bằng các khối lượng điểm $\ell_i f_i$ tại các tuổi $i = 1, \ldots, m$, và đặt $\lambda = e^r$. Khi đó @eq:popm-lotka trở thành @eq:popm-euler-lotka. Với một nghiệm $r$, đặt
 $$ \kappa = \int_0^\infty a \, e^{-ra} \, k(a) \, da . $$ {#eq:popm-kappa}
@@ -61,7 +61,7 @@ Cho $k(a) = c \, e^{-a} / (1 + a^2)$ với $c > 0$. Khi đó $I = [-1, \infty)$,
 
 ## Số sinh tăng với tốc độ $r$
 
-Kế hoạch của chứng minh. Nhân @eq:popm-lotka-renewal với $e^{-rt}$. Nhân mới $e^{-ra} k(a)$ là một mật độ xác suất có trung bình $\kappa$. Vậy phương trình mới là một phương trình đổi mới của P4 cho một khoảng cách có mật độ này. P4 cho một nghiệm bị chặn địa phương và, theo định lý đổi mới then chốt, giới hạn của nó. Một mật độ không có nguyên tử, nên phân phối của khoảng cách không có dạng lưới.
+Kế hoạch của chứng minh. Nhân @eq:popm-lotka-renewal với $e^{-rt}$. Hàm nhân mới $e^{-ra} k(a)$ là một mật độ xác suất có trung bình $\kappa$. Vậy phương trình mới là một phương trình đổi mới của P4 cho một khoảng cách có mật độ này. P4 cho một nghiệm bị chặn địa phương và, theo định lý đổi mới then chốt, giới hạn của nó. Một mật độ không có nguyên tử, nên phân phối của khoảng cách không có dạng lưới.
 
 ::: theorem thm:popm-renewal (Số sinh tăng với tốc độ $r$) {lean="none: chứng minh dùng định lý đổi mới then chốt của P4, định lý này chưa có chứng minh Lean trong bộ sách này"}
 Cho $k \ge 0$ đo được, cho $r$ là một nghiệm thực của @eq:popm-lotka, và cho $\kappa < \infty$. Cho $G : [0, \infty) \to \mathbb{R}$ đo được và bị chặn địa phương, và cho $z(t) = e^{-rt} G(t)$ khả tích Riemann trực tiếp (@def:renw-dri). Khi đó:
@@ -81,7 +81,7 @@ $$ Z(t) = z(t) + \int_0^t \tilde k(a) \, Z(t - a) \, da = z(t) + \mathbb{E}\big[
 Với phần 2, cho $d > 0$. Tập $\{d, 2d, \ldots\}$ đếm được, nên nó có xác suất $0$ dưới một mật độ, và phân phối của $X$ không có dạng lưới (@def:renw-arithmetic). Phần 1 của @thm:renw-key cho $Z(t) \to \frac{1}{\kappa} \int_0^\infty z$.
 :::
 
-Chứng minh chỉ dùng $k$ qua mật độ $\tilde k$: nó cần $k$ đo được, $\psi(r) = 1$ và $\kappa < \infty$. Nó không cần $k$ liên tục, kể cả hầu khắp nơi, và không cần cận nào cho $f$. Điều kiện về tính chính quy được đặt lên $G$, qua tính khả tích Riemann trực tiếp. Với một tốc độ chết liên tục và một hàm $f$ bị chặn, liên tục từng khúc và bằng $0$ trên một tuổi nào đó, @prop:pfo-population của N9 tìm các nghiệm mũ và dấu của tốc độ. Định lý thêm vào giới hạn cho mọi điểm xuất phát.
+Chứng minh chỉ dùng $k$ qua mật độ $\tilde k$: nó cần $k$ đo được, $\psi(r) = 1$ và $\kappa < \infty$. Nó không cần $k$ liên tục, thậm chí không cần liên tục hầu khắp nơi, và không cần cận nào cho $f$. Điều kiện về tính chính quy được đặt lên $G$, qua tính khả tích Riemann trực tiếp. Với một tốc độ chết liên tục và một hàm $f$ bị chặn, liên tục từng khúc và bằng $0$ trên một tuổi nào đó, @prop:pfo-population của N9 tìm các nghiệm mũ và dấu của tốc độ. Định lý thêm vào giới hạn cho mọi điểm xuất phát.
 
 Để kiểm tra tính khả tích Riemann trực tiếp, ta dùng một cận kiểu như @lem:renw-dri-monotone.
 
@@ -97,7 +97,7 @@ Cho $\varepsilon > 0$, và chọn $T$ với $\int_T^\infty M < \varepsilon$. Cho
 
 ## Phân bố tuổi ổn định
 
-Định lý nói về số sinh. Mật độ tuổi suy ra từ @eq:popm-age-density. Đặt $\tilde\ell(a) = e^{-ra} \ell(a)$ và $W = \int_0^\infty \tilde\ell$. Một điểm xuất phát có dạng $n_0 = h \, \tilde\ell$, với $h$ bị chặn, nhiều nhất là một bội của hình dạng ổn định.
+Định lý nói về số sinh. Mật độ tuổi suy ra từ @eq:popm-age-density. Đặt $\tilde\ell(a) = e^{-ra} \ell(a)$ và $W = \int_0^\infty \tilde\ell$. Một điểm xuất phát có dạng $n_0 = h \, \tilde\ell$, với $h$ bị chặn, không vượt quá một bội của hình dạng ổn định.
 
 ::: corollary cor:popm-stable-age (Các tuổi ổn định dần) {lean="none: chứng minh dùng định lý đổi mới then chốt của P4, định lý này chưa có chứng minh Lean trong bộ sách này"}
 Cho $\ell$, $f$ và $k$ như trong @def:popm-maternity. Cho $r$ là một nghiệm thực của @eq:popm-lotka với $\kappa < \infty$, và cho $W < \infty$. Cho $n_0(b) = h(b) \, e^{-rb} \ell(b)$, trong đó $h$ đo được với $0 \le h \le C$. Đặt $\tilde k(a) = e^{-ra} k(a)$ và $\tilde K(b) = \int_b^\infty \tilde k$.

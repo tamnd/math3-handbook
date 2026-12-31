@@ -81,7 +81,7 @@ Với $m = 1$, mệnh đề cho $\gamma = \mathbb{E} \ln \lambda_1$, như trong 
 
 ## Những hạt chờ đợi
 
-Một cây hằng năm sống một mùa, nhưng hạt của nó có thể chờ trong đất. Mỗi năm, một tỉ lệ $g \in [0, 1]$ của số hạt nảy mầm. Một hạt nảy mầm cho một số ngẫu nhiên $Y_t$ hạt mới. Một hạt chờ đợi sống sót trong đất với xác suất $\sigma > 0$. Vậy
+Một cây hằng năm sống một mùa, nhưng hạt của nó có thể chờ trong đất. Mỗi năm, các hạt nảy mầm với tỉ lệ $g \in [0, 1]$. Một hạt nảy mầm cho một số ngẫu nhiên $Y_t$ hạt mới. Một hạt chờ đợi sống sót trong đất với xác suất $\sigma > 0$. Vậy
 $$ N_{t+1} = \big( g Y_t + (1 - g) \sigma \big) N_t , \qquad \Lambda(g) = \mathbb{E} \ln \big( g Y + (1 - g) \sigma \big) . $$ {#eq:popm-seed-bank}
 Theo @thm:popm-geometric-mean, $\Lambda(g)$ là tốc độ tăng trưởng của hầu hết mọi đường đi khi các sản lượng $Y_t$ là i.i.d. với phân phối của $Y$ và $\Lambda(g)$ hữu hạn.
 

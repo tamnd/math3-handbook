@@ -66,7 +66,7 @@ Với $\mu > \rho(S)$, chuỗi $(\mu I - S)^{-1} = \sum_{t \ge 0} \mu^{-t-1} S^t
 *Bước 4: dấu bằng.* Nếu $S = 0$, thì $K = F = A$ và $R_0 = \lambda$. Cho $S \ne 0$ và $R_0 \ne 1$. Với mọi $\mu > \rho(S)$, một phần tử của $(\mu I - S)^{-1}$ bằng $0$ khi và chỉ khi phần tử này bằng $0$ trong mọi lũy thừa $S^t$. Vậy $M_\lambda$ và $K$ có các phần tử bằng không ở cùng các vị trí, và $K \ge \varepsilon M_\lambda$ với một $\varepsilon > 0$ nào đó. Do đó $R_0 \ge \varepsilon > 0$ theo bước 2 và phần 1 của @lem:popm-spectral-tools. Đặt $C = S + F / R_0$. Ma trận này có các phần tử bằng không ở cùng các vị trí như $A$, nên nó bất khả quy, và ma trận thế hệ kế tiếp $K / R_0$ của nó có bán kính phổ 1. Theo các bước 1 đến 3 áp dụng cho $C$, $\rho(C) = 1$. Nếu $R_0 > 1$, thì $R_0 C - A = (R_0 - 1) S \ge 0$ khác $0$, và phần 3 của @lem:popm-spectral-tools cho ma trận bất khả quy $R_0 C$ cho $\lambda < \rho(R_0 C) = R_0$. Nếu $R_0 < 1$, thì $A - R_0 C = (1 - R_0) S \ge 0$ khác $0$, và phần 3 cho ma trận bất khả quy $A$ cho $R_0 = \rho(R_0 C) < \lambda$.
 :::
 
-Li và Schneider chứng minh dạng ngặt cho một ma trận bất khả quy với $S \ne 0$, và một dạng với các bất đẳng thức không ngặt cho các ma trận khả quy [@lischneider2002, Theorems 3.1 and 3.3]. Phép thử `TestR0Order` của phần ví dụ lấy ngẫu nhiên 1000 ma trận bất khả quy, với các cách tách cho $F$ có những hàng bằng không, và với một số cách tách được chỉnh để $R_0 = 1$. Trong mọi trường hợp, ba số $1$, $\lambda$ và $R_0$ đến theo một trong các thứ tự của @thm:popm-r0, với các bất đẳng thức ngặt khi $S \ne 0$.
+Li và Schneider chứng minh dạng ngặt cho một ma trận bất khả quy với $S \ne 0$, và một dạng với các bất đẳng thức không ngặt cho các ma trận khả quy [@lischneider2002, Theorems 3.1 and 3.3]. Phép thử `TestR0Order` của phần ví dụ lấy ngẫu nhiên 1000 ma trận bất khả quy, với các cách tách cho $F$ có những hàng toàn số 0, và với một số cách tách được chỉnh để $R_0 = 1$. Trong mọi trường hợp, ba số $1$, $\lambda$ và $R_0$ đến theo một trong các thứ tự của @thm:popm-r0, với các bất đẳng thức ngặt khi $S \ne 0$.
 
 ::: example ex:popm-census-time (Sinh trước hay sống sót trước)
 Một loài động vật sinh sản mỗi năm một lần và đẻ $b$ con cái. Một con cái non sống tới một năm tuổi với xác suất $s_0$, và một con trưởng thành sống thêm một năm với xác suất $s$. Đếm các con vật ngay trước mùa sinh sản. Khi đó có một lớp, là các con trưởng thành, và $\lambda = s_0 b + s$, với $F = s_0 b$ và $S = s$. Vậy $R_0 = s_0 b / (1 - s)$.
@@ -84,14 +84,14 @@ Hệ số tăng trưởng là một tính chất của $A$, nhưng $R_0$ là m�
 
 Trong thời gian liên tục, một quần thể có cấu trúc thỏa mãn $n' = (F - V) n$. Ma trận $F \ge 0$ chứa các tốc độ sinh. Ma trận $V$ chứa các tốc độ chết và tốc độ chuyển giữa các lớp: $V_{ii}$ là tốc độ rời lớp $i$. Với $i \ne j$, số $-V_{ij} \ge 0$ là tốc độ chuyển từ lớp $j$ sang lớp $i$. Tốc độ tăng trưởng của quần thể là hoành độ phổ $s(F - V)$, tức là phần thực lớn nhất của một trị riêng. Phần tử $(V^{-1})_{kj}$ là thời gian trung bình mà một cá thể của lớp $j$ ở trong lớp $k$ trong cả đời nó, nên $F V^{-1}$ là ma trận thế hệ kế tiếp.
 
-::: theorem thm:popm-metzler (Ngưỡng trong thời gian liên tục) {lean="none: chứng minh quy về @thm:popm-r0, định lý chưa có chứng minh Lean ở đây"}
+::: theorem thm:popm-metzler (Ngưỡng trong thời gian liên tục) {lean="none: chứng minh quy về @thm:popm-r0, định lý này chưa có chứng minh Lean ở đây"}
 Cho $F \ge 0$ với $F \ne 0$, và cho $V$ là một ma trận thực khả nghịch với $V_{ij} \le 0$ khi $i \ne j$ và $V^{-1} \ge 0$. Giả sử $F - V + cI$ bất khả quy với một $c > 0$ nào đó làm mọi phần tử của nó $\ge 0$. Khi đó $s(F - V)$ và $\rho(F V^{-1}) - 1$ cùng âm, cùng bằng $0$ hoặc cùng dương.
 :::
 
 ::: proof
 Vị trí của các phần tử ngoài đường chéo không phụ thuộc vào $c$, và một $c$ lớn hơn chỉ thêm các vòng. Vậy ta có thể lấy $c$ đủ lớn để $c \ge V_{ii}$ với mọi $i$ và $F - V + cI$ bất khả quy. Đặt $S = I - V/c$ và $B = I + (F - V)/c = F/c + S$. Khi đó $S \ge 0$, $F/c \ge 0$, $F/c \ne 0$, và $B$ bất khả quy.
 
-Thứ nhất, $\rho(S) < 1$. Ở đây $I - S = V/c$, nên $(I - S)^{-1} = c V^{-1} \ge 0$. Theo phần 2 của @lem:popm-spectral-tools, $S x = \rho(S) x$ với một $x \ge 0$, $x \ne 0$ nào đó. Khi đó $(I - S) x = (1 - \rho(S)) x$, và $1 - \rho(S) \ne 0$ vì $I - S$ khả nghịch. Vậy $x = (1 - \rho(S)) (I - S)^{-1} x$. Vectơ $(I - S)^{-1} x$ là $\ge 0$ và khác $0$, nên $1 - \rho(S) > 0$.
+Thứ nhất, $\rho(S) < 1$. Ở đây $I - S = V/c$, nên $(I - S)^{-1} = c V^{-1} \ge 0$. Theo phần 2 của @lem:popm-spectral-tools, $S x = \rho(S) x$ với một $x \ge 0$, $x \ne 0$ nào đó. Khi đó $(I - S) x = (1 - \rho(S)) x$, và $1 - \rho(S) \ne 0$ vì $I - S$ khả nghịch. Vậy $x = (1 - \rho(S)) (I - S)^{-1} x$. Vectơ $(I - S)^{-1} x$ có mọi phần tử $\ge 0$ và khác $0$, nên $1 - \rho(S) > 0$.
 
 Thứ hai, ma trận thế hệ kế tiếp của $B = F/c + S$ là $(F/c)(c V^{-1}) = F V^{-1}$, nên $R_0$ của nó là $\rho(F V^{-1})$.
 

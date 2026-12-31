@@ -1,0 +1,13 @@
+key: kuhn1968
+type: article
+authors: [Harold W. Kuhn]
+title: Simplicial approximation of fixed points
+journal: Proceedings of the National Academy of Sciences
+volume: 61
+number: 4
+year: 1968
+pages: 1238-1242
+doi: 10.1073/pnas.61.4.1238
+open: true
+url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC225246/
+note: Connects Scarf's algorithm, which it calls pathbreaking, with Sperner's lemma for pseudomanifolds. It forms a graph on the simplices that carry the labels 0 to n-1, and shows that the number of such simplices on the boundary and the number of fully labeled ones have the same parity. Its algorithm uses the subdivision of a simplex in which a cell is given by a vertex and a permutation, and adds one layer of vertices with fixed labels so that the search has a unique start. Opened in full at PubMed Central.

@@ -27,14 +27,14 @@ reviewed_by: ""
 :::
 
 ::: answer chk:popm-r0
-1. $1.5/1.5^2 + 1.125/1.5^3 = 2/3 + 1/3 = 1$, nên $\lambda = 1.5$. Vì $S \ne 0$, thứ tự chặt $1 < 1.5 < 2.625$ đúng.
+1. $1.5/1.5^2 + 1.125/1.5^3 = 2/3 + 1/3 = 1$, nên $\lambda = 1.5$. Vì $S \ne 0$, thứ tự ngặt $1 < 1.5 < 2.625$ đúng.
 2. $F - V = \begin{pmatrix} -(g + d_1) & b \\ g & -d_2 \end{pmatrix}$ có biệt thức $(g + d_1 - d_2)^2 + 4 b g \ge 0$, nên các trị riêng của nó là số thực. Tổng của chúng âm. Vậy trị riêng lớn hơn dương khi và chỉ khi tích $(g + d_1) d_2 - b g$ của chúng âm.
-3. Các bước 1 đến 3 cho $C$ cần các giả thiết của định lý, và các giả thiết này gồm cả tính bất khả quy. Phần 3 của @lem:popm-spectral-tools cũng chỉ cho một bất đẳng thức chặt khi ma trận lớn hơn bất khả quy, ở đây là $R_0 C$ hoặc $A$.
+3. Các bước 1 đến 3 cho $C$ cần các giả thiết của định lý, và các giả thiết này gồm cả tính bất khả quy. Phần 3 của @lem:popm-spectral-tools cũng chỉ cho một bất đẳng thức ngặt khi ma trận lớn hơn bất khả quy, ở đây là $R_0 C$ hoặc $A$.
 :::
 
 ::: answer chk:popm-sensitivity
 1. Đặt $x = s_1 f_2 / \lambda^2$. Khi đó $f_1 / \lambda = 1 - x$ theo @eq:popm-euler-lotka, $w = (1, s_1/\lambda)$, $v = (1, f_2/\lambda)$ và $v^{\mathsf T} w = 1 + x$. Với $e_{ij} = a_{ij} v_i w_j / (\lambda v^{\mathsf T} w)$, ta được $e_{11} = (1 - x)/(1 + x)$, $e_{12} = e_{21} = x/(1 + x)$ và $e_{22} = 0$. Tổng bằng $1$.
-2. Với $v^{\mathsf T} w = 1$, $\sum_i e_{ij} = w_j (v^{\mathsf T} A)_j / \lambda = v_j w_j$ và $\sum_i e_{ji} = v_j (A w)_j / \lambda = v_j w_j$. Vậy tại mỗi giai đoạn, các độ co giãn của các mũi tên đi vào và của các mũi tên đi ra có cùng tổng. Các giai đoạn 2 đến 4 có một mũi tên đi vào và một mũi tên đi ra ngoài vòng lặp, nên $e_{21} = e_{32} = e_{43} = e_{54}$. Tại giai đoạn 5, dòng tách ra: $e_{54} = e_{15} + e_{65}$. Tại giai đoạn 6, $e_{65} = e_{16} + e_{76}$.
+2. Với $v^{\mathsf T} w = 1$, $\sum_i e_{ij} = w_j (v^{\mathsf T} A)_j / \lambda = v_j w_j$ và $\sum_i e_{ji} = v_j (A w)_j / \lambda = v_j w_j$. Vậy tại mỗi giai đoạn, các độ co giãn của các mũi tên đi vào và của các mũi tên đi ra có cùng tổng. Ngoài vòng lặp, các giai đoạn 2 đến 4 có một mũi tên đi vào và một mũi tên đi ra, nên $e_{21} = e_{32} = e_{43} = e_{54}$. Tại giai đoạn 5, dòng tách ra: $e_{54} = e_{15} + e_{65}$. Tại giai đoạn 6, $e_{65} = e_{16} + e_{76}$.
 3. Theo @eq:popm-euler-lotka, $\bar T e_1 = \sum_{i > 1} \ell_i f_i \lambda^{-i} = 1 - \ell_1 f_1 \lambda^{-1} = 1 - f_1 / \lambda$.
 :::
 

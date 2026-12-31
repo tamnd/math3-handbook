@@ -87,4 +87,4 @@ Chứng minh trong Lean, với Mathlib, rằng ma trận con bọ $L$ của @eq:
 
 - Mô hình rùa của @sec:popm-sensitivity chỉ vào rùa non lớn chứ không chỉ vào trứng. Bạn còn muốn biết điều gì nữa trước khi chuyển tiền của một chương trình bảo vệ?
 - Không có quần thể thật nào tăng theo một hệ số cố định trong một trăm năm. Bạn sẽ tin một ma trận Leslie lấy từ số liệu thực địa trong bao nhiêu năm?
-- Trong @ex:popm-good-bad, trung bình tăng trong khi gần như mọi đường đi đều bị tuyệt chủng. Bạn sẽ đưa con số nào trong hai con số cho người quản lý một đàn cá, và tại sao?
+- Trong @ex:popm-good-bad, trung bình tăng trong khi hầu hết mọi đường đi đều bị tuyệt chủng. Bạn sẽ đưa con số nào trong hai con số cho người quản lý một đàn cá, và tại sao?

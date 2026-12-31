@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Con bọ đã đổi của @eq:popm-beetle-two quên điểm xuất phát của nó, và tổng của nó tăng khoảng $1.165$ lần mỗi năm. Điểm xuất phát nào cho quần thể lớn nhất sau nhiều năm? Một điểm xuất phát gồm 100 con mới sinh và một điểm xuất phát gồm 100 con cái già cuối cùng cho cùng các tỉ phần, nhưng không cho cùng các tổng. Mục này tìm cả các tỉ phần lẫn các tổng.
+Con bọ đã đổi của @eq:popm-beetle-two quên điểm xuất phát của nó, và tổng của nó tăng khoảng $1.165$ lần mỗi năm. Điểm xuất phát nào cho quần thể lớn nhất sau nhiều năm? Một điểm xuất phát gồm 100 con mới sinh và một điểm xuất phát gồm 100 con cái già rốt cuộc cho cùng các tỉ phần, nhưng không cho cùng các tổng. Mục này tìm cả các tỉ phần lẫn các tổng.
 
 ## Định lý về sự tăng trưởng
 
@@ -103,7 +103,7 @@ Các phân bố tuổi của con bọ đã đổi @eq:popm-beetle-two trên tam 
 :::
 
 ::: pitfall pit:popm-two-scalings (Hai cách chuẩn hóa vectơ bên trái)
-Giới hạn $(v^{\mathsf T} n_0) w$ của @thm:popm-growth cần $v^{\mathsf T} w = 1$. Với cách chuẩn hóa $v_1 = 1$ của một ma trận Leslie và $w_1 = 1$, tích này là $\bar T$, không phải 1. Với @ex:popm-three-vectors, $v = (1, 3, 3)$ và $w = (1, 1/3, 1/9)$ cho $v^{\mathsf T} n_0 \, w = 100 w$ với 100 con mới sinh, sai đi một hệ số $\bar T = 7/3$. Giới hạn đúng là $(v^{\mathsf T} n_0 / v^{\mathsf T} w) \, w$ với mọi cách chuẩn hóa.
+Giới hạn $(v^{\mathsf T} n_0) w$ của @thm:popm-growth cần $v^{\mathsf T} w = 1$. Với cách chuẩn hóa $v_1 = 1$ của một ma trận Leslie và $w_1 = 1$, tích này là $\bar T$, không phải 1. Với @ex:popm-three-vectors, $v = (1, 3, 3)$ và $w = (1, 1/3, 1/9)$ cho $v^{\mathsf T} n_0 \, w = 100 w$ với 100 con mới sinh, sai lệch $\bar T = 7/3$ lần. Giới hạn đúng là $(v^{\mathsf T} n_0 / v^{\mathsf T} w) \, w$ với mọi cách chuẩn hóa.
 :::
 
 ::: check chk:popm-growth
