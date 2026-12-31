@@ -9118,3 +9118,85 @@
     vi: [các biểu đồ kích thích]
   home: D6/01-partitions-tableaux/07-ptab-skew-counting
   prerequisites: [skew-diagram]
+# D6 Algebraic Combinatorics, Chapter 2
+- id: ring-of-symmetric-functions
+  term:
+    en: ring of symmetric functions
+    vi: vành các hàm đối xứng
+  forms:
+    en: [symmetric function, symmetric functions, rings of symmetric functions]
+    vi: [hàm đối xứng, các hàm đối xứng]
+  home: D6/02-ring-of-symmetric-functions/03-symf-ring
+  prerequisites: [formal-power-series, symmetric-group, integer-partition]
+- id: monomial-symmetric-function
+  term:
+    en: monomial symmetric function
+    vi: hàm đối xứng đơn thức
+  forms:
+    en: [monomial symmetric functions]
+    vi: [các hàm đối xứng đơn thức]
+  home: D6/02-ring-of-symmetric-functions/03-symf-ring
+  prerequisites: [ring-of-symmetric-functions, integer-partition]
+- id: elementary-symmetric-function
+  term:
+    en: elementary symmetric function
+    vi: hàm đối xứng sơ cấp
+  forms:
+    en: [elementary symmetric functions]
+    vi: [các hàm đối xứng sơ cấp]
+  home: D6/02-ring-of-symmetric-functions/04-symf-elementary
+  prerequisites: [ring-of-symmetric-functions, monomial-symmetric-function]
+- id: fundamental-theorem-of-symmetric-functions
+  term:
+    en: fundamental theorem of symmetric functions
+    vi: định lý cơ bản về hàm đối xứng
+  home: D6/02-ring-of-symmetric-functions/04-symf-elementary
+  prerequisites: [elementary-symmetric-function, dominance-order, conjugate-partition]
+- id: complete-homogeneous-symmetric-function
+  term:
+    en: complete homogeneous symmetric function
+    vi: hàm đối xứng thuần nhất đầy đủ
+  forms:
+    en: [complete homogeneous symmetric functions]
+    vi: [các hàm đối xứng thuần nhất đầy đủ]
+  home: D6/02-ring-of-symmetric-functions/05-symf-complete
+  prerequisites: [ring-of-symmetric-functions, monomial-symmetric-function]
+- id: omega-involution
+  term:
+    en: omega involution
+    vi: phép đối hợp omega
+  home: D6/02-ring-of-symmetric-functions/05-symf-complete
+  prerequisites: [fundamental-theorem-of-symmetric-functions, complete-homogeneous-symmetric-function, involution, ring-homomorphism]
+- id: power-sum-symmetric-function
+  term:
+    en: power sum symmetric function
+    vi: hàm đối xứng tổng lũy thừa
+  forms:
+    en: [power sum symmetric functions]
+    vi: [các hàm đối xứng tổng lũy thừa]
+  home: D6/02-ring-of-symmetric-functions/06-symf-power-sums
+  prerequisites: [ring-of-symmetric-functions, elementary-symmetric-function, cycle-type]
+- id: principal-specialization
+  term:
+    en: principal specialization
+    vi: phép đặc biệt hóa chính
+  forms:
+    en: [principal specializations]
+    vi: [các phép đặc biệt hóa chính]
+  home: D6/02-ring-of-symmetric-functions/07-symf-specializations
+  prerequisites: [ring-of-symmetric-functions, gaussian-binomial, ring-homomorphism]
+- id: exponential-specialization
+  term:
+    en: exponential specialization
+    vi: phép đặc biệt hóa mũ
+  home: D6/02-ring-of-symmetric-functions/07-symf-specializations
+  prerequisites: [power-sum-symmetric-function, exponential-generating-function, ring-homomorphism]
+- id: plethysm
+  term:
+    en: plethysm
+    vi: phép plethysm
+  forms:
+    en: [plethysms]
+    vi: [các phép plethysm]
+  home: D6/02-ring-of-symmetric-functions/08-symf-plethysm
+  prerequisites: [power-sum-symmetric-function, ring-homomorphism]
