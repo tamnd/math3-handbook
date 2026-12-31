@@ -1,0 +1,8 @@
+# The labels of figs/F12/f12-arab-second-figure.py in Vietnamese.
+'$x$': '$x$'
+'$5$': '$5$'
+'$x^2$': '$x^2$'
+'$5x$': '$5x$'
+'$25$': '$25$'
+alt:
+  f12-arab-second-figure: "Một hình vuông lớn cạnh 8 được cắt thành bốn mảnh. Ở góc dưới bên trái là một hình vuông ghi x bình phương, có cạnh 3. Bên phải nó và phía trên nó có hai hình chữ nhật rộng 5, mỗi hình ghi 5x, và góc trên bên phải là một hình vuông ghi 25. Hình vuông x bình phương và hai hình chữ nhật được tô màu và tạo thành 39."
