@@ -1,0 +1,5 @@
+# The labels of figs/D15/d15-mcmc-c5.py in Vietnamese.
+'$\text{winding number } 1$': '$\text{số vòng quấn } 1$'
+'$\text{winding number } {-1}$': '$\text{số vòng quấn } {-1}$'
+alt:
+  d15-mcmc-c5: "Hai vòng, mỗi vòng có 15 điểm. Mỗi điểm mang một từ gồm năm chữ cái a, b và c, một cách tô màu đúng của chu trình có năm đỉnh. Các điểm kề nhau trên một vòng được nối bằng một đoạn thẳng, vì một bước của quy tắc đi giữa chúng. Vòng bên trái chứa các cách tô màu có số vòng quấn 1 và bắt đầu tại ababc ở trên cùng. Đoạn thẳng từ ababc tới điểm kề abcbc được vẽ đậm hơn và có màu. Vòng bên phải chứa các cách tô màu có số vòng quấn -1, và không đoạn thẳng nào nối hai vòng."
