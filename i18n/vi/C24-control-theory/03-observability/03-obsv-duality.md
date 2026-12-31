@@ -1,7 +1,7 @@
 ---
 title: Tính đối ngẫu
 source: content/C24-control-theory/03-observability/03-obsv-duality.md
-source_hash: "00000000"
+source_hash: "7211c12f"
 translator: agent
 reviewed_by: ""
 ---

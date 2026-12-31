@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C24-control-theory/03-observability/notes.md
-source_hash: "00000000"
+source_hash: "4677f300"
 translator: agent
 reviewed_by: ""
 ---

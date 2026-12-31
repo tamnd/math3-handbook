@@ -1,7 +1,7 @@
 ---
 title: "Tính quan sát được và tính đối ngẫu"
 source: content/C24-control-theory/03-observability/index.md
-source_hash: "00000000"
+source_hash: "23040eb7"
 translator: agent
 reviewed_by: ""
 ---

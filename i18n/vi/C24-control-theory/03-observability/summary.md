@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C24-control-theory/03-observability/summary.md
-source_hash: "00000000"
+source_hash: "796ebc11"
 translator: agent
 reviewed_by: ""
 ---

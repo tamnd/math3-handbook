@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C24-control-theory/03-observability/solutions.md
-source_hash: "00000000"
+source_hash: "53a33b80"
 translator: agent
 reviewed_by: ""
 ---

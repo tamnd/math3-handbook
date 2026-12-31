@@ -1,7 +1,7 @@
 ---
 title: Điều mà bên ngoài nhìn thấy
 source: content/C24-control-theory/03-observability/05-obsv-external.md
-source_hash: "00000000"
+source_hash: "9a098db0"
 translator: agent
 reviewed_by: ""
 ---

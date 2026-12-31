@@ -1,7 +1,7 @@
 ---
 title: Tiêu chuẩn bằng vectơ riêng, và tính phát hiện được
 source: content/C24-control-theory/03-observability/04-obsv-detectability.md
-source_hash: "00000000"
+source_hash: "4bbd3295"
 translator: agent
 reviewed_by: ""
 ---

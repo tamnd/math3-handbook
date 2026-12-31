@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C24-control-theory/03-observability/exercises.md
-source_hash: "00000000"
+source_hash: "955f4234"
 translator: agent
 reviewed_by: ""
 ---

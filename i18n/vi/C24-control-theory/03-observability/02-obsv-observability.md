@@ -1,7 +1,7 @@
 ---
 title: Những trạng thái trông giống nhau
 source: content/C24-control-theory/03-observability/02-obsv-observability.md
-source_hash: "00000000"
+source_hash: "8579276a"
 translator: agent
 reviewed_by: ""
 ---
