@@ -1,0 +1,13 @@
+key: dowhart2001
+type: article
+authors: [Alan Dow, Klaas Pieter Hart]
+title: "A universal continuum of weight ℵ"
+journal: Transactions of the American Mathematical Society
+volume: 353
+number: 5
+year: 2001
+pages: 1819-1838
+doi: 10.1090/S0002-9947-00-02601-5
+arxiv: "math/9805008"
+open: true
+note: Proves that each continuum of weight aleph one is a continuous image of the remainder of the half-line. The introduction states Parovičenko's theorem that each compact Hausdorff space of weight aleph one is a continuous image of the remainder of beta omega.

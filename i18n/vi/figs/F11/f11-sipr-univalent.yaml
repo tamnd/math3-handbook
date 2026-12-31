@@ -1,0 +1,7 @@
+# The labels of figs/F11/f11-sipr-univalent.py in Vietnamese.
+'$\mathrm{ap}_{\mathrm{pr}_1}$': '$\mathrm{ap}_{\mathrm{pr}_1}$'
+'$\mathrm{idtoeqv}$': '$\mathrm{idtoeqv}$'
+'$\mathrm{tot}(\varphi)$': '$\mathrm{tot}(\varphi)$'
+'$\mathrm{idtoiso}$': '$\mathrm{idtoiso}$'
+alt:
+  f11-sipr-univalent: "Bốn kiểu trên một hàng: (X, u) = (Y, v), rồi X = Y, rồi X tương đương với Y, rồi (X, u) đẳng cấu với (Y, v). Các mũi tên giữa hai kiểu kề nhau có nhãn ap pr 1, idtoeqv và tot của phi. Một mũi tên cong bên dưới hàng đi từ kiểu thứ nhất tới kiểu cuối cùng và có nhãn idtoiso."

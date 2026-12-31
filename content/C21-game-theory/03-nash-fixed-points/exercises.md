@@ -58,7 +58,7 @@ Prove part 1 of @prop:nfix-gale-hex. Hint: draw the board with hexagons, and add
 :::
 
 ::: exercise exr:nfix-kkm {level=3}
-Let $C_0, \dots, C_n$ be closed subsets of $\Delta_{n + 1}$ such that for each $I \subseteq \{ 0, \dots, n \}$ the convex hull of the corners $e_i$, $i \in I$, lies in $\bigcup_{i \in I} C_i$. Prove that $C_0 \cap \dots \cap C_n \ne \emptyset$. This is the KKM lemma [@knaster1929].
+Let $C_0, \dots, C_n$ be closed subsets of $\Delta_{n + 1}$ such that for each $I \subseteq \{ 0, \dots, n \}$ the convex hull of the corners $e_i$, $i \in I$, lies in $\bigcup_{i \in I} C_i$. Prove that $C_0 \cap \dots \cap C_n \ne \emptyset$. This is the KKM lemma, named after Knaster, Kuratowski and Mazurkiewicz [@knaster1929].
 :::
 
 ::: exercise exr:nfix-kakutani-brouwer {level=3}

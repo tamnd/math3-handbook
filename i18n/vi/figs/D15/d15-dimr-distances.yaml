@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-dimr-distances.py in Vietnamese.
+alt:
+  d15-dimr-distances: "Đồ thị của sự thay đổi của các khoảng cách theo số hàng k, từ 50 đến 2000 trên thang lôgarit. Sáu chấm cho thay đổi lớn nhất trên mọi cặp: khoảng 0.49 ở 50 hàng, 0.41 ở 100, 0.24 ở 200, 0.15 ở 500, 0.11 ở 1000 và 0.07 ở 2000. Sáu vòng tròn cho mức 90 phần trăm của các thay đổi, từ 0.17 ở 50 hàng xuống 0.03 ở 2000. Một đường cong đi qua các vòng tròn cho mức 90 phần trăm chính xác với một cặp."

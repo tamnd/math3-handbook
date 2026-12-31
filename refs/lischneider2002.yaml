@@ -1,0 +1,13 @@
+key: lischneider2002
+type: article
+authors: [Chi-Kwong Li, Hans Schneider]
+title: Applications of Perron-Frobenius Theory to Population Dynamics
+journal: Journal of Mathematical Biology
+volume: 44
+number: 5
+pages: 450-462
+year: 2002
+doi: 10.1007/s002850100132
+arxiv: math/0109008
+open: true
+note: Theorem 3.1 proves that for an irreducible matrix T + F with spectral radius of T below 1, the growth rate and the net reproductive rate lie on the same side of 1, with the strict order between them. Theorem 3.3 treats reducible matrices. A footnote tells of Bernardelli, Lewis and Leslie. We read the arXiv version.

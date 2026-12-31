@@ -16,7 +16,7 @@ The plan of the proof:
 - let $\varepsilon \to 0$ along a subsequence: the closed graph puts the limits of the $y_j$ into $F(x)$, and the convexity of $F(x)$ puts $x$ into $F(x)$.
 
 ::: proof
-Step 1: a finite net. Fix $\varepsilon > 0$. Choose points $x_1, x_2, \dots$ of $K$ one after the other, each at distance at least $\varepsilon$ from all earlier ones, as long as such a point exists. The choice stops after finitely many steps. If not, the infinite sequence has no convergent subsequence, since any two of its points are at least $\varepsilon$ apart, and this contradicts @thm:bolzano-weierstrass-rn. So there are $x_1, \dots, x_N \in K$ such that every $x \in K$ has $|x - x_j| < \varepsilon$ for some $j$.
+Step 1: a finite net. Fix $\varepsilon > 0$ and put $s = \varepsilon / d$. Cut $\mathbb{R}^d$ into the cubes $s m + [0, s)^d$ with $m \in \mathbb{Z}^d$. Only finitely many of them meet the bounded set $K$. Choose a point of $K$ in each of these cubes, and call the points $x_1, \dots, x_N$. Two points of one cube differ by less than $s$ in each coordinate, so their distance is less than $s \sqrt{d} \le \varepsilon$. So every $x \in K$ has $|x - x_j| < \varepsilon$ for some $j$.
 
 Step 2: a continuous map. Put $\psi_j(x) = \max(0, \varepsilon - |x - x_j|)$. Each $\psi_j$ is continuous, and $\sum_j \psi_j(x) > 0$ for every $x \in K$ by Step 1. So
 $$ \phi_j = \frac{\psi_j}{\psi_1 + \dots + \psi_N} $$

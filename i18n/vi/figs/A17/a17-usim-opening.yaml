@@ -1,0 +1,9 @@
+# The labels of figs/A17/a17-usim-opening.py in Vietnamese.
+'$e_1$': '$e_1$'
+'$2e_2$': '$2e_2$'
+'$u_1$': '$u_1$'
+'$2u_2$': '$2u_2$'
+'(a)~$D = \begin{pmatrix} 1 & 0 \\ 0 & 2 \end{pmatrix}$, normal': '(a)~$D = \begin{pmatrix} 1 & 0 \\ 0 & 2 \end{pmatrix}$, chuẩn tắc'
+'(b)~$A = \begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}$, not normal': '(b)~$A = \begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}$, không chuẩn tắc'
+alt:
+  a17-usim-opening: "Hai hình. Mỗi hình có một đường tròn đơn vị màu xám, một hình elip có màu là ảnh của đường tròn, và hai đường thẳng nét đứt qua gốc tọa độ, là các đường thẳng riêng. Bên trái: hai đường thẳng là các trục tọa độ và cũng là các trục của hình elip, với các bán trục 2 và 1. Bên phải: hai đường thẳng cắt nhau theo góc 45 độ, và hình elip dài hơn, mảnh hơn và nghiêng lệch khỏi cả hai đường thẳng."

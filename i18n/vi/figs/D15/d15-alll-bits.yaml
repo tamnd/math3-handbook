@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-alll-bits.py in Vietnamese.
+alt:
+  d15-alll-bits: "Đồ thị theo t từ 0 đến 4000, với trục đứng tính bằng nghìn bit, từ 0 đến 42. Một đường nét liền đi lên từ 1.2 tại t = 0 đến 41.2 tại t = 4000. Một đường nét đứt bắt đầu cao hơn, tại 2.2, và đi lên chậm hơn, đến 38.2. Hai đường gặp nhau tại t = 1015, ở độ cao 11.35, được đánh dấu bằng một chấm và một đường thẳng đứng nét chấm. Bên phải điểm này, đường nét đứt nằm dưới đường nét liền."
