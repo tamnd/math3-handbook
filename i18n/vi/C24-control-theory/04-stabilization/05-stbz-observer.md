@@ -39,7 +39,7 @@ $$ \det(sI - M) = \det(sI - A - BK) \cdot \det(sI - A + LC) . $$
 Vậy $2n$ trị riêng của $M$ là các trị riêng của $A + BK$ cùng với các trị riêng của $A - LC$, mỗi trị riêng với bội của nó. Đặc biệt, $M$ là Hurwitz khi và chỉ khi cả $A + BK$ và $A - LC$ đều là Hurwitz.
 :::
 
-Mệnh đề này là **nguyên lý tách**. Ta có thể chọn độ lợi $K$ như thể toàn bộ trạng thái được đo, và chọn độ lợi $L$ như thể không có điều khiển. Hai lựa chọn không làm nhiễu lẫn nhau.
+Phát biểu này là **nguyên lý tách**. Ta có thể chọn độ lợi $K$ như thể toàn bộ trạng thái được đo, và chọn độ lợi $L$ như thể không có điều khiển. Hai lựa chọn không làm nhiễu lẫn nhau.
 
 ::: proof
 Đổi tọa độ sang $(x, e)$ với $e = x - \hat x$. Ma trận
