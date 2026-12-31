@@ -1,0 +1,12 @@
+key: ostrand1965
+type: article
+authors: [Phillip A. Ostrand]
+title: "Dimension of metric spaces and Hilbert's problem 13"
+journal: Bulletin of the American Mathematical Society
+volume: 71
+number: 4
+year: 1965
+pages: 619-622
+doi: 10.1090/S0002-9904-1965-11363-5
+open: false
+note: Proves the case of metrizable spaces of the theorem that a normal space has dim X at most n exactly when each locally finite open cover (U_s) has n + 1 families (V_{i,s}) of pairwise disjoint open sets with V_{i,s} inside U_s that together cover X (Engelking 1978, Theorem 3.2.4 and its notes). Details from Crossref and Engelking 1978; the article itself was not opened.

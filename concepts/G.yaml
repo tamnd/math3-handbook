@@ -15976,3 +15976,34 @@
   home: G27/03-stone-cech-compactification/07-stch-wallman
   prerequisites: [t1-space, top-compact-space]
   mathlib: none
+# G27 Dimension and Continua, Chapter 4: Covering dimension.
+- id: order-of-cover
+  term:
+    en: order of a family of sets
+    vi: cấp của một họ tập
+  forms:
+    en: [order of a cover, orders of covers, order of a family]
+    vi: [cấp của một phủ]
+  home: G27/04-covering-dimension/02-covd-definition
+  prerequisites: [open-cover]
+  mathlib: none
+- id: covering-dimension
+  term:
+    en: covering dimension
+    vi: chiều phủ
+  forms:
+    en: [covering dimensions, Lebesgue covering dimension]
+    vi: [chiều phủ Lebesgue]
+  home: G27/04-covering-dimension/02-covd-definition
+  prerequisites: [order-of-cover, normal-space, open-cover]
+  mathlib: none
+- id: epsilon-map
+  term:
+    en: ε-map
+    vi: ε-ánh xạ
+  forms:
+    en: [ε-maps, epsilon-map, epsilon-maps]
+    vi: [các ε-ánh xạ]
+  home: G27/04-covering-dimension/07-covd-epsilon-maps
+  prerequisites: [metric-space, set-diameter, top-continuous-map]
+  mathlib: none

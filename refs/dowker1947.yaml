@@ -1,0 +1,12 @@
+key: dowker1947
+type: article
+authors: [C. H. Dowker]
+title: "Mapping Theorems for Non-Compact Spaces"
+journal: American Journal of Mathematics
+volume: 69
+number: 2
+year: 1947
+pages: 200-242
+doi: 10.2307/2371848
+open: false
+note: Proves that in a normal space of covering dimension at most n each locally finite open cover has an open shrinking of order at most n, and the form for all open covers of paracompact spaces.
