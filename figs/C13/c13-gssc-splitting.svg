@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.01pt" height="153.48pt" viewBox="0 0 262.01 153.48">
-<!-- figure c13-gssc-splitting from figs/C13/c13-gssc-splitting.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "c13-gssc-splitting", "source": "figs/C13/c13-gssc-splitting.py", "function": "draw", "labels": [], "sha256": "6403186ce343f3de4311c91408f04d751c096a9775f964f457a4d0634064e0df", "alt": "A diagram with two rows. Top row: a box 'X_n = x in C' with two arrows, one marked epsilon to the box 'Y_n = 1, draw X_{n+1} from nu', one marked 1 minus epsilon to the box 'Y_n = 0, draw X_{n+1} from R(x, .)'. Bottom row: a box 'X_n = x not in C' with one arrow to the box 'Y_n = 0, draw X_{n+1} from P(x, .)'. A note at the right says that a new coin Y_{n+1} is tossed if X_{n+1} is in C."}</metadata>
+<!-- figure c13-gssc-splitting from figs/C13/c13-gssc-splitting.py, function draw; fig:gssc-splitting -->
+<metadata id="m3-figure">{"name": "c13-gssc-splitting", "source": "figs/C13/c13-gssc-splitting.py", "function": "draw", "labels": ["fig:gssc-splitting"], "sha256": "6403186ce343f3de4311c91408f04d751c096a9775f964f457a4d0634064e0df", "alt": "A diagram with two rows. Top row: a box 'X_n = x in C' with two arrows, one marked epsilon to the box 'Y_n = 1, draw X_{n+1} from nu', one marked 1 minus epsilon to the box 'Y_n = 0, draw X_{n+1} from R(x, .)'. Bottom row: a box 'X_n = x not in C' with one arrow to the box 'Y_n = 0, draw X_{n+1} from P(x, .)'. A note at the right says that a new coin Y_{n+1} is tossed if X_{n+1} is in C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
