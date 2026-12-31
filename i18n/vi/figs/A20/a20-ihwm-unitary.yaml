@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-ihwm-unitary.py in Vietnamese.
+alt:
+  a20-ihwm-unitary: "Các trục: chiều cao từ 0 đến 12 theo chiều sang phải, hằng số c từ 0 đến 24 theo chiều lên trên. Hai đường thẳng song song c = 2(ht - 1) và c = 2 ht. Các chấm tròn trên đường thấp hơn tại các chiều cao lẻ 1, 3, ..., 11, mỗi chấm ứng với hai nghiệm: c = 0 tại chiều cao 1, rồi 4, 8, ..., 20. Các hình vuông trên đường cao hơn tại các chiều cao chẵn 2, 4, ..., 12, với c = 4, 8, ..., 24."

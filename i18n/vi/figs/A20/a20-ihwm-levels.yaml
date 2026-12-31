@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-ihwm-levels.py in Vietnamese.
+alt:
+  a20-ihwm-levels: "Ba khung hình gồm các chấm tại (x, -n) với n từ 0 đến 4, mỗi chấm có bội của nó, nằm dưới một đường cong mở xuống. Bên trái, L(Lambda_0): các hàng 1; 1, 1, 1; 1, 2, 1; 2, 3, 2; 1, 3, 5, 3, 1. Ở giữa, L(2 Lambda_0): rộng hơn, với 1, 1, 3, 5, 10 dọc theo cột giữa. Bên phải, L(Lambda_0 + Lambda_1): đối xứng qua x = -1/2, với 1, 2, 4, 8, 14 dọc theo cột x = 0."
