@@ -58,9 +58,9 @@ def plot(a):
         far = max((p, q), key=lambda v: v[1])
         a.segment(f(m), f(m, far), color="accent", width=1.0)
     a.point(f(C), "C", pos="right", r=2.0)
-    for p, n, pos in ((P, "P", 200), (Q, "Q", "left"), (R, "R", "above left")):
+    for p, n, pos in ((P, "P", 200), (Q, "Q", "above left"), (R, "R", "above left")):
         a.point(f(p), n, pos=pos, r=2.0)
-    for p, n, pos in ((P1, "P'", 20), (Q1, "Q'", 100), (R1, "R'", "above")):
+    for p, n, pos in ((P1, "P'", -15), (Q1, "Q'", 100), (R1, "R'", "above")):
         a.point(f(p), n, pos=pos, r=2.0, color="accent")
     for p, n in ((X, "X"), (Y, "Y"), (Z, "Z")):
         a.point(f(p), n, pos="below", r=2.0)

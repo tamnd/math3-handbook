@@ -38,6 +38,6 @@ def plot(a):
     a.label((0.5, 1.0), r"\sigma", pos="left")
     a.label((3.5, 1.0), r"\sigma", pos="right")
     a.label((2.2, 1.1), r"\tau + \sigma", pos="above left", color="accent")
-    a.point(O, "O", pos="below left", r=2.0)
+    a.point(O, "O", pos="below right", r=2.0)
     a.label((4.1, 0.0), r"\to C", pos="right", color="muted")
     a.label((4.25, 2.5), r"\to C'", pos="right", color="muted")

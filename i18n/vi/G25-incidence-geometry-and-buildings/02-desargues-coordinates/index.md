@@ -12,16 +12,16 @@ Lấy một cây thước và một tờ giấy, và đánh dấu hai điểm tr
 Tổng của $A$ và $B$ trên trục $y$ với hai điểm phụ $P$ và $P'$. Trái: trên giấy, cả hai điểm phụ cho cùng một điểm $S$. Phải: trong mặt phẳng Moulton, các đường thẳng từ $P'$ gãy tại trục $x$, và $P'$ cho một điểm khác $S'$.
 :::
 
-Câu trả lời là hình Desargues. Nếu hình này luôn khép kín, thì các số có ở đó, và mặt phẳng là mặt phẳng trên một vành chia. Nếu hình Pappus luôn khép kín, thì các số này cũng giao hoán. Chương này chứng minh cả hai mệnh đề từ các tiên đề, và chứng minh rằng Pappus kéo theo Desargues. G2 đã phát biểu các định lý này và đã dùng chúng. Ở đây bạn thấy vì sao chúng đúng.
+Câu trả lời là hình Desargues. Nếu hình này luôn khép kín, thì ta có các số, và mặt phẳng là mặt phẳng trên một vành chia. Nếu hình Pappus luôn khép kín, thì các số này cũng giao hoán. Chương này chứng minh cả hai mệnh đề từ các tiên đề, và chứng minh rằng Pappus kéo theo Desargues. G2 đã phát biểu các định lý này và đã dùng chúng. Ở đây bạn thấy vì sao chúng đúng.
 
-Công cụ là phép cộng tuyến có tâm của Chương 1. Một hình Desargues khép kín và một ánh xạ có một tâm và một trục là hai cách nhìn của cùng một thứ. Vậy ta có thể thay các hình vẽ bằng các nhóm ánh xạ, và các nhóm này chứa các số.
+Công cụ là phép cộng tuyến có tâm của Chương 1. Một hình Desargues khép kín và một ánh xạ có một tâm và một trục là hai cách nhìn về cùng một sự vật. Vậy ta có thể thay các hình vẽ bằng các nhóm ánh xạ, và các nhóm này chứa các số.
 
 ## Mục tiêu
 
 Sau chương này, bạn có thể:
 
 - nối các điểm và tìm giao điểm của các đường thẳng trong mặt phẳng trên một vành chia, với mỗi vô hướng ở đúng phía của nó;
-- chứng minh rằng một mặt phẳng có mọi phép cộng tuyến có tâm có thể có với một tâm và một trục khi và chỉ khi các hình Desargues ứng với tâm và trục đó khép kín;
+- chứng minh rằng một mặt phẳng có đủ mọi phép cộng tuyến có tâm có thể có ứng với một tâm và một trục cho trước khi và chỉ khi các hình Desargues ứng với tâm và trục đó khép kín;
 - dựng một vành chia từ các phép tịnh tiến của một mặt phẳng, và chứng minh rằng mặt phẳng là $\mathbf{P}^2(D)$;
 - cộng và nhân hai điểm của một đường thẳng bằng hình vẽ, và đọc các luật của vành từ các hình;
 - chứng minh rằng mỗi mặt phẳng Pappus là mặt phẳng Desargues, với mọi vị trí đặc biệt của các tam giác;

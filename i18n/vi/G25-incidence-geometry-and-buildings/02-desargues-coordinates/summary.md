@@ -13,7 +13,7 @@ reviewed_by: ""
 - Trong một mặt phẳng Desargues, tổng và tích của hai điểm của một đường thẳng có thể được vẽ với một điểm phụ. Kết quả không phụ thuộc vào điểm này, và vành là $D$ (@prop:dsrg-drawing).
 - Mỗi mặt phẳng Pappus là một mặt phẳng Desargues. Chứng minh dùng ba bảng Pappus, kể cả khi một tam giác nội tiếp trong tam giác kia (@thm:dsrg-hessenberg).
 - Các mặt phẳng Pappus là các mặt phẳng trên các trường, và mỗi mặt phẳng Desargues hữu hạn là một trong các mặt phẳng đó (@cor:dsrg-pappian, @cor:dsrg-finite).
-- Ba điểm chéo của một tứ đỉnh của $\mathbf{P}^2(D)$ nằm trên một đường thẳng khi và chỉ khi $2 = 0$ trong $D$ (@prop:dsrg-fano).
+- Ba điểm chéo của một tứ đỉnh của $\mathbf{P}^2(D)$ cùng nằm trên một đường thẳng khi và chỉ khi $2 = 0$ trong $D$ (@prop:dsrg-fano).
 
 ## Ký hiệu
 

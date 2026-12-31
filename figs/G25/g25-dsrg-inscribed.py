@@ -53,8 +53,8 @@ def plot(a):
     through((Q, G, Y), color="accent", width=0.9)
     through((P, H, Z), color="accent", width=0.9)
     through((X, Y, Z), ext=0.3, color="accent", width=1.7)
-    for p, n, pos in ((O, "O", "left"), (P, "P", "below"), (Q, "Q", "left"), (R, "R", "above right"), (P1, "P'", "above right"),
+    for p, n, pos in ((O, "O", "left"), (P, "P", "below"), (Q, "Q", "left"), (R, "R", 56), (P1, "P'", "above right"),
                       (Q1, "Q'", "above left"), (R1, "R'", "below"), (G, "G", "above right"), (H, "H", "left")):
-        a.point((float(p[0]), float(p[1])), n, pos=pos, r=2.0)
-    for p, n, pos in ((X, "X", "above right"), (Y, "Y", "above"), (Z, "Z", "above right")):
-        a.point((float(p[0]), float(p[1])), n, pos=pos, r=2.3, color="accent")
+        a.point((float(p[0]), float(p[1])), n, pos=pos, r=2.0, gap=6.5 if n == "R" else None)
+    for p, n, pos in ((X, "X", "above right"), (Y, "Y", "above"), (Z, "Z", -115)):
+        a.point((float(p[0]), float(p[1])), n, pos=pos, r=2.3, color="accent", gap=6.5 if n == "Z" else None)

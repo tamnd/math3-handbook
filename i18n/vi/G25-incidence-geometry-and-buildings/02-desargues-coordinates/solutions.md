@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G25-incidence-geometry-and-buildings/02-desargues-coordinates/solutions.md
-source_hash: "c25845e1"
+source_hash: "cdbd879f"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:dsrg-plane
 1. Với $z = 0$, phương trình là $y = ix$. Vậy điểm đó là $[1 : i : 0]$.
 2. Các phương trình của cặp thứ nhất mô tả các đường thẳng khác nhau, và các phương trình của cặp thứ hai mô tả cùng một đường thẳng. Các hàng $(i, j, 0)$ và $(1, b, 0)$ cho cùng một đường thẳng khi và chỉ khi $(i, j, 0) = i (1, b, 0)$, nên $b = -ij = -k$.
-3. Nó cho $PQ \ne P'Q'$. Không có điều này, điểm $X$ không được định nghĩa.
+3. Điều kiện này cho $PQ \ne P'Q'$. Nếu không có điều kiện này, điểm $X$ không xác định.
 :::
 
 ::: answer chk:dsrg-baer
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:dsrg-pappus
 1. Cả ba điểm $P$, $S$ và $R$ đều nằm trên cạnh $PR$. Điểm $S$ cũng nằm trên cạnh $Q'R'$.
-2. $P'Q'R'$ nội tiếp trong $PQR$. Không thể có cả hai cùng lúc. Khi đó $Q$ sẽ nằm trên $P'R'$ và $R'$ sẽ nằm trên $PQ$, và bước về các tên cho thấy rằng điều này dẫn tới một mâu thuẫn.
+2. $P'Q'R'$ nội tiếp trong $PQR$. Không thể có cả hai cùng lúc. Khi đó $Q$ sẽ nằm trên $P'R'$ và $R'$ sẽ nằm trên $PQ$, và bước đặt tên cho thấy rằng điều này dẫn tới một mâu thuẫn.
 3. Không có bảng nào. Mỗi đường thẳng chỉ có hai điểm không nằm trên đường thẳng kia, và một bảng cần ba điểm. Vậy điều kiện là rỗng, và mặt phẳng này là mặt phẳng Pappus.
 :::
 
@@ -67,7 +67,7 @@ Mặt phẳng có $31$ điểm và $31$ đường thẳng. Nó là mặt phẳng
 :::
 
 ::: solution exr:dsrg-square
-Hai cặp cạnh đối diện song song. Chúng cho các điểm $[1 : 0 : 0]$ và $[0 : 1 : 0]$ của đường thẳng $z = 0$. Hai đường thẳng còn lại là $y = x$ và $x + y = 1$, và điểm chung của chúng là $[1 : 1 : 2]$. Trên $\mathbb{R}$, điểm này là tâm $(\frac12, \frac12)$ của hình vuông. Trên $\mathbb{F}_3$, nó là $(2, 2)$. Trên $\mathbb{F}_4$, nó là $[1 : 1 : 0]$, nên hai đường chéo song song. Ba điểm nằm trên một đường thẳng khi và chỉ khi $[1 : 1 : 2]$ nằm trên đường thẳng $z = 0$. Điều này có nghĩa là $2 = 0$ trong $F$.
+Hai cặp cạnh đối diện song song. Chúng cho các điểm $[1 : 0 : 0]$ và $[0 : 1 : 0]$ của đường thẳng $z = 0$. Hai đường thẳng còn lại là $y = x$ và $x + y = 1$, và điểm chung của chúng là $[1 : 1 : 2]$. Trên $\mathbb{R}$, điểm này là tâm $(\frac12, \frac12)$ của hình vuông. Trên $\mathbb{F}_3$, nó là $(2, 2)$. Trên $\mathbb{F}_4$, nó là $[1 : 1 : 0]$, nên hai đường chéo song song. Ba điểm cùng nằm trên một đường thẳng khi và chỉ khi $[1 : 1 : 2]$ nằm trên đường thẳng $z = 0$. Điều này có nghĩa là $2 = 0$ trong $F$.
 :::
 
 ::: solution exr:dsrg-groups
@@ -97,7 +97,7 @@ Cho $\Pi$ là mặt phẳng Desargues. Theo @thm:dsrg-coordinates, nó đẳng c
 :::
 
 ::: solution exr:dsrg-commute-figure
-*Phần 1.* Ta có $B \ne O$, nên $PB \ne PO$ và $Z \ne Y$. Các điểm $Y$ và $Z$ không phải là $X$, vì $P$ không nằm trên $m$. Vậy $OZ \ne m$. Điểm $P_2$ nằm trên $OZ$ và trên $PX$. Nếu nó nằm trên $m$, thì nó là $PX \cap m = X$. Khi đó $OZ$ chứa $X$, nên $OZ = m$, và điều này sai. Nếu nó nằm trên $l$, thì nó là $PX \cap l = X$, và ta có cùng mâu thuẫn đó. Vậy $P_2$ là một điểm phụ được phép dùng.
+*Phần 1.* Ta có $B \ne O$, nên $PB \ne PO$ và $Z \ne Y$. Các điểm $Y$ và $Z$ không phải là $X$, vì $P$ không nằm trên $m$. Vậy $OZ \ne m$. Nếu $OZ = PX$, thì đường thẳng này chứa $O$ và $X$, nên nó là $m$, và điều này sai. Vậy $OZ$ và $PX$ cắt nhau tại đúng một điểm. Điểm $P_2$ nằm trên $OZ$ và trên $PX$. Nếu nó nằm trên $m$, thì nó là $PX \cap m = X$. Khi đó $OZ$ chứa $X$, nên $OZ = m$, và điều này sai. Nếu nó nằm trên $l$, thì nó là $PX \cap l = X$, và ta có cùng mâu thuẫn đó. Vậy $P_2$ là một điểm phụ được phép dùng.
 
 *Phần 2.* Hàng thứ nhất nằm trên $m$, và hàng thứ hai nằm trên $PX$. Điểm chung của hai đường thẳng này là $X$, và nó không phải là điểm nào trong sáu điểm. Với $Q$, ta thấy điều này như sau: nếu $Q = X$, thì $AY$ chứa $X$, nên $AY = m$ và $Y = X$, và điều này sai. Các điểm còn lại đã được xét ở trên.
 
@@ -113,7 +113,7 @@ Tổng của $B$ và $A$ với điểm phụ $P_2$ đi qua các bước sau. Đi
 
 *Phần 2.* Có $n^2 + n + 1$ điểm $C$ và $\binom{n + 1}{3}$ cách chọn ba đường thẳng qua $C$. Ta cố định $C$ và các đường thẳng $a$, $b$, $c$. Mỗi đường thẳng có $n$ điểm $\ne C$. Ta đếm các cặp có thứ tự của các bộ ba $(P, Q, R)$ và $(P', Q', R')$ với $P \ne P'$ trên $a$, $Q \ne Q'$ trên $b$ và $R \ne R'$ trên $c$. Có $n^3 (n - 1)^3$ cặp như vậy.
 
-Một đường thẳng không chứa $C$ cho một bộ ba trên nó, và có $n^2$ đường thẳng như vậy. Vậy trong $n^2 (n - 1)^3$ cặp, bộ ba thứ nhất nằm trên một đường thẳng, và có cùng số cặp mà bộ ba thứ hai nằm trên một đường thẳng. Cả hai bộ ba đều nằm trên các đường thẳng $k$ và $k'$ khi $k \cap k'$ không nằm trên đường thẳng nào trong $a, b, c$. Với một $k$ cho trước, có $n - 2$ điểm cho $k \cap k'$, và qua mỗi điểm đó có $n - 1$ đường thẳng $k'$ không phải là $k$ và không chứa $C$. Vậy có $n^2 (n - 1)(n - 2)$ cặp như vậy. Vậy số cặp tam giác là
+Một đường thẳng không chứa $C$ cho một bộ ba trên nó, và có $n^2$ đường thẳng như vậy. Vậy trong $n^2 (n - 1)^3$ cặp, bộ ba thứ nhất cùng nằm trên một đường thẳng, và có cùng số cặp mà bộ ba thứ hai cùng nằm trên một đường thẳng. Cả hai bộ ba đều nằm trên các đường thẳng $k$ và $k'$ khi $k \cap k'$ không nằm trên đường thẳng nào trong $a, b, c$. Với một $k$ cho trước, có $n - 2$ điểm cho $k \cap k'$, và qua mỗi điểm đó có $n - 1$ đường thẳng $k'$ không phải là $k$ và không chứa $C$. Vậy có $n^2 (n - 1)(n - 2)$ cặp như vậy. Vậy số cặp tam giác là
 $$ n^3 (n - 1)^3 - 2 n^2 (n - 1)^3 + n^2 (n - 1)(n - 2) = n^2 (n - 1)(n - 2) \big( (n - 1)^2 + 1 \big) . $$
 Thừa số cuối là $n^2 - 2n + 2$. Ta chia cho $2$, vì thứ tự của các tam giác không quan trọng.
 :::
@@ -123,7 +123,7 @@ Với $C = A$ và $C = B$, điều này đã được cho. Cho $C$ là một đi
 :::
 
 ::: solution exr:dsrg-unit-coordinates
-*Phần 1.* Cho $[v]$ là một điểm và $r = \sqrt{|x|^2 + |y|^2 + |z|^2}$ với $v = (x, y, z)$. Khi đó $u = v r^{-1}$ là một cột đơn vị. Cho $u$ và $v$ là các cột đơn vị với $[u] = [v]$. Khi đó $v = u \lambda$ với một $\lambda \ne 0$ nào đó, và $1 = |\lambda|^2 \cdot 1$ theo quy tắc tích của chuẩn. Chiều ngược lại đúng với cùng lý do.
+*Phần 1.* Cho $[v]$ là một điểm và $r = \sqrt{|x|^2 + |y|^2 + |z|^2}$ với $v = (x, y, z)$. Khi đó $u = v r^{-1}$ là một cột đơn vị. Cho $u$ và $v$ là các cột đơn vị với $[u] = [v]$. Khi đó $v = u \lambda$ với một $\lambda \ne 0$ nào đó, và $1 = |\lambda|^2 \cdot 1$ theo quy tắc tích của chuẩn. Chiều ngược lại đúng vì cùng lý do.
 
 *Phần 2.* Ta có $(1, i, 0) j = (j, k, 0)$. Vậy $\frac{1}{\sqrt2} (j, k, 0)$ là một cột đơn vị cho điểm này.
 
@@ -158,7 +158,7 @@ Ta kiểm tra các giả thiết của định lý Desargues cho $P P' Y$ và $Q
 
 Nếu $Y$ nằm trên $PP'$, thì $PY = PR$ chứa $P'$, và $P'Y = P'R'$ chứa $P$. Vậy $PR$ và $P'R'$ đều là $PP'$, nhưng hai đường thẳng này khác nhau. Vậy $PP'Y$ là một tam giác. Theo cùng cách, $QQ'Z$ là một tam giác. Điểm $X$ không nằm trong danh sách sáu đỉnh, vì $P, P', Q, Q'$ không nằm trên $l$ và $Y$ và $Z$ không phải là $X$. Các đỉnh tương ứng $P, Q$ khác nhau, và $P', Q'$ cũng vậy, và $Y, Z$ cũng vậy. Đường thẳng $PQ$ chứa $X$, đường thẳng $P'Q'$ chứa $X$, và $YZ = l$ chứa $X$. Ba đường thẳng này khác nhau, vì $PQ \ne P'Q'$, và $l$ không chứa đỉnh nào.
 
-Vậy hình khép kín. Ba điểm chung của các cạnh là $PP' \cap QQ'$, rồi $PY \cap QZ = PR \cap QR = R$, và $P'Y \cap Q'Z = P'R' \cap Q'R' = R'$. Ba điểm này nằm trên một đường thẳng. Vì $R \ne R'$, đường thẳng này là $RR'$. Vậy điểm chung của $PP'$ và $QQ'$ nằm trên $RR'$.
+Vậy hình khép kín. Ba điểm chung của các cạnh là $PP' \cap QQ'$, rồi $PY \cap QZ = PR \cap QR = R$, và $P'Y \cap Q'Z = P'R' \cap Q'R' = R'$. Ba điểm này cùng nằm trên một đường thẳng. Vì $R \ne R'$, đường thẳng này là $RR'$. Vậy điểm chung của $PP'$ và $QQ'$ nằm trên $RR'$.
 :::
 
 ::: solution exr:dsrg-order-four
@@ -168,15 +168,15 @@ Mỗi đường thẳng có $5$ điểm, và mặt phẳng có $21$ điểm. Cho
 
 *Phần 2.* Xét ba đường thẳng qua $G$ không phải là $AB$ và không phải là $CD$. Cho $k$ là một trong ba đường thẳng đó. Đường thẳng này không chứa đỉnh nào, vì một đường thẳng qua $G$ và một đỉnh là $AB$ hoặc $CD$. Nó có bốn điểm $\ne G$. Mỗi cạnh $AC$, $BD$, $AD$, $BC$ cắt $k$ tại một trong bốn điểm này, vì $G$ không nằm trên cạnh nào trong các cạnh này. Điểm $E$ nằm trên hai trong bốn cạnh đó, và $F$ cũng vậy. Các điểm $U$ và $V$ không nằm trên cạnh nào, và mỗi điểm khác nằm trên nhiều nhất một cạnh. Vậy tính chung, bốn điểm đó nằm trên bốn cạnh đúng bốn lần. Nếu $k$ chứa $E$ và $F$, thì hai điểm còn lại của nó không nằm trên cạnh nào, nên chúng là $U$ và $V$. Nếu $k$ chứa đúng một trong hai điểm $E$ và $F$, thì ba điểm còn lại của nó cho hai lần, nên đúng một trong ba điểm đó là $U$ hoặc $V$.
 
-Giả sử rằng $E$, $F$, $G$ không cùng nằm trên một đường thẳng. Khi đó các đường thẳng $GE$ và $GF$ khác nhau, và mỗi đường thẳng chứa đúng một trong hai điểm $U$ và $V$. Hai đường thẳng này không chứa cùng một điểm, vì chúng chỉ cắt nhau tại $G$, và $G$ nằm trên một cạnh. Điều tương tự đúng tại $E$ và tại $F$, theo cùng lập luận với các tên khác. Vậy mỗi đường thẳng trong ba đường thẳng $GE$, $GF$, $EF$ chứa một trong hai điểm $U$ và $V$, và hai đường thẳng bất kỳ trong số đó chứa các điểm khác nhau. Nhưng chỉ có hai điểm. Đây là một mâu thuẫn. Vậy $E$, $F$, $G$ nằm trên một đường thẳng, và đường thẳng đó chứa $U$ và $V$.
+Giả sử rằng $E$, $F$, $G$ không cùng nằm trên một đường thẳng. Khi đó các đường thẳng $GE$ và $GF$ khác nhau, và mỗi đường thẳng chứa đúng một trong hai điểm $U$ và $V$. Hai đường thẳng này không chứa cùng một điểm, vì chúng chỉ cắt nhau tại $G$, và $G$ nằm trên một cạnh. Điều tương tự đúng tại $E$ và tại $F$, theo cùng lập luận với các tên khác. Vậy mỗi đường thẳng trong ba đường thẳng $GE$, $GF$, $EF$ chứa một trong hai điểm $U$ và $V$, và hai đường thẳng bất kỳ trong số đó chứa các điểm khác nhau. Nhưng chỉ có hai điểm. Đây là một mâu thuẫn. Vậy $E$, $F$, $G$ cùng nằm trên một đường thẳng, và đường thẳng đó chứa $U$ và $V$.
 
-*Phần 3.* Không có ba điểm nào trong $A, B, C, D$ nằm trên một đường thẳng. Một đường thẳng qua hai đỉnh là một cạnh, và nó không chứa $U$ hay $V$. Một đường thẳng qua $U$ và $V$ chứa $G$ và $E$ theo phần 2. Nếu nó chứa $A$, thì nó sẽ là $AG = AB$, và cũng là $AE = AC$. Nhưng hai đường thẳng này khác nhau. Cùng lập luận đó dùng được cho $B$, $C$ và $D$.
+*Phần 3.* Không có ba điểm nào trong $A, B, C, D$ cùng nằm trên một đường thẳng. Một đường thẳng qua hai đỉnh là một cạnh, và nó không chứa $U$ hay $V$. Một đường thẳng qua $U$ và $V$ chứa $G$ và $E$ theo phần 2. Nếu nó chứa $A$, thì nó sẽ là $AG = AB$, và cũng là $AE = AC$. Nhưng hai đường thẳng này khác nhau. Cùng lập luận đó dùng được cho $B$, $C$ và $D$.
 :::
 
 ::: solution exr:dsrg-both-kinds
-*Phần 1.* $X$ là một mặt phẳng bộ phận, vì hai điểm bất kỳ trong bảy điểm có một đường thẳng chung, và $E$ không nằm trên đường thẳng nào. Mặt phẳng Fano có bốn điểm mà không có ba điểm nào nằm trên một đường thẳng của $X$. Vậy $\Pi$ là một mặt phẳng xạ ảnh theo @prop:plax-free-plane. Các đường thẳng của $\Pi$ qua hai điểm của mặt phẳng Fano là các đường thẳng của $X$, vì hai điểm chỉ có một đường thẳng chung. Vậy bốn điểm đó là một tứ đỉnh của $\Pi$, và các điểm chéo của nó là các điểm chéo trong mặt phẳng Fano. Các điểm chéo này nằm trên một đường thẳng theo @prop:dsrg-fano với $D = \mathbb{F}_2$.
+*Phần 1.* $X$ là một mặt phẳng bộ phận, vì hai điểm bất kỳ trong bảy điểm có một đường thẳng chung, và $E$ không nằm trên đường thẳng nào. Mặt phẳng Fano có bốn điểm mà không có ba điểm nào cùng nằm trên một đường thẳng của $X$. Vậy $\Pi$ là một mặt phẳng xạ ảnh theo @prop:plax-free-plane. Các đường thẳng của $\Pi$ qua hai điểm của mặt phẳng Fano là các đường thẳng của $X$, vì hai điểm chỉ có một đường thẳng chung. Vậy bốn điểm đó là một tứ đỉnh của $\Pi$, và các điểm chéo của nó là các điểm chéo trong mặt phẳng Fano. Các điểm chéo này cùng nằm trên một đường thẳng theo @prop:dsrg-fano với $D = \mathbb{F}_2$.
 
-*Phần 2.* Các đường thẳng $AB$, $AC$, $BC$ là các đường thẳng khác nhau của $X$, và không đường thẳng nào chứa $E$. Vậy $A, B, C, E$ là một tứ đỉnh. Giả sử rằng các điểm chéo $AB \cap CE$, $AC \cap BE$ và $BC \cap AE$ của nó nằm trên một đường thẳng $h$. Lấy bốn điểm cùng với ba điểm chéo, và sáu cạnh cùng với $h$. Bảy điểm này khác nhau, và bảy đường thẳng cũng vậy, vì một cạnh chỉ chứa một điểm chéo. Mỗi cạnh chứa hai đỉnh và một điểm chéo, và $h$ chứa ba điểm chéo. Mỗi đỉnh nằm trên ba cạnh, và mỗi điểm chéo nằm trên hai cạnh và trên $h$. Vậy đây là một cấu hình khép của $F(X)$. Theo @thm:plax-free, cấu hình này nằm trong $X$. Nhưng nó có các đường thẳng qua $E$, còn $X$ không có đường thẳng nào như vậy. Đây là một mâu thuẫn.
+*Phần 2.* Các đường thẳng $AB$, $AC$, $BC$ là các đường thẳng khác nhau của $X$, và không đường thẳng nào chứa $E$. Vậy $A, B, C, E$ là một tứ đỉnh. Giả sử rằng các điểm chéo $AB \cap CE$, $AC \cap BE$ và $BC \cap AE$ của nó cùng nằm trên một đường thẳng $h$. Lấy bốn điểm cùng với ba điểm chéo, và sáu cạnh cùng với $h$. Bảy điểm này khác nhau, và bảy đường thẳng cũng vậy, vì một cạnh chỉ chứa một điểm chéo. Mỗi cạnh chứa hai đỉnh và một điểm chéo, và $h$ chứa ba điểm chéo. Mỗi đỉnh nằm trên ba cạnh, và mỗi điểm chéo nằm trên hai cạnh và trên $h$. Vậy đây là một cấu hình khép của $F(X)$. Theo @thm:plax-free, cấu hình này nằm trong $X$. Nhưng nó có các đường thẳng qua $E$, còn $X$ không có đường thẳng nào như vậy. Đây là một mâu thuẫn.
 
-*Phần 3.* Nếu $\Pi$ là mặt phẳng Desargues, thì nó là $\mathbf{P}^2(D)$ với một vành chia $D$ nào đó. Theo @prop:dsrg-fano, hoặc mọi tứ đỉnh đều có các điểm chéo nằm trên một đường thẳng, hoặc không tứ đỉnh nào có. Phần 1 và phần 2 cho thấy rằng $\Pi$ có các tứ đỉnh của cả hai loại.
+*Phần 3.* Nếu $\Pi$ là mặt phẳng Desargues, thì nó là $\mathbf{P}^2(D)$ với một vành chia $D$ nào đó. Theo @prop:dsrg-fano, hoặc mọi tứ đỉnh đều có các điểm chéo cùng nằm trên một đường thẳng, hoặc không tứ đỉnh nào có. Phần 1 và phần 2 cho thấy rằng $\Pi$ có các tứ đỉnh của cả hai loại.
 :::

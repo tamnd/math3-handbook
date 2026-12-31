@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-afla-opening.py in Vietnamese.
+alt:
+  a20-afla-opening: "Một lưới chấm với tọa độ ngang n từ -3 đến 3, là số mũ của t, và tọa độ dọc k từ -1 đến 1: hàng trên cùng là t^n e, hàng giữa là t^n h, hàng dưới cùng là t^n f. Bốn chấm đặc được nối với gốc tọa độ bằng các mũi tên: e tại (0, 1), f tại (0, -1), t f tại (1, -1) và t^{-1} e tại (-1, 1). Các chấm còn lại là chấm rỗng."

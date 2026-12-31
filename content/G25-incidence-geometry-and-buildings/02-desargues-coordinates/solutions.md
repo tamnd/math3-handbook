@@ -93,7 +93,7 @@ Let $\Pi$ be Desarguesian. By @thm:dsrg-coordinates it is isomorphic to $\mathbf
 :::
 
 ::: solution exr:dsrg-commute-figure
-*Part 1.* We have $B \ne O$, so $PB \ne PO$ and $Z \ne Y$. The points $Y$ and $Z$ are not $X$, since $P$ is not on $m$. So $OZ \ne m$. The point $P_2$ is on $OZ$ and on $PX$. If it is on $m$, then it is $PX \cap m = X$. Then $OZ$ contains $X$, so $OZ = m$, which is false. If it is on $l$, then it is $PX \cap l = X$, and we have the same contradiction. So $P_2$ is an allowed helping point.
+*Part 1.* We have $B \ne O$, so $PB \ne PO$ and $Z \ne Y$. The points $Y$ and $Z$ are not $X$, since $P$ is not on $m$. So $OZ \ne m$. If $OZ = PX$, then this line contains $O$ and $X$, so it is $m$, which is false. So $OZ$ and $PX$ meet in exactly one point. The point $P_2$ is on $OZ$ and on $PX$. If it is on $m$, then it is $PX \cap m = X$. Then $OZ$ contains $X$, so $OZ = m$, which is false. If it is on $l$, then it is $PX \cap l = X$, and we have the same contradiction. So $P_2$ is an allowed helping point.
 
 *Part 2.* The first row is on $m$, and the second row is on $PX$. The common point of these lines is $X$, and it is none of the six points. For $Q$ we see this as follows: if $Q = X$, then $AY$ contains $X$, so $AY = m$ and $Y = X$, which is false. The rest was seen above.
 

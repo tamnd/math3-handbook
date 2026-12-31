@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.76pt" height="206.38pt" viewBox="0 0 361.76 206.38">
 <!-- figure g25-dsrg-inscribed from figs/G25/g25-dsrg-inscribed.py, function plot; fig:dsrg-inscribed -->
-<metadata id="m3-figure">{"name": "g25-dsrg-inscribed", "source": "figs/G25/g25-dsrg-inscribed.py", "function": "plot", "labels": ["fig:dsrg-inscribed"], "sha256": "864ccaa70697ae5ddc18e95b7043352cece2b07fcaa280f2aee9953b6c845f7f", "alt": "A triangle PQR and a triangle P'Q'R' whose vertices are on the side lines of PQR, in perspective from O. The line RX meets OP in G and OQ in H. Three coloured lines contain Q, G, Y, then P, H, Z, and X, Y, Z. The last one is thick."}</metadata>
+<metadata id="m3-figure">{"name": "g25-dsrg-inscribed", "source": "figs/G25/g25-dsrg-inscribed.py", "function": "plot", "labels": ["fig:dsrg-inscribed"], "sha256": "3f908accafeec8e36400c61d892ac094091710977f1811447977293219e61b75", "alt": "A triangle PQR and a triangle P'Q'R' whose vertices are on the side lines of PQR, in perspective from O. The line RX meets OP in G and OQ in H. Three coloured lines contain Q, G, Y, then P, H, Z, and X, Y, Z. The last one is thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,7 +96,7 @@
 <use xlink:href="#glyph-0-2" x="3.899" y="200.42"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="172.169" y="117.671"/>
+<use xlink:href="#glyph-0-3" x="173.243" y="114.844"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="205.405" y="101.124"/>
@@ -129,6 +129,6 @@
 <use xlink:href="#glyph-0-7" x="181.505" y="135.236"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-8" x="149.22" y="129.104"/>
+<use xlink:href="#glyph-0-8" x="134.353" y="146.972"/>
 </g>
 </svg>
