@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.35pt" height="244.98pt" viewBox="0 0 321.35 244.98">
 <!-- figure g25-vebl-tent from figs/G25/g25-vebl-tent.py, function plot; fig:vebl-tent -->
-<metadata id="m3-figure">{"name": "g25-vebl-tent", "source": "figs/G25/g25-vebl-tent.py", "function": "plot", "labels": ["fig:vebl-tent"], "sha256": "a5fa24422688b1fe5e23a01e451576b9380b7cc4921e7d39a9d708012bf9a729", "alt": "Three poles that meet at the top in C. Two triangles PQR and P'Q'R' have one corner on each pole. The lines of corresponding sides meet in X, Y and Z, and a thick coloured line contains these three points."}</metadata>
+<metadata id="m3-figure">{"name": "g25-vebl-tent", "source": "figs/G25/g25-vebl-tent.py", "function": "plot", "labels": ["fig:vebl-tent"], "sha256": "fb28d4e6a35e322669aa0dd7173e3c9a9838442c9dddbcd7dbc2152fc2839e5e", "alt": "Three poles that meet at the top in C. Two triangles PQR and P'Q'R' have one corner on each pole. The lines of corresponding sides meet in X, Y and Z, and a thick coloured line contains these three points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,10 +103,10 @@
 <use xlink:href="#glyph-1-0" x="75.991" y="209.757"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="162.207" y="164.964"/>
+<use xlink:href="#glyph-0-3" x="162.914" y="163.946"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="167.567" y="161.608"/>
+<use xlink:href="#glyph-1-0" x="168.274" y="160.59"/>
 </g>
 <g fill="#6e962c">
 <use xlink:href="#glyph-0-4" x="166.592" y="235.414"/>

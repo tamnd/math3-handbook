@@ -67,5 +67,5 @@ def plot(a):
         through(a, t, width=1.1)
     through(a, (X, Y, Z), ext=0.4, color="accent", width=1.7)
     dots(a, (C, "C", "above"), (P, "P", "left"), (Q, "Q", "below left"), (R, "R", "above right"), (P1, "P'", "left"),
-         (Q1, "Q'", "below left"), (R1, "R'", "below right"))
+         (Q1, "Q'", "below left"), (R1, "R'", -25))
     dots(a, (X, "X", "right"), (Y, "Y", "right"), (Z, "Z", "right"), color="accent", r=2.3)

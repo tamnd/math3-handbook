@@ -32,7 +32,7 @@ def curve(t):
 
 ALT = ("A tetrahedron with the corners 1, 2, 4 and 8. The numbers 3, 5, 6, 9, 10 and 12 are on the edges, 7, 11, 13 and 14 "
        "in the faces, and 15 in the middle. Four straight coloured lines and two bent black lines have three numbers each.")
-PLACE = {1: "left", 2: "below", 4: "right", 8: "above", 3: "below", 5: "below", 6: "right", 7: "below", 9: "left",
+PLACE = {1: "left", 2: "below", 4: "right", 8: "above", 3: "below", 5: "below", 6: "right", 7: "below right", 9: "left",
          10: "left", 11: "left", 12: "right", 13: "above left", 14: "right", 15: "below right"}
 
 

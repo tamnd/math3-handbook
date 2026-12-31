@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.43pt" height="247.16pt" viewBox="0 0 326.43 247.16">
 <!-- figure g25-vebl-fifteen from figs/G25/g25-vebl-fifteen.py, function plot; fig:vebl-fifteen -->
-<metadata id="m3-figure">{"name": "g25-vebl-fifteen", "source": "figs/G25/g25-vebl-fifteen.py", "function": "plot", "labels": ["fig:vebl-fifteen"], "sha256": "594912ec5acb168e9b8b407c8da5e193584cc92a8dc0092ab7a7ef876611c01a", "alt": "A tetrahedron with the corners 1, 2, 4 and 8. The numbers 3, 5, 6, 9, 10 and 12 are on the edges, 7, 11, 13 and 14 in the faces, and 15 in the middle. Four straight coloured lines and two bent black lines have three numbers each."}</metadata>
+<metadata id="m3-figure">{"name": "g25-vebl-fifteen", "source": "figs/G25/g25-vebl-fifteen.py", "function": "plot", "labels": ["fig:vebl-fifteen"], "sha256": "8eabcec4492e84edada99aa521276468b61dad1c7971072c29e3d889f046308d", "alt": "A tetrahedron with the corners 1, 2, 4 and 8. The numbers 3, 5, 6, 9, 10 and 12 are on the edges, 7, 11, 13 and 14 in the faces, and 15 in the middle. Four straight coloured lines and two bent black lines have three numbers each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -97,7 +97,7 @@
 <use xlink:href="#glyph-0-5" x="285.986" y="208.938"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="189.445" y="209.533"/>
+<use xlink:href="#glyph-0-6" x="195.753" y="208.488"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="130.231" y="8.928"/>
