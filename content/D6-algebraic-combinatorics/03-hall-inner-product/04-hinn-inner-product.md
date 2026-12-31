@@ -93,6 +93,16 @@ For part 4, extend $\omega$ to $\Lambda_{\mathbb{Q}}$ by linearity. By @eq:symf-
 In the power sum basis the form is easy to compute. If $f = \sum_\lambda a_\lambda p_\lambda$ and $g = \sum_\lambda b_\lambda p_\lambda$, then $\langle f, g \rangle = \sum_\lambda z_\lambda a_\lambda b_\lambda$. The package `symfun` stores a symmetric function by its coefficients in the $p_\lambda$, and computes the form in this way:
 
 ```go file=examples/D6/symfun/inner.go region=inner
+s := new(big.Rat)
+for k, a := range f.t {
+    b, ok := g.t[k]
+    if !ok {
+        continue
+    }
+    c := new(big.Rat).Mul(a.coeff, b.coeff)
+    c.Mul(c, new(big.Rat).SetInt(Z(a.part)))
+    s.Add(s, c)
+}
 ```
 
 ::: check chk:hinn-inner-product

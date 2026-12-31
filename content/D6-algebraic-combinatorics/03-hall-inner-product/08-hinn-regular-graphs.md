@@ -59,6 +59,12 @@ Step 4. In $N$ variables, $(x_1^m + \dots + x_N^m)^2$ is $\sum_i x_i^{2m}$ plus 
 The theorem turns the count into linear algebra in the power sums. Take the part of degree $nk$ of @eq:hinn-graphs-exp, and expand $h_k^n$ with @eq:symf-power-expansions. Then pair them with $\langle \sum_\lambda a_\lambda p_\lambda, \sum_\lambda b_\lambda p_\lambda \rangle = \sum_\lambda z_\lambda a_\lambda b_\lambda$, from @cor:hinn-isometry. The package `regular` computes $G_0, G_1, \dots$ from $d \, G_d = \sum_{j} j L_j G_{d-j}$, where $L_j$ is the part of degree $j$ of the exponent. This rule is the coefficient of degree $d$ in the identity $E(\exp L) = E(L) \exp L$, where $E$ multiplies each homogeneous part by its degree. Then it pairs:
 
 ```go file=examples/D6/regular/regular.go region=count
+g := G(n * k)[n*k]
+hk := symfun.Const(big.NewRat(1, 1))
+for i := 0; i < n; i++ {
+    hk = hk.Mul(symfun.H(k))
+}
+return symfun.Inner(g, hk)
 ```
 
 The test file compares these numbers with a direct count. The function `Direct` multiplies the factors $1 + x_i x_j$ one at a time and keeps only the degrees $\le k$. Both ways give the following values.
