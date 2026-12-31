@@ -32,7 +32,7 @@ which is the first inequality. The second holds as $q - \Delta \ge 1$.
 The bound is sharp. For the complete graph $K_{\Delta + 1}$ and the last edge, the ratio equals $(q - \Delta)/(q - \Delta + 1)$ (@exr:cntg-colouring-sharp). The program `TestColouringRatios` checks the proposition on $100$ random graphs with at most $6$ vertices, for $q = \Delta + 1, \Delta + 2, \Delta + 3$, and it checks that $K_{\Delta + 1}$ attains the bound for $1 \le \Delta \le 4$.
 
 ::: figure fig:cntg-colourings {fig=d15-cntg-colourings width=0.95}
-The proof of @prop:cntg-colouring-ratios for $C_4$ with $q = 3$ and the last edge $e = \{4, 1\}$. Left: the path $1, 2, 3, 4$ has $24$ proper colourings, and $6$ of them give the vertices $1$ and $4$ the same colour. Right: each of these $6$ is mapped to a colouring of $C_4$ by a new colour at the vertex $4$, the one colour that differs from the colours of $3$ and $1$. The $6$ images are different, so $|B| = 6 \le 18 = |\Omega_3(C_4)|$, and the ratio is $\frac{18}{24} = \frac34 \ge \frac12$.
+The proof of @prop:cntg-colouring-ratios for $C_4$ with $q = 3$ and the last edge $e = \{4, 1\}$. The path $1, 2, 3, 4$ has $24$ proper colourings with the colours $a$, $b$, $c$, and $6$ of them give the vertices $1$ and $4$ the same colour. In each of the six pairs, the left graph is one of these $6$, with the missing edge $e$ dotted, and the right graph is its image, a colouring of $C_4$ with a new colour at the vertex $4$ (circled), the one colour that differs from the colours of $3$ and $1$. The $6$ images are different, so $|B| = 6 \le 18 = |\Omega_3(C_4)|$, and the ratio is $\frac{18}{24} = \frac34 \ge \frac12$.
 :::
 
 ::: example ex:cntg-cycle-ratios (The ratios for the cycles $C_5$ and $C_6$)

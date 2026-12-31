@@ -67,7 +67,7 @@ Let $C_4$ have the vertices $1, 2, 3, 4$ and the edges $12, 23, 34, 41$. It has 
 :::
 
 ::: figure fig:cntg-tree {fig=d15-cntg-tree width=0.95}
-The tree of self-reducibility of the matchings of $C_4$ from @ex:cntg-c4-tree. Each node is the graph that is left, with its number of matchings. A step to the left removes the least vertex $v$. A step to another child removes $v$ and a neighbour $u$, and adds the edge $vu$ to the matching, written on the step. The $7$ leaves at the bottom are the $7$ matchings.
+The tree of self-reducibility of the matchings of $C_4$ from @ex:cntg-c4-tree. Each node is the graph that is left, with its number of matchings; the removed vertices are hollow. A step to the left removes the least vertex $v$. A step to another child removes $v$ and a neighbour $u$, and adds the edge $vu$ to the matching, written on the step. The $7$ leaves are the graph with no vertices, drawn as dots, and the matching under each leaf is the matching that its path builds.
 :::
 
 ## The chain of edges
