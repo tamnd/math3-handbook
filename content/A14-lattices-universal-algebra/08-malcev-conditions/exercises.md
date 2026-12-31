@@ -7,7 +7,7 @@ Let $I$ and $J$ be ideals of a ring $R$, with the congruences $\theta_I$ and $\t
 :::
 
 ::: exercise exr:mlc-unary {level=1}
-Let $n \geq 2$ and $A = (\mathbb{Z}/n, s)$ with $s(a) = a + 1$. Show that the congruences of $A$ are the congruences of the group $\mathbb{Z}/n$, so that $A$ is congruence permutable. Show that each ternary term operation of $A$ is $s^k(x)$, $s^k(y)$ or $s^k(z)$ for some $k \geq 0$. Deduce that $\mathsf{V}(A)$ is not congruence permutable.
+Let $n \geq 2$ and $A = (\mathbb{Z}/n, \lambda)$ with $\lambda(a) = a + 1$. Show that the congruences of $A$ are the congruences of the group $\mathbb{Z}/n$, so that $A$ is congruence permutable. Show that each ternary term operation of $A$ is $\lambda^k(x)$, $\lambda^k(y)$ or $\lambda^k(z)$ for some $k \geq 0$. Deduce that $\mathsf{V}(A)$ is not congruence permutable.
 :::
 
 ::: exercise exr:mlc-n5 {level=1}
@@ -15,7 +15,7 @@ Show that two comparable congruences of an algebra permute. Use @ex:alc-n5-congr
 :::
 
 ::: exercise exr:mlc-partitions {level=1}
-Show that the lattice of the equivalence relations on $\{1, 2, 3\}$ is isomorphic to $M_3$, so it is modular. Show that $\{1, 2\}\{3\}$ and $\{1, 3\}\{2\}$ do not permute. Deduce that the variety of sets, with no operations, is not congruence permutable.
+By @chk:mdi-dedekind (2), the equivalence relations on $\{1, 2, 3\}$ form a lattice isomorphic to $M_3$, which is modular. Show that $\{1, 2\}\{3\}$ and $\{1, 3\}\{2\}$ do not permute. Deduce that the variety of sets, with no operations, is not congruence permutable.
 :::
 
 ::: exercise exr:mlc-semilattice {level=2 source=kearneskiss2013}
@@ -23,7 +23,7 @@ Let $C = (\{0, 1, 2\}, \min)$. Find two congruences of $C$ that do not permute. 
 :::
 
 ::: exercise exr:mlc-finite-quasigroup {level=2 source=freesemckenzie1987}
-Let $(Q, \cdot, \backslash, /)$ be a quasigroup with $|Q| = n$. Show that $a \backslash b = a \cdot (a \cdot ( \cdots (a \cdot b)))$, with $n! - 1$ copies of $a$, and find a similar term for $b / a$. Deduce that the algebra $(Q, \cdot)$ has a Mal'cev term operation.
+Let $(Q, \cdot, \backslash, /)$ be a quasigroup with $|Q| = N$. Show that $a \backslash b = a \cdot (a \cdot ( \cdots (a \cdot b)))$, with $N! - 1$ copies of $a$, and find a similar term for $b / a$. Deduce that the algebra $(Q, \cdot)$ has a Mal'cev term operation.
 :::
 
 ::: exercise exr:mlc-compatible {level=2}
@@ -43,7 +43,7 @@ Let $A$ be an $n$-permutable algebra and $\theta, \varphi \in \operatorname{Con}
 :::
 
 ::: exercise exr:mlc-implication {level=2}
-Check the identities of @ex:mlc-implication on $\{0, 1\}$ with a table. Let $e_1 = (1, 0)$, $e_2 = (0, 1)$ and $1 = (1, 1)$ in $(\mathbf{2}_\to)^2$. Show that $\{e_1, e_2, 1\}$ is a subuniverse, and find two congruences of the subalgebra that do not permute.
+Check the identities of @ex:mlc-implication on $\{0, 1\}$ with a table. Let $a_1 = (1, 0)$, $a_2 = (0, 1)$ and $a_3 = (1, 1)$ in $(\mathbf{2}_\to)^2$. Show that $\{a_1, a_2, a_3\}$ is a subuniverse, and find two congruences of the subalgebra that do not permute.
 :::
 
 ::: exercise exr:mlc-reflexive {level=3}
@@ -61,7 +61,7 @@ This is Goursat's lemma for congruence permutable varieties.
 :::
 
 ::: exercise exr:mlc-one-step {level=3}
-Let $A$ have a Mal'cev term operation, and let $a, b \in A$. Show that $\operatorname{Cg}(a, b)$ is the set of the pairs $(f(a), f(b))$ with $f$ a unary polynomial of $A$ (@def:alc-polynomial). Show that this fails for $(\{0, 1, 2\}, \min)$ with $a = 1$ and $b = 2$.
+Let $A$ have a Mal'cev term operation, and let $a, b \in A$. Show that $\operatorname{Cg}(a, b)$ is the set of the pairs $(f(a), f(b))$ with $f$ a unary polynomial of $A$ (@def:alc-polynomial). So with a Mal'cev term, the chains of @prop:alc-principal and @exr:alc-malcev-x need only one step. Show that this fails for $(\{0, 1, 2\}, \min)$ with $a = 1$ and $b = 2$. Here $f$ names the polynomial, since $p$ names the Mal'cev term.
 :::
 
 ::: exercise exr:mlc-lean {level=2 lean=true}
@@ -86,4 +86,4 @@ example {α : Type*} [Group α] (x y : α) : malcev x y y = x := by
 - The group argument of @sec:mlc-opening uses only the term $ab^{-1}c$. Which other algebras of earlier volumes carry such a term?
 - @exr:mlc-unary gives an algebra with permuting congruences whose variety lacks them. Why does @thm:mlc-malcev speak of varieties and not of single algebras?
 - *Teach it.* Draw the two paths of @fig:mlc-malcev-proof, and explain how each step becomes one identity of a Mal'cev term.
-- Project: Extend the package to search for the terms of @eq:mlc-hm with $n = 3$ on a finite algebra, and run it on $\mathbf{2}_\to$ and on the lattice $\mathbf{2}$.
+- Project: Extend the package to search for the terms of @eq:mlc-hm with $n = 3$ on a finite algebra. Run it on $\mathbf{2}_\to$ and on the lattice $\mathbf{2}$.

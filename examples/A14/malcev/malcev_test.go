@@ -4,6 +4,7 @@ import (
 	"testing"
 
 	"github.com/tamnd/math3-handbook/examples/A14/algebra"
+	"github.com/tamnd/math3-handbook/examples/A14/free"
 )
 
 func lattice(n int, join, meet func(x, y int) int) *algebra.Algebra {
@@ -204,5 +205,26 @@ func TestImplication(t *testing.T) {
 	theta, phi := algebra.Partition{0, 1, 0}, algebra.Partition{0, 1, 1}
 	if IsCP(three) || Permute(theta, phi) {
 		t.Error("the congruences {a, 1}{b} and {a}{b, 1} should not permute")
+	}
+}
+
+// TestLattice2Count checks the count in the finite test: the lattice 2 has 18 ternary term operations, each keeps
+// the order, and none of them is a Mal'cev operation.
+func TestLattice2Count(t *testing.T) {
+	ops := free.Free(chain(2), 3)
+	if len(ops) != 18 {
+		t.Fatalf("the lattice 2 has %d ternary term operations, want 18", len(ops))
+	}
+	for _, f := range ops {
+		for p := range 8 {
+			for q := range 8 {
+				if p&q == p && f[p] > f[q] {
+					t.Fatalf("the term operation %v does not keep the order", f)
+				}
+			}
+		}
+	}
+	if len(MalcevOps(chain(2))) != 0 {
+		t.Error("the lattice 2 has a Mal'cev term operation")
 	}
 }

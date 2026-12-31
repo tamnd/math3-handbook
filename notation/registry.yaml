@@ -24266,8 +24266,12 @@ symbols:
     meaning: 'the left division of a quasigroup, the unique z with x z = y, as x \backslash y'
     concept: malcev-term
     volume: A14
+  - latex: '. / .'
+    meaning: 'the right division of a quasigroup, the unique w with w y = x, as x / y'
+    concept: malcev-term
+    volume: A14
   - latex: 's^{*}'
-    meaning: 'the term s with each symbol f_j replaced by the term t_j, as s^{*}'
+    meaning: 'the term that we get from s when we put the term t_j in place of each symbol f_j, as s^{*}'
     concept: malcev-condition
     volume: A14
   # D15 Randomized Algorithms, Chapter 2

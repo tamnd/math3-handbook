@@ -48,4 +48,4 @@ def table(c, f, corner, rname, cname):
 @figure("a14-mlc-quasigroup", size=(4.4, 1.7), panels=2, cols=2, alt=ALT)
 def quasigroup(c1, c2):
     table(c1, mul, r"\cdot", "x", "y")
-    table(c2, lambda y, z: p(0, y, z), r"p(0, y, z)", "y", "z")
+    table(c2, lambda y, z: p(0, y, z), r"p", "y", "z")

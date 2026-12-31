@@ -46,5 +46,5 @@ def conditions(c):
     c.arrow((0.0, 0.88), (0.0, 0.32))
     c.arrow((2.2, 0.0), (1.2, 0.0))
     c.text((0.0, 1.7), "groups: not distributive", size="scriptsize", color="muted")
-    c.text((3.4, 1.7), "implication algebras: 3-permutable only", size="scriptsize", color="muted")
+    c.text((3.4, 1.7), "implication algebras: 3-permutable, not permutable", size="scriptsize", color="muted")
     c.text((3.4, -0.5), "lattices: not permutable", size="scriptsize", color="muted")
