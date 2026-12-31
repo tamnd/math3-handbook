@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-popu-harvest.py in Vietnamese.
+alt:
+  c23-popu-harvest: "Một parabol theo x từ 0 đến 1000 với đỉnh tại điểm (500, 100). Một đường thẳng ngang ở độ cao 100 chạm đỉnh, và một đường thẳng ngang thứ hai ở độ cao 105 nằm hoàn toàn phía trên parabol. Một đường thẳng qua gốc tọa độ với hệ số góc 0.2 gặp parabol tại đỉnh của nó."

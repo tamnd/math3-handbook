@@ -1,0 +1,4 @@
+# The labels of figs/C13/c13-mcin-clt-coverage.py in Vietnamese.
+'$\text{coverage}$': '$\text{độ phủ}$'
+alt:
+  c13-mcin-clt-coverage: "Một đồ thị của độ phủ từ 0.7 đến 1 theo n từ 10 đến 10000 trên thang lôgarit, với một đường nét đứt ở 0.95. Hàm dưới dấu tích phân có đuôi nhẹ bắt đầu ở 0.91 và ở gần đường nét đứt từ n = 30 trở đi. Hàm dưới dấu tích phân có đuôi nặng bắt đầu ở 0.74 và tăng chậm đến 0.93 tại n = 10000."

@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/N2-multivariable-calculus/00-front/01-n2-how-to-use.md
-source_hash: "506c9938"
+source_hash: "aad93a14"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mười sáu chương của cuốn sách này trong bốn phần. Mọi phần �
 
 Một hàm nhiều biến là trường hợp bình thường trong khoa học và trong kỹ thuật. Nhiệt độ trong một căn phòng phụ thuộc vào ba tọa độ, giá thành của một sản phẩm phụ thuộc vào giá của các bộ phận của nó, và sai số của một mô hình phụ thuộc vào mọi tham số của nó. Các lực của vật lý là các trường vectơ, và các định luật Gauss và bảo toàn khối lượng là các phát biểu về tích phân trên các mặt và các khối. Cuốn sách này đưa ra các công cụ mà những câu hỏi này cần, với chứng minh. Nó hỏi đạo hàm của một ánh xạ từ $\mathbb{R}^n$ vào $\mathbb{R}^m$ là gì, và khi nào nó tồn tại. Nó hỏi cách tìm các giá trị cực trị của một hàm, có và không có ràng buộc, và khi nào một phương trình xác định một biến như một hàm của các biến còn lại. Sau đó nó hỏi cách lấy tích phân trên một miền của mặt phẳng hay của không gian, và cách đổi biến trong một tích phân như vậy. Phần cuối liên hệ một tích phân trên một miền với một tích phân trên biên của nó.
 
-Đạo hàm của cuốn sách là một ánh xạ tuyến tính, xấp xỉ tuyến tính tốt nhất của hàm gần một điểm. Đây là ý tưởng của N1, Mục 7.2, với một ma trận thay cho một số, và đó là lý do cần đến đại số tuyến tính của A1. Quy tắc dây chuyền trở thành một tích ma trận, đạo hàm cấp hai trở thành một ma trận đối xứng, và phép đổi biến cần một định thức. Cuốn sách nói rõ nó chứng minh những gì. Nó chứng minh định lý Fubini trên một hộp, định lý đổi biến, và định lý Green cho các miền cắt được thành các mảnh sơ cấp. Nó chứng minh định lý Stokes cho một mặt cho bởi một ánh xạ trên một hình chữ nhật, và định lý Gauss cho một hình hộp và cho các khối sơ cấp. Các dạng tổng quát của các định lý Green, Stokes và Gauss được phát biểu cùng các giả thiết của chúng. G4 Đa tạp chứng minh chúng khi trường và biên đều trơn, không có cạnh hay góc. Định lý đường cong Jordan được phát biểu mà không chứng minh.
+Trong cuốn sách này, đạo hàm của một ánh xạ tại một điểm là một ánh xạ tuyến tính, xấp xỉ tuyến tính tốt nhất cho độ thay đổi của ánh xạ gần điểm đó. Đây là ý tưởng của N1, Mục 7.2, với một ma trận thay cho một số, và đó là lý do cần đến đại số tuyến tính của A1. Quy tắc dây chuyền trở thành một tích ma trận, đạo hàm cấp hai trở thành một ma trận đối xứng, và phép đổi biến cần một định thức. Cuốn sách nói rõ nó chứng minh những gì. Nó chứng minh định lý Fubini trên một hộp, định lý đổi biến, và định lý Green cho các miền cắt được thành các mảnh sơ cấp. Nó chứng minh định lý Stokes cho một mặt cho bởi một ánh xạ trên một hình chữ nhật, và định lý Gauss cho một hình hộp và cho các khối sơ cấp. Các dạng tổng quát của các định lý Green, Stokes và Gauss được phát biểu cùng các giả thiết của chúng. G4 Đa tạp chứng minh chúng khi trường và biên đều trơn, không có cạnh hay góc. Định lý đường cong Jordan được phát biểu mà không chứng minh.
 
 Khi đọc xong cuốn sách, bạn có thể:
 

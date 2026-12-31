@@ -1,0 +1,5 @@
+title: Generating random variables
+budget: 32
+concepts: [linear-congruential-generator, f2-linear-generator, counter-based-generator, squeeze, ratio-of-uniforms-method, composition-method, ziggurat-method, uniform-distribution-on-sphere, fisher-yates-shuffle]
+figures: [c13-rvgn-opening, c13-rvgn-randu-planes, c13-rvgn-squeeze, c13-rvgn-ratio-region, c13-rvgn-ziggurat, c13-rvgn-sphere, c13-rvgn-poisson]
+sources: [devroye1986, marsaglia1968, kinderman1977, marsaglia2000, marsaglia2000a, matsumoto1998, steele2014, salmon2011, lecuyer2007, durstenfeld1964, vitter1985, vonneumann1951, mathlib2026]

@@ -1,7 +1,7 @@
 ---
 title: Mỗi hàng một chữ số
 source: content/S4-big-numbers/06-long-division/03-ldiv-zeros.md
-source_hash: "8be3c564"
+source_hash: "744ed15b"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Ben tính $816 \div 8 = 12$. Hãy nhìn @fig:s4-ldiv-ben-zero (a). Bạn ấy vi
 Một thói quen tốt giúp tránh lỗi này. Trước khi bắt đầu, hãy tìm hàng của chữ số đầu tiên của thương. Trong $816 \div 8$, chữ số đầu tiên đứng trên hàng trăm, nên thương có ba chữ số: hàng trăm, hàng chục và hàng đơn vị. Trong $1236 \div 4$, chữ số đầu tiên cũng đứng trên hàng trăm, nên 309 có ba chữ số.
 
 ::: example ex:ldiv-920 (Chữ số 0 ở cuối)
-Tính $920 \div 4$. $9 \div 4 = 2$, và còn lại 1. Hạ 2: $12 \div 4 = 3$, và không còn lại gì. Hạ 0: ta có 0 đơn vị, và $0 \div 4 = 0$. Viết 0 ở trên chữ số 0. Vậy $920 \div 4 = 230$, chứ không phải 23. Chữ số 0 cuối cùng cũng giữ một hàng.
+Tính $920 \div 4$. $9 \div 4 = 2 \text{ r } 1$. Hạ 2: $12 \div 4 = 3$, và không còn lại gì. Hạ 0: ta có 0 đơn vị, và $0 \div 4 = 0$. Viết 0 ở trên chữ số 0. Vậy $920 \div 4 = 230$, chứ không phải 23. Chữ số 0 cuối cùng cũng giữ một hàng.
 :::
 
 ::: check chk:ldiv-zeros

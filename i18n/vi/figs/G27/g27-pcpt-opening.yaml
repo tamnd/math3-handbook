@@ -1,0 +1,3 @@
+# The alt text of figs/G27/g27-pcpt-opening.py in Vietnamese.
+alt:
+  g27-pcpt-opening: "Một đường nằm ngang, là đường thẳng dài, bắt đầu tại một chấm ở bên trái và chạy sang phải với một mũi tên. Các chấm trên đường đánh dấu các điểm 0, 1, 2 và cứ thế, dồn lại về phía một điểm omega, rồi omega cộng 1, omega cộng 2 và cứ thế về phía omega 2, và sau đó là các chấm gợi ý rằng đường còn tiếp tục. Phía trên đường có năm thanh xếp chồng, bắt đầu từ đầu bên trái và kết thúc bằng các chấm rỗng phía trên các điểm 1, 2, omega, omega cộng 1 và omega 2. Đó là các tập mở L alpha, mỗi tập dài hơn tập nằm dưới nó."

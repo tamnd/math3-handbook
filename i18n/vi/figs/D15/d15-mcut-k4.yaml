@@ -1,0 +1,6 @@
+# The labels of figs/D15/d15-mcut-k4.py in Vietnamese.
+'6 edges': '6 cạnh'
+'5 edges': '5 cạnh'
+'3 edges': '3 cạnh'
+alt:
+  d15-mcut-k4: "Ba hình vẽ từ trái sang phải, với các mũi tên ở giữa. Hình thứ nhất là K 4 với các đỉnh a và b ở trên, d và c ở dưới; cạnh từ a đến b dày và có màu. Trong hình thứ hai, a và b là một đỉnh ab ở trên. Hai cạnh nối ab với c, hai cạnh nối ab với d, và một cạnh nối c với d, tất cả là năm cạnh. Một cạnh từ ab đến c dày và có màu. Trong hình thứ ba, abc là một đỉnh ở trên và d ở dưới, với ba cạnh song song giữa chúng, có màu của lát cắt. Ba hình vẽ ghi 6 cạnh, 5 cạnh và 3 cạnh."

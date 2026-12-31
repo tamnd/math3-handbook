@@ -14,11 +14,11 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 | D6 | Algebraic Combinatorics | graduate | | D2, A8 | 400 |
 | D7 | Extremal Combinatorics | graduate | | D4 | 518 |
 | D8 | Additive Combinatorics | graduate | | D7, N8, N16, A3, P5 | 400 |
-| D9 | Boolean Functions | graduate | | D4 | 350 |
+| D9 | Boolean Functions | graduate | | D4 | 366 |
 | D10 | Structural Graph Theory | research | | D7, G5 | 400 |
 | D11 | Olympiad Combinatorics | undergraduate | 1 | D1 | 350 |
 | D12 | Algorithms | undergraduate | 2 | P1 | 450 |
-| D13 | Posets, Lattices and Matroids | graduate | | D2, D3 | 400 |
+| D13 | Posets, Lattices and Matroids | graduate | | D2, D3 | 450 |
 | D14 | Computational Complexity | graduate | | F5, D4, D12 | 482 |
 | D15 | Randomized Algorithms | graduate | | D4, D12, P4 | 400 |
 | D16 | Pseudorandomness | graduate | | D5, D14 | 400 |
@@ -33,7 +33,7 @@ Shelf D holds the mathematics of finite and discrete structures: counting, graph
 | D25 | Probabilistically Checkable Proofs | research | | D9, D16 | 400 |
 | D26 | Fine-Grained Complexity | research | | D14, D15 | 350 |
 
-Totals: 26 volumes, 10,300 pages; by level: undergraduate 7 volumes and 2,800 pages (year 1: 2 volumes, 800 pages; year 2: 3 volumes, 1,250 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 350 pages), graduate 8 volumes and 3,350 pages, research 11 volumes and 4,150 pages.
+Totals: 26 volumes, 10,366 pages; by level: undergraduate 7 volumes and 2,800 pages (year 1: 2 volumes, 800 pages; year 2: 3 volumes, 1,250 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 350 pages), graduate 8 volumes and 3,416 pages, research 11 volumes and 4,150 pages.
 
 ## Undergraduate
 
@@ -217,7 +217,7 @@ level: graduate
 prereqs: [D2, A8]
 pages: 400
 msc: [05E, 05A, 20C]
-status: planned
+status: writing
 ```
 
 **Why read it.** Young tableaux, symmetric functions and the representations of the symmetric and general linear groups are one subject seen from three sides. This volume teaches the combinatorial side well enough that you can compute characters, tensor products and induced representations by moving boxes in tableaux.
@@ -290,7 +290,7 @@ title: Boolean Functions
 slug: boolean-functions
 level: graduate
 prereqs: [D4]
-pages: 350
+pages: 366
 msc: [06E, 68Q, 60C]
 status: writing
 ```
@@ -315,9 +315,9 @@ title: Posets, Lattices and Matroids
 slug: posets-lattices-matroids
 level: graduate
 prereqs: [D2, D3]
-pages: 400
+pages: 450
 msc: [06A, 06B, 06C, 05B, 52C]
-status: writing
+status: review
 ```
 
 **Why read it.** A poset is the right setting for chains, antichains and Möbius inversion; a lattice of flats is the right setting for independence in linear algebra and graphs. This volume develops both, and it ends with a theorem that counts the regions cut out by hyperplanes using only the lattice of their intersections.

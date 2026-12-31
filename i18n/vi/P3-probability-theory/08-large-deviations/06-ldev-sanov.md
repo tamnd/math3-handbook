@@ -1,7 +1,7 @@
 ---
 title: Entropy tương đối và định lý Sanov
 source: content/P3-probability-theory/08-large-deviations/06-ldev-sanov.md
-source_hash: "1d655b26"
+source_hash: "8fe2f801"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,12 +22,18 @@ Cho $A = \{1, \ldots, k\}$ là một bảng chữ cái hữu hạn, và cho $X_1
 Kiểu của một dãy $x = (x_1, \ldots, x_n) \in A^n$ là phân phối $L(x)$ trên $A$ với các khối lượng $L(x)_a = \#\{i : x_i = a\}/n$. Một phân phối $\nu$ trên $A$ là một kiểu độ dài $n$ nếu mỗi $n\nu_a$ là một số nguyên. Lớp kiểu của nó là $T_n(\nu) = \{x \in A^n : L(x) = \nu\}$. Phân phối thực nghiệm của mẫu là $L_n = L(X_1, \ldots, X_n)$.
 :::
 
+::: lean def:ldev-type
+:::
+
 ## Entropy tương đối
 
 ::: definition def:ldev-relative-entropy (Entropy tương đối)
 Cho $\nu$ và $\mu$ là các phân phối trên $A$. **Entropy tương đối** của $\nu$ đối với $\mu$ là
 $$ H(\nu \mid \mu) = \sum_{a \in A} \nu_a \log \frac{\nu_a}{\mu_a} , $$
 với $0 \log 0 = 0$, và $H(\nu \mid \mu) = \infty$ nếu $\nu_a > 0 = \mu_a$ với một $a$ nào đó. Với các phân phối trên một không gian bất kỳ, $H(\nu \mid \mu) = \int \log \frac{d\nu}{d\mu} \, d\nu$ nếu $\nu$ có hàm mật độ đối với $\mu$ (@thm:radn-radon-nikodym), và bằng $\infty$ trong trường hợp ngược lại.
+:::
+
+::: lean def:ldev-relative-entropy
 :::
 
 Với hai đồng xu, $H$ của đồng xu có xác suất ra mặt ngửa $x$ đối với đồng xu cân đối là $I(x)$ của @eq:ldev-coin-rate. Nói chung $H(\nu \mid \mu) \ne H(\mu \mid \nu)$, và @chk:ldev-sanov yêu cầu bạn tìm một ví dụ.
@@ -46,6 +52,9 @@ $$ -H(\nu \mid \mu) = \sum_{a \in B} \nu_a \log \frac{\mu_a}{\nu_a} \le \sum_{a 
 Dấu bằng đòi hỏi $\mu_a = \nu_a$ với mỗi $a \in B$, và khi đó $\sum_{a \in B} \mu_a = 1$, nên $\mu = \nu$.
 2. Các phân phối $\mu$ và $\mu_\theta$ gán khối lượng dương cho cùng các chữ cái, nên hai vế cùng lúc là vô hạn. Ngược lại, với mỗi $a$ có $\nu_a > 0$,
 $\log \frac{\nu_a}{\mu_a} = \log \frac{\nu_a}{\mu_\theta(a)} + \theta f(a) - \Lambda(\theta)$. Nhân với $\nu_a$ và cộng theo $a$.
+:::
+
+::: lean prop:ldev-gibbs
 :::
 
 ## Phương pháp kiểu
@@ -69,6 +78,9 @@ $$ \frac{\mathbb{P}^\nu(L_n = \nu')}{\mathbb{P}^\nu(L_n = \nu)} = \prod_a \frac{
 Với các số nguyên $m, l \ge 0$, $m!/l! \le m^{m - l}$, vì nó là một tích của $m - l$ thừa số không quá $m$ khi $m \ge l$, và là nghịch đảo của một tích của $l - m$ thừa số lớn hơn $m$ khi $m < l$. Vậy tỉ số không quá $\prod_a (n\nu_a)^{m_a - l_a} \nu_a^{l_a - m_a} = n^{\sum_a (m_a - l_a)} = 1$. Một chữ cái với $\nu_a = 0$ có $m_a = 0$, và khi đó thừa số bằng $0$ nếu $l_a > 0$ và bằng $1$ nếu $l_a = 0$. Vậy $\mathbb{P}^\nu(L_n = \nu)$ là số lớn nhất trong không quá $(n + 1)^k$ số có tổng bằng $1$, nên nó ít nhất bằng $(n + 1)^{-k}$.
 :::
 
+::: lean prop:ldev-types-count
+:::
+
 Với $n = 10$ lần gieo một con xúc xắc có $\binom{15}{5} = 3003$ kiểu, và với $n = 100$ có $96\,560\,646$ kiểu. Số kiểu tăng như một lũy thừa của $n$, trong khi các xác suất thay đổi theo cấp mũ. @fig:ldev-types cho thấy các kiểu độ dài $20$ trên ba chữ cái.
 
 ::: figure fig:ldev-types {fig=p3-ldev-types width=1.0 panels=2}
@@ -81,6 +93,9 @@ Các kiểu độ dài $n = 20$ trên ba chữ cái, với $\mu = (0.5, 0.3, 0.2
 Cho $\mu$ là một phân phối trên $A$ với $\mu_a > 0$ với mỗi $a$, và cho $L_n$ là phân phối thực nghiệm của $n$ chữ cái độc lập cùng phân phối với phân phối $\mu$. Với mỗi tập $\Gamma \subseteq \Delta$, với phần trong $\Gamma^\circ$ tương đối với $\Delta$,
 $$ -\inf_{\nu \in \Gamma^\circ} H(\nu \mid \mu) \le \liminf_{n \to \infty} \frac1n \log \mathbb{P}(L_n \in \Gamma) \le \limsup_{n \to \infty} \frac1n \log \mathbb{P}(L_n \in \Gamma) \le -\inf_{\nu \in \Gamma} H(\nu \mid \mu) . $$
 Đặc biệt, các phân phối của $L_n$ thỏa mãn nguyên lý độ lệch lớn trên $\Delta$ với hàm tốc độ $H(\cdot \mid \mu)$.
+:::
+
+::: lean thm:ldev-sanov
 :::
 
 Đây là **định lý Sanov**.
@@ -111,6 +126,9 @@ và cực tiểu chỉ đạt được tại phân phối nghiêng $\mu_\theta$ 
 Cho $\nu$ có kỳ vọng $x$. Theo @eq:ldev-gibbs với $f(a) = a$, với mỗi $\theta$,
 $$ H(\nu \mid \mu) = \theta x - \Lambda(\theta) + H(\nu \mid \mu_\theta) \ge \theta x - \Lambda(\theta) , $$
 nên $H(\nu \mid \mu) \ge I(x)$. Theo Bước 4 của chứng minh @thm:ldev-cramer, có một $\theta$ với $\Lambda'(\theta) = x$. Khi đó $\mu_\theta$ có kỳ vọng $x$ theo @prop:ldev-tilted-mean, và $H(\mu_\theta \mid \mu) = \theta x - \Lambda(\theta) = I(x)$ theo @eq:ldev-gibbs với $\nu = \mu_\theta$. Nếu $H(\nu \mid \mu) = I(x)$, thì $H(\nu \mid \mu_\theta) = 0$, và $\nu = \mu_\theta$ theo phần 1 của @prop:ldev-gibbs.
+:::
+
+::: lean thm:ldev-contraction
 :::
 
 Tên gọi đến từ một kết quả tổng quát. Giả sử các phân phối $\nu_n$ thỏa mãn một nguyên lý độ lệch lớn với một hàm tốc độ tốt $J$, tức là một hàm tốc độ có các tập $\{J \le a\}$ compact. Nếu $f$ liên tục, thì các ảnh của $\nu_n$ qua $f$ thỏa mãn một nguyên lý như vậy với hàm tốc độ $y \mapsto \inf\{J(\nu) : f(\nu) = y\}$ [@dembozeitouni1998, Theorem 4.2.1]. Trên đơn hình compact $\Delta$, mọi hàm tốc độ nửa liên tục dưới đều tốt. Ánh xạ $f$ co thông tin trong $L_n$ lại thành một số.

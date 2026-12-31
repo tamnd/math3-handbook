@@ -1,0 +1,11 @@
+key: charikar2002
+type: inproceedings
+authors: [Moses S. Charikar]
+title: Similarity estimation techniques from rounding algorithms
+venue: Proceedings of the Thirty-Fourth Annual ACM Symposium on Theory of Computing (STOC '02)
+publisher: Association for Computing Machinery
+pages: 380-388
+year: 2002
+doi: 10.1145/509907.509965
+open: false
+note: Builds locality-sensitive sketches from rounding algorithms, among them the random hyperplane of Goemans and Williamson, which gives the collision probability 1 - theta/pi for vectors at the angle theta.

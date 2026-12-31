@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-brmk-cut.py in Vietnamese.
+alt:
+  g26-brmk-cut: "Ba hình vẽ. Bên trái: một tập A gồm ba hộp, bị cắt bởi một đường thẳng đứng x = c thành phần bên trái A trừ và phần bên phải A cộng. Ở giữa: một tập B gồm hai hộp, bị cắt bởi một đường thẳng đứng x = d sao cho phần bên phải B cộng chiếm cùng một tỉ lệ diện tích. Bên phải: tổng của các phần bên trái và tổng của các phần bên phải, gồm các hộp, ở hai phía của đường thẳng đứng x = c + d."

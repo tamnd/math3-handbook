@@ -22,6 +22,9 @@ The processes $B_t$, $B_t^2 - t$ and, for each $\theta \in \mathbb{R}$, $\exp(\t
 All moments of normal variables are finite, so each variable is integrable. Let $s < t$ and $D = B_t - B_s$. By part 3 of @thm:brown-invariance, $D \sim N(0, t - s)$ is independent of $\mathcal{F}_s$. By @prop:cexp-independent, $\mathbb{E}[D \mid \mathcal{F}_s] = 0$ and $\mathbb{E}[D^2 \mid \mathcal{F}_s] = t - s$. So $\mathbb{E}[B_t \mid \mathcal{F}_s] = B_s$. Next, $B_t^2 = B_s^2 + 2 B_s D + D^2$. Taking out what is known (part 4 of @thm:cexp-properties) gives $\mathbb{E}[B_s D \mid \mathcal{F}_s] = B_s \, \mathbb{E}[D \mid \mathcal{F}_s] = 0$, so $\mathbb{E}[B_t^2 \mid \mathcal{F}_s] = B_s^2 + t - s$. Last, $e^{\theta B_t} = e^{\theta B_s} e^{\theta D}$ and $\mathbb{E} e^{\theta D} = e^{\theta^2 (t - s)/2}$, so $\mathbb{E}[e^{\theta B_t} \mid \mathcal{F}_s] = e^{\theta B_s} e^{\theta^2 (t - s)/2}$.
 :::
 
+::: lean prop:brown-martingales
+:::
+
 ## Exit from an interval
 
 ::: proposition prop:brown-exit (Exit from an interval)
@@ -37,6 +40,9 @@ $$ \mathbb{E}\big[B_{\sigma_n \wedge N}\big] = 0 , \qquad \mathbb{E}\big[B_{\sig
 As $n \to \infty$, $\sigma_n \downarrow \tau$, so $B_{\sigma_n \wedge N} \to B_{\tau \wedge N}$ by continuity. The variables are bounded by $\sup_{s \le N} \lvert B_s \rvert$, which is square integrable by @eq:brown-doob. Dominated convergence gives $\mathbb{E}[B_{\tau \wedge N}] = 0$ and $\mathbb{E}[B_{\tau \wedge N}^2] = \mathbb{E}[\tau \wedge N]$.
 
 Now let $N \to \infty$. Since $\lvert B_{\tau \wedge N} \rvert \le \max(a, b)$ and $\tau < \infty$, dominated convergence on the left and monotone convergence on the right give $\mathbb{E}[B_\tau] = 0$ and $\mathbb{E}[B_\tau^2] = \mathbb{E}[\tau]$. Let $q = \mathbb{P}(B_\tau = -a)$. Then $-aq + b(1 - q) = 0$, so $q = b/(a + b)$, and $\mathbb{E}[\tau] = a^2 q + b^2 (1 - q) = ab$.
+:::
+
+::: lean prop:brown-exit
 :::
 
 The proof shows a pattern: stop on a grid, use the discrete theorem of Chapter 10, and let the mesh tend to $0$ by continuity. For a walk with steps bounded by $c$, @prop:mart-exit-time gives only bounds on the mean exit time, since the walk can overshoot the ends. A continuous path has no overshoot, so the bounds become an equality.
@@ -59,9 +65,12 @@ Hence $\mathbb{P}(M_n \ge a) = \mathbb{P}(S_n \ge a) + \mathbb{P}(S_n > a)$ and 
 For a path $(s_0, \ldots, s_n)$ with $\max_k s_k \ge a$, let $T$ be the first $k$ with $s_k = a$. Put $s'_k = s_k$ for $k \le T$ and $s'_k = 2a - s_k$ for $k > T$. The new path also has the first visit to $a$ at $T$, so the map is its own inverse. It is a bijection on the paths with maximum at least $a$, and it sends the end $b$ to $2a - b$. Each of the $2^n$ paths has the probability $2^{-n}$. So the paths with $M_n \ge a$ and $S_n = b$ are as likely as those with $M_n \ge a$ and $S_n = 2a - b$. Since $2a - b \ge a$, the second condition implies the first, and the formula follows. Summing over $b < a$ gives $\mathbb{P}(M_n \ge a, S_n < a) = \mathbb{P}(S_n > a)$, which gives the second formula. The third is the difference of the second at $a$ and at $a + 1$.
 :::
 
+::: lean thm:brown-walk-reflection
+:::
+
 This is D1, @thm:reflection-principle, in the language of walks. For $n = 10$, the Go function `WalkMaxCount` goes through all $1024$ paths. The numbers of paths with $M_{10} = 0, 1, \ldots, 10$ are $252, 210, 210, 120, 120, 45, 45, 10, 10, 1, 1$, as the third formula predicts: $\binom{10}{5}$, then $\binom{10}{6}$ twice, and so on.
 
-::: algorithm alg:brown-walk-max (The law of the maximum of a walk)
+::: algorithm alg:brown-walk-max (The law of the maximum of a walk) {lean="none: checked by the Go tests"}
 ```go file=examples/P3/brownian/brownian.go region=walkmax
 // WalkMaxLaw returns P(M_n = a) for a = 0, ..., n, where M_n is the maximum
 // of S_0 = 0, S_1, ..., S_n. By the reflection principle P(M_n >= a) equals
@@ -97,6 +106,9 @@ The same law holds for Brownian motion, in Bachelier's form.
 ::: proposition prop:brown-maximum (Maximum of Brownian motion)
 For $a > 0$ and $t > 0$,
 $$ \mathbb{P}\Big(\max_{s \le t} B_s \ge a\Big) = 2 \, \mathbb{P}(B_t \ge a) = \mathbb{P}(\lvert B_t \rvert \ge a) . $$
+:::
+
+::: lean prop:brown-maximum
 :::
 
 We state this without proof. One proof reflects the Brownian path at the first visit to $a$, and needs the strong Markov property of P4. Another passes from the walk to Brownian motion by Donsker's theorem in @sec:brown-next. By @eq:brown-max-scaling it suffices to take $t = 1$, and then the formula is the limit in @eq:brown-walk-max-limit.

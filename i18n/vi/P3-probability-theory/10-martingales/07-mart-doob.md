@@ -1,7 +1,7 @@
 ---
 title: Phân tích Doob và các bất đẳng thức Doob
 source: content/P3-probability-theory/10-martingales/07-mart-doob.md
-source_hash: "4bca8db1"
+source_hash: "aad24448"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,6 +20,9 @@ $(X_n)$ là một martingale dưới khi và chỉ khi $A_n \le A_{n+1}$ hầu c
 Định nghĩa $A_n$ bởi @eq:mart-compensator. Mỗi số hạng là $\mathcal{F}_{k-1}$-đo được và khả tích, nên $A$ khả đoán. Đặt $M_n = X_n - X_0 - A_n$. Khi đó $M_n$ thích nghi và khả tích, và
 $$ \mathbb{E}[M_k - M_{k-1} \mid \mathcal{F}_{k-1}] = \mathbb{E}[X_k - X_{k-1} \mid \mathcal{F}_{k-1}] - (A_k - A_{k-1}) = 0 , $$
 vì $A_k - A_{k-1}$ là $\mathcal{F}_{k-1}$-đo được. Về tính duy nhất, cho $X_0 + M + A = X_0 + M' + A'$ là hai phân tích như vậy. Khi đó $D = M - M' = A' - A$ là một martingale khả đoán với $D_0 = 0$, nên $D_n = \mathbb{E}[D_n \mid \mathcal{F}_{n-1}] = D_{n-1}$, và $D_n = 0$ theo quy nạp. Cuối cùng, $A_{n+1} - A_n = \mathbb{E}[X_{n+1} - X_n \mid \mathcal{F}_n]$ là $\ge 0$ khi và chỉ khi bất đẳng thức martingale dưới đúng tại thời điểm $n$.
+:::
+
+::: lean thm:mart-doob-decomposition
 :::
 
 Đây là **phân tích Doob** của $X$, và $A$ là quá trình bù của nó. Với một martingale $M$ có mỗi $M_n \in L^2$, martingale dưới $M_n^2$ có quá trình bù
@@ -45,6 +48,9 @@ $$ \mathbb{E}[X_n] \ge \mathbb{E}[X_\tau] = \mathbb{E}[X_\tau \mathbf{1}_A] + \m
 Trừ $\mathbb{E}[X_n \mathbf{1}_{A^c}]$ khỏi hai vế. Cận cuối cùng đúng vì $X_n \le X_n^+$.
 :::
 
+::: lean thm:mart-doob-maximal
+:::
+
 Với một martingale $(M_n)$ và $p \ge 1$ thỏa $\mathbb{E}\lvert M_n \rvert^p < \infty$ với mọi $n$, quá trình $\lvert M_n \rvert^p$ là một martingale dưới (@prop:mart-convex). Định lý cho
 $$ \mathbb{P}\Big(\max_{k \le n} \lvert M_k \rvert \ge \lambda\Big) \le \frac{\mathbb{E}\lvert M_n \rvert^p}{\lambda^p} . $$ {#eq:mart-maximal-p}
 Với $p = 2$, đây là bất đẳng thức Kolmogorov, giờ không cần tính độc lập. Lấy cực đại trên cả quỹ đạo không tốn gì so với bất đẳng thức Chebyshev cho điểm cuối.
@@ -67,7 +73,7 @@ Bất đẳng thức cực đại Doob cho một bước ngẫu nhiên công b�
 
 Lấy tích phân theo $\lambda$, bất đẳng thức cực đại cho **bất đẳng thức $L^p$ của Doob** cho các mômen của cực đại.
 
-::: theorem thm:mart-doob-lp (Bất đẳng thức $L^p$ của Doob)
+::: theorem thm:mart-doob-lp (Bất đẳng thức $L^p$ của Doob) {lean="none: Mathlib có bất đẳng thức cực đại của Doob, nhưng không có bất đẳng thức của ông cho các lũy thừa, và thư viện này chưa chứng minh nó"}
 Cho $p > 1$, và cho $(X_n)$ là một martingale dưới không âm với $\mathbb{E}[X_k^p] < \infty$ với mọi $k$. Khi đó
 $$ \mathbb{E}\Big[\max_{k \le n} X_k^p\Big] \le \Big(\frac{p}{p - 1}\Big)^p \, \mathbb{E}[X_n^p] . $$
 Với một martingale $(M_n)$ có mỗi $M_k \in L^p$, kết quả tương tự đúng với $\lvert M_k \rvert$ thay cho $X_k$.

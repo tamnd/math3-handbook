@@ -1,7 +1,7 @@
 ---
 title: "Đo bằng thước"
 source: content/S6-decimals-and-percent/08-metric-system/02-metric-ruler.md
-source_hash: "854d3a3a"
+source_hash: "3e61e442"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Hãy đếm mi-li-mét: cục tẩy kết thúc ở 57 mm và bắt đầu ở 2
 :::
 
 ::: pitfall pit:metric-ruler-edge (Bắt đầu ở vạch 0)
-Trên nhiều cây thước, vạch 0 không nằm ở mép thước. Kim đặt mép một cây thước ở một đầu của thỏi keo dán và đọc được 5.3 cm ở đầu kia của thỏi keo. Nhưng vạch 0 nằm cách mép thước của bạn ấy 3 mm. Vậy bạn ấy phải bắt đầu ở vạch 0, hoặc đọc cả hai đầu rồi trừ. Thỏi keo dài 5 cm.
+Trên nhiều cây thước, vạch 0 không nằm ở mép thước. Kim đặt mép một cây thước ở một đầu của thỏi keo dán và đọc được 5.3 cm ở đầu kia của thỏi keo. Nhưng vạch 0 nằm cách mép thước của bạn ấy 3 mm. Vậy thỏi keo dài hơn số bạn ấy đọc 3 mm: nó dài $5.3 + 0.3 = 5.6$ cm. Để đọc đúng độ dài, bạn ấy phải bắt đầu ở vạch 0, hoặc đọc cả hai đầu rồi trừ.
 :::
 
 ## Chọn đơn vị nào

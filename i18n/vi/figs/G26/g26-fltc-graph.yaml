@@ -1,0 +1,3 @@
+# The labels of figs/G26/g26-fltc-graph.py in Vietnamese.
+alt:
+  g26-fltc-graph: "Một hình lập phương vẽ phối cảnh, gốc tọa độ ở góc dưới phía trước, trục thứ hai đi về phía sau lên bên trái. Các đỉnh (1, 0, 0) và (0, 1, 0) là các dấu chéo, và các cạnh tại chúng mảnh và màu xám. Một tam giác được tô màu nối hai đỉnh này với đỉnh trên (0, 0, 1) nằm phía trên gốc tọa độ. Các mũi tên đậm đi từ (0, 0, 1) tới (1, 0, 1) rồi tới (1, 1, 1), và từ (0, 1, 1) và (1, 1, 0) tới (1, 1, 1). Một mũi tên nữa đi xuống từ (0, 0, 1) tới gốc tọa độ."

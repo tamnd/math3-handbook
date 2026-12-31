@@ -6,7 +6,7 @@ A measure gives two sequences, $a_n > 0$ and $b_n \in \mathbb{R}$. Now we go the
 
 ## A lemma of selection
 
-::: lemma lem:opol-selection (Selection) {lean="none: we found no selection theorem for monotone functions in Mathlib"}
+::: lemma lem:opol-selection (Selection)
 Let $C \ge 0$, and let $F_1, F_2, \dots$ be nondecreasing functions from $\mathbb{R}$ to $[-C, C]$. Then some subsequence converges at each point of $\mathbb{R}$. The limit is a nondecreasing function from $\mathbb{R}$ to $[-C, C]$.
 :::
 
@@ -20,16 +20,22 @@ The function $H$ is nondecreasing.
 *The other points.* A monotone function has at most countably many points of discontinuity (@prop:monotone-discontinuities-countable). We apply @prop:asc-diagonal again, to $(F_k)$ and to this countable set of points. The new subsequence converges at these points too.
 :::
 
+::: lean lem:opol-selection
+:::
+
 If the functions are given only on $[0, \infty)$, we extend each of them by the constant $F_n(0)$ to the left. So the lemma holds for nondecreasing functions on $[0, \infty)$ as well. Chapter 10 uses it in this form.
 
 ## Favard's theorem
 
-::: theorem thm:opol-favard (Favard) {lean="none: Mathlib has no orthogonal polynomials of a measure"}
+::: theorem thm:opol-favard (Favard)
 Let $b_0, b_1, \dots$ be real and let $a_1, a_2, \dots$ be positive. Let $p_{-1} = 0$, $p_0 = 1$, and let $p_1, p_2, \dots$ be the polynomials with
 $$ a_{n+1} \, p_{n+1}(x) = (x - b_n) \, p_n(x) - a_n \, p_{n-1}(x) \qquad (n \ge 0) . $$ {#eq:opol-favard}
 
 1. There is a measure $\mu$ with the two properties of @sec:opol-recurrence and $\mu(\mathbb{R}) = 1$ such that $p_0, p_1, \dots$ are its orthonormal polynomials.
 2. If $a_n \le A$ and $|b_n| \le B$ for all $n$, then there is only one such measure. Its support is contained in $[-L, L]$ with $L = B + 2A$.
+:::
+
+::: lean thm:opol-favard
 :::
 
 This is **Favard's theorem**. The proof constructs measures $\mu_N$ with finitely many points. Then it shows that they have a limit and that no mass and no moment is lost.
@@ -70,7 +76,7 @@ The measure $\mu_N$ is nothing new. By @eq:opol-orth-finite it integrates all pr
 
 For unbounded sequences the measure need not be unique. Stieltjes found the following example.
 
-::: proposition prop:opol-stieltjes (The example of Stieltjes) {lean="none: Mathlib has no example of an indeterminate moment problem"}
+::: proposition prop:opol-stieltjes (The example of Stieltjes)
 For $-1 \le \varepsilon \le 1$ let
 $$ w_\varepsilon(x) = x^{-\ln x} \big( 1 + \varepsilon \sin(2\pi \ln x) \big) \qquad (x > 0) . $$ {#eq:opol-stieltjes}
 Then $w_\varepsilon \ge 0$, and for each integer $n \ge 0$ and each $\varepsilon$
@@ -81,6 +87,9 @@ $$ \int_0^\infty x^n \, w_\varepsilon(x) \, dx = \sqrt\pi \; e^{(n+1)^2/4} . $$ 
 We substitute $x = e^t$. Then $x^{-\ln x} = e^{-t^2}$ and $dx = e^t \, dt$, and the integral is
 $$ \int_{-\infty}^\infty e^{(n+1)t - t^2} \big( 1 + \varepsilon \sin(2\pi t) \big) \, dt . $$
 Now let $t = s + \frac{n+1}{2}$. The exponent becomes $-s^2 + \frac{(n+1)^2}{4}$, and $\sin(2\pi t) = \sin(2\pi s + (n+1)\pi) = (-1)^{n+1} \sin(2\pi s)$. The function $e^{-s^2} \sin(2\pi s)$ is odd, so its integral is 0. The rest is the Gaussian integral (@thm:gaussian-integral).
+:::
+
+::: lean prop:opol-stieltjes
 :::
 
 @fig:opol-stieltjes shows two of these weights. They look different, but no polynomial can see the difference. All the measures $w_\varepsilon(x) \, dx$ have the same polynomials $p_n$, the same numbers $a_n$ and $b_n$, and the same Gauss rules. Here $a_1 = 1.705$, $a_2 = 5.875$, $a_3 = 17.70$, $a_4 = 50.77$ and $a_5 = 142.2$, and the quotients fall toward $e$. So the sequence is not bounded, and part 2 of @thm:opol-favard does not apply.

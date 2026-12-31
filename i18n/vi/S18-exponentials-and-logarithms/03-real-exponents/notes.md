@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/S18-exponentials-and-logarithms/03-real-exponents/notes.md
-source_hash: "08fe0333"
+source_hash: "ddc42ce7"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Ký hiệu $a^3$ cho một số mũ nguyên xuất hiện trong cuốn Hình h�
 
 Trong một thời gian dài, không ai hỏi $2^{\sqrt{2}}$ có nghĩa gì. Các nhà toán học coi các số thực là có sẵn, và họ cho rằng một lũy thừa với số mũ vô tỉ là giá trị mà các lũy thừa với các phân số ở gần tiến tới. Câu hỏi số thực là gì chỉ đến vào thế kỷ 19. Năm 1872, Dedekind định nghĩa các số thực bằng các lát cắt của tập số hữu tỉ, và ông chứng minh tính đầy đủ mà @rem:rexp-complete thừa nhận [@dedekind1872].
 
-Trong bài giảng năm 1900 tại Paris, Hilbert nêu ra 23 bài toán cho thế kỷ mới. Bài toán thứ bảy hỏi $2^{\sqrt{2}}$ có phải là số siêu việt không, tức là không là nghiệm của bất kỳ đa thức nào với hệ số nguyên [@hilbert1902b]. Năm 1934, Gelfond và Schneider, mỗi người một cách độc lập, đã chứng minh rằng câu trả lời là có.
+Trong bài giảng năm 1900 tại Paris, Hilbert nêu ra 23 bài toán cho thế kỷ mới. Bài toán thứ bảy hỏi $2^{\sqrt{2}}$ có phải là số siêu việt không, tức là không là nghiệm của bất kỳ đa thức nào với hệ số nguyên [@hilbert1902b]. Năm 1930, Rodion Kuzmin chứng minh rằng câu trả lời là có [@kuzmin1930]. Năm 1934, Gelfond và Schneider, mỗi người một cách độc lập, đã giải bài toán tổng quát.
 
 ## Kiến thức này dẫn tới đâu
 

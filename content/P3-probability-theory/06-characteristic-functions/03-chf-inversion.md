@@ -26,12 +26,18 @@ where $\operatorname{sgn}(\theta)$ is $1$, $0$ or $-1$ as $\theta$ is positive, 
 The limit $S(T) \to \frac{\pi}{2}$ is @exr:mct-sinc-limit. Its part 1 with $h(x) = 1/x$ gives $\lvert S(T') - S(T) \rvert \le 2/T$ for $T' > T > 0$, so $\lvert S(T) - \frac{\pi}{2} \rvert \le 2/T$. Thus $\lvert S(T) \rvert \le \frac{\pi}{2} + 2 < 4$ for $T \ge 1$. For $T < 1$, $\lvert \sin x / x \rvert \le 1$ gives $\lvert S(T) \rvert \le 1$. For $\theta > 0$, put $y = \theta x$. For $\theta < 0$, use $\sin(\theta x) = -\sin(\lvert \theta \rvert x)$. For $\theta = 0$ both sides are $0$.
 :::
 
+::: lean lem:chf-sine-integral
+:::
+
 ## The inversion formula
 
 ::: theorem thm:chf-inversion (The inversion formula)
 Let $\mu$ be a probability on $\mathbb{R}$ with the characteristic function $\varphi$. For real $a < b$,
 $$ \lim_{T \to \infty} \frac{1}{2\pi} \int_{-T}^{T} \frac{e^{-ita} - e^{-itb}}{it} \, \varphi(t) \, dt = \mu\big((a, b)\big) + \tfrac12 \mu(\{a\}) + \tfrac12 \mu(\{b\}) . $$
 At $t = 0$ the fraction has the value $b - a$, its limit.
+:::
+
+::: lean thm:chf-inversion
 :::
 
 We call this formula the **inversion formula**. Lévy proved it in 1925. The fraction is an integral over $[a, b]$:
@@ -60,6 +66,9 @@ A probability has fewer than $n$ points with the mass more than $1/n$. So the se
 Fix $b \in D$ and let $a_n \in D$ decrease to $-\infty$. By the continuity of measures from below, $\mu((-\infty, b]) = \lim_n \mu((a_n, b]) = \nu((-\infty, b])$. So the distribution functions $F_\mu$ and $F_\nu$ agree on $D$. For any $x$, choose $b_n \in D$ decreasing to $x$. Both functions are continuous from the right, so $F_\mu(x) = F_\nu(x)$. By @thm:pspace-law-unique, $\mu = \nu$.
 :::
 
+::: lean thm:chf-uniqueness
+:::
+
 So @prop:chf-sum now proves facts about laws. The sum of independent Poisson variables with the means $\lambda$ and $\kappa$ is Poisson with the mean $\lambda + \kappa$. The sum of independent normal variables $N(m_1, s_1^2)$ and $N(m_2, s_2^2)$ is $N(m_1 + m_2, s_1^2 + s_2^2)$, since $e^{itm_1 - s_1^2 t^2/2} e^{itm_2 - s_2^2 t^2/2}$ is the characteristic function of that law. Also, $\varphi$ is real if and only if $X$ and $-X$ have the same law, by part 2 of @prop:chf-basic.
 
 ## Integrable characteristic functions
@@ -77,6 +86,9 @@ $$ \mu\big((a, b)\big) + \tfrac12 \mu(\{a\}) + \tfrac12 \mu(\{b\}) = \frac{1}{2\
 The right side is at most $(b - a) C / (2\pi)$. Fix $a$ and let $b$ decrease to $a$. The left side is at least $\frac12 \mu(\{a\})$, so $\mu(\{a\}) = 0$. Thus $\mu$ has no atoms. On $[a, b] \times \mathbb{R}$, the integrand $e^{-itu} \varphi(t)$ is bounded by $\lvert \varphi(t) \rvert$, which is integrable, so @thm:fub-fubini exchanges the integrals in @eq:chf-inversion-integrable:
 $$ \mu\big((a, b]\big) = \int_a^b f(u) \, du . $$
 The left side is real and at least $0$ for all $a < b$. Since $f$ is continuous, its imaginary part is $0$ and $f \ge 0$: otherwise a short interval would give an integral that is not real, or negative. Let $\lambda_f(B) = \int_B f \, du$. Letting $a \to -\infty$ and $b \to \infty$, by the monotone convergence theorem (@thm:mct-monotone), gives $\lambda_f(\mathbb{R}) = 1$. So $\lambda_f$ and $\mu$ are probabilities that agree on the π-system of the intervals $(a, b]$. By @thm:pspace-law-unique, $\mu = \lambda_f$.
+:::
+
+::: lean prop:chf-density
 :::
 
 The uniform law on $[-1, 1]$ has a density, but $\int \lvert \sin t / t \rvert \, dt = \infty$ (@prop:lint-sinc). So the condition is sufficient and not necessary. A density with a jump cannot have an integrable $\varphi$, since the density of @prop:chf-density is continuous.
@@ -102,11 +114,14 @@ $$ g_T(y) = \frac{1}{2T} \int_{-T}^{T} e^{ity} \, dt = \frac{\sin Ty}{Ty} \qquad
 Thus $\lvert g_T \rvert \le 1$ and $g_T(y) \to 0$ for $y \ne 0$. By the bounded convergence theorem the limit is $\mu(\{a\})$.
 :::
 
+::: lean prop:chf-atoms
+:::
+
 For the Bernoulli law with $p = 0.3$ and $a = 1$, $e^{-it} \varphi(t) = 0.7 e^{-it} + 0.3$, and the mean over $[-T, T]$ is $0.3 + 0.7 \frac{\sin T}{T}$. It tends to $0.3$, the mass at $1$. For a law with a density, every limit is $0$.
 
 ## Inversion on a computer
 
-::: algorithm alg:chf-inversion (Numerical inversion)
+::: algorithm alg:chf-inversion (Numerical inversion) {lean="none: checked by the Go tests"}
 Given $\varphi$, a point $x$, a cut $T$ and a number $m$ of steps, return the trapezoid rule for $\frac{1}{2\pi} \int_{-T}^{T} e^{-itx} \varphi(t) \, dt$ with the step $h = 2T/m$, keeping the real part.
 
 ```go file=examples/P3/charfn/charfn.go region=inversion

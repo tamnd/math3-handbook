@@ -347,14 +347,14 @@ level: graduate
 prereqs: [A4, F2, G1]
 pages: 400
 msc: [06B, 06D, 06E, 06F, 08A, 08B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Groups, rings, lattices and Boolean algebras are all sets with operations that obey equations. Universal algebra studies them at once: which classes are defined by equations, and what the shape of the congruences of an algebra says about it. The same tools, polymorphisms and clones, decide which constraint problems a computer can solve fast (A22).
 
 **Milestone.** Birkhoff's HSP theorem: a class of algebras is defined by equations if and only if it is closed under homomorphic images, subalgebras and products.
 
-**Chapters.** 1 Lattices as orders and as algebras; 2 Modular and distributive lattices: Dedekind's and Birkhoff's criteria; 3 Birkhoff's representation of finite distributive lattices; 4 Boolean algebras and Stone duality; 5 Distributive lattices and Priestley duality; 6 Ordered groups and Hölder's theorem; 7 Algebras, congruences and the isomorphism theorems; 8 Free algebras and Birkhoff's HSP theorem; 9 Mal'cev conditions and congruence permutable varieties; 10 Congruence distributive varieties and Jónsson's lemma; 11 Clones and polymorphisms; 12 The Galois connection between clones and relations, and Post's lattice.
+**Chapters.** 1 Lattices, closure and fixed points; 2 Modular and distributive lattices; 3 Boolean algebras and Stone duality; 4 Distributive lattices and Priestley duality; 5 Ordered groups and Hölder's theorem; 6 Algebras, congruences and the isomorphism theorems; 7 Free algebras and Birkhoff's HSP theorem; 8 Mal'cev conditions and congruence permutable varieties; 9 Congruence distributive varieties and Jónsson's lemma; 10 Clones, polymorphisms and Taylor's theorem; 11 The Galois connection between operations and relations; 12 Post's lattice. The plan (docs/plan/99_a14.md, the opening) joins the chapters 2 (Modular and distributive lattices: Dedekind's and Birkhoff's criteria) and 3 (Birkhoff's representation of finite distributive lattices) of the first roadmap into Chapter 2, and divides the chapter 12 of the first roadmap (The Galois connection between clones and relations, and Post's lattice) into Chapters 11 and 12.
 
 **Recent research.** The algebraic approach to constraint satisfaction, in which the polymorphism clone of a structure decides the complexity of its problem, ended in the dichotomy theorem of Bulatov and of Zhuk (2017) (A22); the theory of the shape of congruence lattices by Kearnes and Kiss (2013); Stone and Priestley dualities as a tool for regular languages and for logic in computer science; the formalization of lattice theory in Mathlib, where universal algebra itself has little support.
 
@@ -422,14 +422,14 @@ level: graduate
 prereqs: [A2, N3]
 pages: 400
 msc: [15A, 15B, 47A]
-status: planned
+status: writing
 ```
 
 **Why read it.** If you know the eigenvalues of $A$ and of $B$, what can you say about those of $A + B$? Questions of this kind run through numerical analysis, quantum information, statistics and combinatorics. This volume gives the inequalities, the majorization theory and the interlacing arguments that answer them, up to the solution of Horn's problem and the method behind the Kadison-Singer theorem.
 
 **Milestone.** The solution of Horn's problem: the possible eigenvalues of $A + B$ for Hermitian $A$ and $B$ with given spectra are exactly those that satisfy Horn's inequalities (Klyachko, 1998; Knutson and Tao, 1999).
 
-**Chapters.** 1 Unitary similarity, the Schur form and normal matrices; 2 Variational principles and Weyl's inequalities; 3 Majorization and doubly stochastic matrices; 4 The Schur-Horn theorem and Lidskii's theorem; 5 Unitarily invariant norms; 6 Perturbation of eigenvalues and eigenvectors: Bauer-Fike and Davis-Kahan; 7 Positive semidefinite matrices, Schur products and the Loewner order; 8 Matrix monotone and matrix convex functions; 9 Totally positive matrices; 10 Horn's problem and the saturation theorem; 11 Real stable polynomials and interlacing families; 12 The Marcus-Spielman-Srivastava theorem.
+**Chapters.** 1 Unitary similarity, the Schur form and normal matrices; 2 Variational principles and Weyl's inequalities; 3 Majorization and doubly stochastic matrices; 4 The Schur-Horn theorem and Lidskii's theorem; 5 Unitarily invariant norms; 6 Perturbation of eigenvalues and eigenvectors: Bauer-Fike and Davis-Kahan; 7 Positive semidefinite matrices, Schur products and the Loewner order; 8 Matrix monotone and matrix convex functions; 9 Totally positive matrices; 10 Eigenvalues of a sum of Hermitian matrices; 11 Horn's inequalities and the saturation theorem; 12 Real stable polynomials and interlacing families; 13 The Marcus-Spielman-Srivastava theorem. The plan is docs/plan/107_a17.md.
 
 **Recent research.** Interlacing families and the existence of bipartite Ramanujan graphs of every degree, and the proof of the Kadison-Singer conjecture (Marcus, Spielman and Srivastava, 2015); Huang's proof of the sensitivity conjecture (2019) by Cauchy interlacing; matrix concentration inequalities (Tropp, 2012) and their sharp forms by free probability (Bandeira, Boedihardjo and van Handel, 2023); multivariate trace inequalities for quantum information.
 
@@ -447,16 +447,16 @@ level: graduate
 prereqs: [A6]
 pages: 400
 msc: [16P, 16N, 16R, 16S, 16K]
-status: planned
+status: writing
 ```
 
 **Why read it.** Rings of differential operators, group algebras and quantum planes do not commute, and A6 covers only the Artinian ones. This volume treats the Noetherian rings that arise in analysis and physics: how to form fractions, how to measure their growth, and which rings satisfy a polynomial identity.
 
-**Milestone.** Goldie's theorem: a semiprime right Goldie ring has a classical right ring of quotients, and that ring is semisimple Artinian.
+**Milestone.** Goldie's theorem: the regular elements of a ring give a semisimple ring of left fractions exactly when the ring is semiprime and left Goldie. The right version follows from the opposite ring.
 
-**Chapters.** 1 The Weyl algebra and rings of differential operators; 2 Ore's condition and rings of fractions; 3 Prime and semiprime rings; 4 Goldie's theorem; 5 Primitive rings and Jacobson's density theorem; 6 Division algebras: cyclic algebras and crossed products; 7 Skew polynomial rings and quantum planes; 8 Polynomial identities and Kaplansky's theorem; 9 Central polynomials and Posner's theorem; 10 Gelfand-Kirillov dimension; 11 Bernstein's inequality and holonomic modules; 12 Open problems: Köthe's conjecture and Kaplansky's conjectures on group rings.
+**Chapters.** 1 The Weyl algebra and rings of differential operators; 2 Ore's condition and rings of fractions; 3 Prime and semiprime rings; 4 Goldie's theorem; 5 Primitive rings and Jacobson's density theorem; 6 Division algebras: cyclic algebras and crossed products; 7 Skew polynomial rings and quantum planes; 8 Polynomial identities and Kaplansky's theorem; 9 Central polynomials and Posner's theorem; 10 Gelfand-Kirillov dimension; 11 Bernstein's inequality and holonomic modules; 12 Köthe's problem and Kaplansky's conjectures on group rings. The plan is docs/plan/100_a18.md.
 
-**Recent research.** Gardam's counterexample to Kaplansky's unit conjecture for group rings of torsion-free groups (2021), found with a computer search; the stable equivalence of the Dixmier conjecture on the Weyl algebra and the Jacobian conjecture (Belov-Kanel and Kontsevich; Tsuchimoto); the classification of algebras of small Gelfand-Kirillov dimension. As of December 2026 no refereed answer is known to the zero divisor conjecture for torsion-free groups; a preprint of OpenAI of September 2026 claims a counterexample over the field with two elements.
+**Recent research.** Gardam's counterexample to Kaplansky's unit conjecture for group rings of torsion-free groups (2021), found with a computer search. The stable equivalence of the Dixmier conjecture on the Weyl algebra and the Jacobian conjecture (Belov-Kanel and Kontsevich; Tsuchimoto). A polynomial map in three variables that Alpöge announced in July 2026 has constant Jacobian determinant and is not injective, so both conjectures fail in dimension n ≥ 3 in characteristic 0; the volume proves this by its own computation. Dimension 2 is open. No graded domain has Gelfand-Kirillov dimension strictly between 2 and 3 (Smoktunowicz 2006). As of 29 December 2026 no refereed answer is known to us for Köthe's problem or for the zero divisor conjecture for torsion-free groups. Two preprints of September and December 2026 claim a negative answer to Köthe's problem, and a preprint of OpenAI of September 2026 claims zero divisors over the field with two elements. The volume gives these as dated claims.
 
 **Sources.** McConnell and Robson, Noncommutative Noetherian Rings (2001); Goodearl and Warfield, An Introduction to Noncommutative Noetherian Rings (2004); Lam, A First Course in Noncommutative Rings (2001).
 
@@ -497,7 +497,7 @@ level: graduate
 prereqs: [A9]
 pages: 400
 msc: [17B]
-status: planned
+status: writing
 ```
 
 **Why read it.** Drop the finiteness condition from a Cartan matrix and you get infinite-dimensional Lie algebras with the same combinatorics. The affine ones are loop algebras; their characters are modular forms, and their denominator identities are the Macdonald identities, which contain Jacobi's triple product. This volume is the bridge from Lie theory to number theory and to conformal field theory.

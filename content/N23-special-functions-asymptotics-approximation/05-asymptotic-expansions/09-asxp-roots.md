@@ -12,7 +12,7 @@ The graphs of $\tan x$ and $\frac1x$ for $0 < x < 11$. The points are the soluti
 
 The method is iteration. We put the equation in the form $y = g(y)$ with a function $g$ that changes only a little when $y$ changes. Then we start with a rough value of $y$ and put it into $g$. Each step makes the error smaller by a factor of the size of $|g'|$. In an asymptotic problem this factor tends to 0, so each step also gives a new term of the expansion.
 
-::: proposition prop:asxp-tangent-roots (The roots of x tan x = 1) {lean="none: Mathlib has no expansions of roots"}
+::: proposition prop:asxp-tangent-roots (The roots of x tan x = 1)
 For $k \ge 1$ let $x_k$ be the solution of $x \tan x = 1$ in $(k\pi, k\pi + \frac\pi2)$. Then
 $$ x_k = k\pi + \frac{1}{k\pi} - \frac{4}{3 (k\pi)^3} + O(k^{-5}) \qquad (k \to \infty) . $$ {#eq:asxp-tangent-roots}
 :::
@@ -25,6 +25,9 @@ All $O$ below are for $p \to \infty$. Since $\arctan u < u$ for $u > 0$, we have
 We put this into the right side again. Now
 $$ u = \frac1p \cdot \frac{1}{1 + y/p} = \frac1p - \frac{y}{p^2} + O(p^{-5}) = \frac1p - \frac{1}{p^3} + O(p^{-5}) , $$
 and $\arctan u = u - \frac{u^3}{3} + O(u^5)$ gives $y = \frac1p - \frac{1}{p^3} - \frac{1}{3p^3} + O(p^{-5})$.
+:::
+
+::: lean prop:asxp-tangent-roots
 :::
 
 | $k$ | $k\pi + \frac{1}{k\pi}$ | With three terms | $x_k$ |
@@ -65,7 +68,7 @@ func Lambert(y float64) (w float64, steps int) {
 
 For $y > 0$ let $W(y) > 0$ be the solution of $W e^W = y$. The left side increases from 0 to infinity, so there is exactly one. The function $W$ is called Lambert's $W$ function [@corless1996]. It appears whenever an unknown stands both in an exponent and outside of it. How large is $W(y)$ for large $y$? The logarithm of the equation is $W + \ln W = \ln y$. The number $\ln W$ is much smaller than $W$. So we iterate $W = \ln y - \ln W$.
 
-::: proposition prop:asxp-lambert (Lambert's function for large arguments) {lean="none: Mathlib has no expansion of this function"}
+::: proposition prop:asxp-lambert (Lambert's function for large arguments)
 Let $W(y)$ be the solution of $W e^W = y$ for $y > e$. As $y \to \infty$
 $$ W(y) = \ln y - \ln \ln y + \frac{\ln \ln y}{\ln y} + O \Big( \Big( \frac{\ln \ln y}{\ln y} \Big)^2 \Big) . $$ {#eq:asxp-lambert}
 :::
@@ -78,6 +81,9 @@ Let $L = \ln y > 1$ and $\ell = \ln L$. Since $1 \cdot e^1 < y$, we have $W > 1$
 *Second step.* We put this into the right side:
 $$ \ln W = \ell + \ln \Big( 1 - \frac{\ell}{L} + O \Big( \frac{\ell}{L^2} \Big) \Big) = \ell - \frac\ell L + O \Big( \frac{\ell}{L^2} \Big) + O \Big( \frac{\ell^2}{L^2} \Big) . $$
 For $y \ge e^e$ we have $\ell \ge 1$, so both errors are $O(\ell^2 / L^2)$. Now $W = L - \ln W$ is @eq:asxp-lambert.
+:::
+
+::: lean prop:asxp-lambert
 :::
 
 ::: example ex:asxp-lambert (Three values of W)

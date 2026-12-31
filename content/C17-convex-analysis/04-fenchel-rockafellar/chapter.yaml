@@ -1,5 +1,5 @@
 title: Fenchel-Rockafellar duality
-budget: 32
+budget: 30
 concepts: [perturbation-function, fenchel-rockafellar-duality, robinson-ursescu-theorem, attouch-brezis-condition, sion-minimax-theorem, toland-duality]
 figures: [c17-frdl-fenchel, c17-frdl-signal, c17-frdl-value, c17-frdl-no-multiplier, c17-frdl-sion, c17-frdl-energy]
 sources: [rockafellar1974, ekelandtemam1999, attouchbrezis1986, komiya1988, sion1958, robinson1976, ursescu1975, toland1978, fenchel1949, fenchel1953, fan1953, zalinescu2002, kantorovich1939]

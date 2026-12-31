@@ -1,0 +1,3 @@
+# The alt text of figs/D13/d13-glt-modular.py in Vietnamese.
+alt:
+  d13-glt-modular: "Hai bản của cùng một hình vẽ matroid chu trình của K4: sáu điểm và bốn đường thẳng, mỗi đường thẳng gồm ba điểm. Các đỉnh của một tam giác là 13 ở góc dưới bên trái, 24 ở góc dưới bên phải và 12 ở trên cùng; 23 là trung điểm của cạnh trái, 14 là trung điểm của cạnh phải, và 34 là tâm. Các đường thẳng gồm ba điểm là 13 23 12, 24 14 12, 13 34 14 và 24 34 23. Bên trái: đường thẳng 13 23 12 được vẽ đậm. Bên phải: đường thẳng qua 12 và 34 được vẽ đậm, và đường thẳng qua 13 và 24 được vẽ nét đứt; hai đường thẳng này không có điểm chung."

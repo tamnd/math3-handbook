@@ -1,7 +1,7 @@
 ---
 title: "Khai triển và cực điểm"
 source: content/N23-special-functions-asymptotics-approximation/11-mellin-and-hankel/04-melh-poles.md
-source_hash: "e19c4685"
+source_hash: "7f84edba"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Biến đổi của $e^{-x}$ là $\Gamma(s)$ với $\operatorname{Re} s > 0$, nh
 Ta cần một tích phân. Với $\operatorname{Re} s > -\lambda$ và một số nguyên $k \ge 0$, phép thế $x = e^{-u}$ cho
 $$ \int_0^1 x^\lambda (\ln x)^k \, x^{s-1} \, dx = (-1)^k \int_0^\infty u^k e^{-(s + \lambda) u} \, du = \frac{(-1)^k \, k!}{(s + \lambda)^{k+1}} . $$ {#eq:melh-term-integral}
 
-::: theorem thm:melh-direct (Cực điểm từ một khai triển tại 0) {lean="none: Mathlib không có thác triển của biến đổi Mellin từ một khai triển tại 0"}
+::: theorem thm:melh-direct (Cực điểm từ một khai triển tại 0)
 Cho $f$ khả tích địa phương trên $(0, \infty)$, và cho $a < b$ thực với $f(x) = O(x^{-a})$ khi $x \to 0+$ và $f(x) = O(x^{-b})$ khi $x \to \infty$. Cho $M > -a$ thực, và giả sử
 $$ f(x) = \sum_{j=1}^{J} c_j \, x^{\lambda_j} (\ln x)^{k_j} + O(x^M) \qquad (x \to 0+) $$ {#eq:melh-expansion}
 với các số phức $c_j \ne 0$, các số thực $\lambda_j < M$, các số nguyên $k_j \ge 0$, và các cặp $(\lambda_j, k_j)$ đôi một khác nhau. Khi đó $f^*$ có một thác triển phân hình lên dải $-M < \operatorname{Re} s < b$, và hiệu
@@ -27,6 +27,9 @@ Gọi $S(x)$ là tổng trong @eq:melh-expansion. Trước hết ta chỉ ra r�
 Bây giờ cho $a < \operatorname{Re} s < b$. Khi đó
 $$ f^*(s) = \int_0^1 \big( f(x) - S(x) \big) x^{s-1} \, dx + \int_0^1 S(x) \, x^{s-1} \, dx + \int_1^\infty f(x) \, x^{s-1} \, dx . $$
 Tích phân thứ nhất là biến đổi Mellin của một hàm khả tích địa phương, hàm này là $O(x^M)$ tại 0 và bằng 0 với $x > 1$. Theo @prop:melh-strip, tích phân ấy chỉnh hình với $\operatorname{Re} s > -M$. Tương tự, tích phân thứ ba chỉnh hình với $\operatorname{Re} s < b$. Tích phân thứ hai là tổng trong @eq:melh-singular-parts, theo @eq:melh-term-integral, vì $\operatorname{Re} s > a \ge -\lambda_j$. Vậy vế phải phân hình với $-M < \operatorname{Re} s < b$, và đó là thác triển cần tìm.
+:::
+
+::: lean thm:melh-direct
 :::
 
 Nếu $f$ có một khai triển loại này với mỗi $M$, thì $f^*$ phân hình với $\operatorname{Re} s < b$. Dòng sau đây là từ điển:

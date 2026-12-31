@@ -1,7 +1,7 @@
 ---
 title: Định lý chọn Helly
 source: content/P3-probability-theory/05-weak-convergence/04-wconv-helly.md
-source_hash: "6e21be77"
+source_hash: "e8f6572a"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,9 @@ Cả các phân phối $\delta_n$ lẫn các phân phối $N(0, n)$ đều khôn
 Giả sử một dãy con của $\delta_n$ hội tụ yếu tới một phân phối $\mu$ với hàm phân phối $F$. Theo @prop:wconv-cdf, $F(x) = \lim_k F_{n_k}(x) = 0$ tại mỗi điểm liên tục $x$ của $F$. Các điểm liên tục trù mật, và $F$ liên tục bên phải và không giảm, nên $F = 0$ tại mọi điểm. Điều này mâu thuẫn với $F(x) \to 1$ khi $x \to \infty$. Với $N(0, n)$, cùng lập luận đó cho $F = \frac12$ tại mỗi điểm liên tục, do đó tại mọi điểm, và điều này lại mâu thuẫn với $F(x) \to 1$.
 :::
 
+::: lean prop:wconv-escape
+:::
+
 ## Định lý chọn
 
 Giới hạn trong @ex:wconv-escape tồn tại tại mỗi điểm, nhưng nó không phải là một hàm phân phối. Ta gọi một hàm $G : \mathbb{R} \to [0, 1]$ là một *hàm phân phối khuyết* nếu nó không giảm và liên tục bên phải. Nó có dạng $G(x) = G(-\infty) + \nu((-\infty, x])$ với một độ đo $\nu$, tức là $\nu((a, b]) = G(b) - G(a)$, với tổng khối lượng $\nu(\mathbb{R}) = G(\infty) - G(-\infty) \le 1$, trong đó $G(\pm\infty)$ là các giới hạn tại $\pm\infty$. Khối lượng $1 - \nu(\mathbb{R})$ là phần khối lượng đã thoát ra.
@@ -52,6 +55,9 @@ $$ \limsup_k F_{n_k}(x) \le \lim_k F_{n_k}(q) = H(q) < G(x) + \varepsilon . $$
 Nhờ tính liên tục, chọn $y < x$ với $G(y) > G(x) - \varepsilon$, và một số hữu tỉ $r$ với $y < r < x$. Khi đó $H(r) \ge G(y)$ theo định nghĩa của $G(y)$, nên
 $$ \liminf_k F_{n_k}(x) \ge \lim_k F_{n_k}(r) = H(r) \ge G(y) > G(x) - \varepsilon . $$
 Vì $\varepsilon$ tùy ý, $F_{n_k}(x) \to G(x)$.
+:::
+
+::: lean thm:wconv-helly
 :::
 
 Cách chọn $n_k$ ở Bước 1 là lập luận đường chéo. Đó cũng là lập luận trong chứng minh định lý Arzelà-Ascoli ở N3 (@thm:asc-arzela-ascoli). Ở đây tính đơn điệu của mỗi $F_n$ thay cho tính đồng liên tục, và nó chuyển sự hội tụ từ các số hữu tỉ sang mọi điểm liên tục.

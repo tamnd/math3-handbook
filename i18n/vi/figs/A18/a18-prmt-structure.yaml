@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-prmt-structure.py in Vietnamese.
+alt:
+  a18-prmt-structure: "Một lưới ô sáu nhân sáu, với các dấu chấm ở bên phải và bên dưới cho biết lưới còn tiếp tục. Trong bốn cột đầu tiên, các ô dưới đường chéo ghi số không, và mọi ô khác được tô màu. Bốn hình vuông lồng nhau viền các góc trên bên trái cỡ 1, 2, 3 và 4. Một đường nét đứt chạy từ điểm dưới bên phải của mỗi hình vuông tới cạnh phải của lưới, ở đó ghi m bằng 1, 2, 3 hoặc 4."

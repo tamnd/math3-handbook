@@ -6,9 +6,12 @@ title: Completely monotone functions
 
 The transform of a function $f \ge 0$ is positive and decreasing. More is true. By @eq:lopc-derivative $(-1)^n F^{(n)}(s) = \int_0^\infty t^n e^{-st} f(t) \, dt \ge 0$ for each $n$. Which functions have this property?
 
-::: definition def:lopc-completely-monotone (Completely monotone function) {lean="none: Mathlib has AbsolutelyMonotoneOn for the case with all derivatives nonnegative; the tie comes with the Lean file of the volume"}
+::: definition def:lopc-completely-monotone (Completely monotone function)
 A **completely monotone function** is a function $F : (0, \infty) \to \mathbb{R}$ with derivatives of all orders and
 $$ (-1)^n F^{(n)}(s) \ge 0 \qquad \text{for all } s > 0 \text{ and } n = 0, 1, 2, \dots $$ {#eq:lopc-completely-monotone}
+:::
+
+::: lean def:lopc-completely-monotone
 :::
 
 So $F$ is nonnegative, decreasing and convex, the function $-F'$ has these properties too, and so on. Examples are $\frac1s$, $e^{-s}$ and every constant $\ge 0$. @fig:lopc-monotone shows $\frac{1}{s + 1}$. The function $\frac1s$ is the transform of the constant function 1. The function $e^{-s}$ and the positive constants are not transforms of functions $f \ge 0$, as the uniqueness below shows, but they are integrals of $e^{-st}$ for a measure. For the point mass at $t = 1$ the integral is $e^{-s}$, and for the point mass at $t = 0$ it is 1.

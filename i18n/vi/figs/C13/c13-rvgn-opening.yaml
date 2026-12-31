@@ -1,0 +1,4 @@
+# The labels of figs/C13/c13-rvgn-opening.py in Vietnamese.
+'$B_3 \colon \text{sign} -$': '$B_3 \colon \text{dấu} -$'
+alt:
+  c13-rvgn-opening: "Hai khung hình. Bên trái: một chuỗi bốn ô nối với nhau bằng các mũi tên, bắt đầu ở từ B1, rồi đến U = 0.8579, đến E = 1.9509, rồi qua phép kiểm tra V <= exp(-(E - 1)^2/2) ghi trên mũi tên, đến Z = -1.9509. Hai ô bên cạnh đi vào chuỗi: ô B2 với V = 0.4716 chỉ vào phép kiểm tra, và ô B3 cho dấu. Bên phải: ba biểu đồ tần suất dạng bậc thang của các mẫu chuẩn từ phép loại bỏ, phương pháp Box-Muller và phương pháp tỉ số các biến đều, nằm chồng lên nhau và nằm trên đường cong hình chuông của mật độ chuẩn."

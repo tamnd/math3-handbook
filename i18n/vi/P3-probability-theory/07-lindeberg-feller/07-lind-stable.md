@@ -1,7 +1,7 @@
 ---
 title: Phương sai vô hạn và phân phối ổn định
 source: content/P3-probability-theory/07-lindeberg-feller/07-lind-stable.md
-source_hash: "080156d6"
+source_hash: "344f9efa"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,9 @@ $$ n (1 - \varphi(t / n^{1/\alpha})) = c_\alpha \lvert t \rvert^\alpha - \alpha 
 vì tích phân trên $[0, \lvert s \rvert]$ tiến tới $0$. Theo @prop:chf-sum và phần 4 của @prop:chf-basic, $S_n / n^{1/\alpha}$ có hàm đặc trưng $\varphi(t/n^{1/\alpha})^n = (1 - c_n/n)^n$ với $c_n \to c_\alpha \lvert t \rvert^\alpha$. Theo @lem:clt-exp-limit, đại lượng này tiến tới $e^{-c_\alpha \lvert t \rvert^\alpha}$. Giới hạn liên tục tại $0$, nên @thm:chf-levy-continuity cho sự hội tụ theo phân phối. Với khẳng định cuối, $e^{-c \lvert t \rvert^\alpha}$ là hàm đặc trưng của $(c/c_\alpha)^{1/\alpha} W$ nếu $W$ là giới hạn.
 :::
 
+::: lean thm:lind-stable
+:::
+
 Hằng số này có dạng đóng $c_\alpha = \Gamma(1 - \alpha) \cos(\pi \alpha / 2)$ với $\alpha \ne 1$, và $c_1 = \pi/2$ [@feller1971]. Vậy $c_{1/2} = \sqrt{\pi/2}$ và $c_{3/2} = \sqrt{2\pi}$. Chương trình Go tính @eq:lind-stable-constant bằng một chuỗi và công thức Simpson, và kiểm tra các giá trị này.
 
 Chứng minh cũng giải thích sự hội tụ chậm khi $\alpha = 1.5$. Trên $[0, \lvert s \rvert]$, $1 - \cos u \approx u^2/2$, nên tích phân ở đó xấp xỉ $\lvert s \rvert^{2 - \alpha}/(2(2 - \alpha))$, và
@@ -46,6 +49,9 @@ Số hạng hiệu chỉnh giảm như $n^{1 - 2/\alpha}$, tức là $n^{-1/3}$ 
 
 ::: definition def:lind-stable (Phân phối ổn định)
 Cho $\mu$ là một phân phối trên $\mathbb{R}$ không phải là một khối lượng điểm. Khi đó $\mu$ là một **phân phối ổn định** nếu, với $X, X_1, X_2, \ldots$ độc lập có phân phối $\mu$ và với mỗi $n \ge 1$, tồn tại $a_n > 0$ và $b_n \in \mathbb{R}$ sao cho $X_1 + \cdots + X_n$ có phân phối của $a_n X + b_n$.
+:::
+
+::: lean def:lind-stable
 :::
 
 Các phân phối chuẩn là ổn định, với $a_n = \sqrt{n}$. Phân phối có hàm đặc trưng $e^{-c \lvert t \rvert^\alpha}$, $0 < \alpha \le 2$, là ổn định với $a_n = n^{1/\alpha}$ và $b_n = 0$, vì $(e^{-c \lvert t \rvert^\alpha})^n = e^{-c \lvert n^{1/\alpha} t \rvert^\alpha}$. Nó được gọi là phân phối ổn định đối xứng với chỉ số $\alpha$. Với $\alpha = 2$ nó là một phân phối chuẩn, và với $\alpha = 1$ nó là một phân phối Cauchy (@prop:chf-table). Có thể chứng minh rằng với mọi phân phối ổn định, $a_n = n^{1/\alpha}$ với một $\alpha \in (0, 2]$ nào đó [@feller1971]. @fig:lind-stable cho thấy các hàm mật độ, mà ta tính từ @prop:chf-density.
@@ -60,6 +66,9 @@ Cho $X$ có hàm đặc trưng $e^{-c \lvert t \rvert^\alpha}$ với $c > 0$ và
 
 ::: proof
 Nếu $\mathbb{E} X^2 < \infty$ thì $\mathbb{E} X = 0$ do tính đối xứng, và @cor:chf-second-order cho $(1 - \varphi(t))/t^2 \to \mathbb{E} X^2 / 2 < \infty$ khi $t \to 0$. Nhưng $1 - e^{-c \lvert t \rvert^\alpha} \ge c \lvert t \rvert^\alpha / 2$ với $t$ nhỏ, và $\lvert t \rvert^{\alpha - 2} \to \infty$. Nếu $\mathbb{E} \lvert X \rvert < \infty$ thì $\lvert 1 - \varphi(t) \rvert \le \lvert t \rvert \, \mathbb{E} \lvert X \rvert$, vì $\lvert e^{iu} - 1 \rvert \le \lvert u \rvert$. Với $\alpha < 1$ điều này mâu thuẫn với cùng cận dưới đó, vì $\lvert t \rvert^{\alpha - 1} \to \infty$.
+:::
+
+::: lean prop:lind-stable-moments
 :::
 
 Chính xác hơn, $\mathbb{P}(X > x)$ giảm như $x^{-\alpha}$, như trong khung (b), và do đó $\mathbb{E} \lvert X \rvert^p < \infty$ khi và chỉ khi $p < \alpha$.

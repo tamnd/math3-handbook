@@ -1,0 +1,7 @@
+# Labels and alt text of figs/C23/c23-popu-cusp.py in Vietnamese.
+'$\text{cusp}$': '$\text{điểm lùi}$'
+'three equilibria': 'ba điểm cân bằng'
+'one equilibrium, high': 'một điểm cân bằng, cao'
+'one equilibrium, low': 'một điểm cân bằng, thấp'
+alt:
+  c23-popu-cusp: "Hai đường cong trong mặt phẳng với q theo chiều ngang từ 0 đến 30 và r theo chiều đứng từ 0 đến 0.7. Chúng cùng bắt đầu tại một điểm nhọn, điểm lùi, ở q = 5.20 và r = 0.65. Khi q tăng, đường trên giảm về phía r = 0.5 và đường dưới giảm về phía 0. Vùng hình nêm giữa chúng được đánh dấu là vùng có ba điểm cân bằng. Một đường thẳng đứng tại q = 10 cắt hai đường cong ở r = 0.384 và r = 0.560."

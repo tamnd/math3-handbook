@@ -1,7 +1,7 @@
 ---
 title: Định lý liên tục Lévy
 source: content/P3-probability-theory/06-characteristic-functions/05-chf-levy.md
-source_hash: "a983962b"
+source_hash: "028aae1c"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,9 @@ và với $x = 0$ cả hai vế đều bằng $0$. Hàm dưới dấu tích phâ
 $$ 2 \, \mathbb{E}\Big[ 1 - \frac{\sin uX}{uX} \Big] \ge 2 \cdot \tfrac12 \, \mathbb{P}(\lvert uX \rvert > 2) = \mathbb{P}(\lvert X \rvert > 2/u) . $$
 :::
 
+::: lean prop:chf-tail-bound
+:::
+
 Cận này thô, nhưng nó chỉ cần các giá trị của $\varphi$ trên $[-u, u]$. Với phân phối Cauchy chuẩn tắc, $\frac{1}{u} \int_{-u}^{u} (1 - e^{-\lvert t \rvert}) \, dt = 2 - 2(1 - e^{-u})/u$, và đuôi chính xác là $\mathbb{P}(\lvert X \rvert > 2/u) = 1 - \frac{2}{\pi} \arctan(2/u)$. Chương trình Go kiểm tra cận này bằng công thức Simpson:
 
 | $u$ | $0.1$ | $0.5$ | $1$ | $2$ |
@@ -59,6 +62,9 @@ Cho $\mu_n$ là các phân phối trên $\mathbb{R}$ với các hàm đặc trư
 
 1. Nếu $\mu_n \Rightarrow \mu$, thì $\varphi_n(t) \to \varphi_\mu(t)$ với mọi $t$ thực.
 2. Nếu $\varphi_n(t)$ hội tụ tới một giới hạn $g(t)$ với mọi $t$ thực, và $g$ liên tục tại $0$, thì $g$ là hàm đặc trưng của một phân phối $\mu$, và $\mu_n \Rightarrow \mu$.
+:::
+
+::: lean thm:chf-levy-continuity
 :::
 
 Ta gọi kết quả này là **định lý liên tục Lévy**. Nó biến hội tụ yếu, một phát biểu về mọi hàm liên tục bị chặn, thành sự hội tụ của một hàm duy nhất theo $t$.
@@ -91,6 +97,9 @@ $$ \Big\lvert \prod_{k=1}^{n} a_k - \prod_{k=1}^{n} b_k \Big\rvert \le \sum_{k=1
 Với $n = 1$ không có gì phải chứng minh. Đặt $A = \prod_{k < n} a_k$ và $B = \prod_{k < n} b_k$, chúng có môđun không quá $1$. Khi đó
 $$ A a_n - B b_n = a_n (A - B) + B (a_n - b_n) , $$
 nên $\lvert A a_n - B b_n \rvert \le \lvert A - B \rvert + \lvert a_n - b_n \rvert$. Dùng quy nạp theo $n$.
+:::
+
+::: lean lem:chf-power-gap
 :::
 
 ::: example ex:chf-wlln (Luật yếu suy ra từ hàm đặc trưng)

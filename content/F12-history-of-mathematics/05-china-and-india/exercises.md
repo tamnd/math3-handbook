@@ -51,7 +51,7 @@ Show that $(n^2 + 1)/(n(4n^2 + 5))$ lies strictly between $1/(4n + 2)$ and $1/(4
 :::
 
 ::: exercise exr:cnin-four {level=3}
-Let $x^2 - Ny^2 = \pm 4$ with $x, y \ge 1$. If $x$ and $y$ are even, show that $(x/2, y/2)$ is a triple with additive $\pm 1$. If $x$ is odd, show that $X = x(x^2 \mp 3)/2$ and $Y = y(x^2 \mp 1)/2$ are integers with $X^2 - NY^2 = \pm 1$, with the signs of the additive. Hint: compare $X + Y\sqrt{N}$ with $((x + y\sqrt{N})/2)^3$. Brahmagupta's rule for the additive 4 is on p. 365 of [@colebrooke1817].
+Let $x^2 - Ny^2 = \pm 4$ with $x, y \ge 1$. If $x$ and $y$ are even, show that $(x/2, y/2)$ is a triple with additive $\pm 1$. If $x$ is even and $y$ is odd, show that $4 \mid N$, so that this case gives a triple for $N/4$ in place of $N$. If $x$ is odd, show that $X = x(x^2 \mp 3)/2$ and $Y = y(x^2 \mp 1)/2$ are integers with $X^2 - NY^2 = \pm 1$, with the signs of the additive. Hint: compare $X + Y\sqrt{N}$ with $((x + y\sqrt{N})/2)^3$. Brahmagupta's rule for the additive 4 is on p. 365 of [@colebrooke1817].
 :::
 
 ::: exercise exr:cnin-zu {level=3}

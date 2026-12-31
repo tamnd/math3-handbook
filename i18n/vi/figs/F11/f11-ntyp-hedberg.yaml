@@ -1,0 +1,4 @@
+# The labels of figs/F11/f11-ntyp-hedberg.py in Vietnamese.
+'$\kappa(\mathrm{ref\mkern1mu l}_x)^{-1}$': '$\kappa(\mathrm{ref\mkern1mu l}_x)^{-1}$'
+alt:
+  f11-ntyp-hedberg: "Hai điểm x và y. Một đường p đi từ x tới y ở phía trên, và một đường p phẩy đi ở phía dưới. Ở giữa là một đường thứ ba từ x tới y, có màu thứ ba, mang nhãn kappa của p bằng kappa của p phẩy. Ở bên trái x là một vòng tại x, mang nhãn kappa của refl x, nghịch đảo."

@@ -2,7 +2,7 @@
 title: Dot plots and histograms
 ---
 
-Leo measures the heights of the 30 pupils of his class, to the nearest centimetre. He writes them in a list: 151, 146, 163, 150, 139, and so on. Almost every height is different, so a frequency table would have about 30 rows, each with the frequency 1 or 2. Leo cannot see the class in such a table. He groups the heights into intervals of 5 cm and draws a bar for each interval, in @fig:dph-opening. Now he sees at once that most pupils are between 145 cm and 155 cm, and that few are below 140 cm or above 165 cm.
+Leo measures the heights of the 30 pupils of his class, to the nearest centimetre. He writes them in a list: 151, 146, 163, 150, 139, and so on. Almost every height is different, so a frequency table would have about 30 rows, each with the frequency 1 or 2. Leo cannot see the class in such a table. He groups the heights into intervals of 5 cm and draws a bar for each interval, in @fig:dph-opening. Now he sees at once that about half of the pupils are between 145 cm and 155 cm, and that few are below 140 cm or above 165 cm.
 
 ::: figure fig:dph-opening {fig=s13-dph-opening width=0.6}
 The heights of the 30 pupils of Leo's class, in intervals of 5 cm. The bar from 150 to 155 cm is the tallest: 8 pupils have a height in this interval.

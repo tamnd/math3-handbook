@@ -33,6 +33,9 @@ and for $x = 0$ both sides are $0$. The integrand $1 - e^{itx}$ is bounded by $2
 $$ 2 \, \mathbb{E}\Big[ 1 - \frac{\sin uX}{uX} \Big] \ge 2 \cdot \tfrac12 \, \mathbb{P}(\lvert uX \rvert > 2) = \mathbb{P}(\lvert X \rvert > 2/u) . $$
 :::
 
+::: lean prop:chf-tail-bound
+:::
+
 The bound is crude, but it needs only the values of $\varphi$ on $[-u, u]$. For the standard Cauchy law, $\frac{1}{u} \int_{-u}^{u} (1 - e^{-\lvert t \rvert}) \, dt = 2 - 2(1 - e^{-u})/u$, and the exact tail is $\mathbb{P}(\lvert X \rvert > 2/u) = 1 - \frac{2}{\pi} \arctan(2/u)$. The Go program checks the bound with Simpson's rule:
 
 | $u$ | $0.1$ | $0.5$ | $1$ | $2$ |
@@ -55,6 +58,9 @@ Let $\mu_n$ be laws on $\mathbb{R}$ with the characteristic functions $\varphi_n
 
 1. If $\mu_n \Rightarrow \mu$, then $\varphi_n(t) \to \varphi_\mu(t)$ for every real $t$.
 2. If $\varphi_n(t)$ converges to a limit $g(t)$ for every real $t$, and $g$ is continuous at $0$, then $g$ is the characteristic function of a law $\mu$, and $\mu_n \Rightarrow \mu$.
+:::
+
+::: lean thm:chf-levy-continuity
 :::
 
 We call this result **Lévy's continuity theorem**. It turns weak convergence, a statement about all bounded continuous functions, into the convergence of one function of $t$.
@@ -87,6 +93,9 @@ In particular $\lvert a^n - b^n \rvert \le n \lvert a - b \rvert$ when $\lvert a
 For $n = 1$ there is nothing to prove. Let $A = \prod_{k < n} a_k$ and $B = \prod_{k < n} b_k$, which have the modulus at most $1$. Then
 $$ A a_n - B b_n = a_n (A - B) + B (a_n - b_n) , $$
 so $\lvert A a_n - B b_n \rvert \le \lvert A - B \rvert + \lvert a_n - b_n \rvert$. Use induction on $n$.
+:::
+
+::: lean lem:chf-power-gap
 :::
 
 ::: example ex:chf-wlln (The weak law from characteristic functions)

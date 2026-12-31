@@ -90,7 +90,7 @@ The two solutions are not conjugates of each other. Pairs of conjugate roots com
 :::
 
 ::: pitfall pit:uni-root-sign (The root sign)
-For a positive real number $\rho$, $\sqrt{\rho}$ is the positive square root. For other complex numbers no square root is better than the other, and this book does not use the sign $\sqrt{\phantom{x}}$ for them. The rule $\sqrt{a}\,\sqrt{b} = \sqrt{ab}$ holds for positive $a$ and $b$ and fails in general: with $\sqrt{-1} = i$ it would give $i \cdot i = \sqrt{(-1)(-1)} = \sqrt{1} = 1$, but $i \cdot i = -1$.
+For a positive real number $\rho$, $\sqrt{\rho}$ is the positive square root. For $a > 0$, Chapter 6 chose $\sqrt{-a} = i\sqrt{a}$ (@def:cx-sqrt-negative). For other complex numbers no square root is better than the other, and this book does not use the sign $\sqrt{\phantom{x}}$ for them. The rule $\sqrt{a}\,\sqrt{b} = \sqrt{ab}$ holds for positive $a$ and $b$ and fails in general: with $\sqrt{-1} = i$ it would give $i \cdot i = \sqrt{(-1)(-1)} = \sqrt{1} = 1$, but $i \cdot i = -1$.
 :::
 
 ::: check chk:uni-nth-roots

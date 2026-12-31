@@ -1,7 +1,7 @@
 ---
 title: Các lần vượt lên
 source: content/P3-probability-theory/11-martingale-convergence/02-mconv-upcrossings.md
-source_hash: "807ecaec"
+source_hash: "9eefe004"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,9 +16,12 @@ $$ \sigma_j = \min\{k > \tau_{j-1} : x_k \le a\} , \qquad \tau_j = \min\{k > \si
 với $\min \emptyset = \infty$. Mỗi cặp $\sigma_j < \tau_j < \infty$ là một **lần vượt lên** khoảng $[a, b]$. Số lần vượt lên cho tới thời điểm $n$ là $U_n[a, b] = \max\{j : \tau_j \le n\}$, với $\max \emptyset = 0$.
 :::
 
+::: lean def:mconv-upcrossing
+:::
+
 Dãy $0, 1, 2, 1, 0, 2$ có hai lần vượt lên khoảng $[\frac12, 2]$, còn dãy $3, 0, 1, 0, 1$ không có lần nào. Với một quá trình thích nghi $(X_n)$, mỗi $\sigma_j$ và $\tau_j$ là một thời điểm dừng, vì thời điểm đầu tiên sau một thời điểm dừng mà $X$ đi vào một tập Borel là một thời điểm dừng. Hàm `Upcrossings` của `examples/P3/mconv` đếm chúng.
 
-::: algorithm alg:mconv-upcrossings (Đếm các lần vượt lên)
+::: algorithm alg:mconv-upcrossings (Đếm các lần vượt lên) {lean="none: được các phép thử Go kiểm tra"}
 ```go file=examples/P3/mconv/mconv.go region=upcrossings
 // Upcrossings counts the completed upcrossings of [a, b] by the path x. An
 // upcrossing starts at a time when the path is at most a, and it ends at the
@@ -65,6 +68,9 @@ $$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(X_n - a)^+\big] 
 
 Quá trình $1 - H$ khả đoán với giá trị trong $\{0, 1\}$, nên $((1 - H) \cdot Y)_n$ là một martingale dưới bắt đầu tại $0$ (@thm:mart-transform), và trung bình của nó $\ge 0$. Vì $(H \cdot Y)_n + ((1 - H) \cdot Y)_n = Y_n - Y_0$,
 $$ (b - a) \, \mathbb{E}\big[U_n[a, b]\big] \le \mathbb{E}\big[(H \cdot Y)_n\big] \le \mathbb{E}[Y_n - Y_0] . $$
+:::
+
+::: lean thm:mconv-upcrossing
 :::
 
 Đây là **bất đẳng thức lần vượt lên**. Cận chỉ phụ thuộc vào điểm cuối $X_n$. Với bước ngẫu nhiên công bằng, $a = 0$ và $b = 2$, cận tại $n = 100$ là $\frac12 \mathbb{E}[S_{100}^+] = \frac14 \mathbb{E}\lvert S_{100} \rvert = 1.9897$, từ giá trị $7.9589$ của Chương 10. Hàm Go `WalkUpcrossings` chạy $200\,000$ bước ngẫu nhiên với hạt giống $4$ và tìm được trung bình $1.9875$. Ở đây cận là một đẳng thức. Bước ngẫu nhiên di chuyển theo các bước bằng $1$, nên nó không bao giờ nhảy qua $a$ hay $b$, và tại một thời điểm chẵn, một giao dịch đang mở kết thúc tại một điểm $\le 0$. Với $[-2, 2]$, trung bình là $0.7445$ so với cận $\frac14 \big(\mathbb{E}[(S_{100} + 2)^+] - 2\big) = 0.7648$. @fig:mconv-strategy cho thấy cả hai vế của chứng minh trên $10\,000$ bước ngẫu nhiên: lợi nhuận của chiến lược có trung bình $0$, và trung bình số lần vượt lên luôn nằm dưới cận tại mỗi $n$.

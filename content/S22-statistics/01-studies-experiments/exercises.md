@@ -129,7 +129,7 @@ There are $2m$ subjects, and $k \le m$ of them have a trait. A simple random sam
 :::
 
 ::: exercise exr:sty-reverse-mix {level=3}
-Use @prop:sty-rate-mix to make up the numbers of a study of a treatment for an illness with mild and severe cases. In each kind of case, fewer patients should die with the treatment than without. But in the whole group, more should die with the treatment. What must be true of the fractions of severe cases?
+Use @prop:sty-rate-mix to make up the numbers of a study of a treatment for an illness with mild and severe cases. In each kind of case, a smaller fraction of the patients should die with the treatment than without. But in the whole group, a larger fraction should die with the treatment. What must be true of the fractions of severe cases?
 :::
 
 ::: exercise exr:sty-random-response {level=3}

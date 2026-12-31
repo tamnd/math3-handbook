@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S12-geometry-and-transformations/03-ruler-and-compass/notes.md
-source_hash: "fc4470d2"
+source_hash: "62fe6af5"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Năm 1796, chàng trai trẻ Carl Friedrich Gauss đã tìm ra cách dựng mộ
 
 Chương 4 nghiên cứu các phép lật, và hai giao điểm $C$ và $C'$ của @fig:ruc-two-triangles là ảnh của nhau qua phép lật theo đường thẳng $AB$. Chương 5 chứng minh các sự kiện mà chương này đã tạm thừa nhận. Hai tam giác có cùng ba cạnh, hoặc hai cạnh và góc xen giữa, hoặc một cạnh và hai góc ở hai đầu của nó, thì bằng nhau. Từ các sự kiện này, chương đó chứng minh @prop:ruc-copy-angle và @prop:ruc-equidistant, và do đó mọi phép dựng của chương này.
 
-Hai người làm vườn ở phần mở đầu đã dùng các sợi dây 3 m, 4 m và 5 m, và tam giác của họ có một góc vuông tại $C$. Chương 9 giải thích vì sao, bằng định lý Pythagore.
+Hai người làm vườn ở phần mở đầu đã dùng hai sợi dây 3 m và 4 m cho một cạnh 5 m, và tam giác của họ có một góc vuông tại $C$. Chương 9 giải thích vì sao, bằng định lý Pythagore.
 
 Đường trung trực và tính chất cách đều của nó trở lại ở S14, cùng với các đường song song và đường vuông góc của Chương 1. Với chúng, bạn có thể tìm đường tròn đi qua ba điểm, như trong @exr:ruc-three-points.
 

@@ -1,7 +1,7 @@
 ---
 title: "Những tổng tốt hơn: điểm giữa và hình thang"
 source: content/S24-precalculus/10-area-rectangles/03-are-midpoint-trapezoid.md
-source_hash: "e5b144ba"
+source_hash: "4f31bfd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $$ \sum_{k=1}^{n} (2k - 1)^2 = \frac{2n(2n + 1)(4n + 1)}{6} - 4 \cdot \frac{n(n 
 Vậy $M_n = \frac{4n^3 - n}{12n^3} = \frac13 - \frac{1}{12n^2}$.
 :::
 
-Sai số của các tổng mới co lại như $\frac{1}{n^2}$, chứ không như $\frac1n$. Gấp đôi số dải thì sai số giảm còn một phần tư. Gấp mười lần thì sai số giảm một trăm lần. Để sai số dưới $0.001$, tổng hình thang cần $\frac{1}{6n^2} < 0.001$, nên $n \ge 13$, còn tổng điểm giữa cần $n \ge 10$. Tổng trái đã cần $n = 1000$.
+Sai số của các tổng mới co lại như $\frac{1}{n^2}$, chứ không như $\frac1n$. Gấp đôi số dải thì sai số giảm còn một phần tư. Gấp mười lần thì sai số giảm một trăm lần. Để sai số dưới $0.001$, tổng hình thang cần $\frac{1}{6n^2} < 0.001$, nên $n \ge 13$, còn tổng điểm giữa cần $n \ge 10$. Tổng trái có sai số $\frac{1}{2n} - \frac{1}{6n^2}$, nên nó cần $n \ge 500$.
 
 Các công thức còn cho thêm. Sai số hình thang gấp đôi sai số điểm giữa, với dấu ngược lại. Vậy tổ hợp $\frac{2M_n + T_n}{3}$ có sai số $\frac{2}{3}\left(-\frac{1}{12n^2}\right) + \frac13 \cdot \frac{1}{6n^2} = 0$: nó cho đúng $\frac13$, với mọi $n$. Tổ hợp này được gọi là *công thức Simpson*, và @exr:are-simpson chỉ ra rằng nó chính xác với mọi đa thức bậc ba.
 

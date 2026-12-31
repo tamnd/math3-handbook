@@ -1,0 +1,9 @@
+title: "Nhóm sắp thứ tự và định lý Hölder"
+budget: 22
+concepts: [partially-ordered-group, positive-cone, ordered-group, lattice-ordered-group, archimedean-ordered-group, holder-theorem, convex-subgroup]
+figures: [a14-ogh-opening, a14-ogh-cone, a14-ogh-l-group, a14-ogh-halves, a14-ogh-commute, a14-ogh-holder, a14-ogh-convex, a14-ogh-hahn]
+sources: [holder1901, levi1913, clayrolfsen2015, hahn1907, dehornoy1994, mundici1986, caramellorusso2013, mathlib2026]
+source: content/A14-lattices-universal-algebra/05-ordered-groups-holder/chapter.yaml
+source_hash: "0fae504e"
+translator: agent
+reviewed_by: ""

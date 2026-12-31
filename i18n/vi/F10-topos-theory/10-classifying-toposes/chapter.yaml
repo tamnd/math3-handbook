@@ -1,0 +1,9 @@
+title: "Lý thuyết hình học và topos phân loại"
+budget: 34
+concepts: [object-classifier, geometric-formula, geometric-theory, model-in-topos, syntactic-category, syntactic-site, classifying-topos, generic-model-of-theory, coherent-theory, zariski-topos, morita-equivalence-of-theories, schanuel-topos]
+figures: [f10-clto-opening, f10-clto-fragments, f10-clto-normal-form, f10-clto-functional, f10-clto-square, f10-clto-generic, f10-clto-local-ring, f10-clto-bridge]
+sources: [maclanemoerdijk1992, caramello2017, makkaireyes1977, johnstone2002, hakim1972, barr1974, butzmoerdijk1998, butzjohnstone1997, breiner2014]
+source: content/F10-topos-theory/10-classifying-toposes/chapter.yaml
+source_hash: "a75778e6"
+translator: agent
+reviewed_by: ""

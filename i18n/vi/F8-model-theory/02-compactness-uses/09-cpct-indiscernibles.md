@@ -1,7 +1,7 @@
 ---
 title: "Những dãy nhìn ở chỗ nào cũng như nhau"
 source: content/F8-model-theory/02-compactness-uses/09-cpct-indiscernibles.md
-source_hash: "86170025"
+source_hash: "26d714d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,9 @@ Lấy các số hữu tỉ $a_0 < a_1 < a_2 < \cdots$. Không công thức nào 
 Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc, $A \subseteq M$ và $I$ là một thứ tự tuyến tính. Cho $(a_i)_{i \in I}$ là một họ các phần tử của $M$, hoặc một họ các bộ trong $M$ có cùng một độ dài cố định. Họ này là một **dãy không phân biệt được** (indiscernible sequence) trên $A$ nếu
 $$ \mathfrak{M} \models \varphi(a_{i_1}, \dots, a_{i_n}) \iff \mathfrak{M} \models \varphi(a_{j_1}, \dots, a_{j_n}) $$
 với mọi $n$, mọi $\mathcal{L}(A)$-công thức $\varphi(x_1, \dots, x_n)$, và mọi $i_1 < \dots < i_n$ và $j_1 < \dots < j_n$ trong $I$. Khi không ghi “trên $A$”, ta hiểu là $A = \emptyset$.
+:::
+
+::: lean def:cpct-indiscernible
 :::
 
 Công thức $x_1 = x_2$ cho thấy các phần tử của dãy hoặc bằng nhau tất cả, hoặc đôi một khác nhau. Một dãy hằng là không phân biệt được, nhưng không có gì thú vị. Định nghĩa chỉ so sánh các bộ theo thứ tự tăng. Nếu sự tương đương đúng với mọi bộ có các chỉ số khác nhau, ta nói rằng dãy là *không phân biệt được theo mọi thứ tự*.
@@ -32,6 +35,9 @@ Ví dụ cuối cùng cho thấy rằng ta phải chuyển sang một mở rộn
 
 ::: theorem thm:cpct-indiscernibles (Sự tồn tại của dãy không phân biệt được)
 Cho $\mathfrak{M}$ là một $\mathcal{L}$-cấu trúc, $A \subseteq M$, $(b_n)_{n \in \mathbb{N}}$ là một dãy trong $M$, và $I$ là một thứ tự tuyến tính. Khi đó có một mở rộng sơ cấp $\mathfrak{N}$ của $\mathfrak{M}$ và một dãy $(a_i)_{i \in I}$ trong $N$ không phân biệt được trên $A$, với tính chất sau. Nếu một $\mathcal{L}(A)$-công thức $\varphi$ đúng trong $\mathfrak{M}$ với mọi bộ $(b_{m_1}, \dots, b_{m_n})$ có $m_1 < \dots < m_n$, thì nó đúng trong $\mathfrak{N}$ với mọi bộ $(a_{i_1}, \dots, a_{i_n})$ có $i_1 < \dots < i_n$ trong $I$.
+:::
+
+::: lean thm:cpct-indiscernibles
 :::
 
 Nói riêng, nếu các $b_n$ đôi một khác nhau, thì các $a_i$ cũng vậy.

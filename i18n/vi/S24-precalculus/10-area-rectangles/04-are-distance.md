@@ -1,7 +1,7 @@
 ---
 title: "Quãng đường từ vận tốc"
 source: content/S24-precalculus/10-area-rectangles/04-are-distance.md
-source_hash: "d7207737"
+source_hash: "d5920cf9"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Với một vật chuyển động trên một đường thẳng với vận t�
 Mệnh đề suy ra từ @prop:are-distance, áp dụng cho từng khoảng mà trên đó vật chỉ tiến hoặc chỉ lùi.
 
 ::: pitfall pit:are-net-total (Diện tích có dấu không phải là tổng quãng đường)
-Một vận động viên chạy 400 mét quanh một đường đua và kết thúc ở chỗ cô xuất phát thì đã thay đổi vị trí một lượng bằng 0 và đã chạy 400 mét. Diện tích có dấu dưới vận tốc của cô là 0, còn diện tích dưới tốc độ của cô là 400. Trước khi tính một diện tích, hãy hỏi câu hỏi muốn diện tích nào. Trong một tổng, hãy tìm các số hạng mang dấu trừ: chúng triệt tiêu một phần các số hạng dương trong diện tích có dấu, và chúng cộng thêm vào tổng quãng đường.
+Một vận động viên chạy 200 mét dọc theo một đường chạy thẳng rồi chạy 200 mét trở lại chỗ xuất phát thì đã thay đổi vị trí một lượng bằng 0 và đã chạy 400 mét. Diện tích có dấu dưới vận tốc của cô là 0, còn diện tích dưới tốc độ của cô là 400. Trước khi tính một diện tích, hãy hỏi câu hỏi muốn diện tích nào. Trong một tổng, hãy tìm các số hạng mang dấu trừ: chúng triệt tiêu một phần các số hạng dương trong diện tích có dấu, và chúng cộng thêm vào tổng quãng đường.
 :::
 
 ## Những tốc độ khác

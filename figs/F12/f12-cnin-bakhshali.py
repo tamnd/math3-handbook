@@ -31,7 +31,7 @@ ALT = ("Horizontal bars of calendar years on an axis from 100 to 1300 CE. From t
        "701 to 1200, the earlier view; the 3rd or 4th century, 201 to 400, from the press release of 2017; folio 15, "
        "773 to 986; folio 16, 901 to 1032; folio 23, 890 to 1014; folio 33, 885 to 995; folio 55, 774 to 991; and "
        "the four folios without folio 16, 889 to 979. The bar of the press release lies far to the left of all the "
-       "radiocarbon ranges.")
+       "radiocarbon ranges. Two dotted vertical lines mark 889 and 979.")
 
 
 @figure("f12-cnin-bakhshali", size=(4.25, 2.3), aspect="auto", alt=ALT)
