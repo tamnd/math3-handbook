@@ -14,7 +14,7 @@ Trong bài báo năm 1933 của mình, E. Noether xây dựng lý thuyết tích
 
 ## Đi tiếp từ đây
 
-Chương 7 nghiên cứu các vành đa thức xoắn $K[t; \sigma]$, mà các đại số cyclic là vành thương của chúng, và các vành họ hàng của chúng có một đạo hàm. Tập A10 chứng minh mối liên hệ giữa $H^2(G, K^\times)$ và $\operatorname{Br}(K/F)$ bằng đối đồng điều nhóm. D. Saltman nối tính cyclic trong bậc nguyên tố với một câu hỏi về tính hữu tỉ ổn định [@saltman2024].
+Chương 7 nghiên cứu các vành đa thức xoắn $K[t; \sigma]$, mà các đại số cyclic là vành thương của chúng, và các biến thể của chúng có thêm một đạo hàm. Tập A10 chứng minh mối liên hệ giữa $H^2(G, K^\times)$ và $\operatorname{Br}(K/F)$ bằng đối đồng điều nhóm. D. Saltman liên hệ tính cyclic trong bậc nguyên tố với một câu hỏi về tính hữu tỉ ổn định [@saltman2024].
 
 ## Sách khác
 

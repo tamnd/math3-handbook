@@ -1,20 +1,20 @@
 ---
 title: "Hệ nhân tử và ma trận"
 source: content/A18-noncommutative-rings/06-cyclic-algebras-crossed-products/04-divr-factor-sets.md
-source_hash: "a7d49bca"
+source_hash: "41fc4fb8"
 translator: agent
 reviewed_by: ""
 ---
 
-Nhiều hệ nhân tử cho cùng một đại số. Một phép đổi cơ sở $u_\sigma$ làm hệ nhân tử sai khác một đối bờ, và hệ nhân tử $1$ cho đại số ma trận $M_n(F)$.
+Nhiều hệ nhân tử cho cùng một đại số. Một phép đổi cơ sở $u_\sigma$ nhân hệ nhân tử với một đối bờ, và hệ nhân tử $1$ cho đại số ma trận $M_n(F)$.
 
 ## Đổi cơ sở
 
 Như trước, $G$ là một nhóm hữu hạn các tự đẳng cấu của $K$, $n = \lvert G \rvert$ và $F = K^G$. Cho $c$ là một hệ nhân tử và $A = (K, G, c)$. Cho $d : G \to K^\times$ là một hàm bất kỳ, và đặt $u'_\sigma = d(\sigma) u_\sigma$. Các phần tử này tạo thành một cơ sở mới của $A$ trên $K$, và theo @eq:divr-crossed-rules,
 $$ u'_\sigma u'_\tau = d(\sigma) \, \sigma\bigl(d(\tau)\bigr) \, c(\sigma, \tau) \, u_{\sigma\tau} = c'(\sigma, \tau) \, u'_{\sigma\tau} , \qquad c'(\sigma, \tau) = \frac{d(\sigma) \, \sigma(d(\tau))}{d(\sigma\tau)} \, c(\sigma, \tau) . $$ {#eq:divr-coboundary}
-Trong cơ sở $u'_\sigma$, phép nhân của $A$ theo đúng @eq:divr-crossed-rule, với $c'$ thay cho $c$. Vì $A$ có tính kết hợp, chứng minh của @lem:divr-associative chỉ ra rằng $c'$ là một hệ nhân tử. Ánh xạ $\sum_\sigma a_\sigma u'_\sigma \mapsto \sum_\sigma a_\sigma d(\sigma) u_\sigma$ là một đẳng cấu $F$-đại số từ $(K, G, c')$ lên $(K, G, c)$.
+Trong cơ sở $u'_\sigma$, phép nhân của $A$ tuân theo đúng @eq:divr-crossed-rule, với $c'$ thay cho $c$. Vì $A$ có tính kết hợp, chứng minh của @lem:divr-associative chỉ ra rằng $c'$ là một hệ nhân tử. Ánh xạ $\sum_\sigma a_\sigma u'_\sigma \mapsto \sum_\sigma a_\sigma d(\sigma) u_\sigma$ là một đẳng cấu $F$-đại số từ $(K, G, c')$ lên $(K, G, c)$.
 
-Hàm $d(\sigma)\sigma(d(\tau))d(\sigma\tau)^{-1}$ là một *đối bờ*. Hai hệ nhân tử sai khác nhau một nhân tử đối bờ là *đối đồng điều với nhau*, và chúng cho các tích chéo đẳng cấu với nhau. Chẳng hạn, hàm hằng $d = c(1, 1)^{-1}$ cho $c'(1, 1) = d \, c(1, 1) = 1$. Vậy mọi hệ nhân tử đều đối đồng điều với một hệ nhân tử chuẩn hóa.
+Hàm $d(\sigma)\sigma(d(\tau))d(\sigma\tau)^{-1}$ là một *đối bờ*. Hai hệ nhân tử sai khác nhau một nhân tử đối bờ được gọi là *đối đồng điều với nhau*, và chúng cho các tích chéo đẳng cấu với nhau. Chẳng hạn, hàm hằng $d = c(1, 1)^{-1}$ cho $c'(1, 1) = d \, c(1, 1) = 1$. Vậy mọi hệ nhân tử đều đối đồng điều với một hệ nhân tử chuẩn hóa.
 
 ## Hệ nhân tử tầm thường
 

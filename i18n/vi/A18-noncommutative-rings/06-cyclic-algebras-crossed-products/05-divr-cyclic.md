@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Khi $G$ là nhóm cyclic, một tích chéo có một phần tử sinh $u$ với $u^n = b$ nằm trong trường cơ sở. Các chuẩn từ $K$ quyết định khi nào tích chéo đó là một đại số ma trận, và chúng cho một phép thử để biết nó có phải là đại số chia hay không.
+Khi $G$ là nhóm cyclic, một tích chéo có một phần tử sinh $u$ với $u^n = b$ nằm trong trường cơ sở. Các chuẩn từ $K$ quyết định khi nào tích chéo đó là một đại số ma trận, và chúng cho một phép thử có thể chỉ ra rằng tích chéo đó là một đại số chia.
 
 ## Định nghĩa
 
@@ -15,7 +15,7 @@ Cho $K$ là một trường, $\sigma$ là một tự đẳng cấu cấp $n$ c�
 $$ u a = \sigma(a) u \quad (a \in K), \qquad u^n = b . $$ {#eq:divr-cyclic-rules}
 :::
 
-Theo @sec:divr-factor-sets, các quy tắc này đúng, và theo @thm:divr-crossed-product, đại số này là đại số đơn tâm trên $F$ có số chiều $n^2$. Với $n = 1$, ta có $K = F$ và $(F/F, 1, b) = F$; ở đây ta đặt $u = b$, chứ không đặt $u = u_1$. Chương 2 cho một cách nhìn thứ hai. Phép nhân @eq:oreq-skew-product xác định một vành $K[t; \sigma]$ cho mọi trường $K$ có một tự đẳng cấu $\sigma$, với cùng chứng minh. Trong vành này, phần tử $t^n - b$ giao hoán với $t$ và với $K$, vì $\sigma^n = 1$, nên iđêan trái mà phần tử này sinh ra là iđêan hai phía. Phép chia cho đa thức monic $t^n - b$, như trong phần 1 của @prop:oreq-one-sided, chỉ ra rằng vành thương có cơ sở $1, t, \dots, t^{n-1}$ trên $K$. Vậy $(K/F, \sigma, b) \cong K[t; \sigma] / (t^n - b)$, trong đó $u$ là lớp của $t$.
+Theo @sec:divr-factor-sets, các quy tắc này đúng, và theo @thm:divr-crossed-product, đại số này là đại số đơn tâm trên $F$ có số chiều $n^2$. Với $n = 1$, ta có $K = F$ và $(F/F, 1, b) = F$; ở đây ta đặt $u = b$, chứ không đặt $u = u_1$. Chương 2 cho một cách nhìn thứ hai. Phép nhân @eq:oreq-skew-product xác định một vành $K[t; \sigma]$ cho mọi trường $K$ có một tự đẳng cấu $\sigma$, bằng cùng một chứng minh. Trong vành này, phần tử $t^n - b$ giao hoán với $t$ và với $K$, vì $\sigma^n = 1$, nên iđêan trái mà phần tử này sinh ra là iđêan hai phía. Phép chia cho đa thức monic $t^n - b$, như trong phần 1 của @prop:oreq-one-sided, chỉ ra rằng vành thương có cơ sở $1, t, \dots, t^{n-1}$ trên $K$. Vậy $(K/F, \sigma, b) \cong K[t; \sigma] / (t^n - b)$, trong đó $u$ là lớp của $t$.
 
 ::: example ex:divr-hamilton (Các quaternion là một đại số cyclic)
 Cho $\sigma$ là phép liên hợp phức trên $\mathbb{C}$. Tự đẳng cấu này có cấp $2$, và trường cố định của nó là $\mathbb{R}$. Đại số $(\mathbb{C}/\mathbb{R}, \sigma, -1)$ có cơ sở $1, i, u, iu$ trên $\mathbb{R}$, với $u^2 = -1$ và $u i = -i u$. Vậy đại số này là $\mathbb{H}$, với $u = j$ và $iu = k$.
@@ -52,7 +52,7 @@ Cho $A = (K/F, \sigma, b)$, trong đó $\sigma$ có cấp $n$.
 ::: proof
 *Phần 1, nửa thứ nhất.* Cho $b = N(c)$. Theo @eq:divr-change-b với $c^{-1}$, ta có $A \cong (K/F, \sigma, 1)$. Hệ nhân tử $c_1$ là hằng số $1$, nên $A \cong M_n(F)$ theo @prop:divr-split.
 
-*Một môđun đơn.* Đại số $A$ là đơn và hữu hạn chiều, nên nó là Artin trái, và theo định lý Wedderburn (A6, @thm:artw-wedderburn), $A \cong M_r(D)$ với một vành chia $D$. Tâm $F$ của $A$ đi tới tâm của $M_r(D)$, và tâm này gồm các ma trận vô hướng có các phần tử nằm trong tâm của $D$. Vậy $D$ là một đại số trên $F$. Cho $d = \dim_F D$. Khi đó $n^2 = r^2 d$. Cho $V = D^r$, không gian các cột, một môđun trái trên $M_r(D)$ và do đó trên $A$. Khi đó $\dim_F V = r d = n^2 / r$. Vì $K \subseteq A$, môđun $V$ là một không gian vectơ trên $K$, và theo công thức tháp, số chiều của nó là
+*Một môđun đơn.* Đại số $A$ là đơn và hữu hạn chiều, nên nó là Artin trái, và theo định lý Wedderburn (A6, @thm:artw-wedderburn), $A \cong M_r(D)$ với một vành chia $D$. Đẳng cấu này đưa tâm $F$ của $A$ lên tâm của $M_r(D)$, và tâm này gồm các ma trận vô hướng có các phần tử nằm trong tâm của $D$. Vậy $D$ là một đại số trên $F$. Cho $d = \dim_F D$. Khi đó $n^2 = r^2 d$. Cho $V = D^r$, không gian các cột, một môđun trái trên $M_r(D)$ và do đó trên $A$. Khi đó $\dim_F V = r d = n^2 / r$. Vì $K \subseteq A$, môđun $V$ là một không gian vectơ trên $K$, và theo công thức tháp, số chiều của nó là
 $$ m = \dim_K V = \frac{\dim_F V}{[K : F]} = \frac{n}{r} . $$
 Vậy $m = n$ khi và chỉ khi $r = 1$, tức là khi $A$ là một đại số chia. Và $m = 1$ khi và chỉ khi $r = n$ và $d = 1$, tức là khi $A \cong M_n(F)$; ở đây tính duy nhất của $r$ trong định lý đó cho một chiều.
 
@@ -73,7 +73,7 @@ $$ b = (b^i)^s (b^n)^t = N(a)^s \, N(b)^t = N(a^s b^t) , $$
 điều này sai. Vậy không $b^i$ nào với $1 \leq i < n$ là chuẩn, và $A$ là một đại số chia theo phần 2. Ngược lại, nếu $b$ là một chuẩn, thì $A \cong M_n(F)$ theo phần 1, và đại số này không phải là đại số chia vì $n \geq 2$.
 :::
 
-Chứng minh cho ta thêm một chút: $m = n / r$ là ước của $n$. Vậy nếu $A$ không phải là một đại số chia, thì $b^m$ là một chuẩn với một ước $m < n$ nào đó của $n$. Thứ tự của tích trong @eq:divr-semilinear là quan trọng. Các phép kiểm tra Go của chương này tính $U$ trong các cơ sở ngẫu nhiên của $V = A$ với $n = 3$. Chúng thấy @eq:divr-semilinear đúng, và thấy rằng tích theo thứ tự ngược lại không bằng $b I$.
+Chứng minh cho ta thêm một chút: $m = n / r$ là ước của $n$. Vậy nếu $A$ không phải là một đại số chia, thì $b^m$ là một chuẩn với một ước $m < n$ nào đó của $n$. Thứ tự của tích trong @eq:divr-semilinear là quan trọng. Các phép kiểm tra Go của chương này tính $U$ trong các cơ sở ngẫu nhiên của $V = A$ với $n = 3$. Chúng xác nhận @eq:divr-semilinear, và cho thấy tích theo thứ tự ngược lại không bằng $b I$.
 
 @fig:divr-criterion cho thấy các lũy thừa của $b$ theo môđulô các chuẩn. Vì $b^n = N(b)$, các lớp của $1, b, b^2, \dots$ trong $F^\times / N(K^\times)$ lặp lại với một chu kỳ là ước của $n$.
 

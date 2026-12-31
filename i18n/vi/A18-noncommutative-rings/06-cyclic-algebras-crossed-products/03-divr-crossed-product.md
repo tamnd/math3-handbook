@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Từ một trường $K$, một nhóm hữu hạn $G$ các tự đẳng cấu và một hàm $c$ trên các cặp phần tử của $G$, ta dựng một đại số. Đại số này là đại số đơn tâm trên trường cố định, và mỗi đại số như vậy có một trường con thích hợp đều xuất hiện theo cách này.
+Từ một trường $K$, một nhóm hữu hạn $G$ các tự đẳng cấu và một hàm $c$ trên các cặp phần tử của $G$, ta dựng một đại số. Đại số này là đại số đơn tâm trên trường cố định, và mỗi đại số như vậy mà có một trường con thích hợp đều xuất hiện theo cách này.
 
 ## Hệ nhân tử và phép nhân
 
@@ -47,7 +47,7 @@ Cho $e = c(1, 1)^{-1} u_1$. Theo @eq:divr-crossed-rule và @eq:divr-c-one,
 $$ e \, (b u_\tau) = c(1, 1)^{-1} \, b \, c(1, \tau) \, u_\tau = b u_\tau , \qquad (b u_\tau) \, e = b \, \tau\bigl(c(1, 1)\bigr)^{-1} c(\tau, 1) \, u_\tau = b u_\tau . $$
 Vậy $e$ là phần tử đơn vị của $(K, G, c)$. Ánh xạ $a \mapsto a e$ là một đồng cấu vành đơn ánh từ $K$, vì $(a e)(b e) = a b e$. Ta viết $a$ thay cho $a e$, để $K \subseteq (K, G, c)$ và $u_1 = c(1, 1)$. Cách viết này phù hợp với cấu trúc $K$-không gian, vì $(a e)(b u_\tau) = a b u_\tau$. Ngoài ra, $u_\sigma (a e) = \sigma(a) \, \sigma(c(1, 1))^{-1} c(\sigma, 1) \, u_\sigma = \sigma(a) u_\sigma$ theo @eq:divr-c-one. Vậy trong $(K, G, c)$, ta có
 $$ u_\sigma \, a = \sigma(a) \, u_\sigma \quad (a \in K) , \qquad u_\sigma u_\tau = c(\sigma, \tau) \, u_{\sigma\tau} . $$ {#eq:divr-crossed-rules}
-Với $f \in F$, ta có $\sigma(f) = f$, nên $f$ giao hoán với mỗi $u_\sigma$ và với $K$. Do đó $(K, G, c)$ là một đại số trên $F$. Hệ nhân tử là *chuẩn hóa* khi $c(1, 1) = 1$. Khi đó $u_1 = 1$.
+Với $f \in F$, ta có $\sigma(f) = f$, nên $f$ giao hoán với mỗi $u_\sigma$ và với $K$. Do đó $(K, G, c)$ là một đại số trên $F$. Hệ nhân tử được gọi là *chuẩn hóa* khi $c(1, 1) = 1$. Khi đó $u_1 = 1$.
 
 ## Định lý chính
 
@@ -71,7 +71,7 @@ Theo A6, @prop:csa-maximal-subfield, đẳng thức $C_A(K) = K$ nói rằng $K$
 ## Chiều ngược lại
 
 ::: proposition prop:divr-crossed-converse (Đại số có một trường con tối đại) {lean="none: Mathlib has no crossed product algebras and no Skolem-Noether theorem"}
-Cho $A$ là một đại số đơn tâm trên một trường $F$ với $\dim_F A = n^2$. Cho $K$ là một trường con của $A$ với $F \subseteq K$ và $[K : F] = n$, và cho $G$ là một nhóm gồm $n$ tự đẳng cấu của $K$ có trường cố định $F$. Khi đó có các phần tử khả nghịch $u_\sigma \in A$, $\sigma \in G$, với $u_1 = 1$ và $u_\sigma a u_\sigma^{-1} = \sigma(a)$ với $a \in K$. Với mỗi cách chọn như vậy, $c(\sigma, \tau) = u_\sigma u_\tau u_{\sigma\tau}^{-1}$ là một hệ nhân tử có giá trị trong $K^\times$, và $A \cong (K, G, c)$.
+Cho $A$ là một đại số đơn tâm trên một trường $F$ với $\dim_F A = n^2$. Cho $K$ là một trường con của $A$ với $F \subseteq K$ và $[K : F] = n$, và cho $G$ là một nhóm gồm $n$ tự đẳng cấu của $K$ có trường cố định $F$. Khi đó có các phần tử khả nghịch $u_\sigma \in A$, $\sigma \in G$, với $u_1 = 1$ và $u_\sigma a u_\sigma^{-1} = \sigma(a)$ với mọi $a \in K$. Với mỗi cách chọn như vậy, $c(\sigma, \tau) = u_\sigma u_\tau u_{\sigma\tau}^{-1}$ là một hệ nhân tử có giá trị trong $K^\times$, và $A \cong (K, G, c)$.
 :::
 
 ::: proof
@@ -83,16 +83,16 @@ Vậy $w \in C_A(K)$. Vì $[K : F] = n$ và $A$ có bậc $n$, A6, @prop:csa-max
 
 Các $u_\sigma$ độc lập tuyến tính trên $K$, trong đó $K$ tác động bằng phép nhân bên trái. Thật vậy, nếu không, ta lấy một hệ thức $\sum_\sigma a_\sigma u_\sigma = 0$ có ít hệ số $a_\sigma$ khác không nhất, với $a_{\sigma_0} \neq 0$. Với $b \in K$,
 $$ 0 = \Bigl(\sum_\sigma a_\sigma u_\sigma\Bigr) b - \sigma_0(b) \sum_\sigma a_\sigma u_\sigma = \sum_\sigma a_\sigma \bigl( \sigma(b) - \sigma_0(b) \bigr) u_\sigma , $$
-và đây là một hệ thức ngắn hơn, nên mọi hệ số của nó đều bằng $0$. Như trong bước 4 ở trên, chỉ có $a_{\sigma_0}$ khác không, và $a_{\sigma_0} u_{\sigma_0} = 0$ là sai với một phần tử khả nghịch $u_{\sigma_0}$. Vậy các $u_\sigma$ sinh ra một $K$-không gian có $F$-số chiều $n \cdot n = \dim_F A$, và chúng tạo thành một cơ sở của $A$ trên $K$.
+và đây là một hệ thức ngắn hơn, nên mọi hệ số của nó đều bằng $0$. Như trong bước 4 ở trên, chỉ có $a_{\sigma_0}$ khác không, và $a_{\sigma_0} u_{\sigma_0} = 0$ là sai với một phần tử khả nghịch $u_{\sigma_0}$. Vậy các $u_\sigma$ sinh ra một $K$-không gian có số chiều $n \cdot n = \dim_F A$ trên $F$, và chúng tạo thành một cơ sở của $A$ trên $K$.
 
-Trong cơ sở này, phép nhân của $A$ theo đúng @eq:divr-crossed-rule. Chứng minh của @lem:divr-associative, làm bên trong $A$, chỉ ra rằng $c$ thỏa @eq:divr-cocycle. Vậy $c$ là một hệ nhân tử, và $\sum_\sigma a_\sigma u_\sigma \mapsto \sum_\sigma a_\sigma u_\sigma$ là một đẳng cấu từ $(K, G, c)$ lên $A$.
+Trong cơ sở này, phép nhân của $A$ tuân theo đúng @eq:divr-crossed-rule. Chứng minh của @lem:divr-associative, làm bên trong $A$, chỉ ra rằng $c$ thỏa @eq:divr-cocycle. Vậy $c$ là một hệ nhân tử, và $\sum_\sigma a_\sigma u_\sigma \mapsto \sum_\sigma a_\sigma u_\sigma$ là một đẳng cấu từ $(K, G, c)$ lên $A$.
 :::
 
-Vậy các đại số đơn tâm có một trường con tối đại $K$ thuộc loại này chính là các tích chéo cho $K$ và $G$. Trong một đại số chia $D$ bậc $n$, mọi trường con $K$ với $[K : F] = n$ đều là trường con tối đại. Câu hỏi là có hay không một trường $K$ như vậy có một nhóm gồm $n$ tự đẳng cấu với trường cố định $F$. @sec:divr-next quay lại câu hỏi này.
+Vậy các đại số đơn tâm có một trường con tối đại $K$ thuộc loại này chính là các tích chéo cho $K$ và $G$. Trong một đại số chia $D$ bậc $n$, mọi trường con $K$ với $[K : F] = n$ đều là trường con tối đại. Câu hỏi là liệu có một trường $K$ như vậy có một nhóm gồm $n$ tự đẳng cấu với trường cố định $F$ hay không. @sec:divr-next quay lại câu hỏi này.
 
 ::: check chk:divr-crossed-product
 
-1. Cho $G = \{1, \sigma\}$ có cấp $2$ và $c(\sigma, \sigma) = b \in F^\times$, với mọi giá trị khác bằng $1$. Chỉ ra rằng $c$ thỏa @eq:divr-cocycle với $\sigma = \tau = \rho$.
+1. Cho $G = \{1, \sigma\}$ có cấp $2$ và $c(\sigma, \sigma) = b \in F^\times$, và mọi giá trị khác bằng $1$. Chỉ ra rằng $c$ thỏa @eq:divr-cocycle với $\sigma = \tau = \rho$.
 2. Trong $(K, G, c)$, chỉ ra rằng $u_\sigma^{-1} = c(\sigma^{-1}, \sigma)^{-1} c(1, 1)^{-1} u_{\sigma^{-1}}$.
 3. Vì sao điều kiện $\dim_F A = n^2$ là cần thiết trong @prop:divr-crossed-converse?
 :::

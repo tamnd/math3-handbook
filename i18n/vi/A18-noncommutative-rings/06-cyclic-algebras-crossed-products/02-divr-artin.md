@@ -1,7 +1,7 @@
 ---
 title: "Nhóm hữu hạn các tự đẳng cấu"
 source: content/A18-noncommutative-rings/06-cyclic-algebras-crossed-products/02-divr-artin.md
-source_hash: "cba5fdc7"
+source_hash: "37a442bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,11 +19,11 @@ Cho $\sigma_1, \dots, \sigma_m$ là các tự đẳng cấu đôi một khác nh
 :::
 
 ::: proof
-Giả sử có một hệ thức mà trong đó không phải mọi $c_i$ đều bằng $0$, và ta lấy một hệ thức như vậy có ít hệ số khác không nhất. Ta đánh số các $\sigma_i$ sao cho các hệ số khác không là đúng $c_1, \dots, c_m$. Nếu $m = 1$, thì $x = 1$ cho $c_1 = 0$, điều này sai. Vậy $m \geq 2$. Vì $\sigma_1 \neq \sigma_m$, có $y \in K$ với $\sigma_1(y) \neq \sigma_m(y)$. Ta thay $x$ bằng $yx$ trong hệ thức. Vì $\sigma_i(yx) = \sigma_i(y)\sigma_i(x)$, ta được
-$$ \sum_{i=1}^{m} c_i \, \sigma_i(y) \, \sigma_i(x) = 0 \quad \text{với mọi } x . $$
-Ta trừ đi $\sigma_m(y)$ nhân với hệ thức thứ nhất:
-$$ \sum_{i=1}^{m-1} c_i \bigl( \sigma_i(y) - \sigma_m(y) \bigr) \sigma_i(x) = 0 \quad \text{với mọi } x . $$
-Hệ số đầu tiên $c_1 (\sigma_1(y) - \sigma_m(y))$ của hệ thức mới này khác $0$, và hệ thức mới có ít hệ số khác không hơn hệ thức thứ nhất. Điều này mâu thuẫn với cách chọn hệ thức thứ nhất.
+Giả sử có một hệ thức mà trong đó không phải mọi $c_i$ đều bằng $0$, và ta lấy một hệ thức như vậy có ít hệ số khác không nhất. Ta đánh số các $\sigma_i$ sao cho các hệ số khác không là đúng $c_1, \dots, c_r$. Nếu $r = 1$, thì $x = 1$ cho $c_1 = 0$, điều này sai. Vậy $r \geq 2$. Vì $\sigma_1 \neq \sigma_r$, có $y \in K$ với $\sigma_1(y) \neq \sigma_r(y)$. Ta thay $x$ bằng $yx$ trong hệ thức. Vì $\sigma_i(yx) = \sigma_i(y)\sigma_i(x)$, ta được
+$$ \sum_{i=1}^{r} c_i \, \sigma_i(y) \, \sigma_i(x) = 0 \quad \text{với mọi } x . $$
+Ta trừ đi hệ thức thứ nhất nhân với $\sigma_r(y)$:
+$$ \sum_{i=1}^{r-1} c_i \bigl( \sigma_i(y) - \sigma_r(y) \bigr) \sigma_i(x) = 0 \quad \text{với mọi } x . $$
+Hệ số đầu tiên $c_1 (\sigma_1(y) - \sigma_r(y))$ của hệ thức mới này khác $0$, và hệ thức mới có ít hệ số khác không hơn hệ thức thứ nhất. Điều này mâu thuẫn với cách chọn hệ thức thứ nhất.
 :::
 
 ## Định lý Artin
@@ -71,5 +71,5 @@ Với $K = \mathbb{Q}(i)$ và $G = \{1, \sigma\}$, trong đó $\sigma(i) = -i$, 
 
 1. Cho $K = \mathbb{Q}(\sqrt 2)$ và $\sigma(x + y\sqrt 2) = x - y\sqrt 2$. Tính $N(3 + \sqrt 2)$ và $\operatorname{Tr}(3 + \sqrt 2)$.
 2. Cho $G = \{1\}$. @thm:divr-artin nói gì, và $N$ là gì?
-3. Tìm $c_1, c_2$, không đồng thời bằng $0$, với $c_1 x + c_2 x = 0$ với mọi $x$. Vì sao điều này không mâu thuẫn với @prop:divr-independence?
+3. Tìm $c_1, c_2$, không đồng thời bằng $0$, sao cho $c_1 x + c_2 x = 0$ với mọi $x$. Vì sao điều này không mâu thuẫn với @prop:divr-independence?
 :::

@@ -39,7 +39,7 @@ Cho $K = \mathbb{Q}(\theta)$ và $\sigma$ như ở trên.
 ::: proof
 Cho $\mathbb{Z}[\theta] = \mathbb{Z} + \mathbb{Z}\theta + \mathbb{Z}\theta^2$. Đây là một vành, vì $\theta^3 = 1 + 2\theta - \theta^2$, và $\sigma$ đưa vành này vào chính nó, vì $\sigma(\theta) = \theta^2 - 2$. Vậy với $\alpha \in \mathbb{Z}[\theta]$, chuẩn $N(\alpha) = \alpha \, \sigma(\alpha) \, \sigma^2(\alpha)$ nằm trong $\mathbb{Z}[\theta] \cap \mathbb{Q} = \mathbb{Z}$.
 
-*Đưa về tọa độ nguyên.* Cho $a \in K^\times$. Ta nhân các tọa độ của $a$ với một mẫu số chung, rồi chia cho ước chung lớn nhất của các tử số. Ta được $a = \lambda \alpha$ với $\lambda \in \mathbb{Q}^\times$ và $\alpha \in \mathbb{Z}[\theta]$ có các tọa độ không có ước chung. Nói riêng, $\alpha \notin 2\mathbb{Z}[\theta]$. Khi đó $N(a) = \lambda^3 N(\alpha)$.
+*Đưa về tọa độ nguyên.* Cho $a \in K^\times$. Ta nhân các tọa độ của $a$ với một mẫu số chung, rồi chia cho ước chung lớn nhất của các tử số. Ta được $a = \lambda \alpha$ với $\lambda \in \mathbb{Q}^\times$ và $\alpha \in \mathbb{Z}[\theta]$ có các tọa độ nguyên tố cùng nhau. Nói riêng, $\alpha \notin 2\mathbb{Z}[\theta]$. Khi đó $N(a) = \lambda^3 N(\alpha)$.
 
 *Rút gọn theo môđulô $2$.* Vì $f$ là đa thức monic, phép chia cho $f$ (A4, @thm:pring-division) chỉ ra rằng $\mathbb{Z}[\theta] \cong \mathbb{Z}[X]/(f)$. Vậy
 $$ \mathbb{Z}[\theta] / 2\mathbb{Z}[\theta] \cong \mathbb{F}_2[X] / (X^3 + X^2 + 1) , $$
@@ -59,7 +59,7 @@ Các giá trị $v_2(N(a))$ với $500$ phần tử ngẫu nhiên $a \in K^\time
 ::: example ex:divr-cubic-product (Một tích trong bậc ba)
 Trong $A = (K/\mathbb{Q}, \sigma, 2)$, ta tính $(\theta + u)(\theta - u)$. Với $u\theta = (\theta^2 - 2)u$, ta có
 $$ (\theta + u)(\theta - u) = \theta^2 - \theta u + u \theta - u^2 = \theta^2 + (\theta^2 - \theta - 2) \, u - u^2 . $$
-Cả hai nhân tử đều khác không, và theo @prop:divr-degree-three, tích của chúng cũng khác không. Trong $\mathbb{H}$, cùng tích đó $(i + j)(i - j)$ bằng $-1 + 1 - 2k = -2k$.
+Cả hai nhân tử đều khác không, và theo @prop:divr-degree-three, tích của chúng cũng khác không. Trong $\mathbb{H}$, tích tương ứng $(i + j)(i - j)$ bằng $-1 + 1 - 2k = -2k$.
 :::
 
 Số $8 = N(2)$ là một chuẩn, nên $(K/\mathbb{Q}, \sigma, 8) \cong M_3(\mathbb{Q})$ theo phần 1 của @thm:divr-norm-criterion, và @exr:divr-eight tìm một ước của không trong đại số này.

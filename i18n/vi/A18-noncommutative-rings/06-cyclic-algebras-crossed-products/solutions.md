@@ -23,13 +23,13 @@ reviewed_by: ""
 ::: answer chk:divr-crossed-product
 1. Với $\sigma = \tau = \rho$ và $\sigma^2 = 1$, vế trái là $c(\sigma, \sigma) \, c(1, \sigma) = b$, và vế phải là $\sigma(c(\sigma, \sigma)) \, c(\sigma, 1) = \sigma(b) = b$, vì $b \in F$.
 2. $u_{\sigma^{-1}} u_\sigma = c(\sigma^{-1}, \sigma) \, u_1 = c(\sigma^{-1}, \sigma) \, c(1, 1)$, một phần tử khác không của $K$. Vậy phần tử $v$ đã cho thỏa $v u_\sigma = 1$. Khi đó $y \mapsto u_\sigma y$ là đơn ánh, vì $u_\sigma y = 0$ cho $y = v u_\sigma y = 0$. Vì $A$ hữu hạn chiều, ánh xạ này cũng là toàn ánh, nên $u_\sigma z = 1$ với một $z$ nào đó, và $v = v u_\sigma z = z$.
-3. Nếu không có điều kiện này, thì kết luận sai. Với $n = 1$, $K = F$ và $G = \{1\}$, đại số $A = M_2(F)$ là đại số đơn tâm và chứa $K$, nhưng nó không phải là $(F, \{1\}, c) = F$. Trong chứng minh, $\dim_F A = n^2$ cho $C_A(K) = K$ qua A6, @prop:csa-maximal-subfield, và điều kiện này làm cho các $u_\sigma$ là một cơ sở.
+3. Nếu không có điều kiện này, thì kết luận sai. Với $n = 1$, $K = F$ và $G = \{1\}$, đại số $A = M_2(F)$ là đại số đơn tâm và chứa $K$, nhưng nó không phải là $(F, \{1\}, c) = F$. Trong chứng minh, $\dim_F A = n^2$ cho $C_A(K) = K$ qua A6, @prop:csa-maximal-subfield, và điều kiện này làm cho các $u_\sigma$ tạo thành một cơ sở.
 :::
 
 ::: answer chk:divr-factor-sets
 1. $c'(\sigma, \sigma) = d(\sigma) \, \sigma(d(\sigma)) \, d(1)^{-1} \, c_b(\sigma, \sigma) = a \, \sigma(a) \, b = N(a) \, b$. Các giá trị khác vẫn bằng $1$, chẳng hạn $c'(1, \sigma) = d(1) \, d(\sigma) \, d(\sigma)^{-1} = 1$.
 2. $\Phi(u_\sigma) = \sigma$ đưa $1 \mapsto 1$ và $\sqrt 2 \mapsto -\sqrt 2$, nên ma trận của nó là $\begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$.
-3. Một hệ nhân tử nhận giá trị trong $K^\times$, và $0 \notin K^\times$. Với $b = 0$, các quy tắc cho $u^n = 0$. Khi đó không gian sinh bởi $K u + \dots + K u^{n-1}$ là một iđêan hai phía, vì $u^n = 0$, và iđêan này không chứa $1$. Vậy với $n \geq 2$, đại số không phải là đại số đơn. Các phép kiểm tra kiểm tra rằng `NewCyclic` từ chối $b = 0$.
+3. Một hệ nhân tử nhận giá trị trong $K^\times$, và $0 \notin K^\times$. Với $b = 0$, các quy tắc cho $u^n = 0$. Khi đó không gian $K u + \dots + K u^{n-1}$ là một iđêan hai phía, vì $u^n = 0$, và iđêan này không chứa $1$. Vậy với $n \geq 2$, đại số không phải là đại số đơn. Các phép kiểm tra xác nhận rằng `NewCyclic` từ chối $b = 0$.
 :::
 
 ::: answer chk:divr-cyclic
@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:divr-small-degree
 1. $\mathbb{C} = \mathbb{R}(i)$ với $i^2 = -1$, nên $a = -1$ và $b = -1$: $\mathbb{H} \cong (-1, -1)_{\mathbb{R}}$.
 2. $F[x]$ là một vành con của vành chia $D$, và một vành chia không có ước của không.
-3. Có. Nếu $x^2 - 2y^2 = 3$ có một nghiệm hữu tỉ, thì khử mẫu số sẽ cho các số nguyên với $x^2 - 2y^2 = 3z^2$ và không có ước chung. Theo môđulô $3$, đẳng thức này là $x^2 + y^2 \equiv 0$, nên $3$ chia hết $x$ và $y$, rồi $3$ chia hết $z$. Vậy $3$ không phải là chuẩn, và phần 3 của @thm:divr-norm-criterion áp dụng được.
+3. Có. Nếu $x^2 - 2y^2 = 3$ có một nghiệm hữu tỉ, thì khử mẫu số sẽ cho các số nguyên nguyên tố cùng nhau với $x^2 - 2y^2 = 3z^2$. Theo môđulô $3$, đẳng thức này là $x^2 + y^2 \equiv 0$, nên $3$ chia hết $x$ và $y$, rồi $3$ chia hết $z$. Vậy $3$ không phải là chuẩn, và phần 3 của @thm:divr-norm-criterion áp dụng được.
 :::
 
 ::: answer chk:divr-next
@@ -80,15 +80,15 @@ Vì $b \in F$ là phần tử tâm và $u^n = b$, phần tử $v = b^{-1} u^{n-1
 :::
 
 ::: solution exr:divr-norm-change
-Cho $w = a u$. Khi đó $w x = a \, \sigma(x) u = \sigma(x) w$ với $x \in K$, và $w^n = N(a) \, b$ theo @eq:divr-cu-power. Ngoài ra, $w^i = a \, \sigma(a) \cdots \sigma^{i-1}(a) \, u^i$ với một hệ số khác không, nên $1, w, \dots, w^{n-1}$ là một cơ sở của $A$ trên $K$, và ánh xạ $\chi(\sum_i x_i u'^i) = \sum_i x_i w^i$ là song ánh và $F$-tuyến tính. Trong $A'$, tích của $x u'^i$ và $y u'^j$ là $x \sigma^i(y) u'^{i+j}$, với $u'^n = b N(a)$. Trong $A$, tích của $x w^i$ và $y w^j$ là $x \sigma^i(y) w^{i+j}$, với $w^n = b N(a)$. Vậy $\chi$ có tính nhân, và nó là một đẳng cấu. Các phép kiểm tra kiểm tra $\chi$ trên các phần tử ngẫu nhiên với $n = 3$.
+Cho $w = a u$. Khi đó $w x = a \, \sigma(x) u = \sigma(x) w$ với $x \in K$, và $w^n = N(a) \, b$ theo @eq:divr-cu-power. Ngoài ra, $w^i = a \, \sigma(a) \cdots \sigma^{i-1}(a) \, u^i$ với một hệ số khác không, nên $1, w, \dots, w^{n-1}$ là một cơ sở của $A$ trên $K$, và ánh xạ $\chi(\sum_i x_i u'^i) = \sum_i x_i w^i$ là song ánh và $F$-tuyến tính. Trong $A'$, tích của $x u'^i$ và $y u'^j$ là $x \sigma^i(y) u'^{i+j}$, với $u'^n = b N(a)$. Trong $A$, tích của $x w^i$ và $y w^j$ là $x \sigma^i(y) w^{i+j}$, với $w^n = b N(a)$. Vậy $\chi$ có tính nhân, và nó là một đẳng cấu. Các phép kiểm tra thử $\chi$ trên các phần tử ngẫu nhiên với $n = 3$.
 
-Người kiểm tra lời giải tìm hai sự kiện mà chứng minh cần: $w$ đổi chỗ với $K$ theo $\sigma$, và $1, w, \dots, w^{n-1}$ là một cơ sở.
+Người chấm bài tìm hai sự kiện mà chứng minh cần đến: $w$ đổi chỗ với $K$ theo $\sigma$, và $1, w, \dots, w^{n-1}$ là một cơ sở.
 :::
 
 ::: solution exr:divr-opposite
 Ta viết $x * y = y x$ cho phép nhân của $A^{\mathrm{op}}$, trong đó $A = (K/F, \sigma, b)$. Trường $K$ là một trường con của $A^{\mathrm{op}}$, vì $K$ giao hoán. Cho $w = u^{-1}$. Với $a \in K$, đẳng thức $a = u^{-1} \sigma(a) u$ cho $a u^{-1} = u^{-1} \sigma(a)$, tức là
 $$ w * a = a u^{-1} = u^{-1} \sigma(a) = \sigma(a) * w . $$
-Các lũy thừa của $w$ trong $A^{\mathrm{op}}$ là $w^{*i} = u^{-i}$, và $w^{*n} = u^{-n} = b^{-1}$. Trong $A^{\mathrm{op}}$, $K$-không gian con trái sinh bởi $u^{-i}$ là $\{u^{-i} a : a \in K\} = K u^{-i} = K u^{n-i}$, nên $1, w, \dots, w^{*(n-1)}$ là một cơ sở của $A^{\mathrm{op}}$ trên $K$. Như trong @exr:divr-norm-change, $\sum_i x_i v^i \mapsto \sum_i x_i * w^{*i}$ là một đẳng cấu từ $(K/F, \sigma, b^{-1})$ lên $A^{\mathrm{op}}$. Các phép kiểm tra kiểm tra rằng $a u^i \mapsto v^{-i} a$ đảo ngược các tích từ $A$ sang $(K/F, \sigma, b^{-1})$, và đây là cùng một khẳng định.
+Các lũy thừa của $w$ trong $A^{\mathrm{op}}$ là $w^{*i} = u^{-i}$, và $w^{*n} = u^{-n} = b^{-1}$. Trong $A^{\mathrm{op}}$, $K$-không gian con trái sinh bởi $u^{-i}$ là $\{u^{-i} a : a \in K\} = K u^{-i} = K u^{n-i}$, nên $1, w, \dots, w^{*(n-1)}$ là một cơ sở của $A^{\mathrm{op}}$ trên $K$. Như trong @exr:divr-norm-change, $\sum_i x_i v^i \mapsto \sum_i x_i * w^{*i}$ là một đẳng cấu từ $(K/F, \sigma, b^{-1})$ lên $A^{\mathrm{op}}$. Các phép kiểm tra xác nhận rằng $a u^i \mapsto v^{-i} a$ đảo ngược các tích từ $A$ sang $(K/F, \sigma, b^{-1})$, và đây là cùng một khẳng định.
 :::
 
 ::: solution exr:divr-seventh-roots
@@ -100,7 +100,7 @@ Vì $7$ là số nguyên tố, $\zeta^j$ là căn nguyên thủy với $j = 1, 2
 ::: solution exr:divr-eight
 Cho $w = u/2$. Theo @eq:divr-cu-power, $w^3 = N(\tfrac12) \cdot 8 = \tfrac18 \cdot 8 = 1$. Vì $w$ giao hoán với chính nó,
 $$ \bigl(1 - \tfrac12 u\bigr)\bigl(1 + \tfrac12 u + \tfrac14 u^2\bigr) = 1 - w^3 = 0 , $$
-và cả hai nhân tử đều khác không, vì $1, u, u^2$ độc lập trên $K$. Các phép kiểm tra kiểm tra tích này, và kiểm tra rằng chuẩn rút gọn của $1 - \tfrac12 u$ bằng $0$. Theo phần 1 của @thm:divr-norm-criterion, đại số này là $M_3(\mathbb{Q})$, vì $8 = N(2)$.
+và cả hai nhân tử đều khác không, vì $1, u, u^2$ độc lập trên $K$. Các phép kiểm tra xác nhận tích này, và xác nhận rằng chuẩn rút gọn của $1 - \tfrac12 u$ bằng $0$. Theo phần 1 của @thm:divr-norm-criterion, đại số này là $M_3(\mathbb{Q})$, vì $8 = N(2)$.
 :::
 
 ::: solution exr:divr-fixed-field
@@ -112,7 +112,7 @@ Theo @prop:divr-laurent, $D \cong (L/Z, \sigma, s)$ với $L = \mathbb{C}((s))$,
 
 Ta viết $J = \alpha + \beta t$ với $\alpha, \beta \in L$. Khi đó $J i = \alpha i - i \beta t$ và $-i J = -i\alpha - i \beta t$, nên $IJ = -JI$ cho $\alpha = 0$, và $J = \beta t$. Ta viết $\beta = \beta_1 + i \beta_2$ với $\beta_1, \beta_2 \in \mathbb{R}((s))$. Khi đó
 $$ J^2 = \beta \, t \beta \, t = \beta \, \sigma(\beta) \, s = (\beta_1^2 + \beta_2^2) \, s . $$
-Vậy $J^2 = -1$ cho $\beta_1^2 + \beta_2^2 = -s^{-1}$. Ở đây $\beta \neq 0$. Các số khác không trong hai số $\beta_1^2$ và $\beta_2^2$ có cấp chẵn và hệ số dẫn đầu dương, nên không có sự triệt tiêu nào xảy ra. Vậy $\beta_1^2 + \beta_2^2$ có cấp chẵn, bằng cấp nhỏ nhất trong các cấp đó. Nhưng $-s^{-1}$ có cấp $-1$. Mâu thuẫn này chỉ ra rằng $D$ không chứa một bản sao nào của $\mathbb{H}$.
+Vậy $J^2 = -1$ cho $\beta_1^2 + \beta_2^2 = -s^{-1}$. Ở đây $\beta \neq 0$. Các chuỗi khác không trong hai chuỗi $\beta_1^2$ và $\beta_2^2$ có cấp chẵn và hệ số dẫn đầu dương, nên không có sự triệt tiêu nào xảy ra. Vậy $\beta_1^2 + \beta_2^2$ có cấp chẵn, bằng cấp nhỏ nhất trong các cấp đó. Nhưng $-s^{-1}$ có cấp $-1$. Mâu thuẫn này chỉ ra rằng $D$ không chứa một bản sao nào của $\mathbb{H}$.
 
 Bước $I = i$ cần sự kiện rằng $Z[I]$ là một trường đẳng cấu với $L$.
 :::
@@ -156,7 +156,7 @@ for a0 := int64(-2); a0 <= 2; a0++ {
 4. $R$ được sinh trên $K \otimes K$ bởi các $u^i \otimes u'^j$, và $e (K \otimes K) = (K \otimes 1) e$ theo bước 2. Theo bước 3, chỉ các số hạng với $i = j$ còn lại trong $e R e$, và $u^i \otimes u'^i = w^i$. Vậy $e R e$ được sinh trên $(K \otimes 1) e$ bởi các $e w^i$, $0 \leq i < n$, và $\dim_F e R e \leq n^2$. Trong vành $e R e$ có đơn vị $e$, phần tử $W = e w$ thỏa $W (x \otimes 1) e = (\sigma(x) \otimes 1) e \, W$ và $W^n = (u^n \otimes u'^n) e = b b' e$. Vậy $\sum_i x_i v^i \mapsto \sum_i (x_i \otimes 1) e \, W^i$ là một đồng cấu từ $C$. Đồng cấu này đưa $1$ tới $e \neq 0$, và $C$ là đại số đơn, nên nó là đơn ánh. Vì $\dim_F C = n^2 \geq \dim_F e R e$, nó là một đẳng cấu.
 5. $R$ là đại số đơn tâm trên $F$ (A6, @thm:csa-tensor), nên $R \cong M_r(D) = \operatorname{End}_D(V)$ với $V = D^r$, một $D$-không gian phải. Phần tử lũy đẳng $e$ trở thành một phép chiếu $P$ có ảnh $W \neq 0$ với số chiều $k \geq 1$, và $V = W \oplus \ker P$. Phép thu hẹp $g \mapsto g|_W$ là một đẳng cấu từ $P \operatorname{End}_D(V) P$ lên $\operatorname{End}_D(W)$, với ánh xạ ngược $h \mapsto h P$. Vậy $C \cong e R e \cong M_k(D)$. Khi đó $M_r(C) \cong M_{rk}(D) \cong M_k(R)$, và $R$ và $C$ tương đương Brauer với nhau (A6, @def:csa-brauer-equivalence).
 
-Với $K = \mathbb{Q}(i)$, ta tìm được $e = \tfrac12 (1 \otimes 1 - i \otimes i)$. Các phép kiểm tra kiểm tra các bước 2 đến 4 với $n = 2$ và sáu cặp $(b, b')$, trong đó có $(-1, -1)$ và $(3, 5)$, với $\dim_{\mathbb{Q}} e R e = 4$.
+Với $K = \mathbb{Q}(i)$, ta tìm được $e = \tfrac12 (1 \otimes 1 - i \otimes i)$. Các phép kiểm tra thử các bước 2 đến 4 với $n = 2$ và sáu cặp $(b, b')$, trong đó có $(-1, -1)$ và $(3, 5)$, với $\dim_{\mathbb{Q}} e R e = 4$.
 :::
 
 ::: solution exr:divr-finite-field
@@ -187,5 +187,5 @@ example (x y : Quaternion ℝ) (h : x * y = 0) : x = 0 ∨ y = 0 := by
   · exact Or.inr (Quaternion.normSq_eq_zero.mp hy)
 ```
 
-`Quaternion.normSq` là một đồng cấu vị nhóm có phần tử không, nên `map_mul` biến tích của các chuẩn thành chuẩn của $x y$, và `map_zero` cho $0$. Trong $\mathbb{R}$, một tích bằng $0$ chỉ khi có một nhân tử bằng $0$, và đó là `mul_eq_zero`. Chuẩn của một quaternion bằng $0$ chỉ với quaternion $0$, và đó là `Quaternion.normSq_eq_zero`. Mathlib cũng có một cấu trúc vành chia trên `Quaternion ℝ`. Với cấu trúc đó, `mul_eq_zero.mp h` cho ngay khẳng định, nhưng bài tập đòi hỏi lập luận qua chuẩn.
+`Quaternion.normSq` là một đồng cấu giữa các vị nhóm có phần tử không, nên `map_mul` biến tích của các chuẩn thành chuẩn của $x y$, và `map_zero` cho $0$. Trong $\mathbb{R}$, một tích bằng $0$ chỉ khi có một nhân tử bằng $0$, và đó là `mul_eq_zero`. Chuẩn của một quaternion bằng $0$ chỉ với quaternion $0$, và đó là `Quaternion.normSq_eq_zero`. Mathlib cũng có một cấu trúc vành chia trên `Quaternion ℝ`. Với cấu trúc đó, `mul_eq_zero.mp h` cho ngay khẳng định, nhưng bài tập đòi hỏi lập luận qua chuẩn.
 :::

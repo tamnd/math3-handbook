@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các chuỗi Laurent theo một biến $t$ với $t a = \sigma(a) t$ tạo thành một vành chia. Tâm và bậc của vành chia này phụ thuộc vào cấp của $\sigma$, và nó cho các đại số chia có mọi bậc.
+Các chuỗi Laurent theo một biến $t$ với $t a = \sigma(a) t$ tạo thành một vành chia. Tâm và bậc của vành chia này phụ thuộc vào cấp của $\sigma$, và nó cho các đại số chia ở mọi bậc.
 
 ## Vành các chuỗi
 
@@ -44,7 +44,7 @@ vì $a_{nk+r} t^{nk+r} = a_{nk+r} s^k t^r$. Theo @eq:divr-laurent-product, $t \e
 *Phần 3.* Nếu $\sigma$ có cấp vô hạn, thì $\sigma^i = 1$ chỉ khi $i = 0$. Vậy một phần tử tâm $z$ bằng $z_0 \in F$. Ngược lại, mỗi phần tử của $F$ giao hoán với $K$ và với $t$, và do đó giao hoán với mọi chuỗi theo @eq:divr-laurent-product. Các lũy thừa $t^i$, $i \geq 0$, độc lập trên $F$, nên số chiều là vô hạn.
 :::
 
-## Đại số chia có mọi bậc
+## Đại số chia ở mọi bậc
 
 Cho $k$ là một trường, $n \geq 1$, và $K = k(x_1, \dots, x_n)$ là trường các hàm hữu tỉ. Phép dịch vòng $\sigma$ với
 $$ x_1 \mapsto x_2 \mapsto \cdots \mapsto x_n \mapsto x_1 $$
@@ -59,6 +59,6 @@ vì $1 - t^2$ là phần tử tâm. Một phép kiểm tra trong `examples/A18/c
 ::: check chk:divr-laurent
 
 1. Trong $\mathbb{C}((t; \sigma))$, với $\sigma$ là phép liên hợp phức, tính $t i t^{-1}$ và $(1 + t)^{-1}$.
-2. Tìm cấp của phép dịch vòng của $x_1, x_2, x_3$ trên $k(x_1, x_2, x_3)$, và cho một phần tử của trường cố định của phép dịch vòng này mà không nằm trong $k$.
+2. Tìm cấp của phép dịch vòng của $x_1, x_2, x_3$ trên $k(x_1, x_2, x_3)$, và nêu một phần tử của trường cố định của phép dịch vòng này mà không nằm trong $k$.
 3. Vì sao $\operatorname{ord}(f^{-1}) = -\operatorname{ord}(f)$?
 :::

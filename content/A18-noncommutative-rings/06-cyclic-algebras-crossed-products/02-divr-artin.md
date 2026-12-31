@@ -15,11 +15,11 @@ Let $\sigma_1, \dots, \sigma_m$ be distinct automorphisms of a field $K$, and le
 :::
 
 ::: proof
-Suppose that a relation with not all $c_i = 0$ exists, and take one with the fewest nonzero coefficients. Number the $\sigma_i$ so that exactly $c_1, \dots, c_m$ are nonzero. If $m = 1$, then $x = 1$ gives $c_1 = 0$, which is false. So $m \geq 2$. Since $\sigma_1 \neq \sigma_m$, there is $y \in K$ with $\sigma_1(y) \neq \sigma_m(y)$. Put $yx$ in place of $x$ in the relation. Since $\sigma_i(yx) = \sigma_i(y)\sigma_i(x)$, we get
-$$ \sum_{i=1}^{m} c_i \, \sigma_i(y) \, \sigma_i(x) = 0 \quad \text{for all } x . $$
-Subtract $\sigma_m(y)$ times the first relation:
-$$ \sum_{i=1}^{m-1} c_i \bigl( \sigma_i(y) - \sigma_m(y) \bigr) \sigma_i(x) = 0 \quad \text{for all } x . $$
-Its first coefficient $c_1 (\sigma_1(y) - \sigma_m(y))$ is not $0$, and it has fewer nonzero coefficients than the first relation. This contradicts the choice of the first relation.
+Suppose that a relation with not all $c_i = 0$ exists, and take one with the fewest nonzero coefficients. Number the $\sigma_i$ so that exactly $c_1, \dots, c_r$ are nonzero. If $r = 1$, then $x = 1$ gives $c_1 = 0$, which is false. So $r \geq 2$. Since $\sigma_1 \neq \sigma_r$, there is $y \in K$ with $\sigma_1(y) \neq \sigma_r(y)$. Put $yx$ in place of $x$ in the relation. Since $\sigma_i(yx) = \sigma_i(y)\sigma_i(x)$, we get
+$$ \sum_{i=1}^{r} c_i \, \sigma_i(y) \, \sigma_i(x) = 0 \quad \text{for all } x . $$
+Subtract $\sigma_r(y)$ times the first relation:
+$$ \sum_{i=1}^{r-1} c_i \bigl( \sigma_i(y) - \sigma_r(y) \bigr) \sigma_i(x) = 0 \quad \text{for all } x . $$
+Its first coefficient $c_1 (\sigma_1(y) - \sigma_r(y))$ is not $0$, and it has fewer nonzero coefficients than the first relation. This contradicts the choice of the first relation.
 :::
 
 ## Artin's theorem

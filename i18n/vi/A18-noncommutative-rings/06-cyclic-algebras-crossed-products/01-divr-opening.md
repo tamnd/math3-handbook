@@ -16,7 +16,7 @@ Vậy $\mathbb{H}$ là một không gian có số chiều $2$ trên $\mathbb{C}$
 
 ## Một đại số có số chiều chín
 
-Ta chép lại mẫu này với một trường bậc $3$. Cho $\theta = 2 \cos(2\pi/7)$. Trong @exr:divr-seventh-roots, bạn chỉ ra rằng $\theta$ là một nghiệm của
+Ta làm theo mẫu này với một trường bậc $3$. Cho $\theta = 2 \cos(2\pi/7)$. Trong @exr:divr-seventh-roots, bạn chỉ ra rằng $\theta$ là một nghiệm của
 $$ f(X) = X^3 + X^2 - 2X - 1 , $$ {#eq:divr-cubic}
 và trong @sec:divr-degree-three, ta chỉ ra rằng $f$ bất khả quy trên $\mathbb{Q}$, và rằng $\sigma(\theta) = \theta^2 - 2$ xác định một tự đẳng cấu $\sigma$ cấp $3$ của trường $K = \mathbb{Q}(\theta)$. Trường $K$ có cơ sở $1, \theta, \theta^2$ trên $\mathbb{Q}$, và $\theta^3 = 1 + 2\theta - \theta^2$.
 
