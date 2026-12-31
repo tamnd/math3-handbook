@@ -24,7 +24,7 @@ The check is $9 + 30 = 39$. This is the second row of the table at the start of 
 
 The book writes no equation and no letter. Each step names an operation on a number that the reader has in hand. Yet the steps do not depend on the numbers 10 and 39. With $b$ roots and $c$ dirhems the same steps give
 $$ x = \sqrt{(b/2)^2 + c} - b/2 . $$ {#eq:arab-first-rule}
-This is the rule of the [[cut-and-paste-geometry|cut and paste]] of Chapter 2 (@prop:meso-cut-and-paste). A scribe of Old Babylonian times solved such problems one at a time. Al-Khwarizmi states the rule for a whole kind of problem, and he proves it with a figure. @fig:arab-first-figure shows his first figure for @eq:arab-first, with areas in place of his letters.
+This is the rule of the [[cut-and-paste-geometry|cut and paste]] of Chapter 2 (@prop:meso-cut-and-paste). A scribe of Old Babylonian times solved such problems one at a time. Al-Khwarizmi states the rule for a whole class of problems, and he proves it with a figure. @fig:arab-first-figure shows his first figure for @eq:arab-first, with areas in place of his letters.
 
 The tinted part is $x^2 + 10x$, which is 39. The four corners add 25, so the whole square is 64 and its side is 8. Then $x = 8 - 5 = 3$. Section 6.4 turns this figure into a proof.
 
