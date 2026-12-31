@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.7pt" height="155.23pt" viewBox="0 0 267.7 155.23">
 <!-- figure g11-clsp-clutching from figs/G11/g11-clsp-clutching.py, function clutching; fig:clsp-clutching -->
-<metadata id="m3-figure">{"name": "g11-clsp-clutching", "source": "figs/G11/g11-clsp-clutching.py", "function": "clutching", "labels": ["fig:clsp-clutching"], "sha256": "7c88fd086b5bc1c619082f9027e9c03d380db247aef0d0db5725da63d1d604af", "alt": "Two rectangles, one above the other with a small gap. The upper one is D plus times F to the k, the lower one D minus times F to the k. Each has a vertical base interval at its left side. The two intervals end at two dots, joined by a dotted line, which are the same point x of the equator. Across the gap, arrows go from points of the top edge of the lower rectangle to the points on the opposite side of the bottom edge of the upper rectangle, and they cross in the middle. The gluing is f of x equal to minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "g11-clsp-clutching", "source": "figs/G11/g11-clsp-clutching.py", "function": "clutching", "labels": ["fig:clsp-clutching"], "sha256": "e96ddf9d59766e853eba6417d0b6885d903fe8c893b29fa6dbdaceef20e0d0a4", "alt": "Two rectangles, one above the other with a small gap. The upper one is D plus times F, the lower one D minus times F. Each has a vertical base interval at its left side. The two intervals end at two dots, joined by a dotted line, which are the same point x of the equator. Across the gap, arrows go from points of the top edge of the lower rectangle to the points on the opposite side of the bottom edge of the upper rectangle, and they cross in the middle. The gluing is f of x equal to minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -38,9 +38,6 @@
 <path d="M 1.78 0.03 C 1.84 0.09 2 0.09 2.08 0.03 L 2.08 -1.41 L 3.5 -1.41 C 3.58 -1.47 3.58 -1.62 3.5 -1.7 L 2.08 -1.7 L 2.08 -3.12 C 2 -3.2 1.84 -3.2 1.78 -3.12 L 1.78 -1.7 L 0.34 -1.7 C 0.28 -1.62 0.28 -1.47 0.34 -1.41 L 1.78 -1.41 Z M 1.78 0.03 "/>
 </g>
 <g id="glyph-1-1">
-<path d="M 0.2 -0.42 C 0.17 -0.31 0.12 -0.16 0.12 -0.09 C 0.12 0 0.17 0.06 0.36 0.06 C 0.59 0.06 0.59 -0.2 0.64 -0.42 L 0.84 -1.39 C 0.91 -1.41 0.94 -1.41 0.98 -1.41 C 1.03 -1.41 1.08 -1.38 1.09 -1.31 C 1.2 -1.12 1.28 -0.83 1.39 -0.55 C 1.59 -0.12 1.73 0.06 1.98 0.06 C 2.19 0.06 2.39 -0.12 2.58 -0.45 C 2.55 -0.5 2.52 -0.53 2.45 -0.53 C 2.33 -0.36 2.2 -0.25 2.14 -0.25 C 2.03 -0.25 1.98 -0.36 1.92 -0.47 C 1.77 -0.8 1.69 -1.03 1.59 -1.2 C 1.5 -1.39 1.47 -1.47 1.28 -1.53 L 1.28 -1.55 L 1.58 -1.83 C 1.88 -2.08 2.03 -2.19 2.16 -2.19 C 2.31 -2.19 2.28 -2.11 2.48 -2.11 C 2.58 -2.11 2.77 -2.22 2.77 -2.41 C 2.77 -2.58 2.62 -2.61 2.47 -2.61 C 2.28 -2.61 1.92 -2.39 1.48 -2 L 1.25 -1.8 C 1.16 -1.72 1.03 -1.62 0.91 -1.62 L 1.33 -3.47 C 1.42 -3.86 1.47 -4.09 1.47 -4.09 C 1.47 -4.14 1.45 -4.16 1.41 -4.16 C 1.25 -4.09 0.81 -4.02 0.58 -4 L 0.55 -3.86 C 0.55 -3.84 0.56 -3.83 0.58 -3.83 L 0.77 -3.81 C 0.84 -3.81 0.89 -3.78 0.89 -3.66 C 0.89 -3.58 0.88 -3.48 0.84 -3.36 Z M 0.2 -0.42 "/>
-</g>
-<g id="glyph-1-2">
 <path d="M 0.34 -1.7 C 0.28 -1.62 0.28 -1.47 0.34 -1.41 L 3.5 -1.41 C 3.58 -1.47 3.58 -1.62 3.5 -1.7 Z M 0.34 -1.7 "/>
 </g>
 <g id="glyph-2-0">
@@ -72,40 +69,34 @@
 <use xlink:href="#glyph-1-0" x="9.978" y="34.195"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="226.317" y="33.183"/>
+<use xlink:href="#glyph-0-0" x="226.317" y="32.33"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="232.312" y="35.057"/>
+<use xlink:href="#glyph-1-0" x="232.312" y="34.203"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-1" x="238.645" y="33.183"/>
+<use xlink:href="#glyph-0-1" x="238.645" y="32.33"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-2" x="245.176" y="33.183"/>
-</g>
-<g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="250.282" y="29.837"/>
+<use xlink:href="#glyph-0-2" x="245.176" y="32.33"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-0" x="3.982" y="125.962"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="9.978" y="127.835"/>
+<use xlink:href="#glyph-1-1" x="9.978" y="127.835"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="226.317" y="126.824"/>
+<use xlink:href="#glyph-0-0" x="226.317" y="125.97"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="232.312" y="128.698"/>
+<use xlink:href="#glyph-1-1" x="232.312" y="127.844"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-1" x="238.645" y="126.824"/>
+<use xlink:href="#glyph-0-1" x="238.645" y="125.97"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-2" x="245.176" y="126.824"/>
-</g>
-<g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="250.282" y="123.478"/>
+<use xlink:href="#glyph-0-2" x="245.176" y="125.97"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="9.501" y="79.131"/>

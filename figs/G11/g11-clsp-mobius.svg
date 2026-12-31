@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.93pt" height="158.43pt" viewBox="0 0 344.93 158.43">
 <!-- figure g11-clsp-mobius from figs/G11/g11-clsp-mobius.py, function mobius; fig:clsp-mobius -->
-<metadata id="m3-figure">{"name": "g11-clsp-mobius", "source": "figs/G11/g11-clsp-mobius.py", "function": "mobius", "labels": ["fig:clsp-mobius"], "sha256": "88a47e73c166c35a7bf50d8958e17e5a7ec41777043b1fbda612ea891d61b613", "alt": "Two panels. On the left, a Moebius band in space, drawn by its middle circle, its edge and sixteen short segments, one fibre through each of sixteen points of the circle. The segments tilt more and more as the point goes round, and after one turn the segment is upside down. On the right, a circle with eight points numbered 0 to 7, and eight lines through the centre, numbered to match. The line of point j makes the angle j times 22.5 degrees with the horizontal line."}</metadata>
+<metadata id="m3-figure">{"name": "g11-clsp-mobius", "source": "figs/G11/g11-clsp-mobius.py", "function": "mobius", "labels": ["fig:clsp-mobius"], "sha256": "61e1c81606af2710dc7ad11b8f3192fc74d49dca88abe6a689c503619ed1a081", "alt": "Two panels. On the left, a Moebius band in space, drawn by its middle circle, its edge and sixteen short segments, one fibre through each of sixteen points of the circle. The segments tilt more and more as the point goes round, and after one turn the segment is upside down. On the right, a circle with eight points numbered 0 to 7, and eight lines through the centre, numbered to match. The line of point j makes the angle j times 22.5 degrees with the horizontal line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -376,10 +376,10 @@
 <use xlink:href="#glyph-0-2" x="113.525" y="88.387"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-4" x="15.543" y="71.494"/>
+<use xlink:href="#glyph-0-4" x="55.086" y="42.486"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="19.849" y="68.143"/>
+<use xlink:href="#glyph-1-0" x="59.392" y="39.135"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="73.095" y="150.747"/>

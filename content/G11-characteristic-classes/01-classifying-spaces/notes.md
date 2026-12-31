@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Milnor built a universal bundle for every topological group in 1956, in a paper on universal bundles in two parts [@milnor1956b]. Hatcher states the result in the form of @thm:clsp-milnor and attributes it to Milnor [@hatcher2002, Section 4.3, p. 409]. For the orthogonal and unitary groups the frames of @prop:clsp-frames give such a bundle directly, and this is the route of the chapter.
+Milnor built a universal bundle for every topological group in 1956, in a paper in two parts [@milnor1956a; @milnor1956b], and @prop:clsp-milnor states his result.
 
 ## Where it goes
 

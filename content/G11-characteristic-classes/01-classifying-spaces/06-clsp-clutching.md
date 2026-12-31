@@ -2,7 +2,7 @@
 title: Bundles over spheres
 ---
 
-A sphere is two discs that meet along the equator. A bundle over a disc is trivial, so a bundle over $S^n$ is fixed by one map on the equator, the map that glues the two trivial pieces. This section makes this exact, and it counts the bundles over $S^2$.
+A sphere is two discs that meet along the equator. A bundle over a disc is trivial, so a bundle over $S^n$ is determined by one map on the equator, the map that glues the two trivial pieces. This section makes this exact, and it counts the bundles over $S^2$.
 
 Let $n \geq 1$. Let $D_+$ and $D_-$ be the closed halves of $S^n$ where $x_{n+1} \geq 0$ and $x_{n+1} \leq 0$, and let $S^{n-1} = D_+ \cap D_-$ be the equator. Write $\mathrm{GL}_k$ for $\mathrm{GL}_k(\mathbb{F})$. For a space $T$ and a map $f \colon S^{n-1} \times T \to \mathrm{GL}_k$, let $E_f$ be the quotient of $D_+ \times T \times \mathbb{F}^k \sqcup D_- \times T \times \mathbb{F}^k$ by the relation
 $$ (x, t, v)_- \sim (x, t, f(x, t) v)_+ \qquad \text{for } x \in S^{n-1} , $$
@@ -74,7 +74,7 @@ For the real bundles of rank $k$ over $S^1$ we drop the orientations. The halves
 Clutching. The upper disc $D_+$ and the lower disc $D_-$ each carry a trivial bundle, drawn as a product. Over a point $x$ of the equator the fibre of the lower piece is glued to the fibre of the upper piece by the matrix $f(x)$. Here $k = 1$ and $f(x) = -1$, so the arrows cross.
 :::
 
-::: proposition prop:clsp-over-s2 (Bundles over the sphere $S^2$) {lean="none: Mathlib has no fundamental group of the unitary and rotation groups"}
+::: proposition prop:clsp-over-s2 (Bundles over the sphere $S^2$) {lean="none: Mathlib has FundamentalGroup, but not the fundamental groups of the unitary and rotation groups"}
 
 1. The map $E_f \mapsto \deg \det f$ is a bijection from the complex bundles of rank $k \geq 1$ over $S^2$ onto $\mathbb{Z}$.
 2. Each real bundle over $S^2$ is orientable. There is one oriented bundle of rank $1$. The oriented bundles of rank $2$ correspond to $\mathbb{Z}$, by the degree of $f \colon S^1 \to SO(2) = S^1$. For each rank $k \geq 3$ there are two, by $\pi_1(SO(k)) = \mathbb{Z}/2$.

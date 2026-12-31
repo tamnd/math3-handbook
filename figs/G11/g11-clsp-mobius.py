@@ -73,7 +73,9 @@ def mobius(a, b):
     a.point(z(0), color="series1")
     a.label(band(0, W), "L(z)", pos="right", gap=4)
     a.label(z(0), "z", pos="below right", color="series1", gap=4)
-    a.label(z(math.pi * 1.25), "S^1", pos="above right", color="series1", gap=4)
+    # at the back of the circle, in the gap between two fibres, nearer the circle than the edge (a search of the
+    # projected picture gave about 4 pt to the nearest line)
+    a.label(z(math.radians(130)), "S^1", pos=60, color="series1", gap=5)
     b.circle((0, 0), 1.0, color="series1", width=1.1)
     for j in range(NL):
         c, s = math.cos(ANG[j]), math.sin(ANG[j])
