@@ -7689,6 +7689,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: G11/01-classifying-spaces
+        meaning: 'the Schubert cell of the planes with the symbol \sigma, as e(\sigma)'
       - scope: A14/04-priestley-duality
         meaning: 'the clopen up-set of the points x of the cube 2^S with x(s) = 1, as e(s)'
       - scope: D9/02-influences
@@ -25115,3 +25117,31 @@ symbols:
     meaning: 'the Rezk completion of \mathcal{A}, made of presheaves merely isomorphic to representable ones'
     concept: rezk-completion
     volume: F11
+  # G11 Characteristic Classes, Chapter 1
+  - latex: '\operatorname{Gr}_{.}(.)'
+    meaning: 'the Grassmannian of the planes of dimension k in \mathbb{F}^N, also for N = \infty, as \operatorname{Gr}_k(\mathbb{F}^N)'
+    concept: grassmannian
+    volume: G11
+  - latex: '\widetilde{\operatorname{Gr}}_{.}'
+    meaning: 'the Grassmannian of the oriented planes of dimension k in \mathbb{R}^\infty, as \widetilde{\operatorname{Gr}}_k'
+    concept: grassmannian
+    volume: G11
+  - latex: '\operatorname{Vect}_{.}(.)'
+    meaning: 'the set of the isomorphism classes of the bundles of rank k over X, as \operatorname{Vect}_k(X)'
+    concept: vector-bundle
+    volume: G11
+  - latex: '\Omega .'
+    meaning: 'the space of the loops in a space Y at a point, as \Omega Y'
+    volume: G11
+  - latex: 'BO(.)'
+    meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{R}^\infty) of the orthogonal group O(k), as BO(k)'
+    concept: classifying-space
+    volume: G11
+  - latex: 'BSO(.)'
+    meaning: 'the classifying space \widetilde{\operatorname{Gr}}_k of the group SO(k), as BSO(k)'
+    concept: classifying-space
+    volume: G11
+  - latex: 'BU(.)'
+    meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{C}^\infty) of the unitary group U(k), as BU(k)'
+    concept: classifying-space
+    volume: G11
