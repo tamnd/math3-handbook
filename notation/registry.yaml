@@ -1890,6 +1890,8 @@ symbols:
         meaning: the given function of a renewal equation
       - scope: C13/01-monte-carlo-integration
         meaning: 'the normal quantile $\Phi^{-1}(1 - a/2)$ of an interval with the level $1 - a$'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown of the resolvent cubic after the shift y = z - 5'
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -2264,6 +2266,8 @@ symbols:
         meaning: 'the slice \{ z'' : (z'', 0) \in \Omega \} of an open set by the hyperplane z_n = 0'
       - scope: G24/08-complex-coordinates
         meaning: 'the cube root of unity \cos 120^\circ + i\sin 120^\circ'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of unity (-1 + i\sqrt 3)/2'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2334,6 +2338,8 @@ symbols:
         meaning: 'the number \varepsilon^2/2 - \varepsilon^3/3 in the bounds on k'
       - scope: D6/01-partitions-tableaux
         meaning: 'the map that removes a cell from a partition in all possible ways'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number (q/2)^2 + (p/3)^3 under the square root in Cardano''s rule'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -8271,6 +8277,8 @@ symbols:
         meaning: 'the function with G(y) = y^p + p u(y) for a lift of Frobenius G'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of bits u of the field F_q, q = 2^u, of the AMS sketch'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of the binomium, with u^3 - v^3 = q and uv = p/3'
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -8506,6 +8514,8 @@ symbols:
         meaning: 'the number of components of a multigraph'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number, the constant term of an equation of al-Khwarizmi or Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the constant term of a cubic x^3 + ax^2 + bx + c = 0'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8561,6 +8571,8 @@ symbols:
         meaning: 'a flow, a function on the oriented edges'
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the affine bijection from \mathbb{R}^{n-1} onto the hyperplane parallel to H through a point p'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the angle with \cos\theta = (q/2)(3/p)^{3/2} in Viète''s rule'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -8644,6 +8656,8 @@ symbols:
         meaning: 'the weight of f(M / e) in the rule of a Tutte-Grothendieck invariant'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number of roots, the coefficient of x in an equation of al-Khwarizmi or Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the coefficient of x in a cubic x^3 + ax^2 + bx + c = 0'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -13747,6 +13761,8 @@ symbols:
         meaning: 'the symbol of Heaviside for the derivative d/dt'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the line \sqrt b, the parameter of the parabola x^2 = py in Khayyam''s construction'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number of things, the coefficient of x in x^3 + px = q or x^3 = px + q'
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -14156,6 +14172,8 @@ symbols:
         meaning: 'the dilution rate of a chemostat'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number, the constant term of x^3 + px = q or x^3 = px + q'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14305,6 +14323,8 @@ symbols:
         meaning: 'the vector of the death rates in the model of resources; in the predator model the largest rate of eating'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number \sqrt{b/3}, where bx - x^3 is largest for x > 0'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number \sqrt{p/3}, with the roots 2m\cos((\theta - 2\pi k)/3)'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -15683,6 +15703,8 @@ symbols:
         meaning: 'the weight of f(M \ e) in the rule of a Tutte-Grothendieck invariant'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number of squares, the coefficient of x^2 in a kind of Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the coefficient of x^2 in a cubic x^3 + ax^2 + bx + c = 0'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -17194,6 +17216,8 @@ symbols:
         meaning: the dual weight w^(1-p') of a weight w in A_p
       - scope: N24/03-hilbert-schmidt-kernels
         meaning: 'the positive eigenfunction of the operator K^T with the transposed kernel'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of the apotome, with x = u - v'
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -25361,6 +25385,8 @@ symbols:
     local:
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the unknown, the root or thing of al-Khwarizmi and Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown, the cosa of the Italian masters and the res of Cardano'
   # D13 Posets, Lattices and Matroids, Chapter 13
   - latex: 'f_H'
     meaning: 'the function f_H(x) = a_H \cdot x - b_H of the chosen equation of a hyperplane H'
@@ -25534,6 +25560,9 @@ symbols:
   - latex: 'y'
     meaning: 'the size of a second species at time t, a real number'
     volume: C23
+    local:
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the new unknown of a shift x = y - a/3, or of Ferrari''s resolvent cubic'
   - latex: '\mathbf{x}^*'
     meaning: 'an inner equilibrium of a Lotka-Volterra system, with all coordinates positive'
     volume: C23
