@@ -33,7 +33,7 @@ The plan of the proof is a circle of four steps.
 1. (a) to (d): the law $u = Kx$ gives, for each start, a continuous control that brings $x$ to $0$.
 2. (d) to (b): a left eigenvector $q$ with $qB = 0$ for an eigenvalue with $\operatorname{Re} \lambda \ge 0$ gives $q x(t) = e^{\lambda t} q x^0$ for every control.
 3. (b) to (c): by the first sentence of @thm:ctrb-hautus the eigenvalues of $A_{22}$ are the $\lambda$ where the rank drops.
-4. (c) to (a): place the roots of the controllable part by @thm:stbz-pole-placement and leave $A_{22}$ alone.
+4. (c) to (a): place the roots of the controllable part by @thm:stbz-pole-placement and do not change $A_{22}$.
 
 ::: proof
 (a) implies (d). Let $A + BK$ be Hurwitz and $x^0 \in \mathbb{R}^n$. Put $x(t) = e^{(A + BK) t} x^0$ and $u(t) = K x(t)$. The control $u$ is continuous, so it is measurable and bounded on each bounded interval, and it is admissible. We have $x' = (A + BK) x = Ax + Bu$ and $x(0) = x^0$, so $x$ is the solution for this control. By @cor:jor-stability, $e^{(A + BK) t} \to 0$, so $x(t) \to 0$.
@@ -86,6 +86,24 @@ Then $K = -b^{\mathsf T} V_T^{-1} = -(6/T^2, 4/T)$, and $\det(sI - A - bK) = s^2
 :::
 
 ```go file=examples/C24/stabilize/stabilize.go region=kleinman
+// KleinmanBass returns K = -B^T V_T^{-1} of prop:stbz-kleinman-bass, where
+// V_T is the Gramian of the pair (-A, B) on [0, T].
+func KleinmanBass(a, b linsys.Matrix, T float64) linsys.Matrix {
+    v := linsys.GramianBlock(linsys.Scale(-1, a), b, T)
+    n, m := len(a), len(b[0])
+    k := linsys.New(m, n)
+    for j := 0; j < m; j++ {
+        col := make([]float64, n)
+        for i := range col {
+            col[i] = b[i][j]
+        }
+        w := linsys.Solve(v, col) // V_T is symmetric, so row j of K is -w^T
+        for i := range w {
+            k[j][i] = -w[i]
+        }
+    }
+    return k
+}
 ```
 
 ## When a hypothesis is missing

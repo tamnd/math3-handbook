@@ -76,7 +76,7 @@ Let $C \in \mathbb{R}^{p \times n}$ have rank $p$, and let $(C, A)$ be observabl
 :::
 
 ::: exercise exr:stbz-lean-double {level=2 lean=true}
-In Lean with Mathlib, prove that for the double integrator the closed loop has the characteristic polynomial $s^2 - k_2 s - k_1$: for $A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$, $b = e_2$ and $K = (k_1, k_2)$, the matrix $A + bK$ has `charpoly` equal to `X ^ 2 - C k₂ * X - C k₁`. Use `Matrix.charpoly` and `Matrix.det_fin_two`.
+Let $A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix}$, $b = e_2$ and $K = (k_1, k_2)$, as for the double integrator. In Lean with Mathlib, prove that $A + bK$ has `charpoly` equal to `X ^ 2 - C k₂ * X - C k₁`, that is $s^2 - k_2 s - k_1$. Use `Matrix.charpoly` and `Matrix.det_fin_two`.
 :::
 
 ## Talk about it

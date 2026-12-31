@@ -77,12 +77,8 @@ For each control, $x_1(t) = x_1(0) e^t$, so $|x(t)| \ge |x_1(0)| e^t \to \infty$
 The columns of $\mathcal{C}(A, b)$ are $e_3$, $(0, 1, 1)$ and $(1, 2, 1)$. The row $w$ with $w \, \mathcal{C}(A, b) = e_3^{\mathsf T}$ is $w = (1, 0, 0)$. With $N = A - I$ we have $N^3 = 0$, so $(A + I)^3 = (2I + N)^3 = 8I + 12 N + 6 N^2$, with the rows $(8, 12, 6)$, $(0, 8, 12)$ and $(0, 0, 8)$. So $K = -w (A + I)^3 = (-8, -12, -6)$.
 
 Check: $A + bK$ has the last row $(-8, -12, -5)$, and
-$$
-\begin{aligned}
-\det(sI - A - bK) &= (s - 1) \big( (s - 1)(s + 5) + 12 \big) + 8 \\
-&= (s - 1)(s^2 + 4 s + 7) + 8 = s^3 + 3 s^2 + 3 s + 1 .
-\end{aligned}
-$$
+$$ \det(sI - A - bK) = (s - 1) \big( (s - 1)(s + 5) + 12 \big) + 8 = (s - 1)(s^2 + 4 s + 7) + 8 , $$
+and this is $s^3 + 3 s^2 + 3 s + 1 = (s + 1)^3$.
 :::
 
 ::: solution exr:stbz-many-gains
@@ -136,7 +132,7 @@ The law $u = -(x^2 + x^3)^{1/3}$ is continuous, and it gives $x' = -x^3$. With $
 ::: solution exr:stbz-mean-gain
 Take $A = 0$, $B = I$, $K_1 = \begin{bmatrix} -1 & 4 \\ 0 & -1 \end{bmatrix}$ and $K_2 = \begin{bmatrix} -1 & 0 \\ 4 & -1 \end{bmatrix}$. Both are triangular with the double eigenvalue $-1$. Their mean has the rows $(-1, 2)$ and $(2, -1)$ and the eigenvalues $1$ and $-3$.
 
-For one input and $n = 2$ the set of stabilizing gains is convex. For a controllable pair it is the intersection of two open half planes (@sec:stbz-lmi). If $b = 0$, it is empty or the whole plane. Otherwise, in the coordinates of @thm:ctrb-decomposition, the controllable block is a number $a_{11} + b_1 \tilde k_1$, and the condition $a_{11} + b_1 \tilde k_1 < 0$ together with the fixed root $a_{22} < 0$ gives a half plane or the empty set.
+For one input and $n = 2$ the set of stabilizing gains is convex. For a controllable pair it is the intersection of two open half planes (@sec:stbz-lmi). If $b = 0$, it is empty or the whole plane. Otherwise use the coordinates of @thm:ctrb-decomposition. The controllable block of the closed loop is the number $a_{11} + b_1 \tilde k_1$, and the other root $a_{22}$ is fixed. So the set is a half plane if $a_{22} < 0$, and empty if not.
 :::
 
 ::: solution exr:stbz-discrete

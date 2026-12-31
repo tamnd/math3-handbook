@@ -44,6 +44,22 @@ The broom on the cart from $\theta(0) = 0.1$ rad, with the cart at rest at $z = 
 :::
 
 ```go file=examples/C24/stabilize/stabilize.go region=ackermann
+// Ackermann returns K = -e_n^T C(A, b)^{-1} p(A) of eq:stbz-ackermann,
+// where p holds p_1, ..., p_n. The value ok is false when b has more than
+// one column, p has the wrong length, or the pair is not controllable.
+func Ackermann(a, b linsys.Rat, p []*big.Rat) (k linsys.Rat, ok bool) {
+    n := len(a)
+    c := linsys.CtrbRat(a, b)
+    if len(b[0]) != 1 || len(p) != n || linsys.RankRat(c) < n {
+        return nil, false
+    }
+    last := linsys.Block(linsys.InverseRat(c), n-1, n, 0, n)
+    k = linsys.MulRat(last, PolyAt(p, a))
+    for _, x := range k[0] {
+        x.Neg(x)
+    }
+    return k, true
+}
 ```
 
 ## When the formula fails

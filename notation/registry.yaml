@@ -1262,6 +1262,9 @@ symbols:
         concept: hardy-space-circle
       - scope: G14/11-characteristic-p
         meaning: 'the polynomial ((x + y)^p - x^p - y^p)/p with integer coefficients'
+      - scope: C24/04-stabilization
+        meaning: 'the positive definite unknown of the inequality A P + P A^T + B Y + Y^T B^T < 0, with K = Y P^{-1}'
+        concept: stabilizability
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1628,6 +1631,9 @@ symbols:
         meaning: 'the set of the nonzero squares of \mathbb{F}_q'
       - scope: D15/03-randomized-hashing
         meaning: 'the set of keys to store'
+      - scope: C24/04-stabilization
+        meaning: 'the set of the stabilizing static gains of a loop with one input and one output'
+        concept: static-output-feedback
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -8097,6 +8103,10 @@ symbols:
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
     volume: C3
+    local:
+      - scope: C24/04-stabilization
+        meaning: 'the unknown Y = K P of the inequality A P + P A^T + B Y + Y^T B^T < 0'
+        concept: stabilizability
   - latex: 'T'
     meaning: the upper triangular matrix of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -9111,6 +9121,9 @@ symbols:
     local:
       - scope: C6/01-lti-systems
         meaning: 'the transform of a signal, the sum of x[n] e^{-in omega} over n, as hat x(omega)'
+      - scope: C24/04-stabilization
+        meaning: 'the state of a Luenberger observer, an estimate of the state x'
+        concept: luenberger-observer
   # P2 Statistics, Chapter 6
   - latex: 'H_1'
     meaning: the alternative hypothesis of a test, the statement that the parameter lies in the set Theta_1
@@ -11379,6 +11392,9 @@ symbols:
         meaning: 'the value cone of a conic program, the points (A x, \langle c, x \rangle + s) with x \in K and s \ge 0'
       - scope: D15/03-randomized-hashing
         meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
+      - scope: C24/04-stabilization
+        meaning: 'the matrix of the closed loop of a plant with an observer, in the coordinates (x, e)'
+        concept: separation-principle
   - latex: '\hat{A}'
     meaning: 'the preconditioned matrix $C^{-1} A C^{-\mathsf T}$ for $M = C C^{\mathsf T}$'
     concept: preconditioner
@@ -12869,6 +12885,9 @@ symbols:
       - scope: A15/06-frobenius-groups
         meaning: 'the kernel of a Frobenius group, or the normal subgroup in the theorem of Frobenius and Wielandt'
         concept: frobenius-kernel
+      - scope: C24/04-stabilization
+        meaning: 'the matrix of the closed loop of a plant with a dynamic controller'
+        concept: dynamic-output-feedback
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -13101,6 +13120,9 @@ symbols:
         concept: milne-problem
       - scope: N24/11-index-theorems
         meaning: 'the reflection on L^2(\mathbb{T}), (Jf)(z) = z^{-1} f(z^{-1})'
+      - scope: C24/04-stabilization
+        meaning: 'the gain of a static output feedback u = J y'
+        concept: static-output-feedback
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1

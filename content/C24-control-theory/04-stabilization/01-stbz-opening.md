@@ -4,10 +4,6 @@ title: Four numbers that hold a broom
 
 In Chapter 1 a hand held a broom upright, and only the angle mattered. Now put the broom on a cart, as in @fig:stbz-cart. The cart moves on a straight rail, and we want both the broom upright and the cart back at its place on the rail. The control $u$ is the acceleration of the cart, as the acceleration of the hand was in Chapter 1.
 
-::: figure fig:stbz-cart {fig=c24-stbz-cart width=0.6}
-The cart at the position $z$ on its rail, with the speed $z'$ and the acceleration $u$. The broom of length $\ell$ turns about an axis on the cart, and $\theta$ is its angle from the vertical, with the rate $\theta'$.
-:::
-
 ## The model
 
 Let $z$ be the position of the cart and $\theta$ the angle of the broom, with $\ell = 1$ m and $g = 9.81 \text{ m/s}^2$ as in @eq:fbck-broom, so that $\lambda^2 = g / \ell = 9.81$ per square second. The cart obeys $z'' = u$. In Chapter 1 the broom on a hand with the acceleration $a$ obeyed $\theta'' = \lambda^2 \theta - a / \ell$ for small angles, and here $a = u$. With the state $x = (z, z', \theta, \theta')$ the linear model is $x' = Ax + bu$ with
@@ -34,7 +30,7 @@ For the roots $-1, -1, -2, -2$ we need $(s + 1)^2 (s + 2)^2 = s^4 + 6 s^3 + 13 s
 | $-1, -1, -2, -2$ | $0.4077$ | $1.2232$ | $23.2177$ | $7.2232$ |
 | $-3, -3, -3, -3$ | $8.2569$ | $11.0092$ | $72.0669$ | $23.0092$ |
 
-For example, $k_1 = 4 / 9.81$ and $k_3 = 13 + k_1 + 9.81$ in the first row. The gains $k_1$ and $k_2$ are positive. To bring the cart back to $z = 0$ from $z > 0$, the law first pushes the cart further out, so that the broom leans toward the goal, and then it follows the broom.
+For example, $k_1 = 4 / 9.81$ and $k_3 = 13 + k_1 + 9.81$ in the first row. The gains $k_1$ and $k_2$ are positive. To bring the cart back to $z = 0$ from $z > 0$, the law first pushes the cart further out. This makes the broom lean toward the goal, and then the law follows the broom.
 :::
 
 The faster roots cost larger gains. Moving all roots from $-1, -1, -2, -2$ to $-3$ makes $k_1$ twenty times larger, and @sec:stbz-pole-placement returns to this price.

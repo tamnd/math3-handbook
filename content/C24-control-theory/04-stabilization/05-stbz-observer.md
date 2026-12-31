@@ -35,7 +35,7 @@ $$ \det(sI - M) = \det(sI - A - BK) \cdot \det(sI - A + LC) . $$
 So the $2n$ eigenvalues of $M$ are those of $A + BK$ together with those of $A - LC$, each with its multiplicity. In particular, $M$ is Hurwitz if and only if $A + BK$ and $A - LC$ are both Hurwitz.
 :::
 
-The statement is the **separation principle**: we may choose the gain $K$ as if the whole state were measured, and the gain $L$ as if there were no control, and the two choices do not disturb each other.
+The statement is the **separation principle**. We may choose the gain $K$ as if the whole state were measured, and the gain $L$ as if there were no control. The two choices do not disturb each other.
 
 ::: proof
 Change the coordinates to $(x, e)$ with $e = x - \hat x$. The matrix
@@ -56,6 +56,24 @@ The double integrator from $x(0) = (1, 0)$, with the observer started at $\hat x
 :::
 
 ```go file=examples/C24/stabilize/stabilize.go region=observer
+// ObserverLoop returns the matrix of the plant x' = Ax + Bu, y = Cx with the
+// observer x^' = A x^ + Bu + L(y - C x^) and the law u = K x^, in the
+// state (x, x^): [[A, BK], [LC, A + BK - LC]].
+func ObserverLoop(a, b, c, k, l linsys.Rat) linsys.Rat {
+    n := len(a)
+    bk, lc := linsys.MulRat(b, k), linsys.MulRat(l, c)
+    low := Add(Add(a, bk), Neg(lc))
+    m := linsys.NewRat(2*n, 2*n)
+    for i := 0; i < n; i++ {
+        for j := 0; j < n; j++ {
+            m[i][j].Set(a[i][j])
+            m[i][n+j].Set(bk[i][j])
+            m[n+i][j].Set(lc[i][j])
+            m[n+i][n+j].Set(low[i][j])
+        }
+    }
+    return m
+}
 ```
 
 ## Controllers with a memory

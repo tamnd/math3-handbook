@@ -2,7 +2,7 @@
 title: Nonlinear systems near a point, and constant errors
 ---
 
-The broom of Section 4.1 obeys a linear model only for small angles. Take the pendulum on a cart of Section 5.1, in units with $g / \ell = 1$: the angle $\theta$ from the upright position satisfies $\theta'' = \sin \theta - u \cos \theta$, where $u$ is the acceleration of the cart. Near $\theta = 0$ the linear part is $\theta'' = \theta - u$. With the state $x = (\theta, \theta')$ this is $x' = Ax + Bu$ with
+The broom of Section 4.1 obeys a linear model only for small angles. Take the pendulum on a cart of Section 5.1, in units with $g / \ell = 1$. The angle $\theta$ from the upright position satisfies $\theta'' = \sin \theta - u \cos \theta$, where $u$ is the acceleration of the cart. Near $\theta = 0$ the linear part is $\theta'' = \theta - u$. With the state $x = (\theta, \theta')$ this is $x' = Ax + Bu$ with
 $$ A = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix} , \qquad B = \begin{bmatrix} 0 \\ -1 \end{bmatrix} . $$
 For $K = (k_1, k_2)$ we get $\det(sI - A - BK) = s^2 + k_2 s + k_1 - 1$. The gains $k_1 = 2$ and $k_2 = 2$ give $(s + 1)^2$. Does the law $u = 2 \theta + 2 \theta'$ also hold the true pendulum upright? This section says yes, near $\theta = 0$. Then it removes a constant error with a second trick, the integral of the error.
 
@@ -85,7 +85,7 @@ The matrix in @eq:stbz-integral-rank has $n + p$ rows and $n + m$ columns. So th
 ::: proof
 Part 1. We use test (b) of @thm:stbz-stabilizable. For $\lambda \in \mathbb{C}$,
 $$ [\lambda I - \bar A, \bar B] = \begin{bmatrix} \lambda I - A & 0 & B \\ -C & \lambda I & 0 \end{bmatrix} . $$
-Let $\lambda \ne 0$. Add $\lambda^{-1}$ times the middle block column, multiplied on the right by $C$, to the first block column. This changes $-C$ into $0$ and leaves the rank alone. The rank is then $p + \operatorname{rank} [\lambda I - A, B]$. So for $\lambda \ne 0$ the test for $(\bar A, \bar B)$ holds if and only if the test for $(A, B)$ holds.
+Let $\lambda \ne 0$. Add $\lambda^{-1}$ times the middle block column, multiplied on the right by $C$, to the first block column. This changes $-C$ into $0$ and does not change the rank. The rank is then $p + \operatorname{rank} [\lambda I - A, B]$. So for $\lambda \ne 0$ the test for $(\bar A, \bar B)$ holds if and only if the test for $(A, B)$ holds.
 
 Let $\lambda = 0$. The middle block column is $0$, and the rank is that of the matrix with the block columns $(-A, -C)$ and $(B, 0)$. A change of sign of the first block column does not change the rank, so the test at $0$ is @eq:stbz-integral-rank. This condition makes the first $n$ rows independent, so $[-A, B]$ has rank $n$: it contains the test for $(A, B)$ at $\lambda = 0$. Both directions of part 1 follow.
 
@@ -103,6 +103,20 @@ Its matrix has the rows $(-2, -1)$ and $(1, 0)$ and the characteristic polynomia
 The Go package checks this law for $d = 0$, $1$ and $-2$, with $r = 0.5$.
 
 ```go file=examples/C24/stabilize/stabilize.go region=room
+// Room runs the room example of Section 4.7: x' = -x + u + d with the law
+// u = -x - z and z' = x - r, from x = z = 0, with steps of length dt up to
+// the time T. It returns x(T) and z(T).
+func Room(d, r, T, dt float64) (x, z float64) {
+    f := func(s, _ []float64) []float64 {
+        u := -s[0] - s[1]
+        return []float64{-s[0] + u + d, s[0] - r}
+    }
+    s := []float64{0, 0}
+    for t := 0.0; t < T; t += dt {
+        s = simulate.RK4Step(f, s, nil, dt)
+    }
+    return s[0], s[1]
+}
 ```
 
 ## When a hypothesis is missing
