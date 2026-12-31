@@ -1,0 +1,11 @@
+# The labels of figs/A17/a17-wmin-chain.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$u_1$': '$u_1$'
+'$u_2$': '$u_2$'
+'$u_3$': '$u_3$'
+'$x_1$': '$x_1$'
+'$x_2$': '$x_2$'
+'$S_1$': '$S_1$'
+'$W_2$': '$W_2$'
+'$X$': '$X$'
+alt:
+  a17-wmin-chain: "Ba trục u 1, u 2, u 3 trong không gian. Một đường thẳng S 1 đi qua gốc tọa độ, và đường thẳng đứng W 2 dọc theo u 3. Một mặt phẳng tô nền X chứa cả hai đường thẳng. Hai mũi tên đơn vị xuất phát từ gốc tọa độ trong mặt phẳng X: x 1 dọc theo S 1, và x 2 vuông góc với nó, hướng lên trên."

@@ -9,4 +9,4 @@ year: 1994
 pages: 301-313
 doi: 10.1007/bf01263419
 open: false
-note: Proves that the block sensitivity is at most twice the square of the degree and bounds the number of relevant variables of a function of degree d, and asks if the sensitivity is polynomially related to the degree.
+note: Proves that the block sensitivity is at most twice the square of the degree and bounds the number of relevant variables of a function of degree d, and asks if the block sensitivity is at most a polynomial in the sensitivity.
