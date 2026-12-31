@@ -1,0 +1,9 @@
+title: "Quần thể có cấu trúc"
+budget: 44
+concepts: [leslie-matrix, euler-lotka-equation, projection-matrix-population, stable-age-distribution, reproductive-value, elasticity-population, maternity-function, general-relative-entropy, bet-hedging]
+figures: [c23-popm-beetle, c23-popm-life-cycle, c23-popm-convergence, c23-popm-force, c23-popm-births, c23-popm-random]
+sources: [boardman2007, bernardelli1941, leslie1945, sharpe1911, mckendrick1926, bacaer2008, lischneider2002, cushingzhou1994, crousecrowdercaswell1987, baudisch2005, hamilton1966, michelmischlerperthame2005, lewontincohen1969, cohen1966b, childsmetcalfrees2010, cohen1988, caswell2001, mathlib2026]
+source: content/C23-mathematical-biology/03-structured-populations/chapter.yaml
+source_hash: "e5d50b52"
+translator: agent
+reviewed_by: ""

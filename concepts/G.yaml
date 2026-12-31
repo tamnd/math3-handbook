@@ -15975,6 +15975,66 @@
   home: G25/02-desargues-coordinates/07-dsrg-dictionary
   prerequisites: [projective-plane]
   mathlib: none
+- id: synthetic-projective-space
+  term:
+    en: synthetic projective space
+    vi: không gian xạ ảnh tổng hợp
+  forms:
+    en: [synthetic projective spaces]
+    vi: []
+  home: G25/03-projective-space-axioms/02-vebl-axioms
+  prerequisites: [projective-plane, projective-space]
+  mathlib: none
+- id: veblen-young-axiom
+  term:
+    en: Veblen-Young axiom
+    vi: tiên đề Veblen-Young
+  forms:
+    en: []
+    vi: []
+  home: G25/03-projective-space-axioms/02-vebl-axioms
+  prerequisites: [synthetic-projective-space]
+  mathlib: none
+- id: projective-subspace-lattice
+  term:
+    en: subspace of a synthetic projective space
+    vi: không gian con của không gian xạ ảnh tổng hợp
+  forms:
+    en: [subspaces of a synthetic projective space]
+    vi: []
+  home: G25/03-projective-space-axioms/03-vebl-dimension
+  prerequisites: [synthetic-projective-space]
+  mathlib: Projectivization.Subspace
+- id: central-collineation-space
+  term:
+    en: central collineation of a space
+    vi: phép cộng tuyến có tâm của không gian
+  forms:
+    en: [central collineations of a space]
+    vi: []
+  home: G25/03-projective-space-axioms/05-vebl-central
+  prerequisites: [central-collineation, synthetic-projective-space, projective-subspace-lattice]
+  mathlib: none
+- id: veblen-young-theorem
+  term:
+    en: Veblen-Young theorem
+    vi: định lý Veblen-Young
+  forms:
+    en: []
+    vi: []
+  home: G25/03-projective-space-axioms/06-vebl-veblen-young
+  prerequisites: [synthetic-projective-space, coordinatization-theorem, central-collineation-space]
+  mathlib: none
+- id: spread-of-subspaces
+  term:
+    en: spread of subspaces
+    vi: khung trải gồm các không gian con
+  forms:
+    en: [spreads of subspaces]
+    vi: []
+  home: G25/03-projective-space-axioms/07-vebl-spreads
+  prerequisites: [vector-space, subspace]
+  mathlib: none
 # G27 Dimension and Continua, Chapter 3: The Stone-Čech compactification.
 - id: compactification
   term:

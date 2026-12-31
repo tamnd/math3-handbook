@@ -1,0 +1,12 @@
+key: roth1954
+type: article
+authors: [Klaus F. Roth]
+title: On irregularities of distribution
+journal: Mathematika
+volume: 1
+number: 2
+year: 1954
+pages: 73-79
+doi: 10.1112/S0025579300000541
+open: false
+note: Proves the lower bound of order the square root of log n for the L2 discrepancy of n points in the unit square, by an orthogonal function method. The data are those of Crossref.
