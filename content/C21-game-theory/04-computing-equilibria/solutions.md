@@ -121,7 +121,7 @@ Here $A_{ij} = c(j - i)$, with $c(0) = 2$, $c(1) = 1$, $c(2) = 3$ and indices mo
 From the folder `examples`, the command `LMKH_EX11=1000 go test -v -timeout 30m -run Exercise11 ./C21/lemke/` runs the test `TestExercise11`, with the seed $11$. Our run took about $12$ minutes, more than the default limit of $10$, and `-v` prints the results. The table counts the games by the number of distinct equilibria that the $20$ paths found.
 
 | Equilibria | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Games | 37 | 117 | 287 | 272 | 183 | 76 | 22 | 4 | 2 |
 
 The mean is $3.795$. Over the $20000$ paths the length had the minimum $2$, the median $8$, the mean $10.68$ and the maximum $95$. So on random games the paths are short, far below the bound $\binom{20}{10}^2$ on the number of vertex pairs, and the long paths of @thm:lmkh-savani-von-stengel come from a special structure.
