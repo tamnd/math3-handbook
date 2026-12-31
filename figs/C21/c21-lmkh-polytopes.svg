@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.59pt" height="165.27pt" viewBox="0 0 314.59 165.27">
 <!-- figure c21-lmkh-polytopes from figs/C21/c21-lmkh-polytopes.py, function polytopes; fig:lmkh-polytopes -->
-<metadata id="m3-figure">{"name": "c21-lmkh-polytopes", "source": "figs/C21/c21-lmkh-polytopes.py", "function": "polytopes", "labels": ["fig:lmkh-polytopes"], "sha256": "8d30a9227fd1d5f338807337edac0d24b7e0c84d8448005e7d2090ae935f2c87", "alt": "Two drawings side by side. Left: a solid in space with six corners, cut from the corner of the positive coordinates by two slanted planes; three edges at the origin are dashed, and each corner carries its three labels, as 1, 2, 3 at the origin and 2, 3, 4 on the x_1 axis. Right: a pentagon in the plane with corners (0, 0), (0, 1/3), (1/10, 3/10), (1/8, 1/4) and (1/6, 0); each side carries one label, 4 on the y_2 axis, 5 on the y_1 axis and 3, 2 and 1 on the three slanted sides. The corners of the three equilibria are marked E_1, E_2 and E_3 in both drawings."}</metadata>
+<metadata id="m3-figure">{"name": "c21-lmkh-polytopes", "source": "figs/C21/c21-lmkh-polytopes.py", "function": "polytopes", "labels": ["fig:lmkh-polytopes"], "sha256": "1eaf40e72ce93e9096fc8c11e1cc5e34c0e5d6b47446ad68b095720dbde331dd", "alt": "Two drawings side by side. Left: a solid in space with six corners, cut from the corner of the positive coordinates by two slanted planes; three edges at the origin are dashed, and each corner carries its three labels, as 1, 2, 3 at the origin and 2, 3, 4 on the x_1 axis. Right: a pentagon in the plane with corners (0, 0), (0, 1/3), (1/10, 3/10), (1/8, 1/4) and (1/6, 0); each side carries one label, 4 on the y_2 axis, 5 on the y_1 axis and 3, 2 and 1 on the three slanted sides. The corners of the three equilibria are marked E_1, E_2 and E_3 in both drawings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,15 +123,15 @@
 <use xlink:href="#glyph-1-2" x="73.965" y="9.268"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="69.069" y="109.843"/>
-<use xlink:href="#glyph-2-1" x="72.759" y="109.843"/>
+<use xlink:href="#glyph-2-0" x="45.696" y="97.781"/>
+<use xlink:href="#glyph-2-1" x="49.386" y="97.781"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="75.822" y="109.843"/>
-<use xlink:href="#glyph-2-1" x="79.511" y="109.843"/>
+<use xlink:href="#glyph-2-2" x="52.449" y="97.781"/>
+<use xlink:href="#glyph-2-1" x="56.139" y="97.781"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="82.582" y="109.843"/>
+<use xlink:href="#glyph-2-3" x="59.21" y="97.781"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="69.662" y="29.771"/>
@@ -178,15 +178,15 @@
 <use xlink:href="#glyph-2-4" x="25.287" y="126.009"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="49.76" y="124.3"/>
-<use xlink:href="#glyph-2-1" x="53.45" y="124.3"/>
+<use xlink:href="#glyph-2-3" x="47.643" y="126.389"/>
+<use xlink:href="#glyph-2-1" x="51.333" y="126.389"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="56.513" y="124.3"/>
-<use xlink:href="#glyph-2-1" x="60.203" y="124.3"/>
+<use xlink:href="#glyph-2-4" x="54.396" y="126.389"/>
+<use xlink:href="#glyph-2-1" x="58.086" y="126.389"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="63.273" y="124.3"/>
+<use xlink:href="#glyph-2-5" x="61.157" y="126.389"/>
 </g>
 <g fill="#422c96">
 <use xlink:href="#glyph-2-6" x="36.811" y="133.408"/>

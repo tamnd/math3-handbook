@@ -98,7 +98,7 @@ def names(s):
     return ",".join(str(l) for l in sorted(s))
 
 
-PPOS = {(0, 0, 0): "below right", (0, 0, T): "right", (0, F(2, 11), F(1, 11)): "right",
+PPOS = {(0, 0, 0): "above left", (0, 0, T): "right", (0, F(2, 11), F(1, 11)): "right",
         (0, F(1, 5), 0): "below right", (F(1, 9), F(1, 9), 0): "below left", (F(1, 5), 0, 0): "left"}
 SIDE = {1: "right", 2: "right", 3: "above", 4: "left", 5: "below"}
 
@@ -137,7 +137,8 @@ C, Bv, Q3 = (0, F(1, 5), 0), (0, F(2, 11), F(1, 11)), (0, T)
 assert STEPS == [("P", (0, 0, 0), C, 2, 5), ("Q", (0, 0), Q3, 5, 3), ("P", C, Bv, 3, 4),
                  ("Q", Q3, (F(1, 10), F(3, 10)), 4, 2)]
 assert END == EQ[2]
-MARK = {1: "above", 2: "left", 3: "right", 4: "above"}
+MARK = {1: "below right", 2: "left", 3: "right", 4: "above"}
+PPOS[C] = "right"                   # room below the corner 1, 3, 5 for the label of step 1
 
 ALT = ("The two drawings of the polytopes P and Q of the previous figure, in gray, with a path of four accent "
        "arrows. Step 1 goes in P from the origin along the x_2 axis to the corner 1, 3, 5, and is marked 1: -2, +5. "
@@ -154,7 +155,7 @@ def path(p, q):
         p.segment(proj(u), proj(v), color="muted", width=0.6, dash="dashed" if (u, v) in HIDDEN else "solid")
     for u, s in PV.items():
         p.point(proj(u), r=1.2, color="muted")
-        p.label(proj(u), names(s), pos=PPOS[u], gap=5.0 if PPOS[u] == "below left" else 2.0, color="muted",
+        p.label(proj(u), names(s), pos=PPOS[u], gap=8.0 if PPOS[u] == "below left" else 2.0, color="muted",
                 size="footnotesize")
     q.view(-1.0, 3.2, -0.9, 5.1)
     q.caption = "$Q$"
@@ -166,7 +167,9 @@ def path(p, q):
         c, f = (p, proj) if side == "P" else (q, qpt)
         c.arrow(f(a), f(b), color="accent", width=1.2)
         mid = ((f(a)[0] + f(b)[0]) / 2, (f(a)[1] + f(b)[1]) / 2)
-        c.label(mid, rf"{t}{{:}}\; {{-}}{drop}, {{+}}{new}", pos=MARK[t], color="accent", gap=4.5 if t == 4 else 2.5,
+        if t == 1:                        # edges of P cross the middle of step 1, so label its end
+            mid = f(b)
+        c.label(mid, rf"{t}{{:}}\; {{-}}{drop}, {{+}}{new}", pos=MARK[t], color="accent", gap={1: 4.0, 4: 4.5}.get(t, 2.5),
                 size="footnotesize")
     p.point(proj(END[0]), r=2.0, color="accent", label="E_3", pos="above", gap=3.5, size="footnotesize")
     q.point(qpt(END[1]), r=2.0, color="accent", label="E_3", pos="right", gap=3.0, size="footnotesize")

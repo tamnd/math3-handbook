@@ -2,7 +2,7 @@
 title: Best-response polytopes
 ---
 
-Support enumeration treats each pair of supports as a new problem. A better method looks at the geometry of all best responses at once. If we add a constant $c$ to every entry of $A$, the payoff $x^{\mathsf T} A y$ grows by $c$ for every pair of mixed strategies, so the best responses do not change, and neither do the equilibria or nondegeneracy. The same holds for $B$. So in this section and the next we assume that all entries of $A$ and $B$ are positive.
+Support enumeration treats each pair of supports as a new problem. A better method looks at the geometry of all best responses at once. If we add a constant $c$ to every entry of $A$, the payoff $x^{\mathsf T} A y$ grows by $c$ for every pair of mixed strategies. So the best responses do not change, and neither do the equilibria or nondegeneracy. The same holds for $B$. So in this section and the next we assume that all entries of $A$ and $B$ are positive.
 
 ::: definition def:lmkh-labels (Best-response polytopes and labels) {lean="none: no Lean tie is planned"}
 Let $(A, B)$ be an $m \times n$ bimatrix game with $A > 0$ and $B > 0$. Its **best-response polytopes** are

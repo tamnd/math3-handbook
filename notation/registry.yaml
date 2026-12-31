@@ -11945,7 +11945,7 @@ symbols:
     volume: F5
     local:
       - scope: C21/04-computing-equilibria
-        meaning: 'the successor and predecessor circuits'
+        meaning: 'the successor circuit of an instance of END-OF-LINE'
   - latex: '\operatorname{proj}^k_i'
     meaning: the projection of k arguments onto the i-th
     concept: initial-function
@@ -25088,7 +25088,7 @@ symbols:
     volume: C21
   # C21 Game Theory, Chapter 4
   - latex: '\operatorname{pred}'
-    meaning: 'the successor and predecessor circuits'
+    meaning: 'the predecessor circuit of an instance of END-OF-LINE'
     concept: end-of-line-problem
     volume: C21
   - latex: '0^n'

@@ -235,7 +235,7 @@ func TestSpernerEndOfLine(t *testing.T) {
 	}
 }
 
-// Exercise 11: run with LMKH_EX11=1. For 1000 random 10 × 10 games it runs the algorithm with all 20 labels and
+// Exercise 11: run with LMKH_EX11=1000 go test -v -timeout 30m -run Exercise11. For 1000 random 10 × 10 games it runs the algorithm with all 20 labels and
 // reports the number of distinct equilibria found and the path lengths.
 func TestExercise11(t *testing.T) {
 	games, _ := strconv.Atoi(os.Getenv("LMKH_EX11")) // the number of games, 1000 in the exercise

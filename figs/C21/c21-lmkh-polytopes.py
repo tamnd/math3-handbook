@@ -96,7 +96,7 @@ def names(s):
     return ",".join(str(l) for l in sorted(s))
 
 
-PPOS = {(0, 0, 0): "below right", (0, 0, T): "right", (0, F(2, 11), F(1, 11)): "right",
+PPOS = {(0, 0, 0): "above left", (0, 0, T): "right", (0, F(2, 11), F(1, 11)): "right",
         (0, F(1, 5), 0): "below right", (F(1, 9), F(1, 9), 0): "below left", (F(1, 5), 0, 0): "left"}
 SIDE = {1: "right", 2: "right", 3: "above", 4: "left", 5: "below"}
 
@@ -119,7 +119,7 @@ def polytopes(p, q):
         p.segment(proj(u), proj(v), color="ink", width=0.9, dash="dashed" if (u, v) in HIDDEN else "solid")
     for u, s in PV.items():
         p.point(proj(u), r=1.4)
-        p.label(proj(u), names(s), pos=PPOS[u], gap=5.0 if PPOS[u] == "below left" else 2.0, size="footnotesize")
+        p.label(proj(u), names(s), pos=PPOS[u], gap=8.0 if PPOS[u] == "below left" else 2.0, size="footnotesize")
     q.view(-1.0, 3.2, -0.9, 5.1)
     q.caption = "$Q$"
     o = qpt((0, 0))

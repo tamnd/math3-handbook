@@ -23,7 +23,7 @@ Join $(u, v)$ to $(u', v)$ if $u'$ is the other end of the edge of $P$ that drop
 :::
 
 ::: proof
-First, the joins are symmetric. Let the edge that drops $h$ at $u$ end at $u'$, where the new label is $h'$. The points of the edge are the points of $P$ with the labels $L(u) \setminus \{ h \} = L(u') \setminus \{ h' \}$, so it is also the edge that drops $h'$ at $u'$, and the condition for the join is the same at both ends. By @lem:lmkh-simple, part 3, at a vertex $u$ each label $h \in L(u)$ gives exactly one edge, and different labels give different edges, since the edges carry different sets of labels.
+First, the joins are symmetric. Let the edge that drops $h$ at $u$ end at $u'$, where the new label is $h'$. The points of the edge are the points of $P$ with the labels $L(u) \setminus \{ h \} = L(u') \setminus \{ h' \}$. So it is also the edge that drops $h'$ at $u'$, and the condition for the join is the same at both ends. By @lem:lmkh-simple, part 3, at a vertex $u$ each label $h \in L(u)$ gives exactly one edge, and different labels give different edges, since the edges carry different sets of labels.
 
 Let $(u, v)$ be a node. By @lem:lmkh-simple, part 2, $u$ has exactly $m$ labels and $v$ has exactly $n$. A join at $(u, v)$ drops one label $h$ of $u$ or of $v$, and it is allowed exactly when $h = k$ or $h$ is a label of both $u$ and $v$. Otherwise $h$ is a label other than $k$ that the new pair lacks.
 
@@ -41,7 +41,7 @@ A nondegenerate bimatrix game has an odd number of Nash equilibria.
 :::
 
 ::: proof
-Add a constant to the payoffs so that $A, B > 0$; this changes neither the equilibria nor nondegeneracy. Take $k = 1$ in @thm:lmkh-lemke-howson. The sum of the degrees of the nodes of $G_1$ is twice the number of joins, so it is even, and so the number of nodes of odd degree is even. These nodes are $(0, 0)$ and the completely labeled pairs other than $(0, 0)$. By @prop:lmkh-labels the latter are in one-to-one correspondence with the equilibria. So the number of equilibria plus one is even.
+Add a constant to the payoffs so that $A, B > 0$; this changes neither the equilibria nor nondegeneracy. Take $k = 1$ in @thm:lmkh-lemke-howson. The sum of the degrees of the nodes of $G_1$ is twice the number of joins, so it is even, and so the number of nodes of odd degree is even. These nodes are $(0, 0)$ and the completely labeled pairs other than $(0, 0)$. Each completely labeled pair is a node. By @lem:lmkh-simple, part 1, its points have at most $m$ and $n$ labels, so exactly $m$ and $n$, and by part 2 they are vertices. By @prop:lmkh-labels the latter are in one-to-one correspondence with the equilibria. So the number of equilibria plus one is even.
 :::
 
 The game @eq:lmkh-opening-game has three equilibria, and the game @eq:lmkh-example has three too. @prop:sgam-two-by-two-odd proved the same fact for $2 \times 2$ games by cases.

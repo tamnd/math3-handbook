@@ -118,9 +118,9 @@ Here $A_{ij} = c(j - i)$, with $c(0) = 2$, $c(1) = 1$, $c(2) = 3$ and indices mo
 :::
 
 ::: solution exr:lmkh-random-games
-From the folder `examples`, the command `LMKH_EX11=1000 go test -run Exercise11 ./C21/lemke/` runs the test `TestExercise11`, with the seed $11$. Our run took about $12$ minutes. The $20$ paths found the following numbers of distinct equilibria.
+From the folder `examples`, the command `LMKH_EX11=1000 go test -v -timeout 30m -run Exercise11 ./C21/lemke/` runs the test `TestExercise11`, with the seed $11$. Our run took about $12$ minutes, more than the default limit of $10$, and `-v` prints the results. The table counts the games by the number of distinct equilibria that the $20$ paths found.
 
-| Equilibria found | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| Equilibria | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Games | 37 | 117 | 287 | 272 | 183 | 76 | 22 | 4 | 2 |
 
@@ -144,7 +144,7 @@ With $B = C^{\mathsf T}$ we get $P = \{ x \ge 0 : C x \le \mathbf 1 \} = S$, and
 ::: solution exr:lmkh-index
 Let $w$ be a vertex of a simple polytope in $\mathbb{R}^d$, on the facets with the independent normals $N_1, \dots, N_d$. Leave facet $i$ along the edge with the direction $t$: then $N_j^{\mathsf T} t = 0$ for $j \ne i$ and $N_i^{\mathsf T} t < 0$. At the other end a new facet with the normal $N'$ becomes tight, so $N'^{\mathsf T} t > 0$. Write $N' = \sum_j \alpha_j N_j$. Then $N'^{\mathsf T} t = \alpha_i N_i^{\mathsf T} t$, so $\alpha_i < 0$. If $N'$ replaces $N_i$ in the same column, the determinant is multiplied by $\alpha_i$, and its sign changes.
 
-Apply this to $P \times Q$, where a step of $G_k$ is an edge of the product. At a node $w$ of a path, let $e$ be the facet that the path leaves next. Let $M(w, e)$ have $e$ in column $k$ and each other facet in the column of its label; at a node that is not completely labeled, the second facet with the shared label $h$ is in column $h$. Let $\sigma(w, e) = \operatorname{sgn} \det M(w, e)$. The step replaces $e$ by the new facet $e'$ in column $k$, and the sign changes. If the label $h'$ of $e'$ is $k$, the path ends, and the matrix is that of the end in label order. If not, the path next leaves the other facet $f$ with the label $h'$, which is in column $h'$, and $M(w', f)$ comes from swapping the columns $k$ and $h'$, so the sign changes back. So $\sigma$ is constant along the path. At the start, $M$ is the matrix in label order, so $\sigma$ is the sign of the start, and the end has the opposite sign. In $G_1$ the paths pair the completely labeled pairs, $(0, 0)$ among them, into pairs of opposite sign. So the equilibria with the sign opposite to that of $(0, 0)$ are one more than the others.
+Apply this to $P \times Q$, where a step of $G_k$ is an edge of the product. At a node $w$ of a path, let $e$ be the facet that the path leaves next. Let $M(w, e)$ have $e$ in column $k$ and each other facet in the column of its label. At a node that is not completely labeled, the second facet with the shared label $h$ is in column $h$. Let $\sigma(w, e) = \operatorname{sgn} \det M(w, e)$. The step replaces $e$ by the new facet $e'$ in column $k$, and the sign changes. If the label $h'$ of $e'$ is $k$, the path ends, and the matrix is that of the end in label order. If not, the path next leaves the other facet $f$ with the label $h'$, which is in column $h'$, and $M(w', f)$ comes from swapping the columns $k$ and $h'$, so the sign changes back. So $\sigma$ is constant along the path. At the start, $M$ is the matrix in label order, so $\sigma$ is the sign of the start, and the end has the opposite sign. In $G_1$ the paths pair the completely labeled pairs, $(0, 0)$ among them, into pairs of opposite sign. So the equilibria with the sign opposite to that of $(0, 0)$ are one more than the others.
 :::
 
 ::: solution exr:lmkh-lean-eol

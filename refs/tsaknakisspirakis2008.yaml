@@ -9,4 +9,4 @@ pages: 365-382
 year: 2008
 doi: 10.1080/15427951.2008.10129172
 open: false
-note: Known to us from its abstract, which gives a polynomial algorithm for a 0.3393-approximate Nash equilibrium of a bimatrix game.
+note: Known to us only from its catalog data, the Crossref record of the DOI, which has no abstract; the text was not opened. Deligkas, Fasoulakis and Markakis (2023, Section 1) credit it with a polynomial algorithm for a (0.3393 + delta)-approximate Nash equilibrium of a bimatrix game, for each constant delta > 0.
