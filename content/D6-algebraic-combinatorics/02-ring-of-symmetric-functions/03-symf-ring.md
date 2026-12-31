@@ -44,7 +44,7 @@ Each $\sigma \in S_\infty$ is a ring automorphism of $P$ that keeps degrees, so 
 
 ## Truncation
 
-Put $x_i = 0$ for all $i > n$. On a series $f = \sum c_\alpha x^\alpha$ this keeps the terms with $\alpha_i = 0$ for $i > n$. Since $f$ has bounded degree, finitely many terms remain, and we get a polynomial $\pi_n(f) \in \mathbb{Z}[x_1, \dots, x_n]$. The map $\pi_n$ is a ring homomorphism. In @eq:symf-product, if $\gamma$ has no entries beyond the place $n$, then neither has $\alpha$ nor $\beta$.
+Put $x_i = 0$ for all $i > n$. On a series $f = \sum c_\alpha x^\alpha$ this keeps the terms with $\alpha_i = 0$ for $i > n$. Since $f$ has bounded degree, finitely many terms remain, and we get a polynomial $\pi_n(f) \in \mathbb{Z}[x_1, \dots, x_n]$. The map $\pi_n$ is a ring homomorphism. In @eq:symf-product, if $\gamma$ has no nonzero entries beyond the place $n$, then neither $\alpha$ nor $\beta$ has one.
 
 ::: proposition prop:symf-truncation (Truncation) {lean="none: no ring of symmetric functions in Mathlib"}
 Let $n \ge 1$. The truncation $\pi_n$ maps $\Lambda$ onto $\Lambda_n$, and
