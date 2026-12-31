@@ -1,0 +1,6 @@
+# The labels of figs/C24/c24-fbck-loop.py in Vietnamese.
+alt:
+  c24-fbck-loop: "Một sơ đồ khối. Một hộp ghi bộ điều khiển ở bên trái gửi một mũi tên ghi u tới một hộp ghi đối tượng ở bên phải, tức là đối tượng điều khiển. Một mũi tên ghi d đi xuống đối tượng điều khiển từ phía trên. Một mũi tên ghi x rời đối tượng điều khiển sang phải. Từ mũi tên đó, một đường đi xuống, quay về bên trái dọc theo cạnh dưới, có ghi phép đo, rồi đi lên vào bộ điều khiển."
+'controller': 'bộ điều khiển'
+'plant': 'đối tượng'
+'measurement': 'phép đo'

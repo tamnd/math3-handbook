@@ -1,0 +1,16 @@
+# The labels of figs/F12/f12-cnin-pi-values.py in Vietnamese.
+'$-\log_{10}|v-\pi|$': '$-\log_{10}|v-\pi|$'
+'$0$': '$0$'
+'$2$': '$2$'
+'$4$': '$4$'
+'$6$': '$6$'
+'$8$': '$8$'
+'3': '3'
+'157/50': '157/50'
+'22/7': '22/7'
+'62832/20000': '62832/20000'
+'355/113': '355/113'
+'3.1415926': '3.1415926'
+'3.1415927': '3.1415927'
+alt:
+  f12-cnin-pi-values: "Một biểu đồ chấm với một hàng cho mỗi giá trị trong bảy giá trị của pi, từ trên xuống: 3, 157/50, 22/7, 62832/20000, 355/113, 3.1415926 và 3.1415927. Trục ngang là số đối của lôgarit cơ số 10 của khoảng cách tới pi, từ 0 tới 8, nên một chấm càng ở bên phải thì giá trị càng gần pi. Các chấm nằm tại khoảng 0.85, 2.80, 2.90, 5.13, 6.57, 7.27 và 7.33. Các giá trị lớn hơn pi là chấm đặc, và các giá trị nhỏ hơn pi là chấm rỗng."

@@ -57,7 +57,7 @@ For $\widehat{\mathfrak{sl}}_2$, show that $M(0)$ has an infinite strictly decre
 :::
 
 ::: exercise exr:ihwm-not-unitary {level=3}
-For $\widehat{\mathfrak{sl}}_2$ and $\Lambda = -\Lambda_0$, find a vector of $L(\Lambda)$ with $H(u, u) < 0$. Show that the form is indefinite on the degree $(2, 1)$. Which step of the proof of part 1 of @thm:ihwm-unitary fails here, and how does @eq:ihwm-unitary look for $u = f_0 v$?
+For $\widehat{\mathfrak{sl}}_2$ and $\Lambda = -\Lambda_0$, find a vector $u$ of $L(\Lambda)$ with $H(u, u) < 0$. Show that the form is indefinite on the degree $(2, 1)$. Which step of the proof of part 1 of @thm:ihwm-unitary fails here, and how does @eq:ihwm-unitary look for $u = f_0 v$?
 :::
 
 ::: exercise exr:ihwm-category-closed {level=3}

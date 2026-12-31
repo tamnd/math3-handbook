@@ -24,7 +24,7 @@ The weights are the $\Lambda_0 + m\alpha_1 - n\delta$ with $n \ge m^2$ (@ex:ihwm
 
 The rows are symmetric under $m \mapsto -m$, which is $r_1$. The entries for $n \le 1$ were found by hand in @sec:ihwm-opening.
 
-::: example ex:ihwm-gram (The weight two levels down)
+::: example ex:ihwm-gram (The weight two rows down)
 We find $L(\Lambda_0)_{\Lambda_0 - 2\delta}$, the degree $(2, 2)$, by hand. Recall $f_1 v = 0$ and $f_0^2 v = 0$. So a nonzero word of degree $(2, 2)$ ends with $f_1 f_0 v$, and there are two of them:
 $$ u_1 = f_0 f_1 f_1 f_0 v, \qquad u_2 = f_1 f_0 f_1 f_0 v . $$
 With $z = f_1^2 f_0 v$ and $x = f_0 f_1 f_0 v$, the commutation rule and the values $\langle \Lambda_0 - \alpha_0 - 2\alpha_1, \alpha_0^\vee \rangle = 3$ and $\langle \Lambda_0 - 2\alpha_0 - \alpha_1, \alpha_1^\vee \rangle = 2$ give

@@ -1,0 +1,11 @@
+key: shoda1936
+type: article
+authors: [Kenjiro Shoda]
+title: Einige Sätze über Matrizen
+journal: Japanese Journal of Mathematics
+volume: 13
+year: 1936
+pages: 361-365
+doi: 10.4099/jjm1924.13.0_361
+open: false
+note: In German. Proves that over a field of characteristic 0 every matrix of trace 0 is a commutator.
