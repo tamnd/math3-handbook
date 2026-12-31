@@ -1,0 +1,5 @@
+# The labels of figs/C24/c24-fbck-integral.py in Vietnamese.
+alt:
+  c24-fbck-integral: "Các trục, với thời gian t từ 0 tới 6 theo chiều ngang và sai số x theo chiều dọc, từ -0.5 tới 0. Cả hai đường cong bắt đầu tại 0. Đường cong tỉ lệ đi xuống và chững lại tại -0.5, trên một đường nét đứt. Đường cong tích phân đi xuống tới khoảng -0.32 gần t = 0.8 rồi quay về 0."
+'proportional': 'tỉ lệ'
+'integral': 'tích phân'

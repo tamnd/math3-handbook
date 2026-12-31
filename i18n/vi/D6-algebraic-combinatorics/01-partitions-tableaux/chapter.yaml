@@ -1,0 +1,9 @@
+title: "Phân hoạch, bảng Young và công thức độ dài móc"
+budget: 30
+concepts: [young-lattice, skew-diagram, horizontal-strip, vertical-strip, skew-tableau, bender-knuth-involution, reverse-plane-partition, hillman-grassl-correspondence, excited-diagram]
+figures: [d6-ptab-ballots, d6-ptab-lattice, d6-ptab-bender-knuth, d6-ptab-paths, d6-ptab-simplex, d6-ptab-excited]
+sources: [stanley1999, sagan2001, hillmangrassl1976, stanley1988, moralespakpanova2018, pak2006, young1901, frame1954, benderknuth1972, mathlib2026]
+source: content/D6-algebraic-combinatorics/01-partitions-tableaux/chapter.yaml
+source_hash: "075a04e6"
+translator: agent
+reviewed_by: ""

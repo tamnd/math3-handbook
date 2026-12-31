@@ -6,10 +6,10 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nhiều bất đẳng thức cho các giá trị kỳ dị cho các bất đẳng thức của tính trội nhưng không có sự bằng nhau của các tổng toàn bộ. Mục này nghiên cứu quan hệ yếu hơn này.
+Nhiều bất đẳng thức về các giá trị kỳ dị cho các bất đẳng thức của tính trội nhưng không có sự bằng nhau của các tổng toàn bộ. Mục này nghiên cứu quan hệ yếu hơn này.
 
 ::: definition def:majz-weak (Tính trội yếu) {lean="none: Mathlib không có tính trội"}
-Cho $x, y \in \mathbb{R}^n$. Khi đó $x$ bị trội yếu bởi $y$, viết là $x \prec_w y$, khi $S_k(x) \le S_k(y)$ với $k = 1, \dots, n$. Quan hệ này là **tính trội yếu**. Một ma trận vuông có các phần tử $\ge 0$ mà mọi tổng hàng và mọi tổng cột đều nhiều nhất bằng $1$ là một **ma trận dưới ngẫu nhiên kép**.
+Cho $x, y \in \mathbb{R}^n$. Khi đó $x$ **bị trội yếu bởi** $y$, viết là $x \prec_w y$, khi $S_k(x) \le S_k(y)$ với $k = 1, \dots, n$. Quan hệ này là **tính trội yếu**. Một ma trận vuông có các phần tử $\ge 0$ mà mọi tổng hàng và mọi tổng cột đều nhiều nhất bằng $1$ là một **ma trận dưới ngẫu nhiên kép**.
 :::
 
 Vậy $x \prec y$ có nghĩa là $x \prec_w y$ và $S_n(x) = S_n(y)$. Nếu $x \le u$ theo từng phần tử, thì $S_k(x) \le S_k(u)$ theo @eq:majz-max-form, vì không tổng nào trên một tập $I$ trở nên nhỏ hơn. Vậy $x \le u \prec y$ kéo theo $x \prec_w y$. Định lý sau nói rằng mọi trường hợp của tính trội yếu đều có dạng này.
@@ -56,7 +56,7 @@ Phần 2. Lấy $u$ với $x \le u \prec y$ từ định lý. Theo phần 3 củ
 Với các danh sách có các phần tử $\ge 0$, có cùng một thứ tự như vậy cho các tích.
 
 ::: definition def:majz-log (Tính trội theo lôgarit) {lean="none: Mathlib không có tính trội"}
-Cho $x, y \in [0, \infty)^n$. Khi đó $x$ bị trội yếu theo lôgarit bởi $y$, viết là $x \prec_{w \log} y$, khi
+Cho $x, y \in [0, \infty)^n$. Khi đó $x$ **bị trội yếu theo lôgarit bởi** $y$, viết là $x \prec_{w \log} y$, khi
 $$ x^\downarrow_1 x^\downarrow_2 \cdots x^\downarrow_k \le y^\downarrow_1 y^\downarrow_2 \cdots y^\downarrow_k \qquad (k = 1, \dots, n) . $$ {#eq:majz-log}
 Nếu các tích đầy đủ cũng bằng nhau, ta viết $x \prec_{\log} y$. Quan hệ này là **tính trội theo lôgarit**.
 :::

@@ -63,7 +63,7 @@ Các tổng riêng $S_1, S_2$ là $4, 8$ với $a$; $6, 10$ với $b$; $6, 12$ v
 :::
 
 ::: solution exr:majz-transfer-three
-Chỉ vị trí $1$ có $y_j > x_j$, nên $j = 1$. Vị trí $2$ trùng với $x$, và $y_3 = 1 < 3$, nên $k = 3$. Khi đó $\delta = \min(2, 2) = 2$ và $t = 1 - 2/4 = 1/2$. Một phép biến đổi T là $T = \tfrac12 I + \tfrac12 P_{13}$, ma trận của câu trả lời thứ nhất cho @chk:majz-transfers, cho $T(5, 3, 1) = (3, 3, 3)$.
+Chỉ vị trí $1$ có $y_j > x_j$, nên $j = 1$. Vị trí $2$ trùng với $x$, và $y_3 = 1 < 3$, nên $k = 3$. Khi đó $\delta = \min(2, 2) = 2$ và $t = 1 - 2/4 = 1/2$. Chỉ một phép biến đổi T là đủ: $T = \tfrac12 I + \tfrac12 P_{13}$, ma trận trong câu trả lời thứ nhất của @chk:majz-transfers, đưa $(5, 3, 1)$ tới $T(5, 3, 1) = (3, 3, 3)$.
 :::
 
 ::: solution exr:majz-birkhoff-three
@@ -71,7 +71,7 @@ Các hàng và các cột có tổng $1$, và các phần tử đều $\ge 0$. V
 :::
 
 ::: solution exr:majz-entropy-max
-Viết $p^\downarrow = (m, b, 1 - m - b)$. Các điều kiện $m \ge b \ge 1 - m - b \ge 0$ nói rằng $(1 - m)/2 \le b \le \min(m, 1 - m)$. Mọi vectơ này có $S_1 = m$ và $S_3 = 1$, và $S_2 = m + b$. Vậy $p \prec q$ đúng khi phần tử ở giữa của $p$ nhiều nhất bằng phần tử ở giữa của $q$. Entropy là hàm lõm Schur theo @sec:majz-schur-convex. Vậy giá trị lớn nhất của nó đạt tại $(m, (1 - m)/2, (1 - m)/2)$, vectơ bị trội bởi mọi vectơ khác. Giá trị nhỏ nhất của nó đạt tại vectơ có $b$ lớn nhất: tại $(m, 1 - m, 0)$ khi $m \ge 1/2$, và tại $(m, m, 1 - 2m)$ khi $1/3 \le m < 1/2$.
+Viết $p^\downarrow = (m, b, 1 - m - b)$. Các điều kiện $m \ge b \ge 1 - m - b \ge 0$ nói rằng $(1 - m)/2 \le b \le \min(m, 1 - m)$. Mọi vectơ này có $S_1 = m$ và $S_3 = 1$, và $S_2 = m + b$. Vậy $p \prec q$ khi và chỉ khi phần tử ở giữa của $p$ nhiều nhất bằng phần tử ở giữa của $q$. Entropy là hàm lõm Schur theo @sec:majz-schur-convex. Vậy giá trị lớn nhất của nó đạt tại $(m, (1 - m)/2, (1 - m)/2)$, vectơ bị trội bởi mọi vectơ khác. Giá trị nhỏ nhất của nó đạt tại vectơ có $b$ lớn nhất: tại $(m, 1 - m, 0)$ khi $m \ge 1/2$, và tại $(m, m, 1 - 2m)$ khi $1/3 \le m < 1/2$.
 :::
 
 ::: solution exr:majz-antisymmetric
@@ -89,11 +89,11 @@ Theo @eq:majz-max-form, $S_k(x + y) = \max_I \sum_{i \in I} (x_i + y_i) \le \max
 ::: solution exr:majz-difference
 Gọi $R$ là một ma trận hoán vị với $x = Rx^\downarrow$. Khi đó $x - y = R(x^\downarrow - R^{-1}y)$. Theo @prop:majz-order, một danh sách và các hoán vị của nó trội cùng những danh sách, nên ta có thể lấy $x = a$ giảm, và ta phải chỉ ra rằng $a - b \prec a - c$ với mọi danh sách $c$ có $c^\downarrow = b$.
 
-Giả sử $c$ không giảm. Khi đó $c_i < c_{i + 1}$ với một $i$ nào đó. Gọi $c'$ là $c$ với hai phần tử này được đổi chỗ. Tại các vị trí $i$ và $i + 1$, danh sách $a - c$ có các phần tử $a_i - c_i$ và $a_{i + 1} - c_{i + 1}$, và $a - c'$ có các phần tử $a_i - c_{i + 1}$ và $a_{i + 1} - c_i$. Vì $a_i \ge a_{i + 1}$ và $c_i < c_{i + 1}$, cả hai phần tử mới đều nằm giữa $a_{i + 1} - c_{i + 1}$ và $a_i - c_i$, và tổng của cặp không thay đổi. Vậy cặp mới bằng $t$ nhân cặp cũ cộng $1 - t$ nhân cặp cũ theo thứ tự ngược lại, với một $t \in [0, 1]$ nào đó. Do đó $a - c' = T(a - c)$, trong đó $T$ là một phép biến đổi T, và $a - c' \prec a - c$ theo @thm:majz-doubly-stochastic. Phép đổi chỗ làm giảm đi một số các cặp $p < q$ với $c_p < c_q$. Sau hữu hạn phép đổi chỗ, danh sách là $b$, và tính bắc cầu cho $a - b \prec a - c$.
+Giả sử $c$ không phải là một danh sách giảm. Khi đó $c_i < c_{i + 1}$ với một $i$ nào đó. Gọi $c'$ là $c$ với hai phần tử này được đổi chỗ. Tại các vị trí $i$ và $i + 1$, danh sách $a - c$ có các phần tử $a_i - c_i$ và $a_{i + 1} - c_{i + 1}$, và $a - c'$ có các phần tử $a_i - c_{i + 1}$ và $a_{i + 1} - c_i$. Vì $a_i \ge a_{i + 1}$ và $c_i < c_{i + 1}$, cả hai phần tử mới đều nằm giữa $a_{i + 1} - c_{i + 1}$ và $a_i - c_i$, và tổng của cặp không thay đổi. Vậy cặp mới bằng $t$ nhân cặp cũ cộng $1 - t$ nhân cặp cũ theo thứ tự ngược lại, với một $t \in [0, 1]$ nào đó. Do đó $a - c' = T(a - c)$, trong đó $T$ là một phép biến đổi T, và $a - c' \prec a - c$ theo @thm:majz-doubly-stochastic. Phép đổi chỗ làm số các cặp $p < q$ với $c_p < c_q$ giảm đi đúng một. Sau hữu hạn phép đổi chỗ, danh sách là $b$, và tính bắc cầu cho $a - b \prec a - c$.
 :::
 
 ::: solution exr:majz-hull
-Theo phần 4 của @thm:majz-hlp, bao lồi là tập mọi $x \prec y$. Theo @eq:majz-max-form, $S_k(x) \le S_k(y)$ đúng khi $\sum_{i \in I} x_i \le S_k(y)$ với mọi $I$ có $k$ phần tử. Cùng với các tổng toàn bộ bằng nhau, đây là các bất đẳng thức đã cho. Có $2^n - 1$ bất đẳng thức như vậy và một phương trình.
+Theo phần 4 của @thm:majz-hlp, bao lồi là tập mọi $x \prec y$. Theo @eq:majz-max-form, $S_k(x) \le S_k(y)$ khi và chỉ khi $\sum_{i \in I} x_i \le S_k(y)$ với mọi $I$ có $k$ phần tử. Cùng với các tổng toàn bộ bằng nhau, đây là các bất đẳng thức đã cho. Có $2^n - 1$ bất đẳng thức như vậy và một phương trình.
 :::
 
 ::: solution exr:majz-esym
@@ -104,7 +104,7 @@ Trên $J^n$ với $J = (0, \infty)$, số $e_{k - 2}(x^{(ij)})$ là $\ge 0$. V�
 
 ::: solution exr:majz-caratheodory
 1. Gọi $V$ là không gian này, và cho $A \in V$ có khối góc trên bên trái $B = (a_{ij})_{i, j < n}$. Các tổng của $n - 1$ hàng đầu tiên cho $a_{in} = -\sum_{j < n} a_{ij}$, các tổng của $n - 1$ cột đầu tiên cho $a_{nj} = -\sum_{i < n} a_{ij}$, và hàng cuối cho $a_{nn} = \sum_{i, j < n} a_{ij}$. Ngược lại, các công thức này tạo từ mỗi $B$ một ma trận trong $V$, và khi đó cột cuối cũng có tổng $0$. Vậy $A \mapsto B$ là một song ánh tuyến tính từ $V$ lên không gian các ma trận $(n - 1) \times (n - 1)$, và $\dim V = (n - 1)^2$.
-2. $m - 1$ ma trận $P_k - P_1$ với $k \ge 2$ nằm trong $V$, và $m - 1 > (n - 1)^2$. Vậy chúng phụ thuộc tuyến tính: $\sum_{k \ge 2} \mu_k(P_k - P_1) = 0$ với một $\mu_k \ne 0$ nào đó. Đặt $\lambda_k = \mu_k$ với $k \ge 2$ và $\lambda_1 = -\sum_{k \ge 2} \mu_k$. Vì $\sum_k \lambda_k = 0$ và các $\lambda_k$ không đồng thời bằng $0$, có một $\lambda_k$ dương. Gọi $\alpha$ là số nhỏ nhất trong các số $\theta_k/\lambda_k$ với $\lambda_k > 0$, đạt tại $k_0$. Khi đó $D = \sum_k (\theta_k - \alpha\lambda_k)P_k$. Các trọng số mới đều $\ge 0$, tổng của chúng bằng $1$, và trọng số tại $k_0$ bằng $0$. Lặp lại bước này cho tới khi $m \le (n - 1)^2 + 1$.
+2. Có $m - 1$ ma trận $P_k - P_1$ với $k \ge 2$. Chúng nằm trong $V$, và $m - 1 > (n - 1)^2$. Vậy chúng phụ thuộc tuyến tính: $\sum_{k \ge 2} \mu_k(P_k - P_1) = 0$ với một $\mu_k \ne 0$ nào đó. Đặt $\lambda_k = \mu_k$ với $k \ge 2$ và $\lambda_1 = -\sum_{k \ge 2} \mu_k$. Vì $\sum_k \lambda_k = 0$ và các $\lambda_k$ không đồng thời bằng $0$, có một $\lambda_k$ dương. Gọi $\alpha$ là số nhỏ nhất trong các số $\theta_k/\lambda_k$ với $\lambda_k > 0$, đạt tại $k_0$. Khi đó $D = \sum_k (\theta_k - \alpha\lambda_k)P_k$. Các trọng số mới đều $\ge 0$, tổng của chúng bằng $1$, và trọng số tại $k_0$ bằng $0$. Lặp lại bước này cho tới khi $m \le (n - 1)^2 + 1$.
 :::
 
 ::: solution exr:majz-substochastic
@@ -116,7 +116,7 @@ Dùng quy nạp theo $k$. Phần 1 của @thm:majz-birkhoff cho một hoán vị
 :::
 
 ::: solution exr:majz-karamata
-1. Gọi $p_1 < \dots < p_m$ là các phần tử khác nhau của $x$ và $y$, và gọi $\psi$ là hàm của gợi ý. Vậy $\psi(p_l) = \varphi(p_l)$, $\psi$ tuyến tính trên mỗi $[p_l, p_{l + 1}]$, và bên ngoài $[p_1, p_m]$, nó kéo dài đoạn đầu tiên và đoạn cuối cùng. Nếu $m = 1$, lấy $\psi$ là hằng. Nếu không, gọi $s_l$ là độ dốc của $\varphi$ trên $[p_l, p_{l + 1}]$. Theo @lem:mvt-three-chords với $p_l < p_{l + 1} < p_{l + 2}$, ta được $s_l \le s_{l + 1}$. Gọi $L_l$ là đường thẳng chứa đoạn trên $[p_l, p_{l + 1}]$. Cho $t$ nằm trong đoạn này, và cho $l' > l$. Giữa $t$ và $p_{l'}$, các độ dốc của $\psi$ nhiều nhất bằng $s_{l'}$, nên $\psi(p_{l'}) - \psi(t) \le s_{l'}(p_{l'} - t)$, tức là $\psi(t) \ge L_{l'}(t)$. Tương tự, $\psi(t) \ge L_{l'}(t)$ với $l' < l$, vì các độ dốc giữa $p_{l' + 1}$ và $t$ ít nhất bằng $s_{l'}$. Bên ngoài $[p_1, p_m]$, cùng lập luận đó vẫn đúng. Vậy $\psi = \max_l L_l$, và giá trị lớn nhất của các đường thẳng là một hàm lồi.
+1. Gọi $p_1 < \dots < p_m$ là các phần tử khác nhau của $x$ và $y$, và gọi $\psi$ là hàm của gợi ý. Vậy $\psi(p_l) = \varphi(p_l)$, $\psi$ tuyến tính trên mỗi $[p_l, p_{l + 1}]$, và bên ngoài $[p_1, p_m]$, nó kéo dài đoạn đầu tiên và đoạn cuối cùng. Nếu $m = 1$, lấy $\psi$ là hằng. Nếu không, gọi $s_l$ là độ dốc của $\varphi$ trên $[p_l, p_{l + 1}]$. Theo @lem:mvt-three-chords với $p_l < p_{l + 1} < p_{l + 2}$, ta được $s_l \le s_{l + 1}$. Gọi $L_l$ là đường thẳng chứa đoạn trên $[p_l, p_{l + 1}]$. Cho $t$ nằm trong đoạn này, và cho $l' > l$. Giữa $t$ và $p_{l'}$, các độ dốc của $\psi$ nhiều nhất bằng $s_{l'}$, nên $\psi(p_{l'}) - \psi(t) \le s_{l'}(p_{l'} - t)$, tức là $\psi(t) \ge L_{l'}(t)$. Tương tự, $\psi(t) \ge L_{l'}(t)$ với $l' < l$, vì các độ dốc giữa $p_{l' + 1}$ và $t$ ít nhất bằng $s_{l'}$. Bên ngoài $[p_1, p_m]$, cùng lập luận đó vẫn đúng. Vậy $\psi = \max_l L_l$, và giá trị lớn nhất của các hàm bậc nhất là một hàm lồi.
 2. Các phần tử của $x$ và $y$ nằm trong số các điểm $p_l$, và tại đó $\psi = \varphi$. Phần 5 của @thm:majz-hlp cho $\psi$ cho $\sum_i \varphi(x_i) = \sum_i \psi(x_i) \le \sum_i \psi(y_i) = \sum_i \varphi(y_i)$.
 3. Các hàm $t$ và $-t$ lồi trên $I$, nên các tổng toàn bộ bằng nhau. Với $1 \le k \le n - 1$, số $c = y^\downarrow_k$ nằm trong $I$, và $|t - c|$ lồi trên $I$. Bây giờ chứng minh của “6 kéo theo 1” trong @thm:majz-hlp cho $S_k(x) \le S_k(y)$.
 :::

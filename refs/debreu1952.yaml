@@ -1,0 +1,13 @@
+key: debreu1952
+type: article
+authors: [Gerard Debreu]
+title: A social equilibrium existence theorem
+journal: Proceedings of the National Academy of Sciences
+volume: 38
+number: 10
+year: 1952
+pages: 886-893
+doi: 10.1073/pnas.38.10.886
+open: true
+url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1063675/
+note: Proves the existence of an equilibrium of a social system in which the action of each agent is restricted by the actions of the others, with the fixed point theorem of Eilenberg and Montgomery; the result contains Nash's theorem and the zero-sum case. A remark proves the continuity of the maximum value by sequences, and a historical note recalls von Neumann's lemma that Kakutani restated as his fixed point theorem. Opened in full at PubMed Central.

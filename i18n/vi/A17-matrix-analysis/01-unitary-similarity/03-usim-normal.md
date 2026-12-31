@@ -26,7 +26,7 @@ Cho $A \in M_n$ có các trị riêng $\lambda_1, \dots, \lambda_n$, mỗi trị
 ::: proof
 Ta chứng minh rằng mỗi điều kiện tương đương với điều kiện 1. Điều kiện 2 là phép kiểm tra bằng chuẩn của A2 (@prop:spec-normal-norm), và điều kiện 8 là trường hợp dấu bằng trong @thm:usim-schur-inequality.
 
-Điều kiện 5. Nhân ra: $(A + A^*)(A - A^*) - (A - A^*)(A + A^*) = 2(A^*A - AA^*)$. Vậy hai ma trận giao hoán đúng khi $A^*A = AA^*$.
+Điều kiện 5. Nhân ra: $(A + A^*)(A - A^*) - (A - A^*)(A + A^*) = 2(A^*A - AA^*)$. Vậy hai ma trận giao hoán khi và chỉ khi $A^*A = AA^*$.
 
 Điều kiện 3. Nếu $A^* = p(A)$ thì $A^*$ giao hoán với $A$, vì mỗi lũy thừa của $A$ giao hoán với $A$. Ngược lại, cho $A = VDV^*$ chuẩn tắc. Cho $\mu_1, \dots, \mu_m$ là các trị riêng phân biệt. Phép nội suy Lagrange cho một đa thức $p$ bậc nhỏ hơn $m$ với $p(\mu_k) = \overline{\mu_k}$ với mỗi $k$. Khi đó $p(D) = \overline{D}$, và $p(A) = V p(D) V^* = V \overline{D} V^* = (VDV^*)^* = A^*$.
 

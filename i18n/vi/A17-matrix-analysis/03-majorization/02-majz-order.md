@@ -9,7 +9,7 @@ reviewed_by: ""
 Hình của @fig:majz-opening trở thành một định nghĩa. Ta dùng các ký hiệu $x^\downarrow$ và $S_k(x)$ của @eq:majz-partial-sum.
 
 ::: definition def:majz-majorization (Tính trội) {lean="none: Mathlib có các danh sách được sắp thứ tự, nhưng không có thứ tự của các tổng riêng trên các danh sách thực"}
-Cho $x, y \in \mathbb{R}^n$. Ta nói rằng $x$ bị trội bởi $y$, và viết $x \prec y$, khi
+Cho $x, y \in \mathbb{R}^n$. Ta nói rằng $x$ **bị trội bởi** $y$, và viết $x \prec y$, khi
 $$ S_k(x) \le S_k(y) \quad (k = 1, \dots, n - 1) \qquad \text{và} \qquad S_n(x) = S_n(y) . $$ {#eq:majz-majorization}
 Quan hệ này là **tính trội**. Ta cũng nói rằng $y$ trội $x$.
 :::

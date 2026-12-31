@@ -49,7 +49,7 @@ $$ x = QT_s \cdots T_1 Ry = (QT_sQ^{-1}) \cdots (QT_1Q^{-1}) \, (QR) \, y . $$
 Nếu $Q$ đưa vị trí $j$ tới $\pi(j)$, thì $QP_{jk}Q^{-1}$ là phép đổi chỗ các vị trí $\pi(j)$ và $\pi(k)$, nên mỗi $QT_iQ^{-1}$ là một phép biến đổi T. Ma trận hoán vị $QR$ là một tích của nhiều nhất $n - 1$ phép đổi chỗ. Mỗi phép đổi chỗ đặt phần tử đúng vào thêm một vị trí, và khi $n - 1$ vị trí đã đúng thì vị trí cuối cùng cũng đúng. Vậy $r \le 2n - 2$. Mỗi danh sách trên đường đi là một hoán vị của một danh sách $y^{(m)}$ của phần 1, hoặc một hoán vị của $y$, nên nó nằm giữa $x$ và $y$ theo @prop:majz-order.
 :::
 
-Cận $n - 1$ đạt được với $x = (1/n, \dots, 1/n)$ và $y = (1, 0, \dots, 0)$. Một phép biến đổi T làm cho nhiều nhất thêm một phần tử khác không: nó chỉ thay đổi hai phần tử, và nếu cả hai bằng không thì chúng vẫn bằng không. Danh sách $y$ có một phần tử khác không và $x$ có $n$ phần tử khác không, nên cần ít nhất $n - 1$ bước. Ta không khẳng định rằng $2n - 2$ trong phần 2 là số nhỏ nhất.
+Cận $n - 1$ đạt được với $x = (1/n, \dots, 1/n)$ và $y = (1, 0, \dots, 0)$. Một phép biến đổi T làm cho nhiều nhất một phần tử nữa trở thành khác không: nó chỉ thay đổi hai phần tử, và nếu cả hai bằng không thì chúng vẫn bằng không. Danh sách $y$ có một phần tử khác không và $x$ có $n$ phần tử khác không, nên cần ít nhất $n - 1$ bước. Ta không khẳng định rằng $2n - 2$ trong phần 2 là số nhỏ nhất.
 
 ## Tính trội và ma trận ngẫu nhiên kép
 

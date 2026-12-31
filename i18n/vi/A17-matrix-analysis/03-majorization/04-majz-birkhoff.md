@@ -39,7 +39,7 @@ Một tổ hợp lồi của các điểm $P_1, \dots, P_m$ là một tổng $\t
 ::: theorem thm:majz-birkhoff (Định lý Birkhoff) {lean="none: Mathlib có định lý này dưới dạng doublyStochastic_eq_convexHull_permMatrix và extremePoints_doublyStochastic, và chương này chứng minh nó bằng định lý Hall của riêng chương"}
 Cho $M$ là một ma trận thực $n \times n$ có các phần tử $\ge 0$ mà mọi hàng và mọi cột đều có cùng tổng $s > 0$.
 
-1. Có một hoán vị $\sigma$ của $\{1, \dots, n\}$ với $m_{i\sigma(i)} > 0$ với mọi $i$.
+1. Có một hoán vị $\sigma$ của $\{1, \dots, n\}$ sao cho $m_{i\sigma(i)} > 0$ với mọi $i$.
 2. $M = \theta_1P_1 + \dots + \theta_mP_m$ với các ma trận hoán vị $P_k$ và các số $\theta_k > 0$ có $\theta_1 + \dots + \theta_m = s$, và $m \le n^2 - n + 1$.
 
 Nói riêng, các ma trận ngẫu nhiên kép $n \times n$ chính là các tổ hợp lồi của các ma trận hoán vị. Các điểm cực biên của tập các ma trận ngẫu nhiên kép chính là các ma trận hoán vị.
@@ -74,7 +74,7 @@ Cho $C$ là một ma trận thực $n \times n$. Trong các ma trận ngẫu nhi
 :::
 
 ::: proof
-Đặt $f(D) = \sum_{i, j} c_{ij}d_{ij}$. Trong hữu hạn ma trận hoán vị, gọi $P_0$ là ma trận cho giá trị nhỏ nhất của $f$. Viết $D = \sum_k \theta_kP_k$ theo @thm:majz-birkhoff. Khi đó $f(D) = \sum_k \theta_kf(P_k) \ge \sum_k \theta_kf(P_0) = f(P_0)$, vì $f$ tuyến tính. Với giá trị lớn nhất, áp dụng điều này cho $-f$.
+Đặt $f(D) = \sum_{i, j} c_{ij}d_{ij}$. Trong số hữu hạn ma trận hoán vị, gọi $P_0$ là ma trận cho giá trị nhỏ nhất của $f$. Viết $D = \sum_k \theta_kP_k$ theo @thm:majz-birkhoff. Khi đó $f(D) = \sum_k \theta_kf(P_k) \ge \sum_k \theta_kf(P_0) = f(P_0)$, vì $f$ tuyến tính. Với giá trị lớn nhất, áp dụng điều này cho $-f$.
 :::
 
 ::: check chk:majz-birkhoff
