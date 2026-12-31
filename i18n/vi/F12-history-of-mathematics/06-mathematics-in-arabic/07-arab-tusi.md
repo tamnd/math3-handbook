@@ -32,7 +32,7 @@ Với $x \ge 0$ vế phải ít nhất bằng $0$, và nó bằng $0$ chỉ tạ
 Cho $c < 2m^3$. Với $u < v$ ta có $f(v) - f(u) = (v - u)(b - u^2 - uv - v^2)$. Nếu $0 \le u < v \le m$, thì $u^2 + uv + v^2 < 3m^2 = b$, nên $f(u) < f(v)$. Nếu $m \le u < v$, thì $u^2 + uv + v^2 > 3m^2$, nên $f(u) > f(v)$. Vậy $f$ tăng trên $[0, m]$ và giảm trên $[m, \infty)$, và trên mỗi phần nó nhận mỗi giá trị nhiều nhất một lần. Bây giờ $f(0) = 0 < c < f(m)$, và $f(\sqrt b) = 0 < c$. Theo định lý giá trị trung gian (@thm:intermediate-value), $f(x) = c$ có một nghiệm trong $(0, m)$ và một nghiệm trong $(m, \sqrt b)$. Với $x \ge \sqrt b$ ta có $f(x) \le 0 < c$. Vậy có đúng hai nghiệm dương.
 :::
 
-Đạo hàm cho cùng một bức tranh. Vì $f'(x) = b - 3x^2$ dương trên $[0, m)$ và âm sau $m$, @prop:derivative-sign-monotone chỉ ra nơi $f$ tăng và nơi $f$ giảm. Chứng minh ở trên không cần đạo hàm.
+Đạo hàm cho cùng một bức tranh. Vì $f'(x) = b - 3x^2$ dương trên $[0, m)$ và âm sau $m$, @prop:derivative-sign-monotone chỉ ra nơi $f$ tăng và nơi nó giảm. Chứng minh ở trên không cần đạo hàm.
 
 Ghi chú của Woepcke cho loại thứ hai của Khayyam đưa ra cùng ba trường hợp. Phương trình bậc ba $x^3 - bx + c = 0$ luôn có một nghiệm thực âm, mà nhà đại số Ả Rập không đếm. Hai nghiệm kia là ảo, hoặc dương và bằng $\sqrt{b/3}$, hoặc dương và khác nhau [@woepcke1851, p. 36]. Trong hình vẽ của Khayyam, trường hợp bằng nhau là một điểm chung duy nhất của parabol và đường hypebol với $x > 0$, theo @prop:arab-khayyam-second. Woepcke nói thêm rằng trong trường hợp này Khayyam thừa nhận một nghiệm và không phân biệt hai nghiệm bằng nhau [@woepcke1851, p. xvii].
 
