@@ -32,11 +32,11 @@ The image of the first map is $J$, so the sequence is exact by @prop:wkch-relati
 
 By @cor:wkch-irreducible and @eq:ihwm-verma-character,
 $$ \operatorname{ch} L(\Lambda) = \sum_{w \in W} \varepsilon(w)\, \operatorname{ch} M\big(w(\Lambda + \rho) - \rho\big) . $$
-The sequence @eq:wkch-resolution gives the terms with $\ell(w) \le 1$. The other terms suggest that the sequence goes on to the left, with the sum of the $M(w(\Lambda + \rho) - \rho)$ over all $w$ with $\ell(w) = k$ at the place $k$. We do not prove that such an exact sequence exists.
+The sequence @eq:wkch-resolution gives the terms with $\ell(w) \le 1$. It goes on to the left, with the sum of the $M(w(\Lambda + \rho) - \rho)$ over all $w$ with $\ell(w) = k$ at the place $k$. This is the Bernstein-Gelfand-Gelfand resolution. We do not prove that it is exact; a proof is in [@heckenbergerkolb2007].
 
-Suppose that it does. Each $M(\mu)$ is free over $U(\mathfrak{n}_-)$, so the sequence could compute the homology of $\mathfrak{n}_-$ with coefficients in $L(\Lambda)$. The result would be
+Each $M(\mu)$ is free over $U(\mathfrak{n}_-)$, so the resolution computes the homology of $\mathfrak{n}_-$ with coefficients in $L(\Lambda)$. After the tensor product with the trivial right module $\mathbb{C}$ over $U(\mathfrak{n}_-)$, one line is left for each $w$. These lines have different weights, so all maps between them are $0$. The result is
 $$ H_k\big(\mathfrak{n}_-, L(\Lambda)\big) \cong \bigoplus_{\ell(w) = k} \mathbb{C}_{w(\Lambda + \rho) - \rho} \quad \text{as } \mathfrak{h}\text{-modules} . $$
-Garland and Lepowsky proved this for symmetrizable $A$ by the method of Kostant in finite type [@garlandlepowsky1976]. The alternating sum of the characters of the chains $\Lambda^k \mathfrak{n}_- \otimes L(\Lambda)$ is $\operatorname{ch} L(\Lambda) \prod_{\alpha > 0}(1 - e^{-\alpha})^{\operatorname{mult}\alpha}$. So their theorem gives a second proof of the character formula. We state it without proof; @exr:wkch-garland-lepowsky outlines the main steps.
+Kostant proved this in finite type, and Garland and Lepowsky for symmetrizable $A$ [@garlandlepowsky1976]. The alternating sum of the characters of the chains $\Lambda^k \mathfrak{n}_- \otimes L(\Lambda)$ is $\operatorname{ch} L(\Lambda) \prod_{\alpha > 0}(1 - e^{-\alpha})^{\operatorname{mult}\alpha}$. So their theorem gives a second proof of the character formula. We state it without proof; @exr:wkch-garland-lepowsky outlines the main steps.
 
 ::: check chk:wkch-relations
 1. For $\widehat{\mathfrak{sl}}_2$ and $\Lambda = \Lambda_1$, write the generators of $J$.

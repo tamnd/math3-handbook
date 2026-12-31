@@ -46,12 +46,13 @@ ALT = ("A grid of degrees (a, b), a from 0 to 16 across and b from 0 to 18 up. A
 def draw(c):
     c.view(-1.2, AMAX + 1.2, -1.2, BMAX + 0.8)
     c.grid(0, AMAX, 0, BMAX, step=1.0)
+    # n = a - b gives a = (n^2 + n)/3; the curve ends where b = BMAX and where a = AMAX.
+    lo, hi = 1 - (1 + 3 * BMAX) ** 0.5, ((1 + 12 * AMAX) ** 0.5 - 1) / 2
     pts = []
     for k in range(141):
-        n = -6.8 + k * 0.1
+        n = lo + (hi - lo) * k / 140
         a = (n * n + n) / 3
-        if a - n <= BMAX + 0.3 and a <= AMAX + 0.3:
-            pts.append((a, a - n))
+        pts.append((a, a - n))
     c.curve(pts, color="accent", width=0.8)
     for (a, b), s in sorted(orbit.items()):
         c.point((a, b), r=2.2)

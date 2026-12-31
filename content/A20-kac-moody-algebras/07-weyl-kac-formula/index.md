@@ -2,7 +2,7 @@
 title: The Weyl-Kac character formula
 ---
 
-Weyl's character formula writes the character of an irreducible module of a simple Lie algebra as a quotient of two sums over the Weyl group. Kac proved in 1974 that the same formula holds for the modules $L(\Lambda)$ with $\Lambda \in P_+$ over a symmetrizable Kac-Moody algebra, although the Weyl group is now infinite. For the trivial module the formula becomes an identity between an infinite product over the positive roots and a sum over $W$ with few terms. This chapter proves the formula with the Casimir operator, draws from it the root multiplicities, the Gabber-Kac theorem on the Serre relations, and the principal specialization.
+Weyl's character formula writes the character of an irreducible module of a simple Lie algebra as a quotient of two sums over the Weyl group. In 1974 Kac stated that the same formula holds for the modules $L(\Lambda)$ with $\Lambda \in P_+$ over a symmetrizable Kac-Moody algebra, although the Weyl group is now infinite. For the trivial module the formula becomes an identity between an infinite product over the positive roots and a sum over $W$ with few terms. This chapter proves the formula with the Casimir operator, draws from it the root multiplicities, the Gabber-Kac theorem on the Serre relations, and the principal specialization.
 
 ::: figure fig:wkch-opening {fig=a20-wkch-opening width=0.8}
 The degrees $(a, b)$ with $a + b \le 12$. The small grey dots are the positive roots, one for each factor of the product. The black dots are the terms of the sum, with their signs. They lie on the parabola $(a - b)^2 = a + b$.

@@ -25,7 +25,7 @@ where $[f]_{-\beta}$ is the coefficient of $e^{-\beta}$. The product is finite, 
 
 Take $A = \begin{pmatrix} 2 & -3 \\ -3 & 2 \end{pmatrix}$ and write $(a, b)$ for $a\alpha_1 + b\alpha_2$. By words in $r_1, r_2$, the terms of the sum up to height $14$ are
 $$ 1 - e^{-(1, 0)} - e^{-(0, 1)} + e^{-(4, 1)} + e^{-(1, 4)} ; $$
-the next one is $-e^{-(4, 12)}$. Put $x = e^{-\alpha_1}$ and $y = e^{-\alpha_2}$.
+the next ones are $-e^{-(12, 4)}$ and $-e^{-(4, 12)}$, of height $16$. Put $x = e^{-\alpha_1}$ and $y = e^{-\alpha_2}$.
 
 - $(1, 1)$: $(1 - x)(1 - y)$ has the coefficient $1$ at $xy$, so $m(1, 1) = 1$.
 - $(2, 2)$: the roots below are $(1, 0)$, $(0, 1)$, $(1, 1)$, $(1, 2)$, $(2, 1)$, all of multiplicity $1$. The sets of them with the sum $(2, 2)$ are $\{(1, 0), (1, 2)\}$, $\{(0, 1), (2, 1)\}$ and $\{(1, 0), (0, 1), (1, 1)\}$. So the coefficient is $1 + 1 - 1 = 1$, and $m(2, 2) = 1$.

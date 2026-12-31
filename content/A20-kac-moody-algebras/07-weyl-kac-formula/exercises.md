@@ -37,7 +37,7 @@ Let $\Lambda \in P_+$, and write $w \cdot \Lambda = w(\Lambda + \rho) - \rho$. S
 :::
 
 ::: exercise exr:wkch-lambda-one {level=2}
-For $\widehat{\mathfrak{sl}}_2$ and $\Lambda = \Lambda_1$, find the four exponents $\Lambda_1 + \rho - w(\Lambda_1 + \rho)$ with $\ell(w) \le 2$. Use @eq:wkch-kostant to find $\dim L(\Lambda_1)_{\Lambda_1 - (a, b)}$ for $(a, b) = (0, 2), (1, 1), (1, 2), (2, 2), (2, 3)$.
+For $\widehat{\mathfrak{sl}}_2$ and $\Lambda = \Lambda_1$, find the four exponents $\Lambda_1 + \rho - w(\Lambda_1 + \rho)$ with $1 \le \ell(w) \le 2$. Use @eq:wkch-kostant to find $\dim L(\Lambda_1)_{\Lambda_1 - (a, b)}$ for $(a, b) = (0, 2), (1, 1), (1, 2), (2, 2), (2, 3)$.
 :::
 
 ::: exercise exr:wkch-tensor {level=2}

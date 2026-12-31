@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.12pt" height="241.27pt" viewBox="0 0 332.12 241.27">
-<!-- figure a20-wkch-principal from figs/A20/a20-wkch-principal.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a20-wkch-principal", "source": "figs/A20/a20-wkch-principal.py", "function": "draw", "labels": [], "sha256": "82fe45a166f4385f297f4efe2a0c52468774fa669fdb99bcea6f56b4ababc024", "alt": "Numbers at the points (a, b) with a + b at most 8: the dimensions of the weight spaces of the basic module of affine sl2. Thin lines separate the diagonals a + b = k. Below each diagonal its sum is written: 1, 1, 1, 2, 2, 3, 4, 5, 6 for k = 0 to 8. These are the numbers of partitions of k into odd parts."}</metadata>
+<!-- figure a20-wkch-principal from figs/A20/a20-wkch-principal.py, function draw; fig:wkch-principal -->
+<metadata id="m3-figure">{"name": "a20-wkch-principal", "source": "figs/A20/a20-wkch-principal.py", "function": "draw", "labels": ["fig:wkch-principal"], "sha256": "82fe45a166f4385f297f4efe2a0c52468774fa669fdb99bcea6f56b4ababc024", "alt": "Numbers at the points (a, b) with a + b at most 8: the dimensions of the weight spaces of the basic module of affine sl2. Thin lines separate the diagonals a + b = k. Below each diagonal its sum is written: 1, 1, 1, 2, 2, 3, 4, 5, 6 for k = 0 to 8. These are the numbers of partitions of k into odd parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

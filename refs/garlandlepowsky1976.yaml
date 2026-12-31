@@ -9,4 +9,4 @@ year: 1976
 pages: 37-76
 doi: 10.1007/BF01418970
 open: false
-note: Computes the homology of the negative part with coefficients in an integrable highest weight module, and deduces the Weyl-Kac character formula and the Macdonald identities.
+note: Not opened; the data are from Crossref. Kostant (arXiv math/0309232, Section 3) cites its Theorem 8.5 for the homology of a nilradical of a Kac-Moody algebra with values in a module, and Heckenberger and Kolb 2007 cite it for symmetrizable algebras.

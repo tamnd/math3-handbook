@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.3pt" height="241.27pt" viewBox="0 0 241.3 241.27">
-<!-- figure a20-wkch-radical from figs/A20/a20-wkch-radical.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a20-wkch-radical", "source": "figs/A20/a20-wkch-radical.py", "function": "draw", "labels": [], "sha256": "657d521ba334d29b46af78ce24bb10945e615c7b492fca08e823761db33c7baf", "alt": "A grid of degrees (a, b) with a and b from 0 to 7. Open dots mark degrees where the free Lie algebra is not zero and the radical is zero. Filled dots mark degrees where the radical is not zero. The two lowest filled dots are (4, 1) and (1, 4), the degrees of the Serre elements. A curve through (1, 0), (4, 1) and its mirror through (0, 1), (1, 4) is the set where the squared length equals 2(rho | beta)."}</metadata>
+<!-- figure a20-wkch-radical from figs/A20/a20-wkch-radical.py, function draw; fig:wkch-radical -->
+<metadata id="m3-figure">{"name": "a20-wkch-radical", "source": "figs/A20/a20-wkch-radical.py", "function": "draw", "labels": ["fig:wkch-radical"], "sha256": "657d521ba334d29b46af78ce24bb10945e615c7b492fca08e823761db33c7baf", "alt": "A grid of degrees (a, b) with a and b from 0 to 7. Open dots mark degrees where the free Lie algebra is not zero and the radical is zero. Filled dots mark degrees where the radical is not zero. The two lowest filled dots are (4, 1) and (1, 4), the degrees of the Serre elements. A curve through (1, 0), (4, 1) and its mirror through (0, 1), (1, 4) is the set where the squared length equals 2(rho | beta)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

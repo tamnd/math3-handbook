@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.7pt" height="255.67pt" viewBox="0 0 255.7 255.67">
-<!-- figure a20-wkch-table from figs/A20/a20-wkch-table.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a20-wkch-table", "source": "figs/A20/a20-wkch-table.py", "function": "draw", "labels": [], "sha256": "d28c1ad5b0797b78177299b99952cc622a9b6c311b057679b1d5b93bf86570a0", "alt": "A grid of degrees (a, b) with a + b at most 14. At each root a number gives its multiplicity. The numbers are symmetric in the diagonal and grow along it: 1, 1, 3, 6, 16, 39, 107. They fill a wedge around the diagonal between the slopes 0.38 and 2.62. The real roots (1, 0), (0, 1), (1, 3), (3, 1), (3, 8) and (8, 3) are marked in colour."}</metadata>
+<!-- figure a20-wkch-table from figs/A20/a20-wkch-table.py, function draw; fig:wkch-table -->
+<metadata id="m3-figure">{"name": "a20-wkch-table", "source": "figs/A20/a20-wkch-table.py", "function": "draw", "labels": ["fig:wkch-table"], "sha256": "d28c1ad5b0797b78177299b99952cc622a9b6c311b057679b1d5b93bf86570a0", "alt": "A grid of degrees (a, b) with a + b at most 14. At each root a number gives its multiplicity. The numbers are symmetric in the diagonal and grow along it: 1, 1, 3, 6, 16, 39, 107. They fill a wedge around the diagonal between the slopes 0.38 and 2.62. The real roots (1, 0), (0, 1), (1, 3), (3, 1), (3, 8) and (8, 3) are marked in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
