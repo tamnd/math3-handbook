@@ -2336,6 +2336,8 @@ symbols:
         meaning: 'the number \varepsilon^2/2 - \varepsilon^3/3 in the bounds on k'
       - scope: D6/01-partitions-tableaux
         meaning: 'the map that removes a cell from a partition in all possible ways'
+      - scope: G25/02-desargues-coordinates
+        meaning: 'a division ring, often the opposite ring of the kernel K'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -3398,6 +3400,8 @@ symbols:
       - scope: F8/13-o-minimality
         meaning: 'the graph of the function f, as \Gamma(f)'
         concept: graph-of-function
+      - scope: G25/02-desargues-coordinates
+        meaning: 'the collineations that fix each point of the line l and each line through the point C, as \Gamma(C, l)'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -4628,6 +4632,8 @@ symbols:
         concept: tube-domain
       - scope: N24/12-numerical-methods
         meaning: 'the rule with N equal steps for a function with the period 2\pi, as T_N f'
+      - scope: G25/02-desargues-coordinates
+        meaning: 'the group of the translations with the centre C, as T_C'
   - latex: 'R_{.}'
     meaning: the Taylor remainder f - T_n of order n, as R_n
     concept: taylor-remainder
@@ -8454,6 +8460,8 @@ symbols:
         meaning: 'the period of a season; also the time to collapse or to extinction'
       - scope: F12/04-archimedes-and-apollonius
         meaning: 'the area of the triangle inscribed in a segment of a parabola'
+      - scope: G25/02-desargues-coordinates
+        meaning: the group of the elations with a given axis, with the identity, written additively
   - latex: 'c'
     meaning: the cosine of a Givens rotation
     concept: givens-rotation
@@ -12415,6 +12423,9 @@ symbols:
         concept: compact-operator
       - scope: C23/01-single-population
         meaning: 'the carrying capacity of a population'
+      - scope: G25/02-desargues-coordinates
+        meaning: the kernel of the translation group of a plane
+        concept: kernel-of-translations
   # F5 Computability, Chapters 7 and 8
   - latex: '\mathrm{Tot}'
     meaning: the indices of total functions, the e with phi_e total
@@ -25563,6 +25574,10 @@ symbols:
     meaning: 'the companion matrix of the controller form of a single-input pair, with ones above the diagonal'
     concept: controller-canonical-form
     volume: C24
+  # G25 Incidence Geometry and Buildings, Chapter 2
+  - latex: 'm^*'
+    meaning: the points of a line m that are not on a given second line
+    volume: G25
   # D6 Algebraic Combinatorics, Chapter 2
   - latex: '\Lambda^{.}'
     meaning: 'the part of degree n of the ring of symmetric functions, as \Lambda^n'
