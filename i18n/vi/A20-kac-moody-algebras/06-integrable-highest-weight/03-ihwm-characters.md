@@ -1,7 +1,7 @@
 ---
 title: "Đặc trưng"
 source: content/A20-kac-moody-algebras/06-integrable-highest-weight/03-ihwm-characters.md
-source_hash: "00e9b191"
+source_hash: "87923b5a"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ \operatorname{ch} V = \sum_{\lambda} (\dim V_\lambda)\, e^\lambda \in \mathca
 
 Với một môđun có chiều hữu hạn trên một đại số nửa đơn, đây là đặc trưng của @def:wchf-formal-character. Nếu $U \subseteq V$ là một môđun con, thì $\dim V_\lambda = \dim U_\lambda + \dim (V/U)_\lambda$ với mỗi $\lambda$ theo @lem:kmal-weight-parts, nên $\operatorname{ch} V = \operatorname{ch} U + \operatorname{ch} V/U$.
 
-*Tích vô hạn.* Cho $x_t = 1 + y_t$ ($t \in T$) với mỗi $y_t$ có giá nằm trong $-(Q_+ \setminus \{0\})$, và giả sử rằng với mỗi $\gamma \in Q_+$ chỉ có hữu hạn $y_t$ có một số hạng $e^{-\beta}$ với $\beta \le \gamma$. Khi đó $\prod_t x_t$ được xác định: hệ số của $e^{-\gamma}$ trong nó là hệ số đó trong tích hữu hạn của các $x_t$ này, vì các nhân tử khác không làm thay đổi hệ số đó.
+*Tích vô hạn.* Cho $x_t = 1 + y_t$ ($t \in T$) với mỗi $y_t$ có giá nằm trong $-(Q_+ \setminus \{0\})$, và giả sử rằng với mỗi $\gamma \in Q_+$ chỉ có hữu hạn $y_t$ có một số hạng $e^{-\beta}$ với $\beta \le \gamma$. Khi đó $\prod_t x_t$ được xác định: hệ số của $e^{-\gamma}$ trong nó là hệ số đó trong tích hữu hạn của các $x_t$ này, vì các nhân tử còn lại không làm thay đổi hệ số đó.
 
 Với $\alpha \in Q_+ \setminus \{0\}$, $1 - e^{-\alpha}$ có nghịch đảo $\sum_{k \ge 0} e^{-k\alpha}$, và chỉ có hữu hạn nghiệm dương $\le \gamma$. Vậy tích trong phát biểu tiếp theo được xác định. Số mũ $\operatorname{mult}\alpha = \dim \mathfrak{g}_\alpha$ của nó bằng $1$ với một nghiệm thực (@prop:rirt-real), nhưng với một nghiệm ảo nó có thể lớn hơn.
 
@@ -60,7 +60,7 @@ Cho $V$ thuộc $\mathcal{O}$ và $\lambda \in \mathfrak{h}^*$.
 
 1. Có các môđun con $0 = V_0 \subseteq V_1 \subseteq \dots \subseteq V_t = V$ và một tập $J \subseteq \{1, \dots, t\}$ sao cho $V_j / V_{j-1} \cong L(\mu_j)$ với $\mu_j \ge \lambda$ khi $j \in J$, và $(V_j / V_{j-1})_\mu = 0$ với mọi $\mu \ge \lambda$ khi $j \notin J$.
 2. Với $\mu \ge \lambda$, số các $j \in J$ với $\mu_j = \mu$ chỉ phụ thuộc vào $V$ và $\mu$, không phụ thuộc vào bộ lọc và không phụ thuộc vào $\lambda$. Ta gọi số đó là *bội* $[V : L(\mu)]$.
-3. $\dim V_\nu = \sum_\mu [V : L(\mu)] \dim L(\mu)_\nu$ với mỗi $\nu$, với hữu hạn số hạng khác không. Vậy $\operatorname{ch} V = \sum_\mu [V : L(\mu)] \operatorname{ch} L(\mu)$, một tổng hữu hạn ở mỗi hệ số.
+3. $\dim V_\nu = \sum_\mu [V : L(\mu)] \dim L(\mu)_\nu$ với mỗi $\nu$, và chỉ có hữu hạn số hạng khác không. Vậy $\operatorname{ch} V = \sum_\mu [V : L(\mu)] \operatorname{ch} L(\mu)$, một tổng hữu hạn ở mỗi hệ số.
 4. Nếu $U \subseteq V$ là một môđun con, thì $[V : L(\mu)] = [U : L(\mu)] + [V/U : L(\mu)]$ với mỗi $\mu$.
 :::
 
@@ -71,7 +71,7 @@ Cho $a(V) > 0$. Chọn một trọng $\mu \ge \lambda$ của $V$ cực đại đ
 
 *Phần 2.* Cố định một bộ lọc cho $\lambda$, và cho $n_\mu$ là số các $j \in J$ với $\mu_j = \mu$. Với mỗi trọng $\nu \ge \lambda$ các số chiều cộng lại dọc theo bộ lọc, và các nhân tử với $j \notin J$ cho $0$. Vậy
 $$ \dim V_\nu = \sum_{\mu \ge \nu} n_\mu \dim L(\mu)_\nu \qquad (\nu \ge \lambda) . $$
-Vì $\dim L(\mu)_\mu = 1$, phương trình cho $\nu$ cho $n_\nu = \dim V_\nu - \sum_{\mu > \nu} n_\mu \dim L(\mu)_\nu$. Đi xuống từ các trọng cực đại, điều này xác định mọi $n_\mu$ qua các số chiều của các $V_\nu$.
+Vì $\dim L(\mu)_\mu = 1$, phương trình cho $\nu$ cho $n_\nu = \dim V_\nu - \sum_{\mu > \nu} n_\mu \dim L(\mu)_\nu$. Đi xuống từ các trọng cực đại đối với thứ tự, điều này xác định mọi $n_\mu$ qua các số chiều của các $V_\nu$.
 
 Nếu $\lambda' \le \lambda$, thì một bộ lọc cho $\lambda'$ là một bộ lọc cho $\lambda$ sau khi ta bỏ khỏi $J$ mỗi $j$ với $\mu_j \not\ge \lambda$. Vậy $\lambda$ và $\lambda'$ cho cùng các $n_\mu$. Hai trọng $\lambda_1, \lambda_2 \le \mu$ có cận dưới chung $\lambda_1 + \lambda_2 - \mu$, nên chúng cũng cho cùng $n_\mu$.
 

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Phạm trù $\mathcal{O}$ gồm các môđun có một phân tích trọng, các không gian trọng có chiều hữu hạn, và các trọng nằm trong hữu hạn nón $D(\lambda)$ (@def:ihwm-category-o). Các môđun của nó là môđun hạn chế, nên $\Omega$ tác động lên chúng khi $A$ đối xứng hóa được.
-- $M(\Lambda)$ là môđun tự do hạng $1$ trên $U(\mathfrak{n}_-)$, và các $L(\Lambda)$ là các môđun bất khả quy của $\mathcal{O}$ (@prop:ihwm-verma). Các tự đồng cấu của $L(\Lambda)$ là các vô hướng, và các vectơ duy nhất của nó bị mọi $e_i$ triệt tiêu là các bội của $v$ (@prop:ihwm-schur).
+- $M(\Lambda)$ là môđun tự do hạng $1$ trên $U(\mathfrak{n}_-)$, và các $L(\Lambda)$ là các môđun bất khả quy của $\mathcal{O}$ (@prop:ihwm-verma). Các tự đồng cấu của $L(\Lambda)$ là các vô hướng, và các vectơ của nó bị mọi $e_i$ triệt tiêu chỉ là các bội của $v$ (@prop:ihwm-schur).
 - Đặc trưng là các tổng hình thức trong $\mathcal{E}$, không phải là hàm. $\operatorname{ch} M(\Lambda) = e^\Lambda \prod_{\alpha > 0} (1 - e^{-\alpha})^{-\operatorname{mult}\alpha}$ (@prop:ihwm-verma-character). Xuống đến một trọng bất kỳ, một môđun thuộc $\mathcal{O}$ có một bộ lọc với các nhân tử $L(\mu)$, và các bội $[V : L(\mu)]$ được xác định tốt (@lem:ihwm-local-series).
 - Một môđun là khả tích nếu $\mathfrak{h}$ tác động qua các trọng và mọi $e_i$, $f_i$ tác động lũy linh địa phương (@def:ihwm-integrable). Khi đó các trọng nằm trong $P$, và $W$ giữ nguyên các bội (@prop:ihwm-weyl-invariance).
 - Với mọi ma trận Cartan suy rộng, $L(\Lambda)$ khả tích khi và chỉ khi $\Lambda \in P_+$, khi và chỉ khi $f_i^{\langle \Lambda, \alpha_i^\vee \rangle + 1} v = 0$ với mọi $i$ (@thm:ihwm-integrable).
@@ -30,7 +30,7 @@ reviewed_by: ""
 | $\operatorname{ch} V$ | đặc trưng của một môđun thuộc $\mathcal{O}$ | @sec:ihwm-characters |
 | $K(\beta)$ | hàm phân hoạch có tính đến các bội | @sec:ihwm-characters |
 | $[V : L(\mu)]$ | bội của nhân tử $L(\mu)$ | @sec:ihwm-characters |
-| $\mathfrak{s}_i$ | bản sao của $\mathfrak{sl}_2$ sinh bởi $e_i$, $\alpha_i^\vee$, $f_i$ | @sec:ihwm-integrable |
+| $\mathfrak{s}_i$ | bản sao của $\mathfrak{sl}_2$ là bao tuyến tính của $e_i$, $\alpha_i^\vee$, $f_i$ | @sec:ihwm-integrable |
 | $P$, $P_+$ | các trọng nguyên và các trọng trội | @sec:ihwm-integrable |
 | $P(\Lambda)$ | tập các trọng của $L(\Lambda)$ | @sec:ihwm-dominant |
 | $S_\mu$ | các vectơ có trọng $\mu$ bị mọi $e_i$ triệt tiêu | @sec:ihwm-reducibility |

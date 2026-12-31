@@ -12,7 +12,7 @@ Trong mục này $A$ là ma trận không phân tích được kiểu afin với
 
 Cho $\Lambda \in P_+$ với $m_i = \langle \Lambda, \alpha_i^\vee \rangle$, và cho $P(\Lambda)$ là tập các trọng của $L(\Lambda)$. Mức của $\Lambda$ là $k = \sum_i a_i^\vee m_i \ge 0$. Các nghiệm có mức $0$, nên mọi phần tử của $P(\Lambda)$ có mức $k$. Vì $\langle \delta, \alpha_i^\vee \rangle = 0$, $W$ giữ cố định $\delta$.
 
-## Mức không
+## Mức 0
 
 Nếu $k = 0$, thì mọi $m_i = 0$, nên mỗi $f_i$ triệt tiêu $v$ theo @thm:ihwm-integrable, và $L(\Lambda) = \mathbb{C}v$. Ngoài ra $\Lambda = (\langle \Lambda, d \rangle / a_0)\delta$. Vậy ở mức $0$ các môđun khả tích $L(\Lambda)$ có chiều $1$. Từ nay $k > 0$.
 
@@ -64,7 +64,7 @@ Theo định nghĩa, một trọng $\lambda \in P(\Lambda)$ là một **trọng 
 
 Vậy $P(\Lambda)$ là hợp rời của các dây $\lambda - n\delta$ ($n \ge 0$) dưới các trọng cực đại $\lambda$. Vì $W$ giữ cố định $\delta$, nó hoán vị các trọng cực đại, nên mỗi trọng cực đại nằm trong quỹ đạo của một trọng cực đại trội.
 
-Chỉ có hữu hạn trọng cực đại trội. Với một trọng như vậy, $\lambda$, các số nguyên $\langle \lambda, \alpha_j^\vee \rangle \ge 0$ thỏa mãn $\sum_j a_j^\vee \langle \lambda, \alpha_j^\vee \rangle = k$, nên chúng tạo thành một trong hữu hạn bộ số. Nếu $\lambda'$ có cùng bộ số đó, thì $\lambda - \lambda' = \sum_j c_j \alpha_j$ với $c \in \mathbb{Z}^{\ell + 1}$, vì cả hai đều nằm trong $\Lambda - Q_+$, và $Ac = 0$. Các nhãn sinh ra hạt nhân của $A$ và có ước chung lớn nhất bằng $1$, nên $\lambda - \lambda' \in \mathbb{Z}\delta$, và $\lambda = \lambda'$ vì cả hai đều là trọng trên cùng của các dây. Với $A$ không xoắn, điều này phù hợp với phần 3 của @prop:afla-weights.
+Chỉ có hữu hạn trọng cực đại trội. Với một trọng như vậy, $\lambda$, các số nguyên $\langle \lambda, \alpha_j^\vee \rangle \ge 0$ thỏa mãn $\sum_j a_j^\vee \langle \lambda, \alpha_j^\vee \rangle = k$, nên chúng tạo thành một trong hữu hạn bộ số. Nếu $\lambda'$ có cùng bộ số đó, thì $\lambda - \lambda' = \sum_j c_j \alpha_j$ với $c \in \mathbb{Z}^{\ell + 1}$, vì cả hai đều nằm trong $\Lambda - Q_+$, và $Ac = 0$. Hạt nhân của $A$ là bao tuyến tính của các nhãn, và các nhãn có ước chung lớn nhất bằng $1$, nên $\lambda - \lambda' \in \mathbb{Z}\delta$, và $\lambda = \lambda'$ vì cả hai đều là trọng trên cùng của các dây. Với $A$ không xoắn, điều này phù hợp với phần 3 của @prop:afla-weights.
 
 ::: example ex:ihwm-weights-affine (Các trọng của ba môđun của $\widehat{\mathfrak{sl}}_2$)
 Lấy $(2, -2; -2, 2)$ với các chỉ số $0, 1$, nên $\delta = \alpha_0 + \alpha_1$, và dạng chuẩn hóa. Theo @eq:ivbf-light-cone, $|\Lambda_0 + m\alpha_1 - n\delta|^2 = 2m^2 - 2n$.

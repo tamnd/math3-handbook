@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một đại số Lie đơn có chiều hữu hạn có một môđun bất khả quy có chiều hữu hạn cho mỗi trọng trội. Với một đại số Kac-Moody có chiều vô hạn, các môđun hữu ích là vô hạn chiều. Chương này nghiên cứu các môđun $L(\Lambda)$ mà trên đó mỗi $e_i$ và mỗi $f_i$ tác động lũy linh địa phương, sao cho mỗi bản sao của $\mathfrak{sl}_2$ thấy một tổng của các môđun có chiều hữu hạn. Với $A$ đối xứng hóa được, ta chứng minh tính khả quy hoàn toàn và tìm một dạng Hermite xác định dương trên mỗi môđun $L(\Lambda)$ như vậy có trọng cao nhất thực.
+Một đại số Lie đơn có chiều hữu hạn có một môđun bất khả quy có chiều hữu hạn cho mỗi trọng trội. Với một đại số Kac-Moody có chiều vô hạn, các môđun hữu ích có chiều vô hạn. Chương này nghiên cứu các môđun $L(\Lambda)$ mà trên đó mỗi $e_i$ và mỗi $f_i$ tác động lũy linh địa phương, sao cho mỗi bản sao của $\mathfrak{sl}_2$ thấy một tổng của các môđun có chiều hữu hạn. Với $A$ đối xứng hóa được, ta chứng minh tính khả quy hoàn toàn và tìm một dạng Hermite xác định dương trên mỗi môđun $L(\Lambda)$ như vậy có trọng cao nhất thực.
 
 ::: figure fig:ihwm-opening {fig=a20-ihwm-opening width=0.85}
 Các trọng $\Lambda_0 + m\alpha_1 - n\delta$ của môđun $L(\Lambda_0)$ của $\widehat{\mathfrak{sl}}_2$ với $n \le 4$, tại các điểm $(m, -n)$, cùng với các bội của chúng. Các trọng lấp đầy miền dưới parabol $n = m^2$.

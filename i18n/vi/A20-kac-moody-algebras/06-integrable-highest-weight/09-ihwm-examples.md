@@ -14,7 +14,7 @@ Như trong @sec:ihwm-opening, $A$ có các chỉ số $0, 1$, và $\Lambda_1 = \
 
 Chương trình `examples/A20/hwmodule` dựng $L(\Lambda)$ theo từng bậc, theo thứ tự của chiều cao $a + b$. Nó dùng quy tắc của @sec:ihwm-opening: một vectơ có trọng $\lambda \ne \Lambda$ bằng $0$ khi và chỉ khi mọi $e_i$ triệt tiêu nó (@prop:ihwm-schur). Vậy nó lưu một vectơ bằng các vectơ $e_0 u$ và $e_1 u$, ở bậc cao hơn một bậc. Theo @lem:ivbf-generated, bậc $(a, b)$ là bao tuyến tính của các $f_0 u$ với $u$ ở bậc $(a - 1, b)$ và các $f_1 u$ với $u$ ở bậc $(a, b - 1)$. Quy tắc $e_i f_j = f_j e_i + \delta_{ij}\alpha_i^\vee$ cho các ảnh của chúng, và đại số tuyến tính trên $\mathbb{Q}$ cho một cơ sở. Cùng các dữ liệu đó cho dạng $H$ của @prop:ihwm-contravariant, qua $H(f_j u, w) = H(u, e_j w)$. Các phép kiểm thử kiểm tra các bảng dưới đây, tính đối xứng của @cor:ihwm-dominant-orbit, và việc mọi ma trận Gram đều xác định dương, như @thm:ihwm-unitary khẳng định.
 
-## Môđun của trọng Lambda không
+## Môđun của trọng $\Lambda_0$
 
 Các trọng là các $\Lambda_0 + m\alpha_1 - n\delta$ với $n \ge m^2$ (@ex:ihwm-weights-affine). Chương trình cho các bội sau:
 

@@ -23,7 +23,7 @@ Mỗi giá trị $\langle \mu + \nu + 2\rho, \alpha_j^\vee \rangle$ là một s�
 :::
 
 ::: theorem thm:ihwm-complete-reducibility (Tính khả quy hoàn toàn) {lean="none: planned for Math3/A20/Ch06Integrable.lean, which is not written yet"}
-Cho $A$ đối xứng hóa được, và cho $V$ là một môđun khả tích thuộc $\mathcal{O}$. Với mỗi $\mu$ cho $S_\mu$ là không gian các $u \in V_\mu$ với $e_i u = 0$ với mọi $i$. Khi đó
+Cho $A$ đối xứng hóa được, và cho $V$ là một môđun khả tích thuộc $\mathcal{O}$. Với mỗi $\mu$ cho $S_\mu$ là không gian các $u \in V_\mu$ sao cho $e_i u = 0$ với mọi $i$. Khi đó
 $$ V \cong \bigoplus_{\mu \in P_+} L(\mu)^{\oplus \dim S_\mu} . $$
 :::
 
@@ -65,5 +65,5 @@ Với $\widehat{\mathfrak{sl}}_2$, viết các trọng của $L(\Lambda_0) \otim
 ::: check chk:ihwm-reducibility
 
 1. Trong Bước 3, vì sao $u \in S_\mu$ kéo theo $u \in V'$?
-2. Chỉ ra rằng $L(\Lambda) \otimes L(\Lambda')$ có một vectơ $u \ne 0$ có trọng $\Lambda + \Lambda'$ với $e_i u = 0$ với mọi $i$.
+2. Chỉ ra rằng $L(\Lambda) \otimes L(\Lambda')$ có một vectơ $u \ne 0$ có trọng $\Lambda + \Lambda'$ sao cho $e_i u = 0$ với mọi $i$.
 :::

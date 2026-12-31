@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:ihwm-characters
 
 1. Tích là $\sum_{a, b \ge 0} e^{-a\alpha_0 - b\alpha_1}$, với mọi hệ số bằng $1$. Đến chiều cao $2$, tích là $1 + e^{-\alpha_0} + e^{-\alpha_1} + e^{-2\alpha_0} + e^{-\alpha_0 - \alpha_1} + e^{-2\alpha_1}$. Bảng có $K(1, 1) = 2$, vì $\delta = \alpha_0 + \alpha_1$ cũng là một nghiệm.
-2. Tích là một tổng hình thức được định nghĩa tốt: một tập $S$ các số mũ $n$ với $\sum_{n \in S} (-\alpha_1 + n\delta) = \mu$ có số phần tử $|S|$ được xác định bởi $\mu$, và chỉ có hữu hạn tập như vậy. Số hạng $e^{\mu_n}$ với $\mu_n = n\alpha_0 + (n - 1)\alpha_1$ có hệ số $1$. Nếu vô hạn $\mu_n$ nằm trong cùng một nón $D(\lambda_j)$, thì $\operatorname{ht}(\lambda_j - \mu_1) \ge \operatorname{ht}(\mu_n - \mu_1) = 2n - 2$ với các $n$ này, điều này không thể xảy ra. Một hợp hữu hạn các nón chứa mọi $\mu_n$ sẽ chứa vô hạn $\mu_n$ trong cùng một nón. Vậy giá không nằm trong hợp hữu hạn nào của các nón.
+2. Tích là một tổng hình thức xác định tốt: một tập $S$ các số mũ $n$ với $\sum_{n \in S} (-\alpha_1 + n\delta) = \mu$ có số phần tử $|S|$ được xác định bởi $\mu$, và chỉ có hữu hạn tập như vậy. Số hạng $e^{\mu_n}$ với $\mu_n = n\alpha_0 + (n - 1)\alpha_1$ có hệ số $1$. Nếu vô hạn $\mu_n$ nằm trong cùng một nón $D(\lambda_j)$, thì $\operatorname{ht}(\lambda_j - \mu_1) \ge \operatorname{ht}(\mu_n - \mu_1) = 2n - 2$ với các $n$ này, điều này không thể xảy ra. Một hợp hữu hạn các nón chứa mọi $\mu_n$ sẽ chứa vô hạn $\mu_n$ trong cùng một nón. Vậy giá không nằm trong hợp hữu hạn nào của các nón.
 :::
 
 ::: answer chk:ihwm-integrable
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:ihwm-dominant
 
-1. Ở đây $\langle \Lambda, \alpha_0^\vee \rangle = 2$ và $\langle \Lambda, \alpha_1^\vee \rangle = 1$. Theo @thm:ihwm-integrable, $f_0^k v = 0$ đúng khi $k \ge 3$, và $f_1^k v = 0$ đúng khi $k \ge 2$.
+1. Ở đây $\langle \Lambda, \alpha_0^\vee \rangle = 2$ và $\langle \Lambda, \alpha_1^\vee \rangle = 1$. Theo @thm:ihwm-integrable, $f_0^k v = 0$ khi và chỉ khi $k \ge 3$, và $f_1^k v = 0$ khi và chỉ khi $k \ge 2$.
 2. Trong các tọa độ $(m, n)$, $\Lambda_0 - 2\delta = (0, 2)$. Khi đó $r_1(0, 2) = (0, 2)$ và $r_0(0, 2) = (1, 3)$, tức là $\Lambda_0 + \alpha_1 - 3\delta$. Đó là một trọng, vì $r_0 r_1 \in W$ và $\Lambda_0 - 2\delta$ là một trọng.
 :::
 
@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:ihwm-examples
 
-1. Ở đây $\langle 2\Lambda_0, \alpha_0^\vee \rangle = 2$ và $f_1 v = 0$. Bậc $(1, 0)$ được sinh bởi $f_0 v$, và $e_0 f_0 v = 2v$, nên số chiều của nó là $1$. Bậc $(2, 0)$ được sinh bởi $f_0^2 v$, với $e_0 f_0^2 v = 2 f_0 (2 - 1) v = 2 f_0 v \ne 0$, nên số chiều của nó là $1$. Trong bậc $(1, 1)$, $f_0 f_1 v = 0$ và $e_1 f_1 f_0 v = \langle 2\Lambda_0 - \alpha_0, \alpha_1^\vee \rangle f_0 v = 2 f_0 v$. Vậy số chiều của nó là $1$.
+1. Ở đây $\langle 2\Lambda_0, \alpha_0^\vee \rangle = 2$ và $f_1 v = 0$. Bậc $(1, 0)$ là bao tuyến tính của $f_0 v$, và $e_0 f_0 v = 2v$, nên số chiều của nó là $1$. Bậc $(2, 0)$ là bao tuyến tính của $f_0^2 v$, với $e_0 f_0^2 v = 2 f_0 (2 - 1) v = 2 f_0 v \ne 0$, nên số chiều của nó là $1$. Trong bậc $(1, 1)$, $f_0 f_1 v = 0$ và $e_1 f_1 f_0 v = \langle 2\Lambda_0 - \alpha_0, \alpha_1^\vee \rangle f_0 v = 2 f_0 v$. Vậy số chiều của nó là $1$.
 2. $\Lambda_0 + \Lambda_1 - \alpha_1 - \delta = \Lambda - \alpha_0 - 2\alpha_1$ là bậc $(1, 2)$. Nó bằng $r_1(\Lambda - \delta)$, vì $\langle \Lambda - \delta, \alpha_1^\vee \rangle = 1$, và $\Lambda - \delta$ là một trọng theo @prop:ihwm-weights. Vậy nó là một trọng, với bội $2$.
 :::
 
@@ -71,7 +71,7 @@ Một trọng $\lambda$ là cực đại nếu $\lambda + \delta$ không phải 
 :::
 
 ::: solution exr:ihwm-trivial
-Cho $v$ là vectơ trọng cao nhất của $L(0)$. Với mọi $i$ và $j$, $e_j f_i v = f_i e_j v + \delta_{ij} \alpha_i^\vee v = \delta_{ij} \langle 0, \alpha_i^\vee \rangle v = 0$. Vậy $f_i v$ bị mọi $e_j$ triệt tiêu, và phần 2 của @prop:ihwm-schur cho $f_i v \in \mathbb{C}v$. Trọng của nó là $-\alpha_i \ne 0$, nên $f_i v = 0$. Theo @lem:ivbf-generated, các từ $f_{i_1} \cdots f_{i_k} v$ sinh ra $L(0)$, nên $L(0) = \mathbb{C}v$. Trên đó $\mathfrak{h}$ tác động bằng $0$ và mọi $e_i$, $f_i$ tác động bằng $0$. Vì các phần tử này sinh ra $\mathfrak{g}$, $L(0)$ là môđun tầm thường.
+Cho $v$ là vectơ trọng cao nhất của $L(0)$. Với mọi $i$ và $j$, $e_j f_i v = f_i e_j v + \delta_{ij} \alpha_i^\vee v = \delta_{ij} \langle 0, \alpha_i^\vee \rangle v = 0$. Vậy $f_i v$ bị mọi $e_j$ triệt tiêu, và phần 2 của @prop:ihwm-schur cho $f_i v \in \mathbb{C}v$. Trọng của nó là $-\alpha_i \ne 0$, nên $f_i v = 0$. Theo @lem:ivbf-generated, bao tuyến tính của các từ $f_{i_1} \cdots f_{i_k} v$ là $L(0)$, nên $L(0) = \mathbb{C}v$. Trên đó $\mathfrak{h}$ tác động bằng $0$ và mọi $e_i$, $f_i$ tác động bằng $0$. Vì các phần tử này sinh ra $\mathfrak{g}$, $L(0)$ là môđun tầm thường.
 :::
 
 ::: solution exr:ihwm-integrable-quotient
@@ -85,7 +85,7 @@ Phần tử $h \in \mathfrak{h}$ tác động lên $u \otimes w$ với $u \in V_
 ::: solution exr:ihwm-verma-not-integrable
 Phần tử $f_i^k$ là một đơn thức khác không của $U(\mathfrak{n}_-)$ theo @thm:pbw-theorem. Vậy $f_i^k v_\Lambda \ne 0$ với mọi $k$ theo phần 1 của @prop:ihwm-verma, và $f_i$ không lũy linh địa phương trên $M(\Lambda)$.
 
-Cho $V$ khả tích. Bước từ 3 suy ra 2 trong chứng minh của @thm:ihwm-integrable chỉ dùng $e_i v = 0$, tác động của $\mathfrak{h}$ lên $v$ và $f_i^N v = 0$. Vậy bước đó áp dụng được cho $V$. Nó cho $m_i = \langle \Lambda, \alpha_i^\vee \rangle \in \mathbb{Z}_{\ge 0}$, và $k$ nhỏ nhất với $f_i^k v = 0$ là $m_i + 1$.
+Cho $V$ khả tích. Bước từ 3 suy ra 2 trong chứng minh của @thm:ihwm-integrable chỉ dùng $e_i v = 0$, tác động của $\mathfrak{h}$ lên $v$ và $f_i^N v = 0$. Vậy bước đó áp dụng được cho $V$. Nó cho $m_i = \langle \Lambda, \alpha_i^\vee \rangle \in \mathbb{Z}_{\ge 0}$, và $k$ nhỏ nhất sao cho $f_i^k v = 0$ là $m_i + 1$.
 
 Ngược lại, giả sử rằng $\Lambda \in P_+$ và $f_i^{m_i + 1} v = 0$ với mọi $i$. Theo phần 2 của @prop:ihwm-verma, $V$ thuộc $\mathcal{O}$ với các trọng trong $D(\Lambda)$. Vậy mỗi $e_i$ lũy linh địa phương. Lập luận cho $f_i$ trong bước từ 2 suy ra 1 của @thm:ihwm-integrable chỉ dùng $v \in L^{(i)}$ và việc $v$ sinh ra môđun. Vậy lập luận đó cho $L^{(i)} = V$. Ví dụ, $M(\Lambda_0)/U(\mathfrak{g})f_1 v_{\Lambda_0}$ không khả tích (@pit:ihwm-dominant-not-enough), vì $f_0^2 v \ne 0$ ở đó.
 :::
@@ -125,15 +125,15 @@ Bây giờ cho $z \in M(\Lambda)_\mu$ với $\mu \ne \Lambda$, và $h \in \mathf
 $$ \langle \Lambda, h \rangle H'(v_\Lambda, z) = H'(hv_\Lambda, z) = H'(v_\Lambda, hz) = \langle \mu, h \rangle H'(v_\Lambda, z) . $$
 Hai phần tử của $\mathfrak{h}^*_{\mathbb{R}}$ trùng nhau trên $\mathfrak{h}_{\mathbb{R}}$ thì bằng nhau, nên có một $h$ cho $\langle \Lambda, h \rangle \ne \langle \mu, h \rangle$, và $H'(v_\Lambda, z) = 0$.
 
-Viết $e_{i_k} \cdots e_{i_1} w = c\,v_\Lambda + z$ với $z$ trong các không gian trọng khác. Khi đó $H'(f_{i_1} \cdots f_{i_k} v_\Lambda, w) = c\,H'(v_\Lambda, v_\Lambda)$, và $c$ không phụ thuộc vào $H'$. Các từ $f_{i_1} \cdots f_{i_k} v_\Lambda$ sinh ra $M(\Lambda)$. Vậy $H' = H'(v_\Lambda, v_\Lambda) H$, và $H'(v_\Lambda, v_\Lambda)$ là số thực vì $H'$ là dạng Hermite.
+Viết $e_{i_k} \cdots e_{i_1} w = c\,v_\Lambda + z$ với $z$ trong các không gian trọng còn lại. Khi đó $H'(f_{i_1} \cdots f_{i_k} v_\Lambda, w) = c\,H'(v_\Lambda, v_\Lambda)$, và $c$ không phụ thuộc vào $H'$. Bao tuyến tính của các từ $f_{i_1} \cdots f_{i_k} v_\Lambda$ là $M(\Lambda)$. Vậy $H' = H'(v_\Lambda, v_\Lambda) H$, và $H'(v_\Lambda, v_\Lambda)$ là số thực vì $H'$ là dạng Hermite.
 
-Căn của $H$ là tập các $w$ với $H_L(pu, pw) = 0$ với mọi $u$. Vì $p$ là toàn ánh và $H_L$ không suy biến, điều này có nghĩa là $pw = 0$. Vậy căn là $\ker p = M'(\Lambda)$.
+Căn của $H$ là tập các $w$ sao cho $H_L(pu, pw) = 0$ với mọi $u$. Vì $p$ là toàn ánh và $H_L$ không suy biến, điều này có nghĩa là $pw = 0$. Vậy căn là $\ker p = M'(\Lambda)$.
 :::
 
 ::: solution exr:ihwm-tensor-top
 Cho $V = L(\Lambda) \otimes L(\Lambda')$, với các vectơ trọng cao nhất $v$ và $v'$. Theo @prop:ihwm-tensor và @thm:ihwm-complete-reducibility, $V$ chứa $L(\mu)$ đúng $\dim S_\mu$ lần. Không gian trọng của $\Lambda + \Lambda'$ là $\mathbb{C}\,v \otimes v'$, vì $\mu + \mu' = \Lambda + \Lambda'$ với $\mu \le \Lambda$ và $\mu' \le \Lambda'$ buộc $\mu = \Lambda$ và $\mu' = \Lambda'$. Vectơ này bị mọi $e_i$ triệt tiêu, nên $\dim S_{\Lambda + \Lambda'} = 1$.
 
-Cho $m_i = \langle \Lambda, \alpha_i^\vee \rangle$ và $m'_i = \langle \Lambda', \alpha_i^\vee \rangle$. Theo @thm:ihwm-integrable, $f_i v \ne 0$ khi và chỉ khi $m_i > 0$, và $L(\Lambda)_{\Lambda - \alpha_i}$ được sinh bởi $f_i v$. Vậy không gian trọng của $\Lambda + \Lambda' - \alpha_i$ được sinh bởi $f_i v \otimes v'$ và $v \otimes f_i v'$. Các $e_j$ với $j \ne i$ triệt tiêu cả hai, và
+Cho $m_i = \langle \Lambda, \alpha_i^\vee \rangle$ và $m'_i = \langle \Lambda', \alpha_i^\vee \rangle$. Theo @thm:ihwm-integrable, $f_i v \ne 0$ khi và chỉ khi $m_i > 0$, và $L(\Lambda)_{\Lambda - \alpha_i}$ là bao tuyến tính của $f_i v$. Vậy không gian trọng của $\Lambda + \Lambda' - \alpha_i$ là bao tuyến tính của $f_i v \otimes v'$ và $v \otimes f_i v'$. Các $e_j$ với $j \ne i$ triệt tiêu cả hai, và
 $$ e_i (a\, f_i v \otimes v' + b\, v \otimes f_i v') = (a m_i + b m'_i)\, v \otimes v' . $$
 Nếu $m_i, m'_i > 0$, không gian trọng có chiều $2$ và $e_i$ ánh xạ nó lên $\mathbb{C}\,v \otimes v'$, nên $\dim S = 1$. Nếu đúng một trong hai số bằng $0$, không gian trọng là một đường thẳng trên đó $e_i$ là đơn ánh, nên $\dim S = 0$. Nếu cả hai bằng $0$, không gian trọng là $0$. Với $\Lambda = \Lambda' = \Lambda_0$ và $i = 0$, đây là bản sao của $L(2\Lambda_1 - \delta)$ trong @ex:ihwm-tensor-square.
 :::
@@ -168,7 +168,7 @@ Cho $N_k$ là ảnh của $\varphi_0 \circ \dots \circ \varphi_{k-1}$ trong $M(0
 $$ H(f_0 v, f_0 v) = H(v, e_0 f_0 v) = -1 . $$
 Như trong @sec:ihwm-opening, $f_1 v = 0$. Đặt $y = f_0 v$, $z = f_0^2 v$ và $x = f_1 f_0 v$. Trọng của $y$ có các giá trị $(-3, 2)$ trên $(\alpha_0^\vee, \alpha_1^\vee)$, và @lem:sltw-commutation cho $e_0 z = 2 f_0(-1 - 1)v = -4y$. Vậy $H(z, z) = -4H(y, y) = 4 > 0$, và $H(x, x) = H(y, e_1 x) = 2H(y, y) = -2$.
 
-Bậc $(2, 1)$ được sinh bởi $p_1 = f_1 z$ và $p_2 = f_0 x$, vì $f_0^2 f_1 v = 0$. Trọng của $z$ có giá trị $4$ trên $\alpha_1^\vee$, và trọng của $x$ có giá trị $-1$ trên $\alpha_0^\vee$. Ngoài ra $e_0 x = f_1 e_0 f_0 v = -f_1 v = 0$. Vậy
+Bậc $(2, 1)$ là bao tuyến tính của $p_1 = f_1 z$ và $p_2 = f_0 x$, vì $f_0^2 f_1 v = 0$. Trọng của $z$ có giá trị $4$ trên $\alpha_1^\vee$, và trọng của $x$ có giá trị $-1$ trên $\alpha_0^\vee$. Ngoài ra $e_0 x = f_1 e_0 f_0 v = -f_1 v = 0$. Vậy
 $$ e_1 p_1 = 4z, \quad e_0 p_1 = f_1 e_0 z = -4x, \quad e_0 p_2 = -x, \quad e_1 p_2 = f_0 e_1 x = 2z . $$
 Do đó $H(p_1, p_1) = 4H(z, z) = 16$, $H(p_2, p_2) = -H(x, x) = 2$ và $H(p_1, p_2) = H(z, e_1 p_2) = 8$. Ma trận Gram $\begin{pmatrix} 16 & 8 \\ 8 & 2 \end{pmatrix}$ có định thức $-32 < 0$. Vậy nó có một giá trị riêng dương và một giá trị riêng âm, và dạng không xác định dấu ở đó. `TestNotDominant` kiểm tra rằng $H(f_0 v, f_0 v) = -1$ và rằng một ma trận Gram nào đó của $L(-\Lambda_0)$ không xác định dấu.
 

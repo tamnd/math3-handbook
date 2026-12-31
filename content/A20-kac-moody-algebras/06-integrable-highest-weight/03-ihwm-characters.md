@@ -67,7 +67,7 @@ Let $a(V) > 0$. Choose a maximal weight $\mu \ge \lambda$ of $V$ for the order, 
 
 *Part 2.* Fix a filtration for $\lambda$, and let $n_\mu$ be the number of $j \in J$ with $\mu_j = \mu$. For each weight $\nu \ge \lambda$ the dimensions add up along the filtration, and the factors with $j \notin J$ give $0$. So
 $$ \dim V_\nu = \sum_{\mu \ge \nu} n_\mu \dim L(\mu)_\nu \qquad (\nu \ge \lambda) . $$
-Since $\dim L(\mu)_\mu = 1$, the equation for $\nu$ gives $n_\nu = \dim V_\nu - \sum_{\mu > \nu} n_\mu \dim L(\mu)_\nu$. Going down from the maximal weights, this fixes all $n_\mu$ by the dimensions of the $V_\nu$.
+Since $\dim L(\mu)_\mu = 1$, the equation for $\nu$ gives $n_\nu = \dim V_\nu - \sum_{\mu > \nu} n_\mu \dim L(\mu)_\nu$. Going down from the weights that are maximal for the order, this fixes all $n_\mu$ by the dimensions of the $V_\nu$.
 
 If $\lambda' \le \lambda$, a filtration for $\lambda'$ is one for $\lambda$ after we remove from $J$ each $j$ with $\mu_j \not\ge \lambda$. So $\lambda$ and $\lambda'$ give the same $n_\mu$. Two weights $\lambda_1, \lambda_2 \le \mu$ have the common lower bound $\lambda_1 + \lambda_2 - \mu$, so they give the same $n_\mu$ too.
 

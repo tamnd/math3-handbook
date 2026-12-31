@@ -36,7 +36,7 @@ Môđun phụ hợp của $\mathfrak{g}(A)$ với một ma trận afin không th
 
 ## Môđun Verma và các thương của chúng
 
-Như trong A9 (@def:hwm-maximal-vector), một [[highest-weight-vector|vectơ trọng cao nhất]] có trọng $\Lambda$ là một vectơ $v \ne 0$ với $e_i v = 0$ với mọi $i$ và $hv = \langle \Lambda, h \rangle v$ với $h \in \mathfrak{h}$. Một [[highest-weight-module|môđun trọng cao nhất]] là một môđun sinh bởi một vectơ như vậy (@def:hwm-highest-weight-module), như trong @eq:ivbf-top.
+Như trong A9 (@def:hwm-maximal-vector), một [[highest-weight-vector|vectơ trọng cao nhất]] có trọng $\Lambda$ là một vectơ $v \ne 0$ sao cho $e_i v = 0$ với mọi $i$ và $hv = \langle \Lambda, h \rangle v$ với $h \in \mathfrak{h}$. Một [[highest-weight-module|môđun trọng cao nhất]] là một môđun sinh bởi một vectơ như vậy (@def:hwm-highest-weight-module), như trong @eq:ivbf-top.
 
 ::: definition def:ihwm-verma (Môđun Verma, $L(\Lambda)$) {lean="none: planned for Math3/A20/Ch06Integrable.lean, which is not written yet"}
 Cho $\Lambda \in \mathfrak{h}^*$, và cho $\mathbb{C}_\Lambda$ là $\mathfrak{b}$-môđun $\mathbb{C}$ mà trên đó $h \in \mathfrak{h}$ tác động bằng $\langle \Lambda, h \rangle$ và $\mathfrak{n}_+$ tác động bằng $0$. [[verma-module|Môđun Verma]] của $\mathfrak{g}(A)$ với trọng cao nhất $\Lambda$ là
@@ -95,6 +95,6 @@ Phần 2 của @prop:ihwm-schur nói về $L(\Lambda)$. Trong $M(\Lambda_0)$, ve
 
 ::: check chk:ihwm-verma
 
-1. Với $A = (2)$, sao cho $\mathfrak{g}(A) = \mathfrak{sl}_2$, và $\langle \Lambda, \alpha_1^\vee \rangle = m \in \mathbb{Z}_{\ge 0}$, chỉ ra rằng $f_1^{m+1}v_\Lambda$ là một vectơ trọng cao nhất của $M(\Lambda)$.
+1. Với $A = (2)$, tức là $\mathfrak{g}(A) = \mathfrak{sl}_2$, và $\langle \Lambda, \alpha_1^\vee \rangle = m \in \mathbb{Z}_{\ge 0}$, chỉ ra rằng $f_1^{m+1}v_\Lambda$ là một vectơ trọng cao nhất của $M(\Lambda)$.
 2. Môđun nào trong các môđun sau thuộc $\mathcal{O}$: tổng của môđun tầm thường $\mathbb{C}$ và $M(\Lambda)$; $\bigoplus_{k \ge 0} M(\Lambda - k\alpha_1)$; $\bigoplus_{k \ge 0} M(\Lambda + k\alpha_1)$?
 :::

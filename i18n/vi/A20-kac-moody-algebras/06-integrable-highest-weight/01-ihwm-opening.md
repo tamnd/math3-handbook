@@ -16,11 +16,11 @@ $$ e_0 v = e_1 v = 0, \qquad hv = \langle \Lambda_0, h \rangle v \quad (h \in \m
 
 ## Một quy tắc và hai dây
 
-Ta dùng một quy tắc nhiều lần. Cho $u \in V$ có một trọng $\mu \ne \Lambda_0$, với $e_0 u = e_1 u = 0$. Theo @lem:ivbf-generated, mọi trọng của $U(\mathfrak{g})u$ đều không lớn hơn $\mu$, nên nó là một môđun con thực sự, và $u = 0$.
+Ta dùng một quy tắc nhiều lần. Cho $u \in V$ có một trọng $\mu \ne \Lambda_0$, với $e_0 u = e_1 u = 0$. Theo @lem:ivbf-generated, mọi trọng của $U(\mathfrak{g})u$ đều $\le \mu$, nên nó là một môđun con thực sự, và $u = 0$.
 
 *Bản sao của $\mathfrak{sl}_2$ cho $\alpha_1$.* Ta có $e_1 f_1 v = f_1 e_1 v + \alpha_1^\vee v = 0$, vì $\langle \Lambda_0, \alpha_1^\vee \rangle = 0$, và $e_0 f_1 v = f_1 e_0 v = 0$. Theo quy tắc, $f_1 v = 0$. Vậy bản sao này tác động lên $\mathbb{C}v$ bằng $0$, như trên môđun tầm thường.
 
-*Bản sao cho $\alpha_0$.* Ở đây $e_0 f_0 v = \alpha_0^\vee v = v$, nên $f_0 v \ne 0$. Theo @lem:sltw-commutation, $e_0 f_0^2 v = 2 f_0(\alpha_0^\vee - 1)v = 0$, và $e_1 f_0^2 v = f_0^2 e_1 v = 0$. Theo quy tắc, $f_0^2 v = 0$. Vậy $v$ và $f_0 v$ sinh ra một môđun có chiều $2$ cho bản sao này.
+*Bản sao cho $\alpha_0$.* Ở đây $e_0 f_0 v = \alpha_0^\vee v = v$, nên $f_0 v \ne 0$. Theo @lem:sltw-commutation, $e_0 f_0^2 v = 2 f_0(\alpha_0^\vee - 1)v = 0$, và $e_1 f_0^2 v = f_0^2 e_1 v = 0$. Theo quy tắc, $f_0^2 v = 0$. Vậy bao tuyến tính của $v$ và $f_0 v$ là một môđun có chiều $2$ cho bản sao này.
 
 ## Các trọng tiếp theo
 
