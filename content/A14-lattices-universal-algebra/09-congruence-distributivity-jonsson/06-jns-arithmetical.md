@@ -13,9 +13,11 @@ A term $p \in T(\{x, y, z\})$ is a **Pixley term** for a class $\mathcal{K}$ whe
 $$ \mathcal{K} \models p(x, y, y) \approx x, \qquad \mathcal{K} \models p(x, y, x) \approx x, \qquad \mathcal{K} \models p(x, x, y) \approx y . $$ {#eq:jns-pixley}
 :::
 
-A Pixley term is a Mal'cev term with the extra identity $p(x, y, x) \approx x$. For the Boolean algebras, the Mal'cev term of @ex:mlc-boolean satisfies this identity too, as that example shows. So it is a Pixley term for the Boolean algebras.
+A Pixley term is a Mal'cev term with the extra identity $p(x, y, x) \approx x$. For the Boolean algebras, the Mal'cev term $p = (x \wedge y') \vee (x \wedge z) \vee (y' \wedge z)$ of @ex:mlc-boolean satisfies this identity too:
+$$ p(x, y, x) = (x \wedge y') \vee (x \wedge x) \vee (y' \wedge x) = x , $$
+since $x \wedge x = x$ and the other two joinands lie below $x$. So $p$ is a Pixley term for the Boolean algebras.
 
-The plan of the next proof is short. In an arithmetical variety, the chain of @thm:jns-jonsson-terms (b) can be made two steps long, since the two congruences permute. The middle element of the chain is a Pixley term. Conversely, a Pixley term gives a Mal'cev term and a majority term, and these give the two properties.
+The plan of the next proof is short. In an arithmetical variety, the two congruences permute, so the chain of @thm:jns-jonsson-terms (b) needs only two steps. The middle element of the chain is a Pixley term. Conversely, a Pixley term gives a Mal'cev term and a majority term, and these give the two properties.
 
 ::: theorem thm:jns-pixley (Pixley's theorem) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Let $\mathcal{V}$ be a variety. These are equivalent:
@@ -47,11 +49,11 @@ So $m$ is a majority term.
 (b) $\Rightarrow$ (a). A Mal'cev term makes $\mathcal{V}$ congruence permutable, by @thm:mlc-malcev. A majority term makes it congruence distributive, by @prop:jns-majority-cd.
 :::
 
-Pixley proved the theorem in 1963 [@pixley1963]; this book did not open that paper. Burris and Sankappanavar give the proof above [@burrissankappanavar1981, Chapter II, Theorem 12.5, p. 80]. They also give a Pixley term for the Heyting algebras, so these form an arithmetical variety too [@burrissankappanavar1981, Chapter II, §12, Examples, p. 80]. @exr:jns-pixley-from-two builds a Pixley term from a Mal'cev term and a majority term directly.
+Pixley proved the theorem in 1963 [@pixley1963]; this book did not open that paper. Burris and Sankappanavar prove the theorem by a slightly different route [@burrissankappanavar1981, Chapter II, Theorem 12.5, p. 80]. They choose the chain so that its middle element is a majority term $M$, and then use $p(x, M, z)$ with a Mal'cev term $p$, as in @exr:jns-pixley-from-two. They also give a Pixley term for the Heyting algebras, so these form an arithmetical variety too [@burrissankappanavar1981, Chapter II, §12, Examples, p. 80]. @exr:jns-pixley-from-two builds a Pixley term from a Mal'cev term and a majority term directly.
 
-The name comes from the integers. For an algebra $A$, the *Chinese remainder condition* asks the following. Let $n \ge 1$, let $\varphi_1, \dots, \varphi_n \in \operatorname{Con} A$, and let $a_1, \dots, a_n \in A$ with
+The Chinese remainder theorem for the integers gives its name to the next condition. For an algebra $A$, the *Chinese remainder condition* asks the following. Let $n \ge 1$, let $\varphi_1, \dots, \varphi_n \in \operatorname{Con} A$, and let $a_1, \dots, a_n \in A$ with
 $$ (a_i, a_j) \in \varphi_i \vee \varphi_j \qquad (1 \le i, j \le n) . $$ {#eq:jns-crt-hyp}
-Then some $a \in A$ has $(a, a_i) \in \varphi_i$ for $i = 1, \dots, n$. The condition @eq:jns-crt-hyp is needed for such an $a$ to exist: $a_i \mathrel{\varphi_i} a \mathrel{\varphi_j} a_j$ gives $(a_i, a_j) \in \varphi_i \vee \varphi_j$.
+Then some $a \in A$ has $(a, a_i) \in \varphi_i$ for $i = 1, \dots, n$. Such an $a$ can exist only when @eq:jns-crt-hyp holds: $a_i \mathrel{\varphi_i} a \mathrel{\varphi_j} a_j$ gives $(a_i, a_j) \in \varphi_i \vee \varphi_j$.
 
 @fig:jns-crt shows the case $n = 3$.
 
@@ -78,9 +80,13 @@ Next let $(a, c) \in \theta \cap (\varphi \vee \psi)$. Take $n = 3$, with $\varp
 So each member of an arithmetical variety satisfies the Chinese remainder condition. The condition concerns one algebra, not a variety. Baker and Pixley put the Chinese remainder theorem into the title of their paper on interpolation [@bakerpixley1975], the subject of @sec:jns-baker-pixley.
 
 ::: example ex:jns-integers (The integers)
-Let $A = \mathbb{Z}$ as a ring. Rings form a congruence permutable variety, with the Mal'cev term $x - y + z$. By @prop:alc-rings-ideals, $\operatorname{Con} \mathbb{Z}$ is isomorphic to the lattice of the ideals $m\mathbb{Z}$ with $m \ge 0$. Here $m\mathbb{Z} \cap k\mathbb{Z} = \operatorname{lcm}(m, k)\mathbb{Z}$ and $m\mathbb{Z} + k\mathbb{Z} = \gcd(m, k)\mathbb{Z}$. For $m, k \ge 1$, the exponent of each prime in the lcm is the maximum of its exponents in $m$ and in $k$. In the gcd it is the minimum. The maximum and the minimum on the chain $\mathbb{N}$ satisfy @eq:mdi-d1, and the ideal $0$ is the least element. A lattice stays distributive when a least element is added. So $\operatorname{Con} \mathbb{Z}$ is distributive, and $\mathbb{Z}$ is arithmetical.
+Let $A = \mathbb{Z}$ as a ring. Rings form a congruence permutable variety, with the Mal'cev term $x - y + z$. By @prop:alc-rings-ideals, $\operatorname{Con} \mathbb{Z}$ is isomorphic to the lattice of the ideals $m\mathbb{Z}$ with $m \ge 0$. Here $m\mathbb{Z} \cap k\mathbb{Z} = \operatorname{lcm}(m, k)\mathbb{Z}$ and $m\mathbb{Z} + k\mathbb{Z} = \gcd(m, k)\mathbb{Z}$. Let $\mathbb{P}$ be the set of the primes. For $m \ge 1$ and $q \in \mathbb{P}$, let $v_q(m)$ be the exponent of $q$ in $m$. The map $m\mathbb{Z} \mapsto (v_q(m))_{q \in \mathbb{P}}$ is a bijection from the nonzero ideals onto the sequences in $\mathbb{N}^{\mathbb{P}}$ with finitely many nonzero terms. It reverses the order, since $m\mathbb{Z} \subseteq k\mathbb{Z}$ exactly when $k$ divides $m$. The exponent of $q$ in $\operatorname{lcm}(m, k)$ is $\max(v_q(m), v_q(k))$, and in $\gcd(m, k)$ it is the minimum. So the map turns $\cap$ into the coordinatewise maximum, and $+$ into the coordinatewise minimum. In each coordinate, @eq:mdi-d1 becomes
+$$ \max(a, \min(b, c)) = \min(\max(a, b), \max(a, c)) . $$
+This holds on the chain $\mathbb{N}$. If $a \ge \min(b, c)$, both sides are $a$. If $a < \min(b, c)$, both sides are $\min(b, c)$. So the nonzero ideals satisfy @eq:mdi-d1.
 
-By @prop:jns-crt, a system $x \equiv a_i \pmod{m_i}$ with $m_1, \dots, m_n \ge 1$ has a solution exactly when $a_i \equiv a_j \pmod{\gcd(m_i, m_j)}$ for all $i, j$. For pairwise coprime $m_i$ the condition always holds, and we get back the Chinese remainder theorem for $\mathbb{Z}$ (@thm:rcrt-crt). But the variety of rings is not arithmetical: @exr:jns-rings-not-cd gives a ring whose congruence lattice has a sublattice isomorphic to $M_3$.
+The ideal $0$ lies in each ideal, so it is the least element. If one of $x$, $y$, $z$ is $0$, @eq:mdi-d1 holds too. If $x = 0$, both sides are $0$. If $y = 0$, both sides are $x \cap z$. If $z = 0$, both sides are $x \cap y$. So $\operatorname{Con} \mathbb{Z}$ is distributive, and $\mathbb{Z}$ is arithmetical.
+
+By @prop:jns-crt, a system $x \equiv a_i \pmod{m_i}$ with $m_1, \dots, m_n \ge 1$ has a solution exactly when $a_i \equiv a_j \pmod{\gcd(m_i, m_j)}$ for all $i, j$. For pairwise coprime $m_i$ the condition always holds, and we get back the existence part of the Chinese remainder theorem for $\mathbb{Z}$ (@thm:rcrt-crt). But the variety of rings is not arithmetical: @exr:jns-rings-not-cd gives a ring whose congruence lattice has a sublattice isomorphic to $M_3$.
 :::
 
 ::: check chk:jns-arithmetical
