@@ -5,12 +5,12 @@ title: Finite projective planes, the Bruck-Ryser theorem and the plane of order 
 Write the points of a finite plane as columns and its lines as rows, and put a black square where a point lies on a line. @fig:fnpl-matrix shows the result for the plane of order $3$, with $13$ rows and $13$ columns. Each row has four black squares, and two rows share exactly one column. The whole plane is in this picture, so each question about a plane is a question about a matrix of zeros and ones.
 
 ::: figure fig:fnpl-matrix {fig=g25-fnpl-matrix width=0.6}
-The incidence matrix of the plane of order $3$: black means that the point of the column is on the line of the row. Each row and each column has $4$ black squares, and any two rows, or any two columns, share exactly one.
+The incidence matrix of the plane of order $3$: black means that the point of the column is on the line of the row. Column $x$ is the residue $x$ modulo $13$, and row $j$ is the line $D + j$ for the difference set $D = \{0, 1, 3, 9\}$ of @sec:fnpl-singer. Each row and each column has $4$ black squares, and any two rows, or any two columns, share exactly one.
 :::
 
 Chapters 1 to 4 have many planes with coordinates and some without. This chapter asks which finite orders occur at all. Each known finite plane has a prime power as order. Algebra excludes some other orders: the theorem of Bruck and Ryser excludes $6$, $14$, $21$ and $22$, and many more. It does not exclude $10$. For this order the answer came from computers, after twenty years of work, and the chapter says what they did and what you must trust.
 
-On the way we meet the tools of finite geometry: the eigenvalues of the matrix, ovals and the theorem of Segre, the cyclic planes of Singer and the multipliers of Hall, and the code of a plane over a field with $p$ elements.
+On the way we meet the tools of finite geometry. They are the eigenvalues of the matrix, ovals and the theorem of Segre, the cyclic planes of Singer and the multipliers of Hall, and the code of a plane over a field with $p$ elements.
 
 ## Goals
 
