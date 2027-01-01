@@ -1,0 +1,10 @@
+key: belovkharitonov2012
+type: report
+authors: [Alexei Belov, Mikhail Kharitonov]
+title: "Subexponential estimates in Shirshov theorem on height"
+series: "Preprint, arXiv:1207.2987"
+publisher: arXiv
+year: 2012
+url: https://arxiv.org/abs/1207.2987
+open: true
+note: "Read in the arXiv version (v1), opened on 2026-12-31. Section 1.1 defines an n-divisible word W = v u_1 ... u_n with u_1 > ... > u_n, notes that every other order of the u_i gives a lexicographically smaller word, and states Shirshov's theorem on height: the words that are not n-divisible in a finitely generated algebra with an admissible polynomial identity have bounded height over the words of degree at most n - 1. It says that the theorem implies the positive solution of the Kurosh problem for PI rings. Journal version: Sbornik: Mathematics 203(4) (2012), 534-553, DOI 10.1070/SM2012v203n04ABEH004233."

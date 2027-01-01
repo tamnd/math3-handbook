@@ -16315,3 +16315,53 @@
   home: G11/01-classifying-spaces/08-clsp-classifying-spaces
   prerequisites: [universal-bundle, orthogonal-group, special-orthogonal-group]
   mathlib: none
+- id: leray-hirsch-theorem
+  term:
+    en: Leray-Hirsch theorem
+    vi: định lý Leray-Hirsch
+  forms:
+    en: [theorem of Leray and Hirsch]
+    vi: [định lý của Leray và Hirsch]
+  home: G11/02-stiefel-whitney/02-swhc-leray-hirsch
+  prerequisites: [singular-cohomology, cup-product, free-module]
+  mathlib: none
+- id: characteristic-class
+  term:
+    en: characteristic class
+    vi: lớp đặc trưng
+  forms:
+    en: [characteristic classes]
+    vi: [các lớp đặc trưng]
+  home: G11/02-stiefel-whitney/03-swhc-classes
+  prerequisites: [vector-bundle, singular-cohomology, classifying-map-of-bundle]
+  mathlib: none
+- id: stiefel-whitney-class
+  term:
+    en: Stiefel-Whitney class
+    vi: lớp Stiefel-Whitney
+  forms:
+    en: [Stiefel-Whitney classes, total Stiefel-Whitney class]
+    vi: [các lớp Stiefel-Whitney, lớp Stiefel-Whitney toàn phần]
+  home: G11/02-stiefel-whitney/03-swhc-classes
+  prerequisites: [characteristic-class, leray-hirsch-theorem, tautological-bundle, real-projective-space]
+  mathlib: none
+- id: splitting-principle
+  term:
+    en: splitting principle
+    vi: nguyên lý chẻ
+  forms:
+    en: []
+    vi: []
+  home: G11/02-stiefel-whitney/04-swhc-splitting
+  prerequisites: [stiefel-whitney-class, whitney-sum]
+  mathlib: none
+- id: stiefel-whitney-number
+  term:
+    en: Stiefel-Whitney number
+    vi: số Stiefel-Whitney
+  forms:
+    en: [Stiefel-Whitney numbers]
+    vi: [các số Stiefel-Whitney]
+  home: G11/02-stiefel-whitney/08-swhc-numbers
+  prerequisites: [stiefel-whitney-class, fundamental-class, closed-manifold, cobordism-group]
+  mathlib: none

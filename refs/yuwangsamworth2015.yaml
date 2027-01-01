@@ -1,0 +1,13 @@
+key: yuwangsamworth2015
+type: article
+authors: [Yi Yu, Tengyao Wang, Richard J. Samworth]
+title: A useful variant of the Davis-Kahan theorem for statisticians
+journal: Biometrika
+volume: 102
+number: 2
+year: 2015
+pages: 315-323
+doi: 10.1093/biomet/asv008
+arxiv: "1405.0680"
+open: true
+note: Opened as arXiv version 1; journal data from the Crossref record. Theorem 1 states the Davis-Kahan sin theta theorem for real symmetric matrices; Theorem 2 in Section 2 is a variant whose gap condition involves only the eigenvalues of the first matrix.

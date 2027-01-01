@@ -1,0 +1,5 @@
+title: Perturbation of eigenvalues and eigenvectors
+budget: 38
+concepts: [matching-distance, hoffman-wielandt-theorem, sylvester-equation, spectral-gap-of-part]
+figures: [a17-pert-rates, a17-pert-opening, a17-pert-discs, a17-pert-matching, a17-pert-gap, a17-pert-angles, a17-pert-cone]
+sources: [rellich1937, hoffman1953, bauerfike1960, daviskahan1970, bhatiadavismcintosh1983, elsner1985, holbrook1992, muellerhermesszehr2015, albeveriomotovilov2013, tang2026, parusinskirainer2023, yuwangsamworth2015, bhatia1997]
