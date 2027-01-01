@@ -22,7 +22,7 @@ The operations $p^n_i$, for $n \geq 1$ and $1 \leq i \leq n$, are the **projecti
 :::
 
 Three rules of computation follow from @eq:cln-composition. Let $f \in \mathcal{O}_A^{(m)}$, $g_1, \dots, g_m \in \mathcal{O}_A^{(n)}$ and $h_1, \dots, h_n \in \mathcal{O}_A^{(k)}$. Write $g_j(h)$ for $g_j(h_1, \dots, h_n)$. Then
-$$ f(g_1, \dots, g_m)(h_1, \dots, h_n) = f\big(g_1(h), \dots, g_m(h)\big), \quad g_j(p^n_1, \dots, p^n_n) = g_j, \quad p^n_i(h_1, \dots, h_n) = h_i . $$ {#eq:cln-assoc}
+$$ \begin{aligned} f(g_1, \dots, g_m)(h_1, \dots, h_n) &= f\big(g_1(h), \dots, g_m(h)\big), \\ g_j(p^n_1, \dots, p^n_n) &= g_j, \qquad p^n_i(h_1, \dots, h_n) = h_i . \end{aligned} $$ {#eq:cln-assoc}
 At a point $a \in A^k$, both sides of the first equation give $f$ at the values $g_j(h_1(a), \dots, h_n(a))$. The other two equations are as direct.
 
 ::: example ex:cln-first-clones (First clones)
