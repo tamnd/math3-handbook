@@ -47,7 +47,7 @@ Cho $\pi$ là một mật độ xác suất trên $E$.
 $$ \begin{aligned} &\int_A K_i(x, B) \, \pi(x) \, \lambda(dx) \\ &\quad = \int_{E_{-i}} \int_{E_i} \int_{E_i} \mathbf{1}_A(u, z) \, \mathbf{1}_B(u, z') \, \pi(u, z) \, \pi_i(z' \mid u) \, \lambda_i(dz') \, \lambda_i(dz) \, \lambda_{-i}(du) . \end{aligned} $$
 Với $u \notin N_i$, @eq:mhgs-conditional cho $\pi(u, z) = \pi_{-i}(u) \pi_i(z \mid u)$, nên tích phân kép bên trong là
 $$ \pi_{-i}(u) \int \mathbf{1}_A(u, z) \, \pi_i(z \mid u) \, \lambda_i(dz) \int \mathbf{1}_B(u, z') \, \pi_i(z' \mid u) \, \lambda_i(dz') . $$
-Với $u \in N_i$ có $\pi_{-i}(u) = 0$, ta có $\pi(u, \cdot) = 0$ hầu khắp nơi, và tích phân bên trong bằng $0$. Phần còn lại của $N_i$ là một tập có độ đo không đối với $\lambda_{-i}$. Vậy toàn bộ biểu thức là tích phân theo $u \notin N_i$ của biểu thức hiển thị trên, và biểu thức này đối xứng theo $A$ và $B$. Đây là tính khả nghịch.
+Với $u \in N_i$ có $\pi_{-i}(u) = 0$, ta có $\pi(u, \cdot) = 0$ hầu khắp nơi, và tích phân bên trong bằng $0$. Phần còn lại của $N_i$ là một tập có độ đo không đối với $\lambda_{-i}$. Vậy toàn bộ biểu thức là tích phân theo $u \notin N_i$ của biểu thức vừa viết ở trên, và biểu thức này đối xứng theo $A$ và $B$. Đây là tính khả nghịch.
 
 *Phần 2.* Theo Phần 1 và @prop:gssc-reversible-invariant, $\pi K_i = \pi$ với mỗi $i$. Khi đó $\pi K_1 K_2 = (\pi K_1) K_2 = \pi K_2 = \pi$, và bằng quy nạp $\pi K_1 \cdots K_d = \pi$. Với quét ngẫu nhiên, độ đo $\pi(dx) \sum_i p_i K_i(x, dy)$ là một tổng của các độ đo đối xứng, nên nó đối xứng.
 
@@ -66,7 +66,7 @@ Nói chung, quét tuần tự không khả nghịch. Phép đảo thời gian c�
 
 Cho $\pi$ là mật độ chuẩn tắc hai chiều với hệ số tương quan $\rho \in (-1, 1)$:
 $$ \pi(x, y) = \frac{1}{2\pi \sqrt{1 - \rho^2}} \exp\Bigl( -\frac{x^2 - 2\rho x y + y^2}{2(1 - \rho^2)} \Bigr) . $$ {#eq:mhgs-bivariate}
-Vì $x^2 - 2\rho x y + y^2 = (x - \rho y)^2 + (1 - \rho^2) y^2$, ta có $\pi(x, y) \propto \exp(-(x - \rho y)^2/(2(1 - \rho^2))) \exp(-y^2/2)$. Vậy khi biết $Y = y$, $X$ có phân phối chuẩn với kỳ vọng $\rho y$ và phương sai $1 - \rho^2$, và theo tính đối xứng, điều tương tự đúng khi đổi chỗ $x$ và $y$. Một lượt quét của quét tuần tự từ $(x, y)$ là
+Vì $x^2 - 2\rho x y + y^2 = (x - \rho y)^2 + (1 - \rho^2) y^2$, ta có $\pi(x, y) \propto \exp(-(x - \rho y)^2/(2(1 - \rho^2))) \exp(-y^2/2)$. Vậy khi biết $Y = y$, $X$ có phân phối chuẩn với kỳ vọng $\rho y$ và phương sai $1 - \rho^2$, và theo tính đối xứng, ta có kết quả tương tự khi đổi chỗ $x$ và $y$. Một lượt quét của quét tuần tự từ $(x, y)$ là
 $$ x' = \rho y + \sqrt{1 - \rho^2} \, \xi_1 , \qquad y' = \rho x' + \sqrt{1 - \rho^2} \, \xi_2 , $$ {#eq:mhgs-gibbs-normal}
 với $\xi_1, \xi_2$ chuẩn tắc độc lập. Mỗi bước thay đổi một tọa độ một lượng cỡ $\sqrt{1 - \rho^2}$, trong khi phân phối trải dài dọc theo đường chéo với độ lệch chuẩn $\sqrt{1 + \rho}$. Với $\rho = 0.99$, các bước có cỡ $0.141$, và phân phối có độ lệch chuẩn $1.411$ dọc theo đường chéo. Vậy xích cần nhiều lượt quét để đi qua hết phân phối (@fig:mhgs-gibbs-path). Mục 7.5 đo chính xác chi phí này.
 

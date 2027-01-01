@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bổ sung dữ liệu cần một phân phối đồng thời có các phân phối có điều kiện đơn giản. Với mọi mật độ đều có một phân phối như vậy: phân phối đều trên miền nằm dưới đồ thị của nó. Bộ lấy mẫu Gibbs cho phân phối này là bộ lấy mẫu lát cắt.
+Bổ sung dữ liệu cần một phân phối đồng thời có các phân phối có điều kiện đơn giản. Mọi mật độ đều có một phân phối như vậy: phân phối đều trên miền nằm dưới đồ thị của nó. Bộ lấy mẫu Gibbs cho phân phối này là bộ lấy mẫu lát cắt.
 
 ## Bộ lấy mẫu lát cắt
 

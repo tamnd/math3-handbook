@@ -44,7 +44,7 @@ Tính dương có một hệ quả trực tiếp cho các tự hiệp phương s
 
 Lấy phân phối chuẩn hai chiều @eq:mhgs-bivariate. Theo @eq:mhgs-gibbs-normal, một bước của xích biên từ $x$ là
 $$ x' = \rho y + \sqrt{1 - \rho^2} \, \xi_1 = \rho^2 x + \rho \sqrt{1 - \rho^2} \, \xi_2 + \sqrt{1 - \rho^2} \, \xi_1 , $$
-trong đó $y = \rho x + \sqrt{1 - \rho^2} \, \xi_2$. Nhiễu có phân phối chuẩn với kỳ vọng $0$ và phương sai $\rho^2 (1 - \rho^2) + (1 - \rho^2) = 1 - \rho^4$. Vậy xích biên là xích AR(1) $X_{k+1} = \rho^2 X_k + \sqrt{1 - \rho^4} \, \zeta_{k+1}$ với các $\zeta_k$ chuẩn tắc độc lập. Phân phối chuẩn tắc là bất biến, như phải thế. Nếu $X_0$ chuẩn tắc, thì $\operatorname{Cov}(X_0, X_k) = \rho^{2k}$, một số không âm, như định lý dự đoán.
+trong đó $y = \rho x + \sqrt{1 - \rho^2} \, \xi_2$. Nhiễu có phân phối chuẩn với kỳ vọng $0$ và phương sai $\rho^2 (1 - \rho^2) + (1 - \rho^2) = 1 - \rho^4$. Vậy xích biên là xích AR(1) $X_{k+1} = \rho^2 X_k + \sqrt{1 - \rho^4} \, \zeta_{k+1}$ với các $\zeta_k$ chuẩn tắc độc lập. Phân phối chuẩn tắc là bất biến, như phải thế. Nếu $X_0$ chuẩn tắc, thì $\operatorname{Cov}(X_0, X_k) = \rho^{2k}$, một giá trị không âm, như định lý dự đoán.
 
 Một quỹ đạo $n$ lượt quét có giá trị bằng bao nhiêu lần rút độc lập? Với $f(x) = x$ và $X_0$ chuẩn tắc,
 $$ \begin{aligned} n \operatorname{Var}\Bigl( \frac{1}{n} \sum_{k=0}^{n-1} X_k \Bigr) &= 1 + 2 \sum_{k=1}^{n-1} \Bigl( 1 - \frac{k}{n} \Bigr) \rho^{2k} \\ &\to 1 + 2 \sum_{k \ge 1} \rho^{2k} = \frac{1 + \rho^2}{1 - \rho^2} , \end{aligned} $$ {#eq:mhgs-gibbs-variance}

@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:mhgs-peskun
 
 1. Hai bất đẳng thức cho $P(x, y) = Q(x, y)$ với $x \ne y$. Mỗi hàng có tổng bằng $1$, nên $P(x, x) = 1 - \sum_{y \ne x} P(x, y) = Q(x, x)$.
-2. $Q = I$ tối giản chỉ khi $E$ có một điểm. Mọi hạch $P$ đều có $P \succeq I$, vì $I$ bằng $0$ ngoài đường chéo. Định lý Peskun cần $Q$ tối giản, nên nó không nói gì ở đây. Với một hàm $f$ không hằng, trung bình dọc theo $Q$ là $f(X_0)$, và $n$ nhân với phương sai của nó tiến tới $\infty$.
+2. Nếu $Q = I$ tối giản, thì $E$ chỉ có một điểm. Mọi hạch $P$ đều có $P \succeq I$, vì $I$ bằng $0$ ngoài đường chéo. Định lý Peskun cần $Q$ tối giản, nên nó không nói gì ở đây. Với một hàm $f$ không hằng, trung bình dọc theo $Q$ là $f(X_0)$, và $n$ nhân với phương sai của nó tiến tới $\infty$.
 3. $\pi(0) P_M(0, 2) = \frac16 \cdot \frac12 = \frac1{12}$ và $\pi(2) P_M(2, 0) = \frac12 \cdot \frac16 = \frac1{12}$.
 :::
 
