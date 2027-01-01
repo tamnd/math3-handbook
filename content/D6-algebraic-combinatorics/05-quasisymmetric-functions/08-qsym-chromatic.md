@@ -6,7 +6,7 @@ A proper coloring of a graph uses each color some number of times. Stanley recor
 
 ## Colorings and the series $X_G$
 
-Let $G$ be a finite simple graph with the vertex set $V$ and the edge set $E$, and let $n = \lvert V \rvert \ge 1$. A proper coloring of $G$ is a map $\kappa \colon V \to \{1, 2, 3, \dots\}$ with $\kappa(u) \ne \kappa(v)$ for each edge $uv$. It is a [[coloring]] as in @def:coloring, with the positive integers as colors.
+Let $G$ be a finite simple graph with the vertex set $V$ and the edge set $E$, and let $n = \lvert V \rvert \ge 1$. A proper coloring of $G$ is a map $\kappa \colon V \to \{1, 2, 3, \dots\}$ with $\kappa(u) \ne \kappa(v)$ for each edge $uv$. Since $V$ is finite, $\kappa$ uses only finitely many colors, so it is a [[coloring]] as in @def:coloring.
 
 ::: definition def:qsym-chromatic (Chromatic symmetric function) {lean="none: Mathlib has no ring of symmetric functions in infinitely many variables"}
 The **chromatic symmetric function** of $G$ is
@@ -61,7 +61,7 @@ Step 2. Let $\kappa$ be proper, and direct each edge from the end with the small
 
 Step 3. A strict labeling of $P_o$ exists: take a linear extension $t_1, \dots, t_n$ of $P_o$ and put $\theta_o(t_j) = n + 1 - j$. For a strict labeling, the $(P_o, \theta_o)$-partitions are exactly the maps with $\kappa(u) < \kappa(v)$ whenever $u <_o v$. So step 2 gives $X_G = \sum_o K_{P_o, \theta_o}$, and @thm:qsym-fundamental-lemma expands each term. This proves part 2.
 
-Step 4. By @def:hinn-hall-inner-product, $\langle X_G, h_1^n \rangle$ is the coefficient of $m_{1 \cdots 1}$ in $X_G$, that is, the coefficient of $x_1 x_2 \cdots x_n$. It counts the proper colorings that use each of the colors $1, \dots, n$ once. Each bijection $V \to \{1, \dots, n\}$ is proper, so the count is $n!$.
+Step 4. By @def:hinn-hall-inner-product and the symmetry of the form (@cor:hinn-isometry), $\langle X_G, h_1^n \rangle$ is the coefficient of $m_{1 \cdots 1}$ in $X_G$, that is, the coefficient of $x_1 x_2 \cdots x_n$. It counts the proper colorings that use each of the colors $1, \dots, n$ once. Each bijection $V \to \{1, \dots, n\}$ is proper, so the count is $n!$.
 :::
 
 For the path $a - b - c$ there are four acyclic orientations. The two directed paths are chains with strict labelings, and each gives $F_{3, \{1, 2\}}$. The orientation with $b$ at the bottom gives the poset $V$ with a strict labeling, so $F_{3, \{1\}} + F_{3, \{1, 2\}}$. The orientation with $b$ at the top has the linear extensions $a, c, b$ and $c, a, b$. With $\theta(a), \theta(c), \theta(b) = 3, 2, 1$ they give the words $321$ and $231$. So
@@ -94,7 +94,7 @@ The claw is $\operatorname{inc}(\mathbf{3} + \mathbf{1})$. Indeed, the extra ele
 Let $P$ be a finite $(\mathbf{3} + \mathbf{1})$-free poset. Then all coefficients of $X_{\operatorname{inc}(P)}$ in the basis $e_\lambda$ are $\ge 0$.
 :::
 
-Stanley and Stembridge stated the conjecture in a paper on immanants of Jacobi-Trudi matrices [@stanleystembridge1993]. Stanley gave it the form above, as a statement about $X_G$ [@stanley1995]. Let $\mathbf{2} + \mathbf{2}$ be the poset made of two chains with two elements each, with no relation between the chains. Guay-Paquet reduced the conjecture to the posets that are $(\mathbf{3} + \mathbf{1})$-free and $(\mathbf{2} + \mathbf{2})$-free, the unit interval orders [@guaypaquet2013]. Hikita proved it for these posets, and so in general [@hikita2026]. His proof appeared on arXiv in 2024 and in the Journal of the American Mathematical Society in 2026. We do not give the proof.
+Stanley and Stembridge stated the conjecture in a paper on immanants of Jacobi-Trudi matrices [@stanleystembridge1993, Conjecture 5.5]. Stanley gave it the form above, as a statement about $X_G$ [@stanley1995, Conjecture 5.1]. Let $\mathbf{2} + \mathbf{2}$ be the poset made of two chains with two elements each, with no relation between the chains. Guay-Paquet reduced the conjecture to the posets that are $(\mathbf{3} + \mathbf{1})$-free and $(\mathbf{2} + \mathbf{2})$-free, the unit interval orders [@guaypaquet2013]. Hikita proved it for these posets, and so in general [@hikita2026, Corollaries 1.7 and 1.8]. His proof appeared on arXiv in 2024 and in the Journal of the American Mathematical Society in 2026. We do not give the proof.
 
 ::: check chk:qsym-chromatic
 1. Find $X_G$ for the graph with two vertices and one edge, in the bases $p_\lambda$, $e_\lambda$ and $F_\alpha$.

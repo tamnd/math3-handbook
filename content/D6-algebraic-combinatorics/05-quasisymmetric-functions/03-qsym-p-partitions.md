@@ -25,7 +25,7 @@ So a P-partition grows weakly along the order. It grows strictly where the label
 
 Take the poset $V$ with three elements $a <_P b$ and $a <_P c$, as in @fig:qsym-poset. It is the order of the three cells of the opening. Here $a$ is the corner, $b$ is the second cell of the first row, and $c$ is the cell of the second row. The labeling $\theta(a), \theta(b), \theta(c) = 1, 2, 3$ is natural. Its P-partitions are the fillings of the opening with the values raised by $1$. The labeling $3, 1, 2$ is strict, and its P-partitions have $\sigma(a) < \sigma(b)$ and $\sigma(a) < \sigma(c)$.
 
-If $P$ is a chain $t_1 <_P \dots <_P t_n$, then $K_{P, \theta}$ is a fundamental function. Indeed, put $w_j = \theta(t_j)$. The condition asks $\sigma(t_1) \le \dots \le \sigma(t_n)$, with a strict step from $t_j$ to $t_{j+1}$ exactly when $w_j > w_{j+1}$. This is @eq:qsym-fundamental with $D = \operatorname{Des}(w)$, the descent set of the permutation $w$ (@def:pst-descent). So
+If $P$ is a chain $t_1 <_P \dots <_P t_n$, then $K_{P, \theta}$ is a fundamental function. Indeed, put $w_j = \theta(t_j)$. The condition asks $\sigma(t_1) \le \dots \le \sigma(t_n)$, with a strict step from $t_j$ to $t_{j+1}$ exactly when $w_j > w_{j+1}$. A pair $t_a <_P t_b$ with $a + 1 < b$ adds no condition. Indeed, if $w_a > w_b$, then some step between them is a descent, so $\sigma(t_a) < \sigma(t_b)$ already. So the condition is that of @eq:qsym-fundamental with $D = \operatorname{Des}(w)$, the descent set of the permutation $w$ (@def:pst-descent). So
 
 $$ K_{P, \theta} = F_{n, \operatorname{Des}(w)} \quad \text{for a chain with the labels } w_1, \dots, w_n \text{ from the bottom up.} $$
 

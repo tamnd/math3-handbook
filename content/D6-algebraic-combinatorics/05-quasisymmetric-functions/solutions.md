@@ -153,7 +153,7 @@ For $V$ with the natural labeling, $\Omega(m) = \sum_{a=1}^{m} (m - a + 1)^2 = m
 :::
 
 ::: solution exr:qsym-path
-A set $S$ of edges of $P_n$ cuts the path into segments. Their lengths from left to right form a composition $\alpha \vDash n$, and $\lvert S \rvert = n - \ell(\alpha)$. Each composition occurs once. So @eq:qsym-chromatic-p gives $X_{P_n} = \sum_{\alpha \vDash n} (-1)^{n - \ell(\alpha)} p_\alpha$. Put $Q(z) = \sum_{k \ge 1} (-1)^{k-1} p_k z^k$. Since $(-1)^{n - \ell(\alpha)} = \prod_i (-1)^{\alpha_i - 1}$,
+For a set $S$ of edges of $P_n$, the components of $(V, S)$ are segments of the path. Their lengths from left to right form a composition $\alpha \vDash n$, and $\lvert S \rvert = n - \ell(\alpha)$. Each composition occurs once. So @eq:qsym-chromatic-p gives $X_{P_n} = \sum_{\alpha \vDash n} (-1)^{n - \ell(\alpha)} p_\alpha$. Put $Q(z) = \sum_{k \ge 1} (-1)^{k-1} p_k z^k$. Since $(-1)^{n - \ell(\alpha)} = \prod_i (-1)^{\alpha_i - 1}$,
 
 $$ \sum_{n \ge 0} X_{P_n} z^n = \sum_{r \ge 0} Q(z)^r = \frac{1}{1 - Q(z)} . $$
 

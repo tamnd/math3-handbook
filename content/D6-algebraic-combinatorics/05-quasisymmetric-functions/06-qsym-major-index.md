@@ -6,7 +6,7 @@ The opening counted fillings by the sum of their entries, with one variable $q$.
 
 ## The principal specialization
 
-We use the $q$-Pochhammer symbol $(q)_n = (q; q)_n = (1 - q)(1 - q^2) \cdots (1 - q^n)$ of @eq:ptid-q-pochhammer. For $f \in \operatorname{QSym}$ we write $f(1, q, q^2, \dots)$ for the power series that we get from $x_i = q^{i-1}$. Each power of $q$ comes from finitely many monomials, since $x_i$ with $i > m + 1$ only gives powers above $q^m$. As in @def:symf-principal, the map $f \mapsto f(1, q, q^2, \dots)$ is a ring homomorphism.
+We use the $q$-Pochhammer symbol $(q)_n = (q; q)_n = (1 - q)(1 - q^2) \cdots (1 - q^n)$ of @eq:ptid-q-pochhammer. For $f \in \operatorname{QSym}$ we write $f(1, q, q^2, \dots)$ for the power series that we get from $x_i = q^{i-1}$. Each power of $q$ comes from finitely many monomials, since $x_i$ with $i > m + 1$ only gives powers above $q^m$. The map $f \mapsto f(1, q, q^2, \dots)$ is a ring homomorphism, because it substitutes values for the variables, as in @def:symf-principal for $\Lambda$.
 
 ::: proposition prop:qsym-principal (The principal specialization of F) {lean="none: Mathlib has no quasisymmetric functions"}
 Let $n \ge 0$ and $D \subseteq \{1, \dots, n - 1\}$. In $\mathbb{Z}[\![q]\!]$,

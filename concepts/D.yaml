@@ -9434,25 +9434,25 @@
     vi: tích trộn
   forms:
     en: [shuffle, shuffles, shuffle products]
-    vi: [phép trộn, các phép trộn]
+    vi: [cách trộn, các cách trộn, các tích trộn]
   home: D6/05-quasisymmetric-functions/04-qsym-shuffle
   prerequisites: [fundamental-quasisymmetric-function, descent-of-permutation]
 - id: descent-of-standard-tableau
   term:
     en: descent of a standard tableau
-    vi: điểm giảm của bảng chuẩn
+    vi: điểm giảm của bảng Young chuẩn
   forms:
     en: [descents of a standard tableau, descent set of a standard tableau]
-    vi: [các điểm giảm của bảng chuẩn]
+    vi: [các điểm giảm của bảng Young chuẩn, tập điểm giảm của bảng Young chuẩn]
   home: D6/05-quasisymmetric-functions/05-qsym-schur
   prerequisites: [standard-young-tableau, skew-tableau]
 - id: standardization
   term:
     en: standardization
-    vi: phép chuẩn hóa
+    vi: phép đưa về bảng chuẩn
   forms:
     en: [standardizations]
-    vi: [chuẩn hóa]
+    vi: [đưa về bảng chuẩn]
   home: D6/05-quasisymmetric-functions/05-qsym-schur
   prerequisites: [semistandard-tableau, descent-of-standard-tableau]
 - id: ribbon-schur-function

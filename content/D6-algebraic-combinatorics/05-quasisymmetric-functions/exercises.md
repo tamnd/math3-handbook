@@ -68,5 +68,5 @@ Let $\psi \colon \operatorname{QSym} \to \operatorname{QSym}$ be the additive ma
 :::
 
 ::: exercise exr:qsym-sinks {level=4}
-Let $X_G = \sum_\lambda c_\lambda e_\lambda$. Prove that $\sum_{\ell(\lambda) = j} c_\lambda$ is the number of acyclic orientations of $G$ with exactly $j$ sinks, the vertices with no arc out. Hint: let $\varphi \colon \operatorname{QSym} \to \mathbb{Z}[t]$ be the additive map with $\varphi(F_{n, D}) = \sum_k (t - 1)^{n-k}$ over the $k \in \{0, \dots, n\}$ with $\{1, \dots, k - 1\} \subseteq D \subseteq \{1, \dots, k\}$. Find $\varphi(K_{P, \theta})$ for a strict labeling $\theta$.
+Let $X_G = \sum_\lambda c_\lambda e_\lambda$. The following is a theorem of Stanley [@stanley1995, Theorem 3.3]. Prove that $\sum_{\ell(\lambda) = j} c_\lambda$ is the number of acyclic orientations of $G$ with exactly $j$ sinks, the vertices with no arc out. Hint: let $\varphi \colon \operatorname{QSym} \to \mathbb{Z}[t]$ be the additive map with $\varphi(F_{n, D}) = \sum_k (t - 1)^{n-k}$ over the $k \in \{0, \dots, n\}$ with $\{1, \dots, k - 1\} \subseteq D \subseteq \{1, \dots, k\}$. For $k = 0$ both outer sets are empty. Find $\varphi(K_{P, \theta})$ for a strict labeling $\theta$.
 :::
