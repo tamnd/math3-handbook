@@ -36,7 +36,7 @@ func equal(a, b map[string]int64) bool {
 }
 
 // The diagonal is a chain map: Delta_{i,j}(dx) = (d (x) 1) Delta_{i+1,j}(x) + (-1)^i (1 (x) d) Delta_{i,j+1}(x)
-// for all basis elements x of Q_{i+j+1}, in the degrees -3 <= i, j <= 2.
+// for all basis elements x of X_{i+j+1}, in the degrees -3 <= i, j <= 2.
 func TestChainMap(t *testing.T) {
 	for _, gr := range groups {
 		g := gr.g

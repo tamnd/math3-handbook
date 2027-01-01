@@ -1,10 +1,10 @@
 // Package cup computes cup products in the Tate cohomology of a finite group with trivial coefficients.
 //
-// The program uses the standard complete resolution in homogeneous form. For k >= 0 the basis of Q_k is the set of
-// tuples (g_0, ..., g_k). For k = -m <= -1 the basis of Q_k is the set of tuples [g_1, ..., g_m]. The group acts on
-// every entry from the left. A cochain of degree k with trivial coefficients is a function on the basis of Q_k that
-// does not change when we multiply all entries on the left by one element. The diagonal Delta_{i,j} sends Q_{i+j} to
-// Q_i (x) Q_j, and the cup product of two cochains is (f (x) h) composed with the diagonal.
+// The program uses the standard complete resolution in homogeneous form. For k >= 0 the basis of X_k is the set of
+// tuples (g_0, ..., g_k). For k = -m <= -1 the basis of X_k is the set of tuples [g_1, ..., g_m]. The group acts on
+// every entry from the left. A cochain of degree k with trivial coefficients is a function on the basis of X_k that
+// does not change when we multiply all entries on the left by one element. The diagonal Delta_{i,j} sends X_{i+j} to
+// X_i (x) X_j, and the cup product of two cochains is (f (x) h) composed with the diagonal.
 package cup
 
 // Group is a finite group given by its multiplication table. Element 0 is the identity.
@@ -78,7 +78,7 @@ func Tuples(n, q int) [][]int {
 	return out
 }
 
-// Len returns the length of the basis tuples of Q_k.
+// Len returns the length of the basis tuples of X_k.
 func Len(k int) int {
 	if k >= 0 {
 		return k + 1
@@ -92,7 +92,7 @@ type Term struct {
 	T []int
 }
 
-// Pair is C times the basis element L (x) R of Q_i (x) Q_j.
+// Pair is C times the basis element L (x) R of X_i (x) X_j.
 type Pair struct {
 	C    int64
 	L, R []int
@@ -116,7 +116,7 @@ func reversed(s []int) []int {
 
 // region boundary
 
-// Boundary returns d(x) for a basis element x of Q_k. The result lies in Q_{k-1}.
+// Boundary returns d(x) for a basis element x of X_k. The result lies in X_{k-1}.
 func (g Group) Boundary(k int, x []int) []Term {
 	var out []Term
 	switch {
@@ -149,7 +149,7 @@ func sign(i int) int64 {
 
 // region diagonal
 
-// Diagonal returns Delta_{i,j}(x) for a basis element x of Q_{i+j}. All coefficients are 1.
+// Diagonal returns Delta_{i,j}(x) for a basis element x of X_{i+j}. All coefficients are 1.
 func (g Group) Diagonal(i, j int, x []int) []Pair {
 	n := i + j
 	var out []Pair
@@ -181,7 +181,7 @@ func (g Group) Diagonal(i, j int, x []int) []Pair {
 // endregion
 
 // Cochain is a cochain of degree Deg with values in Z/Mod, where Mod = 0 means Z. F gives the value on a basis
-// tuple of Q_Deg.
+// tuple of X_Deg.
 type Cochain struct {
 	Deg int
 	Mod int64
