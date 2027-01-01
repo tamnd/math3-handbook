@@ -18,7 +18,7 @@ Take the class formation $(\widehat{\mathbb{Z}}, \mathbb{Z})$ of @ex:clfm-zhat.
 :::
 
 ::: exercise exr:clfm-cyclic-pairing {level=2}
-Let $G$ be cyclic of order $n$ with the generator $\sigma$, and let $G$ act on $A = B = \mathbb{Z}/n$ with the trivial action. We identify $A \otimes B$ with $\mathbb{Z}/n$ as in @exr:clfm-graded-one.
+Let $G$ be cyclic of order $n \geq 2$ with the generator $\sigma$, and let $G$ act on $A = B = \mathbb{Z}/n$ with the trivial action. We identify $A \otimes B$ with $\mathbb{Z}/n$ as in @exr:clfm-graded-one.
 
 1. Show that $\widehat{H}^{-1}(G, B) = \mathbb{Z}/n$, $H^1(G, A) = \operatorname{Hom}(G, \mathbb{Z}/n)$ and $\widehat{H}^0(G, A \otimes B) = \mathbb{Z}/n$.
 2. Use @eq:clfm-low to compute $[f] \cup [b] \in \widehat{H}^0(G, \mathbb{Z}/n)$ for a homomorphism $f\colon G \to \mathbb{Z}/n$ and $b \in \mathbb{Z}/n$.
@@ -99,8 +99,8 @@ Let $G$ be a finite group. We say that $G$ has *periodic cohomology* when there 
 
 1. Show that each subgroup of a group with periodic cohomology has periodic cohomology.
 2. Use the fact that each element of $H^q(C_p \times C_p, \mathbb{Z})$ with $q \geq 1$ has order $1$ or $p$. Show that $C_p \times C_p$ does not have periodic cohomology. Conclude that each subgroup of order $p^2$ of a group with periodic cohomology is cyclic.
-3. Suppose that there is an exact sequence $0 \to \mathbb{Z} \to F_{n-1} \to \dots \to F_0 \to \mathbb{Z} \to 0$ of $G$-modules, with each $F_i$ free over $\mathbb{Z}[G]$. Show that $\widehat{H}^k(G, A) \cong \widehat{H}^{k+n}(G, A)$ for all $k$ and $A$. Let $G$ act freely and cellularly on a finite complex of dimension $n - 1$ with the homotopy type of $S^{n-1}$, with the trivial action on $H_{n-1}$. Then the cellular chains give such a sequence.
-4. The group $S_3$ has periodic cohomology. Read in the source which theorem says that $S_3$ does not act freely on a sphere.
+3. Suppose that there is an exact sequence $0 \to \mathbb{Z} \to F_{n-1} \to \dots \to F_0 \to \mathbb{Z} \to 0$ of $G$-modules, with each $F_i$ free over $\mathbb{Z}[G]$. Show that $\widehat{H}^k(G, A) \cong \widehat{H}^{k+n}(G, A)$ for all $k$ and $A$. Let $n \geq 2$, and let $G$ act freely and cellularly on a finite complex of dimension $n - 1$ with the homotopy type of $S^{n-1}$, with the trivial action on $H_{n-1}$. Then the cellular chains give such a sequence.
+4. The group $S_3$ has periodic cohomology. Read in the source which theorem says that $S_3$ does not act freely by homeomorphisms on a sphere.
 :::
 
 ::: exercise exr:clfm-compute-c6 {level=2 compute=true}

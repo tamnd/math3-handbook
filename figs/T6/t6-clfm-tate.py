@@ -82,7 +82,7 @@ ALT = ("Three rows. The first row is the exact sequence 0, C, C(u), I_G, 0, with
        "right: the Tate groups of C(u) over every subgroup H are 0. The second row is 0, I_G, Z[G], Z, 0, with the "
        "augmentation; on its right: the Tate groups of Z[G] over H are 0. The modules C(u) and Z[G] sit in shaded "
        "boxes. The third row is the chain of Tate groups of Z in degree q, of I_G in degree q + 1 and of C in degree "
-       "q + 2, joined by the connecting maps delta I and delta C. A curved arrow below joins the first group to the "
+       "q + 2, joined by the connecting maps delta I and delta C. A bent arrow below joins the first group to the "
        "last one and carries the label a maps to a cup u.")
 
 

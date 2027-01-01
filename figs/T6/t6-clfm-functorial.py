@@ -35,8 +35,13 @@ for a in range(12):
     assert rec(n_small, k, 2 * a) == rec(n_small, kp, a)
     # 3. inclusion and transfer
     assert transfer(n_small, k, kp, rec(n_small, k, a)) == rec(n_small, kp, a)
-    # 4. conjugation: the group is abelian and the action on Z is trivial
-    assert rec(n_small, k, a) == rec(n_small, k, a)
+    # 4. conjugation by sigma = s in Zhat/12: sigma K_1 = K_1 and sigma L = L, since the subgroups are stable,
+    # sigma acts trivially on C = Z, and c_sigma(g) = sigma + g - sigma. The group is abelian and the action is
+    # trivial, so both sides are the same element; the loop computes them.
+    for s in range(12):
+        assert {(s + x - s) % 12 for x in range(0, 12, k)} == set(range(0, 12, k))
+        assert {(s + x - s) % 12 for x in range(0, 12, n_small)} == set(range(0, 12, n_small))
+        assert (s + rec(n_small, k, a) - s) % n_small == rec(n_small, k, a)
 
 SQUARES = [
     (r"\text{projection}", r"C_K/N_{M/K}C_M", r"\operatorname{Gal}(M/K)^{\mathrm{ab}}",

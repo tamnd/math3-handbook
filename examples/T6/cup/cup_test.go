@@ -273,8 +273,9 @@ func ExampleGroup_Cup() {
 }
 
 // The products x_a u x_b in H^2(C_n, Z/n) for the classes x_a in H^1(C_n, Z/n) = Hom(C_n, Z/n) with
-// x_a(sigma) = a, measured by iota(c) = sum of c(t, sigma) over t. For n = 6 the value is 3ab mod 6; for n = 5 it
-// is 0.
+// x_a(sigma) = a, measured by the sum of phi(t, sigma) over t; the example also checks the value Iota(phi, 1), the
+// sum of phi(sigma, t) over t, through the cup product with sigma-bar. For n = 6 the value is 3ab mod 6; for n = 5
+// it is 0.
 func ExampleGroup_Iota() {
 	for _, n := range []int{6, 5} {
 		g := Cyclic(n)

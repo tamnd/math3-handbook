@@ -82,7 +82,7 @@ The class $u_{L/K'}$ generates $H^2(L/K')$, so $x = k u_{L/K'}$ for an integer $
 $$ \operatorname{inv}_{L/K}(\operatorname{cor} x) = k[K' : K]\operatorname{inv}_{L/K}(u_{L/K}) = \frac{k[K' : K]}{[L : K]} = \frac{k}{[L : K']} = \operatorname{inv}_{L/K'}(x) . $$
 :::
 
-Parts 1 and 2 are the axioms 3 and 2, said with fundamental classes. Part 3 and @prop:clfm-cor are consequences, and the proofs use only that restriction is onto between the cyclic groups $H^2(L/K)$ and $H^2(L/K')$. Milne works with one map $\operatorname{inv}_K$ on the union of the groups $H^2(L/K)$ over all normal $L$ [@milne2020, Chapter III, Section 2]. Axiom 2 is what makes the maps $\operatorname{inv}_{L/K}$ fit together into such a map.
+Parts 1 and 2 are the axioms 3 and 2, said with fundamental classes. Part 3 and @prop:clfm-cor are consequences. Their proofs use part 1, the rule $\operatorname{cor} \circ \operatorname{res} = [K' : K]$ of @prop:tcoh-cor-res, and the fact that restriction is onto between the cyclic groups $H^2(L/K)$ and $H^2(L/K')$. Milne works with one map $\operatorname{inv}_K$ on the union of the groups $H^2(L/K)$ over all normal $L$ [@milne2020, Chapter III, Section 2]. Axiom 2 is what makes the maps $\operatorname{inv}_{L/K}$ fit together into such a map.
 
 ## Each layer satisfies Tate's hypotheses
 
@@ -91,7 +91,7 @@ Let $L/K$ be a normal layer of a class formation, with $G = \operatorname{Gal}(L
 :::
 
 ::: pitfall pit:clfm-formation-all-layers
-The axioms concern all normal layers, not only the layers over one base field. For the trivial module $\mathbb{Z}$ over a finite group $G$ that is not cyclic, $H^2(G, \mathbb{Z}) \cong \operatorname{Hom}(G, \mathbb{Q}/\mathbb{Z})$ has the order $\lvert G^{\mathrm{ab}} \rvert$, and it is not cyclic of order $\lvert G \rvert$. So a profinite group with the trivial module $\mathbb{Z}$ can be a class formation only if each group $\operatorname{Gal}(L/K)$ is cyclic, as for $\widehat{\mathbb{Z}}$.
+The axioms concern all normal layers, not only the layers over one base field. For example, take the trivial module $\mathbb{Z}$. For a finite group $G$ that is not cyclic, $H^2(G, \mathbb{Z}) \cong \operatorname{Hom}(G, \mathbb{Q}/\mathbb{Z})$ has the order $\lvert G^{\mathrm{ab}} \rvert$, and it is not cyclic of order $\lvert G \rvert$. So a profinite group with the trivial module $\mathbb{Z}$ can be a class formation only if each group $\operatorname{Gal}(L/K)$ is cyclic, as for $\widehat{\mathbb{Z}}$. Each normal layer $L/K$ must pass the test, whatever its base field $K$.
 :::
 
 ::: check chk:clfm-class-formations

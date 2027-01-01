@@ -4,13 +4,13 @@ title: Notes
 
 ## History
 
-Cocycles of degree $2$ appear implicitly in class field theory from the 1920s on. Milne says that Nakayama, Hochschild and Tate made systematic use of cohomology in the 1950s [@milne2020, Chapter V, Notes]. Hochschild and Nakayama showed how cohomology can replace the arguments with Brauer groups [@hochschildnakayama1952] [@milne2020, Introduction, Notes].
+Cocycles of degree $2$ appear implicitly in class field theory from the 1920s on. Milne says that Nakayama, Hochschild and Tate made systematic use of cohomology in the 1950s [@milne2020, Chapter V, Section 3, Notes]. Hochschild and Nakayama showed how cohomology can replace the arguments with Brauer groups [@hochschildnakayama1952] [@milne2020, Introduction, Notes].
 
-Tate published his theorem on the cup product with a class of $H^2$ in 1952 [@tate1952]. No account of the Tate groups in negative degrees was in print then. So Tate proved the theorem only in the degrees $r \geq 0$, and he promised the negative degrees and the Artin map for later [@milne2020, Chapter II, Notes]. Milne's proof in Chapter II follows Tate's original proof. Section 2.3 gives the theorem in all degrees, since Chapter 1 builds the Tate groups in all degrees.
+Tate published his theorem in 1952 [@tate1952]. Milne's proof of it in his Chapter II follows Tate's original proof. Milne says that no account of the Tate groups was in print then. So Tate proved the theorem only in the degrees $r \geq 0$, and he promised the negative degrees and the Artin map for later [@milne2020, Chapter II, Section 4, Notes]. Section 2.3 gives the theorem in all degrees, since Chapter 1 builds the Tate groups in all degrees.
 
-In 1951 and 1952 Artin and Tate gave a seminar at Princeton. Milne describes its treatment of class field theory as purely algebraic and cohomological, and he calls the seminar influential [@milne2020, Chapter V, Notes]. Its notes appeared later as a book [@artintate2009]. Section 2.4 states the axioms with one invariant map for each normal layer.
+In 1951 and 1952 Artin and Tate gave a seminar at Princeton. Milne describes its treatment of class field theory as purely algebraic and cohomological, and he calls the seminar influential [@milne2020, Chapter V, Section 3, Notes]. Its notes appeared later as a book [@artintate2009]. Section 2.4 states the axioms with one invariant map for each normal layer.
 
-The theme of @exr:clfm-periodic has its own history [@hambleton2014, Section 2]. In the 1940s P. A. Smith showed that a finite group that acts freely on a sphere has no subgroup $C_p \times C_p$. The book of Cartan and Eilenberg shows that the finite groups with this property are exactly the groups with periodic cohomology. In the late 1950s Milnor found a second condition on the subgroups of order $2p$ [@milnor1957].
+The theme of @exr:clfm-periodic has its own history [@hambleton2014, Section 2]. In the 1940s P. A. Smith showed that a finite group that acts freely by homeomorphisms on a sphere has no subgroup $C_p \times C_p$. The book of Cartan and Eilenberg shows that the finite groups with this property are exactly the groups with periodic cohomology. In the late 1950s Milnor found a second condition on the subgroups of order $2p$ [@milnor1957].
 
 ## Where it goes
 

@@ -15,7 +15,7 @@ The group acts on all entries from the left. On the dual basis this is $g(y)^* =
 
 We need three pieces of notation for tuples. The tuple $x^{(k)}$ is $x$ with the entry $x_k$ left out, and for $s = (s_1, \dots, s_r)$ the tuple $s^{(l)}$ is $s$ without $s_l$. The tuple $\overleftarrow{s} = (s_r, \dots, s_1)$ is $s$ in reverse order. For $y \in G^m$, $u \in G$ and $0 \leq k \leq m$, the tuple $y \ast_k u = (y_1, \dots, y_k, u, y_{k+1}, \dots, y_m)$ puts $u$ into the gap after the first $k$ entries. A comma between tuples joins them, so $(x, s) = (x_0, \dots, x_n, s_1, \dots, s_r)$.
 
-The differential of $X$ in degrees $n \geq 1$ is @eq:grco-bar-homogeneous, $\partial x = \sum_k (-1)^k x^{(k)}$. At the joint, $\partial_0 = \varepsilon^*\varepsilon$ sends $(x_0)$ to $\varepsilon = \sum_{s \in G} (s)^*$. In negative degrees $\partial_{-m} = d_m^*$ sends $(y)^*$ to the function $z \mapsto \sum_k (-1)^k (y)^*(z^{(k)})$ on $G^{m+1}$. This function takes the value $(-1)^k$ at $z = y \ast_k u$ and is $0$ at the other tuples. So
+The differential of $X$ in degrees $n \geq 1$ is @eq:grco-bar-homogeneous, $\partial x = \sum_k (-1)^k x^{(k)}$. At the joint, $\partial_0 = \varepsilon^*\varepsilon$ sends $(x_0)$ to $\varepsilon = \sum_{s \in G} (s)^*$. In negative degrees $\partial_{-m} = d_m^*$ sends $(y)^*$ to the function $z \mapsto \sum_k (-1)^k (y)^*(z^{(k)})$ on $G^{m+1}$. Its value at $z$ is the sum of the signs $(-1)^k$ over the $k$ with $z^{(k)} = y$, that is, with $z = y \ast_k u$ for some $u$. It is $0$ at the other tuples. So
 $$ \partial (x_0) = \sum_{s \in G} (s)^* , \qquad \partial (y)^* = \sum_{k=0}^{m} (-1)^k \sum_{u \in G} (y \ast_k u)^* . $$ {#eq:clfm-boundary-dual}
 
 ::: lemma lem:clfm-diagonal (The diagonal of the complete resolution) {lean="none: Mathlib has no complete resolutions, so it has no diagonal on them"}
@@ -73,7 +73,7 @@ $$ L = \sum_{k=0}^{m} (-1)^k \sum_{u \in G} (z_1, \dots, z_a)^* \otimes (z_{a+1}
 If $a \geq 2$, then $T_1 = \partial(y_1, \dots, y_{a-1})^* \otimes (y_a, \dots, y_m)^*$ gives the terms $k \leq a - 1$ of $L$. If $a = 1$, rule 3 gives $\Delta_{0,j}(y)^* = (y_1) \otimes (y)^*$, and $T_1 = \sum_u (u)^* \otimes (y)^*$ is the term $k = 0$ of $L$. If $b \geq 2$, then $T_2 = (-1)^a (y_1, \dots, y_a)^* \otimes \partial(y_{a+1}, \dots, y_m)^*$ gives the terms $k = a + k'$ of $L$ with $0 \leq k' \leq b - 1$. If $b = 1$, then $m = a$, rule 5 gives $\Delta_{i,0}(y)^* = (y)^* \otimes (y_m)$, and $T_2 = (-1)^a \sum_u (y)^* \otimes (u)^*$ is the term $k = m$ of $L$. No extra terms occur.
 :::
 
-The program of this chapter has the same six rules. The test `TestChainMap` checks @eq:clfm-chain for all basis elements of degree $-3$ to $3$, for the groups $C_2$, $C_3$, $C_4$ and $S_3$. The test `TestEquivariant` checks that the rules commute with the action.
+The program of this chapter has the same six rules. The test `TestChainMap` checks @eq:clfm-chain for $-3 \leq i, j \leq 2$ and the groups $C_2$, $C_3$, $C_4$ and $S_3$. It checks it at the basis elements of degree $i + j + 1$ between $-3$ and $3$ whose first entry is $1$. The test `TestEquivariant` checks that the rules commute with the action, and this gives the other basis elements.
 
 ```go file=examples/T6/cup/cup.go region=diagonal
 // Diagonal returns Delta_{i,j}(x) for a basis element x of X_{i+j}. All coefficients are 1.
@@ -153,7 +153,7 @@ If moreover $\mu = \mu'$ whenever $p_1 = \cdots = p_r = 0$, then $\mu = \mu'$.
 :::
 
 ::: proof
-First, $\widehat{H}^q(H, \mathbb{Z}[G] \otimes M) = 0$ for every subgroup $H$, every $G$-module $M$ and every $q$. Indeed, as an $H$-module $\mathbb{Z}[G]$ is the direct sum of the modules $\mathbb{Z}[H]t$ over the right cosets $Ht$, and $h \mapsto ht$ is an isomorphism $\mathbb{Z}[H] \cong \mathbb{Z}[H]t$. So $\mathbb{Z}[G] \otimes M$ is a finite direct sum of modules $\mathbb{Z}[H] \otimes M$, and @prop:tcoh-induced-trivial for $H$ gives the claim. The tensor product of $\mathbb{Z}[G] \otimes M$ with other modules is again of this form.
+First, $\widehat{H}^q(H, \mathbb{Z}[G] \otimes M) = 0$ for every subgroup $H$, every $G$-module $M$ and every $q$. Indeed, as an $H$-module $\mathbb{Z}[G]$ is the direct sum of the modules $\mathbb{Z}[H]t$ over the right cosets $Ht$, and $h \mapsto ht$ is an isomorphism $\mathbb{Z}[H] \cong \mathbb{Z}[H]t$. So $\mathbb{Z}[G] \otimes M$ is a finite direct sum of modules $\mathbb{Z}[H] \otimes M$. These are induced $H$-modules by @lem:tcoh-diagonal, and @prop:tcoh-induced-trivial for $H$ gives the claim. The tensor product of $\mathbb{Z}[G] \otimes M$ with other modules is again of this form.
 
 We use two sequences from @prop:tcoh-shift, tensored with $A_k$:
 $$ 0 \to A_k \to \mathbb{Z}[G] \otimes A_k \to J_G \otimes A_k \to 0 , \qquad 0 \to I_G \otimes A_k \to \mathbb{Z}[G] \otimes A_k \to A_k \to 0 . $$
@@ -308,6 +308,8 @@ $$ 0 \to I_G \to \mathbb{Z}[G] \xrightarrow{\ \varepsilon\ } \mathbb{Z} \to 0 , 
 Both split over $\mathbb{Z}$. Tensor them with a $G$-module $A$, and let $\delta_1$ and $\delta_2$ be the connecting maps. The middle terms have no Tate cohomology, so
 $$ \theta_\sigma = \delta_2\delta_1 \colon \widehat{H}^q(G, A) \to \widehat{H}^{q+1}(G, I_G \otimes A) \to \widehat{H}^{q+2}(G, A) $$
 is an isomorphism for every $q$. This is a second proof of part 2 of @thm:tcoh-periodic, and the next proposition writes $\theta_\sigma$ as a cup product.
+
+In fact $\theta_\sigma$ is the isomorphism of part 2 of @thm:tcoh-periodic. To see this, we compute with the periodic complete resolution of its proof, which @prop:tcoh-independent allows. There a class of even degree is given by $a \in A^G$, a class of odd degree by $a \in A$ with $N_Ga = 0$, and the isomorphism of part 2 keeps $a$. Let $a \in A^G$. It lifts to $1 \otimes a$, and $(\sigma - 1)(1 \otimes a) = (\sigma - 1) \otimes a$, so $\delta_1[a] = [(\sigma - 1) \otimes a]$. This element lifts to $1 \otimes a$ under $(\sigma - 1) \otimes 1$, and $N_G(1 \otimes a) = N_G \otimes a$. So $\theta_\sigma[a] = [a]$. Now let $N_Ga = 0$. Then $\delta_1[a]$ is the class of $y = N_G(1 \otimes a) = \sum_i \sigma^i \otimes \sigma^i a$, with $0 \leq i \leq n - 1$. Put $c_i = -\sum_{j=1}^{i} \sigma^j a$ and $x = \sum_i \sigma^i \otimes c_i$. Then $((\sigma - 1) \otimes 1)x = y$, since $c_{i-1} - c_i = \sigma^i a$ for $i \geq 1$, and $c_{n-1} - c_0 = a$ because $N_Ga = 0$. Also $\sigma c_{i-1} - c_i = \sigma a$ for all $i$, with $c_{-1} = c_{n-1}$, so $(\sigma - 1)x = N_G \otimes \sigma a$. So $\theta_\sigma[a] = [\sigma a] = [a]$, since $\sigma a - a \in (\sigma - 1)A$.
 
 ::: proposition prop:clfm-periodic-cup (Periodicity is a cup product) {lean="none: Mathlib has no cup product on Tate cohomology"}
 Let $\chi_\sigma\colon G \to \mathbb{Q}/\mathbb{Z}$ be the character with $\chi_\sigma(\sigma) = \frac1n$. Then $\delta\chi_\sigma$ generates $\widehat{H}^2(G, \mathbb{Z})$, and $\theta_\sigma(a) = a \cup \delta\chi_\sigma$ for every $G$-module $A$, every $q$ and every $a \in \widehat{H}^q(G, A)$. So the cup product with any generator of $\widehat{H}^2(G, \mathbb{Z})$ is an isomorphism $\widehat{H}^q(G, A) \to \widehat{H}^{q+2}(G, A)$.

@@ -75,7 +75,7 @@ Take $(\widehat{\mathbb{Z}}, \mathbb{Z})$ with $K = K_1$, $K' = K_2$, $L = K_6$ 
 3. $C_{K_1} \subseteq C_{K_2}$ is the identity of $\mathbb{Z}$. The group $\operatorname{Gal}(K_6/K_1)$ is abelian, so @thm:tcoh-transfer gives $\operatorname{Ver}(g) = [K_2 : K_1]g = 2g$. Indeed, in an abelian group the sum of the elements $h(g, t) = t + g - t'$ is $[G : H]g$, since $t'$ runs through the representatives when $t$ does. So $\operatorname{Ver}(\operatorname{rec}_{K_6/K_1}(a)) = 2a + 6\widehat{\mathbb{Z}} = \operatorname{rec}_{K_6/K_2}(a)$. In words: the transfer sends the Frobenius of $K_1$ to the Frobenius of $K_2$.
 4. $\widehat{\mathbb{Z}}$ is abelian and $\mathbb{Z}$ has the trivial action, so both sides of part 4 are $\operatorname{rec}_{L/K}(a)$.
 
-The script of @fig:clfm-functorial checks these four equalities for all $a$ modulo $12$.
+The script of @fig:clfm-functorial checks the first three equalities for all $a$ modulo $12$. It also computes the fourth for all $\sigma$ modulo $12$, but there both sides are the same element, since the group is abelian and the action is trivial.
 :::
 
 ::: check chk:clfm-functoriality
