@@ -426,6 +426,8 @@ symbols:
         meaning: 'the determinant of the matrix I - \lambda K_n of a rule, as D_n(\lambda)'
       - scope: A18/01-weyl-algebra
         meaning: 'the differential operators of order at most m on a commutative k-algebra S, as D_m(S)'
+      - scope: C21/07-repeated-games
+        meaning: 'the value of a one-shot deviation to a_i'' at (h, \omega), as D_i(\sigma | h, \omega, a_i'')'
   - latex: 'E_{.}(.)'
     meaning: the elementary matrix of the row operation R_i -> R_i + c R_j
     concept: elementary-matrix
@@ -849,6 +851,8 @@ symbols:
       - scope: C24/03-observability
         meaning: 'the observability Gramian of a pair (C, A) on [0, T], as M_T'
         concept: observability-gramian
+      - scope: C21/07-repeated-games
+        meaning: 'the spread of the stage payoffs of player i in a repeated game, as M_i'
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -1112,6 +1116,8 @@ symbols:
       - scope: C24/04-stabilization
         meaning: 'the gain matrix of a Luenberger observer, with the error matrix A - L C'
         concept: luenberger-observer
+      - scope: C21/07-repeated-games
+        meaning: 'the length of a punishment'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -2715,6 +2721,8 @@ symbols:
         meaning: 'the graph of a morphism u of S-schemes, as a morphism X to X x_S Y'
       - scope: G16/04-lagrangian-submanifolds
         meaning: 'the graph of a 1-form \alpha on Q in the cotangent bundle of Q, as \Gamma_\alpha'
+      - scope: C21/07-repeated-games
+        meaning: 'the repeated game with incomplete information on one side with n periods and the prior p, as \Gamma_n(p)'
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -3099,6 +3107,8 @@ symbols:
         meaning: 'the inner product of two functions or forms in a weighted space, linear in the second place, as (g, f)'
       - scope: N15/11-bergman-kernel
         meaning: 'the inner product of two square integrable functions, linear in the second place, as (g, f)'
+      - scope: C21/07-repeated-games
+        meaning: 'a public device (\Omega, \pi) of a repeated game, or an automaton with the states Q, the initial state q^0, the output f and the transition \phi, as (Q, q^0, f, \phi)'
   - latex: '\lim_{x \to .} .'
     meaning: the limit of the function f at a, as \lim_{x \to a} f(x); with a^+ or a^- the one-sided limits, with \infty the limit at infinity
     concept: function-limit
@@ -3167,6 +3177,8 @@ symbols:
         meaning: 'the efficacy of a vaccine'
       - scope: C21/05-extensive-games
         meaning: 'the right-hand side for the realization plans of player 1'
+      - scope: C21/07-repeated-games
+        meaning: 'the payoff vector of a stage equilibrium'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -4319,6 +4331,8 @@ symbols:
         meaning: 'the mixed volume of n convex bodies, as V(K_1, ..., K_n), and the mixed volume with j copies of K and n - j copies of L, as V(K[j], L[n - j])'
       - scope: G26/11-minkowski-problem
         meaning: 'the volume of the polytope P(h), as V(h)'
+      - scope: C21/07-repeated-games
+        meaning: 'the payoffs of an automaton that starts in the state $q$'
   - latex: 'E(.)'
     meaning: the edge set of a graph G
     concept: graph-edge
@@ -5510,6 +5524,8 @@ symbols:
         meaning: 'the sum of 1 - e^{-x/2^k} over k >= 0, as B(x)'
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the number of relatively bounded regions of a real arrangement \mathcal{A}, as B(\mathcal{A})'
+      - scope: C21/07-repeated-games
+        meaning: 'the payoffs enforceable with respect to $W$'
   - latex: '\overline{B}(\mathbf{a}, r)'
     meaning: the closed ball of radius r around a point a of R^n
     concept: closed-ball
@@ -5598,6 +5614,8 @@ symbols:
         meaning: 'the left annihilator of a subset X of a ring, the set of r with rx = 0 for all x in X, as \ell(X)'
       - scope: D6
         meaning: 'the number of nonzero parts of a partition \lambda, as \ell(\lambda)'
+      - scope: C21/07-repeated-games
+        meaning: 'the length of $h$'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -5963,6 +5981,8 @@ symbols:
     local:
       - scope: D5/07-reed-solomon-bch
         meaning: 'the subfield subcode of C, the codewords with all letters in F_q'
+      - scope: C21/07-repeated-games
+        meaning: 'the continuation of a profile \sigma of a repeated game after the history h, as \sigma|_h'
   - latex: 'T/U'
     meaning: the operator that T gives on the quotient space V/U
     concept: quotient-operator
@@ -9370,6 +9390,8 @@ symbols:
         meaning: 'the set of the elements e with e in the closure of A_{>e}, as D(A)'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'the module of the polynomial tuples that are compatible with each hyperplane of an arrangement, as D(\mathcal{A})'
+      - scope: C21/07-repeated-games
+        meaning: 'the average game $\sum_k p^k G^k$'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -10538,6 +10560,8 @@ symbols:
         meaning: 'the local discrepancy $A([0, a))/n - \lvert a \rvert_\times$ of a point set'
       - scope: D15/06-streaming-sketches
         meaning: 'the failure probability'
+      - scope: C21/07-repeated-games
+        meaning: 'the discount factor'
   - latex: '\tau F'
     meaning: the polynomial F with its variables permuted by a permutation tau
     concept: resolvent-polynomial
@@ -13812,6 +13836,8 @@ symbols:
         meaning: 'the matrix of the rates of death and of moves in a stage model'
       - scope: C23/04-sir-model
         meaning: 'the matrix of the other changes'
+      - scope: C21/07-repeated-games
+        meaning: 'the feasible payoffs'
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -14606,6 +14632,8 @@ symbols:
         meaning: 'the Zaremba index of a lattice rule in two dimensions'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the exponent \ln(1/p_1)/\ln(1/p_2) of a locality-sensitive family'
+      - scope: C21/07-repeated-games
+        meaning: 'the radius of a cube in $V$'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -14906,6 +14934,8 @@ symbols:
         concept: stochastic-exponential
       - scope: D15/05-random-walks-electrical
         meaning: 'the energy of a flow $\theta$'
+      - scope: C21/07-repeated-games
+        meaning: 'the payoffs of the pure subgame perfect equilibria'
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
     meaning: the diagonal matrix of the column standard deviations of a data matrix
@@ -15096,6 +15126,8 @@ symbols:
         concept: inverse-variance-weighted-mean
       - scope: G27/01-peano-curves
         meaning: the four similarities w_0, ..., w_3 of the Hilbert curve
+      - scope: C21/07-repeated-games
+        meaning: 'the minmax payoff of player $i$'
   - latex: '\varepsilon^*'
     meaning: the finite-sample breakdown point of an estimator
     concept: breakdown-point
@@ -15493,6 +15525,8 @@ symbols:
         meaning: 'the Chebyshev polynomial of the second kind of degree n, as U_n'
       - scope: D9/09-invariance-principle
         meaning: 'the Gaussian noise operator, as U_\rho'
+      - scope: C21/07-repeated-games
+        meaning: 'the normalized payoff of player i in a repeated game, as U_i(\sigma)'
   # A8 Representations of Finite Groups, Chapter 5
   - latex: '\operatorname{Ind}_H^G'
     meaning: induction from a subgroup H to G, of a representation or of a class function
@@ -15563,6 +15597,8 @@ symbols:
         meaning: the incidence vector v_S of a set S, with an entry 1 for each element of S and an entry 0 for the others
       - scope: N15/04-pseudoconvexity
         meaning: 'a mollified function v_\varepsilon, and with two indices the second derivative v_{j \bar k} = \partial_j \bar\partial_k v'
+      - scope: C21/07-repeated-games
+        meaning: 'the value of the game \Gamma_n(p) with n periods, as v_n(p)'
   # D4 Probabilistic Method, Chapter 12
   - latex: 'p_c(.)'
     meaning: the critical probability of an up-set F, the p with mu_p(F) = 1/2, as p_c(F)
@@ -19412,6 +19448,8 @@ symbols:
     local:
       - scope: T8/07-siegels-lemma
         meaning: 'the volume of the part of [0, 1]^m where the sum of the coordinates is at most t, as V_m(t)'
+      - scope: C21/07-repeated-games
+        meaning: 'the value of following \sigma at the history h and the outcome \omega of the device, as V_i(\sigma | h, \omega)'
   - latex: '\mathfrak{k}'
     meaning: 'the Lie algebra of the maximal compact subgroup K, the skew-Hermitian matrices in the Lie algebra of G'
     volume: G12
@@ -20328,6 +20366,8 @@ symbols:
         meaning: 'the first coordinate of a point P \ne O of a Montgomery curve'
       - scope: C7/04-flows-cuts
         meaning: 'the capacity of an arc or edge a, as u(a)'
+      - scope: C21/07-repeated-games
+        meaning: 'the value of $D(p)$'
   - latex: 'A^s'
     meaning: 'the Steiner symmetrization of a set A in a fixed direction'
     concept: steiner-symmetrization
@@ -26292,3 +26332,34 @@ symbols:
     meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{C}^\infty) of the unitary group U(k), as BU(k)'
     concept: classifying-space
     volume: G11
+  # C21 Game Theory, Chapter 7
+  - latex: '\overline{u}_i'
+    meaning: 'the largest stage payoff of player i'
+    volume: C21
+  - latex: '\underline{u}_i'
+    meaning: 'the smallest stage payoff of player i'
+    volume: C21
+  - latex: 'G^\infty(.)'
+    meaning: 'the repeated game of the stage game G with the discount factor \delta, as G^\infty(\delta)'
+    concept: repeated-game
+    volume: C21
+  - latex: 'H^t'
+    meaning: 'the histories of length t of a repeated game'
+    volume: C21
+  - latex: 'm^i'
+    meaning: 'a minmax profile against player i'
+    concept: minmax-payoff
+    volume: C21
+  - latex: 'V^*'
+    meaning: 'the feasible and strictly individually rational payoffs'
+    volume: C21
+  - latex: 'G^T'
+    meaning: 'the game repeated T times'
+    volume: C21
+  - latex: 'x^j'
+    meaning: 'the payoff after the punishment of j'
+    volume: C21
+  - latex: '\operatorname{cav} .'
+    meaning: 'the concavification of u, the least concave function above u, as \operatorname{cav} u'
+    concept: concavification
+    volume: C21

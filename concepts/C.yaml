@@ -10634,6 +10634,66 @@
   home: C21/07-repeated-games/04-rpgm-automata
   prerequisites: [repeated-game, nash-equilibrium]
   mathlib: none
+- id: folk-theorem
+  term:
+    en: folk theorem
+    vi: định lý dân gian
+  forms:
+    en: [folk theorems]
+    vi: [các định lý dân gian]
+  home: C21/07-repeated-games/06-rpgm-fudenberg-maskin
+  prerequisites: [repeated-game, subgame-perfect-equilibrium, minmax-payoff]
+  mathlib: none
+- id: enforceable-payoff
+  term:
+    en: enforceable payoff
+    vi: lợi ích cưỡng chế được
+  forms:
+    en: [enforceable, enforceable payoffs]
+    vi: [cưỡng chế được, các lợi ích cưỡng chế được]
+  home: C21/07-repeated-games/07-rpgm-self-generation
+  prerequisites: [repeated-game, nash-equilibrium]
+  mathlib: none
+- id: self-generating-set
+  term:
+    en: self-generating set
+    vi: tập tự sinh
+  forms:
+    en: [self-generating, self-generation]
+    vi: [tự sinh, sự tự sinh]
+  home: C21/07-repeated-games/07-rpgm-self-generation
+  prerequisites: [enforceable-payoff, subgame-perfect-equilibrium]
+  mathlib: none
+- id: incomplete-information-one-side
+  term:
+    en: game with incomplete information on one side
+    vi: trò chơi thông tin không đầy đủ một phía
+  forms:
+    en: [repeated game with incomplete information on one side, incomplete information on one side]
+    vi: [trò chơi lặp với thông tin không đầy đủ một phía, thông tin không đầy đủ một phía]
+  home: C21/07-repeated-games/08-rpgm-cav-u
+  prerequisites: [repeated-game, matrix-game, value-of-a-game]
+  mathlib: none
+- id: concavification
+  term:
+    en: concavification
+    vi: phép lõm hóa
+  forms:
+    en: [cav u, concave hull]
+    vi: [bao lõm]
+  home: C21/07-repeated-games/08-rpgm-cav-u
+  prerequisites: [concave-function, convex-hull]
+  mathlib: none
+- id: nonrevealing-strategy
+  term:
+    en: nonrevealing strategy
+    vi: chiến lược không tiết lộ
+  forms:
+    en: [nonrevealing, nonrevealing strategies]
+    vi: [không tiết lộ, các chiến lược không tiết lộ]
+  home: C21/07-repeated-games/08-rpgm-cav-u
+  prerequisites: [incomplete-information-one-side, behavior-strategy]
+  mathlib: none
 - id: pole-placement
   term:
     en: pole placement

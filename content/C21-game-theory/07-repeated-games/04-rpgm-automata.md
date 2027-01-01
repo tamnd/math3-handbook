@@ -71,7 +71,7 @@ So grim trigger is a subgame perfect equilibrium if and only if $\delta \ge \fra
 :::
 
 ::: figure fig:rpgm-automata {fig=c21-rpgm-automata width=0.85}
-The automaton of one player for grim trigger (left) and for tit for tat (right). Each circle is a state, with the action of the player inside, and the arrow without a source marks the initial state. An arrow is a transition. For grim trigger it is labeled by the profile of the period, and "else" means all other profiles. For tit for tat it is labeled by the action of the other player. The automata of the text are pairs of these, one for each player.
+The automaton of one player for grim trigger (left) and for tit for tat (right). Each circle is a state, with the action of the player inside, and the arrow without a source marks the initial state. An arrow is a transition. For grim trigger it is labeled by the profile of the period, and "else" means all other profiles. An arrow without a label is taken after every profile. For tit for tat it is labeled by the action of the other player. The automata of the text are pairs of these, one for each player.
 :::
 
 ::: example ex:rpgm-tft (Tit for tat)
@@ -87,7 +87,7 @@ which gives $V_1(CD) = 5/(1 + \delta)$ and $V_1(DC) = 5 \delta/(1 + \delta)$. Ea
 The tests in $CC$ and in $DD$ need $\delta \ge \frac23$ and $\delta \le \frac14$. So tit for tat is a subgame perfect equilibrium for no $\delta$. After one defection by player 1, tit for tat makes the players alternate between $(C, D)$ and $(D, C)$ forever. After a period of $(D, D)$ it makes them defect forever. For a patient player, both punishments are too hard on the punisher himself.
 :::
 
-Tit for tat is still a Nash equilibrium for $\delta \ge \frac23$. Against tit for tat, player 1 faces a problem with one decision maker: the state $s_t$ is the action of player 2 in period $t$, which is the action of player 1 in period $t - 1$, with $s_0 = C$. Player 1 gets $u_1(a_t, s_t)$, and then $s_{t + 1} = a_t$. Let $\delta \ge \frac23$, and put $W(C) = 3$ and $W(D) = 3 \delta$. Then for each state $s$ and action $a$
+Tit for tat is still a Nash equilibrium for $\delta \ge \frac23$. Against tit for tat, player 1 faces a problem with one decision maker. The state $s_t$ is the action of player 2 in period $t$, which is the action of player 1 in period $t - 1$, with $s_0 = C$. Player 1 gets $u_1(a_t, s_t)$, and then $s_{t + 1} = a_t$. Let $\delta \ge \frac23$, and put $W(C) = 3$ and $W(D) = 3 \delta$. Then for each state $s$ and action $a$
 $$ W(s) \ge (1 - \delta) u_1(a, s) + \delta W(a) . $$ {#eq:rpgm-tft-bound}
 Indeed, the four cases read $3 \ge 3$, $3 \ge 5(1 - \delta) + 3 \delta^2$, $3 \delta \ge 3 \delta$ and $3 \delta \ge 1 - \delta + 3 \delta^2$. The second is $(3 \delta - 2)(\delta - 1) \le 0$, and the fourth is $(3 \delta - 1)(\delta - 1) \le 0$; both hold for $\delta \ge \frac23$. Let player 1 use any strategy. Take the expectation of @eq:rpgm-tft-bound at $(s_t, a_t)$, multiply by $\delta^t$, and add over $t < k$. The terms $\delta^{t + 1} \, \mathbb{E} \, W(s_{t + 1})$ cancel, and
 $$ W(C) - \delta^k \, \mathbb{E} \, W(s_k) \ge (1 - \delta) \sum_{t < k} \delta^t \, \mathbb{E} \, u_1(a_t, s_t) . $$
