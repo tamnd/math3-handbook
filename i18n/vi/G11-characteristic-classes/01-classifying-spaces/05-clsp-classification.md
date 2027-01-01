@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân loại"
 source: content/G11-characteristic-classes/01-classifying-spaces/05-clsp-classification.md
-source_hash: "28a94d0f"
+source_hash: "76c299ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Cho $X$ là một không gian paracompact và Hausdorff.
 $$ g(e) = \big( \varphi_1 \bar{h}_1(e), \ \varphi_2 \bar{h}_2(e), \ \dots \big) \in (\mathbb{F}^k)^\infty = \mathbb{F}^\infty . $$
 Mỗi điểm có một lân cận chỉ gặp hữu hạn giá. Trên lân cận đó, $g$ lấy giá trị trong một $\mathbb{F}^{kn}$ nào đó và liên tục ở đó, nên $g$ liên tục. Trên $E_x$, có một $\varphi_i(x)$ dương, và khi đó $\varphi_i \bar{h}_i$ là đơn ánh trên $E_x$. Vậy $g$ là đơn ánh trên mỗi thớ, và @lem:clsp-injections cho một ánh xạ $f$ với $E \cong f^* \gamma_k$.
 
-*Đơn ánh.* Cho $f_0^* \gamma_k \cong f_1^* \gamma_k$, và gọi phân thớ này là $E$. Theo @lem:clsp-injections, ta được $g_0, g_1 \colon E \to \mathbb{F}^\infty$, đơn ánh trên các thớ, với $g_j(E_x) = f_j(x)$. Gọi $\pi \colon E \times I \to E$ là phép chiếu, và xem $E \times I$ là một phân thớ trên $X \times I$. Ba ánh xạ
+*Đơn ánh.* Cho $f_0^* \gamma_k \cong f_1^* \gamma_k$, và gọi phân thớ này là $E$. Theo @lem:clsp-injections, ta được $g_0, g_1 \colon E \to \mathbb{F}^\infty$, đơn ánh trên các thớ, với $g_j(E_x) = f_j(x)$. Ta xem $E \times I$ là một phân thớ trên $X \times I$. Ba ánh xạ
 $$ A_t g_0 , \qquad (1 - t) \, \mathrm{od} \, g_0 + t \, \mathrm{ev} \, g_1 , \qquad B_{1-t} \, g_1 $$
 liên tục trên $E \times I$ theo @lem:clsp-odd-even và @lem:clsp-union-products, và đơn ánh trên mỗi thớ $E_x \times \{ t \}$. Với ánh xạ ở giữa, $\mathrm{od}$ và $\mathrm{ev}$ dùng hai tập tọa độ rời nhau, nên một vectơ trong hạt nhân thỏa mãn $(1 - t) \mathrm{od} \, g_0(e) = 0$ và $t \, \mathrm{ev} \, g_1(e) = 0$, và do đó $e = 0$. Theo @lem:clsp-injections, áp dụng với phân thớ $E \times I$, mỗi ánh xạ cho một phép đồng luân $X \times I \to \operatorname{Gr}_k(\mathbb{F}^\infty)$. Các phép đồng luân này nối $f_0$ với $x \mapsto \mathrm{od} f_0(x)$, rồi với $x \mapsto \mathrm{ev} f_1(x)$, rồi với $f_1$.
 
