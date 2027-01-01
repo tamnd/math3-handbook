@@ -5244,6 +5244,8 @@ symbols:
     concept: transition-matrix
     volume: P1
     local:
+      - scope: G11/02-stiefel-whitney
+        meaning: 'the space of the lines in the fibres of a bundle E, as P(E)'
       - scope: A20/06-integrable-highest-weight
         meaning: 'the set of the weights of L(Lambda), as P(Lambda)'
       - scope: A18/08-polynomial-identities
@@ -5376,6 +5378,8 @@ symbols:
         meaning: 'the degree of $v$, its number of neighbours'
       - scope: G25/01-projective-plane-axioms
         meaning: 'the distance of two vertices x and y in the incidence graph, as d(x, y)'
+      - scope: A17/06-spectral-perturbation
+        meaning: 'the matching distance of two lists alpha and beta of n complex numbers, the least over the pairings of the largest distance of a pair, as d(\alpha, \beta)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -5958,6 +5962,8 @@ symbols:
     concept: winding-number
     volume: N2
     local:
+      - scope: G11/02-stiefel-whitney
+        meaning: 'the total Stiefel-Whitney class 1 + w_1(E) + w_2(E) + \cdots of a bundle E, as w(E)'
       - scope: A18/08-polynomial-identities
         meaning: 'the value y_{i_1} ... y_{i_l} in an algebra of the word w = x_{i_1} ... x_{i_l}, as w(y)'
       - scope: D13/01-chains-and-antichains
@@ -7078,6 +7084,8 @@ symbols:
         meaning: 'the Dirichlet series of a harmonic sum, the sum of \lambda_k \mu_k^{-s}'
       - scope: P7/12-convolution-theorem
         meaning: 'the limit of the likelihood ratios of the local parameter h against 0, as \Lambda(h) = e^{h^T \Delta - h^T I h/2}'
+      - scope: A17/06-spectral-perturbation
+        meaning: 'the list of the n eigenvalues of A \in M_n, each repeated by its algebraic multiplicity, in any order, as \Lambda(A)'
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
@@ -7861,6 +7869,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: G11/02-stiefel-whitney
+        meaning: 'the homomorphism \pi_1(X, x_0) \to \mathbb{Z}/2 that says along which loops a line bundle L turns over, as \mu_L'
       - scope: T4/09-isogenies
         meaning: the group mu_n of n-th roots of 1 in an algebraic closure
       - scope: D4/08-correlation-inequalities
@@ -23019,6 +23029,8 @@ symbols:
     local:
       - scope: G24/10-circle-inversion
         meaning: 'the image of the point P under an inversion'
+      - scope: A17/06-spectral-perturbation
+        meaning: 'the complementary projection I - P of an orthogonal projection P'
   - latex: 'N_B'
     meaning: 'the matrix with a row for each vertex and a column for each arc in B'
     volume: C7
@@ -26357,6 +26369,11 @@ symbols:
     meaning: 'the shifted block Hankel matrix with the block h_{i+j} at the place (i, j), as H^\sigma_{r,s}'
     concept: block-hankel-matrix
     volume: C24
+  # A17 Matrix Analysis, Chapter 6
+  - latex: '\lVert \sin\Theta \rVert_\Phi'
+    meaning: 'the norm \lVert Q''P \rVert_\Phi for orthogonal projections P and Q of the same rank, a symmetric gauge function of the sines of the principal angles'
+    concept: orthogonal-projection
+    volume: A17
   # C21 Game Theory, Chapter 4
   - latex: '\operatorname{pred}'
     meaning: 'the predecessor circuit of an instance of END-OF-LINE'
@@ -26443,6 +26460,27 @@ symbols:
   - latex: 'BU(.)'
     meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{C}^\infty) of the unitary group U(k), as BU(k)'
     concept: classifying-space
+    volume: G11
+  # G11 Characteristic Classes, Chapter 2
+  - latex: 'x_E'
+    meaning: 'the class w_1(\ell_E) of degree 1 of P(E), as x_E'
+    concept: stiefel-whitney-class
+    volume: G11
+  - latex: '\ell_E'
+    meaning: 'the line bundle over P(E) whose fibre at a line L in a fibre of E is L itself, as \ell_E'
+    concept: tautological-bundle
+    volume: G11
+  - latex: 'w_r[.]'
+    meaning: 'the Stiefel-Whitney number of a closed manifold M for the partition r, as w_r[M]'
+    concept: stiefel-whitney-number
+    volume: G11
+  - latex: '\operatorname{Fl}(.)'
+    meaning: 'the bundle of the flags of orthogonal lines in the fibres of E, as \operatorname{Fl}(E)'
+    concept: splitting-principle
+    volume: G11
+  - latex: '\bar w(.)'
+    meaning: 'the dual class w(TM)^{-1} of a manifold M, as \bar w(M)'
+    concept: stiefel-whitney-class
     volume: G11
   # D6 Algebraic Combinatorics, Chapter 4
   - latex: '\nu^\vee'

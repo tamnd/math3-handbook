@@ -1,0 +1,3 @@
+# The labels of figs/G11/g11-swhc-pascal.py in Vietnamese.
+alt:
+  g11-swhc-pascal: "Một tam giác gồm các ô vuông nhỏ xếp thành mười tám hàng, được đánh số từ 0 đến 17 ở bên trái. Hàng m có m + 1 ô vuông. Một ô vuông có màu sẫm khi hệ số nhị thức lẻ và có màu nhạt khi hệ số đó chẵn. Các ô vuông màu sẫm tạo thành một mẫu gồm các tam giác nằm trong các tam giác. Các hàng 2, 4, 8 và 16 được đánh dấu bằng một màu thứ hai, và trong mỗi hàng đó chỉ có hai ô vuông ở hai đầu là màu sẫm."

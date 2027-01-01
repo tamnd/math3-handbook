@@ -1,0 +1,8 @@
+# The labels of figs/A17/a17-pert-cone.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$\lambda$': '$\lambda$'
+'$s$': '$s$'
+'$t$': '$t$'
+'$s = 0.35$': '$s = 0.35$'
+'$s = 0$': '$s = 0$'
+alt:
+  a17-pert-cone: "Một nón kép trong không gian với đỉnh tại gốc tọa độ: nửa trên là trị riêng lớn hơn và nửa dưới là trị riêng nhỏ hơn của ma trận có các hàng (s, t) và (t, trừ s). Trong mặt phẳng thẳng đứng s = 0, hai đường thẳng màu cam cắt nhau tại đỉnh. Trong mặt phẳng song song s = 0.35, hai đường cong màu xanh dương, mỗi đường trên một nửa, cong ra xa nhau và không bao giờ gặp nhau."
