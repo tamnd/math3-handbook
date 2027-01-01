@@ -9238,10 +9238,10 @@
 - id: congruence-permutable-variety
   term:
     en: congruence permutable variety
-    vi: đa tạp hoán vị tương đẳng
+    vi: đa tạp có tương đẳng giao hoán
   forms:
     en: [congruence permutable varieties, congruence permutable]
-    vi: [các đa tạp hoán vị tương đẳng]
+    vi: [các đa tạp có tương đẳng giao hoán, có tương đẳng giao hoán]
   home: A14/08-malcev-conditions/02-mlc-permuting
   prerequisites: [variety-of-algebras, congruence-lattice]
 - id: malcev-term
@@ -9262,10 +9262,10 @@
 - id: n-permutable-variety
   term:
     en: n-permutable variety
-    vi: đa tạp n-hoán vị
+    vi: đa tạp n-giao hoán
   forms:
     en: [n-permutable varieties, n-permutable]
-    vi: [các đa tạp n-hoán vị]
+    vi: [các đa tạp n-giao hoán, n-giao hoán]
   home: A14/08-malcev-conditions/04-mlc-n-permutable
   prerequisites: [congruence-permutable-variety]
 - id: malcev-condition
@@ -9280,10 +9280,10 @@
 - id: congruence-modular-variety
   term:
     en: congruence modular variety
-    vi: đa tạp modular tương đẳng
+    vi: đa tạp có tương đẳng môđula
   forms:
     en: [congruence modular varieties, congruence modular]
-    vi: [các đa tạp modular tương đẳng]
+    vi: [các đa tạp có tương đẳng môđula, có tương đẳng môđula]
   home: A14/08-malcev-conditions/06-mlc-modular
   prerequisites: [variety-of-algebras, congruence-lattice]
 - id: day-terms
