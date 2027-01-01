@@ -238,6 +238,7 @@ func (e *Ext) uniformizerNorm() Class {
 	return e.ClassOf(c)
 }
 
+// region normgroup
 // NormGroup returns the image of N(L^x) in Q.
 func (e *Ext) NormGroup() map[Class]bool {
 	if e.group != nil {
@@ -263,6 +264,8 @@ func (e *Ext) NormGroup() map[Class]bool {
 	e.group = h
 	return h
 }
+
+// endregion
 
 // order returns |Q| = n phi(p^N).
 func (e *Ext) order() int {
