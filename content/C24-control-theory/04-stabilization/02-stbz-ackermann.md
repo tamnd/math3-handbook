@@ -40,7 +40,7 @@ So the law is $u = -x_1 - 2 x_2$.
 For the broom on the cart, @eq:stbz-ackermann gives the two rows of gains of @ex:stbz-cart-gains, and the program of this chapter checks this in rational numbers. A third choice has complex roots in a pair: $(s^2 + 4s + 8)^2$ has the roots $-2 \pm 2i$, each twice, and @eq:stbz-cart-poly gives $k_1 = k_2 = 64 / 9.81 = 6.524$, $k_3 = 48.334$ and $k_4 = 14.524$. @fig:stbz-poles compares the three choices.
 
 ::: figure fig:stbz-poles {fig=c24-stbz-poles width=0.95}
-The broom on the cart from $\theta(0) = 0.1$ rad, with the cart at rest at $z = 0$. (a) The roots of the closed loop: black dots for $-1, -1, -2, -2$, circles for $-2 \pm 2i$ and the accent dot for $-3$; a small number gives the multiplicity. The open loop has the roots $0$, $0$ and $\pm 3.132$. (b) The control $u(t)$ for the three laws, marked by their roots. Faster roots need a larger push at the start.
+The broom on the cart from $\theta(0) = 0.1$ rad, with the cart at rest at $z = 0$. (a) The roots of the closed loop: black dots for $-1, -1, -2, -2$, circles for $-2 \pm 2i$ and the accent dot for $-3$; a small number gives the multiplicity. The open loop has the roots $0$, $0$ and $\pm 3.132$, which are not drawn. (b) The control $u(t)$ for the three laws, marked by their roots. Faster roots need a larger push at the start.
 :::
 
 ```go file=examples/C24/stabilize/stabilize.go region=ackermann

@@ -4,9 +4,9 @@ title: Notes
 
 ## History
 
-The notes of Sontag [@sontag1998, Section 5.10, p. 256] tell the history of pole placement. For one input the proof was found in the late 1950s, and Kalman credits J. Bertram, about 1959. For many inputs over the complex numbers, Langenhop gave the first proof, and Popov found one independently about 1964. Over the real numbers Wonham gave a complete proof in 1967 [@wonham1967]. The reduction to one input, the route of @sec:stbz-pole-placement, appeared in a comment of 1968 [@heymannwonham1968]. Sontag cites it under the name of Heymann, and Crossref lists Heymann and Wonham as its authors. Ackermann published his formula in 1972 [@ackermann1972], and Sontag states it as Exercise 5.1.12 on p. 188.
+The notes of Sontag [@sontag1998, Section 5.10, p. 256] tell the history of pole placement. For one input the proof was found in the late 1950s, and Kalman credits J. Bertram, about 1959. For many inputs over the complex numbers, Langenhop gave the first proof, and Popov found one independently about 1964. Over the real numbers Wonham gave a complete proof in 1967 [@wonham1967]. The reduction to one input, the route of @sec:stbz-pole-placement, appeared in a comment of 1968 [@heymannwonham1968]. Sontag cites it under the name of Heymann, and Crossref lists Heymann and Wonham as its authors. The formula carries the name of Ackermann, whose paper on the design of linear control systems appeared in 1972 [@ackermann1972]. Sontag states it as Exercise 5.1.12 on p. 188.
 
-On p. 344 Sontag writes that observers began with J. E. Bertram and R. W. Bass, and that the first systematic treatment was due to Luenberger [@luenberger1966]. Blondel and Tsitsiklis proved in 1997 that the static problem with bounds on the gain is NP-hard [@blondeltsitsiklis1997].
+On p. 344 Sontag writes that observers began with J. E. Bertram and R. W. Bass. By the same page the first systematic treatment was due to Luenberger in the early 1960s. Luenberger's paper on observers for multivariable systems appeared in 1966 [@luenberger1966]. Blondel and Tsitsiklis proved in 1997 that the static problem with bounds on the gain is NP-hard [@blondeltsitsiklis1997].
 
 ## Where it goes
 

@@ -14,7 +14,7 @@ By Sontag's notes in Section 6.9, one calls the eigenvalue condition for samplin
 
 ## Where it goes
 
-Chapter 4 builds an observer, a system whose state follows the state of the plant, and it exists exactly when the pair $(C, A)$ is detectable. Chapter 4 then joins it with a feedback of the state. Chapter 6 uses detectability to show that the optimal feedback of the regulator is stable. Chapter 8 works with realizations that are stabilizable and detectable, and with minimal realizations of rational matrices. Chapter 12 proves the observability inequality (@eq:obsv-inequality) for a string, in a space of infinite dimension, and deduces exact control from it.
+Chapter 4 builds an observer, a system whose state follows the state of the plant, and it exists exactly when the pair $(C, A)$ is detectable. Chapter 4 then joins it with a feedback of the state. Chapter 6 uses detectability to show that the optimal feedback of the regulator is stable. Chapter 8 works with realizations that are stabilizable and detectable, and with minimal realizations of rational matrices. Chapter 12 proves the observability inequality (@eq:obsv-inequality) for a string, in a space of infinite dimension, and deduces exact controllability from it.
 
 ## Other books
 

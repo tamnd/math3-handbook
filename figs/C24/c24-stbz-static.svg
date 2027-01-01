@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.43pt" height="165.79pt" viewBox="0 0 347.43 165.79">
 <!-- figure c24-stbz-static from figs/C24/c24-stbz-static.py, function static; fig:stbz-static -->
-<metadata id="m3-figure">{"name": "c24-stbz-static", "source": "figs/C24/c24-stbz-static.py", "function": "static", "labels": ["fig:stbz-static"], "sha256": "aa4e18d6e3004b903efdb126ef30e147b0f4ee864706b40f600090c9685559ec", "alt": "Two phase planes with x across and x' up. Left, for the law g(x) = -x: three circles about the origin, of radius 0.3, 1.5 and 2, run through clockwise. Right, for g(x) = -x^3: three closed curves about the origin that are flatter at the sides, through the points (0, 0.3), (0, 1.5) and (0, 2), also run through clockwise. The origin is a hollow dot. No curve goes to the origin."}</metadata>
+<metadata id="m3-figure">{"name": "c24-stbz-static", "source": "figs/C24/c24-stbz-static.py", "function": "static", "labels": ["fig:stbz-static"], "sha256": "41e02294d60ac02441c366c6afbff9c5afff84b594f92e3b637a647fd143b71b", "alt": "Two phase planes with x across and x' up. Left, for the law g(x) = -x: three circles about the origin, of radius 0.3, 1.5 and 2, run through clockwise. Right, for g(x) = -x^3: three closed curves about the origin that are flat at the top and the bottom, through the points (0, 0.3), (0, 1.5) and (0, 2), also run through clockwise. The origin is a hollow dot. No curve goes to the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

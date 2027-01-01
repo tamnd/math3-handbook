@@ -93,7 +93,7 @@ Trước khi đọc một định lý tổng quát, hãy kiểm tra nó trên m�
 
 ## Ký hiệu
 
-$N$ là một cỡ quần thể, $K$ là sức chứa của môi trường và $r$ là một tốc độ tăng trưởng. $S$, $I$ và $R$ là những người nhạy cảm, đang lây nhiễm và đã loại khỏi quá trình lây, tính bằng số người hoặc bằng tỉ lệ, và văn bản nói rõ cách nào. $R_0$ là số sinh sản cơ bản. Với một ma trận vuông $A$, số $\rho(A)$ là bán kính phổ của nó, và $s(A)$ là phần thực lớn nhất của các trị riêng của nó. $\Phi_t$ là nhân nhiệt $\Phi_t(x) = (4\pi Dt)^{-n/2}e^{-\lvert x \rvert^2/(4Dt)}$. N9 viết $K_t$ cho trường hợp $D = 1$. Một sóng lan dạng bậc với tốc độ $c$ được viết là $U(\xi)$ với $\xi = x - ct$.
+$N$ là một cỡ quần thể, $K$ là sức chứa của môi trường và $r$ là một tốc độ tăng trưởng. $S$, $I$ và $R$ là những người dễ nhiễm, đang lây nhiễm và đã loại khỏi quá trình lây, tính bằng số người hoặc bằng tỉ lệ, và văn bản nói rõ cách nào. $R_0$ là số sinh sản cơ bản. Với một ma trận vuông $A$, số $\rho(A)$ là bán kính phổ của nó, và $s(A)$ là phần thực lớn nhất của các trị riêng của nó. $\Phi_t$ là nhân nhiệt $\Phi_t(x) = (4\pi Dt)^{-n/2}e^{-\lvert x \rvert^2/(4Dt)}$. N9 viết $K_t$ cho trường hợp $D = 1$. Một sóng lan dạng bậc với tốc độ $c$ được viết là $U(\xi)$ với $\xi = x - ct$.
 
 Một số chữ cái có nghĩa khác nhau trong các chương khác nhau. Chữ $\lambda$ là hệ số tăng trưởng qua mỗi bước trong Chương 3, tốc độ lây nhiễm trong Chương 5, và một trị riêng trong các Chương 8 đến 10. Trong Chương 3, $w$ là phân bố ổn định và $v$ là giá trị sinh sản. Trong Chương 8, $v$ là một điện áp và $w$ là sự hồi phục của tế bào. Trong Chương 7, $s$ là một hệ số chọn lọc. Trong Chương 11, $c$ là một nồng độ và $M$ là một khối lượng. Bảng các ký hiệu ở cuối mỗi chương cho biết nghĩa ở chương đó.
 

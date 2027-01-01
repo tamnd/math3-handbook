@@ -39,9 +39,9 @@ The statement is the **separation principle**. We may choose the gain $K$ as if 
 
 ::: proof
 Change the coordinates to $(x, e)$ with $e = x - \hat x$. The matrix
-$$ P = \begin{bmatrix} I & 0 \\ I & -I \end{bmatrix} $$
-satisfies $P^2 = I$, and $(x, e) = P (x, \hat x)$. From $u = K \hat x = Kx - Ke$ we get $x' = (A + BK) x - BKe$, and above we found $e' = (A - LC) e$. So
-$$ P M P^{-1} = \begin{bmatrix} A + BK & -BK \\ 0 & A - LC \end{bmatrix} . $$
+$$ S = \begin{bmatrix} I & 0 \\ I & -I \end{bmatrix} $$
+satisfies $S^2 = I$, and $(x, e) = S (x, \hat x)$. From $u = K \hat x = Kx - Ke$ we get $x' = (A + BK) x - BKe$, and above we found $e' = (A - LC) e$. So
+$$ S M S^{-1} = \begin{bmatrix} A + BK & -BK \\ 0 & A - LC \end{bmatrix} . $$
 Similar matrices have the same characteristic polynomial, and the determinant of a block triangular matrix is the product of the determinants of its diagonal blocks. This gives the formula for $\det(sI - M)$, and the claims about the eigenvalues follow from it.
 :::
 

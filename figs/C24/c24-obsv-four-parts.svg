@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="149.18pt" viewBox="0 0 284.5 149.18">
-<!-- figure c24-obsv-four-parts from figs/C24/c24-obsv-four-parts.py, function four_parts; no label -->
-<metadata id="m3-figure">{"name": "c24-obsv-four-parts", "source": "figs/C24/c24-obsv-four-parts.py", "function": "four_parts", "labels": [], "sha256": "36cb7a654601b1093a1fc19d807f74661b69ea39e80055031daa7f3b9089b7e4", "alt": "Four boxes in two rows. The top row has box 2 on the left and box 4 on the right; the bottom row has box 1 below box 2 and box 3 below box 4. The control u on the left has arrows into box 2 and box 1. Arrows go from box 2 down to box 1, from box 3 left to box 1, from box 4 left to box 2, from box 4 down to box 3, and from box 4 to box 1. Box 4 has an arrow to the output y on the right, and a line from the top of box 2 joins it. The path from u through box 2 to y is in colour."}</metadata>
+<!-- figure c24-obsv-four-parts from figs/C24/c24-obsv-four-parts.py, function four_parts; fig:obsv-four-parts -->
+<metadata id="m3-figure">{"name": "c24-obsv-four-parts", "source": "figs/C24/c24-obsv-four-parts.py", "function": "four_parts", "labels": ["fig:obsv-four-parts"], "sha256": "36cb7a654601b1093a1fc19d807f74661b69ea39e80055031daa7f3b9089b7e4", "alt": "Four boxes in two rows. The top row has box 2 on the left and box 4 on the right; the bottom row has box 1 below box 2 and box 3 below box 4. The control u on the left has arrows into box 2 and box 1. Arrows go from box 2 down to box 1, from box 3 left to box 1, from box 4 left to box 2, from box 4 down to box 3, and from box 4 to box 1. Box 4 has an arrow to the output y on the right, and a line from the top of box 2 joins it. The path from u through box 2 to y is in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

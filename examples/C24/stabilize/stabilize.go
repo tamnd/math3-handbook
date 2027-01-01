@@ -4,8 +4,8 @@
 // It uses the matrices of package linsys and does not copy its functions. The
 // exact part places the roots of a closed loop by Ackermann's formula, forms
 // the closed loop A + BK and the loop of a plant with an observer, and
-// multiplies polynomials. The floating part computes the gain of Kleinman and
-// Bass from the Gramian of -A, and runs the integral law of the room example.
+// multiplies polynomials. The floating part computes a stabilizing
+// gain from the Gramian of -A, and runs the integral law of the room example.
 package stabilize
 
 import (

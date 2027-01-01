@@ -69,7 +69,7 @@ def arrow_at(g, pts, h=0.13):
 
 ALT = ("Two phase planes with x across and x' up. Left, for the law g(x) = -x: three circles about the origin, of "
        "radius 0.3, 1.5 and 2, run through clockwise. Right, for g(x) = -x^3: three closed curves about the origin "
-       "that are flatter at the sides, through the points (0, 0.3), (0, 1.5) and (0, 2), also run through "
+       "that are flat at the top and the bottom, through the points (0, 0.3), (0, 1.5) and (0, 2), also run through "
        "clockwise. The origin is a hollow dot. No curve goes to the origin.")
 
 

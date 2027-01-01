@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="149.38pt" viewBox="0 0 378.1 149.38">
-<!-- figure c24-obsv-same-output from figs/C24/c24-obsv-same-output.py, function same_output; no label -->
-<metadata id="m3-figure">{"name": "c24-obsv-same-output", "source": "figs/C24/c24-obsv-same-output.py", "function": "same_output", "labels": [], "sha256": "d8eebfb18289e02d35184b0dcdc62fca6d90ec58d68edbaba7bf2b8c3bc8f2b7", "alt": "Two panels. The left panel has the angle error s on the horizontal axis and the radius error r on the vertical axis. It shows two equal ellipses, one about s = 0 and one about s = 0.3. A dot on each ellipse marks the time t = 1; the two dots are at the same height, joined by a dashed horizontal line. The right panel shows the common output r(t) = 0.1 cos t for t from 0 to 4 pi, a cosine wave that makes two full turns."}</metadata>
+<!-- figure c24-obsv-same-output from figs/C24/c24-obsv-same-output.py, function same_output; fig:obsv-same-output -->
+<metadata id="m3-figure">{"name": "c24-obsv-same-output", "source": "figs/C24/c24-obsv-same-output.py", "function": "same_output", "labels": ["fig:obsv-same-output"], "sha256": "d8eebfb18289e02d35184b0dcdc62fca6d90ec58d68edbaba7bf2b8c3bc8f2b7", "alt": "Two panels. The left panel has the angle error s on the horizontal axis and the radius error r on the vertical axis. It shows two equal ellipses, one about s = 0 and one about s = 0.3. A dot on each ellipse marks the time t = 1; the two dots are at the same height, joined by a dashed horizontal line. The right panel shows the common output r(t) = 0.1 cos t for t from 0 to 4 pi, a cosine wave that makes two full turns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

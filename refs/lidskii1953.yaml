@@ -1,0 +1,10 @@
+key: lidskii1953
+type: report
+authors: [V. B. Lidskii]
+title: The proper values of the sum and product of symmetric matrices
+series: NBS Report 2248
+publisher: National Bureau of Standards
+year: 1953
+doi: 10.6028/nbs.rpt.2248
+open: true
+note: "An English translation, by Curtis D. Benster and edited by Wallace Givens and George E. Forsythe, of the note of Lidskii in Doklady Akademii Nauk SSSR of 1950. It states the inequalities between the eigenvalues of A, B and A + B that are now called Lidskii's theorem. Crossref spells the name of the author as Likskii."

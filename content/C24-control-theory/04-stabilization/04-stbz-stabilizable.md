@@ -2,7 +2,7 @@
 title: Stabilizable systems
 ---
 
-Often we do not need every polynomial, only a stable one. Take
+Often we do not need every polynomial, only a Hurwitz one. Take
 $$ A = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix} , \qquad b = \begin{bmatrix} 1 \\ 0 \end{bmatrix} . $$
 This pair is not controllable, and the root $-1$ of @sec:stbz-ackermann stays for every gain. But this root is harmless. The gain $K = (-2, 0)$ gives $A + bK = \operatorname{diag}(-1, -1)$, which is Hurwitz. If the sign of the second diagonal entry were $+1$, the root $1$ would stay instead, and no gain would help.
 
@@ -12,7 +12,7 @@ This pair is not controllable, and the root $-1$ of @sec:stbz-ackermann stays fo
 The pair $(A, B)$ with $A \in \mathbb{R}^{n \times n}$ and $B \in \mathbb{R}^{n \times m}$ is **stabilizable** if there is a $K \in \mathbb{R}^{m \times n}$ such that $A + BK$ is a Hurwitz matrix.
 :::
 
-The property is called **stabilizability**. A controllable pair is stabilizable by @thm:stbz-pole-placement: take $p(s) = (s + 1)^n$. The next theorem gives three other tests. In its last condition, admissible means @def:fbck-admissible with $J = [0, \infty)$ and $U = \mathbb{R}^m$.
+The property is called **stabilizability**. A controllable pair is stabilizable by @thm:stbz-pole-placement: take $p(s) = (s + 1)^n$. The next theorem gives three other tests. In its last condition, admissible means @def:fbck-admissible on the interval $[0, \infty)$ with $U = \mathbb{R}^m$.
 
 ::: theorem thm:stbz-stabilizable (Tests for stabilizability) {lean="none: no Lean tie is planned"}
 Let $A \in \mathbb{R}^{n \times n}$ with $n \ge 1$ and $B \in \mathbb{R}^{n \times m}$. The following are equivalent.
@@ -61,14 +61,14 @@ For $\lambda = 1$ the matrix $[\lambda I - A, b]$ has the rows $(0, -1, 1)$ and 
 
 For a controllable pair there is a gain that needs no polynomial at all. It uses the Gramian of the pair $(-A, B)$, in the notation of @def:ctrb-gramian.
 
-::: proposition prop:stbz-kleinman-bass (The gain of Kleinman and Bass) {lean="none: no Lean tie is planned"}
+::: proposition prop:stbz-kleinman-bass (A stabilizing gain from the Gramian) {lean="none: no Lean tie is planned"}
 Let $(A, B)$ be controllable, let $T > 0$, and let
 $$ V_T = \int_0^T e^{-As} B B^{\mathsf T} e^{-A^{\mathsf T} s} \, ds . $$ {#eq:stbz-vt}
 Then $V_T$ is positive definite, and $K = -B^{\mathsf T} V_T^{-1}$ makes $A + BK$ a Hurwitz matrix.
 :::
 
 ::: proof
-The matrix $V_T$ is the Gramian $W_T$ of the pair $(-A, B)$. The columns of $(-A)^k B$ are those of $A^k B$ up to a sign, so $\mathcal{C}(-A, B)$ has the same rank as $\mathcal{C}(A, B)$, namely $n$. By @thm:ctrb-kalman, $V_T$ is invertible. By @eq:ctrb-gramian-form, $v^{\mathsf T} V_T v \ge 0$ for each real $v$, and $v^{\mathsf T} V_T v = 0$ would give $V_T v = 0$ for a symmetric semidefinite matrix. So $V_T$ is positive definite.
+The matrix $V_T$ is the Gramian $W_T$ of the pair $(-A, B)$. The columns of $(-A)^k B$ are those of $A^k B$ up to a sign, so $\mathcal{C}(-A, B)$ has the same rank as $\mathcal{C}(A, B)$, namely $n$. By @thm:ctrb-kalman, $V_T$ is invertible. By @eq:ctrb-gramian-form, $v^{\mathsf T} V_T v \ge 0$ for each real $v$, and $v^{\mathsf T} V_T v = 0$ would give $V_T v = 0$, since $V_T$ is symmetric and positive semidefinite, and then $v = 0$, since $V_T$ is invertible. So $V_T$ is positive definite.
 
 Put $G(s) = e^{-As} B B^{\mathsf T} e^{-A^{\mathsf T} s}$ and $E = G(T)$. Then $G'(s) = -A G(s) - G(s) A^{\mathsf T}$, and integration over $[0, T]$ gives $E - B B^{\mathsf T} = -A V_T - V_T A^{\mathsf T}$, or
 $$ A V_T + V_T A^{\mathsf T} = B B^{\mathsf T} - E . $$
@@ -112,6 +112,6 @@ The proposition needs controllability, not only stabilizability. For $A = \opera
 
 ::: check chk:stbz-stabilizable
 1. Is the pair $A = \begin{bmatrix} 0 & 1 \\ 0 & 1 \end{bmatrix}$, $b = e_1$ stabilizable? Use test (b).
-2. Find the gain of Kleinman and Bass for the double integrator with $T = 2$ and the polynomial of its closed loop.
+2. Find the gain of @prop:stbz-kleinman-bass for the double integrator with $T = 2$ and the polynomial of its closed loop.
 3. For $A = \operatorname{diag}(1, -1)$ and $b = e_1$, find a number $c$ such that the control $u(t) = c e^{-t}$ brings the solution from $x^0$ to $0$ as $t \to \infty$. Which law $u = Kx$ gives the same control for every start?
 :::

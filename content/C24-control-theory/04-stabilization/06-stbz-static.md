@@ -40,14 +40,14 @@ Let $m = p = 1$, with a column $b \in \mathbb{R}^n$, a row $c \in \mathbb{R}^{1 
 $$ p_j(s) = s^n + a_1(j) s^{n - 1} + \dots + a_n(j) , $$
 where each $a_k$ is a real polynomial in $j$. The leading coefficient is $1$ for every $j$, since only the product of the diagonal entries contains $s^n$, and it contains $s^n$ with the coefficient $1$.
 
-::: proposition prop:stbz-intervals (The stable gains of one loop) {lean="none: no Lean tie is planned"}
+::: proposition prop:stbz-intervals (The stabilizing gains of one loop) {lean="none: no Lean tie is planned"}
 The set $S = \{ j \in \mathbb{R} : A + jbc \text{ is a Hurwitz matrix} \}$ is the union of finitely many disjoint open intervals. The set $S$ can be empty, and an interval can be unbounded.
 :::
 
 ::: proof
 By @cor:fbck-hurwitz-minors with $a_0 = 1$, a number $j$ lies in $S$ if and only if $\Delta_k(p_j) > 0$ for $k = 1, \dots, n$. Each $\Delta_k(p_j)$ is a determinant with the entries $0$, $1$ and $a_i(j)$, so it is a real polynomial $q_k(j)$.
 
-If some $q_k$ is the zero polynomial, then $S$ is empty. Otherwise let $R$ be the set of the real roots of $q_1, \dots, q_n$. It is finite, since a nonzero polynomial of degree $d$ has at most $d$ roots. The points of $R$ cut $\mathbb{R}$ into finitely many open intervals, two of them unbounded. On each interval no $q_k$ has a root, so by the intermediate value theorem each $q_k$ has a constant sign there. Hence each interval lies in $S$ or does not meet $S$. A point $r \in R$ is a root of some $q_k$, so $q_k(r) = 0$ and $r \notin S$. So $S$ is the union of some of these intervals, and they are disjoint.
+If some $q_k$ is the zero polynomial, then $S$ is empty. Otherwise let $R$ be the set of the real roots of $q_1, \dots, q_n$. It is finite, since a nonzero polynomial of degree $d$ has at most $d$ roots. The points of $R$ cut $\mathbb{R}$ into finitely many open intervals. If $R$ is empty, the only interval is $\mathbb{R}$. On each interval no $q_k$ has a root, so by the intermediate value theorem each $q_k$ has a constant sign there. Hence each interval lies in $S$ or does not meet $S$. A point $r \in R$ is a root of some $q_k$, so $q_k(r) = 0$ and $r \notin S$. So $S$ is the union of some of these intervals, and they are disjoint.
 :::
 
 ::: example ex:stbz-intervals
