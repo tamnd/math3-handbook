@@ -1,0 +1,9 @@
+title: "Đếm gần đúng và sự tương đương của nó với việc lấy mẫu"
+budget: 36
+concepts: [almost-uniform-sampler, self-reducible-counting-problem, product-estimator]
+figures: [d15-cntg-k4, d15-cntg-telescope, d15-cntg-variance, d15-cntg-karp-luby, d15-cntg-tree, d15-cntg-jvv, d15-cntg-colourings]
+sources: [jerrum2003, jerrumvaliantvazirani1986, karplubymadras1989, valiant1979, jerrum1995, stockmeyer1983, dyerfriezekannan1991, kasteleyn1961, openai2026contsample, openai2026contfpras, mathlib2026]
+source: content/D15-randomized-algorithms/10-counting-and-sampling/chapter.yaml
+source_hash: "a180f771"
+translator: agent
+reviewed_by: ""
