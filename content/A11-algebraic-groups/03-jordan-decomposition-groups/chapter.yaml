@@ -1,0 +1,5 @@
+title: The Jordan decomposition
+budget: 22
+concepts: [jordan-decomposition-algebraic-group, semisimple-element-algebraic-group, unipotent-element, unipotent-algebraic-group, burnside-theorem-algebras, kolchin-theorem]
+figures: [a11-jdgr-opening, a11-jdgr-eigenspaces, a11-jdgr-translations, a11-jdgr-kolchin, a11-jdgr-commutative, a11-jdgr-exp, a11-jdgr-classes]
+sources: [milne2015a, mathlib2026]
