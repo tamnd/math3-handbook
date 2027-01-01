@@ -11095,6 +11095,34 @@
     en: [dual gauge functions]
   home: A17/05-invariant-norms/04-uinv-duality
   prerequisites: [normed-space, dual-space, permutation-matrix]
+- id: matching-distance
+  term:
+    en: matching distance
+    vi: khoảng cách ghép cặp
+  forms:
+    en: [matching distances]
+  home: A17/06-spectral-perturbation/02-pert-continuity
+  prerequisites: [eigenvalue, permutation]
+- id: hoffman-wielandt-theorem
+  term:
+    en: Hoffman-Wielandt theorem
+    vi: định lý Hoffman-Wielandt
+  home: A17/06-spectral-perturbation/04-pert-hoffman-wielandt
+  prerequisites: [normal-operator, eigenvalue, frobenius-norm, doubly-stochastic-matrix]
+- id: sylvester-equation
+  term:
+    en: Sylvester equation
+    vi: phương trình Sylvester
+  forms:
+    en: [Sylvester equations]
+  home: A17/06-spectral-perturbation/06-pert-sylvester
+  prerequisites: [matrix, linear-map, eigenvalue]
+- id: spectral-gap-of-part
+  term:
+    en: separation of two spectra
+    vi: độ tách giữa hai phổ
+  home: A17/06-spectral-perturbation/06-pert-sylvester
+  prerequisites: [eigenvalue, self-adjoint-operator]
 - id: skew-derivation
   term:
     en: skew derivation
