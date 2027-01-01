@@ -53,7 +53,7 @@ so $[D_X, D_Y] = D_{XY - YX}$.
 
 ::: example ex:agsc-lie-examples (Lie algebras of the classical groups)
 1. For $\mathbb{G}_a$ the points are $c\varepsilon$, and for $\mathbb{G}_m$ they are $1 + c\varepsilon$. Both Lie algebras are $k$.
-2. For $\mu_n$ the point $1 + c\varepsilon$ lies in $\mu_n$ exactly when $(1 + c\varepsilon)^n = 1 + nc\varepsilon = 1$. So $\operatorname{Lie}(\mu_n) = k$ if $p$ divides $n$ and $0$ otherwise. In particular $\operatorname{Lie}(\mu_p) = k$ in characteristic $p$, while $\mu_p(k) = \{1\}$.
+2. For $\mu_n$ the point $1 + c\varepsilon$ lies in $\mu_n$ exactly when $(1 + c\varepsilon)^n = 1 + nc\varepsilon = 1$. So $\operatorname{Lie}(\mu_n) = k$ if $n = 0$ in $k$, that is, if $\operatorname{char} k = p > 0$ and $p \mid n$, and $\operatorname{Lie}(\mu_n) = 0$ otherwise. In particular $\operatorname{Lie}(\mu_p) = k$ in characteristic $p$, while $\mu_p(k) = \{1\}$.
 3. For $\alpha_p$ the point $c\varepsilon$ satisfies $(c\varepsilon)^p = 0$ for all $c$, so $\operatorname{Lie}(\alpha_p) = k$.
 4. Since $\det(1 + \varepsilon X) = 1 + \varepsilon \operatorname{tr} X$, the Lie algebra of $\mathrm{SL}_n$ is $\mathfrak{sl}_n = \{ X : \operatorname{tr} X = 0 \}$ with the bracket $XY - YX$, by parts 3 and 4.
 5. Since $(1 + \varepsilon X)^{\mathsf T}J_n(1 + \varepsilon X) = J_n + \varepsilon(X^{\mathsf T}J_n + J_nX)$, the Lie algebra of $\mathrm{Sp}_{2n}$ is the algebra $\mathfrak{sp}_{2n} = \{ X : X^{\mathsf T}J_n + J_nX = 0 \}$ of A9 (@sec:lalg-classical).
@@ -71,7 +71,7 @@ The map $G(k[\varepsilon]) \to G(k)$, with a fibre of tangent vectors over each 
 
 ## Computing the dimension
 
-For $A = k[x_1, \dots, x_N]/(f_1, \dots, f_s)$, a derivation into $k_e$ of the polynomial ring is $D(P) = \sum_i \frac{\partial P}{\partial x_i}(e)v_i$ for a vector $v$, and it kills the ideal exactly when it kills each $f_j$, since $D(af_j) = a(e)D(f_j)$. So $\operatorname{Lie}(G)$ is the kernel of the Jacobian matrix $\big(\frac{\partial f_j}{\partial x_i}(e)\big)$. The method `LieDim` of `examples/A11/hopf` computes it: $4$ for $\mathrm{GL}_2$, $3$ for $\mathrm{SL}_2$ and $\mathrm{Sp}_2$, $8$ for $\mathrm{SL}_3$ and $10$ for $\mathrm{Sp}_4$, and $1$ for $\mu_n$ exactly when $p$ divides $n$.
+For $A = k[x_1, \dots, x_N]/(f_1, \dots, f_s)$, a derivation into $k_e$ of the polynomial ring is $D(P) = \sum_i \frac{\partial P}{\partial x_i}(e)v_i$ for a vector $v$, and it kills the ideal exactly when it kills each $f_j$, since $D(af_j) = a(e)D(f_j) + f_j(e)D(a) = a(e)D(f_j)$, as $f_j(e) = 0$. So $\operatorname{Lie}(G)$ is the kernel of the Jacobian matrix $\big(\frac{\partial f_j}{\partial x_i}(e)\big)$. The method `LieDim` of `examples/A11/hopf` computes it: $4$ for $\mathrm{GL}_2$, $3$ for $\mathrm{SL}_2$ and $\mathrm{Sp}_2$, $8$ for $\mathrm{SL}_3$ and $10$ for $\mathrm{Sp}_4$, and $1$ for $\mu_n$ exactly when $n = 0$ in $k$.
 
 ::: check chk:agsc-lie-algebra
 1. Compute the bracket of @eq:agsc-bracket on $\mathcal{O}(\mathbb{G}_a)$ and show that it is $0$.

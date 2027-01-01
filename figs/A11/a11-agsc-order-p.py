@@ -1,8 +1,9 @@
-"""A11, Chapter 1, fig:agsc-order-p. The three groups of order p with their algebras, and Cartier duality.
+"""A11, Chapter 1, fig:agsc-order-p. The three groups of order p over an algebraically closed field of
+characteristic p, with their algebras, and Cartier duality.
 
-The program checks, for p = 2, 3, 5, 7, the numbers of points over F_p that tell the three groups apart: x^p = 1 and
-x^p = 0 have the one solution 1 or 0 in F_p, and x^p = x has p solutions. It also checks that each algebra has
-dimension p, the order of the group.
+The program checks, for p = 2, 3, 5, 7, the numbers of points over F_p that tell Z/p apart from mu_p and
+alpha_p: x^p = 1 and x^p = 0 have the one solution 1 or 0 in F_p, and x^p = x has p solutions. It also checks
+that each algebra has dimension p, the order of the group.
 """
 
 import math
