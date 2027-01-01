@@ -9147,3 +9147,65 @@ Terms that the plan homes, by chapter:
 | 10 | spectrum; CW spectrum; suspension spectrum | phổ; phổ CW; phổ treo |
 | 10 | sphere spectrum; Eilenberg-MacLane spectrum; stable homotopy category | phổ mặt cầu; phổ Eilenberg-MacLane; phạm trù đồng luân ổn định |
 | 11 | Adams spectral sequence; minimal resolution; Adams filtration | dãy phổ Adams; giải thức cực tiểu; lọc Adams |
+
+### 5.76 Class field theory (T6)
+
+These words were decided from the plan `docs/plan/113_t6.md` before the first chapter, and compared with the registry and with the words of T1, T2, T5, A5, A6, A10 and A11 in this file. Words of those volumes stay: đối đồng điều của nhóm, đối đồng điều Galois, môđun rời rạc, ánh xạ hạn chế, ánh xạ đối hạn chế, ánh xạ nâng từ nhóm thương, bổ đề Shapiro, môđun cảm sinh, môđun đối cảm sinh, tích cup, phần tử chuẩn, iđêan bổ sung, nhóm profinite, tôpô Krull, Định lý 90 của Hilbert, mở rộng Kummer, mở rộng Artin-Schreier, định lý Kronecker-Weber, đại số đơn tâm, đại số quaternion, tương đương Brauer, nhóm Brauer, đại số cyclic, tích chéo, trường địa phương, trường toàn cục, ký hiệu Hilbert, nhóm chuẩn, bất biến Hasse, phân nhánh hiền, nhóm phân nhánh, cách đánh số trên, hàm Herbrand, định lý Hasse-Arf, môđun Carlitz, định lý xấp xỉ yếu, chỗ của một trường số, dẫn tử, phần tử Frobenius, nhóm phân rã, nhóm quán tính, nhóm lớp iđêan, nhóm lớp hẹp, số lớp, phần tử S-khả nghịch, giống của một dạng, hàm zeta Dedekind, hàm L Dirichlet, mật độ Dirichlet, định lý Hasse-Minkowski, định lý mật độ Chebotarev, thặng dư lũy thừa, luật thuận nghịch bậc hai, đối ngẫu Pontryagin, đối ngẫu Cartier, chiều đối đồng điều, đặc trưng Euler.
+
+These words have no firm Vietnamese source or are doubtful, and they wait for a native reader (#2560): thành hệ lớp (class formation), giải thức đầy đủ (complete resolution), môđun tầm thường về đối đồng điều (cohomologically trivial module), định lý giới hạn chuẩn (norm limitation theorem), chu kỳ của đại số (period of a central simple algebra), ký hiệu hiền (tame symbol), tích hạn chế (restricted product), công thức số lớp nhập nhằng (ambiguous class number formula), tháp trường lớp (class field tower).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Class Field Theory (title of T6) | Lý thuyết trường lớp |
+| class field; class field theory, local and global | trường lớp; lý thuyết trường lớp địa phương và toàn cục |
+| Tate cohomology group $\hat H^q$; Tate's theorem on two adjacent degrees | nhóm đối đồng điều Tate; định lý Tate về hai bậc kề nhau |
+| transfer (Verlagerung) of a group | đồng cấu chuyển, with (transfer) at the first use. Phép chuyển of A6 and ánh xạ đối hạn chế of A10 stay for their own maps |
+| periodicity of cyclic cohomology | tính tuần hoàn chu kỳ $2$ |
+| period; index (of a central simple algebra) | chu kỳ; chỉ số. Số mũ is not used for the period. Chỉ số of a subgroup stays chỉ số của nhóm con, and the text writes the full name where both occur |
+| fundamental class (of a class formation) | lớp cơ bản của thành hệ lớp. Lớp cơ bản alone stays for the class of a manifold (G5) |
+| reciprocity map; Artin map, local and global | ánh xạ thuận nghịch; ánh xạ Artin địa phương, ánh xạ Artin toàn cục |
+| reciprocity law (local, Artin, Hilbert, power) | luật thuận nghịch, as in T1 and T5; công thức thuận nghịch stays for a formula of G6 |
+| invariant map; local invariant | ánh xạ bất biến; bất biến địa phương. Nhóm bất biến of A10 stays for $M^G$ |
+| split (algebra); split (prime); split completely | phân rã, as in A6 and T2; phân rã hoàn toàn. A10 and A11 keep chẻ ra for a split sequence and a split group |
+| norm residue symbol | ký hiệu thặng dư chuẩn |
+| modulus of a number field; ray modulo $\mathfrak m$ | môđun của một trường số, as in 5.21 (module and modulus are both môđun); the text writes "môđun $\mathfrak m$" and never "môđun" alone where a Galois module is near |
+| ray class group; ray class field; ray class character | nhóm lớp tia; trường lớp tia; đặc trưng lớp tia |
+| adele, idele (nouns) | adele, idele, without Vietnamese spelling, as in G7 (5.18) |
+| formal group law; formal group; endomorphism of a formal group | luật nhóm hình thức; nhóm hình thức; tự đồng cấu của nhóm hình thức |
+| torsion points (of a Lubin-Tate group) | các điểm xoắn |
+| arithmetic Frobenius; geometric Frobenius | Frobenius số học; Frobenius hình học |
+| genus field; genus (of a form) | trường giống; giống của một dạng, as in T2 |
+| local norm; global norm; everywhere local norm | chuẩn địa phương; chuẩn toàn cục; chuẩn địa phương tại mọi chỗ |
+| Tate-Shafarevich group $Ш$ of a Galois module | nhóm Tate-Shafarevich |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Artin, Tate, Herbrand, Hasse, Hilbert, Lubin, Nakayama, Chevalley, Hecke, Chebotarev, Golod, Shafarevich, Furtwängler, Albert, Brauer, Noether, Grunwald, Wang, Poitou, Cartier, Kronecker, Weber, Takagi | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Tate cohomology; complete resolution; normal basis theorem | đối đồng điều Tate; giải thức đầy đủ; định lý cơ sở chuẩn tắc |
+| 1 | Herbrand quotient; cohomologically trivial module | thương Herbrand; môđun tầm thường về đối đồng điều |
+| 2 | class formation; fundamental class of a class formation | thành hệ lớp; lớp cơ bản của thành hệ lớp |
+| 2 | reciprocity map; norm limitation theorem | ánh xạ thuận nghịch; định lý giới hạn chuẩn |
+| 3 | invariant map of a local field; cyclic algebra | ánh xạ bất biến của một trường địa phương; đại số cyclic |
+| 3 | period and index of a central simple algebra | chu kỳ và chỉ số của một đại số đơn tâm |
+| 4 | local Artin map; local reciprocity law | ánh xạ Artin địa phương; luật thuận nghịch địa phương |
+| 4 | norm residue symbol; tame symbol | ký hiệu thặng dư chuẩn; ký hiệu hiền |
+| 5 | formal group law; Lubin-Tate formal group; Lubin-Tate extension | luật nhóm hình thức; nhóm hình thức Lubin-Tate; mở rộng Lubin-Tate |
+| 5 | local existence theorem; local Kronecker-Weber theorem | định lý tồn tại địa phương; định lý Kronecker-Weber địa phương |
+| 5 | conductor of an abelian extension; conductor-discriminant formula | dẫn tử của một mở rộng abel; công thức dẫn tử-biệt thức |
+| 6 | restricted product; adele ring; idele group; idele class group | tích hạn chế; vành adele; nhóm idele; nhóm lớp idele |
+| 6 | strong approximation theorem; modulus of a number field; ray class group | định lý xấp xỉ mạnh; môđun của một trường số; nhóm lớp tia |
+| 7 | Hasse norm theorem | định lý chuẩn Hasse |
+| 8 | global Artin map; Artin reciprocity law; Artin symbol | ánh xạ Artin toàn cục; luật thuận nghịch Artin; ký hiệu Artin |
+| 8 | Hilbert reciprocity law; power reciprocity law | luật thuận nghịch Hilbert; luật thuận nghịch lũy thừa |
+| 9 | existence theorem of global class field theory; ray class field; Hilbert class field | định lý tồn tại của lý thuyết trường lớp toàn cục; trường lớp tia; trường lớp Hilbert |
+| 9 | genus field; ambiguous class number formula | trường giống; công thức số lớp nhập nhằng |
+| 9 | principal ideal theorem of class field theory; class field tower; Golod-Shafarevich inequality | định lý iđêan chính của lý thuyết trường lớp; tháp trường lớp; bất đẳng thức Golod-Shafarevich |
+| 10 | ray class character; Hecke L-function of a ray class character | đặc trưng lớp tia; hàm L Hecke của một đặc trưng lớp tia |
+| 11 | theorem of Albert, Brauer, Hasse and Noether; Grunwald-Wang theorem | định lý Albert-Brauer-Hasse-Noether; định lý Grunwald-Wang |
+| 12 | cohomological dimension; Cartier dual of a finite Galois module | chiều đối đồng điều; môđun đối ngẫu Cartier của một môđun Galois hữu hạn |
+| 12 | local Tate duality; Euler characteristic of a Galois module; Poitou-Tate sequence | đối ngẫu Tate địa phương; đặc trưng Euler của một môđun Galois; dãy Poitou-Tate |
