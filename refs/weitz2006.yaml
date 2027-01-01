@@ -1,0 +1,10 @@
+key: weitz2006
+type: inproceedings
+authors: [Dror Weitz]
+title: Counting independent sets up to the tree threshold
+venue: Proceedings of the Thirty-Eighth Annual ACM Symposium on Theory of Computing (STOC '06)
+pages: 140-149
+year: 2006
+doi: 10.1145/1132516.1132538
+open: false
+note: Gives a deterministic approximation scheme for the partition function of the hardcore model on graphs of maximum degree Δ for λ below the uniqueness threshold, by the decay of correlations on a tree of self-avoiding walks.
