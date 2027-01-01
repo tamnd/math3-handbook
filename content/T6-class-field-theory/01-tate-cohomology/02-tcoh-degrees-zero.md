@@ -18,6 +18,8 @@ A homomorphism $f\colon M \to M'$ of $G$-modules commutes with $N_G$, and it map
 3. Let $G = \{1, \tau\}$ act on $M = \mathbb{C}^\times$ by complex conjugation. We write the group $M$ with multiplication, so $N_Gz = z\bar z$ and $I_GM$ is the set of the quotients $\tau(z)/z = \bar z/z$. Then $\widehat{H}^0 = \mathbb{R}^\times/\mathbb{R}_{>0}$ has order $2$. The kernel of the norm is the unit circle. Each $w$ on the circle is $\bar z/z$ for a square root $z$ of $\bar w$, since then $\lvert z \rvert = 1$ and $\bar z/z = \bar z^2 = w$. So $\widehat{H}^{-1} = 0$.
 :::
 
+In the third example $H^1(G, \mathbb{C}^\times) = 0$ by Hilbert's Theorem 90 (@thm:grco-hilbert-90). Section 6 finds all Tate groups of this module.
+
 ::: pitfall pit:tcoh-low-not-old (A new group in degree 0)
 The group $\widehat{H}^0(G, M)$ is a quotient of $H^0(G, M) = M^G$, and $\widehat{H}^{-1}(G, M)$ is a subgroup of $H_0(G, M) = M_G$. They are not the old groups. For $M = \mathbb{Z}$ the old groups are both $\mathbb{Z}$, while the new ones are $\mathbb{Z}/n$ and $0$. Only the degrees $q \geq 1$ and $q \leq -2$ keep the old groups (@prop:tcoh-agree).
 :::
@@ -28,7 +30,7 @@ Let
 $$ 0 \to A \xrightarrow{\ \alpha\ } B \xrightarrow{\ \beta\ } C \to 0 $$ {#eq:tcoh-ses}
 be an exact sequence of $G$-modules. We need two connecting maps of A10, and we write them out with cochains and chains. The cohomology sequence has $\delta\colon C^G \to H^1(G, A)$. For $c \in C^G$ choose $b \in B$ with $\beta(b) = c$. Then $\beta(gb - b) = gc - c = 0$, so $gb - b = \alpha(a_g)$ for a unique $a_g \in A$, and $\delta(c)$ is the class of the crossed homomorphism $g \mapsto a_g$ (@lem:grco-crossed).
 
-The homology sequence has $\partial\colon H_1(G, C) \to A_G$. We compute $H_1$ with the bar resolution (@thm:grco-bar). By @eq:grco-resolution a $1$-chain is a finite sum $\sum_g [g] \otimes c_g$, and the boundary of $[g] \otimes c$ is $g^{-1}c - c$, since $[g]$ has the boundary $g[\,] - [\,]$ and $g[\,] \otimes c = [\,] \otimes g^{-1}c$. So a $1$-cycle has $\sum_g (g^{-1}c_g - c_g) = 0$. Choose $b_g \in B$ with $\beta(b_g) = c_g$. Then $\sum_g (g^{-1}b_g - b_g) = \alpha(a)$ for a unique $a \in A$, and $\partial$ maps the class of the cycle to the class of $a$ in $A_G$.
+The homology sequence has $\partial\colon H_1(G, C) \to A_G$. We compute $H_1$ with the bar resolution (@thm:grco-bar). By @eq:grco-resolution a $1$-chain is a finite sum $\sum_g [g] \otimes c_g$, and the boundary of $[g] \otimes c$ is $g^{-1}c - c$, since $[g]$ has the boundary $g[\,] - [\,]$ and $g[\,] \otimes c = [\,] \otimes g^{-1}c$. So a $1$-cycle has $\sum_g (g^{-1}c_g - c_g) = 0$. Choose $b_g \in B$ with $\beta(b_g) = c_g$. Then $\sum_g (g^{-1}b_g - b_g) = \alpha(a)$ for a unique $a \in A$, and $\partial$ maps the class of the cycle to the class of $a$ in $A_G$. This is the usual rule for a connecting map: lift, apply the differential, and pull back.
 
 ::: proposition prop:tcoh-norm-sequence (The norm sequence) {lean="none: Mathlib has the long exact sequence of tateCohomology with TateCohomology.δ, but not this sequence with the quotients of def:tcoh-tate-low"}
 Let @eq:tcoh-ses be exact. Then the sequence
@@ -37,7 +39,7 @@ is exact. Here $\partial$ and the last map $\delta$ are induced by the connectin
 :::
 
 ::: proof
-We apply the snake lemma to the three norm maps, check the two ends by hand, and check the middle with elements.
+The plan is to apply the snake lemma to the three norm maps, and then to check by hand the two ends, where the old connecting maps enter. To show all steps, we also check the exactness in the middle with elements.
 
 *The diagram.* The rows
 $$ A_G \xrightarrow{\alpha} B_G \xrightarrow{\beta} C_G \to 0 , \qquad 0 \to A^G \xrightarrow{\alpha} B^G \xrightarrow{\beta} C^G $$
@@ -56,6 +58,12 @@ are exact, by the two long exact sequences of A10. The norm maps $N_A$, $N_B$ an
 *Exactness at $\widehat{H}^0(G, B)$.* We have $\beta\alpha = 0$. Let $b \in B^G$ with $\beta(b) = N_Gc$. Choose $b''$ with $\beta(b'') = c$. Then $b - N_Gb''$ lies in $B^G$ and in $\ker \beta$, so it is $\alpha(a)$ with $a \in A^G$. So the class of $b$ is $\alpha_*$ of the class of $a$.
 
 *The right end.* The connecting map $\delta\colon C^G \to H^1(G, A)$ kills $N_GC$. Indeed, if $c = N_Gc'$ and $\beta(b') = c'$, then $b = N_Gb'$ is a lift of $c$ with $gb - b = 0$ for all $g$, so the crossed homomorphism is $0$. So $\delta$ induces a map on $\widehat{H}^0(G, C)$. Its kernel is the image of $B^G$, by the exactness of the cohomology sequence at $C^G$. This image is also the image of $\beta_*$, so the sequence is exact at $\widehat{H}^0(G, C)$.
+:::
+
+The proposition is the part of the long sequence that the two old sequences cannot give. Together they make a sequence that goes on to the left with the homology groups and to the right with the cohomology groups. Section 3 makes this sequence exact at every place.
+
+::: example ex:tcoh-norm-sequence-c2 (Back to the sign module)
+For the sequence @eq:tcoh-opening-sequence the groups of @eq:tcoh-norm-sequence are $0$, $0$, $\mathbb{Z}/2$, $\mathbb{Z}/2$, $0$, $0$ in the places from $\widehat{H}^{-1}(G, A)$ to $\widehat{H}^0(G, C)$. So $\delta$ must be an isomorphism. We check it with the formula: the class of $1 \in \mathbb{Z}^-$ lifts to $b = 1 \in \mathbb{Z}[G]$, and $N_Gb = 1 + \tau$ is the image of $a = 1 \in \mathbb{Z}$. So $\delta$ maps the generator to the generator of $\mathbb{Z}/2$.
 :::
 
 ::: check chk:tcoh-degrees-zero

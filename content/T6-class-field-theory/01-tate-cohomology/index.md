@@ -8,9 +8,9 @@ Let a finite group $G$ act on an abelian group $M$. The sum $N_G = \sum_{g \in G
 The complete resolution of $\mathbb{Z}$ over $\mathbb{Z}[G]$. On the right is a free resolution $P$, and on the left is its dual $P^*$. The augmentation $\varepsilon$ and its dual $\varepsilon^*$ join them through $\mathbb{Z}$. After we apply $\operatorname{Hom}_G(-, M)$, the map in the middle becomes the norm $N_G$, with the kernel and the cokernel that give $\widehat{H}^{-1}$ and $\widehat{H}^0$.
 :::
 
-The new groups agree with the old ones in the degrees $q \geq 1$ and $q \leq -2$. A short exact sequence gives one long exact sequence, infinite in both directions, and a module $\mathbb{Z}[G] \otimes A$ has no Tate groups.
+The new groups agree with the old ones in the degrees $q \geq 1$ and $q \leq -2$, but they have two new properties. First, a short exact sequence of modules gives one long exact sequence that is infinite in both directions. Second, a module of the form $\mathbb{Z}[G] \otimes A$ has no Tate cohomology at all, in any degree. With these two facts we move between degrees: each statement in one degree gives a statement in all degrees.
 
-For a cyclic group the groups repeat with period $2$, and the Herbrand quotient compares the two groups that remain. The chapter ends with a test for $\widehat{H}^q = 0$ in all degrees from $H^1$ and $H^2$. Chapter 2 uses it for the theorem of Tate on cup products.
+Class field theory needs exactly this. The additive group of a Galois extension is such a module, by the normal basis theorem. For a cyclic group the groups repeat with period $2$, and a single number, the Herbrand quotient, compares the two groups that remain. The chapter ends with a test that lets you prove $\widehat{H}^q = 0$ for all $q$ from two groups, $H^1$ and $H^2$. Chapter 2 uses this test for the theorem of Tate on cup products.
 
 ## Goals
 
