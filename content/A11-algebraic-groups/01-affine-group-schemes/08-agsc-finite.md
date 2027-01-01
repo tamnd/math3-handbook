@@ -16,7 +16,7 @@ $$ D(a y_i^q) = a(e) \, D(y_i^q) + y_i(e)^q \, D(a) = a(e) \, q \, y_i(e)^{q - 1
 since $y_i(e) = 0$ and $q \geq 2$. So every derivation kills $J$, and $\operatorname{Lie}(G_{(r)}) = \operatorname{Lie}(G)$. For $G = \mathrm{GL}_n$ use part 3 of @thm:agsc-lie-algebra.
 :::
 
-So $\mathrm{GL}_{n,(r)}$ has one point, Krull dimension $0$ and a Lie algebra of dimension $n^2$, and by @prop:agsc-smooth it is not smooth. The package `examples/A11/hopf` confirms this in ten cases with $n \leq 2$.
+So $\mathrm{GL}_{n,(r)}$ has one point, Krull dimension $0$ and a Lie algebra of dimension $n^2$, and by @prop:agsc-smooth it is not smooth. The package `examples/A11/hopf` confirms the dimension, the Lie algebra and the Krull dimension in ten cases with $n \leq 2$, and the one point over $\mathbb{F}_p$ in the eight cases with $p \leq 3$.
 
 ## Three groups of order $p$
 
@@ -56,15 +56,17 @@ Let $G$ be a finite group scheme with $A = \mathcal{O}(G)$. Then $G(k)$ is the s
 Since $A$ is finite-dimensional, $(A \otimes A)^* = A^* \otimes A^*$. Let $\lambda \in A^*$. By @eq:hpfm-dual, $\Delta(\lambda)(a \otimes b) = \lambda(ab)$. So $\Delta(\lambda) = \lambda \otimes \lambda$ says that $\lambda$ is multiplicative, and the counit condition says $\lambda(1) = 1$: the group-like elements are the homomorphisms $A \to k$. In the same way $(\lambda \otimes e + e \otimes \lambda)(a \otimes b) = \lambda(a)b(e) + a(e)\lambda(b)$, so $\lambda$ is primitive exactly if it is a derivation into $k_e$.
 :::
 
-For the primitive elements this is [@milne2015a, Lemma 13.35]. So the columns "group-like, primitive" of $G$ are the columns "points, Lie" of the group with the algebra $A^*$.
+Milne proves, for a cocommutative $A$, that a derivation is primitive in the dual [@milne2015a, Lemma 13.35]; the converse is the computation above.
 
 ## Cartier duality
 
-A group scheme $G$ is commutative if each $G(R)$ is commutative, that is, if $\tau \circ \Delta = \Delta$ with $\tau(a \otimes b) = b \otimes a$. Indeed $gh = [g, h] \circ \Delta$ and $hg = [g, h] \circ \tau \circ \Delta$ by @eq:tnag-group-law, and $[g, h]$ is the identity for the two inclusions $g, h$ of $A$ in $A \otimes A$.
+A group scheme $G$ is commutative if each $G(R)$ is commutative, that is, if $\tau \circ \Delta = \Delta$ with $\tau(a \otimes b) = b \otimes a$. To see this, note that $gh = [g, h] \circ \Delta$ and $hg = [g, h] \circ \tau \circ \Delta$ by @eq:tnag-group-law, and for the two inclusions $g, h$ of $A$ in $A \otimes A$ the map $[g, h]$ is the identity.
 
 ::: definition def:agsc-cartier-dual (The Cartier dual) {lean="none: Mathlib has no Cartier dual"}
 Let $G$ be a finite commutative group scheme with $A = \mathcal{O}(G)$. By @thm:hpfm-dual, $A^*$ is a Hopf algebra. It is commutative, since $\Delta$ is cocommutative, and its coproduct is cocommutative, since $A$ is commutative. The **Cartier dual** $G^D$ is the finite commutative group scheme with $\mathcal{O}(G^D) = A^*$.
 :::
+
+For a finite commutative $G$, the group-like and primitive elements of $\mathcal{O}(G)$ are the points and the Lie algebra of $G^D$, since $\mathcal{O}(G)^{**} = \mathcal{O}(G)$.
 
 ::: proposition prop:agsc-cartier-duality (Cartier duality) {lean="none: Mathlib has no Cartier dual"}
 Let $G$ be a finite commutative group scheme.
@@ -84,10 +86,10 @@ So $\hat{e}_a \hat{e}_b = \hat{e}_{a + b}$, $\Delta(\hat{e}_a) = \hat{e}_a \otim
 3. Let $A = k[x]/(x^p)$ and let $(\xi_i)$ be the basis of $A^*$ dual to $(x^i)$. Then $(\xi_i \xi_j)(x^m) = (\xi_i \otimes \xi_j)\big(\sum_l \binom{m}{l} x^l \otimes x^{m - l}\big)$ is $\binom{i + j}{i}$ for $m = i + j$ and $0$ otherwise. So $\xi_i \xi_j = \binom{i + j}{i} \xi_{i + j}$ if $i + j < p$, and $\xi_i \xi_j = 0$ if $i + j \geq p$. Let $y = \xi_1$. By induction $y^i = i! \, \xi_i$ for $i < p$, and $y^p = (p - 1)! \, \xi_1 \xi_{p - 1} = 0$. Next $\Delta(y)(x^a \otimes x^b) = y(x^{a + b})$ is $1$ for $a + b = 1$ and $0$ otherwise, so $\Delta(y) = y \otimes 1 + 1 \otimes y$, with the unit $\xi_0$. Also $y(1) = 0$, and $S(y)(x^m) = y((-x)^m)$ gives $S(y) = -y$. So $x \mapsto y$ gives an algebra map $k[x]/(x^p) \to A^*$ that sends $x^i$ to $i! \, \xi_i$, so it is bijective. It respects $\Delta$, the counit and $S$ on $x$ by item 8 of @prop:agsc-examples, and as in part 2 it is an isomorphism of Hopf algebras.
 :::
 
-Part 3 is [@milne2015a, Example 13.32]. Over $\overline{k}$ each group of order $p$ is $\mathbb{Z}/p$, $\mu_p$ or $\alpha_p$ [@milne2015a, Proposition 13.36]. See @fig:agsc-order-p.
+Part 3 is [@milne2015a, Example 13.32]. Over an algebraically closed field of characteristic $p$ each group of order $p$ is $\mathbb{Z}/p$, $\mu_p$ or $\alpha_p$; in other characteristics it is $\mathbb{Z}/p$ [@milne2015a, Proposition 13.36]. See @fig:agsc-order-p.
 
 ::: figure fig:agsc-order-p {fig=a11-agsc-order-p width=0.95}
-The three groups of order $p$ with their algebras. Cartier duality exchanges $\mu_p$ and $\mathbb{Z}/p$ and sends $\alpha_p$ to itself.
+The three groups of order $p$ over an algebraically closed field of characteristic $p$, with their algebras. Cartier duality exchanges $\mu_p$ and $\mathbb{Z}/p$ and sends $\alpha_p$ to itself.
 :::
 
 ## Computing the duals

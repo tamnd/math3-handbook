@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Cartier defined an algebraic group as a representable functor from commutative algebras to groups at the colloquium of Brussels in 1962 [@cartier1962]. In the same lecture he described the duality of which Cartier duality is the finite case. In a footnote he announced that a group scheme of finite type in characteristic $0$ is reduced [@milne2015a, Aside 3.45], with a proof through the graded ring at $e$ [@milne2015a, Aside 3.44].
+Cartier defined an algebraic group as a representable functor from commutative algebras to groups at the colloquium of Brussels in 1962 [@cartier1962]. In the same lecture he described the duality of which Cartier duality is the finite case. Andruskiewitsch and Ferrer Santos describe both points [@andruskiewitsch2009, Section 3.2]. In a footnote Cartier announced that a group scheme of finite type in characteristic $0$ is reduced [@milne2015a, Aside 3.45]. He only hinted at the proof; [@milne2015a, Aside 3.44] sketches the proof through the graded ring at $e$ that Section 1.6 follows.
 
 The language of functors became the standard frame through the seminar of Demazure and Grothendieck of 1962 to 1964, published in 1970 [@demazuregrothendieck1970], and the book of Demazure and Gabriel of 1970 [@demazuregabriel1970]. In both a group scheme need not be smooth.
 

@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-schf-paths.py in Vietnamese.
+alt:
+  d6-schf-paths: "Một lưới điểm với các cột z = -3 đến 3 và các độ cao 1, 2, 3. Đường đi P1 bắt đầu tại A1 = (0, 1), đi về phía đông với trọng số x1, lên phía bắc, về phía đông với trọng số x2, và lên phía bắc tới B1 = (2, 3). Đường đi P2 bắt đầu tại A2 = (-2, 1), đi lên phía bắc, về phía đông với trọng số x2, lên phía bắc, và về phía đông với trọng số x3 tới B2 = (0, 3). Hai đường đi không có điểm chung."

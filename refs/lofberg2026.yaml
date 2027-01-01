@@ -1,0 +1,8 @@
+key: lofberg2026
+type: preprint
+authors: [Johan Löfberg]
+title: Static output-feedback stabilization is NP-hard
+year: 2026
+arxiv: "2609.16886"
+open: true
+note: Preprint of 15 September 2026. Claims that static output feedback stabilization without bounds on the gain is NP-hard, already for one input and several outputs, by a reduction from Betweenness. Not refereed when this chapter was written.

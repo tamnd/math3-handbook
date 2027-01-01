@@ -24,19 +24,19 @@ title: Solutions
 
 ::: answer chk:agsc-representations
 1. Take $\xi_1(1) = 1$. Then $\psi(1) = (\xi_1 \otimes \mathrm{id})(1 \otimes x^2) = x^2$, so $\psi(c) = cx^2$. The image $kx^2$ is a subrepresentation of $A$, since $\Delta(x^2) = x^2 \otimes x^2$.
-2. $V$ contains the generator $x^p$ of $I_H$, and $\Delta(x^m) = \sum_j \binom{m}{j} x^j \otimes x^{m-j}$ lies in $V \otimes A$ for $m \leq p$. A polynomial of degree at most $p$ that $x^p$ divides is a multiple of $x^p$, so $W = kx^p$.
+2. $V$ contains the generator $x^p$ of $J_H$, and $\Delta(x^m) = \sum_j \binom{m}{j} x^j \otimes x^{m-j}$ lies in $V \otimes A$ for $m \leq p$. A polynomial of degree at most $p$ that $x^p$ divides is a multiple of $x^p$, so $W = kx^p$.
 3. $\Delta(c) = c \otimes a + d \otimes c$ does not lie in $kc \otimes A$, because of the term $d \otimes c$. So $kc$ is not stable under $\Delta$.
 :::
 
 ::: answer chk:agsc-lie-algebra
 1. Let $D, D'$ be derivations into $k_e$. Then $(D \otimes D')\Delta(x) = D(x)D'(1) + D(1)D'(x) = 0$, since a derivation kills $1$. The same holds with $D$ and $D'$ exchanged. So $[D, D'](x) = 0$, and $[D, D'] = 0$ because $x$ generates $k[x]$.
 2. $X_{D_X}(x_{ij}) = \sum_l x_{il}D_X(x_{lj}) = (xX)_{ij}$. So $X_{D_X}$ sends the matrix $x$ to $xX$. On $t$ it gives $tD_X(t) = -t\operatorname{tr} X$.
-3. $\varphi^*(x) = x^n$, so $d\varphi(D)(x) = D(x^n) = nD(x)$. On $\operatorname{Lie}(\mathbb{G}_m) = k$ the map $d\varphi$ is the multiplication by $n$. It is $0$ if $p$ divides $n$.
+3. $\varphi^*(x) = x^n$, so $d\varphi(D)(x) = D(x^n) = nD(x)$. On $\operatorname{Lie}(\mathbb{G}_m) = k$ the map $d\varphi$ is the multiplication by $n$. It is $0$ if $n = 0$ in $k$, and an isomorphism otherwise.
 :::
 
 ::: answer chk:agsc-smooth
-1. $\operatorname{Lie}(\mathrm{SL}_2) = \mathfrak{sl}_2$ has dimension $3$ (Section 1.1). It equals the Krull dimension, so $\mathrm{SL}_2$ is smooth by @prop:agsc-smooth.
-2. Over $\mathbb{F}_5$, yes, since $5 \nmid 6$ (@ex:agsc-not-smooth). Over $\mathbb{F}_3$, no: a derivation into $k_e$ satisfies $D(x^6 - 1) = 6D(x) = 0$ for every value $D(x)$, so $\dim \operatorname{Lie}(\mu_6) = 1$, while the Krull dimension of the finite algebra is $0$. Indeed $x^6 - 1 = (x^2 - 1)^3$ over $\mathbb{F}_3$.
+1. $\operatorname{Lie}(\mathrm{SL}_2) = \mathfrak{sl}_2$ has dimension $3$ (@ex:agsc-lie-examples). It equals the Krull dimension, so $\mathrm{SL}_2$ is smooth by @prop:agsc-smooth.
+2. Over $\mathbb{F}_5$, yes, since $6 \neq 0$ in $\mathbb{F}_5$ (@ex:agsc-not-smooth). Over $\mathbb{F}_3$, no: a derivation into $k_e$ satisfies $D(x^6 - 1) = 6D(x) = 0$ for every value $D(x)$, so $\dim \operatorname{Lie}(\mu_6) = 1$, while the Krull dimension of the finite algebra is $0$. Here $x^6 - 1 = (x^2 - 1)^3$ over $\mathbb{F}_3$.
 3. At the same place as for $\mu_p$. Here $A = k[x]/(x^p)$, $I = (x)$ and $n = 1$. The polynomial $P = T^p$ satisfies $P(x) = 0 \in I^{p+1}$ and $\partial P/\partial T = 0$. Euler's formula gives $p \cdot P = 0$, and $p = 0$ in $k$.
 :::
 
@@ -48,7 +48,7 @@ title: Solutions
 
 ::: answer chk:agsc-finite
 1. By Section 1.3, $\mu_{p^r} = \mathbb{G}_{m,(r)}$. So $\operatorname{Lie}(\mu_{p^r}) = \operatorname{Lie}(\mathbb{G}_m) = k$, of dimension $1$.
-2. Whether $\mathcal{O}(G)$ is reduced, and the number of points, since the points are the homomorphisms $\mathcal{O}(G) \to k$. The Lie algebra needs also the point $e$. The group-like and the primitive elements need $\Delta$. In fact $\mathcal{O}(\mu_p) = k[x]/(x^p - 1) \cong k[y]/(y^p) = \mathcal{O}(\alpha_p)$ as algebras, with $y = x - 1$.
+2. Whether $\mathcal{O}(G)$ is reduced, and the number of points, since the points are the homomorphisms $\mathcal{O}(G) \to k$. The Lie algebra needs also the point $e$. The group-like and the primitive elements need $\Delta$. For example, $\mathcal{O}(\mu_p) = k[x]/(x^p - 1) \cong k[y]/(y^p) = \mathcal{O}(\alpha_p)$ as algebras, with $y = x - 1$.
 3. By @lem:agsc-dual-points they are the points. So each dual has the one group-like element $e$, which matches $\alpha_p(k) = \{0\}$ and $\mu_p(k) = \{1\}$.
 :::
 
@@ -84,11 +84,11 @@ By part 4 of @thm:agsc-lie-algebra, $1 + \varepsilon X$ lies in $\operatorname{L
 :::
 
 ::: solution exr:agsc-sln-reduced
-The partial derivative $\partial \det/\partial x_{ij}$ is the cofactor $C_{ij}$, and the expansion along row $i$ gives $\sum_j x_{ij}C_{ij} = \det(x)$. At a common zero $a$ of $\det(x) - 1$ and all $C_{ij}$ we would get $1 = \det(a) = \sum_j a_{ij}C_{ij}(a) = 0$. Now suppose that $\det(x) - 1 = g^2h$ in $\overline{k}[x_{ij}]$ with $g$ not constant. By the [[hilbert-nullstellensatz|Nullstellensatz]] $g$ has a zero $a \in \overline{k}^{n^2}$, since $(g) \neq (1)$. At $a$ the polynomial $g^2h$ and all its partial derivatives $2g\,\partial g\,h + g^2\,\partial h$ vanish, a contradiction. So $\det(x) - 1$ is a product of irreducible factors that are pairwise not associate. In the factorial ring $\overline{k}[x_{ij}]$ such a product generates a radical ideal: if $f^m$ is a multiple of it, then each factor divides $f$, and so does their product. Hence $\mathcal{O}(\mathrm{SL}_n) \otimes \overline{k} = \overline{k}[x_{ij}]/(\det(x) - 1)$ is reduced, and $\mathrm{SL}_n$ is smooth by @def:agsc-smooth.
+The partial derivative $\partial \det/\partial x_{ij}$ is the cofactor $C_{ij}$, and the expansion along row $i$ gives $\sum_j x_{ij}C_{ij} = \det(x)$. At a common zero $a$ of $\det(x) - 1$ and all $C_{ij}$ we would get $1 = \det(a) = \sum_j a_{ij}C_{ij}(a) = 0$. Now suppose that $\det(x) - 1 = g^2h$ in $\overline{k}[x_{ij}]$ with $g$ not constant. By the [[hilbert-nullstellensatz|Nullstellensatz]] $g$ has a zero $a \in \overline{k}^{n^2}$, since $(g) \neq (1)$. At $a$ the polynomial $g^2h$ and all its partial derivatives $2g\,\partial g\,h + g^2\,\partial h$ vanish, a contradiction. So $\det(x) - 1$ is a product of irreducible factors that are pairwise not associate. In the factorial ring $\overline{k}[x_{ij}]$ such a product generates a radical ideal: if $f^m$ is a multiple of it, then each factor divides $f$, and so does their product. So $\mathcal{O}(\mathrm{SL}_n) \otimes \overline{k} = \overline{k}[x_{ij}]/(\det(x) - 1)$ is reduced, and $\mathrm{SL}_n$ is smooth by @def:agsc-smooth.
 :::
 
 ::: solution exr:agsc-frobenius-gln
-For $f \in \mathcal{O}(G_0)$ we have $f(F_G g) = f(g)^p$. For $g = 1 + \varepsilon X$ this gives $x_{ij}(F_G g) = (\delta_{ij} + \varepsilon X_{ij})^p = \delta_{ij}$, since $p = 0$ in $k$ and $\varepsilon^p = 0$. Also $t(F_G g) = t(g)^p = (1 - \varepsilon\operatorname{tr} X)^p = 1$. So $F_G(1 + \varepsilon X) = 1$, and $1 + \varepsilon X \in G_{(1)}(k[\varepsilon])$. Its image in $G_{(1)}(k)$ is $1$. Hence every element $1 + \varepsilon X$ of $\operatorname{Lie}(G)$ lies in $\operatorname{Lie}(G_{(1)})$. The other inclusion holds since $G_{(1)} \subseteq G$. So $\operatorname{Lie}(G_{(1)}) = \operatorname{Lie}(G) = \mathfrak{gl}_n$, as in @prop:agsc-frobenius-lie.
+For $f \in \mathcal{O}(G_0)$ we have $f(F_G g) = f(g)^p$. For $g = 1 + \varepsilon X$ this gives $x_{ij}(F_G g) = (\delta_{ij} + \varepsilon X_{ij})^p = \delta_{ij}$, since $p = 0$ in $k$ and $\varepsilon^p = 0$. Also $t(F_G g) = t(g)^p = (1 - \varepsilon\operatorname{tr} X)^p = 1$. So $F_G(1 + \varepsilon X) = 1$, and $1 + \varepsilon X \in G_{(1)}(k[\varepsilon])$. Its image in $G_{(1)}(k)$ is $1$. So every element $1 + \varepsilon X$ of $\operatorname{Lie}(G)$ lies in $\operatorname{Lie}(G_{(1)})$. The other inclusion holds since $G_{(1)} \subseteq G$. So $\operatorname{Lie}(G_{(1)}) = \operatorname{Lie}(G) = \mathfrak{gl}_n$, as in @prop:agsc-frobenius-lie.
 :::
 
 ::: solution exr:agsc-ga-invariant
@@ -104,7 +104,7 @@ The ideal $J = (x^p, y^p)$ is a Hopf ideal: $\Delta(x^p) = (x \otimes 1 + 1 \oti
 ::: solution exr:agsc-mu-p2
 In $\mathcal{O}(\mu_{p^2}) = k[x]/(x^{p^2} - 1)$ the $p^2$ elements $x^i$ with $i < p^2$ are group-like. In $A = \mathcal{O}(\mathbb{G}_{a,(2)}) = k[x]/(x^{p^2})$ let $g = \sum_i c_ix^i$ be group-like, so $c_0 = 1$. Let $\pi \colon A \to k[x]/(x^2)$ be the quotient map. Then $(\mathrm{id} \otimes \pi)\Delta(x^i) = x^i \otimes 1 + ix^{i-1} \otimes x$, so
 $$ (\mathrm{id} \otimes \pi)\Delta(g) = g \otimes 1 + g' \otimes x , \qquad (\mathrm{id} \otimes \pi)(g \otimes g) = g \otimes 1 + c_1g \otimes x , $$
-where $g'$ is the formal derivative. Hence $g' = c_1g$, that is, $(i + 1)c_{i+1} = c_1c_i$. This gives $c_i = c_1^i/i!$ for $i < p$, and for $i = p - 1$ it gives $0 = c_1c_{p-1} = c_1^p/(p - 1)!$. So $c_1 = 0$ and $g' = 0$. Then $c_i = 0$ unless $p$ divides $i$, so $g$ lies in the subalgebra $B = k[z]$ with $z = x^p$. Here $z^p = 0$ and $\Delta(z) = z \otimes 1 + 1 \otimes z$, so $B \cong \mathcal{O}(\alpha_p)$ as Hopf algebras, and $g$ is group-like in $B$. By @prop:agsc-order-p, $g = 1$. An isomorphism of Hopf algebras maps group-like elements bijectively onto group-like elements, and $p^2 \neq 1$. So the two groups are not isomorphic.
+where $g'$ is the formal derivative. So $g' = c_1g$, that is, $(i + 1)c_{i+1} = c_1c_i$. This gives $c_i = c_1^i/i!$ for $i < p$, and for $i = p - 1$ it gives $0 = c_1c_{p-1} = c_1^p/(p - 1)!$. So $c_1 = 0$ and $g' = 0$. Then $c_i = 0$ unless $p$ divides $i$, so $g$ lies in the subalgebra $B = k[z]$ with $z = x^p$. Here $z^p = 0$ and $\Delta(z) = z \otimes 1 + 1 \otimes z$, so $B \cong \mathcal{O}(\alpha_p)$ as Hopf algebras, and $g$ is group-like in $B$. By @prop:agsc-order-p, $g = 1$. An isomorphism of Hopf algebras maps group-like elements bijectively onto group-like elements, and $p^2 \neq 1$. So the two groups are not isomorphic.
 :::
 
 ::: solution exr:agsc-sl2-comodule
@@ -116,13 +116,13 @@ and $(\mathrm{id} \otimes \varepsilon)\rho(e_j) = \sum_i e_i\delta_{ij} = e_j$.
 ::: solution exr:agsc-sl2-kernel-f3
 In the package the call `SL[int64](NewFp(3), 2).FrobeniusKernel(1)` builds the kernel, and its method `Dim` returns $27$; the test `TestSL2KernelF3` checks this. By hand: with $y_{ij} = x_{ij} - \delta_{ij}$,
 $$ \det(x) - 1 = y_{11} + y_{22} + y_{11}y_{22} - y_{12}y_{21} . $$
-So $y_{22}(1 + y_{11}) = y_{12}y_{21} - y_{11}$. Since $y_{11}^3 = 0$, the element $1 + y_{11}$ has the inverse $u = 1 - y_{11} + y_{11}^2$, and $y_{22} = (y_{12}y_{21} - y_{11})u$. Then $y_{22}^3 = (y_{12}^3y_{21}^3 - y_{11}^3)u^3 = 0$ holds without a new condition, in characteristic $3$. Hence
+So $y_{22}(1 + y_{11}) = y_{12}y_{21} - y_{11}$. Since $y_{11}^3 = 0$, the element $1 + y_{11}$ has the inverse $u = 1 - y_{11} + y_{11}^2$, and $y_{22} = (y_{12}y_{21} - y_{11})u$. Then $y_{22}^3 = (y_{12}^3y_{21}^3 - y_{11}^3)u^3 = 0$ holds without a new condition, in characteristic $3$. So
 $$ \mathcal{O}(\mathrm{SL}_{2,(1)}) \cong \mathbb{F}_3[y_{11}, y_{12}, y_{21}]/(y_{11}^3, y_{12}^3, y_{21}^3) , $$
 with the basis $y_{11}^ay_{12}^by_{21}^c$, $a, b, c \leq 2$. There are $27$ monomials, and the largest degree is $6$, for $y_{11}^2y_{12}^2y_{21}^2$. The same argument gives $p^3$ for every $p$, as the tests find for $p = 2, 3, 5$.
 :::
 
 ::: solution exr:agsc-perfect-smooth
-Let $A = \mathcal{O}(G)$. A nilpotent element of $A \otimes \overline{k}$ lies in $A \otimes k'$ for a finite extension $k' \subseteq \overline{k}$, so we show that each $A \otimes k'$ is reduced. Since $k$ is perfect, $k'/k$ is separable, and $k' = k[T]/(f)$ with $f$ separable, so $\gcd(f, f') = 1$. Since $A$ is reduced and Noetherian, its nilradical $0$ is the intersection of its finitely many minimal primes $\mathfrak{p}_i$. So $A$ embeds into $\prod_i L_i$ with the fields $L_i = \operatorname{Frac}(A/\mathfrak{p}_i)$. Tensor products over a field keep injective maps, so $A \otimes k'$ embeds into $\prod_i L_i \otimes k' = \prod_i L_i[T]/(f)$. Over $L_i$ we still have $\gcd(f, f') = 1$, so $f$ has no repeated factor, and $L_i[T]/(f)$ is a product of fields by the Chinese remainder theorem. Hence $A \otimes k'$ is reduced, and $G$ is smooth by @def:agsc-smooth.
+Let $A = \mathcal{O}(G)$. A nilpotent element of $A \otimes \overline{k}$ lies in $A \otimes k'$ for a finite extension $k' \subseteq \overline{k}$, so we show that each $A \otimes k'$ is reduced. Since $k$ is perfect, $k'/k$ is separable, and $k' = k[T]/(f)$ with $f$ separable, so $\gcd(f, f') = 1$. Since $A$ is reduced and Noetherian, its nilradical $0$ is the intersection of its finitely many minimal primes $\mathfrak{p}_i$. So $A$ embeds into $\prod_i L_i$ with the fields $L_i = \operatorname{Frac}(A/\mathfrak{p}_i)$. Tensor products over a field keep injective maps, so $A \otimes k'$ embeds into $\prod_i L_i \otimes k' = \prod_i L_i[T]/(f)$. Over $L_i$ we still have $\gcd(f, f') = 1$, so $f$ has no repeated factor, and $L_i[T]/(f)$ is a product of fields by the Chinese remainder theorem. So $A \otimes k'$ is reduced, and $G$ is smooth by @def:agsc-smooth.
 :::
 
 ::: solution exr:agsc-end-alpha-p

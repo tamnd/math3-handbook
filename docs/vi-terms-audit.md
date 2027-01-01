@@ -7878,7 +7878,7 @@ Words that need a choice:
 | hardcore model | mô hình hạt cứng. Lõi cứng is the hard-core bit of C9, so it is not used here |
 | Ising model | mô hình Ising, as in the pages that name it |
 | path coupling; monotone coupling | ghép cặp theo đường; ghép cặp đơn điệu |
-| uniqueness threshold | ngưỡng duy nhất |
+| uniqueness threshold | ngưỡng tính duy nhất, as in the concept file |
 | almost uniform sampler | bộ lấy mẫu gần đều |
 | canonical path; congestion | đường chính tắc; độ tắc nghẽn |
 | Dirichlet form (of a chain) | dạng Dirichlet của xích. Dạng Dirichlet of a boundary problem is another form, and the text says once which one it uses |
@@ -7931,6 +7931,19 @@ Words that need a choice:
 | square (a word $xx$); suffix; word without squares | bình phương; hậu tố; từ không chứa bình phương |
 | acyclic edge colouring; to uncolour (an edge); occupied (vertex) | cách tô màu cạnh không chu trình; xóa màu; bị chiếm |
 | ratio (of a geometric series) | công bội |
+| winding number (of a colouring of a cycle); closed class; frozen (colouring) | số vòng quấn, as in F11; lớp đóng; bị đóng băng |
+| propose; proposal (matrix); accept, reject (a move) | đề xuất; ma trận đề xuất; chấp nhận, từ chối |
+| site; spin; heat bath; inverse temperature | vị trí; spin; bể nhiệt; nghịch đảo nhiệt độ |
+| blocked (vertex); empty (vertex); heads, tails (of a coin) | bị chặn; trống; ngửa, sấp |
+| path metric; Hamming distance; glued coupling; marginal | mêtric đường đi, as in N3; khoảng cách Hamming; phép ghép cặp được dán; phân phối biên |
+| bottleneck; bottleneck bound; flow $Q(A, B)$ | chỗ thắt cổ chai; cận theo chỗ thắt cổ chai; luồng $Q(A, B)$ |
+| random map; top copy, bottom copy; round (of coupling from the past) | ánh xạ ngẫu nhiên; bản sao trên, bản sao dưới; lượt |
+| least element, greatest element; antisymmetry | phần tử nhỏ nhất, phần tử lớn nhất; tính phản xứng |
+| limit law (on an infinite tree); statistical physics; antiferromagnetic Ising model | phân phối giới hạn; vật lý thống kê; mô hình Ising phản sắt từ |
+| spectral independence; high-dimensional expanders; random cluster model; critical temperature | tính độc lập phổ; phức giãn nở nhiều chiều; mô hình cụm ngẫu nhiên; nhiệt độ tới hạn |
+| hard discs; geometric drift | đĩa tròn cứng; độ trôi hình học, as in P4 |
+| chi-squared statistic; degrees of freedom | thống kê khi bình phương; bậc tự do |
+| clock that rings at the rate $1$; to avoid a colour (children of a vertex) | đồng hồ reo với cường độ $1$; tránh một màu |
 
 Terms that the plan homes, by chapter:
 
@@ -7956,8 +7969,8 @@ Terms that the plan homes, by chapter:
 | 7 | Jaccard similarity; MinHash; SimHash | độ tương đồng Jaccard; MinHash; SimHash |
 | 8 | entropy compression; extremal instance of the local lemma | nén entropy; thể hiện cực biên của bổ đề địa phương |
 | 8 | partial rejection sampling; sink-free orientation | lấy mẫu loại bỏ từng phần; định hướng không có đỉnh hút |
-| 9 | Metropolis chain; Glauber dynamics; hardcore model; Ising model | xích Metropolis; động lực Glauber; mô hình hạt cứng; mô hình Ising |
-| 9 | path coupling; monotone coupling; coupling from the past; uniqueness threshold | ghép cặp theo đường; ghép cặp đơn điệu; ghép cặp từ quá khứ; ngưỡng duy nhất |
+| 9 | Metropolis chain; Glauber dynamics; hardcore model; Ising model | xích Metropolis; động lực học Glauber; mô hình hạt cứng; mô hình Ising |
+| 9 | path coupling; monotone coupling; coupling from the past; uniqueness threshold | ghép cặp theo đường; ghép cặp đơn điệu; ghép cặp từ quá khứ; ngưỡng tính duy nhất |
 | 10 | almost uniform sampler; self-reducible counting problem; product estimator | bộ lấy mẫu gần đều; bài toán đếm tự quy dẫn; bộ ước lượng tích |
 | 11 | Dirichlet form of a chain; canonical path; congestion of paths | dạng Dirichlet của xích; đường chính tắc; độ tắc nghẽn của các đường |
 | 11 | monomer-dimer model; Jerrum-Sinclair chain; near-perfect matching; Broder chain | mô hình monome-đime; xích Jerrum-Sinclair; cặp ghép gần hoàn hảo; xích Broder |
@@ -8281,6 +8294,20 @@ Terms that the plan homes, by chapter:
 | 12 | Borcherds algebra; imaginary simple root; moonshine module; McKay-Thompson series | đại số Borcherds; nghiệm đơn ảo; môđun moonshine; chuỗi McKay-Thompson |
 | 12 | monstrous moonshine; monster Lie algebra; umbral moonshine | moonshine quái vật; đại số Lie quái vật; moonshine umbral |
 
+A20 Chapter 7 (the Weyl-Kac character formula) chose these words. The registry gives công thức đặc trưng Weyl-Kac, đồng nhất thức mẫu thức, định lý Gabber-Kac, sự chuyên biệt hóa chính, hệ thức Serre, đại số Lie tự do and đặc trưng hình thức. The standard invariant form of Chapter 3 is always dạng bất biến chuẩn, as in the row of Chapter 3 above, because dạng chuẩn is a normal form. In a history, "Kac stated the formula" is "Kac phát biểu công thức", because "chỉ phát biểu" marks a theorem that this book does not prove.
+
+| English | Vietnamese |
+|---|---|
+| formal sum; support; locally finite (family) | tổng hình thức; giá; hữu hạn địa phương |
+| radical (the ideal $\mathfrak{r}$ of Chapter 2); Serre elements | căn; các phần tử Serre |
+| Bernstein-Gelfand-Gelfand resolution; homology of $\mathfrak{n}_-$ with coefficients in $L$ | giải thức Bernstein-Gelfand-Gelfand; đồng điều của $\mathfrak{n}_-$ với hệ số trong $L$ |
+| chains; boundary (operator) | các xích; toán tử bờ |
+| depth (of a weight); transpose (of a matrix); constant term | độ sâu; ma trận chuyển vị; số hạng hằng |
+| basic module; partitions of $k$ into odd parts | môđun cơ bản; các phân hoạch của $k$ thành các phần lẻ |
+| maximal choice (of Mathieu) | lựa chọn cực đại |
+| Schubert variety; Demazure character formula; vanishing theorem | đa tạp Schubert; công thức đặc trưng Demazure; định lý triệt tiêu |
+| truncated identity; well-ordered support | đồng nhất thức cắt cụt; giá được sắp thứ tự tốt |
+
 ### 5.65 Dimension and continua (G27)
 
 These words were decided from the plan (docs/plan/102_g27.md) and compared with the registry and with the Vietnamese pages of G5, G1 and N3. They hold for the whole volume. The words of those volumes stay: phủ mở (open cover), số Lebesgue (Lebesgue number), tập Cantor (Cantor set), khối lập phương Hilbert (Hilbert cube), khối lập phương Cantor (Cantor cube), ε-xích (ε-chain), điểm cắt (cut point), đường cong sin của nhà tôpô (topologist's sine curve), hoàn toàn không liên thông (totally disconnected), không gian Baire (Baire space), tập gầy (meagre set), không gian Ba Lan (Polish space), nhóm tôpô (topological group), đa tạp tôpô (topological manifold), không gian paracompact (paracompact space), họ hữu hạn địa phương (locally finite family), σ-hữu hạn địa phương (σ-locally finite), phân hoạch đơn vị (partition of unity), compact hóa một điểm (one-point compactification), compact hóa Stone-Čech (Stone-Čech compactification), phức đơn hình (simplicial complex), phép chia trọng tâm (barycentric subdivision), sao mở (open star), phép co rút lên một không gian con (retraction), phép co rút biến dạng (deformation retraction), không gian co rút được (contractible space), tính chất điểm bất động (fixed point property), định lý bất biến miền (invariance of domain), giới hạn thuận (direct limit), trụ ánh xạ (mapping cylinder), nón trên một không gian (cone on a space) and tính chất mở rộng đồng luân (homotopy extension property). The back matter of G5 already writes bông tai Hawaii (Hawaiian earring) and giả cung (pseudo-arc), and G27 keeps both.
@@ -8549,7 +8576,8 @@ Words that need a choice:
 | consumer; resource; break-even level | loài tiêu thụ; tài nguyên; mức hòa vốn. Người tiêu dùng of C21 is not used |
 | age class; stage; survival rate; fertility | lớp tuổi; giai đoạn; tỉ lệ sống sót; độ mắn đẻ |
 | elasticity; sensitivity | độ co giãn; độ nhạy |
-| susceptible; infectious; removed; infected | nhạy cảm; đang lây nhiễm; đã loại khỏi quá trình lây; đã nhiễm. The letters S, I and R stay |
+| susceptible; susceptibility; infectious; removed | dễ nhiễm, as in P4; độ dễ nhiễm; đang lây nhiễm; đã loại khỏi quá trình lây. The letters S, I and R stay. Độ nhạy is the sensitivity of Chapter 3 |
+| infected | đang nhiễm for a person in the class I now, as in P4; đã nhiễm for a person who caught the infection at some time |
 | infection; transmission; contact | sự lây nhiễm; sự truyền bệnh; tiếp xúc |
 | epidemic; endemic; outbreak | dịch bệnh; lưu hành địa phương; đợt bùng phát. Bùng nổ stays for blow-up |
 | herd immunity; vaccination | miễn dịch cộng đồng; tiêm chủng |
@@ -8609,8 +8637,12 @@ Terms that the plan homes, by chapter:
 | 2 | Rosenzweig-MacArthur model; paradox of enrichment; May-Leonard system; heteroclinic cycle | mô hình Rosenzweig-MacArthur; nghịch lý làm giàu; hệ May-Leonard; chu trình dị luân |
 | 3 | Leslie matrix; Euler-Lotka equation; population projection matrix; stable age distribution; reproductive value | ma trận Leslie; phương trình Euler-Lotka; ma trận dự phóng quần thể; phân bố tuổi ổn định; giá trị sinh sản |
 | 3 | elasticity of a growth rate; maternity function; general relative entropy; bet hedging | độ co giãn của tốc độ tăng trưởng; hàm sinh sản theo tuổi; entropy tương đối tổng quát; rải rủi ro |
+| 3 | net reproductive number; generation time; life table; life cycle graph; census; loggerhead turtle | số sinh sản thuần; thời gian thế hệ; bảng sống; đồ thị vòng đời; lần đếm; rùa quản đồng |
+| 3 | spectral abscissa; Metzler matrix; force of selection; stochastic growth rate; seed bank; dormancy of seeds | hoành độ phổ; ma trận Metzler; lực chọn lọc; tốc độ tăng trưởng ngẫu nhiên; ngân hàng hạt; sự ngủ nghỉ của hạt |
 | 4 | final size equation; herd immunity threshold; generation interval; age-of-infection model | phương trình quy mô cuối cùng; ngưỡng miễn dịch cộng đồng; khoảng thế hệ; mô hình theo tuổi lây nhiễm |
 | 4 | endemic equilibrium; next-generation matrix; epidemic overshoot | điểm cân bằng lưu hành; ma trận thế hệ kế tiếp; sự vượt ngưỡng của dịch bệnh |
+| 4 | force of infection; the force added up over the time; incidence; coverage; efficacy; supersolution | lực lây nhiễm; lực lây nhiễm cộng dồn theo thời gian; tốc độ mới mắc; độ bao phủ tiêm chủng; hiệu lực; nghiệm trên, written "nếu $y$ là một nghiệm trên thì", since "mọi nghiệm trên $y$" reads as "on $y$" |
+| 4 | active and careful people; exposure; infection fatality ratio; disease-induced herd immunity level | người năng động và người thận trọng; mức phơi nhiễm; tỉ lệ tử vong trên số người nhiễm; mức miễn dịch cộng đồng do dịch bệnh tạo ra |
 | 5 | Sellke construction; standard stochastic epidemic; major outbreak; threshold theorem for epidemics | cách dựng Sellke; mô hình dịch bệnh ngẫu nhiên chuẩn; đợt bùng phát lớn; định lý ngưỡng cho dịch bệnh |
 | 5 | density-dependent Markov chain; SIS model; critical community size | xích Markov phụ thuộc mật độ; mô hình SIS; cỡ cộng đồng tới hạn |
 | 6 | friendship paradox; transmissibility along an edge; SIR model on a network | nghịch lý tình bạn; xác suất truyền bệnh qua một cạnh; mô hình SIR trên mạng |
@@ -8669,6 +8701,9 @@ Words that need a choice:
 | car; to park; to steer (a wheel) | xe; đỗ xe; đánh lái |
 | string; rod; damper; hand | dây; thanh; bộ giảm chấn; bàn tay |
 | forms: thrust; satellite; cruise control | lực đẩy; vệ tinh; điều khiển hành trình |
+| mode (of a linear system); unstable mode | mode; mode không ổn định, as in 5.68. Mốt is the statistical mode, and dạng dao động suggests an oscillation |
+| controllability matrix; observability matrix | ma trận của tính điều khiển được; ma trận của tính quan sát được |
+| for almost every t; almost everywhere; within ε | với hầu hết mọi $t$; hầu khắp nơi; một khoảng nhỏ hơn ε |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 | Maxwell, Routh, Hurwitz, Kalman, Hautus, Luenberger, Ackermann, Heymann, Wonham, Lyapunov, LaSalle, Barbalat, Sontag, Artstein, Brockett, Nagumo, Riccati, Kleinman, Doyle, Nyquist, Bode, Zames, Pontryagin, Filippov, Bellman, Crandall, Lions, Chow, Rashevskii, Krener, Coron, Lebeau, Robbiano | the names as in the English text, without Vietnamese spelling |
 
@@ -8817,7 +8852,7 @@ Terms that the plan homes, by chapter:
 | 1 | point-line geometry; partial linear space; linear space of points and lines; incidence graph; near-pencil | hình học điểm-đường; không gian tuyến tính bộ phận; không gian tuyến tính của điểm và đường; đồ thị liên thuộc; gần chùm |
 | 1 | de Bruijn-Erdős theorem; free completion; confined configuration; subplane; Baer subplane | định lý de Bruijn-Erdős; bổ sung tự do; cấu hình khép; mặt phẳng con; mặt phẳng con Baer |
 | 1 | central collineation; elation; homology of a plane | phép cộng tuyến có tâm; phép elation; phép vị tự xạ ảnh của mặt phẳng |
-| 2 | (C, l)-transitive plane; Baer's theorem on (C, l)-transitivity; kernel of a translation group; coordinatization theorem | mặt phẳng (C, l)-bắc cầu; định lý Baer về tính (C, l)-bắc cầu; hạt nhân của nhóm tịnh tiến; định lý tọa độ hóa |
+| 2 | (C, l)-transitive plane; Baer's theorem on centre and axis; kernel of the translation group; coordinatization theorem | mặt phẳng (C, l)-bắc cầu; định lý Baer về tâm và trục; hạt nhân của nhóm phép tịnh tiến; định lý tọa độ hóa |
 | 2 | Pappian plane; Hessenberg's theorem; Fano's axiom | mặt phẳng Pappus; định lý Hessenberg; tiên đề Fano |
 | 3 | synthetic projective space; Veblen-Young axiom; subspace of a synthetic projective space; Veblen-Young theorem | không gian xạ ảnh tổng hợp; tiên đề Veblen-Young; không gian con của không gian xạ ảnh tổng hợp; định lý Veblen-Young |
 | 3 | spread of subspaces; central collineation of a space | khung trải gồm các không gian con; phép cộng tuyến có tâm của không gian |
@@ -8877,7 +8912,7 @@ Words that need a choice:
 | core; quotient (of a partition) | lõi; thương |
 | type (of a p-group); cotype | kiểu; kiểu của thương |
 | ballot; candidate; vote | cuộc bầu cử; ứng cử viên; phiếu |
-| tournament (of players) | vòng đấu |
+| tournament (of players) | giải đấu, as in D1 and D2 |
 | plane partition in a box | phân hoạch phẳng trong hộp |
 | proper colouring; acyclic orientation; sink | cách tô màu đúng; định hướng không chu trình; đỉnh chìm |
 | saturated chain | xích bão hòa |
@@ -8923,7 +8958,7 @@ Words that need a choice:
 | Characteristic Classes (title of G11) | Các lớp đặc trưng |
 | characteristic class; characteristic number; character | lớp đặc trưng; số đặc trưng; đặc trưng. Đặc số is the characteristic of a field |
 | Euler characteristic | đặc trưng Euler |
-| base space; total space; fibre | không gian đáy; không gian toàn phần; thớ. A good base of Section 1.9 is đáy tốt, defined at its first use |
+| base space; total space; fibre | không gian đáy; không gian toàn phần; thớ. A good base (Section 1.2) is đáy tốt, defined at its first use |
 | fibre bundle; fibration; Serre fibration | phân thớ; thớ hóa; thớ hóa Serre. A bundle is never called thớ hóa |
 | rank of a bundle; line bundle; complex line bundle | hạng; phân thớ đường, as in G4; phân thớ đường phức. G12 has once phân thớ đường thẳng for the same notion |
 | subbundle; complement of a subbundle | phân thớ con; phân thớ bù |
@@ -9053,3 +9088,178 @@ Terms that the plan homes, by chapter:
 | 12 | split torus; anisotropic torus; Weil restriction | xuyến chẻ ra; xuyến phi đẳng hướng; phép hạn chế Weil |
 | 12 | split reductive group; quasi-split group; star action of Galois | nhóm reductive chẻ ra; nhóm tựa chẻ ra; tác động sao của Galois |
 | 12 | Lang's theorem; Langlands dual group; L-group | định lý Lang; nhóm đối ngẫu Langlands; nhóm L |
+
+A11 Chapter 1 chose these words in the translation and the second reading. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| augmentation ideal | iđêan bổ sung |
+| comorphism (of Frobenius) | đối cấu xạ |
+| relative Frobenius | cấu xạ Frobenius tương đối |
+| dual numbers; the ring k[ε] | các số đối ngẫu; vành các số đối ngẫu |
+| fat point | điểm béo |
+| derivation; derivation into k_e | phép suy dẫn, as in A9; G7 calls a derivation at a point phép đạo hàm tại điểm đó, and the text says so once |
+| respects (a map, a structure) | tương thích với |
+| preserves | bảo toàn |
+| factorial ring | miền phân tích duy nhất |
+| evaluation | phép lấy giá trị |
+| antipode | ánh xạ đối cực |
+| pullback; fibre | phép kéo lùi; thớ |
+| affine algebraic group (of points) | nhóm đại số afin |
+| reduced subgroup scheme | lược đồ nhóm con rút gọn |
+| as groups; as algebras | với tư cách nhóm; với tư cách đại số |
+| write X for Y | ký hiệu Y là X, or viết X để chỉ Y |
+| occurs (every value occurs) | đạt được |
+| Conventions (heading); What comes next (last section) | Quy ước; Tiếp theo là gì |
+| plan of the proof | kế hoạch chứng minh |
+
+### 5.75 Homotopy theory (G10)
+
+These words were decided from the plan `docs/plan/112_g10.md` before the first chapter, and compared with the registry and with the words of G1, G5, A10, F6, F11, G11 and G27 in this file. Words of those volumes stay: đồng luân, tương đương đồng luân, kiểu đồng luân, không gian co rút được, phép co rút biến dạng, tính chất mở rộng đồng luân, trụ ánh xạ, phép treo, nón, nhóm cơ bản, không gian phủ, phức CW, ô, đồng điều kỳ dị, đồng điều tế bào, đồng điều rút gọn, đồng cấu Hurewicz, định lý cắt bỏ, định lý hệ số phổ dụng, tích cup, công thức Künneth, bất biến Hopf, không gian thấu kính, tổng nêm, ánh xạ thương, dãy phổ, trang của một dãy phổ, cặp khớp, phức có lọc, đồng cấu Bockstein, lớp cản trở, hàm tử Ext, hàm tử Tor, phạm trù tam giác, tiền bó, bổ đề Yoneda, phép liên hợp, mở rộng Kan trái, phạm trù abel, dãy khớp, bổ đề năm, nhóm abel, điểm gốc, thớ, dãy thớ, thân, thân ổn định, miền ổn định, H-không gian, định lý treo Freudenthal, ánh xạ n-liên thông, phân thớ, thớ hóa, thớ hóa Serre, không gian đáy, không gian toàn phần, tích smash, tương đương đồng luân yếu, không gian vòng, không gian đường, không gian Eilenberg-MacLane, bình phương Steenrod, đa tạp Stiefel, dãy Gysin.
+
+These words have no firm Vietnamese source or are doubtful, and they wait for a native reader (#2560): phép transgression (transgression), độ vượt (excess of a monomial), sừng (horn), tựa phạm trù (quasi-category), hệ phân tích yếu (weak factorization system), lập luận vật nhỏ (small object argument), vật đối thớ hóa được (cofibrant object), vật thớ hóa được (fibrant object), phổ con đối chung (cofinal subspectrum), k-bất biến (k-invariant).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Homotopy Theory (title of G10) | Lý thuyết đồng luân |
+| based space; based map; based homotopy | không gian có điểm gốc; ánh xạ bảo toàn điểm gốc, as in F11; đồng luân bảo toàn điểm gốc |
+| free homotopy; free homotopy classes [X, Y] | đồng luân tự do; các lớp đồng luân tự do. The text never drops "bảo toàn điểm gốc" or "tự do" where both kinds occur |
+| pointed set | tập có điểm gốc |
+| relative homotopy group; pair; triad | nhóm đồng luân tương đối; cặp; bộ ba không gian |
+| connecting map | ánh xạ nối; đồng cấu nối only where it is a homomorphism |
+| action of π_1; orbit | tác động của π_1; quỹ đạo |
+| n-connected (space, pair, map); n-connected cover | n-liên thông; phủ n-liên thông |
+| reduced suspension; unreduced suspension; suspension homomorphism | phép treo rút gọn; phép treo không rút gọn; đồng cấu treo |
+| X₊ | X thêm một điểm gốc rời |
+| Eckmann-Hilton argument | lập luận Eckmann-Hilton |
+| lift (noun); to lift | ánh xạ nâng; nâng |
+| fibration; Hurewicz fibration; Kan fibration; principal fibration | thớ hóa; thớ hóa Hurewicz; thớ hóa Kan; thớ hóa chính. A fibre bundle is phân thớ and never thớ hóa, as in G11; phân thớ chính is a principal bundle |
+| Hopf fibration, Hopf bundle | phân thớ Hopf, as phân thớ Hopf của các kiểu of F11 |
+| homotopy fibre; fibre homotopy equivalence | thớ đồng luân; tương đương đồng luân theo thớ. Tương đương theo từng thớ of F11 is another notion |
+| cofibration; cofibre; mapping cone; Puppe sequence | đối thớ hóa; đối thớ, as in F11; nón ánh xạ; dãy Puppe |
+| transport along a path; monodromy action | vận chuyển dọc một đường, as in F11; tác động đơn đạo |
+| homogeneous space; orthogonal, unitary, symplectic group | không gian thuần nhất; nhóm trực giao, nhóm unita, nhóm symplectic |
+| weak homotopy equivalence; weak equivalence (in a model category) | tương đương đồng luân yếu; tương đương yếu |
+| CW approximation; compression lemma | xấp xỉ CW; bổ đề nén |
+| homotopy excision | cắt bỏ đồng luân |
+| stable homotopy group | nhóm đồng luân ổn định |
+| Ω-spectrum; spectrum (of spaces) | Ω-phổ; phổ. Phổ of an operator and phổ nguyên tố of a ring are other notions, and the text says "phổ các không gian" where they could meet |
+| cohomology theory (reduced, unreduced); additivity axiom | lý thuyết đối đồng điều (rút gọn, không rút gọn); tiên đề cộng tính |
+| representable; Brown representability theorem | biểu diễn được; định lý biểu diễn được Brown |
+| Postnikov tower; stage of a tower | tháp Postnikov; tầng của tháp |
+| obstruction; obstruction class; obstruction theory | vật cản, as in G4, G9 and G11; lớp cản trở, the registry form of A10; lý thuyết vật cản |
+| local coefficient system; twisted coefficients | hệ hệ số địa phương; hệ số xoắn |
+| edge map; transgression | ánh xạ cạnh; phép transgression, as dạng transgression of G11. Siêu việt is transcendental |
+| Serre class of abelian groups; isomorphism mod 𝒞 | lớp Serre các nhóm abel; đẳng cấu theo modulo 𝒞 |
+| cohomology operation; stable operation | phép toán đối đồng điều; phép toán ổn định |
+| Cartan formula; Adem relation | công thức Cartan; hệ thức Adem |
+| admissible monomial; excess | đơn thức chấp nhận được; độ vượt |
+| Steenrod power | lũy thừa Steenrod |
+| stem; stable stem; the 3-stem | thân; thân ổn định, as in F11; thân thứ ba |
+| simplicial set; face map; degeneracy map; horn | tập đơn hình, as in F6; ánh xạ mặt; ánh xạ suy biến (các mặt, các suy biến of F6); sừng |
+| geometric realization; singular simplicial set; nerve | hiện thực hình học, as in F6; phức kỳ dị, as the singular complex of F6, with tập đơn hình kỳ dị in brackets at its first use; thần kinh, as in F6 |
+| left lifting property; right lifting property | tính chất nâng trái; tính chất nâng phải |
+| model category; cofibrant; fibrant | phạm trù mô hình; đối thớ hóa được; thớ hóa được |
+| homotopy category Ho(𝓜) | phạm trù đồng luân |
+| compactly generated space; weak Hausdorff | không gian sinh compact; Hausdorff yếu |
+| suspension spectrum; sphere spectrum | phổ treo; phổ mặt cầu |
+| cofinal subspectrum | phổ con đối chung |
+| Adams chart; Adams filtration; minimal resolution | biểu đồ Adams; lọc Adams; giải thức cực tiểu |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Hopf, Hurewicz, Whitehead, Freudenthal, Blakers, Massey, Eilenberg, MacLane, Brown, Postnikov, Moore, Serre, Wang, Leray, Steenrod, Adem, Cartan, Bockstein, Adams, Toda, James, Kan, Quillen, Puppe, Eckmann, Hilton, Milnor, Joyal, Lurie, Zeeman, Borel | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | homotopy group; relative homotopy group; n-connected space | nhóm đồng luân; nhóm đồng luân tương đối; không gian n-liên thông |
+| 1 | abelian space; loop space; reduced suspension | không gian abel; không gian vòng; phép treo rút gọn |
+| 1 | smash product; H-space; Whitehead product | tích smash; H-không gian; tích Whitehead |
+| 2 | Hurewicz fibration; Serre fibration; homotopy fibre | thớ hóa Hurewicz; thớ hóa Serre; thớ đồng luân |
+| 2 | fibre homotopy equivalence; Hopf fibration; cofibration | tương đương đồng luân theo thớ; phân thớ Hopf; đối thớ hóa |
+| 2 | mapping cone; Puppe sequence; principal fibration | nón ánh xạ; dãy Puppe; thớ hóa chính |
+| 3 | weak homotopy equivalence; Whitehead's theorem; CW approximation | tương đương đồng luân yếu; định lý Whitehead; xấp xỉ CW |
+| 3 | Blakers-Massey theorem; Freudenthal suspension theorem; stable homotopy group | định lý Blakers-Massey; định lý treo Freudenthal; nhóm đồng luân ổn định |
+| 3 | Hurewicz theorem; relative Hurewicz theorem; Moore space | định lý Hurewicz; định lý Hurewicz tương đối; không gian Moore |
+| 4 | Eilenberg-MacLane space; Ω-spectrum | không gian Eilenberg-MacLane; Ω-phổ |
+| 4 | cohomology theory; Brown representability theorem | lý thuyết đối đồng điều; định lý biểu diễn được Brown |
+| 5 | Postnikov tower; k-invariant; Whitehead tower | tháp Postnikov; k-bất biến; tháp Whitehead |
+| 5 | Moore-Postnikov tower; n-connected map | tháp Moore-Postnikov; ánh xạ n-liên thông |
+| 6 | local coefficient system; Serre spectral sequence; transgression | hệ hệ số địa phương; dãy phổ Serre; phép transgression |
+| 6 | Wang sequence; Serre class of abelian groups | dãy Wang; lớp Serre các nhóm abel |
+| 7 | cohomology operation; Steenrod square; Adem relations | phép toán đối đồng điều; bình phương Steenrod; các hệ thức Adem |
+| 7 | Steenrod algebra; admissible monomial | đại số Steenrod; đơn thức chấp nhận được |
+| 8 | Serre's theorem on homotopy groups of spheres | định lý Serre về các nhóm đồng luân của mặt cầu |
+| 8 | stable stem; James construction | thân ổn định; phép dựng James |
+| 9 | simplicial set; geometric realization; singular simplicial set | tập đơn hình; hiện thực hình học; phức kỳ dị |
+| 9 | Kan complex; Kan fibration; nerve of a category | phức Kan; thớ hóa Kan; thần kinh của một phạm trù |
+| 9 | quasi-category; weak factorization system; model category | tựa phạm trù; hệ phân tích yếu; phạm trù mô hình |
+| 9 | small object argument; Quillen adjunction; Quillen equivalence | lập luận vật nhỏ; phép liên hợp Quillen; tương đương Quillen |
+| 9 | Kan-Quillen model structure | cấu trúc mô hình Kan-Quillen |
+| 10 | spectrum; CW spectrum; suspension spectrum | phổ; phổ CW; phổ treo |
+| 10 | sphere spectrum; Eilenberg-MacLane spectrum; stable homotopy category | phổ mặt cầu; phổ Eilenberg-MacLane; phạm trù đồng luân ổn định |
+| 11 | Adams spectral sequence; minimal resolution; Adams filtration | dãy phổ Adams; giải thức cực tiểu; lọc Adams |
+
+### 5.76 Class field theory (T6)
+
+These words were decided from the plan `docs/plan/113_t6.md` before the first chapter, and compared with the registry and with the words of T1, T2, T5, A5, A6, A10 and A11 in this file. Words of those volumes stay: đối đồng điều của nhóm, đối đồng điều Galois, môđun rời rạc, ánh xạ hạn chế, ánh xạ đối hạn chế, ánh xạ nâng từ nhóm thương, bổ đề Shapiro, môđun cảm sinh, môđun đối cảm sinh, tích cup, phần tử chuẩn, iđêan bổ sung, nhóm profinite, tôpô Krull, Định lý 90 của Hilbert, mở rộng Kummer, mở rộng Artin-Schreier, định lý Kronecker-Weber, đại số đơn tâm, đại số quaternion, tương đương Brauer, nhóm Brauer, đại số cyclic, tích chéo, trường địa phương, trường toàn cục, ký hiệu Hilbert, nhóm chuẩn, bất biến Hasse, phân nhánh hiền, nhóm phân nhánh, cách đánh số trên, hàm Herbrand, định lý Hasse-Arf, môđun Carlitz, định lý xấp xỉ yếu, chỗ của một trường số, dẫn tử, phần tử Frobenius, nhóm phân rã, nhóm quán tính, nhóm lớp iđêan, nhóm lớp hẹp, số lớp, phần tử S-khả nghịch, giống của một dạng, hàm zeta Dedekind, hàm L Dirichlet, mật độ Dirichlet, định lý Hasse-Minkowski, định lý mật độ Chebotarev, thặng dư lũy thừa, luật thuận nghịch bậc hai, đối ngẫu Pontryagin, đối ngẫu Cartier, chiều đối đồng điều, đặc trưng Euler.
+
+These words have no firm Vietnamese source or are doubtful, and they wait for a native reader (#2560): thành hệ lớp (class formation), giải thức đầy đủ (complete resolution), môđun tầm thường về đối đồng điều (cohomologically trivial module), định lý giới hạn chuẩn (norm limitation theorem), chu kỳ của đại số (period of a central simple algebra), ký hiệu hiền (tame symbol), tích hạn chế (restricted product), công thức số lớp nhập nhằng (ambiguous class number formula), tháp trường lớp (class field tower).
+
+Words that need a choice:
+
+| English | Vietnamese |
+|---|---|
+| Class Field Theory (title of T6) | Lý thuyết trường lớp |
+| class field; class field theory, local and global | trường lớp; lý thuyết trường lớp địa phương và toàn cục |
+| Tate cohomology group $\hat H^q$; Tate's theorem on two adjacent degrees | nhóm đối đồng điều Tate; định lý Tate về hai bậc kề nhau |
+| transfer (Verlagerung) of a group | đồng cấu chuyển, with (transfer) at the first use. Phép chuyển of A6 and ánh xạ đối hạn chế of A10 stay for their own maps |
+| periodicity of cyclic cohomology | tính tuần hoàn chu kỳ $2$ |
+| period; index (of a central simple algebra) | chu kỳ; chỉ số. Số mũ is not used for the period. Chỉ số of a subgroup stays chỉ số của nhóm con, and the text writes the full name where both occur |
+| fundamental class (of a class formation) | lớp cơ bản của thành hệ lớp. Lớp cơ bản alone stays for the class of a manifold (G5) |
+| reciprocity map; Artin map, local and global | ánh xạ thuận nghịch; ánh xạ Artin địa phương, ánh xạ Artin toàn cục |
+| reciprocity law (local, Artin, Hilbert, power) | luật thuận nghịch, as in T1 and T5; công thức thuận nghịch stays for a formula of G6 |
+| invariant map; local invariant | ánh xạ bất biến; bất biến địa phương. Nhóm bất biến of A10 stays for $M^G$ |
+| split (algebra); split (prime); split completely | phân rã, as in A6 and T2; phân rã hoàn toàn. A10 and A11 keep chẻ ra for a split sequence and a split group |
+| norm residue symbol | ký hiệu thặng dư chuẩn |
+| modulus of a number field; ray modulo $\mathfrak m$ | môđun của một trường số, as in 5.21 (module and modulus are both môđun); the text writes "môđun $\mathfrak m$" and never "môđun" alone where a Galois module is near |
+| ray class group; ray class field; ray class character | nhóm lớp tia; trường lớp tia; đặc trưng lớp tia |
+| adele, idele (nouns) | adele, idele, without Vietnamese spelling, as in G7 (5.18) |
+| formal group law; formal group; endomorphism of a formal group | luật nhóm hình thức; nhóm hình thức; tự đồng cấu của nhóm hình thức |
+| torsion points (of a Lubin-Tate group) | các điểm xoắn |
+| arithmetic Frobenius; geometric Frobenius | Frobenius số học; Frobenius hình học |
+| genus field; genus (of a form) | trường giống; giống của một dạng, as in T2 |
+| local norm; global norm; everywhere local norm | chuẩn địa phương; chuẩn toàn cục; chuẩn địa phương tại mọi chỗ |
+| Tate-Shafarevich group $Ш$ of a Galois module | nhóm Tate-Shafarevich |
+| "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
+| Artin, Tate, Herbrand, Hasse, Hilbert, Lubin, Nakayama, Chevalley, Hecke, Chebotarev, Golod, Shafarevich, Furtwängler, Albert, Brauer, Noether, Grunwald, Wang, Poitou, Cartier, Kronecker, Weber, Takagi | the names as in the English text, without Vietnamese spelling |
+
+Terms that the plan homes, by chapter:
+
+| Chapter | English | Vietnamese |
+|---|---|---|
+| 1 | Tate cohomology; complete resolution; normal basis theorem | đối đồng điều Tate; giải thức đầy đủ; định lý cơ sở chuẩn tắc |
+| 1 | Herbrand quotient; cohomologically trivial module | thương Herbrand; môđun tầm thường về đối đồng điều |
+| 2 | class formation; fundamental class of a class formation | thành hệ lớp; lớp cơ bản của thành hệ lớp |
+| 2 | reciprocity map; norm limitation theorem | ánh xạ thuận nghịch; định lý giới hạn chuẩn |
+| 3 | invariant map of a local field; cyclic algebra | ánh xạ bất biến của một trường địa phương; đại số cyclic |
+| 3 | period and index of a central simple algebra | chu kỳ và chỉ số của một đại số đơn tâm |
+| 4 | local Artin map; local reciprocity law | ánh xạ Artin địa phương; luật thuận nghịch địa phương |
+| 4 | norm residue symbol; tame symbol | ký hiệu thặng dư chuẩn; ký hiệu hiền |
+| 5 | formal group law; Lubin-Tate formal group; Lubin-Tate extension | luật nhóm hình thức; nhóm hình thức Lubin-Tate; mở rộng Lubin-Tate |
+| 5 | local existence theorem; local Kronecker-Weber theorem | định lý tồn tại địa phương; định lý Kronecker-Weber địa phương |
+| 5 | conductor of an abelian extension; conductor-discriminant formula | dẫn tử của một mở rộng abel; công thức dẫn tử-biệt thức |
+| 6 | restricted product; adele ring; idele group; idele class group | tích hạn chế; vành adele; nhóm idele; nhóm lớp idele |
+| 6 | strong approximation theorem; modulus of a number field; ray class group | định lý xấp xỉ mạnh; môđun của một trường số; nhóm lớp tia |
+| 7 | Hasse norm theorem | định lý chuẩn Hasse |
+| 8 | global Artin map; Artin reciprocity law; Artin symbol | ánh xạ Artin toàn cục; luật thuận nghịch Artin; ký hiệu Artin |
+| 8 | Hilbert reciprocity law; power reciprocity law | luật thuận nghịch Hilbert; luật thuận nghịch lũy thừa |
+| 9 | existence theorem of global class field theory; ray class field; Hilbert class field | định lý tồn tại của lý thuyết trường lớp toàn cục; trường lớp tia; trường lớp Hilbert |
+| 9 | genus field; ambiguous class number formula | trường giống; công thức số lớp nhập nhằng |
+| 9 | principal ideal theorem of class field theory; class field tower; Golod-Shafarevich inequality | định lý iđêan chính của lý thuyết trường lớp; tháp trường lớp; bất đẳng thức Golod-Shafarevich |
+| 10 | ray class character; Hecke L-function of a ray class character | đặc trưng lớp tia; hàm L Hecke của một đặc trưng lớp tia |
+| 11 | theorem of Albert, Brauer, Hasse and Noether; Grunwald-Wang theorem | định lý Albert-Brauer-Hasse-Noether; định lý Grunwald-Wang |
+| 12 | cohomological dimension; Cartier dual of a finite Galois module | chiều đối đồng điều; môđun đối ngẫu Cartier của một môđun Galois hữu hạn |
+| 12 | local Tate duality; Euler characteristic of a Galois module; Poitou-Tate sequence | đối ngẫu Tate địa phương; đặc trưng Euler của một môđun Galois; dãy Poitou-Tate |

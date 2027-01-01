@@ -2,7 +2,7 @@
 title: Representations and stabilizers
 ---
 
-Each representation of finite dimension sits inside copies of the regular representation, and each closed subgroup scheme is the stabilizer of a subspace.
+Each representation of finite dimension sits inside a direct sum of copies of the regular representation, and each closed subgroup scheme is the stabilizer of a subspace.
 
 ## Comodules and the regular representation
 
@@ -27,30 +27,30 @@ which is the coaction of $A^m$ applied to $\psi(e_j)$. So $\psi$ is a map of com
 For a representation $V$ and a subspace $W$, the $g \in G(R)$ with $g(W \otimes R) = W \otimes R$ form the *stabilizer* of $W$. For example, in $\mathrm{SL}_2$ the space $V = kc + kd$ is stable under $\Delta$ by @ex:agsc-sl2-hopf, and $\rho_g(c \otimes 1) = c \otimes a(g) + d \otimes c(g)$. So the stabilizer of $kc$ is the upper triangular group $V((c))$, since $a(g)d(g) = 1$ when $c(g) = 0$. We follow the proof of [@milne2015a, Theorem 4.19].
 
 ::: proposition prop:agsc-stabilizer (Closed subgroups are stabilizers) {lean="none: Mathlib has no closed subgroup schemes"}
-Let $G$ be an algebraic group scheme with $A = \mathcal{O}(G)$, and $H$ a closed subgroup scheme with the ideal $I_H$.
+Let $G$ be an algebraic group scheme with $A = \mathcal{O}(G)$, and $H$ a closed subgroup scheme with the ideal $J_H \subseteq A$.
 
-1. There is a subspace $V \subseteq A$ of finite dimension with $\Delta(V) \subseteq V \otimes A$ that contains a set of generators of the ideal $I_H$.
-2. Let $V$ be as in part 1 and $W = V \cap I_H$. Then for every $k$-algebra $R$
+1. There is a subspace $V \subseteq A$ of finite dimension with $\Delta(V) \subseteq V \otimes A$ that contains a set of generators of the ideal $J_H$.
+2. Let $V$ be as in part 1 and $W = V \cap J_H$. Then for every $k$-algebra $R$
 $$ H(R) = \{ g \in G(R) : \rho_g(W \otimes R) = W \otimes R \} = \{ g \in G(R) : \rho_g(W \otimes R) \subseteq W \otimes R \} . $$
 :::
 
-*Plan of the proof.* A point of $H$ preserves $W$, since $I_H$ is a Hopf ideal. Conversely, the counit writes the elements of $W$ by matrix coefficients that such a point kills.
+*Plan of the proof.* A point of $H$ preserves $W$, since $J_H$ is a Hopf ideal. Conversely, the counit writes the elements of $W$ by matrix coefficients that such a point kills.
 
 ::: proof
-*Part 1.* By the Hilbert basis theorem $A$ is Noetherian, so $I_H$ has generators $h_1, \dots, h_s$. By @thm:rphf-finiteness each $h_i$ lies in a subcomodule $V_i$ of $(A, \Delta)$ of finite dimension. Take $V = V_1 + \dots + V_s$.
+*Part 1.* By the Hilbert basis theorem $A$ is Noetherian, so $J_H$ has generators $h_1, \dots, h_s$. By @thm:rphf-finiteness each $h_i$ lies in a subcomodule $V_i$ of $(A, \Delta)$ of finite dimension. Take $V = V_1 + \dots + V_s$.
 
-*Part 2.* First, for subspaces $U, U'$ of $A$,
+*Part 2.* First, for a subspace $U$ of $A$ of finite dimension and any subspace $U'$ of $A$,
 $$ (U \otimes R) \cap (U' \otimes R) = (U \cap U') \otimes R \quad \text{in } A \otimes R . $$ {#eq:agsc-intersection}
 To see this, extend a basis $w_1, \dots, w_a$ of $U \cap U'$ to a basis $w_1, \dots, w_b$ of $U$. The classes of $w_{a+1}, \dots, w_b$ in $A/U'$ are linearly independent, since a combination of them in $U'$ lies in $U \cap U'$. So there are linear forms $\lambda_j$ on $A/U'$ with $\lambda_j(w_i) = \delta_{ij}$ for $a < i, j \leq b$. As $0 \to U' \to A \to A/U' \to 0$ splits, $U' \otimes R$ is the kernel of $A \otimes R \to (A/U') \otimes R$. If $z = \sum_{i \leq b} w_i \otimes r_i$ lies in $U' \otimes R$, then $\lambda_j \otimes \mathrm{id}$ sends its image $0$ to $r_j$, so $r_j = 0$ for $j > a$ and $z \in (U \cap U') \otimes R$.
 
-Let $g \in H(R)$ and $w \in W$. Since $I_H$ is a Hopf ideal (@lem:agsc-closed-subgroup), $\Delta(w) \in I_H \otimes A + A \otimes I_H$, and $g$ kills $I_H$, so $\rho_g(w \otimes 1) = (\mathrm{id} \otimes g)\Delta(w) \in I_H \otimes R$. Also $\Delta(w) \in V \otimes A$, so $\rho_g(w \otimes 1) \in V \otimes R$, and by @eq:agsc-intersection it lies in $W \otimes R$. So $\rho_g(W \otimes R) \subseteq W \otimes R$, and the same for $g^{-1}$ gives $W \otimes R = \rho_g\rho_{g^{-1}}(W \otimes R) \subseteq \rho_g(W \otimes R)$.
+Let $g \in H(R)$ and $w \in W$. Since $J_H$ is a Hopf ideal (@lem:agsc-closed-subgroup), $\Delta(w) \in J_H \otimes A + A \otimes J_H$, and $g$ kills $J_H$, so $\rho_g(w \otimes 1) = (\mathrm{id} \otimes g)\Delta(w) \in J_H \otimes R$. Also $\Delta(w) \in V \otimes A$, so $\rho_g(w \otimes 1) \in V \otimes R$, and by @eq:agsc-intersection it lies in $W \otimes R$. So $\rho_g(W \otimes R) \subseteq W \otimes R$, and the same for $g^{-1}$ gives $W \otimes R = \rho_g\rho_{g^{-1}}(W \otimes R) \subseteq \rho_g(W \otimes R)$.
 
 Conversely let $\rho_g(W \otimes R) \subseteq W \otimes R$. Take a basis $e_1, \dots, e_b$ of $V$ whose first $a$ elements are a basis of $W$, and write $\Delta(e_j) = \sum_i e_i \otimes a_{ij}$. Then $\rho_g(e_j \otimes 1) = \sum_i e_i \otimes g(a_{ij})$ in the free $R$-module $V \otimes R$, so $g(a_{ij}) = 0$ for $j \leq a < i$. Since $e \in H(k)$, $\varepsilon(e_i) = 0$ for $i \leq a$. The counit law $(\varepsilon \otimes \mathrm{id})\Delta = \mathrm{id}$ gives, for $j \leq a$,
 $$ e_j = \sum_{i > a} \varepsilon(e_i)a_{ij} , \quad \text{so} \quad g(e_j) = \sum_{i > a} \varepsilon(e_i)g(a_{ij}) = 0 . $$
-So $g$ kills $W$, which contains the generators of $I_H$, and $g \in H(R)$. Hence both sets equal $H(R)$.
+So $g$ kills $W$, which contains the generators of $J_H$, and $g \in H(R)$. So both sets equal $H(R)$.
 :::
 
-The proposition holds for all $R$, and this matters: for $H = \alpha_p$ in $\mathbb{G}_a$ the points over fields cannot tell $H$ from the trivial group. In Chapter 5, $W$ becomes a line in an exterior power of $V$, and this builds quotients.
+The proposition holds for all $R$, and this matters: for $H = \alpha_p$ in $\mathbb{G}_a$ the points over fields cannot tell $H$ from the trivial group. In Chapter 5, $W$ becomes a line in an exterior power of $V$, and this builds the quotients $G/H$.
 
 ::: check chk:agsc-representations
 1. Find $\psi$ of @prop:agsc-regular for the representation of $\mathbb{G}_m$ on $k$ by $\rho(1) = 1 \otimes x^2$.

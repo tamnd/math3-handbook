@@ -22,7 +22,7 @@ Show that $\operatorname{Lie}(\mathrm{Sp}_2) = \mathfrak{sl}_2$: a matrix $X \in
 
 ::: exercise exr:agsc-mu-n-kernel {level=2}
 1. Show that the kernel of the homomorphism $\mathbb{G}_m \to \mathbb{G}_m$, $r \mapsto r^n$, is $\mu_n$.
-2. Let $k$ be algebraically closed and $p \nmid n$. Show that $\mu_n$ is isomorphic to the constant group $\mathbb{Z}/n$.
+2. Let $k$ be algebraically closed with $n \neq 0$ in $k$. Show that $\mu_n$ is isomorphic to the constant group $\mathbb{Z}/n$.
 :::
 
 ::: exercise exr:agsc-sln-reduced {level=2}
@@ -69,7 +69,7 @@ Let $\operatorname{char} k = p$ and let $X$ be a left invariant derivation of $A
 :::
 
 ::: exercise exr:agsc-laurent-lean {level=2 lean=true}
-In Mathlib the algebra $\mathcal{O}(\mathbb{G}_m) = \mathbb{Q}[x, x^{-1}]$ is `LaurentPolynomial ℚ`, and $x^n$ is `LaurentPolynomial.T n`. Find the Hopf algebra structure and the antipode of $x^n$.
+In Mathlib the algebra $\mathcal{O}(\mathbb{G}_m) = \mathbb{Q}[x, x^{-1}]$ is `LaurentPolynomial ℚ`, and $x^n$ is `LaurentPolynomial.T n`. Find the Hopf algebra structure and the image of $x^n$ under the antipode.
 
 ```lean
 import Mathlib

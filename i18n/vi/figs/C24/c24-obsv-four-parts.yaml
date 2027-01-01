@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-obsv-four-parts.py in Vietnamese.
+alt:
+  c24-obsv-four-parts: "Bốn hộp xếp thành hai hàng. Hàng trên có hộp 2 ở bên trái và hộp 4 ở bên phải; hàng dưới có hộp 1 nằm dưới hộp 2 và hộp 3 nằm dưới hộp 4. Điều khiển u ở bên trái có các mũi tên đi vào hộp 2 và hộp 1. Các mũi tên đi từ hộp 2 xuống hộp 1, từ hộp 3 sang trái tới hộp 1, từ hộp 4 sang trái tới hộp 2, từ hộp 4 xuống hộp 3, và từ hộp 4 tới hộp 1. Hộp 4 có một mũi tên tới đầu ra y ở bên phải, và một đường từ đỉnh của hộp 2 nối vào mũi tên đó. Đường đi từ u qua hộp 2 tới y được tô màu."

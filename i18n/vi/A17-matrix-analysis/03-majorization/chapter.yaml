@@ -1,0 +1,9 @@
+title: Tính trội và ma trận ngẫu nhiên kép
+budget: 24
+concepts: [majorization, t-transform, schur-convex-function, weak-majorization, doubly-substochastic-matrix, log-majorization]
+figures: [a17-majz-opening, a17-majz-transfer, a17-majz-hall, a17-majz-birkhoff, a17-majz-hexagon, a17-majz-level]
+sources: [marshallolkinarnold2011, bhatia1997, hornjohnson2013, muirhead1902, schur1923, hardylittlewoodpolya1929, hall1935, halmos1950, birkhoff1946, konig1916]
+source: content/A17-matrix-analysis/03-majorization/chapter.yaml
+source_hash: "fcf31ece"
+translator: agent
+reviewed_by: ""

@@ -21,9 +21,9 @@ Let $G$ be an algebraic group scheme with $A = \mathcal{O}(G)$. Then $\dim \oper
 ::: proof
 *Step 1: the field.* Let $\overline{A} = A \otimes \overline{k}$ with the ideal $\overline{I} = I \otimes \overline{k}$ of the functions that vanish at $e$. Then $\overline{I}^2 = I^2 \otimes \overline{k}$, so $\overline{I}/\overline{I}^2 = (I/I^2) \otimes \overline{k}$ has the same dimension. By @prop:nlst-finite-field-normalization there are algebraically independent $y_1, \dots, y_d \in A$ such that $A$ is finite over $P = k[y_1, \dots, y_d]$. Then $\overline{A}$ is finite over $P \otimes \overline{k} = \overline{k}[y_1, \dots, y_d]$, and this map is injective. By @cor:intx-dimension and @cor:nlst-polynomial-dimension both $A$ and $\overline{A}$ have dimension $d$. Smoothness is defined by $\overline{A}$. So we may assume that $k$ is algebraically closed.
 
-*Step 2: translations.* Let $k$ be algebraically closed. By part 1 of @prop:nlst-residue-fields each maximal ideal $\mathfrak{n}$ has $A/\mathfrak{n} = k$. So $\mathfrak{n}$ is the kernel of a homomorphism $A \to k$, that is $\mathfrak{n} = \mathfrak{m}_g$ for some $g \in G(k)$. The right translation $\rho_g = (\mathrm{id} \otimes g) \circ \Delta$ is a homomorphism of algebras, and $\rho_g\rho_h = \rho_{gh}$, $\rho_e = \mathrm{id}$. So $\rho_g$ is an automorphism of $A$. The counit law gives $e \circ \rho_g = (e \otimes g) \circ \Delta = g$, so $\rho_g^{-1}(\mathfrak{m}_e) = \mathfrak{m}_g$. Hence $\rho_g$ induces an isomorphism $A_{\mathfrak{m}_g} \cong A_{\mathfrak{m}_e}$. Every prime lies in a maximal ideal, so $\dim A$ is the largest of the numbers $\dim A_{\mathfrak{m}}$. They are all equal, so $\dim A = \dim A_{\mathfrak{m}_e}$.
+*Step 2: translations.* Let $k$ be algebraically closed. By part 1 of @prop:nlst-residue-fields each maximal ideal $\mathfrak{n}$ has $A/\mathfrak{n} = k$. So $\mathfrak{n}$ is the kernel of a homomorphism $A \to k$, that is $\mathfrak{n} = \mathfrak{m}_g$ for some $g \in G(k)$. The right translation $\rho_g = (\mathrm{id} \otimes g) \circ \Delta$ is a homomorphism of algebras, and $\rho_g\rho_h = \rho_{gh}$, $\rho_e = \mathrm{id}$. So $\rho_g$ is an automorphism of $A$. The counit law gives $e \circ \rho_g = (e \otimes g) \circ \Delta = g$, so $\rho_g^{-1}(\mathfrak{m}_e) = \mathfrak{m}_g$. So $\rho_g$ induces an isomorphism $A_{\mathfrak{m}_g} \cong A_{\mathfrak{m}_e}$. Every prime lies in a maximal ideal, so $\dim A$ is the largest of the numbers $\dim A_{\mathfrak{m}}$. They are all equal, so $\dim A = \dim A_{\mathfrak{m}_e}$.
 
-*Step 3: the inequality.* The ring $A/I^2$ has the one maximal ideal $I/I^2$, so it equals its localization at $I$. Hence $I/I^2 \cong IA_I/(IA_I)^2$, and $\dim I/I^2 = \operatorname{edim} A_{\mathfrak{m}_e}$. By part 2 of @prop:rlr-dim-edim this is at least $\dim A_{\mathfrak{m}_e} = \dim A$.
+*Step 3: the inequality.* The ring $A/I^2$ has the one maximal ideal $I/I^2$, so it equals its localization at $I$. So $I/I^2 \cong IA_I/(IA_I)^2$, and $\dim I/I^2 = \operatorname{edim} A_{\mathfrak{m}_e}$. By part 2 of @prop:rlr-dim-edim this is at least $\dim A_{\mathfrak{m}_e} = \dim A$.
 
 *Step 4: smooth implies equality.* Let $A$ be reduced, and write $A = k[x_1, \dots, x_N]/J$. Then $J$ is a radical ideal, so by @prop:nlst-varieties it is the ideal of the affine variety $X = V(J)$, and $A = k[X]$. By @thm:tspc-smooth-dense the variety $X$ has a smooth point $x$. G7 shows after @def:tspc-smooth that then $\mathcal{O}_{X,x}$ is a regular local ring. By @prop:mrat-local-ring we have $\mathcal{O}_{X,x} = A_{\mathfrak{m}_x}$, where $\mathfrak{m}_x$ is a maximal ideal. By Step 2 the ring $A_{\mathfrak{m}_e}$ is regular, so $\operatorname{edim} A_{\mathfrak{m}_e} = \dim A_{\mathfrak{m}_e}$, which is the equality.
 
@@ -31,7 +31,7 @@ Let $G$ be an algebraic group scheme with $A = \mathcal{O}(G)$. Then $\dim \oper
 :::
 
 ::: example ex:agsc-not-smooth (Groups that are not smooth)
-In characteristic $p$ the groups $\mu_p$ and $\alpha_p$ have $\dim \operatorname{Lie} = 1$ by @ex:agsc-lie-examples and Krull dimension $0$, so they are not smooth; indeed $x - 1$, respectively $x$, is a nonzero nilpotent. If $p$ does not divide $n$, then $\operatorname{Lie}(\mu_n) = 0 = \dim \mathcal{O}(\mu_n)$, and $\mu_n$ is smooth.
+In characteristic $p$ the groups $\mu_p$ and $\alpha_p$ have $\dim \operatorname{Lie} = 1$ by @ex:agsc-lie-examples and Krull dimension $0$, so they are not smooth: the element $x - 1$ of $\mathcal{O}(\mu_p)$ and the element $x$ of $\mathcal{O}(\alpha_p)$ are nonzero nilpotents. If $n \neq 0$ in $k$, then $\operatorname{Lie}(\mu_n) = 0 = \dim \mathcal{O}(\mu_n)$, and $\mu_n$ is smooth.
 :::
 
 @fig:agsc-smooth shows the two cases.
@@ -51,7 +51,7 @@ This is **Cartier's theorem**. Our proof works with the graded ring at $e$ and t
 *Plan of the proof.* For a basis $x_1, \dots, x_n$ of $I/I^2$, the invariant derivations and Euler's formula show that no homogeneous polynomial of degree $d$ in the $x_i$ lies in $I^{d+1}$. So the local ring at $e$ has dimension $n$.
 
 ::: proof
-By Step 1 of the proof of @prop:agsc-smooth we may replace $k$ by $\overline{k}$, which also has characteristic $0$. Let $n = \dim I/I^2$, which is finite since $A$ is Noetherian. Choose $x_1, \dots, x_n \in I$ whose classes form a basis of $I/I^2$. By part 1 of @thm:agsc-lie-algebra there are derivations $D_i$ into $k_e$ with $D_i(x_j) = \delta_{ij}$, and left invariant derivations $X_i = X_{D_i}$ with $e \circ X_i = D_i$. Hence
+By Step 1 of the proof of @prop:agsc-smooth we may replace $k$ by $\overline{k}$, which also has characteristic $0$. Let $n = \dim I/I^2$, which is finite since $A$ is Noetherian. Choose $x_1, \dots, x_n \in I$ whose classes form a basis of $I/I^2$. By part 1 of @thm:agsc-lie-algebra there are derivations $D_i$ into $k_e$ with $D_i(x_j) = \delta_{ij}$, and left invariant derivations $X_i = X_{D_i}$ with $e \circ X_i = D_i$. So
 $$ X_i(x_j) = \delta_{ij} + r_{ij} \quad \text{with } r_{ij} \in I . $$
 By the Leibniz rule $X_i(I^m) \subseteq I^{m-1}$.
 
@@ -59,16 +59,16 @@ By the Leibniz rule $X_i(I^m) \subseteq I^{m-1}$.
 
 We use induction on $d$. For $d = 0$, $P$ is a constant $c$, and $c \in I$ gives $c = c(e) = 0$. Let $d \geq 1$, and write $P(x)$ for $P(x_1, \dots, x_n)$. The chain rule for the derivation $X_i$ gives
 $$ X_i(P(x)) = \sum_j \frac{\partial P}{\partial T_j}(x)\,(\delta_{ij} + r_{ij}) = \frac{\partial P}{\partial T_i}(x) + \sum_j \frac{\partial P}{\partial T_j}(x)\,r_{ij} . $$
-The left side lies in $X_i(I^{d+1}) \subseteq I^d$, and each $\frac{\partial P}{\partial T_j}(x)$ lies in $I^{d-1}$. Hence $\frac{\partial P}{\partial T_i}(x) \in I^d$, and since $\frac{\partial P}{\partial T_i}$ is homogeneous of degree $d - 1$, induction gives $\frac{\partial P}{\partial T_i} = 0$ for all $i$. Euler's formula now gives
+The left side lies in $X_i(I^{d+1}) \subseteq I^d$, and each $\frac{\partial P}{\partial T_j}(x)$ lies in $I^{d-1}$. So $\frac{\partial P}{\partial T_i}(x) \in I^d$, and since $\frac{\partial P}{\partial T_i}$ is homogeneous of degree $d - 1$, induction gives $\frac{\partial P}{\partial T_i} = 0$ for all $i$. Euler's formula now gives
 $$ d \cdot P = \sum_i T_i \frac{\partial P}{\partial T_i} = 0 . $$
 *Here we use $\operatorname{char} k = 0$:* the integer $d \geq 1$ is invertible in $k$, so $P = 0$.
 
 *The dimension.* Since $I = \sum_i kx_i + I^2$, induction on $d$ gives $I^d = V_d + I^{d+1}$, where $V_d$ is the span of the monomials of degree $d$ in the $x_i$. By the claim these monomials are linearly independent modulo $I^{d+1}$. So $\dim_k I^d/I^{d+1} = \binom{d + n - 1}{n - 1}$, and
 $$ \dim_k A/I^m = \sum_{d < m} \binom{d + n - 1}{n - 1} = \binom{m + n - 1}{n} . $$
-As in Step 3 of @prop:agsc-smooth, $A/I^m$ is local and equals $A_{\mathfrak{m}_e}/\mathfrak{m}^m$ with $\mathfrak{m} = IA_I$. Its residue field is $k$, so its length is $\dim_k A/I^m$. Thus the Hilbert-Samuel polynomial of $A_{\mathfrak{m}_e}$ is $\binom{m + n - 1}{n}$, of degree $n$. By @thm:hsam-dimension we get $\dim A_{\mathfrak{m}_e} = n$. By Step 2 of @prop:agsc-smooth, $\dim A = n = \dim \operatorname{Lie}(G)$, and $G$ is smooth by @prop:agsc-smooth.
+As in Step 3 of @prop:agsc-smooth, $A/I^m$ is local and equals $A_{\mathfrak{m}_e}/\mathfrak{m}^m$ with $\mathfrak{m} = IA_I$. Its residue field is $k$, so its length is $\dim_k A/I^m$. So the Hilbert-Samuel polynomial of $A_{\mathfrak{m}_e}$ is $\binom{m + n - 1}{n}$, of degree $n$. By @thm:hsam-dimension we get $\dim A_{\mathfrak{m}_e} = n$. By Step 2 of @prop:agsc-smooth, $\dim A = n = \dim \operatorname{Lie}(G)$, and $G$ is smooth by @prop:agsc-smooth.
 :::
 
-The proof fails for $\mu_p$ at the marked place. Let $A = k[x]/(x^p - 1)$ with $\operatorname{char} k = p$, and $y = x - 1$. Then $A = k[y]/(y^p)$, $I = (y)$ and $n = 1$. The polynomial $P = T^p$ has $P(y) = 0 \in I^{p+1}$, and its derivative $pT^{p-1}$ is $0$. Euler's formula gives $p \cdot P = 0$, but $p = 0$ in $k$, so we cannot conclude $P = 0$. Indeed the graded ring of $A$ at $I$ is $k[T]/(T^p)$, not $k[T]$.
+The proof fails for $\mu_p$ at the marked place. Let $A = k[x]/(x^p - 1)$ with $\operatorname{char} k = p$, and $y = x - 1$. Then $A = k[y]/(y^p)$, $I = (y)$ and $n = 1$. The polynomial $P = T^p$ has $P(y) = 0 \in I^{p+1}$, and its derivative $pT^{p-1}$ is $0$. Euler's formula gives $p \cdot P = 0$, but $p = 0$ in $k$, so we cannot conclude $P = 0$. The graded ring of $A$ at $I$ is $k[T]/(T^p)$, not $k[T]$.
 
 ::: check chk:agsc-smooth
 1. Use @prop:agsc-smooth to show that $\mathrm{SL}_2$ is smooth, given that its algebra has Krull dimension $3$.

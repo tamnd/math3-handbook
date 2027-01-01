@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.56pt" height="139.06pt" viewBox="0 0 358.56 139.06">
 <!-- figure a11-agsc-order-p from figs/A11/a11-agsc-order-p.py, function order_p; fig:agsc-order-p -->
-<metadata id="m3-figure">{"name": "a11-agsc-order-p", "source": "figs/A11/a11-agsc-order-p.py", "function": "order_p", "labels": ["fig:agsc-order-p"], "sha256": "d7a19a6b458c38ab48631f20d05a0e826f7995619ca28ad7d26e02043105827d", "alt": "Three boxes in a row. The left box holds mu_p with its algebra k[x]/(x^p - 1), the middle box alpha_p with k[x]/(x^p), and the right box Z/p with k[x]/(x^p - x). A coloured arc with arrow heads at both ends joins the left and the right box over the middle box, labelled D. A coloured loop below the middle box starts and ends at that box and is also labelled D."}</metadata>
+<metadata id="m3-figure">{"name": "a11-agsc-order-p", "source": "figs/A11/a11-agsc-order-p.py", "function": "order_p", "labels": ["fig:agsc-order-p"], "sha256": "b6aa7ca2e76a89ac99e836dacedb6e1b467804e78c62776045614cbb9b93c6d9", "alt": "Three boxes in a row. The left box holds mu_p with its algebra k[x]/(x^p - 1), the middle box alpha_p with k[x]/(x^p), and the right box Z/p with k[x]/(x^p - x). A coloured arc with arrow heads at both ends joins the left and the right box over the middle box, labelled D. A coloured loop below the middle box starts and ends at that box and is also labelled D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

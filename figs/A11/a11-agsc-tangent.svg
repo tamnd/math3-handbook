@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.15pt" height="133.17pt" viewBox="0 0 256.15 133.17">
 <!-- figure a11-agsc-tangent from figs/A11/a11-agsc-tangent.py, function tangent; fig:agsc-tangent -->
-<metadata id="m3-figure">{"name": "a11-agsc-tangent", "source": "figs/A11/a11-agsc-tangent.py", "function": "tangent", "labels": ["fig:agsc-tangent"], "sha256": "a57de1a8af1c8036fe5272f97a12e80fc558755b1136dde444d3446d958b6285", "alt": "A horizontal line at the bottom labelled G(k), with four black dots on it; the third dot is labelled e. Above each dot stands a vertical segment, its fibre; together the segments form G(k[epsilon]). The segment above e is thick and coloured and is labelled Lie(G). An arrow on the right points down from the fibres to the line."}</metadata>
+<metadata id="m3-figure">{"name": "a11-agsc-tangent", "source": "figs/A11/a11-agsc-tangent.py", "function": "tangent", "labels": ["fig:agsc-tangent"], "sha256": "0c99ef103b407bbe1c221716d795b24b172e97518808abb4c1caf65965f49de1", "alt": "A horizontal line at the bottom labelled G(k), with four black dots on it; the third dot is labelled e. Above each dot stands a vertical segment, its fibre; together the segments form G(k[epsilon]). The segment above e is thick and coloured and is labelled Lie(G). An arrow on the right, labelled epsilon maps to 0, points down from the fibres to the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

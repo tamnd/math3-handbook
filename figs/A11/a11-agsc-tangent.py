@@ -24,7 +24,8 @@ for b in (-1.5, 0.25, 2.0):
 
 ALT = ("A horizontal line at the bottom labelled G(k), with four black dots on it; the third dot is labelled e. Above "
        "each dot stands a vertical segment, its fibre; together the segments form G(k[epsilon]). The segment above e "
-       "is thick and coloured and is labelled Lie(G). An arrow on the right points down from the fibres to the line.")
+       "is thick and coloured and is labelled Lie(G). An arrow on the right, labelled epsilon maps to 0, points down from the "
+       "fibres to the line.")
 
 XS = [0.4, 1.3, 2.2, 3.1]   # the dots of G(k); the third is e
 E = 2
