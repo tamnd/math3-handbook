@@ -1,0 +1,3 @@
+# The labels of figs/D15/d15-mcmc-threshold.py in Vietnamese.
+alt:
+  d15-mcmc-threshold: "Một đồ thị theo Delta từ 3 tới 10, với trục đứng từ 0 tới 4. Các điểm tô đặc cho thấy ngưỡng tính duy nhất: 4 tại Delta = 3, 1.69 tại 4, 1.05 tại 5, rồi giảm xuống 0.36 tại 10. Một đường cong nét chấm e/(Delta - 2) nằm hơi thấp hơn các điểm này và tiến gần chúng hơn khi Delta tăng. Các điểm rỗng gần đáy cho thấy 1/(Delta - 1), từ 0.5 tại Delta = 3 tới 0.11 tại 10. Một chú giải ở góc trên bên phải nêu tên ba chuỗi số liệu."
