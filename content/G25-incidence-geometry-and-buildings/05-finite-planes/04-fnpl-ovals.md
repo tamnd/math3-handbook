@@ -6,7 +6,7 @@ A conic of the real projective plane meets each line in at most two points. Over
 
 ## Arcs
 
-::: definition def:fnpl-arc (Arcs, ovals and hyperovals)
+::: definition def:fnpl-arc (Arcs, ovals and hyperovals) {lean="none: this library has not stated it yet"}
 Let $\Pi$ be a projective plane of order $n$. A set $K$ of points of $\Pi$ such that no three points of $K$ are on a line is an **arc in a projective plane** $\Pi$. We also say an arc of $\Pi$, and a $k$-arc if $K$ has $k$ points. A line is a *secant*, a *tangent* or a *passant* of $K$ if it meets $K$ in two points, in one point or in no point. An $(n + 1)$-arc is an **oval in a projective plane** of order $n$, or an oval. An $(n + 2)$-arc is a **hyperoval**.
 :::
 
@@ -66,7 +66,7 @@ Let $H$ be a hyperoval that contains $O$. It has one more point $X$. By @prop:fn
 @fig:fnpl-nucleus shows both cases. For odd $n$ the theorem divides the $n^2$ points outside $O$ into two kinds. Two different tangents meet in one point, and that point is on no third tangent. So the points on two tangents are in bijection with the pairs of tangents, and there are $\binom{n + 1}{2} = n(n + 1)/2$ of them. The other $n^2 - n(n + 1)/2 = n(n - 1)/2$ points are on no tangent. For a real ellipse these are the points outside and the points inside, and the finite plane copies this picture.
 
 ::: figure fig:fnpl-nucleus {fig=g25-fnpl-nucleus width=0.9}
-The tangents of an oval. On the left, $n$ is even: all tangents pass through the nucleus $N$. On the right, $n$ is odd: a point $Q$ outside the oval is on two tangents, and a point $R$ inside the oval is on none. The left picture is a diagram, since in the real plane a point cannot be on more than two tangents of an ellipse.
+The tangents of an oval. In (a), $n$ is even: all tangents pass through the nucleus $N$. In (b), $n$ is odd: a point $Q$ outside the oval is on two tangents, and a point $R$ inside the oval is on none. Picture (a) is a diagram, since in the real plane a point cannot be on more than two tangents of an ellipse.
 :::
 
 ## Conics over a finite field

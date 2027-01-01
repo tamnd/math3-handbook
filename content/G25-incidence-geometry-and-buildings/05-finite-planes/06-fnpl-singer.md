@@ -9,17 +9,17 @@ In @ex:fnpl-seven the lines of the plane of order $2$ are the sets $\{i, i + 1, 
 Let $q$ be a prime power and $d \ge 1$. By @thm:ffld-existence there is a field $K$ with $q^{d + 1}$ elements, and by @thm:ffld-subfields it has exactly one subfield $F$ with $q$ elements. Then $K$ is a vector space of dimension $d + 1$ over $F$, since $|K| = q^{d + 1}$. So we can take $K$ as the space $F^{d + 1}$, and its points are the sets $F^\times x$ for $x \in K^\times$. A hyperplane is a subspace of $K$ of dimension $d$ over $F$. For $a \in K^\times$ the map $m_a(x) = a x$ is $F$-linear and invertible, so it gives a projective transformation of $\mathbf{P}(K) = \mathbf{P}^d(\mathbb{F}_q)$.
 
 ::: theorem thm:fnpl-singer (Singer's theorem) {lean="none: this library has not stated it yet"}
-Let $q$ be a prime power, $d \ge 1$, and $v = (q^{d + 1} - 1)/(q - 1)$. The maps $m_a$ give an action of the group $K^\times / F^\times$ on $\mathbf{P}^d(\mathbb{F}_q)$. This group is cyclic of order $v$. It acts simply transitively on the points, and simply transitively on the hyperplanes.
+Let $q$ be a prime power, $d \ge 1$, and $v = (q^{d + 1} - 1)/(q - 1)$. The maps $m_a$ give an action of the group $K^\times / F^\times$ on $\mathbf{P}^d(\mathbb{F}_q)$. This group is cyclic of order $v$. It acts regularly on the points, and regularly on the hyperplanes.
 :::
 
-A generator of $K^\times / F^\times$, as a collineation of $\mathbf{P}^d(\mathbb{F}_q)$, is a **Singer cycle**. For $d = 2$ the theorem and the proof below are in Moorhouse's notes as Theorem 15.5 [@moorhouse2007], and the construction is due to James Singer. "Simply transitive" means that for two points $X, Y$ exactly one group element maps $X$ to $Y$, and the same for hyperplanes.
+A generator of $K^\times / F^\times$, as a collineation of $\mathbf{P}^d(\mathbb{F}_q)$, is a **Singer cycle**. For $d = 2$ the theorem and the proof below are in Moorhouse's notes as Theorem 15.5 [@moorhouse2007], and the construction is due to James Singer. "Regularly" means that for two points $X, Y$ exactly one group element maps $X$ to $Y$, and the same for hyperplanes.
 
 ::: proof
 We have $m_a m_b = m_{ab}$. The map $m_a$ fixes each point if $a \in F^\times$. So $F^\times x \mapsto F^\times a x$ is an action of the quotient group $K^\times / F^\times$. The group $K^\times$ is cyclic by @prop:ffld-generators, so its quotient is cyclic too. Its order is $(q^{d + 1} - 1)/(q - 1) = v$.
 
 *Points.* Let $X = F^\times x$ and $Y = F^\times y$ be points. The class of $a$ maps $X$ to $Y$ if and only if $a x \in F^\times y$, that is $a \in F^\times y x^{-1}$. So exactly one element of $K^\times / F^\times$ maps $X$ to $Y$.
 
-*Hyperplanes.* Let $H$ be a hyperplane, and suppose that $a H = H$. Let $L = \{c \in K : c H \subseteq H\}$. It contains $F$ and $a$, and it is closed under addition and multiplication. For $c \in L$ with $c \ne 0$ the map $m_c$ is injective, so $c H$ has as many elements as $H$, and $c H = H$. Then $c^{-1} H = H$ and $c^{-1} \in L$. So $L$ is a subfield of $K$ that contains $F$. Let $m$ be its dimension over $F$, so $|L| = q^m$. Now $H$ is a vector space over $L$, so $q^d = |H|$ is a power of $q^m$, and $m$ divides $d$. In the same way $K$ is a vector space over $L$, and $m$ divides $d + 1$. So $m = 1$, $L = F$ and $a \in F^\times$. So only the identity of $K^\times / F^\times$ fixes $H$, and the orbit of $H$ has $v$ elements. A hyperplane is the kernel of a nonzero linear form, and two forms have the same kernel if and only if one is a nonzero multiple of the other. So there are $(q^{d + 1} - 1)/(q - 1) = v$ hyperplanes. The orbit of $H$ contains all of them, and the action is simply transitive.
+*Hyperplanes.* Let $H$ be a hyperplane, and suppose that $a H = H$. Let $L = \{c \in K : c H \subseteq H\}$. It contains $F$ and $a$, and it is closed under addition and multiplication. For $c \in L$ with $c \ne 0$ the map $m_c$ is injective, so $c H$ has as many elements as $H$, and $c H = H$. Then $c^{-1} H = H$ and $c^{-1} \in L$. So $L$ is a subfield of $K$ that contains $F$. Let $m$ be its dimension over $F$, so $|L| = q^m$. Now $H$ is a vector space over $L$, so $q^d = |H|$ is a power of $q^m$, and $m$ divides $d$. In the same way $K$ is a vector space over $L$, and $m$ divides $d + 1$. So $m = 1$, $L = F$ and $a \in F^\times$. So only the identity of $K^\times / F^\times$ fixes $H$, and the orbit of $H$ has $v$ elements. A hyperplane is the kernel of a nonzero linear form, and two forms have the same kernel if and only if one is a nonzero multiple of the other. So there are $(q^{d + 1} - 1)/(q - 1) = v$ hyperplanes. The orbit of $H$ contains all of them, and the action is regular.
 :::
 
 Now let $d = 2$. Then $v = q^2 + q + 1$, and the hyperplanes are the lines. Let $\alpha$ be a generator of $K^\times$. The order of $\alpha$ is $q^3 - 1 = v (q - 1)$, so $\alpha^k \in F^\times$ if and only if $v$ divides $k$. So the points $P_i = F^\times \alpha^i$ for $i \in \mathbb{Z}/v$ are all the points, each once. The Singer cycle $m_\alpha$ maps $P_i$ to $P_{i + 1}$. Fix a line $L_0$, and let $D = \{i : P_i \in L_0\}$. The line $m_\alpha^j(L_0)$ consists of the points $P_{i + j}$ for $i \in D$. So with the points numbered by $\mathbb{Z}/v$, the lines are the sets
@@ -30,7 +30,7 @@ The program computes $D$ in this way. For $q = 2$ it finds $\{1, 2, 4\}$ modulo 
 
 The set $D$ has a property that we can test without the field. Two points $0$ and $r \ne 0$ are on exactly one line $D + j$. So exactly one pair of elements of $D$ has the difference $r$. This is the next definition.
 
-::: definition def:fnpl-difference-set (Planar difference set)
+::: definition def:fnpl-difference-set (Planar difference set) {lean="none: this library has not stated it yet"}
 Let $n \ge 2$ and $v = n^2 + n + 1$. A set $D \subseteq \mathbb{Z}/v$ with $n + 1$ elements is a **planar difference set** of order $n$ if each $r \ne 0$ in $\mathbb{Z}/v$ is $d_1 - d_2$ for exactly one pair $(d_1, d_2)$ of elements of $D$. For $j \in \mathbb{Z}/v$ the set $D + j$ is a *translate* of $D$, and for an integer $t$ the set $t D = \{t d : d \in D\}$ is a *multiple* of $D$.
 :::
 
@@ -76,6 +76,13 @@ By @thm:fnpl-singer and part 2, each plane $\mathbf{P}^2(\mathbb{F}_q)$ is cycli
 ## Hall's multiplier theorem
 
 The next theorem is due to Marshall Hall. The proof below follows the proof of Theorem 15.7 in Moorhouse's notes [@moorhouse2007], written with polynomials instead of group algebras. Let $R = \mathbb{Z}[x]/(x^v - 1)$. Since $x^v = 1$ in $R$, the power $x^i$ depends only on $i$ modulo $v$, and $x^{-1} = x^{v - 1}$. The elements $1, x, \dots, x^{v - 1}$ are a basis of $R$ as a free $\mathbb{Z}$-module. For a set $S \subseteq \mathbb{Z}/v$ let $S(x) = \sum_{s \in S} x^s$, and let $T(x) = \sum_{i = 0}^{v - 1} x^i$.
+
+Before the proof, here is its plan.
+
+1. Write $D$ as the polynomial $D(x)$ in $R$. Then the property of the differences becomes $D(x) D(x^{-1}) = n + T(x)$.
+2. Modulo $p$ the $p$-th power of a sum is the sum of the $p$-th powers. So $S = D(x^p) D(x^{-1})$ is $T$ plus $p$ times a polynomial $U$ with coefficients $u_i \ge 0$.
+3. The product $S(x) S(x^{-1})$ shows that $U$ has only one nonzero coefficient, so $S = T + n x^s$.
+4. A multiplication by $D(x)$ gives $D(x^p) = x^s D(x)$, that is $p D = D + s$. The translate of $D$ with the element sum $0$ has $s = 0$.
 
 ::: theorem thm:fnpl-multiplier (Hall's multiplier theorem) {lean="none: this library has not stated it yet"}
 Let $D$ be a planar difference set of order $n$ modulo $v = n^2 + n + 1$, and let $p$ be a prime that divides $n$.

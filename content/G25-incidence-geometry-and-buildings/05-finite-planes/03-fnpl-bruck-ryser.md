@@ -45,6 +45,8 @@ The second tool decides which integers are sums of two squares. Here "integer" a
 
 ## The theorem
 
+Bruck and Ryser proved the next theorem in 1949 [@bruck1949]. In their paper it is Theorem 1, in this form. Let $n \equiv 1$ or $2 \pmod 4$, and let the square-free part of $n$ have a prime factor of the form $4 k + 3$. Then there is no projective plane of order $n$. By @lem:fnpl-two-squares this is the statement below. Their proof uses the theory of Minkowski and Hasse on rational quadratic forms. Moorhouse gives a proof in this spirit as Theorem 14.1 of his notes, and he says that more elementary proofs came later [@moorhouse2007]. The proof below is of the elementary kind: it needs only @lem:fnpl-four-squares and @lem:fnpl-two-squares.
+
 Before the proof, here is its plan.
 
 1. The identity @eq:fnpl-forms holds for all rational $x$, with $v = n^2 + n + 1$ variables.
@@ -95,7 +97,7 @@ For $n = 10$ the same steps end with $10 = 3^2 + 1^2$, which is true. So the the
 *Part 2.* The theorem speaks only about $n \equiv 1, 2 \pmod 4$. Between $2$ and $40$ these are $2, 5, 6, 9, 10, 13, 14, 17, 18, 21, 22, 25, 26, 29, 30, 33, 34, 37, 38$. Twelve of them are sums of two squares: $2 = 1 + 1$, $5 = 4 + 1$, $9 = 9 + 0$, $10 = 9 + 1$, $13 = 9 + 4$, $17 = 16 + 1$, $18 = 9 + 9$, $25 = 25 + 0$, $26 = 25 + 1$, $29 = 25 + 4$, $34 = 25 + 9$ and $37 = 36 + 1$. So the theorem does not exclude them. The others are $6 = 2 \cdot 3$, $14 = 2 \cdot 7$, $21 = 3 \cdot 7$, $22 = 2 \cdot 11$, $30 = 2 \cdot 3 \cdot 5$, $33 = 3 \cdot 11$ and $38 = 2 \cdot 19$. Each contains a prime $\equiv 3 \pmod 4$ exactly once, so it is not a sum of two squares by @lem:fnpl-two-squares, and the theorem excludes it. The program finds the same list, and up to $60$ it adds $42$, $46$, $54$ and $57$.
 :::
 
-@fig:fnpl-orders shows all orders up to $40$. The prime powers have planes. The theorem excludes seven orders. For $10$ the computer search of @sec:fnpl-ten shows that no plane exists. For the twelve orders $12, 15, 18, 20, 24, 26, 28, 34, 35, 36, 39, 40$ nobody knows.
+@fig:fnpl-orders shows all orders up to $40$. The prime powers have planes. The theorem excludes seven orders. For $10$ the computer search of @sec:fnpl-ten shows that no plane exists. For the twelve orders $12, 15, 18, 20, 24, 26, 28, 34, 35, 36, 39, 40$ nobody knew on 2026-12-31 whether a plane exists. @sec:fnpl-small returns to these open questions.
 
 ::: figure fig:fnpl-orders {fig=g25-fnpl-orders width=0.95}
 The orders $2$ to $40$. A filled square is a prime power, and its plane is $\mathbf{P}^2(\mathbb{F}_q)$. A cross marks an order that the theorem of Bruck and Ryser excludes. The order $10$, with a ring, is excluded by a computer search. The white squares are the orders for which the question is open.
