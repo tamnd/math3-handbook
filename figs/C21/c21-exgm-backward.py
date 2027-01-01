@@ -66,7 +66,7 @@ def backward(p):
         x, y = POS[path]
         p.point((x, y))
         p.label((x, y), str(who), pos="above", gap=3)
-        p.label((x, y), pair(VALUES[path]), pos="right" if path in (("R", "d"),) else "left", color="accent",
+        p.label((x, y), pair(VALUES[path]), pos="right" if path == ("R", "d") else ("above left" if path == () else "left"), color="accent",
                 gap=4, size="footnotesize")
     for path, pay in LEAVES.items():
         p.label(POS[path], pair(pay), pos="below", gap=3)
