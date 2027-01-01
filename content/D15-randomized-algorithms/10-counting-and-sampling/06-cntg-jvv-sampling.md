@@ -38,7 +38,7 @@ Let $\Omega$ be self-reducible, and let $f$ have a fully polynomial randomized a
 :::
 
 ::: proof
-*Step 1.* Call $\hat C(y)$ **good** if $e^{-\eta} f(y) \le \hat C(y) \le e^{\eta} f(y)$. For $0 \le t \le 1$ the series of $e^{-t}$ alternates with terms of decreasing size, so $e^{-t} \le 1 - t + t^2/2 \le 1 - t/2$. Also $1 + t/2 \le e^{t}$. So the interval $[(1 - \eta/2) f(y), (1 + \eta/2) f(y)]$ lies in the window of a good call. By the median trick (@prop:bins-median-trick) each call is good with probability at least $1 - \delta'$. Calls at the leaves are always good. A good call at a node with $f(y) = 0$ gives $0$.
+*Step 1.* Call $\hat C(y)$ *good* if $e^{-\eta} f(y) \le \hat C(y) \le e^{\eta} f(y)$. For $0 \le t \le 1$ the series of $e^{-t}$ alternates with terms of decreasing size, so $e^{-t} \le 1 - t + t^2/2 \le 1 - t/2$. Also $1 + t/2 \le e^{t}$. So the interval $[(1 - \eta/2) f(y), (1 + \eta/2) f(y)]$ lies in the window of a good call. By the median trick (@prop:bins-median-trick) each call is good with probability at least $1 - \delta'$. Calls at the leaves are always good. A good call at a node with $f(y) = 0$ gives $0$.
 
 *Step 2.* Fix a value of $\hat C$ that is good and positive, so $f(x) > 0$. Write $N = f(x)$. The trials are independent and have the same law, given $\hat C$. For the analysis of one trial we may assume that it has made one call at each node of the tree in advance, with independent bits, and that it uses the call of $y_i$ when it needs it. This does not change the law of the trial. Fix $\omega \in \Omega(x)$, and let $x = y_0, \dots, y_t$ be the path to its leaf, with $t \le d$. Let $s_r$ be the estimated share of $y_{r+1}$ among the children of $y_r$, or $0$ if all their calls are $0$. Given the calls, the trial follows the path with probability $\tilde p = s_0 \cdots s_{t-1}$ and then accepts with probability $\min(1, \beta/\tilde p)$. So the probability that the trial outputs $\omega$ is
 $$
@@ -76,9 +76,28 @@ $$
 If $\Omega(x) = \emptyset$, then every leaf of the tree has no solution, so every trial fails, and the output is $\bot$. For the time, the algorithm makes at most $1 + Rdk$ calls. Each call runs the scheme $O(\ln(1/\delta'))$ times with the accuracy $\eta/2 = 1/(4d + 4)$ on an instance of length at most $|x|$. Here $d$ and $k$ are polynomials in $|x|$, and $\ln(1/\delta') = \ln(3(dk + 1)) + \ln(1/\delta)$. So the time is bounded by a polynomial in $|x|$ and $\ln(1/\delta)$.
 :::
 
-This is a Monte Carlo algorithm. It always stops after at most $R$ trials, but its output can be $\bot$, or a little biased, with a small probability. Together, @thm:cntg-jvv-counting for chains and @thm:cntg-jvv-sampling show that for matchings, and for the other problems of @ex:cntg-self-reducible with chains, approximate counting and almost uniform sampling are equally hard: a fully polynomial algorithm for one gives one for the other.
+This is a Monte Carlo algorithm. It always stops after at most $R$ trials, but its output can be $\bot$, or a little biased, with a small probability. Together, @thm:cntg-jvv-counting for chains and @thm:cntg-jvv-sampling show that for matchings, and for the other problems of @ex:cntg-self-reducible with chains, approximate counting and almost uniform sampling are equally hard: a fully polynomial algorithm for one gives one for the other. @fig:cntg-jvv shows one trial of the sampler on the tree of @fig:cntg-tree.
 
 ```go file=examples/D15/counting/jvv.go region=jvv-sample
+// JVVSample runs alg:cntg-jvv-sampler for the matchings of g with the approximate counter est, whose answers
+// should be within the factor e^eta of the truth, and the depth bound d of the tree. It computes the estimate C of
+// the root once and beta = e^(-(2d+1) eta)/C. Then it runs at most r trials. A trial runs the walk and accepts the
+// matching with the chance min(1, beta/p). The leaf has one matching, so p is the estimated chance of the matching.
+// JVVSample returns the first accepted matching, the number of trials it used, and false if none is accepted.
+func JVVSample(c *Counter, est func(uint64) float64, eta float64, d, r int, rng *rand.Rand) (Matching, int, bool) {
+    cRoot := est(c.All())
+    if cRoot <= 0 {
+        return nil, 0, false
+    }
+    beta := math.Exp(-float64(2*d+1)*eta) / cRoot
+    for i := 1; i <= r; i++ {
+        m, p, ok := JVVWalk(c, est, rng)
+        if ok && rng.Float64() < math.Min(1, beta/p) {
+            return m, i, true
+        }
+    }
+    return nil, r, false
+}
 ```
 
 ::: figure fig:cntg-jvv {fig=d15-cntg-jvv width=0.95}

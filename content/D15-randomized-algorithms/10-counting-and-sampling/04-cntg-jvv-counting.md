@@ -26,8 +26,8 @@ $$
 Let $0 < \varepsilon \le 1$, $\eta = \varepsilon/(6\ell)$ and $s = \lceil 1152 \ell/\varepsilon^2 \rceil$. For each $i$, draw $s$ samples from a sampler for $A_i$ whose output has a law within $\eta$ of the uniform law on $A_i$, with independent random bits for all $\ell s$ calls. Let $X_i$ be the share of the samples for $A_i$ that lie in $A_{i-1}$, and let $Y = X_1 \cdots X_\ell$. Then with probability at least $\frac78$ both
 $$
 (1 - \varepsilon)|A_0| \le |A_\ell| \, Y \le (1 + \varepsilon)|A_0|
-\quad \text{and} \quad
-(1 - \varepsilon)|A_\ell| \le \frac{|A_0|}{Y} \le (1 + \varepsilon)|A_\ell|
+    \quad \text{and} \quad
+    (1 - \varepsilon)|A_\ell| \le \frac{|A_0|}{Y} \le (1 + \varepsilon)|A_\ell|
 $$
 hold. The median of $2k + 1 \ge 8 \ln(1/\delta)$ independent runs of either estimate is an $(\varepsilon, \delta)$ estimate.
 :::

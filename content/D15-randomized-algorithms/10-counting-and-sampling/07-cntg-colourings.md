@@ -29,10 +29,10 @@ $$
 which is the first inequality. The second holds as $q - \Delta \ge 1$.
 :::
 
-The bound is sharp. For the complete graph $K_{\Delta + 1}$ and the last edge, the ratio equals $(q - \Delta)/(q - \Delta + 1)$ (@exr:cntg-colouring-sharp). The program `TestColouringRatios` checks the proposition on $100$ random graphs with at most $6$ vertices, for $q = \Delta + 1, \Delta + 2, \Delta + 3$, and it checks that $K_{\Delta + 1}$ attains the bound for $1 \le \Delta \le 4$.
+@fig:cntg-colourings shows the map of the proof for $C_4$ and $q = 3$. The bound is sharp. For the complete graph $K_{\Delta + 1}$ and the last edge, the ratio equals $(q - \Delta)/(q - \Delta + 1)$ (@exr:cntg-colouring-sharp). The program `TestColouringRatios` checks the proposition on $100$ random graphs with at most $6$ vertices, for $q = \Delta + 1, \Delta + 2, \Delta + 3$, and it checks that $K_{\Delta + 1}$ attains the bound for $1 \le \Delta \le 4$.
 
 ::: figure fig:cntg-colourings {fig=d15-cntg-colourings width=0.95}
-The proof of @prop:cntg-colouring-ratios for $C_4$ with $q = 3$ and the last edge $e = \{4, 1\}$. The path $1, 2, 3, 4$ has $24$ proper colourings with the colours $a$, $b$, $c$, and $6$ of them give the vertices $1$ and $4$ the same colour. In each of the six pairs, the left graph is one of these $6$, with the missing edge $e$ dotted, and the right graph is its image, a colouring of $C_4$ with a new colour at the vertex $4$ (circled), the one colour that differs from the colours of $3$ and $1$. The $6$ images are different, so $|B| = 6 \le 18 = |\Omega_3(C_4)|$, and the ratio is $\frac{18}{24} = \frac34 \ge \frac12$.
+The proof of @prop:cntg-colouring-ratios for $C_4$ with $q = 3$ and the last edge $e = \{4, 1\}$. The path $1, 2, 3, 4$ has $24$ proper colourings with the colours $a$, $b$, $c$, and $6$ of them give the vertices $1$ and $4$ the same colour. In each of the six pairs, the left graph is one of these $6$, with the missing edge $e$ dotted. The right graph is its image: a colouring of $C_4$ with a new colour at the vertex $4$ (circled), the one colour that differs from the colours of $3$ and $1$. The $6$ images are different, so $|B| = 6 \le 18 = |\Omega_3(C_4)|$, and the ratio is $\frac{18}{24} = \frac34 \ge \frac12$.
 :::
 
 ::: example ex:cntg-cycle-ratios (The ratios for the cycles $C_5$ and $C_6$)
@@ -45,8 +45,8 @@ Take $C_5$ with the vertices $1, \dots, 5$, the edges of the path $12, 23, 34, 4
 Let $G$ have $n$ vertices, $m \ge 1$ edges and the largest degree $\Delta$, and let $q > 2\Delta$. Let $0 < \varepsilon \le 1$, and put
 $$
 \eta = \frac{\varepsilon}{6m} , \qquad
-s = \Big\lceil \frac{1152 \, m}{\varepsilon^2} \Big\rceil , \qquad
-T = \Big\lceil \frac{q - \Delta}{q - 2\Delta} \, n \Big(\ln n + \ln \frac1\eta\Big) \Big\rceil .
+    s = \Big\lceil \frac{1152 \, m}{\varepsilon^2} \Big\rceil , \qquad
+    T = \Big\lceil \frac{q - \Delta}{q - 2\Delta} \, n \Big(\ln n + \ln \frac1\eta\Big) \Big\rceil .
 $$
 For each $i = 1, \dots, m$, draw $s$ samples of $\Omega_q(G_{i-1})$: for $i = 1$ a uniform map $V \to [q]$, and for $i \ge 2$ the state of Glauber dynamics on $\Omega_q(G_{i-1})$ after $T$ steps from a greedy colouring of $G_{i-1}$, with new random bits for each sample. Let $X_i$ be the share of the samples for $i$ that are proper on the edge $e_i$. Then with probability at least $\frac78$,
 $$
@@ -76,6 +76,47 @@ Here $|A_m| \, X'_1 \cdots X'_m = q^n X_1 \cdots X_m$ and $|A_0| = |\Omega_q(G)|
 For connected graphs Jerrum proves the same order, a running time of at most $c \, n m^2 \varepsilon^{-2} \max\{\ln(m/\varepsilon), 1\}$ for a constant $c$ when $q \ge 2\Delta + 1$ [@jerrum2003, Corollary 4.6]. A connected graph has $n \le m + 1$, so $\ln(nm/\varepsilon) = O(\ln(m/\varepsilon))$ there.
 
 ```go file=examples/D15/counting/colour.go region=colour-estimate
+// ProductColourings estimates the number of proper q-colourings of g as q^N times the product of the sample
+// means. For each i it draws s colourings of G_{i-1} and counts those that are proper on the edge e_i. If chain is
+// true, a sample of G_{i-1} with i >= 2 is the state of Glauber dynamics after T steps from the greedy colouring,
+// with T the bound of thm:mcmc-colourings for the tolerance tol and the largest degree of g; the sample of
+// G_0 is a uniform map. If chain is false, the samples are exactly uniform, by rejection from uniform maps.
+func ProductColourings(g *Graph, q, s int, tol float64, chain bool, rng *rand.Rand) float64 {
+    est := math.Pow(float64(q), float64(g.N))
+    x := make([]int, g.N)
+    for i := 1; i <= len(g.Edges); i++ {
+        h := g.Prefix(i - 1)
+        e := g.Edges[i-1]
+        t := 0
+        if chain && i >= 2 {
+            t = MixingBound(g.N, g.MaxDegree(), q, tol)
+        }
+        start := Greedy(h, q)
+        hit := 0
+        for k := 0; k < s; k++ {
+            if chain && i >= 2 {
+                copy(x, start)
+                for j := 0; j < t; j++ {
+                    GlauberStep(h, q, x, rng)
+                }
+            } else {
+                for {
+                    for v := range x {
+                        x[v] = rng.IntN(q)
+                    }
+                    if proper(h, x) {
+                        break
+                    }
+                }
+            }
+            if x[e[0]] != x[e[1]] {
+                hit++
+            }
+        }
+        est *= float64(hit) / float64(s)
+    }
+    return est
+}
 ```
 
 ::: example ex:cntg-c6-colourings (The five-colourings of the cycle with six vertices)
@@ -88,7 +129,7 @@ The program `TestNumbersColourings` runs the estimator $10$ times with the gener
 :::
 
 ::: pitfall pit:cntg-colouring-degree (The degree of the subgraphs)
-The samplers run on the graphs $G_{i-1}$, not on $G$. A mixing bound for $G$ alone says nothing about them, since a chain on fewer edges is a different chain. The proof uses two facts: the largest degree of $G_{i-1}$ is at most $\Delta$, and the bound of @thm:mcmc-colourings grows with the degree. The second fact needs a short computation. Without it, one would need a separate bound for each $G_{i-1}$.
+The samplers run on the graphs $G_{i-1}$, not on $G$. A mixing bound for $G$ itself says nothing about them, since a chain on fewer edges is a different chain. The proof uses two facts: the largest degree of $G_{i-1}$ is at most $\Delta$, and the bound of @thm:mcmc-colourings grows with the degree. The second fact needs a short computation. Without it, one would need a separate bound for each $G_{i-1}$.
 :::
 
 ::: check chk:cntg-colourings

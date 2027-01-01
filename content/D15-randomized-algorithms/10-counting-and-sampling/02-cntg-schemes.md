@@ -2,17 +2,17 @@
 title: Schemes and samplers
 ---
 
-A **counting problem** gives for each instance $x$ a finite set $\Omega(x)$, the set of solutions, and asks for $f(x) = |\Omega(x)|$. The instance is a string, such as the code of a graph, and $|x|$ is its length. For matchings, $x$ is a graph $G$ and $\Omega(x) = \mathcal{M}(G)$. A **sampling problem** asks for a random element of $\Omega(x)$ with the uniform law, or with a law close to it.
+A *counting problem* gives for each instance $x$ a finite set $\Omega(x)$, the set of solutions, and asks for $f(x) = |\Omega(x)|$. The instance is a string, such as the code of a graph, and $|x|$ is its length. For matchings, $x$ is a graph $G$ and $\Omega(x) = \mathcal{M}(G)$. A *sampling problem* asks for a random element of $\Omega(x)$ with the uniform law, or with a law close to it.
 
 ## Approximation schemes
 
 ::: definition def:cntg-fpras (Approximation scheme) {lean="none: planned for Math3/D15/Ch10Counting.lean"}
-A **randomized approximation scheme** for $f$ is a randomized algorithm that takes an instance $x$ and a number $\varepsilon \in (0, 1]$ and outputs a number $Z$ with
+A *randomized approximation scheme* for $f$ is a randomized algorithm that takes an instance $x$ and a number $\varepsilon \in (0, 1]$ and outputs a number $Z$ with
 $$
 \mathbb{P}\big((1 - \varepsilon) f(x) \le Z \le (1 + \varepsilon) f(x)\big)
     \ge \tfrac34 .
 $$
-It is a **fully polynomial randomized approximation scheme** if its running time is bounded by a polynomial in $|x|$ and $1/\varepsilon$.
+It is a *fully polynomial randomized approximation scheme* if its running time is bounded by a polynomial in $|x|$ and $1/\varepsilon$.
 :::
 
 This is the approximation scheme of D14 Chapter 7, which writes the accuracy as $1/e$ for an integer $e$; the two forms give the same class of functions. If $f(x) = 0$, the scheme must output $0$ with probability at least $\frac34$. The bound $\frac34$ is not important. Run the scheme $2k + 1$ times, with independent random bits, and output the median $M$ of the outputs. If $2k + 1 \ge 8 \ln(1/\delta)$, then
@@ -34,7 +34,7 @@ We measure the distance of a law from the uniform law in total variation (@def:t
 An **almost uniform sampler** for $\Omega$ is a randomized algorithm that takes an instance $x$ and a number $\delta \in (0, 1)$, the tolerance, and outputs an element of $\Omega(x) \cup \{\bot\}$ whose law $\nu$ satisfies $d_{TV}(\nu, u) \le \delta$ when $\Omega(x) \ne \emptyset$. When $\Omega(x) = \emptyset$ it outputs $\bot$. It is a **fully polynomial almost uniform sampler** if its running time is bounded by a polynomial in $|x|$ and $\ln(1/\delta)$.
 :::
 
-The two definitions differ in how the time grows with the accuracy: as a polynomial in $1/\varepsilon$ for counting, but in $\ln(1/\delta)$ for sampling. Jerrum stresses that this is deliberate [@jerrum2003, Remarks 3.2]. The relative error of a count can be made smaller only at a high cost: with independent samples, the error of a mean falls like $1/\sqrt{N}$. A law, in contrast, can be brought very close to uniform cheaply: a Markov chain approaches its stationary law at an exponential rate.
+The two definitions differ in how the time grows with the accuracy: as a polynomial in $1/\varepsilon$ for counting, but in $\ln(1/\delta)$ for sampling. Jerrum stresses that this is deliberate [@jerrum2003, Remarks 3.2]. The relative error of a count can be made smaller only at a high cost: with independent samples, the error of a mean falls like $1/\sqrt{N}$. A law, in contrast, can be brought close to uniform at a low cost: a Markov chain approaches its stationary law at an exponential rate.
 
 ::: example ex:cntg-glauber-sampler (Glauber dynamics is an almost uniform sampler)
 Let $G$ have $n$ vertices and the largest degree $\Delta \ge 1$, and let $q > 2\Delta$. Find a proper colouring with the greedy method, run Glauber dynamics from it for
@@ -50,10 +50,10 @@ steps, and output the state. By @thm:mcmc-colourings the law of the output is wi
 The link between counting and sampling needs one more property: the solutions of an instance must split into the solutions of a few smaller instances of the same problem.
 
 ::: definition def:cntg-self-reducible (Self-reducible counting problem) {lean="none: planned for Math3/D15/Ch10Counting.lean"}
-A counting problem $\Omega$ is **self-reducible** if there are polynomials $d$ and $k$ and a polynomial-time algorithm that does the following for each instance $x$ and each instance $y$ that it reaches from $x$. Either it says that $y$ is a **leaf** and gives the set $\Omega(y)$, which has at most one element. Or it gives instances $y_1, \dots, y_j$ with $1 \le j \le k(|x|)$, the **children** of $y$, of length at most $|x|$, and a bijection, computable in polynomial time, from the disjoint union of the sets $\Omega(y_1), \dots, \Omega(y_j)$ onto $\Omega(y)$. Each path of children from $x$ reaches a leaf after at most $d(|x|)$ steps.
+A counting problem $\Omega$ is **self-reducible** if there are polynomials $d$ and $k$ and a polynomial-time algorithm that does the following for each instance $x$ and each instance $y$ that it reaches from $x$. Either it says that $y$ is a [[leaf]] and gives the set $\Omega(y)$, which has at most one element. Or it gives instances $y_1, \dots, y_j$ with $1 \le j \le k(|x|)$, the *children* of $y$, of length at most $|x|$, and a bijection, computable in polynomial time, from the disjoint union of the sets $\Omega(y_1), \dots, \Omega(y_j)$ onto $\Omega(y)$. Each path of children from $x$ reaches a leaf after at most $d(|x|)$ steps.
 :::
 
-The instances reached from $x$ form the **tree of self-reducibility** of $x$. Its depth is at most $d = d(|x|)$, and each node has at most $k = k(|x|)$ children. Each node $y$ satisfies $f(y) = f(y_1) + \dots + f(y_j)$. So the solutions of $x$ correspond one to one to the leaves with one solution: follow the bijections from such a leaf up to the root. The name is the [[self-reducible-counting-problem|self-reducible counting problem]]. D14 Chapter 7 calls a related property downward self-reducibility.
+The instances reached from $x$ form the *tree of self-reducibility* of $x$. Its depth is at most $d = d(|x|)$, and each node has at most $k = k(|x|)$ children. Each node $y$ satisfies $f(y) = f(y_1) + \dots + f(y_j)$. So the solutions of $x$ correspond one to one to the leaves with one solution: follow the bijections from such a leaf up to the root. The name is the [[self-reducible-counting-problem|self-reducible counting problem]]. D14 Chapter 7 calls a related property downward self-reducibility.
 
 ::: example ex:cntg-self-reducible (Three self-reducible problems)
 
@@ -97,7 +97,7 @@ This gives $\rho_i \ge \frac12$, and $\rho_i \le 1$ holds since $\mathcal{M}(G_{
 :::
 
 ::: example ex:cntg-c4-chain (The chain of the cycle with four vertices)
-Take $C_4$ with the edges in the order $12, 23, 34, 41$. Then $G_1$ is one edge with $2$ matchings, $G_2$ is the path $1, 2, 3$ with $3$, $G_3$ is the path $1, 2, 3, 4$ with $5$, and $G_4 = C_4$ has $7$. The ratios are $\frac12, \frac23, \frac35, \frac57$, all in $[\frac12, 1]$, and their product is $\frac17$.
+Take $C_4$ with the edges in the order $12, 23, 34, 41$. Then $G_1$ is one edge with $2$ matchings, $G_2$ is the path $1, 2, 3$ with $3$, $G_3$ is the path $1, 2, 3, 4$ with $5$, and $G_4 = C_4$ has $7$. The ratios are $\frac12, \frac23, \frac35, \frac57$, all in $[\frac12, 1]$, and their product is $\frac17$. @fig:cntg-telescope shows the chain of $K_4$ in the same way.
 :::
 
 ::: figure fig:cntg-telescope {fig=d15-cntg-telescope width=0.95}

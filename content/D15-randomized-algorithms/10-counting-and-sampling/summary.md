@@ -21,9 +21,11 @@ title: Summary
 | $\bot$ | the output of a sampler that fails; it is not a solution | @sec:cntg-schemes |
 | $G_i$ | the graph with the vertices of $G$ and its first $i$ edges $e_1, \dots, e_i$ | @sec:cntg-schemes |
 | $\rho_i$ | the ratio of the sizes of two neighbouring sets of a chain, at least $\frac12$ | @sec:cntg-schemes |
-| $X_i$, $Y$ | the share of the samples for the ratio $i$, and the product $X_1 \cdots X_\ell$ | @sec:cntg-product |
+| $X_i$ | the share of the samples for the ratio $i$ that lie in the smaller set | @sec:cntg-product |
+| $Y$ | the product $X_1 \cdots X_\ell$ of the estimated ratios | @sec:cntg-product |
 | $\mu_i$ | the mean $\mathbb{E} X_i$, equal to $\rho_i$ for exact samples | @sec:cntg-product |
 | $W$ | the sum $\lvert S_1 \rvert + \dots + \lvert S_m \rvert$ of the sizes of the sets of a union | @sec:cntg-karp-luby |
 | $\hat C(y)$ | the result of one call of the counter at the node $y$, a median of runs | @sec:cntg-jvv-sampling |
-| $\tilde p$, $\beta$ | the estimated probability of a path of the tree, and the level of acceptance | @sec:cntg-jvv-sampling |
+| $\tilde{p}$ | the estimated probability of a path of the tree of self-reducibility | @sec:cntg-jvv-sampling |
+| $\beta$ | the level of acceptance of the sampler of Jerrum, Valiant and Vazirani | @sec:cntg-jvv-sampling |
 | $\Omega_q(H)$ | the set of the proper $q$-colourings of the graph $H$ | @sec:cntg-colourings |

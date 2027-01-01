@@ -25926,3 +25926,15 @@ symbols:
     meaning: 'the composition $f_{-1} \circ f_{-2} \circ \cdots \circ f_{-T}$ of the random maps of the times $-1, \dots, -T$'
     concept: coupling-from-the-past
     volume: D15
+  # D15 Randomized Algorithms, Chapter 10
+  - latex: 'G_{.}'
+    meaning: 'the graph with the vertices of $G$ and its first $i$ edges $e_1, \dots, e_i$, as $G_i$'
+    volume: D15
+  - latex: 'X_{.}'
+    meaning: 'the share of the samples for the ratio $i$ that lie in the smaller set, as $X_i$'
+    concept: product-estimator
+    volume: D15
+  - latex: '\tilde{p}'
+    meaning: 'the estimated probability of a path of the tree of self-reducibility'
+    concept: almost-uniform-sampler
+    volume: D15

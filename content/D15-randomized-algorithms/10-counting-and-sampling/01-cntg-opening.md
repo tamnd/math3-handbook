@@ -2,7 +2,7 @@
 title: Count without a list
 ---
 
-A **matching** of a graph $G$ is a set of edges of which no two have a common end. The empty set is a matching. We write $\mathcal{M}(G)$ for the set of all matchings of $G$, of all sizes, and $|\mathcal{M}(G)|$ for their number. How large is this number, and how do we find it?
+A [[matching]] of a graph $G$ is a set of edges of which no two have a common end. The empty set is a matching. We write $\mathcal{M}(G)$ for the set of all matchings of $G$, of all sizes, and $|\mathcal{M}(G)|$ for their number. How large is this number, and how do we find it?
 
 ::: example ex:cntg-k4 (The matchings of $K_4$)
 Let the vertices of $K_4$ be $1, 2, 3, 4$. There is $1$ empty matching, and each of the $6$ edges is a matching with one edge. A matching with two edges covers all four vertices. The vertex $1$ is matched to $2$, $3$ or $4$, and the other two vertices form the second edge. So there are $3$ such matchings, $\{12, 34\}$, $\{13, 24\}$ and $\{14, 23\}$. Three edges would need six vertices. So $|\mathcal{M}(K_4)| = 1 + 6 + 3 = 10$ (@fig:cntg-k4).

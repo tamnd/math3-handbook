@@ -116,10 +116,10 @@ $$
 \frac{f(y_1)}{f(y_0)} \cdots \frac{f(y_t)}{f(y_{t-1})} = \frac{f(y_t)}{f(x)} = \frac{1}{f(x)} .
 $$
 Different solutions have different leaves, so each solution has the probability $1/f(x)$.
-2. The root $P_3$ has the children $P_3 - 1$, the path $2, 3$ with the matchings $\emptyset$ and $\{23\}$, and $P_3 - 1 - 2$, the vertex $3$ alone, whose one matching gives $\{12\}$. The node $P_3 - 1$ has two children with one matching each. With the counts $2e^{-\eta}$ and $1$ at the root,
+2. The root $P_3$ has the children $P_3 - 1$, the path $2, 3$ with the matchings $\emptyset$ and $\{23\}$, and $P_3 - 1 - 2$, the graph with the one vertex $3$, whose one matching gives $\{12\}$. The node $P_3 - 1$ has two children with one matching each. With the counts $2e^{-\eta}$ and $1$ at the root,
 $$
 \tilde p(\emptyset) = \tilde p(\{23\}) = \frac{e^{-\eta}}{2e^{-\eta} + 1} \approx 0.319168 , \qquad
-\tilde p(\{12\}) = \frac{1}{2e^{-\eta} + 1} \approx 0.361664 .
+    \tilde p(\{12\}) = \frac{1}{2e^{-\eta} + 1} \approx 0.361664 .
 $$
 If every trial accepts, this is the law of the output, and its distance from uniform is $0.361664 - \frac13 \approx 0.02833$.
 3. With $\beta = \frac13$, the trial keeps $\emptyset$ and $\{23\}$ always, since $\beta > \tilde p$ there, and keeps $\{12\}$ with probability $\beta/\tilde p(\{12\})$. So $q_\omega$ is $0.319168$, $0.319168$ and $\frac13$, and a trial succeeds with probability $a \approx 0.971669$. The law of the output is $q_\omega/a$, about $0.32847$, $0.32847$ and $0.34305$, at the distance $0.34305 - \frac13 \approx 0.00972$ from uniform. Step 2 of @alg:cntg-jvv-sampler takes $\beta = e^{-7\eta}/3 = e^{-7/8}/3 \approx 0.13896$. This is below every $\tilde p$, so $q_\omega = \beta$ for all three matchings, and the law of the output is exactly uniform. A trial now succeeds with probability $3\beta = e^{-7/8} \approx 0.4169$. The price of the exact law is a lower rate of acceptance.

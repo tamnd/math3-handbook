@@ -48,7 +48,7 @@ $$
 $$
 :::
 
-We call $Y$ the [[product-estimator|product estimator]] of the product $\mu_1 \cdots \mu_\ell$. Its relative variance grows like $c \ell/s$. So $s$ must grow linearly with the number $\ell$ of factors, and the total number $\ell s$ of samples grows like $\ell^2$. A factor of $\ell$ is lost because the errors of the factors add up, and the bound $(1 + c/s)^\ell - 1 \approx c\ell/s$ shows that this loss is real when all variances are near their bounds.
+We call $Y$ the **product estimator** of the product $\mu_1 \cdots \mu_\ell$. Its relative variance grows like $c \ell/s$. So $s$ must grow linearly with the number $\ell$ of factors, and the total number $\ell s$ of samples grows like $\ell^2$. A factor of $\ell$ is lost because the errors of the factors add up, and the bound $(1 + c/s)^\ell - 1 \approx c\ell/s$ shows that this loss is real when all variances are near their bounds.
 
 ::: corollary cor:cntg-median-product (The median of products) {lean="none: planned for Math3/D15/Ch10Counting.lean, from the median lemma of exr:cntg-lean-median and ProbabilityTheory.HasSubgaussianMGF.measure_sum_ge_le_of_iIndepFun"}
 Under the hypotheses of @thm:cntg-product-estimator with $s \ge 16 c \ell/\varepsilon^2$, let $0 < \delta < 1$, and let $M$ be the median of $2k + 1$ independent copies of $Y$, where $2k + 1 \ge 8 \ln(1/\delta)$. Then
@@ -74,6 +74,26 @@ $$
 since $\rho_i \ge \frac12$ by @prop:cntg-matching-ratios. So @thm:cntg-product-estimator holds with $c = 1$ and $\ell = m$. Run the method with $\varepsilon/2$ in place of $\varepsilon$, so with $s = \lceil 64 m/\varepsilon^2 \rceil$. Then with probability at least $\frac78$ the product $Y$ lies within the factor $1 \pm \varepsilon/2$ of $\mathbb{E} Y = 1/|\mathcal{M}(G)|$. For $\varepsilon \le 1$ we have $1/(1 + \varepsilon/2) \ge 1 - \varepsilon$ and $1/(1 - \varepsilon/2) \le 1 + \varepsilon$, the second since $(1 + \varepsilon)(1 - \varepsilon/2) = 1 + \varepsilon(1 - \varepsilon)/2 \ge 1$. So $1/Y$ lies within the factor $1 \pm \varepsilon$ of $|\mathcal{M}(G)|$. The median of $\lceil 8 \ln(1/\delta) \rceil$ runs, rounded up to an odd number, gives an $(\varepsilon, \delta)$ estimate by @cor:cntg-median-product.
 
 ```go file=examples/D15/counting/counting.go region=product
+// ProductMatchings runs the product estimator for the number of matchings of g once, with s exact samples for
+// each ratio. It returns the estimate 1/Y and the product Y of the sample means.
+func ProductMatchings(g *Graph, s int, rng *rand.Rand) (float64, float64) {
+    y := 1.0
+    for i := 1; i <= len(g.Edges); i++ {
+        gi := NewCounter(g.Prefix(i))
+        e := g.Edges[i-1]
+        hit := 0
+        for k := 0; k < s; k++ {
+            if !gi.Sample(gi.All(), rng).Has(e) {
+                hit++
+            }
+        }
+        y *= float64(hit) / float64(s)
+    }
+    if y == 0 {
+        return 0, 0
+    }
+    return 1 / y, y
+}
 ```
 
 The function `Sample` of the package draws an exactly uniform matching of a small graph. It walks down the tree of @ex:cntg-self-reducible and uses exact counts, as @exr:cntg-exact-sampler explains. Exact counts are only possible for small graphs, so this is a test of the estimator and not a method for large graphs. For large graphs the samples come from a Markov chain, and @sec:cntg-jvv-counting deals with the bias that the chain leaves.
@@ -84,7 +104,7 @@ $$
 \rho_1, \dots, \rho_7 = \tfrac12, \tfrac23, \tfrac35, \tfrac58, \tfrac{8}{13},
     \tfrac{13}{21}, \tfrac{21}{34} .
 $$
-For $\varepsilon = \frac12$, $c = 1$ and $\ell = 7$, the theorem asks for $s = \lceil 16 \cdot 7 \cdot 4 \rceil = 448$ samples for each ratio. The program `TestNumbersPathVariance` computes the exact relative variance $\prod (1 + (1 - \rho_i)/(s \rho_i)) - 1 \approx 0.01037$. The bound of the theorem is $(1 + \frac{1}{448})^7 - 1 \approx 0.01573$, and $\varepsilon^2/8 = 0.03125$.
+For $\varepsilon = \frac12$, $c = 1$ and $\ell = 7$, the theorem asks for $s = \lceil 16 \cdot 7 \cdot 4 \rceil = 448$ samples for each ratio. The program `TestNumbersPathVariance` computes the exact relative variance $\prod (1 + (1 - \rho_i)/(s \rho_i)) - 1 \approx 0.01037$. The bound of the theorem is $(1 + \frac{1}{448})^7 - 1 \approx 0.01573$, and $\varepsilon^2/8 = 0.03125$. @fig:cntg-variance shows the exact value and the bound as functions of $s$.
 
 The program `TestNumbersPathSimulation` runs the estimator $10000$ times with the generator `rand.NewPCG(2026, 10)`. The mean of the estimates $1/Y$ is $34.35$, with the $95\%$ interval $34.35 \pm 0.07$, and their standard deviation is $3.53$. Of the $10000$ estimates, $9999$ lie within $50\%$ of $34$ and $6709$ lie within $10\%$.
 :::

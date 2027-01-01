@@ -2,9 +2,9 @@
 title: The scheme of Karp and Luby
 ---
 
-A **literal** is a Boolean variable $x_r$ or its negation $\neg x_r$. A **clause** here is a conjunction of literals, such as $x_1 \wedge \neg x_2 \wedge x_5$, and a formula in **disjunctive normal form** is a disjunction $C_1 \vee \dots \vee C_m$ of clauses. An assignment of the values $0$ and $1$ to $x_1, \dots, x_n$ satisfies the formula if it satisfies at least one clause. We want the number of satisfying assignments.
+A *literal* is a Boolean variable $x_r$ or its negation $\neg x_r$. A *clause* here is a conjunction of literals, such as $x_1 \wedge \neg x_2 \wedge x_5$, and a formula in *disjunctive normal form* is a disjunction $C_1 \vee \dots \vee C_m$ of clauses. An assignment of the values $0$ and $1$ to $x_1, \dots, x_n$ satisfies the formula if it satisfies at least one clause. We want the number of satisfying assignments.
 
-To decide whether a formula in disjunctive normal form has a solution is easy: it has one if some clause does not contain both a variable and its negation. Counting the solutions is $\#\mathrm{P}$-complete. Indeed, if $\varphi$ is a formula in conjunctive normal form, then $\neg \varphi$ is a formula in disjunctive normal form with one clause for each clause of $\varphi$, and it has $2^n$ minus the number of solutions of $\varphi$ as its number of solutions (D14 Chapter 7). A clause with $w$ literals and no contradiction has exactly $2^{n - w}$ solutions, since the other $n - w$ variables are free. The difficulty is that the clauses overlap. The plain Monte Carlo estimator fails when the solutions are few (@pit:cntg-additive). The method of Karp and Luby samples only among the solutions, and it removes the overlaps by a rule that counts each solution once [@karplubymadras1989].
+To decide whether a formula in disjunctive normal form has a solution is easy: it has one if some clause does not contain both a variable and its negation. Counting the solutions is $\#\mathrm{P}$-complete. Indeed, if $\varphi$ is a formula in conjunctive normal form, then $\neg \varphi$ is a formula in disjunctive normal form with one clause for each clause of $\varphi$. Its number of solutions is $2^n$ minus the number of solutions of $\varphi$ (D14 Chapter 7). A clause with $w$ literals and no contradiction has exactly $2^{n - w}$ solutions, since the other $n - w$ variables are free. The difficulty is that the clauses overlap. The plain Monte Carlo estimator fails when the solutions are few (@pit:cntg-additive). The method of Karp and Luby samples only among the solutions, and it removes the overlaps by a rule that counts each solution once [@karplubymadras1989].
 
 ## The union of sets
 
@@ -54,6 +54,21 @@ $$
 steps. This is a fully polynomial randomized approximation scheme for the number of solutions. The program stores an assignment as the bits of a word, and a clause as two masks, the variables that must be $1$ and those that must be $0$.
 
 ```go file=examples/D15/counting/dnf.go region=kl-trial
+// trial draws a clause j with the chance |S_j|/sum, a uniform assignment a in S_j, and reports whether j is the
+// first clause that a satisfies.
+func (k *klSampler) trial(rng *rand.Rand) bool {
+    u := rng.Int64N(k.tot)
+    j := sort.Search(len(k.cum), func(i int) bool { return k.cum[i] > u })
+    c := k.f.Clauses[j]
+    free := (uint64(1)<<uint(k.f.N) - 1) &^ (c.Pos | c.Neg)
+    a := c.Pos | (rng.Uint64() & free)
+    for i := 0; i < j; i++ {
+        if k.f.Clauses[i].Sat(a) {
+            return false
+        }
+    }
+    return true
+}
 ```
 
 ::: example ex:cntg-kl-three (Three clauses and four variables)
