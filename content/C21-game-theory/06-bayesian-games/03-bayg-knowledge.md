@@ -6,14 +6,14 @@ A Bayesian game has beliefs of every order. The type $t_1$ has a belief about $t
 
 ## Partitions and knowledge
 
-Let $\Omega$ be a finite set of **states**, with a probability $p$ on $\Omega$, the common prior. Each player $i$ has a [[partition]] $\Pi_i$ of $\Omega$, and $\Pi_i(\omega)$ is the cell that contains $\omega$. At the state $\omega$ player $i$ learns $\Pi_i(\omega)$ and nothing more. So she cannot tell apart two states in the same cell. An event is a subset of $\Omega$.
+Let $\Omega$ be a finite set of *states*, with a probability $p$ on $\Omega$, the common prior. Each player $i$ has a partition $\Pi_i$ of $\Omega$, and $\Pi_i(\omega)$ is the cell that contains $\omega$. At the state $\omega$ player $i$ learns $\Pi_i(\omega)$ and nothing more. So she cannot tell apart two states in the same cell. An event is a subset of $\Omega$.
 
 A finite Bayesian game is a model of this kind. Take $\Omega = T$, the prior $p$, and let $\Pi_i$ be the partition of $T$ by the type of player $i$, whose cells are the sets $\{t_i\} \times T_{-i}$. Conversely, in a model $(\Omega, p, \Pi_1, \dots, \Pi_n)$ the cell $\Pi_i(\omega)$ can serve as the type of player $i$ at $\omega$.
 
 ::: definition def:bayg-knowledge (Knowledge operator) {lean="none: no Lean tie is planned"}
 The **knowledge operator** of player $i$ maps an event $E$ to the event
 $$ K_i(E) = \{ \omega \in \Omega : \Pi_i(\omega) \subseteq E \} . $$
-At the state $\omega$ player $i$ **knows** $E$ if $\omega \in K_i(E)$.
+At the state $\omega$ player $i$ *knows* $E$ if $\omega \in K_i(E)$.
 :::
 
 So $K_i(E)$ is the union of the cells of $\Pi_i$ that lie inside $E$. Player $i$ knows $E$ at $\omega$ when every state that she cannot tell apart from $\omega$ is in $E$.
@@ -40,7 +40,7 @@ Part 1 says that what is known is true, part 3 that a player knows what she know
 
 An event is common knowledge when all players know it, all know that all know it, and so on without end. Let $K(E) = K_1(E) \cap \dots \cap K_n(E)$, the event that everybody knows $E$, and let $K^m$ be the $m$-fold composition of $K$. There is a second description through one partition.
 
-Call two states $\omega$ and $\omega'$ **connected** if there is a chain $\omega = \omega_0, \omega_1, \dots, \omega_k = \omega'$ in which each pair $\omega_{j - 1}, \omega_j$ lies in one cell of some $\Pi_i$. Connection is an equivalence relation: a chain can be reversed, and two chains can be joined. Its classes form a partition $\mathcal{M}$ of $\Omega$, the **meet** of $\Pi_1, \dots, \Pi_n$, and $\mathcal{M}(\omega)$ is the class of $\omega$.
+Call two states $\omega$ and $\omega'$ *connected* if there is a chain $\omega = \omega_0, \omega_1, \dots, \omega_k = \omega'$ in which each pair $\omega_{j - 1}, \omega_j$ lies in one cell of some $\Pi_i$. Connection is an equivalence relation: a chain can be reversed, and two chains can be joined. Its classes form a partition $\mathcal{M}$ of $\Omega$, the *meet* of $\Pi_1, \dots, \Pi_n$, and $\mathcal{M}(\omega)$ is the class of $\omega$.
 
 Each cell of $\Pi_i$ lies inside one class, since its states are connected by chains of length $1$. So each class of $\mathcal{M}$ is a union of cells of each $\Pi_i$. Conversely, let $\mathcal{Q}$ be a partition whose cells are unions of cells of each $\Pi_i$. Then the two states of each link of a chain lie in one cell of $\mathcal{Q}$, so a whole chain does, and $\mathcal{M}(\omega) \subseteq \mathcal{Q}(\omega)$. So the meet is the finest partition that is coarser than each $\Pi_i$: the finest common coarsening.
 
@@ -72,7 +72,7 @@ The nine states of @ex:bayg-nine-states in a $3 \times 3$ grid. Left: the partit
 
 ## Agreeing to disagree
 
-From now on there are two players. For an event $E$ and a state $\omega$ with $p(\Pi_i(\omega)) > 0$, the **posterior** of player $i$ at $\omega$ is $q_i(\omega) = \mathbb{P}(E \mid \Pi_i(\omega))$. The posterior is constant on each cell of $\Pi_i$. We say that at $\omega$ it is **common knowledge that the posterior of player $i$ is $q_i$** if $q_i(\omega') = q_i$ for every $\omega' \in \mathcal{M}(\omega)$ with $p(\Pi_i(\omega')) > 0$. If $p$ gives every state a positive probability, this says that the event $\{\omega' : q_i(\omega') = q_i\}$ is common knowledge at $\omega$ in the sense of @def:bayg-common-knowledge.
+From now on there are two players. For an event $E$ and a state $\omega$ with $p(\Pi_i(\omega)) > 0$, the *posterior* of player $i$ at $\omega$ is $q_i(\omega) = \mathbb{P}(E \mid \Pi_i(\omega))$. The posterior is constant on each cell of $\Pi_i$. We say that at $\omega$ it is **common knowledge that the posterior of player $i$ is $q_i$** if $q_i(\omega') = q_i$ for every $\omega' \in \mathcal{M}(\omega)$ with $p(\Pi_i(\omega')) > 0$. If $p$ gives every state a positive probability, this says that the event $\{\omega' : q_i(\omega') = q_i\}$ is common knowledge at $\omega$ in the sense of @def:bayg-common-knowledge.
 
 ::: lemma lem:bayg-averaging (Averaging over a partition) {lean="none: the Lean proof is exercise exr:bayg-lean-averaging"}
 Let $C_1, \dots, C_r$ be disjoint events with the union $M$, let $p(M) > 0$, and let $E$ be an event with $\mathbb{P}(E \mid C_j) = q$ for every $j$ with $p(C_j) > 0$. Then $\mathbb{P}(E \mid M) = q$.

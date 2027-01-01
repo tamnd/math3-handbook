@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: answer chk:bayg-next
-1. The existence theorem @prop:bayg-existence. The chapter found equilibria with infinitely many types by hand in the auctions of @sec:bayg-second-price and @sec:bayg-first-price, in the game with shocks of @sec:bayg-purification and in the global game of @sec:bayg-global-games.
+1. The existence result, @prop:bayg-existence. The chapter found equilibria with infinitely many types by hand in the auctions of @sec:bayg-second-price and @sec:bayg-first-price, in the game with shocks of @sec:bayg-purification and in the global game of @sec:bayg-global-games.
 2. The common prior.
 :::
 

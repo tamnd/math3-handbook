@@ -7,10 +7,17 @@ In the games so far the players move at the same time, so nobody learns from the
 ## The game and its equilibria
 
 ::: definition def:bayg-signaling-game (Signaling game) {lean="none: no Lean tie is planned"}
-A **signaling game** has two players, a sender $S$ and a receiver $R$, and consists of a finite set $T$ of types of the sender with a prior $p$ on $T$, where $p(t) > 0$ for all $t$; a nonempty set $M$ of messages; a nonempty set $A$ of actions of the receiver; and payoff functions $u_S, u_R : T \times M \times A \to \mathbb{R}$. Nature draws the type $t$ with the law $p$ and tells it to the sender. The sender chooses a message $m \in M$. The receiver sees $m$, but not $t$, and chooses an action $a \in A$. The payoffs are $u_S(t, m, a)$ and $u_R(t, m, a)$.
+A **signaling game** has two players, a sender $S$ and a receiver $R$. It consists of
+
+1. a finite set $T$ of types of the sender with a prior $p$ on $T$, where $p(t) > 0$ for all $t$;
+2. a nonempty set $M$ of messages;
+3. a nonempty set $A$ of actions of the receiver;
+4. payoff functions $u_S, u_R : T \times M \times A \to \mathbb{R}$.
+
+Nature draws the type $t$ with the law $p$ and tells it to the sender. The sender chooses a message $m \in M$. The receiver sees $m$, but not $t$, and chooses an action $a \in A$. The payoffs are $u_S(t, m, a)$ and $u_R(t, m, a)$.
 :::
 
-A pure strategy of the sender is a map $m : T \to M$, and a pure strategy of the receiver is a map $a : M \to A$: the receiver answers each message, including the messages that the sender does not use. What the receiver believes after a message is part of the equilibrium. A **belief system** is a map $\mu$ that gives each message $m$ a probability vector $\mu(\cdot \mid m)$ on $T$. A message is **on the path** of a sender strategy if some type sends it, and **off the path** otherwise.
+A pure strategy of the sender is a map $m : T \to M$, and a pure strategy of the receiver is a map $a : M \to A$: the receiver answers each message, including the messages that the sender does not use. What the receiver believes after a message is part of the equilibrium. A *belief system* is a map $\mu$ that gives each message $m$ a probability vector $\mu(\cdot \mid m)$ on $T$. A message is *on the path* of a sender strategy if some type sends it, and *off the path* otherwise.
 
 ::: definition def:bayg-perfect-bayesian-equilibrium (Perfect Bayesian equilibrium) {lean="none: no Lean tie is planned"}
 A **perfect Bayesian equilibrium** in pure strategies of a signaling game is a triple $(m, a, \mu)$ of a sender strategy, a receiver strategy and a belief system such that:
@@ -20,7 +27,7 @@ A **perfect Bayesian equilibrium** in pure strategies of a signaling game is a t
 3. the beliefs on the path come from Bayes's rule: if $m'$ is on the path, then $\mu(t \mid m') = p(t) / \sum_{t' : \, m(t') = m'} p(t')$ for the types with $m(t) = m'$, and $\mu(t \mid m') = 0$ for the others.
 :::
 
-Part 3 is Bayes's rule (@thm:bayes) for the event that the message $m'$ was sent. Off the path the rule gives no answer, since the event has probability $0$, and the definition allows every belief there. Part 2 asks the receiver to best-respond also off the path, to some belief: without it she could threaten an answer that she would never carry out. Chapter 5 treats the general notions for games in extensive form; the definition above is all this section needs. An equilibrium is **separating** if different types send different messages, and **pooling** if all types send the same message. With two types every pure sender strategy is one of the two.
+Part 3 is Bayes's rule (@thm:bayes) for the event that the message $m'$ was sent. Off the path the rule gives no answer, since the event has probability $0$, and the definition allows every belief there. Part 2 asks the receiver to best-respond also off the path, to some belief: without it she could threaten an answer that she would never carry out. Chapter 5 treats the general notions for games in extensive form; the definition above is all this section needs. An equilibrium is a **separating equilibrium** if different types send different messages, and a **pooling equilibrium** if all types send the same message. With two types every pure sender strategy is one of the two.
 
 ## Education as a signal
 
@@ -45,17 +52,17 @@ Part 1. Let $e_1 \ne e_2$. By Bayes's rule $\mu(e_1) = 0$ and $\mu(e_2) = 1$, so
 Part 2. Let $e_1 = e_2 = e_p$. By Bayes's rule $\mu(e_p) = \frac12$, so the wage is $\frac32$. If $e_p > \frac12$, the type $1$ could choose $0$ and get at least $1 > \frac32 - e_p$; so $e_p \le \frac12$. Conversely, let $e_p \in [0, \frac12]$ and $\mu(e) = 0$ off the path. A type $\theta$ that deviates to $e \ne e_p$ gets $1 - e/\theta \le 1$, while it gets $\frac32 - e_p/\theta \ge \frac32 - e_p \ge 1$ in the equilibrium. So no type gains, and the triple is an equilibrium.
 :::
 
+So the game has a continuum of equilibria, and @fig:bayg-signaling draws both families. In the separating equilibria the able worker spends on education only to show her type: she pays $e^*/2 \ge \frac12$ for a signal that does not raise her productivity. The pooling equilibria are supported by pessimistic beliefs: an employer who sees an unexpected level of education assumes the worker is of the type $1$.
+
 ::: figure fig:bayg-signaling {fig=c21-bayg-signaling width=0.9}
 The job market in the plane of education $e$ and wage $w$. The wage levels $1$, $\frac32$ and $2$ are dashed. Left: the separating equilibria; the indifference lines of the type $1$ through $(0, 1)$ and of the type $2$ through $(0, 1)$ meet the wage $2$ at $e = 1$ and $e = 2$, and the segment between them holds the possible levels $e^*$. Right: the pooling equilibria, with the levels $e_p \in [0, \frac12]$ on the wage $\frac32$, cut off by the indifference line of the type $1$ through $(0, 1)$.
 :::
-
-So the game has a continuum of equilibria, and @fig:bayg-signaling draws both families. In the separating equilibria the able worker spends on education only to show her type: she pays $e^*/2 \ge \frac12$ for a signal that does not raise her productivity. The pooling equilibria are supported by pessimistic beliefs: an employer who sees an unexpected level of education assumes the worker is of the type $1$.
 
 ## Beliefs off the path
 
 The beliefs $\mu = 0$ off the path can be unreasonable. Take the separating equilibrium with $e^* = 2$ and a level $e \in (1, 2)$. Even with the best wage $2$, the type $1$ would get $2 - e < 1$ from $e$, less than her equilibrium payoff. So the type $1$ never gains from $e$, whatever the employer believes, and an employer who sees $e$ should conclude that the worker is of the type $2$. Cho and Kreps turned this argument into a test [@chokreps1987]; we did not open their paper, and we give the test in the form for two types that we use.
 
-A message $e$ off the path is **equilibrium-dominated** for a type if the type gets less from $e$ than in the equilibrium for every belief of the receiver. An equilibrium with two types passes the **intuitive criterion** if there is no off-path message $e$ with the following two properties: $e$ is equilibrium-dominated for one type and not for the other, and the type for which it is not equilibrium-dominated gains from $e$ when the receiver puts the probability $1$ on this type.
+A message $e$ off the path is *equilibrium-dominated* for a type if the type gets less from $e$ than in the equilibrium for every belief of the receiver. An equilibrium with two types passes the *intuitive criterion* if there is no off-path message $e$ with the following two properties: $e$ is equilibrium-dominated for one type and not for the other, and the type for which it is not equilibrium-dominated gains from $e$ when the receiver puts the probability $1$ on this type.
 
 ::: proposition prop:bayg-intuitive (The intuitive criterion selects one equilibrium) {lean="none: no Lean tie is planned"}
 Among the separating equilibria of @prop:bayg-spence, only the one with $e^* = 1$ passes the intuitive criterion, with any off-path beliefs that complete it.

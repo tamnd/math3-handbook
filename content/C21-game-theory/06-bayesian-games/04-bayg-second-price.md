@@ -6,15 +6,15 @@ From now on until @sec:bayg-purification the types are values in an interval, so
 
 ## The model
 
-There are $n \ge 2$ bidders. The value $v_i$ of bidder $i$ for the object is her type. The values are independent, each with the same distribution function $F$ on $[0, 1]$, and bidder $i$ knows $v_i$ and $F$ but not the other values. The values are **private**: the value of bidder $i$ does not depend on the information of the others. Each bidder submits a bid $b_i \ge 0$. The highest bid wins; if several bids tie for the highest, the winner is drawn uniformly among them. The winner pays a price, the others pay nothing, and the payoff of the winner is her value minus the price.
+There are $n \ge 2$ bidders. The value $v_i$ of bidder $i$ for the object is her type. The values are independent, each with the same distribution function $F$ on $[0, 1]$, and bidder $i$ knows $v_i$ and $F$ but not the other values. The values are *private*: the value of bidder $i$ does not depend on the information of the others. Each bidder submits a bid $b_i \ge 0$. The highest bid wins; if several bids tie for the highest, the winner is drawn uniformly among them. The winner pays a price, the others pay nothing, and the payoff of the winner is her value minus the price.
 
-A strategy of bidder $i$ is a bid function $\beta_i : [0, 1] \to [0, \infty)$. For the auctions we use @prop:bayg-interim as the definition of equilibrium: a profile $(\beta_1, \dots, \beta_n)$ is a Bayes-Nash equilibrium if for every bidder $i$ and every value $v_i$, the bid $\beta_i(v_i)$ maximizes her expected payoff, where the expectation is over the values of the other bidders, who follow their bid functions. All the bid functions in this chapter are monotone, so the expectations are well defined.
+A strategy of bidder $i$ is a bid function $\beta_i : [0, 1] \to [0, \infty)$. For the auctions we use @prop:bayg-interim as the definition of equilibrium: a profile $(\beta_1, \dots, \beta_n)$ is a Bayes-Nash equilibrium if for every bidder $i$ and every value $v_i$, the bid $\beta_i(v_i)$ maximizes her expected payoff. The expectation is over the values of the other bidders, who follow their bid functions. All the bid functions in this chapter are monotone, so the expectations are well defined.
 
 ::: definition def:bayg-second-price (Second-price auction) {lean="none: no Lean tie is planned"}
 In the **second-price auction** the highest bidder wins and pays the highest of the other bids.
 :::
 
-It is also called the Vickrey auction, after the paper of Vickrey of 1961 on auctions and competitive sealed tenders [@vickrey1961]. A bid $b_i$ **weakly dominates** a bid $b_i'$ for the value $v_i$ if it gives at least the same payoff against every profile $b_{-i}$ of the other bids, and a larger payoff against some profile. A bid is **weakly dominant** if it weakly dominates every other bid.
+It is also called the Vickrey auction, after the paper of Vickrey of 1961 on auctions and competitive sealed tenders [@vickrey1961]. A bid $b_i$ *weakly dominates* a bid $b_i'$ for the value $v_i$ if it gives at least the same payoff against every profile $b_{-i}$ of the other bids, and a larger payoff against some profile. A bid is *weakly dominant* if it weakly dominates every other bid.
 
 ::: proposition prop:bayg-second-price (Truthful bidding) {lean="none: no Lean tie is planned"}
 In the second-price auction, for every bidder and every value $v_i$, the bid $b_i = v_i$ is weakly dominant. So bidding the value is a Bayes-Nash equilibrium, for every distribution $F$.

@@ -9,7 +9,7 @@ This section gives the model of the chapter. A game with private information bec
 ::: definition def:bayg-bayesian-game (Bayesian game) {lean="none: Mathlib has no games with private information"}
 A finite **Bayesian game** consists of a finite set $N = \{1, \dots, n\}$ of players and, for each player $i$,
 
-1. a finite nonempty set $T_i$, whose elements are the **types** of player $i$;
+1. a finite nonempty set $T_i$, whose elements are the types of player $i$ (each element is a **type of a player**, here of player $i$);
 2. a finite nonempty set $A_i$ of actions;
 3. a payoff function $u_i : A \times T \to \mathbb{R}$, where $A = A_1 \times \dots \times A_n$ and $T = T_1 \times \dots \times T_n$;
 
@@ -20,9 +20,9 @@ The story is this. A profile $t = (t_1, \dots, t_n)$ is drawn with the law $p$. 
 $$ p(t_{-i} \mid t_i) = \frac{p(t_i, t_{-i})}{p_i(t_i)} . $$ {#eq:bayg-belief}
 The word "common" carries the main assumption: the beliefs of all types of all players come from one law $p$ by conditioning. @exr:bayg-no-common-prior shows what fails without it. A type $t_i$ with $p_i(t_i) = 0$ has no belief by @eq:bayg-belief; we shall see that it plays no role. If $|T_i| = 1$ for every $i$, the Bayesian game is a game in strategic form.
 
-A **pure strategy** of player $i$ is a map $s_i : T_i \to A_i$. A (behavior) **strategy** is a map $\sigma_i$ that gives each type $t_i$ a [[matrix-game|mixed strategy]] $\sigma_i(t_i) \in \Delta(A_i)$. For a profile $\sigma = (\sigma_1, \dots, \sigma_n)$ we write $\sigma(t) = (\sigma_1(t_1), \dots, \sigma_n(t_n))$, a mixed profile of the game with the payoffs $u_i(\cdot, t)$, and $u_i(\sigma(t), t)$ is its mixed payoff @eq:sgam-mixed-payoff. The **ex ante payoff** of player $i$ is the mean over the types:
+A *pure strategy* of player $i$ is a map $s_i : T_i \to A_i$. A (behavior) *strategy* is a map $\sigma_i$ that gives each type $t_i$ a [[matrix-game|mixed strategy]] $\sigma_i(t_i) \in \Delta(A_i)$. For a profile $\sigma = (\sigma_1, \dots, \sigma_n)$ we write $\sigma(t) = (\sigma_1(t_1), \dots, \sigma_n(t_n))$, a mixed profile of the game with the payoffs $u_i(\cdot, t)$, and $u_i(\sigma(t), t)$ is its mixed payoff @eq:sgam-mixed-payoff. The *ex ante payoff* of player $i$ is the mean over the types:
 $$ U_i(\sigma) = \sum_{t \in T} p(t) \, u_i(\sigma(t), t) . $$ {#eq:bayg-ex-ante}
-For a type $t_i$ with $p_i(t_i) > 0$ and a mixed strategy $\alpha \in \Delta(A_i)$, the **interim payoff** of playing $\alpha$ against $\sigma_{-i}$ is
+For a type $t_i$ with $p_i(t_i) > 0$ and a mixed strategy $\alpha \in \Delta(A_i)$, the *interim payoff* of playing $\alpha$ against $\sigma_{-i}$ is
 $$ V_i(\alpha, \sigma_{-i} \mid t_i) = \sum_{t_{-i}} p(t_{-i} \mid t_i) \, u_i\bigl(\alpha, \sigma_{-i}(t_{-i}), t\bigr) . $$ {#eq:bayg-interim}
 Group the terms of @eq:bayg-ex-ante by the type of player $i$. The terms with $p_i(t_i) = 0$ vanish, and the others give
 $$ U_i(\sigma) = \sum_{t_i : \, p_i(t_i) > 0} p_i(t_i) \, V_i\bigl(\sigma_i(t_i), \sigma_{-i} \mid t_i\bigr) . $$ {#eq:bayg-ex-ante-interim}
@@ -49,7 +49,7 @@ By @prop:sgam-multilinear, part 4, applied to the game with payoffs $V_i(\cdot, 
 
 ## Existence
 
-The proof of existence turns each type into a player of its own. The **agent form** of a finite Bayesian game is the game in strategic form with the players $(i, t_i)$ for $i \in N$ and $t_i \in T_i$. The player $(i, t_i)$ has the pure strategies $A_i$, and if the profile of actions is $a = (a_{j, t_j})$, it gets
+The proof of existence turns each type into a player of its own. The *agent form* of a finite Bayesian game is the game in strategic form with the players $(i, t_i)$ for $i \in N$ and $t_i \in T_i$. The player $(i, t_i)$ has the pure strategies $A_i$, and if the profile of actions is $a = (a_{j, t_j})$, it gets
 $$ w_{i, t_i}(a) = \sum_{t_{-i}} p(t_i, t_{-i}) \, u_i\bigl(a_{1, t_1}, \dots, a_{n, t_n}, t\bigr) , $$
 where the profile inside $u_i$ uses the action of the agent $(j, t_j)$ for each $j$, with $t_i$ fixed and $t_{-i}$ running over the sum. A mixed profile of the agent form is the same thing as a strategy profile $\sigma$ of the Bayesian game: the agent $(j, t_j)$ plays $\sigma_j(t_j)$.
 
@@ -63,7 +63,7 @@ $$ w_{i, t_i}(\alpha, \sigma_{-(i, t_i)}) = \sum_{t_{-i}} p(t_i, t_{-i}) \, u_i\
 If $p_i(t_i) > 0$, this equals $p_i(t_i) V_i(\alpha, \sigma_{-i} \mid t_i)$ by @eq:bayg-belief. The agent maximizes it at $\alpha = \sigma_i(t_i)$, so $\sigma_i(t_i)$ maximizes $V_i(\cdot, \sigma_{-i} \mid t_i)$. By @prop:bayg-interim, $\sigma$ is a Bayes-Nash equilibrium.
 :::
 
-A Bayesian game also has an **ex ante form**: the game in strategic form whose pure strategies are the maps $s_i : T_i \to A_i$ and whose payoffs are @eq:bayg-ex-ante. It has $|A_i|^{|T_i|}$ pure strategies for player $i$, far more than the agent form has players. A mixed strategy $x_i$ of the ex ante form gives a behavior strategy: the type $t_i$ plays $a$ with the probability $\sigma_i(t_i)(a) = \sum x_i(s_i)$, summed over the maps with $s_i(t_i) = a$. For a fixed $t$, the actions $s_1(t_1), \dots, s_n(t_n)$ of independently drawn maps have the laws $\sigma_1(t_1), \dots, \sigma_n(t_n)$ and are independent, so the two strategies give every player the same ex ante payoff. So an equilibrium of the ex ante form gives a Bayes-Nash equilibrium.
+A Bayesian game also has an *ex ante form*: the game in strategic form whose pure strategies are the maps $s_i : T_i \to A_i$ and whose payoffs are @eq:bayg-ex-ante. It has $|A_i|^{|T_i|}$ pure strategies for player $i$, far more than the agent form has players. A mixed strategy $x_i$ of the ex ante form gives a behavior strategy: the type $t_i$ plays $a$ with the probability $\sigma_i(t_i)(a) = \sum x_i(s_i)$, summed over the maps with $s_i(t_i) = a$. For a fixed $t$, the actions $s_1(t_1), \dots, s_n(t_n)$ of independently drawn maps have the laws $\sigma_1(t_1), \dots, \sigma_n(t_n)$ and are independent, so the two strategies give every player the same ex ante payoff. So an equilibrium of the ex ante form gives a Bayes-Nash equilibrium.
 
 ::: example ex:bayg-two-types (A game with two types)
 Player $1$ chooses $T$ or $B$, and player $2$ chooses $L$ or $R$. Player $1$ has one type. Player $2$ has the type $x$ or the type $y$, each with the probability $\frac12$, and only she knows which. The payoffs are
