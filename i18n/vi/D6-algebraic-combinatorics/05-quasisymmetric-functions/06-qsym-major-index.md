@@ -10,7 +10,7 @@ Phần mở đầu đếm các cách điền theo tổng các số trong ô, v�
 
 ## Phép đặc biệt hóa chính
 
-Ta dùng ký hiệu q-Pochhammer $(q)_n = (q; q)_n = (1 - q)(1 - q^2) \cdots (1 - q^n)$ của @eq:ptid-q-pochhammer. Với $f \in \operatorname{QSym}$, ta viết $f(1, q, q^2, \dots)$ cho chuỗi lũy thừa nhận được từ $x_i = q^{i-1}$. Mỗi lũy thừa của $q$ đến từ hữu hạn đơn thức, vì $x_i$ với $i > m + 1$ chỉ cho các lũy thừa lớn hơn $q^m$. Ánh xạ $f \mapsto f(1, q, q^2, \dots)$ là một đồng cấu vành, vì nó thay các biến bằng các giá trị, như trong @def:symf-principal cho $\Lambda$.
+Ta dùng ký hiệu $q$-Pochhammer $(q)_n = (q; q)_n = (1 - q)(1 - q^2) \cdots (1 - q^n)$ của @eq:ptid-q-pochhammer. Với $f \in \operatorname{QSym}$, ta viết $f(1, q, q^2, \dots)$ cho chuỗi lũy thừa nhận được từ $x_i = q^{i-1}$. Mỗi lũy thừa của $q$ đến từ hữu hạn đơn thức, vì $x_i$ với $i > m + 1$ chỉ cho các lũy thừa lớn hơn $q^m$. Ánh xạ $f \mapsto f(1, q, q^2, \dots)$ là một đồng cấu vành, vì nó thay các biến bằng các giá trị, như trong @def:symf-principal cho $\Lambda$.
 
 ::: proposition prop:qsym-principal (Phép đặc biệt hóa chính của F) {lean="none: Mathlib không có hàm tựa đối xứng"}
 Cho $n \ge 0$ và $D \subseteq \{1, \dots, n - 1\}$. Trong $\mathbb{Z}[\![q]\!]$,
@@ -36,7 +36,7 @@ Với tập sắp thứ tự $V$ và cách gán nhãn tự nhiên, các từ là
 
 Với $T \in \operatorname{SYT}(\lambda/\mu)$ có $n$ ô, chỉ số chính là $\operatorname{maj}(T) = \sum_{j \in \operatorname{Des}(T)} j$, như với các hoán vị trong @def:pst-major-index. Ta cũng đặt $\operatorname{comaj}(T) = \sum_{j \in \operatorname{Des}(T)} (n - j)$. Hai thống kê này khác nhau trên từng bảng Young riêng lẻ. Bảng Young với các hàng $1\,2 \mid 3$ có tập điểm giảm $\{2\}$, nên $\operatorname{maj} = 2$ và $\operatorname{comaj} = 1$. Bảng Young với các hàng $1\,3 \mid 2$ có $\operatorname{maj} = 1$ và $\operatorname{comaj} = 2$. Hai tổng theo hình dạng $(2, 1)$ bằng nhau, và cả hai đều là $q + q^2$. Định lý tiếp theo chỉ ra rằng điều này đúng với mọi hình dạng.
 
-Ta viết $[m] = [m]_q$ cho q-số nguyên của @def:qan-q-integer và $[n]!$ cho q-giai thừa của @def:qan-q-factorial. Như trong @cor:schf-stable-hook, $h(c)$ là độ dài móc của ô $c$, và $n(\lambda) = \sum_i (i - 1) \lambda_i$.
+Ta viết $[m] = [m]_q$ cho $q$-số nguyên của @def:qan-q-integer và $[n]!$ cho $q$-giai thừa của @def:qan-q-factorial. Như trong @cor:schf-stable-hook, $h(c)$ là độ dài móc của ô $c$, và $n(\lambda) = \sum_i (i - 1) \lambda_i$.
 
 ::: theorem thm:qsym-major-hook (Chỉ số chính và các móc) {lean="none: Mathlib không có vành các hàm đối xứng theo vô hạn biến"}
 Cho $\lambda$ là một phân hoạch của $n$. Khi đó
