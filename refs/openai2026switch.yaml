@@ -1,0 +1,11 @@
+key: openai2026switch
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Polynomial mixing of the switch chain for every graphical degree sequence
+series: Preprint of September 25, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Polynomial-Mixing-of-the-Switch-Chain-for-Every-Graphical-Degree-Sequence-September-25-2026/main.pdf
+open: true
+note: Claims that a lazy switch chain on the simple graphs with a given graphical degree sequence on n vertices has mixing time at most 2n^8 at the distance 1/4, and an exact sampler. Not refereed.

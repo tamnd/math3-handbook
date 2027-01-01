@@ -1,0 +1,11 @@
+key: openai2026matroids
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: Approximate counting of common bases of two matroids
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Approximate-counting-of-common-bases-of-two-matroids-September-23-2026/main.pdf
+open: true
+note: Claims a fully polynomial randomized approximation scheme for the number of common bases of two matroids given by independence oracles. Not refereed.

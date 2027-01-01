@@ -1,0 +1,5 @@
+title: "Canonical paths and the matching chain"
+budget: 34
+concepts: [dirichlet-form-chain, canonical-path, path-congestion, monomer-dimer-model, jerrum-sinclair-chain, near-perfect-matching, broder-chain]
+figures: [d15-canp-cube, d15-canp-paths, d15-canp-moves, d15-canp-symmetric-difference, d15-canp-encoding, d15-canp-near-perfect, d15-canp-ratio]
+sources: [jerrum2003, jerrumsinclair1989, sinclair1992, diaconisstroock1991, broder1986, chenetal2025, anarietal2019, anarietal2024, openai2026matroids, openai2026polymatroid, openai2026switch, chenliu2026, mathlib2026]

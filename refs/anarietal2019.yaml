@@ -1,0 +1,12 @@
+key: anarietal2019
+type: inproceedings
+authors: [Nima Anari, Kuikui Liu, Shayan Oveis Gharan, Cynthia Vinzant]
+title: "Log-concave polynomials II: high-dimensional walks and an FPRAS for counting bases of a matroid"
+booktitle: Proceedings of the 51st Annual ACM SIGACT Symposium on Theory of Computing (STOC 2019)
+publisher: ACM
+year: 2019
+pages: 1-12
+doi: 10.1145/3313276.3316385
+arxiv: "1811.01816"
+open: true
+note: Proves the conjecture of Mihail and Vazirani that the bases graph of a matroid has edge expansion at least 1, and gives a scheme for the number of bases. We read the abstract only.

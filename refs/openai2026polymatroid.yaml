@@ -1,0 +1,11 @@
+key: openai2026polymatroid
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: An FPRAS for common integer polymatroid bases with binary capacities
+series: Preprint of October 5, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/An-FPRAS-for-Common-Integer-Polymatroid-Bases-with-Binary-Capacities-October-5-2026/polymatroid-fpras.pdf
+open: true
+note: Claims a fully polynomial randomized approximation scheme for the common integer bases of two polymatroids with capacities written in binary. Not refereed.

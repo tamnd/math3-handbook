@@ -2015,6 +2015,8 @@ symbols:
         meaning: 'the growth rate \ln \lambda, or the root of the continuous Euler-Lotka equation'
       - scope: C23/04-sir-model
         meaning: 'the recovered fraction, and later the growth rate at the start'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the number of the steps of the sequence of activities'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -2711,6 +2713,9 @@ symbols:
         meaning: 'the graph of a morphism u of S-schemes, as a morphism X to X x_S Y'
       - scope: G16/04-lagrangian-submanifolds
         meaning: 'the graph of a 1-form \alpha on Q in the cotangent bundle of Q, as \Gamma_\alpha'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the canonical path from the state $x$ to the state $y$, as $\Gamma_{xy}$'
+        concept: canonical-path
   - latex: '. \circ .'
     meaning: the composite of two functions, first the right one and then the left one
     concept: composition
@@ -3777,6 +3782,8 @@ symbols:
         meaning: the Hermitian matrix H_theta = (e^{-i theta} A + e^{i theta} A^*)/2 of a matrix A and an angle theta
       - scope: A17/02-weyl-inequalities
         meaning: 'the real vector space of the Hermitian n by n matrices, as H_n'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the graph with a vertex $u$, a chain of $k$ hexagons and a vertex $v$, as $H_k$'
   # D1 Discrete Mathematics, Chapter 16
   - latex: '\Omega(.)'
     meaning: a sequence that is at least a positive constant times the absolute value of g(n) for all large n
@@ -3907,6 +3914,9 @@ symbols:
         concept: collapsing-function
       - scope: F10
         meaning: 'the object of truth values; for presheaves, the presheaf of sieves'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the set $\mathcal{M}_n \cup \mathcal{M}_{n-1}$ of the states of the Broder chain'
+        concept: broder-chain
   - latex: '\mathcal{F}'
     meaning: a σ-algebra on the sample space, the family of events
     concept: sigma-algebra
@@ -6775,6 +6785,9 @@ symbols:
       - scope: D15/09-markov-chain-monte-carlo
         meaning: 'the partition function of the hardcore model, the sum of $\lambda^{\lvert J \rvert}$ over the independent sets $J$, as $Z(\lambda)$'
         concept: hardcore-model
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the partition function $\sum_k m_k \lambda^k$ of the monomer-dimer model, as $Z(\lambda)$'
+        concept: monomer-dimer-model
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -7797,6 +7810,8 @@ symbols:
         meaning: 'the left unit map of a monoidal category, from $I \otimes A$ to $A$'
       - scope: D9/08-sharp-thresholds
         meaning: 'the smaller of p_c(A) and 1 - p_c(A) for an up-set A, as \lambda_c'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the $i$-th largest eigenvalue of a transition matrix, and in the section on counting the $i$-th activity of a sequence from $0$ to $\lambda^*$, as $\lambda_i$'
   - latex: '\mu_{.}'
     meaning: the i-th smallest eigenvalue of the Laplacian matrix of a graph, as mu_i
     concept: graph-spectrum
@@ -9068,6 +9083,8 @@ symbols:
         meaning: 'the set of keys with the answer "yes" for the string w, as Q(w)'
       - scope: A18/04-goldie-theorem
         meaning: 'the ring of left fractions of a semiprime left Goldie ring R with respect to its regular elements, as Q(R)'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the flow $\pi(x) P(x, y)$ of a chain from $x$ to $y$ in the stationary state, as $Q(x, y)$, and the flow of a transition $t$, as $Q(t)$'
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -13289,6 +13306,9 @@ symbols:
         meaning: the conditional mean of the state in the Kalman filter
       - scope: C13/05-quasi-monte-carlo
         meaning: 'the integers of the Sobol'' recurrence, with $v_k = m_k/2^k$'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the number of the matchings with $k$ edges of a graph'
+        concept: matching
   - latex: 'v_k'
     meaning: the mean with exponential weights of the squares of the gradients in Adam
     concept: adam-method
@@ -14492,6 +14512,9 @@ symbols:
         meaning: 'the dilution rate of a chemostat'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the ratio $m_{n-1}/m_n$ of the numbers of near-perfect and perfect matchings'
+        concept: near-perfect-matching
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14579,6 +14602,9 @@ symbols:
         meaning: 'the Zaremba index of a lattice rule in two dimensions'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the exponent \ln(1/p_1)/\ln(1/p_2) of a locality-sensitive family'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the congestion of a canonical path system'
+        concept: path-congestion
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -14783,6 +14809,8 @@ symbols:
         meaning: 'a permutation of a geometric lattice with x \vee \tau(x) = \hat{1} for each x'
       - scope: C23/01-single-population
         meaning: 'the delay of a delay equation'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the number $1$ if the transition is a slide on a cycle for the pair, and $0$ else'
   # P4 Stochastic Processes, Chapter 1
   - latex: 'E^T'
     meaning: the set of all functions from T to E
@@ -14879,6 +14907,9 @@ symbols:
         concept: stochastic-exponential
       - scope: D15/05-random-walks-electrical
         meaning: 'the energy of a flow $\theta$'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the Dirichlet form of a chain at the function $f$, half the mean squared change of $f$ in one stationary step, as $\mathcal{E}(f)$'
+        concept: dirichlet-form-chain
   # C5 Data Analysis, Chapter 1
   - latex: 'D_s'
     meaning: the diagonal matrix of the column standard deviations of a data matrix
@@ -15497,6 +15528,9 @@ symbols:
       - scope: F8/01-structures-theories
         meaning: 'the map that sends a tuple to its class a/E for a definable equivalence relation E, as \pi_E'
         concept: imaginary-element
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the law of the monomer-dimer model with the activity $\lambda$ on the matchings of a graph, as $\pi_\lambda$'
+        concept: monomer-dimer-model
   - latex: '\ell_c(.)'
     meaning: the complete-data log-likelihood of the data and the latent variables
     concept: complete-data-likelihood
@@ -15932,6 +15966,9 @@ symbols:
         meaning: 'the latus rectum of a conic, the parameter of its symptom'
       - scope: C23/03-structured-populations
         meaning: 'the survival function: \ell(a) is the chance that a newborn lives to the age a'
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the largest length of a path of a canonical path system'
+        concept: canonical-path
   - latex: 'k'
     meaning: the constant of the Kepler potential U(r) = -k/r, k = G m_0 m for a planet
     concept: kepler-problem
@@ -17032,6 +17069,9 @@ symbols:
         meaning: 'the outer Minkowski content of a compact set A, as \mathcal{M}(A)'
       - scope: D15/10-counting-and-sampling
         meaning: 'the set of the matchings of the graph $G$, the empty matching included, as $\mathcal{M}(G)$'
+        concept: matching
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the set of the matchings of the graph $G$, the empty matching included, as $\mathcal{M}(G)$; the set of the near-perfect matchings with the holes $u$ and $v$, as $\mathcal{M}(u, v)$'
         concept: matching
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
@@ -21332,6 +21372,9 @@ symbols:
   - latex: '\eta_{.}(.)'
     meaning: 'the loss for each letter against models of order $k$'
     volume: P5
+    local:
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the encoding of the pair $(I, F)$ of matchings at the transition $t$, again a matching, as $\eta_t(I, F)$'
   # P5 Information Theory, Chapter 7
   - latex: 'W^n'
     meaning: 'the channel for words of length n, n uses of the channel W without memory'
@@ -26168,4 +26211,17 @@ symbols:
   - latex: '\tilde{p}'
     meaning: 'the estimated probability of a path of the tree of self-reducibility'
     concept: almost-uniform-sampler
+    volume: D15
+  # D15 Randomized Algorithms, Chapter 11
+  - latex: '\operatorname{Var}_\pi(.)'
+    meaning: 'the variance $\pi(f^2) - \pi(f)^2$ of a function $f$ under the law $\pi$, as $\operatorname{Var}_\pi(f)$'
+    concept: variance
+    volume: D15
+  - latex: '\bar\lambda'
+    meaning: 'the larger of $1$ and the activity $\lambda$ of the monomer-dimer model, $\max\{1, \lambda\}$'
+    concept: monomer-dimer-model
+    volume: D15
+  - latex: '\mathcal{M}_k'
+    meaning: 'the set of the matchings with $k$ edges of a graph'
+    concept: matching
     volume: D15

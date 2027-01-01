@@ -8854,6 +8854,64 @@
     vi: [các bộ ước lượng tích]
   home: D15/10-counting-and-sampling/03-cntg-product
   prerequisites: [estimator, variance, independent-random-variables]
+# D15 Randomized Algorithms, Chapter 11
+- id: dirichlet-form-chain
+  term:
+    en: Dirichlet form of a chain
+    vi: dạng Dirichlet của xích
+  forms:
+    en: [Dirichlet forms of chains, Dirichlet form]
+    vi: [các dạng Dirichlet của xích, dạng Dirichlet]
+  home: D15/11-canonical-paths-matchings/02-canp-dirichlet
+  prerequisites: [reversible-chain, stationary-distribution, variance]
+- id: canonical-path
+  term:
+    en: canonical path
+    vi: đường chính tắc
+  forms:
+    en: [canonical paths]
+    vi: [các đường chính tắc]
+  home: D15/11-canonical-paths-matchings/03-canp-paths
+  prerequisites: [reversible-chain, spectral-gap-chain]
+- id: path-congestion
+  term:
+    en: congestion of the paths
+    vi: độ tắc nghẽn của các đường
+  forms:
+    en: [congestion]
+    vi: [độ tắc nghẽn]
+  home: D15/11-canonical-paths-matchings/03-canp-paths
+  prerequisites: [canonical-path, stationary-distribution]
+- id: monomer-dimer-model
+  term:
+    en: monomer-dimer model
+    vi: mô hình monome-đime
+  forms:
+    en: [monomer-dimer models]
+    vi: [các mô hình monome-đime]
+  home: D15/11-canonical-paths-matchings/04-canp-monomer-dimer
+  prerequisites: [matching]
+- id: jerrum-sinclair-chain
+  term:
+    en: Jerrum-Sinclair chain
+    vi: xích Jerrum-Sinclair
+  home: D15/11-canonical-paths-matchings/04-canp-monomer-dimer
+  prerequisites: [metropolis-chain, lazy-chain, monomer-dimer-model]
+- id: near-perfect-matching
+  term:
+    en: near-perfect matching
+    vi: cặp ghép gần hoàn hảo
+  forms:
+    en: [near-perfect matchings]
+    vi: [các cặp ghép gần hoàn hảo]
+  home: D15/11-canonical-paths-matchings/06-canp-broder
+  prerequisites: [perfect-matching]
+- id: broder-chain
+  term:
+    en: Broder chain
+    vi: xích Broder
+  home: D15/11-canonical-paths-matchings/06-canp-broder
+  prerequisites: [near-perfect-matching, lazy-chain]
 # D13 Posets, Lattices and Matroids, Chapter 11
 - id: tutte-polynomial
   term:

@@ -1,0 +1,11 @@
+key: broder1986
+type: inproceedings
+authors: [Andrei Z. Broder]
+title: "How hard is it to marry at random? (On the approximation of the permanent)"
+booktitle: Proceedings of the Eighteenth Annual ACM Symposium on Theory of Computing (STOC '86)
+publisher: ACM
+year: 1986
+pages: 50-58
+doi: 10.1145/12130.12136
+open: false
+note: Proposes the Markov chain on perfect and near-perfect matchings for the permanent. Not obtained; cited through Jerrum and Sinclair.

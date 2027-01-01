@@ -1,0 +1,12 @@
+key: diaconisstroock1991
+type: article
+authors: [Persi Diaconis, Daniel Stroock]
+title: Geometric bounds for eigenvalues of Markov chains
+journal: The Annals of Applied Probability
+volume: 1
+number: 1
+year: 1991
+pages: 36-61
+doi: 10.1214/aoap/1177005980
+open: false
+note: Bounds the eigenvalues of reversible chains by sums along chosen paths. Not obtained; cited through Jerrum and Sinclair.

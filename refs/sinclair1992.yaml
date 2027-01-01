@@ -1,0 +1,12 @@
+key: sinclair1992
+type: article
+authors: [Alistair Sinclair]
+title: Improved bounds for mixing rates of Markov chains and multicommodity flow
+journal: Combinatorics, Probability and Computing
+volume: 1
+number: 4
+year: 1992
+pages: 351-370
+doi: 10.1017/S0963548300000390
+open: false
+note: Bounds the spectral gap of a reversible chain by the congestion of canonical paths and of multicommodity flows, with the length of the paths inside the congestion.

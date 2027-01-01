@@ -1,0 +1,12 @@
+key: jerrumsinclair1989
+type: article
+authors: [Mark Jerrum, Alistair Sinclair]
+title: Approximating the permanent
+journal: SIAM Journal on Computing
+volume: 18
+number: 6
+year: 1989
+pages: 1149-1178
+doi: 10.1137/0218077
+open: false
+note: Proves by conductance that the chain of Broder on perfect and near-perfect matchings mixes fast when the ratio of near-perfect to perfect matchings is polynomial, which gives a scheme for dense permanents, and treats the monomer-dimer model.

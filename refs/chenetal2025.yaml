@@ -1,0 +1,12 @@
+key: chenetal2025
+type: inproceedings
+authors: [Xiaoyu Chen, Weiming Feng, Zhe Ju, Tianshun Miao, Yitong Yin, Xinyuan Zhang]
+title: Faster mixing of the Jerrum-Sinclair chain
+booktitle: 2025 IEEE 66th Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+year: 2025
+pages: 1007-1028
+doi: 10.1109/FOCS63196.2025.00053
+arxiv: "2504.02740"
+open: true
+note: Proves that the Jerrum-Sinclair chain on the matchings mixes in about Δ² m steps for every constant activity, with canonical paths and local-to-global methods. We read the abstract only.
