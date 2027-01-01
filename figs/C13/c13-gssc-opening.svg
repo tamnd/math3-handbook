@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.74pt" height="161.79pt" viewBox="0 0 381.74 161.79">
-<!-- figure c13-gssc-opening from figs/C13/c13-gssc-opening.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "c13-gssc-opening", "source": "figs/C13/c13-gssc-opening.py", "function": "draw", "labels": [], "sha256": "4f467e47aa6eceb8c979691b539b41a64c7076720f4fec7a6c71199e4635cf18", "alt": "Two panels. Left: a jagged path over 300 steps that starts at 3, falls to the band from minus 1 to 1 within about ten steps, and then wanders between about minus 2.2 and 2.1, inside the band most of the time. Right: the running mean of the square against the time on a log scale from 10 to a million. It starts near 3.0, falls, and settles on the dashed line at 1."}</metadata>
+<!-- figure c13-gssc-opening from figs/C13/c13-gssc-opening.py, function draw; fig:gssc-opening -->
+<metadata id="m3-figure">{"name": "c13-gssc-opening", "source": "figs/C13/c13-gssc-opening.py", "function": "draw", "labels": ["fig:gssc-opening"], "sha256": "4f467e47aa6eceb8c979691b539b41a64c7076720f4fec7a6c71199e4635cf18", "alt": "Two panels. Left: a jagged path over 300 steps that starts at 3, falls to the band from minus 1 to 1 within about ten steps, and then wanders between about minus 2.2 and 2.1, inside the band most of the time. Right: the running mean of the square against the time on a log scale from 10 to a million. It starts near 3.0, falls, and settles on the dashed line at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -28,7 +28,7 @@ This is the definition of Roberts and Rosenthal [@robertsrosenthal2004, Section 
 Let the σ-algebra $\mathcal{E}$ be countably generated. Let $P$ be Harris recurrent and aperiodic, with an invariant probability $\pi$. Then $d_{TV}(P^n(x, \cdot), \pi) \to 0$ as $n \to \infty$, for every $x \in E$.
 :::
 
-Roberts and Rosenthal prove the limit for $\pi$-almost every $x$ for a φ-irreducible aperiodic chain [@robertsrosenthal2004, Theorem 4], and they note that Harris recurrence gives it for every $x$. In the book of Meyn and Tweedie it is part of the aperiodic ergodic theorem [@meyntweedie1993, Theorem 13.0.1]. The proof again uses a coupling of two copies, but now they meet only at a random time with no bound on its tail. Under the hypotheses of Section 6.6, the chain is Harris recurrent with an invariant probability, so the theorem applies when the chain is aperiodic.
+Roberts and Rosenthal prove the limit for $\pi$-almost every $x$ for a φ-irreducible aperiodic chain [@robertsrosenthal2004, Theorem 4], and they note that Harris recurrence gives it for every $x$. In the book of Meyn and Tweedie it is part of the aperiodic ergodic theorem [@meyntweedie1993, Theorem 13.0.1], with the period of Meyn and Tweedie. Roberts and Rosenthal note that their definition of aperiodicity suffices for φ-irreducible chains with an invariant law, and refer to [@meyntweedie1993, Theorem 5.4.4]. The proof again uses a coupling of two copies, but now they meet only at a random time with no bound on its tail. Under the hypotheses of Section 6.6, the chain is Harris recurrent with an invariant probability, so the theorem applies when the chain is aperiodic.
 
 ## What comes next
 

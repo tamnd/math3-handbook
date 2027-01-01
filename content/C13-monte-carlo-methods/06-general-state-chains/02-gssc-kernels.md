@@ -16,7 +16,7 @@ $$ \int P(x, B) \, \pi(dx) = \pi(B) \quad \text{for all } B \in \mathcal{E} . $$
 An *invariant probability* is an invariant measure with $\pi(E) = 1$.
 :::
 
-On a countable $E$ this is the invariant measure of a chain of P4 (@def:cmc-invariant-measure). If $X_0 \sim \pi$ for an invariant probability $\pi$, then $X_n \sim \pi P^n = \pi$ for every $n$, so the chain is stationary. By @prop:mkv-kernel-compose, $\pi P = \pi$ holds if and only if $\int Pf \, d\pi = \int f \, d\pi$ for every bounded measurable $f$.
+On a countable $E$ this is the invariant measure of a chain of P4 (@def:cmc-invariant-measure). If $X_0 \sim \pi$ for an invariant probability $\pi$, then $X_n \sim \pi P^n = \pi$ for every $n$, so the chain is stationary. By @prop:mkv-kernel-compose, $\pi P = \pi$ holds if and only if $\int Pf \, d\pi = \int f \, d\pi$ for every measurable $f \ge 0$.
 
 In this chapter the letter $\pi$ is an invariant law. The number $3.14159\ldots$ appears only in the factor $\sqrt{2\pi}$ of a normal density.
 

@@ -319,7 +319,7 @@ level: graduate
 prereqs: [G5, A10]
 pages: 450
 msc: [55P, 55Q, 55S, 55T, 55U]
-status: planned
+status: writing
 ```
 
 **Why read it.** The homotopy groups of spheres are easy to define and hard to compute. This volume gives you the machines that compute them: fibrations, spectral sequences, cohomology operations and spectra. You will compute the first stems yourself.
@@ -330,7 +330,7 @@ status: planned
 
 **Recent research.** The stable stems through dimension 90 at the prime 2, computed with the Adams spectral sequence, computer calculation and C-motivic homotopy theory (Isaksen, Wang and Xu, 2023); G34 treats them. Spectra recast as a stable ∞-category in Lurie's Higher Algebra, with its home on shelf X (X1). Simplicial sets, Kan complexes, model categories and quasi-categories in Mathlib.
 
-**Sources.** Hatcher, Algebraic Topology (2002), chapter 4; May, A Concise Course in Algebraic Topology (1999); May and Ponto, More Concise Algebraic Topology (2012); Mosher and Tangora, Cohomology Operations and Applications in Homotopy Theory (1968).
+**Sources.** Hatcher, Algebraic Topology (2002), chapter 4; May, A Concise Course in Algebraic Topology (1999); May and Ponto, More Concise Algebraic Topology (2012); Hatcher, Spectral Sequences (book on the author's web page); Friedman, An Elementary Illustrated Introduction to Simplicial Sets (2012); Strickland, The Category of CGWH Spaces (2009).
 
 **Mathlib.** `Mathlib/Topology/Homotopy/HomotopyGroup.lean`, `Mathlib/AlgebraicTopology/SimplicialSet` (`KanComplex.lean`), `Mathlib/AlgebraicTopology/ModelCategory`, `Mathlib/AlgebraicTopology/Quasicategory`, `Mathlib/Algebra/Homology/SpectralSequence`. There is no Serre spectral sequence and no Steenrod algebra.
 
@@ -1203,6 +1203,7 @@ Class 22 is shared with shelf A, which covers representation theory of Lie group
 - G3 Curves and Surfaces: old chapters 1 and 2 merge into one chapter that recalls the curvature and Frenet frame of N2 (chapter 3), where they have their home now.
 - G4 Manifolds: N2 is a new prerequisite ([32_g4.md](../32_g4.md)), because the change of variables, the forms on open sets of R^n and Stokes' theorem for cubes, on which G4 builds, have their home in N2. Chapters 3 and 4 swap, since the Whitney embedding theorem needs immersions and Sard's theorem; chapter 7 adds Riemannian metrics.
 - G8 Riemannian Geometry: the Gauss-Bonnet-Chern theorem moves to G11, after Chern-Weil theory; the first look at the Ricci flow moves to G20; Bochner's method comes from old G20; the second variation gets its own chapter, with the Bonnet-Myers theorem as the milestone. G5 is a new prerequisite ([62_g8.md](../62_g8.md)), because the fundamental group, covering maps and the universal cover have their home there, and the milestone is about a fundamental group.
+- G10 Homotopy Theory: the sources leave out Mosher and Tangora, since no copy was opened, and add Hatcher's Spectral Sequences, Friedman's introduction to simplicial sets and Strickland's notes on CGWH spaces, which the plan ([112_g10.md](../112_g10.md)) opened. The chapters, the prerequisites and the milestone stay.
 - G11 Characteristic Classes: chapter 6 adds the Gauss-Bonnet-Chern theorem. The prerequisites are [G8, G9] in place of [G5, G8]. G5 is redundant since G8 takes it, and it stays in the closure. G9 is new ([110_g11.md](../110_g11.md)): the cobordism groups, the theorem of Pontryagin and Thom and the cobordism invariance of the signature have their home there, and Chapters 2, 5, 7 and 10 use them. So G28 Surgery Theory names only G10 and G11, and G9 stays in its closure.
 - G12 Lie Groups: chapter 12 stops at first examples of lattices and Mahler's criterion; the theory of lattices is G30. G5 and N7 are new prerequisites ([67_g12.md](../67_g12.md)). The fundamental group and the universal cover have their home in G5, and the classification of compact groups rests on them. The Peter-Weyl theorem rests on the spectral theorem for compact operators of N7, which also brings the measures of N6.
 - G16 Symplectic Geometry: Hamiltonian and Lagrangian Floer homology (old chapters 10 and 11) move to the new G36. New chapters on capacities and the Hofer metric, on the convexity theorem, and on generating functions with the Arnold conjecture for the torus.

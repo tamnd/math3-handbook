@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Roberts and Rosenthal trace the common part of all the transition laws back to W. Doeblin in 1938 [@robertsrosenthal2004, Section 3.3]. N. Jain and B. Jamison proved in 1967 that every φ-irreducible chain on a countably generated space has small sets [@jainjamison1967]. E. Nummelin [@nummelin1978] and K. B. Athreya and P. Ney [@athreyaney1978] gave the splitting of Section 6.4 in 1978 [@meyntweedie1993, Section 5.6]. For Harris recurrence and the convergence from every start, Roberts and Rosenthal refer to the lecture notes of S. Orey of 1971 [@robertsrosenthal2004, Section 3.2]. The book of Meyn and Tweedie of 1993 [@meyntweedie1993] gathers the theory.
+Roberts and Rosenthal trace the common part of all the transition laws back to W. Doeblin in 1938 [@robertsrosenthal2004, Section 3.3]. The paper of 1938 treats finite state spaces; Meyn and Tweedie trace the idea of small sets to his paper of 1940 on general spaces [@meyntweedie1993, Section 5.6]. N. Jain and B. Jamison proved in 1967 that every φ-irreducible chain on a countably generated space has small sets [@jainjamison1967]. E. Nummelin [@nummelin1978] and K. B. Athreya and P. Ney [@athreyaney1978] gave the splitting of Section 6.4 in 1978 [@meyntweedie1993, Section 5.6]. For Harris recurrence and the convergence from every start, Roberts and Rosenthal refer to the lecture notes of S. Orey of 1971 [@robertsrosenthal2004, Section 3.2]. The book of Meyn and Tweedie of 1993 [@meyntweedie1993] gathers the theory.
 
 ## Where it goes
 

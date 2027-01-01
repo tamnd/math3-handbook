@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.68pt" height="157.95pt" viewBox="0 0 298.68 157.95">
-<!-- figure c13-gssc-kernel from figs/C13/c13-gssc-kernel.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "c13-gssc-kernel", "source": "figs/C13/c13-gssc-kernel.py", "function": "draw", "labels": [], "sha256": "29ae44e6201c51dcf0a7e592a3e0fc9622c59550f781541bfb0a025fbb3e1082", "alt": "Three bell curves of height about 0.92 centred at minus 0.9, 0 and 0.9 on an axis from minus 3 to 3. Below them a low shaded tent with its peak 0.11 at 0 and two tails: it is the smallest of the curves at each point, and its area is 0.039."}</metadata>
+<!-- figure c13-gssc-kernel from figs/C13/c13-gssc-kernel.py, function draw; fig:gssc-kernel -->
+<metadata id="m3-figure">{"name": "c13-gssc-kernel", "source": "figs/C13/c13-gssc-kernel.py", "function": "draw", "labels": ["fig:gssc-kernel"], "sha256": "29ae44e6201c51dcf0a7e592a3e0fc9622c59550f781541bfb0a025fbb3e1082", "alt": "Three bell curves of height about 0.92 centred at minus 0.9, 0 and 0.9 on an axis from minus 3 to 3. Below them a low shaded tent with its peak 0.11 at 0 and two tails: it is the smallest of the curves at each point, and its area is 0.039."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

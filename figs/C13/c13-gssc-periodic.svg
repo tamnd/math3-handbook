@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.71pt" height="162.03pt" viewBox="0 0 380.71 162.03">
-<!-- figure c13-gssc-periodic from figs/C13/c13-gssc-periodic.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "c13-gssc-periodic", "source": "figs/C13/c13-gssc-periodic.py", "function": "draw", "labels": [], "sha256": "f4e518528c60322224cdbc9c3e3b8ec9c4f24ef9d3056cb047bbcaae1d03eadb", "alt": "Two panels. Left: a zigzag path over 30 steps that jumps at every step between a band from 0 to 1 and a band from 2 to 3. Right: the running mean of the path over 2000 steps on a log scale of time; it starts at 0.5, swings between 1 and 1.5 at first, and settles near the dashed line at 1.5, ending at 1.494."}</metadata>
+<!-- figure c13-gssc-periodic from figs/C13/c13-gssc-periodic.py, function draw; fig:gssc-periodic -->
+<metadata id="m3-figure">{"name": "c13-gssc-periodic", "source": "figs/C13/c13-gssc-periodic.py", "function": "draw", "labels": ["fig:gssc-periodic"], "sha256": "f4e518528c60322224cdbc9c3e3b8ec9c4f24ef9d3056cb047bbcaae1d03eadb", "alt": "Two panels. Left: a zigzag path over 30 steps that jumps at every step between a band from 0 to 1 and a band from 2 to 3. Right: the running mean of the path over 2000 steps on a log scale of time; it starts at 0.5, swings between 1 and 1.5 at first, and settles near the dashed line at 1.5, ending at 1.494."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

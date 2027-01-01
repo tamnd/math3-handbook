@@ -35,7 +35,7 @@ $$ d_{TV}(\mu P^n, \mu' P^n) \le (1 - \varepsilon)^{\lfloor n/m \rfloor} \quad \
 *Step 4: invariance and uniqueness.* For $B \in \mathcal{E}$, the function $h = P(\cdot, B)$ takes values in $[0, 1]$. By @eq:gssc-tv-functions, $|\pi P(B) - \mu P^{n+1}(B)| = |\pi(h) - \mu P^n(h)| \le \delta_n$. Let $n \to \infty$: $\pi P(B) = \pi(B)$. If $\pi'$ is another invariant probability, then $d_{TV}(\pi', \pi) = d_{TV}(\pi' P^n, \pi P^n) \le \delta_n \to 0$ by @eq:gssc-two-starts-m. Finally, for every $\mu$, $d_{TV}(\mu P^n, \pi) = d_{TV}(\mu P^n, \pi P^n) \le \delta_n$.
 :::
 
-The constant does not depend on the start: the coupling ignores where the two copies are, and waits for a coin. The time $T$ of the first head is geometric, $\mathbb{P}(T > n) = (1 - \varepsilon)^n$. A small $\varepsilon$ gives a weak bound, and on a large space the best $\varepsilon$ is often tiny. Chapter 8 returns to such bounds for the samplers of Chapter 7.
+The constant does not depend on the start: the coupling ignores where the two copies are, and waits for a coin. The meeting time $T = \min\{n : D_n = 1\}$ is geometric, $\mathbb{P}(T > n) = (1 - \varepsilon)^n$. A small $\varepsilon$ gives a weak bound, and on a large space the best $\varepsilon$ is often tiny. Chapter 8 returns to such bounds for the samplers of Chapter 7.
 
 ## A chain on the unit interval
 
@@ -52,10 +52,10 @@ Here the distance can be computed exactly. For laws with densities $p$ and $q$, 
 | $d_{TV}(P^n(0, \cdot), \pi)$ | $0.05$ | $2.733 \cdot 10^{-3}$ | $1.493 \cdot 10^{-4}$ | $8.161 \cdot 10^{-6}$ | $4.460 \cdot 10^{-7}$ |
 | bound $12^{-n}$ | $0.0833$ | $6.944 \cdot 10^{-3}$ | $5.787 \cdot 10^{-4}$ | $4.823 \cdot 10^{-5}$ | $4.019 \cdot 10^{-6}$ |
 
-The true rate $0.05465$ is better than the rate $1/12 = 0.0833$ of the bound. The coupling itself is sharp: $10^5$ coupled pairs from $0$ and $1$ with the seed $(2026, 70)$ give $\mathbb{P}(T > 1) \approx 0.08236$, against $1/12 = 0.08333$. @fig:gssc-doeblin shows one coupled pair and the two rates.
+The true rate $0.05465$ is better than the rate $1/12 = 0.0833$ of the bound. The bound for two starts is sharp at $n = 1$: the densities of $P(0, \cdot)$ and $P(1, \cdot)$ are $1$ and $(1 + y)/(3/2)$, so $d_{TV}(P(0, \cdot), P(1, \cdot)) = \int_0^{1/2} \frac{1/2 - y}{3/2} \, dy = 1/12 = 1 - \varepsilon$. @fig:gssc-doeblin shows one coupled pair and the two rates.
 
 ::: figure fig:gssc-doeblin {fig=c13-gssc-doeblin width=0.95}
-(a) Two copies of the chain on $[0, 1]$ from $0$ and from $1$, drawn given that the first three coins come up tails, an event of the probability $12^{-3}$. Until the time $4$ each copy moves by its own residual kernel; at the time $4$ the coin comes up heads, both copies move to one draw from $\nu$, and then they move together. (b) The exact $d_{TV}(P^n(0, \cdot), \pi)$ and the bound $12^{-n}$, on a logarithmic scale.
+(a) Two copies of the chain on $[0, 1]$ from $0$ and from $1$, drawn given that the first three coins come up tails, an event of the probability $12^{-3}$. Up to the time $3$ each copy moves by its own residual kernel. The fourth coin comes up heads, so at the time $4$ both copies take one draw from $\nu$, and then they move together. (b) The exact $d_{TV}(P^n(0, \cdot), \pi)$ and the bound $12^{-n}$, on a logarithmic scale.
 :::
 
 ::: check chk:gssc-doeblin

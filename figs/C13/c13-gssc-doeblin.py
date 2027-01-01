@@ -101,7 +101,7 @@ def draw(a, b):
     a.curve(list(enumerate(P2)), color="series2", width=style.VECTOR)
     a.scatter(list(enumerate(P1)), color="series1")
     a.scatter(list(enumerate(P2))[:T], color="series2")
-    a.label((T, 1.0), r"\text{heads}", pos="right", size="footnotesize")
+    a.label((T, 1.0), r"\text{meet}", pos="right", size="footnotesize")
     b.axes(0, 7, -8, 0, xlabel="n", ylabel="", xticks=range(1, 7), yticks=[-8, -6, -4, -2, 0],
            yticklabels=["10^{-8}", "10^{-6}", "10^{-4}", "10^{-2}", "1"], origin=(0, -8), over=0.5)
     b.curve([(n, math.log10(v)) for n, v in zip(NS, BD)], color="series2", width=style.VECTOR)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.5pt" height="149.05pt" viewBox="0 0 377.5 149.05">
-<!-- figure c13-gssc-regeneration from figs/C13/c13-gssc-regeneration.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "c13-gssc-regeneration", "source": "figs/C13/c13-gssc-regeneration.py", "function": "draw", "labels": [], "sha256": "5c1fd21f3638a58451b17bfd713d3832c4008c0d1f2dd913c6476c764a1192fc", "alt": "A jagged path over 300 steps that starts at 3 and soon moves into the shaded band from minus 1 to 1. 4 thin vertical lines mark the regeneration times 8, 92, 102 and 126. Many visits to the band have no line."}</metadata>
+<!-- figure c13-gssc-regeneration from figs/C13/c13-gssc-regeneration.py, function draw; fig:gssc-regeneration -->
+<metadata id="m3-figure">{"name": "c13-gssc-regeneration", "source": "figs/C13/c13-gssc-regeneration.py", "function": "draw", "labels": ["fig:gssc-regeneration"], "sha256": "5c1fd21f3638a58451b17bfd713d3832c4008c0d1f2dd913c6476c764a1192fc", "alt": "A jagged path over 300 steps that starts at 3 and soon moves into the shaded band from minus 1 to 1. 4 thin vertical lines mark the regeneration times 8, 92, 102 and 126. Many visits to the band have no line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
