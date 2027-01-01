@@ -1,0 +1,12 @@
+key: peskun1973
+type: article
+authors: [P. H. Peskun]
+title: Optimum Monte-Carlo Sampling Using Markov Chains
+journal: Biometrika
+volume: 60
+number: 3
+year: 1973
+pages: 607-612
+doi: 10.1093/biomet/60.3.607
+open: false
+note: Theorem 2.1.1 orders reversible chains on a finite space by their asymptotic variances; Section 2.3 compares the Metropolis and Barker rules.

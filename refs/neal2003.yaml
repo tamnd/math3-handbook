@@ -1,0 +1,13 @@
+key: neal2003
+type: article
+authors: [Radford M. Neal]
+title: Slice Sampling
+journal: The Annals of Statistics
+volume: 31
+number: 3
+year: 2003
+pages: 705-767
+doi: 10.1214/aos/1056562461
+url: https://arxiv.org/abs/physics/0009028
+open: true
+note: The slice sampler with the stepping out, doubling and shrinkage procedures (Sections 4.1 and 4.2 of the arXiv version physics/0009028).

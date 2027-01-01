@@ -1,0 +1,4 @@
+# The labels of figs/D6/d6-schf-boxes.py in Vietnamese.
+'turn and add $i$ to row $i$': 'xoay và cộng $i$ vào hàng $i$'
+alt:
+  d6-schf-boxes: "Bên trái: đường viền của một hộp hình lập phương, với một chồng 4 khối lập phương ở góc trong cùng: hai khối trên ô vuông trong cùng, khối dưới bị che khuất, mỗi ô vuông bên cạnh ô đó có một khối, và ô vuông phía trước không có khối nào. Bên phải: một bảng Young 2 nhân 2 với các hàng 1 2 và 3 4. Một mũi tên đi từ chồng khối tới bảng Young, và dòng chữ xoay và cộng i vào hàng i nằm phía trên mũi tên."

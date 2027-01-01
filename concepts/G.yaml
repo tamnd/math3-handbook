@@ -16176,6 +16176,105 @@
   home: G25/04-projective-fundamental-theorem/07-fprj-polarities
   prerequisites: [projective-polarity, hermitian-form, alternating-form]
   mathlib: none
+- id: bruck-ryser-theorem
+  term:
+    en: Bruck-Ryser theorem
+    vi: định lý Bruck-Ryser
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/03-fnpl-bruck-ryser
+  prerequisites: [finite-projective-plane, order-of-projective-plane, incidence-matrix, sum-of-two-squares, four-square-theorem]
+  mathlib: none
+- id: absolute-point
+  term:
+    en: absolute point
+    vi: điểm tuyệt đối
+  forms:
+    en: [absolute points]
+    vi: [các điểm tuyệt đối]
+  home: G25/05-finite-planes/02-fnpl-matrix
+  prerequisites: [finite-projective-plane, pole-and-polar]
+  mathlib: none
+- id: arc-in-projective-plane
+  term:
+    en: arc in a projective plane
+    vi: cung trong mặt phẳng xạ ảnh
+  forms:
+    en: [arcs in a projective plane]
+    vi: [các cung trong mặt phẳng xạ ảnh]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [projective-plane]
+  mathlib: none
+- id: oval-in-projective-plane
+  term:
+    en: oval in a projective plane
+    vi: oval trong mặt phẳng xạ ảnh
+  forms:
+    en: [ovals in a projective plane]
+    vi: [các oval trong mặt phẳng xạ ảnh]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [arc-in-projective-plane, order-of-projective-plane]
+  mathlib: none
+- id: hyperoval
+  term:
+    en: hyperoval
+    vi: siêu oval
+  forms:
+    en: [hyperovals]
+    vi: [các siêu oval]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [arc-in-projective-plane, oval-in-projective-plane]
+  mathlib: none
+- id: nucleus-of-oval
+  term:
+    en: nucleus of an oval
+    vi: hạch của oval
+  forms:
+    en: [nuclei of ovals]
+    vi: [các hạch của oval]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [oval-in-projective-plane, hyperoval]
+  mathlib: none
+- id: segre-theorem-ovals
+  term:
+    en: Segre's theorem on ovals
+    vi: định lý Segre về oval
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/05-fnpl-segre
+  prerequisites: [oval-in-projective-plane, projective-conic, finite-field]
+  mathlib: none
+- id: singer-cycle
+  term:
+    en: Singer cycle
+    vi: chu trình Singer
+  forms:
+    en: [Singer cycles]
+    vi: [các chu trình Singer]
+  home: G25/05-finite-planes/06-fnpl-singer
+  prerequisites: [finite-field, cyclic-group, collineation, projective-space]
+  mathlib: none
+- id: planar-difference-set
+  term:
+    en: planar difference set
+    vi: tập hiệu phẳng
+  forms:
+    en: [planar difference sets]
+    vi: [các tập hiệu phẳng]
+  home: G25/05-finite-planes/06-fnpl-singer
+  prerequisites: [finite-projective-plane, cyclic-group]
+  mathlib: none
+- id: code-of-projective-plane
+  term:
+    en: code of a projective plane
+    vi: mã của mặt phẳng xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/07-fnpl-code
+  prerequisites: [incidence-matrix, linear-code, row-space, finite-field]
 - id: schubert-symbol
   term:
     en: Schubert symbol

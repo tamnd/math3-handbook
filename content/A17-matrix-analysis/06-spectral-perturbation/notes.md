@@ -14,7 +14,7 @@ C. Davis and W. M. Kahan published their "$\sin\theta$" theorem in 1970 [@yuwang
 
 We could not open 7 more papers, so we give only their titles:
 
-- F. Rellich, *"Störungstheorie der Spektralzerlegung. I. Mitteilung: Analytische Störung der isolierten Punkteigenwerte eines beschränkten Operators"* [@rellich1937];
+- F. Rellich, *Störungstheorie der Spektralzerlegung. I. Mitteilung: Analytische Störung der isolierten Punkteigenwerte eines beschränkten Operators* [@rellich1937];
 - A. J. Hoffman and H. W. Wielandt, *The variation of the spectrum of a normal matrix* [@hoffman1953];
 - F. L. Bauer and C. T. Fike, *Norms and exclusion theorems* [@bauerfike1960];
 - C. Davis and W. M. Kahan, *The rotation of eigenvectors by a perturbation. III* [@daviskahan1970];

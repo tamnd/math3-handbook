@@ -77,7 +77,7 @@ Với $k = 1$ và với $k = n$, dấu của $\lambda''(0)$ là gì?
 :::
 
 ::: exercise exr:pert-different-ranks {level=2}
-Cho $P$ và $Q$ là các phép chiếu trực giao trên $\mathbb{C}^n$ với $\operatorname{rank} P \ne \operatorname{rank} Q$. Chứng minh rằng $\lVert P - Q \rVert = 1$. Vậy trong @thm:pert-davis-kahan, một cận $\lVert P - Q \rVert < 1$ chỉ có thể xảy ra khi $P$ và $Q$ có cùng hạng.
+Cho $P$ và $Q$ là các phép chiếu trực giao trên $\mathbb{C}^n$ với $\operatorname{rank} P \ne \operatorname{rank} Q$. Chứng minh rằng $\lVert P - Q \rVert = 1$. Vậy trong @thm:pert-davis-kahan, một cận $\lVert P - Q \rVert < 1$ chỉ có thể đúng khi $P$ và $Q$ có cùng hạng.
 :::
 
 ::: exercise exr:pert-residual-square {level=3}
