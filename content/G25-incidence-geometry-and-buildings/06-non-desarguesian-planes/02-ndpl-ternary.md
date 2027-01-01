@@ -38,7 +38,7 @@ A **planar ternary ring** is a set $R$ with two different elements $0$ and $1$ a
 5. If $x \ne x'$, then for all $y$, $y'$ there is exactly one pair $(m, b)$ with $T(m, x, b) = y$ and $T(m, x', b) = y'$.
 :::
 
-Rule 1 says that lines of slope $0$ are horizontal and that $b$ is the intercept. Rule 2 says that $[1, 0]$ is the diagonal $OJ$ and that $(m)$ is found on $[1]$. Rule 3 says that two lines of different slopes meet once, rule 4 that one line of a given slope passes through a given point, and rule 5 that two points with different $x$ have one line. For a division ring $D$ the map $T(m, x, b) = m x + b$ satisfies all five rules.
+Rule 1 says that lines of slope $0$ are horizontal and that $b$ is the intercept. Rule 2 says that $[1, 0]$ is the diagonal $OJ$ and that $(m)$ is found on $[1]$. Rule 3 says that two lines of different slopes meet once. Rule 4 says that one line of a given slope passes through a given point, and rule 5 that two points with different $x$ have one line. For a division ring $D$ the map $T(m, x, b) = m x + b$ satisfies all five rules.
 
 ::: theorem thm:ndpl-ternary (Planes and planar ternary rings) {lean="none: this library has not stated it yet"}
 1. Let $\Pi$ be a projective plane with four points $O$, $X$, $Y$, $J$ of which no three lie on one line. Then the set $R$ and the map $T$ defined above form a planar ternary ring, and the lines of $\Pi$ are the sets @eq:ndpl-line, the lines $[c]$ and $l_\infty$.
@@ -98,7 +98,7 @@ $$ T(m, x, b) = \begin{cases} 2 m x + b & \text{if } m < 0 \text{ and } x < 0, \
 Here $T(m, x, b) = T(m, x, 0) + b$ with the usual sum. With $m \circ x = T(m, x, 0)$ we get $(-1) \circ (1 + (-1)) = 0$, but $(-1) \circ 1 + (-1) \circ (-1) = -1 + 2 = 1$. So the left distributive law fails. @exr:ndpl-moulton-laws asks which other laws fail.
 :::
 
-The example shows a planar ternary ring in which $T(m, x, b)$ is a product plus a sum. Such a ring is called linear. Linearity alone does not give the figure of Desargues, and Section 6.3 finds the laws that matter.
+The example shows a planar ternary ring in which $T(m, x, b)$ is a product plus a sum. Such a ring is called linear. A linear ring need not give a plane in which the figure of Desargues closes, and Section 6.3 finds the laws that matter.
 
 ::: check chk:ndpl-ternary
 1. In $\Pi(R, T)$, which line joins $(m)$ and $(\infty)$, and which point do $[m, b]$ and $[0]$ have in common?

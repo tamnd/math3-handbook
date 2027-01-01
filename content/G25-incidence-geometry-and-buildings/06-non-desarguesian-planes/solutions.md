@@ -96,7 +96,7 @@ Let $s_a$ be the shear. It maps the point $(x, m \circ x + b)$ of $[m, b]$ to $(
 
 Let $P = (x, y)$ and $P' = (x, y')$ be two points of a line $[x]$ through $(\infty)$, with $x \ne 0$. By rule 5 there is $a$ with $a \circ x = y' - y$, and then $s_a(P) = P'$. So $\Pi(Q)$ is $((\infty), [0])$-transitive. The translation $\tau_{c, 0}$ maps $[0]$ to $[c]$ and fixes $(\infty)$. By the transport step in the proof of @thm:ndpl-moufang, $\Pi(Q)$ is $((\infty), [c])$-transitive. By @thm:ndpl-quasifield it is $((\infty), l_\infty)$-transitive.
 
-In the dual plane, $(\infty)$ is a line $l^*$, the lines through $(\infty)$ are the points of $l^*$, and a collineation with centre $C$ and axis $l$ is one with the centre $l$ and the axis $C$. So the dual plane is $(P, l^*)$-transitive for each point $P$ of $l^*$, and it is a translation plane with respect to $l^*$.
+In the dual plane, $(\infty)$ is a line $l^*$, and the lines through $(\infty)$ are the points of $l^*$. A collineation with centre $C$ and axis $l$ is, in the dual plane, one with the centre $l$ and the axis $C$. So the dual plane is $(P, l^*)$-transitive for each point $P$ of $l^*$, and it is a translation plane with respect to $l^*$.
 :::
 
 ::: solution exr:ndpl-opposite-regulus
@@ -120,8 +120,7 @@ Write $x = (a, b)$ with $a = x_0 + x_1 i + x_2 j + x_3 ij$ and $b = x_4 + x_5 i 
 :::
 
 ::: solution exr:ndpl-two-elements
-From @eq:ndpl-doubling with $\gamma = -1$, and $u^2 = -u \bar u = -N(u)$:
-$e^2 = (u^2, 0) = -N(u)$, $f^2 = (-\bar b b, 0) = -N(b)$, $ef = (0, bu)$ and $fe = (0, b \bar u) = -ef$. Then
+From @eq:ndpl-doubling with $\gamma = -1$, and $u^2 = -u \bar u = -N(u)$: $e^2 = (u^2, 0) = -N(u)$, $f^2 = (-\bar b b, 0) = -N(b)$, $ef = (0, bu)$ and $fe = (0, b \bar u) = -ef$. Then
 $$ e(ef) = (0, b u^2) = -N(u) f , \quad (ef) f = (-\bar b b u, 0) = -N(b) e , \quad (ef) e = (0, b u \bar u) = N(u) f , $$
 $$ f (ef) = (-\bar u \bar b b, 0) = N(b) e , \qquad (ef)^2 = (-\overline{bu} \, bu, 0) = -N(u) N(b) . $$
 Put $\alpha = -N(u)$ and $\beta = -N(b)$. The elements $1$, $e$, $f$, $ef$ are linearly independent: $e \notin \mathbb{R}$ since $u \ne 0$ and $\bar u = -u$, and $f = (0, b)$, $ef = (0, bu)$ are independent since $u \notin \mathbb{R}$. By the products above their span is closed under the product, and the products of basis elements are those of $1$, $i$, $j$, $k$ in the quaternion algebra $(\alpha, \beta)_{\mathbb{R}}$ of @def:csa-quaternion-algebra. So the span is a subalgebra isomorphic to it, and it is associative.
@@ -132,7 +131,7 @@ Let $a, b \in \mathbb{H}$. Write $a = a_0 + u$ with $a_0 \in \mathbb{R}$ and $\b
 ::: solution exr:ndpl-quaternion-group
 The element $2 = -1$ is a square, so $2 \circ x = x \circ 2 = -x$ for each $x$, by @chk:ndpl-opening. Put $z = 2$. We have $I \circ I = i^2 = z$, and $J \circ J = (1 + i)(1 + i)^3 = (1 + i)^4 = 2 = z$. Also $I \circ J = i (1 + i) = 2 + i$ and $J \circ I = (1 + i)(-i) = 1 + 2i = z \circ (I \circ J)$. The eight elements $z^e \circ I^a \circ J^b$ with $e, a, b \in \{0, 1\}$ are $1$, $i$, $1 + i$, $2 + i$, $2$, $2i$, $2 + 2i$, $1 + 2i$, all the nonzero elements.
 
-In the quaternion group $\{ \pm 1, \pm i, \pm j, \pm k \}$ the same rules hold for $i$, $j$ and $z = -1$: $i^2 = j^2 = z$, $ji = z ij$, $z^2 = 1$, and $z$ commutes with all elements. The product of two words $z^e I^a J^b$ is computed from these rules alone, by moving $z$ to the left and $J I$ to $z I J$. So the map $\pm 1 \mapsto z^e$, $i \mapsto I$, $j \mapsto J$, $k \mapsto I \circ J$, extended to the eight words, is an isomorphism of groups.
+In the quaternion group $\{ \pm 1, \pm i, \pm j, \pm k \}$ the same rules hold for $i$, $j$ and $z = -1$: $i^2 = j^2 = z$, $ji = z ij$, $z^2 = 1$, and $z$ commutes with all elements. The product of two words $z^e I^a J^b$ is computed from these rules only, by moving $z$ to the left and $J I$ to $z I J$. So the map $\pm 1 \mapsto z^e$, $i \mapsto I$, $j \mapsto J$, $k \mapsto I \circ J$, extended to the eight words, is an isomorphism of groups.
 :::
 
 ::: solution exr:ndpl-fano-count

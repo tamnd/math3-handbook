@@ -34,7 +34,7 @@ Let $Q$ be a quasifield in which also $(x + y) \circ a = x \circ a + y \circ a$ 
 :::
 
 ::: exercise exr:ndpl-opposite-regulus {level=2}
-In $\mathbf{P}^3(F)$, with $F = \mathbb{F}_q$, let $H$ be the set of the points $[x_0 : x_1 : x_2 : x_3]$ with $x_0 x_3 = x_1 x_2$. For $[s : t] \in \mathbf{P}^1(F)$ let $r_{s, t}$ be the set of the points $[su : sv : tu : tv]$, and for $[u : v]$ let $r'_{u, v}$ be the set of the same points with $[s : t]$ free. Show that the $q + 1$ sets $r_{s, t}$ are pairwise skew lines, that so are the sets $r'_{u, v}$, that each $r_{s, t}$ meets each $r'_{u, v}$ in one point, and that both families cover the same $(q + 1)^2$ points, the set $H$.
+In $\mathbf{P}^3(F)$, with $F = \mathbb{F}_q$, let $H$ be the set of the points $[x_0 : x_1 : x_2 : x_3]$ with $x_0 x_3 = x_1 x_2$. For $[s : t] \in \mathbf{P}^1(F)$ let $r_{s, t}$ be the set of the points $[su : sv : tu : tv]$, and for $[u : v]$ let $r'_{u, v}$ be the set of the same points with $[s : t]$ free. Show that the $q + 1$ sets $r_{s, t}$ are pairwise skew lines, and that so are the sets $r'_{u, v}$. Show also that each $r_{s, t}$ meets each $r'_{u, v}$ in one point, and that both families cover the same $(q + 1)^2$ points, the set $H$.
 :::
 
 ::: exercise exr:ndpl-regulus-spreads {level=2 compute=true}

@@ -28,7 +28,7 @@ $$ N(u + v) = N(u) + N(v) + t(u \bar v) . $$ {#eq:ndpl-norm-sum}
 
 ## The doubled algebra
 
-::: definition def:ndpl-doubling (Cayley-Dickson doubling)
+::: definition def:ndpl-doubling (Cayley-Dickson doubling) {lean="none: Mathlib has no Cayley-Dickson doubling and no octonions"}
 Let $Q$ be an associative algebra over $F$ with a conjugation, and let $\gamma \in F$, $\gamma \ne 0$. The **Cayley-Dickson doubling** of $Q$ by $\gamma$ is the vector space $C = Q \oplus Q$ with the product
 $$ (a, b)(c, d) = (a c + \gamma \, \bar d \, b, \ \ d a + b \, \bar c) . $$ {#eq:ndpl-doubling}
 On $C$ we put $\overline{(a, b)} = (\bar a, -b)$ and $N(a, b) = N(a) - \gamma N(b)$.
@@ -91,7 +91,7 @@ $$ N(a + b \ell) = N(a) + N(b) , $$
 a sum of eight squares. It is $0$ only for $x = 0$, so each nonzero octonion has an inverse, and @eq:ndpl-doubling-inverse holds in $\mathbb{O}$. We number a basis:
 $$ e_1 = i, \quad e_2 = j, \quad e_3 = i j, \quad e_4 = \ell, \quad e_5 = i \ell, \quad e_6 = j \ell, \quad e_7 = (ij) \ell . $$
 With @eq:ndpl-doubling we find $e_s^2 = -1$ for each $s$, $e_s e_r = -e_r e_s$ for $s \ne r$, and the seven rules
-$$ e_1 e_2 = e_3, \quad e_1 e_4 = e_5, \quad e_1 e_7 = e_6, \quad e_2 e_4 = e_6, \quad e_2 e_5 = e_7, \quad e_3 e_4 = e_7, \quad e_3 e_6 = e_5 . $$ {#eq:ndpl-octonion-rules}
+$$ e_1 e_2 = e_3, \ e_1 e_4 = e_5, \ e_1 e_7 = e_6, \ e_2 e_4 = e_6, \ e_2 e_5 = e_7, \ e_3 e_4 = e_7, \ e_3 e_6 = e_5 . $$ {#eq:ndpl-octonion-rules}
 For example, $e_1 e_7 = (i, 0)(0, ij) = (0, (ij) i) = (0, j) = e_6$, since $(ij) i = -i^2 j = j$. Each rule $e_r e_s = e_u$ comes with its cyclic shifts $e_s e_u = e_r$ and $e_u e_r = e_s$. Each triple $\{r, s, u\}$ of the seven rules is a line of the Fano plane on the points $1, \dots, 7$, and @fig:ndpl-fano draws the lines with arrows.
 
 ::: figure fig:ndpl-fano {fig=g25-ndpl-fano width=0.55}

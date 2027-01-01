@@ -2,7 +2,7 @@
 title: Spreads
 ---
 
-Section 6.3 described translation planes by a product. This section gives a second description, without coordinates: by a set of subspaces of a vector space. For spreads over a field it is Theorem 3.1 in Moorhouse's notes [@moorhouse2007]. The notes of this chapter say where it comes from. It shows at once that a finite translation plane has the order of a prime power, and it is the tool of Section 6.5.
+Section 6.3 described translation planes by a product. This section gives a second description, without coordinates: by a set of subspaces of a vector space. For spreads over a field it is Theorem 3.1 in Moorhouse's notes [@moorhouse2007]. It shows at once that a finite translation plane has the order of a prime power, and it is the tool of Section 6.5.
 
 Chapter 3 defined spreads of a vector space (@def:vebl-spread), and Section 3.7 said that they give planes. Here we keep that promise. We need a little more than a partition of the nonzero vectors, since the space may be infinite.
 
@@ -48,11 +48,11 @@ In this chapter we call such a set $\Sigma$ a spread of $V$ over $K$. If $V$ has
 
 A quasifield gives a spread. Let $Q$ be a quasifield and $V = Q \times Q$. Let $S_m = \{ (x, m \circ x) : x \in Q \}$ for $m \in Q$, and $S_\infty = \{ (0, y) : y \in Q \}$. By the left distributive law each $S_m$ is a subgroup. The line $[m, b]$ of $\Pi(Q)$ is the coset $(0, b) + S_m$, and the line $[c]$ is $(c, 0) + S_\infty$. So the affine part of $\Pi(Q)$ is the plane of the cosets of these subgroups. By the proof of @thm:ndpl-quasifield the translations with the centre $(m)$ are the maps $\tau_{u, m \circ u}$, and those with the centre $(\infty)$ are the maps $\tau_{0, v}$. So the isomorphism $(u, v) \mapsto \tau_{u, v}$ maps $S_m$ onto $T_{(m)}$ and $S_\infty$ onto $T_{(\infty)}$.
 
+For example, take the spread of @ex:vebl-f4-spread. Its five members are the sets $\{0\} \cup \{1, 2, 3\}$, $\{0\} \cup \{4, 8, 12\}$ and so on, and the sum of two vectors is the sum of binary digits without a carry. The plane $A(\Sigma)$ has $16$ points and $20$ lines of $4$ points each. The line through $1$ and $6$ is found as follows. The sum $1 + 6 = 7$ lies in the member $\{0, 7, 9, 14\}$, so the line is $1 + \{0, 7, 9, 14\} = \{1, 6, 8, 15\}$. @fig:ndpl-spread shows the members and one class of parallels.
+
 ::: figure fig:ndpl-spread {fig=g25-ndpl-spread width=0.85}
 The spread of $\mathbb{F}_2^4$ from @ex:vebl-f4-spread. The $16$ vectors are the numbers $0$ to $15$. Left: the five members, one colour each, all through $0$. Right: the four cosets of the member $\{0, 7, 9, 14\}$, which are four parallel lines of the plane of order $4$.
 :::
-
-For example, take the spread of @ex:vebl-f4-spread. Its five members are the sets $\{0\} \cup \{1, 2, 3\}$, $\{0\} \cup \{4, 8, 12\}$ and so on, and the sum of two vectors is the sum of binary digits without a carry. The plane $A(\Sigma)$ has $16$ points and $20$ lines of $4$ points each. The line through $1$ and $6$ is found as follows. The sum $1 + 6 = 7$ lies in the member $\{0, 7, 9, 14\}$, so the line is $1 + \{0, 7, 9, 14\} = \{1, 6, 8, 15\}$. @fig:ndpl-spread shows the members and one class of parallels.
 
 ## The order of a finite translation plane
 
@@ -64,12 +64,12 @@ Let $\Pi$ be a finite translation plane with respect to a line $l$. Then its ker
 The kernel is a finite division ring by @lem:dsrg-kernel, so it is a field by @thm:csa-little-wedderburn. A finite field has a prime characteristic $p$, and it is a vector space over its prime field $\mathbb{F}_p$, so it has $q = p^e$ elements for some $e \ge 1$. By part 2 of @thm:ndpl-spread, $\Pi$ is isomorphic to $\Pi(\Sigma)$ with $\Sigma = \{ T_C : C \in l \}$. The space $T$ has finite dimension, so all $T_C$ have the same dimension $d$ and $T$ has the dimension $2d$, as we saw above. A line of $A(\Sigma)$ is a coset of some $T_C$, so it has $q^d$ points. So the affine plane has the order $q^d$, and by @thm:rpp-affine-completion so has $\Pi$.
 :::
 
-So no plane of order $6$, $10$, $12$, $14$ or $15$ is a translation plane. For the order $12$ this is a real piece of information. In 2027 it is not known whether a plane of order $12$ exists (@sec:rpp-axioms). But if one exists, no line of it is a translation line.
+So no plane of order $6$, $10$, $12$, $14$ or $15$ is a translation plane. For the order $12$ this is a real piece of information. It is not known whether a plane of order $12$ exists (@sec:rpp-axioms), and on 1 January 2027, the day of our search, we found no report that settles it. But if one exists, no line of it is a translation line.
 
 ## The kernel and the figure of Desargues
 
-The kernel can be computed from a quasifield. Let $Q$ be a quasifield and let $\varphi$ be an element of the kernel of $\Pi(Q)$. By the isomorphism above we may read $\varphi$ as an endomorphism of $(Q \times Q, +)$ that maps each $S_m$ and $S_\infty$ into itself. It maps $S_0 = Q \times 0$ and $S_\infty = 0 \times Q$ into themselves, so $\varphi(x, y) = (f(x), g(y))$ for two additive maps $f$ and $g$. It maps $S_1 = \{ (x, x) \}$ into itself, so $f = g$. It maps $S_m$ into itself, so $f(m \circ x) = m \circ f(x)$ for all $m$ and $x$. With $x = 1$ this gives $f(m) = m \circ k$, where $k = f(1)$. So $\varphi(x, y) = (x \circ k, y \circ k)$, where $k$ lies in the set
-$$ K(Q) = \{ k \in Q : (x + y) \circ k = x \circ k + y \circ k \text{ and } (m \circ x) \circ k = m \circ (x \circ k) \text{ for all } x, y, m \} . $$ {#eq:ndpl-kernel-q}
+The kernel can be computed from a quasifield. Let $Q$ be a quasifield and let $\varphi$ be an element of the kernel of $\Pi(Q)$. By the isomorphism above we may read $\varphi$ as an endomorphism of $(Q \times Q, +)$ that maps each $S_m$ and $S_\infty$ into itself. It maps $S_0 = Q \times 0$ and $S_\infty = 0 \times Q$ into themselves, so $\varphi(x, y) = (f(x), g(y))$ for two additive maps $f$ and $g$. It maps $S_1 = \{ (x, x) \}$ into itself, so $f = g$. It maps $S_m$ into itself, so $f(m \circ x) = m \circ f(x)$ for all $m$ and $x$. With $x = 1$ this gives $f(m) = m \circ k$, where $k = f(1)$. So $\varphi(x, y) = (x \circ k, y \circ k)$, where $k$ lies in the set $K(Q)$ of the elements $k \in Q$ such that for all $x$, $y$, $m \in Q$
+$$ (x + y) \circ k = x \circ k + y \circ k \quad \text{and} \quad (m \circ x) \circ k = m \circ (x \circ k) . $$ {#eq:ndpl-kernel-q}
 Conversely, for each $k \in K(Q)$ the map $(x, y) \mapsto (x \circ k, y \circ k)$ is additive and maps each $S_m$ and $S_\infty$ into itself. So the kernel of $\Pi(Q)$ is the set of these maps, one for each $k \in K(Q)$.
 
 For a division ring $D$ we get $K(D) = D$, as in part 3 of @thm:dsrg-coordinates. For the near-field of Section 6.1 we get $K(Q) = \mathbb{F}_3$. For $k \in \mathbb{F}_3$ we have $x \circ k = x k$ for each $x$, since $k^3 = k$, so both laws of @eq:ndpl-kernel-q hold. For $k \notin \mathbb{F}_3$ we have $k^3 \ne k$. Take $x = 1$ and $y = 1 + i$, so that $x + y = 2 + i$ is not a square. Then $(x + y) \circ k = (2 + i) k^3$, but $x \circ k + y \circ k = k + (1 + i) k^3$, and these differ since $k^3 \ne k$.
@@ -86,7 +86,7 @@ Let $\Pi$ be a translation plane with respect to a line $l$, with the kernel $K$
 *The last statement.* By part 1 of @thm:ndpl-spread each $\lambda \in K_0$ gives an element of the kernel $K$, and we identify $T$ with $V$. Let $S = K_0 s$ be a member. Then $K_0 s \subseteq K s \subseteq S$, so $S = K s$ has dimension $1$ over $K$.
 :::
 
-The two kernels in the statement must be kept apart. The dimension of the members over a smaller division ring decides nothing. In the spread of @fig:ndpl-spread the members have dimension $2$ over $\mathbb{F}_2$. But this spread comes from the field $\mathbb{F}_4$: its members are the lines through $0$ of $\mathbb{F}_4^2$. The maps $v \mapsto \omega v$ of $\mathbb{F}_4^2$ map each member into itself, so the full kernel contains $\mathbb{F}_4$, and over $\mathbb{F}_4$ the members have dimension $1$. So the plane of order $4$ is Desarguesian. In the same way the members $y = m x$ of the spread of a field $\mathbb{F}_{q^2}$ have dimension $2$ over $\mathbb{F}_q$.
+The dimension over a smaller division ring decides nothing. In the spread of @fig:ndpl-spread the members have dimension $2$ over $\mathbb{F}_2$. But they are the lines through $0$ of $\mathbb{F}_4^2$, so the kernel contains the maps $v \mapsto \omega v$, the members have dimension $1$ over $\mathbb{F}_4$, and the plane of order $4$ is Desarguesian.
 
 For the near-field of order $9$ the full kernel is $\mathbb{F}_3$, and the members $S_m$ have $9$ elements, so they have dimension $2$ over it. By @prop:ndpl-kernel the plane of Section 6.1 is not Desarguesian. This is the third proof of this fact.
 

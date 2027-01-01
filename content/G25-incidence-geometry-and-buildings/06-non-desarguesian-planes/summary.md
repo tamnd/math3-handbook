@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The field with nine elements with the product $a \circ b = ab^3$ for a non-square $a$ is a near-field, and the lines $y = m \circ x + b$ give a plane of order $9$ in which a figure of Desargues does not close (@def:ndpl-nine, @ex:ndpl-nine-figure).
+- The field with nine elements with the product $a \circ b = ab^3$ for a non-square $a$ is a near-field. The lines $y = m \circ x + b$ give a plane of order $9$ in which a figure of Desargues does not close (@def:ndpl-nine, @ex:ndpl-nine-figure).
 - Four points of a plane, no three on a line, give coordinates in a planar ternary ring, and each planar ternary ring comes from a plane (@def:ndpl-ternary, @thm:ndpl-ternary).
 - A plane is a translation plane for its line at infinity if and only if $T(m, x, b) = m \circ x + b$ for a quasifield. It is Desarguesian if and only if the quasifield is a division ring (@thm:ndpl-quasifield, @prop:ndpl-associative, @cor:ndpl-desarguesian).
 - The translation planes are the planes of the spreads of vector spaces over their kernel. So a finite translation plane has a prime power as its order (@thm:ndpl-spread, @cor:ndpl-order, @prop:ndpl-kernel).
@@ -18,8 +18,6 @@ title: Summary
 | --- | --- | --- |
 | $a \circ b$ | the product of a quasifield or a near-field | @sec:ndpl-opening |
 | $T(m, x, b)$ | the operation of a planar ternary ring | @sec:ndpl-ternary |
-| $(x, y)$, $(m)$, $(\infty)$ | the points of a plane with coordinates | @sec:ndpl-ternary |
-| $[m, b]$, $[c]$, $l_\infty$ | the lines $y = T(m, x, b)$, $x = c$ and the line at infinity | @sec:ndpl-ternary |
 | $\Pi(Q)$ | the plane of a quasifield $Q$ | @sec:ndpl-quasifield |
 | $\tau_{u, v}$ | the translation $(x, y) \mapsto (x + u, y + v)$ | @sec:ndpl-quasifield |
 | $A(\Sigma)$, $\Pi(\Sigma)$ | the affine plane of a spread $\Sigma$ and its completion | @sec:ndpl-spreads |

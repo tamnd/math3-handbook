@@ -46,8 +46,6 @@ since $\varphi_a$ is multiplicative. If $a = 0$ or $b = 0$, both sides are $0$.
 
 So the nonzero elements form a group under $\circ$, and the sum and the product obey all laws of a division ring except one. The elements of $\mathbb{F}_3$ behave better: for $a \in \mathbb{F}_3$ and each $x$ we have $a \circ x = x \circ a = a x$, since $a$ is a square and $a^3 = a$. Section 6.6 proves all this for each odd $q$ in place of $3$ (@prop:ndpl-near-field).
 
-The proof of step 3 shows what the rule needs. The map $b \mapsto b^3$ is a field automorphism of order $2$, and $a b^3$ has the square class of $a b$. Without the second property the maps $\varphi_a$ would not compose as the square classes multiply.
-
 ## A plane with 91 points
 
 The sum and the new product give a plane in the same way as a field does.
@@ -65,7 +63,7 @@ The program `examples/G25/ternary` searches for two triangles in perspective who
 
 ::: example ex:ndpl-nine-figure (An open figure of Desargues)
 Let $C = (0, 0)$, and let
-$$ A_0 = (1, 0), \quad A_1 = (1, 1), \quad A_2 = (2, 1), \qquad B_0 = (2, 0), \quad B_1 = (2 + i, 2 + i), \quad B_2 = (2 + i, 1 + 2i) . $$ {#eq:ndpl-nine-points}
+$$ A_0 = (1, 0), \quad A_1 = (1, 1), \quad A_2 = (2, 1), \qquad B_0 = (2, 0), \quad B_1 = (2 + i, 2 + i), \quad B_2 = (2 + i, 1 + 2i) . $$
 The lines through $C$ are $[0, 0]$, $[1, 0]$ and $[2, 0]$, with the equations $y = 0$, $y = x$ and $y = 2x$. The first contains $A_0$ and $B_0$, the second $A_1$ and $B_1$, and the third $A_2$ and $B_2$, since $2 \cdot 2 = 1$ and $2(2 + i) = 1 + 2i$. So the triangles are in perspective from $C$.
 
 Now the sides. The slopes $2 + 2i$ and $1 + i$ are not squares, so on these lines $m \circ x = m \bar x$.

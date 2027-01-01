@@ -683,6 +683,8 @@ symbols:
         meaning: 'the size at time t of a population with random births and deaths'
       - scope: F11/12-type-theory-and-lean
         meaning: 'the nerve of a category, as N(\mathcal{C})'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the norm x^(q+1) of F_(q^2), or the norm of an algebra with a conjugation, as N(x)'
   - latex: '. + .'
     meaning: the sum of two subspaces, the vectors u + w with u in U and w in W
     concept: subspace-sum
@@ -6574,6 +6576,8 @@ symbols:
         concept: term-algebra
       - scope: G25/05-finite-planes
         meaning: 'the sum 1 + x + \dots + x^{v - 1} in \mathbb{Z}[x]/(x^v - 1)'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the operation of a planar ternary ring, as T(m, x, b)'
   # D11 Olympiad Combinatorics, Chapter 1
   - latex: 'J(.)'
     meaning: the survivor of the Josephus circle of n people, as J(n)
@@ -7377,6 +7381,8 @@ symbols:
         meaning: 'the rate of infection at the age $\tau$ of an infection'
       - scope: C21/05-extensive-games
         meaning: 'the set of moves after a history h or at an information set I'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the affine plane of a spread, as A(\Sigma)'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -13267,6 +13273,8 @@ symbols:
         meaning: 'the reverse arc of the arc a in the residual network'
       - scope: A15/09-classical-groups
         meaning: 'the conjugate a^q of an element a of \mathbb{F}_{q^2}'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the conjugate of an element a of an algebra with a conjugation'
   - latex: 'i_k'
     meaning: the random index of SGD at step k
     concept: stochastic-gradient-descent
@@ -17064,6 +17072,8 @@ symbols:
         meaning: the sum K_0 + ... + K_t of Krawtchouk polynomials
       - scope: N11/06-schauder-estimates
         meaning: the operator (1 - t) L_0 + t L_1 between two operators
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the line x + y \circ t + z = 0 of a Hughes plane'
   - latex: 'u_n'
     meaning: the probability that n is a renewal time
     volume: P4
@@ -26332,10 +26342,6 @@ symbols:
     concept: code-of-projective-plane
     volume: G25
   # G25 Incidence Geometry and Buildings, Chapter 6
-  - latex: 'T(., ., .)'
-    meaning: 'the operation of a planar ternary ring, as T(m, x, b)'
-    concept: planar-ternary-ring
-    volume: G25
   - latex: '(., ., .)'
     meaning: 'the associator (xy)z - x(yz) of three elements of a ring, as (x, y, z)'
     concept: alternative-division-ring
