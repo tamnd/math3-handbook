@@ -161,6 +161,6 @@ $$ H^*(\operatorname{Gr}_2(\mathbb{R}^4)) = \mathbb{Z}/2[w_1, w_2] / (w_1^3, \ w
 
 - This chapter defines the classes by one relation in $H^*(P(E))$. Section 2.7 reads $w_1$ and $w_2$ from loops and from frames over cells. Which definition would you show first to a friend, and why?
 - The classes cannot see that $TS^2$ is not trivial, since $w(TS^2) = 1$. What kind of invariant could see it? Think of the orientation and of integer coefficients.
-- The table of Section 2.9 gives the same bound for all $n$ from $2^{s-1}$ to $2^s - 1$. Why is the bound weak just below a power of $2$, and what does this say about the method?
+- The table of Section 2.9 gives the same bound for all $n$ from $2^{s-1}$ to $2^s - 1$. Why is the bound weak directly below a power of $2$, and what does this say about the method?
 
 *Project.* Draw Pascal's triangle modulo $2$ by hand down to row $17$, with a dark square for each odd entry. Compare it with @fig:swhc-pascal. Read off $w(T\mathbb{R}P^n)$ for $n \leq 16$ from the rows, and find the rows with only two dark squares. Then compute $\bar w(\mathbb{R}P^n)$ from the row $2^s - n - 1$, as in @exr:swhc-immersion, and compare with the table of Section 2.9.

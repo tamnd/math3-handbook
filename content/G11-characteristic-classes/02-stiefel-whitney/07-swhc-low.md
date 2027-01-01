@@ -17,6 +17,7 @@ Let $X$ be path-connected, with a base point $x_0$.
 :::
 
 ::: proof
+
 1. The path $-\tilde{\omega}$ is the lift from $-v$, by uniqueness, so the choice of $v$ does not matter. By @cor:covr-path-homotopy, homotopic loops give the same value. The lift of a product $\omega * \omega'$ is $\tilde{\omega}$ followed by the lift of $\omega'$ from $\pm v$, and the signs multiply. So $\mu_L$ is a homomorphism. An isomorphism $\phi \colon L \to L'$ gives the map $v \mapsto \phi(v) / |\phi(v)|$ from $S(L)$ to $S(L')$ over $X$. It commutes with $v \mapsto -v$ and maps lifts to lifts. Two metrics on one bundle are the case $\phi = \mathrm{id}$.
 2. The space $S(f^* L)$ consists of the pairs $(y, v)$ with $v \in S(L)$ over $f(y)$. For a loop $\omega$ in $Y$, the path $t \mapsto (\omega(t), \widetilde{f \omega}(t))$ is the lift of $\omega$.
 3. Let $v(t)$ and $v'(t)$ be lifts of $\omega$ to $S(L)$ and $S(L')$. In local isometric trivializations the vectors are numbers $\pm 1$. So $v(t) \otimes v'(t)$ is a continuous path of unit vectors in $L \otimes L'$, and the map $A_t$ with $A_t v(t) = v'(t)$ is a continuous path of unit vectors in $\operatorname{Hom}(L, L')$. At $t = 1$ each of them is the product of the two signs times its value at $t = 0$.
@@ -24,7 +25,7 @@ Let $X$ be path-connected, with a base point $x_0$.
 
 Every CW complex is locally contractible [@hatcher2002, Proposition A.4, p. 522]. So a connected CW complex is path-connected, locally path-connected and semilocally simply connected, and the results on covering spaces of G5 apply to it.
 
-::: proposition prop:swhc-line-bundles (Line bundles are classified by w_1) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
+::: proposition prop:swhc-line-bundles (Line bundles are classified by $w_1$) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
 Let $X$ be a base. Then $L \mapsto w_1(L)$ is a bijection from the line bundles over $X$, up to isomorphism, onto $H^1(X)$, and $w_1(L \otimes L') = w_1(L) + w_1(L')$. So $\otimes$ makes these line bundles a group, isomorphic to $H^1(X)$. For a path-connected CW complex $X$, the isomorphism $\Theta$ of @prop:coh-h1-hom sends $w_1(L)$ to $\mu_L$.
 :::
 
@@ -87,7 +88,7 @@ A path from $\lambda(1)^{-1}$ to $1$ gives a homotopy from $\lambda$ to the loop
 
 Now we need a test bundle over $S^2$. Let $\gamma_{\mathbb{R}}$ be the tautological bundle $\gamma$ over $\mathbb{C}P^1 = \operatorname{Gr}_1(\mathbb{C}^2)$, with each fibre seen as a real plane. The map $[z_0, z_1] \mapsto (2 z_0 \bar{z}_1, |z_0|^2 - |z_1|^2)$, with $|z_0|^2 + |z_1|^2 = 1$, is a homeomorphism $\mathbb{C}P^1 \to S^2 \subseteq \mathbb{C} \times \mathbb{R}$. Indeed it is continuous, and a point $(w, t)$ fixes $|z_0|^2$, $|z_1|^2$ and $z_0 \bar{z}_1$, so it is a bijection from a compact space onto a Hausdorff one.
 
-::: lemma lem:swhc-test-bundle (Bundles over the sphere and w_2) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
+::: lemma lem:swhc-test-bundle (Bundles over the sphere and $w_2$) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
 Let $E$ be a bundle of rank $k \geq 3$ over $S^2$. Then $E$ is trivial exactly if $w_2(E) = 0$. The bundle $\gamma_{\mathbb{R}} \oplus \varepsilon^{k-2}$ is not trivial.
 :::
 
@@ -105,14 +106,14 @@ In this situation, $\bar{F}^* V$ is trivial exactly if $g$ is nullhomotopic.
 Let $g$ extend to $G \colon D^2 \to SO(k)$. The frame $u G$ of $F^* V$ equals $\beta$ at each point of $S^1$. So it induces a frame of $\bar{F}^* V$ over $D^2 / S^1$, which is continuous since $D^2 \to S^2$ is a quotient map. Conversely, let $\bar{F}^* V$ have a frame. Pull it back to $D^2$ and make it orthonormal. This gives a frame $u h$ of $F^* V$, with $h \colon D^2 \to O(k)$, that is a constant basis $\beta c$ on $S^1$. Then $g = h c^{-1}$ on $S^1$. The map $h c^{-1}$ is defined on $D^2$, and its determinant is constant and equal to $1$. So $g$ extends over $D^2$, and it is nullhomotopic by @prop:htpy-nullhomotopic-extends.
 :::
 
-::: theorem thm:swhc-w2 (The class w_2 and the 2-skeleton) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
+::: theorem thm:swhc-w2 (The class $w_2$ and the 2-skeleton) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
 Let $X$ be a CW complex, and let $E$ be an oriented bundle of rank $k \geq 3$ over $X$. Then $w_2(E) = 0$ exactly if $E$ is trivial over the $2$-skeleton $X^2$.
 :::
 
 The plan of the proof is as follows.
 
 1. Reduce to $X = X^2$, and trivialize $E$ over $X^1$ with a frame $s$.
-2. Each $2$-cell $\alpha$ gives a loop $g_\alpha$ of rotations, and $o_\alpha(s) = g_\alpha^* \theta$.
+2. Each $2$-cell $\alpha$ gives a loop $g_\alpha$ of rotations, and $o_\alpha(s) = g_\alpha^* \theta$. @fig:swhc-skeleton shows this loop.
 3. Collapse $X^1$ to compute $w_2(E)$ from the numbers $o_\alpha(s)$.
 4. A change of the frame over $X^1$ changes these numbers by the coboundary of any class in $H^1(X^1)$.
 

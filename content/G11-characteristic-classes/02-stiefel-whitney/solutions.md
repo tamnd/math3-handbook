@@ -56,7 +56,7 @@ title: Solutions
 ::: answer chk:swhc-numbers
 
 1. The normal line of $S^n$ in $\mathbb{R}^{n+1}$ has the section $x \mapsto (x, x)$, so $TS^n \oplus \varepsilon^1$ is trivial and $w(S^n) = 1$. Each monomial of degree $n \geq 1$ contains some $w_i$ with $i \geq 1$, so all numbers are $0$. This agrees with @prop:swhc-boundary, since $S^n = \partial D^{n+1}$.
-2. By @prop:swhc-projective, $w(\mathbb{R}P^5) = (1 + a)^6 = (1 + a^2)^3 = 1 + a^2 + a^4$, since $a^6 = 0$. So $w_1 = w_3 = w_5 = 0$. A monomial in $w_2$ and $w_4$ alone has even degree. So each monomial of degree $5$ contains $w_1$, $w_3$ or $w_5$, and it is $0$.
+2. By @prop:swhc-projective, $w(\mathbb{R}P^5) = (1 + a)^6 = (1 + a^2)^3 = 1 + a^2 + a^4$, since $a^6 = 0$. So $w_1 = w_3 = w_5 = 0$. A monomial that contains only $w_2$ and $w_4$ has even degree. So each monomial of degree $5$ contains $w_1$, $w_3$ or $w_5$, and it is $0$.
 3. No. The numbers add over disjoint unions. With the lists of @prop:swhc-n4 the sum is $(1, 0, 0, 0, 1) + (0, 0, 0, 1, 1) = (1, 0, 0, 1, 0)$. This list is not $0$, so the union does not bound, by @prop:swhc-boundary.
 :::
 
@@ -65,6 +65,7 @@ title: Solutions
 1. If $\mathbb{R}P^n$ does not immerse in $\mathbb{R}^N$, it does not immerse in a smaller $\mathbb{R}^{N'}$ either. So the table rules out $\mathbb{R}^{n+1}$ exactly if its last column is $\mathbb{R}^N$ with $N \geq n + 1$. This holds for $n = 4, 5, 8, 9, 10, 11, 12, 13, 16$. For $n = 1, 2, 3, 6, 7, 14, 15$ it does not hold.
 2. From $v_1 = w_1$, $v_2 = w_1^2 + w_2$, $v_3 = w_1^3$ and $v_4 = w_1^4 + w_1^2 w_2 + w_2^2$ we get
 $$ v_5 = w_1 v_4 + w_2 v_3 = w_1^5 + w_1 w_2^2 , \qquad v_6 = w_1 v_5 + w_2 v_4 = w_1^6 + w_1^4 w_2 + w_2^3 . $$
+
 3. Let $I$ be the ideal of $v_{N-1}$ and $v_N$. If $v_{j-1}$ and $v_{j-2}$ lie in $I$, then so does $v_j = w_1 v_{j-1} + w_2 v_{j-2}$. By induction over $j \geq N + 1$, each $v_j$ with $j \geq N - 1$ lies in $I$. So all the relations $v_j = 0$ for $j \geq N - 1$ generate the same ideal $I$.
 :::
 

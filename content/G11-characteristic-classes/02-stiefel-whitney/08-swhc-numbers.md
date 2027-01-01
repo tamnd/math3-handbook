@@ -42,7 +42,7 @@ The plan of the proof is as follows.
 4. The local orientations show that this class is $[M]$.
 
 ::: proof
-*Step 1.* The maps $e_s$ are homotopic to each other in $W^\circ$, so we take $s = \tfrac18$. For an interval $T \subseteq [0, 1)$ write $\kappa_T = \kappa(M \times T)$. The set $\kappa_{[0, 1/4)}$ is open in $W$, so $A = W \setminus \kappa_{[0, 1/4)}$ is compact, and it lies in $W^\circ$. Let $\mu_A \in H_{n+1}(W^\circ, W^\circ \setminus A)$ be the class of the $\mathbb{Z}/2$-orientation of $W^\circ$, by @prop:pdual-z2-orientable and part 3 of @lem:pdual-compact. Here $W^\circ \setminus A = N_-$ with $N_- = \kappa_{(0, 1/4)}$. Let $z = \partial \mu_A \in H_n(N_-)$. By the sequence of the pair $(W^\circ, N_-)$, the image of $z$ in $H_n(W^\circ)$ is $0$.
+*Step 1.* The maps $e_s$ are homotopic to each other in $W^\circ$, so we take $s = \tfrac18$. For an interval $T \subseteq [0, 1)$ write $\kappa_T = \kappa(M \times T)$. The set $\kappa_{[0, 1/4)}$ is open in $W$, so $A = W \setminus \kappa_{[0, 1/4)}$ is compact, and it lies in $W^\circ$. Let $\mu_A \in H_{n+1}(W^\circ, W^\circ \setminus A)$ be the class of the $\mathbb{Z}/2$-orientation of $W^\circ$, by @prop:pdual-z2-orientable and part 3 of @lem:pdual-compact. Here $W^\circ \setminus A = N_-$ with $N_- = \kappa_{(0, 1/4)}$, as in @fig:swhc-collar. Let $z = \partial \mu_A \in H_n(N_-)$. By the sequence of the pair $(W^\circ, N_-)$, the image of $z$ in $H_n(W^\circ)$ is $0$.
 
 The projection $p \colon N_- \to M$, $\kappa(x, t) \mapsto x$, has $p e_{1/8} = \mathrm{id}$. The maps $\kappa(x, t) \mapsto \kappa(x, (1 - r) t + r / 8)$ form a homotopy in $N_-$ from $\mathrm{id}$ to $e_{1/8} p$. So $e_{1/8*}$ is the inverse of $p_*$, and it suffices to show that $p_* z = [M]$.
 

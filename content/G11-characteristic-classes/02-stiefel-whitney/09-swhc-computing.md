@@ -97,7 +97,7 @@ The table lists the degrees $i$ with $w_i \neq 0$ and with $\bar w_i \neq 0$. Th
 
 The rows agree with the earlier sections. The class $w$ is $1$ for $n = 1, 3, 7, 15$, as @prop:swhc-parallelizable says. For $n = 5$ and $n = 9$ the rows are those of @ex:swhc-small-rp and @ex:swhc-rp9. For $n = 2^r$ the last column is $\mathbb{R}^{2n-2}$, as in @prop:swhc-immersion.
 
-The last column shows a pattern. Let $2^s$ be the least power of $2$ with $2^s > n$. Then the column is $\mathbb{R}^{2^s - 2}$, and the tests check this for each $n \leq 200$. @exr:swhc-immersion proves it for all $n$. So the dual classes give the same bound for all $n$ from $2^{s-1}$ to $2^s - 1$, and this bound is weakest just below a power of $2$.
+The last column shows a pattern. Let $2^s$ be the least power of $2$ with $2^s > n$. Then the column is $\mathbb{R}^{2^s - 2}$, and the tests check this for each $n \leq 200$. @exr:swhc-immersion proves it for all $n$. So the dual classes give the same bound for all $n$ from $2^{s-1}$ to $2^s - 1$, and this bound is weakest directly below a power of $2$.
 
 ## Grassmannians of planes
 

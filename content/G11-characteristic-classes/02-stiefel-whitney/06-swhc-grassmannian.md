@@ -16,6 +16,7 @@ Let $n, k \geq 0$.
 :::
 
 ::: proof
+
 1. For a partition $\lambda$ with $r$ parts let $\lambda'_i$ be the number of indices $j$ with $\lambda_j \geq i$, for $1 \leq i \leq \lambda_1$. Since the parts decrease, $\lambda'_i \geq j$ holds exactly if $\lambda_j \geq i$. The numbers $\lambda'_i$ decrease, and their sum is $n$, since $\lambda_j$ is the number of $i$ with $i \leq \lambda_j$. So $\lambda'$ is a partition of $n$ with $\lambda_1$ parts, and its largest part is $\lambda'_1 = r$. The equivalence gives $\lambda''_j = \# \{ i : \lambda'_i \geq j \} = \# \{ i : \lambda_j \geq i \} = \lambda_j$, so $\lambda \mapsto \lambda'$ is its own inverse. It sends the partitions with at most $k$ parts onto those with largest part at most $k$.
 2. A partition with parts at most $k$ is given by the numbers $\beta_i$ of its parts equal to $i$, for $1 \leq i \leq k$. These are any numbers $\beta_i \geq 0$ with $\sum_i i \beta_i = n$, and they are the exponents of exactly one monomial of degree $n$.
 :::
