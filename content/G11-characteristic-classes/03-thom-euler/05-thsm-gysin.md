@@ -8,7 +8,7 @@ Let $R$ be a commutative ring with $1$. We use the name $e(E)$ also for the imag
 
 ::: theorem thm:thsm-gysin (Gysin sequence) {lean="none: Mathlib has no singular cohomology and no Euler class"}
 Let $E$ be an oriented bundle of rank $k \geq 1$ over a base $B$, with a metric, and let $R$ be a commutative ring with $1$. There are maps $p_! \colon H^{n}(S(E); R) \to H^{n-k+1}(B; R)$ such that the sequence
-$$ \cdots \to H^{i}(B; R) \xrightarrow{\ \cup e(E)\ } H^{i+k}(B; R) \xrightarrow{\ p^*\ } H^{i+k}(S(E); R) \xrightarrow{\ p_!\ } H^{i+1}(B; R) \xrightarrow{\ \cup e(E)\ } H^{i+k+1}(B; R) \to \cdots $$ {#eq:thsm-gysin}
+$$ \cdots \to H^{i}(B; R) \xrightarrow{\ \cup e(E)\ } H^{i+k}(B; R) \xrightarrow{\ p^*\ } H^{i+k}(S(E); R) \xrightarrow{\ p_!\ } H^{i+1}(B; R) \to \cdots $$ {#eq:thsm-gysin}
 is exact, where the first map is $x \mapsto x \cup e(E)$. If $E$ is not oriented, the same holds for $R = \mathbb{Z}/2$, with $e_2(E)$ in place of $e(E)$.
 :::
 
@@ -28,13 +28,9 @@ For $y \in H^{n}(B)$ the restriction of $\iota^* \pi^* y$ to $S(E)$ is $p^* y$, 
 Without an orientation, part 3 of @thm:thsm-thom gives the isomorphism $\varphi$ with coefficients in $\mathbb{Z}/2$, and the same computation gives $x \cup e_2(E)$.
 :::
 
-Some books put a sign in front of $p_!$, or they build $p_!$ from an integration over the fibres. A sign does not change kernels and images, so the sequence stays exact with each of these choices. Milnor and Stasheff state the sequence with $H^*(E_0)$ in place of $H^*(S(E))$ [@milnorstasheff1974, Theorem 12.2], and Hatcher states it for sphere bundles [@hatcher2002, §4.D, p. 438].
+The exact sequence @eq:thsm-gysin is the **Gysin sequence** of $E$. Some books put a sign in front of $p_!$, or they build $p_!$ from an integration over the fibres. A sign does not change kernels and images, so the sequence stays exact with each of these choices. Milnor and Stasheff state the sequence with $H^*(E_0)$ in place of $H^*(S(E))$ [@milnorstasheff1974, Theorem 12.2], and Hatcher states it for sphere bundles [@hatcher2002, §4.D, p. 438].
 
-@fig:thsm-gysin shows the pattern of the sequence. The map $\cup e(E)$ raises the degree by $k$, the map $p^*$ keeps it, and $p_!$ lowers it by $k - 1$.
-
-::: figure fig:thsm-gysin {fig=g11-thsm-gysin width=0.9}
-The Gysin sequence as a triangle. The map $\cup e(E)$ goes from $H^*(B)$ to $H^*(B)$ and raises the degree by $k$. Then $p^*$ goes to $H^*(S(E))$, and $p_!$ goes back to $H^*(B)$ and lowers the degree by $k - 1$. At each corner the image of the incoming map is the kernel of the outgoing map.
-:::
+The map $\cup e(E)$ raises the degree by $k$, the map $p^*$ keeps it, and $p_!$ lowers it by $k - 1$.
 
 Since $H^{i}(B) = 0$ for $i < 0$, the start of the sequence is short. For $n \leq k - 2$ the map $p^* \colon H^{n}(B) \to H^{n}(S(E))$ is an isomorphism. In degree $k - 1$ we get the exact sequence
 $$ 0 \to H^{k-1}(B) \xrightarrow{\ p^*\ } H^{k-1}(S(E)) \xrightarrow{\ p_!\ } H^{0}(B) \xrightarrow{\ \cup e(E)\ } H^{k}(B) \xrightarrow{\ p^*\ } H^{k}(S(E)) . $$ {#eq:thsm-gysin-start}
@@ -86,5 +82,5 @@ where $\ker(m)$ is the kernel of multiplication by $m$ on $\mathbb{Z}$. The grou
 
 1. Let $E = B \times \mathbb{R}^k$ be trivial. What does the Gysin sequence say about $H^*(B \times S^{k-1})$?
 2. Let $E$ be oriented of rank $2$ over $S^2$ with $\langle e(E), [S^2] \rangle = m \neq 0$. Compute $H^1(S(E))$ and $H^3(S(E))$.
-3. In the computation for $\mathbb{C}P^n$, why can the Gysin sequence alone not show that $H^{2n+2}(\mathbb{C}P^n) = 0$?
+3. In the computation for $\mathbb{C}P^n$, the Gysin sequence does not show that $H^{2n+2}(\mathbb{C}P^n) = 0$. Why not, and which fact fills the gap?
 :::

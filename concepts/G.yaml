@@ -16266,3 +16266,53 @@
   home: G11/02-stiefel-whitney/08-swhc-numbers
   prerequisites: [stiefel-whitney-class, fundamental-class, closed-manifold, cobordism-group]
   mathlib: none
+- id: oriented-vector-bundle
+  term:
+    en: oriented vector bundle
+    vi: phân thớ vectơ có định hướng
+  forms:
+    en: [oriented vector bundles, oriented bundle, oriented bundles, orientation of a bundle]
+    vi: [các phân thớ vectơ có định hướng, phân thớ có định hướng, định hướng của phân thớ]
+  home: G11/03-thom-euler/02-thsm-orientation
+  prerequisites: [vector-bundle, vector-space-orientation, singular-cohomology]
+  mathlib: none
+- id: thom-class
+  term:
+    en: Thom class
+    vi: lớp Thom
+  forms:
+    en: [Thom classes]
+    vi: [các lớp Thom]
+  home: G11/03-thom-euler/03-thsm-thom
+  prerequisites: [oriented-vector-bundle, singular-cohomology, relative-homology]
+  mathlib: none
+- id: thom-isomorphism
+  term:
+    en: Thom isomorphism
+    vi: đẳng cấu Thom
+  forms:
+    en: [Thom isomorphisms]
+    vi: [các đẳng cấu Thom]
+  home: G11/03-thom-euler/03-thsm-thom
+  prerequisites: [thom-class, cup-product, leray-hirsch-theorem]
+  mathlib: none
+- id: euler-class
+  term:
+    en: Euler class
+    vi: lớp Euler
+  forms:
+    en: [Euler classes]
+    vi: [các lớp Euler]
+  home: G11/03-thom-euler/04-thsm-euler
+  prerequisites: [thom-class, section-of-bundle]
+  mathlib: none
+- id: gysin-sequence
+  term:
+    en: Gysin sequence
+    vi: dãy Gysin
+  forms:
+    en: [Gysin sequences]
+    vi: [các dãy Gysin]
+  home: G11/03-thom-euler/05-thsm-gysin
+  prerequisites: [euler-class, thom-isomorphism, long-exact-cohomology-sequence]
+  mathlib: none

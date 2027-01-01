@@ -41,11 +41,7 @@ Here
 $$ \varphi \colon H^i(B; R) \to H^{i+k}(E, E_0; R) , \qquad \varphi(x) = \pi^* x \cup u_E . $$ {#eq:thsm-thom-iso}
 :::
 
-The class $u_E$ is the **Thom class** of $E$, and $\varphi$ is the **Thom isomorphism**. The cup product is the relative product $H^i(E) \times H^k(E, E_0) \to H^{i+k}(E, E_0)$ of G5. For $k = 0$ the set $E_0$ is empty and $E = B$. The orientation is a locally constant sign $\epsilon$, and $u_E = \epsilon \in H^0(B)$. @fig:thsm-thom-class shows the disc bundle of a line bundle and the restrictions of the Thom class.
-
-::: figure fig:thsm-thom-class {fig=g11-thsm-thom-class width=0.9}
-The disc bundle $D(E)$ of an oriented line bundle $E$ over an interval $B$. Each fibre $D(E_b)$ is a segment, and $S(E)$ is the upper and the lower edge. The Thom class restricts on each pair $(D(E_b), S(E_b))$ to the class that is $1$ on a path from the lower end to the upper end. The orientation picks these ends in a continuous way.
-:::
+The class $u_E$ is the **Thom class** of $E$, and $\varphi$ is the **Thom isomorphism**. The cup product is the relative product $H^i(E) \times H^k(E, E_0) \to H^{i+k}(E, E_0)$ of G5. For $k = 0$ the set $E_0$ is empty and $E = B$. The orientation is a locally constant sign $\epsilon$, and $u_E = \epsilon \in H^0(B)$.
 
 ::: proof
 *Plan.* Say that $u \in H^k(E_S, E^0_S)$ is a *Thom class over* $S$ if $u|_b = u_b$ for each $b \in S$. We first derive part 2 and the uniqueness from the existence. Then we build a Thom class over more and more sets, in the order of the proof of @prop:swhc-relative: contractible sets, disjoint unions, a gluing step, finite complexes, all complexes, and a base. Cohomology has coefficients in $\mathbb{Z}$ until the last paragraph. For $k = 0$ the class $\epsilon$ has all the properties, and $\varphi(x) = \epsilon x$ is bijective, so let $k \geq 1$.

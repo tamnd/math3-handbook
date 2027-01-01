@@ -4,7 +4,7 @@ title: Zeros of sections and the dual class
 
 Part 5 of @prop:thsm-euler says that a section without zeros kills the Euler class. This section makes the converse direction precise. A generic section vanishes on a submanifold $Z$, and the Euler class is the class that $Z$ represents. For the tangent bundle the zeros are the zeros of a vector field, and the count gives the Euler characteristic.
 
-In this section $M$ is a closed oriented smooth manifold of dimension $n$, that is, compact and without boundary. It need not be connected. By @prop:clsp-bases it is a base. Its fundamental class $[M] \in H_n(M)$ belongs to the homological orientation that the smooth orientation gives, as in @sec:pdual-link-orientation. There a positive chart at $p$ carries a fixed generator of $H_n(\mathbb{R}^n, \mathbb{R}^n \setminus 0)$ to the local orientation at $p$. This generator is the class of the standard simplex, so it is the class $g_n$ of @lem:thsm-standard. We put $g_0 = [\mathrm{pt}] \in H_0(\mathrm{pt})$, so that $\langle a_0, g_0 \rangle = 1$. A point with the orientation $\epsilon = \pm 1$ has the fundamental class $\epsilon [\mathrm{pt}]$.
+In this section $M$ is a closed oriented smooth manifold of dimension $n$, that is, compact and without boundary. It need not be connected. By @prop:clsp-bases it is a base. Its fundamental class $[M] \in H_n(M)$ belongs to the homological orientation that the smooth orientation gives, as in the section of G5 that links Poincaré duality with G4. There a positive chart at $p$ carries a fixed generator of $H_n(\mathbb{R}^n, \mathbb{R}^n \setminus 0)$ to the local orientation at $p$. This generator is the class of the standard simplex, so it is the class $g_n$ of @lem:thsm-standard. We put $g_0 = [\mathrm{pt}] \in H_0(\mathrm{pt})$, so that $\langle a_0, g_0 \rangle = 1$. A point with the orientation $\epsilon = \pm 1$ has the fundamental class $\epsilon [\mathrm{pt}]$.
 
 ## A cap product for two subspaces
 
@@ -31,11 +31,7 @@ So a basis of $T_zZ$ is positive if a positive basis of $\nu_z$, followed by it,
 
 By @thm:tubn-tubular there is a tube $e \colon \nu \to M$: a diffeomorphism onto an open neighbourhood $U$ of $Z$, with $e(z, 0) = z$, and with the derivative $v$ of $t \mapsto e(z, t v)$ at $t = 0$. It maps $\nu_0$ onto $U \setminus Z$. The closed set $M \setminus U$ lies in the open set $M \setminus Z$. So excision gives an isomorphism $H^k(M, M \setminus Z) \to H^k(U, U \setminus Z)$, by part 3 of @thm:coh-cohomology-axioms. Hence there is exactly one class $\tau'_Z \in H^k(M, M \setminus Z)$ with $e^*(\tau'_Z|_U) = u_\nu$. The *dual class* of $Z$ is its image
 $$ \tau_Z = j^* \tau'_Z \in H^k(M) . $$ {#eq:thsm-dual-class}
-@fig:thsm-dual shows the construction. The class $\tau'_Z$ lives near $Z$: it is $u_\nu$ on the tube and forgets the rest of $M$.
-
-::: figure fig:thsm-dual {fig=g11-thsm-dual width=0.9}
-(a) A closed curve $Z$ in a surface $M$ and its tube $U = e(\nu)$, with some normal segments. The class $\tau'_Z$ is the Thom class of $\nu$ on the tube, relative to $U \setminus Z$. (b) A closed curve that crosses $Z$ once. The value of $\tau_Z$ on it is $\pm 1$, the sign of the crossing.
-:::
+The class $\tau'_Z$ lives near $Z$: it is $u_\nu$ on the tube and forgets the rest of $M$.
 
 ::: proposition prop:thsm-dual-class (The dual class) {lean="none: Mathlib has no fundamental class and no cap product"}
 Let $Z \subseteq M$ be a compact submanifold without boundary, of codimension $k$, with an oriented normal bundle, and orient $Z$ by @eq:thsm-normal-first. Let $i \colon Z \to M$ be the inclusion. Then
@@ -74,11 +70,7 @@ $$ \langle e(E), [M] \rangle = \sum_{z \in Z} \operatorname{sign} \det ds_z , $$
 with the determinant taken in positive bases of $T_zM$ and $E_z$.
 :::
 
-By part 2 of @prop:clsp-smooth each bundle over $M$ is isomorphic to a smooth bundle, and the isomorphism carries the orientation along. So the theorem computes the Euler class of each oriented bundle over $M$. @fig:thsm-zeros shows parts 2 and 4 for a section of a bundle of rank $2$ over a surface.
-
-::: figure fig:thsm-zeros {fig=g11-thsm-zeros width=0.9}
-(a) A section of a plane bundle over a surface, drawn as arrows. It has two zeros. Around the left zero the arrows turn once in the positive sense, and around the right zero once in the negative sense. (b) The same zeros as points of $Z$ with the signs $+1$ and $-1$. Here $\langle e(E), [M] \rangle = 0$.
-:::
+By part 2 of @prop:clsp-smooth each bundle over $M$ is isomorphic to a smooth bundle, and the isomorphism carries the orientation along. So the theorem computes the Euler class of each oriented bundle over $M$.
 
 ::: proof
 *Part 1.* Each point of $M$ has a neighbourhood with a smooth frame of $E$. Since $M$ is compact, finitely many compact sets $K_j$ cover $M$, each inside the domain $W_j$ of a frame. Choose smooth functions $\rho_j$ that are $1$ on $K_j$ and $0$ outside a closed subset of $W_j$. The products of the $\rho_j$ with the frame sections, extended by $0$, are finitely many smooth sections $s_1, \dots, s_m$. At each point they span the fibre. Let $F(x, t) = \sum_i t_i s_i(x)$ on $M \times \mathbb{R}^m$. At a point with $F(x, t) = 0_x$, the derivatives in the directions $t_i$ are the vectors $s_i(x)$ of $E_x$, and they span $E_x$. So $F$ is transverse to $M_0$. By @thm:trnv-parametric, for almost all $t$ the section $F(\cdot, t)$ is transverse to $M_0$.

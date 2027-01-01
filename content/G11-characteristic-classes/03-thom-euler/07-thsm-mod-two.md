@@ -71,7 +71,7 @@ For an orientable $M$ the corollary is the reduction of @thm:thsm-tangent modulo
 
 ## Two formulas with Steenrod squares
 
-There are cohomology operations $\operatorname{Sq}^i \colon H^j(X, Y; \mathbb{Z}/2) \to H^{i+j}(X, Y; \mathbb{Z}/2)$, the *Steenrod squares*. They are natural, and $\operatorname{Sq}^j x = x \cup x$ for $x$ of degree $j$. The volume G10 on homotopy theory will define them. Here we only state two results with them, in order to place @prop:thsm-top-class.
+There are cohomology operations $\operatorname{Sq}^i \colon H^j(X, Y; \mathbb{Z}/2) \to H^{i+j}(X, Y; \mathbb{Z}/2)$, the *Steenrod squares*. They are natural, and $\operatorname{Sq}^j x = x \cup x$ for $x$ of degree $j$. The volume G10 on homotopy theory will define them. Here we only state two results with them, to place @prop:thsm-top-class.
 
 Milnor and Stasheff use the Thom isomorphism $\varphi$ modulo $2$ to define the Stiefel-Whitney classes [@milnorstasheff1974, §8]. Their definition is *Thom's identity*
 $$ \varphi(w_i(E)) = \operatorname{Sq}^i(u_E) , $$
