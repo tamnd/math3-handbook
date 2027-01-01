@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:epst-threshold
 1. $q = 1/3$, nên xác suất là $1 - q^2 = 8/9$.
-2. $n Q^n_{(j)} = \sum_{i \le j} E_i \, n/(n - i + 1)$, và mỗi thừa số $n/(n - i + 1)$ ít nhất bằng 1. Vậy nếu $\Gamma_{k+1} > \lambda W_{k+m}$, thì cũng có $n Q^n_{(k+1)} > \lambda W_{k+m}$. Do đó $T_n \le T_\infty$ với mỗi $n$ và mỗi kết cục: trên không gian này, dịch bệnh không bao giờ lớn hơn quá trình nhánh của nó.
+2. $n Q^n_{(j)} = \sum_{i \le j} E_i \, n/(n - i + 1)$, và mỗi thừa số $n/(n - i + 1)$ ít nhất bằng 1. Vậy nếu $\Gamma_{k+1} > \lambda W_{k+m}$, thì cũng có $n Q^n_{(k+1)} > \lambda W_{k+m}$. Do đó $T_n \le T_\infty$ với mỗi $n$ và mỗi kết cục: trên không gian này, dịch bệnh không bao giờ lớn hơn quá trình phân nhánh của nó.
 3. Với $\varepsilon > z$, biến cố $T_n \le \varepsilon n$ chứa các đợt bùng phát lớn, và $|T_n/n - z| < \varepsilon$ chứa $T_n = 0$. Khi đó cả hai xác suất dần tới 1.
 :::
 

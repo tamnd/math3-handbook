@@ -22,7 +22,7 @@ Mỗi người gặp mỗi người khác với cùng một khả năng. Các th
 
 ## Đi tiếp đến đâu
 
-Chương 6 đặt sự lây nhiễm lên một mạng lưới, nơi số tiếp xúc thay đổi từ người này sang người khác. Mục 6.6 chứng minh một luật số lớn trên mạng lưới bằng định lý Kurtz của @sec:epst-kurtz, với các tốc độ phụ thuộc vào $n$. Trong P4, @sec:brp-epidemics xét dịch bệnh của Reed và Frost bằng các quá trình nhánh, và @sec:brp-progeny xét tổng số con cháu, điều mà @exr:epst-critical-mean dùng tới.
+Chương 6 đặt sự lây nhiễm lên một mạng lưới, nơi số tiếp xúc thay đổi từ người này sang người khác. Mục 6.6 chứng minh một luật số lớn trên mạng lưới bằng định lý Kurtz của @sec:epst-kurtz, với các tốc độ phụ thuộc vào $n$. Trong P4, @sec:brp-epidemics xét dịch bệnh của Reed và Frost bằng các quá trình phân nhánh, và @sec:brp-progeny xét tổng số con cháu, điều mà @exr:epst-critical-mean dùng tới.
 
 ## Đọc thêm
 
