@@ -50,7 +50,7 @@ A path in the first coordinate can be reparametrized, as for loops in G5. Let $\
 $$ F_t(s_1, s') = f\bigl( (1 - t) \rho(s_1) + t s_1 , \, s' \bigr) $$ {#eq:hhgp-reparam}
 is a homotopy from $f \circ (\rho \times \mathrm{id})$ to $f$. It sends $\partial I^n$ to $x_0$ at each time: if some $s_j$ with $j \ge 2$ is $0$ or $1$, the point stays in $\partial I^n$, and if $s_1 \in \{ 0, 1 \}$, then $(1 - t) \rho(s_1) + t s_1 = s_1$.
 
-For $2 \le i \le n$ let $f +_i g$ be the sum @eq:hhgp-sum with the coordinate $s_i$ in place of $s_1$, so that $+ = +_1$. The figure of two squares in @fig:hhgp-commute shows the next proof for $n = 2$.
+For $2 \le i \le n$ let $f +_i g$ be the sum @eq:hhgp-sum with the coordinate $s_i$ in place of $s_1$, so that $+ = +_1$. The five panels of @fig:hhgp-commute show the next proof for $n = 2$.
 
 ::: proposition prop:hhgp-abelian (The group laws) {lean="none: Mathlib proves both parts as HomotopyGroup.group and HomotopyGroup.commGroup, but math3-lean has no tie to this label yet"}
 Let $n \ge 1$.

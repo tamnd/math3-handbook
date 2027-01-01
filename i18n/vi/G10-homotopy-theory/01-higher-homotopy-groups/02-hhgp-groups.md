@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm đồng luân"
 source: content/G10-homotopy-theory/01-higher-homotopy-groups/02-hhgp-groups.md
-source_hash: "64355106"
+source_hash: "b5ddfd0c"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Một đường theo tọa độ thứ nhất có thể được tham số hóa 
 $$ F_t(s_1, s') = f\bigl( (1 - t) \rho(s_1) + t s_1 , \, s' \bigr) $$ {#eq:hhgp-reparam}
 là một đồng luân từ $f \circ (\rho \times \mathrm{id})$ đến $f$. Nó gửi $\partial I^n$ thành $x_0$ tại mọi thời điểm: nếu một $s_j$ nào đó với $j \ge 2$ bằng $0$ hoặc $1$, thì điểm vẫn nằm trong $\partial I^n$, và nếu $s_1 \in \{ 0, 1 \}$, thì $(1 - t) \rho(s_1) + t s_1 = s_1$.
 
-Với $2 \le i \le n$, gọi $f +_i g$ là tổng @eq:hhgp-sum với tọa độ $s_i$ thay cho $s_1$, sao cho $+ = +_1$. Hình hai hình vuông trong @fig:hhgp-commute minh họa chứng minh tiếp theo với $n = 2$.
+Với $2 \le i \le n$, gọi $f +_i g$ là tổng @eq:hhgp-sum với tọa độ $s_i$ thay cho $s_1$, sao cho $+ = +_1$. Năm khung của @fig:hhgp-commute minh họa chứng minh tiếp theo với $n = 2$.
 
 ::: proposition prop:hhgp-abelian (Các luật nhóm) {lean="none: Mathlib chứng minh cả hai phần với tên HomotopyGroup.group và HomotopyGroup.commGroup, nhưng math3-lean chưa gắn với nhãn này"}
 Cho $n \ge 1$.
