@@ -1,7 +1,7 @@
 ---
 title: "Định lý Segre"
 source: content/G25-incidence-geometry-and-buildings/05-finite-planes/05-fnpl-segre.md
-source_hash: "df044187"
+source_hash: "2da75580"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Tích của mọi phần tử của $\mathbb{F}_q^\times$ là $-1$.
 Nhóm $\mathbb{F}_q^\times$ có $q - 1$ phần tử, nên $\lambda^{q - 1} = 1$ với mỗi $\lambda \in \mathbb{F}_q^\times$. Vậy đa thức $x^{q - 1} - 1$ có $q - 1$ nghiệm đôi một khác nhau $\lambda \in \mathbb{F}_q^\times$, và $x^{q - 1} - 1 = \prod_{\lambda} (x - \lambda)$. So sánh các hệ số tự do: $-1 = (-1)^{q - 1} \prod_\lambda \lambda$. Nếu $q$ lẻ, thì $(-1)^{q - 1} = 1$. Nếu $q$ chẵn, thì $-1 = 1$. Trong cả hai trường hợp, $\prod_\lambda \lambda = -1$.
 :::
 
-Ta viết một đường thẳng của $\mathbf{P}^2(\mathbb{F}_q)$ là tập các không điểm của một dạng tuyến tính khác $0$ $u(x) = u_1 x_1 + u_2 x_2 + u_3 x_3$. Đường thẳng xác định dạng này sai khác một thừa số khác $0$. Với một điểm $X$ của $O$, ta viết $x$ cho một vectơ của $X$ và $t_X$ cho một dạng tuyến tính có tập các không điểm là tiếp tuyến tại $X$.
+Ta viết một đường thẳng của $\mathbf{P}^2(\mathbb{F}_q)$ là tập các không điểm của một dạng tuyến tính $u(x) = u_1 x_1 + u_2 x_2 + u_3 x_3$ khác $0$. Đường thẳng xác định dạng này sai khác một thừa số khác $0$. Với một điểm $X$ của $O$, ta viết $x$ cho một vectơ của $X$ và $t_X$ cho một dạng tuyến tính có tập các không điểm là tiếp tuyến tại $X$.
 
 ::: lemma lem:fnpl-tangents (Bổ đề của Segre về các tiếp tuyến) {lean="none: this library has not stated it yet"}
 Cho $X_1, X_2, X_3$ là ba điểm đôi một khác nhau của một oval $O$ của $\mathbf{P}^2(\mathbb{F}_q)$, với các vectơ $x_1, x_2, x_3$ và các dạng tiếp tuyến $t_1, t_2, t_3$. Khi đó
@@ -35,7 +35,7 @@ Các điểm $X_1, X_2, X_3$ không cùng nằm trên một đường thẳng, n
 
 Tiếp tuyến tại $E_1 = [1 : 0 : 0]$ đi qua $E_1$, nên tiếp tuyến đó là $y = k_1 z$ với $k_1 = -t_1(e_3)/t_1(e_2) \ne 0$. Tương tự, tiếp tuyến tại $E_2$ là $z = k_2 x$ với $k_2 = -t_2(e_1)/t_2(e_3)$, và tiếp tuyến tại $E_3$ là $x = k_3 y$ với $k_3 = -t_3(e_2)/t_3(e_1)$. Khi đó
 $$ k_1 k_2 k_3 = - \frac{t_1(e_3) \, t_2(e_1) \, t_3(e_2)}{t_1(e_2) \, t_2(e_3) \, t_3(e_1)} , $$
-và @eq:fnpl-tangents nói đúng rằng $k_1 k_2 k_3 = -1$.
+và @eq:fnpl-tangents tương đương với $k_1 k_2 k_3 = -1$.
 
 Các đường thẳng đi qua $E_1$ là $z = 0$, tức là $E_1 E_2$, và các đường thẳng $y = \lambda z$ với $\lambda \in \mathbb{F}_q$. Đường thẳng $y = 0$ là $E_1 E_3$. Vậy các đường thẳng $y = \lambda z$ với $\lambda \ne 0$ và $\lambda \ne k_1$ là $q - 2$ đường thẳng đi qua $E_1$, không phải là tiếp tuyến và không chứa $E_2$ hay $E_3$. Mỗi đường thẳng trong số đó chứa đúng một điểm của $O \setminus \{E_1, E_2, E_3\}$.
 
@@ -58,7 +58,7 @@ Lấy $X_1 = [1 : 0 : 0]$, $X_2 = [0 : 0 : 1]$ và $X_3 = [1 : t : t^2]$ với $
 
 1. Chọn tọa độ trong đó ba điểm của $O$ là $E_1, E_2, E_3$, và đổi tỉ lệ các tọa độ sao cho các tiếp tuyến tại đó là $y + z = 0$, $z + x = 0$ và $x + y = 0$.
 2. Với một điểm thứ tư $P$ của $O$, áp dụng bổ đề về các tiếp tuyến cho các tam giác $E_1 E_2 P$ và $E_2 E_3 P$. Điều này cho tiếp tuyến tại $P$.
-3. Điểm $P$ nằm trên tiếp tuyến của chính nó. Vì $2 \ne 0$, điều này đặt $P$ lên cônic $y z + z x + x y = 0$.
+3. Điểm $P$ nằm trên tiếp tuyến của chính nó. Vì $2 \ne 0$, điều này cho thấy $P$ nằm trên cônic $y z + z x + x y = 0$.
 4. Cả $O$ và cônic đều có $q + 1$ điểm, nên chúng bằng nhau.
 
 ::: theorem thm:fnpl-segre (Segre) {lean="none: Mathlib has no ovals; the tie waits for Math3/G25/Ch05FinitePlanes.lean"}
@@ -83,7 +83,7 @@ $$ p_1 (p_2 + p_3) + p_2 (p_1 + p_3) + p_3 (p_1 + p_2) = 2 (p_2 p_3 + p_3 p_1 + 
 Vì $q$ lẻ, $2 \ne 0$ trong $\mathbb{F}_q$, và do đó $p_2 p_3 + p_3 p_1 + p_1 p_2 = 0$. Các điểm $E_1, E_2, E_3$ cũng thỏa phương trình này. Vậy $O$ nằm trong
 $$ C = \{ [x : y : z] : y z + z x + x y = 0 \} . $$
 
-*Bước 4.* Tập $C$ là tập các không điểm của $x^{\mathsf T} S x$, trong đó $S$ có các phần tử $0$ trên đường chéo và $1/2$ ở ngoài đường chéo. Khi đó $\det S = 2 \cdot (1/2)^3 = 1/4 \ne 0$, và $C$ khác rỗng. Vậy $C$ là một cônic xạ ảnh theo nghĩa của @def:pmap-projective-conic. Theo @thm:pmap-conic-normal-form, $C$ là ảnh của $C_0$ qua một phép biến đổi xạ ảnh, nên $C$ là một cônic theo nghĩa của ta và có $q + 1$ điểm. Bây giờ $O \subseteq C$ và cả hai tập đều có $q + 1$ điểm. Vậy $O = C$.
+*Bước 4.* Tập $C$ là tập các không điểm của $x^{\mathsf T} S x$, trong đó $S$ có các phần tử $0$ trên đường chéo và $1/2$ ở ngoài đường chéo. Khi đó $\det S = 2 \cdot (1/2)^3 = 1/4 \ne 0$, và $C$ khác rỗng. Vậy $C$ là một cônic xạ ảnh theo nghĩa của @def:pmap-projective-conic. Theo @thm:pmap-conic-normal-form, $C$ là ảnh của $C_0$ qua một phép biến đổi xạ ảnh, nên $C$ là một cônic theo nghĩa của chương này và có $q + 1$ điểm. Bây giờ $O \subseteq C$ và cả hai tập đều có $q + 1$ điểm. Vậy $O = C$.
 :::
 
 Định lý được gọi là **định lý Segre về oval**. Chứng minh cho thấy điều kiện $q$ lẻ được dùng ở đâu: chỉ ở Bước 3. Khi $q$ chẵn, thừa số $2$ bằng $0$, và Bước 3 không nói gì. Thật vậy, khi đó tiếp tuyến $(p_2 + p_3) x + (p_1 + p_3) y + (p_1 + p_2) z = 0$ đi qua $[1 : 1 : 1]$, vì tổng các hệ số là $2(p_1 + p_2 + p_3) = 0$. Các đường thẳng $y + z = 0$, $z + x = 0$ và $x + y = 0$ cũng đi qua $[1 : 1 : 1]$. Vậy khi $q$ chẵn, Bước 2 chỉ tìm lại được rằng mọi tiếp tuyến đều đi qua hạch.
@@ -92,7 +92,7 @@ $$ C = \{ [x : y : z] : y z + z x + x y = 0 \} . $$
 Với $q = 3$, một oval có bốn điểm, không có ba điểm nào cùng nằm trên một đường thẳng. Theo @thm:pmap-frame, một phép biến đổi xạ ảnh chuyển bốn điểm này tới $E_1, E_2, E_3$ và $[1 : 1 : 1]$. Các đường thẳng đi qua $E_1$ là $z = 0$ và $y = \lambda z$ với $\lambda = 0, 1, 2$. Ba đường thẳng trong số đó nối $E_1$ với $E_2$, với $E_3$ và với $[1 : 1 : 1]$, cụ thể là $z = 0$, $y = 0$ và $y = z$. Vậy tiếp tuyến tại $E_1$ là $y = 2 z$, tức là $y + z = 0$. Tương tự, các tiếp tuyến tại $E_2$ và $E_3$ là $z + x = 0$ và $x + y = 0$. Điểm $[1 : 1 : 1]$ cho $1 + 1 + 1 = 0$ trong $y z + z x + x y$. Vậy oval là cônic $y z + z x + x y = 0$. Chương trình xác nhận rằng $\mathbf{P}^2(\mathbb{F}_3)$ có $234$ oval và tất cả các oval đó đều là cônic.
 :::
 
-## Cấp chẵn
+## Trường có cấp chẵn
 
 Khi $q$ chẵn, câu trả lời phụ thuộc vào $q$. Trước hết là một sự kiện đúng với mỗi $q$.
 
@@ -130,7 +130,7 @@ Cho $q = 4$, và cho $O$ là một oval. Oval này có năm điểm. Lấy bốn
 
 Điểm thứ năm của $O'$ không nằm trên cát tuyến nào của $K$, vì $O'$ là một cung. Vậy điểm đó là $R_5$ hoặc $N$. Nếu điểm đó là $R_5$, thì $O' = C_0$. Nếu điểm đó là $N$, thì $O' = (C_0 \setminus \{R_5\}) \cup \{N\}$. Ta chỉ ra rằng tập này là một cônic. Cho $\sigma$ biến $[x : y : z]$ thành $[x : z : y]$. Ánh xạ $\sigma$ biến $(C_0 \setminus \{[0 : 0 : 1]\}) \cup \{N\}$ lên
 $$ \{ [1 : t^2 : t] : t \in \mathbb{F}_4 \} \cup \{ [0 : 0 : 1] \} . $$
-Trong $\mathbb{F}_4$, ta có $t^4 = t$. Vậy với $r = t^2$, ta được $t = r^2$, và $[1 : t^2 : t] = [1 : r : r^2]$. Khi $t$ chạy qua $\mathbb{F}_4$, $r$ cũng chạy qua $\mathbb{F}_4$, và ảnh là $C_0$. Vậy $(C_0 \setminus \{[0 : 0 : 1]\}) \cup \{N\} = \sigma(C_0)$ là một cônic. Lấy $g$ như trong đoạn đầu tiên với $g([0 : 0 : 1]) = R_5$. Ánh xạ $g$ cố định $N$ và biến $C_0$ lên $C_0$, nên nó biến $\sigma(C_0)$ lên $(C_0 \setminus \{R_5\}) \cup \{N\}$. Tập này là $g \sigma (C_0)$, một cônic. Trong cả hai trường hợp, $O = g(O')$ là một cônic.
+Trong $\mathbb{F}_4$, ta có $t^4 = t$. Vậy với $r = t^2$, ta được $t = r^2$, và $[1 : t^2 : t] = [1 : r : r^2]$. Khi $t$ chạy qua $\mathbb{F}_4$, $r$ cũng chạy qua $\mathbb{F}_4$, và ảnh là $C_0$. Vậy $(C_0 \setminus \{[0 : 0 : 1]\}) \cup \{N\} = \sigma(C_0)$ là một cônic. Lấy $h$ như trong đoạn đầu tiên với $h([0 : 0 : 1]) = R_5$. Ánh xạ $h$ cố định $N$ và biến $C_0$ lên $C_0$, nên $h$ biến $\sigma(C_0)$ lên $(C_0 \setminus \{R_5\}) \cup \{N\}$. Tập này là $h \sigma (C_0)$, một cônic. Trong cả hai trường hợp, $O = g(O')$ là một cônic.
 :::
 
 Vậy với $q = 2, 4$, câu trả lời giống như khi $q$ lẻ, và từ $q = 8$ trở đi, có các oval không phải là cônic. Chương trình đếm các oval của $\mathbf{P}^2(\mathbb{F}_q)$ với $q \le 5$ và tìm được $28, 234, 1008, 3100$. Chương trình cũng đếm các cônic: $28, 234, 1008, 3100$ với cùng các $q$ đó, và $16758$ và $32704$ với $q = 7$ và $q = 8$. Các số này là $q^5 - q^2$. Ở đây ta không nghiên cứu các oval của các mặt phẳng lớn hơn $\mathbf{P}^2(\mathbb{F}_{2^e})$.

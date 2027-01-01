@@ -19,7 +19,7 @@ và $|\det A| = (n + 1) \, n^{n(n+1)/2}$.
 ::: proof
 Phần tử $(i, k)$ của $A A^{\mathsf T}$ là $\sum_j A_{ij} A_{kj}$, tức là số điểm nằm trên $L_i$ và nằm trên $L_k$. Số này là $n + 1$ nếu $i = k$, và là $1$ nếu $i \ne k$, vì hai đường thẳng cắt nhau tại một điểm. Vậy $A A^{\mathsf T} = n I + J$. Tương tự, phần tử $(j, l)$ của $A^{\mathsf T} A$ là số đường thẳng đi qua $P_j$ và $P_l$, và số này là $n + 1$ hoặc $1$. Mỗi hàng của $A$ có $n + 1$ phần tử $1$, nên $A J = (n + 1) J$. Mỗi cột có $n + 1$ phần tử $1$, nên $J A = (n + 1) J$.
 
-Với định thức, đặt $M = n I + J$. Khi đó $J \mathbf{1} = v \mathbf{1}$, nên $M \mathbf{1} = (n + v) \mathbf{1} = (n + 1)^2 \mathbf{1}$. Với một vectơ $u$ có $u_1 + \dots + u_v = 0$, ta có $J u = 0$ và $M u = n u$. Các vectơ $\mathbf{1}$ và $e_k - e_v$ với $k = 1, \dots, v - 1$ là một cơ sở của $\mathbb{R}^v$, vì $e_v = (\mathbf{1} - \sum_{k < v} (e_k - e_v)) / v$. Cho $B$ là ma trận có các cột này. Khi đó $B^{-1} M B$ là ma trận chéo với phần tử $(n + 1)^2$ một lần và phần tử $n$ đúng $v - 1$ lần. Theo @thm:det-product,
+Với định thức, đặt $M = n I + J$. Khi đó $J \mathbf{1} = v \mathbf{1}$, nên $M \mathbf{1} = (n + v) \mathbf{1} = (n + 1)^2 \mathbf{1}$. Với một vectơ $u$ có $u_1 + \dots + u_v = 0$, ta có $J u = 0$ và $M u = n u$. Các vectơ $\mathbf{1}$ và $e_k - e_v$ với $k = 1, \dots, v - 1$ là một cơ sở của $\mathbb{R}^v$, vì $e_v = (\mathbf{1} - \sum_{k < v} (e_k - e_v)) / v$. Cho $B$ là ma trận có các cột này. Khi đó $B^{-1} M B$ là ma trận đường chéo với phần tử $(n + 1)^2$ một lần và phần tử $n$ đúng $v - 1$ lần. Theo @thm:det-product,
 $$ (\det A)^2 = \det A \, \det A^{\mathsf T} = \det M = (n + 1)^2 \, n^{v - 1} . $$
 Ở đây $v - 1 = n^2 + n = n(n + 1)$, và lấy căn bậc hai ta được khẳng định.
 :::
@@ -30,10 +30,10 @@ Với $n = 2$, công thức cho $|\det A| = 3 \cdot 2^3 = 24$. Hãy kiểm tra �
 
 Vậy $A$ khả nghịch trên các số hữu tỉ. Điều này cho một sự kiện đầu tiên về các phép cộng tuyến. Một phép cộng tuyến $g$ là một song ánh trên các điểm biến các đường thẳng lên các đường thẳng (@def:pmap-collineation). Các đường thẳng khác nhau có các ảnh khác nhau, nên $g$ cũng hoán vị $v$ đường thẳng.
 
-::: corollary cor:fnpl-orbits (Số điểm bất động bằng số đường thẳng được cố định) {lean="none: this library has not stated it yet"}
+::: corollary cor:fnpl-orbits (Số điểm bất động bằng số đường thẳng bất động) {lean="none: this library has not stated it yet"}
 Cho $\Pi$ là một mặt phẳng hữu hạn.
 
-1. Mỗi phép cộng tuyến của $\Pi$ có số điểm bất động bằng số đường thẳng được cố định.
+1. Mỗi phép cộng tuyến của $\Pi$ có số điểm bất động bằng số đường thẳng bất động.
 2. Mỗi nhóm các phép cộng tuyến của $\Pi$ có số quỹ đạo trên các điểm bằng số quỹ đạo trên các đường thẳng.
 :::
 
@@ -70,9 +70,9 @@ Cho $\pi$ là một phép đối cực của một mặt phẳng cấp $n$, và 
 ::: proof
 Đánh số các điểm là $P_1, \dots, P_v$, và đặt $L_i = \pi(P_i)$. Khi đó $A_{ij} = 1$ nghĩa là $P_j \in \pi(P_i)$. Áp dụng $\pi$: điều này tương đương với $P_i = \pi(\pi(P_i)) \in \pi(P_j)$, nên $A_{ij} = A_{ji}$. Vậy $A$ đối xứng. Phần tử trên đường chéo $A_{ii}$ của nó bằng $1$ khi và chỉ khi $P_i$ là điểm tuyệt đối, nên $\operatorname{tr} A = a$.
 
-Theo @thm:spectral-real, có một ma trận trực giao $Q$ và một ma trận chéo $\Lambda$ với $A = Q \Lambda Q^{\mathsf T}$. Các cột $q_1, \dots, q_v$ của $Q$ là một cơ sở với $A q_i = \lambda_i q_i$. Theo @prop:fnpl-matrix,
+Theo @thm:spectral-real, có một ma trận trực giao $Q$ và một ma trận đường chéo $\Lambda$ với $A = Q \Lambda Q^{\mathsf T}$. Các cột $q_1, \dots, q_v$ của $Q$ là một cơ sở với $A q_i = \lambda_i q_i$. Theo @prop:fnpl-matrix,
 $$ Q \Lambda^2 Q^{\mathsf T} = A^2 = A A^{\mathsf T} = n I + J . $$
-Trong chứng minh của @prop:fnpl-matrix, ma trận $n I + J$ có trị riêng $(n + 1)^2$ với các vectơ riêng $c \mathbf{1}$, và trị riêng $n$ trên các vectơ có tổng $0$. Vậy mỗi $\lambda_i^2$ là $(n + 1)^2$ hoặc $n$. Vì $n I + J$ có dạng chéo trong cơ sở $q_1, \dots, q_v$, các vectơ riêng ứng với $(n + 1)^2$ được sinh bởi các $q_i$ với $\lambda_i^2 = (n + 1)^2$. Các vectơ riêng này tạo thành đường thẳng gồm các bội của $\mathbf{1}$, nên có đúng một $q_i$ thuộc loại này, và $q_i$ đó là một bội của $\mathbf{1}$. Vì $A \mathbf{1} = (n + 1) \mathbf{1}$, giá trị $\lambda_i$ của nó là $n + 1$. Mỗi trị riêng trong $v - 1 = n^2 + n$ trị riêng còn lại là $\sqrt{n}$ hoặc $-\sqrt{n}$. Giả sử $r$ trị riêng trong số đó là $\sqrt{n}$ và $s$ trị riêng là $-\sqrt{n}$. Vết của $Q \Lambda Q^{\mathsf T}$ là vết của $\Lambda Q^{\mathsf T} Q = \Lambda$, nên
+Trong chứng minh của @prop:fnpl-matrix, ma trận $n I + J$ có trị riêng $(n + 1)^2$ với các vectơ riêng $c \mathbf{1}$, và trị riêng $n$ trên các vectơ có tổng $0$. Vậy mỗi $\lambda_i^2$ là $(n + 1)^2$ hoặc $n$. Vì $n I + J$ có dạng chéo trong cơ sở $q_1, \dots, q_v$, các vectơ riêng ứng với $(n + 1)^2$ được sinh bởi các $q_i$ với $\lambda_i^2 = (n + 1)^2$. Các vectơ riêng này tạo thành đường thẳng gồm các bội của $\mathbf{1}$, nên có đúng một $q_i$ thuộc loại này, và $q_i$ đó là một bội của $\mathbf{1}$. Vì $A \mathbf{1} = (n + 1) \mathbf{1}$, trị riêng $\lambda_i$ của $q_i$ là $n + 1$. Mỗi trị riêng trong $v - 1 = n^2 + n$ trị riêng còn lại là $\sqrt{n}$ hoặc $-\sqrt{n}$. Giả sử $r$ trị riêng trong số đó là $\sqrt{n}$ và $s$ trị riêng là $-\sqrt{n}$. Vết của $Q \Lambda Q^{\mathsf T}$ là vết của $\Lambda Q^{\mathsf T} Q = \Lambda$, nên
 $$ a = \operatorname{tr} A = n + 1 + (r - s) \sqrt{n} . $$ {#eq:fnpl-trace}
 
 Nếu $n$ không phải là một số chính phương, thì $\sqrt{n}$ là số vô tỉ. Nếu $r \ne s$, thì @eq:fnpl-trace cho $\sqrt{n} = (a - n - 1)/(r - s)$, một số hữu tỉ. Vậy $r = s$, và $a = n + 1$. Nếu $n = m^2$, thì @eq:fnpl-trace cho $a = m^2 + 1 + (r - s) m$, và $a \equiv 1 \pmod m$. Một mặt phẳng có $n \ge 2$, nên $m \ge 2$, và $1$ không chia hết cho $m$. Vậy $a \ne 0$.
@@ -80,7 +80,7 @@ Nếu $n$ không phải là một số chính phương, thì $\sqrt{n}$ là số
 
 Chứng minh cho nhiều hơn thế. Nếu $n$ không phải là một số chính phương, thì $r = s = n(n + 1)/2$, và mọi trị riêng của $A$ đều được biết. Nếu $n = m^2$, chứng minh chỉ cho $r - s = (a - n - 1)/m$, và đây là độ tự do trong một cấp chính phương.
 
-Moorhouse phát biểu phần 1 thành Định lý 10.10 trong các bài giảng của ông [@moorhouse2007]. Ông thêm một sự kiện về vị trí của $n + 1$ điểm đó. Các điểm này tạo thành một đường thẳng nếu $n$ chẵn. Nếu $n$ lẻ, các điểm này tạo thành một oval, tức là một tập gồm $n + 1$ điểm không có ba điểm nào cùng nằm trên một đường thẳng (@def:fnpl-arc). @exr:fnpl-polarity-odd và @exr:fnpl-polarity-even chứng minh sự kiện này. Alexeev và Mixon đưa ra các bước của chứng minh này và ghi công các bước đó cho hai bài báo của Baer, năm 1945 và năm 1946 [@alexeevmixon2025, Section 5].
+Moorhouse phát biểu phần 1 dưới dạng Định lý 10.10 trong các bài giảng của ông [@moorhouse2007]. Ông thêm một sự kiện về vị trí của $n + 1$ điểm đó. Các điểm này tạo thành một đường thẳng nếu $n$ chẵn. Nếu $n$ lẻ, các điểm này tạo thành một oval, tức là một tập gồm $n + 1$ điểm không có ba điểm nào cùng nằm trên một đường thẳng (@def:fnpl-arc). @exr:fnpl-polarity-odd và @exr:fnpl-polarity-even chứng minh sự kiện này. Alexeev và Mixon đưa ra các bước của chứng minh này và ghi công các bước đó cho hai bài báo của Baer, năm 1945 và năm 1946 [@alexeevmixon2025, Section 5].
 
 ::: example ex:fnpl-absolute-counts (Điểm tuyệt đối trong các cấp chính phương)
 Với $q = 4$, phép đối cực của @ex:fnpl-standard-polarity có các điểm tuyệt đối với $x_1^2 + x_2^2 + x_3^2 = (x_1 + x_2 + x_3)^2 = 0$, vì $1 + 1 = 0$. Đó là $5$ điểm của đường thẳng $x_1 + x_2 + x_3 = 0$, và $5 \equiv 1 \pmod 2$. Bây giờ cho $q = s^2$, và cho $\pi$ biến điểm $[x]$ thành đường thẳng có tọa độ $(x_1^s, x_2^s, x_3^s)$, và biến đường thẳng có tọa độ $u$ thành điểm $[u_1^s : u_2^s : u_3^s]$. Vì $(y + z)^s = y^s + z^s$ và $x^{s^2} = x$ trong $\mathbb{F}_q$, đây cũng là một phép đối cực. Chương trình đếm các điểm tuyệt đối của phép đối cực này: $9$ với $q = 4$ và $28$ với $q = 9$. Cả hai số đều lớn hơn một bội của $s$ đúng $1$ đơn vị, và @exr:fnpl-unital giải thích các số $9 = 2^3 + 1$ và $28 = 3^3 + 1$.

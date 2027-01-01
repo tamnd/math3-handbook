@@ -58,7 +58,7 @@ For the weight $19$ there is more structure. Let $S$ be the support of a word of
 
 *Weight 15.* Search, reported in [@lam1989] and [@bright2020b]. MacWilliams, Sloane and Thompson showed with a computer in 1973 that $w_{15} = 0$. Their search used $3$ hours on a General Electric 635 computer. Bruen and Fisher pointed out that $w_{15} = 0$ also follows from an earlier computer result of Denniston, which used $90$ minutes on an Elliott 4130 computer.
 
-*Weight 12.* Search, reported in [@lam1989] and [@bright2020]. In 1983 Lam, Thiel, Swiercz and McKay showed that a word of weight $12$ cannot be completed to a plane. So $w_{12} = 0$, and by part 5 of @cor:fnpl-ten-code a plane of order $10$ has no hyperoval. The search used about $4{,}400$ hours on a VAX 11/780 computer.
+*Weight 12.* Search, reported in [@lam1989] and [@bright2020]. In 1983 Lam, Thiel, Swiercz and McKay showed that a word of weight $12$ cannot be completed to a plane. So $w_{12} = 0$, and by part 5 of @cor:fnpl-ten-code a plane of order $10$ has no hyperoval. The search used about $4{,}400$ hours on a VAX-11/780 computer.
 
 *Weight 16.* Search, reported in [@lam1989] and [@bright2020c]. In his thesis of 1974 Carter showed that there are six starting configurations of $16$ points, and he completed the search for four of them and part of the fifth. In 1985 Lam, Thiel and Swiercz completed the remaining cases, so $w_{16} = 0$. These are the counts of [@lam1989]. The paper [@bright2020c] counts ten cases for the first eight rows of the matrix, five done by Carter and five by Lam, Thiel and Swiercz. The two papers split the cases in different ways. These searches used about $2{,}000$ hours [@bright2020c].
 

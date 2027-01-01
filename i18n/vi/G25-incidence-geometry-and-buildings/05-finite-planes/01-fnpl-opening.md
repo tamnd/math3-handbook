@@ -1,14 +1,14 @@
 ---
 title: "Một trăm mười một điểm"
 source: content/G25-incidence-geometry-and-buildings/05-finite-planes/01-fnpl-opening.md
-source_hash: "836960d8"
+source_hash: "e38846ec"
 translator: agent
 reviewed_by: ""
 ---
 
-Giả sử có một mặt phẳng cấp $10$. Theo @thm:rpp-counts, mặt phẳng này có $10^2 + 10 + 1 = 111$ điểm và $111$ đường thẳng. Mỗi đường thẳng có $11$ điểm, và mỗi điểm nằm trên $11$ đường thẳng. Ma trận liên thuộc của mặt phẳng này có $111$ hàng và $111$ cột, nên ma trận có $12321$ phần tử. Đúng $111 \cdot 11 = 1221$ phần tử trong số đó là $1$, và hai hàng bất kỳ có một số $1$ ở đúng một cột chung.
+Giả sử có một mặt phẳng cấp $10$. Theo @thm:rpp-counts, mặt phẳng này có $10^2 + 10 + 1 = 111$ điểm và $111$ đường thẳng. Mỗi đường thẳng có $11$ điểm, và mỗi điểm nằm trên $11$ đường thẳng. Ma trận liên thuộc của mặt phẳng này có $111$ hàng và $111$ cột, nên ma trận có $12321$ phần tử. Đúng $111 \cdot 11 = 1221$ phần tử trong số đó là $1$, và hai hàng khác nhau bất kỳ có một số $1$ ở đúng một cột chung.
 
-Bạn có điền được một bảng như vậy không? Với một lũy thừa của số nguyên tố $q$, mặt phẳng $\mathbf{P}^2(\mathbb{F}_q)$ cho một mặt phẳng cấp $q$. Các cấp đầu tiên không phải là lũy thừa của số nguyên tố là $6$, $10$ và $12$. Bảng dưới đây cho thấy tình trạng của các cấp nhỏ. Mỗi sự kiện trong hàng cuối của bảng được chứng minh hoặc được thuật lại ở phần sau của chương này.
+Bạn có điền được một bảng như vậy không? Với một lũy thừa của số nguyên tố $q$, mặt phẳng $\mathbf{P}^2(\mathbb{F}_q)$ cho một mặt phẳng cấp $q$. Các cấp đầu tiên không phải là lũy thừa của số nguyên tố là $6$, $10$ và $12$. Bảng dưới đây cho thấy tình trạng của các cấp nhỏ tính đến ngày 2026-12-31. Mỗi sự kiện trong hàng cuối của bảng được chứng minh hoặc được thuật lại ở phần sau của chương này.
 
 | Cấp $n$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ | $11$ | $12$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

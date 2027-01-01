@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Ma trận liên thuộc $A$ của một mặt phẳng cấp $n$ thỏa $A A^{\mathsf T} = A^{\mathsf T} A = n I + J$ và $|\det A| = (n + 1) n^{n(n + 1)/2}$ (@prop:fnpl-matrix). Vậy một phép cộng tuyến có số điểm bất động bằng số đường thẳng được cố định (@cor:fnpl-orbits). Một phép đối cực của một mặt phẳng cấp $n$ có $n + 1$ điểm tuyệt đối nếu $n$ không phải là một số chính phương (@thm:fnpl-absolute).
+- Ma trận liên thuộc $A$ của một mặt phẳng cấp $n$ thỏa $A A^{\mathsf T} = A^{\mathsf T} A = n I + J$ và $|\det A| = (n + 1) n^{n(n + 1)/2}$ (@prop:fnpl-matrix). Vậy một phép cộng tuyến có số điểm bất động bằng số đường thẳng bất động (@cor:fnpl-orbits). Một phép đối cực của một mặt phẳng cấp $n$ có $n + 1$ điểm tuyệt đối nếu $n$ không phải là một số chính phương (@thm:fnpl-absolute).
 - Nếu $n \equiv 1$ hoặc $2 \pmod 4$ và tồn tại một mặt phẳng cấp $n$, thì $n$ là tổng hai bình phương (@thm:fnpl-bruck-ryser). Chứng minh chỉ dùng @lem:fnpl-four-squares và @lem:fnpl-two-squares. Định lý loại trừ $6, 14, 21, 22, 30, 33, 38$ đến $40$ (@cor:fnpl-excluded).
 - Một cung có nhiều nhất $n + 1$ điểm nếu $n$ lẻ và nhiều nhất $n + 2$ điểm nếu $n$ chẵn (@prop:fnpl-arc-bound). Với $n$ chẵn, mọi tiếp tuyến của một oval cùng đi qua một điểm, là hạch, và một oval cùng với hạch của nó là một siêu oval (@thm:fnpl-nucleus). Mỗi cônic của $\mathbf{P}^2(\mathbb{F}_q)$ là một oval (@prop:fnpl-conic-oval).
 - Với $q$ lẻ, mỗi oval của $\mathbf{P}^2(\mathbb{F}_q)$ là một cônic (@thm:fnpl-segre). Chứng minh dùng @lem:fnpl-wilson và @lem:fnpl-tangents của Segre. Với $q \ge 8$ chẵn, có các oval không phải là cônic (@prop:fnpl-pointed-conic).
@@ -21,7 +21,7 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $A$ | ma trận liên thuộc, với một hàng cho mỗi đường thẳng và một cột cho mỗi điểm | @sec:fnpl-matrix |
-| $v$ | số $n^2 + n + 1$ các điểm của một mặt phẳng cấp $n$ | @sec:fnpl-matrix |
+| $v$ | số điểm $n^2 + n + 1$ của một mặt phẳng cấp $n$ | @sec:fnpl-matrix |
 | $J$ | ma trận $v \times v$ có mọi phần tử bằng $1$ | @sec:fnpl-matrix |
 | $\mathbf{1}$ | vectơ cột có mọi phần tử bằng $1$ | @sec:fnpl-matrix |
 | $\pi$ | một phép đối cực của một mặt phẳng | @sec:fnpl-matrix |

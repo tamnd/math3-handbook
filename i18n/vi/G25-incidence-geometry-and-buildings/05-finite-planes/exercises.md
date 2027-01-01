@@ -39,8 +39,8 @@ Lấy cônic $C_0 = \{ [x : y : z] : y^2 = x z \}$ trong $\mathbf{P}^2(\mathbb{F
 Cho $\phi$ là ánh xạ $[x_1 : x_2 : x_3] \mapsto [x_1^2 : x_2^2 : x_3^2]$ của $\mathbf{P}^2(\mathbb{F}_4)$.
 
 1. Chứng minh rằng $\phi$ là một phép cộng tuyến.
-2. Tìm các điểm bất động và các đường thẳng được cố định bởi $\phi$, và so sánh các số đếm với @cor:fnpl-orbits.
-3. Chứng minh rằng các điểm bất động và các đường thẳng được cố định tạo thành một mặt phẳng con cấp $2$.
+2. Tìm các điểm bất động và các đường thẳng bất động của $\phi$, và so sánh các số đếm với @cor:fnpl-orbits.
+3. Chứng minh rằng các điểm bất động và các đường thẳng bất động tạo thành một mặt phẳng con cấp $2$.
 :::
 
 ::: exercise exr:fnpl-cyclic-six {level=2}
@@ -85,7 +85,7 @@ Cho $\pi$ là một phép đối cực của một mặt phẳng cấp $n$, tron
 :::
 
 ::: exercise exr:fnpl-ovals-five {level=2 compute=true}
-1. Chứng minh rằng mỗi tập gồm năm điểm của $\mathbf{P}^2(\mathbb{F}_5)$ không có ba điểm nào cùng nằm trên một đường thẳng nằm trên đúng một cônic. Đếm các tập năm điểm này, và tìm số cônic.
+1. Chứng minh rằng mỗi tập gồm năm điểm của $\mathbf{P}^2(\mathbb{F}_5)$, trong đó không có ba điểm nào cùng nằm trên một đường thẳng, đều nằm trên đúng một cônic. Đếm các tập năm điểm này, và tìm số cônic.
 2. Đếm các oval của $\mathbf{P}^2(\mathbb{F}_5)$ bằng chương trình, và so sánh. @thm:fnpl-segre nói gì về hai số này?
 :::
 
@@ -106,7 +106,7 @@ Với định lý thứ hai, viết $a$ và $b$ với các mẫu số `a.den` v�
 :::
 
 ::: exercise exr:fnpl-blocking {level=3}
-Một tập chặn của một mặt phẳng xạ ảnh cấp $n$ là một tập $B$ gồm các điểm cắt mọi đường thẳng. Cho $B$ là một tập chặn không chứa đường thẳng nào, và giả sử $|B| = n + k$.
+Một tập chặn của một mặt phẳng xạ ảnh cấp $n$ là một tập điểm $B$ cắt mọi đường thẳng. Cho $B$ là một tập chặn không chứa đường thẳng nào, và giả sử $|B| = n + k$.
 
 1. Chứng minh rằng mỗi đường thẳng cắt $B$ tại nhiều nhất $k$ điểm.
 2. Chứng minh rằng $k \ge 1 + \sqrt{n}$, nên $|B| \ge n + \sqrt{n} + 1$.

@@ -2,9 +2,9 @@
 title: One hundred and eleven points
 ---
 
-Suppose that a plane of order $10$ exists. By @thm:rpp-counts it has $10^2 + 10 + 1 = 111$ points and $111$ lines. Each line has $11$ points, and each point is on $11$ lines. Its incidence matrix has $111$ rows and $111$ columns, so it has $12321$ entries. Exactly $111 \cdot 11 = 1221$ of them are $1$, and any two rows have a $1$ in exactly one common column.
+Suppose that a plane of order $10$ exists. By @thm:rpp-counts it has $10^2 + 10 + 1 = 111$ points and $111$ lines. Each line has $11$ points, and each point is on $11$ lines. Its incidence matrix has $111$ rows and $111$ columns, so it has $12321$ entries. Exactly $111 \cdot 11 = 1221$ of them are $1$, and any two different rows have a $1$ in exactly one common column.
 
-Can you fill such a table? For a prime power $q$ the plane $\mathbf{P}^2(\mathbb{F}_q)$ gives a plane of order $q$. The first orders that are not prime powers are $6$, $10$ and $12$. The table shows the state of the small orders. Each fact in its last row is proved or reported later in this chapter.
+Can you fill such a table? For a prime power $q$ the plane $\mathbf{P}^2(\mathbb{F}_q)$ gives a plane of order $q$. The first orders that are not prime powers are $6$, $10$ and $12$. The table shows the state of the small orders on 2026-12-31. Each fact in its last row is proved or reported later in this chapter.
 
 | Order $n$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ | $11$ | $12$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

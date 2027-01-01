@@ -1,7 +1,7 @@
 ---
 title: "Định lý của Bruck và Ryser"
 source: content/G25-incidence-geometry-and-buildings/05-finite-planes/03-fnpl-bruck-ryser.md
-source_hash: "093a8f38"
+source_hash: "ba1c2016"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Công cụ thứ nhất là một đồng nhất thức của Euler. Với $a_1,
 $$ \begin{aligned} (a_1^2 + a_2^2 + a_3^2 + a_4^2)(b_1^2 + b_2^2 + b_3^2 + b_4^2) = {} & (a_1 b_1 + a_2 b_2 + a_3 b_3 + a_4 b_4)^2 \\ & + (a_1 b_2 - a_2 b_1 + a_3 b_4 - a_4 b_3)^2 \\ & + (a_1 b_3 - a_3 b_1 + a_4 b_2 - a_2 b_4)^2 \\ & + (a_1 b_4 - a_4 b_1 + a_2 b_3 - a_3 b_2)^2 . \end{aligned} $$ {#eq:fnpl-euler}
 Để kiểm tra đồng nhất thức này, hãy khai triển vế phải. Mỗi tích trong $16$ tích $a_i^2 b_j^2$ xuất hiện một lần. $24$ tích còn lại triệt tiêu theo từng cặp. Cùng phép tính đó với hai số hạng cho $(a^2 + b^2)(c^2 + d^2) = (ac - bd)^2 + (ad + bc)^2$.
 
-::: lemma lem:fnpl-four-squares (Bốn bình phương của Lagrange) {lean="none: Mathlib has the statement as Nat.sum_four_squares; the tie waits for Math3/G25/Ch05FinitePlanes.lean"}
+::: lemma lem:fnpl-four-squares (Định lý bốn bình phương của Lagrange) {lean="none: Mathlib has the statement as Nat.sum_four_squares; the tie waits for Math3/G25/Ch05FinitePlanes.lean"}
 Mỗi số nguyên không âm là một tổng của bốn bình phương của các số nguyên.
 :::
 
@@ -25,7 +25,7 @@ Ta có $0 = 0^2 + 0^2 + 0^2 + 0^2$ và $1 = 1^2 + 0^2 + 0^2 + 0^2$. Theo @eq:fnp
 
 *Một bội của $p$.* $(p + 1)/2$ số $x^2$ với $0 \le x \le (p - 1)/2$ đôi một khác nhau modulo $p$. Thật vậy, $x^2 \equiv x'^2$ cho $p \mid (x - x')(x + x')$, và $0 < x + x' < p$ trừ khi $x = x' = 0$. Tương tự, $(p + 1)/2$ số $-1 - y^2$ với $0 \le y \le (p - 1)/2$ đôi một khác nhau modulo $p$. Gộp lại, đó là $p + 1$ số, nên có một số $x^2$ và một số $-1 - y^2$ bằng nhau modulo $p$. Vậy $x^2 + y^2 + 1^2 + 0^2 = m p$ với một số nguyên $m \ge 1$. Vì $x, y < p/2$, ta có $m p < p^2/4 + p^2/4 + 1 < p^2$, nên $m < p$.
 
-*Xuống thang.* Cho $m$ là số nguyên dương nhỏ nhất sao cho $m p$ là một tổng của bốn bình phương, chẳng hạn $m p = x_1^2 + x_2^2 + x_3^2 + x_4^2$. Khi đó $m < p$. Giả sử $m > 1$. Nếu $m$ chẵn, thì có một số chẵn các $x_i$ là số lẻ. Đánh số chúng sao cho $x_1 \equiv x_2$ và $x_3 \equiv x_4$ modulo $2$. Khi đó
+*Xuống thang.* Cho $m$ là số nguyên dương nhỏ nhất sao cho $m p$ là một tổng của bốn bình phương, chẳng hạn $m p = x_1^2 + x_2^2 + x_3^2 + x_4^2$. Khi đó $m < p$. Giả sử $m > 1$. Nếu $m$ chẵn, thì số các $x_i$ lẻ là một số chẵn. Đánh số chúng sao cho $x_1 \equiv x_2$ và $x_3 \equiv x_4$ modulo $2$. Khi đó
 $$ \frac{m}{2} p = \Big( \frac{x_1 + x_2}{2} \Big)^2 + \Big( \frac{x_1 - x_2}{2} \Big)^2 + \Big( \frac{x_3 + x_4}{2} \Big)^2 + \Big( \frac{x_3 - x_4}{2} \Big)^2 $$
 là một tổng của bốn bình phương của các số nguyên, trái với cách chọn $m$. Nếu $m$ lẻ và $m \ge 3$, chọn $y_i \equiv x_i \pmod m$ với $|y_i| < m/2$. Khi đó $y_1^2 + \dots + y_4^2 \equiv x_1^2 + \dots + x_4^2 \equiv 0 \pmod m$, nên $y_1^2 + \dots + y_4^2 = m r$ với $0 \le r < m$, vì tổng này nhỏ hơn $4 \cdot m^2/4$. Nếu $r = 0$, thì mọi $y_i = 0$, nên $m$ chia hết mỗi $x_i$, và $m^2$ chia hết $m p$. Khi đó $m$ chia hết $p$, và điều này sai với $1 < m < p$. Vậy $1 \le r < m$. Theo @eq:fnpl-euler, với $a = x$ và $b = y$,
 $$ m^2 p r = (m p)(m r) = z_1^2 + z_2^2 + z_3^2 + z_4^2 . $$
@@ -49,7 +49,7 @@ Công cụ thứ hai quyết định những số nguyên nào là tổng hai b�
 
 ## Định lý
 
-Bruck và Ryser đã chứng minh định lý sau năm 1949 [@bruck1949]. Trong bài báo của hai ông, đó là Định lý 1, dưới dạng sau. Giả sử $n \equiv 1$ hoặc $2 \pmod 4$, và giả sử phần không có ước chính phương của $n$ có một ước nguyên tố dạng $4 k + 3$. Khi đó không có mặt phẳng xạ ảnh nào cấp $n$. Theo @lem:fnpl-two-squares, đây là khẳng định dưới đây. Chứng minh của hai ông dùng lý thuyết của Minkowski và Hasse về các dạng toàn phương hữu tỉ. Moorhouse đưa ra một chứng minh theo tinh thần này thành Định lý 14.1 trong các bài giảng của ông, và ông nói rằng các chứng minh sơ cấp hơn đã xuất hiện về sau [@moorhouse2007]. Chứng minh dưới đây thuộc loại sơ cấp: chứng minh chỉ cần @lem:fnpl-four-squares và @lem:fnpl-two-squares.
+Bruck và Ryser đã chứng minh định lý sau năm 1949 [@bruck1949]. Trong bài báo của hai ông, đó là Định lý 1, dưới dạng sau. Giả sử $n \equiv 1$ hoặc $2 \pmod 4$, và giả sử phần không có ước chính phương của $n$ có một ước nguyên tố dạng $4 k + 3$. Khi đó không có mặt phẳng xạ ảnh nào cấp $n$. Theo @lem:fnpl-two-squares, đây là khẳng định dưới đây. Chứng minh của hai ông dùng lý thuyết của Minkowski và Hasse về các dạng toàn phương hữu tỉ. Moorhouse đưa ra một chứng minh theo tinh thần này dưới dạng Định lý 14.1 trong các bài giảng của ông, và ông nói rằng các chứng minh sơ cấp hơn đã xuất hiện về sau [@moorhouse2007]. Chứng minh dưới đây thuộc loại sơ cấp: chứng minh chỉ cần @lem:fnpl-four-squares và @lem:fnpl-two-squares.
 
 Trước chứng minh, đây là kế hoạch của chứng minh.
 
@@ -104,7 +104,7 @@ Với $n = 10$, cùng các bước đó kết thúc với $10 = 3^2 + 1^2$, và 
 @fig:fnpl-orders cho thấy mọi cấp cho tới $40$. Các lũy thừa của số nguyên tố có mặt phẳng. Định lý loại trừ bảy cấp. Với cấp $10$, cuộc tìm kiếm bằng máy tính của @sec:fnpl-ten chỉ ra rằng không có mặt phẳng nào. Với mười hai cấp $12, 15, 18, 20, 24, 26, 28, 34, 35, 36, 39, 40$, tính đến ngày 2026-12-31 chưa ai biết có một mặt phẳng hay không. @sec:fnpl-small trở lại các câu hỏi còn mở này.
 
 ::: figure fig:fnpl-orders {fig=g25-fnpl-orders width=0.95}
-Các cấp từ $2$ đến $40$. Một ô tô đầy là một lũy thừa của số nguyên tố, và mặt phẳng của cấp đó là $\mathbf{P}^2(\mathbb{F}_q)$. Một dấu chéo đánh dấu một cấp mà định lý của Bruck và Ryser loại trừ. Cấp $10$, có một vòng tròn, bị loại trừ bởi một cuộc tìm kiếm bằng máy tính. Các ô trắng là các cấp mà câu hỏi còn mở.
+Các cấp từ $2$ đến $40$. Một ô được tô đầy là một lũy thừa của số nguyên tố, và mặt phẳng của cấp đó là $\mathbf{P}^2(\mathbb{F}_q)$. Một dấu chéo đánh dấu một cấp mà định lý của Bruck và Ryser loại trừ. Cấp $10$, có một vòng tròn, bị loại trừ bởi một cuộc tìm kiếm bằng máy tính. Các ô trắng là các cấp mà câu hỏi còn mở tính đến ngày 2026-12-31.
 :::
 
 ::: check chk:fnpl-bruck-ryser

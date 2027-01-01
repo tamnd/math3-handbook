@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:fnpl-opening
 1. A plane of order $12$ has $v = 144 + 12 + 1 = 157$ lines, and each row has $13$ entries $1$. So there are $157 \cdot 13 = 2041$ of them.
-2. Two lines have exactly one common point, so both rows have a $1$ in exactly $1$ column. Each row has $n + 1$ entries $1$, so exactly one of them has a $1$ in $2 n$ columns.
+2. Two lines have exactly one common point, so both rows have a $1$ in exactly $1$ column. Each row has $n + 1$ entries $1$, so there are $2 n$ columns in which exactly one of the two rows has a $1$.
 3. The line $L_6 = \{6, 0, 2\}$ joins $2$ and $6$. The lines $L_1 = \{1, 2, 4\}$ and $L_5 = \{5, 6, 1\}$ meet in the point $1$.
 :::
 

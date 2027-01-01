@@ -56,7 +56,7 @@ Cho $\Pi$ là một mặt phẳng xạ ảnh cấp $n$, và cho $p$ là một s�
 
 *Bước 3.* Theo @thm:snf-smith, có các ma trận nguyên $U, W$ có định thức $\pm 1$ sao cho $U A W = \Delta$ là ma trận đường chéo, $\Delta = \mathrm{diag}(d_1, \dots, d_v)$. Vậy $U$ và $W$ khả nghịch modulo $p$, và $A$ và $\Delta$ có cùng hạng trên $\mathbb{F}_p$. Hạng của $\Delta$ trên $\mathbb{F}_p$ là số các $d_i$ mà $p$ không chia hết.
 
-*Bước 4.* Theo @prop:fnpl-matrix, ta có $d_1 \cdots d_v = \pm \det A = \pm (n + 1) n^{n(n + 1)/2}$, và số này khác $0$. Số nguyên tố $p$ không chia hết $n + 1$, và $p$ chia hết $n$ đúng một lần. Vậy lũy thừa của $p$ trong $d_1 \cdots d_v$ đúng bằng $p^{n(n + 1)/2}$. Mỗi $d_i$ mà $p$ chia hết cho ít nhất một nhân tử $p$. Vậy nhiều nhất $n(n + 1)/2$ số $d_i$ chia hết cho $p$, và
+*Bước 4.* Theo @prop:fnpl-matrix, ta có $d_1 \cdots d_v = \pm \det A = \pm (n + 1) n^{n(n + 1)/2}$, và số này khác $0$. Số nguyên tố $p$ không chia hết $n + 1$, và $p$ chia hết $n$ đúng một lần. Vậy lũy thừa của $p$ trong $d_1 \cdots d_v$ đúng bằng $p^{n(n + 1)/2}$. Mỗi $d_i$ chia hết cho $p$ đóng góp ít nhất một thừa số $p$. Vậy nhiều nhất $n(n + 1)/2$ số $d_i$ chia hết cho $p$, và
 $$ \dim C \ge v - \frac{n (n + 1)}{2} = \frac{n^2 + n + 2}{2} . $$
 Cùng với Bước 2, điều này chứng minh phần 1.
 
@@ -80,20 +80,20 @@ Với $n = 3$ và $p = 3$, định lý cho $\dim C = (9 + 3 + 2)/2 = 7$, và ch�
 Bổ đề sau nói về các tập cắt mọi đường thẳng. Các tập loại này xuất hiện lại trong @exr:fnpl-blocking.
 
 ::: lemma lem:fnpl-blocking (Các tập cắt mọi đường thẳng) {lean="none: this library has not stated it yet"}
-Cho $B$ là một tập gồm các điểm của một mặt phẳng xạ ảnh cấp $n$ cắt mọi đường thẳng. Khi đó $|B| \ge n + 1$, và $|B| = n + 1$ khi và chỉ khi $B$ là một đường thẳng.
+Cho $B$ là một tập điểm của một mặt phẳng xạ ảnh cấp $n$ sao cho $B$ cắt mọi đường thẳng. Khi đó $|B| \ge n + 1$, và $|B| = n + 1$ khi và chỉ khi $B$ là một đường thẳng.
 :::
 
 ::: proof
 Nếu $B$ chứa mọi điểm, thì $|B| = v > n + 1$. Nếu không, cho $P \notin B$. Mỗi đường thẳng trong $n + 1$ đường thẳng đi qua $P$ chứa một điểm của $B$, và hai đường thẳng trong số đó chỉ có chung điểm $P$. Vậy $|B| \ge n + 1$. Một đường thẳng cắt mọi đường thẳng, nên một đường thẳng là một tập như vậy có $n + 1$ điểm.
 
-Giả sử $|B| = n + 1$. Khi đó mỗi đường thẳng đi qua một điểm $P \notin B$ chứa đúng một điểm của $B$. Giả sử $B$ không phải là một đường thẳng. Lấy hai điểm $X \ne Y$ trong $B$. Đường thẳng $XY$ không chứa trong $B$, vì nếu ngược lại thì $B$ chứa một đường thẳng có $n + 1$ điểm và bằng đường thẳng đó. Vậy có một điểm $P \in XY$ với $P \notin B$. Đường thẳng $XY$ đi qua $P$ chứa hai điểm $X$ và $Y$ của $B$. Đây là một mâu thuẫn, nên $B$ là một đường thẳng.
+Giả sử $|B| = n + 1$. Khi đó mỗi đường thẳng đi qua một điểm $P \notin B$ chứa đúng một điểm của $B$. Giả sử $B$ không phải là một đường thẳng. Lấy hai điểm $X \ne Y$ trong $B$. Đường thẳng $XY$ không nằm trong $B$, vì nếu ngược lại thì $B$ chứa một đường thẳng có $n + 1$ điểm và bằng đường thẳng đó. Vậy có một điểm $P \in XY$ với $P \notin B$. Đường thẳng $XY$ đi qua $P$ chứa hai điểm $X$ và $Y$ của $B$. Đây là một mâu thuẫn, nên $B$ là một đường thẳng.
 :::
 
 ::: theorem thm:fnpl-weight (Các từ nhỏ nhất) {lean="none: this library has not stated it yet"}
 Cho $\Pi$ là một mặt phẳng xạ ảnh cấp $n$, cho $p$ là một số nguyên tố chia hết $n$, và cho $c \ne 0$ là một từ của $C_p(\Pi)$.
 
 1. Nếu $\sigma(c) = 0$, thì $\mathrm{wt}(c) \ge n + 2$.
-2. Trong mọi trường hợp, $\mathrm{wt}(c) \ge n + 1$, và $\mathrm{wt}(c) = n + 1$ khi và chỉ khi $c$ là một bội khác $0$ của một từ của đường thẳng $\chi_L$.
+2. Trong mọi trường hợp, $\mathrm{wt}(c) \ge n + 1$, và $\mathrm{wt}(c) = n + 1$ khi và chỉ khi $c$ là một bội khác $0$ của từ $\chi_L$ của một đường thẳng $L$.
 3. Cho $p = 2$. Nếu $\sigma(c) = 0$ và $\mathrm{wt}(c) = n + 2$, thì giá của $c$ là một siêu oval.
 :::
 

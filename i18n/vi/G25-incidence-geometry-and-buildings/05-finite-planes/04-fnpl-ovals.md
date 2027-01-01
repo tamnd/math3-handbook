@@ -11,7 +11,7 @@ Một cônic của mặt phẳng xạ ảnh thực cắt mỗi đường thẳng
 ## Cung
 
 ::: definition def:fnpl-arc (Cung, oval và siêu oval) {lean="none: this library has not stated it yet"}
-Cho $\Pi$ là một mặt phẳng xạ ảnh cấp $n$. Một tập $K$ gồm các điểm của $\Pi$ sao cho không có ba điểm nào của $K$ cùng nằm trên một đường thẳng là một **cung trong mặt phẳng xạ ảnh** $\Pi$. Ta cũng nói một cung của $\Pi$, và một $k$-cung nếu $K$ có $k$ điểm. Một đường thẳng là một *cát tuyến*, một *tiếp tuyến* hay một *đường thẳng ngoài* của $K$ nếu nó cắt $K$ tại hai điểm, tại một điểm hay không tại điểm nào. Một $(n + 1)$-cung là một **oval trong mặt phẳng xạ ảnh** cấp $n$, hay một oval. Một $(n + 2)$-cung là một **siêu oval**.
+Cho $\Pi$ là một mặt phẳng xạ ảnh cấp $n$. Một tập $K$ gồm các điểm của $\Pi$ sao cho không có ba điểm nào của $K$ cùng nằm trên một đường thẳng là một **cung trong mặt phẳng xạ ảnh** $\Pi$. Ta cũng nói một cung của $\Pi$, và một $k$-cung nếu $K$ có $k$ điểm. Một đường thẳng là một *cát tuyến*, một *tiếp tuyến* hay một *đường thẳng ngoài* của $K$ nếu nó cắt $K$ tại hai điểm, tại một điểm hay không cắt $K$. Một $(n + 1)$-cung là một **oval trong mặt phẳng xạ ảnh** cấp $n$, hay một oval. Một $(n + 2)$-cung là một **siêu oval**.
 :::
 
 Một đường thẳng cắt một cung tại nhiều nhất hai điểm, nên mỗi đường thẳng là một cát tuyến, một tiếp tuyến hay một đường thẳng ngoài. Ba điểm không cùng nằm trên một đường thẳng là một $3$-cung. Một mục tiêu của $\mathbf{P}^2(F)$, tức là bốn điểm không có ba điểm nào cùng nằm trên một đường thẳng (@def:pmap-frame), là một $4$-cung.
@@ -36,13 +36,13 @@ Vậy một siêu oval chỉ có thể tồn tại khi $n$ chẵn. Khi $n$ lẻ,
 
 ## Hạch
 
-Các tiếp tuyến của một oval xử sự theo hai cách khác nhau khi $n$ lẻ và khi $n$ chẵn. Định lý sau mô tả cả hai cách.
+Các tiếp tuyến của một oval có tính chất khác nhau khi $n$ lẻ và khi $n$ chẵn. Định lý sau mô tả cả hai trường hợp.
 
 ::: theorem thm:fnpl-nucleus (Hạch của một oval) {lean="none: this library has not stated it yet"}
 Cho $O$ là một oval trong một mặt phẳng xạ ảnh cấp $n \ge 2$.
 
 1. Giả sử $n$ chẵn. Khi đó $n + 1$ tiếp tuyến của $O$ cùng đi qua một điểm $N$, gọi là **hạch của oval** $O$. Tập $O \cup \{N\}$ là một siêu oval, và đó là siêu oval duy nhất chứa $O$.
-2. Giả sử $n$ lẻ. Khi đó mỗi điểm không nằm trên $O$ nằm trên không tiếp tuyến nào hoặc nằm trên đúng hai tiếp tuyến.
+2. Giả sử $n$ lẻ. Khi đó mỗi điểm không nằm trên $O$ hoặc không nằm trên tiếp tuyến nào, hoặc nằm trên đúng hai tiếp tuyến.
 :::
 
 ::: proof
@@ -60,7 +60,7 @@ Cho $x$ là số điểm nằm trên cả $n + 1$ tiếp tuyến. Theo hai bư�
 $$ n (n + 1) = (n^2 - x) \cdot 1 + x (n + 1) = n^2 + x n . $$
 Điều này cho $x = 1$. Cho $N$ là điểm nằm trên mọi tiếp tuyến.
 
-Điểm $N$ không nằm trên cát tuyến nào, vì $t(N) = n + 1$ để lại $s = 0$ trong @eq:fnpl-tangent-parity. Một đường thẳng đi qua $N$ là một tiếp tuyến, nên nó cắt $O \cup \{N\}$ tại hai điểm. Một đường thẳng không đi qua $N$ cắt $O \cup \{N\}$ tại nhiều nhất hai điểm, vì $O$ là một cung. Vậy $O \cup \{N\}$ là một $(n + 2)$-cung, tức là một siêu oval.
+Điểm $N$ không nằm trên cát tuyến nào, vì $t(N) = n + 1$ buộc $s = 0$ trong @eq:fnpl-tangent-parity. Một đường thẳng đi qua $N$ là một tiếp tuyến, nên nó cắt $O \cup \{N\}$ tại hai điểm. Một đường thẳng không đi qua $N$ cắt $O \cup \{N\}$ tại nhiều nhất hai điểm, vì $O$ là một cung. Vậy $O \cup \{N\}$ là một $(n + 2)$-cung, tức là một siêu oval.
 
 Cho $H$ là một siêu oval chứa $O$. Siêu oval này có thêm một điểm $X$. Theo phần 2 của @prop:fnpl-arc-bound, mỗi đường thẳng đi qua $X$ cắt $H$ tại đúng hai điểm. Vậy mỗi đường thẳng trong $n + 1$ đường thẳng đi qua $X$ chứa đúng một điểm của $O$, và đường thẳng đó là một tiếp tuyến của $O$. Khi đó $X$ nằm trên mọi tiếp tuyến, nên $X = N$.
 
