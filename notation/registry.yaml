@@ -25704,6 +25704,9 @@ symbols:
     meaning: 'the Gibbs kernel that redraws the coordinate $i$ from its conditional law'
     concept: gibbs-sampler
     volume: C13
+    local:
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the gain of step $i$ of Kleinman''s method'
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
     meaning: a partial combinatory algebra
