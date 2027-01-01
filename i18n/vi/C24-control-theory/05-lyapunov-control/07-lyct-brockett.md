@@ -14,7 +14,7 @@ Nó không thể trượt ngang. Dù vậy nó vẫn có thể tới mỗi trạ
 
 Với một tập $A$ viết $F(A) = \{ F(x) : x \in A \}$, và cho $B_r$ là hình cầu mở bán kính $r$ tâm $0$.
 
-Chứng minh của định lý dưới đây dùng định lý điểm bất động Brouwer, @thm:cmap-brouwer. Định lý này nói rằng mỗi ánh xạ liên tục từ hình cầu đơn vị đóng $\bar B$ của $\mathbb{R}^n$ vào chính nó có một điểm bất động. Chứng minh của nó với $n \ge 2$ nằm trong tập về tô pô đại số, G5. Cho $S = \{ y : |y| = 1 \}$ là mặt cầu đơn vị. Ta cần ba kết quả về các ánh xạ vào $S$.
+Chứng minh của định lý dưới đây dùng định lý điểm bất động Brouwer, @thm:cmap-brouwer. Định lý này nói rằng mỗi ánh xạ liên tục từ hình cầu đơn vị đóng $\bar B$ của $\mathbb{R}^n$ vào chính nó có một điểm bất động. Chứng minh của nó với $n \ge 2$ nằm trong cuốn G5 về tôpô đại số. Cho $S = \{ y : |y| = 1 \}$ là mặt cầu đơn vị. Ta cần ba kết quả về các ánh xạ vào $S$.
 
 ::: lemma lem:lyct-no-retraction (Thác triển các ánh xạ của mặt cầu) {lean="none: chưa có kế hoạch gắn với Lean"}
 1. Không có ánh xạ liên tục $R \colon \bar B \to S$ nào có $R(y) = y$ với mọi $y \in S$.
@@ -56,9 +56,9 @@ Vectơ thứ nhất khác $0$, vì $|F(ry)| \ge m > |p|$, và $H$ không có kh�
 *Hình cầu.* Ta đã chứng minh rằng $F(\bar B_r) \supseteq B_{m(r)}$ với mỗi $r \in (0, r_0]$, với $m(r) > 0$. Với hình cầu mở, $F(B_r) \supseteq F(\bar B_{r/2}) \supseteq B_\rho$ với $\rho = m(r/2)$.
 :::
 
-Với $n = 1$ không cần tô pô. Trường không có không điểm nào trên $0 < |x| \le r_0$. Nếu $F(x) > 0$ với một $x \in (0, r_0]$ nào đó, thì $F > 0$ trên $(0, r_0]$ theo định lý giá trị trung gian, và nghiệm xuất phát từ $r_0 / 2$ đi ra xa $0$. Vậy $F < 0$ trên $(0, r_0]$ và, tương tự, $F > 0$ trên $[-r_0, 0)$. Khi đó định lý giá trị trung gian cho $F([-r, r]) \supseteq [F(r), F(-r)]$, một khoảng chứa $0$ ở bên trong.
+Với $n = 1$ không cần tôpô. Trường không có không điểm nào trên $0 < |x| \le r_0$. Nếu $F(x) > 0$ với một $x \in (0, r_0]$ nào đó, thì $F > 0$ trên $(0, r_0]$ theo định lý giá trị trung gian, và nghiệm xuất phát từ $r_0 / 2$ đi ra xa $0$. Vậy $F < 0$ trên $(0, r_0]$ và, tương tự, $F > 0$ trên $[-r_0, 0)$. Khi đó định lý giá trị trung gian cho $F([-r, r]) \supseteq [F(r), F(-r)]$, một khoảng chứa $0$ ở bên trong.
 
-Định lý được Brockett phát biểu năm 1983 [@brockett1983]. Sontag trình bày nó cho dữ liệu thuộc lớp $C^1$ trong [@sontag1998, Theorem 22, p. 253], và ông chứng minh nó bằng một phép đồng luân, như ở trên, và bậc của một ánh xạ [@sontag1998, Section 5.9, pp. 254-255]. Điều kiện này là cần và không đủ. Với $x_1' = u$, $x_2' = x_2$ ánh xạ $f(x, u) = (u, x_2)$ đưa mỗi lân cận của $(0, 0)$ lên một lân cận của $0$. Nhưng $x_2' = x_2$ không chịu tác động của điều khiển, và không luật điều khiển nào làm gốc tọa độ ổn định.
+Định lý được Brockett phát biểu năm 1983 [@brockett1983]. Sontag trình bày nó cho dữ liệu thuộc lớp $C^1$ trong [@sontag1998, Theorem 22, p. 253], và ông chứng minh nó bằng một phép đồng luân, như ở trên, và bậc của một ánh xạ [@sontag1998, Section 5.9, pp. 254-255]. Điều kiện này là cần nhưng không đủ. Với $x_1' = u$, $x_2' = x_2$ ánh xạ $f(x, u) = (u, x_2)$ đưa mỗi lân cận của $(0, 0)$ lên một lân cận của $0$. Nhưng $x_2' = x_2$ không chịu tác động của điều khiển, và không luật điều khiển nào làm gốc tọa độ ổn định.
 
 ## Các hệ không có trường trôi
 
@@ -79,7 +79,7 @@ Với @eq:lyct-unicycle các trường là $g_1 = (\cos \theta, \sin \theta, 0)$
 :::
 
 ::: figure fig:lyct-brockett {fig=c24-lyct-brockett width=0.6}
-Các vận tốc $(x', y')$ của xe một bánh tại các trạng thái với $|\theta| \le 0.3$ và các điều khiển với $|u_1| \le 1$. Chúng lấp đầy hai hình quạt quanh trục $x'$. Vận tốc ngang $(0, \varepsilon)$ không nằm trong số đó với mọi $\varepsilon \ne 0$, nên trường vòng kín của một luật điều khiển không nhận mọi giá trị nhỏ.
+Các vận tốc $(x', y')$ của xe một bánh tại các trạng thái với $|\theta| \le 0.3$ và các điều khiển với $|u_1| \le 1$. Chúng lấp đầy hai hình quạt quanh trục $x'$. Với mọi $\varepsilon \ne 0$, vận tốc ngang $(0, \varepsilon)$ không nằm trong số đó, nên trường vòng kín của một luật điều khiển không nhận mọi giá trị nhỏ.
 :::
 
 Lối thoát là từ bỏ các luật điều khiển chỉ phụ thuộc vào trạng thái. Một luật điều khiển phụ thuộc vào thời gian có thể làm ổn định xe một bánh. Chương 11 dựng các luật điều khiển như vậy trong Mục 11.7, với dạng tuần hoàn của @thm:lyct-global.

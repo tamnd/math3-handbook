@@ -11,7 +11,7 @@ reviewed_by: ""
 - Mỗi điểm cân bằng ổn định mũ có một hàm Lyapunov với các cận bậc hai của @eq:lyct-converse (@thm:lyct-converse). Một hàm như vậy chặn ảnh hưởng của một sai số nhỏ của mô hình (@prop:lyct-robust).
 - Tính ổn định từ đầu vào tới trạng thái chặn trạng thái bởi điểm xuất phát và độ lớn của đầu vào (@def:lyct-iss). Một hàm Lyapunov ISS suy ra tính chất này (@thm:lyct-iss), và một hệ nối tầng gồm một hệ ISS và một hệ ổn định tiệm cận toàn cục thì ổn định tiệm cận toàn cục (@thm:lyct-cascade).
 - Một hàm Lyapunov điều khiển có tính chất điều khiển nhỏ cho một luật điều khiển thuộc lớp $C^1$ ngoài $0$ và liên tục tại $0$, theo công thức Sontag @eq:lyct-sontag (@thm:lyct-sontag).
-- Phương pháp cuốn chiếu thêm một bộ tích phân vào một hệ đã biết một luật điều khiển và một hàm Lyapunov (@thm:lyct-backstepping). Luật điều khiển năng lượng đu thanh lên với $\lvert u \rvert < 1.54 k$, và sau đó một luật điều khiển tuyến tính giữ nó ở đỉnh (@thm:lyct-swing-up, @ex:lyct-swing-weak).
+- Phương pháp cuốn chiếu thêm một bộ tích phân vào một hệ đã biết một luật điều khiển và một hàm Lyapunov (@thm:lyct-backstepping). Luật điều khiển năng lượng đưa thanh lên với $\lvert u \rvert < 1.54 k$, và sau đó một luật điều khiển tuyến tính giữ nó ở đỉnh (@thm:lyct-swing-up, @ex:lyct-swing-weak).
 - Nếu một trường Lipschitz địa phương làm $0$ ổn định tiệm cận, thì nó ánh xạ mỗi hình cầu nhỏ lên một lân cận của $0$ (@thm:lyct-brockett). Vậy một hệ không có trường trôi và có ít đầu vào hơn số trạng thái thì không có luật điều khiển Lipschitz địa phương nào làm ổn định (@cor:lyct-driftless), và xe một bánh là một ví dụ.
 - Một tập $h \ge 0$ với $\nabla h \ne 0$ trên biên của nó bất biến khi và chỉ khi trường không hướng ra ngoài tập đó (@thm:lyct-nagumo). Điều kiện chắn @eq:lyct-barrier suy ra tính bất biến (@prop:lyct-barrier), và bộ lọc an toàn @eq:lyct-filter là điều khiển an toàn gần một luật điều khiển mong muốn nhất, Lipschitz địa phương và an toàn (@thm:lyct-safety-filter).
 
@@ -26,7 +26,7 @@ reviewed_by: ""
 | $\mathcal{K}$ | lớp các hàm liên tục tăng ngặt $\alpha$ trên $[0, \infty)$ với $\alpha(0) = 0$ | @sec:lyct-global |
 | $\mathcal{K}_\infty$ | lớp các hàm thuộc lớp $\mathcal{K}$ dần tới $\infty$ | @sec:lyct-global |
 | $\mathcal{KL}$ | lớp các hàm $\beta(r, t)$ thuộc lớp $\mathcal{K}$ theo $r$, không tăng theo $t$ và dần tới $0$ khi $t \to \infty$ | @sec:lyct-global |
-| $\lVert u \rVert_t$ | cận trên đúng cốt yếu của chuẩn của một đầu vào $u$ trên $[0, t]$ | @sec:lyct-iss |
+| $\lVert u \rVert_t$ | cận trên cốt yếu của chuẩn của một đầu vào $u$ trên $[0, t]$ | @sec:lyct-iss |
 | $a(x)$ | số hạng trường trôi $\nabla V(x) \cdot f(x)$ của đạo hàm của $V$ dọc theo $x' = f(x) + G(x) u$ | @sec:lyct-clf |
 | $b(x)$ | hàng $\nabla V(x)^{\mathsf T} G(x)$ nhân với điều khiển trong đạo hàm của $V$ | @sec:lyct-clf |
 | $\phi$ | hàm của hai số trong công thức Sontag | @sec:lyct-clf |

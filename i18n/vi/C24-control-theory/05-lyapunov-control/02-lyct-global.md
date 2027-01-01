@@ -1,7 +1,7 @@
 ---
 title: Ổn định từ mọi điểm xuất phát
 source: content/C24-control-theory/05-lyapunov-control/02-lyct-global.md
-source_hash: "d2a3e53b"
+source_hash: "77fc1a98"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Với một hàm $V$ liên tục và không bị chặn theo bán kính, mỗi t
 $$ \Omega_c = \{ x \in \mathbb{R}^n : V(x) \le c \} $$ {#eq:lyct-sublevel}
 là đóng và bị chặn, nên nó compact. Đó là toàn bộ công dụng của điều kiện này.
 
-N4 phát biểu các định lý của nó cho một trường thuộc lớp $C^1$. Các chứng minh của chúng (@thm:lyap-stability, @lem:lyap-limit-set, @thm:lyap-lasalle) chỉ dùng năm kết quả. Nghiệm tồn tại và duy nhất, và tính chất dòng đúng. Dòng liên tục trên một tập mở, một nghiệm nằm trong một tập compact thì tồn tại với mọi thời gian, và quy tắc dây chuyền @eq:lyap-chain đúng. Cả năm kết quả đều đúng với một trường Lipschitz địa phương, theo @thm:exu-maximal, @thm:exu-flow, @prop:dep-flow-continuous, @thm:exu-blowup và quy tắc dây chuyền cho một hàm thuộc lớp $C^1$ dọc theo một đường cong thuộc lớp $C^1$. Vậy ta dùng ba kết quả này, và @def:lyap-function, cho các trường Lipschitz địa phương. Điều này quan trọng, vì các luật điều khiển của các Mục 5.5 tới 5.8 thường chỉ Lipschitz địa phương.
+N4 phát biểu các định lý của nó cho một trường thuộc lớp $C^1$. Các chứng minh của chúng (@thm:lyap-stability, @lem:lyap-limit-set, @thm:lyap-lasalle) chỉ dùng năm điều. Nghiệm tồn tại và duy nhất, và tính chất dòng đúng. Dòng liên tục trên một tập mở, một nghiệm nằm trong một tập compact thì tồn tại với mọi thời gian, và quy tắc dây chuyền @eq:lyap-chain đúng. Cả năm điều đều đúng với một trường Lipschitz địa phương, theo @thm:exu-maximal, @thm:exu-flow, @prop:dep-flow-continuous, @thm:exu-blowup và quy tắc dây chuyền cho một hàm thuộc lớp $C^1$ dọc theo một đường cong thuộc lớp $C^1$. Vậy ta dùng ba kết quả này của N4, và @def:lyap-function, cho các trường Lipschitz địa phương. Điều này quan trọng, vì các luật điều khiển của các Mục 5.5 tới 5.8 thường chỉ Lipschitz địa phương.
 
 ## Định lý toàn cục
 
@@ -70,7 +70,7 @@ Lấy hệ
 $$ x' = -\frac{6x}{(1 + x^2)^2} + 2y , \qquad y' = -\frac{2(x + y)}{(1 + x^2)^2} $$ {#eq:lyct-not-proper}
 và $V = x^2 / (1 + x^2) + y^2$. Hàm $V$ thuộc lớp $C^\infty$, $V(0) = 0$ và $V > 0$ ngoài $0$. Vì $\partial V / \partial x = 2x / (1 + x^2)^2$ và $\partial V / \partial y = 2y$, hai số hạng chứa $xy$ triệt tiêu nhau, và
 $$ \dot V = -\frac{12 x^2}{(1 + x^2)^4} - \frac{4 y^2}{(1 + x^2)^2} , $$
-đại lượng này $< 0$ ngoài $0$. Vậy $0$ ổn định tiệm cận theo @thm:lyap-asymptotic. Nhưng $V < 1 + y^2$, nên $V$ không phải là không bị chặn theo bán kính, và các tập $\Omega_c$ với $c \ge 1$ không bị chặn (@fig:lyct-not-proper).
+đại lượng này $< 0$ ngoài $0$. Vậy $0$ ổn định tiệm cận theo @thm:lyap-asymptotic. Nhưng $V < 1 + y^2$, nên $V$ không phải là hàm không bị chặn theo bán kính, và các tập $\Omega_c$ với $c \ge 1$ không bị chặn (@fig:lyct-not-proper).
 
 Ta chỉ ra rằng nghiệm từ $(2, 4)$ không dần tới $0$. Đặt $\psi = (x - \sqrt 2) y$ và gọi $R$ là tập mở gồm các điểm có $x > \sqrt 2$ và $\psi > 2$. Tại điểm xuất phát $\psi = 4(2 - \sqrt 2) \approx 2.34$, nên $(2, 4) \in R$.
 

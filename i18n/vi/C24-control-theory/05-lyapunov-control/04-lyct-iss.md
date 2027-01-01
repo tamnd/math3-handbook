@@ -12,7 +12,7 @@ Thanh của Mục 5.1 gặp gió, và động cơ mắc sai số. Những thứ 
 
 Trong mục này $x' = f(x, u)$ là một [[control-system|hệ điều khiển]] theo nghĩa của @def:fbck-control-system, với $X = \mathbb{R}^n$, $U = \mathbb{R}^m$ và $f(0, 0) = 0$. Vậy $f$ liên tục trên $\mathbb{R}^n \times \mathbb{R}^m$, và đạo hàm $D_x f$ của nó theo $x$ cũng vậy. Các điều khiển là các [[admissible-control|điều khiển chấp nhận được]] trên $[0, \infty)$ như trong @def:fbck-admissible, và các nghiệm là các [[caratheodory-solution|nghiệm Carathéodory]] như trong @def:fbck-solution. Với một $u$ chấp nhận được và $t > 0$ ta viết
 $$ \lVert u \rVert_t = \operatorname{ess\,sup}_{[0, t]} |u| , \qquad \lVert u \rVert_0 = 0 . $$
-Thay đổi $u$ trên một tập có độ đo không không làm thay đổi các nghiệm, cũng không làm thay đổi $\lVert u \rVert_t$.
+Việc thay đổi $u$ trên một tập có độ đo không sẽ không làm thay đổi các nghiệm, cũng không làm thay đổi $\lVert u \rVert_t$.
 
 ::: definition def:lyct-iss (Tính ổn định từ đầu vào tới trạng thái) {lean="none: một định nghĩa bằng lời; chưa có kế hoạch gắn với Lean"}
 Hệ $x' = f(x, u)$ **ổn định từ đầu vào tới trạng thái** nếu có một hàm $\beta$ thuộc lớp $\mathcal{KL}$ và một hàm $\gamma$ thuộc lớp $\mathcal{K}$ có tính chất sau. Với mỗi $x^0 \in \mathbb{R}^n$ và mỗi điều khiển chấp nhận được $u$ trên $[0, \infty)$, nghiệm cực đại với $x(0) = x^0$ xác định trên toàn bộ $[0, \infty)$, và

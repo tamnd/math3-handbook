@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="154.87pt" viewBox="0 0 302.5 154.87">
 <!-- figure c24-lyct-iss from figs/C24/c24-lyct-iss.py, function iss; fig:lyct-iss -->
-<metadata id="m3-figure">{"name": "c24-lyct-iss", "source": "figs/C24/c24-lyct-iss.py", "function": "iss", "labels": ["fig:lyct-iss"], "sha256": "391da8d359d2e72a6f58df4c78636a91e519451d065794c60811313523a45ba8", "alt": "Các trục với thời gian t từ 0 tới 10 theo chiều ngang và các giá trị từ 0 tới 3 theo chiều đứng. Trạng thái xuất phát tại 2 và giảm nhanh. Giữa t = 3 và t = 6 một đầu vào chấm chấm có độ cao 0.5 được bật, và trạng thái tăng lên khoảng 0.8; sau t = 6 nó giảm về 0. Một cận nét đứt xuất phát gần 2.8, giảm, nhảy lên 1.41 tại t = 3 và sau đó luôn ở trên 1.4."}</metadata>
+<metadata id="m3-figure">{"name": "c24-lyct-iss", "source": "figs/C24/c24-lyct-iss.py", "function": "iss", "labels": ["fig:lyct-iss"], "sha256": "391da8d359d2e72a6f58df4c78636a91e519451d065794c60811313523a45ba8", "alt": "Các trục với thời gian t từ 0 tới 10 theo chiều ngang và các giá trị từ 0 tới 3 theo chiều đứng. Trạng thái xuất phát tại 2 và giảm nhanh. Giữa t = 3 và t = 6 một đầu vào chấm chấm có độ cao 0.5 được bật, và trạng thái tăng lên khoảng 0.8; sau t = 6 nó giảm về 0. Một cận nét đứt xuất phát gần 2.8, giảm, nhảy lên thêm 1.41 tại t = 3 và sau đó luôn ở trên 1.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

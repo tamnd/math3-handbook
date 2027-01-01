@@ -17,7 +17,7 @@ For a continuous and radially unbounded $V$ each sublevel set
 $$ \Omega_c = \{ x \in \mathbb{R}^n : V(x) \le c \} $$ {#eq:lyct-sublevel}
 is closed and bounded, so it is compact. This is the whole use of the condition.
 
-N4 states its theorems for a field of class $C^1$. Their proofs (@thm:lyap-stability, @lem:lyap-limit-set, @thm:lyap-lasalle) use only five facts. Solutions exist and are unique, and the flow property holds. The flow is continuous on an open set, a solution that stays in a compact set exists for all time, and the chain rule @eq:lyap-chain holds. All five hold for a locally Lipschitz field, by @thm:exu-maximal, @thm:exu-flow, @prop:dep-flow-continuous, @thm:exu-blowup and the chain rule for a $C^1$ function along a $C^1$ curve. So we use these three results, and @def:lyap-function, for locally Lipschitz fields. This matters, because the laws of Sections 5.5 to 5.8 are often only locally Lipschitz.
+N4 states its theorems for a field of class $C^1$. Their proofs (@thm:lyap-stability, @lem:lyap-limit-set, @thm:lyap-lasalle) use only five facts. Solutions exist and are unique, and the flow property holds. The flow is continuous on an open set, a solution that stays in a compact set exists for all time, and the chain rule @eq:lyap-chain holds. All five hold for a locally Lipschitz field, by @thm:exu-maximal, @thm:exu-flow, @prop:dep-flow-continuous, @thm:exu-blowup and the chain rule for a $C^1$ function along a $C^1$ curve. So we use these three results of N4, and @def:lyap-function, for locally Lipschitz fields. This matters, because the laws of Sections 5.5 to 5.8 are often only locally Lipschitz.
 
 ## The global theorem
 

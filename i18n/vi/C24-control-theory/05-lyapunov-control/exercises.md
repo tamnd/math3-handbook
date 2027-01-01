@@ -101,7 +101,7 @@ $$ S = \{ (x, v) : x \ge 0 , \ v \ge 0 \} \cup \{ (x, v) : v < 0 , \ x \ge \tfra
 
 1. Chỉ ra rằng từ mỗi điểm xuất phát ngoài $S$ mỗi điều khiển cho $x(t) < 0$ tại một thời điểm nào đó.
 2. Đưa ra một điều khiển giữ $x(t) \ge 0$ với mọi $t \ge 0$ từ mỗi điểm xuất phát trong $S$. Xét riêng trường hợp $v \ge 0$.
-3. Chỉ ra rằng $h(x, v) = x$ không phải là một hàm chắn điều khiển theo nghĩa của @def:lyct-cbf, với mọi tập mở $D$ và mọi $\alpha$, kể cả khi $u$ có thể nhận mọi giá trị thực.
+3. Chỉ ra rằng với mọi tập mở $D$ và mọi $\alpha$, hàm $h(x, v) = x$ đều không phải là một hàm chắn điều khiển theo nghĩa của @def:lyct-cbf, kể cả khi $u$ có thể nhận mọi giá trị thực.
 :::
 
 ::: exercise exr:lyct-clf-square-plus {level=3}

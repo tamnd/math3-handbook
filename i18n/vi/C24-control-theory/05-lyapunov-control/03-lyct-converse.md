@@ -1,7 +1,7 @@
 ---
 title: Định lý đảo, và các sai số nhỏ của mô hình
 source: content/C24-control-theory/05-lyapunov-control/03-lyct-converse.md
-source_hash: "d31b7c45"
+source_hash: "03942834"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Ta tìm bốn hằng số.
 
 *(3) suy ra (1).* Đặt $\varrho = r \sqrt{c_1 / c_2}$, cho $|x| < \varrho$, và đặt $v(t) = V(\varphi_t(x))$ chừng nào quỹ đạo còn nằm trong $B_r$. Khi đó $v' \le -c_3 |\varphi_t(x)|^2 \le -(c_3 / c_2) v$, nên $v(t) e^{(c_3/c_2) t}$ không tăng, và
 $$ |\varphi_t(x)|^2 \le \frac{v(t)}{c_1} \le \frac{v(0)}{c_1} e^{-(c_3/c_2) t} \le \frac{c_2}{c_1} |x|^2 e^{-(c_3/c_2) t} . $$
-Nói riêng $|\varphi_t(x)| \le \sqrt{c_2/c_1} \, |x|$, và số này nhỏ hơn $\sqrt{c_2/c_1} \, \varrho = r$. Vậy quỹ đạo không thể tới mặt cầu $|y| = r$: trước thời điểm đầu tiên $t_1$ nó nằm trên mặt cầu đó thì cận đúng, theo tính liên tục cận đúng tại $t_1$, và khi đó $|\varphi_{t_1}(x)| < r$. Quỹ đạo nằm trong một hình cầu compact bên trong $B_r$, nên nó tồn tại với mọi $t \ge 0$ theo @thm:exu-blowup. Đây là @eq:lyct-exponential với $C = \sqrt{c_2 / c_1}$ và $\mu = c_3 / (2 c_2)$.
+Nói riêng $|\varphi_t(x)| \le \sqrt{c_2/c_1} \, |x|$, và số này nhỏ hơn $\sqrt{c_2/c_1} \, \varrho = r$. Vậy quỹ đạo không thể tới mặt cầu $|y| = r$: trước thời điểm đầu tiên $t_1$ mà nó nằm trên mặt cầu đó, cận này đúng; theo tính liên tục, cận cũng đúng tại $t_1$, và khi đó $|\varphi_{t_1}(x)| < r$. Quỹ đạo nằm trong một hình cầu compact bên trong $B_r$, nên nó tồn tại với mọi $t \ge 0$ theo @thm:exu-blowup. Đây là @eq:lyct-exponential với $C = \sqrt{c_2 / c_1}$ và $\mu = c_3 / (2 c_2)$.
 
 *(1) suy ra (2).* Theo @thm:dep-differentiable, $Y(t) = D\varphi_t(0)$ là nghiệm của $Y' = Df(\varphi_t(0)) Y = AY$ với $Y(0) = I$, vì $\varphi_t(0) = 0$. Vậy $D\varphi_t(0) = e^{tA}$. Với một vectơ thực $v$, $e^{tA} v$ là giới hạn của $\varphi_t(hv) / h$ khi $h \to 0$, nên $|e^{tA} v| \le C e^{-\mu t} |v|$. Với một vectơ phức $w = a + ib$ với $a$ và $b$ thực, ta được $|e^{tA} w| \le C e^{-\mu t} (|a| + |b|) \le \sqrt 2 \, C e^{-\mu t} |w|$. Cho $\lambda$ là một trị riêng của $A$, với một vectơ riêng $w \ne 0$. Khi đó $e^{tA} w = e^{\lambda t} w$, nên $e^{t \operatorname{Re} \lambda} \le \sqrt 2 \, C e^{-\mu t}$ với mọi $t \ge 0$. Do đó $\operatorname{Re} \lambda \le -\mu < 0$. Lập luận này cũng loại trừ các trị riêng nằm trên trục ảo, nơi mà riêng phần tuyến tính không quyết định được tính ổn định tiệm cận.
 
@@ -58,7 +58,7 @@ nên $c_3 = \frac12$.
 :::
 
 ::: example ex:lyct-converse-pendulum
-Với thanh dưới luật điều khiển $u = 2\theta + 2\theta'$, vòng kín có phần tuyến tính
+Với thanh và luật điều khiển $u = 2\theta + 2\theta'$, vòng kín có phần tuyến tính
 $$ A = \begin{bmatrix} 0 & 1 \\ -1 & -2 \end{bmatrix} . $$
 Viết $P$ với các hàng $(p, q)$ và $(q, s)$. Phương trình $A^{\mathsf T} P + PA = -I$ cho $-2q = -1$, $p - 2q - s = 0$ và $2q - 4s = -1$. Vậy $q = s = \frac12$ và $p = \frac32$. Các trị riêng của $P$ là $1 \pm \frac{\sqrt 2}{2}$, nên gần $0$ chứng minh cho $c_1 = 1 - \frac{\sqrt 2}{2} \approx 0.293$, $c_2 = 1 + \frac{\sqrt 2}{2} \approx 1.707$, $c_3 = \frac12$ và $c_4 = 2 + \sqrt 2 \approx 3.414$. Tốc độ trong (1) là $\mu = c_3 / (2c_2) \approx 0.146$, với $C = \sqrt{c_2 / c_1} = 1 + \sqrt 2$.
 :::
@@ -93,11 +93,11 @@ $$ |x(t)| \le \sqrt{\ell / c_1} = \sqrt{c_2/c_1} \, R = \frac{c_4}{\vartheta c_3
 Điều kiện xuất phát không phụ thuộc vào $\vartheta$, và mỗi $\vartheta < 1$ gần $1$ đều được phép. Cho $\vartheta \to 1$ ta được @eq:lyct-ultimate.
 :::
 
-Với thanh của @ex:lyct-converse-pendulum, $c_3 / c_4 = 1/(4 + 2\sqrt 2) \approx 0.146$. Vậy mỗi sai số của mô hình với $|g(t, x)| \le 0.14 |x|$ gần vị trí thẳng đứng hướng lên vẫn để luật điều khiển $u = 2\theta + 2\theta'$ có tác dụng, với một tốc độ mũ. Một sai số khác $0$ tại $0$, chẳng hạn một lực đẩy hằng có độ lớn $\delta$, về lâu dài để thanh ở cách đỉnh không quá khoảng $(c_4/c_3) \sqrt{c_2/c_1} \, \delta = (8 + 6\sqrt 2) \delta \approx 16.5 \, \delta$. Các hằng số của một hàm $V$ toàn phương thường còn xa mới tốt nhất có thể; mệnh đề cho một sự bảo đảm, không phải một ước lượng.
+Với thanh của @ex:lyct-converse-pendulum, $c_3 / c_4 = 1/(4 + 2\sqrt 2) \approx 0.146$. Vậy mỗi sai số của mô hình với $|g(t, x)| \le 0.14 |x|$ gần vị trí thẳng đứng hướng lên vẫn để luật điều khiển $u = 2\theta + 2\theta'$ có tác dụng, với một tốc độ mũ. Một sai số khác $0$ tại $0$, chẳng hạn một lực đẩy hằng có độ lớn $\delta$, về lâu dài để thanh ở cách đỉnh không quá khoảng $(c_4/c_3) \sqrt{c_2/c_1} \, \delta = (8 + 6\sqrt 2) \delta \approx 16.5 \, \delta$. Các hằng số của một hàm $V$ toàn phương thường còn cách xa mức tốt nhất có thể; mệnh đề cho một sự bảo đảm, không phải một ước lượng.
 
 ## Khi phần tuyến tính bằng 0
 
-Với $x' = -x^3$ đạo hàm tại $0$ bằng $0$, không phải là một ma trận Hurwitz, và gốc tọa độ không ổn định mũ. Vậy phần 1 của @prop:lyct-robust không thể đúng với bất kỳ hàm $V$ nào. Thật vậy, nó sai theo cách mạnh nhất. Cho $\gamma > 0$ và $g(t, x) = \gamma x$, khi đó $|g| \le \gamma |x|$. Hệ nhiễu $x' = -x^3 + \gamma x$ có các điểm cân bằng $\pm \sqrt\gamma$, chúng gần $0$ bao nhiêu tùy ý khi $\gamma$ nhỏ. Với $0 < x < \sqrt\gamma$ ta có $x' > 0$, nên các nghiệm đi ra xa $0$, và gốc tọa độ thậm chí không ổn định. Một điểm cân bằng ổn định tiệm cận mà không có sự suy giảm mũ có thể bị phá hủy bởi một sai số có độ lớn tùy ý.
+Với $x' = -x^3$ đạo hàm tại $0$ bằng $0$, không phải là một ma trận Hurwitz, và gốc tọa độ không ổn định mũ. Vậy phần 1 của @prop:lyct-robust không thể đúng với bất kỳ hàm $V$ nào. Thật vậy, nó sai theo cách mạnh nhất. Cho $\gamma > 0$ và $g(t, x) = \gamma x$, khi đó $|g| \le \gamma |x|$. Hệ bị nhiễu $x' = -x^3 + \gamma x$ có các điểm cân bằng $\pm \sqrt\gamma$, chúng gần $0$ bao nhiêu tùy ý khi $\gamma$ nhỏ. Với $0 < x < \sqrt\gamma$ ta có $x' > 0$, nên các nghiệm đi ra xa $0$, và gốc tọa độ thậm chí không ổn định. Một điểm cân bằng ổn định tiệm cận mà không có sự suy giảm mũ có thể bị phá hủy bởi một sai số nhỏ tùy ý.
 
 ## Định lý đảo cho tính ổn định tiệm cận
 

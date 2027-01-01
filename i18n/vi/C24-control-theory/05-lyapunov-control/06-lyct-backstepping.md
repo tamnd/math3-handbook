@@ -1,12 +1,12 @@
 ---
 title: Phương pháp cuốn chiếu, giảm chấn và việc đưa con lắc lên
 source: content/C24-control-theory/05-lyapunov-control/06-lyct-backstepping.md
-source_hash: "d19a7e47"
+source_hash: "bd9f7f4f"
 translator: agent
 reviewed_by: ""
 ---
 
-Lấy $x' = x^2 + \xi$, $\xi' = u$ trên $\mathbb{R}^2$. Nếu $\xi$ là điều khiển, thì cách chọn $\xi = -x^2 - x$ sẽ cho $x' = -x$. Nhưng $\xi$ là một trạng thái, và điều khiển chỉ tác động lên tốc độ thay đổi của nó. Vậy ta coi $\xi$ là một điều khiển trong một bước, rồi ta lái sai số $\xi - (-x^2 - x)$ về $0$. Mục này biến ý tưởng đó thành một định lý. Sau đó nó xét các luật điều khiển chỉ thêm ma sát, và nó chứng minh rằng luật điều khiển năng lượng của Mục 5.1 đu thanh lên.
+Lấy $x' = x^2 + \xi$, $\xi' = u$ trên $\mathbb{R}^2$. Nếu $\xi$ là điều khiển, thì cách chọn $\xi = -x^2 - x$ sẽ cho $x' = -x$. Nhưng $\xi$ là một trạng thái, và điều khiển chỉ tác động lên tốc độ thay đổi của nó. Vậy ta coi $\xi$ là một điều khiển trong một bước, rồi ta lái sai số $\xi - (-x^2 - x)$ về $0$. Mục này biến ý tưởng đó thành một định lý. Sau đó nó xét các luật điều khiển chỉ thêm ma sát, và nó chứng minh rằng luật điều khiển năng lượng của Mục 5.1 đưa thanh lên.
 
 ## Phương pháp cuốn chiếu
 
@@ -80,7 +80,7 @@ Cho $k > 0$, và cho $\theta$ là nghiệm của @eq:lyct-swing-loop với một
 
 Tập $E = 0$ gồm trạng thái đứng yên ở đỉnh và hai quỹ đạo rời khỏi nó rồi quay trở lại nó. Chứng minh chỉ cho thấy rằng nghiệm tới gần tập này. Vì vậy phần 3 nói “tới gần”, không nói “hội tụ”, và nó không nói rằng trạng thái đứng yên ở đỉnh ổn định đối với luật điều khiển này. Với $E > 0$ thanh có thể quay qua đỉnh, nên $\theta$ có thể tăng không bị chặn. Do đó chứng minh dùng điểm $(\cos \theta, \sin \theta, \theta')$ của $\mathbb{R}^3$, điểm này nằm trong một tập compact.
 
-Chứng minh có bốn bước. Năng lượng thỏa mãn một phương trình tuyến tính, nên dấu của nó cố định và $|E|$ không tăng. Trên mặt trụ gồm các điểm $(\cos \theta, \sin \theta, \theta')$ trường thuộc lớp $C^1$, và tập các điểm giới hạn compact và bất biến, với $E = 0$ trên đó. Trên tập $E = 0$ điều khiển bằng $0$, và mỗi chuyển động tự do ở đó dần tới trạng thái đứng yên ở đỉnh. Phần 4 tìm giá trị lớn nhất của một cận cho $k |E| |\theta'|$ chỉ phụ thuộc vào $E$, với $-2 \le E \le 0$.
+Chứng minh có bốn bước. Năng lượng thỏa mãn một phương trình tuyến tính, nên dấu của nó cố định và $|E|$ không tăng. Trên mặt trụ gồm các điểm $(\cos \theta, \sin \theta, \theta')$ trường thuộc lớp $C^1$, và tập các điểm giới hạn compact và bất biến, với $E = 0$ trên đó. Trên tập $E = 0$ điều khiển bằng $0$, và mỗi chuyển động tự do ở đó dần tới trạng thái đứng yên ở đỉnh. Phần 4 tìm giá trị lớn nhất của một cận của $k |E| |\theta'|$, cận này chỉ phụ thuộc vào $E$, với $-2 \le E \le 0$.
 
 ::: proof
 *Phần 1.* Với $\omega = \theta'$, @eq:lyct-energy-rate với $u = k E \omega \cos \theta$ cho $E' = -k p(t) E$, trong đó $p = (\omega \cos \theta)^2$ liên tục. Vậy $E(t) = E(0) \exp(-k \int_0^t p)$ trên khoảng tồn tại. Do đó $E$ có dấu không đổi và $|E|$ không tăng. Khi đó $\frac12 \omega^2 = E + 1 - \cos \theta \le |E(0)| + 2$, nên $\omega$ bị chặn, chẳng hạn bởi $M$, và $|\theta(t)| \le |\theta(0)| + M t$. Trên mỗi khoảng thời gian bị chặn nghiệm nằm trong một tập compact, nên nó tồn tại với mọi $t \ge 0$ theo @thm:exu-blowup.
@@ -108,9 +108,9 @@ Lấy $k = 0.12$. Theo phần 4, từ mỗi điểm xuất phát với $E(0) \le
 
 *$Q$ bất biến dương đối với thanh thật.* Với luật điều khiển này, $\theta'' = -\theta - 2\theta' + g$, trong đó $g = (\sin \theta - \theta) + u (1 - \cos \theta)$. Vì $|\sin \theta - \theta| \le |\theta|^3 / 6$ và $|1 - \cos \theta| \le \theta^2 / 2$, trong $Q$
 $$ |g| \le \theta^2 \Big( \frac{0.0707}{6} + \frac{0.2}{2} \Big) \le 0.1118 \cdot 0.0707 \, |\theta| \le 0.0080 \, |x| . $$
-Với $V = x^{\mathsf T} P x$ điều này cho $\dot V = -|x|^2 + g (\theta + \theta') \le -|x|^2 + 0.0080 \sqrt 2 \, |x|^2 \le -0.98 |x|^2$. Vậy $V$ giảm trong $Q$, tập $Q$ bất biến dương, và $\dot V \le -0.98 |x|^2 \le -0.57 V$, vì trị riêng lớn nhất của $P$ là $1 + \sqrt 2 / 2 = 1.7071$. Do đó $V(t) \le V(0) e^{-0.57 t}$, và thanh dừng lại ở đỉnh.
+Với $V = x^{\mathsf T} P x$ điều này cho $\dot V = -|x|^2 + g (\theta + \theta') \le -|x|^2 + 0.0080 \sqrt 2 \, |x|^2 \le -0.98 |x|^2$. Vậy $V$ giảm trong $Q$, tập $Q$ bất biến dương, và $\dot V \le -0.98 |x|^2 \le -0.57 V$, vì trị riêng lớn nhất của $P$ là $1 + \sqrt 2 / 2 = 1.7071$. Do đó $V(t) \le V(0) e^{-0.57 t}$, và thanh dần tới trạng thái đứng yên ở đỉnh.
 
-*Kết hợp.* Theo phần 3 của @thm:lyct-swing-up nghiệm của luật điều khiển đưa con lắc lên đi vào phần trong của $Q$, với góc của nó lấy trong $(-\pi, \pi]$. Vậy luật điều khiển “đu lên cho tới khi trạng thái đi vào $Q$, sau đó dùng $u = 2\theta + 2\theta'$” đưa thanh từ mỗi điểm xuất phát với $-2 < E(0) \le 0$ tới trạng thái đứng yên ở đỉnh. Tại mọi thời điểm $|u| \le 0.2$. Luật điều khiển này chuyển mạch, nên nó không liên tục.
+*Kết hợp.* Theo phần 3 của @thm:lyct-swing-up nghiệm của luật điều khiển đưa con lắc lên đi vào phần trong của $Q$, với góc của nó lấy trong $(-\pi, \pi]$. Vậy luật điều khiển “đưa con lắc lên cho tới khi trạng thái đi vào $Q$, sau đó dùng $u = 2\theta + 2\theta'$” đưa thanh từ mỗi điểm xuất phát với $-2 < E(0) \le 0$ tới trạng thái đứng yên ở đỉnh. Tại mọi thời điểm $|u| \le 0.2$. Luật điều khiển này chuyển mạch, nên nó không liên tục.
 
 *Một phép tính thêm được gì.* Các bước Runge-Kutta với độ dài bước $0.001$ từ trạng thái đứng yên tại $\theta = 3$, nơi $E = \cos 3 - 1 = -1.990$, cho các số sau. Năng lượng tăng ở mỗi bước. Nó vượt qua $-1$ tại $t \approx 25$ và $-0.1$ tại $t \approx 57$, và trạng thái đi vào $Q$ tại $t \approx 138$, tại $(\theta, \theta') \approx (-0.069, 0.048)$. Điều khiển lớn nhất trên đường đi là $0.1846$. @fig:lyct-swing-up cho thấy nghiệm này. Phép tính cho một thời điểm, còn định lý không cho thời điểm nào. Nhưng các số đến từ hữu hạn bước và không phải là một chứng minh. Chứng minh ở trên mới là điều cho thấy rằng trạng thái đi vào $Q$ từ mọi điểm xuất phát như vậy.
 

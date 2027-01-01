@@ -93,7 +93,7 @@ For the rod of @ex:lyct-converse-pendulum, $c_3 / c_4 = 1/(4 + 2\sqrt 2) \approx
 
 ## When the linear part is zero
 
-For $x' = -x^3$ the derivative at $0$ is $0$, not a Hurwitz matrix, and the origin is not exponentially stable. So part 1 of @prop:lyct-robust cannot hold for any function $V$. Indeed it fails in the strongest way. Let $\gamma > 0$ and $g(t, x) = \gamma x$, so $|g| \le \gamma |x|$. The perturbed system $x' = -x^3 + \gamma x$ has the equilibria $\pm \sqrt\gamma$, which come as near to $0$ as we like for small $\gamma$. For $0 < x < \sqrt\gamma$ we have $x' > 0$, so solutions move away from $0$, and the origin is not even stable. An asymptotically stable equilibrium without exponential decay can be destroyed by an error of each size.
+For $x' = -x^3$ the derivative at $0$ is $0$, not a Hurwitz matrix, and the origin is not exponentially stable. So part 1 of @prop:lyct-robust cannot hold for any function $V$. Indeed it fails in the strongest way. Let $\gamma > 0$ and $g(t, x) = \gamma x$, so $|g| \le \gamma |x|$. The perturbed system $x' = -x^3 + \gamma x$ has the equilibria $\pm \sqrt\gamma$, which come as near to $0$ as we like for small $\gamma$. For $0 < x < \sqrt\gamma$ we have $x' > 0$, so solutions move away from $0$, and the origin is not even stable. An asymptotically stable equilibrium without exponential decay can be destroyed by an error as small as we like.
 
 ## The converse for asymptotic stability
 

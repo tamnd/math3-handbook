@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:lyct-backstepping
 1. Ở đây $f(x) = x$, $g = 1$, và $\nabla V \cdot (f + g \alpha) = x (x - 2x) = -x^2 < 0$ với $x \ne 0$. Luật điều khiển @eq:lyct-backstep-law là $u = -2(x + \xi) - x - (\xi + 2x) = -5x - 3\xi$. Nó tuyến tính, nên vòng kín là $x' = x + \xi$, $\xi' = -5x - 3\xi$. Ma trận của nó có vết $-2$ và định thức $2$, nên các trị riêng là $-1 \pm i$.
 2. Dọc theo vòng kín $\dot V = a - |b|^2$, và cả hai số hạng đều $\le 0$. Vậy $\dot V = 0$ buộc $a = 0$ và $b = 0$, và khi đó $u = -b^{\mathsf T} = 0$.
-3. Ở đây $E = \frac12 + \cos(\pi/2) - 1 = -\frac12$. Vì $\cos \theta = 0$, luật điều khiển cho $u = kE \theta' \cos \theta = 0$ với mỗi $k$, kể cả với $k = 0.12$, và $E' = -u \theta' \cos \theta = 0$. Tại trạng thái này năng lượng không lên cũng không xuống. Khi thanh nằm ngang, động cơ không có đòn bẩy nào lên năng lượng.
+3. Ở đây $E = \frac12 + \cos(\pi/2) - 1 = -\frac12$. Vì $\cos \theta = 0$, luật điều khiển cho $u = kE \theta' \cos \theta = 0$ với mỗi $k$, kể cả với $k = 0.12$, và $E' = -u \theta' \cos \theta = 0$. Tại trạng thái này năng lượng không lên cũng không xuống. Khi thanh nằm ngang, động cơ không tác động được lên năng lượng.
 :::
 
 ::: answer chk:lyct-brockett
@@ -167,7 +167,7 @@ Với một điều khiển chấp nhận được $u$ có $|u| \le 1$, nghiệm
 1. Một điểm xuất phát ngoài $S$ có $x_0 < 0$, hoặc có $v_0 < 0$ và $0 \le x_0 < \frac12 v_0^2$. Trong trường hợp thứ nhất $x(0) < 0$. Trong trường hợp thứ hai $v(t) \le v_0 + t$ với mọi $t$. Tại $T = -v_0 > 0$,
 $$ x(T) \le x_0 + v_0 T + \tfrac12 T^2 = x_0 - \tfrac12 v_0^2 < 0 . $$
 2. Dùng $u = 1$ chừng nào $v < 0$ và $u = 0$ sau đó. *Trường hợp $v_0 \ge 0$.* Khi đó $x_0 \ge 0$, điều khiển là $u = 0$, $v \equiv v_0 \ge 0$, và $x(t) = x_0 + v_0 t \ge 0$. *Trường hợp $v_0 < 0$.* Khi đó $x_0 \ge \frac12 v_0^2$. Trên $[0, T]$ với $T = -v_0$ ta có $v = v_0 + t \le 0$ và $x(t) = x_0 + v_0 t + \frac12 t^2$. Hàm này giảm tới $x(T) = x_0 - \frac12 v_0^2 \ge 0$. Sau $T$ vận tốc bằng $0$ và $x$ giữ nguyên tại $x(T) \ge 0$. Cùng với phần 1, $S$ là tập lớn nhất mà từ đó có thể giữ $x \ge 0$.
-3. Viết hệ dưới dạng @eq:lyct-affine với $f(x, v) = (v, 0)$ và $G = (0, 1)^{\mathsf T}$. Với $h = x$ ta được $a = v$ và $b = 0$ tại mọi điểm. Vậy định nghĩa đòi hỏi $a + \alpha(h) > 0$ trên toàn bộ $D$. Nhưng $D \supseteq C$ chứa $(0, -1)$, tại đó $a + \alpha(0) = -1 < 0$. Vậy $h$ không phải là một hàm chắn điều khiển, với mọi $D$ và $\alpha$. Điều khiển tác động lên $h$ chỉ qua $v$, chậm hơn một bậc đạo hàm, như trong trường hợp thất bại ở cuối Mục 5.8.
+3. Viết hệ dưới dạng @eq:lyct-affine với $f(x, v) = (v, 0)$ và $G = (0, 1)^{\mathsf T}$. Với $h = x$ ta được $a = v$ và $b = 0$ tại mọi điểm. Vậy định nghĩa đòi hỏi $a + \alpha(h) > 0$ trên toàn bộ $D$. Nhưng $D \supseteq C$ chứa $(0, -1)$, tại đó $a + \alpha(0) = -1 < 0$. Vậy với mọi $D$ và mọi $\alpha$, hàm $h$ đều không phải là một hàm chắn điều khiển. Điều khiển tác động lên $h$ chỉ qua $v$, chậm hơn một bậc đạo hàm, như trong trường hợp thất bại ở cuối Mục 5.8.
 :::
 
 ::: solution exr:lyct-clf-square-plus
