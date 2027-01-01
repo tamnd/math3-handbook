@@ -1,0 +1,12 @@
+key: ore1933
+type: article
+authors: [Oystein Ore]
+title: Theory of Non-Commutative Polynomials
+journal: Annals of Mathematics
+volume: 34
+number: 3
+year: 1933
+pages: 480-508
+doi: 10.2307/1968173
+open: false
+note: Builds the polynomials over a division ring with the rule x a = ā x + a' for the conjugate ā and the derivative a' of a. Division on one side always works, and division on the other side works exactly when a -> ā is onto. Factorization is unique up to similarity. Contents checked in the review JFM 59.0925.01 on 2026-12-31.

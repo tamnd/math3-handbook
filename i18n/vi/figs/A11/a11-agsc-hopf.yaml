@@ -1,0 +1,5 @@
+# The labels of figs/A11/a11-agsc-hopf.py in Vietnamese.
+'Hopf algebra $k[x, x^{-1}]$': 'Đại số Hopf $k[x, x^{-1}]$'
+'group $\mathbb{G}_m(R) = R^{\times}$': 'nhóm $\mathbb{G}_m(R) = R^{\times}$'
+alt:
+  a11-agsc-hopf: "Một bảng gồm ba hàng với hai cột ô. Đầu cột bên trái là đại số Hopf k[x, x nghịch đảo] và đầu cột bên phải là nhóm G_m(R), nhóm các phần tử khả nghịch của R. Hàng một: Delta của x bằng x tenxơ x, và công thức này mã hóa phép nhân (s, t) thành st. Hàng hai: epsilon của x bằng 1, và công thức này mã hóa phần tử trung hòa 1. Hàng ba: S của x bằng x nghịch đảo, và công thức này mã hóa phép lấy nghịch đảo t thành t nghịch đảo. Một mũi tên đi từ mỗi ô bên trái đến ô bên phải tương ứng."
