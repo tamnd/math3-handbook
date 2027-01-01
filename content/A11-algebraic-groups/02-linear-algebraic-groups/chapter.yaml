@@ -1,0 +1,5 @@
+title: Linear algebraic groups and their Lie algebras
+budget: 32
+concepts: [linear-algebraic-group, algebraic-group-homomorphism, rational-module-algebraic-group, identity-component-algebraic-group, closed-orbit-lemma, lie-algebra-of-algebraic-group, adjoint-representation-group, separable-morphism]
+figures: [a11-lnag-opening, a11-lnag-orbit-closure, a11-lnag-components, a11-lnag-generation, a11-lnag-tangent, a11-lnag-strict, a11-lnag-adjoint]
+sources: [springer1998, humphreys1975, borel1991, milne2017, chevalley1946, chevalley1951, kolchin1948, borel1956, mathlib2026]

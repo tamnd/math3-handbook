@@ -10877,3 +10877,67 @@
     en: [Cartier dual, Cartier duals]
   home: A11/01-affine-group-schemes/08-agsc-finite
   prerequisites: [affine-group-scheme, hopf-algebra]
+# A11, Chapter 2. linear-algebraic-group is the affine algebraic group of A11 Section 1.7; adjoint-representation-group
+# is the group form of adjoint-representation (A9), which is a prerequisite.
+- id: linear-algebraic-group
+  term:
+    en: linear algebraic group
+    vi: nhóm đại số tuyến tính
+  forms:
+    en: [linear algebraic groups]
+  home: A11/02-linear-algebraic-groups/02-lnag-definition
+  prerequisites: [affine-variety, general-linear-group, smooth-group-scheme]
+- id: algebraic-group-homomorphism
+  term:
+    en: homomorphism of algebraic groups
+    vi: đồng cấu nhóm đại số
+  forms:
+    en: [homomorphisms of algebraic groups]
+  home: A11/02-linear-algebraic-groups/02-lnag-definition
+  prerequisites: [linear-algebraic-group, morphism-of-varieties]
+- id: rational-module-algebraic-group
+  term:
+    en: rational module
+    vi: môđun hữu tỉ
+  forms:
+    en: [rational modules]
+  home: A11/02-linear-algebraic-groups/02-lnag-definition
+  prerequisites: [algebraic-group-homomorphism, comodule]
+- id: identity-component-algebraic-group
+  term:
+    en: identity component of an algebraic group
+    vi: thành phần đơn vị của nhóm đại số
+  forms:
+    en: [identity component of the algebraic group]
+  home: A11/02-linear-algebraic-groups/03-lnag-identity-component
+  prerequisites: [linear-algebraic-group, irreducible-component]
+- id: closed-orbit-lemma
+  term:
+    en: closed orbit lemma
+    vi: bổ đề quỹ đạo đóng
+  home: A11/02-linear-algebraic-groups/04-lnag-orbits
+  prerequisites: [linear-algebraic-group, orbit, constructible-set, dimension-of-variety]
+- id: lie-algebra-of-algebraic-group
+  term:
+    en: Lie algebra of an algebraic group
+    vi: đại số Lie của nhóm đại số
+  forms:
+    en: [Lie algebra of the algebraic group, Lie algebras of algebraic groups]
+  home: A11/02-linear-algebraic-groups/05-lnag-lie-algebra
+  prerequisites: [linear-algebraic-group, zariski-tangent-space, lie-algebra-of-group-scheme]
+- id: adjoint-representation-group
+  term:
+    en: adjoint representation of a group
+    vi: biểu diễn phụ hợp của nhóm
+  forms:
+    en: [adjoint representation of the group]
+  home: A11/02-linear-algebraic-groups/06-lnag-adjoint
+  prerequisites: [lie-algebra-of-algebraic-group, adjoint-representation]
+- id: separable-morphism
+  term:
+    en: separable morphism
+    vi: cấu xạ tách được
+  forms:
+    en: [separable morphisms]
+  home: A11/02-linear-algebraic-groups/08-lnag-separable
+  prerequisites: [dominant-rational-map, separable-extension, function-field-variety]
