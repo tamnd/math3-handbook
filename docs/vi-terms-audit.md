@@ -7944,6 +7944,13 @@ Words that need a choice:
 | hard discs; geometric drift | đĩa tròn cứng; độ trôi hình học, as in P4 |
 | chi-squared statistic; degrees of freedom | thống kê khi bình phương; bậc tự do |
 | clock that rings at the rate $1$; to avoid a colour (children of a vertex) | đồng hồ reo với cường độ $1$; tránh một màu |
+| tolerance (of a sampler); relative variance | dung sai, as in the numerical chapters; phương sai tương đối |
+| clause (of a formula in disjunctive normal form) | mệnh đề hội. Mệnh đề tuyển stays the clause of a formula in conjunctive normal form; D14 calls the same thing a term (số hạng) |
+| tree of self-reducibility; downward self-reducibility | cây tự quy dẫn; tính tự quy dẫn xuống dưới |
+| trial; hit; miss; first pair (of the estimator of Karp and Luby) | lần thử; lần trúng, as in D14; lần trượt; cặp đầu tiên |
+| envelope (of a rejection step); rate of acceptance | hàm bao; tỉ lệ chấp nhận |
+| test of membership (for a set or a convex body); ball walk | phép kiểm tra thuộc tập; bước đi hình cầu |
+| contingency table; margins (of a table) | bảng có tổng biên cho trước, as in D6; tổng biên |
 
 Terms that the plan homes, by chapter:
 
