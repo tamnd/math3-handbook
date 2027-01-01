@@ -36,7 +36,7 @@ $$ A^{\mathsf T} X + X A + X N X + Q = 0 , $$ {#eq:lqrg-are-general}
 and $A + N X$ is a Hurwitz matrix.
 :::
 
-The plan of the proof has four steps.
+The plan of the proof has four points.
 
 - The pairing of @prop:lqrg-pairs gives the dimension $n$, and a real basis gives $H Z = Z \Lambda$ with a Hurwitz matrix $\Lambda$.
 - The symmetry of $J H$ turns into a Lyapunov equation for $Z^{\mathsf T} J Z$, whose only solution is $0$.

@@ -49,7 +49,7 @@ Then the following hold.
 
 1. The map $\mathcal{F}$ has exactly one fixed point $P \succeq 0$.
 2. All eigenvalues of $A_P = A + B K_P$ lie in the open unit disc.
-3. For each $P_0 \succeq 0$, the iterates $\mathcal{F}^k(P_0)$ converge to $P$.
+3. For each $V \succeq 0$, the iterates $\mathcal{F}^k(V)$ converge to $P$.
 4. For each $x_0$ and each control sequence, $\sum_{k=0}^\infty (x_k^{\mathsf T} Q x_k + u_k^{\mathsf T} R u_k) \ge x_0^{\mathsf T} P x_0$, with equality for the law $u_k = K_P x_k$.
 :::
 
@@ -59,7 +59,7 @@ The plan of the proof has four steps.
 
 - The iterates $\Pi_k = \mathcal{F}^k(0)$ are the prices of the finite horizons; they increase, and the price matrix of $K_0$ bounds them, so they converge to a fixed point $P$.
 - At each positive semidefinite fixed point, @eq:lqrg-discrete-any-gain with $K = K_P$ and condition (b) show that the closed loop is stable.
-- From any start, the iterates lie between $\Pi_k$ and $P + (A_P^{\mathsf T})^k (P_0 - P) A_P^k$, and both bounds tend to $P$.
+- From any start, the iterates lie between $\Pi_k$ and $P + (A_P^{\mathsf T})^k (V - P) A_P^k$, and both bounds tend to $P$.
 - The finite horizons bound the infinite price from below, and the law $K_P$ attains the bound.
 
 ::: proof
@@ -69,7 +69,7 @@ Step 2: stability at each fixed point. Let $\tilde P \succeq 0$ with $\mathcal{F
 $$ (1 - |\lambda|^2) \, v^* \tilde P v = v^* Q v + |R^{1/2} K_{\tilde P} v|^2 . $$
 If $|\lambda| \ge 1$, the left side is at most $0$, so $Q v = 0$ and $K_{\tilde P} v = 0$. Then $A v = \lambda v$, against (b). So all eigenvalues of $A_{\tilde P}$ lie in the open unit disc. For $\tilde P = P$ this is part 2.
 
-Step 3: convergence. Let $P_0 \succeq 0$ and $X_k = \mathcal{F}^k(P_0)$. By monotonicity, $X_k \succeq \Pi_k$. By @eq:lqrg-discrete-any-gain with $K = K_P$ and the equation of step 2, $\mathcal{F}(X) \preceq Q + K_P^{\mathsf T} R K_P + A_P^{\mathsf T} X A_P = P + A_P^{\mathsf T} (X - P) A_P$ for each $X \succeq 0$. By induction, $X_k \preceq P + (A_P^{\mathsf T})^k (P_0 - P) A_P^k$, since $Y \preceq Z$ implies $A_P^{\mathsf T} Y A_P \preceq A_P^{\mathsf T} Z A_P$. Both bounds tend to $P$, the upper one by @cor:jor-stability. So $X_k \to P$. This proves part 3. A second fixed point $\tilde P \succeq 0$ would give the constant sequence $X_k = \tilde P$, so $\tilde P = P$. This proves part 1.
+Step 3: convergence. Let $V \succeq 0$ and $X_k = \mathcal{F}^k(V)$. By monotonicity, $X_k \succeq \Pi_k$. By @eq:lqrg-discrete-any-gain with $K = K_P$ and the equation of step 2, $\mathcal{F}(X) \preceq Q + K_P^{\mathsf T} R K_P + A_P^{\mathsf T} X A_P = P + A_P^{\mathsf T} (X - P) A_P$ for each $X \succeq 0$. By induction, $X_k \preceq P + (A_P^{\mathsf T})^k (V - P) A_P^k$, since $Y \preceq Z$ implies $A_P^{\mathsf T} Y A_P \preceq A_P^{\mathsf T} Z A_P$. Both bounds tend to $P$, the upper one by @cor:jor-stability. So $X_k \to P$. This proves part 3. A second fixed point $\tilde P \succeq 0$ would give the constant sequence $X_k = \tilde P$, so $\tilde P = P$. This proves part 1.
 
 Step 4: the least price. By @prop:lqrg-discrete-finite with $S = 0$, the least price over $N$ steps is $x_0^{\mathsf T} \Pi_N x_0$. So each control sequence has an infinite price of at least $x_0^{\mathsf T} \Pi_N x_0$ for each $N$, hence at least $x_0^{\mathsf T} P x_0$. For the law $u_k = K_P x_k$, @eq:lqrg-discrete-square with $X = P$ gives $x_k^{\mathsf T} Q x_k + u_k^{\mathsf T} R u_k = x_k^{\mathsf T} P x_k - x_{k+1}^{\mathsf T} P x_{k+1}$. The sum over $k < N$ is $x_0^{\mathsf T} P x_0 - x_N^{\mathsf T} P x_N$, and $x_N = A_P^N x_0 \to 0$ by part 2.
 :::

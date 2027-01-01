@@ -23,15 +23,15 @@ A constant solution of @eq:lqrg-riccati with $S = X$ is exactly a solution of @e
 Let the data be constant as above, and let $(A, B)$ be stabilizable. For $T > 0$ let $P_T$ be the solution of @eq:lqrg-riccati on $[0, T]$ with $S = 0$, and put $\Pi(T) = P_T(0)$ and $\Pi(0) = 0$.
 
 1. The matrix $\Pi(T)$ is nondecreasing in $T$, and it converges as $T \to \infty$ to a symmetric matrix $P \succeq 0$ that solves @eq:lqrg-are.
-2. For each $x^0 \in \mathbb{R}^n$ and each control $u$ we have $J(x^0, u) \ge (x^0)^{\mathsf T} P x^0$. The feedback law $u = K x$ with $K = -R^{-1} B^{\mathsf T} P$ gives the price $(x^0)^{\mathsf T} P x^0$, and each control with this price equals the control of the law almost everywhere.
+2. For each $x^0 \in \mathbb{R}^n$ and each control $u \in L^2_{\mathrm{loc}}([0, \infty), \mathbb{R}^m)$ we have $J(x^0, u) \ge (x^0)^{\mathsf T} P x^0$. The feedback law $u = K x$ with $K = -R^{-1} B^{\mathsf T} P$ gives the price $(x^0)^{\mathsf T} P x^0$, and each control with this price equals the control of the law almost everywhere.
 3. Each solution $\tilde P \succeq 0$ of @eq:lqrg-are satisfies $P \preceq \tilde P$. So $P$ is the least positive semidefinite solution.
 :::
 
-The plan of the proof has four steps.
+The plan of the proof has four points.
 
 - Constant data make the finite problems shifts of each other, so $P_T(t) = \Pi(T - t)$.
 - A longer horizon costs more, and a stabilizing law $K_0$ bounds all prices, so $\Pi(T)$ increases to a limit $P$.
-- If $\operatorname{Ric}(P) \ne 0$, then $\Pi$ keeps moving at a fixed speed, which a convergent function cannot do.
+- If $\operatorname{Ric}(P) \ne 0$, then the derivative of $\Pi$ has a limit that is not $0$, and $\Pi$ cannot converge.
 - The finite prices bound $J$ from below, the square of @eq:lqrg-square with $P' = 0$ bounds the price of $u = Kx$ from above, and a parallelogram identity gives uniqueness.
 
 ::: proof
@@ -80,7 +80,7 @@ For $\rho = 1$ this is the law $u = -x - \sqrt2 \, x'$ of @ex:lqrg-two-laws, now
 
 @thm:lqrg-infinite says nothing about stability. The law is optimal, but the price may not see the state. Let $x' = x + u$ with $Q = 0$ and $R = 1$. Then @eq:lqrg-are reads $2p - p^2 = 0$, with the solutions $p = 0$ and $p = 2$. The least one is $p = 0$, so the optimal control is $u = 0$ with the price $0$, and the state $x^0 e^t$ grows without bound. The other solution gives $u = -2x$, the state $x^0 e^{-t}$ and the price $\int_0^\infty 4 (x^0)^2 e^{-2t} \, dt = 2 (x^0)^2$. It stabilizes, but it is not optimal. The unstable motion $e^t$ is free, because $Q$ does not see it. The next theorem says that this is the only way to fail.
 
-For $Q \succeq 0$ we say that $(Q, A)$ is detectable or observable if the pair with the output matrix $Q$ has this property. Since $Q z = 0$ if and only if $Q^{1/2} z = 0$, the pairs $(Q, A)$ and $(Q^{1/2}, A)$ have the same unobservable motions, so they are detectable or observable together.
+For $Q \succeq 0$ we say that $(Q, A)$ is detectable or observable if the pair with the output matrix $Q$ has this property. Since $Q z = 0$ if and only if $Q^{1/2} z = 0$, the pairs $(Q, A)$ and $(Q^{1/2}, A)$ have the same unobservable motions, so they are detectable or observable together. The same holds for $(C, A)$ for each $C$ with $Q = C^{\mathsf T} C$, since $z^* Q z = |C z|^2$ for $z \in \mathbb{C}^n$.
 
 ::: theorem thm:lqrg-detectable (Detectability gives stability) {lean="none: Mathlib has no control systems"}
 Let the hypotheses of @thm:lqrg-infinite hold, let $P$ and $K$ be as there, and let $(Q, A)$ be detectable.

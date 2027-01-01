@@ -12,7 +12,7 @@ The proof that gradient descent on the gain converges, although the price is not
 
 Chapter 7 uses the Riccati map of @sec:lqrg-discrete with the pair $(A^{\mathsf T}, C^{\mathsf T})$ for the Kalman filter, and joins the filter to the regulator of this chapter. Section 7.6 shows that the gain margin of @thm:lqrg-margin can be lost when the law uses an estimate of the state. Chapter 8 uses @lem:lqrg-stable-subspace with the other sign of $N$ for the bounded real lemma. Section 9.8 meets the finite horizon of @sec:lqrg-finite again through the maximum principle, with the costate $-2Px$. Section 10.3 uses it as an example of verification for the equation of Hamilton, Jacobi and Bellman.
 
-The Lyapunov equation of @lem:lqrg-lyapunov is @thm:lyap-equation of N4, with a semidefinite right side. The proof of @thm:lqrg-policy uses maximal solutions and blow-up from N4 and the inequality of Polyak and Łojasiewicz from C4. @exr:lqrg-sdp turns the least price into a semidefinite program of the kind that C4 treats.
+The Lyapunov equation of @lem:lqrg-lyapunov is @thm:lyap-equation of N4, with a semidefinite right side. The proof of @thm:lqrg-policy uses maximal solutions and blow-up from N4. C4 defines the inequality of Polyak and Łojasiewicz for functions on all of $\mathbb{R}^n$, so the proof repeats the short argument for the linear rate on the open set $\mathcal{S}$. @exr:lqrg-sdp turns the least price into a semidefinite program of the kind that C4 treats.
 
 ## Other books
 

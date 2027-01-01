@@ -25,7 +25,7 @@ $$ 2 \operatorname{Re} \lambda \; v^* P v = -v^* Q v - v^* K^{\mathsf T} R (2M -
 Since $P \succeq 0$, both terms on the right vanish, so $Q v = 0$ and $K v = 0$. Then $A v = F v = \lambda v$ with $Q v = 0$, against @thm:obsv-detectable (b). So $F$ is Hurwitz.
 :::
 
-So each input channel of the optimal law may lose any part below one half of its force, or gain any amount, one at a time or together, when $R$ is diagonal. The proof used only @eq:lqrg-are and detectability, and no knowledge of where the roots of the closed loop lie.
+So each input channel of the optimal law may lose any part below one half of its force, or gain any amount, one at a time or together, when $R$ is diagonal. The proof used only @eq:lqrg-are, $P \succeq 0$ and detectability, and no knowledge of where the roots of the closed loop lie.
 
 ::: example ex:lqrg-margin-sharp (The number one half is sharp)
 Let $x' = x + u$ with $r = 1$ and $q > 0$. Then @eq:lqrg-are reads $2p - p^2 + q = 0$, so $p = 1 + \sqrt{1 + q}$ and $K = -p$. The loop $x' = (1 - \mu p) x$ is stable exactly for $\mu > 1/p$, so the gain margin is $(1/p, \infty)$. The table gives $1/p$ for four prices of the state.

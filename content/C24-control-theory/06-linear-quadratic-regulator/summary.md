@@ -22,17 +22,20 @@ title: Summary
 | $P(t)$ | the solution of the matrix Riccati equation | @sec:lqrg-finite |
 | $G$ | the matrix $B R^{-1} B^{\mathsf T}$ | @sec:lqrg-infinite |
 | $H$ | the Hamiltonian matrix of the problem | @sec:lqrg-hamiltonian |
-| $J$ | the matrix with the blocks $0$, $I$, $-I$, $0$ | @sec:lqrg-hamiltonian |
+| $J$ | the price of a control, with the index $T$ or $N$ on a finite horizon; in the sections on the Hamiltonian matrix, the matrix with the blocks $0$, $I$, $-I$, $0$ | @sec:lqrg-opening, @sec:lqrg-hamiltonian |
 | $N$ | the symmetric matrix of the lemma on the stable subspace, the number of steps of a finite horizon in discrete time, and the weight of the cross term of an exercise | @sec:lqrg-subspace, @sec:lqrg-discrete, @exr:lqrg-cross-term |
 | $\operatorname{Ric}$ | the map $X \mapsto A^{\mathsf T} X + X A - X G X + Q$, the left side of the algebraic Riccati equation | @sec:lqrg-infinite |
 | $\Pi(T)$ | the solution on $[0, T]$ with $S = 0$, taken at $t = 0$ | @sec:lqrg-infinite |
 | $P_i$, $K_i$ | the price matrix and the gain of step $i$ of Kleinman's method | @sec:lqrg-kleinman |
 | $x_0$ | the start in discrete time | @sec:lqrg-discrete |
+| $\Pi_k$ | the iterate $\mathcal{F}^k(0)$, the price matrix of $k$ steps with $S = 0$ | @sec:lqrg-discrete |
 | $\mathcal{F}$ | the Riccati map of discrete time | @sec:lqrg-discrete |
 | $M_X$, $K_X$ | the matrix $R + B^{\mathsf T} X B$ and the gain $-M_X^{-1} B^{\mathsf T} X A$ | @sec:lqrg-discrete |
 | $A_K$ | the matrix $A + BK$ of the closed loop in discrete time | @sec:lqrg-discrete |
 | $W$ | the covariance of the noise in the dual problem of the filter | @sec:lqrg-discrete |
+| $\Sigma_0$ | the matrix $\mathbb{E}[x_0 x_0^{\mathsf T}]$ of the random start | @sec:lqrg-policy |
 | $C(K)$ | the expected price of the gain $K$ | @sec:lqrg-policy |
+| $K^*$ | the gain with the least expected price $C^*$ | @sec:lqrg-policy |
 | $\mathcal{S}$ | the set of the gains with all eigenvalues of $A + BK$ in the open unit disc | @sec:lqrg-policy |
 | $P_K$, $\Sigma_K$ | the price matrix and the sum of the state covariances of the gain $K$ | @sec:lqrg-policy |
 | $M_K$ | the matrix $R + B^{\mathsf T} P_K B$ | @sec:lqrg-policy |

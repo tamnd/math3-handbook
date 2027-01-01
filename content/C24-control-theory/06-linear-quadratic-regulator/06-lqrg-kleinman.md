@@ -26,7 +26,7 @@ Let $Q \succeq 0$, $R \succ 0$, and let $A + B K_0$ be Hurwitz. Let $P$ be the m
 3. If $(Q, A)$ is detectable, then $P_\infty = P$, and there is a constant $c$ that depends on the data and on $K_0$ such that $\|P_{i+1} - P\| \le c \, \|P_i - P\|^2$ for all $i$.
 :::
 
-The plan of the proof has four steps.
+The plan of the proof has four points.
 
 - With @eq:lqrg-any-gain, the new gain satisfies a Lyapunov equation with the old matrix $P_i$ and a right side that is negative semidefinite, so it stabilizes.
 - The difference $P_i - P_{i+1}$ solves a Lyapunov equation with a positive semidefinite right side, so the sequence decreases; each $P_i$ is a price, so it stays above $P$.
@@ -56,17 +56,17 @@ $$ F_{i+1}^{\mathsf T} \Delta_{i+1} + \Delta_{i+1} F_{i+1} = -\Delta_i G \Delta_
 
 Step 7: the quadratic bound. Let $M_{i+1}$ solve $F_{i+1} M + M F_{i+1}^{\mathsf T} = -I$. By @lem:lqrg-lyapunov for $F_{i+1}^{\mathsf T}$, $M_{i+1} \succeq 0$. By @eq:lqrg-newton-error,
 $$ \operatorname{tr} \Delta_{i+1} = -\operatorname{tr} \bigl( \Delta_{i+1} (F_{i+1} M_{i+1} + M_{i+1} F_{i+1}^{\mathsf T}) \bigr) = -\operatorname{tr} \bigl( (F_{i+1}^{\mathsf T} \Delta_{i+1} + \Delta_{i+1} F_{i+1}) M_{i+1} \bigr) = \operatorname{tr} (\Delta_i G \Delta_i M_{i+1}) . $$
-For $N, M \succeq 0$ we have $M^{1/2} N M^{1/2} \preceq \|N\| M$, so $\operatorname{tr}(N M) \le \|N\| \operatorname{tr} M \le n \|N\| \|M\|$. The norm of a positive semidefinite matrix is its largest eigenvalue, which is at most its trace. So
+For $U, W \succeq 0$ we have $W^{1/2} U W^{1/2} \preceq \|U\| W$, so $\operatorname{tr}(U W) \le \|U\| \operatorname{tr} W \le n \|U\| \|W\|$. The norm of a positive semidefinite matrix is its largest eigenvalue, which is at most its trace. So
 $$ \|\Delta_{i+1}\| \le \operatorname{tr} \Delta_{i+1} \le n \, \|G\| \, \|M_{i+1}\| \, \|\Delta_i\|^2 . $$
 It remains to bound $\|M_{i+1}\|$. The gains converge, so $F_i \to F_\infty = A - GP$, which is Hurwitz by @thm:lqrg-detectable. For a Hurwitz $F$ the linear map $M \mapsto F M + M F^{\mathsf T}$ is invertible by @cor:tp-sylvester. Its matrix depends continuously on $F$, and by Cramer's rule so does the inverse. So $M_{i+1} \to M_\infty$, and $c = n \|G\| \sup_i \|M_{i+1}\|$ is finite.
 :::
 
-Why is this Newton's method? The derivative of $\operatorname{Ric}$ at $X$ in the direction $E$ is $(A - GX)^{\mathsf T} E + E (A - GX)$. Newton's step from $P_{i-1}$ solves $\operatorname{Ric}(P_{i-1}) + (A - G P_{i-1})^{\mathsf T} (Y - P_{i-1}) + (Y - P_{i-1})(A - G P_{i-1}) = 0$ for $Y$. Here $A - G P_{i-1} = F_i$, and the terms with $P_{i-1}$ on the left add up to $Q + P_{i-1} G P_{i-1} = Q + K_i^{\mathsf T} R K_i$. So the step is @eq:lqrg-kleinman, and $Y = P_i$. Part 3 is the quadratic rate that Newton's method has in many other problems.
+Why is this Newton's method? The derivative of $\operatorname{Ric}$ at $X$ in the direction $E$ is $(A - GX)^{\mathsf T} E + E (A - GX)$. Newton's step from $P_{i-1}$ solves $\operatorname{Ric}(P_{i-1}) + (A - G P_{i-1})^{\mathsf T} (Y - P_{i-1}) + (Y - P_{i-1})(A - G P_{i-1}) = 0$ for $Y$. Here $A - G P_{i-1} = F_i$, and the terms without $Y$ on the left add up to $Q + P_{i-1} G P_{i-1} = Q + K_i^{\mathsf T} R K_i$. So the step is @eq:lqrg-kleinman, and $Y = P_i$. Part 3 is the quadratic rate that Newton's method has in many other problems.
 
 ::: example ex:lqrg-kleinman-scalar (Newton for one state)
 Let $x' = x + u$ with $q = 3$ and $r = 1$. The least solution of $2p - p^2 + 3 = 0$ is $p = 3$. Start with $k_0 = -2$, so $A + B k_0 = -1$. The equation @eq:lqrg-kleinman reads $2 (1 + k_i) p_i = -(3 + k_i^2)$, and $k_{i+1} = -p_i$. So
 $$ p_i = \frac{p_{i-1}^2 + 3}{2 (p_{i-1} - 1)} , $$
-which is Newton's method for $-p^2 + 2p + 3 = 0$. The values are $p_0 = 3.5$, $p_1 = 3.05$, $p_2 = 3.000609756$ and $p_3 = 3.0000000929$. The errors $0.5$, $0.05$, $6.1 \cdot 10^{-4}$ and $9.3 \cdot 10^{-8}$ square at each step, and they decrease, as part 1 says.
+which is Newton's method for $-p^2 + 2p + 3 = 0$. The values are $p_0 = 3.5$, $p_1 = 3.05$, $p_2 = 3.000609756$ and $p_3 = 3.0000000929$. The errors $0.5$, $0.05$, $6.1 \cdot 10^{-4}$ and $9.3 \cdot 10^{-8}$ decrease, as part 1 says. They satisfy $p_i - 3 = (p_{i-1} - 3)^2 / (2 (p_{i-1} - 1))$, so each is between a fifth and a quarter of the square of the one before.
 :::
 
 For the broom of @ex:lqrg-broom with $\rho = 1$, start from the gains of @ex:stbz-cart-gains for the roots $-1, -1, -2, -2$. @fig:lqrg-newton shows the error. After four steps it is $2 \cdot 10^{-10}$, and then the rounding of the Lyapunov solver stops the decrease.

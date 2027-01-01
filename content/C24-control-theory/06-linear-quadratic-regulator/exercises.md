@@ -2,6 +2,8 @@
 title: Exercises
 ---
 
+In the exercises in continuous time, the controls are the functions in $L^2([0, T], \mathbb{R}^m)$ for a horizon $T$, as in @sec:lqrg-finite, and the functions in $L^2_{\mathrm{loc}}([0, \infty), \mathbb{R}^m)$ for the interval $[0, \infty)$, as in @sec:lqrg-infinite.
+
 ::: exercise exr:lqrg-scalar-horizon {level=1}
 Let $x' = x + u$ with $q = 3$, $r = 1$ and $S = 0$ on $[0, T]$. With $\tau = T - t$, show that the solution of @eq:lqrg-riccati is $p = 3 (1 - e^{-4\tau}) / (1 + 3 e^{-4\tau})$. Find the optimal law and its limit as $T \to \infty$.
 :::
@@ -27,7 +29,7 @@ Let $H \in \mathbb{R}^{2n \times 2n}$ be a Hamiltonian matrix. By @prop:lqrg-pai
 :::
 
 ::: exercise exr:lqrg-cross-term {level=2}
-Let the price be $\int_0^\infty (x^{\mathsf T} Q x + 2 x^{\mathsf T} N u + u^{\mathsf T} R u) \, dt$, where $R \succ 0$ and the matrix with the blocks $Q$, $N$, $N^{\mathsf T}$, $R$ is positive semidefinite. Put $u = v - R^{-1} N^{\mathsf T} x$. Show that this gives a problem of @sec:lqrg-infinite for $v$, and write the Riccati equation and the optimal law for $u$.
+Let $(A, B)$ be stabilizable, and let the price be $\int_0^\infty (x^{\mathsf T} Q x + 2 x^{\mathsf T} N u + u^{\mathsf T} R u) \, dt$, where $R \succ 0$ and the matrix with the blocks $Q$, $N$, $N^{\mathsf T}$, $R$ is positive semidefinite. Put $u = v - R^{-1} N^{\mathsf T} x$. Show that this gives a problem of @sec:lqrg-infinite for $v$, and write the Riccati equation and the optimal law for $u$.
 :::
 
 ::: exercise exr:lqrg-tracking {level=2}

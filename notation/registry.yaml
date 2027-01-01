@@ -12518,6 +12518,8 @@ symbols:
     concept: dual-cone
     volume: C4
     local:
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the gain with the least expected price $C^*$'
       - scope: T8/01-dirichlet
         meaning: 'the polar body of a symmetric convex body K, the points y with |x . y| <= 1 for all x in K'
   - latex: '\operatorname{ext} .'
@@ -13963,7 +13965,7 @@ symbols:
       - scope: G25/05-finite-planes
         meaning: 'the v \times v matrix with all entries 1'
       - scope: C24/06-linear-quadratic-regulator
-        meaning: 'the matrix with the blocks $0$, $I$, $-I$, $0$'
+        meaning: 'the price of a control, with the index $T$ or $N$ on a finite horizon; in the sections on the Hamiltonian matrix, the matrix with the blocks $0$, $I$, $-I$, $0$'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1

@@ -50,7 +50,7 @@ Part 2. Since $\mathcal{S}$ is open, $K + D \in \mathcal{S}$ for small $D$, and 
 
 Part 3. Apply part 1 with $K' = K^*$, so $D = K^* - K$, and complete the square:
 $$ D^{\mathsf T} E_K + E_K^{\mathsf T} D + D^{\mathsf T} M_K D = (D + M_K^{-1} E_K)^{\mathsf T} M_K (D + M_K^{-1} E_K) - E_K^{\mathsf T} M_K^{-1} E_K \succeq -E_K^{\mathsf T} M_K^{-1} E_K . $$
-For $N, S \succeq 0$ we have $\operatorname{tr}(N S) \ge 0$ and $\operatorname{tr}(N S) \le \|S\| \operatorname{tr} N$. With $M_K \succeq R$ this gives
+For $U, W \succeq 0$ we have $\operatorname{tr}(U W) \ge 0$ and $\operatorname{tr}(U W) \le \|W\| \operatorname{tr} U$. With $M_K \succeq R$ this gives
 $$ C(K) - C^* \le \operatorname{tr}(E_K^{\mathsf T} M_K^{-1} E_K \Sigma_{K^*}) \le \frac{\|\Sigma_{K^*}\|}{\sigma_{\min}(R)} \, \|E_K\|_F^2 . $$
 Finally $\Sigma_K \succeq \Sigma_0$, so $\|\nabla C(K)\|_F^2 = 4 \operatorname{tr}(E_K \Sigma_K^2 E_K^{\mathsf T}) \ge 4 \sigma_{\min}(\Sigma_0)^2 \|E_K\|_F^2$.
 
@@ -65,13 +65,13 @@ Part 3 is a [[polyak-lojasiewicz-inequality|Polyak-Łojasiewicz inequality]]: wh
 Let $K_0 \in \mathcal{S}$ and $\gamma = 4 \, \sigma_{\min}(\Sigma_0)^2 \, \sigma_{\min}(R) / \|\Sigma_{K^*}\|$.
 
 1. For each $c$, the set $\mathcal{L}_c = \{ K \in \mathcal{S} : C(K) \le c \}$ is compact.
-2. The gradient flow $K' = -\nabla C(K)$ with $K(0) = K_0$ has a solution on $[0, \infty)$ in $\mathcal{S}$, and $C(K(t)) - C^* \le e^{-\gamma t} (C(K_0) - C^*)$.
+2. The gradient flow $\frac{d}{dt} K(t) = -\nabla C(K(t))$ with $K(0) = K_0$ has a solution on $[0, \infty)$ in $\mathcal{S}$, and $C(K(t)) - C^* \le e^{-\gamma t} (C(K_0) - C^*)$.
 3. There is $\bar\eta > 0$, which depends on the data and on $C(K_0)$, such that for each $\eta \in (0, \bar\eta]$ the steps $K_{j+1} = K_j - \eta \nabla C(K_j)$ stay in $\mathcal{S}$, and $C(K_j) - C^* \le (1 - \eta\gamma/2)^j (C(K_0) - C^*)$.
 
 In parts 2 and 3 the gains converge to $K^*$, by part 4 of @thm:lqrg-gradient.
 :::
 
-The plan of the proof has four steps.
+The plan of the proof has four points.
 
 - The first term of @eq:lqrg-policy-cost bounds $\|K\|_F$ on $\mathcal{L}_c$, and partial sums show that $\mathcal{L}_c$ is closed.
 - The price decreases along the flow, so the flow stays in the compact set $\mathcal{L}_{C(K_0)}$ and cannot end in finite time.

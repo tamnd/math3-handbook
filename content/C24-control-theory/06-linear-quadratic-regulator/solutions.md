@@ -110,7 +110,7 @@ Put $F = A + \frac12 B K$. @eq:lqrg-margin with $M = \frac12 I$ gives $F^{\maths
 
 ::: solution exr:lqrg-compute
 1. On our test machine the errors for $i = 0, \dots, 5$ are $22.50$, $3.362$, $0.1165$, $1.398 \cdot 10^{-4}$, about $2 \cdot 10^{-10}$, and then a level between $10^{-12}$ and $10^{-10}$. The last two numbers depend on the Lyapunov solver and on the way we compute $P$. Two solvers on our test machine gave $1.9 \cdot 10^{-10}$ and $1.7 \cdot 10^{-10}$ for $i = 4$. The correct digits double until the rounding errors of the solver take over.
-2. The steps $0.001, \dots, 0.065$ converge. The step $0.066$ leaves $\mathcal{S}$ at the third iterate, $k_3 \approx -0.4395$. For $\eta = 0.065$ the price rises at the second step, from $1.956$ to $3.382$ above $C^*$, before it converges. Here $C''(k^*) = 12.261$, and for $\eta = 0.05$ we get $1/(1 - \eta C''(k^*))^2 = 6.679$. The ratios of the errors in @ex:lqrg-descent-scalar near $k^*$ are $6.684$ and $6.680$.
+2. The steps $0.001, \dots, 0.065$ converge. The step $0.066$ leaves $\mathcal{S}$ at the third iterate, $k_3 \approx -0.4395$. For $\eta = 0.065$ the price rises at the second step, from $1.956$ to $3.382$ above $C^*$, before it converges. Here $C''(k^*) = 12.261$, and for $\eta = 0.05$ we get $1/(1 - \eta C''(k^*))^2 = 6.679$. The ratios $(C(k_j) - C^*) / (C(k_{j+1}) - C^*)$ in @ex:lqrg-descent-scalar for $j = 8, 9, 10$ are $6.681$, $6.680$ and $6.679$.
 :::
 
 ::: solution exr:lqrg-one-step
@@ -126,13 +126,13 @@ $z' = -\frac{\delta}{2} z + e^{-\delta t/2} (A x + B u) = (A - \frac{\delta}{2} 
 :::
 
 ::: solution exr:lqrg-sdp
-1. With $T = \begin{bmatrix} I & -N R^{-1} \\ 0 & I \end{bmatrix}$, the product $T \begin{bmatrix} M & N \\ N^{\mathsf T} & R \end{bmatrix} T^{\mathsf T}$ is block diagonal with the blocks $M - N R^{-1} N^{\mathsf T}$ and $R$. Since $T$ is invertible, one matrix is positive semidefinite if and only if the other is.
+1. With $E = \begin{bmatrix} I & -N R^{-1} \\ 0 & I \end{bmatrix}$, the product $E \begin{bmatrix} M & N \\ N^{\mathsf T} & R \end{bmatrix} E^{\mathsf T}$ is block diagonal with the blocks $M - N R^{-1} N^{\mathsf T}$ and $R$. Since $E$ is invertible, one matrix is positive semidefinite if and only if the other is.
 2. Along each control, $\frac{d}{dt} x^{\mathsf T} X x = x^{\mathsf T} (A^{\mathsf T} X + X A) x + 2 x^{\mathsf T} X B u$. The block matrix at $(x, u)$ gives $\frac{d}{dt} x^{\mathsf T} X x \ge -(x^{\mathsf T} Q x + u^{\mathsf T} R u)$. So the price on $[0, T]$ is at least $(x^0)^{\mathsf T} X x^0 - x(T)^{\mathsf T} X x(T)$. For the optimal law, $x(T) \to 0$ by @thm:lqrg-detectable, so $(x^0)^{\mathsf T} P x^0 \ge (x^0)^{\mathsf T} X x^0$ for each $x^0$.
 3. By part 1 with $M = A^{\mathsf T} P + P A + Q$ and $N = P B$, the block matrix of $P$ is positive semidefinite, since $M - N R^{-1} N^{\mathsf T} = 0$. So $P$ is admissible, and $\operatorname{tr} X \le \operatorname{tr} P$ for each admissible $X$ by part 2. If $\operatorname{tr} X = \operatorname{tr} P$, then $P - X \succeq 0$ has trace $0$, so $X = P$.
 :::
 
 ::: solution exr:lqrg-convex-gains
-By @thm:stbz-ackermann there is an invertible $T$ with $T^{-1} A T$ a companion matrix and $T^{-1} b = e_n$. Then $A + bK$ is similar to the companion matrix plus $e_n K T$, so the coefficients of $\det(sI - A - bK)$ are affine functions of $K$, and each monic real polynomial is reached by exactly one $K$.
+By @thm:stbz-ackermann, each monic real polynomial $p$ of degree $n$ is $\det(sI - A - bK)$ for exactly one $K$, namely $K = -e_n^{\mathsf T} \mathcal{C}(A, b)^{-1} p(A)$. This $K$ is an affine function of the $n$ coefficients of $p$. Each $K$ comes from its own polynomial, so this affine map from $\mathbb{R}^n$ to $\mathbb{R}^{1 \times n}$ is a bijection. Its inverse is affine too. So the coefficients of $\det(sI - A - bK)$ are affine functions of $K$, and each monic real polynomial is reached by exactly one $K$.
 
 1. A monic quadratic $s^2 + c_1 s + c_0$ is Hurwitz exactly when $c_1 > 0$ and $c_0 > 0$: the roots have the sum $-c_1$ and the product $c_0$. This set is convex, and so is its preimage under an affine map.
 2. Routh's step @thm:fbck-routh gives, for $s^3 + c_2 s^2 + c_1 s + c_0$ with $c_2 > 0$, the quadratic $c_2 s^2 + (c_1 - c_0/c_2) s + c_0$. So the cubic is Hurwitz exactly when $c_2 > 0$, $c_0 > 0$ and $c_2 c_1 > c_0$. The two given cubics satisfy this, since $1 > 0.99$ and $9 > 8.9$. Their mean $s^3 + 2 s^2 + 2 s + 4.945$ does not, since $4 < 4.945$. The mean of the two gains gives the mean polynomial, so it does not stabilize.
