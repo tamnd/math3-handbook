@@ -1,6 +1,7 @@
 package polar
 
 import (
+	"maps"
 	"slices"
 	"testing"
 )
@@ -212,7 +213,7 @@ func TestTower(t *testing.T) {
 
 // TestTwoFamilies checks thm:shlt-two-families for x1 y1 + ... + xn yn: the relation is an equivalence with two
 // classes of the same size, and each totally singular subspace of dimension n-1 lies in exactly two maximal ones,
-// one in each class. It also checks the rule of thm:shlt-maximal on two disjoint maximal subspaces.
+// one in each class. It also checks part 4, the rule on two disjoint maximal subspaces.
 func TestTwoFamilies(t *testing.T) {
 	for _, c := range [][2]int{{2, 2}, {2, 3}, {3, 2}, {3, 3}, {4, 2}} {
 		n, q := c[0], c[1]
@@ -333,6 +334,65 @@ func TestFormulas(t *testing.T) {
 		if Points(c.kind, c.n, c.q) != c.pts || MaximalCount(c.kind, c.n, c.q) != c.count {
 			t.Errorf("%s n=%d q=%d: %d, %d", names[c.kind], c.n, c.q, Points(c.kind, c.n, c.q),
 				MaximalCount(c.kind, c.n, c.q))
+		}
+	}
+}
+
+// TestPlanesMeet checks ex:shlt-planes-meet: in the hyperbolic quadric of rank 3 over F_2, a plane meets the 14 other
+// planes of its class in a point, 7 planes of the other class in a line, and the last 8 not at all.
+func TestPlanesMeet(t *testing.T) {
+	s := Make(New(Hyperbolic, 3, 2))
+	m := s.Maximal()
+	class, err := Families(m, 3, 2)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for i := range m {
+		count := map[[2]int]int{}
+		for j := range m {
+			if j != i {
+				same := 0
+				if class[i] == class[j] {
+					same = 1
+				}
+				count[[2]int{same, Dim(common(m[i], m[j]), 2)}]++
+			}
+		}
+		want := map[[2]int]int{{1, 1}: 14, {0, 2}: 7, {0, 0}: 8}
+		if len(m) != 30 || !maps.Equal(count, want) {
+			t.Fatalf("plane %d of %d: %v", i, len(m), count)
+		}
+	}
+}
+
+// TestRegulus checks ex:shlt-regulus: the lines of P^3(F_q) that meet <e1, e2>, <e3, e4> and <e1 + e3, e2 + e4> are the
+// q + 1 lines <s e1 + t e2, s e3 + t e4>.
+func TestRegulus(t *testing.T) {
+	for _, q := range []int{2, 3, 4} {
+		f := NewField(q)
+		given := [][2][]int{{{1, 0, 0, 0}, {0, 1, 0, 0}}, {{0, 0, 1, 0}, {0, 0, 0, 1}}, {{1, 0, 1, 0}, {0, 1, 0, 1}}}
+		var found [][]int
+		for _, l := range Lines(f) {
+			ok := true
+			for _, g := range given {
+				ok = ok && Meet(f, l[0], l[1], g[0], g[1])
+			}
+			if ok {
+				found = append(found, Plucker(f, l[0], l[1]))
+			}
+		}
+		if len(found) != q+1 {
+			t.Fatalf("q=%d: %d transversals", q, len(found))
+		}
+		for x := range q + 1 {
+			s, u := 1, x
+			if x == q {
+				s, u = 0, 1
+			}
+			p := Plucker(f, []int{s, u, 0, 0}, []int{0, 0, s, u})
+			if !slices.ContainsFunc(found, func(x []int) bool { return Rank(f, x, p) == 1 }) {
+				t.Errorf("q=%d: the line for (%d:%d) is not a transversal", q, s, u)
+			}
 		}
 	}
 }
