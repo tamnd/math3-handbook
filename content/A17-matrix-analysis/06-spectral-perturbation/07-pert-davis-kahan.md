@@ -2,7 +2,7 @@
 title: Principal angles and the theorem of Davis and Kahan
 ---
 
-An eigenvector is fixed only up to a scalar factor, and for a multiple eigenvalue only its eigenspace is fixed. So to compare eigenvectors of $A$ and of $A + H$ we compare subspaces, and we measure the distance of two subspaces by angles. In this section $P$ and $Q$ are orthogonal projections on $\mathbb{C}^n$ ([[orthogonal-projection|orthogonal projections]]), that is, $P^* = P = P^2$, and we write
+An eigenvector is fixed only up to a scalar factor, and for a multiple eigenvalue only its eigenspace is fixed. So to compare eigenvectors of $A$ and of $A + H$ we compare subspaces, and we measure the distance of two subspaces by angles. In this section $P$ and $Q$ are [[orthogonal-projection|orthogonal projections]] on $\mathbb{C}^n$, that is, $P^* = P = P^2$, and we write
 $$ P' = I - P , \qquad Q' = I - Q . $$
 Then $P'$ is the orthogonal projection onto the orthogonal complement of the range of $P$, and $PP' = P'P = 0$. If the $n \times k$ matrix $P_1$ has orthonormal columns that span the range of $P$, then $P = P_1P_1^*$.
 

@@ -52,6 +52,8 @@ title: Solutions
 3. The functions $\mu_1(s) = s$ and $\mu_2(s) = -s$ are eigenvalues and are differentiable. But $\lambda_1(A(s, 0)) = \max(s, -s) = |s|$, which is not differentiable at $s = 0$.
 :::
 
+## Exercises
+
 ::: solution exr:pert-matching-four
 By @prop:jor-perturbation with $\varepsilon = 1$ and $\varepsilon = -1$, the characteristic polynomials are $x^4 - 1$ and $x^4 + 1$. So $\Lambda(A) = (1, i, -1, -i)$, and $\Lambda(B)$ is made of the numbers $e^{i(2k + 1)\pi/4}$ for $k = 0, 1, 2, 3$. For two points on the unit circle, $|e^{i\varphi} - e^{i\psi}|^2 = 2 - 2\cos(\varphi - \psi)$. Each difference of angles between a point of $\Lambda(A)$ and a point of $\Lambda(B)$ is an odd multiple of $\pi/4$, so its cosine is at most $\cos(\pi/4) = 1/\sqrt 2$. So each pair has the length at least $\sqrt{2 - \sqrt 2}$, and $d(\Lambda(A), \Lambda(B)) \ge \sqrt{2 - \sqrt 2}$. The pairing of $i^k$ with $e^{i\pi/4}i^k$ has all pairs of the length $\sqrt{2 - \sqrt 2}$. So $d(\Lambda(A), \Lambda(B)) = \sqrt{2 - \sqrt 2} \approx 0.765$. On the other side, $A - B = 2E$ and $\lVert A - B \rVert = 2$.
 :::
