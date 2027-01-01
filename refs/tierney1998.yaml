@@ -1,0 +1,12 @@
+key: tierney1998
+type: article
+authors: [Luke Tierney]
+title: A Note on Metropolis-Hastings Kernels for General State Spaces
+journal: The Annals of Applied Probability
+volume: 8
+number: 1
+year: 1998
+pages: 1-9
+doi: 10.1214/aoap/1027961031
+open: true
+note: Proposition 1 and Theorem 2 give the condition for detailed balance of a Metropolis-Hastings kernel on a general space; Lemma 3 and Theorem 4 extend the Peskun order to general spaces.

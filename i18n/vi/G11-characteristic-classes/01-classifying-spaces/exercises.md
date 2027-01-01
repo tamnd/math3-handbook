@@ -47,7 +47,7 @@ Bài tập này dựng vô hạn phân thớ thực hạng $2$ trên $\mathbb{R}
 
 (a) Hãy chứng tỏ rằng $f(-x) \rho f(x) = \rho$.
 
-(b) Hãy chứng tỏ rằng $\tilde{a}(x, v)_\pm = (-x, \rho v)_\mp$ là một ánh xạ $E_f \to E_f$ được định nghĩa tốt, tuyến tính trên các thớ, với $\tilde{a} \circ \tilde{a} = \mathrm{id}$.
+(b) Hãy chứng tỏ rằng $\tilde{a}(x, v)_\pm = (-x, \rho v)_\mp$ là một ánh xạ $E_f \to E_f$ được xác định tốt, tuyến tính trên các thớ, với $\tilde{a} \circ \tilde{a} = \mathrm{id}$.
 
 (c) Gọi $E$ là thương của $E_f$ theo $\tilde{a}$. Hãy chứng tỏ rằng $E$ là một phân thớ hạng $2$ trên $\mathbb{R}P^2$ có phân thớ kéo lùi lên $S^2$ là $E_f$.
 
