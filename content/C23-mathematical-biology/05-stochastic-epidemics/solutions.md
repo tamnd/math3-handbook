@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:epst-opening
 1. The first person meets susceptible people at the rate 2 and recovers at the rate 1. Of two independent exponential times, the one of rate 1 comes first with the probability $1/(1 + 2)$. For the fixed time 1 the answer is the probability of no contact in a time 1 at the rate 2, which is $e^{-2} = 0.1353$.
 2. $(0.5088 - 0.5)/0.005 = 1.76$.
-3. By part 3 of @thm:epst-threshold, a major outbreak has $T/n$ near $z$. But a large run has a spread of about 29 (@eq:epst-clt-variance with $\mu = 0$), so the mean of $4\,912$ runs has a standard error of about $0.4$. The theorem gives no bound on the bias for a finite $n$.
+3. By part 3 of @thm:epst-threshold, a major outbreak has $T/n$ near $z$. But a large run has a spread of about 29 (@eq:epst-clt-variance with $\mu = 0$, a case that this chapter does not prove), so the mean of $4\,912$ runs has a standard error of about $0.4$. The theorem gives no bound on the bias for a finite $n$.
 :::
 
 ::: answer chk:epst-sellke

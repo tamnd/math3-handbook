@@ -63,7 +63,7 @@ Also $E M(a)^2 = F(a)/(1 - F(a)) = e^a - 1$. The sum $Z(a) = (C_n(a) - n F(a))/(
 $$ E \sup_{a^* \le a \le a^* + \delta} |Z(a) - Z(a^*)|^2 \le 4 n (e^{a^* + \delta} - e^{a^*}) . $$
 The sets are rational points together with the ends. The paths of $Z$ are continuous from the right, so the supremum over them is the supremum over the interval. Now
 $$ B_n(a) - B_n(a^*) = \frac{(1 - F(a))(Z(a) - Z(a^*)) + (F(a^*) - F(a)) Z(a^*)}{\sqrt n} , $$
-and $|F(a) - F(a^*)| \le \delta$ on the interval. So the supremum of $|B_n(a) - B_n(a^*)|$ over $[a^*, a^* + \delta]$ has a second moment at most $2 \cdot 4 (e^{a^* + \delta} - e^{a^*}) + 2 \delta^2 (e^{a^*} - 1)$, which tends to 0 as $\delta \to 0$, uniformly in $n$. On $[a^* - \delta, a^*]$ we use $|Z(a) - Z(a^*)| \le |Z(a) - Z(a^* - \delta)| + |Z(a^*) - Z(a^* - \delta)|$, and the same argument gives a bound that tends to 0, with 16 in place of 4. Given $\varepsilon > 0$, choose $\delta$ with a bound below $\varepsilon^3$. Then by Chebyshev's inequality
+and $|F(a) - F(a^*)| \le \delta$ on the interval. So the supremum of $|B_n(a) - B_n(a^*)|$ over $[a^*, a^* + \delta]$ has a second moment at most $2 \cdot 4 (e^{a^* + \delta} - e^{a^*}) + 2 \delta^2 (e^{a^*} - 1)$, which tends to 0 as $\delta \to 0$, uniformly in $n$. On $[a^* - \delta, a^*]$ we use $|Z(a) - Z(a^*)| \le |Z(a) - Z(a^* - \delta)| + |Z(a^*) - Z(a^* - \delta)|$, and the same argument gives a bound that tends to 0, with 16 in place of 4. Given $\varepsilon > 0$, choose $\delta$ such that both bounds are below $\varepsilon^3/2$. Then by Chebyshev's inequality
 $$ P\big( |B_n(A_n) - B_n(a^*)| > \varepsilon \big) \le P(|A_n - a^*| > \delta) + \varepsilon , $$
 and the first term tends to 0. So $B_n(A_n) - B_n(a^*) \to 0$ in probability.
 
@@ -97,7 +97,7 @@ func Variance(lambda float64, law Law, mu float64) float64 {
 ```
 
 ::: pitfall pit:epst-clt-fixed-m (A normal law with few first cases)
-For a fixed $m$ the final size is not close to a normal law, since with the probability $q^m$ the outbreak is small. A normal law fitted to all runs of the town of @sec:epst-opening has its mean near 391 and fits no run. The formula with $\mu = 0$ describes only the major outbreaks.
+For a fixed $m$ the final size is not close to a normal law, since with the probability $q^m$ the outbreak is small. A normal law fitted to all runs of the town of @sec:epst-opening has its mean near 391 and fits no run. The formula with $\mu = 0$ describes only the major outbreaks. Britton and Pardoux state this case [@brittonpardoux2018, Theorem 3.3.2, page 54], and this chapter does not prove it.
 :::
 
 ::: check chk:epst-final-size-clt

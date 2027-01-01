@@ -77,7 +77,7 @@ Let $R_0 = 1$, $m = 1$, and the exponential law of mean 1, so $\lambda = 1$.
 :::
 
 ::: exercise exr:epst-kurtz-competitors {level=3}
-Two species compete as in @eq:lvco-competition. The chain $(X, Y)$ on $\mathbb{Z}^2_{\ge 0}$ has births of $X$ at the rate $X$, deaths of $X$ at the rate $X (X + a Y)/n$, births of $Y$ at the rate $\rho Y$, and deaths of $Y$ at the rate $\rho Y (Y + b X)/n$.
+Two species compete as in @eq:lvco-competition. The chain $(X, Y)$ on $\mathbb{Z}^2_{\ge 0}$ has births of $X$ at the rate $X$, deaths of $X$ at the rate $X (X + a Y)/n$, births of $Y$ at the rate $\rho Y$, and deaths of $Y$ at the rate $\rho Y (Y + b X)/n$. Here $\rho$ is the number of @sec:lvco-two-competitors, not $1 - z$.
 
 1. Write it as a density-dependent chain, and show that its drift is the right side of @eq:lvco-competition.
 2. Let $X(0)/n \to x_0 > 0$ and $Y(0)/n \to y_0 > 0$. Show that part 1 of @thm:epst-kurtz applies on each interval $[0, t_1]$. Why does part 2 not apply?

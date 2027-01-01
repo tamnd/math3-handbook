@@ -213,10 +213,10 @@ func TestChainLaw(t *testing.T) {
 	t.Logf("n = 50: exact mean %.3f, chain %.3f", mean, s/runs)
 }
 
-// Kurtz's theorem: the chain with n = 100 and n = 10 000 next to the solution.
+// Kurtz's theorem: the chain with n = 100, 1 000 and 10 000 next to the solution.
 func TestKurtz(t *testing.T) {
 	sol := SIR(2, 1, 0.01, 0.001, 15)
-	for _, n := range []int{100, 10000} {
+	for _, n := range []int{100, 1000, 10000} {
 		r := rand.New(rand.NewPCG(uint64(n), 3))
 		const runs = 200
 		mean := 0.0
