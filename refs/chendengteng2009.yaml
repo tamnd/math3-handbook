@@ -9,4 +9,4 @@ pages: 1-57
 year: 2009
 doi: 10.1145/1516512.1516516
 open: false
-note: Proves that the search for a Nash equilibrium of a game with two players is complete for the class PPAD.
+note: Known to us from its abstract in the Crossref record of the DOI. Proves that the search for a Nash equilibrium of a game with two players is complete for the class PPAD, and that it has no fully polynomial approximation scheme unless every problem in PPAD is solvable in polynomial time.

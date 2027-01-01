@@ -1,0 +1,11 @@
+key: carlsonvigoda2025
+type: inproceedings
+authors: [Charlie Carlson, Eric Vigoda]
+title: "Flip dynamics for sampling colorings: improving (11/6 - ε) using a simple metric"
+venue: Proceedings of the 2025 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2025)
+pages: 2194-2212
+year: 2025
+doi: 10.1137/1.9781611978322.71
+url: https://arxiv.org/abs/2407.04870
+open: true
+note: Proves O(n log n) mixing of the flip dynamics for colourings when Δ is at least 125 and q is at least 1.809Δ, and through spectral independence the same bound for Glauber dynamics for each fixed Δ in this range.

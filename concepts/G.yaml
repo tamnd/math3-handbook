@@ -16106,3 +16106,262 @@
   home: G27/03-stone-cech-compactification/07-stch-wallman
   prerequisites: [t1-space, top-compact-space]
   mathlib: none
+- id: semilinear-map
+  term:
+    en: semilinear map
+    vi: ánh xạ nửa tuyến tính
+  forms:
+    en: [semilinear maps]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/02-fprj-semilinear
+  prerequisites: [vector-space, division-ring]
+  mathlib: LinearMap
+- id: fundamental-theorem-projective
+  term:
+    en: fundamental theorem of projective geometry
+    vi: định lý cơ bản của hình học xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/02-fprj-semilinear
+  prerequisites: [semilinear-map, collineation, projective-space]
+  mathlib: none
+- id: projective-semilinear-group
+  term:
+    en: projective semilinear group
+    vi: nhóm nửa tuyến tính xạ ảnh
+  forms:
+    en: [projective semilinear groups]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/03-fprj-groups
+  prerequisites: [semilinear-map, projective-linear-group]
+  mathlib: none
+- id: von-staudt-theorem
+  term:
+    en: von Staudt's theorem
+    vi: định lý von Staudt
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/06-fprj-von-staudt
+  prerequisites: [harmonic-quadruple, projective-cross-ratio, collineation]
+  mathlib: none
+- id: projective-correlation
+  term:
+    en: correlation of a projective space
+    vi: phép đối xạ của không gian xạ ảnh
+  forms:
+    en: [correlations of a projective space]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-space, dual-space]
+  mathlib: none
+- id: projective-polarity
+  term:
+    en: polarity of a projective space
+    vi: phép đối cực của không gian xạ ảnh
+  forms:
+    en: [polarities of a projective space]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-correlation]
+  mathlib: none
+- id: birkhoff-von-neumann-polarity
+  term:
+    en: Birkhoff-von Neumann theorem on polarities
+    vi: định lý Birkhoff-von Neumann về phép đối cực
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-polarity, hermitian-form, alternating-form]
+  mathlib: none
+- id: bruck-ryser-theorem
+  term:
+    en: Bruck-Ryser theorem
+    vi: định lý Bruck-Ryser
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/03-fnpl-bruck-ryser
+  prerequisites: [finite-projective-plane, order-of-projective-plane, incidence-matrix, sum-of-two-squares, four-square-theorem]
+  mathlib: none
+- id: absolute-point
+  term:
+    en: absolute point
+    vi: điểm tuyệt đối
+  forms:
+    en: [absolute points]
+    vi: [các điểm tuyệt đối]
+  home: G25/05-finite-planes/02-fnpl-matrix
+  prerequisites: [finite-projective-plane, pole-and-polar]
+  mathlib: none
+- id: arc-in-projective-plane
+  term:
+    en: arc in a projective plane
+    vi: cung trong mặt phẳng xạ ảnh
+  forms:
+    en: [arcs in a projective plane]
+    vi: [các cung trong mặt phẳng xạ ảnh]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [projective-plane]
+  mathlib: none
+- id: oval-in-projective-plane
+  term:
+    en: oval in a projective plane
+    vi: oval trong mặt phẳng xạ ảnh
+  forms:
+    en: [ovals in a projective plane]
+    vi: [các oval trong mặt phẳng xạ ảnh]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [arc-in-projective-plane, order-of-projective-plane]
+  mathlib: none
+- id: hyperoval
+  term:
+    en: hyperoval
+    vi: siêu oval
+  forms:
+    en: [hyperovals]
+    vi: [các siêu oval]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [arc-in-projective-plane, oval-in-projective-plane]
+  mathlib: none
+- id: nucleus-of-oval
+  term:
+    en: nucleus of an oval
+    vi: hạch của oval
+  forms:
+    en: [nuclei of ovals]
+    vi: [các hạch của oval]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [oval-in-projective-plane, hyperoval]
+  mathlib: none
+- id: segre-theorem-ovals
+  term:
+    en: Segre's theorem on ovals
+    vi: định lý Segre về oval
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/05-fnpl-segre
+  prerequisites: [oval-in-projective-plane, projective-conic, finite-field]
+  mathlib: none
+- id: singer-cycle
+  term:
+    en: Singer cycle
+    vi: chu trình Singer
+  forms:
+    en: [Singer cycles]
+    vi: [các chu trình Singer]
+  home: G25/05-finite-planes/06-fnpl-singer
+  prerequisites: [finite-field, cyclic-group, collineation, projective-space]
+  mathlib: none
+- id: planar-difference-set
+  term:
+    en: planar difference set
+    vi: tập hiệu phẳng
+  forms:
+    en: [planar difference sets]
+    vi: [các tập hiệu phẳng]
+  home: G25/05-finite-planes/06-fnpl-singer
+  prerequisites: [finite-projective-plane, cyclic-group]
+  mathlib: none
+- id: code-of-projective-plane
+  term:
+    en: code of a projective plane
+    vi: mã của mặt phẳng xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/07-fnpl-code
+  prerequisites: [incidence-matrix, linear-code, row-space, finite-field]
+- id: schubert-symbol
+  term:
+    en: Schubert symbol
+    vi: ký hiệu Schubert
+  forms:
+    en: [Schubert symbols]
+    vi: [các ký hiệu Schubert]
+  home: G11/01-classifying-spaces/04-clsp-grassmannians
+  prerequisites: [grassmannian]
+  mathlib: none
+- id: classifying-map-of-bundle
+  term:
+    en: classifying map of a bundle
+    vi: ánh xạ phân loại của phân thớ
+  forms:
+    en: [classifying map, classifying maps, classifying maps of bundles]
+    vi: [ánh xạ phân loại của một phân thớ, các ánh xạ phân loại của phân thớ]
+  home: G11/01-classifying-spaces/05-clsp-classification
+  prerequisites: [vector-bundle, pullback-bundle, tautological-bundle, grassmannian]
+  mathlib: none
+- id: universal-bundle
+  term:
+    en: universal vector bundle
+    vi: phân thớ vectơ phổ dụng
+  forms:
+    en: [universal vector bundles, universal bundle, universal bundles]
+    vi: [các phân thớ vectơ phổ dụng, phân thớ phổ dụng]
+  home: G11/01-classifying-spaces/05-clsp-classification
+  prerequisites: [classifying-map-of-bundle, tautological-bundle, homotopy, paracompact-space]
+  mathlib: none
+- id: classifying-space
+  term:
+    en: classifying space
+    vi: không gian phân loại
+  forms:
+    en: [classifying spaces]
+    vi: [các không gian phân loại]
+  home: G11/01-classifying-spaces/08-clsp-classifying-spaces
+  prerequisites: [universal-bundle, orthogonal-group, special-orthogonal-group]
+  mathlib: none
+- id: leray-hirsch-theorem
+  term:
+    en: Leray-Hirsch theorem
+    vi: định lý Leray-Hirsch
+  forms:
+    en: [theorem of Leray and Hirsch]
+    vi: [định lý của Leray và Hirsch]
+  home: G11/02-stiefel-whitney/02-swhc-leray-hirsch
+  prerequisites: [singular-cohomology, cup-product, free-module]
+  mathlib: none
+- id: characteristic-class
+  term:
+    en: characteristic class
+    vi: lớp đặc trưng
+  forms:
+    en: [characteristic classes]
+    vi: [các lớp đặc trưng]
+  home: G11/02-stiefel-whitney/03-swhc-classes
+  prerequisites: [vector-bundle, singular-cohomology, classifying-map-of-bundle]
+  mathlib: none
+- id: stiefel-whitney-class
+  term:
+    en: Stiefel-Whitney class
+    vi: lớp Stiefel-Whitney
+  forms:
+    en: [Stiefel-Whitney classes, total Stiefel-Whitney class]
+    vi: [các lớp Stiefel-Whitney, lớp Stiefel-Whitney toàn phần]
+  home: G11/02-stiefel-whitney/03-swhc-classes
+  prerequisites: [characteristic-class, leray-hirsch-theorem, tautological-bundle, real-projective-space]
+  mathlib: none
+- id: splitting-principle
+  term:
+    en: splitting principle
+    vi: nguyên lý chẻ
+  forms:
+    en: []
+    vi: []
+  home: G11/02-stiefel-whitney/04-swhc-splitting
+  prerequisites: [stiefel-whitney-class, whitney-sum]
+  mathlib: none
+- id: stiefel-whitney-number
+  term:
+    en: Stiefel-Whitney number
+    vi: số Stiefel-Whitney
+  forms:
+    en: [Stiefel-Whitney numbers]
+    vi: [các số Stiefel-Whitney]
+  home: G11/02-stiefel-whitney/08-swhc-numbers
+  prerequisites: [stiefel-whitney-class, fundamental-class, closed-manifold, cobordism-group]
+  mathlib: none

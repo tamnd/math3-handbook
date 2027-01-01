@@ -1,0 +1,11 @@
+key: jerrum2003
+type: book
+authors: [Mark Jerrum]
+title: "Counting, Sampling and Integrating: Algorithms and Complexity"
+series: Lectures in Mathematics ETH Zürich
+publisher: Birkhäuser
+year: 2003
+isbn: 978-3-7643-6946-0
+doi: 10.1007/978-3-0348-8005-3
+open: false
+note: Lecture notes on approximate counting and sampling with Markov chains, with coupling, canonical paths and the permanent.

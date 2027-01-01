@@ -1,0 +1,13 @@
+key: sontag1989
+type: article
+authors: [Eduardo D. Sontag]
+title: "A 'universal' construction of Artstein's theorem on nonlinear stabilization"
+journal: Systems & Control Letters
+volume: 13
+number: 2
+year: 1989
+pages: 117-123
+doi: 10.1016/0167-6911(89)90028-5
+url: https://sontaglab.org/FTPDIR/art-sycon8903.pdf
+open: true
+note: Gives an explicit feedback law from a smooth control Lyapunov function of a system affine in the control, smooth off the equilibrium, and continuous at it when the function has the small control property (Definition 2.1 and Theorem 1, page 119).

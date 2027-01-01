@@ -1,0 +1,7 @@
+# The labels of figs/A17/a17-pert-matching.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$r$': '$r$'
+'$0$': '$0$'
+'$1.1$': '$1.1$'
+'$1.1 + 0.6i$': '$1.1 + 0.6i$'
+alt:
+  a17-pert-matching: "Năm đĩa tô bóng có cùng bán kính trong mặt phẳng phức. Ba đĩa trùng nhau quanh gốc tọa độ, và hai đĩa chồng lên nhau nằm quanh 1.1 và 1.1 cộng 0.6 i. Các chấm đen đánh dấu các tâm. Ba vòng tròn màu gần gốc tọa độ tạo thành một tam giác nhỏ, mỗi vòng được nối với gốc tọa độ bằng một đoạn thẳng ngắn, và hai vòng tròn màu nằm quanh hai tâm còn lại."

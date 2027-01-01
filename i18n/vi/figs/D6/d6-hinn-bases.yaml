@@ -1,0 +1,4 @@
+# The labels of figs/D6/d6-hinn-bases.py in Vietnamese.
+'dual': 'đối ngẫu'
+alt:
+  d6-hinn-bases: "Sáu hộp xếp thành hai cột. Cột bên trái chứa h_lambda, p_lambda và e_lambda từ trên xuống dưới, cột bên phải chứa m_lambda, p_lambda chia cho z_lambda, và f_lambda = omega(m_lambda). Một đường nét đứt có ghi chữ đối ngẫu nối hai hộp của mỗi hàng. Ở mỗi bên, một mũi tên hai chiều có ghi omega nối hộp trên cùng với hộp dưới cùng, và hàng giữa có ghi chú omega(p_lambda) = epsilon_lambda p_lambda."

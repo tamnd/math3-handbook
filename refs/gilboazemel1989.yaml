@@ -1,0 +1,12 @@
+key: gilboazemel1989
+type: article
+authors: [Itzhak Gilboa, Eitan Zemel]
+title: "Nash and correlated equilibria: some complexity considerations"
+venue: Games and Economic Behavior
+volume: "1"
+number: "1"
+pages: 80-93
+year: 1989
+doi: 10.1016/0899-8256(89)90006-7
+open: false
+note: Known to us only from its catalog data, the Crossref record of the DOI; the text was not opened. Von Stengel (2002, Section 5) reports that it shows that finding an equilibrium of a bimatrix game with maximum payoff sum is NP-hard, and Savani and von Stengel (2006) cite it, with other works, for the hardness of deciding whether a game has a unique equilibrium.

@@ -1,0 +1,9 @@
+title: Các chuẩn bất biến unita
+budget: 28
+concepts: [fan-dominance, von-neumann-trace-inequality, mirsky-singular-value-theorem, compound-matrix, weyl-majorant-theorem, dual-gauge-function]
+figures: [a17-uinv-lowrank, a17-uinv-gauges, a17-uinv-dominance, a17-uinv-nearest, a17-uinv-weyl]
+sources: [vonneumann1937, fan1951, mirsky1960, weyl1949, horn1950, horn1954b, fanhoffman1955, bhatiakittaneh1990, bhatia1997, hornjohnson1991]
+source: content/A17-matrix-analysis/05-invariant-norms/chapter.yaml
+source_hash: "4b58776b"
+translator: agent
+reviewed_by: ""
