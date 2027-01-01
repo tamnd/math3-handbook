@@ -28,7 +28,7 @@ The number $\tilde p$ is the estimated probability of the path. The trial keeps 
 
 The proof has four steps.
 
-1. One call is within the factor $e^{\pm \eta}$ of the truth, except with probability $\delta'$.
+1. One call is within the factor $e^{\pm \eta}$ of the truth, except with probability at most $\delta'$.
 2. If all calls on the path to $\omega$ are good, the trial outputs $\omega$ with probability exactly $\beta$.
 3. So a trial outputs each solution with nearly the same probability, and it succeeds with probability at least $1/(2e)$.
 4. The $R$ trials and the bad events add at most $\delta$ to the distance from uniform.

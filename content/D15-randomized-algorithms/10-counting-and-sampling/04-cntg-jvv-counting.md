@@ -27,7 +27,8 @@ Let $0 < \varepsilon \le 1$, $\eta = \varepsilon/(6\ell)$ and $s = \lceil 1152 \
 $$
 (1 - \varepsilon)|A_0| \le |A_\ell| \, Y \le (1 + \varepsilon)|A_0|
     \quad \text{and} \quad
-    (1 - \varepsilon)|A_\ell| \le \frac{|A_0|}{Y} \le (1 + \varepsilon)|A_\ell|
+    (1 - \varepsilon)|A_\ell| \le \frac{|A_0|}{Y}
+    \le (1 + \varepsilon)|A_\ell|
 $$
 hold. The median of $2k + 1 \ge 8 \ln(1/\delta)$ independent runs of either estimate is an $(\varepsilon, \delta)$ estimate.
 :::
@@ -45,7 +46,8 @@ $$
 and $\mu_i \ge \rho_i - \eta \ge \frac12 - \frac16 = \frac13$. The samples are independent, so $s X_i$ has the binomial law with the parameters $s$ and $\mu_i$, and the $X_i$ are independent. Then $\mathbb{E} X_i = \mu_i$ and
 $$
 \operatorname{Var} X_i = \frac{\mu_i (1 - \mu_i)}{s}
-    = \frac{\mu_i^2}{s} \Big(\frac{1}{\mu_i} - 1\Big) \le \frac{2 \mu_i^2}{s} .
+    = \frac{\mu_i^2}{s} \Big(\frac{1}{\mu_i} - 1\Big)
+    \le \frac{2 \mu_i^2}{s} .
 $$
 Apply @thm:cntg-product-estimator with $c = 2$ and the accuracy $\varepsilon/6$. It needs $s \ge 16 \cdot 2 \cdot \ell/(\varepsilon/6)^2 = 1152 \ell/\varepsilon^2$, which holds. So with probability at least $\frac78$,
 $$
@@ -74,7 +76,8 @@ $$
 $$
 As $\varepsilon \le 1$, the right side is at most $1 + \varepsilon(\frac12 + \frac16 + \frac{1}{54}) = 1 + \frac{37}{54}\varepsilon$. So on the event @eq:cntg-good-event
 $$
-1 - \frac{\varepsilon}{2} \le \frac{Y}{P} \le 1 + \frac{37}{54} \, \varepsilon .
+1 - \frac{\varepsilon}{2} \le \frac{Y}{P}
+    \le 1 + \frac{37}{54} \, \varepsilon .
 $$ {#eq:cntg-ratio-window}
 
 The first claim follows, since $|A_\ell| \, Y = |A_0| \cdot Y/P$. For the second, $|A_0|/Y = |A_\ell| \cdot P/Y$, and by @eq:cntg-ratio-window $Y > 0$ and

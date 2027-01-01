@@ -33,5 +33,5 @@ The equivalence leaves one question for each problem: is there a fast sampler? F
 ::: check chk:cntg-known
 
 1. Why does an approximation scheme for the number of Hamilton cycles decide whether a graph has one?
-2. The volume of the unit ball in the plane is $\pi$, and the square $[-1, 1]^2$ has the area $4$. What share of uniform points of the square lie in the ball? Compare it with the share for $n = 20$.
+2. The area of the unit disc is $\pi$, and the square $[-1, 1]^2$ has the area $4$. What share of uniform points of the square lie in the disc? Compare it with the share for $n = 20$.
 :::

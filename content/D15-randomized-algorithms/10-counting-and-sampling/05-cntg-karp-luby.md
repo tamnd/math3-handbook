@@ -33,7 +33,7 @@ Let $U$ be the set of the pairs $(j, a)$ with $1 \le j \le m$ and $a \in S_j$. I
 $$
 \frac{|S_j|}{W} \cdot \frac{1}{|S_j|} = \frac{1}{W} ,
 $$
-so it draws a uniform element of $U$. Call $(j, a)$ **first** if $j$ is the least index with $a \in S_j$. Each $a \in S$ has exactly one first pair, and the trial records a hit exactly when it draws a first pair. So there are $|S|$ first pairs, and $p = |S|/W$. Each $a \in S$ lies in at most $m$ of the sets, so $W \le m|S|$ and $p \ge 1/m$.
+so it draws a uniform element of $U$. Call $(j, a)$ *first* if $j$ is the least index with $a \in S_j$. Each $a \in S$ has exactly one first pair, and the trial records a hit exactly when it draws a first pair. So there are $|S|$ first pairs, and $p = |S|/W$. Each $a \in S$ lies in at most $m$ of the sets, so $W \le m|S|$ and $p \ge 1/m$.
 
 The trials are independent, so $H$ has the binomial law with the parameters $N$ and $p$. Hence $\mathbb{E} Z = W p = |S|$ and
 $$

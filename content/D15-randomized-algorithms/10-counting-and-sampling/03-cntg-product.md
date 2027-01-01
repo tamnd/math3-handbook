@@ -13,7 +13,8 @@ $$
 Let $Y = X_1 X_2 \cdots X_\ell$. Then $\mathbb{E} Y = \mu_1 \cdots \mu_\ell$ and
 $$
 \frac{\operatorname{Var} Y}{(\mathbb{E} Y)^2}
-    = \prod_{i=1}^{\ell} \Big(1 + \frac{\operatorname{Var} X_i}{\mu_i^2}\Big) - 1
+    = \prod_{i=1}^{\ell}
+    \Big(1 + \frac{\operatorname{Var} X_i}{\mu_i^2}\Big) - 1
     \le \Big(1 + \frac{c}{s}\Big)^{\ell} - 1 .
 $$
 If moreover $0 < \varepsilon \le 1$ and $s \ge 16 c \ell/\varepsilon^2$, then $\operatorname{Var} Y/(\mathbb{E} Y)^2 \le \varepsilon^2/8$ and
@@ -33,7 +34,8 @@ Divide by $(\mathbb{E} Y)^2 = \prod \mu_i^2$ and subtract $1$. Since $\operatorn
 
 Now let $s \ge 16 c \ell/\varepsilon^2$. Since $1 + t \le e^t$ for all real $t$,
 $$
-\Big(1 + \frac{c}{s}\Big)^{\ell} \le e^{c \ell/s} \le e^{\varepsilon^2/16} .
+\Big(1 + \frac{c}{s}\Big)^{\ell} \le e^{c \ell/s}
+    \le e^{\varepsilon^2/16} .
 $$
 For $0 \le t \le 1$ we have $t^j \le t^2$ for $j \ge 2$, so
 $$
@@ -103,8 +105,8 @@ The function `Sample` of the package draws an exactly uniform matching of a smal
 ::: example ex:cntg-path8 (The path with eight vertices)
 The path $P_n$ with $n$ vertices has $2, 3, 5, 8, 13, 21, 34$ matchings for $n = 2, \dots, 8$, the Fibonacci numbers (@exr:cntg-fibonacci). Take the edges of $P_8$ in their order along the path. Then $G_i$ is the path with $i$ edges and $i + 1$ vertices, plus isolated vertices, and the ratios are
 $$
-\rho_1, \dots, \rho_7 = \tfrac12, \tfrac23, \tfrac35, \tfrac58, \tfrac{8}{13},
-    \tfrac{13}{21}, \tfrac{21}{34} .
+\rho_1, \dots, \rho_7 = \tfrac12, \tfrac23, \tfrac35, \tfrac58,
+    \tfrac{8}{13}, \tfrac{13}{21}, \tfrac{21}{34} .
 $$
 For $\varepsilon = \frac12$, $c = 1$ and $\ell = 7$, the theorem asks for $s = \lceil 16 \cdot 7 \cdot 4 \rceil = 448$ samples for each ratio. The program `TestNumbersPathVariance` computes the exact relative variance $\prod (1 + (1 - \rho_i)/(s \rho_i)) - 1 \approx 0.01037$. The bound of the theorem is $(1 + \frac{1}{448})^7 - 1 \approx 0.01573$, and $\varepsilon^2/8 = 0.03125$. @fig:cntg-variance shows the exact value and the bound as functions of $s$.
 

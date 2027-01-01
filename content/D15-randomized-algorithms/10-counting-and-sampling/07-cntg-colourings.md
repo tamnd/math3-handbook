@@ -11,7 +11,8 @@ Let $G = (V, E)$ have $n$ vertices and $m \ge 1$ edges $e_1, \dots, e_m$ in a fi
 ::: proposition prop:cntg-colouring-ratios (The ratios for colourings) {lean="none: planned for Math3/D15/Ch10Counting.lean"}
 Let $H$ be a graph with the largest degree at most $\Delta$, let $q \ge \Delta + 1$, and let $e = uv$ be an edge of $H$. Then
 $$
-\frac{|\Omega_q(H)|}{|\Omega_q(H - e)|} \ge \frac{q - \Delta}{q - \Delta + 1} \ge \frac12 .
+\frac{|\Omega_q(H)|}{|\Omega_q(H - e)|}
+    \ge \frac{q - \Delta}{q - \Delta + 1} \ge \frac12 .
 $$
 :::
 
@@ -46,11 +47,13 @@ Let $G$ have $n$ vertices, $m \ge 1$ edges and the largest degree $\Delta$, and 
 $$
 \eta = \frac{\varepsilon}{6m} , \qquad
     s = \Big\lceil \frac{1152 \, m}{\varepsilon^2} \Big\rceil , \qquad
-    T = \Big\lceil \frac{q - \Delta}{q - 2\Delta} \, n \Big(\ln n + \ln \frac1\eta\Big) \Big\rceil .
+    T = \Big\lceil \frac{q - \Delta}{q - 2\Delta} \, n
+    \Big(\ln n + \ln \frac1\eta\Big) \Big\rceil .
 $$
 For each $i = 1, \dots, m$, draw $s$ samples of $\Omega_q(G_{i-1})$, with new random bits for each sample. For $i = 1$ a sample is a uniform map $V \to [q]$. For $i \ge 2$ it is the state of Glauber dynamics on $\Omega_q(G_{i-1})$ after $T$ steps from a greedy colouring of $G_{i-1}$. Let $X_i$ be the share of the samples for $i$ that are proper on the edge $e_i$. Then with probability at least $\frac78$,
 $$
-(1 - \varepsilon) |\Omega_q(G)| \le q^n X_1 \cdots X_m \le (1 + \varepsilon) |\Omega_q(G)| .
+(1 - \varepsilon) |\Omega_q(G)| \le q^n X_1 \cdots X_m
+    \le (1 + \varepsilon) |\Omega_q(G)| .
 $$
 The median of $2k + 1 \ge 8 \ln(1/\delta)$ independent runs is an $(\varepsilon, \delta)$ estimate. A run makes at most $msT$ steps of the chain. As $(q - \Delta)/(q - 2\Delta) \le \Delta + 1 \le n$, this is $O(m^2 n^2 \varepsilon^{-2} \ln(nm/\varepsilon))$ steps, and $O(m^2 n \varepsilon^{-2} \ln(nm/\varepsilon))$ steps for fixed $\Delta$. Each step takes $O(q)$ time. So for $q$ at most a polynomial in $n$, the median is a fully polynomial randomized approximation scheme (@def:cntg-fpras).
 :::
@@ -66,11 +69,12 @@ $$
 
 *The estimate.* Write $X'_j = X_{m-j+1}$, the share of the samples for $A_j$ that lie in $A_{j-1}$. All $ms$ samples use independent bits. So @thm:cntg-jvv-counting with $\ell = m$ applies, and its first form says that with probability at least $\frac78$,
 $$
-(1 - \varepsilon)|A_0| \le |A_m| \, X'_1 \cdots X'_m \le (1 + \varepsilon)|A_0| .
+(1 - \varepsilon)|A_0| \le |A_m| \, X'_1 \cdots X'_m
+    \le (1 + \varepsilon)|A_0| .
 $$
 Here $|A_m| \, X'_1 \cdots X'_m = q^n X_1 \cdots X_m$ and $|A_0| = |\Omega_q(G)|$. The statement on the median is the last sentence of the same theorem.
 
-*The time.* There are $m$ values of $i$ and $s$ samples for each, and each sample takes at most $T$ steps. A step picks a vertex, reads the colours of its at most $\Delta$ neighbours and picks one of at most $q$ colours, in $O(q)$ time, as $\Delta < q$. The greedy colourings and the tests on $e_i$ take $O(mn + ms)$ more time. With $s = O(m/\varepsilon^2)$ and $T = O(n \ln(nm/\varepsilon))$ for fixed $q$ and $\Delta$, the bound follows. It is a polynomial in $n$, $m$ and $1/\varepsilon$, and the median multiplies it by $O(\ln(1/\delta))$.
+*The time.* There are $m$ values of $i$ and $s$ samples for each, and each sample takes at most $T$ steps. A step picks a vertex, reads the colours of its at most $\Delta$ neighbours and picks one of at most $q$ colours, in $O(q)$ time, as $\Delta < q$. The greedy colourings and the tests on $e_i$ take $O(mn + ms)$ more time. With $s = O(m/\varepsilon^2)$ and $T = O(n \ln(nm/\varepsilon))$ for fixed $\Delta$, since $(q - \Delta)/(q - 2\Delta) \le \Delta + 1$, the bound follows. It is a polynomial in $n$, $m$ and $1/\varepsilon$, and the median multiplies it by $O(\ln(1/\delta))$.
 :::
 
 For connected graphs and with $\Delta$ and $q$ fixed, Jerrum proves the same order, a running time of at most $c \, n m^2 \varepsilon^{-2} \max\{\ln(m/\varepsilon), 1\}$ for a constant $c$ when $q \ge 2\Delta + 1$ [@jerrum2003, Corollary 4.6]. A connected graph has $n \le m + 1$, so $\ln(nm/\varepsilon) = O(\ln(m/\varepsilon))$ there.
