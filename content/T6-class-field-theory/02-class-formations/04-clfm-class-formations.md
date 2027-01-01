@@ -46,11 +46,7 @@ $$ \operatorname{inv}_{K_n/K_{m'}}(\operatorname{res}\delta\chi) = \chi\big([K_{
 So $(\widehat{\mathbb{Z}}, \mathbb{Z})$ is a class formation. We test every sign of the chapter on it.
 :::
 
-@fig:clfm-formation shows the fields $K_m$ with $m \mid 12$ of this class formation, with their groups $H^2$ over $K_{12}$.
-
-::: figure fig:clfm-formation {fig=t6-clfm-formation width=0.8}
-The fields $K_m$ of the class formation $(\widehat{\mathbb{Z}}, \mathbb{Z})$ for the divisors $m$ of $12$. A line joins $K_m$ to $K_{mp}$ for a prime $p$, and carries the degree $p$. Beside each field $K_m$ stands the group $H^2(K_{12}/K_m)$, which is cyclic of order $12/m$, and the invariant $m/12$ of its fundamental class.
-:::
+The figure of the chapter opening, @fig:clfm-formation, shows the fields $K_m$ with $m \mid 12$ of this class formation, with their groups $H^2$ over $K_{12}$.
 
 ## The fundamental class
 

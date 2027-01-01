@@ -8,6 +8,10 @@ The tool is the cup product on the Tate groups of Chapter 1, in all degrees. Tat
 
 A class formation collects these data for all layers of a profinite group at once. Its reciprocity maps are compatible with projections, norms, transfers and conjugation. Its norm groups see only the largest abelian subextension. The finite fields, with $G = \widehat{\mathbb{Z}}$ and $C = \mathbb{Z}$, are the model, and every sign of the chapter is tested on them.
 
+::: figure fig:clfm-formation {fig=t6-clfm-formation width=0.8}
+The fields $K_m$ of the class formation $(\widehat{\mathbb{Z}}, \mathbb{Z})$ for the divisors $m$ of $12$. A line joins $K_m$ to $K_{mp}$ for a prime $p$, and carries the degree $p$. Beside each field $K_m$ stands the group $H^2(K_{12}/K_m)$, which is cyclic of order $12/m$, and the invariant $m/12$ of its fundamental class.
+:::
+
 ## Goals
 
 After this chapter you can:
