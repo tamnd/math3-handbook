@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong ấn bản của Boncompagni, cuốn sách về tính toán của Fibonacci bắt đầu bằng những chữ “Incipit liber Abaci Compositus a leonardo filio Bonacij Pisano In Anno. Mº ccº ij.º” [@boncompagni1857, p. 1]. Bằng tiếng Việt: đây bắt đầu cuốn sách về bàn tính, do Leonardo, con trai của Bonaccio, người Pisa, soạn vào năm 1202. Cũng những dòng đó gửi cuốn sách tới “magister Michael Scotte”, thầy Michael Scot. Chương 6 đã đưa ra hai năm 1202 và 1228 của cuốn sách qua Karpinski (@sec:arab-latin).
+Trong ấn bản của Boncompagni, cuốn sách về tính toán của Fibonacci bắt đầu bằng những chữ “Incipit liber Abaci Compositus a leonardo filio Bonacij Pisano In Anno. Mº ccº ij.º” [@boncompagni1857, p. 1]. Bằng tiếng Việt: đây là phần mở đầu của cuốn sách về bàn tính, do Leonardo, con trai của Bonaccio, người Pisa, soạn vào năm 1202. Cũng những dòng đó gửi cuốn sách tới “magister Michael Scotte”, thầy Michael Scot. Chương 6 đã đưa ra hai năm 1202 và 1228 của cuốn sách qua Karpinski (@sec:arab-latin).
 
 ## Những con thỏ
 
