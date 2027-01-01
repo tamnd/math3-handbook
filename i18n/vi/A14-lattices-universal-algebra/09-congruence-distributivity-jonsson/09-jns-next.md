@@ -1,7 +1,7 @@
 ---
 title: "Tính phân phối của tương đẳng dẫn tới đâu"
 source: content/A14-lattices-universal-algebra/09-congruence-distributivity-jonsson/09-jns-next.md
-source_hash: "d68baea2"
+source_hash: "6cb4ece0"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $\mathsf{V}(\mathbf{2}_\to)$ không có hạng thức gần nhất trí nào. G�
 
 Một đa tạp $\mathcal{V}$ có lý thuyết đẳng thức *có cơ sở hữu hạn* khi có ít nhất một tập hữu hạn $\Sigma$ các đồng nhất thức với $\operatorname{Mod} \Sigma = \mathcal{V}$. Một đa tạp là *hữu hạn sinh* khi nó là $\mathsf{V}(\mathcal{K})$ với một tập hữu hạn $\mathcal{K}$ các đại số hữu hạn. Không phải mọi đại số hữu hạn đều có lý thuyết đẳng thức có cơ sở hữu hạn. Burris và Sankappanavar kể ra hai ví dụ [@burrissankappanavar1981, Chapter V, §4, p. 227]. Lyndon tìm ra một ví dụ có bảy phần tử năm 1954, và Murskiĭ tìm ra một ví dụ có ba phần tử năm 1965. Bổ đề Jónsson là công cụ chính của định lý sau, mà sách này phát biểu không kèm chứng minh.
 
-> **Định lý Baker.** Nếu $\mathcal{V}$ là một đa tạp hữu hạn sinh, có tương đẳng phân phối và có kiểu hữu hạn, thì $\mathcal{V}$ có lý thuyết đẳng thức có cơ sở hữu hạn [@burrissankappanavar1981, Chapter V, Theorem 4.18, p. 237].
+> **Định lý Baker.** Nếu $\mathcal{V}$ là một đa tạp hữu hạn sinh, có tương đẳng phân phối và có ngôn ngữ hữu hạn, thì $\mathcal{V}$ có lý thuyết đẳng thức có cơ sở hữu hạn [@burrissankappanavar1981, Chapter V, Theorem 4.18, p. 237].
 
 Baker chứng minh định lý này năm 1977 [@baker1977]; sách này đã không mở bài báo đó. Chứng minh của Burris và Sankappanavar bắt đầu từ nhận xét sau @thm:jns-jonsson-lemma. Mỗi thành viên bất khả quy trực tiếp con hữu hạn của $\mathcal{V}$ nằm trong $\mathsf{HSP}_{\mathrm{u}}(\mathcal{K})$, và do đó nằm trong $\mathsf{HS}(\mathcal{K})$. Vậy, sai khác một đẳng cấu, các thành viên này là hữu hạn đại số hữu hạn. Theo định lý, $\mathsf{V}(L)$ có lý thuyết đẳng thức có cơ sở hữu hạn với mỗi dàn hữu hạn $L$.
 

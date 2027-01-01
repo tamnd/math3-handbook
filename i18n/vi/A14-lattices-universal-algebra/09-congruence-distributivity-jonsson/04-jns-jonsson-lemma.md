@@ -1,7 +1,7 @@
 ---
 title: "Bổ đề Jónsson"
 source: content/A14-lattices-universal-algebra/09-congruence-distributivity-jonsson/04-jns-jonsson-lemma.md
-source_hash: "0bf55b80"
+source_hash: "d5e8ce90"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Cho $\mathcal{K}$ là một lớp các đại số sao cho $\mathsf{V}(\mathcal{
 :::
 
 ::: proof
-Bước 1: bối cảnh. Cho $A \in \mathsf{V}(\mathcal{K}) = \mathsf{HSP}(\mathcal{K})$ là bất khả quy trực tiếp con. Khi đó $A$ là một ảnh đồng cấu của một đại số nhúng được vào một tích $P = \prod_{i \in I} A_i$ với mọi $A_i \in \mathcal{K}$. Thay đại số này bằng ảnh của nó trong $P$. Vậy có một đại số con $B$ của $P$ và một đồng cấu $h$ từ $B$ lên $A$. Đặt $\psi = \ker h$. Vì $B \in \mathsf{SP}(\mathcal{K}) \subseteq \mathsf{V}(\mathcal{K})$, dàn $\operatorname{Con} B$ phân phối. Đây là chỗ duy nhất dùng tính phân phối của tương đẳng.
+Bước 1: bối cảnh. Cho $A \in \mathsf{V}(\mathcal{K}) = \mathsf{HSP}(\mathcal{K})$ là bất khả quy trực tiếp con. Khi đó $A$ là một ảnh đồng cấu của một đại số nhúng được vào một tích $P = \prod_{i \in I} A_i$ với mọi $A_i \in \mathcal{K}$. Thay đại số này bằng ảnh của nó trong $P$. Vậy có một đại số con $B$ của $P$ và một đồng cấu $h$ từ $B$ lên $A$. Đặt $\psi = \ker h$. Vì $B \in \mathsf{SP}(\mathcal{K}) \subseteq \mathsf{V}(\mathcal{K})$, dàn $\operatorname{Con} B$ phân phối. Bước 3 dùng sự kiện này. Không bước nào khác dùng tính phân phối của tương đẳng.
 
 Bước 2: $\psi$ bất khả quy đối với giao. Tức là $\psi \ne \nabla_B$, và $\psi = \varphi_1 \cap \varphi_2$ với $\varphi_1, \varphi_2 \in \operatorname{Con} B$ cho $\psi = \varphi_1$ hoặc $\psi = \varphi_2$. Trước hết, $\psi \ne \nabla_B$, vì $A$ có nhiều hơn một phần tử. Theo @thm:alc-isomorphism (1), $B/\psi \cong A$, nên $B/\psi$ bất khả quy trực tiếp con và có một monolith $\mu$ (@prop:alc-si-monolith). Giả sử $\psi \subsetneq \varphi_1$ và $\psi \subsetneq \varphi_2$. Theo @prop:alc-correspondence, $\varphi_1/\psi$ và $\varphi_2/\psi$ là các tương đẳng của $B/\psi$ khác $\Delta$, nên cả hai đều chứa $\mu$. Phép tương ứng là một đẳng cấu dàn, nên $(\varphi_1 \cap \varphi_2)/\psi = \varphi_1/\psi \cap \varphi_2/\psi \supseteq \mu$. Do đó $\varphi_1 \cap \varphi_2 \ne \psi$. Đây là chỗ duy nhất dùng tính bất khả quy trực tiếp con.
 
@@ -50,7 +50,7 @@ Cho $\mathcal{K}$ là một tập hữu hạn các đại số hữu hạn sao c
 Theo @prop:jns-finite-ultraproduct, $\mathsf{P}_{\mathrm{u}}(\mathcal{K}) \subseteq \mathsf{I}(\mathcal{K})$, nên $\mathsf{HSP}_{\mathrm{u}}(\mathcal{K}) \subseteq \mathsf{HSI}(\mathcal{K}) = \mathsf{HS}(\mathcal{K})$. Áp dụng @thm:jns-jonsson-lemma. Mỗi $B \in \mathcal{K}$ hữu hạn, nên nó có hữu hạn đại số con, và mỗi đại số con có hữu hạn tương đẳng. Theo @thm:alc-isomorphism (1), mỗi ảnh đồng cấu của một đại số con $C$ của $B$ đẳng cấu với $C/\varphi$ với ít nhất một $\varphi \in \operatorname{Con} C$. Vậy, sai khác một đẳng cấu, $\mathsf{HS}(\{B\})$ có hữu hạn thành viên, mỗi thành viên có nhiều nhất $|B|$ phần tử. Vì $\mathcal{K}$ hữu hạn, điều tương tự đúng cho $\mathsf{HS}(\mathcal{K})$.
 :::
 
-Jónsson đưa ra hệ quả này [@jonsson1967, Corollary 3.4, p. 115], và Burris và Sankappanavar cũng vậy [@burrissankappanavar1981, Chapter IV, Corollary 6.10, p. 149]. Phép đếm không cần kiểu của đại số là hữu hạn.
+Jónsson đưa ra hệ quả này [@jonsson1967, Corollary 3.4, p. 115], và Burris và Sankappanavar cũng vậy [@burrissankappanavar1981, Chapter IV, Corollary 6.10, p. 149]. Phép đếm không cần ngôn ngữ là hữu hạn.
 
 ::: example ex:jns-two (Các dàn phân phối bất khả quy trực tiếp con)
 Các dàn con của $\mathbf{2}$ là hai dàn có một phần tử và $\mathbf{2}$. Các ảnh của $\mathbf{2}$ là $\mathbf{2}$ và dàn có một phần tử, vì $\operatorname{Con} \mathbf{2} = \{\Delta, \nabla\}$. Vậy các thành viên bất khả quy trực tiếp con của $\mathsf{HS}(\mathbf{2})$ là các bản sao của $\mathbf{2}$. Các dàn lập thành một đa tạp có tương đẳng phân phối (@prop:jns-majority-cd). Theo @prop:jns-finite-si, mỗi thành viên bất khả quy trực tiếp con của $\mathsf{V}(\mathbf{2})$ đẳng cấu với $\mathbf{2}$. Trong @sec:jns-lattice-varieties, ta chứng minh rằng $\mathsf{V}(\mathbf{2})$ là đa tạp các dàn phân phối. Vậy đây là một chứng minh thứ hai của @exr:alc-si-distributive.

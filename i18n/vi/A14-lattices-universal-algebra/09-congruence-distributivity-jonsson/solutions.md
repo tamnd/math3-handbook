@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A14-lattices-universal-algebra/09-congruence-distributivity-jonsson/solutions.md
-source_hash: "ac510da4"
+source_hash: "4519ab88"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Với $\mathcal{K} = \{N_5\}$, @ex:jns-n5 cho $C_1 = \mathbf{2}$ và $C_2 = N_5$
 ::: solution exr:jns-bounded-size
 1. Cho $C = \prod_{i \in I} A_i / \mathcal{U}$ với mọi $A_i \in \mathcal{K}$. Giả sử $[a_0], \dots, [a_N]$ là $N + 1$ phần tử khác nhau của $C$. Với $j < k$, $\lVert a_j = a_k \rVert \notin \mathcal{U}$, nên phần bù $\{ i : a_j(i) \ne a_k(i) \}$ của nó nằm trong $\mathcal{U}$. Giao $J$ của hữu hạn tập này nằm trong $\mathcal{U}$, nên $J \ne \varnothing$. Với $i \in J$, các phần tử $a_0(i), \dots, a_N(i)$ của $A_i$ đôi một khác nhau. Điều này mâu thuẫn với $|A_i| \le N$.
 2. Một đại số con hoặc một ảnh đồng cấu của một đại số có nhiều nhất $N$ phần tử thì có nhiều nhất $N$ phần tử. Vậy mỗi thành viên của $\mathsf{HSP}_{\mathrm{u}}(\mathcal{K})$ có nhiều nhất $N$ phần tử, và @thm:jns-jonsson-lemma đặt mỗi thành viên bất khả quy trực tiếp con của $\mathsf{V}(\mathcal{K})$ vào đó.
-3. Mỗi đại số có $k \le N$ phần tử đẳng cấu với một đại số trên tập $\{1, \dots, k\}$. Trên tập này có hữu hạn phép toán với mỗi số ngôi, và kiểu có hữu hạn ký hiệu. Vậy có hữu hạn đại số như thế, và phần 2 cho khẳng định.
+3. Mỗi đại số có $k \le N$ phần tử đẳng cấu với một đại số trên tập $\{1, \dots, k\}$. Trên tập này có hữu hạn phép toán với mỗi số ngôi, và ngôn ngữ có hữu hạn ký hiệu. Vậy có hữu hạn đại số như thế, và phần 2 cho khẳng định.
 :::
 
 ::: solution exr:jns-subvariety-lattice

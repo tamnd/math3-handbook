@@ -103,7 +103,7 @@ For $\mathcal{K} = \{N_5\}$, @ex:jns-n5 gives $C_1 = \mathbf{2}$ and $C_2 = N_5$
 ::: solution exr:jns-bounded-size
 1. Let $C = \prod_{i \in I} A_i / \mathcal{U}$ with all $A_i \in \mathcal{K}$. Suppose that $[a_0], \dots, [a_N]$ are $N + 1$ different elements of $C$. For $j < k$, $\lVert a_j = a_k \rVert \notin \mathcal{U}$, so its complement $\{ i : a_j(i) \ne a_k(i) \}$ lies in $\mathcal{U}$. The intersection $J$ of these finitely many sets lies in $\mathcal{U}$, so $J \ne \varnothing$. For $i \in J$ the elements $a_0(i), \dots, a_N(i)$ of $A_i$ are pairwise different. This contradicts $|A_i| \le N$.
 2. A subalgebra or a homomorphic image of an algebra with at most $N$ elements has at most $N$ elements. So each member of $\mathsf{HSP}_{\mathrm{u}}(\mathcal{K})$ has at most $N$ elements, and @thm:jns-jonsson-lemma puts each subdirectly irreducible member of $\mathsf{V}(\mathcal{K})$ there.
-3. Each algebra with $k \le N$ elements is isomorphic to one on the set $\{1, \dots, k\}$. On this set there are finitely many operations of each arity, and the type has finitely many symbols. So there are finitely many such algebras, and part 2 gives the claim.
+3. Each algebra with $k \le N$ elements is isomorphic to one on the set $\{1, \dots, k\}$. On this set there are finitely many operations of each arity, and the language has finitely many symbols. So there are finitely many such algebras, and part 2 gives the claim.
 :::
 
 ::: solution exr:jns-subvariety-lattice

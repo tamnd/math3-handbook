@@ -15,7 +15,7 @@ Let $m$ be the median of @prop:jns-majority-cd, and let $m' = (x \vee y) \wedge 
 :::
 
 ::: exercise exr:jns-principal-filter {level=1}
-Let $(A_i)_{i \in I}$ be algebras of one type, let $J_0$ be a nonempty subset of $I$, and let $\mathcal{F} = \{ J \subseteq I : J_0 \subseteq J \}$. Show that $\mathcal{F}$ is a filter and that $\theta_{\mathcal{F}} = \theta_{J_0}$. Deduce that $\prod_{i \in I} A_i / \mathcal{F} \cong \prod_{i \in J_0} A_i$. Show that $\mathcal{F}$ is an ultrafilter when $J_0 = \{i_0\}$, and deduce that $\mathcal{K} \subseteq \mathsf{P}_{\mathrm{u}}(\mathcal{K})$ for each class $\mathcal{K}$.
+Let $(A_i)_{i \in I}$ be algebras of one language, let $J_0$ be a nonempty subset of $I$, and let $\mathcal{F} = \{ J \subseteq I : J_0 \subseteq J \}$. Show that $\mathcal{F}$ is a filter and that $\theta_{\mathcal{F}} = \theta_{J_0}$. Deduce that $\prod_{i \in I} A_i / \mathcal{F} \cong \prod_{i \in J_0} A_i$. Show that $\mathcal{F}$ is an ultrafilter when $J_0 = \{i_0\}$, and deduce that $\mathcal{K} \subseteq \mathsf{P}_{\mathrm{u}}(\mathcal{K})$ for each class $\mathcal{K}$.
 :::
 
 ::: exercise exr:jns-finitely-many-subvarieties {level=2}
@@ -23,11 +23,11 @@ Let $\mathcal{K}$ be a finite set of finite algebras such that $\mathsf{V}(\math
 :::
 
 ::: exercise exr:jns-bounded-size {level=2}
-Let $N \ge 1$. Let $\mathcal{K}$ be a class of algebras of one type, each with at most $N$ elements, such that $\mathsf{V}(\mathcal{K})$ is congruence distributive.
+Let $N \ge 1$. Let $\mathcal{K}$ be a class of algebras of one language, each with at most $N$ elements, such that $\mathsf{V}(\mathcal{K})$ is congruence distributive.
 
 1. Show that each ultraproduct of members of $\mathcal{K}$ has at most $N$ elements. Use that $\lVert a = b \rVert \notin \mathcal{U}$ puts the complement of $\lVert a = b \rVert$ in $\mathcal{U}$.
 2. Deduce that each subdirectly irreducible member of $\mathsf{V}(\mathcal{K})$ has at most $N$ elements.
-3. Let the type be finite. Show that $\mathsf{V}(\mathcal{K})$ has only finitely many subdirectly irreducible members up to isomorphism.
+3. Let the language be finite. Show that $\mathsf{V}(\mathcal{K})$ has only finitely many subdirectly irreducible members up to isomorphism.
 :::
 
 ::: exercise exr:jns-subvariety-lattice {level=3 source=jonsson1967}
@@ -54,7 +54,7 @@ Show that the right side is at most the left side in each lattice. Show that the
 :::
 
 ::: exercise exr:jns-compute {level=2 compute=true}
-Write a program that takes a finite lattice by its tables and lists the members of $\mathsf{HS}(L)$ up to isomorphism. It should mark the subdirectly irreducible ones. Run it on $N_5$, $M_3$ and $M_4$, and compare with @ex:jns-n5 and @exr:jns-m4. Then let it check the identity of @exr:jns-m3-n5-identity on $N_5$ and on $M_3$.
+Write a program that takes a finite lattice $L$ by its tables and lists the members of $\mathsf{HS}(L)$ up to isomorphism. It should mark the subdirectly irreducible ones. Run it on $N_5$, $M_3$ and $M_4$, and compare with @ex:jns-n5 and @exr:jns-m4. Then let it check the identity of @exr:jns-m3-n5-identity on $N_5$ and on $M_3$.
 :::
 
 ::: exercise exr:jns-pixley-from-two {level=2 source=burrissankappanavar1981}

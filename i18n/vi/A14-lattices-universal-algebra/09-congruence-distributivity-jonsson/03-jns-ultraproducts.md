@@ -1,7 +1,7 @@
 ---
 title: "Tích rút gọn và siêu tích"
 source: content/A14-lattices-universal-algebra/09-congruence-distributivity-jonsson/03-jns-ultraproducts.md
-source_hash: "dae8ac08"
+source_hash: "4a6b741c"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Cho $C = \prod_{i \in I} A_i / \mathcal{U}$ với mọi $A_i \in \mathcal{K}$. C
 
 Cố định một phần tử $e_l \in B_l$ với mỗi $l \leq r$; đây là hữu hạn lần chọn. Với $b \in B$, cho $\hat{b} \in P$ có $\hat{b}(i) = b$ với $i \in J$, và $\hat{b}(i) = e_l$ khi $i \notin J$ và $A_i = B_l$. Định nghĩa $d \colon B \to C$ bởi $d(b) = [\hat{b}]$.
 
-$d$ là một đồng cấu. Cho $f$ là một phép toán cơ bản có số ngôi $r$ và $b_1, \dots, b_r \in B$. Các phần tử $f(\hat{b}_1, \dots, \hat{b}_r)$ và $\widehat{f(b_1, \dots, b_r)}$ của $P$ bằng nhau trên $J \in \mathcal{U}$. Vậy chúng có cùng lớp, và $f(d(b_1), \dots, d(b_r)) = d(f(b_1, \dots, b_r))$.
+$d$ là một đồng cấu. Cho $f$ là một phép toán cơ bản có số ngôi $n$ và $b_1, \dots, b_n \in B$. Các phần tử $f(\hat{b}_1, \dots, \hat{b}_n)$ và $\widehat{f(b_1, \dots, b_n)}$ của $P$ bằng nhau trên $J \in \mathcal{U}$. Vậy chúng có cùng lớp, và $f(d(b_1), \dots, d(b_n)) = d(f(b_1, \dots, b_n))$.
 
 $d$ là đơn ánh. Nếu $b \ne b'$, thì $\lVert \hat{b} = \hat{b}' \rVert \subseteq I \setminus J$, nên tập này không nằm trong $\mathcal{U}$.
 

@@ -1,12 +1,12 @@
 ---
 title: "Các đa tạp dàn"
 source: content/A14-lattices-universal-algebra/09-congruence-distributivity-jonsson/05-jns-lattice-varieties.md
-source_hash: "feca6f13"
+source_hash: "967da1f9"
 translator: agent
 reviewed_by: ""
 ---
 
-Các dàn lập thành một đa tạp có tương đẳng phân phối, theo @prop:jns-majority-cd. Vậy @prop:jns-finite-si áp dụng được cho mỗi đa tạp $\mathsf{V}(L)$ sinh bởi một dàn hữu hạn $L$. Mục này dùng nó để chứng minh khẳng định của @sec:jns-opening. Khẳng định đó là: $\mathsf{V}(M_3)$ và $\mathsf{V}(N_5)$ là hai đa tạp duy nhất phủ $\mathsf{V}(\mathbf{2})$ trong số các đa tạp dàn. Một *đa tạp dàn* là một đa tạp có kiểu $(\vee, \wedge)$ mà mọi thành viên của nó là dàn.
+Các dàn lập thành một đa tạp có tương đẳng phân phối, theo @prop:jns-majority-cd. Vậy @prop:jns-finite-si áp dụng được cho mỗi đa tạp $\mathsf{V}(L)$ sinh bởi một dàn hữu hạn $L$. Mục này dùng nó để chứng minh khẳng định của @sec:jns-opening. Khẳng định đó là: $\mathsf{V}(M_3)$ và $\mathsf{V}(N_5)$ là hai đa tạp duy nhất phủ $\mathsf{V}(\mathbf{2})$ trong số các đa tạp dàn. Một *đa tạp dàn* là một đa tạp của ngôn ngữ $(\vee, \wedge)$ mà mọi thành viên của nó là dàn.
 
 ::: lemma lem:jns-distributive-variety (Đa tạp các dàn phân phối) {lean="none: Mathlib has the class DistribLattice at commit fc4f59e577f, and this book found no statement in this form; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Lớp các dàn phân phối là đa tạp $\mathsf{V}(\mathbf{2})$.

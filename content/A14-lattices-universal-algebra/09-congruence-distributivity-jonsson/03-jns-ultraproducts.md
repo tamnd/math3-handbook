@@ -69,7 +69,7 @@ Let $C = \prod_{i \in I} A_i / \mathcal{U}$ with all $A_i \in \mathcal{K}$. The 
 
 Fix one element $e_l \in B_l$ for each $l \leq r$; these are finitely many choices. For $b \in B$ let $\hat{b} \in P$ have $\hat{b}(i) = b$ for $i \in J$, and $\hat{b}(i) = e_l$ when $i \notin J$ and $A_i = B_l$. Define $d \colon B \to C$ by $d(b) = [\hat{b}]$.
 
-$d$ is a homomorphism. Let $f$ be a basic operation of arity $r$ and $b_1, \dots, b_r \in B$. The elements $f(\hat{b}_1, \dots, \hat{b}_r)$ and $\widehat{f(b_1, \dots, b_r)}$ of $P$ agree on $J \in \mathcal{U}$. So they have the same class, and $f(d(b_1), \dots, d(b_r)) = d(f(b_1, \dots, b_r))$.
+$d$ is a homomorphism. Let $f$ be a basic operation of arity $n$ and $b_1, \dots, b_n \in B$. The elements $f(\hat{b}_1, \dots, \hat{b}_n)$ and $\widehat{f(b_1, \dots, b_n)}$ of $P$ agree on $J \in \mathcal{U}$. So they have the same class, and $f(d(b_1), \dots, d(b_n)) = d(f(b_1, \dots, b_n))$.
 
 $d$ is injective. If $b \ne b'$, then $\lVert \hat{b} = \hat{b}' \rVert \subseteq I \setminus J$, so it does not lie in $\mathcal{U}$.
 

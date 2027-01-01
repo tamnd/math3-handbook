@@ -29,7 +29,7 @@ $\mathsf{V}(\mathbf{2}_\to)$ has no near-unanimity term. Call the variable at th
 
 A variety $\mathcal{V}$ has a *finitely based* equational theory when some finite set $\Sigma$ of identities has $\operatorname{Mod} \Sigma = \mathcal{V}$. A variety is *finitely generated* when it is $\mathsf{V}(\mathcal{K})$ for a finite set $\mathcal{K}$ of finite algebras. Not every finite algebra has a finitely based equational theory. Burris and Sankappanavar report two examples [@burrissankappanavar1981, Chapter V, §4, p. 227]. Lyndon found one with seven elements in 1954, and Murskiĭ found one with three elements in 1965. Jónsson's lemma is the main tool of the following theorem, which this book states without proof.
 
-> **Baker's theorem.** If $\mathcal{V}$ is a finitely generated congruence distributive variety of finite type, then $\mathcal{V}$ has a finitely based equational theory [@burrissankappanavar1981, Chapter V, Theorem 4.18, p. 237].
+> **Baker's theorem.** If $\mathcal{V}$ is a finitely generated congruence distributive variety of a finite language, then $\mathcal{V}$ has a finitely based equational theory [@burrissankappanavar1981, Chapter V, Theorem 4.18, p. 237].
 
 Baker proved the theorem in 1977 [@baker1977]; this book did not open that paper. The proof of Burris and Sankappanavar starts from the remark after @thm:jns-jonsson-lemma. Each finitely subdirectly irreducible member of $\mathcal{V}$ lies in $\mathsf{HSP}_{\mathrm{u}}(\mathcal{K})$, and so in $\mathsf{HS}(\mathcal{K})$. So these members are, up to isomorphism, finitely many finite algebras. By the theorem, $\mathsf{V}(L)$ has a finitely based equational theory for each finite lattice $L$.
 

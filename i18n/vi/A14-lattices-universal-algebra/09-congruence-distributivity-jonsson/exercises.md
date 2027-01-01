@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A14-lattices-universal-algebra/09-congruence-distributivity-jonsson/exercises.md
-source_hash: "d3ea6da3"
+source_hash: "27f3c5ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Cho $m$ là trung vị của @prop:jns-majority-cd, và cho $m' = (x \vee y) \we
 :::
 
 ::: exercise exr:jns-principal-filter {level=1}
-Cho $(A_i)_{i \in I}$ là các đại số cùng một kiểu, cho $J_0$ là một tập con khác rỗng của $I$, và cho $\mathcal{F} = \{ J \subseteq I : J_0 \subseteq J \}$. Chứng minh rằng $\mathcal{F}$ là một bộ lọc và $\theta_{\mathcal{F}} = \theta_{J_0}$. Suy ra rằng $\prod_{i \in I} A_i / \mathcal{F} \cong \prod_{i \in J_0} A_i$. Chứng minh rằng $\mathcal{F}$ là một siêu lọc khi $J_0 = \{i_0\}$, và suy ra rằng $\mathcal{K} \subseteq \mathsf{P}_{\mathrm{u}}(\mathcal{K})$ với mỗi lớp $\mathcal{K}$.
+Cho $(A_i)_{i \in I}$ là các đại số của cùng một ngôn ngữ, cho $J_0$ là một tập con khác rỗng của $I$, và cho $\mathcal{F} = \{ J \subseteq I : J_0 \subseteq J \}$. Chứng minh rằng $\mathcal{F}$ là một bộ lọc và $\theta_{\mathcal{F}} = \theta_{J_0}$. Suy ra rằng $\prod_{i \in I} A_i / \mathcal{F} \cong \prod_{i \in J_0} A_i$. Chứng minh rằng $\mathcal{F}$ là một siêu lọc khi $J_0 = \{i_0\}$, và suy ra rằng $\mathcal{K} \subseteq \mathsf{P}_{\mathrm{u}}(\mathcal{K})$ với mỗi lớp $\mathcal{K}$.
 :::
 
 ::: exercise exr:jns-finitely-many-subvarieties {level=2}
@@ -27,11 +27,11 @@ Cho $\mathcal{K}$ là một tập hữu hạn các đại số hữu hạn sao c
 :::
 
 ::: exercise exr:jns-bounded-size {level=2}
-Cho $N \ge 1$. Cho $\mathcal{K}$ là một lớp các đại số cùng một kiểu, mỗi đại số có nhiều nhất $N$ phần tử, sao cho $\mathsf{V}(\mathcal{K})$ có tương đẳng phân phối.
+Cho $N \ge 1$. Cho $\mathcal{K}$ là một lớp các đại số của cùng một ngôn ngữ, mỗi đại số có nhiều nhất $N$ phần tử, sao cho $\mathsf{V}(\mathcal{K})$ có tương đẳng phân phối.
 
 1. Chứng minh rằng mỗi siêu tích của các thành viên của $\mathcal{K}$ có nhiều nhất $N$ phần tử. Hãy dùng việc $\lVert a = b \rVert \notin \mathcal{U}$ đặt phần bù của $\lVert a = b \rVert$ vào $\mathcal{U}$.
 2. Suy ra rằng mỗi thành viên bất khả quy trực tiếp con của $\mathsf{V}(\mathcal{K})$ có nhiều nhất $N$ phần tử.
-3. Cho kiểu là hữu hạn. Chứng minh rằng, sai khác một đẳng cấu, $\mathsf{V}(\mathcal{K})$ chỉ có hữu hạn thành viên bất khả quy trực tiếp con.
+3. Cho ngôn ngữ là hữu hạn. Chứng minh rằng, sai khác một đẳng cấu, $\mathsf{V}(\mathcal{K})$ chỉ có hữu hạn thành viên bất khả quy trực tiếp con.
 :::
 
 ::: exercise exr:jns-subvariety-lattice {level=3 source=jonsson1967}
@@ -58,7 +58,7 @@ Chứng minh rằng vế phải nhỏ hơn hoặc bằng vế trái trong mỗi 
 :::
 
 ::: exercise exr:jns-compute {level=2 compute=true}
-Hãy viết một chương trình nhận một dàn hữu hạn qua các bảng của nó và liệt kê các thành viên của $\mathsf{HS}(L)$, sai khác một đẳng cấu. Chương trình cần đánh dấu các thành viên bất khả quy trực tiếp con. Hãy chạy nó trên $N_5$, $M_3$ và $M_4$, và so sánh với @ex:jns-n5 và @exr:jns-m4. Sau đó hãy cho nó kiểm tra đồng nhất thức của @exr:jns-m3-n5-identity trên $N_5$ và trên $M_3$.
+Hãy viết một chương trình nhận một dàn hữu hạn $L$ qua các bảng của nó và liệt kê các thành viên của $\mathsf{HS}(L)$, sai khác một đẳng cấu. Chương trình cần đánh dấu các thành viên bất khả quy trực tiếp con. Hãy chạy nó trên $N_5$, $M_3$ và $M_4$, và so sánh với @ex:jns-n5 và @exr:jns-m4. Sau đó hãy cho nó kiểm tra đồng nhất thức của @exr:jns-m3-n5-identity trên $N_5$ và trên $M_3$.
 :::
 
 ::: exercise exr:jns-pixley-from-two {level=2 source=burrissankappanavar1981}
