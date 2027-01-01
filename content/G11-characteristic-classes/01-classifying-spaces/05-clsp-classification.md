@@ -53,7 +53,7 @@ are continuous on $E \times I$ by @lem:clsp-odd-even and @lem:clsp-union-product
 *Part 2.* For an oriented bundle, the map $f$ sends $x$ to $g(E_x)$ with the orientation of $E_x$. Let $\widetilde{S}$ send an independent list to its span, oriented by the list. It is continuous by the argument for $S$, with $\tilde{q}$ in place of $q$. Over an oriented frame $s_1, \dots, s_k$ we have $f = \widetilde{S} \circ (g s_1, \dots, g s_k)$, and the isomorphism $E \to f^* \tilde{\gamma}_k$ preserves the orientations. The three homotopies carry the orientations of the fibres along, and part 3 of @thm:clsp-homotopy shows that homotopic maps give pullbacks with an isomorphism that preserves the orientations.
 :::
 
-::: corollary cor:clsp-compact (Compact bases) {lean="none: Mathlib has CompactSpace, but no Grassmannian with its tautological bundle"}
+::: corollary cor:clsp-compact (Compact base spaces) {lean="none: Mathlib has CompactSpace, but no Grassmannian with its tautological bundle"}
 Let $X$ be compact and Hausdorff, and let $E$ be a bundle of rank $k$ over $X$.
 
 1. There is an $N$ and a map $f \colon X \to \operatorname{Gr}_k(\mathbb{F}^N)$ with $E \cong f^* \gamma_k(\mathbb{F}^N)$.

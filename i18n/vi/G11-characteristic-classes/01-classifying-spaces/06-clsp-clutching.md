@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một mặt cầu là hai đĩa gặp nhau dọc theo đường xích đạo. Một phân thớ trên một đĩa thì tầm thường, nên một phân thớ trên $S^n$ được xác định bởi một ánh xạ trên đường xích đạo, tức là ánh xạ dán hai mảnh tầm thường với nhau. Mục này làm cho ý tưởng đó trở nên chính xác, và đếm các phân thớ trên $S^2$.
+Một mặt cầu là hai đĩa gặp nhau dọc theo đường xích đạo. Một phân thớ trên một đĩa thì tầm thường, nên một phân thớ trên $S^n$ được xác định bởi một ánh xạ trên đường xích đạo, tức là ánh xạ dùng để dán hai mảnh tầm thường với nhau. Mục này làm cho ý tưởng đó trở nên chính xác, và đếm các phân thớ trên $S^2$.
 
 Cho $n \geq 1$. Gọi $D_+$ và $D_-$ là hai nửa đóng của $S^n$ nơi $x_{n+1} \geq 0$ và nơi $x_{n+1} \leq 0$, và gọi $S^{n-1} = D_+ \cap D_-$ là đường xích đạo. Ta viết $\mathrm{GL}_k$ thay cho $\mathrm{GL}_k(\mathbb{F})$. Với một không gian $T$ và một ánh xạ $f \colon S^{n-1} \times T \to \mathrm{GL}_k$, gọi $E_f$ là thương của $D_+ \times T \times \mathbb{F}^k \sqcup D_- \times T \times \mathbb{F}^k$ theo quan hệ
 $$ (x, t, v)_- \sim (x, t, f(x, t) v)_+ \qquad \text{với } x \in S^{n-1} , $$

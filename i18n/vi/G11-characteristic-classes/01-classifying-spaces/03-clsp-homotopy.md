@@ -35,7 +35,7 @@ và bởi $u_i(y, e) = (y, e)$ với $y$ ở ngoài $\operatorname{supp} \varphi
 :::
 
 ::: figure fig:clsp-homotopy {fig=g11-clsp-homotopy width=0.97}
-Hình vuông $X \times I$ với một khoảng $X$, cùng với đồ thị của $\psi_1$, $\psi_2$ và $\psi_3 = 1$ cho ba hàm $\varphi_i$ của một phân hoạch đơn vị. Ánh xạ $f_i$ đưa mỗi điểm ở trên đồ thị của $\psi_i$ xuống đồ thị. Đẳng cấu $u_i$ chỉ thay đổi phân thớ trên giá của $\varphi_i$, nơi $E$ tầm thường.
+Hình vuông $X \times I$ khi $X$ là một khoảng, cùng với đồ thị của $\psi_1$, $\psi_2$ và $\psi_3 = 1$ cho ba hàm $\varphi_i$ của một phân hoạch đơn vị. Ánh xạ $f_i$ đưa mỗi điểm ở trên đồ thị của $\psi_i$ xuống đồ thị. Đẳng cấu $u_i$ chỉ thay đổi phân thớ trên giá của $\varphi_i$, nơi $E$ tầm thường.
 :::
 
 Các lớp đẳng cấu của các phân thớ hạng $k$ trên $X$ tạo thành một tập, mà ta gọi là $\operatorname{Vect}_k(X)$. Đó là một tập, vì mỗi phân thớ đẳng cấu với một phân thớ được @thm:vbd-cocycle dựng từ một phủ mở và các ánh xạ liên tục. Một ánh xạ $f \colon X \to Y$ cho ánh xạ $f^* \colon \operatorname{Vect}_k(Y) \to \operatorname{Vect}_k(X)$.

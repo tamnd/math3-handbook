@@ -28,7 +28,7 @@ Bốn chứng minh sau đây của G4 đúng nguyên văn, nếu ta bỏ đi cá
 1. Định lý đối chu trình của G4 (@thm:vbd-cocycle): các ánh xạ liên tục $g_{\alpha\beta}$ thỏa mãn điều kiện đối chu trình @eq:vbd-cocycle trên một phủ mở của $B$ là các hàm chuyển của một phân thớ.
 2. Phân thớ kéo lùi $f^*E$ là một phân thớ với các hàm chuyển $g_{\alpha\beta} \circ f$ (@def:vbd-pullback).
 3. Một đồng cấu trên $B$ là đẳng cấu tuyến tính trên mỗi thớ thì là một đẳng cấu (@lem:vbd-fibrewise-iso). Trong một tầm thường hóa địa phương, nghịch đảo là $(b, w) \mapsto (b, A(b)^{-1} w)$, và ma trận nghịch đảo phụ thuộc liên tục vào $A(b)$.
-4. Một khung trên $U$ cho đúng một tầm thường hóa địa phương trên $U$ biến khung đó thành cơ sở chuẩn (@thm:vbd-frame-trivial).
+4. Một khung trên $U$ cho đúng một tầm thường hóa địa phương trên $U$ biến khung đó thành cơ sở chính tắc (@thm:vbd-frame-trivial).
 
 Phân thớ kéo lùi còn có hai tính chất nữa, suy ra từ định nghĩa. Ánh xạ $x \mapsto (x, e)$ đồng nhất $(f \circ h)^* E$ với $h^* f^* E$, và $\mathrm{id}^* E$ là $E$. Một đẳng cấu $E \to E'$ cho một đẳng cấu $f^*E \to f^*E'$.
 
@@ -69,7 +69,7 @@ Một đẳng cấu tự nhiên giữa hai phép dựng cho một đẳng cấu 
 
 ## Mêtric và phân thớ bù
 
-Một *mêtric* trên $E$ là một hàm liên tục $\langle \cdot, \cdot \rangle$ trên tập các cặp $(v, w) \in E \times E$ với $p(v) = p(w)$, và nó là một tích trong trên mỗi thớ. Trong trường hợp phức, nó tuyến tính theo biến thứ nhất và tuyến tính liên hợp theo biến thứ hai. Trên $\mathbb{F}^k$, tích chuẩn là $\langle x, y \rangle = \sum_i x_i \bar y_i$, và ta dùng quy ước này trong cả chương.
+Một *mêtric* trên $E$ là một hàm liên tục $\langle \cdot, \cdot \rangle$ trên tập các cặp $(v, w) \in E \times E$ với $p(v) = p(w)$, và nó là một tích trong trên mỗi thớ. Trong trường hợp phức, nó tuyến tính theo biến thứ nhất và tuyến tính liên hợp theo biến thứ hai. Trên $\mathbb{F}^k$, tích trong chính tắc là $\langle x, y \rangle = \sum_i x_i \bar y_i$, và ta dùng quy ước này trong cả chương.
 
 ::: proposition prop:clsp-metric (Mêtric và phần bù trực giao) {lean="none: Mathlib có PartitionOfUnity và lớp của một phân thớ Riemann, nhưng không có phát biểu này cho VectorBundle"}
 
@@ -85,9 +85,9 @@ $$ \langle v, w \rangle = \sum_\alpha \varphi_\alpha(b) \, \langle \Phi_{\alpha,
 
 *Phần 2.* Lấy một khung $s_1, \dots, s_k$ trên $U$, chẳng hạn $s_i(b) = \Phi^{-1}(b, e_i)$ với một tầm thường hóa địa phương nào đó. Quá trình Gram-Schmidt,
 $$ t_1 = \frac{s_1}{\lVert s_1 \rVert} , \qquad t_j = \frac{s_j - \sum_{i < j} \langle s_j, t_i \rangle t_i}{\lVert s_j - \sum_{i < j} \langle s_j, t_i \rangle t_i \rVert} , $$
-cho các lát cắt liên tục, vì các chuẩn ở mẫu số không bao giờ bằng $0$. Các $t_j$ tạo thành một khung trực chuẩn. Tầm thường hóa địa phương biến khung này thành cơ sở chuẩn là một phép đẳng cự trên mỗi thớ. Ánh xạ $\Phi_{\alpha, b} \Phi_{\beta, b}^{-1}$ giữa hai tầm thường hóa như vậy là một phép đẳng cự của $\mathbb{F}^k$, nên nó thuộc $\mathrm{O}(k)$ hoặc $\mathrm{U}(k)$.
+cho các lát cắt liên tục, vì các chuẩn ở mẫu số không bao giờ bằng $0$. Các $t_j$ tạo thành một khung trực chuẩn. Tầm thường hóa địa phương biến khung này thành cơ sở chính tắc là một phép đẳng cự trên mỗi thớ. Ánh xạ $\Phi_{\alpha, b} \Phi_{\beta, b}^{-1}$ giữa hai tầm thường hóa như vậy là một phép đẳng cự của $\mathbb{F}^k$, nên nó thuộc $\mathrm{O}(k)$ hoặc $\mathrm{U}(k)$.
 
-*Phần 3.* Cho $b_0 \in B$, và lấy một tầm thường hóa địa phương $\Phi$ trên $U \ni b_0$ biến $F$ thành $U \times (\mathbb{F}^l \times 0)$. Các lát cắt $s_i(b) = \Phi^{-1}(b, e_i)$ tạo thành một khung của $E$, và $s_1, \dots, s_l$ tạo thành một khung của $F$. Quá trình Gram-Schmidt cho $t_1, \dots, t_k$. Mỗi $t_j$ với $j \leq l$ là một tổ hợp của $s_1, \dots, s_j$, nên $t_1, \dots, t_l$ là một cơ sở trực chuẩn của mỗi thớ của $F$. Khi đó $t_{l+1}, \dots, t_k$ trực chuẩn và trực giao với $F_b$, nên chúng tạo thành một cơ sở của $F^\perp_b$, không gian có số chiều $k - l$. Tầm thường hóa biến các $t_j$ thành cơ sở chuẩn sẽ mang $F^\perp$ lên $U \times (0 \times \mathbb{F}^{k-l})$. Sau một phép hoán vị các tọa độ, điều này chứng tỏ $F^\perp$ là một phân thớ con. Trong các tầm thường hóa này, ánh xạ $F \oplus F^\perp \to E$ là $(b, x, y) \mapsto (b, (x, y))$, nên nó là một đồng cấu. Nó là đẳng cấu trên mỗi thớ, nên nó là một đẳng cấu.
+*Phần 3.* Cho $b_0 \in B$, và lấy một tầm thường hóa địa phương $\Phi$ trên $U \ni b_0$ biến $F$ thành $U \times (\mathbb{F}^l \times 0)$. Các lát cắt $s_i(b) = \Phi^{-1}(b, e_i)$ tạo thành một khung của $E$, và $s_1, \dots, s_l$ tạo thành một khung của $F$. Quá trình Gram-Schmidt cho $t_1, \dots, t_k$. Mỗi $t_j$ với $j \leq l$ là một tổ hợp của $s_1, \dots, s_j$, nên $t_1, \dots, t_l$ là một cơ sở trực chuẩn của mỗi thớ của $F$. Khi đó $t_{l+1}, \dots, t_k$ trực chuẩn và trực giao với $F_b$, nên chúng tạo thành một cơ sở của $F^\perp_b$, không gian có số chiều $k - l$. Tầm thường hóa biến các $t_j$ thành cơ sở chính tắc sẽ mang $F^\perp$ lên $U \times (0 \times \mathbb{F}^{k-l})$. Sau một phép hoán vị các tọa độ, điều này chứng tỏ $F^\perp$ là một phân thớ con. Trong các tầm thường hóa này, ánh xạ $F \oplus F^\perp \to E$ là $(b, x, y) \mapsto (b, (x, y))$, nên nó là một đồng cấu. Nó là đẳng cấu trên mỗi thớ, nên nó là một đẳng cấu.
 :::
 
 Phần 2 nói rằng một mêtric thu gọn các hàm chuyển về nhóm trực giao hoặc nhóm unita. Với một phân thớ thực có định hướng, ta còn có thể lấy các khung có định hướng, và khi đó các hàm chuyển lấy giá trị trong $SO(k)$.
@@ -101,12 +101,12 @@ Một không gian compact là paracompact, vì một phủ con hữu hạn là m
 $$ \iota(v) = \big( b, \ \varphi_1(b) \, \Phi_{1,b}(v), \ \dots, \ \varphi_m(b) \, \Phi_{m,b}(v) \big) , \qquad v \in E_b , $$
 trong đó một số hạng với $b \notin U_i$ bằng $0$. Ánh xạ này liên tục, vì $\varphi_i$ bằng $0$ ở gần mỗi điểm nằm ngoài $U_i$. Nó tuyến tính trên mỗi thớ. Nó đơn ánh trên đó, vì $\varphi_i(b) > 0$ với một $i$ nào đó, và khi đó $\Phi_{i,b}$ là đơn ánh.
 
-Cho $b_0 \in B$, và cho $s_1, \dots, s_k$ là một khung của $E$ trên một lân cận của $b_0$. Các vectơ $\iota(s_1(b_0)), \dots, \iota(s_k(b_0))$ độc lập tuyến tính trong $\mathbb{F}^N$. Thêm các vectơ $w_{k+1}, \dots, w_N$ để có một cơ sở. Gọi $M(b)$ là ma trận với các cột $\iota(s_1(b)), \dots, \iota(s_k(b)), w_{k+1}, \dots, w_N$. Định thức của nó liên tục và khác $0$ tại $b_0$, nên nó khác $0$ trên một lân cận $V$ của $b_0$. Khi đó $(b, x) \mapsto (b, M(b)^{-1} x)$ là một tầm thường hóa địa phương của $\varepsilon^N$ trên $V$, và nó biến $\iota(E)$ lên $V \times (\mathbb{F}^k \times 0)$. Vậy $\iota(E)$ là một phân thớ con. Ánh xạ $\iota \colon E \to \iota(E)$ là một đồng cấu và là một song ánh trên mỗi thớ, nên nó là một đẳng cấu. Theo phần 3 của @prop:clsp-metric, với mêtric chuẩn trên $\varepsilon^N$, ta có thể lấy $E' = \iota(E)^\perp$.
+Cho $b_0 \in B$, và cho $s_1, \dots, s_k$ là một khung của $E$ trên một lân cận của $b_0$. Các vectơ $\iota(s_1(b_0)), \dots, \iota(s_k(b_0))$ độc lập tuyến tính trong $\mathbb{F}^N$. Thêm các vectơ $w_{k+1}, \dots, w_N$ để có một cơ sở. Gọi $M(b)$ là ma trận với các cột $\iota(s_1(b)), \dots, \iota(s_k(b)), w_{k+1}, \dots, w_N$. Định thức của nó liên tục và khác $0$ tại $b_0$, nên nó khác $0$ trên một lân cận $V$ của $b_0$. Khi đó $(b, x) \mapsto (b, M(b)^{-1} x)$ là một tầm thường hóa địa phương của $\varepsilon^N$ trên $V$, và nó biến $\iota(E)$ lên $V \times (\mathbb{F}^k \times 0)$. Vậy $\iota(E)$ là một phân thớ con. Ánh xạ $\iota \colon E \to \iota(E)$ là một đồng cấu và là một song ánh trên mỗi thớ, nên nó là một đẳng cấu. Theo phần 3 của @prop:clsp-metric, với mêtric chính tắc trên $\varepsilon^N$, ta có thể lấy $E' = \iota(E)^\perp$.
 :::
 
 ## Đáy tốt
 
-Việc phân loại có hiệu lực trên các không gian Hausdorff paracompact. Đối đồng điều, từ Chương 2 trở đi, có hiệu lực tốt nhất với các phức CW. Vì vậy ta cố định một lớp không gian có cả hai tính chất.
+Phép phân loại áp dụng được cho các không gian Hausdorff paracompact. Đối đồng điều, từ Chương 2 trở đi, làm việc tốt nhất với các phức CW. Vì vậy ta cố định một lớp không gian có cả hai tính chất.
 
 ::: definition def:clsp-base (Đáy tốt) {lean="none: Mathlib có ParacompactSpace, T2Space và Topology.CWComplex, nhưng không có định nghĩa này"}
 Một *đáy tốt* là một không gian Hausdorff paracompact tương đương đồng luân với một phức CW.
@@ -123,7 +123,7 @@ Cho $X$ là một phức CW, và cho $(U_\beta)$ là một phủ mở của $X$.
 :::
 
 ::: proof
-*Kế hoạch.* Ta dựng các hàm trên các khung $X^n$ bằng quy nạp, và mở rộng chúng qua mỗi ô mới với một hàm cắt ở gần biên của ô. Hàm cắt làm cho tính hữu hạn địa phương đúng trên toàn bộ $X$. Sau đó hai hàm tách hai điểm, và các tập $\{ \lambda_j > 0 \}$ tạo thành phủ mịn hơn.
+*Kế hoạch.* Ta dựng các hàm trên các khung $n$ chiều $X^n$ bằng quy nạp, và mở rộng chúng qua mỗi ô mới với một hàm cắt ở gần biên của ô. Hàm cắt làm cho tính hữu hạn địa phương đúng trên toàn bộ $X$. Sau đó hai hàm tách hai điểm, và các tập $\{ \lambda_j > 0 \}$ tạo thành phủ mịn hơn.
 
 *Phần 1.* Với một tập $K \subseteq S^n$ và $a \in [0, 1]$, ta viết $[a, 1] K$ cho tập các điểm $r y$ của $D^{n+1}$ với $a \leq r \leq 1$ và $y \in K$. Ta dựng các hàm $\lambda^n_j \colon X^n \to [0, 1]$, $j \in J_n$, có các tính chất sau. Ở đây $P^n_j = \{ \lambda^n_j > 0 \}$.
 

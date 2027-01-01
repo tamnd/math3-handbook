@@ -8893,7 +8893,7 @@ Words that need a choice:
 | Characteristic Classes (title of G11) | Các lớp đặc trưng |
 | characteristic class; characteristic number; character | lớp đặc trưng; số đặc trưng; đặc trưng. Đặc số is the characteristic of a field |
 | Euler characteristic | đặc trưng Euler |
-| base space; total space; fibre | không gian đáy; không gian toàn phần; thớ. A good base of Section 1.9 is đáy tốt, defined at its first use |
+| base space; total space; fibre | không gian đáy; không gian toàn phần; thớ. A good base (Section 1.2) is đáy tốt, defined at its first use |
 | fibre bundle; fibration; Serre fibration | phân thớ; thớ hóa; thớ hóa Serre. A bundle is never called thớ hóa |
 | rank of a bundle; line bundle; complex line bundle | hạng; phân thớ đường, as in G4; phân thớ đường phức. G12 has once phân thớ đường thẳng for the same notion |
 | subbundle; complement of a subbundle | phân thớ con; phân thớ bù |

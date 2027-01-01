@@ -1,7 +1,7 @@
 ---
 title: "Định lý phân loại"
 source: content/G11-characteristic-classes/01-classifying-spaces/05-clsp-classification.md
-source_hash: "76c299ba"
+source_hash: "6914e71d"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Cho $X$ là một không gian paracompact và Hausdorff.
 
 *Ánh xạ được định nghĩa tốt.* Các ánh xạ đồng luân cho các phân thớ kéo lùi đẳng cấu, theo @cor:clsp-homotopy-equivalence.
 
-*Toàn ánh.* Cho $E$ là một phân thớ hạng $k$ trên $X$. Áp dụng bước 3 của chứng minh của @thm:clsp-homotopy cho phủ của $X$ bởi các tập mở mà trên đó $E$ tầm thường. Ta được các tập mở $V_1, V_2, \dots$ phủ $X$, với các tầm thường hóa $h_i \colon E|_{V_i} \to V_i \times \mathbb{F}^k$. Cho $(\varphi_i)$ là một phân hoạch đơn vị phụ thuộc phủ $(V_i)$ (@thm:metz-partition), và gọi $\bar{h}_i \colon E|_{V_i} \to \mathbb{F}^k$ là thành phần thứ hai của $h_i$. Ánh xạ bằng $\varphi_i \bar{h}_i$ trên $E|_{V_i}$ và bằng $0$ trên phần của $E$ nằm trên $X \setminus \operatorname{supp} \varphi_i$, là liên tục trên $E$. Đặt
+*Toàn ánh.* Cho $E$ là một phân thớ hạng $k$ trên $X$. Áp dụng bước 3 của chứng minh của @thm:clsp-homotopy cho phủ của $X$ bởi các tập mở mà trên đó $E$ tầm thường. Ta được các tập mở $V_1, V_2, \dots$ phủ $X$, với các tầm thường hóa $h_i \colon E|_{V_i} \to V_i \times \mathbb{F}^k$. Cho $(\varphi_i)$ là một phân hoạch đơn vị phụ thuộc phủ $(V_i)$ (@thm:metz-partition), và gọi $\bar{h}_i \colon E|_{V_i} \to \mathbb{F}^k$ là thành phần thứ hai của $h_i$. Ánh xạ bằng $\varphi_i \bar{h}_i$ trên $E|_{V_i}$ và bằng $0$ trên phần của $E$ nằm trên $X \setminus \operatorname{supp} \varphi_i$ là liên tục trên $E$. Đặt
 $$ g(e) = \big( \varphi_1 \bar{h}_1(e), \ \varphi_2 \bar{h}_2(e), \ \dots \big) \in (\mathbb{F}^k)^\infty = \mathbb{F}^\infty . $$
 Mỗi điểm có một lân cận chỉ gặp hữu hạn giá. Trên lân cận đó, $g$ lấy giá trị trong một $\mathbb{F}^{kn}$ nào đó và liên tục ở đó, nên $g$ liên tục. Trên $E_x$, có một $\varphi_i(x)$ dương, và khi đó $\varphi_i \bar{h}_i$ là đơn ánh trên $E_x$. Vậy $g$ là đơn ánh trên mỗi thớ, và @lem:clsp-injections cho một ánh xạ $f$ với $E \cong f^* \gamma_k$.
 
@@ -71,11 +71,11 @@ Cho $X$ là một không gian compact và Hausdorff, và cho $E$ là một phân
 ::: example ex:clsp-gauss (Ánh xạ Gauss)
 Cho $M \subseteq \mathbb{R}^N$ là một đa tạp con trơn có số chiều $n$. *Ánh xạ Gauss* $x \mapsto T_x M$ từ $M$ vào $\operatorname{Gr}_n(\mathbb{R}^N)$ là một ánh xạ phân loại của $TM$, vì $TM = \{ (x, v) : v \in T_x M \}$ là phân thớ kéo lùi của $\gamma_n(\mathbb{R}^N)$ theo ánh xạ này. @fig:clsp-gauss vẽ hai trường hợp trong $\mathbb{R}^3$. Với mặt cầu $S^2$, ánh xạ Gauss là $x \mapsto x^\perp$. Với mặt xuyến tròn xoay
 $$ \big( (2 + \cos v) \cos u , \ (2 + \cos v) \sin u , \ \sin v \big) $$
-pháp vectơ đơn vị hướng ra ngoài là $n(u, v) = (\cos v \cos u, \cos v \sin u, \sin v)$, và ánh xạ Gauss là $x \mapsto n(x)^\perp$. Ánh xạ $n$ biến phần ngoài, nơi $\cos v > 0$, song ánh lên $S^2$ bỏ đi hai cực, và biến phần trong, nơi $\cos v < 0$, cũng như vậy. Hai trường $\partial / \partial u$ và $\partial / \partial v$ tạo thành một khung của phân thớ tiếp xúc của mặt xuyến, nên phân thớ này tầm thường theo @thm:vbd-frame-trivial. Theo @cor:clsp-compact, ánh xạ Gauss của nó đồng luân với một ánh xạ hằng trong $\operatorname{Gr}_2(\mathbb{R}^6)$. Mục 1.6 chứng minh rằng $TS^2$ không tầm thường, nên ánh xạ Gauss của $S^2$ không đồng luân với một ánh xạ hằng trong bất kỳ $\operatorname{Gr}_2(\mathbb{R}^N)$ nào.
+vectơ pháp tuyến đơn vị hướng ra ngoài là $n(u, v) = (\cos v \cos u, \cos v \sin u, \sin v)$, và ánh xạ Gauss là $x \mapsto n(x)^\perp$. Ánh xạ $n$ biến phần ngoài, nơi $\cos v > 0$, song ánh lên $S^2$ bỏ đi hai cực, và biến phần trong, nơi $\cos v < 0$, cũng như vậy. Hai trường $\partial / \partial u$ và $\partial / \partial v$ tạo thành một khung của phân thớ tiếp xúc của mặt xuyến, nên phân thớ này tầm thường theo @thm:vbd-frame-trivial. Theo @cor:clsp-compact, ánh xạ Gauss của nó đồng luân với một ánh xạ hằng trong $\operatorname{Gr}_2(\mathbb{R}^6)$. Mục 1.6 chứng minh rằng $TS^2$ không tầm thường, nên ánh xạ Gauss của $S^2$ không đồng luân với một ánh xạ hằng trong bất kỳ $\operatorname{Gr}_2(\mathbb{R}^N)$ nào.
 :::
 
 ::: figure fig:clsp-gauss {fig=g11-clsp-gauss width=0.97}
-Các ánh xạ Gauss. (a) Mặt cầu $S^2$, với mặt phẳng tiếp xúc tại một điểm $x$ và pháp vectơ $x$. Ánh xạ Gauss biến $x$ thành phẳng $x^\perp$ đi qua $0$. (b) Một lát cắt của mặt xuyến tròn xoay qua trục của nó. Một điểm ngoài và một điểm trong có cùng pháp vectơ $n$, nên có cùng mặt phẳng tiếp xúc $n^\perp$.
+Các ánh xạ Gauss. (a) Mặt cầu $S^2$, với mặt phẳng tiếp xúc tại một điểm $x$ và vectơ pháp tuyến $x$. Ánh xạ Gauss biến $x$ thành phẳng $x^\perp$ đi qua $0$. (b) Một thiết diện của mặt xuyến tròn xoay qua trục của nó. Một điểm ngoài và một điểm trong có cùng vectơ pháp tuyến $n$, nên có cùng mặt phẳng tiếp xúc $n^\perp$.
 :::
 
 Bây giờ các lớp trong đối đồng điều của $\operatorname{Gr}_k$ trở thành các bất biến của mọi phân thớ. Cố định một nhóm abel hệ số $\Lambda$, chẳng hạn $\mathbb{Z}$ hoặc $\mathbb{Z}/2$, một bậc $n$, và đối đồng điều kỳ dị của @def:coh-cohomology. Một lớp đặc trưng $c$ hạng $k$ và bậc $n$ gán cho mỗi phân thớ $E$ hạng $k$ trên một đáy tốt $X$ theo @def:clsp-base một lớp $c(E) \in H^n(X; \Lambda)$. Nó phải thỏa mãn $c(E) = c(E')$ nếu $E \cong E'$, và $c(h^* E) = h^* c(E)$ với mỗi ánh xạ $h \colon X' \to X$ giữa các đáy tốt.
@@ -90,7 +90,7 @@ Không gian $\operatorname{Gr}_k$ là một phức CW, nên nó là một đáy 
 
 ::: check chk:clsp-classification
 
-1. Cho một ánh xạ $g \colon \gamma_1(\mathbb{R}^2) \to \mathbb{R}^\infty$, đơn ánh trên các thớ, khác phép bao hàm, và cho ánh xạ phân loại mà nó sinh ra.
+1. Hãy cho một ánh xạ $g \colon \gamma_1(\mathbb{R}^2) \to \mathbb{R}^\infty$, đơn ánh trên các thớ, khác phép bao hàm, và cho biết ánh xạ phân loại mà nó sinh ra.
 2. Vì sao $A_t$ đơn ánh với $t = \tfrac12$ trên vectơ $x = (1, -1, 0, 0, \dots)$? Tính $A_{1/2} x$.
 3. Trên một điểm, @thm:clsp-classification nói gì về $\operatorname{Gr}_k(\mathbb{F}^\infty)$?
 :::

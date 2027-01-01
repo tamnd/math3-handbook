@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G11-characteristic-classes/01-classifying-spaces/solutions.md
-source_hash: "ffa473fb"
+source_hash: "0b66a335"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:clsp-homotopy-groups
 
-1. Toàn bộ $\pi_0(\mathbb{Z}) = \mathbb{Z}$. Vòng $t \mapsto e^{2\pi i m t}$ nâng thành đường đi $t \mapsto m t$ xuất phát từ $0$, và đường đi này kết thúc tại $m$. Vậy $\partial$ đạt mỗi số nguyên $m$.
+1. Toàn bộ $\pi_0(\mathbb{Z}) = \mathbb{Z}$. Vòng $t \mapsto e^{2\pi i m t}$ nâng thành đường đi $t \mapsto m t$ xuất phát từ $0$, và đường đi này kết thúc tại $m$. Vậy $\partial$ chạm tới mỗi số nguyên $m$.
 2. Ánh xạ $T(w, v)$ của Mục 1.6 chỉ được định nghĩa khi $\operatorname{Re} \langle w, v \rangle > 0$. Vậy lát cắt $\sigma$ chỉ được định nghĩa trên tập mở $U_w$, và tầm thường hóa địa phương của $q$ nằm ở đó.
 3. Trong phần 1, vật cản cho một ô $D^n$ là một ánh xạ từ $S^{n-1}$ vào $S^{2k-1}$, và @cor:cell-spheres-homotopy cần $n - 1 < 2k - 1$, tức là $n < 2k$. Trong phần 2, phân thớ trên $X \times I$ có hạng $k + 1$, với mặt cầu $S^{2k+1}$. Vật cản cho $D^n \times I$ nằm trên biên của nó, một mặt cầu có số chiều $n$. Vậy ta cần $n < 2k + 1$, tức là $n \leq 2k$.
 :::
@@ -123,7 +123,7 @@ Tổng của chúng là $35 = \binom{7}{3}$, và số chiều cao nhất là $12
 :::
 
 ::: solution exr:clsp-tangent-gr
-*Phần (a).* Cho $P(t)$ là một đường cong trơn trong $\mathcal{P}$ với $P(0) = P$ và $P'(0) = X$. Khi đó $X$ đối xứng, và đạo hàm của $P(t)^2 = P(t)$ cho $X P + P X = X$. Nhân cả hai phía của phương trình này với $P$, ta được $2 P X P = P X P$, nên $P X P = 0$. Nhân cả hai phía của nó với $I - P$, ta được $0 = (I - P) X (I - P)$. Vậy
+*Phần (a).* Cho $P(t)$ là một đường cong trơn trong $\mathcal{P}$ với $P(0) = P$ và $P'(0) = X$. Khi đó $X$ đối xứng, và đạo hàm của $P(t)^2 = P(t)$ cho $X P + P X = X$. Nhân phương trình này với $P$ ở cả bên trái lẫn bên phải, ta được $2 P X P = P X P$, nên $P X P = 0$. Nhân nó với $I - P$ ở cả bên trái lẫn bên phải, ta được $0 = (I - P) X (I - P)$. Vậy
 $$ X = P X P + P X (I - P) + (I - P) X P + (I - P) X (I - P) = P X (I - P) + (I - P) X P . $$
 Gọi $W_P$ là không gian các ma trận đối xứng $X$ có dạng này. Một ma trận $X$ như vậy được xác định bởi $A = (I - P) X P$, vì $P X (I - P) = A^T$. Ở đây $A$ là một ánh xạ tuyến tính bất kỳ từ $Q = P \mathbb{R}^N$ vào $Q^\perp$, được mở rộng bằng $0$ trên $Q^\perp$. Vậy $\dim W_P = k (N - k)$. Theo chứng minh của @prop:clsp-smooth, $\dim \mathcal{P} = k (N - k)$. Do đó không gian con $T_P \mathcal{P}$ của $W_P$ bằng toàn bộ $W_P$.
 

@@ -33,7 +33,7 @@ Mười một chương của cuốn sách này, với tiêu đề ngắn, trong 
 
 Một phân thớ vectơ đặt một không gian vectơ tại mỗi điểm của một không gian. Các mặt phẳng tiếp xúc của một mặt cầu là một ví dụ, và các đường thẳng qua 0 trong một mặt phẳng là một ví dụ khác. Mỗi mảnh nhỏ của một phân thớ là một tích, nên ở đó không thấy được gì. Phân thớ vẫn có thể xoắn khi nhìn toàn thể, như dải Möbius. Một lớp đặc trưng đo sự xoắn này bằng một lớp trong đối đồng điều.
 
-Phương pháp luôn như nhau. Một phân thớ hạng $k$ là một ánh xạ vào một đa tạp Grassmann, không gian của mọi mặt phẳng $k$ chiều. Vì vậy mỗi lớp trong đối đồng điều của đa tạp Grassmann cho một lớp với mỗi phân thớ. Để tính nó, bạn đi tới một không gian mà ở đó phân thớ là tổng của các phân thớ đường, bạn tính với các đa thức ở đó, và bạn trở về mà không mất gì.
+Phương pháp luôn như nhau. Một phân thớ hạng $k$ là một ánh xạ vào một đa tạp Grassmann, không gian của mọi phẳng $k$ chiều. Vì vậy mỗi lớp trong đối đồng điều của đa tạp Grassmann cho một lớp với mỗi phân thớ. Để tính nó, bạn đi tới một không gian mà ở đó phân thớ là tổng của các phân thớ đường, bạn tính với các đa thức ở đó, và bạn trở về mà không mất gì.
 
 Các lớp này trả lời những câu hỏi dường như không liên quan gì đến phân thớ. Mỗi mặt bậc ba trơn trong $\mathbb{C}P^3$ có đúng 27 đường thẳng. Không gian xạ ảnh $\mathbb{R}P^4$ không có phép dìm nào vào $\mathbb{R}^6$. Trong các mặt cầu có số chiều dương, chỉ $S^1$, $S^3$ và $S^7$ có một cơ sở gồm các vectơ tiếp xúc tại mỗi điểm phụ thuộc liên tục vào điểm đó. Có những đa tạp đóng tương đương đồng luân với nhau nhưng không vi phôi.
 
@@ -106,9 +106,9 @@ Một số phân thớ và đa tạp trở lại trong nhiều chương. Hãy th
 
 Các chữ $B$, $X$ và $Y$ chỉ các không gian, và $M$, $N$ và $W$ là các đa tạp. $E$, $F$ và $V$ là các phân thớ vectơ, và $E_b$ là thớ tại điểm $b$. Phân thớ tầm thường hạng $k$ là $\varepsilon^k$. Cụm từ “đáy tốt” có một nghĩa cố định, cho ở Mục 1.2. Mọi đa tạp và mọi phức CW đều là đáy tốt, nên bạn có thể nghĩ tới chúng.
 
-$\operatorname{Gr}_k(\mathbb{R}^N)$ là không gian các mặt phẳng $k$ chiều trong $\mathbb{R}^N$, và $\operatorname{Gr}_k$ là hợp của các không gian này theo mọi $N$. Các mặt phẳng có định hướng tạo thành $\widetilde{\operatorname{Gr}}_k$. Phân thớ tự nhiên là $\gamma_k$, hoặc $\gamma$ với các đường thẳng.
+$\operatorname{Gr}_k(\mathbb{R}^N)$ là không gian các phẳng $k$ chiều trong $\mathbb{R}^N$, và $\operatorname{Gr}_k$ là hợp của các không gian này theo mọi $N$. Các phẳng có định hướng tạo thành $\widetilde{\operatorname{Gr}}_k$. Phân thớ tự nhiên là $\gamma_k$, hoặc $\gamma$ với các đường thẳng.
 
-$D(E)$ và $S(E)$ là các phân thớ gồm các quả cầu đơn vị và các mặt cầu đơn vị, và $\operatorname{Th}(E)$ là không gian Thom. $P(E)$ là phân thớ gồm các đường thẳng trong $E$. Lớp Thom là $u_E$.
+$D(E)$ và $S(E)$ là các phân thớ gồm các đĩa đơn vị và các mặt cầu đơn vị, và $\operatorname{Th}(E)$ là không gian Thom. $P(E)$ là phân thớ gồm các đường thẳng trong $E$. Lớp Thom là $u_E$.
 
 Các lớp là $w_i$, $c_i$, $p_i$ và $e$. Các chữ $w$, $c$ và $p$ không có chỉ số là các lớp toàn phần, chẳng hạn $c = 1 + c_1 + c_2 + \cdots$. Giá trị của một lớp có bậc cao nhất trên lớp cơ bản là $\langle x, [M] \rangle$.
 

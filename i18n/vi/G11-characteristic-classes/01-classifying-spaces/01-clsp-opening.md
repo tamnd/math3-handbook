@@ -34,7 +34,7 @@ Thêm chỗ thì các vòng thay đổi. Trong $\mathbb{R}P^1$, một vòng có 
 
 Ví dụ này đặt ra các câu hỏi của chương.
 
-1. Mỗi phân thớ trên một không gian $X$ có đến từ một ánh xạ từ $X$ vào một không gian các phẳng không?
+1. Mỗi phân thớ trên một không gian $X$ có đến từ một ánh xạ từ $X$ vào một không gian các phẳng $k$ chiều không?
 2. Một phép đồng luân của ánh xạ làm gì với phân thớ?
 3. Nếu hai ánh xạ cho các phân thớ đẳng cấu, thì hai ánh xạ đó có đồng luân với nhau không?
 4. Trên $S^2$ và $S^3$ có bao nhiêu phân thớ với mỗi hạng?

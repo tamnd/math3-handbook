@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G11-characteristic-classes/01-classifying-spaces/exercises.md
-source_hash: "bb5ccc25"
+source_hash: "a18fa181"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Cho $n \geq 1$ và $\mathbf{e} = \mathbf{e}_{n+1}$. Đồng nhất $\mathbb{R}^n
 :::
 
 ::: exercise exr:clsp-hopf-cp {level=2}
-Cho $n \geq 1$ và $\mathbb{C}P^n = \operatorname{Gr}_1(\mathbb{C}^{n+1})$, và cho $p \colon S^{2n+1} \to \mathbb{C}P^n$ biến $z$ thành đường thẳng $\mathbb{C} z$.
+Cho $n \geq 1$, đặt $\mathbb{C}P^n = \operatorname{Gr}_1(\mathbb{C}^{n+1})$, và cho $p \colon S^{2n+1} \to \mathbb{C}P^n$ biến $z$ thành đường thẳng $\mathbb{C} z$.
 
 (a) Hãy chứng tỏ rằng $p$ là một phân thớ với thớ $S^1$.
 
@@ -140,4 +140,4 @@ Cho $1 \leq k < N$, và gọi $V_k(\mathbb{R}^N)$ là không gian các danh sác
 - Trên $S^1$ có hai phân thớ đường thực, nhưng $\mathbb{R}P^1$ có một vòng cho mỗi số nguyên. Vì sao chương này cần $\mathbb{R}P^\infty$ chứ không phải $\mathbb{R}P^1$?
 - Chương này chứng minh rằng mỗi đa tạp là một đáy tốt bằng các hình lập phương, không bằng một công cụ trơn. Một chứng minh bằng một hàm Morse sẽ cần những gì?
 
-*Dự án.* Hãy làm một dải giấy với một nửa vòng xoắn và một dải với hai nửa vòng xoắn, và vẽ một đoạn thẳng cắt ngang dải tại tám chỗ. Đặt mỗi dải quanh một đường tròn trên mặt bàn, và đọc các đoạn thẳng như các phương. Khi đi hết một vòng, phương này quay bao nhiêu lần? So sánh với @fig:clsp-mobius và với vòng của @eq:clsp-mobius-loop. Sau đó hãy cắt dải có một nửa vòng xoắn dọc theo đường tròn giữa của nó. Kết quả có phải là một dải Möbius không? Hãy đếm số nửa vòng xoắn của nó, và so sánh với @exr:clsp-square-line.
+*Dự án.* Hãy làm một dải giấy với một nửa vòng xoắn và một dải với hai nửa vòng xoắn, và vẽ tám đoạn thẳng cắt ngang dải tại tám chỗ. Đặt mỗi dải quanh một đường tròn trên mặt bàn, và đọc các đoạn thẳng như các phương. Khi đi hết một vòng, phương này quay bao nhiêu lần? So sánh với @fig:clsp-mobius và với vòng của @eq:clsp-mobius-loop. Sau đó hãy cắt dải có một nửa vòng xoắn dọc theo đường tròn giữa của nó. Kết quả có phải là một dải Möbius không? Hãy đếm số nửa vòng xoắn của nó, và so sánh với @exr:clsp-square-line.

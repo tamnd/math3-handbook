@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.32pt" height="105.56pt" viewBox="0 0 344.32 105.56">
 <!-- figure g11-clsp-gauss from figs/G11/g11-clsp-gauss.py, function gauss; fig:clsp-gauss -->
-<metadata id="m3-figure">{"name": "g11-clsp-gauss", "source": "figs/G11/g11-clsp-gauss.py", "function": "gauss", "labels": ["fig:clsp-gauss"], "sha256": "d748a64e6fc68793c5ad23532c43bf61afbec9035787bad93bd0e52ea9768a04", "alt": "Hai hình. Bên trái là một mặt cầu với một điểm x, một mũi tên cho pháp vectơ x tại điểm đó, một mảnh vuông của mặt phẳng tiếp xúc tại x, và một mảnh vuông song song đi qua tâm 0. Bên phải là hai đường tròn cạnh nhau với một trục thẳng đứng nét đứt ở giữa, tức là thiết diện của một mặt xuyến. Một điểm ở phía ngoài của đường tròn bên phải và một điểm ở phía trong của đường tròn bên trái có các mũi tên n song song và các tiếp tuyến song song."}</metadata>
+<metadata id="m3-figure">{"name": "g11-clsp-gauss", "source": "figs/G11/g11-clsp-gauss.py", "function": "gauss", "labels": ["fig:clsp-gauss"], "sha256": "d748a64e6fc68793c5ad23532c43bf61afbec9035787bad93bd0e52ea9768a04", "alt": "Hai hình. Bên trái là một mặt cầu với một điểm x, một mũi tên cho vectơ pháp tuyến x tại điểm đó, một mảnh vuông của mặt phẳng tiếp xúc tại x, và một mảnh vuông song song đi qua tâm 0. Bên phải là hai đường tròn cạnh nhau với một trục thẳng đứng nét đứt ở giữa, tức là thiết diện của một mặt xuyến. Một điểm ở phía ngoài của đường tròn bên phải và một điểm ở phía trong của đường tròn bên trái có các mũi tên n song song và các tiếp tuyến song song."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
