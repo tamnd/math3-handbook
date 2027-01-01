@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-lyct-swing-up.py in Vietnamese.
+alt:
+  c24-lyct-swing-up: "Các trục với góc theta từ 0 tới 2 pi theo chiều ngang và tốc độ theta' từ -2.2 tới 2.2 theo chiều đứng. Một đường cong nét đứt gồm hai vòm qua (0, 0) và (2 pi, 0), với độ cao 2 và -2 tại theta = pi, là tập E = 0. Một đường cong nét liền xuất phát tại chấm gần (3, 0), xoắn ra ngoài thành nhiều vòng quanh (pi, 0), và kết thúc tại (2 pi, 0), trạng thái đứng yên ở đỉnh."

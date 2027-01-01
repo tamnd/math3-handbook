@@ -1,7 +1,7 @@
 ---
 title: "Tiếp theo là gì"
 source: content/A18-noncommutative-rings/08-polynomial-identities/09-plyi-next.md
-source_hash: "e109faf1"
+source_hash: "edb711e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Theo @thm:plyi-kaplansky, một PI-đại số nguyên thủy là một đại s
 
 Bài toán Specht cho các đại số Lie còn mở. Trên một trường có đặc số $0$, mọi đa tạp các đại số Lie có một cơ sở hữu hạn của các đồng nhất thức của nó không? Một bài tổng quan, đăng dưới dạng bản thảo vào tháng 2 năm 2026 và sửa lại vào tháng 9 năm 2026, liệt kê câu hỏi này là còn mở [@drensky2026]; bài này chưa qua phản biện. Vào tháng 12 năm 2026, chúng tôi chưa biết câu trả lời nào.
 
-Với $n$ tổng quát, bậc nhỏ nhất của một đa thức tâm của $M_n(k)$ chưa được biết. Một đa thức tâm của $M_n(k)$ là một đa thức có các giá trị là ma trận vô hướng và không là một đồng nhất thức của $M_n(k)$. @thm:plyi-amitsur-levitzki cho bậc nhỏ nhất $2n$ của một đồng nhất thức. Về các đa thức tâm, Procesi viết rằng ngay cả các đa thức có bậc nhỏ nhất cũng chưa được biết trong trường hợp tổng quát [@procesi2014b]. Vào tháng 12 năm 2026, chúng tôi chưa biết câu trả lời nào.
+Với $n$ tổng quát, bậc nhỏ nhất của một đa thức tâm của $M_n(k)$ chưa được biết. Một đa thức tâm của $M_n(k)$ là một đa thức có hạng tử tự do bằng $0$, có các giá trị là ma trận vô hướng và không là một đồng nhất thức của $M_n(k)$. @thm:plyi-amitsur-levitzki cho bậc nhỏ nhất $2n$ của một đồng nhất thức. Về các đa thức tâm, Procesi viết rằng ngay cả các đa thức có bậc nhỏ nhất cũng chưa được biết trong trường hợp tổng quát [@procesi2014b]. Vào tháng 12 năm 2026, chúng tôi chưa biết câu trả lời nào.
 
 ::: check chk:plyi-next
 
