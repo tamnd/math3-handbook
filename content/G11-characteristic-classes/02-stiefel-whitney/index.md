@@ -5,7 +5,7 @@ title: Stiefel-Whitney classes
 A real vector bundle can be twisted in ways that no single fibre shows. The Möbius band turns over along its circle. The tangent bundle of $\mathbb{R}P^2$ has no section without a zero. This chapter measures such twists with cohomology classes. Each real bundle $E$ over $X$ gets classes $w_i(E) \in H^i(X; \mathbb{Z}/2)$, the Stiefel-Whitney classes, and the rule $w(E \oplus F) = w(E) \, w(F)$ makes them easy to compute. @fig:swhc-pascal shows the classes of the tangent bundles of the projective spaces as rows of Pascal's triangle modulo $2$.
 
 ::: figure fig:swhc-pascal {fig=g11-swhc-pascal width=0.9}
-Pascal's triangle modulo $2$, with a dark square for each odd binomial coefficient. Row $n + 1$ lists the coefficients of $w(T\mathbb{R}P^n) = (1 + a)^{n+1}$, cut off above degree $n$. The rows $n + 1 = 2, 4, 8$ have dark squares only at the two ends, so $w(T\mathbb{R}P^n) = 1$ for $n = 1, 3, 7$.
+Pascal's triangle modulo $2$, with a dark square for each odd binomial coefficient. Row $n + 1$ lists the coefficients of $w(T\mathbb{R}P^n) = (1 + a)^{n+1}$, cut off above degree $n$. The rows $n + 1 = 2, 4, 8, 16$ have dark squares only at the two ends, so $w(T\mathbb{R}P^n) = 1$ for $n = 1, 3, 7, 15$.
 :::
 
 The classes come from one construction. The lines in the fibres of $E$ form a space $P(E)$ over $X$, and the theorem of Leray and Hirsch computes its cohomology. The cohomology is free over $H^*(X)$, and one relation of degree $k$ defines the classes. The splitting principle then reduces each question to sums of line bundles, where the classes are products of classes of degree $1$.
