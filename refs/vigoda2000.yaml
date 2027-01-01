@@ -1,0 +1,12 @@
+key: vigoda2000
+type: article
+authors: [Eric Vigoda]
+title: Improved bounds for sampling colorings
+journal: Journal of Mathematical Physics
+volume: 41
+number: 3
+year: 2000
+pages: 1555-1569
+doi: 10.1063/1.533196
+open: false
+note: Proves fast mixing of a chain that recolours two-coloured components for q > 11Δ/6 colours.

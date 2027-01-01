@@ -1,0 +1,12 @@
+key: etessamiyannakakis2010
+type: article
+authors: [Kousha Etessami, Mihalis Yannakakis]
+title: On the complexity of Nash equilibria and other fixed points
+venue: SIAM Journal on Computing
+volume: "39"
+number: "6"
+pages: 2531-2597
+year: 2010
+doi: 10.1137/080720826
+open: false
+note: Known to us from its abstract. The abstract defines the class FIXP, shows that computing a Nash equilibrium of a game with three or more players is FIXP-complete, and that the piecewise linear fragment of FIXP equals PPAD.

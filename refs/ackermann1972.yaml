@@ -1,0 +1,11 @@
+key: ackermann1972
+type: article
+authors: [Jürgen Ackermann]
+title: Der Entwurf linearer Regelungssysteme im Zustandsraum
+journal: at - Automatisierungstechnik
+volume: 20
+year: 1972
+pages: 297-300
+doi: 10.1524/auto.1972.20.112.297
+open: false
+note: The design of linear control systems in the state space; the source of the formula of Section 4.2. Data checked in Crossref, which gives the journal under its present name.

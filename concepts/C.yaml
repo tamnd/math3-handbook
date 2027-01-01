@@ -8946,6 +8946,76 @@
   home: C23/03-structured-populations/08-popm-random-environment
   prerequisites: [kolmogorov-strong-law, jensen-inequality-measure]
   mathlib: none
+- id: final-size-equation
+  term:
+    en: final size equation
+    vi: phương trình quy mô cuối cùng
+  forms:
+    en: [final size equations]
+    vi: [các phương trình quy mô cuối cùng]
+  home: C23/04-sir-model/02-sirm-final-size
+  prerequisites: [sir-model, basic-reproduction-number]
+  mathlib: none
+- id: epidemic-overshoot
+  term:
+    en: epidemic overshoot
+    vi: sự vượt ngưỡng của dịch bệnh
+  forms:
+    en: [epidemic overshoots]
+    vi: [sự vượt ngưỡng]
+  home: C23/04-sir-model/02-sirm-final-size
+  prerequisites: [final-size-equation]
+  mathlib: none
+- id: age-of-infection-model
+  term:
+    en: age-of-infection model
+    vi: mô hình theo tuổi lây nhiễm
+  forms:
+    en: [age-of-infection models, age of infection model]
+    vi: [các mô hình theo tuổi lây nhiễm]
+  home: C23/04-sir-model/03-sirm-kermack-mckendrick
+  prerequisites: [sir-model, basic-reproduction-number]
+  mathlib: none
+- id: generation-interval
+  term:
+    en: generation interval
+    vi: khoảng thế hệ
+  forms:
+    en: [generation intervals]
+    vi: [các khoảng thế hệ]
+  home: C23/04-sir-model/04-sirm-growth-rate
+  prerequisites: [age-of-infection-model, renewal-equation]
+  mathlib: none
+- id: endemic-equilibrium
+  term:
+    en: endemic equilibrium
+    vi: điểm cân bằng lưu hành
+  forms:
+    en: [endemic equilibria]
+    vi: [các điểm cân bằng lưu hành]
+  home: C23/04-sir-model/05-sirm-endemic
+  prerequisites: [sir-model, lyapunov-function]
+  mathlib: none
+- id: next-generation-matrix
+  term:
+    en: next-generation matrix
+    vi: ma trận thế hệ kế tiếp
+  forms:
+    en: [next generation matrix, next-generation matrices, next generation matrices]
+    vi: [các ma trận thế hệ kế tiếp]
+  home: C23/04-sir-model/06-sirm-next-generation
+  prerequisites: [spectral-radius, irreducible-matrix, basic-reproduction-number, linearization]
+  mathlib: none
+- id: herd-immunity-threshold
+  term:
+    en: herd immunity threshold
+    vi: ngưỡng miễn dịch cộng đồng
+  forms:
+    en: [herd immunity thresholds]
+    vi: [các ngưỡng miễn dịch cộng đồng]
+  home: C23/04-sir-model/08-sirm-heterogeneity
+  prerequisites: [basic-reproduction-number, final-size-equation]
+  mathlib: none
 - id: work-normalized-variance
   term:
     en: work-normalized variance
@@ -10232,4 +10302,355 @@
     vi: [các ma trận Hankel khối]
   home: C24/03-observability/07-obsv-hankel
   prerequisites: [markov-parameters, rank-of-matrix]
+  mathlib: none
+- id: nondegenerate-bimatrix-game
+  term:
+    en: nondegenerate bimatrix game
+    vi: trò chơi hai ma trận không suy biến
+  forms:
+    en: [nondegenerate game, nondegenerate games, degenerate game]
+    vi: [trò chơi không suy biến, trò chơi suy biến]
+  home: C21/04-computing-equilibria/02-lmkh-supports
+  prerequisites: [bimatrix-game, best-response]
+  mathlib: none
+- id: support-enumeration
+  term:
+    en: support enumeration
+    vi: liệt kê giá
+  forms:
+    en: [enumeration of supports]
+    vi: [phép liệt kê giá]
+  home: C21/04-computing-equilibria/02-lmkh-supports
+  prerequisites: [nash-equilibrium, bimatrix-game]
+  mathlib: none
+- id: best-response-polytope
+  term:
+    en: best-response polytope
+    vi: đa diện phản ứng tốt nhất
+  forms:
+    en: [best-response polytopes]
+    vi: [các đa diện phản ứng tốt nhất]
+  home: C21/04-computing-equilibria/03-lmkh-polytopes
+  prerequisites: [bimatrix-game, polytope]
+  mathlib: none
+- id: completely-labeled-pair
+  term:
+    en: completely labeled pair
+    vi: cặp đủ nhãn
+  forms:
+    en: [completely labeled, completely labeled pairs]
+    vi: [đủ nhãn, các cặp đủ nhãn]
+  home: C21/04-computing-equilibria/03-lmkh-polytopes
+  prerequisites: [best-response-polytope, nash-equilibrium]
+  mathlib: none
+- id: lemke-howson-algorithm
+  term:
+    en: Lemke-Howson algorithm
+    vi: thuật toán Lemke-Howson
+  forms:
+    en: [Lemke-Howson, Lemke-Howson path]
+    vi: [đường Lemke-Howson]
+  home: C21/04-computing-equilibria/04-lmkh-algorithm
+  prerequisites: [completely-labeled-pair, nondegenerate-bimatrix-game, simplex-method]
+  mathlib: none
+- id: end-of-line-problem
+  term:
+    en: END-OF-LINE
+    vi: bài toán END-OF-LINE
+  forms:
+    en: [END-OF-LINE problem, end of a line]
+    vi: [END-OF-LINE]
+  home: C21/04-computing-equilibria/06-lmkh-ppad
+  prerequisites: []
+  mathlib: none
+- id: ppad
+  term:
+    en: PPAD
+    vi: lớp PPAD
+  forms:
+    en: [the class PPAD, PPAD-complete, PPAD-completeness]
+    vi: [PPAD, PPAD-đầy đủ]
+  home: C21/04-computing-equilibria/06-lmkh-ppad
+  prerequisites: [end-of-line-problem]
+  mathlib: none
+- id: epsilon-nash-equilibrium
+  term:
+    en: ε-Nash equilibrium
+    vi: ε-cân bằng Nash
+  forms:
+    en: [approximate Nash equilibrium, approximate equilibrium, ε-equilibrium, ε-Nash equilibria]
+    vi: [cân bằng Nash xấp xỉ, ε-cân bằng]
+  home: C21/04-computing-equilibria/07-lmkh-approximate
+  prerequisites: [nash-equilibrium]
+  mathlib: none
+# C24 Control Theory, Chapter 4 Stabilization and pole placement
+- id: extensive-game
+  term:
+    en: extensive game
+    vi: trò chơi dạng mở rộng
+  forms:
+    en: [extensive games, game tree, game trees, extensive-form game]
+    vi: [các trò chơi dạng mở rộng, cây trò chơi]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [rooted-tree, strategic-game]
+  mathlib: none
+- id: terminal-history
+  term:
+    en: terminal history
+    vi: lịch sử kết thúc
+  forms:
+    en: [terminal histories]
+    vi: [các lịch sử kết thúc]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: perfect-information-game
+  term:
+    en: game with perfect information
+    vi: trò chơi thông tin hoàn hảo
+  forms:
+    en: [games with perfect information]
+    vi: [các trò chơi thông tin hoàn hảo]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: subgame
+  term:
+    en: subgame
+    vi: trò chơi con
+  forms:
+    en: [subgames]
+    vi: [các trò chơi con]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: subgame-perfect-equilibrium
+  term:
+    en: subgame perfect equilibrium
+    vi: cân bằng hoàn hảo trò chơi con
+  forms:
+    en: [subgame perfect equilibria]
+    vi: [các cân bằng hoàn hảo trò chơi con]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame, nash-equilibrium]
+  mathlib: none
+- id: backward-induction
+  term:
+    en: backward induction
+    vi: quy nạp lùi
+  forms:
+    en: [method of backward induction]
+    vi: [phương pháp quy nạp lùi]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: one-shot-deviation-principle
+  term:
+    en: one-shot deviation principle
+    vi: nguyên lý lệch một bước
+  forms:
+    en: [principle of one-shot deviations]
+    vi: [nguyên lý về các độ lệch một bước]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: centipede-game
+  term:
+    en: centipede game
+    vi: trò chơi con rết
+  forms:
+    en: [centipede games]
+    vi: [các trò chơi con rết]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [backward-induction]
+  mathlib: none
+- id: ultimatum-game
+  term:
+    en: ultimatum game
+    vi: trò chơi tối hậu thư
+  forms:
+    en: [ultimatum games]
+    vi: [các trò chơi tối hậu thư]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: information-set-game
+  term:
+    en: information set of a game
+    vi: tập thông tin của trò chơi
+  forms:
+    en: [information sets of a game]
+    vi: [các tập thông tin của trò chơi]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [extensive-game, partition]
+  mathlib: none
+- id: perfect-recall
+  term:
+    en: perfect recall
+    vi: nhớ hoàn hảo
+  forms:
+    en: [player with perfect recall]
+    vi: [người chơi nhớ hoàn hảo]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [information-set-game]
+  mathlib: none
+- id: behavior-strategy
+  term:
+    en: behavior strategy
+    vi: chiến lược hành vi
+  forms:
+    en: [behavior strategies]
+    vi: [các chiến lược hành vi]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [information-set-game, mixed-extension]
+  mathlib: none
+- id: kuhn-behavior-theorem
+  term:
+    en: 'Kuhn''s theorem'
+    vi: định lý Kuhn
+  forms:
+    en: [theorem of Kuhn]
+    vi: [định lý của Kuhn]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [behavior-strategy, perfect-recall]
+  mathlib: none
+- id: sequence-form
+  term:
+    en: sequence form
+    vi: dạng dãy
+  forms:
+    en: [sequence form of a game]
+    vi: [dạng dãy của trò chơi]
+  home: C21/05-extensive-games/05-exgm-sequence-form
+  prerequisites: [realization-plan, linear-program]
+  mathlib: none
+- id: realization-plan
+  term:
+    en: realization plan
+    vi: kế hoạch hiện thực hóa
+  forms:
+    en: [realization plans]
+    vi: [các kế hoạch hiện thực hóa]
+  home: C21/05-extensive-games/05-exgm-sequence-form
+  prerequisites: [behavior-strategy, perfect-recall]
+  mathlib: none
+- id: alternating-offers-bargaining
+  term:
+    en: bargaining by alternating offers
+    vi: mặc cả bằng đề nghị luân phiên
+  forms:
+    en: [game of alternating offers]
+    vi: [trò chơi đề nghị luân phiên]
+  home: C21/05-extensive-games/06-exgm-bargaining
+  prerequisites: [subgame-perfect-equilibrium, one-shot-deviation-principle]
+  mathlib: none
+- id: perfect-equilibrium
+  term:
+    en: perfect equilibrium
+    vi: cân bằng hoàn hảo
+  forms:
+    en: [perfect equilibria, trembling-hand perfect equilibrium]
+    vi: [các cân bằng hoàn hảo, cân bằng hoàn hảo bàn tay run]
+  home: C21/05-extensive-games/07-exgm-perfect
+  prerequisites: [nash-equilibrium, weakly-dominated-strategy]
+  mathlib: none
+- id: sequential-equilibrium
+  term:
+    en: sequential equilibrium
+    vi: cân bằng tuần tự
+  forms:
+    en: [sequential equilibria]
+    vi: [các cân bằng tuần tự]
+  home: C21/05-extensive-games/07-exgm-perfect
+  prerequisites: [behavior-strategy, conditional-probability, perfect-equilibrium]
+  mathlib: none
+- id: pole-placement
+  term:
+    en: pole placement
+    vi: phép đặt cực điểm
+  forms:
+    en: [pole assignment]
+    vi: [đặt cực điểm]
+  home: C24/04-stabilization/02-stbz-ackermann
+  prerequisites: [state-feedback, controllability, characteristic-polynomial]
+  mathlib: none
+- id: ackermann-formula
+  term:
+    en: Ackermann's formula
+    vi: công thức Ackermann
+  forms:
+    en: [Ackermann formula]
+    vi: []
+  home: C24/04-stabilization/02-stbz-ackermann
+  prerequisites: [pole-placement, controller-canonical-form, characteristic-polynomial]
+  mathlib: none
+- id: heymann-lemma
+  term:
+    en: Heymann's lemma
+    vi: bổ đề Heymann
+  forms:
+    en: [lemma of Heymann]
+    vi: []
+  home: C24/04-stabilization/03-stbz-pole-placement
+  prerequisites: [controllability, pole-placement]
+  mathlib: none
+- id: stabilizability
+  term:
+    en: stabilizability
+    vi: tính ổn định hóa được
+  forms:
+    en: [stabilizable]
+    vi: [ổn định hóa được]
+  home: C24/04-stabilization/04-stbz-stabilizable
+  prerequisites: [hurwitz-matrix, kalman-decomposition, hautus-test]
+  mathlib: none
+- id: luenberger-observer
+  term:
+    en: Luenberger observer
+    vi: bộ quan sát Luenberger
+  forms:
+    en: [Luenberger observers]
+    vi: [các bộ quan sát Luenberger]
+  home: C24/04-stabilization/05-stbz-observer
+  prerequisites: [observability, detectability, hurwitz-matrix]
+  mathlib: none
+- id: separation-principle
+  term:
+    en: separation principle
+    vi: nguyên lý tách
+  forms:
+    en: []
+    vi: []
+  home: C24/04-stabilization/05-stbz-observer
+  prerequisites: [luenberger-observer, pole-placement]
+  mathlib: none
+- id: dynamic-output-feedback
+  term:
+    en: dynamic output feedback
+    vi: phản hồi đầu ra động
+  forms:
+    en: []
+    vi: []
+  home: C24/04-stabilization/05-stbz-observer
+  prerequisites: [luenberger-observer, stabilizability, detectability]
+  mathlib: none
+- id: static-output-feedback
+  term:
+    en: static output feedback
+    vi: phản hồi đầu ra tĩnh
+  forms:
+    en: []
+    vi: []
+  home: C24/04-stabilization/06-stbz-static
+  prerequisites: [state-feedback, hurwitz-polynomial]
+  mathlib: none
+- id: integral-action
+  term:
+    en: integral action
+    vi: tác động tích phân
+  forms:
+    en: []
+    vi: []
+  home: C24/04-stabilization/07-stbz-nonlinear
+  prerequisites: [integral-control, stabilizability, hautus-test]
   mathlib: none

@@ -100,7 +100,7 @@ For $n = 10$ the same steps end with $10 = 3^2 + 1^2$, which is true. So the the
 @fig:fnpl-orders shows all orders up to $40$. The prime powers have planes. The theorem excludes seven orders. For $10$ the computer search of @sec:fnpl-ten shows that no plane exists. For the twelve orders $12, 15, 18, 20, 24, 26, 28, 34, 35, 36, 39, 40$ nobody knew on 2026-12-31 whether a plane exists. @sec:fnpl-small returns to these open questions.
 
 ::: figure fig:fnpl-orders {fig=g25-fnpl-orders width=0.95}
-The orders $2$ to $40$. A filled square is a prime power, and its plane is $\mathbf{P}^2(\mathbb{F}_q)$. A cross marks an order that the theorem of Bruck and Ryser excludes. The order $10$, with a ring, is excluded by a computer search. The white squares are the orders for which the question is open.
+The orders $2$ to $40$. A filled square is a prime power, and its plane is $\mathbf{P}^2(\mathbb{F}_q)$. A cross marks an order that the theorem of Bruck and Ryser excludes. The order $10$, with a ring, is excluded by a computer search. The white squares are the orders for which the question was open on 2026-12-31.
 :::
 
 ::: check chk:fnpl-bruck-ryser

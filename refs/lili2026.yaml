@@ -1,0 +1,8 @@
+key: lili2026
+type: preprint
+authors: [Dongchen Li, Hanyu Li]
+title: A simple algorithm breaking the 1/3 barrier for approximate Nash equilibria in bimatrix games
+year: 2026
+arxiv: "2610.05317"
+open: true
+note: Known to us from its abstract on arXiv, version 1 of 4 October 2026, which claims a polynomial algorithm for an approximate Nash equilibrium with about 0.30954 + delta. Not refereed when we read it, and we did not check the proof.

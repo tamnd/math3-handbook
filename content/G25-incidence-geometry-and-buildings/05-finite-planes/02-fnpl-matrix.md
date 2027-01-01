@@ -47,10 +47,10 @@ In @ex:fnpl-seven let $g(x) = 2x$ modulo $7$. It maps $L_i = \{i, i + 1, i + 3\}
 
 ## Polarities
 
-A polarity of a plane $\Pi$ is a map $\pi$ that sends each point to a line and each line to a point, such that $P \in L$ exactly when $\pi(L) \in \pi(P)$. Also $\pi(\pi(X)) = X$ must hold for each point and each line $X$. So $\pi$ is a bijection from the points onto the lines, in both directions at once, that reverses incidence and has order $2$. A point $P$ is an **absolute point** of $\pi$ if $P \in \pi(P)$.
+A polarity of a plane $\Pi$ is a map $\pi$ that sends each point to a line and each line to a point, such that $P \in L$ exactly when $\pi(L) \in \pi(P)$. Also $\pi(\pi(X)) = X$ must hold for each point and each line $X$. So $\pi$ is a bijection from the points onto the lines, in both directions at once, that reverses incidence and has order $2$. A point $P$ is an **absolute point** of $\pi$ if $P \in \pi(P)$. A polarity of the projective space $\mathbf{P}^2(F)$ as in @def:fprj-correlation is, on the points and lines, a polarity in this sense, and it has the same absolute points.
 
 ::: example ex:fnpl-standard-polarity (The polarity of the dot product)
-In $\mathbf{P}^2(F)$ write $x \cdot y = x_1 y_1 + x_2 y_2 + x_3 y_3$. Let $\pi$ map the point $[x]$ to the line $x^\perp = \{ [y] : x \cdot y = 0 \}$, and the line $u^\perp$ to the point $[u]$. Then $[x] \in u^\perp$ and $[u] \in x^\perp$ are the same condition $x \cdot u = 0$, and $\pi(\pi(X)) = X$. So $\pi$ is a polarity. A point $[x]$ is absolute exactly when $x_1^2 + x_2^2 + x_3^2 = 0$. Over $\mathbb{F}_3$ each square is $0$ or $1$, so the sum is $0$ only when all three $x_i$ are different from $0$. This gives the four absolute points
+In $\mathbf{P}^2(F)$ write $x \cdot y = x_1 y_1 + x_2 y_2 + x_3 y_3$. Let $\pi$ map the point $[x]$ to the line $x^\perp = \{ [y] : x \cdot y = 0 \}$, and the line $u^\perp$ to the point $[u]$. Then $[x] \in u^\perp$ and $[u] \in x^\perp$ are the same condition $x \cdot u = 0$, and $\pi(\pi(X)) = X$. So $\pi$ is a polarity. A point $[x]$ is absolute exactly when $x_1^2 + x_2^2 + x_3^2 = 0$. Over $\mathbb{F}_3$ each square is $0$ or $1$, so for $x \ne 0$ the sum is $0$ exactly when all three $x_i$ are different from $0$. This gives the four absolute points
 $$ [1 : 1 : 1], \quad [1 : 1 : 2], \quad [1 : 2 : 1], \quad [1 : 2 : 2] . $$
 :::
 
@@ -74,9 +74,9 @@ $$ a = \operatorname{tr} A = n + 1 + (r - s) \sqrt{n} . $$ {#eq:fnpl-trace}
 If $n$ is not a square, then $\sqrt{n}$ is irrational. If $r \ne s$, then @eq:fnpl-trace gives $\sqrt{n} = (a - n - 1)/(r - s)$, a rational number. So $r = s$, and $a = n + 1$. If $n = m^2$, then @eq:fnpl-trace gives $a = m^2 + 1 + (r - s) m$, and $a \equiv 1 \pmod m$. A plane has $n \ge 2$, so $m \ge 2$, and $1$ is not divisible by $m$. So $a \ne 0$.
 :::
 
-The proof gives more. The eigenvalues of $A$ are known, but not how many of them are $\sqrt{n}$, and this is the freedom in a square order.
+The proof gives more. If $n$ is not a square, then $r = s = n(n + 1)/2$, and all eigenvalues of $A$ are known. If $n = m^2$, the proof gives only $r - s = (a - n - 1)/m$, and this is the freedom in a square order.
 
-Moorhouse states part 1 as Theorem 10.10 of his notes [@moorhouse2007]. He adds a fact on the position of the $n + 1$ points. They form a line if $n$ is even. If $n$ is odd, they form an oval, a set of $n + 1$ points with no three on a line (@def:fnpl-arc). @exr:fnpl-polarity-odd and @exr:fnpl-polarity-even prove this fact. Alexeev and Mixon give the steps of this proof and attribute them to Baer's paper of 1946 on polarities [@alexeevmixon2025, Section 5].
+Moorhouse states part 1 as Theorem 10.10 of his notes [@moorhouse2007]. He adds a fact on the position of the $n + 1$ points. They form a line if $n$ is even. If $n$ is odd, they form an oval, a set of $n + 1$ points with no three on a line (@def:fnpl-arc). @exr:fnpl-polarity-odd and @exr:fnpl-polarity-even prove this fact. Alexeev and Mixon give the steps of this proof and attribute them to two papers of Baer, of 1945 and 1946 [@alexeevmixon2025, Section 5].
 
 ::: example ex:fnpl-absolute-counts (Absolute points in square orders)
 For $q = 4$ the polarity of @ex:fnpl-standard-polarity has the absolute points with $x_1^2 + x_2^2 + x_3^2 = (x_1 + x_2 + x_3)^2 = 0$, since $1 + 1 = 0$. These are the $5$ points of the line $x_1 + x_2 + x_3 = 0$, and $5 \equiv 1 \pmod 2$. Now let $q = s^2$, and let $\pi$ map the point $[x]$ to the line with the coordinates $(x_1^s, x_2^s, x_3^s)$, and the line with the coordinates $u$ to the point $[u_1^s : u_2^s : u_3^s]$. Since $(y + z)^s = y^s + z^s$ and $x^{s^2} = x$ in $\mathbb{F}_q$, this is also a polarity. The program counts its absolute points: $9$ for $q = 4$ and $28$ for $q = 9$. Both are $1$ more than a multiple of $s$, and @exr:fnpl-unital explains the numbers $9 = 2^3 + 1$ and $28 = 3^3 + 1$.

@@ -12,7 +12,7 @@ STEP = 0.3
 # (year, words, level): each label stands to the right of the top of its stem.
 # In the group 1973 to 1989 a stem further right is lower, so that no stem meets a label.
 UP = [(1949, "Bruck, Ryser", 1), (1973, "weight 15", 5), (1974, "Carter: weight 16, in part", 4),
-      (1983, "weight 12", 3), (1985, "weight 16", 2), (1989, "weight 19", 1), (2011, "Roy: all cases", 1)]
+      (1983, "weight 12", 3), (1985, "weight 16", 2), (1989, "weight 19", 1), (2011, "Roy: second search", 1)]
 GROUP = [e for e in UP if 1970 < e[0] < 1990]
 assert all(GROUP[i][2] > GROUP[i + 1][2] for i in range(len(GROUP) - 1))
 # (year, words, level): each label stands to the left of its stem, below the axis.
@@ -21,7 +21,7 @@ assert all(X0 < y < X1 for y, _, _ in UP + DOWN)
 assert max(h for y, _, h in DOWN if y == 2020) < max(h for y, _, h in DOWN if y == 2021)
 
 ALT = ("A time axis from 1945 to 2025 with ticks every ten years. Above it: 1949 Bruck and Ryser, 1973 weight 15, "
-       "1974 Carter with part of weight 16, 1983 weight 12, 1985 weight 16, 1989 weight 19, 2011 Roy with all cases. "
+       "1974 Carter with part of weight 16, 1983 weight 12, 1985 weight 16, 1989 weight 19, 2011 the second search of Roy. "
        "Below it: in 2020 the hyperovals, weight 15 and weight 16, and in 2021 weight 19.")
 
 K = 0.1

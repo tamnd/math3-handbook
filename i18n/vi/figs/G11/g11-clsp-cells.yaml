@@ -1,0 +1,3 @@
+# The labels of figs/G11/g11-clsp-cells.py in Vietnamese.
+alt:
+  g11-clsp-cells: "Sáu mẫu nhỏ cỡ 2 nhân 4 xếp thành một hàng, cho các ký hiệu (1,2), (1,3), (2,3), (1,4), (2,4) và (3,4). Mỗi mẫu có một số 1 trong mỗi hàng, các dấu sao cho các phần tử tự do và các số 0 ở những chỗ còn lại. Ký hiệu nằm trên mỗi mẫu, và số chiều, từ 0 đến 4, nằm dưới mẫu đó. Mẫu thứ ba cao hơn một chút và mẫu thứ tư thấp hơn một chút. Các đoạn thẳng nối các mẫu (1,2) và (1,3), (1,3) và (2,3), (1,3) và (1,4), (2,3) và (2,4), (1,4) và (2,4), và (2,4) và (3,4)."
