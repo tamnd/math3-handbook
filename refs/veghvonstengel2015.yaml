@@ -1,0 +1,13 @@
+key: veghvonstengel2015
+type: article
+authors: [László A. Végh, Bernhard von Stengel]
+title: Oriented Euler complexes and signed perfect matchings
+venue: Mathematical Programming
+volume: "150"
+number: "1"
+pages: 153-178
+year: 2015
+doi: 10.1007/s10107-014-0770-4
+arxiv: "1210.4694"
+open: true
+note: Read in full in the arXiv version 2 of April 2014. Gives the sign of a completely labeled vertex pair as the sign of a determinant, proves that the two ends of a path of complementary pivots have opposite signs, and credits the index of equilibria to Shapley (1974).

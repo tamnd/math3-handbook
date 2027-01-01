@@ -1,0 +1,11 @@
+key: athreyaney1978
+type: article
+authors: [Krishna B. Athreya, Peter Ney]
+title: A new approach to the limit theory of recurrent Markov chains
+journal: Transactions of the American Mathematical Society
+volume: 245
+year: 1978
+pages: 493-501
+doi: 10.1090/s0002-9947-1978-0511425-0
+open: false
+note: Regeneration times for a recurrent chain on a general space, found independently of Nummelin according to Meyn and Tweedie (meyntweedie1993, Section 5.6). Roberts and Rosenthal (robertsrosenthal2004, Section 4.2) build their coupling on this splitting.
