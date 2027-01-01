@@ -8281,6 +8281,20 @@ Terms that the plan homes, by chapter:
 | 12 | Borcherds algebra; imaginary simple root; moonshine module; McKay-Thompson series | đại số Borcherds; nghiệm đơn ảo; môđun moonshine; chuỗi McKay-Thompson |
 | 12 | monstrous moonshine; monster Lie algebra; umbral moonshine | moonshine quái vật; đại số Lie quái vật; moonshine umbral |
 
+A20 Chapter 7 (the Weyl-Kac character formula) chose these words. The registry gives công thức đặc trưng Weyl-Kac, đồng nhất thức mẫu thức, định lý Gabber-Kac, sự chuyên biệt hóa chính, hệ thức Serre, đại số Lie tự do and đặc trưng hình thức. The standard invariant form of Chapter 3 is always dạng bất biến chuẩn, as in the row of Chapter 3 above, because dạng chuẩn is a normal form. In a history, "Kac stated the formula" is "Kac phát biểu công thức", because "chỉ phát biểu" marks a theorem that this book does not prove.
+
+| English | Vietnamese |
+|---|---|
+| formal sum; support; locally finite (family) | tổng hình thức; giá; hữu hạn địa phương |
+| radical (the ideal $\mathfrak{r}$ of Chapter 2); Serre elements | căn; các phần tử Serre |
+| Bernstein-Gelfand-Gelfand resolution; homology of $\mathfrak{n}_-$ with coefficients in $L$ | giải thức Bernstein-Gelfand-Gelfand; đồng điều của $\mathfrak{n}_-$ với hệ số trong $L$ |
+| chains; boundary (operator) | các xích; toán tử bờ |
+| depth (of a weight); transpose (of a matrix); constant term | độ sâu; ma trận chuyển vị; số hạng hằng |
+| basic module; partitions of $k$ into odd parts | môđun cơ bản; các phân hoạch của $k$ thành các phần lẻ |
+| maximal choice (of Mathieu) | lựa chọn cực đại |
+| Schubert variety; Demazure character formula; vanishing theorem | đa tạp Schubert; công thức đặc trưng Demazure; định lý triệt tiêu |
+| truncated identity; well-ordered support | đồng nhất thức cắt cụt; giá được sắp thứ tự tốt |
+
 ### 5.65 Dimension and continua (G27)
 
 These words were decided from the plan (docs/plan/102_g27.md) and compared with the registry and with the Vietnamese pages of G5, G1 and N3. They hold for the whole volume. The words of those volumes stay: phủ mở (open cover), số Lebesgue (Lebesgue number), tập Cantor (Cantor set), khối lập phương Hilbert (Hilbert cube), khối lập phương Cantor (Cantor cube), ε-xích (ε-chain), điểm cắt (cut point), đường cong sin của nhà tôpô (topologist's sine curve), hoàn toàn không liên thông (totally disconnected), không gian Baire (Baire space), tập gầy (meagre set), không gian Ba Lan (Polish space), nhóm tôpô (topological group), đa tạp tôpô (topological manifold), không gian paracompact (paracompact space), họ hữu hạn địa phương (locally finite family), σ-hữu hạn địa phương (σ-locally finite), phân hoạch đơn vị (partition of unity), compact hóa một điểm (one-point compactification), compact hóa Stone-Čech (Stone-Čech compactification), phức đơn hình (simplicial complex), phép chia trọng tâm (barycentric subdivision), sao mở (open star), phép co rút lên một không gian con (retraction), phép co rút biến dạng (deformation retraction), không gian co rút được (contractible space), tính chất điểm bất động (fixed point property), định lý bất biến miền (invariance of domain), giới hạn thuận (direct limit), trụ ánh xạ (mapping cylinder), nón trên một không gian (cone on a space) and tính chất mở rộng đồng luân (homotopy extension property). The back matter of G5 already writes bông tai Hawaii (Hawaiian earring) and giả cung (pseudo-arc), and G27 keeps both.
