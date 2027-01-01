@@ -48,12 +48,12 @@ Theo phần 1, $(x + y)^3 = x^3 + [3]_q \, x^2 y + [3]_q \, x y^2 + y^3$, vì $\
 
 ## Từ và diện tích
 
-Ta khai triển $(x + y)^n$ mà không gộp các số hạng. Mỗi từ $w$ có $i$ chữ cái $x$ và $n - i$ chữ cái $y$ xuất hiện đúng một lần. Một bước $y x \to q x y$ giảm đi một số $\operatorname{inv}(w)$ các cặp trong đó một chữ $y$ đứng trước một chữ $x$. Vậy $w = q^{\operatorname{inv}(w)} x^i y^{n-i}$. Trong mặt phẳng lượng tử trên trường $\mathbb{Q}(q)$ các hàm hữu tỉ, các $x^i y^{n-i}$ độc lập tuyến tính, và phần 1 cho
+Ta khai triển $(x + y)^n$ mà không gộp các số hạng. Mỗi từ $w$ có $i$ chữ cái $x$ và $n - i$ chữ cái $y$ xuất hiện đúng một lần. Một bước $y x \to q x y$ làm số $\operatorname{inv}(w)$ các cặp trong đó một chữ $y$ đứng trước một chữ $x$ giảm đi $1$. Vậy $w = q^{\operatorname{inv}(w)} x^i y^{n-i}$. Trong mặt phẳng lượng tử trên trường $\mathbb{Q}(q)$ các hàm hữu tỉ, các $x^i y^{n-i}$ độc lập tuyến tính, và phần 1 cho
 $$ \binom{n}{i}_{q} = \sum_{w} q^{\operatorname{inv}(w)} , $$ {#eq:skpl-gauss-words}
 trong đó tổng lấy trên mọi từ có $i$ chữ cái $x$ và $n - i$ chữ cái $y$. Ta vẽ $w$ như một đường đi gồm các bước đơn vị, $x$ sang phải và $y$ đi lên. Khi đó $\operatorname{inv}(w)$ là số ô vuông đơn vị nằm giữa đường đi này và đường đi $x^i y^{n-i}$, như trong @fig:skpl-lattice.
 
 ::: figure fig:skpl-lattice {fig=a18-skpl-lattice width=0.7}
-Từ $w = y x x y x y$ vẽ như một đường đi, $x$ sang phải và $y$ đi lên. $4$ ô vuông tô đậm nằm giữa $w$ và $x^3 y^3$, và $w = q^4 x^3 y^3$.
+Từ $w = y x x y x y$ vẽ như một đường đi, $x$ sang phải và $y$ đi lên. Có $4$ ô vuông tô đậm nằm giữa $w$ và $x^3 y^3$, và $w = q^4 x^3 y^3$.
 :::
 
 ::: check chk:skpl-binomial

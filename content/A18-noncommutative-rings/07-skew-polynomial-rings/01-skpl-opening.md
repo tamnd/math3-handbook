@@ -28,7 +28,7 @@ The variable $x$ moves past $r$ to the right and leaves $\sigma(r) x$ and a corr
 
 Let $x$ now be the operator of multiplication by $s$, and let $y = H$. Then $y x f = H(s f) = q s \, f(q s) = q x y f$ for every $f$, so $y x = q x y$. With this rule, $(x + y)^2 = x^2 + x y + y x + y^2 = x^2 + (1 + q) \, x y + y^2$. For $q = -1$ the middle term is $0$, and $(x + y)^2 = x^2 + y^2$. For $q = 1$ we get the usual binomial formula.
 
-In @sec:skpl-quantum-plane we build the ring in which $y x = q x y$ is the only rule, the quantum plane. Its center depends on whether some power of $q$ is $1$, and so does the binomial formula of @sec:skpl-binomial.
+In @sec:skpl-quantum-plane we build the ring in which $y x = q x y$ is the only rule, the quantum plane. Its center depends on whether some positive power of $q$ is $1$, and so does the binomial formula of @sec:skpl-binomial.
 
 ::: check chk:skpl-opening
 

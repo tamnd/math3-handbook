@@ -19,7 +19,7 @@ reviewed_by: ""
 | Ký hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $R[x; \sigma, \delta]$ | vành đa thức xoắn | @sec:skpl-construction |
-| $L_n$ | tập các hệ số dẫn đầu bậc $n$ của một iđêan, cùng với $0$ | @sec:skpl-hilbert |
+| $L_n$ | tập các hệ số cao nhất bậc $n$ của một iđêan, cùng với $0$ | @sec:skpl-hilbert |
 | $k_q[x, y]$ | mặt phẳng lượng tử | @sec:skpl-quantum-plane |
 | $k_q[x^{\pm 1}, y^{\pm 1}]$ | hình xuyến lượng tử | @sec:skpl-quantum-plane |
 | $\binom{n}{i}_{q}$ | hệ số nhị thức Gauss | @sec:skpl-binomial |

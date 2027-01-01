@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A18-noncommutative-rings/07-skew-polynomial-rings/solutions.md
-source_hash: "611a0e68"
+source_hash: "9fa87602"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,12 +24,12 @@ reviewed_by: ""
 
 1. $(x - i)(x - i) = x^2 - x i - i x - 1 = x^2 + i x - i x - 1 = x^2 - 1$, vì $x i = -i x$. Vậy $q = x - i$ và $r = 1$.
 2. Có. Với $g \in S$ và $r \in K$, ta có $g t \cdot r = g \sigma(r) t \in S t$, và $t \sum_i r_i t^i = \bigl( \sum_i \sigma(r_i) t^i \bigr) t \in S t$. Vậy $S t$ đóng với phép nhân bên phải với $K$ và với $t$. Nó không bằng $t S$, vì $s t \notin t S$, như trong đoạn văn sau @prop:skpl-division.
-3. Trong $(\mathbb{Z}/4)[x]$, cho $f = 2$ và $g = 2 x + 1$. Khi đó $2 g = 4 x + 2 = 2$, nên $f = 2 g + 0 = 0 \cdot g + 2$. Đây là hai phép chia khác nhau với các số dư bậc $< 1$. Chứng minh tính duy nhất không dùng được vì hệ số dẫn đầu $2$ là một ước của không, và $\deg(2 g) = 0 < \deg g$.
+3. Trong $(\mathbb{Z}/4)[x]$, cho $f = 2$ và $g = 2 x + 1$. Khi đó $2 g = 4 x + 2 = 2$, nên $f = 2 g + 0 = 0 \cdot g + 2$. Đây là hai phép chia khác nhau với các số dư bậc $< 1$. Chứng minh tính duy nhất không dùng được vì hệ số cao nhất $2$ là một ước của không, và $\deg(2 g) = 0 < \deg g$.
 :::
 
 ::: answer chk:skpl-hilbert
 
-1. Không có $0$, tập này không đóng với phép cộng. Nếu $a \neq 0$ thuộc tập này, thì $-a$ cũng vậy, nhưng $a + (-a) = 0$ không là một hệ số dẫn đầu.
+1. Không có $0$, tập này không đóng với phép cộng. Nếu $a \neq 0$ thuộc tập này, thì $-a$ cũng vậy, nhưng $a + (-a) = 0$ không là một hệ số cao nhất.
 2. $I$ gồm các phần tử $2 a + x^2 b$ với $a, b \in \mathbb{Z}[x]$. Một phần tử bậc $\leq 1$ có $b = 0$, nên các hệ số của nó là số chẵn. Do đó $L_0 = L_1 = 2 \mathbb{Z}$, và $L_n = \mathbb{Z}$ với $n \geq 2$, vì $x^n \in I$.
 :::
 
@@ -80,7 +80,7 @@ và phép nhân bên trái với $\sigma(r)^{-1}$ cho $\delta(r^{-1}) = -\sigma(
 ::: solution exr:skpl-shift-domain
 Với $n = 1$, quy tắc là $x f(y) = \sigma(f) x = f(y + 1) x$. Nếu $x^{n-1} f(y) = f(y + n - 1) x^{n-1}$, thì $x^n f(y) = x \, f(y + n - 1) x^{n-1} = f(y + n) x^n$. Ánh xạ $\sigma$ là một tự đẳng cấu với nghịch đảo $f(y) \mapsto f(y - 1)$, và $k[y]$ là một miền, nên vành này là một miền theo @prop:skpl-domain.
 
-Phần tử $x^n$ giao hoán với $x$ và với $k$. Nó giao hoán với $y$ khi và chỉ khi $(y + n) x^n = y x^n$, tức là khi và chỉ khi $n \cdot 1 = 0$ trong $k$. Khi đó nó giao hoán với mọi phần tử của $k[y]$ và với $x$, và các phần tử này sinh ra vành. Vậy $x^n$ thuộc tâm khi và chỉ khi $p \mid n$. Trong đặc số $0$, không có $x^n$ nào với $n \geq 1$ thuộc tâm. `TestShiftAndDomain` kiểm tra quy tắc $x y = (y + 1) x$ và công thức bậc trên các phần tử ngẫu nhiên.
+Phần tử $x^n$ giao hoán với $x$ và với $k$. Nó giao hoán với $y$ khi và chỉ khi $(y + n) x^n = y x^n$, tức là khi và chỉ khi $n \cdot 1 = 0$ trong $k$. Khi đó nó giao hoán với mọi phần tử của $k[y]$ và với $x$, và $k[y]$ cùng với $x$ sinh ra vành. Vậy $x^n$ thuộc tâm khi và chỉ khi $p \mid n$. Trong đặc số $0$, không có $x^n$ nào với $n \geq 1$ thuộc tâm. `TestShiftAndDomain` kiểm tra quy tắc $x y = (y + 1) x$ và công thức bậc trên các phần tử ngẫu nhiên.
 :::
 
 ::: solution exr:skpl-minus-one-square
@@ -93,14 +93,14 @@ Với quy tắc: $(x + y)^2 = x^2 + x y + y x + y^2 = x^2 + y^2$, vì $y x = -x 
 
 1. Ánh xạ này cộng tính. Với $r, u \in R$,
 $$ \begin{aligned} \sigma(r) \delta(u) + \delta(r) u &= \sigma(r) a u - \sigma(r) \sigma(u) a + a r u - \sigma(r) a u \\ &= a r u - \sigma(r u) a = \delta(r u) . \end{aligned} $$
-2. $x' r = x r - a r = \sigma(r) x + a r - \sigma(r) a - a r = \sigma(r) (x - a) = \sigma(r) x'$. Theo phần 1 của @prop:skpl-domain, $x'^n$ có bậc $n$ và hệ số dẫn đầu $1$. Vậy một tổng $\sum_{i \leq n} r_i x'^i$ với $r_n \neq 0$ có bậc $n$ và khác $0$, và các $x'^i$ độc lập tuyến tính trên $R$. Mọi $f$ đều là một tổ hợp của chúng, bằng quy nạp theo bậc: nếu $f$ có bậc $n$ và hệ số dẫn đầu $r$, thì $f - r x'^n$ bằng $0$ hoặc có bậc $< n$. Vậy $S$, với $x'$, thỏa mãn @def:skpl-skew-polynomial-ring cho $\sigma$ và $\delta = 0$, và $S$ là $R[x'; \sigma]$. Theo phần 3 của @prop:skpl-existence, nó đẳng cấu với mọi vành $R[x; \sigma]$ khác.
+2. $x' r = x r - a r = \sigma(r) x + a r - \sigma(r) a - a r = \sigma(r) (x - a) = \sigma(r) x'$. Theo phần 1 của @prop:skpl-domain, $x'^n$ có bậc $n$ và hệ số cao nhất $1$. Vậy một tổng $\sum_{i \leq n} r_i x'^i$ với $r_n \neq 0$ có bậc $n$ và khác $0$, và các $x'^i$ độc lập tuyến tính trên $R$. Mọi $f$ đều là một tổ hợp của chúng, bằng quy nạp theo bậc: nếu $f$ có bậc $n$ và hệ số cao nhất $r$, thì $f - r x'^n$ bằng $0$ hoặc có bậc $< n$. Vậy $S$, với $x'$, thỏa mãn @def:skpl-skew-polynomial-ring cho $\sigma$ và $\delta = 0$, và $S$ là $R[x'; \sigma]$. Theo phần 3 của @prop:skpl-existence, nó đẳng cấu với mọi vành $R[x; \sigma]$ khác.
 
 `TestInnerChange` kiểm tra $(x - a) r = \sigma(r)(x - a)$ với $\sigma(t) = 2 t$ và $a = t + 1$, và kiểm tra rằng $x + a$ không thỏa mãn đẳng thức này.
 :::
 
 ::: solution exr:skpl-conj-centre
 
-1. Cho $f = \sum_j c_j x^j$. Với $z \in \mathbb{C}$, ta có $x^j z = \sigma^j(z) x^j$, nên $z f - f z = \sum_j c_j \bigl( z - \sigma^j(z) \bigr) x^j$. Với $z = i$, đây là $\sum_{j \text{ lẻ}} 2 i \, c_j x^j$. Tiếp theo, $x f - f x = \sum_j (\bar c_j - c_j) x^{j+1}$. Vậy $f$ thuộc tâm khi và chỉ khi $c_j = 0$ với $j$ lẻ và mọi $c_j$ đều là số thực. Các $f$ này giao hoán với $\mathbb{C}$ và $x$, và các phần tử này sinh ra $S$, vì $x^2 z = z x^2$. Vậy tâm là $\mathbb{R}[x^2]$.
+1. Cho $f = \sum_j c_j x^j$. Với $z \in \mathbb{C}$, ta có $x^j z = \sigma^j(z) x^j$, nên $z f - f z = \sum_j c_j \bigl( z - \sigma^j(z) \bigr) x^j$. Với $z = i$, đây là $\sum_{j \text{ lẻ}} 2 i \, c_j x^j$. Tiếp theo, $x f - f x = \sum_j (\bar c_j - c_j) x^{j+1}$. Vậy $f$ thuộc tâm khi và chỉ khi $c_j = 0$ với $j$ lẻ và mọi $c_j$ đều là số thực. Các $f$ này giao hoán với $\mathbb{C}$, vì $x^2 z = z x^2$, và với $x$, vì các $c_j$ là số thực. Hơn nữa, $\mathbb{C}$ và $x$ sinh ra $S$. Vậy tâm là $\mathbb{R}[x^2]$.
 2. Phần tử $x^2 + 1$ thuộc tâm, nên $S (x^2 + 1)$ là một iđêan hai phía. Theo phần 1 của @prop:skpl-division, mọi $f$ đều bằng $q (x^2 + 1) + r$ với một $r = c_0 + c_1 x$ duy nhất. Vậy $Q = S / S(x^2 + 1)$ có cơ sở $1, x$ trên $\mathbb{C}$, và có chiều $4$ trên $\mathbb{R}$. Theo @ex:divr-hamilton, $\mathbb{H}$ chứa $\mathbb{C}$ và một phần tử $u$ với $u^2 = -1$ và $u i = -i u$. Vậy $u z = \bar z u$ với $z \in \mathbb{C}$. Phần 2 của @prop:skpl-existence cho một đồng cấu $\psi : S \to \mathbb{H}$ với $\psi(z) = z$ và $\psi(x) = u$. Khi đó $\psi(x^2 + 1) = u^2 + 1 = 0$, nên $\psi$ cảm sinh một ánh xạ $Q \to \mathbb{H}$. Ảnh chứa $1, i, u, i u$, nên ánh xạ này là toàn ánh. Nó là ánh xạ $\mathbb{R}$-tuyến tính giữa hai không gian có chiều $4$, nên nó là một đẳng cấu.
 3. Cho $x^2 + 1 = g h$ với $\deg g = \deg h = 1$. Mọi phần tử khác $0$ của $S (x^2 + 1)$ có bậc $\geq 2$, theo @prop:skpl-domain. Vậy các lớp của $g$ và $h$ trong $Q$ khác $0$, và tích của chúng bằng $0$. Điều này không thể xảy ra, vì $Q \cong \mathbb{H}$ là một vành chia.
 
@@ -108,15 +108,15 @@ $$ \begin{aligned} \sigma(r) \delta(u) + \delta(r) u &= \sigma(r) a u - \sigma(r
 :::
 
 ::: solution exr:skpl-torus-units
-Thứ tự từ điển là thứ tự toàn phần, và nó tương thích với phép cộng: nếu $(a, b) < (a', b')$, thì $(a, b) + (c, d) < (a', b') + (c, d)$. Cho $c_1 x^a y^b$ và $c_2 x^c y^d$ là các số hạng lớn nhất của $f$ và $g$. Mỗi tích khác của một số hạng của $f$ và một số hạng của $g$ có cặp chỉ số $(a', b') + (c', d')$ với $(a', b') \leq (a, b)$ và $(c', d') \leq (c, d)$, và ít nhất một bất đẳng thức là chặt. Vậy cặp chỉ số của nó $< (a + c, b + d)$. Do đó hệ số của $x^{a+c} y^{b+d}$ trong $f g$ là $c_1 c_2 q^{bc}$, và hệ số này khác $0$, vì $q \neq 0$. Các số hạng nhỏ nhất cũng như vậy. Vậy $f g \neq 0$ với $f, g \neq 0$, và $T \neq 0$, nên $T$ là một miền.
+Thứ tự từ điển là thứ tự toàn phần, và nó tương thích với phép cộng: nếu $(a, b) < (a', b')$, thì $(a, b) + (c, d) < (a', b') + (c, d)$. Cho $c_1 x^a y^b$ và $c_2 x^c y^d$ là các số hạng lớn nhất của $f$ và $g$. Mỗi tích khác của một số hạng của $f$ và một số hạng của $g$ có cặp chỉ số $(a', b') + (c', d')$ với $(a', b') \leq (a, b)$ và $(c', d') \leq (c, d)$, và ít nhất một bất đẳng thức là chặt. Vậy cặp chỉ số của nó nhỏ hơn $(a + c, b + d)$. Do đó hệ số của $x^{a+c} y^{b+d}$ trong $f g$ là $c_1 c_2 q^{bc}$, và hệ số này khác $0$, vì $q \neq 0$. Các số hạng nhỏ nhất cũng như vậy. Vậy $f g \neq 0$ với $f, g \neq 0$, và $T \neq 0$, nên $T$ là một miền.
 
-Cho $f g = 1$. Cặp chỉ số lớn nhất và cặp chỉ số nhỏ nhất của $f g$ đều là $(0, 0)$. Vậy $\max(f) + \max(g) = \min(f) + \min(g)$. Vì $\min(f) \leq \max(f)$ và $\min(g) \leq \max(g)$, cả hai bất đẳng thức này đều là đẳng thức. Vậy $f$ có một số hạng, $f = c x^a y^b$ với $c \neq 0$. Ngược lại, $c x^a y^b$ có nghịch đảo $c^{-1} q^{ab} x^{-a} y^{-b}$.
+Cho $f g = 1$. Cặp chỉ số lớn nhất và cặp chỉ số nhỏ nhất của $f g$ đều là $(0, 0)$. Vậy $\max(f) + \max(g) = \min(f) + \min(g)$. Vì $\min(f) \leq \max(f)$ và $\min(g) \leq \max(g)$, cả hai bất đẳng thức này đều là đẳng thức. Vậy $f$ chỉ có một số hạng, $f = c x^a y^b$ với $c \neq 0$. Ngược lại, $c x^a y^b$ có nghịch đảo $c^{-1} q^{ab} x^{-a} y^{-b}$.
 :::
 
 ::: solution exr:skpl-automorphisms
 
-1. Đại số tự do $k\langle x, y \rangle$ có một đồng cấu vào $k_q[x, y]$ với $x \mapsto \alpha x$ và $y \mapsto \beta y$. Nó gửi $y x - q x y$ tới $\alpha \beta (y x - q x y) = 0$. Theo phép trình bày trong @sec:skpl-quantum-plane, nó cảm sinh một tự đồng cấu $\theta_{\alpha, \beta}$ của $k_q[x, y]$. Các tự đồng cấu $\theta_{\alpha, \beta} \theta_{\alpha^{-1}, \beta^{-1}}$ và $\theta_{\alpha^{-1}, \beta^{-1}} \theta_{\alpha, \beta}$ giữ cố định $x$ và $y$, nên chúng là ánh xạ đồng nhất.
-2. Nếu $\theta$ đổi chỗ $x$ và $y$, thì áp dụng $\theta$ cho $y x = q x y$, ta được $x y = q y x = q^2 x y$. Vì $x y \neq 0$, ta có $q^2 = 1$. Ngược lại, cho $q^2 = 1$. Ánh xạ với $x \mapsto y$ và $y \mapsto x$ gửi $y x - q x y$ tới $x y - q y x = (1 - q^2) x y = 0$, nên nó cảm sinh một tự đồng cấu $\theta$. Khi đó $\theta^2$ giữ cố định $x$ và $y$, nên $\theta^2 = 1$ và $\theta$ là một tự đẳng cấu.
+1. Đại số tự do $k\langle x, y \rangle$ có một đồng cấu vào $k_q[x, y]$ với $x \mapsto \alpha x$ và $y \mapsto \beta y$. Nó biến $y x - q x y$ thành $\alpha \beta (y x - q x y) = 0$. Theo phép trình bày trong @sec:skpl-quantum-plane, nó cảm sinh một tự đồng cấu $\theta_{\alpha, \beta}$ của $k_q[x, y]$. Các tự đồng cấu $\theta_{\alpha, \beta} \theta_{\alpha^{-1}, \beta^{-1}}$ và $\theta_{\alpha^{-1}, \beta^{-1}} \theta_{\alpha, \beta}$ giữ cố định $x$ và $y$, nên chúng là ánh xạ đồng nhất.
+2. Nếu $\theta$ đổi chỗ $x$ và $y$, thì áp dụng $\theta$ cho $y x = q x y$, ta được $x y = q y x = q^2 x y$. Vì $x y \neq 0$, ta có $q^2 = 1$. Ngược lại, cho $q^2 = 1$. Ánh xạ với $x \mapsto y$ và $y \mapsto x$ biến $y x - q x y$ thành $x y - q y x = (1 - q^2) x y = 0$, nên nó cảm sinh một tự đồng cấu $\theta$. Khi đó $\theta^2$ giữ cố định $x$ và $y$, nên $\theta^2 = 1$ và $\theta$ là một tự đẳng cấu.
 
 `TestAutomorphisms` kiểm tra cả hai phần với $q = 2$, $-1$, $1$ và một phần tử có cấp $4$.
 :::
@@ -154,7 +154,7 @@ Gói này làm việc trong $\mathbb{F}_P$ với $P = 10^9 + 9$, và nó nhân b
 
 1. $z x = x - x (y x) = x - x = 0$, $y z = y - (y x) y = 0$, và $z^2 = z - (z x) y = z$.
 2. Từ $y x = 1$, ta được $y^j x^j = 1$, nên $y^j x^l = y^{j-l}$ khi $j \geq l$ và $y^j x^l = x^{l-j}$ khi $j \leq l$. Nếu $j = l$, thì $e_{ij} e_{lm} = x^i z^2 y^m = e_{im}$. Nếu $j > l$, thì $e_{ij} e_{lm} = x^i z \, y^{j-l} z \, y^m = 0$, vì $y z = 0$. Nếu $j < l$, thì $e_{ij} e_{lm} = x^i z \, x^{l-j} z \, y^m = 0$, vì $z x = 0$.
-3. $e_{ab} = x^a y^b - x^{a+1} y^{b+1} \neq 0$, vì các $x^i y^j$ tạo thành một cơ sở. Nếu $\sum c_{ij} e_{ij} = 0$, thì theo phần 2, $0 = e_{aa} \bigl( \sum c_{ij} e_{ij} \bigr) e_{bb} = c_{ab} e_{ab}$, nên $c_{ab} = 0$. Với $n \geq 1$, ánh xạ tuyến tính $M_n(k) \to S$ gửi ma trận đơn vị cơ sở $E_{ij}$ tới $e_{ij}$, với $i, j < n$, là đơn ánh, và nó bảo toàn tích theo phần 2. Ảnh của nó là một vành với phần tử đơn vị $\sum_{i < n} e_{ii} = 1 - x^n y^n$. Phần tử này không phải là phần tử đơn vị $1$ của $S$, nên bản sao này của $M_n(k)$ không là một vành con của $S$ theo nghĩa của A4, @def:rng-subring.
+3. $e_{ab} = x^a y^b - x^{a+1} y^{b+1} \neq 0$, vì các $x^i y^j$ tạo thành một cơ sở. Nếu $\sum c_{ij} e_{ij} = 0$, thì theo phần 2, $0 = e_{aa} \bigl( \sum c_{ij} e_{ij} \bigr) e_{bb} = c_{ab} e_{ab}$, nên $c_{ab} = 0$. Với $n \geq 1$, ánh xạ tuyến tính $M_n(k) \to S$ biến ma trận đơn vị cơ sở $E_{ij}$ thành $e_{ij}$, với $i, j < n$, là đơn ánh, và nó bảo toàn tích theo phần 2. Ảnh của nó là một vành với phần tử đơn vị $\sum_{i < n} e_{ii} = 1 - x^n y^n$. Phần tử này không phải là phần tử đơn vị $1$ của $S$, nên bản sao này của $M_n(k)$ không là một vành con của $S$ theo nghĩa của A4, @def:rng-subring.
 :::
 
 ::: solution exr:skpl-primes-generic

@@ -57,7 +57,7 @@ Cho $q = -1$, và cho $C = k[x^2, y^2] \subseteq k_q[x, y]$.
 :::
 
 ::: exercise exr:skpl-right-chain {level=2}
-Cho $S$ là một miền có các phần tử khác $0$ là $a, b$ sao cho $a S \cap b S = 0$.
+Cho $S$ là một miền và $a, b$ là hai phần tử khác $0$ của $S$ sao cho $a S \cap b S = 0$.
 
 1. Chỉ ra rằng tổng $\sum_{n \geq 0} b^n a S$ là tổng trực tiếp.
 2. Từ đó suy ra $S$ không là Noether phải.
@@ -69,7 +69,7 @@ Cho $q \neq 0$ và $S = k_q[x, y]$. Ta dùng iđêan nguyên tố theo nghĩa c�
 
 1. Chỉ ra rằng $S x$ và $S y$ là các iđêan hai phía với $S / S x \cong k[y]$ và $S / S y \cong k[x]$.
 2. Chỉ ra rằng các iđêan nguyên tố của $S$ chứa $x$ là $S x$ và các iđêan $S x + S g(y)$ với $g \in k[y]$ monic và bất khả quy.
-3. Cho các iđêan nguyên tố chứa $y$, và tìm các iđêan nguyên tố chứa cả hai phần tử.
+3. Hãy nêu các iđêan nguyên tố chứa $y$, và tìm các iđêan nguyên tố chứa cả $x$ và $y$.
 :::
 
 ::: exercise exr:skpl-binomial-compute {level=2 compute=true}
@@ -77,7 +77,7 @@ Viết một chương trình nhân trong đại số tự do $k\langle x, y \ran
 :::
 
 ::: exercise exr:skpl-matrix-units {level=2}
-Cho $q = 0$, để $S = A_1^0(k)$ có $y x = 1$. Cho $z = 1 - x y$ và $e_{ij} = x^i z y^j$ với $i, j \geq 0$.
+Cho $q = 0$, khi đó $S = A_1^0(k)$ có $y x = 1$. Cho $z = 1 - x y$ và $e_{ij} = x^i z y^j$ với $i, j \geq 0$.
 
 1. Chỉ ra rằng $z x = 0$, $y z = 0$ và $z^2 = z$.
 2. Chỉ ra rằng $e_{ij} e_{lm} = e_{im}$ nếu $j = l$, và $e_{ij} e_{lm} = 0$ nếu $j \neq l$.
@@ -89,9 +89,9 @@ Cho $q \neq 0$ không là căn của đơn vị. Chỉ ra rằng mọi iđêan k
 :::
 
 ::: exercise exr:skpl-char-p {level=3}
-Cho $k$ là một trường có đặc số $p > 0$, cho $R = k[y] / (y^p)$, và cho $\delta$ là đạo hàm cảm sinh bởi $d/dy$.
+Cho $k$ là một trường có đặc số $p > 0$, cho $R = k[y] / (y^p)$, và cho $\delta$ là ánh xạ cảm sinh bởi $d/dy$.
 
-1. Chỉ ra rằng $d/dy$ ánh xạ iđêan $(y^p)$ của $k[y]$ vào chính nó, để $\delta$ là một đạo hàm xác định tốt của $R$.
+1. Chỉ ra rằng $d/dy$ ánh xạ iđêan $(y^p)$ của $k[y]$ vào chính nó, nên $\delta$ là một đạo hàm xác định tốt của $R$.
 2. Chỉ ra rằng $R$ là $\delta$-đơn và $\delta$ không là đạo hàm trong.
 3. Chỉ ra rằng $x^p$ thuộc tâm của $R[x; \delta]$, và từ đó suy ra $R[x; \delta]$ không đơn.
 4. Vì sao vành $k[y]$ với $\delta = d/dy$ không cho một ví dụ như vậy?

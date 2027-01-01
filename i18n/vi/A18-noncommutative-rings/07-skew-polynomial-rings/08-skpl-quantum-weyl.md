@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đại số Weyl lượng tử biến dạng quy tắc $\partial x - x \partial = 1$ thành $y x - q x y = 1$. Với $q \neq 0, 1$, nó có một phần tử chuẩn tắc sinh ra một iđêan thực sự, nên nó không đơn.
+Đại số Weyl lượng tử biến dạng quy tắc $\partial x - x \partial = 1$ thành $y x - q x y = 1$. Với $q \neq 0, 1$, nó có một phần tử chuẩn tắc sinh ra một iđêan thực sự, nên đại số này không là vành đơn.
 
 ## Vành
 
-Cho $k$ là một trường và $q \in k$. Cho $\sigma$ là tự đồng cấu của $k[x]$ trên $k$ với $\sigma(x) = q x$. Với $q = 0$, nó gửi $f$ tới hằng số $f(0)$. Cho $\delta : k[x] \to k[x]$ là ánh xạ $k$-tuyến tính với $\delta(1) = 0$ và $\delta(x^n) = [n]_q \, x^{n-1}$ với $n \geq 1$, trong đó $[n]_q = 1 + q + \dots + q^{n-1}$ như trong @sec:skpl-binomial. Với $q = 1$, đây là $d/dx$. Quy tắc @eq:skpl-twisted-leibniz đúng với $r = x^m$ và $u = x^n$, vì
+Cho $k$ là một trường và $q \in k$. Cho $\sigma$ là tự đồng cấu của $k[x]$ trên $k$ với $\sigma(x) = q x$. Với $q = 0$, nó biến $f$ thành hằng số $f(0)$. Cho $\delta : k[x] \to k[x]$ là ánh xạ $k$-tuyến tính với $\delta(1) = 0$ và $\delta(x^n) = [n]_q \, x^{n-1}$ với $n \geq 1$, trong đó $[n]_q = 1 + q + \dots + q^{n-1}$ như trong @sec:skpl-binomial. Với $q = 1$, đây là $d/dx$. Quy tắc @eq:skpl-twisted-leibniz đúng với $r = x^m$ và $u = x^n$, vì
 $$ \sigma(x^m) \, \delta(x^n) + \delta(x^m) \, x^n = \bigl( q^m [n]_q + [m]_q \bigr) x^{m+n-1} = [m + n]_q \, x^{m+n-1} . $$
 Với $m = 0$ hoặc $n = 0$, quy tắc đúng vì $\delta(1) = 0$. Cả hai vế của @eq:skpl-twisted-leibniz đều $k$-tuyến tính theo $r$ và theo $u$, nên $\delta$ là một $\sigma$-đạo hàm.
 
@@ -29,7 +29,7 @@ Cho $k$ là một trường, $q \in k$ với $q \neq 0$ và $q \neq 1$, và cho 
 
 1. $z = 1 + (q - 1) x y$.
 2. $y z = q z y$ và $z x = q x z$. Vậy $z$ là chuẩn tắc.
-3. Iđêan $S z$ khác $0$ và khác $S$, và $S / S z \cong k[x, x^{-1}]$, trong đó lớp của $y$ được gửi tới $\bigl( (1 - q) x \bigr)^{-1}$.
+3. Iđêan $S z$ khác $0$ và khác $S$, và $S / S z \cong k[x, x^{-1}]$, trong đó lớp của $y$ được biến thành $\bigl( (1 - q) x \bigr)^{-1}$.
 
 Vậy $S$ không là một vành đơn.
 :::

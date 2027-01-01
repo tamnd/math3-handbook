@@ -22,10 +22,10 @@ Mỗi $\sigma_j$ tồn tại theo phép trình bày của vành đã dựng trư
 
 Manin [@manin1987] nghiên cứu mặt phẳng lượng tử với $x y = q^{-1} y x$, tức là quy tắc $y x = q x y$ của chúng ta. Ông cũng định nghĩa các ma trận lượng tử cỡ $2 \times 2$. Đại số của chúng có các phần tử sinh $a, b, c, d$ và sáu quan hệ: $b c = c b$, $a d - d a = (q^{-1} - q) \, b c$, và
 $$ a b = q^{-1} b a , \quad a c = q^{-1} c a , \quad b d = q^{-1} d b , \quad c d = q^{-1} d c . $$
-Cho $a, b, c, d$ giao hoán với $x$ và $y$, và cho $q^2 \neq -1$. Khi đó các quan hệ này đúng khi và chỉ khi cả hai cặp $(a x + b y, c x + d y)$ và $(a x + c y, b x + d y)$ đều thỏa mãn quy tắc của mặt phẳng lượng tử [@manin1987, Proposition 4]. Manin lấy nghịch đảo của định thức lượng tử $a d - q^{-1} b c$ để được nhóm lượng tử $GL_q(2)$, và cho định thức này bằng $1$ để được $SL_q(2)$. Tập A29 nghiên cứu các đại số phân bậc trong số các vành này. Chương 10 đo sự tăng trưởng của các vành như vậy bằng chiều Gelfand-Kirillov.
+Cho $a, b, c, d$ giao hoán với $x$ và $y$, và cho $q^2 \neq -1$. Khi đó các quan hệ này đúng khi và chỉ khi cả hai cặp $(a x + b y, c x + d y)$ và $(a x + c y, b x + d y)$ đều thỏa mãn quy tắc của mặt phẳng lượng tử [@manin1987, Proposition 4]. Manin bổ sung nghịch đảo của định thức lượng tử $a d - q^{-1} b c$ để được nhóm lượng tử $GL_q(2)$, và bổ sung quan hệ định thức này bằng $1$ để được $SL_q(2)$. Tập A29 nghiên cứu các đại số phân bậc trong số các vành này. Chương 10 đo sự tăng trưởng của các vành như vậy bằng chiều Gelfand-Kirillov.
 
 ::: check chk:skpl-next
 
-1. Viết không gian afin lượng tử với $n = 3$ và mọi $q_{ij} = -1$ thành một mở rộng lặp, và cho $\sigma_3$.
+1. Viết không gian afin lượng tử với $n = 3$ và mọi $q_{ij} = -1$ thành một mở rộng lặp, và cho biết $\sigma_3$.
 2. Chỉ ra rằng với $q = 1$, sáu quan hệ của ma trận lượng tử nói rằng $a, b, c, d$ giao hoán với nhau.
 :::

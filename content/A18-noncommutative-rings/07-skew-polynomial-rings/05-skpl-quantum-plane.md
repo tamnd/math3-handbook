@@ -14,7 +14,7 @@ Let $k$ be a field and $q \in k$ with $q \neq 0$. Let $\sigma$ be the automorphi
 
 So $y f(x) = f(q x) \, y$, and in particular $y x = q x y$. The inverse of $\sigma$ is $f(x) \mapsto f(q^{-1} x)$. The elements $x^i y^j$ with $i, j \geq 0$ form a basis of $k_q[x, y]$ over $k$, since the $y^j$ form a basis over $k[x]$. By induction, $y^b x^a = q^{ab} x^a y^b$, and so
 $$ (x^a y^b)(x^c y^d) = q^{bc} \, x^{a+c} y^{b+d} . $$ {#eq:skpl-plane-product}
-@fig:skpl-lattice draws the factor $q^{bc}$ as a count of boxes. By @prop:skpl-domain the ring $k_q[x, y]$ is a domain, and by @thm:skpl-hilbert it is left and right Noetherian. For $q = 1$ it is the polynomial ring $k[x, y]$.
+@fig:skpl-lattice draws such an exponent of $q$ as a count of boxes. By @prop:skpl-domain the ring $k_q[x, y]$ is a domain, and by @thm:skpl-hilbert it is left and right Noetherian. For $q = 1$ it is the polynomial ring $k[x, y]$.
 
 The quantum plane is $k\langle x, y \rangle / (y x - q x y)$. Indeed, the free algebra maps onto $k_q[x, y]$ and sends $y x - q x y$ to $0$. In the quotient each word is a multiple of some $x^i y^j$, by moves $y x \to q x y$, and the images of these $x^i y^j$ are independent. So the map from the quotient is an isomorphism.
 

@@ -31,7 +31,7 @@ Cho $R$ là một vành, $\sigma$ là một tự đồng cấu vành của $R$ v
 Ta viết $R[x; \sigma]$ khi $\delta = 0$, và $R[x; \delta]$ khi $\sigma = 1$.
 :::
 
-Vậy mỗi phần tử của $S$ có dạng $f = \sum_i r_i x^i$, với các $r_i \in R$ duy nhất và chỉ hữu hạn $r_i \neq 0$. Các hệ số đứng bên trái. Chương 2 viết biến của $K[t; \sigma]$ là $t$. Ở đây biến là $x$, còn $t$ là biến của các đa thức thông thường trong chứng minh tiếp theo. Tích @eq:oreq-skew-product của Chương 2 là trường hợp $\delta = 0$.
+Vậy mỗi phần tử của $S$ có dạng $f = \sum_i r_i x^i$, với các $r_i \in R$ duy nhất và chỉ có hữu hạn $r_i \neq 0$. Các hệ số đứng bên trái. Chương 2 viết biến của $K[t; \sigma]$ là $t$. Ở đây biến là $x$, còn $t$ là biến của các đa thức thông thường trong chứng minh tiếp theo. Tích @eq:oreq-skew-product của Chương 2 là trường hợp $\delta = 0$.
 
 ## Sự tồn tại và tính chất phổ dụng
 

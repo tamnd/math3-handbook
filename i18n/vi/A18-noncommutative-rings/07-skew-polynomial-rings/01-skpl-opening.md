@@ -1,7 +1,7 @@
 ---
 title: "Một biến không giao hoán"
 source: content/A18-noncommutative-rings/07-skew-polynomial-rings/01-skpl-opening.md
-source_hash: "fcd3f0c9"
+source_hash: "cda9e318"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Biến $x$ chuyển sang bên phải của $r$ và để lại $\sigma(r) x$ cù
 
 Bây giờ cho $x$ là toán tử nhân với $s$, và cho $y = H$. Khi đó $y x f = H(s f) = q s \, f(q s) = q x y f$ với mọi $f$, nên $y x = q x y$. Với quy tắc này, $(x + y)^2 = x^2 + x y + y x + y^2 = x^2 + (1 + q) \, x y + y^2$. Với $q = -1$, số hạng ở giữa bằng $0$, và $(x + y)^2 = x^2 + y^2$. Với $q = 1$, ta được công thức nhị thức thông thường.
 
-Trong @sec:skpl-quantum-plane, ta dựng vành mà trong đó $y x = q x y$ là quy tắc duy nhất, gọi là mặt phẳng lượng tử. Tâm của vành này phụ thuộc vào việc có một lũy thừa nào đó của $q$ bằng $1$ hay không, và công thức nhị thức của @sec:skpl-binomial cũng vậy.
+Trong @sec:skpl-quantum-plane, ta dựng vành mà trong đó $y x = q x y$ là quy tắc duy nhất, gọi là mặt phẳng lượng tử. Tâm của vành này phụ thuộc vào việc có một lũy thừa dương nào đó của $q$ bằng $1$ hay không, và công thức nhị thức của @sec:skpl-binomial cũng vậy.
 
 ::: check chk:skpl-opening
 
