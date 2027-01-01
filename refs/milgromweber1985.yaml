@@ -1,0 +1,12 @@
+key: milgromweber1985
+type: article
+authors: [Paul R. Milgrom, Robert J. Weber]
+title: Distributional strategies for games with incomplete information
+journal: Mathematics of Operations Research
+volume: 10
+number: 4
+year: 1985
+pages: 619-632
+doi: 10.1287/moor.10.4.619
+open: false
+note: Represents mixed strategies of Bayesian games with infinitely many types as joint distributions of type and action, and proves the existence of equilibria under conditions of continuity and of information. Known to us from its abstract in the Crossref record of the DOI; the text was not opened.

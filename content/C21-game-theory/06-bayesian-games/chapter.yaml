@@ -1,0 +1,5 @@
+title: "Bayesian games"
+budget: 28
+concepts: [bayesian-game, type-of-a-player, common-prior, bayes-nash-equilibrium, knowledge-operator, common-knowledge, agreement-theorem, second-price-auction, first-price-auction, purification, global-game, signaling-game, perfect-bayesian-equilibrium, separating-equilibrium, pooling-equilibrium]
+figures: [c21-bayg-opening, c21-bayg-partitions, c21-bayg-first-price, c21-bayg-purification, c21-bayg-global-games, c21-bayg-signaling]
+sources: [harsanyi1967, harsanyi1968a, harsanyi1968b, aumann1976, geanakoplospolemarchakis1982, milgromstokey1982, mertenszamir1985, vickrey1961, krishna2010, harsanyi1973, carlssonvandamme1993, morrisshin2003, rubinstein1989, spence1973, chokreps1987, milgromweber1985, nobel1994, nobel1996, nobel2001, maschler2013, osborne1994]
