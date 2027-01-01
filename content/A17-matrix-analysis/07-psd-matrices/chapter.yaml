@@ -1,0 +1,5 @@
+title: Positive semidefinite matrices and the Loewner order
+budget: 30
+concepts: [schur-product, schur-product-theorem, oppenheim-inequality, conditionally-negative-definite, cauchy-matrix, matrix-geometric-mean, parallel-sum, positive-linear-map, completely-positive-map, choi-matrix]
+figures: [a17-psdm-opening, a17-psdm-cone, a17-psdm-schur, a17-psdm-square, a17-psdm-parallel, a17-psdm-means]
+sources: [beltonguillotkhareputinar2019, watrous2018, lawsonlim2021, moslehiannajafi2012, chruscinskikimuramukhamedov2024, schur1911, loewner1934, heinz1951, schoenberg1942, schoenberg1938, oppenheim1930, kadison1952, choi1975, puszworonowicz1975, bhatia2007, zhang2005]

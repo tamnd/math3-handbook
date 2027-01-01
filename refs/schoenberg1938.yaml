@@ -1,0 +1,12 @@
+key: schoenberg1938
+type: article
+authors: [I. J. Schoenberg]
+title: Metric spaces and positive definite functions
+journal: Transactions of the American Mathematical Society
+volume: 44
+number: 3
+year: 1938
+pages: 522-536
+doi: 10.1090/S0002-9947-1938-1501980-0
+open: false
+note: Proves that a separable metric space embeds isometrically in a Hilbert space exactly when the kernels exp(-t d^2) are positive semidefinite for all t > 0. We did not open the paper; the statement is from Belton, Guillot, Khare and Putinar, Theorem 2.4.

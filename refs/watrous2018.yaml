@@ -1,0 +1,11 @@
+key: watrous2018
+type: book
+authors: [John Watrous]
+title: The Theory of Quantum Information
+publisher: Cambridge University Press
+year: 2018
+isbn: 978-1-107-18056-7
+doi: 10.1017/9781316848142
+url: https://cs.uwaterloo.ca/~watrous/TQI/
+open: true
+note: Free PDF from the author's site. Section 2.2 treats channels and completely positive maps, and Section 2.5 gives the history of the Choi matrix and of Stinespring's theorem. The book builds the Choi matrix with the factors in the other order from this handbook.

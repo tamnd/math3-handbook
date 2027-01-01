@@ -11123,6 +11123,82 @@
     vi: độ tách giữa hai phổ
   home: A17/06-spectral-perturbation/06-pert-sylvester
   prerequisites: [eigenvalue, self-adjoint-operator]
+- id: schur-product
+  term:
+    en: Schur product
+    vi: tích Schur
+  forms:
+    en: [Schur products, Hadamard product, entrywise product]
+  home: A17/07-psd-matrices/04-psdm-schur-product
+  prerequisites: [matrix]
+- id: schur-product-theorem
+  term:
+    en: Schur product theorem
+    vi: định lý tích Schur
+  home: A17/07-psd-matrices/04-psdm-schur-product
+  prerequisites: [schur-product, positive-semidefinite, kronecker-product]
+- id: oppenheim-inequality
+  term:
+    en: Oppenheim's inequality
+    vi: bất đẳng thức Oppenheim
+  home: A17/07-psd-matrices/05-psdm-determinants
+  prerequisites: [schur-product, determinant, positive-semidefinite, schur-complement]
+- id: conditionally-negative-definite
+  term:
+    en: conditionally negative definite matrix
+    vi: ma trận xác định âm có điều kiện
+  forms:
+    en: [conditionally negative definite, conditionally negative definite matrices]
+  home: A17/07-psd-matrices/06-psdm-kernels
+  prerequisites: [matrix, positive-semidefinite]
+- id: cauchy-matrix
+  term:
+    en: Cauchy matrix
+    vi: ma trận Cauchy
+  forms:
+    en: [Cauchy matrices]
+  home: A17/07-psd-matrices/06-psdm-kernels
+  prerequisites: [matrix, positive-semidefinite]
+- id: matrix-geometric-mean
+  term:
+    en: geometric mean of two matrices
+    vi: trung bình nhân của hai ma trận
+  forms:
+    en: [geometric mean, matrix geometric mean]
+  home: A17/07-psd-matrices/07-psdm-means
+  prerequisites: [positive-definite, operator-square-root, loewner-order, geometric-mean]
+- id: parallel-sum
+  term:
+    en: parallel sum
+    vi: tổng song song
+  forms:
+    en: [parallel sums]
+  home: A17/07-psd-matrices/07-psdm-means
+  prerequisites: [positive-semidefinite, schur-complement]
+- id: positive-linear-map
+  term:
+    en: positive linear map
+    vi: ánh xạ tuyến tính dương
+  forms:
+    en: [positive linear maps, positive map, positive maps]
+  home: A17/07-psd-matrices/08-psdm-maps
+  prerequisites: [linear-map, positive-semidefinite]
+- id: completely-positive-map
+  term:
+    en: completely positive map
+    vi: ánh xạ dương hoàn toàn
+  forms:
+    en: [completely positive maps, completely positive]
+  home: A17/07-psd-matrices/08-psdm-maps
+  prerequisites: [positive-linear-map, kronecker-product]
+- id: choi-matrix
+  term:
+    en: Choi matrix
+    vi: ma trận Choi
+  forms:
+    en: [Choi matrices]
+  home: A17/07-psd-matrices/08-psdm-maps
+  prerequisites: [linear-map, kronecker-product, positive-semidefinite]
 - id: skew-derivation
   term:
     en: skew derivation

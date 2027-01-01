@@ -1,0 +1,15 @@
+key: beltonguillotkhareputinar2019
+type: chapter
+authors: [Alexander Belton, Dominique Guillot, Apoorva Khare, Mihai Putinar]
+title: "A Panorama of Positivity. I: Dimension Free"
+booktitle: Analysis of Operators on Function Spaces
+editors: [Alexandru Aleman, Haakan Hedenmalm, Dmitry Khavinson, Mihai Putinar]
+series: Trends in Mathematics
+publisher: Springer International Publishing
+year: 2019
+pages: 117-165
+isbn: 978-3-030-14639-9
+doi: 10.1007/978-3-030-14640-5_5
+arxiv: "1812.05482"
+open: true
+note: A survey of the functions that keep positive semidefinite matrices positive semidefinite when they act entry by entry. We opened version 3 on arXiv, which is free. Sections 2.1 to 2.5 treat Schur's product theorem and Schoenberg's work on metric spaces, Theorem 2.12 with its proof in Section 3.1 gives the theorem of Schoenberg and Rudin on such functions.
