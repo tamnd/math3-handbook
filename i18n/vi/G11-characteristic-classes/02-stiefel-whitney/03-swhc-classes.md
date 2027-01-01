@@ -1,7 +1,7 @@
 ---
 title: "Các lớp"
 source: content/G11-characteristic-classes/02-stiefel-whitney/03-swhc-classes.md
-source_hash: "57531f4b"
+source_hash: "33b5dea3"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,9 +88,9 @@ Cho $E$ và $F$ là các phân thớ trên một không gian Hausdorff paracompa
 
 *Phần 3, kế hoạch.* Ta đưa về một tích các đa tạp Grassmann, và tích này là một đáy tốt. Ở đó ta chia $P(E \oplus F)$ thành hai tập mở, một tập gần $P(E)$ và một tập gần $P(F)$. Hệ thức của $E$ sống trên tập thứ nhất và hệ thức của $F$ sống trên tập thứ hai, nên tích của chúng bằng $0$. Khi đó tính duy nhất trong định lý Leray-Hirsch cho công thức.
 
-*Phép đưa về.* Gọi $k$ và $l$ là các hạng. Nếu một trong hai hạng bằng $0$, công thức là hiển nhiên, nên cho $k, l \geq 1$. Cho $f$ và $g$ phân loại $E$ và $F$. Trên $W = \operatorname{Gr}_k \times \operatorname{Gr}_l$, đặt $E_u = \mathrm{pr}_1^* \gamma_k$ và $F_u = \mathrm{pr}_2^* \gamma_l$. Khi đó $E \oplus F \cong (f, g)^* (E_u \oplus F_u)$ theo @prop:clsp-functors. Theo phần 2, chỉ cần chứng minh công thức cho $E_u$ và $F_u$ trên $W$. Các đa tạp Grassmann có đếm được ô, nên $W$ là một phức CW [@hatcher2002, Định lý A.6, tr. 524], và nó là một đáy tốt.
+*Phép đưa về.* Gọi $k$ và $l$ là các hạng. Nếu $l = 0$ thì $w(F) = 1$ và $E \oplus F \cong E$, nên công thức đúng, và trường hợp $k = 0$ cũng vậy. Do đó cho $k, l \geq 1$. Cho $f$ và $g$ phân loại $E$ và $F$. Trên $W = \operatorname{Gr}_k \times \operatorname{Gr}_l$, đặt $E_u = \mathrm{pr}_1^* \gamma_k$ và $F_u = \mathrm{pr}_2^* \gamma_l$. Khi đó $E \oplus F \cong (f, g)^* (E_u \oplus F_u)$ theo @prop:clsp-functors. Theo phần 2, chỉ cần chứng minh công thức cho $E_u$ và $F_u$ trên $W$. Các đa tạp Grassmann có đếm được ô, nên $W$ là một phức CW [@hatcher2002, Định lý A.6, tr. 524], và nó là một đáy tốt.
 
-*Chứng minh trên một đáy tốt.* Cho $E$ và $F$ nằm trên một đáy tốt $W$, đặt $G = E \oplus F$ và $P = P(G)$, với $x = x_G$. Các tập $P(E)$ và $P(F)$ gồm các đường thẳng nằm trong $E$ và trong $F$ thì đóng trong $P$. Đặt $U_1 = P \setminus P(F)$ và $U_2 = P \setminus P(E)$. Một đường thẳng nằm trong cả $E$ và $F$ chỉ khi nó bằng $0$, nên $U_1 \cup U_2 = P$. Ánh xạ $([e, f], t) \mapsto [e, (1 - t) f]$ xác định trên $U_1 \times I$, vì ở đó $e \neq 0$. Nó liên tục theo @lem:htpy-quotient-product, và nó biến dạng $U_1$ lên $P(E)$ bên trong $U_1$. Theo cùng cách, $U_2$ biến dạng lên $P(F)$.
+*Chứng minh trên một đáy tốt.* Cho $E$ và $F$ nằm trên một đáy tốt $W$, đặt $G = E \oplus F$ và $P = P(G)$, với $x = x_G$. Các tập $P(E)$ và $P(F)$ gồm các đường thẳng nằm trong $E$ và trong $F$ thì đóng trong $P$. Đặt $U_1 = P \setminus P(F)$ và $U_2 = P \setminus P(E)$. Không đường thẳng nào nằm cả trong $E$ lẫn trong $F$, vì $E_b \cap F_b = 0$ với mỗi $b$. Do đó $U_1 \cup U_2 = P$. Ánh xạ $([e, f], t) \mapsto [e, (1 - t) f]$ xác định trên $U_1 \times I$, vì ở đó $e \neq 0$. Nó liên tục theo @lem:htpy-quotient-product, và nó biến dạng $U_1$ lên $P(E)$ bên trong $U_1$. Theo cùng cách, $U_2$ biến dạng lên $P(F)$.
 
 Đặt $\omega_E = x^k + \sum_{i \geq 1} \pi^* w_i(E) \, x^{k-i}$ và $\omega_F = x^l + \sum_{j \geq 1} \pi^* w_j(F) \, x^{l-j}$. Trên $P(E)$, phân thớ $\ell_G$ thu hẹp thành $\ell_E$, nên $x$ thu hẹp thành $x_E$, và theo @prop:swhc-relation $\omega_E$ thu hẹp thành $0$. Vì $P(E) \to U_1$ là một tương đương đồng luân, $\omega_E$ thu hẹp thành $0$ trên $U_1$. Theo dãy khớp của cặp $(P, U_1)$, nó đến từ một lớp $\bar\omega_1 \in H^k(P, U_1)$. Theo cùng cách, $\omega_F$ đến từ $\bar\omega_2 \in H^l(P, U_2)$. Tích tương đối $\bar\omega_1 \cup \bar\omega_2$ của @eq:cup-relative nằm trong $H^{k+l}(P, U_1 \cup U_2) = H^{k+l}(P, P) = 0$, và nó đi tới $\omega_E \cup \omega_F$. Vậy
 $$ 0 = \omega_E \, \omega_F = x^{k+l} + \sum_{m \geq 1} \pi^* \Big( \sum_{i + j = m} w_i(E) \, w_j(F) \Big) \, x^{k+l-m} . $$
