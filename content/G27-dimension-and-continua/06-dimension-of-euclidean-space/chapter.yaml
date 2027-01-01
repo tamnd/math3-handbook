@@ -1,0 +1,5 @@
+title: "$\\mathbb{R}^n$ has dimension $n$"
+budget: 22
+concepts: [lebesgue-covering-theorem, cantor-manifold, countable-dimensional, strongly-infinite-dimensional]
+figures: [g27-eucd-opening, g27-eucd-faces, g27-eucd-lebesgue, g27-eucd-colouring, g27-eucd-cantor-manifold, g27-eucd-hilbert-cube]
+sources: [hurewicz1941, engelking1978, mathlib2026]

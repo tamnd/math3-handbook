@@ -1,5 +1,5 @@
 ---
-title: "Cuts in ℝ^n"
+title: "Cuts in $\\mathbb{R}^n$"
 ---
 
 A closed set of dimension $n - 2$ cannot separate $\mathbb{R}^n$. Mazurkiewicz proved more: a set of dimension $n - 2$, closed or not, cannot even block the continua between two points.
