@@ -23,7 +23,7 @@ The star with the center $0$ and the three leaves $1, 2, 3$ is also called the c
 $$ X_G = e_{211} - 2 e_{22} + 5 e_{31} + 4 e_4 = p_{1111} - 3 p_{211} + 3 p_{31} - p_4 . $$ {#eq:qsym-claw}
 
 ::: figure fig:qsym-star {fig=d6-qsym-star width=0.97}
-The star with three leaves. The center has the color $1$, and the leaves have the colors $2$, $2$, $3$. Below is its chromatic symmetric function in the basis $e_\lambda$. The coefficient of $e_{22}$ is negative.
+The star with three leaves. The center has the color $1$, and the leaves have the colors $2$, $2$, $3$. On the right is its chromatic symmetric function in the basis $e_\lambda$. The coefficient of $e_{22}$ is negative.
 :::
 
 ## Three expansions
