@@ -31,6 +31,7 @@ and this form is also correct at $\beta = 0$. On the open set $D = \{ (a, \beta)
 ::: theorem thm:lyct-sontag (Sontag's formula) {lean="none: the scalar identity is the Lean exercise of this chapter; no Lean tie in the text"}
 Let $V$ be a control Lyapunov function for @eq:lyct-affine, with $a$ and $b$ as in @eq:lyct-ab. Define $k \colon \mathbb{R}^n \to \mathbb{R}^m$ by $k(0) = 0$ and
 $$ k(x) = -\phi\big( a(x), |b(x)|^2 \big) \, b(x)^{\mathsf T} \qquad (x \ne 0) . $$ {#eq:lyct-sontag}
+
 1. The law $k$ is of class $C^1$ on $\mathbb{R}^n \setminus \{ 0 \}$, and for $x \ne 0$
 $$ \nabla V(x) \cdot \big( f(x) + G(x) k(x) \big) = -\sqrt{a(x)^2 + |b(x)|^4} < 0 . $$ {#eq:lyct-sontag-decrease}
 2. The law $k$ is continuous at $0$ if and only if $V$ has the small control property.

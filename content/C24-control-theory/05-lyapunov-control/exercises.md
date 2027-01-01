@@ -77,6 +77,7 @@ Consider the cascade $x' = -x + xz$, $z' = -z^3$ on $\mathbb{R}^2$. The first pa
 ::: exercise exr:lyct-bounded-damping {level=3}
 For @eq:lyct-affine, let $V$ satisfy the hypotheses of @prop:lyct-damping, and use the bounded law
 $$ u = -\frac{b(x)^{\mathsf T}}{\sqrt{1 + |b(x)|^2}} . $$
+
 1. Show that $|u| < 1$ and that the law is of class $C^1$.
 2. Prove that the origin is globally asymptotically stable for the closed loop. The proposition does not apply to this law, so give the proof.
 3. For the oscillator $x_1' = x_2$, $x_2' = -x_1 + u$ with $V = \frac12 |x|^2$, show that $|x(t)| \ge |x(0)| - t$. Conclude that the closed loop is not globally exponentially stable: no $C$ and $\mu > 0$ give $|x(t)| \le C e^{-\mu t} |x(0)|$ for all starts.
@@ -93,6 +94,7 @@ The origin of $x' = -x^3$ is globally asymptotically stable but not exponentiall
 ::: exercise exr:lyct-wall {level=3}
 A mass on a line has the position $x$ and the speed $v$, with $x' = v$, $v' = u$ and $|u| \le 1$. A wall stands at $x = 0$, and the mass must keep $x \ge 0$. Let
 $$ S = \{ (x, v) : x \ge 0 , \ v \ge 0 \} \cup \{ (x, v) : v < 0 , \ x \ge \tfrac12 v^2 \} . $$
+
 1. Show that from each start outside $S$ each control gives $x(t) < 0$ at some time.
 2. Give a control that keeps $x(t) \ge 0$ for all $t \ge 0$ from each start in $S$. Check the case $v \ge 0$ apart.
 3. Show that $h(x, v) = x$ is not a control barrier function in the sense of @def:lyct-cbf, for any open set $D$ and any $\alpha$, even when $u$ may take all real values.
