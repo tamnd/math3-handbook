@@ -69,7 +69,7 @@ By @prop:fnpl-matrix, $|\det A| = (n + 1) n^{n(n + 1)/2}$. For $n = 3$ this is $
 $$ 6 = 2 \cdot 3, \ 14 = 2 \cdot 7, \ 21 = 3 \cdot 7, \ 22 = 2 \cdot 11, \ 30 = 2 \cdot 3 \cdot 5, \ 33 = 3 \cdot 11, $$
 $$ 38 = 2 \cdot 19, \ 42 = 2 \cdot 3 \cdot 7, \ 46 = 2 \cdot 23, \ 54 = 2 \cdot 3^3, \ 57 = 3 \cdot 19 . $$
 These eleven orders are excluded. The others are sums of two squares. Up to $40$ see @cor:fnpl-excluded, and $41 = 25 + 16$, $45 = 36 + 9$, $49 = 49 + 0$, $50 = 49 + 1$, $53 = 49 + 4$, $58 = 49 + 9$.
-2. The prime powers up to $60$ are $2, 3, 4, 5, 7, 8, 9, 11, 13, 16, 17, 19, 23, 25, 27, 29, 31, 32, 37, 41, 43, 47, 49, 53, 59$. The other orders that part 1 does not exclude are
+2. The prime powers up to $60$ are $2$, $3$, $4$, $5$, $7$, $8$, $9$, $11$, $13$, $16$, $17$, $19$, $23$, $25$, $27$, $29$, $31$, $32$, $37$, $41$, $43$, $47$, $49$, $53$, $59$. The other orders that part 1 does not exclude are
 $$ 10, 12, 15, 18, 20, 24, 26, 28, 34, 35, 36, 39, 40, 44, 45, 48, 50, 51, 52, 55, 56, 58, 60 . $$
 The chapter answers the question only for $10$: there is no plane, by @thm:fnpl-ten. For $12$ and $15$ it shows that a plane, if it exists, is not cyclic.
 :::
