@@ -10,9 +10,9 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,614 |
 | undergraduate | 54 | 23,111 |
-| graduate | 86 | 38,454 |
+| graduate | 86 | 38,472 |
 | research | 137 | 55,600 |
-| total | 302 | 123,965 |
+| total | 302 | 123,983 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | T Number theory | 22 | 9,380 |
 | D Discrete mathematics | 26 | 10,366 |
 | P Probability and statistics | 19 | 8,004 |
-| C Computation and applications | 42 | 17,749 |
+| C Computation and applications | 42 | 17,767 |
 | X Frontiers | 15 | 6,250 |
 
 ## Elementary
@@ -215,7 +215,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [C21](C-computation.md#c21-game-theory) | Game Theory | C4, P3 | 400 |
 | [C22](C-computation.md#c22-mathematical-finance) | Mathematical Finance | P6, C4 | 450 |
 | [C23](C-computation.md#c23-mathematical-biology) | Mathematical Biology | N9, N10, P4 | 450 |
-| [C24](C-computation.md#c24-control-theory) | Control Theory | N10, C4, P4 | 454 |
+| [C24](C-computation.md#c24-control-theory) | Control Theory | N10, C4, P4 | 472 |
 
 ## Research
 

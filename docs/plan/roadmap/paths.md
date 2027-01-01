@@ -15,7 +15,7 @@ A reading path is an ordered list of volumes for one kind of reader. The reader 
 | --- | --- | --- | --- | --- | --- |
 | 0 | School mathematics, from counting to precalculus | S24 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24 | 24 | 6,446 |
 | 1 | Pure mathematics major, to the end of a first graduate year | A10, G8, G6, G7, T2, N8, A8, A9, F3, P3, D3 | F1, A1, N1, A2, N2, D1, P1, F3, A3, A4, N3, N5, G1, G3, T1, D3, F6, A5, A6, A8, N6, N7, G4, G5, P3, A7, A9, N8, G6, G7, T2, A10, G8 | 33 | 14,580 |
-| 2 | Applied mathematics | C10, C13, N17, P6, C3, N10, C6, C24, C5 | F1, A1, N1, A2, N2, D1, P1, F3, N3, N4, N5, G1, D3, P2, C1, N6, N7, N10, G4, P3, C3, C4, C5, N8, N9, P4, C6, C8, N11, N17, P6, C10, C13, C24 | 34 | 15,030 |
+| 2 | Applied mathematics | C10, C13, N17, P6, C3, N10, C6, C24, C5 | F1, A1, N1, A2, N2, D1, P1, F3, N3, N4, N5, G1, D3, P2, C1, N6, N7, N10, G4, P3, C3, C4, C5, N8, N9, P4, C6, C8, N11, N17, P6, C10, C13, C24 | 34 | 15,048 |
 | 3 | Physicist | C16, C15, G16, G11, G12, C19, N12, N14, C8 | F1, A1, N1, A2, N2, D1, P1, F3, A3, A4, N3, N4, N5, G1, G3, A6, N6, N7, G4, G5, P3, A9, N8, N9, C8, N12, N14, G8, G9, G11, G12, G16, C14, C15, C19, C16 | 36 | 16,110 |
 | 4 | Computer scientist | D14, D15, F7, F5, C9, D4, C7, F6, D5, P5 | F1, A1, N1, A2, N2, D1, P1, F2, F3, F4, A3, A4, N3, N5, G1, T1, D2, D3, D12, F5, F6, F7, A5, N6, T4, P3, D4, C4, D5, P4, C9, D14, D15, P5, C7 | 35 | 15,226 |
 | 5 | Data scientist | C12, P7, P8, C13, C5, P5, C17 | F1, A1, N1, A2, N2, D1, P1, F3, N3, G1, D3, P2, C1, N6, N7, P3, C3, C4, C5, P4, P5, P8, P7, C12, C13, C17 | 26 | 11,603 |
