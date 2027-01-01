@@ -129,6 +129,13 @@ func main() {
 		fmt.Printf("AR(1) rho 0.9 n 10^6 b %5d: mean over 20 seeds (2026, 890..909) %.3f (se %.3f) sd %.3f  theory sd sqrt(2b/n)*19 %.3f\n",
 			b, m, se, sd, math.Sqrt(2*float64(b)/1e6)*19)
 	}
+	gam := -2 * 0.9 / ((1 - 0.9) * (1 - 0.9))
+	fmt.Printf("AR(1) rho 0.9: Gamma = -2 sum k gamma_k = -2 rho/(1-rho)^2 = %.1f; bias expansion 19 + Gamma/b:", gam)
+	for _, b := range bs {
+		fmt.Printf(" b %d: %.2f;", b, 19+gam/float64(b))
+	}
+	fmt.Printf(" MSE-optimal b* = (Gamma^2 n/sigma^4)^(1/3) = %.0f for n 10^6\n", math.Cbrt(gam*gam*1e6/(19*19)))
+	fmt.Printf("AR(1) rho 0.5: sigma^2 %.4f, Gamma %.4f, ESS for n 10^4 %.1f\n", 1.5/0.5, -2*0.5/0.25, 1e4/3)
 	var gv []float64
 	for s := uint64(0); s < 20; s++ {
 		x := drift.GibbsXPath(0.9, 1000000, drift.Seeded(2026, 910+s))
