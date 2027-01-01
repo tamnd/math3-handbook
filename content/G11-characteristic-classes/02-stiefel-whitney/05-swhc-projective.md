@@ -6,7 +6,7 @@ The tangent bundle of $\mathbb{R}P^n$ is a sum of copies of the tautological lin
 
 ## The tangent bundle
 
-Let $q \colon S^n \to \mathbb{R}P^n$ be the quotient map. It is a local diffeomorphism. G4 shows this for $n = 2$ in its section on the inverse function theorem, and the argument holds for each $n$. On the open hemisphere $\{ x_i > 0 \}$, the map $q$ followed by the affine chart of @thm:smf-projective sends $x$ to the quotients $x_j / x_i$ for $j \neq i$. This is a diffeomorphism onto $\mathbb{R}^n$, with the inverse $y \mapsto \hat y / |\hat y|$, where $\hat y$ has the entry $1$ at the place $i$ and the entries of $y$ at the other places. Also $q(-x) = q(x)$, so $dq_{-x}(-v) = dq_x(v)$ for each tangent vector $v$ at $x$, since the differential of $x \mapsto -x$ is $v \mapsto -v$. The tangent space $T_x S^n$ is the hyperplane $x^\perp$.
+Let $q \colon S^n \to \mathbb{R}P^n$ be the quotient map. It is a local diffeomorphism. @prop:tgt-double-cover shows this for $n = 2$, and the argument holds for each $n$. On the open hemisphere $\{ x_i > 0 \}$, the map $q$ followed by the affine chart of @thm:smf-projective sends $x$ to the quotients $x_j / x_i$ for $j \neq i$. This is a diffeomorphism onto $\mathbb{R}^n$, with the inverse $y \mapsto \hat y / |\hat y|$, where $\hat y$ has the entry $1$ at the place $i$ and the entries of $y$ at the other places. Also $q(-x) = q(x)$, so $dq_{-x}(-v) = dq_x(v)$ for each tangent vector $v$ at $x$, since the differential of $x \mapsto -x$ is $v \mapsto -v$. The tangent space $T_x S^n$ is the hyperplane $x^\perp$.
 
 Let $\gamma^\perp$ be the complement of $\gamma$ in the trivial bundle $\mathbb{R}P^n \times \mathbb{R}^{n+1}$ (@prop:clsp-metric). Its fibre at $L$ is $L^\perp$.
 
@@ -82,7 +82,7 @@ $$ \bar w(\mathbb{R}P^n) = (1 + a)^{-(n+1)} = (1 + a)^{n-1} . $$
 Also $(1 + a)(1 + a + \cdots + a^{n-1}) = 1 + a^n = (1 + a)^n$, and $1 + a$ is invertible, so $(1 + a)^{n-1} = 1 + a + \cdots + a^{n-1}$. Hence $\bar w_{n-1}(\mathbb{R}P^n) = a^{n-1} \neq 0$. By @prop:swhc-dual-classes an immersion in $\mathbb{R}^{n+k}$ needs $k \geq n - 1$. The dimension $2n - 2$ is $n + (n - 2)$.
 :::
 
-Whitney proved that each smooth $n$-manifold with $n \geq 2$ immerses in $\mathbb{R}^{2n-1}$ [@whitney1944b], as G4 states it in Section 4.5. So for $n = 2^r$ the bound of the theorem is sharp. For example, $\mathbb{R}P^4$ does not immerse in $\mathbb{R}^6$, and it immerses in $\mathbb{R}^7$.
+We state without proof a theorem of Whitney: each compact smooth $n$-manifold with $n \geq 2$ immerses in $\mathbb{R}^{2n-1}$ [@milnorstasheff1974, Section 4, p. 50]. So for $n = 2^r$ the bound of the theorem is sharp. For example, $\mathbb{R}P^4$ does not immerse in $\mathbb{R}^6$, and it immerses in $\mathbb{R}^7$.
 
 ::: example ex:swhc-rp9 (The space of dimension nine) {lean="none: Mathlib has no Stiefel-Whitney classes"}
 Let $n = 9$. In $H^*(\mathbb{R}P^9)$ we have $(1 + a)^{16} = 1 + a^{16} = 1$. So $\bar w(\mathbb{R}P^9) = (1 + a)^{-10} = (1 + a)^6 = (1 + a^2)^3 = 1 + a^2 + a^4 + a^6$. Since $\bar w_6 \neq 0$, the space $\mathbb{R}P^9$ does not immerse in $\mathbb{R}^{9 + 5} = \mathbb{R}^{14}$. Section 2.9 lists these bounds for $n \leq 16$.

@@ -79,9 +79,9 @@ The table lists the degrees $i$ with $w_i \neq 0$ and with $\bar w_i \neq 0$. Th
 | $n$ | $w_i \neq 0$ for $i =$ | $\bar w_i \neq 0$ for $i =$ | no immersion in |
 |---|---|---|---|
 | 1 | 0 | 0 | $\mathbb{R}^{0}$ |
-| 2 | 0, 1, 2 | 0, 1 | $\mathbb{R}^{2}$ |
+| 2 | 0 to 2 | 0, 1 | $\mathbb{R}^{2}$ |
 | 3 | 0 | 0 | $\mathbb{R}^{2}$ |
-| 4 | 0, 1, 4 | 0, 1, 2, 3 | $\mathbb{R}^{6}$ |
+| 4 | 0, 1, 4 | 0 to 3 | $\mathbb{R}^{6}$ |
 | 5 | 0, 2, 4 | 0, 2 | $\mathbb{R}^{6}$ |
 | 6 | 0 to 6 | 0, 1 | $\mathbb{R}^{6}$ |
 | 7 | 0 | 0 | $\mathbb{R}^{6}$ |
@@ -89,7 +89,7 @@ The table lists the degrees $i$ with $w_i \neq 0$ and with $\bar w_i \neq 0$. Th
 | 9 | 0, 2, 8 | 0, 2, 4, 6 | $\mathbb{R}^{14}$ |
 | 10 | 0, 1, 2, 3, 8, 9, 10 | 0, 1, 4, 5 | $\mathbb{R}^{14}$ |
 | 11 | 0, 4, 8 | 0, 4 | $\mathbb{R}^{14}$ |
-| 12 | 0, 1, 4, 5, 8, 9, 12 | 0, 1, 2, 3 | $\mathbb{R}^{14}$ |
+| 12 | 0, 1, 4, 5, 8, 9, 12 | 0 to 3 | $\mathbb{R}^{14}$ |
 | 13 | 0, 2, 4, 6, 8, 10, 12 | 0, 2 | $\mathbb{R}^{14}$ |
 | 14 | 0 to 14 | 0, 1 | $\mathbb{R}^{14}$ |
 | 15 | 0 | 0 | $\mathbb{R}^{14}$ |

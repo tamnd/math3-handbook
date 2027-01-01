@@ -2,7 +2,7 @@
 title: The splitting principle
 ---
 
-A sum of line bundles $L_1 \oplus \cdots \oplus L_k$ has the total class $\prod_i (1 + w_1(L_i))$ by the Whitney formula. So its classes are the elementary symmetric polynomials in classes of degree $1$. This section shows that each bundle becomes such a sum after a pullback that loses no cohomology. Then a formula for classes needs a proof for sums of line bundles only.
+A sum of line bundles $L_1 \oplus \cdots \oplus L_k$ has the total class $\prod_i (1 + w_1(L_i))$ by the Whitney formula. So its classes are the elementary symmetric polynomials in classes of degree $1$. This section shows that each bundle becomes such a sum after a pullback that loses no cohomology. Then a formula for classes needs a proof for sums of line bundles only. The order of the factors in a product of classes does not matter: by @thm:cup-commutative, $u v = (-1)^{p q} \, v u = v u$ in $H^*(X)$, since $-1 = 1$ in $\mathbb{Z}/2$.
 
 ## Products of projective spaces
 
@@ -53,7 +53,7 @@ where $e_i$ is the $i$-th elementary symmetric polynomial.
 The first claim is @eq:swhc-split. The classes $x_i$ restrict to the classes $x_i$ of each fibre $\operatorname{Fl}(E_b) \cong \operatorname{Fl}(\mathbb{R}^k)$, by naturality. So @lem:swhc-flags and @thm:swhc-leray-hirsch give the basis. The basis contains $1$, so $q^*$ is injective. By @thm:swhc-axioms, $q^* w(E) = w(q^* E) = \prod_i (1 + x_i)$, and the part of degree $i$ is $e_i(x_1, \dots, x_k)$.
 :::
 
-The space $\operatorname{Fl}(E)$ need not be a base. It is paracompact and Hausdorff, and this is all that the classes need. The **splitting principle** is the method that this theorem gives. To prove an identity between the classes of bundles over a base, pull it back by $q$ and prove it for sums of line bundles.
+This section does not show that $\operatorname{Fl}(E)$ is a base. It is paracompact and Hausdorff, and this is all that the classes need. The **splitting principle** is the method that this theorem gives. To prove an identity between the classes of bundles over a base, pull it back by $q$ and prove it for sums of line bundles.
 
 ## Uniqueness
 

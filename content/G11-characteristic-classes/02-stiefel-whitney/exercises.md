@@ -47,9 +47,9 @@ Let $E$ be a bundle of rank $2$ and $L$ a line bundle over a paracompact Hausdor
 :::
 
 ::: exercise exr:swhc-rp-orientable {level=2}
-(a) Show that $\mathbb{R}P^n$ is orientable exactly if $n$ is odd.
+(a) Let $n \geq 1$. Show that $\mathbb{R}P^n$ is orientable exactly if $n$ is odd.
 
-(b) Show that $\mathbb{R}P^m \times \mathbb{R}P^n$ is orientable exactly if $m$ and $n$ are both odd.
+(b) Let $m, n \geq 1$. Show that $\mathbb{R}P^m \times \mathbb{R}P^n$ is orientable exactly if $m$ and $n$ are both odd.
 
 (c) Let $n \geq 2$. Show that $w_1(\mathbb{R}P^n) = w_2(\mathbb{R}P^n) = 0$ exactly if $n \equiv 3$ modulo $4$.
 :::

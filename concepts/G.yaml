@@ -16254,7 +16254,7 @@
     en: []
     vi: []
   home: G11/02-stiefel-whitney/04-swhc-splitting
-  prerequisites: [stiefel-whitney-class, flag-manifold, whitney-sum, elementary-symmetric-polynomial]
+  prerequisites: [stiefel-whitney-class, whitney-sum]
   mathlib: none
 - id: stiefel-whitney-number
   term:
@@ -16264,5 +16264,5 @@
     en: [Stiefel-Whitney numbers]
     vi: [các số Stiefel-Whitney]
   home: G11/02-stiefel-whitney/08-swhc-numbers
-  prerequisites: [stiefel-whitney-class, fundamental-class, closed-manifold, cobordism-group, integer-partition]
+  prerequisites: [stiefel-whitney-class, fundamental-class, closed-manifold, cobordism-group]
   mathlib: none

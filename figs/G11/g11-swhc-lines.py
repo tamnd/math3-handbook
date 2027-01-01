@@ -17,7 +17,7 @@ from mhb.figlib import FULL, figure
 TAU = 2 * math.pi
 BX = (0.0, 3.0)               # the segment B
 XB = 1.5                      # the point b
-C = np.array([XB + 0.25, 1.25])
+C = np.array([XB, 1.25])        # the origin of E_b, straight above b
 U = np.array([0.95, 0.0])
 V = np.array([0.34, 0.5])
 PHI = [math.pi * k / 6 for k in range(6)]
@@ -57,7 +57,7 @@ def lines(a, b):
         ax.label((BX[1], 0), "B", pos="right", gap=4)
     corners = [C + s * U + t * V for s, t in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
     a.region(corners, color="series3", edge="muted", width=0.7)
-    a.helper((XB, 0.06), C - V)
+    a.helper((XB, 0.06), C)
     for phi in PHI:
         if phi != PHI_L:
             p, q = ends(phi)

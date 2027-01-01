@@ -7806,6 +7806,8 @@ symbols:
     concept: graph-spectrum
     volume: D3
     local:
+      - scope: G11/02-stiefel-whitney
+        meaning: 'the homomorphism \pi_1(X, x_0) \to \mathbb{Z}/2 that says along which loops a line bundle L turns over, as \mu_L'
       - scope: T4/09-isogenies
         meaning: the group mu_n of n-th roots of 1 in an algebraic closure
       - scope: D4/08-correlation-inequalities
@@ -26219,6 +26221,14 @@ symbols:
   - latex: 'x_E'
     meaning: 'the class w_1(\ell_E) of degree 1 of P(E), as x_E'
     concept: stiefel-whitney-class
+    volume: G11
+  - latex: '\ell_E'
+    meaning: 'the line bundle over P(E) whose fibre at a line L in a fibre of E is L itself, as \ell_E'
+    concept: tautological-bundle
+    volume: G11
+  - latex: 'w_r[.]'
+    meaning: 'the Stiefel-Whitney number of a closed manifold M for the partition r, as w_r[M]'
+    concept: stiefel-whitney-number
     volume: G11
   - latex: '\operatorname{Fl}(.)'
     meaning: 'the bundle of the flags of orthogonal lines in the fibres of E, as \operatorname{Fl}(E)'

@@ -52,7 +52,7 @@ In $\mathbb{Z}/2$ a sign does not matter, so the sum is $0$ exactly when $x^k$ i
 Let $E$ be a bundle of rank $k$ over a paracompact Hausdorff space $X$, and let $f \colon X \to \operatorname{Gr}_k$ be a classifying map. The $i$-th **Stiefel-Whitney class** of $E$ is $w_i(E) = f^* w_i(\gamma_k) \in H^i(X)$ for $1 \leq i \leq k$. Put $w_0(E) = 1$ and $w_i(E) = 0$ for $i > k$. The *total class* is $w(E) = 1 + w_1(E) + \cdots + w_k(E)$. For $k = 0$ it is $w(E) = 1$.
 :::
 
-The classes are well defined, since two classifying maps are homotopic by @thm:clsp-classification. Isomorphic bundles have the same classifying maps, so they have the same classes. If $X$ is a disjoint union of open sets $X_\lambda$ and $E$ has rank $k_\lambda$ over $X_\lambda$, we take the classes on each $X_\lambda$, in $H^*(X) = \prod_\lambda H^*(X_\lambda)$. A **characteristic class** of degree $n$ with coefficients in $\Lambda$, as in Section 1.5, assigns a class $c(E) \in H^n(X; \Lambda)$ to each bundle $E$ of rank $k$ over a base $X$. Isomorphic bundles must have the same class, and $c(g^* E) = g^* c(E)$ must hold for each map $g$ of bases. By part 2 of the next theorem each $w_i$ is a characteristic class with coefficients in $\mathbb{Z}/2$.
+The classes are well defined, since two classifying maps are homotopic by @thm:clsp-classification. Isomorphic bundles have the same classifying maps, so they have the same classes. If $X$ is a disjoint union of open sets $X_\lambda$ and $E$ has rank $k_\lambda$ over $X_\lambda$, we take the classes on each $X_\lambda$, in $H^*(X) = \prod_\lambda H^*(X_\lambda)$. A **characteristic class** of degree $n$ with coefficients in $\Lambda$, as in Section 1.5, assigns a class $c(E) \in H^n(X; \Lambda)$ to each bundle $E$ of rank $k$ over a base $X$. Isomorphic bundles must have the same class, and $c(g^* E) = g^* c(E)$ must hold for each map $g$ of bases. By part 2 of @thm:swhc-axioms each $w_i$ is a characteristic class with coefficients in $\mathbb{Z}/2$.
 
 ::: proposition prop:swhc-relation (The defining relation) {lean="none: Mathlib has no singular cohomology or cup product"}
 Let $E$ be a bundle of rank $k \geq 1$ over a paracompact Hausdorff space $X$. Then
@@ -61,10 +61,10 @@ If $X$ is a base, the classes $w_1(E), \dots, w_k(E)$ are the only classes with 
 :::
 
 ::: proof
-Let $f$ classify $E$, so $E \cong f^* \gamma_k$. By part 3 of @prop:swhc-projective-bundle, $x_E = \tilde{f}^* x$, and $\pi \tilde{f} = f \pi$. Apply $\tilde{f}^*$ to @eq:swhc-relation. Since $\tilde{f}^* \pi^* = \pi^* f^*$, this gives the relation. If $X$ is a base, then $P(E) \to X$ is a fibre bundle over a base, and the classes $x_E^j$ for $j < k$ restrict to bases of the fibres. By @thm:swhc-leray-hirsch the coefficients of $x_E^k$ in this basis are unique.
+Let $f$ classify $E$. An isomorphism $E \cong f^* \gamma_k$ gives a homeomorphism $P(E) \cong P(f^* \gamma_k)$ over $X$, and it matches the line bundles $\ell$. So we may take $E = f^* \gamma_k$. By part 3 of @prop:swhc-projective-bundle, $x_E = \tilde{f}^* x$, and $\pi \tilde{f} = f \pi$. Apply $\tilde{f}^*$ to @eq:swhc-relation. Since $\tilde{f}^* \pi^* = \pi^* f^*$, this gives the relation. If $X$ is a base, then $P(E) \to X$ is a fibre bundle over a base, and the classes $x_E^j$ for $j < k$ restrict to bases of the fibres. By @thm:swhc-leray-hirsch the coefficients of $x_E^k$ in this basis are unique.
 :::
 
-The class $x_E$ is the first class of $\ell_E$, since $x_E = f^* a = f^* w_1(\gamma) = w_1(f^* \gamma) = w_1(\ell_E)$ by part 4 of the next theorem. Chapter 4 uses the same letters $\ell_E$ and $x_E$ for complex bundles.
+The class $x_E$ is the first class of $\ell_E$, since $x_E = f^* a = f^* w_1(\gamma) = w_1(f^* \gamma) = w_1(\ell_E)$ by part 4 of @thm:swhc-axioms. Chapter 4 uses the same letters $\ell_E$ and $x_E$ for complex bundles.
 
 ## The four properties
 

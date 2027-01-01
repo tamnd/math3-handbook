@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G11-characteristic-classes/00-front/01-g11-how-to-use.md
-source_hash: "5cb3279f"
+source_hash: "d6d6121d"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,10 +56,10 @@ Cuốn sách dành cho học viên cao học, và cho những người lớn t�
 
 Bạn cần các phần sau đây của những cuốn trước.
 
-- Từ G4 Đa tạp: Mục 6.1 đến 6.7 về phân thớ vectơ. Mục 1.5 có các đa tạp Grassmann xem như các đa tạp, và Mục 3.4 có các đa tạp con nhúng. Mục 4.2 và 4.5 có phân hoạch đơn vị và phép nhúng, và Mục 9.1 và 9.3 có định hướng. Mục 10.1 đến 10.7 nói về đối đồng điều de Rham.
-- Từ G5 Tôpô đại số: Mục 1.6, 5.2, 5.3 và 8.6 về phức CW và sự mở rộng của đồng luân. Mục 2.3 và 2.5 có nhóm cơ bản và đường tròn. Mục 4.7 có nhóm quay, và Mục 5.1 có các ô của các không gian xạ ảnh. Mục 7.2 đến 7.5, 8.2 và 8.3 nói về đồng điều. Mục 9.4 đến 9.7 và 10.2 đến 10.5 có đối đồng điều và các tích của nó, và Mục 10.7 có bất biến Hopf. Mục 11.2 đến 11.6 nói về lớp cơ bản và đối ngẫu.
+- Từ G4 Đa tạp: Mục 6.1 đến 6.7 về phân thớ vectơ. Mục 1.5 có các đa tạp Grassmann xem như các đa tạp, và Mục 3.4 có các đa tạp con nhúng. Mục 2.6 và 3.1 có phủ hai lớp của mặt phẳng xạ ảnh và các phép dìm. Mục 4.2 và 4.5 có phân hoạch đơn vị và phép nhúng, và Mục 9.1 và 9.3 có định hướng. Mục 10.1 đến 10.7 nói về đối đồng điều de Rham.
+- Từ G5 Tôpô đại số: Mục 1.1, 1.2 và 1.6 về đồng luân và sự mở rộng của đồng luân, và Mục 5.2, 5.3 và 8.6 về phức CW. Mục 2.3 và 2.5 có nhóm cơ bản và đường tròn, và Mục 4.2, 4.3 và 4.5 có không gian phủ. Mục 4.7 có nhóm quay, và Mục 5.1 có các ô của các không gian xạ ảnh. Mục 7.2 đến 7.5, 8.2 và 8.3 nói về đồng điều. Mục 9.4 đến 9.7 và 10.2 đến 10.5 có đối đồng điều và các tích của nó, và Mục 10.7 có bất biến Hopf. Mục 11.2 đến 11.6 nói về lớp cơ bản và đối ngẫu.
 - Từ G8 Hình học Riemann: Mục 2.2 và 2.4 đến 2.6 về liên thông trên phân thớ vectơ và độ cong của chúng. Chỉ Chương 6 dùng các mục này.
-- Từ G9 Tôpô vi phân: Mục 2.3 và 2.4 về ánh xạ hoành, 4.2 đến 4.7 về giao có định hướng, và 5.2 đến 5.4 và 5.8 về các ống. Mục 6.3 và 6.5 nói về hàm Morse, và Mục 8.2 và 8.4 đến 8.6 nói về cobordism. Mục 1.7 đặt mỗi đa tạp vào một không gian Euclid như một tập đóng.
+- Từ G9 Tôpô vi phân: Mục 2.3 và 2.4 về ánh xạ hoành, 4.2 đến 4.7 về giao có định hướng, và 5.2 đến 5.5 và 5.8 về các ống và các vành cổ. Lời giải của Chương 2 dùng Mục 1.6 về giá trị chính quy. Mục 6.3 và 6.5 nói về hàm Morse, và Mục 8.2 và 8.4 đến 8.6 nói về cobordism. Mục 1.7 đặt mỗi đa tạp vào một không gian Euclid như một tập đóng.
 - Từ A2 Đại số tuyến tính nâng cao: Mục 11.2, 11.3, 12.2 và 12.3 về tích tenxơ và lũy thừa ngoài, và Mục 9.1 và 9.3 về các dạng chuẩn của ma trận.
 - Từ G1 Tôpô: Mục 6.3, 7.3 và 10.4 về không gian chuẩn tắc và phân hoạch đơn vị. Mục 2.5, 3.3, 5.2 và 5.5 có tôpô cuối, không gian thương và tập compact. Mục 12.3 và 12.4 có tôpô compact-mở và luật mũ.
 

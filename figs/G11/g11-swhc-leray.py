@@ -15,7 +15,7 @@ from mhb.figlib import FULL, figure
 
 TAU = 2 * math.pi
 K = 0.45                      # the squeeze of the disc seen from the side
-FL = (0.12, 0.7)              # a fibre runs from this height to that one above its point
+FL = (0.0, 0.36)              # a fibre runs from this height to that one above its point
 
 
 def inU(r):
@@ -35,7 +35,8 @@ for r in np.linspace(0, 1, 2001):
     assert (inU(r) and inV(r)) == inW(r)
 assert inU(1) and not inV(1) and not inU(0.5) and inV(0.5)
 
-BASE = [(0.0, 0.0)] + [(0.55 * math.cos(TAU * k / 4 + TAU / 8), 0.55 * math.sin(TAU * k / 4 + TAU / 8)) for k in range(4)] + \
+RING = math.radians(55)       # the turn of the ring, so that no fibre ends at another point
+BASE = [(0.0, 0.0)] + [(0.55 * math.cos(TAU * k / 4 + RING), 0.55 * math.sin(TAU * k / 4 + RING)) for k in range(4)] + \
        [(math.cos(TAU * k / 8), math.sin(TAU * k / 8)) for k in range(8)]
 for x, y in BASE:
     assert x * x + y * y <= 1 + 1e-12
@@ -68,7 +69,7 @@ def leray(a, b):
     a.segment(P(*B, FL[0]), P(*B, FL[1]), color="series2", width=1.1)
     a.point(P(*B), color="series2", r=1.4)
     a.label(P(*B), "b", pos="below", color="series2", gap=3)
-    a.label(P(*B, FL[1]), "E_b", pos="above", color="series2", gap=2)
+    a.label(P(*B, FL[1]), "E_b", pos="right", color="series2", gap=3)
     a.point(P(1, 0), color="ink", r=1.8)
     a.label(P(1, 0), "e^0", pos="right", gap=4)
     a.label(P(math.cos(-2.3), math.sin(-2.3)), "e^1", pos="below left", color="series1", gap=3)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.32pt" height="146.59pt" viewBox="0 0 369.32 146.59">
 <!-- figure g11-swhc-lines from figs/G11/g11-swhc-lines.py, function lines; fig:swhc-lines -->
-<metadata id="m3-figure">{"name": "g11-swhc-lines", "source": "figs/G11/g11-swhc-lines.py", "function": "lines", "labels": ["fig:swhc-lines"], "sha256": "d396536f4332e30213ed3184e167a0366036d7e4090dab1474dd77da87984f9c", "alt": "Two panels. On the left, a horizontal segment B with a point b, and above b a slanted parallelogram, the plane E_b, with six lines through its centre. One of them, L, is in colour. On the right, the same segment B with three circles above it. The middle one, above b, is the circle P(E_b) of the lines in E_b. A point L on it is in colour, with a short segment through it labelled as the fibre of ell_E at L."}</metadata>
+<metadata id="m3-figure">{"name": "g11-swhc-lines", "source": "figs/G11/g11-swhc-lines.py", "function": "lines", "labels": ["fig:swhc-lines"], "sha256": "245aa218f66f6155fcc9d087f4d69d24cb19e369164c589350bbd18a1c3fd6df", "alt": "Two panels. On the left, a horizontal segment B with a point b, and above b a slanted parallelogram, the plane E_b, with six lines through its centre. One of them, L, is in colour. On the right, the same segment B with three circles above it. The middle one, above b, is the circle P(E_b) of the lines in E_b. A point L on it is in colour, with a short segment through it labelled as the fibre of ell_E at L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -57,17 +57,17 @@
 <path clip-rule="nonzero" d="M 306 14 L 368.46 14 L 368.46 80 L 306 80 Z M 306 14 "/>
 </clipPath>
 </defs>
-<path fill="#dbefed" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 33.53 -66.96 L 129.35 -66.96 L 163.65 -16.53 L 67.84 -16.53 Z M 33.53 -66.96 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
+<path fill="#dbefed" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 20.92 -66.96 L 116.76 -66.96 L 151.06 -16.53 L 55.22 -16.53 Z M 20.92 -66.96 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 10.32 -104.77 L 161.63 -104.77 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 85.98 -101.76 L 81.44 -66.96 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 54.51 -41.73 L 142.67 -41.73 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 45.41 -55.13 L 151.8 -28.35 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 82.83 -64.94 L 114.38 -18.54 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 108.26 -64.94 L 88.93 -18.54 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 133.57 -55.13 L 63.61 -28.35 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
-<path fill="none" stroke-width="1.295" stroke="#1d4ed8" stroke-miterlimit="10" d="M 57.37 -64.94 L 139.81 -18.54 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 85.98 -101.76 L 85.98 -41.73 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 41.9 -41.73 L 130.06 -41.73 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 32.8 -55.13 L 139.18 -28.35 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 70.21 -64.94 L 101.77 -18.54 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 95.67 -64.94 L 76.31 -18.54 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 120.96 -55.13 L 51 -28.35 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
+<path fill="none" stroke-width="1.295" stroke="#1d4ed8" stroke-miterlimit="10" d="M 44.76 -64.94 L 127.22 -18.54 " transform="matrix(0.997, 0, 0, -0.997, -7.58, 1.199)"/>
 <path fill="#1f2328" d="M 79.84 105.68 C 79.84 104.74 79.09 103.99 78.16 103.99 C 77.22 103.99 76.47 104.74 76.47 105.68 C 76.47 106.61 77.22 107.37 78.16 107.37 C 79.09 107.37 79.84 106.61 79.84 105.68 Z M 79.84 105.68 "/>
-<path fill="#1f2328" d="M 91.93 42.81 C 91.93 42.15 91.39 41.62 90.73 41.62 C 90.08 41.62 89.54 42.15 89.54 42.81 C 89.54 43.47 90.08 44 90.73 44 C 91.39 44 91.93 43.47 91.93 42.81 Z M 91.93 42.81 "/>
+<path fill="#1f2328" d="M 79.35 42.81 C 79.35 42.15 78.82 41.62 78.16 41.62 C 77.5 41.62 76.96 42.15 76.96 42.81 C 76.96 43.47 77.5 44 78.16 44 C 78.82 44 79.35 43.47 79.35 42.81 Z M 79.35 42.81 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="76.216" y="117.592"/>
 </g>
@@ -75,13 +75,13 @@
 <use xlink:href="#glyph-0-1" x="159.278" y="108.56"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-2" x="129.436" y="15.972"/>
+<use xlink:href="#glyph-0-2" x="116.885" y="15.972"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="127.08" y="69.9"/>
+<use xlink:href="#glyph-0-3" x="114.501" y="69.9"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="131.864" y="71.778"/>
+<use xlink:href="#glyph-1-0" x="119.285" y="71.778"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="79.297" y="139.061"/>

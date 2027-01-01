@@ -42,8 +42,9 @@ assert np.linalg.norm(kappa(THQ, 3 / 4)) < np.linalg.norm(Q) < np.linalg.norm(ka
 TN, TE = -0.12 * math.pi, 0.2 * math.pi                         # where the labels of N_- and e_(1/8)(M) point to
 
 ALT = ("An oval region with three slight bulges, bounded by the curve M. Along M runs a thin strip N_- in one colour. Inside the "
-       "strip a dashed curve, e_{1/8}(M), runs parallel to M. Everything inside the strip is the set A, in a second colour, and "
-       "a band C across the middle of A, parallel to M, is in a third colour. A point q lies in the middle of the band.")
+       "strip a dashed curve, e_{1/8}(M), runs parallel to M. Everything inside the strip is the set A, in a second colour. The "
+       "outer part of A is a band C of the collar, next to the strip N_- and parallel to M, in a third colour. A point q lies in "
+       "the middle of the band.")
 
 
 @figure("g11-swhc-collar", size=(FULL, 2.3), alt=ALT)

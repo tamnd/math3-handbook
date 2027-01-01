@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.93pt" height="162.13pt" viewBox="0 0 288.93 162.13">
 <!-- figure g11-swhc-collar from figs/G11/g11-swhc-collar.py, function collar; fig:swhc-collar -->
-<metadata id="m3-figure">{"name": "g11-swhc-collar", "source": "figs/G11/g11-swhc-collar.py", "function": "collar", "labels": ["fig:swhc-collar"], "sha256": "ba4ffa541a8fe8a0908fbb46eb8716ee037fa8c3ccda5a58080384cbc1e65510", "alt": "An oval region with three slight bulges, bounded by the curve M. Along M runs a thin strip N_- in one colour. Inside the strip a dashed curve, e_{1/8}(M), runs parallel to M. Everything inside the strip is the set A, in a second colour, and a band C across the middle of A, parallel to M, is in a third colour. A point q lies in the middle of the band."}</metadata>
+<metadata id="m3-figure">{"name": "g11-swhc-collar", "source": "figs/G11/g11-swhc-collar.py", "function": "collar", "labels": ["fig:swhc-collar"], "sha256": "e07ef2de1206292936c1ce322e9e70838e82a4e01240dde5021b3d6a834469e8", "alt": "An oval region with three slight bulges, bounded by the curve M. Along M runs a thin strip N_- in one colour. Inside the strip a dashed curve, e_{1/8}(M), runs parallel to M. Everything inside the strip is the set A, in a second colour. The outer part of A is a band C of the collar, next to the strip N_- and parallel to M, in a third colour. A point q lies in the middle of the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
