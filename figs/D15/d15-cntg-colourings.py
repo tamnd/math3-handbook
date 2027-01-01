@@ -65,7 +65,7 @@ def small(c, ox, oy, x, cycle, ring):
     for v in (1, 2, 3, 4):
         k = x[v - 1]
         c.point(p[v], r=2.0, color=SERIES[k])
-        c.text(p[v], k, pos=ANG[v], size="footnotesize", gap=2.2, color=SERIES[k])
+        c.text(p[v], k, pos=ANG[v], size="footnotesize", gap=6.5 if ring and v == 4 else 2.2, color=SERIES[k])
         if ring and v == 4:
             c.circle(p[v], 0.14, color="ink", width=style.CTRL)
     c.text((ox + 0.35, oy - 0.38), x, pos="below", size="scriptsize")
