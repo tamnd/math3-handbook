@@ -1,7 +1,7 @@
 ---
 title: Al-Kashi và chu vi hình tròn
 source: content/F12-history-of-mathematics/06-mathematics-in-arabic/08-arab-kashi.md
-source_hash: "658c942c"
+source_hash: "0d2d80ab"
 translator: agent
 reviewed_by: ""
 ---

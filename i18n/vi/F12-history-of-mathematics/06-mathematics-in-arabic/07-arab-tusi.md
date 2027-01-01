@@ -44,7 +44,7 @@ Với $b = 12$ ta được $m = 2$ và cận $2m^3 = 16$. @fig:arab-tusi vẽ $1
 Đồ thị của $12x - x^3$ với $x \ge 0$, với điểm cao nhất $(2, 16)$ của nó. Mức 11 gặp nó hai lần, mức 16 tiếp xúc với nó tại $x = 2$, và mức 17 không gặp nó.
 :::
 
-Ba phương trình diễn ra như @thm:arab-tusi nói.
+Ba phương trình này đúng như @thm:arab-tusi nói.
 
 - $x^3 + 11 = 12x$ phân tích thành $(x - 1)(x^2 + x - 11) = 0$. Các nghiệm dương của nó là $1$ và $(-1 + \sqrt{45})/2 \approx 2.8541019662$.
 - $x^3 + 16 = 12x$ phân tích thành $(x - 2)^2(x + 4) = 0$. Nghiệm dương duy nhất của nó là 2.

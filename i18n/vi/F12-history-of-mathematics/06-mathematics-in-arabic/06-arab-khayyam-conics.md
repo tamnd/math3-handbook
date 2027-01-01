@@ -1,22 +1,22 @@
 ---
-title: Phương trình bậc ba từ các thiết diện cônic
+title: Phương trình bậc ba từ các đường cônic
 source: content/F12-history-of-mathematics/06-mathematics-in-arabic/06-arab-khayyam-conics.md
-source_hash: "e0213343"
+source_hash: "cfd61d01"
 translator: agent
 reviewed_by: ""
 ---
 
-Khayyam giải mỗi loại bậc ba của Mục 6.5 bằng hai thiết diện cônic. Các đường thẳng xác định các đường cong đến từ các hệ số, và một tọa độ của một điểm chung là nghiệm. Ông chỉ cần hai cuốn đầu tiên của bộ Conics của Apollonius [@woepcke1851, pp. 7-9], là phần còn lại được bằng tiếng Ả Rập (@sec:arch-transmission).
+Khayyam giải mỗi loại bậc ba của Mục 6.5 bằng hai đường cônic. Các đường thẳng xác định các đường cong đến từ các hệ số, và một tọa độ của một điểm chung là nghiệm. Ông chỉ cần hai Quyển đầu tiên của Conics của Apollonius [@woepcke1851, pp. 7-9], và hai quyển này đến với ông bằng tiếng Ả Rập (@sec:arch-transmission).
 
 ::: definition def:arab-khayyam-construction (Phép dựng phương trình bậc ba của Khayyam) {lean="none: the name of a method of construction, not a mathematical object"}
-**Phép dựng phương trình bậc ba của Khayyam** tìm một nghiệm dương của một loại bậc ba như một độ dài trong một hình vẽ. Nó dựng hai thiết diện cônic từ các đường thẳng được tạo ra từ các hệ số, lấy một điểm tại đó chúng cắt nhau, và hạ các đường vuông góc từ điểm đó. Một đường vuông góc, hoặc đoạn thẳng mà nó cắt ra, là nghiệm.
+**Phép dựng phương trình bậc ba của Khayyam** tìm một nghiệm dương của một loại bậc ba như một độ dài trong một hình vẽ. Nó dựng hai đường cônic từ các đường thẳng được tạo ra từ các hệ số, lấy một điểm tại đó chúng cắt nhau, và hạ các đường vuông góc từ điểm đó. Một đường vuông góc, hoặc đoạn thẳng mà nó cắt ra, là nghiệm.
 :::
 
 ## Loại thứ nhất: một lập phương và các căn bằng một số
 
 Tam thức thứ nhất trong sáu tam thức mới là $x^3 + bx = c$ [@woepcke1851, p. 32]. Phép dựng của nó như sau [@woepcke1851, pp. 32-33]. Cho $AB$ là cạnh của một hình vuông bằng số căn, nên $AB^2 = b$. Cho $BC$ vuông góc với $AB$, sao cho khối trên đáy $AB^2$ với chiều cao $BC$ bằng số, nên $AB^2 \cdot BC = c$. Kéo dài $AB$ quá $B$ tới $Z$. Vẽ parabol có đỉnh $B$, trục $BZ$ và tham số $AB$, và vẽ một nửa đường tròn trên $BC$. Cho $D$ là điểm tại đó chúng cắt nhau, và hạ các đường vuông góc $DZ$ xuống $BZ$ và $DE$ xuống $BC$. Khi đó $BE$ là nghiệm.
 
-Tham số là [[latus-rectum|latus rectum (cạnh thẳng)]] của Chương 4, tức là $\ell$ của tính chất đặc trưng @eq:arch-symptom. Bản quét sách của Woepcke mà chúng tôi đã mở thiếu tấm hình có hình vẽ này, nên @fig:arab-conics theo văn bản. Nó vẽ ví dụ $x^3 + 6x = 20$, hàng thứ ba của bảng ở đầu tập này.
+Tham số là [[latus-rectum|latus rectum (cạnh thẳng)]] của Chương 4, tức là $\ell$ của tính chất đặc trưng @eq:arch-symptom. Bản quét sách của Woepcke mà chúng tôi đã mở thiếu phụ bản có hình vẽ này, nên @fig:arab-conics theo văn bản. Nó vẽ ví dụ $x^3 + 6x = 20$, hàng thứ ba của bảng ở đầu cuốn sách này.
 
 ::: figure fig:arab-conics {fig=f12-arab-conics width=0.5}
 Phép dựng của Khayyam cho $x^3 + 6x = 20$. Ở đây $AB = \sqrt6$ và $BC = \frac{10}{3}$. Parabol có đỉnh $B$ và tham số $AB$ cắt nửa đường tròn trên $BC$ tại $D$, và $BE = 2$ là nghiệm. Theo văn bản của [@woepcke1851, pp. 32-34].
@@ -61,7 +61,7 @@ Phép dựng cho một độ dài, không cho một số. Để có các chữ s
 
 ## Loại thứ hai: một lập phương và một số bằng các căn
 
-Tam thức thứ hai là $x^3 + c = bx$ [@woepcke1851, p. 34]. Lại có $AB^2 = b$ và $AB^2 \cdot BC = c$. [[parabola|Parabol]] có đỉnh $B$ và tham số $AB$. Đường cong thứ hai là một [[hyperbola|đường hypebol]] có đỉnh $C$ và trục nằm dọc theo $BC$, có tham số và trục thực đều bằng $BC$ [@woepcke1851, p. 35]. Về đường này, Khayyam dẫn cuốn thứ nhất của bộ Conics theo số hiệu của mệnh đề.
+Tam thức thứ hai là $x^3 + c = bx$ [@woepcke1851, p. 34]. Lại có $AB^2 = b$ và $AB^2 \cdot BC = c$. [[parabola|Parabol]] có đỉnh $B$ và tham số $AB$. Đường cong thứ hai là một [[hyperbola|đường hypebol]] có đỉnh $C$ và trục nằm dọc theo $BC$, có tham số và trục thực đều bằng $BC$ [@woepcke1851, p. 35]. Về đường này, Khayyam dẫn Quyển I của Conics theo số hiệu của mệnh đề.
 
 Trong các tọa độ ở trên, đường hypebol là $y^2 = x(x - q)$. Đo từ đỉnh $C$ của nó, với $x = q + X$, phương trình này là $y^2 = qX + X^2$. Đây là tính chất đặc trưng @eq:arch-symptom với $\ell = q$ và hệ số của $X^2$ bằng 1.
 

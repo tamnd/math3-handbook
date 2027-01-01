@@ -8,7 +8,7 @@ Jamshid al-Kashi's treatise on the circumference of the circle has a colophon da
 
 Al-Kashi takes a circle of radius 60, so the diameter is 120. For the regular $n$-gon inscribed in it, let $k_n$ be the chord of the rest of the half circle, so $k_n = 120 \cos(180^\circ/n)$. Then $k_3 = 60$, and [@hogendijk2007, p. 193]
 $$ k_{2n} = \sqrt{60\,(120 + k_n)} . $$ {#eq:arab-kashi-double}
-This follows from $1 + \cos\theta = 2\cos^2(\theta/2)$, which gives $60(120 + k_n) = 120^2 \cos^2(90^\circ/n)$. He computes each root to twenty places in base sixty, and he writes the digits in abjad numerals, with letters of the alphabet [@hogendijk2007, p. 193]. The side of the $n$-gon and $k_n$ are the legs of a right triangle on the diameter. So the inner perimeter is $n\sqrt{120^2 - k_n^2}$ [@hogendijk2007, p. 194]. Archimedes stopped at 96 sides (@sec:arch-circle).
+This follows from $1 + \cos\theta = 2\cos^2(\theta/2)$, which gives $60(120 + k_n) = 120^2 \cos^2(90^\circ/n)$. He computes each root to twenty places in base sixty, and he writes the digits in abjad numerals, with letters of the alphabet [@hogendijk2007, p. 193]. The side of the $n$-gon and $k_n$ are the legs of a right triangle on the diameter. So the inner perimeter, the perimeter of the inscribed polygon, is $n\sqrt{120^2 - k_n^2}$ [@hogendijk2007, p. 194]. Archimedes stopped at 96 sides (@sec:arch-circle).
 
 ## How many sides are enough
 
@@ -45,7 +45,7 @@ inner = newF().Mul(newF().SetInt64(n), s)
 outer = newF().Quo(newF().Mul(two, inner), c) // C/I = 2/c
 ```
 
-Cut off at the tenth place, the inner perimeter is $6;16,59,28,1,34,51,46,14,49,45$, which is al-Kashi's corrected lower bound. The outer perimeter is $\dots,14,50,14$, and al-Kashi's $50,15$ is a safe upper bound. The value $2\pi$ itself is $\dots,14,49,55$. Al-Kashi's value exceeds $2\pi$ by $7.92 \cdot 10^{-18}$, less than a tenth of a unit of the ninth place.
+Cut off at the tenth place, the inner perimeter is $6;16,59,28,1,34,51,46,14,49,45$, which is al-Kashi's corrected lower bound. The outer perimeter, the perimeter of the circumscribed polygon, is $\dots,14,50,14$, and al-Kashi's $50,15$ is a safe upper bound. The value $2\pi$ itself is $\dots,14,49,55$. Al-Kashi's value exceeds $2\pi$ by $7.92 \cdot 10^{-18}$, less than a tenth of a unit of the ninth place.
 
 One slip shows how he worked. The manuscript gives the number of sides in words as 800,335,168, but $3 \cdot 2^{28} = 805{,}306{,}368$. Its form in base sixty, $1,2,8,16,12,48$, is correct. Hogendijk reads the slip as a sign that al-Kashi was not at home with computation in base ten [@hogendijk2007, p. 200].
 

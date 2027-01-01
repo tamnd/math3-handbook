@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Bốn công trình mang chương này. Bản tiếng Anh của Rosen về al-Khwarizmi, in năm 1831 cùng với văn bản tiếng Ả Rập và các ghi chú [@rosen1831], cho sáu loại, các quy tắc và các hình vẽ. Bản tiếng Pháp năm 1851 của Woepcke về cuốn đại số của Khayyam [@woepcke1851] cho hai mươi lăm loại và các phép dựng, và lời tựa của nó so sánh Khayyam với những nhà hình học khác viết bằng tiếng Ả Rập. Công trình nghiên cứu năm 2007 của Hogendijk [@hogendijk2007] thuật lại các con số của Treatise on the Circumference của al-Kashi. Ấn bản năm 1915 của Karpinski [@karpinski1915] in bản tiếng Latinh của Robert xứ Chester cùng với một bản dịch tiếng Anh.
+Chương này dựa trên bốn công trình. Bản tiếng Anh của Rosen về al-Khwarizmi, in năm 1831 cùng với văn bản tiếng Ả Rập và các ghi chú [@rosen1831], cho sáu loại, các quy tắc và các hình vẽ. Bản tiếng Pháp năm 1851 của Woepcke về cuốn đại số của Khayyam [@woepcke1851] cho hai mươi lăm loại và các phép dựng, và lời tựa của nó so sánh Khayyam với những nhà hình học khác viết bằng tiếng Ả Rập. Công trình nghiên cứu năm 2007 của Hogendijk [@hogendijk2007] thuật lại các con số của Treatise on the Circumference của al-Kashi. Ấn bản năm 1915 của Karpinski [@karpinski1915] in bản tiếng Latinh của Robert xứ Chester cùng với một bản dịch tiếng Anh.
 
 Chúng tôi chưa mở ấn bản năm 1986 của Rashed về al-Tusi, bài báo năm 1989 của Hogendijk về al-Tusi, ấn bản năm 1931 của Kasir về Khayyam, hoặc bài báo năm 1954 của Aaboe. Vậy chương này không phát biểu điều gì lấy từ chúng. Mục 6.7 chứng minh quy tắc cho số nghiệm dương theo cách nói hiện đại, và nó không nói al-Tusi đã chứng minh quy tắc đó như thế nào. Niên đại của Khayyam và của al-Tusi chưa được xác nhận trong một nguồn đã mở.
 

@@ -12,7 +12,7 @@ Cuốn đại số của al-Khwarizmi tới châu Âu bằng tiếng Latinh vào
 
 Robert xứ Chester làm bản dịch của mình khi ông sống ở Segovia, vào năm 1183 của Kỷ nguyên Tây Ban Nha, tức là năm 1145 sau Công nguyên [@karpinski1915, p. 13]. Karpinski viết: “Chắc chắn bản dịch sớm nhất của cuốn đại số Ả Rập, dù không phải là bản được dùng rộng rãi nhất, là bản do Robert xứ Chester làm” (p. 33).
 
-Gerard xứ Cremona đã sang Tây Ban Nha để đọc Ptolemy bằng tiếng Ả Rập, và ông đã dành cả đời cho các bản dịch từ tiếng Ả Rập. Một danh sách sớm các bản dịch của ông có cuốn đại số của al-Khwarizmi. Karpinski nói thêm rằng “có vẻ có khả năng bản tiếng Latinh do Libri công bố là do tay ông làm” (p. 24). Trong một bản dịch khác của mình, Gerard dùng các từ res và census cho ẩn số và bình phương của nó (p. 24).
+Gerard xứ Cremona đã sang Tây Ban Nha để đọc Ptolemy bằng tiếng Ả Rập, và ông đã dành cả đời cho các bản dịch từ tiếng Ả Rập. Một danh sách sớm các bản dịch của ông có cuốn đại số của al-Khwarizmi. Karpinski nói thêm rằng “có vẻ nhiều khả năng bản tiếng Latinh do Libri công bố là do tay ông làm” (p. 24). Trong một bản dịch khác của mình, Gerard dùng các từ res và census cho ẩn số và bình phương của nó (p. 24).
 
 ## Các từ trong tiếng Latinh
 
@@ -28,7 +28,7 @@ Danh sách các chữ viết tắt của Karpinski cho các từ Latinh chỉ ba
 
 ## Fibonacci
 
-Fibonacci viết trước Roger Bacon. Cuốn Liber abaci của ông có một chương với nhan đề Aljebra et almuchabala (pp. 33-34). Bản thảo đầu tiên có từ năm 1202, và một bản sửa lại năm 1228 được đề tặng Michael Scotus (p. 34). Karpinski kể rằng Woepcke đã chỉ ra rằng Fibonacci lấy nhiều bài toán từ al-Khwarizmi. Một vài bài trong số đó có thể đã đến qua Abu Kamil (p. 34). Roger Bacon (1214-1294) có nhắc tới cuốn đại số, nhưng Karpinski đánh giá rằng ông “chỉ quen biết hời hợt với môn này” (p. 33).
+Fibonacci viết trước Roger Bacon. Cuốn Liber abaci của ông có một chương với nhan đề Aljebra et almuchabala (pp. 33-34). Bản thảo đầu tiên có từ năm 1202, và một bản sửa lại năm 1228 được đề tặng Michael Scotus (p. 34). Karpinski kể rằng Woepcke đã chỉ ra rằng Fibonacci lấy nhiều bài toán từ al-Khwarizmi. Một vài bài trong số đó có thể đã đến qua Abu Kamil (p. 34). Roger Bacon (1214-1294) có nhắc tới cuốn đại số, nhưng Karpinski đánh giá rằng ông “chỉ hiểu biết hời hợt về môn này” (p. 33).
 
 Bảng sau gom các niên đại mà Karpinski đưa ra. Nó dựa trên một nguồn thứ cấp duy nhất này, và chúng tôi đã không kiểm tra các niên đại trong các bản chép tay.
 

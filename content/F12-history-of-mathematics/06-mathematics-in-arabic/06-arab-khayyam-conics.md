@@ -2,7 +2,7 @@
 title: Cubics from conic sections
 ---
 
-Khayyam solves each of the cubic kinds of Section 6.5 with two conic sections. The lines that fix the curves come from the coefficients, and one coordinate of a common point is the root. He needs only the first two books of the Conics of Apollonius [@woepcke1851, pp. 7-9], which survived in Arabic (@sec:arch-transmission).
+Khayyam solves each of the cubic kinds of Section 6.5 with two conic sections. The lines that fix the curves come from the coefficients, and one coordinate of a common point is the root. He needs only the first two books of the Conics of Apollonius [@woepcke1851, pp. 7-9], which reached him in Arabic (@sec:arch-transmission).
 
 ::: definition def:arab-khayyam-construction (Khayyam's construction of a cubic) {lean="none: the name of a method of construction, not a mathematical object"}
 **Khayyam's construction of a cubic** finds a positive root of a cubic kind as a length in a figure. It builds two conic sections from lines made from the coefficients, takes a point where they meet, and drops perpendiculars from that point. One perpendicular, or the segment it cuts off, is the root.
