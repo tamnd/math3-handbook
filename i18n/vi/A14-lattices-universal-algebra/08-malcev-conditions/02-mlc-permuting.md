@@ -13,7 +13,7 @@ Một cặp $(a, c)$ trong $\theta \circ \varphi$: một bước $\theta$ từ $
 :::
 
 ::: definition def:mlc-permutable (Có tương đẳng giao hoán) {lean="none: Mathlib has Relation.Comp at commit fc4f59e577f; the tie waits for Math3/A14/Ch08Malcev.lean"}
-Hai quan hệ $\theta$ và $\varphi$ trên một tập *giao hoán với nhau* khi $\theta \circ \varphi = \varphi \circ \theta$, như trong @sec:alc-factor-congruences. Một đại số $A$ *có tương đẳng giao hoán* khi hai thành viên bất kỳ của $\operatorname{Con} A$ giao hoán với nhau. Một đa tạp các đại số là một **đa tạp có tương đẳng giao hoán** khi mỗi thành viên của nó có tương đẳng giao hoán.
+Hai quan hệ $\theta$ và $\varphi$ trên một tập *giao hoán với nhau* khi $\theta \circ \varphi = \varphi \circ \theta$, như trong @sec:alc-factor-congruences. Một đại số $A$ *có tương đẳng giao hoán* khi hai thành viên bất kỳ của $\operatorname{Con} A$ giao hoán với nhau. Một đa tạp là một **đa tạp có tương đẳng giao hoán** khi mỗi thành viên của nó có tương đẳng giao hoán.
 :::
 
 Một đại số đơn có tương đẳng giao hoán, vì $\Delta_A \circ \theta = \theta = \theta \circ \Delta_A$ và $\nabla_A \circ \nabla_A = \nabla_A$. Vậy dàn $\mathbf{2}$ có tương đẳng giao hoán. Xích $\mathbf{3}$ thì không, theo @ex:mlc-chain-three. Vậy đa tạp các dàn không phải là một đa tạp có tương đẳng giao hoán: định nghĩa đòi hỏi mọi thành viên của đa tạp, không chỉ các đại số sinh ra nó.

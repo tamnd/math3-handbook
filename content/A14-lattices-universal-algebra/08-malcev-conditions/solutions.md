@@ -65,7 +65,7 @@ A term in $x, y, z$ is a variable with $\lambda$ applied $k$ times, by induction
 ::: solution exr:mlc-n5
 Let $\theta \subseteq \varphi$. As in @chk:mlc-permuting (1), $\theta \circ \varphi = \varphi = \varphi \circ \theta$.
 
-By @ex:alc-n5-congruences, $\operatorname{Con} N_5 = \{\Delta, \alpha, \beta, \gamma, \nabla\}$ with $\alpha \subseteq \beta$ and $\alpha \subseteq \gamma$. Only $\beta$ and $\gamma$ are not comparable. Each class of $\beta$ meets each class of $\gamma$. The class $\{0, a, b\}$ meets $\{0, c\}$ in $0$ and $\{a, b, 1\}$ in $a$, and $\{c, 1\}$ meets them in $c$ and in $1$. So for all $u, w$ there is $v$ with $u \mathrel{\beta} v \mathrel{\gamma} w$, and also $v'$ with $u \mathrel{\gamma} v' \mathrel{\beta} w$. Hence $\beta \circ \gamma = \nabla = \gamma \circ \beta$.
+By @ex:alc-n5-congruences, $\operatorname{Con} N_5 = \{\Delta, \alpha, \beta, \gamma, \nabla\}$ with $\alpha \subseteq \beta$ and $\alpha \subseteq \gamma$. Only $\beta$ and $\gamma$ are not comparable. Each class of $\beta$ meets each class of $\gamma$. The class $\{0, a, b\}$ meets $\{0, c\}$ in $0$ and $\{a, b, 1\}$ in $\{a, b\}$, and $\{c, 1\}$ meets them in $c$ and in $1$. So for all $u, w$ there is $v$ with $u \mathrel{\beta} v \mathrel{\gamma} w$, and also $v'$ with $u \mathrel{\gamma} v' \mathrel{\beta} w$. Hence $\beta \circ \gamma = \nabla = \gamma \circ \beta$.
 
 The sublattice $\{0, a, 1\}$ is a chain with three elements, and its congruences do not all permute (@ex:mlc-chain-three). It lies in $\mathsf{S}(N_5) \subseteq \mathsf{V}(N_5)$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A14-lattices-universal-algebra/08-malcev-conditions/solutions.md
-source_hash: "8b0436a5"
+source_hash: "75b816d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,13 +63,13 @@ Nếu $a - b \in I$ và $b - c \in J$, thì $a - c = (a - b) + (b - c) \in I + J
 ::: solution exr:mlc-unary
 Cho $\theta \in \operatorname{Con} A$. Áp dụng $\lambda$ nhiều lần, ta được $a + k \mathrel{\theta} b + k$ với mọi $k$ khi $a \mathrel{\theta} b$. Vậy $a \mathrel{\theta} b$ khi và chỉ khi $a - b \mathrel{\theta} 0$. Cho $H$ là lớp $\theta$ chứa $0$. Nếu $a, b \in H$, thì $a + b \mathrel{\theta} 0 + b = b \mathrel{\theta} 0$, và $0 = a - a \mathrel{\theta} -a$. Vậy $H$ là một nhóm con, và $\theta$ là tương đẳng của nhóm $\mathbb{Z}/n$ nhận $H$ làm lớp chứa $0$ (@exr:alc-group-class). Ngược lại, mỗi tương đẳng của nhóm đều tương thích với $a \mapsto a + 1$. Vậy $\operatorname{Con} A$ là dàn tương đẳng của nhóm $\mathbb{Z}/n$, và các thành viên của dàn này giao hoán với nhau theo @ex:mlc-groups-rings.
 
-Bằng quy nạp theo hạng thức, một hạng thức theo $x, y, z$ là một biến được áp dụng $\lambda$ đúng $k$ lần. Giả sử $p^A$ là một phép toán Mal'cev. Nếu $p^A = \lambda^k(x)$, thì $p^A(0, 0, y) = k$ với mọi $y$, nhưng giá trị này phải là $y$. Nếu $p^A$ là $\lambda^k(y)$ hoặc $\lambda^k(z)$, thì $p^A(x, 0, 0) = k$ với mọi $x$, nhưng giá trị này phải là $x$. Vì $n \geq 2$, cả hai trường hợp đều không xảy ra. Một hạng thức Mal'cev của $\mathsf{V}(A)$ sẽ cho một phép toán hạng thức Mal'cev của $A$, nên $\mathsf{V}(A)$ không có tương đẳng giao hoán theo @thm:mlc-malcev.
+Bằng quy nạp theo hạng thức, một hạng thức theo $x, y, z$ là một biến mà $\lambda$ được áp dụng lên nó đúng $k$ lần. Giả sử $p^A$ là một phép toán Mal'cev. Nếu $p^A = \lambda^k(x)$, thì $p^A(0, 0, y) = k$ với mọi $y$, nhưng giá trị này phải là $y$. Nếu $p^A$ là $\lambda^k(y)$ hoặc $\lambda^k(z)$, thì $p^A(x, 0, 0) = k$ với mọi $x$, nhưng giá trị này phải là $x$. Vì $n \geq 2$, cả hai trường hợp đều không xảy ra. Một hạng thức Mal'cev của $\mathsf{V}(A)$ sẽ cho một phép toán hạng thức Mal'cev của $A$, nên $\mathsf{V}(A)$ không có tương đẳng giao hoán theo @thm:mlc-malcev.
 :::
 
 ::: solution exr:mlc-n5
 Cho $\theta \subseteq \varphi$. Như trong @chk:mlc-permuting (1), $\theta \circ \varphi = \varphi = \varphi \circ \theta$.
 
-Theo @ex:alc-n5-congruences, $\operatorname{Con} N_5 = \{\Delta, \alpha, \beta, \gamma, \nabla\}$ với $\alpha \subseteq \beta$ và $\alpha \subseteq \gamma$. Chỉ có $\beta$ và $\gamma$ là không so sánh được. Mỗi lớp của $\beta$ có phần chung với mỗi lớp của $\gamma$. Lớp $\{0, a, b\}$ có phần chung với $\{0, c\}$ là $0$ và có phần chung với $\{a, b, 1\}$ là $a$, còn $\{c, 1\}$ có phần chung với hai lớp đó là $c$ và $1$. Vậy với mọi $u, w$ có một $v$ với $u \mathrel{\beta} v \mathrel{\gamma} w$, và cũng có một $v'$ với $u \mathrel{\gamma} v' \mathrel{\beta} w$. Do đó $\beta \circ \gamma = \nabla = \gamma \circ \beta$.
+Theo @ex:alc-n5-congruences, $\operatorname{Con} N_5 = \{\Delta, \alpha, \beta, \gamma, \nabla\}$ với $\alpha \subseteq \beta$ và $\alpha \subseteq \gamma$. Chỉ có $\beta$ và $\gamma$ là không so sánh được. Mỗi lớp của $\beta$ có phần chung với mỗi lớp của $\gamma$. Lớp $\{0, a, b\}$ có phần chung với $\{0, c\}$ là $0$ và có phần chung với $\{a, b, 1\}$ là $\{a, b\}$, còn $\{c, 1\}$ có phần chung với hai lớp đó là $c$ và $1$. Vậy với mọi $u, w$ có một $v$ với $u \mathrel{\beta} v \mathrel{\gamma} w$, và cũng có một $v'$ với $u \mathrel{\gamma} v' \mathrel{\beta} w$. Do đó $\beta \circ \gamma = \nabla = \gamma \circ \beta$.
 
 Dàn con $\{0, a, 1\}$ là một xích có ba phần tử, và không phải mọi tương đẳng của nó đều giao hoán với nhau (@ex:mlc-chain-three). Dàn con này nằm trong $\mathsf{S}(N_5) \subseteq \mathsf{V}(N_5)$.
 :::
@@ -91,7 +91,7 @@ Thay các hạng thức này cho $\backslash$ và $/$ vào hạng thức $p$ c�
 :::
 
 ::: solution exr:mlc-compatible
-Cho $p$ là một hạng thức sao cho $p^A$ là một phép toán Mal'cev. Một tập con đóng của $A^2$ đóng với $p^{A^2}$, và phép toán này tác động trên từng tọa độ theo @prop:hsp-term-preserved (3) và (4). Cho $(a, b) \in R$. Vì $(a, a), (b, b) \in R$,
+Cho $p$ là một hạng thức sao cho $p^A$ là một phép toán Mal'cev. Một tập con đóng của $A^2$ đóng đối với $p^{A^2}$, và phép toán này tác động trên từng tọa độ theo @prop:hsp-term-preserved (3) và (4). Cho $(a, b) \in R$. Vì $(a, a), (b, b) \in R$,
 $$ \bigl( p^A(a, a, b), \ p^A(a, b, b) \bigr) = (b, a) \in R . $$
 Cho $(a, b), (b, c) \in R$. Vì $(b, b) \in R$,
 $$ \bigl( p^A(a, b, b), \ p^A(b, b, c) \bigr) = (a, c) \in R . $$

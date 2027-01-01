@@ -26,7 +26,7 @@ for vals in product((0, 1), repeat=8):
 
 ALT = ("Boxes connected by arrows. At the top left, congruence permutable, with a Mal'cev term. An arrow goes right to "
        "n-permutable, with Hagemann-Mitschke terms. An arrow goes down from congruence permutable to congruence "
-       "modular, with Day terms. At the bottom right, congruence distributive, with Jonsson terms, has an arrow left "
+       "modular, with Day terms. At the bottom right, congruence distributive, with Jónsson terms, has an arrow left "
        "to congruence modular. Grey notes give examples: groups are congruence permutable and not distributive, "
        "implication algebras are 3-permutable and not congruence permutable, and lattices are distributive and not "
        "congruence permutable.")

@@ -38,7 +38,7 @@ Let $\mathcal{V}$ be a variety and $n \geq 1$. Terms $m_0, \dots, m_n \in T(\{x,
 $$ \begin{aligned} m_0(x, y, z, u) &\approx x, \qquad m_n(x, y, z, u) \approx u, \qquad m_i(x, y, y, x) \approx x \quad (0 \leq i \leq n), \\ m_i(x, y, y, u) &\approx m_{i+1}(x, y, y, u) \quad (i < n \text{ odd}), \\ m_i(x, x, u, u) &\approx m_{i+1}(x, x, u, u) \quad (i < n \text{ even}). \end{aligned} $$ {#eq:mlc-day}
 :::
 
-Day terms for $n$ give Day terms for $n + 1$ when we add $m_{n+1} = u$. Both sides of the new identity then reduce to $u$, by $m_n \approx u$. So the identities @eq:mlc-day form a Mal'cev condition in the sense of @def:mlc-condition.
+Day terms for $n$ give Day terms for $n + 1$ when we add $m_{n+1} = u$. The new identity $m_{n+1}(x, y, y, x) \approx x$ holds, since $m_{n+1}$ takes the value of its fourth variable. Both sides of the new identity that links $m_n$ and $m_{n+1}$ reduce to $u$, by $m_n \approx u$. So the identities @eq:mlc-day form a Mal'cev condition in the sense of @def:mlc-condition.
 
 Day terms give the shifting lemma in a stronger form. In it, a subuniverse of $A^2$ takes the place of $\theta$, and $\operatorname{Con} A$ need not be modular at the start.
 

@@ -14,7 +14,7 @@ Chương 9 nghiên cứu các đa tạp có dàn tương đẳng phân phối. �
 
 Chứng minh của @thm:mlc-herrmann dùng hoán tử của hai tương đẳng. Trong một nhóm, đó là hoán tử của hai nhóm con chuẩn tắc. Freese và McKenzie phát triển hoán tử cho các đa tạp có tương đẳng môđula [@freesemckenzie1987], và Kearnes và Kiss nghiên cứu các điều kiện yếu hơn [@kearneskiss2013]. Lipparini nghiên cứu các xích hạng thức phải dài bao nhiêu, chẳng hạn với các hạng thức Day [@lipparini2024] và trong định lý của Mitschke [@lipparini2022]. Cuốn A22, Thỏa mãn ràng buộc, bàn về phần đại số của các Chương 8 đến 10.
 
-Mathlib có tích các quan hệ `Relation.Comp`, nhóm con chuẩn tắc `Subgroup.Normal`, và dàn môđula `IsModularLattice`. Mathlib có các instance cho các môđun con và cho các nhóm con của một nhóm giao hoán. Sách này không tìm thấy hạng thức Mal'cev nào và điều kiện Mal'cev nào trong Mathlib tại commit fc4f59e577f ngày 16 tháng 11 năm 2026 [@mathlib2026].
+Mathlib có tích các quan hệ `Relation.Comp`, nhóm con chuẩn tắc `Subgroup.Normal`, và dàn môđula `IsModularLattice`. Mathlib có các instance cho các môđun con và cho các nhóm con của một nhóm giao hoán. Sách này không tìm thấy hạng thức Mal'cev nào, cũng không tìm thấy điều kiện Mal'cev nào trong Mathlib tại commit fc4f59e577f ngày 16 tháng 11 năm 2026 [@mathlib2026].
 
 ::: check chk:mlc-next
 

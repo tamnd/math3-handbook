@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một nhóm giao hoán khi và chỉ khi phép nhân của nó vượt qua một phép thử chỉ nói về các phép toán hạng thức. Phép thử này có nghĩa trong mọi đại số. Trong một đa tạp có tương đẳng môđula, phép thử chọn ra các đại số gần với môđun (xem @thm:mlc-herrmann).
+Một nhóm là giao hoán khi và chỉ khi phép nhân của nó vượt qua một phép thử chỉ nói về các phép toán hạng thức. Phép thử này có nghĩa trong mọi đại số. Trong một đa tạp có tương đẳng môđula, phép thử chọn ra các đại số gần với môđun (xem @thm:mlc-herrmann).
 
 Một đại số $A$ là *abel* khi nó thỏa mãn *điều kiện hạng thức*: với mỗi hạng thức $t(x, y_1, \dots, y_k)$, mọi $a, b \in A$ và mọi $c, d \in A^k$,
 $$
@@ -40,7 +40,7 @@ Cho $\mathcal{V}$ là một đa tạp có tương đẳng môđula. Khi đó m�
 
 Freese và McKenzie chứng minh định lý này bằng hoán tử [@freesemckenzie1987, Corollary 5.9, p. 41]. Họ ghi công cho Herrmann [@herrmann1979], và ghi công trường hợp có tương đẳng giao hoán cho Gumm và cho McKenzie [@freesemckenzie1987, p. 42]. Họ nói thêm rằng mỗi đại số abel trong một đa tạp như thế tương đương đa thức với một môđun [@freesemckenzie1987, p. 41]. Hai đại số trên cùng một tập là *tương đương đa thức* khi chúng có cùng các phép toán đa thức [@burrissankappanavar1981, Chapter II, Definition 13.3, pp. 84-85]. Một phép toán đa thức nhận được từ một phép toán hạng thức khi ta đặt các hằng vào một số vị trí của nó. Kearnes và Kiss phát biểu định lý dưới cùng dạng như ta [@kearneskiss2013, p. 9].
 
-Burris và Sankappanavar chứng minh trường hợp có tương đẳng giao hoán dưới một dạng khác [@burrissankappanavar1981, Chapter II, Theorem 13.4, p. 85]. Cho $\mathsf{V}(A)$ có tương đẳng giao hoán. Khi đó $A$ tương đương đa thức với một môđun khi và chỉ khi $Z(A) = \nabla_A$. Sách này phát biểu các kết quả này mà không chứng minh.
+Burris và Sankappanavar chứng minh trường hợp có tương đẳng giao hoán dưới một dạng khác [@burrissankappanavar1981, Chapter II, Theorem 13.4, p. 85]. Cho $\mathsf{V}(A)$ có tương đẳng giao hoán. Khi đó $A$ tương đương đa thức với một môđun khi và chỉ khi $Z(A) = \nabla_A$. Sách này chỉ phát biểu các kết quả này, không chứng minh.
 
 ::: check chk:mlc-abelian
 

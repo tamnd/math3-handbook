@@ -27,7 +27,7 @@ Cho $A \in \mathcal{V}$, và cho $h \colon T(X_\omega) \to A$ là một đồng 
 Với $(w, w') \in P$, ta được $g(\bar{w}) = h(\tau(w)) = h(\tau(w')) = g(\bar{w}')$. Vậy $\bar{P} \subseteq \ker g$. Hạt nhân là một tương đẳng (@def:alc-kernel), nên $\operatorname{Cg}^F(\bar{P}) \subseteq \ker g$. Do đó $h(\tau(q)) = g(\bar{q}) = g(\bar{q}') = h(\tau(q'))$. Điều này đúng với mỗi $A$ và $h$, nên $\mathcal{V} \models \tau(q) \approx \tau(q')$.
 :::
 
-Kế hoạch của chứng minh tiếp theo rất ngắn. Trong đại số tự do trên $x, y, z$, một đường đi từ $\bar{x}$ đến $\bar{z}$ có một bước trong $\operatorname{Cg}(\bar{x}, \bar{y})$ rồi một bước trong $\operatorname{Cg}(\bar{y}, \bar{z})$. Tính giao hoán cho một đường đi có các bước theo thứ tự ngược lại, qua một $\bar{p}$ nào đó. Bổ đề biến mỗi bước của đường đi mới thành một đồng nhất thức của @eq:mlc-malcev-identities. @fig:mlc-malcev-proof cho thấy hai đường đi.
+Kế hoạch của chứng minh tiếp theo ngắn. Trong đại số tự do trên $x, y, z$, một đường đi từ $\bar{x}$ đến $\bar{z}$ có một bước trong $\operatorname{Cg}(\bar{x}, \bar{y})$ rồi một bước trong $\operatorname{Cg}(\bar{y}, \bar{z})$. Tính giao hoán cho một đường đi có các bước theo thứ tự ngược lại, qua một $\bar{p}$ nào đó. Bổ đề biến mỗi bước của đường đi mới thành một đồng nhất thức của @eq:mlc-malcev-identities. @fig:mlc-malcev-proof cho thấy hai đường đi.
 
 ::: theorem thm:mlc-malcev (Định lý Mal'cev) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch08Malcev.lean"}
 Cho $\mathcal{V}$ là một đa tạp. Các điều sau tương đương:
@@ -74,7 +74,7 @@ Vậy $p$ là một hạng thức Mal'cev cho các đại số Boole, và chúng
 |---|---|---|---|---|---|---|---|---|
 | $p$ | $0$ | $1$ | $0$ | $0$ | $1$ | $1$ | $0$ | $1$ |
 
-Trong sáu cột có $y = z$ hoặc $x = y$, $p$ cho $x$ hoặc $z$, đúng như phải thế. Tại $010$ và $101$, các đồng nhất thức không ràng buộc $p$, và ở đó $p$ cho $x$. Vậy $p(x, y, x) \approx x$ cũng đúng, vì các đại số Boole lập thành $\mathsf{V}(\mathbf{2})$ (@exr:hsp-boolean). Chương 9 dùng đồng nhất thức thứ ba này.
+Trong sáu cột có $y = z$ hoặc $x = y$, $p$ cho $x$ hoặc $z$, đúng như yêu cầu. Tại $010$ và $101$, các đồng nhất thức không ràng buộc $p$, và ở đó $p$ cho $x$. Vậy $p(x, y, x) \approx x$ cũng đúng, vì các đại số Boole lập thành $\mathsf{V}(\mathbf{2})$ (@exr:hsp-boolean). Chương 9 dùng đồng nhất thức thứ ba này.
 :::
 
 Một tựa nhóm của Chương 6 có một phép nhân và hai phép chia. Ở đây $x \backslash y$ là phần tử $w$ duy nhất thỏa mãn $xw = y$, và $x / y$ là phần tử $w$ duy nhất thỏa mãn $wy = x$. Trong mục này, $x / y$ là phép chia phải này, không phải một đại số thương.

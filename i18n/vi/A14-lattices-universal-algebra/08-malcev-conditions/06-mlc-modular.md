@@ -1,7 +1,7 @@
 ---
 title: "Các đa tạp có tương đẳng môđula"
 source: content/A14-lattices-universal-algebra/08-malcev-conditions/06-mlc-modular.md
-source_hash: "7a123cad"
+source_hash: "d7d1acd4"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Cho $\mathcal{V}$ là một đa tạp và $n \geq 1$. Các hạng thức $m_0, \
 $$ \begin{aligned} m_0(x, y, z, u) &\approx x, \qquad m_n(x, y, z, u) \approx u, \qquad m_i(x, y, y, x) \approx x \quad (0 \leq i \leq n), \\ m_i(x, y, y, u) &\approx m_{i+1}(x, y, y, u) \quad (i < n \text{ lẻ}), \\ m_i(x, x, u, u) &\approx m_{i+1}(x, x, u, u) \quad (i < n \text{ chẵn}). \end{aligned} $$ {#eq:mlc-day}
 :::
 
-Các hạng thức Day với $n$ cho các hạng thức Day với $n + 1$ khi ta thêm $m_{n+1} = u$. Khi đó cả hai vế của đồng nhất thức mới đều rút gọn về $u$, theo $m_n \approx u$. Vậy các đồng nhất thức @eq:mlc-day lập thành một điều kiện Mal'cev theo nghĩa của @def:mlc-condition.
+Các hạng thức Day với $n$ cho các hạng thức Day với $n + 1$ khi ta thêm $m_{n+1} = u$. Đồng nhất thức mới $m_{n+1}(x, y, y, x) \approx x$ đúng, vì $m_{n+1}$ lấy giá trị của biến thứ tư của nó. Cả hai vế của đồng nhất thức mới nối $m_n$ với $m_{n+1}$ đều rút gọn về $u$, theo $m_n \approx u$. Vậy các đồng nhất thức @eq:mlc-day lập thành một điều kiện Mal'cev theo nghĩa của @def:mlc-condition.
 
 Các hạng thức Day cho bổ đề dịch chuyển dưới một dạng mạnh hơn. Trong dạng đó, một tập con đóng của $A^2$ thay cho $\theta$, và lúc đầu $\operatorname{Con} A$ không cần là môđula.
 
@@ -51,7 +51,7 @@ Cho $\mathcal{V}$ là một đa tạp có các hạng thức Day $m_0, \dots, m_
 :::
 
 ::: proof
-Viết $m_i$ cho $m_i^A$. Với $0 \leq i \leq n$, đặt $a_i = m_i(a, a, c, c)$ và $b_i = m_i(a, b, d, c)$. Các cặp $(a, a)$, $(a, b)$, $(c, d)$ và $(c, c)$ nằm trong $R$. Theo @prop:hsp-term-preserved (3) và (4), $R$ đóng với các phép toán hạng thức của $A^2$, và các phép toán này tác động theo từng tọa độ. Vậy
+Viết $m_i$ cho $m_i^A$. Với $0 \leq i \leq n$, đặt $a_i = m_i(a, a, c, c)$ và $b_i = m_i(a, b, d, c)$. Các cặp $(a, a)$, $(a, b)$, $(c, d)$ và $(c, c)$ nằm trong $R$. Theo @prop:hsp-term-preserved (3) và (4), $R$ đóng đối với các phép toán hạng thức của $A^2$, và các phép toán này tác động theo từng tọa độ. Vậy
 $$ (a_i, b_i) = m_i^{A^2}\bigl( (a, a), (a, b), (c, d), (c, c) \bigr) \in R . $$
 Đồng nhất thức $m_i(x, y, y, x) \approx x$ cho $m_i(a, a, a, a) = a$ và $m_i(a, b, b, a) = a$. Với $c \mathrel{\varphi} a$ và $d \mathrel{\varphi} b$, @prop:hsp-term-preserved (2) cho
 $$ a_i = m_i(a, a, c, c) \mathrel{\varphi} m_i(a, a, a, a) = a = m_i(a, b, b, a) \mathrel{\varphi} m_i(a, b, d, c) = b_i . $$

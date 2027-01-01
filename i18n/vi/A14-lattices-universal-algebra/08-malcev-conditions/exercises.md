@@ -35,7 +35,7 @@ Cho $A$ là một đại số có một phép toán hạng thức Mal'cev, và c
 :::
 
 ::: exercise exr:mlc-boolean-four {level=2}
-Hãy chứng minh rằng chỉ có đúng bốn phép toán Mal'cev trên $\{0, 1\}$, và rằng chúng chỉ khác nhau tại $(0, 1, 0)$ và $(1, 0, 1)$. Hãy viết mỗi phép toán đó dưới dạng một hạng thức Boole. Phép toán nào trong số đó là hạng thức của @ex:mlc-boolean?
+Hãy chứng minh rằng có đúng bốn phép toán Mal'cev trên $\{0, 1\}$, và rằng chúng chỉ khác nhau tại $(0, 1, 0)$ và $(1, 0, 1)$. Hãy viết mỗi phép toán đó dưới dạng một hạng thức Boole. Phép toán nào trong số đó là hạng thức của @ex:mlc-boolean?
 :::
 
 ::: exercise exr:mlc-latin-squares {level=2 compute=true}
@@ -65,7 +65,7 @@ Cho $\mathcal{V}$ là một đa tạp các đại số có tương đẳng giao 
 :::
 
 ::: exercise exr:mlc-one-step {level=3}
-Cho $A$ có một phép toán hạng thức Mal'cev, và cho $a, b \in A$. Hãy chứng minh rằng $\operatorname{Cg}(a, b)$ là tập các cặp $(f(a), f(b))$ với $f$ là một đa thức một ngôi của $A$ (@def:alc-polynomial). Vậy khi có một hạng thức Mal'cev, các dãy của @prop:alc-principal và @exr:alc-malcev-x chỉ cần một bước. Hãy chứng minh rằng điều này sai với $(\{0, 1, 2\}, \min)$, $a = 1$ và $b = 2$. Ở đây $f$ ký hiệu đa thức, vì $p$ ký hiệu hạng thức Mal'cev.
+Cho $A$ có một phép toán hạng thức Mal'cev, và cho $a, b \in A$. Hãy chứng minh rằng $\operatorname{Cg}(a, b)$ là tập các cặp $(f(a), f(b))$ với $f$ là một đa thức một ngôi của $A$ (@def:alc-polynomial). Vậy khi có một hạng thức Mal'cev, các xích của @prop:alc-principal và @exr:alc-malcev-x chỉ cần một bước. Hãy chứng minh rằng điều này sai với $(\{0, 1, 2\}, \min)$, $a = 1$ và $b = 2$. Ở đây $f$ ký hiệu đa thức, vì $p$ ký hiệu hạng thức Mal'cev.
 :::
 
 ::: exercise exr:mlc-lean {level=2 lean=true}
