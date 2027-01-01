@@ -76,7 +76,7 @@ Chín trạng thái của @ex:bayg-nine-states trong một lưới $3 \times 3$.
 
 ## Đồng ý là bất đồng
 
-Từ đây trở đi có hai người chơi. Với một biến cố $E$ và một trạng thái $\omega$ có $p(\Pi_i(\omega)) > 0$, *hậu nghiệm* của người chơi $i$ tại $\omega$ là $q_i(\omega) = \mathbb{P}(E \mid \Pi_i(\omega))$. Hậu nghiệm không đổi trên mỗi ô của $\Pi_i$. Ta nói rằng tại $\omega$ là **tri thức chung rằng hậu nghiệm của người chơi $i$ là $q_i$** nếu $q_i(\omega') = q_i$ với mọi $\omega' \in \mathcal{M}(\omega)$ có $p(\Pi_i(\omega')) > 0$. Nếu $p$ cho mọi trạng thái một xác suất dương, điều này nói rằng biến cố $\{\omega' : q_i(\omega') = q_i\}$ là tri thức chung tại $\omega$ theo nghĩa của @def:bayg-common-knowledge.
+Từ đây trở đi có hai người chơi. Với một biến cố $E$ và một trạng thái $\omega$ có $p(\Pi_i(\omega)) > 0$, *hậu nghiệm* của người chơi $i$ tại $\omega$ là $q_i(\omega) = \mathbb{P}(E \mid \Pi_i(\omega))$. Hậu nghiệm không đổi trên mỗi ô của $\Pi_i$. Ta nói rằng tại $\omega$ là *tri thức chung rằng hậu nghiệm của người chơi $i$ là $q_i$* nếu $q_i(\omega') = q_i$ với mọi $\omega' \in \mathcal{M}(\omega)$ có $p(\Pi_i(\omega')) > 0$. Nếu $p$ cho mọi trạng thái một xác suất dương, điều này nói rằng biến cố $\{\omega' : q_i(\omega') = q_i\}$ là tri thức chung tại $\omega$ theo nghĩa của @def:bayg-common-knowledge.
 
 ::: lemma lem:bayg-averaging (Lấy trung bình trên một phân hoạch) {lean="none: chứng minh Lean là bài tập exr:bayg-lean-averaging"}
 Cho $C_1, \dots, C_r$ là các biến cố rời nhau có hợp là $M$, cho $p(M) > 0$, và cho $E$ là một biến cố có $\mathbb{P}(E \mid C_j) = q$ với mọi $j$ có $p(C_j) > 0$. Khi đó $\mathbb{P}(E \mid M) = q$.
