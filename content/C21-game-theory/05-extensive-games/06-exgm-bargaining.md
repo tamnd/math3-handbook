@@ -57,7 +57,7 @@ $$ x_1^* = \frac{1 - e^{-r_2 \Delta}}{1 - e^{-(r_1 + r_2) \Delta}} \to \frac{r_2
 since $(1 - e^{-c \Delta}) / \Delta \to c$ for each $c > 0$. The limit is the point $x \in [0, 1]$ where $x^{1/r_1} (1 - x)^{1/r_2}$ is largest, as the derivative of its logarithm, $\frac{1}{r_1 x} - \frac{1}{r_2 (1 - x)}$, shows. For equal rates the limit is $\frac12$, and the advantage of the first proposer disappears. Binmore, Rubinstein and Wolinsky proved a general form of this fact. Chapter 9 defines the Nash bargaining solution.
 
 ::: proposition prop:exgm-brw (Binmore, Rubinstein and Wolinsky) {lean="none: no Lean tie is planned"}
-Suppose that offers are made at the times $0, \Delta, 2 \Delta, \dots$ in a model of bargaining by alternating offers, and that the preferences of the players over agreements and times satisfy the assumptions of Binmore, Rubinstein and Wolinsky. Then the outcome of the unique perfect equilibrium tends to a Nash bargaining solution of the problem of dividing the dollar as $\Delta \to 0$ [@binmorerubinsteinwolinsky1986, pp. 176, 179 and 180].
+Take a model of bargaining by alternating offers, where offers are made at the times $0, \Delta, 2 \Delta, \dots$. Suppose that the preferences of the players over agreements and times satisfy the assumptions of Binmore, Rubinstein and Wolinsky. Then the outcome of the unique perfect equilibrium tends to a Nash bargaining solution of the problem of dividing the dollar as $\Delta \to 0$ [@binmorerubinsteinwolinsky1986, pp. 176, 179 and 180].
 :::
 
 We do not prove @prop:exgm-brw. The limit above is the case of exponential discounting.

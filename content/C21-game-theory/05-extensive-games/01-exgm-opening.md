@@ -2,7 +2,7 @@
 title: A threat that nobody believes
 ---
 
-In the games of Chapters 1 to 3 the players choose at the same time, once. Many games are not like that. In chess, in a sale with an offer and a counteroffer, or when a firm decides whether to enter a market, the players move in turn, and each move can depend on what the others did before. This chapter studies such games. Its first lesson is that the Nash equilibria of Chapter 1 are too many for them: some equilibria rest on threats that the player who makes them would not carry out.
+In the games of Chapters 1 to 3 the players choose at the same time, once. Many games are not like that. In chess, in a sale with an offer and a counteroffer, or when a firm decides whether to enter a market, the players move in turn. Each move can depend on what the others did before. This chapter studies such games. Its first lesson is that the Nash equilibria of Chapter 1 are too many for them: some equilibria rest on threats that the player who makes them would not carry out.
 
 ## The entry game
 

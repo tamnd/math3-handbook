@@ -48,7 +48,7 @@ and find the limit of $x(T)$ as $T \to \infty$.
 :::
 
 ::: exercise exr:exgm-breakdown {level=2}
-Change the bargaining game: there is no discounting, but after each rejection the talks break down with the probability $q \in (0, 1)$, drawn by chance, and then both players get $0$. Show that this game has the same subgame perfect equilibrium as the game of @thm:exgm-rubinstein with $\delta_1 = \delta_2 = 1 - q$, and that player 1 gets $1/(2 - q)$.
+Change the bargaining game: there is no discounting, but after each rejection the talks break down with the probability $q \in (0, 1)$, drawn by chance, and then both players get $0$. This game is infinite and has chance moves, so it is outside @def:exgm-extensive-game. Take @eq:exgm-expected-payoff as its expected payoffs: for each pure profile, at most countably many terms of the sum are not $0$. Show that this game has the same subgame perfect equilibrium as the game of @thm:exgm-rubinstein with $\delta_1 = \delta_2 = 1 - q$, and that player 1 gets $1/(2 - q)$.
 :::
 
 ::: exercise exr:exgm-kuhn-compute {level=2 compute=true}
@@ -72,5 +72,5 @@ For the game of @exr:exgm-signal, find all perfect equilibria of the agent form,
 :::
 
 ::: exercise exr:exgm-lean-zermelo {level=2 lean=true}
-In Lean with Mathlib, define an inductive type of finite trees of win and loss with two players: a leaf names the winner, and a node names the player who moves and has the children `Fin n → GTree`. Define inductively when player `p` can force a win in a tree, and prove that in every tree exactly one of the two players can force a win.
+In Lean with Mathlib, define an inductive type of finite trees of win and loss with two players. A leaf names the winner, and a node names the player who moves and has the children `Fin n → GTree`. Define inductively when player `p` can force a win in a tree, and prove that in every tree exactly one of the two players can force a win.
 :::

@@ -60,7 +60,7 @@ The game of @ex:exgm-depth-three. Each node shows its backward induction value. 
 
 ## Infinite games
 
-In an infinite game the strategies are functions on infinite sets, and terminal histories can be infinite. In the bargaining game of @sec:exgm-bargaining the players make offers in turn, the history is the list of offers and answers so far, and an infinite history means that they never agree. Each history has infinitely many children, one for each offer in $[0, 1]$. Nothing in the definitions above needs finiteness, except the sums over chance moves, and our infinite games have no chance moves.
+In an infinite game the strategies are functions on infinite sets, and terminal histories can be infinite. In the bargaining game of @sec:exgm-bargaining the players make offers in turn, the history is the list of offers and answers so far, and an infinite history means that they never agree. Each history after which a player makes an offer has infinitely many children, one for each offer in $[0, 1]$. Nothing in the definitions above needs finiteness, except the sums over chance moves. The infinite games of the text have no chance moves; @exr:exgm-breakdown says how to treat one that has them.
 
 ::: check chk:exgm-trees
 1. In the entry game, list $Z$ and the sets $H_i$, and count the pure strategies with @prop:exgm-strategic-form.

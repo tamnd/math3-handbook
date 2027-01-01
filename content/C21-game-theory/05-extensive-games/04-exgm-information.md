@@ -45,14 +45,14 @@ For a list $X = ((I_1, a_1), \dots, (I_m, a_m))$ let $S_i(X)$ be the set of $s_i
 
 From mixed to behavior. Let $\sigma_i$ be given. For $I \in \mathcal{I}_i$ and $a \in A(I)$ put
 $$ \beta_i(a \mid I) = \frac{\sigma_i \bigl( S_i(X_i(I), (I, a)) \bigr)}{\sigma_i \bigl( S_i(X_i(I)) \bigr)} $$
-if the denominator is positive, and let $\beta_i(\cdot \mid I)$ be any distribution otherwise. Here $(X_i(I), (I, a))$ is the list $X_i(I)$ followed by $(I, a)$. The pair $(I, a)$ is not in $X_i(I)$, since $I$ occurs at most once along a history, so $S_i(X_i(I))$ is the disjoint union of the sets $S_i(X_i(I), (I, a))$ over $a \in A(I)$, and the numbers $\beta_i(a \mid I)$ add up to $1$.
+if the denominator is positive, and let $\beta_i(\cdot \mid I)$ be any distribution otherwise. Here $(X_i(I), (I, a))$ is the list $X_i(I)$ followed by $(I, a)$. The pair $(I, a)$ is not in $X_i(I)$, since $I$ occurs at most once along a history. So $S_i(X_i(I))$ is the disjoint union of the sets $S_i(X_i(I), (I, a))$ over $a \in A(I)$, and the numbers $\beta_i(a \mid I)$ add up to $1$.
 
 Let $z \in Z$ and $X_i(z) = ((I_1, a_1), \dots, (I_m, a_m))$. The prefix of $z$ in $I_k$ has the experience $((I_1, a_1), \dots, (I_{k - 1}, a_{k - 1}))$, and by perfect recall this is $X_i(I_k)$. Let $T_k$ be the set of strategies in $S_i$ that choose $a_1, \dots, a_k$ at $I_1, \dots, I_k$, so that $S_i = T_0 \supseteq T_1 \supseteq \dots \supseteq T_m = S_i(X_i(z))$, and $\beta_i(a_k \mid I_k) = \sigma_i(T_k) / \sigma_i(T_{k - 1})$ whenever $\sigma_i(T_{k - 1}) > 0$. If $\sigma_i(T_m) > 0$, all the sets have positive measure, and
 $$ \rho_i(\beta_i, z) = \prod_{k = 1}^{m} \frac{\sigma_i(T_k)}{\sigma_i(T_{k - 1})} = \frac{\sigma_i(T_m)}{\sigma_i(T_0)} = \sigma_i(T_m) = \rho_i(\sigma_i, z) . $$
 If $\sigma_i(T_m) = 0$, let $k$ be the least index with $\sigma_i(T_k) = 0$. Then $k \ge 1$, since $\sigma_i(T_0) = 1$, and $\beta_i(a_k \mid I_k) = 0 / \sigma_i(T_{k - 1}) = 0$, so both realization probabilities are $0$.
 
 From behavior to mixed. Let $\beta_i$ be given, and let $\sigma_i(s_i) = \prod_{I \in \mathcal{I}_i} \beta_i(s_i(I) \mid I)$, which is a probability distribution on $S_i = \prod_I A(I)$. For $z$ as above, the sets $I_1, \dots, I_m$ are different, so
-$$ \sigma_i(T_m) = \prod_{k = 1}^{m} \beta_i(a_k \mid I_k) \prod_{I \ne I_1, \dots, I_m} \ \sum_{a \in A(I)} \beta_i(a \mid I) = \prod_{k = 1}^{m} \beta_i(a_k \mid I_k) = \rho_i(\beta_i, z) . \qquad $$
+$$ \sigma_i(T_m) = \prod_{k = 1}^{m} \beta_i(a_k \mid I_k) \prod_{I \ne I_1, \dots, I_m} \ \sum_{a \in A(I)} \beta_i(a \mid I) = \prod_{k = 1}^{m} \beta_i(a_k \mid I_k) = \rho_i(\beta_i, z) . $$
 :::
 
 So with perfect recall a player loses nothing if she draws her moves one at a time. A behavior strategy is also much smaller: it has $\sum_I (|A(I)| - 1)$ free numbers, while a mixed strategy has $|S_i| - 1 = \prod_I |A(I)| - 1$.
