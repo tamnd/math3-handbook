@@ -1,0 +1,5 @@
+# The labels of figs/A14/a14-mlc-quasigroup.py in Vietnamese.
+'columns y, rows x': 'cột y, hàng x'
+'columns z, rows y': 'cột z, hàng y'
+alt:
+  a14-mlc-quasigroup: "Hai bảng cỡ 3 nhân 3. Bên trái: bảng của x nhân y bằng 2x cộng 2y modulo 3, với các hàng x và các cột y; các hàng của bảng là 0 2 1, 2 1 0 và 1 0 2. Bên phải: bảng của p của 0, y, z, với các hàng y và các cột z; các hàng của bảng là 0 1 2, 2 0 1 và 1 2 0."
