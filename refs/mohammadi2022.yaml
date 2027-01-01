@@ -1,0 +1,12 @@
+key: mohammadi2022
+type: article
+authors: [Hesameddin Mohammadi, Armin Zare, Mahdi Soltanolkotabi, Mihailo R. Jovanović]
+title: Convergence and sample complexity of gradient methods for the model-free linear-quadratic regulator problem
+journal: IEEE Transactions on Automatic Control
+volume: 67
+number: 5
+year: 2022
+pages: 2435-2450
+doi: 10.1109/TAC.2021.3087455
+open: false
+note: Proves linear convergence of the gradient flow and of gradient descent on the gain of the continuous-time regulator, and bounds the number of runs that a random search method needs. Data checked in Crossref and in the abstract of arXiv 1912.11899v3.

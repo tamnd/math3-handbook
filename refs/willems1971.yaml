@@ -1,0 +1,12 @@
+key: willems1971
+type: article
+authors: [Jan C. Willems]
+title: Least squares stationary optimal control and the algebraic Riccati equation
+journal: IEEE Transactions on Automatic Control
+volume: 16
+number: 6
+year: 1971
+pages: 621-634
+doi: 10.1109/TAC.1971.1099831
+open: false
+note: Treats the regulator on an infinite horizon with a cost that need not be definite, and describes all symmetric solutions of the algebraic Riccati equation, with a least and a largest solution, through the invariant subspaces of the Hamiltonian matrix and the frequency domain. Data checked in Crossref and on the first page of the article.

@@ -10615,3 +10615,73 @@
   home: C24/05-lyapunov-control/08-lyct-safety
   prerequisites: [nagumo-theorem, convex-projection, state-feedback]
   mathlib: none
+- id: matrix-riccati-equation
+  term:
+    en: matrix Riccati equation
+    vi: phương trình Riccati ma trận
+  forms:
+    en: [matrix Riccati equations, Riccati differential equation]
+    vi: [phương trình vi phân Riccati]
+  home: C24/06-linear-quadratic-regulator/02-lqrg-finite
+  prerequisites: [riccati-equation, positive-semidefinite, state-feedback]
+  mathlib: none
+- id: hamiltonian-matrix
+  term:
+    en: Hamiltonian matrix
+    vi: ma trận Hamilton
+  forms:
+    en: [Hamiltonian matrices]
+    vi: []
+  home: C24/06-linear-quadratic-regulator/03-lqrg-hamiltonian
+  prerequisites: [matrix-riccati-equation, symplectic-matrix]
+  mathlib: none
+- id: algebraic-riccati-equation
+  term:
+    en: algebraic Riccati equation
+    vi: phương trình Riccati đại số
+  forms:
+    en: [algebraic Riccati equations]
+    vi: []
+  home: C24/06-linear-quadratic-regulator/04-lqrg-infinite
+  prerequisites: [matrix-riccati-equation, stabilizability, detectability]
+  mathlib: none
+- id: stabilizing-solution
+  term:
+    en: stabilizing solution
+    vi: nghiệm ổn định hóa
+  forms:
+    en: [stabilizing solutions]
+    vi: []
+  home: C24/06-linear-quadratic-regulator/05-lqrg-subspace
+  prerequisites: [algebraic-riccati-equation, hamiltonian-matrix, hurwitz-matrix, invariant-subspace]
+  mathlib: none
+- id: kleinman-iteration
+  term:
+    en: Kleinman iteration
+    vi: phép lặp Kleinman
+  forms:
+    en: [Kleinman's method]
+    vi: [phương pháp Kleinman]
+  home: C24/06-linear-quadratic-regulator/06-lqrg-kleinman
+  prerequisites: [algebraic-riccati-equation, lyapunov-equation, newton-method]
+  mathlib: none
+- id: gain-margin
+  term:
+    en: gain margin
+    vi: độ dự trữ biên độ
+  forms:
+    en: [gain margins]
+    vi: []
+  home: C24/06-linear-quadratic-regulator/07-lqrg-margin
+  prerequisites: [algebraic-riccati-equation, hurwitz-matrix, closed-loop-system]
+  mathlib: none
+- id: policy-gradient
+  term:
+    en: policy gradient method
+    vi: phương pháp gradient chính sách
+  forms:
+    en: [policy gradient methods, policy gradient]
+    vi: []
+  home: C24/06-linear-quadratic-regulator/09-lqrg-policy
+  prerequisites: [gradient-descent, polyak-lojasiewicz-inequality, state-feedback]
+  mathlib: none

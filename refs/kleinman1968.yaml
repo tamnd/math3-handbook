@@ -1,0 +1,12 @@
+key: kleinman1968
+type: article
+authors: [D. Kleinman]
+title: On an iterative technique for Riccati equation computations
+journal: IEEE Transactions on Automatic Control
+volume: 13
+number: 1
+year: 1968
+pages: 114-115
+doi: 10.1109/TAC.1968.1098829
+open: false
+note: Solves the algebraic Riccati equation of the regulator by a sequence of linear Lyapunov equations, each with the gain of the previous step, the method now called the Kleinman iteration. Data checked in Crossref.
