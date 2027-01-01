@@ -36,7 +36,7 @@ Part 4 is the reason the game is tractable: investing is more attractive when th
 
 ## Iterated elimination
 
-With a continuum of types, iterated elimination acts signal by signal. An action is *strictly dominated at the signal $x$* relative to a set $S$ of strategies of the other player if the other action gives a strictly larger expected payoff at $x$ against every strategy in $S$. Let $S^0$ be the set of all strategies. Let $S^{m + 1}$ be the set of the strategies in $S^m$ that at no signal play an action that is strictly dominated there relative to $S^m$. The game is symmetric, so the same sets serve both players. This is the iterated elimination of @def:sgam-elimination, done for each type at once.
+With a continuum of types, iterated elimination acts signal by signal. Let $S$ be a set of strategies of the other player. An action is *strictly dominated at the signal $x$* relative to $S$ if the other action gives a strictly larger expected payoff at $x$ against every strategy in $S$. Let $S^0$ be the set of all strategies. Let $S^{m + 1}$ be the set of the strategies in $S^m$ that at no signal play an action that is strictly dominated there relative to $S^m$. The game is symmetric, so the same sets serve both players. This is the iterated elimination of @def:sgam-elimination, done for each type at once.
 
 Define two sequences by $\bar k_1 = 1$, $\underline k_1 = 0$, and
 $$ \bar k_{m + 1} = b(\bar k_m), \qquad \underline k_{m + 1} = b(\underline k_m) . $$
