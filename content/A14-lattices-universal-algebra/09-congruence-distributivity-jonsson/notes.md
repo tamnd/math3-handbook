@@ -18,7 +18,7 @@ The Lean claims of this chapter refer to Mathlib at commit fc4f59e577f of 16 Nov
 
 ## The plan
 
-The chapter has no separate exercise on $\mathsf{HS}(\mathbf{2})$, because @ex:jns-two finds its members and its subdirectly irreducible members. It has no exercise on an ultrapower of one finite algebra, because @prop:jns-finite-ultraproduct with $\mathcal{K} = \{A\}$ says that such an ultrapower is isomorphic to $A$. It has no exercise that derives the Chinese remainder theorem of A4 from @prop:jns-crt, because @ex:jns-integers derives its existence part. The plan names Bergman's book of 2011 as a source, but this book did not open it, so the chapter does not cite it.
+The chapter has no separate exercise on $\mathsf{HS}(\mathbf{2})$, because @ex:jns-two finds its members and its subdirectly irreducible members. It has no exercise on an ultrapower of one finite algebra. Indeed, @prop:jns-finite-ultraproduct with $\mathcal{K} = \{A\}$ says that such an ultrapower is isomorphic to $A$. It has no exercise that derives the Chinese remainder theorem of A4 from @prop:jns-crt, because @ex:jns-integers derives its existence part. The plan names Bergman's book of 2011 as a source. This book did not open it, so the chapter does not cite it.
 
 ## Other books
 

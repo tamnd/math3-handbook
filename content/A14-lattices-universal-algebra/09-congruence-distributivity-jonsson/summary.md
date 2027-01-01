@@ -9,7 +9,7 @@ title: Summary
 - The distributive lattices form $\mathsf{V}(\mathbf{2})$, and its only subdirectly irreducible member is $\mathbf{2}$ (@lem:jns-distributive-variety, @ex:jns-two). The varieties $\mathsf{V}(M_3)$ and $\mathsf{V}(N_5)$ are the only covers of $\mathsf{V}(\mathbf{2})$ among the varieties of lattices (@prop:jns-covers).
 - Pixley's theorem: a variety is arithmetical exactly when it has a Pixley term (@thm:jns-pixley). It is also arithmetical exactly when it has a Mal'cev term and a majority term. An algebra is arithmetical exactly when it satisfies the Chinese remainder condition (@prop:jns-crt).
 - Near-unanimity terms give distributivity (@prop:jns-nu-cd). The Baker-Pixley theorem (@thm:jns-baker-pixley) is about a finite algebra $A$ with a near-unanimity term of arity $d + 1$. Its term operations are the operations that preserve the subalgebras of $A^d$.
-- A finite algebra is primal when each operation on it is a term operation (@def:jns-primal). The Boolean algebra $\mathbf{2}$ and the fields $\mathbb{Z}/p$ are primal, and no finite lattice with two or more elements is, by @prop:jns-primal (2) and the order relation. A discriminator term gives a Pixley term and simple subalgebras (@ex:jns-discriminator).
+- A finite algebra is primal when each operation on it is a term operation (@def:jns-primal). The Boolean algebra $\mathbf{2}$ and the fields $\mathbb{Z}/p$ are primal (@prop:jns-primal). By @prop:jns-primal (2) and the order relation, no finite lattice with two or more elements is primal. A discriminator term gives a Pixley term and simple subalgebras (@ex:jns-discriminator).
 
 ## Symbols
 

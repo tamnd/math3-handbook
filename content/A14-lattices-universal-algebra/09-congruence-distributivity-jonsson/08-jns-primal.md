@@ -48,7 +48,7 @@ So each element is related to $a$, and $\theta = \nabla_A$. Hence $A$ is simple.
 
 The second paragraph is part (b) of a lemma of Burris and Sankappanavar [@burrissankappanavar1981, Chapter IV, Lemma 9.2, pp. 164-165]. They call a finite algebra with a discriminator term *quasiprimal* [@burrissankappanavar1981, Chapter IV, Definition 10.6, p. 173]. Pixley's theorem on such algebras is the following; this book states it without proof.
 
-> A finite algebra $A$ is quasiprimal exactly when $\mathsf{V}(A)$ is arithmetical and each subalgebra of $A$ with more than one element is simple [@burrissankappanavar1981, Chapter IV, Theorem 10.7, p. 173].
+> A finite algebra $A$ is quasiprimal exactly when $\mathsf{V}(A)$ is arithmetical and each subalgebra $B$ of $A$ with $|B| \ge 2$ is simple [@burrissankappanavar1981, Chapter IV, Theorem 10.7, p. 173].
 
 Burris and Sankappanavar count one-element algebras as simple [@burrissankappanavar1981, Chapter II, Definition 8.8, p. 59]. So they state the theorem with *hereditarily simple* algebras, in which each subalgebra is simple [@burrissankappanavar1981, Chapter IV, Definition 10.5, p. 173]. @ex:jns-discriminator proves one direction. Their proof of the other direction uses the majority case of @thm:jns-baker-pixley. Burris and Sankappanavar also derive a criterion for primality [@burrissankappanavar1981, Chapter IV, Corollary 10.8, p. 174]. A finite algebra is primal exactly when it is quasiprimal, its only subalgebra is itself, and its only automorphism is the identity. Burris and Sankappanavar credit the quasiprimal algebras to Pixley [@burrissankappanavar1981, Chapter IV, §10, p. 169]. Their references for that section include his paper of 1971 [@pixley1971]; this book did not open that paper.
 
