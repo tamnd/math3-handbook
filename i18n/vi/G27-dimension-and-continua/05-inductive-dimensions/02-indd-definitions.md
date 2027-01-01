@@ -92,7 +92,7 @@ Mục 5.6 chứng minh đẳng thức với các không gian mêtric khả li. M
 ::: example ex:indd-point-interval (Một điểm, đoạn thẳng và đường tròn)
 Một không gian chỉ có một điểm có $\operatorname{ind} = 0$: nó khác rỗng, và $U = X$ có $\partial U = \varnothing$.
 
-Một không gian $T_1$ hữu hạn $X$ là rời rạc, vì mỗi tập hữu hạn đều đóng, do đó mỗi tập đều vừa đóng vừa mở. Mỗi tập mở $U$ có $\partial U = \varnothing$. Vậy $\operatorname{ind} X = 0$ khi $X \ne \varnothing$.
+Một không gian $T_1$ hữu hạn $X$ là rời rạc, vì mỗi tập hữu hạn đều đóng, do đó mỗi tập đều vừa mở vừa đóng. Mỗi tập mở $U$ có $\partial U = \varnothing$. Vậy $\operatorname{ind} X = 0$ khi $X \ne \varnothing$.
 
 Với đoạn $I = [0, 1]$, cho $x \in I$ và cho $V \ni x$ là một tập mở. Chọn $\varepsilon > 0$ với $(x - \varepsilon, x + \varepsilon) \cap I \subseteq V$, và đặt $U = (x - \varepsilon/2, x + \varepsilon/2) \cap I$. Biên của nó trong $I$ có nhiều nhất hai điểm, nên $\operatorname{ind}$ của biên ấy không quá $0$. Vậy $\operatorname{ind} I \le 1$. Giả sử $\operatorname{ind} I \le 0$. Khi đó $0$ có một lân cận $U \subseteq [0, \frac12)$ với $\partial U = \varnothing$, nên $U$ mở, đóng, khác rỗng và khác $I$. Điều này sai, vì $I$ liên thông. Vậy $\operatorname{ind} I = 1$.
 
