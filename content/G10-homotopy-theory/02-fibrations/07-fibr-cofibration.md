@@ -141,7 +141,7 @@ $$ v_{m + 4} e_{m + 4} = \Sigma v_{m + 1} \circ \psi_{m + 1} e_{m + 4} = \Sigma 
 The right side is $- \Sigma (v_{m + 1} e_{m + 1}) \circ \psi_m$. By the assumption, it is homotopic to $- \Sigma (g_{m + 1} v_m) \circ \psi_m = (- \Sigma g_{m + 1}) \circ \Sigma v_m \circ \psi_m = g_{m + 4} \circ v_{m + 3}$. This is part 2 for $k = m + 4$, and the induction is complete.
 :::
 
-May [@may1999, Chapter 8, Section 4] states the theorem with the same sign, and proves the comparison for a cofibration $i$ by a different route. The formulas above need no condition on $A$ and $B$. For a CW pair the third term has a simpler form.
+May [@may1999b, Chapter 8, Section 4] states the theorem with the same sign, and proves the comparison for a cofibration $i$ by a different route. The formulas above need no condition on $A$ and $B$. For a CW pair the third term has a simpler form.
 
 ::: remark
 Let $(X, A)$ be a CW pair, with a $0$-cell $a_0$ of $A$ as base point, and let $f$ be the inclusion. Then $C_f = X \cup C A$ is a CW complex, and the reduced cone $C A$ is a contractible subcomplex. By @prop:cw-quotient-contractible the quotient map $C_f \to C_f / C A = X / A$ is a homotopy equivalence. So, up to homotopy equivalence, the Puppe sequence of the inclusion reads $A \to X \to X / A \to \Sigma A \to \Sigma X \to \cdots$.

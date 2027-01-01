@@ -87,7 +87,7 @@ The middle step uses the square for $k = m + 1$. By @lem:fibr-fibre-exact, appli
 Part 2 is the remark before the theorem. For part 3, the bijection of @thm:hhgp-suspension-loop carries the reversal of a loop coordinate to the reflection of a suspension coordinate. So each reversal acts on $[Z, \Omega^m X]_*$ as the inverse map of the group, by the proof of part 3 of @thm:fibr-cofibre-exact. As there, $g_k$ and $\Omega^m g_r$ give maps with the same image and the same preimage of the base point. The maps $(\Omega^m g_r)_*$ are homomorphisms by part 2 of @prop:fibr-suspension-group and the naturality of @thm:hhgp-suspension-loop.
 :::
 
-May [@may1999, Chapter 8, Section 6] states the theorem with the same maps $\iota$ and $- \Omega f$. In the proof, each map $e_{k + 1}$ is the principal fibration induced by $e_k$. So the fibre sequence is, up to homotopy equivalence, a tower of principal fibrations, each with the loop space of the previous base as its fibre.
+May [@may1999b, Chapter 8, Section 6] states the theorem with the same maps $\iota$ and $- \Omega f$. In the proof, each map $e_{k + 1}$ is the principal fibration induced by $e_k$. So the fibre sequence is, up to homotopy equivalence, a tower of principal fibrations, each with the loop space of the previous base as its fibre.
 
 ## Maps from the zero sphere and the sign
 

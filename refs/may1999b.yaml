@@ -1,0 +1,12 @@
+key: may1999b
+type: book
+authors: [J. Peter May]
+title: A Concise Course in Algebraic Topology
+publisher: University of Chicago Press
+series: Chicago Lectures in Mathematics
+address: Chicago
+year: 1999
+isbn: 978-0-226-51183-2
+url: https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf
+open: true
+note: A short graduate course in algebraic topology. Chapter 7 treats fibrations as the dual of cofibrations, and Chapter 8 builds the cofibre and fibre sequences of a based map.

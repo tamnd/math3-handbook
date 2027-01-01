@@ -2,4 +2,4 @@ title: Fibrations and the long exact sequence
 budget: 40
 concepts: [hurewicz-fibration, serre-fibration, fibre-bundle, hopf-fibration, homotopy-fibre, fibre-homotopy-equivalence, cofibration, mapping-cone, puppe-sequence, principal-fibration]
 figures: [g10-fibr-hopf-tori, g10-fibr-lifting, g10-fibr-relative, g10-fibr-stiefel, g10-fibr-path-space, g10-fibr-puppe]
-sources: [hatcher2002, may1999, mathlib2026]
+sources: [hatcher2002, may1999b, mathlib2026]
