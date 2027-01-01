@@ -57,7 +57,7 @@ Let $n = r$ and $d = m - 2n$, so $d = \dim W_0$. Let $c = 1$ for alternating for
 - Hermitian form on $\mathbb{F}_q^{m}$: $e = \frac{1}{2}, \frac{3}{2}$ for $m = 2n, 2n + 1$.
 
 ::: figure fig:shlt-counts {fig=g25-shlt-counts width=0.95}
-The six families of finite polar spaces of rank $n$. For each family the table gives the dimension $m$ of $V$, the form on $W_0$ and the number $e$. It also gives the numbers of points and of maximal singular subspaces in rank $2$ and in rank $3$. These numbers are for $q = 4$ in the Hermitian families and for $q = 2$ in the others.
+The six families of finite polar spaces of rank $n$. For each family the table gives the dimension $m$ of $V$, the form on $W_0$ and the number $e$. It also gives the numbers of points and of maximal singular subspaces ("max.") in rank $2$ and in rank $3$. These numbers are for $q = 4$ in the Hermitian families and for $q = 2$ in the others. "Even" and "odd" refer to $m$, and $s = q^{1/2}$.
 :::
 
 All six families occur, for each $n \ge 1$. The program uses the following forms. The quadratic forms are $x_1 y_1 + \dots + x_n y_n$ plus $0$, plus $x_0^2$, or plus $x_0^2 + a x_0 y_0 + b y_0^2$ with $t^2 + a t + b$ irreducible. The alternating form is $\sum_i (x_i y_i' - x_i' y_i)$. In these cases the coordinates give the splitting into $n$ hyperbolic planes and a space $W_0$ without singular vectors, so by part 3 of @lem:shlt-split the rank is $n$. The Hermitian forms are $\sum_i \sigma(x_i) y_i$ on $\mathbb{F}_q^{2n}$ and on $\mathbb{F}_q^{2n + 1}$. Here $m = 2r + d$ with $d \le 1$ gives $r = n$.

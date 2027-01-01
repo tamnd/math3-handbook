@@ -25,7 +25,7 @@ The axiom P2 is the **one-or-all axiom**.
 @fig:shlt-one-or-all shows the two cases of P2. If $p \notin L$ is collinear with two points of $L$, then it is collinear with all of them. The axiom does not allow a point that sees no point of a line. So the affine tower of @sec:shlt-opening is not a polar space, because of the parallel lines. Its projective completion is one. In the grid the case "all" does not occur.
 
 ::: figure fig:shlt-one-or-all {fig=g25-shlt-one-or-all width=0.8}
-The two cases of the one-or-all axiom P2. Left: the point $p$ is collinear with exactly one point $x$ of the line $L$. Right: $p$ is collinear with all points of $L$, and the lines from $p$ to $L$ fill a plane.
+The two cases of the one-or-all axiom P2. (a) The point $p$ is collinear with exactly one point $x$ of the line $L$. (b) The point $p$ is collinear with all points of $L$, and the lines from $p$ to $L$ fill a plane.
 :::
 
 The axiom P3 excludes a trivial case. Take any projective space and call it a polar space with all points collinear. It satisfies P1 and P2, but it has no structure beyond the projective space. P3 says that each point has a point that it does not see.

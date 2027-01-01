@@ -107,6 +107,12 @@ By part 2 of the same proposition, $e_{kl} \wedge e_{ij} = e_{ij} \wedge e_{kl}$
 $$ \big( x_{12} x'_{34} + x_{34} x'_{12} - x_{13} x'_{24} - x_{24} x'_{13} + x_{14} x'_{23} + x_{23} x'_{14} \big) \, e_{1234}, $$
 and the factor is $Q(\omega + \omega') - Q(\omega) - Q(\omega')$.
 
+The next theorem translates meeting lines of $\mathbf{P}^3(F)$ into collinear points of the Klein quadric. @fig:shlt-klein shows its part 3. The lines through a point $p$ in a plane $W$ go to the points of one line of the quadric.
+
+::: figure fig:shlt-klein {fig=g25-shlt-klein width=0.85}
+A flat pencil and its image. Left: the lines $pa$, $pc$ and $pb$ go through the point $p$ and lie in the plane $W$, so they are members of $[p, W]$. Right: their images under $\kappa$ lie on one line of the Klein quadric, and $\kappa([p, W])$ is this whole line.
+:::
+
 ::: theorem thm:shlt-klein (The Klein correspondence) {lean="none: this library has not stated it yet"}
 Let $F$ be a field, $E = F^4$, and $Q$ as in @eq:shlt-klein.
 
