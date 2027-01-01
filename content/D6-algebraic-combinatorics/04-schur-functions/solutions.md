@@ -200,7 +200,7 @@ As a check, the term of $\lambda = (n^n)$ is $(-1)^{n^2} (x_1 \cdots x_n)^n (y_1
 :::
 
 ::: solution exr:schf-bounded-sum
-We wrote this exercise and its proof ourselves and did not compare them with a source. We checked the identity by computer for $n \le 3$ with $c \le 4$, and for $n = 4$ with $c \le 2$.
+We wrote this exercise and its proof ourselves and did not compare them with a source. Our test program checked the identity for $n \le 3$ with $c \le 4$, and for $n = 4$ with $c \le 2$.
 
 Notation. For $i = 1, \dots, n$ put $u_i(t) = t^{c + 2n - i} - t^{i - 1}$, and let $\Delta_c = \det(u_i(x_j))_{i, j = 1}^{n}$. The denominator is $\Delta_0$. Put
 
