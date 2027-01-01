@@ -1,0 +1,5 @@
+title: Non-Desarguesian planes
+budget: 31
+concepts: [planar-ternary-ring, quasifield, translation-plane, regulus, hall-plane, hughes-plane, cayley-dickson-doubling, moufang-plane, alternative-division-ring, lenz-barlotti-classification]
+figures: [g25-ndpl-ternary, g25-ndpl-spread, g25-ndpl-regulus, g25-ndpl-nine, g25-ndpl-fano, g25-ndpl-map]
+sources: [moorhouse2007, hughes1957, coulter2016, szilasi2023, keppens2020, brittaincoulterhui2025, cameronpps, mathlib2026]

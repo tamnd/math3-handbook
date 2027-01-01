@@ -1,0 +1,11 @@
+key: hughes1957
+type: article
+authors: [D. R. Hughes]
+title: "A class of non-Desarguesian projective planes"
+journal: Canadian Journal of Mathematics
+volume: 9
+year: 1957
+pages: 378-388
+doi: 10.4153/cjm-1957-045-0
+open: true
+note: Builds the planes of order q^2 for odd q from a near-field and a collineation of order q^2 + q + 1 of the plane over the centre, and shows that they are not Desarguesian. The plane of order 9 is self-dual.

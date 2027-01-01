@@ -2735,6 +2735,8 @@ symbols:
       - scope: A15/06-frobenius-groups
         meaning: 'the multiplication of a near-field, as a \circ b'
         concept: near-field
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the product of a quasifield, with the slope on the left, as m \circ x'
   - latex: '\operatorname{id}_{.}'
     meaning: the identity function of a set
     concept: identity-function
@@ -3082,6 +3084,8 @@ symbols:
         meaning: 'the reduced path between two vertices v and w of a tree, as [v, w]'
       - scope: A18
         meaning: 'the commutator ab - ba of two elements a and b of a ring'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the line y = T(m, x, b) of a plane with coordinates, as [m, b]'
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -7694,6 +7698,8 @@ symbols:
         meaning: 'the function (\omega - i)/(\omega + i), which maps the real line to the unit circle, as t(\omega)'
       - scope: N24/11-index-theorems
         meaning: 'the map (\omega - i)/(\omega + i) of the line onto the circle without 1, as t(\omega)'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the trace a + \bar a of an element of an algebra with a conjugation'
   # D3 Graph Theory, Chapter 5
   - latex: '\operatorname{col}(.)'
     meaning: the coloring number of the graph G, one more than the largest least degree of a subgraph
@@ -9455,6 +9461,8 @@ symbols:
         meaning: 'the set of the compact elements of a complete lattice L, as K(L)'
       - scope: G26/05-brunn-minkowski
         meaning: 'the section of a body K at the height s in a fixed direction u, as K(s)'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the kernel of a quasifield Q, as K(Q)'
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -9866,6 +9874,8 @@ symbols:
         meaning: a triangulated subcategory of a triangulated category
       - scope: F14/12-deligne-theorem
         meaning: 'the ideal of the negligible morphisms of a spherical category'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the near-field of order q^2 for an odd prime power q'
   # G1 Topology, Chapter 12
   - latex: '\operatorname{ev}'
     meaning: the evaluation map, ev(f, x) = f(x)
@@ -9999,6 +10009,8 @@ symbols:
       - scope: C24/03-observability
         meaning: 'the derivative D\varphi \cdot f of a function \varphi along a vector field f, as L_f \varphi'
         concept: lie-derivative
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the line x + y \circ t + z = 0 of a Hughes plane, as L_t'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -10044,6 +10056,8 @@ symbols:
         meaning: the prime powers in a class, with the weights 1/k, as \Pi(x; q, a)
       - scope: C17/04-fenchel-rockafellar
         meaning: 'the set of the transport plans with the marginals \mu and \nu, as \Pi(\mu, \nu)'
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the projective plane of a quasifield or of a planar ternary ring, as \Pi(Q)'
   # G2 Classical Geometry, Chapter 11
   - latex: '\iota_{.}'
     meaning: the inversion in a generalized circle C, as \iota_C, or in the circle with the centre a and the radius r, as \iota_{a,r}
@@ -10451,6 +10465,8 @@ symbols:
       - scope: D6
         meaning: 'the elementary symmetric function e_k, and e_\lambda = e_{\lambda_1} e_{\lambda_2} ...'
         concept: elementary-symmetric-function
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the units e_1, ..., e_7 of the octonions'
   - latex: '\operatorname{Res}(.)'
     meaning: the resultant of two polynomials f and g, as Res(f, g)
     concept: resultant
@@ -17108,6 +17124,8 @@ symbols:
     local:
       - scope: N13/07-bmo
         meaning: the tent over an open set O, the points (y, t) of the half-space whose ball of radius t around y lies in O
+      - scope: G25/06-non-desarguesian-planes
+        meaning: 'the set of the pairs (C, l) for which a plane is (C, l)-transitive'
   - latex: 'h^{.}(.)'
     meaning: the dimension h^1(D) of the first cohomology H^1(D) of a divisor D
     concept: first-cohomology-divisor
@@ -26312,6 +26330,15 @@ symbols:
   - latex: '\hat C'
     meaning: 'the extended code, spanned by the words (\chi_L, 1)'
     concept: code-of-projective-plane
+    volume: G25
+  # G25 Incidence Geometry and Buildings, Chapter 6
+  - latex: 'T(., ., .)'
+    meaning: 'the operation of a planar ternary ring, as T(m, x, b)'
+    concept: planar-ternary-ring
+    volume: G25
+  - latex: '(., ., .)'
+    meaning: 'the associator (xy)z - x(yz) of three elements of a ring, as (x, y, z)'
+    concept: alternative-division-ring
     volume: G25
   # G11 Characteristic Classes, Chapter 1
   - latex: '\operatorname{Gr}_{.}(.)'
