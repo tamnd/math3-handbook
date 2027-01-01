@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.34pt" height="147.05pt" viewBox="0 0 267.34 147.05">
-<!-- figure f12-arab-two-roots from figs/F12/f12-arab-two-roots.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arab-two-roots", "source": "figs/F12/f12-arab-two-roots.py", "function": "draw", "labels": [], "sha256": "a99826a92a5f1d6e40a1a103bb31b56727425c0923e76d3c74555469d88bdf21", "alt": "A rectangle 10 wide and 3 high, with its upper left corner H and upper right corner C. Its right part, from A and B to C and D, is a square marked x squared. Its left part, the rectangle from H and N to A and B, is shaded and has area 21. G is the middle of HC, and a square MKTN of side 5 stands on the lower left. Inside it, at the top right, the small square LKGR of side 2 is tinted, and the strip MLRH is shaded like the strip TGAB, because the two are equal."}</metadata>
+<!-- figure f12-arab-two-roots from figs/F12/f12-arab-two-roots.py, function draw; fig:arab-two-roots -->
+<metadata id="m3-figure">{"name": "f12-arab-two-roots", "source": "figs/F12/f12-arab-two-roots.py", "function": "draw", "labels": ["fig:arab-two-roots"], "sha256": "3d875ba299f504b4fd6dd3bc7ae6d1b5706bcfcbfcdf48c8d175caf835826526", "alt": "A rectangle 10 wide and 3 high, with its upper left corner H and upper right corner C. Its right part, from A and B to C and D, is a square marked x squared. Its left part, the rectangle from H and N to A and B, is shaded and has area 21. G is the middle of HC, and a square MKTN of side 5 stands on the lower left. Inside it, at the top right, the small square LKGR of side 2 is tinted, and the strip MLRH is shaded like the strip TGAB, because the two are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

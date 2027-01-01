@@ -1,6 +1,6 @@
 """F12, Chapter 6, fig:arab-two-roots. The figure of al-Khwarizmi for x^2 + 21 = 10x (Rosen 1831, pp. 16-18), with his
 letters. The square AD has side x = 3, and the rectangle HB has area 21, so HC = 10. G is the middle of HC, and the
-square MKTN on GT = 5 has area 25. The rectangle MR equals TA, so the square KR is 25 - 21 = 4, with side RG = 2.
+square MKTN on TK = 5 has area 25. The rectangle MR equals TA, so the square KR is 25 - 21 = 4, with side RG = 2.
 Then AC = 5 - 2 = 3. The program checks these areas."""
 import math
 import os

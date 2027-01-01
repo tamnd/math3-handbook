@@ -6,7 +6,7 @@ Al-Khwarizmi works with three kinds of number: roots, squares and simple numbers
 
 ## Restoration and opposition
 
-Rosen explains the two Arabic words in his notes. The verb behind *jebr*, in his spelling, "properly signifies to restore something broken, especially to cure a fractured bone" [@rosen1831, pp. 177-178]. In algebra it means "to transpose negative quantities to the opposite side by changing their signs" [@rosen1831, p. 178]. His example turns $x^2 - 6 = 23$ into $x^2 = 29$. For *mokabalah* Rosen translates a later Arabic writer, Abu Abdallah al-Hosain ben Ahmed. The word means "the removal of equal magnitudes on both sides (of the equation)" [@rosen1831, p. 183].
+Rosen explains the two Arabic words in his notes. The verb behind *jebr*, in his spelling, "properly signifies to restore something broken, especially to cure a fractured bone" [@rosen1831, pp. 177-178]. In algebra it means "to transpose negative quantities to the opposite side by changing their signs" [@rosen1831, p. 178]. His example turns $x^2 - 6 = 23$ into $x^2 = 29$. For *mokābalah* Rosen translates a later Arabic writer, Abu Abdallah al-Hosain ben Ahmed. The word means "the removal of equal magnitudes on both sides (of the equation)" [@rosen1831, p. 183].
 
 ::: definition def:arab-jabr (al-jabr and al-muqabala) {lean="none: the names of two steps of a calculation, not a mathematical object"}
 Let an equation have on each side a sum of terms, and let some terms be subtracted. **Al-jabr and al-muqabala** are the two steps that put it in a standard form. *Al-jabr* (restoration) adds each subtracted term to both sides, so that no term is subtracted. *Al-muqabala* (opposition) takes away from both sides the same amount of a power that stands on both sides, so that each power stands on one side only.
@@ -32,7 +32,7 @@ Each element goes into $L$, into $R$ or into neither. This gives $3^n$ ordered p
 
 The terms $x^2$, $x$ and $1$ form a set of three elements, so there are six kinds. With the number of squares made 1 and $b, c > 0$, they are
 $$ x^2 = bx, \quad x^2 = c, \quad x = c, \quad x^2 + bx = c, \quad x^2 + c = bx, \quad x^2 = bx + c . $$
-The simple kinds have the one positive roots $b$, $\sqrt c$ and $c$.
+Each simple kind has one positive root: $b$, $\sqrt c$ and $c$ in turn.
 
 ## The rules for the compound kinds
 

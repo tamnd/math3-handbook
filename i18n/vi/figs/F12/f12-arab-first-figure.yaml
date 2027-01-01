@@ -1,0 +1,8 @@
+# The labels of figs/F12/f12-arab-first-figure.py in Vietnamese.
+'$x$': '$x$'
+'$\tfrac{5}{2}$': '$\tfrac{5}{2}$'
+'$x^2$': '$x^2$'
+'$\tfrac{5}{2}x$': '$\tfrac{5}{2}x$'
+'$\tfrac{25}{4}$': '$\tfrac{25}{4}$'
+alt:
+  f12-arab-first-figure: "Một hình vuông lớn cạnh 8 được cắt thành chín mảnh. Mảnh ở giữa là một hình vuông ghi x bình phương, có cạnh 3. Trên mỗi cạnh trong bốn cạnh của nó có một hình chữ nhật rộng 5/2, ghi 5/2 nhân x. Bốn góc là các hình vuông nhỏ cạnh 5/2, mỗi hình ghi 25/4. Hình vuông ở giữa và bốn hình chữ nhật cùng được tô màu và tạo thành 39."

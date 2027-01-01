@@ -49,7 +49,7 @@ Fourteen kinds remain: $x^3 = c$, six trinomials and seven quadrinomials. For th
 
 > De ces six espèces rien n'a paru dans les traités d'algèbre, excepté la discussion isolée d'une d'entre elles.
 
-That is, nothing on these six kinds has appeared in the treatises of algebra, except the isolated discussion of one of them. The next sentence names his method: "La démonstration de ces six espèces n'est possible qu'au moyen des propriétés des sections coniques" [@woepcke1851, p. 11]. Of the seven quadrinomials he says that he has solved none "que géométriquement", except geometrically [@woepcke1851, p. 12].
+That is, nothing on these six kinds has appeared in the treatises of algebra, except the isolated discussion of one of them. Two sentences later he names his tool: "La démonstration de ces six espèces n'est possible qu'au moyen des propriétés des sections coniques" [@woepcke1851, p. 11]. Of the seven quadrinomials he says that he has solved none "que géométriquement", except geometrically [@woepcke1851, p. 12].
 
 Even $x^3 = c$ needs a conic. Khayyam reduces it to two mean proportionals between the unit and $c$ [@woepcke1851, p. 32]. His construction of the two mean proportionals is the second of the two constructions attributed to Menaechmus, as Woepcke notes [@woepcke1851, p. 29]. This is the meeting of two parabolas in @prop:eucl-menaechmus.
 

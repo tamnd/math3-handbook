@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="243.23pt" height="179.97pt" viewBox="0 0 243.23 179.97">
-<!-- figure f12-arab-tusi from figs/F12/f12-arab-tusi.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "f12-arab-tusi", "source": "figs/F12/f12-arab-tusi.py", "function": "draw", "labels": [], "sha256": "04aabb3cd179b69d48761423c48ddbbcf39e612465772f45cc7d007ed30c8934", "alt": "The graph of y = 12x - x^3 for x from 0 to 3.6. It rises from 0 to its top value 16 at x = 2 and then falls below 0. Three horizontal lines are drawn at the heights 11, 16 and 17. The line at 11 meets the graph twice, at x = 1 and near x = 2.85. The line at 16 touches it once at x = 2. The line at 17 misses it."}</metadata>
+<!-- figure f12-arab-tusi from figs/F12/f12-arab-tusi.py, function draw; fig:arab-tusi -->
+<metadata id="m3-figure">{"name": "f12-arab-tusi", "source": "figs/F12/f12-arab-tusi.py", "function": "draw", "labels": ["fig:arab-tusi"], "sha256": "de70b25a3c3937f21655c7636629c65a4b18b1b96746f8304a27b9eaaf50c09c", "alt": "The graph of y = 12x - x^3 for x from 0 to 3.6. It rises from 0 to its top value 16 at x = 2 and then falls below 0. Three horizontal lines are drawn at the heights 11, 16 and 17. The line at 11 meets the graph twice, at x = 1 and near x = 2.85. The line at 16 touches it once at x = 2. The line at 17 misses it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,6 +121,6 @@
 <use xlink:href="#glyph-1-8" x="235.294" y="26.635"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="123.07" y="27.217"/>
+<use xlink:href="#glyph-0-2" x="123.07" y="41.162"/>
 </g>
 </svg>

@@ -38,7 +38,7 @@ assert "x^3 + bx = c" in [k[2] for k in COLS[3]] and "x^3 + c = bx" in [k[2] for
 assert "x^2 + bx = c" in [k[2] for k in COLS[3]] and "x^2 = bx + c" in [k[2] for k in COLS[3]]
 
 ALT = ("Three columns of equations headed two terms (6), three terms (12) and four terms (7). The first column has "
-       "x = c, x^2 = c and x^2 = bx, then x^3 = c, x^3 = bx and x^3 = ax^2. The second has the three compound kinds "
+       "x = c, x^2 = bx and x^2 = c, then x^3 = ax^2, x^3 = bx and x^3 = c. The second has the three compound kinds "
        "of al-Khwarizmi, then nine kinds with a cube, such as x^3 + bx = c and x^3 + c = bx. The third has the seven "
        "kinds with all four terms. The six kinds without a cube are in one color, and the nineteen with a cube are "
        "in another.")

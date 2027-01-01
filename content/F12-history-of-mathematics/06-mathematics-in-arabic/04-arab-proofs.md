@@ -62,7 +62,7 @@ In letters, the proof is the identity
 $$ x(b - x) + \left(\frac b2 - x\right)^2 = \left(\frac b2\right)^2 , $$
 with $x(b - x) = c$. This is @eq:eucl-ii5, the identity of Elements II.5 in @ex:eucl-ii5. Euclid's figure has lines and areas but no numbers. Al-Khwarizmi's figure has numbers: the rectangle $HB$ is 21, and the square $MT$ is 25. Each step of the rule in Section 6.3 becomes a step of the figure. Halving the roots is the point $G$, squaring the half is the square $MT$, and taking away the number leaves $KR$.
 
-The book promises a figure for the third kind too [@rosen1831, p. 13]. @exr:arab-third-figure asks for such a figure. Chapter 7 takes the thread of figures and rules to the cubic.
+The book promises a figure for each of the three kinds that need halving [@rosen1831, p. 13]. Rosen's translation gives the one for the third kind, $x^2 = 3x + 4$, on pp. 19-20. @exr:arab-third-figure asks for such a figure with letters. Chapter 7 takes the thread of figures and rules to the cubic.
 
 ::: check chk:arab-proofs
 

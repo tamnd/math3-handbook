@@ -35,7 +35,7 @@ Take $x^3 + 3 = 4x$. Use @thm:arab-tusi to show that it has two positive roots, 
 :::
 
 ::: exercise exr:arab-squares-number {level=2 source=woepcke1851}
-Let $a, c > 0$. Prove that $x^3 + c = ax^2$ has two positive roots, one double root or none, as $27c$ is less than, equal to or greater than $4a^3$. Woepcke reports that other Arab geometers worked from the maximum of $(a - x)x^2$, and a text that he adds states this limit [@woepcke1851, pp. xvii-xviii]. Check the case $x^3 + 32 = 6x^2$.
+Let $a, c > 0$. Prove that $x^3 + c = ax^2$ has two positive roots, one double root or none, as $27c$ is less than, equal to or greater than $4a^3$. Woepcke reports that other geometers who wrote in Arabic worked from the maximum of $(a - x)x^2$, and a text that he adds states this limit [@woepcke1851, pp. xvii-xviii]. Check the case $x^3 + 32 = 6x^2$.
 :::
 
 ::: exercise exr:arab-kashi-sexagesimal {level=2 source=hogendijk2007}
