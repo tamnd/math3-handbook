@@ -101,17 +101,19 @@ ALT = ("Two panels. Left: the place x against the time t from 0 to 15 for three 
 
 @figure("c24-lqrg-tradeoff", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def tradeoff(left, right):
-    left.view(-1.2, 16.2, -0.3, 1.62)
-    left.axes(0, 15, -0.2, 1.1, xlabel="t", ylabel="x", xticks=[5, 10, 15], yticks=[0.5, 1], bare=("x15",),
+    left.view(-1.2, 16.4, -0.3, 1.62)
+    left.axes(0, 15, -0.2, 1.1, xlabel="", ylabel="x", xticks=[5, 10, 15], yticks=[0.5, 1], bare=("x15",),
               yticklabels=["0.5", "1"], origin=(0, 0), over=0.3)
+    left.label((15.3, 0), "t", pos="right", gap=3)     # beside the arrow: the dashed curve passes below it
     for rho in RHOS:
         c, w, d = STYLE[rho]
         left.curve(XS[rho], color=c, width=w, dash=d)
         x0, x1, y0, y1 = XLAB[rho]
         left.label(((x0 + x1) / 2, (y0 + y1) / 2), NAME[rho], pos="center", color=c)
-    right.view(-0.6, 6.5, -11.5, 3.2)
-    right.axes(0, 6, -10.5, 2.6, xlabel="t", ylabel="u", xticks=[2, 4, 6], yticks=[-10, -5, 2], bare=("x6",),
+    right.view(-0.6, 6.7, -11.5, 3.2)
+    right.axes(0, 6, -10.5, 2.6, xlabel="", ylabel="u", xticks=[2, 4, 6], yticks=[-10, -5, 2], bare=("x6",),
                yticklabels=["-10", "-5", "2"], origin=(0, 0), over=0.2)
+    right.label((6.2, 0), "t", pos="right", gap=3)
     for rho in RHOS:
         c, w, d = STYLE[rho]
         right.curve(US[rho], color=c, width=w, dash=d)
