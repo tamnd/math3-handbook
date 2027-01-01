@@ -9304,3 +9304,91 @@
     vi: [các toán tử làm lệch]
   home: D6/03-hall-inner-product/07-hinn-skewing
   prerequisites: [hall-inner-product, power-sum-symmetric-function]
+- id: schur-function
+  term:
+    en: Schur function
+    vi: hàm Schur
+  forms:
+    en: [Schur functions, Schur polynomial, Schur polynomials]
+    vi: [các hàm Schur, đa thức Schur, các đa thức Schur]
+  home: D6/04-schur-functions/02-schf-tableaux
+  prerequisites: [semistandard-tableau, ring-of-symmetric-functions, monomial-symmetric-function]
+- id: skew-schur-function
+  term:
+    en: skew Schur function
+    vi: hàm Schur lệch
+  forms:
+    en: [skew Schur functions, skew Schur polynomial]
+    vi: [các hàm Schur lệch]
+  home: D6/04-schur-functions/02-schf-tableaux
+  prerequisites: [skew-tableau, schur-function]
+- id: alternant
+  term:
+    en: alternant
+    vi: định thức luân phiên
+  forms:
+    en: [alternants]
+    vi: [các định thức luân phiên]
+  home: D6/04-schur-functions/03-schf-alternants
+  prerequisites: [determinant, vandermonde-matrix]
+- id: bialternant-formula
+  term:
+    en: bialternant formula
+    vi: công thức thương hai định thức luân phiên
+  forms:
+    en: [bialternant formulas]
+  home: D6/04-schur-functions/04-schf-bialternant
+  prerequisites: [schur-function, alternant]
+- id: cauchy-determinant
+  term:
+    en: Cauchy determinant
+    vi: định thức Cauchy
+  forms:
+    en: [Cauchy determinants, Cauchy's determinant]
+    vi: [các định thức Cauchy]
+  home: D6/04-schur-functions/04-schf-bialternant
+  prerequisites: [determinant, formal-power-series]
+- id: cauchy-identity
+  term:
+    en: Cauchy identity
+    vi: đẳng thức Cauchy
+  forms:
+    en: [Cauchy identities]
+    vi: [các đẳng thức Cauchy]
+  home: D6/04-schur-functions/05-schf-cauchy
+  prerequisites: [schur-function, cauchy-kernel, hall-inner-product]
+- id: dual-cauchy-identity
+  term:
+    en: dual Cauchy identity
+    vi: đẳng thức Cauchy đối ngẫu
+  forms:
+    en: [dual Cauchy identities]
+    vi: [các đẳng thức Cauchy đối ngẫu]
+  home: D6/04-schur-functions/06-schf-pieri
+  prerequisites: [cauchy-identity, omega-involution]
+- id: pieri-rule
+  term:
+    en: Pieri rule
+    vi: quy tắc Pieri
+  forms:
+    en: [Pieri rules, Pieri's rule, Pieri's rules]
+    vi: [các quy tắc Pieri]
+  home: D6/04-schur-functions/06-schf-pieri
+  prerequisites: [schur-function, horizontal-strip, vertical-strip]
+- id: jacobi-trudi-formula
+  term:
+    en: Jacobi-Trudi formula
+    vi: công thức Jacobi-Trudi
+  forms:
+    en: [Jacobi-Trudi formulas, Jacobi-Trudi identity]
+    vi: [các công thức Jacobi-Trudi]
+  home: D6/04-schur-functions/07-schf-jacobi-trudi
+  prerequisites: [skew-schur-function, complete-homogeneous-symmetric-function, nonintersecting-path-family]
+- id: hook-content-formula
+  term:
+    en: hook-content formula
+    vi: công thức móc và nội dung
+  forms:
+    en: [hook-content formulas, hook content formula]
+  home: D6/04-schur-functions/08-schf-hook-content
+  prerequisites: [schur-function, hook-length, q-integer, principal-specialization]
