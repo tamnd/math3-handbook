@@ -3229,6 +3229,8 @@ symbols:
     concept: lower-sum
     volume: N1
     local:
+      - scope: A18/08-polynomial-identities
+        meaning: 'a length such that each factor of that length of a uniformly recurrent word contains the factor u, as L(u)'
       - scope: A20/05-affine-loop-algebras
         meaning: 'the twisted loop algebra of an automorphism'
       - scope: C21/04-computing-equilibria
@@ -3663,6 +3665,8 @@ symbols:
     concept: chromatic-number
     volume: D1
     local:
+      - scope: A18/08-polynomial-identities
+        meaning: 'the characteristic polynomial \det(xI - b) of a square matrix b over a commutative ring, as \chi(x)'
       - scope: T5/10-positive-characteristic
         meaning: '1 if c in F_q^x is a square, and -1 if not, for odd q'
       - meaning: 0 for even d, 1 for d = 1 mod 4 and -1 for d = 3 mod 4
@@ -5196,6 +5200,8 @@ symbols:
     local:
       - scope: A20/06-integrable-highest-weight
         meaning: 'the set of the weights of L(Lambda), as P(Lambda)'
+      - scope: A18/08-polynomial-identities
+        meaning: 'the complexity of an infinite word, the number of its distinct factors of length n, as P(n)'
       - meaning: the chromatic polynomial P(G, k) of the graph G, the number of proper colorings of G with k colors
         scope: D3
       - scope: D3/11-strongly-regular
@@ -5901,6 +5907,8 @@ symbols:
     concept: winding-number
     volume: N2
     local:
+      - scope: A18/08-polynomial-identities
+        meaning: 'the value y_{i_1} ... y_{i_l} in an algebra of the word w = x_{i_1} ... x_{i_l}, as w(y)'
       - scope: D13/01-chains-and-antichains
         meaning: 'the width of a poset P, the number of elements of a largest antichain, as w(P)'
       - scope: P8/08-gaussian-comparison
@@ -16315,6 +16323,8 @@ symbols:
     concept: field-trace
     volume: D5
     local:
+      - scope: A18/08-polynomial-identities
+        meaning: 'the trace of a square matrix b, the sum of its diagonal entries, as \operatorname{Tr}(b)'
       - scope: A18/06-cyclic-algebras-crossed-products
         meaning: 'the trace \sum_{\sigma \in G} \sigma(a) of an element a of K for a finite group G of automorphisms of K, as \operatorname{Tr}(a)'
         concept: field-trace
@@ -23015,6 +23025,9 @@ symbols:
     meaning: 'the sum 1 + 1/2 + ... + 1/m in rules for any dependence'
     concept: benjamini-yekutieli-procedure
     volume: P7
+    local:
+      - scope: A18/08-polynomial-identities
+        meaning: 'the standard polynomial of degree m in noncommuting variables, the sum of sgn(sigma) x_sigma(1) ... x_sigma(m) over the permutations sigma, as s_m'
   - latex: '\hat\pi'
     meaning: 'the estimate of the share of true hypotheses from the p-values above a number \lambda'
     concept: storey-procedure
@@ -24641,6 +24654,18 @@ symbols:
   - latex: '\operatorname{Nrd}(.)'
     meaning: 'the reduced norm of an element x of a cyclic algebra of degree 3, the determinant of y \mapsto yx over K, as \operatorname{Nrd}(x)'
     concept: cyclic-algebra
+    volume: A18
+  - latex: 'k\langle X \rangle'
+    meaning: 'the free algebra over a field k on a set X of variables that do not commute, with the words as a basis'
+    concept: free-algebra
+    volume: A18
+  - latex: '\omega[., .)'
+    meaning: 'the factor \omega_i \omega_{i+1} ... \omega_{j-1} of an infinite word \omega, as \omega[i, j)'
+    concept: uniformly-recurrent-word
+    volume: A18
+  - latex: 'N^1'
+    meaning: 'the algebra k \oplus N with a unit element attached to an algebra N without 1'
+    concept: kurosh-problem
     volume: A18
   # A14 Lattices and Universal Algebra, Chapter 1
   - latex: '\bigvee .'

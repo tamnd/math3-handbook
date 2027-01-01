@@ -10993,3 +10993,75 @@
     vi: [các đại số Weyl lượng tử]
   home: A18/07-skew-polynomial-rings/08-skpl-quantum-weyl
   prerequisites: [skew-polynomial-ring, weyl-algebra]
+- id: ring-polynomial-identity
+  term:
+    en: polynomial identity
+    vi: đồng nhất thức đa thức của vành
+  forms:
+    en: [polynomial identities]
+    vi: [các đồng nhất thức đa thức của vành, đồng nhất thức đa thức]
+  home: A18/08-polynomial-identities/02-plyi-identities
+  prerequisites: [free-algebra]
+- id: pi-algebra
+  term:
+    en: PI-algebra
+    vi: PI-đại số
+  forms:
+    en: [PI-algebras, PI algebra]
+    vi: [các PI-đại số]
+  home: A18/08-polynomial-identities/02-plyi-identities
+  prerequisites: [ring-polynomial-identity]
+- id: standard-identity
+  term:
+    en: standard identity
+    vi: đồng nhất thức chuẩn
+  forms:
+    en: [standard identities, standard polynomial]
+    vi: [các đồng nhất thức chuẩn, đa thức chuẩn]
+  home: A18/08-polynomial-identities/02-plyi-identities
+  prerequisites: [ring-polynomial-identity]
+- id: amitsur-levitzki-theorem
+  term:
+    en: Amitsur-Levitzki theorem
+    vi: định lý Amitsur-Levitzki
+  forms:
+    en: [theorem of Amitsur and Levitzki]
+    vi: [định lý của Amitsur và Levitzki]
+  home: A18/08-polynomial-identities/04-plyi-amitsur-levitzki
+  prerequisites: [standard-identity, exterior-algebra, characteristic-polynomial]
+- id: kaplansky-pi-theorem
+  term:
+    en: "Kaplansky's theorem on PI-algebras"
+    vi: định lý Kaplansky về PI-đại số
+  forms:
+    en: ["Kaplansky's theorem", Kaplansky PI theorem]
+    vi: [định lý Kaplansky]
+  home: A18/08-polynomial-identities/05-plyi-kaplansky
+  prerequisites: [pi-algebra, primitive-ring, jacobson-density-theorem]
+- id: shirshov-theorem
+  term:
+    en: "Shirshov's theorem"
+    vi: định lý Shirshov
+  forms:
+    en: [Shirshov theorem, theorem of Shirshov]
+    vi: [định lý của Shirshov]
+  home: A18/08-polynomial-identities/06-plyi-shirshov
+  prerequisites: [pi-algebra, uniformly-recurrent-word]
+- id: uniformly-recurrent-word
+  term:
+    en: uniformly recurrent word
+    vi: từ hồi quy đều
+  forms:
+    en: [uniformly recurrent words, uniformly recurrent]
+    vi: [các từ hồi quy đều]
+  home: A18/08-polynomial-identities/06-plyi-shirshov
+  prerequisites: [free-algebra]
+- id: kurosh-problem
+  term:
+    en: Kurosh problem
+    vi: bài toán Kurosh
+  forms:
+    en: ["Kurosh's problem"]
+    vi: [bài toán của Kurosh]
+  home: A18/08-polynomial-identities/08-plyi-kurosh
+  prerequisites: [shirshov-theorem, nil-ideal]
