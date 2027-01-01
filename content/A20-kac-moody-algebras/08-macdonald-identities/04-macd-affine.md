@@ -6,7 +6,7 @@ For an untwisted affine matrix the denominator identity becomes a product over t
 
 ## The setting
 
-In this section $A$ is an affine matrix of type $X_\ell^{(1)}$, with the notation of @sec:afla-roots and @sec:rirt-affine-weyl. So $\dot{\mathfrak{g}}$ is a simple Lie algebra of rank $\ell$, with the roots $\dot\Delta$, the Weyl group $\dot W$, the highest root $\theta$, the root lattice $\dot Q$ and the Weyl vector $\dot\rho$. Let $M$ be the lattice spanned by $\dot W\theta$, as in @sec:rirt-affine-weyl. The form is the normalized form, so $(\theta \mid \theta) = 2$, and we write $|\mu|^2 = (\mu \mid \mu)$. Let $\dot\Lambda$ be the weight lattice of $\dot{\mathfrak{g}}$, which A9 writes $\Lambda$, and $\mathbb{Z}[\dot\Lambda]$ its group ring. For $\nu \in \dot\Lambda$ put
+In this section $A$ is an affine matrix of type $X_\ell^{(1)}$, with the notation of @sec:afla-roots and @sec:rirt-affine-weyl. So $\dot{\mathfrak{g}}$ is a simple Lie algebra of rank $\ell$ with the roots $\dot\Delta$ and the Weyl group $\dot W$. Its highest root is $\theta$, its root lattice is $\dot Q$, and its Weyl vector is $\dot\rho$. Let $M$ be the lattice spanned by $\dot W\theta$, as in @sec:rirt-affine-weyl. The form is the normalized form, so $(\theta \mid \theta) = 2$, and we write $|\mu|^2 = (\mu \mid \mu)$. Let $\dot\Lambda$ be the weight lattice of $\dot{\mathfrak{g}}$, which A9 writes $\Lambda$, and $\mathbb{Z}[\dot\Lambda]$ its group ring. For $\nu \in \dot\Lambda$ put
 $$ J(\nu) = \sum_{\dot w \in \dot W} \varepsilon(\dot w)\, e^{\dot w\nu} , $$
 the alternating sum that A9 writes $A_\nu$ (@eq:wchf-alternating). We keep the letter $A$ for the matrix. Replacing $\dot w$ by $\dot w\dot u^{-1}$ in the sum gives $J(\dot u\nu) = \varepsilon(\dot u) J(\nu)$.
 
@@ -25,7 +25,7 @@ $$ J(\lambda + \dot\rho) = \varepsilon(\dot w)\, J(\dot\rho)\, \operatorname{ch}
 :::
 
 ::: proof
-Let $\nu = \lambda + \dot\rho$. In part 1, $r_\alpha\nu = \nu$, so $J(\nu) = J(r_\alpha\nu) = -J(\nu)$, and $J(\nu) = 0$ in $\mathbb{Z}[\dot\Lambda]$. In part 2, $\nu$ lies on no wall, so it lies in a chamber. By @thm:wgrp-regular exactly one $\dot w$ maps this chamber to the fundamental chamber. Then the numbers $\langle \dot w\nu, \alpha_i^\vee \rangle$ are integers $> 0$, so they are $\ge 1$, and $\mu = \dot w\nu - \dot\rho$ is dominant, since $\langle \dot\rho, \alpha_i^\vee \rangle = 1$. Now $J(\nu) = J(\dot w^{-1}(\mu + \dot\rho)) = \varepsilon(\dot w) J(\mu + \dot\rho)$, and @thm:wchf-character-formula gives $J(\mu + \dot\rho) = J(\dot\rho) \operatorname{ch} L(\mu)$.
+Let $\nu = \lambda + \dot\rho$. In part 1, $r_\alpha\nu = \nu$, so $J(\nu) = J(r_\alpha\nu) = -J(\nu)$, and $J(\nu) = 0$ in $\mathbb{Z}[\dot\Lambda]$. In part 2, $\nu$ lies on no wall, so it lies in a chamber. By @thm:wgrp-regular exactly one $\dot w$ maps this chamber to the fundamental chamber. Then the numbers $\langle \dot w\nu, \alpha_i^\vee \rangle$ are integers $> 0$, so they are $\ge 1$, and $\mu = \dot w\nu - \dot\rho$ is dominant, since $\langle \dot\rho, \alpha_i^\vee \rangle = 1$. Conversely, if $\dot w'\nu - \dot\rho$ is dominant, then $\dot w'\nu$ lies in the fundamental chamber, so $\dot w' = \dot w$. Now $J(\nu) = J(\dot w^{-1}(\mu + \dot\rho)) = \varepsilon(\dot w) J(\mu + \dot\rho)$, and @thm:wchf-character-formula gives $J(\mu + \dot\rho) = J(\dot\rho) \operatorname{ch} L(\mu)$.
 :::
 
 ::: definition def:macd-chi (The character $\dot\chi(\lambda)$) {lean="none: planned for Math3/A20/Ch08Macdonald.lean, which is not written yet"}
@@ -88,7 +88,7 @@ The plan of the proof has four lines.
 4. Divide by the denominator of $\dot{\mathfrak{g}}$.
 
 ::: proof
-*Step 1.* By part 1 of @thm:gcmx-form, $A$ is symmetrizable, so @thm:wkch-denominator applies. Put $x_i = e^{-\alpha_i}$ for $i = 0, \dots, \ell$. As in @sec:macd-triple, the elements of $\mathcal{E}$ with support in $-Q_+$ form the ring $\mathbb{Z}[\![x_0, \dots, x_\ell]\!]$, and both sides of @eq:wkch-denominator lie in it. By @prop:dynk-highest, $\theta = \sum_{i \ge 1} a_i\alpha_i$, and $\alpha_0 = \delta - \theta$. So
+*Step 1.* By part 1 of @thm:gcmx-form, $A$ is symmetrizable, so @thm:wkch-denominator applies. Put $x_i = e^{-\alpha_i}$ for $i = 0, \dots, \ell$. As in @sec:macd-triple, the elements of $\mathcal{E}$ with support in $-Q_+$ form the ring $\mathbb{Z}[\![x_0, \dots, x_\ell]\!]$, and both sides of @eq:wkch-denominator lie in it. By part 2 of @prop:gcmx-highest-root, $\theta = \sum_{i \ge 1} a_i\alpha_i$, and $\alpha_0 = \delta - \theta$. So
 $$ x_0^{m_0} x_1^{m_1} \cdots x_\ell^{m_\ell} = q^{m_0}\, e^{m_0\theta - m_1\alpha_1 - \dots - m_\ell\alpha_\ell} . $$
 Let $R = \mathbb{Z}[\![x_1, \dots, x_\ell]\!][(x_1 \cdots x_\ell)^{-1}]$. It is an integral domain and contains $\mathbb{Z}[\dot Q]$. Define $\sigma : \mathbb{Z}[\![x_0, \dots, x_\ell]\!] \to R[\![q]\!]$ by the display above, term by term. The coefficient of $q^N$ in $\sigma(f)$ is $e^{N\theta}$ times a power series in $x_1, \dots, x_\ell$, so it lies in $R$. The map $(m_0, m_1, \dots, m_\ell) \mapsto (m_0, m_0a_1 - m_1, \dots, m_0a_\ell - m_\ell)$ is a linear bijection of $\mathbb{Z}^{\ell+1}$. So $\sigma$ sends each coefficient of $f$ to one coefficient of $\sigma(f)$, and it keeps sums and products. It also keeps every sum that is defined coefficient by coefficient, such as the sum over $W$.
 

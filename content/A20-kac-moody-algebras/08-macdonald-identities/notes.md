@@ -6,7 +6,7 @@ title: Notes
 
 Jacobi gave the triple product in 1829, in the trigonometric form of @sec:macd-classical [@jacobi1829, §64, p. 180]. Euler's pentagonal number theorem is older. Here this theorem, the theta series of Gauss and Jacobi's formula for $\varphi^3$ all come from the one identity @eq:macd-triple.
 
-Macdonald proved the identities for all affine root systems in 1972 [@macdonald1972]. Winquist, Dyson and Atkin had found particular cases before him, as @sec:macd-next tells [@macdonald1972, pp. 94-95]. Macdonald took the strange formula from the book of Freudenthal and de Vries [@macdonald1972, p. 95]. Kac then proved the identities as the denominator identities of the affine algebras, and Demazure's report gives this proof [@demazure1977, pp. 196-197]. Kostant writes that Kac's denominator identity gave a new understanding of Macdonald's formula for the power $\dim \dot{\mathfrak{g}}$ of Euler's product [@kostant2004, Section 0.1].
+Macdonald proved the identities for all affine root systems in 1972 [@macdonald1972]. Winquist, Dyson and Atkin had found particular cases before him, as @sec:macd-next tells [@macdonald1972, pp. 94-95]. Macdonald took the strange formula from the book of Freudenthal and de Vries [@macdonald1972, p. 95]. Kac then proved the identities as the denominator identities of the affine algebras, and Demazure's report gives this proof [@demazure1977, pp. 198-199]. Kostant writes that Kac's denominator identity gave a new understanding of Macdonald's formula for the power $\dim \dot{\mathfrak{g}}$ of Euler's product [@kostant2004, Section 0.1].
 
 ## Where it goes
 

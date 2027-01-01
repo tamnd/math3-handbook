@@ -10,7 +10,7 @@ Macdonald defines affine root systems and classifies the irreducible reduced one
 
 In the language of this book the statement is short. For every affine matrix $A$, @thm:wkch-denominator reads
 $$ \prod_{\alpha \in \Delta_+} \big(1 - e^{-\alpha}\big)^{\operatorname{mult}\alpha} = \sum_{w \in W} \varepsilon(w)\, e^{w\rho - \rho} , $$
-and to make it explicit one needs the roots and their multiplicities. This volume proves the root lists in the two cases that it uses: for $X_\ell^{(1)}$ in @prop:afla-roots and for $A_2^{(2)}$ in @prop:afla-a22. This chapter worked the identity out for them in @thm:macd-identity and @prop:macd-quintuple. For the other twisted matrices the roots come from the realization of @thm:afla-twisted, which Chapter 5 states without proof. Demazure's report gives this proof of Kac, by the denominator identity [@demazure1977, pp. 196-197]. It also states the identities with the lattice of the coroots [@demazure1977, p. 192].
+and to make it explicit one needs the roots and their multiplicities. This volume proves the root lists in the two cases that it uses: for $X_\ell^{(1)}$ in @prop:afla-roots and for $A_2^{(2)}$ in @prop:afla-a22. This chapter worked the identity out for them in @thm:macd-identity and @prop:macd-quintuple. For the other twisted matrices the roots come from the realization of @thm:afla-twisted, which Chapter 5 states without proof. Demazure's report gives Kac's proof of the identities by the denominator identity [@demazure1977, pp. 198-199]. It also states the identities with the lattice of the coroots [@demazure1977, p. 192].
 
 ## Winquist, Dyson and Atkin
 
@@ -72,6 +72,6 @@ The test `TestDysonTau` compares the result with the coefficients of $q\varphi(q
 
 ## The sum sides of Rogers and Ramanujan
 
-@prop:macd-level-three gives only the products. The sums of @eq:macd-rogers-ramanujan need the inner structure of the modules of level $3$. Lepowsky and Wilson's earlier papers had given a proof by Lie algebras, but its explanation of the difference-two condition left many questions unanswered [@lepowskywilson1984, pp. 200-201]. In the paper of 1984 they build new algebras of operators on the standard modules. Relations among these operators write every monomial in them as a linear combination of monomials whose indices differ by at least $2$. This is their explanation of the difference-two condition [@lepowskywilson1984, p. 201].
+@prop:macd-level-three gives the products. The sums of @eq:macd-rogers-ramanujan need more than the character formula, namely the inner structure of the modules of level $3$. Lepowsky and Wilson's earlier papers had given a proof by Lie algebras, but its explanation of the difference-two condition left many questions unanswered [@lepowskywilson1984, pp. 200-201]. In the paper of 1984 they build new algebras of operators on the standard modules. Relations among these operators write every monomial in them as a possibly infinite linear combination of monomials whose indices differ by at least $2$. This is their explanation of the difference-two condition [@lepowskywilson1984, p. 201].
 
 With these operators the principally specialized characters give Euler's identities at level $2$ and the Rogers-Ramanujan identities at level $3$ [@lepowskywilson1984, p. 277].

@@ -11,14 +11,14 @@ Each substitution below, except one in the proof of @cor:macd-jacobi, sends $u$ 
 ::: lemma lem:macd-substitution (Substitution) {lean="none: planned for Math3/A20/Ch08Macdonald.lean, which is not written yet"}
 Let $S$ be a commutative ring and let $a, b \in qS[\![q]\!]$. For $f = \sum c_{ij} u^i v^j$ in $\mathbb{Z}[\![u, v]\!]$ put
 $$ f(a, b) = \sum_{i, j \ge 0} c_{ij}\, a^i b^j \in S[\![q]\!] . $$
-This sum is defined, $f \mapsto f(a, b)$ is a ring homomorphism, and it maps the two sides of @eq:macd-triple to the infinite product and the sum of the images of their factors and terms.
+This sum is defined, and $f \mapsto f(a, b)$ is a ring homomorphism. It maps the left side of @eq:macd-triple to the infinite product of the images of the factors, and the right side to the sum of the images of the terms.
 :::
 
 ::: proof
 The term $a^i b^j$ lies in $q^{i+j}S[\![q]\!]$. So the coefficient of $q^N$ in $f(a, b)$ involves only the finitely many terms with $i + j \le N$, and the sum is defined. Modulo $q^{N+1}$, $f(a, b)$ is the value at $(a, b)$ of the polynomial $f_N$, the sum of the terms of $f$ of total degree at most $N$. Since $(fg)_N$ and $f_N g_N$ differ only in terms of total degree above $N$, the map keeps products modulo $q^{N+1}$ for every $N$, so it keeps products. Each factor of @eq:macd-triple is $1 - m$ with a monomial $m$ of total degree $2n - 1$ or $2n$. Modulo the terms of total degree above $N$, the product is the finite product of the factors with $2n - 1 \le N$. Their images agree modulo $q^{N+1}$ with the infinite product of the images, since the other images are $1$ modulo $q^{N+1}$. The same argument works for the sum.
 :::
 
-The same proof works for the ring $\mathbb{Z}[v][\![u]\!]$ and a substitution $u \mapsto a \in qS[\![q]\!]$, $v \mapsto c \in S$: a term $c_i(v) u^i$ goes to $c_i(c) a^i \in q^iS[\![q]\!]$. It also works for $S = \mathbb{Z}[x, x^{-1}]$, the ring of Laurent polynomials in a variable $x$.
+The same proof works for the ring $\mathbb{Z}[v][\![u]\!]$ and a substitution $u \mapsto a \in qS[\![q]\!]$, $v \mapsto c \in S$: a term $c_i(v) u^i$ goes to $c_i(c) a^i \in q^iS[\![q]\!]$. Besides $S = \mathbb{Z}$ we use the ring $S = \mathbb{Z}[x, x^{-1}]$ of Laurent polynomials in a variable $x$.
 
 ## Euler's pentagonal numbers
 
@@ -122,7 +122,7 @@ func (s UV) AtOne() Series {
 
 ```
 
-The test `TestJacobi` checks $G = H$ in $\mathbb{Z}[v][\![u]\!]$ up to $u^{60}$, and checks that $G$ at $v = 1$ and the right side of @eq:macd-cube both equal the cube of $\varphi$ up to $q^{60}$.
+The test `TestJacobi` checks $G = H$ in $\mathbb{Z}[v][\![u]\!]$ up to $u^{60}$. It also checks that $G$ at $v = 1$ and the right side of @eq:macd-cube both equal the cube of $\varphi$ up to $q^{60}$.
 
 ## A theta series of Gauss
 

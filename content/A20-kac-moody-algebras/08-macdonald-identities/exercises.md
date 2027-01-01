@@ -39,7 +39,7 @@ Write @eq:macd-eta for $\mathfrak{sl}_3$ as a sum over the pairs $(a, b) \in \ma
 :::
 
 ::: exercise exr:macd-phi8-zeros {level=2}
-Find all $n \le 30$ for which the coefficient of $q^n$ in $\varphi^8$ is $0$. Show that for each of them no $\beta$ has $n(\beta) = n$. For the $n$ that are not $\equiv 3 \pmod 4$, look at the numbers $9n + 3$ modulo $5$.
+Find all $n \le 30$ for which the coefficient of $q^n$ in $\varphi^8$ is $0$. Show that for each of them no $\beta$ has $n(\beta) = n$. For the $n$ that are not $\equiv 3 \pmod 4$, look at the numbers $9n + 3$ modulo $5$. One $n$ is left over, and there $9n + 3$ is divisible by $4$.
 :::
 
 ::: exercise exr:macd-dimensions {level=2}
@@ -70,7 +70,7 @@ $$ \frac{\varphi(q^3)^3}{\varphi(q)} = \sum_{a, b \in \mathbb{Z}} q^{3(a^2 - ab 
 :::
 
 ::: exercise exr:macd-quintuple-triple {level=3}
-Prove @eq:macd-quintuple from the triple product. Write the left side times $\prod_{n \ge 1}(1 - q^{2n})$ as the product of the two sums that @eq:macd-triple and @eq:macd-jacobi-form give, and compute the coefficient of each power of $z$ with @eq:macd-triple once more.
+Prove @eq:macd-quintuple from the triple product. Multiply the left side by $\prod_{n \ge 1}(1 - q^{2n})$, and write the result as the product of the two sums that @eq:macd-triple and @eq:macd-jacobi-form give. Then compute the coefficient of each power of $z$ with @eq:macd-triple once more.
 :::
 
 ::: exercise exr:macd-lean-euler {level=2 lean=true}

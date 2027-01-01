@@ -26,7 +26,7 @@ The left side is a finite sum of terms $c_\mu e^{t(\mu \mid \dot\rho)}$. As $t \
 *Part 2.* Apply $\operatorname{ev}$ to @eq:macd-identity. On the left each factor $1 - q^ne^\alpha$ becomes $1 - q^n$, so the left side becomes $\varphi(q)^{\ell + |\dot\Delta|}$, and $\ell + |\dot\Delta| = \dim \dot{\mathfrak{g}}$. On the right, part 1 gives $\operatorname{ev}(\dot\chi(h^\vee\beta)) = d(h^\vee\beta)$.
 :::
 
-The proof does not use @thm:wchf-dimension itself, only one homomorphism from the proof of its part 1, $\psi_{\nu, t}$ with $\nu = \dot\rho$, and the formula for $\psi(J(\nu))$. In case 2 of @lem:macd-chi, part 1 reads $d(\lambda) = \varepsilon(\dot w) \dim L(\mu)$. So the terms of @eq:macd-eta are signed dimensions of irreducible modules. For $\mathfrak{sl}_2$ we get $d(2k\alpha) = 4k + 1$ and $n(k\alpha) = 2k^2 + k$. This gives $\varphi^3 = \sum_k (4k + 1) q^{2k^2 + k}$, which is @eq:macd-cube with $j = 2k$ for $k \ge 0$ and $j = -2k - 1$ for $k < 0$.
+The proof does not use @thm:wchf-dimension itself, only one homomorphism from its proof, $\psi_{\nu, t}$ with $\nu = \dot\rho$, and the formula for $\psi(J(\nu))$. In case 2 of @lem:macd-chi, part 1 reads $d(\lambda) = \varepsilon(\dot w) \dim L(\mu)$. So the terms of @eq:macd-eta are signed dimensions of irreducible modules. For $\mathfrak{sl}_2$ we get $d(2k\alpha) = 4k + 1$ and $n(k\alpha) = 2k^2 + k$. This gives $\varphi^3 = \sum_k (4k + 1) q^{2k^2 + k}$, which is @eq:macd-cube with $j = 2k$ for $k \ge 0$ and $j = -2k - 1$ for $k < 0$.
 
 ## The eighth power
 

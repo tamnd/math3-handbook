@@ -45,7 +45,7 @@ The point $\rho - 1\rho = 0$ has $m = 0$. By induction on the length of a produc
 
 *Step 4.* If $m(w) = m(w')$, then $w\rho = w'\rho$. The argument of Step 4 of the proof of @thm:macd-triple uses only @eq:ivbf-rho and @lem:rirt-chamber, which hold for every symmetrizable matrix. So it gives $w = w'$ here too. So $w \mapsto m(w)$ is a bijection from $W$ onto $S$. The values $m = 3k$ and $m = 1 - 3k$ with $k \in \mathbb{Z}$ run once through $S$. Both have $b(m) = k(3k - 1)/2$, the first with the sign $+$ and the second with $-$. This is the right side of @eq:macd-quintuple.
 
-*The ring.* The map $u^xv^y \mapsto z^{x-2y}q^y$ is injective on monomials and multiplicative. The factors with $q$-degree $0$ are only $1 - z$. Modulo the terms of $q$-degree above $N$, the product is the finite product of the factors of $q$-degree at most $N$, which is a polynomial in $q$, $z$ and $z^{-1}$. On the right only finitely many $k$ have $k(3k - 1)/2 \le N$. So both sides lie in $\mathbb{Z}[z, z^{-1}][\![q]\!]$, and they agree there.
+*The ring.* The map $u^xv^y \mapsto z^{x-2y}q^y$ is injective on monomials and multiplicative. So each coefficient of a series in $u$ and $v$ becomes one coefficient in $z$ and $q$, and equal series stay equal. The factors with $q$-degree $0$ are only $1 - z$. Modulo the terms of $q$-degree above $N$, the product is the finite product of the factors of $q$-degree at most $N$, which is a polynomial in $q$, $z$ and $z^{-1}$. On the right only finitely many $k$ have $k(3k - 1)/2 \le N$. So both sides lie in $\mathbb{Z}[z, z^{-1}][\![q]\!]$, and they agree there.
 :::
 
 The exponents $k(3k - 1)/2$ are the pentagonal numbers of @cor:macd-euler. For $k = 0, 1, -1$ the terms are $1 - z$, then $q(z^3 - z^{-2})$, then $q^2(z^{-3} - z^4)$. The function `QuintupleProduct` multiplies the factors, and `QuintupleSum` adds the terms.
@@ -122,7 +122,7 @@ For example, the coefficient $5$ of $q^9$ in $G$ counts the partitions $9$, $6 +
 
 These are the product sides of the Rogers-Ramanujan identities. In the form of Lepowsky and Wilson [@lepowskywilson1984, Corollary 10.5, p. 284], the identities are
 $$ G(q) = \sum_{n \ge 0} \frac{q^{n^2}}{(1 - q)(1 - q^2) \cdots (1 - q^n)} , \qquad H(q) = \sum_{n \ge 0} \frac{q^{n(n + 1)}}{(1 - q)(1 - q^2) \cdots (1 - q^n)} . $$ {#eq:macd-rogers-ramanujan}
-This chapter does not prove the sum sides. Lepowsky and Wilson prove them with the modules of level $3$ themselves: the first for $L(2\Lambda_0 + \Lambda_1)$, the second for $L(3\Lambda_0)$ [@lepowskywilson1984, p. 284]. In words, the first identity says that the partitions of $j$ into parts $\equiv \pm 1 \pmod 5$ are as many as the partitions of $j$ whose parts differ by at least $2$ [@lepowskywilson1984, p. 200].
+This chapter does not prove the sum sides. Lepowsky and Wilson prove them with the modules of level $3$ themselves: the first for $L(2\Lambda_0 + \Lambda_1)$, the second for $L(3\Lambda_0)$ [@lepowskywilson1984, p. 284]. In words, the first identity compares two kinds of partitions of $j$. Those into parts $\equiv \pm 1 \pmod 5$ are as many as those whose parts differ by at least $2$ [@lepowskywilson1984, p. 200].
 
 We can still compare one degree by hand. For the coefficient of $q^9$ on the right of @eq:macd-rogers-ramanujan, the term of $n$ contributes the number of partitions of $9 - n^2$, or of $9 - n^2 - n$, into parts at most $n$. For $G$ the terms $n = 1, 2, 3$ give $1 + 3 + 1 = 5$. For $H$ the terms $n = 1, 2$ give $1 + 2 = 3$. Both agree with the table.
 

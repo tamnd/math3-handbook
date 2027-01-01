@@ -32,7 +32,7 @@ $$ \prod_{n \ge 1} (1 - q^{5n-4})(1 - q^{5n-1})(1 - q^{5n}) = \sum_{j \in \mathb
 ::: answer chk:macd-eta
 
 1. With $x = 1 + 3(2a - b)$ and $y = 1 + 3(2b - a)$ we need $x^2 + xy + y^2 = 9 \cdot 10 + 3 = 93$. Since $4(x^2 + xy + y^2) = (2x + y)^2 + 3y^2$, we get $3y^2 \le 372$, so $|y| \le 11$, and $|x| \le 11$ in the same way. This box has twelve solutions. The only ones with $x \equiv y \equiv 1 \pmod 3$ and $x \equiv y \pmod 9$ are $(x, y) = (-11, 7)$ and $(7, -11)$. They come from $\beta = (-2, 0)$ and $\beta = (0, -2)$. For both, $d(3\beta) = \frac{(-11) \cdot 7 \cdot (-4)}{2} = 154$, and $154 + 154 = 308$.
-2. For $\beta = (-1, 0)$, $\lambda + \dot\rho$ has $(x, y) = (-5, 4)$. In these coordinates $r_1(x, y) = (-x, x + y)$ and $r_2(x, y) = (x + y, -y)$. So $r_1$ gives $(5, -1)$, and then $r_2$ gives $(4, 1)$, which is $\mu + \dot\rho$ with $\mu$ dominant. So $\dot w = r_2r_1$ (with $r_1$ first), $\varepsilon(\dot w) = 1$ and $\mu = 3\omega_1$, the weight with $(x, y) = (3, 0)$. With $(x, y) = (4, 1)$ for $\mu + \dot\rho$, its dimension is $\frac{4 \cdot 1 \cdot 5}{2} = 10$, as in the table.
+2. For $\beta = (-1, 0)$, $\lambda + \dot\rho$ has $(x, y) = (-5, 4)$. In these coordinates $r_1(x, y) = (-x, x + y)$ and $r_2(x, y) = (x + y, -y)$. So $r_1$ gives $(5, -1)$, and then $r_2$ gives $(4, 1)$, which is $\mu + \dot\rho$ with $\mu$ dominant. So $\dot w = r_2r_1$ (with $r_1$ first), $\varepsilon(\dot w) = 1$ and $\mu$ is the weight with $(x, y) = (3, 0)$, three times the first fundamental weight. With $(x, y) = (4, 1)$ for $\mu + \dot\rho$, its dimension is $\frac{4 \cdot 1 \cdot 5}{2} = 10$, as in the table.
 :::
 
 ::: answer chk:macd-strange
@@ -123,9 +123,11 @@ The program of @sec:macd-eta gives the coefficients of $q^0, \dots, q^{30}$:
 $$ \begin{aligned} &1, -8, 20, 0, -70, 64, 56, 0, -125, -160, 308, 0, 110, 0, -520, 0, \\ &57, 560, 0, 0, 182, -512, -880, 0, 1190, -448, 884, 0, 0, 0, -1400 . \end{aligned} $$
 So the zeros up to $30$ are at $n = 3, 7, 11, 13, 15, 18, 19, 23, 27, 28, 29$.
 
-A term with $n(\beta) = n$ needs integers $x, y$ with $x^2 + xy + y^2 = 9n + 3$. The $n \equiv 3 \pmod 4$ are excluded in @sec:macd-eta. The others are $13$, $18$ and $28$, with $9n + 3 = 120$, $165$ and $255$. Each of them is divisible by $5$ but not by $25$.
+A term with $n(\beta) = n$ needs integers $x, y$ with $x^2 + xy + y^2 = 9n + 3$. The $n \equiv 3 \pmod 4$ are excluded in @sec:macd-eta. The others are $13$, $18$, $28$ and $29$, with $9n + 3 = 120$, $165$, $255$ and $264$. The first three of these numbers are divisible by $5$ but not by $25$.
 
 Suppose that $5$ divides $x^2 + xy + y^2$. Then $5$ divides $4(x^2 + xy + y^2) = (2x + y)^2 + 3y^2$. If $5 \nmid y$, then $\big((2x + y)/y\big)^2 \equiv -3 \equiv 2 \pmod 5$. But the squares modulo $5$ are $0$, $1$ and $4$. So $5 \mid y$, then $5 \mid 2x$, and so $5 \mid x$. Then $25$ divides $x^2 + xy + y^2$. So none of $120$, $165$, $255$ has this form, and no $\beta$ has $n(\beta) = 13$, $18$ or $28$.
+
+For $n = 29$ suppose that $x^2 + xy + y^2 = 264$. This is even, so $x$ and $y$ are both even, as in @sec:macd-eta. Put $x = 2x'$ and $y = 2y'$. Then $x'^2 + x'y' + y'^2 = 66$. This is even again, so it would be divisible by $4$, but $66$ is not. So no $\beta$ has $n(\beta) = 29$.
 :::
 
 ::: solution exr:macd-dimensions
@@ -197,7 +199,7 @@ With $M = \dot Q$ and $n(\beta)$ from @exr:macd-phi8-pairs, the right side becom
 :::
 
 ::: solution exr:macd-quintuple-triple
-Let $Q$ be the left side of @eq:macd-quintuple, in $\mathbb{Z}[z, z^{-1}][\![q]\!]$. By @exr:macd-cube-derivative,
+Let $Q$ be the left side of @eq:macd-quintuple, in $\mathbb{Z}[z, z^{-1}][\![q]\!]$. Put $u = q/z$ and $v = z$ in @eq:macd-triple, and replace $j$ by $-j$, as in @exr:macd-cube-derivative:
 $$ \Theta_1 = \prod_{n \ge 1} (1 - q^n)(1 - zq^{n-1})(1 - z^{-1}q^n) = \sum_{j \in \mathbb{Z}} (-1)^j z^j q^{j(j-1)/2} . $$
 Put $x = z^2$ in @eq:macd-jacobi-form:
 $$ \Theta_2 = \prod_{n \ge 1} (1 - q^{2n})(1 - z^2q^{2n-1})(1 - z^{-2}q^{2n-1}) = \sum_{k \in \mathbb{Z}} (-1)^k z^{2k} q^{k^2} . $$
