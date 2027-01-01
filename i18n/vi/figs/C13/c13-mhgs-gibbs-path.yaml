@@ -1,0 +1,3 @@
+# The labels of figs/C13/c13-mhgs-gibbs-path.py in Vietnamese.
+alt:
+  c13-mhgs-gibbs-path: "Hai khung vuông, mỗi khung có ba elip lồng nhau dọc theo đường chéo y = x, các elip ở khung bên phải thì mảnh. Mỗi khung cho thấy một quỹ đạo hình bậc thang gồm các bước ngang và dọc, xuất phát tại (-2.5, -2.5). Bên trái, rho = 0.9: các bước có độ dài vừa phải, và quỹ đạo đi tới tâm rồi vượt qua tâm, kết thúc gần (-0.9, -0.6). Bên phải, rho = 0.99: các bước rất nhỏ, và quỹ đạo bò chậm dọc theo đường chéo, kết thúc gần (0.4, 0.3)."
