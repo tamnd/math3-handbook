@@ -28,4 +28,4 @@ Chapter 10 turns samplers into counters, for problems that reduce to smaller cop
 
 Levin, Peres and Wilmer [@levin2017] treat path coupling in Chapter 14, the Ising model in Chapter 15 and coupling from the past in Chapter 25. Jerrum's lectures [@jerrum2003] link sampling and counting, the subject of the next chapters.
 
-Mathlib has `Matrix.vecMul`, used in @exr:mcmc-lean, and the names in the reasons of the boxes of this chapter. We checked these names at the pinned version [@mathlib2026]. We did not find Markov chains with mixing times in it.
+Mathlib has `Matrix.vecMul`, used in @exr:mcmc-lean, and the names in the Lean notes of the boxes of this chapter. We checked these names at the pinned version [@mathlib2026]. We did not find Markov chains with mixing times in it.
