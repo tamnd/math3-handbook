@@ -2,7 +2,7 @@ code: C24
 title: Lý thuyết điều khiển
 slug: control-theory
 level: graduate
-budget: 450
+budget: 454
 prerequisites: [N10, C4, P4]
 lean_lib: C24
 chapters:
@@ -19,6 +19,6 @@ chapters:
   - 11-nonlinear-controllability
   - 12-heat-wave-control
 source: content/C24-control-theory/volume.yaml
-source_hash: "410f708f"
+source_hash: "159323a7"
 translator: agent
 reviewed_by: ""

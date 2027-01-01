@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.24pt" height="150.77pt" viewBox="0 0 260.24 150.77">
 <!-- figure c23-sirm-overview from figs/C23/c23-sirm-overview.py, function overview; no label -->
-<metadata id="m3-figure">{"name": "c23-sirm-overview", "source": "figs/C23/c23-sirm-overview.py", "function": "overview", "labels": [], "sha256": "e5a1ac9bc03ddc5c6ffa4da5b1103358bd2c70a4786144ce9e4bd29d33c3dbee", "alt": "R0 from 1 to 5 across, final size from 0 to 1 up. Three curves start at 0 at R0 = 1 and rise. The top curve, for equal people, reaches 0.99 at R0 = 5. The middle curve, for two groups of different activity, reaches 0.97. The dashed bottom curve, for a gamma law of susceptibility, reaches 0.8."}</metadata>
+<metadata id="m3-figure">{"name": "c23-sirm-overview", "source": "figs/C23/c23-sirm-overview.py", "function": "overview", "labels": ["fig:sirm-overview"], "sha256": "e5a1ac9bc03ddc5c6ffa4da5b1103358bd2c70a4786144ce9e4bd29d33c3dbee", "alt": "R0 from 1 to 5 across, final size from 0 to 1 up. Three curves start at 0 at R0 = 1 and rise. The top curve, for equal people, reaches 0.99 at R0 = 5. The middle curve, for two groups of different activity, reaches 0.97. The dashed bottom curve, for a gamma law of susceptibility, reaches 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

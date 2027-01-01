@@ -581,6 +581,9 @@ symbols:
         meaning: 'the norm \prod_{\sigma \in G} \sigma(a) of an element a of K for a finite group G of automorphisms of K, as N(a)'
       - scope: A20/04-real-imaginary-roots
         meaning: 'the set of the positive roots alpha with w(alpha) negative, as N(w)'
+      - scope: C24/03-observability
+        meaning: 'the unobservable subspace of a pair (C, A), the kernel of \mathcal{O}(C, A), as N(C, A)'
+        concept: unobservable-subspace
       - scope: P7/07-empirical-processes
         meaning: 'the covering number of a class of functions for the distance of L_2(Q), as N(\mathcal{F}, L_2(Q), e)'
       - scope: D14/10-interactive-proofs
@@ -841,6 +844,9 @@ symbols:
         meaning: 'the set of the numbers whose place in a well-founded order is below the ordinal \gamma, as M_\gamma'
       - scope: N15/04-pseudoconvexity
         meaning: 'the mean of a function v over the circle with center a and radius r, as M_v(a, r)'
+      - scope: C24/03-observability
+        meaning: 'the observability Gramian of a pair (C, A) on [0, T], as M_T'
+        concept: observability-gramian
   - latex: 'C_{.}'
     meaning: the cofactor (-1)^{i+j} M_{ij} of a square matrix
     concept: cofactor
@@ -1385,6 +1391,9 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the residual kernel $(P(x, \cdot) - \varepsilon \nu)/(1 - \varepsilon)$ on a small set'
+        concept: split-chain
       - scope: G14/06-riemann-roch-curves
         meaning: 'the ramification divisor of a finite separable morphism of smooth curves'
       - scope: C3/13-preconditioning
@@ -2049,6 +2058,9 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the atom $C \times \{1\}$ of the split chain'
+        concept: atom-of-chain
       - scope: D14/12-hardness-of-approximation
         meaning: 'the ratio 0.878567... of the random plane for MAX-CUT'
       - scope: T4/06-curves-finite-fields
@@ -9869,6 +9881,9 @@ symbols:
         meaning: 'the linear map from the facet numbers of K to the facet numbers of the projected facet F_i(K) in u_i^\perp, as L_i'
       - scope: G25/01-projective-plane-axioms
         meaning: 'the lines {i, i+1, i+3} modulo 7 of the plane of order 2, as L_i'
+      - scope: C24/03-observability
+        meaning: 'the derivative D\varphi \cdot f of a function \varphi along a vector field f, as L_f \varphi'
+        concept: lie-derivative
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -11131,6 +11146,9 @@ symbols:
         concept: polytope-graph
       - scope: C17/07-polyhedra-complexity
         meaning: 'the graph of the vertices and edges of a polyhedron P, as G(P)'
+      - scope: C24/03-observability
+        meaning: 'the rational matrix C (sI - A)^{-1} B + D of a system, its transfer function, as G(s)'
+        concept: transfer-function
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -13136,6 +13154,9 @@ symbols:
         concept: conventional-radiocarbon-age
       - scope: C23/03-structured-populations
         meaning: 'the part of a projection matrix for births'
+      - scope: C24/03-observability
+        meaning: 'the map that sends a control u in L^2(0, T; R^m) to the integral of e^{A(T - t)} B u(t) over [0, T], as F'
+        concept: duality-of-controllability
       - scope: C23/04-sir-model
         meaning: 'the matrix of the new infections'
   - latex: '\bar x_k'
@@ -13397,6 +13418,9 @@ symbols:
         concept: ring-of-holomorphic-germs
       - scope: F10/03-sheaves-sites
         meaning: 'the site of the orbits G/U of a topological group G, with U an open subgroup, as \mathcal{O}_G'
+      - scope: C24/03-observability
+        meaning: 'the matrix of the K blocks C, CA, ..., C A^{K-1} placed under each other, as \mathcal{O}_K'
+        concept: minimal-realization
   - latex: '[., ., .]'
     meaning: the binary quadratic form a x^2 + b x y + c y^2
     concept: binary-quadratic-form
@@ -15031,6 +15055,9 @@ symbols:
         meaning: 'the Cauchy integral of g/X^+'
       - scope: P6/10-stochastic-control
         meaning: 'the utility y^{1 - \gamma}/(1 - \gamma), as \Psi(y)'
+      - scope: C24/03-observability
+        meaning: 'the impulse response C e^{At} B of a system, as \Psi(t)'
+        concept: impulse-response
   # G5 Algebraic Topology, Chapter 8
   - latex: '\deg . |_{.}'
     meaning: the local degree of a map f at an isolated point x of the preimage of a point, as deg f|_x
@@ -15672,6 +15699,9 @@ symbols:
       - scope: D6
         meaning: 'the complete homogeneous symmetric function h_k, and h_\lambda = h_{\lambda_1} h_{\lambda_2} ...'
         concept: complete-homogeneous-symmetric-function
+      - scope: C24/03-observability
+        meaning: 'the Markov parameter C A^{k-1} B of a system, as h_k'
+        concept: markov-parameters
   - latex: "p'"
     meaning: the conjugate exponent p/(p - 1) of p, with 1/p + 1/p' = 1
     concept: hausdorff-young-inequality
@@ -18036,6 +18066,9 @@ symbols:
     concept: algebraic-line-bundle
     volume: G7
     local:
+      - scope: C24/03-observability
+        meaning: 'the observability matrix of a pair (C, A), the blocks C, CA, ..., C A^{n-1} under each other, as \mathcal{O}(C, A)'
+        concept: observability
       - scope: A14/02-modular-distributive-lattices
         meaning: 'the lattice of the down-sets of a partially ordered set P, as \mathcal{O}(P)'
       - scope: G13/08-quasi-coherent-sheaves
@@ -20827,6 +20860,9 @@ symbols:
     meaning: "Kannan's set for the exponent k"
     volume: D14
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the length of the $k$-th cycle of the split chain'
+        concept: regeneration-time
       - scope: D13/01-chains-and-antichains
         meaning: 'the level k of a poset, the set of the elements x with h(x) = k'
       - scope: P4/02-countable-chains
@@ -25299,6 +25335,19 @@ symbols:
     meaning: 'the Latin hypercube estimator, the mean of $f$ over a Latin hypercube sample'
     concept: latin-hypercube-sampling
     volume: C13
+  # C13 Monte Carlo Methods, Chapter 6
+  - latex: '\tau_A^+'
+    meaning: 'the return time $\inf\{n \ge 1 : X_n \in A\}$ of a set $A$'
+    concept: harris-recurrent-chain
+    volume: C13
+  - latex: '\check{P}'
+    meaning: 'the split kernel on $E \times \{0, 1\}$, which draws the next state and then a new coin'
+    concept: split-chain
+    volume: C13
+  - latex: '\check{X}_n'
+    meaning: 'the split chain $(X_n, Y_n)$, the state with its coin'
+    concept: split-chain
+    volume: C13
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
     meaning: a partial combinatory algebra
@@ -25904,3 +25953,20 @@ symbols:
     meaning: 'the entries of a real list x in increasing order, as x^\uparrow'
     concept: majorization
     volume: A17
+  # C24 Control Theory, Chapter 3
+  - latex: 'A_N'
+    meaning: 'the matrix of A on the unobservable subspace N in a basis V of N, with A V = V A_N'
+    concept: detectability
+    volume: C24
+  - latex: '\mathcal{C}_{.}'
+    meaning: 'the matrix [B, AB, ..., A^{K-1} B] of K blocks, as \mathcal{C}_K'
+    concept: minimal-realization
+    volume: C24
+  - latex: 'H_{., .}'
+    meaning: 'the block Hankel matrix of the Markov parameters with r block rows and s block columns, as H_{r,s}'
+    concept: block-hankel-matrix
+    volume: C24
+  - latex: 'H^\sigma_{., .}'
+    meaning: 'the shifted block Hankel matrix with the block h_{i+j} at the place (i, j), as H^\sigma_{r,s}'
+    concept: block-hankel-matrix
+    volume: C24

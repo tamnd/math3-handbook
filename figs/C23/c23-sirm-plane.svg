@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.15pt" height="146.93pt" viewBox="0 0 258.15 146.93">
 <!-- figure c23-sirm-plane from figs/C23/c23-sirm-plane.py, function plane; no label -->
-<metadata id="m3-figure">{"name": "c23-sirm-plane", "source": "figs/C23/c23-sirm-plane.py", "function": "plane", "labels": [], "sha256": "63c9a3404ed2d8d767b30a873bb25e5e426458f8149d86e4ab2e503d269f6191", "alt": "The triangle with s from 0 to 1 across and i from 0 to 1 up, bounded by the line s + i = 1. Six orbits start on that line and run to the left. Those that start right of the dashed vertical line s = 0.4 rise, reach their top on the dashed line and fall to the s axis left of it. The orbits that start left of the dashed line fall at once."}</metadata>
+<metadata id="m3-figure">{"name": "c23-sirm-plane", "source": "figs/C23/c23-sirm-plane.py", "function": "plane", "labels": ["fig:sirm-plane"], "sha256": "63c9a3404ed2d8d767b30a873bb25e5e426458f8149d86e4ab2e503d269f6191", "alt": "The triangle with s from 0 to 1 across and i from 0 to 1 up, bounded by the line s + i = 1. Six orbits start on that line and run to the left. Those that start right of the dashed vertical line s = 0.4 rise, reach their top on the dashed line and fall to the s axis left of it. The orbits that start left of the dashed line fall at once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

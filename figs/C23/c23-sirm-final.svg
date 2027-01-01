@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.24pt" height="150.77pt" viewBox="0 0 260.24 150.77">
 <!-- figure c23-sirm-final from figs/C23/c23-sirm-final.py, function final; no label -->
-<metadata id="m3-figure">{"name": "c23-sirm-final", "source": "figs/C23/c23-sirm-final.py", "function": "final", "labels": [], "sha256": "56e96d52b7d4c2ed7f98133b0c7aece360a8100675b0ac9b8052ae2e930217e9", "alt": "R0 from 0 to 5 across, final size from 0 to 1 up. The solid curve is 0 up to R0 = 1, then rises steeply to 0.80 at R0 = 2 and to 0.99 at R0 = 5. The dashed curve 1 - 1/R0 starts at 0 at R0 = 1 and rises more slowly to 0.8 at R0 = 5. The gap between them is largest near R0 = 2."}</metadata>
+<metadata id="m3-figure">{"name": "c23-sirm-final", "source": "figs/C23/c23-sirm-final.py", "function": "final", "labels": ["fig:sirm-final"], "sha256": "56e96d52b7d4c2ed7f98133b0c7aece360a8100675b0ac9b8052ae2e930217e9", "alt": "R0 from 0 to 5 across, final size from 0 to 1 up. The solid curve is 0 up to R0 = 1, then rises steeply to 0.80 at R0 = 2 and to 0.99 at R0 = 5. The dashed curve 1 - 1/R0 starts at 0 at R0 = 1 and rises more slowly to 0.8 at R0 = 5. The gap between them is largest near R0 = 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.66pt" height="150.77pt" viewBox="0 0 257.66 150.77">
 <!-- figure c23-sirm-town from figs/C23/c23-sirm-town.py, function town; no label -->
-<metadata id="m3-figure">{"name": "c23-sirm-town", "source": "figs/C23/c23-sirm-town.py", "function": "town", "labels": [], "sha256": "6a634c562e6ecc1e40f7684ac58100ba0c4724826ad390ee7f2e96513d82e90b", "alt": "Time in days from 0 to 160 across, fractions from 0 to 1 up. The susceptible fraction s stays near 1 until day 40, falls steeply through the dashed line s = 1/2 near day 63 and levels off at 0.20. The ill fraction i is near 0 until day 40, has a peak of 0.15 near day 63 and falls back to 0 by day 140. The recovered fraction r rises from 0 to 0.80."}</metadata>
+<metadata id="m3-figure">{"name": "c23-sirm-town", "source": "figs/C23/c23-sirm-town.py", "function": "town", "labels": ["fig:sirm-town"], "sha256": "6a634c562e6ecc1e40f7684ac58100ba0c4724826ad390ee7f2e96513d82e90b", "alt": "Time in days from 0 to 160 across, fractions from 0 to 1 up. The susceptible fraction s stays near 1 until day 40, falls steeply through the dashed line s = 1/2 near day 63 and levels off at 0.20. The ill fraction i is near 0 until day 40, has a peak of 0.15 near day 63 and falls back to 0 by day 140. The recovered fraction r rises from 0 to 0.80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
