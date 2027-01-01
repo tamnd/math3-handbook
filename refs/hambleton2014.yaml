@@ -1,0 +1,8 @@
+key: hambleton2014
+type: preprint
+authors: [Ian Hambleton]
+title: Topological spherical space forms
+year: 2014
+arxiv: "1412.8187"
+open: true
+note: A survey of free actions of finite groups on spheres. Section 2 states that the finite groups with periodic cohomology are those whose Sylow subgroups are cyclic or generalized quaternion, with a reference to Cartan and Eilenberg, Chapter XII, Section 11, and states Milnor's theorem that a group which acts freely on a sphere has no subgroup of order 2p that is not cyclic.
