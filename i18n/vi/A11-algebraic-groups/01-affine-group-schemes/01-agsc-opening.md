@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nhóm $\mathrm{SL}_2$ là một quy tắc. Với mỗi $k$-đại số giao hoán $R$, quy tắc này cho nhóm $\mathrm{SL}_2(R)$ gồm các ma trận có các phần tử $a, b, c, d \in R$ và $ad - bc = 1$. Một đồng cấu đại số $u \colon R \to R'$, áp dụng cho từng phần tử, giữ định thức $1$ và tôn trọng các tích. Vậy đồng cấu này cho một đồng cấu nhóm $\mathrm{SL}_2(u)$, và $\mathrm{SL}_2$ là một hàm tử từ các đại số đến các nhóm (@fig:agsc-functor).
+Nhóm $\mathrm{SL}_2$ là một quy tắc. Với mỗi $k$-đại số giao hoán $R$, quy tắc này cho nhóm $\mathrm{SL}_2(R)$ gồm các ma trận có các phần tử $a, b, c, d \in R$ và $ad - bc = 1$. Một đồng cấu đại số $u \colon R \to R'$, áp dụng cho từng phần tử, giữ định thức $1$ và tương thích với các tích. Vậy đồng cấu này cho một đồng cấu nhóm $\mathrm{SL}_2(u)$, và $\mathrm{SL}_2$ là một hàm tử từ các đại số đến các nhóm (@fig:agsc-functor).
 
 ::: figure fig:agsc-functor {fig=a11-agsc-functor width=0.9}
 Một lược đồ nhóm afin như một hàm tử: một ánh xạ đại số $u \colon R \to R'$ cho ánh xạ nhóm $G(u) \colon G(R) \to G(R')$, ánh xạ này gửi một điểm $g \colon \mathcal{O}(G) \to R$ đến $u \circ g$.
@@ -18,7 +18,7 @@ vì một đồng cấu như vậy được xác định bởi ảnh của các 
 
 ## Tại sao lại là mọi đại số
 
-Nhóm $\mathrm{SL}_2(\mathbb{F}_p)$ có $p(p^2 - 1)$ phần tử. Con số này đếm các điểm trên một trường. Trên $k[\varepsilon]$ ta có thể hỏi về các điểm được ánh xạ đến $1$ dưới $\varepsilon \mapsto 0$. Đó là các ma trận $1 + \varepsilon X$ với $\det(1 + \varepsilon X) = 1 + \varepsilon \operatorname{tr} X = 1$, nên chúng tạo thành không gian $\mathfrak{sl}_2$ của các $X$ với $\operatorname{tr} X = 0$. Mục 1.5 dựng đại số Lie theo cách này cho mọi nhóm.
+Nhóm $\mathrm{SL}_2(\mathbb{F}_p)$ có $p(p^2 - 1)$ phần tử. Con số này đếm các điểm trên một trường. Trên $k[\varepsilon]$ ta có thể hỏi về các điểm có ảnh là $1$ qua phép $\varepsilon \mapsto 0$. Đó là các ma trận $1 + \varepsilon X$ với $\det(1 + \varepsilon X) = 1 + \varepsilon \operatorname{tr} X = 1$, nên chúng tạo thành không gian $\mathfrak{sl}_2$ gồm các $X$ có $\operatorname{tr} X = 0$. Mục 1.5 dựng đại số Lie theo cách này cho mọi nhóm.
 
 Với các nhóm khác, các điểm trên các trường gần như không cho biết gì. Cho $\operatorname{char} k = p > 0$ và $\mu_p(R) = \{ x \in R : x^p = 1 \}$. Khi đó $\mu_p(K) = \{1\}$ với mỗi trường $K \supseteq k$, nhưng đại số $k[x]/\big((x - 1)^p\big)$ có số chiều $p$, còn nhóm tầm thường có đại số $k$.
 

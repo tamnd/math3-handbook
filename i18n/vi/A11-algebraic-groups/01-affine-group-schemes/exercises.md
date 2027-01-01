@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/A11-algebraic-groups/01-affine-group-schemes/exercises.md
-source_hash: "c6f537e0"
+source_hash: "a3637d25"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,11 +46,11 @@ Cho $\operatorname{char} k = p$, và cho $G \subseteq \mathbb{G}_a^2$, với $\m
 :::
 
 ::: exercise exr:agsc-mu-p2 {level=2}
-Cho $\operatorname{char} k = p$. Các nhóm $\mu_{p^2} = \mathbb{G}_{m,(2)}$ và $\mathbb{G}_{a,(2)}$ đều có cấp $p^2$, có một điểm duy nhất và có một đại số Lie số chiều $1$. Chứng minh rằng chúng không đẳng cấu, bằng cách đếm các phần tử kiểu nhóm của các đại số của chúng.
+Cho $\operatorname{char} k = p$. Các nhóm $\mu_{p^2} = \mathbb{G}_{m,(2)}$ và $\mathbb{G}_{a,(2)}$ đều có cấp $p^2$, có một điểm duy nhất và có đại số Lie với số chiều $1$. Chứng minh rằng chúng không đẳng cấu, bằng cách đếm các phần tử kiểu nhóm của các đại số của chúng.
 :::
 
 ::: exercise exr:agsc-sl2-comodule {level=2}
-Cho $\mathrm{SL}_2$ tác động trên $V = k^2$ bởi các ma trận. Chứng minh rằng ánh xạ đối môđun là $\rho(e_j) = \sum_i e_i \otimes x_{ij}$, và kiểm tra hai tiên đề đối môđun.
+Cho $\mathrm{SL}_2$ tác động trên $V = k^2$ bằng phép nhân ma trận. Chứng minh rằng ánh xạ đối môđun là $\rho(e_j) = \sum_i e_i \otimes x_{ij}$, và kiểm tra hai tiên đề đối môđun.
 :::
 
 ::: exercise exr:agsc-sl2-kernel-f3 {level=2 compute=true}
@@ -73,7 +73,7 @@ Cho $\operatorname{char} k = p$ và cho $X$ là một phép suy dẫn bất bi�
 :::
 
 ::: exercise exr:agsc-laurent-lean {level=2 lean=true}
-Trong Mathlib, đại số $\mathcal{O}(\mathbb{G}_m) = \mathbb{Q}[x, x^{-1}]$ là `LaurentPolynomial ℚ`, và $x^n$ là `LaurentPolynomial.T n`. Hãy tìm cấu trúc đại số Hopf và ánh xạ đối cực của $x^n$.
+Trong Mathlib, đại số $\mathcal{O}(\mathbb{G}_m) = \mathbb{Q}[x, x^{-1}]$ là `LaurentPolynomial ℚ`, và $x^n$ là `LaurentPolynomial.T n`. Hãy tìm cấu trúc đại số Hopf và ảnh của $x^n$ qua ánh xạ đối cực.
 
 ```lean
 import Mathlib

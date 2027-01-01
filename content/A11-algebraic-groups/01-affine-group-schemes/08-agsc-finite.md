@@ -60,7 +60,7 @@ Milne proves, for a cocommutative $A$, that a derivation is primitive in the dua
 
 ## Cartier duality
 
-A group scheme $G$ is commutative if each $G(R)$ is commutative, that is, if $\tau \circ \Delta = \Delta$ with $\tau(a \otimes b) = b \otimes a$. To see this, note that $gh = [g, h] \circ \Delta$ and $hg = [g, h] \circ \tau \circ \Delta$ by @eq:tnag-group-law, and $[g, h]$ is the identity for the two inclusions $g, h$ of $A$ in $A \otimes A$.
+A group scheme $G$ is commutative if each $G(R)$ is commutative, that is, if $\tau \circ \Delta = \Delta$ with $\tau(a \otimes b) = b \otimes a$. To see this, note that $gh = [g, h] \circ \Delta$ and $hg = [g, h] \circ \tau \circ \Delta$ by @eq:tnag-group-law, and for the two inclusions $g, h$ of $A$ in $A \otimes A$ the map $[g, h]$ is the identity.
 
 ::: definition def:agsc-cartier-dual (The Cartier dual) {lean="none: Mathlib has no Cartier dual"}
 Let $G$ be a finite commutative group scheme with $A = \mathcal{O}(G)$. By @thm:hpfm-dual, $A^*$ is a Hopf algebra. It is commutative, since $\Delta$ is cocommutative, and its coproduct is cocommutative, since $A$ is commutative. The **Cartier dual** $G^D$ is the finite commutative group scheme with $\mathcal{O}(G^D) = A^*$.

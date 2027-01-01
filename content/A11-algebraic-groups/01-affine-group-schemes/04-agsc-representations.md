@@ -2,7 +2,7 @@
 title: Representations and stabilizers
 ---
 
-Each representation of finite dimension sits inside copies of the regular representation, and each closed subgroup scheme is the stabilizer of a subspace.
+Each representation of finite dimension sits inside a direct sum of copies of the regular representation, and each closed subgroup scheme is the stabilizer of a subspace.
 
 ## Comodules and the regular representation
 
@@ -50,7 +50,7 @@ $$ e_j = \sum_{i > a} \varepsilon(e_i)a_{ij} , \quad \text{so} \quad g(e_j) = \s
 So $g$ kills $W$, which contains the generators of $J_H$, and $g \in H(R)$. So both sets equal $H(R)$.
 :::
 
-The proposition holds for all $R$, and this matters: for $H = \alpha_p$ in $\mathbb{G}_a$ the points over fields cannot tell $H$ from the trivial group. In Chapter 5, $W$ becomes a line in an exterior power of $V$, and this builds quotients.
+The proposition holds for all $R$, and this matters: for $H = \alpha_p$ in $\mathbb{G}_a$ the points over fields cannot tell $H$ from the trivial group. In Chapter 5, $W$ becomes a line in an exterior power of $V$, and this builds the quotients $G/H$.
 
 ::: check chk:agsc-representations
 1. Find $\psi$ of @prop:agsc-regular for the representation of $\mathbb{G}_m$ on $k$ by $\rho(1) = 1 \otimes x^2$.

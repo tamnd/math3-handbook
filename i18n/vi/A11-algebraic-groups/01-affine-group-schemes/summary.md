@@ -1,14 +1,14 @@
 ---
 title: "Tóm tắt"
 source: content/A11-algebraic-groups/01-affine-group-schemes/summary.md
-source_hash: "f722941a"
+source_hash: "c3bbe194"
 translator: agent
 reviewed_by: ""
 ---
 
 - Các nhóm cổ điển, $\mu_n$, $\alpha_p$ và các nhóm hằng có các đại số Hopf của @prop:agsc-examples.
 - Các hạt nhân là các lược đồ nhóm con đóng (@prop:agsc-kernel). Các hạt nhân Frobenius có một điểm duy nhất trên mọi trường, và $\dim \mathcal{O}(\mathrm{GL}_{n,(r)}) = p^{rn^2}$ (@prop:agsc-frobenius-kernel).
-- Các biểu diễn nhúng vào các tổng của biểu diễn chính quy (@prop:agsc-regular), và các lược đồ nhóm con đóng là các nhóm con ổn định (@prop:agsc-stabilizer).
+- Các biểu diễn nhúng vào các tổng trực tiếp của các bản sao của biểu diễn chính quy (@prop:agsc-regular), và các lược đồ nhóm con đóng là các nhóm con ổn định (@prop:agsc-stabilizer).
 - $\operatorname{Lie}(G) = \ker(G(k[\varepsilon]) \to G(k))$ là không gian các phép suy dẫn vào $k_e$, là $(I/I^2)^*$, và là không gian các phép suy dẫn bất biến trái; $\operatorname{Lie}(\mathrm{GL}_n) = \mathfrak{gl}_n$ (@thm:agsc-lie-algebra).
 - $\dim \operatorname{Lie}(G) \geq \dim \mathcal{O}(G)$, và dấu bằng xảy ra khi và chỉ khi $G$ trơn (@prop:agsc-smooth); trong đặc số $0$ mọi $G$ đều trơn (@thm:agsc-cartier).
 - Trên $k = \overline{k}$, các lược đồ nhóm trơn là các nhóm đại số afin (@thm:agsc-points), và $G_{\mathrm{red}}(k) = G(k)$ (@prop:agsc-reduced).

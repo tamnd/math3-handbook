@@ -52,14 +52,14 @@ reviewed_by: ""
 
 ::: answer chk:agsc-finite
 1. Theo Mục 1.3, $\mu_{p^r} = \mathbb{G}_{m,(r)}$. Vậy $\operatorname{Lie}(\mu_{p^r}) = \operatorname{Lie}(\mathbb{G}_m) = k$, có số chiều $1$.
-2. Việc $\mathcal{O}(G)$ có rút gọn hay không, và số điểm, vì các điểm là các đồng cấu $\mathcal{O}(G) \to k$. Đại số Lie cần thêm điểm $e$. Các phần tử kiểu nhóm và các phần tử nguyên thủy cần $\Delta$. Ví dụ, $\mathcal{O}(\mu_p) = k[x]/(x^p - 1) \cong k[y]/(y^p) = \mathcal{O}(\alpha_p)$ như các đại số, với $y = x - 1$.
+2. Việc $\mathcal{O}(G)$ có rút gọn hay không, và số điểm, vì các điểm là các đồng cấu $\mathcal{O}(G) \to k$. Đại số Lie cần thêm điểm $e$. Các phần tử kiểu nhóm và các phần tử nguyên thủy cần $\Delta$. Ví dụ, $\mathcal{O}(\mu_p) = k[x]/(x^p - 1) \cong k[y]/(y^p) = \mathcal{O}(\alpha_p)$ với tư cách đại số, với $y = x - 1$.
 3. Theo @lem:agsc-dual-points, các phần tử đó là các điểm. Vậy mỗi đối ngẫu có một phần tử kiểu nhóm duy nhất $e$, và điều này khớp với $\alpha_p(k) = \{0\}$ và $\mu_p(k) = \{1\}$.
 :::
 
 ::: answer chk:agsc-next
 1. Theo @thm:agsc-points, $G \mapsto G(k)$ là một tương đương từ các lược đồ nhóm đại số trơn lên các nhóm đại số afin.
 2. Giao của hai lược đồ nhóm phải trơn, để giao đó là đa tạp $H \cap K$. Đây là @thm:agsc-cartier.
-3. Một phép suy dẫn $D$ vào $k_e$ của $k[x, y]$ được xác định bởi $D(x)$ và $D(y)$. Đường thẳng có iđêan $(y)$, nên đại số Lie của nó là $D(y) = 0$. Đường cong có iđêan $(y - x^p)$, và $D(y - x^p) = D(y) - p \cdot 0^{p-1}D(x) = D(y)$, nên đại số Lie của nó cũng là $D(y) = 0$. Giao có iđêan $(y, x^p)$ và đại số $k[x]/(x^p)$, nên giao đó là $\alpha_p$, với một đại số Lie số chiều $1$. Đa tạp $H \cap K = \{0\}$ có đại số Lie $0$.
+3. Một phép suy dẫn $D$ vào $k_e$ của $k[x, y]$ được xác định bởi $D(x)$ và $D(y)$. Đường thẳng có iđêan $(y)$, nên đại số Lie của nó là $D(y) = 0$. Đường cong có iđêan $(y - x^p)$, và $D(y - x^p) = D(y) - p \cdot 0^{p-1}D(x) = D(y)$, nên đại số Lie của nó cũng là $D(y) = 0$. Giao có iđêan $(y, x^p)$ và đại số $k[x]/(x^p)$, nên giao đó là $\alpha_p$, với đại số Lie có số chiều $1$. Đa tạp $H \cap K = \{0\}$ có đại số Lie $0$.
 :::
 
 ## Lời giải
@@ -71,7 +71,7 @@ Khi đó $\sum_l S(x_{1l})x_{l1} = tx_{22}x_{11} - tx_{12}x_{21} = t\det(x) = 1$
 :::
 
 ::: solution exr:agsc-ga-gm-points
-Một đồng cấu $g \colon k[x] \to R$ được xác định bởi $g(x)$, và mọi giá trị đều xảy ra. Vậy $\mathbb{G}_a(R) = R$ như một tập hợp. Tích là $(gh)(x) = [g, h](x \otimes 1 + 1 \otimes x) = g(x) + h(x)$, tức là phép cộng của $R$. Một đồng cấu $g \colon k[x, x^{-1}] \to R$ được xác định bởi $g(x)$, phần tử này khả nghịch vì $g(x)g(x^{-1}) = 1$, và mọi phần tử khả nghịch đều xảy ra. Tích là $(gh)(x) = [g, h](x \otimes x) = g(x)h(x)$.
+Một đồng cấu $g \colon k[x] \to R$ được xác định bởi $g(x)$, và mọi giá trị đều đạt được. Vậy $\mathbb{G}_a(R) = R$ như một tập hợp. Tích là $(gh)(x) = [g, h](x \otimes 1 + 1 \otimes x) = g(x) + h(x)$, tức là phép cộng của $R$. Một đồng cấu $g \colon k[x, x^{-1}] \to R$ được xác định bởi $g(x)$, phần tử này khả nghịch vì $g(x)g(x^{-1}) = 1$, và mọi phần tử khả nghịch đều đạt được. Tích là $(gh)(x) = [g, h](x \otimes x) = g(x)h(x)$.
 :::
 
 ::: solution exr:agsc-ker-det
@@ -88,7 +88,7 @@ Theo phần 4 của @thm:agsc-lie-algebra, $1 + \varepsilon X$ nằm trong $\ope
 :::
 
 ::: solution exr:agsc-sln-reduced
-Đạo hàm riêng $\partial \det/\partial x_{ij}$ là phần bù đại số $C_{ij}$, và khai triển theo hàng $i$ cho $\sum_j x_{ij}C_{ij} = \det(x)$. Tại một không điểm chung $a$ của $\det(x) - 1$ và mọi $C_{ij}$, ta sẽ có $1 = \det(a) = \sum_j a_{ij}C_{ij}(a) = 0$. Bây giờ giả sử rằng $\det(x) - 1 = g^2h$ trong $\overline{k}[x_{ij}]$ với $g$ không phải hằng. Theo [[hilbert-nullstellensatz|định lý không điểm Hilbert]], $g$ có một không điểm $a \in \overline{k}^{n^2}$, vì $(g) \neq (1)$. Tại $a$, đa thức $g^2h$ và mọi đạo hàm riêng $2g\,\partial g\,h + g^2\,\partial h$ của nó đều triệt tiêu, mâu thuẫn. Vậy $\det(x) - 1$ là một tích của các nhân tử bất khả quy đôi một không liên kết. Trong vành nhân tử hóa $\overline{k}[x_{ij}]$, một tích như vậy sinh ra một iđêan căn: nếu $f^m$ là một bội của tích đó, thì mỗi nhân tử chia hết $f$, và tích của chúng cũng vậy. Vậy $\mathcal{O}(\mathrm{SL}_n) \otimes \overline{k} = \overline{k}[x_{ij}]/(\det(x) - 1)$ rút gọn, và $\mathrm{SL}_n$ trơn theo @def:agsc-smooth.
+Đạo hàm riêng $\partial \det/\partial x_{ij}$ là phần bù đại số $C_{ij}$, và khai triển theo hàng $i$ cho $\sum_j x_{ij}C_{ij} = \det(x)$. Tại một không điểm chung $a$ của $\det(x) - 1$ và mọi $C_{ij}$, ta sẽ có $1 = \det(a) = \sum_j a_{ij}C_{ij}(a) = 0$. Bây giờ giả sử rằng $\det(x) - 1 = g^2h$ trong $\overline{k}[x_{ij}]$ với $g$ không phải hằng. Theo [[hilbert-nullstellensatz|định lý không điểm Hilbert]], $g$ có một không điểm $a \in \overline{k}^{n^2}$, vì $(g) \neq (1)$. Tại $a$, đa thức $g^2h$ và mọi đạo hàm riêng $2g\,\partial g\,h + g^2\,\partial h$ của nó đều triệt tiêu, mâu thuẫn. Vậy $\det(x) - 1$ là một tích của các nhân tử bất khả quy đôi một không liên kết. Trong miền phân tích duy nhất $\overline{k}[x_{ij}]$, một tích như vậy sinh ra một iđêan căn: nếu $f^m$ là một bội của tích đó, thì mỗi nhân tử chia hết $f$, và tích của chúng cũng vậy. Vậy $\mathcal{O}(\mathrm{SL}_n) \otimes \overline{k} = \overline{k}[x_{ij}]/(\det(x) - 1)$ rút gọn, và $\mathrm{SL}_n$ trơn theo @def:agsc-smooth.
 :::
 
 ::: solution exr:agsc-frobenius-gln
@@ -102,13 +102,13 @@ Vậy $X_D = c \, d/dx$.
 :::
 
 ::: solution exr:agsc-alpha-p-squared
-Iđêan $J = (x^p, y^p)$ là một iđêan Hopf: $\Delta(x^p) = (x \otimes 1 + 1 \otimes x)^p = x^p \otimes 1 + 1 \otimes x^p$ trong đặc số $p$, $x^p(e) = 0$ và $S(x^p) = -x^p$, và điều tương tự đúng cho $y^p$. Theo @prop:tnag-closed, $G = V(J)$ là một lược đồ nhóm con đóng. Đại số $k[x, y]/(x^p, y^p)$ của nó có cơ sở $x^ay^b$ với $a, b < p$, nên số chiều của nó là $p^2$. Một điểm trên một trường $K$ là một cặp $(r, s)$ với $r^p = s^p = 0$, nên $r = s = 0$. Một phép suy dẫn vào $k_e$ được xác định bởi $D(x)$ và $D(y)$, và mọi cặp đều xảy ra, vì $D(x^p) = p \cdot 0^{p-1}D(x) = 0$. Vậy $\dim \operatorname{Lie}(G) = 2$, trong khi chiều Krull là $0$. Phép kiểm thử `TestAlphaPSquared` của `examples/A11/hopf` tìm được các số này với $p = 2, 3, 5$.
+Iđêan $J = (x^p, y^p)$ là một iđêan Hopf: $\Delta(x^p) = (x \otimes 1 + 1 \otimes x)^p = x^p \otimes 1 + 1 \otimes x^p$ trong đặc số $p$, $x^p(e) = 0$ và $S(x^p) = -x^p$, và điều tương tự đúng cho $y^p$. Theo @prop:tnag-closed, $G = V(J)$ là một lược đồ nhóm con đóng. Đại số $k[x, y]/(x^p, y^p)$ của nó có cơ sở $x^ay^b$ với $a, b < p$, nên số chiều của nó là $p^2$. Một điểm trên một trường $K$ là một cặp $(r, s)$ với $r^p = s^p = 0$, nên $r = s = 0$. Một phép suy dẫn vào $k_e$ được xác định bởi $D(x)$ và $D(y)$, và mọi cặp đều đạt được, vì $D(x^p) = p \cdot 0^{p-1}D(x) = 0$. Vậy $\dim \operatorname{Lie}(G) = 2$, trong khi chiều Krull là $0$. Phép kiểm thử `TestAlphaPSquared` của `examples/A11/hopf` tìm được các số này với $p = 2, 3, 5$.
 :::
 
 ::: solution exr:agsc-mu-p2
 Trong $\mathcal{O}(\mu_{p^2}) = k[x]/(x^{p^2} - 1)$, $p^2$ phần tử $x^i$ với $i < p^2$ là các phần tử kiểu nhóm. Trong $A = \mathcal{O}(\mathbb{G}_{a,(2)}) = k[x]/(x^{p^2})$, cho $g = \sum_i c_ix^i$ là phần tử kiểu nhóm, nên $c_0 = 1$. Cho $\pi \colon A \to k[x]/(x^2)$ là ánh xạ thương. Khi đó $(\mathrm{id} \otimes \pi)\Delta(x^i) = x^i \otimes 1 + ix^{i-1} \otimes x$, nên
 $$ (\mathrm{id} \otimes \pi)\Delta(g) = g \otimes 1 + g' \otimes x , \qquad (\mathrm{id} \otimes \pi)(g \otimes g) = g \otimes 1 + c_1g \otimes x , $$
-ở đó $g'$ là đạo hàm hình thức. Vậy $g' = c_1g$, tức là $(i + 1)c_{i+1} = c_1c_i$. Điều này cho $c_i = c_1^i/i!$ với $i < p$, và với $i = p - 1$ hệ thức đó cho $0 = c_1c_{p-1} = c_1^p/(p - 1)!$. Vậy $c_1 = 0$ và $g' = 0$. Khi đó $c_i = 0$ trừ khi $p$ chia hết $i$, nên $g$ nằm trong đại số con $B = k[z]$ với $z = x^p$. Ở đây $z^p = 0$ và $\Delta(z) = z \otimes 1 + 1 \otimes z$, nên $B \cong \mathcal{O}(\alpha_p)$ như các đại số Hopf, và $g$ là phần tử kiểu nhóm trong $B$. Theo @prop:agsc-order-p, $g = 1$. Một đẳng cấu đại số Hopf ánh xạ các phần tử kiểu nhóm song ánh lên các phần tử kiểu nhóm, và $p^2 \neq 1$. Vậy hai nhóm này không đẳng cấu.
+ở đó $g'$ là đạo hàm hình thức. Vậy $g' = c_1g$, tức là $(i + 1)c_{i+1} = c_1c_i$. Điều này cho $c_i = c_1^i/i!$ với $i < p$, và với $i = p - 1$ hệ thức đó cho $0 = c_1c_{p-1} = c_1^p/(p - 1)!$. Vậy $c_1 = 0$ và $g' = 0$. Khi đó $c_i = 0$ trừ khi $p$ chia hết $i$, nên $g$ nằm trong đại số con $B = k[z]$ với $z = x^p$. Ở đây $z^p = 0$ và $\Delta(z) = z \otimes 1 + 1 \otimes z$, nên $B \cong \mathcal{O}(\alpha_p)$ với tư cách đại số Hopf, và $g$ là phần tử kiểu nhóm trong $B$. Theo @prop:agsc-order-p, $g = 1$. Một đẳng cấu đại số Hopf ánh xạ các phần tử kiểu nhóm song ánh lên các phần tử kiểu nhóm, và $p^2 \neq 1$. Vậy hai nhóm này không đẳng cấu.
 :::
 
 ::: solution exr:agsc-sl2-comodule
@@ -126,11 +126,11 @@ với cơ sở $y_{11}^ay_{12}^by_{21}^c$, $a, b, c \leq 2$. Có $27$ đơn th�
 :::
 
 ::: solution exr:agsc-perfect-smooth
-Đặt $A = \mathcal{O}(G)$. Một phần tử lũy linh của $A \otimes \overline{k}$ nằm trong $A \otimes k'$ với một mở rộng hữu hạn $k' \subseteq \overline{k}$, nên ta chứng minh rằng mỗi $A \otimes k'$ rút gọn. Vì $k$ hoàn chỉnh, $k'/k$ tách được, và $k' = k[T]/(f)$ với $f$ tách được, nên $\gcd(f, f') = 1$. Vì $A$ rút gọn và Noether, căn lũy linh $0$ của nó là giao của hữu hạn iđêan nguyên tố tối tiểu $\mathfrak{p}_i$ của nó. Vậy $A$ nhúng vào $\prod_i L_i$ với các trường $L_i = \operatorname{Frac}(A/\mathfrak{p}_i)$. Tích tenxơ trên một trường giữ các ánh xạ đơn ánh, nên $A \otimes k'$ nhúng vào $\prod_i L_i \otimes k' = \prod_i L_i[T]/(f)$. Trên $L_i$ ta vẫn có $\gcd(f, f') = 1$, nên $f$ không có nhân tử lặp, và $L_i[T]/(f)$ là một tích của các trường theo định lý phần dư Trung Hoa. Vậy $A \otimes k'$ rút gọn, và $G$ trơn theo @def:agsc-smooth.
+Đặt $A = \mathcal{O}(G)$. Một phần tử lũy linh của $A \otimes \overline{k}$ nằm trong $A \otimes k'$ với một mở rộng hữu hạn $k' \subseteq \overline{k}$, nên ta chứng minh rằng mỗi $A \otimes k'$ rút gọn. Vì $k$ hoàn chỉnh, $k'/k$ tách được, và $k' = k[T]/(f)$ với $f$ tách được, nên $\gcd(f, f') = 1$. Vì $A$ rút gọn và Noether, căn lũy linh $0$ của nó là giao của hữu hạn các iđêan nguyên tố tối tiểu $\mathfrak{p}_i$ của nó. Vậy $A$ nhúng vào $\prod_i L_i$ với các trường $L_i = \operatorname{Frac}(A/\mathfrak{p}_i)$. Tích tenxơ trên một trường bảo toàn tính đơn ánh của các ánh xạ, nên $A \otimes k'$ nhúng vào $\prod_i L_i \otimes k' = \prod_i L_i[T]/(f)$. Trên $L_i$ ta vẫn có $\gcd(f, f') = 1$, nên $f$ không có nhân tử lặp, và $L_i[T]/(f)$ là một tích của các trường theo định lý phần dư Trung Hoa. Vậy $A \otimes k'$ rút gọn, và $G$ trơn theo @def:agsc-smooth.
 :::
 
 ::: solution exr:agsc-end-alpha-p
-Theo phần 3 của @thm:tnag-hopf, một tự đồng cấu $\varphi$ là một đồng cấu đại số Hopf $\varphi^* \colon A \to A$, $A = k[x]/(x^p)$. Khi đó $f = \varphi^*(x)$ thỏa mãn $\Delta(f) = (\varphi^* \otimes \varphi^*)(x \otimes 1 + 1 \otimes x) = f \otimes 1 + 1 \otimes f$. Vậy $f$ nguyên thủy, và $f = cx$ theo @prop:agsc-order-p. Ngược lại, với $c \in k$, quy tắc $x \mapsto cx$ là một đồng cấu đại số, vì $(cx)^p = 0$. Đồng cấu này tôn trọng $\Delta$, đối đơn vị và $S$ trên $x$, vì $cx$ nguyên thủy. Trên các điểm, đồng cấu này gửi $r = g(x)$ đến $g(cx) = cr$.
+Theo phần 3 của @thm:tnag-hopf, một tự đồng cấu $\varphi$ là một đồng cấu đại số Hopf $\varphi^* \colon A \to A$, $A = k[x]/(x^p)$. Khi đó $f = \varphi^*(x)$ thỏa mãn $\Delta(f) = (\varphi^* \otimes \varphi^*)(x \otimes 1 + 1 \otimes x) = f \otimes 1 + 1 \otimes f$. Vậy $f$ nguyên thủy, và $f = cx$ theo @prop:agsc-order-p. Ngược lại, với $c \in k$, quy tắc $x \mapsto cx$ là một đồng cấu đại số, vì $(cx)^p = 0$. Đồng cấu này tương thích với $\Delta$, đối đơn vị và $S$ trên $x$, vì $cx$ nguyên thủy. Trên các điểm, đồng cấu này gửi $r = g(x)$ đến $g(cx) = cr$.
 :::
 
 ::: solution exr:agsc-p-power
@@ -150,5 +150,5 @@ example (n : ℤ) :
   exact LaurentPolynomial.antipode_T n
 ```
 
-Instance là `LaurentPolynomial.instHopfAlgebra`, đại số Hopf của nhóm $\mathbb{Z}$ như trong @prop:hpfm-monoid-algebra. Bổ đề `LaurentPolynomial.antipode_T` là $S(x^n) = x^{-n}$, mục 2 của @prop:agsc-examples.
+Lean tìm được instance `LaurentPolynomial.instHopfAlgebra`, tức là đại số Hopf của nhóm $\mathbb{Z}$ như trong @prop:hpfm-monoid-algebra. Bổ đề `LaurentPolynomial.antipode_T` là $S(x^n) = x^{-n}$, mục 2 của @prop:agsc-examples.
 :::

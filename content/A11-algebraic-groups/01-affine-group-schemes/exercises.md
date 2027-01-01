@@ -69,7 +69,7 @@ Let $\operatorname{char} k = p$ and let $X$ be a left invariant derivation of $A
 :::
 
 ::: exercise exr:agsc-laurent-lean {level=2 lean=true}
-In Mathlib the algebra $\mathcal{O}(\mathbb{G}_m) = \mathbb{Q}[x, x^{-1}]$ is `LaurentPolynomial ℚ`, and $x^n$ is `LaurentPolynomial.T n`. Find the Hopf algebra structure and the antipode of $x^n$.
+In Mathlib the algebra $\mathcal{O}(\mathbb{G}_m) = \mathbb{Q}[x, x^{-1}]$ is `LaurentPolynomial ℚ`, and $x^n$ is `LaurentPolynomial.T n`. Find the Hopf algebra structure and the image of $x^n$ under the antipode.
 
 ```lean
 import Mathlib

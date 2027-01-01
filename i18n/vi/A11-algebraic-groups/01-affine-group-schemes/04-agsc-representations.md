@@ -1,12 +1,12 @@
 ---
 title: "Biểu diễn và nhóm con ổn định"
 source: content/A11-algebraic-groups/01-affine-group-schemes/04-agsc-representations.md
-source_hash: "10d1294f"
+source_hash: "8fa2dcc9"
 translator: agent
 reviewed_by: ""
 ---
 
-Mỗi biểu diễn hữu hạn chiều nằm bên trong các bản sao của biểu diễn chính quy, và mỗi lược đồ nhóm con đóng là nhóm con ổn định của một không gian con.
+Mỗi biểu diễn hữu hạn chiều nằm bên trong một tổng trực tiếp của các bản sao của biểu diễn chính quy, và mỗi lược đồ nhóm con đóng là nhóm con ổn định của một không gian con.
 
 ## Đối môđun và biểu diễn chính quy
 
@@ -33,12 +33,12 @@ Với một biểu diễn $V$ và một không gian con $W$, các $g \in G(R)$ v
 ::: proposition prop:agsc-stabilizer (Nhóm con đóng là nhóm con ổn định) {lean="none: Mathlib has no closed subgroup schemes"}
 Cho $G$ là một lược đồ nhóm đại số với $A = \mathcal{O}(G)$, và $H$ là một lược đồ nhóm con đóng với iđêan $J_H \subseteq A$.
 
-1. Có một không gian con hữu hạn chiều $V \subseteq A$ với $\Delta(V) \subseteq V \otimes A$ chứa một tập phần tử sinh của iđêan $J_H$.
+1. Có một không gian con hữu hạn chiều $V \subseteq A$ sao cho $\Delta(V) \subseteq V \otimes A$ và không gian con này chứa một tập phần tử sinh của iđêan $J_H$.
 2. Cho $V$ như trong phần 1 và $W = V \cap J_H$. Khi đó với mọi $k$-đại số $R$
 $$ H(R) = \{ g \in G(R) : \rho_g(W \otimes R) = W \otimes R \} = \{ g \in G(R) : \rho_g(W \otimes R) \subseteq W \otimes R \} . $$
 :::
 
-*Kế hoạch chứng minh.* Một điểm của $H$ giữ $W$, vì $J_H$ là một iđêan Hopf. Ngược lại, đối đơn vị viết các phần tử của $W$ qua các hệ số ma trận mà một điểm như vậy triệt tiêu.
+*Kế hoạch chứng minh.* Một điểm của $H$ bảo toàn $W$, vì $J_H$ là một iđêan Hopf. Ngược lại, đối đơn vị viết các phần tử của $W$ qua các hệ số ma trận mà một điểm như vậy triệt tiêu.
 
 ::: proof
 *Phần 1.* Theo định lý cơ sở Hilbert, $A$ là Noether, nên $J_H$ có các phần tử sinh $h_1, \dots, h_s$. Theo @thm:rphf-finiteness, mỗi $h_i$ nằm trong một đối môđun con hữu hạn chiều $V_i$ của $(A, \Delta)$. Lấy $V = V_1 + \dots + V_s$.
@@ -54,7 +54,7 @@ $$ e_j = \sum_{i > a} \varepsilon(e_i)a_{ij} , \quad \text{nên} \quad g(e_j) = 
 Vậy $g$ triệt tiêu $W$, không gian này chứa các phần tử sinh của $J_H$, và $g \in H(R)$. Vậy cả hai tập đều bằng $H(R)$.
 :::
 
-Mệnh đề đúng với mọi $R$, và điều này quan trọng: với $H = \alpha_p$ trong $\mathbb{G}_a$, các điểm trên các trường không thể phân biệt $H$ với nhóm tầm thường. Trong Chương 5, $W$ trở thành một đường thẳng trong một lũy thừa ngoài của $V$, và điều này dựng các nhóm thương.
+Mệnh đề đúng với mọi $R$, và điều này quan trọng: với $H = \alpha_p$ trong $\mathbb{G}_a$, các điểm trên các trường không thể phân biệt $H$ với nhóm tầm thường. Trong Chương 5, $W$ trở thành một đường thẳng trong một lũy thừa ngoài của $V$, và cách này dựng các thương $G/H$.
 
 ::: check chk:agsc-representations
 1. Tìm $\psi$ của @prop:agsc-regular cho biểu diễn của $\mathbb{G}_m$ trên $k$ cho bởi $\rho(1) = 1 \otimes x^2$.

@@ -10,7 +10,7 @@ Một hạt nhân có thể có một điểm duy nhất trên mọi trường v
 
 ## Hạt nhân
 
-Một *đồng cấu* $\varphi \colon G \to H$ giữa các lược đồ nhóm afin là một họ các đồng cấu nhóm $\varphi(R) \colon G(R) \to H(R)$ tự nhiên theo $R$. Theo phần 3 của @thm:tnag-hopf, có đúng một đồng cấu đại số Hopf $\varphi^* \colon \mathcal{O}(H) \to \mathcal{O}(G)$ với $\varphi(R)(g) = g \circ \varphi^*$ với mọi $R$ và $g$. Với một lược đồ nhóm afin $G$, ta viết $I_G = \ker \varepsilon$ cho iđêan các hàm triệt tiêu tại $e$.
+Một *đồng cấu* $\varphi \colon G \to H$ giữa các lược đồ nhóm afin là một họ các đồng cấu nhóm $\varphi(R) \colon G(R) \to H(R)$ tự nhiên theo $R$. Theo phần 3 của @thm:tnag-hopf, có đúng một đồng cấu đại số Hopf $\varphi^* \colon \mathcal{O}(H) \to \mathcal{O}(G)$ với $\varphi(R)(g) = g \circ \varphi^*$ với mọi $R$ và $g$. Với một lược đồ nhóm afin $G$, ta viết $I_G = \ker \varepsilon$ để chỉ iđêan các hàm triệt tiêu tại $e$.
 
 ::: proposition prop:agsc-kernel (Hạt nhân của một đồng cấu) {lean="none: Mathlib has no kernels of group schemes"}
 Cho $\varphi \colon G \to H$ là một đồng cấu giữa các lược đồ nhóm afin, và cho $J$ là iđêan của $\mathcal{O}(G)$ sinh bởi $\varphi^*(I_H)$. Khi đó hàm tử $\ker \varphi$, với $(\ker \varphi)(R) = \ker \varphi(R)$, là lược đồ nhóm con đóng $V(J)$ của $G$. Vậy $\mathcal{O}(\ker \varphi) = \mathcal{O}(G)/J$. Nếu $h_1, \dots, h_m$ sinh ra iđêan $I_H$, thì $\varphi^*(h_1), \dots, \varphi^*(h_m)$ sinh ra $J$.
@@ -25,7 +25,7 @@ Vậy $(\ker \varphi)(R) = V(J)(R)$, và tập này là một nhóm con của $G
 Nếu $x_1, \dots, x_m$ sinh ra $A$, thì các phần tử $x_i - \varepsilon(x_i)$ sinh ra $I_G$: với $f = P(x_1, \dots, x_m)$ trong $I_G$, phần tử $f - P(\varepsilon(x_1), \dots, \varepsilon(x_m))$ nằm trong iđêan của chúng, và $P(\varepsilon(x_1), \dots, \varepsilon(x_m)) = \varepsilon(f) = 0$.
 
 ::: example ex:agsc-artin-schreier (Một hạt nhân là nhóm hằng $\mathbb{Z}/p$)
-Cho $\operatorname{char} k = p > 0$ và $\varphi(r) = r^p - r$ trên $\mathbb{G}_a$. Khi đó $\varphi^*(x) = x^p - x$, nên $\mathcal{O}(\ker \varphi) = k[x]/(x^p - x)$ với $x$ nguyên thủy. Vì $x^p - x = \prod_{a \in \mathbb{F}_p}(x - a)$, định lý phần dư Trung Hoa cho $k[x]/(x^p - x) \cong k^{\mathbb{F}_p}$, với $x \mapsto \sum_a a e_a$. Ánh xạ này tôn trọng $\Delta$:
+Cho $\operatorname{char} k = p > 0$ và $\varphi(r) = r^p - r$ trên $\mathbb{G}_a$. Khi đó $\varphi^*(x) = x^p - x$, nên $\mathcal{O}(\ker \varphi) = k[x]/(x^p - x)$ với $x$ nguyên thủy. Vì $x^p - x = \prod_{a \in \mathbb{F}_p}(x - a)$, định lý phần dư Trung Hoa cho $k[x]/(x^p - x) \cong k^{\mathbb{F}_p}$, với $x \mapsto \sum_a a e_a$. Ánh xạ này tương thích với $\Delta$:
 $$ \Delta\Big(\sum_a a e_a\Big) = \sum_{b, c} (b + c) e_b \otimes e_c = \Big(\sum_b be_b\Big) \otimes 1 + 1 \otimes \Big(\sum_c ce_c\Big) . $$
 Vậy $\ker \varphi$ là nhóm hằng $\mathbb{Z}/p$ của mục 9 của @prop:agsc-examples.
 :::
@@ -35,7 +35,7 @@ Vậy $\ker \varphi$ là nhóm hằng $\mathbb{Z}/p$ của mục 9 của @prop:a
 Từ đây trở đi $\operatorname{char} k = p > 0$. Cho $G_0$ là một lược đồ nhóm afin trên $\mathbb{F}_p$ với $A_0 = \mathcal{O}(G_0)$. Khi đó $A = A_0 \otimes_{\mathbb{F}_p} k$ là một đại số Hopf trên $k$, với các ánh xạ của $A_0$ được mở rộng $k$-tuyến tính. Lược đồ nhóm của đại số này là $G = G_0 \otimes k$, với $G(R) = \operatorname{Hom}_{\mathbb{F}_p}(A_0, R)$. Các nhóm của @prop:agsc-examples có phương trình với hệ số nguyên có dạng này.
 
 ::: definition def:agsc-frobenius (Cấu xạ Frobenius, hạt nhân Frobenius) {lean="none: Mathlib has no Frobenius of a group scheme"}
-Cho $G = G_0 \otimes k$ với $A = A_0 \otimes_{\mathbb{F}_p} k$. Ánh xạ $k$-tuyến tính $F \colon A \to A$ với $F(f \otimes c) = f^p \otimes c$ với $f \in A_0$ và $c \in k$ là *đối cấu xạ của Frobenius*. **Cấu xạ Frobenius của nhóm** $F_G \colon G \to G$ là $F_G(g) = g \circ F$. Với $r \geq 1$, hạt nhân $G_{(r)}$ của $F_G^r$ là **hạt nhân Frobenius của lược đồ nhóm** $G$ thứ $r$.
+Cho $G = G_0 \otimes k$ với $A = A_0 \otimes_{\mathbb{F}_p} k$. Ánh xạ $k$-tuyến tính $F \colon A \to A$ với $F(f \otimes c) = f^p \otimes c$ với $f \in A_0$ và $c \in k$ là *đối cấu xạ của Frobenius*. **Cấu xạ Frobenius của nhóm** $F_G \colon G \to G$ là $F_G(g) = g \circ F$. Với $r \geq 1$, hạt nhân $G_{(r)}$ của $F_G^r$ là **hạt nhân Frobenius của lược đồ nhóm** thứ $r$ của $G$.
 :::
 
 Ánh xạ $F$ là một đồng cấu $k$-đại số, vì $(f + f')^p = f^p + f'^p$ trong $A_0$. Với $f \in A_0$ có $\Delta(f) = \sum_j a_j \otimes b_j$ trong $A_0 \otimes A_0$, ta có
@@ -44,7 +44,7 @@ vì lũy thừa bậc $p$ có tính cộng tính trong vành $A_0 \otimes A_0$ c
 
 Trên các điểm, $f(F_G(g)) = g(f^p) = f(g)^p$ với $f \in A_0$: với $\mathrm{GL}_n$, cấu xạ này gửi $(g_{ij})$ đến $(g_{ij}^p)$.
 
-Với mọi $G$ trên một trường có đặc số $p$, vẫn có một đồng cấu $G \to G^{(p)}$, là Frobenius tương đối, ở đó $\mathcal{O}(G^{(p)}) = A \otimes_k k$ với $k$ là một $k$-đại số qua $c \mapsto c^p$. Các hạt nhân của đồng cấu này có các tính chất dưới đây. Ta không dùng và không chứng minh điều này.
+Với mọi $G$ trên một trường có đặc số $p$, vẫn có một đồng cấu $G \to G^{(p)}$, là cấu xạ Frobenius tương đối, ở đó $\mathcal{O}(G^{(p)}) = A \otimes_k k$ với $k$ là một $k$-đại số qua $c \mapsto c^p$. Các hạt nhân của đồng cấu này có các tính chất dưới đây. Ta không dùng và không chứng minh điều này.
 
 ## Hạt nhân Frobenius
 

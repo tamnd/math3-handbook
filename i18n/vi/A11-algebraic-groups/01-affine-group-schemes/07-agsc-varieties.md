@@ -17,7 +17,7 @@ Cho $A$ là một $k$-đại số hữu hạn sinh rút gọn, và viết $A = P
 ## Điểm và lược đồ nhóm
 
 ::: theorem thm:agsc-points (Lược đồ nhóm trơn là đa tạp) {lean="none: Mathlib has no affine algebraic groups"}
-Cho $k$ đóng đại số. Hàm tử $G \mapsto G(k)$ là một tương đương từ phạm trù các lược đồ nhóm đại số trơn trên $k$ đến phạm trù các nhóm đại số afin trên $k$. Qua hàm tử này $\mathcal{O}(G) = k[G(k)]$, và một đồng cấu $\varphi$ đi đến ánh xạ đa thức có phép kéo lùi $\varphi^*$.
+Cho $k$ đóng đại số. Hàm tử $G \mapsto G(k)$ là một tương đương từ phạm trù các lược đồ nhóm đại số trơn trên $k$ đến phạm trù các nhóm đại số afin trên $k$. Qua hàm tử này $\mathcal{O}(G) = k[G(k)]$, và một đồng cấu $\varphi$ ứng với ánh xạ đa thức có phép kéo lùi $\varphi^*$.
 :::
 
 *Kế hoạch chứng minh.* Đại số của một nhóm trơn $G$ là vành tọa độ của $G(k)$, với $\Delta$ và $S$ là các phép kéo lùi của luật nhóm. Mỗi tiên đề Hopf là một đẳng thức giữa các hàm trên $X^r$, nên ta kiểm tra tiên đề đó tại các điểm.
@@ -35,7 +35,7 @@ Vậy $\Delta(f)$ là phần tử có các giá trị $f(xy)$ tại $(x, y)$, v�
 2. Đối đơn vị: $(\mathrm{id} \otimes \varepsilon)\Delta(f)$ nhận giá trị $f(xe) = f(x)$ tại $x$, và $(\varepsilon \otimes \mathrm{id})\Delta(f)$ nhận giá trị $f(ex) = f(x)$.
 3. Ánh xạ đối cực: với $\Delta(f) = \sum f_1 \otimes f_2$, phần tử $\sum S(f_1)f_2$ nhận tại $x$ giá trị $\sum f_1(x^{-1})f_2(x) = f(x^{-1}x) = f(e)$, và đây là giá trị của $\varepsilon(f)1$. Luật còn lại của ánh xạ đối cực suy ra từ $f(xx^{-1}) = f(e)$ theo cùng cách.
 
-Vậy $A$ là một đại số Hopf giao hoán. Theo phần 1 của @thm:tnag-hopf, đại số này là đại số của một lược đồ nhóm afin $G_X$, lược đồ nhóm này là đại số, và trơn vì $A$ rút gọn. Các điểm của lược đồ nhóm này trên $k$ là các đồng cấu $A \to k$, và đó là các phép lấy giá trị tại các điểm của $X$. Tích của chúng là $f \mapsto (\mathrm{ev}_x \otimes \mathrm{ev}_y)\Delta(f) = f(xy)$, tức là phép lấy giá trị tại $xy$. Vậy $G_X(k) = X$ như các nhóm.
+Vậy $A$ là một đại số Hopf giao hoán. Theo phần 1 của @thm:tnag-hopf, đại số này là đại số của một lược đồ nhóm afin $G_X$; lược đồ nhóm này là lược đồ nhóm đại số, và trơn vì $A$ rút gọn. Các điểm của lược đồ nhóm này trên $k$ là các đồng cấu $A \to k$, và đó là các phép lấy giá trị tại các điểm của $X$. Tích của chúng là $f \mapsto (\mathrm{ev}_x \otimes \mathrm{ev}_y)\Delta(f) = f(xy)$, tức là phép lấy giá trị tại $xy$. Vậy $G_X(k) = X$ với tư cách nhóm.
 
 *Cấu xạ.* Cho $G$ và $H$ trơn, với $X = G(k)$ và $Y = H(k)$. Theo phần 3 của @thm:tnag-hopf, các đồng cấu $G \to H$ là các đồng cấu đại số Hopf $\alpha \colon k[Y] \to k[X]$. Theo @thm:avar-pullback, các đồng cấu đại số $\alpha$ là các phép kéo lùi $\varphi^*$ của các ánh xạ đa thức $\varphi \colon X \to Y$. Điều kiện $\Delta_X \circ \varphi^* = (\varphi^* \otimes \varphi^*) \circ \Delta_Y$ nói tại điểm $(x, y)$ rằng $f(\varphi(xy)) = f(\varphi(x)\varphi(y))$ với mọi $f$, tức là $\varphi$ là một đồng cấu. Một đồng cấu cũng thỏa mãn $\varphi(e) = e$ và $\varphi(x^{-1}) = \varphi(x)^{-1}$, và đây là các điều kiện cho $\varepsilon$ và $S$. Vậy hàm tử là song ánh trên các cấu xạ. Mọi nhóm đại số afin $X$ là $G_X(k)$, nên hàm tử là một tương đương.
 :::
