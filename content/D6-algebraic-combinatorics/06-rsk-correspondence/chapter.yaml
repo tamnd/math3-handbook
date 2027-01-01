@@ -1,0 +1,5 @@
+title: "The RSK correspondence"
+budget: 34
+concepts: [row-insertion, recording-tableau, robinson-schensted-correspondence, rsk-correspondence, growth-diagram, dual-rsk-correspondence, reading-word, knuth-equivalence, greene-theorem]
+figures: [d6-rskc-pairs, d6-rskc-game, d6-rskc-bumping, d6-rskc-array, d6-rskc-growth, d6-rskc-subsequences, d6-rskc-random]
+sources: [fulton1997, stanley1999, romik2015, vanleeuwen1996, knuth1970, greene1974, gessel1990, baikdeiftjohansson1999, robinson1938, schensted1961, schutzenberger1963, fomin1995]
