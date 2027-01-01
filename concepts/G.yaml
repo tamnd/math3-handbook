@@ -16066,3 +16066,13 @@
   home: G10/01-higher-homotopy-groups/08-hhgp-whitehead-product
   prerequisites: [homotopy-group-of-space, smash-product-of-spaces, attaching-map, cw-complex]
   mathlib: none
+- id: suspension-homomorphism
+  term:
+    en: suspension homomorphism
+    vi: đồng cấu treo
+  forms:
+    en: [suspension homomorphisms]
+    vi: [các đồng cấu treo]
+  home: G10/01-higher-homotopy-groups/06-hhgp-loops
+  prerequisites: [reduced-suspension, homotopy-group-of-space]
+  mathlib: none

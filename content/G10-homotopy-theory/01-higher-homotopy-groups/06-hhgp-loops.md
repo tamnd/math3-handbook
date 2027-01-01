@@ -17,7 +17,7 @@ Let $X$ be a space with a point $x_0$. The **reduced suspension** $\Sigma X$ is 
 The plan of this volume writes $X \times I$ in place of $I \times X$. The swap of the two factors is a homeomorphism, so the two quotients are homeomorphic. We put the new coordinate first because the sum in @eq:hhgp-sum uses the first coordinate. @fig:hhgp-suspension shows the collapsed set.
 
 ::: figure fig:hhgp-suspension {fig=g10-hhgp-suspension width=0.85}
-Left: the cylinder $I \times X$ for $X = S^1$. The two end circles and the segment $I \times \{ x_0 \}$ are the collapsed set. Right: the quotient $\Sigma S^1$, a sphere, with the collapsed set as its base point.
+(a) The cylinder $I \times X$ for $X = S^1$. The two end circles and the segment $I \times \{ x_0 \}$, in colour, are the collapsed set. (b) The quotient $\Sigma S^1$, a sphere. The dot is its base point, the image of the collapsed set.
 :::
 
 The first example is the sphere. By @lem:htpy-quotient-product, with the two factors in the other order, the map $I \times I^n \to I \times (I^n / \partial I^n)$ is a quotient map. Follow it by the quotient map onto $\Sigma(I^n / \partial I^n)$. The composite is a quotient map, and it collapses exactly $\partial I \times I^n \cup I \times \partial I^n = \partial I^{n+1}$ to one point. The map $\varphi_{n+1}$ does the same by @lem:hhgp-cube-sphere. So by @thm:spq-quotient-universal, applied in both directions, there is a homeomorphism

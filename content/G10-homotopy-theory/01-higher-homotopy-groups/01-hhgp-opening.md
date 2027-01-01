@@ -4,11 +4,7 @@ title: A map that homology does not see
 
 Let $S^3 = \{ (z, w) \in \mathbb{C}^2 : |z|^2 + |w|^2 = 1 \}$, and identify $\mathbb{C}P^1$ with $S^2$. The Hopf map is
 $$ \eta \colon S^3 \to S^2 , \qquad \eta(z, w) = [z : w] . $$ {#eq:hhgp-hopf-map}
-Its fibres are circles. Each fibre is $\{ (\lambda z, \lambda w) : |\lambda| = 1 \}$, and @fig:hhgp-opening-fibres shows two of them after a stereographic projection to $\mathbb{R}^3$. The two circles are linked once.
-
-::: figure fig:hhgp-opening-fibres {fig=g10-hhgp-hopf-fibres width=0.8}
-Two fibres of the Hopf map $\eta$, drawn in $\mathbb{R}^3$ by the stereographic projection from the point $(0, -i)$ of $S^3$ (@eq:hhgp-stereo). The fibre over $[1 : 0]$ is the unit circle in the horizontal plane. The fibre over $[1 : 1]$ is a tilted circle. At each crossing a gap marks the strand behind, and the two circles link once.
-:::
+Its fibres are circles. Each fibre is $\{ (\lambda z, \lambda w) : |\lambda| = 1 \}$, and @fig:hhgp-opening-fibres at the start of the chapter shows two of them after a stereographic projection to $\mathbb{R}^3$. The two circles are linked once.
 
 ## What homology says
 

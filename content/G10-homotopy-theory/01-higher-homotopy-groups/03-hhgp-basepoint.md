@@ -11,7 +11,7 @@ $$ (\gamma f)(s) = \begin{cases} f(c + 2 (s - c)) & \text{if } m(s) \le \frac12 
 At $m(s) = \frac12$ the point $c + 2(s - c)$ lies in $\partial I^n$, so both lines give $x_1 = \gamma(1)$. On $\partial I^n$ the value is $\gamma(0) = x_0$. So $\gamma f$ is a map $(I^n, \partial I^n) \to (X, x_0)$, as @fig:hhgp-basepoint shows.
 
 ::: figure fig:hhgp-basepoint {fig=g10-hhgp-basepoint width=0.7}
-The map $\gamma f$ for $n = 2$. The inner square carries $f$, shrunk to half its size. On each square ring between the inner square and the boundary the map is constant, with a value on $\gamma$ that runs from $x_1$ on the inner square to $x_0$ on the boundary.
+The map $\gamma f$ for $n = 2$. (a) The inner square carries $f$, shrunk to half its size. On each square ring between the inner square and the boundary the map is constant. (b) The path $\gamma$. The dot of each colour is the value on the ring of that colour, and the values run from $x_1$ on the inner square to $x_0$ on the boundary.
 :::
 
 The next lemma says that each homotopy whose boundary runs back along $\gamma$ does the same as @eq:hhgp-drag.

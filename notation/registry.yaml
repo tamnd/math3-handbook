@@ -19985,6 +19985,9 @@ symbols:
         concept: minkowski-functional
       - scope: F11
         meaning: 'the k-th homotopy group of a pointed type, the set truncation of its k-fold loop type, as \pi_k(A, a)'
+      - scope: G10
+        meaning: 'the n-th homotopy group of a space at a base point, as \pi_n(X, x_0), and the n-th relative homotopy group of a pair, as \pi_n(X, A, x_0)'
+        concept: homotopy-group-of-space
   # F9 Forcing, Chapter 1
   - latex: '\varphi^M'
     meaning: the relativization of a formula \varphi to a class M, with all quantifiers bounded by M
@@ -25531,9 +25534,25 @@ symbols:
     concept: partial-rejection-sampling
     volume: D15
   # G10 Homotopy Theory, Chapter 1
-  - latex: '\pi_{.}(., ., .)'
-    meaning: 'the n-th relative homotopy group of a pair (X, A) at a point x_0 of A, as \pi_n(X, A, x_0)'
-    concept: relative-homotopy-group
+  - latex: 'I^n'
+    meaning: 'the unit cube [0, 1]^n'
+    concept: homotopy-group-of-space
+    volume: G10
+  - latex: '\partial I^n'
+    meaning: 'the boundary of the unit cube I^n'
+    concept: homotopy-group-of-space
+    volume: G10
+  - latex: '\beta_\gamma'
+    meaning: 'the change of base point along a path gamma, an isomorphism of homotopy groups'
+    concept: basepoint-change
+    volume: G10
+  - latex: '\Omega X'
+    meaning: 'the loop space of a based space X'
+    concept: loop-space
+    volume: G10
+  - latex: '\Sigma X'
+    meaning: 'the reduced suspension of a based space X'
+    concept: reduced-suspension
     volume: G10
   - latex: 'J^{.}'
     meaning: 'the closure of the part of the boundary of I^n off the face s_n = 0, as J^{n-1}'

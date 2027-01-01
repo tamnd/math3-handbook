@@ -76,7 +76,7 @@ and $g +_2 f \simeq g +_1 f$ by the first chain. So the group is abelian. For $i
 :::
 
 ::: figure fig:hhgp-commute {fig=g10-hhgp-commute width=0.95}
-Why $f + g \simeq g + f$ for $n = 2$. First shrink $f$ and $g$ into two smaller squares, with $x_0$ on the rest. Then slide $f$ down and $g$ up, move them past each other, and grow them back. Each step is a homotopy of maps of the square that keeps the boundary at $x_0$.
+Why $f + g \simeq g + f$ for $n = 2$. (a) The sum $f + g$. (b) Shrink $f$ and $g$ into two smaller squares, with $x_0$ on the rest. (c) Slide $f$ down and $g$ up. (d) Move them past each other. (e) Move them back to the middle and grow them into $g + f$. Each step is a homotopy of maps of the square that keeps the boundary at $x_0$.
 :::
 
 For $n = 1$ the second coordinate is missing, and $\pi_1$ need not be abelian: the figure eight has a free group on two letters. For $n \ge 2$ we write the group law of $\pi_n$ as a sum.

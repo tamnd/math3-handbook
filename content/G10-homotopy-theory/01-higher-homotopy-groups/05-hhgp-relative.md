@@ -6,10 +6,10 @@ The disc $D^2$ with its boundary circle is the first example. The identity of $D
 
 ## Relative groups
 
-Let $n \ge 1$. We identify $I^{n-1}$ with the face $I^{n-1} \times 0$ of $I^n$, where $s_n = 0$. Let $J^{n-1}$ be the closure of $\partial I^n \setminus I^{n-1}$, so $J^{n-1} = \partial I^{n-1} \times I \cup I^{n-1} \times 1$. For $n = 1$, $I^0$ is the point $0$ and $J^0$ is the point $1$. Let $A \subseteq X$ and $x_0 \in A$. A map of triples $f \colon (I^n, \partial I^n, J^{n-1}) \to (X, A, x_0)$ is a map with $f(\partial I^n) \subseteq A$ and $f(J^{n-1}) = x_0$. A homotopy of such maps is a homotopy through maps of triples.
+Let $n \ge 1$. We identify $I^{n-1}$ with the face $I^{n-1} \times 0$ of $I^n$, where $s_n = 0$. Let $J^{n-1}$ be the closure of $\partial I^n \setminus I^{n-1}$, so $J^{n-1} = \partial I^{n-1} \times I \cup I^{n-1} \times 1$. For $n = 1$, $I^0$ is the point $0$ and $J^0$ is the point $1$. Let $A \subseteq X$ and $x_0 \in A$. A map of triples $f \colon (I^n, \partial I^n, J^{n-1}) \to (X, A, x_0)$ is a map with $f(\partial I^n) \subseteq A$ and $f(J^{n-1}) = x_0$. A homotopy of such maps is a homotopy through maps of triples. @fig:hhgp-relative shows the faces for $n = 2$ and $n = 3$.
 
 ::: figure fig:hhgp-relative {fig=g10-hhgp-relative width=0.85}
-The cube $I^3$ for a relative class in $\pi_3(X, A, x_0)$. The bottom face $I^2 \times 0$ goes into $A$. The other five faces form $J^2$, and they go to the point $x_0$. The square $I^2$ for $\pi_2(X, A, x_0)$ is shown beside it.
+(a) The square $I^2$ for a relative class in $\pi_2(X, A, x_0)$. The bottom edge $I^1 \times 0$ goes into $A$, and the other three edges form $J^1$, which goes to $x_0$. (b) The cube $I^3$ for $\pi_3(X, A, x_0)$. The bottom face $I^2 \times 0$ goes into $A$. The other five faces form $J^2$, and they go to the point $x_0$. Dashed edges lie behind the cube.
 :::
 
 ::: definition def:hhgp-relative (Relative homotopy groups) {lean="none: Mathlib has no relative homotopy groups"}
@@ -44,7 +44,7 @@ The two lines agree at $r = \frac14$. The map $k$ sends $I^n$ into $\partial I^n
 
 Let $i \colon (A, x_0) \to (X, x_0)$ and $j \colon (X, x_0, x_0) \to (X, A, x_0)$ be the inclusions. The boundary map $\partial \colon \pi_n(X, A, x_0) \to \pi_{n-1}(A, x_0)$ restricts a map to the face $I^{n-1}$. The restriction sends $\partial I^{n-1} \subseteq J^{n-1}$ to $x_0$, so it is a map of cubes. For $n = 1$, $\partial [f]$ is the path component of $f(0)$ in $A$. A homotopy of maps of triples restricts to a homotopy in $A$, so $\partial$ is well defined, and for $n \ge 2$ it is a homomorphism, since the sum uses $s_1$.
 
-The last three sets of the sequence below are only pointed sets. A sequence of pointed sets $K \xrightarrow{a} L \xrightarrow{b} M$ is **exact** at $L$ if the image of $a$ is the set of points that $b$ sends to the base point of $M$. For groups this is the usual exactness.
+The last three sets of the sequence below are only pointed sets. A sequence of pointed sets $K \xrightarrow{a} L \xrightarrow{b} M$ is exact at $L$ if the image of $a$ is the set of points that $b$ sends to the base point of $M$. For groups this is the usual exactness.
 
 ::: theorem thm:hhgp-pair-sequence (The exact sequence of a pair) {lean="none: Mathlib has no relative homotopy groups"}
 The sequence

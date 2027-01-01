@@ -49,7 +49,7 @@ The signs $\varepsilon_\sigma$ come from the boundary. Let the face $d_i \sigma$
 
 ::: algorithm alg:hhgp-simplicial-degree (Degree of a simplicial map of spheres)
 1. input: the $n$-simplices of $\mathcal{K}$ and $\mathcal{L}$ as increasing lists of vertices, the vertex map $f$, and an $n$-simplex $\tau$ of $\mathcal{L}$
-2. for $\mathcal{K}$ and for $\mathcal{L}$: put $\varepsilon = 1$ at the first simplex, and give each neighbour across the faces $d_i \sigma = d_j \sigma'$ the sign $\varepsilon_{\sigma'} = -(-1)^{i+j} \varepsilon_\sigma$; stop with an error if a face lies in a number of simplices other than two, if two signs disagree, or if a simplex gets no sign
+2. for $\mathcal{K}$ and for $\mathcal{L}$: put $\varepsilon = 1$ at the first simplex, and give each neighbour across the faces $d_i \sigma = d_j \sigma'$ the sign $\varepsilon_{\sigma'} = -(-1)^{i+j} \varepsilon_\sigma$. Stop with an error if a face does not lie in exactly two simplices, if two signs disagree, or if a simplex gets no sign
 3. $D \leftarrow 0$; for each $n$-simplex $\sigma = [v_0, \ldots, v_n]$ of $\mathcal{K}$: if $f(v_0), \ldots, f(v_n)$ are distinct and their sorted list is $\tau$, add $\varepsilon_\sigma (-1)^N$ to $D$, where $N$ is the number of pairs $i < k$ with $f(v_i) > f(v_k)$
 4. return $\varepsilon_\tau D$
 :::
