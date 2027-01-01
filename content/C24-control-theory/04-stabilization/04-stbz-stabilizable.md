@@ -2,7 +2,7 @@
 title: Stabilizable systems
 ---
 
-Often we do not need every polynomial, only a stable one. Take
+Often we do not need every polynomial, only a Hurwitz one. Take
 $$ A = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix} , \qquad b = \begin{bmatrix} 1 \\ 0 \end{bmatrix} . $$
 This pair is not controllable, and the root $-1$ of @sec:stbz-ackermann stays for every gain. But this root is harmless. The gain $K = (-2, 0)$ gives $A + bK = \operatorname{diag}(-1, -1)$, which is Hurwitz. If the sign of the second diagonal entry were $+1$, the root $1$ would stay instead, and no gain would help.
 
@@ -68,7 +68,7 @@ Then $V_T$ is positive definite, and $K = -B^{\mathsf T} V_T^{-1}$ makes $A + BK
 :::
 
 ::: proof
-The matrix $V_T$ is the Gramian $W_T$ of the pair $(-A, B)$. The columns of $(-A)^k B$ are those of $A^k B$ up to a sign, so $\mathcal{C}(-A, B)$ has the same rank as $\mathcal{C}(A, B)$, namely $n$. By @thm:ctrb-kalman, $V_T$ is invertible. By @eq:ctrb-gramian-form, $v^{\mathsf T} V_T v \ge 0$ for each real $v$, and $v^{\mathsf T} V_T v = 0$ would give $V_T v = 0$ for a symmetric semidefinite matrix. So $V_T$ is positive definite.
+The matrix $V_T$ is the Gramian $W_T$ of the pair $(-A, B)$. The columns of $(-A)^k B$ are those of $A^k B$ up to a sign, so $\mathcal{C}(-A, B)$ has the same rank as $\mathcal{C}(A, B)$, namely $n$. By @thm:ctrb-kalman, $V_T$ is invertible. By @eq:ctrb-gramian-form, $v^{\mathsf T} V_T v \ge 0$ for each real $v$, and $v^{\mathsf T} V_T v = 0$ would give $V_T v = 0$, since $V_T$ is symmetric and positive semidefinite, and then $v = 0$, since $V_T$ is invertible. So $V_T$ is positive definite.
 
 Put $G(s) = e^{-As} B B^{\mathsf T} e^{-A^{\mathsf T} s}$ and $E = G(T)$. Then $G'(s) = -A G(s) - G(s) A^{\mathsf T}$, and integration over $[0, T]$ gives $E - B B^{\mathsf T} = -A V_T - V_T A^{\mathsf T}$, or
 $$ A V_T + V_T A^{\mathsf T} = B B^{\mathsf T} - E . $$

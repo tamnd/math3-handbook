@@ -1,12 +1,12 @@
 ---
 title: Bất đẳng thức ma trận
 source: content/C24-control-theory/04-stabilization/08-stbz-lmi.md
-source_hash: "40c60310"
+source_hash: "abe19320"
 translator: agent
 reviewed_by: ""
 ---
 
-Phép đặt cực điểm chọn các nghiệm trước và tính độ lợi từ chúng. Thay vào đó, mục này mô tả các độ lợi làm ổn định bằng một bất đẳng thức. Bất đẳng thức có một ưu điểm so với một danh sách nghiệm: một nghiệm của bất đẳng thức có thể dùng được cho nhiều hệ cùng một lúc. Trước hết ta xem xét tập các độ lợi làm ổn định.
+Phép đặt cực điểm chọn các nghiệm trước và tính độ lợi từ chúng. Thay vào đó, mục này mô tả các độ lợi làm ổn định bằng một bất đẳng thức. Bất đẳng thức có một ưu điểm so với một danh sách các nghiệm của đa thức đặc trưng: một nghiệm của bất đẳng thức có thể dùng được cho nhiều hệ cùng một lúc. Trước hết ta xem xét tập các độ lợi làm ổn định.
 
 ## Tập các độ lợi làm ổn định
 
@@ -23,7 +23,7 @@ Lấy một cặp điều khiển được với một đầu vào và $n = 2$, 
 - $K_1 = (-\tfrac{9}{10}, -1, -1)$, với $s^3 + s^2 + s + \tfrac{9}{10}$ và $1 \cdot 1 > \tfrac{9}{10}$, và
 - $K_2 = (-\tfrac{89}{10}, -3, -3)$, với $s^3 + 3 s^2 + 3 s + \tfrac{89}{10}$ và $3 \cdot 3 > \tfrac{89}{10}$,
 
-đều làm ổn định. Trung bình của chúng $(-\tfrac{49}{10}, -2, -2)$ cho $s^3 + 2 s^2 + 2 s + \tfrac{49}{10}$, và $2 \cdot 2 < \tfrac{49}{10}$, nên nó không làm ổn định. Do đó một phép tìm kiếm một độ lợi tốt không thể dựa vào tính lồi theo $K$. Một phép đổi ẩn khôi phục lại tính lồi.
+đều làm ổn định. Trung bình của chúng $(-\tfrac{49}{10}, -2, -2)$ cho $s^3 + 2 s^2 + 2 s + \tfrac{49}{10}$, và $2 \cdot 2 < \tfrac{49}{10}$, nên nó không làm ổn định. Do đó việc tìm một độ lợi tốt không thể dựa vào tính lồi theo $K$. Một phép đổi ẩn khôi phục lại tính lồi.
 
 ## Một mô tả lồi
 
@@ -43,7 +43,7 @@ Gọi ma trận đối của ma trận này là $Q$, nên $Q > 0$. Phương trì
 Ngược lại, cho $F = A + BK$ là Hurwitz với một $K$ nào đó. Khi đó $F^{\mathsf T}$ là Hurwitz, và điều kiện 2 của @thm:lyap-equation với $Q = I$ cho một ma trận đối xứng $P > 0$ với $F P + P F^{\mathsf T} = -I$. Với $Y = KP$, phép tính ở trên biến đẳng thức này thành @eq:stbz-lmi.
 :::
 
-Vế trái của @eq:stbz-lmi là afin theo cặp $(P, Y)$. Vậy tập các cặp thỏa @eq:stbz-lmi với $P > 0$ là lồi. Thật vậy, cho $(P_1, Y_1)$ và $(P_2, Y_2)$ thỏa nó, và cho $0 \le \theta \le 1$. Tại $(\theta P_1 + (1 - \theta) P_2, \theta Y_1 + (1 - \theta) Y_2)$, vế trái bằng $\theta$ lần giá trị của nó tại cặp thứ nhất cộng $1 - \theta$ lần giá trị của nó tại cặp thứ hai. Khi đó với mỗi $x \ne 0$, số $x^{\mathsf T} (\cdot) x$ là tổng của hai số hạng không dương, và một trong hai số hạng đó âm. Cùng lập luận đó cho thấy $P$ trộn là xác định dương. Điều kiện @eq:stbz-lmi là một bất đẳng thức ma trận tuyến tính. Một cặp như vậy tồn tại khi và chỉ khi có một $t > 0$ với $P \succeq tI$ và $-(AP + PA^{\mathsf T} + BY + Y^{\mathsf T} B^{\mathsf T}) \succeq tI$. Nếu $(P, Y, t)$ thỏa các điều kiện này, thì $(cP, cY, ct)$ cũng thỏa chúng với mỗi $c > 0$. Vậy một cặp tồn tại khi và chỉ khi giá trị lớn nhất của $t$ dưới các điều kiện này và $t \le 1$ bằng $1$. Bài toán tìm giá trị lớn nhất này là một bài toán quy hoạch nửa xác định ở dạng đối ngẫu của @def:ipm-sdp, với một khối cho mỗi điều kiện, và các phương pháp điểm trong của C4, Chương 9 giải các bài toán như vậy.
+Vế trái của @eq:stbz-lmi là afin theo cặp $(P, Y)$. Vậy tập các cặp thỏa @eq:stbz-lmi với $P > 0$ là lồi. Thật vậy, cho $(P_1, Y_1)$ và $(P_2, Y_2)$ thỏa nó, và cho $0 \le \theta \le 1$. Tại $(\theta P_1 + (1 - \theta) P_2, \theta Y_1 + (1 - \theta) Y_2)$, vế trái bằng $\theta$ lần giá trị của nó tại cặp thứ nhất cộng $1 - \theta$ lần giá trị của nó tại cặp thứ hai. Khi đó với mỗi $x \ne 0$, số $x^{\mathsf T} (\cdot) x$ là tổng của hai số hạng không dương, và một trong hai số hạng đó âm. Cùng lập luận đó cho thấy ma trận $P$ của tổ hợp lồi này là xác định dương. Điều kiện @eq:stbz-lmi là một bất đẳng thức ma trận tuyến tính. Một cặp như vậy tồn tại khi và chỉ khi có một $t > 0$ với $P \succeq tI$ và $-(AP + PA^{\mathsf T} + BY + Y^{\mathsf T} B^{\mathsf T}) \succeq tI$. Nếu $(P, Y, t)$ thỏa các điều kiện này, thì $(cP, cY, ct)$ cũng thỏa chúng với mỗi $c > 0$. Vậy một cặp tồn tại khi và chỉ khi giá trị lớn nhất của $t$ dưới các điều kiện này và $t \le 1$ bằng $1$. Bài toán tìm giá trị lớn nhất này là một bài toán quy hoạch nửa xác định ở dạng đối ngẫu của @def:ipm-sdp, với một khối cho mỗi điều kiện, và các phương pháp điểm trong của C4, Chương 9 giải các bài toán như vậy.
 
 ::: example ex:stbz-lmi-cart
 Lấy chiếc xe không chở tải, $x = (z, z')$ với $z'' = u$, nên $A$ có các hàng $(0, 1)$ và $(0, 0)$ và $B = e_2$. Cho $P$ có các hàng $(1, -\tfrac12)$ và $(-\tfrac12, 1)$, nên $\det P = \tfrac34$, và cho $Y = (-\tfrac12, -2)$. Khi đó $AP$ có các hàng $(-\tfrac12, 1)$ và $(0, 0)$, $BY$ có các hàng $(0, 0)$ và $(-\tfrac12, -2)$, và
@@ -93,7 +93,7 @@ Các hằng số của chứng minh ở đây là tường minh. Các ma trận 
 Chiếc xe với độ lợi $K = (-2, -3)$ từ $z(0) = 1$, $z'(0) = 0$. (a) Các tải không đổi $1$, $2$ và $3$ kg; đường cong nét đứt là tải $2$ kg. (b) Một tải nhảy giữa $1$ kg và $3$ kg sau mỗi giây, với các cận $\pm \sqrt 3 \, e^{-\beta t}$ của @prop:stbz-polytope, trong đó $\beta = (7 - \sqrt{26})/18$.
 :::
 
-Cận trong @fig:stbz-polytope còn xa mới chặt. Giá trị của nó nằm ở chứng minh của nó: một hàm $V$ duy nhất giảm dọc theo mọi chuyển động, bất kể tải làm gì.
+Cận trong @fig:stbz-polytope còn xa mới là tốt nhất có thể. Giá trị của nó nằm ở chứng minh của nó: một hàm $V$ duy nhất giảm dọc theo mọi chuyển động, bất kể tải làm gì.
 
 ## Khi thiếu một giả thiết
 

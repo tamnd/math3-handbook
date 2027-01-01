@@ -22,4 +22,4 @@ Chứng minh của @thm:stbz-ackermann dùng định lý Cayley-Hamilton của A
 
 Các Chương 5 và 7 trong sách của Sontag [@sontag1998] trình bày phép đặt cực điểm, ổn định hóa, các bộ quan sát và phản hồi động, gần với chương này. Sách của Trentelman, Stoorvogel và Hautus [@trentelmanstoorvogelhautus2001] trình bày ổn định hóa và các bộ quan sát bằng các không gian con bất biến.
 
-Trong Mathlib [@mathlib2026], `Matrix.charpoly` là đa thức đặc trưng. `Matrix.aeval_self_charpoly` là định lý Cayley-Hamilton, bước $p(A + bK) = 0$ trong chứng minh của @thm:stbz-ackermann. `Matrix.charpoly_transpose` nói rằng $A^{\mathsf T}$ và $A$ có cùng đa thức đặc trưng; sự kiện này biến các bộ quan sát thành các độ lợi. `Matrix.PosDef` là điều kiện $P > 0$ của @prop:stbz-lmi.
+Trong Mathlib [@mathlib2026], `Matrix.charpoly` là đa thức đặc trưng. `Matrix.aeval_self_charpoly` là định lý Cayley-Hamilton, bước $p(A + bK) = 0$ trong chứng minh của @thm:stbz-ackermann. `Matrix.charpoly_transpose` nói rằng $A^{\mathsf T}$ và $A$ có cùng đa thức đặc trưng; điều này biến các bộ quan sát thành các độ lợi. `Matrix.PosDef` là điều kiện $P > 0$ của @prop:stbz-lmi.

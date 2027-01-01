@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với một đầu vào, độ lợi đặt các nghiệm là duy nhất. Với hai đầu vào, số độ lợi nhiều hơn số hệ số, và công thức Ackermann không áp dụng trực tiếp được. Một trường hợp nhỏ chỉ ra lối thoát. Cho $A = 0$ và $B = I$ trong $\mathbb{R}^{2 \times 2}$, sao cho $x_1' = u_1$ và $x_2' = u_2$. Nếu ta chỉ dùng đầu vào thứ nhất, cặp $(A, e_1)$ không điều khiển được. Nhưng nếu trước hết ta đưa $x_1$ vào đầu vào thứ hai, $u_2 = x_1 + \dots$, thì đầu vào thứ nhất tới được $x_2$ qua $x_1$, và một đầu vào là đủ.
+Với một đầu vào, độ lợi đặt các nghiệm là duy nhất. Với hai đầu vào, số độ lợi nhiều hơn số hệ số, và công thức Ackermann không áp dụng trực tiếp được. Một trường hợp nhỏ chỉ ra lối thoát. Cho $A = 0$ và $B = I$ trong $\mathbb{R}^{2 \times 2}$, tức là $x_1' = u_1$ và $x_2' = u_2$. Nếu ta chỉ dùng đầu vào thứ nhất, cặp $(A, e_1)$ không điều khiển được. Nhưng nếu trước hết ta đưa $x_1$ vào đầu vào thứ hai, $u_2 = x_1 + \dots$, thì đầu vào thứ nhất tới được $x_2$ qua $x_1$, và một đầu vào là đủ.
 
 ## Bổ đề Heymann
 
@@ -70,7 +70,7 @@ Mọi vòng kín đều giữ nghiệm $1$, và không độ lợi nào làm h�
 
 ## Cái giá của các nghiệm nhanh
 
-Định lý cho phép ta đặt các nghiệm xa về bên trái bao nhiêu tùy ý. Các độ lợi phải trả giá cho điều này. Với cây chổi trên chiếc xe và nghiệm $-a$ bốn lần, @eq:stbz-cart-poly cho $k_1 = a^4 / \lambda^2$, và các độ lợi khác cũng tăng:
+Định lý cho phép ta đặt các nghiệm xa về bên trái bao nhiêu tùy ý. Các độ lợi phải trả giá cho điều này. Với cây chổi trên chiếc xe và nghiệm bội bốn $-a$, @eq:stbz-cart-poly cho $k_1 = a^4 / \lambda^2$, và các độ lợi khác cũng tăng:
 
 | $a$ | $k_1$ | $k_2$ | $k_3$ | $k_4$ |
 |---|---|---|---|---|

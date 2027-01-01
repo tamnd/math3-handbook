@@ -1,12 +1,12 @@
 ---
 title: Các hệ ổn định hóa được
 source: content/C24-control-theory/04-stabilization/04-stbz-stabilizable.md
-source_hash: "fcd1c5a0"
+source_hash: "80d295f8"
 translator: agent
 reviewed_by: ""
 ---
 
-Thường thì ta không cần mọi đa thức, chỉ cần một đa thức ổn định. Lấy
+Thường thì ta không cần mọi đa thức, chỉ cần một đa thức Hurwitz. Lấy
 $$ A = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix} , \qquad b = \begin{bmatrix} 1 \\ 0 \end{bmatrix} . $$
 Cặp này không điều khiển được, và nghiệm $-1$ của @sec:stbz-ackermann ở yên chỗ cũ với mọi độ lợi. Nhưng nghiệm này vô hại. Độ lợi $K = (-2, 0)$ cho $A + bK = \operatorname{diag}(-1, -1)$, là một ma trận Hurwitz. Nếu dấu của phần tử thứ hai trên đường chéo là $+1$, thì nghiệm $1$ sẽ ở yên thay vào đó, và không độ lợi nào giúp được.
 
@@ -48,14 +48,14 @@ Vậy $e^{-\lambda t} h(t)$ liên tục tuyệt đối với đạo hàm bằng 
 
 (b) kéo theo (c). Nếu $r = n$, khối $A_{22}$ có cỡ $0$. Trong trường hợp còn lại, cho $\mu$ là một trị riêng của $A_{22}$. Theo câu thứ nhất của @thm:ctrb-hautus, hạng của $[\mu I - A, B]$ nhỏ hơn $n$, nên (b) cho $\operatorname{Re} \mu < 0$. Vậy $A_{22}$ là Hurwitz.
 
-(c) kéo theo (a). Cho $S$ cho @eq:ctrb-decomposition, với $(A_{11}, B_1)$ điều khiển được và có cỡ $r$. Nếu $r = 0$, thì $B = 0$ và $A = A_{22}$ là Hurwitz, nên $K = 0$ dùng được. Nếu $r \ge 1$, thì @thm:stbz-pole-placement cho một $K_1$ thực với $\chi_{A_{11} + B_1 K_1} = (s + 1)^r$. Đặt $K = [K_1, 0] S^{-1}$. Khi đó $KS = [K_1, 0]$, và
+(c) kéo theo (a). Cho $S$ là ma trận cho @eq:ctrb-decomposition, với $(A_{11}, B_1)$ điều khiển được và có cỡ $r$. Nếu $r = 0$, thì $B = 0$ và $A = A_{22}$ là Hurwitz, nên $K = 0$ dùng được. Nếu $r \ge 1$, thì @thm:stbz-pole-placement cho một $K_1$ thực với $\chi_{A_{11} + B_1 K_1} = (s + 1)^r$. Đặt $K = [K_1, 0] S^{-1}$. Khi đó $KS = [K_1, 0]$, và
 $$ S^{-1} (A + BK) S = \begin{bmatrix} A_{11} + B_1 K_1 & A_{12} \\ 0 & A_{22} \end{bmatrix} . $$
 Các trị riêng của nó là $-1$ và các trị riêng của $A_{22}$, nếu có. Tất cả đều có phần thực âm, nên $A + BK$ là Hurwitz.
 :::
 
 Vectơ $q$ trong chứng minh là phức, nhưng điểm xuất phát $x^0$ và độ lợi $K$ là thực, đúng như phải thế.
 
-::: example ex:stbz-stabilizable-test (Một phép thử bằng tay)
+::: example ex:stbz-stabilizable-test (Áp dụng tiêu chuẩn bằng tay)
 Cho
 $$ A = \begin{bmatrix} 1 & 1 \\ 0 & -2 \end{bmatrix} , \qquad b = \begin{bmatrix} 1 \\ 0 \end{bmatrix} . $$
 Với $\lambda = 1$, ma trận $[\lambda I - A, b]$ có các hàng $(0, -1, 1)$ và $(0, 3, 0)$, có hạng $2$. Với mọi $\lambda$ khác có $\operatorname{Re} \lambda \ge 0$, hai cột đầu đã độc lập, vì $\det(\lambda I - A) = (\lambda - 1)(\lambda + 2) \ne 0$. Vậy cặp này ổn định hóa được theo (b). Ở đây $Ab = b$, nên $\mathcal{C}(A, b)$ có hạng $1$, và cặp này không điều khiển được. Với $K = (k_1, k_2)$ ta được $\det(sI - A - bK) = (s - 1 - k_1)(s + 2)$, và $k_1 = -3$ cho nghiệm kép $-2$.
@@ -72,7 +72,7 @@ Khi đó $V_T$ xác định dương, và $K = -B^{\mathsf T} V_T^{-1}$ làm $A +
 :::
 
 ::: proof
-Ma trận $V_T$ là ma trận Gram $W_T$ của cặp $(-A, B)$. Các cột của $(-A)^k B$ là các cột của $A^k B$ sai khác một dấu, nên $\mathcal{C}(-A, B)$ có cùng hạng với $\mathcal{C}(A, B)$, cụ thể là $n$. Theo @thm:ctrb-kalman, $V_T$ khả nghịch. Theo @eq:ctrb-gramian-form, $v^{\mathsf T} V_T v \ge 0$ với mỗi $v$ thực, và $v^{\mathsf T} V_T v = 0$ sẽ cho $V_T v = 0$ với một ma trận đối xứng nửa xác định. Vậy $V_T$ xác định dương.
+Ma trận $V_T$ là ma trận Gram $W_T$ của cặp $(-A, B)$. Các cột của $(-A)^k B$ là các cột của $A^k B$ sai khác một dấu, nên $\mathcal{C}(-A, B)$ có cùng hạng với $\mathcal{C}(A, B)$, cụ thể là $n$. Theo @thm:ctrb-kalman, $V_T$ khả nghịch. Theo @eq:ctrb-gramian-form, $v^{\mathsf T} V_T v \ge 0$ với mỗi $v$ thực, và $v^{\mathsf T} V_T v = 0$ sẽ cho $V_T v = 0$, vì $V_T$ đối xứng và nửa xác định dương, rồi cho $v = 0$, vì $V_T$ khả nghịch. Vậy $V_T$ xác định dương.
 
 Đặt $G(s) = e^{-As} B B^{\mathsf T} e^{-A^{\mathsf T} s}$ và $E = G(T)$. Khi đó $G'(s) = -A G(s) - G(s) A^{\mathsf T}$, và lấy tích phân trên $[0, T]$ cho $E - B B^{\mathsf T} = -A V_T - V_T A^{\mathsf T}$, tức là
 $$ A V_T + V_T A^{\mathsf T} = B B^{\mathsf T} - E . $$

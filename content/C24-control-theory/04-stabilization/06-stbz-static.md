@@ -40,7 +40,7 @@ Let $m = p = 1$, with a column $b \in \mathbb{R}^n$, a row $c \in \mathbb{R}^{1 
 $$ p_j(s) = s^n + a_1(j) s^{n - 1} + \dots + a_n(j) , $$
 where each $a_k$ is a real polynomial in $j$. The leading coefficient is $1$ for every $j$, since only the product of the diagonal entries contains $s^n$, and it contains $s^n$ with the coefficient $1$.
 
-::: proposition prop:stbz-intervals (The stable gains of one loop) {lean="none: no Lean tie is planned"}
+::: proposition prop:stbz-intervals (The stabilizing gains of one loop) {lean="none: no Lean tie is planned"}
 The set $S = \{ j \in \mathbb{R} : A + jbc \text{ is a Hurwitz matrix} \}$ is the union of finitely many disjoint open intervals. The set $S$ can be empty, and an interval can be unbounded.
 :::
 

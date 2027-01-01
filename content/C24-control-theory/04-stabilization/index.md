@@ -8,7 +8,7 @@ Chapter 2 asked which states a control can reach, and Chapter 3 asked what an ou
 The cart at the position $z$ on its rail, with the speed $z'$ and the acceleration $u$. The broom of length $\ell$ turns about an axis on the cart, and $\theta$ is its angle from the vertical, with the rate $\theta'$.
 :::
 
-The chapter first places the roots for one input with the formula of Ackermann, and then for several inputs with the lemma of Heymann. Then it shows that a law $u = Kx$ makes the closed loop stable exactly when the part of the system that the control cannot reach is stable by itself. When only an output is measured, an observer builds an estimate of the state, and the closed loop with the estimate has the roots of both parts. A law that uses only the present output can fail. The chapter ends with nonlinear systems, with integral action against a constant disturbance, and with one gain for a family of systems.
+The chapter first places the roots for one input with the formula of Ackermann, and then for several inputs with the lemma of Heymann. Then it shows that some law $u = Kx$ makes the closed loop stable exactly when the part of the system that the control cannot reach is stable by itself. When only an output is measured, an observer builds an estimate of the state, and the closed loop with the estimate has the roots of both parts. A law that uses only the present output can fail. The chapter ends with nonlinear systems, with integral action against a constant disturbance, and with one gain for a family of systems.
 
 ## Goals
 

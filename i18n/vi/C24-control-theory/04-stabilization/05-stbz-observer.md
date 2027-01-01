@@ -14,7 +14,7 @@ với $C \in \mathbb{R}^{p \times n}$.
 
 Cho $L \in \mathbb{R}^{n \times p}$. **Bộ quan sát Luenberger** của @eq:stbz-plant với độ lợi $L$ là hệ
 $$ \hat x' = A \hat x + Bu + L (y - C \hat x) , $$ {#eq:stbz-observer}
-được điều khiển bởi điều khiển đã biết $u$ và đầu ra đo được $y$. Trạng thái $\hat x$ của nó là ước lượng. Sai số ước lượng $e = x - \hat x$ thỏa
+nhận đầu vào là điều khiển đã biết $u$ và đầu ra đo được $y$. Trạng thái $\hat x$ của nó là ước lượng. Sai số ước lượng $e = x - \hat x$ thỏa
 $$ e' = Ax + Bu - A \hat x - Bu - L (Cx - C \hat x) = (A - LC) e , $$
 với mọi điều khiển. Điều khiển bị triệt tiêu, nên sai số ước lượng tuân theo một phương trình tuyến tính riêng của nó.
 
@@ -39,7 +39,7 @@ $$ \det(sI - M) = \det(sI - A - BK) \cdot \det(sI - A + LC) . $$
 Vậy $2n$ trị riêng của $M$ là các trị riêng của $A + BK$ cùng với các trị riêng của $A - LC$, mỗi trị riêng với bội của nó. Đặc biệt, $M$ là Hurwitz khi và chỉ khi cả $A + BK$ và $A - LC$ đều là Hurwitz.
 :::
 
-Phát biểu này là **nguyên lý tách**. Ta có thể chọn độ lợi $K$ như thể toàn bộ trạng thái được đo, và chọn độ lợi $L$ như thể không có điều khiển. Hai lựa chọn không làm nhiễu lẫn nhau.
+Phát biểu này là **nguyên lý tách**. Ta có thể chọn độ lợi $K$ như thể toàn bộ trạng thái được đo, và chọn độ lợi $L$ như thể không có điều khiển. Hai lựa chọn không ảnh hưởng tới nhau.
 
 ::: proof
 Đổi tọa độ sang $(x, e)$ với $e = x - \hat x$. Ma trận
@@ -96,7 +96,7 @@ Có một bộ điều khiển @eq:stbz-controller với một số chiều $q \
 
 Cặp $(A, B)$ ổn định hóa được. Cho $N$ là Hurwitz và $x^0 \in \mathbb{R}^n$. Cho $(x(t), z(t))$ là nghiệm của vòng kín xuất phát từ $(x^0, 0)$, và đặt $u(t) = H z(t) + J C x(t)$. Điều khiển này liên tục, nên nó chấp nhận được, và $x' = Ax + Bu$ với $x(0) = x^0$. Vì $N$ là Hurwitz, $(x(t), z(t)) \to 0$ theo @cor:jor-stability. Vậy điều kiện (d) của @thm:stbz-stabilizable đúng, và $(A, B)$ ổn định hóa được.
 
-Cặp $(C, A)$ phát hiện được. Cho $x$ là nghiệm của $x' = Ax$ với $C x(t) = 0$ với mọi $t \ge 0$, và đặt $z(t) = 0$. Khi đó $x' = Ax = (A + BJC) x + BH z$, vì $Cx = 0$, và $z' = 0 = GCx + Fz$. Vậy $(x, z)$ là nghiệm của vòng kín, và nó tiến tới $0$ vì $N$ là Hurwitz. Vậy $x(t) \to 0$, và $(C, A)$ phát hiện được theo @def:obsv-detectable.
+Cặp $(C, A)$ phát hiện được. Cho $x$ là nghiệm của $x' = Ax$ sao cho $C x(t) = 0$ với mọi $t \ge 0$, và đặt $z(t) = 0$. Khi đó $x' = Ax = (A + BJC) x + BH z$, vì $Cx = 0$, và $z' = 0 = GCx + Fz$. Vậy $(x, z)$ là nghiệm của vòng kín, và nó tiến tới $0$ vì $N$ là Hurwitz. Vậy $x(t) \to 0$, và $(C, A)$ phát hiện được theo @def:obsv-detectable.
 :::
 
 Với bộ tích phân kép và $y = x_1$, bộ điều khiển của chứng minh có $F = A + bK - LC$ với các hàng $(-4, 1)$ và $(-5, -2)$, $G = (4, 4)$, $H = (-1, -2)$ và $J = 0$.
@@ -108,5 +108,5 @@ Cho máy quay chỉ nhìn thấy tốc độ, $y = x_2$, như trong @ex:obsv-spe
 ::: check chk:stbz-observer
 1. Với bộ tích phân kép và $y = x_1$, tìm $L$ sao cho $A - LC$ có nghiệm kép $-3$.
 2. Trong @ex:stbz-separation-double, lấy $\hat x(0) = x(0)$. Chỉ ra rằng $\hat x(t) = x(t)$ với mọi $t$, và khi đó $u = Kx$.
-3. Vì sao chứng minh tính cần của tính phát hiện được dùng điểm xuất phát $z(0) = 0$ của bộ điều khiển?
+3. Vì sao chứng minh rằng tính phát hiện được là cần thiết dùng điểm xuất phát $z(0) = 0$ của bộ điều khiển?
 :::

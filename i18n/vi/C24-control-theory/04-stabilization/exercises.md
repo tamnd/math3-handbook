@@ -61,7 +61,7 @@ Tìm $A$, $B$, $K_1$ và $K_2$ với $n = 2$ sao cho $A + BK_1$ và $A + BK_2$ l
 ::: exercise exr:stbz-discrete {level=3}
 Cho $x_{k+1} = A x_k + b u_k$ với $(A, b)$ điều khiển được.
 
-1. Chỉ ra rằng $x_k \to 0$ với mỗi điểm xuất phát dưới $u_k = K x_k$ khi và chỉ khi mọi trị riêng của $A + bK$ nằm trong đĩa đơn vị mở, và rằng một $K$ như vậy tồn tại.
+1. Chỉ ra rằng với luật điều khiển $u_k = K x_k$, $x_k \to 0$ với mỗi điểm xuất phát khi và chỉ khi mọi trị riêng của $A + bK$ nằm trong đĩa đơn vị mở, và rằng một $K$ như vậy tồn tại.
 2. Chỉ ra rằng $K$ của @eq:stbz-ackermann với $p(s) = s^n$ đưa mỗi trạng thái về $0$ sau $n$ bước.
 3. Tìm $K$ này với $A = \begin{bmatrix} 1 & 1 \\ 0 & 1 \end{bmatrix}$ và $b = (\tfrac12, 1)$.
 :::

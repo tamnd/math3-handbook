@@ -13,7 +13,7 @@ reviewed_by: ""
 - Một bộ quan sát với $A - LC$ là Hurwitz tồn tại khi và chỉ khi cặp phát hiện được (@prop:stbz-observer). Với luật điều khiển $u = K \hat x$, vòng kín có các trị riêng của $A + BK$ và của $A - LC$ (@thm:stbz-separation). Một bộ điều khiển động tồn tại khi và chỉ khi đối tượng điều khiển ổn định hóa được và phát hiện được (@thm:stbz-output-feedback).
 - Không luật điều khiển tĩnh liên tục $u = g(x)$ nào làm bộ tích phân kép ổn định tiệm cận (@prop:stbz-static-fails). Với một đầu vào và một đầu ra, các độ lợi tĩnh làm ổn định tạo thành hữu hạn khoảng mở (@prop:stbz-intervals).
 - Một phần tuyến tính Hurwitz cho tính ổn định tiệm cận địa phương, và một trị riêng không điều khiển được có phần thực dương làm mọi luật điều khiển lớp $C^1$ thất bại (@thm:stbz-linearization). Tác động tích phân khử một sai số hằng khi điều kiện hạng @eq:stbz-integral-rank đúng (@thm:stbz-integral-action).
-- Các độ lợi làm ổn định không nhất thiết tạo thành một tập lồi, nhưng các cặp $(P, Y)$ của @eq:stbz-lmi thì có (@prop:stbz-lmi). Một nghiệm chung cho các đỉnh của một đa diện lồi các đối tượng điều khiển cho một độ lợi chung cho mọi đối tượng điều khiển trong bao lồi, ngay cả khi đối tượng điều khiển thay đổi theo thời gian (@prop:stbz-polytope).
+- Các độ lợi làm ổn định không nhất thiết tạo thành một tập lồi, nhưng các cặp $(P, Y)$ của @eq:stbz-lmi thì tạo thành một tập lồi (@prop:stbz-lmi). Một nghiệm chung cho các đỉnh của một đa diện lồi các đối tượng điều khiển cho một độ lợi chung cho mọi đối tượng điều khiển trong bao lồi, ngay cả khi đối tượng điều khiển thay đổi theo thời gian (@prop:stbz-polytope).
 
 ## Ký hiệu
 

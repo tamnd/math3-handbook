@@ -16,12 +16,12 @@ reviewed_by: ""
 ::: answer chk:stbz-ackermann
 1. Bằng tay, $s^2 - k_2 s - k_1 = s^2 + 2 s + 2$ cho $K = (-2, -2)$. Theo công thức, $\mathcal{C}(A, b)$ có các hàng $(0, 1)$ và $(1, 0)$, nên $e_2^{\mathsf T} \mathcal{C}(A, b)^{-1} = (1, 0)$. Ngoài ra $p(A) = A^2 + 2A + 2I$ có các hàng $(2, 2)$ và $(0, 2)$, nên $K = -(2, 2)$.
 2. $3 + 2K = -5$, nên $K = -4$.
-3. Chứng minh chỉ dùng dạng điều khiển được và định lý Cayley-Hamilton. Không cái nào dùng đến các nghiệm của $p$, nên các nghiệm này có thể nằm ở bất kỳ đâu và có thể lặp lại.
+3. Chứng minh chỉ dùng dạng điều khiển được và định lý Cayley-Hamilton. Cả hai đều không dùng đến các nghiệm của $p$, nên các nghiệm này có thể nằm ở bất kỳ đâu và có thể lặp lại.
 :::
 
 ::: answer chk:stbz-pole-placement
 1. $F = \begin{bmatrix} 0 & 0 \\ 1 & 0 \end{bmatrix}$ dùng được: $I + F$ có các hàng $(1, 0)$ và $(1, 1)$, nên $[e_1, (I + F) e_1]$ có các cột $(1, 0)$ và $(1, 1)$ và định thức $1$.
-2. Nghiệm $-1$ không điều khiển được và ở yên chỗ cũ. Các đa thức đó là các đa thức có $p(-1) = 0$, tức là $(s + 1)(s - c)$ với $c$ thực.
+2. Nghiệm $-1$ không điều khiển được và không thay đổi. Các đa thức đó là các đa thức có $p(-1) = 0$, tức là $(s + 1)(s - c)$ với $c$ thực.
 3. Ma trận $A + BK$ thực, nên đa thức đặc trưng của nó có hệ số thực.
 :::
 
@@ -86,7 +86,7 @@ và đây là $s^3 + 3 s^2 + 3 s + 1 = (s + 1)^3$.
 :::
 
 ::: solution exr:stbz-many-gains
-Ở đây $A + BK = K$, và $\det(sI - K) = s^2 - (\operatorname{tr} K) s + \det K$. Viết $K = \begin{bmatrix} a & b \\ c & -2 - a \end{bmatrix}$. Khi đó $\det K = 1$ có nghĩa là $(a + 1)^2 + bc = 0$. Đây là một mặt theo ba số $a$, $b$, $c$, nên có vô số độ lợi.
+Ở đây $A + BK = K$, và $\det(sI - K) = s^2 - (\operatorname{tr} K) s + \det K$. Viết $K = \begin{bmatrix} a & b \\ c & -2 - a \end{bmatrix}$. Khi đó $\det K = 1$ có nghĩa là $(a + 1)^2 + bc = 0$. Đây là một mặt trong không gian của ba số $a$, $b$, $c$, nên có vô số độ lợi.
 
 Cả hai ma trận đều có $a = -1$ và $bc = 0$. Ma trận $-I$ chỉ đồng dạng với chính nó, và ma trận thứ hai khác $-I$. Vậy hai vòng kín không đồng dạng, mặc dù chúng có cùng đa thức.
 :::
@@ -122,7 +122,7 @@ Theo @eq:stbz-cart-poly và $(s + a)^4 = s^4 + 4a s^3 + 6a^2 s^2 + 4a^3 s + a^4$
 | --- | --- | --- | --- | --- | --- |
 | $\max \lvert u \rvert$ | $1.5912$ | $3.5441$ | $7.2067$ | $13.1906$ | $22.3520$ |
 
-Với $a$ lớn, giá trị này tăng như $0.1 \, a^4 / \lambda^2$. Khoảng cách lớn nhất của chiếc xe tới $0$ co lại, từ $0.994$ m với $a = 1$ xuống $0.186$ m với $a = 5$.
+Với $a$ lớn, giá trị này tăng như $0.1 \, a^4 / \lambda^2$. Khoảng cách lớn nhất của chiếc xe tới $0$ giảm, từ $0.994$ m với $a = 1$ xuống $0.186$ m với $a = 5$.
 :::
 
 ::: solution exr:stbz-cubic-input
@@ -140,7 +140,7 @@ Với một đầu vào và $n = 2$, tập các độ lợi làm ổn định l�
 :::
 
 ::: solution exr:stbz-discrete
-1. Ở đây $x_k = F^k x_0$ với $F = A + bK$. Nếu $F$ có một trị riêng $\mu$ với $|\mu| \ge 1$ và một vectơ riêng $v$, thì $F^k v = \mu^k v$ không tiến tới $0$. Vậy $F^k \operatorname{Re} v$ hoặc $F^k \operatorname{Im} v$ không tiến tới $0$. Nếu mọi $|\mu| < 1$, viết $F = S J S^{-1}$ ở dạng Jordan. Các phần tử của $J^k$ là $\binom{k}{j} \mu^{k-j}$, và chúng tiến tới $0$. Một $K$ có mọi trị riêng nằm trong đĩa tồn tại theo @thm:stbz-pole-placement, mà chứng minh hoàn toàn là đại số.
+1. Ở đây $x_k = F^k x_0$ với $F = A + bK$. Nếu $F$ có một trị riêng $\mu$ với $|\mu| \ge 1$ và một vectơ riêng $v$, thì $F^k v = \mu^k v$ không tiến tới $0$. Vậy $F^k \operatorname{Re} v$ hoặc $F^k \operatorname{Im} v$ không tiến tới $0$. Nếu mọi $|\mu| < 1$, viết $F = S J S^{-1}$ ở dạng Jordan. Các phần tử của $J^k$ là $\binom{k}{j} \mu^{k-j}$, và chúng tiến tới $0$. Một $K$ có mọi trị riêng nằm trong đĩa tồn tại theo @thm:stbz-pole-placement; chứng minh của định lý này hoàn toàn là đại số.
 2. Khi đó $\chi_F(s) = s^n$, nên $F^n = 0$ theo định lý Cayley-Hamilton, và $x_n = F^n x_0 = 0$.
 3. $\mathcal{C}(A, b)$ có các cột $(\tfrac12, 1)$ và $(\tfrac32, 1)$, với định thức $-1$, và $e_2^{\mathsf T} \mathcal{C}(A, b)^{-1} = (1, -\tfrac12)$. Với $p(A) = A^2$, có các hàng $(1, 2)$ và $(0, 1)$, ta được $K = -(1, \tfrac32)$. Khi đó $A + bK$ có các hàng $(\tfrac12, \tfrac14)$ và $(-1, -\tfrac12)$, và bình phương của nó bằng $0$.
 :::

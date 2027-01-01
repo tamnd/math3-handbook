@@ -31,20 +31,20 @@ $$ 0 = p(F) = \sum_{k=0}^{n} p_{n-k} F^k = p(A) + \sum_{i=0}^{n-1} A^i b \, R_i 
 trong đó mỗi $R_i$ là một hàng gom các số hạng có $A^i b$ đứng trước. Lũy thừa $A^{n-1} b$ chỉ xuất hiện khi $k = n$ và $j = 0$, nên $R_{n-1} = p_0 K = K$. Ở dạng ma trận, $p(A) = -\mathcal{C}(A, b) R$, trong đó $R$ có các hàng $R_0, \dots, R_{n-1}$. Ma trận $\mathcal{C}(A, b)$ khả nghịch theo @thm:ctrb-kalman, nên $\mathcal{C}(A, b)^{-1} p(A) = -R$, và hàng cuối của nó là $-K$. Đây là @eq:stbz-ackermann.
 :::
 
-Với $n = 1$, cặp là $(a, b)$ với $b \ne 0$, và $p(s) = s + p_1$. Khi đó $\mathcal{C}(a, b) = b$ và @eq:stbz-ackermann cho $K = -(a + p_1) / b$, sao cho $a + bK = -p_1$, đúng như phải thế.
+Với $n = 1$, cặp là $(a, b)$ với $b \ne 0$, và $p(s) = s + p_1$. Khi đó $\mathcal{C}(a, b) = b$ và @eq:stbz-ackermann cho $K = -(a + p_1) / b$, nên $a + bK = -p_1$, đúng như phải thế.
 
 ::: example ex:stbz-double-integrator (Bộ tích phân kép)
-Cho $x_1' = x_2$, $x_2' = u$, sao cho
+Cho $x_1' = x_2$, $x_2' = u$, tức là
 $$ A = \begin{bmatrix} 0 & 1 \\ 0 & 0 \end{bmatrix} , \qquad b = \begin{bmatrix} 0 \\ 1 \end{bmatrix} . $$
 Với $K = (k_1, k_2)$, ma trận $A + bK$ có các hàng $(0, 1)$ và $(k_1, k_2)$, nên $\det(sI - A - bK) = s^2 - k_2 s - k_1$. Với nghiệm kép $-1$ ta cần $p(s) = s^2 + 2s + 1$. Tính bằng tay, $k_1 = -1$ và $k_2 = -2$. Theo công thức, $\mathcal{C}(A, b) = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$ là nghịch đảo của chính nó, hàng cuối của nó là $(1, 0)$, và
 $$ p(A) = A^2 + 2A + I = \begin{bmatrix} 1 & 2 \\ 0 & 1 \end{bmatrix} , \qquad K = -(1, 0) \, p(A) = (-1, -2) . $$
 Vậy luật điều khiển là $u = -x_1 - 2 x_2$.
 :::
 
-Với cây chổi trên chiếc xe, @eq:stbz-ackermann cho hai hàng độ lợi của @ex:stbz-cart-gains, và chương trình của chương này kiểm tra điều này bằng số hữu tỉ. Cách chọn thứ ba có các nghiệm phức theo một cặp: $(s^2 + 4s + 8)^2$ có các nghiệm $-2 \pm 2i$, mỗi nghiệm hai lần, và @eq:stbz-cart-poly cho $k_1 = k_2 = 64 / 9.81 = 6.524$, $k_3 = 48.334$ và $k_4 = 14.524$. @fig:stbz-poles so sánh ba cách chọn.
+Với cây chổi trên chiếc xe, @eq:stbz-ackermann cho hai hàng độ lợi của @ex:stbz-cart-gains, và chương trình của chương này kiểm tra điều này bằng số hữu tỉ. Cách chọn thứ ba có các nghiệm phức theo một cặp: $(s^2 + 4s + 8)^2$ có các nghiệm $-2 \pm 2i$, mỗi nghiệm là nghiệm kép, và @eq:stbz-cart-poly cho $k_1 = k_2 = 64 / 9.81 = 6.524$, $k_3 = 48.334$ và $k_4 = 14.524$. @fig:stbz-poles so sánh ba cách chọn.
 
 ::: figure fig:stbz-poles {fig=c24-stbz-poles width=0.95}
-Cây chổi trên chiếc xe từ $\theta(0) = 0.1$ rad, với chiếc xe đứng yên tại $z = 0$. (a) Các nghiệm của vòng kín: chấm đen cho $-1, -1, -2, -2$, vòng tròn cho $-2 \pm 2i$ và chấm màu nhấn cho $-3$; một số nhỏ cho biết bội. Vòng hở có các nghiệm $0$, $0$ và $\pm 3.132$, không được vẽ. (b) Điều khiển $u(t)$ của ba luật điều khiển, ghi theo các nghiệm của chúng. Các nghiệm nhanh hơn cần một cú đẩy lớn hơn lúc đầu.
+Cây chổi trên chiếc xe từ $\theta(0) = 0.1$ rad, với chiếc xe đứng yên tại $z = 0$. (a) Các nghiệm của vòng kín: chấm đen cho $-1, -1, -2, -2$, vòng tròn cho $-2 \pm 2i$ và chấm màu nhấn cho $-3$; một số nhỏ cho biết bội của nghiệm. Vòng hở có các nghiệm $0$, $0$ và $\pm 3.132$, không được vẽ. (b) Điều khiển $u(t)$ của ba luật điều khiển, ghi theo các nghiệm của chúng. Các nghiệm nhanh hơn cần một cú đẩy lớn hơn lúc đầu.
 :::
 
 ```go file=examples/C24/stabilize/stabilize.go region=ackermann

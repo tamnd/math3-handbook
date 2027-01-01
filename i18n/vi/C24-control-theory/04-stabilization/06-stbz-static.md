@@ -1,7 +1,7 @@
 ---
 title: Không có bộ nhớ
 source: content/C24-control-theory/04-stabilization/06-stbz-static.md
-source_hash: "960c4b5b"
+source_hash: "8beb7a33"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ $$ u = Jy , \qquad J \in \mathbb{R}^{m \times p} . $$ {#eq:stbz-static}
 
 ## Lại là bộ tích phân kép
 
-Lấy $x_1' = x_2$, $x_2' = u$ với $y = x_1$, như trong Mục 4.5. Luật điều khiển tĩnh $u = j x_1$ với một số $j$ cho $x_1'' = j x_1$ và đa thức đặc trưng $s^2 - j$. Các nghiệm của đa thức này là $\pm \sqrt j$ khi $j > 0$, $\pm i \sqrt{-j}$ khi $j < 0$, và $0$ hai lần khi $j = 0$. Trong không trường hợp nào cả hai nghiệm đều có phần thực âm. Bộ điều khiển của @ex:stbz-separation-double có một trạng thái với số chiều $2$, và nó dùng được. Vậy ở đây bộ nhớ của bộ điều khiển là cần thiết. Một luật điều khiển tĩnh phi tuyến cũng không giúp được.
+Lấy $x_1' = x_2$, $x_2' = u$ với $y = x_1$, như trong Mục 4.5. Luật điều khiển tĩnh $u = j x_1$ với một số $j$ cho $x_1'' = j x_1$ và đa thức đặc trưng $s^2 - j$. Các nghiệm của đa thức này là $\pm \sqrt j$ khi $j > 0$, $\pm i \sqrt{-j}$ khi $j < 0$, và nghiệm kép $0$ khi $j = 0$. Không có trường hợp nào mà cả hai nghiệm đều có phần thực âm. Bộ điều khiển của @ex:stbz-separation-double có một trạng thái với số chiều $2$, và nó dùng được. Vậy ở đây bộ nhớ của bộ điều khiển là cần thiết. Một luật điều khiển tĩnh phi tuyến cũng không giúp được.
 
 ::: proposition prop:stbz-static-fails (Không có luật điều khiển tĩnh cho bộ tích phân kép) {lean="none: chưa có kế hoạch gắn với Lean"}
 Cho $g \colon \mathbb{R} \to \mathbb{R}$ liên tục với $g(0) = 0$, và lấy vòng kín của $x'' = u$ với luật điều khiển $u = g(x)$:
@@ -44,7 +44,7 @@ Cho $m = p = 1$, với một cột $b \in \mathbb{R}^n$, một hàng $c \in \mat
 $$ p_j(s) = s^n + a_1(j) s^{n - 1} + \dots + a_n(j) , $$
 trong đó mỗi $a_k$ là một đa thức thực theo $j$. Hệ số cao nhất bằng $1$ với mọi $j$, vì chỉ tích của các phần tử trên đường chéo chứa $s^n$, và nó chứa $s^n$ với hệ số $1$.
 
-::: proposition prop:stbz-intervals (Các độ lợi ổn định của một vòng) {lean="none: chưa có kế hoạch gắn với Lean"}
+::: proposition prop:stbz-intervals (Các độ lợi làm ổn định của một vòng) {lean="none: chưa có kế hoạch gắn với Lean"}
 Tập $S = \{ j \in \mathbb{R} : A + jbc \text{ là một ma trận Hurwitz} \}$ là hợp của hữu hạn khoảng mở rời nhau. Tập $S$ có thể rỗng, và một khoảng có thể không bị chặn.
 :::
 

@@ -124,7 +124,7 @@ func Room(d, r, T, dt float64) (x, z float64) {
 Let $A$ have the rows $(0, 1)$ and $(-1, -1)$, let $B = (0, 1)$ and $C = (0, 1)$, so that the output is the speed $x_2$. The pair $(A, B)$ is controllable. The matrix of @eq:stbz-integral-rank has the rows $(0, 1, 0)$, $(-1, -1, 1)$ and $(0, 1, 0)$. Its first and last rows are equal, so its rank is $2 < 3$. The reason is visible in the equations: at an equilibrium, the first row of $0 = Ax + Bu + d$ says $x_2 = -d_1$. So the output $y = x_2$ can settle only at $-d_1$, whatever $u$ does, and no law brings $y$ to another $r$. In the state $(x, z)$ the difference $z - x_1$ has the derivative $-r - d_1$, which no control changes.
 
 ::: check chk:stbz-nonlinear
-1. For $\theta'' = \sin \theta - u \cos \theta$, find the law $u = k_1 \theta + k_2 \theta'$ whose linear part has the double root $-2$.
+1. For $\theta'' = \sin \theta - u \cos \theta$, find the law $u = k_1 \theta + k_2 \theta'$ for which the linear part of the closed loop has the double root $-2$.
 2. Show with @thm:stbz-linearization that no law $u = k(x)$, with $k$ in $C^1$ and $k(0) = 0$, makes the origin stable for $x' = x + u^2$.
 3. For the room, take $u = -2x - z$. Find $x^*$ and $z^*$, and check that the closed loop is Hurwitz.
 :::

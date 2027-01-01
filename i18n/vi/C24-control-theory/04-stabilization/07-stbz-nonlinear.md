@@ -1,7 +1,7 @@
 ---
 title: Hệ phi tuyến gần một điểm, và các sai số hằng
 source: content/C24-control-theory/04-stabilization/07-stbz-nonlinear.md
-source_hash: "817035cc"
+source_hash: "110febcd"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Cho $U \subseteq \mathbb{R}^n \times \mathbb{R}^m$ là một tập mở chứa $
 $$ x' = F(x) , \qquad F(x) = f(x, k(x)) . $$ {#eq:stbz-nonlinear-loop}
 Hàm $F$ thuộc lớp $C^1$ gần $0$, $F(0) = 0$, và theo quy tắc dây chuyền
 $$ DF(0) = A + B \, Dk(0) . $$ {#eq:stbz-nonlinear-jacobian}
-Tính ổn định của gốc tọa độ được hiểu như trong @def:lyap-stable và @def:lyap-asymptotic. Trước hết ta cần một sự kiện về tính không ổn định.
+Tính ổn định của gốc tọa độ được hiểu như trong @def:lyap-stable và @def:lyap-asymptotic. Trước hết ta cần một kết quả về tính không ổn định.
 
 ::: lemma lem:stbz-unstable (Một trị riêng có phần thực dương) {lean="none: chưa có kế hoạch gắn với Lean"}
 Cho $F$ thuộc lớp $C^1$ trên một tập mở $W \ni 0$ với $F(0) = 0$, và cho $M = DF(0)$ có một trị riêng $\lambda_1$ với $\operatorname{Re} \lambda_1 > 0$. Các trị riêng khác có thể nằm ở bất kỳ đâu. Khi đó gốc tọa độ không ổn định đối với $x' = F(x)$.
@@ -61,14 +61,14 @@ Với con lắc, $A + BK$ với $K = (2, 2)$ là Hurwitz, nên phần 1 áp dụ
 
 Hai phần của định lý để lại một khoảng trống: $(A, B)$ chỉ có thể không ổn định hóa được tại các trị riêng có $\operatorname{Re} \lambda = 0$. Khi đó phần tuyến tính không quyết định được. Lấy $n = m = 1$ và hai hệ có cùng phần tuyến tính $A = 0$, $B = 0$. Ở đây $[\lambda - A, B] = [\lambda, 0]$ có hạng $0$ chỉ tại $\lambda = 0$.
 
-- Với $x' = x^3 + u^2$ không luật điều khiển nào giúp được. Dù điều khiển là gì, $x' \ge x^3$. Cho một nghiệm xuất phát tại $x_0 > 0$. Chừng nào $x(t) \ge x_0$ ta có $x' \ge x_0^3 > 0$, nên $x$ tăng và $x(t) \ge x_0 + x_0^3 t$. Vậy mọi nghiệm từ mọi $x_0 > 0$ đều rời khỏi mỗi khoảng bị chặn, hoặc thôi không tồn tại. Gốc tọa độ không ổn định với mỗi luật điều khiển.
+- Với $x' = x^3 + u^2$ không luật điều khiển nào giúp được. Dù điều khiển là gì, $x' \ge x^3$. Cho một nghiệm xuất phát tại $x_0 > 0$. Chừng nào $x(t) \ge x_0$ ta có $x' \ge x_0^3 > 0$, nên $x$ tăng và $x(t) \ge x_0 + x_0^3 t$. Vậy mọi nghiệm từ mọi $x_0 > 0$ đều rời khỏi mỗi khoảng bị chặn, hoặc không còn tồn tại nữa. Gốc tọa độ không ổn định với mỗi luật điều khiển.
 - Với $x' = -x^3 + u^2$ luật điều khiển $u = 0$ dùng được. Khi đó $x' = -x^3$, và $V = x^2$ có $\dot V = -2 x^4 < 0$ với $x \ne 0$. Theo @thm:lyap-asymptotic gốc tọa độ ổn định tiệm cận.
 
 Vậy @thm:stbz-linearization không mở rộng được tới $\operatorname{Re} \lambda = 0$ theo chiều nào cả.
 
 ## Một sai số hằng
 
-Bây giờ cho một nhiễu tác động hằng tác động lên một hệ tuyến tính. Lấy nhiệt độ $x$ của một căn phòng, đo từ nhiệt độ bên ngoài, với công suất sưởi $u$ và một lượng nhiệt mất đi hoặc nhận thêm không đổi $d$:
+Bây giờ cho một hệ tuyến tính chịu một nhiễu tác động hằng. Lấy nhiệt độ $x$ của một căn phòng, đo từ nhiệt độ bên ngoài, với công suất sưởi $u$ và một lượng nhiệt mất đi hoặc nhận thêm không đổi $d$:
 $$ x' = -x + u + d . $$
 Ta muốn $x(t) \to r$ với một giá trị đặt hằng $r$, và ta không biết $d$. Luật điều khiển tỉ lệ $u = -k(x - r)$ với $k > 0$ cho điểm cân bằng $x^* = (kr + d)/(1 + k)$. Điểm này khác $r$ trừ khi $d = r$, và một $k$ lớn hơn chỉ làm sai số nhỏ đi. Cách chữa là [[integral-control|điều khiển tích phân]] của Mục 1.5: ta thêm tích phân $z$ của sai số $y - r$ vào trạng thái.
 
@@ -84,7 +84,7 @@ $$ \operatorname{rank} \begin{bmatrix} A & B \\ C & 0 \end{bmatrix} = n + p . $$
 2. Cho $\bar A + \bar B K$ là một ma trận Hurwitz, với $K = [K_1, K_2]$. Khi đó với mọi $d$ và $r$ hằng và mỗi điểm xuất phát, vòng kín với $u = K_1 x + K_2 z$ có $x(t) \to x^*$ và $z(t) \to z^*$ với một $x^*$ và một $z^*$ nào đó, và $y(t) \to r$.
 :::
 
-Ma trận trong @eq:stbz-integral-rank có $n + p$ hàng và $n + m$ cột. Vậy điều kiện này cần $p \le m$: ta không thể giữ nhiều đầu ra tại các giá trị đặt hơn số đầu vào mà ta có.
+Ma trận trong @eq:stbz-integral-rank có $n + p$ hàng và $n + m$ cột. Vậy điều kiện này cần $p \le m$: số đầu ra mà ta giữ được tại các giá trị đặt không thể nhiều hơn số đầu vào.
 
 ::: proof
 Phần 1. Ta dùng tiêu chuẩn (b) của @thm:stbz-stabilizable. Với $\lambda \in \mathbb{C}$,
@@ -125,10 +125,10 @@ func Room(d, r, T, dt float64) (x, z float64) {
 
 ## Khi thiếu một giả thiết
 
-Cho $A$ có các hàng $(0, 1)$ và $(-1, -1)$, cho $B = (0, 1)$ và $C = (0, 1)$, sao cho đầu ra là tốc độ $x_2$. Cặp $(A, B)$ điều khiển được. Ma trận của @eq:stbz-integral-rank có các hàng $(0, 1, 0)$, $(-1, -1, 1)$ và $(0, 1, 0)$. Hàng đầu và hàng cuối của nó bằng nhau, nên hạng của nó là $2 < 3$. Lý do thấy được ngay trong các phương trình: tại một điểm cân bằng, hàng thứ nhất của $0 = Ax + Bu + d$ nói rằng $x_2 = -d_1$. Vậy đầu ra $y = x_2$ chỉ có thể ổn định tại $-d_1$, bất kể $u$ làm gì, và không luật điều khiển nào đưa được $y$ tới một $r$ khác. Trong trạng thái $(x, z)$, hiệu $z - x_1$ có đạo hàm $-r - d_1$, mà không điều khiển nào thay đổi được.
+Cho $A$ có các hàng $(0, 1)$ và $(-1, -1)$, cho $B = (0, 1)$ và $C = (0, 1)$, nên đầu ra là tốc độ $x_2$. Cặp $(A, B)$ điều khiển được. Ma trận của @eq:stbz-integral-rank có các hàng $(0, 1, 0)$, $(-1, -1, 1)$ và $(0, 1, 0)$. Hàng đầu và hàng cuối của nó bằng nhau, nên hạng của nó là $2 < 3$. Lý do thấy được ngay trong các phương trình: tại một điểm cân bằng, hàng thứ nhất của $0 = Ax + Bu + d$ nói rằng $x_2 = -d_1$. Vậy đầu ra $y = x_2$ chỉ có thể dừng ở giá trị $-d_1$, bất kể $u$ làm gì, và không luật điều khiển nào đưa được $y$ tới một $r$ khác. Trong trạng thái $(x, z)$, hiệu $z - x_1$ có đạo hàm $-r - d_1$, mà không điều khiển nào thay đổi được.
 
 ::: check chk:stbz-nonlinear
-1. Với $\theta'' = \sin \theta - u \cos \theta$, tìm luật điều khiển $u = k_1 \theta + k_2 \theta'$ có phần tuyến tính với nghiệm kép $-2$.
+1. Với $\theta'' = \sin \theta - u \cos \theta$, tìm luật điều khiển $u = k_1 \theta + k_2 \theta'$ sao cho phần tuyến tính của vòng kín có nghiệm kép $-2$.
 2. Dùng @thm:stbz-linearization để chỉ ra rằng không luật điều khiển $u = k(x)$ nào, với $k$ thuộc lớp $C^1$ và $k(0) = 0$, làm gốc tọa độ ổn định đối với $x' = x + u^2$.
 3. Với căn phòng, lấy $u = -2x - z$. Tìm $x^*$ và $z^*$, và kiểm tra rằng vòng kín là Hurwitz.
 :::
