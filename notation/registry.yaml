@@ -1551,6 +1551,8 @@ symbols:
         concept: hopf-construction
       - scope: C23/01-single-population
         meaning: 'the harvest quota, a catch per unit of time'
+      - scope: C21/05-extensive-games
+        meaning: 'the histories of an extensive game'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -3163,6 +3165,8 @@ symbols:
         meaning: 'the loop e(t) = (e^{-2\pi it}, 0, ..., 0)'
       - scope: C23/04-sir-model
         meaning: 'the efficacy of a vaccine'
+      - scope: C21/05-extensive-games
+        meaning: 'the right-hand side for the realization plans of player 1'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -3524,6 +3528,8 @@ symbols:
         meaning: 'the collineations that fix each point of the line l and each line through the point C, as \Gamma(C, l)'
       - scope: G25/03-projective-space-axioms
         meaning: 'the collineations that fix each point of the hyperplane H and each line through the point C, as \Gamma(C, H)'
+      - scope: C21/05-extensive-games
+        meaning: 'the subgame of an extensive game that starts at the history h, as \Gamma(h)'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -5240,6 +5246,8 @@ symbols:
         meaning: 'the polytope with the outer normals u_i and the support numbers h_i, as P(h)'
       - scope: D13/11-tutte-polynomial
         meaning: 'the chromatic polynomial of a multigraph G, as P(G, t)'
+      - scope: C21/05-extensive-games
+        meaning: 'the player who moves after a history h, or chance c'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -7357,6 +7365,8 @@ symbols:
         meaning: 'the number of points of $P$ in a box $B$, as in $A([0, a))$'
       - scope: C23/04-sir-model
         meaning: 'the rate of infection at the age $\tau$ of an infection'
+      - scope: C21/05-extensive-games
+        meaning: 'the set of moves after a history h or at an information set I'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -11250,6 +11260,8 @@ symbols:
       - scope: C24/03-observability
         meaning: 'the rational matrix C (sI - A)^{-1} B + D of a system, its transfer function, as G(s)'
         concept: transfer-function
+      - scope: C21/05-extensive-games
+        meaning: 'the strategic form of an extensive game \Gamma, as G(\Gamma)'
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -12769,6 +12781,8 @@ symbols:
         meaning: the group of the elations with a given axis together with 1
       - scope: C23/02-competing-species
         meaning: 'the inner equilibrium of a planar model'
+      - scope: C21/05-extensive-games
+        meaning: 'the constraint matrix for the realization plans of player 1'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -13276,6 +13290,8 @@ symbols:
         concept: duality-of-controllability
       - scope: C23/04-sir-model
         meaning: 'the matrix of the new infections'
+      - scope: C21/05-extensive-games
+        meaning: 'the constraint matrix for the realization plans of player 2'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -14923,6 +14939,8 @@ symbols:
         meaning: 'the matrix with Z_{xy} = 1 if x \vee y = \hat{1} and Z_{xy} = 0 otherwise'
       - scope: D15/06-streaming-sketches
         meaning: 'the AMS counter $\sum_i s_i f_i$'
+      - scope: C21/05-extensive-games
+        meaning: 'the terminal histories of an extensive game'
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -15555,6 +15573,8 @@ symbols:
     local:
       - scope: D9/08-sharp-thresholds
         meaning: 'the critical probability of an up-set A, the p with mu_p(A) = 1/2, as p_c(A)'
+      - scope: C21/05-extensive-games
+        meaning: 'the probability of a chance move, or the product of these probabilities along a terminal history z'
   - latex: 'q_f(.)'
     meaning: the fractional expectation threshold of an up-set F, as q_f(F)
     concept: fractional-expectation-threshold
@@ -16244,6 +16264,8 @@ symbols:
         meaning: 'the function f(x) = bx - x^3 of the cubic x^3 + c = bx'
       - scope: C23/03-structured-populations
         meaning: 'the fertility f(a) at the age a in continuous time'
+      - scope: C21/05-extensive-games
+        meaning: 'the right-hand side for the realization plans of player 2'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -19853,6 +19875,8 @@ symbols:
         meaning: 'the matrix of interactions of a Lotka-Volterra system of n species'
       - scope: F12/05-china-and-india
         meaning: 'the area of a disc'
+      - scope: C21/05-extensive-games
+        meaning: 'the payoff matrix of the sequence form of a two-person extensive game'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -24903,6 +24927,9 @@ symbols:
     meaning: the bound of the layer i on \nu_i
     concept: layered-induction
     volume: D15
+    local:
+      - scope: C21/05-extensive-games
+        meaning: 'a behavior strategy of player i'
   # D13 Posets, Lattices and Matroids, Chapter 3
   - latex: 'P - x'
     meaning: 'the subposet of a poset P on the elements other than x, as P - x'
@@ -25939,6 +25966,31 @@ symbols:
   - latex: '\operatorname{Gr} .'
     meaning: 'the graph of a correspondence F, the set of the pairs (x, y) with y in F(x), as \operatorname{Gr} F'
     concept: closed-graph-correspondence
+    volume: C21
+  # C21 Game Theory, Chapter 5
+  - latex: '\mathbb{P}_s(.)'
+    meaning: 'the probability that the profile s reaches the terminal history z, as \mathbb{P}_s(z)'
+    concept: extensive-game
+    volume: C21
+  - latex: 'v^s(.)'
+    meaning: 'the vector of expected payoffs of the restriction s|_h in the subgame \Gamma(h), as v^s(h)'
+    concept: subgame-perfect-equilibrium
+    volume: C21
+  - latex: '\mathcal{I}_i'
+    meaning: 'the information sets of player i'
+    concept: information-set-game
+    volume: C21
+  - latex: 'X_i(.)'
+    meaning: 'the experience of player i at a history or an information set'
+    concept: perfect-recall
+    volume: C21
+  - latex: 'x_i^*'
+    meaning: 'the equilibrium share of player i when she proposes first in bargaining by alternating offers'
+    concept: alternating-offers-bargaining
+    volume: C21
+  - latex: '\mathbb{P}_\beta(.)'
+    meaning: 'the probability of reaching z from h under the profile \beta of behavior strategies, as \mathbb{P}_\beta(z | h)'
+    concept: sequential-equilibrium
     volume: C21
   # G25 Incidence Geometry and Buildings, Chapter 1
   - latex: 'k_L'
