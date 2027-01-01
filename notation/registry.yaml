@@ -2481,6 +2481,8 @@ symbols:
         meaning: the family of the intersections S \cap T of a set S of one family and a set T of another
       - scope: A14
         meaning: 'the meet of two elements a and b of a lattice, as a \wedge b'
+      - scope: G10
+        meaning: 'the smash product of two based spaces, as X \wedge Y, and its points x \wedge y; in a reduced suspension, the point t \wedge x'
   - latex: '. \vee .'
     meaning: or (inclusive), the disjunction of two statements
     concept: disjunction
@@ -2970,6 +2972,8 @@ symbols:
         meaning: 'the reduced path between two vertices v and w of a tree, as [v, w]'
       - scope: A18
         meaning: 'the commutator ab - ba of two elements a and b of a ring'
+      - scope: G10
+        meaning: 'the Whitehead product of two homotopy classes, as [\alpha, \beta]'
   - latex: '(., .)'
     meaning: the open interval from a to b
     concept: interval
@@ -3678,6 +3682,8 @@ symbols:
         meaning: the linear forms on the repartitions that are 0 on R(D) and on the rational functions, for a divisor D
       - scope: F11
         meaning: 'the loop space of a pointed type, or the map of loop spaces of a pointed map'
+      - scope: G10
+        meaning: 'the loop space of a based space, as \Omega X'
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -7763,6 +7769,8 @@ symbols:
       - scope: C24/01-feedback
         meaning: the matrix of coefficients of a real polynomial p, as H(p)
         concept: routh-hurwitz-criterion
+      - scope: G10
+        meaning: 'the Hopf invariant with a sign of a map from S^{2n-1} or I^{2n-1} to S^n, as H(f)'
   # D11 Olympiad Combinatorics, Chapter 7
   - latex: 'e(.)'
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
@@ -9760,6 +9768,9 @@ symbols:
     meaning: the inversion in a generalized circle C, as \iota_C, or in the circle with the centre a and the radius r, as \iota_{a,r}
     concept: inversion
     volume: G2
+    local:
+      - scope: G10
+        meaning: 'the class of the identity of S^n in \pi_n(S^n), as \iota_n'
   - latex: '\mathbb{D}'
     meaning: the Poincaré disc, the open unit disc |z| < 1 with the hyperbolic distance
     concept: poincare-disc
@@ -11547,6 +11558,8 @@ symbols:
         meaning: 'the Hölder class of the functions with the smoothness \beta and the constant L, as \Sigma(\beta, L)'
       - scope: F8/08-omitting-types
         meaning: a partial type in the variables x, as \Sigma(x)
+      - scope: G10
+        meaning: 'the reduced suspension of a based space, as \Sigma X'
   # G4 Manifolds, Chapter 3
   - latex: '\operatorname{rank}_{p} F'
     meaning: the rank of a smooth map F at a point p, the rank of its differential dF_p
@@ -11857,6 +11870,8 @@ symbols:
         meaning: the set of homotopy classes of maps from X to Y
       - scope: A10/02-long-exact-sequences
         meaning: 'the group of homotopy classes of morphisms from a complex X to a complex Y'
+      - scope: G10
+        meaning: 'the set of free homotopy classes of maps from X to Y; [X, Y]_* is the set of based classes of based maps'
   # G4 Manifolds, Chapter 7
   - latex: '\mathfrak{X}^*(M)'
     meaning: the vector space of the smooth covector fields on a manifold M
@@ -12444,6 +12459,8 @@ symbols:
         meaning: the group of the elations with a given axis together with 1
       - scope: C23/02-competing-species
         meaning: 'the inner equilibrium of a planar model'
+      - scope: G10/01-higher-homotopy-groups
+        meaning: 'the suspension homomorphism from \pi_i(X) to \pi_{i+1}(\Sigma X)'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -13660,6 +13677,8 @@ symbols:
         concept: coadjoint-orbit
       - scope: F10
         meaning: 'the restriction of an element x of a presheaf along an arrow f, as x \cdot f'
+      - scope: G10
+        meaning: 'the action of an element of \pi_1(X, x_0) on a homotopy class, as \gamma \cdot a'
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
@@ -25511,3 +25530,16 @@ symbols:
     meaning: 'the set of the events that occur at an assignment $\sigma$, as $\operatorname{occ}(\sigma)$'
     concept: partial-rejection-sampling
     volume: D15
+  # G10 Homotopy Theory, Chapter 1
+  - latex: '\pi_{.}(., ., .)'
+    meaning: 'the n-th relative homotopy group of a pair (X, A) at a point x_0 of A, as \pi_n(X, A, x_0)'
+    concept: relative-homotopy-group
+    volume: G10
+  - latex: 'J^{.}'
+    meaning: 'the closure of the part of the boundary of I^n off the face s_n = 0, as J^{n-1}'
+    concept: relative-homotopy-group
+    volume: G10
+  - latex: '. \odot .'
+    meaning: 'the product of two maps into an H-space by its multiplication, as f \odot g'
+    concept: h-space-of-spaces
+    volume: G10
