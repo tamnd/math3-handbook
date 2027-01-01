@@ -1,7 +1,7 @@
 ---
 title: "Hàm Schur qua các bảng Young"
 source: content/D6-algebraic-combinatorics/04-schur-functions/02-schf-tableaux.md
-source_hash: "e3af3c67"
+source_hash: "5b0ccafd"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Các số trong một cột tăng ngặt. Một cột có $k$ ô với các số
 
 ## Khai triển theo các đơn thức
 
-Lấy $\lambda = (2, 1)$. Một bảng Young có trọng số $(2, 1)$ có hai số $1$ và một số $2$. Hai số $1$ phải lấp đầy hàng đầu, nên bảng Young duy nhất có các hàng $11 \mid 2$. Một bảng Young có trọng số $(1, 1, 1)$ có các số $1, 2, 3$. Số $1$ nằm ở góc trên bên trái, và các hàng là $12 \mid 3$ hoặc $13 \mid 2$. Không có bảng Young nào có hình dạng $(2, 1)$ và trọng số $(3)$. Vậy
+Lấy $\lambda = (2, 1)$. Một bảng Young có trọng số $(2, 1)$ có hai số $1$ và một số $2$. Hai số $1$ phải lấp đầy hàng đầu, nên bảng Young duy nhất có các hàng $11 \mid 2$. Một bảng Young có trọng số $(1, 1, 1)$ có các số $1, 2, 3$. Số $1$ nằm ở ô $(1, 1)$, và các hàng là $12 \mid 3$ hoặc $13 \mid 2$. Không có bảng Young nào có hình dạng $(2, 1)$ và trọng số $(3)$. Vậy
 
 $$ s_{21} = m_{21} + 2 m_{111} . $$ {#eq:schf-s21}
 

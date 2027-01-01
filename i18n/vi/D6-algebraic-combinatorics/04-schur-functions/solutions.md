@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D6-algebraic-combinatorics/04-schur-functions/solutions.md
-source_hash: "5cf3ed3d"
+source_hash: "6c1c8990"
 translator: agent
 reviewed_by: ""
 ---
@@ -133,7 +133,7 @@ vì tổng này rút gọn liên tiếp.
 :::
 
 ::: solution exr:schf-staircase
-Hàng $i$ của $\delta$ có các ô $(i, j)$ với $1 \le j \le n - i$. Cột $j$ có các ô $(1, j), \dots, (n - j, j)$. Vậy ô $(i, j)$ có cánh tay $n - i - j$, chân $n - j - i$ và móc $2(n - i - j) + 1$. Số nội dung của nó là $j - i$.
+Hàng $i$ của $\delta$ có các ô $(i, j)$ với $1 \le j \le n - i$. Cột $j$ có các ô $(1, j), \dots, (n - j, j)$. Ô $(i, j)$ có $n - i - j$ ô ở bên phải nó trong hàng của nó, và $n - j - i$ ô ở bên dưới nó trong cột của nó. Vậy độ dài móc của nó là $2(n - i - j) + 1$. Số nội dung của nó là $j - i$.
 
 Đặt $m = n - i$. Ở hàng $i$, các số $n + j - i$ là $m + 1, m + 2, \dots, 2m$, và các móc là các số lẻ $1, 3, \dots, 2m - 1$. Ta có $(2m)! = 2^m \, m! \cdot 1 \cdot 3 \cdots (2m - 1)$, vì các thừa số chẵn cho $2^m m!$. Vậy hàng này cho thừa số
 
@@ -170,7 +170,7 @@ Với khẳng định cuối,
 
 $$ P_\lambda(-t) = \prod_{c \in \lambda} \frac{-t + \operatorname{ct}(c)}{h(c)} = (-1)^{\lvert \lambda \rvert} \prod_{c \in \lambda} \frac{t - \operatorname{ct}(c)}{h(c)} . $$
 
-Ánh xạ $(i, j) \mapsto (j, i)$ là một song ánh từ các ô của $\lambda$ lên các ô của $\lambda'$. Nó đổi dấu số nội dung, và nó giữ nguyên độ dài móc, vì nó đổi chỗ cánh tay và chân. Vậy tích cuối cùng là $P_{\lambda'}(t)$.
+Ánh xạ $(i, j) \mapsto (j, i)$ là một song ánh từ các ô của $\lambda$ lên các ô của $\lambda'$. Nó đổi dấu số nội dung, và nó giữ nguyên độ dài móc, vì nó đổi chỗ các số hạng $\lambda_i - j$ và $\lambda'_j - i$ của @eq:ptab-hook. Vậy tích cuối cùng là $P_{\lambda'}(t)$.
 :::
 
 ::: solution exr:schf-complement

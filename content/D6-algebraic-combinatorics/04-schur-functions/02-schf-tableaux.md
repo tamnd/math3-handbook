@@ -36,7 +36,7 @@ The entries of a column increase strictly. A column with $k$ cells and entries $
 
 ## The expansion in monomials
 
-Take $\lambda = (2, 1)$. A tableau of weight $(2, 1)$ has two entries $1$ and one entry $2$. The two $1$ must fill the first row, so the only tableau has the rows $11 \mid 2$. A tableau of weight $(1, 1, 1)$ has the entries $1, 2, 3$. The $1$ is in the corner, and the rows are $12 \mid 3$ or $13 \mid 2$. No tableau of shape $(2, 1)$ has the weight $(3)$. So
+Take $\lambda = (2, 1)$. A tableau of weight $(2, 1)$ has two entries $1$ and one entry $2$. The two $1$ must fill the first row, so the only tableau has the rows $11 \mid 2$. A tableau of weight $(1, 1, 1)$ has the entries $1, 2, 3$. The $1$ is in the cell $(1, 1)$, and the rows are $12 \mid 3$ or $13 \mid 2$. No tableau of shape $(2, 1)$ has the weight $(3)$. So
 
 $$ s_{21} = m_{21} + 2 m_{111} . $$ {#eq:schf-s21}
 
