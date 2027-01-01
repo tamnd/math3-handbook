@@ -29,7 +29,7 @@ $$ \frac{1 + q}{(1 - q)(1 - q^2)(1 - q^3)} , $$ {#eq:qsym-opening-second}
 
 and this is @eq:qsym-opening-first again, since $1 - q^2 = (1 - q)(1 + q)$. Our program also counted the two parts for $n \le 6$. It found $1, 1, 2, 3, 4, 5, 7$ for $b \le c$ and $0, 1, 1, 2, 3, 4, 5$ for $c < b$.
 
-The second form says more than the first. Its denominator is the same for every way to order three cells. Its numerator has one term for each order in which the entries can be read: first $a$, then $b$, then $c$, or first $a$, then $c$, then $b$. The exponent of each term counts the strict steps, weighted by their place in the chain. This chapter shows that the same thing happens for every finite poset, and that it needs more variables than $q$.
+The second form says more than the first. Its denominator is the same for every way to order three cells. Its numerator has one term for each order in which we can read the entries. These orders are $a, b, c$ and $a, c, b$. The exponent of each term counts the strict steps, weighted by their place in the chain. This chapter shows that the same thing happens for every finite poset, and that it needs more variables than $q$.
 
 ## The plan of the chapter
 

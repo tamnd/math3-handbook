@@ -2,14 +2,14 @@
 title: Quasisymmetric functions
 ---
 
-We work with the series in the variables $x_1, x_2, \dots$ with integer coefficients, as in @sec:symf-ring. A symmetric function gives the same coefficient to $x_1^2 x_2$ and to $x_1 x_2^2$. The series of this chapter need only give the same coefficient to $x_1^2 x_2$, $x_1^2 x_3$, $x_2^2 x_5$ and to all other monomials in which the smaller index carries the square.
+We work with the series in the variables $x_1, x_2, \dots$ with integer coefficients, as in @sec:symf-ring. A symmetric function gives the same coefficient to $x_1^2 x_2$ and to $x_1 x_2^2$. The series of this chapter must give equal coefficients to a smaller family of monomials. For example, $x_1^2 x_2$, $x_1^2 x_3$ and $x_2^2 x_5$ must have one coefficient, since the smaller index carries the square in each of them.
 
 ## Compositions and monomials
 
 A composition $\alpha = (\alpha_1, \dots, \alpha_k)$ of $n$ is a sequence of positive integers with the sum $n$ (@def:smb-composition). We write $\alpha \vDash n$, $\lvert \alpha \rvert = n$ and $\ell(\alpha) = k$. The empty composition $\varnothing$ is the one composition of $0$. Each monomial of positive degree has exactly one form $x_{i_1}^{\alpha_1} \cdots x_{i_k}^{\alpha_k}$ with $i_1 < \dots < i_k$ and all $\alpha_j \ge 1$. We call $\alpha$ its composition: the exponents, read in the order of the indices.
 
 ::: definition def:qsym-ring (Quasisymmetric function) {lean="none: Mathlib has no quasisymmetric functions"}
-A **quasisymmetric function** is a series $f$ of bounded degree in $x_1, x_2, \dots$ with integer coefficients such that, for each composition $\alpha$, all monomials with the composition $\alpha$ have the same coefficient in $f$. The quasisymmetric functions form the set $\operatorname{QSym}$, and $\operatorname{QSym}^n$ is the set of those that are homogeneous of degree $n$, together with $0$. For $\alpha = (\alpha_1, \dots, \alpha_k)$, the **monomial quasisymmetric function** is
+A **quasisymmetric function** is a series $f$ of bounded degree in $x_1, x_2, \dots$ with integer coefficients that has the following property. For each composition $\alpha$, all monomials with the composition $\alpha$ have the same coefficient in $f$. The quasisymmetric functions form the set $\operatorname{QSym}$. Let $\operatorname{QSym}^n$ be the set of those that are homogeneous of degree $n$, together with $0$. For $\alpha = (\alpha_1, \dots, \alpha_k)$, the **monomial quasisymmetric function** is
 
 $$ M_\alpha = \sum_{i_1 < i_2 < \dots < i_k} x_{i_1}^{\alpha_1} x_{i_2}^{\alpha_2} \cdots x_{i_k}^{\alpha_k} , $$ {#eq:qsym-monomial}
 
@@ -62,7 +62,7 @@ So $\operatorname{QSym}^n$ is free of rank $2^{n-1}$ for $n \ge 1$, and of rank 
 2. Let $D = D(\alpha)$. A sequence $i_1 \le \dots \le i_n$ gives the monomial $x_{i_1} \cdots x_{i_n}$. Let its composition be $\beta$. The equal indices stand together in the sequence, in blocks of the lengths $\beta_1, \beta_2, \dots$. So $i_j < i_{j+1}$ holds exactly for $j \in D(\beta)$. Conversely, each monomial of degree $n$ comes from exactly one weakly increasing sequence: list its indices in order, each as often as its exponent. So the monomial has the coefficient $1$ in $F_{n,D}$ if $D \subseteq D(\beta)$, and $0$ otherwise. This is the claim.
 3. Write $A = D(\alpha)$. For sets $A \subseteq C$ the sum $\sum_{A \subseteq B \subseteq C} (-1)^{\lvert B \rvert - \lvert A \rvert}$ is $1$ if $A = C$ and $0$ otherwise, by the binomial theorem for $(1 - 1)^{\lvert C \setminus A \rvert}$. Note $\ell(\beta) - \ell(\alpha) = \lvert D(\beta) \rvert - \lvert A \rvert$. By part 2,
 $$ \sum_{D(\beta) \supseteq A} (-1)^{\ell(\beta) - \ell(\alpha)} F_\beta = \sum_{D(\gamma) \supseteq A} M_\gamma \sum_{A \subseteq D(\beta) \subseteq D(\gamma)} (-1)^{\lvert D(\beta) \rvert - \lvert A \rvert} = M_\alpha . $$
-4. By part 3 the $F_\alpha$ span $\operatorname{QSym}^n$. By part 2 they are as many as the $M_\alpha$ and related to them by a triangular matrix with $1$ on the diagonal, for any order of the compositions that extends the inclusion of the sets $D(\alpha)$. Such a matrix is invertible over $\mathbb{Z}$, so the $F_\alpha$ are a basis.
+4. By part 3 the $F_\alpha$ span $\operatorname{QSym}^n$. They are as many as the $M_\alpha$. Order the compositions in any way that extends the inclusion of the sets $D(\alpha)$. Then part 2 relates the two families by a triangular matrix with $1$ on the diagonal. Such a matrix is invertible over $\mathbb{Z}$, so the $F_\alpha$ are a basis.
 :::
 
 For example, $M_{21} = F_{21} - F_{111}$, since the compositions that refine $(2, 1)$ are $(2, 1)$ and $(1, 1, 1)$.
@@ -72,7 +72,7 @@ For example, $M_{21} = F_{21} - F_{111}$, since the compositions that refine $(2
 The sum of two quasisymmetric functions is quasisymmetric. For the product we need a way to merge two compositions.
 
 ::: definition def:qsym-overlapping-shuffle (Overlapping shuffle) {lean="none: Mathlib has no quasisymmetric functions"}
-Let $\alpha$ have $k$ parts and $\beta$ have $l$ parts, and let $m \ge 0$. An **overlapping shuffle** of $\alpha$ and $\beta$ with $m$ places is a pair of strictly increasing maps $f \colon \{1, \dots, k\} \to \{1, \dots, m\}$ and $g \colon \{1, \dots, l\} \to \{1, \dots, m\}$ whose images together cover $\{1, \dots, m\}$. It gives the composition $\gamma(f, g)$ of $\lvert \alpha \rvert + \lvert \beta \rvert$ with $m$ parts
+Let $\alpha$ have $k$ parts and $\beta$ have $l$ parts, and let $m \ge 0$. An **overlapping shuffle** of $\alpha$ and $\beta$ with $m$ places is a pair of strictly increasing maps $f \colon \{1, \dots, k\} \to \{1, \dots, m\}$ and $g \colon \{1, \dots, l\} \to \{1, \dots, m\}$. Their images together must cover $\{1, \dots, m\}$. It gives the composition $\gamma(f, g)$ of $\lvert \alpha \rvert + \lvert \beta \rvert$ with $m$ parts
 
 $$ \gamma_r = \sum_{f(i) = r} \alpha_i + \sum_{g(j) = r} \beta_j , \qquad r = 1, \dots, m . $$
 :::
@@ -94,7 +94,7 @@ Take such a pair. Let $s_1 < \dots < s_m$ be the elements of the set $\{i_1, \do
 
 A monomial $x_{s_1}^{\gamma_1} \cdots x_{s_m}^{\gamma_m}$ with $s_1 < \dots < s_m$ determines $s$ and its composition $\gamma$. Hence its coefficient in $M_\alpha M_\beta$ is the number of overlapping shuffles $(f, g)$ with $\gamma(f, g) = \gamma$. This number depends only on $\gamma$, which proves @eq:qsym-product and shows that $M_\alpha M_\beta$ is quasisymmetric of degree $\lvert \alpha \rvert + \lvert \beta \rvert$.
 
-Now let $f, g \in \operatorname{QSym}$. By part 1 of @prop:qsym-bases each is a finite $\mathbb{Z}$-linear combination of functions $M_\alpha$, because there are finitely many compositions of each size up to the bound on the degree. The product is bilinear, so $fg$ is a finite combination of products $M_\alpha M_\beta$, and it is quasisymmetric. Also $1 = M_\varnothing$ lies in $\operatorname{QSym}$, and so does $-f$.
+Now let $f, g \in \operatorname{QSym}$. By part 1 of @prop:qsym-bases each is a $\mathbb{Z}$-linear combination of functions $M_\alpha$. The sum is finite, because there are finitely many compositions of each size up to the bound on the degree. The product is bilinear, so $fg$ is a finite combination of products $M_\alpha M_\beta$, and it is quasisymmetric. Also $1 = M_\varnothing$ lies in $\operatorname{QSym}$, and so does $-f$.
 :::
 
 For $\alpha = (1)$ and $\beta = (2)$ the three overlapping shuffles above give
