@@ -8769,6 +8769,63 @@
     vi: [các định hướng không có đỉnh hút]
   home: D15/08-algorithmic-local-lemma/07-alll-sink-free
   prerequisites: [graph-orientation, partial-rejection-sampling]
+# D15 Randomized Algorithms, Chapter 9
+- id: metropolis-chain
+  term:
+    en: Metropolis chain
+    vi: xích Metropolis
+  forms:
+    en: [Metropolis chains]
+    vi: [các xích Metropolis]
+  home: D15/09-markov-chain-monte-carlo/02-mcmc-rules
+  prerequisites: [markov-chain, stationary-distribution, detailed-balance]
+- id: glauber-dynamics
+  term:
+    en: Glauber dynamics
+    vi: động lực học Glauber
+  home: D15/09-markov-chain-monte-carlo/02-mcmc-rules
+  prerequisites: [markov-chain, reversible-chain]
+- id: hardcore-model
+  term:
+    en: hardcore model
+    vi: mô hình hạt cứng
+  forms:
+    en: [hard-core model]
+  home: D15/09-markov-chain-monte-carlo/02-mcmc-rules
+  prerequisites: [independent-set, distribution]
+- id: ising-model
+  term:
+    en: Ising model
+    vi: mô hình Ising
+  home: D15/09-markov-chain-monte-carlo/02-mcmc-rules
+  prerequisites: [simple-graph, distribution]
+- id: path-coupling
+  term:
+    en: path coupling
+    vi: ghép cặp theo đường
+  home: D15/09-markov-chain-monte-carlo/03-mcmc-path-coupling
+  prerequisites: [coupling, mixing-time]
+- id: monotone-coupling
+  term:
+    en: monotone coupling
+    vi: ghép cặp đơn điệu
+  forms:
+    en: [monotone couplings]
+    vi: [các ghép cặp đơn điệu]
+  home: D15/09-markov-chain-monte-carlo/07-mcmc-cftp
+  prerequisites: [coupling, partial-order]
+- id: coupling-from-the-past
+  term:
+    en: coupling from the past
+    vi: ghép cặp từ quá khứ
+  home: D15/09-markov-chain-monte-carlo/07-mcmc-cftp
+  prerequisites: [coupling, stationary-distribution, las-vegas-algorithm]
+- id: uniqueness-threshold
+  term:
+    en: uniqueness threshold
+    vi: ngưỡng tính duy nhất
+  home: D15/09-markov-chain-monte-carlo/08-mcmc-known
+  prerequisites: [hardcore-model]
 # D13 Posets, Lattices and Matroids, Chapter 11
 - id: tutte-polynomial
   term:

@@ -1,0 +1,9 @@
+title: "Định lý cơ bản của hình học xạ ảnh"
+budget: 26
+concepts: [semilinear-map, fundamental-theorem-projective, projective-semilinear-group, projective-correlation, projective-polarity, birkhoff-von-neumann-polarity, von-staudt-theorem]
+figures: [g25-fprj-squares, g25-fprj-additive, g25-fprj-frame, g25-fprj-elation, g25-fprj-harmonic, g25-fprj-polarity]
+sources: [staudt1847, birkhoffvonneumann1936, cameronpps, mathlib2026]
+source: content/G25-incidence-geometry-and-buildings/04-projective-fundamental-theorem/chapter.yaml
+source_hash: "10ca2a3f"
+translator: agent
+reviewed_by: ""

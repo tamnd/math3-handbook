@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-fprj-frame.py in Vietnamese.
+alt:
+  g25-fprj-frame: "Một tam giác với đỉnh [e_1] ở trên, [e_2] ở bên trái và [e_3] ở bên phải, và một điểm có màu U ở bên trong. Ba đường thẳng đi từ các đỉnh qua U tới các điểm [e_2 + e_3], [e_1 + e_3] và [e_1 + e_2] của các cạnh đối diện."

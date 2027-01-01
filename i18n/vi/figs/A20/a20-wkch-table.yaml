@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-wkch-table.py in Vietnamese.
+alt:
+  a20-wkch-table: "Một lưới các bậc (a, b) với a + b không quá 14. Tại mỗi nghiệm, một số cho bội của nghiệm đó. Các số đối xứng qua đường chéo và tăng dần dọc theo đường chéo: 1, 1, 3, 6, 16, 39, 107. Chúng lấp đầy một hình nêm quanh đường chéo, giữa các độ dốc 0.38 và 2.62. Các nghiệm thực (1, 0), (0, 1), (1, 3), (3, 1), (3, 8) và (8, 3) được đánh dấu bằng màu."
