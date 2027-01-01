@@ -1015,6 +1015,8 @@ symbols:
         meaning: 'the matrix e_i e_i^T with the entry 1 in place (i, i) and 0 elsewhere, as E_i'
       - scope: G25/01-projective-plane-axioms
         meaning: 'the group of the elations with a given axis and the centre C together with 1, as E_C'
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the matrix with 1 in the place (i, j) and 0 elsewhere, as E_ij'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -1100,6 +1102,8 @@ symbols:
         meaning: Lebesgue's curve, the map lambda extended linearly over the gaps of C
       - scope: G27/02-paracompact-spaces
         meaning: 'the long line, a copy of [0, 1) for each countable ordinal'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the contraction constant 0.0016 of the map g for \sin 1^\circ'
       - scope: C23/03-structured-populations
         meaning: 'the Leslie matrix of an age-structured population'
       - scope: D6/03-hall-inner-product
@@ -1307,6 +1311,8 @@ symbols:
       - scope: D6
         meaning: 'the skewing operator of a symmetric function f, the adjoint of the product with f, as f^\perp'
         concept: skewing-operator
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the vectors y with B(x, y) = 0 for all x in U, for a sesquilinear form B, as U^\perp'
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -1858,6 +1864,8 @@ symbols:
         meaning: 'the size of a circuit, its number of gates'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of bits of the state'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number \sin 3^\circ'
       - scope: C23/04-sir-model
         meaning: 'the susceptible fraction'
 
@@ -6154,6 +6162,9 @@ symbols:
     meaning: the dual space of a vector space
     concept: dual-space
     volume: A2
+    local:
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the dual space of a right vector space V over D, a left vector space over D'
   - latex: '\operatorname{ev}_{.}'
     meaning: the evaluation at a point or a vector, as a functional
     concept: double-dual
@@ -7045,6 +7056,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the numbers of elements of a down-set $D$ in the chains of a chain partition'
         concept: chain-partition
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the map g(x) = (s + 4x^3)/3, whose fixed point is \sin 1^\circ'
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -7841,6 +7854,8 @@ symbols:
         meaning: 'the product measure on {0, 1}^n in which each coordinate is 1 with probability p, as mu_p'
       - scope: G26/12-valuations
         meaning: 'the motion invariant measure on the q-flats of R^n, as \mu_q, and the part of degree j of a valuation, as \mu_j'
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the map x -> xc of a vector space over a division ring, as mu_c'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -8703,6 +8718,8 @@ symbols:
         meaning: the binary map of the Cantor set C onto I
       - scope: D13/11-tutte-polynomial
         meaning: 'the number of components of a multigraph'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number, the constant term of an equation of al-Khwarizmi or Khayyam'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8839,6 +8856,8 @@ symbols:
         meaning: the short side of a row of Plimpton 322
       - scope: D13/11-tutte-polynomial
         meaning: 'the weight of f(M / e) in the rule of a Tutte-Grothendieck invariant'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number of roots, the coefficient of x in an equation of al-Khwarizmi or Khayyam'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -9881,6 +9900,9 @@ symbols:
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
     volume: G2
+    local:
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the map [x] -> [f(x)] of the points for an injective semilinear map f, as P(f)'
   - latex: '\mathbf{P}^2(.)'
     meaning: the projective plane over a field F, the projective space of F^3
     concept: projective-plane
@@ -14048,6 +14070,8 @@ symbols:
         meaning: 'the constant pressure in a crack'
       - scope: N23/10-laplace-transform
         meaning: 'the symbol of Heaviside for the derivative d/dt'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the line \sqrt b, the parameter of the parabola x^2 = py in Khayyam''s construction'
       - scope: C23/04-sir-model
         meaning: 'the coverage of a vaccine'
   # G5 Algebraic Topology, Chapter 3
@@ -14466,6 +14490,8 @@ symbols:
         meaning: 'the scaled carrying capacity of the budworm model'
       - scope: C23/02-competing-species
         meaning: 'the dilution rate of a chemostat'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14615,6 +14641,8 @@ symbols:
         meaning: 'the number of edges'
       - scope: C23/02-competing-species
         meaning: 'the vector of the death rates in the model of resources; in the predator model the largest rate of eating'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number \sqrt{b/3}, where bx - x^3 is largest for x > 0'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -15953,6 +15981,8 @@ symbols:
         meaning: 'the number of vertices of a multigraph'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of possible items, $[n] = \{1, \dots, n\}$'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number of kinds of term in a count of the kinds of equation'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -16011,6 +16041,8 @@ symbols:
         meaning: 'the diffusion matrix \sigma \sigma^T'
       - scope: D13/11-tutte-polynomial
         meaning: 'the weight of f(M \ e) in the rule of a Tutte-Grothendieck invariant'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number of squares, the coefficient of x^2 in a kind of Khayyam'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -16195,6 +16227,8 @@ symbols:
         meaning: 'the function of q that extends m - H, with the slope \pi + \varepsilon far away'
       - scope: D15/06-streaming-sketches
         meaning: 'the frequency vector'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the function f(x) = bx - x^3 of the cubic x^3 + c = bx'
       - scope: C23/03-structured-populations
         meaning: 'the fertility f(a) at the age a in continuous time'
   # A9 Lie Algebras, Chapter 4
@@ -21884,6 +21918,8 @@ symbols:
     local:
       - scope: N23/10-laplace-transform
         meaning: 'the gamma density n^{n+1} v^n e^{-nv}/n! of the Post-Widder formula, as k_n(v)'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'al-Kashi''s chord 120\cos(180^\circ/n) in a circle of radius 60'
   - latex: 'L^1_{\mathrm{loc}}'
     meaning: 'the measurable functions on (0, \infty) that are integrable on (0, T) for each T > 0'
     concept: volterra-resolvent-kernel
@@ -25800,6 +25836,9 @@ symbols:
   - latex: 'x'
     meaning: 'the size of a population at time t, a real number'
     volume: C23
+    local:
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the unknown, the root or thing of al-Khwarizmi and Khayyam'
   # D13 Posets, Lattices and Matroids, Chapter 13
   - latex: 'f_H'
     meaning: 'the function f_H(x) = a_H \cdot x - b_H of the chosen equation of a hyperplane H'
@@ -26092,6 +26131,23 @@ symbols:
     meaning: 'the string of n zeros'
     concept: end-of-line-problem
     volume: C21
+  # G25 Incidence Geometry and Buildings, Chapter 4
+  - latex: '\Gamma\mathrm{L}(.)'
+    meaning: 'the group of the bijective semilinear maps of a vector space V'
+    concept: semilinear-map
+    volume: G25
+  - latex: '\mathrm{P}\Gamma\mathrm{L}(.)'
+    meaning: 'the projective semilinear group, the collineations P(f) of P(V)'
+    concept: projective-semilinear-group
+    volume: G25
+  - latex: '\mathrm{PGL}(.)'
+    meaning: 'the group of the projective transformations P(A) of P(V) with A linear'
+    concept: projective-linear-group
+    volume: G25
+  - latex: '.^{\circ}'
+    meaning: 'the annihilator of a subspace in the dual space, or back in V'
+    concept: annihilator
+    volume: G25
   # D15 Randomized Algorithms, Chapter 9
   - latex: '\lambda_c(.)'
     meaning: 'the uniqueness threshold $(\Delta - 1)^{\Delta - 1}/(\Delta - 2)^{\Delta}$ of the hardcore model for the largest degree $\Delta$, as $\lambda_c(\Delta)$'
