@@ -12,7 +12,7 @@ Borel's paper of 1956 has the title Groupes linéaires algébriques [@borel1956]
 
 ## Mathlib
 
-In Mathlib [@mathlib2026] the groups of points are `Matrix.GeneralLinearGroup`, `Matrix.SpecialLinearGroup` and `Matrix.symplecticGroup`. The matrices `Matrix n n R` are a Lie ring by the instance `LieRing.ofAssociativeRing`, with the bracket of `Ring.lie_def`. The Lie algebras $\mathfrak{sl}_n$, $\mathfrak{sp}_{2m}$ and $\mathfrak{so}$ are `LieAlgebra.SpecialLinear.sl`, `LieAlgebra.Symplectic.sp` and `LieAlgebra.Orthogonal.so`. Mathlib has no linear algebraic group as a variety with a group law, no identity component of it, and no map from such a group to its Lie algebra. So every result of this chapter carries a `lean="none"` tag.
+In Mathlib [@mathlib2026] the groups of points are `Matrix.GeneralLinearGroup`, `Matrix.SpecialLinearGroup` and `Matrix.symplecticGroup`. The matrices `Matrix n n R` are a Lie ring by the instance `LieRing.ofAssociativeRing`, with the bracket of `Ring.lie_def`. The Lie algebras $\mathfrak{sl}_n$, $\mathfrak{sp}_{2m}$ and $\mathfrak{so}$ are `LieAlgebra.SpecialLinear.sl`, `LieAlgebra.Symplectic.sp` and `LieAlgebra.Orthogonal.so`. Mathlib has no linear algebraic group as a variety with a group law, no identity component of it, and no map from such a group to its Lie algebra. So the lean tag of every result of this chapter starts with `none:` and gives the reason.
 
 ## Other books
 
