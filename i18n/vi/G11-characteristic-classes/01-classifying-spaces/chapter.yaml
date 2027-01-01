@@ -1,0 +1,9 @@
+title: Phân thớ vectơ và không gian phân loại
+budget: 42
+concepts: [schubert-symbol, classifying-map-of-bundle, universal-bundle, classifying-space]
+figures: [g11-clsp-mobius, g11-clsp-homotopy, g11-clsp-cells, g11-clsp-gauss, g11-clsp-clutching, g11-clsp-lifting]
+sources: [hatcher2017, hatcher2002, milnor1956a, milnor1956b, mathlib2026]
+source: content/G11-characteristic-classes/01-classifying-spaces/chapter.yaml
+source_hash: "737d814e"
+translator: agent
+reviewed_by: ""
