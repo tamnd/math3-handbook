@@ -77,7 +77,7 @@ In Mathlib, `π_ n X x` is `HomotopyGroup.Pi n X x`, the quotient of the cube ma
 import Mathlib.Topology.Homotopy.HomotopyGroup
 import Mathlib.Topology.Homotopy.Product
 
-open scoped Topology
+open scoped Topology Topology.Homotopy
 
 variable {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y] {x : X} {y : Y}
 

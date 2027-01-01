@@ -14,7 +14,7 @@ $$ (f + g)(s_1, s') = \begin{cases} f(2 s_1, s') & \text{if } s_1 \le \frac{1}{2
 The set $\pi_0(X, x_0)$ is the set of path components of $X$, with the component of $x_0$ as its base point.
 :::
 
-The two lines of @eq:hhgp-sum agree at $s_1 = \frac{1}{2}$, where both give $x_0$. So $f + g$ is continuous by the pasting lemma (@thm:tmap-pasting), and it sends $\partial I^n$ to $x_0$. If $F$ is a homotopy from $f$ to $f'$ and $G$ one from $g$ to $g'$, then the same formula applied to $F_t$ and $G_t$ for each $t$ is a homotopy from $f + g$ to $f' + g'$. So the sum of classes is well defined. @fig:hhgp-sum shows it for $n = 2$.
+The two lines of @eq:hhgp-sum agree at $s_1 = \frac{1}{2}$, where both give $x_0$. So $f + g$ is continuous by the pasting lemma (@thm:tmap-pasting), and it sends $\partial I^n$ to $x_0$. If $F$ is a homotopy from $f$ to $f'$ and $G$ one from $g$ to $g'$, apply the same formula to $F_t$ and $G_t$ for each $t$. This gives a homotopy from $f + g$ to $f' + g'$. So the sum of classes is well defined. @fig:hhgp-sum shows it for $n = 2$.
 
 ::: figure fig:hhgp-sum {fig=g10-hhgp-sum width=0.8}
 The sum $f + g$ for $n = 2$. The left half of the square carries $f$, squeezed to half its width, and the right half carries $g$. The boundary of the square and the middle line $s_1 = \frac{1}{2}$ go to $x_0$.
@@ -26,7 +26,7 @@ For $n = 1$ the cube is the interval, a map $(I, \partial I) \to (X, x_0)$ is a 
 
 The quotient $I^n / \partial I^n$ is a sphere. We fix a homeomorphism once, since the degree of a map needs it.
 
-Let $S^n \subseteq \mathbb{R}^{n+1}$ have the coordinates $(x_0, \ldots, x_n)$, and let $s_0 = (1, 0, \ldots, 0)$ be its base point. For $s \in I^n$ put $u = 2 s - (1, \ldots, 1)$, so that $u \in [-1, 1]^n$. Let $|u|$ be the Euclidean norm and $\| u \|_\infty = \max_i |u_i|$. Put $v = (\| u \|_\infty / |u|) \, u$ for $u \ne 0$ and $v = 0$ for $u = 0$. Then let
+Let $S^n \subseteq \mathbb{R}^{n+1}$ have the coordinates $(y_0, \ldots, y_n)$, and let $s_0 = (1, 0, \ldots, 0)$ be its base point. For $s \in I^n$ put $u = 2 s - (1, \ldots, 1)$, so that $u \in [-1, 1]^n$. Let $|u|$ be the Euclidean norm and $\| u \|_\infty = \max_i |u_i|$. Put $v = (\| u \|_\infty / |u|) \, u$ for $u \ne 0$ and $v = 0$ for $u = 0$. Then let
 $$ \varphi_n(s) = \Bigl( - \cos \pi |v| , \; - \sin(\pi |v|) \, \frac{v}{|v|} \Bigr) \in S^n , $$ {#eq:hhgp-phi}
 with $\varphi_n(s) = (-1, 0, \ldots, 0)$ when $v = 0$. For $n = 1$ this is $\varphi_1(s) = (\cos 2 \pi s, \sin 2 \pi s)$.
 
@@ -38,7 +38,7 @@ Let $n \ge 1$.
 :::
 
 ::: proof
-1. The map $u \mapsto v$ is continuous for $u \ne 0$, and $|v| = \| u \|_\infty$ tends to $0$ as $u \to 0$, so it is continuous at $0$. It is a bijection from $[-1, 1]^n$ onto the disc $D^n$, with the inverse $v \mapsto (|v| / \| v \|_\infty) \, v$, and $|v| = 1$ exactly when $s \in \partial I^n$. The map $\psi(v) = (- \cos \pi |v|, - \sin(\pi |v|) \, v / |v|)$ is continuous on $D^n$, also at $0$, since $\sin(\pi |v|) \to 0$. It sends the unit sphere $S^{n-1}$ to $s_0$. It is injective on the open disc, since $|v| \in [0, 1)$ is fixed by the first coordinate and $v / |v|$ by the others. It is onto: for $x \in S^n$ with $x \ne s_0$ choose $r \in [0, 1)$ with $- \cos \pi r = x_0$, and the direction from the other coordinates. So $\varphi_n$ induces a continuous bijection $\bar{\varphi}_n \colon I^n / \partial I^n \to S^n$ by @thm:spq-quotient-universal. The quotient is compact as the image of $I^n$, and $S^n$ is Hausdorff, so $\bar{\varphi}_n$ is a homeomorphism by @thm:tcpt-homeomorphism.
+1. The map $u \mapsto v$ is continuous for $u \ne 0$, and $|v| = \| u \|_\infty$ tends to $0$ as $u \to 0$, so it is continuous at $0$. It is a bijection from $[-1, 1]^n$ onto the disc $D^n$, with the inverse $v \mapsto (|v| / \| v \|_\infty) \, v$, and $|v| = 1$ exactly when $s \in \partial I^n$. The map $\psi(v) = (- \cos \pi |v|, - \sin(\pi |v|) \, v / |v|)$ is continuous on $D^n$, also at $0$, since $\sin(\pi |v|) \to 0$. It sends the unit sphere $S^{n-1}$ to $s_0$. It is injective on the open disc, since $|v| \in [0, 1)$ is fixed by the first coordinate and $v / |v|$ by the others. It is onto: for $x \in S^n$ with $x \ne s_0$ choose $r \in [0, 1)$ with $- \cos \pi r = y_0$, and the direction from the other coordinates. So $\varphi_n$ induces a continuous bijection $\bar{\varphi}_n \colon I^n / \partial I^n \to S^n$ by @thm:spq-quotient-universal. The quotient is compact as the image of $I^n$, and $S^n$ is Hausdorff, so $\bar{\varphi}_n$ is a homeomorphism by @thm:tcpt-homeomorphism.
 2. Let $q \colon I^n \to I^n / \partial I^n$ be the quotient map. By @thm:spq-quotient-universal a map $f \colon (I^n, \partial I^n) \to (X, x_0)$ is the same as a based map $I^n / \partial I^n \to X$, and by part 1 the same as a based map of $S^n$. A homotopy $F \colon I^n \times I \to X$ that is constant on $\partial I^n \times I$ factors through $(I^n / \partial I^n) \times I$, by @cor:htpy-quotient-homotopy. Conversely a based homotopy of maps of $S^n$, composed with $\varphi_n \times \mathrm{id}$, is a homotopy of maps of cubes. So the classes agree.
 :::
 

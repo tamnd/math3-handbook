@@ -128,7 +128,7 @@ Products of spaces appear in three cases only:
 - a product of two CW complexes with countably many cells;
 - a smash product with a finite CW complex.
 
-In these cases the product of two CW complexes is a CW complex with the product cells, and the exponential law of G1 applies. Compactly generated spaces appear only in Chapter 9.
+In these cases the product of two CW complexes is a CW complex with the product cells. The exponential law of G1 applies when the factor that moves is locally compact Hausdorff, as in the first case. Compactly generated spaces appear only in Chapter 9.
 
 A reference such as "G5, Section 8.2" points to a section of G5. A numbered statement of an earlier book is cited with its label, and the name of the book stands before it where the book is not clear.
 

@@ -38,7 +38,7 @@ Homotopies of $f$ and $g$ give a homotopy of $W_{f, g}$ that keeps $\mathbb{1}$ 
 
 For $k = l = 1$ let a point run once round $S^1$ from $s_0$. Then $\chi_2$ runs round the square from the corner $(1, 1)$ to $(0, 1)$, $(0, 0)$, $(1, 0)$ and back. On these four edges $W_{f, g}$ is $\bar{f}$, $\bar{g}$, $f$ and $g$. So $W_{f, g} \circ \chi_2$ is a reparametrization of $\bar{f} \cdot \bar{g} \cdot f \cdot g$, and $[\alpha, \beta] = \alpha^{-1} \beta^{-1} \alpha \beta$ is a commutator.
 
-The definition is the one of the plan. Let $f' \colon S^k \to X$ and $g' \colon S^l \to X$ be the based maps with $f = f' \circ \varphi_k$ and $g = g' \circ \varphi_l$. The map $\Phi = (\varphi_k \times \varphi_l) \circ \kappa_{k+l}^{-1} \colon D^{k+l} \to S^k \times S^l$ is a characteristic map of the top cell of $S^k \times S^l$, and it sends $S^{k+l-1}$ to $S^k \vee S^l$. For $a \in \partial I^k$ we have $(\varphi_k \times \varphi_l)(a, b) = (s_0, \varphi_l(b))$, so $W_{f, g} = (f' \vee g') \circ (\varphi_k \times \varphi_l)$ on $\partial I^{k+l}$. Hence $[\alpha, \beta]$ is the class of $(f' \vee g') \circ \Phi \circ R_{k+l}$: the attaching map of the top cell, with our convention, composed with $f' \vee g'$.
+We now compare the definition with the attaching map of the top cell of $S^k \times S^l$. Let $f' \colon S^k \to X$ and $g' \colon S^l \to X$ be the based maps with $f = f' \circ \varphi_k$ and $g = g' \circ \varphi_l$. The map $\Phi = (\varphi_k \times \varphi_l) \circ \kappa_{k+l}^{-1} \colon D^{k+l} \to S^k \times S^l$ is a characteristic map of the top cell of $S^k \times S^l$, and it sends $S^{k+l-1}$ to $S^k \vee S^l$. For $a \in \partial I^k$ we have $(\varphi_k \times \varphi_l)(a, b) = (s_0, \varphi_l(b))$, so $W_{f, g} = (f' \vee g') \circ (\varphi_k \times \varphi_l)$ on $\partial I^{k+l}$. Hence $[\alpha, \beta]$ is the class of $(f' \vee g') \circ \Phi \circ R_{k+l}$: the attaching map of the top cell, with our convention, composed with $f' \vee g'$.
 
 ## Spaces with one top cell
 
@@ -74,7 +74,7 @@ The other choice of $a$ is $-a$, which has the same square, so $H(F)$ depends on
 
 This $H$ is the Hopf invariant of G5 up to sign. Let $h = F \circ \bar{\varphi}_{2n-1}^{-1} \colon S^{2n-1} \to S^n$, and let $C'_h = S^n \cup_h D^{2n}$ be the space of G5. Write the points of $D^{2n}$ as $(1 - t) y$ with $y \in S^{2n-1}$. The rule $(1 - t) y \mapsto [t, \bar{\varphi}_{2n-1}^{-1}(y)]$ and the identity of $S^n$ give a map $Q \colon C'_h \to C_F$. On the quotients, $Q$ induces the map $p \colon S W \to \Sigma W$ of @prop:hhgp-reduced-unreduced, after the homeomorphism $D^{2n} / S^{2n-1} \cong S W$ given by $u = 2t - 1$. Here $W$ is a CW complex with the cells $*$ and $e^{2n-1}$, so $p$ is a homotopy equivalence. By @lem:hhgp-top-cell for $C'_h$, with the cube $\kappa_{2n}$, the class $Q^* b$ generates $H^{2n}(C'_h)$, and $Q^* a$ restricts to a generator of $H^n(S^n)$. So $Q^*(a \smile a) = H(F) \, Q^* b$ shows $H(F) = \pm H(h)$ in the sense of G5. In particular, $H(F) \ne 0$ implies that $F$ is not nullhomotopic, by @prop:cup-hopf-basic.
 
-For $n = 2$ identify $\mathbb{C}P^1$ with $S^2$ by a homeomorphism that sends $[1 : 0]$ to $s_0$, so that the Hopf map $\eta$ of @eq:hhgp-hopf-map is based. By @thm:cup-hopf-map, $H(\eta) = \pm 1$, and we choose $z$ for $n = 2$ so that $H(\eta) = 1$. A map $S^{2n-1} \to S^n$ that is not based has a Hopf invariant too: $S^n$ is simply connected, so by @prop:hhgp-free-classes its free class is one based class.
+For $n = 2$ identify $\mathbb{C}P^1$ with $S^2$ by a homeomorphism that sends $[1 : 0]$ to $s_0$, so that the Hopf map $\eta$ of @eq:hhgp-hopf-map is based. By @thm:cup-hopf-map, $H(\eta) = \pm 1$, and we choose $z$ for $n = 2$ so that $H(\eta) = 1$. A map $S^{2n-1} \to S^n$ that is not based has a Hopf invariant too. Its free class holds a based map, and since $S^n$ is simply connected, @prop:hhgp-free-classes says that this free class is one based class. By the invariance in @prop:hhgp-hopf-homomorphism below, all maps of that class have the same $H$.
 
 ## The Hopf invariant of a Whitehead product
 
@@ -94,7 +94,7 @@ $$ \Psi^*(a \smile a) = (x + y)^2 = 2 x y . $$
 With $a \smile a = H b$ and $\Psi^* b = \pm x y$ this gives $H = \pm 2$ for the invariant of G5. By the comparison above, $H(w) = \pm 2$.
 :::
 
-After Chapter 3: Section 3.5 shows that $H \colon \pi_3(S^2) \to \mathbb{Z}$ is an isomorphism. Since $H(\eta) = 1$, the proposition then gives $[\iota_2, \iota_2] = \pm 2 \eta$.
+After Chapters 2 and 3: the Hopf bundle gives $\pi_3(S^2) \cong \pi_3(S^3)$, and Section 3.5 gives $\pi_3(S^3) \cong \mathbb{Z}$. Since $H(\eta) = 1$, $H$ is then an isomorphism, and the proposition gives $[\iota_2, \iota_2] = \pm 2 \eta$.
 
 ## The Hopf invariant is a homomorphism
 
@@ -115,7 +115,7 @@ Let $n \ge 2$. Then $H(f)$ depends only on the class of $f$ in $\pi_{2n-1}(S^n, 
 ::: proof
 *Invariance.* Let $K \colon W \times I \to S^n$ be a based homotopy from $F$ to $F'$. Define $\Theta \colon C_F \to C_{F'}$ as the identity on $S^n$, as $[t, w] \mapsto K(w, 2t)$ for $t \le \frac12$, and as $[t, w] \mapsto [2t - 1, w]$ for $t \ge \frac12$. At $t = 0$ the first rule gives $F(w)$, at $t = \frac12$ both give $F'(w) = [0, w]$, and the collapsed set goes to $s_0$. So $\Theta$ is well defined and continuous. It induces $\bar{\Theta}(t \wedge w) = \max(2t - 1, 0) \wedge w$, which is homotopic to the identity by $t \wedge w \mapsto \max(\frac{t - \lambda / 2}{1 - \lambda / 2}, 0) \wedge w$. So $\bar{\Theta}^* z = z$, and $H(F) = H(F')$ by @lem:hhgp-cone-map.
 
-*Sum.* Let $f$ and $g$ represent two classes, with $F = \hat{f}$ and $G = \hat{g}$. By the proof of @prop:hhgp-spheres, $\widehat{f + g} = (F \vee G) \circ p$ for the pinch map $p \colon W \to W \vee W$, and $r_j \circ p$ is based homotopic to the identity for $j = 1, 2$. Let $Y$ be $S^n$ with two reduced cones on $W$ attached by $F$ and by $G$. It is a space as in @lem:hhgp-top-cell with $r = 2$, and $Y / S^n = \Sigma W \vee \Sigma W$. Let $b_j = \pi_Y^* \varrho_j^* z$, a basis of $H^{2n}(Y)$, and let $a_Y$ restrict to $u$. Write $a_Y \smile a_Y = x b_1 + y b_2$.
+*Sum.* Let $f$ and $g$ represent two classes, with $F = \hat{f}$ and $G = \hat{g}$. By the proof of @prop:hhgp-spheres, $\widehat{f + g} = (F \vee G) \circ p$ for the pinch map $p \colon W \to W \vee W$, and $r_j \circ p$ is based homotopic to the identity for $j = 1, 2$. Let $Y$ be $S^n$ with two reduced cones on $W$ attached by $F$ and by $G$. It is a space as in @lem:hhgp-top-cell with $r = 2$, and $Y / S^n = \Sigma W \vee \Sigma W$. Let $b_j = \pi_Y^* \varrho_j^* z$, a basis of $H^{2n}(Y)$, and let $a_Y$ restrict to a generator $u$ of $H^n(S^n)$. Write $a_Y \smile a_Y = x b_1 + y b_2$.
 
 Let $k_F \colon C_F \to Y$ be the inclusion of the first cone. Then $\pi_Y k_F = \iota_1 \pi$ for the inclusion $\iota_1$ of the first copy of $\Sigma W$. So $k_F^* b_1 = \pi^* (\varrho_1 \iota_1)^* z = b$ and $k_F^* b_2 = 0$, since $\varrho_2 \iota_1$ is constant. Also $k_F^* a_Y$ restricts to $u$. So applying $k_F^*$ to the square gives $x = H(F)$, and in the same way $y = H(G)$.
 

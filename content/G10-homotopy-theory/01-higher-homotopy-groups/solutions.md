@@ -102,7 +102,7 @@ The disc is convex, so $\pi_i(D^n, x_0)$ has one element for each $i \ge 0$ by @
 
 *A relative track lemma.* Let $F \colon I^n \times I \to X$ map $I^{n-1} \times I$ into $A$, with $F(s, t) = \gamma(1 - t)$ for $s \in J^{n-1}$. We claim $[F_1] = [\gamma F_0]$ in $\pi_n(X, A, x_0)$. Copy the proof of @lem:hhgp-track with our $m$, with $\sigma(s)$ in place of $c + 2(s - c)$, and with $\sigma_\mu(s) = (c' + (s' - c')/\mu, s_n / \mu)$ in place of $c + (s - c)/\mu$. The proof uses three facts, and they hold here. First, $m = 1$ on $J^{n-1}$. Second, $\sigma$ and $\sigma_\mu$ send the points with $m(s) = \frac12$, or $m(s) = \mu$, into $J^{n-1}$. Third, they map the face into the face. So $H$ and $K$ are homotopies of triples. On $J^{n-1}$ they take the value $x_0$. On the face they take values in $A$, since $F$ maps the face into $A$ and $\gamma$ lies in $A$.
 
-*The relative standard drag.* For a path $\lambda$ in $A$ that ends at $x$ and a map of triples $f$ into $(X, A, x)$, let $\Phi^{\lambda, f}(s, t)$ be $f(\sigma_\mu(s))$ where $m(s) \le \mu$, and $\lambda(3 - 2 m(s) - t)$ where $m(s) \ge \mu$, with $\mu = 1 - \frac{t}{2}$. As in Section 1.3, both lines give $x$ at $m(s) = \mu$. The value on $J^{n-1}$ is $\lambda(1 - t)$, the face goes into $A$, and the homotopy runs from $f$ to $\lambda f$.
+*The relative standard drag.* Let $\lambda$ be a path in $A$ that ends at $x$, and let $f$ be a map of triples into $(X, A, x)$. Let $\Phi^{\lambda, f}(s, t)$ be $f(\sigma_\mu(s))$ where $m(s) \le \mu$, and $\lambda(3 - 2 m(s) - t)$ where $m(s) \ge \mu$, with $\mu = 1 - \frac{t}{2}$. As in Section 1.3, both lines give $x$ at $m(s) = \mu$. The value on $J^{n-1}$ is $\lambda(1 - t)$, the face goes into $A$, and the homotopy runs from $f$ to $\lambda f$.
 
 1. Now the proofs of parts 1 to 4 of @prop:hhgp-change-basepoint carry over, with the relative track lemma in place of @lem:hhgp-track. In part 1 the homotopies of $\gamma$ stay in $A$. In part 2 the sum uses $s_1$, which is one of the coordinates of $s'$ since $n \ge 2$. On the line $s_1 = \frac12$ both parts of $\Phi^{\gamma, f} + \Phi^{\gamma, g}$ take their values on $J^{n-1}$, which are $\gamma(1 - t)$. So $\gamma \cdot [f] = [\gamma f]$ is well defined, it is a homomorphism, and $(\gamma \cdot \delta) \cdot a = \gamma \cdot (\delta \cdot a)$. The constant loop acts as the identity, so each $\gamma$ acts by an automorphism with the inverse $\bar{\gamma}$.
 2. On the face $s_n = 0$ we have $m(s) = 2 \| s' - c' \|_\infty$ and $\sigma(s) = (c' + 2(s' - c'), 0)$. So the restriction of $\gamma f$ to the face is the map @eq:hhgp-drag in $I^{n-1}$, built from the restriction of $f$. So $\partial (\gamma \cdot a) = \gamma \cdot \partial a$. Next let $b = [g] \in \pi_n(X, x_0)$, and let $G$ be the absolute standard drag @eq:hhgp-standard-drag for $\gamma$ and $g$. On $\partial I^n$ it takes the value $\gamma(1 - t)$, which lies in $A$. So $G$ satisfies the conditions of the relative track lemma. It gives $[G_1] = [\gamma^{\mathrm{rel}} g]$ in $\pi_n(X, A, x_0)$, where $\gamma^{\mathrm{rel}} g$ is the relative drag. Here $G_1$ is the absolute drag of $g$, which represents $i_* \gamma \cdot b$. So $j_*(i_* \gamma \cdot b) = \gamma \cdot j_* b$.
@@ -126,7 +126,7 @@ A cube map into $X \times Y$ is a pair of cube maps. We compose with `Continuous
 import Mathlib.Topology.Homotopy.HomotopyGroup
 import Mathlib.Topology.Homotopy.Product
 
-open scoped Topology
+open scoped Topology Topology.Homotopy
 
 variable {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y] {x : X} {y : Y}
 

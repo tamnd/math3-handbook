@@ -25,13 +25,13 @@ Here is a third case, which is new. By cellular approximation, each map $S^1 \to
 
 ## The questions of the chapter
 
-The fibres of $\eta$ link once. The maps $(z, w) \mapsto [z^a : w^b]$ give fibres that link $a b$ times, as Section 1.9 shows by a program. Three questions follow.
+The fibres of $\eta$ link once. For the maps $(z, w) \mapsto [z^a : w^b]$, two fibres over points $[c : 1]$ with $c \ne 0$ link $a b$ times, up to sign, as Section 1.9 shows by a program. Three questions follow.
 
 1. Do the classes of maps $S^n \to X$ form a group, as they do for $n = 1$?
 2. How do these groups depend on the base point, and how do they behave under products, coverings and the operations of homotopy theory?
 3. Can we compute any of them that homology does not already give?
 
-Sections 1.2 and 1.3 answer the first question: the classes form a group $\pi_n(X, x_0)$, abelian for $n \ge 2$, and $\pi_1$ acts on it. Sections 1.4 to 1.7 answer the second. Section 1.8 answers the third in one case: the Hopf invariant is a homomorphism $\pi_3(S^2) \to \mathbb{Z}$, and it sends the class $\eta$ to $\pm 1$. So $\pi_3(S^2)$ contains a copy of $\mathbb{Z}$. Chapter 3 shows that it is all of $\pi_3(S^2)$.
+Sections 1.2 and 1.3 answer the first question: the classes form a group $\pi_n(X, x_0)$, abelian for $n \ge 2$, and $\pi_1$ acts on it. Sections 1.4 to 1.7 answer the second. Section 1.8 answers the third in one case: the Hopf invariant is a homomorphism $\pi_3(S^2) \to \mathbb{Z}$, and it sends the class $\eta$ to $\pm 1$. So $\pi_3(S^2)$ contains a copy of $\mathbb{Z}$. Chapters 2 and 3 show that it is all of $\pi_3(S^2)$.
 
 ::: check chk:hhgp-opening
 1. Why is $\eta_* \colon H_3(S^3) \to H_3(S^2)$ the zero map, although $\eta$ is onto?

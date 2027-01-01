@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-You can now compute homotopy groups from the long exact sequences of pairs and fibrations, and from coverings and products. You can find the first nonzero homotopy group of a space with the Hurewicz theorem, and you can decide with Whitehead's theorem when a map is a homotopy equivalence. You can represent cohomology by maps to Eilenberg-MacLane spaces, and you can build a space from its Postnikov tower. You can run the Serre spectral sequence with its products, compute with Steenrod squares, and find the first stems of the homotopy groups of spheres. You can read the languages of simplicial sets, model categories and spectra, and you can run the Adams spectral sequence in small degrees. These skills open several roads. On 2027-01-01 none of the books below had a chapter, so this section names them in words and gives no links.
+You can now compute homotopy groups from the long exact sequences of pairs and fibrations, and from coverings and products. You can find the first nonzero homotopy group of a space with the Hurewicz theorem, and you can decide with Whitehead's theorem when a map is a homotopy equivalence. You can represent cohomology by maps to Eilenberg-MacLane spaces, and you can build a space from its Postnikov tower. You can run the Serre spectral sequence with its products, compute with Steenrod squares, and find the first stems of the homotopy groups of spheres. You can read the languages of simplicial sets, model categories and spectra, and you can run the Adams spectral sequence in small degrees. These skills open several roads. On 2027-01-01 only F11 of the books below had its chapters. This section names the other books in words and gives no links.
 
 ## G11 Characteristic Classes
 
@@ -34,7 +34,7 @@ Quillen defined the higher algebraic K-groups of a ring $R$ as homotopy groups. 
 
 ## F11 Homotopy Type Theory
 
-F11 reads the types of a type theory as spaces and equalities as paths. It has H-spaces, fibre sequences, connected maps and the suspension theorem of Freudenthal for types. The notes of Chapters 1 to 3 compare them with the notions for spaces.
+F11 reads the types of a type theory as spaces and equalities as paths. It has H-spaces (F11, @sec:hfib-h-spaces) and the long exact sequence of a fibration (F11, @sec:hfib-long-exact). It also has connected maps (F11, @sec:trnc-connected) and the suspension theorem of Freudenthal (F11, @sec:freu-statement), all for types. The notes of Chapters 1 to 3 compare them with the notions for spaces.
 
 ## F23 Univalent Foundations
 

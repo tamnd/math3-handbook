@@ -14,7 +14,7 @@ Let $X$ be a space with a point $x_0$. The **loop space** $\Omega X$ is the set 
 Let $X$ be a space with a point $x_0$. The **reduced suspension** $\Sigma X$ is the quotient of $I \times X$ that collapses the set $\partial I \times X \cup I \times \{ x_0 \}$ to one point, the base point of $\Sigma X$. We write $t \wedge x$ for the image of $(t, x)$. A based map $f \colon X \to Y$ gives the based map $\Sigma f(t \wedge x) = t \wedge f(x)$.
 :::
 
-The plan of this volume writes $X \times I$ in place of $I \times X$. The swap of the two factors is a homeomorphism, so the two quotients are homeomorphic. We put the new coordinate first because the sum in @eq:hhgp-sum uses the first coordinate. @fig:hhgp-suspension shows the collapsed set.
+Hatcher [@hatcher2002, Example 0.10] writes $X \times I$ in place of $I \times X$. The swap of the two factors is a homeomorphism, so the two quotients are homeomorphic. We put the new coordinate first because the sum in @eq:hhgp-sum uses the first coordinate. @fig:hhgp-suspension shows the collapsed set.
 
 ::: figure fig:hhgp-suspension {fig=g10-hhgp-suspension width=0.85}
 (a) The cylinder $I \times X$ for $X = S^1$. The two end circles and the segment $I \times \{ x_0 \}$, in colour, are the collapsed set. (b) The quotient $\Sigma S^1$, a sphere. The dot is its base point, the image of the collapsed set.
@@ -51,7 +51,7 @@ Let $n \ge 0$. The rule that sends a map $G \colon (I^n, \partial I^n) \to (\Ome
 :::
 
 ::: proof
-For $n = 0$ we read $I^0$ as a point with empty boundary, so a map $G$ is a point of $\Omega X$, and a homotopy of such maps is a path in $\Omega X$.
+For $n = 0$ we read $I^0$ as a point with empty boundary. Then a map $G$ is a point of $\Omega X$, and a homotopy of such maps is a path in $\Omega X$.
 
 By parts 1 and 2 of @thm:fsp-exponential-law, $G \mapsto F$ is a bijection from the maps $I^n \to \Omega X$ onto the maps $F \colon I \times I^n \to X$ with $F(t, s) = x_0$ for $t \in \partial I$. In this bijection $G(s) = c$ exactly when $F(t, s) = x_0$ for all $t$. So $G$ sends $\partial I^n$ to $c$ exactly when $F$ sends $\partial I^{n+1}$ to $x_0$. The same argument with $I^n \times I$ in place of $I^n$ matches the homotopies of maps $(I^n, \partial I^n) \to (\Omega X, c)$ with the homotopies of maps $(I^{n+1}, \partial I^{n+1}) \to (X, x_0)$. So the rule is a bijection of classes. For $n = 0$ it matches the path components of $\Omega X$ with the classes of loops.
 
@@ -65,7 +65,7 @@ The two sums use different coordinates: the sum in $\pi_n(\Omega X)$ uses $s_1$,
 The map $\kappa_X \colon X \to \Omega \Sigma X$, $\kappa_X(x)(t) = t \wedge x$, is the map $f^\sharp$ of @thm:hhgp-suspension-loop for $f = \mathrm{id}$, so it is a based map.
 
 ::: definition def:hhgp-suspension-map (The suspension homomorphism) {lean="none: math3-lean has no tie to this label yet"}
-Let $i \ge 0$. The **suspension homomorphism** $E \colon \pi_i(X, x_0) \to \pi_{i+1}(\Sigma X)$ sends the class of $f \colon (I^i, \partial I^i) \to (X, x_0)$ to the class of $(t, s) \mapsto t \wedge f(s)$.
+Let $i \ge 0$. The **suspension homomorphism** $E \colon \pi_i(X, x_0) \to \pi_{i+1}(\Sigma X)$ sends the class of $f \colon (I^i, \partial I^i) \to (X, x_0)$ to the class of $(t, s) \mapsto t \wedge f(s)$. For $i = 0$ it is a map of based sets, and for $i \ge 1$ it is a homomorphism, as the next paragraph shows.
 :::
 
 The map $(\kappa_X)_*$ sends $[f]$ to the class of $s \mapsto (t \mapsto t \wedge f(s))$, and @cor:hhgp-loop-shift sends that class to $E[f]$. So $E$ is the composite of $(\kappa_X)_*$ and the bijection of @cor:hhgp-loop-shift. For $i \ge 1$ both are homomorphisms (@prop:hhgp-induced), so $E$ is a homomorphism. The construction also shows that $E$ is well defined. In terms of spheres, $E[f] = [\Sigma f]$ after the identification of @eq:hhgp-sphere-suspension. For the identity of $S^n$, @eq:hhgp-sphere-suspension gives

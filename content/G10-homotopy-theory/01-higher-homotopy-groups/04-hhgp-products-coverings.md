@@ -2,7 +2,7 @@
 title: Products and coverings
 ---
 
-The torus is $S^1 \times S^1$, and the line $\mathbb{R}$ covers each factor. A map of a cube into the torus is a pair of maps into circles, and a map of a cube into a circle lifts to the line, which is contractible. So we expect $\pi_n(T^2) = 0$ for $n \ge 2$. This section proves the two facts behind this: homotopy groups take products to products, and a covering does not change $\pi_n$ for $n \ge 2$.
+The torus is $S^1 \times S^1$, and the line $\mathbb{R}$ covers each factor. A map of a cube into the torus is a pair of maps into circles. A map of a cube into a circle lifts to the line, which is contractible. So we expect $\pi_n(T^2) = 0$ for $n \ge 2$. This section proves the two facts behind this: homotopy groups take products to products, and a covering does not change $\pi_n$ for $n \ge 2$.
 
 ## Products
 
@@ -67,7 +67,7 @@ Let $\tau \colon \tilde{X} \to \tilde{X}$ be the shift $x \mapsto x + 1$ on the 
 $$ D(T a) = t \, D(a) . $$
 Let $i_k \colon (I^2, \partial I^2) \to (\tilde{X}, k)$ be $\varphi_2$ followed by the inclusion of $S^2_k$, and let $e_k = \beta_{\sigma_k} [i_k]$. In the same way $D(e_k) = t^k$, since $r_j \circ i_k$ has degree $1$ for $j = k$ and is constant for $j \ne k$. So $D$ is onto.
 
-With the generator of $\pi_1(X)$ acting as $t$, the group $\pi_2(X)$ is a module over $\mathbb{Z}[t, t^{-1}]$, and $D \circ (p_*)^{-1}$ is a map of modules from $\pi_2(S^1 \vee S^2)$ onto the free module on one generator. In Section 3.5, the result on wedges of spheres shows that this map is an isomorphism. Already now, $\mathbb{Z}[t, t^{-1}]$ is not finitely generated as an abelian group, so neither is $\pi_2(S^1 \vee S^2)$, although $S^1 \vee S^2$ is a finite CW complex.
+With the generator of $\pi_1(X)$ acting as $t$, the group $\pi_2(X)$ is a module over $\mathbb{Z}[t, t^{-1}]$. Then $D \circ (p_*)^{-1}$ is a map of modules from $\pi_2(S^1 \vee S^2)$ onto the free module on one generator. In Section 3.5, the result on wedges of spheres shows that this map is an isomorphism. Already now, $\mathbb{Z}[t, t^{-1}]$ is not finitely generated as an abelian group, so neither is $\pi_2(S^1 \vee S^2)$, although $S^1 \vee S^2$ is a finite CW complex.
 :::
 
 ::: check chk:hhgp-products-coverings

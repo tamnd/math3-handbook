@@ -88,7 +88,7 @@ For $x_0 \in X$ and $n \ge 1$, $\partial \colon \pi_n(C X, X, x_0) \to \pi_{n-1}
 
 The cone is contractible by @prop:htpy-cone-contractible, so $\pi_n(C X, x_0) = 0$ for all $n \ge 0$ by @prop:hhgp-homotopy-invariance. For $n \ge 2$ the exact sequence $0 \to \pi_n(C X, X) \to \pi_{n-1}(X) \to 0$ makes $\partial$ an isomorphism. For $n = 1$ exactness at $\pi_0(X)$ shows that $\partial$ is onto. It is injective: let $f$ and $g$ be paths in $C X$ from points of $X$ to $x_0$, with $f(0)$ and $g(0)$ joined by a path $\delta$ in $X$. The cone is simply connected, so $f \simeq_p \delta \cdot g$ by @prop:fgrp-path-laws. The paths $\delta(u + (1 - u) t)$ followed by $g$ form a homotopy of maps of triples from $\delta \cdot g$ to $g$, after a reparametrization. So $[f] = [g]$.
 
-By @thm:svk-every-group each group $G$ is $\pi_1(X_G)$ for a CW complex $X_G$ of dimension $2$. So $G \cong \pi_2(C X_G, X_G)$, and each group is a relative $\pi_2$. In particular $\pi_2(X, A)$ need not be abelian.
+By @thm:svk-every-group each group $G$ is $\pi_1(X_G)$ for a CW complex $X_G$ of dimension at most $2$. So $G \cong \pi_2(C X_G, X_G)$, and each group is a relative $\pi_2$. In particular $\pi_2(X, A)$ need not be abelian.
 :::
 
 ::: check chk:hhgp-relative
