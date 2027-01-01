@@ -11047,6 +11047,54 @@
     vi: định lý Lidskii
   home: A17/04-schur-horn/06-shor-lidskii
   prerequisites: [majorization, ky-fan-maximum-principle]
+- id: fan-dominance
+  term:
+    en: Fan's dominance theorem
+    vi: định lý so sánh chuẩn của Fan
+  forms:
+    en: [Fan dominance theorem]
+  home: A17/05-invariant-norms/03-uinv-dominance
+  prerequisites: [weak-majorization, singular-value, normed-space]
+- id: von-neumann-trace-inequality
+  term:
+    en: von Neumann's trace inequality
+    vi: bất đẳng thức vết von Neumann
+  forms:
+    en: [von Neumann trace inequality]
+  home: A17/05-invariant-norms/04-uinv-duality
+  prerequisites: [singular-value, trace]
+- id: mirsky-singular-value-theorem
+  term:
+    en: Mirsky's theorem on singular values
+    vi: định lý Mirsky về giá trị kỳ dị
+  forms:
+    en: [Mirsky's theorem]
+  home: A17/05-invariant-norms/05-uinv-mirsky
+  prerequisites: [lidskii-theorem, singular-value]
+- id: compound-matrix
+  term:
+    en: compound matrix
+    vi: ma trận phức hợp
+  forms:
+    en: [compound matrices, compound]
+  home: A17/05-invariant-norms/07-uinv-compound
+  prerequisites: [minor, exterior-power]
+- id: weyl-majorant-theorem
+  term:
+    en: Weyl's majorant theorem
+    vi: định lý trội Weyl
+  forms:
+    en: [Weyl majorant theorem]
+  home: A17/05-invariant-norms/07-uinv-compound
+  prerequisites: [compound-matrix, log-majorization, singular-value]
+- id: dual-gauge-function
+  term:
+    en: dual gauge function
+    vi: hàm cỡ đối ngẫu
+  forms:
+    en: [dual gauge functions]
+  home: A17/05-invariant-norms/04-uinv-duality
+  prerequisites: [normed-space, dual-space, permutation-matrix]
 - id: skew-derivation
   term:
     en: skew derivation

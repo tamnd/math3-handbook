@@ -1,0 +1,12 @@
+key: horn1950
+type: article
+authors: [Alfred Horn]
+title: On the Singular Values of a Product of Completely Continuous Operators
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 36
+number: 7
+year: 1950
+pages: 374-375
+doi: 10.1073/pnas.36.7.374
+open: true
+note: Proves the inequalities between the products of the k largest singular values of a product of two compact operators and those of the factors.
