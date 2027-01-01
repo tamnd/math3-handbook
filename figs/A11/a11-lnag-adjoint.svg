@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.11pt" height="101.67pt" viewBox="0 0 319.11 101.67">
-<!-- figure a11-lnag-adjoint from figs/A11/a11-lnag-adjoint.py, function adjoint; no label -->
-<metadata id="m3-figure">{"name": "a11-lnag-adjoint", "source": "figs/A11/a11-lnag-adjoint.py", "function": "adjoint", "labels": [], "sha256": "b40420940bffeeec3c3c4c22f650726994c1703e9e6892dcf79048169ba45a0f", "alt": "Two panels. Left: axes labelled e and f, a grey unit square, and the coloured rectangle of width 2 and height 1/2 that is its image under Ad(t) for t = diag(a, 1/a) with a^2 = 2. Right: axes labelled e and h, a grey unit square, and the coloured parallelogram with corners 0, e, h - e, h - 2e, its image under Ad(u) for u the upper unitriangular matrix with entry 1."}</metadata>
+<!-- figure a11-lnag-adjoint from figs/A11/a11-lnag-adjoint.py, function adjoint; fig:lnag-adjoint -->
+<metadata id="m3-figure">{"name": "a11-lnag-adjoint", "source": "figs/A11/a11-lnag-adjoint.py", "function": "adjoint", "labels": ["fig:lnag-adjoint"], "sha256": "b40420940bffeeec3c3c4c22f650726994c1703e9e6892dcf79048169ba45a0f", "alt": "Two panels. Left: axes labelled e and f, a grey unit square, and the coloured rectangle of width 2 and height 1/2 that is its image under Ad(t) for t = diag(a, 1/a) with a^2 = 2. Right: axes labelled e and h, a grey unit square, and the coloured parallelogram with corners 0, e, h - e, h - 2e, its image under Ad(u) for u the upper unitriangular matrix with entry 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

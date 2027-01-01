@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.86pt" height="139.33pt" viewBox="0 0 173.86 139.33">
-<!-- figure a11-lnag-strict from figs/A11/a11-lnag-strict.py, function strict; no label -->
-<metadata id="m3-figure">{"name": "a11-lnag-strict", "source": "figs/A11/a11-lnag-strict.py", "function": "strict", "labels": [], "sha256": "32f19736085457f324fde7229b86805db39681adf02bd3681d3ff9db64f6a4b1", "alt": "The plane with its axes. A coloured cubic curve H through the origin, flat at the origin, and the horizontal axis K. They meet only at the origin, the black dot 0. A thick grey arrow along the horizontal axis from the origin is labelled Lie H = Lie K."}</metadata>
+<!-- figure a11-lnag-strict from figs/A11/a11-lnag-strict.py, function strict; fig:lnag-strict -->
+<metadata id="m3-figure">{"name": "a11-lnag-strict", "source": "figs/A11/a11-lnag-strict.py", "function": "strict", "labels": ["fig:lnag-strict"], "sha256": "32f19736085457f324fde7229b86805db39681adf02bd3681d3ff9db64f6a4b1", "alt": "The plane with its axes. A coloured cubic curve H through the origin, flat at the origin, and the horizontal axis K. They meet only at the origin, the black dot 0. A thick grey arrow along the horizontal axis from the origin is labelled Lie H = Lie K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.24pt" height="154.24pt" viewBox="0 0 154.24 154.24">
-<!-- figure a11-lnag-opening from figs/A11/a11-lnag-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "a11-lnag-opening", "source": "figs/A11/a11-lnag-opening.py", "function": "opening", "labels": [], "sha256": "aa63f46c6a615f16caa45b04a0617dd7b5a17a32c035fc74d6123638835eb6d5", "alt": "A square piece of the plane, shaded: the orbit of the nonzero vectors. The origin is a black dot, labelled with the set containing 0: the closed orbit. Four coloured dots on the positive x-axis, at 1.5, 1, 0.5 and 0.25, show the vectors diag(t, 1/t) e_1, the one at 1 labelled e_1; an arrow under them points to the origin."}</metadata>
+<!-- figure a11-lnag-opening from figs/A11/a11-lnag-opening.py, function opening; fig:lnag-opening -->
+<metadata id="m3-figure">{"name": "a11-lnag-opening", "source": "figs/A11/a11-lnag-opening.py", "function": "opening", "labels": ["fig:lnag-opening"], "sha256": "aa63f46c6a615f16caa45b04a0617dd7b5a17a32c035fc74d6123638835eb6d5", "alt": "A square piece of the plane, shaded: the orbit of the nonzero vectors. The origin is a black dot, labelled with the set containing 0: the closed orbit. Four coloured dots on the positive x-axis, at 1.5, 1, 0.5 and 0.25, show the vectors diag(t, 1/t) e_1, the one at 1 labelled e_1; an arrow under them points to the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
