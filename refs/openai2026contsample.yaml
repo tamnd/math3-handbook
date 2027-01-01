@@ -6,6 +6,6 @@ title: "Exact Uniform Sampling of Contingency Tables with Arbitrary Margins"
 series: Preprint of September 24, 2026
 publisher: OpenAI
 year: 2026
-url: https://github.com/openai/math/blob/main/preprints/Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026/paper.pdf
+url: https://github.com/openai/math/blob/main/preprints/Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026/main.pdf
 open: true
 note: Claims an exactly uniform sampler for the contingency tables with given margins written in binary, which stops with probability 1 in expected time polynomial in the numbers of rows and columns and in log(N + 1), and a sampler within 2^{-k} of uniform in a bounded time. Not refereed.

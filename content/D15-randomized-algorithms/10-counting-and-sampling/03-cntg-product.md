@@ -71,11 +71,12 @@ $$
     = \frac{\rho_i^2}{s} \Big(\frac{1}{\rho_i} - 1\Big)
     \le \frac{\rho_i^2}{s} ,
 $$
-since $\rho_i \ge \frac12$ by @prop:cntg-matching-ratios. So @thm:cntg-product-estimator holds with $c = 1$ and $\ell = m$. Run the method with $\varepsilon/2$ in place of $\varepsilon$, so with $s = \lceil 64 m/\varepsilon^2 \rceil$. Then with probability at least $\frac78$ the product $Y$ lies within the factor $1 \pm \varepsilon/2$ of $\mathbb{E} Y = 1/|\mathcal{M}(G)|$. For $\varepsilon \le 1$ we have $1/(1 + \varepsilon/2) \ge 1 - \varepsilon$ and $1/(1 - \varepsilon/2) \le 1 + \varepsilon$, the second since $(1 + \varepsilon)(1 - \varepsilon/2) = 1 + \varepsilon(1 - \varepsilon)/2 \ge 1$. So $1/Y$ lies within the factor $1 \pm \varepsilon$ of $|\mathcal{M}(G)|$. The median of $\lceil 8 \ln(1/\delta) \rceil$ runs, rounded up to an odd number, gives an $(\varepsilon, \delta)$ estimate by @cor:cntg-median-product.
+since $\rho_i \ge \frac12$ by @prop:cntg-matching-ratios. So @thm:cntg-product-estimator holds with $c = 1$ and $\ell = m$. Run the method with $\varepsilon/2$ in place of $\varepsilon$, so with $s = \lceil 64 m/\varepsilon^2 \rceil$. Then with probability at least $\frac78$ the product $Y$ lies within the factor $1 \pm \varepsilon/2$ of $\mathbb{E} Y = 1/|\mathcal{M}(G)|$. For $\varepsilon \le 1$ we have $1/(1 + \varepsilon/2) \ge 1 - \varepsilon$ and $1/(1 - \varepsilon/2) \le 1 + \varepsilon$, the second since $(1 + \varepsilon)(1 - \varepsilon/2) = 1 + \varepsilon(1 - \varepsilon)/2 \ge 1$. So $1/Y$ lies within the factor $1 \pm \varepsilon$ of $|\mathcal{M}(G)|$. The median of $\lceil 8 \ln(1/\delta) \rceil$ runs, rounded up to an odd number, gives an $(\varepsilon, \delta)$ estimate by @cor:cntg-median-product. If a run gives $Y = 0$, put $1/Y = +\infty$. The map $y \mapsto 1/y$ reverses the order, so the median of the reciprocals is still $1/M$, and $M > 0$ on the event of @cor:cntg-median-product.
 
 ```go file=examples/D15/counting/counting.go region=product
-// ProductMatchings runs the product estimator for the number of matchings of g once, with s exact samples for
-// each ratio. It returns the estimate 1/Y and the product Y of the sample means.
+// ProductMatchings runs the product estimator for the number of matchings of
+// g once, with s exact samples for each ratio. It returns the estimate 1/Y
+// and the product Y of the sample means.
 func ProductMatchings(g *Graph, s int, rng *rand.Rand) (float64, float64) {
     y := 1.0
     for i := 1; i <= len(g.Edges); i++ {
@@ -94,6 +95,7 @@ func ProductMatchings(g *Graph, s int, rng *rand.Rand) (float64, float64) {
     }
     return 1 / y, y
 }
+
 ```
 
 The function `Sample` of the package draws an exactly uniform matching of a small graph. It walks down the tree of @ex:cntg-self-reducible and uses exact counts, as @exr:cntg-exact-sampler explains. Exact counts are only possible for small graphs, so this is a test of the estimator and not a method for large graphs. For large graphs the samples come from a Markov chain, and @sec:cntg-jvv-counting deals with the bias that the chain leaves.

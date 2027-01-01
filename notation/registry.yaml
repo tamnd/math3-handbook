@@ -12878,6 +12878,8 @@ symbols:
         meaning: 'the holomorphically convex hull of a compact set K in a complex manifold X, as \hat K_X'
       - scope: G27/03-stone-cech-compactification
         meaning: 'the set of the z-ultrafilters that contain a zero set Z, as \hat Z, and the set of the ultrafilters on N that contain A, as \hat A'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the result of one call of the counter at the node $y$, a median of runs, as $\hat C(y)$'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -19074,6 +19076,9 @@ symbols:
     meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
     concept: syzygy-module
     volume: A10
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the set of the proper $q$-colourings of the graph $H$, as $\Omega_q(H)$'
   # N13 Harmonic Analysis, Chapter 5
   - latex: 'r_j'
     meaning: the Rademacher functions on [0, 1)
@@ -26159,13 +26164,22 @@ symbols:
     volume: D15
   # D15 Randomized Algorithms, Chapter 10
   - latex: 'G_{.}'
-    meaning: 'the graph with the vertices of $G$ and its first $i$ edges $e_1, \dots, e_i$, as $G_i$'
+    meaning: 'a graph with an index, as $G_i$; the chapter that uses it says which graph'
     volume: D15
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the graph with the vertices of $G$ and its first $i$ edges $e_1, \dots, e_i$, as $G_i$'
   - latex: 'X_{.}'
-    meaning: 'the share of the samples for the ratio $i$ that lie in the smaller set, as $X_i$'
-    concept: product-estimator
+    meaning: 'a random variable with an index, as $X_i$; the chapter that uses it says which variable'
     volume: D15
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the share of the samples for the ratio $i$ that lie in the smaller set, as $X_i$'
+        concept: product-estimator
   - latex: '\tilde{p}'
-    meaning: 'the estimated probability of a path of the tree of self-reducibility'
-    concept: almost-uniform-sampler
+    meaning: 'a probability that is estimated or changed, written next to the probability $p$; the chapter that uses it says which'
     volume: D15
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the estimated probability of a path of the tree of self-reducibility'
+        concept: almost-uniform-sampler

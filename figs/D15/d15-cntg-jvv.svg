@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.03pt" height="204.39pt" viewBox="0 0 378.03 204.39">
 <!-- figure d15-cntg-jvv from figs/D15/d15-cntg-jvv.py, function draw; fig:cntg-jvv -->
-<metadata id="m3-figure">{"name": "d15-cntg-jvv", "source": "figs/D15/d15-cntg-jvv.py", "function": "draw", "labels": ["fig:cntg-jvv"], "sha256": "fd07b11bd50f83b32d1c564305ab69ebf936574c78528d4ab2208cae40aa0e60", "alt": "Two panels. Left: the tree of the matchings of the cycle with four vertices, drawn with dots, with the estimated count of each inner node beside it and the estimated share on each step. The counts are exact except at three nodes, drawn in a second colour: 3 times e to the 0.1, 2 times e to the -0.1, and 2 times e to the 0.05. The root has the shares 0.46, 0.25 and 0.29. Right: seven bars, one for each matching, with heights between about 0.125 and 0.153, the estimated probabilities p tilde. A dashed horizontal line marks the level beta = e^{-0.9}/7, about 0.058. The part of each bar below the line is filled and the part above it is pale, the part that the rejection step removes."}</metadata>
+<metadata id="m3-figure">{"name": "d15-cntg-jvv", "source": "figs/D15/d15-cntg-jvv.py", "function": "draw", "labels": ["fig:cntg-jvv"], "sha256": "a70840e7cda021d85e5639fbff7e76983f2822885708a46455a677ac4b0b7f02", "alt": "Two panels. Panel (a), on the left: the tree of the matchings of the cycle with four vertices, drawn with dots, with the estimated count of each inner node beside it and the estimated share on each step. The counts are exact except at three nodes, drawn in a second colour: 3 times e to the 0.1, 2 times e to the -0.1, and 2 times e to the 0.05. The root has the shares 0.46, 0.25 and 0.29. Panel (b), on the right: seven bars, one for each matching, with heights between about 0.125 and 0.153, the estimated probabilities p tilde. A dashed horizontal line marks the level beta = e^{-0.9}/7, about 0.058. The part of each bar below the line is filled and the part above it is pale, the part that the rejection step removes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -293,19 +293,19 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="143.444" y="141.286"/>
-<use xlink:href="#glyph-0-10" x="145.704" y="141.286"/>
-<use xlink:href="#glyph-0-2" x="148.937" y="141.286"/>
+<use xlink:href="#glyph-0-2" x="145.704" y="141.286"/>
+<use xlink:href="#glyph-0-10" x="148.937" y="141.286"/>
 <use xlink:href="#glyph-0-13" x="152.17" y="141.286"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="167.496" y="102.34"/>
-<use xlink:href="#glyph-0-10" x="169.756" y="102.34"/>
-<use xlink:href="#glyph-0-2" x="172.989" y="102.34"/>
+<use xlink:href="#glyph-0-4" x="169.756" y="102.34"/>
+<use xlink:href="#glyph-0-8" x="172.989" y="102.34"/>
 <use xlink:href="#glyph-0-14" x="176.222" y="102.34"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="178.906" y="102.34"/>
-<use xlink:href="#glyph-0-8" x="182.139" y="102.34"/>
+<use xlink:href="#glyph-0-2" x="178.906" y="102.34"/>
+<use xlink:href="#glyph-0-10" x="182.139" y="102.34"/>
 <use xlink:href="#glyph-0-13" x="185.373" y="102.34"/>
 </g>
 <g fill="#1f2328">
@@ -395,19 +395,19 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="330.654" y="180.231"/>
-<use xlink:href="#glyph-0-10" x="332.914" y="180.231"/>
-<use xlink:href="#glyph-0-2" x="336.147" y="180.231"/>
+<use xlink:href="#glyph-0-2" x="332.914" y="180.231"/>
+<use xlink:href="#glyph-0-10" x="336.147" y="180.231"/>
 <use xlink:href="#glyph-0-13" x="339.38" y="180.231"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="344.193" y="180.231"/>
-<use xlink:href="#glyph-0-10" x="346.453" y="180.231"/>
-<use xlink:href="#glyph-0-2" x="349.686" y="180.231"/>
+<use xlink:href="#glyph-0-4" x="346.453" y="180.231"/>
+<use xlink:href="#glyph-0-8" x="349.686" y="180.231"/>
 <use xlink:href="#glyph-0-14" x="352.919" y="180.231"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="355.603" y="180.231"/>
-<use xlink:href="#glyph-0-8" x="358.836" y="180.231"/>
+<use xlink:href="#glyph-0-2" x="355.603" y="180.231"/>
+<use xlink:href="#glyph-0-10" x="358.836" y="180.231"/>
 <use xlink:href="#glyph-0-13" x="362.069" y="180.231"/>
 </g>
 <g fill="#1f2328">

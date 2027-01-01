@@ -1,8 +1,11 @@
-// Package counting has the programs of D15 Chapter 10. It counts the matchings of small graphs exactly, by the
-// recursion on the lowest vertex and, for grids, by a transfer method over the rows. It draws exactly uniform
-// matchings from these counts, runs the product estimator with exact samplers and with a chain sampler for
-// colourings, runs the estimator of Karp and Luby for formulas in disjunctive normal form, and runs the sampler of
-// Jerrum, Valiant and Vazirani that turns an approximate counter into a sampler.
+// Package counting has the programs of D15 Chapter 10. It counts the
+// matchings of small graphs exactly, by the recursion on the lowest vertex
+// and, for grids, by a transfer method over the rows. It draws exactly
+// uniform matchings from these counts, runs the product estimator with exact
+// samplers and with a chain sampler for colourings, runs the estimator of
+// Karp and Luby for formulas in disjunctive normal form, and runs the sampler
+// of Jerrum, Valiant and Vazirani that turns an approximate counter into a
+// sampler.
 package counting
 
 import (
@@ -11,14 +14,16 @@ import (
 	"math/rand/v2"
 )
 
-// Graph is a simple graph on the vertices 0, ..., N-1, with its edges in a fixed order.
+// Graph is a simple graph on the vertices 0, ..., N-1, with its edges in a
+// fixed order.
 type Graph struct {
 	N     int
 	Adj   [][]int
 	Edges [][2]int
 }
 
-// NewGraph returns the graph on n vertices with the given edges, in the given order.
+// NewGraph returns the graph on n vertices with the given edges, in the given
+// order.
 func NewGraph(n int, edges [][2]int) *Graph {
 	g := &Graph{N: n, Adj: make([][]int, n)}
 	for _, e := range edges {
@@ -58,7 +63,8 @@ func Complete(n int) *Graph {
 	return NewGraph(n, e)
 }
 
-// CompleteBipartite returns K_{a,b}, with the sides 0, ..., a-1 and a, ..., a+b-1.
+// CompleteBipartite returns K_{a,b}, with the sides 0, ..., a-1 and a, ...,
+// a+b-1.
 func CompleteBipartite(a, b int) *Graph {
 	var e [][2]int
 	for i := 0; i < a; i++ {
@@ -69,7 +75,8 @@ func CompleteBipartite(a, b int) *Graph {
 	return NewGraph(a+b, e)
 }
 
-// Grid returns the r by c grid, with the vertex (i, j) numbered i*c + j and the edges in the order of rows.
+// Grid returns the r by c grid, with the vertex (i, j) numbered i*c + j and
+// the edges in the order of rows.
 func Grid(r, c int) *Graph {
 	var e [][2]int
 	for i := 0; i < r; i++ {
@@ -86,7 +93,8 @@ func Grid(r, c int) *Graph {
 	return NewGraph(r*c, e)
 }
 
-// Prefix returns the graph G_i with the same vertices and the first i edges of g.
+// Prefix returns the graph G_i with the same vertices and the first i edges
+// of g.
 func (g *Graph) Prefix(i int) *Graph { return NewGraph(g.N, g.Edges[:i]) }
 
 // MaxDegree returns the largest degree of g.
@@ -98,8 +106,9 @@ func (g *Graph) MaxDegree() int {
 	return d
 }
 
-// Counter counts the matchings of the subgraphs of g induced by sets of vertices, given as bit masks. It uses
-// m(H) = m(H - v) + sum over the neighbours u of v in H of m(H - v - u), with v the lowest vertex of H.
+// Counter counts the matchings of the subgraphs of g induced by sets of
+// vertices, given as bit masks. It uses m(H) = m(H - v) + sum over the
+// neighbours u of v in H of m(H - v - u), with v the lowest vertex of H.
 type Counter struct {
 	g    *Graph
 	nb   []uint64
@@ -128,7 +137,8 @@ func (c *Counter) All() uint64 {
 	return 1<<uint(c.g.N) - 1
 }
 
-// Count returns the number of matchings of the subgraph induced by the mask s.
+// Count returns the number of matchings of the subgraph induced by the mask
+// s.
 func (c *Counter) Count(s uint64) *big.Int {
 	if r, ok := c.memo[s]; ok {
 		return r
@@ -150,7 +160,8 @@ func CountMatchings(g *Graph) *big.Int {
 	return c.Count(c.All())
 }
 
-// MatchingsBySize returns the numbers of matchings of g with 0, 1, 2, ... edges.
+// MatchingsBySize returns the numbers of matchings of g with 0, 1, 2, ...
+// edges.
 func MatchingsBySize(g *Graph) []int64 {
 	var rec func(s uint64) []int64
 	nb := NewCounter(g).nb
@@ -181,8 +192,9 @@ func MatchingsBySize(g *Graph) []int64 {
 	return rec(NewCounter(g).All())
 }
 
-// GridMatchings returns the number of matchings of the r by c grid. It goes through the cells row by row and keeps,
-// for each column, whether the next cell of that column is already covered by an edge from above.
+// GridMatchings returns the number of matchings of the r by c grid. It goes
+// through the cells row by row and keeps, for each column, whether the next
+// cell of that column is already covered by an edge from above.
 func GridMatchings(r, c int) *big.Int {
 	cur := map[uint64]*big.Int{0: big.NewInt(1)}
 	add := func(m map[uint64]*big.Int, k uint64, x *big.Int) {
@@ -229,9 +241,10 @@ func (m Matching) Has(e [2]int) bool {
 	return false
 }
 
-// Sample draws a uniform matching of the subgraph induced by s. It walks down the tree of the recursion: the
-// lowest vertex v stays single, or is matched to a neighbour u, with the chances m(H - v)/m(H) and
-// m(H - v - u)/m(H). This is the sampler of Section 10.6 with an exact counter.
+// Sample draws a uniform matching of the subgraph induced by s. It walks down
+// the tree of the recursion: the lowest vertex v stays single, or is matched
+// to a neighbour u, with the chances m(H - v)/m(H) and m(H - v - u)/m(H).
+// This is the sampler of Section 10.6 with an exact counter.
 func (c *Counter) Sample(s uint64, rng *rand.Rand) Matching {
 	var m Matching
 	for s != 0 {
@@ -260,7 +273,8 @@ func (c *Counter) Sample(s uint64, rng *rand.Rand) Matching {
 	return m
 }
 
-// MatchingRatios returns the ratios rho_i = m(G_{i-1})/m(G_i) for i = 1, ..., m, with G_i the first i edges.
+// MatchingRatios returns the ratios rho_i = m(G_{i-1})/m(G_i) for i = 1, ...,
+// m, with G_i the first i edges.
 func MatchingRatios(g *Graph) []*big.Rat {
 	var r []*big.Rat
 	prev := big.NewInt(1)
@@ -273,8 +287,9 @@ func MatchingRatios(g *Graph) []*big.Rat {
 }
 
 // region product
-// ProductMatchings runs the product estimator for the number of matchings of g once, with s exact samples for
-// each ratio. It returns the estimate 1/Y and the product Y of the sample means.
+// ProductMatchings runs the product estimator for the number of matchings of
+// g once, with s exact samples for each ratio. It returns the estimate 1/Y
+// and the product Y of the sample means.
 func ProductMatchings(g *Graph, s int, rng *rand.Rand) (float64, float64) {
 	y := 1.0
 	for i := 1; i <= len(g.Edges); i++ {
@@ -296,8 +311,9 @@ func ProductMatchings(g *Graph, s int, rng *rand.Rand) (float64, float64) {
 
 // endregion
 
-// RelVar returns the exact value of Var Y/(E Y)^2 for the product estimator with exact samplers and s samples
-// for each ratio: the product of 1 + (1 - rho_i)/(s rho_i), minus 1.
+// RelVar returns the exact value of Var Y/(E Y)^2 for the product estimator
+// with exact samplers and s samples for each ratio: the product of 1 + (1 -
+// rho_i)/(s rho_i), minus 1.
 func RelVar(rho []*big.Rat, s int) *big.Rat {
 	p := big.NewRat(1, 1)
 	one := big.NewRat(1, 1)

@@ -36,7 +36,7 @@ The proof of @prop:cntg-colouring-ratios for $C_4$ with $q = 3$ and the last edg
 :::
 
 ::: example ex:cntg-cycle-ratios (The ratios for the cycles $C_5$ and $C_6$)
-Take $C_5$ with the vertices $1, \dots, 5$, the edges of the path $12, 23, 34, 45$ first and the edge $51$ last, and $q = 3$. A forest with $c$ trees and $k$ edges has $q^c (q - 1)^k$ proper colourings: colour a root of each tree freely, and then each other vertex with one of the $q - 1$ colours that differ from the colour of its parent. While the graph is a forest, a new edge joins two trees, so it changes $c$ to $c - 1$ and $k$ to $k + 1$, and the ratio is $(q - 1)/q = \frac23$. So the sizes are $243, 162, 108, 72, 48$, and the last edge gives $30$, the number of $3$-colourings of $C_5$. The ratios are $\frac23, \frac23, \frac23, \frac23, \frac{30}{48} = \frac58$. For $C_6$ the last ratio is $\frac{66}{96} = \frac{11}{16}$. Here $\Delta = 2$, and the proposition promises $\frac12$. The program `TestNumbersColourings` computes these numbers by trying all maps.
+Take $C_5$ with the vertices $1, \dots, 5$, the edges of the path $12, 23, 34, 45$ first and the edge $51$ last, and $q = 3$. A forest with $c$ trees and $k$ edges has $q^c (q - 1)^k$ proper colourings. To see this, colour a root of each tree freely. Then colour each other vertex with one of the $q - 1$ colours that differ from the colour of its parent. While the graph is a forest, a new edge joins two trees, so it changes $c$ to $c - 1$ and $k$ to $k + 1$, and the ratio is $(q - 1)/q = \frac23$. So the sizes are $243, 162, 108, 72, 48$, and the last edge gives $30$, the number of $3$-colourings of $C_5$. The ratios are $\frac23, \frac23, \frac23, \frac23, \frac{30}{48} = \frac58$. For $C_6$ the last ratio is $\frac{66}{96} = \frac{11}{16}$. Here $\Delta = 2$, and the proposition promises $\frac12$. The program `TestNumbersColourings` computes these numbers by trying all maps.
 :::
 
 ## The scheme
@@ -48,11 +48,11 @@ $$
     s = \Big\lceil \frac{1152 \, m}{\varepsilon^2} \Big\rceil , \qquad
     T = \Big\lceil \frac{q - \Delta}{q - 2\Delta} \, n \Big(\ln n + \ln \frac1\eta\Big) \Big\rceil .
 $$
-For each $i = 1, \dots, m$, draw $s$ samples of $\Omega_q(G_{i-1})$: for $i = 1$ a uniform map $V \to [q]$, and for $i \ge 2$ the state of Glauber dynamics on $\Omega_q(G_{i-1})$ after $T$ steps from a greedy colouring of $G_{i-1}$, with new random bits for each sample. Let $X_i$ be the share of the samples for $i$ that are proper on the edge $e_i$. Then with probability at least $\frac78$,
+For each $i = 1, \dots, m$, draw $s$ samples of $\Omega_q(G_{i-1})$, with new random bits for each sample. For $i = 1$ a sample is a uniform map $V \to [q]$. For $i \ge 2$ it is the state of Glauber dynamics on $\Omega_q(G_{i-1})$ after $T$ steps from a greedy colouring of $G_{i-1}$. Let $X_i$ be the share of the samples for $i$ that are proper on the edge $e_i$. Then with probability at least $\frac78$,
 $$
 (1 - \varepsilon) |\Omega_q(G)| \le q^n X_1 \cdots X_m \le (1 + \varepsilon) |\Omega_q(G)| .
 $$
-The median of $2k + 1 \ge 8 \ln(1/\delta)$ independent runs is an $(\varepsilon, \delta)$ estimate. A run makes at most $msT$ steps of the chain. For fixed $q$ and $\Delta$ this is $O(m^2 n \varepsilon^{-2} \ln(nm/\varepsilon))$ steps, each in $O(q)$ time, so the median is a fully polynomial randomized approximation scheme (@def:cntg-fpras).
+The median of $2k + 1 \ge 8 \ln(1/\delta)$ independent runs is an $(\varepsilon, \delta)$ estimate. A run makes at most $msT$ steps of the chain. As $(q - \Delta)/(q - 2\Delta) \le \Delta + 1 \le n$, this is $O(m^2 n^2 \varepsilon^{-2} \ln(nm/\varepsilon))$ steps, and $O(m^2 n \varepsilon^{-2} \ln(nm/\varepsilon))$ steps for fixed $\Delta$. Each step takes $O(q)$ time. So for $q$ at most a polynomial in $n$, the median is a fully polynomial randomized approximation scheme (@def:cntg-fpras).
 :::
 
 ::: proof
@@ -73,15 +73,19 @@ Here $|A_m| \, X'_1 \cdots X'_m = q^n X_1 \cdots X_m$ and $|A_0| = |\Omega_q(G)|
 *The time.* There are $m$ values of $i$ and $s$ samples for each, and each sample takes at most $T$ steps. A step picks a vertex, reads the colours of its at most $\Delta$ neighbours and picks one of at most $q$ colours, in $O(q)$ time, as $\Delta < q$. The greedy colourings and the tests on $e_i$ take $O(mn + ms)$ more time. With $s = O(m/\varepsilon^2)$ and $T = O(n \ln(nm/\varepsilon))$ for fixed $q$ and $\Delta$, the bound follows. It is a polynomial in $n$, $m$ and $1/\varepsilon$, and the median multiplies it by $O(\ln(1/\delta))$.
 :::
 
-For connected graphs Jerrum proves the same order, a running time of at most $c \, n m^2 \varepsilon^{-2} \max\{\ln(m/\varepsilon), 1\}$ for a constant $c$ when $q \ge 2\Delta + 1$ [@jerrum2003, Corollary 4.6]. A connected graph has $n \le m + 1$, so $\ln(nm/\varepsilon) = O(\ln(m/\varepsilon))$ there.
+For connected graphs and with $\Delta$ and $q$ fixed, Jerrum proves the same order, a running time of at most $c \, n m^2 \varepsilon^{-2} \max\{\ln(m/\varepsilon), 1\}$ for a constant $c$ when $q \ge 2\Delta + 1$ [@jerrum2003, Corollary 4.6]. A connected graph has $n \le m + 1$, so $\ln(nm/\varepsilon) = O(\ln(m/\varepsilon))$ there.
 
 ```go file=examples/D15/counting/colour.go region=colour-estimate
-// ProductColourings estimates the number of proper q-colourings of g as q^N times the product of the sample
-// means. For each i it draws s colourings of G_{i-1} and counts those that are proper on the edge e_i. If chain is
-// true, a sample of G_{i-1} with i >= 2 is the state of Glauber dynamics after T steps from the greedy colouring,
-// with T the bound of thm:mcmc-colourings for the tolerance tol and the largest degree of g; the sample of
-// G_0 is a uniform map. If chain is false, the samples are exactly uniform, by rejection from uniform maps.
-func ProductColourings(g *Graph, q, s int, tol float64, chain bool, rng *rand.Rand) float64 {
+// ProductColourings estimates the number of proper q-colourings of g as q^N
+// times the product of the sample means. For each i it draws s colourings of
+// G_{i-1} and counts those that are proper on the edge e_i. If chain is true,
+// a sample of G_{i-1} with i >= 2 is the state of Glauber dynamics after T
+// steps from the greedy colouring, with T the bound of thm:mcmc-colourings
+// for the tolerance tol and the largest degree of g; the sample of G_0 is a
+// uniform map. If chain is false, the samples are exactly uniform, by
+// rejection from uniform maps.
+func ProductColourings(g *Graph, q, s int, tol float64, chain bool,
+    rng *rand.Rand) float64 {
     est := math.Pow(float64(q), float64(g.N))
     x := make([]int, g.N)
     for i := 1; i <= len(g.Edges); i++ {
@@ -117,6 +121,7 @@ func ProductColourings(g *Graph, q, s int, tol float64, chain bool, rng *rand.Ra
     }
     return est
 }
+
 ```
 
 ::: example ex:cntg-c6-colourings (The five-colourings of the cycle with six vertices)
@@ -125,7 +130,7 @@ $$
 T = \Big\lceil \frac{3}{1} \cdot 6 \cdot (\ln 6 + \ln 72) \Big\rceil
     = \lceil 18 \ln 432 \rceil = \lceil 109.23 \rceil = 110 .
 $$
-The program `TestNumbersColourings` runs the estimator $10$ times with the generator `rand.NewPCG(2026, 80)`. The mean of the $10$ estimates is $4096.7$, with the $95\%$ interval $4096.7 \pm 16.3$, and the largest relative error is $0.0115$. The theorem promises the error $\frac12$ with probability $\frac78$. The constants of the proof are generous, both in $s$ and in $T$: Chapter 9 found $t_{\mathrm{mix}}(\frac14) = 17$ for this chain (@ex:mcmc-c6-five).
+The program `TestNumbersColourings` runs the estimator $10$ times with the generator `rand.NewPCG(2026, 80)`. The mean of the $10$ estimates is $4096.7$, with the $95\%$ interval $4096.7 \pm 16.3$ of the normal approximation, and the largest relative error is $0.0115$. The theorem promises the error $\frac12$ with probability $\frac78$. The constants of the proof are generous, both in $s$ and in $T$: Chapter 9 found $t_{\mathrm{mix}}(\frac14) = 17$ for this chain (@ex:mcmc-c6-five).
 :::
 
 ::: pitfall pit:cntg-colouring-degree (The degree of the subgraphs)

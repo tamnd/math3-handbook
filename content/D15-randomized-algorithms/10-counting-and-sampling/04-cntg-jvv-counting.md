@@ -35,6 +35,8 @@ hold. The median of $2k + 1 \ge 8 \ln(1/\delta)$ independent runs of either esti
 The first form counts the small end $A_0$ when the size of the large end is known, as for colourings in @sec:cntg-colourings. The second form counts the large end, as for matchings, where $A_0 = \mathcal{M}(G_0)$ has one element.
 
 ::: proof
+The proof has three steps. First, @lem:cntg-biased-ratios puts each mean $\mu_i$ within the factor $1 \pm \varepsilon/(3\ell)$ of $\rho_i$. Second, @thm:cntg-product-estimator with the accuracy $\varepsilon/6$ puts $Y$ within the factor $1 \pm \varepsilon/6$ of $\prod \mu_i$ with probability at least $\frac78$. Third, the two windows multiply to a window for $Y/P$, where $P = |A_0|/|A_\ell|$, and this window gives both estimates.
+
 Let $\nu_i$ be the law of one sample for $A_i$ and $\mu_i = \nu_i(A_{i-1})$. We have $\eta \le \frac16$, since $\varepsilon \le 1$ and $\ell \ge 1$. By @lem:cntg-biased-ratios,
 $$
 \Big(1 - \frac{\varepsilon}{3\ell}\Big) \rho_i \le \mu_i

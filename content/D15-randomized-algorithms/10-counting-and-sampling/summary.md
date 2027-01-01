@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A fully polynomial randomized approximation scheme gives an estimate within the factor $1 \pm \varepsilon$ with probability at least $\frac34$, in time polynomial in $|x|$ and $1/\varepsilon$; the median of $8\ln(1/\delta)$ runs lowers the error to $\delta$ (@def:cntg-fpras). A fully polynomial almost uniform sampler gives a law within $\delta$ of uniform in time polynomial in $|x|$ and $\ln(1/\delta)$ (@def:cntg-fpaus).
+- A fully polynomial randomized approximation scheme gives an estimate within the factor $1 \pm \varepsilon$ with probability at least $\frac34$, in time polynomial in $|x|$ and $1/\varepsilon$. The median of an odd number, at least $8\ln(1/\delta)$, of runs lowers the probability of failure to $\delta$ (@def:cntg-fpras). A fully polynomial almost uniform sampler gives a law within $\delta$ of uniform in time polynomial in $|x|$ and $\ln(1/\delta)$ (@def:cntg-fpaus).
 - A problem is self-reducible if its solutions split into those of a few smaller instances, down to leaves with at most one solution (@def:cntg-self-reducible). Matchings, satisfying assignments and colourings are examples.
 - For the graphs $G_i$ with the first $i$ edges, each ratio $|\mathcal{M}(G_{i-1})|/|\mathcal{M}(G_i)|$ lies in $[\frac12, 1]$, and $|\mathcal{M}(G)|$ is the reciprocal of their product (@prop:cntg-matching-ratios).
 - A product of $\ell$ independent estimates, each with relative variance at most $c/s$, has relative variance at most $(1 + c/s)^\ell - 1$, which is at most $\varepsilon^2/8$ for $s \ge 16c\ell/\varepsilon^2$ (@thm:cntg-product-estimator, @cor:cntg-median-product).

@@ -11,7 +11,7 @@ import itertools
 
 from mhb.figlib import FULL, figure, style
 
-C4 = [(1, 2), (2, 3), (3, 4), (1, 4)]
+C4 = [(1, 2), (2, 3), (3, 4), (4, 1)]
 POS = {1: (0.0, 0.42), 2: (0.42, 0.42), 3: (0.42, 0.0), 4: (0.0, 0.0)}
 
 
@@ -75,9 +75,9 @@ ALT = ("A tree drawn from the top down, with five levels. The root at the top is
        "vertices 1, 2, 3, 4, with the count 7. Each node is a small picture of the graph that is left, with the "
        "removed vertices as hollow grey dots, and its number of matchings. The root has three children: the path "
        "2, 3, 4 with the count 3, reached by removing vertex 1; the edge 34 with the count 2, reached by the step "
-       "labelled 12; and the edge 23 with the count 2, reached by the step labelled 14. The tree continues down in "
+       "labelled 12; and the edge 23 with the count 2, reached by the step labelled 41. The tree continues down in "
        "the same way to 7 leaves, the graphs with no vertices. Under each leaf is its matching: the empty set, "
-       "{34}, {23}, {12}, {12, 34}, {14} and {14, 23}. The longest path from the root to a leaf has 4 steps.")
+       "{34}, {23}, {12}, {12, 34}, {41} and {23, 41}. The longest path from the root to a leaf has 4 steps.")
 
 
 def mini(c, node):
@@ -116,3 +116,5 @@ def draw(c):
     if c is not None:
         c.label((ROOT["x"] - 0.21, ROOT["y"] + 0.21), "1", pos=135, size="scriptsize", gap=1.5)
         c.label((ROOT["x"] + 0.21, ROOT["y"] + 0.21), "2", pos=45, size="scriptsize", gap=1.5)
+        c.label((ROOT["x"] + 0.21, ROOT["y"] - 0.21), "3", pos="right", size="scriptsize", gap=1.5)
+        c.label((ROOT["x"] - 0.21, ROOT["y"] - 0.21), "4", pos="left", size="scriptsize", gap=1.5)
