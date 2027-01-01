@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="143.13pt" viewBox="0 0 377.47 143.13">
-<!-- figure d6-rskc-subsequences from figs/D6/d6-rskc-subsequences.py, function subsequences; no label -->
-<metadata id="m3-figure">{"name": "d6-rskc-subsequences", "source": "figs/D6/d6-rskc-subsequences.py", "function": "subsequences", "labels": [], "sha256": "e0423d961551e880b7b6c3a0583c8149e0d342944454806520b156f23c4a9b08", "alt": "Two panels and a tableau. Each panel shows nine points: the point at place i and height w_i for the word 2 4 7 9 5 1 3 6 8, each labeled by its letter. In the left panel, titled increasing, the points 2, 4, 7, 9 are joined by one polyline and the points 1, 3, 6, 8 by a second polyline in another color; the point 5 is hollow. In the right panel, titled decreasing, the points 7, 5, 1 are joined by one polyline and the points 9, 6 by a second; the points 2, 4, 3, 8 are hollow. On the right is the tableau with the rows 1 3 5 6 8, 2 4 9 and 7."}</metadata>
+<!-- figure d6-rskc-subsequences from figs/D6/d6-rskc-subsequences.py, function subsequences; fig:rskc-subsequences -->
+<metadata id="m3-figure">{"name": "d6-rskc-subsequences", "source": "figs/D6/d6-rskc-subsequences.py", "function": "subsequences", "labels": ["fig:rskc-subsequences"], "sha256": "821b7f3f6c633405cad6a347b3c6dd49b34c57d58ec9b10d08810998b1311b0a", "alt": "Two panels and a tableau. Each panel shows nine points: the point at place i and height w_i for the word 2 4 7 9 5 1 3 6 8, each labeled by its letter. In the left panel, titled increasing, the points 2, 4, 7, 9 are joined by one polyline and the points 1, 3, 6, 8 by a second polyline in another color; the point 5 is hollow. In the right panel, titled decreasing, the points 7, 5, 1 are joined by one polyline and the points 9, 6 by a second; the points 2, 4, 3, 8 are hollow. On the right is the tableau with the rows 1 3 5 6 8, 2 4 9 and 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -219,7 +219,7 @@
 <use xlink:href="#glyph-1-3" x="196.984" y="24.746"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="209.465" y="74.737"/>
+<use xlink:href="#glyph-1-4" x="218.761" y="79.675"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="221.975" y="124.782"/>
@@ -228,7 +228,7 @@
 <use xlink:href="#glyph-1-6" x="234.457" y="99.735"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="246.967" y="62.227"/>
+<use xlink:href="#glyph-1-7" x="256.262" y="67.193"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="259.449" y="37.242"/>

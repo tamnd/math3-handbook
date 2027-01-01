@@ -40,15 +40,13 @@ The tests compute $\mathbb{E}\, l_n$ exactly from the shapes and check the bound
 
 ## The answer for large $n$
 
-@fig:rskc-random shows a random permutation of $2000$ letters. A program with a fixed seed chose it. Its longest increasing subsequence has $83$ letters, and $2 \sqrt{2000} \approx 89.4$. The right panel follows the first row of $P$ while the letters come in. After $t$ letters, its length is the length of a longest increasing subsequence of $w_1 \cdots w_t$, by @thm:rskc-schensted. This length stays close to $2\sqrt{t}$.
+@fig:rskc-random shows a random permutation of $2000$ letters. A program with a fixed seed chose it. Its longest increasing subsequence has $83$ letters, and $2 \sqrt{2000} \approx 89.4$. The right panel follows the first row of $P$ while the letters come in. After $t$ letters, its length is the length of a longest increasing subsequence of $w_1 \cdots w_t$, by @thm:rskc-schensted. This length follows the curve $2\sqrt{t}$, and it ends at $83$.
 
 ::: figure fig:rskc-random {fig=d6-rskc-random width=0.97}
 A random permutation $w$ of $2000$ letters, from the seed $2027$. Left: the points $(i, w_i)$ and a longest increasing subsequence, with $83$ points. Right: the length $\lambda_1$ of the first row of $P(w_1 \cdots w_t)$ against $t$, and the curve $2\sqrt{t}$.
 :::
 
-The constant $2$ is a theorem, and we do not prove it here. Ulam asked for the limit of $\mathbb{E}\, l_n / \sqrt{n}$ in the early 1960s. Hammersley proved in 1972 that the limit exists. Logan and Shepp proved that it is at least $2$. At the same time, Vershik and Kerov showed that it is $2$ [@baikdeiftjohansson1999, Section 1]. Chapter 9 of A8 states the limit shape of a random diagram under the Plancherel measure. It draws a random diagram of size $1000$ against the limit curve.
-
-The size of the error $l_n - 2\sqrt{n}$ is of the order $n^{1/6}$, and its law has a limit. We state this theorem and do not prove it. No proof in this volume uses it.
+Ulam asked for the limit of $\mathbb{E}\, l_n / \sqrt{n}$ in the early 1960s, and Hammersley proved in 1972 that it exists. Logan and Shepp proved that it is at least $2$, and at the same time Vershik and Kerov showed that it is $2$ [@baikdeiftjohansson1999, Section 1]. We do not prove this. Chapter 9 of A8 states the limit shape of the random diagram and draws a diagram of size $1000$ against it. The error $l_n - 2\sqrt{n}$ has the order $n^{1/6}$, and its law has a limit. We state this theorem without proof, and no proof in this volume uses it.
 
 ::: theorem thm:rskc-bdj (The theorem of Baik, Deift and Johansson, stated) {lean="none: Mathlib has no Painlevé transcendents; stated without proof"}
 Let $u$ be the solution of the Painlevé II equation $u'' = 2u^3 + xu$ with $u(x) \sim -\operatorname{Ai}(x)$ as $x \to \infty$, where $\operatorname{Ai}$ is the Airy function. Let
@@ -60,13 +58,11 @@ Then for every real $t$,
 $$ \lim_{n \to \infty} \Pr \Bigl( \frac{l_n - 2\sqrt{n}}{n^{1/6}} \le t \Bigr) = F(t) . $$
 :::
 
-This is Theorem 1.1 of [@baikdeiftjohansson1999]. The function $F$ is the distribution function of Tracy and Widom. Tracy and Widom found it first in random matrix theory. Take a random Hermitian matrix from the Gaussian unitary ensemble. Then $F$ is the limit law of its largest eigenvalue, centered and scaled [@baikdeiftjohansson1999, Section 1].
-
-The proof starts from @thm:rskc-gessel. Its left side converges for every real $t$, since $u_k(n) \le n!$, and its right side is a determinant of entire functions. Put $t = \sqrt{s}$ with $s > 0$, and multiply by $e^{-s}$. Since $u_k(n)/n!$ is the probability that $l_n \le k$, we get
+This is Theorem 1.1 of [@baikdeiftjohansson1999]. Tracy and Widom found $F$ first. It is the limit law of the largest eigenvalue of a random matrix from the Gaussian unitary ensemble, centered and scaled [@baikdeiftjohansson1999, Section 1]. The proof starts from @thm:rskc-gessel. Both sides converge for every real $t$, since $u_k(n) \le n!$ and the $I_r$ are entire. Put $t = \sqrt{s}$ with $s > 0$, and multiply by $e^{-s}$. Since $u_k(n)/n!$ is the probability that $l_n \le k$, we get
 
 $$ \sum_{n \ge 0} e^{-s} \frac{s^n}{n!} \Pr(l_n \le k) = e^{-s} \det \bigl( I_{i - j}(2 \sqrt{s}) \bigr)_{i, j = 1}^{k} . $$
 
-Let the length $N$ of the permutation be itself random, with the Poisson law of mean $s$. Then the left side is the probability that $l_N \le k$. The right side is a Toeplitz determinant, since its entries depend only on $i - j$. Baik, Deift and Johansson start from this determinant, and they say that the formula follows from the work of Gessel. They find its limit as $s$ and $k$ grow together. Their proof uses the steepest descent method for Riemann-Hilbert problems [@baikdeiftjohansson1999]. Romik's book [@romik2015] treats this subject, with the Plancherel measure, the limit shape and the theorem of Baik, Deift and Johansson.
+The left side is the probability that $l_N \le k$ when the length $N$ is random with the Poisson law of mean $s$. The right side is a Toeplitz determinant, since its entries depend only on $i - j$. Baik, Deift and Johansson start from this determinant, which they derive from the work of Gessel, and find its limit as $s$ and $k$ grow together. Their proof uses the steepest descent method for Riemann-Hilbert problems [@baikdeiftjohansson1999]. Romik's book [@romik2015] treats the whole subject, with the Plancherel measure, the limit shape and this theorem.
 
 ::: check chk:rskc-random
 1. Compute $\mathbb{E}\, l_4$ from the five shapes of $4$.

@@ -109,7 +109,7 @@ def random_permutation(c):
     for t, v in enumerate(first, start=1):
         steps += [P(t - 1, v), P(t, v)]
     c.path(steps, color="accent", width=1.0)
-    c.label(P(1380, 2 * math.sqrt(1380)), "2\\sqrt{t}", pos="above left", size="small", halo=True)
+    c.label(P(700, 70), "2\\sqrt{t}", pos="above", size="small", halo=True)
     c.label(P(1700, first[1699]), "\\lambda_1 \\text{ after } t \\text{ letters}", pos="below right", size="small",
             halo=True)
     c.label(P(N / 2, -12), "t", pos="below", size="small")

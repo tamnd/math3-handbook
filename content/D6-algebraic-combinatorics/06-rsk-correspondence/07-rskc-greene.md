@@ -2,7 +2,7 @@
 title: "Greene's theorem"
 ---
 
-Schensted's theorem (@thm:rskc-schensted) reads one number off the shape of $P(w)$: the length of its first row. The other rows also have a meaning. Their lengths count the letters in the best unions of several increasing subsequences, and the column lengths do the same for decreasing subsequences. This section proves this theorem of Greene. On the way it shows which words have the same insertion tableau.
+Schensted's theorem (@thm:rskc-schensted) reads one number off the shape of $P(w)$: the length of its first row. The other rows also have a meaning. Their lengths count the letters in the best unions of several increasing subsequences, and the column lengths do the same for decreasing subsequences. This section proves this theorem of Greene.
 
 ## Unions of subsequences
 
@@ -17,7 +17,7 @@ $$ P(w) = 1\,3\,5\,6\,8 \mid 2\,4\,9 \mid 7 , \qquad Q(w) = 1\,2\,3\,4\,9 \mid 5
 of shape $\lambda = (5, 3, 1)$ with $\lambda' = (3, 2, 2, 1, 1)$. The subsequence $2\,4\,5\,6\,8$ is a longest weakly increasing one, so $a_1(w) = 5$. The subsequences $2\,4\,7\,9$ and $1\,3\,6\,8$ are disjoint, and they miss only the letter $5$. @fig:rskc-subsequences shows them. So $a_2(w) \ge 8$. The two decreasing subsequences $7\,5\,1$ and $9\,6$ give $d_2(w) \ge 5$. Greene's theorem says that $a_2(w) = 5 + 3$ and $d_2(w) = 3 + 2$.
 
 ::: figure fig:rskc-subsequences {fig=d6-rskc-subsequences width=0.97}
-The word $w = 2\,4\,7\,9\,5\,1\,3\,6\,8$ as the points $(i, w_i)$. Left: the disjoint increasing subsequences $2\,4\,7\,9$ and $1\,3\,6\,8$ cover $8$ places, and only the hollow point $5$ is left. Right: the disjoint decreasing subsequences $7\,5\,1$ and $9\,6$ cover $5$ places. The tableau $P(w)$ has the rows of lengths $5, 3, 1$, and $8 = 5 + 3$. Its columns have the lengths $3, 2, 2, 1, 1$, and $5 = 3 + 2$.
+The word $w = 2\,4\,7\,9\,5\,1\,3\,6\,8$ as the points $(i, w_i)$. Left: two disjoint increasing subsequences cover $8 = 5 + 3$ places. Right: two disjoint decreasing subsequences cover $5 = 3 + 2$ places. Hollow points are in neither subsequence. The rows of $P(w)$ have the lengths $5, 3, 1$, and its columns $3, 2, 2, 1, 1$.
 :::
 
 This example also shows that a best union cannot always be built greedily. Our test program checked that no pair of disjoint increasing subsequences with $8$ places in all has a member with $5$ places. @exr:rskc-greedy gives a shorter word with the same property.
@@ -88,7 +88,7 @@ Step 1 is part 2 of @prop:rskc-knuth-word.
 
 Step 2. First we reduce (K2) to (K1). Fix $N$ at least as large as all letters of $w$. Let $w^*$ be the word $w$ read from right to left, with each letter $a$ replaced by $N + 1 - a$. This map reverses the order of the places and the order of the values. So it maps the weakly increasing subsequences of $w$ to weakly increasing subsequences of $w^*$, and the same holds for strictly decreasing ones. Hence $a_k(w^*) = a_k(w)$ and $d_k(w^*) = d_k(w)$. A move (K1) $u\, x z y\, v \leftrightarrow u\, z x y\, v$ with $x \le y < z$ becomes $v^*\, Y X Z\, u^* \leftrightarrow v^*\, Y Z X\, u^*$ with $X = N + 1 - z$, $Y = N + 1 - y$ and $Z = N + 1 - x$. Here $X < Y \le Z$, so this is a move (K2). Every move (K2) arises in this way, since the map is an involution. So it is enough to treat (K1).
 
-Let $w = u\, x z y\, v$ and $w' = u\, z x y\, v$ with $x \le y < z$, and let the three letters stand at the places $p$, $p + 1$, $p + 2$. Call a family of $k$ disjoint subsequences *good* if no member contains both places $p$ and $p + 1$. Exchange the places $p$ and $p + 1$ in each member of a good family. The result is a family of the other word with the same letters in the same order. So this exchange is a bijection between the good families of $w$ and of $w'$, and it keeps their kind and their number of places. It remains to change every family of $w$ or $w'$ into a good family of the same kind with the same number of places.
+Let $w = u\, x z y\, v$ and $w' = u\, z x y\, v$ with $x \le y < z$, and let the three letters stand at the places $p$, $p + 1$, $p + 2$. Call a family of $k$ disjoint subsequences *good* if no member contains both places $p$ and $p + 1$. The members are disjoint, so a family that is not good has exactly one member with both places $p$ and $p + 1$. Exchange the places $p$ and $p + 1$ in each member of a good family. The result is a family of the other word with the same letters in the same order. So this exchange is a bijection between the good families of $w$ and of $w'$, and it keeps their kind and their number of places. It remains to change every family of $w$ or $w'$ into a good family of the same kind with the same number of places.
 
 Weakly increasing subsequences. In $w'$ the places $p$ and $p + 1$ hold $z > x$, so every family of $w'$ is good. In $w$, let a member $S$ contain the places $p$ and $p + 1$. Write $S = S_1\, x z\, S_2$, where $S_1$ lies before $p$ and $S_2$ after $p + 2$. The place $p + 2$ is not in $S$, since $y < z$. If no member contains $p + 2$, replace $S$ by $S_1\, x y\, S_2$. It is weakly increasing, since $x \le y < z$ and $z$ is at most the first letter of $S_2$. Otherwise some member $T = T_1\, y\, T_2$ contains $p + 2$, with $T_1$ before $p$ and $T_2$ after $p + 2$. Replace $S$ and $T$ by $S_1\, x y\, T_2$ and $T_1\, z\, S_2$. The first is weakly increasing, since $x \le y$. The second is weakly increasing, since the last letter of $T_1$ is at most $y < z$. The new family covers the same number of places and is good.
 
@@ -122,21 +122,9 @@ The test program compared the flow with a search over all ways to give each plac
 
 ## Knuth classes
 
-Greene's theorem gives the converse of part 2 of @prop:rskc-knuth-word: Knuth equivalent words have the same insertion tableau.
+By @prop:rskc-knuth-word, each Knuth class holds the reading word of a tableau: the class of $u$ holds $w(P(u))$. By step 2 of the proof and by @thm:rskc-greene, Knuth equivalent words have insertion tableaux of the same shape. Chapter 7 proves that these tableaux are equal.
 
-::: corollary cor:rskc-knuth-classes (Knuth classes) {lean="none: Mathlib has no row insertion"}
-Two words $u$ and $v$ are Knuth equivalent if and only if $P(u) = P(v)$. If $P(u)$ has the shape $\lambda$, the Knuth class of $u$ has exactly $f^\lambda$ elements.
-:::
-
-::: proof
-If $P(u) = P(v)$, then $u \equiv w(P(u)) = w(P(v)) \equiv v$ by @prop:rskc-knuth-word. Conversely, it is enough to treat one elementary move from $u$ to $v$. Fix $j \ge 0$. We claim that $u|_{\le j}$ and $v|_{\le j}$ are equal or differ by one elementary move. In (K1) and in (K2) the move exchanges $x$ and $z$, and $x \le y \le z$. If $z > j$, the letter $z$ disappears from both words, and the two restrictions are equal. If $z \le j$, all three letters remain, they stand next to each other, and the same move connects the restrictions.
-
-By step 2 of the proof of @thm:rskc-greene, the numbers $a_k$ of $u|_{\le j}$ and $v|_{\le j}$ agree. So by the theorem, $P(u|_{\le j})$ and $P(v|_{\le j})$ have the same shape. By @lem:rskc-restrict, $P(u)|_{\le j} = P(u|_{\le j})$, and the same holds for $v$. So the cells of $P(u)$ with entries at most $j$ form the same shape as those of $P(v)$, for every $j$. The cells with the entry $j$ are the cells of the shape for $j$ that are not in the shape for $j - 1$. So $P(u) = P(v)$.
-
-By @thm:rskc-robinson-schensted, the words $v$ with $P(v) = P(u)$ correspond to the standard tableaux $Q$ of shape $\lambda$. There are $f^\lambda$ of them.
-:::
-
-For example, the Knuth class of $3\,1\,2$ is $\{3\,1\,2,\ 1\,3\,2\}$, with the insertion tableau $1\,2 \mid 3$ and $f^{(2,1)} = 2$. The test program found by elementary moves the Knuth class of each word of length at most $6$ in the letters $1, 2, 3$. It did the same for each permutation of at most $6$ letters. Each class was the set of words with one insertion tableau $T$. It held $w(T)$ and had $f^\lambda$ elements, and $a_k$ and $d_k$ for $k = 1, 2, 3$ were the same on it. The program also checked $P(w(T)) = T$ for these tableaux.
+For example, the Knuth class of $3\,1\,2$ is $\{3\,1\,2,\ 1\,3\,2\}$, and both words have the insertion tableau $1\,2 \mid 3$. The test program found the Knuth class of each word of length at most $6$ in the letters $1, 2, 3$ by elementary moves. It did the same for each permutation of at most $6$ letters. On each class it checked that $a_k$ and $d_k$ for $k = 1, 2, 3$ are constant. It also checked $P(w(T)) = T$ for the insertion tableaux $T$ of these words.
 
 ::: check chk:rskc-greene
 1. Write the reading word of $T = 1\,2\,2 \mid 3\,3 \mid 4$, and insert it to check $P(w(T)) = T$.

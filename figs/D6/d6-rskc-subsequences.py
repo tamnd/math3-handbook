@@ -95,7 +95,8 @@ def subsequences(c):
         for i, v in enumerate(WORD, start=1):
             col = next((COLORS[k] for k, ch in enumerate(chains) if v in ch), "muted")
             c.point((x0 + i * S, v * S), color=col, hollow=v not in used)
-            c.label((x0 + i * S, v * S), str(v), pos="above left", size="scriptsize", gap=1.6)
+            side = "right" if panel == 1 and v in (5, 6) else "above left"  # keep the labels off the lines
+            c.label((x0 + i * S, v * S), str(v), pos=side, size="scriptsize", gap=1.6)
     B = 0.32
     tx, ty = 2 * GAP + 0.1, 7.4 * S
     c.label((tx + 2.5 * B, ty + 0.45 * B), "P(w)", pos="center", size="small")

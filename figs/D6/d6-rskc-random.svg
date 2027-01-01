@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.72pt" height="156.34pt" viewBox="0 0 352.72 156.34">
-<!-- figure d6-rskc-random from figs/D6/d6-rskc-random.py, function random_permutation; no label -->
-<metadata id="m3-figure">{"name": "d6-rskc-random", "source": "figs/D6/d6-rskc-random.py", "function": "random_permutation", "labels": [], "sha256": "ded0a9b05a523ca7385783133e9a4b1be417c4afcca1fc32e82e2aa6d0f6e60f", "alt": "Two panels. Left: a square cloud of 2000 small gray dots, the points (i, w_i) of a random permutation. A polyline of 83 darker dots climbs from the lower left corner to the upper right corner; it is a longest increasing subsequence. Right: a graph over t from 0 to 2000 with the vertical scale from 0 to 100. A rising step curve shows the length of row 1 of the insertion tableau after t letters; it ends at 83. A dashed curve 2 sqrt t runs close to it and ends near 89, above the end of the step curve."}</metadata>
+<!-- figure d6-rskc-random from figs/D6/d6-rskc-random.py, function random_permutation; fig:rskc-random -->
+<metadata id="m3-figure">{"name": "d6-rskc-random", "source": "figs/D6/d6-rskc-random.py", "function": "random_permutation", "labels": ["fig:rskc-random"], "sha256": "0b23d204d21be194a74517d2415b43bffc60b26e6120426205f0b81caad899e8", "alt": "Two panels. Left: a square cloud of 2000 small gray dots, the points (i, w_i) of a random permutation. A polyline of 83 darker dots climbs from the lower left corner to the upper right corner; it is a longest increasing subsequence. Right: a graph over t from 0 to 2000 with the vertical scale from 0 to 100. A rising step curve shows the length of row 1 of the insertion tableau after t letters; it ends at 83. A dashed curve 2 sqrt t runs close to it and ends near 89, above the end of the step curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -207,16 +207,16 @@
 <use xlink:href="#glyph-3-0" x="151.533" y="20.12"/>
 <use xlink:href="#glyph-3-0" x="154.762" y="20.12"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 262 33.39 L 248.73 33.39 C 248.18 33.39 247.74 33.83 247.74 34.38 L 247.74 44.06 C 247.74 44.61 248.18 45.05 248.73 45.05 L 262 45.05 C 262.55 45.05 262.99 44.61 262.99 44.06 L 262.99 34.38 C 262.99 33.83 262.55 33.39 262 33.39 Z M 262 33.39 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 220.68 37.54 L 207.41 37.54 C 206.86 37.54 206.42 37.98 206.42 38.53 L 206.42 48.21 C 206.42 48.75 206.86 49.2 207.41 49.2 L 220.68 49.2 C 221.23 49.2 221.67 48.75 221.67 48.21 L 221.67 38.53 C 221.67 37.98 221.23 37.54 220.68 37.54 Z M 220.68 37.54 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="249.225" y="42.436"/>
+<use xlink:href="#glyph-0-2" x="207.905" y="46.586"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="253.376" y="43.383"/>
+<use xlink:href="#glyph-0-3" x="212.057" y="47.532"/>
 </g>
-<path fill="none" stroke-width="0.359" stroke="#1f2328" stroke-miterlimit="10" d="M -65.35 77.87 L -62.64 77.87 " transform="matrix(0.996, 0, 0, -0.996, 323.873, 112.953)"/>
+<path fill="none" stroke-width="0.359" stroke="#1f2328" stroke-miterlimit="10" d="M -65.35 77.87 L -62.63 77.87 " transform="matrix(0.996, 0, 0, -0.996, 282.554, 117.103)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="258.796" y="42.436"/>
+<use xlink:href="#glyph-0-4" x="217.477" y="46.586"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 348.87 42.14 L 291.31 42.14 C 290.76 42.14 290.32 42.59 290.32 43.14 L 290.32 52.25 C 290.32 52.8 290.76 53.24 291.31 53.24 L 348.87 53.24 C 349.42 53.24 349.86 52.8 349.86 52.25 L 349.86 43.14 C 349.86 42.59 349.42 42.14 348.87 42.14 Z M 348.87 42.14 "/>
 <g fill="#1f2328">

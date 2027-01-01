@@ -2,7 +2,7 @@
 title: Symmetry
 ---
 
-The permutation matrix of $w^{-1}$ is the transpose of the permutation matrix of $w$. So passing to the inverse exchanges the places and the values. The insertion treats places and values in different ways: it inserts the values in the order of the places. Still the two tableaux exchange their roles. For $w = 2\,4\,1\,3$ we have $P(w) = 1\,3 \mid 2\,4$ and $Q(w) = 1\,2 \mid 3\,4$. The inverse $w^{-1} = 3\,1\,4\,2$ has $P(w^{-1}) = 1\,2 \mid 3\,4$ and $Q(w^{-1}) = 1\,3 \mid 2\,4$. This section proves the symmetry with a picture that makes it visible, the growth diagram. We follow the account of van Leeuwen [@vanleeuwen1996, Section 3.2].
+The permutation matrix of $w^{-1}$ is the transpose of the permutation matrix of $w$. So passing to the inverse exchanges the places and the values. The insertion treats them in different ways, but the two tableaux still exchange their roles. For $w = 2\,4\,1\,3$ we have $P(w) = 1\,3 \mid 2\,4$ and $Q(w) = 1\,2 \mid 3\,4$. The inverse $w^{-1} = 3\,1\,4\,2$ has $P(w^{-1}) = 1\,2 \mid 3\,4$ and $Q(w^{-1}) = 1\,3 \mid 2\,4$. This section proves the symmetry with a picture that makes it visible, the growth diagram. We follow the account of van Leeuwen [@vanleeuwen1996, Section 3.2].
 
 ## Small letters
 
@@ -20,7 +20,7 @@ Hence $P(u)|_{\le j} = P(u|_{\le j})$ for every word $u$.
 ::: proof
 Let $x_1 = z$, and let $x_r$ be the letter that the insertion puts into row $r$, for $r = 1, \dots, m$. For $r < m$ the letter $x_r$ bumps $x_{r+1}$, the leftmost entry of row $r$ that is greater than $x_r$. So $x_1 < x_2 < \dots < x_m$. The insertion changes only the cells into which some $x_r$ goes, and each such cell had the entry $x_{r+1}$ or was new.
 
-Part 1. All $x_r$ are greater than $j$. So each changed cell has an entry greater than $j$ before and after the insertion. The cells with entries at most $j$ and their entries do not change.
+Part 1. All $x_r$ are greater than $j$. So each changed cell has an entry greater than $j$ before and after the insertion, and the other cells do not change.
 
 Part 2. Let $s$ be the greatest index with $x_s \le j$. For $r < s$ the bumped letter $x_{r+1}$ is at most $j$, so it lies in $T|_{\le j}$. Row $r$ of $T|_{\le j}$ is an initial segment of row $r$ of $T$. So $x_{r+1}$ is also the leftmost entry greater than $x_r$ in row $r$ of $T|_{\le j}$, and both insertions make the same change in row $r$. In row $s$ the letter $x_s$ goes into a cell $(s, c)$. The entries of row $s$ left of column $c$ are at most $x_s \le j$. The cell $(s, c)$ is new, or its entry $x_{s+1}$ is greater than $j$. So row $s$ of $T|_{\le j}$ consists of the columns $1, \dots, c - 1$. There $x_s$ finds no greater entry and goes into the new cell $(s, c)$, and the insertion into $T|_{\le j}$ stops. In $T$ the insertion goes on with letters greater than $j$. As in part 1, these steps change no cell with an entry at most $j$. So the two sides agree.
 
@@ -51,7 +51,7 @@ For property 2, go down from $(i - 1, j)$ to $(i, j)$. The word gains the letter
 
 ## Local rules
 
-The growth diagram can be filled without any insertion. The partition at the lower right corner of a square depends only on the other three corners and on the X.
+The growth diagram can be filled without any insertion, square by square.
 
 ::: proposition prop:rskc-local-rules (Local rules) {lean="none: Mathlib has no row insertion"}
 In the growth diagram of $w \in S_n$, take a square $(i, j)$. Let $\nu = g(i - 1, j - 1)$, $\mu = g(i - 1, j)$, $\kappa = g(i, j - 1)$ and $\lambda = g(i, j)$ be the partitions at its upper left, upper right, lower left and lower right corners.
@@ -157,7 +157,7 @@ For $w = 2\,4\,1\,3$ the transposed diagram is the growth diagram of $3\,1\,4\,2
 
 ## Consequences
 
-By @prop:rskc-descents applied to $w^{-1}$, $\operatorname{Des}(w^{-1}) = \operatorname{Des}(Q(w^{-1})) = \operatorname{Des}(P(w))$. So the descents of $w^{-1}$ can be read from the insertion tableau of $w$.
+By @prop:rskc-descents applied to $w^{-1}$, $\operatorname{Des}(w^{-1}) = \operatorname{Des}(Q(w^{-1})) = \operatorname{Des}(P(w))$.
 
 By part 3, the map $w \mapsto P(w)$ is a bijection from the involutions in $S_n$ to the standard tableaux with $n$ cells. This gives a bijective proof of @thm:ptab-involutions, which Chapter 1 proved with the operators $U$ and $D$. The bijection also sees the fixed points. An involution with $k$ fixed points has a shape with exactly $k$ columns of odd length (@exr:rskc-odd-columns). In the same way, the symmetric matrices correspond to single semistandard tableaux of all shapes.
 
