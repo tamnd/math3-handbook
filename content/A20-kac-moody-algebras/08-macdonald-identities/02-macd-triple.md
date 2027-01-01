@@ -54,13 +54,37 @@ So $w \mapsto j(w)$ is a bijection from $W$ onto $\mathbb{Z}$. The term of $w$ i
 
 So the sum over the infinite dihedral group in @eq:wkch-opening is the sum over $j \in \mathbb{Z}$ in @eq:macd-triple. The element with $j(w) = j$ is the alternating product of $|j|$ generators whose rightmost factor is $r_0$ for $j > 0$ and $r_1$ for $j < 0$. Macdonald calls the case $A_1$ of his identity one form of a famous theta identity of Jacobi [@macdonald1972, p. 93]. Jacobi's own form uses two variables $q$ and $x$ with $u = qx$ and $v = q/x$; we reach it in @cor:macd-jacobi.
 
+@fig:macd-lattice shows the orbit as a path. It alternates between horizontal and vertical steps, and it goes out to infinity in both directions, as the infinite dihedral group does. The function `TripleProduct` multiplies the factors of @eq:macd-triple, and `TripleSum` adds the terms $(-1)^j u^{T_j} v^{T_{j-1}}$.
+
 ::: figure fig:macd-lattice {fig=a20-macd-lattice width=0.8}
 The points $E(j) = (T_j, T_{j-1})$ for $|j| \le 4$ in the plane of the degrees $(a, b)$, with the value of $j$ at each point. The filled points have $j$ even and the sign $+$; the hollow points have $j$ odd and the sign $-$. A horizontal step is $r_0$, which maps $j$ to $1 - j$; a vertical step is $r_1$, which maps $j$ to $-1 - j$. All points lie on the parabola $(a - b)^2 = a + b$.
 :::
 
-@fig:macd-lattice shows the orbit as a path. It alternates between horizontal and vertical steps, and it goes out to infinity in both directions, as the infinite dihedral group does. The function `TripleProduct` multiplies the factors of @eq:macd-triple, and `TripleSum` adds the terms $(-1)^j u^{T_j} v^{T_{j-1}}$.
-
 ```go file=examples/A20/macdonald/macdonald.go region=triple
+// TripleProduct returns Π_{n>=1} (1 - u^n v^n)(1 - u^{n-1} v^n)(1 - u^n v^{n-1}), cut after a, b <= N.
+func TripleProduct(n int) Bi {
+    s := newBi(n)
+    s[0][0] = 1
+    for k := 1; k <= n+1; k++ {
+        s.mulBinom(k, k)
+        s.mulBinom(k-1, k)
+        s.mulBinom(k, k-1)
+    }
+    return s
+}
+
+// TripleSum returns Σ_{j in Z} (-1)^j u^{j(j+1)/2} v^{j(j-1)/2}, cut after a, b <= N.
+func TripleSum(n int) Bi {
+    s := newBi(n)
+    for j := -2*n - 2; j <= 2*n+2; j++ {
+        a, b := j*(j+1)/2, j*(j-1)/2
+        if a <= n && b <= n {
+            s[a][b] = add(s[a][b], sign(j))
+        }
+    }
+    return s
+}
+
 ```
 
 The test `TestTriple` checks that the two sides agree for all degrees $a, b \le 60$. It also computes the points $\rho - w\rho$ of height at most $60$ by the reflections, as in Chapter 7, and checks that they are the points $E(j)$ with $j^2 \le 60$, with the signs $(-1)^j$.

@@ -39,6 +39,26 @@ Where do these numbers come from? Both patterns come from one identity with two 
 The program `examples/A20/macdonald` computes both sides of each identity of this chapter as truncated series with exact integer coefficients. Its function `Euler` multiplies the factors of @eq:macd-phi one at a time.
 
 ```go file=examples/A20/macdonald/macdonald.go region=euler
+// Euler returns φ(q) = Π_{n>=1} (1 - q^n) up to q^N.
+func Euler(n int) Series {
+    s := One(n)
+    for k := 1; k <= n; k++ {
+        s.MulBinom(-1, k)
+    }
+    return s
+}
+
+// Pentagonal returns Σ_{j in Z} (-1)^j q^{j(3j-1)/2} up to q^N.
+func Pentagonal(n int) Series {
+    s := make(Series, n+1)
+    for j := -n; j <= n; j++ {
+        if e := j * (3*j - 1) / 2; e <= n {
+            s[e] = add(s[e], sign(j))
+        }
+    }
+    return s
+}
+
 ```
 
 ::: check chk:macd-opening
