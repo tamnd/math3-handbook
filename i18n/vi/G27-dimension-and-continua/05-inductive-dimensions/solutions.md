@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:indd-sums
-1. Lấy các tập một điểm $\{ 0 \}$ và $\{ 1/n \}$ với $n \ge 1$. Có đếm được các tập như vậy, chúng đóng, và mỗi tập có $\operatorname{ind} = 0$.
+1. Lấy các tập một điểm $\{ 0 \}$ và $\{ 1/n \}$ với $n \ge 1$. Các tập này tạo thành một họ đếm được, chúng đóng, và mỗi tập có $\operatorname{ind} = 0$.
 2. Mỗi điểm $x \in X$ nằm trong một $F_i$ nào đó với $i \ge 1$, và $F_i \subseteq G_i \cup H_i \subseteq U \cup W$.
 3. Trục $x$ đồng phôi với $\mathbb{R}$, nên $\operatorname{ind}$ của nó bằng $1$, và $\operatorname{ind} \mathbb{Q}^2 = 0$. Vậy hợp có $\operatorname{ind} \le 1 + 0 + 1 = 2$. Hợp chứa trục $x$, nên nó có $\operatorname{ind} \ge 1$ theo @lem:indd-subspace.
 :::
