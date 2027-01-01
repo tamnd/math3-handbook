@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: answer chk:bayg-games
 1. Có. Khi đối đầu với $T$, kiểu $x$ vẫn thích $L$ hơn và kiểu $y$ thích $R$ hơn, nên $r = \frac34 > \frac13$, và $T$ vẫn là phản ứng tốt nhất của người chơi $1$.
-2. Dạng tác nhân có ba người chơi: người chơi $1$ và hai kiểu của người chơi $2$. Trong dạng tiên nghiệm, người chơi $1$ có $2$ chiến lược thuần và người chơi $2$ có $2^2 = 4$.
+2. Dạng tác nhân có ba người chơi: người chơi $1$ và hai kiểu của người chơi $2$. Trong dạng ex ante, người chơi $1$ có $2$ chiến lược thuần và người chơi $2$ có $2^2 = 4$.
 3. $\bar q_2 = \frac12(\frac{11}{6} + \frac56) = \frac43$, nên hãng $1$ nhận $\frac43 (4 - \frac43 - \frac43) = \frac{16}{9}$.
 :::
 

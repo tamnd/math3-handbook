@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong các trò chơi cho đến giờ, những người chơi đi cùng một lúc, nên không ai biết được gì từ các nước đi của những người khác trước khi hành động. Trong một trò chơi phát tín hiệu, một người chơi có thông tin đi trước, và người chơi kia thấy nước đi đó và rút ra kết luận về kiểu trước khi đáp lại. Người chơi có thông tin biết điều này, và cô có thể chọn nước đi của mình vì điều mà nó tiết lộ. Ví dụ chính là mô hình thị trường lao động của Spence, trong đó học vấn đóng vai trò một tín hiệu của năng lực [@spence1973]. Thông cáo báo chí của giải Nobel năm 2001 nêu học vấn như một tín hiệu năng suất trên các thị trường lao động là đóng góp của ông [@nobel2001]. Ta đã không mở bài báo của Spence, và ta xét phiên bản đơn giản nhất, với hai kiểu.
+Trong các trò chơi cho đến giờ, những người chơi đi cùng một lúc, nên không ai biết được gì từ các nước đi của những người khác trước khi hành động. Trong một trò chơi phát tín hiệu, một người chơi có thông tin đi trước, và người chơi kia thấy nước đi đó và rút ra kết luận về kiểu trước khi đáp lại. Người chơi có thông tin biết điều này, và cô có thể chọn nước đi của mình vì điều mà nó tiết lộ. Ví dụ chính là mô hình thị trường lao động của Spence, trong đó học vấn đóng vai trò một tín hiệu của năng lực [@spence1973]. Thông cáo báo chí của giải Nobel năm 2001 nêu đóng góp của ông là việc coi học vấn như một tín hiệu năng suất trên các thị trường lao động [@nobel2001]. Chúng tôi không mở bài báo của Spence, và chúng tôi xét phiên bản đơn giản nhất, với hai kiểu.
 
 ## Trò chơi và các cân bằng của nó
 
@@ -64,7 +64,7 @@ Thị trường lao động trong mặt phẳng của học vấn $e$ và lươn
 
 ## Niềm tin ngoài đường đi
 
-Các niềm tin $\mu = 0$ ngoài đường đi có thể không hợp lý. Lấy cân bằng tách với $e^* = 2$ và một mức $e \in (1, 2)$. Ngay cả với mức lương tốt nhất $2$, kiểu $1$ sẽ nhận $2 - e < 1$ từ $e$, ít hơn lợi ích cân bằng của cô. Vậy kiểu $1$ không bao giờ được lợi từ $e$, dù người sử dụng lao động tin gì, và một người sử dụng lao động thấy $e$ nên kết luận rằng người lao động thuộc kiểu $2$. Cho và Kreps đã biến lập luận này thành một phép thử [@chokreps1987]; ta đã không mở bài báo của họ, và ta đưa ra phép thử ở dạng cho hai kiểu mà ta dùng.
+Các niềm tin $\mu = 0$ ngoài đường đi có thể không hợp lý. Lấy cân bằng tách với $e^* = 2$ và một mức $e \in (1, 2)$. Ngay cả với mức lương tốt nhất $2$, kiểu $1$ sẽ nhận $2 - e < 1$ từ $e$, ít hơn lợi ích cân bằng của cô. Vậy kiểu $1$ không bao giờ được lợi từ $e$, dù người sử dụng lao động tin gì, và một người sử dụng lao động thấy $e$ nên kết luận rằng người lao động thuộc kiểu $2$. Cho và Kreps đã biến lập luận này thành một phép thử [@chokreps1987]; chúng tôi không mở bài báo của họ, và chúng tôi đưa ra phép thử ở dạng cho hai kiểu mà chúng tôi dùng.
 
 Một thông điệp $e$ ngoài đường đi là *bị trội bởi cân bằng* đối với một kiểu nếu kiểu đó nhận từ $e$ ít hơn so với trong cân bằng, với mọi niềm tin của người nhận. Một cân bằng với hai kiểu vượt qua *tiêu chuẩn trực giác* nếu không thông điệp $e$ ngoài đường đi nào có cả hai tính chất sau. Thứ nhất, $e$ bị trội bởi cân bằng đối với một kiểu và không bị trội bởi cân bằng đối với kiểu kia. Thứ hai, kiểu mà đối với nó $e$ không bị trội bởi cân bằng được lợi từ $e$ khi người nhận đặt xác suất $1$ lên kiểu này.
 

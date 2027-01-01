@@ -18,7 +18,7 @@ Bây giờ những người chơi thấy $\theta$ với nhiễu. Người chơi 
 $$ x_j = \theta + \sigma \varepsilon_j = x - \sigma \varepsilon_i + \sigma \varepsilon_j , $$
 với phân phối chuẩn $N(x, 2\sigma^2)$, vì là tổng của các biến chuẩn độc lập (@ex:jd-normal-sum). Vậy cả hai người chơi gặp cùng một loại bất định, và các kiểu là các tín hiệu. Một chiến lược là một hàm đo được (Borel) $s_i : \mathbb{R} \to \{I, N\}$. Một chiến lược là một *chiến lược ngưỡng* với ngưỡng $k$ nếu nó chơi $I$ khi $x > k$ và chơi $N$ khi $x < k$.
 
-## Lợi thêm từ việc đầu tư
+## Phần lợi thêm từ việc đầu tư
 
 Với một tín hiệu $x$ và một chiến lược $s_j$ của người chơi kia, phần lợi thêm của đầu tư so với không đầu tư là
 $$ \mathbb{E}[\theta \mid x] - \mathbb{P}\bigl(s_j(x_j) = N \mid x\bigr) = x - \mathbb{P}\bigl(s_j(x_j) = N \mid x\bigr) , $$
@@ -40,7 +40,7 @@ Phần 4 là lý do khiến trò chơi dễ xử lý: đầu tư hấp dẫn hơ
 
 ## Loại bỏ lặp
 
-Với một continuum các kiểu, phép loại bỏ lặp tác động theo từng tín hiệu. Cho $S$ là một tập các chiến lược của người chơi kia. Một hành động *bị trội ngặt tại tín hiệu $x$* đối với $S$ nếu hành động kia cho một lợi ích kỳ vọng lớn hơn ngặt tại $x$ khi đối đầu với mọi chiến lược trong $S$. Cho $S^0$ là tập mọi chiến lược. Cho $S^{m + 1}$ là tập các chiến lược trong $S^m$ mà không tại tín hiệu nào chơi một hành động bị trội ngặt ở đó đối với $S^m$. Trò chơi đối xứng, nên cùng các tập này dùng được cho cả hai người chơi. Đây là phép loại bỏ lặp của @def:sgam-elimination, thực hiện cho mọi kiểu cùng một lúc.
+Với một tập liên tục các kiểu, phép loại bỏ lặp tác động theo từng tín hiệu. Cho $S$ là một tập các chiến lược của người chơi kia. Một hành động *bị trội ngặt tại tín hiệu $x$* đối với $S$ nếu hành động kia cho một lợi ích kỳ vọng lớn hơn ngặt tại $x$ khi đối đầu với mọi chiến lược trong $S$. Cho $S^0$ là tập mọi chiến lược. Cho $S^{m + 1}$ là tập các chiến lược trong $S^m$ mà không tại tín hiệu nào chơi một hành động bị trội ngặt ở đó đối với $S^m$. Trò chơi đối xứng, nên cùng các tập này dùng được cho cả hai người chơi. Đây là phép loại bỏ lặp của @def:sgam-elimination, thực hiện cho mọi kiểu cùng một lúc.
 
 Định nghĩa hai dãy bởi $\bar k_1 = 1$, $\underline k_1 = 0$, và
 $$ \bar k_{m + 1} = b(\bar k_m), \qquad \underline k_{m + 1} = b(\underline k_m) . $$
@@ -74,7 +74,7 @@ Trò chơi đầu tư với $\sigma = 0.1$. Trái: phần lợi thêm $h(x, k)$ 
 
 ## Trội về rủi ro và định lý tổng quát
 
-Cân bằng được chọn có một mô tả theo trò chơi với $\theta$ đã biết. Với $0 < \theta < 1$, so sánh các tổn thất do một sự lệch. Tại $(I, I)$, một người chơi chuyển sang $N$ mất $\theta$; tại $(N, N)$, một người chơi chuyển sang $I$ mất $0 - (\theta - 1) = 1 - \theta$. Cân bằng $(I, I)$ được gọi là *trội về rủi ro* nếu tích của hai tổn thất của những người chơi tại $(I, I)$ lớn hơn tại $(N, N)$, ở đây là $\theta^2 > (1 - \theta)^2$, điều này xảy ra khi và chỉ khi $\theta > \frac12$. Vậy nhiễu chọn cân bằng trội về rủi ro. Carlsson và van Damme đã chứng minh rằng điều này đúng tổng quát cho các trò chơi có hai người chơi và hai hành động. Ta phát biểu định lý của họ như Morris và Shin phát biểu nó [@morrisshin2003, Section 4.1]; ta đã không mở bài báo của Carlsson và van Damme.
+Cân bằng được chọn có một mô tả theo trò chơi với $\theta$ đã biết. Với $0 < \theta < 1$, so sánh các tổn thất do một sự lệch. Tại $(I, I)$, một người chơi chuyển sang $N$ mất $\theta$; tại $(N, N)$, một người chơi chuyển sang $I$ mất $0 - (\theta - 1) = 1 - \theta$. Cân bằng $(I, I)$ được gọi là *trội về rủi ro* nếu tích của hai tổn thất của những người chơi tại $(I, I)$ lớn hơn tại $(N, N)$, ở đây là $\theta^2 > (1 - \theta)^2$, điều này xảy ra khi và chỉ khi $\theta > \frac12$. Vậy nhiễu chọn cân bằng trội về rủi ro. Carlsson và van Damme đã chứng minh rằng điều này đúng tổng quát cho các trò chơi có hai người chơi và hai hành động. Chúng tôi phát biểu định lý của họ như Morris và Shin phát biểu nó [@morrisshin2003, Section 4.1]; chúng tôi không mở bài báo của Carlsson và van Damme.
 
 ::: proposition prop:bayg-carlsson-van-damme (Carlsson và van Damme, chỉ phát biểu) {lean="none: chỉ phát biểu"}
 Cho các lợi ích của một trò chơi có hai người chơi và hai hành động tạo thành một vectơ $\theta \in \mathbb{R}^8$. Cho $\theta$ được rút theo một mật độ dương ngặt, khả vi liên tục và bị chặn trên $\mathbb{R}^8$. Cho mỗi người chơi $i$ quan sát $\theta + \sigma \varepsilon_i$, trong đó $\varepsilon_1$ và $\varepsilon_2$ độc lập với $\theta$ và có một mật độ đồng thời liên tục với giá bị chặn. Khi đó, khi $\sigma \to 0$, mọi dãy các bộ chiến lược sống sót qua phép loại bỏ lặp các chiến lược bị trội ngặt đều hội tụ về một giới hạn duy nhất. Giới hạn không phụ thuộc vào phân phối của nhiễu. Tại một vectơ lợi ích mà trò chơi của nó có một cân bằng Nash duy nhất, giới hạn chơi cân bằng đó; tại một vectơ lợi ích mà trò chơi của nó có hai cân bằng Nash ngặt, giới hạn chơi cân bằng trội về rủi ro [@carlssonvandamme1993].

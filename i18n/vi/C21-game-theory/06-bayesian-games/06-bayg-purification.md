@@ -54,13 +54,13 @@ Nếu thay vào đó các kiểu phân phối đều trên $[-1, 1]$, cùng phé
 
 ## Định lý của Harsanyi
 
-Dạng tổng quát thay trò khớp đồng xu bằng một trò chơi hữu hạn bất kỳ và thay các cú sốc đều bằng các dao động ngẫu nhiên nhỏ trong các lợi ích. Ta phát biểu nó bằng lời của bản tóm tắt của bài báo, bản tóm tắt mà ta đã đọc.
+Dạng tổng quát thay trò khớp đồng xu bằng một trò chơi hữu hạn bất kỳ và thay các cú sốc đều bằng các dao động ngẫu nhiên nhỏ trong các lợi ích. Chúng tôi phát biểu nó bằng lời của bản tóm tắt của bài báo, bản tóm tắt mà chúng tôi đã đọc.
 
 ::: theorem thm:bayg-harsanyi-purification (Định lý làm thuần của Harsanyi, chỉ phát biểu) {lean="none: chỉ phát biểu"}
 Cho $\Gamma$ là một trò chơi hữu hạn dạng chiến lược, và cho $\Gamma^*_\varepsilon$ là một trò chơi bị nhiễu: $\Gamma$ với các dao động ngẫu nhiên nhỏ cỡ $\varepsilon$ trong các lợi ích, mà những người chơi khác không chắc chắn về chúng. Khi đó "hầu như luôn luôn" mọi cân bằng của $\Gamma$, thuần hay hỗn hợp, là giới hạn khi $\varepsilon \to 0$ của các cân bằng chiến lược thuần của $\Gamma^*_\varepsilon$. Các dao động làm cho những người chơi dùng các chiến lược thuần của mình xấp xỉ với các xác suất của cân bằng hỗn hợp [@harsanyi1973].
 :::
 
-Bản tóm tắt không nói "hầu như luôn luôn" loại trừ những gì hay các dao động phải thỏa mãn điều gì; các điều kiện này nằm trong bài báo, mà ta đã không mở. Khi đó câu trả lời cho câu hỏi ở phần mở đầu là thế này: một người chơi của một cân bằng hỗn hợp không cần chọn đúng các xác suất. Cô chơi hành động mà các động cơ riêng nhỏ của cô ưu ái, và các xác suất hiện ra với những người khác vì họ không biết các động cơ này.
+Bản tóm tắt không nói "hầu như luôn luôn" loại trừ những gì hay các dao động phải thỏa mãn điều gì; các điều kiện này nằm trong bài báo, mà chúng tôi không mở. Khi đó câu trả lời cho câu hỏi ở phần mở đầu là thế này: một người chơi của một cân bằng hỗn hợp không cần chọn đúng các xác suất. Cô chơi hành động mà các động cơ riêng nhỏ của cô ưu ái, và các xác suất hiện ra với những người khác vì họ không biết các động cơ này.
 
 ::: check chk:bayg-purification
 1. Với $\varepsilon = 1$, hãy tính $c_1$, $c_2$, $p$ và $q$ từ mệnh đề.

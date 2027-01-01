@@ -10,7 +10,7 @@ Chương này đưa thông tin riêng vào các trò chơi. Các kiểu của Ha
 
 Nhiều mạch ý tiếp tục ở nơi khác.
 
-**Vô hạn kiểu.** @prop:bayg-existence cần các tập kiểu và tập hành động hữu hạn. Trong các cuộc đấu giá và các trò chơi toàn cục, ta đã tìm các cân bằng bằng tay. Milgrom và Weber xét các trò chơi có vô hạn kiểu bằng các chiến lược phân phối, tức là các phân phối đồng thời của kiểu và hành động của một người chơi. Bản tóm tắt của họ công bố các định lý về sự tồn tại của các cân bằng hỗn hợp, của các cân bằng thuần và của các ε-cân bằng thuần, và một định lý về cách tập các cân bằng thay đổi theo các tham số [@milgromweber1985]. Ta đã không mở bài báo.
+**Vô hạn kiểu.** @prop:bayg-existence cần các tập kiểu và tập hành động hữu hạn. Trong các cuộc đấu giá và các trò chơi toàn cục, ta đã tìm các cân bằng bằng tay. Milgrom và Weber xét các trò chơi có vô hạn kiểu bằng các chiến lược phân phối, tức là các phân phối đồng thời của kiểu và hành động của một người chơi. Bản tóm tắt của họ công bố các định lý về sự tồn tại của các cân bằng hỗn hợp, của các cân bằng thuần và của các ε-cân bằng thuần, và một định lý về cách tập các cân bằng thay đổi theo các tham số [@milgromweber1985]. Chúng tôi không mở bài báo.
 
 **Chơi lặp với thông tin riêng.** Khi một trò chơi với thông tin không đầy đủ được chơi nhiều lần, người chơi có thông tin để lộ kiểu của mình qua các nước đi, và cô phải quyết định để lộ bao nhiêu. Chương 7 xét các trò chơi lặp, và Mục 7.8 xét các trò chơi lặp tổng bằng không với thông tin không đầy đủ ở một phía, trong đó giá trị đến từ phép lõm hóa một hàm của tiên nghiệm.
 

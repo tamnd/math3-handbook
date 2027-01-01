@@ -58,5 +58,5 @@ Vậy doanh thu kỳ vọng là $\frac13$, $\frac12$ và $\frac23$ với $n = 2$
 ::: check chk:bayg-second-price
 1. Ba người đấu giá đặt $0.3$, $0.7$ và $0.5$ trong một cuộc đấu giá giá thứ hai. Ai thắng, và giá là bao nhiêu?
 2. Trong @ex:bayg-second-price-uniform với $n = 2$, lợi ích kỳ vọng của một người đấu giá có giá trị $v$ là bao nhiêu?
-3. Một người đấu giá có giá trị $0.6$ đặt $0.8$ trong một cuộc đấu giá giá thứ hai. Chống lại những giá đặt khác cao nhất $c$ nào thì cô làm tệ hơn so với giá đặt $0.6$?
+3. Một người đấu giá có giá trị $0.6$ đặt $0.8$ trong một cuộc đấu giá giá thứ hai. Với những giá đặt khác cao nhất $c$ nào thì cô nhận lợi ích thấp hơn so với khi đặt $0.6$?
 :::

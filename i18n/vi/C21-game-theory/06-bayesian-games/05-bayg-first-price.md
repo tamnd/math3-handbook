@@ -46,7 +46,7 @@ $$ \bigl(G s\bigr)'(v) = v g(v) \qquad (0 < v < 1) . $$
 Với $0 < \delta < v < 1$, lấy tích phân từ $\delta$ đến $v$ cho $G(v) s(v) - G(\delta) s(\delta) = \int_\delta^v t g(t) \, dt$. Khi $\delta \to 0$, $G(\delta) \to 0$ và $s(\delta)$ vẫn bị chặn, vì $s$ liên tục trên $[0, 1]$. Vậy $G(v) s(v) = \int_0^v t g(t) \, dt$, và $s(v) = \beta(v)$ với $0 < v < 1$. Do tính liên tục, $s = \beta$ trên $[0, 1]$.
 :::
 
-Phần 1 cho giá đặt một ý nghĩa. Một người đấu giá có giá trị $v$ đặt đúng khoản mà cô kỳ vọng phải trả trong đấu giá giá thứ hai nếu cô thắng ở đó: trung bình của giá trị khác cao nhất, khi biết rằng nó nhỏ hơn $v$. Phần 3 là một trường hợp riêng của định lý tương đương doanh thu của lý thuyết đấu giá, mà tập C34 sẽ xét trong ngôn ngữ của thiết kế cơ chế; ta không phát biểu nó ở đây.
+Phần 1 cho giá đặt một ý nghĩa. Một người đấu giá có giá trị $v$ đặt đúng khoản mà cô kỳ vọng phải trả trong đấu giá giá thứ hai nếu cô thắng ở đó: trung bình của giá trị khác cao nhất, khi biết rằng nó nhỏ hơn $v$. Phần 3 là một trường hợp riêng của định lý tương đương doanh thu của lý thuyết đấu giá, mà tập C34 sẽ xét trong ngôn ngữ của thiết kế cơ chế; chúng tôi không phát biểu nó ở đây.
 
 ::: example ex:bayg-first-price-uniform (Các giá trị đều)
 Cho $F(y) = y$. Khi đó $G(t) = t^{n - 1}$, $\int_0^v G(t) \, dt = v^n / n$, và @eq:bayg-first-price-bid cho
@@ -61,7 +61,7 @@ Giá đặt cân bằng $\beta(v) = (n - 1) v / n$ của đấu giá giá thứ 
 ::: example ex:bayg-first-price-nonuniform (Một giá đặt không tuyến tính)
 Cho $n = 2$ và $F(y) = (y + y^2)/2$, với mật độ $f(y) = \frac12 + y$, nên các giá trị cao có khả năng xảy ra cao hơn các giá trị thấp. Ở đây $G = F$ và $\int_0^v G(t) \, dt = \frac{v^2}{4} + \frac{v^3}{6}$, nên
 $$ \beta(v) = v - \frac{v^2/4 + v^3/6}{(v + v^2)/2} = v - \frac{3v + 2v^2}{6(1 + v)} = \frac{v(3 + 4v)}{6(1 + v)} . $$
-Chẳng hạn $\beta(\frac12) = \frac{5}{18}$ và $\beta(1) = \frac{7}{12}$, so với các giá đặt $\frac14$ và $\frac12$ với các giá trị đều: một đối thủ có giá trị cao là có khả năng, nên một người đấu giá đặt cao hơn. Về doanh thu, theo @eq:bayg-second-highest với $n = 2$, $\mathbb{P}(V_{(2)} > y) = (1 - F(y))^2$, và công thức đuôi cho
+Chẳng hạn $\beta(\frac12) = \frac{5}{18}$ và $\beta(1) = \frac{7}{12}$, so với các giá đặt $\frac14$ và $\frac12$ với các giá trị đều: các giá trị cao của đối thủ có nhiều khả năng xảy ra hơn, nên một người đấu giá đặt cao hơn. Về doanh thu, theo @eq:bayg-second-highest với $n = 2$, $\mathbb{P}(V_{(2)} > y) = (1 - F(y))^2$, và công thức đuôi cho
 $$ \mathbb{E}[V_{(2)}] = \int_0^1 \Bigl(1 - \frac{y + y^2}{2}\Bigr)^2 dy = \int_0^1 \Bigl(1 - y - \frac34 y^2 + \frac12 y^3 + \frac14 y^4\Bigr) dy = \frac{17}{40} . $$
 Vậy cả hai cuộc đấu giá cho người bán $\frac{17}{40}$, nhiều hơn $\frac13$ của các giá trị đều. Chương trình của chương này tính doanh thu của đấu giá giá thứ nhất dưới dạng $\mathbb{E}[\beta(V_{(1)})]$ bằng các đa thức hữu tỉ chính xác, và tìm được cùng giá trị $\frac{17}{40}$.
 :::
