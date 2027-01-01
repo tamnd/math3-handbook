@@ -1,0 +1,5 @@
+# The labels of figs/D6/d6-schf-hooks.py in Vietnamese.
+'content': 'số nội dung'
+'hook length': 'độ dài móc'
+alt:
+  d6-schf-hooks: "Hình dạng với các hàng có 4, 3 và 1 ô, vẽ hai lần. Bên trái, có nhãn số nội dung: các hàng chứa 0 1 2 3, rồi -1 0 1, rồi -2. Bên phải, có nhãn độ dài móc: các hàng chứa 6 4 3 1, rồi 4 2 1, rồi 1."

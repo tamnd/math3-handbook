@@ -44,7 +44,7 @@ $$ (1 + a)^{n+1} = (1 + a^{2^r})^m = 1 + m \, a^{2^r} + \text{terms of higher de
 If $m = 1$, this is $1 + a^{n+1} = 1$. If $m \geq 3$, then $2^r < n + 1$, so $a^{2^r} \neq 0$ and its coefficient $m$ is odd. Then $w_{2^r}(T\mathbb{R}P^n) \neq 0$.
 :::
 
-The theorem says nothing about the converse. For $n = 1$ the space $\mathbb{R}P^1$ is a circle, which is parallelizable.
+The proposition says nothing about the converse. For $n = 1$ the space $\mathbb{R}P^1$ is a circle, which is parallelizable.
 
 ::: proposition prop:swhc-division (Stiefel's theorem on division algebras) {lean="none: Mathlib has no tangent bundle of the real projective space and no Stiefel-Whitney classes"}
 Let $n \geq 1$, and let $\mu \colon \mathbb{R}^n \times \mathbb{R}^n \to \mathbb{R}^n$ be bilinear, with $\mu(x, y) \neq 0$ for $x \neq 0$ and $y \neq 0$. Then $n$ is a power of $2$.

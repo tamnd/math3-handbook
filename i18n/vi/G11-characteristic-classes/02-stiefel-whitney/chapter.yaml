@@ -1,0 +1,9 @@
+title: "Các lớp Stiefel-Whitney"
+budget: 44
+concepts: [leray-hirsch-theorem, characteristic-class, stiefel-whitney-class, splitting-principle, stiefel-whitney-number]
+figures: [g11-swhc-turning, g11-swhc-leray, g11-swhc-lines, g11-swhc-pascal, g11-swhc-skeleton, g11-swhc-collar]
+sources: [hatcher2017, hatcher2002, milnorstasheff1974, stiefel1935, thom1954, dold1956, adams1960, milnor1963b]
+source: content/G11-characteristic-classes/02-stiefel-whitney/chapter.yaml
+source_hash: "8cb57c8a"
+translator: agent
+reviewed_by: ""
