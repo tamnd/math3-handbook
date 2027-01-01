@@ -68,9 +68,9 @@ $$ \sum_{n \ge 0} X_{P_n} z^n = \frac{\sum_{i \ge 0} e_i z^i}{1 - \sum_{i \ge 1}
 :::
 
 ::: exercise exr:qsym-omega {level=3}
-Cho $\psi \colon \operatorname{QSym} \to \operatorname{QSym}$ là ánh xạ cộng tính với $\psi(F_{n, D}) = F_{n, D^c}$, trong đó $D^c = \{1, \dots, n - 1\} \setminus D$. Chứng minh rằng $\psi$ là một đồng cấu vành, và $\psi(f) = \omega(f)$ với $f \in \Lambda$.
+Cho $\psi \colon \operatorname{QSym} \to \operatorname{QSym}$ là ánh xạ cộng tính sao cho $\psi(F_{n, D}) = F_{n, D^c}$, trong đó $D^c = \{1, \dots, n - 1\} \setminus D$. Chứng minh rằng $\psi$ là một đồng cấu vành, và $\psi(f) = \omega(f)$ với mọi $f \in \Lambda$.
 :::
 
 ::: exercise exr:qsym-sinks {level=4}
-Cho $X_G = \sum_\lambda c_\lambda e_\lambda$. Khẳng định sau là một định lý của Stanley [@stanley1995, Theorem 3.3]. Chứng minh rằng $\sum_{\ell(\lambda) = j} c_\lambda$ là số các định hướng không chu trình của $G$ có đúng $j$ đỉnh chìm, tức là các đỉnh không có cung nào đi ra. Gợi ý: cho $\varphi \colon \operatorname{QSym} \to \mathbb{Z}[t]$ là ánh xạ cộng tính với $\varphi(F_{n, D}) = \sum_k (t - 1)^{n-k}$, với tổng lấy theo các $k \in \{0, \dots, n\}$ sao cho $\{1, \dots, k - 1\} \subseteq D \subseteq \{1, \dots, k\}$. Với $k = 0$, cả hai tập ở hai đầu đều rỗng. Tìm $\varphi(K_{P, \theta})$ với một cách gán nhãn ngặt $\theta$.
+Cho $X_G = \sum_\lambda c_\lambda e_\lambda$. Khẳng định sau là một định lý của Stanley [@stanley1995, Theorem 3.3]. Chứng minh rằng $\sum_{\ell(\lambda) = j} c_\lambda$ là số các định hướng không chu trình của $G$ có đúng $j$ đỉnh chìm, tức là các đỉnh không có cung nào đi ra. Gợi ý: cho $\varphi \colon \operatorname{QSym} \to \mathbb{Z}[t]$ là ánh xạ cộng tính sao cho $\varphi(F_{n, D}) = \sum_k (t - 1)^{n-k}$, với tổng lấy theo các $k \in \{0, \dots, n\}$ sao cho $\{1, \dots, k - 1\} \subseteq D \subseteq \{1, \dots, k\}$. Với $k = 0$, cả hai tập ở hai đầu đều rỗng. Tìm $\varphi(K_{P, \theta})$ với một cách gán nhãn ngặt $\theta$.
 :::

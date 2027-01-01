@@ -31,7 +31,7 @@ Let $\alpha \vDash n$ with $n \ge 1$.
 
 1. $h_\alpha = \sum_\beta r_\beta$ over the $\beta \vDash n$ with $D(\beta) \subseteq D(\alpha)$.
 2. $r_\alpha = \sum_\beta (-1)^{\ell(\alpha) - \ell(\beta)} h_\beta$ over the same $\beta$.
-3. Let $\beta \vDash m$ with $m \ge 1$, let $\alpha \cdot \beta = (\alpha_1, \dots, \alpha_k, \beta_1, \dots, \beta_l)$ and $\alpha \odot \beta = (\alpha_1, \dots, \alpha_{k-1}, \alpha_k + \beta_1, \beta_2, \dots, \beta_l)$. Then $r_\alpha r_\beta = r_{\alpha \cdot \beta} + r_{\alpha \odot \beta}$.
+3. Let $\beta \vDash m$ with $m \ge 1$, let $\alpha \cdot \beta = (\alpha_1, \dots, \alpha_k, \beta_1, \dots, \beta_l)$ and $\alpha \odot \beta = (\alpha_1, \dots, \alpha_{k-1}, \alpha_k + \beta_1, \beta_2, \dots, \beta_l)$, the concatenation and the near concatenation of $\alpha$ and $\beta$. Then $r_\alpha r_\beta = r_{\alpha \cdot \beta} + r_{\alpha \odot \beta}$.
 4. For each partition $\lambda \vdash n$, $\langle r_\alpha, s_\lambda \rangle$ is the number of $T \in \operatorname{SYT}(\lambda)$ with $\operatorname{Des}(T) = D(\alpha)$.
 5. $\langle r_\alpha, h_1^n \rangle$ is the number of permutations $w \in S_n$ with $\operatorname{Des}(w) = D(\alpha)$.
 :::

@@ -33,7 +33,7 @@ reviewed_by: ""
 | $\operatorname{maj}(T)$ | chỉ số chính của một bảng Young chuẩn $T$, tổng các điểm giảm của nó | @sec:qsym-major-index |
 | $\operatorname{comaj}(T)$ | tổng các $n - j$ theo các điểm giảm $j$ của $T$ | @sec:qsym-major-index |
 | $R_\alpha$, $r_\alpha$ | dải băng của $\alpha$ và hàm Schur của nó | @sec:qsym-ribbons |
-| $\alpha \cdot \beta$, $\alpha \odot \beta$ | phép nối và phép nối gần của hai hợp thành | @sec:qsym-ribbons |
+| $\alpha \cdot \beta$, $\alpha \odot \beta$ | phép ghép nối và phép ghép nối gần của hai hợp thành | @sec:qsym-ribbons |
 | $X_G$ | hàm đối xứng sắc độ của $G$ | @sec:qsym-chromatic |
 | $\lambda(S)$ | phân hoạch gồm cỡ của các thành phần liên thông của $(V, S)$ | @sec:qsym-chromatic |
 | $P_o$ | tập sắp thứ tự của một định hướng không chu trình $o$ | @sec:qsym-chromatic |

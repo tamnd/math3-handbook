@@ -23,7 +23,7 @@ Một bước từ $j$ đến $j + 1$ có thể đi xuống hoặc đi lên tron
 ::: lemma lem:qsym-descent-cells (Số tiếp theo nằm ở đâu) {lean="none: Mathlib không có bảng Young lệch"}
 Cho $T$ là một bảng Young chuẩn có hình dạng lệch, và giả sử các số $j$ và $j + 1$ nằm trong các ô $(r, c)$ và $(r', c')$.
 
-1. Nếu $j$ là một điểm giảm của $T$, thì $r' > r$ và $c' \le c$: số $j + 1$ nằm thấp hơn hẳn và lệch sang trái hoặc cùng cột.
+1. Nếu $j$ là một điểm giảm của $T$, thì $r' > r$ và $c' \le c$: số $j + 1$ nằm thấp hơn hẳn, và nằm bên trái hoặc cùng cột.
 2. Nếu $j$ không là điểm giảm, thì $r' \le r$ và $c' > c$: số $j + 1$ nằm cao hơn hoặc cùng hàng, và nằm hẳn về bên phải.
 :::
 
@@ -39,7 +39,7 @@ Trước hết là một sự kiện về hình dạng. Cho $(r_1, c_1)$ và $(r
 Một bảng Young nửa chuẩn có thể lặp lại các số. Phép đưa về bảng chuẩn thay các số bằng $1, \dots, n$ và giữ nguyên thứ tự của chúng, với một quy tắc cho các số bằng nhau.
 
 ::: definition def:qsym-standardization (Phép đưa về bảng chuẩn) {lean="none: Mathlib không có bảng Young lệch"}
-Cho $U$ là một bảng Young lệch có hình dạng $\lambda/\mu$ với $n$ ô. **Phép đưa về bảng chuẩn** cho bảng Young $\operatorname{std}(U)$. Đây là cách điền cùng hình dạng bằng $1, \dots, n$ được lập như sau. Trước hết, đánh số các ô chứa số nhỏ nhất của $U$ từ trái sang phải. Sau đó đánh số các ô chứa số tiếp theo từ trái sang phải, và tiếp tục theo cách này.
+Cho $U$ là một bảng Young lệch có hình dạng $\lambda/\mu$ với $n$ ô. **Phép đưa về bảng chuẩn** biến $U$ thành cách điền $\operatorname{std}(U)$ của cùng hình dạng bằng $1, \dots, n$, được lập như sau. Trước hết, đánh số các ô chứa số nhỏ nhất của $U$ từ trái sang phải. Sau đó đánh số các ô chứa số tiếp theo từ trái sang phải, và tiếp tục theo cách này.
 :::
 
 Theo @lem:ptab-strips, các ô của $U$ chứa cùng một số $v$ tạo thành một dải ngang, nên không có hai ô nào trong số đó nằm trong cùng một cột. Do đó “từ trái sang phải” là một thứ tự toàn phần trên các ô này, và $\operatorname{std}(U)$ được xác định tốt.
