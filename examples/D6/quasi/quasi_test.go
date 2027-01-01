@@ -257,6 +257,17 @@ func TestRibbons(t *testing.T) {
 	if len(lam) != 3 || lam[0] != 4 || lam[1] != 2 || lam[2] != 2 || mu[0] != 1 || mu[1] != 1 || mu[2] != 0 {
 		t.Fatalf("ribbon of 213: %v/%v", lam, mu)
 	}
+	// <r_213, h_1^6> is the coefficient of M_111111, the number of w in S_6
+	// with Des(w) = {2, 3}.
+	words := 0
+	for _, w := range perms(6) {
+		if d := Des(w); len(d) == 2 && d[0] == 2 && d[1] == 3 {
+			words++
+		}
+	}
+	if c := ribbon(Composition{2, 1, 3})[Composition{1, 1, 1, 1, 1, 1}.Key()]; c != 26 || words != 26 {
+		t.Fatalf("<r_213, h_1^6> = %d, %d words, want 26", c, words)
+	}
 	for n := 1; n <= 6; n++ {
 		for _, a := range Compositions(n) {
 			alt := QSym{}
