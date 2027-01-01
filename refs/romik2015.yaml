@@ -1,0 +1,11 @@
+key: romik2015
+type: book
+authors: [Dan Romik]
+title: The Surprising Mathematics of Longest Increasing Subsequences
+publisher: Cambridge University Press
+series: Institute of Mathematical Statistics Textbooks
+year: 2015
+isbn: 978-1-107-07583-2
+doi: 10.1017/CBO9781139872003
+open: false
+note: Treats the longest increasing subsequence of a random permutation, with patience sorting, the Robinson-Schensted algorithm, Plancherel measure, the limit shape theorem and the theorem of Baik, Deift and Johansson.

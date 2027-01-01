@@ -1,0 +1,12 @@
+key: greene1974
+type: article
+authors: [Curtis Greene]
+title: "An extension of Schensted's theorem"
+journal: Advances in Mathematics
+volume: 14
+number: 2
+year: 1974
+pages: 254-265
+doi: 10.1016/0001-8708(74)90031-0
+open: false
+note: Proves that the sums of the first k rows and of the first k columns of the insertion tableau are the greatest sizes of unions of k increasing and of k decreasing subsequences.

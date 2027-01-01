@@ -45,7 +45,7 @@ Count both sides of part 2. The number of standard tableaux of shape $\lambda$ i
 
 $$ \sum_{\lambda \vdash n} (f^\lambda)^2 = n! . $$ {#eq:rskc-sum-squares}
 
-This is @cor:ptab-sum-squares again, now with a bijective proof. Part 1 with the letters $1, \dots, m$ counts the words in a similar way. Let $N_m(\lambda)$ be the number of semistandard tableaux of shape $\lambda$ with entries at most $m$. Then $m^n = \sum_{\lambda \vdash n} N_m(\lambda) f^\lambda$.
+This is @cor:ptab-sum-squares again, now with a bijective proof. Part 1 with the letters $1, \dots, m$ counts the words in a similar way. By @def:schf-schur, the number of semistandard tableaux of shape $\lambda$ with entries at most $m$ is $s_\lambda(1, \dots, 1)$, with $m$ ones. So $m^n = \sum_{\lambda \vdash n} f^\lambda s_\lambda(1, \dots, 1)$.
 
 ## The first row
 

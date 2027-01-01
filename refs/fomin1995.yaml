@@ -1,0 +1,12 @@
+key: fomin1995
+type: article
+authors: [Sergey Fomin]
+title: "Schensted algorithms for dual graded graphs"
+journal: Journal of Algebraic Combinatorics
+volume: 4
+number: 1
+year: 1995
+pages: 5-45
+doi: 10.1023/a:1022404807578
+open: false
+note: Builds bijections of the Robinson-Schensted kind for pairs of dual graded graphs from local rules on growth diagrams.
