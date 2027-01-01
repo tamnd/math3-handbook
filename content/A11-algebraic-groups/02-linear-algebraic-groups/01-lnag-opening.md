@@ -18,7 +18,7 @@ so $X$ is nilpotent exactly when $a^2 + bc = 0$. These matrices form the *nilpot
 
 Let $e = E_{12}$, and let $X \in \mathcal{N}$ be nonzero. Choose $v$ with $Xv \neq 0$. Then $X(Xv) = X^2v = 0$, so $Xv$ and $v$ are linearly independent. Let $P$ be the matrix with the columns $Xv$ and $v$. Both $XP$ and $Pe$ have the columns $0$ and $Xv$, so $P^{-1}XP = e$. If we replace $v$ by $sv$, then $\det P$ becomes $s^2 \det P$; with $s^2 = 1/\det P$ we get $P \in G$. So $\mathcal{N} \setminus \{0\}$ is the orbit of $e$, and $\mathcal{N}$ is the union of two orbits.
 
-The orbit of $e$ is dense in the irreducible set $\mathcal{N}$, since it is the complement of a point. So its closure adds the orbit $\{0\}$ (@fig:lnag-orbit-closure). A matrix $g$ with the rows $(x, y)$ and $(z, w)$ commutes with $e$ exactly when $z = 0$ and $x = w$. So the stabilizer of $e$ is the set of the matrices $\pm(1 + yE_{12})$. It has dimension $1$ and two components, and again $3 = 2 + 1$.
+The orbit of $e$ is dense in the irreducible set $\mathcal{N}$, since it is the complement of a point. So its closure adds the orbit $\{0\}$ (@fig:lnag-orbit-closure). A matrix $g$ with the rows $(x, y)$ and $(z, w)$ commutes with $e$ exactly when $z = 0$ and $x = w$. So the stabilizer of $e$ is the set of the matrices $\pm(1 + yE_{12})$. It has dimension $1$. It has two components when $\operatorname{char} k \neq 2$, and one when $\operatorname{char} k = 2$, since then $-1 = 1$. In both cases $3 = 2 + 1$.
 
 ::: figure fig:lnag-orbit-closure {fig=a11-lnag-orbit-closure width=0.55}
 The real points of the nilpotent cone $a^2 + bc = 0$ in $\mathfrak{sl}_2$, with the coordinates $b = u + v$ and $c = u - v$. Over $k$ the cone minus its vertex is one orbit, and the vertex is the closed orbit $\{0\}$.

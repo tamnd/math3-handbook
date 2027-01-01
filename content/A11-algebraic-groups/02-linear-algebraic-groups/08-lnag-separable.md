@@ -30,7 +30,7 @@ $$ \operatorname{Lie}(H \cap K) = \operatorname{Lie}(H) \cap \operatorname{Lie}(
 *Plan of the proof.* The ideal $J_H + J_K$ defines a closed subgroup scheme $M$ of $G$. Its Lie algebra is $\operatorname{Lie}(H) \cap \operatorname{Lie}(K)$ in every characteristic. In characteristic $0$ it is smooth, so it is the group scheme of the algebraic group $H \cap K$.
 
 ::: proof
-Let $A = k[G]$, and regard $G$ as a smooth group scheme with $\mathcal{O}(G) = A$ (@thm:agsc-points). The ideals $J_H$ and $J_K$ are the kernels of the maps of Hopf algebras $A \to k[H]$ and $A \to k[K]$ (@thm:agsc-points). So $\Delta(J_H) \subseteq J_H \otimes A + A \otimes J_H$, with the same for $J_K$, and both ideals are stable under the antipode and lie in $I_G$. So $J = J_H + J_K$ has the same properties, and it defines a closed subgroup scheme $M$ with $\mathcal{O}(M) = A/J$.
+Let $A = k[G]$, and regard $G$ as a smooth group scheme with $\mathcal{O}(G) = A$ (@thm:agsc-points). The ideals $J_H$ and $J_K$ are the kernels of the maps of Hopf algebras $A \to k[H]$ and $A \to k[K]$ (@thm:agsc-points). So $\Delta(J_H) \subseteq J_H \otimes A + A \otimes J_H$, with the same for $J_K$, and both ideals are stable under the antipode and lie in $I_G$. So $J = J_H + J_K$ has the same properties, and it defines a closed subgroup scheme $M$ with $\mathcal{O}(M) = A/J$ (@prop:tnag-closed, @lem:agsc-closed-subgroup).
 
 *Step 1: the Lie algebra of $M$.* By @thm:agsc-lie-algebra, part 4, $\operatorname{Lie}(M)$ is the set of the $D \in \operatorname{Lie}(G)$ with $D(J) = 0$. A linear map vanishes on $J_H + J_K$ exactly when it vanishes on $J_H$ and on $J_K$. So $\operatorname{Lie}(M) = \operatorname{Lie}(H) \cap \operatorname{Lie}(K)$. This step holds in every characteristic.
 
@@ -48,7 +48,7 @@ In @ex:lnag-strict we have $A/J = k[x]/(x^p)$, which has the nilpotent element $
 Let $G$ be a connected algebraic group. A *homogeneous space* of $G$ is a variety with a transitive action of $G$. A morphism $\varphi \colon X \to Y$ of homogeneous spaces is *equivariant* when $\varphi(gx) = g\varphi(x)$ for all $g$ and $x$. The following theorem is stated, and it is not proved here. No proof in this book uses it.
 
 ::: theorem thm:lnag-equivariant (Bijective equivariant morphisms, stated) {lean="none: Mathlib has no actions of algebraic groups on varieties as sets of points"}
-Let $\varphi \colon X \to Y$ be an equivariant morphism of homogeneous spaces of a connected algebraic group $G$. Then $\varphi$ is an isomorphism exactly when it is bijective and $d_x\varphi \colon T_xX \to T_{\varphi(x)}Y$ is bijective for some $x \in X$ [@springer1998, Theorem 5.3.2].
+Let $\varphi \colon X \to Y$ be an equivariant morphism of homogeneous spaces of a connected algebraic group $G$. Then $\varphi$ is an isomorphism exactly when it is bijective and $d_x\varphi \colon T_xX \to T_{\varphi(x)}Y$ is bijective for some $x \in X$ [@springer1998, Theorem 5.3.2(iii)].
 :::
 
 For $p > 1$ let $G = \mathbb{G}_a$ act on $X = k$ by $g \cdot x = x + g$ and on $Y = k$ by $g \cdot y = y + g^p$. The Frobenius $F$ of @ex:lnag-frobenius is equivariant and bijective, and its differential is $0$ at each point. In agreement with the theorem, $F$ is not an isomorphism.

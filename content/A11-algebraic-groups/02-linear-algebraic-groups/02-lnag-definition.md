@@ -12,7 +12,7 @@ A **linear algebraic group** over $k$ is an affine variety $G$ with a group law 
 
 By @thm:agsc-points a linear algebraic group is the group of points of a smooth algebraic group scheme over $k$, unique up to isomorphism, with $\mathcal{O}(G) = k[G]$. We say this once. From now on we use the variety, and we write "group scheme" only in Sections 2.5 and 2.8.
 
-The product $G \times G$ is the product variety of @thm:avar-product, with $k[G \times G] = k[G] \otimes k[G]$. The pullback $\Delta = m^*$ is the comultiplication. For $f \in k[G]$ write $\Delta(f) = \sum_l f_l \otimes f'_l$; then $f(xy) = \sum_l f_l(x)f'_l(y)$.
+The product $G \times G$ is the product variety of G7, with $k[G \times G] = k[G] \otimes k[G]$ (@prop:avar-product-ring). The pullback $\Delta = m^*$ is the comultiplication. For $f \in k[G]$ write $\Delta(f) = \sum_l f_l \otimes f'_l$; then $f(xy) = \sum_l f_l(x)f'_l(y)$.
 
 ::: definition def:lnag-homomorphism (Homomorphism of algebraic groups) {lean="none: Mathlib has no group objects in the category of varieties as sets of points"}
 A **homomorphism of algebraic groups** $\varphi \colon G \to H$ is a group homomorphism that is a morphism of varieties. It is an isomorphism when it has an inverse that is a homomorphism of algebraic groups.

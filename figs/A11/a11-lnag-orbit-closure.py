@@ -84,7 +84,7 @@ def orbit_closure(c):
     for p, q in zip(low, low[1:]):
         front = CAM.depth(p) >= centre
         c.curve([p, q], width=1.2 if front else 0.6, dash="solid" if front else "dashed")
-    e = (0.0, H, H)
+    e = (0.0, H / 2, H / 2)
     c.segment3(e, (0.0, 0.0, 0.0), color="muted", width=0.6)
     c.point((0.0, 0.0, 0.0), r=2.2)
     c.label((0.0, 0.0, 0.0), r"\{0\}", pos="right", gap=5, halo=True)

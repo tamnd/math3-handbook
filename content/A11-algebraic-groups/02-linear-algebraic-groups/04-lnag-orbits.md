@@ -45,7 +45,7 @@ The dimensions of the orbits are integers between $0$ and $\dim X$, so there is 
 In Section 2.1 the closed orbits are the point $0$ of $k^2$ and the point $0$ of $\mathcal{N}$. An orbit can be closed without the least dimension: for the action of $\mathbb{G}_m$ on $k^2$ by $t \cdot (x, y) = (tx, t^{-1}y)$ each hyperbola $xy = c$ with $c \neq 0$ is a closed orbit of dimension $1$.
 
 ::: example ex:lnag-nilpotent-orbits (Nilpotent orbits of $\mathrm{GL}_n$)
-Let $\mathrm{GL}_n$ act on the nilpotent $n \times n$ matrices by conjugation. By the Jordan normal form of A2, the orbits are the Jordan types, one for each partition $\lambda$ of $n$. The orbit of $0$ is the only closed one. For $n = 3$ the partitions $(3)$, $(2, 1)$ and $(1, 1, 1)$ give orbits of dimensions $6$, $4$ and $0$; Section 2.7 computes them as $9$ minus the dimension of a centralizer. The closure of each orbit is a union of orbits of smaller dimension, as @prop:lnag-orbit says.
+Let $\mathrm{GL}_n$ act on the nilpotent $n \times n$ matrices by conjugation. By the Jordan normal form of A2, the orbits are the Jordan types, one for each partition $\lambda$ of $n$. The orbit of $0$ is the only closed one (@exr:lnag-nilpotent-orbits). For $n = 3$ the partitions $(3)$, $(2, 1)$ and $(1, 1, 1)$ give orbits of dimensions $6$, $4$ and $0$; Section 2.7 computes them as $9$ minus the dimension of a centralizer. The closure of each orbit is the orbit together with orbits of smaller dimension, as @prop:lnag-orbit says.
 :::
 
 ## Images of homomorphisms

@@ -94,7 +94,7 @@ Let $(H_i)_{i \in I}$ be a family of closed connected subgroups of $G$, and let 
 :::
 
 ::: exercise exr:lnag-trace-lean {level=2 lean=true}
-In Mathlib the matrices `Matrix n n ℚ` form a Lie ring with the bracket `⁅X, Y⁆ = X * Y - Y * X`. Prove that the trace of a bracket is $0$, so that the bracket maps into $\mathfrak{sl}_n$, the Lie algebra of $\mathrm{SL}_n$ (@ex:lnag-lie-classical).
+In Mathlib each ring, so also `Matrix n n ℚ`, has the bracket `⁅X, Y⁆ = X * Y - Y * X` (`Ring.lie_def`). Prove that the trace of a bracket is $0$, so that the bracket maps into $\mathfrak{sl}_n$, the Lie algebra of $\mathrm{SL}_n$ (@ex:lnag-lie-classical).
 
 ```lean
 import Mathlib

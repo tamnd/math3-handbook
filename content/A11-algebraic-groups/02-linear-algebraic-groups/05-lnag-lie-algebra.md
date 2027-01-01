@@ -32,13 +32,13 @@ Let $G$ be an algebraic group.
 *Plan of the proof.* Parts 1 and 3 restate @thm:agsc-lie-algebra for the group scheme of $G$. For part 2, the smooth points of $G$ form a nonempty open set, and translations move them to $e$. Part 4 compares dimensions by part 2.
 
 ::: proof
-1. The group scheme of $G$ is the closed subgroup scheme of $\mathrm{GL}_n$ with the ideal $J_G$, since $k[\mathrm{GL}_n]/J_G = k[G]$. By @thm:agsc-lie-algebra, part 3, $X \in \mathfrak{gl}_n$ gives the point $1 + \varepsilon X$, with the derivation $D_X(f) = d_1f(X)$ by @eq:lnag-taylor, and the bracket $XY - YX$. By part 4 of the same theorem, $\operatorname{Lie}(G)$ is the Lie subalgebra of the $D_X$ with $D_X(J_G) = 0$.
+1. The ideal $J_G$ is the kernel of the map of Hopf algebras $k[\mathrm{GL}_n] \to k[G]$ (@thm:agsc-points), so it is a Hopf ideal, and the group scheme of $G$ is the closed subgroup scheme of $\mathrm{GL}_n$ with the ideal $J_G$ (@prop:tnag-closed). By @thm:agsc-lie-algebra, part 3, $X \in \mathfrak{gl}_n$ gives the point $1 + \varepsilon X$, with the derivation $D_X(f) = d_1f(X)$ by @eq:lnag-taylor, and the bracket $XY - YX$. By part 4 of the same theorem, $\operatorname{Lie}(G)$ is the Lie subalgebra of the $D_X$ with $D_X(J_G) = 0$.
 2. The smooth points of $G$ form a nonempty open set by @thm:tspc-smooth-dense. Let $g$ be a smooth point. The map $\lambda \colon x \mapsto g^{-1}x$ is an isomorphism of varieties with $\lambda(g) = e$. It maps the components through $g$ onto the components through $e$, so $\dim_g G = \dim_e G$. By @prop:tspc-chain, applied to $\lambda$ and to its inverse, $d_g\lambda \colon T_gG \to T_eG$ is bijective. So $e$ is a smooth point (@def:tspc-smooth): $\dim T_eG = \dim_e G$. The only component through $e$ is $G^\circ$, so $\dim_e G = \dim G^\circ = \dim G$.
 3. By @thm:agsc-points, $\varphi$ is a homomorphism of group schemes. By @thm:agsc-lie-algebra, part 4, $d\varphi(D) = D \circ \varphi^*$ is a homomorphism of Lie algebras. Since $(\varphi \circ \psi)^* = \psi^* \circ \varphi^*$, we get $d(\varphi \circ \psi)(D) = D \circ \psi^* \circ \varphi^* = d\varphi(d\psi(D))$.
 4. Let $\iota \colon H \to G$ be the inclusion. Its pullback $\iota^*$ is onto with the kernel $J_H$. So $d\iota(D) = D \circ \iota^*$ is injective, with the image of the $D$ that vanish on $J_H$, a Lie subalgebra by part 3. If $H^\circ = G^\circ$, then $\dim H = \dim G$, and the two Lie algebras have the same dimension by part 2, so they are equal. Conversely, if they are equal, then $\dim H = \dim G$ by part 2. Then $H^\circ \subseteq G^\circ$ are irreducible closed sets of the same dimension, so $H^\circ = G^\circ$.
 :::
 
-Part 2 uses that $G$ is smooth at each point; this is why a group has no singular points. For the group scheme of @thm:agsc-points this is @prop:agsc-smooth, with $\dim \mathcal{O}(G) = \dim G$.
+The proof of part 2 shows that $e$ is a smooth point, and translations then show that each point of $G$ is smooth: a group has no singular points. For the group scheme of @thm:agsc-points this is @prop:agsc-smooth, with $\dim \mathcal{O}(G) = \dim G$.
 
 ## The classical groups
 
