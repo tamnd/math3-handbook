@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-sirm-plane.py in Vietnamese.
+alt:
+  c23-sirm-plane: "Tam giác với s từ 0 đến 1 theo chiều ngang và i từ 0 đến 1 theo chiều dọc, giới hạn bởi đường thẳng s + i = 1. Sáu quỹ đạo bắt đầu trên đường thẳng đó và chạy sang trái. Các quỹ đạo bắt đầu ở bên phải đường thẳng đứng nét đứt s = 0.4 thì đi lên, đạt điểm cao nhất trên đường nét đứt và rơi xuống trục s ở bên trái đường đó. Các quỹ đạo bắt đầu ở bên trái đường nét đứt thì giảm ngay."

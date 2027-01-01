@@ -8,7 +8,9 @@ lean_lib: C23
 chapters:
   - 01-single-population
   - 02-competing-species
+  - 03-structured-populations
+  - 04-sir-model
 source: content/C23-mathematical-biology/volume.yaml
-source_hash: "05372fd5"
+source_hash: "3ff89fcf"
 translator: agent
 reviewed_by: ""

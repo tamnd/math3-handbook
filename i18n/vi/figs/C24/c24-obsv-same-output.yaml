@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-obsv-same-output.py in Vietnamese.
+alt:
+  c24-obsv-same-output: "Hai khung. Khung bên trái có sai số góc s trên trục hoành và sai số bán kính r trên trục tung. Nó cho thấy hai elip bằng nhau, một elip quanh s = 0 và một elip quanh s = 0.3. Một chấm trên mỗi elip đánh dấu thời điểm t = 1; hai chấm ở cùng độ cao, được nối bởi một đường nằm ngang nét đứt. Khung bên phải cho thấy đầu ra chung r(t) = 0.1 cos t với t từ 0 tới 4 pi, một sóng cosin đi hết hai chu kỳ trọn vẹn."

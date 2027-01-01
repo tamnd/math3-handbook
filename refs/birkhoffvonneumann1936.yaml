@@ -1,0 +1,12 @@
+key: birkhoffvonneumann1936
+type: article
+authors: [Garrett Birkhoff, John von Neumann]
+title: The logic of quantum mechanics
+journal: Annals of Mathematics
+volume: 37
+number: 4
+year: 1936
+pages: 823-843
+doi: 10.2307/1968621
+open: false
+note: Proposes the lattice of the closed subspaces of a Hilbert space as the logic of quantum mechanics. Section 14 and the Appendix show that an orthocomplementation of a projective space of dimension at least 3 over a division ring comes from an involutory anti-automorphism and a definite diagonal Hermitian form.

@@ -46,4 +46,4 @@ Năm cuốn sách bao quát phần lớn nội dung của cuốn này.
 - D. A. Levin và Y. Peres, *Markov Chains and Mixing Times*, ấn bản thứ hai (2017), là cuốn sách chuẩn về thời gian trộn. Hãy đọc nó cùng với Phần III.
 - R. Lyons và Y. Peres, *Probability on Trees and Networks* (2016), trình bày các mạng điện, các cây khung đều và các bước ngẫu nhiên trên các đồ thị vô hạn. Hãy đọc nó sau Chương 5.
 
-Trước khi đi tiếp, hãy lấy một đồ thị mà bạn thích, chẳng hạn $K_4$ hay chu trình $C_6$. Hãy viết trên một trang những gì mỗi chương nói về nó. Viết các lát cắt nhỏ nhất của nó, thời gian chạm và thời gian phủ của bước ngẫu nhiên trên nó, thời gian trộn của động lực Glauber cho các phép tô màu của nó, và số cặp ghép của nó. Nếu một dòng còn trống, bạn biết cần đọc lại chương nào.
+Trước khi đi tiếp, hãy lấy một đồ thị mà bạn thích, chẳng hạn $K_4$ hay chu trình $C_6$. Hãy viết trên một trang những gì mỗi chương nói về nó. Viết các lát cắt nhỏ nhất của nó, thời gian chạm và thời gian phủ của bước ngẫu nhiên trên nó, thời gian trộn của động lực học Glauber cho các cách tô màu của nó, và số cặp ghép của nó. Nếu một dòng còn trống, bạn biết cần đọc lại chương nào.

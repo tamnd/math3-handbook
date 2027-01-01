@@ -1,0 +1,9 @@
+title: "Trò chơi dạng mở rộng và quy nạp lùi"
+budget: 32
+concepts: [extensive-game, terminal-history, perfect-information-game, subgame, subgame-perfect-equilibrium, backward-induction, one-shot-deviation-principle, centipede-game, ultimatum-game, information-set-game, perfect-recall, behavior-strategy, kuhn-behavior-theorem, sequence-form, realization-plan, alternating-offers-bargaining, perfect-equilibrium, sequential-equilibrium]
+figures: [c21-exgm-opening, c21-exgm-backward, c21-exgm-centipede, c21-exgm-information-sets, c21-exgm-absent-minded, c21-exgm-rubinstein, c21-exgm-trembles]
+sources: [schwalbe2001, mckelveypalfrey1992, piccionerubinstein1997, vonstengel1996, kollermegiddovonstengel1996, rubinstein1982, binmorerubinsteinwolinsky1986, shakedsutton1984, kreps1982, selten1975, selten1978]
+source: content/C21-game-theory/05-extensive-games/chapter.yaml
+source_hash: "eb58eabd"
+translator: agent
+reviewed_by: ""

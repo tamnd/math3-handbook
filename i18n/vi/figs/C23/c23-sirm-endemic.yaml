@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-sirm-endemic.py in Vietnamese.
+alt:
+  c23-sirm-endemic: "Hai khung. Bên trái: thời gian t từ 0 đến 80 theo chiều ngang và I theo chiều dọc. I tăng từ 0.01 đến đỉnh đầu tiên gần 0.17, giảm xuống 0.015, rồi dao động quanh mức nét đứt 0.036 với các đỉnh nhỏ dần, cách nhau khoảng 16 đơn vị thời gian. Bên phải: S theo chiều ngang từ 0 đến 0.7 và I theo chiều dọc. Quỹ đạo bắt đầu tại (0.6, 0.01), đi một vòng lớn và xoắn vào điểm (0.25, 0.036)."
