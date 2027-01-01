@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Xét phân phối $\pi$ trên $\mathbb{R}^2$ với mật độ
 $$ \pi(x, y) = \frac{1}{2\pi} \exp\Bigl( -\frac{x^2}{2} - \frac{(y - x^2)^2}{2} \Bigr) . $$ {#eq:mhgs-banana}
-Trong chương này chữ $\pi$ là phân phối mục tiêu, và số $3.14159\ldots$ chỉ xuất hiện trong các thừa số như $2\pi$ và $\sqrt{2\pi}$ của các mật độ chuẩn. Dưới $\pi$, tọa độ thứ nhất $x$ có phân phối chuẩn tắc, và khi biết $x$, tọa độ thứ hai $y$ có phân phối chuẩn với trung bình $x^2$ và phương sai $1$. Vậy $\mathbb{E}_\pi y = \mathbb{E} x^2 = 1$ và $\operatorname{Var}_\pi y = 1 + \operatorname{Var}(x^2) = 3$. Khối lượng nằm dọc theo parabol $y = x^2$, có hình một quả chuối (@fig:mhgs-opening).
+Trong chương này chữ $\pi$ là phân phối mục tiêu, và số $3.14159\ldots$ chỉ xuất hiện trong các thừa số như $2\pi$ và $\sqrt{2\pi}$ của các mật độ chuẩn. Dưới $\pi$, tọa độ thứ nhất $x$ có phân phối chuẩn tắc, và khi biết $x$, tọa độ thứ hai $y$ có phân phối chuẩn với kỳ vọng $x^2$ và phương sai $1$. Vậy $\mathbb{E}_\pi y = \mathbb{E} x^2 = 1$ và $\operatorname{Var}_\pi y = 1 + \operatorname{Var}(x^2) = 3$. Khối lượng nằm dọc theo parabol $y = x^2$, có hình một quả chuối (@fig:mhgs-opening).
 
 Ở đây ta biết đáp số, và đó chính là mục đích: nó cho phép ta thử một phương pháp không biết đáp số. Giả sử một chương trình tính được $\pi(x, y)$ sai khác một thừa số hằng và không làm được gì khác. Phép loại bỏ với một hàm bao chuẩn thì lãng phí, vì quả chuối uốn cong ra khỏi mọi hình elip. Phương pháp của chương này dựng một xích Markov nhận $\pi$ làm phân phối bất biến và lấy trung bình dọc theo quỹ đạo của nó.
 

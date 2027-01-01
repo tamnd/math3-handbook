@@ -11,7 +11,7 @@ reviewed_by: ""
 ## Metropolis bước ngẫu nhiên
 
 ::: definition def:mhgs-random-walk-metropolis (Metropolis bước ngẫu nhiên) {lean="none: Mathlib has no Metropolis-Hastings kernel"}
-Cho $g$ là một mật độ xác suất trên $\mathbb{R}^d$ với $g(-z) = g(z)$ với mọi $z$. Xích Metropolis-Hastings với hạch đề xuất $q(x, y) = g(y - x)$ là **Metropolis bước ngẫu nhiên** với mật độ bước $g$.
+Cho $g$ là một mật độ xác suất trên $\mathbb{R}^d$ sao cho $g(-z) = g(z)$ với mọi $z$. Xích Metropolis-Hastings với hạch đề xuất $q(x, y) = g(y - x)$ là **Metropolis bước ngẫu nhiên** với mật độ bước $g$.
 :::
 
 Ở đây $q(y, x) = g(x - y) = g(y - x) = q(x, y)$, nên đề xuất bị triệt tiêu trong @eq:mhgs-alpha. Với $\pi(x) > 0$ và $g(y - x) > 0$,
@@ -19,7 +19,7 @@ $$ \alpha(x, y) = \min\Bigl( 1, \frac{\pi(y)}{\pi(x)} \Bigr) . $$
 Xích của @sec:mhgs-opening là [[random-walk-metropolis|Metropolis bước ngẫu nhiên]] với mật độ bước chuẩn có ma trận hiệp phương sai $h^2 I$. Trong Chương 6, một mật độ bị chặn dưới đã cho các tập nhỏ của xích AR(1) (@prop:gssc-ar1-small). Với Metropolis bước ngẫu nhiên, cùng ý tưởng đó dùng được, với thêm một bước: các lần loại bỏ có thể làm mật độ của $P(x, \cdot)$ nhỏ, nên ta cũng cần các cận của $\pi$.
 
 ::: proposition prop:mhgs-rwm-irreducible (Metropolis bước ngẫu nhiên đến được mọi tập) {lean="none: Mathlib has no Metropolis-Hastings kernel and no small sets"}
-Cho $\pi$ là một mật độ xác suất liên tục trên $\mathbb{R}^d$ với $\pi(x) > 0$ với mọi $x$. Cho $g$ là một mật độ bước đối xứng, và cho $c > 0$ và $\delta > 0$ sao cho $g(z) \ge c$ với $|z| < \delta$. Khi đó Metropolis bước ngẫu nhiên là $\lambda$-tối giản và không tuần hoàn. Mỗi tập compact $K$ là nhỏ. Nếu $K \subseteq B(0, \rho_0)$ với một $\rho_0 > 0$, thì $K$ là $(m, \varepsilon, \nu)$-nhỏ. Ở đây $m$ là số nguyên nhỏ nhất với $m > 4 \rho_0 / \delta$, $\nu$ là phân phối đều trên $B(0, \rho_0)$, và $\varepsilon > 0$ là một hằng số nào đó.
+Cho $\pi$ là một mật độ xác suất liên tục trên $\mathbb{R}^d$ sao cho $\pi(x) > 0$ với mọi $x$. Cho $g$ là một mật độ bước đối xứng, và cho $c > 0$ và $\delta > 0$ sao cho $g(z) \ge c$ với $|z| < \delta$. Khi đó Metropolis bước ngẫu nhiên là $\lambda$-tối giản và không tuần hoàn. Mỗi tập compact $K$ là nhỏ. Nếu $K \subseteq B(0, \rho_0)$ với một $\rho_0 > 0$, thì $K$ là $(m, \varepsilon, \nu)$-nhỏ. Ở đây $m$ là số nguyên nhỏ nhất với $m > 4 \rho_0 / \delta$, $\nu$ là phân phối đều trên $B(0, \rho_0)$, và $\varepsilon > 0$ là một hằng số nào đó.
 :::
 
 ::: proof

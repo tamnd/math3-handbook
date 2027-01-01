@@ -18,7 +18,7 @@ Quan hệ này là **thứ tự Peskun**. Trên một tập hữu hạn, nó nó
 
 ## Quy tắc Metropolis là lớn nhất
 
-Cố định $\pi$ và một đề xuất $q$ như trong @sec:mhgs-kernel. Cho $a : E \times E \to [0, 1]$ đo được với $\pi(x) q(x, y) a(x, y) = \pi(y) q(y, x) a(y, x)$ với mọi $x, y$. Theo nhận xét sau @thm:mhgs-detailed-balance, hạch $P_a$ của @eq:mhgs-kernel với $a$ thay cho $\alpha$ là khả nghịch đối với $\pi$. Một ví dụ là *quy tắc Barker*
+Cố định $\pi$ và một đề xuất $q$ như trong @sec:mhgs-kernel. Cho $a : E \times E \to [0, 1]$ đo được sao cho $\pi(x) q(x, y) a(x, y) = \pi(y) q(y, x) a(y, x)$ với mọi $x, y$. Theo nhận xét sau @thm:mhgs-detailed-balance, hạch $P_a$ của @eq:mhgs-kernel với $a$ thay cho $\alpha$ là khả nghịch đối với $\pi$. Một ví dụ là *quy tắc Barker*
 $$ a_B(x, y) = \frac{\pi(y) q(y, x)}{\pi(x) q(x, y) + \pi(y) q(y, x)} , $$ {#eq:mhgs-barker}
 với $a_B = 0$ ở những nơi mẫu số bằng $0$.
 
@@ -38,7 +38,7 @@ vì các hàm dưới dấu tích phân bằng nhau ở những nơi $q(x, y) = 
 
 Cho $E$ hữu hạn, và cho $P$ tối giản với $\pi P = \pi$ và $\pi > 0$ trên $E$. Với $f : E \to \mathbb{R}$, cho $\bar f = f - \pi(f)$. Theo @thm:renw-chain-clt của P4, các trung bình của $f$ dọc theo xích thỏa mãn một định lý giới hạn trung tâm với phương sai
 $$ \sigma^2(f, P) = \frac{1}{\mathbb{E}_x \tau_x^+} \, \mathbb{E}_x \Bigl[ \Bigl( \sum_{k=0}^{\tau_x^+ - 1} \bar f(X_k) \Bigr)^2 \Bigr] , $$ {#eq:mhgs-block-variance}
-với mọi $x \in E$, trong đó $\tau_x^+$ là thời điểm quay lại $x$ đầu tiên. Chương 8 viết $\sigma^2_\infty(f)$ cho số này khi xích đã cố định; ở đây ta gọi tên xích, vì ta so sánh hai xích. P4 lưu ý rằng mômen bậc hai là hữu hạn trên một tập hữu hạn, vì các thời điểm quay lại có đuôi hình học. Trên $L^2_0 = \{g : \pi(g) = 0\}$, ta dùng tích vô hướng $\langle g, h \rangle_\pi = \sum_x \pi(x) g(x) h(x)$.
+với mọi $x \in E$, trong đó $\tau_x^+$ là thời điểm quay lại đầu tiên về $x$. Chương 8 viết $\sigma^2_\infty(f)$ cho số này khi xích đã cố định; ở đây ta gọi tên xích, vì ta so sánh hai xích. P4 lưu ý rằng mômen bậc hai là hữu hạn trên một tập hữu hạn, vì các thời điểm quay lại có đuôi hình học. Trên $L^2_0 = \{g : \pi(g) = 0\}$, ta dùng tích vô hướng $\langle g, h \rangle_\pi = \sum_x \pi(x) g(x) h(x)$.
 
 ::: lemma lem:mhgs-variance-formula (Phương sai qua phương trình Poisson) {lean="none: Mathlib has no central limit theorem for Markov chains"}
 Toán tử $I - P$ ánh xạ $L^2_0$ lên $L^2_0$ và khả đảo trên đó. Cho $g \in L^2_0$ là nghiệm của $g - Pg = \bar f$. Khi đó
@@ -54,7 +54,7 @@ vì $X_\tau = x = X_0$.
 
 *Mômen bậc hai.* Cho $M_n = \sum_{k=1}^{n} \mathbf{1}\{k \le \tau\} D_k$. Biến cố $\{k \le \tau\}$ là phần bù của $\{\tau \le k - 1\}$, nên nó thuộc $\mathcal{F}_{k-1}$. Với $j < k$, số hạng chéo $\mathbf{1}\{j \le \tau\} D_j \, \mathbf{1}\{k \le \tau\} D_k$ có kỳ vọng $0$, bằng cách lấy điều kiện theo $\mathcal{F}_{k-1}$. Vậy
 $$ \mathbb{E}_x M_n^2 = \sum_{k=1}^n \mathbb{E}_x \bigl[ \mathbf{1}\{k \le \tau\} D_k^2 \bigr] = \sum_{k=1}^n \mathbb{E}_x \bigl[ \mathbf{1}\{k \le \tau\} \phi(X_{k-1}) \bigr] . $$
-Khi $n \to \infty$, $M_n \to \sum_{k \le \tau} D_k$ và $|M_n| \le 2 \|g\|_\infty \tau$. Ở đây $\mathbb{E}_x \tau^2 < \infty$. Thật vậy, theo tính tối giản, có $N \ge 1$ và $c > 0$ với $\mathbb{P}_y(X_k = x \text{ với một } 1 \le k \le N \text{ nào đó}) \ge c$ với mọi $y \in E$. Theo tính Markov tại các thời điểm $N, 2N, \ldots$, điều này cho $\mathbb{P}_x(\tau > jN) \le (1 - c)^j$ với $j \ge 0$, nên $\tau$ có một đuôi hình học. Theo định lý hội tụ bị trội ở vế trái và định lý hội tụ đơn điệu ở vế phải,
+Khi $n \to \infty$, $M_n \to \sum_{k \le \tau} D_k$ và $|M_n| \le 2 \|g\|_\infty \tau$. Ở đây $\mathbb{E}_x \tau^2 < \infty$. Thật vậy, theo tính tối giản, có $N \ge 1$ và $c > 0$ sao cho $\mathbb{P}_y(X_k = x \text{ với một } 1 \le k \le N \text{ nào đó}) \ge c$ với mọi $y \in E$. Theo tính Markov tại các thời điểm $N, 2N, \ldots$, điều này cho $\mathbb{P}_x(\tau > jN) \le (1 - c)^j$ với $j \ge 0$, nên $\tau$ có một đuôi hình học. Theo định lý hội tụ bị trội ở vế trái và định lý hội tụ đơn điệu ở vế phải,
 $$ \mathbb{E}_x \Bigl[ \Bigl( \sum_{k=0}^{\tau - 1} \bar f(X_k) \Bigr)^2 \Bigr] = \mathbb{E}_x \sum_{k=0}^{\tau - 1} \phi(X_k) = \sum_{y \in E} \mu_x(y) \phi(y) , $$
 trong đó $\mu_x(y)$ là kỳ vọng của số lần thăm $y$ trước khi quay lại $x$ (@eq:cmc-excursion-measure). Theo @thm:cmc-invariant-measure và @eq:cmc-kac, $\mu_x = (\mathbb{E}_x \tau) \, \pi$.
 

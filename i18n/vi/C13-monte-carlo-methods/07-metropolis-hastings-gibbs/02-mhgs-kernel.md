@@ -13,7 +13,7 @@ Cho $(E, \mathcal{E})$ là một không gian đo được với một độ đo 
 ## Đề xuất và chấp nhận
 
 ::: definition def:mhgs-proposal-kernel (Hạch đề xuất) {lean="none: a definition of this chapter with no counterpart in Mathlib"}
-Một **hạch đề xuất** là một hàm đo được $q : E \times E \to [0, \infty)$ với $\int q(x, y) \, \lambda(dy) = 1$ với mọi $x \in E$. Hạch của nó là $Q(x, dy) = q(x, y) \, \lambda(dy)$.
+Một **hạch đề xuất** là một hàm đo được $q : E \times E \to [0, \infty)$ sao cho $\int q(x, y) \, \lambda(dy) = 1$ với mọi $x \in E$. Hạch của nó là $Q(x, dy) = q(x, y) \, \lambda(dy)$.
 :::
 
 Theo định lý Tonelli, $x \mapsto Q(x, B) = \int \mathbf{1}_B(y) q(x, y) \, \lambda(dy)$ đo được với mỗi $B$, nên $Q$ là một hạch Markov.
