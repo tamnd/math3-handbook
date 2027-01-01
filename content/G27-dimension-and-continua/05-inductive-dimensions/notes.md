@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Poincaré described dimension by cuts in a philosophical journal in 1912, the last year of his life [@hurewicz1941, Chapter I, §1]. Brouwer gave an exact definition in 1913 [@brouwer1913]. Hurewicz and Wallman report that Menger and Urysohn found the inductive definition again in 1922, independently of Brouwer and of each other [@hurewicz1941, Chapter I, §1]. Menger published in 1923 [@menger1923], and Urysohn's long memoir appeared in 1925 [@urysohn1925b]. Čech defined the large inductive dimension for normal spaces.
+Poincaré described dimension by cuts in a philosophical journal in 1912, the last year of his life [@hurewicz1941, Chapter I, §1]. Brouwer gave an exact definition in 1913 [@brouwer1913]. The characterization of the Cantor set in Section 5.3 is a theorem of Brouwer (1910). Hurewicz and Wallman report that Menger and Urysohn found the inductive definition again in 1922, independently of Brouwer and of each other [@hurewicz1941, Chapter I, §1]. Menger published in 1923 [@menger1923], and Urysohn's long memoir appeared in 1925 [@urysohn1925b]. Čech defined the large inductive dimension for normal spaces.
 
 Erdős proved in 1940 that the rational points of $\ell^2$ do not form a zero-dimensional space [@erdos1940]. The book of Hurewicz and Wallman of 1941 gave the theory of this chapter for separable metric spaces [@hurewicz1941]. Dowker's example of a normal space with $\operatorname{ind} < \operatorname{Ind}$ appeared in 1955 [@dowker1955]. Katětov in 1952 and Morita in 1954 proved $\operatorname{Ind} = \dim$ for all metric spaces [@katetov1952; @morita1954], and Roy's metric space with $\operatorname{ind} < \operatorname{Ind}$ appeared in 1968 [@roy1968].
 
