@@ -2,7 +2,7 @@
 title: Near-fields and the planes of Hughes
 ---
 
-Each plane of Sections 6.3 to 6.5 has a translation line, and a quasifield describes the plane from it. Daniel Hughes found in 1957 planes of order $q^2$, for each odd prime power $q$, in which no line is a translation line [@hughes1957]. Each of them contains $\mathbf{P}^2(\mathbb{F}_q)$ as a Baer subplane. For $q = 3$ his plane is the plane of order $9$ that Oswald Veblen and Joseph Wedderburn gave in 1907 [@hughes1957, Section 1]. This section builds the planes and proves that they are planes.
+Each plane of Sections 6.3 to 6.5 has a translation line, and a quasifield describes the plane from it. D. R. Hughes found in 1957 planes of order $q^2$, for each odd prime power $q$, in which no line is a translation line [@hughes1957]. Each of them contains $\mathbf{P}^2(\mathbb{F}_q)$ as a Baer subplane. For $q = 3$ his plane is the plane of order $9$ that Oswald Veblen and Joseph Wedderburn gave in 1907 [@hughes1957, Section 1]. This section builds the planes and proves that they are planes.
 
 ## The near-field of order q²
 
@@ -22,7 +22,7 @@ Let $c \in F$. If $c \ne 0$, then $c$ is a square in $E$. Indeed $F^\times$ is t
 The right distributive law fails. First, there are squares $x$ and $y$ such that $x + y$ is not a square. If not, the set of the squares and $0$ would be closed under the sum, and a nonempty subset of a finite group that is closed under the operation is a subgroup. It would have $(q^2 + 1)/2$ elements, and this number does not divide $q^2$, since it lies strictly between $q^2/2$ and $q^2$. This contradicts the theorem of Lagrange. Now take such $x$ and $y$, and $c \notin F$. Then $(x + y) \circ c = (x + y) c^q$, but $x \circ c + y \circ c = (x + y) c$. These differ, since $x + y \ne 0$ and $c^q \ne c$. So $\mathcal{N}$ is not a division ring.
 :::
 
-For $q = 3$ this is the near-field of Section 6.1. Hughes's construction uses exactly the properties of $F$ in the last sentence of the proposition [@hughes1957, Section 2].
+For $q = 3$ this is the near-field of Section 6.1. Hughes builds his planes from a left near-field of order $q^2$ whose centre is a field $F$ of order $q$ [@hughes1957, Section 2]. We use only the properties of $F$ in the last sentence of the proposition.
 
 ## The plane
 
@@ -107,7 +107,7 @@ This is $Y$ exactly when $\alpha b + 1 = 0$ and $\alpha \circ \rho = \alpha c + 
 
 So the set of the lines does not depend on $A$, and each $M \in \mathrm{GL}_3(F)$ is a collineation of the plane. The program `examples/G25/ternary` builds the plane for $q = 3$ and $q = 5$ and checks P1 to P3 by machine.
 
-Hughes proved that the plane is not Desarguesian for each odd $q$ [@hughes1957, Section 4, Corollary]. He also proved that no quasifield coordinatizes it, in any choice of coordinates [@hughes1957, Sections 1 and 2]. By @thm:ndpl-quasifield this means that no line of the plane is a translation line. For $q = 3$ an open figure of Desargues shows the first fact below.
+Hughes proved that the plane is not Desarguesian for each odd $q$ [@hughes1957, Section 4, Corollary]. He also proved that no quasifield coordinatizes it, in any choice of coordinates [@hughes1957, Sections 2 and 4]. By @thm:ndpl-quasifield this means that no line of the plane is a translation line. For $q = 3$ an open figure of Desargues shows the first fact below.
 
 ## Two lines and an open figure in the plane of order nine
 

@@ -94,9 +94,11 @@ Rules 1, 2 and 3 of @def:ndpl-quasifield hold, and rule 4 fails. Rule 5 holds: f
 ::: solution exr:ndpl-dual-translation
 Let $s_a$ be the shear. It maps the point $(x, m \circ x + b)$ of $[m, b]$ to $(x, m \circ x + a \circ x + b) = (x, (m + a) \circ x + b)$, and $(m)$ to $(m + a)$. So it maps $[m, b]$ onto $[m + a, b]$. It maps $[c]$ onto itself, and $l_\infty$ onto itself. Its inverse is $s_{-a}$. So $s_a$ is a collineation. It fixes each point $(0, y)$ of $[0]$ and the point $(\infty)$, and each line $[c]$ through $(\infty)$. So it lies in $\Gamma((\infty), [0])$.
 
-Let $P = (x, y)$ and $P' = (x, y')$ be two points of a line $[x]$ through $(\infty)$, with $x \ne 0$. By rule 5 there is $a$ with $a \circ x = y' - y$, and then $s_a(P) = P'$. So $\Pi(Q)$ is $((\infty), [0])$-transitive. The translation $\tau_{c, 0}$ maps $[0]$ to $[c]$ and fixes $(\infty)$. By the transport step in the proof of @thm:ndpl-moufang, $\Pi(Q)$ is $((\infty), [c])$-transitive. By @thm:ndpl-quasifield it is $((\infty), l_\infty)$-transitive.
+Let $P = (x, y)$ and $P' = (x, y')$ be two points of a line $[x]$ through $(\infty)$, with $x \ne 0$. By rule 5 there is $a$ with $a \circ x = y' - y$, and then $s_a(P) = P'$. On $l_\infty$ take $(m)$ and $(m')$. Then $s_{m' - m}$ maps $(m)$ to $(m')$. So $\Pi(Q)$ is $((\infty), [0])$-transitive. The translation $\tau_{c, 0}$ maps $[0]$ to $[c]$ and fixes $(\infty)$. By the transport step in the proof of @thm:ndpl-moufang, $\Pi(Q)$ is $((\infty), [c])$-transitive. By @thm:ndpl-quasifield it is $((\infty), l_\infty)$-transitive.
 
-In the dual plane, $(\infty)$ is a line $l^*$, and the lines through $(\infty)$ are the points of $l^*$. A collineation with centre $C$ and axis $l$ is, in the dual plane, one with the centre $l$ and the axis $C$. So the dual plane is $(P, l^*)$-transitive for each point $P$ of $l^*$, and it is a translation plane with respect to $l^*$.
+In the dual plane, $(\infty)$ is a line $l^*$, and the lines through $(\infty)$ are the points of $l^*$. A collineation with centre $C$ and axis $l$ is, in the dual plane, one with the centre $l$ and the axis $C$. It remains to compare the two kinds of transitivity.
+
+Let $C = (\infty)$, let $l$ be a line through $C$, and let $X \ne C$ be a point of $l$. Let $k$ and $k'$ be two lines through $X$ other than $l$. We need an element of $\Gamma(C, l)$ that maps $k$ onto $k'$. Take a line $m \ne l$ through $C$. It meets $k$ and $k'$ in points $P$ and $P'$. These points are not on $l$, since $X$ is the only point of $k$ and of $k'$ on $l$, and $X$ is not on $m$. So some $\alpha \in \Gamma(C, l)$ maps $P$ to $P'$. It fixes $X$, so it maps $k = XP$ onto $k' = XP'$. So the dual plane is $(P, l^*)$-transitive for each point $P$ of $l^*$, and it is a translation plane with respect to $l^*$.
 :::
 
 ::: solution exr:ndpl-opposite-regulus
@@ -116,7 +118,7 @@ Suppose that $p = rs$ with $1 < r, s < p$. Then $r \cdot 1 \ne 0$ and $s \cdot 1
 :::
 
 ::: solution exr:ndpl-octonion-norm
-Write $x = (a, b)$ with $a = x_0 + x_1 i + x_2 j + x_3 ij$ and $b = x_4 + x_5 i + x_6 j + x_7 ij$ in $\mathbb{H}$. This is the same element, since $e_4, \dots, e_7$ are $(0, 1)$, $(0, i)$, $(0, j)$ and $(0, ij)$. With $\gamma = -1$, part 2 of @thm:ndpl-doubling gives $N(x) = N(a) + N(b) = x_0^2 + \dots + x_7^2$. So $N(x) = 0$ only for $x = 0$. If $xy = 0$, then $N(x) N(y) = N(xy) = 0$, so $x = 0$ or $y = 0$. The coordinates of $xy$ are sums of products $x_s y_t$ with integer coefficients, so $N(x) N(y) = N(xy)$ writes the product of two sums of eight squares as a sum of eight squares.
+Write $x = (a, b)$ with $a = x_0 + x_1 i + x_2 j + x_3 ij$ and $b = x_4 + x_5 i + x_6 j + x_7 ij$ in $\mathbb{H}$. This is the same element, since $e_4, \dots, e_7$ are $(0, 1)$, $(0, i)$, $(0, j)$ and $(0, ij)$. With $\gamma = -1$, the norm $N(a, b) = N(a) - \gamma N(b)$ of @def:ndpl-doubling gives $N(x) = N(a) + N(b) = x_0^2 + \dots + x_7^2$. So $N(x) = 0$ only for $x = 0$. If $xy = 0$, then $N(x) N(y) = N(xy) = 0$ by part 2 of @thm:ndpl-doubling, so $x = 0$ or $y = 0$. The coordinates of $xy$ are sums of products $x_s y_t$ with integer coefficients, so $N(x) N(y) = N(xy)$ writes the product of two sums of eight squares as a sum of eight squares.
 :::
 
 ::: solution exr:ndpl-two-elements

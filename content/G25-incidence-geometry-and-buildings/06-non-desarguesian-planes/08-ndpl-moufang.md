@@ -96,10 +96,10 @@ The plan of the proof:
 
 So the plane $\Pi(\mathbb{O})$ over the octonions is a Moufang plane that is not Desarguesian. It is an infinite plane. The following two facts are stated without proof.
 
-- Each Moufang plane is isomorphic to $\Pi(D)$ for an alternative division ring $D$. Szilasi states this with the little theorem of Desargues as the definition of a Moufang plane, which is our definition by @thm:dsrg-baer. For a proof he refers to the books of Hughes and Piper and of Stevenson [@szilasi2023, Section 2]. He also states the theorem of Bruck and Kleinfeld and of Skornyakov: an alternative division ring is associative, or it is a Cayley-Dickson algebra over a field.
+- Each Moufang plane is isomorphic to $\Pi(D)$ for an alternative division ring $D$. Szilasi states this with the little theorem of Desargues as the definition of a Moufang plane, which is our definition by @thm:dsrg-baer. For a proof he refers to the books of Hughes and Piper and of Stevenson [@szilasi2023, Sections 1 and 2]. He also states the theorem of Bruck and Kleinfeld and of Skornyakov: an alternative division ring is associative, or it is a Cayley-Dickson algebra over a field.
 - By the theorem of Artin and Zorn, each finite alternative division ring is a field. So each finite Moufang plane is Desarguesian, and even Pappian [@keppens2020, Section 4.3].
 
-So a finite plane that is not Desarguesian has a line that is not a translation line. The planes of Sections 6.1 to 6.5 have one translation line, and their duals have one translation point. @exr:ndpl-two-translation-lines shows what a second translation line forces.
+So a finite plane that is not Desarguesian has a line that is not a translation line. The planes of Sections 6.1, 6.3, 6.4 and 6.5 have a translation line, and their duals have a translation point. @exr:ndpl-two-translation-lines shows what a second translation line forces.
 
 ::: check chk:ndpl-moufang
 1. In $\mathbb{O}$, find $e_1^{-1}$ and check $e_1^{-1}(e_1 e_2) = e_2$.
