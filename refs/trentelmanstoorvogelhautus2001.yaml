@@ -7,4 +7,4 @@ series: Communications and Control Engineering
 year: 2001
 doi: 10.1007/978-1-4471-0339-4
 open: false
-note: A text on linear systems in the language of subspaces. Chapter 3, Systems with inputs and outputs, treats controllability and its tests.
+note: A text on linear systems in the language of subspaces. Chapter 3, Systems with inputs and outputs, treats controllability, observability and their tests. Chapter 5 is on conditioned invariant subspaces.

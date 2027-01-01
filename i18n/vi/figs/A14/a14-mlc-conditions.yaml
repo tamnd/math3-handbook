@@ -1,0 +1,14 @@
+# The labels of figs/A14/a14-mlc-conditions.py in Vietnamese.
+'congruence permutable': 'có tương đẳng giao hoán'
+'Mal''cev term': 'hạng thức Mal''cev'
+'n-permutable': 'n-giao hoán'
+'Hagemann-Mitschke terms': 'hạng thức Hagemann-Mitschke'
+'congruence modular': 'có tương đẳng môđula'
+'Day terms': 'hạng thức Day'
+'congruence distributive': 'có tương đẳng phân phối'
+'Jónsson terms': 'hạng thức Jónsson'
+'groups: not distributive': 'nhóm: tương đẳng không phân phối'
+'implication algebras: 3-permutable, not permutable': 'đại số kéo theo: 3-giao hoán, không giao hoán'
+'lattices: not permutable': 'dàn: tương đẳng không giao hoán'
+alt:
+  a14-mlc-conditions: "Các ô được nối bằng các mũi tên. Ở góc trên bên trái là ô có tương đẳng giao hoán, với một hạng thức Mal'cev. Một mũi tên đi sang phải đến ô n-giao hoán, với các hạng thức Hagemann-Mitschke. Một mũi tên đi xuống từ ô có tương đẳng giao hoán đến ô có tương đẳng môđula, với các hạng thức Day. Ở góc dưới bên phải, ô có tương đẳng phân phối, với các hạng thức Jónsson, có một mũi tên đi sang trái đến ô có tương đẳng môđula. Các ghi chú màu xám cho các ví dụ: các nhóm có tương đẳng giao hoán và không có tương đẳng phân phối, các đại số kéo theo là 3-giao hoán và không có tương đẳng giao hoán, và các dàn có tương đẳng phân phối và không có tương đẳng giao hoán."

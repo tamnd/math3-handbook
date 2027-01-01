@@ -1,0 +1,12 @@
+key: sloan1998
+type: article
+authors: [Ian H. Sloan, Henryk Woźniakowski]
+title: When are quasi-Monte Carlo algorithms efficient for high dimensional integrals?
+journal: Journal of Complexity
+volume: 14
+number: 1
+year: 1998
+pages: 1-33
+doi: 10.1006/jcom.1997.0463
+open: false
+note: Introduces weighted function spaces, and gives conditions on the weights under which the worst-case error of quasi-Monte Carlo does not grow with the dimension. The data are those of Crossref.

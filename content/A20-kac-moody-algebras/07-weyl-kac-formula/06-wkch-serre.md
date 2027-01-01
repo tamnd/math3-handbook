@@ -115,6 +115,7 @@ The corollary closes a gap of A9. There @thm:dynk-serre is stated without proof,
 For $\mathfrak{sl}_3$ this says: six generators, the relations (S1) to (S3), and the four relations $(\operatorname{ad} e_1)^2 e_2 = (\operatorname{ad} e_2)^2 e_1 = 0$ and $(\operatorname{ad} f_1)^2 f_2 = (\operatorname{ad} f_2)^2 f_1 = 0$ give an algebra of dimension $8$. Without (S4) the algebra $\tilde{\mathfrak{g}}$ has infinite dimension.
 
 ::: check chk:wkch-serre
+
 1. For $A = \begin{pmatrix} 2 & -2 \\ -2 & 2 \end{pmatrix}$ find the degrees of the Serre elements in $\tilde{\mathfrak{n}}_-$, and check $|\alpha|^2 = 2(\rho \mid \alpha)$ for them.
 2. For $\mathfrak{sl}_3$, find the degrees of height $3$ where $\mathfrak{r}_-$ is not $0$, and the dimension of $\mathfrak{r}_-$ there.
 :::

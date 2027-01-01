@@ -1,0 +1,9 @@
+title: Đồng nhất thức đa thức và định lý Kaplansky
+budget: 38
+concepts: [ring-polynomial-identity, pi-algebra, standard-identity, amitsur-levitzki-theorem, kaplansky-pi-theorem, shirshov-theorem, uniformly-recurrent-word, kurosh-problem]
+figures: [a18-plyi-opening, a18-plyi-staircase, a18-plyi-exterior, a18-plyi-kaplansky, a18-plyi-divisible, a18-plyi-recurrent, a18-plyi-nil]
+sources: [kassel2010, procesi2014, procesi2014b, belovkharitonov2012, ershov2012, drensky2026, repovszaicev2020, belldrenskysharifi2013, mathlib2026]
+source: content/A18-noncommutative-rings/08-polynomial-identities/chapter.yaml
+source_hash: "afb30afb"
+translator: agent
+reviewed_by: ""

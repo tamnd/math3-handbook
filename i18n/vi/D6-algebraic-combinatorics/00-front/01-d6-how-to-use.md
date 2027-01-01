@@ -47,7 +47,7 @@ Cuốn sách nhắc lại các kết quả của những cuốn này bằng tên
 
 Mỗi chương có cùng các phần.
 
-1. Một hình và một điều để đếm hoặc để chơi: một cuộc bầu cử, một bảng có các tổng cho trước, một vòng đấu, một trò chơi bài, một trò xếp hình trượt.
+1. Một hình và một điều để đếm hoặc để chơi: một cuộc bầu cử, một bảng có các tổng cho trước, một giải đấu, một trò chơi bài, một trò xếp hình trượt.
 2. Mục tiêu: những gì bạn làm được sau chương.
 3. Kiến thức cần có: các chương của cuốn sách này và của các cuốn sách trước mà chương dùng đến.
 4. Các mục. Mỗi song ánh trước hết được thực hiện trên một ví dụ, từng bước một. Sau đó là các định nghĩa, các định lý với chứng minh đầy đủ, và thêm ví dụ. Trước mỗi chứng minh dài, văn bản nêu kế hoạch của nó trong vài dòng.

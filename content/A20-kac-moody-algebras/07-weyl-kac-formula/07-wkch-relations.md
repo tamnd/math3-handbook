@@ -39,6 +39,7 @@ $$ H_k\big(\mathfrak{n}_-, L(\Lambda)\big) \cong \bigoplus_{\ell(w) = k} \mathbb
 Kostant proved this in finite type, and Garland and Lepowsky for symmetrizable $A$ [@garlandlepowsky1976]. The alternating sum of the characters of the chains $\Lambda^k \mathfrak{n}_- \otimes L(\Lambda)$ is $\operatorname{ch} L(\Lambda) \prod_{\alpha > 0}(1 - e^{-\alpha})^{\operatorname{mult}\alpha}$. So their theorem gives a second proof of the character formula. We state it without proof; @exr:wkch-garland-lepowsky outlines the main steps.
 
 ::: check chk:wkch-relations
+
 1. For $\widehat{\mathfrak{sl}}_2$ and $\Lambda = \Lambda_1$, write the generators of $J$.
 2. Why are the weights of $J$ all $< \Lambda$?
 :::

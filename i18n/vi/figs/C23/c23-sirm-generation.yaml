@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-sirm-generation.py in Vietnamese.
+alt:
+  c23-sirm-generation: "Hai khung với thời gian tau tính bằng ngày theo chiều ngang, từ 0 đến 30 ở bên trái và từ 0 đến 14 ở bên phải. Bên trái: mật độ mũ giảm từ 0.14 tại tau = 0 về phía 0; một đường cong nét đứt, mật độ có trọng số R0 e^(-r tau), bắt đầu tại 0.24 và giảm nhanh hơn. Bên phải: mật độ đều là một hộp cao 0.5 giữa ngày 6 và ngày 8; mật độ có trọng số nét đứt là một hộp hơi nghiêng với chiều cao gần như bằng thế."

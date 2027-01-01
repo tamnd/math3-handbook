@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-agsc-smooth.py in Vietnamese.
+alt:
+  a11-agsc-smooth: "Hai khung. Bên trái: đường cong có màu xy = 1 gần điểm e = (1, 1), với một đường tiếp tuyến màu xám qua e, ghi nhãn Lie(G_m), và dòng chữ dim Lie = dim = 1. Bên phải: một chấm đen e bên trong một đĩa nhỏ tô bóng, là điểm béo mu_p, với một đường tiếp tuyến màu xám qua chấm đó, ghi nhãn Lie(mu_p), và dòng chữ dim Lie = 1, dim = 0."
