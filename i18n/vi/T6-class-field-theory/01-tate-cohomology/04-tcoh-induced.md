@@ -67,7 +67,7 @@ Hai dãy này có trong @fig:tcoh-shift. Theo @lem:tcoh-diagonal, số hạng �
 :::
 
 ::: figure fig:tcoh-shift {fig=t6-tcoh-shift width=0.95}
-Hai dãy của phép dịch chuyển số chiều. Trong cả hai hàng, số hạng ở giữa trở thành cảm sinh sau khi lấy $\otimes M$, nên nó không có nhóm Tate nào. Hàng thứ nhất chuyển lên một bậc, và hàng thứ hai chuyển xuống một bậc.
+Hai dãy của phép dịch chuyển số chiều. Trong cả hai hàng, số hạng ở giữa trở thành cảm sinh sau khi lấy $\otimes M$, nên nó không có nhóm Tate khác $0$. Hàng thứ nhất chuyển lên một bậc, và hàng thứ hai chuyển xuống một bậc.
 :::
 
 Nếu ta áp dụng @eq:tcoh-shift $k$ lần, ta được
