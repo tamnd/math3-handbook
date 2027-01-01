@@ -9550,6 +9550,116 @@
   home: C13/06-general-state-chains/08-gssc-doeblin
   prerequisites: [minorization-condition, total-variation-distance]
   mathlib: none
+- id: proposal-kernel
+  term:
+    en: proposal kernel
+    vi: hạch đề xuất
+  forms:
+    en: [proposal kernels]
+    vi: [các hạch đề xuất]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [markov-kernel]
+  mathlib: none
+- id: acceptance-probability
+  term:
+    en: acceptance probability
+    vi: xác suất chấp nhận
+  forms:
+    en: [acceptance probabilities]
+    vi: [các xác suất chấp nhận]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [proposal-kernel]
+  mathlib: none
+- id: metropolis-hastings-chain
+  term:
+    en: Metropolis-Hastings chain
+    vi: xích Metropolis-Hastings
+  forms:
+    en: [Metropolis-Hastings chains, Metropolis-Hastings kernel, Metropolis-Hastings algorithm]
+    vi: [hạch Metropolis-Hastings, thuật toán Metropolis-Hastings]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [proposal-kernel, acceptance-probability, invariant-measure-kernel]
+  mathlib: none
+- id: random-walk-metropolis
+  term:
+    en: random walk Metropolis
+    vi: Metropolis bước ngẫu nhiên
+  forms:
+    en: [random walk Metropolis chain]
+    vi: [xích Metropolis bước ngẫu nhiên]
+  home: C13/07-metropolis-hastings-gibbs/03-mhgs-proposals
+  prerequisites: [metropolis-hastings-chain]
+  mathlib: none
+- id: independence-sampler
+  term:
+    en: independence sampler
+    vi: bộ lấy mẫu độc lập
+  forms:
+    en: [independence samplers]
+    vi: [các bộ lấy mẫu độc lập]
+  home: C13/07-metropolis-hastings-gibbs/03-mhgs-proposals
+  prerequisites: [metropolis-hastings-chain]
+  mathlib: none
+- id: gibbs-sampler
+  term:
+    en: Gibbs sampler
+    vi: bộ lấy mẫu Gibbs
+  forms:
+    en: [Gibbs samplers, Gibbs sampling]
+    vi: [các bộ lấy mẫu Gibbs, lấy mẫu Gibbs]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [conditional-density, markov-kernel]
+  mathlib: none
+- id: systematic-scan-gibbs
+  term:
+    en: systematic scan
+    vi: quét tuần tự
+  forms:
+    en: [systematic scan Gibbs sampler]
+    vi: [bộ lấy mẫu Gibbs quét tuần tự]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: random-scan-gibbs
+  term:
+    en: random scan
+    vi: quét ngẫu nhiên
+  forms:
+    en: [random scan Gibbs sampler]
+    vi: [bộ lấy mẫu Gibbs quét ngẫu nhiên]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: data-augmentation
+  term:
+    en: data augmentation
+    vi: bổ sung dữ liệu
+  forms:
+    en: [data augmentation algorithm, two-block Gibbs sampler]
+    vi: [thuật toán bổ sung dữ liệu]
+  home: C13/07-metropolis-hastings-gibbs/05-mhgs-data-augmentation
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: slice-sampler
+  term:
+    en: slice sampler
+    vi: bộ lấy mẫu lát cắt
+  forms:
+    en: [slice samplers, slice sampling]
+    vi: [các bộ lấy mẫu lát cắt, lấy mẫu lát cắt]
+  home: C13/07-metropolis-hastings-gibbs/06-mhgs-slice
+  prerequisites: [data-augmentation]
+  mathlib: none
+- id: peskun-order
+  term:
+    en: Peskun order
+    vi: thứ tự Peskun
+  forms:
+    en: [Peskun ordering]
+    vi: []
+  home: C13/07-metropolis-hastings-gibbs/07-mhgs-peskun
+  prerequisites: [markov-kernel, markov-chain-clt]
+  mathlib: none
 - id: strategic-game
   term:
     en: game in strategic form

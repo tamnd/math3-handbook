@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-plyi-divisible.py in Vietnamese.
+alt:
+  a18-plyi-divisible: "Sáu hàng, mỗi hàng sáu ô chữ cái. Hàng trên cùng là từ c b b a a b, được cắt thành các khối c b, b a và a b. Bên dưới là năm thứ tự khác của các khối, từ lớn nhất tới nhỏ nhất: c b a b b a, b a c b a b, b a a b c b, a b c b b a và a b b a c b. Trong mỗi thứ tự đó, chữ cái đầu tiên khác với hàng trên cùng được tô: chữ cái thứ ba trong thứ tự đầu tiên, chữ cái thứ nhất trong các thứ tự còn lại."

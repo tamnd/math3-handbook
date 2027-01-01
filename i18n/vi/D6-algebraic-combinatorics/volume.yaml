@@ -2,7 +2,7 @@ code: D6
 title: Tổ hợp đại số
 slug: algebraic-combinatorics
 level: graduate
-budget: 449
+budget: 446
 prerequisites: [D2, A8]
 lean_lib: D6
 chapters:
@@ -19,6 +19,6 @@ chapters:
   - 11-hall-littlewood-polynomials
   - 12-littlewood-richardson-rule
 source: content/D6-algebraic-combinatorics/volume.yaml
-source_hash: "a2466ef9"
+source_hash: "8853dcf1"
 translator: agent
 reviewed_by: ""
