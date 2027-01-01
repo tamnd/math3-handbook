@@ -2,7 +2,7 @@
 title: "The RSK correspondence"
 ---
 
-A permutation of $n$ letters and a pair of standard tableaux of the same shape with $n$ cells look like different things. There are $n!$ permutations, and Chapter 1 proved with the up and down operators that there are also $n!$ pairs (@cor:ptab-sum-squares). This chapter gives a bijection between them. It puts the letters of the permutation one after another into a tableau by a simple rule, and a second tableau records where the tableau grows. The same rule works for words and for matrices with entries in $\mathbb{N}$. Then the bijection proves the Cauchy identity with no algebra, and its tableaux measure the longest increasing subsequences of the word. @fig:rskc-pairs shows the six permutations of three letters with their pairs.
+A permutation of $n$ letters and a pair of standard tableaux of the same shape with $n$ cells look like different things. There are $n!$ permutations, and Chapter 1 proved with the up and down operators that there are also $n!$ pairs (@cor:ptab-sum-squares). This chapter gives a bijection between them. It puts the letters of the permutation one after another into a tableau by a simple rule. A second tableau records where the first one grows. The same rule works for words and for matrices with entries in $\mathbb{N}$. Then the bijection proves the Cauchy identity with no algebra, and its tableaux measure the longest increasing subsequences of the word. @fig:rskc-pairs shows the six permutations of three letters with their pairs.
 
 ::: figure fig:rskc-pairs {fig=d6-rskc-pairs width=0.97}
 The six permutations $w$ of $1, 2, 3$, each with its pair of standard tableaux $P$ and $Q$. The six pairs are different, and together they are all pairs of standard tableaux of the same shape with three cells. The pair has $P = Q$ exactly for the four permutations $123$, $132$, $213$ and $321$, which are the involutions.
@@ -13,7 +13,7 @@ The six permutations $w$ of $1, 2, 3$, each with its pair of standard tableaux $
 After this chapter you can:
 
 - insert a letter into a semistandard tableau, undo the insertion, and compute the pair $(P(w), Q(w))$ of a word;
-- pass between a matrix with entries in $\mathbb{N}$, its two-line array and its pair of tableaux, and prove the Cauchy identity and the dual Cauchy identity by these bijections;
+- pass between a matrix with entries in $\mathbb{N}$, its two-line array and its pair of tableaux, and prove both Cauchy identities by these bijections;
 - compute the pair of a permutation with a growth diagram, and prove that the inverse permutation exchanges $P$ and $Q$;
 - read off the longest increasing and decreasing subsequences of a word, and their unions, from the shape of $P(w)$;
 - count the permutations with no long increasing subsequence by a determinant of Bessel functions.
