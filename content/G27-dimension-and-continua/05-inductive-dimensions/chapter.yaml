@@ -1,5 +1,5 @@
 title: The inductive dimensions and where they agree
-budget: 24
+budget: 28
 concepts: [partition-between-sets, small-inductive-dimension, large-inductive-dimension, erdos-space]
 figures: [g27-indd-opening, g27-indd-partition, g27-indd-cantor-tree, g27-indd-decomposition, g27-indd-compare, g27-indd-fan]
 sources: [hurewicz1941, brouwer1910, brouwer1913, menger1923, urysohn1925b, erdos1940, katetov1952, morita1954, roy1968, dowker1955, engelking1978, sorgenfrey1947, mathlib2026]
