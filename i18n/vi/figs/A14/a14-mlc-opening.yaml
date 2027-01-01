@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-mlc-opening.py in Vietnamese.
+alt:
+  a14-mlc-opening: "Ba ô đặt cạnh nhau, mỗi ô có các điểm 0, 1 và 2 trên một hàng. Bên trái: các lớp của theta, một hình bầu dục bao quanh 0 và 1 và một hình bầu dục bao quanh 2. Ở giữa: các lớp của phi, một hình bầu dục bao quanh 0 và một hình bầu dục bao quanh 1 và 2. Bên phải: một mũi tên từ 0 đến 1 được đánh dấu theta và một mũi tên từ 1 đến 2 được đánh dấu phi."

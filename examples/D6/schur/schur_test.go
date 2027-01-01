@@ -185,3 +185,102 @@ func TestBox(t *testing.T) {
 		}
 	}
 }
+
+func TestRowHooks(t *testing.T) {
+	// The hooks of row i and the numbers l_i - l_k for k > i are 1, ..., l_i.
+	for size := 0; size <= 11; size++ {
+		for _, lam := range Partitions(size) {
+			for n := max(lam.Len(), 1); n <= 7; n++ {
+				l := func(k int) int { return lam.Part(k) + n - k }
+				for i := 1; i <= n; i++ {
+					seen := make(map[int]bool)
+					for j := 1; j <= lam.Part(i); j++ {
+						seen[lam.Hook(i, j)] = true
+					}
+					for k := i + 1; k <= n; k++ {
+						seen[l(i)-l(k)] = true
+					}
+					ok := len(seen) == l(i)
+					for v := 1; v <= l(i); v++ {
+						ok = ok && seen[v]
+					}
+					if !ok {
+						t.Errorf("row %d of %v, n = %d: %v", i, lam, n, seen)
+					}
+				}
+			}
+		}
+	}
+}
+
+func TestBoxBijection(t *testing.T) {
+	// The tableau T of the rectangle goes to π_{ij} = T_{a+1-i, b+1-j} - (a+1-i).
+	// The map is injective, so the two equal counts make it a bijection.
+	for a := 1; a <= 4; a++ {
+		for b := 1; b <= 4; b++ {
+			for c := 1; c <= 4; c++ {
+				rect := make(Partition, a)
+				for i := range rect {
+					rect[i] = b
+				}
+				var count, want int64
+				Tableaux(rect, nil, a+c, func(T map[[2]int]int) {
+					count++
+					pi := func(i, j int) int { return T[[2]int{a + 1 - i, b + 1 - j}] - (a + 1 - i) }
+					volume, weight := 0, 0
+					for i := 1; i <= a; i++ {
+						for j := 1; j <= b; j++ {
+							v := pi(i, j)
+							volume += v
+							weight += T[[2]int{i, j}] - 1
+							if v < 0 || v > c || i > 1 && v > pi(i-1, j) || j > 1 && v > pi(i, j-1) {
+								t.Errorf("box %d x %d x %d: no plane partition from %v", a, b, c, T)
+							}
+						}
+					}
+					if weight != volume+rect.N() {
+						t.Errorf("box %d x %d x %d: weight %d, volume %d", a, b, c, weight, volume)
+					}
+				})
+				for _, v := range PlanePartitions(a, b, c) {
+					want += v
+				}
+				if count != want {
+					t.Errorf("box %d x %d x %d: %d tableaux, %d plane partitions", a, b, c, count, want)
+				}
+			}
+		}
+	}
+}
+
+func TestBoundedSum(t *testing.T) {
+	// The sum of s_λ(x_1, ..., x_n) over the λ with λ_1 ≤ c, times the
+	// determinant for 0, is the determinant for c.
+	delta := func(n, c int) Poly {
+		m := make([][]Poly, n)
+		for i := range m {
+			m[i] = make([]Poly, n)
+			for j := range m[i] {
+				var high, low Mono
+				high[j], low[j] = c+2*n-i-1, i
+				m[i][j] = Poly{high: 1}.Add(Poly{low: 1}, -1)
+			}
+		}
+		return det(m)
+	}
+	for n := 1; n <= 4; n++ {
+		for c := 0; c <= 4 && (n <= 3 || c <= 2); c++ {
+			sum := Poly{}
+			for size := 0; size <= n*c; size++ {
+				for _, lam := range Partitions(size) {
+					if lam.Len() <= n && lam.Part(1) <= c {
+						sum = sum.Add(ByTableaux(lam, nil, n), 1)
+					}
+				}
+			}
+			if !sum.Mul(delta(n, 0)).Equal(delta(n, c)) {
+				t.Errorf("the bounded sum for n = %d, c = %d", n, c)
+			}
+		}
+	}
+}

@@ -50,7 +50,7 @@ For the $2 \times 2 \times 2$ box the formula gives
 
 $$ \frac{[3]}{[1]} \cdot \frac{[4]}{[2]} \cdot \frac{[4]}{[2]} \cdot \frac{[5]}{[3]} = (1 + q^2)^2 \, [5] = 1 + q + 3q^2 + 3q^3 + 4q^4 + 3q^5 + 3q^6 + q^7 + q^8 . $$
 
-So the $20$ piles in this box have the volumes $0$ to $8$, with the numbers $1, 1, 3, 3, 4, 3, 3, 1, 1$. At $q = 1$ the formula gives the count of @thm:lgv-macmahon-box. Our test program checked @eq:schf-macmahon-box and the bijection for all $a, b, c \le 4$ with $abc \le 32$.
+So the $20$ piles in this box have the volumes $0$ to $8$, with the numbers $1, 1, 3, 3, 4, 3, 3, 1, 1$. At $q = 1$ the formula gives the count of @thm:lgv-macmahon-box. Our test program checked @eq:schf-macmahon-box and the bijection of the proof for all $a, b, c \le 4$.
 
 ## All plane partitions
 

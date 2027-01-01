@@ -129,7 +129,7 @@ because the sum telescopes.
 :::
 
 ::: solution exr:schf-staircase
-Row $i$ of $\delta$ has the cells $(i, j)$ with $1 \le j \le n - i$. Column $j$ has the cells $(1, j), \dots, (n - j, j)$. So the cell $(i, j)$ has the arm $n - i - j$, the leg $n - j - i$ and the hook $2(n - i - j) + 1$. Its content is $j - i$.
+Row $i$ of $\delta$ has the cells $(i, j)$ with $1 \le j \le n - i$. Column $j$ has the cells $(1, j), \dots, (n - j, j)$. The cell $(i, j)$ has $n - i - j$ cells to its right in its row, and $n - j - i$ cells below it in its column. So its hook length is $2(n - i - j) + 1$. Its content is $j - i$.
 
 Put $m = n - i$. In row $i$ the numbers $n + j - i$ are $m + 1, m + 2, \dots, 2m$, and the hooks are the odd numbers $1, 3, \dots, 2m - 1$. Now $(2m)! = 2^m \, m! \cdot 1 \cdot 3 \cdots (2m - 1)$, since the even factors give $2^m m!$. So the row gives the factor
 
@@ -166,7 +166,7 @@ For the last claim,
 
 $$ P_\lambda(-t) = \prod_{c \in \lambda} \frac{-t + \operatorname{ct}(c)}{h(c)} = (-1)^{\lvert \lambda \rvert} \prod_{c \in \lambda} \frac{t - \operatorname{ct}(c)}{h(c)} . $$
 
-The map $(i, j) \mapsto (j, i)$ is a bijection from the cells of $\lambda$ to the cells of $\lambda'$. It changes the sign of the content, and it keeps the hook length, since it exchanges arm and leg. So the last product is $P_{\lambda'}(t)$.
+The map $(i, j) \mapsto (j, i)$ is a bijection from the cells of $\lambda$ to the cells of $\lambda'$. It changes the sign of the content, and it keeps the hook length, since it exchanges the terms $\lambda_i - j$ and $\lambda'_j - i$ of @eq:ptab-hook. So the last product is $P_{\lambda'}(t)$.
 :::
 
 ::: solution exr:schf-complement
@@ -190,7 +190,7 @@ In terms of $\alpha$: $J_\alpha = 0$ if and only if $\alpha_i - i = \alpha_k - k
 ::: solution exr:schf-inverse-kernel
 The map $y_j \mapsto -y_j$ for all $j$ is a ring automorphism of $\mathbb{Z}[\![x, y]\!]$. It multiplies a series that is homogeneous of degree $d$ in $y$ by $(-1)^d$. The series $s_{\lambda'}(y)$ is homogeneous of degree $\lvert \lambda \rvert$ by @prop:schf-symmetric. So the map turns @eq:schf-dual-cauchy into the claimed identity.
 
-The product $\prod (1 - x_i y_j)$ is the inverse of $\prod 1/(1 - x_i y_j)$. Indeed, fix $L \ge 1$ and put $x_i = y_j = 0$ for $i, j > L$. This maps the two products to the finite products over $i, j \le L$, and these are inverse to each other. A series is fixed by these images for all $L$, since each monomial contains finitely many variables.
+The product $\prod (1 - x_i y_j)$ is the inverse of $\prod 1/(1 - x_i y_j)$. Indeed, fix $L \ge 1$ and put $x_i = y_j = 0$ for $i, j > L$. This maps the two products to the finite products over $i, j \le L$, and these are inverse to each other. A series is determined by these images for all $L$, since each monomial contains finitely many variables.
 
 Now put $x_i = y_i = 0$ for $i > n$. By @lem:schf-first-column, $s_\lambda(x_1, \dots, x_n) = 0$ if $\ell(\lambda) > n$, and $s_{\lambda'}(y_1, \dots, y_n) = 0$ if $\ell(\lambda') = \lambda_1 > n$. So only the $\lambda$ in the box with $n$ rows of length $n$ remain, and
 
@@ -200,7 +200,7 @@ As a check, the term of $\lambda = (n^n)$ is $(-1)^{n^2} (x_1 \cdots x_n)^n (y_1
 :::
 
 ::: solution exr:schf-bounded-sum
-We wrote this exercise and its proof ourselves and did not compare them with a source. We checked the identity by computer for $n \le 3$ with $c \le 4$, and for $n = 4$ with $c \le 2$.
+We wrote this exercise and its proof ourselves and did not compare them with a source. Our test program checked the identity for $n \le 3$ with $c \le 4$, and for $n = 4$ with $c \le 2$.
 
 Notation. For $i = 1, \dots, n$ put $u_i(t) = t^{c + 2n - i} - t^{i - 1}$, and let $\Delta_c = \det(u_i(x_j))_{i, j = 1}^{n}$. The denominator is $\Delta_0$. Put
 

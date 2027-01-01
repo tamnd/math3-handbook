@@ -1,0 +1,15 @@
+# The labels of figs/F12/f12-arab-tusi.py in Vietnamese.
+'$x$': '$x$'
+'$y$': '$y$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$5$': '$5$'
+'$10$': '$10$'
+'$15$': '$15$'
+'$c=11$': '$c=11$'
+'$c=16$': '$c=16$'
+'$c=17$': '$c=17$'
+'$m$': '$m$'
+alt:
+  f12-arab-tusi: "Đồ thị của y = 12x - x^3 với x từ 0 tới 3.6. Nó đi lên từ 0 tới giá trị cao nhất 16 tại x = 2 rồi đi xuống dưới 0. Ba đường thẳng nằm ngang được vẽ ở các độ cao 11, 16 và 17. Đường ở độ cao 11 gặp đồ thị hai lần, tại x = 1 và gần x = 2.85. Đường ở độ cao 16 tiếp xúc với đồ thị một lần tại x = 2. Đường ở độ cao 17 không gặp đồ thị."

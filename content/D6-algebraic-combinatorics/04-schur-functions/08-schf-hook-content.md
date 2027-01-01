@@ -2,7 +2,7 @@
 title: Hooks and contents
 ---
 
-Now we put $x_i = q^{i-1}$ for $i = 1, \dots, n$. The polynomial $s_\lambda(1, q, \dots, q^{n-1})$ counts the tableaux of shape $\lambda$ with entries at most $n$ by the sum of their entries. A tableau $T$ gives $q^{\sum (T(c) - 1)}$, where $T(c)$ is the entry in the cell $c$. We write the $q$-integers of D2 (@def:qan-q-integer) as $[m] = [m]_q$. The content of the cell $c = (i, j)$ is $\operatorname{ct}(c) = j - i$. Its hook length $h(c)$ is given by @eq:ptab-hook, and we put $n(\lambda) = \sum_i (i - 1) \lambda_i$.
+Now we put $x_i = q^{i-1}$ for $i = 1, \dots, n$. The polynomial $s_\lambda(1, q, \dots, q^{n-1})$ counts the tableaux of shape $\lambda$ with entries at most $n$ by the sum of their entries. A tableau $T$ gives $q^{\sum (T(c) - 1)}$, where $T(c)$ is the entry in the cell $c$. We write the $q$-integers of D2 (@def:qan-q-integer) as $[m] = [m]_q$, and for $m < 0$ we put $[m] = 0$. The content of the cell $c = (i, j)$ is $\operatorname{ct}(c) = j - i$. Its hook length $h(c)$ is given by @eq:ptab-hook, and we put $n(\lambda) = \sum_i (i - 1) \lambda_i$.
 
 Take $\lambda = (2, 1)$ and $n = 3$. The eight tableaux of @sec:schf-opening have the entry sums $4, 5, 5, 6, 6, 7, 7, 8$. With the shift by $\lvert \lambda \rvert = 3$ this gives
 
@@ -99,15 +99,15 @@ $$ s_\lambda(1, q, q^2, \dots) = \frac{q^{n(\lambda)}}{\prod_{c \in \lambda} (1 
 :::
 
 ::: proof
-1. Put $q = 1$ in the polynomial identity @eq:schf-hook-content. Then $[m]$ becomes $m$, and $s_\lambda(1^n)$ is the number of tableaux, since each tableau gives the monomial $1$.
-2. Multiply both sides of @eq:schf-hook-content by $(1 - q)^{\lvert \lambda \rvert}$. Since $(1 - q) [m] = 1 - q^m$, we get
+1. Put $q = 1$ in the polynomial identity @eq:schf-hook-content. Then $s_\lambda(1^n)$ is the number of tableaux, since each tableau gives the monomial $1$. If $\ell(\lambda) \le n$, every $n + \operatorname{ct}(c)$ is at least $1$, and $[m]$ becomes $m$ for $m \ge 0$. If $\ell(\lambda) > n$, both sides of @eq:schf-hook-content-one are $0$, because the cell $(n + 1, 1)$ gives the factor $n + \operatorname{ct}(c) = 0$.
+2. Let $n \ge \ell(\lambda)$. Every content is at least $1 - \ell(\lambda)$, so every $n + \operatorname{ct}(c)$ is at least $M = n + 1 - \ell(\lambda) \ge 1$. Multiply both sides of @eq:schf-hook-content by $(1 - q)^{\lvert \lambda \rvert}$. Since $(1 - q) [m] = 1 - q^m$ for $m \ge 0$, we get
 $$ s_\lambda(1, q, \dots, q^{n-1}) \prod_{c \in \lambda} (1 - q^{h(c)}) = q^{n(\lambda)} \prod_{c \in \lambda} (1 - q^{n + \operatorname{ct}(c)}) . $$
-Let $n \ge \ell(\lambda)$, and put $M = n + 1 - \ell(\lambda)$. Every content is at least $1 - \ell(\lambda)$, so every $n + \operatorname{ct}(c) \ge M$, and the right side is $q^{n(\lambda)}$ modulo $q^M$. On the left, a monomial of $s_\lambda$ that contains some $x_i$ with $i > n$ becomes a power $q^e$ with $e \ge n \ge M$ in $s_\lambda(1, q, q^2, \dots)$ (@def:symf-principal). So the left side agrees modulo $q^M$ with $s_\lambda(1, q, q^2, \dots) \prod_c (1 - q^{h(c)})$. Hence this series and $q^{n(\lambda)}$ have the same coefficients of $q^e$ for $e < M$. As $n$ grows, $M$ grows without bound, so they are equal. The product $\prod_c (1 - q^{h(c)})$ is a unit in $\mathbb{Z}[\![q]\!]$, and @eq:schf-stable-hook follows.
+The right side is $q^{n(\lambda)}$ modulo $q^M$. On the left, a monomial of $s_\lambda$ that contains some $x_i$ with $i > n$ becomes a power $q^e$ with $e \ge n$ in $s_\lambda(1, q, q^2, \dots)$ (@def:symf-principal). Such a monomial exists only for $\lambda \ne \varnothing$, and then $n \ge M$. So the left side agrees modulo $q^M$ with $s_\lambda(1, q, q^2, \dots) \prod_c (1 - q^{h(c)})$. Hence this series and $q^{n(\lambda)}$ have the same coefficients of $q^e$ for $e < M$. As $n$ grows, $M$ grows without bound, so they are equal. The product $\prod_c (1 - q^{h(c)})$ is a unit in $\mathbb{Z}[\![q]\!]$, and @eq:schf-stable-hook follows.
 :::
 
 For the staircase $\delta$, part 1 gives the count $2^{n(n-1)/2}$ of @sec:schf-bialternant in a second way, and @exr:schf-staircase asks for the details.
 
-Part 1 gives the count of D2 (@thm:lgv-tableau-count) in the form of a product. The hook length formula of A8 is its exponential shadow. Indeed, let $d = \lvert \lambda \rvert$. By @eq:schf-kostka, $s_\lambda(1^n) = \sum_\mu K_{\lambda\mu} m_\mu(1^n)$. Here $m_\mu(1^n)$ counts the rearrangements of $\mu$ with $n$ entries, a polynomial in $n$ of degree $\ell(\mu)$. Only $\mu = (1^d)$ has the degree $d$, with $m_{(1^d)}(1^n) = \binom{n}{d}$ and $K_{\lambda, (1^d)} = f^\lambda$. So the leading coefficient of $s_\lambda(1^n)$ is $f^\lambda/d!$. In @eq:schf-hook-content-one the leading coefficient is $1/\prod_c h(c)$, and so $f^\lambda = d!/\prod_c h(c)$.
+Part 1 gives the count of D2 (@thm:lgv-tableau-count) in the form of a product. The hook length formula of A8 (@thm:ytab-hook-length) is its exponential shadow. Indeed, let $d = \lvert \lambda \rvert$. By @eq:schf-kostka, $s_\lambda(1^n) = \sum_\mu K_{\lambda\mu} m_\mu(1^n)$. Here $m_\mu(1^n)$ counts the rearrangements of $\mu$ with $n$ entries, a polynomial in $n$ of degree $\ell(\mu)$. Only $\mu = (1^d)$ has the degree $d$, with $m_{(1^d)}(1^n) = \binom{n}{d}$ and $K_{\lambda, (1^d)} = f^\lambda$. So the leading coefficient of $s_\lambda(1^n)$ is $f^\lambda/d!$. In @eq:schf-hook-content-one the leading coefficient is $1/\prod_c h(c)$, and so $f^\lambda = d!/\prod_c h(c)$.
 
 ::: check chk:schf-hook-content
 1. Compute $s_{(2,2)}(1^3)$ from @eq:schf-hook-content-one, and list the tableaux.
