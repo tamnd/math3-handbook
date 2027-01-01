@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.37pt" height="179.98pt" viewBox="0 0 309.37 179.98">
 <!-- figure a17-pert-angles from figs/A17/a17-pert-angles.py, function angles; fig:pert-angles -->
-<metadata id="m3-figure">{"name": "a17-pert-angles", "source": "figs/A17/a17-pert-angles.py", "function": "angles", "labels": ["fig:pert-angles"], "sha256": "471bbcc795f4b231b1ed3c852b7739d1524a867c9ae90991fe7269f64654e3d0", "alt": "Two flat parallelograms through the origin in space: a horizontal plane P and a plane Q tilted up from it by 40 degrees. They meet along a thick line through the vector e1. In each plane an arrow points away from the common line at a right angle to it: e2 in P and w in Q. A small arc between the two arrows is marked theta 2 = phi."}</metadata>
+<metadata id="m3-figure">{"name": "a17-pert-angles", "source": "figs/A17/a17-pert-angles.py", "function": "angles", "labels": ["fig:pert-angles"], "sha256": "3ffdf37565e066af38ed041df25d13025b9869a36dbebfe1c9667eec87d3f461", "alt": "Two flat parallelograms through the origin in space: a horizontal plane P and a plane Q tilted up from it by 40 degrees. They meet along a thick line through the vector e1. In each plane an arrow points away from the common line at a right angle to it: e2 in P and w in Q. A small arc between the two arrows is marked theta 2 = phi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -79,7 +79,7 @@
 <use xlink:href="#glyph-1-1" x="187.843" y="134.7"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-1" x="162.455" y="52.577"/>
+<use xlink:href="#glyph-0-1" x="169.457" y="58.463"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="146.911" y="92.709"/>
@@ -94,7 +94,7 @@
 <use xlink:href="#glyph-2-2" x="162.716" y="92.709"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="294.791" y="113.02"/>
+<use xlink:href="#glyph-0-2" x="269.664" y="101.625"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-3" x="278.296" y="9.741"/>

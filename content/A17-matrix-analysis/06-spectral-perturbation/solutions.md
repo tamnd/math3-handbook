@@ -220,7 +220,7 @@ $$ \int_\varepsilon^b \frac{G}{u^4} \, du = \Big[-\frac{G}{3u^3} - \frac{G'}{6u^
 At $u = \varepsilon$ each term of the bracket is at most $C\varepsilon$ in absolute value. At $u = b$ the functions $G$, $G'$ and $G''$ are bounded, so the terms tend to $0$ as $b \to \infty$. Next $G''' = \sum_a c_aa^3\sin(au)$, so by step 2 the last integral tends to $\frac\pi2\sum_a c_aa^3\operatorname{sign}(a) = \frac\pi2\sum_a c_a|a|^3$. This gives the formula with the factor $\frac16 \cdot \frac\pi2 = \frac{\pi}{12}$.
 
 For $G = \sin^4 u$ we have $|G| \le u^4$, $G' = 4\sin^3u\cos u$ and $G'' = 12\sin^2u\cos^2u - 4\sin^4u$, so the bounds hold with $C = 16$. The coefficients are $c_0 = 3/8$, $c_2 = -1/2$ and $c_4 = 1/8$, and $\sum_a c_a|a|^3 = -4 + 8 = 4$. So the integral is $4\pi/12 = \pi/3$. For $G = \sin^4u\cos(wu)$ each term of $G'$ has a factor $\sin^3u$, and each term of $G''$ has a factor $\sin^2u$. So the bounds hold. Since $\cos$ is even, we may let $w \ge 4$. The product formulas give
-$$ \sin^4u\cos(wu) = \frac18\Big(3\cos wu - 2\cos(w + 2)u - 2\cos(w - 2)u + \frac12\cos(w + 4)u + \frac12\cos(w - 4)u\Big) . $$
+$$ \begin{aligned} \sin^4u\cos(wu) &= \frac18\Big(3\cos wu - 2\cos(w + 2)u - 2\cos(w - 2)u \\ &\qquad\quad + \frac12\cos(w + 4)u + \frac12\cos(w - 4)u\Big) . \end{aligned} $$
 All five frequencies are $\ge 0$, and with $(w + 2)^3 + (w - 2)^3 = 2w^3 + 24w$ and $(w + 4)^3 + (w - 4)^3 = 2w^3 + 96w$,
 $$ \sum_a c_a|a|^3 = \frac18\big(3w^3 - 2(2w^3 + 24w) + w^3 + 48w\big) = 0 . $$
 For the last integral let $G = \sin^4u$ again. Two integrations by parts give
@@ -230,7 +230,9 @@ $$ \int_\varepsilon^b \frac{\cos 2u - \cos 4u}{u} \, du = \int_{2\varepsilon}^{4
 The last integral tends to $0$ as $b \to \infty$, since $\int_1^\infty \frac{\cos v}{v} \, dv$ converges by the method of @exr:tech-sin-over-x. The first one is $\log 2 + \int_{2\varepsilon}^{4\varepsilon} \frac{\cos v - 1}{v} \, dv$, and $|\cos v - 1| \le v^2/2$ makes the last term at most $4\varepsilon^2$. So $\int_0^\infty \frac{\sin^4u}{u^3} \, du = \frac12 \cdot 2\log 2 = \log 2$.
 
 4. The function $k$ is even, continuous and $\ge 0$, and $k(t) \le 256c/t^4$. The substitution $t = 4u$ and step 3 give
-$$ \int_{-\infty}^\infty k(t) \, dt = 8c\int_0^\infty \frac{\sin^4u}{u^4} \, du = \frac{8c\pi}{3} = 1 , \qquad \int_{-\infty}^\infty k(t)\cos(st) \, dt = 8c\int_0^\infty \frac{\sin^4u\cos(4su)}{u^4} \, du = 0 $$
+$$ \int_{-\infty}^\infty k(t) \, dt = 8c\int_0^\infty \frac{\sin^4u}{u^4} \, du = \frac{8c\pi}{3} = 1 $$
+and
+$$ \int_{-\infty}^\infty k(t)\cos(st) \, dt = 8c\int_0^\infty \frac{\sin^4u\cos(4su)}{u^4} \, du = 0 $$
 for $|4s| \ge 4$, that is, for $|s| \ge 1$.
 
 5. $T$ is continuous and decreasing, $T' = -k$, $T(0) = \frac12$ since $k$ is even, and $0 \le T(t) \le 256c/(3t^3)$ for $t > 0$. Integration by parts gives $\int_0^R T(t) \, dt = RT(R) + \int_0^R tk(t) \, dt$, and $RT(R) \to 0$. With $t = 4u$ and step 3,

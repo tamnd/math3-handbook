@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.29pt" height="208.76pt" viewBox="0 0 175.29 208.76">
 <!-- figure a17-pert-cone from figs/A17/a17-pert-cone.py, function cone; fig:pert-cone -->
-<metadata id="m3-figure">{"name": "a17-pert-cone", "source": "figs/A17/a17-pert-cone.py", "function": "cone", "labels": ["fig:pert-cone"], "sha256": "11f90bd1011d304d8d244ba3b169b5cdee8d139311a45013826f9989c513134b", "alt": "A double cone in space with its tip at the origin: the upper sheet is the larger eigenvalue and the lower sheet the smaller one of the matrix with rows (s, t) and (t, minus s). In the vertical plane s = 0 two orange lines cross at the tip. In the parallel plane s = 0.35 two blue curves, one on each sheet, bend away from each other and never meet."}</metadata>
+<metadata id="m3-figure">{"name": "a17-pert-cone", "source": "figs/A17/a17-pert-cone.py", "function": "cone", "labels": ["fig:pert-cone"], "sha256": "f99124476248f1685aedeae980b5bf48a83795408bec7c8300cce785aefec16d", "alt": "A double cone in space with its tip at the origin: the upper sheet is the larger eigenvalue and the lower sheet the smaller one of the matrix with rows (s, t) and (t, minus s). In the vertical plane s = 0 two orange lines cross at the tip. In the parallel plane s = 0.35 two blue curves, one on each sheet, bend away from each other and never meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -656,24 +656,24 @@
 <use xlink:href="#glyph-0-2" x="133.423" y="87.586"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="134.976" y="33.217"/>
+<use xlink:href="#glyph-1-0" x="134.355" y="27.508"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-1" x="140.016" y="33.217"/>
+<use xlink:href="#glyph-1-1" x="139.395" y="27.508"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="147.367" y="33.217"/>
-<use xlink:href="#glyph-1-3" x="151.058" y="33.217"/>
-<use xlink:href="#glyph-1-4" x="152.804" y="33.217"/>
-<use xlink:href="#glyph-1-5" x="156.496" y="33.217"/>
+<use xlink:href="#glyph-1-2" x="146.746" y="27.508"/>
+<use xlink:href="#glyph-1-3" x="150.437" y="27.508"/>
+<use xlink:href="#glyph-1-4" x="152.183" y="27.508"/>
+<use xlink:href="#glyph-1-5" x="155.874" y="27.508"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="18.677" y="66.983"/>
+<use xlink:href="#glyph-1-0" x="19.298" y="72.683"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-1" x="23.718" y="66.983"/>
+<use xlink:href="#glyph-1-1" x="24.339" y="72.683"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-2" x="31.068" y="66.983"/>
+<use xlink:href="#glyph-1-2" x="31.69" y="72.683"/>
 </g>
 </svg>

@@ -79,5 +79,5 @@ def cone(cv):
     cv.arrow3((0, 0, 0), (0, 0, 1.45), color="ink", width=0.5, label=r"\lambda", pos="above")
     cv.arrow3((0, 0, 0), (1.5, 0, 0), color="ink", width=0.5, label=r"s", pos="below")
     cv.arrow3((0, 0, 0), (0, 1.5, 0), color="ink", width=0.5, label=r"t", pos="right")
-    cv.label((EPS, tt[-1], HYP[-1]), r"s = 0.35", pos="right", color="series1", size="footnotesize")
-    cv.label((0, -R, R), r"s = 0", pos="left", color="series2", size="footnotesize")
+    cv.label((EPS, tt[-1], HYP[-1]), r"s = 0.35", pos="above right", color="series1", size="footnotesize")
+    cv.label((0, -R, R), r"s = 0", pos="below left", color="series2", size="footnotesize")

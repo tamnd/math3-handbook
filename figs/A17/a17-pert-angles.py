@@ -35,11 +35,11 @@ def angles(cv):
     cv.segment3((-L, 0, 0), (L, 0, 0), color="ink", width=1.6)
     cv.arrow3((0, 0, 0), (1, 0, 0), label=r"e_1", pos="below")
     cv.arrow3((0, 0, 0), tuple(e2), label=r"e_2", pos="right")
-    cv.arrow3((0, 0, 0), tuple(w), color="series1", label=r"w", pos="above")
+    cv.arrow3((0, 0, 0), tuple(w), color="series1", label=r"w", pos="right")
     t = np.linspace(0, phi, 30)
     rr = 0.45
     cv.path([(0, rr * np.cos(a), rr * np.sin(a)) for a in t], color="ink", width=0.6)
     m = phi / 2
     cv.label((0, rr * np.cos(m), rr * np.sin(m)), r"\theta_2 = \varphi", pos="right", size="footnotesize")
-    cv.label((-L, L, 0), r"\mathcal{P}", pos="below left")
+    cv.label((-0.85 * L, 0.8 * L, 0), r"\mathcal{P}", pos="center")
     cv.label(tuple(-L * e1 + L * w), r"\mathcal{Q}", pos="above left", color="series1")
