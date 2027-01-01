@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.65pt" height="34.36pt" viewBox="0 0 328.65 34.36">
-<!-- figure a18-plyi-recurrent from figs/A18/a18-plyi-recurrent.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a18-plyi-recurrent", "source": "figs/A18/a18-plyi-recurrent.py", "function": "draw", "labels": [], "sha256": "ad3bfe55d97b7bf1c9d908d6ed3794e2b0355658ba751686b761cc44976c9e7d", "alt": "A row of 26 letter cells with the start of the Fibonacci word b a b b a b a b b a b b a b a b b a b a b b a b b a. The six places where the factor b b occurs are shaded. Above the row, two brackets mark windows of six letters, starting at the fifth and at the thirteenth letter; each window holds a full occurrence of b b."}</metadata>
+<!-- figure a18-plyi-recurrent from figs/A18/a18-plyi-recurrent.py, function draw; fig:plyi-recurrent -->
+<metadata id="m3-figure">{"name": "a18-plyi-recurrent", "source": "figs/A18/a18-plyi-recurrent.py", "function": "draw", "labels": ["fig:plyi-recurrent"], "sha256": "ad3bfe55d97b7bf1c9d908d6ed3794e2b0355658ba751686b761cc44976c9e7d", "alt": "A row of 26 letter cells with the start of the Fibonacci word b a b b a b a b b a b b a b a b b a b a b b a b b a. The six places where the factor b b occurs are shaded. Above the row, two brackets mark windows of six letters, starting at the fifth and at the thirteenth letter; each window holds a full occurrence of b b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

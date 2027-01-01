@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.57pt" height="65.14pt" viewBox="0 0 326.57 65.14">
-<!-- figure a18-plyi-opening from figs/A18/a18-plyi-opening.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a18-plyi-opening", "source": "figs/A18/a18-plyi-opening.py", "function": "draw", "labels": [], "sha256": "3d92defdd2d11e179a717ec07f10cc0a8078ce5981cbfb7a84d14899f90435e6", "alt": "Four two by two grids of numbers in a row. The first is a, with rows 1, 2 and 3, 4. The second is b, with rows 0, 1 and 1, 0. An arrow leads to the third, c equal to ab minus ba, with rows minus 1, minus 3 and 3, 1. A second arrow leads to the fourth, c squared, with rows minus 8, 0 and 0, minus 8, which is minus 8 times the identity."}</metadata>
+<!-- figure a18-plyi-opening from figs/A18/a18-plyi-opening.py, function draw; fig:plyi-opening -->
+<metadata id="m3-figure">{"name": "a18-plyi-opening", "source": "figs/A18/a18-plyi-opening.py", "function": "draw", "labels": ["fig:plyi-opening"], "sha256": "3d92defdd2d11e179a717ec07f10cc0a8078ce5981cbfb7a84d14899f90435e6", "alt": "Four two by two grids of numbers in a row. The first is a, with rows 1, 2 and 3, 4. The second is b, with rows 0, 1 and 1, 0. An arrow leads to the third, c equal to ab minus ba, with rows minus 1, minus 3 and 3, 1. A second arrow leads to the fourth, c squared, with rows minus 8, 0 and 0, minus 8, which is minus 8 times the identity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

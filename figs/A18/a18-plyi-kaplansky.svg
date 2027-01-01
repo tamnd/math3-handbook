@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.21pt" height="160.35pt" viewBox="0 0 161.21 160.35">
-<!-- figure a18-plyi-kaplansky from figs/A18/a18-plyi-kaplansky.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a18-plyi-kaplansky", "source": "figs/A18/a18-plyi-kaplansky.py", "function": "draw", "labels": [], "sha256": "73eb22c66b9cd77ead8e02d25fcce83eb2d983f031ea163ba157698ec124d6b9", "alt": "Axes m from 1 to 7 and r from 1 to 7. Dots mark the fourteen pairs of positive integers with m times r at most 6: six in the row r equal to 1, three in the row r equal to 2, two in the row r equal to 3, and one each in the rows 4, 5 and 6. The curve m r equal to 6 passes through the outer dots (1, 6), (2, 3), (3, 2) and (6, 1)."}</metadata>
+<!-- figure a18-plyi-kaplansky from figs/A18/a18-plyi-kaplansky.py, function draw; fig:plyi-kaplansky -->
+<metadata id="m3-figure">{"name": "a18-plyi-kaplansky", "source": "figs/A18/a18-plyi-kaplansky.py", "function": "draw", "labels": ["fig:plyi-kaplansky"], "sha256": "75fe5f93ec1802c15c0af8546b91e46599b3964b2afb8ce530c55af720e0fc46", "alt": "Axes m and r, with ticks from 1 to 6. Dots mark the fourteen pairs of positive integers with m times r at most 6: six in the row r equal to 1, three in the row r equal to 2, two in the row r equal to 3, and one each in the rows 4, 5 and 6. The curve m r equal to d/2, here 6, passes through the outer dots (1, 6), (2, 3), (3, 2) and (6, 1)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

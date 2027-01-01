@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.84pt" height="115.07pt" viewBox="0 0 278.84 115.07">
-<!-- figure a18-plyi-exterior from figs/A18/a18-plyi-exterior.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a18-plyi-exterior", "source": "figs/A18/a18-plyi-exterior.py", "function": "draw", "labels": [], "sha256": "02c588e620ee4849a597c83e20a10ccf1c9d2c38a7d2056c5ddd9b68ef5b7581", "alt": "Two rows of four boxes. The upper row holds e 3, e 1, e 4, e 2, in the order of one term of a to the fourth, with the coefficients a 3, a 1, a 4, a 2 above it. The lower row holds e 1, e 2, e 3, e 4. Lines join the boxes with the same index; they cross three times. On the right: the sign of sigma is minus 1 to the third, which is minus 1."}</metadata>
+<!-- figure a18-plyi-exterior from figs/A18/a18-plyi-exterior.py, function draw; fig:plyi-exterior -->
+<metadata id="m3-figure">{"name": "a18-plyi-exterior", "source": "figs/A18/a18-plyi-exterior.py", "function": "draw", "labels": ["fig:plyi-exterior"], "sha256": "02c588e620ee4849a597c83e20a10ccf1c9d2c38a7d2056c5ddd9b68ef5b7581", "alt": "Two rows of four boxes. The upper row holds e 3, e 1, e 4, e 2, in the order of one term of a to the fourth, with the coefficients a 3, a 1, a 4, a 2 above it. The lower row holds e 1, e 2, e 3, e 4. Lines join the boxes with the same index; they cross three times. On the right: the sign of sigma is minus 1 to the third, which is minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

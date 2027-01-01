@@ -55,9 +55,9 @@ assert len(PTS) == 14   # 6 + 3 + 2 + 1 + 1 + 1
 U = 0.5         # units per step on both axes
 XM = 7.2        # end of the axes, in steps
 
-ALT = ("Axes m from 1 to 7 and r from 1 to 7. Dots mark the fourteen pairs of positive integers with m times r at "
+ALT = ("Axes m and r, with ticks from 1 to 6. Dots mark the fourteen pairs of positive integers with m times r at "
        "most 6: six in the row r equal to 1, three in the row r equal to 2, two in the row r equal to 3, and one "
-       "each in the rows 4, 5 and 6. The curve m r equal to 6 passes through the outer dots (1, 6), (2, 3), (3, 2) "
+       "each in the rows 4, 5 and 6. The curve m r equal to d/2, here 6, passes through the outer dots (1, 6), (2, 3), (3, 2) "
        "and (6, 1).")
 
 SIZE = (2.6, 2.4)
