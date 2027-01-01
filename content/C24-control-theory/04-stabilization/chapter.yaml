@@ -1,0 +1,5 @@
+title: "Stabilization and pole placement"
+budget: 34
+concepts: [pole-placement, ackermann-formula, heymann-lemma, stabilizability, luenberger-observer, separation-principle, dynamic-output-feedback, static-output-feedback, integral-action]
+figures: [c24-stbz-cart, c24-stbz-poles, c24-stbz-observer, c24-stbz-static, c24-stbz-regions, c24-stbz-polytope]
+sources: [sontag1998, trentelmanstoorvogelhautus2001, wonham1967, heymannwonham1968, luenberger1966, ackermann1972, blondeltsitsiklis1997, lofberg2026, ahmadi2026, barkaishames2026, liu2026, mathlib2026]

@@ -1,0 +1,13 @@
+key: manin1987
+type: article
+authors: [Yuri I. Manin]
+title: Some remarks on Koszul algebras and quantum groups
+journal: Annales de l'Institut Fourier
+volume: 37
+number: 4
+year: 1987
+pages: 191-205
+doi: 10.5802/aif.1117
+url: https://www.numdam.org/item/10.5802/aif.1117.pdf
+open: true
+note: Defines the quantum plane by x y = q^{-1} y x for q nonzero, and the quantum 2 x 2 matrices by six relations. Proposition 4, due to Yu. Kobozev, shows for q^2 not equal to -1 that these relations hold exactly when the matrix and its transpose both keep the relation of the quantum plane. Free on Numdam.

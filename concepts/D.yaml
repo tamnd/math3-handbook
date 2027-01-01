@@ -9200,3 +9200,50 @@
     vi: [các phép plethysm]
   home: D6/02-ring-of-symmetric-functions/08-symf-plethysm
   prerequisites: [power-sum-symmetric-function, ring-homomorphism]
+
+# D6 Algebraic Combinatorics, Chapter 3
+- id: contingency-table
+  term:
+    en: contingency table
+    vi: bảng có tổng biên cho trước
+  forms:
+    en: [contingency tables]
+    vi: [các bảng có tổng biên cho trước]
+  home: D6/03-hall-inner-product/01-hinn-opening
+  prerequisites: [integer-partition]
+- id: cauchy-kernel
+  term:
+    en: Cauchy kernel
+    vi: nhân Cauchy
+  forms:
+    en: [Cauchy kernels]
+    vi: [các nhân Cauchy]
+  home: D6/03-hall-inner-product/03-hinn-kernel
+  prerequisites: [complete-homogeneous-symmetric-function, power-sum-symmetric-function, formal-power-series]
+- id: hall-inner-product
+  term:
+    en: Hall inner product
+    vi: tích trong Hall
+  forms:
+    en: [Hall inner products, Hall scalar product]
+    vi: [tích vô hướng Hall]
+  home: D6/03-hall-inner-product/04-hinn-inner-product
+  prerequisites: [ring-of-symmetric-functions, bilinear-form, dual-basis, cauchy-kernel]
+- id: forgotten-symmetric-function
+  term:
+    en: forgotten symmetric function
+    vi: hàm đối xứng bị quên
+  forms:
+    en: [forgotten symmetric functions, forgotten function, forgotten functions]
+    vi: [các hàm đối xứng bị quên]
+  home: D6/03-hall-inner-product/05-hinn-orthonormal
+  prerequisites: [omega-involution, monomial-symmetric-function, hall-inner-product]
+- id: skewing-operator
+  term:
+    en: skewing operator
+    vi: toán tử làm lệch
+  forms:
+    en: [skewing operators, skewing]
+    vi: [các toán tử làm lệch]
+  home: D6/03-hall-inner-product/07-hinn-skewing
+  prerequisites: [hall-inner-product, power-sum-symmetric-function]

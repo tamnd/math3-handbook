@@ -26,7 +26,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C21 | Game Theory | graduate | | C4, P3 | 400 |
 | C22 | Mathematical Finance | graduate | | P6, C4 | 450 |
 | C23 | Mathematical Biology | graduate | | N9, N10, P4 | 450 |
-| C24 | Control Theory | graduate | | N10, C4, P4 | 450 |
+| C24 | Control Theory | graduate | | N10, C4, P4 | 458 |
 | C16 | Quantum Field Theory | research | | C19, G11, G12 | 450 |
 | C25 | Finite Element Exterior Calculus | research | | C10, G4 | 400 |
 | C26 | Randomized Numerical Linear Algebra | research | | C3, P8 | 350 |
@@ -49,7 +49,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C43 | Celestial Mechanics | research | | C20, G16 | 400 |
 | C44 | Geophysical Fluid Dynamics | research | | C20, N22 | 400 |
 
-Totals: 42 volumes, 17,745 pages; by level: undergraduate 7 volumes, 2,918 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,268 pages); graduate 14 volumes, 6,227 pages; research 21 volumes, 8,600 pages.
+Totals: 42 volumes, 17,749 pages; by level: undergraduate 7 volumes, 2,918 pages (year 2: 1 volume, 400 pages; year 3: 3 volumes, 1,250 pages; year 4: 3 volumes, 1,268 pages); graduate 14 volumes, 6,231 pages; research 21 volumes, 8,600 pages.
 
 ## Undergraduate
 
@@ -556,7 +556,7 @@ title: Control Theory
 slug: control-theory
 level: graduate
 prereqs: [N10, C4, P4]
-pages: 450
+pages: 458
 msc: [93B, 93C, 93D, 93E, 49K, 49L]
 status: writing
 ```
