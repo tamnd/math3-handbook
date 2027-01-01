@@ -572,6 +572,8 @@ symbols:
         meaning: 'the fundamental circuit of an element f outside a base B, as C(f, B)'
       - scope: A18/04-goldie-theorem
         meaning: 'the set of the elements of R that are regular modulo the prime radical N, as C(N)'
+      - scope: T6/02-class-formations
+        meaning: 'the splitting module of a class u in H^2(G, C), as C(u)'
   - latex: 'N(.)'
     meaning: the null space of a matrix, the solutions of Ax = 0
     concept: null-space
@@ -900,6 +902,8 @@ symbols:
         meaning: 'the coefficients of the two solutions at 1 in F, as C_1 and C_2'
       - scope: N24/09-wiener-hopf
         meaning: 'the convolution operator u - k * u on the whole line with the symbol \sigma, as C_\sigma'
+      - scope: T6/02-class-formations
+        meaning: 'the invariants C^{G_K} of the module of a class formation at a field K, as C_K'
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -2474,6 +2478,8 @@ symbols:
       - scope: G14/02-cech-cohomology
         meaning: 'the cup product of two classes of sheaf cohomology, as \alpha \cup \beta'
         concept: cup-product-sheaf
+      - scope: T6/02-class-formations
+        meaning: 'the cup product of Tate cohomology classes in all degrees, as a \cup b'
   - latex: '. \setminus .'
     meaning: the difference of two sets, the elements of the first that are not in the second
     concept: set-difference
@@ -4154,6 +4160,8 @@ symbols:
         concept: nystrom-method
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the section t_z = s of the order polytope of a poset, as K_s'
+      - scope: T6/02-class-formations
+        meaning: 'the field with G_{K_m} = m\widehat{Z} in the class formation of the finite fields, as K_m'
   - latex: 'Q_{.}'
     meaning: the hypercube of dimension d, the graph on the binary words of length d, as Q_d
     concept: hypercube-graph
@@ -4944,6 +4952,8 @@ symbols:
         meaning: the product of the absolute values of the coordinates of a point of R^n, with a complex coordinate squared, so that it extends the norm of K
       - scope: G26/03-polytopes
         meaning: 'the normal fan of a polytope P, the normal cones of its nonempty faces, as \mathcal{N}(P)'
+      - scope: T6/02-class-formations
+        meaning: 'the norm group N_{L/K}C_L of a finite abelian layer L/K, as \mathcal{N}(L)'
   - latex: '\Phi(.)'
     meaning: the distribution function of the standard normal distribution
     concept: standard-normal-distribution
@@ -9043,6 +9053,8 @@ symbols:
         meaning: 'the transform of the unknown boundary value on x < 0, as F_-(\omega)'
       - scope: A18
         meaning: 'the part of degree m of a filtration of a ring R, as F_m R'
+      - scope: T6/02-class-formations
+        meaning: 'the Frobenius m + n\widehat{Z} of the field K_m in Gal(K_n/K_m), as F_{K_m}'
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -10322,6 +10334,9 @@ symbols:
     meaning: the Galois group of an extension L/K, as Gal(L/K), or of a separable polynomial f, as Gal(f)
     concept: galois-group
     volume: A5
+    local:
+      - scope: T6/02-class-formations
+        meaning: 'the quotient G_K/G_L for a normal layer L/K of a class formation, as Gal(L/K)'
   - latex: 'L^{H}'
     meaning: the fixed field of a group H of automorphisms of a field L
     concept: fixed-field
@@ -10427,6 +10442,9 @@ symbols:
     meaning: the absolute Galois group of a field K
     concept: absolute-galois-group
     volume: A5
+    local:
+      - scope: T6/02-class-formations
+        meaning: 'the open subgroup of the group of a class formation that belongs to the field K'
   # G4 Manifolds, Chapter 1
   - latex: '\mathbb{H}^{.}'
     meaning: the closed upper half-space of $\mathbb{R}^n$, the points with $x^n \geq 0$
@@ -12158,6 +12176,8 @@ symbols:
       - scope: G14/10-algebraic-de-rham
         meaning: 'the cohomology of degree n of a sheaf or of a complex of sheaves, as H^n(X, \Omega^\bullet_X)'
         concept: sheaf-cohomology
+      - scope: T6/02-class-formations
+        meaning: 'the group H^q(Gal(L/K), C_L) of a normal layer of a class formation, as H^q(L/K)'
   - latex: '[\omega]'
     meaning: the cohomology class of a closed form omega
     concept: cohomology-class
@@ -13071,6 +13091,8 @@ symbols:
       - scope: N24/09-wiener-hopf
         meaning: 'the solution of the equation on (0, T), as u_T'
         concept: finite-section-method
+      - scope: T6/02-class-formations
+        meaning: 'the fundamental class of a normal layer L/K of a class formation, as u_{L/K}'
   # C4 Optimization, Chapter 11
       - scope: C23/03-structured-populations
         meaning: 'the ratio e^{-\lambda t} n_i(t) / w_i in the general relative entropy'
@@ -14021,6 +14043,8 @@ symbols:
         meaning: 'the space of the functions P(x)e^{-x} with polynomials P of degree less than n, as N_n'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the number of linear extensions of a poset with the fixed element z in place i, as N_i'
+      - scope: T6/02-class-formations
+        meaning: 'the norm C_L -> C_K of a layer L/K of a class formation, as N_{L/K}'
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -17131,6 +17155,9 @@ symbols:
   - latex: '\bar g'
     meaning: the mean of a function over the torus
     volume: C8
+    local:
+      - scope: T6/02-class-formations
+        meaning: 'the class in \widehat{H}^{-2}(G, Z) of an element g of a finite group G'
   - latex: 'h_z'
     meaning: the Fourier coefficient of h with the index z in Z^n
     volume: C8
@@ -21730,6 +21757,8 @@ symbols:
     local:
       - scope: N23/10-laplace-transform
         meaning: 'the gamma density n^{n+1} v^n e^{-nv}/n! of the Post-Widder formula, as k_n(v)'
+      - scope: T6/02-class-formations
+        meaning: 'the extension of degree n of a finite field k'
   - latex: 'L^1_{\mathrm{loc}}'
     meaning: 'the measurable functions on (0, \infty) that are integrable on (0, T) for each T > 0'
     concept: volterra-resolvent-kernel
@@ -25909,3 +25938,12 @@ symbols:
     meaning: 'the shifted block Hankel matrix with the block h_{i+j} at the place (i, j), as H^\sigma_{r,s}'
     concept: block-hankel-matrix
     volume: C24
+  # T6 Class Field Theory, Chapter 2
+  - latex: '\operatorname{inv}_{.}'
+    meaning: 'the invariant H^2(L/K) -> (1/[L : K])Z/Z of a normal layer L/K of a class formation, as \operatorname{inv}_{L/K}'
+    concept: class-formation
+    volume: T6
+  - latex: '\operatorname{rec}_{.}'
+    meaning: 'the reciprocity map C_K/N_{L/K}C_L -> Gal(L/K)^ab of a normal layer L/K of a class formation, as \operatorname{rec}_{L/K}'
+    concept: reciprocity-map
+    volume: T6

@@ -89,6 +89,4 @@ For part 4, let $D = 2\mathbb{Z} \supseteq 12\mathbb{Z} = \mathcal{N}(K_{12})$. 
 1. In @thm:clfm-norm-limitation, where does the proof use that $\operatorname{Gal}(E/K)$ is abelian?
 2. Let $L/K$ be a normal layer with $\operatorname{Gal}(L/K) \cong S_3$. What is the index of $N_{L/K}C_L$ in $C_K$?
 3. In @ex:clfm-zhat-lattice, which field $E$ has $\mathcal{N}(E) = 3\mathbb{Z}$, and does it lie in $K_{12}$?
-
-*Answers.* 1. In the index: $|\operatorname{Gal}(E/K)^{\mathrm{ab}}| = |\operatorname{Gal}(E/K)|$. 2. The index is $|S_3^{\mathrm{ab}}| = 2$, since $[S_3, S_3]$ is the alternating group of order $3$. 3. $E = K_3$, and $K_3 \subseteq K_{12}$ since $3 \mid 12$.
 :::
