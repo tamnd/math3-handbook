@@ -40,9 +40,9 @@ Chứng minh chỉ dùng hai sự kiện về $A$ và $B$: $\operatorname{Con} B
 
 Bổ đề này là của Jónsson [@jonsson1967, Lemma 3.1, p. 114], và ông rút ra định lý từ bổ đề [@jonsson1967, Corollary 3.2, p. 115]. Burris và Sankappanavar chứng minh định lý [@burrissankappanavar1981, Chapter IV, Theorem 6.8, pp. 147-149], và họ tách phần siêu lọc của lập luận ra thành bổ đề Jónsson [@burrissankappanavar1981, Chapter IV, Corollary 6.9, p. 149]. Theo ký hiệu của Bước 1, hệ quả của họ và Lemma 3.1 của Jónsson đều cho một siêu lọc $\mathcal{U}$ trên $I$ với $\theta_{\mathcal{U}} \cap B^2 \subseteq \psi$.
 
-Với hữu hạn đại số hữu hạn, các siêu tích không thêm gì, theo @prop:jns-finite-ultraproduct.
+Với một số hữu hạn đại số hữu hạn, các siêu tích không thêm gì, theo @prop:jns-finite-ultraproduct.
 
-::: proposition prop:jns-finite-si (Hữu hạn đại số sinh hữu hạn) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
+::: proposition prop:jns-finite-si (Tập sinh gồm một số hữu hạn đại số hữu hạn) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Cho $\mathcal{K}$ là một tập hữu hạn các đại số hữu hạn sao cho $\mathsf{V}(\mathcal{K})$ có tương đẳng phân phối. Khi đó mỗi thành viên bất khả quy trực tiếp con của $\mathsf{V}(\mathcal{K})$ nằm trong $\mathsf{HS}(\mathcal{K})$. Nói riêng, sai khác một đẳng cấu, $\mathsf{V}(\mathcal{K})$ chỉ có hữu hạn thành viên bất khả quy trực tiếp con. Không thành viên nào trong số đó có nhiều phần tử hơn thành viên lớn nhất của $\mathcal{K}$.
 :::
 
@@ -58,6 +58,6 @@ Các dàn con của $\mathbf{2}$ là hai dàn có một phần tử và $\mathbf
 
 ::: check chk:jns-jonsson-lemma
 
-1. Cho $A$ là một đại số có một phần tử trong bối cảnh của Bước 1. Bước nào của chứng minh không đúng, và vì sao?
+1. Cho $A$ là một đại số có một phần tử trong bối cảnh của Bước 1. Bước nào của chứng minh không thực hiện được, và vì sao?
 2. Chứng minh của @prop:jns-finite-si dùng việc mỗi thành viên của $\mathcal{K}$ hữu hạn ở đâu, và dùng việc $\mathcal{K}$ hữu hạn ở đâu?
 :::

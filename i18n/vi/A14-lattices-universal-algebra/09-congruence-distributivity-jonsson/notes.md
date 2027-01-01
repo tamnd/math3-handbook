@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Jónsson tìm ra các hạng thức của ông và chứng minh bổ đề của ông trong một bài báo năm 1967 [@jonsson1967, Theorem 2.1, p. 111, and Lemma 3.1, p. 114]. Cùng bài báo đó suy ra trường hợp hữu hạn [@jonsson1967, Corollary 3.4, p. 115] và tính phân phối của dàn các đa tạp con [@jonsson1967, Corollary 4.2, p. 116]. Mục 5 của bài báo chuyển sang các đa tạp dàn [@jonsson1967, p. 117].
+Jónsson tìm ra các hạng thức mang tên ông và chứng minh bổ đề của mình trong một bài báo năm 1967 [@jonsson1967, Theorem 2.1, p. 111, and Lemma 3.1, p. 114]. Cùng bài báo đó suy ra trường hợp hữu hạn [@jonsson1967, Corollary 3.4, p. 115] và tính phân phối của dàn các đa tạp con [@jonsson1967, Corollary 4.2, p. 116]. Mục 5 của bài báo chuyển sang các đa tạp dàn [@jonsson1967, p. 117].
 
 Burris và Sankappanavar đặt tên định lý về các đa tạp số học theo Pixley [@burrissankappanavar1981, Chapter II, Theorem 12.5, p. 80]. Phần tài liệu tham khảo của mục đó trong sách của họ liệt kê bài báo năm 1963 của ông [@burrissankappanavar1981, Chapter II, §12, p. 82]. Họ đặt tên bổ đề nội suy cho một hạng thức đa số theo Baker và Pixley [@burrissankappanavar1981, Chapter IV, Lemma 10.4, p. 172], và liệt kê bài báo năm 1975 của hai ông [@burrissankappanavar1981, Chapter IV, §10, p. 175]. Họ đặt tên định lý cơ sở hữu hạn theo Baker và liệt kê bài báo năm 1977 của ông trên cùng trang đó [@burrissankappanavar1981, Chapter V, Theorem 4.18, p. 237]. Sách này đã không mở các bài báo của Pixley, của Baker và Pixley, và của Baker [@pixley1963; @bakerpixley1975; @baker1977].
 
@@ -26,4 +26,4 @@ Chương không có bài tập riêng về $\mathsf{HS}(\mathbf{2})$, vì @ex:jn
 
 ## Sách khác
 
-Burris và Sankappanavar chứng minh định lý về các hạng thức Jónsson, định lý Pixley và bổ đề Jónsson [@burrissankappanavar1981, Chapter II, §12, and Chapter IV, §6]. Các Mục 9 và 10 của Chương IV trong sách của họ trình bày các đa tạp có phép phân biệt và các đại số tựa nguyên thủy [@burrissankappanavar1981, Chapter IV, pp. 164-175]. Kearnes và Kiss nghiên cứu các điều kiện của @fig:jns-hierarchy và nhiều điều kiện khác qua hình dạng của các dàn tương đẳng [@kearneskiss2013].
+Burris và Sankappanavar chứng minh định lý về các hạng thức Jónsson, định lý Pixley và bổ đề Jónsson [@burrissankappanavar1981, Chapter II, §12, and Chapter IV, §6]. Các Mục 9 và 10 của Chương IV trong sách của họ trình bày các đa tạp có phép toán phân biệt và các đại số tựa nguyên thủy [@burrissankappanavar1981, Chapter IV, pp. 164-175]. Kearnes và Kiss nghiên cứu các điều kiện của @fig:jns-hierarchy và nhiều điều kiện khác qua hình dạng của các dàn tương đẳng [@kearneskiss2013].

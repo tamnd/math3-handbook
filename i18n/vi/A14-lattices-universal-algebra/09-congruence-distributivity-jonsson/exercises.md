@@ -29,9 +29,9 @@ Cho $\mathcal{K}$ là một tập hữu hạn các đại số hữu hạn sao c
 ::: exercise exr:jns-bounded-size {level=2}
 Cho $N \ge 1$. Cho $\mathcal{K}$ là một lớp các đại số của cùng một ngôn ngữ, mỗi đại số có nhiều nhất $N$ phần tử, sao cho $\mathsf{V}(\mathcal{K})$ có tương đẳng phân phối.
 
-1. Chứng minh rằng mỗi siêu tích của các thành viên của $\mathcal{K}$ có nhiều nhất $N$ phần tử. Hãy dùng việc $\lVert a = b \rVert \notin \mathcal{U}$ đặt phần bù của $\lVert a = b \rVert$ vào $\mathcal{U}$.
+1. Chứng minh rằng mỗi siêu tích của các thành viên của $\mathcal{K}$ có nhiều nhất $N$ phần tử. Hãy dùng sự kiện: nếu $\lVert a = b \rVert \notin \mathcal{U}$ thì phần bù của $\lVert a = b \rVert$ nằm trong $\mathcal{U}$.
 2. Suy ra rằng mỗi thành viên bất khả quy trực tiếp con của $\mathsf{V}(\mathcal{K})$ có nhiều nhất $N$ phần tử.
-3. Cho ngôn ngữ là hữu hạn. Chứng minh rằng, sai khác một đẳng cấu, $\mathsf{V}(\mathcal{K})$ chỉ có hữu hạn thành viên bất khả quy trực tiếp con.
+3. Giả sử ngôn ngữ hữu hạn. Chứng minh rằng, sai khác một đẳng cấu, $\mathsf{V}(\mathcal{K})$ chỉ có hữu hạn thành viên bất khả quy trực tiếp con.
 :::
 
 ::: exercise exr:jns-subvariety-lattice {level=3 source=jonsson1967}

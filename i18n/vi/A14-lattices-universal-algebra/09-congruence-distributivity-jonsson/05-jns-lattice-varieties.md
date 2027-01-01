@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Các dàn lập thành một đa tạp có tương đẳng phân phối, theo @prop:jns-majority-cd. Vậy @prop:jns-finite-si áp dụng được cho mỗi đa tạp $\mathsf{V}(L)$ sinh bởi một dàn hữu hạn $L$. Mục này dùng nó để chứng minh khẳng định của @sec:jns-opening. Khẳng định đó là: $\mathsf{V}(M_3)$ và $\mathsf{V}(N_5)$ là hai đa tạp duy nhất phủ $\mathsf{V}(\mathbf{2})$ trong số các đa tạp dàn. Một *đa tạp dàn* là một đa tạp của ngôn ngữ $(\vee, \wedge)$ mà mọi thành viên của nó là dàn.
+Các dàn lập thành một đa tạp có tương đẳng phân phối, theo @prop:jns-majority-cd. Vậy @prop:jns-finite-si áp dụng được cho mỗi đa tạp $\mathsf{V}(L)$ sinh bởi một dàn hữu hạn $L$. Mục này dùng nó để chứng minh khẳng định của @sec:jns-opening. Khẳng định đó là: $\mathsf{V}(M_3)$ và $\mathsf{V}(N_5)$ là hai đa tạp duy nhất phủ $\mathsf{V}(\mathbf{2})$ trong số các đa tạp dàn. Một *đa tạp dàn* là một đa tạp của ngôn ngữ $(\vee, \wedge)$ mà mọi thành viên của nó đều là dàn.
 
 ::: lemma lem:jns-distributive-variety (Đa tạp các dàn phân phối) {lean="none: Mathlib has the class DistribLattice at commit fc4f59e577f, and this book found no statement in this form; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Lớp các dàn phân phối là đa tạp $\mathsf{V}(\mathbf{2})$.
@@ -50,7 +50,7 @@ Do đó $\mathsf{V}(M_3)$ và $\mathsf{V}(N_5)$ là hai đa tạp duy nhất ph�
 :::
 
 ::: proof
-(1) Hai đa tạp khác nhau, vì $N_5 \notin \mathsf{V}(M_3)$. Thật vậy, $N_5$ bất khả quy trực tiếp con theo @ex:jns-n5, và nó không đẳng cấu với $\mathbf{2}$ lẫn với $M_3$. Cả hai đa tạp đều chứa $\mathsf{V}(\mathbf{2})$, vì $\mathbf{2}$ là một dàn con của $M_3$ và của $N_5$. Không đa tạp nào bằng đa tạp đó, theo @lem:jns-distributive-variety, vì $M_3$ và $N_5$ không phân phối.
+(1) Hai đa tạp khác nhau, vì $N_5 \notin \mathsf{V}(M_3)$. Thật vậy, $N_5$ bất khả quy trực tiếp con theo @ex:jns-n5, và nó không đẳng cấu với $\mathbf{2}$, cũng không đẳng cấu với $M_3$. Cả hai đa tạp đều chứa $\mathsf{V}(\mathbf{2})$, vì $\mathbf{2}$ là một dàn con của $M_3$ và của $N_5$. Không đa tạp nào bằng đa tạp đó, theo @lem:jns-distributive-variety, vì $M_3$ và $N_5$ không phân phối.
 
 Cho $\mathcal{W}$ là một đa tạp với $\mathsf{V}(\mathbf{2}) \subseteq \mathcal{W} \subseteq \mathsf{V}(N_5)$. Nếu $N_5 \in \mathcal{W}$, thì $\mathcal{W} = \mathsf{V}(N_5)$. Giả sử $N_5 \notin \mathcal{W}$, và cho $L \in \mathcal{W}$. Theo @thm:alc-birkhoff-subdirect, $L$ đẳng cấu với một tích trực tiếp con của các đại số thương bất khả quy trực tiếp con của $L$. Các đại số thương này nằm trong $\mathcal{W} \subseteq \mathsf{V}(N_5)$. Không đại số thương nào đẳng cấu với $N_5$, vì một đa tạp chứa mỗi bản sao đẳng cấu của các thành viên của nó. Vậy chúng đẳng cấu với $\mathbf{2}$, và $L \in \mathsf{ISP}(\mathbf{2}) \subseteq \mathsf{V}(\mathbf{2})$. Do đó $\mathcal{W} = \mathsf{V}(\mathbf{2})$. Cùng lập luận đó, với $M_3$ thay cho $N_5$, đúng cho $\mathsf{V}(M_3)$.
 

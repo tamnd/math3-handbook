@@ -1,5 +1,5 @@
 ---
-title: "Đại số nguyên thủy và phép phân biệt"
+title: "Đại số nguyên thủy và phép toán phân biệt"
 source: content/A14-lattices-universal-algebra/09-congruence-distributivity-jonsson/08-jns-primal.md
 source_hash: "aad511c7"
 translator: agent
@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong đại số Boole có hai phần tử, mỗi phép toán trên $\{0, 1\}$ là một phép toán hạng thức. Đây là tính đầy đủ hàm. Mục này hỏi những đại số hữu hạn nào có chung tính chất này, và trả lời bằng @thm:jns-baker-pixley.
 
 ::: definition def:jns-primal (Đại số nguyên thủy) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
-Một đại số hữu hạn $A$ là một **đại số nguyên thủy** khi với mỗi $n \ge 1$, mỗi phép toán $f \colon A^n \to A$ là một phép toán hạng thức của $A$.
+Một đại số hữu hạn $A$ là một **đại số nguyên thủy** (tiếng Anh: primal algebra; ở đây “nguyên thủy” không mang nghĩa “primitive” như trong “phần tử nguyên thủy”) khi với mỗi $n \ge 1$, mỗi phép toán $f \colon A^n \to A$ là một phép toán hạng thức của $A$.
 :::
 
 Đây là định nghĩa của Burris và Sankappanavar [@burrissankappanavar1981, Chapter IV, Definition 7.2, p. 150]. Mỗi phép toán hạng thức bảo toàn mỗi đại số con của mỗi lũy thừa của $A$, theo @prop:hsp-term-preserved (3) và (4). Một tập con khác rỗng của một lũy thừa của $A$ đóng đối với các phép toán hằng thì chứa mọi bộ hằng. Vậy tính nguyên thủy là một điều kiện mạnh.
@@ -34,23 +34,23 @@ Cho $R$ là một đại số con của $A^2$ với $R \ne \Delta_A$. Nó chứa
 
 Một dàn hữu hạn $L$ có ít nhất hai phần tử thì không nguyên thủy. Thứ tự $\{(a, b) : a \le b\}$ là một dàn con của $L^2$. Lấy $u \ne v$ trong $L$; khi đó $u \wedge v < u \vee v$. Vậy thứ tự chứa $(u \wedge v, u \vee v)$, là phần tử không nằm trong $\Delta_L$, và không chứa $(u \vee v, u \wedge v)$. Theo @prop:jns-primal (2), với hạng thức đa số của @prop:jns-majority-cd, $L$ không nguyên thủy. Nói bằng lời, mỗi phép toán hạng thức của một dàn là đơn điệu, còn một phép toán đảo ngược $u \wedge v < u \vee v$ thì không đơn điệu. @exr:jns-lattice-two-clone tìm mọi phép toán hạng thức của dàn $\mathbf{2}$.
 
-Phép toán $m^A$ trong chứng minh của (3) chọn $a$ hoặc $c$ tùy theo $a = b$ hay không. Ảnh qua gương của nó có một tên riêng.
+Phép toán $m^A$ trong chứng minh của (3) chọn $a$ hoặc $c$ tùy theo $a = b$ hay không. Phép toán đối xứng với nó, đổi vai trò của hai trường hợp, có một tên riêng.
 
 ::: definition def:jns-discriminator (Hạng thức phân biệt) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
-*Phép phân biệt* trên một tập $A$ là phép toán trên $A^3$ biến $(a, b, c)$ thành $a$ nếu $a \ne b$, và thành $c$ nếu $a = b$. Một **hạng thức phân biệt** cho một đại số $A$ là một hạng thức $t \in T(\{x, y, z\})$ sao cho $t^A$ là phép phân biệt trên $A$.
+*Phép toán phân biệt* trên một tập $A$ là phép toán trên $A^3$ biến $(a, b, c)$ thành $a$ nếu $a \ne b$, và thành $c$ nếu $a = b$. Một **hạng thức phân biệt** cho một đại số $A$ là một hạng thức $t \in T(\{x, y, z\})$ sao cho $t^A$ là phép toán phân biệt trên $A$.
 :::
 
-Đây là định nghĩa của Burris và Sankappanavar [@burrissankappanavar1981, Chapter IV, Definition 9.1, p. 164]. Với $A = \mathbb{Z}/p$, hạng thức $x + (z - x)(1 - (x - y)^{p-1})$ là một hạng thức phân biệt, theo định lý nhỏ Fermat. Một đại số nguyên thủy có một hạng thức phân biệt, vì phép phân biệt là một phép toán trên $A$.
+Đây là định nghĩa của Burris và Sankappanavar [@burrissankappanavar1981, Chapter IV, Definition 9.1, p. 164]. Với $A = \mathbb{Z}/p$, hạng thức $x + (z - x)(1 - (x - y)^{p-1})$ là một hạng thức phân biệt, theo định lý nhỏ Fermat. Một đại số nguyên thủy có một hạng thức phân biệt, vì phép toán phân biệt là một phép toán trên $A$.
 
 ::: example ex:jns-discriminator (Một hạng thức phân biệt cho ta điều gì)
 Cho $A$ có một hạng thức phân biệt $t$. Khi đó $t^A(a, b, b) = a$, $t^A(a, b, a) = a$ và $t^A(a, a, b) = b$ với mọi $a, b \in A$, trong cả hai trường hợp $a = b$ và $a \ne b$. Vậy $t$ là một hạng thức Pixley cho $\{A\}$. Theo @lem:hsp-identities-preserved, nó là một hạng thức Pixley cho $\mathsf{V}(A)$, và $\mathsf{V}(A)$ là đa tạp số học theo @thm:jns-pixley.
 
-Cho $A$ cũng có ít nhất hai phần tử, và cho $\theta \ne \Delta_A$ là một tương đẳng của $A$. Lấy $(a, b) \in \theta$ với $a \ne b$, và cho $c \in A$. Theo @prop:hsp-term-preserved (2),
+Giả sử thêm rằng $A$ có ít nhất hai phần tử, và cho $\theta \ne \Delta_A$ là một tương đẳng của $A$. Lấy $(a, b) \in \theta$ với $a \ne b$, và cho $c \in A$. Theo @prop:hsp-term-preserved (2),
 $$ c = t^A(a, a, c) \mathrel{\theta} t^A(a, b, c) = a . $$
 Vậy mỗi phần tử có quan hệ với $a$, và $\theta = \nabla_A$. Do đó $A$ là đại số đơn. Mỗi đại số con $B$ của $A$ cũng có hạng thức phân biệt $t$, theo @prop:hsp-term-preserved (4). Vậy mỗi đại số con có ít nhất hai phần tử là đại số đơn.
 :::
 
-Đoạn thứ hai là phần (b) của một bổ đề của Burris và Sankappanavar [@burrissankappanavar1981, Chapter IV, Lemma 9.2, pp. 164-165]. Họ gọi một đại số hữu hạn có một hạng thức phân biệt là *tựa nguyên thủy* [@burrissankappanavar1981, Chapter IV, Definition 10.6, p. 173]. Định lý Pixley về các đại số như thế như sau; sách này phát biểu nó mà không chứng minh.
+Đoạn thứ hai là phần (b) của một bổ đề của Burris và Sankappanavar [@burrissankappanavar1981, Chapter IV, Lemma 9.2, pp. 164-165]. Họ gọi một đại số hữu hạn có một hạng thức phân biệt là *tựa nguyên thủy* (quasiprimal, khác với “nhóm tựa nguyên thủy”) [@burrissankappanavar1981, Chapter IV, Definition 10.6, p. 173]. Sau đây là định lý Pixley về các đại số này; sách này chỉ phát biểu, không chứng minh.
 
 > Một đại số hữu hạn $A$ là tựa nguyên thủy khi và chỉ khi $\mathsf{V}(A)$ là đa tạp số học và mỗi đại số con $B$ của $A$ có $|B| \ge 2$ là đại số đơn [@burrissankappanavar1981, Chapter IV, Theorem 10.7, p. 173].
 

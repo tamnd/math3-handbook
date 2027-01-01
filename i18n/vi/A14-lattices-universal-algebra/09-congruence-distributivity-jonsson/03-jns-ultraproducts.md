@@ -30,7 +30,7 @@ Cho $J, K \subseteq I$.
 
 Chứng minh của (1) chọn một phần tử của $A_i$ với mỗi $i \notin J$. Việc này cần tiên đề chọn, trừ khi ta đã biết một phần tử của $P$. Các chứng minh về sau chỉ dùng tính chất tương đẳng của $\theta_J$. Tính chất này đúng mà không cần tiên đề chọn, vì tương đẳng này là hạt nhân của ánh xạ thu hẹp vào $\prod_{i \in J} A_i$, dù ánh xạ đó có là toàn ánh hay không.
 
-Nhắc lại từ F3 rằng một bộ lọc trên $I$ là một họ $\mathcal{F}$ các tập con của $I$ với $I \in \mathcal{F}$ và $\varnothing \notin \mathcal{F}$ (@def:club-filter). Nó đóng đối với các tập lớn hơn và đối với giao của hai thành viên. Nó là một siêu lọc khi nó chứa $J$ hoặc $I \setminus J$ với mỗi $J \subseteq I$ (@def:club-ultrafilter).
+Nhắc lại từ F3 rằng một bộ lọc trên $I$ là một họ $\mathcal{F}$ các tập con của $I$ với $I \in \mathcal{F}$ và $\varnothing \notin \mathcal{F}$ (@def:club-filter). Nó đóng đối với việc lấy tập chứa một thành viên và đối với giao của hai thành viên. Nó là một siêu lọc khi nó chứa $J$ hoặc $I \setminus J$ với mỗi $J \subseteq I$ (@def:club-ultrafilter).
 
 ::: proposition prop:jns-filter-congruence (Tương đẳng của một bộ lọc) {lean="none: Mathlib has Filter.Germ at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Cho $\mathcal{F}$ là một bộ lọc trên $I$. Quan hệ
@@ -62,9 +62,9 @@ Với $n \geq 1$, cho $C_n$ là xích $\{1, \dots, n\}$ xem như một dàn, và
 Câu $\forall x \forall y\, (x \wedge y \approx x \;\text{hoặc}\; x \wedge y \approx y)$ đúng trong mỗi $C_n$. Theo định lý Łoś, nó đúng trong $C$, nên $C$ là một xích. Với $k \geq 1$, câu nói rằng “có ít nhất $k$ phần tử” đúng trong $C_n$ với mọi $n \geq k$. Đây là một tập đối hữu hạn, nên câu đó đúng trong $C$. Vậy $C$ là một xích vô hạn, và $\mathsf{P}_{\mathrm{u}}$ tạo ra các đại số không nằm trong $\mathsf{I}(\{C_n : n \geq 1\})$.
 :::
 
-Các đại số hữu hạn thì khác. Mệnh đề tiếp theo đi theo Burris và Sankappanavar [@burrissankappanavar1981, Chapter IV, Lemma 6.5, pp. 146-147], và nó không cần định lý Łoś lẫn tiên đề chọn.
+Các đại số hữu hạn thì khác. Mệnh đề tiếp theo đi theo Burris và Sankappanavar [@burrissankappanavar1981, Chapter IV, Lemma 6.5, pp. 146-147], và nó không cần cả định lý Łoś lẫn tiên đề chọn.
 
-::: proposition prop:jns-finite-ultraproduct (Siêu tích của hữu hạn đại số hữu hạn) {lean="none: Mathlib has the instance FirstOrder.Language.Ultraproduct.structure on Filter.Product at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
+::: proposition prop:jns-finite-ultraproduct (Siêu tích của một số hữu hạn đại số hữu hạn) {lean="none: Mathlib has the instance FirstOrder.Language.Ultraproduct.structure on Filter.Product at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
 Cho $\mathcal{K} = \{B_1, \dots, B_r\}$ là một tập hữu hạn các đại số hữu hạn. Khi đó mỗi thành viên của $\mathsf{P}_{\mathrm{u}}(\mathcal{K})$ đẳng cấu với ít nhất một $B_k$.
 :::
 
@@ -77,7 +77,7 @@ $d$ là một đồng cấu. Cho $f$ là một phép toán cơ bản có số ng
 
 $d$ là đơn ánh. Nếu $b \ne b'$, thì $\lVert \hat{b} = \hat{b}' \rVert \subseteq I \setminus J$, nên tập này không nằm trong $\mathcal{U}$.
 
-$d$ là toàn ánh. Cho $a \in P$. Với $b \in B$, đặt $S_b = \{ i \in J : a(i) = b \}$. Hữu hạn tập này phủ $J \in \mathcal{U}$, nên có ít nhất một $S_b$ nằm trong $\mathcal{U}$, như trên. Khi đó $\lVert a = \hat{b} \rVert \supseteq S_b$, nên $[a] = d(b)$.
+$d$ là toàn ánh. Cho $a \in P$. Với $b \in B$, đặt $S_b = \{ i \in J : a(i) = b \}$. Các tập này chỉ có hữu hạn, và chúng phủ $J \in \mathcal{U}$, nên có ít nhất một $S_b$ nằm trong $\mathcal{U}$, như trên. Khi đó $\lVert a = \hat{b} \rVert \supseteq S_b$, nên $[a] = d(b)$.
 :::
 
 Định lý Łoś cho một chứng minh thứ hai của tính toàn ánh. Một câu bậc nhất $\sigma$ nói rằng có đúng $|B|$ phần tử, và nó đúng trong $A_i$ với mọi $i \in J$. Vậy $|C| = |B|$, và đơn ánh $d$ là toàn ánh.
@@ -99,9 +99,9 @@ Khi đó có một siêu lọc $\mathcal{U}$ trên $I$ với $\mathcal{U} \subse
 ::: proof
 Nếu $\varnothing \in W$, thì $W$ là tập mọi tập con của $I$, theo (ii). Khi đó siêu lọc chính tại một điểm bất kỳ của $I$ nằm trong $W$.
 
-Cho $\varnothing \notin W$. Cho $\Phi$ là tập các bộ lọc $\mathcal{F}$ trên $I$ với $\mathcal{F} \subseteq W$, sắp thứ tự theo quan hệ bao hàm. Ta áp dụng bổ đề Zorn (@thm:cho-zorn), và bổ đề này dùng tiên đề chọn. Họ $\{I\}$ là một bộ lọc, vì $I \ne \varnothing$, và nó nằm trong $W$ theo (i). Nó là một cận trên của xích rỗng. Cho $\mathcal{C}$ là một xích khác rỗng trong $\Phi$. Hợp của nó chứa $I$, không chứa $\varnothing$, và đóng đối với các tập lớn hơn. Hai thành viên của hợp nằm trong cùng một bộ lọc của $\mathcal{C}$, nên giao của chúng nằm trong hợp. Vậy hợp là một bộ lọc bên trong $W$, tức là một cận trên của $\mathcal{C}$. Bổ đề Zorn cho một phần tử tối đại $\mathcal{F}$ của $\Phi$.
+Cho $\varnothing \notin W$. Cho $\Phi$ là tập các bộ lọc $\mathcal{F}$ trên $I$ với $\mathcal{F} \subseteq W$, sắp thứ tự theo quan hệ bao hàm. Ta áp dụng bổ đề Zorn (@thm:cho-zorn), và bổ đề này dùng tiên đề chọn. Họ $\{I\}$ là một bộ lọc, vì $I \ne \varnothing$, và nó nằm trong $W$ theo (i). Nó là một cận trên của xích rỗng. Cho $\mathcal{C}$ là một xích khác rỗng trong $\Phi$. Hợp của nó chứa $I$, không chứa $\varnothing$, và đóng đối với việc lấy tập chứa một thành viên. Hai thành viên của hợp nằm trong cùng một bộ lọc của $\mathcal{C}$, nên giao của chúng nằm trong hợp. Vậy hợp là một bộ lọc bên trong $W$, tức là một cận trên của $\mathcal{C}$. Bổ đề Zorn cho một phần tử tối đại $\mathcal{F}$ của $\Phi$.
 
-Ta chứng minh rằng $\mathcal{F}$ là một siêu lọc. Cho $J \subseteq I$. Trước hết giả sử rằng $J \cap F \in W$ với mọi $F \in \mathcal{F}$. Cho $\mathcal{G}$ là họ các tập $K \subseteq I$ sao cho $K \supseteq J \cap F$ với ít nhất một $F \in \mathcal{F}$. Khi đó $\mathcal{G} \subseteq W$ theo (ii), nên $\varnothing \notin \mathcal{G}$. Ngoài ra $I \in \mathcal{G}$, $\mathcal{G}$ đóng đối với các tập lớn hơn, và $(J \cap F) \cap (J \cap F') = J \cap (F \cap F')$ cho thấy nó đóng đối với phép giao. Vậy $\mathcal{G} \in \Phi$. Nó chứa $\mathcal{F}$, nên $\mathcal{G} = \mathcal{F}$ do tính tối đại. Do đó $J \in \mathcal{F}$, vì $J \supseteq J \cap I$. Tương tự, nếu $(I \setminus J) \cap F \in W$ với mọi $F \in \mathcal{F}$, thì $I \setminus J \in \mathcal{F}$.
+Ta chứng minh rằng $\mathcal{F}$ là một siêu lọc. Cho $J \subseteq I$. Trước hết giả sử rằng $J \cap F \in W$ với mọi $F \in \mathcal{F}$. Cho $\mathcal{G}$ là họ các tập $K \subseteq I$ sao cho $K \supseteq J \cap F$ với ít nhất một $F \in \mathcal{F}$. Khi đó $\mathcal{G} \subseteq W$ theo (ii), nên $\varnothing \notin \mathcal{G}$. Ngoài ra $I \in \mathcal{G}$, $\mathcal{G}$ đóng đối với việc lấy tập chứa một thành viên, và $(J \cap F) \cap (J \cap F') = J \cap (F \cap F')$ cho thấy nó đóng đối với phép giao. Vậy $\mathcal{G} \in \Phi$. Nó chứa $\mathcal{F}$, nên $\mathcal{G} = \mathcal{F}$ do tính tối đại. Do đó $J \in \mathcal{F}$, vì $J \supseteq J \cap I$. Tương tự, nếu $(I \setminus J) \cap F \in W$ với mọi $F \in \mathcal{F}$, thì $I \setminus J \in \mathcal{F}$.
 
 Giả sử không trường hợp nào đúng. Khi đó có $F_1, F_2 \in \mathcal{F}$ với $J \cap F_1 \notin W$ và $(I \setminus J) \cap F_2 \notin W$. Đặt $F = F_1 \cap F_2 \in \mathcal{F} \subseteq W$. Khi đó $F = (J \cap F) \cup ((I \setminus J) \cap F)$, nên (iii) đặt $J \cap F$ hoặc $(I \setminus J) \cap F$ vào $W$. Theo (ii), $J \cap F_1$ hoặc $(I \setminus J) \cap F_2$ nằm trong $W$, mâu thuẫn.
 :::

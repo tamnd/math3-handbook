@@ -55,14 +55,14 @@ Vậy $m$ là một hạng thức đa số.
 
 Pixley chứng minh định lý này năm 1963 [@pixley1963]; sách này đã không mở bài báo đó. Burris và Sankappanavar chứng minh định lý theo một con đường hơi khác [@burrissankappanavar1981, Chapter II, Theorem 12.5, p. 80]. Họ chọn xích sao cho phần tử ở giữa của nó là một hạng thức đa số $M$. Sau đó họ dùng $p(x, M, z)$ với một hạng thức Mal'cev $p$, như trong @exr:jns-pixley-from-two. Họ cũng cho một hạng thức Pixley cho các đại số Heyting, nên các đại số này cũng lập thành một đa tạp số học [@burrissankappanavar1981, Chapter II, §12, Examples, p. 80]. @exr:jns-pixley-from-two xây dựng trực tiếp một hạng thức Pixley từ một hạng thức Mal'cev và một hạng thức đa số.
 
-Định lý phần dư Trung Hoa cho các số nguyên cho điều kiện tiếp theo tên của nó. Với một đại số $A$, *điều kiện phần dư Trung Hoa* đòi hỏi như sau. Cho $n \ge 1$, cho $\varphi_1, \dots, \varphi_n \in \operatorname{Con} A$, và cho $a_1, \dots, a_n \in A$ với
+Điều kiện tiếp theo mang tên định lý phần dư Trung Hoa cho các số nguyên. Với một đại số $A$, *điều kiện phần dư Trung Hoa* đòi hỏi như sau. Cho $n \ge 1$, cho $\varphi_1, \dots, \varphi_n \in \operatorname{Con} A$, và cho $a_1, \dots, a_n \in A$ với
 $$ (a_i, a_j) \in \varphi_i \vee \varphi_j \qquad (1 \le i, j \le n) . $$ {#eq:jns-crt-hyp}
-Khi đó có ít nhất một $a \in A$ với $(a, a_i) \in \varphi_i$ với $i = 1, \dots, n$. Một phần tử $a$ như thế chỉ có thể tồn tại khi @eq:jns-crt-hyp đúng: $a_i \mathrel{\varphi_i} a \mathrel{\varphi_j} a_j$ cho $(a_i, a_j) \in \varphi_i \vee \varphi_j$.
+Khi đó có ít nhất một $a \in A$ sao cho $(a, a_i) \in \varphi_i$ với $i = 1, \dots, n$. Một phần tử $a$ như thế chỉ có thể tồn tại khi @eq:jns-crt-hyp đúng: $a_i \mathrel{\varphi_i} a \mathrel{\varphi_j} a_j$ cho $(a_i, a_j) \in \varphi_i \vee \varphi_j$.
 
 @fig:jns-crt cho thấy trường hợp $n = 3$.
 
 ::: figure fig:jns-crt {fig=a14-jns-crt width=0.6}
-Điều kiện phần dư Trung Hoa với $n = 3$. Mỗi hai điểm trong các điểm $a_1$, $a_2$, $a_3$ có quan hệ với nhau theo hội $\varphi_i \vee \varphi_j$ ghi trên cạnh nằm giữa chúng. Một nghiệm $a$ ở tâm có quan hệ với mỗi $a_i$ theo $\varphi_i$.
+Điều kiện phần dư Trung Hoa với $n = 3$. Hai điểm bất kỳ trong ba điểm $a_1$, $a_2$, $a_3$ có quan hệ với nhau theo hội $\varphi_i \vee \varphi_j$ ghi trên cạnh nằm giữa chúng. Một nghiệm $a$ ở tâm có quan hệ với mỗi $a_i$ theo $\varphi_i$.
 :::
 
 ::: proposition prop:jns-crt (Điều kiện phần dư Trung Hoa) {lean="none: this book found no form for general algebras at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
@@ -72,7 +72,7 @@ Một đại số là số học khi và chỉ khi nó thỏa mãn điều kiệ
 ::: proof
 Cho $A$ là số học, và cho $\varphi_i$ và $a_i$ thỏa mãn @eq:jns-crt-hyp. Ta dùng quy nạp theo $n$. Với $n = 1$, lấy $a = a_1$. Với $n = 2$, $(a_1, a_2) \in \varphi_1 \vee \varphi_2 = \varphi_1 \circ \varphi_2$ theo @prop:mlc-join. Vậy có ít nhất một $a$ với $a_1 \mathrel{\varphi_1} a \mathrel{\varphi_2} a_2$.
 
-Cho $n \ge 2$, và cho khẳng định đúng với $n$. Cho $\varphi_1, \dots, \varphi_{n+1}$ và $a_1, \dots, a_{n+1}$ thỏa mãn @eq:jns-crt-hyp. Theo khẳng định với $n$, có ít nhất một $b$ với $b \mathrel{\varphi_i} a_i$ với $i \le n$. Đặt $\varphi = \varphi_1 \cap \dots \cap \varphi_n$. Luật phân phối thứ hai đúng trong $\operatorname{Con} A$ theo @prop:mdi-distributive-dual, và quy nạp theo $n$ mở rộng nó thành
+Cho $n \ge 2$, và cho khẳng định đúng với $n$. Cho $\varphi_1, \dots, \varphi_{n+1}$ và $a_1, \dots, a_{n+1}$ thỏa mãn @eq:jns-crt-hyp. Theo khẳng định với $n$, có ít nhất một $b$ sao cho $b \mathrel{\varphi_i} a_i$ với $i \le n$. Đặt $\varphi = \varphi_1 \cap \dots \cap \varphi_n$. Luật phân phối thứ hai đúng trong $\operatorname{Con} A$ theo @prop:mdi-distributive-dual, và quy nạp theo $n$ mở rộng nó thành
 $$ \varphi \vee \varphi_{n+1} = (\varphi_1 \vee \varphi_{n+1}) \cap \dots \cap (\varphi_n \vee \varphi_{n+1}) . $$
 Với $i \le n$, ta có $b \mathrel{\varphi_i} a_i$ và $(a_i, a_{n+1}) \in \varphi_i \vee \varphi_{n+1}$, nên $(b, a_{n+1}) \in \varphi_i \vee \varphi_{n+1}$. Do đó $(b, a_{n+1}) \in \varphi \vee \varphi_{n+1} = \varphi \circ \varphi_{n+1}$. Vậy có ít nhất một $a$ với $b \mathrel{\varphi} a \mathrel{\varphi_{n+1}} a_{n+1}$. Khi đó $a \mathrel{\varphi_i} b \mathrel{\varphi_i} a_i$ với mỗi $i \le n$, và $a$ là phần tử ta cần.
 
