@@ -5,11 +5,11 @@ title: The Poisson equation
 Let $\pi$ be the invariant probability of $P$ and let $f$ be a function with $\pi(|f|) < \infty$. The error of the chain average is $\frac1n \sum_{k<n} f(X_k) - \pi(f)$. A central limit theorem for it needs more than a rate for $P^n(x, \cdot)$, since the terms $f(X_k)$ are dependent. The Poisson equation turns the sum into a martingale plus two boundary terms, and Section 8.8 applies a martingale central limit theorem to it.
 
 ::: definition def:drmc-poisson-equation (Poisson equation of a chain) {lean="none: not in Mathlib; Mathlib has no Poisson equation for a kernel"}
-Let $f$ be measurable with $\pi(|f|) < \infty$ and write $\bar f = f - \pi(f)$. A measurable function $g$ with $P|g| < \infty$ on $E$ solves the **Poisson equation** for $f$ if
+Let $f$ be measurable with $\pi(|f|) < \infty$ and write $\bar f = f - \pi(f)$. A measurable function $g$ with $P|g| < \infty$ on $E$ solves the **Poisson equation of a chain** for $f$ if
 $$ g - Pg = \bar f . $$ {#eq:drmc-poisson}
 :::
 
-This is the [[poisson-equation-chain|Poisson equation of a chain]]. If $P^n \bar f \to 0$ fast enough, the series $g = \sum_{n \ge 0} P^n \bar f$ is a candidate: formally $g - Pg = \sum_{n \ge 0} P^n \bar f - \sum_{n \ge 1} P^n \bar f = \bar f$. In words, $g(x) = \sum_{n \ge 0} \mathbb{E}_x[\bar f(X_n)]$ is the total excess of $f$ that the chain collects from $x$ before it forgets its start. The next result makes the formal step exact. Its hypotheses hold for random walk Metropolis under @thm:drmc-rwm-geometric.
+The name comes from the Poisson equation $-\Delta u = f$ of analysis, with $I - P$ in place of $-\Delta$. If $P^n \bar f \to 0$ fast enough, the series $g = \sum_{n \ge 0} P^n \bar f$ is a candidate: formally $g - Pg = \sum_{n \ge 0} P^n \bar f - \sum_{n \ge 1} P^n \bar f = \bar f$. In words, $g(x) = \sum_{n \ge 0} \mathbb{E}_x[\bar f(X_n)]$ is the total excess of $f$ that the chain collects from $x$ before it forgets its start. The next result makes the formal step exact. Its hypotheses hold for random walk Metropolis under @thm:drmc-rwm-geometric.
 
 ::: proposition prop:drmc-poisson-solution (Solution of the Poisson equation) {lean="none: not in Mathlib; stated for a kernel in the planned Math3/C13/Ch08Drift.lean"}
 Let $P$ satisfy the geometric drift condition with $V$, $\gamma \in (0, 1)$ and $K > 0$, and let every level set $\{V \le R\}$, $R > 0$, be $(m_R, \varepsilon_R, \nu_R)$-small for some $m_R \ge 1$, $\varepsilon_R > 0$ and $\nu_R$. Let $\pi$ be the invariant probability, let $0 < \theta \le 1$, and let $f$ be measurable with $|f| \le c(1 + V^\theta)$ for a constant $c \ge 0$.

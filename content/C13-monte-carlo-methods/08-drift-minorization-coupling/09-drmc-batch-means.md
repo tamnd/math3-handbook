@@ -34,7 +34,7 @@ For AR(1) with $\rho = 0.9$ and $f(x) = x$, $\gamma_k = \rho^k$, so $\sigma^2_\i
 | $3000$ | $19.07$ $(0.24)$ | $1.06$ | $18.94$ | $1.47$ |
 | $10000$ | $19.17$ $(0.63)$ | $2.80$ | $18.98$ | $2.69$ |
 
-For $b \ge 100$ the bias expansion fits within two standard errors, although AR(1) is not uniformly ergodic. For $b = 30$ it is low by $0.27$, about nine standard errors, so the next term of the expansion still matters there. The standard deviations agree roughly; the worst case is $b = 3000$, and a standard deviation from $20$ runs is itself uncertain. For $b = 10$ the bias is far larger than $\Gamma/b$ predicts, and the estimate is useless. The rule $b = \lfloor n^{1/2} \rfloor = 1000$ is close to the value $b^* = (\Gamma^2 n/\sigma^4_\infty)^{1/3} = 448$ that minimizes the approximate mean square error.
+@fig:drmc-batch-means plots the table. For $b \ge 100$ the bias expansion fits within two standard errors, although AR(1) is not uniformly ergodic. For $b = 30$ it is low by $0.27$, about nine standard errors. The standard deviations agree roughly; the worst case is $b = 3000$, and a standard deviation from $20$ runs is itself uncertain. For $b = 10$ the bias is far larger than $\Gamma/b$ predicts, and the estimate is useless. The rule $b = \lfloor n^{1/2} \rfloor = 1000$ is close to the value $b^* = (\Gamma^2 n/\sigma^4_\infty)^{1/3} = 448$ that minimizes the approximate mean square error.
 
 ::: figure fig:drmc-batch-means {fig=c13-drmc-batch-means width=0.85}
 Batch means estimates of $\sigma^2_\infty = 19$ for AR(1) with $\rho = 0.9$ and $n = 10^6$, against the batch size $b$ on a log scale. Dots: the mean of $20$ runs, with bars of two standard deviations of one run. Dashed: the bias expansion $19 - 180/b$. Dotted: the true value $19$.
@@ -49,7 +49,7 @@ A coupling of two chains with the kernel $P$ is a pair $(X_n, X'_n)$ on one prob
 Under a drift condition the same coin is available only when both copies lie in $C = \{V \le R\}$. The drift for $V(x) + V(y)$ brings the pair back to $C \times C$ at a geometric rate, as in Case A of the proof of @thm:drmc-harris-contraction. Each visit is a chance to meet. Rosenthal made this quantitative [@rosenthal1995, Theorem 12]. Let $V$ satisfy @eq:drmc-drift, and let $P(x, \cdot) \ge \varepsilon Q$ on $\{V \le d\}$ for a probability $Q$, with $d > 2K/(1 - \gamma)$. Then for $0 < r < 1$ and the initial law $\mu$,
 $$ \begin{aligned} d_{TV}\bigl( \mu P^k, \pi \bigr) \le (1 - \varepsilon)^{rk} + \bigl( \alpha^{-(1-r)} A^r \bigr)^k \Bigl( 1 + \frac{K}{1 - \gamma} + \mu(V) \Bigr) , \quad \alpha^{-1} = \frac{1 + 2K + \gamma d}{1 + d} , \ A = 1 + 2(\gamma d + K) . \end{aligned} $$
 
-Couplings also remove the bias of a finite run. Run two copies, one a step behind the other, with a coupling that makes them meet at a random time and stay together after it. A telescoping sum of the differences between the copies then corrects the average of a short run, and the result has the mean $\pi(f)$ exactly. Many such runs can go in parallel. This is a topic of current research, and this chapter gives no theorem on it.
+Couplings also remove the bias of a finite run. Run two copies, one a step behind the other, with a coupling that makes them meet at a random time and stay together after it. A telescoping sum of the differences between the copies then corrects the average of a short run, and the result has the mean $\pi(f)$ exactly. This chapter gives no theorem on it.
 
 ::: check chk:drmc-batch-means
 

@@ -2,7 +2,11 @@
 title: "Convergence: drift, minorization and coupling"
 ---
 
-Chapters 6 and 7 built chains whose laws converge to a target $\pi$. This chapter asks how fast they converge, and how large the error of a chain average is. One function $V$ that decreases on average under the chain, with a minorization on a level set of $V$, answers both questions. Harris's theorem turns the two conditions into a contraction with explicit constants. The Poisson equation and a central limit theorem for martingales then give the central limit theorem for chain averages, the milestone of this volume.
+Chapters 6 and 7 built chains whose laws converge to a target $\pi$. This chapter asks how fast they converge, and how large the error of a chain average is. One function $V$ that decreases on average under the chain, with a minorization on a level set of $V$, answers both questions. Harris's theorem turns the two conditions into a contraction with explicit constants. The Poisson equation and a central limit theorem for martingales then give the central limit theorem for chain averages, the milestone of this volume. @fig:drmc-opening shows one sampler that converges fast on a normal target and slowly on a Cauchy target.
+
+::: figure fig:drmc-opening {fig=c13-drmc-opening width=0.9}
+The binned distance $\hat d_n$ of @sec:drmc-opening after $n$ steps of random walk Metropolis from $x_0 = 3$, for the normal target (circles) and the Cauchy target (squares), on a logarithmic scale. The dashed line is the floor $0.0173$ of the estimate. The normal curve falls along a straight line until it meets the floor.
+:::
 
 ## Goals
 

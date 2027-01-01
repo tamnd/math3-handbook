@@ -8745,6 +8745,8 @@ symbols:
     concept: blocked-algorithm
     volume: C3
     local:
+      - scope: C13/08-drift-minorization-coupling
+        meaning: 'the batch size'
       - scope: C4/11-stochastic-gradient
         meaning: 'the size of a mini-batch'
       - scope: P4/02-countable-chains
@@ -13180,6 +13182,9 @@ symbols:
     meaning: the mean with exponential weights of the squares of the gradients in Adam
     concept: adam-method
     volume: C4
+    local:
+      - scope: C13/08-drift-minorization-coupling
+        meaning: 'the conditional variance of a martingale difference'
   - latex: '\beta_1'
     meaning: the weight of the mean of the gradients in Adam
     concept: adam-method
@@ -15881,6 +15886,8 @@ symbols:
     meaning: the probability of a step from dry to wet
     volume: P4
     local:
+      - scope: C13/08-drift-minorization-coupling
+        meaning: 'the number of batches'
       - scope: P4/06-chains-queues
         meaning: 'the offered load \lambda/\mu'
       - scope: N9/02-transport-characteristics
@@ -15955,6 +15962,8 @@ symbols:
     meaning: the function whose stationary mean a drift condition bounds
     volume: P4
     local:
+      - scope: C13/08-drift-minorization-coupling
+        meaning: 'the solution of the Poisson equation'
       - scope: P8
         meaning: a standard Gaussian variable, or a standard Gaussian vector in R^n
       - scope: C8/07-hamiltonian-mechanics
@@ -17152,6 +17161,8 @@ symbols:
     meaning: the mean of a function over the time
     volume: C8
     local:
+      - scope: C13/08-drift-minorization-coupling
+        meaning: 'the centred function $f - \pi(f)$'
       - scope: T5/03-hensels-lemma
         meaning: the reduction of a polynomial f over a valuation ring modulo the maximal ideal
   - latex: '\bar g'
@@ -25340,6 +25351,14 @@ symbols:
   - latex: '\hat\sigma^2_{BM}'
     meaning: 'the batch means estimator of the asymptotic variance'
     concept: batch-means-estimator
+    volume: C13
+  - latex: '\bar\alpha'
+    meaning: 'the contraction constant'
+    concept: geometric-ergodicity
+    volume: C13
+  - latex: '\sigma^2_\infty(f)'
+    meaning: 'the asymptotic variance of a chain average'
+    concept: asymptotic-variance-chain
     volume: C13
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
