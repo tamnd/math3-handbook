@@ -2,7 +2,7 @@
 title: The Herbrand quotient
 ---
 
-For a cyclic group the Tate groups of a module are two groups, $\widehat{H}^0$ and $\widehat{H}^1$. Their orders are often hard to find one at a time. The quotient of the two orders is easier: it is multiplicative in exact sequences, it is $1$ for finite modules, and for a lattice it depends only on the real representation. Class field theory uses it for the units and for the ideles, in Chapter 7.
+For a cyclic group the Tate groups of a module are two groups, $\widehat{H}^0$ and $\widehat{H}^1$. The quotient of the two orders is easier. It is multiplicative in exact sequences and $1$ for finite modules, and for a lattice it depends only on the real representation. Class field theory uses it for the units and for the ideles, in Chapter 7.
 
 In this section $G$ is cyclic of order $n$ with generator $\sigma$, and $N = N_G$. The letter $h$ denotes the Herbrand quotient, not an element of a subgroup.
 
@@ -55,7 +55,7 @@ If $M$ is finitely generated as an abelian group, then $h(M)$ is defined. Indeed
 
 ## Lattices
 
-A **lattice** for $G$ is a $G$-module that is free of finite rank as an abelian group. For a lattice $M$ we write $M_{\mathbb{Q}} = M \otimes \mathbb{Q}$ and $M_{\mathbb{R}} = M \otimes \mathbb{R}$. After a choice of a basis, $M = \mathbb{Z}^r$, and $\sigma$ acts by an invertible integer matrix $A$.
+A *lattice* for $G$ is a $G$-module that is free of finite rank as an abelian group. For a lattice $M$ we write $M_{\mathbb{Q}} = M \otimes \mathbb{Q}$ and $M_{\mathbb{R}} = M \otimes \mathbb{R}$. After a choice of a basis, $M = \mathbb{Z}^r$, and $\sigma$ acts by an invertible integer matrix $A$.
 
 ::: theorem thm:tcoh-herbrand-lattice (The Herbrand quotient of a lattice) {lean="none: Mathlib has no Herbrand quotient"}
 Let $M$ and $M'$ be lattices for $G$ such that $M_{\mathbb{R}} \cong M'_{\mathbb{R}}$ as $\mathbb{R}[G]$-modules. Then $h(M) = h(M')$.
@@ -69,19 +69,13 @@ The plan in four lines:
 3. So it is not $0$ at a rational point, and this point gives a $G$-linear isomorphism $\varphi\colon M_{\mathbb{Q}} \to M'_{\mathbb{Q}}$.
 4. An integer multiple of $\varphi$ maps $M$ into $M'$ with finite cokernel, and @cor:tcoh-herbrand-finite-index finishes.
 
-*Step 1.* Choose bases, so $M = \mathbb{Z}^r$ and $M' = \mathbb{Z}^{s}$, with the integer matrices $A$ and $B$ of $\sigma$. Since $M_{\mathbb{R}} \cong M'_{\mathbb{R}}$, we have $r = s$. A linear map given by an $r \times r$ matrix $Y$ is $G$-linear exactly when $YA = BY$, since $\sigma$ generates $G$. This is a system of $r^2$ homogeneous linear equations in the entries of $Y$, with integer coefficients. Bring it to reduced row echelon form by Gaussian elimination over $\mathbb{Q}$. The same form is valid over $\mathbb{R}$, since the operations are the same. Setting one free variable to $1$ and the others to $0$ gives a solution for each free variable. These solutions $Y_1, \dots, Y_d$ have rational entries, and they form a basis of the solutions over $\mathbb{Q}$ and also over $\mathbb{R}$.
+*Step 1.* Choose bases, so $M = \mathbb{Z}^r$ and $M' = \mathbb{Z}^{s}$, with the integer matrices $A$ and $B$ of $\sigma$. Since $M_{\mathbb{R}} \cong M'_{\mathbb{R}}$, we have $r = s$. A linear map given by an $r \times r$ matrix $Y$ is $G$-linear exactly when $YA = BY$, since $\sigma$ generates $G$. This is a system of $r^2$ homogeneous linear equations in the entries of $Y$, with integer coefficients. Gaussian elimination over $\mathbb{Q}$ gives one solution for each free variable, and the same steps work over $\mathbb{R}$. These solutions $Y_1, \dots, Y_d$ have rational entries, and they form a basis of the solutions over $\mathbb{Q}$ and also over $\mathbb{R}$.
 
 *Step 2.* Let $D(t_1, \dots, t_d) = \det(t_1Y_1 + \dots + t_dY_d)$, a polynomial with rational coefficients. An isomorphism $M_{\mathbb{R}} \to M'_{\mathbb{R}}$ of $\mathbb{R}[G]$-modules has a matrix $\sum_i a_iY_i$ with $a \in \mathbb{R}^d$ by Step 1, and $D(a) \neq 0$. So $D$ is not the zero polynomial.
 
 *Step 3.* By @lem:tcoh-nonzero-value with the infinite field $\mathbb{Q}$ there is $b \in \mathbb{Q}^d$ with $D(b) \neq 0$. So $Y = \sum_i b_iY_i$ is an invertible rational matrix with $YA = BY$.
 
 *Step 4.* Choose an integer $m \geq 1$ such that $mY$ has integer entries. Then $\varphi = mY$ maps $\mathbb{Z}^r$ into $\mathbb{Z}^r$, it is $G$-linear, and $\det\varphi \neq 0$. So $\varphi\colon M \to M'$ is injective. By @thm:fab-smith its cokernel is a sum of groups $\mathbb{Z}/d_i$ with $d_1 \cdots d_r = \lvert \det\varphi \rvert \neq 0$, so it is finite. By @cor:tcoh-herbrand-finite-index, $h(M) = h(M')$.
-:::
-
-The proof uses no characters of $G$. It only uses that a rational linear system has a rational basis of real solutions, and that a nonzero polynomial has a nonzero rational value.
-
-::: pitfall pit:tcoh-herbrand-real (The real representation must agree)
-The ranks alone do not decide $h$. For $n = 2$ the lattices $\mathbb{Z}$ and $\mathbb{Z}^-$ both have rank $1$, but $h(\mathbb{Z}) = 2$ and $h(\mathbb{Z}^-) = 1/2$. Here $\sigma$ acts on $\mathbb{R}$ as $1$ and on $\mathbb{R}^-$ as $-1$, so the real modules are not isomorphic.
 :::
 
 ## Units of quadratic rings
@@ -100,10 +94,10 @@ Let $E = \mathbb{Z}[\sqrt 2]^\times$, with $\sigma(\sqrt 2) = -\sqrt 2$. By @pro
 1. $NE$ consists of the norms $(-1)^k$, so $NE = \{\pm 1\} = E^G$, and $\widehat{H}^0(G, E) = 0$.
 2. $\ker N$ consists of the units $\pm\varepsilon^{2k}$. The quotient $\sigma(u)/u$ for $u = \pm\varepsilon^k$ is $(-1)^k\varepsilon^{-2k}$, so $(\sigma - 1)E$ is generated by $-\varepsilon^{-2}$. It has index $2$ in $\ker N$, so $\widehat{H}^1(G, E) \cong \mathbb{Z}/2$.
 
-So $h(E) = 1/2$. The lattice argument gives the same value without these computations: $E/\{\pm 1\}$ is free of rank $1$, with $\sigma$ acting as $-1$, so $h(E) = h(\{\pm 1\})\, h(\mathbb{Z}^-) = 1 \cdot 1/2$ by @prop:tcoh-herbrand-exact.
+So $h(E) = 1/2$.
 :::
 
-The program of Section 9 confirms both values, and it gives $h = 1/2$ also for $\mathbb{Z}[\sqrt 3]^\times$. @exr:tcoh-real-quadratic-units treats all real quadratic fields.
+@exr:tcoh-real-quadratic-units treats all real quadratic fields.
 
 ::: check chk:tcoh-herbrand
 1. Let $n = p$ be prime. Use @prop:tcoh-herbrand-exact with $0 \to I_G \to \mathbb{Z}[G] \to \mathbb{Z} \to 0$ to find $h(I_G)$.

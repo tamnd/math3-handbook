@@ -11,7 +11,7 @@ $$ I_GM = (\sigma - 1)M \quad \text{for every } G\text{-module } M . $$ {#eq:tco
 Let $M$ be a $G$-module.
 
 1. For every $q \in \mathbb{Z}$,
-$$ \widehat{H}^{q}(G, M) \cong M^G/NM \quad (q \text{ even}) , \qquad \widehat{H}^{q}(G, M) \cong \ker(N)/(\sigma - 1)M \quad (q \text{ odd}) . $$ {#eq:tcoh-periodic}
+$$ \begin{aligned} \widehat{H}^{q}(G, M) &\cong M^G/NM && (q \text{ even}) , \\ \widehat{H}^{q}(G, M) &\cong \ker(N)/(\sigma - 1)M && (q \text{ odd}) . \end{aligned} $$ {#eq:tcoh-periodic}
 In the degrees $0$ and $-1$ these are the identifications of @prop:tcoh-agree.
 2. There are isomorphisms $\widehat{H}^q(G, M) \cong \widehat{H}^{q+2}(G, M)$ for all $q$, natural in $M$ and commuting with the connecting maps.
 3. An exact sequence $0 \to A \to B \to C \to 0$ of $G$-modules gives an exact hexagon
@@ -27,7 +27,7 @@ where $\sigma - 1$ starts in the even degrees. In an even degree the cohomology 
 
 We compare with the standard resolution $X(P)$ for the bar resolution $P$, where $P_0 = \mathbb{Z}[G]$ with the basis $[\,]$ and $\varepsilon([\,]) = 1$. Under $\mathbb{Z}[G]^* \cong \mathbb{Z}[G]$ of @eq:tcoh-dual-basis the element $\varepsilon = \sum_g e_g^*$ becomes $N$. So the joints $P_0 \to \mathbb{Z} \to P_0^*$ and $X_0 \to \mathbb{Z} \to X_{-1}$ agree, and we may take $\Phi_0$ and $\Phi_{-1}$ to be the identity in the proof of @prop:tcoh-independent. The step of the proof of @thm:resl-comparison (@fig:resl-lift) extends $\Phi_0$ to the left half, and its dual extends $\Phi_{-1}$ to the right half. In degree $0$, the cocycle $m \in M^G$ of $X^{\mathrm{per}}$ is the map $x \mapsto xm = \varepsilon(x)m$, which is $j(m)$. In degree $-1$, the cocycle $m \in \ker N$ is the map $f$ with $f(e_1^*) = m$, which is $\Psi(1 \otimes m)$ by @lem:tcoh-dual-tensor, and $(\varepsilon \otimes 1)(1 \otimes m) = m$. With @eq:tcoh-cyclic-ig this gives the last claim of part 1.
 
-*Part 2.* The complex $\operatorname{Hom}_G(X^{\mathrm{per}}, M)$ does not change when all degrees are moved by $2$. This shift is an isomorphism of complexes. It is natural in $M$, so for a short exact sequence it is an isomorphism of short exact sequences of complexes, and @prop:lexh-natural shows that it commutes with the connecting maps.
+*Part 2.* The complex $\operatorname{Hom}_G(X^{\mathrm{per}}, M)$ does not change when all degrees are moved by $2$. This shift is an isomorphism of complexes. It is natural in $M$, so it is an isomorphism of short exact sequences of complexes. So @prop:lexh-natural shows that it commutes with the connecting maps.
 
 *Part 3.* Take the part of @thm:tcoh-long-exact from $\widehat{H}^0(G, A)$ to $\widehat{H}^2(G, A)$, and replace $\widehat{H}^2(G, A)$ by $\widehat{H}^0(G, A)$ with part 2.
 :::
@@ -39,11 +39,11 @@ The exact hexagon @eq:tcoh-hexagon for $A = \mathbb{Z}$, $B = \mathbb{Z}[G]$ and
 :::
 
 ::: example ex:tcoh-cx-all (The multiplicative group of the complex numbers)
-Let $G = \{1, c\}$ be the Galois group of $\mathbb{C}/\mathbb{R}$, with complex conjugation $c$. By @ex:tcoh-low-examples, $\widehat{H}^0(G, \mathbb{C}^\times) = \mathbb{R}^\times/\mathbb{R}_{>0}$ has order $2$. In degree $1$ the kernel of $N(z) = z\bar z$ is the unit circle. Each $w$ with $\lvert w \rvert = 1$ has the form $w = \bar z/z$: take $z$ with $z^2 = w^{-1}$, so $\bar z = z^{-1}$ and $\bar z/z = z^{-2} = w$. So $\widehat{H}^1(G, \mathbb{C}^\times) = 0$, as @thm:grco-hilbert-90 also says. By part 2, $\widehat{H}^q(G, \mathbb{C}^\times)$ has order $2$ for even $q$ and is $0$ for odd $q$. For the additive group, $\widehat{H}^q(G, \mathbb{C}) = 0$ for all $q$ by @cor:tcoh-additive.
+Let $G = \{1, c\}$ be the Galois group of $\mathbb{C}/\mathbb{R}$. By @ex:tcoh-low-examples, $\widehat{H}^0(G, \mathbb{C}^\times)$ has order $2$ and $\widehat{H}^{-1}(G, \mathbb{C}^\times) = 0$. So by part 2, $\widehat{H}^q(G, \mathbb{C}^\times)$ has order $2$ for even $q$ and is $0$ for odd $q$. In degree $1$ this is @thm:grco-hilbert-90.
 :::
 
 ::: pitfall pit:tcoh-periodic-cyclic (Periodicity needs a cyclic group)
-Part 2 fails for other groups. For $G = (\mathbb{Z}/2)^2$ the program of Section 9 gives $\widehat{H}^0(G, \mathbb{Z}) = \mathbb{Z}/4$ and $\widehat{H}^2(G, \mathbb{Z}) \cong (\mathbb{Z}/2)^2$. Also, the isomorphism of part 2 comes from the complex $X^{\mathrm{per}}$, which depends on $\sigma$. Chapter 2 shows that it is the cup product with a generator of $\widehat{H}^2(G, \mathbb{Z})$.
+Part 2 fails for other groups. For $G = (\mathbb{Z}/2)^2$ the program of Section 9 gives $\widehat{H}^0(G, \mathbb{Z}) = \mathbb{Z}/4$ and $\widehat{H}^2(G, \mathbb{Z}) \cong (\mathbb{Z}/2)^2$. Chapter 2 shows that the isomorphism of part 2 is the cup product with a generator of $\widehat{H}^2(G, \mathbb{Z})$.
 :::
 
 ::: check chk:tcoh-cyclic

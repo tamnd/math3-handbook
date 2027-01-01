@@ -2,7 +2,7 @@
 title: One sequence in place of two
 ---
 
-The norm from $\mathbb{C}$ to $\mathbb{R}$ is $N(z) = z\bar z = \lvert z \rvert^2$. Its values on $\mathbb{C}^\times$ are exactly the positive real numbers. So the quotient $\mathbb{R}^\times/N(\mathbb{C}^\times)$ has two elements, the classes of $1$ and $-1$. Class field theory says that this group of two elements is the Galois group of $\mathbb{C}/\mathbb{R}$, and that the same is true for every finite abelian extension of a local field. The first step is to see such a quotient as a cohomology group.
+The norm from $\mathbb{C}$ to $\mathbb{R}$ is $N(z) = z\bar z = \lvert z \rvert^2$. Its values on $\mathbb{C}^\times$ are exactly the positive real numbers. So the quotient $\mathbb{R}^\times/N(\mathbb{C}^\times)$ has two elements, the classes of $1$ and $-1$. Class field theory says that this group is the Galois group of $\mathbb{C}/\mathbb{R}$. The same holds for every finite abelian extension of a local field. The first step is to see such a quotient as a cohomology group.
 
 Let $G = \{1, \tau\}$ be the Galois group, with $\tau$ the complex conjugation. Then $G$ acts on the module $M = \mathbb{C}^\times$, and the invariants are $M^G = \mathbb{R}^\times$. The norm is $z \mapsto z \cdot \tau(z)$, the product over the group. In the additive notation of modules it is the action of the element
 $$ N_G = \sum_{g \in G} g \in \mathbb{Z}[G] . $$ {#eq:tcoh-norm-element}
@@ -19,10 +19,10 @@ Let $G = \{1, \tau\}$, and let $\mathbb{Z}^-$ be $\mathbb{Z}$ with $\tau$ acting
 $$ 0 \to \mathbb{Z} \to \mathbb{Z}[G] \to \mathbb{Z}^- \to 0 , $$ {#eq:tcoh-opening-sequence}
 since $\tau$ acts on $\mathbb{Z}[G]/\mathbb{Z}N_G$ as $-1$. The coinvariants are $\mathbb{Z}$, $\mathbb{Z}$ and $\mathbb{Z}/2$, and the maps between them are multiplication by $2$ and the projection. The invariants are $\mathbb{Z}$, $\mathbb{Z}N_G$ and $0$. The three norm maps are multiplication by $2$ on $\mathbb{Z}$, the isomorphism $\mathbb{Z} \to \mathbb{Z}N_G$ with $1 \mapsto N_G$, and the zero map from $\mathbb{Z}/2$ to $0$.
 
-So the kernels of the norm maps are $0$, $0$ and $\mathbb{Z}/2$, and the cokernels are $\mathbb{Z}/2$, $0$ and $0$. The kernel of the third map is the group of two elements of $\mathbb{Z}^-$, and the cokernel of the first map is the group of two elements of $\mathbb{Z}$. A sequence that joins the two long sequences must have an isomorphism from the first of these groups to the second. It is a map from a kernel to a cokernel, as in the snake lemma.
+So the kernels of the norm maps are $0$, $0$ and $\mathbb{Z}/2$, and the cokernels are $\mathbb{Z}/2$, $0$ and $0$. A sequence that joins the two long sequences must have an isomorphism from the first of these groups to the second. It is a map from a kernel to a cokernel, as in the snake lemma.
 :::
 
-The answer is yes, and the next section does it by hand in the degrees $-1$ and $0$. In Section 3 we build complexes that give all degrees at once. The main tool is a resolution of $\mathbb{Z}$ that is infinite in both directions, with the norm in the middle (@fig:tcoh-complete). Then the later sections compute with the new groups. A module $\mathbb{Z}[G] \otimes A$ has no cohomology in any degree. We use this to shift degrees. For a cyclic group the groups repeat with period $2$, and the example above already shows the pattern.
+The answer is yes. Section 2 does it by hand in the degrees $-1$ and $0$. Section 3 gives all degrees at once, with a resolution of $\mathbb{Z}$ that is infinite in both directions and has the norm in the middle (@fig:tcoh-complete).
 
 ::: check chk:tcoh-opening
 1. Let $G$ be cyclic of order $n$. Find the kernel and the cokernel of the norm map @eq:tcoh-norm-map for $M = \mathbb{Z}$ with the trivial action, and for $M = \mathbb{Z}/n$ with the trivial action.

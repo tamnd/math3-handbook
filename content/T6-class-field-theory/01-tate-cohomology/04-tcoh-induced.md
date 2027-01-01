@@ -2,14 +2,14 @@
 title: Induced modules and the normal basis theorem
 ---
 
-Some modules have all their Tate groups equal to $0$. They are the tools of this section. With them we move a Tate group up or down by one degree, and we see that $\lvert G \rvert$ kills every Tate group. The field $L$ of a Galois extension $L/K$ is such a module, because of the normal basis theorem.
+Some modules have all their Tate groups equal to $0$. With them we move a Tate group up or down by one degree, and we see that $\lvert G \rvert$ kills every Tate group. By the normal basis theorem, the field $L$ of a Galois extension $L/K$ is such a module.
 
-In this section $G$ is a finite group, and $\otimes$ means $\otimes_{\mathbb{Z}}$. For two $G$-modules $A$ and $M$ the group $A \otimes M$ is a $G$-module with the diagonal action $g(a \otimes m) = ga \otimes gm$. The module $I_G$ is free as an abelian group on the elements $g - 1$ with $g \neq 1$.
+In this section $G$ is a finite group, and $\otimes$ means $\otimes_{\mathbb{Z}}$. For two $G$-modules $A$ and $M$ the group $A \otimes M$ is a $G$-module with the diagonal action $g(a \otimes m) = ga \otimes gm$.
 
 ## Induced modules
 
 ::: definition def:tcoh-induced (Induced module) {lean="none: Mathlib has the general induced representation Rep.ind; this special case over the trivial subgroup is not named there"}
-Let $A$ be an abelian group. The group $\mathbb{Z}[G] \otimes A$ is a $G$-module with the action $g(x \otimes a) = gx \otimes a$, so $G$ acts on $\mathbb{Z}[G]$ only. A $G$-module is **induced** when it is isomorphic to such a module.
+Let $A$ be an abelian group. The group $\mathbb{Z}[G] \otimes A$ is a $G$-module with the action $g(x \otimes a) = gx \otimes a$, so $G$ acts on $\mathbb{Z}[G]$ only. A $G$-module is *induced* when it is isomorphic to such a module.
 :::
 
 This is the module $\operatorname{Ind}_1^G A$ of [[induced-module]] (@def:hadj-induced-module), with the trivial subgroup in place of $H$ and $\mathbb{Z}$ in place of the field $k$. Every element of $\mathbb{Z}[G] \otimes A$ has a unique form $\sum_{g} g \otimes a_g$ with $a_g \in A$. Let $\pi\colon \mathbb{Z}[G] \otimes A \to A$ be the coefficient of $1$, so $\pi(\sum_g g \otimes a_g) = a_1$. It is a homomorphism of abelian groups, and $\pi(k^{-1}x)$ is the coefficient of $k$ in $x$.
@@ -42,13 +42,11 @@ The map $f_u$ is $G$-linear: $f_u(kx) = \sum_g g \otimes u(g^{-1}kx)$, and with 
 *Step 3.* The additive functor $\operatorname{Hom}_{\mathbb{Z}}(-, A)$ keeps this homotopy (@prop:chcx-additive-homotopy). So the identity of the complex $\operatorname{Hom}_{\mathbb{Z}}(X, A)$ is homotopic to $0$, and all its cohomology groups are $0$. By Step 1 the same holds for $\operatorname{Hom}_G(X, M)$.
 :::
 
-Part 1 of @prop:tcoh-agree gives back the old fact that induced modules have $H^q = 0$ for $q \geq 1$. The new facts are $\widehat{H}^0 = 0$ and $\widehat{H}^{-1} = 0$, and $H_q = 0$ for $q \geq 1$.
-
 ## Dimension shifting
 
 The augmentation gives the exact sequence $0 \to I_G \to \mathbb{Z}[G] \xrightarrow{\varepsilon} \mathbb{Z} \to 0$. The map $\mathbb{Z} \to \mathbb{Z}[G]$, $1 \mapsto N_G$, is injective and $G$-linear, since $gN_G = N_G$. Its cokernel is
 $$ J_G = \mathbb{Z}[G]/\mathbb{Z}N_G . $$ {#eq:tcoh-jg}
-The elements $g \neq 1$ and $N_G$ form a basis of the abelian group $\mathbb{Z}[G]$. So $J_G$ is free as an abelian group on the images of the $g \neq 1$. Both sequences split over $\mathbb{Z}$, because $\mathbb{Z}$ is free.
+The elements $g \neq 1$ and $N_G$ form a basis of the abelian group $\mathbb{Z}[G]$. So $J_G$ is free as an abelian group on the images of the $g \neq 1$. Both sequences split over $\mathbb{Z}$, because $\mathbb{Z}$ and $J_G$ are free.
 
 ::: proposition prop:tcoh-shift (Dimension shifting) {lean="none: Mathlib has the long exact sequence TateCohomology.δ, but no dimension shifting for Tate groups"}
 Let $M$ be a $G$-module, and let $H$ be a subgroup of $G$. For every $q \in \mathbb{Z}$ the connecting maps of the long exact sequence are isomorphisms
@@ -59,7 +57,7 @@ They are natural in $M$.
 ::: proof
 The sequences $0 \to I_G \to \mathbb{Z}[G] \to \mathbb{Z} \to 0$ and $0 \to \mathbb{Z} \to \mathbb{Z}[G] \to J_G \to 0$ split over $\mathbb{Z}$, so they stay exact after $\otimes M$. With $\mathbb{Z} \otimes M = M$ this gives the exact sequences of $G$-modules
 $$ 0 \to I_G \otimes M \to \mathbb{Z}[G] \otimes M \to M \to 0 , \qquad 0 \to M \to \mathbb{Z}[G] \otimes M \to J_G \otimes M \to 0 . $$
-By @lem:tcoh-diagonal the middle term is induced, so all its Tate groups over $H$ are $0$ by @prop:tcoh-induced-trivial. In the long exact sequence @thm:tcoh-long-exact of $H$, each connecting map lies between two zero groups, so it is an isomorphism. A homomorphism $M \to M'$ gives morphisms of these sequences, so the naturality part of @thm:tcoh-long-exact gives the naturality.
+These two sequences are in @fig:tcoh-shift. By @lem:tcoh-diagonal the middle term is induced, so all its Tate groups over $H$ are $0$ by @prop:tcoh-induced-trivial. In the long exact sequence @thm:tcoh-long-exact of $H$, each connecting map lies between two zero groups, so it is an isomorphism. A homomorphism $M \to M'$ gives morphisms of these sequences, so the naturality part of @thm:tcoh-long-exact gives the naturality.
 :::
 
 ::: figure fig:tcoh-shift {fig=t6-tcoh-shift width=0.95}
@@ -68,7 +66,6 @@ The two sequences of dimension shifting. In both rows the middle term becomes in
 
 If we apply @eq:tcoh-shift $k$ times, we get
 $$ \widehat{H}^q(H, M) \cong \widehat{H}^{q+k}(H, I_G^{\otimes k} \otimes M) \cong \widehat{H}^{q-k}(H, J_G^{\otimes k} \otimes M) \qquad (k \geq 0) . $$ {#eq:tcoh-shift-k}
-So every Tate group is a Tate group of degree $0$ of another module, with $J_G^{\otimes q} \otimes M$ for $q \geq 0$ and $I_G^{\otimes (-q)} \otimes M$ for $q < 0$. A statement that holds in degree $0$ for all modules, and is kept by isomorphisms, holds in all degrees.
 
 ::: corollary cor:tcoh-killed (The order kills the Tate groups) {lean="none: Mathlib has no Tate cohomology in negative degrees with this statement"}
 Let $M$ be a $G$-module and $H$ a subgroup of $G$. Then $\lvert H \rvert \, x = 0$ for each $x \in \widehat{H}^q(H, M)$ and each $q \in \mathbb{Z}$.
@@ -102,7 +99,7 @@ The plan in four lines:
 3. So it equals the characteristic polynomial, $L$ is a cyclic $K[x]$-module, and a generator is $\theta$.
 4. For $K$ infinite, the determinant $\det(\sigma_i^{-1}\sigma_j\theta)$ is a polynomial in the coordinates of $\theta$ that is not $0$, so @lem:tcoh-nonzero-value gives $\theta$.
 
-*$K$ finite.* Let $K = \mathbb{F}_q$. Then $L = \mathbb{F}_{q^n}$, and $G$ is cyclic of order $n$, generated by $\varphi(x) = x^q$ (@thm:ffld-galois-cyclic). The maps $1, \varphi, \dots, \varphi^{n-1}$ are distinct characters $L^\times \to L^\times$. By Dedekind's theorem (@thm:ftgt-dedekind) no relation $\sum_{i < n} c_i \varphi^i = 0$ with $c_i \in K$ holds, except with all $c_i = 0$. So no nonzero polynomial of degree less than $n$ in $K[x]$ kills the $K$-linear map $\varphi$. Since $\varphi^n = 1$, its minimal polynomial is $x^n - 1$. The characteristic polynomial of $\varphi$ is monic of degree $n$, and the minimal polynomial divides it, so they are equal. Take a $K$-basis of $L$ and let $A$ be the matrix of $\varphi$. By @cor:canf-char-min the $K[x]$-module $L$, with $x$ acting as $\varphi$, is cyclic. So there is $\theta \in L$ with $L = K[x]\theta$. Since $\varphi^n = 1$, the elements $\theta, \varphi\theta, \dots, \varphi^{n-1}\theta$ span $L$. They are $n$ elements of a space of dimension $n$, so they form a basis.
+*$K$ finite.* Let $K = \mathbb{F}_q$. Then $L = \mathbb{F}_{q^n}$, and $G$ is cyclic of order $n$, generated by $\varphi(x) = x^q$ (@thm:ffld-galois-cyclic). The maps $1, \varphi, \dots, \varphi^{n-1}$ are distinct characters $L^\times \to L^\times$. By Dedekind's theorem (@thm:ftgt-dedekind) no relation $\sum_{i < n} c_i \varphi^i = 0$ with $c_i \in K$ holds, except with all $c_i = 0$. So no nonzero polynomial of degree less than $n$ in $K[x]$ kills the $K$-linear map $\varphi$. Since $\varphi^n = 1$, its minimal polynomial is $x^n - 1$. The characteristic polynomial of $\varphi$ is monic of degree $n$, and the minimal polynomial divides it, so they are equal. By @cor:canf-char-min the $K[x]$-module $L$, with $x$ acting as $\varphi$, is cyclic. So there is $\theta \in L$ with $L = K[x]\theta$. Since $\varphi^n = 1$, the elements $\theta, \varphi\theta, \dots, \varphi^{n-1}\theta$ span $L$. They are $n$ elements of a space of dimension $n$, so they form a basis.
 
 *$K$ infinite.* Let $e_1, \dots, e_n$ be a basis of $L$ over $K$, and let $G = \{\sigma_1, \dots, \sigma_n\}$. First, if $\theta \in L$ and $\det(\sigma_i^{-1}\sigma_j\theta)_{i,j} \neq 0$, then the $\sigma_j\theta$ are independent. Indeed, if $\sum_j c_j\sigma_j\theta = 0$ with $c_j \in K$, we apply $\sigma_i^{-1}$ and get $\sum_j c_j \sigma_i^{-1}\sigma_j\theta = 0$ for each $i$. So the vector $c$ lies in the kernel of the matrix, and $c = 0$.
 
@@ -116,11 +113,11 @@ For $g \in G$ put $Y_g = \sum_k T_k\, g(e_k)$. The matrix $(g(e_k))_{g,k}$ is in
 ::: example ex:tcoh-normal-basis-zeta (A normal basis of the fifth cyclotomic field)
 Let $\zeta = e^{2\pi i/5}$ and $L = \mathbb{Q}(\zeta)$, with the basis $1, \zeta, \zeta^2, \zeta^3$ over $\mathbb{Q}$ and $\zeta^4 = -1 - \zeta - \zeta^2 - \zeta^3$. The group $G$ has the four elements $\zeta \mapsto \zeta^a$ for $a = 1, 2, 3, 4$. For $\theta = \zeta$ the conjugates $\zeta, \zeta^2, \zeta^3, \zeta^4$ have the coordinate columns
 $$ \begin{pmatrix} 0 & 0 & 0 & -1 \\ 1 & 0 & 0 & -1 \\ 0 & 1 & 0 & -1 \\ 0 & 0 & 1 & -1 \end{pmatrix} . $$
-This is the companion matrix of $x^4 + x^3 + x^2 + x + 1$, and its determinant is $(-1)^4 \cdot 1 = 1$. So $\zeta$ gives a normal basis, and even a basis of $\mathbb{Z}[\zeta]$ over $\mathbb{Z}$. The element $\theta = 1$ fails, since all its conjugates are $1$. The program of Section 9 gives the determinant $-3$ for $\theta = 1 + \zeta$: a normal basis over $\mathbb{Q}$, but not a basis of $\mathbb{Z}[\zeta]$.
+This companion matrix of $x^4 + x^3 + x^2 + x + 1$ has the determinant $1$. So $\zeta$ gives a normal basis, and even a basis of $\mathbb{Z}[\zeta]$ over $\mathbb{Z}$. The program of Section 9 gives the determinant $-3$ for $\theta = 1 + \zeta$: a normal basis over $\mathbb{Q}$, but not a basis of $\mathbb{Z}[\zeta]$.
 :::
 
 ::: example ex:tcoh-normal-basis-f8 (A normal basis of the field with eight elements)
-Let $L = \mathbb{F}_8 = \mathbb{F}_2[a]$ with $a^3 = a + 1$, and $\varphi(x) = x^2$. Then $\varphi(a) = a^2$ and $\varphi^2(a) = a^4 = a^2 + a$. For $\theta = a$ the sum $a + a^2 + (a^2 + a)$ is $0$, so $\theta = a$ fails. For $\theta = a + 1$ the conjugates are $a + 1$, $a^2 + 1$ and $a^2 + a + 1$. In the basis $1, a, a^2$ their coordinates are $(1, 1, 0)$, $(1, 0, 1)$ and $(1, 1, 1)$, and the determinant is $-1 = 1$ in $\mathbb{F}_2$. So $a + 1$ gives a normal basis. The program of Section 9 finds that these three elements are the only normal ones in $\mathbb{F}_8$.
+Let $L = \mathbb{F}_8 = \mathbb{F}_2[a]$ with $a^3 = a + 1$, and $\varphi(x) = x^2$. Then $\varphi(a) = a^2$ and $\varphi^2(a) = a^4 = a^2 + a$. For $\theta = a + 1$ the conjugates are $a + 1$, $a^2 + 1$ and $a^2 + a + 1$. In the basis $1, a, a^2$ their coordinates are $(1, 1, 0)$, $(1, 0, 1)$ and $(1, 1, 1)$, and the determinant is $-1 = 1$ in $\mathbb{F}_2$. So $a + 1$ gives a normal basis. The program of Section 9 finds that these three elements are the only normal ones in $\mathbb{F}_8$.
 :::
 
 ::: corollary cor:tcoh-additive (The additive group of a Galois extension) {lean="none: Mathlib has no normal basis theorem and no Tate cohomology of induced modules"}
@@ -131,7 +128,7 @@ Let $L/K$ be a finite Galois extension with group $G$. Then $\widehat{H}^q(H, L)
 By @thm:tcoh-normal-basis, $L \cong K[G] = \mathbb{Z}[G] \otimes K$ as $G$-modules, with $G$ acting on $\mathbb{Z}[G]$ only. So $L$ is induced, and @prop:tcoh-induced-trivial applies.
 :::
 
-For $q \geq 1$ and $H = G$ this is @thm:grco-additive. In degree $0$ it says that the trace $L \to K$ is onto. In degree $-1$ it says that each element of trace $0$ lies in $I_GL$. For $G$ cyclic with generator $\sigma$, this means that it has the form $\sigma(y) - y$.
+For $q \geq 1$ and $H = G$ this is @thm:grco-additive. In degree $0$ it says that the trace $L \to K$ is onto.
 
 ::: check chk:tcoh-induced
 1. Let $G$ have order $2$. Show that $I_G \cong \mathbb{Z}^-$, and use @prop:tcoh-shift to find $\widehat{H}^1(G, \mathbb{Z}^-)$ and $\widehat{H}^{-1}(G, \mathbb{Z}^-)$.

@@ -2,10 +2,10 @@
 title: Complete resolutions
 ---
 
-Cohomology comes from a resolution $P \to \mathbb{Z}$ that goes to the left. Homology comes from the same resolution with $\otimes_G M$ in place of $\operatorname{Hom}_G(-, M)$. To put both into one complex of Hom groups, we need a second resolution that goes to the right, and a joint in the middle. For a finite group the dual of $P$ is this second resolution.
+Cohomology uses a resolution $P \to \mathbb{Z}$ with $\operatorname{Hom}_G(-, M)$, and homology uses it with $\otimes_G M$. To put both into one complex of Hom groups, we join $P$ at $\mathbb{Z}$ to a resolution that goes to the right. For a finite group the dual of $P$ is such a resolution.
 
 ::: definition def:tcoh-complete-resolution (Complete resolution) {lean="none: Mathlib joins the chain and cochain complexes by Rep.tateNorm in tateComplex, and has no complete resolutions of this form"}
-Let $G$ be a finite group. A **complete resolution** of $G$ is an exact complex $X = (X_q, \partial_q)_{q \in \mathbb{Z}}$ of finitely generated free $G$-modules, with $\partial_q\colon X_q \to X_{q-1}$, together with a surjective homomorphism $\varepsilon\colon X_0 \to \mathbb{Z}$ and an injective homomorphism $\eta\colon \mathbb{Z} \to X_{-1}$ of $G$-modules such that $\partial_0 = \eta\varepsilon$.
+Let $G$ be a finite group. A **complete resolution** of $G$ is an exact complex $X = (X_q, \partial_q)_{q \in \mathbb{Z}}$ of finitely generated free $G$-modules, with $\partial_q\colon X_q \to X_{q-1}$. It comes with a surjective homomorphism $\varepsilon\colon X_0 \to \mathbb{Z}$ and an injective homomorphism $\eta\colon \mathbb{Z} \to X_{-1}$ of $G$-modules such that $\partial_0 = \eta\varepsilon$.
 :::
 
 Here $\mathbb{Z}$ carries the trivial action. Since $\eta$ is injective, $\ker \partial_0 = \ker \varepsilon$. Since $\varepsilon$ is onto, $\operatorname{im} \partial_0 = \operatorname{im} \eta$. So the exactness of $X$ at $X_0$ and at $X_{-1}$ says that both sequences
@@ -21,10 +21,6 @@ This is a left action, since $((gk)\lambda)(x) = \lambda(k^{-1}g^{-1}x) = (g(k\l
 Take $F = \mathbb{Z}[G]$, and let $e_k^* \in F^*$ be the coordinate of $k$, so $e_k^*(y) = 1$ for $y = k$ and $0$ for the other elements $y \in G$. Then $(ge_k^*)(y) = e_k^*(g^{-1}y)$ is $1$ exactly for $y = gk$, so
 $$ g\, e_k^* = e_{gk}^* . $$ {#eq:tcoh-dual-basis}
 So $e_g^* \mapsto g$ is an isomorphism $\mathbb{Z}[G]^* \cong \mathbb{Z}[G]$, and $e_1^*$ is a basis of the free module $\mathbb{Z}[G]^*$. It follows that $F^*$ is finitely generated and free when $F$ is. For such $F$ the map $F \to F^{**}$, $x \mapsto (\lambda \mapsto \lambda(x))$, is an isomorphism of $G$-modules.
-
-::: pitfall pit:tcoh-dual-action (The inverse in the dual action)
-The formula $(g\lambda)(x) = \lambda(gx)$ does not give a left action: it gives $(gk)\lambda = k(g\lambda)$. With this formula $\mathbb{Z}[G]^*$ is a right module, and $\operatorname{Hom}_G(F^*, M)$ makes no sense for a left module $M$ unless $G$ is abelian. The inverse in @eq:tcoh-dual-action is needed.
-:::
 
 ## The standard complete resolution
 
@@ -95,7 +91,7 @@ All these maps are natural in $M$. A short exact sequence of modules gives short
 :::
 
 ::: example ex:tcoh-cyclic-integers (The trivial module over a cyclic group)
-Let $G$ be cyclic of order $n$ and $M = \mathbb{Z}$ with the trivial action. By @ex:tcoh-low-examples, $\widehat{H}^0 = \mathbb{Z}/n$ and $\widehat{H}^{-1} = 0$. By part 1 and @thm:grco-cyclic, $\widehat{H}^1 = \ker(N_G)/(\sigma - 1)\mathbb{Z} = 0$ and $\widehat{H}^2 = \mathbb{Z}^G/N_G\mathbb{Z} = \mathbb{Z}/n$, where $\sigma$ is a generator. By part 2 and @prop:grco-h1-homology, $\widehat{H}^{-2} = H_1(G, \mathbb{Z}) \cong G^{\mathrm{ab}} = G$, a cyclic group of order $n$. So in the degrees $-2$ to $2$ the groups are $\mathbb{Z}/n, 0, \mathbb{Z}/n, 0, \mathbb{Z}/n$. The program of Section 9 gives the same list, and also $\widehat{H}^{\pm 3} = 0$.
+Let $G$ be cyclic of order $n$ with generator $\sigma$, and $M = \mathbb{Z}$ with the trivial action. By @ex:tcoh-low-examples, $\widehat{H}^0 = \mathbb{Z}/n$ and $\widehat{H}^{-1} = 0$. By part 1 and @thm:grco-cyclic, $\widehat{H}^1 = \ker(N_G)/(\sigma - 1)\mathbb{Z} = 0$ and $\widehat{H}^2 = \mathbb{Z}/n$. By part 2 and @prop:grco-h1-homology, $\widehat{H}^{-2} \cong G^{\mathrm{ab}} = G$.
 :::
 
 ## The long exact sequence and independence
@@ -110,7 +106,7 @@ that is infinite in both directions. A morphism of two such sequences gives a mo
 Each $X_q$ is free, so the functor $\operatorname{Hom}_G(X_q, -)$ is exact. So $0 \to \operatorname{Hom}_G(X, A) \to \operatorname{Hom}_G(X, B) \to \operatorname{Hom}_G(X, C) \to 0$ is a short exact sequence of complexes. The long exact sequence @thm:lexh-long-exact gives @eq:tcoh-long-exact, and @prop:lexh-natural gives the naturality.
 :::
 
-By @prop:tcoh-agree, the part of @eq:tcoh-long-exact from $\widehat{H}^{-2}$ to $\widehat{H}^1$ is the sequence @eq:tcoh-norm-sequence. To the right of it lies the cohomology sequence, and to the left the homology sequence. So the answer to the question of Section 1 is yes.
+By @prop:tcoh-agree, the part of @eq:tcoh-long-exact from $\widehat{H}^{-2}$ to $\widehat{H}^1$ is @eq:tcoh-norm-sequence, with the homology sequence to the left and the cohomology sequence to the right. This answers the question of Section 1.
 
 ::: proposition prop:tcoh-independent (Independence of the resolution) {lean="none: Mathlib uses one fixed complex, tateComplex, and proves no independence of a resolution"}
 Let $(X, \varepsilon, \eta)$ and $(X', \varepsilon', \eta')$ be complete resolutions of $G$.
@@ -120,8 +116,6 @@ Let $(X, \varepsilon, \eta)$ and $(X', \varepsilon', \eta')$ be complete resolut
 :::
 
 ::: proof
-The plan: the comparison theorem gives $\Phi$ on the left halves, and the same theorem for the duals gives $\Phi$ on the right halves. The two parts fit at the joint. A homotopy is built in the same way, with the value $0$ at the joint.
-
 *The left half.* By @eq:tcoh-two-halves, $X_{\geq 0} \to \mathbb{Z}$ and $X'_{\geq 0} \to \mathbb{Z}$ are free resolutions. The comparison theorem (@thm:resl-comparison, part 1, with $f$ the identity of $\mathbb{Z}$) gives $\Phi_q\colon X_q \to X'_q$ for $q \geq 0$ with $\varepsilon'\Phi_0 = \varepsilon$, unique up to homotopy.
 
 *The right half.* The sequence $0 \to \mathbb{Z} \to X_{-1} \to X_{-2} \to \cdots$ is exact and consists of finitely generated free abelian groups. As in the proof of @prop:tcoh-standard it splits, so its dual $\cdots \to X_{-2}^* \to X_{-1}^* \xrightarrow{\eta^*} \mathbb{Z} \to 0$ is exact. So it is a free resolution of $\mathbb{Z}$, and the same holds for $X'$. The comparison theorem gives a morphism $\Theta$ from the dual of $X'_{\leq -1}$ to the dual of $X_{\leq -1}$ with $\eta^*\Theta_{-1} = \eta'^*$, where $\Theta_q\colon X_q'^* \to X_q^*$. We put $\Phi_q = \Theta_q^*$ for $q \leq -1$, and we use $X_q^{**} = X_q$. The dual of $\eta^*\Theta_{-1} = \eta'^*$ is $\Phi_{-1}\eta = \eta'$.
@@ -133,7 +127,7 @@ The plan: the comparison theorem gives $\Phi$ on the left halves, and the same t
 *Part 2.* Homotopic maps induce the same map in cohomology, so $\Phi^*$ does not depend on the choice. For three complete resolutions, the composite of two such morphisms is again such a morphism, and the identity of $X$ is one. So the map from $X'$ to $X$ and the map from $X$ to $X'$ induce inverse maps in cohomology. The map $f \mapsto f\Phi$ is natural in $M$. For a short exact sequence of modules it is a morphism of short exact sequences of complexes, so by @prop:lexh-natural it commutes with $\delta$.
 :::
 
-For two standard complete resolutions $X(P)$ and $X(P')$ we can take $\Phi_q = \varphi_q$ for $q \geq 0$ and $\Phi_{-q-1} = \psi_q^*$, where $\varphi\colon P \to P'$ and $\psi\colon P' \to P$ are comparison maps over the identity of $\mathbb{Z}$. By the naturality in @lem:tcoh-dual-tensor, $\Phi^*$ becomes $\psi \otimes 1$ on the tensor products. Since $\varepsilon'\varphi_0 = \varepsilon$ and $\varepsilon\psi_0 = \varepsilon'$, the maps $j$ and $\varepsilon \otimes 1$ of the proof of @prop:tcoh-agree are kept. So the identifications of @prop:tcoh-agree in degrees $0$ and $-1$ do not depend on $P$. Chapter 2 uses that all these isomorphisms commute with the connecting maps.
+For $X(P)$ and $X(P')$ we can take $\Phi_q = \varphi_q$ for $q \geq 0$ and $\Phi_{-q-1} = \psi_q^*$, with comparison maps $\varphi\colon P \to P'$ and $\psi\colon P' \to P$ over the identity of $\mathbb{Z}$. Then $\Phi^*$ is $\psi \otimes 1$ on the tensor products by @lem:tcoh-dual-tensor. Since $\varepsilon'\varphi_0 = \varepsilon$ and $\varepsilon\psi_0 = \varepsilon'$, it keeps the maps $j$ and $\varepsilon \otimes 1$. So the identifications of @prop:tcoh-agree in degrees $0$ and $-1$ do not depend on $P$.
 
 ::: check chk:tcoh-complete
 1. Let $G = \{1, \tau\}$ and $P_0 = \mathbb{Z}[G]$. Write the matrix of $\partial_0 = \varepsilon^*\varepsilon\colon P_0 \to P_0^*$ in the bases $1, \tau$ and $e_1^*, e_\tau^*$. Identify $P_0^*$ with $\mathbb{Z}[G]$ by @eq:tcoh-dual-basis: which element of $\mathbb{Z}[G]$ does $\partial_0$ multiply by?

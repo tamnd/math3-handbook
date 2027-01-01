@@ -2,7 +2,7 @@
 title: Restriction, corestriction and the transfer
 ---
 
-A subgroup $H$ of $G$ gives maps between the Tate groups of $G$ and of $H$ in both directions. In the positive degrees they are the restriction and the corestriction of Volume A10. In degree $-2$ the restriction is a map $G^{\mathrm{ab}} \to H^{\mathrm{ab}}$. It is the transfer of group theory, and we find its formula with coset representatives.
+A subgroup $H$ of $G$ gives maps between the Tate groups of $G$ and of $H$ in both directions. In degree $-2$ the restriction is a map $G^{\mathrm{ab}} \to H^{\mathrm{ab}}$, the transfer of group theory.
 
 In this section $H$ is a subgroup of the finite group $G$, and $X$ is a complete resolution of $G$. By the remark before @prop:tcoh-induced-trivial, $X$ is also a complete resolution of $H$. We fix the side of the cosets in two different ways, as the formulas need:
 
@@ -16,7 +16,7 @@ $$ (\operatorname{Tr} f)(x) = \sum_{gH \in G/H} g f(g^{-1}x) \qquad (f \in \oper
 The argument after @eq:grco-transfer shows that $\operatorname{Tr} f$ is well defined and $G$-linear, and that $\operatorname{Tr}$ commutes with $f \mapsto f\partial$. So the inclusion and $\operatorname{Tr}$ are morphisms of complexes.
 
 ::: definition def:tcoh-res-cor (Restriction and corestriction) {lean="none: Mathlib has no restriction and corestriction maps on its tateCohomology"}
-The **restriction** $\operatorname{res}\colon \widehat{H}^q(G, M) \to \widehat{H}^q(H, M)$ is the map on cohomology of the inclusion $\operatorname{Hom}_G(X, M) \subseteq \operatorname{Hom}_H(X, M)$. The **corestriction** $\operatorname{cor}\colon \widehat{H}^q(H, M) \to \widehat{H}^q(G, M)$ is the map on cohomology of $\operatorname{Tr}$.
+The *restriction* $\operatorname{res}\colon \widehat{H}^q(G, M) \to \widehat{H}^q(H, M)$ is the map on cohomology of the inclusion $\operatorname{Hom}_G(X, M) \subseteq \operatorname{Hom}_H(X, M)$. The *corestriction* $\operatorname{cor}\colon \widehat{H}^q(H, M) \to \widehat{H}^q(G, M)$ is the map on cohomology of $\operatorname{Tr}$.
 :::
 
 A morphism $\Phi\colon X \to X'$ of complete resolutions of $G$ as in @prop:tcoh-independent is also one of complete resolutions of $H$. Since $\Phi$ is $G$-linear, $f \mapsto f\Phi$ commutes with the inclusion and with $\operatorname{Tr}$. So $\operatorname{res}$ and $\operatorname{cor}$ do not depend on $X$. For $q \geq 1$ and $X = X(P)$ they are the maps $\operatorname{res}$ and $\operatorname{cor}$ of Volume A10 (@eq:grco-restriction, @eq:grco-transfer).
@@ -42,7 +42,7 @@ $$ (\operatorname{Tr} f)(\lambda) = \sum_{gH \in G/H} \sum_{h \in H} \lambda(ghp
 So $\operatorname{Tr}$ corresponds to the projection $p \otimes m \mapsto p \otimes m$. In degree $-1$ we apply $\varepsilon \otimes 1$. Since $\varepsilon(tp) = \varepsilon(p)$, the class of $\varepsilon(p)m$ goes to the class of $\sum_t \varepsilon(p)\, tm$ under $\operatorname{res}$, and to the class of $\varepsilon(p)m$ in $M_G$ under $\operatorname{cor}$.
 :::
 
-In part 2 the class of $\sum_{t} tm$ in $M/I_HM$ does not depend on $T$, since $htm - tm \in I_HM$. For $q \geq 1$ the restriction is the inclusion $M^G \subseteq M^H$ in degree $0$, as in Volume A10. The corestriction in degree $0$ is the norm $N_{G/H}\colon M^H/N_HM \to M^G/N_GM$. It is well defined, since $N_{G/H}N_H = N_G$.
+In part 2 the class of $\sum_{t} tm$ in $M/I_HM$ does not depend on $T$, since $htm - tm \in I_HM$. In part 1 the map $N_{G/H}\colon M^H/N_HM \to M^G/N_GM$ is well defined, since $N_{G/H}N_H = N_G$.
 
 ::: proposition prop:tcoh-cor-res (The composite of corestriction and restriction) {lean="none: Mathlib has no restriction and corestriction maps on its tateCohomology"}
 For every $q \in \mathbb{Z}$ the composite $\operatorname{cor} \circ \operatorname{res}\colon \widehat{H}^q(G, M) \to \widehat{H}^q(G, M)$ is multiplication by $[G : H]$. The maps $\operatorname{res}$ and $\operatorname{cor}$ are natural in $M$ and commute with the connecting maps of @thm:tcoh-long-exact.
@@ -52,14 +52,12 @@ For every $q \in \mathbb{Z}$ the composite $\operatorname{cor} \circ \operatorna
 Let $f \in \operatorname{Hom}_G(X_q, M)$. Then $gf(g^{-1}x) = f(x)$ for all $g \in G$, so $\operatorname{Tr} f = [G : H] f$. A short exact sequence of modules gives short exact sequences of the complexes $\operatorname{Hom}_G(X, -)$ and $\operatorname{Hom}_H(X, -)$. The inclusion and $\operatorname{Tr}$ are morphisms between them, so @prop:lexh-natural gives the last claim.
 :::
 
-In degree $0$ the proposition says $N_{G/H}m = [G : H]m$ for $m \in M^G$. In degree $-1$ it says $\sum_t tm \equiv [G : H]m$ modulo $I_GM$.
-
 ::: corollary cor:tcoh-sylow (Sylow subgroups) {lean="none: Mathlib has no restriction maps on its tateCohomology"}
 Let $M$ be a $G$-module, $q \in \mathbb{Z}$, and for each prime $p$ let $G_p$ be a Sylow $p$-subgroup of $G$. Then $\widehat{H}^q(G, M)$ is the direct sum of its $p$-primary parts $\widehat{H}^q(G, M)(p)$ for the primes $p$ that divide $\lvert G \rvert$, and the restriction to $G_p$ is injective on $\widehat{H}^q(G, M)(p)$. So $x \in \widehat{H}^q(G, M)$ is $0$ when $\operatorname{res}_{G_p} x = 0$ for each $p$.
 :::
 
 ::: proof
-A Sylow subgroup exists by @thm:syl-first. By @cor:tcoh-killed, $\lvert G \rvert$ kills $\widehat{H}^q(G, M)$, so the group is the sum of its $p$-parts for these $p$. Let $x$ be in the $p$-part with $\operatorname{res}_{G_p} x = 0$. By @prop:tcoh-cor-res, $[G : G_p]x = 0$. The order of $x$ is a power of $p$, and $p$ does not divide $[G : G_p]$, so $x = 0$. For the last claim write $x = \sum_\ell x_\ell$ with $x_\ell$ in the $\ell$-part. For $\ell \neq p$ the element $\operatorname{res}_{G_p} x_\ell$ lies in $\widehat{H}^q(G_p, M)$, which a power of $p$ kills by @cor:tcoh-killed, and its order divides a power of $\ell$. So it is $0$, and $\operatorname{res}_{G_p} x_p = \operatorname{res}_{G_p} x = 0$. So $x_p = 0$ for each $p$.
+A Sylow subgroup exists by @thm:syl-first. By @cor:tcoh-killed, $\lvert G \rvert$ kills $\widehat{H}^q(G, M)$, so the group is the sum of its $p$-parts for these $p$. Let $x$ be in the $p$-part with $\operatorname{res}_{G_p} x = 0$. By @prop:tcoh-cor-res, $[G : G_p]x = 0$. The order of $x$ is a power of $p$, and $p$ does not divide $[G : G_p]$, so $x = 0$. For the last claim, $[G : G_p]x = 0$ for each $p$ by @prop:tcoh-cor-res. The greatest common divisor of these indices is $1$, so $x = 0$.
 :::
 
 This is the Tate form of @cor:grco-sylow, which holds only for $q \geq 1$.
@@ -88,8 +86,6 @@ Then $\varepsilon \otimes 1$ maps $gp \otimes gm$ to $\varepsilon(p)\, gm$.
 For parts 2 and 3: if $f$ is $H$-linear and $h \in H$, then $hf(h^{-1}x) = f(x)$. So $c_h$ is the identity already on cochains. A $G$-linear $f$ is fixed by every $c_g$, which gives part 3.
 :::
 
-The proof is short because the cochains of $H$ and of $gHg^{-1}$ are maps on the same complex $X$. On the old groups $H^q$ the same statement needs a comparison of two resolutions. Chapter 2 uses part 3 for the functoriality of the reciprocity map.
-
 The coinduced module $\operatorname{Coind}_H^G A$ of @eq:grco-coinduced consists of the maps $\varphi\colon G \to A$ with $\varphi(hx) = h\varphi(x)$, with $(g\varphi)(x) = \varphi(xg)$.
 
 ::: theorem thm:tcoh-shapiro (Shapiro's lemma for Tate groups) {lean="none: Mathlib has groupCohomology.coindIso for ordinary cohomology only"}
@@ -99,20 +95,18 @@ It is natural in $A$ and commutes with the connecting maps.
 :::
 
 ::: proof
-On cochains the map sends $F \in \operatorname{Hom}_G(X_q, \operatorname{Coind}_H^GA)$ to $u(x) = F(x)(1)$. The proof of @thm:grco-shapiro works for any $G$-module in place of $P_n$: it shows that $u$ is $H$-linear, and that $u \mapsto F_u$ with $F_u(x)(y) = u(yx)$ is the inverse. These maps commute with $f \mapsto f\partial$. So they give an isomorphism of complexes $\operatorname{Hom}_G(X, \operatorname{Coind}_H^GA) \cong \operatorname{Hom}_H(X, A)$. It is natural in $A$, and a short exact sequence of $H$-modules gives a short exact sequence of coinduced modules, since $\operatorname{Coind}_H^GA$ is a product of copies of $A$, one for each coset. So @prop:lexh-natural gives the last claim.
+On cochains the map sends $F \in \operatorname{Hom}_G(X_q, \operatorname{Coind}_H^GA)$ to $u(x) = F(x)(1)$. The proof of @thm:grco-shapiro works for any $G$-module in place of $P_n$: it shows that $u$ is $H$-linear, and that $u \mapsto F_u$ with $F_u(x)(y) = u(yx)$ is the inverse. These maps commute with $f \mapsto f\partial$. So they give an isomorphism of complexes $\operatorname{Hom}_G(X, \operatorname{Coind}_H^GA) \cong \operatorname{Hom}_H(X, A)$. It is natural in $A$. The module $\operatorname{Coind}_H^GA$ is a product of copies of $A$, one for each coset, so a short exact sequence of $H$-modules gives one of coinduced modules. So @prop:lexh-natural gives the last claim.
 :::
-
-For $H = 1$ the module $\operatorname{Coind}_1^GA$ of all maps $G \to A$ has no Tate groups, since every module of the trivial group is induced, so the trivial group has $\widehat{H}^q = 0$ for all $q$. It is isomorphic to the induced module $\mathbb{Z}[G] \otimes A$ by $\varphi \mapsto \sum_g g^{-1} \otimes \varphi(g)$. So @thm:tcoh-shapiro contains @prop:tcoh-induced-trivial for $H = G$.
 
 ## The transfer
 
 By @prop:tcoh-agree and @prop:grco-h1-homology we have $\widehat{H}^{-2}(G, \mathbb{Z}) = H_1(G, \mathbb{Z}) \cong G^{\mathrm{ab}}$, and the same for $H$.
 
 ::: definition def:tcoh-transfer (The transfer) {lean="none: Mathlib defines the transfer as MonoidHom.transfer by coset representatives, not by Tate cohomology"}
-The **transfer** $\operatorname{Ver}\colon G^{\mathrm{ab}} \to H^{\mathrm{ab}}$ is the map that corresponds to $\operatorname{res}\colon \widehat{H}^{-2}(G, \mathbb{Z}) \to \widehat{H}^{-2}(H, \mathbb{Z})$ under these isomorphisms.
+The *transfer* $\operatorname{Ver}\colon G^{\mathrm{ab}} \to H^{\mathrm{ab}}$ is the map that corresponds to $\operatorname{res}\colon \widehat{H}^{-2}(G, \mathbb{Z}) \to \widehat{H}^{-2}(H, \mathbb{Z})$ under these isomorphisms.
 :::
 
-The name $\operatorname{Ver}$ comes from the German word Verlagerung. The volume on finite group theory, Volume A15, defines the transfer by coset representatives and uses it for theorems on finite groups. The next theorem shows that the two definitions give the same map.
+The name $\operatorname{Ver}$ comes from the German word Verlagerung. Volume A15, on finite group theory, defines the transfer by coset representatives. The next theorem shows that the two definitions agree.
 
 ::: theorem thm:tcoh-transfer (The transfer formula) {lean="none: this compares Mathlib's MonoidHom.transfer with a restriction in Tate cohomology, which Mathlib does not have"}
 Let $G = \bigsqcup_{t \in T} Ht$. For $g \in G$ and $t \in T$ write $tg = h(g, t)\, t'$ with $h(g, t) \in H$ and $t' \in T$. Then
@@ -135,7 +129,7 @@ The last sum lies in $I_HI_G$. So $\operatorname{res}[g - 1] = \iota_*[y]$ with 
 :::
 
 ::: example ex:tcoh-transfer-s3 (The transfer from the symmetric group to its subgroup of order three)
-Let $G = S_3$, $H = A_3 = \{1, r, r^2\}$ with $r = (1\,2\,3)$, and let $s$ be a transposition, so $srs^{-1} = r^{-1}$ and $T = \{1, s\}$. For $g = r$: $1 \cdot r = r \cdot 1$ and $s r = r^{-1} s$, so $\operatorname{Ver}(r) = r \cdot r^{-1} = 1$. For $g = s$: $1 \cdot s = 1 \cdot s$ and $s \cdot s = 1 \cdot 1$, so $\operatorname{Ver}(s) = 1$. So $\operatorname{Ver}$ is trivial. This also follows from the orders, since $G^{\mathrm{ab}}$ has order $2$ and $H$ has order $3$.
+Let $G = S_3$, $H = A_3 = \{1, r, r^2\}$ with $r = (1\,2\,3)$, and let $s$ be a transposition, so $srs^{-1} = r^{-1}$ and $T = \{1, s\}$. For $g = r$: $1 \cdot r = r \cdot 1$ and $s r = r^{-1} s$, so $\operatorname{Ver}(r) = r \cdot r^{-1} = 1$. For $g = s$: $1 \cdot s = 1 \cdot s$ and $s \cdot s = 1 \cdot 1$, so $\operatorname{Ver}(s) = 1$. So $\operatorname{Ver}$ is trivial.
 :::
 
 ::: example ex:tcoh-transfer-q8 (The transfer from the quaternion group to a cyclic subgroup)
@@ -145,7 +139,7 @@ Let $G = Q_8 = \{\pm 1, \pm i, \pm j, \pm k\}$ with $ij = k$, $jk = i$, $ki = j$
 2. For $g = j$: $1 \cdot j = 1 \cdot j$, and $jj = (-1) \cdot 1$. So $\operatorname{Ver}(j) = -1$.
 3. For $g = k$: $1 \cdot k = i \cdot j$, and $jk = i \cdot 1$. So $\operatorname{Ver}(k) = i \cdot i = -1$.
 
-Since $H$ is abelian, $H^{\mathrm{ab}} = H$. The group $G^{\mathrm{ab}}$ has order $4$, with the classes of $1, i, j, k$. So $\operatorname{Ver}$ maps $G^{\mathrm{ab}}$ onto $\{\pm 1\}$, with the kernel generated by the class of $i$. The program of Section 9 gives the same values on all eight elements.
+Since $H$ is abelian, $H^{\mathrm{ab}} = H$. The group $G^{\mathrm{ab}}$ has order $4$, with the classes of $1, i, j, k$. So $\operatorname{Ver}$ maps $G^{\mathrm{ab}}$ onto $\{\pm 1\}$, with the kernel generated by the class of $i$.
 :::
 
 ## Inflation and restriction
