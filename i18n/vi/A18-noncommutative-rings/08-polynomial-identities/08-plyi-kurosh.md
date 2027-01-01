@@ -6,9 +6,9 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một PI-đại số hữu hạn sinh và đại số thì có chiều hữu hạn, và một PI-đại số hữu hạn sinh và nil thì lũy linh. Khi không có đồng nhất thức, cả hai mệnh đề đều sai.
+Một PI-đại số hữu hạn sinh mà mọi phần tử đều đại số thì có chiều hữu hạn, và một PI-đại số hữu hạn sinh và nil thì lũy linh. Khi không có đồng nhất thức, cả hai mệnh đề đều sai.
 
-Nhắc lại từ @sec:plyi-shirshov rằng một phần tử $c$ của một $k$-đại số có đơn vị là đại số trên $k$ nếu $g(c) = 0$ với một $g \in k[t]$ khác không. Đại số đó là đại số nếu mỗi phần tử của nó là đại số. Một đại số có chiều hữu hạn là đại số: các lũy thừa $1, c, c^2, \dots$ phụ thuộc tuyến tính. **Bài toán Kurosh** hỏi về chiều ngược lại: mọi đại số hữu hạn sinh và đại số có nhất thiết có chiều hữu hạn không?
+Nhắc lại từ @sec:plyi-shirshov rằng một phần tử $c$ của một $k$-đại số có đơn vị là đại số trên $k$ nếu $g(c) = 0$ với một $g \in k[t]$ khác không. Đại số đó được gọi là đại số nếu mỗi phần tử của nó đều là đại số. Một đại số có chiều hữu hạn là đại số: các lũy thừa $1, c, c^2, \dots$ phụ thuộc tuyến tính. **Bài toán Kurosh** hỏi về mệnh đề đảo: nếu một đại số hữu hạn sinh có mọi phần tử đều là đại số, thì đại số đó có nhất thiết có chiều hữu hạn không?
 
 ## Câu trả lời cho các PI-đại số
 
@@ -26,7 +26,7 @@ Cho $k$ là một trường.
 ::: proof
 1. Giá trị của mọi từ theo các phần tử sinh là các phần tử của $A$, nên chúng là đại số. Vậy @thm:plyi-shirshov áp dụng được.
 
-2. Nếu $N$ có đơn vị, thì $1$ lũy linh, nên $N = 0$. Vậy cho $N$ không có đơn vị, và cho $f \in k\langle x_1, \dots, x_n \rangle$ là một đồng nhất thức của $N$. Hạng tử tự do của $f$ bằng $0$ theo @def:plyi-identity.
+2. Nếu $N$ có đơn vị, thì $1$ lũy linh, nên $N = 0$. Vậy giả sử $N$ không có đơn vị, và cho $f \in k\langle x_1, \dots, x_n \rangle$ là một đồng nhất thức của $N$. Hạng tử tự do của $f$ bằng $0$ theo @def:plyi-identity.
 
 *Một đồng nhất thức của $N^1$.* Cho $\varphi : k\langle x_1, \dots, x_n \rangle \to k\langle x_1, \dots, x_{2n} \rangle$ là đồng cấu với $\varphi(x_i) = x_{2i-1} x_{2i} - x_{2i} x_{2i-1}$, và đặt $f' = \varphi(f)$. Với một từ $w = x_{i_1} \cdots x_{i_l}$, đa thức $\varphi(w)$ là một tổng có dấu của $2^l$ từ khác nhau. Mỗi từ đó gồm $l$ khối hai chữ cái, và khối ở vị trí $t$ là $x_{2i_t - 1} x_{2i_t}$ hoặc $x_{2i_t} x_{2i_t - 1}$. Một khối xác định chỉ số $i_t$. Vậy một từ trong $\varphi(w)$ xác định $w$, và các đa thức $\varphi(w)$ với các từ $w$ khác nhau không có từ chung nào. Do đó $f' \neq 0$, và hạng tử tự do của $f'$ bằng $0$. Trong $N^1$,
 $$ (\alpha, u)(\beta, v) - (\beta, v)(\alpha, u) = (0, \ uv - vu) \in N . $$
@@ -49,7 +49,7 @@ Khi không có đồng nhất thức, câu trả lời cho bài toán Kurosh là
 Cho $k$ là một trường và $q \geq 2$ là một số nguyên. Khi đó có một $k$-đại số kết hợp không có đơn vị, được sinh bởi $q$ phần tử, là nil và có chiều vô hạn [@ershov2012, Theorem 2.4].
 :::
 
-Cho $N$ là một đại số như vậy. Theo phần 2 của @prop:plyi-kurosh, $N$ không thỏa đồng nhất thức đa thức nào. Đại số $N^1$ được sinh bởi $q$ phần tử và có chiều vô hạn. $N^1$ là đại số: với $c = (\alpha, u)$ mà $u^s = 0$, ta có $(c - \alpha)^s = (0, u^s) = 0$. Vậy $N^1$ là một phản ví dụ cho bài toán Kurosh. Câu hỏi tương tự cho các vành chia được bàn trong @sec:divr-next.
+Cho $N$ là một đại số như vậy. Theo phần 2 của @prop:plyi-kurosh, $N$ không thỏa đồng nhất thức đa thức nào. Đại số $N^1$ được sinh bởi $q$ phần tử và có chiều vô hạn. $N^1$ là đại số: với $c = (\alpha, u)$ mà $u^s = 0$, ta có $(c - \alpha)^s = (0, u^s) = 0$. Vậy $N^1$ là một phản ví dụ cho bài toán Kurosh. @sec:divr-next bàn về câu hỏi tương tự cho các vành chia.
 
 ::: check chk:plyi-kurosh
 

@@ -16,7 +16,7 @@ Với $a = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$ và $b = \begin{pmatrix
 
 Học xong chương này, bạn có thể:
 
-- quyết định một đa thức có là một đồng nhất thức của một đại số hay không, và đi từ một đồng nhất thức đến một đồng nhất thức đa tuyến tính có bậc không lớn hơn;
+- xác định xem một đa thức có phải là một đồng nhất thức của một đại số hay không, và đi từ một đồng nhất thức đến một đồng nhất thức đa tuyến tính có bậc không lớn hơn;
 - chỉ ra rằng một đại số có chiều nhỏ hơn $m$ thỏa đa thức chuẩn $s_m$, và rằng đại số tự do và đại số Weyl $A_1$ trong đặc số $0$ không thỏa đồng nhất thức nào;
 - chứng minh rằng $M_n(k)$ thỏa $s_{2n}$ và không thỏa đồng nhất thức nào có bậc nhỏ hơn $2n$;
 - chứng minh định lý Kaplansky về các PI-đại số nguyên thủy trái;

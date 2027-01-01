@@ -13,7 +13,7 @@ Trong mục này, $k$ là một trường, và mọi đại số đều có đơ
 ## Kích thước của các ma trận
 
 ::: lemma lem:plyi-primitive-bound (Các đại số nguyên thủy có một đồng nhất thức) {lean="none: Mathlib has no primitive rings"}
-Cho $A$ là một $k$-đại số là một vành nguyên thủy trái và thỏa một đồng nhất thức bậc $d$. Cho $V$ là một $A$-môđun trái đơn trung thành với vành chia $D$.
+Cho $A$ là một $k$-đại số, đồng thời là một vành nguyên thủy trái, và thỏa một đồng nhất thức bậc $d$. Cho $V$ là một $A$-môđun trái đơn trung thành với vành chia $D$.
 
 1. Với $\lambda \in k$, ánh xạ $v \mapsto (\lambda 1) v$ là một phần tử $\lambda_D$ của tâm của $D$. Ánh xạ $\lambda \mapsto \lambda_D$ làm cho $D$ thành một $k$-đại số.
 2. Chiều $m = \dim V_D$ là hữu hạn, và $2m \leq d$.
@@ -37,7 +37,7 @@ Nếu $\dim V_D$ vô hạn, thì với mỗi $t$ có $t$ vectơ của $V$ độc
 
 Vậy một đồng nhất thức bậc $d$ buộc $A \cong M_m(D)$ với $m \leq d/2$. Còn phải chặn $D$. Ta dùng một trường con tối đại của $D$ và mở rộng trường vô hướng đến trường con đó.
 
-Với một tập con $K$ của một vành $D$, tâm hóa tử của $K$ là $C_D(K) = \{ z \in D : z \kappa = \kappa z \text{ với mọi } \kappa \in K \}$. Một trường con của $D$ là một vành con là một trường.
+Với một tập con $K$ của một vành $D$, tâm hóa tử của $K$ là $C_D(K) = \{ z \in D : z \kappa = \kappa z \text{ với mọi } \kappa \in K \}$. Một trường con của $D$ là một vành con đồng thời là một trường.
 
 ::: lemma lem:plyi-maximal-subfield (Các trường con tối đại) {lean="none: Mathlib has Subalgebra.centralizer but not this lemma"}
 Cho $D$ là một vành chia với tâm $F$. Khi đó $D$ có một trường con $K$ với $F \subseteq K$ và $C_D(K) = K$.
@@ -53,8 +53,8 @@ và $(u v^{-1})^{-1} = v u^{-1}$ với $u \neq 0$. Vậy $L$ là một trường
 
 Một trường con $K$ như trong @lem:plyi-maximal-subfield là một trường con tối đại của $D$. Với một trường con $K$ của $D$ chứa tâm $F$, cả $D$ và $K$ đều là $F$-đại số. Vậy $D \otimes_F K$ là một $F$-đại số với tích $(\delta \otimes \kappa)(\delta' \otimes \kappa') = \delta \delta' \otimes \kappa \kappa'$ (A6, @thm:tnsm-algebra).
 
-::: lemma lem:plyi-split (Vành chia bị phân rã) {lean="none: Mathlib has Algebra.TensorProduct but no primitive rings"}
-Cho $D$ là một vành chia là một $k$-đại số và thỏa một đồng nhất thức bậc $d$. Cho $F$ là tâm của $D$, $K$ là một trường con của $D$ với $F \subseteq K$ và $C_D(K) = K$, và $B = D \otimes_F K$.
+::: lemma lem:plyi-split (Vành chia được phân rã) {lean="none: Mathlib has Algebra.TensorProduct but no primitive rings"}
+Cho $D$ là một vành chia, đồng thời là một $k$-đại số, và thỏa một đồng nhất thức bậc $d$. Cho $F$ là tâm của $D$, $K$ là một trường con của $D$ với $F \subseteq K$ và $C_D(K) = K$, và $B = D \otimes_F K$.
 
 1. Quy tắc $(\delta \otimes \kappa) z = \delta z \kappa$ làm cho $D$ thành một $B$-môđun trái đơn trung thành. Vành chia của môđun này là $K$, tác động lên $D$ bằng phép nhân bên phải.
 2. Chiều $r = \dim D_K$ là hữu hạn, $2r \leq d$, và $B \cong M_r(K)$ như các vành và như các $K$-không gian vectơ. Ở đây $\kappa \in K$ tác động lên $B$ bằng tích với $1 \otimes \kappa$, và lên $M_r(K)$ bằng tích với $\kappa I$.
@@ -62,7 +62,7 @@ Cho $D$ là một vành chia là một $k$-đại số và thỏa một đồng 
 :::
 
 ::: proof
-1. *Tác động.* Ánh xạ $(\delta, \kappa) \mapsto (z \mapsto \delta z \kappa)$ từ $D \times K$ vào các ánh xạ cộng tính của $D$ là $F$-song tuyến tính. Ánh xạ này $F$-cân bằng, vì $\delta c z \kappa = \delta z c \kappa$ với $c$ trong tâm $F$. Vậy nó cho một ánh xạ $F$-tuyến tính từ $B$ vào các ánh xạ cộng tính của $D$. Ánh xạ đó bảo toàn phép nhân: $\delta (\delta' z \kappa') \kappa = \delta \delta' z \kappa \kappa'$, vì $K$ giao hoán. Ngoài ra $1 \otimes 1$ tác động như ánh xạ đồng nhất. Vậy $D$ là một $B$-môđun trái.
+1. *Tác động.* Ánh xạ $(\delta, \kappa) \mapsto (z \mapsto \delta z \kappa)$ từ $D \times K$ vào tập các ánh xạ cộng tính từ $D$ vào $D$ là $F$-song tuyến tính. Ánh xạ này $F$-cân bằng, vì $\delta c z \kappa = \delta z c \kappa$ với $c$ trong tâm $F$. Vậy nó cho một ánh xạ $F$-tuyến tính từ $B$ vào tập các ánh xạ cộng tính từ $D$ vào $D$. Ánh xạ đó bảo toàn phép nhân: $\delta (\delta' z \kappa') \kappa = \delta \delta' z \kappa \kappa'$, vì $K$ giao hoán. Ngoài ra $1 \otimes 1$ tác động như ánh xạ đồng nhất. Vậy $D$ là một $B$-môđun trái.
 
 *Tính đơn.* Cho $z \neq 0$. Với mọi $y \in D$, ta có $(y z^{-1} \otimes 1) z = y$. Vậy mọi phần tử khác không đều sinh $D$, và $D$ là môđun đơn.
 
@@ -80,7 +80,7 @@ Với mọi $y, z \in D$, ta có $\sum_i \delta_i (yz) c_i = 0$ và $\sum_i y \d
 ## Định lý
 
 ::: theorem thm:plyi-kaplansky (Kaplansky) {lean="none: Mathlib has no primitive rings or polynomial identities"}
-Cho $k$ là một trường, và cho $A$ là một $k$-đại số là một vành nguyên thủy trái và thỏa một đồng nhất thức đa thức bậc $d$. Cho $F$ là tâm của $A$. Khi đó $F$ là một trường, $A$ là một vành đơn, và $\dim_F A = n^2$ với một số nguyên $n$ sao cho $2n \leq d$. Chính xác hơn, $A \cong M_m(D)$ với một vành chia $D$ có tâm đẳng cấu với $F$ và có chiều $r^2$ trên tâm đó, và $n = mr$.
+Cho $k$ là một trường, và cho $A$ là một $k$-đại số, đồng thời là một vành nguyên thủy trái, và thỏa một đồng nhất thức đa thức bậc $d$. Cho $F$ là tâm của $A$. Khi đó $F$ là một trường, $A$ là một vành đơn, và $\dim_F A = n^2$ với một số nguyên $n$ sao cho $2n \leq d$. Chính xác hơn, $A \cong M_m(D)$ với một vành chia $D$ có tâm đẳng cấu với $F$ và có chiều $r^2$ trên tâm đó, và $n = mr$.
 :::
 
 Ta gọi kết quả này là **định lý Kaplansky về PI-đại số**. Kế hoạch chứng minh:
@@ -97,9 +97,9 @@ Ta gọi kết quả này là **định lý Kaplansky về PI-đại số**. K�
 
 *Bước 3.* Theo phần 4 của @lem:plyi-primitive-bound, $D$ thỏa đồng nhất thức bậc $d$. Cho $K$ là một trường con của $D$ như trong @lem:plyi-maximal-subfield. Theo @lem:plyi-split, $\dim_{F_D} D = r^2$, $2r \leq d$, và $D \otimes_{F_D} K \cong M_r(K)$.
 
-*Bước 4.* Viết $B = D \otimes_{F_D} K$. Ta xem $M_m(D)$ là một $F_D$-đại số, với $c$ tác động như $cI$. Cho $\Phi : M_m(D) \otimes_{F_D} K \to M_m(B)$ biến $a \otimes \kappa$ thành ma trận có các phần tử $a_{pq} \otimes \kappa$. Ánh xạ này tồn tại, vì $(a, \kappa) \mapsto (a_{pq} \otimes \kappa)_{p,q}$ là $F_D$-song tuyến tính và cân bằng. Như một $F_D$-môđun phải, $M_m(D)$ là tổng trực tiếp của $m^2$ bản sao của $D$ ở các vị trí của ma trận. Vậy $\Phi$ là song ánh theo A6, @prop:tnsm-direct-sums. Ánh xạ $\Phi$ bảo toàn phép nhân trên các tensor thuần túy:
+*Bước 4.* Viết $B = D \otimes_{F_D} K$. Ta xem $M_m(D)$ là một $F_D$-đại số, với $c$ tác động như $cI$. Cho $\Phi : M_m(D) \otimes_{F_D} K \to M_m(B)$ biến $a \otimes \kappa$ thành ma trận có các phần tử $a_{pq} \otimes \kappa$. Ánh xạ này tồn tại, vì $(a, \kappa) \mapsto (a_{pq} \otimes \kappa)_{p,q}$ là $F_D$-song tuyến tính và cân bằng. Như một $F_D$-môđun phải, $M_m(D)$ là tổng trực tiếp của $m^2$ bản sao của $D$ ở các vị trí của ma trận. Vậy $\Phi$ là song ánh theo A6, @prop:tnsm-direct-sums. Ánh xạ $\Phi$ bảo toàn phép nhân trên các tensor thuần:
 $$ \Phi(aa' \otimes \kappa \kappa')_{ps} = \sum_{q} a_{pq} a'_{qs} \otimes \kappa \kappa' = \sum_{q} (a_{pq} \otimes \kappa)(a'_{qs} \otimes \kappa') , $$
-và vế phải là phần tử $(p, s)$ của $\Phi(a \otimes \kappa) \Phi(a' \otimes \kappa')$. Theo tính cộng tính, $\Phi$ bảo toàn phép nhân ở mọi nơi. Vậy $M_m(D) \otimes_{F_D} K \cong M_m(B) \cong M_m(M_r(K))$. Cắt một ma trận cỡ $mr$ thành $m^2$ khối cỡ $r$. Tích của hai ma trận như vậy được tính theo từng khối, nên $M_m(M_r(K)) \cong M_{mr}(K)$ như các vành. Qua mọi ánh xạ này, $1 \otimes \kappa$ đi đến $\kappa I$.
+và vế phải là phần tử $(p, s)$ của $\Phi(a \otimes \kappa) \Phi(a' \otimes \kappa')$. Theo tính cộng tính, $\Phi$ bảo toàn phép nhân trên mọi phần tử. Vậy $M_m(D) \otimes_{F_D} K \cong M_m(B) \cong M_m(M_r(K))$. Cắt một ma trận cỡ $mr$ thành $m^2$ khối cỡ $r$. Tích của hai ma trận như vậy được tính theo từng khối, nên $M_m(M_r(K)) \cong M_{mr}(K)$ như các vành. Qua mọi ánh xạ này, $1 \otimes \kappa$ được biến thành $\kappa I$.
 
 Theo @prop:plyi-linearization, $M_m(D)$ thỏa một đồng nhất thức đa tuyến tính $h$ có bậc không lớn hơn $d$. Theo phần 2 của @prop:plyi-extension, $M_m(D) \otimes_{F_D} K$ thỏa $h$. Đặt $n = mr$. Trường $K$ chứa ảnh của $k$, nên $M_n(K)$ chứa $k$-đại số con gồm các ma trận có phần tử trong ảnh này. Đại số con này đẳng cấu với $M_n(k)$ qua một song ánh $k$-tuyến tính bảo toàn phép nhân. Vậy @cor:plyi-staircase-bound cho $2n \leq d$.
 
@@ -115,7 +115,7 @@ Các cặp $(m, r)$ mà @thm:plyi-kaplansky cho phép với một đồng nhất
 Cận trong @thm:plyi-kaplansky là chặt đối với đồng nhất thức chuẩn. Đây là một hệ quả của định lý.
 
 ::: corollary cor:plyi-kaplansky-standard (Một đồng nhất thức chuẩn) {lean="none: Mathlib has no polynomial identities"}
-Cho $k$ là một trường, và cho $A$ là một $k$-đại số là một vành nguyên thủy trái và thỏa một đồng nhất thức đa thức. Cho $F$ là tâm của $A$, và $\dim_F A = n^2$. Khi đó $A$ thỏa $s_{2n}$.
+Cho $k$ là một trường, và cho $A$ là một $k$-đại số, đồng thời là một vành nguyên thủy trái, và thỏa một đồng nhất thức đa thức. Cho $F$ là tâm của $A$, và $\dim_F A = n^2$. Khi đó $A$ thỏa $s_{2n}$.
 :::
 
 ::: proof

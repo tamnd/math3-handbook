@@ -8294,6 +8294,20 @@ Terms that the plan homes, by chapter:
 | 12 | Borcherds algebra; imaginary simple root; moonshine module; McKay-Thompson series | đại số Borcherds; nghiệm đơn ảo; môđun moonshine; chuỗi McKay-Thompson |
 | 12 | monstrous moonshine; monster Lie algebra; umbral moonshine | moonshine quái vật; đại số Lie quái vật; moonshine umbral |
 
+A20 Chapter 7 (the Weyl-Kac character formula) chose these words. The registry gives công thức đặc trưng Weyl-Kac, đồng nhất thức mẫu thức, định lý Gabber-Kac, sự chuyên biệt hóa chính, hệ thức Serre, đại số Lie tự do and đặc trưng hình thức. The standard invariant form of Chapter 3 is always dạng bất biến chuẩn, as in the row of Chapter 3 above, because dạng chuẩn is a normal form. In a history, "Kac stated the formula" is "Kac phát biểu công thức", because "chỉ phát biểu" marks a theorem that this book does not prove.
+
+| English | Vietnamese |
+|---|---|
+| formal sum; support; locally finite (family) | tổng hình thức; giá; hữu hạn địa phương |
+| radical (the ideal $\mathfrak{r}$ of Chapter 2); Serre elements | căn; các phần tử Serre |
+| Bernstein-Gelfand-Gelfand resolution; homology of $\mathfrak{n}_-$ with coefficients in $L$ | giải thức Bernstein-Gelfand-Gelfand; đồng điều của $\mathfrak{n}_-$ với hệ số trong $L$ |
+| chains; boundary (operator) | các xích; toán tử bờ |
+| depth (of a weight); transpose (of a matrix); constant term | độ sâu; ma trận chuyển vị; số hạng hằng |
+| basic module; partitions of $k$ into odd parts | môđun cơ bản; các phân hoạch của $k$ thành các phần lẻ |
+| maximal choice (of Mathieu) | lựa chọn cực đại |
+| Schubert variety; Demazure character formula; vanishing theorem | đa tạp Schubert; công thức đặc trưng Demazure; định lý triệt tiêu |
+| truncated identity; well-ordered support | đồng nhất thức cắt cụt; giá được sắp thứ tự tốt |
+
 ### 5.65 Dimension and continua (G27)
 
 These words were decided from the plan (docs/plan/102_g27.md) and compared with the registry and with the Vietnamese pages of G5, G1 and N3. They hold for the whole volume. The words of those volumes stay: phủ mở (open cover), số Lebesgue (Lebesgue number), tập Cantor (Cantor set), khối lập phương Hilbert (Hilbert cube), khối lập phương Cantor (Cantor cube), ε-xích (ε-chain), điểm cắt (cut point), đường cong sin của nhà tôpô (topologist's sine curve), hoàn toàn không liên thông (totally disconnected), không gian Baire (Baire space), tập gầy (meagre set), không gian Ba Lan (Polish space), nhóm tôpô (topological group), đa tạp tôpô (topological manifold), không gian paracompact (paracompact space), họ hữu hạn địa phương (locally finite family), σ-hữu hạn địa phương (σ-locally finite), phân hoạch đơn vị (partition of unity), compact hóa một điểm (one-point compactification), compact hóa Stone-Čech (Stone-Čech compactification), phức đơn hình (simplicial complex), phép chia trọng tâm (barycentric subdivision), sao mở (open star), phép co rút lên một không gian con (retraction), phép co rút biến dạng (deformation retraction), không gian co rút được (contractible space), tính chất điểm bất động (fixed point property), định lý bất biến miền (invariance of domain), giới hạn thuận (direct limit), trụ ánh xạ (mapping cylinder), nón trên một không gian (cone on a space) and tính chất mở rộng đồng luân (homotopy extension property). The back matter of G5 already writes bông tai Hawaii (Hawaiian earring) and giả cung (pseudo-arc), and G27 keeps both.
@@ -8898,7 +8912,7 @@ Words that need a choice:
 | core; quotient (of a partition) | lõi; thương |
 | type (of a p-group); cotype | kiểu; kiểu của thương |
 | ballot; candidate; vote | cuộc bầu cử; ứng cử viên; phiếu |
-| tournament (of players) | vòng đấu |
+| tournament (of players) | giải đấu, as in D1 and D2 |
 | plane partition in a box | phân hoạch phẳng trong hộp |
 | proper colouring; acyclic orientation; sink | cách tô màu đúng; định hướng không chu trình; đỉnh chìm |
 | saturated chain | xích bão hòa |
@@ -8944,7 +8958,7 @@ Words that need a choice:
 | Characteristic Classes (title of G11) | Các lớp đặc trưng |
 | characteristic class; characteristic number; character | lớp đặc trưng; số đặc trưng; đặc trưng. Đặc số is the characteristic of a field |
 | Euler characteristic | đặc trưng Euler |
-| base space; total space; fibre | không gian đáy; không gian toàn phần; thớ. A good base of Section 1.9 is đáy tốt, defined at its first use |
+| base space; total space; fibre | không gian đáy; không gian toàn phần; thớ. A good base (Section 1.2) is đáy tốt, defined at its first use |
 | fibre bundle; fibration; Serre fibration | phân thớ; thớ hóa; thớ hóa Serre. A bundle is never called thớ hóa |
 | rank of a bundle; line bundle; complex line bundle | hạng; phân thớ đường, as in G4; phân thớ đường phức. G12 has once phân thớ đường thẳng for the same notion |
 | subbundle; complement of a subbundle | phân thớ con; phân thớ bù |
@@ -9074,6 +9088,30 @@ Terms that the plan homes, by chapter:
 | 12 | split torus; anisotropic torus; Weil restriction | xuyến chẻ ra; xuyến phi đẳng hướng; phép hạn chế Weil |
 | 12 | split reductive group; quasi-split group; star action of Galois | nhóm reductive chẻ ra; nhóm tựa chẻ ra; tác động sao của Galois |
 | 12 | Lang's theorem; Langlands dual group; L-group | định lý Lang; nhóm đối ngẫu Langlands; nhóm L |
+
+A11 Chapter 1 chose these words in the translation and the second reading. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| augmentation ideal | iđêan bổ sung |
+| comorphism (of Frobenius) | đối cấu xạ |
+| relative Frobenius | cấu xạ Frobenius tương đối |
+| dual numbers; the ring k[ε] | các số đối ngẫu; vành các số đối ngẫu |
+| fat point | điểm béo |
+| derivation; derivation into k_e | phép suy dẫn, as in A9; G7 calls a derivation at a point phép đạo hàm tại điểm đó, and the text says so once |
+| respects (a map, a structure) | tương thích với |
+| preserves | bảo toàn |
+| factorial ring | miền phân tích duy nhất |
+| evaluation | phép lấy giá trị |
+| antipode | ánh xạ đối cực |
+| pullback; fibre | phép kéo lùi; thớ |
+| affine algebraic group (of points) | nhóm đại số afin |
+| reduced subgroup scheme | lược đồ nhóm con rút gọn |
+| as groups; as algebras | với tư cách nhóm; với tư cách đại số |
+| write X for Y | ký hiệu Y là X, or viết X để chỉ Y |
+| occurs (every value occurs) | đạt được |
+| Conventions (heading); What comes next (last section) | Quy ước; Tiếp theo là gì |
+| plan of the proof | kế hoạch chứng minh |
 
 ### 5.75 Homotopy theory (G10)
 

@@ -10,7 +10,7 @@ Các đồng nhất thức của một đại số tạo thành một tập lớ
 
 ## Mọi đồng nhất thức cùng một lúc
 
-Cho $A$ là một $k$-đại số, và cho $\operatorname{Id}(A)$ là tập các $f \in k\langle X \rangle$ với $f(a_1, \dots, a_n) = 0$ với mọi $a_i \in A$, cùng với $0$. Tập này là một iđêan của $k\langle X \rangle$. Tập này cũng đóng với các phép thế: nếu $f \in \operatorname{Id}(A)$, thì việc thay mỗi biến $x_i$ của $f$ bằng một đa thức $g_i$ cho một phần tử của $\operatorname{Id}(A)$. Ta gọi một iđêan có tính chất này là một T-iđêan. Một tập $\mathcal{B} \subseteq \operatorname{Id}(A)$ là một cơ sở của các đồng nhất thức của $A$ nếu $\operatorname{Id}(A)$ là T-iđêan nhỏ nhất chứa $\mathcal{B}$. Theo ngôn ngữ của [@drensky2026, Definitions 1.3 and 1.5], các đại số thỏa mọi đồng nhất thức trong $\mathcal{B}$ tạo thành một đa tạp, và $\mathcal{B}$ là một cơ sở của đa tạp đó.
+Cho $A$ là một $k$-đại số, và cho $\operatorname{Id}(A)$ là tập các $f \in k\langle X \rangle$ sao cho $f(a_1, \dots, a_n) = 0$ với mọi $a_i \in A$, cùng với $0$. Tập này là một iđêan của $k\langle X \rangle$. Tập này cũng đóng với các phép thế: nếu $f \in \operatorname{Id}(A)$, thì việc thay mỗi biến $x_i$ của $f$ bằng một đa thức $g_i$ cho một phần tử của $\operatorname{Id}(A)$. Ta gọi một iđêan có tính chất này là một T-iđêan. Một tập $\mathcal{B} \subseteq \operatorname{Id}(A)$ là một cơ sở của các đồng nhất thức của $A$ nếu $\operatorname{Id}(A)$ là T-iđêan nhỏ nhất chứa $\mathcal{B}$. Theo ngôn ngữ của [@drensky2026, Definitions 1.3 and 1.5], các đại số thỏa mọi đồng nhất thức trong $\mathcal{B}$ tạo thành một đa tạp, và $\mathcal{B}$ là một cơ sở của đa tạp đó.
 
 Với $M_2(k)$, ta đã gặp các đồng nhất thức $s_4$ và @eq:plyi-wagner. Câu hỏi liệu mọi T-iđêan có một cơ sở hữu hạn hay không là bài toán Specht. Kemer đã trả lời câu hỏi này cho các đại số kết hợp trên một trường có đặc số $0$: mọi đa tạp các đại số kết hợp đều có một cơ sở hữu hạn của các đồng nhất thức đa thức của nó [@drensky2026, Theorem 4.15]. Trong đặc số dương, điều này sai: có những đa tạp các đại số kết hợp không có cơ sở hữu hạn nào [@drensky2026, Section 9].
 
@@ -33,6 +33,6 @@ Với $n$ tổng quát, bậc nhỏ nhất của một đa thức tâm của $M_
 ::: check chk:plyi-next
 
 1. Chỉ ra rằng $\operatorname{Id}(A)$ là một iđêan của $k\langle X \rangle$.
-2. Vì sao $c_n(A) = n!$ với đại số tự do $A = k\langle x_1, x_2, \dots \rangle$, và $c_n(A) = 1$ với một đại số giao hoán khác không có đơn vị $A$?
+2. Vì sao $c_n(A) = n!$ với đại số tự do $A = k\langle x_1, x_2, \dots \rangle$, và $c_n(A) = 1$ với một đại số giao hoán có đơn vị $A \neq 0$?
 3. Chỉ ra rằng $c_n(A) = 0$ với mọi $n \geq 1$ khi và chỉ khi $A$ thỏa $x_1$, tức là $A = 0$.
 :::

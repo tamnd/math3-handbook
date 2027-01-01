@@ -49,7 +49,7 @@ title: Solutions
 ::: answer chk:plyi-kurosh
 1. A product of $r$ strictly upper triangular matrices has entry $0$ at $(i, j)$ unless $j - i \geq r$. So every product of $n$ elements is $0$, and $N^n = 0$; in particular $a^n = 0$ for all $a \in N$. So $N$ satisfies $x_1 x_2 \cdots x_n$, of degree $n$.
 2. $\varphi(x_1^2) = (x_1 x_2 - x_2 x_1)^2 = x_1 x_2 x_1 x_2 - x_1 x_2 x_2 x_1 - x_2 x_1 x_1 x_2 + x_2 x_1 x_2 x_1$.
-3. $N^1$ satisfies no identity. If it satisfied $f$, then its constant term would be $0$, and the subalgebra $N$ would satisfy $f$. Then $N$ would have finite dimension by @prop:plyi-kurosh, part 2. So the hypothesis of @thm:plyi-shirshov fails.
+3. $N^1$ satisfies no identity. If it satisfied $f$, then the constant term of $f$ would be $0$, and the subalgebra $N$ would satisfy $f$. Then $N$ would have finite dimension by @prop:plyi-kurosh, part 2. So the hypothesis of @thm:plyi-shirshov fails.
 :::
 
 ::: answer chk:plyi-next

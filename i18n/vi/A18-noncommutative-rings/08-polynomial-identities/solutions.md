@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A18-noncommutative-rings/08-polynomial-identities/solutions.md
-source_hash: "f4bc54a6"
+source_hash: "f4fd01d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:plyi-kaplansky
 1. $V = \mathbb{C}^3$ là một môđun đơn trung thành, với $D = \mathbb{C}$ và $m = 3$. Tâm là $F = \mathbb{C} I \cong \mathbb{C}$, và $r = 1$, nên $n = 3$ và $\dim_F A = 9$. Chiều trên $\mathbb{R}$ là $18$, không phải là một số chính phương; định lý đo chiều trên tâm. Đồng nhất thức $s_6$ bậc $d = 6$ cho $2n = 6 \leq d$.
 2. $D$ là nguyên thủy trái với $m = 1$, nên chiều của $D$ trên tâm của nó là $r^2$, với $2r \leq 4$. Nếu $r = 1$, thì $D$ bằng tâm của nó và thỏa $s_2$. Vậy $r = 2$, và chiều bằng $4$, như với $\mathbb{H}$.
-3. $V$ là một $\operatorname{End}_k(V)$-môđun đơn trung thành: mỗi vectơ khác không được một ánh xạ tuyến tính nào đó gửi đến mỗi vectơ. Vành chia của nó là $k$, và $\dim V_k$ vô hạn. Nếu $\operatorname{End}_k(V)$ có một đồng nhất thức, thì @lem:plyi-primitive-bound, phần 2, sẽ làm cho chiều này hữu hạn.
+3. $V$ là một $\operatorname{End}_k(V)$-môđun đơn trung thành: với mỗi vectơ khác không $v$ và mỗi vectơ $w$, có một ánh xạ tuyến tính biến $v$ thành $w$. Vành chia của nó là $k$, và $\dim V_k$ vô hạn. Nếu $\operatorname{End}_k(V)$ có một đồng nhất thức, thì @lem:plyi-primitive-bound, phần 2, sẽ làm cho chiều này hữu hạn.
 :::
 
 ::: answer chk:plyi-shirshov
@@ -46,7 +46,7 @@ reviewed_by: ""
 
 ::: answer chk:plyi-nil
 1. $(x_1 + x_2)^2 = x_1^2 + 2 x_1 x_2 + x_2^2 = 2 x_1 x_2$, và $(x_1 + x_2)^3 = 2 x_1^2 x_2 + 2 x_1 x_2^2 = 0$. Bình phương bằng $0$ khi và chỉ khi $k$ có đặc số $2$.
-2. Nếu $A$ không có $1$, thì $x$ không nhất thiết là một tích $ax$. Chẳng hạn, trong đại số $kx$ với $x^2 = 0$, ta có $Ax = 0$. Chứng minh chỉ dùng $x$ làm đối số thứ nhất của $h$, và nó xét riêng trường hợp $\lambda = 0$. Chứng minh chỉ cần $\lambda$ là một iđêan trái nằm trong $L$.
+2. Nếu $A$ không có đơn vị, thì $x$ không nhất thiết là một tích $ax$. Chẳng hạn, trong đại số $kx$ với $x^2 = 0$, ta có $Ax = 0$. Chứng minh chỉ dùng $x$ làm đối số thứ nhất của $h$, và nó xét riêng trường hợp $\lambda = 0$. Chứng minh chỉ cần $\lambda$ là một iđêan trái nằm trong $L$.
 3. Chỉ có $0$. Cho $L$ là một iđêan trái khác không, và cho $a \in L$ có một phần tử $\alpha = a_{il} \neq 0$. Khi đó $b = E_{li} a = \sum_j a_{ij} E_{lj}$ thuộc $L$. Vì $E_{lj} E_{lj'} = \delta_{jl} E_{lj'}$, ta được $b^2 = a_{il} \sum_{j'} a_{ij'} E_{lj'} = \alpha b$. Vậy $b^e = \alpha^{e-1} b \neq 0$ với mọi $e \geq 1$, và $L$ không nil. Điều này khớp với @prop:plyi-semiprime: $M_2(k)$ đơn, nên nó nửa nguyên tố, và nó thỏa $s_4$.
 :::
 
@@ -58,7 +58,7 @@ reviewed_by: ""
 
 ::: answer chk:plyi-next
 1. Nếu $f, g \in \operatorname{Id}(A)$ và $\lambda \in k$, thì các giá trị của $f + g$ và $\lambda f$ là tổng và bội của $0$. Với mọi $p \in k\langle X \rangle$, giá trị của $pf$ là giá trị của $p$ nhân với giá trị của $f$, tức là bằng $0$; vậy $pf$ và $fp$ thuộc $\operatorname{Id}(A)$.
-2. Trong đại số tự do, giá trị của $f \in P_n$ tại $x_1, \dots, x_n$ chính là $f$. Vậy $P_n \cap \operatorname{Id}(A) = 0$ và $c_n(A) = n!$. Trong một $A$ giao hoán, giá trị của $f = \sum_\sigma \alpha_\sigma x_{\sigma(1)} \cdots x_{\sigma(n)}$ là $(\sum_\sigma \alpha_\sigma) a_1 \cdots a_n$. Tại $a_1 = \dots = a_n = 1$, giá trị này là $\sum_\sigma \alpha_\sigma$. Vậy $f \in \operatorname{Id}(A)$ khi và chỉ khi $\sum_\sigma \alpha_\sigma = 0$. Đây là một không gian con có chiều $n! - 1$, và $c_n(A) = 1$.
+2. Trong đại số tự do, giá trị của $f \in P_n$ tại $x_1, \dots, x_n$ chính là $f$. Vậy $P_n \cap \operatorname{Id}(A) = 0$ và $c_n(A) = n!$. Trong một đại số giao hoán $A$, giá trị của $f = \sum_\sigma \alpha_\sigma x_{\sigma(1)} \cdots x_{\sigma(n)}$ là $(\sum_\sigma \alpha_\sigma) a_1 \cdots a_n$. Tại $a_1 = \dots = a_n = 1$, giá trị này là $\sum_\sigma \alpha_\sigma$. Vậy $f \in \operatorname{Id}(A)$ khi và chỉ khi $\sum_\sigma \alpha_\sigma = 0$. Đây là một không gian con có chiều $n! - 1$, và $c_n(A) = 1$.
 3. Nếu $c_1(A) = 0$, thì $x_1 \in \operatorname{Id}(A)$, nên mọi $a \in A$ đều bằng $0$. Ngược lại, trên $A = 0$, mọi đa thức đều triệt tiêu, nên $P_n \subseteq \operatorname{Id}(A)$ và $c_n(A) = 0$.
 :::
 
@@ -106,7 +106,7 @@ Nếu $N$ có đơn vị $1$, thì $1 = 1^2 = 0$ và $N = 0$. Trong đặc số 
 
 2. Quy nạp theo $j$. Trường hợp $j = 0$ là hiển nhiên. Theo @lem:weya-brackets, $\partial x^{a'} = x^{a'} \partial + a' x^{a'-1}$ với mọi $a'$. Vậy nhân $x^a \partial^j + \sum c \, x^{a'} \partial^{j'}$ bên trái với $\partial$, ta được $x^a \partial^{j+1}$ cộng với các hạng tử có số mũ của $\partial$ không lớn hơn $j$.
 
-Do đó $e_{j,a,b} = \partial^j x^a \partial^{pb}$ bằng $x^a \partial^{j + pb}$ cộng với các hạng tử $x^{a'} \partial^{c'}$ với $c' < j + pb$. Phép chia có dư làm cho $(j, a, b) \mapsto (a, j + pb)$ là một song ánh lên mọi cặp $(a, c)$ với $a, c \geq 0$. *Độc lập:* trong một hệ thức $\sum \lambda_{j,a,b} e_{j,a,b} = 0$ có một $\lambda \neq 0$, cho $c$ là giá trị lớn nhất của $j + pb$ với $\lambda_{j,a,b} \neq 0$. Các hạng tử chứa $\partial^c$ chỉ đến từ những $e_{j,a,b}$ với $j + pb = c$, và chúng là $\sum_a \lambda_{j,a,b} x^a \partial^c$. Theo @prop:weya-basis, tổng này khác $0$, mâu thuẫn. *Sinh:* quy nạp theo $c$, $x^a \partial^c$ bằng $e_{j,a,b}$ trừ đi một tổ hợp của các $x^{a'} \partial^{c'}$ với $c' < c$. Vậy các $e_{j,a,b}$ tạo thành một cơ sở. Vì $R$ được sinh bởi các $x^a \partial^{pb}$, ta được $A_1 = \bigoplus_{j=0}^{p-1} \partial^j R$, và $r \mapsto \partial^j r$ là đơn ánh. Vậy $A_1$ tự do trên $R$ với cơ sở $1, \partial, \dots, \partial^{p-1}$.
+Do đó $e_{j,a,b} = \partial^j x^a \partial^{pb}$ bằng $x^a \partial^{j + pb}$ cộng với các hạng tử $x^{a'} \partial^{c'}$ với $c' < j + pb$. Phép chia có dư làm cho $(j, a, b) \mapsto (a, j + pb)$ là một song ánh lên tập mọi cặp $(a, c)$ với $a, c \geq 0$. *Độc lập:* trong một hệ thức $\sum \lambda_{j,a,b} e_{j,a,b} = 0$ có một $\lambda \neq 0$, cho $c$ là giá trị lớn nhất của $j + pb$ với $\lambda_{j,a,b} \neq 0$. Các hạng tử chứa $\partial^c$ chỉ đến từ những $e_{j,a,b}$ với $j + pb = c$, và chúng là $\sum_a \lambda_{j,a,b} x^a \partial^c$. Theo @prop:weya-basis, tổng này khác $0$, mâu thuẫn. *Sinh:* quy nạp theo $c$, $x^a \partial^c$ bằng $e_{j,a,b}$ trừ đi một tổ hợp của các $x^{a'} \partial^{c'}$ với $c' < c$. Vậy các $e_{j,a,b}$ tạo thành một cơ sở. Vì $R$ được sinh bởi các $x^a \partial^{pb}$, ta được $A_1 = \bigoplus_{j=0}^{p-1} \partial^j R$, và $r \mapsto \partial^j r$ là đơn ánh. Vậy $A_1$ tự do trên $R$ với cơ sở $1, \partial, \dots, \partial^{p-1}$.
 
 3. $L_u(vr) = uvr = L_u(v) r$. Ngoài ra $L_{uu'} = L_u L_{u'}$, $L_{u + u'} = L_u + L_{u'}$ và $L_1 = \mathrm{id}$, và $u \mapsto L_u$ là đơn ánh, vì $L_u(1) = u$. Với một $\varphi$ là $R$-tuyến tính, viết $\varphi(\partial^j) = \sum_i \partial^i r_{ij}$. Vì $R$ giao hoán, $\varphi \mapsto (r_{ij})$ là một đẳng cấu vành từ $\operatorname{End}_R(A_1)$ lên $M_p(R)$: với $\psi$ có ma trận $(r'_{lj})$, ta có $\varphi \psi (\partial^j) = \sum_l \varphi(\partial^l) r'_{lj} = \sum_i \partial^i \sum_l r_{il} r'_{lj}$.
 
@@ -120,13 +120,13 @@ Cho $A = Z a_1 + \dots + Z a_n$. Với $z \in Z$, phần tử $z$ giao hoán v�
 ::: solution exr:plyi-exterior-infinite
 1. Như trong Bước 2 của chứng minh của @thm:plyi-amitsur-levitzki, $e_{\sigma(1)} \cdots e_{\sigma(m)} = \operatorname{sgn}(\sigma) \, e_1 \cdots e_m$. Vậy $s_m(e_1, \dots, e_m) = \sum_\sigma \operatorname{sgn}(\sigma)^2 e_1 \cdots e_m = m! \, e_1 \cdots e_m$.
 
-Ta chỉ ra rằng $e_1 \cdots e_m \neq 0$. Cho $V_m$ là không gian sinh bởi $e_1, \dots, e_m$, và $\pi : V \to V_m$ là ánh xạ tuyến tính giữ cố định $e_1, \dots, e_m$ và gửi các $e_i$ khác đến $0$. Theo A6, @thm:talg-universal, $\pi$ cho một đồng cấu $T(V) \to \Lambda(V_m)$. Đồng cấu này gửi $v \otimes v$ đến $\pi(v) \wedge \pi(v) = 0$, nên nó phân tích qua $\Lambda(V)$ (A6, @def:talg-exterior-algebra). Nó gửi $e_1 \cdots e_m$ đến $e_1 \wedge \dots \wedge e_m$, một vectơ cơ sở theo A6, @thm:talg-exterior-basis. Vậy $e_1 \cdots e_m \neq 0$, và $m! \neq 0$ trong đặc số $0$. Do đó $E$ không thỏa $s_m$, với mọi $m$.
+Ta chỉ ra rằng $e_1 \cdots e_m \neq 0$. Cho $V_m$ là không gian sinh bởi $e_1, \dots, e_m$, và $\pi : V \to V_m$ là ánh xạ tuyến tính giữ cố định $e_1, \dots, e_m$ và biến các $e_i$ khác thành $0$. Theo A6, @thm:talg-universal, $\pi$ cho một đồng cấu $T(V) \to \Lambda(V_m)$. Đồng cấu này biến $v \otimes v$ thành $\pi(v) \wedge \pi(v) = 0$, nên nó phân tích qua $\Lambda(V)$ (A6, @def:talg-exterior-algebra). Nó biến $e_1 \cdots e_m$ thành $e_1 \wedge \dots \wedge e_m$, một vectơ cơ sở theo A6, @thm:talg-exterior-basis. Vậy $e_1 \cdots e_m \neq 0$, và $m! \neq 0$ trong đặc số $0$. Do đó $E$ không thỏa $s_m$, với mọi $m$.
 
 2. $p! = 0$ trong $\mathbb{F}_p$, nên $s_p(e_1, \dots, e_p) = 0$; lập luận của phần 1 không còn dùng được. Với $p = 2$, $E$ giao hoán theo @ex:plyi-exterior, nên nó thỏa $s_2$.
 :::
 
 ::: solution exr:plyi-group-algebra
-1. Mỗi $g \in G$ bằng $g_i h$ với đúng một $i$ và một $h \in H$. Vậy cơ sở $G$ của $k[G]$ là hợp rời nhau của các tập $g_i H$, và $k[G] = \bigoplus_i g_i k[H]$. Ánh xạ $h \mapsto g_i h$ gửi cơ sở $H$ của $k[H]$ lên cơ sở $g_i H$ của $g_i k[H]$, nên $r \mapsto g_i r$ là một song ánh $k[H] \to g_i k[H]$. Vậy $g_1, \dots, g_n$ là một cơ sở của $k[G]$ trên $k[H]$.
+1. Mỗi $g \in G$ bằng $g_i h$ với đúng một $i$ và một $h \in H$. Vậy cơ sở $G$ của $k[G]$ là hợp rời nhau của các tập $g_i H$, và $k[G] = \bigoplus_i g_i k[H]$. Ánh xạ $h \mapsto g_i h$ biến cơ sở $H$ của $k[H]$ lên cơ sở $g_i H$ của $g_i k[H]$, nên $r \mapsto g_i r$ là một song ánh $k[H] \to g_i k[H]$. Vậy $g_1, \dots, g_n$ là một cơ sở của $k[G]$ trên $k[H]$.
 2. Như trong phần 3 và phần 4 của @exr:plyi-weyl-char-p, $u \mapsto L_u$ nhúng $k[G]$ vào $\operatorname{End}_{k[H]}(k[G]) \cong M_n(k[H])$. Vành $k[H]$ giao hoán, vì $H$ là abel. Vậy $M_n(k[H])$ thỏa $s_{2n}$ theo @thm:plyi-amitsur-levitzki, và $k[G]$ cũng vậy.
 :::
 
@@ -135,7 +135,7 @@ Cho $f$ là một đồng nhất thức của $R$. Giả sử $a, b \in R$ sinh 
 :::
 
 ::: solution exr:plyi-compute
-1. Tâm $\mathbb{Q} I$ làm cho $f$ tuyến tính theo mỗi đối số, và bốn ma trận đơn vị cơ sở sinh ra $M_2(\mathbb{Q})$. Vậy $f$ triệt tiêu trên $M_2(\mathbb{Q})$ khi và chỉ khi $f$ triệt tiêu tại mọi $4^m$ danh sách các ma trận đơn vị cơ sở. Tại một danh sách $(E_{i_1 j_1}, \dots, E_{i_m j_m})$, giá trị là $\sum_\sigma \alpha_\sigma E_{i_{\sigma(1)} j_{\sigma(1)}} \cdots E_{i_{\sigma(m)} j_{\sigma(m)}}$. Mỗi tích bằng $0$ hoặc là một ma trận đơn vị cơ sở. Bốn phần tử của giá trị này là các dạng tuyến tính theo các $\alpha_\sigma$, nên ta được $4 \cdot 4^m$ phương trình với $m!$ ẩn.
+1. Tâm $\mathbb{Q} I$ làm cho $f$ tuyến tính theo mỗi đối số, và bốn ma trận đơn vị cơ sở sinh ra $M_2(\mathbb{Q})$. Vậy $f$ triệt tiêu trên $M_2(\mathbb{Q})$ khi và chỉ khi $f$ triệt tiêu tại tất cả $4^m$ danh sách các ma trận đơn vị cơ sở. Tại một danh sách $(E_{i_1 j_1}, \dots, E_{i_m j_m})$, giá trị là $\sum_\sigma \alpha_\sigma E_{i_{\sigma(1)} j_{\sigma(1)}} \cdots E_{i_{\sigma(m)} j_{\sigma(m)}}$. Mỗi tích bằng $0$ hoặc là một ma trận đơn vị cơ sở. Bốn phần tử của giá trị này là các dạng tuyến tính theo các $\alpha_\sigma$, nên ta được $4 \cdot 4^m$ phương trình với $m!$ ẩn.
 2. Với $m \leq 3$, nghiệm duy nhất là $0$. Điều này cũng suy ra từ @prop:plyi-staircase, phần 3, vì một nghiệm khác không là một đồng nhất thức có bậc nhỏ hơn $4$. Với $m = 4$, chương trình tìm thấy một không gian chiều $1$, và vectơ cơ sở của nó là một bội của $(\operatorname{sgn} \sigma)_\sigma$. Vậy không gian này được sinh bởi $s_4$, và $s_4$ là một nghiệm theo @ex:plyi-four-orders. `TestMultilinearM2` kiểm tra các kết quả này bằng số học hữu tỉ chính xác, và `TestMultilinearSmall` kiểm tra trường hợp $M_1(\mathbb{Q}) = \mathbb{Q}$.
 :::
 

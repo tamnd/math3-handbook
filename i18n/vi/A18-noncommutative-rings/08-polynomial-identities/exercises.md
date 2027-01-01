@@ -39,7 +39,7 @@ Chỉ ra rằng $A$ thỏa $x_1^3$ khi và chỉ khi $A$ thỏa $g$. Gợi ý: c
 :::
 
 ::: exercise exr:plyi-square-zero {level=2}
-Cho $k$ có đặc số khác $2$, và cho $N$ là một $k$-đại số không có đơn vị, với $a^2 = 0$ với mọi $a \in N$. Chỉ ra rằng $abc = 0$ với mọi $a, b, c \in N$. Gợi ý: theo @ex:plyi-linearize-square, $ab = -ba$. Chỉ ra rằng $abc = bca$ và $abc = -bca$. Vì sao $N$ phải không có đơn vị?
+Cho $k$ có đặc số khác $2$, và cho $N$ là một $k$-đại số không có đơn vị sao cho $a^2 = 0$ với mọi $a \in N$. Chỉ ra rằng $abc = 0$ với mọi $a, b, c \in N$. Gợi ý: theo @ex:plyi-linearize-square, $ab = -ba$. Chỉ ra rằng $abc = bca$ và $abc = -bca$. Vì sao $N$ phải không có đơn vị?
 :::
 
 ::: exercise exr:plyi-same-multilinear {level=2}
@@ -66,7 +66,7 @@ Cho $A$ là một $k$-đại số có đơn vị và $Z$ là một vành con c�
 Cho $V$ là một $k$-không gian với một cơ sở vô hạn $e_1, e_2, \dots$, và cho $E = \Lambda(V)$.
 
 1. Chỉ ra rằng $s_m(e_1, \dots, e_m) = m! \, e_1 e_2 \cdots e_m$. Suy ra rằng $E$ không thỏa đa thức chuẩn nào khi $k$ có đặc số $0$.
-2. Cho $k = \mathbb{F}_p$. Chỉ ra rằng $s_p(e_1, \dots, e_p) = 0$. Khi $p = 2$, khi đó $E$ có thỏa $s_2$ không?
+2. Cho $k = \mathbb{F}_p$. Chỉ ra rằng $s_p(e_1, \dots, e_p) = 0$. Khi $p = 2$, $E$ có thỏa $s_2$ không?
 :::
 
 ::: exercise exr:plyi-group-algebra {level=2}
@@ -77,13 +77,13 @@ Cho $G$ là một nhóm có một nhóm con abel $H$ với chỉ số hữu hạ
 :::
 
 ::: exercise exr:plyi-domain-ore {level=2}
-Cho $R$ là một $k$-đại số, là một miền và thỏa một đồng nhất thức đa thức. Chỉ ra rằng $R$ là một miền Ore trái và phải. Gợi ý: dùng @thm:oreq-jategaonkar và @prop:plyi-no-identity, phần 1.
+Cho $R$ là một $k$-đại số, đồng thời là một miền, và thỏa một đồng nhất thức đa thức. Chỉ ra rằng $R$ là một miền Ore trái và phải. Gợi ý: dùng @thm:oreq-jategaonkar và @prop:plyi-no-identity, phần 1.
 :::
 
 ::: exercise exr:plyi-compute {level=2 compute=true}
 Dùng `MultilinearIdentities` của `examples/A18/identities`, hoặc một chương trình của riêng bạn với số học hữu tỉ chính xác. Một đa thức đa tuyến tính bậc $m$ được cho bởi $m!$ hệ số $\alpha_\sigma$ của nó.
 
-1. Giải thích vì sao $f$ là một đồng nhất thức của $M_2(\mathbb{Q})$ khi và chỉ khi $f$ có giá trị $0$ trên mọi $4^m$ danh sách các ma trận đơn vị cơ sở. Viết các điều kiện này thành những phương trình tuyến tính theo các $\alpha_\sigma$.
+1. Giải thích vì sao $f$ là một đồng nhất thức của $M_2(\mathbb{Q})$ khi và chỉ khi $f$ có giá trị $0$ trên tất cả $4^m$ danh sách các ma trận đơn vị cơ sở. Viết các điều kiện này thành những phương trình tuyến tính theo các $\alpha_\sigma$.
 2. Giải các phương trình với $m = 1, 2, 3, 4$. Chỉ ra rằng khi $m \leq 3$, ngoài $0$ không có nghiệm nào khác, và khi $m = 4$, các nghiệm tạo thành một không gian chiều $1$, sinh bởi các hệ số của $s_4$.
 :::
 
@@ -92,7 +92,7 @@ Cho $C \neq 0$ và $n \geq 1$. Chỉ ra rằng $M_n(C)$ thỏa $s_m$ khi và ch�
 :::
 
 ::: exercise exr:plyi-trails {level=3}
-Cho $n \geq 1$. Một mũi tên là một cặp $(i, j)$ với $1 \leq i, j \leq n$; nó đi từ $i$ đến $j$, và được phép có $i = j$. Cho $\Gamma$ là một danh sách $2n$ mũi tên khác nhau $\gamma_1, \dots, \gamma_{2n}$. Một lối đi từ $u$ đến $v$ qua $\Gamma$ là một thứ tự $\gamma_{\sigma(1)}, \dots, \gamma_{\sigma(2n)}$ của mọi mũi tên, với $\sigma \in S_{2n}$. Trong thứ tự đó, $\gamma_{\sigma(1)}$ bắt đầu tại $u$, $\gamma_{\sigma(2n)}$ kết thúc tại $v$, và mỗi mũi tên kết thúc tại nơi mũi tên kế tiếp bắt đầu. Dấu của lối đi là $\operatorname{sgn}(\sigma)$. Cho $T_{uv}(\Gamma)$ là tổng các dấu của những lối đi từ $u$ đến $v$.
+Cho $n \geq 1$. Một mũi tên là một cặp $(i, j)$ với $1 \leq i, j \leq n$; nó đi từ $i$ đến $j$, và được phép có $i = j$. Cho $\Gamma$ là một danh sách $2n$ mũi tên khác nhau $\gamma_1, \dots, \gamma_{2n}$. Một lối đi từ $u$ đến $v$ qua $\Gamma$ là một thứ tự $\gamma_{\sigma(1)}, \dots, \gamma_{\sigma(2n)}$ của tất cả các mũi tên, với $\sigma \in S_{2n}$. Trong thứ tự đó, $\gamma_{\sigma(1)}$ bắt đầu tại $u$, $\gamma_{\sigma(2n)}$ kết thúc tại $v$, và mỗi mũi tên kết thúc tại nơi mũi tên kế tiếp bắt đầu. Dấu của lối đi là $\operatorname{sgn}(\sigma)$. Cho $T_{uv}(\Gamma)$ là tổng các dấu của những lối đi từ $u$ đến $v$.
 
 1. Cho $a_t = E_{ij}$ với $\gamma_t = (i, j)$. Chỉ ra rằng $s_{2n}(a_1, \dots, a_{2n}) = \sum_{u, v} T_{uv}(\Gamma) \, E_{uv}$ trong $M_n(\mathbb{Z})$.
 2. Chỉ ra rằng hai điều sau tương đương: (a) $T_{uv}(\Gamma) = 0$ với mọi danh sách $\Gamma$ gồm $2n$ mũi tên khác nhau và với mọi $u, v$; (b) $M_n(C)$ thỏa $s_{2n}$ với mọi vành giao hoán $C$.
@@ -114,7 +114,7 @@ example {R : Type*} [Ring R] :
 ## Cùng trao đổi
 
 - @thm:plyi-amitsur-levitzki đúng trên mọi vành giao hoán, nhưng chứng minh chia cho $2$ và cho $n$. Làm thế nào một chứng minh có phép chia lại cho một kết quả trong đặc số $2$?
-- @thm:plyi-kaplansky biến một phương trình mà mọi phần tử đều thỏa thành một cận cho một chiều. Bước nào của chứng minh dùng đồng nhất thức, và cầu thang của @sec:plyi-lower-bound đóng góp gì?
+- @thm:plyi-kaplansky biến một phương trình mà mọi phần tử đều thỏa thành một cận cho chiều của một không gian. Bước nào của chứng minh dùng đồng nhất thức, và cầu thang của @sec:plyi-lower-bound đóng góp gì?
 - Chứng minh của @thm:plyi-shirshov dùng các từ vô hạn để chỉ ra rằng một tập các từ hữu hạn là hữu hạn. Bạn có thể biến lập luận này thành một cận cho độ dài của các từ cần dùng không?
 - *Dạy lại cho người khác.* Giải thích cho một người bạn vì sao $E_{11}, E_{12}, E_{22}$ cho thấy $M_2(k)$ không thỏa đồng nhất thức nào bậc $3$, bằng hình các mũi tên của @sec:plyi-lower-bound.
 - Dự án: mở rộng `examples/A18/identities` để tính các đồng nhất thức đa tuyến tính bậc $5$ của các ma trận tam giác trên $T_2(\mathbb{Q})$, và so sánh chúng với đồng nhất thức của @exr:plyi-triangular.

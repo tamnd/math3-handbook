@@ -28,17 +28,17 @@ với $1 \leq m \leq d$. Nếu $m = 1$, thì $h = x_1$ và $A = 0$, điều này
 $$ h = x_1 \, g(x_2, \dots, x_m) + h' , $$
 trong đó $g$ đa tuyến tính theo $x_2, \dots, x_m$ với hệ số $1$ tại $x_2 \cdots x_m$, và không đơn thức nào của $h'$ bắt đầu bằng $x_1$.
 
-*Một phần tử có bình phương bằng không.* Cho $a \in L$ với $a \neq 0$, và cho $s$ là số nhỏ nhất với $a^s = 0$. Khi đó $s \geq 2$. Đặt $x = a^{s-1}$. Khi đó $x \neq 0$, $x \in L$, và $x^2 = a^{2s-2} = 0$, vì $2s - 2 \geq s$. Đặt $\lambda = Ax$, một iđêan trái của $A$ nằm trong $L$. Nếu $\lambda = 0$, thì $kx$ là một iđêan trái, vì $A(kx) = 0$, và $(kx)^2 = kx^2 = 0$. Vậy $kx$ là một iđêan trái lũy linh khác không. Từ đây trở đi, cho $\lambda \neq 0$.
+*Một phần tử có bình phương bằng không.* Cho $a \in L$ với $a \neq 0$, và cho $s$ là số nhỏ nhất sao cho $a^s = 0$. Khi đó $s \geq 2$. Đặt $x = a^{s-1}$. Khi đó $x \neq 0$, $x \in L$, và $x^2 = a^{2s-2} = 0$, vì $2s - 2 \geq s$. Đặt $\lambda = Ax$, một iđêan trái của $A$ nằm trong $L$. Nếu $\lambda = 0$, thì $kx$ là một iđêan trái, vì $A(kx) = 0$, và $(kx)^2 = kx^2 = 0$. Vậy $kx$ là một iđêan trái lũy linh khác không. Từ đây trở đi, giả sử $\lambda \neq 0$.
 
 *Đồng nhất thức trên $\lambda$.* Cho $b_2, \dots, b_m \in A$, và đặt $x_1 = x$ và $x_i = b_i x$ với $i \geq 2$ trong $h$. Trong một đơn thức của $h'$, biến $x_1$ đứng ngay sau một $x_i$ nào đó với $i \geq 2$. Vậy đơn thức đó chứa nhân tử $b_i x \cdot x = 0$. Do đó
 $$ 0 = h(x, b_2 x, \dots, b_m x) = x \, g(b_2 x, \dots, b_m x) . $$
 Nhân bên trái với $b \in A$. Vậy $u \, g(u_2, \dots, u_m) = 0$ với mọi $u, u_2, \dots, u_m \in \lambda$.
 
-*Một thương của $\lambda$.* Iđêan trái $\lambda$ đóng với phép nhân, nên $\lambda$ là một đại số không có đơn vị. Cho $T = \{ u \in \lambda : \lambda u = 0 \}$. Đây là một iđêan của đại số $\lambda$: nếu $u \in T$ và $v \in \lambda$, thì $\lambda (vu) \subseteq \lambda u = 0$ và $\lambda (uv) = (\lambda u) v = 0$. Đa thức $g$ có hạng tử tự do bằng $0$, nên $g(u_2, \dots, u_m) \in \lambda$, và đoạn trên chỉ ra rằng phần tử này nằm trong $T$. Vậy đại số $\lambda / T$ thỏa đồng nhất thức $g$ bậc $m - 1 \leq d - 1$.
+*Một đại số thương của $\lambda$.* Iđêan trái $\lambda$ đóng với phép nhân, nên $\lambda$ là một đại số không có đơn vị. Cho $T = \{ u \in \lambda : \lambda u = 0 \}$. Đây là một iđêan của đại số $\lambda$: nếu $u \in T$ và $v \in \lambda$, thì $\lambda (vu) \subseteq \lambda u = 0$ và $\lambda (uv) = (\lambda u) v = 0$. Đa thức $g$ có hạng tử tự do bằng $0$, nên $g(u_2, \dots, u_m) \in \lambda$, và đoạn trên chỉ ra rằng phần tử này nằm trong $T$. Vậy đại số $\lambda / T$ thỏa đồng nhất thức $g$ bậc $m - 1 \leq d - 1$.
 
 *Trường hợp $\lambda = T$.* Khi đó $\lambda \lambda = 0$, và $\lambda$ là một iđêan trái lũy linh khác không của $A$.
 
-*Trường hợp $\lambda \neq T$.* Đại số $\lambda / T$ khác $0$, và nó là nil, vì $\lambda \subseteq L$. Vậy $\lambda / T$ là một iđêan trái nil khác không của chính nó, và nó thỏa một đồng nhất thức có bậc nhỏ hơn $d$. Theo quy nạp, $\lambda / T$ có một iđêan trái lũy linh khác không. Cho $U$ là tạo ảnh của iđêan này trong $\lambda$. Khi đó $U$ là một không gian con với $\lambda U \subseteq U$, $U \not\subseteq T$, và $U^e \subseteq T$ với một $e \geq 1$ nào đó.
+*Trường hợp $\lambda \neq T$.* Đại số $\lambda / T$ khác $0$, và nó là nil, vì $\lambda \subseteq L$. Vậy $\lambda / T$ là một iđêan trái nil khác không của chính nó, và nó thỏa một đồng nhất thức có bậc nhỏ hơn $d$. Theo quy nạp, $\lambda / T$ có một iđêan trái lũy linh khác không. Cho $U$ là nghịch ảnh của iđêan này trong $\lambda$. Khi đó $U$ là một không gian con với $\lambda U \subseteq U$, $U \not\subseteq T$, và $U^e \subseteq T$ với một $e \geq 1$ nào đó.
 
 Ta khẳng định rằng $\lambda U$ là một iđêan trái lũy linh khác không của $A$. Đây là một iđêan trái, vì $A \lambda U \subseteq \lambda U$. Iđêan này khác $0$: nếu $\lambda U = 0$, thì mọi phần tử của $U$ nằm trong $T$. Vì $\lambda U \subseteq U$, ta được $(\lambda U)^e \subseteq U^e \subseteq T$. Vậy
 $$ (\lambda U)^{e+1} \subseteq (\lambda U) \, T \subseteq \lambda \, (\lambda T) = 0 , $$
@@ -48,13 +48,13 @@ vì $U \subseteq \lambda$ và $\lambda T = 0$ (@fig:plyi-nil). Điều này ch�
 :::
 
 ::: figure fig:plyi-nil {fig=a18-plyi-nil width=0.8}
-Các tập trong chứng minh phần 1 của @lem:plyi-nil. Phần tử $x$ của iđêan trái nil $L$ có $x^2 = 0$. Phần tử này không nhất thiết nằm trong $\lambda = Ax$. Iđêan $T$ của $\lambda$ bị $\lambda$ triệt tiêu từ bên trái. Tạo ảnh $U$ của một iđêan trái lũy linh của $\lambda / T$ có $U^e \subseteq T$, và khi đó $(\lambda U)^{e+1} = 0$.
+Các tập trong chứng minh phần 1 của @lem:plyi-nil. Phần tử $x$ của iđêan trái nil $L$ có $x^2 = 0$. Phần tử này không nhất thiết nằm trong $\lambda = Ax$. Iđêan $T$ của $\lambda$ bị $\lambda$ triệt tiêu từ bên trái. Nghịch ảnh $U$ của một iđêan trái lũy linh của $\lambda / T$ có $U^e \subseteq T$, và khi đó $(\lambda U)^{e+1} = 0$.
 :::
 
 Bổ đề không nói rằng $L$ lũy linh. Điều này có thể sai, ngay cả trong một đại số giao hoán.
 
 ::: example ex:plyi-nil-not-nilpotent (Một iđêan nil không lũy linh)
-Cho $A = k[x_1, x_2, \dots] / (x_1^2, x_2^2, \dots)$. Các tích $x_{i_1} \cdots x_{i_r}$ với $i_1 < \dots < i_r$ tạo thành một cơ sở của $A$. Cho $I$ là iđêan sinh bởi mọi $x_i$. Một phần tử của $I$ là một tổ hợp của các tích các $x_i$ với $i \leq n$, với một $n$ nào đó. Lũy thừa bậc $n+1$ của phần tử đó là một tổ hợp của các tích gồm $n + 1$ chữ cái như vậy, nên mỗi tích lặp lại một chữ cái và bằng $0$. Vậy $I$ là nil. Nhưng $x_1 x_2 \cdots x_r \in I^r$ khác $0$, nên $I^r \neq 0$ với mọi $r$. Đại số $A$ giao hoán, nên nó thỏa $s_2$. Như bổ đề nói, $A$ có các iđêan lũy linh khác không, chẳng hạn $x_1 A$, với $(x_1 A)^2 = x_1^2 A = 0$.
+Cho $A = k[x_1, x_2, \dots] / (x_1^2, x_2^2, \dots)$. Các tích $x_{i_1} \cdots x_{i_r}$ với $i_1 < \dots < i_r$ tạo thành một cơ sở của $A$. Cho $I$ là iđêan sinh bởi tất cả các $x_i$. Một phần tử của $I$ là một tổ hợp của các tích các $x_i$ với $i \leq n$, với một $n$ nào đó. Lũy thừa bậc $n+1$ của phần tử đó là một tổ hợp của các tích gồm $n + 1$ chữ cái như vậy, nên mỗi tích lặp lại một chữ cái và bằng $0$. Vậy $I$ là nil. Nhưng $x_1 x_2 \cdots x_r \in I^r$ khác $0$, nên $I^r \neq 0$ với mọi $r$. Đại số $A$ giao hoán, nên nó thỏa $s_2$. Như bổ đề nói, $A$ có các iđêan lũy linh khác không, chẳng hạn $x_1 A$, với $(x_1 A)^2 = x_1^2 A = 0$.
 :::
 
 ## Các PI-đại số nửa nguyên tố

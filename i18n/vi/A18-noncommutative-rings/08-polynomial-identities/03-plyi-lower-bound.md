@@ -11,7 +11,7 @@ Một tích các ma trận đơn vị cơ sở thường bằng $0$. Ta chọn $
 ## Bốn ma trận đơn vị cơ sở của $M_2$
 
 ::: example ex:plyi-four-orders (Bốn ma trận đơn vị cơ sở của $M_2$)
-Cho $x_1 = E_{11}$, $x_2 = E_{12}$, $x_3 = E_{21}$ và $x_4 = E_{22}$ trong $M_2(C)$, với một vành giao hoán $C$. Một tích $E_{ij} E_{lm}$ bằng $0$ trừ khi $j = l$. Xét một tích của bốn ma trận này theo một thứ tự nào đó. Vậy tích này khác $0$ khi và chỉ khi chỉ số thứ hai của mỗi nhân tử là chỉ số thứ nhất của nhân tử tiếp theo. Đúng bốn trong $24$ thứ tự qua được phép thử này:
+Cho $x_1 = E_{11}$, $x_2 = E_{12}$, $x_3 = E_{21}$ và $x_4 = E_{22}$ trong $M_2(C)$, với một vành giao hoán $C$. Một tích $E_{ij} E_{lm}$ bằng $0$ trừ khi $j = l$. Vì vậy, một tích của bốn ma trận này theo một thứ tự nào đó khác $0$ khi và chỉ khi chỉ số thứ hai của mỗi nhân tử là chỉ số thứ nhất của nhân tử tiếp theo. Đúng bốn trong $24$ thứ tự qua được phép thử này:
 $$ E_{11} E_{12} E_{22} E_{21} = E_{11} , \qquad E_{12} E_{22} E_{21} E_{11} = E_{11} , $$
 $$ E_{21} E_{11} E_{12} E_{22} = E_{22} , \qquad E_{22} E_{21} E_{11} E_{12} = E_{22} . $$
 Đó là các thứ tự $(1, 2, 4, 3)$, $(2, 4, 3, 1)$, $(3, 1, 2, 4)$ và $(4, 3, 1, 2)$ của các chỉ số. Dấu của chúng là $-1$, $+1$, $+1$ và $-1$: số cặp sai thứ tự là $1$, $4$, $2$ và $5$. Vậy
@@ -37,7 +37,7 @@ Cầu thang @eq:plyi-staircase trong $M_4$: các ma trận đơn vị cơ sở $
 Cho $C$ là một vành giao hoán khác không, $n \geq 1$, và $y_1, \dots, y_{2n-1} \in M_n(C)$ như trong @eq:plyi-staircase.
 
 1. Cho $1 \leq m \leq 2n - 1$ và $\sigma \in S_m$. Tích $y_{\sigma(1)} \cdots y_{\sigma(m)}$ khác $0$ chỉ khi $\sigma = \mathrm{id}$, và $y_1 y_2 \cdots y_m = E_{1, \lfloor m/2 \rfloor + 1}$.
-2. Cho $m \leq 2n - 1$ và $h = x_1 \cdots x_m + \sum_{\sigma \neq \mathrm{id}} \alpha_\sigma x_{\sigma(1)} \cdots x_{\sigma(m)}$ với mọi $\alpha_\sigma \in C$. Khi đó $h(y_1, \dots, y_m) = E_{1, \lfloor m/2 \rfloor + 1} \neq 0$.
+2. Cho $m \leq 2n - 1$ và $h = x_1 \cdots x_m + \sum_{\sigma \neq \mathrm{id}} \alpha_\sigma x_{\sigma(1)} \cdots x_{\sigma(m)}$ với các $\alpha_\sigma \in C$. Khi đó $h(y_1, \dots, y_m) = E_{1, \lfloor m/2 \rfloor + 1} \neq 0$.
 3. Với mọi trường $k$, đại số $M_n(k)$ không thỏa đồng nhất thức đa thức nào có bậc nhỏ hơn $2n$.
 :::
 

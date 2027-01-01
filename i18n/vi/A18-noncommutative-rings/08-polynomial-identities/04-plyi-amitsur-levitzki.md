@@ -28,7 +28,7 @@ Cố định $i$. Một hoán vị $\sigma$ với $\sigma(i) = i$ cũng chính l
 Một $\mathbb{Q}$-đại số giao hoán là một vành giao hoán chứa $\mathbb{Q}$. Trong vành đó, ta có thể chia cho mọi số nguyên khác không.
 
 ::: lemma lem:plyi-nilpotent-trace (Các ma trận có vết bằng không) {lean="none: Mathlib has Matrix.aeval_self_charpoly but not this consequence"}
-Cho $R$ là một $\mathbb{Q}$-đại số giao hoán và $b \in M_n(R)$ với $\operatorname{Tr}(b^j) = 0$ với $1 \leq j \leq n$. Khi đó $b^n = 0$.
+Cho $R$ là một $\mathbb{Q}$-đại số giao hoán và $b \in M_n(R)$ sao cho $\operatorname{Tr}(b^j) = 0$ với $1 \leq j \leq n$. Khi đó $b^n = 0$.
 :::
 
 ::: proof

@@ -37,7 +37,7 @@ Vế trái là một đa thức với hệ số nguyên theo ba chữ cái khôn
 
 Mọi vành giao hoán cũng thỏa @eq:plyi-wagner, vì trong vành đó $ab - ba = 0$. Đa thức của @eq:plyi-wagner có bậc $5$. @sec:plyi-amitsur-levitzki tìm một đồng nhất thức bậc $4$ của $M_2(C)$, và @sec:plyi-lower-bound chỉ ra rằng $M_2(k)$ không có đồng nhất thức bậc $3$ nào trên một trường $k$. Đồng nhất thức @eq:plyi-wagner không đúng cho các ma trận $3 \times 3$ (@chk:plyi-opening). Vậy kích thước của một vành ma trận chi phối bậc của các đồng nhất thức của vành đó.
 
-Điều này dẫn đến ba câu hỏi. Những đại số nào thỏa một đồng nhất thức đa thức? Một đồng nhất thức hạn chế cấu trúc của một vành như thế nào? Khi mọi phần tử thỏa một phương trình đa thức trên trường, một đồng nhất thức có buộc chiều hữu hạn không? Các câu trả lời là định lý Kaplansky trong @sec:plyi-kaplansky, và các định lý Shirshov và Kurosh trong @sec:plyi-shirshov và @sec:plyi-kurosh.
+Điều này dẫn đến ba câu hỏi. Những đại số nào thỏa một đồng nhất thức đa thức? Một đồng nhất thức hạn chế cấu trúc của một vành như thế nào? Khi mọi phần tử thỏa một phương trình đa thức trên trường, thì một đồng nhất thức có buộc đại số phải có chiều hữu hạn không? Các câu trả lời là định lý Kaplansky trong @sec:plyi-kaplansky, và các định lý Shirshov và Kurosh trong @sec:plyi-shirshov và @sec:plyi-kurosh.
 
 Như trong A6, ta viết $E_{ij}$ cho ma trận đơn vị cơ sở có $1$ ở vị trí $(i, j)$ và $0$ ở các vị trí khác. Quy tắc $E_{ij} E_{lm} = \delta_{jl} E_{im}$ cho mọi tích của các ma trận này.
 

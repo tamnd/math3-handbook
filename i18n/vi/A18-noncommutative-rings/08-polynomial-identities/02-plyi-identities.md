@@ -22,7 +22,7 @@ Cho $A$ là một $k$-đại số. Một **đồng nhất thức đa thức củ
 
 Các hệ số của một đồng nhất thức nằm trong $k$. Ta thường nói “đồng nhất thức” thay cho “đồng nhất thức đa thức”.
 
-Vành không thỏa mọi đa thức, kể cả hằng số $1$. Cho $A \neq 0$ là một đại số có đơn vị. Đồng cấu $k \to A$ là đơn ánh, vì hạt nhân của đồng cấu này là một iđêan của trường $k$ không chứa $1$. Giá trị của $f$ tại $a_1 = \dots = a_n = 0$ là hạng tử tự do của $f$ nhân với $1$. Vậy một đồng nhất thức của $A$ có hạng tử tự do bằng $0$, và bậc của đồng nhất thức đó ít nhất là $1$. Với một đại số không có đơn vị, định nghĩa đã đòi hỏi hạng tử tự do bằng $0$. Vậy trong cả hai trường hợp, một đồng nhất thức của một đại số khác không có bậc ít nhất là $1$. Ở những nơi mà bậc có vai trò, ta lấy $A \neq 0$.
+Vành không, tức là vành chỉ có một phần tử $0$, thỏa mọi đa thức, kể cả đa thức hằng $1$. Cho $A \neq 0$ là một đại số có đơn vị. Đồng cấu $k \to A$ là đơn ánh, vì hạt nhân của đồng cấu này là một iđêan của trường $k$ không chứa $1$. Giá trị của $f$ tại $a_1 = \dots = a_n = 0$ là hạng tử tự do của $f$ nhân với $1$. Vậy một đồng nhất thức của $A$ có hạng tử tự do bằng $0$, và bậc của đồng nhất thức đó ít nhất là $1$. Với một đại số không có đơn vị, định nghĩa đã đòi hỏi hạng tử tự do bằng $0$. Vậy trong cả hai trường hợp, một đồng nhất thức của một đại số $A \neq 0$ có bậc ít nhất là $1$. Ở những nơi mà bậc có vai trò, ta lấy $A \neq 0$.
 
 ::: example ex:plyi-first-identities (Những đồng nhất thức đầu tiên)
 Mọi $k$-đại số giao hoán đều thỏa $x_1 x_2 - x_2 x_1$. Với mọi $k$-đại số giao hoán $C$, đại số $M_2(C)$ thỏa $(x_1 x_2 - x_2 x_1)^2 x_3 - x_3 (x_1 x_2 - x_2 x_1)^2$, theo @eq:plyi-wagner. Một $k$-đại số $N$ không có đơn vị, trong đó $a^2 = 0$ với mọi $a$, thỏa $x_1^2$.
@@ -58,9 +58,9 @@ Cho $M$ là một từ của $f$ có hệ số $c \neq 0$, trong đó $x$ xuất
 :::
 
 ::: example ex:plyi-linearize-square (Tuyến tính hóa một bình phương)
-Cho $N$ là một $k$-đại số không có đơn vị với $a^2 = 0$ với mọi $a \in N$. Đồng nhất thức $x^2$ có bậc $2$ theo $x$. Một bước cho
+Cho $N$ là một $k$-đại số không có đơn vị sao cho $a^2 = 0$ với mọi $a \in N$. Đồng nhất thức $x^2$ có bậc $2$ theo $x$. Một bước cho
 $$ (x + y)^2 - x^2 - y^2 = xy + yx . $$
-Vậy $ab = -ba$ với mọi $a, b \in N$. Điều này đúng trong mọi đặc số, kể cả đặc số $2$, nơi đẳng thức này nói rằng $ab = ba$.
+Vậy $ab = -ba$ với mọi $a, b \in N$. Điều này đúng trong mọi đặc số, kể cả đặc số $2$; khi đó đẳng thức này nói rằng $ab = ba$.
 :::
 
 ## Mở rộng trường vô hướng
@@ -75,7 +75,7 @@ Cho $A$ là một $k$-đại số có đơn vị và $f \in k\langle x_1, \dots,
 :::
 
 ::: proof
-Nếu $A = 0$, thì $A \otimes_F C = 0$. Cho $A \neq 0$. Khi đó $k$ được biến một cách đơn ánh lên một trường con của tâm, và phần 1 là phần 2 cho trường con này. Ta chứng minh phần 2. Vô hướng $\lambda \in k$ tác động lên $A \otimes_F C$ bởi $\lambda (a \otimes c) = (\lambda a) \otimes c$. Các tensor thuần túy $a \otimes c$ sinh $A \otimes_F C$ trên $k$. Vậy theo tính đa tuyến tính, chỉ cần lấy các đối số $a_i \otimes c_i$. Vì $C$ giao hoán,
+Nếu $A = 0$, thì $A \otimes_F C = 0$. Cho $A \neq 0$. Khi đó đồng cấu $k \to A$ là đơn ánh và biến $k$ lên một trường con của tâm, và phần 1 là phần 2 cho trường con này. Ta chứng minh phần 2. Vô hướng $\lambda \in k$ tác động lên $A \otimes_F C$ bởi $\lambda (a \otimes c) = (\lambda a) \otimes c$. Các tensor thuần $a \otimes c$ sinh $A \otimes_F C$ trên $k$. Vậy theo tính đa tuyến tính, chỉ cần lấy các đối số $a_i \otimes c_i$. Vì $C$ giao hoán,
 $$ (a_{\sigma(1)} \otimes c_{\sigma(1)}) \cdots (a_{\sigma(m)} \otimes c_{\sigma(m)}) = a_{\sigma(1)} \cdots a_{\sigma(m)} \otimes c_1 c_2 \cdots c_m . $$
 Với các hệ số $\alpha_\sigma$ của @eq:plyi-multilinear, ta được $f(a_1 \otimes c_1, \dots, a_m \otimes c_m) = f(a_1, \dots, a_m) \otimes c_1 \cdots c_m = 0$.
 :::
@@ -101,7 +101,7 @@ Cho $m \geq 1$, và cho $A$ và $B$ là các $k$-đại số có đơn vị.
 1. Đa thức $s_m$ là đa tuyến tính. Với $a_1, \dots, a_m \in A$ sao cho $a_i = a_j$ với một cặp $i \neq j$ nào đó, ta có $s_m(a_1, \dots, a_m) = 0$.
 2. Nếu $\dim_k A < m$, thì $A$ thỏa $s_m$.
 3. Mọi $k$-đại số giao hoán đều thỏa $s_2$.
-4. Nếu $A$ thỏa $f$, thì mọi đại số con và mọi thương của $A$ đều thỏa $f$. Nếu mọi đại số $A_i$ của một họ đều thỏa $f$, thì tích $\prod_i A_i$ cũng thỏa $f$.
+4. Nếu $A$ thỏa $f$, thì mọi đại số con và mọi đại số thương của $A$ đều thỏa $f$. Nếu mọi đại số $A_i$ của một họ đều thỏa $f$, thì tích $\prod_i A_i$ cũng thỏa $f$.
 5. Nếu $A$ thỏa $f$ và $B$ thỏa $g$, thì $fg \neq 0$, và $A \times B$ thỏa $fg$.
 :::
 
@@ -141,22 +141,22 @@ Nếu $k$ có đặc số $2$, thì $ab - ba = 2 a_1 b_1 = 0$, và $E$ giao hoá
 ::: proof
 1. Cho $f \in k\langle x_1, \dots, x_n \rangle$ là một đa thức khác không, và đặt $z_i = x^i y$ với $i = 1, \dots, n$. Một từ $x_{i_1} \cdots x_{i_r}$ có giá trị $x^{i_1} y x^{i_2} y \cdots x^{i_r} y$ tại $(z_1, \dots, z_n)$. Từ theo $x$ và $y$ này cho lại $i_1, \dots, i_r$: đó là số chữ cái $x$ đứng trước mỗi chữ $y$. Vậy các từ khác nhau của $f$ có giá trị khác nhau, và các giá trị này là các từ cơ sở của $k\langle x, y \rangle$. Do đó $f(z_1, \dots, z_n)$ có cùng các hệ số khác không như $f$, và $f(z_1, \dots, z_n) \neq 0$.
 
-2. Giả sử $A_1(k)$ thỏa một đồng nhất thức. Đại số này khác $0$, nên theo @prop:plyi-linearization, nó thỏa một đồng nhất thức đa tuyến tính $h = \sum_\sigma \alpha_\sigma x_{\sigma(1)} \cdots x_{\sigma(m)}$ với $\alpha_{\mathrm{id}} = 1$. Cho $\theta : A_1(k) \to \operatorname{End}_k(k[x])$ là đồng cấu đứng trước @prop:weya-operators, đồng cấu biến $x$ thành phép nhân với $x$ và biến $\partial$ thành $\frac{d}{dx}$. Ta chỉ dùng việc $\theta$ là một đồng cấu.
+2. Giả sử $A_1(k)$ thỏa một đồng nhất thức. Đại số này khác $0$, nên theo @prop:plyi-linearization, nó thỏa một đồng nhất thức đa tuyến tính $h = \sum_\sigma \alpha_\sigma x_{\sigma(1)} \cdots x_{\sigma(m)}$ với $\alpha_{\mathrm{id}} = 1$. Cho $\theta : A_1(k) \to \operatorname{End}_k(k[x])$ là đồng cấu đứng trước @prop:weya-operators, đồng cấu biến $x$ thành phép nhân với $x$ và biến $\partial$ thành $\frac{d}{dx}$. Ta chỉ dùng tính chất $\theta$ là một đồng cấu.
 
 Đặt $E = x \partial$. Khi đó $\theta(E)(x^j) = x \cdot j x^{j - 1} = j x^j$ với mọi $j \geq 0$, nên $\theta(p(E))(x^j) = p(j) x^j$ với mọi $p \in k[t]$. Với $i = 1, \dots, m$, cho
 $$ p_i(t) = \prod_{l} \frac{t - l}{(m + 1 - i) - l} , $$
-trong đó $l$ chạy trên $\{1, \dots, m\}$ trừ $m + 1 - i$. Các mẫu số là những số nguyên khác không có giá trị tuyệt đối nhỏ hơn $m$, và chúng khác $0$ trong $k$, vì $k$ có đặc số $0$. Vậy $p_i(m + 1 - i) = 1$, và $p_i(l) = 0$ với các $l \in \{1, \dots, m\}$ khác.
+trong đó $l$ chạy trên $\{1, \dots, m\}$ trừ $m + 1 - i$. Các mẫu số là những số nguyên khác $0$ và có giá trị tuyệt đối nhỏ hơn $m$, và chúng khác $0$ trong $k$, vì $k$ có đặc số $0$. Vậy $p_i(m + 1 - i) = 1$, và $p_i(l) = 0$ với các $l \in \{1, \dots, m\}$ khác.
 
 Cho $u_i = p_i(E) x$. Khi đó $\theta(u_i)(x^j) = p_i(j + 1) x^{j + 1}$. Với $\sigma \in S_m$, áp dụng $\theta(u_{\sigma(1)} \cdots u_{\sigma(m)})$ cho đa thức $1$. Nhân tử $u_{\sigma(m)}$ tác động trước, và $u_{\sigma(t)}$ tác động lên $x^{m - t}$. Vậy
 $$ \theta(u_{\sigma(1)} \cdots u_{\sigma(m)})(1) = \prod_{t=1}^{m} p_{\sigma(t)}(m + 1 - t) \; x^m . $$
 Nhân tử với chỉ số $t$ bằng $1$ nếu $\sigma(t) = t$ và bằng $0$ trong trường hợp khác. Vậy tích này bằng $x^m$ với $\sigma = \mathrm{id}$ và bằng $0$ với mọi $\sigma$ khác. Do đó $\theta(h(u_1, \dots, u_m))(1) = \alpha_{\mathrm{id}} x^m = x^m \neq 0$. Vậy $h(u_1, \dots, u_m) \neq 0$, mâu thuẫn.
 :::
 
-Đặc số $0$ chỉ được dùng để làm cho $1, \dots, m$ đôi một khác nhau trong $k$. Trong đặc số $p$, đại số $A_1(k)$ thỏa $s_{2p}$ (@exr:plyi-weyl-char-p). Cùng với phần 4 của @prop:plyi-standard, phần 1 cho nhiều hơn: một đại số chứa một đại số tự do trên hai chữ cái không thỏa đồng nhất thức nào. Theo lưỡng phân Jategaonkar (@thm:oreq-jategaonkar), điều này đúng với mọi miền $R$ trên $k$ có các phần tử khác không $a, b$ sao cho $Ra \cap Rb = 0$ (@exr:plyi-domain-ore).
+Đặc số $0$ chỉ được dùng để làm cho $1, \dots, m$ đôi một khác nhau trong $k$. Trong đặc số $p$, đại số $A_1(k)$ thỏa $s_{2p}$ (@exr:plyi-weyl-char-p). Cùng với phần 4 của @prop:plyi-standard, phần 1 cho một kết quả mạnh hơn: một đại số chứa một đại số tự do trên hai chữ cái không thỏa đồng nhất thức nào. Theo lưỡng phân Jategaonkar (@thm:oreq-jategaonkar), điều này đúng với mọi miền $R$ trên $k$ có các phần tử khác không $a, b$ sao cho $Ra \cap Rb = 0$ (@exr:plyi-domain-ore).
 
 ::: check chk:plyi-identities
 
-1. $x_1 x_2 + x_2 x_1$ có là một đồng nhất thức của $\mathbb{F}_2$ không? $x_1^2$ có là một đồng nhất thức của một đại số khác không có đơn vị không?
+1. $x_1 x_2 + x_2 x_1$ có là một đồng nhất thức của $\mathbb{F}_2$ không? $x_1^2$ có là một đồng nhất thức của một đại số có đơn vị $A \neq 0$ không?
 2. Thực hiện một bước tuyến tính hóa cho $f = x_1^2 x_2$. Đa thức $g$ có những từ nào?
 3. Chỉ ra rằng mọi $k$-đại số có đơn vị và có chiều $2$ đều giao hoán. Dùng cơ sở $1, a$.
 :::

@@ -1,0 +1,11 @@
+# The labels of figs/G25/g25-fnpl-timeline.py in Vietnamese.
+'Bruck, Ryser': 'Bruck, Ryser'
+'weight 15': 'trọng số 15'
+'Carter: weight 16, in part': 'Carter: một phần trọng số 16'
+'weight 12': 'trọng số 12'
+'weight 16': 'trọng số 16'
+'weight 19': 'trọng số 19'
+'Roy: second search': 'Roy: tìm kiếm lần hai'
+'hyperovals': 'siêu oval'
+alt:
+  g25-fnpl-timeline: "Một trục thời gian từ 1945 đến 2025 với các vạch chia cách nhau mười năm. Phía trên trục: 1949 Bruck và Ryser, 1973 trọng số 15, 1974 Carter với một phần của trọng số 16, 1983 trọng số 12, 1985 trọng số 16, 1989 trọng số 19, 2011 cuộc tìm kiếm thứ hai của Roy. Phía dưới trục: năm 2020 các siêu oval, trọng số 15 và trọng số 16, và năm 2021 trọng số 19."

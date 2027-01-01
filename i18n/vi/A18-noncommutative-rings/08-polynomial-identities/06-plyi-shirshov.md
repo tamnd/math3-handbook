@@ -1,7 +1,7 @@
 ---
 title: "Định lý Shirshov"
 source: content/A18-noncommutative-rings/08-polynomial-identities/06-plyi-shirshov.md
-source_hash: "cc14278b"
+source_hash: "3b86ab46"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Từ $cbbaab = cb \cdot ba \cdot ab$ và năm thứ tự khác của các khối
 Một từ vô hạn là một dãy $\omega = \omega_1 \omega_2 \omega_3 \cdots$ các chữ cái. Ta viết $\omega[i, j) = \omega_i \omega_{i+1} \cdots \omega_{j-1}$ với $i \leq j$. Các từ con hữu hạn của $\omega$ là các từ này. Độ phức tạp $P(n)$ của $\omega$ là số các từ con khác nhau độ dài $n$ của $\omega$. Vậy $P(0) = 1$, và $P(n) \leq \lvert X \rvert^n$.
 
 ::: definition def:plyi-recurrent (Từ hồi quy đều, từ tuần hoàn) {lean="none: Mathlib has no infinite words of this kind"}
-Cho $\omega$ là một từ vô hạn. $\omega$ là một **từ hồi quy đều** (uniformly recurrent word) nếu mỗi từ con hữu hạn $u$ của $\omega$ có một số nguyên $L(u)$ với tính chất sau: mọi từ con độ dài $L(u)$ của $\omega$ đều chứa $u$. $\omega$ là tuần hoàn với chu kỳ $u$ nếu $\omega = u u u \cdots$ với một từ khác rỗng $u$.
+Cho $\omega$ là một từ vô hạn. Từ $\omega$ là một **từ hồi quy đều** (uniformly recurrent word) nếu mỗi từ con hữu hạn $u$ của $\omega$ có một số nguyên $L(u)$ với tính chất sau: mọi từ con độ dài $L(u)$ của $\omega$ đều chứa $u$. Từ $\omega$ là tuần hoàn với chu kỳ $u$ nếu $\omega = u u u \cdots$ với một từ khác rỗng $u$.
 :::
 
 Một từ tuần hoàn là hồi quy đều. Nếu $\omega = uuu\cdots$ và $v$ là một từ con của $u^j$, thì mọi từ con độ dài $(j + 1) \lvert u \rvert$ chứa một bản sao của $u^j$, nên chứa $v$.
@@ -77,9 +77,9 @@ Ta gọi một tập các từ là đóng nếu tập đó chứa mọi từ con
 
 *Một tập tối tiểu.* Cho $\mathcal{M}$ là tập các tập con đóng vô hạn của $Z$. Tập này chứa $Z$. Cho $\mathcal{C}$ là một tập con khác rỗng của $\mathcal{M}$ được sắp thứ tự toàn phần theo quan hệ bao hàm, và cho $Y_\infty$ là giao của các phần tử của $\mathcal{C}$. Tập $Y_\infty$ đóng. Cố định $n \geq 0$. Với $Y \in \mathcal{C}$, tập $Y^{(n)}$ các phần tử độ dài $n$ là một tập con khác rỗng của tập hữu hạn các từ độ dài $n$. Các tập này được sắp thứ tự toàn phần theo quan hệ bao hàm, và chỉ có hữu hạn tập như vậy. Vậy một trong các tập đó chứa trong mọi tập khác, và nó nằm trong $Y_\infty$. Vậy $Y_\infty$ có một từ với mỗi độ dài $n$, và $Y_\infty \in \mathcal{M}$. Theo bổ đề Zorn (A2, @thm:fld-zorn), áp dụng cho $\mathcal{M}$ được sắp thứ tự theo quan hệ bao hàm ngược, $\mathcal{M}$ có một phần tử $W_0$ không chứa phần tử nào khác của $\mathcal{M}$.
 
-*Mọi từ của $W_0$ đều quay trở lại.* Cho $u \in W_0$, và cho $W_u$ là tập các từ của $W_0$ không chứa $u$ như một từ con. Tập $W_u$ đóng, và $W_u \neq W_0$, vì $u \notin W_u$. Nếu $W_u$ vô hạn, thì $W_u$ là một phần tử của $\mathcal{M}$ nằm trong $W_0$ và khác $W_0$. Vậy $W_u$ hữu hạn. Cho $L(u)$ bằng độ dài lớn nhất của một từ trong $W_u$ cộng thêm $1$, hoặc bằng $0$ nếu $W_u$ rỗng. Khi đó mọi từ của $W_0$ có độ dài ít nhất là $L(u)$ đều chứa $u$.
+*Mọi từ của $W_0$ đều quay trở lại.* Cho $u \in W_0$, và cho $W_u$ là tập các từ của $W_0$ không chứa $u$ như một từ con. Tập $W_u$ đóng, và $W_u \neq W_0$, vì $u \notin W_u$. Nếu $W_u$ vô hạn, thì $W_u$ sẽ là một phần tử của $\mathcal{M}$ nằm trong $W_0$ và khác $W_0$. Vậy $W_u$ hữu hạn. Cho $L(u)$ bằng độ dài lớn nhất của một từ trong $W_u$ cộng thêm $1$, hoặc bằng $0$ nếu $W_u$ rỗng. Khi đó mọi từ của $W_0$ có độ dài ít nhất là $L(u)$ đều chứa $u$.
 
-*Kéo dài về bên phải.* Cho $w \in W_0$. Chọn $z \in W_0$ với $\lvert z \rvert \geq L(w) + 1$. Tiền tố độ dài $L(w)$ của $z$ nằm trong $W_0$, nên tiền tố đó chứa $w$. Vậy $w$ kết thúc tại một vị trí của $z$ trước chữ cái cuối cùng, và $wx$ là một từ con của $z$ với chữ cái tiếp theo $x$ của $z$. Vậy $wx \in W_0$.
+*Kéo dài về bên phải.* Cho $w \in W_0$. Chọn $z \in W_0$ với $\lvert z \rvert \geq L(w) + 1$. Tiền tố độ dài $L(w)$ của $z$ nằm trong $W_0$, nên tiền tố đó chứa $w$. Vậy $w$ kết thúc tại một vị trí của $z$ trước chữ cái cuối cùng, và với $x$ là chữ cái tiếp theo của $z$, từ $wx$ là một từ con của $z$. Vậy $wx \in W_0$.
 
 *Từ vô hạn.* Cho $w_0$ là từ rỗng. Nếu $w_i \in W_0$ đã được xác định, cho $w_{i+1} = w_i x$ với chữ cái nhỏ nhất $x$ sao cho $w_i x \in W_0$. Các $w_i$ là các tiền tố của một từ vô hạn $\omega$. Mọi từ con hữu hạn $u$ của $\omega$ là một từ con của một $w_i$ nào đó, nên $u$ nằm trong $W_0 \subseteq Z$. Một từ con độ dài $L(u)$ của $\omega$ nằm trong $W_0$, nên chứa $u$. Vậy $\omega$ là hồi quy đều.
 :::
@@ -141,7 +141,7 @@ Ta chỉ ra rằng từ này là $m$-phân tách được. Cho $\sigma \neq \mat
 Cả hai trường hợp đều không thể xảy ra, nên $Z$ hữu hạn, và $\dim_k A \leq \lvert Z \rvert$.
 :::
 
-Trong chứng minh này, đồng nhất thức chỉ tham gia qua các từ phân tách được, và tính đại số chỉ tham gia qua các lũy thừa. Chứng minh không cho cận nào cho $\lvert Z \rvert$, vì chứng minh lập luận bằng phản chứng qua một từ vô hạn. Một biến thể gần của con đường này có trong [@belldrenskysharifi2013, Theorem 2.4], bài này theo một chứng minh của G. Pirillo. Bài đó dùng bổ đề König và một định lý của Furstenberg để có một từ hồi quy đều, và cũng đếm các từ con có cùng một độ dài. Shirshov đã chứng minh một mệnh đề mạnh hơn, định lý độ cao. Theo dạng của [@belovkharitonov2012], định lý này nói như sau. Cho một đại số hữu hạn sinh có một đồng nhất thức bậc $n$ thích hợp. Khi đó các từ không $n$-phân tách được có độ cao bị chặn trên các từ độ dài không lớn hơn $n - 1$. Độ cao bị chặn bởi $H$ nghĩa là mỗi từ như vậy là một tích của nhiều nhất $H$ lũy thừa $u^e$ của các từ $u$ với $\lvert u \rvert \leq n - 1$.
+Trong chứng minh này, đồng nhất thức chỉ tham gia qua các từ phân tách được, và tính đại số chỉ tham gia qua các lũy thừa. Chứng minh không cho cận nào cho $\lvert Z \rvert$, vì chứng minh lập luận bằng phản chứng qua một từ vô hạn. Một biến thể gần của con đường này có trong [@belldrenskysharifi2013, Theorem 2.4], bài báo này đi theo một chứng minh của G. Pirillo. Bài đó dùng bổ đề König và một định lý của Furstenberg để có một từ hồi quy đều, và cũng đếm các từ con có cùng một độ dài. Shirshov đã chứng minh một mệnh đề mạnh hơn, định lý độ cao. Theo dạng của [@belovkharitonov2012], định lý này nói như sau. Cho một đại số hữu hạn sinh có một đồng nhất thức bậc $n$ thích hợp. Khi đó các từ không $n$-phân tách được có độ cao bị chặn, tính theo các từ có độ dài không lớn hơn $n - 1$. Độ cao bị chặn bởi $H$ nghĩa là mỗi từ như vậy là một tích của nhiều nhất $H$ lũy thừa $u^e$ của các từ $u$ với $\lvert u \rvert \leq n - 1$.
 
 ::: check chk:plyi-shirshov
 

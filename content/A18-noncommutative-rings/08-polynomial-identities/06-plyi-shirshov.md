@@ -6,7 +6,7 @@ A finitely generated PI-algebra whose short words are algebraic has finite dimen
 
 ## Words
 
-Let $X$ be a finite set of letters with a total order. A word is a finite sequence of letters, and $\lvert w \rvert$ is the length of $w$. The empty word has length $0$. We write $uv$ for the word $u$ followed by $v$. A word $u$ is a factor of $w$ if $w = w' u w''$ for some words $w'$ and $w''$. The words form a basis of the free algebra $k\langle X \rangle$ (A6, @def:talg-free-algebra).
+Let $X$ be a finite set of letters with a total order. A word is a finite sequence of letters, and $\lvert w \rvert$ is the length of $w$. The empty word has length $0$. We write $uv$ for the word $u$ followed by $v$. A word $u$ is a factor of $w$ if $w = w' u w''$ for some words $w'$ and $w''$. So a factor is a block of consecutive letters of $w$. The words form a basis of the free algebra $k\langle X \rangle$ (A6, @def:talg-free-algebra).
 
 For words $u \neq v$ of the same length, $u < v$ in the lexicographic order if $u$ has the smaller letter at the first place where $u$ and $v$ differ. The degree-lexicographic order compares two words by length first: $u < v$ if $\lvert u \rvert < \lvert v \rvert$, or if $\lvert u \rvert = \lvert v \rvert$ and $u$ comes first in the lexicographic order.
 
