@@ -1,5 +1,5 @@
 title: The Macdonald identities and Jacobi's triple product
-budget: 28
+budget: 40
 concepts: [macdonald-identities, strange-formula, quintuple-product-identity]
 figures: [a20-macd-opening, a20-macd-lattice, a20-macd-pentagonal, a20-macd-a2, a20-macd-strange, a20-macd-quintuple, a20-macd-rogers]
 sources: [macdonald1972, demazure1977, kostant2004, lepowskywilson1984, jacobi1829, mathlib2026]

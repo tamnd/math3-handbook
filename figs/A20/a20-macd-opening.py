@@ -39,16 +39,19 @@ ALT = ("Two stem plots, one above the other, of the coefficients of q^n for n fr
 @figure("a20-macd-opening", size=(FULL, 3.2), panels=2, cols=1, aspect="auto", share=False, alt=ALT)
 def draw(top, bottom):
     top.view(-1.5, 32.0, -1.9, 1.9)
-    top.axes(0, 30, -1.5, 1.5, xlabel="n", ylabel="", xticks=(5, 10, 20, 25), yticks=(-1, 1))
+    top.axes(0, 30, -1.5, 1.5, xlabel="n", ylabel="", xticks=(5, 10, 15, 20, 25), yticks=(-1, 1), bare="x15")
+    top.label((15, 0), "15", pos="above", size="footnotesize", gap=2.6)
     for n, c in enumerate(phi):
         if c:
             top.segment((n, 0), (n, c), color="accent", width=1.0)
             top.point((n, c), r=1.8, color="accent")
     top.label((31.5, 1.3), r"\varphi", pos="center")
-    bottom.view(-1.5, 32.0, -17.5, 14.5)
-    bottom.axes(0, 30, -16, 13, xlabel="n", ylabel="", xticks=(5, 10, 20, 25), yticks=(-15, -5, 5, 13))
+    bottom.view(-1.5, 32.0, -17.5, 18.0)
+    bottom.axes(0, 30, -16, 16, xlabel="n", ylabel="", xticks=(5, 10, 15, 20, 25), yticks=(-15, -5, 5, 13),
+                bare="x15")
+    bottom.label((15, 0), "15", pos="above", size="footnotesize", gap=2.6)
     for n, c in enumerate(cube):
         if c:
             bottom.segment((n, 0), (n, c), color="accent", width=1.0)
             bottom.point((n, c), r=1.8, color="accent")
-    bottom.label((31.5, 11.0), r"\varphi^3", pos="center")
+    bottom.label((31.5, 13.0), r"\varphi^3", pos="center")

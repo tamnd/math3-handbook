@@ -242,5 +242,5 @@ example : (∏' n : ℕ, (1 - X ^ (n + 1) : R⟦X⟧)).coeff 2 = -1 := by
   simp
 ```
 
-Here `pentagonal 2 = 5` and `pentagonal (-1) = 2` are computations with integers, and `Even 2` and `Odd (-1)` have the witnesses $2 = 1 + 1$ and $-1 = 2 \cdot (-1) + 1$. This file has not yet been compiled with Lean. If `decide` does not close the two computations, `by norm_num [pentagonal]` is another way.
+Here `pentagonal 2 = 5` and `pentagonal (-1) = 2` are computations with integers, which `decide` carries out, and `Even 2` and `Odd (-1)` have the witnesses $2 = 1 + 1$ and $-1 = 2 \cdot (-1) + 1$.
 :::
