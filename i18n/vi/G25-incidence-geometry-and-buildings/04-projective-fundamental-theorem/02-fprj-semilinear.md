@@ -23,7 +23,7 @@ $$ f(x) = f\Bigl(\sum_j e_j x_j\Bigr) = \sum_j f(e_j)\sigma(x_j) = A\sigma(x) . 
 ::: example ex:fprj-scalar (Một vô hướng không tuyến tính)
 Cho $c \in D^{\times}$, và cho $\mu_c(x) = xc$. Khi đó $\mu_c(x\alpha) = x\alpha c = (xc)(c^{-1}\alpha c)$. Vậy $\mu_c$ là $\sigma$-nửa tuyến tính với tự đẳng cấu trong $\sigma(\alpha) = c^{-1}\alpha c$. Ánh xạ này tuyến tính khi và chỉ khi $c$ thuộc tâm $Z(D)$. Trên các quaternion, $\mu_i$ không tuyến tính: $\mu_i(xj) = xji = -xk$, nhưng $\mu_i(x)j = xij = xk$. Trong mọi trường hợp, $\mathbf{P}(\mu_c)$ là ánh xạ đồng nhất, vì $[xc] = [x]$.
 
-Theo cùng cách, nếu $f$ là $\sigma$-nửa tuyến tính, thì $x \mapsto f(x)c$ là $\sigma'$-nửa tuyến tính với $\sigma'(\alpha) = c^{-1}\sigma(\alpha)c$, và ánh xạ này cho cùng một ánh xạ trên các điểm như $f$.
+Tương tự, nếu $f$ là $\sigma$-nửa tuyến tính, thì $x \mapsto f(x)c$ là $\sigma'$-nửa tuyến tính với $\sigma'(\alpha) = c^{-1}\sigma(\alpha)c$, và ánh xạ này cho cùng một ánh xạ trên các điểm với $f$.
 :::
 
 Vậy các ánh xạ nửa tuyến tính khác nhau có thể cho cùng một phép cộng tuyến, và định lý nói rằng không có điều gì khác xảy ra.
@@ -35,12 +35,12 @@ Cho $V$ là một không gian vectơ trên $D$ và $V'$ là một không gian ve
 2. Giả sử $\dim V \ge 2$. Cho $f$ là $\sigma$-nửa tuyến tính và $f'$ là $\sigma'$-nửa tuyến tính, cả hai đều là đơn ánh, với $\mathbf{P}(f') = \mathbf{P}(f)$. Khi đó có $c \in D'^{\times}$ với $f'(x) = f(x)c$ với mọi $x$, và $\sigma'(\alpha) = c^{-1}\sigma(\alpha)c$ với mọi $\alpha$.
 :::
 
-Đây là **định lý cơ bản của hình học xạ ảnh**. Trong chứng minh, một điểm cố định $[a]$ chọn một vectơ $f(x)$ trong mỗi điểm $\varphi[x]$ ở ngoài $[a]$. Sau đó, các đường thẳng của một mặt phẳng cho các tổng, và các đường thẳng qua $[a]$ cho $\sigma$.
+Đây là **định lý cơ bản của hình học xạ ảnh**. Trong chứng minh, một điểm $[a]$ được chọn cố định chọn một vectơ $f(x)$ trong mỗi điểm $\varphi[x]$ ở ngoài $[a]$. Sau đó, các đường thẳng của một mặt phẳng cho các tổng, và các đường thẳng qua $[a]$ cho $\sigma$.
 
 ::: proof
 *Các đường thẳng.* Vì $\varphi$ là đơn ánh, các đường thẳng khác nhau có các ảnh khác nhau. Một đường thẳng của $\mathbf{P}(V')$ qua $\varphi(P) \ne \varphi(Q)$ là $\varphi(PQ)$. Vậy $\varphi^{-1}$ cũng biến các đường thẳng lên các đường thẳng, và ba điểm cùng nằm trên một đường thẳng khi và chỉ khi các ảnh của chúng cùng nằm trên một đường thẳng. Vậy $\varphi$ biến các điểm của ba vectơ độc lập thành các điểm của ba vectơ độc lập.
 
-*Các vectơ $f(x)$.* Cố định $a \ne 0$ và $a'$ với $\varphi[a] = [a']$. Cho $x \notin aD$ và $\varphi[x] = [x']$. Điểm $[x + a]$ nằm trên đường thẳng $[x][a]$ và không là $[x]$ cũng không là $[a]$. Vậy $\varphi[x + a] = [x'\beta + a'\gamma] = [x'\beta\gamma^{-1} + a']$ với $\beta, \gamma \ne 0$, và có một vectơ $u \ne 0$ của $\varphi[x]$ thỏa
+*Các vectơ $f(x)$.* Cố định $a \ne 0$ và $a'$ với $\varphi[a] = [a']$. Cho $x \notin aD$ và $\varphi[x] = [x']$. Điểm $[x + a]$ nằm trên đường thẳng $[x][a]$ và khác $[x]$ và khác $[a]$. Vậy $\varphi[x + a] = [x'\beta + a'\gamma] = [x'\beta\gamma^{-1} + a']$ với $\beta, \gamma \ne 0$, và có một vectơ $u \ne 0$ của $\varphi[x]$ thỏa
 $$ u + a' \in \varphi[x + a] . $$ {#eq:fprj-choice}
 Nếu $u'$ là một vectơ khác như vậy, thì $u' + a' = (u + a')\lambda$, nên $u' - u\lambda = a'(\lambda - 1)$ nằm trong $x'D' \cap a'D' = 0$. Vậy $\lambda = 1$ và $u' = u$. Cho $f(x)$ là vectơ $u$ này.
 
@@ -69,7 +69,7 @@ Các vectơ $f(x)$, $f(z)$ và $a'$ độc lập, nên $\lambda = 1$ và $\mu = 
 
 *$f$ là nửa tuyến tính.* Bây giờ quy tắc $f(x\alpha) = f(x)\sigma(\alpha)$ đúng với mọi $x$. Ta kiểm tra $f(u + v) = f(u) + f(v)$. Nếu $u, v \in aD$, thì điều này đúng vì $\sigma$ có tính cộng. Nếu đúng một trong hai vectơ thuộc $aD$, thì đây là công thức ở trên. Nếu $u$, $v$ và $u + v$ không thuộc $aD$, thì điều này đã được chỉ ra ở trên. Nếu $u, v \notin aD$ và $u + v = a\alpha$, thì $f(v) = f(-u + a\alpha) = -f(u) + a'\sigma(\alpha)$, nên $f(u) + f(v) = f(a\alpha)$.
 
-*$f$ là song ánh, và $\mathbf{P}(f) = \varphi$.* Theo cách dựng, $f(x) \ne 0$ và $[f(x)] = \varphi[x]$ với $x \ne 0$, nên $f$ là đơn ánh. Không gian con $f(V)$ cắt mỗi điểm của $\mathbf{P}(V')$, vì $\varphi$ là toàn ánh. Vậy $f(V) = V'$.
+*$f$ là song ánh, và $\mathbf{P}(f) = \varphi$.* Theo cách dựng, $f(x) \ne 0$ và $[f(x)] = \varphi[x]$ với $x \ne 0$, nên $f$ là đơn ánh. Không gian con $f(V)$ có giao khác $0$ với mỗi điểm của $\mathbf{P}(V')$, vì $\varphi$ là toàn ánh. Vậy $f(V) = V'$.
 
 *Phần 2.* Với mỗi $x \ne 0$, $f'(x) = f(x)c_x$ với $c_x \in D'^{\times}$. Với $x$ và $y$ độc lập,
 $$ f(x)c_x + f(y)c_y = f'(x + y) = f(x)c_{x+y} + f(y)c_{x+y} , $$
@@ -79,11 +79,11 @@ nên $c_x = c_y$. Nếu $x$ và $y$ phụ thuộc, lấy $z$ độc lập với 
 Không bước nào chia cho $2$ hoặc dùng một cơ sở, nên chứng minh đúng trên $\mathbb{F}_2$.
 
 ::: remark rem:fprj-real (Trường hợp thực)
-Tự đẳng cấu duy nhất của $\mathbb{R}$ là ánh xạ đồng nhất (@lem:afg-real-automorphism). Vậy mỗi phép cộng tuyến của $\mathbf{P}^n(\mathbb{R})$ với $n \ge 2$ là một phép biến đổi xạ ảnh, như @thm:pmap-fundamental nói với $n = 2$.
+Tự đẳng cấu duy nhất của $\mathbb{R}$ là ánh xạ đồng nhất (@lem:afg-real-automorphism). Vậy mỗi phép cộng tuyến của $\mathbf{P}^n(\mathbb{R})$ với $n \ge 2$ là một phép biến đổi xạ ảnh, như @thm:pmap-fundamental đã nói cho trường hợp $n = 2$.
 :::
 
 ::: check chk:fprj-semilinear
-1. Trên $\mathbb{C}$, ánh xạ $x \mapsto \bar{x}$ trên $\mathbb{C}^2$ có nửa tuyến tính không? Ánh xạ này cho phép cộng tuyến nào?
+1. Trên $\mathbb{C}$, ánh xạ $x \mapsto \bar{x}$ trên $\mathbb{C}^2$ có phải là nửa tuyến tính không? Ánh xạ này cho phép cộng tuyến nào?
 2. Trong chứng minh, vì sao $[x + a]$ khác $[x]$ và khác $[a]$?
 3. Cho $f(x) = xi$ trên $\mathbb{H}^3$ và $f'(x) = xj$. Tìm $c$ với $f'(x) = f(x)c$, và kiểm tra $\sigma'(\alpha) = c^{-1}\sigma(\alpha)c$ với $\alpha = i$.
 :::

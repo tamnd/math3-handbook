@@ -9,10 +9,10 @@ reviewed_by: ""
 Trong mục này, $V$ là một không gian vectơ trên $D$ có số chiều hữu hạn $n$. Một không gian con của $\mathbf{P}(V)$ là một không gian con của $V$ (@prop:vebl-linear-dimension), và ta tính cả $0$ và $V$.
 
 ::: definition def:fprj-correlation (Phép đối xạ và phép đối cực) {lean="none: this library has not stated it yet"}
-Một **phép đối xạ của không gian xạ ảnh** $\mathbf{P}(V)$ là một song ánh $\pi$ từ tập các không gian con của $V$ lên chính tập này sao cho $U \subseteq W$ khi và chỉ khi $\pi(W) \subseteq \pi(U)$. Một **phép đối cực của không gian xạ ảnh** là một phép đối xạ $\pi$ với $\pi(\pi(U)) = U$ với mỗi $U$. Một điểm $P$ là tuyệt đối đối với $\pi$ nếu $P \subseteq \pi(P)$.
+Một **phép đối xạ của không gian xạ ảnh** $\mathbf{P}(V)$ là một song ánh $\pi$ từ tập các không gian con của $V$ lên chính tập này sao cho $U \subseteq W$ khi và chỉ khi $\pi(W) \subseteq \pi(U)$. Một **phép đối cực của không gian xạ ảnh** là một phép đối xạ $\pi$ với $\pi(\pi(U)) = U$ với mỗi $U$. Một điểm $P$ là một điểm tuyệt đối của $\pi$ nếu $P \subseteq \pi(P)$.
 :::
 
-Một phép đối xạ đảo ngược quan hệ bao hàm, nên nó biến $0$ thành $V$, các điểm thành các siêu phẳng, và các đường thẳng thành các không gian con có đối chiều $2$. Nó là sự [[projective-duality|đối ngẫu]] giữa các điểm và các siêu phẳng được biến thành một ánh xạ.
+Một phép đối xạ đảo ngược quan hệ bao hàm, nên nó biến $0$ thành $V$, các điểm thành các siêu phẳng, và các đường thẳng thành các không gian con có đối chiều $2$. Như vậy, phép đối xạ biến sự [[projective-duality|đối ngẫu]] giữa các điểm và các siêu phẳng thành một ánh xạ.
 
 ## Không gian đối ngẫu
 
@@ -26,7 +26,7 @@ Ta có $\dim U^{\circ} = n - \dim U$ và $\dim W^{\circ} = n - \dim W$. Ánh x�
 ::: proof
 *Công thức thứ nhất.* Cho $e_1, \dots, e_k$ là một cơ sở của $U$, và mở rộng nó thành một cơ sở $e_1, \dots, e_n$ của $V$ (@thm:vebl-basis). Khi đó $\sum_i \lambda_ie_i^*$ triệt tiêu trên $U$ khi và chỉ khi $\lambda_1 = \dots = \lambda_k = 0$. Vậy $U^{\circ}$ có cơ sở $e_{k+1}^*, \dots, e_n^*$.
 
-*Công thức thứ hai.* Cho $\varphi_1, \dots, \varphi_m$ là một cơ sở của $W$, và đặt $\Phi(x) = (\varphi_1(x), \dots, \varphi_m(x))$. Đây là một ánh xạ tuyến tính $V \to D^m$ có hạt nhân $W^{\circ}$. Giả sử ảnh $I$ của nó không phải là $D^m$. Theo công thức thứ nhất cho $D^m$, có một hàng khác không $(\lambda_1, \dots, \lambda_m)$ triệt tiêu trên $I$. Khi đó $\sum_i \lambda_i\varphi_i(x) = 0$ với mọi $x$, và điều này sai, vì các $\varphi_i$ độc lập. Vậy $\Phi$ là toàn ánh, và $\dim W^{\circ} = n - m$.
+*Công thức thứ hai.* Cho $\varphi_1, \dots, \varphi_m$ là một cơ sở của $W$, và đặt $\Phi(x) = (\varphi_1(x), \dots, \varphi_m(x))$. Đây là một ánh xạ tuyến tính $V \to D^m$ có hạt nhân $W^{\circ}$. Giả sử ảnh $I$ của nó không phải là $D^m$. Theo công thức thứ nhất cho $D^m$, có một hàng khác $0$ $(\lambda_1, \dots, \lambda_m)$ triệt tiêu trên $I$. Khi đó $\sum_i \lambda_i\varphi_i(x) = 0$ với mọi $x$, và điều này sai, vì các $\varphi_i$ độc lập. Vậy $\Phi$ là toàn ánh, và $\dim W^{\circ} = n - m$.
 
 *Song ánh.* Ta có $U \subseteq (U^{\circ})^{\circ}$, và theo hai công thức, cả hai không gian đều có số chiều $\dim U$. Vậy chúng bằng nhau. Tương tự, $(W^{\circ})^{\circ} = W$. Theo định nghĩa, cả hai ánh xạ đều đảo ngược quan hệ bao hàm.
 :::
@@ -35,13 +35,13 @@ Với một phép đối xạ $\pi$, ánh xạ $U \mapsto \pi(U)^{\circ}$ bảo 
 
 ## Các dạng nửa song tuyến
 
-Một phản tự đẳng cấu của $D$ là một song ánh $\sigma \colon D \to D$ với $\sigma(\alpha + \beta) = \sigma(\alpha) + \sigma(\beta)$ và $\sigma(\alpha\beta) = \sigma(\beta)\sigma(\alpha)$. Cùng ánh xạ đó là một đẳng cấu từ $D$ lên $D^{\mathrm{op}}$. Nếu $D$ là một trường, thì nó là một tự đẳng cấu. Trên các quaternion, $\alpha \mapsto \bar\alpha$ là một phản tự đẳng cấu.
+Một phản tự đẳng cấu của $D$ là một song ánh $\sigma \colon D \to D$ với $\sigma(\alpha + \beta) = \sigma(\alpha) + \sigma(\beta)$ và $\sigma(\alpha\beta) = \sigma(\beta)\sigma(\alpha)$. Cùng ánh xạ đó là một đẳng cấu từ $D$ lên $D^{\mathrm{op}}$. Nếu $D$ là một trường, thì một phản tự đẳng cấu của $D$ là một tự đẳng cấu. Trên các quaternion, $\alpha \mapsto \bar\alpha$ là một phản tự đẳng cấu.
 
-Một dạng nửa song tuyến cho một phản tự đẳng cấu $\sigma$ là một ánh xạ $B \colon V \times V \to D$ cộng tính theo từng vị trí và có
+Một dạng nửa song tuyến cho một phản tự đẳng cấu $\sigma$ là một ánh xạ $B \colon V \times V \to D$ cộng tính theo từng biến và có
 $$ B(x\alpha, y\beta) = \sigma(\alpha)\,B(x, y)\,\beta . $$
-Với $\sigma = 1$ trên một trường, đây là một [[bilinear-form|dạng song tuyến tính]]. Với một không gian con $U$, đặt $U^{\perp} = \{y \in V : B(x, y) = 0 \text{ với mọi } x \in U\}$. Dạng này không suy biến nếu không có $x \ne 0$ nào có $B(x, V) = 0$. Trên $D^n$, với $G_{ij} = B(e_i, e_j)$, ta có $B(x, y) = \sum_{i,j} \sigma(x_i)G_{ij}y_j$.
+Với $\sigma = 1$ trên một trường, đây là một [[bilinear-form|dạng song tuyến tính]]. Với một không gian con $U$, đặt $U^{\perp} = \{y \in V : B(x, y) = 0 \text{ với mọi } x \in U\}$. Dạng này không suy biến nếu không có $x \ne 0$ nào thỏa $B(x, V) = 0$. Trên $D^n$, với $G_{ij} = B(e_i, e_j)$, ta có $B(x, y) = \sum_{i,j} \sigma(x_i)G_{ij}y_j$.
 
-Đặt $h(x) = B(x, \cdot)$. Khi đó $h(x) \in V^*$ và $h(x\alpha) = \sigma(\alpha)h(x)$. Vậy $h$ là một ánh xạ $\sigma$-nửa tuyến tính từ $V$ vào $D^{\mathrm{op}}$-không gian phải $V^*$. Hạt nhân của nó là $\{x : B(x, V) = 0\}$, và $V^{\perp} = h(V)^{\circ}$. Nếu $B$ không suy biến, thì $h$ là đơn ánh, nên $\dim h(V) = n$, $h(V) = V^*$, và $V^{\perp} = 0$.
+Đặt $h(x) = B(x, \cdot)$. Khi đó $h(x) \in V^*$ và $h(x\alpha) = \sigma(\alpha)h(x)$. Vậy $h$ là một ánh xạ $\sigma$-nửa tuyến tính từ $V$ vào không gian phải $V^*$ trên $D^{\mathrm{op}}$. Hạt nhân của nó là $\{x : B(x, V) = 0\}$, và $V^{\perp} = h(V)^{\circ}$. Nếu $B$ không suy biến, thì $h$ là đơn ánh, nên $\dim h(V) = n$, $h(V) = V^*$, và $V^{\perp} = 0$.
 
 ::: theorem thm:fprj-correlation (Phép đối xạ đến từ các dạng) {lean="none: this library has not stated it yet"}
 Cho $n = \dim V$.
@@ -53,9 +53,9 @@ Cho $n = \dim V$.
 :::
 
 ::: proof
-*Phần 1.* Theo đoạn văn trước định lý, $h$ là một song ánh $V \to V^*$, và $h$ và $h^{-1}$ bảo toàn số chiều của các không gian con. Ta có $U^{\perp} = h(U)^{\circ}$. Vậy $U \mapsto U^{\perp}$ là hợp của $U \mapsto h(U)$, ánh xạ bảo toàn quan hệ bao hàm, và của linh hóa tử, ánh xạ đảo ngược quan hệ này. Cả hai đều là song ánh, và theo @lem:fprj-annihilator, $\dim U^{\perp} = n - \dim U$.
+*Phần 1.* Theo đoạn văn trước định lý, $h$ là một song ánh $V \to V^*$, và $h$ và $h^{-1}$ bảo toàn số chiều của các không gian con. Ta có $U^{\perp} = h(U)^{\circ}$. Vậy $U \mapsto U^{\perp}$ là hợp thành của $U \mapsto h(U)$, ánh xạ bảo toàn quan hệ bao hàm, và của linh hóa tử, ánh xạ đảo ngược quan hệ này. Cả hai đều là song ánh, và theo @lem:fprj-annihilator, $\dim U^{\perp} = n - \dim U$.
 
-*Phần 2.* Cho $\pi$ là một phép đối xạ, và đặt $\psi(U) = \pi(U)^{\circ}$. Khi đó $\psi$ là một song ánh từ các không gian con của $V$ lên các không gian con của $V^*$ bảo toàn quan hệ bao hàm. Vậy nó bảo toàn các xích $0 \subset U_1 \subset \dots \subset U_k$ có độ dài cực đại, và $\dim \psi(U) = \dim U$. Nó cũng bảo toàn tổng $P + Q$ của hai điểm, tức là không gian con nhỏ nhất chứa cả hai điểm. Vậy $\psi$ biến các điểm thành các điểm và mỗi đường thẳng lên một đường thẳng. $D^{\mathrm{op}}$-không gian phải $V^*$ có số chiều $n \ge 3$. Theo phần 1 của @thm:fprj-fundamental, có một đẳng cấu $\sigma \colon D \to D^{\mathrm{op}}$ và một ánh xạ $\sigma$-nửa tuyến tính song ánh $h \colon V \to V^*$ với $\psi[x] = [h(x)]$. Là một ánh xạ $D \to D$, $\sigma$ là một phản tự đẳng cấu, và $h(x\alpha) = \sigma(\alpha)h(x)$. Đặt $B(x, y) = h(x)(y)$. Dạng này là nửa song tuyến, và nó không suy biến vì $h$ là đơn ánh. Với một điểm $[x]$, ta được $\pi[x] = \psi[x]^{\circ} = \{y : B(x, y) = 0\} = [x]^{\perp}$. Vì $U$ là không gian con nhỏ nhất chứa các điểm của nó và $\pi$ đảo ngược quan hệ bao hàm, $\pi(U)$ là giao của các $\pi[x] = [x]^{\perp}$ với $x \in U$. Giao này là $U^{\perp}$.
+*Phần 2.* Cho $\pi$ là một phép đối xạ, và đặt $\psi(U) = \pi(U)^{\circ}$. Khi đó $\psi$ là một song ánh từ các không gian con của $V$ lên các không gian con của $V^*$ bảo toàn quan hệ bao hàm. Vậy nó bảo toàn các xích $0 \subset U_1 \subset \dots \subset U_k$ có độ dài cực đại, và $\dim \psi(U) = \dim U$. Nó cũng bảo toàn tổng $P + Q$ của hai điểm, tức là không gian con nhỏ nhất chứa cả hai điểm. Vậy $\psi$ biến các điểm thành các điểm và mỗi đường thẳng lên một đường thẳng. Không gian phải $V^*$ trên $D^{\mathrm{op}}$ có số chiều $n \ge 3$. Theo phần 1 của @thm:fprj-fundamental, có một đẳng cấu $\sigma \colon D \to D^{\mathrm{op}}$ và một ánh xạ $\sigma$-nửa tuyến tính song ánh $h \colon V \to V^*$ với $\psi[x] = [h(x)]$. Xem như một ánh xạ $D \to D$, $\sigma$ là một phản tự đẳng cấu, và $h(x\alpha) = \sigma(\alpha)h(x)$. Đặt $B(x, y) = h(x)(y)$. Dạng này là nửa song tuyến, và nó không suy biến vì $h$ là đơn ánh. Với một điểm $[x]$, ta được $\pi[x] = \psi[x]^{\circ} = \{y : B(x, y) = 0\} = [x]^{\perp}$. Vì $U$ là không gian con nhỏ nhất chứa các điểm của nó và $\pi$ đảo ngược quan hệ bao hàm, $\pi(U)$ là giao của các $\pi[x] = [x]^{\perp}$ với $x \in U$. Giao này là $U^{\perp}$.
 
 *Phần 3.* Hai dạng cho các ánh xạ $h$ và $h'$ với $[h(x)]^{\circ} = [x]^{\perp} = [h'(x)]^{\circ}$. Theo @lem:fprj-annihilator, $[h(x)] = [h'(x)]$ với mỗi $x \ne 0$. Theo phần 2 của @thm:fprj-fundamental, $h'(x) = h(x) \cdot \lambda = \lambda h(x)$ với một $\lambda \in D^{\times}$. Vậy $B'(x, y) = \lambda B(x, y)$. Khi đó $\lambda B(x\alpha, y\beta) = \lambda\sigma(\alpha)\lambda^{-1}\,\lambda B(x, y)\,\beta$.
 
@@ -64,7 +64,7 @@ Cho $n = \dim V$.
 
 ## Định lý của Birkhoff và von Neumann
 
-Một dạng nửa song tuyến là Hermite nếu $B(y, x) = \sigma(B(x, y))$ với mọi $x$, $y$. Với $\sigma = 1$, một dạng Hermite là một dạng song tuyến tính đối xứng, và với $\sigma \ne 1$ trên một trường, nó là một [[hermitian-form|dạng Hermite]] theo nghĩa thông thường. Một dạng là thay phiên nếu $B(x, x) = 0$ với mọi $x$. Các dạng Hermite và các dạng thay phiên là phản xạ. Định lý nói rằng, sai khác một thừa số, không có dạng phản xạ không suy biến nào khác.
+Một dạng nửa song tuyến được gọi là dạng Hermite nếu $B(y, x) = \sigma(B(x, y))$ với mọi $x$, $y$. Với $\sigma = 1$, một dạng Hermite là một dạng song tuyến tính đối xứng, và với $\sigma \ne 1$ trên một trường, nó là một [[hermitian-form|dạng Hermite]] theo nghĩa thông thường. Một dạng được gọi là dạng thay phiên nếu $B(x, x) = 0$ với mọi $x$. Các dạng Hermite và các dạng thay phiên là phản xạ. Định lý nói rằng, sai khác một thừa số, không có dạng phản xạ không suy biến nào khác.
 
 ::: theorem thm:fprj-birkhoff-von-neumann (Các dạng phản xạ) {lean="none: this library has not stated it yet"}
 Giả sử $2 \le \dim V < \infty$, và cho $B$ là một dạng nửa song tuyến phản xạ không suy biến trên $V$ cho phản tự đẳng cấu $\sigma$.
@@ -91,15 +91,15 @@ Chứng minh này không chia cho $2$. Trong đặc số $2$, một dạng thay 
 @fig:fprj-polarity cho thấy hai phép đối cực. Trong mặt phẳng thực, dạng $x_1y_1 + x_2y_2 - x_3y_3$ biến điểm $(p, q)$ của bản đồ $x_3 = 1$ thành đường thẳng $px + qy = 1$. Các điểm tuyệt đối tạo thành đường tròn $x^2 + y^2 = 1$.
 
 ::: figure fig:fprj-polarity {fig=g25-fprj-polarity width=0.95}
-Bên trái: phép đối cực của mặt phẳng thực cho đường tròn $x^2 + y^2 = 1$. Một điểm $P$ ở ngoài đường tròn đi tới đường thẳng qua hai tiếp điểm của các tiếp tuyến kẻ từ $P$. Một điểm $Q$ ở trong đi tới một đường thẳng không cắt đường tròn. Bên phải: với một dạng thay phiên trên $F^4$ trên một trường $F$, mỗi điểm $P$ của $\mathbf{P}^3(F)$ nằm trên mặt phẳng đối cực $P^{\perp}$ của nó. Nếu $Q \ne P$ là một điểm của $P^{\perp}$, thì $P$ là một điểm của $Q^{\perp}$, và hai mặt phẳng cắt nhau theo đường thẳng $PQ$.
+Bên trái: phép đối cực của mặt phẳng thực cho đường tròn $x^2 + y^2 = 1$. Một điểm $P$ ở ngoài đường tròn được biến thành đường thẳng qua hai tiếp điểm của các tiếp tuyến kẻ từ $P$. Một điểm $Q$ ở trong đường tròn được biến thành một đường thẳng không cắt đường tròn. Bên phải: với một dạng thay phiên trên $F^4$ trên một trường $F$, mỗi điểm $P$ của $\mathbf{P}^3(F)$ nằm trên mặt phẳng đối cực $P^{\perp}$ của nó. Nếu $Q \ne P$ là một điểm của $P^{\perp}$, thì $P$ là một điểm của $Q^{\perp}$, và hai mặt phẳng cắt nhau theo đường thẳng $PQ$.
 :::
 
 ::: example ex:fprj-polarity-small (Các phép đối cực nhỏ)
-Trên $\mathbb{F}_2$, cho $B(x, y) = x_1y_1 + x_2y_2 + x_3y_3$. Khi đó $B(x, x) = (x_1 + x_2 + x_3)^2$, nên các điểm tuyệt đối là ba điểm của đường thẳng $x_1 + x_2 + x_3 = 0$. Trên $\mathbb{F}_4$, cho $\sigma(\alpha) = \alpha^2$ và $B(x, y) = \sum_i x_i^2y_i$. Dạng này là Hermite, và các điểm tuyệt đối là các nghiệm của $x_1^3 + x_2^3 + x_3^3 = 0$. Chương trình tìm được $9$ điểm như vậy. Trên $\mathbb{F}_q$, dạng $x_1y_2 - x_2y_1 + x_3y_4 - x_4y_3$ là thay phiên, nên mọi điểm của $\mathbf{P}^3(\mathbb{F}_q)$ là tuyệt đối: $15$ điểm với $q = 2$ và $40$ điểm với $q = 3$.
+Trên $\mathbb{F}_2$, cho $B(x, y) = x_1y_1 + x_2y_2 + x_3y_3$. Khi đó $B(x, x) = (x_1 + x_2 + x_3)^2$, nên các điểm tuyệt đối là ba điểm của đường thẳng $x_1 + x_2 + x_3 = 0$. Trên $\mathbb{F}_4$, cho $\sigma(\alpha) = \alpha^2$ và $B(x, y) = \sum_i x_i^2y_i$. Dạng này là Hermite, và các điểm tuyệt đối là các nghiệm của $x_1^3 + x_2^3 + x_3^3 = 0$. Chương trình tìm được $9$ điểm như vậy. Trên $\mathbb{F}_q$, dạng $x_1y_2 - x_2y_1 + x_3y_4 - x_4y_3$ là thay phiên, nên mọi điểm của $\mathbf{P}^3(\mathbb{F}_q)$ là điểm tuyệt đối: $15$ điểm với $q = 2$ và $40$ điểm với $q = 3$.
 :::
 
 ::: check chk:fprj-polarities
-1. Với dạng $x_1y_1 + x_2y_2 + x_3y_3$ trên $\mathbb{F}_2$, hãy tìm đường đối cực của $[1 : 1 : 1]$. Điểm này có tuyệt đối không?
+1. Với dạng $x_1y_1 + x_2y_2 + x_3y_3$ trên $\mathbb{F}_2$, hãy tìm đường đối cực của $[1 : 1 : 1]$. Điểm này có phải là điểm tuyệt đối không?
 2. Vì sao không có phép đối cực nào của $\mathbf{P}^2(D)$ đến từ một dạng thay phiên?
-3. Trên $\mathbb{C}$, cho $B(x, y) = \sum_i \bar x_iy_i$. $B$ có phải là Hermite không, và phép đối cực của nó có điểm tuyệt đối không?
+3. Trên $\mathbb{C}$, cho $B(x, y) = \sum_i \bar x_iy_i$. $B$ có phải là một dạng Hermite không, và phép đối cực của nó có điểm tuyệt đối không?
 :::

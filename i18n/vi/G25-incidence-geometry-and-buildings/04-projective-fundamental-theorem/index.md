@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 - tìm nhóm con ổn định của một mục tiêu, kể cả trên các quaternion;
 - viết mỗi phép elation thành một ma trận $I + u\varphi$, và chứng minh rằng các ma trận này sinh ra nhóm tuyến tính đặc biệt;
 - chứng minh định lý von Staudt trên đường thẳng xạ ảnh;
-- viết một phép đối xạ thành một dạng, và chia các phép đối cực thành các phép đối cực thay phiên và các phép đối cực Hermite.
+- viết một phép đối xạ thành một dạng, và chia các phép đối cực thành các phép đối cực của dạng thay phiên và của dạng Hermite.
 
 ## Kiến thức cần có
 

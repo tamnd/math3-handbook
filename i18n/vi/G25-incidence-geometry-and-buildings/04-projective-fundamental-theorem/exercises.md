@@ -45,7 +45,7 @@ Giả sử $\dim V \ge 3$, và cho $\varphi$ là một phép cộng tuyến củ
 
 ::: exercise exr:fprj-affine-two {level=2}
 1. Chứng minh rằng mỗi song ánh của $\mathbb{F}_2^2$ là một ánh xạ afin.
-2. Chứng minh rằng mỗi song ánh của $\mathbb{F}_2^3$ biến các đường thẳng lên các đường thẳng, và một song ánh đổi chỗ hai điểm và cố định sáu điểm còn lại không phải là afin. Có bao nhiêu song ánh của $\mathbb{F}_2^3$ là afin?
+2. Chứng minh rằng mỗi song ánh của $\mathbb{F}_2^3$ biến các đường thẳng lên các đường thẳng, và một song ánh đổi chỗ hai điểm và cố định sáu điểm còn lại không phải là một ánh xạ afin. Có bao nhiêu song ánh của $\mathbb{F}_2^3$ là ánh xạ afin?
 :::
 
 ::: exercise exr:fprj-harmonic-small {level=2}
@@ -56,7 +56,7 @@ Với $q = 3$ và $q = 5$, có bao nhiêu song ánh của $\mathbf{P}^1(\mathbb{
 Trên một trường $F$, cho $B(x, y) = x_1y_2 - x_2y_1 + x_3y_4 - x_4y_3$ trên $F^4$, và cho $\pi$ là phép đối cực của nó trên $\mathbf{P}^3(F)$.
 
 1. Chứng minh rằng mỗi điểm $P$ nằm trên mặt phẳng đối cực $\pi(P)$ của nó.
-2. Chứng minh rằng $\pi(L) = L$ với mỗi đường thẳng $L$ với $P \subseteq L \subseteq \pi(P)$. Khi $F = \mathbb{F}_q$, có bao nhiêu đường thẳng như vậy đi qua $P$?
+2. Chứng minh rằng $\pi(L) = L$ với mỗi đường thẳng $L$ thỏa $P \subseteq L \subseteq \pi(P)$. Khi $F = \mathbb{F}_q$, có bao nhiêu đường thẳng như vậy đi qua $P$?
 3. Cho $\pi'$ là một phép đối cực bất kỳ của $\mathbf{P}^3(D)$ sao cho mỗi điểm nằm trên mặt phẳng đối cực của nó. Chứng minh rằng $D$ là một trường và $\pi'$ đến từ một dạng thay phiên.
 :::
 
@@ -66,7 +66,7 @@ $$ G = \begin{pmatrix} 1 & 1 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} . $$
 
 1. Chứng minh rằng $U \mapsto U^{\perp}$ là một phép đối xạ của $\mathbf{P}^2(\mathbb{F}_7)$.
 2. Phép đối xạ này có phải là một phép đối cực không?
-3. Có bao nhiêu điểm $P$ nằm trên ảnh $P^{\perp}$ của chúng?
+3. Có bao nhiêu điểm $P$ nằm trên ảnh $P^{\perp}$ của chính điểm đó?
 :::
 
 ::: exercise exr:fprj-polarities-two {level=2 compute=true}
@@ -99,7 +99,7 @@ Lấy hai điểm bằng `induction p using ind`, và dùng `map_mk` và `mk_eq_
 Cho $F$ là một trường và $a, b \in F^{\times}$. Cho $t_a$ là ánh xạ $x \mapsto x + a$ của $\mathbf{P}^1(F)$, với $t_a(\infty) = \infty$.
 
 1. Chứng minh rằng $t_a$ và $t_b$ liên hợp trong $\mathrm{PGL}_2(F)$.
-2. Chứng minh rằng chúng liên hợp trong ảnh của $\mathrm{SL}_2(F)$ khi và chỉ khi $b/a$ là một số chính phương trong $F$.
+2. Chứng minh rằng chúng liên hợp trong ảnh của $\mathrm{SL}_2(F)$ khi và chỉ khi $b/a$ là một bình phương trong $F$.
 3. Trên $\mathbb{F}_5$, những $t_b$ nào liên hợp với $t_1$ trong ảnh của $\mathrm{SL}_2(\mathbb{F}_5)$?
 :::
 
@@ -126,6 +126,6 @@ Cho $\mathbb{H}$ là các quaternion.
 
 - Một phép cộng tuyến chỉ bảo toàn các đường thẳng, nhưng nó đi kèm một ánh xạ trên các vô hướng. Ở đâu trong chứng minh của @thm:fprj-fundamental thì các tổng xuất hiện, và ở đâu thì các tích xuất hiện?
 - Trên một đường thẳng, von Staudt dùng các hàng điểm điều hòa thay cho các đường thẳng. Bạn sẽ thử cấu trúc nào khác trên một đường thẳng?
-- Một phép đối cực là một đối tượng hình học, và một dạng là đại số. Trên $\mathbb{F}_2$, cái nào trong hai cái này dễ đếm hơn?
-- *Dạy lại cho người khác.* Vẽ hai điểm $A$, $B$ và một đường thẳng song song với $AB$ trên giấy. Để người nghe tìm trung điểm của $A$ và $B$ chỉ bằng một cây thước, nhờ tứ đỉnh của @fig:fprj-harmonic.
-- Dự án: Mở rộng chương trình cho $\mathbf{P}^3(\mathbb{F}_2)$, và đếm các phép đối cực của nó. Chia các phép đối cực này theo loại dạng mà @thm:fprj-birkhoff-von-neumann cho.
+- Một phép đối cực là một đối tượng hình học, và một dạng là đại số. Trên $\mathbb{F}_2$, đối tượng nào trong hai đối tượng này dễ đếm hơn?
+- *Dạy lại cho người khác.* Vẽ hai điểm $A$, $B$ và một đường thẳng song song với $AB$ trên giấy. Hãy để người nghe tìm trung điểm của $A$ và $B$ chỉ bằng một cây thước, nhờ tứ đỉnh của @fig:fprj-harmonic.
+- Dự án: Mở rộng chương trình cho $\mathbf{P}^3(\mathbb{F}_2)$, và đếm các phép đối cực của nó. Phân loại các phép đối cực này theo loại dạng mà @thm:fprj-birkhoff-von-neumann cho.

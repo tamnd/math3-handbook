@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong mục này, $F$ là một trường, nên ta có định thức. Một phép elation của một không gian có một tâm $C$ và một trục $H$ với $C \in H$ (@def:vebl-central). Bây giờ ta viết các phép elation dưới dạng ma trận. Cho $u \ne 0$ là một cột và $\varphi \ne 0$ là một hàng có độ dài $n + 1$ với $\varphi u = 0$. Khi đó $u\varphi$ là một ma trận vuông, và $(I + u\varphi)x = x + u(\varphi x)$. Một điểm $x$ với $\varphi x = 0$ là bất động, và mỗi điểm khác di chuyển dọc theo đường thẳng qua $[u]$, như @fig:fprj-elation cho thấy trong một mặt phẳng thực.
 
 ::: figure fig:fprj-elation {fig=g25-fprj-elation width=0.8}
-Phép elation $x \mapsto x + u(\varphi x)$ của $\mathbf{P}^2(\mathbb{R})$, với tâm $C = [u]$ và trục $H$ gồm các điểm với $\varphi x = 0$. Điểm $A$ đi tới $A'$ trên đường thẳng $CA$. Với một điểm khác $X$, đường thẳng $AX$ cắt $H$ tại $W$, và $X'$ là giao điểm của $CX$ và $A'W$.
+Phép elation $x \mapsto x + u(\varphi x)$ của $\mathbf{P}^2(\mathbb{R})$, với tâm $C = [u]$ và trục $H$ gồm các điểm với $\varphi x = 0$. Điểm $A$ được biến thành $A'$ trên đường thẳng $CA$. Với một điểm khác $X$, đường thẳng $AX$ cắt $H$ tại $W$, và $X'$ là giao điểm của $CX$ và $A'W$.
 :::
 
 Trên một đường thẳng, một tâm và một trục không cho thông tin nào (@pit:vebl-line). Vậy với $n = 1$, ta gọi $\mathbf{P}(I + u\varphi)$ là một phép elation của $\mathbf{P}^1(F)$. Ta viết $E_{ij}$ cho ma trận có $1$ ở vị trí $(i, j)$ và $0$ ở mọi vị trí khác.
@@ -40,7 +40,7 @@ Cho $F$ là một trường và $n \ge 1$. Cho $u \ne 0$ là một cột và $\v
 
 *Phần 2.* Các điểm $[x]$ của $H = \{[x] : \varphi x = 0\}$ là bất động, và $[u] \in H$. Mỗi $Tx$ nằm trong không gian sinh bởi $x$ và $u$, nên $\mathbf{P}(T)$ biến mỗi đường thẳng qua $[u]$ lên chính nó. Nếu $\varphi x \ne 0$, thì $x$ và $u$ độc lập, nên $Tx = x + u(\varphi x) \notin [x]$, và $\mathbf{P}(T) \ne 1$. Với $n \ge 2$, điều này chứng tỏ $\mathbf{P}(T)$ thuộc $\Gamma([u], H)$, nên nó là một phép elation. Với $n = 1$, tập $H$ là điểm $[u]$, và mỗi điểm khác di chuyển.
 
-*Phần 3.* Cho $\alpha$ là một phép elation với tâm $C = [u]$ và trục $H = \{[x] : \varphi x = 0\}$, với $\varphi u = 0$ vì $C \in H$. Lấy $A = [x]$ ở ngoài $H$. Theo @lem:vebl-determined, $\alpha(A) \ne A$, vì $\alpha \ne 1$, và $\alpha(A) \ne C$ nằm trên đường thẳng $CA$. Vậy $\alpha(A) = [x + u\lambda]$ với $\lambda \ne 0$. Đặt $\varphi' = \lambda(\varphi x)^{-1}\varphi$. Khi đó $(I + u\varphi')x = x + u\lambda$, và theo phần 2, $\mathbf{P}(I + u\varphi')$ thuộc $\Gamma(C, H)$. Theo @lem:vebl-determined, nó là $\alpha$.
+*Phần 3.* Cho $\alpha$ là một phép elation với tâm $C = [u]$ và trục $H = \{[x] : \varphi x = 0\}$, với $\varphi u = 0$ vì $C \in H$. Lấy $A = [x]$ ở ngoài $H$. Theo @lem:vebl-determined, $\alpha(A) \ne A$, vì $\alpha \ne 1$, và $\alpha(A) \ne C$ nằm trên đường thẳng $CA$. Vậy $\alpha(A) = [x + u\lambda]$ với $\lambda \ne 0$. Đặt $\varphi' = \lambda(\varphi x)^{-1}\varphi$. Khi đó $(I + u\varphi')x = x + u\lambda$, và theo phần 2, $\mathbf{P}(I + u\varphi')$ thuộc $\Gamma(C, H)$. Theo @lem:vebl-determined, ánh xạ này là $\alpha$.
 
 *Phần 4.* Theo phần 1, mỗi $I + u\varphi$ thuộc $\mathrm{SL}_{n+1}(F)$. Ngược lại, $I + tE_{ij}$ với $i \ne j$ và $t \ne 0$ là $I + u\varphi$ với $u = te_i$ và $\varphi$ là hàng $e_j^{\mathsf{T}}$, và $\varphi u = 0$. Theo @lem:fprj-sl-generated, các ma trận này sinh ra $\mathrm{SL}_{n+1}(F)$. Với $n \ge 2$, theo các phần 2 và 3, các ánh xạ $\mathbf{P}(I + u\varphi)$ là mọi phép elation, và với $n = 1$, chúng là các phép elation theo định nghĩa.
 :::

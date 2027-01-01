@@ -15,15 +15,15 @@ Mục tiêu chuẩn của $\mathbf{P}^2(D)$: ba điểm $[e_i]$ và điểm đơ
 ::: theorem thm:fprj-frames (Nhóm con ổn định của một mục tiêu) {lean="none: Mathlib has the action of PGL on the projective space of a field, but not over a division ring; the tie waits for Math3/G25/Ch04ProjectiveFundamentalTheorem.lean"}
 Cho $D$ là một vành chia và $n \ge 1$.
 
-1. Nhóm $\mathrm{PGL}_{n+1}(D)$ bắc cầu trên các mục tiêu có thứ tự của $\mathbf{P}^n(D)$.
-2. Các phần tử của $\mathrm{PGL}_{n+1}(D)$ cố định mỗi điểm của mục tiêu chuẩn là các ánh xạ $\mathbf{P}(aI)$ với $a \in D^{\times}$. Các phần tử này tạo thành một nhóm đẳng cấu với $D^{\times}/Z(D)^{\times}$ và với $\operatorname{Inn}(D)$. Vậy mỗi mục tiêu có thứ tự đi tới mỗi mục tiêu có thứ tự khác bởi đúng một phần tử của $\mathrm{PGL}_{n+1}(D)$ khi và chỉ khi $D$ là một trường.
+1. Nhóm $\mathrm{PGL}_{n+1}(D)$ tác động bắc cầu trên các mục tiêu có thứ tự của $\mathbf{P}^n(D)$.
+2. Các phần tử của $\mathrm{PGL}_{n+1}(D)$ cố định mỗi điểm của mục tiêu chuẩn là các ánh xạ $\mathbf{P}(aI)$ với $a \in D^{\times}$. Các phần tử này tạo thành một nhóm đẳng cấu với $D^{\times}/Z(D)^{\times}$ và với $\operatorname{Inn}(D)$. Vậy với hai mục tiêu có thứ tự bất kỳ, có đúng một phần tử của $\mathrm{PGL}_{n+1}(D)$ biến mục tiêu thứ nhất thành mục tiêu thứ hai khi và chỉ khi $D$ là một trường.
 3. Giả sử $n \ge 2$. Các phép cộng tuyến của $\mathbf{P}^n(D)$ cố định mỗi điểm của mục tiêu chuẩn là các ánh xạ $\mathbf{P}(\tau)$ với $\tau \in \operatorname{Aut}(D)$, và $\tau \mapsto \mathbf{P}(\tau)$ là một đẳng cấu từ $\operatorname{Aut}(D)$ lên nhóm này.
 :::
 
 ::: proof
-*Phần 1.* Cho $[v_1], \dots, [v_{n+2}]$ là một mục tiêu. Khi đó $v_1, \dots, v_{n+1}$ là một cơ sở, và $v_{n+2} = \sum_i v_i\alpha_i$. Mỗi $\alpha_i$ khác không, vì nếu không thì $n + 1$ điểm của mục tiêu đến từ các vectơ phụ thuộc. Ta thay $v_i$ bởi $v_i\alpha_i$, và khi đó $v_{n+2} = v_1 + \dots + v_{n+1}$. Ma trận $A$ có các cột $v_1, \dots, v_{n+1}$ là khả nghịch, và $\mathbf{P}(A)$ biến mục tiêu chuẩn thành mục tiêu đã cho. Để biến một mục tiêu thành một mục tiêu khác, đi ngược về mục tiêu chuẩn rồi đi tới.
+*Phần 1.* Cho $[v_1], \dots, [v_{n+2}]$ là một mục tiêu. Khi đó $v_1, \dots, v_{n+1}$ là một cơ sở, và $v_{n+2} = \sum_i v_i\alpha_i$. Mỗi $\alpha_i$ khác $0$, vì nếu không thì $n + 1$ điểm của mục tiêu đến từ các vectơ phụ thuộc. Ta thay $v_i$ bởi $v_i\alpha_i$, và khi đó $v_{n+2} = v_1 + \dots + v_{n+1}$. Ma trận $A$ có các cột $v_1, \dots, v_{n+1}$ là khả nghịch, và $\mathbf{P}(A)$ biến mục tiêu chuẩn thành mục tiêu đã cho. Để biến một mục tiêu thành một mục tiêu khác, ta đi ngược về mục tiêu chuẩn rồi từ đó đi tới mục tiêu kia.
 
-*Phần 2.* Giả sử $\mathbf{P}(A)$ cố định mục tiêu chuẩn. Khi đó $Ae_i = e_ia_i$, và $A(e_1 + \dots + e_{n+1}) = (e_1 + \dots + e_{n+1})a$. Vậy $a_i = a$ với mọi $i$, và $A = aI$. Ngược lại, mỗi $aI$ cố định mục tiêu. Theo phần 2 của @thm:fprj-fundamental, một ánh xạ tuyến tính $A$ với $\mathbf{P}(A) = 1$ là $\mu_c$ với $c$ thuộc tâm. Vậy đồng cấu $a \mapsto \mathbf{P}(aI)$ có hạt nhân $Z(D)^{\times}$. Ánh xạ $a \mapsto (\alpha \mapsto a\alpha a^{-1})$ từ $D^{\times}$ lên $\operatorname{Inn}(D)$ cũng có hạt nhân $Z(D)^{\times}$. Theo tọa độ,
+*Phần 2.* Giả sử $\mathbf{P}(A)$ cố định mục tiêu chuẩn. Khi đó $Ae_i = e_ia_i$, và $A(e_1 + \dots + e_{n+1}) = (e_1 + \dots + e_{n+1})a$. Vậy $a_i = a$ với mọi $i$, và $A = aI$. Ngược lại, mỗi $aI$ cố định mục tiêu. Theo phần 2 của @thm:fprj-fundamental, một ánh xạ tuyến tính $A$ với $\mathbf{P}(A) = 1$ là $\mu_c$ với $c$ thuộc tâm $Z(D)$. Vậy đồng cấu $a \mapsto \mathbf{P}(aI)$ có hạt nhân $Z(D)^{\times}$. Ánh xạ $a \mapsto (\alpha \mapsto a\alpha a^{-1})$ từ $D^{\times}$ lên $\operatorname{Inn}(D)$ cũng có hạt nhân $Z(D)^{\times}$. Theo tọa độ,
 $$ \mathbf{P}(aI)\,[x_1 : \dots : x_{n+1}] = [ax_1 : \dots : ax_{n+1}] = [ax_1a^{-1} : \dots : ax_{n+1}a^{-1}] , $$
 nên $\mathbf{P}(aI)$ áp dụng tự đẳng cấu trong $\alpha \mapsto a\alpha a^{-1}$ vào từng tọa độ. Nhóm con ổn định là $1$ khi và chỉ khi $D$ giao hoán. Theo phần 1, mọi nhóm con ổn định của các mục tiêu có thứ tự đều liên hợp với nhau, và khẳng định cuối suy ra từ điều này.
 
@@ -33,7 +33,7 @@ nên $\mathbf{P}(aI)$ áp dụng tự đẳng cấu trong $\alpha \mapsto a\alph
 Các tự đẳng cấu trong là phần của $\operatorname{Aut}(D)$ nằm trong $\mathrm{PGL}_{n+1}(D)$: với $\tau(\alpha) = a\alpha a^{-1}$, ta có $\mathbf{P}(\tau) = \mathbf{P}(aI)$.
 
 ::: example ex:fprj-conjugation (Phép liên hợp phức)
-Cho $\kappa$ là phép liên hợp phức, và cho $\varphi = \mathbf{P}(\kappa)$ trên $\mathbf{P}^2(\mathbb{C})$. Ánh xạ này cố định mục tiêu chuẩn, và ánh xạ này biến $[1 : i : 0]$ thành $[1 : -i : 0]$. Theo phần 2, phép biến đổi xạ ảnh duy nhất của $\mathbf{P}^2(\mathbb{C})$ cố định mục tiêu là ánh xạ đồng nhất. Vậy không ma trận nào cho $\varphi$, như trong @ex:fprj-squares.
+Cho $\kappa$ là phép liên hợp phức, và cho $\varphi = \mathbf{P}(\kappa)$ trên $\mathbf{P}^2(\mathbb{C})$. Ánh xạ này cố định mục tiêu chuẩn và biến $[1 : i : 0]$ thành $[1 : -i : 0]$. Theo phần 2, phép biến đổi xạ ảnh duy nhất của $\mathbf{P}^2(\mathbb{C})$ cố định mục tiêu là ánh xạ đồng nhất. Vậy không ma trận nào cho $\varphi$, như trong @ex:fprj-squares.
 :::
 
 ::: example ex:fprj-quaternion-frame (Một mục tiêu của mặt phẳng quaternion)

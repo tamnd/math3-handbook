@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:fprj-opening
 1. Một điểm của đường thẳng có $x + \omega y + z = 0$. Phép bình phương cộng tính trong đặc số $2$, nên $x^2 + \omega^2y^2 + z^2 = 0$. Ảnh là đường thẳng $x + \omega^2y + z = 0$.
-2. Không. Ánh xạ này được xác định tốt, vì $(\lambda x)^2 = \lambda^2x^2$. Nhưng cả $[1 : 1 : 0]$ và $[1 : 2 : 0]$ đều đi tới $[1 : 1 : 0]$.
+2. Không. Ánh xạ này được xác định tốt, vì $(\lambda x)^2 = \lambda^2x^2$. Nhưng cả $[1 : 1 : 0]$ và $[1 : 2 : 0]$ đều được biến thành $[1 : 1 : 0]$.
 3. Chúng là $[1 : 0 : 0]$, $[0 : 1 : 0]$ và $[1 : 1 : 0]$, các điểm của đường thẳng có tọa độ thuộc $\mathbb{F}_2$.
 :::
 
@@ -28,7 +28,7 @@ reviewed_by: ""
 
 ::: answer chk:fprj-frames
 1. Không. Các điểm $[1 : 0 : 0]$, $[0 : 1 : 0]$ và $[1 : 1 : 0]$ nằm trên đường thẳng $x_3 = 0$, nên ba trong bốn điểm đến từ các vectơ phụ thuộc.
-2. Theo phần 2 của @thm:fprj-frames, đúng với các $a$ thuộc tâm, tức là với $a \in \mathbb{R}^{\times}$.
+2. Theo phần 2 của @thm:fprj-frames, đúng với các $a$ thuộc tâm $Z(\mathbb{H})$ của $\mathbb{H}$, tức là với $a \in \mathbb{R}^{\times}$.
 3. Hai, theo phần 3 của @thm:fprj-frames, vì $\operatorname{Aut}(\mathbb{F}_9)$ có hai phần tử $\alpha \mapsto \alpha$ và $\alpha \mapsto \alpha^3$.
 :::
 
@@ -59,24 +59,24 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:fprj-frame-five
-1. Ma trận có các cột $(1, 1, 0)$, $(0, 1, 1)$, $(1, 0, 1)$ có định thức $2 \ne 0$. Từ $(1, 2, 2) = \alpha(1, 1, 0) + \beta(0, 1, 1) + \gamma(1, 0, 1)$, ta được $\alpha + \gamma = 1$, $\alpha + \beta = 2$, $\beta + \gamma = 2$. Cộng lại, ta được $2(\alpha + \beta + \gamma) = 5 = 0$, nên $\alpha + \beta + \gamma = 0$, và khi đó $\beta = 4$, $\alpha = 3$, $\gamma = 3$. Cả ba số đều khác không. Vậy $A_4$ và hai điểm bất kỳ trong số $A_1, A_2, A_3$ đến từ các vectơ độc lập, và các điểm này tạo thành một mục tiêu.
+1. Ma trận có các cột $(1, 1, 0)$, $(0, 1, 1)$, $(1, 0, 1)$ có định thức $2 \ne 0$. Từ $(1, 2, 2) = \alpha(1, 1, 0) + \beta(0, 1, 1) + \gamma(1, 0, 1)$, ta được $\alpha + \gamma = 1$, $\alpha + \beta = 2$, $\beta + \gamma = 2$. Cộng lại, ta được $2(\alpha + \beta + \gamma) = 5 = 0$, nên $\alpha + \beta + \gamma = 0$, và khi đó $\beta = 4$, $\alpha = 3$, $\gamma = 3$. Cả ba số đều khác $0$. Vậy $A_4$ và hai điểm bất kỳ trong số $A_1, A_2, A_3$ đến từ các vectơ độc lập, và các điểm này tạo thành một mục tiêu.
 2. Như trong chứng minh của @thm:fprj-frames, lấy các cột $3(1, 1, 0)$, $4(0, 1, 1)$ và $3(1, 0, 1)$:
 $$ A = \begin{pmatrix} 3 & 0 & 3 \\ 3 & 4 & 0 \\ 0 & 4 & 3 \end{pmatrix}, \qquad A \begin{pmatrix} 1 \\ 1 \\ 1 \end{pmatrix} = \begin{pmatrix} 6 \\ 7 \\ 7 \end{pmatrix} = \begin{pmatrix} 1 \\ 2 \\ 2 \end{pmatrix} . $$
 3. Bốn. Nếu $A'$ là một ma trận khác như vậy, thì $A^{-1}A'$ cố định mục tiêu chuẩn, nên theo phần 2 của @thm:fprj-frames, nó là $\lambda I$. Vậy các ma trận này là $\lambda A$ với $\lambda \in \mathbb{F}_5^{\times}$. Chương trình kiểm tra điều này.
 :::
 
 ::: solution exr:fprj-cubes-nine
-1. Có. Ánh xạ $\sigma(\alpha) = \alpha^3$ là tự đẳng cấu Frobenius của $\mathbb{F}_9$, và $\varphi = \mathbf{P}(\sigma)$ với ánh xạ $\sigma$-nửa tuyến tính song ánh $x \mapsto \sigma(x)$. Giả sử $\varphi[x] = [x]$, và nhân $x$ với một vô hướng sao cho tọa độ khác không đầu tiên của nó là $1$. Khi đó $\sigma(x) = x\lambda$, và tọa độ đầu tiên đó cho $\lambda = 1$. Vậy $x_i^3 = x_i$, tức là $x_i \in \mathbb{F}_3$. Ngược lại, các điểm này là bất động. Vậy $\varphi$ cố định $13$ điểm của $\mathbf{P}^2(\mathbb{F}_3)$.
-2. Ánh xạ này được xác định tốt, vì $(\lambda x_i)^2 = \lambda^2x_i^2$. Nhưng cả $[1 : 1 : 0]$ và $[1 : -1 : 0]$ đều đi tới $[1 : 1 : 0]$. Vậy nó không phải là một song ánh và không phải là một phép cộng tuyến. Các điểm bất động của nó được tìm như trong phần 1: với tọa độ khác không đầu tiên bằng $1$, ta được $x_i^2 = x_i$, nên mỗi $x_i$ là $0$ hoặc $1$. Vậy ánh xạ này cố định $7$ điểm. Chương trình xác nhận cả hai câu trả lời.
+1. Có. Ánh xạ $\sigma(\alpha) = \alpha^3$ là tự đẳng cấu Frobenius của $\mathbb{F}_9$, và $\varphi = \mathbf{P}(\sigma)$ với ánh xạ $\sigma$-nửa tuyến tính song ánh $x \mapsto \sigma(x)$. Giả sử $\varphi[x] = [x]$, và nhân $x$ với một vô hướng sao cho tọa độ đầu tiên khác $0$ của nó là $1$. Khi đó $\sigma(x) = x\lambda$, và tọa độ đầu tiên đó cho $\lambda = 1$. Vậy $x_i^3 = x_i$, tức là $x_i \in \mathbb{F}_3$. Ngược lại, các điểm này là bất động. Vậy $\varphi$ cố định $13$ điểm của $\mathbf{P}^2(\mathbb{F}_3)$.
+2. Ánh xạ này được xác định tốt, vì $(\lambda x_i)^2 = \lambda^2x_i^2$. Nhưng cả $[1 : 1 : 0]$ và $[1 : -1 : 0]$ đều được biến thành $[1 : 1 : 0]$. Vậy nó không phải là một song ánh và không phải là một phép cộng tuyến. Các điểm bất động của nó được tìm như trong phần 1: với tọa độ đầu tiên khác $0$ bằng $1$, ta được $x_i^2 = x_i$, nên mỗi $x_i$ là $0$ hoặc $1$. Vậy ánh xạ này cố định $7$ điểm. Chương trình xác nhận cả hai câu trả lời.
 :::
 
 ::: solution exr:fprj-frames-three
-Mặt phẳng này có $13$ điểm, và mỗi đường thẳng có $4$ điểm. Điểm thứ nhất có $13$ cách chọn và điểm thứ hai có $12$ cách chọn. Điểm thứ ba không nằm trên đường thẳng của hai điểm đầu, nên nó có $13 - 4 = 9$ cách chọn. Điểm thứ tư không nằm trên ba cạnh của tam giác, và ba cạnh này phủ $3 \cdot 4 - 3 = 9$ điểm, nên nó có $4$ cách chọn. Điều này cho $13 \cdot 12 \cdot 9 \cdot 4 = 5616$ mục tiêu có thứ tự. Đây là $|\mathrm{PGL}_3(\mathbb{F}_3)|$, và phải như vậy, vì mỗi mục tiêu có thứ tự đi tới mỗi mục tiêu có thứ tự khác bởi đúng một phần tử của nhóm (@thm:fprj-frames).
+Mặt phẳng này có $13$ điểm, và mỗi đường thẳng có $4$ điểm. Điểm thứ nhất có $13$ cách chọn và điểm thứ hai có $12$ cách chọn. Điểm thứ ba không nằm trên đường thẳng của hai điểm đầu, nên nó có $13 - 4 = 9$ cách chọn. Điểm thứ tư không nằm trên ba cạnh của tam giác, và ba cạnh này phủ $3 \cdot 4 - 3 = 9$ điểm, nên nó có $4$ cách chọn. Điều này cho $13 \cdot 12 \cdot 9 \cdot 4 = 5616$ mục tiêu có thứ tự. Đây là $|\mathrm{PGL}_3(\mathbb{F}_3)|$, và phải như vậy, vì với hai mục tiêu có thứ tự bất kỳ, có đúng một phần tử của nhóm biến mục tiêu thứ nhất thành mục tiêu thứ hai (@thm:fprj-frames).
 :::
 
 ::: solution exr:fprj-orders
 1. Theo @cor:fprj-order, $|\mathrm{PGL}_3(\mathbb{F}_8)| = 8^3 \cdot 63 \cdot 511 = 16482816$, và $8 = 2^3$, nên $|\mathrm{P}\Gamma\mathrm{L}_3(\mathbb{F}_8)| = 49448448$. Ngoài ra, $|\mathrm{PGL}_3(\mathbb{F}_9)| = 9^3 \cdot 80 \cdot 728 = 42456960$, và $9 = 3^2$, nên $|\mathrm{P}\Gamma\mathrm{L}_3(\mathbb{F}_9)| = 84913920$.
-2. Với $q = 2, 3, 5, 7$, khi đó $e = 1$. Với $q = 4, 8, 9$, ánh xạ Frobenius cho một phép cộng tuyến không phải là xạ ảnh.
+2. Với $q = 2, 3, 5, 7$, khi đó $e = 1$. Với $q = 4, 8, 9$, ánh xạ Frobenius cho một phép cộng tuyến không phải là một phép biến đổi xạ ảnh.
 :::
 
 ::: solution exr:fprj-complex
@@ -94,7 +94,7 @@ Theo @thm:fprj-fundamental, $\varphi = \mathbf{P}(f)$ với một song ánh $\si
 
 ::: solution exr:fprj-affine-two
 1. Mặt phẳng $\mathbb{F}_2^2$ có $4$ điểm, nên nó có $4! = 24$ song ánh. Các ánh xạ afin $x \mapsto Ax + b$ với $A \in \mathrm{GL}_2(\mathbb{F}_2)$ là $6 \cdot 4 = 24$ song ánh khác nhau. Vậy mỗi song ánh là afin.
-2. Một đường thẳng của $\mathbb{F}_2^3$ là một tập gồm hai điểm, và mỗi tập gồm hai điểm là một đường thẳng. Vậy mỗi song ánh biến các đường thẳng lên các đường thẳng. Cho $\tau$ đổi chỗ hai điểm và cố định sáu điểm còn lại. Một mặt phẳng của $\mathbb{F}_2^3$ có $4$ điểm, nên sáu điểm bất động không nằm trong mặt phẳng nào, và không gian con afin nhỏ nhất chứa chúng là $\mathbb{F}_2^3$. Một ánh xạ afin cố định các điểm này là ánh xạ đồng nhất. Vậy $\tau$ không phải là afin. Trong số $8! = 40320$ song ánh, có $8 \cdot |\mathrm{GL}_3(\mathbb{F}_2)| = 8 \cdot 168 = 1344$ song ánh afin.
+2. Một đường thẳng của $\mathbb{F}_2^3$ là một tập gồm hai điểm, và mỗi tập gồm hai điểm là một đường thẳng. Vậy mỗi song ánh biến các đường thẳng lên các đường thẳng. Cho $\tau$ đổi chỗ hai điểm và cố định sáu điểm còn lại. Một mặt phẳng của $\mathbb{F}_2^3$ có $4$ điểm, nên sáu điểm bất động không nằm trong mặt phẳng nào, và không gian con afin nhỏ nhất chứa chúng là $\mathbb{F}_2^3$. Một ánh xạ afin cố định các điểm này là ánh xạ đồng nhất. Vậy $\tau$ không phải là một ánh xạ afin. Trong số $8! = 40320$ song ánh, có $8 \cdot |\mathrm{GL}_3(\mathbb{F}_2)| = 8 \cdot 168 = 1344$ song ánh afin.
 :::
 
 ::: solution exr:fprj-harmonic-small
@@ -104,7 +104,7 @@ Với $q = 3$, đường thẳng có bốn điểm $\infty, 0, 1, 2$. Tỉ số 
 ::: solution exr:fprj-symplectic
 1. Ma trận Gram có các khối $\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$, nên $B$ không suy biến, và $B$ là thay phiên, nên nó phản xạ. Ngoài ra, $B(x, x) = x_1x_2 - x_2x_1 + x_3x_4 - x_4x_3 = 0$, nên $[x] \subseteq [x]^{\perp}$.
 2. Đặt $P = [x]$, và cho $L$ được sinh bởi $x$ và một vectơ $y$ của $[x]^{\perp}$. Khi đó $B(x, x) = B(y, y) = B(x, y) = 0$, và $B(y, x) = -B(x, y) = 0$. Vậy $L \subseteq L^{\perp}$. Cả hai đều có số chiều $2$, nên $L^{\perp} = L$. Mặt phẳng $\pi(P)$ là một bản sao của $\mathbf{P}^2(\mathbb{F}_q)$, nên có $q + 1$ đường thẳng như vậy đi qua $P$.
-3. Theo @thm:fprj-correlation, $\pi'$ đến từ một dạng phản xạ không suy biến $B$. Mỗi điểm là tuyệt đối, nên $B(x, x) = 0$ với mọi $x$. Theo phần 1 của @thm:fprj-birkhoff-von-neumann, $D$ là một trường và $B$ là thay phiên.
+3. Theo @thm:fprj-correlation, $\pi'$ đến từ một dạng phản xạ không suy biến $B$. Mỗi điểm là điểm tuyệt đối, nên $B(x, x) = 0$ với mọi $x$. Theo phần 1 của @thm:fprj-birkhoff-von-neumann, $D$ là một trường và $B$ là thay phiên.
 :::
 
 ::: solution exr:fprj-seven
@@ -115,7 +115,7 @@ Với $q = 3$, đường thẳng có bốn điểm $\infty, 0, 1, 2$. Tỉ số 
 
 ::: solution exr:fprj-polarities-two
 1. Chương trình tìm được $28$ phép đối cực.
-2. Nó tìm được $28$ ma trận. Theo @thm:fprj-correlation, mỗi phép đối cực đến từ một dạng phản xạ không suy biến, và thừa số $\lambda \in \mathbb{F}_2^{\times}$ là $1$. Vậy dạng này là duy nhất. Phản tự đẳng cấu duy nhất của $\mathbb{F}_2$ là ánh xạ đồng nhất. Số chiều $3$ là lẻ, nên phần 2 của @thm:fprj-birkhoff-von-neumann áp dụng được với $\delta = 1$, và $B$ đối xứng. Ngược lại, mỗi ma trận đối xứng khả nghịch cho một dạng phản xạ không suy biến và do đó cho một phép đối cực. Vậy các phép đối cực và các ma trận tương ứng một-một với nhau.
+2. Chương trình tìm được $28$ ma trận. Theo @thm:fprj-correlation, mỗi phép đối cực đến từ một dạng phản xạ không suy biến, và thừa số $\lambda \in \mathbb{F}_2^{\times}$ là $1$. Vậy dạng này là duy nhất. Phản tự đẳng cấu duy nhất của $\mathbb{F}_2$ là ánh xạ đồng nhất. Số chiều $3$ là lẻ, nên phần 2 của @thm:fprj-birkhoff-von-neumann áp dụng được với $\delta = 1$, và $B$ đối xứng. Ngược lại, mỗi ma trận đối xứng khả nghịch cho một dạng phản xạ không suy biến và do đó cho một phép đối cực. Vậy các phép đối cực và các ma trận tương ứng một-một với nhau.
 3. Mỗi phép đối cực có ba điểm tuyệt đối nằm trên một đường thẳng. Thật vậy, $x_i^2 = x_i$ trên $\mathbb{F}_2$, và các số hạng chéo của $B(x, x)$ đi thành từng cặp bằng nhau, vì $G$ đối xứng. Vậy $B(x, x) = \sum_i G_{ii}x_i$. Đường chéo $(G_{11}, G_{22}, G_{33})$ khác $0$, vì $B$ không thay phiên. Vậy các điểm tuyệt đối tạo thành một đường thẳng.
 :::
 
@@ -145,11 +145,11 @@ Giả thiết nói rằng $f(v) = a \cdot f(w)$ với một phần tử khả ng
 :::
 
 ::: hint exr:fprj-translations
-Một liên hợp $h t_a h^{-1}$ chỉ cố định $h(\infty)$, nên $h$ cố định $\infty$ và có một ma trận tam giác trên với đường chéo $\alpha$, $\delta$. Tính $h t_a h^{-1} = t_{\alpha a/\delta}$. Một ánh xạ $\mathbf{P}(M)$ thuộc ảnh của $\mathrm{SL}_2(F)$ khi và chỉ khi $\det M$ là một số chính phương, vì $\det(\lambda M) = \lambda^2\det M$. Trên $\mathbb{F}_5$, các số chính phương là $1$ và $4$.
+Một phần tử liên hợp $h t_a h^{-1}$ chỉ cố định $h(\infty)$, nên $h$ cố định $\infty$ và có một ma trận tam giác trên với đường chéo $\alpha$, $\delta$. Tính $h t_a h^{-1} = t_{\alpha a/\delta}$. Một ánh xạ $\mathbf{P}(M)$ thuộc ảnh của $\mathrm{SL}_2(F)$ khi và chỉ khi $\det M$ là một bình phương trong $F$, vì $\det(\lambda M) = \lambda^2\det M$. Các bình phương khác $0$ trong $\mathbb{F}_5$ là $1$ và $4$.
 :::
 
 ::: hint exr:fprj-quaternion-automorphisms
-Tâm của $\mathbb{H}$ là $\mathbb{R}$, nên $\tau$ biến $\mathbb{R}$ lên chính nó, và @lem:afg-real-automorphism áp dụng được. Một quaternion $q$ có $q^2 \in \mathbb{R}$ và $q^2 \le 0$ khi và chỉ khi phần thực của nó bằng $0$. Với hai quaternion như vậy $u$, $v$ với $u^2 = v^2 = -1$ và $u + v \ne 0$, phần tử $c = u + v$ có $cu = vc$. Trước hết, đưa $\tau(i)$ trở về $i$ bằng một $c$ như vậy, hoặc bằng $c = j$ nếu $\tau(i) = -i$. Khi đó $\tau(j)$ trở thành $j\cos\theta + k\sin\theta$, và $x \mapsto cxc^{-1}$ với $c = \cos(\theta/2) + i\sin(\theta/2)$ biến $j$ thành phần tử này. Với phần 3, dùng phần 3 của @thm:fprj-frames và $[cxc^{-1}] = [cx]$.
+Tâm của $\mathbb{H}$ là $\mathbb{R}$, nên $\tau$ biến $\mathbb{R}$ lên chính nó, và @lem:afg-real-automorphism áp dụng được. Một quaternion $q$ có $q^2 \in \mathbb{R}$ và $q^2 \le 0$ khi và chỉ khi phần thực của nó bằng $0$. Với hai quaternion $u$, $v$ như vậy mà $u^2 = v^2 = -1$ và $u + v \ne 0$, phần tử $c = u + v$ có $cu = vc$. Trước hết, đưa $\tau(i)$ trở về $i$ bằng một $c$ như vậy, hoặc bằng $c = j$ nếu $\tau(i) = -i$. Khi đó $\tau(j)$ trở thành $j\cos\theta + k\sin\theta$, và $x \mapsto cxc^{-1}$ với $c = \cos(\theta/2) + i\sin(\theta/2)$ biến $j$ thành phần tử này. Với phần 3, dùng phần 3 của @thm:fprj-frames và $[cxc^{-1}] = [cx]$.
 :::
 
 ::: hint exr:fprj-staudt-two
@@ -157,5 +157,5 @@ Trong đặc số $2$, không có hàng điểm điều hòa nào, nên giả th
 :::
 
 ::: hint exr:fprj-polarity-plane
-Với phần 1, dùng @thm:fprj-correlation và @thm:fprj-birkhoff-von-neumann, và để ý rằng $3$ là lẻ. Với phần 2, thử $\sum_i \bar x_iy_i$. Với phần 3, thử $\alpha \mapsto i\bar\alpha i^{-1}$, và tính các giá trị của nó tại $i$ và $j$.
+Với phần 1, dùng @thm:fprj-correlation và @thm:fprj-birkhoff-von-neumann, và để ý rằng $3$ là số lẻ. Với phần 2, thử $\sum_i \bar x_iy_i$. Với phần 3, thử $\alpha \mapsto i\bar\alpha i^{-1}$, và tính các giá trị của nó tại $i$ và $j$.
 :::
