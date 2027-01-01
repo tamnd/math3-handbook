@@ -135,7 +135,7 @@ For the upper bound fix $\eta > 0$ and $t_1 > t^*$ with $i(t_1) < \eta \, i_{\ma
 :::
 
 ::: solution exr:epst-lean-choose
-Choose $\mathcal I$ first, in $\binom nk$ ways, and then the $\ell - k$ other elements of $\mathcal S$, in $\binom{n-k}{\ell-k}$ ways. Or choose $\mathcal S$ first, in $\binom n\ell$ ways, and then $\mathcal I \subset \mathcal S$, in $\binom \ell k$ ways. In Mathlib, `Nat.choose_mul` states $\binom nk \binom ks = \binom ns \binom{n-s}{k-s}$ for $s \le k$ [@mathlib2026, `Mathlib/Data/Nat/Choose/Basic.lean`]. With $k, \ell$ in the places of $s, k$, it is our identity read backwards. The code is not compiled in this handbook.
+Choose $\mathcal I$ first, in $\binom nk$ ways, and then the $\ell - k$ other elements of $\mathcal S$, in $\binom{n-k}{\ell-k}$ ways. Or choose $\mathcal S$ first, in $\binom n\ell$ ways, and then $\mathcal I \subset \mathcal S$, in $\binom \ell k$ ways. In Mathlib, `Nat.choose_mul` states $\binom nk \binom ks = \binom ns \binom{n-s}{k-s}$ for $s \le k$ [@mathlib2026, `Mathlib/Data/Nat/Choose/Basic.lean`]. With $k, \ell$ in the places of $s, k$, it is our identity read backwards. The file was checked against Mathlib; it uses only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ```lean
 import Mathlib
