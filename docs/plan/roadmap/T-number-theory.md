@@ -11,7 +11,7 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 | T3 | Analytic Number Theory | graduate | | T1, N5 | 450 |
 | T4 | Elliptic Curves | undergraduate | 3 | T1, A5, N5 | 400 |
 | T5 | Local Fields | graduate | | T2, G1 | 510 |
-| T6 | Class Field Theory | graduate | | T5, A10 | 450 |
+| T6 | Class Field Theory | graduate | | T5, A10 | 480 |
 | T7 | Modular Forms | graduate | | T3, G6 | 450 |
 | T8 | Diophantine Approximation | graduate | | T2, N6 | 390 |
 | T9 | Sieve Methods | research | | T3 | 400 |
@@ -29,7 +29,7 @@ Shelf T holds number theory: elementary, algebraic, analytic and arithmetic, and
 | T21 | Heights and Unlikely Intersections | research | | T8, T10 | 400 |
 | T22 | Transcendence and Periods | research | | T8, G14 | 400 |
 
-Totals: 22 volumes, 9,350 pages; by level: undergraduate 3 volumes, 1,200 pages (year 2: 1 volume, 350 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 450 pages); graduate 8 volumes, 3,550 pages; research 11 volumes, 4,600 pages.
+Totals: 22 volumes, 9,380 pages; by level: undergraduate 3 volumes, 1,200 pages (year 2: 1 volume, 350 pages; year 3: 1 volume, 400 pages; year 4: 1 volume, 450 pages); graduate 8 volumes, 3,580 pages; research 11 volumes, 4,600 pages.
 
 ## Undergraduate
 
@@ -165,20 +165,20 @@ title: Class Field Theory
 slug: class-field-theory
 level: graduate
 prereqs: [T5, A10]
-pages: 450
+pages: 480
 msc: [11R, 11S, 12G]
-status: planned
+status: writing
 ```
 
 **Why read it.** Quadratic reciprocity says how a prime splits in a quadratic field. Class field theory says the same for every abelian extension of a number field: the splitting of primes is governed by the field's own arithmetic. It is the abelian case of the Langlands program and the base of every later volume of the shelf.
 
 **Milestone.** The Artin reciprocity law: for an abelian extension $L/K$ of number fields, the Artin map induces an isomorphism from the idele class group of $K$ modulo norms from $L$ onto $\mathrm{Gal}(L/K)$.
 
-**Chapters.** 1 Galois cohomology of local and global fields; 2 Tate cohomology and the cohomology of cyclic groups; 3 Local class field theory; 4 Lubin-Tate theory; 5 Adeles and ideles; 6 Global class field theory; 7 Artin reciprocity; 8 The Chebotarev density theorem; 9 The Hilbert class field and class field towers; 10 Brauer groups of local and global fields; 11 Tate duality and the Poitou-Tate sequence.
+**Chapters.** 1 Tate cohomology; 2 Cup products and class formations; 3 The cohomology of local fields; 4 Local class field theory; 5 Lubin-Tate theory; 6 Adeles and ideles; 7 The cohomology of ideles and the inequalities; 8 Artin reciprocity; 9 The existence theorem and the Hilbert class field; 10 Chebotarev's density theorem; 11 The Brauer group of a number field; 12 Tate duality.
 
-**Recent research.** The Brumer-Stark conjecture (Dasgupta and Kakde, 2023) and their explicit class field theory for totally real fields, a form of Hilbert's twelfth problem; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); rigid meromorphic cocycles of Darmon and Vonk, a conjectural explicit class field theory for real quadratic fields; the Fargues-Scholze geometrization (2021), in which local class field theory is the case of tori.
+**Recent research.** The Brumer-Stark conjecture (Dasgupta and Kakde, 2023) and their explicit class field theory for totally real fields, a form of Hilbert's twelfth problem; the Gross-Stark conjecture (Dasgupta, Kakde and Ventullo, 2018); rigid meromorphic cocycles of Darmon and Vonk, a conjectural explicit class field theory for real quadratic fields; the geometrization of the local Langlands correspondence by Fargues and Scholze (2021, in Astérisque 2026), in which local class field theory is the case of tori.
 
-**Sources.** Cassels and Fröhlich (editors), Algebraic Number Theory (2010); Artin and Tate, Class Field Theory (2009); Milne, Class Field Theory (lecture notes); Neukirch, Schmidt and Wingberg, Cohomology of Number Fields (2008).
+**Sources.** Milne, Class Field Theory (lecture notes, version 4.03, 2020); Milne, Arithmetic Duality Theorems (2006); Neukirch, Algebraic Number Theory (1999); Serre, Local Fields (1979); Artin and Tate, Class Field Theory (2009); Cassels and Fröhlich (editors), Algebraic Number Theory (2010); Cox, Primes of the Form x² + ny² (2013); Neukirch, Schmidt and Wingberg, Cohomology of Number Fields (2008).
 
 **Mathlib.** `Mathlib/RepresentationTheory/Homological/GroupCohomology` (`Hilbert90.lean`), `Mathlib/NumberTheory/NumberField/AdeleRing.lean`, `Mathlib/FieldTheory/AbsoluteGaloisGroup.lean`, `Mathlib/FieldTheory/KrullTopology.lean`, `Mathlib/NumberTheory/Cyclotomic`. Class field theory itself is not in Mathlib; its theorems are stated with a written reason.
 
@@ -605,3 +605,4 @@ Weak spots. In class 11, the computational side (11Y) has only T1 chapter 11 and
 8. **No high school volume.** The roadmap README says shelf T may start at level high, with an olympiad volume. I did not add one, for three reasons. First, its core concepts already have homes. Divisibility, gcd, Euclid, Bézout, primes, the fundamental theorem of arithmetic, congruences, Fermat, Euler and the Chinese remainder theorem are in F1, whose plan in 05_year_one.md is fixed. Orders, primitive roots, quadratic residues, Pell's equation and sums of squares are in T1. That is far more than a third of the volume, so by D5 and growth rule 2 it would be chapters, not a volume. Second, it could not become the home of those concepts, because F1 is a year 1 volume and cannot take a T prerequisite. Third, the learner loses nothing: T1 needs only F1, so a strong high school student can read F1 and then T1, whose last chapter gives the olympiad methods (orders, lifting the exponent, Vieta jumping, Zsigmondy). If the editor wants a high level T volume, congruences must first move from F1 to a high level volume, and F1's plan must change. That is a change to 05_year_one.md, outside this file.
 9. **Edges that break the old Rule G1** (shelf order F, A, N, G, T, D, P, C, X at the same level). This file checks levels and acyclicity instead. All prerequisites of T at the same level come from earlier shelves (A, N, G), so no T edge breaks G1. The edges into T from shelf A that do break it are listed in A-algebra.md (A21 needs T5, A27 needs T14).
 10. **Budgets from the written volumes (2026-12-25).** The budget here is now the budget in `volume.yaml`: T5 510 (was 400), T8 390 (was 350).
+11. **The plan of T6 (2026-12-31).** The plan ([113_t6.md](../113_t6.md)) has twelve chapters in place of eleven, in another order. Tate cohomology comes first (Chapter 1), since every later chapter uses it, and the class formation gets a chapter of its own (Chapter 2). The Brauer group of a local field moves to Chapter 3, before local class field theory, and the Brauer group of a number field is Chapter 11. The global theory is cut into three chapters by the steps of its proof: the cohomology of the ideles with the two inequalities (Chapter 7), Artin reciprocity (Chapter 8) and the existence theorem (Chapter 9). Chapter 12 proves local Tate duality and states the Poitou-Tate sequence. The budget is 480 pages (was 450). The sources add the works that the plan uses: Milne's Arithmetic Duality Theorems, Neukirch, Serre's Local Fields and Cox. The prerequisites and the milestone stay.

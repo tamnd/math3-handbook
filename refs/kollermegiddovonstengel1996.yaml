@@ -1,0 +1,14 @@
+key: kollermegiddovonstengel1996
+type: article
+authors: [Daphne Koller, Nimrod Megiddo, Bernhard von Stengel]
+last_names: [Koller, Megiddo, von Stengel]
+title: Efficient Computation of Equilibria for Extensive Two-Person Games
+journal: Games and Economic Behavior
+volume: "14"
+number: "2"
+year: 1996
+pages: 247-259
+doi: 10.1006/game.1996.0051
+url: http://www.maths.lse.ac.uk/Personal/stengel/TEXTE/geb1996b.pdf
+open: true
+note: Finds equilibria of games in extensive form with two players and perfect recall by Lemke's algorithm applied to the sequence form, which has the size of the tree. Read the abstract and the introduction in the copy on the site of von Stengel.

@@ -1,0 +1,4 @@
+# The labels of figs/G11/g11-clsp-gauss.py in Vietnamese.
+'$\text{axis}$': '$\text{trục}$'
+alt:
+  g11-clsp-gauss: "Hai hình. Bên trái là một mặt cầu với một điểm x, một mũi tên cho vectơ pháp tuyến x tại điểm đó, một mảnh vuông của mặt phẳng tiếp xúc tại x, và một mảnh vuông song song đi qua tâm 0. Bên phải là hai đường tròn cạnh nhau với một trục thẳng đứng nét đứt ở giữa, tức là thiết diện của một mặt xuyến. Một điểm ở phía ngoài của đường tròn bên phải và một điểm ở phía trong của đường tròn bên trái có các mũi tên n song song và các tiếp tuyến song song."

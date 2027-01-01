@@ -1,0 +1,8 @@
+key: yang2026glauber
+type: preprint
+authors: [Xiongxin Yang]
+title: "Glauber dynamics for sampling colorings: rapid mixing above (1 + 1/e)Δ via hidden hard-core models"
+year: 2026
+arxiv: "2611.04699"
+open: true
+note: First version of 3 November 2026. Claims that for each γ > 0 and all large Δ, Glauber dynamics for the q-colourings of a graph of maximum degree Δ has spectral gap of order 1/n and mixing time O(n^2 log q) when q is at least (1 + 1/e + γ)Δ. The arXiv page named no journal on 31 December 2026. Not refereed.

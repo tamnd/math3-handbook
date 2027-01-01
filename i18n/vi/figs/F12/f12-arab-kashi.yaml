@@ -1,0 +1,14 @@
+# The labels of figs/F12/f12-arab-kashi.py in Vietnamese.
+'$k$': '$k$'
+'$-\log_{10}(\pi - n\sin(\pi/n))$': '$-\log_{10}(\pi - n\sin(\pi/n))$'
+'$0$': '$0$'
+'$4$': '$4$'
+'$10$': '$10$'
+'$20$': '$20$'
+'$27$': '$27$'
+'$5$': '$5$'
+'$15$': '$15$'
+'$n=96$': '$n=96$'
+'$n=3\cdot 2^{28}$': '$n=3\cdot 2^{28}$'
+alt:
+  f12-arab-kashi: "Một biểu đồ với số lần nhân đôi k từ 0 tới 27 theo chiều ngang và âm của lôgarit cơ số 10 của sai số theo chiều dọc. Các chấm của sai số pi - n sin(pi/n) với n = 6 nhân 2^k nằm sát một đường thẳng đi lên, từ khoảng 0.85 ở hình lục giác tới khoảng 17.1 tại n = 3 nhân 2^28. Một đường nét đứt cho thấy cận pi lập phương chia cho 6n bình phương, đường này chạy qua các chấm. Đa giác 96 cạnh của Archimedes tại k = 4 và đa giác của al-Kashi tại k = 27 được đánh dấu."
