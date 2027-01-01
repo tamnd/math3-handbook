@@ -74,7 +74,8 @@ ALT = ("Axes with x from -3 to 9 and y from -1.5 to 4.6. Three nested closed cur
 @figure("c24-lyct-not-proper", size=(3.9, 2.5), aspect="auto", alt=ALT)
 def notproper(a):
     a.view(-3.4, 9.8, -1.9, 4.95)
-    a.axes(-3.1, 9.4, -1.6, 4.7, xlabel="x", ylabel="y", xticks=[2, 4, 6, 8], yticks=[1, 2, 3, 4], over=0.25)
+    a.axes(-3.1, 9.4, -1.6, 4.7, xlabel="x", ylabel="y", xticks=[2, 4, 6, 8], yticks=[1, 2, 3, 4], over=0.25,
+           bare=("y1", "0"))
     for c in (0.2, 0.5, 0.8):
         a.curve(closed(c), color="ink", width=0.6)
     a.curve(OPEN_UP, color="ink", width=0.6)
@@ -83,5 +84,5 @@ def notproper(a):
     a.curve(PSI, color="muted", width=0.8, dash="dashed")
     a.curve(PATH, color="accent")
     a.point((2.0, 4.0), color="ink")
-    a.label((6.5, 2 / (6.5 - R2)), r"\psi = 2", pos="above right", gap=3)
+    a.label((3.0, 2 / (3.0 - R2)), r"\psi = 2", pos="above right", gap=3)
     a.label((-2.2, math.sqrt(1.2 - 4.84 / 5.84)), "V = 1.2", pos="above", gap=3)

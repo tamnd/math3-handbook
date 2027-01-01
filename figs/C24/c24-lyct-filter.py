@@ -85,7 +85,8 @@ def filt(left, right):
     left.label((1.6, 84), "d", pos="above right", gap=3, color="accent")
     left.label((1.6, 54), "1.8 v", pos="below right", gap=3)
     right.view(-1.8, 17.4, -3.6, 6.2)
-    right.axes(0, 16.8, -3.2, 5.8, xlabel="t", ylabel="", xticks=[5, 10, 15], yticks=[-2, 2, 4], over=0.3)
+    right.axes(0, 16.8, -3.2, 5.8, xlabel="t", ylabel="", xticks=[5, 10, 15], yticks=[-2, 2, 4], over=0.3,
+               bare="x10")
     right.curve(WANT, color="muted", width=0.8, dash="dashed")
     right.curve(LAW, color="accent")
     right.label((12, want(exact(12)[1])), "w", pos="above", gap=3)
