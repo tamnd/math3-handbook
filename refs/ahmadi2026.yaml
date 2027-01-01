@@ -1,0 +1,8 @@
+key: ahmadi2026
+type: preprint
+authors: [Amir Ali Ahmadi, Abraar Chaudhry, Ijay Narang, Yukai Tang]
+title: Complexity of Output Feedback Stabilization
+year: 2026
+arxiv: "2609.20636"
+open: true
+note: Preprint of 17 September 2026, revised on 20 September 2026. Claims in its Theorem 1 that deciding whether some K makes A + BKC Hurwitz is strongly NP-hard for integer A and B and one integer output row C. Not refereed when this chapter was written.

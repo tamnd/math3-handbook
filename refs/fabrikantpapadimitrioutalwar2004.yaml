@@ -1,0 +1,12 @@
+key: fabrikantpapadimitrioutalwar2004
+type: inproceedings
+authors: [Alex Fabrikant, Christos Papadimitriou, Kunal Talwar]
+title: The complexity of pure Nash equilibria
+booktitle: Proceedings of the 36th Annual ACM Symposium on Theory of Computing (STOC 2004)
+publisher: ACM
+pages: 604-612
+year: 2004
+doi: 10.1145/1007352.1007445
+url: https://www.microsoft.com/en-us/research/wp-content/uploads/2004/01/pub10-pure.pdf
+open: true
+note: Read in full in the extended abstract on the site of Microsoft Research. Shows that a pure equilibrium of a symmetric network congestion game can be found in polynomial time, and that finding a pure equilibrium of a general congestion game is PLS-complete.

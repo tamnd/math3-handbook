@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-ctrb-bounded.py in Vietnamese.
+alt:
+  c24-ctrb-bounded: "Các trục, với x_1 theo chiều ngang và x_2 theo chiều dọc, cả hai từ -4.5 tới khoảng 5. Bốn đường cong lồi khép kín lồng nhau quanh gốc tọa độ. Đường nhỏ nhất, ứng với T = pi/2, là một hình cong nhỏ và không tròn. Đường tiếp theo là đường tròn bán kính 2, rồi một hình bầu dục lớn hơn ứng với T = 3 pi / 2, và đường ngoài cùng là đường tròn bán kính 4."

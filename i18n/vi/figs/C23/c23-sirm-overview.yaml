@@ -1,0 +1,6 @@
+# Labels and alt text of figs/C23/c23-sirm-overview.py in Vietnamese.
+'equal people': 'người như nhau'
+'two groups': 'hai nhóm'
+'gamma law, $v = 1$': 'phân phối gamma, $v = 1$'
+alt:
+  c23-sirm-overview: "R0 từ 1 đến 5 theo chiều ngang, quy mô cuối cùng từ 0 đến 1 theo chiều dọc. Ba đường cong bắt đầu tại 0 ở R0 = 1 và đi lên. Đường cong trên cùng, cho những người như nhau, đạt 0.99 tại R0 = 5. Đường cong ở giữa, cho hai nhóm có mức hoạt động khác nhau, đạt 0.97. Đường cong nét đứt dưới cùng, cho một phân phối gamma của độ dễ nhiễm, đạt 0.8."
