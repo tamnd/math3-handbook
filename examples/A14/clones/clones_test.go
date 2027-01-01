@@ -122,17 +122,48 @@ func TestTaylor(t *testing.T) {
 	if mm.N != 9 || !IsTaylor(mm) {
 		t.Error("maj * maj is not a Taylor operation")
 	}
-	// The identity of the chapter for the coordinate (1, 1): the first row x x y, the other rows y y x.
-	u := []bool{false, false, true, true, true, false, true, true, false}
-	v := []bool{true, true, true, true, true, true, true, true, true}
-	if !Holds(mm, u, v) {
-		t.Error("maj * maj fails the identity for the coordinate (1, 1)")
+	// The identities of the chapter: the row i of u and of v is constant, with the value e(alpha(i)) and
+	// e(beta(i)). Rows x y y against y x y serve the coordinates in the rows 1 and 2, and rows x y x against
+	// x x y serve the coordinates in the row 3 (false is x, true is y).
+	rows := func(r ...bool) []bool {
+		w := make([]bool, 0, 9)
+		for _, b := range r {
+			w = append(w, b, b, b)
+		}
+		return w
+	}
+	x, y := false, true
+	cases := [][2][]bool{
+		{rows(x, y, y), rows(y, x, y)},
+		{rows(y, x, x), rows(x, y, x)},
+		{rows(x, y, x), rows(x, x, y)},
+	}
+	for k, c := range cases {
+		if !Holds(mm, c[0], c[1]) {
+			t.Errorf("maj * maj fails the identity %d", k)
+		}
 	}
 }
 
-// The coordinate (i, l) of f * g has a Taylor identity when the coordinate i of f or the coordinate l of g has one.
-// The converse fails: for the operation f below on {0, 1, 2}, with g(x, y) = f(y, x), neither f nor g has a Taylor
-// identity, but f * g is a Taylor operation.
+// TestOpening checks the ternary parts of the opening figure: 7 for AND, 18 for AND and OR, 256 for AND and NOT.
+func TestOpening(t *testing.T) {
+	and := New(2, 2, func(a []int) int { return a[0] & a[1] })
+	or := New(2, 2, func(a []int) int { return a[0] | a[1] })
+	not := New(2, 1, func(a []int) int { return 1 - a[0] })
+	for _, c := range []struct {
+		gens []Op
+		want int
+	}{{[]Op{and}, 7}, {[]Op{and, or}, 18}, {[]Op{and, not}, 256}} {
+		p, err := Part(c.gens, 2, 3)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if len(p) != c.want {
+			t.Errorf("%d ternary members, want %d", len(p), c.want)
+		}
+	}
+}
+
 func TestStarLemma(t *testing.T) {
 	for _, f := range All(3, 2) {
 		if !Idempotent(f) {
