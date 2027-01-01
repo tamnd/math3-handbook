@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:indd-countable {level=1}
-Cho $X$ là một không gian mêtric đếm được. Với $x \in X$, chỉ ra rằng chỉ có đếm được số $r > 0$ là khoảng cách $d(x, y)$ với $y \in X$. Suy ra rằng các hình cầu $B(x, r)$ với $r$ không phải là một khoảng cách như vậy có biên rỗng, và rằng $\operatorname{ind} X \le 0$.
+Cho $X$ là một không gian mêtric đếm được. Với $x \in X$, chỉ ra rằng các số $r > 0$ là khoảng cách $d(x, y)$ với $y \in X$ tạo thành một tập đếm được. Suy ra rằng các hình cầu $B(x, r)$ với $r$ không phải là một khoảng cách như vậy có biên rỗng, và rằng $\operatorname{ind} X \le 0$.
 :::
 
 ::: exercise exr:indd-rational-plane {level=1}
