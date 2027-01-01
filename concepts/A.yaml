@@ -10804,6 +10804,34 @@
     vi: [các sự chuyên biệt hóa chính, đặc trưng chuyên biệt hóa chính]
   home: A20/07-weyl-kac-formula/08-wkch-principal
   prerequisites: [weyl-kac-character-formula, formal-character]
+# macdonald-identities generalizes jacobi-triple-product (D2).
+- id: macdonald-identities
+  term:
+    en: Macdonald identities
+    vi: các đồng nhất thức Macdonald
+  forms:
+    en: [Macdonald identity]
+    vi: [đồng nhất thức Macdonald]
+  home: A20/08-macdonald-identities/04-macd-affine
+  prerequisites: [kac-moody-denominator-identity, affine-lie-algebra, dual-coxeter-number]
+- id: strange-formula
+  term:
+    en: strange formula
+    vi: công thức lạ
+  forms:
+    en: [strange formula of Freudenthal and de Vries]
+    vi: [công thức lạ của Freudenthal và de Vries]
+  home: A20/08-macdonald-identities/06-macd-strange
+  prerequisites: [dual-coxeter-number, weyl-dimension-formula]
+- id: quintuple-product-identity
+  term:
+    en: quintuple product identity
+    vi: đồng nhất thức tích năm
+  forms:
+    en: [quintuple product]
+    vi: [tích năm]
+  home: A20/08-macdonald-identities/07-macd-more
+  prerequisites: [kac-moody-denominator-identity, jacobi-triple-product]
 - id: unitary-similarity
   term:
     en: unitary similarity
