@@ -1,7 +1,7 @@
 ---
 title: "Các hệ thức cho các môđun khả tích"
 source: content/A20-kac-moody-algebras/07-weyl-kac-formula/07-wkch-relations.md
-source_hash: "ddba0182"
+source_hash: "6bb2f77b"
 translator: agent
 reviewed_by: ""
 ---

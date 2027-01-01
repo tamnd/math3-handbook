@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nhóm Weyl không tác động lên vành $\mathcal{E}$ của @sec:ihwm-characters. Nó tác động lên mọi tổng hình thức, và ta chỉ dùng nó trên các tích được xác định.
 
-Ta giữ $\mathcal{E}$, các tích trong nó, các tích vô hạn, $\operatorname{ch}$, $K(\beta)$ và $[V : L(\mu)]$ từ @sec:ihwm-characters. Trong suốt mục này, $\rho$ là một vectơ Weyl (@def:ivbf-weyl-vector).
+Ta giữ $\mathcal{E}$, các tích trong nó, các tích vô hạn, $\operatorname{ch}$, $K(\beta)$ và $[V : L(\mu)]$ từ @sec:ihwm-characters. Từ đây trở đi, $\rho$ là một vectơ Weyl (@def:ivbf-weyl-vector).
 
 ## Mọi tổng hình thức
 

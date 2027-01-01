@@ -59,6 +59,7 @@ $$ F_{\Lambda_0}(q) = \prod_{n \ge 1} \frac{1}{1 - q^{2n - 1}} = 1 + q + q^2 + 2
 The coefficient of $q^k$ is the number of partitions of $k$ into odd parts. The sums in @fig:wkch-principal agree with it, and the program checks it up to $q^{14}$, where the coefficient is $22$. By the symmetry of the diagram, $F_{\Lambda_1} = F_{\Lambda_0}$ as well. @exr:wkch-principal-level-three treats $2\Lambda_0 + \Lambda_1$.
 
 ::: check chk:wkch-principal
+
 1. Let $A = (2)$ and $\langle \Lambda, \alpha_1^\vee \rangle = m$. Find $F_\Lambda$ from @eq:wkch-principal, and check that $F_\Lambda(1) = \dim L(\Lambda)$.
 2. Find the coefficient of $q^5$ in @eq:wkch-odd-parts, and compare it with the coloured sum of the diagonal $a + b = 5$ in @fig:wkch-principal.
 :::

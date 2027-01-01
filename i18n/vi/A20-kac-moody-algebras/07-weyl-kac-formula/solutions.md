@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A20-kac-moody-algebras/07-weyl-kac-formula/solutions.md
-source_hash: "2527e835"
+source_hash: "b8a61682"
 translator: agent
 reviewed_by: ""
 ---

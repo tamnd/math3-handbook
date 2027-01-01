@@ -1,7 +1,7 @@
 ---
 title: "Các hệ thức Serre là đủ"
 source: content/A20-kac-moody-algebras/07-weyl-kac-formula/06-wkch-serre.md
-source_hash: "2c9b8db8"
+source_hash: "71e7e61a"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Không gian $N = \mathfrak{r}_- / [\mathfrak{r}_-, \mathfrak{r}_-]$ là một $\
 $$ q_\lambda\big(e_i(v_k \otimes a)\big) = f_k e_i\, q_\lambda(a) + \delta_{ik}\, \alpha_i^\vee q_\lambda(a) = e_i f_k\, q_\lambda(a) , $$
 vì $[e_i, f_k] = \delta_{ik}\alpha_i^\vee$. Bước cơ sở là $q_\lambda(e_i 1_\lambda) = 0 = e_i v_\lambda$, nên quy nạp theo bậc cho $q_\lambda e_i = e_i q_\lambda$. Các phần tử của $\tilde{\mathfrak{g}}$ giao hoán với $q_\lambda$ tạo thành một đại số con, nên $q_\lambda$ là một đồng cấu $\tilde{\mathfrak{g}}$-môđun. Với $u \in U(\tilde{\mathfrak{n}}_-)$, điều này cho $q_\lambda(u 1_\lambda) = \pi(u) v_\lambda$, trong đó $\pi \colon U(\tilde{\mathfrak{n}}_-) \to U(\mathfrak{n}_-)$ đến từ ánh xạ thương.
 
-*Các từ tận cùng bằng $v_j$.* Trong $T_0$ ta có $e_i v_j = v_j \otimes e_i 1_0 + \delta_{ij}\, \alpha_i^\vee 1_0 = 0$. Gọi $T_0^{(j)}$ là bao tuyến tính của các từ tận cùng bằng $v_j$. Quy nạp theo bậc, $e_i$ biến $T_0^{(j)}$ vào chính nó, nên đó là một môđun con. Ánh xạ $\varphi_j \colon w \otimes v_j \mapsto w$ là một song ánh từ $T_0^{(j)}$ lên $T_{-\alpha_j}$. Nó giữ nguyên các trọng và giao hoán với các $f_i$. Các quy tắc cho $e_i$ ở hai bên trùng nhau, với các bước cơ sở $e_i v_j = 0$ và $e_i 1_{-\alpha_j} = 0$. Vậy $\varphi_j$ là một đẳng cấu $\tilde{\mathfrak{g}}$-môđun. Gọi $p$ là tổng của các ánh xạ $q_{-\alpha_j} \circ \varphi_j$, từ $\bigoplus_j T_0^{(j)}$ vào $\bigoplus_j M(-\alpha_j)$.
+*Các từ tận cùng bằng $v_j$.* Trong $T_0$ ta có $e_i v_j = v_j \otimes e_i 1_0 + \delta_{ij}\, \alpha_i^\vee 1_0 = 0$. Gọi $T_0^{(j)}$ là bao tuyến tính của các từ tận cùng bằng $v_j$. Bằng quy nạp theo bậc, $e_i$ biến $T_0^{(j)}$ vào chính nó, nên đó là một môđun con. Ánh xạ $\varphi_j \colon w \otimes v_j \mapsto w$ là một song ánh từ $T_0^{(j)}$ lên $T_{-\alpha_j}$. Nó giữ nguyên các trọng và giao hoán với các $f_i$. Các quy tắc cho $e_i$ ở hai bên trùng nhau, với các bước cơ sở $e_i v_j = 0$ và $e_i 1_{-\alpha_j} = 0$. Vậy $\varphi_j$ là một đẳng cấu $\tilde{\mathfrak{g}}$-môđun. Gọi $p$ là tổng của các ánh xạ $q_{-\alpha_j} \circ \varphi_j$, từ $\bigoplus_j T_0^{(j)}$ vào $\bigoplus_j M(-\alpha_j)$.
 
 *Ánh xạ $D$.* Với $x \in \mathfrak{r}_-$, phần tử $x 1_0$ có bậc dương, nên nó nằm trong $\bigoplus_j T_0^{(j)}$. Đặt $D(x) = p(x 1_0)$. Với $y \in \tilde{\mathfrak{g}}$,
 $$ D([y, x]) = y\, D(x) - p\big(x\, (y 1_0)\big) . $$
@@ -111,7 +111,7 @@ Các phần tử của ma trận là $a_{ij} = c_{ji} = 2(\alpha_i, \alpha_j)/(\
 
 Theo @cor:rirt-finite-dimensional, $\mathfrak{g}(A)$ có chiều hữu hạn và $\Delta$ hữu hạn. Cho $I \neq 0$ là một iđêan abel. Theo @sec:kmal-algebra, $I$ chứa một $h \in \mathfrak{h}$ nào đó với $h \neq 0$. Vì $\det A \neq 0$, các $\alpha_i$ tạo thành một cơ sở của $\mathfrak{h}^*$, nên có một $i$ sao cho $\langle \alpha_i, h \rangle \neq 0$. Khi đó $e_i = [h, e_i]/\langle \alpha_i, h \rangle$ và $f_i$ nằm trong $I$, và $[e_i, f_i] = \alpha_i^\vee \neq 0$. Vậy $I$ không abel, và $\mathfrak{g}(A)$ nửa đơn.
 
-Không gian $\mathfrak{h}$ là một đại số con xuyến, vì mỗi $\operatorname{ad} h$ chéo trong một cơ sở gồm các vectơ nghiệm. Một đại số con xuyến chứa $\mathfrak{h}$ là abel (@prop:rtsp-toral-abelian), nên nó nằm trong $\mathfrak{g}_0 = \mathfrak{h}$. Vậy $\mathfrak{h}$ là tối đại, và các nghiệm của nó tạo thành tập $\Delta$, một hệ nghiệm (@thm:rsys-from-lie). Mỗi nghiệm thuộc $Q_+$ hoặc thuộc $-Q_+$, và các $\alpha_i$ độc lập tuyến tính, nên $\Pi$ là một cơ sở. Đối nghiệm của $\alpha_i$ là phần tử của $[\mathfrak{g}_{\alpha_i}, \mathfrak{g}_{-\alpha_i}]$ tại đó $\alpha_i$ nhận giá trị $2$ (@def:rtsp-coroot), nên nó là $\alpha_i^\vee$. Do đó ma trận Cartan của $\Pi$ có các phần tử $\langle \alpha_i, \alpha_j^\vee \rangle = a_{ji} = c_{ij}$. Theo @thm:dynk-cartan-determines, $\Delta$ đẳng cấu với $\Phi$.
+Không gian $\mathfrak{h}$ là một đại số con xuyến, vì mỗi $\operatorname{ad} h$ có ma trận chéo trong một cơ sở gồm các vectơ nghiệm. Một đại số con xuyến chứa $\mathfrak{h}$ là abel (@prop:rtsp-toral-abelian), nên nó nằm trong $\mathfrak{g}_0 = \mathfrak{h}$. Vậy $\mathfrak{h}$ là tối đại, và các nghiệm của nó tạo thành tập $\Delta$, một hệ nghiệm (@thm:rsys-from-lie). Mỗi nghiệm thuộc $Q_+$ hoặc thuộc $-Q_+$, và các $\alpha_i$ độc lập tuyến tính, nên $\Pi$ là một cơ sở. Đối nghiệm của $\alpha_i$ là phần tử của $[\mathfrak{g}_{\alpha_i}, \mathfrak{g}_{-\alpha_i}]$ tại đó $\alpha_i$ nhận giá trị $2$ (@def:rtsp-coroot), nên nó là $\alpha_i^\vee$. Do đó ma trận Cartan của $\Pi$ có các phần tử $\langle \alpha_i, \alpha_j^\vee \rangle = a_{ji} = c_{ij}$. Theo @thm:dynk-cartan-determines, $\Delta$ đẳng cấu với $\Phi$.
 :::
 
 Hệ quả này lấp một chỗ hổng của A9. Ở đó @thm:dynk-serre chỉ được phát biểu, không chứng minh, và định lý đẳng cấu (@thm:dynk-isomorphism) cùng với sự tồn tại của năm đại số ngoại lệ dựa trên nó. Lập luận này không luẩn quẩn. Từ A9, chứng minh lấy @prop:rtsp-toral-abelian, @thm:rsys-from-lie và @thm:dynk-cartan-determines, các kết quả đứng trước định lý Serre ở đó. Các kết quả của các chương trước dẫn đến @thm:wkch-gabber-kac không dùng định lý Serre, cũng không dùng định lý đẳng cấu.

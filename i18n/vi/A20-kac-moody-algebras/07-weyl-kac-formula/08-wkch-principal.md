@@ -1,7 +1,7 @@
 ---
 title: "Sự chuyên biệt hóa chính"
 source: content/A20-kac-moody-algebras/07-weyl-kac-formula/08-wkch-principal.md
-source_hash: "9977bb65"
+source_hash: "50af1eb2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Số chiều của các không gian trọng $L(\Lambda_0)_{\Lambda_0 - a\alpha_0
 
 ## Ma trận chuyển vị
 
-Ma trận $A^T$ có thể hiện $(\mathfrak{h}^*, \Pi^\vee, \Pi)$: các nghiệm đơn của nó là các $\alpha_i^\vee \in \mathfrak{h} = (\mathfrak{h}^*)^*$, và các đối nghiệm đơn của nó là các $\alpha_i$. Các phần tử của ma trận là đúng, vì $\langle \alpha_j^\vee, \alpha_i \rangle = a_{ji}$. Cho $\Delta^\vee_+$ là tập các nghiệm dương của $\mathfrak{g}(A^T)$, với các bội $\operatorname{mult}\gamma$. Nếu $A = DB$ như trong @def:gcmx-symmetrizable, thì $A^T = D^{-1}(DBD)$, nên $A^T$ cũng đối xứng hóa được.
+Ma trận $A^T$ có thể hiện $(\mathfrak{h}^*, \Pi^\vee, \Pi)$: các nghiệm đơn của nó là các $\alpha_i^\vee \in \mathfrak{h} = (\mathfrak{h}^*)^*$, và các đối nghiệm đơn của nó là các $\alpha_i$. Các phần tử của ma trận khớp với các phần tử của $A^T$, vì $\langle \alpha_j^\vee, \alpha_i \rangle = a_{ji}$. Cho $\Delta^\vee_+$ là tập các nghiệm dương của $\mathfrak{g}(A^T)$, với các bội $\operatorname{mult}\gamma$. Nếu $A = DB$ như trong @def:gcmx-symmetrizable, thì $A^T = D^{-1}(DBD)$, nên $A^T$ cũng đối xứng hóa được.
 
 Các phép phản xạ đơn của $A^T$ tác động lên $\mathfrak{h}$ bởi $s_i(h) = h - \langle \alpha_i, h \rangle \alpha_i^\vee$. Vậy $\langle r_i\lambda, h \rangle = \langle \lambda, s_i h \rangle$ với $\lambda \in \mathfrak{h}^*$ và $h \in \mathfrak{h}$. Do đó $w \mapsto w^\vee$, ánh xạ sao cho $\langle w\lambda, h \rangle = \langle \lambda, (w^\vee)^{-1} h \rangle$, là một đẳng cấu từ $W$ lên nhóm Weyl của $A^T$. Nó gửi các phần tử sinh $r_i$ đến các phần tử sinh $s_i$, nên nó giữ nguyên độ dài, và $\varepsilon(w^\vee) = \varepsilon(w)$.
 
