@@ -53,5 +53,5 @@ def tangent(c):
                 width=0.9)
     c.point((0.0, 0.0, 1.0), r=2.2)
     c.label((0.0, 0.0, 1.0), "1", pos="below", gap=5, halo=True)
-    c.label((SIDE, -SIDE, 1.0), r"T_1 G:\ \operatorname{tr} X = 0", pos="right", size="footnotesize")
+    c.label((SIDE, -SIDE, 1.0), r"T_1 G:\ \operatorname{tr} X = 0", pos="below right", size="footnotesize", gap=3)
     c.label(lift(-1.4, 0.0), r"S \subset \mathrm{SL}_2", pos="above left", color="accent", gap=7)
