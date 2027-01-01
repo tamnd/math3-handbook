@@ -19,7 +19,7 @@ For $p = 6$ and $q = 20$ it returns 2 to fifteen places.
 
 ## The theorem
 
-The theorem states the two facts of the comments, and the uniqueness of the root, which the rule takes for granted.
+The comments of the listing name the two facts that make the rule work. We state them with the uniqueness of the root, which the rule takes for granted.
 
 ::: theorem thm:rena-cardano (Cardano's rule) {lean="none: proved here by hand, and the plan found no Mathlib statement of the rule"}
 Let $p > 0$ and $q > 0$, and let $D = (q/2)^2 + (p/3)^3$.

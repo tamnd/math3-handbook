@@ -51,7 +51,7 @@ The two cube roots are $7.2056518964$ and $1.8041393321$. Then $\lambda = 3.7442
 
 The Ars Magna then gives the value of the unknown of the cubic. We read on fol. 74r "R v: cubica 287½ p: R 80449¼, p: R v: cubica 287½, m: R 80449¼ m: 5" [@cardano1545, fol. 74r]. In our signs this is
 $$ \sqrt[3]{287\tfrac12 + \sqrt{80449\tfrac14}} + \sqrt[3]{287\tfrac12 - \sqrt{80449\tfrac14}} - 5 = 4.866081554 . $$
-This value does not satisfy the cubic: it gives $y^3 + 15y^2 + 36y = 645.58$ in place of 450. The numbers do not fit together inside the expression either, since $287\frac12^2 - 13^3 = 80459\frac14$ and not $80449\frac14$. We read the same words in a second scan of the edition of 1545, the copy of the Biblioteca Nazionale Centrale of Rome, on the same folio. The list of errata on fol. 2v names only fol. 5, 8 and 9. The next page, fol. 74v, repeats the values doubled. We do not guess the cause of the difference.
+This value does not satisfy the cubic: it gives $y^3 + 15y^2 + 36y = 645.58$ in place of 450. The numbers do not fit together inside the expression either, since $287\frac12^2 - 13^3 = 80459\frac14$ and not $80449\frac14$. We read the same words in a second scan of the edition of 1545, the copy of the Biblioteca Nazionale Centrale of Rome, on the same folio. The list of errata on fol. 2v names only fol. 5, 8 and 9. The next page, fol. 74v, repeats the values doubled. We did not open Witmer's English translation of 1968, so we do not know how it treats this place. We do not guess the cause of the difference.
 
 ## The general quartic
 
