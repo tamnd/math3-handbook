@@ -1732,10 +1732,10 @@ volumes:
     slug: class-field-theory
     shelf: T
     level: graduate
-    budget: 450
+    budget: 480
     prerequisites: [T5, A10]
     msc: ["11R", "11S", "12G"]
-    status: planned
+    status: writing
   - code: T7
     title: Modular Forms
     slug: modular-forms
