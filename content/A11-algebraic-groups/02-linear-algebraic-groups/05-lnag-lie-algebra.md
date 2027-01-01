@@ -71,11 +71,11 @@ The package `examples/A11/lie` computes these dimensions as $n^2$ minus the rank
 
 In characteristic $0$ the group scheme $\mathrm{O}(q_n)$ is smooth by @thm:agsc-cartier. So its ideal is the ideal of the variety $\mathrm{O}(q_n)$, and $\dim \mathrm{SO}_n = n(n-1)/2$ by @thm:lnag-lie-algebra. The same argument gives $\dim \mathrm{Sp}_{2m} = m(2m + 1)$. For $p = 2$ and $n$ odd the value is $n(n - 1)/2 + 1$, one more than in characteristic $0$. In characteristic $p$ the Lie algebra of the variety lies in @eq:lnag-lie-orthogonal, since its ideal contains the equations. That $\dim \mathrm{SO}_n = n(n-1)/2$ also holds for $p > 1$ is not proved in this chapter.
 
+@fig:lnag-tangent shows part 1 of @thm:lnag-lie-algebra for a slice of $\mathrm{SL}_2$: the tangent directions at $1$ are the matrices of trace $0$.
+
 ::: figure fig:lnag-tangent {fig=a11-lnag-tangent width=0.6}
 The symmetric matrices with the rows $(w + z, b)$ and $(b, w - z)$ in $\mathrm{SL}_2(\mathbb{R})$ form the surface $S$: $w^2 = 1 + z^2 + b^2$. Its tangent plane at $1$ is $w = 1$, the translate by $1$ of the symmetric matrices of trace $0$.
 :::
-
-@fig:lnag-tangent shows part 1 of @thm:lnag-lie-algebra for a slice of $\mathrm{SL}_2$: the tangent directions at $1$ are the matrices of trace $0$.
 
 ## The Lie algebra of an intersection
 

@@ -9,7 +9,7 @@ In characteristic $p$ a bijective homomorphism need not be an isomorphism, and t
 Let $\varphi \colon X \to Y$ be a dominant morphism of irreducible varieties. Then $\varphi^*$ is an embedding of function fields $k(Y) \to k(X)$ (@thm:mrat-function-fields).
 
 ::: definition def:lnag-separable (Separable morphism) {lean="none: Mathlib has no morphisms of varieties as sets of points"}
-A dominant morphism $\varphi \colon X \to Y$ of irreducible varieties is a **separable morphism** when $k(X)$ is separably generated over $\varphi^*k(Y)$: there is a transcendence basis $t_1, \dots, t_d$ of $k(X)$ over $\varphi^*k(Y)$ such that $k(X)$ is a [[separable-extension|separable]] algebraic extension of $\varphi^*k(Y)(t_1, \dots, t_d)$.
+A dominant morphism $\varphi \colon X \to Y$ of irreducible varieties is a **separable morphism** when $k(X)$ is separably generated over $\varphi^*k(Y)$. This means that there is a transcendence basis $t_1, \dots, t_d$ of $k(X)$ over $\varphi^*k(Y)$ such that $k(X)$ is a [[separable-extension|separable]] algebraic extension of $\varphi^*k(Y)(t_1, \dots, t_d)$.
 :::
 
 In characteristic $0$ each algebraic extension is separable, so each dominant morphism is separable.

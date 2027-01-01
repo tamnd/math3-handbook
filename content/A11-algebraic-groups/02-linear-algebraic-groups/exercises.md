@@ -63,6 +63,15 @@ Let $\varphi \colon G \to H$ be a homomorphism of connected groups with $\dim G 
 Use the function `NilpotentOrbits` of the package `examples/A11/lie` to list the orbits of $\mathrm{GL}_4$ on the nilpotent $4 \times 4$ matrices, with the dimensions of the centralizers and of the orbits. Check the case $n = 3$ against @ex:lnag-nilpotent-dimension. Then find the centralizer for the Jordan type $(2, 2)$ by hand.
 :::
 
+::: exercise exr:lnag-so-connected {level=3}
+Let $\operatorname{char} k \neq 2$, $n \ge 1$, and $K_n = \{ g \in \mathrm{O}(q_n) : \det g = 1 \}$. Prove that $K_n$ is connected, so that $K_n = \mathrm{SO}_n$, of index $2$ in $\mathrm{O}(q_n)$. You may follow these steps.
+
+1. For $q_n(u) \neq 0$ the reflection $s_u(x) = x - \frac{b(x, u)}{q_n(u)}u$ lies in $\mathrm{O}(q_n)$ and has the determinant $-1$.
+2. For $n \ge 2$ the group $K_n$ acts transitively on the irreducible variety $X = \{ v : q_n(v) = 1 \}$.
+3. The stabilizer of $e_1 + e_{m+1}$ in $K_n$ is isomorphic to $K_{n-1}$.
+4. If a group $G$ acts transitively on an irreducible variety with a connected stabilizer, then $G$ is connected.
+:::
+
 ::: exercise exr:lnag-intersection-char-p {level=3}
 Let $p > 1$, and let $H = \{(x, x^p)\}$ and $K = \{(x, 0)\}$ in $G = \mathbb{G}_a^2$, as in @ex:lnag-strict.
 

@@ -163,7 +163,7 @@ For $l \ge i + 2$ take $j = i + 1$; so each $1 + cE_{il}$ with $l \ge i + 2$ is 
 2. The proof of @prop:lnag-generation gives one word $\mathbf a = (a_1, \dots, a_r)$ with $r \le \dim H$ and $H = Y_{\mathbf a}Y_{\mathbf a}$. Here each letter stands for a set $H_i$ or $H_i^{-1}$, and both are $H_i$. So $H = H_{a_1} \cdots H_{a_r}H_{a_1} \cdots H_{a_r}$, and the $r$ groups $H_{a_1}, \dots, H_{a_r}$ generate $H$.
 3. A product in $UU^-U$ is
 $$ (1 + aE_{12})(1 + bE_{21})(1 + cE_{12}) = \begin{pmatrix} 1 + ab & a + c(1 + ab) \\ b & 1 + bc \end{pmatrix} . $$
-Let $g \in \mathrm{SL}_2$ have the rows $(x, y)$ and $(z, w)$ with $z \neq 0$. Take $b = z$, $a = (x - 1)/z$ and $c = (w - 1)/z$. The diagonal entries are $x$ and $w$, and the $(1, 2)$ entry is $a + cx = (xw - 1)/z = y$. So $UU^-U$ contains the open set $z \neq 0$. The group $\mathrm{SL}_2$ is connected (@ex:lnag-sl-connected), so @lem:lnag-uv gives $\mathrm{SL}_2 = (UU^-U)(UU^-U) = UU^-UU^-U$, since $UU = U$. The set $UU^-U$ alone is not all of $\mathrm{SL}_2$: for $z = 0$ it gives only the matrices $1 + (a + c)E_{12}$.
+Let $g \in \mathrm{SL}_2$ have the rows $(x, y)$ and $(z, w)$ with $z \neq 0$. Take $b = z$, $a = (x - 1)/z$ and $c = (w - 1)/z$. The diagonal entries are $x$ and $w$, and the $(1, 2)$ entry is $a + cx = (xw - 1)/z = y$. So $UU^-U$ contains the open set $z \neq 0$. The group $\mathrm{SL}_2$ is connected (@ex:lnag-sl-connected), so @lem:lnag-uv gives $\mathrm{SL}_2 = (UU^-U)(UU^-U) = UU^-UU^-U$, since $UU = U$. The set $UU^-U$ is not all of $\mathrm{SL}_2$ by itself: for $z = 0$ it gives only the matrices $1 + (a + c)E_{12}$.
 :::
 
 ::: solution exr:lnag-trace-lean
