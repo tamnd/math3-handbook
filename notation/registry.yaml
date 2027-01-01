@@ -5320,6 +5320,9 @@ symbols:
         concept: hopf-map
       - scope: C23/02-competing-species
         meaning: 'the functional response x/(1 + x)'
+      - scope: C24/05-lyapunov-control
+        meaning: 'the function whose set $h \ge 0$ is the safe set'
+        concept: control-barrier-function
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -9212,6 +9215,9 @@ symbols:
         meaning: 'the set of the compact elements of a complete lattice L, as K(L)'
       - scope: G26/05-brunn-minkowski
         meaning: 'the section of a body K at the height s in a fixed direction u, as K(s)'
+      - scope: C24/05-lyapunov-control
+        meaning: 'the set of the controls at $x$ that satisfy the barrier condition'
+        concept: control-barrier-function
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -12493,6 +12499,9 @@ symbols:
         meaning: the group of the elations with a given axis together with 1
       - scope: C23/02-competing-species
         meaning: 'the inner equilibrium of a planar model'
+      - scope: C24/05-lyapunov-control
+        meaning: 'the energy $\frac12 \theta''^2 + \cos \theta - 1$ of the rod, zero at rest at the top'
+        concept: lyapunov-function
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -14554,6 +14563,9 @@ symbols:
         meaning: 'the image a(g) of g in G under the automorphism that belongs to a in A'
       - scope: D13/11-tutte-polynomial
         meaning: 'the number of acyclic orientations of a multigraph G, as a(G)'
+      - scope: C24/05-lyapunov-control
+        meaning: 'the drift term $\nabla V(x) \cdot f(x)$ of the derivative of $V$ along $x'' = f(x) + G(x) u$'
+        concept: control-lyapunov-function
   - latex: '\langle ., . \rangle_\pi'
     meaning: the inner product of functions with the weights \pi
     volume: P4
@@ -14829,6 +14841,9 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'the ideal of the compact operators on a Hilbert space'
         concept: calkin-algebra
+      - scope: C24/05-lyapunov-control
+        meaning: 'the class of the continuous strictly increasing functions $\alpha$ on $[0, \infty)$ with $\alpha(0) = 0$'
+        concept: comparison-function
   - latex: 'f_\sharp'
     meaning: the chain map on singular chains induced by a map f
     concept: chain-map
@@ -19169,6 +19184,9 @@ symbols:
         meaning: 'the supply of a vertex v of a network, as b(v)'
       - scope: A15/11-cfsg-classification
         meaning: 'the number of pairs (u, v) of involutions with the product x, as b(x)'
+      - scope: C24/05-lyapunov-control
+        meaning: 'the row $\nabla V(x)^{\mathsf T} G(x)$ that multiplies the control in the derivative of $V$'
+        concept: control-lyapunov-function
   # T3 Chapter 11 The Bombieri-Vinogradov theorem
   - latex: 'E^*(. , .)'
     meaning: 'the largest error |E(y; q, a)| over the real y from 1 to x and the classes a prime to q, as E^*(x, q)'
@@ -25613,4 +25631,13 @@ symbols:
   - latex: 'H^\sigma_{., .}'
     meaning: 'the shifted block Hankel matrix with the block h_{i+j} at the place (i, j), as H^\sigma_{r,s}'
     concept: block-hankel-matrix
+    volume: C24
+  # C24 Control Theory, Chapter 5
+  - latex: '\dot V'
+    meaning: 'the derivative $\nabla V \cdot f$ of a function $V$ along the solutions of $x'' = f(x)$'
+    concept: lyapunov-function
+    volume: C24
+  - latex: '\mathcal{KL}'
+    meaning: 'the class of the functions $\beta(r, t)$ of class $\mathcal{K}$ in $r$ that decrease to $0$ in $t$'
+    concept: comparison-function
     volume: C24
