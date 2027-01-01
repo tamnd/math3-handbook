@@ -25328,6 +25328,19 @@ symbols:
     meaning: 'the Gibbs kernel that redraws the coordinate $i$ from its conditional law'
     concept: gibbs-sampler
     volume: C13
+  # C13 Monte Carlo Methods, Chapter 8
+  - latex: '\|\varphi\|_\beta'
+    meaning: 'the weighted supremum norm $\sup_x |\varphi(x)| / (1 + \beta V(x))$'
+    concept: weighted-supremum-norm
+    volume: C13
+  - latex: '\rho_\beta'
+    meaning: 'the weighted total variation distance, dual to $\|\cdot\|_\beta$'
+    concept: weighted-total-variation-distance
+    volume: C13
+  - latex: '\hat\sigma^2_{BM}'
+    meaning: 'the batch means estimator of the asymptotic variance'
+    concept: batch-means-estimator
+    volume: C13
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
     meaning: a partial combinatory algebra

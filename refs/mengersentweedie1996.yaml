@@ -1,0 +1,13 @@
+key: mengersentweedie1996
+type: article
+authors: [K. L. Mengersen, R. L. Tweedie]
+last_names: [Mengersen, Tweedie]
+title: Rates of convergence of the Hastings and Metropolis algorithms
+journal: The Annals of Statistics
+volume: 24
+number: 1
+year: 1996
+pages: 101-121
+doi: 10.1214/aos/1033066201
+open: true
+note: Conditions for uniform and geometric ergodicity of the independence sampler and of random walk Metropolis on the line. Theorem 2.1 treats the independence sampler, Theorem 3.1 shows that random walk Metropolis is never uniformly ergodic, and Theorem 3.3 shows that a geometric rate needs exponential tails.

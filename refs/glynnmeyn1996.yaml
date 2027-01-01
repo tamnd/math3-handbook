@@ -1,0 +1,13 @@
+key: glynnmeyn1996
+type: article
+authors: [Peter W. Glynn, Sean P. Meyn]
+last_names: [Glynn, Meyn]
+title: A Liapounov bound for solutions of the Poisson equation
+journal: The Annals of Probability
+volume: 24
+number: 2
+year: 1996
+pages: 916-931
+doi: 10.1214/aop/1039639370
+open: true
+note: Under a drift condition, the Poisson equation of a chain has a solution bounded by a multiple of the drift function. Theorems 4.1 and 4.2 derive the central limit theorem and its functional form from it.

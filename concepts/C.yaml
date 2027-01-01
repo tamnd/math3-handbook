@@ -9590,6 +9590,106 @@
   home: C13/07-metropolis-hastings-gibbs/07-mhgs-peskun
   prerequisites: [markov-kernel, markov-chain-clt]
   mathlib: none
+- id: geometric-drift-condition
+  term:
+    en: geometric drift condition
+    vi: điều kiện trôi hình học
+  forms:
+    en: [geometric drift conditions, drift condition]
+    vi: [các điều kiện trôi hình học, điều kiện trôi]
+  home: C13/08-drift-minorization-coupling/02-drmc-drift
+  prerequisites: [markov-kernel, foster-lyapunov-criterion]
+  mathlib: none
+- id: weighted-supremum-norm
+  term:
+    en: weighted supremum norm
+    vi: chuẩn sup có trọng
+  forms:
+    en: [weighted supremum norms]
+    vi: [các chuẩn sup có trọng]
+  home: C13/08-drift-minorization-coupling/02-drmc-drift
+  prerequisites: [geometric-drift-condition]
+  mathlib: none
+- id: weighted-total-variation-distance
+  term:
+    en: weighted total variation distance
+    vi: khoảng cách biến phân toàn phần có trọng
+  forms:
+    en: [weighted total variation distances]
+    vi: [các khoảng cách biến phân toàn phần có trọng]
+  home: C13/08-drift-minorization-coupling/02-drmc-drift
+  prerequisites: [weighted-supremum-norm, total-variation-distance]
+  mathlib: none
+- id: geometric-ergodicity
+  term:
+    en: geometric ergodicity
+    vi: tính ergodic hình học
+  forms:
+    en: [geometrically ergodic]
+    vi: [ergodic hình học]
+  home: C13/08-drift-minorization-coupling/02-drmc-drift
+  prerequisites: [total-variation-distance, invariant-measure-kernel]
+  mathlib: none
+- id: uniform-ergodicity
+  term:
+    en: uniform ergodicity
+    vi: tính ergodic đều
+  forms:
+    en: [uniformly ergodic]
+    vi: [ergodic đều]
+  home: C13/08-drift-minorization-coupling/02-drmc-drift
+  prerequisites: [total-variation-distance, invariant-measure-kernel]
+  mathlib: none
+- id: poisson-equation-chain
+  term:
+    en: Poisson equation of a chain
+    vi: phương trình Poisson của xích
+  forms:
+    en: [Poisson equations of chains]
+    vi: [các phương trình Poisson của xích]
+  home: C13/08-drift-minorization-coupling/06-drmc-poisson
+  prerequisites: [markov-kernel, invariant-measure-kernel]
+  mathlib: none
+- id: martingale-difference-sequence
+  term:
+    en: martingale difference sequence
+    vi: dãy hiệu martingale
+  forms:
+    en: [martingale difference sequences, martingale differences]
+    vi: [các dãy hiệu martingale]
+  home: C13/08-drift-minorization-coupling/07-drmc-martingale-clt
+  prerequisites: [martingale, filtration]
+  mathlib: none
+- id: martingale-central-limit-theorem
+  term:
+    en: martingale central limit theorem
+    vi: định lý giới hạn trung tâm cho martingale
+  forms:
+    en: [central limit theorem for martingales]
+    vi: []
+  home: C13/08-drift-minorization-coupling/07-drmc-martingale-clt
+  prerequisites: [martingale-difference-sequence, lindeberg-feller-theorem, characteristic-function]
+  mathlib: none
+- id: asymptotic-variance-chain
+  term:
+    en: asymptotic variance of a chain average
+    vi: phương sai tiệm cận của trung bình theo xích
+  forms:
+    en: [asymptotic variance]
+    vi: [phương sai tiệm cận]
+  home: C13/08-drift-minorization-coupling/08-drmc-chain-clt
+  prerequisites: [markov-chain-clt, poisson-equation-chain]
+  mathlib: none
+- id: batch-means-estimator
+  term:
+    en: batch means estimator
+    vi: ước lượng trung bình theo lô
+  forms:
+    en: [batch means]
+    vi: [trung bình theo lô]
+  home: C13/08-drift-minorization-coupling/09-drmc-batch-means
+  prerequisites: [asymptotic-variance-chain]
+  mathlib: none
 - id: strategic-game
   term:
     en: game in strategic form

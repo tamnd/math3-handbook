@@ -1,0 +1,13 @@
+key: jones2004
+type: article
+authors: [Galin L. Jones]
+last_names: [Jones]
+title: On the Markov chain central limit theorem
+journal: Probability Surveys
+volume: 1
+year: 2004
+pages: 299-320
+doi: 10.1214/154957804100000051
+url: https://arxiv.org/abs/math/0409112
+open: true
+note: A survey of the conditions under which a central limit theorem holds for averages of a Markov chain, by mixing rates, drift conditions and regeneration, with the known results on geometric ergodicity of Metropolis chains.

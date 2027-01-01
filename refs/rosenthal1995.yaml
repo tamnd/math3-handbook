@@ -1,0 +1,14 @@
+key: rosenthal1995
+type: article
+authors: [Jeffrey S. Rosenthal]
+last_names: [Rosenthal]
+title: Minorization conditions and convergence rates for Markov chain Monte Carlo
+journal: Journal of the American Statistical Association
+volume: 90
+number: 430
+year: 1995
+pages: 558-566
+doi: 10.1080/01621459.1995.10476548
+url: http://probability.ca/jeff/ftpdir/minor.pdf
+open: true
+note: Explicit bounds on the total variation distance to the target law by a coupling, under a drift condition and a minorization on a level set. Theorem 12 gives the bound in its simplest form.

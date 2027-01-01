@@ -1,0 +1,13 @@
+key: jarnertweedie2003
+type: article
+authors: [Søren F. Jarner, Richard L. Tweedie]
+last_names: [Jarner, Tweedie]
+title: Necessary conditions for geometric and polynomial ergodicity of random-walk-type Markov chains
+journal: Bernoulli
+volume: 9
+number: 4
+year: 2003
+pages: 559-578
+doi: 10.3150/bj/1066223269
+open: true
+note: If a chain whose increments form a tight family is geometrically ergodic, then its invariant law has an exponential moment (Theorem 2.2). So random walk Metropolis on a law with heavy tails has no geometric rate.

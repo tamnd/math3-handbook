@@ -1,0 +1,13 @@
+key: brown1971b
+type: article
+authors: [B. M. Brown]
+last_names: [Brown]
+title: Martingale central limit theorems
+journal: The Annals of Mathematical Statistics
+volume: 42
+number: 1
+year: 1971
+pages: 59-66
+doi: 10.1214/aoms/1177693494
+open: true
+note: A central limit theorem and an invariance principle for martingales, under a condition on the conditional variances and the Lindeberg condition, with normalization by the variance of the sum.

@@ -1,0 +1,14 @@
+key: hairermattingly2011
+type: incollection
+authors: [Martin Hairer, Jonathan C. Mattingly]
+last_names: [Hairer, Mattingly]
+title: "Yet another look at Harris' ergodic theorem for Markov chains"
+booktitle: Seminar on Stochastic Analysis, Random Fields and Applications VI
+series: Progress in Probability 63
+publisher: Birkhäuser
+year: 2011
+pages: 109-117
+doi: 10.1007/978-3-0348-0021-1_7
+url: https://arxiv.org/abs/0810.2777
+open: true
+note: A short proof of Harris's theorem. Under a geometric drift condition and a minorization on a large level set of the drift function, the kernel is a strict contraction in a weighted total variation distance, and the constants are explicit.

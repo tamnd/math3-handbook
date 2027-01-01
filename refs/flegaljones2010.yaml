@@ -1,0 +1,14 @@
+key: flegaljones2010
+type: article
+authors: [James M. Flegal, Galin L. Jones]
+last_names: [Flegal, Jones]
+title: Batch means and spectral variance estimators in Markov chain Monte Carlo
+journal: The Annals of Statistics
+volume: 38
+number: 2
+year: 2010
+pages: 1034-1070
+doi: 10.1214/09-AOS735
+url: https://arxiv.org/abs/0811.1729
+open: true
+note: Conditions for the mean square consistency of batch means and spectral variance estimators of the asymptotic variance of a chain average, with the rate of the variance and advice on the batch size.

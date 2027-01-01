@@ -1,0 +1,13 @@
+key: mcleish1974
+type: article
+authors: [D. L. McLeish]
+last_names: [McLeish]
+title: Dependent central limit theorems and invariance principles
+journal: The Annals of Probability
+volume: 2
+number: 4
+year: 1974
+pages: 620-628
+doi: 10.1214/aop/1176996608
+open: true
+note: Central limit theorems and invariance principles for arrays of martingale differences. Theorem 2.3 asks for the sum of squares to converge in probability to 1 and the largest term to be small.
