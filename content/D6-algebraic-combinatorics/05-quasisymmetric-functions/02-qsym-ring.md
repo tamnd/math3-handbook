@@ -72,9 +72,9 @@ For example, $M_{21} = F_{21} - F_{111}$, since the compositions that refine $(2
 The sum of two quasisymmetric functions is quasisymmetric. For the product we need a way to merge two compositions.
 
 ::: definition def:qsym-overlapping-shuffle (Overlapping shuffle) {lean="none: Mathlib has no quasisymmetric functions"}
-Let $\alpha$ have $k$ parts and $\beta$ have $l$ parts, and let $m \ge 0$. An **overlapping shuffle** of $\alpha$ and $\beta$ with $m$ places is a pair of strictly increasing maps $f \colon \{1, \dots, k\} \to \{1, \dots, m\}$ and $g \colon \{1, \dots, l\} \to \{1, \dots, m\}$. Their images together must cover $\{1, \dots, m\}$. It gives the composition $\gamma(f, g)$ of $\lvert \alpha \rvert + \lvert \beta \rvert$ with $m$ parts
+Let $\alpha$ have $k$ parts and $\beta$ have $l$ parts, and let $m \ge 0$. An **overlapping shuffle** of $\alpha$ and $\beta$ with $m$ places is a pair of strictly increasing maps $\rho \colon \{1, \dots, k\} \to \{1, \dots, m\}$ and $\tau \colon \{1, \dots, l\} \to \{1, \dots, m\}$. Their images together must cover $\{1, \dots, m\}$. It gives the composition $\gamma(\rho, \tau)$ of $\lvert \alpha \rvert + \lvert \beta \rvert$ with $m$ parts
 
-$$ \gamma_r = \sum_{f(i) = r} \alpha_i + \sum_{g(j) = r} \beta_j , \qquad r = 1, \dots, m . $$
+$$ \gamma_r = \sum_{\rho(i) = r} \alpha_i + \sum_{\tau(j) = r} \beta_j , \qquad r = 1, \dots, m . $$
 :::
 
 Each place $r$ receives at most one part of $\alpha$ and at most one part of $\beta$, and at least one part in all. So $\max(k, l) \le m \le k + l$. For $\alpha = (1)$ and $\beta = (2)$ there are three overlapping shuffles. With $m = 2$ the part $1$ goes first or second, which gives $(1, 2)$ and $(2, 1)$. With $m = 1$ both parts share the place, which gives $(3)$.
@@ -82,17 +82,17 @@ Each place $r$ receives at most one part of $\alpha$ and at most one part of $\b
 ::: proposition prop:qsym-product (The product of monomial functions) {lean="none: Mathlib has no quasisymmetric functions"}
 For all compositions $\alpha$ and $\beta$,
 
-$$ M_\alpha M_\beta = \sum_{(f, g)} M_{\gamma(f, g)} , $$ {#eq:qsym-product}
+$$ M_\alpha M_\beta = \sum_{(\rho, \tau)} M_{\gamma(\rho, \tau)} , $$ {#eq:qsym-product}
 
-over all overlapping shuffles $(f, g)$ of $\alpha$ and $\beta$ with any number of places. So $\operatorname{QSym}$ is a subring of the ring of series, and $\operatorname{QSym}^a \operatorname{QSym}^b \subseteq \operatorname{QSym}^{a+b}$.
+over all overlapping shuffles $(\rho, \tau)$ of $\alpha$ and $\beta$ with any number of places. So $\operatorname{QSym}$ is a subring of the ring of series, and $\operatorname{QSym}^a \operatorname{QSym}^b \subseteq \operatorname{QSym}^{a+b}$.
 :::
 
 ::: proof
 Let $k = \ell(\alpha)$ and $l = \ell(\beta)$. The product $M_\alpha M_\beta$ is the sum of $x_{i_1}^{\alpha_1} \cdots x_{i_k}^{\alpha_k} \, x_{j_1}^{\beta_1} \cdots x_{j_l}^{\beta_l}$ over all pairs of sequences $i_1 < \dots < i_k$ and $j_1 < \dots < j_l$. We count how often a given monomial occurs.
 
-Take such a pair. Let $s_1 < \dots < s_m$ be the elements of the set $\{i_1, \dots, i_k, j_1, \dots, j_l\}$. Define $f(a) = r$ if $i_a = s_r$, and $g(b) = r$ if $j_b = s_r$. Both maps increase strictly, and their images cover $\{1, \dots, m\}$. The product of the two terms is $x_{s_1}^{\gamma_1} \cdots x_{s_m}^{\gamma_m}$ with $\gamma = \gamma(f, g)$. Conversely, an overlapping shuffle $(f, g)$ and a sequence $s_1 < \dots < s_m$ give back the pair by $i_a = s_{f(a)}$ and $j_b = s_{g(b)}$. So the pairs of sequences correspond one to one to the triples of $f$, $g$ and $s$.
+Take such a pair. Let $s_1 < \dots < s_m$ be the elements of the set $\{i_1, \dots, i_k, j_1, \dots, j_l\}$. Define $\rho(a) = r$ if $i_a = s_r$, and $\tau(b) = r$ if $j_b = s_r$. Both maps increase strictly, and their images cover $\{1, \dots, m\}$. The product of the two terms is $x_{s_1}^{\gamma_1} \cdots x_{s_m}^{\gamma_m}$ with $\gamma = \gamma(\rho, \tau)$. Conversely, an overlapping shuffle $(\rho, \tau)$ and a sequence $s_1 < \dots < s_m$ give back the pair by $i_a = s_{\rho(a)}$ and $j_b = s_{\tau(b)}$. So the pairs of sequences correspond one to one to the triples of $\rho$, $\tau$ and $s$.
 
-A monomial $x_{s_1}^{\gamma_1} \cdots x_{s_m}^{\gamma_m}$ with $s_1 < \dots < s_m$ determines $s$ and its composition $\gamma$. Hence its coefficient in $M_\alpha M_\beta$ is the number of overlapping shuffles $(f, g)$ with $\gamma(f, g) = \gamma$. This number depends only on $\gamma$, which proves @eq:qsym-product and shows that $M_\alpha M_\beta$ is quasisymmetric of degree $\lvert \alpha \rvert + \lvert \beta \rvert$.
+A monomial $x_{s_1}^{\gamma_1} \cdots x_{s_m}^{\gamma_m}$ with $s_1 < \dots < s_m$ determines $s$ and its composition $\gamma$. Hence its coefficient in $M_\alpha M_\beta$ is the number of overlapping shuffles $(\rho, \tau)$ with $\gamma(\rho, \tau) = \gamma$. This number depends only on $\gamma$, which proves @eq:qsym-product and shows that $M_\alpha M_\beta$ is quasisymmetric of degree $\lvert \alpha \rvert + \lvert \beta \rvert$.
 
 Now let $f, g \in \operatorname{QSym}$. By part 1 of @prop:qsym-bases each is a $\mathbb{Z}$-linear combination of functions $M_\alpha$. The sum is finite, because there are finitely many compositions of each size up to the bound on the degree. The product is bilinear, so $fg$ is a finite combination of products $M_\alpha M_\beta$, and it is quasisymmetric. Also $1 = M_\varnothing$ lies in $\operatorname{QSym}$, and so does $-f$.
 :::
