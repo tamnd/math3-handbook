@@ -2,7 +2,7 @@
 title: Algebras over the p-adic numbers
 ---
 
-T5 found exactly one quaternion algebra over $\mathbb{Q}_p$ that is a division algebra (@thm:lqfm-quaternion). Its class in the Brauer group has order $2$, since each quaternion algebra is isomorphic to its opposite. A10 stated without proof that $\operatorname{Br}(\mathbb{Q}_p) \cong \mathbb{Q}/\mathbb{Z}$ (@eq:grco-brauer-q). So there must be many more division algebras over $\mathbb{Q}_p$. In this section we find two of degree $3$ by hand, and we ask how many there are of each degree.
+T5 found exactly one quaternion algebra over $\mathbb{Q}_p$ that is a division algebra (@thm:lqfm-quaternion). Its class in the Brauer group has order $2$, since each quaternion algebra is isomorphic to its opposite. A10 stated without proof that $\operatorname{Br}(\mathbb{Q}_p) \cong \mathbb{Q}/\mathbb{Z}$ (in the paragraph before @eq:grco-brauer-q). So there must be many more division algebras over $\mathbb{Q}_p$. In this section we find two of degree $3$ by hand, and we ask how many there are of each degree.
 
 ## Two cyclic algebras of degree three
 
