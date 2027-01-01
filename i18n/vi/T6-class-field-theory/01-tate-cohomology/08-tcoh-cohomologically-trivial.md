@@ -1,7 +1,7 @@
 ---
 title: "Môđun tầm thường về đối đồng điều"
 source: content/T6-class-field-theory/01-tate-cohomology/08-tcoh-cohomologically-trivial.md
-source_hash: "fe1f676a"
+source_hash: "0415b8fb"
 translator: agent
 reviewed_by: ""
 ---

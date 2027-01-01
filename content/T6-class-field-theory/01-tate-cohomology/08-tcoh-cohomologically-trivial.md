@@ -42,7 +42,7 @@ So $H^q(G/H, M^H) \cong H^q(G, M)$ for $q \geq 1$. For $q = 1$ and $q = 2$ the r
 
 *Step 4.* Let $M' = I_G \otimes M$. For each subgroup $K$ of $G$, @prop:tcoh-shift gives
 $$ H^1(K, M') \cong \widehat{H}^0(K, M) = 0 , \qquad H^2(K, M') \cong H^1(K, M) = 0 , $$
-where the first group is $0$ by Step 3 for $K$. So $M'$ satisfies the hypothesis of the theorem. We show by induction on $k \geq 0$ that $\widehat{H}^{-k}(K, M) = 0$ for every finite group $G$, every module $M$ with the hypothesis, and every subgroup $K$. For $k = 0$ this is Step 3. If it holds for $k$, then $\widehat{H}^{-k-1}(K, M) \cong \widehat{H}^{-k}(K, M') = 0$ by @prop:tcoh-shift and the case $k$ for $M'$.
+where $\widehat{H}^0(K, M) = 0$ by Step 3 for $K$. So $M'$ satisfies the hypothesis of the theorem. We show by induction on $k \geq 0$ that $\widehat{H}^{-k}(K, M) = 0$ for every finite group $G$, every module $M$ with the hypothesis, and every subgroup $K$. For $k = 0$ this is Step 3. If it holds for $k$, then $\widehat{H}^{-k-1}(K, M) \cong \widehat{H}^{-k}(K, M') = 0$ by @prop:tcoh-shift and the case $k$ for $M'$.
 :::
 
 The proof shows where each degree comes from. The degrees $q \geq 1$ come from inflation and restriction. The degree $0$ comes from norms, in two steps. The negative degrees come from dimension shifting with $I_G \otimes M$. In each step only $H^1$ and $H^2$ of subgroups enter.
