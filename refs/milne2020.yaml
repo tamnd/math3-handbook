@@ -1,0 +1,9 @@
+key: milne2020
+type: notes
+authors: [James S. Milne]
+title: Class Field Theory
+edition: "4.03"
+year: 2020
+url: https://www.jmilne.org/math/CourseNotes/CFT.pdf
+open: true
+note: Course notes, version 4.03. Chapter II treats the cohomology of groups and Tate groups, with Tate's theorem (Theorem 3.10) and notes on the history.

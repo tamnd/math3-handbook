@@ -1,0 +1,12 @@
+key: tate1952
+type: article
+authors: [John Tate]
+title: The higher dimensional cohomology groups of class field theory
+journal: Annals of Mathematics
+volume: 56
+number: 2
+year: 1952
+pages: 294-297
+doi: 10.2307/1969801
+open: false
+note: Proves that the cohomology of the idele class group in each degree is the cohomology of the integers, shifted by two, with the cup product by the fundamental class.

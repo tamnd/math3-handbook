@@ -4006,3 +4006,41 @@
     vi: giả thuyết Littlewood
   home: T8/11-metric-approximation/08-dmet-littlewood
   prerequisites: [badly-approximable-vector]
+- id: complete-resolution
+  term:
+    en: complete resolution
+    vi: giải thức đầy đủ
+  forms:
+    en: [complete resolutions]
+  home: T6/01-tate-cohomology/03-tcoh-complete
+  prerequisites: [projective-resolution, group-cohomology]
+- id: tate-cohomology
+  term:
+    en: Tate cohomology
+    vi: đối đồng điều Tate
+  forms:
+    en: [Tate cohomology groups, Tate groups]
+  home: T6/01-tate-cohomology/03-tcoh-complete
+  prerequisites: [complete-resolution, group-cohomology, invariants-coinvariants]
+- id: normal-basis-theorem
+  term:
+    en: normal basis theorem
+    vi: định lý cơ sở chuẩn tắc
+  forms:
+    en: [normal basis]
+  home: T6/01-tate-cohomology/04-tcoh-induced
+  prerequisites: [galois-extension, independence-of-characters, basis]
+- id: herbrand-quotient
+  term:
+    en: Herbrand quotient
+    vi: thương Herbrand
+  home: T6/01-tate-cohomology/07-tcoh-herbrand
+  prerequisites: [tate-cohomology, cyclic-group]
+- id: cohomologically-trivial-module
+  term:
+    en: cohomologically trivial module
+    vi: môđun tầm thường về đối đồng điều
+  forms:
+    en: [cohomologically trivial]
+  home: T6/01-tate-cohomology/08-tcoh-cohomologically-trivial
+  prerequisites: [tate-cohomology, sylow-subgroup]
