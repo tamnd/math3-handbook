@@ -48,7 +48,7 @@ The last three sets of the sequence below are only pointed sets. A sequence of p
 
 ::: theorem thm:hhgp-pair-sequence (The exact sequence of a pair) {lean="none: Mathlib has no relative homotopy groups"}
 The sequence
-$$ \cdots \to \pi_n(A, x_0) \xrightarrow{i_*} \pi_n(X, x_0) \xrightarrow{j_*} \pi_n(X, A, x_0) \xrightarrow{\partial} \pi_{n-1}(A, x_0) \to \cdots \to \pi_1(X, A, x_0) \xrightarrow{\partial} \pi_0(A, x_0) \xrightarrow{i_*} \pi_0(X, x_0) $$ {#eq:hhgp-pair-sequence}
+$$ \begin{gathered} \cdots \to \pi_n(A, x_0) \xrightarrow{i_*} \pi_n(X, x_0) \xrightarrow{j_*} \pi_n(X, A, x_0) \xrightarrow{\partial} \pi_{n-1}(A, x_0) \to \cdots \\ \cdots \to \pi_1(X, A, x_0) \xrightarrow{\partial} \pi_0(A, x_0) \xrightarrow{i_*} \pi_0(X, x_0) \end{gathered} $$ {#eq:hhgp-pair-sequence}
 is exact at each term except the last. At $\pi_1(X, A, x_0)$ this means that the classes with $\partial [f]$ equal to the component of $x_0$ are the classes $j_*[g]$. At $\pi_0(A, x_0)$ it means that the components of $A$ that lie in the component of $x_0$ in $X$ are the components $\partial [f]$.
 :::
 

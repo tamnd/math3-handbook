@@ -103,7 +103,7 @@ for name, spec in PATHS.items():
     need = set().union(*(SEC.get(s, set()) for s in p))
     if need - p:
         MISSING[name] = sorted(need - p)
-print("reading paths that miss a used section:", MISSING)
+assert not MISSING, MISSING   # each reading path holds every section that it uses
 
 # The layout, in the units of the canvas: (x, y) is the centre of a chapter box. Each part is one row; the rows go up,
 # and each arrow runs along a row or straight up where two boxes have the same x. The arrow from 3 to 9 goes round
