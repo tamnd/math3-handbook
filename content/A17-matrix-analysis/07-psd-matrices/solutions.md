@@ -173,7 +173,7 @@ If $K = \varnothing$, the claim reads $\det M[P \cup Q] \le \det M[P] \det M[Q]$
 Let $K \neq \varnothing$. The matrix $M[K]$ is positive definite. Let $N'$ be the Schur complement of $M[K]$ in $M[K \cup P \cup Q]$, with rows and columns in $P \cup Q$:
 $$ N' = M[P \cup Q] - M[P \cup Q, K] \, M[K]^{-1} M[K, P \cup Q] . $$
 It is positive definite by part 1 of @thm:psdm-block. Each entry of $N'$ uses only its own row and column in $P \cup Q$. So the Schur complement of $M[K]$ in $M[K \cup P] = M[S]$ is $N'[P]$, and in $M[T]$ it is $N'[Q]$. The determinant formula after @eq:psdm-factor gives
-$$ \det M[S \cup T] = \det M[K] \det N' , \quad \det M[S] = \det M[K] \det N'[P] , \quad \det M[T] = \det M[K] \det N'[Q] . $$
+$$ \begin{aligned} \det M[S \cup T] &= \det M[K] \det N' , \\ \det M[S] &= \det M[K] \det N'[P] , \qquad \det M[T] = \det M[K] \det N'[Q] . \end{aligned} $$
 Since $\det M[K] > 0$, the claim is equivalent to $\det N' \le \det N'[P] \det N'[Q]$. This is part 1 of @thm:psdm-fischer for $N'$.
 :::
 

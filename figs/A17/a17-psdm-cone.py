@@ -65,9 +65,9 @@ def cone(cv):
         cv.segment3(p, q, color="muted", width=0.5)
     for p, q in zip(LEVEL[:-1], LEVEL[1:]):
         cv.segment3(p, q, color="ink", width=0.5, dash="dashed")
-    cv.arrow3((0, 0, 0), (0, 0, 2.6), color="ink", width=0.5, label=r"u", pos="above")
+    cv.arrow3((0, 0, 0), (0, 0, 2.95), color="ink", width=0.5, label=r"u", pos="above")
     cv.arrow3((0, 0, 0), (2.6, 0, 0), color="ink", width=0.5, label=r"v", pos="below")
     cv.arrow3((0, 0, 0), (0, 2.6, 0), color="ink", width=0.5, label=r"w", pos="right")
     cv.segment3((0, 0, 1.5), P2, color="accent", width=0.6, dash="dashed")
-    cv.point(P1, r"B - A", pos="left", color="accent", size="footnotesize")
+    cv.point(P1, r"B - A", pos="above", color="accent", size="footnotesize")
     cv.point(P2, r"B^2 - A^2", pos="right", color="accent", size="footnotesize")
