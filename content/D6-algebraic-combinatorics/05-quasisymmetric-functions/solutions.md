@@ -107,9 +107,9 @@ A map on the union is a proper coloring exactly when its two restrictions are pr
 :::
 
 ::: solution exr:qsym-hooks
-The entry $1$ lies in the corner. A standard tableau of the hook is fixed by the set $S \subseteq \{2, \dots, n\}$ of the $b$ entries below the corner. Each such set is possible, since the column and the first row must increase. If $j + 1 \in S$, then $j$ lies in a higher row, because it is in the first row or higher in the column. If $j + 1 \notin S$, then $j + 1$ lies in the first row. So $\operatorname{Des}(T) = \{s - 1 : s \in S\}$. This set runs once through all $b$-subsets $B$ of $\{1, \dots, n - 1\}$. Hence the sum is $\sum_B q^{\sum B} = q^{b(b+1)/2} \binom{n-1}{b}_q$.
+The entry $1$ lies in the cell $(1, 1)$. A standard tableau of the hook is fixed by the set $S \subseteq \{2, \dots, n\}$ of the $b$ entries below this cell. Each such set is possible, since the column and the first row must increase. If $j + 1 \in S$, then $j$ lies in a higher row, because it is in the first row or higher in the column. If $j + 1 \notin S$, then $j + 1$ lies in the first row. So $\operatorname{Des}(T) = \{s - 1 : s \in S\}$. This set runs once through all $b$-subsets $B$ of $\{1, \dots, n - 1\}$. Hence the sum is $\sum_B q^{\sum B} = q^{b(b+1)/2} \binom{n-1}{b}_q$.
 
-In @eq:qsym-major-hook, $n(\lambda) = 1 + \dots + b = b(b+1)/2$. The hook lengths are $n$ at the corner, $a - 1, \dots, 1$ in the row and $b, \dots, 1$ in the column. So the right side is $q^{b(b+1)/2} [n]!/([n] [a-1]! [b]!)$, the same value. The package gives $q^3 (1 + q + 2 q^2 + q^3 + q^4)$ for $(3, 1, 1)$.
+In @eq:qsym-major-hook, $n(\lambda) = 1 + \dots + b = b(b+1)/2$. The hook lengths are $n$ at $(1, 1)$, $a - 1, \dots, 1$ in the row and $b, \dots, 1$ in the column. So the right side is $q^{b(b+1)/2} [n]!/([n] [a-1]! [b]!)$, the same value. The package gives $q^3 (1 + q + 2 q^2 + q^3 + q^4)$ for $(3, 1, 1)$.
 :::
 
 ::: solution exr:qsym-trees-compute
