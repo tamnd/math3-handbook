@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:indd-sums
-1. Lấy các tập một điểm $\{ 0 \}$ và $\{ 1/n \}$ với $n \ge 1$. Có đếm được tập như vậy, chúng đóng, và mỗi tập có $\operatorname{ind} = 0$.
+1. Lấy các tập một điểm $\{ 0 \}$ và $\{ 1/n \}$ với $n \ge 1$. Có đếm được các tập như vậy, chúng đóng, và mỗi tập có $\operatorname{ind} = 0$.
 2. Mỗi điểm $x \in X$ nằm trong một $F_i$ nào đó với $i \ge 1$, và $F_i \subseteq G_i \cup H_i \subseteq U \cup W$.
 3. Trục $x$ đồng phôi với $\mathbb{R}$, nên $\operatorname{ind}$ của nó bằng $1$, và $\operatorname{ind} \mathbb{Q}^2 = 0$. Vậy hợp có $\operatorname{ind} \le 1 + 0 + 1 = 2$. Hợp chứa trục $x$, nên nó có $\operatorname{ind} \ge 1$ theo @lem:indd-subspace.
 :::
@@ -113,9 +113,9 @@ Theo @prop:indd-cantor-unique, $C \times C$ đồng phôi với $C$.
 ::: solution exr:indd-two-pieces
 Đường thẳng là hợp $\mathbb{R} = \mathbb{Q} \cup \mathbb{P}$. Ở đây $\operatorname{ind} \mathbb{Q} = 0$ và $\operatorname{ind} \mathbb{P} = 0$ theo @exr:indd-rational-plane với $n = 1$. Ngoài ra $\operatorname{ind} \mathbb{R} \le 1$ theo @ex:indd-cubes. Nếu $\operatorname{ind} \mathbb{R} \le 0$, thì một tập vừa mở vừa đóng $U$ với $0 \in U \subseteq (-1, 1)$ sẽ khác rỗng và khác $\mathbb{R}$, điều này sai vì $\mathbb{R}$ liên thông. Vậy $\operatorname{ind} \mathbb{R} = 1$.
 
-Giả sử $\mathbb{R} = \bigcup_i F_i$ với đếm được tập đóng $F_i$ có $\operatorname{ind} F_i \le 0$. Khi đó @thm:indd-sum với $n = 0$ cho $\operatorname{ind} \mathbb{R} \le 0$, điều này sai. Vậy không có hợp nào như vậy.
+Giả sử $\mathbb{R} = \bigcup_i F_i$ với một họ đếm được các tập đóng $F_i$ có $\operatorname{ind} F_i \le 0$. Khi đó @thm:indd-sum với $n = 0$ cho $\operatorname{ind} \mathbb{R} \le 0$, điều này sai. Vậy không có hợp nào như vậy.
 
-Trong hợp thứ nhất, các mảnh $\mathbb{Q}$ và $\mathbb{P}$ không đóng trong $\mathbb{R}$, vì mỗi mảnh trù mật và không phải là toàn bộ $\mathbb{R}$. Lập luận trên cũng cho thấy $\mathbb{P}$ không phải là một hợp đếm được của các tập đóng của $\mathbb{R}$. Thật vậy, các tập như vậy sẽ có $\operatorname{ind} \le 0$ theo @lem:indd-subspace, và cùng với đếm được điểm của $\mathbb{Q}$, mỗi điểm là một tập đóng, chúng sẽ phủ $\mathbb{R}$.
+Trong hợp thứ nhất, các mảnh $\mathbb{Q}$ và $\mathbb{P}$ không đóng trong $\mathbb{R}$, vì mỗi mảnh trù mật và không phải là toàn bộ $\mathbb{R}$. Lập luận trên cũng cho thấy $\mathbb{P}$ không phải là một hợp đếm được của các tập đóng của $\mathbb{R}$. Thật vậy, các tập như vậy sẽ có $\operatorname{ind} \le 0$ theo @lem:indd-subspace, và cùng với các điểm của $\mathbb{Q}$, là đếm được và mỗi điểm là một tập đóng, chúng sẽ phủ $\mathbb{R}$.
 :::
 
 ::: solution exr:indd-exactly-one
