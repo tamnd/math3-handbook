@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-agsc-order-p.py in Vietnamese.
+alt:
+  a11-agsc-order-p: "Ba ô xếp thành một hàng. Ô bên trái chứa mu_p với đại số k[x]/(x^p - 1), ô ở giữa chứa alpha_p với k[x]/(x^p), và ô bên phải chứa Z/p với k[x]/(x^p - x). Một cung có màu với đầu mũi tên ở cả hai đầu nối ô bên trái với ô bên phải, đi qua phía trên ô ở giữa, và ghi nhãn D. Một vòng có màu ở dưới ô ở giữa bắt đầu và kết thúc tại ô đó, và cũng ghi nhãn D."
