@@ -78,6 +78,8 @@ Let $A$ be a $k$-algebra, with a bilinear product $(x, y) \mapsto xy$.
    It gives $A_\lambda A_\mu \subseteq A_{\lambda + \mu}$. Then $\delta_s(xy) = (\lambda + \mu)xy = \delta_s(x)y + x\delta_s(y)$ for $x \in A_\lambda$ and $y \in A_\mu$, so $\delta_s$ is a derivation, and so is $\delta_n = \delta - \delta_s$.
 :::
 
+So the decomposition $A = \bigoplus_\lambda A_\lambda$ of an algebra under an automorphism is a grading by the group $k^\times$: products of generalized eigenvectors are generalized eigenvectors, and the eigenvalues multiply (@fig:jdgr-eigenspaces). For a derivation the grading is by the additive group $k$.
+
 ::: figure fig:jdgr-eigenspaces {fig=a11-jdgr-eigenspaces width=0.9}
 The algebra $A = k[x, x^{-1}]$ with $\sigma f(x) = f(2x)$, in characteristic $0$. The generalized eigenspaces are the lines $A_{2^d} = kx^d$. The product of $x \in A_2$ and $x^2 \in A_4$ is $x^3 \in A_8$, as @lem:jdgr-algebra-auto says.
 :::
