@@ -4,11 +4,11 @@ title: Notes
 
 ## History
 
-Milne quotes Mac Lane on the start of the subject [@milne2020, Introduction, Notes]. Artin said about 1948 that the cohomology of groups should have a use in class field theory. Hochschild and Nakayama replaced the arguments with Brauer groups by cohomology [@hochschildnakayama1952]. In 1952 Tate joined the homology and the cohomology of a finite group into one long exact sequence. With restriction and transfer he gave a new form of class field theory [@tate1952].
+Milne quotes Mac Lane on the start of the subject [@milne2020, Introduction, Notes]. Artin said about 1948 that the cohomology of groups should have a use in class field theory. Hochschild and Nakayama replaced the arguments with Brauer groups by cohomology [@hochschildnakayama1952]. In 1952 Tate joined the homology and the cohomology of a finite group into one long exact sequence. With restriction and transfer he gave a new form of class field theory [@milne2020, Introduction, Notes].
 
-Tate's paper proved his theorem only in the degrees $r \geq 0$, because no account of the groups in negative degrees was in print. The construction of the groups in all degrees first appeared in the book of Cartan and Eilenberg, after the ideas of Tate [@milne2020, Chapter II, Notes] [@cartaneilenberg1956].
+Tate's paper [@tate1952] proved his theorem $\widehat{H}^r(G, \mathbb{Z}) \cong \widehat{H}^{r+2}(G, C)$ of Chapter 2 only in the degrees $r \geq 0$, because no account of the groups in negative degrees was in print. The construction of the groups in all degrees first appeared in the book of Cartan and Eilenberg, after the ideas of Tate [@milne2020, Chapter II, Notes] [@cartaneilenberg1956].
 
-The normal basis theorem is older [@milne2022, Notes to Chapter 5]. Eisenstein stated it for finite fields in 1850, and Hensel proved it for them in 1888. Dedekind used normal bases of number fields in 1880, with no general proof. Noether proved the theorem for some infinite fields [@noether1932], and Deuring gave a proof for all fields [@deuring1933].
+The normal basis theorem is older [@milne2022, Chapter 5, Notes after Theorem 5.18]. Eisenstein stated it for finite fields in 1850, and Hensel proved it for them in 1888. Dedekind used normal bases of number fields in 1880, with no general proof. Noether proved the theorem for some infinite fields [@noether1932], and Deuring gave a proof for all fields [@deuring1933].
 
 ## Where it goes
 

@@ -18,7 +18,7 @@ In $P_k \otimes_G M$ we have $g_1[g_2 | \cdots | g_k] \otimes m = [g_2 | \cdots 
 $$ \begin{aligned} [g_1 | \cdots | g_k] \otimes m \mapsto {} & [g_2 | \cdots | g_k] \otimes g_1^{-1}m + \sum_{j=1}^{k-1} (-1)^j [\cdots | g_jg_{j+1} | \cdots] \otimes m \\ & + (-1)^k [g_1 | \cdots | g_{k-1}] \otimes m , \end{aligned} $$ {#eq:tcoh-boundary}
 where a symbol with an entry $1$ is $0$. The function `Differential` in the region `complex` of `tate.go` returns the matrix of the map from degree $q$ to degree $q + 1$. It numbers the tuples as numbers in base $\lvert G \rvert - 1$.
 
-The term of degree $q$ has the rank $r(\lvert G \rvert - 1)^{k}$, with $k = q$ for $q \geq 0$ and $k = -q - 1$ for $q < 0$. For $G = Q_8$ the term of degree $4$ has the rank $2401r$, so the program stops at the degree $\pm 3$.
+The term of degree $q$ has the rank $r(\lvert G \rvert - 1)^{k}$, with $k = q$ for $q \geq 0$ and $k = -q - 1$ for $q < 0$. The groups in the degrees $-3$ to $3$ use the terms of the degrees $-4$ to $3$ for a lattice. A module with relations also uses the term of degree $4$. For $G = Q_8$ this term has the rank $2401r$, and the term of degree $5$ would have $16807r$, so the program stops at the degree $\pm 3$.
 
 ## The groups
 

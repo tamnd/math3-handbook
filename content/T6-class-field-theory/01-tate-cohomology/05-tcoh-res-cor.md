@@ -62,7 +62,7 @@ Let $M$ be a $G$-module, $q \in \mathbb{Z}$, and for each prime $p$ let $G_p$ be
 A Sylow subgroup exists by @thm:syl-first. By @cor:tcoh-killed, $\lvert G \rvert$ kills $\widehat{H}^q(G, M)$, so the group is the sum of its $p$-parts for these $p$. Let $x$ be in the $p$-part with $\operatorname{res}_{G_p} x = 0$. By @prop:tcoh-cor-res, $[G : G_p]x = 0$. The order of $x$ is a power of $p$, and $p$ does not divide $[G : G_p]$, so $x = 0$. For the last claim write $x = \sum_\ell x_\ell$ with $x_\ell$ in the $\ell$-part. For $\ell \neq p$ the element $\operatorname{res}_{G_p} x_\ell$ lies in $\widehat{H}^q(G_p, M)$, which a power of $p$ kills by @cor:tcoh-killed, and its order divides a power of $\ell$. So it is $0$, and $\operatorname{res}_{G_p} x_p = \operatorname{res}_{G_p} x = 0$. So $x_p = 0$ for each $p$.
 :::
 
-This is the Tate form of @cor:grco-sylow, which holds only for $q \geq 1$.
+This is the Tate form of @cor:grco-sylow, which A10 states only for $q \geq 1$.
 
 ## Conjugation and Shapiro's lemma
 
@@ -88,7 +88,7 @@ Then $\varepsilon \otimes 1$ maps $gp \otimes gm$ to $\varepsilon(p)\, gm$.
 For parts 2 and 3: if $f$ is $H$-linear and $h \in H$, then $hf(h^{-1}x) = f(x)$. So $c_h$ is the identity already on cochains. A $G$-linear $f$ is fixed by every $c_g$, which gives part 3.
 :::
 
-The proof is short because the cochains of $H$ and of $gHg^{-1}$ are maps on the same complex $X$. On the old groups $H^q$ the same statement needs a comparison of two resolutions. Chapter 2 uses part 3 for the functoriality of the reciprocity map.
+The proof is short because the cochains of $H$ and of $gHg^{-1}$ are maps on the same complex $X$ of $G$-modules. Chapter 2 uses part 3 for the functoriality of the reciprocity map.
 
 The coinduced module $\operatorname{Coind}_H^G A$ of @eq:grco-coinduced consists of the maps $\varphi\colon G \to A$ with $\varphi(hx) = h\varphi(x)$, with $(g\varphi)(x) = \varphi(xg)$.
 

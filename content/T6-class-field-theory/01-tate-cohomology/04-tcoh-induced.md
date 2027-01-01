@@ -42,7 +42,7 @@ The map $f_u$ is $G$-linear: $f_u(kx) = \sum_g g \otimes u(g^{-1}kx)$, and with 
 *Step 3.* The additive functor $\operatorname{Hom}_{\mathbb{Z}}(-, A)$ keeps this homotopy (@prop:chcx-additive-homotopy). So the identity of the complex $\operatorname{Hom}_{\mathbb{Z}}(X, A)$ is homotopic to $0$, and all its cohomology groups are $0$. By Step 1 the same holds for $\operatorname{Hom}_G(X, M)$.
 :::
 
-Part 1 of @prop:tcoh-agree gives back the old fact that induced modules have $H^q = 0$ for $q \geq 1$. The new facts are $\widehat{H}^0 = 0$ and $\widehat{H}^{-1} = 0$, and $H_q = 0$ for $q \geq 1$.
+Part 1 of @prop:tcoh-agree gives back the old fact that induced modules have $H^q = 0$ for $q \geq 1$. Part 2 gives back the old fact that $H_q = 0$ for $q \geq 1$ (@thm:grco-shapiro with $H = 1$). The new facts are $\widehat{H}^0 = 0$ and $\widehat{H}^{-1} = 0$.
 
 ## Dimension shifting
 

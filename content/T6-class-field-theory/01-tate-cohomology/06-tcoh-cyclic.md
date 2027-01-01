@@ -35,7 +35,7 @@ We compare with the standard resolution $X(P)$ for the bar resolution $P$, where
 For $q \geq 1$, part 1 is @thm:grco-cyclic. @fig:tcoh-hexagon shows the hexagon for the sequence $0 \to \mathbb{Z} \to \mathbb{Z}[G] \to \mathbb{Z}^- \to 0$ of Section 1, for $G$ of order $2$.
 
 ::: figure fig:tcoh-hexagon {fig=t6-tcoh-hexagon width=0.75}
-The exact hexagon @eq:tcoh-hexagon for $A = \mathbb{Z}$, $B = \mathbb{Z}[G]$ and $C = \mathbb{Z}^-$, with $G$ of order $2$. Under each group is its order. The middle module is induced, so its two groups are $0$, and both connecting maps $\delta$ are isomorphisms of groups of order $2$.
+The exact hexagon @eq:tcoh-hexagon for $A = \mathbb{Z}$, $B = \mathbb{Z}[G]$ and $C = \mathbb{Z}^-$, with $G$ of order $2$. Under each group is its order. The middle module is induced, so its two groups are $0$, and both connecting maps $\delta$ are isomorphisms. The map $\widehat{H}^1(G, C) \to \widehat{H}^0(G, A)$ is between groups of order $2$, and the map $\widehat{H}^0(G, C) \to \widehat{H}^1(G, A)$ is between zero groups.
 :::
 
 ::: example ex:tcoh-cx-all (The multiplicative group of the complex numbers)
