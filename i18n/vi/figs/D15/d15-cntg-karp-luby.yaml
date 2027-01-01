@@ -1,0 +1,3 @@
+# The labels of figs/D15/d15-cntg-karp-luby.py in Vietnamese.
+alt:
+  d15-cntg-karp-luby: "Một hình vuông gồm 4 nhân 4 ô. Các hàng có nhãn là các giá trị của x1 x2, từ trên xuống là 11, 01, 00, 10, và các cột có nhãn là các giá trị của x3 x4, từ trái sang là 00, 01, 11, 10. Ba hình chữ nhật được vẽ viền: S1 là hàng trên cùng, S2 là khối 2 nhân 2 ô ở góc dưới bên phải, và S3 là cột thứ ba. Chín ô được tô, là các nghiệm, và mỗi ô mang một số, là mệnh đề hội đầu tiên mà nó thỏa mãn: 1 trong bốn ô của hàng trên cùng, 2 trong bốn ô của khối ở góc dưới bên phải, và 3 trong một ô của cột thứ ba ở hàng 01. Các ô của cột thứ ba ở các hàng 11, 00 và 10 nằm trong S3 nhưng mang số 1 hoặc 2."

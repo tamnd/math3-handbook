@@ -1,0 +1,3 @@
+# The labels of figs/D15/d15-cntg-telescope.py in Vietnamese.
+alt:
+  d15-cntg-telescope: "Bảy hình vẽ nhỏ trên một hàng, là các đồ thị G_0 đến G_6 có bốn đỉnh ở các góc của một hình vuông: 1 ở góc trên bên trái, 2 ở góc trên bên phải, 3 ở góc dưới bên phải và 4 ở góc dưới bên trái. G_0 không có cạnh nào, và mỗi đồ thị tiếp theo thêm một cạnh, theo thứ tự 12, 13, 14, 23, 24, 34; cạnh mới được vẽ đậm và có màu. Dưới các đồ thị là số cặp ghép của chúng: 1, 2, 3, 4, 6, 8 và 10. Một mũi tên nối mỗi đồ thị với đồ thị tiếp theo, và phía trên mỗi mũi tên là tỉ số của hai số đếm: 1/2, 2/3, 3/4, 4/6, 6/8 và 8/10."

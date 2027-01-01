@@ -1,0 +1,6 @@
+# The labels of figs/D15/d15-cntg-k4.py in Vietnamese.
+'1 with 0 edges': '1 có 0 cạnh'
+'6 with 1 edge': '6 có 1 cạnh'
+'3 with 2 edges': '3 có 2 cạnh'
+alt:
+  d15-cntg-k4: "Mười hình vẽ nhỏ của đồ thị đầy đủ có bốn đỉnh, xếp thành ba hàng. Trong mỗi hình vẽ, bốn đỉnh nằm ở các góc của một hình vuông, được đánh số 1 ở góc trên bên trái, 2 ở góc trên bên phải, 3 ở góc dưới bên phải và 4 ở góc dưới bên trái, và cả sáu cạnh được vẽ bằng các đường mảnh màu xám. Các cạnh của cặp ghép được vẽ đậm và có màu. Hàng trên có một hình vẽ không có cạnh đậm nào, là cặp ghép rỗng. Hàng giữa có sáu hình vẽ, mỗi hình có một cạnh đậm: 12, 13, 14, 23, 24 và 34. Hàng dưới có ba hình vẽ, mỗi hình có hai cạnh đậm không có đỉnh chung: 12 với 34, 13 với 24, và 14 với 23."

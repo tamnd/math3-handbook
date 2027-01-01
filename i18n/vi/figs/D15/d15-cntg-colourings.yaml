@@ -1,0 +1,15 @@
+# The labels of figs/D15/d15-cntg-colourings.py in Vietnamese.
+'abca': 'abca'
+'abcb': 'abcb'
+'acba': 'acba'
+'acbc': 'acbc'
+'bacb': 'bacb'
+'baca': 'baca'
+'bcab': 'bcab'
+'bcac': 'bcac'
+'cabc': 'cabc'
+'caba': 'caba'
+'cbac': 'cbac'
+'cbab': 'cbab'
+alt:
+  d15-cntg-colourings: "Sáu cặp đồ thị nhỏ trên hai hàng, mỗi hàng ba cặp. Trong mỗi cặp, đồ thị bên trái là đường đi 1, 2, 3, 4 được vẽ trên các góc của một hình vuông, 1 ở góc trên bên trái, 2 ở góc trên bên phải, 3 ở góc dưới bên phải và 4 ở góc dưới bên trái, với cạnh thiếu từ 4 đến 1 được vẽ chấm chấm. Mỗi đỉnh mang màu của nó, là một chữ cái a, b hoặc c, và các đỉnh 1 và 4 có cùng một màu. Một mũi tên dẫn đến đồ thị bên phải, là chu trình có cả bốn cạnh, trong đó đỉnh 4 có một màu mới, được khoanh tròn, là màu duy nhất khác với các màu của 3 và 1. Các từ của sáu cặp là abca thành abcb, acba thành acbc, bacb thành baca, bcab thành bcac, cabc thành caba, và cbac thành cbab. Sáu từ bên phải đều khác nhau. Các số nhỏ màu xám bên cạnh cặp thứ nhất cho số hiệu của các đỉnh."
