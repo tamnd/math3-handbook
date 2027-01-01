@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ba người chơi gặp nhau, mỗi cặp một lần, và mỗi trận có một người thắng. Một danh sách ba người thắng của ba trận là một giải đấu giữa các người chơi $1, 2, 3$. Có ba trận, mỗi trận có hai người có thể thắng, nên có $2^3 = 8$ giải đấu. Cho người chơi $i$ chữ $x_i$. Mỗi giải đấu được gán tích các chữ của ba người thắng. Nếu người chơi $1$ thắng cả hai người kia và người chơi $2$ thắng người chơi $3$, thì tích là $x_1 \cdot x_1 \cdot x_2 = x_1^2 x_2$.
+Ba người chơi gặp nhau, mỗi cặp một lần, và mỗi trận có một người thắng. Một danh sách ba người thắng của ba trận là một giải đấu giữa các người chơi $1, 2, 3$. Có ba trận, mỗi trận có hai người có thể thắng, nên có $2^3 = 8$ giải đấu. Gán cho người chơi $i$ chữ $x_i$. Mỗi giải đấu được gán tích các chữ của ba người thắng. Nếu người chơi $1$ thắng cả hai người kia và người chơi $2$ thắng người chơi $3$, thì tích là $x_1 \cdot x_1 \cdot x_2 = x_1^2 x_2$.
 
 Tổng theo tám giải đấu dễ tìm. Trận giữa $i$ và $j$ góp $x_i$ hoặc $x_j$, và ba trận độc lập với nhau. Vậy tổng là tích
 
@@ -34,7 +34,7 @@ Tổng theo các bảng Young có hình dạng $\lambda$ là hàm Schur $s_\lamb
 
 - @sec:schf-tableaux định nghĩa $s_\lambda$ và các hàm lệch $s_{\lambda/\mu}$ như các tổng theo bảng Young.
 - @sec:schf-alternants và @sec:schf-bialternant chứng minh rằng $s_\lambda(x_1, \dots, x_n)$ là thương của hai định thức luân phiên.
-- @sec:schf-cauchy chứng minh rằng các $s_\lambda$ là cơ sở trực chuẩn mà Chương 3 đã tìm.
+- @sec:schf-cauchy chứng minh rằng các $s_\lambda$ là cơ sở trực chuẩn mà Chương 3 cần tìm.
 - @sec:schf-pieri cho các quy tắc Pieri cho $s_\mu h_k$ và $s_\mu e_k$, và toán tử liên hợp của phép nhân với $s_\mu$.
 - @sec:schf-jacobi-trudi viết $s_{\lambda/\mu}$ thành một định thức của các $h_k$, bằng các đường đi không giao nhau.
 - @sec:schf-hook-content và @sec:schf-plane-partitions đặt $x_i = q^{i-1}$. Khi đó các bảng Young cho các tích của các móc và các số nội dung, và các phân hoạch phẳng trong một hộp.

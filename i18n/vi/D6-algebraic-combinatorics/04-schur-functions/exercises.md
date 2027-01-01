@@ -47,7 +47,7 @@ Cho $n \ge 1$ và $\delta = (n - 1, \dots, 1, 0)$. Tìm các số nội dung và
 :::
 
 ::: exercise exr:schf-box-compute {level=2 compute=true}
-Bằng gói `schur`, so sánh `PlanePartitions(a, b, c)` với `MacMahon(a, b, c)` với $a, b, c \le 4$. Có bao nhiêu phân hoạch phẳng nằm trong các hộp $3 \times 3 \times 3$ và $4 \times 4 \times 4$? Giải thích vì sao các hệ số của mỗi đa thức đối xứng.
+Bằng gói `schur`, so sánh `PlanePartitions(a, b, c)` với `MacMahon(a, b, c)` với $a, b, c \le 4$. Có bao nhiêu phân hoạch phẳng nằm trong các hộp $3 \times 3 \times 3$ và $4 \times 4 \times 4$? Giải thích vì sao các hệ số của mỗi đa thức tạo thành một dãy đối xứng.
 :::
 
 ::: exercise exr:schf-lean-rows {level=2}

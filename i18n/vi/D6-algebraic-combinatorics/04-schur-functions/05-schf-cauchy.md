@@ -42,7 +42,7 @@ Với mỗi $d \ge 0$:
 4. Khai triển cả hai hàm theo phần 3 và dùng phần 1.
 :::
 
-Theo @eq:hinn-transition, $\langle h_\mu, h_\nu \rangle = N_{\mu\nu}$ là số bảng có tổng biên cho trước với tổng theo hàng $\mu$ và tổng theo cột $\nu$. Vậy phần 4 nói rằng số các bảng này bằng số các cặp bảng Young có cùng một hình dạng, với các trọng số $\mu$ và $\nu$. Với $\mu = \nu = (1^d)$, các bảng này là các ma trận hoán vị, và số đếm là $d! = \sum_{\lambda \vdash d} (f^\lambda)^2$, trong đó $f^\lambda = K_{\lambda, (1^d)}$ đếm các bảng Young chuẩn. Chương 6 cho một song ánh nằm sau số đếm này.
+Theo @eq:hinn-transition, $\langle h_\mu, h_\nu \rangle = N_{\mu\nu}$ là số bảng có tổng biên cho trước với tổng theo hàng $\mu$ và tổng theo cột $\nu$. Vậy phần 4 nói rằng số các bảng này bằng số các cặp bảng Young có cùng một hình dạng, với các trọng số $\mu$ và $\nu$. Với $\mu = \nu = (1^d)$, các bảng này là các ma trận hoán vị, và số đếm là $d! = \sum_{\lambda \vdash d} (f^\lambda)^2$, trong đó $f^\lambda = K_{\lambda, (1^d)}$ đếm các bảng Young chuẩn. Chương 6 cho một song ánh giải thích số đếm này.
 
 ::: check chk:schf-cauchy
 1. Viết $h_{(2,1)}$ theo cơ sở Schur bằng phần 3, với các số Kostka cỡ $3$.

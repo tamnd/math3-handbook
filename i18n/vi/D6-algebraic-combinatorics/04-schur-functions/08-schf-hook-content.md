@@ -73,7 +73,7 @@ Bước 3. Với hình dạng rỗng, $l_i = n - i$ và không có móc nào, n�
 
 $$ s_\lambda(1, q, \dots, q^{n-1}) \prod_{c \in \lambda} [h(c)] \prod_{i=1}^{n} [n - i]! = q^{n(\lambda)} \prod_{i=1}^{n} [l_i]! . $$
 
-Bây giờ $[l_i]! = [n - i]! \cdot [n - i + 1] \cdots [n - i + \lambda_i]$, và nhân tử $[n - i + j]$ thuộc về ô $(i, j)$, với $n + \operatorname{ct}(c) = n - i + j$. Giản ước nhân tử khác 0 $\prod_i [n - i]!$, ta được @eq:schf-hook-content.
+Bây giờ $[l_i]! = [n - i]! \cdot [n - i + 1] \cdots [n - i + \lambda_i]$, và nhân tử $[n - i + j]$ thuộc về ô $(i, j)$, với $n + \operatorname{ct}(c) = n - i + j$. Giản ước nhân tử $\prod_i [n - i]!$, là một nhân tử khác 0, ta được @eq:schf-hook-content.
 
 Bước 4. Cho $\ell(\lambda) > n$. Khi đó $s_\lambda(x_1, \dots, x_n) = 0$ theo @lem:schf-first-column. Ô $(n + 1, 1)$ nằm trong $\lambda$ và có số nội dung $-n$, nên nhân tử $[n + \operatorname{ct}(c)] = [0] = 0$ xuất hiện ở vế phải.
 :::

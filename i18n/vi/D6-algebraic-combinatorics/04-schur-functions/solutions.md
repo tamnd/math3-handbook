@@ -109,7 +109,7 @@ Từ @thm:schf-jacobi-trudi: phần 1 với $r = 1$ cho $s_{(k)} = \det(h_k) = h
 :::
 
 ::: solution exr:schf-full-column
-Bằng các bảng Young: cho $T$ là một bảng Young có hình dạng $\lambda$ với các số không quá $n$. Cột $1$ có $n$ ô với các số $1 \le T_{11} < \dots < T_{n1} \le n$, nên $T_{i1} = i$. Bỏ cột $1$ và dời phần còn lại sang trái một vị trí. Các hàng vẫn tăng không ngặt và các cột vẫn tăng ngặt, nên điều này cho một bảng Young $T'$ có hình dạng $\lambda - (1^n)$. Ngược lại, đặt cột $1, \dots, n$ vào trước một bảng Young $T'$ có hình dạng $\lambda - (1^n)$. Hàng $i$ vẫn tăng không ngặt, vì $T'_{i1} \ge i$ trong mỗi bảng Young. Vậy ánh xạ này là một song ánh, và $x^T = x_1 \cdots x_n \, x^{T'}$.
+Bằng các bảng Young: cho $T$ là một bảng Young có hình dạng $\lambda$ với các số không quá $n$. Cột $1$ có $n$ ô với các số $1 \le T_{11} < \dots < T_{n1} \le n$, nên $T_{i1} = i$. Bỏ cột $1$ và dời phần còn lại sang trái một vị trí. Các hàng vẫn không giảm và các cột vẫn tăng ngặt, nên điều này cho một bảng Young $T'$ có hình dạng $\lambda - (1^n)$. Ngược lại, đặt cột $1, \dots, n$ vào trước một bảng Young $T'$ có hình dạng $\lambda - (1^n)$. Hàng $i$ vẫn không giảm, vì $T'_{i1} \ge i$ trong mỗi bảng Young. Vậy ánh xạ này là một song ánh, và $x^T = x_1 \cdots x_n \, x^{T'}$.
 
 Bằng @eq:schf-bialternant: các số mũ $\lambda_j + n - j$ đều ít nhất bằng $1$, vì $\lambda_n \ge 1$. Với mỗi $i$, đưa nhân tử $x_i$ ra khỏi hàng $i$ của ma trận. Điều này cho $a_{\lambda+\delta} = x_1 \cdots x_n \, a_{\lambda - (1^n) + \delta}$. Chia cho $a_\delta$.
 :::
@@ -117,7 +117,7 @@ Bằng @eq:schf-bialternant: các số mũ $\lambda_j + n - j$ đều ít nhất
 ::: solution exr:schf-disjoint-skew
 Cho $A$ là tập các ô của $\lambda/\mu$ trong các hàng $1, \dots, p$, và cho $B$ là tập các ô còn lại. Khi đó $A$ là biểu đồ của $\lambda^\uparrow/\mu^\uparrow$, và $B$ là biểu đồ của $\lambda^\downarrow/\mu^\downarrow$ dời xuống $p$ hàng. Một ô $(i, j)$ của $A$ có $j > \mu_i \ge \mu_p$. Một ô $(i, j)$ của $B$ có $j \le \lambda_i \le \lambda_{p+1} \le \mu_p$. Vậy không có cột nào chứa ô của cả hai tập.
 
-Các điều kiện của @def:ptab-skew-tableau so sánh các ô trong một hàng hoặc trong một cột. Mỗi hàng và mỗi cột của $\lambda/\mu$ nằm trong $A$ hoặc trong $B$. Vậy một cách điền $T$ vào $\lambda/\mu$ là một bảng Young khi và chỉ khi các hạn chế $T_A$ và $T_B$ của nó là các bảng Young của $\lambda^\uparrow/\mu^\uparrow$ và $\lambda^\downarrow/\mu^\downarrow$. Đây là một song ánh lên các cặp bảng Young, và $x^T = x^{T_A} x^{T_B}$. Lấy tổng trên mọi $T$.
+Các điều kiện của @def:ptab-skew-tableau so sánh các ô trong một hàng hoặc trong một cột. Mỗi hàng và mỗi cột của $\lambda/\mu$ nằm trong $A$ hoặc trong $B$. Vậy một cách điền $T$ vào $\lambda/\mu$ là một bảng Young khi và chỉ khi các thu hẹp $T_A$ và $T_B$ của nó là các bảng Young của $\lambda^\uparrow/\mu^\uparrow$ và $\lambda^\downarrow/\mu^\downarrow$. Đây là một song ánh lên các cặp bảng Young, và $x^T = x^{T_A} x^{T_B}$. Lấy tổng trên mọi $T$.
 
 Với $(3, 1)/(1)$, lấy $p = 1$, vì $\lambda_2 = 1 \le \mu_1 = 1$. Khi đó $s_{31/1} = s_{(3)/(1)} \, s_{(1)} = h_2 h_1 = s_3 + s_{21}$, như trong @chk:schf-pieri.
 :::
@@ -145,7 +145,7 @@ Các hàng $i = 1, \dots, n - 1$ có $m = n - 1, \dots, 1$, và hàng $n$ rỗng
 ::: solution exr:schf-box-compute
 Phép thử `TestBox` trong `examples/D6/schur/schur_test.go` thực hiện phép so sánh này, và hai đa thức bằng nhau với mọi $a, b, c \le 4$. Tại $q = 1$, công thức tích cho các số đếm $\prod_{i \le a, \, j \le b} (i + j + c - 1)/(i + j - 1)$. Các số này là $980$ với hộp $3 \times 3 \times 3$ và $232848$ với hộp $4 \times 4 \times 4$.
 
-Với tính đối xứng, cho $\pi$ ứng với bảng có các số $c - \pi_{a+1-i, \, b+1-j}$. Các số của nó lại không tăng dọc theo các hàng và các cột, và các số của nó nằm trong $\{0, \dots, c\}$. Ánh xạ này là nghịch đảo của chính nó, và nó biến thể tích $v$ thành $abc - v$. Vậy các hệ số của $q^v$ và $q^{abc - v}$ bằng nhau.
+Để chứng minh tính đối xứng, cho $\pi$ ứng với bảng có các số $c - \pi_{a+1-i, \, b+1-j}$. Các số của nó lại không tăng dọc theo các hàng và các cột, và các số của nó nằm trong $\{0, \dots, c\}$. Ánh xạ này là nghịch đảo của chính nó, và nó biến thể tích $v$ thành $abc - v$. Vậy các hệ số của $q^v$ và $q^{abc - v}$ bằng nhau.
 :::
 
 ::: solution exr:schf-lean-rows
@@ -214,7 +214,7 @@ Bước 1: $\Phi$ chia hết $\Delta_c$ với mỗi $c \ge 0$, và $\Delta_0 = \
 
 Tiếp theo cho $k \ne l$. Ta có $u_i(1/t) = -t^{-(c + 2n - 1)} u_i(t)$. Cho $\mathcal{A}$ là vành các đa thức theo các $x_i$ với $i \ne k$ và theo $1/x_l$. Tại $x_k = 1/x_l$, cột $k$ là một bội của cột $l$, nên $\Delta_c$ bằng $0$ tại đó. Theo @prop:pring-factor-theorem trên $\mathcal{A}$, $\Delta_c = (x_k - 1/x_l) H$ với $H \in \mathcal{A}[x_k]$. Chọn $e \ge 1$ sao cho $x_l^{e-1} H \in \mathbb{Z}[x_1, \dots, x_n]$. Khi đó $x_l^e \Delta_c = (x_k x_l - 1) \, x_l^{e-1} H$.
 
-Đa thức $x_k x_l - 1$ bất khả quy. Nó có bậc $1$ theo $x_k$, nên trong một phân tích thành tích, một nhân tử có bậc $0$ theo $x_k$, và nhân tử này chia hết $x_l$ và $-1$. Tương tự, các $x_j - 1$ và các $x_i - x_j$ bất khả quy. Mọi nhân tử bất khả quy này của $\Phi$ đôi một khác nhau, sai khác dấu. Nhân tử $x_k x_l - 1$ không chia hết $x_l^e$, nên nó chia hết $\Delta_c$ theo @cor:pring-z-ufd. Vậy mọi nhân tử của $\Phi$ đều chia hết $\Delta_c$, và $\Phi$ chia hết $\Delta_c$ theo tính phân tích duy nhất.
+Đa thức $x_k x_l - 1$ bất khả quy. Nó có bậc $1$ theo $x_k$, nên trong một phân tích thành tích, một nhân tử có bậc $0$ theo $x_k$, và nhân tử này chia hết $x_l$ và $-1$. Tương tự, các $x_j - 1$ và các $x_i - x_j$ bất khả quy. Không có hai nhân tử nào trong các nhân tử bất khả quy này của $\Phi$ bằng nhau hoặc đối nhau. Nhân tử $x_k x_l - 1$ không chia hết $x_l^e$, nên nó chia hết $\Delta_c$ theo @cor:pring-z-ufd. Vậy mọi nhân tử của $\Phi$ đều chia hết $\Delta_c$, và $\Phi$ chia hết $\Delta_c$ theo tính phân tích duy nhất.
 
 Với $c = 0$, ta so sánh bậc. Mỗi số hạng của $\Delta_0$ trong @thm:det-formula có bậc nhiều nhất $\sum_i (2n - i) = n(3n - 1)/2$, vì $2n - i > i - 1$. Bậc của $\Phi$ là $n + n(n-1)/2 + n(n-1) = n(3n-1)/2$. Vậy $\Delta_0 = \kappa \Phi$ với $\kappa \in \mathbb{Z}$. Xét đơn thức $x_1^{2n-1} x_2^{2n-2} \cdots x_n^{n}$. Trong $\Delta_0$, số mũ $2n - j \ge n$ của $x_j$ phải đến từ $x_j^{2n-i}$ với $i = j$, nên chỉ $\sigma = \mathrm{id}$ cho đơn thức này, với hệ số $1$. Trong $\Phi$, ta lần lượt đi qua $x_1, x_2, \dots$. Biến $x_k$ xuất hiện trong $2(n - k) + 1$ nhân tử có chỉ số nhỏ nhất là $k$. Nó cũng xuất hiện một lần trong các số hạng đã chọn $x_i x_k$ với $i < k$, với mỗi $i$. Vậy số mũ $2n - k$ buộc ta chọn số hạng thứ nhất của mỗi nhân tử có chỉ số nhỏ nhất là $k$. Do đó đơn thức này có hệ số $1$ trong $\Phi$, và $\kappa = 1$.
 
