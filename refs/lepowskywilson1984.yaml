@@ -9,4 +9,4 @@ year: 1984
 pages: 199-290
 doi: 10.1007/BF01388447
 open: true
-note: Opened in the scan at GDZ (PPN356556735_0077). Pages 200 and 201 state the Rogers-Ramanujan identities as identities of partitions and say that Section 10 proves them with the standard modules of level 3 of affine sl2; page 277 has Corollary 10.2 for level 2 and Corollary 10.5, the Rogers-Ramanujan identities.
+note: Opened in the scan at GDZ (PPN356556735_0077). Pages 200 and 201 state the Rogers-Ramanujan identities as identities of partitions and say that Section 10 proves them with the standard modules of level 3 of affine sl2; page 277 says that the principally specialized character identities are Euler identities at level 2 (Corollary 10.2) and the Rogers-Ramanujan identities at level 3 (Corollary 10.5); page 284 states Corollary 10.5 with the products and the sums, formula (1) for L(2h0 + h1) and formula (2) for L(3h0).
