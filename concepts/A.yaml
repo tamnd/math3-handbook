@@ -9385,6 +9385,144 @@
     vi: [các hạng thức phân biệt]
   home: A14/09-congruence-distributivity-jonsson/08-jns-primal
   prerequisites: [pixley-term, primal-algebra]
+- id: projection-operation
+  term:
+    en: projection operation
+    vi: phép toán chiếu
+  forms:
+    en: [projection operations]
+    vi: [các phép toán chiếu]
+  home: A14/10-clones-polymorphisms/02-cln-clones
+  prerequisites: []
+- id: clone
+  term:
+    en: clone
+    vi: clone
+  forms:
+    en: [clones]
+    vi: [các clone]
+  home: A14/10-clones-polymorphisms/02-cln-clones
+  prerequisites: [projection-operation, closure-operator]
+- id: clone-lattice
+  term:
+    en: lattice of clones
+    vi: dàn các clone
+  forms:
+    en: [lattices of clones, clone lattice]
+    vi: [các dàn clone]
+  home: A14/10-clones-polymorphisms/02-cln-clones
+  prerequisites: [clone, algebraic-lattice]
+- id: term-clone
+  term:
+    en: clone of term operations
+    vi: clone các phép toán hạng thức
+  forms:
+    en: [clones of term operations, term clone]
+    vi: [các clone hạng thức]
+  home: A14/10-clones-polymorphisms/03-cln-term-clones
+  prerequisites: [clone, term-operation]
+- id: polymorphism
+  term:
+    en: polymorphism
+    vi: đa cấu xạ
+  forms:
+    en: [polymorphisms]
+    vi: [các đa cấu xạ]
+  home: A14/10-clones-polymorphisms/04-cln-polymorphisms
+  prerequisites: [clone]
+- id: invariant-relation
+  term:
+    en: invariant relation
+    vi: quan hệ bất biến
+  forms:
+    en: [invariant relations]
+    vi: [các quan hệ bất biến]
+  home: A14/10-clones-polymorphisms/04-cln-polymorphisms
+  prerequisites: [polymorphism]
+- id: relational-clone
+  term:
+    en: relational clone
+    vi: clone quan hệ
+  forms:
+    en: [relational clones]
+    vi: [các clone quan hệ]
+  home: A14/10-clones-polymorphisms/04-cln-polymorphisms
+  prerequisites: [invariant-relation, polarity]
+- id: clone-homomorphism
+  term:
+    en: clone homomorphism
+    vi: đồng cấu clone
+  forms:
+    en: [clone homomorphisms]
+    vi: [các đồng cấu clone]
+  home: A14/10-clones-polymorphisms/05-cln-clone-homs
+  prerequisites: [clone, term-clone]
+- id: idempotent-algebra
+  term:
+    en: idempotent algebra
+    vi: đại số lũy đẳng
+  forms:
+    en: [idempotent algebras]
+    vi: [các đại số lũy đẳng]
+  home: A14/10-clones-polymorphisms/05-cln-clone-homs
+  prerequisites: [term-clone]
+- id: minion-homomorphism
+  term:
+    en: minion homomorphism
+    vi: đồng cấu minion
+  forms:
+    en: [minion homomorphisms]
+    vi: [các đồng cấu minion]
+  home: A14/10-clones-polymorphisms/06-cln-taylor
+  prerequisites: [clone-homomorphism]
+- id: height-one-identity
+  term:
+    en: height-one identity
+    vi: đồng nhất thức độ cao một
+  forms:
+    en: [height-one identities]
+    vi: [các đồng nhất thức độ cao một]
+  home: A14/10-clones-polymorphisms/06-cln-taylor
+  prerequisites: [clone]
+- id: taylor-term
+  term:
+    en: Taylor term
+    vi: hạng thức Taylor
+  forms:
+    en: [Taylor terms]
+    vi: [các hạng thức Taylor]
+  home: A14/10-clones-polymorphisms/06-cln-taylor
+  prerequisites: [idempotent-algebra, height-one-identity]
+- id: taylor-theorem
+  term:
+    en: Taylor's theorem
+    vi: định lý Taylor
+  home: A14/10-clones-polymorphisms/06-cln-taylor
+  prerequisites: [taylor-term, minion-homomorphism, product-topology]
+- id: minimal-clone
+  term:
+    en: minimal clone
+    vi: clone cực tiểu
+  forms:
+    en: [minimal clones]
+    vi: [các clone cực tiểu]
+  home: A14/10-clones-polymorphisms/07-cln-finite-sets
+  prerequisites: [clone-lattice]
+- id: maximal-clone
+  term:
+    en: maximal clone
+    vi: clone cực đại
+  forms:
+    en: [maximal clones]
+    vi: [các clone cực đại]
+  home: A14/10-clones-polymorphisms/07-cln-finite-sets
+  prerequisites: [clone-lattice, polymorphism]
+- id: rosenberg-theorem
+  term:
+    en: Rosenberg's theorem
+    vi: định lý Rosenberg
+  home: A14/10-clones-polymorphisms/07-cln-finite-sets
+  prerequisites: [maximal-clone]
 - id: semiregular-action
   term:
     en: semiregular action

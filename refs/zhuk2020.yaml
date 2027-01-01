@@ -1,0 +1,13 @@
+key: zhuk2020
+type: article
+authors: [Dmitriy Zhuk]
+title: "A proof of the CSP dichotomy conjecture"
+journal: Journal of the ACM
+volume: 67
+number: 5
+year: 2020
+pages: 1-78
+doi: 10.1145/3402029
+arxiv: "1704.01914"
+open: true
+note: "Pages cited are those of arXiv version 11. Theorem 1.4 on p. 3 states the dichotomy for finite sets of relations with a weak near-unanimity polymorphism."

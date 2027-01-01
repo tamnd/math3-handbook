@@ -1,0 +1,12 @@
+key: bartokrokhinwillard2017
+type: article
+authors: [Libor Barto, Andrei Krokhin, Ross Willard]
+title: "Polymorphisms, and how to use them"
+journal: Dagstuhl Follow-Ups
+volume: 7
+year: 2017
+pages: 1-44
+doi: 10.4230/DFU.Vol7.15301.1
+url: https://drops.dagstuhl.de/entities/document/10.4230/DFU.Vol7.15301.1
+open: true
+note: "In the volume The Constraint Satisfaction Problem, Complexity and Approximability. Definition 39 on p. 17 defines Taylor operations without idempotency; Theorems 40 and 41, Corollary 42 and Conjecture 43 on p. 18 tie Taylor, weak near-unanimity, cyclic and Siggers polymorphisms to the complexity of constraint problems."
