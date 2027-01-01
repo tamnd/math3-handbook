@@ -35,5 +35,5 @@ title: Summary
 | $\mathfrak{g}$ | the Lie algebra $\operatorname{Lie}(G)$ of $G$ | @sec:lnag-lie-algebra |
 | $d\varphi$ | the differential at $e$ of a homomorphism $\varphi$ of algebraic groups | @sec:lnag-lie-algebra |
 | $\operatorname{Int} g$ | the conjugation $x \mapsto gxg^{-1}$ by $g$ | @sec:lnag-adjoint |
-| $\operatorname{Ad}(g)$ | the adjoint action of $g$ on $\mathfrak{g}$, the differential of $\operatorname{Int} g$ | @sec:lnag-adjoint |
+| $\operatorname{Ad}(g)$ | the derivative at $e$ of the conjugation $h \mapsto g h g^{-1}$, $X \mapsto g X g^{-1}$ for matrix groups | @sec:lnag-adjoint |
 | $F$ | the Frobenius $x \mapsto x^p$ of the additive group $\mathbb{G}_a$ | @sec:lnag-separable |
