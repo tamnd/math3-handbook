@@ -16,7 +16,7 @@ The **code of a projective plane** $\Pi$ over $\mathbb{F}_p$ is the subspace $C_
 
 For $c = \sum_L a_L \chi_L$ and a line $M$ we have
 $$ c \cdot \chi_M = \sum_L a_L |L \cap M| = \sum_{L \ne M} a_L + (n + 1) a_M = \sigma + n a_M , \qquad \sigma = \sum_L a_L . $$ {#eq:fnpl-code-dot}
-If $p$ divides $n$, then $c \cdot \chi_M = \sigma$ for every line $M$. So $\sigma$ then depends only on $c$, and not of the choice of the $a_L$. We write $\sigma(c)$. The map $c \mapsto \sigma(c)$ is linear, and $\sigma(\chi_L) = 1$.
+If $p$ divides $n$, then $c \cdot \chi_M = \sigma$ for every line $M$. So $\sigma$ then depends only on $c$, and not on the choice of the $a_L$. We write $\sigma(c)$. The map $c \mapsto \sigma(c)$ is linear, and $\sigma(\chi_L) = 1$.
 
 Only primes that divide $n$ give interesting codes. If $p$ does not divide $n (n + 1)$, then $\det A = \pm (n + 1) n^{n(n + 1)/2}$ is not divisible by $p$ by @prop:fnpl-matrix, so $A$ is invertible over $\mathbb{F}_p$ and $C_p(\Pi) = \mathbb{F}_p^v$. @exr:fnpl-rank-coprime treats also the primes that divide $n + 1$.
 
