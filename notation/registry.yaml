@@ -25608,6 +25608,9 @@ symbols:
     meaning: 'the triangular number j(j + 1)/2, for an integer j'
     concept: jacobi-triple-product
     volume: A20
+    local:
+      - scope: N23/02-euler-maclaurin
+        meaning: 'the correction with the Bernoulli number B_{2j}'
   - latex: '\dot\chi(.)'
     meaning: 'the quotient J(\lambda + \rho)/J(\rho), zero or plus or minus an irreducible character, as \dot\chi(\lambda)'
     concept: macdonald-identities
