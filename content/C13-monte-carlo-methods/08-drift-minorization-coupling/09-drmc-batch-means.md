@@ -34,7 +34,7 @@ For AR(1) with $\rho = 0.9$ and $f(x) = x$, $\gamma_k = \rho^k$, so $\sigma^2_\i
 | $3000$ | $19.07$ $(0.24)$ | $1.06$ | $18.94$ | $1.47$ |
 | $10000$ | $19.17$ $(0.63)$ | $2.80$ | $18.98$ | $2.69$ |
 
-For $b \ge 30$ the bias expansion fits within the standard errors, although AR(1) is not uniformly ergodic. The standard deviations agree roughly; the worst case is $b = 3000$, and a standard deviation from $20$ runs is itself uncertain. For $b = 10$ the bias is far larger than $\Gamma/b$ predicts, and the estimate is useless. The rule $b = \lfloor n^{1/2} \rfloor = 1000$ is close to the value $b^* = (\Gamma^2 n/\sigma^4_\infty)^{1/3} = 448$ that minimizes the approximate mean square error.
+For $b \ge 100$ the bias expansion fits within two standard errors, although AR(1) is not uniformly ergodic. For $b = 30$ it is low by $0.27$, about nine standard errors, so the next term of the expansion still matters there. The standard deviations agree roughly; the worst case is $b = 3000$, and a standard deviation from $20$ runs is itself uncertain. For $b = 10$ the bias is far larger than $\Gamma/b$ predicts, and the estimate is useless. The rule $b = \lfloor n^{1/2} \rfloor = 1000$ is close to the value $b^* = (\Gamma^2 n/\sigma^4_\infty)^{1/3} = 448$ that minimizes the approximate mean square error.
 
 ::: figure fig:drmc-batch-means {fig=c13-drmc-batch-means width=0.85}
 Batch means estimates of $\sigma^2_\infty = 19$ for AR(1) with $\rho = 0.9$ and $n = 10^6$, against the batch size $b$ on a log scale. Dots: the mean of $20$ runs, with bars of two standard deviations of one run. Dashed: the bias expansion $19 - 180/b$. Dotted: the true value $19$.
