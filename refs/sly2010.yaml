@@ -1,0 +1,11 @@
+key: sly2010
+type: inproceedings
+authors: [Allan Sly]
+title: Computational transition at the uniqueness threshold
+venue: Proceedings of the 51st Annual IEEE Symposium on Foundations of Computer Science (FOCS 2010)
+pages: 287-296
+year: 2010
+doi: 10.1109/focs.2010.34
+url: https://arxiv.org/abs/1005.5584
+open: true
+note: Proves that for λ slightly above the uniqueness threshold there is no polynomial-time approximation scheme for the partition function of the hardcore model on graphs of maximum degree Δ unless NP = RP.

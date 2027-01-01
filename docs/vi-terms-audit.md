@@ -7878,7 +7878,7 @@ Words that need a choice:
 | hardcore model | mô hình hạt cứng. Lõi cứng is the hard-core bit of C9, so it is not used here |
 | Ising model | mô hình Ising, as in the pages that name it |
 | path coupling; monotone coupling | ghép cặp theo đường; ghép cặp đơn điệu |
-| uniqueness threshold | ngưỡng duy nhất |
+| uniqueness threshold | ngưỡng tính duy nhất, as in the concept file |
 | almost uniform sampler | bộ lấy mẫu gần đều |
 | canonical path; congestion | đường chính tắc; độ tắc nghẽn |
 | Dirichlet form (of a chain) | dạng Dirichlet của xích. Dạng Dirichlet of a boundary problem is another form, and the text says once which one it uses |
@@ -7931,6 +7931,19 @@ Words that need a choice:
 | square (a word $xx$); suffix; word without squares | bình phương; hậu tố; từ không chứa bình phương |
 | acyclic edge colouring; to uncolour (an edge); occupied (vertex) | cách tô màu cạnh không chu trình; xóa màu; bị chiếm |
 | ratio (of a geometric series) | công bội |
+| winding number (of a colouring of a cycle); closed class; frozen (colouring) | số vòng quấn, as in F11; lớp đóng; bị đóng băng |
+| propose; proposal (matrix); accept, reject (a move) | đề xuất; ma trận đề xuất; chấp nhận, từ chối |
+| site; spin; heat bath; inverse temperature | vị trí; spin; bể nhiệt; nghịch đảo nhiệt độ |
+| blocked (vertex); empty (vertex); heads, tails (of a coin) | bị chặn; trống; ngửa, sấp |
+| path metric; Hamming distance; glued coupling; marginal | mêtric đường đi, as in N3; khoảng cách Hamming; phép ghép cặp được dán; phân phối biên |
+| bottleneck; bottleneck bound; flow $Q(A, B)$ | chỗ thắt cổ chai; cận theo chỗ thắt cổ chai; luồng $Q(A, B)$ |
+| random map; top copy, bottom copy; round (of coupling from the past) | ánh xạ ngẫu nhiên; bản sao trên, bản sao dưới; lượt |
+| least element, greatest element; antisymmetry | phần tử nhỏ nhất, phần tử lớn nhất; tính phản xứng |
+| limit law (on an infinite tree); statistical physics; antiferromagnetic Ising model | phân phối giới hạn; vật lý thống kê; mô hình Ising phản sắt từ |
+| spectral independence; high-dimensional expanders; random cluster model; critical temperature | tính độc lập phổ; phức giãn nở nhiều chiều; mô hình cụm ngẫu nhiên; nhiệt độ tới hạn |
+| hard discs; geometric drift | đĩa tròn cứng; độ trôi hình học, as in P4 |
+| chi-squared statistic; degrees of freedom | thống kê khi bình phương; bậc tự do |
+| clock that rings at the rate $1$; to avoid a colour (children of a vertex) | đồng hồ reo với cường độ $1$; tránh một màu |
 
 Terms that the plan homes, by chapter:
 
@@ -7956,8 +7969,8 @@ Terms that the plan homes, by chapter:
 | 7 | Jaccard similarity; MinHash; SimHash | độ tương đồng Jaccard; MinHash; SimHash |
 | 8 | entropy compression; extremal instance of the local lemma | nén entropy; thể hiện cực biên của bổ đề địa phương |
 | 8 | partial rejection sampling; sink-free orientation | lấy mẫu loại bỏ từng phần; định hướng không có đỉnh hút |
-| 9 | Metropolis chain; Glauber dynamics; hardcore model; Ising model | xích Metropolis; động lực Glauber; mô hình hạt cứng; mô hình Ising |
-| 9 | path coupling; monotone coupling; coupling from the past; uniqueness threshold | ghép cặp theo đường; ghép cặp đơn điệu; ghép cặp từ quá khứ; ngưỡng duy nhất |
+| 9 | Metropolis chain; Glauber dynamics; hardcore model; Ising model | xích Metropolis; động lực học Glauber; mô hình hạt cứng; mô hình Ising |
+| 9 | path coupling; monotone coupling; coupling from the past; uniqueness threshold | ghép cặp theo đường; ghép cặp đơn điệu; ghép cặp từ quá khứ; ngưỡng tính duy nhất |
 | 10 | almost uniform sampler; self-reducible counting problem; product estimator | bộ lấy mẫu gần đều; bài toán đếm tự quy dẫn; bộ ước lượng tích |
 | 11 | Dirichlet form of a chain; canonical path; congestion of paths | dạng Dirichlet của xích; đường chính tắc; độ tắc nghẽn của các đường |
 | 11 | monomer-dimer model; Jerrum-Sinclair chain; near-perfect matching; Broder chain | mô hình monome-đime; xích Jerrum-Sinclair; cặp ghép gần hoàn hảo; xích Broder |

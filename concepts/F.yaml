@@ -10848,3 +10848,16 @@
     vi: số hạng hiệu chỉnh cuối của Madhava
   home: F12/05-china-and-india/09-cnin-kerala
   prerequisites: [alternating-series]
+# F12 Chapter 6: Mathematics in Arabic
+- id: al-jabr-and-al-muqabala
+  term:
+    en: al-jabr and al-muqabala
+    vi: al-jabr và al-muqabala (phép bù và phép cân bằng)
+  home: F12/06-mathematics-in-arabic/03-arab-six-cases
+  prerequisites: [quadratic-equation]
+- id: khayyam-construction
+  term:
+    en: Khayyam's construction of a cubic
+    vi: phép dựng phương trình bậc ba của Khayyam
+  home: F12/06-mathematics-in-arabic/06-arab-khayyam-conics
+  prerequisites: [parabola, circle, hyperbola]
