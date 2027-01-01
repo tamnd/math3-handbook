@@ -1015,6 +1015,8 @@ symbols:
         meaning: 'the matrix e_i e_i^T with the entry 1 in place (i, i) and 0 elsewhere, as E_i'
       - scope: G25/01-projective-plane-axioms
         meaning: 'the group of the elations with a given axis and the centre C together with 1, as E_C'
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the matrix with 1 in the place (i, j) and 0 elsewhere, as E_ij'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -1100,6 +1102,8 @@ symbols:
         meaning: Lebesgue's curve, the map lambda extended linearly over the gaps of C
       - scope: G27/02-paracompact-spaces
         meaning: 'the long line, a copy of [0, 1) for each countable ordinal'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the contraction constant 0.0016 of the map g for \sin 1^\circ'
       - scope: C23/03-structured-populations
         meaning: 'the Leslie matrix of an age-structured population'
       - scope: D6/03-hall-inner-product
@@ -1307,6 +1311,8 @@ symbols:
       - scope: D6
         meaning: 'the skewing operator of a symmetric function f, the adjoint of the product with f, as f^\perp'
         concept: skewing-operator
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the vectors y with B(x, y) = 0 for all x in U, for a sesquilinear form B, as U^\perp'
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -1462,6 +1468,8 @@ symbols:
         concept: reeb-vector-field
       - scope: C23/01-single-population
         meaning: 'the growth factor of the Beverton-Holt map at small sizes'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the Weyl-Kac denominator, the product of (1 - e^{-alpha})^{mult alpha} over the positive roots'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1858,6 +1866,8 @@ symbols:
         meaning: 'the size of a circuit, its number of gates'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of bits of the state'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number \sin 3^\circ'
       - scope: C23/04-sir-model
         meaning: 'the susceptible fraction'
 
@@ -2964,6 +2974,9 @@ symbols:
         meaning: 'B - A is positive semidefinite, for symmetric matrices A and B'
       - scope: A17/02-weyl-inequalities
         meaning: 'B - A is positive semidefinite, for Hermitian matrices A and B'
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the order of the states of a monotone chain; for spins, $\sigma_v \le \tau_v$ at each site $v$, as $\sigma \preceq \tau$'
+        concept: monotone-coupling
   - latex: '. \prec .'
     meaning: a is below b in a partial order and a differs from b
     concept: partial-order
@@ -3401,6 +3414,8 @@ symbols:
         meaning: 'the surface area nV(K[n-1], B) of a convex body K, as S(K)'
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the sum of (-1)^{|A|} r_N(A) over the subsets A of the ground set of a matroid N, as S(N)'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the weights lambda <= Lambda with |lambda + rho|^2 = |Lambda + rho|^2, as S(Lambda)'
       - scope: A17/04-schur-horn
         meaning: 'the entropy -\operatorname{tr} A \log A of a positive semidefinite matrix A, as S(A)'
       - scope: C23/04-sir-model
@@ -5143,6 +5158,9 @@ symbols:
         meaning: 'the largest norm of a point of a convex body K, as \rho(K)'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'the rank n - \dim x of an element x of the intersection poset, as \rho(x)'
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the path metric of a graph $H$, the length of a shortest path from $x$ to $y$ in $H$, as $\rho(x, y)$'
+        concept: path-coupling
   # P1 Probability, Chapter 10
   - latex: '\xrightarrow{\mathbb{P}}'
     meaning: the sequence converges in probability
@@ -6146,6 +6164,9 @@ symbols:
     meaning: the dual space of a vector space
     concept: dual-space
     volume: A2
+    local:
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the dual space of a right vector space V over D, a left vector space over D'
   - latex: '\operatorname{ev}_{.}'
     meaning: the evaluation at a point or a vector, as a functional
     concept: double-dual
@@ -6753,6 +6774,9 @@ symbols:
         concept: zeta-polynomial
       - scope: G27/03-stone-cech-compactification
         meaning: 'the zero set of a continuous real function f, as Z(f)'
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the partition function of the hardcore model, the sum of $\lambda^{\lvert J \rvert}$ over the independent sets $J$, as $Z(\lambda)$'
+        concept: hardcore-model
   # N3 Real Analysis, Chapter 1
   - latex: '\ell^p'
     meaning: the space of the real sequences x with \sum |x_k|^p finite, with the p-norm; \ell^\infty is the space of the bounded sequences
@@ -7034,6 +7058,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the numbers of elements of a down-set $D$ in the chains of a chain partition'
         concept: chain-partition
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the map g(x) = (s + 4x^3)/3, whose fixed point is \sin 1^\circ'
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -7332,6 +7358,9 @@ symbols:
         meaning: Ackermann's function in the form A_0(j) = j + 1, A_k(j) = A_{k-1} applied j + 1 times to j
       - scope: F5/03-primitive-recursion
         meaning: the row n -> A(m, n) of the Ackermann-Péter function, as A_m(n)
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the set of the colours that no neighbour of $v$ has in the colouring $x$, as $A_v(x)$'
+        concept: glauber-dynamics
   # D3 Graph Theory, Chapter 1
   - latex: "\\kappa'(.)"
     meaning: the edge connectivity of a graph G, the least number of edges whose removal disconnects G
@@ -7501,6 +7530,10 @@ symbols:
     meaning: the least element of a poset; \hat{1} is the greatest element
     concept: graded-poset
     volume: D2
+    local:
+      - scope: D15/09-markov-chain-monte-carlo
+        meaning: 'the least state of a monotone chain; $\hat{1}$ is the greatest state'
+        concept: monotone-coupling
   # D2 Combinatorics, Chapter 10
   - latex: '\operatorname{fix}(.)'
     meaning: the number of points of a finite set that a permutation or a group element g fixes, as fix(g)
@@ -7821,6 +7854,8 @@ symbols:
         meaning: 'the product measure on {0, 1}^n in which each coordinate is 1 with probability p, as mu_p'
       - scope: G26/12-valuations
         meaning: 'the motion invariant measure on the q-flats of R^n, as \mu_q, and the part of degree j of a valuation, as \mu_j'
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the map x -> xc of a vector space over a division ring, as mu_c'
   - latex: '\tau_{.}(.)'
     meaning: the number of arborescences of a directed graph D that converge to the vertex r, as tau_r(D)
     concept: arborescence
@@ -8680,6 +8715,8 @@ symbols:
         meaning: the binary map of the Cantor set C onto I
       - scope: D13/11-tutte-polynomial
         meaning: 'the number of components of a multigraph'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number, the constant term of an equation of al-Khwarizmi or Khayyam'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8816,6 +8853,8 @@ symbols:
         meaning: the short side of a row of Plimpton 322
       - scope: D13/11-tutte-polynomial
         meaning: 'the weight of f(M / e) in the rule of a Tutte-Grothendieck invariant'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number of roots, the coefficient of x in an equation of al-Khwarizmi or Khayyam'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -9113,6 +9152,8 @@ symbols:
         meaning: 'the transform of the unknown boundary value on x < 0, as F_-(\omega)'
       - scope: A18
         meaning: 'the part of degree m of a filtration of a ring R, as F_m R'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the value of the principal specialization on e^{-Lambda} ch L(Lambda), as F_\Lambda(q)'
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -9708,6 +9749,8 @@ symbols:
         meaning: 'the square root of \omega^2 + 1, as m(\omega)'
       - scope: G16/11-capacities-hofer
         meaning: 'the largest value of a function H, as m(H)'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the multiplicity of beta in the recursion of the denominator identity, as m(\beta)'
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -9858,6 +9901,9 @@ symbols:
     meaning: the projective space of a vector space V, the set of its subspaces of dimension 1
     concept: projective-space
     volume: G2
+    local:
+      - scope: G25/04-projective-fundamental-theorem
+        meaning: 'the map [x] -> [f(x)] of the points for an injective semilinear map f, as P(f)'
   - latex: '\mathbf{P}^2(.)'
     meaning: the projective plane over a field F, the projective space of F^3
     concept: projective-plane
@@ -13211,6 +13257,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the ratio of the radiocarbon activity of a sample to the modern standard'
         concept: conventional-radiocarbon-age
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the principal specialization, the map e^{-alpha_i} to q'
       - scope: C23/03-structured-populations
         meaning: 'the part of a projection matrix for births'
       - scope: C24/03-observability
@@ -13805,6 +13853,8 @@ symbols:
         concept: milne-problem
       - scope: N24/11-index-theorems
         meaning: 'the reflection on L^2(\mathbb{T}), (Jf)(z) = z^{-1} f(z^{-1})'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the submodule of M(Lambda) generated by the f_i^{m_i + 1} v_Lambda'
       - scope: C24/04-stabilization
         meaning: 'the gain of a static output feedback u = J y'
         concept: static-output-feedback
@@ -14025,6 +14075,8 @@ symbols:
         meaning: 'the constant pressure in a crack'
       - scope: N23/10-laplace-transform
         meaning: 'the symbol of Heaviside for the derivative d/dt'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the line \sqrt b, the parameter of the parabola x^2 = py in Khayyam''s construction'
       - scope: C23/04-sir-model
         meaning: 'the coverage of a vaccine'
   # G5 Algebraic Topology, Chapter 3
@@ -14441,6 +14493,8 @@ symbols:
         meaning: 'the scaled carrying capacity of the budworm model'
       - scope: C23/02-competing-species
         meaning: 'the dilution rate of a chemostat'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14590,6 +14644,8 @@ symbols:
         meaning: 'the number of edges'
       - scope: C23/02-competing-species
         meaning: 'the vector of the death rates in the model of resources; in the predator model the largest rate of eating'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number \sqrt{b/3}, where bx - x^3 is largest for x > 0'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -15928,6 +15984,8 @@ symbols:
         meaning: 'the number of vertices of a multigraph'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of possible items, $[n] = \{1, \dots, n\}$'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number of kinds of term in a count of the kinds of equation'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -15986,6 +16044,8 @@ symbols:
         meaning: 'the diffusion matrix \sigma \sigma^T'
       - scope: D13/11-tutte-polynomial
         meaning: 'the weight of f(M \ e) in the rule of a Tutte-Grothendieck invariant'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the number of squares, the coefficient of x^2 in a kind of Khayyam'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -16170,6 +16230,8 @@ symbols:
         meaning: 'the function of q that extends m - H, with the slope \pi + \varepsilon far away'
       - scope: D15/06-streaming-sketches
         meaning: 'the frequency vector'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the function f(x) = bx - x^3 of the cubic x^3 + c = bx'
       - scope: C23/03-structured-populations
         meaning: 'the fertility f(a) at the age a in continuous time'
   # A9 Lie Algebras, Chapter 4
@@ -19679,6 +19741,8 @@ symbols:
         meaning: 'the smallest \varepsilon with reduced costs of at least -\varepsilon in D_f, for a flow f, as \varepsilon(f)'
       - scope: A14/03-boolean-algebras-stone-duality
         meaning: 'the ultrafilter of the clopen sets that contain a point x of a space X, as \varepsilon(x)'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the sign (-1)^{ell(w)} = det w of an element w of the Weyl group of a Kac-Moody algebra, as \varepsilon(w)'
   # T5 Chapter 12
   - latex: '\varepsilon_{.}(.)'
     meaning: 'the Hasse invariant of a quadratic form over the rational numbers at the place v, as \varepsilon_v(Q)'
@@ -21856,6 +21920,8 @@ symbols:
     local:
       - scope: N23/10-laplace-transform
         meaning: 'the gamma density n^{n+1} v^n e^{-nv}/n! of the Post-Widder formula, as k_n(v)'
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'al-Kashi''s chord 120\cos(180^\circ/n) in a circle of radius 60'
   - latex: 'L^1_{\mathrm{loc}}'
     meaning: 'the measurable functions on (0, \infty) that are integrable on (0, T) for each T > 0'
     concept: volterra-resolvent-kernel
@@ -25768,10 +25834,16 @@ symbols:
     meaning: 'the homogeneous Heisenberg subalgebra'
     concept: homogeneous-heisenberg-subalgebra
     volume: A20
+    local:
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the ideal of the big algebra generated by the Serre elements'
   # C23 Mathematical Biology, Chapter 1
   - latex: 'x'
     meaning: 'the size of a population at time t, a real number'
     volume: C23
+    local:
+      - scope: F12/06-mathematics-in-arabic
+        meaning: 'the unknown, the root or thing of al-Khwarizmi and Khayyam'
   # D13 Posets, Lattices and Matroids, Chapter 13
   - latex: 'f_H'
     meaning: 'the function f_H(x) = a_H \cdot x - b_H of the chosen equation of a hyperplane H'
@@ -25890,6 +25962,27 @@ symbols:
   - latex: '\mathfrak{s}_i'
     meaning: 'the copy of sl_2 spanned by e_i, alpha_i^vee and f_i'
     concept: integrable-module
+    volume: A20
+  # A20 Kac-Moody Algebras, Chapter 7
+  - latex: '\rho^\vee'
+    meaning: 'the element of h with \langle \alpha_i, \rho^\vee \rangle = 1 for all i, a Weyl vector of the transposed matrix'
+    concept: principal-specialization-character
+    volume: A20
+  - latex: '\mathfrak{r}_\pm'
+    meaning: 'the parts r \cap \tilde{n}_\pm of the radical r in the free halves of the big algebra'
+    concept: gabber-kac-theorem
+    volume: A20
+  - latex: '\mathfrak{g}^1'
+    meaning: 'the quotient of the big algebra by the ideal of the Serre elements'
+    concept: gabber-kac-theorem
+    volume: A20
+  - latex: 'L^{\max}(.)'
+    meaning: 'the largest integrable highest weight module of g^1 with highest weight Lambda, as L^max(Lambda)'
+    concept: weyl-kac-character-formula
+    volume: A20
+  - latex: 'R^1'
+    meaning: 'the product for g^1, made from the dimensions of its root spaces'
+    concept: weyl-kac-character-formula
     volume: A20
   # C24 Control Theory, Chapter 1
   - latex: 'J_{\max}'
@@ -26064,6 +26157,32 @@ symbols:
     meaning: 'the string of n zeros'
     concept: end-of-line-problem
     volume: C21
+  # G25 Incidence Geometry and Buildings, Chapter 4
+  - latex: '\Gamma\mathrm{L}(.)'
+    meaning: 'the group of the bijective semilinear maps of a vector space V'
+    concept: semilinear-map
+    volume: G25
+  - latex: '\mathrm{P}\Gamma\mathrm{L}(.)'
+    meaning: 'the projective semilinear group, the collineations P(f) of P(V)'
+    concept: projective-semilinear-group
+    volume: G25
+  - latex: '\mathrm{PGL}(.)'
+    meaning: 'the group of the projective transformations P(A) of P(V) with A linear'
+    concept: projective-linear-group
+    volume: G25
+  - latex: '.^{\circ}'
+    meaning: 'the annihilator of a subspace in the dual space, or back in V'
+    concept: annihilator
+    volume: G25
+  # D15 Randomized Algorithms, Chapter 9
+  - latex: '\lambda_c(.)'
+    meaning: 'the uniqueness threshold $(\Delta - 1)^{\Delta - 1}/(\Delta - 2)^{\Delta}$ of the hardcore model for the largest degree $\Delta$, as $\lambda_c(\Delta)$'
+    concept: uniqueness-threshold
+    volume: D15
+  - latex: 'F^{0}_{-T}'
+    meaning: 'the composition $f_{-1} \circ f_{-2} \circ \cdots \circ f_{-T}$ of the random maps of the times $-1, \dots, -T$'
+    concept: coupling-from-the-past
+    volume: D15
   # G11 Characteristic Classes, Chapter 1
   - latex: '\operatorname{Gr}_{.}(.)'
     meaning: 'the Grassmannian of the planes of dimension k in \mathbb{F}^N, also for N = \infty, as \operatorname{Gr}_k(\mathbb{F}^N)'

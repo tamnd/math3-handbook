@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-skpl-leading.py in Vietnamese.
+alt:
+  a18-skpl-leading: "Một lưới điểm: các cột ứng với các lũy thừa 1, x, cho tới x mũ 5, các hàng ứng với các lũy thừa 1, y, cho tới y mũ 4. Các điểm tô đặc thuộc iđêan trái I, các điểm rỗng thì không. Các điểm y bình phương, y x và x lập phương được khoanh tròn. Dưới các cột: L 0 là iđêan y bình phương, L 1 và L 2 là iđêan y, và L n là R từ n bằng 3 trở đi."
