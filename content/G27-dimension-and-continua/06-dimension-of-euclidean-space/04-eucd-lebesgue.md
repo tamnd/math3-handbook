@@ -23,17 +23,17 @@ Engelking derives this theorem from @thm:eucd-faces [@engelking1978, Theorem 1.8
 *Groups.* Let $F$ be a member of $\mathcal{F}$. If $F$ meets none of $A_1, \dots, A_n$, we put $F$ in group $0$. Otherwise, let $j$ be the least index with $F \cap A_j \ne \varnothing$, and put $F$ in group $j$. By the face condition, $F \cap B_j = \varnothing$. For $j = 0, 1, \dots, n$ let $K_j$ be the union of the members in group $j$, with $K_j = \varnothing$ when the group is empty. Each $K_j$ is a finite union of closed sets, so it is closed. The sets $K_0, \dots, K_n$ cover $I^n$, and
 $$ K_j \cap B_j = \varnothing \quad (j = 1, \dots, n), \qquad K_0 \cap A_i = \varnothing \quad (i = 1, \dots, n) . $$
 
-*The map.* For $t = (t_0, \dots, t_n) \in \Delta^n$ let $m(t) = \max \{ t_0, \dots, t_n \}$. The coordinates of $t$ add up to $1$, so $m(t) \ge \frac{1}{n+1} > 0$. Define $\varphi \colon \Delta^n \to I^n$ by
-$$ \varphi(t) = \Bigl( 1 - \frac{t_1}{m(t)}, \; \dots, \; 1 - \frac{t_n}{m(t)} \Bigr) . $$
-The map $m$ is continuous and positive, so $\varphi$ is continuous. Its values lie in $I^n$, since $0 \le t_j \le m(t)$. It has two properties.
+*The map.* For $t = (t_0, \dots, t_n) \in \Delta^n$ let $m(t) = \max \{ t_0, \dots, t_n \}$. The coordinates of $t$ add up to $1$, so $m(t) \ge \frac{1}{n+1} > 0$. Define $\psi \colon \Delta^n \to I^n$ by
+$$ \psi(t) = \Bigl( 1 - \frac{t_1}{m(t)}, \; \dots, \; 1 - \frac{t_n}{m(t)} \Bigr) . $$
+The map $m$ is continuous and positive, so $\psi$ is continuous. Its values lie in $I^n$, since $0 \le t_j \le m(t)$. It has two properties.
 
-(a) If $j \ge 1$ and $t_j = 0$, then $\varphi(t)_j = 1$, so $\varphi(t) \in B_j$.
+(a) If $j \ge 1$ and $t_j = 0$, then $\psi(t)_j = 1$, so $\psi(t) \in B_j$.
 
-(b) If $t_0 < m(t)$, then $m(t) = t_i$ for some $i \ge 1$. So $\varphi(t)_i = 0$ and $\varphi(t) \in A_i$.
+(b) If $t_0 < m(t)$, then $m(t) = t_i$ for some $i \ge 1$. So $\psi(t)_i = 0$ and $\psi(t) \in A_i$.
 
-*The KKM condition.* Put $C_j = \varphi^{-1}(K_j)$ for $j = 0, \dots, n$. These sets are closed in $\Delta^n$, because $\varphi$ is continuous and $K_j$ is closed. Let $t \in \Delta^n$ and $x = \varphi(t)$. We find a $j$ in the carrier $\chi(t)$ with $t \in C_j$. The sets $K_j$ cover $I^n$. If $x \in K_j$ for some $j \ge 1$, then $x \notin B_j$, so $t_j > 0$ by (a), and this $j$ serves. Otherwise $x$ lies only in $K_0$. Then $x$ lies in no face $A_i$, so $t_0 = m(t) > 0$ by (b), and $j = 0$ serves.
+*The KKM condition.* Put $C_j = \psi^{-1}(K_j)$ for $j = 0, \dots, n$. These sets are closed in $\Delta^n$, because $\psi$ is continuous and $K_j$ is closed. Let $t \in \Delta^n$ and $x = \psi(t)$. We find a $j$ in the carrier $\chi(t)$ with $t \in C_j$. The sets $K_j$ cover $I^n$. If $x \in K_j$ for some $j \ge 1$, then $x \notin B_j$, so $t_j > 0$ by (a), and this $j$ serves. Otherwise $x$ lies only in $K_0$. Then $x$ lies in no face $A_i$, so $t_0 = m(t) > 0$ by (b), and $j = 0$ serves.
 
-*Conclusion.* By @lem:pean-kkm there is a point $t \in C_0 \cap C_1 \cap \dots \cap C_n$. The point $x = \varphi(t)$ lies in $K_j$ for each $j$, so it lies in a member of group $j$ for each $j$. The groups have no common members. So $x$ lies in $n + 1$ distinct members of $\mathcal{F}$.
+*Conclusion.* By @lem:pean-kkm there is a point $t \in C_0 \cap C_1 \cap \dots \cap C_n$. The point $x = \psi(t)$ lies in $K_j$ for each $j$, so it lies in a member of group $j$ for each $j$. The groups have no common members. So $x$ lies in $n + 1$ distinct members of $\mathcal{F}$.
 :::
 
 Each hypothesis enters at one place. The members are closed and finitely many, so the sets $K_j$ and $C_j$ are closed. The KKM lemma needs closed sets: its proof takes a limit of points of $C_i$ and needs the limit in $C_i$. Compactness enters inside the KKM lemma, where a sequence of fully labelled simplices in the compact set $\Delta^n$ has a convergent subsequence. The face condition gives the two equations for the $K_j$, which are exactly what the KKM condition uses.
@@ -48,9 +48,9 @@ The bound $n$ is the best possible. Take $N \ge 2$. The nonempty sets $I^n \cap 
 
 ## The map from the simplex
 
-The set $\Delta_0 = \{ t \in \Delta^n : t_0 = m(t) \}$ is the part of the simplex where $t_0$ is the largest coordinate. The map $\varphi$ sends $\Delta_0$ bijectively onto $I^n$. Indeed, given $x \in I^n$, the point $t$ of $\Delta_0$ with $\varphi(t) = x$ must have $t_j = (1 - x_j) t_0$ for $j \ge 1$. The sum of the coordinates is $1$, so
+The set $\Delta_0 = \{ t \in \Delta^n : t_0 = m(t) \}$ is the part of the simplex where $t_0$ is the largest coordinate. The map $\psi$ sends $\Delta_0$ bijectively onto $I^n$. Indeed, given $x \in I^n$, the point $t$ of $\Delta_0$ with $\psi(t) = x$ must have $t_j = (1 - x_j) t_0$ for $j \ge 1$. The sum of the coordinates is $1$, so
 $$ t_0 = \frac{1}{1 + (1 - x_1) + \dots + (1 - x_n)} , \qquad t_j = (1 - x_j) \, t_0 . $$
-They give $0 \le t_j \le t_0$, so $t \in \Delta_0$, and they define a continuous inverse. So $\varphi$ maps $\Delta_0$ homeomorphically onto $I^n$. The vertex $e_0$ goes to the corner $(1, \dots, 1)$. The rest of the simplex is squeezed into the faces $A_i$: the part where $t_i$ is the largest coordinate goes into $A_i$. For $n = 2$ the set $\Delta_0$ is the kite with the corners $e_0$, $\frac12(e_0 + e_1)$, $\frac12(e_0 + e_2)$ and the centre $\frac13(e_0 + e_1 + e_2)$. These go to the corners $(1, 1)$, $(0, 1)$, $(1, 0)$ and $(0, 0)$ of the square.
+They give $0 \le t_j \le t_0$, so $t \in \Delta_0$, and they define a continuous inverse. So $\psi$ maps $\Delta_0$ homeomorphically onto $I^n$. The vertex $e_0$ goes to the corner $(1, \dots, 1)$. The rest of the simplex is squeezed into the faces $A_i$: the part where $t_i$ is the largest coordinate goes into $A_i$. For $n = 2$ the set $\Delta_0$ is the kite with the corners $e_0$, $\frac12(e_0 + e_1)$, $\frac12(e_0 + e_2)$ and the centre $\frac13(e_0 + e_1 + e_2)$. These go to the corners $(1, 1)$, $(0, 1)$, $(1, 0)$ and $(0, 0)$ of the square.
 
 So the proof reads a cover of the cube as a labelling of the simplex. A point of the kite gets the label of the group that covers its image. A point outside the kite lies over a face $A_i$, and the face condition gives it a label in its carrier.
 
@@ -70,7 +70,7 @@ and $K_0 \cap K_1 \cap K_2 = \{ (\frac23, \frac12) \}$. The point of $\Delta_0$ 
 The cover of @ex:eucd-four-sets. No rectangle meets two opposite sides. The two marked points each lie in three rectangles, and no point lies in four.
 :::
 
-@fig:eucd-colouring shows the proof at work for this cover. We subdivide $\Delta^2$ into small triangles and give each vertex $t$ the least label $j \in \chi(t)$ with $\varphi(t) \in K_j$. The KKM condition says that such a label exists, so this is a Sperner labelling (@thm:pean-sperner). Exactly one small triangle has all three labels, and it lies near $(\frac{6}{11}, \frac{2}{11}, \frac{3}{11})$.
+@fig:eucd-colouring shows the proof at work for this cover. We subdivide $\Delta^2$ into small triangles and give each vertex $t$ the least label $j \in \chi(t)$ with $\psi(t) \in K_j$. The KKM condition says that such a label exists, so this is a Sperner labelling (@thm:pean-sperner). Exactly one small triangle has all three labels, and it lies near $(\frac{6}{11}, \frac{2}{11}, \frac{3}{11})$.
 
 ::: figure fig:eucd-colouring {fig=g27-eucd-colouring width=0.6}
 The labelling of $\Delta^2$, with $12$ parts on each side, for the cover of @ex:eucd-four-sets. Black dots have label $0$, coloured dots label $1$ and hollow dots label $2$. The dashed lines bound the kite $\Delta_0$. The shaded triangle is the only one with all three labels.
@@ -94,6 +94,6 @@ So a cube is not covered by small closed sets of order less than $n$. Lebesgue's
 
 ::: check chk:eucd-lebesgue
 1. Let $n = 1$. Show directly that in a finite closed cover of $I$ with the face condition, two members meet.
-2. In @ex:eucd-four-sets, find the point $t \in \Delta_0$ with $\varphi(t) = (\frac13, \frac12)$. Which of the sets $C_0, C_1, C_2$ contain it?
+2. In @ex:eucd-four-sets, find the point $t \in \Delta_0$ with $\psi(t) = (\frac13, \frac12)$. Which of the sets $C_0, C_1, C_2$ contain it?
 3. The two rectangles $[0, 1] \times [0, \frac12]$ and $[0, 1] \times [\frac12, 1]$ cover $I^2$, and the cover has order $1$. Why does this not contradict @thm:eucd-lebesgue?
 :::
