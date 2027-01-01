@@ -1,0 +1,12 @@
+key: sobol1967
+type: article
+authors: [Ilya M. Sobol']
+title: On the distribution of points in a cube and the approximate evaluation of integrals
+journal: USSR Computational Mathematics and Mathematical Physics
+volume: 7
+number: 4
+year: 1967
+pages: 86-112
+doi: 10.1016/0041-5553(67)90144-9
+open: false
+note: Translation from the Russian. Introduces the nets and sequences in base 2 that are now called Sobol' points. The data are those of Crossref.

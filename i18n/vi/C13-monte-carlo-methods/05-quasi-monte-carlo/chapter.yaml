@@ -1,0 +1,9 @@
+title: "Tựa Monte Carlo và độ lệch"
+budget: 38
+concepts: [star-discrepancy, l2-discrepancy, hardy-krause-variation, koksma-hlawka-inequality, van-der-corput-sequence, halton-sequence, low-discrepancy-sequence, digital-net, rank-one-lattice-rule, component-by-component-construction, randomized-quasi-monte-carlo, random-shift, scrambled-net]
+figures: [c13-qmcd-opening, c13-qmcd-local-discrepancy, c13-qmcd-error-decay, c13-qmcd-halton-projections, c13-qmcd-haar, c13-qmcd-lattice, c13-qmcd-nets]
+sources: [dick2013, niederreiter1992, kuipers1974, matousek1999, owen2013, sloan1994, weyl1916, koksma1942, hlawka1961, zaremba1968, warnock1972, roth1954, schmidt1972b, bilyk2008, wengiel2026, halton1960, korobov1959, sobol1967, joe2008, owen1995, owen1997a, owen1997b, sloan1998, caflisch1997, kuo2012, kuo2015, mathlib2026]
+source: content/C13-monte-carlo-methods/05-quasi-monte-carlo/chapter.yaml
+source_hash: "763fa39e"
+translator: agent
+reviewed_by: ""

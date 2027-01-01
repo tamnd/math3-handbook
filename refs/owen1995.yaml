@@ -1,0 +1,12 @@
+key: owen1995
+type: inproceedings
+authors: [Art B. Owen]
+title: Randomly permuted (t,m,s)-nets and (t,s)-sequences
+booktitle: Monte Carlo and Quasi-Monte Carlo Methods in Scientific Computing
+series: Lecture Notes in Statistics 106
+publisher: Springer
+year: 1995
+pages: 299-317
+doi: 10.1007/978-1-4612-2552-2_19
+open: false
+note: Introduces the nested random permutations of digits, now called Owen scrambling, and proves that a scrambled net is still a net and that each point is uniform. The data are those of Crossref.
