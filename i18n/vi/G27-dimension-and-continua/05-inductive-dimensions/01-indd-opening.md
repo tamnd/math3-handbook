@@ -10,7 +10,7 @@ Một điểm trên một đường cong bị hai điểm cắt rời khỏi ph�
 
 ## Ý tưởng của Poincaré
 
-Năm 1912, Poincaré viết rằng một đường thẳng bị cắt bởi các điểm, một mặt bị cắt bởi các đường, và không gian bị cắt bởi các mặt, và thứ tự của các nhát cắt này cho ta số chiều [@hurewicz1941, Chapter I, §1]. Ông không đưa ra một định nghĩa chính xác. Brouwer đưa ra một định nghĩa như vậy vào năm 1913 [@brouwer1913]. Năm 1922, Menger và Urysohn tìm lại cùng ý tưởng đó, độc lập với nhau, và xây dựng một lý thuyết trên nó [@hurewicz1941, Chapter I, §1].
+Năm 1912, Poincaré viết rằng một đường thẳng bị cắt bởi các điểm, một mặt bị cắt bởi các đường, và không gian bị cắt bởi các mặt, và thứ tự của các nhát cắt này cho ta chiều [@hurewicz1941, Chapter I, §1]. Ông không đưa ra một định nghĩa chính xác. Brouwer đưa ra một định nghĩa như vậy vào năm 1913 [@brouwer1913]. Năm 1922, Menger và Urysohn tìm lại cùng ý tưởng đó, độc lập với nhau, và xây dựng một lý thuyết trên nó [@hurewicz1941, Chapter I, §1].
 
 Định nghĩa của họ xét biên của các lân cận nhỏ (@fig:indd-opening).
 
