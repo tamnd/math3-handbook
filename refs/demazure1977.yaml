@@ -1,0 +1,14 @@
+key: demazure1977
+type: incollection
+authors: [Michel Demazure]
+title: "Identités de Macdonald"
+booktitle: "Séminaire Bourbaki, vol. 1975/76, exposés 471-488"
+series: Lecture Notes in Mathematics
+volume: 567
+publisher: Springer
+year: 1977
+pages: 191-201
+doi: 10.1007/BFb0096070
+url: https://www.numdam.org/item/SB_1975-1976__18__191_0/
+open: true
+note: In French. Opened at Numdam, exposé 483. Page 192 states the identities with the lattice of the coroots and the strange formula of Freudenthal and de Vries; pages 196 and 197 give the proof of Kac by the denominator identity; Section 7 on pages 199 and 200 treats the identity of Euler.
