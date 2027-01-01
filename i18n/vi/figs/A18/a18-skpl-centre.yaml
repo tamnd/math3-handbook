@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-skpl-centre.py in Vietnamese.
+alt:
+  a18-skpl-centre: "Một mảng bảy nhân bảy gồm các điểm x mũ i y mũ j, với i và j từ 0 tới 6. Chín điểm với i và j thuộc 0, 3, 6 được tô đặc; các điểm còn lại là điểm rỗng. Các đường nét đứt chạy dọc các hàng j bằng 0, 3, 6, và các điểm trên các hàng này giao hoán với x. Các đường nét đứt cũng chạy dọc các cột i bằng 0, 3, 6, và các điểm trên các cột này giao hoán với y."

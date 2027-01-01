@@ -16106,3 +16106,73 @@
   home: G27/03-stone-cech-compactification/07-stch-wallman
   prerequisites: [t1-space, top-compact-space]
   mathlib: none
+- id: semilinear-map
+  term:
+    en: semilinear map
+    vi: ánh xạ nửa tuyến tính
+  forms:
+    en: [semilinear maps]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/02-fprj-semilinear
+  prerequisites: [vector-space, division-ring]
+  mathlib: LinearMap
+- id: fundamental-theorem-projective
+  term:
+    en: fundamental theorem of projective geometry
+    vi: định lý cơ bản của hình học xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/02-fprj-semilinear
+  prerequisites: [semilinear-map, collineation, projective-space]
+  mathlib: none
+- id: projective-semilinear-group
+  term:
+    en: projective semilinear group
+    vi: nhóm nửa tuyến tính xạ ảnh
+  forms:
+    en: [projective semilinear groups]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/03-fprj-groups
+  prerequisites: [semilinear-map, projective-linear-group]
+  mathlib: none
+- id: von-staudt-theorem
+  term:
+    en: von Staudt's theorem
+    vi: định lý von Staudt
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/06-fprj-von-staudt
+  prerequisites: [harmonic-quadruple, projective-cross-ratio, collineation]
+  mathlib: none
+- id: projective-correlation
+  term:
+    en: correlation of a projective space
+    vi: phép đối xạ của không gian xạ ảnh
+  forms:
+    en: [correlations of a projective space]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-space, dual-space]
+  mathlib: none
+- id: projective-polarity
+  term:
+    en: polarity of a projective space
+    vi: phép đối cực của không gian xạ ảnh
+  forms:
+    en: [polarities of a projective space]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-correlation]
+  mathlib: none
+- id: birkhoff-von-neumann-polarity
+  term:
+    en: Birkhoff-von Neumann theorem on polarities
+    vi: định lý Birkhoff-von Neumann về phép đối cực
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-polarity, hermitian-form, alternating-form]
+  mathlib: none

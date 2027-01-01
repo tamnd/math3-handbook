@@ -10948,3 +10948,48 @@
     vi: định lý Lidskii
   home: A17/04-schur-horn/06-shor-lidskii
   prerequisites: [majorization, ky-fan-maximum-principle]
+- id: skew-derivation
+  term:
+    en: skew derivation
+    vi: đạo hàm xoắn
+  forms:
+    en: [skew derivations]
+    vi: [các đạo hàm xoắn]
+  home: A18/07-skew-polynomial-rings/02-skpl-construction
+  prerequisites: [ring-homomorphism]
+- id: skew-polynomial-ring
+  term:
+    en: skew polynomial ring
+    vi: vành đa thức xoắn
+  forms:
+    en: [skew polynomial rings]
+    vi: [các vành đa thức xoắn]
+  home: A18/07-skew-polynomial-rings/02-skpl-construction
+  prerequisites: [polynomial-ring, ring-homomorphism, skew-derivation]
+- id: quantum-plane
+  term:
+    en: quantum plane
+    vi: mặt phẳng lượng tử
+  forms:
+    en: [quantum planes]
+    vi: [các mặt phẳng lượng tử]
+  home: A18/07-skew-polynomial-rings/05-skpl-quantum-plane
+  prerequisites: [skew-polynomial-ring, polynomial-ring]
+- id: quantum-torus
+  term:
+    en: quantum torus
+    vi: hình xuyến lượng tử
+  forms:
+    en: [quantum tori]
+    vi: [các hình xuyến lượng tử]
+  home: A18/07-skew-polynomial-rings/05-skpl-quantum-plane
+  prerequisites: [quantum-plane, simple-ring]
+- id: quantum-weyl-algebra
+  term:
+    en: quantum Weyl algebra
+    vi: đại số Weyl lượng tử
+  forms:
+    en: [quantum Weyl algebras]
+    vi: [các đại số Weyl lượng tử]
+  home: A18/07-skew-polynomial-rings/08-skpl-quantum-weyl
+  prerequisites: [skew-polynomial-ring, weyl-algebra]
