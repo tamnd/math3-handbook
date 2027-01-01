@@ -2,4 +2,4 @@ title: Stiefel-Whitney classes
 budget: 36
 concepts: [leray-hirsch-theorem, characteristic-class, stiefel-whitney-class, splitting-principle, stiefel-whitney-number]
 figures: [g11-swhc-turning, g11-swhc-leray, g11-swhc-lines, g11-swhc-pascal, g11-swhc-skeleton, g11-swhc-collar]
-sources: [hatcher2017, hatcher2002, milnorstasheff1974, stiefel1935, whitney1935, whitney1944b, thom1954, dold1956]
+sources: [hatcher2017, hatcher2002, milnorstasheff1974, stiefel1935, whitney1944b, thom1954, dold1956, wall1960b, adams1960]

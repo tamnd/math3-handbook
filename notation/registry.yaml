@@ -4990,6 +4990,8 @@ symbols:
     concept: transition-matrix
     volume: P1
     local:
+      - scope: G11/02-stiefel-whitney
+        meaning: 'the space of the lines in the fibres of a bundle E, as P(E)'
       - meaning: the chromatic polynomial P(G, k) of the graph G, the number of proper colorings of G with k colors
         scope: D3
       - scope: D3/11-strongly-regular
@@ -5689,6 +5691,8 @@ symbols:
     concept: winding-number
     volume: N2
     local:
+      - scope: G11/02-stiefel-whitney
+        meaning: 'the total Stiefel-Whitney class 1 + w_1(E) + w_2(E) + \cdots of a bundle E, as w(E)'
       - scope: D13/01-chains-and-antichains
         meaning: 'the width of a poset P, the number of elements of a largest antichain, as w(P)'
       - scope: P8/08-gaussian-comparison
@@ -25144,4 +25148,17 @@ symbols:
   - latex: 'BU(.)'
     meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{C}^\infty) of the unitary group U(k), as BU(k)'
     concept: classifying-space
+    volume: G11
+  # G11 Characteristic Classes, Chapter 2
+  - latex: 'x_E'
+    meaning: 'the class w_1(\ell_E) of degree 1 of P(E), as x_E'
+    concept: stiefel-whitney-class
+    volume: G11
+  - latex: '\operatorname{Fl}(.)'
+    meaning: 'the bundle of the flags of orthogonal lines in the fibres of E, as \operatorname{Fl}(E)'
+    concept: splitting-principle
+    volume: G11
+  - latex: '\bar w(.)'
+    meaning: 'the dual class w(TM)^{-1} of a manifold M, as \bar w(M)'
+    concept: stiefel-whitney-class
     volume: G11
