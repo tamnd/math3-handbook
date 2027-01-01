@@ -14,7 +14,7 @@ Can you fill such a table? For a prime power $q$ the plane $\mathbf{P}^2(\mathbb
 
 For order $6$ one page of algebra is enough, and @sec:fnpl-bruck-ryser gives this page. The idea is to compare two quadratic forms over the rational numbers. A plane of order $6$ would make $6$ a sum of two squares of rational numbers, and this is false. The same page says nothing about order $10$, since $10 = 3^2 + 1^2$.
 
-For order $10$ no short argument is known. The answer is a long computer search, which ended in 1989 and found no plane [@lam1989]. In 2021 a second search gave a certificate that another program can check step by step [@bright2021]. @sec:fnpl-ten tells what these searches did, which parts are theorems, and what you must trust.
+For order $10$ no short argument is known. The answer is a long computer search, which ended in 1989 and found no plane [@lam1989]. In 2020 and 2021 new searches gave certificates that another program can check step by step [@bright2020; @bright2020b; @bright2020c; @bright2021]. @sec:fnpl-ten tells what these searches did, which parts are theorems, and what you must trust.
 
 ::: example ex:fnpl-seven (The matrix of the plane of order 2)
 Take the numbers $0, 1, \dots, 6$ as points, and for each $i$ let the line $L_i$ be $\{i, i + 1, i + 3\}$, with the numbers taken modulo $7$. So $L_0 = \{0, 1, 3\}$ and $L_4 = \{4, 5, 0\}$. With the rows $L_0, \dots, L_6$ and the columns $0, \dots, 6$ the incidence matrix is

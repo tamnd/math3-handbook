@@ -76,7 +76,7 @@ The chapter answers the question only for $10$: there is no plane, by @thm:fnpl-
 
 ::: solution exr:fnpl-four-squares
 1. $7 = 4 + 1 + 1 + 1$, $23 = 9 + 9 + 4 + 1$ and $2026 = 2025 + 1 = 45^2 + 1^2 + 0^2 + 0^2$.
-2. A square is $0$, $1$ or $4$ modulo $8$. A sum of three of these values is $0, 1, 2, 3, 4, 5$ or $6$ modulo $8$. With only $0$ and $1$ the sums are $0, 1, 2, 3$. With one $4$ they are $4, 5, 6$. With two $4$s they are $0, 1, 2$, and with three $4$s the sum is $4$. So the sum is never $7$. But $7 \equiv 23 \equiv 7 \pmod 8$.
+2. A square is $0$, $1$ or $4$ modulo $8$. A sum of three of these values is $0, 1, 2, 3, 4, 5$ or $6$ modulo $8$. With only $0$ and $1$ the sums are $0, 1, 2, 3$. With one $4$ they are $4, 5, 6$. With two $4$s they are $0, 1$, and with three $4$s the sum is $4$. So the sum is never $7$. But $7$ and $23$ are both $7$ modulo $8$.
 :::
 
 ::: solution exr:fnpl-difference-31

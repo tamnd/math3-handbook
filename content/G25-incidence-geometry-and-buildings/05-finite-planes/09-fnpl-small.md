@@ -9,7 +9,7 @@ Let $n = 2$, $3$ or $4$. Then each projective plane of order $n$ is isomorphic t
 :::
 
 ::: proof
-*Order 2.* This is part of @prop:rpp-fano.
+*Order 2.* Let $\Pi$ be a plane of order $2$. It has $7$ points and $7$ lines, with $3$ points on each line and $3$ lines through each point. By the axioms there are four points $A, B, C, D$ with no three on a line. The three lines through $A$ are $AB$, $AC$ and $AD$, and the same holds for $B$, $C$ and $D$. So the six lines through two of the four points are all lines that meet $\{A, B, C, D\}$. Let $E = AB \cap CD$, $F = AC \cap BD$ and $G = AD \cap BC$. None of them is one of the four points. If two of them are equal, for example $E = F$, then $AB$ and $AC$ share the two points $A$ and $E$, and this is false. So $A, \dots, G$ are all seven points, and the six lines are $ABE$, $CDE$, $ACF$, $BDF$, $ADG$ and $BCG$. The seventh line contains none of $A, B, C, D$, so it is $EFG$. This list of lines is the same for each plane of order $2$, and so any two of these planes are isomorphic. One of them is $\mathbf{P}^2(\mathbb{F}_2)$.
 
 *Order 3.* Let $\Pi$ be a plane of order $3$. It has $13$ points and $13$ lines, with $4$ points on each line and $4$ lines through each point. By the axioms there are four points $A, B, C, D$ with no three on a line. They are an oval, since $4 = n + 1$. The six secants are $AB$, $AC$, $AD$, $BC$, $BD$ and $CD$. Let
 $$ E = AB \cap CD , \qquad F = AC \cap BD , \qquad G = AD \cap BC $$
@@ -73,7 +73,7 @@ This theorem is stated here and not proved. The statement is the one in Section 
 The questions below are open on 2026-12-31. We checked each of them in the sources on that day.
 
 1. Is the order of each finite projective plane a prime power? Each known finite plane has a prime power order, including the known planes that are not Desarguesian [@alexeevmixon2025, Section 4]. Moorhouse calls this the most significant open problem in finite geometry [@moorhouse2007, Section 6].
-2. Is each projective plane of prime order $p$ isomorphic to $\mathbf{P}^2(\mathbb{F}_p)$? Moorhouse names this as the second open problem, after the first question [@moorhouse2007, Section 6].
+2. Is each projective plane of prime order $p$ isomorphic to $\mathbf{P}^2(\mathbb{F}_p)$? Moorhouse says that this may well be the second most significant open problem in finite geometry [@moorhouse2007, Section 6].
 3. Is there a plane of order $12$? This is the smallest order for which the answer is not known [@alexeevmixon2025, Section 4]. By @exr:fnpl-cyclic-twelve no cyclic plane of order $12$ exists.
 4. Is each cyclic plane of prime power order? By the paper [@alexeevmixon2025, Section 4], this prime power conjecture has been checked for all orders up to at least two billion, with a source that it cites.
 5. Is each finite cyclic plane Desarguesian? This is Conjecture 14 of [@alexeevmixon2025]. Hall wrote that it is highly plausible, in a remark that the same paper quotes.

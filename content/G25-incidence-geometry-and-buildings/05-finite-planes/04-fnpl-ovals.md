@@ -115,7 +115,7 @@ $$ x = 0, \quad z = 0, \quad x + z = 0, \quad (\alpha + 1) x + z = 0, \quad \alp
 All five contain $[0 : 1 : 0]$. So $C_0 \cup \{[0 : 1 : 0]\}$ is a hyperoval with six points. The program finds $168$ hyperovals in $\mathbf{P}^2(\mathbb{F}_4)$, and each oval of this plane is a conic.
 :::
 
-The numbers in the last sentence are no accident. In @sec:fnpl-segre we prove that for odd $q$ each oval of $\mathbf{P}^2(\mathbb{F}_q)$ is a conic, and we see what happens for even $q$.
+The last fact is no accident. In @sec:fnpl-segre we prove that for odd $q$ each oval of $\mathbf{P}^2(\mathbb{F}_q)$ is a conic, and we see what happens for even $q$.
 
 ::: check chk:fnpl-ovals
 1. An oval in a plane of order $n$ has how many secants, tangents and passants?

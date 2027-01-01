@@ -2,7 +2,7 @@
 title: The code of a plane
 ---
 
-The theorem of Bruck and Ryser uses the matrix $A$ over the rational numbers. Over a finite field the same matrix carries more information. Its rows span a vector space of words, and the small words of this space are lines, ovals and hyperovals. This is the tool that the computer search for the plane of order $10$ used. In this section $\Pi$ is a projective plane of order $n$ with points $P_1, \dots, P_v$, $v = n^2 + n + 1$, and $p$ is a prime.
+The theorem of Bruck and Ryser uses the matrix $A$ over the rational numbers. Over a finite field the same matrix carries more information. Its rows span a vector space of words. The words of smallest weight are the lines and their multiples, and for $p = 2$ each hyperoval is orthogonal to all words of the space. This is the tool that the computer search for the plane of order $10$ used. In this section $\Pi$ is a projective plane of order $n$ with points $P_1, \dots, P_v$, $v = n^2 + n + 1$, and $p$ is a prime.
 
 ## Words, weights and the code
 
@@ -50,7 +50,7 @@ Let $\Pi$ be a projective plane of order $n$, and let $p$ be a prime with $p \mi
 
 *Step 2.* The map $(x, x_\infty) \mapsto x$ maps $\hat C$ onto $C$. Let $\sum_L a_L \hat\chi_L$ be in its kernel, so $\sum_L a_L \chi_L = 0$. Then @eq:fnpl-code-dot gives $0 = \sigma + n a_M = \sigma$. The coordinate $\infty$ of $\sum_L a_L \hat\chi_L$ is $\sigma = 0$. So the kernel is $0$, and $\dim \hat C = \dim C$. With Step 1, $\dim C \le (v + 1)/2 = (n^2 + n + 2)/2$.
 
-*Step 3.* By @thm:snf-smith there are integer matrices $U, W$ that are products of elementary matrices, with $U A W = \Delta$ diagonal, $\Delta = \mathrm{diag}(d_1, \dots, d_v)$. Products of elementary matrices have determinant $\pm 1$. So $U$ and $W$ are invertible modulo $p$, and $A$ and $\Delta$ have the same rank over $\mathbb{F}_p$. The rank of $\Delta$ over $\mathbb{F}_p$ is the number of $d_i$ that $p$ does not divide.
+*Step 3.* By @thm:snf-smith there are integer matrices $U, W$ with determinant $\pm 1$ such that $U A W = \Delta$ is diagonal, $\Delta = \mathrm{diag}(d_1, \dots, d_v)$. So $U$ and $W$ are invertible modulo $p$, and $A$ and $\Delta$ have the same rank over $\mathbb{F}_p$. The rank of $\Delta$ over $\mathbb{F}_p$ is the number of $d_i$ that $p$ does not divide.
 
 *Step 4.* We have $d_1 \cdots d_v = \pm \det A = \pm (n + 1) n^{n(n + 1)/2}$ by @prop:fnpl-matrix, and this is not $0$. The prime $p$ does not divide $n + 1$, and $p$ divides $n$ exactly once. So the power of $p$ in $d_1 \cdots d_v$ is exactly $p^{n(n + 1)/2}$. Each $d_i$ that $p$ divides gives at least one factor $p$. So at most $n(n + 1)/2$ of the $d_i$ are divisible by $p$, and
 $$ \dim C \ge v - \frac{n (n + 1)}{2} = \frac{n^2 + n + 2}{2} . $$
@@ -58,13 +58,13 @@ With Step 2 this proves part 1.
 
 *Part 2.* By part 1 and Step 2, $\dim \hat C = (v + 1)/2$, and $\dim \hat C^\perp = v + 1 - (v + 1)/2 = (v + 1)/2$. With $\hat C \subseteq \hat C^\perp$ from Step 1 the two spaces are equal.
 
-*Part 3.* Let $C_0 = \{c \in C : \sigma(c) = 0\}$. Since $\sigma$ is linear and $\sigma(\chi_L) = 1$, $C_0$ has dimension $\dim C - 1 = (v - 1)/2$. By @eq:fnpl-code-dot each $c \in C_0$ has $c \cdot \chi_M = 0$ for all lines $M$, so $C_0 \subseteq C^\perp$. Also $\dim C^\perp = v - (v + 1)/2 = (v - 1)/2$. So $C_0 = C^\perp$.
+*Part 3.* Let $C_\sigma = \{c \in C : \sigma(c) = 0\}$. Since $\sigma$ is linear and $\sigma(\chi_L) = 1$, $C_\sigma$ has dimension $\dim C - 1 = (v - 1)/2$. By @eq:fnpl-code-dot each $c \in C_\sigma$ has $c \cdot \chi_M = 0$ for all lines $M$, so $C_\sigma \subseteq C^\perp$. Also $\dim C^\perp = v - (v + 1)/2 = (v - 1)/2$. So $C_\sigma = C^\perp$.
 :::
 
 This is Theorem 13.3 in Moorhouse's notes, and the proof follows the one there [@moorhouse2007]. For $\mathbf{P}^2(\mathbb{F}_p)$ the theorem gives the $p$-rank $(p^2 + p + 2)/2$. When $p^2$ divides $n$, the theorem says nothing, and the rank can be smaller. For the planes $\mathbf{P}^2(\mathbb{F}_q)$ with $q = p^e$ the $p$-rank is $\binom{p + 1}{2}^e + 1$. This is stated here and not proved, and it is Theorem 21.1 in the same notes for the case of planes [@moorhouse2007]. @fig:fnpl-code compares the two numbers for $q \le 9$.
 
 ::: figure fig:fnpl-code {fig=g25-fnpl-code width=0.8}
-The $p$-rank of $\mathbf{P}^2(\mathbb{F}_q)$ for $q = p^e \le 9$, computed by the program, as dots, and the number $(q^2 + q + 2)/2$ as rings. For $q = 2, 3, 5, 7$ the prime $p = q$ divides $q$ once, and the two agree, as @thm:fnpl-code says. For $q = 4, 8, 9$ the rank is $10$, $28$ and $37$, below $11$, $37$ and $46$.
+The $p$-rank of $\mathbf{P}^2(\mathbb{F}_q)$ for $q = p^e \le 9$, computed by the program, as dots, and the number $(q^2 + q + 2)/2$ as rings. The height is the value. For $q = 2, 3, 5, 7$ the prime $p = q$ divides $q$ once, and the two agree, as @thm:fnpl-code says. For $q = 4, 8, 9$ the rank is $10$, $28$ and $37$, below $11$, $37$ and $46$.
 :::
 
 ::: example ex:fnpl-code-three (The ternary code of the plane of order 3)

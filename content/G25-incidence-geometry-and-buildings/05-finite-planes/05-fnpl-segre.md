@@ -116,7 +116,7 @@ Let $q$ be even, and let $N = [0 : 1 : 0]$ be the nucleus of $C_0$.
 ::: proof
 First we find collineations that fix $C_0$ and $N$. For $s \in \mathbb{F}_q$ let $h_s$ be the transformation of the matrix
 $$ \begin{pmatrix} 1 & 0 & 0 \\ s & 1 & 0 \\ s^2 & 2 s & 1 \end{pmatrix} , $$
-which maps $[x : y : z]$ to $[x : y + s x : z + 2 s y + s^2 x]$. It maps $[1 : t : t^2]$ to $[1 : t + s : (t + s)^2]$ and fixes $[0 : 0 : 1]$, so it maps $C_0$ onto $C_0$. Since $2 s = 0$, it fixes $N$. Let $\tau$ map $[x : y : z]$ to $[z : y : x]$. It maps $[1 : t : t^2]$ to $[t^2 : t : 1] = [1 : t^{-1} : t^{-2}]$ for $t \ne 0$, and it exchanges $[1 : 0 : 0]$ and $[0 : 0 : 1]$. So $\tau$ maps $C_0$ onto $C_0$, and it fixes $N$. For each $R \in C_0$ some product $g$ of these maps sends $[0 : 0 : 1]$ to $R$: take $g = h_s \tau$ for $R = [1 : s : s^2]$.
+which maps $[x : y : z]$ to $[x : y + s x : z + 2 s y + s^2 x]$. It maps $[1 : t : t^2]$ to $[1 : t + s : (t + s)^2]$ and fixes $[0 : 0 : 1]$, so it maps $C_0$ onto $C_0$. Since $2 s = 0$, it fixes $N$. Let $\tau$ map $[x : y : z]$ to $[z : y : x]$. It maps $[1 : t : t^2]$ to $[t^2 : t : 1] = [1 : t^{-1} : t^{-2}]$ for $t \ne 0$, and it exchanges $[1 : 0 : 0]$ and $[0 : 0 : 1]$. So $\tau$ maps $C_0$ onto $C_0$, and it fixes $N$. For each $R \in C_0$ some product $g$ of these maps sends $[0 : 0 : 1]$ to $R$: take $g = h_s \tau$ for $R = [1 : s : s^2]$, and the identity for $R = [0 : 0 : 1]$.
 
 *Part 2.* By @thm:fnpl-nucleus, $C_0 \cup \{N\}$ is a hyperoval. A subset of an arc is an arc, so $O = (C_0 \setminus \{R\}) \cup \{N\}$ is a $(q + 1)$-arc, an oval. It has $q \ge 8$ points in common with $C_0$. If $O$ is a conic, then $O = C_0$ by @lem:fnpl-five-points. But $N \in O$ and $N \notin C_0$. So $O$ is not a conic.
 
