@@ -92,11 +92,18 @@ So $a \vee b = (a \oplus b) \oplus ab$, a term operation of the ring. By the rem
 ::: solution exr:cln-chain-175
 Write $f$ as a table with the rows $f(a, \cdot)$ for $a = 0, 1, 2$. It is monotone exactly when each row is nondecreasing and the rows increase entrywise from $0$ to $2$. There are $10$ nondecreasing rows, $000$, $001$, $002$, $011$, $012$, $022$, $111$, $112$, $122$ and $222$. For each middle row $r$, count the nondecreasing rows below $r$ entrywise, and those above $r$:
 
-| Middle row | $000$ | $001$ | $002$ | $011$ | $012$ | $022$ | $111$ | $112$ | $122$ | $222$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rows below | $1$ | $2$ | $3$ | $3$ | $5$ | $6$ | $4$ | $7$ | $9$ | $10$ |
-| Rows above | $10$ | $9$ | $6$ | $7$ | $5$ | $3$ | $4$ | $3$ | $2$ | $1$ |
-| Product | $10$ | $18$ | $18$ | $21$ | $25$ | $18$ | $16$ | $21$ | $18$ | $10$ |
+| Middle row | Rows below | Rows above | Product |
+| --- | --- | --- | --- |
+| $000$ | $1$ | $10$ | $10$ |
+| $001$ | $2$ | $9$ | $18$ |
+| $002$ | $3$ | $6$ | $18$ |
+| $011$ | $3$ | $7$ | $21$ |
+| $012$ | $5$ | $5$ | $25$ |
+| $022$ | $6$ | $3$ | $18$ |
+| $111$ | $4$ | $4$ | $16$ |
+| $112$ | $7$ | $3$ | $21$ |
+| $122$ | $9$ | $2$ | $18$ |
+| $222$ | $10$ | $1$ | $10$ |
 
 The products add up to $175$. The Go test `TestThreeElements` in `examples/A14/clones` finds the same number by a search through all $3^9$ binary operations.
 :::

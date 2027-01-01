@@ -1,5 +1,5 @@
 title: "Clones, polymorphisms and Taylor's theorem"
-budget: 28
+budget: 42
 concepts: [clone, projection-operation, clone-lattice, term-clone, polymorphism, invariant-relation, relational-clone, clone-homomorphism, idempotent-algebra, taylor-term, height-one-identity, minion-homomorphism, taylor-theorem, minimal-clone, maximal-clone, rosenberg-theorem]
 figures: [a14-cln-opening, a14-cln-composition, a14-cln-polymorphism, a14-cln-clone-hom, a14-cln-star, a14-cln-taylor-compactness, a14-cln-hierarchy]
 sources: [taylor1977, bartooprsalpinsker2018, bartokozik2012, bartokrokhinwillard2017, goldsternpinsker2008, lehtonenszendrei2010, bulatov2017, zhuk2020, mathlib2026]
