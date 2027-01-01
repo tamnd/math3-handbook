@@ -40,7 +40,7 @@ Kế hoạch của chứng minh như sau.
 
 1. Ánh xạ $g^*$ là đơn ánh, và nó biến $w_i$ thành $e_i(a)$.
 2. Tính duy nhất cho các đa thức đối xứng làm cho các đơn thức theo các $w_i$ độc lập.
-3. Đối đồng điều ô chặn $\dim H^n(\operatorname{Gr}_k)$ bởi số các ô.
+3. Đối đồng điều tế bào chặn $\dim H^n(\operatorname{Gr}_k)$ bởi số các ô.
 4. Hai phép đếm phân hoạch bằng nhau, nên các đơn thức sinh ra cả không gian.
 
 ::: proof

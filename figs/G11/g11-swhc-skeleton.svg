@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.4pt" height="147.44pt" viewBox="0 0 353.4 147.44">
 <!-- figure g11-swhc-skeleton from figs/G11/g11-swhc-skeleton.py, function skeleton; fig:swhc-skeleton -->
-<metadata id="m3-figure">{"name": "g11-swhc-skeleton", "source": "figs/G11/g11-swhc-skeleton.py", "function": "skeleton", "labels": ["fig:swhc-skeleton"], "sha256": "6317d55bd9fb5a7025b79c0b4c51cbbe12c65f4c6f4c3c44112650d574d6f895", "alt": "On the left, a disc with five small frames inside it, each a pair of arrows pointing right and up, all the same: the frame u_alpha. Round the rim, twelve frames of a second colour turn once as they go round: the frame s, which differs from u_alpha by the loop g_alpha. An arrow phi_alpha leads to the right, to a figure eight labelled X^1, with small frames s along it that all point the same way."}</metadata>
+<metadata id="m3-figure">{"name": "g11-swhc-skeleton", "source": "figs/G11/g11-swhc-skeleton.py", "function": "skeleton", "labels": ["fig:swhc-skeleton"], "sha256": "fcb3f26ee0d1dcf757a264514018560bc89edfc981076f09a4c18d7c1fac2c19", "alt": "On the left, a disc with five small frames inside it, each a pair of arrows pointing right and up, all the same: the frame u_alpha. The disc has the label D^2. Round the rim, twelve frames of a second colour turn once as they go round: the frame s, which differs from u_alpha by the loop g_alpha; this label stands at the rim. An arrow phi_alpha leads to the right, to a figure eight labelled X^1, with small frames s along it that all point the same way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

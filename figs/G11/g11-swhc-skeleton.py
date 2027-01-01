@@ -35,8 +35,8 @@ for p in INNER:
     assert np.linalg.norm(p) + H * math.sqrt(2) < 1
 
 ALT = ("On the left, a disc with five small frames inside it, each a pair of arrows pointing right and up, all the same: the frame "
-       "u_alpha. Round the rim, twelve frames of a second colour turn once as they go round: the frame s, which differs from "
-       "u_alpha by the loop g_alpha. An arrow phi_alpha leads to the right, to a figure eight labelled X^1, with small frames s "
+       "u_alpha. The disc has the label D^2. Round the rim, twelve frames of a second colour turn once as they go round: the frame s, which differs from "
+       "u_alpha by the loop g_alpha; this label stands at the rim. An arrow phi_alpha leads to the right, to a figure eight labelled X^1, with small frames s "
        "along it that all point the same way.")
 
 

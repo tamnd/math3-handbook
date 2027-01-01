@@ -63,7 +63,7 @@ Cho $M$ và $N$ là các đa tạp đóng.
 
 (a) Cho $M = \partial W$ với một đa tạp compact $W$. Hãy chứng tỏ rằng $W \times N$ là một đa tạp compact có biên $M \times N$.
 
-(b) Suy ra rằng $[M] [N] = [M \times N]$ là một phép nhân được định nghĩa tốt $\mathfrak{N}_m \times \mathfrak{N}_n \to \mathfrak{N}_{m+n}$.
+(b) Suy ra rằng $[M] [N] = [M \times N]$ là một phép nhân được xác định tốt $\mathfrak{N}_m \times \mathfrak{N}_n \to \mathfrak{N}_{m+n}$.
 
 (c) Hãy chứng tỏ rằng $\mathbb{R}P^3 \times \mathbb{R}P^2$ là một biên. Hãy kiểm tra bằng @eq:swhc-product-classes rằng mọi số của nó đều bằng $0$.
 :::

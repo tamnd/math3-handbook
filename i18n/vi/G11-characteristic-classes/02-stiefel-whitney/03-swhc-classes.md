@@ -56,7 +56,7 @@ Trong $\mathbb{Z}/2$ dấu không quan trọng, nên tổng bằng $0$ khi và c
 Cho $E$ là một phân thớ hạng $k$ trên một không gian Hausdorff paracompact $X$, và cho $f \colon X \to \operatorname{Gr}_k$ là một ánh xạ phân loại. Với $1 \leq i \leq k$, **lớp Stiefel-Whitney** thứ $i$ của $E$ là $w_i(E) = f^* w_i(\gamma_k) \in H^i(X)$. Đặt $w_0(E) = 1$ và $w_i(E) = 0$ với $i > k$. *Lớp toàn phần* là $w(E) = 1 + w_1(E) + \cdots + w_k(E)$. Với $k = 0$, ta có $w(E) = 1$.
 :::
 
-Các lớp này được định nghĩa tốt, vì theo @thm:clsp-classification hai ánh xạ phân loại thì đồng luân với nhau. Các phân thớ đẳng cấu có cùng các ánh xạ phân loại, nên chúng có cùng các lớp. Nếu $X$ là hợp rời của các tập mở $X_\lambda$ và $E$ có hạng $k_\lambda$ trên $X_\lambda$, ta lấy các lớp trên từng $X_\lambda$, trong $H^*(X) = \prod_\lambda H^*(X_\lambda)$. Một **lớp đặc trưng** bậc $n$ với hệ số trong $\Lambda$, như trong Mục 1.5, gán cho mỗi phân thớ $E$ hạng $k$ trên một đáy tốt $X$ một lớp $c(E) \in H^n(X; \Lambda)$. Các phân thớ đẳng cấu phải có cùng một lớp, và $c(g^* E) = g^* c(E)$ phải đúng với mỗi ánh xạ $g$ giữa các đáy tốt. Theo phần 2 của @thm:swhc-axioms, mỗi $w_i$ là một lớp đặc trưng với hệ số trong $\mathbb{Z}/2$.
+Các lớp này được xác định tốt, vì theo @thm:clsp-classification hai ánh xạ phân loại thì đồng luân với nhau. Các phân thớ đẳng cấu có cùng các ánh xạ phân loại, nên chúng có cùng các lớp. Nếu $X$ là hợp rời của các tập mở $X_\lambda$ và $E$ có hạng $k_\lambda$ trên $X_\lambda$, ta lấy các lớp trên từng $X_\lambda$, trong $H^*(X) = \prod_\lambda H^*(X_\lambda)$. Một **lớp đặc trưng** bậc $n$ với hệ số trong $\Lambda$, như trong Mục 1.5, gán cho mỗi phân thớ $E$ hạng $k$ trên một đáy tốt $X$ một lớp $c(E) \in H^n(X; \Lambda)$. Các phân thớ đẳng cấu phải có cùng một lớp, và $c(g^* E) = g^* c(E)$ phải đúng với mỗi ánh xạ $g$ giữa các đáy tốt. Theo phần 2 của @thm:swhc-axioms, mỗi $w_i$ là một lớp đặc trưng với hệ số trong $\mathbb{Z}/2$.
 
 ::: proposition prop:swhc-relation (Hệ thức định nghĩa) {lean="none: Mathlib không có đối đồng điều kỳ dị hay tích cup"}
 Cho $E$ là một phân thớ hạng $k \geq 1$ trên một không gian Hausdorff paracompact $X$. Khi đó
@@ -104,7 +104,7 @@ Cho $E$ là một phân thớ hạng $k$ trên một không gian Hausdorff parac
 :::
 
 ::: proof
-Gần một điểm $x_0$, $m$ lát cắt đó cùng với $k - m$ lát cắt địa phương là hằng trong một tầm thường hóa tạo thành một khung tại $x_0$, do đó tạo thành một khung gần $x_0$. Trong khung này, không gian sinh bởi $m$ lát cắt là một không gian con tọa độ. Vậy các lát cắt sinh ra một phân thớ con $F \cong \varepsilon^m$. Với một mêtric (@prop:clsp-metric), $E \cong F^\perp \oplus \varepsilon^m$. Vậy $w(E) = w(F^\perp)$, và $F^\perp$ có hạng $k - m$.
+Gần một điểm $x_0$, ta thêm vào $m$ lát cắt đó $k - m$ lát cắt địa phương là hằng trong một tầm thường hóa, sao cho chúng cùng tạo thành một khung tại $x_0$, do đó tạo thành một khung gần $x_0$. Trong khung này, không gian sinh bởi $m$ lát cắt là một không gian con tọa độ. Vậy các lát cắt sinh ra một phân thớ con $F \cong \varepsilon^m$. Với một mêtric (@prop:clsp-metric), $E \cong F^\perp \oplus \varepsilon^m$. Vậy $w(E) = w(F^\perp)$, và $F^\perp$ có hạng $k - m$.
 :::
 
 ::: example ex:swhc-mobius (Dải Möbius) {lean="none: Mathlib không có các lớp Stiefel-Whitney"}

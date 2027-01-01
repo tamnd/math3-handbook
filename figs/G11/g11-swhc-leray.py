@@ -51,7 +51,7 @@ R, DX = 0.5, 1.28            # the radius of the small discs of (b), and the ste
 
 ALT = ("Two panels. On the left, a flat disc seen from the side, with short vertical segments above thirteen of its points: the "
        "fibres. The point e^0 is at the right end of the rim, the rest of the rim is the cell e^1 and the inside is the cell e^2. "
-       "One fibre, over a point b, is marked E_b. On the right, three small discs labelled U, V and W. U is a shaded ring whose "
+       "One fibre, over a point b, is marked E_b. Under the disc is the label X = D^2. On the right, three small discs labelled U, V and W. U is a shaded ring whose "
        "outer circle is solid and whose inner circle is dashed. V is a shaded disc with a dashed rim. W is a shaded ring with both "
        "circles dashed.")
 

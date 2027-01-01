@@ -1,12 +1,12 @@
 ---
 title: "Không gian xạ ảnh"
 source: content/G11-characteristic-classes/02-stiefel-whitney/05-swhc-projective.md
-source_hash: "743fa054"
+source_hash: "1e9d7e65"
 translator: agent
 reviewed_by: ""
 ---
 
-Sai khác một phân thớ đường tầm thường, phân thớ tiếp xúc của $\mathbb{R}P^n$ là một tổng các bản sao của phân thớ đường tự nhiên. Vậy các lớp của nó là các hệ số nhị thức modulo $2$. Mục này dùng chúng để trả lời ba câu hỏi: khi nào $\mathbb{R}P^n$ khả song, khi nào $\mathbb{R}^n$ có một phép nhân với phép chia, và $\mathbb{R}P^n$ dìm được vào những $\mathbb{R}^N$ nào. Trong mục này, $\gamma = \gamma^1_n$ là phân thớ tự nhiên trên $\mathbb{R}P^n$, và $a = w_1(\gamma)$ là phần tử sinh của $H^1(\mathbb{R}P^n)$, nên theo @thm:cup-projective ta có $H^*(\mathbb{R}P^n) = \mathbb{Z}/2[a] / (a^{n+1})$.
+Sai khác một phân thớ đường tầm thường, phân thớ tiếp xúc của $\mathbb{R}P^n$ là một tổng các bản sao của phân thớ đường tự nhiên. Vậy các lớp của nó là các hệ số nhị thức modulo $2$. Mục này dùng chúng để trả lời ba câu hỏi: khi nào $\mathbb{R}P^n$ khả song, khi nào $\mathbb{R}^n$ có một phép nhân cho phép chia được, và $\mathbb{R}P^n$ dìm được vào những $\mathbb{R}^N$ nào. Trong mục này, $\gamma = \gamma^1_n$ là phân thớ tự nhiên trên $\mathbb{R}P^n$, và $a = w_1(\gamma)$ là phần tử sinh của $H^1(\mathbb{R}P^n)$, nên theo @thm:cup-projective ta có $H^*(\mathbb{R}P^n) = \mathbb{Z}/2[a] / (a^{n+1})$.
 
 ## Phân thớ tiếp xúc
 
@@ -48,7 +48,7 @@ $$ (1 + a)^{n+1} = (1 + a^{2^r})^m = 1 + m \, a^{2^r} + \text{các số hạng b
 Nếu $m = 1$, biểu thức này là $1 + a^{n+1} = 1$. Nếu $m \geq 3$, thì $2^r < n + 1$, nên $a^{2^r} \neq 0$ và hệ số $m$ của nó là lẻ. Khi đó $w_{2^r}(T\mathbb{R}P^n) \neq 0$.
 :::
 
-Định lý này không nói gì về chiều ngược lại. Với $n = 1$, không gian $\mathbb{R}P^1$ là một đường tròn, và nó khả song.
+Mệnh đề này không nói gì về chiều ngược lại. Với $n = 1$, không gian $\mathbb{R}P^1$ là một đường tròn, và nó khả song.
 
 ::: proposition prop:swhc-division (Định lý Stiefel về đại số chia) {lean="none: Mathlib không có phân thớ tiếp xúc của không gian xạ ảnh thực và không có các lớp Stiefel-Whitney"}
 Cho $n \geq 1$, và cho $\mu \colon \mathbb{R}^n \times \mathbb{R}^n \to \mathbb{R}^n$ là song tuyến tính, với $\mu(x, y) \neq 0$ khi $x \neq 0$ và $y \neq 0$. Khi đó $n$ là một lũy thừa của $2$.
@@ -59,7 +59,7 @@ Phép nhân này không cần có tính kết hợp hay tính giao hoán, và n�
 ::: proof
 Với $n = 1$ không có gì để chứng minh, nên cho $n \geq 2$. Cho $e_1, \dots, e_n$ là cơ sở chính tắc. Ánh xạ tuyến tính $R(z) = \mu(z, e_1)$ là đơn ánh, nên nó khả nghịch. Đặt $v_i(x) = \mu(R^{-1}(x), e_i)$. Khi đó $v_1(x) = x$, mỗi $v_i$ là tuyến tính, và với $x \neq 0$ các vectơ $v_1(x), \dots, v_n(x)$ độc lập: một hệ thức $\sum_i c_i v_i(x) = \mu(R^{-1}(x), \sum_i c_i e_i) = 0$ buộc $\sum_i c_i e_i = 0$.
 
-Với $x \in S^{n-1}$ và $i \geq 2$, đặt $u_i(x) = v_i(x) - \langle v_i(x), x \rangle x$, một vectơ của $T_x S^{n-1} = x^\perp$. Các vectơ $x, u_2(x), \dots, u_n(x)$ độc lập, vì chúng nhận được từ $v_1(x), \dots, v_n(x)$ khi cộng thêm các bội của $x = v_1(x)$. Vậy $u_2(x), \dots, u_n(x)$ độc lập. Chúng liên tục theo $x$, và $u_i(-x) = -u_i(x)$. Như trong phần 1 của @prop:swhc-projective, $s_i(q(x)) = dq_x(u_i(x))$ là một trường vectơ liên tục được định nghĩa tốt trên $\mathbb{R}P^{n-1}$. Các trường $s_i$, gồm $n - 1$ trường, độc lập tại mỗi điểm, vì $dq_x$ là một đẳng cấu. Theo @cor:swhc-sections, $w(T\mathbb{R}P^{n-1}) = 1$. Vậy theo @prop:swhc-parallelizable, $n$ là một lũy thừa của $2$.
+Với $x \in S^{n-1}$ và $i \geq 2$, đặt $u_i(x) = v_i(x) - \langle v_i(x), x \rangle x$, một vectơ của $T_x S^{n-1} = x^\perp$. Các vectơ $x, u_2(x), \dots, u_n(x)$ độc lập, vì chúng nhận được từ $v_1(x), \dots, v_n(x)$ khi cộng thêm các bội của $x = v_1(x)$. Vậy $u_2(x), \dots, u_n(x)$ độc lập. Chúng liên tục theo $x$, và $u_i(-x) = -u_i(x)$. Như trong phần 1 của @prop:swhc-projective, $s_i(q(x)) = dq_x(u_i(x))$ là một trường vectơ liên tục được xác định tốt trên $\mathbb{R}P^{n-1}$. Các trường $s_i$, gồm $n - 1$ trường, độc lập tại mỗi điểm, vì $dq_x$ là một đẳng cấu. Theo @cor:swhc-sections, $w(T\mathbb{R}P^{n-1}) = 1$. Vậy theo @prop:swhc-parallelizable, $n$ là một lũy thừa của $2$.
 :::
 
 ## Phép dìm
