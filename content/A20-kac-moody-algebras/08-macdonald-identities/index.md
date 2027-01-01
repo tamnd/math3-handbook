@@ -2,7 +2,7 @@
 title: The Macdonald identities and Jacobi's triple product
 ---
 
-Euler's product $(1 - q)(1 - q^2)(1 - q^3)\cdots$ has almost no terms, and its cube has even fewer. In 1972 Macdonald found identities of this kind for every affine root system, and Kac then saw them as the denominator identities of the affine algebras. This chapter reads the denominator identity of Chapter 7 for the affine matrices. For $\widehat{\mathfrak{sl}}_2$ it gives Jacobi's triple product, and from it the identities of Euler, Jacobi and Gauss. For an algebra of type $X_\ell^{(1)}$ it gives the Macdonald identity, a formula for the power $\varphi(q)^{\dim \dot{\mathfrak{g}}}$, and the strange formula of Freudenthal.
+Euler's product $(1 - q)(1 - q^2)(1 - q^3)\cdots$ has almost no terms, and its cube has even fewer. In 1972 Macdonald found identities of this kind for every affine root system, and Kac then saw them as the denominator identities of the affine algebras. This chapter reads the denominator identity of Chapter 7 for the affine matrices. For $\widehat{\mathfrak{sl}}_2$ it gives Jacobi's triple product, and from it the identities of Euler, Jacobi and Gauss. For an algebra of type $X_\ell^{(1)}$ it gives the Macdonald identity, a formula for the power $\varphi(q)^{\dim \dot{\mathfrak{g}}}$, and the strange formula of Freudenthal and de Vries.
 
 ::: figure fig:macd-opening {fig=a20-macd-opening width=0.9}
 The coefficients of $q^n$ for $n \le 30$. (a) $\varphi(q) = \prod_{n \ge 1}(1 - q^n)$. Only $9$ coefficients are not $0$, and they are $\pm 1$. (b) $\varphi(q)^3$. Only $8$ coefficients are not $0$; they are $1, -3, 5, -7, 9, -11, 13, -15$ at $n = 0, 1, 3, 6, 10, 15, 21, 28$.

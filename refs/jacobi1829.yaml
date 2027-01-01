@@ -8,4 +8,4 @@ year: 1829
 doi: 10.1017/cbo9781139344081
 url: https://archive.org/details/fundamentanovat00jacogoog
 open: true
-note: In Latin. Jacobi's book on the inverse functions of the elliptic integrals, their transformations and their expansions in theta series. The DOI is that of the reissue by Cambridge University Press in 2012.
+note: In Latin. Jacobi's book on the inverse functions of the elliptic integrals, their transformations and their expansions in theta series. The DOI is that of the reissue by Cambridge University Press in 2012. Opened at archive.org, in the scan of the 1829 edition; page 180, section 64, states the triple product in the form (1 - 2q cos 2x + q^2)(1 - 2q^3 cos 2x + q^6)... = (1 - 2q cos 2x + 2q^4 cos 4x - ...)/((1 - q^2)(1 - q^4)...), which the preceding section had proved, and proves it again by another way.

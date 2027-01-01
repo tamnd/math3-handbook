@@ -6,7 +6,7 @@ Put powers of one variable $q$ in the place of $u$ and $v$. The triple product t
 
 ## Substitutions
 
-Each substitution below sends $u$ and $v$ to series without a constant term. Such a substitution is a ring homomorphism, and it commutes with the infinite product of @eq:macd-triple.
+Each substitution below, except one in the proof of @cor:macd-jacobi, sends $u$ and $v$ to series without a constant term. Such a substitution is a ring homomorphism, and it commutes with the infinite product of @eq:macd-triple.
 
 ::: lemma lem:macd-substitution (Substitution) {lean="none: planned for Math3/A20/Ch08Macdonald.lean, which is not written yet"}
 Let $S$ be a commutative ring and let $a, b \in qS[\![q]\!]$. For $f = \sum c_{ij} u^i v^j$ in $\mathbb{Z}[\![u, v]\!]$ put
