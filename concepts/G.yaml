@@ -16316,3 +16316,103 @@
   home: G10/01-higher-homotopy-groups/06-hhgp-loops
   prerequisites: [reduced-suspension, homotopy-group-of-space]
   mathlib: none
+- id: hurewicz-fibration
+  term:
+    en: Hurewicz fibration
+    vi: thớ hóa Hurewicz
+  forms:
+    en: [Hurewicz fibrations]
+    vi: [các thớ hóa Hurewicz]
+  home: G10/02-fibrations/02-fibr-fibrations
+  prerequisites: [homotopy, covering-space]
+  mathlib: none
+- id: serre-fibration
+  term:
+    en: Serre fibration
+    vi: thớ hóa Serre
+  forms:
+    en: [Serre fibrations]
+    vi: [các thớ hóa Serre]
+  home: G10/02-fibrations/02-fibr-fibrations
+  prerequisites: [hurewicz-fibration, cw-complex]
+  mathlib: none
+- id: fibre-bundle
+  term:
+    en: fibre bundle
+    vi: phân thớ
+  forms:
+    en: [fibre bundles]
+    vi: [các phân thớ]
+  home: G10/02-fibrations/02-fibr-fibrations
+  prerequisites: [product-topology, covering-space]
+  mathlib: FiberBundle
+- id: hopf-fibration
+  term:
+    en: Hopf fibration
+    vi: phân thớ Hopf
+  forms:
+    en: [Hopf fibrations, Hopf bundle, Hopf bundles]
+    vi: [các phân thớ Hopf]
+  home: G10/02-fibrations/04-fibr-hopf
+  prerequisites: [fibre-bundle, complex-projective-space, hopf-map]
+  mathlib: none
+- id: homotopy-fibre
+  term:
+    en: homotopy fibre
+    vi: thớ đồng luân
+  forms:
+    en: [homotopy fibres]
+    vi: [các thớ đồng luân]
+  home: G10/02-fibrations/05-fibr-replacement
+  prerequisites: [hurewicz-fibration, compact-open-topology, homotopy-equivalence]
+  mathlib: none
+- id: fibre-homotopy-equivalence
+  term:
+    en: fibre homotopy equivalence
+    vi: tương đương đồng luân theo thớ
+  forms:
+    en: [fibre homotopy equivalences, fibre homotopy equivalent]
+    vi: [các tương đương đồng luân theo thớ]
+  home: G10/02-fibrations/06-fibr-transport
+  prerequisites: [hurewicz-fibration, homotopy-equivalence]
+  mathlib: none
+- id: cofibration
+  term:
+    en: cofibration
+    vi: đối thớ hóa
+  forms:
+    en: [cofibrations]
+    vi: [các đối thớ hóa]
+  home: G10/02-fibrations/07-fibr-cofibration
+  prerequisites: [homotopy-extension-property, mapping-cylinder]
+  mathlib: none
+- id: mapping-cone
+  term:
+    en: mapping cone
+    vi: nón ánh xạ
+  forms:
+    en: [mapping cones]
+    vi: [các nón ánh xạ]
+  home: G10/02-fibrations/07-fibr-cofibration
+  prerequisites: [reduced-suspension, quotient-topology]
+  mathlib: none
+- id: puppe-sequence
+  term:
+    en: Puppe sequence
+    vi: dãy Puppe
+  forms:
+    en: [Puppe sequences]
+    vi: [các dãy Puppe]
+  home: G10/02-fibrations/07-fibr-cofibration
+  prerequisites: [mapping-cone, reduced-suspension, exact-sequence]
+  mathlib: none
+- id: principal-fibration
+  term:
+    en: principal fibration
+    vi: thớ hóa chính
+  forms:
+    en: [principal fibrations]
+    vi: [các thớ hóa chính]
+  home: G10/02-fibrations/08-fibr-fibre-sequence
+  prerequisites: [homotopy-fibre, loop-space]
+  mathlib: none
