@@ -1,0 +1,9 @@
+title: "Hàm Lyapunov và nguyên lý LaSalle"
+budget: 46
+concepts: [global-asymptotic-stability, radially-unbounded-function, comparison-function, barbalat-lemma, exponential-stability, converse-lyapunov-theorem, input-to-state-stability, control-lyapunov-function, small-control-property, sontag-formula, backstepping, brockett-condition, nagumo-theorem, control-barrier-function]
+figures: [c24-lyct-swing-up, c24-lyct-not-proper, c24-lyct-iss, c24-lyct-universal, c24-lyct-brockett, c24-lyct-filter]
+sources: [sontag1998, sontag1989, sontag2008, sontagwang1995, artstein1983, brockett1983, ames2017, ames2019, astromfuruta2000, massera1956, kurzweil1963, farkaswegner2016, lasalle1960, coron2007]
+source: content/C24-control-theory/05-lyapunov-control/chapter.yaml
+source_hash: "ee8e2c33"
+translator: agent
+reviewed_by: ""
