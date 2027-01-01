@@ -9298,10 +9298,10 @@
 - id: congruence-distributive-variety
   term:
     en: congruence distributive variety
-    vi: đa tạp phân phối tương đẳng
+    vi: đa tạp có tương đẳng phân phối
   forms:
     en: [congruence distributive varieties, congruence distributive]
-    vi: [các đa tạp phân phối tương đẳng]
+    vi: [các đa tạp có tương đẳng phân phối, có tương đẳng phân phối]
   home: A14/09-congruence-distributivity-jonsson/02-jns-cd-varieties
   prerequisites: [variety-of-algebras, congruence-lattice]
 - id: majority-term

@@ -1,0 +1,4 @@
+# The labels of figs/A14/a14-jns-opening.py in Vietnamese.
+'trivial variety': 'đa tạp tầm thường'
+alt:
+  a14-jns-opening: "Một biểu đồ Hasse của bốn đa tạp. Ở dưới cùng là đa tạp tầm thường. Bên trên nó là V(2), đa tạp các dàn phân phối. Bên trên V(2), đặt cạnh nhau, là V(M3) ở bên trái và V(N5) ở bên phải. Các đường nét đứt đi lên từ cả hai đa tạp này đến các đa tạp dàn lớn hơn."

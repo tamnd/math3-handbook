@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-jns-ultrafilter.py in Vietnamese.
+alt:
+  a14-jns-ultrafilter: "Tám tập con của {1, 2, 3} được xếp thành một hình lập phương: tập rỗng ở dưới cùng, ba tập một phần tử ở trên nó, ba tập hai phần tử ở trên chúng, và {1, 2, 3} ở trên cùng. Một vùng tô bóng phủ sáu tập giao {1, 2} khác rỗng; vùng này không chứa tập rỗng và {3}. Bốn tập chứa 1 và các đường nối giữa chúng được vẽ đậm."

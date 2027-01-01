@@ -1,0 +1,9 @@
+title: "Các đa tạp có tương đẳng phân phối và bổ đề Jónsson"
+budget: 30
+concepts: [congruence-distributive-variety, jonsson-terms, majority-term, jonsson-lemma, arithmetical-variety, pixley-term, near-unanimity-term, baker-pixley-theorem, primal-algebra, discriminator-term]
+figures: [a14-jns-opening, a14-jns-jonsson-chain, a14-jns-ultrafilter, a14-jns-hs, a14-jns-crt, a14-jns-interpolation, a14-jns-hierarchy]
+sources: [burrissankappanavar1981, jonsson1967, pixley1963, pixley1971, bakerpixley1975, baker1977, kearneskiss2013, bartokozik2014, mathlib2026]
+source: content/A14-lattices-universal-algebra/09-congruence-distributivity-jonsson/chapter.yaml
+source_hash: "199fd29b"
+translator: agent
+reviewed_by: ""

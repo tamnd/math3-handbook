@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-jns-jonsson-chain.py in Vietnamese.
+alt:
+  a14-jns-jonsson-chain: "Hai hàng, mỗi hàng năm điểm, được đánh số từ 0 đến 4. Hàng trên là t_i(a, a, c) và hàng dưới là t_i(a, c, c). Các đường thẳng đứng được đánh dấu rho nối hai điểm có cùng số. Các đường kép nối các điểm trên 0 và 1, và 2 và 3, và các điểm dưới 1 và 2, và 3 và 4. Điểm trên 0 là a và điểm trên 4 là c."
