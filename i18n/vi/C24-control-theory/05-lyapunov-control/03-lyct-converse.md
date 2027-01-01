@@ -93,7 +93,7 @@ $$ |x(t)| \le \sqrt{\ell / c_1} = \sqrt{c_2/c_1} \, R = \frac{c_4}{\vartheta c_3
 Điều kiện xuất phát không phụ thuộc vào $\vartheta$, và mỗi $\vartheta < 1$ gần $1$ đều được phép. Cho $\vartheta \to 1$ ta được @eq:lyct-ultimate.
 :::
 
-Với thanh của @ex:lyct-converse-pendulum, $c_3 / c_4 = 1/(4 + 2\sqrt 2) \approx 0.146$. Vậy mỗi sai số của mô hình với $|g(t, x)| \le 0.14 |x|$ gần vị trí thẳng đứng hướng lên vẫn để luật điều khiển $u = 2\theta + 2\theta'$ có tác dụng, với một tốc độ mũ. Một sai số không bằng $0$ tại $0$, chẳng hạn một lực đẩy hằng có độ lớn $\delta$, về lâu dài để thanh ở cách đỉnh không quá khoảng $(c_4/c_3) \sqrt{c_2/c_1} \, \delta = (8 + 6\sqrt 2) \delta \approx 16.5 \, \delta$. Các hằng số của một hàm $V$ toàn phương thường còn xa mới tốt nhất có thể; mệnh đề cho một sự bảo đảm, không phải một ước lượng.
+Với thanh của @ex:lyct-converse-pendulum, $c_3 / c_4 = 1/(4 + 2\sqrt 2) \approx 0.146$. Vậy mỗi sai số của mô hình với $|g(t, x)| \le 0.14 |x|$ gần vị trí thẳng đứng hướng lên vẫn để luật điều khiển $u = 2\theta + 2\theta'$ có tác dụng, với một tốc độ mũ. Một sai số khác $0$ tại $0$, chẳng hạn một lực đẩy hằng có độ lớn $\delta$, về lâu dài để thanh ở cách đỉnh không quá khoảng $(c_4/c_3) \sqrt{c_2/c_1} \, \delta = (8 + 6\sqrt 2) \delta \approx 16.5 \, \delta$. Các hằng số của một hàm $V$ toàn phương thường còn xa mới tốt nhất có thể; mệnh đề cho một sự bảo đảm, không phải một ước lượng.
 
 ## Khi phần tuyến tính bằng 0
 
