@@ -107,7 +107,7 @@ The corollary says that $\pi_3(S^2) \cong \pi_3(S^3)$, with $\iota_3 \mapsto \et
 A product $E = B \times F$ is a fibre bundle, and its sequence splits into short exact sequences $0 \to \pi_n(F) \to \pi_n(B \times F) \to \pi_n(B) \to 0$, with $\partial = 0$. This agrees with @prop:hhgp-product. The Hopf bundle is not a product, since its $\partial \colon \pi_2(S^2) \to \pi_1(S^1)$ is not zero.
 
 ::: check chk:fibr-long-exact
-1. Let $p \colon E \to B$ be a Serre fibration with $E$ contractible. Show that $\partial \colon \pi_n(B, b_0) \to \pi_{n-1}(F, x_0)$ is a bijection for $n \ge 1$.
+1. Let $p \colon E \to B$ be a Serre fibration with $E$ contractible. Show that $\partial \colon \pi_n(B, b_0) \to \pi_{n-1}(F, x_0)$ is an isomorphism for $n \ge 2$ and onto for $n = 1$.
 2. In @ex:fibr-les-covering compute $\partial [\omega^2]$, where $\omega^2(t) = e^{4 \pi i t}$.
 3. Show that $\pi_2(S^3 \times S^1)$ is trivial, with the sequence of the projection $S^3 \times S^1 \to S^1$.
 :::
