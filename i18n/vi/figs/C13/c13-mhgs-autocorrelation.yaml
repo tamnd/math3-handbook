@@ -1,0 +1,3 @@
+# The labels of figs/C13/c13-mhgs-autocorrelation.py in Vietnamese.
+alt:
+  c13-mhgs-autocorrelation: "Tự tương quan theo độ trễ từ 0 đến 20, tất cả đều bắt đầu tại 1 ở độ trễ 0. Các chấm đặc của xích Gibbs nằm trên một đường giảm chậm, vẫn còn khoảng 0.12 ở độ trễ 10. Các chấm rỗng của bộ lấy mẫu lát cắt chính xác nằm trên một đường giảm nhanh, khoảng 0.13 ở độ trễ 3 và gần 0 từ độ trễ 7 trở đi. Các hình tam giác của bộ lấy mẫu lát cắt có bước mở rộng dần nằm cao hơn các chấm rỗng một chút, khoảng 0.22 ở độ trễ 3."

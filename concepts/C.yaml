@@ -9621,6 +9621,116 @@
   home: C13/06-general-state-chains/08-gssc-doeblin
   prerequisites: [minorization-condition, total-variation-distance]
   mathlib: none
+- id: proposal-kernel
+  term:
+    en: proposal kernel
+    vi: hạch đề xuất
+  forms:
+    en: [proposal kernels]
+    vi: [các hạch đề xuất]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [markov-kernel]
+  mathlib: none
+- id: acceptance-probability
+  term:
+    en: acceptance probability
+    vi: xác suất chấp nhận
+  forms:
+    en: [acceptance probabilities]
+    vi: [các xác suất chấp nhận]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [proposal-kernel]
+  mathlib: none
+- id: metropolis-hastings-chain
+  term:
+    en: Metropolis-Hastings chain
+    vi: xích Metropolis-Hastings
+  forms:
+    en: [Metropolis-Hastings chains, Metropolis-Hastings kernel, Metropolis-Hastings algorithm]
+    vi: [hạch Metropolis-Hastings, thuật toán Metropolis-Hastings]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [proposal-kernel, acceptance-probability, invariant-measure-kernel]
+  mathlib: none
+- id: random-walk-metropolis
+  term:
+    en: random walk Metropolis
+    vi: Metropolis bước ngẫu nhiên
+  forms:
+    en: [random walk Metropolis chain]
+    vi: [xích Metropolis bước ngẫu nhiên]
+  home: C13/07-metropolis-hastings-gibbs/03-mhgs-proposals
+  prerequisites: [metropolis-hastings-chain]
+  mathlib: none
+- id: independence-sampler
+  term:
+    en: independence sampler
+    vi: bộ lấy mẫu độc lập
+  forms:
+    en: [independence samplers]
+    vi: [các bộ lấy mẫu độc lập]
+  home: C13/07-metropolis-hastings-gibbs/03-mhgs-proposals
+  prerequisites: [metropolis-hastings-chain]
+  mathlib: none
+- id: gibbs-sampler
+  term:
+    en: Gibbs sampler
+    vi: bộ lấy mẫu Gibbs
+  forms:
+    en: [Gibbs samplers, Gibbs sampling]
+    vi: [các bộ lấy mẫu Gibbs, lấy mẫu Gibbs]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [conditional-density, markov-kernel]
+  mathlib: none
+- id: systematic-scan-gibbs
+  term:
+    en: systematic scan
+    vi: quét tuần tự
+  forms:
+    en: [systematic scan Gibbs sampler]
+    vi: [bộ lấy mẫu Gibbs quét tuần tự]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: random-scan-gibbs
+  term:
+    en: random scan
+    vi: quét ngẫu nhiên
+  forms:
+    en: [random scan Gibbs sampler]
+    vi: [bộ lấy mẫu Gibbs quét ngẫu nhiên]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: data-augmentation
+  term:
+    en: data augmentation
+    vi: bổ sung dữ liệu
+  forms:
+    en: [data augmentation algorithm, two-block Gibbs sampler]
+    vi: [thuật toán bổ sung dữ liệu]
+  home: C13/07-metropolis-hastings-gibbs/05-mhgs-data-augmentation
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: slice-sampler
+  term:
+    en: slice sampler
+    vi: bộ lấy mẫu lát cắt
+  forms:
+    en: [slice samplers, slice sampling]
+    vi: [các bộ lấy mẫu lát cắt, lấy mẫu lát cắt]
+  home: C13/07-metropolis-hastings-gibbs/06-mhgs-slice
+  prerequisites: [data-augmentation]
+  mathlib: none
+- id: peskun-order
+  term:
+    en: Peskun order
+    vi: thứ tự Peskun
+  forms:
+    en: [Peskun ordering]
+    vi: []
+  home: C13/07-metropolis-hastings-gibbs/07-mhgs-peskun
+  prerequisites: [markov-kernel, markov-chain-clt]
+  mathlib: none
 - id: strategic-game
   term:
     en: game in strategic form
@@ -10724,4 +10834,145 @@
     vi: []
   home: C24/04-stabilization/07-stbz-nonlinear
   prerequisites: [integral-control, stabilizability, hautus-test]
+  mathlib: none
+# C24 Control Theory, Chapter 5 Lyapunov functions and LaSalle's principle
+- id: global-asymptotic-stability
+  term:
+    en: global asymptotic stability
+    vi: tính ổn định tiệm cận toàn cục
+  forms:
+    en: [globally asymptotically stable]
+    vi: [ổn định tiệm cận toàn cục]
+  home: C24/05-lyapunov-control/02-lyct-global
+  prerequisites: [asymptotically-stable, basin-of-attraction]
+  mathlib: none
+- id: radially-unbounded-function
+  term:
+    en: radially unbounded function
+    vi: hàm không bị chặn theo bán kính
+  forms:
+    en: [radially unbounded]
+    vi: [không bị chặn theo bán kính]
+  home: C24/05-lyapunov-control/02-lyct-global
+  prerequisites: [lyapunov-function, continuous-function]
+  mathlib: none
+- id: comparison-function
+  term:
+    en: comparison function
+    vi: hàm so sánh
+  forms:
+    en: [comparison functions]
+    vi: [các hàm so sánh]
+  home: C24/05-lyapunov-control/02-lyct-global
+  prerequisites: [continuous-function]
+  mathlib: none
+- id: barbalat-lemma
+  term:
+    en: Barbalat's lemma
+    vi: bổ đề Barbalat
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/02-lyct-global
+  prerequisites: [uniform-continuity, improper-integral]
+  mathlib: none
+- id: exponential-stability
+  term:
+    en: exponential stability
+    vi: tính ổn định mũ
+  forms:
+    en: [exponentially stable]
+    vi: [ổn định mũ]
+  home: C24/05-lyapunov-control/03-lyct-converse
+  prerequisites: [asymptotically-stable]
+  mathlib: none
+- id: converse-lyapunov-theorem
+  term:
+    en: converse Lyapunov theorem
+    vi: định lý Lyapunov đảo
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/03-lyct-converse
+  prerequisites: [exponential-stability, lyapunov-function, lyapunov-equation]
+  mathlib: none
+- id: input-to-state-stability
+  term:
+    en: input-to-state stability
+    vi: tính ổn định từ đầu vào tới trạng thái
+  forms:
+    en: [input-to-state stable]
+    vi: [ổn định từ đầu vào tới trạng thái]
+  home: C24/05-lyapunov-control/04-lyct-iss
+  prerequisites: [global-asymptotic-stability, comparison-function, admissible-control, caratheodory-solution]
+  mathlib: none
+- id: control-lyapunov-function
+  term:
+    en: control Lyapunov function
+    vi: hàm Lyapunov điều khiển
+  forms:
+    en: [control Lyapunov functions]
+    vi: [các hàm Lyapunov điều khiển]
+  home: C24/05-lyapunov-control/05-lyct-clf
+  prerequisites: [radially-unbounded-function, global-asymptotic-stability, state-feedback]
+  mathlib: none
+- id: small-control-property
+  term:
+    en: small control property
+    vi: tính chất điều khiển nhỏ
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/05-lyct-clf
+  prerequisites: [control-lyapunov-function]
+  mathlib: none
+- id: sontag-formula
+  term:
+    en: Sontag's formula
+    vi: công thức Sontag
+  forms:
+    en: [universal formula]
+    vi: [công thức phổ dụng]
+  home: C24/05-lyapunov-control/05-lyct-clf
+  prerequisites: [control-lyapunov-function, small-control-property, closed-loop-system]
+  mathlib: none
+- id: backstepping
+  term:
+    en: backstepping
+    vi: phương pháp cuốn chiếu
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/06-lyct-backstepping
+  prerequisites: [control-lyapunov-function, global-asymptotic-stability, state-feedback]
+  mathlib: none
+- id: brockett-condition
+  term:
+    en: Brockett's condition
+    vi: điều kiện Brockett
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/07-lyct-brockett
+  prerequisites: [asymptotically-stable, closed-loop-system, locally-lipschitz]
+  mathlib: none
+- id: nagumo-theorem
+  term:
+    en: Nagumo's theorem
+    vi: định lý Nagumo
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/08-lyct-safety
+  prerequisites: [invariant-set, locally-lipschitz]
+  mathlib: none
+- id: control-barrier-function
+  term:
+    en: control barrier function
+    vi: hàm chắn điều khiển
+  forms:
+    en: [control barrier functions, safety filter]
+    vi: [bộ lọc an toàn]
+  home: C24/05-lyapunov-control/08-lyct-safety
+  prerequisites: [nagumo-theorem, convex-projection, state-feedback]
   mathlib: none

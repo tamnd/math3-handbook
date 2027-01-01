@@ -39,7 +39,7 @@ Let the infectious time be the constant $c > 0$. In @def:epst-standard, draw an 
 1. Show that a person $i \le n$ is infected if and only if a path of arrows leads to it from one of the $m$ first persons.
 2. Show that the arrows are present independently, each with the probability $p = 1 - e^{-\lambda c/n}$. Conclude that $T$ has the law of the final size of the Reed-Frost model of @def:brp-reed-frost, with $m$ persons in generation 0 and $T$ counted without them.
 3. Call the persons at the distance $g$ in the graph of arrows from the first persons the layer $g$. Show that the sizes of the layers have the law of the sizes of the Reed-Frost generations.
-4. The person who infects $i$ is the one that reaches $i$ first in time. Give an example in which $i$ is in the layer 1, but the person who infects $i$ is in the layer 1 too. So the chain of infections in time is not the Reed-Frost chain.
+4. The person who infects $i$ is the one that reaches $i$ first in time. Give an example in which $i$ and the person who infects $i$ are both in the layer 1. So the chain of infections in time is not the Reed-Frost chain.
 :::
 
 ::: exercise exr:epst-latent {level=2}

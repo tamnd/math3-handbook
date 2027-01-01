@@ -21,7 +21,7 @@ We write $x_n(t) = X_n(t)/n$, and
 $$ b^{(n)}(x) = \sum_{\ell \in L} \ell \, \beta^{(n)}_\ell(x) , \qquad c_L = \max_{\ell \in L} |\ell|^2 . $$
 :::
 
-Some letters get new meanings here. In @sec:epst-sellke, $L$ was the law of the infectious time. From here on $L$ is a set of jumps, and in part 2 of @thm:epst-kurtz and its proof it also names a Lipschitz constant. $E_n$ is a set of states, $Q$ is a Q-matrix, $F$ is a finite set of states, and $D$ is a set of points. $\Delta_n(t)$ is a distance at the time $t$, not the supremum $\Delta_n$ of @sec:epst-final-size-clt.
+Some letters get new meanings here. In @sec:epst-sellke, $L$ was the law of the infectious time. From here on $L$ is a set of jumps, and in part 2 of @thm:epst-kurtz and its proof it also names a Lipschitz constant. $b^{(n)}$ and its limit $b$ are functions, while in the proof of @thm:epst-threshold $b$ was a number below $z$. $E_n$ is a set of states, $Q$ is a Q-matrix, $F$ is a finite set of states, and $D$ is a set of points. $\Delta_n(t)$ is a distance at the time $t$, not the supremum $\Delta_n$ of @sec:epst-final-size-clt.
 
 The rates are defined only on the states of the chain. The condition on $E_n$ says what happens at its border: no jump leads out of $E_n$. The rates may depend on $n$. For the SIR chain, $d = 2$, $L = \{(-1, 1), (0, -1)\}$, and
 $$ E_n = \{ (S, I) \in \mathbb{Z}^2 : S, I \ge 0, \ S + I \le n + m \} , \qquad \beta_{(-1, 1)}(s, i) = \lambda s i , \quad \beta_{(0, -1)}(s, i) = i . $$

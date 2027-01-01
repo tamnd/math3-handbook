@@ -8645,6 +8645,9 @@ Terms that the plan homes, by chapter:
 | 4 | active and careful people; exposure; infection fatality ratio; disease-induced herd immunity level | người năng động và người thận trọng; mức phơi nhiễm; tỉ lệ tử vong trên số người nhiễm; mức miễn dịch cộng đồng do dịch bệnh tạo ra |
 | 5 | Sellke construction; standard stochastic epidemic; major outbreak; threshold theorem for epidemics | cách dựng Sellke; mô hình dịch bệnh ngẫu nhiên chuẩn; đợt bùng phát lớn; định lý ngưỡng cho dịch bệnh |
 | 5 | density-dependent Markov chain; SIS model; critical community size | xích Markov phụ thuộc mật độ; mô hình SIS; cỡ cộng đồng tới hạn |
+| 5 | bounded in probability; personal threshold; pressure of infection (the force of infection added up in the construction of Sellke) | bị chặn theo xác suất, as in 5.41; ngưỡng của một người; áp lực |
+| 5 | the infection dies out; time to extinction (of the SIS chain); fade-out | sự lây nhiễm biến mất; thời gian đến khi sự lây nhiễm biến mất; sự biến mất tạm thời. Tuyệt chủng stays for the branching process |
+| 5 | infectious time; latent time; layer; run (of a simulation); staircase | thời gian lây nhiễm; thời gian tiềm ẩn; tầng; lần chạy; bậc thang |
 | 6 | friendship paradox; transmissibility along an edge; SIR model on a network | nghịch lý tình bạn; xác suất truyền bệnh qua một cạnh; mô hình SIR trên mạng |
 | 6 | edge-based epidemic equation; SIS model on a graph; acquaintance vaccination | phương trình dịch bệnh theo cạnh; mô hình SIS trên đồ thị; tiêm chủng cho người quen |
 | 7 | Hardy-Weinberg law; linkage disequilibrium; mean fitness; heterozygote advantage; mutation-selection balance | định luật Hardy-Weinberg; mất cân bằng liên kết; độ thích nghi trung bình; ưu thế của thể dị hợp; cân bằng đột biến và chọn lọc |
@@ -8912,7 +8915,7 @@ Words that need a choice:
 | core; quotient (of a partition) | lõi; thương |
 | type (of a p-group); cotype | kiểu; kiểu của thương |
 | ballot; candidate; vote | cuộc bầu cử; ứng cử viên; phiếu |
-| tournament (of players) | vòng đấu |
+| tournament (of players) | giải đấu, as in D1 and D2 |
 | plane partition in a box | phân hoạch phẳng trong hộp |
 | proper colouring; acyclic orientation; sink | cách tô màu đúng; định hướng không chu trình; đỉnh chìm |
 | saturated chain | xích bão hòa |
@@ -9088,6 +9091,30 @@ Terms that the plan homes, by chapter:
 | 12 | split torus; anisotropic torus; Weil restriction | xuyến chẻ ra; xuyến phi đẳng hướng; phép hạn chế Weil |
 | 12 | split reductive group; quasi-split group; star action of Galois | nhóm reductive chẻ ra; nhóm tựa chẻ ra; tác động sao của Galois |
 | 12 | Lang's theorem; Langlands dual group; L-group | định lý Lang; nhóm đối ngẫu Langlands; nhóm L |
+
+A11 Chapter 1 chose these words in the translation and the second reading. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| augmentation ideal | iđêan bổ sung |
+| comorphism (of Frobenius) | đối cấu xạ |
+| relative Frobenius | cấu xạ Frobenius tương đối |
+| dual numbers; the ring k[ε] | các số đối ngẫu; vành các số đối ngẫu |
+| fat point | điểm béo |
+| derivation; derivation into k_e | phép suy dẫn, as in A9; G7 calls a derivation at a point phép đạo hàm tại điểm đó, and the text says so once |
+| respects (a map, a structure) | tương thích với |
+| preserves | bảo toàn |
+| factorial ring | miền phân tích duy nhất |
+| evaluation | phép lấy giá trị |
+| antipode | ánh xạ đối cực |
+| pullback; fibre | phép kéo lùi; thớ |
+| affine algebraic group (of points) | nhóm đại số afin |
+| reduced subgroup scheme | lược đồ nhóm con rút gọn |
+| as groups; as algebras | với tư cách nhóm; với tư cách đại số |
+| write X for Y | ký hiệu Y là X, or viết X để chỉ Y |
+| occurs (every value occurs) | đạt được |
+| Conventions (heading); What comes next (last section) | Quy ước; Tiếp theo là gì |
+| plan of the proof | kế hoạch chứng minh |
 
 ### 5.75 Homotopy theory (G10)
 

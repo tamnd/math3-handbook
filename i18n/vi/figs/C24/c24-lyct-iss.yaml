@@ -1,0 +1,4 @@
+# The labels of figs/C24/c24-lyct-iss.py in Vietnamese.
+alt:
+  c24-lyct-iss: "Các trục với thời gian t từ 0 tới 10 theo chiều ngang và các giá trị từ 0 tới 3 theo chiều đứng. Trạng thái xuất phát tại 2 và giảm nhanh. Giữa t = 3 và t = 6 một đầu vào chấm chấm có độ cao 0.5 được bật, và trạng thái tăng lên khoảng 0.8; sau t = 6 nó giảm về 0. Một cận nét đứt xuất phát gần 2.8, giảm, nhảy lên thêm 1.41 tại t = 3 và sau đó luôn ở trên 1.4."
+'bound': 'cận'
