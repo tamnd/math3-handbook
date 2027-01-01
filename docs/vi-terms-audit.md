@@ -8562,7 +8562,8 @@ Words that need a choice:
 | consumer; resource; break-even level | loài tiêu thụ; tài nguyên; mức hòa vốn. Người tiêu dùng of C21 is not used |
 | age class; stage; survival rate; fertility | lớp tuổi; giai đoạn; tỉ lệ sống sót; độ mắn đẻ |
 | elasticity; sensitivity | độ co giãn; độ nhạy |
-| susceptible; infectious; removed; infected | nhạy cảm; đang lây nhiễm; đã loại khỏi quá trình lây; đã nhiễm. The letters S, I and R stay |
+| susceptible; susceptibility; infectious; removed | dễ nhiễm, as in P4; độ dễ nhiễm; đang lây nhiễm; đã loại khỏi quá trình lây. The letters S, I and R stay. Độ nhạy is the sensitivity of Chapter 3 |
+| infected | đang nhiễm for a person in the class I now, as in P4; đã nhiễm for a person who caught the infection at some time |
 | infection; transmission; contact | sự lây nhiễm; sự truyền bệnh; tiếp xúc |
 | epidemic; endemic; outbreak | dịch bệnh; lưu hành địa phương; đợt bùng phát. Bùng nổ stays for blow-up |
 | herd immunity; vaccination | miễn dịch cộng đồng; tiêm chủng |
@@ -8626,6 +8627,8 @@ Terms that the plan homes, by chapter:
 | 3 | spectral abscissa; Metzler matrix; force of selection; stochastic growth rate; seed bank; dormancy of seeds | hoành độ phổ; ma trận Metzler; lực chọn lọc; tốc độ tăng trưởng ngẫu nhiên; ngân hàng hạt; sự ngủ nghỉ của hạt |
 | 4 | final size equation; herd immunity threshold; generation interval; age-of-infection model | phương trình quy mô cuối cùng; ngưỡng miễn dịch cộng đồng; khoảng thế hệ; mô hình theo tuổi lây nhiễm |
 | 4 | endemic equilibrium; next-generation matrix; epidemic overshoot | điểm cân bằng lưu hành; ma trận thế hệ kế tiếp; sự vượt ngưỡng của dịch bệnh |
+| 4 | force of infection; the force added up over the time; incidence; coverage; efficacy; supersolution | lực lây nhiễm; lực lây nhiễm cộng dồn theo thời gian; tốc độ mới mắc; độ bao phủ tiêm chủng; hiệu lực; nghiệm trên, written "nếu $y$ là một nghiệm trên thì", since "mọi nghiệm trên $y$" reads as "on $y$" |
+| 4 | active and careful people; exposure; infection fatality ratio; disease-induced herd immunity level | người năng động và người thận trọng; mức phơi nhiễm; tỉ lệ tử vong trên số người nhiễm; mức miễn dịch cộng đồng do dịch bệnh tạo ra |
 | 5 | Sellke construction; standard stochastic epidemic; major outbreak; threshold theorem for epidemics | cách dựng Sellke; mô hình dịch bệnh ngẫu nhiên chuẩn; đợt bùng phát lớn; định lý ngưỡng cho dịch bệnh |
 | 5 | density-dependent Markov chain; SIS model; critical community size | xích Markov phụ thuộc mật độ; mô hình SIS; cỡ cộng đồng tới hạn |
 | 6 | friendship paradox; transmissibility along an edge; SIR model on a network | nghịch lý tình bạn; xác suất truyền bệnh qua một cạnh; mô hình SIR trên mạng |

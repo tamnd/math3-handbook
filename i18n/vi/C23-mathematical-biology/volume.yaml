@@ -9,7 +9,8 @@ chapters:
   - 01-single-population
   - 02-competing-species
   - 03-structured-populations
+  - 04-sir-model
 source: content/C23-mathematical-biology/volume.yaml
-source_hash: "aa212313"
+source_hash: "3ff89fcf"
 translator: agent
 reviewed_by: ""

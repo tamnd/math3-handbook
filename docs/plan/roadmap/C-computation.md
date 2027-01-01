@@ -26,7 +26,7 @@ Shelf C holds the mathematics that computes and the mathematics of the sciences:
 | C21 | Game Theory | graduate | | C4, P3 | 400 |
 | C22 | Mathematical Finance | graduate | | P6, C4 | 450 |
 | C23 | Mathematical Biology | graduate | | N9, N10, P4 | 450 |
-| C24 | Control Theory | graduate | | N10, C4, P4 | 454 |
+| C24 | Control Theory | graduate | | N10, C4, P4 | 458 |
 | C16 | Quantum Field Theory | research | | C19, G11, G12 | 450 |
 | C25 | Finite Element Exterior Calculus | research | | C10, G4 | 400 |
 | C26 | Randomized Numerical Linear Algebra | research | | C3, P8 | 350 |
@@ -556,7 +556,7 @@ title: Control Theory
 slug: control-theory
 level: graduate
 prereqs: [N10, C4, P4]
-pages: 454
+pages: 458
 msc: [93B, 93C, 93D, 93E, 49K, 49L]
 status: writing
 ```
