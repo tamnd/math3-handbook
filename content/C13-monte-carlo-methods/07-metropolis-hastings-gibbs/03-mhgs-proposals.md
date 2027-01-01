@@ -15,7 +15,7 @@ $$ \alpha(x, y) = \min\Bigl( 1, \frac{\pi(y)}{\pi(x)} \Bigr) . $$
 The chain of @sec:mhgs-opening is [[random-walk-metropolis|random walk Metropolis]] with the normal step density of the covariance $h^2 I$. In Chapter 6 a density bounded below gave small sets for the AR(1) chain (@prop:gssc-ar1-small). For random walk Metropolis the same idea works, with one more step: the rejections can make the density of $P(x, \cdot)$ small, so we need bounds on $\pi$ too.
 
 ::: proposition prop:mhgs-rwm-irreducible (Random walk Metropolis reaches every set) {lean="none: Mathlib has no Metropolis-Hastings kernel and no small sets"}
-Let $\pi$ be a continuous probability density on $\mathbb{R}^d$ with $\pi(x) > 0$ for all $x$. Let $g$ be a symmetric step density, and let $c > 0$ and $\delta > 0$ be such that $g(z) \ge c$ for $|z| < \delta$. Then random walk Metropolis is $\lambda$-irreducible and aperiodic. Each compact set $K$ is small. If $K \subseteq B(0, \rho_0)$ for a $\rho_0 > 0$, then $K$ is $(m, \varepsilon, \nu)$-small with $m$ the least integer with $m > 4 \rho_0 / \delta$, with $\nu$ the uniform law on $B(0, \rho_0)$ and with some $\varepsilon > 0$.
+Let $\pi$ be a continuous probability density on $\mathbb{R}^d$ with $\pi(x) > 0$ for all $x$. Let $g$ be a symmetric step density, and let $c > 0$ and $\delta > 0$ be such that $g(z) \ge c$ for $|z| < \delta$. Then random walk Metropolis is $\lambda$-irreducible and aperiodic. Each compact set $K$ is small. If $K \subseteq B(0, \rho_0)$ for a $\rho_0 > 0$, then $K$ is $(m, \varepsilon, \nu)$-small. Here $m$ is the least integer with $m > 4 \rho_0 / \delta$, $\nu$ is the uniform law on $B(0, \rho_0)$, and $\varepsilon > 0$ is some constant.
 :::
 
 ::: proof
@@ -31,9 +31,9 @@ This is @eq:gssc-minorization.
 
 *Irreducibility.* Let $\lambda(A) > 0$ and $x \in \mathbb{R}^d$. Choose $\rho_0 > |x|$ so large that $\lambda(A \cap B(0, \rho_0)) > 0$. The small set bound for $K = \{x\}$ gives $P^m(x, A) > 0$ with $m \ge 1$. So $P$ is $\lambda$-irreducible (@def:gssc-phi-irreducible).
 
-*Aperiodicity.* By @thm:mhgs-detailed-balance, $\pi$ is an invariant probability, so @def:gssc-aperiodic applies. Suppose that $P$ is periodic, with disjoint sets $E_1, \ldots, E_d$ as in that definition, and put $E_{d+1} = E_1$. Since $\pi(E_1) > 0$, there is a point $x \in E_1$. Take $\rho_0 > |x| + \delta$ in the claim. For $|y - x| < \delta/2$ the claim gives $p^{(1)}(x, y) \ge c_1$ and $p^{(2)}(x, y) \ge c_2$. Now $P(x, E_2) = 1$, and $P^2(x, E_3) = \int P(x, dz) P(z, E_3) = 1$, since $P(z, E_3) = 1$ for $z \in E_2$. So
+*Aperiodicity.* By @thm:mhgs-detailed-balance, $\pi$ is an invariant probability, so @def:gssc-aperiodic applies. Suppose that $P$ is periodic, with disjoint sets $E_1, \ldots, E_k$ as in that definition, and put $E_{k+1} = E_1$. Since $\pi(E_1) > 0$, there is a point $x \in E_1$. Take $\rho_0 > |x| + \delta$ in the claim. For $|y - x| < \delta/2$ the claim gives $p^{(1)}(x, y) \ge c_1$ and $p^{(2)}(x, y) \ge c_2$. Now $P(x, E_2) = 1$, and $P^2(x, E_3) = \int P(x, dz) P(z, E_3) = 1$, since $P(z, E_3) = 1$ for $z \in E_2$. So
 $$ c_1 \lambda\bigl( B(x, \delta/2) \setminus E_2 \bigr) \le P(x, E_2^c) = 0 , \qquad c_2 \lambda\bigl( B(x, \delta/2) \setminus E_3 \bigr) \le P^2(x, E_3^c) = 0 . $$
-Hence almost every point of $B(x, \delta/2)$ lies in $E_2 \cap E_3$. But $E_2$ and $E_3$ are disjoint; for $d = 2$, $E_3 = E_1$. This contradicts $\lambda(B(x, \delta/2)) > 0$. So $P$ is aperiodic.
+Hence almost every point of $B(x, \delta/2)$ lies in $E_2 \cap E_3$. But $E_2$ and $E_3$ are disjoint; for $k = 2$, $E_3 = E_1$. This contradicts $\lambda(B(x, \delta/2)) > 0$. So $P$ is aperiodic.
 :::
 
 The proof gives $m$ explicitly but a poor $\varepsilon$, which decays fast in $m$ and in the dimension. A constant of this kind proves that the chain works. It does not say how fast, and Chapter 8 measures the speed in other ways.
@@ -73,7 +73,7 @@ The program runs $10^5$ steps of both chains from $x = 1$ with the seed $(2026, 
 | $1/2$ | $0.758$ | $2.007$ | $0.006$ | $9$ |
 | $2$ | $0.216$ | $2.028$ | $0.093$ | $1486$ |
 
-Both means are close to $2$, but the standard error for $\beta = 2$ is fifteen times larger. The chain with $\beta = 2$ is still $\pi$-invariant and still converges. It spends most of its time in the bulk of $\pi$, where it moves, and then it sits at a point in the tail for a long time. Under $\pi$ the set $(8, \infty)$ has the mass $9e^{-8} = 0.0030$, so a path of $10^5$ steps should spend about $300$ steps there. One visit there lasts thousands of steps. A few long stays dominate the estimates, and the batch means error can be too small. @fig:mhgs-trace shows both paths.
+By batch means with $50$ batches, the acceptance fractions have the standard errors $0.0015$ and $0.0072$, and the means have the standard errors in the table. Both means are close to $2$, but the standard error for $\beta = 2$ is fifteen times larger. The chain with $\beta = 2$ is still $\pi$-invariant and still converges. It spends most of its time in the bulk of $\pi$, where it moves, and then it sits at a point in the tail for a long time. Under $\pi$ the set $(8, \infty)$ has the mass $9e^{-8} = 0.0030$, so a path of $10^5$ steps should spend about $300$ steps there. One visit there lasts thousands of steps. A few long stays dominate the estimates, and the batch means error can be too small. @fig:mhgs-trace shows both paths.
 
 ::: check chk:mhgs-proposals
 

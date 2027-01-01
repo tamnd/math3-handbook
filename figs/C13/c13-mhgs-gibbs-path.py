@@ -78,4 +78,4 @@ def draw(a, b):
             cv.path(ellipse(rho, p), color="muted", width=style.CTRL, closed=True)
         cv.polyline(path, color="series1", width=style.CTRL)
         cv.point(START, r=1.4)
-        cv.text((-3.3, 3.0), f"ρ = {rho:g}", pos="right")
+        cv.label((-3.3, 3.0), rf"\rho = {rho:g}", pos="right")

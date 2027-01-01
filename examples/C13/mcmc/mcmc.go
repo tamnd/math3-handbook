@@ -409,6 +409,51 @@ func ACF(x []float64, maxLag int) []float64 {
 	return c
 }
 
+// ACFSE returns batch-means standard errors, with nb batches, of the sample autocorrelations r_k = c_k/c_0 that
+// ACF returns for the lags 1, ..., maxLag. By the delta method, r_k - ρ_k is close to the mean of
+// d_i = ((x_i - m)(x_{i+k} - m) - r_k (x_i - m)²)/c_0 over i < n - maxLag, and BatchMeans gives the standard error
+// of that mean.
+func ACFSE(x []float64, maxLag, nb int) []float64 {
+	n := len(x)
+	m := 0.0
+	for _, v := range x {
+		m += v
+	}
+	m /= float64(n)
+	c0 := 0.0
+	for _, v := range x {
+		c0 += (v - m) * (v - m)
+	}
+	c0 /= float64(n)
+	r := ACF(x, maxLag)
+	se := make([]float64, maxLag+1)
+	d := make([]float64, n-maxLag)
+	for k := 1; k <= maxLag; k++ {
+		for i := range d {
+			d[i] = ((x[i]-m)*(x[i+k]-m) - r[k]*(x[i]-m)*(x[i]-m)) / c0
+		}
+		_, se[k] = BatchMeans(d, nb)
+	}
+	return se
+}
+
+// RandomScanVar is the asymptotic variance of f(x, y) = x per single update of the random scan Gibbs sampler
+// for the standard bivariate normal law with the correlation rho, with p_1 = p_2 = 1/2, in exact arithmetic.
+// One update has E[Z' | Z] = A Z with A = (1/2)[[1, rho], [rho, 1]], so Cov(X_0, X_k) = e_1' A^k S e_1 under
+// the stationary law, with S = [[1, rho], [rho, 1]], and the sum over all k in Z is e_1' (2(I - A)^{-1} - I) S e_1.
+func RandomScanVar(rho *big.Rat) *big.Rat {
+	half := big.NewRat(1, 2)
+	one := big.NewRat(1, 1)
+	// I - A = [[1/2, -rho/2], [-rho/2, 1/2]], with the determinant (1 - rho^2)/4.
+	hr := new(big.Rat).Mul(half, rho)
+	det := new(big.Rat).Sub(new(big.Rat).Mul(half, half), new(big.Rat).Mul(hr, hr))
+	// (I - A)^{-1} = [[1/2, rho/2], [rho/2, 1/2]] / det; B = 2 (I - A)^{-1} - I.
+	b11 := new(big.Rat).Sub(new(big.Rat).Quo(one, det), one)
+	b12 := new(big.Rat).Quo(rho, det)
+	// e_1' B S e_1 = b11 * 1 + b12 * rho.
+	return new(big.Rat).Add(b11, new(big.Rat).Mul(b12, rho))
+}
+
 // GaussRWReject is the rejection probability r(x) of the Metropolis chain for π = N(0, 1) with the proposal
 // N(x, 1), by the midpoint rule with 200000 cells on [x - 16, x + 16].
 func GaussRWReject(x float64) float64 {

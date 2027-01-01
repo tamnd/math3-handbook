@@ -5,7 +5,7 @@ title: Comparing chains
 Many kernels leave the same $\pi$ invariant. A chain is better when its averages have a smaller asymptotic variance. Peskun found an order on kernels that decides this without computing any variance.
 
 ::: definition def:mhgs-peskun-order (Peskun order) {lean="none: Mathlib has no Peskun order"}
-Let $P$ and $Q$ be Markov kernels on $E$ that leave $\pi$ invariant. The kernel $P$ *dominates $Q$ off the diagonal*, written $P \succeq Q$, if for $\pi$-almost every $x$,
+Let the singletons of $E$ and the diagonal of $E \times E$ be measurable. Let $P$ and $Q$ be Markov kernels on $E$ that leave $\pi$ invariant. The kernel $P$ *dominates $Q$ off the diagonal*, written $P \succeq Q$, if for $\pi$-almost every $x$,
 $$ P(x, A \setminus \{x\}) \ge Q(x, A \setminus \{x\}) \quad \text{for all } A \in \mathcal{E} . $$
 This relation is the **Peskun order**. On a finite set it says $P(x, y) \ge Q(x, y)$ for all $x \ne y$.
 :::
@@ -34,7 +34,7 @@ since the integrands agree where $q(x, y) = 0$ and $a \le \alpha$ elsewhere.
 
 Let $E$ be finite, and let $P$ be irreducible with $\pi P = \pi$ and $\pi > 0$ on $E$. For $f : E \to \mathbb{R}$, let $\bar f = f - \pi(f)$. By @thm:renw-chain-clt of P4, the averages of $f$ along the chain satisfy a central limit theorem with the variance
 $$ \sigma^2(f, P) = \frac{1}{\mathbb{E}_x \tau_x^+} \, \mathbb{E}_x \Bigl[ \Bigl( \sum_{k=0}^{\tau_x^+ - 1} \bar f(X_k) \Bigr)^2 \Bigr] , $$ {#eq:mhgs-block-variance}
-for any $x \in E$, where $\tau_x^+$ is the first return time to $x$. P4 notes that the second moment is finite on a finite set, since return times have geometric tails. On $L^2_0 = \{g : \pi(g) = 0\}$ we use the inner product $\langle g, h \rangle_\pi = \sum_x \pi(x) g(x) h(x)$.
+for any $x \in E$, where $\tau_x^+$ is the first return time to $x$. Chapter 8 writes $\sigma^2_\infty(f)$ for this number when the chain is fixed; here we name the chain, since we compare two chains. P4 notes that the second moment is finite on a finite set, since return times have geometric tails. On $L^2_0 = \{g : \pi(g) = 0\}$ we use the inner product $\langle g, h \rangle_\pi = \sum_x \pi(x) g(x) h(x)$.
 
 ::: lemma lem:mhgs-variance-formula (The variance by the Poisson equation) {lean="none: Mathlib has no central limit theorem for Markov chains"}
 The operator $I - P$ maps $L^2_0$ onto $L^2_0$ and is invertible there. Let $g \in L^2_0$ solve $g - Pg = \bar f$. Then
@@ -50,7 +50,7 @@ because $X_\tau = x = X_0$.
 
 *The second moment.* Let $M_n = \sum_{k=1}^{n} \mathbf{1}\{k \le \tau\} D_k$. The event $\{k \le \tau\}$ is the complement of $\{\tau \le k - 1\}$, so it lies in $\mathcal{F}_{k-1}$. For $j < k$, the cross term $\mathbf{1}\{j \le \tau\} D_j \, \mathbf{1}\{k \le \tau\} D_k$ has the mean $0$, by conditioning on $\mathcal{F}_{k-1}$. So
 $$ \mathbb{E}_x M_n^2 = \sum_{k=1}^n \mathbb{E}_x \bigl[ \mathbf{1}\{k \le \tau\} D_k^2 \bigr] = \sum_{k=1}^n \mathbb{E}_x \bigl[ \mathbf{1}\{k \le \tau\} \phi(X_{k-1}) \bigr] . $$
-As $n \to \infty$, $M_n \to \sum_{k \le \tau} D_k$ and $|M_n| \le 2 \|g\|_\infty \tau$, with $\mathbb{E}_x \tau^2 < \infty$. By dominated convergence on the left and monotone convergence on the right,
+As $n \to \infty$, $M_n \to \sum_{k \le \tau} D_k$ and $|M_n| \le 2 \|g\|_\infty \tau$. Here $\mathbb{E}_x \tau^2 < \infty$. Indeed, by irreducibility there are $N \ge 1$ and $c > 0$ with $\mathbb{P}_y(X_k = x \text{ for some } 1 \le k \le N) \ge c$ for every $y \in E$. By the Markov property at the times $N, 2N, \ldots$, this gives $\mathbb{P}_x(\tau > jN) \le (1 - c)^j$ for $j \ge 0$, so $\tau$ has a geometric tail. By dominated convergence on the left and monotone convergence on the right,
 $$ \mathbb{E}_x \Bigl[ \Bigl( \sum_{k=0}^{\tau - 1} \bar f(X_k) \Bigr)^2 \Bigr] = \mathbb{E}_x \sum_{k=0}^{\tau - 1} \phi(X_k) = \sum_{y \in E} \mu_x(y) \phi(y) , $$
 where $\mu_x(y)$ is the expected number of visits to $y$ before the return to $x$ (@eq:cmc-excursion-measure). By @thm:cmc-invariant-measure and @eq:cmc-kac, $\mu_x = (\mathbb{E}_x \tau) \, \pi$.
 

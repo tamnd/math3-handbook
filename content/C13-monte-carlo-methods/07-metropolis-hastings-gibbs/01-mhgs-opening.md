@@ -20,7 +20,7 @@ The program in `examples/C13/mcmc` runs $10^5$ steps from $(0, 0)$ for three ste
 | $2$ | $0.247$ | $1.043$ | $0.039$ |
 | $30$ | $0.0018$ | $0.905$ | $0.113$ |
 
-All three estimates are within two standard errors of the true mean $1$. The middle step gives a standard error three to five times smaller than the others. The small step accepts almost every proposal, but each move is short, so the chain crawls along the banana. After $1000$ steps its running mean of $y$ is $-1.51$. The large step proposes points far outside the banana, and almost all of them are rejected. In the first $1000$ steps it does not move once, and its running mean is still $0$.
+By the same batch means, the acceptance fractions have the standard errors $0.003$, $0.0015$ and $0.0002$. All three estimates of the mean are within two standard errors of the true mean $1$. The middle step gives a standard error three to five times smaller than the others. The small step accepts almost every proposal, but each move is short, so the chain crawls along the banana. After $1000$ steps its running mean of $y$ is $-1.51$. The large step proposes points far outside the banana, and almost all of them are rejected. In the first $1000$ steps it does not move once, and its running mean is still $0$.
 
 So a high acceptance rate is not the goal, and neither is a low one. The panels of @fig:mhgs-opening show the three paths.
 

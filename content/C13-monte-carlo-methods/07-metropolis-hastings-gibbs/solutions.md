@@ -21,7 +21,7 @@ title: Solutions
 ::: answer chk:mhgs-proposals
 
 1. For $|y| \le 1$, $\alpha(0, y) = \min(1, e^{-y^2/2}) = e^{-y^2/2}$. For $|y| > 1$ the proposal density is $0$, and the value does not matter.
-2. The ball $B(0, \rho_0)$ must contain $K$, so $\rho_0 > 3$. Then $m$ is the least integer with $m > 4 \rho_0$. For $3 < \rho_0 \le 13/4$, this gives $m = 13$.
+2. The ball $B(0, \rho_0)$ must contain $K$, so $\rho_0 > 3$. Then $m$ is the least integer with $m > 4 \rho_0$. For $3 < \rho_0 < 13/4$, this gives $m = 13$.
 3. For $\beta = 1$, $w(x) = x$. From $x$, a proposal $y$ is accepted with the probability $\min(1, y/x)$. So $1 - r(x) = \int_0^\infty \min(1, y/x) e^{-y} \, dy \le 1/x$, since the mean of $y$ is $1$. From a large $x$ the chain moves with the probability at most $1/x$ per step.
 :::
 
@@ -200,7 +200,7 @@ The norms of the inverses are at most $1/(1 - \lambda)$, so $\beta \mapsto A_\be
 ::: solution exr:mhgs-lean-detailed-balance
 For $i \ne j$, $(D_\pi M)(i, j) = \pi_i M(i, j) = Q(i, j) \min(\pi_i, \pi_j)$. This is symmetric in $i$ and $j$, since $Q$ and $\min$ are symmetric. The diagonal entries need no check. So $D_\pi M$ is symmetric, and this is detailed balance.
 
-The Lean proof follows the same steps. After `ext i j` the goal is $\pi_j M(j, i) = \pi_i M(i, j)$. The case $i = j$ is closed by `rw [h]`. In the other case the lemma `mul_div_cancel₀` removes $\pi_j$ and $\pi_i$, and `min_comm` finishes. The writer checked the names `diagonal_mul`, `transpose_apply`, `of_apply`, `mul_div_cancel₀` and `min_comm` in the Mathlib source at the commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842, but did not compile the code.
+The Lean proof follows the same steps. After `ext i j` the goal is $\pi_j M(j, i) = \pi_i M(i, j)$. The case $i = j$ is closed by `rw [h]`. In the other case the lemma `mul_div_cancel₀` removes $\pi_j$ and $\pi_i$, and `min_comm` finishes. The writer checked the names `diagonal_mul`, `transpose_apply`, `of_apply`, `mul_div_cancel₀` and `min_comm` in the Mathlib source at the commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The file compiles without errors with Lean 4 v4.36.0 and this Mathlib commit, checked once on a build server.
 
 ```lean
 example {n : Type*} [Fintype n] [DecidableEq n] (Q : Matrix n n ℝ) (hQ : Qᵀ = Q)
@@ -211,7 +211,7 @@ example {n : Type*} [Fintype n] [DecidableEq n] (Q : Matrix n n ℝ) (hQ : Qᵀ 
   by_cases h : i = j
   · rw [h]
   · have hQji : Q j i = Q i j := congrFun (congrFun hQ i) j
-    simp only [metropolis, of_apply, if_neg h, if_neg (Ne.symm h)]
+    simp only [metropolis, of_apply, ite_eq_right h, ite_eq_right (Ne.symm h)]
     rw [mul_div_cancel₀ _ (hπ j).ne', mul_div_cancel₀ _ (hπ i).ne', hQji, min_comm]
 ```
 :::

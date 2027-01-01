@@ -6,7 +6,7 @@ In dimension $d$ we can compute the best step of random walk Metropolis for a no
 
 ::: proposition prop:mhgs-gaussian-acceptance (The acceptance rate in high dimension) {lean="none: Mathlib has no Metropolis-Hastings kernel"}
 Let $R \sim \chi^2_d$. For all $d \ge 1$ and $\ell > 0$,
-$$ \begin{aligned} a_d(\ell) &= \mathbb{E}\Bigl[ 2 \Phi\Bigl( -\frac{\ell}{2} \sqrt{R / d} \Bigr) \Bigr] , \\ \bigl| a_d(\ell) - 2 \Phi(-\ell / 2) \bigr| &\le \frac{\ell}{\sqrt{\pi d}} . \end{aligned} $$ {#eq:mhgs-acceptance-limit}
+$$ \begin{aligned} a_d(\ell) &= \mathbb{E}\Bigl[ 2 \Phi\Bigl( -\frac{\ell}{2} \sqrt{R / d} \Bigr) \Bigr] , \\ \bigl| a_d(\ell) - 2 \Phi(-\ell / 2) \bigr| &\le \frac{\ell}{\sqrt{2\pi}} \sqrt{\frac{2}{d}} . \end{aligned} $$ {#eq:mhgs-acceptance-limit}
 In particular $a_d(\ell) \to 2 \Phi(-\ell / 2)$ as $d \to \infty$.
 :::
 
@@ -20,12 +20,12 @@ $$ W = \log \frac{\pi(Y)}{\pi(X)} = \frac{|X|^2 - |X + hZ|^2}{2} = -h \langle X,
 Given $Z$, the variable $\langle X, Z \rangle$ is $N(0, |Z|^2)$, since $X$ and $Z$ are independent. So given $Z$, $W \sim N(-v/2, v)$ with $v = h^2 |Z|^2 = \ell^2 R / d$ and $R = |Z|^2 \sim \chi^2_d$. The identity and the tower rule give the first claim, since $R > 0$ almost surely.
 
 *The bound.* The function $s \mapsto 2 \Phi(-\ell s / 2)$ has a derivative of absolute value at most $\ell / \sqrt{2 \pi}$. For $s \ge 0$, $|\sqrt{s} - 1| = |s - 1| / (\sqrt{s} + 1) \le |s - 1|$. Since $\mathbb{E} R = d$ and $\operatorname{Var} R = 2d$, the Cauchy-Schwarz inequality gives
-$$ \bigl| a_d(\ell) - 2 \Phi(-\ell / 2) \bigr| \le \frac{\ell}{\sqrt{2 \pi}} \, \mathbb{E} \Bigl| \frac{R}{d} - 1 \Bigr| \le \frac{\ell}{\sqrt{2 \pi}} \sqrt{\frac{2}{d}} = \frac{\ell}{\sqrt{\pi d}} . $$
+$$ \bigl| a_d(\ell) - 2 \Phi(-\ell / 2) \bigr| \le \frac{\ell}{\sqrt{2 \pi}} \, \mathbb{E} \Bigl| \frac{R}{d} - 1 \Bigr| \le \frac{\ell}{\sqrt{2 \pi}} \sqrt{\frac{2}{d}} . $$
 :::
 
 The program computes $a_d(\ell)$ by quadrature against the $\chi^2_d$ density.
 
-| $\ell$ | $2\Phi(-\ell/2)$ | $d = 1$ | $d = 10$ | $d = 100$ | $d = 1000$ | $\ell / \sqrt{1000 \pi}$ |
+| $\ell$ | $2\Phi(-\ell/2)$ | $d = 1$ | $d = 10$ | $d = 100$ | $d = 1000$ | $\frac{\ell}{\sqrt{2\pi}}\sqrt{2/1000}$ |
 | --- | --- | --- | --- | --- | --- | --- |
 | $1$ | $0.6171$ | $0.7048$ | $0.6279$ | $0.6182$ | $0.6172$ | $0.0178$ |
 | $2.38$ | $0.2340$ | $0.4449$ | $0.2615$ | $0.2369$ | $0.2343$ | $0.0425$ |

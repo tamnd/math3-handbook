@@ -12804,7 +12804,7 @@ symbols:
     volume: C4
     local:
       - scope: C13/07-metropolis-hastings-gibbs
-        meaning: 'the asymptotic variance of $f$ for the chain $P$, as $\sigma^2(f, P)$'
+        meaning: 'the asymptotic variance of $f$ for the chain $P$, as $\sigma^2(f, P)$; with the chain fixed, Chapter 8 writes it $\sigma^2_\infty(f)$'
         concept: peskun-order
   - latex: '\bar a'
     meaning: the mean of the numbers a_1, ..., a_n of the mean example

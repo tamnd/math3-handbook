@@ -349,10 +349,10 @@ func TestGaussianAcceptance(t *testing.T) {
 		m, se := meanSE(a)
 		near(t, "a_10", AccD(l, 10), m, 4*se)
 	}
-	// The bound |a_d(ℓ) - 2Φ(-ℓ/2)| ≤ ℓ/sqrt(π d).
+	// The bound |a_d(ℓ) - 2Φ(-ℓ/2)| ≤ (ℓ/sqrt(2π)) sqrt(2/d).
 	for _, d := range []int{1, 10, 100, 1000} {
 		for _, l := range []float64{0.5, 1, 2.38, 4, 8} {
-			if e := math.Abs(AccD(l, d) - AccLimit(l)); e > l/math.Sqrt(math.Pi*float64(d)) {
+			if e := math.Abs(AccD(l, d) - AccLimit(l)); e > l/math.Sqrt(2*math.Pi)*math.Sqrt(2/float64(d)) {
 				t.Errorf("d %d l %g: error %.4g above the bound", d, l, e)
 			}
 		}
@@ -387,7 +387,25 @@ func TestTextNumbers(t *testing.T) {
 	near(t, "sqrt(1.99)", math.Sqrt(1+rho), 1.411, 5e-4)
 	near(t, "1+0.81", 1+0.9*0.9, 1.81, 1e-12)
 	near(t, "1-0.81", 1-0.9*0.9, 0.19, 1e-12)
-	near(t, "random scan per update", 28.97/2, 14.5, 5e-2)
+	// The random scan: σ² = (3 + 5ρ²)/(1 - ρ²) per single update, 705/19 at ρ = 9/10.
+	if got, want := RandomScanVar(big.NewRat(9, 10)), big.NewRat(705, 19); got.Cmp(want) != 0 {
+		t.Errorf("random scan sigma^2 at 9/10: %s, want %s", got.RatString(), want.RatString())
+	}
+	rho = 0.9
+	near(t, "random scan per update", (3+5*rho*rho)/(1-rho*rho), 37.1, 5e-2)
+	near(t, "random scan per two updates", (3+5*rho*rho)/(1-rho*rho)/2, 18.6, 5e-2)
+	near(t, "705/19", 705.0/19, (3+5*rho*rho)/(1-rho*rho), 1e-12)
+	near(t, "3 + 5 * 0.81", 3+5*0.81, 7.05, 1e-12)
+	// The same value from the eigenvalues (1 ± ρ)/2 of A, with the eigenvectors (1, 1) and (1, -1). In the
+	// inner product of π, f(x, y) = x has the weights c_± = (1 ± ρ)/2 on them, and σ² = Σ c_i (1 + λ_i)/(1 - λ_i).
+	for _, q := range []float64{0.1, 0.5, 0.9, 0.99} {
+		l1, l2 := (1+q)/2, (1-q)/2
+		eig := (1+q)/2*(1+l1)/(1-l1) + (1-q)/2*(1+l2)/(1-l2)
+		near(t, "random scan by eigenvalues", eig, (3+5*q*q)/(1-q*q), 1e-9)
+		rq, _ := RandomScanVar(new(big.Rat).SetFloat64(q)).Float64()
+		near(t, "random scan exact against formula", rq, (3+5*q*q)/(1-q*q), 1e-9)
+	}
+	near(t, "relative se of batch means", math.Sqrt(2.0/99), 0.14, 5e-3)
 	near(t, "M", 4/math.E, 1.4715, 5e-5)
 	near(t, "eps", math.E/4, 0.6796, 5e-5)
 	near(t, "r(2), beta 2", IndepReject(2, 2, 60, 200000), 0.9013, 5e-5)
@@ -411,7 +429,7 @@ func TestTextNumbers(t *testing.T) {
 	near(t, "a_10(2.38)", AccD(2.38, 10), 0.2615, 5e-5)
 	near(t, "a_100(2.38)", AccD(2.38, 100), 0.2369, 5e-5)
 	near(t, "a_1000(2.38)", AccD(2.38, 1000), 0.2343, 5e-5)
-	near(t, "bound", 2.38/math.Sqrt(math.Pi*1000), 0.0425, 5e-5)
+	near(t, "bound", 2.38/math.Sqrt(2*math.Pi)*math.Sqrt(2.0/1000), 0.0425, 5e-5)
 	near(t, "h(lhat)", Speed(lh), 1.3257, 5e-5)
 	// For d = 1, a_1(ℓ) = (2/π) arctan(2/ℓ), the angle of a wedge for a pair of independent normal variables.
 	for _, l := range []float64{0.5, 1, 2.38, 4} {
@@ -428,23 +446,24 @@ func TestTextNumbers(t *testing.T) {
 		for i, d := range []int{1, 10, 100, 1000} {
 			near(t, "table a_d", AccD(l, d), row[2+i], 5e-5)
 		}
-		near(t, "table bound", l/math.Sqrt(math.Pi*1000), row[6], 5e-5)
+		near(t, "table bound", l/math.Sqrt(2*math.Pi)*math.Sqrt(2.0/1000), row[6], 5e-5)
 	}
 }
 
 // TestSeededNumbers reproduces every number that the text quotes from a seeded run, at the printed precision.
 func TestSeededNumbers(t *testing.T) {
 	type want struct {
-		h, acc, mean, se, run1000 float64
-		stay                      int
+		h, acc, accse, mean, se, run1000 float64
+		stay                             int
 	}
 	for _, w := range []want{
-		{0.1, 0.928, 1.161, 0.184, -1.51, 5},
-		{2, 0.247, 1.043, 0.039, 1.20, 55},
-		{30, 0.0018, 0.905, 0.113, 0, 4680},
+		{0.1, 0.928, 0.003, 1.161, 0.184, -1.51, 5},
+		{2, 0.247, 0.0015, 1.043, 0.039, 1.20, 55},
+		{30, 0.0018, 0.0002, 0.905, 0.113, 0, 4680},
 	} {
 		st := BananaRun(w.h)
 		near(t, "banana acceptance", st.Acc, w.acc, 0.00051)
+		near(t, "banana acceptance se", st.AccSE, w.accse, 0.00005)
 		near(t, "banana mean", st.Mean, w.mean, 0.00051)
 		near(t, "banana se", st.SE, w.se, 0.00051)
 		near(t, "banana running mean at 1000", st.Running[0], w.run1000, 0.0051)
@@ -455,9 +474,10 @@ func TestSeededNumbers(t *testing.T) {
 	if st := BananaRun(30); st.Running[0] != 0 {
 		t.Errorf("banana h = 30 moved in its first 1000 steps")
 	}
-	for _, w := range []want{{0.5, 0.758, 2.007, 0.006, 0, 9}, {2, 0.216, 2.028, 0.093, 0, 1486}} {
+	for _, w := range []want{{0.5, 0.758, 0.0015, 2.007, 0.006, 0, 9}, {2, 0.216, 0.0072, 2.028, 0.093, 0, 1486}} {
 		st := IndepRun(w.h)
 		near(t, "independence acceptance", st.Acc, w.acc, 0.00051)
+		near(t, "independence acceptance se", st.AccSE, w.accse, 0.00005)
 		near(t, "independence mean", st.Mean, w.mean, 0.00051)
 		near(t, "independence se", st.SE, w.se, 0.00051)
 		if st.Stay != w.stay {
@@ -469,19 +489,52 @@ func TestSeededNumbers(t *testing.T) {
 	near(t, "Gibbs 0.9 n se^2", g.NSE2, 10.26, 0.0051)
 	near(t, "Gibbs 0.9 acf1", g.ACF[1], 0.810, 0.00051)
 	near(t, "Gibbs 0.9 acf2", g.ACF[2], 0.657, 0.00051)
+	near(t, "Gibbs 0.9 acf1 se", g.ACFSE[1], 0.0006, 0.00005)
+	near(t, "Gibbs 0.9 acf2 se", g.ACFSE[2], 0.0010, 0.00005)
+	// The standard error of n se^2 by the rule sqrt(2/(b - 1)) with b = 100 batches.
+	rel := math.Sqrt(2.0 / 99)
+	near(t, "Gibbs 0.9 se of n se^2", g.NSE2*rel, 1.5, 0.051)
 	g = GibbsRun(0.99, false)
 	near(t, "Gibbs 0.99 n se^2", g.NSE2, 108.6, 0.051)
+	near(t, "Gibbs 0.99 se of n se^2", g.NSE2*rel, 15, 0.51)
 	g = GibbsRun(0.9, true)
 	near(t, "random scan n se^2 per update", g.NSE2, 28.97, 0.0051)
+	near(t, "random scan se of n se^2", g.NSE2*rel, 4.1, 0.051)
 	s := SliceRun(false)
 	near(t, "slice mean", s.Mean, 0.9985, 0.00005)
+	near(t, "slice se of the mean", s.SE, 0.0016, 0.00005)
 	near(t, "slice n se^2", s.NSE2, 2.71, 0.0051)
+	near(t, "slice se of n se^2", s.NSE2*rel, 0.39, 0.0051)
 	near(t, "slice acf1", s.ACF[1], 0.497, 0.00051)
 	near(t, "slice acf2", s.ACF[2], 0.248, 0.00051)
 	near(t, "slice acf3", s.ACF[3], 0.124, 0.00051)
+	for k := 1; k <= 3; k++ {
+		near(t, "slice acf se", s.ACFSE[k], 0.002, 0.00051)
+	}
 	s = SliceRun(true)
 	near(t, "stepping out n se^2", s.NSE2, 5.48, 0.0051)
+	near(t, "stepping out se of n se^2", s.NSE2*rel, 0.78, 0.0051)
+	near(t, "stepping out acf1", s.ACF[1], 0.598, 0.00051)
+	near(t, "stepping out acf2", s.ACF[2], 0.360, 0.00051)
+	near(t, "stepping out acf3", s.ACF[3], 0.218, 0.00051)
+	near(t, "geometric decay 0.6", (1+0.6)/(1-0.6), 4, 1e-12)
 	hd := HighDimRun()
 	near(t, "d = 1000 acceptance", hd.Acc, 0.240, 0.00051)
 	near(t, "d = 1000 se", hd.SE, 0.0031, 0.00005)
+}
+
+// TestSeedMeans reproduces the means over 30 seeds that the text quotes: the stepping-out slice sampler with the
+// seeds (2026, 76), ..., (2026, 105), and the random scan Gibbs sampler with the seeds (2026, 75), ..., (2026, 104).
+func TestSeedMeans(t *testing.T) {
+	m, sd, se := OverSeeds(76, func(b uint64) float64 { return SliceRunSeed(true, b).NSE2 })
+	near(t, "stepping out, 30 seeds, mean", m, 3.96, 0.0051)
+	near(t, "stepping out, 30 seeds, sd", sd, 0.58, 0.0051)
+	near(t, "stepping out, 30 seeds, se", se, 0.11, 0.0051)
+	near(t, "stepping out, ratio to 3", m/3, 1.3, 0.051)
+	m, sd, se = OverSeeds(75, func(b uint64) float64 { return GibbsRunSeed(0.9, true, b).NSE2 })
+	near(t, "random scan, 30 seeds, mean", m, 38.4, 0.051)
+	near(t, "random scan, 30 seeds, sd", sd, 5.7, 0.051)
+	near(t, "random scan, 30 seeds, se", se, 1.0, 0.051)
+	// The exact value 705/19 lies within two standard errors of the mean over the seeds.
+	near(t, "random scan, 30 seeds, against 705/19", m, 705.0/19, 2*se)
 }

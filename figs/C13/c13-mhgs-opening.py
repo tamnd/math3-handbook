@@ -84,4 +84,4 @@ def draw(a, b, c):
             cv.path(level(p), color="muted", width=style.CTRL, closed=True)
         cv.polyline(path, color="series1", width=style.CTRL)
         cv.point((0, 0), r=1.4)
-        cv.text((1.6, -2.6), f"h = {h:g}", pos="right")
+        cv.label((1.6, -2.6), f"h = {h:g}", pos="right")
