@@ -28,7 +28,7 @@ Chapter 11 describes the relational clones on a finite set from the inside, by t
 Let $\Gamma$ be a set of relations on $A$, and $F \subseteq \mathcal{O}_A$.
 
 1. $\operatorname{Pol} \Gamma$ is a clone.
-2. $\operatorname{Inv} F$ contains $A^k$ and $\varnothing \subseteq A^k$ for each $k \geq 1$. It is closed under these constructions: (a) the intersection of a nonempty set of $k$-ary relations; (b) the product $\rho \times \sigma \subseteq A^{k + l}$ of $\rho \subseteq A^k$ and $\sigma \subseteq A^l$, the set of the tuples $(r(1), \dots, r(k), s(1), \dots, s(l))$ with $r \in \rho$ and $s \in \sigma$; (c) the relation $\rho_\pi = \{ r \circ \pi : r \in \rho \} \subseteq A^m$, for $\rho \subseteq A^k$ and a map $\pi \colon [m] \to [k]$.
+2. $\operatorname{Inv} F$ contains $A^k$ and $\varnothing \subseteq A^k$ for each $k \geq 1$. It is closed under three constructions. (a) It contains the intersection of each nonempty set of its $k$-ary members. (b) It contains the product $\rho \times \sigma \subseteq A^{k + l}$ of $\rho \subseteq A^k$ and $\sigma \subseteq A^l$, the set of the tuples $(r(1), \dots, r(k), s(1), \dots, s(l))$ with $r \in \rho$ and $s \in \sigma$, for $\rho, \sigma \in \operatorname{Inv} F$. (c) It contains the relation $\rho_\pi = \{ r \circ \pi : r \in \rho \} \subseteq A^m$, for $\rho \in \operatorname{Inv} F$ of arity $k$ and a map $\pi \colon [m] \to [k]$.
 3. $\operatorname{Inv} F = \operatorname{Inv} \operatorname{Clo}(F)$.
 :::
 
