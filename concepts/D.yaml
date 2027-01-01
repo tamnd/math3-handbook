@@ -8842,7 +8842,7 @@
     vi: bài toán đếm tự quy dẫn
   forms:
     en: [self-reducible counting problems, self-reducible]
-    vi: [các bài toán đếm tự quy dẫn]
+    vi: [các bài toán đếm tự quy dẫn, tự quy dẫn]
   home: D15/10-counting-and-sampling/02-cntg-schemes
   prerequisites: [rooted-tree, polynomial-time]
 - id: product-estimator
