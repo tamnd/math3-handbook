@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-dsrg-sum.py in Vietnamese.
+alt:
+  g25-dsrg-sum: "Hai khung hình với một đường thẳng đứng m và các điểm O ở độ cao 0, A ở độ cao 2 và B ở độ cao -1 trên đường thẳng đó. Bên trái: một điểm phụ P ở bên phải và P' ở bên trái, với các đường thẳng đứng từ hai điểm này lên tới Q và Q' ở độ cao 2. Đường song song với PB qua Q và đường song song với P'B qua Q' cắt m tại cùng một điểm S ở độ cao 1. Bên phải: cùng hình vẽ đó, nhưng các đường thẳng từ P' bị gãy tại trục nằm ngang, và đường song song qua Q' cắt m tại O, và bây giờ O cũng là S'."

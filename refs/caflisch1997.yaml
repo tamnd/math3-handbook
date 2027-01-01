@@ -1,0 +1,12 @@
+key: caflisch1997
+type: article
+authors: [Russel E. Caflisch, William Morokoff, Art B. Owen]
+title: Valuation of mortgage-backed securities using Brownian bridges to reduce effective dimension
+journal: The Journal of Computational Finance
+volume: 1
+number: 1
+year: 1997
+pages: 27-46
+doi: 10.21314/JCF.1997.005
+open: false
+note: Defines the effective dimension of an integrand in the truncation sense and in the superposition sense, and lowers it for a finance problem by the Brownian bridge. The data are those of Crossref.

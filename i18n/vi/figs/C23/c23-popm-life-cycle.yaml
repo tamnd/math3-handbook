@@ -1,0 +1,6 @@
+# Labels and alt text of figs/C23/c23-popm-life-cycle.py in Vietnamese.
+'young': 'con non'
+'juveniles': 'chưa trưởng thành'
+'adults': 'trưởng thành'
+alt:
+  c23-popm-life-cycle: "Ba hình tròn trên một hàng, ghi 1, 2 và 3, với các chữ con non, chưa trưởng thành và trưởng thành ở phía dưới. Các mũi tên thẳng đi từ 1 tới 2 (a21) và từ 2 tới 3 (a32). Các vòng lặp phía trên hình tròn 2 và 3 mang a22 và a33. Hai mũi tên cong phía dưới quay về hình tròn 1: từ 2 (a12) và từ 3 (a13); đây là các lần sinh."

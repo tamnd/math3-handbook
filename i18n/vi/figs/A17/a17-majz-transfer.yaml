@@ -1,0 +1,14 @@
+# The labels of figs/A17/a17-majz-transfer.py in Vietnamese.
+'$7$': '$7$'
+'$3$': '$3$'
+'$2$': '$2$'
+'$0$': '$0$'
+'$y$': '$y$'
+'$6$': '$6$'
+'$4$': '$4$'
+'$T_1 y$': '$T_1 y$'
+'$x = T_2 T_1 y$': '$x = T_2 T_1 y$'
+'1 unit': '1 đơn vị'
+'2 units': '2 đơn vị'
+alt:
+  a17-majz-transfer: "Ba nhóm, mỗi nhóm có bốn cột. Nhóm thứ nhất chỉ ra y với các độ cao 7, 3, 2 và 0. Nhóm thứ hai chỉ ra 6, 4, 2 và 0: đơn vị trên cùng của cột 1 bây giờ chỉ là một đường viền nét đứt, và đơn vị trên cùng của cột 2 được tô bóng. Nhóm thứ ba chỉ ra 4, 4, 2 và 2: hai đơn vị trên cùng của cột 1 là một đường viền nét đứt, và toàn bộ cột 4 được tô bóng. Các mũi tên giữa các nhóm mang các chữ 1 đơn vị và 2 đơn vị."

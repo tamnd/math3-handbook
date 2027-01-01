@@ -1,0 +1,9 @@
+title: "Desargues, Pappus và tọa độ từ một vành chia"
+budget: 28
+concepts: [transitive-centre-axis, baer-theorem, kernel-of-translations, coordinatization-theorem, pappian-plane, hessenberg-theorem, fano-axiom]
+figures: [g25-dsrg-sum, g25-dsrg-baer, g25-dsrg-translation, g25-dsrg-product, g25-dsrg-hessenberg, g25-dsrg-inscribed]
+sources: [hilbert1902, hessenberg1905, wedderburn1905, baer1942, cronheim1953, artin1957, hughespiper1973, beutelspacherrosenbaum1998, bezemhendriks2008, cameronpps, mathlib2026]
+source: content/G25-incidence-geometry-and-buildings/02-desargues-coordinates/chapter.yaml
+source_hash: "bf311f5e"
+translator: agent
+reviewed_by: ""

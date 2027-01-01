@@ -1,0 +1,13 @@
+# The labels of figs/A17/a17-shor-lidskii.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$s$': '$s$'
+'$\lambda$': '$\lambda$'
+'$0.5$': '$0.5$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$4$': '$4$'
+'$\lambda_1$': '$\lambda_1$'
+'$\lambda_2$': '$\lambda_2$'
+'$\lambda_3$': '$\lambda_3$'
+alt:
+  a17-shor-lidskii: "Một đồ thị với s từ 0 đến 1 trên trục ngang. Ba đường cong đi lên bắt đầu tại 3.41, 2 và 0.59 và kết thúc tại 3.80, 2.45 và 0.75. Ba đường nét đứt có hệ số góc 1 bắt đầu tại cùng ba điểm đó và kết thúc cao hơn 1. Mỗi đường cong nằm ở dưới đường nét đứt của nó."

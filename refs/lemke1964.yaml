@@ -1,0 +1,12 @@
+key: lemke1964
+type: article
+authors: [C. E. Lemke, J. T. Howson, Jr.]
+title: Equilibrium points of bimatrix games
+venue: Journal of the Society for Industrial and Applied Mathematics
+volume: "12"
+number: "2"
+pages: 413-423
+year: 1964
+doi: 10.1137/0112033
+open: false
+note: Known to us from its abstract in the Crossref record of the DOI. The abstract says that the paper gives a constructive algebraic proof that bimatrix games have equilibrium points, that the proof leads to a scheme to compute one, and that in a nondegenerate case the number of equilibrium points is finite and odd.
