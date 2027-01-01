@@ -31,7 +31,7 @@ Chứng minh chỉ cần giá trị của $\Omega$, không cần cấu trúc c�
 ## Từ các nhân tử đến các môđun Verma
 
 ::: proposition prop:wkch-linkage (Đặc trưng trên mặt cầu) {lean="none: planned for Math3/A20/Ch07Character.lean, which is not written yet"}
-Cho $A$ đối xứng hóa được, $\Lambda \in \mathfrak{h}^*$, và $V$ là một thương của $M(\Lambda)$. Có các số nguyên $c_\lambda$, $\lambda \in S(\Lambda)$, với $c_\Lambda = 1$ và
+Cho $A$ đối xứng hóa được, $\Lambda \in \mathfrak{h}^*$, và $V$ là một thương của $M(\Lambda)$. Có các số nguyên $c_\lambda$, $\lambda \in S(\Lambda)$, sao cho $c_\Lambda = 1$ và
 $$ e^\rho R \operatorname{ch} V = \sum_{\lambda \in S(\Lambda)} c_\lambda\, e^{\lambda + \rho} . $$ {#eq:wkch-linkage}
 :::
 
