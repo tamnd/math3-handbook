@@ -1,0 +1,14 @@
+# The labels of figs/F12/f12-rena-ferrari.py in Vietnamese.
+'$x$': '$x$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$-40$': '$-40$'
+'$-20$': '$-20$'
+'$20$': '$20$'
+'$60$': '$60$'
+'$0$': '$0$'
+'$0.6444$': '$0.6444$'
+'$3.0999$': '$3.0999$'
+'$x^4 + 6x^2 + 36 - 60x$': '$x^4 + 6x^2 + 36 - 60x$'
+alt:
+  f12-rena-ferrari: "Đồ thị của x mũ bốn cộng 6 x bình phương cộng 36 trừ 60 x với x từ -0.5 tới 3.6. Nó bắt đầu ở cao bên trái, đi xuống qua trục x gần 0.644, đạt giá trị thấp nhất gần -44 tại khoảng x = 2, và đi lên qua trục x lần nữa gần 3.100. Các điểm chấm đánh dấu hai giao điểm."

@@ -1,0 +1,15 @@
+# The labels of figs/F12/f12-rena-cube-flat.py in Vietnamese.
+'$x^3$': '$x^3$'
+'$8$': '$8$'
+'$x^2v$': '$x^2v$'
+'$2.928$': '$2.928$'
+'$xv^2$': '$xv^2$'
+'$1.072$': '$1.072$'
+'$x$': '$x$'
+'$v$': '$v$'
+'(a)~front layer, depth $x$': '(a)~lớp trước, độ sâu $x$'
+'$v^3$': '$v^3$'
+'$0.392$': '$0.392$'
+'(b)~back layer, depth $v$': '(b)~lớp sau, độ sâu $v$'
+alt:
+  f12-rena-cube-flat: "Hai hình vuông đặt cạnh nhau, mỗi hình có cạnh u và mỗi hình bị một đường đứng và một đường nằm ngang cắt tại x và v. Hình vuông bên trái là lớp trước có độ sâu x: các ô của nó chứa x^3 = 8, hai lần x^2 v = 2.928 và x v^2 = 1.072. Hình vuông bên phải là lớp sau có độ sâu v: các ô của nó chứa x^2 v = 2.928, hai lần x v^2 = 1.072 và v^3 = 0.392. Các cạnh được đánh dấu x và v."
