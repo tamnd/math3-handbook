@@ -1,0 +1,12 @@
+key: liptonmarkakismehta2003
+type: inproceedings
+authors: [Richard J. Lipton, Evangelos Markakis, Aranyak Mehta]
+title: Playing large games using simple strategies
+booktitle: Proceedings of the 4th ACM Conference on Electronic Commerce (EC 2003)
+publisher: ACM
+pages: 36-41
+year: 2003
+doi: 10.1145/779928.779933
+url: http://pages.cs.aueb.gr/~markakis/research/ec03-approx-nash.pdf
+open: true
+note: Read in full from the copy on the site of Markakis. Theorem 1 says that for payoffs in [0, 1] and every k at least 12 ln n / epsilon^2 there is an epsilon-Nash equilibrium of k-uniform strategies, which gives a search in time n^O(ln n / epsilon^2). The introduction recalls that small games with three players and rational payoffs can have only irrational equilibria.

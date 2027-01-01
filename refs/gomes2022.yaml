@@ -1,0 +1,11 @@
+key: gomes2022
+type: article
+authors: [M. Gabriela M. Gomes, Marcelo U. Ferreira, Rodrigo M. Corder, Jessica G. King, Caetano Souto-Maior, Carlos Penha-Gonçalves, Guilherme Gonçalves, Maria Chikina, Wesley Pegden, Ricardo Aguas]
+title: Individual variation in susceptibility or exposure to SARS-CoV-2 lowers the herd immunity threshold
+journal: Journal of Theoretical Biology
+volume: 540
+year: 2022
+pages: "111063"
+doi: 10.1016/j.jtbi.2022.111063
+open: true
+note: Puts a distribution of susceptibility or exposure into SIR and SEIR models, shows that variation lowers the herd immunity threshold, and recalls early remarks on unequal susceptibility by McKendrick in 1939 and by Gart in 1968.

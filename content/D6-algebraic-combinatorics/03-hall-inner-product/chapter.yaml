@@ -1,0 +1,5 @@
+title: The classical bases and the Hall inner product
+budget: 26
+concepts: [contingency-table, cauchy-kernel, hall-inner-product, forgotten-symmetric-function, skewing-operator]
+figures: [d6-hinn-tables, d6-hinn-triangular, d6-hinn-lattice, d6-hinn-bases, d6-hinn-skewing, d6-hinn-graphs]
+sources: [macdonald1995, stanley1999, gessel1990, redfield1927]
