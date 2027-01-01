@@ -579,6 +579,8 @@ symbols:
     local:
       - scope: A18/06-cyclic-algebras-crossed-products
         meaning: 'the norm \prod_{\sigma \in G} \sigma(a) of an element a of K for a finite group G of automorphisms of K, as N(a)'
+      - scope: C21/04-computing-equilibria
+        meaning: 'the length of the path with the dropped label k'
       - scope: A20/04-real-imaginary-roots
         meaning: 'the set of the positive roots alpha with w(alpha) negative, as N(w)'
       - scope: C24/03-observability
@@ -1100,6 +1102,9 @@ symbols:
         meaning: 'the long line, a copy of [0, 1) for each countable ordinal'
       - scope: C23/03-structured-populations
         meaning: 'the Leslie matrix of an age-structured population'
+      - scope: D6/03-hall-inner-product
+        meaning: 'the dual Cauchy kernel, the product of the 1 + x_i y_j'
+        concept: cauchy-kernel
       - scope: C24/04-stabilization
         meaning: 'the gain matrix of a Luenberger observer, with the error matrix A - L C'
         concept: luenberger-observer
@@ -1277,6 +1282,9 @@ symbols:
         meaning: 'the inner product of two words of n bits modulo 2'
       - scope: N15/01-holomorphic-functions
         meaning: 'the inner product of \mathbb{C}^n, linear in the first slot, the sum of z_j \bar w_j'
+      - scope: D6
+        meaning: 'the Hall inner product of two symmetric functions, with <h_\lambda, m_\mu> = 1 if \lambda = \mu and 0 if not'
+        concept: hall-inner-product
   - latex: '.^{\perp}'
     meaning: the orthogonal complement of a subspace
     concept: orthogonal-complement
@@ -1292,6 +1300,9 @@ symbols:
         meaning: 'the subspace of the vectors that are orthogonal to a subset with respect to a form'
       - scope: A14/03-boolean-algebras-stone-duality
         meaning: 'the largest open set disjoint from an open set O, the complement of its closure, as O^\perp'
+      - scope: D6
+        meaning: 'the skewing operator of a symmetric function f, the adjoint of the product with f, as f^\perp'
+        concept: skewing-operator
   - latex: 'P'
     meaning: the projection matrix on a subspace
     concept: projection-matrix
@@ -1299,6 +1310,8 @@ symbols:
     local:
       - scope: A20/06-integrable-highest-weight
         meaning: 'the integral weights'
+      - scope: C21/04-computing-equilibria
+        meaning: 'the best-response polytope of the row player, the points x >= 0 with B^T x <= 1'
       - scope: C21/01-strategic-games
         meaning: 'Rosenthal''s potential of a congestion game'
       - scope: P5/10-gaussian-channel
@@ -1343,6 +1356,8 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the best-response polytope of the column player, the points y >= 0 with A y <= 1'
       - scope: A20/02-kac-moody-by-generators
         meaning: 'the root lattice, the integer span of the simple roots of a realization'
       - scope: F10/06-internal-logic
@@ -1393,6 +1408,9 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the residual kernel $(P(x, \cdot) - \varepsilon \nu)/(1 - \varepsilon)$ on a small set'
+        concept: split-chain
       - scope: G14/06-riemann-roch-curves
         meaning: 'the ramification divisor of a finite separable morphism of smooth curves'
       - scope: C3/13-preconditioning
@@ -2052,6 +2070,9 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the atom $C \times \{1\}$ of the split chain'
+        concept: atom-of-chain
       - scope: D14/12-hardness-of-approximation
         meaning: 'the ratio 0.878567... of the random plane for MAX-CUT'
       - scope: T4/06-curves-finite-fields
@@ -2647,6 +2668,8 @@ symbols:
         meaning: 'the running cost of a control problem, as f(x, u)'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the image Gx/\sqrt k or Rx/\sqrt k of a point x, as f(x)'
+      - scope: D6/03-hall-inner-product
+        meaning: 'a symmetric function f in the variables x_1, x_2, ..., y_1, y_2, ..., as f(x, y)'
   - latex: '\Gamma_{.}'
     meaning: the graph of a function
     concept: graph-of-function
@@ -3179,6 +3202,8 @@ symbols:
     local:
       - scope: A20/05-affine-loop-algebras
         meaning: 'the twisted loop algebra of an automorphism'
+      - scope: C21/04-computing-equilibria
+        meaning: 'the set of the labels of a point of P or Q'
       - scope: A14/05-ordered-groups-holder
         meaning: 'the set of the fractions m/n with e^m <= g^n, for an element g of an Archimedean ordered group, as L(g)'
       - scope: A20/06-integrable-highest-weight
@@ -4744,6 +4769,9 @@ symbols:
       - scope: C24/02-controllability
         meaning: 'the reachable set at the time T from the state x^0, as R_T(x^0)'
         concept: reachable-set
+      - scope: D6/03-hall-inner-product
+        meaning: 'the coefficient of m_\mu in p_\lambda, the number of ways to give the parts of \lambda to the places of \mu, as R_{\lambda\mu}'
+        concept: power-sum-symmetric-function
   - latex: 'o(.)'
     meaning: a function that is small compared with g near a point, as f(x) = o(g(x)) for x \to a
     concept: little-o-at-point
@@ -6628,6 +6656,8 @@ symbols:
     local:
       - scope: C13/01-monte-carlo-integration
         meaning: 'the square integrable functions on $[0, 1]^d$ with variance at most 1'
+      - scope: D6/03-hall-inner-product
+        meaning: 'the part of degree d of the product of the 1 + x_i x_j over all i < j'
   # D11 Olympiad Combinatorics, Chapter 12
   - latex: '\operatorname{mex} .'
     meaning: the least natural number that is not in a finite set S of natural numbers, as mex S
@@ -11490,6 +11520,8 @@ symbols:
     concept: adjunction-counit
     volume: F6
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the bound on the regret of each player in an ε-Nash equilibrium'
       - scope: P8/01-sub-gaussian
         meaning: with an index, independent random signs
       - scope: G13/02-spectrum-of-a-ring
@@ -12249,6 +12281,9 @@ symbols:
     meaning: the successor
     concept: initial-function
     volume: F5
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the successor circuit of an instance of END-OF-LINE'
   - latex: '\operatorname{proj}^k_i'
     meaning: the projection of k arguments onto the i-th
     concept: initial-function
@@ -12578,6 +12613,9 @@ symbols:
         concept: kernel-of-translations
       - scope: G25/03-projective-space-axioms
         meaning: the endomorphisms of the group T of elations that keep the elations with each centre
+      - scope: D6/03-hall-inner-product
+        meaning: 'the Cauchy kernel, the product of the 1/(1 - x_i y_j)'
+        concept: cauchy-kernel
       - scope: C24/04-stabilization
         meaning: 'the gain matrix of a state feedback u = K x, with the matrix A + B K of the closed loop'
         concept: pole-placement
@@ -13295,6 +13333,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the golden ratio'
       - scope: C21/03-nash-fixed-points
         meaning: 'the Nash map of a finite game, which moves each mixed strategy toward the pure strategies with a gain'
       - scope: C17/12-path-following
@@ -14046,6 +14086,9 @@ symbols:
         meaning: 'the space of the functions P(x)e^{-x} with polynomials P of degree less than n, as N_n'
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the number of linear extensions of a poset with the fixed element z in place i, as N_i'
+      - scope: D6/03-hall-inner-product
+        meaning: 'the number of contingency tables with row sums \lambda and column sums \mu, as N_{\lambda\mu}'
+        concept: contingency-table
   - latex: '. \ast_{.} .'
     meaning: the amalgamated free product G_1 *_H G_2 of two groups over H
     concept: amalgamated-free-product
@@ -14818,6 +14861,8 @@ symbols:
         meaning: 'a lift of Frobenius, an endomorphism of the sheaf of functions of a lift modulo p^2'
       - scope: C23/03-structured-populations
         meaning: 'the births G(t) to the females that are alive at the time 0'
+      - scope: D6/03-hall-inner-product
+        meaning: 'the product of the 1 + x_i x_j over all i < j, the series of all finite graphs on 1, 2, ...'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -20837,6 +20882,9 @@ symbols:
     meaning: "Kannan's set for the exponent k"
     volume: D14
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the length of the $k$-th cycle of the split chain'
+        concept: regeneration-time
       - scope: D13/01-chains-and-antichains
         meaning: 'the level k of a poset, the set of the elements x with h(x) = k'
       - scope: P4/02-countable-chains
@@ -23279,6 +23327,9 @@ symbols:
   - latex: 'G_k'
     meaning: 'two triangles that are joined by three paths with k edges each'
     volume: C7
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the graph of the pairs of vertices with all labels except possibly k'
   # N15 Several Complex Variables, Chapter 4
   - latex: '\operatorname{PSH}(.)'
     meaning: 'the plurisubharmonic functions on an open set, as \operatorname{PSH}(\Omega)'
@@ -23707,6 +23758,10 @@ symbols:
   - latex: 'f_\lambda'
     meaning: 'the differential of a lift of Frobenius on the open set U_\lambda, divided by p, as a map of 1-forms'
     volume: G14
+    local:
+      - scope: D6/03-hall-inner-product
+        meaning: 'the forgotten symmetric function \omega(m_\lambda)'
+        concept: forgotten-symmetric-function
   - latex: 'h_{\lambda\mu}'
     meaning: 'the map from 1-forms on the twist to functions with f_\mu - f_\lambda = d h_{\lambda\mu}'
     volume: G14
@@ -24136,6 +24191,9 @@ symbols:
     meaning: 'the function t <c, x> + phi(x) whose minimizer is the point x(t) of the central path'
     concept: central-path
     volume: C17
+    local:
+      - scope: C21/04-computing-equilibria
+        meaning: 'the Fibonacci numbers with f_0 = 1, f_1 = 2'
   - latex: 'x_F'
     meaning: 'the analytic centre of Q for a barrier phi, the minimizer of phi'
     concept: central-path
@@ -25309,6 +25367,19 @@ symbols:
     meaning: 'the Latin hypercube estimator, the mean of $f$ over a Latin hypercube sample'
     concept: latin-hypercube-sampling
     volume: C13
+  # C13 Monte Carlo Methods, Chapter 6
+  - latex: '\tau_A^+'
+    meaning: 'the return time $\inf\{n \ge 1 : X_n \in A\}$ of a set $A$'
+    concept: harris-recurrent-chain
+    volume: C13
+  - latex: '\check{P}'
+    meaning: 'the split kernel on $E \times \{0, 1\}$, which draws the next state and then a new coin'
+    concept: split-chain
+    volume: C13
+  - latex: '\check{X}_n'
+    meaning: 'the split chain $(X_n, Y_n)$, the state with its coin'
+    concept: split-chain
+    volume: C13
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
     meaning: a partial combinatory algebra
@@ -25921,3 +25992,12 @@ symbols:
     meaning: 'the shifted block Hankel matrix with the block h_{i+j} at the place (i, j), as H^\sigma_{r,s}'
     concept: block-hankel-matrix
     volume: C24
+  # C21 Game Theory, Chapter 4
+  - latex: '\operatorname{pred}'
+    meaning: 'the predecessor circuit of an instance of END-OF-LINE'
+    concept: end-of-line-problem
+    volume: C21
+  - latex: '0^n'
+    meaning: 'the string of n zeros'
+    concept: end-of-line-problem
+    volume: C21
