@@ -5372,6 +5372,8 @@ symbols:
         meaning: 'the degree of $v$, its number of neighbours'
       - scope: G25/01-projective-plane-axioms
         meaning: 'the distance of two vertices x and y in the incidence graph, as d(x, y)'
+      - scope: A17/06-spectral-perturbation
+        meaning: 'the matching distance of two lists alpha and beta of n complex numbers, the least over the pairings of the largest distance of a pair, as d(\alpha, \beta)'
   # N1 Calculus, Chapter 17
   - latex: '\varphi_{.}'
     meaning: the Picard iterate number n of an initial value problem
@@ -7076,6 +7078,8 @@ symbols:
         meaning: 'the Dirichlet series of a harmonic sum, the sum of \lambda_k \mu_k^{-s}'
       - scope: P7/12-convolution-theorem
         meaning: 'the limit of the likelihood ratios of the local parameter h against 0, as \Lambda(h) = e^{h^T \Delta - h^T I h/2}'
+      - scope: A17/06-spectral-perturbation
+        meaning: 'the list of the n eigenvalues of A \in M_n, each repeated by its algebraic multiplicity, in any order, as \Lambda(A)'
   # T1 Elementary Number Theory, Chapter 6
   - latex: 'r_2(.)'
     meaning: the number of pairs of integers (x, y) with x^2 + y^2 = n
@@ -23003,6 +23007,8 @@ symbols:
     local:
       - scope: G24/10-circle-inversion
         meaning: 'the image of the point P under an inversion'
+      - scope: A17/06-spectral-perturbation
+        meaning: 'the complementary projection I - P of an orthogonal projection P'
   - latex: 'N_B'
     meaning: 'the matrix with a row for each vertex and a column for each arc in B'
     volume: C7
@@ -26341,6 +26347,11 @@ symbols:
     meaning: 'the shifted block Hankel matrix with the block h_{i+j} at the place (i, j), as H^\sigma_{r,s}'
     concept: block-hankel-matrix
     volume: C24
+  # A17 Matrix Analysis, Chapter 6
+  - latex: '\lVert \sin\Theta \rVert_\Phi'
+    meaning: 'the norm \lVert Q''P \rVert_\Phi for orthogonal projections P and Q of the same rank, a symmetric gauge function of the sines of the principal angles'
+    concept: orthogonal-projection
+    volume: A17
   # C21 Game Theory, Chapter 4
   - latex: '\operatorname{pred}'
     meaning: 'the predecessor circuit of an instance of END-OF-LINE'

@@ -1,0 +1,11 @@
+key: elsner1985
+type: article
+authors: [L. Elsner]
+title: An optimal bound for the spectral variation of two matrices
+journal: Linear Algebra and its Applications
+volume: 71
+year: 1985
+pages: 77-80
+doi: 10.1016/0024-3795(85)90236-8
+open: false
+note: Not opened; the data come from the Crossref record and agree with reference 7 of Müller-Hermes and Szehr. Source of the inequality |det(zI - X)| <= ||X - Y|| (||X|| + ||Y||)^(n-1) and of the bound with exponent 1/n for the spectral variation.

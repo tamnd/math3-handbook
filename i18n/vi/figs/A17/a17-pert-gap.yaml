@@ -1,0 +1,10 @@
+# The labels of figs/A17/a17-pert-gap.py in Vietnamese.
+'$a$': '$a$'
+'$b$': '$b$'
+'$c$': '$c$'
+'$r$': '$r$'
+'$\delta$': '$\delta$'
+'$\text{eigenvalues of } B$': '$\text{các trị riêng của } B$'
+'$\text{eigenvalues of } A$': '$\text{các trị riêng của } A$'
+alt:
+  a17-pert-gap: "Hai trục số nằm ngang. Trên trục trên, ba chấm màu nằm trong khoảng được đánh dấu từ 1 đến 2. Trên trục dưới, một dải nhạt phủ khoảng từ 0.5 đến 2.5, không có chấm nào trong dải, và bốn chấm đen nằm ngoài dải, hai chấm ở mỗi bên. Các dấu ngoặc nhọn đánh dấu độ rộng delta của dải ở mỗi bên của khoảng, và tâm c với nửa độ dài r."
