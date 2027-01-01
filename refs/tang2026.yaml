@@ -1,0 +1,8 @@
+key: tang2026
+type: preprint
+authors: [Qiyue Tang]
+title: A truncated singular-value bound for spectral variation of normal matrices
+year: 2026
+arxiv: "2609.09177"
+open: true
+note: Preprint, version 2 of 2 October 2026 (math.RA), opened on arXiv. Section 1 gives the history of the matching distance for normal matrices (Hoffman-Wielandt, Mirsky, Holbrook, Krause, Bhatia-Davis-McIntosh, the constant below 2.9038872828). Theorem 1.1 bounds the squared matching distance by the sum of the first floor((n+1)/2) squared singular values of A - B, so the constant is at most sqrt(2) for n = 3. Not refereed when this chapter was written.

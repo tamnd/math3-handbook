@@ -1,0 +1,14 @@
+key: ershov2012
+type: article
+authors: [Mikhail Ershov]
+title: "Golod-Shafarevich groups: a survey"
+journal: International Journal of Algebra and Computation
+volume: 22
+number: 5
+year: 2012
+pages: "1230001"
+doi: 10.1142/S0218196712300010
+arxiv: "1206.0490"
+url: https://arxiv.org/abs/1206.0490
+open: true
+note: "Read in the arXiv version (v1), opened on 2026-12-31; the journal data are those of the arXiv page and agree with Crossref (article number 1230001). Section 2.2 states the Kurosh-Levitzky problem (is a finitely generated nil algebra finite dimensional?) and Theorem 2.4 (Golod): for every field K and every d >= 2 there is a d-generated associative nil algebra over K of infinite dimension. Theorem 2.5 (Golod): for every prime p and d >= 2 there is an infinite d-generated p-torsion group. The references give Golod, Izv. Akad. Nauk SSSR Ser. Mat. 28 (1964) 273-276, and Golod and Shafarevich, the same volume, 261-272."

@@ -9089,6 +9089,30 @@ Terms that the plan homes, by chapter:
 | 12 | split reductive group; quasi-split group; star action of Galois | nhóm reductive chẻ ra; nhóm tựa chẻ ra; tác động sao của Galois |
 | 12 | Lang's theorem; Langlands dual group; L-group | định lý Lang; nhóm đối ngẫu Langlands; nhóm L |
 
+A11 Chapter 1 chose these words in the translation and the second reading. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| augmentation ideal | iđêan bổ sung |
+| comorphism (of Frobenius) | đối cấu xạ |
+| relative Frobenius | cấu xạ Frobenius tương đối |
+| dual numbers; the ring k[ε] | các số đối ngẫu; vành các số đối ngẫu |
+| fat point | điểm béo |
+| derivation; derivation into k_e | phép suy dẫn, as in A9; G7 calls a derivation at a point phép đạo hàm tại điểm đó, and the text says so once |
+| respects (a map, a structure) | tương thích với |
+| preserves | bảo toàn |
+| factorial ring | miền phân tích duy nhất |
+| evaluation | phép lấy giá trị |
+| antipode | ánh xạ đối cực |
+| pullback; fibre | phép kéo lùi; thớ |
+| affine algebraic group (of points) | nhóm đại số afin |
+| reduced subgroup scheme | lược đồ nhóm con rút gọn |
+| as groups; as algebras | với tư cách nhóm; với tư cách đại số |
+| write X for Y | ký hiệu Y là X, or viết X để chỉ Y |
+| occurs (every value occurs) | đạt được |
+| Conventions (heading); What comes next (last section) | Quy ước; Tiếp theo là gì |
+| plan of the proof | kế hoạch chứng minh |
+
 ### 5.75 Homotopy theory (G10)
 
 These words were decided from the plan `docs/plan/112_g10.md` before the first chapter, and compared with the registry and with the words of G1, G5, A10, F6, F11, G11 and G27 in this file. Words of those volumes stay: đồng luân, tương đương đồng luân, kiểu đồng luân, không gian co rút được, phép co rút biến dạng, tính chất mở rộng đồng luân, trụ ánh xạ, phép treo, nón, nhóm cơ bản, không gian phủ, phức CW, ô, đồng điều kỳ dị, đồng điều tế bào, đồng điều rút gọn, đồng cấu Hurewicz, định lý cắt bỏ, định lý hệ số phổ dụng, tích cup, công thức Künneth, bất biến Hopf, không gian thấu kính, tổng nêm, ánh xạ thương, dãy phổ, trang của một dãy phổ, cặp khớp, phức có lọc, đồng cấu Bockstein, lớp cản trở, hàm tử Ext, hàm tử Tor, phạm trù tam giác, tiền bó, bổ đề Yoneda, phép liên hợp, mở rộng Kan trái, phạm trù abel, dãy khớp, bổ đề năm, nhóm abel, điểm gốc, thớ, dãy thớ, thân, thân ổn định, miền ổn định, H-không gian, định lý treo Freudenthal, ánh xạ n-liên thông, phân thớ, thớ hóa, thớ hóa Serre, không gian đáy, không gian toàn phần, tích smash, tương đương đồng luân yếu, không gian vòng, không gian đường, không gian Eilenberg-MacLane, bình phương Steenrod, đa tạp Stiefel, dãy Gysin.

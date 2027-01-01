@@ -1,0 +1,13 @@
+key: brockett1983
+type: incollection
+authors: [Roger W. Brockett]
+title: Asymptotic stability and feedback stabilization
+booktitle: Differential Geometric Control Theory
+publisher: Birkhäuser
+series: Progress in Mathematics
+volume: 27
+year: 1983
+pages: 181-191
+url: https://zbmath.org/?q=an:0528.93051
+open: false
+note: Proves that a system with a continuously differentiable stabilizing feedback has a field whose image contains a neighbourhood of the equilibrium. The data come from zbMATH (Zbl 0528.93051), since Crossref has no record; the text was not opened here, and the content is as reported by Sontag (1998, Theorem 22 in Section 5.9, and the notes in Section 5.10, p. 260).
