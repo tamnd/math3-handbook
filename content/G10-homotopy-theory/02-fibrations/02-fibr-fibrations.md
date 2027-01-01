@@ -6,7 +6,7 @@ A covering lifts homotopies from every space. Section 2.1 lifted paths along the
 
 ## Two kinds of fibration
 
-Let $p \colon E \to B$ be a map. For a homotopy $G \colon Y \times I \to B$ we write $g_t = G(\cdot, t)$. A **lift** of $G$ is a homotopy $\tilde{G} \colon Y \times I \to E$ with $p \circ \tilde{G} = G$. For $b \in B$ the **fibre** over $b$ is $F_b = p^{-1}(b)$.
+Let $p \colon E \to B$ be a map. For a homotopy $G \colon Y \times I \to B$ we write $g_t = G(\cdot, t)$. A lift of $G$ is a homotopy $\tilde{G} \colon Y \times I \to E$ with $p \circ \tilde{G} = G$. For $b \in B$ the fibre over $b$ is $F_b = p^{-1}(b)$.
 
 ::: definition def:fibr-hurewicz-fibration (Hurewicz fibration) {lean="none: Mathlib has no homotopy lifting property for a general map"}
 Let $p \colon E \to B$ be a map and $Y$ a space. Suppose that for each homotopy $G \colon Y \times I \to B$ and each map $\tilde{g}_0 \colon Y \to E$ with $p \circ \tilde{g}_0 = g_0$ there is a lift $\tilde{G}$ of $G$ with $\tilde{G}(\cdot, 0) = \tilde{g}_0$. Then $p$ has the homotopy lifting property for $Y$. The map $p$ is a **Hurewicz fibration** if it has the homotopy lifting property for every space $Y$.

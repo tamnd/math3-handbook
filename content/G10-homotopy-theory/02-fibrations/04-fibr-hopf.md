@@ -8,7 +8,7 @@ The long exact sequence needs fibre bundles to work on. This section builds two 
 
 Let $\mathbb{K}$ be $\mathbb{C}$ or the quaternions $\mathbb{H}$, and let $d = 2$ or $d = 4$ be its dimension over $\mathbb{R}$. We use four facts about $\mathbb{H}$: its product is associative, the conjugate satisfies $\overline{pq} = \bar{q} \bar{p}$, $p \bar{p} = \bar{p} p = |p|^2$, and so $|pq|^2 = p q \bar{q} \bar{p} = |p|^2 |q|^2$. A nonzero $p$ has the inverse $p^{-1} = \bar{p} / |p|^2$. The unit elements of $\mathbb{K}$ form the sphere $S^{d-1}$, a group under the product.
 
-In $\mathbb{K}^{n+1}$ let $|z|^2 = \sum_a |z_a|^2$, so the unit sphere is $S^{d(n+1) - 1}$. The group $S^{d-1}$ acts on it from the right by $z \lambda = (z_0 \lambda, \dots, z_n \lambda)$, and $|z \lambda| = |z|$. The **quaternionic projective space** $\mathbb{H}P^n$ is the orbit space $S^{4n+3} / S^3$ of this action, and we write $[z]$ for the class of $z$. For $\mathbb{K} = \mathbb{C}$ the orbit space is $\mathbb{C}P^n$, as defined in G5 before @prop:cw-projective, since $\mathbb{C}$ is commutative. In both cases we write $q \colon S^{d(n+1)-1} \to \mathbb{K}P^n$ for the quotient map.
+In $\mathbb{K}^{n+1}$ let $|z|^2 = \sum_a |z_a|^2$, so the unit sphere is $S^{d(n+1) - 1}$. The group $S^{d-1}$ acts on it from the right by $z \lambda = (z_0 \lambda, \dots, z_n \lambda)$, and $|z \lambda| = |z|$. The quaternionic projective space $\mathbb{H}P^n$ is the orbit space $S^{4n+3} / S^3$ of this action, and we write $[z]$ for the class of $z$. For $\mathbb{K} = \mathbb{C}$ the orbit space is $\mathbb{C}P^n$, as defined in G5 before @prop:cw-projective, since $\mathbb{C}$ is commutative. In both cases we write $q \colon S^{d(n+1)-1} \to \mathbb{K}P^n$ for the quotient map.
 
 The octonions $\mathbb{O}$ are defined below. With them, we state the three Hopf bundles.
 
@@ -28,7 +28,7 @@ Let $h_i(z) = ([z], \, z_i / |z_i|)$ on $q^{-1}(U_i)$, and let $g_i(b, \lambda) 
 Part 3 is proved after @lem:fibr-octonions.
 :::
 
-For $n = 1$, part 1 is the Hopf map $\eta \colon S^3 \to \mathbb{C}P^1 = S^2$ of @eq:hhgp-hopf-map. @fig:fibr-hopf-tori shows its fibres.
+Each of the three bundles, and each bundle of part 1 or part 2, is called a **Hopf fibration**. For $n = 1$, part 1 is the Hopf map $\eta \colon S^3 \to \mathbb{C}P^1 = S^2$ of @eq:hhgp-hopf-map. G4 met this map as a submersion, the [[hopf-map|Hopf map]] of smooth manifolds. @fig:fibr-hopf-tori shows its fibres.
 
 ## The octonions
 
@@ -78,7 +78,7 @@ The same formulas with quaternions in place of octonions give a bundle $S^7 \to 
 
 ## The classical groups
 
-Let $O(n)$ be the group of real orthogonal $n \times n$ matrices and $SO(n)$ its subgroup of determinant $1$. Let $U(n)$ be the group of complex unitary $n \times n$ matrices and $SU(n)$ its subgroup of determinant $1$. They have the topology of subspaces of $\mathbb{R}^{n^2}$ or $\mathbb{C}^{n^2}$, and they are compact. For $1 \le k \le n$ the **Stiefel manifold** $V_k(\mathbb{R}^n)$ is the space of orthonormal $k$-tuples $(v_1, \dots, v_k)$ in $\mathbb{R}^n$, a compact subspace of $(\mathbb{R}^n)^k$. So $V_1(\mathbb{R}^n) = S^{n-1}$ and $V_n(\mathbb{R}^n) = O(n)$.
+Let $O(n)$ be the group of real orthogonal $n \times n$ matrices and $SO(n)$ its subgroup of determinant $1$. Let $U(n)$ be the group of complex unitary $n \times n$ matrices and $SU(n)$ its subgroup of determinant $1$. They have the topology of subspaces of $\mathbb{R}^{n^2}$ or $\mathbb{C}^{n^2}$, and they are compact. For $1 \le k \le n$ the Stiefel manifold $V_k(\mathbb{R}^n)$ is the space of orthonormal $k$-tuples $(v_1, \dots, v_k)$ in $\mathbb{R}^n$, a compact subspace of $(\mathbb{R}^n)^k$. So $V_1(\mathbb{R}^n) = S^{n-1}$ and $V_n(\mathbb{R}^n) = O(n)$.
 
 We view a matrix $B$ of $G(n)$ as the matrix $\operatorname{diag}(B, 1)$ of $G(n + 1)$, and $\mathbb{R}^{n-1}$ as the vectors of $\mathbb{R}^n$ whose last coordinate is $0$. Let $e_1, \dots, e_{n+1}$ be the standard basis.
 
