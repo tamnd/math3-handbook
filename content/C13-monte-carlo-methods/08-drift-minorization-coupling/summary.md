@@ -16,12 +16,14 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $V$, $\gamma$, $K$ | a drift function and its constants @eq:drmc-drift | @sec:drmc-drift |
+| $b$ | the constant of the drift $PV \le \lambda V + b\mathbf{1}_F$ | @sec:drmc-countable |
 | $\lVert \varphi \rVert_\beta$ | the weighted supremum norm | @sec:drmc-drift |
 | $\rho_\beta$ | the weighted total variation distance | @sec:drmc-drift |
 | $\bar\alpha$ | the contraction constant @eq:drmc-harris-constants | @sec:drmc-harris |
 | $C_\pi$ | the constant $2 + \beta\pi(V)$ of the geometric bound | @sec:drmc-harris |
 | $\bar f$ | the centred function $f - \pi(f)$ | @sec:drmc-poisson |
-| $g$ | the solution of the Poisson equation | @sec:drmc-poisson |
+| $g$, $a$, $b$ | the step density, the tail rate and the step bound of random walk Metropolis | @sec:drmc-mh-geometric |
+| $g$ | the solution of the Poisson equation, in Sections 8.6 to 8.8 | @sec:drmc-poisson |
 | $v_k$ | the conditional variance of a martingale difference | @sec:drmc-martingale-clt |
 | $\sigma^2_\infty(f)$ | the asymptotic variance of a chain average | @sec:drmc-chain-clt |
-| $\hat\sigma^2_{BM}$, $b$, $a$ | the batch means estimator, the batch size and the number of batches | @sec:drmc-batch-means |
+| $\hat\sigma^2_{BM}$, $b$, $a$ | the batch means estimator, the batch size and the number of batches, in Section 8.9 | @sec:drmc-batch-means |

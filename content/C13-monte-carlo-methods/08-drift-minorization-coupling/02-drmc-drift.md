@@ -6,7 +6,7 @@ In this chapter $(E, \mathcal{E})$ is a measurable space and $P$ is a Markov ker
 
 ## The drift condition
 
-::: definition def:drmc-geometric-drift (Geometric drift condition) {lean="none: not in Mathlib; stated for a kernel in the planned Math3/C13/Ch08Drift.lean"}
+::: definition def:drmc-geometric-drift (Geometric drift condition) {lean="none: not in Mathlib; the planned Math3/C13/Ch08Drift.lean states it for a kernel as Math3.C13.Ch08.GeometricDrift"}
 Let $V : E \to [0, \infty)$ be measurable, and let $0 < \gamma < 1$ and $K \ge 0$. The kernel $P$ satisfies the **geometric drift condition** with $V$, $\gamma$ and $K$ if
 $$ PV(x) \le \gamma V(x) + K \qquad \text{for all } x \in E . $$ {#eq:drmc-drift}
 :::
@@ -17,7 +17,7 @@ For the AR(1) chain $X_{n+1} = \rho X_n + s Z_{n+1}$ of Chapter 6, with $0 < |\r
 $$ PV(x) = 1 + \rho^2 x^2 + s^2 = \rho^2 V(x) + 2 (1 - \rho^2) , $$
 so @eq:drmc-drift holds with $\gamma = \rho^2$ and $K = 2(1 - \rho^2)$, with equality. The level $2K/(1 - \gamma) = 4$ does not depend on $\rho$. The program checks $PV(2) = 2.75$ for $\rho = 0.5$ and $PV(2) = 4.43$ for $\rho = 0.9$ by quadrature.
 
-::: proposition prop:drmc-sqrt-drift (Powers of a drift function) {lean="none: not in Mathlib; stated for a kernel in the planned Math3/C13/Ch08Drift.lean"}
+::: proposition prop:drmc-sqrt-drift (Powers of a drift function) {lean="none: not in Mathlib; the planned Math3/C13/Ch08Drift.lean proves it for a kernel as Math3.C13.Ch08.GeometricDrift.rpow"}
 Let $P$ satisfy the geometric drift condition with $V$, $\gamma$ and $K$, and let $0 < \theta \le 1$. Then
 $$ P V^\theta \le \gamma^\theta V^\theta + K^\theta . $$
 In particular $V^{1/2}$ satisfies the condition with $\gamma^{1/2}$ and $K^{1/2}$, and $V^{1/4}$ with $\gamma^{1/4}$ and $K^{1/4}$.

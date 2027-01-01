@@ -410,6 +410,22 @@ func BatchVar(x []float64, b int) float64 {
 	return float64(b) * q / float64(a-1)
 }
 
+// AR1BlockVar returns V_m = m Var(mean of m consecutive values) for the stationary AR(1) chain with the
+// coefficient rho and the stationary variance 1, that is 1 + 2 sum_{k<m} (1 - k/m) rho^k
+// = (1 + rho)/(1 - rho) - 2 rho (1 - rho^m)/(m (1 - rho)^2).
+func AR1BlockVar(rho float64, m int) float64 {
+	fm := float64(m)
+	return (1+rho)/(1-rho) - 2*rho*(1-math.Pow(rho, fm))/(fm*(1-rho)*(1-rho))
+}
+
+// AR1BatchVarMean returns the exact mean of BatchVar(x, b) for n values of the stationary AR(1) chain:
+// with a = floor(n/b) it is b/(a - 1) (a V_b/b - V_ab/b) = V_b - (V_ab - V_b)/(a - 1).
+func AR1BatchVarMean(rho float64, n, b int) float64 {
+	a := n / b
+	vb := AR1BlockVar(rho, b)
+	return vb - (AR1BlockVar(rho, a*b)-vb)/float64(a-1)
+}
+
 // AR1Path returns n steps of AR(1) from a draw of pi = N(0, 1).
 func AR1Path(rho float64, n int, r *rand.Rand) []float64 {
 	a := chains.AR1{Rho: rho}

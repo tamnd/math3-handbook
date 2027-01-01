@@ -85,7 +85,7 @@ $$ |P^n\varphi(x) - \pi(\varphi)| = \bigl| (\delta_x P^n)(\psi) - \pi(\psi) \big
 Finally $2 + \beta V + \beta\pi(V) \le (2 + \beta\pi(V))(1 + \beta V)$, since the right side is the left side plus $\beta V + \beta^2 \pi(V) V$.
 :::
 
-The constant $C_\pi$ cannot be dropped. The contraction holds for the seminorm $[\cdot]_\beta$, and by @lem:drmc-lipschitz-norm the seminorm is $\|\varphi + c\|_\beta$ for the best constant $c$, which is not $-\pi(\varphi)$ in general. Hairer and Mattingly state the bound with such a constant [@hairermattingly2011, Theorem 1.2].
+The proof needs the constant $C_\pi$, and this chapter does not show whether it can be dropped. The contraction holds for the seminorm $[\cdot]_\beta$, and by @lem:drmc-lipschitz-norm the seminorm is $\|\varphi + c\|_\beta$ for the best constant $c$, which is not $-\pi(\varphi)$ in general. Hairer and Mattingly state the bound with such a constant [@hairermattingly2011, Theorem 1.2].
 
 Often only an iterate $P^m$ has a minorization on the level set, as for random walk Metropolis in Section 8.5.
 

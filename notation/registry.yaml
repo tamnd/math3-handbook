@@ -8746,7 +8746,7 @@ symbols:
     volume: C3
     local:
       - scope: C13/08-drift-minorization-coupling
-        meaning: 'the batch size'
+        meaning: 'the batch size in Section 8.9; the constant of the drift $PV \le \lambda V + b\mathbf{1}_F$ in Sections 8.2 and 8.4; the step bound of random walk Metropolis in Section 8.5'
       - scope: C4/11-stochastic-gradient
         meaning: 'the size of a mini-batch'
       - scope: P4/02-countable-chains
@@ -15887,7 +15887,7 @@ symbols:
     volume: P4
     local:
       - scope: C13/08-drift-minorization-coupling
-        meaning: 'the number of batches'
+        meaning: 'the number of batches in Section 8.9; the tail rate of the target in Section 8.5'
       - scope: P4/06-chains-queues
         meaning: 'the offered load \lambda/\mu'
       - scope: N9/02-transport-characteristics
@@ -15963,7 +15963,7 @@ symbols:
     volume: P4
     local:
       - scope: C13/08-drift-minorization-coupling
-        meaning: 'the solution of the Poisson equation'
+        meaning: 'the solution of the Poisson equation in Sections 8.6 to 8.8; the step density of random walk Metropolis in Section 8.5'
       - scope: P8
         meaning: a standard Gaussian variable, or a standard Gaussian vector in R^n
       - scope: C8/07-hamiltonian-mechanics

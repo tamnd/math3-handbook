@@ -8,7 +8,7 @@ This section checks the two conditions of Harris's theorem for random walk Metro
 
 ::: theorem thm:drmc-rwm-geometric (Random walk Metropolis is geometrically ergodic) {lean="none: not in Mathlib; Mathlib has no Metropolis-Hastings kernel"}
 Let $\pi$ be a continuous probability density on $\mathbb{R}$ with $\pi(x) > 0$ for all $x$. Let $a > 0$ and $x_0 \ge 0$ be such that
-$$ \log \pi(v) - \log \pi(u) \le -a (v - u) \quad \text{for } x_0 \le u \le v , \qquad \log \pi(v) - \log \pi(u) \le -a (u - v) \quad \text{for } v \le u \le -x_0 . $$ {#eq:drmc-exp-tails}
+$$ \begin{aligned} \log \pi(v) - \log \pi(u) &\le -a (v - u) \quad \text{for } x_0 \le u \le v , \\ \log \pi(v) - \log \pi(u) &\le -a (u - v) \quad \text{for } v \le u \le -x_0 . \end{aligned} $$ {#eq:drmc-exp-tails}
 Let $g$ be a symmetric step density with $g = 0$ off $[-b, b]$ and $g \ge c$ on $(-\delta, \delta)$, for some $b > 0$, $c > 0$ and $0 < \delta \le b$. For $0 < s < a$ let $V(x) = e^{s|x|}$ and
 $$ r(s) = 1 + \int_0^b g(z) \bigl( e^{-sz} + e^{(s-a)z} - 1 - e^{-az} \bigr) \, dz . $$
 Then $r(s) < 1$, and random walk Metropolis with the step density $g$ satisfies the geometric drift condition with $V$, $\gamma = r(s)$ and $K = e^{s(x_0 + 2b)}$. Every level set of $V$ is small. So $\pi$ is its only invariant probability, $\pi(V) \le K/(1 - r(s))$, and @cor:drmc-m-step gives a geometric rate in $\rho_\beta$ and in $d_{TV}$.

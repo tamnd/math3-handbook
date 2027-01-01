@@ -133,3 +133,31 @@ func TestWalk(t *testing.T) {
 		t.Fatalf("walk proof %+v", p)
 	}
 }
+
+func TestAR1BatchVarMean(t *testing.T) {
+	// V_m against the direct sum, the two values of Section 8.9, and a simulation at b = 10.
+	for _, m := range []int{1, 2, 10, 30} {
+		d := 1.0
+		for k := 1; k < m; k++ {
+			d += 2 * (1 - float64(k)/float64(m)) * math.Pow(0.9, float64(k))
+		}
+		if math.Abs(AR1BlockVar(0.9, m)-d) > 1e-12 {
+			t.Fatalf("V_%d = %g, direct sum %g", m, AR1BlockVar(0.9, m), d)
+		}
+	}
+	e10, e30 := AR1BatchVarMean(0.9, 1000000, 10), AR1BatchVarMean(0.9, 1000000, 30)
+	if math.Abs(e10-7.28) > 0.005 || math.Abs(e30-13.25) > 0.005 {
+		t.Fatalf("exact means %g and %g, want 7.28 and 13.25", e10, e30)
+	}
+	if math.Abs(19-180*(1-math.Pow(0.9, 30))/30-e30) > 0.001 || math.Abs(180*math.Pow(0.9, 30)/30-0.25) > 0.005 {
+		t.Fatal("omitted term at b = 30")
+	}
+	var v []float64
+	for s := uint64(0); s < 10; s++ {
+		v = append(v, BatchVar(AR1Path(0.9, 100000, Seeded(2026, 840+s)), 10))
+	}
+	m, se := MeanSE(v)
+	if want := AR1BatchVarMean(0.9, 100000, 10); math.Abs(m-want) > 4*se+0.01 {
+		t.Fatalf("batch means at b = 10: %g (se %g), exact mean %g", m, se, want)
+	}
+}

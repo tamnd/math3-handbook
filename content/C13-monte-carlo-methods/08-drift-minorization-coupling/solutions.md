@@ -140,7 +140,7 @@ Differentiate $\sum_{k \ge 0} \rho^k = 1/(1 - \rho)$ to get $\sum_{k \ge 1} k\rh
 ::: solution exr:drmc-harris-ar1
 (a) $C = \{|x| \le \sqrt{R - 1}\}$, and @prop:gssc-ar1-small gives $\varepsilon = 2\Phi(-|\rho|\sqrt{R - 1}/s)$. Since $\bar\alpha \ge 1 - \varepsilon + \varepsilon_0 > 1 - \varepsilon$, $1 - \bar\alpha < \varepsilon$. (b) Every admissible $R$ satisfies $R > 2K/(1 - \gamma) = 4$, so $\sqrt{R - 1} > \sqrt3$, and $\Phi$ is increasing. (c) Let $t = \sqrt3|\rho|/s$, which tends to $\infty$ as $|\rho| \to 1$. Since $1 - |\rho| \ge (1 - \rho^2)/2 = s^2/2$ and $s^2 = 3\rho^2/t^2$,
 $$ \frac{1 - \bar\alpha}{1 - |\rho|} < \frac{4\Phi(-t)}{s^2} \le \frac{4 e^{-t^2/2}}{t s^2 \sqrt{2\pi}} = \frac{4t e^{-t^2/2}}{3\rho^2\sqrt{2\pi}} \to 0 . $$
-The theorem predicts about $1/(1 - \bar\alpha)$ steps, which grows like $e^{t^2/2}$, while the true number grows like $1/(1 - |\rho|)$. Near $|\rho| = 1$ the bound is far too slow. This exercise is ours.
+The theorem predicts about $1/(1 - \bar\alpha)$ steps. Since $1 - \bar\alpha < 2\Phi(-t) \le 2e^{-t^2/2}/(t\sqrt{2\pi})$, this number grows at least like $t e^{t^2/2}$, while the true number grows like $1/(1 - |\rho|)$. Near $|\rho| = 1$ the bound is far too slow. This exercise is ours.
 :::
 
 ::: solution exr:drmc-cauchy

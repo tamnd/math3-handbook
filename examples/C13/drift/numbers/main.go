@@ -91,7 +91,8 @@ func main() {
 		rv = append(rv, drift.BatchVar(x, 1000))
 	}
 	m, se := drift.MeanSE(rv)
-	fmt.Printf("RWM f = x, batch means b = 1000, n = 10^6, 10 seeds (2026, 860..869): %.3f (se %.3f)\n", m, se)
+	fmt.Printf("RWM f = x, batch means b = 1000, n = 10^6, 10 seeds (2026, 860..869): %.3f (se %.3f); theoretical se 16.26 sqrt(2b/n)/sqrt(10) = %.3f\n",
+		m, se, 16.26*math.Sqrt(2*1000/1e6)/math.Sqrt(10))
 	var cv []float64
 	r := drift.Seeded(2026, 88)
 	for k := 0; k < 10000; k++ {
@@ -135,6 +136,11 @@ func main() {
 		fmt.Printf(" b %d: %.2f;", b, 19+gam/float64(b))
 	}
 	fmt.Printf(" MSE-optimal b* = (Gamma^2 n/sigma^4)^(1/3) = %.0f for n 10^6\n", math.Cbrt(gam*gam*1e6/(19*19)))
+	fmt.Print("AR(1) rho 0.9: exact mean V_b - (V_ab - V_b)/(a - 1) of the estimator for n 10^6, and the omitted term 180*0.9^b/b:")
+	for _, b := range bs {
+		fmt.Printf(" b %d: %.4f, %.4f;", b, drift.AR1BatchVarMean(0.9, 1000000, b), 180*math.Pow(0.9, float64(b))/float64(b))
+	}
+	fmt.Println()
 	fmt.Printf("AR(1) rho 0.5: sigma^2 %.4f, Gamma %.4f, ESS for n 10^4 %.1f\n", 1.5/0.5, -2*0.5/0.25, 1e4/3)
 	var gv []float64
 	for s := uint64(0); s < 20; s++ {
@@ -144,5 +150,8 @@ func main() {
 	gm, gse := drift.MeanSE(gv)
 	fmt.Printf("Gibbs rho 0.9, x after each sweep, exact (1 + rho^2)/(1 - rho^2) = %.4f; batch means b 1000 n 10^6 20 seeds (2026, 910..929): %.3f (se %.3f)\n",
 		1.81/0.19, gm, gse)
+	gg := -2 * 0.81 / (0.19 * 0.19)
+	fmt.Printf("Gibbs: theoretical se %.4f; Gamma %.2f; bias expansion mean at b 1000 %.3f\n",
+		1.81/0.19*math.Sqrt(2*1000/1e6)/math.Sqrt(20), gg, 1.81/0.19+gg/1000)
 	fmt.Printf("ESS/n: AR(1) 0.9 %.4f (1/19); Gibbs 0.9 %.4f\n", 1.0/19, 0.19/1.81)
 }
