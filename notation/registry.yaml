@@ -12962,8 +12962,6 @@ symbols:
         meaning: 'the holomorphically convex hull of a compact set K in a complex manifold X, as \hat K_X'
       - scope: G27/03-stone-cech-compactification
         meaning: 'the set of the z-ultrafilters that contain a zero set Z, as \hat Z, and the set of the ultrafilters on N that contain A, as \hat A'
-      - scope: D15/10-counting-and-sampling
-        meaning: 'the result of one call of the counter at the node $y$, a median of runs, as $\hat C(y)$'
   - latex: '\Omega_{.}'
     meaning: the halting probability Omega_M of a prefix-free machine M, or its approximation Omega_{M, s}
     concept: chaitin-omega
@@ -26419,6 +26417,9 @@ symbols:
     meaning: 'the extended code, spanned by the words (\chi_L, 1)'
     concept: code-of-projective-plane
     volume: G25
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the result of one call of the counter at the node $y$, a median of runs, as $\hat C(y)$'
   # G11 Characteristic Classes, Chapter 1
   - latex: '\operatorname{Gr}_{.}(.)'
     meaning: 'the Grassmannian of the planes of dimension k in \mathbb{F}^N, also for N = \infty, as \operatorname{Gr}_k(\mathbb{F}^N)'
