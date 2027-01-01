@@ -53,7 +53,7 @@ Let $x \in X$ and $V \ni x$ open. If $V = X$, then $U = X$ has $\partial U = \va
 
 For $f \in \mathcal{F}$ put $U_f = \{ f < 0 \}$ and $L_f = f^{-1}(0)$. Then $x \in U_f$, $\overline{U_f} \subseteq \{ f \le 0 \} \subseteq V$, and $\partial U_f \subseteq L_f$. We find $f$ with $\dim L_f \le n - 1$. Then $L_f$ is compact, the induction hypothesis gives $\operatorname{ind} L_f \le n - 1$, and so $\operatorname{ind} \partial U_f \le n - 1$ by @lem:indd-subspace. As $x$ and $V$ are arbitrary, this proves $\operatorname{ind} X \le n$.
 
-Basic pairs. The space $X$ is separable, so it has a countable base $\mathcal{W}$ (@thm:sax-second-countable). A basic pair is a pair $(C, D)$ of disjoint sets, each the closure of a finite union of members of $\mathcal{W}$; the empty union is allowed. There are countably many basic pairs, so countably many $n$-tuples $\tau = ((C_1, D_1), \dots, (C_n, D_n))$ of them. For such $\tau$, let $\mathcal{G}_\tau$ be the set of the $f \in \mathcal{F}$ for which there are continuous $f_1, \dots, f_n \colon X \to [-1, 1]$ with $f_i = -1$ on $C_i$, $f_i = 1$ on $D_i$, and
+Basic pairs. The space $X$ is compact, so it is a Lindelöf space, and as a metric space it has a countable base $\mathcal{W}$ (@thm:sax-second-countable). A basic pair is a pair $(C, D)$ of disjoint sets, each the closure of a finite union of members of $\mathcal{W}$; the empty union is allowed. There are countably many basic pairs, so countably many $n$-tuples $\tau = ((C_1, D_1), \dots, (C_n, D_n))$ of them. For such $\tau$, let $\mathcal{G}_\tau$ be the set of the $f \in \mathcal{F}$ for which there are continuous $f_1, \dots, f_n \colon X \to [-1, 1]$ with $f_i = -1$ on $C_i$, $f_i = 1$ on $D_i$, and
 $$ f^{-1}(0) \cap f_1^{-1}(0) \cap \dots \cap f_n^{-1}(0) = \varnothing . $$
 
 $\mathcal{G}_\tau$ is open in $\mathcal{F}$. Let $f \in \mathcal{G}_\tau$ with $f_1, \dots, f_n$, and let $K = \bigcap_i f_i^{-1}(0)$. If $K = \varnothing$, then $\mathcal{G}_\tau = \mathcal{F}$. Otherwise $K$ is compact and $f \ne 0$ on $K$, so $m = \min_K \lvert f \rvert > 0$. Each $g \in \mathcal{F}$ with $\lVert g - f \rVert < m$ has $g \ne 0$ on $K$, so $g \in \mathcal{G}_\tau$ with the same $f_i$.
@@ -113,10 +113,10 @@ By @lem:indd-ind-eq-ind, $\operatorname{ind} X = \operatorname{Ind} X$, and by @
 $$ \operatorname{ind} X \le \operatorname{ind} \widetilde{X} \le \dim \widetilde{X} \le n . $$
 :::
 
-Separability enters at three places. It gives the countable bases behind @prop:indd-zero and the sum theorem, through the Lindelöf property. It gives the countably many basic pairs in @lem:indd-compact, so that the Baire category theorem applies. It gives the totally bounded metric of @thm:indd-compactification, through the embedding in $[0, 1]^{\mathbb{N}}$.
+Separability enters at two places. It gives the countable bases behind @prop:indd-zero and the sum theorem, through the Lindelöf property. It gives the totally bounded metric of @thm:indd-compactification, through the embedding in $[0, 1]^{\mathbb{N}}$, and so brings the proof to compacta. The compacta of @lem:indd-compact are separable anyway. There separability gives the countably many basic pairs, so that the Baire category theorem applies.
 
 ::: corollary cor:indd-partitions-converse (Partitions characterize dimension) {lean="none: (new) Mathlib has no covering dimension"}
-A separable metric space $X$ has $\operatorname{ind} X \le n$ exactly when each $n + 1$ pairs of disjoint closed sets have partitions with empty intersection.
+Let $n \ge 0$. A separable metric space $X$ has $\operatorname{ind} X \le n$ exactly when each $n + 1$ pairs of disjoint closed sets have partitions with empty intersection.
 :::
 
 ::: proof
@@ -124,13 +124,13 @@ One direction is @prop:indd-partitions. For the other, @thm:covd-partitions give
 :::
 
 ::: example ex:indd-irrationals-compact (A compactification of the irrationals)
-The set $\mathbb{P}$ of the irrationals has $\operatorname{ind} \mathbb{P} = 0$. By @thm:indd-universal-zero, there is an embedding $e \colon \mathbb{P} \to C$. The closure $K$ of $e(\mathbb{P})$ in $C$ is compact, it has $\operatorname{ind} K \le 0$ as a subspace of $C$, and $e(\mathbb{P})$ is dense in it. So $K$ is a zero-dimensional metric compactification of $\mathbb{P}$, as @thm:indd-compactification promises. The compactification $[0, 1]$ of $\mathbb{P} \cap (0, 1)$ does not keep the dimension.
+The set $\mathbb{P}$ of the irrationals has $\operatorname{ind} \mathbb{P} = 0$: the intervals with rational ends give a base of clopen sets. By @thm:indd-universal-zero, there is an embedding $e \colon \mathbb{P} \to C$. The closure $K$ of $e(\mathbb{P})$ in $C$ is compact, it has $\operatorname{ind} K \le 0$ as a subspace of $C$, and $e(\mathbb{P})$ is dense in it. So $K$ is a zero-dimensional metric compactification of $\mathbb{P}$, as @thm:indd-compactification promises. The compactification $[0, 1]$ of $\mathbb{P} \cap (0, 1)$ does not keep the dimension.
 :::
 
 @fig:indd-compare collects the results of the chapter.
 
 ::: figure fig:indd-compare {fig=g27-indd-compare width=0.9}
-The three dimensions and the results that join them. For normal spaces, $\operatorname{ind} \le \operatorname{Ind}$, and $\operatorname{Ind} \le 0$ exactly when $\dim \le 0$. For separable metric spaces, all three are equal. Each arrow carries the name of the result.
+The three dimensions and the results that join them. For normal spaces, $\operatorname{ind} \le \operatorname{Ind}$, and $\operatorname{Ind} \le 0$ exactly when $\dim \le 0$. For separable metric spaces, all three are equal. Each arrow carries the inequality or the equivalence that it stands for.
 :::
 
 ::: check chk:indd-coincidence

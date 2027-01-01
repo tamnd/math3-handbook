@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.58pt" height="169.27pt" viewBox="0 0 220.58 169.27">
 <!-- figure g27-indd-decomposition from figs/G27/g27-indd-decomposition.py, function plot; fig:indd-decomposition -->
-<metadata id="m3-figure">{"name": "g27-indd-decomposition", "source": "figs/G27/g27-indd-decomposition.py", "function": "plot", "labels": ["fig:indd-decomposition"], "sha256": "334614d1d0feeec1acfa44a2b02c669a0ed7162f311b4fa4fda42926865f13f1", "alt": "A grid of thin horizontal and vertical lines with dark dots at the crossings. A square drawn in the accent colour has its corners away from the lines, so its sides cross the thin lines but pass through no dot."}</metadata>
+<metadata id="m3-figure">{"name": "g27-indd-decomposition", "source": "figs/G27/g27-indd-decomposition.py", "function": "plot", "labels": ["fig:indd-decomposition"], "sha256": "60f6225cec0a67182646c745d13d6cc7c32a9bff1fb3961e9ec612abf28292c0", "alt": "A grid of thin horizontal and vertical lines with dark dots at the crossings. A square drawn in the accent colour has its corners away from the lines, so its sides cross the thin lines but pass through no dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -24,7 +24,7 @@
 </g>
 </g>
 </defs>
-<path fill="#e2ead5" stroke-width="1.395" stroke="#6e962c" stroke-miterlimit="10" d="M 138.76 -72 L 187.12 -72 L 187.12 -23.64 L 138.76 -23.64 Z M 138.76 -72 " transform="matrix(0.996, 0, 0, -0.996, -60.89, 2.545)"/>
+<path fill="#e2ead5" stroke-width="1.395" stroke="#6e962c" stroke-miterlimit="10" d="M 133.26 -69.25 L 184.82 -69.25 L 184.82 -17.69 L 133.26 -17.69 Z M 133.26 -69.25 " transform="matrix(0.996, 0, 0, -0.996, -60.89, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 69.11 -159.02 L 69.11 -5.13 " transform="matrix(0.996, 0, 0, -0.996, -60.89, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 94.76 -159.02 L 94.76 -5.13 " transform="matrix(0.996, 0, 0, -0.996, -60.89, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 120.42 -159.02 L 120.42 -5.13 " transform="matrix(0.996, 0, 0, -0.996, -60.89, 2.545)"/>
@@ -105,35 +105,35 @@
 <path fill="#1f2328" d="M 213.63 33.2 C 213.63 32.43 213.01 31.81 212.24 31.81 C 211.48 31.81 210.86 32.43 210.86 33.2 C 210.86 33.96 211.48 34.59 212.24 34.59 C 213.01 34.59 213.63 33.96 213.63 33.2 Z M 213.63 33.2 "/>
 <path fill="#1f2328" d="M 213.63 7.65 C 213.63 6.89 213.01 6.27 212.24 6.27 C 211.48 6.27 210.86 6.89 210.86 7.65 C 210.86 8.42 211.48 9.04 212.24 9.04 C 213.01 9.04 213.63 8.42 213.63 7.65 Z M 213.63 7.65 "/>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-0" x="128.663" y="21.398"/>
-<use xlink:href="#glyph-0-1" x="131.488" y="21.398"/>
+<use xlink:href="#glyph-0-0" x="113.385" y="14.822"/>
+<use xlink:href="#glyph-0-1" x="116.211" y="14.822"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-1-0" x="134.329" y="18.422"/>
+<use xlink:href="#glyph-1-0" x="119.052" y="11.845"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-2" x="137.098" y="21.398"/>
+<use xlink:href="#glyph-0-2" x="121.821" y="14.822"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-3" x="140.162" y="21.398"/>
+<use xlink:href="#glyph-0-3" x="124.884" y="14.822"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-1-0" x="142.572" y="18.422"/>
+<use xlink:href="#glyph-1-0" x="127.294" y="11.845"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-4" x="145.341" y="21.398"/>
+<use xlink:href="#glyph-0-4" x="130.064" y="14.822"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-0" x="60.096" y="83.269"/>
-<use xlink:href="#glyph-0-1" x="62.921" y="83.269"/>
+<use xlink:href="#glyph-0-0" x="64.814" y="81.18"/>
+<use xlink:href="#glyph-0-1" x="67.639" y="81.18"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-2" x="65.763" y="83.269"/>
+<use xlink:href="#glyph-0-2" x="70.48" y="81.18"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-3" x="68.826" y="83.269"/>
+<use xlink:href="#glyph-0-3" x="73.543" y="81.18"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-0-4" x="71.23" y="83.269"/>
+<use xlink:href="#glyph-0-4" x="75.948" y="81.18"/>
 </g>
 </svg>

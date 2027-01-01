@@ -32,7 +32,7 @@ On the left, the first four levels of the binary tree. Each node is a word $w$, 
 
 ## Brouwer's theorem
 
-The Cantor set is compact, zero-dimensional, and has no isolated points (@thm:cpt-cantor-set). Brouwer proved that these three properties determine it. The proof builds finer and finer partitions of a space into clopen pieces, labelled by words like the cylinders.
+The Cantor set is compact, zero-dimensional, and has no isolated points (@thm:cpt-cantor-set). Brouwer proved that these three properties determine it [@brouwer1910]. The proof builds finer and finer partitions of a space into clopen pieces, labelled by words like the cylinders.
 
 ::: proposition prop:indd-cantor-unique (Brouwer's theorem) {lean="none: Mathlib has ZeroDimensionalSpace and TotallyDisconnectedSpace; Brouwer's characterization of the Cantor set is not yet tied"}
 Let $X$ be a nonempty compact metric space with $\operatorname{ind} X \le 0$ and no isolated points. Then $X$ is homeomorphic to the Cantor set.
@@ -52,7 +52,7 @@ Step 5. For $a \in \{ 0, 1 \}^{\mathbb{N}}$ write $a | L$ for the word $a_0 \cdo
 If $a \ne b$, they differ at some coordinate below some $L_k$. Then $P_{a | L_k}$ and $P_{b | L_k}$ are disjoint, so $f(a) \ne f(b)$. Let $x \in X$. At each level, exactly one piece contains $x$. The piece at level $k + 1$ lies in some piece $P_w$ at level $k$, and that piece contains $x$. So these pieces are $P_{a | L_k}$ for one sequence $a$, and $f(a) = x$. So $f$ is a continuous bijection from the compact space $\{ 0, 1 \}^{\mathbb{N}}$ onto the Hausdorff space $X$, so it is a homeomorphism. With @thm:tych-cantor-cube, $X$ is homeomorphic to $C$.
 :::
 
-For compact metric spaces, $\operatorname{ind} X \le 0$ is equivalent to being [[totally-disconnected|totally disconnected]] (@def:mcon-totally-disconnected), by @exr:indd-compact-zero. So Brouwer's theorem also characterizes $C$ as the compact metric space that is totally disconnected and has no isolated points. Without compactness the two properties differ, as the next example shows.
+For compact metric spaces, $\operatorname{ind} X \le 0$ is equivalent to being [[totally-disconnected|totally disconnected]] (@def:mcon-totally-disconnected), by @exr:indd-compact-zero. So Brouwer's theorem also characterizes $C$ as the nonempty compact metric space that is totally disconnected and has no isolated points. Without compactness the two properties differ, as the next example shows.
 
 ## Erdős space
 
@@ -75,9 +75,9 @@ Totally disconnected. Let $x \ne y$ in $E$. They differ at some place $i$, say $
 
 $\operatorname{ind} E \le 1$. Let $x \in E$ and $\varepsilon > 0$. The open ball $B(x, r) \cap E$ with $0 < r < \varepsilon$ has its boundary in $E$ inside the sphere $\{ z \in E : \lVert z - x \rVert = r \}$. The translation by $-x$ maps this set onto $S = \{ z \in E : \lVert z \rVert = r \}$. So it suffices to show $\operatorname{ind} S \le 0$.
 
-Let $y \in S$ and $\varepsilon > 0$. Choose $\eta > 0$ and then $N$ with $\sum_{i > N} y_i^2 < \eta^2$, and then $\delta > 0$, such that $2(\eta^2 + r \eta + r \delta \sqrt{N}) < \varepsilon^2$. Let $z \in S$ with $\lvert z_i - y_i \rvert < \delta$ for $i \le N$. By the Cauchy-Schwarz inequality, $\sum_{i \le N} \lvert y_i \rvert \le \sqrt{N} r$ and $\lvert \sum_{i > N} z_i y_i \rvert \le r \eta$. So
+Let $y \in S$ and $\rho > 0$. Choose $\eta > 0$ with $2(\eta^2 + r \eta) < \rho^2$, then $N$ with $\sum_{i > N} y_i^2 < \eta^2$, and then $\delta > 0$ with $2(\eta^2 + r \eta + r \delta \sqrt{N}) < \rho^2$. Let $z \in S$ with $\lvert z_i - y_i \rvert < \delta$ for $i \le N$. By the Cauchy-Schwarz inequality, $\sum_{i \le N} \lvert y_i \rvert \le \sqrt{N} r$ and $\lvert \sum_{i > N} z_i y_i \rvert \le r \eta$. So
 $$ \begin{aligned} \langle z, y \rangle &= \sum_{i \le N} y_i^2 + \sum_{i \le N} (z_i - y_i) y_i + \sum_{i > N} z_i y_i \\ &\ge r^2 - \eta^2 - \delta \sqrt{N} r - r \eta , \end{aligned} $$
-and $\lVert z - y \rVert^2 = 2 r^2 - 2 \langle z, y \rangle \le 2(\eta^2 + r \eta + r \delta \sqrt{N}) < \varepsilon^2$. Now choose irrational numbers $t_i, s_i$ with $y_i - \delta < t_i < y_i < s_i < y_i + \delta$ for $i \le N$, and let $Q = \{ z \in S : t_i < z_i < s_i \text{ for } i \le N \}$. Then $y \in Q \subseteq B(y, \varepsilon)$, and $Q$ is open in $S$. Its closure in $S$ lies in $\{ z \in S : t_i \le z_i \le s_i \text{ for } i \le N \}$, which equals $Q$, since the coordinates of $z$ are rational. So $Q$ is clopen in $S$, and $\operatorname{ind} S \le 0$.
+and $\lVert z - y \rVert^2 = 2 r^2 - 2 \langle z, y \rangle \le 2(\eta^2 + r \eta + r \delta \sqrt{N}) < \rho^2$. Now choose irrational numbers $t_i, s_i$ with $y_i - \delta < t_i < y_i < s_i < y_i + \delta$ for $i \le N$, and let $Q = \{ z \in S : t_i < z_i < s_i \text{ for } i \le N \}$. Then $y \in Q \subseteq B(y, \rho)$, and $Q$ is open in $S$. Its closure in $S$ lies in $\{ z \in S : t_i \le z_i \le s_i \text{ for } i \le N \}$, which equals $Q$, since the coordinates of $z$ are rational. So $Q$ is clopen in $S$, and $\operatorname{ind} S \le 0$.
 
 $\operatorname{ind} E \ge 1$. We show that no clopen set $U$ of $E$ has $0 \in U \subseteq \{ z : \lVert z \rVert < 1 \}$. Suppose that $U$ is one. We build rational numbers $a_1, a_2, \dots$ such that the points $p^k = (a_1, \dots, a_k, 0, 0, \dots)$ lie in $U$ and $p^k + \frac1k e_k \notin U$; put $p^0 = 0$. Given $p^{k-1} \in U$, consider $q_j = p^{k-1} + \frac{j}{k} e_k$ for $j = 0, 1, \dots, k$. Then $q_0 \in U$, and $\lVert q_k \rVert \ge 1$, so $q_k \notin U$. Let $j$ be the least index with $q_{j+1} \notin U$, and put $a_k = j/k$. Then $p^k = q_j \in U$ and $p^k + \frac1k e_k = q_{j+1} \notin U$.
 

@@ -22,7 +22,7 @@ The test gives a surprise at once. Let $\mathbb{Q}^2$ be the set of the points o
 
 Take a point $(a, b) \in \mathbb{Q}^2$ and $\varepsilon > 0$. Choose irrational numbers $s, s', t, t'$ with $a - \varepsilon < s < a < s' < a + \varepsilon$ and $b - \varepsilon < t < b < t' < b + \varepsilon$. Let $U$ be the set of the points of $\mathbb{Q}^2$ in the open square $(s, s') \times (t, t')$. Its boundary in $\mathbb{Q}^2$ lies on the four sides of the square. Each point of a side has an irrational coordinate, so it is not in $\mathbb{Q}^2$. So $U$ has an empty boundary, and the test gives dimension $0$.
 
-The same argument works for the set of the points with two irrational coordinates, with squares whose corners have rational coordinates. So the plane is a union of two pieces of dimension $0$ and the set of the points with exactly one rational coordinate. An exercise of Section 5.4 shows that the third piece also has dimension $0$ (@exr:indd-exactly-one). The plane is not a union of two such pieces, but the proof of this needs the tools of a later chapter.
+The same argument works for the set of the points with two irrational coordinates, with squares whose corners have rational coordinates. So the plane is a union of two pieces of dimension $0$ and the set of the points with exactly one rational coordinate. An exercise at the end of the chapter shows that the third piece also has dimension $0$ (@exr:indd-exactly-one). The plane is not a union of two such pieces, but the proof of this needs the tools of a later chapter.
 
 ::: check chk:indd-opening
 1. Find the boundary of the interval $(a, b)$ in $\mathbb{R}$, and the boundary of $(a, b) \cap \mathbb{Q}$ in $\mathbb{Q}$ when $a$ and $b$ are irrational.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.2pt" height="97.86pt" viewBox="0 0 340.2 97.86">
 <!-- figure g27-indd-opening from figs/G27/g27-indd-opening.py, function plot; fig:indd-opening -->
-<metadata id="m3-figure">{"name": "g27-indd-opening", "source": "figs/G27/g27-indd-opening.py", "function": "plot", "labels": ["fig:indd-opening"], "sha256": "4dbbde104e43b483ba0e9a9fd9425915f0f6b508520dd37626b097be622abb01", "alt": "Two panels. On the left, a wavy curve with a marked point x; a short piece of the curve around x is highlighted, and its two ends are hollow dots, the boundary of the arc. On the right, a shaded region of the plane with a marked point x and a small disc around it, drawn with its boundary circle."}</metadata>
+<metadata id="m3-figure">{"name": "g27-indd-opening", "source": "figs/G27/g27-indd-opening.py", "function": "plot", "labels": ["fig:indd-opening"], "sha256": "aa92133c5c6752decbd9bfc4349a3becf2d3f5be27645874b8fe2ef8c6628e68", "alt": "Two panels. On the left, a wavy curve with a marked point x; a short piece of the curve around x is highlighted, and its two ends are hollow dots, the boundary of the arc. On the right, a shaded region of the plane with a marked point x and a small disc around it, drawn with its boundary circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -46,13 +46,13 @@
 <path fill="#ffffff" stroke-width="0.598" stroke="#6e962c" stroke-miterlimit="10" d="M 70.42 -26.08 C 70.42 -24.87 69.44 -23.89 68.23 -23.89 C 67.02 -23.89 66.04 -24.87 66.04 -26.08 C 66.04 -27.29 67.02 -28.27 68.23 -28.27 C 69.44 -28.27 70.42 -27.29 70.42 -26.08 Z M 70.42 -26.08 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.599)"/>
 <path fill="#ffffff" stroke-width="0.598" stroke="#6e962c" stroke-miterlimit="10" d="M 108.01 -43.26 C 108.01 -42.05 107.03 -41.07 105.82 -41.07 C 104.61 -41.07 103.63 -42.05 103.63 -43.26 C 103.63 -44.47 104.61 -45.45 105.82 -45.45 C 107.03 -45.45 108.01 -44.47 108.01 -43.26 Z M 108.01 -43.26 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.599)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="76.227" y="31.618"/>
+<use xlink:href="#glyph-0-0" x="89.084" y="31.618"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-1-0" x="107.07" y="54.145"/>
+<use xlink:href="#glyph-1-0" x="91.408" y="54.145"/>
 </g>
 <g fill="#6e962c">
-<use xlink:href="#glyph-1-1" x="110.879" y="54.145"/>
+<use xlink:href="#glyph-1-1" x="95.217" y="54.145"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="80.419" y="90.551"/>

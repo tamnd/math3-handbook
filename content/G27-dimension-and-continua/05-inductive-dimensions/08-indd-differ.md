@@ -2,13 +2,13 @@
 title: Where the dimensions differ
 ---
 
-Outside separable metric spaces the three dimensions can differ. This section states some known results without proof and names the papers.
+Outside separable metric spaces the three dimensions can differ. This section states some known results without proof and names the papers where we have them.
 
 ## Metric spaces
 
-For metric spaces that are not separable, Katětov and Morita proved independently that $\operatorname{Ind} X = \dim X$ [@katetov1952; @morita1954]. Their proofs use the theorem of Stone that metric spaces are paracompact (@thm:metz-stone), but this book does not give them.
+For metric spaces that are not separable, Katětov and Morita proved independently that $\operatorname{Ind} X = \dim X$ [@katetov1952; @morita1954]. This book does not give their proofs.
 
-The small inductive dimension can be smaller. Roy constructed a metric space $X$ with $\operatorname{ind} X = 0$ and $\operatorname{Ind} X = 1$ [@roy1968]. By the theorem of Katětov and Morita, also $\dim X = 1$. So @thm:indd-coincidence needs separability, and the proof of @lem:indd-compact shows one place where it enters: there are countably many basic pairs.
+The small inductive dimension can be smaller. Roy constructed a metric space $X$ with $\operatorname{ind} X = 0$ and $\operatorname{Ind} X = 1$ [@roy1968]. By the theorem of Katětov and Morita, also $\dim X = 1$. So @thm:indd-coincidence needs separability. For Roy's space the route already fails in dimension 0: part 3 of @prop:indd-zero, which gives $\operatorname{Ind} X \le 0$ from $\operatorname{ind} X \le 0$, uses the Lindelöf property.
 
 ## Normal and compact spaces
 

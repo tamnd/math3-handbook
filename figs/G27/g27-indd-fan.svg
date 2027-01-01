@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.11pt" height="176.47pt" viewBox="0 0 316.11 176.47">
 <!-- figure g27-indd-fan from figs/G27/g27-indd-fan.py, function plot; fig:indd-fan -->
-<metadata id="m3-figure">{"name": "g27-indd-fan", "source": "figs/G27/g27-indd-fan.py", "function": "plot", "labels": ["fig:indd-fan"], "sha256": "40aa6dad736dbb5a67a6fd2dbf8bdd779f6b1bd3eb54488c39a5fe89899c4a4a", "alt": "Many straight segments fan out from a vertex v at the top to the points of a Cantor set on a bottom line, drawn as 16 short intervals. A point p on one segment is surrounded by a dashed circle, and dots mark where the circle crosses the nearby segments."}</metadata>
+<metadata id="m3-figure">{"name": "g27-indd-fan", "source": "figs/G27/g27-indd-fan.py", "function": "plot", "labels": ["fig:indd-fan"], "sha256": "3ecf5c08cf8da99098d610b9891cee453a060a75ff65b626afa19eba82e5780d", "alt": "Many straight segments fan out from a vertex v at the top to the points of a Cantor set on a bottom line, drawn as 16 short intervals. A point p on one segment is surrounded by a dashed circle, and dots mark where the circle crosses the nearby segments."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,7 +91,7 @@
 <path fill="#1f2328" d="M 110.42 98.1 C 110.42 97.17 109.66 96.41 108.73 96.41 C 107.8 96.41 107.04 97.17 107.04 98.1 C 107.04 99.04 107.8 99.79 108.73 99.79 C 109.66 99.79 110.42 99.04 110.42 98.1 Z M 110.42 98.1 "/>
 <path fill="#1f2328" d="M 152.96 21.51 C 152.96 20.58 152.2 19.82 151.27 19.82 C 150.34 19.82 149.58 20.58 149.58 21.51 C 149.58 22.45 150.34 23.2 151.27 23.2 C 152.2 23.2 152.96 22.45 152.96 21.51 Z M 152.96 21.51 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="113.7" y="99.233"/>
+<use xlink:href="#glyph-0-0" x="99.649" y="91.968"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="149.131" y="16.466"/>

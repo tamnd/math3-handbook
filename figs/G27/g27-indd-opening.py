@@ -37,10 +37,10 @@ ALT = ("Two panels. On the left, a wavy curve with a marked point x; a short pie
 def plot(a, b):
     a.curve(CURVE, color="ink", width=1.0)
     a.curve(ARC, color="accent", width=2.2)
-    a.point((T0, f(T0)), r"x", pos="above left", color="ink")
+    a.point((T0, f(T0)), r"x", pos="above right", color="ink")
     a.point((T1, f(T1)), color="accent", hollow=True, r=2.2)
     a.point((T2, f(T2)), color="accent", hollow=True, r=2.2)
-    a.label((T2, f(T2)), r"\partial U", pos="below right", size="footnotesize", color="accent")
+    a.label((T2, f(T2)), r"\partial U", pos="below left", size="footnotesize", color="accent")
     a.view(-0.2, 4.2, -0.6, 1.3)
 
     b.region(BLOB, color="light", edge="muted")

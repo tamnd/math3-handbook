@@ -4,7 +4,8 @@ The vertex is v = (1/2, 1). The program draws the segments from v to the 32 ends
 of the Cantor set, and these intervals on the bottom line. The picture scales x by 4.4 and y by 2.2. A point p
 lies at the height t = 0.45 on the segment to the end c = 2/9. A dashed circle of radius 0.32 (in the scaled
 units) around p stands for the boundary of a small open set; the program finds the points where it crosses the
-segments and checks that it crosses at least four of them, and that p lies on its segment.
+segments and checks that it crosses at least four of them, and that p lies on its segment. The label p stands
+above p and to its left, away from its segment, which rises to the right, and from the segments to the ends up to 1/9.
 """
 
 import math
@@ -69,7 +70,7 @@ def plot(c):
     c.circle(P, RAD, color="accent", width=1.0, dash="dashed")
     for q in HITS:
         c.point(q, color="accent", r=1.3)
-    c.point(P, "p", pos="right", color="ink", r=1.7)
+    c.point(P, "p", pos="above left", color="ink", r=1.7)
     c.point(V, "v", pos="above", color="ink")
     c.label((SX, 0.0), "C", pos="right", size="footnotesize")
     c.view(-0.15, SX + 0.35, -0.2, SY + 0.3)
