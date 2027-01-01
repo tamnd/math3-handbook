@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 - Hai ma trận đồng dạng unita khi $B = U^*AU$ với $U$ unita. Phép này giữ nguyên các trị riêng và cả $\operatorname{tr} A^*A = \lVert A \rVert_F^2$, nên $\operatorname{diag}(1, 2)$ và $\begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}$ đồng dạng nhưng không đồng dạng unita.
-- Bất đẳng thức Schur: $\sum_i |\lambda_i|^2 \le \lVert A \rVert_F^2$, với dấu bằng đúng khi $A$ chuẩn tắc. Hiệu số là bình phương của độ lệch khỏi tính chuẩn tắc $\operatorname{dep}(A)$. Hai ma trận giao hoán có một dạng Schur chung.
+- Bất đẳng thức Schur: $\sum_i |\lambda_i|^2 \le \lVert A \rVert_F^2$, với dấu bằng khi và chỉ khi $A$ chuẩn tắc. Hiệu số là bình phương của độ lệch khỏi tính chuẩn tắc $\operatorname{dep}(A)$. Hai ma trận giao hoán có một dạng Schur chung.
 - Tám phép kiểm tra tính chuẩn tắc: $A^*A = AA^*$; $\lVert Ax \rVert = \lVert A^*x \rVert$; $A^* = p(A)$; $A^* = UA$; $A + A^*$ và $A - A^*$ giao hoán; các giá trị kỳ dị là các số $|\lambda_i|$; các không gian con bất biến dưới $A$ đều bất biến dưới $A^*$; dấu bằng trong bất đẳng thức Schur.
 - Định lý Specht: vết của mọi từ theo $A$ và $A^*$ quyết định tính đồng dạng unita. Với các ma trận $2 \times 2$, các số $\operatorname{tr} A$, $\operatorname{tr} A^2$ và $\operatorname{tr} A^*A$ là đủ, nhưng một ma trận $3 \times 3$ không nhất thiết đồng dạng unita với chuyển vị của nó.
 - Miền giá trị số $W(A)$ compact, chứa các trị riêng, và là bao lồi của các trị riêng khi $A$ chuẩn tắc. Đường thẳng tựa của nó ứng với góc $\theta$ đến từ trị riêng lớn nhất của $H_\theta$.

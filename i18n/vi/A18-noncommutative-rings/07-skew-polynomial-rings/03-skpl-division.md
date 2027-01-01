@@ -17,8 +17,8 @@ Bước quy nạp là $x \cdot \sigma^{n-1}(r) x^{n-1} = \sigma^n(r) x^n + \delt
 ::: proposition prop:skpl-domain (Hạng tử cao nhất và miền) {lean="none: Mathlib has no ring R[x; σ, δ] with a skew derivation"}
 Cho $R$ là một vành, $\sigma$ là một tự đồng cấu vành của $R$, $\delta$ là một $\sigma$-đạo hàm và $S = R[x; \sigma, \delta]$.
 
-1. Cho $f, g \in S$ khác $0$, với các bậc $m, n$ và các hệ số cao nhất $a, b$. Khi đó $f g = a \sigma^m(b) x^{m+n} + (\text{các số hạng bậc} < m + n)$.
-2. Nếu $R$ là một miền và $\sigma$ là đơn ánh, thì $\deg(f g) = \deg f + \deg g$ với mọi $f, g$ khác $0$, và $S$ là một miền.
+1. Cho $f, g \in S$ khác không, với các bậc $m, n$ và các hệ số cao nhất $a, b$. Khi đó $f g = a \sigma^m(b) x^{m+n} + (\text{các số hạng bậc} < m + n)$.
+2. Nếu $R$ là một miền và $\sigma$ là đơn ánh, thì $\deg(f g) = \deg f + \deg g$ với mọi $f, g$ khác không, và $S$ là một miền.
 :::
 
 ::: proof
@@ -47,7 +47,7 @@ Cho $D$ là một vành chia, $\sigma$ là một tự đồng cấu vành của 
 
    *Tính duy nhất.* Cho $q g + r = q_1 g + r_1$, với cả hai số dư như yêu cầu. Khi đó $(q - q_1) g = r_1 - r$. Nếu $q \neq q_1$, thì vế trái có bậc $\geq \deg g$ theo @prop:skpl-domain, còn vế phải bằng $0$ hoặc có bậc $< \deg g$. Điều này không thể xảy ra, nên $q = q_1$ và $r = r_1$.
 
-2. Cho $L$ là một iđêan trái. Nếu $L = 0$, thì $L = S \cdot 0$. Trong trường hợp còn lại, cho $g \in L$ là một phần tử khác $0$ có bậc nhỏ nhất. Với $f \in L$, phần 1 cho $f = q g + r$, và $r = f - q g \in L$. Theo cách chọn $g$, ta có $r = 0$. Vậy $L = S g$. Mọi iđêan trái đều hữu hạn sinh, nên $S$ là Noether trái (A4, @thm:noeth-equivalent, cho các iđêan trái).
+2. Cho $L$ là một iđêan trái. Nếu $L = 0$, thì $L = S \cdot 0$. Trong trường hợp còn lại, cho $g \in L$ là một phần tử khác không có bậc nhỏ nhất. Với $f \in L$, phần 1 cho $f = q g + r$, và $r = f - q g \in L$. Theo cách chọn $g$, ta có $r = 0$. Vậy $L = S g$. Mọi iđêan trái đều hữu hạn sinh, nên $S$ là Noether trái (A4, @thm:noeth-equivalent, cho các iđêan trái).
 
 3. Chứng minh của phần 1 dùng được ở phía bên kia với một thay đổi. Hạng tử cao nhất của $g \, c x^{m-n}$ là $b \sigma^n(c) x^m$ theo @prop:skpl-domain. Ta cần $b \sigma^n(c) = a$, tức là $\sigma^n(c) = b^{-1} a$. Vì $\sigma$ là toàn ánh, $\sigma^n$ cũng là toàn ánh, nên một phần tử $c$ như vậy tồn tại. Tính duy nhất và kết luận về các iđêan phải được suy ra như trong các phần 1 và 2.
 :::

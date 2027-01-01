@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một vành toán tử vi phân $R[x; \delta]$ trên một $\mathbb{Q}$-đại số là đơn khi $R$ không có iđêan thực sự khác $0$ nào ổn định qua $\delta$ và $\delta$ không là đạo hàm trong. Điều này cho một chứng minh thứ hai rằng các đại số Weyl là đơn.
+Một vành toán tử vi phân $R[x; \delta]$ trên một $\mathbb{Q}$-đại số là đơn khi $R$ không có iđêan thực sự khác không nào ổn định qua $\delta$ và $\delta$ không là đạo hàm trong. Điều này cho một chứng minh thứ hai rằng các đại số Weyl là đơn.
 
 ## Hai điều kiện
 
@@ -16,7 +16,7 @@ Phép quy nạp theo $n$ cho quy tắc Leibniz trong $S$:
 $$ \begin{aligned} x^n r &= \sum_{m=0}^{n} \binom{n}{m} \delta^m(r) \, x^{n-m} \\ &= r x^n + n \, \delta(r) \, x^{n-1} + (\text{các số hạng bậc} < n - 1) . \end{aligned} $$ {#eq:skpl-leibniz}
 Bước quy nạp nhân với $x$ ở bên trái, rồi dùng $x \, \delta^m(r) = \delta^m(r) x + \delta^{m+1}(r)$ và quy tắc Pascal.
 
-Cả hai điều kiện đều cần để $S$ là đơn. Nếu $J$ là một $\delta$-iđêan với $0 \neq J \neq R$, thì tập $J[x]$ các phần tử $\sum_i j_i x^i$ với mọi $j_i \in J$ là một iđêan của $S$. Tập này đóng với phép nhân bên trái với $x$, vì $x j x^i = j x^{i+1} + \delta(j) x^i$, và đóng với phép nhân bên phải với $r \in R$, theo @eq:skpl-leibniz. Nó là iđêan thực sự và khác $0$. Nếu $\delta(r) = a r - r a$, thì $z = x - a$ thỏa mãn $z r = r x + \delta(r) - a r = r x - r a = r z$, và $z x = x z$ vì $x a = a x + \delta(a) = a x$. Vậy $z$ thuộc tâm, và $S z$ là một iđêan. Hệ số cao nhất của $g z$ là hệ số cao nhất của $g$, nên mọi phần tử khác $0$ của $S z$ có bậc $\geq 1$, và $1 \notin S z$. Vậy $S z$ là một iđêan thực sự khác $0$.
+Cả hai điều kiện đều cần để $S$ là đơn. Nếu $J$ là một $\delta$-iđêan với $0 \neq J \neq R$, thì tập $J[x]$ các phần tử $\sum_i j_i x^i$ với mọi $j_i \in J$ là một iđêan của $S$. Tập này đóng với phép nhân bên trái với $x$, vì $x j x^i = j x^{i+1} + \delta(j) x^i$, và đóng với phép nhân bên phải với $r \in R$, theo @eq:skpl-leibniz. Nó là iđêan thực sự và khác không. Nếu $\delta(r) = a r - r a$, thì $z = x - a$ thỏa mãn $z r = r x + \delta(r) - a r = r x - r a = r z$, và $z x = x z$ vì $x a = a x + \delta(a) = a x$. Vậy $z$ thuộc tâm, và $S z$ là một iđêan. Hệ số cao nhất của $g z$ là hệ số cao nhất của $g$, nên mọi phần tử khác không của $S z$ có bậc $\geq 1$, và $1 \notin S z$. Vậy $S z$ là một iđêan thực sự khác không.
 
 ## Định lý
 
@@ -25,7 +25,7 @@ Cho $R$ là một vành trong đó $n \cdot 1$ khả nghịch với mọi số n
 :::
 
 ::: proof
-Cho $S = R[x; \delta]$. Vì $R \neq 0$, ta cũng có $S \neq 0$. Cho $I \neq 0$ là một iđêan của $S$, và cho $n$ là bậc nhỏ nhất của các phần tử khác $0$ của $I$. Cho $L$ là tập các hệ số cao nhất của các phần tử bậc $n$ của $I$, cùng với $0$.
+Cho $S = R[x; \delta]$. Vì $R \neq 0$, ta cũng có $S \neq 0$. Cho $I \neq 0$ là một iđêan của $S$, và cho $n$ là bậc nhỏ nhất của các phần tử khác không của $I$. Cho $L$ là tập các hệ số cao nhất của các phần tử bậc $n$ của $I$, cùng với $0$.
 
 *$L$ là một $\delta$-iđêan.* Cho $f = \sum_{i \leq n} a_i x^i \in I$. Như trong chứng minh của @thm:skpl-hilbert, các phần tử $f + g$ và $r f$ cho thấy $L$ đóng với phép cộng và phép nhân bên trái. Vì $\sigma = 1$, phần tử $f r$ có bậc $\leq n$, và hệ số của $x^n$ trong nó là $a_n r$, theo @eq:skpl-leibniz. Vậy $L$ là một iđêan của $R$. Tiếp theo,
 $$ x f - f x = \sum_{i \leq n} \bigl( a_i x + \delta(a_i) \bigr) x^i - \sum_{i \leq n} a_i x^{i+1} = \sum_{i \leq n} \delta(a_i) \, x^i \in I . $$
@@ -45,7 +45,7 @@ Giả thiết về các số nguyên là cần thiết. Trong đặc số $p > 0
 ::: example ex:skpl-weyl-simple (Các đại số Weyl là đơn)
 Cho $k$ là một trường có đặc số $0$. Theo @eq:skpl-weyl-iterated, $A_n = R[\partial_n; \delta]$ với $R = A_{n-1}[x_n]$ và $\delta = \partial / \partial x_n$. Ta chỉ ra rằng $A_n$ là đơn, bằng quy nạp theo $n \geq 1$, bắt đầu từ $A_0 = k$.
 
-*$R$ là $\delta$-đơn.* Ta có $R \neq 0$. Cho $J \neq 0$ là một $\delta$-iđêan, và cho $g \in J$ là một phần tử khác $0$ có bậc nhỏ nhất $m$ theo $x_n$, với hệ số cao nhất $b \in A_{n-1}$. Nếu $m \geq 1$, thì $\delta(g) \in J$ có bậc $m - 1$ và hệ số cao nhất $m b \neq 0$, vì $m$ khả nghịch trong $k$. Điều này mâu thuẫn với cách chọn $g$, nên $m = 0$ và $g \in A_{n-1}$. Khi đó $J \cap A_{n-1}$ là một iđêan khác $0$ của $A_{n-1}$. Vành này là đơn theo giả thiết quy nạp, nên $1 \in J$ và $J = R$.
+*$R$ là $\delta$-đơn.* Ta có $R \neq 0$. Cho $J \neq 0$ là một $\delta$-iđêan, và cho $g \in J$ là một phần tử khác không có bậc nhỏ nhất $m$ theo $x_n$, với hệ số cao nhất $b \in A_{n-1}$. Nếu $m \geq 1$, thì $\delta(g) \in J$ có bậc $m - 1$ và hệ số cao nhất $m b \neq 0$, vì $m$ khả nghịch trong $k$. Điều này mâu thuẫn với cách chọn $g$, nên $m = 0$ và $g \in A_{n-1}$. Khi đó $J \cap A_{n-1}$ là một iđêan khác không của $A_{n-1}$. Vành này là đơn theo giả thiết quy nạp, nên $1 \in J$ và $J = R$.
 
 *$\delta$ không là đạo hàm trong.* Nếu $\delta(r) = a r - r a$ với mọi $r$, thì $1 = \delta(x_n) = a x_n - x_n a = 0$, vì $x_n$ thuộc tâm của $R$. Nhưng $1 \neq 0$ trong $R$.
 

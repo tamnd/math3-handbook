@@ -65,7 +65,7 @@ Cho $k$ là một trường và $q \in k$ với $q \neq 0$. Hình xuyến lượ
 :::
 
 ::: proof
-*Nếu $q$ không là căn của đơn vị.* Ta có $T \neq 0$. Cho $I \neq 0$ là một iđêan của $T$, và cho $f \in I$ là một phần tử khác $0$ có ít số hạng nhất. Viết $f = \sum c_{ab} x^a y^b$, và cố định một số hạng với $c_{a_0 b_0} \neq 0$. Theo @eq:skpl-torus-weights,
+*Nếu $q$ không là căn của đơn vị.* Ta có $T \neq 0$. Cho $I \neq 0$ là một iđêan của $T$, và cho $f \in I$ là một phần tử khác không có ít số hạng nhất. Viết $f = \sum c_{ab} x^a y^b$, và cố định một số hạng với $c_{a_0 b_0} \neq 0$. Theo @eq:skpl-torus-weights,
 $$ f - q^{b_0} \, x f x^{-1} = \sum c_{ab} \bigl( 1 - q^{b_0 - b} \bigr) x^a y^b \in I . $$
 Số hạng ứng với $(a_0, b_0)$ bằng $0$, nên phần tử này có ít số hạng hơn $f$, và nó bằng $0$. Vậy $q^{b_0 - b} = 1$, và $b = b_0$, với mọi số hạng của $f$. Tương tự, $f - q^{-a_0} y f y^{-1} = \sum c_{ab} (1 - q^{a - a_0}) x^a y^b$ cho $a = a_0$. Vậy $f = c_{a_0 b_0} x^{a_0} y^{b_0}$ là một phần tử khả nghịch, và $I = T$.
 

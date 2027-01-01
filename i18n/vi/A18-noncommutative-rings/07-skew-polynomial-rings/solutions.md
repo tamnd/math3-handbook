@@ -102,7 +102,7 @@ $$ \begin{aligned} \sigma(r) \delta(u) + \delta(r) u &= \sigma(r) a u - \sigma(r
 
 1. Cho $f = \sum_j c_j x^j$. Với $z \in \mathbb{C}$, ta có $x^j z = \sigma^j(z) x^j$, nên $z f - f z = \sum_j c_j \bigl( z - \sigma^j(z) \bigr) x^j$. Với $z = i$, đây là $\sum_{j \text{ lẻ}} 2 i \, c_j x^j$. Tiếp theo, $x f - f x = \sum_j (\bar c_j - c_j) x^{j+1}$. Vậy $f$ thuộc tâm khi và chỉ khi $c_j = 0$ với $j$ lẻ và mọi $c_j$ đều là số thực. Các $f$ này giao hoán với $\mathbb{C}$, vì $x^2 z = z x^2$, và với $x$, vì các $c_j$ là số thực. Hơn nữa, $\mathbb{C}$ và $x$ sinh ra $S$. Vậy tâm là $\mathbb{R}[x^2]$.
 2. Phần tử $x^2 + 1$ thuộc tâm, nên $S (x^2 + 1)$ là một iđêan hai phía. Theo phần 1 của @prop:skpl-division, mọi $f$ đều bằng $q (x^2 + 1) + r$ với một $r = c_0 + c_1 x$ duy nhất. Vậy $Q = S / S(x^2 + 1)$ có cơ sở $1, x$ trên $\mathbb{C}$, và có chiều $4$ trên $\mathbb{R}$. Theo @ex:divr-hamilton, $\mathbb{H}$ chứa $\mathbb{C}$ và một phần tử $u$ với $u^2 = -1$ và $u i = -i u$. Vậy $u z = \bar z u$ với $z \in \mathbb{C}$. Phần 2 của @prop:skpl-existence cho một đồng cấu $\psi : S \to \mathbb{H}$ với $\psi(z) = z$ và $\psi(x) = u$. Khi đó $\psi(x^2 + 1) = u^2 + 1 = 0$, nên $\psi$ cảm sinh một ánh xạ $Q \to \mathbb{H}$. Ảnh chứa $1, i, u, i u$, nên ánh xạ này là toàn ánh. Nó là ánh xạ $\mathbb{R}$-tuyến tính giữa hai không gian có chiều $4$, nên nó là một đẳng cấu.
-3. Cho $x^2 + 1 = g h$ với $\deg g = \deg h = 1$. Mọi phần tử khác $0$ của $S (x^2 + 1)$ có bậc $\geq 2$, theo @prop:skpl-domain. Vậy các lớp của $g$ và $h$ trong $Q$ khác $0$, và tích của chúng bằng $0$. Điều này không thể xảy ra, vì $Q \cong \mathbb{H}$ là một vành chia.
+3. Cho $x^2 + 1 = g h$ với $\deg g = \deg h = 1$. Mọi phần tử khác không của $S (x^2 + 1)$ có bậc $\geq 2$, theo @prop:skpl-domain. Vậy các lớp của $g$ và $h$ trong $Q$ khác $0$, và tích của chúng bằng $0$. Điều này không thể xảy ra, vì $Q \cong \mathbb{H}$ là một vành chia.
 
 `TestConjCenter` kiểm tra những đơn thức $c x^j$ nào với $j \leq 5$ thuộc tâm.
 :::
@@ -158,7 +158,7 @@ Gói này làm việc trong $\mathbb{F}_P$ với $P = 10^9 + 9$, và nó nhân b
 :::
 
 ::: solution exr:skpl-primes-generic
-Cho $I \neq 0$ là một iđêan, và cho $f = \sum c_{ij} x^i y^j \in I$ là một phần tử khác $0$ có ít số hạng nhất. Cố định một số hạng với $c_{i_0 j_0} \neq 0$. Theo @eq:skpl-plane-product, $f x = \sum c_{ij} q^j x^{i+1} y^j$ và $y f = \sum c_{ij} q^i x^i y^{j+1}$. Vậy
+Cho $I \neq 0$ là một iđêan, và cho $f = \sum c_{ij} x^i y^j \in I$ là một phần tử khác không có ít số hạng nhất. Cố định một số hạng với $c_{i_0 j_0} \neq 0$. Theo @eq:skpl-plane-product, $f x = \sum c_{ij} q^j x^{i+1} y^j$ và $y f = \sum c_{ij} q^i x^i y^{j+1}$. Vậy
 $$ q^{j_0} x f - f x = \sum c_{ij} \bigl( q^{j_0} - q^j \bigr) x^{i+1} y^j \in I $$
 có ít số hạng hơn $f$, và nó bằng $0$. Vậy $q^{j - j_0} = 1$ và $j = j_0$ với mọi số hạng, vì $q$ không là căn của đơn vị. Tương tự, $y f - q^{i_0} f y = \sum c_{ij} (q^i - q^{i_0}) x^i y^{j+1}$ cho $i = i_0$. Vậy $f = c_{i_0 j_0} x^{i_0} y^{j_0}$, và $I$ chứa một đơn thức.
 
@@ -171,8 +171,8 @@ Iđêan $0$ là nguyên tố, vì $S$ là một miền: nếu $A B = 0$ với $A
 
 1. $d/dy (y^p h) = p y^{p-1} h + y^p h' = y^p h'$, vì $p = 0$ trong $k$. Vậy $d/dy$ ánh xạ $(y^p)$ vào chính nó, và $\delta(r + (y^p)) = r' + (y^p)$ xác định tốt. Nó là một đạo hàm của $R$, vì $d/dy$ là một đạo hàm.
 2. $R \neq 0$, và các iđêan của nó là các $(y^m)$ với $0 \leq m \leq p$, tức là ảnh của các iđêan của $k[y]$ chứa $y^p$. Các lớp của $1, y, \dots, y^{p-1}$ tạo thành một cơ sở của $R$, và $(y^m)$ là không gian sinh bởi $y^m, \dots, y^{p-1}$. Với $1 \leq m \leq p - 1$, ta có $\delta(y^m) = m y^{m-1}$ với $m \neq 0$ trong $k$, nên $\delta(y^m) \notin (y^m)$. Vậy chỉ có $(y^0) = R$ và $(y^p) = 0$ là các $\delta$-iđêan. Vành $R$ giao hoán, nên mọi đạo hàm trong đều bằng $0$, trong khi $\delta(y) = 1 \neq 0$.
-3. $\delta^p(y^j) = 0$ với $j < p$, vì lấy đạo hàm $p$ lần một đa thức bậc $< p$ cho $0$. Vậy $\delta^p = 0$. Trong @eq:skpl-leibniz với $n = p$, các hệ số nhị thức $\binom{p}{m}$ với $0 < m < p$ chia hết cho $p$. Vậy $x^p r = r x^p + \delta^p(r) = r x^p$. Do đó $x^p$ giao hoán với $R$ và với $x$, nên nó thuộc tâm. Iđêan $S x^p$ khác $0$, và mỗi phần tử khác $0$ của nó có bậc $\geq p$, nên $1 \notin S x^p$. Vậy $R[x; \delta]$ không đơn.
-4. Trong $k[y]$, ta có $d/dy(y^p) = 0$, nên $(y^p)$ là một $\delta$-iđêan thực sự khác $0$, và $k[y]$ không là $\delta$-đơn.
+3. $\delta^p(y^j) = 0$ với $j < p$, vì lấy đạo hàm $p$ lần một đa thức bậc $< p$ cho $0$. Vậy $\delta^p = 0$. Trong @eq:skpl-leibniz với $n = p$, các hệ số nhị thức $\binom{p}{m}$ với $0 < m < p$ chia hết cho $p$. Vậy $x^p r = r x^p + \delta^p(r) = r x^p$. Do đó $x^p$ giao hoán với $R$ và với $x$, nên nó thuộc tâm. Iđêan $S x^p$ khác $0$, và mỗi phần tử khác không của nó có bậc $\geq p$, nên $1 \notin S x^p$. Vậy $R[x; \delta]$ không đơn.
+4. Trong $k[y]$, ta có $d/dy(y^p) = 0$, nên $(y^p)$ là một $\delta$-iđêan thực sự khác không, và $k[y]$ không là $\delta$-đơn.
 
 `TestCharP` kiểm tra với $p = 2, 3, 5, 7$ rằng $x^p$ giao hoán với $y$ còn $x^{p-1}$ thì không, và $\delta(y^m) \notin (y^m)$ với $1 \leq m \leq p - 1$.
 :::

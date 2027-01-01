@@ -28,7 +28,7 @@ $$ \sum_{i = 1}^n \lambda_iw_i - \sum_{i = 1}^k \lambda_i = \sum_{i \le k} (\lam
 Trong tổng thứ nhất mỗi số hạng không lớn hơn $0$, vì $w_i \le 1$. Trong tổng thứ hai mỗi số hạng không lớn hơn $0$, vì $w_i \ge 0$. Số hạng cuối bằng $0$. Vậy $\operatorname{tr}(U^*AU) \le \lambda_1 + \dots + \lambda_k$. Với $U = (u_1, \dots, u_k)$, ma trận $U^*AU$ là $\operatorname{diag}(\lambda_1, \dots, \lambda_k)$, và vết bằng tổng đó.
 :::
 
-Chứng minh cũng cho thấy khi nào giá trị lớn nhất đạt được. Nếu $\lambda_k(A) > \lambda_{k + 1}(A)$ và vết bằng giá trị lớn nhất, thì tổng thứ hai của @eq:wmin-weights bằng $0$, nên $U^*u_i = 0$ với $i > k$. Vậy giá trị lớn nhất đạt được đúng khi các cột của $U$ sinh ra $\operatorname{span}(u_1, \dots, u_k)$.
+Chứng minh cũng cho thấy khi nào giá trị lớn nhất đạt được. Nếu $\lambda_k(A) > \lambda_{k + 1}(A)$ và vết bằng giá trị lớn nhất, thì tổng thứ hai của @eq:wmin-weights bằng $0$, nên $U^*u_i = 0$ với $i > k$. Vậy giá trị lớn nhất đạt được khi và chỉ khi các cột của $U$ sinh ra $\operatorname{span}(u_1, \dots, u_k)$.
 
 ::: example
 Lấy $U = (e_{j_1}, \dots, e_{j_k})$ với các chỉ số đôi một khác nhau $j_1, \dots, j_k$. Khi đó $U^*AU$ là một ma trận con chính, và định lý cho

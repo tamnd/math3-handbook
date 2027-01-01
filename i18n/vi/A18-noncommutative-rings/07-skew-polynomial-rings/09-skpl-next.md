@@ -14,9 +14,9 @@ Một vành đa thức xoắn lặp là một vành
 $$ R[x_1; \sigma_1, \delta_1][x_2; \sigma_2, \delta_2] \cdots [x_n; \sigma_n, \delta_n] , $$
 trong đó mỗi $\sigma_j$ là một tự đồng cấu và mỗi $\delta_j$ là một $\sigma_j$-đạo hàm của vành đã dựng trước $x_j$. Đại số Weyl $A_n$ là một vành như vậy theo @eq:skpl-weyl-iterated, với $2n$ biến trên $k$. Nếu $R$ là một miền Noether và mọi $\sigma_j$ đều là tự đẳng cấu, thì vành này là một miền Noether, theo @prop:skpl-domain và @thm:skpl-hilbert ở mỗi bước.
 
-Cho $k$ là một trường và các $q_{ij} \in k$ khác $0$ với $i < j$. Không gian afin lượng tử có các phần tử sinh $x_1, \dots, x_n$ và các quan hệ $x_j x_i = q_{ij} x_i x_j$ với $i < j$. Nó là một mở rộng lặp
+Cho $k$ là một trường và các $q_{ij} \in k$ khác không với $i < j$. Không gian afin lượng tử có các phần tử sinh $x_1, \dots, x_n$ và các quan hệ $x_j x_i = q_{ij} x_i x_j$ với $i < j$. Nó là một mở rộng lặp
 $$ k[x_1][x_2; \sigma_2] \cdots [x_n; \sigma_n] , \qquad \sigma_j(x_i) = q_{ij} \, x_i \quad (i < j) . $$
-Mỗi $\sigma_j$ tồn tại theo phép trình bày của vành đã dựng trước $x_j$, vì nó nhân cả hai vế của mỗi quan hệ với cùng một vô hướng khác $0$, và nghịch đảo của nó dùng các $q_{ij}^{-1}$. Với $n = 2$, đây là mặt phẳng lượng tử.
+Mỗi $\sigma_j$ tồn tại theo phép trình bày của vành đã dựng trước $x_j$, vì nó nhân cả hai vế của mỗi quan hệ với cùng một vô hướng khác không, và nghịch đảo của nó dùng các $q_{ij}^{-1}$. Với $n = 2$, đây là mặt phẳng lượng tử.
 
 ## Ma trận lượng tử
 

@@ -30,7 +30,7 @@ có bậc $\leq n + 1$, và hệ số của $x^{n+1}$ trong nó là $\sigma(a)$.
 
 *Một dây chuyền tăng.* Cho $J_n = \sigma^{-n}(L_n)$, ảnh của $L_n$ qua tự đẳng cấu $\sigma^{-n}$. Đây là một iđêan trái, vì $r \, \sigma^{-n}(a) = \sigma^{-n}\bigl( \sigma^n(r) a \bigr)$. Từ $\sigma(L_n) \subseteq L_{n+1}$, ta được $J_n = \sigma^{-(n+1)} \bigl( \sigma(L_n) \bigr) \subseteq \sigma^{-(n+1)} (L_{n+1}) = J_{n+1}$. Vì $R$ là Noether trái, có $N$ sao cho $J_n = J_N$ với mọi $n \geq N$, tức là $L_n = \sigma^{n-N}(L_N)$.
 
-*Một tập sinh hữu hạn.* Với mỗi $n \leq N$, iđêan trái $L_n$ hữu hạn sinh. Ta chọn các phần tử sinh $a_{n,1}, \dots, a_{n,k_n}$ khác $0$ của $L_n$. Với mỗi phần tử sinh $a_{n,j}$, ta chọn một phần tử $f_{n,j} \in I$ bậc $n$ có hệ số cao nhất $a_{n,j}$. Cho $I'$ là iđêan trái sinh bởi tất cả các $f_{n,j}$ với $n \leq N$. Khi đó $I' \subseteq I$.
+*Một tập sinh hữu hạn.* Với mỗi $n \leq N$, iđêan trái $L_n$ hữu hạn sinh. Ta chọn các phần tử sinh $a_{n,1}, \dots, a_{n,k_n}$ khác không của $L_n$. Với mỗi phần tử sinh $a_{n,j}$, ta chọn một phần tử $f_{n,j} \in I$ bậc $n$ có hệ số cao nhất $a_{n,j}$. Cho $I'$ là iđêan trái sinh bởi tất cả các $f_{n,j}$ với $n \leq N$. Khi đó $I' \subseteq I$.
 
 *Hạ bậc.* Ta chỉ ra rằng mọi $f \in I$ đều thuộc $I'$, bằng quy nạp theo bậc. Với $f = 0$, không có gì phải chứng minh. Cho $f \in I$ có bậc $m$ và hệ số cao nhất $a \in L_m$.
 
@@ -46,7 +46,7 @@ Trong cả hai trường hợp, $f - g \in I$ bằng $0$ hoặc có bậc $< m$.
 
 *$L_n \subseteq L_{n+1}$.* Với $f = \sum_{i \leq n} r_i x^i$, ta có $f x = \sum_{i \leq n} r_i x^{i+1} \in I$, với cùng hệ số cao nhất.
 
-Vậy các $L_n$ tạo thành một dây chuyền tăng các iđêan phải, và có $N$ sao cho $L_n = L_N$ với $n \geq N$. Với $n \leq N$, ta chọn các phần tử sinh $a_{n,j}$ khác $0$ của $L_n$ như một iđêan phải, và các phần tử $f_{n,j} \in I$ bậc $n$ có hệ số cao nhất $a_{n,j}$. Cho $I'$ là iđêan phải sinh bởi các phần tử này.
+Vậy các $L_n$ tạo thành một dây chuyền tăng các iđêan phải, và có $N$ sao cho $L_n = L_N$ với $n \geq N$. Với $n \leq N$, ta chọn các phần tử sinh $a_{n,j}$ khác không của $L_n$ như một iđêan phải, và các phần tử $f_{n,j} \in I$ bậc $n$ có hệ số cao nhất $a_{n,j}$. Cho $I'$ là iđêan phải sinh bởi các phần tử này.
 
 Cho $f \in I$ có bậc $m$ và hệ số cao nhất $a$, và cho $n = \min(m, N)$. Khi đó $a \in L_m = L_n$, nên $a = \sum_j a_{n,j} u_j$ với $u_j \in R$. Ta chọn $r_j$ với $\sigma^n(r_j) = u_j$. Theo @eq:skpl-xn-r, $f_{n,j} r_j$ có bậc $\leq n$, và hệ số của $x^n$ trong nó là $a_{n,j} u_j$. Phép nhân bên phải với $x^{m-n}$ tăng mỗi số mũ thêm $m - n$. Vậy $g = \sum_j f_{n,j} \, r_j \, x^{m-n} \in I'$ có bậc $\leq m$, và hệ số của $x^m$ trong $g$ là $a$. Như trong phần 1, $f - g \in I'$ theo giả thiết quy nạp, nên $I = I'$.
 :::

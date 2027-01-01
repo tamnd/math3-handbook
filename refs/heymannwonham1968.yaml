@@ -1,0 +1,11 @@
+key: heymannwonham1968
+type: article
+authors: [Michael Heymann, W. Murray Wonham]
+title: Comments "On pole assignment in multi-input controllable linear systems"
+journal: IEEE Transactions on Automatic Control
+volume: 13
+year: 1968
+pages: 748-749
+doi: 10.1109/TAC.1968.1099017
+open: false
+note: Reduces pole placement with several inputs to the case of one input; the lemma of Section 4.3 carries Heymann's name. Crossref lists both authors, and Sontag's notes in Section 5.10 cite the comment under Heymann's name. Data checked in Crossref.

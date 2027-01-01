@@ -57,7 +57,7 @@ Cho $q = -1$, và cho $C = k[x^2, y^2] \subseteq k_q[x, y]$.
 :::
 
 ::: exercise exr:skpl-right-chain {level=2}
-Cho $S$ là một miền và $a, b$ là hai phần tử khác $0$ của $S$ sao cho $a S \cap b S = 0$.
+Cho $S$ là một miền và $a, b$ là hai phần tử khác không của $S$ sao cho $a S \cap b S = 0$.
 
 1. Chỉ ra rằng tổng $\sum_{n \geq 0} b^n a S$ là tổng trực tiếp.
 2. Từ đó suy ra $S$ không là Noether phải.
@@ -85,7 +85,7 @@ Cho $q = 0$, khi đó $S = A_1^0(k)$ có $y x = 1$. Cho $z = 1 - x y$ và $e_{ij
 :::
 
 ::: exercise exr:skpl-primes-generic {level=3}
-Cho $q \neq 0$ không là căn của đơn vị. Chỉ ra rằng mọi iđêan khác $0$ của $k_q[x, y]$ chứa một đơn thức $x^i y^j$, và mọi iđêan nguyên tố khác $0$ chứa $x$ hoặc $y$. Cùng với @exr:skpl-primes-xy, liệt kê mọi iđêan nguyên tố.
+Cho $q \neq 0$ không là căn của đơn vị. Chỉ ra rằng mọi iđêan khác không của $k_q[x, y]$ chứa một đơn thức $x^i y^j$, và mọi iđêan nguyên tố khác không chứa $x$ hoặc $y$. Cùng với @exr:skpl-primes-xy, liệt kê mọi iđêan nguyên tố.
 :::
 
 ::: exercise exr:skpl-char-p {level=3}
