@@ -9,4 +9,4 @@ year: 1952
 pages: 294-297
 doi: 10.2307/1969801
 open: false
-note: Proves that the cup product with the fundamental class is an isomorphism in all degrees 0 and up, with the splitting module of the fundamental class.
+note: Proves that the cohomology of the idele class group in each degree is the cohomology of the integers, shifted by two, with the cup product by the fundamental class. The pages 294-297 are as in zbMATH, Zbl 0047.03703.

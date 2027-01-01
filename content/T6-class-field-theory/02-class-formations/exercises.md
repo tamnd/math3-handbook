@@ -120,9 +120,6 @@ example (n : ℕ) :
 ```
 :::
 
-::: lean exr:clfm-lean-zmod
-:::
-
 ## Talk about it
 
 - In @ex:clfm-zhat the Frobenius gives every invariant. Which object plays the part of the Frobenius in an arbitrary class formation, and where do the axioms use it?

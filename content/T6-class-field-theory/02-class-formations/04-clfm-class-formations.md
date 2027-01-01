@@ -6,7 +6,7 @@ Tate's theorem needs two facts for one finite group and all its subgroups. In cl
 
 ## The language of fields
 
-Let $G$ be a profinite group, and let $C$ be a discrete $G$-module (@def:grco-discrete). We use the language of fields of Artin and Tate. The open subgroups of $G$ are written $G_K$, and we call the index $K$ a *field*. We write $K \subseteq L$ when $G_L \subseteq G_K$, and $[L : K] = [G_K : G_L]$, which is finite. The pair $L/K$ is a *layer*. It is *normal* when $G_L$ is a normal subgroup of $G_K$, and then
+Let $G$ be a profinite group, and let $C$ be a discrete $G$-module (@def:grco-discrete). We use a language of fields. The open subgroups of $G$ are written $G_K$, and we call the index $K$ a *field*. We write $K \subseteq L$ when $G_L \subseteq G_K$, and $[L : K] = [G_K : G_L]$, which is finite. The pair $L/K$ is a *layer*. It is *normal* when $G_L$ is a normal subgroup of $G_K$, and then
 $$ \operatorname{Gal}(L/K) = G_K/G_L , \qquad C_K = C^{G_K} , \qquad H^q(L/K) = H^q(\operatorname{Gal}(L/K), C_L) . $$
 The group $\operatorname{Gal}(L/K)$ acts on $C_L$, since $G_L$ fixes each element of $C_L$, and $C_L^{\operatorname{Gal}(L/K)} = C_K$. The fields $K'$ with $K \subseteq K' \subseteq L$ correspond to the subgroups $\operatorname{Gal}(L/K') = G_{K'}/G_L$ of $\operatorname{Gal}(L/K)$, and $L/K'$ is again normal. We write $\widehat{H}^q(L/K)$ for the Tate groups of $\operatorname{Gal}(L/K)$ with values in $C_L$.
 
