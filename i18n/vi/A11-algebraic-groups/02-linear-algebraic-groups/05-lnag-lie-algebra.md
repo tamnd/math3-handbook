@@ -27,7 +27,7 @@ Theo @thm:agsc-points, $\operatorname{Lie}(G)$ là đại số Lie của lược
 ::: theorem thm:lnag-lie-algebra (Đại số Lie của một nhóm đại số tuyến tính) {lean="none: Mathlib has no group objects in the category of varieties as sets of points"}
 Cho $G$ là một nhóm đại số.
 
-1. Cho $G \subseteq \mathrm{GL}_n$ đóng, với iđêan $J_G \subseteq k[\mathrm{GL}_n]$. Khi đó $\operatorname{Lie}(G)$ là tập các $X \in \mathfrak{gl}_n$ với $d_1f(X) = 0$ với mọi $f \in J_G$, nghĩa là với $f(1 + \varepsilon X) = 0$ với mọi $f \in J_G$. Móc là $[X, Y] = XY - YX$.
+1. Cho $G \subseteq \mathrm{GL}_n$ đóng, với iđêan $J_G \subseteq k[\mathrm{GL}_n]$. Khi đó $\operatorname{Lie}(G)$ là tập các $X \in \mathfrak{gl}_n$ sao cho $d_1f(X) = 0$ với mọi $f \in J_G$, nghĩa là $f(1 + \varepsilon X) = 0$ với mọi $f \in J_G$. Móc là $[X, Y] = XY - YX$.
 2. $\dim \operatorname{Lie}(G) = \dim G$.
 3. Một đồng cấu $\varphi \colon G \to H$ cho một đồng cấu đại số Lie $d\varphi \colon \operatorname{Lie}(G) \to \operatorname{Lie}(H)$, và $d(\varphi \circ \psi) = d\varphi \circ d\psi$.
 4. Với một nhóm con đóng $H \subseteq G$, vi phân của phép nhúng đồng nhất $\operatorname{Lie}(H)$ với một đại số Lie con của $\operatorname{Lie}(G)$. Đại số Lie con này bằng $\operatorname{Lie}(G)$ khi và chỉ khi $H^\circ = G^\circ$.

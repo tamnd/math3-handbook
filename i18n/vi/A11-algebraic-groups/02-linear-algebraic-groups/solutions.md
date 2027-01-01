@@ -27,7 +27,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lnag-orbits
-1. Các quỹ đạo là $\{0\}$, hai trục tọa độ bỏ đi $0$, và các hypebol $xy = c$ với $c \neq 0$. Với $xy = c = x'y'$ và $c \neq 0$, lấy $t = x'/x$; khi đó $t^{-1}y = xy/x' = y'$. Điểm $0$ và các hypebol $V(xy - c)$ là đóng. Bao đóng của mỗi trục bỏ đi gốc thêm vào $0$, nên hai quỹ đạo này không đóng.
+1. Các quỹ đạo là $\{0\}$, hai trục tọa độ bỏ đi $0$, và các hypebol $xy = c$ với $c \neq 0$. Với $xy = c = x'y'$ và $c \neq 0$, lấy $t = x'/x$; khi đó $t^{-1}y = xy/x' = y'$. Điểm $0$ và các hypebol $V(xy - c)$ là đóng. Bao đóng của mỗi trục bỏ đi gốc có thêm điểm $0$, nên hai quỹ đạo này không đóng.
 2. Các quỹ đạo là $\{0\}$ và các đường thẳng đi qua $0$ bỏ đi $0$. Bao đóng của mỗi đường thẳng bỏ đi gốc là chính đường thẳng đó, nên $\{0\}$ là quỹ đạo đóng duy nhất.
 3. Với $a \neq 0$ ta có $\operatorname{diag}(a, a^2) = \varphi(a)$. Ngược lại, mỗi $\varphi(t)$ có dạng này với $a = t$. Tập này là $V(x_{12}, x_{21}, x_{22} - x_{11}^2)$ trong $\mathrm{GL}_2$, và tập này đóng, như @prop:lnag-image nói.
 :::
@@ -89,7 +89,7 @@ Không gian $G$ là Noether, nên không gian này có hữu hạn thành phần
 $$ \omega(\tau x, \tau y) = \omega(x, y) + a\,\omega(v, y)\,\omega(x, v) + a\,\omega(v, x)\,\omega(v, y) + a^2\omega(v, x)\,\omega(v, y)\,\omega(v, v) . $$
 Hai số hạng ở giữa triệt tiêu nhau, và số hạng cuối bằng $0$. Vậy $\tau \in \mathrm{Sp}_{2m}$; ánh xạ này khả nghịch theo phần 2.
 2. Vì $\omega(v, v) = 0$, ta được $\tau_{v, a}(\tau_{v, b}x) = x + b\,\omega(v, x)\,v + a\,\omega(v, x)\,v = \tau_{v, a + b}x$. Nói riêng, $\tau_{v, -a}$ là nghịch đảo của $\tau_{v, a}$. Vì $\omega(v, x) = v^{\mathsf T}J_mx$, ánh xạ là $x \mapsto x + a\,v(v^{\mathsf T}J_mx)$, với ma trận $1 + a\,vv^{\mathsf T}J_m$.
-3. Ánh xạ $\varphi \colon k^{2m} \times k \to \mathrm{Sp}_{2m}$, $(v, a) \mapsto 1 + a\,vv^{\mathsf T}J_m$, là một cấu xạ từ một đa tạp bất khả quy, và $\varphi(0, 0) = e$. Ảnh của ánh xạ này là tập mọi phép trượt symplectic. Theo @prop:lnag-generation, nhóm con sinh bởi ảnh đó là đóng và liên thông. Theo sự kiện đã cho, nhóm con này là $\mathrm{Sp}_{2m}$.
+3. Ánh xạ $\varphi \colon k^{2m} \times k \to \mathrm{Sp}_{2m}$, $(v, a) \mapsto 1 + a\,vv^{\mathsf T}J_m$, là một cấu xạ từ một đa tạp bất khả quy, và $\varphi(0, 0) = e$. Ảnh của ánh xạ này là tập mọi phép co dịch symplectic. Theo @prop:lnag-generation, nhóm con sinh bởi ảnh đó là đóng và liên thông. Theo sự kiện đã cho, nhóm con này là $\mathrm{Sp}_{2m}$.
 :::
 
 ::: solution exr:lnag-so-connected
@@ -111,10 +111,10 @@ Cho $b$ là dạng cực của $q = q_n$, và cho $K_n = \{ g \in \mathrm{O}(q_n
 :::
 
 ::: solution exr:lnag-borel-derived
-1. Ánh xạ $B_n \to D_n$ giữ lại đường chéo là một đồng cấu với hạt nhân $U_n$, vì đường chéo của một tích các ma trận tam giác trên là tích của các đường chéo. Nhóm $D_n$ giao hoán, nên mỗi giao hoán tử nằm trong $U_n$, và $(B_n, B_n) \subseteq U_n$. Ngược lại, cho $i < j$, $b \in k$ và $t = \operatorname{diag}(t_1, \dots, t_n)$. Khi đó, với mọi $a \in k$,
+1. Ánh xạ $B_n \to D_n$ giữ lại đường chéo là một đồng cấu với hạt nhân $U_n$, vì đường chéo của một tích các ma trận tam giác trên là tích của các đường chéo. Nhóm $D_n$ giao hoán, nên mỗi hoán tử nằm trong $U_n$, và $(B_n, B_n) \subseteq U_n$. Ngược lại, cho $i < j$, $b \in k$ và $t = \operatorname{diag}(t_1, \dots, t_n)$. Khi đó, với mọi $a \in k$,
 $$ t(1 + aE_{ij})t^{-1}(1 + aE_{ij})^{-1} = (1 + (t_i/t_j)aE_{ij})(1 - aE_{ij}) = 1 + (t_i/t_j - 1)aE_{ij} . $$
 Vì $k$ vô hạn, ta có thể chọn $t$ với $t_i/t_j \neq 1$. Với $a = b/(t_i/t_j - 1)$ ta được $1 + bE_{ij}$. Các ma trận này sinh ra $U_n$: phép nhân bên trái với $1 + cE_{il}$ cộng $c$ lần hàng $l$ vào hàng $i$, và lần lượt với $l = i + 1, \dots, n$, các phép này làm sạch hàng $i$ của $u \in U_n$. Vậy $U_n \subseteq (B_n, B_n)$.
-2. Phần tử duy nhất của $\mathbb{F}_2^\times$ là $1$. Vậy $B_2(\mathbb{F}_2) = U_2(\mathbb{F}_2)$ có hai phần tử, nhóm này giao hoán, và nhóm giao hoán tử của nhóm này là tầm thường, trong khi $U_2(\mathbb{F}_2)$ không tầm thường. Bước không còn đúng là việc chọn $t$ với $t_i/t_j \neq 1$. Hàm `DerivedOrder` của `examples/A11/lie` tìm được các cấp $1$ so với $2$ khi $n = 2$ và $2$ so với $8$ khi $n = 3$ trên $\mathbb{F}_2$. Trên $\mathbb{F}_3$ hàm này tìm được đẳng thức khi $n = 2, 3$, và trên $\mathbb{F}_5$ khi $n = 2$.
+2. Phần tử duy nhất của $\mathbb{F}_2^\times$ là $1$. Vậy $B_2(\mathbb{F}_2) = U_2(\mathbb{F}_2)$ có hai phần tử, nhóm này giao hoán, và nhóm con hoán tử của nhóm này là tầm thường, trong khi $U_2(\mathbb{F}_2)$ không tầm thường. Bước không còn đúng là việc chọn $t$ với $t_i/t_j \neq 1$. Hàm `DerivedOrder` của `examples/A11/lie` tìm được các cấp $1$ so với $2$ khi $n = 2$ và $2$ so với $8$ khi $n = 3$ trên $\mathbb{F}_2$. Trên $\mathbb{F}_3$ hàm này tìm được đẳng thức khi $n = 2, 3$, và trên $\mathbb{F}_5$ khi $n = 2$.
 :::
 
 ::: solution exr:lnag-ad-eigenvalues
@@ -156,10 +156,10 @@ Với $n = 3$, lời gọi `NilpotentOrbits(3)` cho các tâm hóa tử có số
 :::
 
 ::: solution exr:lnag-u3-derived
-1. Ánh xạ $\pi \colon U_3 \to \mathbb{G}_a^2$, $u \mapsto (u_{12}, u_{23})$, là một đồng cấu, vì $(uv)_{12} = u_{12} + v_{12}$ và $(uv)_{23} = u_{23} + v_{23}$. Hạt nhân của ánh xạ này là $Z$, và $\mathbb{G}_a^2$ giao hoán, nên mỗi giao hoán tử nằm trong $Z$. Mỗi $z = 1 + sE_{13}$ nằm trong tâm của $U_3$, vì $E_{13}M = ME_{13} = 0$ với mỗi ma trận tam giác trên ngặt $M$. Viết $xx' = (x, x')\,x'x$ với $(x, x') = 1 + sE_{13}$. Các phần tử ở vị trí $(1, 3)$ cho $b + b' + ac' = s + b' + b + a'c$, nên $s = ac' - a'c$. Với $a = 1$, $c = 0$, $a' = 0$ và $c' = s$, mọi phần tử của $Z$ là một giao hoán tử, nên $(U_3, U_3) = Z$. Nếu $u$ nằm trong tâm, thì $u$ giao hoán với $1 + E_{12}$ và $1 + E_{23}$, và công thức cho $u_{23} = u_{12} = 0$. Vậy $Z$ là tâm, và tâm này đẳng cấu với $\mathbb{G}_a$, có số chiều $1$.
+1. Ánh xạ $\pi \colon U_3 \to \mathbb{G}_a^2$, $u \mapsto (u_{12}, u_{23})$, là một đồng cấu, vì $(uv)_{12} = u_{12} + v_{12}$ và $(uv)_{23} = u_{23} + v_{23}$. Hạt nhân của ánh xạ này là $Z$, và $\mathbb{G}_a^2$ giao hoán, nên mỗi hoán tử nằm trong $Z$. Mỗi $z = 1 + sE_{13}$ nằm trong tâm của $U_3$, vì $E_{13}M = ME_{13} = 0$ với mỗi ma trận tam giác trên ngặt $M$. Viết $xx' = (x, x')\,x'x$ với $(x, x') = 1 + sE_{13}$. Các phần tử ở vị trí $(1, 3)$ cho $b + b' + ac' = s + b' + b + a'c$, nên $s = ac' - a'c$. Với $a = 1$, $c = 0$, $a' = 0$ và $c' = s$, mọi phần tử của $Z$ là một hoán tử, nên $(U_3, U_3) = Z$. Nếu $u$ nằm trong tâm, thì $u$ giao hoán với $1 + E_{12}$ và $1 + E_{23}$, và công thức cho $u_{23} = u_{12} = 0$. Vậy $Z$ là tâm, và tâm này đẳng cấu với $\mathbb{G}_a$, có số chiều $1$.
 2. Cho $U^{(2)}$ là tập các $u \in U_n$ với $u_{i, i+1} = 0$ với mọi $i$. Ánh xạ $u \mapsto (u_{12}, u_{23}, \dots, u_{n-1, n})$ là một đồng cấu $U_n \to \mathbb{G}_a^{n-1}$ với hạt nhân $U^{(2)}$, nên $(U_n, U_n) \subseteq U^{(2)}$. Với $i < j < l$, cho $A = aE_{ij}$ và $B = bE_{jl}$. Khi đó $A^2 = B^2 = BA = 0$ và $AB = abE_{il}$, và khai triển cho
 $$ (1 + A)(1 + B)(1 - A)(1 - B) = 1 + abE_{il} . $$
-Với $l \ge i + 2$, lấy $j = i + 1$; vậy mỗi $1 + cE_{il}$ với $l \ge i + 2$ là một giao hoán tử. Các ma trận này sinh ra $U^{(2)}$: với $u \in U^{(2)}$, lần lượt cộng các bội của các hàng $l = i + 2, \dots, n$ vào hàng $i$ làm sạch hàng $i$, và các bước này không đổi các phần tử ở vị trí $(i, i+1)$. Vậy $(U_n, U_n) = U^{(2)}$. Nhóm này là một không gian afin trong các tọa độ $u_{il}$ với $l \ge i + 2$, có số chiều $n(n - 1)/2 - (n - 1) = (n - 1)(n - 2)/2$.
+Với $l \ge i + 2$, lấy $j = i + 1$; vậy mỗi $1 + cE_{il}$ với $l \ge i + 2$ là một hoán tử. Các ma trận này sinh ra $U^{(2)}$: với $u \in U^{(2)}$, lần lượt cộng các bội của các hàng $l = i + 2, \dots, n$ vào hàng $i$ làm sạch hàng $i$, và các bước này không đổi các phần tử ở vị trí $(i, i+1)$. Vậy $(U_n, U_n) = U^{(2)}$. Nhóm này là một không gian afin trong các tọa độ $u_{il}$ với $l \ge i + 2$, có số chiều $n(n - 1)/2 - (n - 1) = (n - 1)(n - 2)/2$.
 :::
 
 ::: solution exr:lnag-generation-subgroups

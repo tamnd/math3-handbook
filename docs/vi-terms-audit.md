@@ -9075,7 +9075,7 @@ Terms that the plan homes, by chapter:
 | 7 | root of a reductive group; root subgroup | nghiệm của nhóm reductive; nhóm con nghiệm |
 | 8 | Bruhat decomposition of a reductive group; Bruhat cell; Bruhat order | phân tích Bruhat của nhóm reductive; ô Bruhat; thứ tự Bruhat |
 | 8 | big cell; standard parabolic subgroup; Levi subgroup; Levi decomposition | ô lớn; nhóm con parabolic chuẩn; nhóm con Levi; phân tích Levi |
-| 9 | pinning; Chevalley commutator formula; Steinberg presentation | bộ ghim; công thức giao hoán tử Chevalley; phép trình bày Steinberg |
+| 9 | pinning; Chevalley commutator formula; Steinberg presentation | bộ ghim; công thức hoán tử Chevalley; phép trình bày Steinberg |
 | 9 | isomorphism theorem for reductive groups; isogeny of algebraic groups; central isogeny | định lý đẳng cấu cho nhóm reductive; đẳng giống của nhóm đại số; đẳng giống tâm |
 | 9 | simply connected semisimple group; adjoint semisimple group; fundamental group of a reductive group | nhóm nửa đơn đơn liên; nhóm nửa đơn phụ hợp; nhóm cơ bản của nhóm reductive |
 | 10 | Chevalley basis; cocycle on a root lattice; folding of a root system | cơ sở Chevalley; đối chu trình trên dàn nghiệm; phép gấp hệ nghiệm |
@@ -9112,6 +9112,23 @@ A11 Chapter 1 chose these words in the translation and the second reading. They 
 | occurs (every value occurs) | đạt được |
 | Conventions (heading); What comes next (last section) | Quy ước; Tiếp theo là gì |
 | plan of the proof | kế hoạch chứng minh |
+
+A11 Chapter 2 chose these words in the translation and the second reading. The registry words commutator = hoán tử, commutator subgroup = nhóm con hoán tử, derived series = dãy dẫn xuất and symplectic transvection = phép co dịch symplectic hold in all of A11.
+
+| English | Vietnamese |
+|---|---|
+| polar form (of a quadratic form) | dạng cực |
+| radical line | đường thẳng căn |
+| separably generated; purely inseparable | sinh tách được; hoàn toàn không tách được |
+| nilpotent cone | nón lũy linh |
+| homeomorphism | phép đồng phôi |
+| word, letter (a product of maps) | từ, chữ cái |
+| a translate (of a subset) | ảnh tịnh tiến |
+| strict (chain); strictly increasing | ngặt; tăng ngặt |
+| inclusion (of sets); inclusion map | bao hàm thức; phép nhúng |
+| adjugate matrix | ma trận phụ hợp, always next to adj(g), so that it is not read as phụ hợp (adjoint) |
+| the closure adds (a smaller orbit) | bao đóng có thêm |
+| Give (an example, in a question) | Hãy nêu |
 
 ### 5.75 Homotopy theory (G10)
 

@@ -68,7 +68,7 @@ $$ \mathrm{SO}_n = \mathrm{O}(q_n)^\circ $$
 trong mọi đặc số. Dạng cực của $q_n$ là $b(x, y) = q_n(x + y) - q_n(x) - q_n(y)$.
 
 - Khi $\operatorname{char} k \neq 2$, dạng $b$ không suy biến, và $g^{\mathsf T}Bg = B$ với ma trận $B$ của dạng này, nên $\det g = \pm 1$ trên $\mathrm{O}(q_n)$. Ảnh $\det(\mathrm{SO}_n)$ là bất khả quy và chứa $1$, nên ảnh đó bằng $\{1\}$. @exr:lnag-so-connected chỉ ra rằng $\mathrm{SO}_n$ đúng bằng hạt nhân của $\det$ trên $\mathrm{O}(q_n)$.
-- Khi $\operatorname{char} k = 2$ và $n = 2m + 1$, ta có $b(x, y) = \sum_{i \le m} (x_iy_{m+i} + x_{m+i}y_i)$, vì $2x_ny_n = 0$. Vậy $b$ có đường thẳng căn $ke_n$. Chương 6 dùng đường thẳng này. Ở đây $\mathrm{O}(q_n)$ liên thông, nên $\mathrm{SO}_n = \mathrm{O}(q_n)$. Tóm tắt lý do: mỗi $g \in \mathrm{O}(q_n)$ giữ đường thẳng căn, nên $ge_n = \lambda e_n$, và $q_n(e_n) = 1$ cho $\lambda^2 = 1$, nên $\lambda = 1$. Trên $k^n/ke_n$, được đồng nhất với không gian con $W$ sinh bởi $e_1, \dots, e_{2m}$, dạng $b$ có ma trận $J_m$, vì $-1 = 1$. Vậy $g$ cho một phần tử $\pi(g)$ của $\mathrm{Sp}_{2m}$, và $\pi$ là một đồng cấu. Đồng cấu này đơn ánh: nếu $gx = x + f(x)e_n$ với mọi $x$, thì $q_n(gx) = q_n(x) + f(x)^2$, nên $f = 0$. Đồng cấu này toàn ánh: với $h \in \mathrm{Sp}_{2m}$, dạng $Q(w) = q_n(w) - q_n(hw)$ trên $W$ có dạng cực bằng $0$, nên $Q = \sum_i c_iw_i^2$ là bình phương của dạng tuyến tính $\ell = \sum_i \sqrt{c_i}\,w_i$, và $g(w + te_n) = hw + (\ell(w) + t)e_n$ nằm trong $\mathrm{O}(q_n)$ với $\pi(g) = h$. Ảnh $\pi(\mathrm{O}(q_n)^\circ)$ là một nhóm con đóng có chỉ số hữu hạn (@prop:lnag-image, @thm:lnag-identity-component) của nhóm liên thông $\mathrm{Sp}_{2m}$ (@exr:lnag-sp-connected), nên ảnh đó là toàn bộ $\mathrm{Sp}_{2m}$. Vì $\pi$ đơn ánh, $\mathrm{O}(q_n)^\circ = \mathrm{O}(q_n)$. Với $n = 1$, điều này nói rằng $\mathrm{O}(q_1) = \{1\}$.
+- Khi $\operatorname{char} k = 2$ và $n = 2m + 1$, ta có $b(x, y) = \sum_{i \le m} (x_iy_{m+i} + x_{m+i}y_i)$, vì $2x_ny_n = 0$. Vậy $b$ có đường thẳng căn $ke_n$. Chương 6 dùng đường thẳng này. Ở đây $\mathrm{O}(q_n)$ liên thông, nên $\mathrm{SO}_n = \mathrm{O}(q_n)$. Tóm tắt lý do: mỗi $g \in \mathrm{O}(q_n)$ bảo toàn đường thẳng căn, nên $ge_n = \lambda e_n$, và $q_n(e_n) = 1$ cho $\lambda^2 = 1$, nên $\lambda = 1$. Trên $k^n/ke_n$, được đồng nhất với không gian con $W$ sinh bởi $e_1, \dots, e_{2m}$, dạng $b$ có ma trận $J_m$, vì $-1 = 1$. Vậy $g$ cho một phần tử $\pi(g)$ của $\mathrm{Sp}_{2m}$, và $\pi$ là một đồng cấu. Đồng cấu này đơn ánh: nếu $gx = x + f(x)e_n$ với mọi $x$, thì $q_n(gx) = q_n(x) + f(x)^2$, nên $f = 0$. Đồng cấu này toàn ánh: với $h \in \mathrm{Sp}_{2m}$, dạng $Q(w) = q_n(w) - q_n(hw)$ trên $W$ có dạng cực bằng $0$, nên $Q = \sum_i c_iw_i^2$ là bình phương của dạng tuyến tính $\ell = \sum_i \sqrt{c_i}\,w_i$, và $g(w + te_n) = hw + (\ell(w) + t)e_n$ nằm trong $\mathrm{O}(q_n)$ với $\pi(g) = h$. Ảnh $\pi(\mathrm{O}(q_n)^\circ)$ là một nhóm con đóng có chỉ số hữu hạn (@prop:lnag-image, @thm:lnag-identity-component) của nhóm liên thông $\mathrm{Sp}_{2m}$ (@exr:lnag-sp-connected), nên ảnh đó là toàn bộ $\mathrm{Sp}_{2m}$. Vì $\pi$ đơn ánh, $\mathrm{O}(q_n)^\circ = \mathrm{O}(q_n)$. Với $n = 1$, điều này nói rằng $\mathrm{O}(q_1) = \{1\}$.
 
 Trong đặc số $2$, ta không bao giờ định nghĩa $\mathrm{SO}_n$ bởi $\det = 1$: ở đó $\det g = 1$ trên $sT$ trong @ex:lnag-o2. Nhóm symplectic $\mathrm{Sp}_{2m}$ của dạng có ma trận $J_m = \begin{pmatrix} 0 & 1_m \\ -1_m & 0 \end{pmatrix}$, chia thành các khối cỡ $m$, là nhóm các $g$ với $g^{\mathsf T}J_mg = J_m$. Nhóm này là một nhóm con đóng của $\mathrm{GL}_{2m}$, và nhóm này liên thông (@exr:lnag-sp-connected).
 
@@ -90,7 +90,7 @@ $$ H = Y_{a_1}^{\sigma_1}Y_{a_2}^{\sigma_2} \cdots Y_{a_m}^{\sigma_m} , \qquad m
 *Kế hoạch chứng minh.*
 
 - Thêm các nghịch đảo $Y_i^{-1}$ vào họ, và lập các tích $Y_{\mathbf a}$ theo các từ $\mathbf a$.
-- Lấy một từ có bao đóng $Z = \overline{Y_{\mathbf a}}$ có số chiều lớn nhất, và trong các từ đó lấy một từ ngắn nhất.
+- Lấy một từ mà bao đóng $Z = \overline{Y_{\mathbf a}}$ của nó có số chiều lớn nhất, và trong các từ đó lấy một từ ngắn nhất.
 - Do tính cực đại, $ZY_b \subseteq Z$ với mỗi $b$, nên $Z = \overline{H}$, và độ dài $r$ của từ không vượt quá $\dim Z$.
 - $Y_{\mathbf a}$ chứa một tập con mở khác rỗng của $Z$, nên $H = Y_{\mathbf a}Y_{\mathbf a}$ theo @lem:lnag-uv.
 
@@ -106,12 +106,12 @@ Bằng quy nạp, $ZY_{\mathbf w} \subseteq Z$ với mỗi từ $\mathbf w$, nê
 
 *Độ dài.* Với $s \le r$, cho $\mathbf a(s) = (a_1, \dots, a_s)$. Vì $e \in Y_{a_{s+1}}$, các bao đóng tạo thành một xích $\overline{Y_{\mathbf a(0)}} \subseteq \overline{Y_{\mathbf a(1)}} \subseteq \dots \subseteq \overline{Y_{\mathbf a(r)}} = Z$. Giả sử $\overline{Y_{\mathbf a(s)}} = \overline{Y_{\mathbf a(s+1)}}$ với một $s$ nào đó, và cho $\mathbf c = (a_{s+2}, \dots, a_r)$. Theo @eq:lnag-closure-product
 $$ \overline{Y_{\mathbf a(s)}Y_{\mathbf c}} = \overline{\overline{Y_{\mathbf a(s)}}\,Y_{\mathbf c}} = \overline{\overline{Y_{\mathbf a(s+1)}}\,Y_{\mathbf c}} = Z , $$
-và từ $\mathbf a$ bỏ đi chữ cái $a_{s+1}$ là một từ ngắn hơn có cùng bao đóng $Z$. Điều này mâu thuẫn với cách chọn. Vậy xích là ngặt, xích có độ dài $r$, và $r \le \dim Z = \dim H$.
+và từ $\mathbf a$ bỏ đi chữ cái $a_{s+1}$ là một từ ngắn hơn có cùng bao đóng $Z$. Điều này mâu thuẫn với cách chọn. Vậy xích là tăng ngặt, xích có độ dài $r$, và $r \le \dim Z = \dim H$.
 
 *Tích.* Cấu xạ $X_{a_1} \times \dots \times X_{a_r} \to Z$ là trội, nên $Y_{\mathbf a}$ chứa một tập con mở khác rỗng của $Z$ theo @prop:vdim-image. Theo @lem:lnag-uv trong nhóm liên thông $Z$, ta được $Y_{\mathbf a}Y_{\mathbf a} = Z$. Vì $Y_{\mathbf a}Y_{\mathbf a} \subseteq H \subseteq Z$, điều này cho $H = Z = Y_{\mathbf a}Y_{\mathbf a}$. Đây là một tích như trong @eq:lnag-generation với $m = 2r \le 2\dim H \le 2 \dim G$.
 :::
 
-Chứng minh cho nhiều hơn phát biểu: một từ $\mathbf a$ duy nhất có độ dài $r \le \dim H$, được dùng hai lần. Nếu họ đã đóng với phép lấy nghịch đảo, thì các chữ cái của $\mathbf a$ lấy từ chính họ đó.
+Chứng minh cho nhiều hơn phát biểu: một từ $\mathbf a$ có độ dài $r \le \dim H$, và từ đó được dùng hai lần. Nếu họ đã đóng với phép lấy nghịch đảo, thì các chữ cái của $\mathbf a$ lấy từ chính họ đó.
 
 ::: example ex:lnag-generation-plane (Hai đường cong trong mặt phẳng)
 Cho $G = \mathbb{G}_a^2$ với luật nhóm viết thành phép cộng, $X_1 = X_2 = k$, $\varphi_1(s) = (s, 0)$ và $\varphi_2(t) = (t, t^3)$. Với $(x, y) \in G$, chọn $t$ với $t^3 = y$. Khi đó $(x, y) = (x - t, 0) + (t, t^3)$, nên $Y_1 + Y_2 = G$ (@fig:lnag-generation). Ở đây từ $(1, 2)$ đã có bao đóng $G$, và $r = 2 = \dim G$.
@@ -121,10 +121,10 @@ Cho $G = \mathbb{G}_a^2$ với luật nhóm viết thành phép cộng, $X_1 = X
 Đường thẳng $Y_1 = \{(s, 0)\}$, đường cong $Y_2 = \{(t, t^3)\}$, và các ảnh tịnh tiến $Y_1 + (t, t^3)$ của đường thẳng theo các điểm của $Y_2$: đó là các đường thẳng $y = t^3$. Các ảnh tịnh tiến phủ mặt phẳng, nên $Y_1 + Y_2 = \mathbb{G}_a^2$.
 :::
 
-Với các nhóm con $H, K$ của $G$, cho $(H, K)$ là nhóm con sinh bởi các giao hoán tử $(h, k) = hkh^{-1}k^{-1}$.
+Với các nhóm con $H, K$ của $G$, cho $(H, K)$ là nhóm con sinh bởi các hoán tử $(h, k) = hkh^{-1}k^{-1}$.
 
-::: corollary cor:lnag-commutator (Nhóm giao hoán tử) {lean="none: Mathlib has no group objects in the category of varieties as sets of points"}
-Cho $H, K$ là các nhóm con đóng của $G$, với $K$ liên thông. Khi đó $(H, K)$ đóng và liên thông. Nếu $G$ liên thông, thì mỗi số hạng $G^{(i+1)} = (G^{(i)}, G^{(i)})$ của chuỗi dẫn xuất, với $G^{(0)} = G$, là đóng và liên thông.
+::: corollary cor:lnag-commutator (Nhóm con hoán tử) {lean="none: Mathlib has no group objects in the category of varieties as sets of points"}
+Cho $H, K$ là các nhóm con đóng của $G$, với $K$ liên thông. Khi đó $(H, K)$ đóng và liên thông. Nếu $G$ liên thông, thì mỗi số hạng $G^{(i+1)} = (G^{(i)}, G^{(i)})$ của dãy dẫn xuất, với $G^{(0)} = G$, là đóng và liên thông.
 :::
 
 ::: proof

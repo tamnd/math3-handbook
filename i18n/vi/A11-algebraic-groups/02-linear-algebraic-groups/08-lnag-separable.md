@@ -18,7 +18,7 @@ Một cấu xạ trội $\varphi \colon X \to Y$ giữa các đa tạp bất kh�
 
 Trong đặc số $0$, mỗi mở rộng đại số là tách được, nên mỗi cấu xạ trội là tách được.
 
-::: example ex:lnag-frobenius (Frobenius của nhóm cộng)
+::: example ex:lnag-frobenius (Frobenius của nhóm cộng tính)
 Cho $p > 1$ và $F \colon \mathbb{G}_a \to \mathbb{G}_a$, $F(x) = x^p$. Ánh xạ này là một đồng cấu, vì $(x + y)^p = x^p + y^p$. Ánh xạ này là đơn ánh, vì $x^p = y^p$ cho $(x - y)^p = 0$, và là toàn ánh, vì $k$ đóng đại số. Phép kéo lùi của ánh xạ này đưa $t$ đến $t^p$, nên $F^*k(t) = k(t^p)$, và $k(t)$ là hoàn toàn không tách được bậc $p$ trên $k(t^p)$. Vậy $F$ không tách được. Vi phân của ánh xạ này là phép nhân với $pt^{p-1} = 0$ (@ex:tspc-fibre). Vậy $F$ không phải là một đẳng cấu: một đẳng cấu có vi phân song ánh theo @thm:lnag-lie-algebra, phần 3. Ngoài ra $F^*$ không toàn ánh, vì $t \notin k[t^p]$.
 :::
 

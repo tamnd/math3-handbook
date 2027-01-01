@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho $k$ đóng đại số. Nhóm $\mathrm{SL}_2$ đưa mỗi vectơ khác không của $k^2$ đến mỗi vectơ khác không khác, và nhóm này giữ cố định $0$. Vậy $k^2$ tách thành hai quỹ đạo: tập mở $k^2 \setminus \{0\}$ và điểm $0$. Các điểm $\operatorname{diag}(t, t^{-1})e_1 = (t, 0)$ của quỹ đạo lớn lấp đầy đường thẳng $y = 0$ bỏ đi gốc tọa độ, nên $0$ nằm trong bao đóng của quỹ đạo lớn (@fig:lnag-opening).
+Cho $k$ đóng đại số. Nhóm $\mathrm{SL}_2$ có thể đưa mỗi vectơ khác không của $k^2$ đến bất kỳ vectơ khác không nào khác, và nhóm này giữ cố định $0$. Vậy $k^2$ tách thành hai quỹ đạo: tập mở $k^2 \setminus \{0\}$ và điểm $0$. Các điểm $\operatorname{diag}(t, t^{-1})e_1 = (t, 0)$ của quỹ đạo lớn lấp đầy đường thẳng $y = 0$ bỏ đi gốc tọa độ, nên $0$ nằm trong bao đóng của quỹ đạo lớn (@fig:lnag-opening).
 
 ::: figure fig:lnag-opening {fig=a11-lnag-opening width=0.6}
 Hai quỹ đạo của $\mathrm{SL}_2$ trên $k^2$, được vẽ trong mặt phẳng thực: tập được tô bóng $k^2 \setminus \{0\}$ và điểm $0$. Các chấm là các vectơ $\operatorname{diag}(t, t^{-1})e_1$ với $t = 1.5, 1, 0.5, 0.25$.

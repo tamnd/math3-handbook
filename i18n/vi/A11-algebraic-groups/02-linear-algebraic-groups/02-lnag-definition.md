@@ -45,7 +45,7 @@ Cho $G$ là một nhóm đại số và $H$ là một nhóm con của $G$.
 4. Với mỗi tập con $S \subseteq G$, tâm hóa tử $Z_G(S)$ là đóng. Nếu $H$ đóng, thì chuẩn hóa tử $N_G(H)$ là đóng.
 :::
 
-*Kế hoạch chứng minh.* Mỗi ánh xạ trong danh sách trên là một phép đồng phôi, nên ánh xạ đó giao hoán với phép lấy bao đóng. Một mệnh đề đúng trên $H$ và là một điều kiện đóng thì đúng trên $\overline{H}$, lần lượt theo từng biến.
+*Kế hoạch chứng minh.* Mỗi ánh xạ trong danh sách trên là một phép đồng phôi, nên ánh xạ đó giao hoán với phép lấy bao đóng. Một khẳng định đúng trên $H$ và là một điều kiện đóng thì đúng trên $\overline{H}$, lần lượt theo từng biến.
 
 ::: proof
 1. Phép lấy nghịch đảo cho $\overline{H}^{-1} = \overline{H^{-1}} = \overline{H}$. Với $h \in H$ ta có $h\overline{H} = \overline{hH} = \overline{H}$, nên $H\overline{H} \subseteq \overline{H}$. Với $x \in \overline{H}$, điều này cho $Hx \subseteq \overline{H}$, nên $\overline{H}x = \overline{Hx} \subseteq \overline{H}$. Do đó $\overline{H}\,\overline{H} \subseteq \overline{H}$.
@@ -75,14 +75,14 @@ $$ \Delta(v_j) = \sum_i v_i \otimes c_{ij} , \qquad v_j(xg) = \sum_i v_i(x)c_{ij
 *Ảnh.* Cho $J = \ker r^*$, và cho $Z \subseteq \mathrm{GL}(V)$ là tập đóng gồm các không điểm chung của $J$. Khi đó $r^*$ cảm sinh một đẳng cấu $k[\mathrm{GL}(V)]/J \cong k[G]$. Vì $k[G]$ không có phần tử lũy linh khác không, $J$ là một iđêan căn, nên $J$ là iđêan của $Z$ theo định lý không điểm Hilbert, và $k[Z] = k[\mathrm{GL}(V)]/J$. Cho $\bar r^* \colon k[Z] \to k[G]$ là đẳng cấu cảm sinh. Các điểm của $Z$ là các đồng cấu $k[Z] \to k$, và các điểm của $G$ là các đồng cấu $k[G] \to k$ (Mục 1.7). Ánh xạ $\bar r^*$ cho một tương ứng giữa hai tập điểm này, và tương ứng đó gửi điểm $g$ của $G$ đến $g \circ r^* = r(g)$. Vậy $r$ là một song ánh từ $G$ lên $Z$. Phép kéo lùi $\bar r^*$ của song ánh này là một đẳng cấu, nên $r \colon G \to Z$ là một đẳng cấu đa tạp theo @thm:avar-pullback. Do đó $r(G) = Z$ là đóng, và ảnh đó là một nhóm con vì $r$ là một đồng cấu.
 :::
 
-::: example ex:lnag-embedding-ga (Nhóm cộng và nhóm nhân)
+::: example ex:lnag-embedding-ga (Nhóm cộng tính và nhóm nhân tính)
 Với $\mathbb{G}_a$ ta có $k[\mathbb{G}_a] = k[x]$ và $\Delta(x) = x \otimes 1 + 1 \otimes x$. Lấy $V = k1 + kx$ với $v_1 = 1$ và $v_2 = x$. Khi đó $\Delta(v_1) = v_1 \otimes 1$ và $\Delta(v_2) = v_1 \otimes x + v_2 \otimes 1$. Vậy $c_{11} = c_{22} = 1$, $c_{21} = 0$ và $c_{12} = x$, và $r(g)$ có các hàng $(1, g)$ và $(0, 1)$. Ảnh là $U_2$.
 
 Với $\mathbb{G}_m$ ta có $k[\mathbb{G}_m] = k[x, x^{-1}]$ và $\Delta(x^{\pm 1}) = x^{\pm 1} \otimes x^{\pm 1}$. Với $V = kx + kx^{-1}$ ta được $r(g) = \operatorname{diag}(g, g^{-1})$, và ảnh là nhóm con đường chéo của $\mathrm{SL}_2$.
 :::
 
 ::: check chk:lnag-definition
-1. Chứng minh rằng ánh xạ $\mathbb{G}_a \to U_2$ của @ex:lnag-embedding-ga là một đẳng cấu nhóm đại số. Cho ánh xạ ngược của ánh xạ đó.
+1. Chứng minh rằng ánh xạ $\mathbb{G}_a \to U_2$ của @ex:lnag-embedding-ga là một đẳng cấu nhóm đại số. Tìm ánh xạ ngược của ánh xạ đó.
 2. Cho $\operatorname{char} k = p > 1$. Chứng minh rằng $F(x) = x^p$ là một đồng cấu nhóm đại số $\mathbb{G}_a \to \mathbb{G}_a$, và đồng cấu này là song ánh.
 3. Cho $\operatorname{char} k = 0$. Tìm bao đóng của nhóm con $\mathbb{Z} \cdot 1$ của $\mathbb{G}_a$.
 :::

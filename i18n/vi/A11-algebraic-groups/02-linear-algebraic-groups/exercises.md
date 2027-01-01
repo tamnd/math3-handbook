@@ -29,18 +29,18 @@ Chứng minh rằng một nhóm đại số $G$ có số chiều $0$ khi và ch�
 :::
 
 ::: exercise exr:lnag-sp-connected {level=2}
-Cho $\omega(x, y) = x^{\mathsf T}J_my$ trên $k^{2m}$. Với $v \in k^{2m}$ và $a \in k$, cho $\tau_{v, a}(x) = x + a\,\omega(v, x)\,v$, đó là *phép trượt symplectic*.
+Cho $\omega(x, y) = x^{\mathsf T}J_my$ trên $k^{2m}$. Với $v \in k^{2m}$ và $a \in k$, cho $\tau_{v, a}(x) = x + a\,\omega(v, x)\,v$, đó là *phép co dịch symplectic*.
 
 1. Chứng minh rằng $\omega(x, x) = 0$, và $\tau_{v, a} \in \mathrm{Sp}_{2m}$.
 2. Chứng minh rằng $\tau_{v, a}\tau_{v, b} = \tau_{v, a + b}$, và ma trận của $\tau_{v, a}$ là $1 + a\,vv^{\mathsf T}J_m$.
-3. Dùng mà không chứng minh sự kiện các phép trượt symplectic sinh ra $\mathrm{Sp}_{2m}$. Từ @prop:lnag-generation, suy ra rằng $\mathrm{Sp}_{2m}$ liên thông.
+3. Thừa nhận, không chứng minh, rằng các phép co dịch symplectic sinh ra $\mathrm{Sp}_{2m}$. Từ @prop:lnag-generation, suy ra rằng $\mathrm{Sp}_{2m}$ liên thông.
 :::
 
 ::: exercise exr:lnag-borel-derived {level=2}
 Cho $B_n$ là nhóm các ma trận tam giác trên khả nghịch và $U_n$ là nhóm con của nhóm đó gồm các ma trận có các phần tử đường chéo bằng $1$.
 
 1. Chứng minh rằng $(B_n, B_n) = U_n$.
-2. Cho $B_n(\mathbb{F}_q)$ và $U_n(\mathbb{F}_q)$ là các nhóm gồm các ma trận như vậy có các phần tử trong trường hữu hạn $\mathbb{F}_q$. Chứng minh rằng nhóm giao hoán tử của $B_2(\mathbb{F}_2)$ là tầm thường, nên phần 1 không đúng trên $\mathbb{F}_2$. Bước nào trong chứng minh của bạn cho phần 1 không đúng?
+2. Cho $B_n(\mathbb{F}_q)$ và $U_n(\mathbb{F}_q)$ là các nhóm gồm các ma trận như vậy có các phần tử trong trường hữu hạn $\mathbb{F}_q$. Chứng minh rằng nhóm con hoán tử của $B_2(\mathbb{F}_2)$ là tầm thường, nên phần 1 không đúng trên $\mathbb{F}_2$. Bước nào trong chứng minh của bạn cho phần 1 không đúng?
 :::
 
 ::: exercise exr:lnag-ad-eigenvalues {level=2}
@@ -80,7 +80,7 @@ Cho $\operatorname{char} k \neq 2$, $n \ge 1$, và $K_n = \{ g \in \mathrm{O}(q_
 Cho $p > 1$, và cho $H = \{(x, x^p)\}$ và $K = \{(x, 0)\}$ trong $G = \mathbb{G}_a^2$, như trong @ex:lnag-strict.
 
 1. Tìm iđêan $J = J_H + J_K$ và lược đồ nhóm con đóng $M$ mà iđêan này xác định. Chứng minh rằng $M$ là lược đồ nhóm $\alpha_p$ trên tọa độ thứ nhất.
-2. Trong đặc số $0$, @prop:lnag-char-zero-intersection cho $\operatorname{Lie}(H \cap K) = \operatorname{Lie}(H) \cap \operatorname{Lie}(K)$. Chạy chứng minh của mệnh đề đó cho các nhóm $H$ và $K$ này. Bước nào trong các Bước 1, 2 và 3 không đúng, và những phần nào của các bước khác vẫn đúng?
+2. Trong đặc số $0$, @prop:lnag-char-zero-intersection cho $\operatorname{Lie}(H \cap K) = \operatorname{Lie}(H) \cap \operatorname{Lie}(K)$. Đi lại từng bước chứng minh của mệnh đề đó cho các nhóm $H$ và $K$ này. Bước nào trong các Bước 1, 2 và 3 không đúng, và những phần nào của các bước khác vẫn đúng?
 3. Cho $p = 2$, cho $H$ là nhóm các ma trận vô hướng trong $\mathrm{GL}_2$ và $K = \mathrm{SL}_2$. Chứng minh rằng $\operatorname{Lie}(H \cap K) \neq \operatorname{Lie}(H) \cap \operatorname{Lie}(K)$.
 :::
 
@@ -98,7 +98,7 @@ Cho $(H_i)_{i \in I}$ là một họ các nhóm con đóng liên thông của $G
 :::
 
 ::: exercise exr:lnag-trace-lean {level=2 lean=true}
-Trong Mathlib, mỗi vành, nên cả `Matrix n n ℚ`, có móc `⁅X, Y⁆ = X * Y - Y * X` (`Ring.lie_def`). Chứng minh rằng vết của một móc bằng $0$, nên móc đưa vào $\mathfrak{sl}_n$, đại số Lie của $\mathrm{SL}_n$ (@ex:lnag-lie-classical).
+Trong Mathlib, mỗi vành, nên cả `Matrix n n ℚ`, có móc `⁅X, Y⁆ = X * Y - Y * X` (`Ring.lie_def`). Chứng minh rằng vết của một móc bằng $0$, nên móc nhận giá trị trong $\mathfrak{sl}_n$, đại số Lie của $\mathrm{SL}_n$ (@ex:lnag-lie-classical).
 
 ```lean
 import Mathlib

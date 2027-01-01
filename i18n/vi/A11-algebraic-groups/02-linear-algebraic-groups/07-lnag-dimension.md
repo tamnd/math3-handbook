@@ -16,12 +16,12 @@ $$ \dim G = \dim \ker \varphi + \dim \varphi(G) , $$ {#eq:lnag-dimension}
 và $\varphi(G^\circ) = \varphi(G)^\circ$.
 :::
 
-*Kế hoạch chứng minh.* Ảnh của $G^\circ$ là đóng, bất khả quy và có chỉ số hữu hạn trong $\varphi(G)$, nên ảnh đó là $\varphi(G)^\circ$. Mỗi thớ của $\varphi$ trên $G^\circ$ là một lớp kề của $\ker \varphi \cap G^\circ$, nên mọi thớ có cùng số chiều. Khi đó @thm:vdim-fibres cho $G^\circ \to \varphi(G^\circ)$ cho tổng.
+*Kế hoạch chứng minh.* Ảnh của $G^\circ$ là đóng, bất khả quy và có chỉ số hữu hạn trong $\varphi(G)$, nên ảnh đó là $\varphi(G)^\circ$. Mỗi thớ của $\varphi$ trên $G^\circ$ là một lớp kề của $\ker \varphi \cap G^\circ$, nên mọi thớ có cùng số chiều. Khi đó áp dụng @thm:vdim-fibres cho $G^\circ \to \varphi(G^\circ)$, ta được tổng.
 
 ::: proof
 *Thành phần đơn vị.* Theo @prop:lnag-image, $\varphi(G)$ và $\varphi(G^\circ)$ là các nhóm con đóng của $H$. Tập $\varphi(G^\circ)$ bất khả quy và chứa $e$, nên $\varphi(G^\circ) \subseteq \varphi(G)^\circ$. Nếu $G = \bigcup_{i \le t} g_iG^\circ$, thì $\varphi(G) = \bigcup_i \varphi(g_i)\varphi(G^\circ)$, nên $\varphi(G^\circ)$ có chỉ số hữu hạn trong $\varphi(G)$. Theo @thm:lnag-identity-component, phần 4, tập này chứa $\varphi(G)^\circ$.
 
-*Các thớ.* Cho $N = \ker \varphi$ và $N' = N \cap G^\circ$. Khi đó $N'$ là một nhóm con đóng có chỉ số hữu hạn trong $N$, nên nhóm con này chứa $N^\circ$ và $\dim N' = \dim N$. Cho $\psi \colon G^\circ \to \varphi(G^\circ)$ là thu hẹp của $\varphi$. Với $y = \varphi(g)$ và $g \in G^\circ$, thớ $\psi^{-1}(y)$ là $gN'$, một bản sao đẳng cấu của $N'$. Vậy mỗi thớ của $\psi$ có số chiều thuần $\dim N$.
+*Các thớ.* Cho $N = \ker \varphi$ và $N' = N \cap G^\circ$. Khi đó $N'$ là một nhóm con đóng có chỉ số hữu hạn trong $N$, nên nhóm con này chứa $N^\circ$ và $\dim N' = \dim N$. Cho $\psi \colon G^\circ \to \varphi(G^\circ)$ là thu hẹp của $\varphi$. Với $y = \varphi(g)$, trong đó $g \in G^\circ$, thớ $\psi^{-1}(y)$ là $gN'$, một bản sao đẳng cấu của $N'$. Vậy mỗi thớ của $\psi$ có số chiều thuần $\dim N$.
 
 *Tổng.* Cấu xạ $\psi$ là toàn ánh, và $G^\circ$ và $\varphi(G^\circ)$ là bất khả quy. Cho $r = \dim G^\circ = \dim G$ và $s = \dim \varphi(G^\circ) = \dim \varphi(G)$. Theo @thm:vdim-fibres, phần 2, tồn tại một tập mở khác rỗng mà trên đó các thớ có số chiều thuần $r - s$. Vậy $\dim N = r - s$, và đó là @eq:lnag-dimension.
 :::
@@ -41,7 +41,7 @@ Cho $G$ tác động lên một đa tạp $X$, và cho $x \in X$. Khi đó $\dim
 :::
 
 ::: proof
-Cho $Y = \overline{G^\circ x}$ và cho $\psi \colon G^\circ \to Y$ là ánh xạ $g \mapsto gx$, một cấu xạ trội giữa các đa tạp bất khả quy. Theo chứng minh của @prop:lnag-orbit, $\dim Gx = \dim Y$. Với $y = gx$ và $g \in G^\circ$, thớ $\psi^{-1}(y)$ là $g(G_x \cap G^\circ)$. Như trong chứng minh của @thm:lnag-homomorphism-dimension, thớ này có số chiều thuần $\dim G_x$. Theo @thm:vdim-fibres, phần 2, một thớ nào đó trên một điểm của $G^\circ x$ có số chiều thuần $\dim G - \dim Y$. Vậy $\dim G_x = \dim G - \dim Gx$.
+Cho $Y = \overline{G^\circ x}$ và cho $\psi \colon G^\circ \to Y$ là ánh xạ $g \mapsto gx$, một cấu xạ trội giữa các đa tạp bất khả quy. Theo chứng minh của @prop:lnag-orbit, $\dim Gx = \dim Y$. Với $y = gx$, trong đó $g \in G^\circ$, thớ $\psi^{-1}(y)$ là $g(G_x \cap G^\circ)$. Như trong chứng minh của @thm:lnag-homomorphism-dimension, thớ này có số chiều thuần $\dim G_x$. Theo @thm:vdim-fibres, phần 2, một thớ nào đó trên một điểm của $G^\circ x$ có số chiều thuần $\dim G - \dim Y$. Vậy $\dim G_x = \dim G - \dim Gx$.
 :::
 
 ::: example ex:lnag-nilpotent-dimension (Các quỹ đạo lũy linh của $\mathrm{GL}_3$)

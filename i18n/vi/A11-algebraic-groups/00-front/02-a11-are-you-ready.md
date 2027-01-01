@@ -32,7 +32,7 @@ Nếu bạn làm đúng từ 13 câu trở lên, hãy bắt đầu với Chươn
 ## Đại số tuyến tính, nhóm và vành
 
 11. Trên $\mathbb{Q}$, cho $g = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 3 \end{pmatrix}$. Hãy viết $g = s + n$ với $s$ chéo hóa được, $n$ lũy linh và $sn = ns$. Rồi viết $g = s u$ với $u$ lũy đơn và $su = us$.
-12. Hãy tìm chuỗi dẫn xuất của nhóm đối xứng $S_4$.
+12. Hãy tìm dãy dẫn xuất của nhóm đối xứng $S_4$.
 13. Cho $k$ đóng đại số. Các iđêan tối đại của $k[x, y]$ là gì? Hãy cho một iđêan tối đại của $\mathbb{R}[x, y]$ không có dạng này.
 14. Hãy dùng định lý Skolem-Noether để tìm nhóm các tự đẳng cấu của $k$-đại số $M_2(k)$.
 

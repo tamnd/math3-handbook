@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/A11-algebraic-groups/02-linear-algebraic-groups/summary.md
-source_hash: "f45cf462"
+source_hash: "ae661130"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 - Một nhóm đại số tuyến tính là một đa tạp afin có luật nhóm cho bởi các cấu xạ (@def:lnag-linear-algebraic-group). Theo @thm:agsc-points, nhóm đó là một lược đồ nhóm trơn, và @prop:lnag-embedding nhúng nhóm đó vào một $\mathrm{GL}_n$ nào đó như một nhóm con đóng.
 - Bao đóng của một nhóm con là một nhóm con, và các tâm hóa tử và các chuẩn hóa tử của các nhóm con đóng là các nhóm con đóng (@prop:lnag-subgroup).
 - Thành phần đơn vị $G^\circ$ là một nhóm con chuẩn tắc đóng có chỉ số hữu hạn. Các lớp kề của nhóm con này là các thành phần của $G$, và mỗi nhóm con đóng có chỉ số hữu hạn chứa thành phần đơn vị (@thm:lnag-identity-component).
-- Các họ bất khả quy đi qua $e$ sinh ra một nhóm con đóng liên thông, và nhóm con đó là một tích của nhiều nhất $2\dim G$ tập trong họ (@prop:lnag-generation). Vậy nhóm giao hoán tử của hai nhóm con đóng liên thông lại là một nhóm con đóng liên thông (@cor:lnag-commutator).
+- Các họ bất khả quy đi qua $e$ sinh ra một nhóm con đóng liên thông, và nhóm con đó là một tích của nhiều nhất $2\dim G$ tập trong họ (@prop:lnag-generation). Vậy nhóm con hoán tử của hai nhóm con đóng liên thông lại là một nhóm con đóng liên thông (@cor:lnag-commutator).
 - Các nhóm $\mathrm{GL}_n$, $\mathrm{SL}_n$, $D_n$, $B_n$, $U_n$ và $\mathrm{Sp}_{2m}$ mỗi nhóm có một thành phần. Nhóm $\mathrm{SO}_n = \mathrm{O}(q_n)^\circ$ được định nghĩa trong mọi đặc số. Khi $\operatorname{char} k \neq 2$, nhóm này có chỉ số $2$ trong $\mathrm{O}(q_n)$ và là hạt nhân của $\det$ (@exr:lnag-so-connected). Với $n = 2$, chỉ số là $2$ trong mọi đặc số (@ex:lnag-o2). Khi $\operatorname{char} k = 2$ và $n$ lẻ, $\mathrm{O}(q_n)$ liên thông.
 - Mỗi quỹ đạo là mở trong bao đóng của quỹ đạo đó, và biên là một hợp các quỹ đạo có số chiều nhỏ hơn (@prop:lnag-orbit). Các quỹ đạo có số chiều nhỏ nhất là đóng (@cor:lnag-closed-orbit), và ảnh của một đồng cấu là một nhóm con đóng (@prop:lnag-image).
 - $\operatorname{Lie}(G) = T_eG$ có số chiều của $G$. Với $G \subseteq \mathrm{GL}_n$, các số hạng tuyến tính của iđêan của $G$ cắt ra đại số Lie này, và móc là $XY - YX$ (@thm:lnag-lie-algebra).
@@ -34,10 +34,10 @@ reviewed_by: ""
 | $\mathrm{SO}_n$ | nhóm trực giao đặc biệt, tức là thành phần đơn vị của nhóm trực giao của $q_n$ | @sec:lnag-identity-component |
 | $J_m$ | ma trận của dạng thay phiên chuẩn trên $k^{2m}$, với các khối $1_m$ và $-1_m$ | @sec:lnag-identity-component |
 | $\mathrm{Sp}_{2m}$ | nhóm symplectic gồm các $g$ với $g^{\mathsf T}J_mg = J_m$ | @sec:lnag-identity-component |
-| $(H, K)$ | nhóm con sinh bởi các giao hoán tử $hkh^{-1}k^{-1}$ | @sec:lnag-identity-component |
+| $(H, K)$ | nhóm con sinh bởi các hoán tử $hkh^{-1}k^{-1}$ | @sec:lnag-identity-component |
 | $G_x$ | nhóm con ổn định của một điểm $x$ | @sec:lnag-orbits |
 | $\mathfrak{g}$ | đại số Lie $\operatorname{Lie}(G)$ của $G$ | @sec:lnag-lie-algebra |
 | $d\varphi$ | vi phân tại $e$ của một đồng cấu nhóm đại số $\varphi$ | @sec:lnag-lie-algebra |
 | $\operatorname{Int} g$ | phép liên hợp $x \mapsto gxg^{-1}$ bởi $g$ | @sec:lnag-adjoint |
-| $\operatorname{Ad}(g)$ | đạo hàm tại $e$ của phép liên hợp $h \mapsto g h g^{-1}$, là $X \mapsto g X g^{-1}$ với các nhóm ma trận | @sec:lnag-adjoint |
-| $F$ | Frobenius $x \mapsto x^p$ của nhóm cộng $\mathbb{G}_a$ | @sec:lnag-separable |
+| $\operatorname{Ad}(g)$ | vi phân tại $e$ của phép liên hợp $h \mapsto g h g^{-1}$, là $X \mapsto g X g^{-1}$ với các nhóm ma trận | @sec:lnag-adjoint |
+| $F$ | Frobenius $x \mapsto x^p$ của nhóm cộng tính $\mathbb{G}_a$ | @sec:lnag-separable |
