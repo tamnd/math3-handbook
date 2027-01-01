@@ -1,6 +1,9 @@
 package quasi
 
 import (
+	"fmt"
+	"sort"
+	"strings"
 	"testing"
 )
 
@@ -408,6 +411,135 @@ func TestSinks(t *testing.T) {
 					t.Fatalf("sinks: %v %v %v", g, got, want)
 				}
 			}
+		}
+	}
+}
+
+// treeCode returns a canonical string of a tree: the AHU code from a center,
+// the smaller one if there are two centers.
+func treeCode(n int, adj [][]int) string {
+	if n == 1 {
+		return "()"
+	}
+	deg := make([]int, n)
+	var layer []int
+	for v := 0; v < n; v++ {
+		deg[v] = len(adj[v])
+		if deg[v] == 1 {
+			layer = append(layer, v)
+		}
+	}
+	left := n
+	for left > 2 {
+		left -= len(layer)
+		var next []int
+		for _, v := range layer {
+			deg[v] = 0
+			for _, u := range adj[v] {
+				if deg[u] > 0 {
+					deg[u]--
+					if deg[u] == 1 {
+						next = append(next, u)
+					}
+				}
+			}
+		}
+		layer = next
+	}
+	var code func(v, parent int) string
+	code = func(v, parent int) string {
+		var cs []string
+		for _, u := range adj[v] {
+			if u != parent {
+				cs = append(cs, code(u, v))
+			}
+		}
+		sort.Strings(cs)
+		return "(" + strings.Join(cs, "") + ")"
+	}
+	best := ""
+	for _, c := range layer {
+		if s := code(c, -1); best == "" || s < best {
+			best = s
+		}
+	}
+	return best
+}
+
+// pKey returns the expansion of X_T in power sums, Σ_S (-1)^{|S|} p_{λ(S)},
+// as a canonical string.
+func pKey(n int, edges [][2]int) string {
+	coef := map[string]int{}
+	for mask := 0; mask < 1<<len(edges); mask++ {
+		root := make([]int, n)
+		for v := range root {
+			root[v] = v
+		}
+		var find func(v int) int
+		find = func(v int) int {
+			for root[v] != v {
+				v = root[v]
+			}
+			return v
+		}
+		sign := 1
+		for i, e := range edges {
+			if mask&(1<<i) != 0 {
+				root[find(e[0])] = find(e[1])
+				sign = -sign
+			}
+		}
+		size := map[int]int{}
+		for v := 0; v < n; v++ {
+			size[find(v)]++
+		}
+		var lam []int
+		for _, s := range size {
+			lam = append(lam, s)
+		}
+		sort.Sort(sort.Reverse(sort.IntSlice(lam)))
+		coef[fmt.Sprint(lam)] += sign
+	}
+	var parts []string
+	for k, c := range coef {
+		if c != 0 {
+			parts = append(parts, fmt.Sprint(k, ":", c))
+		}
+	}
+	sort.Strings(parts)
+	return strings.Join(parts, " ")
+}
+
+func TestTrees(t *testing.T) {
+	want := []int{1, 1, 1, 2, 3, 6, 11, 23, 47}
+	trees := [][][2]int{nil}
+	for n := 1; n <= 9; n++ {
+		if len(trees) != want[n-1] {
+			t.Fatalf("n = %d: %d trees", n, len(trees))
+		}
+		seen := map[string]bool{}
+		for _, es := range trees {
+			k := pKey(n, es)
+			if seen[k] {
+				t.Fatalf("n = %d: two trees with the same X", n)
+			}
+			seen[k] = true
+		}
+		next := map[string][][2]int{}
+		for _, es := range trees {
+			for v := 0; v < n; v++ {
+				f := append(append([][2]int{}, es...), [2]int{v, n})
+				adj := make([][]int, n+1)
+				for _, e := range f {
+					adj[e[0]] = append(adj[e[0]], e[1])
+					adj[e[1]] = append(adj[e[1]], e[0])
+				}
+				next[treeCode(n+1, adj)] = f
+			}
+		}
+		trees = trees[:0]
+		for _, f := range next {
+			trees = append(trees, f)
 		}
 	}
 }
