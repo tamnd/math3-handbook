@@ -34,7 +34,7 @@ So $m$ returns the value that occurs at least twice among its arguments. By @lem
 ::: proof
 (1) Let $m$ be a majority term for $\mathcal{V}$, and let $A \in \mathcal{V}$ and $\theta, \varphi, \psi \in \operatorname{Con} A$. We prove @eq:jns-cd-inclusion. Let $(a, c) \in \theta \cap (\varphi \vee \psi)$. By @eq:alc-join there is a chain $a = b_0, b_1, \dots, b_k = c$ in which each step $(b_{j-1}, b_j)$ lies in $\varphi$ or in $\psi$. Put $e_j = m(a, b_j, c)$. Then $c \mathrel{\theta} a$ and @prop:hsp-term-preserved (2) give
 $$ e_j = m(a, b_j, c) \mathrel{\theta} m(a, b_j, a) = a . $$
-So all $e_j$ lie in the class of $a$ for $\theta$, and $e_{j-1} \mathrel{\theta} e_j$. The terms $e_{j-1}$ and $e_j$ differ only in the middle argument, so $e_{j-1} \mathrel{\varphi} e_j$ when $b_{j-1} \mathrel{\varphi} b_j$, and $e_{j-1} \mathrel{\psi} e_j$ when $b_{j-1} \mathrel{\psi} b_j$. Hence each step from $e_{j-1}$ to $e_j$ lies in $\theta \cap \varphi$ or in $\theta \cap \psi$. Finally $e_0 = m(a, a, c) = a$ and $e_k = m(a, c, c) = c$. So $(a, c) \in (\theta \cap \varphi) \vee (\theta \cap \psi)$.
+So all $e_j$ lie in the class of $a$ for $\theta$, and $e_{j-1} \mathrel{\theta} e_j$. The elements $e_{j-1} = m(a, b_{j-1}, c)$ and $e_j = m(a, b_j, c)$ differ only in the middle argument, so $e_{j-1} \mathrel{\varphi} e_j$ when $b_{j-1} \mathrel{\varphi} b_j$, and $e_{j-1} \mathrel{\psi} e_j$ when $b_{j-1} \mathrel{\psi} b_j$. Hence each step from $e_{j-1}$ to $e_j$ lies in $\theta \cap \varphi$ or in $\theta \cap \psi$. Finally $e_0 = m(a, a, c) = a$ and $e_k = m(a, c, c) = c$. So $(a, c) \in (\theta \cap \varphi) \vee (\theta \cap \psi)$.
 
 (2) In each lattice, idempotence, commutativity and absorption give
 $$ m(x, x, y) = x \vee (x \wedge y) = x, \quad m(x, y, x) = (x \wedge y) \vee x = x, \quad m(y, x, x) = (y \wedge x) \vee x = x . $$
@@ -79,7 +79,7 @@ We read the identities off the chain with @lem:mlc-substitution. Let $i < n$ be 
 
 (c) $\Rightarrow$ (a). Let $t_0, \dots, t_n$ be Jónsson terms for $\mathcal{V}$. Let $A \in \mathcal{V}$, let $\theta, \varphi, \psi \in \operatorname{Con} A$, and put $\rho = (\theta \cap \varphi) \vee (\theta \cap \psi)$. We prove @eq:jns-cd-inclusion. Let $(a, c) \in \theta \cap (\varphi \vee \psi)$, with a chain $a = b_0, \dots, b_k = c$ as in @eq:alc-join. Fix $i$. As in the proof of @prop:jns-majority-cd,
 $$ t_i(a, b_j, c) \mathrel{\theta} t_i(a, b_j, a) = a \qquad (0 \leq j \leq k) , $$
-and consecutive elements $t_i(a, b_{j-1}, c)$, $t_i(a, b_j, c)$ are related by $\theta \cap \varphi$ or by $\theta \cap \psi$. So $(t_i(a, a, c), t_i(a, c, c)) \in \rho$ for each $i$.
+and each pair of consecutive elements $t_i(a, b_{j-1}, c)$, $t_i(a, b_j, c)$ lies in $\theta \cap \varphi$ or in $\theta \cap \psi$. So $(t_i(a, a, c), t_i(a, c, c)) \in \rho$ for each $i$.
 
 We show by induction on $i$ that $a \mathrel{\rho} t_i(a, a, c)$ and $a \mathrel{\rho} t_i(a, c, c)$. @fig:jns-jonsson-chain shows the induction. For $i = 0$ both elements are $a$, since $t_0 \approx x$. Let $i < n$ be even. Then $t_{i+1}(a, a, c) = t_i(a, a, c) \mathrel{\rho} a$, and $t_{i+1}(a, c, c) \mathrel{\rho} t_{i+1}(a, a, c)$ by the previous paragraph. For odd $i$ the argument is the same with the two elements exchanged. For $i = n$ we get $a \mathrel{\rho} t_n(a, a, c) = c$, since $t_n \approx z$.
 :::

@@ -19,12 +19,12 @@ Let $J, K \subseteq I$.
 :::
 
 ::: proof
-(1) The operations of both products act coordinate by coordinate, so restriction to $J$ is a homomorphism. It is onto, since each element of $\prod_{i \in J} A_i$ extends to an element of $P$ by the choice of one coordinate outside $J$ for each $i$. Two elements have the same restriction exactly when they agree on $J$. A kernel is a congruence (@def:alc-kernel). For $J = \varnothing$ the target has one element, the empty family.
+(1) The operations of both products act coordinate by coordinate, so restriction to $J$ is a homomorphism. It is onto. Indeed, each element of $\prod_{i \in J} A_i$ extends to an element of $P$: choose one coordinate in $A_i$ for each $i \notin J$. Two elements have the same restriction exactly when they agree on $J$. A kernel is a congruence (@def:alc-kernel). For $J = \varnothing$ the target has one element, the empty family.
 
 (2), (3) and (4) follow from the definition: $J \cup K \subseteq \lVert a = b \rVert$ holds exactly when $J$ and $K$ both lie in $\lVert a = b \rVert$.
 :::
 
-The proof of (1) chooses an element of $A_i$ for each $i \notin J$, by the axiom of choice. Only the congruence property of $\theta_J$ is used later. It holds without choice, because it is the kernel of the restriction map into $\prod_{i \in J} A_i$, onto or not.
+The proof of (1) chooses an element of $A_i$ for each $i \notin J$. This needs the axiom of choice, unless we already know an element of $P$. Later proofs use only the congruence property of $\theta_J$. It holds without choice, because it is the kernel of the restriction map into $\prod_{i \in J} A_i$, onto or not.
 
 Recall from F3 that a filter on $I$ is a family $\mathcal{F}$ of subsets of $I$ with $I \in \mathcal{F}$ and $\varnothing \notin \mathcal{F}$ (@def:club-filter). It is closed under supersets and under intersections of two members. It is an ultrafilter when it contains $J$ or $I \setminus J$ for each $J \subseteq I$ (@def:club-ultrafilter).
 
@@ -55,19 +55,19 @@ As with the other operators, we write $\mathsf{HSP}_{\mathrm{u}}(\mathcal{K})$ f
 ::: example ex:jns-chains (An ultraproduct of finite chains)
 For $n \geq 1$ let $C_n$ be the chain $\{1, \dots, n\}$ as a lattice, and let $\mathcal{U}$ be a nonprincipal ultrafilter on $\mathbb{N}_{\geq 1}$. Such an ultrafilter exists by the ultrafilter lemma applied to the filter of the cofinite sets (@thm:club-ultrafilter-exists), which uses the axiom of choice. By @prop:club-finite-principal it contains each cofinite set. Let $C = \prod_n C_n / \mathcal{U}$.
 
-The sentence $\forall x \forall y\, (x \wedge y \approx x \;\text{or}\; x \wedge y \approx y)$ holds in each $C_n$. By Łoś's theorem it holds in $C$, so $C$ is a chain. For $k \geq 1$, the sentence that says "there are at least $k$ elements" holds in $C_n$ for all $n \geq k$. This is a cofinite set, so the sentence holds in $C$. So $C$ is an infinite chain, and $\mathsf{P}_{\mathrm{u}}$ produces algebras that are not in $\mathsf{I}(\mathcal{K})$.
+The sentence $\forall x \forall y\, (x \wedge y \approx x \;\text{or}\; x \wedge y \approx y)$ holds in each $C_n$. By Łoś's theorem it holds in $C$, so $C$ is a chain. For $k \geq 1$, the sentence that says "there are at least $k$ elements" holds in $C_n$ for all $n \geq k$. This is a cofinite set, so the sentence holds in $C$. So $C$ is an infinite chain, and $\mathsf{P}_{\mathrm{u}}$ produces algebras that are not in $\mathsf{I}(\{C_n : n \geq 1\})$.
 :::
 
 Finite algebras behave differently. The next proposition follows Burris and Sankappanavar [@burrissankappanavar1981, Chapter IV, Lemma 6.5, pp. 146-147], and it needs neither Łoś's theorem nor the axiom of choice.
 
 ::: proposition prop:jns-finite-ultraproduct (Ultraproducts of finitely many finite algebras) {lean="none: Mathlib has the instance FirstOrder.Language.Ultraproduct.structure on Filter.Product at commit fc4f59e577f; the tie waits for Math3/A14/Ch09Jonsson.lean"}
-Let $\mathcal{K} = \{B_1, \dots, B_m\}$ be a finite set of finite algebras. Then each member of $\mathsf{P}_{\mathrm{u}}(\mathcal{K})$ is isomorphic to some $B_k$.
+Let $\mathcal{K} = \{B_1, \dots, B_r\}$ be a finite set of finite algebras. Then each member of $\mathsf{P}_{\mathrm{u}}(\mathcal{K})$ is isomorphic to some $B_k$.
 :::
 
 ::: proof
-Let $C = \prod_{i \in I} A_i / \mathcal{U}$ with all $A_i \in \mathcal{K}$. The sets $J_k = \{ i \in I : A_i = B_k \}$ cover $I$. By @prop:club-ultrafilter-char (3) and induction on $m$, some $J_k$ lies in $\mathcal{U}$. Fix it, and write $B = B_k$ and $J = J_k$. Then $I \setminus J \notin \mathcal{U}$, since $J \cap (I \setminus J) = \varnothing$.
+Let $C = \prod_{i \in I} A_i / \mathcal{U}$ with all $A_i \in \mathcal{K}$. The sets $J_k = \{ i \in I : A_i = B_k \}$ cover $I$. By @prop:club-ultrafilter-char (3) and induction on $r$, some $J_k$ lies in $\mathcal{U}$. Fix it, and write $B = B_k$ and $J = J_k$. Then $I \setminus J \notin \mathcal{U}$, since $J \cap (I \setminus J) = \varnothing$.
 
-Fix one element $e_l \in B_l$ for each $l \leq m$; these are finitely many choices. For $b \in B$ let $\hat{b} \in P$ have $\hat{b}(i) = b$ for $i \in J$, and $\hat{b}(i) = e_l$ when $i \notin J$ and $A_i = B_l$. Define $d \colon B \to C$ by $d(b) = [\hat{b}]$.
+Fix one element $e_l \in B_l$ for each $l \leq r$; these are finitely many choices. For $b \in B$ let $\hat{b} \in P$ have $\hat{b}(i) = b$ for $i \in J$, and $\hat{b}(i) = e_l$ when $i \notin J$ and $A_i = B_l$. Define $d \colon B \to C$ by $d(b) = [\hat{b}]$.
 
 $d$ is a homomorphism. Let $f$ be a basic operation of arity $r$ and $b_1, \dots, b_r \in B$. The elements $f(\hat{b}_1, \dots, \hat{b}_r)$ and $\widehat{f(b_1, \dots, b_r)}$ of $P$ agree on $J \in \mathcal{U}$. So they have the same class, and $f(d(b_1), \dots, d(b_r)) = d(f(b_1, \dots, b_r))$.
 
@@ -105,7 +105,7 @@ Suppose that neither case holds. Then there are $F_1, F_2 \in \mathcal{F}$ with 
 @fig:jns-ultrafilter shows a small case. Burris and Sankappanavar state the lemma in this form and prove it with a maximal ideal [@burrissankappanavar1981, Chapter IV, Lemma 6.6, p. 147].
 
 ::: figure fig:jns-ultrafilter {fig=a14-jns-ultrafilter width=0.6}
-The subsets of $I = \{1, 2, 3\}$. The family $W$ of the sets that meet $\{1, 2\}$ is shaded. It satisfies (i), (ii) and (iii) of @lem:jns-ultrafilter-inside, but it is not a filter, since $\{1\} \cap \{2\} = \varnothing$. The ultrafilter of the sets that contain $1$, drawn in bold, lies inside $W$.
+The subsets of $I = \{1, 2, 3\}$. The shaded sets are the sets that meet $\{1, 2\}$, and they form the family $W$. It satisfies (i), (ii) and (iii) of @lem:jns-ultrafilter-inside, but it is not a filter, since $\{1\} \cap \{2\} = \varnothing$. The ultrafilter of the sets that contain $1$, drawn in bold, lies inside $W$.
 :::
 
 ::: check chk:jns-ultraproducts

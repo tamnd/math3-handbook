@@ -21,7 +21,7 @@ Let $L$ be modular, and let $x, y, z \in L$. Apply @def:mdi-modular to $x \wedge
 To find the subdirectly irreducible members of $\mathsf{V}(M_3)$ and $\mathsf{V}(N_5)$, we need the congruences of $M_3$ and $N_5$. We use the names of @ex:alc-n5-congruences: $N_5$ has $0 < a < b < 1$ and $c$, and its congruences are $\Delta$, $\alpha$, $\beta$, $\gamma$ and $\nabla$.
 
 ::: example ex:jns-m3-simple (The diamond is simple)
-Let $\theta \ne \Delta$ be a congruence of $M_3$. By @prop:alc-lattice-classes, $\theta$ contains a pair $x < y$. Each such pair is $(0, 1)$, a pair $(0, u)$, or a pair $(u, 1)$, with $u$ an atom. If $(u, 1) \in \theta$ and $v \ne u$ is another atom, the meet with $v$ gives $(0, v) \in \theta$. So let $(0, v) \in \theta$ for an atom $v$, and let $u$ and $w$ be the other two atoms. The join with $u$ gives $(u, 1) \in \theta$. The meet of this pair with $w$ gives $(0, w) \in \theta$, and the join of $(0, w)$ with $v$ gives $(v, 1) \in \theta$. So $0 \mathrel{\theta} v \mathrel{\theta} 1$. Finally $(0, 1) \in \theta$ gives $\theta = \nabla$, since each class is convex. So $\operatorname{Con} M_3 = \{\Delta, \nabla\}$, as @exr:alc-m3 asks.
+Let $\theta \ne \Delta$ be a congruence of $M_3$. By @prop:alc-lattice-classes, $\theta$ contains a pair $x < y$. Each such pair is $(0, 1)$, a pair $(0, u)$, or a pair $(u, 1)$, with $u$ an atom. If $(u, 1) \in \theta$ and $v \ne u$ is another atom, the meet with $v$ gives $(0, v) \in \theta$. So let $(0, v) \in \theta$ for an atom $v$, and let $u$ and $w$ be the other two atoms. The join with $u$ gives $(u, 1) \in \theta$. The meet of this pair with $w$ gives $(0, w) \in \theta$, and the join of $(0, w)$ with $v$ gives $(v, 1) \in \theta$. So $0 \mathrel{\theta} v \mathrel{\theta} 1$. Finally, for each $x \in M_3$, the meet of the pair $(0, 1)$ with $x$ gives $(0 \wedge x, 1 \wedge x) = (0, x) \in \theta$. So all elements of $M_3$ lie in the class of $0$, and $\theta = \nabla$. So $\operatorname{Con} M_3 = \{\Delta, \nabla\}$, as @exr:alc-m3 asks.
 :::
 
 ::: example ex:jns-n5 (The subdirectly irreducible members of two varieties)
@@ -33,7 +33,7 @@ The homomorphic images of $M_3$ are $M_3$ and a one-element lattice, by @ex:jns-
 :::
 
 ::: figure fig:jns-hs {fig=a14-jns-hs width=0.9}
-The six members of $\mathsf{HS}(N_5)$ up to isomorphism: the chains with one to four elements, the square $\mathbf{2} \times \mathbf{2}$, and $N_5$. The subdirectly irreducible members, $\mathbf{2}$ and $N_5$, are drawn in color.
+The six members of $\mathsf{HS}(N_5)$ up to isomorphism: the chains with one to four elements, the square $\mathbf{2} \times \mathbf{2}$, and $N_5$. Color marks the subdirectly irreducible members, $\mathbf{2}$ and $N_5$.
 :::
 
 By @prop:jns-finite-si, each subdirectly irreducible member of $\mathsf{V}(N_5)$ is isomorphic to $\mathbf{2}$ or to $N_5$. Each subdirectly irreducible member of $\mathsf{V}(M_3)$ is isomorphic to $\mathbf{2}$ or to $M_3$.
@@ -46,7 +46,7 @@ Hence $\mathsf{V}(M_3)$ and $\mathsf{V}(N_5)$ are the only covers of $\mathsf{V}
 :::
 
 ::: proof
-(1) The two varieties differ, since $N_5 \notin \mathsf{V}(M_3)$. Both contain $\mathsf{V}(\mathbf{2})$, since $\mathbf{2}$ is a sublattice of $M_3$ and of $N_5$. Neither is equal to it, by @lem:jns-distributive-variety, since $M_3$ and $N_5$ are not distributive.
+(1) The two varieties differ, since $N_5 \notin \mathsf{V}(M_3)$. Indeed, $N_5$ is subdirectly irreducible by @ex:jns-n5, and it is isomorphic neither to $\mathbf{2}$ nor to $M_3$. Both contain $\mathsf{V}(\mathbf{2})$, since $\mathbf{2}$ is a sublattice of $M_3$ and of $N_5$. Neither is equal to it, by @lem:jns-distributive-variety, since $M_3$ and $N_5$ are not distributive.
 
 Let $\mathcal{W}$ be a variety with $\mathsf{V}(\mathbf{2}) \subseteq \mathcal{W} \subseteq \mathsf{V}(N_5)$. If $N_5 \in \mathcal{W}$, then $\mathcal{W} = \mathsf{V}(N_5)$. Suppose $N_5 \notin \mathcal{W}$, and let $L \in \mathcal{W}$. By @thm:alc-birkhoff-subdirect, $L$ is isomorphic to a subdirect product of subdirectly irreducible quotients of $L$. These quotients lie in $\mathcal{W} \subseteq \mathsf{V}(N_5)$. None of them is isomorphic to $N_5$, since a variety contains each isomorphic copy of its members. So they are isomorphic to $\mathbf{2}$, and $L \in \mathsf{ISP}(\mathbf{2}) \subseteq \mathsf{V}(\mathbf{2})$. Hence $\mathcal{W} = \mathsf{V}(\mathbf{2})$. The same argument, with $M_3$ in place of $N_5$, works for $\mathsf{V}(M_3)$.
 
@@ -55,7 +55,7 @@ Let $\mathcal{W}$ be a variety with $\mathsf{V}(\mathbf{2}) \subseteq \mathcal{W
 For the last sentence, let $\mathcal{W}$ cover $\mathsf{V}(\mathbf{2})$. Then $\mathcal{W}$ has a member that is not distributive, by @lem:jns-distributive-variety. By (2), $\mathcal{W}$ contains $\mathcal{W}' = \mathsf{V}(M_3)$ or $\mathcal{W}' = \mathsf{V}(N_5)$. Then $\mathsf{V}(\mathbf{2}) \subsetneq \mathcal{W}' \subseteq \mathcal{W}$ by (1), so $\mathcal{W} = \mathcal{W}'$, since $\mathcal{W}$ covers $\mathsf{V}(\mathbf{2})$.
 :::
 
-So the bottom of the lattice of the varieties of lattices is the picture of @fig:jns-opening. The trivial variety is covered only by $\mathsf{V}(\mathbf{2})$, and $\mathsf{V}(\mathbf{2})$ is covered only by $\mathsf{V}(M_3)$ and $\mathsf{V}(N_5)$. Since $M_3 \notin \mathsf{V}(N_5)$ and $N_5 \notin \mathsf{V}(M_3)$, neither of the two contains the other. @exr:jns-two-covers finds the varieties between $\mathsf{V}(\mathbf{2})$ and $\mathsf{V}(\{M_3, N_5\})$, and @exr:jns-m4 treats the lattice $M_4$ with four atoms.
+So the bottom of the lattice of the varieties of lattices is the picture of @fig:jns-opening. Only $\mathsf{V}(\mathbf{2})$ covers the trivial variety, and only $\mathsf{V}(M_3)$ and $\mathsf{V}(N_5)$ cover $\mathsf{V}(\mathbf{2})$. Neither of these two varieties contains the other. Indeed, $M_3$ is simple by @ex:jns-m3-simple, so it is subdirectly irreducible. By Jónsson's lemma in the form of @prop:jns-finite-si, the subdirectly irreducible members of $\mathsf{V}(N_5)$ lie in $\mathsf{HS}(N_5)$. By @ex:jns-n5 they are isomorphic to $\mathbf{2}$ or to $N_5$, so $M_3 \notin \mathsf{V}(N_5)$. In the same way, $N_5 \notin \mathsf{V}(M_3)$. @exr:jns-two-covers finds the varieties between $\mathsf{V}(\mathbf{2})$ and $\mathsf{V}(\{M_3, N_5\})$, and @exr:jns-m4 treats the lattice $M_4$ with four atoms.
 
 The proof shows that some identity holds in $N_5$ and fails in $M_3$, but it does not write one down. @exr:jns-m3-n5-identity asks for one. Jónsson's paper of 1967 also shows that the varieties contained in a congruence distributive variety form a distributive lattice [@jonsson1967, Corollary 4.2, p. 116].
 
