@@ -99,7 +99,7 @@ The rules can also be read backwards. If $\mu \ne \kappa$, the square holds no X
 
 ## Standardization
 
-Matrices reduce to permutations. The **standardization** $\operatorname{std}(u)$ of a word $u$ of length $N$ is the permutation in $S_N$ that is made as for tableaux in @def:qsym-standardization. Number the places of the least letter from left to right by $1, 2, \dots$. Then number the places of the next letter, and go on in this way. For example, $\operatorname{std}(2\,1\,1\,2\,1) = 4\,1\,2\,5\,3$. So $\operatorname{std}(u)_k < \operatorname{std}(u)_l$ if and only if $u_k < u_l$, or $u_k = u_l$ and $k < l$.
+Matrices reduce to permutations. The [[standardization]] $\operatorname{std}(u)$ of a word $u$ of length $N$ is the permutation in $S_N$ that is made as for tableaux in @def:qsym-standardization. Number the places of the least letter from left to right by $1, 2, \dots$. Then number the places of the next letter, and go on in this way. For example, $\operatorname{std}(2\,1\,1\,2\,1) = 4\,1\,2\,5\,3$. So $\operatorname{std}(u)_k < \operatorname{std}(u)_l$ if and only if $u_k < u_l$, or $u_k = u_l$ and $k < l$.
 
 ::: lemma lem:rskc-standardize (Standardization commutes with insertion) {lean="none: Mathlib has no row insertion"}
 Let $u$ be a word of length $N$ and let $\sigma = \operatorname{std}(u)$. Then the insertions of $u$ and of $\sigma$ create the same cells in the same order. So $Q(u) = Q(\sigma)$, and $P(u)$ arises from $P(\sigma)$ when each entry $\sigma_k$ is replaced by $u_k$. Moreover $P(\sigma) = \operatorname{std}(P(u))$.
@@ -116,7 +116,7 @@ Let $T_t = P(u_1 \cdots u_t)$ with its tags. We prove by induction on $t$ two cl
 
 For $t = 0$ there is nothing to prove. Insert $u_{t+1}$. Each step compares a moving letter $x$ with the tag $p$ and an entry $y$ with the tag $q$ in the row that $x$ enters. The rule for $u$ asks whether $y > x$. By (b), the rule for $\sigma$ asks whether $\sigma_q > \sigma_p$. If $x \ne y$, the two questions have the same answer. If $x = y$, the answer for $u$ is no, and we show $q < p$, so that the answer for $\sigma$ is also no. If $x$ enters row $1$, then $p = t + 1 > q$. If $x$ was bumped from the cell $(r, c)$ into row $r + 1$, then all entries of row $r + 1$ from column $c$ on are greater than $T_t(r, c) = x$. So $y$ lies in a column left of $c$, and $q < p$ by (a) and the fact. Hence the two insertions bump in the same cells, and (b) holds for $t + 1$.
 
-For (a), the moving letters increase strictly, so at most one copy of each value $v$ moves. By the fact, the copies of $v$ from left to right are those of the lowest row, then those of the next row up, and so on. If $u_{t+1} = v$ enters row $1$, it goes to the right of all copies of $v$, with the greatest tag $t + 1$. If a copy of $v$ is bumped from $(r, c)$, it is the leftmost copy of $v$ in row $r$. It goes to the right of all copies of $v$ in row $r + 1$, and to a column at most $c$, since $T_t(r + 1, c) > v$. So the copies of $v$ keep their order from left to right, and (a) holds for $t + 1$.
+For (a), the moving letters increase strictly, so at most one copy of each value $v$ moves. By the fact, the copies of $v$ from left to right are those of the lowest row, then those of the next row up, and so on. If $u_{t+1} = v$ enters row $1$, it goes to the right of all copies of $v$, with the greatest tag $t + 1$. If a copy of $v$ is bumped from $(r, c)$, it is the leftmost copy of $v$ in row $r$. It goes to the right of all copies of $v$ in row $r + 1$, and to a column at most $c$, since $T_t(r + 1, c) > v$ if this cell exists. So the copies of $v$ keep their order from left to right, and (a) holds for $t + 1$.
 
 For $t = N$, (b) gives the first two statements. By (a), the copies of a letter $v$ in $P(u)$ carry increasing tags from left to right. Their numbers $\sigma_k$ then increase from left to right, and they come after the numbers of the smaller letters. This is the numbering of @def:qsym-standardization, so $P(\sigma) = \operatorname{std}(P(u))$.
 :::
@@ -170,7 +170,7 @@ where $\lambda$ runs over all partitions.
 :::
 
 ::: proof
-Consider the symmetric matrices with entries in $\mathbb{N}$ and finitely many nonzero entries. By part 3 of @thm:rskc-symmetry and @thm:rskc-rsk, the map $A \mapsto P$ is a bijection from these matrices to the semistandard tableaux of all shapes. The weight of $P$ is the list of the column sums $c_j = \sum_i a_{ij}$. A symmetric matrix is fixed by the entries $a_{ii} \ge 0$ and $a_{ij} \ge 0$ for $i < j$, and
+Consider the symmetric matrices with entries in $\mathbb{N}$ and finitely many nonzero entries. By part 3 of @thm:rskc-symmetry and @thm:rskc-rsk, the map $A \mapsto P$ is a bijection from these matrices to the semistandard tableaux of all shapes. The weight of $P$ is the list of the column sums $c_j = \sum_i a_{ij}$. A symmetric matrix is determined by the entries $a_{ii} \ge 0$ and $a_{ij} \ge 0$ for $i < j$, and
 
 $$ x^{c(A)} = \prod_{i} x_i^{a_{ii}} \prod_{i < j} (x_i x_j)^{a_{ij}} . $$
 
