@@ -32,7 +32,7 @@ Let $P$ be irreducible and aperiodic with the stationary law $\pi$. Suppose that
 $$
 F^{0}_{-T} = F^{0}_{-(k-1)L} \circ G_k \circ F^{-kL}_{-T}
 $$
-is constant too, with $F^{-kL}_{-kL}$ the identity. No $G_k$ with $k \le m$ is constant with the chance $(1 - p)^m$, which tends to $0$. So with the probability $1$ the maps $F^{0}_{-T}$ are constant for all large $T$, and the doubling reaches such a $T$.
+is constant too, with $F^{-kL}_{-kL}$ the identity. The event that no $G_k$ with $k \le m$ is constant has the chance $(1 - p)^m$, which tends to $0$. So with the probability $1$ the maps $F^{0}_{-T}$ are constant for all large $T$, and the doubling reaches such a $T$.
 
 *The law.* Let $M$ be the value of $T$ at the stop, and $Y$ the output. Fix $x \in S$ and $t \ge 1$. The state $F^{0}_{-t}(x)$ comes from $t$ steps of the chain from $x$ with independent inputs, so it has the law $P^t(x, \cdot)$. If $M \le t$, then $F^{0}_{-t} = F^{0}_{-M} \circ F^{-M}_{-t}$ is constant with the value $Y$, so $F^{0}_{-t}(x) = Y$. Hence, for each $y$,
 $$

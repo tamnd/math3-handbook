@@ -1,14 +1,14 @@
 ---
 title: "Ghi chú"
 source: content/D15-randomized-algorithms/09-markov-chain-monte-carlo/notes.md
-source_hash: "9afd85b3"
+source_hash: "14adb995"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Metropolis, Rosenbluth, Rosenbluth, Teller và Teller đã gửi bài báo của họ từ Los Alamos vào tháng 3 năm 1953 [@metropolis1953]. Họ di chuyển $224$ đĩa tròn cứng trong một hình vuông, mỗi lần một đĩa, trên máy MANIAC, và chấp nhận một nước đi bằng một trò chơi may rủi. Năm 1970, Hastings cho phép các đề xuất không đối xứng [@hastings1970]. Cận cho các cách tô màu với $q > 2\Delta$ là của Jerrum [@jerrum1995], và độc lập là của Salas và Sokal, như Levin, Peres và Wilmer cho biết [@levin2017, Notes to Chapter 14]. Năm 1997, Bubley và Dyer đã làm cho phương pháp ghép cặp theo đường trở nên tổng quát [@bubleydyer1997]. Propp và Wilson đã tìm ra ghép cặp từ quá khứ năm 1996 và dùng nó, qua mô hình cụm ngẫu nhiên, để có một trạng thái Ising ở nhiệt độ tới hạn trên một lưới $4200 \times 4200$ [@proppwilson1996].
+Metropolis, Rosenbluth, Rosenbluth, Teller và Teller đã gửi bài báo của họ từ Los Alamos vào tháng 3 năm 1953 [@metropolis1953]. Họ di chuyển $224$ đĩa tròn cứng trong một hình vuông, mỗi lần một đĩa, trên máy MANIAC, và chấp nhận một nước đi bằng một trò chơi may rủi. Năm 1970, Hastings cho phép các đề xuất không đối xứng [@hastings1970]. Cận cho các cách tô màu với $q > 2\Delta$ là của Jerrum [@jerrum1995], và, một cách độc lập, của Salas và Sokal, như Levin, Peres và Wilmer cho biết [@levin2017, Notes to Chapter 14]. Năm 1997, Bubley và Dyer đã làm cho phương pháp ghép cặp theo đường trở nên tổng quát [@bubleydyer1997]. Propp và Wilson đã tìm ra ghép cặp từ quá khứ năm 1996 và dùng nó, qua mô hình cụm ngẫu nhiên, để có một trạng thái Ising ở nhiệt độ tới hạn trên một lưới $4200 \times 4200$ [@proppwilson1996].
 
 ## Các phiên bản chúng tôi đã đọc
 
@@ -26,10 +26,10 @@ Tính đến ngày 2026-12-31, hai bản thảo tuyên bố nhiều hơn cho cá
 
 ## Đi tiếp từ đây
 
-Chương 10 biến các bộ lấy mẫu thành các bộ đếm, cho các bài toán quy được về các bản nhỏ hơn của chính chúng. Chương 11 chứng minh sự trộn nhanh của xích trên các cặp ghép bằng các đường đi chính tắc, một phương pháp cũng dùng được ở những nơi chưa biết phép ghép cặp co nào. Chương 5 đã nghiên cứu bước ngẫu nhiên đơn giản trên một đồ thị, và @exr:mcmc-metropolis-uniform thay đổi phân phối dừng của nó bằng quy tắc Metropolis. Chương 8 đã cho các bộ lấy mẫu chính xác thuộc một loại khác: lấy mẫu loại bỏ từng phần, giống như ghép cặp từ quá khứ, là một thuật toán Las Vegas. Các chứng minh bằng tính độc lập phổ của các kết quả của @sec:mcmc-known thuộc về các đồ thị giãn nở nhiều chiều, một chủ đề của P14.
+Chương 10 biến các bộ lấy mẫu thành các bộ đếm, cho các bài toán quy được về các bản nhỏ hơn của chính chúng. Chương 11 chứng minh sự trộn nhanh của xích trên các cặp ghép bằng các đường đi chính tắc, một phương pháp cũng dùng được ở những nơi chưa biết phép ghép cặp co nào. Chương 5 đã nghiên cứu bước ngẫu nhiên đơn giản trên một đồ thị, và @exr:mcmc-metropolis-uniform thay đổi phân phối dừng của nó bằng quy tắc Metropolis. Chương 8 đã cho các bộ lấy mẫu chính xác thuộc một loại khác: lấy mẫu loại bỏ từng phần, giống như ghép cặp từ quá khứ, là một thuật toán Las Vegas. Các chứng minh bằng tính độc lập phổ của các kết quả của @sec:mcmc-known thuộc về các phức giãn nở nhiều chiều, một chủ đề của P14.
 
 ## Sách khác
 
 Levin, Peres và Wilmer [@levin2017] trình bày ghép cặp theo đường trong Chương 14, mô hình Ising trong Chương 15 và ghép cặp từ quá khứ trong Chương 25. Các bài giảng của Jerrum [@jerrum2003] liên kết lấy mẫu và đếm, chủ đề của các chương tiếp theo.
 
-Mathlib có `Matrix.vecMul`, được dùng trong @exr:mcmc-lean, và các tên trong các lý do của các hộp của chương này. Chúng tôi đã kiểm tra các tên này ở phiên bản được ghim [@mathlib2026]. Chúng tôi không tìm thấy xích Markov có thời gian trộn trong Mathlib.
+Mathlib có `Matrix.vecMul`, được dùng trong @exr:mcmc-lean, và các tên được nêu trong các ghi chú Lean của các hộp của chương này. Chúng tôi đã kiểm tra các tên này ở phiên bản được ghim [@mathlib2026]. Chúng tôi không tìm thấy xích Markov có thời gian trộn trong Mathlib.

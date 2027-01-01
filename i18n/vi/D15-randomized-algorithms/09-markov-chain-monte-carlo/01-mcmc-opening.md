@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Lấy chu trình $C_5$ với các đỉnh $1, \dots, 5$ và ba màu $a$, $b$, $c$. Một cách tô màu là đúng nếu hai đầu của mỗi cạnh có màu khác nhau. Chúng ta viết một cách tô màu thành một từ, nên $ababc$ cho đỉnh $1$ màu $a$, cho đỉnh $2$ màu $b$, và cứ thế. Có $2^5 - 2 = 30$ cách tô màu đúng (@exr:mcmc-c5-count). Chúng ta muốn rút ngẫu nhiên một cách tô màu trong số đó, với xác suất $1/30$ cho mỗi cách.
 
-Với $C_5$, chúng ta có thể liệt kê $30$ cách tô màu rồi chọn một cách. Với một đồ thị có một nghìn đỉnh, danh sách này quá dài. Vậy chúng ta thử một quy tắc địa phương:
+Với $C_5$, chúng ta có thể liệt kê $30$ cách tô màu rồi chọn một cách. Với một đồ thị có một nghìn đỉnh, danh sách này dài quá mức. Vậy chúng ta thử một quy tắc địa phương:
 
 1. Chọn ngẫu nhiên một đỉnh $v$, với cùng một xác suất cho mỗi đỉnh.
 2. Cho $v$ một màu ngẫu nhiên mà không láng giềng nào của $v$ có, với cùng một xác suất cho mỗi màu như vậy.

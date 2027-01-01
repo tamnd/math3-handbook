@@ -1,7 +1,7 @@
 ---
 title: "Hai quy tắc"
 source: content/D15-randomized-algorithms/09-markov-chain-monte-carlo/02-mcmc-rules.md
-source_hash: "e6e58406"
+source_hash: "e8ba472b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$
 với các láng giềng $y$ của $x$ trong $H$, $P(x, y) = 0$ với các $y \ne x$ khác, và $P(x, x) = 1 - \sum_{y \ne x} P(x, y)$.
 :::
 
-Từ $x$, xích đề xuất mỗi láng giềng của $x$ với xác suất $1/M$, và nó ở lại $x$ với phần xác suất còn lại. Nó chấp nhận một $y$ được đề xuất với xác suất $\min(1, \pi(y)/\pi(x))$. Phân phối đề xuất $Q(x, y) = 1/M$ cho các láng giềng và $Q(x, x) = 1 - \deg(x)/M$ là đối xứng. Vậy định lý Metropolis của P1 (@thm:metropolis-stationary) áp dụng được: $\pi$ thỏa mãn điều kiện cân bằng chi tiết, $\pi$ là dừng, và xích tối giản vì $H$ liên thông.
+Từ $x$, xích đề xuất mỗi láng giềng của $x$ với xác suất $1/M$, và nó ở lại $x$ với phần xác suất còn lại. Nó chấp nhận một $y$ được đề xuất với xác suất $\min(1, \pi(y)/\pi(x))$. Ma trận đề xuất $Q$, với $Q(x, y) = 1/M$ cho các láng giềng và $Q(x, x) = 1 - \deg(x)/M$, là đối xứng. Vậy định lý Metropolis của P1 (@thm:metropolis-stationary) áp dụng được: $\pi$ thỏa mãn điều kiện cân bằng chi tiết, $\pi$ là dừng, và xích tối giản vì $H$ liên thông.
 
 ::: example ex:mcmc-die (Một con xúc xắc lệch)
 Cho $S = \{1, \dots, 6\}$, $\pi(i) = i/21$, cho $H$ là đường đi $1, 2, \dots, 6$ và $M = 2$. Một nước đi lên luôn được chấp nhận, và một nước đi từ $i$ xuống $i - 1$ được chấp nhận với xác suất $(i - 1)/i$ (@fig:mcmc-metropolis). Vậy $P(i, i + 1) = \frac12$ với $i \le 5$, $P(i, i - 1) = \frac{i - 1}{2i}$ với $i \ge 2$, và
@@ -99,7 +99,7 @@ Nếu $q \ge \Delta + 2$, thì động lực học Glauber trên các cách tô 
 ::: proof
 Cho $x$ và $y$ là các cách tô màu đúng, và đánh số các đỉnh là $v_1, \dots, v_n$. Chúng ta đi từ $x$ tới $y$ trong $n$ giai đoạn. Trước giai đoạn $k$, cách tô màu hiện tại $z$ là đúng, và $z(v_i) = y(v_i)$ với mọi $i < k$.
 
-Trong giai đoạn $k$, đặt $c = y(v_k)$. Lấy mỗi láng giềng $u$ của $v_k$ có $z(u) = c$. Đỉnh $u$ không phải là một trong các đỉnh $v_1, \dots, v_{k-1}$: các đỉnh này có màu của $y$, và $y(u) \ne y(v_k) = c$ với một láng giềng $u$. Các láng giềng của $u$ dùng nhiều nhất $\Delta$ màu. Vậy có ít nhất $q - \Delta - 1 \ge 1$ màu khác $c$ và khác các màu của các láng giềng của $u$. Hãy cho $u$ một trong các màu đó. Đây là một nước đi của xích với xác suất dương, nó giữ $z$ đúng, và nó không cho láng giềng nào của $v_k$ màu $c$. Sau các nước đi này, $c \in A_{v_k}(z)$, và một nước đi cuối cùng cho $v_k$ màu $c$. Các màu của $v_1, \dots, v_{k-1}$ không đổi.
+Trong giai đoạn $k$, đặt $c = y(v_k)$. Lấy mỗi láng giềng $u$ của $v_k$ có $z(u) = c$. Đỉnh $u$ không phải là một trong các đỉnh $v_1, \dots, v_{k-1}$: các đỉnh này có màu của $y$, và $y(u) \ne y(v_k) = c$ vì $u$ là một láng giềng của $v_k$. Các láng giềng của $u$ dùng nhiều nhất $\Delta$ màu. Vậy có ít nhất $q - \Delta - 1 \ge 1$ màu khác $c$ và khác các màu của các láng giềng của $u$. Hãy cho $u$ một trong các màu đó. Đây là một nước đi của xích với xác suất dương, nó giữ $z$ đúng, và nó không cho láng giềng nào của $v_k$ màu $c$. Sau các nước đi này, $c \in A_{v_k}(z)$, và một nước đi cuối cùng cho $v_k$ màu $c$. Các màu của $v_1, \dots, v_{k-1}$ không đổi.
 
 Sau giai đoạn $n$, ta có $z = y$. Mỗi nước đi có xác suất dương, nên từ $x$ đi tới được $y$, và xích là tối giản. Vì $x(v) \in A_v(x)$, ta có $P(x, x) > 0$, nên xích tối giản này không tuần hoàn (P1 Chương 12).
 :::
