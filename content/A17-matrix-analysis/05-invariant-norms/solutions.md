@@ -158,7 +158,7 @@ $$ \sum_i \sigma_i(A + B)^p \le \sum_i \lambda_i(P + Q)^p \le \sum_i \lambda_i(P
 ::: solution exr:uinv-weyl-two
 For $A = \begin{pmatrix} \lambda_1 & c \\ 0 & \lambda_2 \end{pmatrix}$ the matrix $A^*A$ has the trace $|\lambda_1|^2 + |\lambda_2|^2 + c^2$ and the determinant $|\lambda_1\lambda_2|^2$. Its eigenvalues are $s_1^2$ and $s_2^2$ exactly when the trace is $s_1^2 + s_2^2$ and the determinant is $s_1^2s_2^2$. The determinant is right by assumption. So we need $c^2 = s_1^2 + s_2^2 - |\lambda_1|^2 - |\lambda_2|^2 \ge 0$.
 
-Put $P = s_1s_2 = |\lambda_1||\lambda_2|$. If $P = 0$, then $s_2 = 0$ or $s_1 = 0$, and $\lambda_2 = 0$ since $|\lambda_2| \le |\lambda_1|$ and $|\lambda_1\lambda_2| = 0$. Then $c^2 = s_1^2 - |\lambda_1|^2 \ge 0$, as $s_1^2 + s_2^2 \ge s_1^2$. Let $P > 0$. The function $f(t) = t + P^2/t$ has $f'(t) = 1 - P^2/t^2 \ge 0$ for $t \ge P$, so it is increasing there. Now $|\lambda_1|^2 \ge |\lambda_1||\lambda_2| = P$ and $s_1^2 \ge s_1s_2 = P$, and $|\lambda_1|^2 \le s_1^2$. So $|\lambda_1|^2 + |\lambda_2|^2 = f(|\lambda_1|^2) \le f(s_1^2) = s_1^2 + s_2^2$.
+Put $P = s_1s_2 = |\lambda_1||\lambda_2|$. If $P = 0$, then $s_2 = 0$, since $0 \le s_2 \le s_1$. In the same way $\lambda_2 = 0$, since $|\lambda_2| \le |\lambda_1|$. So $c^2 = s_1^2 - |\lambda_1|^2 \ge 0$, since $|\lambda_1| \le s_1$. Let $P > 0$. The function $f(t) = t + P^2/t$ has $f'(t) = 1 - P^2/t^2 \ge 0$ for $t \ge P$, so it is increasing there. Now $|\lambda_1|^2 \ge |\lambda_1||\lambda_2| = P$ and $s_1^2 \ge s_1s_2 = P$, and $|\lambda_1|^2 \le s_1^2$. So $|\lambda_1|^2 + |\lambda_2|^2 = f(|\lambda_1|^2) \le f(s_1^2) = s_1^2 + s_2^2$.
 :::
 
 ::: solution exr:uinv-scalar-distance

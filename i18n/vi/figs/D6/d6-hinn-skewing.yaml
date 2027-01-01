@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-hinn-skewing.py in Vietnamese.
+alt:
+  d6-hinn-skewing: "Một hộp bên trái chứa m_21 theo các biến y, x_1, x_2, và tiếp tục như vậy. Ba mũi tên dẫn đến ba hộp bên phải. Hộp trên cùng gom các số hạng không chứa y và chứa m_21 của x. Hộp giữa gom các số hạng chứa y mũ một và chứa y nhân m_2 của x, nên h_1 perp m_21 = m_2. Hộp dưới cùng gom các số hạng chứa y bình phương và chứa y bình phương nhân m_1 của x, nên h_2 perp m_21 = m_1."
