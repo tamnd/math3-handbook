@@ -26,7 +26,7 @@ for vals in product((0, 1), repeat=8):
 
 ALT = ("Boxes connected by arrows. At the top left, congruence permutable, with a Mal'cev term. An arrow goes right to "
        "n-permutable, with Hagemann-Mitschke terms. An arrow goes down from congruence permutable to congruence "
-       "modular, with Day terms. At the bottom right, congruence distributive, with Jonsson terms, has an arrow left "
+       "modular, with Day terms. At the bottom right, congruence distributive, with Jónsson terms, has an arrow left "
        "to congruence modular. Grey notes give examples: groups are congruence permutable and not distributive, "
        "implication algebras are 3-permutable and not congruence permutable, and lattices are distributive and not "
        "congruence permutable.")
@@ -46,5 +46,5 @@ def conditions(c):
     c.arrow((0.0, 0.88), (0.0, 0.32))
     c.arrow((2.2, 0.0), (1.2, 0.0))
     c.text((0.0, 1.7), "groups: not distributive", size="scriptsize", color="muted")
-    c.text((3.4, 1.7), "implication algebras: 3-permutable only", size="scriptsize", color="muted")
+    c.text((3.4, 1.7), "implication algebras: 3-permutable, not permutable", size="scriptsize", color="muted")
     c.text((3.4, -0.5), "lattices: not permutable", size="scriptsize", color="muted")

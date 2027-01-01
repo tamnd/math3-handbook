@@ -1,0 +1,3 @@
+# The alt text of figs/G27/g27-stch-z-sets.py in Vietnamese.
+alt:
+  g27-stch-z-sets: "Đồ thị của sin của 1 trên t với t nằm giữa 0 và 1, dao động ngày càng nhanh về phía bên trái. Các chấm đặc đánh dấu các đỉnh sóng, nơi giá trị bằng 1, và các chấm rỗng đánh dấu các đáy sóng, nơi giá trị bằng trừ 1. Cả hai hàng chấm đều tiến tới điểm 0 của trục. Ở tận cùng bên trái, tách khỏi đồ thị, có hai hình bầu dục nhỏ được tô bóng, một ở trên cao và một ở dưới thấp, biểu thị hai phần rời nhau mà các bao đóng của hai hàng chấm thêm vào trong compact hóa Stone-Čech."

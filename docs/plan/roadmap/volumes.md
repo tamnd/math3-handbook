@@ -10,9 +10,9 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | middle | 6 | 1,640 |
 | high | 11 | 3,614 |
 | undergraduate | 54 | 23,111 |
-| graduate | 86 | 38,420 |
+| graduate | 86 | 38,454 |
 | research | 137 | 55,600 |
-| total | 302 | 123,931 |
+| total | 302 | 123,965 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -21,10 +21,10 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | A Algebra | 33 | 13,813 |
 | N Analysis | 52 | 22,621 |
 | G Geometry and topology | 44 | 18,912 |
-| T Number theory | 22 | 9,350 |
+| T Number theory | 22 | 9,380 |
 | D Discrete mathematics | 26 | 10,366 |
 | P Probability and statistics | 19 | 8,004 |
-| C Computation and applications | 42 | 17,745 |
+| C Computation and applications | 42 | 17,749 |
 | X Frontiers | 15 | 6,250 |
 
 ## Elementary
@@ -184,7 +184,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [G29](G-geometry.md#g29-singularities) | Singularities | G7, G9, N15 | 400 |
 | [T3](T-number-theory.md#t3-analytic-number-theory) | Analytic Number Theory | T1, N5 | 450 |
 | [T5](T-number-theory.md#t5-local-fields) | Local Fields | T2, G1 | 510 |
-| [T6](T-number-theory.md#t6-class-field-theory) | Class Field Theory | T5, A10 | 450 |
+| [T6](T-number-theory.md#t6-class-field-theory) | Class Field Theory | T5, A10 | 480 |
 | [T7](T-number-theory.md#t7-modular-forms) | Modular Forms | T3, G6 | 450 |
 | [T8](T-number-theory.md#t8-diophantine-approximation) | Diophantine Approximation | T2, N6 | 390 |
 | [T10](T-number-theory.md#t10-abelian-varieties) | Abelian Varieties | T4, G14 | 400 |
@@ -215,7 +215,7 @@ This file is generated from the shelf files by the roadmap script (README.md, se
 | [C21](C-computation.md#c21-game-theory) | Game Theory | C4, P3 | 400 |
 | [C22](C-computation.md#c22-mathematical-finance) | Mathematical Finance | P6, C4 | 450 |
 | [C23](C-computation.md#c23-mathematical-biology) | Mathematical Biology | N9, N10, P4 | 450 |
-| [C24](C-computation.md#c24-control-theory) | Control Theory | N10, C4, P4 | 450 |
+| [C24](C-computation.md#c24-control-theory) | Control Theory | N10, C4, P4 | 454 |
 
 ## Research
 

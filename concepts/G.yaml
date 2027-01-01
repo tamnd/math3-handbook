@@ -15905,3 +15905,314 @@
   home: G25/01-projective-plane-axioms/07-plax-central
   prerequisites: [central-collineation]
   mathlib: none
+- id: transitive-centre-axis
+  term:
+    en: $(C, l)$-transitive plane
+    vi: mặt phẳng $(C, l)$-bắc cầu
+  forms:
+    en: ["$(C, l)$-transitive"]
+    vi: ["$(C, l)$-bắc cầu"]
+  home: G25/02-desargues-coordinates/03-dsrg-baer
+  prerequisites: [central-collineation, projective-plane]
+  mathlib: none
+- id: baer-theorem
+  term:
+    en: Baer's theorem on centre and axis
+    vi: định lý Baer về tâm và trục
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/03-dsrg-baer
+  prerequisites: [transitive-centre-axis, desargues-theorem]
+  mathlib: none
+- id: kernel-of-translations
+  term:
+    en: kernel of the translation group
+    vi: hạt nhân của nhóm phép tịnh tiến
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/04-dsrg-coordinates
+  prerequisites: [elation, division-ring, transitive-centre-axis]
+  mathlib: none
+- id: coordinatization-theorem
+  term:
+    en: coordinatization theorem
+    vi: định lý tọa độ hóa
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/04-dsrg-coordinates
+  prerequisites: [desarguesian-plane, division-ring, kernel-of-translations]
+  mathlib: none
+- id: pappian-plane
+  term:
+    en: Pappian plane
+    vi: mặt phẳng Pappus
+  forms:
+    en: [Pappian planes]
+    vi: []
+  home: G25/02-desargues-coordinates/06-dsrg-pappus
+  prerequisites: [pappus-theorem, projective-plane]
+  mathlib: none
+- id: hessenberg-theorem
+  term:
+    en: Hessenberg's theorem
+    vi: định lý Hessenberg
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/06-dsrg-pappus
+  prerequisites: [pappian-plane, desarguesian-plane]
+  mathlib: none
+- id: fano-axiom
+  term:
+    en: Fano's axiom
+    vi: tiên đề Fano
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/07-dsrg-dictionary
+  prerequisites: [projective-plane]
+  mathlib: none
+- id: synthetic-projective-space
+  term:
+    en: synthetic projective space
+    vi: không gian xạ ảnh tổng hợp
+  forms:
+    en: [synthetic projective spaces]
+    vi: []
+  home: G25/03-projective-space-axioms/02-vebl-axioms
+  prerequisites: [projective-plane, projective-space]
+  mathlib: none
+- id: veblen-young-axiom
+  term:
+    en: Veblen-Young axiom
+    vi: tiên đề Veblen-Young
+  forms:
+    en: []
+    vi: []
+  home: G25/03-projective-space-axioms/02-vebl-axioms
+  prerequisites: [synthetic-projective-space]
+  mathlib: none
+- id: projective-subspace-lattice
+  term:
+    en: subspace of a synthetic projective space
+    vi: không gian con của không gian xạ ảnh tổng hợp
+  forms:
+    en: [subspaces of a synthetic projective space]
+    vi: []
+  home: G25/03-projective-space-axioms/03-vebl-dimension
+  prerequisites: [synthetic-projective-space]
+  mathlib: Projectivization.Subspace
+- id: central-collineation-space
+  term:
+    en: central collineation of a space
+    vi: phép cộng tuyến có tâm của không gian
+  forms:
+    en: [central collineations of a space]
+    vi: []
+  home: G25/03-projective-space-axioms/05-vebl-central
+  prerequisites: [central-collineation, synthetic-projective-space, projective-subspace-lattice]
+  mathlib: none
+- id: veblen-young-theorem
+  term:
+    en: Veblen-Young theorem
+    vi: định lý Veblen-Young
+  forms:
+    en: []
+    vi: []
+  home: G25/03-projective-space-axioms/06-vebl-veblen-young
+  prerequisites: [synthetic-projective-space, coordinatization-theorem, central-collineation-space]
+  mathlib: none
+- id: spread-of-subspaces
+  term:
+    en: spread of subspaces
+    vi: khung trải gồm các không gian con
+  forms:
+    en: [spreads of subspaces]
+    vi: []
+  home: G25/03-projective-space-axioms/07-vebl-spreads
+  prerequisites: [vector-space, subspace]
+  mathlib: none
+# G27 Dimension and Continua, Chapter 3: The Stone-Čech compactification.
+- id: compactification
+  term:
+    en: compactification
+    vi: compact hóa
+  forms:
+    en: [compactifications]
+    vi: [các compact hóa]
+  home: G27/03-stone-cech-compactification/02-stch-compactifications
+  prerequisites: [top-compact-space, hausdorff-space, top-embedding, dense-set]
+  mathlib: none
+- id: stone-cech-remainder
+  term:
+    en: remainder of the Stone-Čech compactification
+    vi: phần dư của compact hóa Stone-Čech
+  forms:
+    en: [remainders of the Stone-Čech compactification, remainder of the Stone-Čech compactification of]
+    vi: [các phần dư của compact hóa Stone-Čech]
+  home: G27/03-stone-cech-compactification/02-stch-compactifications
+  prerequisites: [stone-cech-compactification]
+  mathlib: none
+- id: c-star-embedded
+  term:
+    en: C*-embedded
+    vi: nhúng C*
+  forms:
+    en: [C*-embedded set, C*-embedded sets, C*-embedded subset]
+    vi: [tập nhúng C*]
+  home: G27/03-stone-cech-compactification/02-stch-compactifications
+  prerequisites: [subspace-topology, top-continuous-map]
+  mathlib: none
+- id: zero-set
+  term:
+    en: zero set
+    vi: tập không điểm
+  forms:
+    en: [zero sets]
+    vi: [các tập không điểm]
+  home: G27/03-stone-cech-compactification/02-stch-compactifications
+  prerequisites: [top-continuous-map]
+  mathlib: none
+- id: z-filter
+  term:
+    en: z-filter
+    vi: z-bộ lọc
+  forms:
+    en: [z-filters]
+    vi: [các z-bộ lọc]
+  home: G27/03-stone-cech-compactification/03-stch-z-ultrafilters
+  prerequisites: [zero-set, set-filter]
+  mathlib: none
+- id: z-ultrafilter
+  term:
+    en: z-ultrafilter
+    vi: z-siêu lọc
+  forms:
+    en: [z-ultrafilters]
+    vi: [các z-siêu lọc]
+  home: G27/03-stone-cech-compactification/03-stch-z-ultrafilters
+  prerequisites: [z-filter, set-ultrafilter]
+  mathlib: none
+- id: wallman-compactification
+  term:
+    en: Wallman compactification
+    vi: compact hóa Wallman
+  forms:
+    en: [Wallman compactifications]
+    vi: [các compact hóa Wallman]
+  home: G27/03-stone-cech-compactification/07-stch-wallman
+  prerequisites: [t1-space, top-compact-space]
+  mathlib: none
+- id: semilinear-map
+  term:
+    en: semilinear map
+    vi: ánh xạ nửa tuyến tính
+  forms:
+    en: [semilinear maps]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/02-fprj-semilinear
+  prerequisites: [vector-space, division-ring]
+  mathlib: LinearMap
+- id: fundamental-theorem-projective
+  term:
+    en: fundamental theorem of projective geometry
+    vi: định lý cơ bản của hình học xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/02-fprj-semilinear
+  prerequisites: [semilinear-map, collineation, projective-space]
+  mathlib: none
+- id: projective-semilinear-group
+  term:
+    en: projective semilinear group
+    vi: nhóm nửa tuyến tính xạ ảnh
+  forms:
+    en: [projective semilinear groups]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/03-fprj-groups
+  prerequisites: [semilinear-map, projective-linear-group]
+  mathlib: none
+- id: von-staudt-theorem
+  term:
+    en: von Staudt's theorem
+    vi: định lý von Staudt
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/06-fprj-von-staudt
+  prerequisites: [harmonic-quadruple, projective-cross-ratio, collineation]
+  mathlib: none
+- id: projective-correlation
+  term:
+    en: correlation of a projective space
+    vi: phép đối xạ của không gian xạ ảnh
+  forms:
+    en: [correlations of a projective space]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-space, dual-space]
+  mathlib: none
+- id: projective-polarity
+  term:
+    en: polarity of a projective space
+    vi: phép đối cực của không gian xạ ảnh
+  forms:
+    en: [polarities of a projective space]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-correlation]
+  mathlib: none
+- id: birkhoff-von-neumann-polarity
+  term:
+    en: Birkhoff-von Neumann theorem on polarities
+    vi: định lý Birkhoff-von Neumann về phép đối cực
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-polarity, hermitian-form, alternating-form]
+  mathlib: none
+- id: schubert-symbol
+  term:
+    en: Schubert symbol
+    vi: ký hiệu Schubert
+  forms:
+    en: [Schubert symbols]
+    vi: [các ký hiệu Schubert]
+  home: G11/01-classifying-spaces/04-clsp-grassmannians
+  prerequisites: [grassmannian]
+  mathlib: none
+- id: classifying-map-of-bundle
+  term:
+    en: classifying map of a bundle
+    vi: ánh xạ phân loại của phân thớ
+  forms:
+    en: [classifying map, classifying maps, classifying maps of bundles]
+    vi: [ánh xạ phân loại của một phân thớ, các ánh xạ phân loại của phân thớ]
+  home: G11/01-classifying-spaces/05-clsp-classification
+  prerequisites: [vector-bundle, pullback-bundle, tautological-bundle, grassmannian]
+  mathlib: none
+- id: universal-bundle
+  term:
+    en: universal vector bundle
+    vi: phân thớ vectơ phổ dụng
+  forms:
+    en: [universal vector bundles, universal bundle, universal bundles]
+    vi: [các phân thớ vectơ phổ dụng, phân thớ phổ dụng]
+  home: G11/01-classifying-spaces/05-clsp-classification
+  prerequisites: [classifying-map-of-bundle, tautological-bundle, homotopy, paracompact-space]
+  mathlib: none
+- id: classifying-space
+  term:
+    en: classifying space
+    vi: không gian phân loại
+  forms:
+    en: [classifying spaces]
+    vi: [các không gian phân loại]
+  home: G11/01-classifying-spaces/08-clsp-classifying-spaces
+  prerequisites: [universal-bundle, orthogonal-group, special-orthogonal-group]
+  mathlib: none

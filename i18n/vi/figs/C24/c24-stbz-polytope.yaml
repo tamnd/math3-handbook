@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-stbz-polytope.py in Vietnamese.
+alt:
+  c24-stbz-polytope: "Hai khung hình với thời gian t từ 0 tới 12 theo chiều ngang và vị trí z của chiếc xe theo chiều đứng. Trái: ba đường cong từ z = 1. Với 1 kg chiếc xe trườn dần về 0 mà không dao động; với 2 kg và 3 kg nó xuống dưới 0 rồi trở lại, tải nặng hơn thì chậm hơn. Phải: chiếc xe với một tải nhảy giữa 1 kg và 3 kg sau mỗi giây đi về 0 giữa hai đường cong nét đứt, hai đường này bắt đầu tại cộng và trừ 1.73 và co lại chậm."

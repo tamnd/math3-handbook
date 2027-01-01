@@ -1,0 +1,9 @@
+title: Tính đồng dạng unita và ma trận chuẩn tắc
+budget: 28
+concepts: [unitary-similarity, specht-theorem, toeplitz-hausdorff-theorem, numerical-radius, unitary-dilation, von-neumann-inequality]
+figures: [a17-usim-opening, a17-usim-ellipse, a17-usim-support, a17-usim-hausdorff, a17-usim-dilation, a17-usim-average]
+sources: [hornjohnson2013, hornjohnson1991, bhatia1997, schur1909, toeplitz1918, hausdorff1919, shoda1936, specht1940, pearcy1962, berger1965, pearcy1966, halmos1950b, egervary1954, vonneumann1951b, crouzeix2007, crouzeixpalencia2017, jin2026, lorist2026, luo2026, openai2026crouzeix, donoghue1957]
+source: content/A17-matrix-analysis/01-unitary-similarity/chapter.yaml
+source_hash: "db5ad608"
+translator: agent
+reviewed_by: ""

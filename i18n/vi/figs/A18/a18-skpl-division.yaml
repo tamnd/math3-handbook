@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-skpl-division.py in Vietnamese.
+alt:
+  a18-skpl-division: "Một bảng có các cột x lập phương, x bình phương, x và 1. Bốn hàng của bảng là các số dư x lập phương, trừ i x bình phương, x và trừ i, viết bằng các hệ số. Các mũi tên giữa các hàng mang các bước trừ x bình phương nhân x cộng i, cộng i x nhân x cộng i, và trừ x cộng i."

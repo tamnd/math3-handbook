@@ -1,0 +1,5 @@
+# The labels of figs/A18/a18-divr-criterion.py in Vietnamese.
+'period 2': 'chu kỳ 2'
+'division algebra': 'đại số chia'
+alt:
+  a18-divr-criterion: "Hai hàng, mỗi hàng chín chấm, ứng với các lũy thừa b mũ 0 tới b mũ 8. Ở hàng trên, các chấm tại 0, 2, 4, 6 và 8 được tô đặc: b bình phương là một chuẩn. Ở hàng dưới, chỉ các chấm tại 0, 4 và 8 được tô đặc: b mũ 4 là lũy thừa đầu tiên của b là một chuẩn."

@@ -1,0 +1,15 @@
+# The labels of figs/A17/a17-uinv-nearest.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$\theta$': '$\theta$'
+'$-\pi$': '$-\pi$'
+'$-\pi/2$': '$-\pi/2$'
+'$\pi/2$': '$\pi/2$'
+'$\pi$': '$\pi$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$4$': '$4$'
+'$\theta_U$': '$\theta_U$'
+'$\lVert A - R(\theta) \rVert$': '$\lVert A - R(\theta) \rVert$'
+'$\lVert A - R(\theta) \rVert_F$': '$\lVert A - R(\theta) \rVert_F$'
+alt:
+  a17-uinv-nearest: "Một đồ thị với góc theta từ -pi đến pi trên trục ngang. Hai đường cong dạng sóng có giá trị thấp nhất, khoảng 1.29, tại theta = arctan(-1/3), khoảng -0.32, được đánh dấu bằng một đường thẳng đứng màu xám, và có giá trị cao nhất sau đó nửa vòng, tại theta khoảng 2.82. Đường cong Frobenius nằm trên đường cong của chuẩn toán tử và lên đến khoảng 3.79; đường cong của chuẩn toán tử lên đến 3.29. Hai đường nét đứt đánh dấu các độ cao 1.29 và 3.29."
