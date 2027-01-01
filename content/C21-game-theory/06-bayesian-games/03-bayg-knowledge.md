@@ -98,12 +98,12 @@ So two players who start from a common prior and whose posteriors are common kno
 ::: example ex:bayg-dialogue (A dialogue)
 Take the model of @ex:bayg-nine-states with the uniform prior and the event $E = \{3, 4\}$. The posteriors of player $1$ are $\frac13$ on $\{1, 2, 3\}$, $\frac13$ on $\{4, 5, 6\}$ and $0$ on $\{7, 8, 9\}$. The posteriors of player $2$ are $\frac12$ on $\{1, 2, 3, 4\}$ and $0$ on the other cells. At the state $1$ they are $\frac13$ and $\frac12$. This does not contradict the theorem: player $2$ has the posterior $\frac12$ at $1$ and $0$ at $5$, and both states lie in $\mathcal{M}(1)$, so her posterior is not common knowledge at $1$.
 
-Now let the players announce their posteriors in turn, and let each announcement refine the partition of the listener. Player $1$ says $\frac13$; this tells player $2$ that the state is in $\{1, \dots, 6\}$, and her posterior stays $\frac12$. Player $2$ says $\frac12$; this tells player $1$ that the state is in $\{1, 2, 3, 4\}$. Her cells become $\{1, 2, 3\}$ and $\{4\}$, with the posteriors $\frac13$ and $1$, so at the state $1$ she says $\frac13$ again. This tells player $2$ that the state is in $\{1, 2, 3\}$, and her posterior becomes $\frac13$. Now the posteriors agree. The program of this chapter runs such dialogues on random partitions, and @exr:bayg-dialogue proves that every dialogue ends with equal posteriors. This is the result named in the title of the paper of Geanakoplos and Polemarchakis, "We can't disagree forever" [@geanakoplospolemarchakis1982].
+Now let the players announce their posteriors in turn, and let each announcement refine the partition of the listener. Player $1$ says $\frac13$; this tells player $2$ that the state is in $\{1, \dots, 6\}$, and her posterior stays $\frac12$. Player $2$ says $\frac12$; this tells player $1$ that the state is in $\{1, 2, 3, 4\}$. Her cell $\{1, 2, 3\}$ stays, and $\{4, 5, 6\}$ splits into $\{4\}$ and $\{5, 6\}$, so at the state $1$ she says $\frac13$ again. This tells player $2$ that the state is in $\{1, 2, 3\}$, and her posterior becomes $\frac13$. Now the posteriors agree. The program of this chapter runs such dialogues on random partitions, and @exr:bayg-dialogue proves that every dialogue ends with equal posteriors. This is the result named in the title of the paper of Geanakoplos and Polemarchakis, "We can't disagree forever" [@geanakoplospolemarchakis1982].
 :::
 
 ## Trade and higher beliefs
 
-A consequence concerns trade. Let $g : \Omega \to \mathbb{R}$ be the gain of player $1$ from a trade, so that player $2$ gains $-g$. A player who accepts the trade at a state expects a gain of at least $0$ there. Can both accept, and know it? The idea goes back to Milgrom and Stokey, whose paper "Information, trade and common knowledge" we know only from its catalog data [@milgromstokey1982]. Here is a simple form, with a proof.
+A consequence concerns trade. Let $g : \Omega \to \mathbb{R}$ be the gain of player $1$ from a trade, so that player $2$ gains $-g$. A player who accepts the trade at a state expects a gain of at least $0$ there. Can both accept, and know it? Milgrom and Stokey treat this question in "Information, trade and common knowledge", to judge from its title; we know only its catalog data [@milgromstokey1982]. Here is a simple form, with a proof.
 
 ::: proposition prop:bayg-no-trade (No trade from private information) {lean="none: no Lean tie is planned"}
 Let $p(\omega) > 0$ for every state, and let $A$ be the event that both players accept:
@@ -117,13 +117,13 @@ Let $M = \mathcal{M}(\omega) \subseteq A$. Each cell $C$ of $\Pi_1$ inside $M$ h
 
 So if the players start from a common prior and the trade is zero-sum, private information by itself cannot make a trade that both know to be good for them. Trade needs a reason outside the model, such as a need for cash or different tastes.
 
-The finite models of this section have one more use. In a Bayesian game a type holds beliefs about the types of others, and through them beliefs about their beliefs, of every order. One can ask the converse: is every infinite hierarchy of beliefs, consistent from one order to the next, the type of some Bayesian game? Mertens and Zamir answered yes.
+The finite models of this section have one more use. In a Bayesian game a type holds beliefs about the types of others, and through them beliefs about their beliefs, of every order. One can ask the converse: can such hierarchies of beliefs serve as the types of a Bayesian game? Mertens and Zamir gave a formal model of these hierarchies and showed that it closes with a Bayesian game, and that such a game can be approximated by one with finitely many states [@mertenszamir1985].
 
 ::: theorem thm:bayg-mertens-zamir (Mertens and Zamir, stated) {lean="none: stated only"}
 Harsanyi's infinite hierarchies of beliefs have a formal model, and this model closes with a Bayesian game with incomplete information: the hierarchies themselves serve as the types. Every such game can be approximated by one with a finite number of states of the world.
 :::
 
-We state the theorem as the abstract of the paper of 1985 states it [@mertenszamir1985]; we have not opened the paper, which gives the exact topology on the hierarchies and the exact sense of the approximation. The theorem justifies the start of this chapter. Whatever the players believe about each other, there is a type space that carries it, and a finite one comes close.
+We state the theorem as the abstract of the paper of 1985 states it [@mertenszamir1985]. We have not opened the paper, so we do not give the topology on the hierarchies or the exact sense of the approximation. The theorem justifies the start of this chapter. Whatever the players believe about each other, there is a type space that carries it, and a finite one comes close.
 
 ::: check chk:bayg-knowledge
 1. In @ex:bayg-nine-states, compute $K_1(\{1, \dots, 6\})$, $K_2(\{7, 8\})$ and $K_1(\{7, 8\})$.

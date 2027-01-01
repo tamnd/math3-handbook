@@ -12,7 +12,7 @@ In the first-price auction a bid equal to the value gives the payoff $0$, so a b
 $$ \pi(b) = (v - b) \cdot 2b . $$ {#eq:bayg-opening-payoff}
 This parabola has its maximum at $b = v/2$. A bid $b > \frac12$ wins for sure and gives $v - b < v - \frac12 = \pi(\frac12)$, so it is worse than the bid $\frac12$. So the bid $v/2$ is the best answer of every value $v$ to the rule "bid half your value". By symmetry the same holds for bidder $2$, and the pair of rules is an equilibrium. The seller gets the higher bid, half the higher value, and
 $$ \mathbb{E}\Bigl[\tfrac12 \max(v_1, v_2)\Bigr] = \frac12 \int_0^1 \bigl(1 - t^2\bigr) \, dt = \frac12 \cdot \frac23 = \frac13 . $$
-The two auctions give the seller the same expected revenue. The left panel of @fig:bayg-opening draws the two bidding rules, and the right panel draws @eq:bayg-opening-payoff for two values.
+The two auctions give the seller the same expected revenue. The left panel of @fig:bayg-opening draws the two bidding rules, and the right panel draws the expected payoff of the bid $b$ for two values.
 
 Is the equality of revenues an accident? @sec:bayg-first-price shows that it is not. For $n$ bidders whose values have a common continuous distribution, the symmetric equilibrium of the first-price auction has an exact formula, and its expected revenue equals that of the second-price auction. For uniform values the revenue is $(n - 1)/(n + 1)$: $\frac13$, $\frac12$ and $\frac23$ for $n = 2$, $3$ and $5$.
 

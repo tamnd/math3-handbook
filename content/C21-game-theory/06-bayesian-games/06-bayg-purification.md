@@ -12,7 +12,7 @@ Now add private shocks. Fix $\varepsilon > 0$. Player $i$ has a type $\theta_i$,
 
 Let $q$ be the probability that player $2$ plays $H$, over all her types. Player $1$ of type $\theta_1$ gets
 $$ q - (1 - q) + \varepsilon \theta_1 = 2q - 1 + \varepsilon \theta_1 \ \text{from } H, \qquad -q + (1 - q) = 1 - 2q \ \text{from } T . $$
-So she strictly prefers $H$ when $\varepsilon \theta_1 > 2 - 4q$ and $T$ when $\varepsilon \theta_1 < 2 - 4q$. In the same way, if player $1$ plays $H$ with the probability $p$, player $2$ of type $\theta_2$ gets $1 - 2p + \varepsilon \theta_2$ from $H$ and $2p - 1$ from $T$, so she strictly prefers $H$ when $\varepsilon \theta_2 > 4p - 2$. Each type is indifferent for at most one value of $\theta_i$, an event of probability $0$. We call a strategy a *threshold strategy* with threshold $c$ if it plays $H$ for $\theta_i > c$ and $T$ for $\theta_i < c$.
+So she strictly prefers $H$ when $\varepsilon \theta_1 > 2 - 4q$ and $T$ when $\varepsilon \theta_1 < 2 - 4q$. In the same way, if player $1$ plays $H$ with the probability $p$, player $2$ of type $\theta_2$ gets $1 - 2p + \varepsilon \theta_2$ from $H$ and $2p - 1$ from $T$, so she strictly prefers $H$ when $\varepsilon \theta_2 > 4p - 2$. For each $q$ at most one type $\theta_1$ is indifferent (and for each $p$ at most one $\theta_2$), an event of probability $0$. We call a strategy a *threshold strategy* with threshold $c$ if it plays $H$ for $\theta_i > c$ and $T$ for $\theta_i < c$.
 
 ::: proposition prop:bayg-purified-pennies (Purified matching pennies) {lean="none: no Lean tie is planned"}
 For every $\varepsilon \in (0, 1]$ the game with shocks has a Bayes-Nash equilibrium in which player $i$ uses the threshold strategy with the threshold $c_i$, where
@@ -42,21 +42,21 @@ For $\varepsilon = \frac{1}{10}$ the thresholds are $c_1 = \frac{780}{1601}$ and
 Matching pennies with the private shocks $\varepsilon \theta_i$. The thresholds $c_1$, $c_2$ and the probabilities $p$, $q$ of the action $H$ in the unique Bayes-Nash equilibrium, for $\varepsilon \in (0, 1]$. All four tend to $\frac12$, the mixed equilibrium of matching pennies, as $\varepsilon \to 0$.
 :::
 
-The proposition shows what the theory claims. For each $\varepsilon$, no player randomizes: all types except one play a pure action, and each type has a strict reason for it. Yet player $2$ faces the action $H$ with the probability $p$, close to $\frac12$, and the pure play of the types of player $1$ reproduces the mixed strategy of matching pennies in the limit. The probability $p$ is a little above $\frac12$ because the shocks favour $H$; player $2$ then plays $H$ a little less, as a player who wants to mismatch.
+The proposition shows what the theory claims. For each $\varepsilon$, no player randomizes: every type except the threshold type, an event of probability $0$, plays a pure action, and each type has a strict reason for it. Yet player $2$ faces the action $H$ with the probability $p$, close to $\frac12$, and the pure play of the types of player $1$ reproduces the mixed strategy of matching pennies in the limit. The probability $p$ is a little above $\frac12$ because the shocks favour $H$; player $2$ then plays $H$ a little less, as a player who wants to mismatch.
 
 ::: remark rem:bayg-symmetric-shocks (Symmetric shocks)
-If the types are uniform on $[-1, 1]$ instead, the same computation with the thresholds $c_1 = c_2 = 0$ gives $p = q = \frac12$ exactly, for every $\varepsilon > 0$: a player of type $\theta_1$ then prefers $H$ when $\varepsilon \theta_1 > 2 - 4q = 0$, which has the probability $\frac12$. So with shocks whose law is symmetric about $0$, the law of the pure play is the mixed equilibrium itself. We chose types on $[0, 1]$ so that the approach to the limit is visible.
+If the types are uniform on $[-1, 1]$ instead, the same computation with the thresholds $c_1 = c_2 = 0$ gives $p = q = \frac12$ exactly, for every $\varepsilon > 0$. A player of type $\theta_1$ then prefers $H$ when $\varepsilon \theta_1 > 2 - 4q = 0$, which has the probability $\frac12$. So with shocks whose law is symmetric about $0$, the law of the pure play is the mixed equilibrium itself. We chose types on $[0, 1]$ so that the approach to the limit is visible.
 :::
 
 ## Harsanyi's theorem
 
-The general form replaces matching pennies by any finite game and the uniform shocks by any small private shocks with densities. We state it in the words of the abstract of the paper, which we read; the exact conditions on the shocks and on the exceptional games are in the paper, which we did not open.
+The general form replaces matching pennies by any finite game and the uniform shocks by small random fluctuations in the payoffs. We state it in the words of the abstract of the paper, which we read.
 
 ::: theorem thm:bayg-harsanyi-purification (Harsanyi's purification theorem, stated) {lean="none: stated only"}
-Let $\Gamma$ be a finite game in strategic form, and let $\Gamma^*_\varepsilon$ be the Bayesian game in which the payoffs of each player are disturbed by $\varepsilon$ times a random vector that only this player observes, with the vectors of different players independent. Then "almost always" every Nash equilibrium of $\Gamma$, pure or mixed, is the limit as $\varepsilon \to 0$ of equilibria of $\Gamma^*_\varepsilon$ in pure strategies. In these equilibria almost every type plays one action, and the probability with which each action is played tends to its weight in the equilibrium of $\Gamma$ [@harsanyi1973].
+Let $\Gamma$ be a finite game in strategic form, and let $\Gamma^*_\varepsilon$ be a disturbed game: $\Gamma$ with small random fluctuations of size $\varepsilon$ in the payoffs, about which the other players are uncertain. Then "almost always" every equilibrium of $\Gamma$, pure or mixed, is the limit as $\varepsilon \to 0$ of pure-strategy equilibria of $\Gamma^*_\varepsilon$. The fluctuations make the players use their pure strategies approximately with the probabilities of the mixed equilibrium [@harsanyi1973].
 :::
 
-"Almost always" refers to the games $\Gamma$: the payoff vectors for which the statement fails form a small exceptional set, and the paper also asks for regularity of the laws of the shocks. The answer to the question of the opening is then this: a player of a mixed equilibrium does not need to choose the right probabilities. She plays the action that her small private incentives favour, and the probabilities appear to the others because they do not know these incentives.
+The abstract does not say what "almost always" excludes or what the fluctuations must satisfy; these conditions are in the paper, which we did not open. The answer to the question of the opening is then this: a player of a mixed equilibrium does not need to choose the right probabilities. She plays the action that her small private incentives favour, and the probabilities appear to the others because they do not know these incentives.
 
 ::: check chk:bayg-purification
 1. For $\varepsilon = 1$, compute $c_1$, $c_2$, $p$ and $q$ from the proposition.

@@ -42,7 +42,7 @@ $$ \bigl(G s\bigr)'(v) = v g(v) \qquad (0 < v < 1) . $$
 For $0 < \delta < v < 1$, integrating from $\delta$ to $v$ gives $G(v) s(v) - G(\delta) s(\delta) = \int_\delta^v t g(t) \, dt$. As $\delta \to 0$, $G(\delta) \to 0$ and $s(\delta)$ stays bounded, since $s$ is continuous on $[0, 1]$. So $G(v) s(v) = \int_0^v t g(t) \, dt$, and $s(v) = \beta(v)$ for $0 < v < 1$. By continuity $s = \beta$ on $[0, 1]$.
 :::
 
-Part 1 gives the bid a meaning. A bidder with the value $v$ bids what she expects to pay in the second-price auction if she wins there: the mean of the highest other value, given that it is below $v$. Part 3 is a case of the revenue equivalence theorem: many auction rules give the seller the same expected revenue when the values are independent and private. C34 proves it in general, in the language of mechanism design; Chapter 2 of [@krishna2010] treats the two auctions of this chapter.
+Part 1 gives the bid a meaning. A bidder with the value $v$ bids what she expects to pay in the second-price auction if she wins there: the mean of the highest other value, given that it is below $v$. Part 3 is a special case of the revenue equivalence theorem of auction theory, which C34 is to treat in the language of mechanism design; we do not state it here.
 
 ::: example ex:bayg-first-price-uniform (Uniform values)
 Let $F(y) = y$. Then $G(t) = t^{n - 1}$, $\int_0^v G(t) \, dt = v^n / n$, and @eq:bayg-first-price-bid gives

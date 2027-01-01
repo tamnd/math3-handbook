@@ -9,4 +9,4 @@ year: 1985
 pages: 619-632
 doi: 10.1287/moor.10.4.619
 open: false
-note: Represents mixed strategies of Bayesian games with infinitely many types as joint distributions of type and action, and proves the existence of equilibria under conditions of continuity and of information. Known to us from its abstract in the Crossref record of the DOI; the text was not opened.
+note: Represents the mixed strategies of Bayesian games as distributional strategies, joint distributions of type and action. Its abstract announces theorems on the existence of mixed equilibria, of pure equilibria and of pure epsilon-equilibria, and a theorem on how the set of equilibria varies with the parameters. Known to us from its abstract in the Crossref record of the DOI; the text was not opened.

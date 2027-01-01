@@ -9,4 +9,4 @@ year: 1973
 pages: 1-23
 doi: 10.1007/BF01737554
 open: false
-note: Shows that almost every mixed equilibrium of a finite game is the limit of pure equilibria of games whose payoffs have small private random disturbances. Known to us from the abstract on the page of the publisher and the Crossref record; the full text was not opened.
+note: Argues that the uncertainty of the players about the exact payoffs of the others can be modeled as a disturbed game, with small random fluctuations in the payoffs, and that every equilibrium, pure or mixed, can "almost always" be obtained as a limit of pure-strategy equilibria of the disturbed games when the disturbances go to zero. Known to us from the abstract on the page of the publisher; the full text was not opened.

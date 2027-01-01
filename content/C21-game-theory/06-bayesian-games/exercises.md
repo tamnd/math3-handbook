@@ -23,7 +23,7 @@ In the matching pennies game with shocks of @sec:bayg-purification, let the type
 :::
 
 ::: exercise exr:bayg-muddy-children {level=2}
-Three children play in the mud, and $k \ge 1$ of them get mud on the forehead. Each child sees the foreheads of the others, not her own. The father says in front of all: "At least one of you has mud on the forehead." Then he asks, again and again: "Do you know whether you have mud on your forehead?", and all children answer at the same time. Model the states as the vectors in $\{0, 1\}^3$ with the partitions of the children, and let each public answer remove the states in which some child would have answered differently. Prove that the children with mud answer "no" in the first $k - 1$ rounds and "yes" in round $k$. What changes if the father says nothing, although every child already sees mud when $k \ge 2$?
+Three children play in the mud, and $k \ge 1$ of them get mud on the forehead. Each child sees the foreheads of the others, not her own. The father says in front of all: "At least one of you has mud on the forehead." Then he asks them, again and again, whether they know if they have mud on the forehead. All children answer at the same time. Model the states as the vectors in $\{0, 1\}^3$ with the partitions of the children. Each public answer removes the states in which some child would have answered differently. Prove that the children with mud answer "no" in the first $k - 1$ rounds and "yes" in round $k$. What changes if the father says nothing, although every child already sees mud when $k \ge 2$?
 :::
 
 ::: exercise exr:bayg-no-common-prior {level=2}

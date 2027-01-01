@@ -29,7 +29,7 @@ If $b < v$ and $b \le c \le v$: the bid $v$ gets $v - c \ge 0$ when $c < v$, and
 
 If $b > v$ and $v \le c \le b$: the bid $v$ gets $0$, since it loses or ties at the price $c = v$. The bid $b$ gets $v - c \le 0$ or $\rho(v - c) \le 0$. So again the bid $v$ gets at least as much, and it gets strictly more when $v < c < b$.
 
-So the bid $v$ is never worse than $b$, and it is strictly better against the profile in which one other bidder bids a number strictly between $b$ and $v$ and the rest bid $0$. This holds for every profile of bids, so it holds in expectation against every bid functions of the others. In particular, when the others bid their values, the bid $v_i$ maximizes the expected payoff of every value $v_i$.
+So the bid $v$ is never worse than $b$, and it is strictly better against the profile in which one other bidder bids a number strictly between $b$ and $v$ and the rest bid $0$. This holds for every profile of bids, so it holds in expectation against all bid functions of the others. In particular, when the others bid their values, the bid $v_i$ maximizes the expected payoff of every value $v_i$. The argument uses only $\rho > 0$, so it holds for every rule that breaks ties.
 :::
 
 The proof uses no probability at all: the bid $v_i$ is best against every profile of bids, not only in expectation. So the equilibrium does not depend on $F$, nor on what bidder $i$ believes about the others. This is a stronger property than a Bayes-Nash equilibrium. The second-price auction has other equilibria, with strategies that are weakly dominated; @exr:bayg-second-price-other finds one in which the seller gets $0$.

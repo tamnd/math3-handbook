@@ -2,7 +2,7 @@
 title: Signaling games
 ---
 
-In the games so far the players move at the same time, so nobody learns from the moves of the others before she acts. In a signaling game an informed player moves first, and the other player sees the move and draws conclusions about the type before she answers. The informed player knows this, and she may choose her move for what it reveals. The main example is Spence's model of the job market, in which education serves as a signal of ability [@spence1973]; the Nobel press release of 2001 names education as a productivity signal in job markets as his contribution [@nobel2001]. We did not open Spence's paper, and we treat the simplest version, with two types.
+In the games so far the players move at the same time, so nobody learns from the moves of the others before she acts. In a signaling game an informed player moves first, and the other player sees the move and draws conclusions about the type before she answers. The informed player knows this, and she may choose her move for what it reveals. The main example is Spence's model of the job market, in which education serves as a signal of ability [@spence1973]. The Nobel press release of 2001 names education as a productivity signal in job markets as his contribution [@nobel2001]. We did not open Spence's paper, and we treat the simplest version, with two types.
 
 ## The game and its equilibria
 
@@ -55,14 +55,14 @@ Part 2. Let $e_1 = e_2 = e_p$. By Bayes's rule $\mu(e_p) = \frac12$, so the wage
 So the game has a continuum of equilibria, and @fig:bayg-signaling draws both families. In the separating equilibria the able worker spends on education only to show her type: she pays $e^*/2 \ge \frac12$ for a signal that does not raise her productivity. The pooling equilibria are supported by pessimistic beliefs: an employer who sees an unexpected level of education assumes the worker is of the type $1$.
 
 ::: figure fig:bayg-signaling {fig=c21-bayg-signaling width=0.9}
-The job market in the plane of education $e$ and wage $w$. The wage levels $1$, $\frac32$ and $2$ are dashed. Left: the separating equilibria; the indifference lines of the type $1$ through $(0, 1)$ and of the type $2$ through $(0, 1)$ meet the wage $2$ at $e = 1$ and $e = 2$, and the segment between them holds the possible levels $e^*$. Right: the pooling equilibria, with the levels $e_p \in [0, \frac12]$ on the wage $\frac32$, cut off by the indifference line of the type $1$ through $(0, 1)$.
+The job market in the plane of education $e$ and wage $w$. The wage levels $1$, $\frac32$ and $2$ are dashed. Left: the separating equilibria. The indifference lines of the type $1$ through $(0, 1)$ and of the type $2$ through $(0, 1)$ meet the wage $2$ at $e = 1$ and $e = 2$, and the segment between them holds the possible levels $e^*$. Right: the pooling equilibria, with the levels $e_p \in [0, \frac12]$ on the wage $\frac32$, cut off by the indifference line of the type $1$ through $(0, 1)$.
 :::
 
 ## Beliefs off the path
 
 The beliefs $\mu = 0$ off the path can be unreasonable. Take the separating equilibrium with $e^* = 2$ and a level $e \in (1, 2)$. Even with the best wage $2$, the type $1$ would get $2 - e < 1$ from $e$, less than her equilibrium payoff. So the type $1$ never gains from $e$, whatever the employer believes, and an employer who sees $e$ should conclude that the worker is of the type $2$. Cho and Kreps turned this argument into a test [@chokreps1987]; we did not open their paper, and we give the test in the form for two types that we use.
 
-A message $e$ off the path is *equilibrium-dominated* for a type if the type gets less from $e$ than in the equilibrium for every belief of the receiver. An equilibrium with two types passes the *intuitive criterion* if there is no off-path message $e$ with the following two properties: $e$ is equilibrium-dominated for one type and not for the other, and the type for which it is not equilibrium-dominated gains from $e$ when the receiver puts the probability $1$ on this type.
+A message $e$ off the path is *equilibrium-dominated* for a type if the type gets less from $e$ than in the equilibrium for every belief of the receiver. An equilibrium with two types passes the *intuitive criterion* if no off-path message $e$ has the following two properties. First, $e$ is equilibrium-dominated for one type and not for the other. Second, the type for which $e$ is not equilibrium-dominated gains from $e$ when the receiver puts the probability $1$ on this type.
 
 ::: proposition prop:bayg-intuitive (The intuitive criterion selects one equilibrium) {lean="none: no Lean tie is planned"}
 Among the separating equilibria of @prop:bayg-spence, only the one with $e^* = 1$ passes the intuitive criterion, with any off-path beliefs that complete it.
