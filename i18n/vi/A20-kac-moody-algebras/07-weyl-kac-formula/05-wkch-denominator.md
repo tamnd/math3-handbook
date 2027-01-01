@@ -1,7 +1,7 @@
 ---
 title: "Đồng nhất thức mẫu thức"
 source: content/A20-kac-moody-algebras/07-weyl-kac-formula/05-wkch-denominator.md
-source_hash: "54e500fb"
+source_hash: "41ce5fb6"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Chẳng hạn $K(1, 3) = 3$ đếm $(1, 2) + (0, 1)$, $(1, 1) + 2(0, 1)$ và $(1
 
 | $n$ | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ |
 |---|---|---|---|---|---|---|---|---|
-| số chiều | $1$ | $1$ | $2$ | $3$ | $5$ | $7$ | $11$ | $15$ |
+| $\dim$ | $1$ | $1$ | $2$ | $3$ | $5$ | $7$ | $11$ | $15$ |
 
 Đây là các số phân hoạch $p(n)$ với $n \le 7$, các số của @sec:ihwm-examples. Vậy công thức cho ra chúng, mỗi lần một $n$, bằng một phép tính hữu hạn. Để biết rằng dây cho $p(n)$ với mọi $n$ thì cần nhiều hơn: Chương 10 có được điều đó từ các hàm dây.
 
