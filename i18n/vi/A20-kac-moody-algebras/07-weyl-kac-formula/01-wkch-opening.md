@@ -37,9 +37,9 @@ Vậy đến chiều cao $4$, vế tổng là $1 - u - v + u^3 v + u v^3$. Các 
 
 Đến chiều cao $4$ có sáu nhân tử, ứng với các nghiệm $(1, 0)$, $(0, 1)$, $(1, 1)$, $(2, 1)$, $(1, 2)$ và $(2, 2)$. Ta bỏ mọi số hạng có chiều cao từ $5$ trở lên. Trước hết
 $$ (1 - u)(1 - v)(1 - uv) = 1 - u - v + u^2 v + u v^2 - u^2 v^2 . $$
-Nhân với $1 - u^2 v - u v^2$; tích $u^3 v^3$ của hai số hạng có chiều cao $6$. Các số hạng $\pm u^2 v$ và $\pm u v^2$ triệt tiêu nhau, và đa thức sau còn lại:
-$$ 1 - u - v + u^3 v + u v^3 + u^2 v^2 . $$
-Nhân tử cuối $1 - u^2 v^2$ loại bỏ $u^2 v^2$. Vậy hai vế trùng nhau đến chiều cao $4$: trong $15$ bậc, chỉ $5$ bậc còn lại.
+Nhân với $1 - u^2 v - u v^2$; tích $u^3 v^3$ của hai số hạng có chiều cao $6$. Các số hạng $\pm u^2 v$ và $\pm u v^2$ triệt tiêu nhau, và
+$$ 1 - u - v + u^3 v + u v^3 + u^2 v^2 $$
+là phần còn lại. Nhân tử cuối $1 - u^2 v^2$ loại bỏ $u^2 v^2$. Vậy hai vế trùng nhau đến chiều cao $4$: trong $15$ bậc, chỉ $5$ bậc còn lại.
 
 Chương trình của ta nhân $18$ nhân tử có chiều cao không quá $12$. Tại mọi bậc trong $91$ bậc $(a, b)$ với $a + b \le 12$, hai vế của @eq:wkch-opening trùng nhau. Chỉ có $7$ hệ số khác $0$, đó là các hệ số của bảng. @fig:wkch-opening vẽ chúng.
 
