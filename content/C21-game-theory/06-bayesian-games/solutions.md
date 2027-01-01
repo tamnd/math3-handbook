@@ -148,6 +148,40 @@ By induction, the types $T_2 = 0$, $T_1 = 1$, $T_2 = 1$, $T_1 = 2$, and so on, a
 ::: solution exr:bayg-lean-averaging
 The proof follows @lem:bayg-averaging. For each cell $j$, either $p(C_j) > 0$, and then the assumption gives $p(E \cap C_j) = q \, p(C_j)$; or $p(C_j) = 0$, and then $0 \le p(E \cap C_j) \le p(C_j) = 0$, so the equation holds again. Summing over the cells with `Finset.sum_fiberwise` gives $p(E) = q \, p(\Omega)$, and dividing by $p(\Omega) > 0$ ends the proof. Lean 4 with Mathlib accepts this file.
 ```lean
-LEAN_PLACEHOLDER
+import Mathlib
+
+open Finset
+
+/-- If the event `E` has the conditional probability `q` in every cell of positive
+weight, then it has the conditional probability `q` in the whole space. -/
+theorem averaging {Ω ι : Type*} [Fintype Ω] [DecidableEq Ω] [Fintype ι] [DecidableEq ι]
+    (p : Ω → ℝ) (hp : ∀ ω, 0 ≤ p ω) (cell : Ω → ι) (E : Finset Ω) (q : ℝ)
+    (h : ∀ j, 0 < ∑ ω ∈ univ.filter (fun ω => cell ω = j), p ω →
+      ∑ ω ∈ (univ.filter (fun ω => cell ω = j)).filter (· ∈ E), p ω
+        = q * ∑ ω ∈ univ.filter (fun ω => cell ω = j), p ω)
+    (hM : 0 < ∑ ω, p ω) :
+    (∑ ω ∈ E, p ω) / (∑ ω, p ω) = q := by
+  have key : ∀ j, ∑ ω ∈ (univ.filter (fun ω => cell ω = j)).filter (· ∈ E), p ω
+      = q * ∑ ω ∈ univ.filter (fun ω => cell ω = j), p ω := by
+    intro j
+    rcases (sum_nonneg (fun ω _ => hp ω) :
+        (0 : ℝ) ≤ ∑ ω ∈ univ.filter (fun ω => cell ω = j), p ω).lt_or_eq with hpos | hzero
+    · exact h j hpos
+    · rw [← hzero, mul_zero]
+      apply le_antisymm
+      · calc ∑ ω ∈ (univ.filter (fun ω => cell ω = j)).filter (· ∈ E), p ω
+            ≤ ∑ ω ∈ univ.filter (fun ω => cell ω = j), p ω :=
+              sum_le_sum_of_subset_of_nonneg (filter_subset _ _) (fun ω _ _ => hp ω)
+          _ = 0 := hzero.symm
+      · exact sum_nonneg (fun ω _ => hp ω)
+  have hE : ∑ ω ∈ E, p ω = q * ∑ ω, p ω := by
+    rw [← sum_fiberwise E cell p, ← sum_fiberwise univ cell p, mul_sum]
+    refine sum_congr rfl (fun j _ => ?_)
+    rw [← key j]
+    congr 1
+    ext ω
+    simp [and_comm]
+  rw [hE]
+  field_simp
 ```
 :::

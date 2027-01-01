@@ -4522,6 +4522,8 @@ symbols:
         meaning: 'the transition density, as p(t, x, y)'
       - scope: C23/01-single-population
         meaning: 'the probability that the line of one individual has died out by time t'
+      - scope: C21/06-bayesian-games
+        meaning: 'the belief of the type t_i about the types of the others, as p(t_{-i} \mid t_i)'
   # D1 Discrete Mathematics, Chapter 8
   - latex: 'B_n'
     meaning: the Bell number, the number of partitions of an n-set
@@ -6913,6 +6915,8 @@ symbols:
         meaning: 'the Maslov index of a loop of symplectic maps or of Lagrangian subspaces, as \mu(L)'
       - scope: D13/09-geometric-lattices
         meaning: 'the value \mu(\hat{0}, x) of the Möbius function of a finite lattice, as \mu(x)'
+      - scope: C21/06-bayesian-games
+        meaning: 'the belief of the receiver about the type after the message m, as \mu(t \mid m)'
   - latex: '\omega(.)'
     meaning: the number of the distinct prime factors of n
     volume: T1
@@ -8160,6 +8164,8 @@ symbols:
         meaning: 'the edge expansion of $G$, as $h(G)$'
       - scope: D6
         meaning: 'the hook length of a cell c of a Young diagram, as h(c)'
+      - scope: C21/06-bayesian-games
+        meaning: 'the gain of investing against the threshold k, as h(x, k)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -8537,6 +8543,8 @@ symbols:
         meaning: 'the effect of the second next species in the May-Leonard system'
       - scope: C23/04-sir-model
         meaning: 'the rate of infection'
+      - scope: C21/06-bayesian-games
+        meaning: 'the bid function of a symmetric equilibrium of an auction'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -9388,6 +9396,8 @@ symbols:
         meaning: 'the set of the compact elements of a complete lattice L, as K(L)'
       - scope: G26/05-brunn-minkowski
         meaning: 'the section of a body K at the height s in a fixed direction u, as K(s)'
+      - scope: C21/06-bayesian-games
+        meaning: 'the event that player i knows E, and that everybody knows E, as K_i(E) and K(E)'
   - latex: 'B_{.}'
     meaning: the Bernoulli number with index k, as B_k
     concept: bernoulli-number
@@ -13216,6 +13226,8 @@ symbols:
         concept: duality-of-controllability
       - scope: C23/04-sir-model
         meaning: 'the matrix of the new infections'
+      - scope: C21/06-bayesian-games
+        meaning: 'the distribution function of one value in an auction'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -14025,6 +14037,8 @@ symbols:
         meaning: 'the symbol of Heaviside for the derivative d/dt'
       - scope: C23/04-sir-model
         meaning: 'the coverage of a vaccine'
+      - scope: C21/06-bayesian-games
+        meaning: 'the common prior on the profiles of types of a Bayesian game'
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -16969,6 +16983,8 @@ symbols:
         concept: pseudoholomorphic-curve
       - scope: G26/05-brunn-minkowski
         meaning: 'the outer Minkowski content of a compact set A, as \mathcal{M}(A)'
+      - scope: C21/06-bayesian-games
+        meaning: 'the class of the meet that contains \omega, as \mathcal{M}(\omega)'
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
@@ -26061,4 +26077,8 @@ symbols:
   - latex: '0^n'
     meaning: 'the string of n zeros'
     concept: end-of-line-problem
+    volume: C21
+  # C21 Game Theory, Chapter 6
+  - latex: 'Y_i'
+    meaning: 'the highest value of the bidders other than i'
     volume: C21
