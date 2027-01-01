@@ -40,7 +40,7 @@ The integral of $|\theta'|$ is the total angle through which the rod turns. The 
 
 ## A law that pushes too long
 
-Drop the factor $E$ and take $u = -k \theta' \cos \theta$ with $k > 0$. Then $E' = k (\theta' \cos \theta)^2 \ge 0$, so the energy never decreases. Suppose that $E(t_0) = 0$ at some time $t_0$ with $\theta'(t_0) \cos \theta(t_0) \ne 0$. Then $E'(t_0) > 0$, so $E(t) > 0$ for all $t > t_0$, because $E$ does not decrease. Rest at the top has $E = 0$. So after $t_0$ the solution never comes to the rest at the top, and it does not converge to it either: a limit would have $E = 0$, but $E(t) \ge E(t_0 + 1) > 0$ for $t \ge t_0 + 1$. The rod turns over and over. The law must stop pumping at the right level.
+Drop the factor $E$ and take $u = -k \theta' \cos \theta$ with $k > 0$. Then $E' = k (\theta' \cos \theta)^2 \ge 0$, so the energy never decreases. Suppose that $E(t_0) = 0$ at some time $t_0$ with $\theta'(t_0) \cos \theta(t_0) \ne 0$. Then $E'(t_0) > 0$, so $E(t) > 0$ for all $t > t_0$, because $E$ does not decrease. Rest at the top has $E = 0$. So after $t_0$ the solution never comes to the rest at the top. It does not converge to it either: a limit would have $E = 0$, but $E(t) \ge E(t_0 + 1) > 0$ for $t \ge t_0 + 1$. The rod turns over and over. The law must stop pumping at the right level.
 
 ## The questions of this chapter
 

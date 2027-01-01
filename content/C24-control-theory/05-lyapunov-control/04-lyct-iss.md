@@ -2,7 +2,7 @@
 title: Input-to-state stability
 ---
 
-The rod of Section 5.1 meets wind, and the motor makes errors. These enter the model as an input that nobody chooses. Compare two scalar systems. For $x' = -x + u$ the variation of constants gives $|x(t)| \le e^{-t} |x(0)| + \sup_{s \le t} |u(s)|$, so a small input gives a small state. For $x' = -x + xu$ the input $u = 2$ gives $x' = x$, and the state grows without bound. Both systems are globally asymptotically stable for $u = 0$. This section names the property that the first system has and the second lacks, and gives a Lyapunov test for it.
+The rod of Section 5.1 meets wind, and the motor makes errors. These enter the model as an input that nobody chooses. Compare two scalar systems. For $x' = -x + u$ with a continuous input $u$, the variation of constants gives $|x(t)| \le e^{-t} |x(0)| + \max_{0 \le s \le t} |u(s)|$, so a small input gives a small state. For $x' = -x + xu$ the input $u = 2$ gives $x' = x$, and the state grows without bound. Both systems are globally asymptotically stable for $u = 0$. This section names the property that the first system has and the second lacks, and gives a Lyapunov test for it.
 
 ## The definition
 
@@ -56,6 +56,8 @@ Then the system is input-to-state stable.
 
 Such a $V$ is an *ISS Lyapunov function*. Outside the ball of radius $\chi(|u|)$ the function $V$ decreases, whatever the input does.
 
+The proof has four steps. Along a solution, $v = V(x)$ is absolutely continuous, and it decreases at least at the rate $\alpha_3(v)$ while $v$ is above the level $\alpha_2(\chi(\lVert u \rVert_t))$. So once $v$ is at most a number $a$ that is not below this level, $v$ stays at most $a$. This keeps the solution in a compact set, so it exists for all time. Before $v$ reaches the level, @lem:lyct-comparison-ode bounds $v$. After that, $v$ does not pass the level again, and $\alpha_1^{-1}$ turns the two bounds into $\beta$ and $\gamma$.
+
 ::: proof
 Let $\alpha_1$ and $\alpha_2$ be as in @lem:lyct-sandwich, and let $\sigma$ be the function of @lem:lyct-comparison-ode for $\alpha_3 = \alpha \circ \alpha_2^{-1}$, which is of class $\mathcal{K}$. Fix $x^0$ and an admissible $u$, and let $x$ be the maximal solution with $x(0) = x^0$, on $[0, T)$. Put $v(t) = V(x(t))$.
 
@@ -72,7 +74,7 @@ $$ v'(t) \le -\alpha(|x(t)|) \le -\alpha_3(v(t)) \le 0 . $$ {#eq:lyct-iss-decrea
 $$ v(t_1) \le \sigma(\alpha_2(|x^0|), t_1) + \alpha_2(\chi(c)) , $$
 since $\sigma$ increases in its first argument and $v(0) \le \alpha_2(|x^0|)$. For a function $\rho$ of class $\mathcal{K}$ and $p, q \ge 0$ we have $\rho(p + q) \le \rho(2 \max(p, q)) \le \rho(2p) + \rho(2q)$. With $\rho = \alpha_1^{-1}$ and $|x(t_1)| \le \alpha_1^{-1}(v(t_1))$ this gives @eq:lyct-iss at $t = t_1$ with
 $$ \beta(r, t) = \alpha_1^{-1}\big( 2 \sigma(\alpha_2(r), t) \big) , \qquad \gamma(s) = \alpha_1^{-1}\big( 2 \alpha_2(\chi(s)) \big) . $$
-Here $\beta$ is of class $\mathcal{KL}$ and $\gamma$ is of class $\mathcal{K}$, since $\alpha_1^{-1}$ and $\alpha_2$ are of class $\mathcal{K}_\infty$. At $t = 0$ the bound reads $|x^0| \le \alpha_1^{-1}(2 \alpha_2(|x^0|))$, which holds since $\alpha_1(|x^0|) \le V(x^0) \le \alpha_2(|x^0|)$.
+Here $\beta$ is of class $\mathcal{KL}$ and $\gamma$ is of class $\mathcal{K}$, since $\alpha_1^{-1}$ and $\alpha_2$ are of class $\mathcal{K}_\infty$. At $t = 0$ the bound @eq:lyct-iss holds too, since $\beta(r, 0) \ge r$. Indeed, @lem:lyct-comparison-ode at $t = 0$ gives $\sigma(p, 0) \ge p$, and $\alpha_1(r) \le \alpha_2(r)$, so $\beta(r, 0) \ge \alpha_1^{-1}(\alpha_2(r)) \ge r$.
 :::
 
 ::: example ex:lyct-iss-cubic (A cubic decay with an input)
@@ -143,5 +145,4 @@ For $w(0) = w_0 > 2$ its solution is $w(t) = 2 w_0 / (w_0 - (w_0 - 2) e^{2t})$, 
 ::: check chk:lyct-iss
 1. Show from the variation of constants that $x' = -x + u$ satisfies @eq:lyct-iss with $\beta(r, t) = r e^{-t}$ and $\gamma(s) = s$.
 2. Find $\chi$ and $\alpha$ for $x' = -x - x^3 + xu$ with $V = \frac12 x^2$, and conclude that this system is input-to-state stable.
-3. Which hypothesis of @thm:lyct-cascade fails for @eq:lyap-basin-system?
 :::

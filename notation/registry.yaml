@@ -4436,6 +4436,9 @@ symbols:
     concept: golden-ratio
     volume: D1
     local:
+      - scope: C24/05-lyapunov-control
+        meaning: 'the function of two numbers in Sontag''s formula'
+        concept: control-lyapunov-function
       - scope: P7/04-optimal-tests
         meaning: a test, the chance phi(x) that a randomized test rejects at the data x
       - scope: C4/09-interior-point
@@ -26086,6 +26089,6 @@ symbols:
     concept: lyapunov-function
     volume: C24
   - latex: '\mathcal{KL}'
-    meaning: 'the class of the functions $\beta(r, t)$ of class $\mathcal{K}$ in $r$ that decrease to $0$ in $t$'
+    meaning: 'the class of the functions $\beta(r, t)$ of class $\mathcal{K}$ in $r$ that do not increase in $t$ and tend to $0$ as $t \to \infty$'
     concept: comparison-function
     volume: C24

@@ -10,7 +10,7 @@ It cannot slide sideways. Still it can reach each state. To move from $(0, 0, 0)
 
 For a set $A$ write $F(A) = \{ F(x) : x \in A \}$, and let $B_r$ be the open ball of radius $r$ about $0$.
 
-The proof of the theorem below uses Brouwer's fixed point theorem in the form of @thm:cmap-brouwer: each continuous map of the closed unit ball $\bar B$ of $\mathbb{R}^n$ into itself has a fixed point. Its proof for $n \ge 2$ is in the volume on algebraic topology, G5. Let $S = \{ y : |y| = 1 \}$ be the unit sphere. We need three facts about maps into $S$.
+The proof of the theorem below uses Brouwer's fixed point theorem, @thm:cmap-brouwer. It says that each continuous map of the closed unit ball $\bar B$ of $\mathbb{R}^n$ into itself has a fixed point. Its proof for $n \ge 2$ is in the volume on algebraic topology, G5. Let $S = \{ y : |y| = 1 \}$ be the unit sphere. We need three facts about maps into $S$.
 
 ::: lemma lem:lyct-no-retraction (Extensions of maps of the sphere) {lean="none: no Lean tie is planned"}
 1. No continuous map $R \colon \bar B \to S$ has $R(y) = y$ for all $y \in S$.
@@ -32,6 +32,8 @@ Let $W \subseteq \mathbb{R}^n$ be open with $0 \in W$, let $F \colon W \to \math
 
 In words: near an asymptotically stable equilibrium the field takes all small values. The condition is called **Brockett's condition**. For a system $x' = f(x, u)$ and a law $u = k(x)$, the closed-loop field is $F(x) = f(x, k(x))$. So a stabilizing law can exist only if $f$ maps each neighbourhood of $(0, 0)$ onto a neighbourhood of $0$, when $k$ is locally Lipschitz with $k(0) = 0$.
 
+The proof has four steps. First choose $r_0$ so that the solutions from $\bar B_{r_0}$ stay in $W$ and tend to $0$. Then $F$ has no zero on each sphere $S_r$, and the flow gives a homotopy without zeros from $F$ to a negative multiple of $x$ on $S_r$. If $F$ missed a small value $p$ on $\bar B_r$, then $F - p$, scaled to length $1$, and this homotopy would extend $y \mapsto -y$ from $S$ to $\bar B$. Part 3 of @lem:lyct-no-retraction says that no such extension exists.
+
 ::: proof
 *Choice of $r_0$.* Take $r_1 > 0$ with $\bar B_{r_1} \subseteq W$. By stability and attraction (@def:lyap-asymptotic) there is an $r_0 > 0$ such that each solution from $\bar B_{r_0}$ exists for all $t \ge 0$, stays in $B_{r_1}$ and tends to $0$. Fix $r \in (0, r_0]$, let $S_r$ be the sphere $|x| = r$, and let $\varphi_t$ be the flow, as in @def:exu-flow.
 
@@ -52,7 +54,7 @@ The first vector is not $0$, since $|F(ry)| \ge m > |p|$, and $H$ has no zero. A
 
 For $n = 1$ no topology is needed. The field has no zero on $0 < |x| \le r_0$. If $F(x) > 0$ for some $x \in (0, r_0]$, then $F > 0$ on $(0, r_0]$ by the intermediate value theorem, and the solution from $r_0 / 2$ moves away from $0$. So $F < 0$ on $(0, r_0]$ and, in the same way, $F > 0$ on $[-r_0, 0)$. Then the intermediate value theorem gives $F([-r, r]) \supseteq [F(r), F(-r)]$, an interval with $0$ inside.
 
-The theorem was stated by Brockett in 1983 [@brockett1983]. Sontag gives it as [@sontag1998, Theorem 22, p. 253], and he proves it with a homotopy as above [@sontag1998, Section 5.9, p. 255]. The condition is necessary and not sufficient. For $x_1' = u$, $x_2' = x_2$ the map $f(x, u) = (u, x_2)$ sends each neighbourhood of $(0, 0)$ onto a neighbourhood of $0$. But $x_2' = x_2$ does not feel the control, and no law stabilizes the origin.
+The theorem was stated by Brockett in 1983 [@brockett1983]. Sontag gives it for $C^1$ data as [@sontag1998, Theorem 22, p. 253], and he proves it with a homotopy, as above, and the degree of a map [@sontag1998, Section 5.9, pp. 254-255]. The condition is necessary and not sufficient. For $x_1' = u$, $x_2' = x_2$ the map $f(x, u) = (u, x_2)$ sends each neighbourhood of $(0, 0)$ onto a neighbourhood of $0$. But $x_2' = x_2$ does not feel the control, and no law stabilizes the origin.
 
 ## Systems without drift
 

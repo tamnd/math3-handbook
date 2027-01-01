@@ -26,7 +26,6 @@ title: Solutions
 ::: answer chk:lyct-iss
 1. The solution is $x(t) = e^{-t} x^0 + \int_0^t e^{-(t - s)} u(s) \, ds$. Since $|u(s)| \le \lVert u \rVert_t$ for almost every $s \le t$, the integral is at most $(1 - e^{-t}) \lVert u \rVert_t \le \lVert u \rVert_t$ in absolute value. So $|x(t)| \le e^{-t} |x^0| + \lVert u \rVert_t$.
 2. Here $\nabla V \cdot f = -x^2 - x^4 + x^2 u \le -x^2 - x^4 + x^2 |u|$. If $|x| \ge \sqrt{2 |u|}$, then $x^2 |u| \le \frac12 x^4$, and $\nabla V \cdot f \le -x^2 - \frac12 x^4$. So $\chi(s) = \sqrt{2s}$ and $\alpha(r) = r^2 + \frac12 r^4$ satisfy @eq:lyct-iss-lyapunov. The function $V$ is radially unbounded, so the system is input-to-state stable by @thm:lyct-iss.
-3. The first system $x' = -x + x^2 z$ is not input-to-state stable with the input $z$. The constant input $z = 1$ gives a solution that blows up.
 :::
 
 ::: answer chk:lyct-clf

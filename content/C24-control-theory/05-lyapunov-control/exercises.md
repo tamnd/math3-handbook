@@ -49,7 +49,7 @@ Part 4 of @thm:lyct-swing-up bounds the law by $(4/3)^{3/2} k$, after it drops t
 ::: exercise exr:lyct-square-brockett {level=2}
 Consider $x_1' = x_2^2$, $x_2' = u$ on $\mathbb{R}^2$.
 
-1. Show that the map $(x, u) \mapsto (x_2^2, u)$ does not send a neighbourhood of $(0, 0)$ onto a neighbourhood of $0$, and conclude from @thm:lyct-brockett that no locally Lipschitz law $k$ with $k(0) = 0$ makes the origin asymptotically stable.
+1. Show that the map $(x, u) \mapsto (x_2^2, u)$ does not send a neighbourhood of $(0, 0)$ onto a neighbourhood of $0$. Conclude from @thm:lyct-brockett that no locally Lipschitz law $k$ with $k(0) = 0$ makes the origin asymptotically stable.
 2. Show the stronger claim that no admissible control steers a start with $x_1(0) > 0$ to the origin, even in the limit $t \to \infty$.
 3. Is the linear part at the origin controllable?
 :::

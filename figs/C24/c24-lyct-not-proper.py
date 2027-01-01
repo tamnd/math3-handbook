@@ -65,8 +65,8 @@ OPEN_LO = [(x, -math.sqrt(1.2 - x * x / (1 + x * x))) for x in XS]
 PSI = [(x, 2 / (x - R2)) for x in np.linspace(R2 + 2 / 4.6, XR, 200)]
 
 ALT = ("Axes with x from -3 to 9 and y from -1.5 to 4.6. Three nested closed curves around the origin are the levels "
-       "V = 0.2, 0.5 and 0.8; the widest reaches x = 2 and -2. Two curves near y = 1 and y = -1 run across the whole "
-       "picture: the level V = 1.2. A dotted vertical line is x = sqrt 2. A dashed hyperbola falls from the top near "
+       "V = 0.2, 0.5 and 0.8; the widest reaches x = 2 and -2. Two curves, at heights about 1.1 and -1.1 "
+       "over x = 0 and about 0.46 and -0.46 near x = 9, run across the whole picture: the level V = 1.2. A dotted vertical line is x = sqrt 2. A dashed hyperbola falls from the top near "
        "x = 1.9 toward y = 0.3 at x = 9. A solid curve starts at the dot (2, 4) and runs to the right near y = 3.94, "
        "above the hyperbola.")
 

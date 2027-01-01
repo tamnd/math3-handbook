@@ -72,7 +72,7 @@ We show that the solution from $(2, 4)$ does not tend to $0$. Let $\psi = (x - \
 
 *No solution leaves $R$ across the curve $\psi = 2$.* Along a solution, $\psi' = x' y + (x - \sqrt 2) y'$. At a point with $x > \sqrt 2$ and $\psi = 2$ we have $y = 2 / (x - \sqrt 2)$. Insert this and multiply by $(x - \sqrt 2)^2 (1 + x^2)^2 > 0$. Then $\psi'$ has the sign of
 $$ 8 (1 + x^2)^2 - 12 x d - 2 x d^3 - 4 d^2 , \qquad d = x - \sqrt 2 . $$
-Since $0 < d < x$, the last three terms together are at most $12 x^2 + 2 x^4 + 4 x^2 = 2x^4 + 16 x^2$. This is less than $8 x^4 + 16 x^2 + 8 = 8(1 + x^2)^2$. So $\psi' > 0$ at each such point.
+Since $0 < d < x$, the three subtracted terms $12 x d + 2 x d^3 + 4 d^2$ together are at most $12 x^2 + 2 x^4 + 4 x^2 = 2x^4 + 16 x^2$. This is less than $8 x^4 + 16 x^2 + 8 = 8(1 + x^2)^2$. So $\psi' > 0$ at each such point.
 
 *The solution exists for all $t \ge 0$.* Since $V$ decreases, $y^2 \le V(2, 4) = 0.8 + 16 = 16.8$, so $|y| < 4.1$. Also $6|x| / (1 + x^2)^2 \le 3$, because $2|x| \le 1 + x^2$. So $|x'| \le 3 + 8.2$, and on each bounded time interval the solution stays in a compact set. By @thm:exu-blowup it exists for all $t \ge 0$.
 
@@ -103,6 +103,8 @@ $$ |\varphi_t(x)| \le \beta(|x|, t) $$ {#eq:lyct-kl}
 for all $x \in \mathbb{R}^n$ and all $t \ge 0$ of the maximal interval of $x$.
 :::
 
+The proof has four steps. First, the bound gives stability and attraction. Second, compactness and the continuity of the flow give, for each ball and each $\varepsilon$, one time after which all solutions from the ball are below $\varepsilon$. Third, the supremum $m(r, t)$ of the later values is a bound that need not be continuous. Fourth, averages in $t$ and in $r$ make it continuous, and the term $r e^{-t}$ makes it strictly increasing in $r$.
+
 ::: proof
 *The bound gives stability.* Let $\beta$ be given. Each solution is bounded by $\beta(|x|, 0)$ on its maximal interval, so it exists for all $t \ge 0$ by @thm:exu-blowup. It tends to $0$, since $\beta(|x|, t) \to 0$. For stability let $\varepsilon > 0$. Since $\beta(\cdot, 0)$ is continuous with $\beta(0, 0) = 0$, there is a $\delta > 0$ with $\beta(\delta, 0) < \varepsilon$. For $|x| < \delta$ we get $|\varphi_t(x)| \le \beta(|x|, t) \le \beta(|x|, 0) < \beta(\delta, 0) < \varepsilon$.
 
@@ -122,7 +124,7 @@ and $h(0, t) = 0$. Since $g$ does not decrease in $\sigma$, we get $g(r, t) \le 
 $$ |G(\varrho, t) - G(\varrho', t')| \le m(R, 0) |\varrho - \varrho'| + 2 R \, m(R, 0) |t - t'| , $$
 so $G$ is continuous. Hence $h(r, t) = (G(2r, t) - G(r, t)) / r$ is continuous for $r > 0$, and at $r = 0$ by the uniform bound.
 
-*The function $\beta$.* Put $\beta(r, t) = h(r, t) + r e^{-t}$. It is continuous, $\beta(0, t) = 0$, it is strictly increasing in $r$ because $h$ does not decrease in $r$ and $r e^{-t}$ increases, and for each $r$ it does not increase in $t$ and tends to $0$. So $\beta$ is of class $\mathcal{KL}$, and $|\varphi_t(x)| \le m(|x|, t) \le \beta(|x|, t)$.
+*The function $\beta$.* Put $\beta(r, t) = h(r, t) + r e^{-t}$. It is continuous, and $\beta(0, t) = 0$. It is strictly increasing in $r$, because $h$ does not decrease in $r$ and $r e^{-t}$ increases. For each $r$ it does not increase in $t$, and it tends to $0$. So $\beta$ is of class $\mathcal{KL}$, and $|\varphi_t(x)| \le m(|x|, t) \le \beta(|x|, t)$.
 :::
 
 The step "uniform attraction" is where compactness enters. Without it, starts near the edge of a large ball could need longer and longer times.
@@ -142,9 +144,9 @@ But the integral on the left is the difference of the values of $\int_0^t g$ at 
 :::
 
 ::: example ex:lyct-adaptive
-An unknown constant gain $\theta$ multiplies a known bounded continuous signal $w(t)$. A simple adaptive law leads to the error equations
-$$ e' = -e + \tilde\theta \, w(t) , \qquad \tilde\theta' = -e \, w(t) , $$
-where $e$ is the error of the output and $\tilde\theta$ is the error of the estimate of $\theta$. Let $V = \frac12 (e^2 + \tilde\theta^2)$. Then $V' = -e^2 + e \tilde\theta w - \tilde\theta e w = -e^2 \le 0$. So $V$ does not increase, $e$ and $\tilde\theta$ stay bounded, and the solution of this linear system exists for all $t \ge 0$. Also $\int_0^t e^2 = V(0) - V(t) \le V(0)$, so this integral has a finite limit. The function $g = e^2$ has the derivative $2e(-e + \tilde\theta w)$, which is bounded, so $g$ is uniformly continuous. By @lem:lyct-barbalat, $e(t) \to 0$. The error of the estimate need not tend to $0$: for $w = 0$ it stays constant.
+An unknown constant gain $\theta$ multiplies a known bounded continuous signal $\zeta(t)$. A simple adaptive law leads to the error equations
+$$ e' = -e + \tilde\theta \, \zeta(t) , \qquad \tilde\theta' = -e \, \zeta(t) , $$
+where $e$ is the error of the output and $\tilde\theta$ is the error of the estimate of $\theta$. Let $V = \frac12 (e^2 + \tilde\theta^2)$. Then $V' = -e^2 + e \tilde\theta \zeta - \tilde\theta e \zeta = -e^2 \le 0$. So $V$ does not increase, $e$ and $\tilde\theta$ stay bounded, and the solution of this linear system exists for all $t \ge 0$. Also $\int_0^t e^2 = V(0) - V(t) \le V(0)$, so this integral has a finite limit. The function $g = e^2$ has the derivative $2e(-e + \tilde\theta \zeta)$, which is bounded, so $g$ is uniformly continuous. By @lem:lyct-barbalat, $e(t) \to 0$. The error of the estimate need not tend to $0$: for $\zeta = 0$ it stays constant.
 :::
 
 The hypothesis of uniform continuity is needed. Let $g(t) = \sin(t^2)$. The substitution $u = t^2$ gives $\int_1^X \sin(t^2) \, dt = \int_1^{X^2} \sin u / (2 \sqrt u) \, du$, and an integration by parts gives
