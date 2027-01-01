@@ -1,7 +1,7 @@
 ---
 title: "Những điều đã biết"
 source: content/D15-randomized-algorithms/10-counting-and-sampling/08-cntg-known.md
-source_hash: "35a5b00e"
+source_hash: "f4b9b15e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Với một số bài toán, một phép đếm chính xác tốn thời gian đ
 
 ## Đếm gần đúng có thể khó
 
-Một sơ đồ xấp xỉ cũng trả lời câu hỏi quyết định, vì với $\varepsilon < 1$, một ước lượng nằm trong phạm vi thừa số $1 \pm \varepsilon$ của $f(x)$ bằng $0$ khi và chỉ khi $f(x) = 0$. Vậy giả sử câu hỏi "có phải $f(x) > 0$ không?" là NP-đầy đủ. Khi đó một sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ cho $f$ đặt NP vào BPP, là lớp các bài toán mà một thuật toán ngẫu nhiên hóa quyết định được trong thời gian đa thức với một sai số nhỏ ở cả hai phía. Khi đó một sự kiện đã biết của lý thuyết độ phức tạp cho RP $=$ NP [@jerrum2003, Fact 7.3]. Jerrum đưa ra lập luận này cho các chu trình Hamilton của một đồ thị, và ông phát biểu nó cho mọi bài toán như vậy trong Sự kiện 7.5 của sách. Ông cũng lưu ý rằng với các chu trình Hamilton, chiều ngược lại đúng, với một lập luận sâu hơn: nếu RP $=$ NP thì số chu trình Hamilton có một sơ đồ xấp xỉ [@jerrum2003, Remark 7.4]. Với các công thức ở dạng chuẩn hội, cùng lập luận đó áp dụng được, và @exr:cntg-cnf làm chi tiết bước đầu tiên của nó. Đây là lý do sơ đồ của Karp và Luby cần dạng chuẩn tuyển.
+Một sơ đồ xấp xỉ cũng trả lời câu hỏi quyết định, vì với $\varepsilon < 1$, một ước lượng nằm trong phạm vi thừa số $1 \pm \varepsilon$ của $f(x)$ bằng $0$ khi và chỉ khi $f(x) = 0$. Vậy giả sử câu hỏi "có phải $f(x) > 0$ không?" là NP-đầy đủ. Khi đó một sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ cho $f$ kéo theo NP nằm trong BPP, là lớp các bài toán mà một thuật toán ngẫu nhiên hóa quyết định được trong thời gian đa thức với một sai số nhỏ ở cả hai phía. Khi đó một sự kiện đã biết của lý thuyết độ phức tạp cho RP $=$ NP [@jerrum2003, Fact 7.3]. Jerrum đưa ra lập luận này cho các chu trình Hamilton của một đồ thị, và ông phát biểu nó cho mọi bài toán như vậy trong Sự kiện 7.5 của sách. Ông cũng lưu ý rằng với các chu trình Hamilton, chiều ngược lại đúng, với một lập luận sâu hơn: nếu RP $=$ NP thì số chu trình Hamilton có một sơ đồ xấp xỉ [@jerrum2003, Remark 7.4]. Với các công thức ở dạng chuẩn hội, cùng lập luận đó áp dụng được, và @exr:cntg-cnf làm chi tiết bước đầu tiên của nó. Đây là lý do sơ đồ của Karp và Luby cần dạng chuẩn tuyển.
 
 Câu hỏi quyết định không phải là trở ngại duy nhất. Mọi đồ thị đều có một tập độc lập, là tập rỗng, nên việc quyết định là tầm thường. Tuy vậy, số tập độc lập của một đồ thị không có sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ nào trừ khi RP $=$ NP [@jerrum2003, Proposition 7.7]. Với các đồ thị có bậc lớn nhất $4$, Luby và Vigoda đã đưa ra một sơ đồ [@jerrum2003, Theorem 7.9]. Với bậc lớn nhất $1188$, không có sơ đồ nào trừ khi RP $=$ NP [@jerrum2003, Proposition 7.11]. Vậy bậc của đồ thị có thể chuyển một bài toán từ dễ sang khó.
 
@@ -32,10 +32,10 @@ Hai bản thảo của OpenAI, cả hai đều đề ngày 24 tháng 9 năm 2026
 
 ## Tiếp theo là gì
 
-Sự tương đương để lại một câu hỏi cho mỗi bài toán: có một bộ lấy mẫu nhanh không? Với các cặp ghép, Chương 11 cho câu trả lời. Chương đó định nghĩa một xích Markov trên các cặp ghép của một đồ thị bất kỳ và chặn thời gian trộn của nó bằng các đường chính tắc. Phương pháp này gửi một đơn vị luồng giữa mỗi cặp trạng thái dọc theo các đường đi đã chọn và đếm tải trên mỗi bước chuyển. Cùng với @thm:cntg-jvv-counting và dãy các cạnh của @prop:cntg-matching-ratios, điều này cho một sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ cho số cặp ghép. Sau đó Chương 12 chuyển sang vĩnh thức của một ma trận có các phần tử không âm, tức là các cặp ghép hoàn hảo của một đồ thị hai phía, khi xích cần các trọng số.
+Sự tương đương để lại một câu hỏi cho mỗi bài toán: có một bộ lấy mẫu nhanh không? Với các cặp ghép, Chương 11 cho câu trả lời. Chương đó định nghĩa một xích Markov trên các cặp ghép của một đồ thị bất kỳ và chặn thời gian trộn của nó bằng các đường chính tắc. Phương pháp này gửi một đơn vị luồng giữa mỗi cặp trạng thái dọc theo các đường đi đã chọn và đếm tải trên mỗi bước chuyển. Cùng với @thm:cntg-jvv-counting và dãy các cạnh của @prop:cntg-matching-ratios, điều này cho một sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ cho số cặp ghép. Sau đó Chương 12 chuyển sang vĩnh thức của một ma trận có các phần tử không âm, tức là các cặp ghép hoàn hảo của một đồ thị hai phía, ở đó xích cần các trọng số.
 
 ::: check chk:cntg-known
 
 1. Vì sao một sơ đồ xấp xỉ cho số chu trình Hamilton quyết định được một đồ thị có chu trình Hamilton hay không?
-2. Diện tích của hình cầu đơn vị trong mặt phẳng là $\pi$, và hình vuông $[-1, 1]^2$ có diện tích $4$. Tỉ lệ nào của các điểm đều của hình vuông nằm trong hình cầu? Hãy so sánh nó với tỉ lệ với $n = 20$.
+2. Diện tích của hình tròn đơn vị là $\pi$, và hình vuông $[-1, 1]^2$ có diện tích $4$. Tỉ lệ nào của các điểm đều của hình vuông nằm trong hình tròn? Hãy so sánh nó với tỉ lệ với $n = 20$.
 :::

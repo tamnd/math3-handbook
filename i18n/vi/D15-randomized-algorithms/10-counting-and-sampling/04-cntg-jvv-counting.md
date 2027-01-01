@@ -1,7 +1,7 @@
 ---
 title: "Đếm từ việc lấy mẫu"
 source: content/D15-randomized-algorithms/10-counting-and-sampling/04-cntg-jvv-counting.md
-source_hash: "8faf9960"
+source_hash: "bd2d8a3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,12 +31,13 @@ Cho $0 < \varepsilon \le 1$, $\eta = \varepsilon/(6\ell)$ và $s = \lceil 1152 \
 $$
 (1 - \varepsilon)|A_0| \le |A_\ell| \, Y \le (1 + \varepsilon)|A_0|
     \quad \text{và} \quad
-    (1 - \varepsilon)|A_\ell| \le \frac{|A_0|}{Y} \le (1 + \varepsilon)|A_\ell|
+    (1 - \varepsilon)|A_\ell| \le \frac{|A_0|}{Y}
+    \le (1 + \varepsilon)|A_\ell|
 $$
 đều đúng. Trung vị của $2k + 1 \ge 8 \ln(1/\delta)$ lần chạy độc lập của một trong hai ước lượng là một ước lượng $(\varepsilon, \delta)$.
 :::
 
-Dạng thứ nhất đếm đầu nhỏ $A_0$ khi đã biết kích thước của đầu lớn, như với các cách tô màu trong @sec:cntg-colourings. Dạng thứ hai đếm đầu lớn, như với các cặp ghép, khi $A_0 = \mathcal{M}(G_0)$ có một phần tử.
+Dạng thứ nhất đếm đầu nhỏ $A_0$ khi đã biết kích thước của đầu lớn, như với các cách tô màu trong @sec:cntg-colourings. Dạng thứ hai đếm đầu lớn, như với các cặp ghép, ở đó $A_0 = \mathcal{M}(G_0)$ có một phần tử.
 
 ::: proof
 Chứng minh có ba bước. Thứ nhất, @lem:cntg-biased-ratios đặt mỗi trung bình $\mu_i$ trong phạm vi thừa số $1 \pm \varepsilon/(3\ell)$ của $\rho_i$. Thứ hai, @thm:cntg-product-estimator với độ chính xác $\varepsilon/6$ đặt $Y$ trong phạm vi thừa số $1 \pm \varepsilon/6$ của $\prod \mu_i$ với xác suất ít nhất là $\frac78$. Thứ ba, hai khoảng này nhân với nhau thành một khoảng cho $Y/P$, trong đó $P = |A_0|/|A_\ell|$, và khoảng này cho cả hai ước lượng.
@@ -49,7 +50,8 @@ $$
 và $\mu_i \ge \rho_i - \eta \ge \frac12 - \frac16 = \frac13$. Các mẫu là độc lập, nên $s X_i$ có phân phối nhị thức với các tham số $s$ và $\mu_i$, và các $X_i$ là độc lập. Khi đó $\mathbb{E} X_i = \mu_i$ và
 $$
 \operatorname{Var} X_i = \frac{\mu_i (1 - \mu_i)}{s}
-    = \frac{\mu_i^2}{s} \Big(\frac{1}{\mu_i} - 1\Big) \le \frac{2 \mu_i^2}{s} .
+    = \frac{\mu_i^2}{s} \Big(\frac{1}{\mu_i} - 1\Big)
+    \le \frac{2 \mu_i^2}{s} .
 $$
 Hãy áp dụng @thm:cntg-product-estimator với $c = 2$ và độ chính xác $\varepsilon/6$. Định lý cần $s \ge 16 \cdot 2 \cdot \ell/(\varepsilon/6)^2 = 1152 \ell/\varepsilon^2$, và điều này đúng. Vậy với xác suất ít nhất là $\frac78$,
 $$
@@ -78,7 +80,8 @@ $$
 $$
 Vì $\varepsilon \le 1$, vế phải không quá $1 + \varepsilon(\frac12 + \frac16 + \frac{1}{54}) = 1 + \frac{37}{54}\varepsilon$. Vậy trên biến cố @eq:cntg-good-event,
 $$
-1 - \frac{\varepsilon}{2} \le \frac{Y}{P} \le 1 + \frac{37}{54} \, \varepsilon .
+1 - \frac{\varepsilon}{2} \le \frac{Y}{P}
+    \le 1 + \frac{37}{54} \, \varepsilon .
 $$ {#eq:cntg-ratio-window}
 
 Khẳng định thứ nhất suy ra từ đây, vì $|A_\ell| \, Y = |A_0| \cdot Y/P$. Với khẳng định thứ hai, $|A_0|/Y = |A_\ell| \cdot P/Y$, và theo @eq:cntg-ratio-window, $Y > 0$ và

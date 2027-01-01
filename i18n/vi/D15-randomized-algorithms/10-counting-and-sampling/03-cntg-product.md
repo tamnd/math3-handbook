@@ -1,7 +1,7 @@
 ---
 title: "Tích của các ước lượng"
 source: content/D15-randomized-algorithms/10-counting-and-sampling/03-cntg-product.md
-source_hash: "e9c49269"
+source_hash: "6bf3c86c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,8 @@ $$
 Cho $Y = X_1 X_2 \cdots X_\ell$. Khi đó $\mathbb{E} Y = \mu_1 \cdots \mu_\ell$ và
 $$
 \frac{\operatorname{Var} Y}{(\mathbb{E} Y)^2}
-    = \prod_{i=1}^{\ell} \Big(1 + \frac{\operatorname{Var} X_i}{\mu_i^2}\Big) - 1
+    = \prod_{i=1}^{\ell}
+    \Big(1 + \frac{\operatorname{Var} X_i}{\mu_i^2}\Big) - 1
     \le \Big(1 + \frac{c}{s}\Big)^{\ell} - 1 .
 $$
 Nếu thêm vào đó $0 < \varepsilon \le 1$ và $s \ge 16 c \ell/\varepsilon^2$ thì $\operatorname{Var} Y/(\mathbb{E} Y)^2 \le \varepsilon^2/8$ và
@@ -37,7 +38,8 @@ Hãy chia cho $(\mathbb{E} Y)^2 = \prod \mu_i^2$ và trừ đi $1$. Vì $\operat
 
 Bây giờ cho $s \ge 16 c \ell/\varepsilon^2$. Vì $1 + t \le e^t$ với mọi số thực $t$,
 $$
-\Big(1 + \frac{c}{s}\Big)^{\ell} \le e^{c \ell/s} \le e^{\varepsilon^2/16} .
+\Big(1 + \frac{c}{s}\Big)^{\ell} \le e^{c \ell/s}
+    \le e^{\varepsilon^2/16} .
 $$
 Với $0 \le t \le 1$, ta có $t^j \le t^2$ với $j \ge 2$, nên
 $$
@@ -107,8 +109,8 @@ Hàm `Sample` của gói rút một cặp ghép đều chính xác của một �
 ::: example ex:cntg-path8 (Đường đi có tám đỉnh)
 Đường đi $P_n$ có $n$ đỉnh có $2, 3, 5, 8, 13, 21, 34$ cặp ghép với $n = 2, \dots, 8$, là các số Fibonacci (@exr:cntg-fibonacci). Hãy lấy các cạnh của $P_8$ theo thứ tự của chúng dọc theo đường đi. Khi đó $G_i$ là đường đi có $i$ cạnh và $i + 1$ đỉnh, cùng với các đỉnh cô lập, và các tỉ số là
 $$
-\rho_1, \dots, \rho_7 = \tfrac12, \tfrac23, \tfrac35, \tfrac58, \tfrac{8}{13},
-    \tfrac{13}{21}, \tfrac{21}{34} .
+\rho_1, \dots, \rho_7 = \tfrac12, \tfrac23, \tfrac35, \tfrac58,
+    \tfrac{8}{13}, \tfrac{13}{21}, \tfrac{21}{34} .
 $$
 Với $\varepsilon = \frac12$, $c = 1$ và $\ell = 7$, định lý đòi $s = \lceil 16 \cdot 7 \cdot 4 \rceil = 448$ mẫu cho mỗi tỉ số. Chương trình `TestNumbersPathVariance` tính phương sai tương đối chính xác $\prod (1 + (1 - \rho_i)/(s \rho_i)) - 1 \approx 0.01037$. Cận của định lý là $(1 + \frac{1}{448})^7 - 1 \approx 0.01573$, và $\varepsilon^2/8 = 0.03125$. @fig:cntg-variance cho thấy giá trị chính xác và cận như các hàm của $s$.
 
@@ -116,7 +118,7 @@ Chương trình `TestNumbersPathSimulation` chạy bộ ước lượng $10000$ 
 :::
 
 ::: figure fig:cntg-variance {fig=d15-cntg-variance width=0.85}
-Phương sai tương đối của bộ ước lượng tích cho $P_8$ theo số mẫu $s$ cho mỗi tỉ số, trên các trục lôgarit. Đường cong trên là cận $(1 + 1/s)^7 - 1$ của @thm:cntg-product-estimator, đường cong dưới là giá trị chính xác, và đường thẳng là $\varepsilon^2/8$ với $\varepsilon = \frac12$. Dấu đánh dấu nằm tại $s = 448$.
+Phương sai tương đối của bộ ước lượng tích cho $P_8$ theo số mẫu $s$ cho mỗi tỉ số, trên các trục lôgarit. Đường cong trên là cận $(1 + 1/s)^7 - 1$ của @thm:cntg-product-estimator, đường cong dưới là giá trị chính xác, và đường thẳng là $\varepsilon^2/8$ với $\varepsilon = \frac12$. Vạch đánh dấu nằm tại $s = 448$.
 :::
 
 ::: pitfall pit:cntg-reciprocal-bias (Nghịch đảo bị chệch)

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/D15-randomized-algorithms/10-counting-and-sampling/solutions.md
-source_hash: "ecb1cb9a"
+source_hash: "01a6a69a"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:cntg-jvv-sampling
 
-1. Hàm bao $\beta$ phụ thuộc vào $\hat C(x)$. Với một giá trị của $\hat C(x)$ cho mọi lần thử, các lần thử là độc lập và có cùng phân phối khi biết $\hat C$, và Bước 4 của chứng minh có thể tính tổng một cấp số nhân. Cũng vậy, chỉ một lần gọi tại gốc có thể là xấu, nên nó chỉ cộng thêm $\delta'$ vào sai số. Một lần gọi mới trong mỗi lần thử sẽ thay đổi $\beta$ từ lần thử này sang lần thử khác và sẽ cộng thêm $R\delta'$.
+1. Hàm bao $\beta$ phụ thuộc vào $\hat C(x)$. Với một giá trị của $\hat C(x)$ cho mọi lần thử, các lần thử là độc lập và có cùng phân phối khi biết $\hat C$, và Bước 4 của chứng minh có thể tính tổng một cấp số nhân. Ngoài ra, chỉ một lần gọi tại gốc có thể là xấu, nên nó chỉ cộng thêm $\delta'$ vào sai số. Một lần gọi mới trong mỗi lần thử sẽ thay đổi $\beta$ từ lần thử này sang lần thử khác và sẽ cộng thêm $R\delta'$.
 2. Theo tích thu gọn của @sec:cntg-jvv-sampling, $\tilde p = 1/N$ với mỗi nghiệm, trong đó $N = f(x)$. Cũng có $\hat C = N$, nên $\beta = 1/N$. Vậy $\min(1, \beta/\tilde p) = 1$: mỗi lần thử đi đến một nghiệm đều chấp nhận nghiệm đó.
 :::
 
@@ -71,7 +71,8 @@ Viết $a_n = |\mathcal{M}(P_n)|$. Khi đó $a_1 = 1$ và $a_2 = 2$. Với $n \g
 1. Các số đếm là $|\mathcal{M}(G_0)| = 1$, $|\mathcal{M}(G_1)| = 2$, $|\mathcal{M}(G_2)| = 3$ và $|\mathcal{M}(G_3)| = 5$. Vậy các tỉ số là $\frac12$, $\frac23$ và $\frac35$.
 2. Với các mẫu chính xác, $sX_i$ có phân phối nhị thức với các tham số $s$ và $\rho_i$, nên $\operatorname{Var} X_i/\rho_i^2 = (1 - \rho_i)/(s\rho_i)$. Với $s = 10$, các giá trị này là $\frac{1}{10}$, $\frac{1}{20}$ và $\frac{1}{15}$. Theo đẳng thức của @thm:cntg-product-estimator,
 $$
-\frac{\operatorname{Var} Y}{(\mathbb{E} Y)^2} = \frac{11}{10} \cdot \frac{21}{20} \cdot \frac{16}{15} - 1
+\frac{\operatorname{Var} Y}{(\mathbb{E} Y)^2}
+    = \frac{11}{10} \cdot \frac{21}{20} \cdot \frac{16}{15} - 1
     = \frac{154}{125} - 1 = \frac{29}{125} = 0.232 .
 $$
 Cận với $c = 1$ là $(1 + \frac{1}{10})^3 - 1 = \frac{331}{1000} = 0.331$.
@@ -84,7 +85,8 @@ Chúng ta có thể giả sử $f(x) > 0$, vì lôgarit phải tồn tại. Trê
 ::: solution exr:cntg-two-clauses
 Viết một phép gán dưới dạng $x_1 x_2 x_3$. Khi đó $S_1 = \{110, 111\}$ và $S_2 = \{011, 111\}$, nên $W = 4$. Hợp là $\{110, 111, 011\}$, có $3$ nghiệm, và $p = \frac34$. Với $\varepsilon = \frac12$ và $m = 2$, định lý lấy $N = \lceil 4 \cdot 2 \cdot 4 \rceil = 32$. Theo chứng minh của @thm:cntg-karp-luby,
 $$
-\frac{\operatorname{Var} Z}{|S|^2} = \frac{1 - p}{Np} = \frac{1/4}{32 \cdot 3/4} = \frac{1}{96} ,
+\frac{\operatorname{Var} Z}{|S|^2} = \frac{1 - p}{Np}
+    = \frac{1/4}{32 \cdot 3/4} = \frac{1}{96} ,
 $$
 thấp hơn nhiều so với cận $m/N = \frac{1}{16}$.
 :::
@@ -93,7 +95,9 @@ thấp hơn nhiều so với cận $m/N = \frac{1}{16}$.
 
 1. Với $0 \le t \le 1$ và $r \ge 2$, ta có $t^r \le t^2$. Vậy
 $$
-e^t = 1 + t + \sum_{r \ge 2} \frac{t^r}{r!} \le 1 + t + t^2 \sum_{r \ge 2} \frac{1}{r!} = 1 + t + (e - 2) t^2 .
+e^t = 1 + t + \sum_{r \ge 2} \frac{t^r}{r!}
+    \le 1 + t + t^2 \sum_{r \ge 2} \frac{1}{r!}
+    = 1 + t + (e - 2) t^2 .
 $$
 2. Theo đẳng thức của @thm:cntg-product-estimator, $\operatorname{Var} Y/(\mathbb{E} Y)^2 = (1 + c/s)^\ell - 1$. Bất đẳng thức Bernoulli cho $(1 + c/s)^\ell \ge 1 + c\ell/s = 1 + \varepsilon^2/16$.
 :::
@@ -109,7 +113,7 @@ $$
 
 1. Một nút là một đồ thị $H$. Nếu $H$ không có đỉnh nào thì nó là một lá có một tập độc lập, là $\emptyset$. Nếu không, cho $v$ là đỉnh nhỏ nhất của $H$. Các con của nó là $H - v$ và $H - v - N(v)$, trong đó $N(v)$ là tập các láng giềng của $v$. Một tập độc lập của $H - v$ đi đến chính nó, và một tập độc lập $J$ của $H - v - N(v)$ đi đến $J \cup \{v\}$. Mỗi tập độc lập của $H$ đến từ đúng một trong hai con này, tùy theo việc nó có chứa $v$ hay không. Độ sâu không quá $n$, và mỗi nút có nhiều nhất $2$ con.
 2. Cho $B$ là tập các tập độc lập của $H - e$ chứa cả $u$ lẫn $v$. Đây chính là các tập độc lập của $H - e$ không độc lập trong $H$, nên $|\mathcal{I}(H - e)| = |\mathcal{I}(H)| + |B|$. Với $J \in B$, tập $J \setminus \{v\}$ độc lập trong $H - e$ và không chứa $v$, nên nó độc lập trong $H$. Ánh xạ $J \mapsto J \setminus \{v\}$ là đơn ánh trên $B$, vì $J$ là ảnh của nó có thêm $v$. Vậy $|B| \le |\mathcal{I}(H)|$, và $|\mathcal{I}(H - e)| \le 2 |\mathcal{I}(H)|$.
-3. Với $P_3$: $8$, $6$ và $5$. Cạnh $12$ loại bỏ $2$ tập chứa $1$ và $2$, và cạnh $23$ loại bỏ $\{2, 3\}$. Với $C_4$, các kích thước là $16$, $12$, $10$, $8$ và $7$: đồ thị có các cạnh $12, 23$ có $5 \cdot 2 = 10$ tập, đường đi $P_4$ có $8$ tập, và cạnh cuối cùng loại bỏ $\{1, 4\}$. Chương trình `TestNumbersExercises` kiểm tra các số đếm của $P_3$ và $C_4$.
+3. Với $P_3$: $8$, $6$ và $5$. Cạnh $12$ loại bỏ $2$ tập chứa cả $1$ lẫn $2$, và cạnh $23$ loại bỏ $\{2, 3\}$. Với $C_4$, các kích thước là $16$, $12$, $10$, $8$ và $7$: đồ thị có các cạnh $12, 23$ có $5 \cdot 2 = 10$ tập, đường đi $P_4$ có $8$ tập, và cạnh cuối cùng loại bỏ $\{1, 4\}$. Chương trình `TestNumbersExercises` kiểm tra các số đếm của $P_3$ và $C_4$.
 4. Lấy $A_j = \mathcal{I}(G_{m-j})$ với $0 \le j \le m$. Các tập này lồng nhau, $|A_m| = 2^n$, và các tỉ số ít nhất là $\frac12$ theo phần 2. Một mẫu của $\mathcal{I}(G_{i-1})$ nằm trong $\mathcal{I}(G_i)$ nếu nó không chứa cả hai đầu mút của $e_i$. Dạng thứ nhất của @thm:cntg-jvv-counting, với dung sai $\varepsilon/(6m)$ và $s = \lceil 1152m/\varepsilon^2 \rceil$, cho $2^n X_1 \cdots X_m$ nằm trong phạm vi thừa số $1 \pm \varepsilon$ của $|\mathcal{I}(G)|$ với xác suất ít nhất là $\frac78$. Bộ lấy mẫu được dùng trên các đồ thị $G_{i-1}$, là các đầu vào của cùng bài toán.
 :::
 
@@ -117,12 +121,14 @@ $$
 
 1. Một con có $f(y_i) = 0$ có xác suất $0$, nên bước đi không bao giờ đến một lá không có nghiệm. Cho $\omega \in \Omega(x)$, và cho $x = y_0, \dots, y_t$ là đường đi đến lá cho $\omega$. Bước đi đi theo đường đi đó với xác suất
 $$
-\frac{f(y_1)}{f(y_0)} \cdots \frac{f(y_t)}{f(y_{t-1})} = \frac{f(y_t)}{f(x)} = \frac{1}{f(x)} .
+\frac{f(y_1)}{f(y_0)} \cdots \frac{f(y_t)}{f(y_{t-1})}
+    = \frac{f(y_t)}{f(x)} = \frac{1}{f(x)} .
 $$
 Các nghiệm khác nhau có các lá khác nhau, nên mỗi nghiệm có xác suất $1/f(x)$.
 2. Gốc $P_3$ có các con $P_3 - 1$, là đường đi $2, 3$ với các cặp ghép $\emptyset$ và $\{23\}$, và $P_3 - 1 - 2$, là đồ thị có một đỉnh $3$, với cặp ghép duy nhất cho $\{12\}$. Nút $P_3 - 1$ có hai con, mỗi con có một cặp ghép. Với các số đếm $2e^{-\eta}$ và $1$ tại gốc,
 $$
-\tilde p(\emptyset) = \tilde p(\{23\}) = \frac{e^{-\eta}}{2e^{-\eta} + 1} \approx 0.319168 , \qquad
+\tilde p(\emptyset) = \tilde p(\{23\})
+    = \frac{e^{-\eta}}{2e^{-\eta} + 1} \approx 0.319168 , \qquad
     \tilde p(\{12\}) = \frac{1}{2e^{-\eta} + 1} \approx 0.361664 .
 $$
 Nếu mọi lần thử đều chấp nhận thì đây là phân phối của đầu ra, và khoảng cách của nó đến phân phối đều là $0.361664 - \frac13 \approx 0.02833$.
@@ -145,9 +151,10 @@ Nếu mọi lần thử đều chấp nhận thì đây là phân phối của �
 ::: solution exr:cntg-boxes
 Cho $W = \mathrm{area}(R_1) + \dots + \mathrm{area}(R_n)$, và cho $A$ là diện tích của hợp, với $W > 0$. Một lần thử rút $j$ với xác suất $\mathrm{area}(R_j)/W$ và một điểm $a$ có phân phối đều trên $R_j$, và nó ghi nhận một lần trúng nếu $a \notin R_i$ với mọi $i < j$. Đầu ra là $Z = WH/N$.
 
-Cặp $(j, a)$ có mật độ $1/W$ trên hợp rời của các $R_j$. Gọi $(j, a)$ là **đầu tiên** nếu $j$ là chỉ số nhỏ nhất với $a \in R_j$. Với mỗi điểm $a$ của hợp có đúng một cặp đầu tiên, nên các cặp đầu tiên có tổng diện tích $A$, và một lần trúng có xác suất $p = A/W$. Số hình chữ nhật chứa một điểm không quá $n$, và tích phân của số này trên hợp là $W$, nên $W \le nA$ và $p \ge 1/n$. Số lần trúng $H$ có phân phối nhị thức với các tham số $N$ và $p$. Vậy $\mathbb{E} Z = Wp = A$ và
+Cặp $(j, a)$ có mật độ $1/W$ trên hợp rời của các $R_j$. Gọi $(j, a)$ là đầu tiên nếu $j$ là chỉ số nhỏ nhất với $a \in R_j$. Với mỗi điểm $a$ của hợp có đúng một cặp đầu tiên, nên các cặp đầu tiên có tổng diện tích $A$, và một lần trúng có xác suất $p = A/W$. Số hình chữ nhật chứa một điểm không quá $n$, và tích phân của số này trên hợp là $W$, nên $W \le nA$ và $p \ge 1/n$. Số lần trúng $H$ có phân phối nhị thức với các tham số $N$ và $p$. Vậy $\mathbb{E} Z = Wp = A$ và
 $$
-\frac{\operatorname{Var} Z}{A^2} = \frac{1 - p}{Np} \le \frac{n}{N} \le \frac{\varepsilon^2}{4} .
+\frac{\operatorname{Var} Z}{A^2} = \frac{1 - p}{Np}
+    \le \frac{n}{N} \le \frac{\varepsilon^2}{4} .
 $$
 Bất đẳng thức Chebyshev (@thm:chebyshev-inequality) cho $\mathbb{P}(|Z - A| \ge \varepsilon A) \le \frac14$. Một lần thử tìm $j$ từ các tổng dồn của các diện tích trong thời gian $O(\log n)$, rút hai tọa độ có phân phối đều, và kiểm tra nhiều nhất $n - 1$ hình chữ nhật, nên nó tốn thời gian $O(n)$.
 :::
@@ -179,7 +186,8 @@ Bất đẳng thức Chebyshev (@thm:chebyshev-inequality) cho $\mathbb{P}(|Z - 
 2. Cho $x \in K_i$. Điểm $x/\sqrt2 = \frac{1}{\sqrt2} x + (1 - \frac{1}{\sqrt2}) \cdot 0$ nằm trên đoạn thẳng từ $0$ đến $x$, nên nó nằm trong $K$, vì $K$ lồi và $0 \in K$. Cũng có $|x/\sqrt2| \le 2^{i/2}/\sqrt2 = 2^{(i-1)/2}$. Vậy $x/\sqrt2 \in K_{i-1}$, tức là $x \in \sqrt2 \, K_{i-1}$. Phép co giãn với hệ số $\sqrt2$ nhân diện tích với $2$, nên $\mathrm{area}(K_i) \le 2 \, \mathrm{area}(K_{i-1})$.
 3. Các tập lồng nhau, $K_0 \subseteq \dots \subseteq K_k$, nên
 $$
-\mathrm{area}(K) = \pi \prod_{i=1}^{k} \frac{\mathrm{area}(K_i)}{\mathrm{area}(K_{i-1})} ,
+\mathrm{area}(K) = \pi \prod_{i=1}^{k}
+    \frac{\mathrm{area}(K_i)}{\mathrm{area}(K_{i-1})} ,
 $$
 với mỗi thừa số nằm giữa $1$ và $2$ theo phần 2.
 4. Trong @lem:cntg-biased-ratios, hãy lấy $u$ là phân phối đều trên $K_i$, tức là diện tích chia cho $\mathrm{area}(K_i)$, và $B = K_{i-1}$. Chứng minh chỉ dùng $|\nu(B) - u(B)| \le \eta$ và $\rho \ge \frac12$, và cả hai đều đúng. Trong @thm:cntg-jvv-counting, với $A_i = K_i$ và $\ell = k$, tỉ lệ $X_i$ của $s$ mẫu độc lập của $K_i$ nằm trong $K_{i-1}$ lại là một tỉ lệ có phân phối nhị thức, và tích thu gọn là $\mathrm{area}(K_0)/\mathrm{area}(K_k) = \pi/\mathrm{area}(K)$. Tính hữu hạn không được dùng ở đâu cả. Vậy dạng thứ hai cho $\pi/Y$ nằm trong phạm vi thừa số $1 \pm \varepsilon$ của $\mathrm{area}(K)$ với xác suất ít nhất là $\frac78$.

@@ -1,7 +1,7 @@
 ---
 title: "Đếm các cách tô màu"
 source: content/D15-randomized-algorithms/10-counting-and-sampling/07-cntg-colourings.md
-source_hash: "783ec6f7"
+source_hash: "c7f0eb75"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,8 @@ Cho $G = (V, E)$ có $n$ đỉnh và $m \ge 1$ cạnh $e_1, \dots, e_m$ theo m�
 ::: proposition prop:cntg-colouring-ratios (Các tỉ số cho các cách tô màu) {lean="none: planned for Math3/D15/Ch10Counting.lean"}
 Cho $H$ là một đồ thị có bậc lớn nhất không quá $\Delta$, cho $q \ge \Delta + 1$, và cho $e = uv$ là một cạnh của $H$. Khi đó
 $$
-\frac{|\Omega_q(H)|}{|\Omega_q(H - e)|} \ge \frac{q - \Delta}{q - \Delta + 1} \ge \frac12 .
+\frac{|\Omega_q(H)|}{|\Omega_q(H - e)|}
+    \ge \frac{q - \Delta}{q - \Delta + 1} \ge \frac12 .
 $$
 :::
 
@@ -50,11 +51,13 @@ Cho $G$ có $n$ đỉnh, $m \ge 1$ cạnh và bậc lớn nhất $\Delta$, và c
 $$
 \eta = \frac{\varepsilon}{6m} , \qquad
     s = \Big\lceil \frac{1152 \, m}{\varepsilon^2} \Big\rceil , \qquad
-    T = \Big\lceil \frac{q - \Delta}{q - 2\Delta} \, n \Big(\ln n + \ln \frac1\eta\Big) \Big\rceil .
+    T = \Big\lceil \frac{q - \Delta}{q - 2\Delta} \, n
+    \Big(\ln n + \ln \frac1\eta\Big) \Big\rceil .
 $$
 Với mỗi $i = 1, \dots, m$, hãy rút $s$ mẫu của $\Omega_q(G_{i-1})$, với các bit ngẫu nhiên mới cho mỗi mẫu. Với $i = 1$, một mẫu là một ánh xạ đều $V \to [q]$. Với $i \ge 2$, nó là trạng thái của động lực học Glauber trên $\Omega_q(G_{i-1})$ sau $T$ bước từ một cách tô màu tham lam của $G_{i-1}$. Cho $X_i$ là tỉ lệ các mẫu cho $i$ đúng trên cạnh $e_i$. Khi đó với xác suất ít nhất là $\frac78$,
 $$
-(1 - \varepsilon) |\Omega_q(G)| \le q^n X_1 \cdots X_m \le (1 + \varepsilon) |\Omega_q(G)| .
+(1 - \varepsilon) |\Omega_q(G)| \le q^n X_1 \cdots X_m
+    \le (1 + \varepsilon) |\Omega_q(G)| .
 $$
 Trung vị của $2k + 1 \ge 8 \ln(1/\delta)$ lần chạy độc lập là một ước lượng $(\varepsilon, \delta)$. Một lần chạy thực hiện nhiều nhất $msT$ bước của xích. Vì $(q - \Delta)/(q - 2\Delta) \le \Delta + 1 \le n$, số này là $O(m^2 n^2 \varepsilon^{-2} \ln(nm/\varepsilon))$ bước, và là $O(m^2 n \varepsilon^{-2} \ln(nm/\varepsilon))$ bước với $\Delta$ cố định. Mỗi bước tốn thời gian $O(q)$. Vậy với $q$ không quá một đa thức theo $n$, trung vị là một sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ (@def:cntg-fpras).
 :::
@@ -70,11 +73,12 @@ $$
 
 *Ước lượng.* Viết $X'_j = X_{m-j+1}$, là tỉ lệ các mẫu cho $A_j$ nằm trong $A_{j-1}$. Cả $ms$ mẫu dùng các bit độc lập. Vậy @thm:cntg-jvv-counting với $\ell = m$ áp dụng được, và dạng thứ nhất của nó nói rằng với xác suất ít nhất là $\frac78$,
 $$
-(1 - \varepsilon)|A_0| \le |A_m| \, X'_1 \cdots X'_m \le (1 + \varepsilon)|A_0| .
+(1 - \varepsilon)|A_0| \le |A_m| \, X'_1 \cdots X'_m
+    \le (1 + \varepsilon)|A_0| .
 $$
 Ở đây $|A_m| \, X'_1 \cdots X'_m = q^n X_1 \cdots X_m$ và $|A_0| = |\Omega_q(G)|$. Khẳng định về trung vị là câu cuối cùng của cùng định lý đó.
 
-*Thời gian.* Có $m$ giá trị của $i$ và $s$ mẫu cho mỗi giá trị, và mỗi mẫu tốn nhiều nhất $T$ bước. Một bước chọn một đỉnh, đọc các màu của nhiều nhất $\Delta$ láng giềng của nó và chọn một trong nhiều nhất $q$ màu, trong thời gian $O(q)$, vì $\Delta < q$. Các cách tô màu tham lam và các phép kiểm tra trên $e_i$ tốn thêm thời gian $O(mn + ms)$. Với $s = O(m/\varepsilon^2)$ và $T = O(n \ln(nm/\varepsilon))$ khi $q$ và $\Delta$ cố định, cận suy ra từ đây. Nó là một đa thức theo $n$, $m$ và $1/\varepsilon$, và trung vị nhân nó với $O(\ln(1/\delta))$.
+*Thời gian.* Có $m$ giá trị của $i$ và $s$ mẫu cho mỗi giá trị, và mỗi mẫu tốn nhiều nhất $T$ bước. Một bước chọn một đỉnh, đọc các màu của nhiều nhất $\Delta$ láng giềng của nó và chọn một trong nhiều nhất $q$ màu, trong thời gian $O(q)$, vì $\Delta < q$. Các cách tô màu tham lam và các phép kiểm tra trên $e_i$ tốn thêm thời gian $O(mn + ms)$. Với $s = O(m/\varepsilon^2)$ và $T = O(n \ln(nm/\varepsilon))$ khi $\Delta$ cố định, vì $(q - \Delta)/(q - 2\Delta) \le \Delta + 1$, cận suy ra từ đây. Nó là một đa thức theo $n$, $m$ và $1/\varepsilon$, và trung vị nhân nó với $O(\ln(1/\delta))$.
 :::
 
 Với các đồ thị liên thông và với $\Delta$ và $q$ cố định, Jerrum chứng minh cùng bậc đó: một thời gian chạy không quá $c \, n m^2 \varepsilon^{-2} \max\{\ln(m/\varepsilon), 1\}$ với một hằng số $c$ khi $q \ge 2\Delta + 1$ [@jerrum2003, Corollary 4.6]. Một đồ thị liên thông có $n \le m + 1$, nên ở đó $\ln(nm/\varepsilon) = O(\ln(m/\varepsilon))$.
@@ -134,7 +138,7 @@ $$
 T = \Big\lceil \frac{3}{1} \cdot 6 \cdot (\ln 6 + \ln 72) \Big\rceil
     = \lceil 18 \ln 432 \rceil = \lceil 109.23 \rceil = 110 .
 $$
-Chương trình `TestNumbersColourings` chạy bộ ước lượng $10$ lần với bộ sinh `rand.NewPCG(2026, 80)`. Trung bình của $10$ ước lượng là $4096.7$, với khoảng tin cậy $95\%$ của xấp xỉ chuẩn là $4096.7 \pm 16.3$, và sai số tương đối lớn nhất là $0.0115$. Định lý hứa hẹn sai số $\frac12$ với xác suất $\frac78$. Các hằng số của chứng minh là rộng rãi, cả về $s$ lẫn về $T$: Chương 9 đã tìm được $t_{\mathrm{mix}}(\frac14) = 17$ cho xích này (@ex:mcmc-c6-five).
+Chương trình `TestNumbersColourings` chạy bộ ước lượng $10$ lần với bộ sinh `rand.NewPCG(2026, 80)`. Trung bình của $10$ ước lượng là $4096.7$, với khoảng tin cậy $95\%$ của xấp xỉ chuẩn là $4096.7 \pm 16.3$, và sai số tương đối lớn nhất là $0.0115$. Định lý hứa hẹn sai số $\frac12$ với xác suất $\frac78$. Các hằng số của chứng minh rất dư dả, cả về $s$ lẫn về $T$: Chương 9 đã tìm được $t_{\mathrm{mix}}(\frac14) = 17$ cho xích này (@ex:mcmc-c6-five).
 :::
 
 ::: pitfall pit:cntg-colouring-degree (Bậc của các đồ thị con)

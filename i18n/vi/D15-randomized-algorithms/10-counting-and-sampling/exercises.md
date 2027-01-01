@@ -33,7 +33,7 @@ Lấy công thức $(x_1 \wedge x_2) \vee (x_2 \wedge x_3)$ theo các biến $x_
 Chứng minh của @thm:cntg-product-estimator dùng $e^t \le 1 + t + (e - 2) t^2$ với $0 \le t \le 1$.
 
 1. Hãy chứng minh bất đẳng thức này từ chuỗi của $e^t$.
-2. Hãy chỉ ra rằng cận $\varepsilon^2/8$ của định lý lớn gấp nhiều nhất là hai lần: nếu $\operatorname{Var} X_i = c\mu_i^2/s$ với mọi $i$ và $s = 16 c\ell/\varepsilon^2$ thì $\operatorname{Var} Y/(\mathbb{E} Y)^2 \ge \varepsilon^2/16$.
+2. Hãy chỉ ra rằng cận $\varepsilon^2/8$ của định lý lớn hơn giá trị thật nhiều nhất là hai lần: nếu $\operatorname{Var} X_i = c\mu_i^2/s$ với mọi $i$ và $s = 16 c\ell/\varepsilon^2$ thì $\operatorname{Var} Y/(\mathbb{E} Y)^2 \ge \varepsilon^2/16$.
 :::
 
 ::: exercise exr:cntg-plain-monte-carlo {level=2}
@@ -113,7 +113,7 @@ Cho $K$ là một tập lồi trong mặt phẳng với $B(0, 1) \subseteq K \su
 :::
 
 ::: exercise exr:cntg-lean-median {level=2 lean=true}
-Mẹo trung vị dựa trên một sự kiện về thứ tự. Cho $z_0, \dots, z_{2k}$ là các số thực, và cho $m$ là một trung vị: ít nhất $k + 1$ số $z_j$ không quá $m$, và ít nhất $k + 1$ số $z_j$ ít nhất là $m$. Nếu ít nhất $k + 1$ số $z_j$ nằm trong khoảng $[a, b]$ thì $m \in [a, b]$. Hãy chứng minh điều này trên giấy, và sau đó trong Lean.
+Mẹo trung vị dựa trên một sự kiện về thứ tự. Cho $z_0, \dots, z_{2k}$ là các số thực, và cho $m$ là một trung vị: ít nhất $k + 1$ số $z_j$ không quá $m$, và ít nhất $k + 1$ số $z_j$ không nhỏ hơn $m$. Nếu ít nhất $k + 1$ số $z_j$ nằm trong khoảng $[a, b]$ thì $m \in [a, b]$. Hãy chứng minh điều này trên giấy, và sau đó trong Lean.
 
 ```lean
 import Mathlib

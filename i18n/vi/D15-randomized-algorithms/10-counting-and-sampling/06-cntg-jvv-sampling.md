@@ -1,7 +1,7 @@
 ---
 title: "Lấy mẫu từ việc đếm"
 source: content/D15-randomized-algorithms/10-counting-and-sampling/06-cntg-jvv-sampling.md
-source_hash: "349208f2"
+source_hash: "e6b77fa0"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Số $\tilde p$ là xác suất ước lượng của đường đi. Lần thử
 
 Chứng minh có bốn bước.
 
-1. Một lần gọi nằm trong phạm vi thừa số $e^{\pm \eta}$ của giá trị thật, trừ khi với xác suất $\delta'$.
+1. Một lần gọi nằm trong phạm vi thừa số $e^{\pm \eta}$ của giá trị thật, ngoại trừ với xác suất không quá $\delta'$.
 2. Nếu mọi lần gọi trên đường đi đến $\omega$ đều tốt thì lần thử cho ra $\omega$ với xác suất đúng bằng $\beta$.
 3. Vậy một lần thử cho ra mỗi nghiệm với gần như cùng một xác suất, và nó thành công với xác suất ít nhất là $1/(2e)$.
 4. $R$ lần thử và các biến cố xấu cộng thêm nhiều nhất là $\delta$ vào khoảng cách đến phân phối đều.
@@ -59,7 +59,7 @@ $$
 (1 - \gamma) \beta \le q_\omega \le \beta .
 $$ {#eq:cntg-trial-law}
 
-*Bước 3.* Một lần thử chỉ cho ra các nghiệm của $x$, vì nó thất bại tại một lá không có nghiệm. Cho $a = \sum_\omega q_\omega$ là xác suất để một lần thử thành công. Theo @eq:cntg-trial-law, $(1 - \gamma) N\beta \le a \le N\beta$. Cũng vậy, $\hat C \le e^{\eta} N$ cho $N\beta \ge e^{-(2d + 2)\eta} = e^{-1}$. Ta có $\gamma = dk\delta' < \delta/3 < \frac12$, nên $a \ge 1/(2e)$.
+*Bước 3.* Một lần thử chỉ cho ra các nghiệm của $x$, vì nó thất bại tại một lá không có nghiệm. Cho $a = \sum_\omega q_\omega$ là xác suất để một lần thử thành công. Theo @eq:cntg-trial-law, $(1 - \gamma) N\beta \le a \le N\beta$. Ngoài ra, $\hat C \le e^{\eta} N$ cho $N\beta \ge e^{-(2d + 2)\eta} = e^{-1}$. Ta có $\gamma = dk\delta' < \delta/3 < \frac12$, nên $a \ge 1/(2e)$.
 
 *Bước 4.* Cho $\lambda(\omega) = q_\omega/a$, là phân phối của đầu ra của một lần thử thành công, và cho $u$ là phân phối đều trên $\Omega(x)$. Theo @eq:cntg-trial-law, $\lambda(\omega) \ge (1 - \gamma)\beta/(N\beta) = (1 - \gamma)/N$. Với một tập nghiệm $C$, $u(C) - \lambda(C) \le |C| \gamma/N \le \gamma$. Cùng cận đó cho phần bù của $C$ cho $\lambda(C) - u(C) \le \gamma$, vì cả hai phân phối có tổng khối lượng $1$ trên $\Omega(x)$. Vậy $d_{TV}(\lambda, u) \le \gamma$. Đầu ra của thuật toán là $\omega$ với xác suất
 $$

@@ -1,7 +1,7 @@
 ---
 title: "Sơ đồ của Karp và Luby"
 source: content/D15-randomized-algorithms/10-counting-and-sampling/05-cntg-karp-luby.md
-source_hash: "5be62218"
+source_hash: "eeb31d68"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Cho $U$ là tập các cặp $(j, a)$ với $1 \le j \le m$ và $a \in S_j$. Nó
 $$
 \frac{|S_j|}{W} \cdot \frac{1}{|S_j|} = \frac{1}{W} ,
 $$
-nên nó rút một phần tử đều của $U$. Gọi $(j, a)$ là **đầu tiên** nếu $j$ là chỉ số nhỏ nhất với $a \in S_j$. Mỗi $a \in S$ có đúng một cặp đầu tiên, và lần thử ghi nhận một lần trúng khi và chỉ khi nó rút được một cặp đầu tiên. Vậy có $|S|$ cặp đầu tiên, và $p = |S|/W$. Mỗi $a \in S$ nằm trong nhiều nhất $m$ tập, nên $W \le m|S|$ và $p \ge 1/m$.
+nên nó rút một phần tử đều của $U$. Gọi $(j, a)$ là *đầu tiên* nếu $j$ là chỉ số nhỏ nhất với $a \in S_j$. Mỗi $a \in S$ có đúng một cặp đầu tiên, và lần thử ghi nhận một lần trúng khi và chỉ khi nó rút được một cặp đầu tiên. Vậy có $|S|$ cặp đầu tiên, và $p = |S|/W$. Mỗi $a \in S$ nằm trong nhiều nhất $m$ tập, nên $W \le m|S|$ và $p \ge 1/m$.
 
 Các lần thử là độc lập, nên $H$ có phân phối nhị thức với các tham số $N$ và $p$. Do đó $\mathbb{E} Z = W p = |S|$ và
 $$
@@ -90,7 +90,7 @@ Với $\varepsilon = \frac14$ và $\delta = \frac{1}{20}$, định lý đòi $N 
 $16$ phép gán của $x_1, \dots, x_4$ cho công thức của @ex:cntg-kl-three, dưới dạng các ô của một hình vuông: hàng cho $x_1 x_2$ và cột cho $x_3 x_4$. Ba tập $S_1$, $S_2$ và $S_3$ được vẽ viền, và mỗi nghiệm trong $9$ nghiệm mang chỉ số của mệnh đề hội đầu tiên của nó. $3$ cặp không phải là đầu tiên nằm trong $S_3$.
 :::
 
-Chương trình `TestNumbersKarpLubyRandom` rút $1000$ công thức ngẫu nhiên có từ $4$ đến $12$ biến và từ $1$ đến $8$ mệnh đề hội, mỗi mệnh đề có từ $1$ đến $4$ literal, với bộ sinh `rand.NewPCG(2026, 51)`. Nó so sánh bộ ước lượng trung vị với $\varepsilon = \frac14$ và $\delta = \frac{1}{20}$ với số đếm chính xác. Không ước lượng nào trong $1000$ ước lượng có sai số tương đối lớn hơn $\frac14$, và sai số tương đối lớn nhất là $0.0500$. Định lý cho phép khoảng $50$ lần thất bại. Ở đây, bất đẳng thức Chebyshev và mẹo trung vị còn xa mới chặt.
+Chương trình `TestNumbersKarpLubyRandom` rút $1000$ công thức ngẫu nhiên có từ $4$ đến $12$ biến và từ $1$ đến $8$ mệnh đề hội, mỗi mệnh đề có từ $1$ đến $4$ literal, với bộ sinh `rand.NewPCG(2026, 51)`. Nó so sánh bộ ước lượng trung vị với $\varepsilon = \frac14$ và $\delta = \frac{1}{20}$ với số đếm chính xác. Không ước lượng nào trong $1000$ ước lượng có sai số tương đối lớn hơn $\frac14$, và sai số tương đối lớn nhất là $0.0500$. Định lý cho phép khoảng $50$ lần thất bại. Ở đây, bất đẳng thức Chebyshev và mẹo trung vị cho các cận còn rất xa mới chặt.
 
 ::: remark rem:cntg-fair-coins (Chỉ dùng đồng xu cân đối)
 Để rút $j$ với xác suất $|S_j|/W$, một chương trình rút một số nguyên đều $z$ trong $[0, W)$ và tìm $j$ bằng các tổng dồn của các kích thước. Một máy chỉ có các đồng xu cân đối có thể rút $b = \lceil \log_2 W \rceil$ bit, và do đó rút một $z$ đều trong $[0, 2^b)$. Nếu $z \ge W$, hãy tính lần thử đó là một lần trượt. Khi đó một lần trúng có xác suất $|S|/2^b \ge |S|/(2W) \ge 1/(2m)$, ước lượng là $2^b H/N$, và gấp đôi số lần thử là đủ. D14 Chương 7 chứng minh sơ đồ ở dạng này.
