@@ -902,6 +902,9 @@ symbols:
         meaning: 'the coefficients of the two solutions at 1 in F, as C_1 and C_2'
       - scope: N24/09-wiener-hopf
         meaning: 'the convolution operator u - k * u on the whole line with the symbol \sigma, as C_\sigma'
+      - scope: G10/02-fibrations
+        meaning: 'the mapping cone of a based map f, as C_f'
+        concept: mapping-cone
   - latex: '\operatorname{adj} .'
     meaning: the adjugate of a square matrix, the transpose of the matrix of its cofactors
     concept: adjugate
@@ -1017,6 +1020,8 @@ symbols:
         meaning: 'the group of the elations with a given axis and the centre C together with 1, as E_C'
       - scope: G25/04-projective-fundamental-theorem
         meaning: 'the matrix with 1 in the place (i, j) and 0 elsewhere, as E_ij'
+      - scope: G10/02-fibrations
+        meaning: 'the space of the pairs (a, \gamma) with \gamma(0) = f(a) for a map f, as E_f, and the principal fibration induced by a map \varphi, as E_\varphi'
   - latex: '\operatorname{diag}(.)'
     meaning: the diagonal matrix with the listed diagonal entries
     concept: diagonalizable
@@ -5410,6 +5415,8 @@ symbols:
         concept: demailly-approximation
       - scope: D9/08-sharp-thresholds
         meaning: 'the product of the normalised biased bits (x_i - p)/sigma over i in S, as \varphi_S'
+      - scope: G10/02-fibrations
+        meaning: 'the restriction of a map \varphi of fibrations to the fibres, as \varphi_F'
   - latex: 'h'
     meaning: the step of Euler's and Heun's methods
     concept: euler-method
@@ -7266,6 +7273,8 @@ symbols:
       - scope: G14/11-characteristic-p
         meaning: 'the inverse of the Cartier isomorphism, from classes of closed forms on X to forms on the twist'
         concept: cartier-isomorphism
+      - scope: G10/02-fibrations
+        meaning: 'the reduced cone on a based space A, as CA, with the points [s, a]'
   - latex: 'C\mu'
     meaning: 'the cosine transform of a finite measure \mu on the unit sphere'
     concept: cosine-transform
@@ -9180,6 +9189,9 @@ symbols:
         meaning: 'the part of degree m of a filtration of a ring R, as F_m R'
       - scope: A20/07-weyl-kac-formula
         meaning: 'the value of the principal specialization on e^{-Lambda} ch L(Lambda), as F_\Lambda(q)'
+      - scope: G10/02-fibrations
+        meaning: 'the homotopy fibre of a map f, as F_f'
+        concept: homotopy-fibre
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -10001,6 +10013,8 @@ symbols:
       - scope: C24/03-observability
         meaning: 'the derivative D\varphi \cdot f of a function \varphi along a vector field f, as L_f \varphi'
         concept: lie-derivative
+      - scope: G10/02-fibrations
+        meaning: 'a transport along a path \gamma in the base of a fibration, as L_\gamma; in Section 2.9 the left multiplication x \mapsto qx by a unit quaternion q, as L_q'
   - latex: 'r_{.}'
     meaning: the reflection in the line L_n, the map x to x - 2 <x, n> n for a unit spacelike n, as r_n
     concept: hyperbolic-reflection
@@ -11990,6 +12004,8 @@ symbols:
         meaning: 'the constant c_4 = E|Z^3 - 3Z| = 1.5100'
       - scope: F12/05-china-and-india
         meaning: 'the first end correction c_n = n/(4n^2 + 1) of the series for \pi/4'
+      - scope: G10/02-fibrations
+        meaning: 'the rotation x \mapsto q x \bar{q} of the imaginary quaternions by a unit quaternion q, as c_q'
   - latex: 's_{.}'
     meaning: the sine s_k of the Givens rotation G_k in GMRES, with ||r_k|| = beta |s_1 ... s_k|
     concept: gmres-method
@@ -12502,6 +12518,9 @@ symbols:
     meaning: the pullback of a vector bundle E by a smooth map f
     concept: pullback-bundle
     volume: G4
+    local:
+      - scope: G10/02-fibrations
+        meaning: 'the pullback of a map p from E to B along a map f from A to B, the pairs (a, e) with f(a) = p(e), as f^* E'
   - latex: 'NM'
     meaning: the normal bundle of a submanifold M of R^n
     concept: normal-bundle
@@ -14055,6 +14074,8 @@ symbols:
         meaning: 'the restriction of an element x of a presheaf along an arrow f, as x \cdot f'
       - scope: G10
         meaning: 'the action of an element of \pi_1(X, x_0) on a homotopy class, as \gamma \cdot a'
+      - scope: G10/02-fibrations
+        meaning: 'the action of \pi_1(B, b_0) on the homotopy classes of maps into the fibre of a fibration, as [\gamma] \cdot a'
   - latex: '\bar{f}'
     meaning: the reverse of a path f, the path s -> f(1 - s)
     concept: path-homotopy
@@ -16653,6 +16674,8 @@ symbols:
       - scope: C17/11-self-concordant-barriers
         meaning: 'the parameter of a self-concordant barrier'
         concept: barrier-parameter
+      - scope: G10/02-fibrations
+        meaning: 'the reflection t \wedge x \mapsto (1 - t) \wedge x of a reduced suspension'
   - latex: '\chi'
     meaning: the function whose gradient changes the vector potential of a magnetic field
     volume: C8
@@ -17024,6 +17047,8 @@ symbols:
         meaning: 'the part of d that raises the type (p, q) of a form to (p + 1, q)'
       - scope: G14/10-algebraic-de-rham
         meaning: 'the total differential d + (-1)^p \check{d} of the double complex of Cech cochains of forms'
+      - scope: G10/02-fibrations
+        meaning: 'the connecting map from \pi_n(B, b_0) to \pi_{n-1}(F, x_0) of a fibration'
   # A7 Commutative Algebra, Chapter 6
   - latex: 'k[a_1, \dots, a_n]'
     meaning: the affine algebra over k that is generated by a_1, ..., a_n
@@ -19895,6 +19920,9 @@ symbols:
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
+    local:
+      - scope: G10/02-fibrations
+        meaning: 'the map G(., t) of a homotopy G'
   # G12 Lie Groups, Chapter 9
   - latex: 'M_k(.)'
     meaning: 'the mean of |tr g|^{2k} over the unitary group U(n), as M_k(n)'
@@ -24379,6 +24407,9 @@ symbols:
     meaning: 'the power object Omega^X of a presheaf X'
     concept: power-object
     volume: F10
+    local:
+      - scope: G10/02-fibrations
+        meaning: 'the space of the paths in a based space X that start at the base point'
   # G24 Olympiad Geometry, Chapter 3
   - latex: '\operatorname{pow}(., .)'
     meaning: 'the power |OP|^2 - \rho^2 of a point P with respect to a circle with centre O and radius \rho, as \operatorname{pow}(P, \Gamma)'
@@ -26342,4 +26373,16 @@ symbols:
   - latex: '. \odot .'
     meaning: 'the product of two maps into an H-space by its multiplication, as f \odot g'
     concept: h-space-of-spaces
+    volume: G10
+  # G10 Homotopy Theory, Chapter 2
+  - latex: '\mathbb{H}P^n'
+    meaning: 'the quaternionic projective space of dimension n, the quaternionic lines in \mathbb{H}^{n+1}, with the points [z]'
+    volume: G10
+  - latex: '\gamma^{[.]}'
+    meaning: 'the rest of a path \gamma after the time t, the path s \mapsto \gamma(t + s(1 - t)), as \gamma^{[t]}'
+    concept: homotopy-fibre
+    volume: G10
+  - latex: '- \Sigma .'
+    meaning: 'the map \Sigma g \circ \nu for a based map g, with \nu the reflection of the suspension coordinate, as - \Sigma g'
+    concept: puppe-sequence
     volume: G10
