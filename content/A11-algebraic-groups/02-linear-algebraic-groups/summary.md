@@ -2,34 +2,38 @@
 title: Summary
 ---
 
-- A linear algebraic group is an affine variety with a group law given by morphisms (@def:lnag-linear-algebraic-group). It is a smooth group scheme by @thm:agsc-points, and it is a closed subgroup of some $\mathrm{GL}_n$ (@prop:lnag-embedding).
-- Closures of subgroups are closed subgroups, and centralizers and normalizers of closed subgroups are closed (@prop:lnag-subgroup).
-- The identity component $G^\circ$ is a closed normal subgroup of finite index, its cosets are the components of $G$, and it lies in each closed subgroup of finite index (@thm:lnag-identity-component).
-- Irreducible families through $e$ generate a closed connected subgroup, a product of at most $2\dim G$ of them (@prop:lnag-generation). So commutator groups of closed connected subgroups are closed and connected (@cor:lnag-commutator).
-- $\mathrm{GL}_n$, $\mathrm{SL}_n$, $D_n$, $B_n$, $U_n$ and $\mathrm{Sp}_{2m}$ are connected, $\mathrm{SO}_n = \mathrm{O}(q_n)^\circ$ has index $2$ in $\mathrm{O}(q_n)$, and for $\operatorname{char} k \neq 2$ it is the kernel of $\det$.
-- Orbits are open in their closures, the boundary is a union of orbits of smaller dimension (@prop:lnag-orbit), and orbits of least dimension are closed (@cor:lnag-closed-orbit). Images of homomorphisms are closed (@prop:lnag-image).
-- $\operatorname{Lie}(G) = T_eG$ has the dimension of $G$, and for $G \subseteq \mathrm{GL}_n$ it is cut out by the linear terms of the ideal, with $[X, Y] = XY - YX$ (@thm:lnag-lie-algebra).
-- $\operatorname{Ad}(g)X = gXg^{-1}$ is a rational representation with $d\operatorname{Ad} = \operatorname{ad}$ (@prop:lnag-ad), and $\operatorname{Lie} Z_G(g) \subseteq \mathfrak{g}^{\operatorname{Ad} g}$ (@prop:lnag-centralizer-lie).
+- A linear algebraic group is an affine variety with a group law given by morphisms (@def:lnag-linear-algebraic-group). By @thm:agsc-points it is a smooth group scheme, and @prop:lnag-embedding embeds it in some $\mathrm{GL}_n$ as a closed subgroup.
+- The closure of a subgroup is a subgroup, and centralizers and normalizers of closed subgroups are closed subgroups (@prop:lnag-subgroup).
+- The identity component $G^\circ$ is a closed normal subgroup of finite index. Its cosets are the components of $G$, and each closed subgroup of finite index contains it (@thm:lnag-identity-component).
+- Irreducible families through $e$ generate a closed connected subgroup, a product of at most $2\dim G$ of them (@prop:lnag-generation). So the commutator group of two closed connected subgroups is again a closed connected subgroup (@cor:lnag-commutator).
+- The groups $\mathrm{GL}_n$, $\mathrm{SL}_n$, $D_n$, $B_n$, $U_n$ and $\mathrm{Sp}_{2m}$ have one component each. The group $\mathrm{SO}_n = \mathrm{O}(q_n)^\circ$ has index $2$ in $\mathrm{O}(q_n)$, and for $\operatorname{char} k \neq 2$ it is the kernel of $\det$.
+- Each orbit is open in its closure, and the boundary is a union of orbits of smaller dimension (@prop:lnag-orbit). The orbits of least dimension are closed (@cor:lnag-closed-orbit), and the image of a homomorphism is a closed subgroup (@prop:lnag-image).
+- $\operatorname{Lie}(G) = T_eG$ has the dimension of $G$. For $G \subseteq \mathrm{GL}_n$ the linear terms of the ideal of $G$ cut it out, and the bracket is $XY - YX$ (@thm:lnag-lie-algebra).
+- $\operatorname{Ad}(g)X = gXg^{-1}$ gives a rational representation with $d\operatorname{Ad} = \operatorname{ad}$ (@prop:lnag-ad), and $\operatorname{Lie} Z_G(g) \subseteq \mathfrak{g}^{\operatorname{Ad} g}$ (@prop:lnag-centralizer-lie).
 - $\dim G = \dim \ker \varphi + \dim \varphi(G)$ and $\varphi(G^\circ) = \varphi(G)^\circ$ (@thm:lnag-homomorphism-dimension); $\dim Gx = \dim G - \dim G_x$ (@cor:lnag-orbit-dimension).
-- In characteristic $0$, $\operatorname{Lie}(H \cap K) = \operatorname{Lie}(H) \cap \operatorname{Lie}(K)$ (@prop:lnag-char-zero-intersection); in characteristic $p$ this fails (@ex:lnag-strict), and the Frobenius is a bijective homomorphism that is not an isomorphism (@ex:lnag-frobenius).
+- In characteristic $0$, $\operatorname{Lie}(H \cap K) = \operatorname{Lie}(H) \cap \operatorname{Lie}(K)$ (@prop:lnag-char-zero-intersection). In characteristic $p$ this fails (@ex:lnag-strict), and the Frobenius is a bijective homomorphism but not an isomorphism (@ex:lnag-frobenius).
 
 ## Symbols
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $k[G]$ | the coordinate ring of $G$, equal to $\mathcal{O}(G)$ | @sec:lnag-definition |
-| $J_H$ | the ideal of a closed subgroup $H$ in $k[G]$ | @sec:lnag-definition |
-| $D_n$, $B_n$, $U_n$ | the diagonal, the upper triangular and the upper unitriangular invertible matrices | @sec:lnag-definition |
-| $Z_G(S)$, $N_G(H)$ | the centralizer of $S$ and the normalizer of $H$ in $G$ | @sec:lnag-definition |
+| $J_H$ | the ideal of the functions on $G$ that vanish on a closed subgroup $H$ | @sec:lnag-definition |
+| $D_n$ | the group of the invertible diagonal $n \times n$ matrices | @sec:lnag-definition |
+| $B_n$ | the group of the invertible upper triangular $n \times n$ matrices | @sec:lnag-definition |
+| $U_n$ | the subgroup of $B_n$ of the matrices with the diagonal entries $1$ | @sec:lnag-definition |
+| $Z_G(S)$ | the centralizer of $S$ in $G$ | @sec:lnag-definition |
+| $N_G(H)$ | the normalizer of $H$ in $G$ | @sec:lnag-definition |
 | $G^\circ$ | the identity component of $G$ | @sec:lnag-identity-component |
 | $q_n$ | the split quadratic form on $k^n$ | @sec:lnag-identity-component |
-| $\mathrm{O}(q_n)$, $\mathrm{SO}_n$ | the orthogonal group of $q_n$ and its identity component | @sec:lnag-identity-component |
-| $J_m$, $\mathrm{Sp}_{2m}$ | the alternating matrix with blocks $\pm 1_m$ and its symplectic group | @sec:lnag-identity-component |
+| $\mathrm{O}(q_n)$ | the orthogonal group of $q_n$ | @sec:lnag-identity-component |
+| $\mathrm{SO}_n$ | the special orthogonal group, the identity component of the orthogonal group of $q_n$ | @sec:lnag-identity-component |
+| $J_m$ | the matrix of the standard alternating form on $k^{2m}$, with the blocks $1_m$ and $-1_m$ | @sec:lnag-identity-component |
+| $\mathrm{Sp}_{2m}$ | the symplectic group of the $g$ with $g^{\mathsf T}J_mg = J_m$ | @sec:lnag-identity-component |
 | $(H, K)$ | the subgroup generated by the commutators $hkh^{-1}k^{-1}$ | @sec:lnag-identity-component |
-| $Gx$, $G_x$ | the orbit and the stabilizer of $x$ | @sec:lnag-orbits |
-| $\mathfrak{g} = \operatorname{Lie}(G)$ | the Lie algebra of $G$ | @sec:lnag-lie-algebra |
-| $d\varphi$ | the differential of $\varphi$ at $e$ | @sec:lnag-lie-algebra |
-| $\operatorname{Int} g$ | the conjugation $x \mapsto gxg^{-1}$ | @sec:lnag-adjoint |
-| $\operatorname{Ad}$ | the adjoint representation of $G$ on $\mathfrak{g}$ | @sec:lnag-adjoint |
-| $\mathfrak{g}^{\operatorname{Ad} g}$ | the vectors of $\mathfrak{g}$ fixed by $\operatorname{Ad}(g)$ | @sec:lnag-adjoint |
-| $F$ | the Frobenius $x \mapsto x^p$ of $\mathbb{G}_a$ | @sec:lnag-separable |
+| $G_x$ | the stabilizer of a point $x$ | @sec:lnag-orbits |
+| $\mathfrak{g}$ | the Lie algebra $\operatorname{Lie}(G)$ of $G$ | @sec:lnag-lie-algebra |
+| $d\varphi$ | the differential at $e$ of a homomorphism $\varphi$ of algebraic groups | @sec:lnag-lie-algebra |
+| $\operatorname{Int} g$ | the conjugation $x \mapsto gxg^{-1}$ by $g$ | @sec:lnag-adjoint |
+| $\operatorname{Ad}(g)$ | the adjoint action of $g$ on $\mathfrak{g}$, the differential of $\operatorname{Int} g$ | @sec:lnag-adjoint |
+| $F$ | the Frobenius $x \mapsto x^p$ of the additive group $\mathbb{G}_a$ | @sec:lnag-separable |

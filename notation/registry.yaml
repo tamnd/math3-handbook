@@ -4003,6 +4003,8 @@ symbols:
     concept: derangement
     volume: D1
     local:
+      - scope: A11/02-linear-algebraic-groups
+        meaning: 'the group of the invertible diagonal n by n matrices'
       - scope: A3
         meaning: the dihedral group of order 2n, the symmetries of a regular n-gon
       - scope: P2
@@ -4413,6 +4415,8 @@ symbols:
     concept: bell-number
     volume: D1
     local:
+      - scope: A11/02-linear-algebraic-groups
+        meaning: 'the group of the invertible upper triangular n by n matrices'
       - meaning: the number of blue balls in Pólya's urn
         scope: P3/11-martingale-convergence
       - scope: G5/04-covering-spaces
@@ -12914,6 +12918,8 @@ symbols:
     meaning: the floor alpha sigma^2/(2 - alpha) of a constant step on the mean example
     volume: C4
     local:
+      - scope: A11/02-linear-algebraic-groups
+        meaning: 'the Frobenius x \mapsto x^p of the additive group \mathbb{G}_a'
       - scope: P4/03-harmonic-drift
         meaning: a set of states, finite in the criteria, outside which a drift condition holds
       - scope: C8/10-liouville-arnold
@@ -22867,6 +22873,9 @@ symbols:
     meaning: 'the connected component of a definable group G, the least definable subgroup of finite index'
     concept: connected-component-of-definable-group
     volume: F8
+    local:
+      - scope: A11/02-linear-algebraic-groups
+        meaning: 'the identity component of an algebraic group G, its irreducible component through e'
   # F8 Model Theory, Chapter 13
   - latex: '\mathbb{R}_{\mathrm{an}}'
     meaning: 'the field \mathbb{R} with all restricted analytic functions'
@@ -25536,4 +25545,23 @@ symbols:
   - latex: 'G^D'
     meaning: 'the Cartier dual of a finite commutative group scheme G'
     concept: cartier-duality
+    volume: A11
+  # A11 Algebraic Groups, Chapter 2
+  - latex: 'J_H'
+    meaning: 'the ideal of the functions on G that vanish on a closed subgroup H'
+    volume: A11
+  - latex: 'q_n'
+    meaning: 'the split quadratic form x_1x_{m+1} + \dots + x_mx_{2m} on k^n, with + x_{2m+1}^2 for n = 2m + 1'
+    volume: A11
+  - latex: '\mathrm{SO}_n'
+    meaning: 'the special orthogonal group, the identity component of the orthogonal group of the split form q_n'
+    volume: A11
+  - latex: '\mathrm{Sp}_{2m}'
+    meaning: 'the symplectic group of the g in GL_{2m} with g^T J_m g = J_m'
+    volume: A11
+  - latex: 'd\varphi'
+    meaning: 'the differential at e of a homomorphism \varphi of algebraic groups, a map of Lie algebras'
+    volume: A11
+  - latex: '\operatorname{Int} g'
+    meaning: 'the conjugation x \mapsto gxg^{-1} by an element g of a group'
     volume: A11
