@@ -1,0 +1,5 @@
+title: "Convergence: drift, minorization and coupling"
+budget: 38
+concepts: [geometric-drift-condition, weighted-supremum-norm, weighted-total-variation-distance, geometric-ergodicity, uniform-ergodicity, poisson-equation-chain, martingale-difference-sequence, martingale-central-limit-theorem, asymptotic-variance-chain, batch-means-estimator]
+figures: [c13-drmc-opening, c13-drmc-drift, c13-drmc-two-cases, c13-drmc-countable, c13-drmc-poisson, c13-drmc-clt, c13-drmc-batch-means]
+sources: [hairermattingly2011, rosenthal1995, mengersentweedie1996, jarnertweedie2003, robertsrosenthal2004, brown1971b, mcleish1974, durrett2019, glynnmeyn1996, jones2004, flegaljones2010, mathlib2026]
