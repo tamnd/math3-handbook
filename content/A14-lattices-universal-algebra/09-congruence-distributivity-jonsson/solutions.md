@@ -24,7 +24,7 @@ title: Solutions
 
 ::: answer chk:jns-jonsson-lemma
 
-1. Then $\psi = \nabla_B$, so Step 2 fails: $\psi$ is not meet-irreducible. In Step 3 the set $\varnothing$ then lies in $W$, and the argument that gave $I \ne \varnothing$ fails. For $I = \varnothing$ there is no ultrafilter on $I$ at all. This is why @def:alc-si excludes the one-element algebras.
+1. Then $\psi = \nabla_B$, so Step 2 fails: $\psi$ is not meet-irreducible. In Step 3 the set $\varnothing$ then lies in $W$, and the argument that gave $I \ne \varnothing$ fails. For $I = \varnothing$ there is no ultrafilter on $I$ at all. This is one reason why @def:alc-si excludes the one-element algebras.
 2. Finite members: in @prop:jns-finite-ultraproduct, where the finitely many sets $S_b$ cover $J$, and in the count of $\mathsf{HS}(\{B\})$. Finite $\mathcal{K}$: in @prop:jns-finite-ultraproduct, where the finitely many sets $J_k$ cover $I$. It is also used in the last sentence of the proof, which joins finitely many finite lists.
 :::
 
@@ -63,7 +63,7 @@ title: Solutions
 ::: solution exr:jns-s4
 By @prop:alc-correspondence, $\operatorname{Con}(A/\theta)$ is isomorphic to the interval of the congruences that contain $\theta$. This interval is a sublattice of $\operatorname{Con} A$, and a sublattice of a distributive lattice is distributive.
 
-By @exr:alc-group-class, the congruence lattice of a group is isomorphic to the lattice of its normal subgroups. A normal subgroup of $S_4$ is a union of conjugacy classes that contains $1$, and its order divides $24$. The classes are those of the cycle types. They have $1$, $6$, $3$, $8$ and $6$ elements: the identity, the transpositions, the products of two disjoint transpositions, the $3$-cycles and the $4$-cycles. The sums that contain $1$ and divide $24$ are $1$, $1 + 3 = 4$, $1 + 3 + 8 = 12$ and $24$. They give $\{1\}$, $V$, $A_4$ and $S_4$, and these are normal subgroups. So the normal subgroups form a chain, and $\operatorname{Con} S_4$ is distributive. The group $V$ is the Klein four-group, and $\operatorname{Con} V \cong M_3$ by @ex:jns-groups.
+By @exr:alc-group-class, the congruence lattice of a group is isomorphic to the lattice of its normal subgroups. A normal subgroup of $S_4$ is a union of conjugacy classes that contains $1$, and its order divides $24$. The classes are those of the cycle types. The identity forms a class with $1$ element. The transpositions form a class with $6$ elements, and the products of two disjoint transpositions a class with $3$. The $3$-cycles form a class with $8$, and the $4$-cycles a class with $6$. The sums that contain $1$ and divide $24$ are $1$, $1 + 3 = 4$, $1 + 3 + 8 = 12$ and $24$. They give $\{1\}$, $V$, $A_4$ and $S_4$, and these are normal subgroups. So the normal subgroups form a chain, and $\operatorname{Con} S_4$ is distributive. The group $V$ is the Klein four-group, and $\operatorname{Con} V \cong M_3$ by @ex:jns-groups.
 :::
 
 ::: solution exr:jns-rings-not-cd
@@ -79,9 +79,9 @@ First, $m'(x, x, y) = x \wedge (x \vee y) \wedge (x \vee y) = x$ by absorption. 
 
 Each joinand of $m$ is at most each meetand of $m'$. For example, $x \wedge y \le x \le x \vee z$, $x \wedge y \le y \le y \vee z$, and $x \wedge y \le x \vee y$. The other two joinands work in the same way. So $m \le m'$.
 
-In a distributive lattice, $(x \vee y) \wedge (x \vee z) = x \vee (y \wedge z)$. Then
-$$ m' = (x \vee (y \wedge z)) \wedge (y \vee z) = (x \wedge (y \vee z)) \vee (y \wedge z) = (x \wedge y) \vee (x \wedge z) \vee (y \wedge z) = m . $$
 In $M_3$ with atoms $u, v, w$: $m(u, v, w) = 0$ and $m'(u, v, w) = 1$. In $N_5$: $m(a, b, c) = a \vee 0 \vee 0 = a$ and $m'(a, b, c) = b \wedge 1 \wedge 1 = b$.
+
+By @exr:mdi-median, each distributive lattice satisfies $m \approx m'$. Conversely, let $L$ satisfy $m \approx m'$, and suppose that $L$ is not distributive. By @thm:mdi-birkhoff-criterion, $L$ has a sublattice $S$ isomorphic to $M_3$ or to $N_5$. The operations of $S$ are those of $L$, so $m$ and $m'$ differ at the elements of $S$ found above. This contradicts $m \approx m'$. So $L$ is distributive.
 :::
 
 ::: solution exr:jns-principal-filter
@@ -89,13 +89,13 @@ $I \in \mathcal{F}$, and $\varnothing \notin \mathcal{F}$ since $J_0 \ne \varnot
 
 By @prop:jns-filter-congruence, $\theta_{\mathcal{F}} = \bigcup_{J \supseteq J_0} \theta_J$. Each such $\theta_J$ lies in $\theta_{J_0}$ by @lem:jns-theta-j (3), and $\theta_{J_0}$ is one of them. So $\theta_{\mathcal{F}} = \theta_{J_0}$. By @lem:jns-theta-j (1) this is the kernel of the restriction map onto $\prod_{i \in J_0} A_i$, and @thm:alc-isomorphism (1) gives the isomorphism. The restriction map is onto by the axiom of choice, as in @lem:jns-theta-j (1).
 
-Let $J_0 = \{i_0\}$, and let $J \subseteq I$. Then $i_0 \in J$ or $i_0 \in I \setminus J$, so $\mathcal{F}$ contains $J$ or $I \setminus J$. So $\mathcal{F}$ is an ultrafilter, and the ultraproduct is isomorphic to $A_{i_0}$. For $A \in \mathcal{K}$, take $I = \{1\}$ and $A_1 = A$: then $A \in \mathsf{P}_{\mathrm{u}}(\mathcal{K})$. Here $I$ is finite, so no choice is needed.
+Let $J_0 = \{i_0\}$, and let $J \subseteq I$. Then $i_0 \in J$ or $i_0 \in I \setminus J$, so $\mathcal{F}$ contains $J$ or $I \setminus J$. So $\mathcal{F}$ is an ultrafilter, and the ultraproduct is isomorphic to $A_{i_0}$. For $A \in \mathcal{K}$, take $I = \{1\}$ and $A_1 = A$: then $A \in \mathsf{P}_{\mathrm{u}}(\mathcal{K})$. Here $I$ is finite, so the proof needs no choice.
 :::
 
 ::: solution exr:jns-finitely-many-subvarieties
 Let $\mathcal{W}$ be a subvariety, and let $\mathcal{C}$ be the set of the $C_j$ that lie in $\mathcal{W}$. Then $\mathsf{V}(\mathcal{C}) \subseteq \mathcal{W}$. Conversely, let $A \in \mathcal{W}$. By @thm:alc-birkhoff-subdirect, $A$ is a subdirect product of subdirectly irreducible algebras $A / \varphi$. Each of them lies in $\mathcal{W}$, since $\mathcal{W}$ is closed under $\mathsf{H}$. By @prop:jns-finite-si each lies in $\mathsf{HS}(\mathcal{K})$, so it is isomorphic to some $C_j$, and this $C_j$ is in $\mathcal{C}$. So $A \in \mathsf{ISP}(\mathcal{C}) \subseteq \mathsf{V}(\mathcal{C})$. A one-element $A$ is the product of the empty family, so it lies in $\mathsf{V}(\mathcal{C})$ also when $\mathcal{C} = \varnothing$.
 
-So $\mathcal{W} \mapsto \mathcal{C}$ is injective from the subvarieties into the subsets of $\{C_1, \dots, C_m\}$, and there are at most $2^m$ subvarieties.
+So $\mathcal{W} \mapsto \mathcal{C}$ is injective from the subvarieties into the subsets of $\{C_1, \dots, C_r\}$, and there are at most $2^r$ subvarieties.
 
 For $\mathcal{K} = \{N_5\}$, @ex:jns-n5 gives $C_1 = \mathbf{2}$ and $C_2 = N_5$. A subvariety that contains $N_5$ contains its sublattice $\mathbf{2}$. So $\mathcal{C}$ is $\varnothing$, $\{\mathbf{2}\}$ or $\{\mathbf{2}, N_5\}$. The subvarieties are the trivial variety, $\mathsf{V}(\mathbf{2})$ and $\mathsf{V}(N_5)$.
 :::
@@ -116,7 +116,7 @@ Jónsson proves the result [@jonsson1967, Corollary 4.2, p. 116].
 :::
 
 ::: solution exr:jns-two-covers
-Lattices form a congruence distributive variety. By @prop:jns-finite-si, the subdirectly irreducible members of $\mathsf{V}(\{M_3, N_5\})$ lie in $\mathsf{HS}(M_3) \cup \mathsf{HS}(N_5)$. By @ex:jns-n5 they are $\mathbf{2}$, $M_3$ and $N_5$ up to isomorphism. By @exr:jns-finitely-many-subvarieties, a subvariety is $\mathsf{V}(\mathcal{C})$, where $\mathcal{C}$ is the set of these three that it contains. A subvariety that contains $M_3$ or $N_5$ contains $\mathbf{2}$. So $\mathcal{C}$ is one of $\varnothing$, $\{\mathbf{2}\}$, $\{\mathbf{2}, M_3\}$, $\{\mathbf{2}, N_5\}$ and $\{\mathbf{2}, M_3, N_5\}$. These give the five varieties of the exercise, and they are different, since the sets differ. The lattice is $\mathbf{2} \times \mathbf{2}$ with a new least element: the trivial variety, then $\mathsf{V}(\mathbf{2})$, then $\mathsf{V}(M_3)$ and $\mathsf{V}(N_5)$, then their join.
+Lattices form a congruence distributive variety. By @prop:jns-finite-si, the subdirectly irreducible members of $\mathsf{V}(\{M_3, N_5\})$ lie in $\mathsf{HS}(M_3) \cup \mathsf{HS}(N_5)$. By @ex:jns-n5 they are $\mathbf{2}$, $M_3$ and $N_5$ up to isomorphism. By @exr:jns-finitely-many-subvarieties, a subvariety is $\mathsf{V}(\mathcal{C})$, where $\mathcal{C}$ is the set of these three that it contains. A subvariety that contains $M_3$ or $N_5$ contains $\mathbf{2}$. So $\mathcal{C}$ is one of $\varnothing$, $\{\mathbf{2}\}$, $\{\mathbf{2}, M_3\}$, $\{\mathbf{2}, N_5\}$ and $\{\mathbf{2}, M_3, N_5\}$. These give the five varieties of the exercise. They are different. Indeed, by @prop:jns-finite-si the subdirectly irreducible members of $\mathsf{V}(\mathcal{C})$ lie in $\mathsf{HS}(\mathcal{C})$. So they are, up to isomorphism, the subdirectly irreducible members of $\mathsf{HS}(\mathcal{C})$ other than the one-element lattice. By @ex:jns-two and @ex:jns-n5, these are exactly the members of $\mathcal{C}$. So the five varieties have five different sets of subdirectly irreducible members. The lattice is $\mathbf{2} \times \mathbf{2}$ with a new least element: the trivial variety, then $\mathsf{V}(\mathbf{2})$, then $\mathsf{V}(M_3)$ and $\mathsf{V}(N_5)$, then their join.
 :::
 
 ::: solution exr:jns-m4
@@ -128,24 +128,24 @@ A subvariety that contains $M_4$ contains its sublattice $M_3$, and one that con
 :::
 
 ::: solution exr:jns-m3-n5-identity
-Write $s = x \wedge (y \vee z)$, $u = x \wedge (y \vee (x \wedge z))$ and $v = x \wedge (z \vee (x \wedge y))$. From $x \wedge z \le z$ we get $u \le s$, and in the same way $v \le s$. So $u \vee v \le s$ in each lattice.
+Write $s = x \wedge (y \vee z)$, $g = x \wedge (y \vee (x \wedge z))$ and $h = x \wedge (z \vee (x \wedge y))$. From $x \wedge z \le z$ we get $g \le s$, and in the same way $h \le s$. So $g \vee h \le s$ in each lattice.
 
-Now let two of $x, y, z$ be comparable. We show $s \le u \vee v$ in each case.
+Now let two of $x, y, z$ be comparable. We show $s \le g \vee h$ in each case.
 
-- $x \le y$: then $u = x \ge s$. The case $x \le z$ is the same with $v$.
-- $y \le x$: then $x \wedge y = y$, so $v = x \wedge (z \vee y) = s$. The case $z \le x$ is the same with $u$.
-- $y \le z$: then $x \wedge y \le z$, so $v = x \wedge z$, and $s = x \wedge z$. The case $z \le y$ is the same with $u$.
+- $x \le y$: then $g = x \ge s$. The case $x \le z$ is the same with $h$.
+- $y \le x$: then $x \wedge y = y$, so $h = x \wedge (z \vee y) = s$. The case $z \le x$ is the same with $g$.
+- $y \le z$: then $x \wedge y \le z$, so $h = x \wedge z$, and $s = x \wedge z$. The case $z \le y$ is the same with $g$.
 
-In $N_5$ the only incomparable pairs are $a, c$ and $b, c$, and $a < b$. So $N_5$ has no three pairwise incomparable elements, and the identity holds in $N_5$. By @lem:hsp-identities-preserved it holds in $\mathsf{V}(N_5)$. In $M_3$, with the atoms $u_1, u_2, u_3$ for $x, y, z$, we get $s = u_1$ and $u = v = 0$. So the identity fails in $M_3$, and $M_3 \notin \mathsf{V}(N_5)$.
+In $N_5$ the only incomparable pairs are $a, c$ and $b, c$, and $a < b$. So $N_5$ has no three pairwise incomparable elements, and the identity holds in $N_5$. By @lem:hsp-identities-preserved it holds in $\mathsf{V}(N_5)$. In $M_3$, with the atoms $u_1, u_2, u_3$ for $x, y, z$, we get $s = u_1$ and $g = h = 0$. So the identity fails in $M_3$, and $M_3 \notin \mathsf{V}(N_5)$.
 :::
 
 ::: solution exr:jns-compute
-The package `examples/A14/jonsson` does this in Go. It builds a lattice from its order and computes its sublattices, their congruences and their quotients. It sorts the quotients into isomorphism classes, and it tests each for subdirect irreducibility through its monolith. On $N_5$ it finds six members of $\mathsf{HS}(N_5)$ up to isomorphism, of which $\mathbf{2}$ and $N_5$ are subdirectly irreducible, as in @fig:jns-hs. On $M_3$ it finds $\mathbf{2}$ and $M_3$, and on $M_4$ it finds $\mathbf{2}$, $M_3$ and $M_4$. It also checks the identity of @exr:jns-m3-n5-identity at all $125$ triples of $N_5$, and finds the triple of atoms where it fails in $M_3$.
+The package `examples/A14/jonsson` does this in Go. It builds a lattice from its order and computes its sublattices, their congruences and their quotients. It sorts the quotients into isomorphism classes, and it tests each for subdirect irreducibility through its monolith. On $N_5$ it finds six members of $\mathsf{HS}(N_5)$ up to isomorphism, of which $\mathbf{2}$ and $N_5$ are subdirectly irreducible, as in @fig:jns-hs. On $M_3$ it finds $\mathbf{2}$ and $M_3$, and on $M_4$ it finds $\mathbf{2}$, $M_3$ and $M_4$. It also checks the identity of @exr:jns-m3-n5-identity at all $125$ triples of $N_5$. In $M_3$ it finds the triple of atoms where the identity fails.
 :::
 
 ::: solution exr:jns-pixley-from-two
-1. Put $p_1 = q(x, m(x, y, z), z)$. Then $p_1(x, y, y) = q(x, y, y) = x$, $p_1(x, y, x) = q(x, x, x) = x$ and $p_1(x, x, y) = q(x, x, y) = y$. Here $q(x, x, x) \approx x$ follows from $q(x, x, y) \approx y$. Put $p_2 = m(x, q(x, y, z), z)$. Then $p_2(x, y, y) = m(x, x, y) = x$, $p_2(x, y, x) = m(x, q(x, y, x), x) = x$ and $p_2(x, x, y) = m(x, y, y) = y$. Burris and Sankappanavar use $p_1$ [@burrissankappanavar1981, Chapter II, Theorem 12.5, p. 80].
-2. Call the term $p$. With $z = y$: $p = (x \wedge y) \vee (x \wedge y') \vee 0 = x$. With $z = x$: $p = x \vee 0 \vee 0 = x$. With $y = x$: $p = (x \wedge z) \vee 0 \vee (x' \wedge z) = z$. This is the term of Burris and Sankappanavar [@burrissankappanavar1981, Chapter II, §12, Examples, p. 80].
+1. Put $r_1 = p(x, m(x, y, z), z)$. Then $r_1(x, y, y) = p(x, y, y) = x$, $r_1(x, y, x) = p(x, x, x) = x$ and $r_1(x, x, y) = p(x, x, y) = y$. Here $p(x, x, x) \approx x$ follows from $p(x, x, y) \approx y$. Put $r_2 = m(x, p(x, y, z), z)$. Then $r_2(x, y, y) = m(x, x, y) = x$, $r_2(x, y, x) = m(x, p(x, y, x), x) = x$ and $r_2(x, x, y) = m(x, y, y) = y$. Burris and Sankappanavar use $r_1$ [@burrissankappanavar1981, Chapter II, Theorem 12.5, p. 80].
+2. Call the term $r$. With $z = y$: $r = (x \wedge y) \vee (x \wedge y') \vee 0 = x$. With $z = x$: $r = x \vee 0 \vee 0 = x$. With $y = x$: $r = (x \wedge z) \vee 0 \vee (x' \wedge z) = z$. This is the term of Burris and Sankappanavar [@burrissankappanavar1981, Chapter II, §12, Examples, p. 80].
 :::
 
 ::: solution exr:jns-ring-crt
@@ -153,11 +153,11 @@ $a_1 - a_2 = -x = 2 - (x + 2) \in I_1 + I_2$, and $a_2 - a_3 = x \in I_2 + I_3$,
 
 Suppose that $b - a_i \in I_i$ for all $i$. Then $b \in (2) \cap (x)$, so all coefficients of $b$ are even and its constant term is $0$. Division by the monic $x + 2$ shows that $g \in (x + 2)$ exactly when $g(-2) = 0$. So $b(-2) = -2$. But $b = \sum_{k \ge 1} 2 c_k x^k$, so $b(-2)$ is divisible by $4$. This is a contradiction.
 
-By @prop:jns-crt, $\mathbb{Z}[x]$ is not arithmetical. Rings are congruence permutable, so $\operatorname{Con} \mathbb{Z}[x]$ is not distributive. The proof of @prop:jns-crt points to the ideals: $(x) \cap ((2) + (x + 2)) = (x) \cap (2, x) = (x)$. But $(x) \cap (2) = (2x)$ and $(x) \cap (x + 2) = (x^2 + 2x)$. Their sum is $(2x, x^2 + 2x) = (2x, x^2)$, and it does not contain $x$.
+By @prop:jns-crt, $\mathbb{Z}[x]$ is not arithmetical. Rings are congruence permutable, so $\operatorname{Con} \mathbb{Z}[x]$ is not distributive. The proof of @prop:jns-crt points to the ideals: $(x) \cap ((2) + (x + 2)) = (x) \cap (2, x) = (x)$. But $(x) \cap (2) = (2x)$ and $(x) \cap (x + 2) = (x^2 + 2x)$. Their sum is $(2x, x^2 + 2x) = (2x, x^2)$. It does not contain $x$, because the $x$-coefficient of each of its elements is even.
 :::
 
 ::: solution exr:jns-majority-nu
-1. $t_0 = x$ and $t_2 = z$. Also $m(x, y, x) = x$, so $t_i(x, y, x) \approx x$ for all $i$. For $i = 0$: $x = m(x, x, y)$. For $i = 1$: $m(x, y, y) = y = t_2(x, y, y)$.
+1. For $n = 2$, @eq:jns-jonsson-identities gives $t_1(x, y, x) \approx x$. For $i = 0$ it gives $x \approx t_1(x, x, y)$. For $i = 1$ it gives $t_1(x, y, y) \approx t_2(x, y, y) = y$. Exchange $x$ and $y$ in the last identity: $t_1(y, x, x) \approx x$. These are the three identities of @eq:jns-majority, so $t_1$ is a majority term.
 2. $t_0 = u_k = t(x, \dots, x) \approx x$ and $t_{2k} = u_0 = t(z, \dots, z) \approx z$. With $z = x$, each $u_j$ becomes $t(x, \dots, x)$ and each $v_j$ becomes a term with one $y$ among $x$'s. So $t_i(x, y, x) \approx x$ by @eq:jns-nu. For the even steps,
 $$ t_{2i}(x, x, y) = t(\underbrace{x, \dots, x}_{k-i}, \underbrace{y, \dots, y}_{i}) = t_{2i+1}(x, x, y) , $$
 since $v_{k-1-i}$ has $x$ in its first $k - 1 - i$ places, and its variable $y$ in place $k - i$ becomes $x$. For the odd steps,
@@ -165,8 +165,8 @@ $$ t_{2i+1}(x, y, y) = t(\underbrace{x, \dots, x}_{k-1-i}, \underbrace{y, \dots,
 :::
 
 ::: solution exr:jns-nu-not-majority
-1. With three arguments $1$ and one $0$, at least two are $1$, so $f = 1$. With three arguments $0$ and one $1$, at most one is $1$, so $f = 0$. So $f$ satisfies @eq:jns-nu, and $\mathsf{V}(A)$ is congruence distributive by @prop:jns-nu-cd.
-2. Let $r_1, \dots, r_4 \in R$. Each $r_j$ has a coordinate equal to $1$. Pick one for each $j$. These are four choices among three coordinates, so some coordinate $i$ is picked twice. Then at least two of $r_1(i), \dots, r_4(i)$ are $1$, so $f(r_1, \dots, r_4)$ has $1$ in place $i$, and lies in $R$.
+1. If all four arguments are equal to $a$, then $f = a$, since four $1$s give $1$ and four $0$s give $0$. With three arguments $1$ and one $0$, at least two are $1$, so $f = 1$. With three arguments $0$ and one $1$, at most one is $1$, so $f = 0$. So $f$ satisfies @eq:jns-nu, and $\mathsf{V}(A)$ is congruence distributive by @prop:jns-nu-cd.
+2. Let $r_1, \dots, r_4 \in R$. Each $r_j$ has a coordinate equal to $1$. For each $j$, choose one such coordinate. We make four choices among three coordinates, so we choose some coordinate $i$ twice. Then at least two of $r_1(i), \dots, r_4(i)$ are $1$, so $f(r_1, \dots, r_4)$ has $1$ in place $i$, and lies in $R$.
 3. Two of any three elements of $\{0, 1\}$ are equal, so a majority operation must take that common value everywhere. So there is only one. It sends the columns $(1, 0, 0)$, $(0, 1, 0)$, $(0, 0, 1)$ of $R$ to $(0, 0, 0) \notin R$. A majority term $m$ would make $m^A$ this operation. But $m^{A^3}$ maps $R^3$ into $R$, by @prop:hsp-term-preserved (3) and (4). So there is no majority term.
 :::
 
@@ -181,8 +181,26 @@ Each coefficient $c \in \mathbb{Z}/p$ is the term $1 + \dots + 1$ or $0$. So eac
 2. Let $T = \{ a : f(a) = 1 \}$. It contains $(1, \dots, 1)$. For $a \in T$ the set $\{ i : a(i) = 1 \}$ is not empty, since $f(0, \dots, 0) = 0$. Put
 $$ g = \bigvee_{a \in T} \ \bigwedge_{a(i) = 1} x_i . $$
 If $f(b) = 1$, then the joinand for $a = b$ is $1$ at $b$. If $f(b) = 0$ and $a \in T$, then $a \not\le b$, since $f$ is monotone. So some $i$ has $a(i) = 1$ and $b(i) = 0$, and the joinand for $a$ is $0$ at $b$. So $g^{\mathbf{2}} = f$.
-3. By parts 1 and 2, the ternary term operations are the monotone $f$ with $f(0, 0, 0) = 0$ and $f(1, 1, 1) = 1$. A monotone $f$ is fixed by its set of minimal points with value $1$, an antichain of $\{0, 1\}^3$. The antichains of the subsets of $\{1, 2, 3\}$ number $1 + 8 + 9 + 2 = 20$, by size $0$, $1$, $2$ and $3$. Remove the empty antichain, for the constant $0$, and $\{\varnothing\}$, for the constant $1$. This leaves $18$.
+3. By parts 1 and 2, the ternary term operations are the monotone $f$ with $f(0, 0, 0) = 0$ and $f(1, 1, 1) = 1$. The set of the minimal points with value $1$, an antichain of $\{0, 1\}^3$, determines a monotone $f$. The antichains of the subsets of $\{1, 2, 3\}$ number $1 + 8 + 9 + 2 = 20$, by size $0$, $1$, $2$ and $3$. Remove the empty antichain, for the constant $0$, and $\{\varnothing\}$, for the constant $1$. This leaves $18$.
 4. The values changed from $a \wedge b$ are at $(0, 2)$ and $(2, 0)$, from $0$ to $1$. The points below $(0, 2)$ are $(0, 0)$ and $(0, 1)$, with value $0$. The points above are $(1, 2)$ and $(2, 2)$, with values $1$ and $2$. The same holds at $(2, 0)$, so $f$ is monotone. No point of the diagonal changed, so $f(a, a) = a \wedge a = a$. The set $S = \{(0, 0), (2, 1)\}$ is a sublattice of $\{0, 1, 2\}^2$, since it is a chain. But $f((0, 0), (2, 1)) = (f(0, 2), f(0, 1)) = (1, 0) \notin S$. By @prop:hsp-term-preserved (3) and (4) a term operation preserves $S$, so $f$ is not one.
+:::
+
+::: solution exr:jns-majority-count
+1. By @exr:jns-lattice-two-clone (1), $f$ is monotone. From $x \wedge y \le x$, $x \wedge y \le y$ and the majority law we get
+$$ x \wedge y = f(x \wedge y, x \wedge y, z) \le f(x, y, z) . $$
+In the same way, $x \wedge z = f(x \wedge z, y, x \wedge z) \le f(x, y, z)$ and $y \wedge z = f(x, y \wedge z, y \wedge z) \le f(x, y, z)$. So $m \le f$. The dual argument, with $x \vee y$, $x \vee z$ and $y \vee z$, gives $f \le m'$.
+2. By @exr:mdi-median, $m = m'$ in a distributive lattice, so each majority term operation is $m$. The median is one, by @prop:jns-majority-cd. So there is exactly one.
+3. At a point with two equal arguments, each majority operation takes the repeated value. Now let $a, b, c \in M_3$ be distinct. If $a = 0$, then $m(0, b, c) = b \wedge c$ and $m'(0, b, c) = b \wedge c \wedge (b \vee c) = b \wedge c$. If $a = 1$, then $m(1, b, c) = b \vee c = m'(1, b, c)$. By symmetry the same holds when $b$ or $c$ is $0$ or $1$. The other points are the $6$ orderings of the atoms $u, v, w$, where $m = 0$ and $m' = 1$. So by part 1 each majority term operation $f$ agrees with $m$ outside these six points.
+
+Each permutation $\sigma$ of the atoms, with $\sigma(0) = 0$ and $\sigma(1) = 1$, is an automorphism of $M_3$. By @prop:hsp-term-preserved (1), $f(\sigma a, \sigma b, \sigma c) = \sigma f(a, b, c)$. Each ordering of the atoms is $(\sigma u, \sigma v, \sigma w)$ for exactly one $\sigma$. So the value $e = f(u, v, w)$ determines $f$, and there are at most $5$ majority term operations. All five values of $e$ occur. The median gives $e = 0$, and $m'$ gives $e = 1$. The terms $m \vee (x \wedge m')$, $m \vee (y \wedge m')$ and $m \vee (z \wedge m')$ give $e = u$, $e = v$ and $e = w$. They are majority terms: at a point with a repeated value $s$, we have $m = m' = s$, so each of them takes the value $s \vee (t \wedge s) = s$, with $t$ the value of its variable. So $M_3$ has exactly $5$ majority term operations.
+4. Part 3 showed in each lattice that $m = m'$ at the points where an argument is $0$ or $1$ or two arguments are equal. In $N_5$ the other points are the $6$ orderings of $a, b, c$. There $m = a$ and $m' = b$, as in @exr:jns-median-majority. By part 1, a majority term operation agrees with $m$ outside these six points, and takes a value in $\{a, b\}$ at each of them. So there are at most $2^6 = 64$.
+
+Let $q = x \wedge m' \wedge (y \vee (x \wedge z))$ and $g = m \vee q$. At a point with a repeated value $s$, we have $m = m' = s$ and $q \le m'$, so $g = s$. So $g$ is a majority term. At the six orderings, $q = x \wedge b \wedge (y \vee (x \wedge z))$. If $x = c$, then $q \le c \wedge b = 0$. If $x = a$, then $q \le a$. At $(b, a, c)$ we get $q = b \wedge (a \vee 0) = a$. At $(b, c, a)$ we get $q = b \wedge (c \vee a) = b$. So $g$ takes the value $b$ at $(b, c, a)$ and the value $a$ at the other five orderings.
+
+A permutation of the variables of $g$ gives a majority term again, and it moves the point where the value is $b$. So for each ordering $\tau$ there is a majority term $g_\tau$ with the value $b$ at $\tau$ only. For a set $T$ of orderings, the join of $m$ and of the $g_\tau$ with $\tau \in T$ is a majority term, with the value $b$ exactly on $T$. So all $64$ choices occur.
+5. A lattice with $n \ge 2$ elements has a least element, a greatest element, and $n - 2$ elements between them. Up to isomorphism, the ordered sets with at most three elements are these nine. There is the empty one, one point, the chain and the antichain of two points, and five with three points. The five are the chain, the antichain, a chain of two with one more point, one point below two, and two points below one. A least and a greatest element added to each give a lattice. So there are $10$ lattices with at most five elements: the chains with $1$ to $5$ elements, $\mathbf{2} \times \mathbf{2}$, $\mathbf{2} \times \mathbf{2}$ with a new least element, $\mathbf{2} \times \mathbf{2}$ with a new greatest element, $M_3$ and $N_5$.
+
+The first eight have no sublattice isomorphic to $M_3$ or to $N_5$. So they are distributive by @thm:mdi-birkhoff-criterion, and each has exactly one majority term operation by part 2. The lattice $M_3$ has $5$, and $N_5$ has $64$. The test `TestMajorityCount` in `examples/A14/jonsson` computes the ternary term operations of the ten lattices, and it finds these numbers.
 :::
 
 ::: solution exr:jns-lean
