@@ -2,7 +2,7 @@ code: D6
 title: Algebraic Combinatorics
 slug: algebraic-combinatorics
 level: graduate
-budget: 451
+budget: 449
 prerequisites: [D2, A8]
 lean_lib: D6
 chapters:
