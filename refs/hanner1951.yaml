@@ -1,0 +1,11 @@
+key: hanner1951
+type: article
+authors: [Olof Hanner]
+title: Some theorems on absolute neighborhood retracts
+journal: Arkiv för Matematik
+volume: 1
+year: 1951
+pages: 389-408
+doi: 10.1007/bf02591376
+open: true
+note: Proves that a separable metrizable space that is locally an ANR is an ANR (Theorem 3.2), so manifolds are ANRs.

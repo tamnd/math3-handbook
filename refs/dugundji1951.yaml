@@ -1,0 +1,11 @@
+key: dugundji1951
+type: article
+authors: [James Dugundji]
+title: An extension of Tietze's theorem
+journal: Pacific Journal of Mathematics
+volume: 1
+year: 1951
+pages: 353-367
+doi: 10.2140/pjm.1951.1.353
+open: true
+note: Proves that a map from a closed set of a metric space into a locally convex linear space extends to the whole space with values in the convex hull of its image (Theorem 4.1).
