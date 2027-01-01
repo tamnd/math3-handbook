@@ -18,4 +18,4 @@ Chương 6 dùng các hàm cỡ của @sec:uinv-gauge và các tích của @sec:
 
 ## Sách khác
 
-Bhatia [@bhatia1997] là một cuốn sách chuẩn về giải tích ma trận; Chương IV của sách đó bàn về các chuẩn đối xứng. Horn và Johnson [@hornjohnson1991] là một tập thứ hai về các chủ đề trong giải tích ma trận.
+Bhatia [@bhatia1997] là một cuốn sách tham khảo tiêu chuẩn về giải tích ma trận; Chương IV của sách đó bàn về các chuẩn đối xứng. Horn và Johnson [@hornjohnson1991] là một tập thứ hai về các chủ đề trong giải tích ma trận.

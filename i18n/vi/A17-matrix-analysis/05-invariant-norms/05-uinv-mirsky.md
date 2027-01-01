@@ -49,7 +49,7 @@ $$ \Phi(z) = \Phi(y) \le \Phi(\sigma(A) - \sigma(B)) \le \lVert A - B \rVert_\Ph
 Với $k \ge n$, danh sách $z$ là $0$, và khẳng định là rõ ràng.
 :::
 
-Vậy một ma trận $A_k$ là một xấp xỉ tốt nhất có hạng không quá $k$ trong mọi chuẩn bất biến unita cùng một lúc. Với các ma trận thực và chuẩn toán tử hoặc chuẩn Frobenius, đây là định lý của Eckart và Young (@thm:eckart-young). Ở Mục 5.1 ta đã thấy rằng trong một số chuẩn có thể có những xấp xỉ tốt nhất khác.
+Vậy cùng một ma trận $A_k$ là một xấp xỉ tốt nhất có hạng không quá $k$ trong mọi chuẩn bất biến unita cùng một lúc. Với các ma trận thực và chuẩn toán tử hoặc chuẩn Frobenius, đây là định lý của Eckart và Young (@thm:eckart-young). Ở Mục 5.1 ta đã thấy rằng trong một số chuẩn có thể có những xấp xỉ tốt nhất khác.
 
 ::: example ex:uinv-rank-one-three (Một xấp xỉ tốt nhất hạng 1)
 Cho
@@ -76,6 +76,6 @@ Hai danh sách phải cùng một thứ tự. Với $A = B = \operatorname{diag}
 
 ::: check chk:uinv-mirsky
 1. Tìm $A_1$ với $A = \operatorname{diag}(1, 4, 2)$, và khoảng cách từ $A$ đến các ma trận có hạng không quá $1$ theo chuẩn vết.
-2. Kiểm tra @thm:uinv-mirsky với $A = \operatorname{diag}(3, 1)$ và $B = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, các giá trị kỳ dị của $B$ là $(\sqrt 5 \pm 1)/2$.
+2. Kiểm tra @thm:uinv-mirsky với $A = \operatorname{diag}(3, 1)$ và $B = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$; ma trận $B$ có các giá trị kỳ dị là $(\sqrt 5 \pm 1)/2$.
 3. Vì sao một ma trận có hạng không quá $k$ có $\sigma_{k + 1} = 0$?
 :::

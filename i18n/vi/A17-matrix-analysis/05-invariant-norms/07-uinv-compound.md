@@ -13,7 +13,7 @@ Cho $A$ là một ma trận cỡ $m \times n$ và $1 \le k \le \min(m, n)$. Vớ
 Ta gọi ma trận $C_k(A)$ cỡ $\binom{m}{k} \times \binom{n}{k}$ có phần tử $\det A[S, T]$ ở hàng $S$ và cột $T$ là **ma trận phức hợp** thứ $k$ của $A$. Theo @prop:wedge-compound, nó là ma trận của ánh xạ $\Lambda^kA$ trên các lũy thừa ngoài, trong các cơ sở $e_S$ được liệt kê theo thứ tự này. Vậy $C_1(A) = A$, và $C_n(A) = (\det A)$ với một ma trận vuông $A$ cỡ $n$.
 
 ::: proposition prop:uinv-compound (Các ma trận phức hợp) {lean="none: Mathlib có cơ sở của một lũy thừa ngoài, nhưng không có ma trận phức hợp của một ma trận"}
-Cho $1 \le k$, với $k$ nhiều nhất bằng mỗi cỡ ở dưới.
+Cho $1 \le k$, với $k$ không vượt quá mỗi cỡ ở dưới.
 
 1. $C_k(AB) = C_k(A)C_k(B)$ với một ma trận $A$ cỡ $m \times n$ và một ma trận $B$ cỡ $n \times q$.
 2. $C_k(A^*) = C_k(A)^*$, và $C_k(I_n)$ là ma trận đơn vị.
@@ -78,7 +78,7 @@ Hàm $f(t) = t^p$ tăng trên $[0, \infty)$, và $f(e^t) = e^{pt}$ lồi. Theo @
 Với $p = 1$ và $k = n$, điều này cho $|\operatorname{tr} A| \le \sum_i |\lambda_i| \le \sum_i \sigma_i$. Với $p = 2$ và $k = n$, nó cho $\sum_i |\lambda_i|^2 \le \operatorname{tr} A^*A$, và đó là bất đẳng thức Schur của Chương 1. @fig:uinv-weyl so sánh hai danh sách với một ma trận ngẫu nhiên.
 
 ::: figure fig:uinv-weyl {fig=a17-uinv-weyl width=0.95}
-Với một ma trận thực ngẫu nhiên $A$ cỡ $8 \times 8$ với một hạt giống ngẫu nhiên cố định, các tổng $\sum_{i \le k} \log |\lambda_i(A)|$ (xanh dương, chấm tròn) và $\sum_{i \le k} \log \sigma_i(A)$ (cam, chấm rỗng) với $k = 1, \dots, 8$. Hãy thấy rằng đường xanh dương luôn nằm dưới đường cam, như @thm:uinv-weyl-majorant nói, và hai đường gặp nhau tại $k = 8$, nơi cả hai tổng đều bằng $\log |\det A|$.
+Với một ma trận thực ngẫu nhiên $A$ cỡ $8 \times 8$ với một hạt giống ngẫu nhiên cố định, các tổng $\sum_{i \le k} \log |\lambda_i(A)|$ (xanh dương, chấm tròn) và $\sum_{i \le k} \log \sigma_i(A)$ (cam, chấm rỗng) với $k = 1, \dots, 8$. Hãy để ý rằng đường xanh dương luôn nằm dưới đường cam, như @thm:uinv-weyl-majorant nói, và hai đường gặp nhau tại $k = 8$, nơi cả hai tổng đều bằng $\log |\det A|$.
 :::
 
 Cùng phương pháp đó so sánh các giá trị kỳ dị của một tích với các giá trị kỳ dị của các nhân tử. Ta viết $\sigma(A)\sigma(B)$ cho danh sách có các phần tử $\sigma_i(A)\sigma_i(B)$. Danh sách này giảm.
@@ -101,6 +101,6 @@ Như trước, @prop:majz-log cho $\sum_{i \le k} \sigma_i(AB)^p \le \sum_{i \le
 
 ::: check chk:uinv-compound
 1. Tìm $C_2(\operatorname{diag}(a, b, c))$.
-2. Kiểm tra @thm:uinv-weyl-majorant với $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, các giá trị kỳ dị của $A$ là $(\sqrt 5 \pm 1)/2$.
+2. Kiểm tra @thm:uinv-weyl-majorant với $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$; ma trận $A$ có các giá trị kỳ dị là $(\sqrt 5 \pm 1)/2$.
 3. Cho $A \in M_n$ khả nghịch. Vì sao $C_k(A)$ khả nghịch, và nghịch đảo của nó là gì?
 :::

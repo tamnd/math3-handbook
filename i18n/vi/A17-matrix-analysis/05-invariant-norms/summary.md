@@ -12,7 +12,7 @@ reviewed_by: ""
 - Bất đẳng thức vết von Neumann: $|\operatorname{tr} A^*B| \le \sum_i \sigma_i(A)\sigma_i(B)$. Do đó chuẩn đối ngẫu của $\lVert \cdot \rVert_\Phi$ là $\lVert \cdot \rVert_{\Phi'}$ với hàm cỡ đối ngẫu $\Phi'$, và bất đẳng thức Hölder đúng cho các chuẩn Schatten. Ngoài ra $\lVert XAY \rVert_\Phi \le \lVert X \rVert \lVert A \rVert_\Phi \lVert Y \rVert$.
 - Mirsky: $|\sigma(A) - \sigma(B)| \prec_w \sigma(A - B)$. Vậy phân tích giá trị kỳ dị cắt cụt $A_k$ là một xấp xỉ tốt nhất có hạng không quá $k$ trong mọi chuẩn bất biến unita. Với $A$ và $B$ Hermite, ta cũng có $\Phi(\lambda(A) - \lambda(B)) \le \lVert A - B \rVert_\Phi$.
 - Trong mọi chuẩn bất biến unita, nhân tử cực $U$ của $A = UP$ là một ma trận unita gần nhất với $A$. Phần Hermite $(A + A^*)/2$ là một ma trận Hermite gần nhất.
-- Ma trận phức hợp $C_k(A)$ gồm các định thức con cỡ $k$ có tính nhân. Các trị riêng của nó là các tích của $k$ trị riêng của $A$, và các giá trị kỳ dị của nó là các tích của $k$ giá trị kỳ dị. Điều này cho định lý trội Weyl $|\lambda(A)| \prec_{\log} \sigma(A)$ và định lý Horn $\sigma(AB) \prec_{\log} \sigma(A)\sigma(B)$.
+- Ma trận phức hợp $C_k(A)$, gồm các định thức con cỡ $k$, có tính nhân. Các trị riêng của nó là các tích của $k$ trị riêng của $A$, và các giá trị kỳ dị của nó là các tích của $k$ giá trị kỳ dị. Điều này cho định lý trội Weyl $|\lambda(A)| \prec_{\log} \sigma(A)$ và định lý Horn $\sigma(AB) \prec_{\log} \sigma(A)\sigma(B)$.
 - Bất đẳng thức giữa trung bình cộng và trung bình nhân cho ma trận: $2\sigma_j(A^*B) \le \lambda_j(AA^* + BB^*)$, nên $2\lVert A^*B \rVert_\Phi \le \lVert AA^* + BB^* \rVert_\Phi$.
 
 ## Ký hiệu

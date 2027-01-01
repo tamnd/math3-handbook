@@ -11,7 +11,7 @@ Let $a_1 \ge a_2 \ge \dots \ge a_n \ge 0$, and let $u, v \in \mathbb{R}^n$ with 
 ::: proof
 Put $U_k = u_1 + \dots + u_k$ with $U_0 = 0$, and put $a_{n + 1} = 0$. Then
 $$ \sum_{i = 1}^n a_iu_i = \sum_{i = 1}^n a_i(U_i - U_{i - 1}) = \sum_{k = 1}^n (a_k - a_{k + 1})U_k . $$
-Each $a_k - a_{k + 1}$ is $\ge 0$. So the sum does not decrease when each $U_k$ is replaced by the larger number $V_k = v_1 + \dots + v_k$, and the same identity for $v$ gives the claim.
+Each $a_k - a_{k + 1}$ is $\ge 0$. So the sum does not decrease when each $U_k$ is replaced by $V_k = v_1 + \dots + v_k$, which is at least $U_k$, and the same identity for $v$ gives the claim.
 :::
 
 ::: theorem thm:uinv-trace (von Neumann's trace inequality) {lean="none: Mathlib has no singular value decomposition of a complex matrix"}

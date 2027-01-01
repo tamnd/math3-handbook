@@ -29,7 +29,7 @@ Cho $A = \begin{pmatrix} 2 & 0 \\ 0 & 0 \end{pmatrix}$. Khi đó $P = A$, và $A
 Với một ma trận thực $A$ cỡ $2 \times 2$ có $\det A > 0$, nhân tử cực $U$ là một phép quay. Thật vậy, $P$ là thực, vì nó là căn bậc hai dương của ma trận thực $A^TA$. Vậy $U = AP^{-1}$ là trực giao thực, và $\det U = \det A/\det P > 0$. @fig:uinv-nearest cho thấy khoảng cách từ một ma trận như vậy đến mọi phép quay.
 
 ::: figure fig:uinv-nearest {fig=a17-uinv-nearest width=0.95}
-Khoảng cách từ $A = \begin{pmatrix} 2 & 1 \\ 0 & 1 \end{pmatrix}$ đến phép quay $R(\theta)$ một góc $\theta$, theo chuẩn toán tử (xanh dương) và chuẩn Frobenius (cam). Đường thẳng đứng đánh dấu góc của nhân tử cực $U$, nơi cả hai đường cong có giá trị nhỏ nhất. Các đường nét đứt ở các độ cao $\lVert A - U \rVert = \sigma_1(A) - 1$ và $\lVert A + U \rVert = \sigma_1(A) + 1$. Hãy thấy rằng giá trị lớn nhất ở $-U$, cách nửa vòng, như @thm:uinv-nearest-unitary nói.
+Khoảng cách từ $A = \begin{pmatrix} 2 & 1 \\ 0 & 1 \end{pmatrix}$ đến phép quay $R(\theta)$ một góc $\theta$, theo chuẩn toán tử (xanh dương) và chuẩn Frobenius (cam). Đường thẳng đứng đánh dấu góc của nhân tử cực $U$, nơi cả hai đường cong có giá trị nhỏ nhất. Các đường nét đứt ở các độ cao $\lVert A - U \rVert = \sigma_1(A) - 1$ và $\lVert A + U \rVert = \sigma_1(A) + 1$. Hãy để ý rằng giá trị lớn nhất ở $-U$, cách nửa vòng, như @thm:uinv-nearest-unitary nói.
 :::
 
 Tìm ma trận Hermite gần nhất thì dễ hơn, và chứng minh chỉ dùng bất đẳng thức tam giác.

@@ -48,7 +48,7 @@ assert AT[1] - AT[0] > 0.3 and HI[0] - AF > 0.8
 
 ALT = ("A graph with the angle theta from -pi to pi on the horizontal axis. Two wave-shaped curves have their "
        "lowest values, about 1.29, at theta = arctan(-1/3), about -0.32, marked by a vertical grey line, and "
-       "their highest values half a turn later, at about 2.82. The Frobenius curve lies above the operator norm "
+       "their highest values half a turn later, at theta about 2.82. The Frobenius curve lies above the operator norm "
        "curve and reaches about 3.79; the operator norm curve reaches 3.29. Two dashed lines mark the heights "
        "1.29 and 3.29.")
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.34pt" height="181.77pt" viewBox="0 0 376.34 181.77">
 <!-- figure a17-uinv-nearest from figs/A17/a17-uinv-nearest.py, function nearest; fig:uinv-nearest -->
-<metadata id="m3-figure">{"name": "a17-uinv-nearest", "source": "figs/A17/a17-uinv-nearest.py", "function": "nearest", "labels": ["fig:uinv-nearest"], "sha256": "a18899109f52acfe9750eefd8d4a26b1b92bffb4365fa8de6f8beb19e8d403c6", "alt": "Một đồ thị với góc theta từ -pi đến pi trên trục ngang. Hai đường cong dạng sóng có giá trị thấp nhất, khoảng 1.29, tại theta = arctan(-1/3), khoảng -0.32, được đánh dấu bằng một đường thẳng đứng màu xám, và có giá trị cao nhất sau đó nửa vòng, tại khoảng 2.82. Đường cong Frobenius nằm trên đường cong của chuẩn toán tử và lên đến khoảng 3.79; đường cong của chuẩn toán tử lên đến 3.29. Hai đường nét đứt đánh dấu các độ cao 1.29 và 3.29."}</metadata>
+<metadata id="m3-figure">{"name": "a17-uinv-nearest", "source": "figs/A17/a17-uinv-nearest.py", "function": "nearest", "labels": ["fig:uinv-nearest"], "sha256": "9ee7e6598609abd0cc411adb8dac1559a22b1ade1f6baed305fef76dbc4f6d3c", "alt": "Một đồ thị với góc theta từ -pi đến pi trên trục ngang. Hai đường cong dạng sóng có giá trị thấp nhất, khoảng 1.29, tại theta = arctan(-1/3), khoảng -0.32, được đánh dấu bằng một đường thẳng đứng màu xám, và có giá trị cao nhất sau đó nửa vòng, tại theta khoảng 2.82. Đường cong Frobenius nằm trên đường cong của chuẩn toán tử và lên đến khoảng 3.79; đường cong của chuẩn toán tử lên đến 3.29. Hai đường nét đứt đánh dấu các độ cao 1.29 và 3.29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

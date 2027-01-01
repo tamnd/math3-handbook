@@ -21,7 +21,7 @@ và với $1 \le k \le n$, đặt $\Phi_{(k)}(x) = S_k(|x|)$, tổng của $k$ s
 @fig:uinv-gauges cho thấy các quả cầu đơn vị của một vài hàm trong số này với $n = 2$.
 
 ::: figure fig:uinv-gauges {fig=a17-uinv-gauges width=0.95}
-Các quả cầu đơn vị $\{x \in \mathbb{R}^2 : \Phi(x) \le 1\}$ của $\Phi_1$ (xanh mòng két), $\Phi_{3/2}$ (tím), $\Phi_2$ (cam), $\Phi_4$ (đỏ) và $\Phi_\infty$ (xanh dương). Với $n = 2$, các hàm Ky Fan là $\Phi_{(1)} = \Phi_\infty$ và $\Phi_{(2)} = \Phi_1$. Hãy thấy rằng mỗi quả cầu nằm giữa hình vuông xanh mòng két và hình vuông xanh dương, như @eq:uinv-gauge-bounds nói. Mỗi quả cầu không đổi qua các phép đối xứng qua các đường nét đứt.
+Các quả cầu đơn vị $\{x \in \mathbb{R}^2 : \Phi(x) \le 1\}$ của $\Phi_1$ (xanh mòng két), $\Phi_{3/2}$ (tím), $\Phi_2$ (cam), $\Phi_4$ (đỏ) và $\Phi_\infty$ (xanh dương). Với $n = 2$, các hàm Ky Fan là $\Phi_{(1)} = \Phi_\infty$ và $\Phi_{(2)} = \Phi_1$. Hãy để ý rằng mỗi quả cầu nằm giữa hình vuông xanh mòng két và hình vuông xanh dương, như @eq:uinv-gauge-bounds nói. Mỗi quả cầu không đổi qua các phép đối xứng qua các đường nét đứt.
 :::
 
 ::: lemma lem:uinv-gauge-monotone (Các hàm cỡ là đơn điệu) {lean="none: Mathlib không có hàm cỡ đối xứng và không có tính trội"}
@@ -94,7 +94,7 @@ Phần 3. Phần 2 nói rằng chuẩn $\lVert \cdot \rVert_{\Phi_N}$ là $N$. N
 
 Vậy mỗi chuẩn bất biến unita có dạng $\lVert \cdot \rVert_\Phi$, và từ nay ta dùng ký hiệu này. Các chuẩn của các ví dụ có tên riêng. Chuẩn Ky Fan $k$ là tổng của $k$ giá trị kỳ dị lớn nhất,
 $$ \lVert A \rVert_{(k)} = \sigma_1(A) + \dots + \sigma_k(A) , $$
-chuẩn của $\Phi_{(k)}$. Chuẩn Schatten $p$ là chuẩn của $\Phi_p$: $\lVert A \rVert_p = (\sum_i \sigma_i(A)^p)^{1/p}$ với $1 \le p < \infty$, và $\lVert A \rVert_\infty = \sigma_1(A) = \lVert A \rVert$. Chuẩn Schatten $2$ là chuẩn Frobenius, vì $\sum_i \sigma_i(A)^2 = \operatorname{tr} A^*A$. Chuẩn Schatten $1$ $\lVert A \rVert_1 = \lVert A \rVert_{(n)}$ là chuẩn vết, còn gọi là chuẩn hạt nhân. Ở Mục 5.1 ta đã gặp $\lVert \cdot \rVert_\infty$, $\lVert \cdot \rVert_2$ và $\lVert \cdot \rVert_1$.
+chuẩn của $\Phi_{(k)}$. Chuẩn Schatten $p$ là chuẩn của $\Phi_p$: $\lVert A \rVert_p = (\sum_i \sigma_i(A)^p)^{1/p}$ với $1 \le p < \infty$, và $\lVert A \rVert_\infty = \sigma_1(A) = \lVert A \rVert$. Chuẩn Schatten $2$ là chuẩn Frobenius, vì $\sum_i \sigma_i(A)^2 = \operatorname{tr} A^*A$. Chuẩn Schatten $1$, tức $\lVert A \rVert_1 = \lVert A \rVert_{(n)}$, là chuẩn vết, còn gọi là chuẩn hạt nhân. Ở Mục 5.1 ta đã gặp $\lVert \cdot \rVert_\infty$, $\lVert \cdot \rVert_2$ và $\lVert \cdot \rVert_1$.
 
 Một chuẩn bất biến unita trên các ma trận chữ nhật được xây dựng theo cùng cách. Cho $A$ là ma trận cỡ $m \times n$, đặt $s = \max(m, n)$, và cho $\hat A$ là ma trận cỡ $s \times s$ có $A$ ở góc trên bên trái và các số $0$ ở các chỗ còn lại. Khi đó $\hat A^*\hat A$ có các trị riêng của $A^*A$ và một số số $0$, nên $\sigma_i(\hat A) = \sigma_i(A)$ với mỗi $i$. Với một hàm cỡ đối xứng $\Phi$ trên $\mathbb{R}^s$, ta đặt $\lVert A \rVert_\Phi = \lVert \hat A \rVert_\Phi = \Phi(\sigma_1(A), \dots, \sigma_s(A))$. Khi đó các kết quả của chương này cho ma trận vuông áp dụng được cho $\hat A$. Chương 6 dùng dạng này.
 

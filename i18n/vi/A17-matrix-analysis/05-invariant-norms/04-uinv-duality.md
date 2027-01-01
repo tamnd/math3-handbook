@@ -1,7 +1,7 @@
 ---
 title: Vết và tính đối ngẫu
 source: content/A17-matrix-analysis/05-invariant-norms/04-uinv-duality.md
-source_hash: "3d948fcb"
+source_hash: "18d5a425"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Cho $a_1 \ge a_2 \ge \dots \ge a_n \ge 0$, và cho $u, v \in \mathbb{R}^n$ với
 ::: proof
 Đặt $U_k = u_1 + \dots + u_k$ với $U_0 = 0$, và đặt $a_{n + 1} = 0$. Khi đó
 $$ \sum_{i = 1}^n a_iu_i = \sum_{i = 1}^n a_i(U_i - U_{i - 1}) = \sum_{k = 1}^n (a_k - a_{k + 1})U_k . $$
-Mỗi $a_k - a_{k + 1}$ là $\ge 0$. Vậy tổng không nhỏ đi khi ta thay mỗi $U_k$ bằng $V_k = v_1 + \dots + v_k$, một số lớn hơn nó, và cùng đồng nhất thức đó cho $v$ cho khẳng định.
+Mỗi $a_k - a_{k + 1}$ là $\ge 0$. Vậy tổng không nhỏ đi khi ta thay mỗi $U_k$ bằng $V_k = v_1 + \dots + v_k$, một số không nhỏ hơn nó, và cùng đồng nhất thức đó cho $v$ cho khẳng định.
 :::
 
 ::: theorem thm:uinv-trace (Bất đẳng thức vết von Neumann) {lean="none: Mathlib không có phân tích giá trị kỳ dị của một ma trận phức"}
@@ -38,7 +38,7 @@ và vết của ma trận này là $\sum_i \sigma_i(A)\sigma_i(B)$.
 
 Ta gọi @eq:uinv-trace là **bất đẳng thức vết von Neumann**. Với $A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ và $B = A$, vế trái là $0$ và vế phải là $1$, nên bất đẳng thức có thể là chặt.
 
-Bây giờ đến tính đối ngẫu. Với một chuẩn $N$ trên $M_n$, chuẩn đối ngẫu của nó là $N'(B) = \max\{|\operatorname{tr} A^*B| : N(A) \le 1\}$. Đó là chuẩn đối ngẫu đối với tích trong $\operatorname{tr} A^*B$, tích này tuyến tính theo $B$. Giá trị lớn nhất tồn tại, vì quả cầu đơn vị của $N$ đóng và bị chặn. Với các danh sách, ta làm cùng một cách dựng.
+Bây giờ đến tính đối ngẫu. Với một chuẩn $N$ trên $M_n$, chuẩn đối ngẫu của nó là $N'(B) = \max\{|\operatorname{tr} A^*B| : N(A) \le 1\}$. Đó là chuẩn đối ngẫu đối với tích trong $\operatorname{tr} A^*B$, tích này tuyến tính theo $B$. Giá trị lớn nhất tồn tại, vì quả cầu đơn vị của $N$ đóng và bị chặn. Với các danh sách, ta dựng theo cùng cách đó.
 
 ::: definition def:uinv-dual-gauge (Hàm cỡ đối ngẫu) {lean="none: Mathlib có các chuẩn đối ngẫu, nhưng không có lớp chuẩn này"}
 Cho $\Phi$ là một hàm cỡ đối xứng trên $\mathbb{R}^n$. Khi đó **hàm cỡ đối ngẫu** của nó là
