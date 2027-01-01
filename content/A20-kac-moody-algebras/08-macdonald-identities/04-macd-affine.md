@@ -78,6 +78,8 @@ $$ \prod_{n \ge 1} \Big( (1 - q^n)^\ell \prod_{\alpha \in \dot\Delta} (1 - q^n e
 Each $n(\beta)$ is an integer $\ge 0$, and for each $N$ only finitely many $\beta \in M$ have $n(\beta) \le N$.
 :::
 
+The identities @eq:macd-identity, one for each simple $\dot{\mathfrak{g}}$, are the **Macdonald identities**.
+
 The plan of the proof has four lines.
 
 1. Send the denominator identity of $A$ into a ring of power series in $q$.

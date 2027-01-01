@@ -10,7 +10,7 @@ This section links the chapter to D2, N5 and T4, and the rest of the book does n
 
 The triple product of @thm:macd-triple is the [[jacobi-triple-product>|Jacobi triple product]] of D2, proved here by another method: as the denominator identity of $\widehat{\mathfrak{sl}}_2$. In the same way @cor:macd-euler is the [[pentagonal-number-theorem>|pentagonal number theorem]] of D2. @prop:macd-level-three gives the product sides of the [[rogers-ramanujan-identities>|Rogers-Ramanujan identities]].
 
-A proof by partitions works with one coefficient at a time. As @sec:macd-opening showed, the coefficient of $q^k$ in $\varphi(q)$ is $E(k) - O(k)$, the even partitions of $k$ into distinct parts minus the odd ones. [[franklin-involution>|Franklin's involution]] pairs almost all of them. For a partition into distinct parts, let $s$ be its smallest part, and let $r$ be the length of the run $m, m - 1, m - 2, \dots$ that starts at the largest part $m$.
+A proof by partitions works with one coefficient at a time. As @sec:macd-opening showed, the coefficient of $q^k$ in $\varphi(q)$ is $E(k) - O(k)$: the number of partitions of $k$ into an even number of distinct parts minus the number with an odd number. [[franklin-involution>|Franklin's involution]] pairs almost all of them. For a partition into distinct parts, let $s$ be its smallest part, and let $r$ be the length of the run $m, m - 1, m - 2, \dots$ that starts at the largest part $m$.
 
 - If $s \le r$, remove the smallest part and add $1$ to each of the $s$ largest parts.
 - If $s > r$, subtract $1$ from each of the $r$ largest parts and add a new smallest part $r$.
