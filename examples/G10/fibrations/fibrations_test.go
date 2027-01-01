@@ -31,7 +31,7 @@ func TestNewGroup(t *testing.T) {
 
 func seqOf(ts ...Term) []Term { return ts }
 
-func k(g Group) Term { return KnownTerm("", g) }
+func k(g Group) Term     { return KnownTerm("", g) }
 func u(name string) Term { return UnknownTerm(name) }
 
 func TestRules(t *testing.T) {
