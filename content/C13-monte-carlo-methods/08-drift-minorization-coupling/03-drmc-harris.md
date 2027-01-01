@@ -16,7 +16,7 @@ $$ \rho_\beta(\mu_1 P, \mu_2 P) \le \bar\alpha \, \rho_\beta(\mu_1, \mu_2) . $$
 :::
 
 ::: proof
-*Plan.* (i) By @lem:drmc-lipschitz-norm it is enough to show $|P\varphi(x) - P\varphi(y)| \le \bar\alpha \, d_\beta(x, y)$ when $[\varphi]_\beta \le 1$, and we may take $\|\varphi\|_\beta \le 1$. (ii) If $V(x) + V(y) \ge R$, the drift alone gives the bound. (iii) If $V(x) + V(y) < R$, then $x, y \in C$, and the common part $\varepsilon \nu$ of $P(x, \cdot)$ and $P(y, \cdot)$ cancels. (iv) Duality turns the bound on functions into the bound on measures.
+*Plan.* (i) By @lem:drmc-lipschitz-norm it is enough to show $|P\varphi(x) - P\varphi(y)| \le \bar\alpha \, d_\beta(x, y)$ when $[\varphi]_\beta \le 1$, and we may take $\|\varphi\|_\beta \le 1$. (ii) If $V(x) + V(y) \ge R$, the drift gives the bound. (iii) If $V(x) + V(y) < R$, then $x, y \in C$, and the common part $\varepsilon \nu$ of $P(x, \cdot)$ and $P(y, \cdot)$ cancels. (iv) Duality turns the bound on functions into the bound on measures.
 
 *Constants.* Since $R > 2K/(1 - \gamma)$, $2K/R < 1 - \gamma$, so $\gamma < \gamma_0 < 1$. Then $\frac{2 + \beta\gamma_0 R}{2 + \beta R} < 1$ and $1 - \varepsilon + \varepsilon_0 < 1$, so $\bar\alpha < 1$. The second term in $\bar\alpha$ is a weighted mean of $1$ and $\gamma_0$, so it is at least $\gamma_0$, and $\gamma < \bar\alpha$.
 
@@ -66,7 +66,7 @@ The integrand is at most $M$ and tends to $\min(K/(1 - \gamma), M)$ pointwise as
 $$ \rho_\beta(\mu_{n+1}, \mu_n) = \rho_\beta(\mu_1 P^n, \mu_0 P^n) \le \bar\alpha^n \rho_\beta(\mu_1, \delta_x) \le \bar\alpha^n \bigl( 2 + \beta V(x) + \beta PV(x) \bigr) . $$
 Since $2 d_{TV} = \rho_0 \le \rho_\beta$, the numbers $t_n = \sum_{k \ge n} d_{TV}(\mu_{k+1}, \mu_k)$ are finite and tend to $0$. For $m \ge n$ and $B \in \mathcal{E}$, $|\mu_m(B) - \mu_n(B)| \le t_n$.
 
-*The limit.* So $\pi(B) = \lim_n \mu_n(B)$ exists for every $B \in \mathcal{E}$, and $|\pi(B) - \mu_n(B)| \le t_n$. Clearly $\pi \ge 0$, $\pi(E) = 1$ and $\pi$ is finitely additive. Let $B_1, B_2, \ldots$ be disjoint, and let $D_J = \bigcup_{j > J} B_j$. Given $\eta > 0$, choose $n$ with $t_n < \eta$, and then $J_0$ with $\mu_n(D_J) < \eta$ for $J \ge J_0$; this uses the countable additivity of $\mu_n$. Then $\pi(D_J) \le \mu_n(D_J) + t_n < 2\eta$ for $J \ge J_0$. By finite additivity, $\pi(\bigcup_j B_j) = \sum_{j \le J} \pi(B_j) + \pi(D_J)$, and $\pi(D_J) \to 0$. So $\pi$ is a probability measure, and $d_{TV}(\mu_n, \pi) \le t_n \to 0$.
+*The limit.* So $\pi(B) = \lim_n \mu_n(B)$ exists for every $B \in \mathcal{E}$, and $|\pi(B) - \mu_n(B)| \le t_n$. As a limit of probability measures, $\pi \ge 0$, $\pi(E) = 1$ and $\pi$ is finitely additive. Let $B_1, B_2, \ldots$ be disjoint, and let $D_J = \bigcup_{j > J} B_j$. Given $\eta > 0$, choose $n$ with $t_n < \eta$, and then $J_0$ with $\mu_n(D_J) < \eta$ for $J \ge J_0$; this uses the countable additivity of $\mu_n$. Then $\pi(D_J) \le \mu_n(D_J) + t_n < 2\eta$ for $J \ge J_0$. By finite additivity, $\pi(\bigcup_j B_j) = \sum_{j \le J} \pi(B_j) + \pi(D_J)$, and $\pi(D_J) \to 0$. So $\pi$ is a probability measure, and $d_{TV}(\mu_n, \pi) \le t_n \to 0$.
 
 *Invariance.* For probability measures $\mu$ and $\mu'$ and $B \in \mathcal{E}$, the function $\psi = P(\cdot, B)$ takes values in $[0, 1]$, and @eq:drmc-tv-functions gives $|\mu P(B) - \mu' P(B)| = |\mu(\psi) - \mu'(\psi)| \le d_{TV}(\mu, \mu')$. Hence $d_{TV}(\mu_{n+1}, \pi P) \le d_{TV}(\mu_n, \pi) \to 0$. Since also $d_{TV}(\mu_{n+1}, \pi) \to 0$, $\pi P = \pi$. The bound on $\pi(V)$ is the second step.
 :::
