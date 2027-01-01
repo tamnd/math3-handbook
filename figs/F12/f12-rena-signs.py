@@ -23,7 +23,8 @@ GROUPS = [
      ("R m: 15", r"$\sqrt{-15}$", "fol. 66r")],
     [("p.", "plus", "Algebra 1572, p. 293"),
      ("R.c.", "cube root", "p. 169"),
-     ("p. di m., m. di m.", r"plus $i$ times, minus $i$ times", "p. 293")],
+     ("p. di m., m. di m.", r"plus $i$ times, minus $i$ times", "p. 293"),
+     (r"$\stackrel{3}{\smile}$", "the cube of the unknown", "p. 293")],
     [(LINES, "is equal to", "Whetstone 1557, sig. Ff1v")],
     [("A, E, I, O, V, Y", "sought magnitudes", "Isagoge 1591, fol. 7r"),
      ("B, G, D", "given magnitudes", "fol. 7r"),
@@ -31,7 +32,7 @@ GROUPS = [
      (LINES, "difference, order unknown", "fol. 5v")],
 ]
 ROWS = [r for g in GROUPS for r in g]
-assert len(ROWS) == 15
+assert len(ROWS) == 16
 XS = (0.0, 1.42, 3.4)  # the left edges of the three columns, in inches
 RIGHT = 5.3
 H = 0.185  # the height of a row
@@ -52,12 +53,12 @@ for row in ROWS + [HEAD]:
         end = XS[k + 1] if k < 2 else RIGHT
         assert XS[k] + width(s) < end - 0.05, (s, XS[k] + width(s), end)
 
-ALT = ("A table of three columns, headed Sign, Meaning and Book, year, place, with fifteen rows in six groups, one "
+ALT = ("A table of three columns, headed Sign, Meaning and Book, year, place, with sixteen rows in six groups, one "
        "for each book. Flos, edition of 1862, page 234: minuta .xxii., 22 sixtieths. Quesiti 1554, folio 120v: "
        "cubo, cose, numero, cube, things, number. Ars Magna 1545, folio 30r: p: and m:, plus and minus; R, square "
        "root; R v: cub:, cube root of what follows; aequantur, are equal; and folio 66r: R m: 15, the square "
        "root of -15. Algebra 1572: p., plus, page 293; R.c., cube root, page 169; p. di m. and m. di m., plus i "
-       "times and minus i times, page 293. Whetstone of Witte 1557, signature Ff1v: two long parallel lines, is "
+       "times and minus i times, page 293; a numeral 3 over a small arc, the cube of the unknown, page 293. Whetstone of Witte 1557, signature Ff1v: two long parallel lines, is "
        "equal to. Isagoge 1591: A, E, I, O, V, Y, sought magnitudes, and B, G, D, given magnitudes, folio 7r; minus "
        "and plus in words, and two long parallel lines for a difference whose order is not known, folio 5v.")
 

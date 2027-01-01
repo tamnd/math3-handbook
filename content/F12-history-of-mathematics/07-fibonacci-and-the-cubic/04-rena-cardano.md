@@ -19,7 +19,7 @@ For $p = 6$ and $q = 20$ it returns 2 to fifteen places.
 
 ## The theorem
 
-The comments of the listing name the two facts that make the rule work. We state them with the uniqueness of the root, which the rule takes for granted.
+The theorem states the two facts of the comments, and the uniqueness of the root, which the rule takes for granted.
 
 ::: theorem thm:rena-cardano (Cardano's rule) {lean="none: proved here by hand, and the plan found no Mathlib statement of the rule"}
 Let $p > 0$ and $q > 0$, and let $D = (q/2)^2 + (p/3)^3$.
@@ -47,7 +47,7 @@ The proof does not use the size of $D$ in any other way. So the rule always work
 
 ## The cut of the cube
 
-Cardano proves the rule on fol. 29v for $x^3 + 6x = 20$. He takes two cubes on the sides $AC$ and $CK$ whose difference is 20. The product of $AC$ and $CK$ is 2, a third of the number of things. He cuts $CB$ equal to $CK$ from $AC$ and claims that the rest $AB$ is the thing. His figure is a square cut by lines. His words complete "corpora D A, D C, D E D F", solids on its parts, after chapter VI [@cardano1545, fol. 29v]. In our letters $AC = u$, $CB = v$ and $AB = x$. We give the same argument with a solid cube, as Bombelli does. Bombelli cuts the cube a.b.c.e "in otto pezzi, de i quali due saranno cubi", into eight pieces, of which two are cubes [@bombelli1572, p. 295].
+Cardano proves the rule on fol. 29v and 30r for $x^3 + 6x = 20$. He takes two cubes on the sides $AC$ and $CK$ whose difference is 20. The product of $AC$ and $CK$ is 2, a third of the number of things. He cuts $CB$ equal to $CK$ from $AC$ and claims that the rest $AB$ is the thing. His figure is a square cut by lines. His words complete "corpora D A, D C, D E D F", solids on its parts, after chapter VI [@cardano1545, fol. 29v]. In our letters $AC = u$, $CB = v$ and $AB = x$. We give the same argument with a solid cube. For the cube equal to things and a number, Bombelli cuts the cube a.b.c.e in the same way, "in otto pezzi, de i quali due saranno cubi", into eight pieces, of which two are cubes [@bombelli1572, p. 295].
 
 Take a cube of side $u$ and a corner $O$ of it. On each of the three edges at $O$, mark the point at distance $x = u - v$ from $O$. The three planes through these points, each parallel to a face, cut the cube into eight boxes. @fig:rena-cube shows them. Each edge of a box is $x$ or $v$, so the boxes are of four kinds:
 

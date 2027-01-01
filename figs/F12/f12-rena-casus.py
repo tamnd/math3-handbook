@@ -54,7 +54,7 @@ ALT = ("Two panels. Left: the graph of t cubed minus 3t plus 1 for t from about 
 
 @figure("f12-rena-casus", size=(5.3, 2.5), panels=2, aspect="auto", share=False, alt=ALT)
 def draw(c1, c2):
-    c1.axes(-2.4, 2.2, -4.0, 4.0, xlabel="t", ylabel="", xticks=[-2, -1, 1, 2], yticks=[-4, -2, 2, 4],
+    c1.axes(-2.4, 2.2, -4.0, 4.0, xlabel="t", ylabel="", xticks=[-1, 1, 2], yticks=[-4, -2, 2, 4],
              zero="")
     c1.function(f, -2.3, 2.1, color="series1", width=style.CURVE)
     for r, pos in zip(ROOTS, ("below right", "below left", "above left")):
@@ -62,9 +62,9 @@ def draw(c1, c2):
     c1.label((-1.0, 3.6), "t^3 - 3t + 1", pos="center", size="footnotesize", color="series1")
 
     c2.region(REGION, color="series2", k=0.8)
-    c2.axes(P0, P1, Q0, Q1, xlabel="p", ylabel="q", xticks=[-4, -3, -2, -1, 1], yticks=[-3, -2, -1, 1, 2, 3])
+    c2.axes(P0, P1, Q0, Q1, xlabel="p", ylabel="q", xticks=[-4, -3, -2, 1], yticks=[-3, -2, -1, 1, 2, 3])
     c2.function(bound, PC, 0.0, color="series2", width=style.CURVE)
     c2.function(lambda p: -bound(p), PC, 0.0, color="series2", width=style.CURVE)
-    c2.point((P, Q), "(-3, 1)", pos="above", size="footnotesize")
+    c2.point((P, Q), "(-3, 1)", pos="below", size="footnotesize")
     c2.text((-3.4, -1.2), "three real roots", pos="center", size="footnotesize")
     c2.text((0.15, -2.6), "one real root", pos="right", size="footnotesize")

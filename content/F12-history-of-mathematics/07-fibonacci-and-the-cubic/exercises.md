@@ -63,5 +63,5 @@ Let $p$ and $q$ be real. Prove: if $t^3 + pt + q$ has exactly one real root, the
 :::
 
 ::: exercise exr:rena-poem {level=4 source=tartaglia1554}
-Open problem. Do chapter XI of the Ars Magna and Tartaglia's poem on fol. 120v give rules for the same types of cubic? Compare them line by line, and say what each gives that the other lacks.
+Open problem. Tartaglia's poem on fol. 120v gives rules for three types of cubic. Which chapters of the Ars Magna give rules for the same types? Compare the rules line by line, say what each text gives that the other lacks, and say what the opened sources leave open.
 :::

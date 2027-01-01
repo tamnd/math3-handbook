@@ -1,6 +1,7 @@
 """F12, Chapter 7, fig:rena-timeline. The dates in the opened sources of Chapter 7 on one axis, with a break between
 1202 and 1510. Above the axis are the events that a source reports: del Ferro's rule about thirty years before 1545
-(Cardano 1545, fol. 29v), Tartaglia's finding in 1534 (his poem, Tartaglia 1554, fol. 120v), the talk in Milan on
+(Cardano 1545, fol. 29v), the year 1534 that Tartaglia's poem gives
+(Tartaglia 1554, fol. 120v), the talk in Milan on
 25 March 1539 (fol. 120r), the visit to Bologna that Giordani 1876 dates to 1542 (p. 21), the cartelli from 1547 and
 the meeting of 10 August 1548 (p. 25). Below the axis are the years of the books: the Liber abaci of 1202
 (Boncompagni 1857, p. 1), the Ars Magna of 1545, the Quesiti of 1546 (Giordani 1876) and its reprint of 1554,
@@ -15,7 +16,7 @@ from mhb.figlib import figure, style  # noqa: E402
 # (year, text, row); rows > 0 are events above the axis, rows < 0 are books below it.
 EVENTS = [
     (1515, "about 1515: del Ferro's rule", 6),
-    (1534, "1534: Tartaglia finds the rule", 5),
+    (1534, "1534: Tartaglia's poem dates his rule", 5),
     (1539, "1539: Cardano and Tartaglia in Milan", 4),
     (1542, "1542: Cardano and Ferrari in Bologna", 3),
     (1547, "1547: the cartelli begin", 2),
@@ -55,7 +56,7 @@ assert X(1215) < BREAK0 and X(1510) > BREAK1 and X(X1) < 5.3
 assert X(1202) + len(BOOKS[0][1]) * CH < X(1545)
 
 ALT = ("A horizontal time axis with a break after 1202. Above it, on stepped leader lines, six events: about 1515 "
-       "del Ferro's rule, 1534 Tartaglia finds the rule, 1539 Cardano and Tartaglia in Milan, 1542 Cardano and "
+       "del Ferro's rule, 1534 Tartaglia's poem dates his rule, 1539 Cardano and Tartaglia in Milan, 1542 Cardano and "
        "Ferrari in Bologna, 1547 the cartelli begin, 1548 Ferrari meets Tartaglia. Below it, seven books: 1202 Liber "
        "abaci, 1545 Ars Magna, 1546 Quesiti, 1554 Quesiti reprint, 1557 Whetstone of Witte, 1572 Algebra, 1591 "
        "Isagoge.")

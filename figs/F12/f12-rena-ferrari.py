@@ -50,7 +50,7 @@ ALT = ("The graph of x to the fourth plus 6 x squared plus 36 minus 60 x for x f
 
 @figure("f12-rena-ferrari", size=(4.5, 2.6), aspect="auto", alt=ALT)
 def draw(c):
-    c.axes(X0, X1 + 0.1, -50, 70, xlabel="x", ylabel="", xticks=[1, 2, 3], yticks=[-40, -20, 20, 40, 60])
+    c.axes(X0, X1 + 0.1, -50, 70, xlabel="x", ylabel="", xticks=[1, 2], yticks=[-40, -20, 20, 60])
     c.function(f, X0, X1, color="series1", width=style.CURVE)
     c.point((R1, 0.0), f"{R1:.4f}", pos="above right", size="footnotesize")
     c.point((R2, 0.0), f"{R2:.4f}", pos="above left", size="footnotesize")

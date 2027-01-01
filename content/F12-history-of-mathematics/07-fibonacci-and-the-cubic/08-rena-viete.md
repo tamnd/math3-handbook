@@ -47,7 +47,7 @@ for k := 0; k < 3; k++ {
 return r
 ```
 
-The angles do not give the roots in radicals. They give them through the cosine of a third of an angle, and a table of sines or a program computes that. By @thm:rena-holder, for an irreducible cubic no form with real radicals exists, so this exchange cannot be avoided.
+The angles do not give the roots in radicals. They give them through the cosine of a third of an angle, and a table of sines or a program computes that. By @thm:rena-holder, for an irreducible cubic with three real roots no form with real radicals exists, so this exchange cannot be avoided.
 
 ## What we did not open
 

@@ -4,7 +4,7 @@ title: Summary
 
 - Fibonacci's root of $x^3 + 2x^2 + 10x = 20$ is right to five sexagesimal places. The root lies in no tower of square roots, so it is none of the lines of Euclid X (@prop:rena-flos).
 - For $p, q > 0$ the equation $x^3 + px = q$ has one positive root $u - v$, with $u^3 - v^3 = q$ and $uv = p/3$. Cardano proves it by a cut of the cube into eight solids (@thm:rena-cardano).
-- A real cubic with three distinct real roots has $D < 0$, so the rule needs square roots of negative numbers (@prop:rena-casus). Hölder proved that for an irreducible cubic no formula in real radicals avoids them (@thm:rena-holder).
+- A real cubic with three distinct real roots has $D < 0$, so the rule needs square roots of negative numbers (@prop:rena-casus). Hölder proved that for an irreducible cubic with three real roots no formula in real radicals avoids them (@thm:rena-holder).
 - Bombelli finds the cube roots $2 \pm i$ of $2 \pm 11i$, and so the root 4 of $x^3 = 15x + 4$ (@sec:rena-bombelli).
 - Ferrari makes both sides of a quartic squares with a new unknown, which must satisfy a cubic (@prop:rena-ferrari-resolvent). The value printed on fol. 74r does not satisfy that cubic.
 - The cosine of a triple angle gives the three real roots of $x^3 = px + q$ with real numbers only (@prop:rena-trig-cubic). Viète writes vowels for sought and consonants for given magnitudes (@sec:rena-viete).

@@ -6,11 +6,11 @@ Chapter XXXIX of the Ars Magna turns to the equation of degree four. Its second 
 
 ## Colla's problem
 
-The rule comes with a problem: "Fac ex 10 tres partes proportionales, ex quarum ductu primae in secundam, producantur 6" [@cardano1545, fol. 73v]. Make three parts of 10 in continued proportion, such that the first times the second makes 6. Cardano adds "Hanc proponebat Ioannes Colla, & dicebat solui non posse". Ioannes Colla proposed it and said that it could not be solved, until Ferrari found the way.
+The rule comes with a problem: "Fac ex 10 tres partes proportionales, ex quarum ductu primae in secundam, producantur 6" [@cardano1545, fol. 73v]. Make three parts of 10 in continued proportion, such that the first times the second makes 6. Cardano adds "Hanc proponebat Ioannes Colla, & dicebat solui non posse". Ioannes Colla proposed it and said that it could not be solved. Cardano goes on: "ego uero dicebam, eam posse solui, modum tamen ignorabam, donec Ferrarius eum inuenit". But I said that it could be solved, although I did not know the way until Ferrari found it.
 
 Call the middle part $x$. The first part is $6/x$, and the proportion $\frac6x : x = x : c$ gives the third part $c = x^3/6$. The sum is 10:
 $$ \frac 6x + x + \frac{x^3}{6} = 10, \qquad x^4 + 6x^2 + 36 = 60x . $$ {#eq:rena-colla}
-Cardano writes the second form as "60 positiones aequales 1 qd'qdrato p: 6 quadratis p: 36" [@cardano1545, fol. 73v]: sixty things equal to one square-square plus six squares plus 36. @fig:rena-ferrari shows the graph of the difference of the two sides.
+Cardano writes the second form as "60 positiones, aequales 1 qd'qdrato p: 6 quadratis p: 36" [@cardano1545, fol. 73v]: sixty things equal to one square-square plus six squares plus 36. @fig:rena-ferrari shows the graph of the difference of the two sides.
 
 ::: figure fig:rena-ferrari {fig=f12-rena-ferrari width=0.85}
 The graph of $x^4 + 6x^2 + 36 - 60x$. It crosses the axis at $x = 0.6443988642$ and at $x = 3.0998744240$, the two real roots of @eq:rena-colla. Its two other roots are not real.
@@ -39,7 +39,7 @@ For part 2, let $g(y) = y^3 + 15y^2 + 36y - 450$. Then $g(4) = -2$ and $g(5) = 2
 For part 3, $y_0 > 0$ gives $2y_0 + 6 > 0$, so $\lambda$ and $\mu$ are real, and part 1 gives $R_{y_0} = (\lambda x + \mu)^2$. By @eq:rena-ferrari-square the quartic $x^4 + 6x^2 + 36 - 60x$ equals $(x^2 + 6 + y_0)^2 - (\lambda x + \mu)^2$. The difference of two squares factors as stated.
 :::
 
-The cubic is the one that Cardano prints. He writes "2 cu. p: 30 quadratis p: 72 positionibus aequantur 900, quare 1 cubus p: 15 quadratis p: 36 positionibus aequantur 450" [@cardano1545, fol. 74r]. Two cubes and 30 squares and 72 things equal 900, so one cube and 15 squares and 36 things equal 450. This is the second display of the proof and its half.
+The cubic is the one that Cardano prints. He writes "2 cu. p: 30 quadratis p: 72 positionibus aequantur 900, quare 1 cubus p: 15 quadratis p: 36 positionibus aequantur 450" [@cardano1545, fol. 74r]. Two cubes and 30 squares and 72 things equal 900, so one cube and 15 squares and 36 things equal 450. This is the equation $900 = 2y^3 + 30y^2 + 72y$ of the proof of part 1, and its half.
 
 ## Solving the cubic
 
@@ -49,9 +49,9 @@ The two cube roots are $7.2056518964$ and $1.8041393321$. Then $\lambda = 3.7442
 
 ## The value printed on fol. 74r
 
-The Ars Magna then gives the value of the unknown of the cubic. We read on fol. 74r "R v: cubica 287½ p: R 80449¼, p: R v: cubica 287½ m: R 80449¼ m: 5" [@cardano1545, fol. 74r]. In our signs this is
+The Ars Magna then gives the value of the unknown of the cubic. We read on fol. 74r "R v: cubica 287½ p: R 80449¼, p: R v: cubica 287½, m: R 80449¼ m: 5" [@cardano1545, fol. 74r]. In our signs this is
 $$ \sqrt[3]{287\tfrac12 + \sqrt{80449\tfrac14}} + \sqrt[3]{287\tfrac12 - \sqrt{80449\tfrac14}} - 5 = 4.866081554 . $$
-This value does not satisfy the cubic: it gives $y^3 + 15y^2 + 36y = 645.58$ in place of 450. The numbers do not fit together inside the expression either, since $287\frac12^2 - 13^3 = 80459\frac14$ and not $80449\frac14$. We read the same words in a second scan of the edition of 1545, the copy of the Biblioteca Nazionale Centrale of Rome, on the same folio. The next page, fol. 74v, repeats the values doubled. We did not open Witmer's English translation of 1968, so we do not know how it treats this place. We do not guess the cause of the difference.
+This value does not satisfy the cubic: it gives $y^3 + 15y^2 + 36y = 645.58$ in place of 450. The numbers do not fit together inside the expression either, since $287\frac12^2 - 13^3 = 80459\frac14$ and not $80449\frac14$. We read the same words in a second scan of the edition of 1545, the copy of the Biblioteca Nazionale Centrale of Rome, on the same folio. The list of errata on fol. 2v names only fol. 5, 8 and 9. The next page, fol. 74v, repeats the values doubled. We do not guess the cause of the difference.
 
 ## The general quartic
 
@@ -70,7 +70,7 @@ for _, s := range []float64{1, -1} { // x^2 + y = s (m x - k)
 
 For Colla's problem it returns $y = 10.009791228535$ and the two real roots above. A5 states the method as @alg:kumm-ferrari, proves it with the cubic of @thm:kumm-quartic, and works one quartic as @ex:kumm-ferrari. Its @exr:kumm-ars-magna is Colla's problem.
 
-*What the restatement loses.* Ferrari works with one problem, with positive terms on each side of the equation. The modern form treats every quartic at once with a cubic whose roots may be complex. It also hides the step that Cardano prints in full, the solution of the cubic by the rule of chapter XII, with its own shift.
+*What the restatement loses.* Ferrari works with one problem, with positive terms on each side of the equation. The modern form treats every quartic at once with a cubic whose roots may be complex. It also hides a step that Cardano names: he solves the cubic "per 17m capitulum", by the rule of chapter XVII, and prints only its value [@cardano1545, fol. 74r].
 
 ::: check chk:rena-ferrari
 

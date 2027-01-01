@@ -38,7 +38,7 @@ For part 2, let $r$ be a rational root. By @thm:rrt-rational-root, $r$ is an int
 For part 3, $f$ is monic, irreducible and has $\alpha$ as a root, so it is the minimal polynomial of $\alpha$, and $[\mathbb{Q}(\alpha) : \mathbb{Q}] = 3$. By @thm:rcc-wantzel the degree of a constructible number is a power of 2, and 3 is not one. So $\alpha$ is not constructible. If $\alpha$ were in $K_n$, then $\mathbb{Q}(\alpha) \subset K_n$, and the tower law would give that $3$ divides $[K_n : \mathbb{Q}] = 2^n$. This is false.
 :::
 
-By @thm:rcc-tower the towers of part 3 are the same as the constructible numbers. So part 3 says the same thing twice, once for ruler and compass and once for square roots.
+By @thm:rcc-tower these towers give exactly the constructible numbers, so the two claims of part 3 agree.
 
 *What the restatement loses.* Fibonacci compares the root with fifteen named kinds of line, one by one, as a geometer of Book X would. He does not speak of fields, of degrees or of all constructions. The modern form proves more than he claims. It also rests on the reading that every line of Book X is constructible, which is a statement about Euclid and not a theorem with a fixed meaning.
 

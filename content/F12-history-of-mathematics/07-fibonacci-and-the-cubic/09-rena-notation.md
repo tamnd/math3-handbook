@@ -5,7 +5,7 @@ title: Signs
 The books of this chapter do the same algebra with different signs. @fig:rena-signs collects the signs that we read in them, each with its book, year and page. In this section we ask what each sign lets a reader see.
 
 ::: figure fig:rena-signs {fig=f12-rena-signs width=0.95}
-Signs for plus, minus, equality, roots and unknowns in the opened sources of this chapter, from Fibonacci's Flos to Viète's Isagoge of 1591. The middle column gives the meaning in modern words, and the last column gives the book, the year of the print and the page or folio.
+Signs for plus, minus, equality, roots, powers and unknowns in the opened sources of this chapter, from Fibonacci's Flos to Viète's Isagoge of 1591. The middle column gives the meaning in modern words, and the last column gives the book, the year of the print and the page or folio.
 :::
 
 ## Words
@@ -14,7 +14,7 @@ Fibonacci writes the Flos cubic in words: a cube "cum suis duobus quadratis et d
 
 ## Abbreviations
 
-Cardano shortens the words. His answer to the cube and six things is "R v: cub: R 108 p: 10 m: R v: cubica R 108 m: 10" [@cardano1545, fol. 30r]. Here R is a root, and p: and m: are plus and minus. "R v: cub:" takes the cube root of all that follows. The sign "v:" marks how far a root reaches, the work that a bar or a pair of brackets does for us. The equation itself is still in words: "cubus & 6 positiones, aequantur 20". Bombelli writes "1 cubo à 15 tanti p.4" [@bombelli1572, p. 293], with p. for plus, and "R.c." for a cube root [@bombelli1572, p. 169]. His "2.p. di m.1" adds a sign to a sign, as Cardano's "R m: 15" puts a minus under a root [@cardano1545, fol. 66r].
+Cardano shortens the words. @sec:rena-opening read his answer to the cube and six things, with R for a root and p: and m: for plus and minus. In "R v: cub:" the sign "v:" marks how far a root reaches, the work that a bar or a pair of brackets does for us. The box in the margin gives "cubus & 6 positiones, aequantur 20" as "cubus p: 6 rebus aequalis 20", when its marks of abbreviation are written out [@cardano1545, fol. 30r]. Bombelli writes "1 $\overset{3}{\smile}$ à 15 $\overset{1}{\smile}$ p.4", with p. for plus and a small numeral over an arc for the degree of the unknown: $\overset{1}{\smile}$, $\overset{2}{\smile}$ and $\overset{3}{\smile}$ are the thing, the square and the cube [@bombelli1572, p. 293]. His "R.c." is a cube root [@bombelli1572, p. 169]. His "2.p. di m.1" adds a sign to a sign, as Cardano's "R m: 15" puts a minus under a root [@cardano1545, fol. 66r].
 
 ## The sign of equality
 
@@ -26,13 +26,13 @@ Viète uses two long parallel lines too, with another meaning. The sign stands f
 
 Viète's vowels and consonants of @sec:rena-viete are the last step of the chapter. They let one line stand for every equation of a type. A theorem such as @thm:rena-cardano needs this, since it speaks of all $p$ and $q$ at once. Cardano states the same rule in words, and he proves it on the example $x^3 + 6x = 20$.
 
-Our $x^3 + px = q$ joins Recorde's sign and Viète's letters. None of the books that we opened writes an exponent. The three in $x^3$ is the one sign of our notation that has no source in this chapter.
+Our $x^3 + px = q$ joins Recorde's sign and Viète's letters. Its exponent is close to Bombelli's numeral over an arc: his $\overset{3}{\smile}$ gives the degree, as the 3 of $x^3$ does, but it has no letter for the unknown under it.
 
 *What the restatement loses.* A modern reader sees $x^3 + px = q$ and $x^3 = px + q$ as one equation with two signs of $p$ and $q$. Cardano's words keep them apart, and they show which numbers are known to be positive. The thirteen chapters of @sec:rena-cardano are the price of the words.
 
 ::: check chk:rena-notation
 
-1. Write "1 cubo à 15 tanti p.4" with modern signs.
+1. Write "1 $\overset{3}{\smile}$ à 15 $\overset{1}{\smile}$ p.4" with modern signs.
 2. Write $x^3 + 6x = 20$ in Cardano's words and signs.
 3. What reason does Recorde give for his choice of two parallel lines?
 :::

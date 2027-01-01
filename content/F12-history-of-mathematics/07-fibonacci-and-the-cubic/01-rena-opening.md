@@ -2,7 +2,7 @@
 title: A root that hides an integer
 ---
 
-Chapter XI of Cardano's Ars Magna is about the cube and things equal to a number, in modern terms $x^3 + px = q$ with $p, q > 0$. Its rule comes with an example. On fol. 30r of the edition of 1545 we read "Exemplum, cubus & 6 positiones, aequantur 20" [@cardano1545, fol. 30r]. That is, a cube and six unknowns are equal to 20. In our letters this is
+Chapter XI of Cardano's Ars Magna is about the cube and things equal to a number, in modern terms $x^3 + px = q$ with $p, q > 0$. Its rule comes with an example. On fol. 30r of the edition of 1545 we read "Exemplum. cubus & 6 positiones, aequantur 20" [@cardano1545, fol. 30r]. That is, a cube and six unknowns are equal to 20. In our letters this is
 $$ x^3 + 6x = 20 . $$ {#eq:rena-six-twenty}
 A *positio* or *res*, a thing, is the unknown $x$. The answer stands at the end of the example in Cardano's signs: "R v: cub: R 108 p: 10 m: R v: cubica R 108 m: 10" [@cardano1545, fol. 30r]. Here R is a root, "R v: cub:" is the cube root of all that follows, p: is plus and m: is minus. So the print gives
 $$ x = \sqrt[3]{\sqrt{108} + 10} - \sqrt[3]{\sqrt{108} - 10} . $$ {#eq:rena-six-twenty-root}

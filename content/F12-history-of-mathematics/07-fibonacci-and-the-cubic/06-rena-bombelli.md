@@ -14,7 +14,7 @@ Then come rules of multiplication, one line each. They run from "Più uia più d
 
 ## Bombelli's cubic
 
-Later the book applies the new roots to $x^3 = 15x + 4$. Bombelli begins: "Agguaglisi 1 cubo à 15 tanti p.4, piglisi il terzo delli Tanti, che è 5, cubisi fa 125" [@bombelli1572, p. 293]. Let a cube be equal to 15 things plus 4; take a third of the things, which is 5; its cube is 125. The square of half the number is 4, and $4 - 125 = -121$. The rule gives
+Later the book applies the new roots to $x^3 = 15x + 4$. Bombelli begins: "Agguaglisi 1 $\overset{3}{\smile}$ à 15 $\overset{1}{\smile}$ p.4" [@bombelli1572, p. 293]. His sign $\overset{3}{\smile}$ is the cube of the unknown and $\overset{1}{\smile}$ is the unknown, so this says: let a cube be equal to 15 things plus 4. He takes a third of the things, 5, and cubes it to 125. The square of half the number is 4, and $4 - 125 = -121$. The rule gives
 $$ x = \sqrt[3]{2 + \sqrt{-121}} + \sqrt[3]{2 - \sqrt{-121}} . $$ {#eq:rena-bombelli}
 This is @eq:cx-cardano of S23 for $p = 15$ and $q = 4$. Bombelli finds the two cube roots "2.p. di m.1. & 2.m.di m.1, che gionti insieme fanno 4, e 4. è la ualuta del Tanto" [@bombelli1572, p. 293]. They are 2 plus of minus 1 and 2 minus of minus 1, which added together make 4, and 4 is the value of the thing. He writes "Et benche à molti parerà questa cosa strauagante", and though this will seem extravagant to many, he had held the same view. On the next page he says "tanto cercai, che trouai la dimostratione" [@bombelli1572, p. 294]: I searched so long that I found the proof.
 
