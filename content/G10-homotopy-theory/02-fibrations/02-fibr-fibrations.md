@@ -9,7 +9,7 @@ A covering lifts homotopies from every space. Section 2.1 lifted paths along the
 Let $p \colon E \to B$ be a map. For a homotopy $G \colon Y \times I \to B$ we write $g_t = G(\cdot, t)$. A **lift** of $G$ is a homotopy $\tilde{G} \colon Y \times I \to E$ with $p \circ \tilde{G} = G$. For $b \in B$ the **fibre** over $b$ is $F_b = p^{-1}(b)$.
 
 ::: definition def:fibr-hurewicz-fibration (Hurewicz fibration) {lean="none: Mathlib has no homotopy lifting property for a general map"}
-A map $p \colon E \to B$ has the homotopy lifting property for a space $Y$ if for each homotopy $G \colon Y \times I \to B$ and each map $\tilde{g}_0 \colon Y \to E$ with $p \circ \tilde{g}_0 = g_0$ there is a lift $\tilde{G}$ of $G$ with $\tilde{G}(\cdot, 0) = \tilde{g}_0$. The map $p$ is a **Hurewicz fibration** if it has the homotopy lifting property for every space $Y$.
+Let $p \colon E \to B$ be a map and $Y$ a space. Suppose that for each homotopy $G \colon Y \times I \to B$ and each map $\tilde{g}_0 \colon Y \to E$ with $p \circ \tilde{g}_0 = g_0$ there is a lift $\tilde{G}$ of $G$ with $\tilde{G}(\cdot, 0) = \tilde{g}_0$. Then $p$ has the homotopy lifting property for $Y$. The map $p$ is a **Hurewicz fibration** if it has the homotopy lifting property for every space $Y$.
 :::
 
 ::: definition def:fibr-serre-fibration (Serre fibration) {lean="none: Mathlib has no Serre fibrations"}
@@ -68,7 +68,7 @@ A product $B \times F \to B$ is the simplest fibration. A fibre bundle is a map 
 Let $F$ be a space. A map $p \colon E \to B$ is a **fibre bundle** with fibre $F$ if each point of $B$ has an open neighbourhood $U$ and a homeomorphism $h \colon p^{-1}(U) \to U \times F$ with $\mathrm{pr}_1 \circ h = p$ on $p^{-1}(U)$. Such an $h$ is a local trivialization over $U$. We write $F \to E \to B$ for a bundle with fibre $F$.
 :::
 
-Each fibre $p^{-1}(b)$ is homeomorphic to $F$, by $h$. A covering map whose fibres all have the same number of points is a fibre bundle with a discrete fibre: for an evenly covered $U$, $p^{-1}(U)$ is a disjoint union of open sets that $p$ maps homeomorphically onto $U$, one for each point of a fibre. The Hopf map is a fibre bundle with fibre $S^1$: over the set $U_1$ of Section 2.1 the map $h(e) = (\eta(e), \, e / \sigma_1(\eta(e)))$ is a local trivialization, where the quotient is the complex number $\lambda$ with $e = \lambda \, \sigma_1(\eta(e))$. Section 2.4 gives the details for all Hopf bundles.
+Each fibre $p^{-1}(b)$ is homeomorphic to $F$, by $h$. A covering map whose fibres all have the same number of points is a fibre bundle with a discrete fibre. Indeed, for an evenly covered $U$, $p^{-1}(U)$ is a disjoint union of open sets that $p$ maps homeomorphically onto $U$. There is one such set for each point of a fibre. The Hopf map is a fibre bundle with fibre $S^1$. Over the set $U_1$ of Section 2.1 the map $h(e) = (\eta(e), \, e / \sigma_1(\eta(e)))$ is a local trivialization, where the quotient is the complex number $\lambda$ with $e = \lambda \, \sigma_1(\eta(e))$. Section 2.4 gives the details for all Hopf bundles.
 
 ::: example ex:fibr-klein (The Klein bottle over the circle)
 Let $K = (I \times S^1) / \sim$ with $(0, z) \sim (1, \bar{z})$, and let $p[s, z] = e^{2 \pi i s}$. Then $p$ is a fibre bundle with fibre $S^1$, and $K$ is not homeomorphic to $S^1 \times S^1$.
