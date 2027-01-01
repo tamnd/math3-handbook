@@ -1,0 +1,9 @@
+title: "Hàm tựa đối xứng và P-phân hoạch"
+budget: 31
+concepts: [quasisymmetric-function, monomial-quasisymmetric-function, fundamental-quasisymmetric-function, p-partition, shuffle-product, descent-of-standard-tableau, standardization, ribbon-schur-function, chromatic-symmetric-function]
+figures: [d6-qsym-pieces, d6-qsym-corner, d6-qsym-compositions, d6-qsym-poset, d6-qsym-standardization, d6-qsym-ribbon, d6-qsym-star]
+sources: [stanley1999, gessel1984, stanley1972memoir, gessel2015, malvenutoreutenauer1995, stanley1995, stanleystembridge1993, guaypaquet2013, hikita2026, grinbergreiner2014]
+source: content/D6-algebraic-combinatorics/05-quasisymmetric-functions/chapter.yaml
+source_hash: "d8040dd8"
+translator: agent
+reviewed_by: ""
