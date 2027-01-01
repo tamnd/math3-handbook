@@ -21,8 +21,8 @@ ANGLES = np.degrees(np.arccos(np.clip(s, -1, 1)))
 assert np.allclose(ANGLES, [0.0, 40.0], atol=1e-6)
 
 ALT = ("Two flat parallelograms through the origin in space: a horizontal plane P and a plane Q tilted up from it by "
-       "40 degrees. They meet along a thick line through the vector e1. In each plane an arrow points away from the "
-       "common line at a right angle to it: e2 in P and w in Q. A small arc between the two arrows is marked "
+       "40 degrees. They meet along a dashed line, and the vector e1 is an arrow on this line. In each plane another arrow "
+       "points away from the dashed line at a right angle to it: e2 in P and w in Q. A small arc between the two arrows is marked "
        "theta 2 = phi.")
 
 L = 1.2
@@ -32,7 +32,7 @@ L = 1.2
 def angles(cv):
     cv.polygon3([(-L, 0, 0), (L, 0, 0), (L, L, 0), (-L, L, 0)], fill="muted", k=0.85)
     cv.polygon3([(-L, 0, 0), (L, 0, 0), tuple(L * e1 + L * w), tuple(-L * e1 + L * w)], fill="series1", k=0.8)
-    cv.segment3((-L, 0, 0), (L, 0, 0), color="ink", width=1.6)
+    cv.segment3((-L, 0, 0), (L, 0, 0), color="ink", width=0.5, dash="dashed")
     cv.arrow3((0, 0, 0), (1, 0, 0), label=r"e_1", pos="below")
     cv.arrow3((0, 0, 0), tuple(e2), label=r"e_2", pos="right")
     cv.arrow3((0, 0, 0), tuple(w), color="series1", label=r"w", pos="right")

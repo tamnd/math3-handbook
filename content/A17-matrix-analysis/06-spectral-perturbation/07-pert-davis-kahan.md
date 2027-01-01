@@ -64,15 +64,15 @@ $$ \delta \, \lVert Q'P \rVert_\Phi \le \lVert Q'HP \rVert_\Phi \le \lVert H \rV
 
 ::: proof
 Let $c = (a + b)/2$ and $r = (b - a)/2$. Let $\hat A$ have the orthonormal eigenvectors $v_j$ with $\hat Av_j = \mu_jv_j$, so that $Q' = \sum_{j \in J} v_jv_j^*$, where $J$ is the set of the $j$ with $\mu_j \notin (a - \delta, b + \delta)$. Define two Hermitian matrices:
-$$ \hat A' = \sum_{j \in J} (\mu_j - c) \, v_jv_j^* + \sum_{j \notin J} (r + \delta) \, v_jv_j^* , \qquad A' = P(A - cI) = \sum_{\lambda_i \in [a, b]} (\lambda_i - c) \, u_iu_i^* . $$
-The eigenvalues of $\hat A'$ are the numbers $\mu_j - c$ with $j \in J$, which have $|\mu_j - c| \ge r + \delta$, and the number $r + \delta$. So $\hat A'$ is invertible, and $\lVert \hat A'^{-1} \rVert \le 1/(r + \delta)$. The eigenvalues of $A'$ are the numbers $\lambda_i - c \in [-r, r]$ and zeros, so $\lVert A' \rVert \le r$. Both sums show that $\hat A'Q' = Q'(\hat A - cI)$, and $PA' = A' = (A - cI)P$.
+$$ \hat A_c = \sum_{j \in J} (\mu_j - c) \, v_jv_j^* + \sum_{j \notin J} (r + \delta) \, v_jv_j^* , \qquad A_c = P(A - cI) = \sum_{\lambda_i \in [a, b]} (\lambda_i - c) \, u_iu_i^* . $$
+The eigenvalues of $\hat A_c$ are the numbers $\mu_j - c$ with $j \in J$, which have $|\mu_j - c| \ge r + \delta$, and the number $r + \delta$. So $\hat A_c$ is invertible, and $\lVert \hat A_c^{-1} \rVert \le 1/(r + \delta)$. The eigenvalues of $A_c$ are the numbers $\lambda_i - c \in [-r, r]$ and zeros, so $\lVert A_c \rVert \le r$. Both sums show that $\hat A_cQ' = Q'(\hat A - cI)$, and $PA_c = A_c = (A - cI)P$.
 
 Let $X = Q'P$. Then
-$$ \hat A'X - XA' = Q'(\hat A - cI)P - Q'(A - cI)P = Q'(\hat A - A)P = Q'HP . $$
-So $X$ solves a Sylvester equation, and @thm:pert-sylvester, applied to $\hat A'$, $A'$, $r$ and $\delta$, gives $\delta\lVert X \rVert_\Phi \le \lVert Q'HP \rVert_\Phi$. Finally $\lVert Q' \rVert \le 1$ and $\lVert P \rVert \le 1$, so @prop:uinv-ideal gives $\lVert Q'HP \rVert_\Phi \le \lVert H \rVert_\Phi$.
+$$ \hat A_cX - XA_c = Q'(\hat A - cI)P - Q'(A - cI)P = Q'(\hat A - A)P = Q'HP . $$
+So $X$ solves a Sylvester equation, and @thm:pert-sylvester, applied to $\hat A_c$, $A_c$, $r$ and $\delta$, gives $\delta\lVert X \rVert_\Phi \le \lVert Q'HP \rVert_\Phi$. Finally $\lVert Q' \rVert \le 1$ and $\lVert P \rVert \le 1$, so @prop:uinv-ideal gives $\lVert Q'HP \rVert_\Phi \le \lVert H \rVert_\Phi$.
 :::
 
-We call @thm:pert-davis-kahan the theorem of Davis and Kahan. It says that the eigenvectors of $A$ for the eigenvalues in $[a, b]$ are almost orthogonal to the eigenvectors of $\hat A$ whose eigenvalues are far from $[a, b]$. The positions of the eigenvalues are those of @fig:pert-gap, with $A'$ in place of $B$ and $\hat A'$ in place of $A$. Often $\hat A$ has as many eigenvalues in $(a - \delta, b + \delta)$ as $A$ has in $[a, b]$. Then $Q = I - Q'$ has the same rank as $P$, and by part 2 of @prop:pert-angles the theorem says
+We call @thm:pert-davis-kahan the theorem of Davis and Kahan. It says that the eigenvectors of $A$ for the eigenvalues in $[a, b]$ are almost orthogonal to the eigenvectors of $\hat A$ whose eigenvalues are far from $[a, b]$. The positions of the eigenvalues are those of @fig:pert-gap, with $A_c$ in place of $B$ and $\hat A_c$ in place of $A$. Often $\hat A$ has as many eigenvalues in $(a - \delta, b + \delta)$ as $A$ has in $[a, b]$. Then $Q = I - Q'$ has the same rank as $P$, and by part 2 of @prop:pert-angles the theorem says
 $$ \lVert \sin\Theta \rVert_\Phi \le \frac{\lVert H \rVert_\Phi}{\delta} $$
 for the principal angles between the range of $P$ and the range of $Q$.
 
@@ -83,7 +83,7 @@ By @prop:pert-sylvester-frobenius, $\delta\lVert X \rVert_F \le \lVert Q_1'^*HP_
 ## One eigenvector
 
 ::: corollary cor:pert-vector (The angle of one eigenvector) {lean="none: Mathlib has no spectral projections of a matrix"}
-Let $A, H \in H_n$ and $\hat A = A + H$, with the eigenvalues $\lambda_1 \ge \dots \ge \lambda_n$ of $A$ and $\hat\lambda_1 \ge \dots \ge \hat\lambda_n$ of $\hat A$. Let $\lambda_i$ be a simple eigenvalue with the distance $\delta > 0$ to the other eigenvalues of $A$. Let $\lVert H \rVert < \delta/2$. Then $\hat\lambda_i$ is a simple eigenvalue of $\hat A$, and unit eigenvectors $u$ of $\lambda_i$ and $\hat u$ of $\hat\lambda_i$ have the angle $\theta$, with $\cos\theta = |\hat u^*u|$, that satisfies
+Let $n \ge 2$. Let $A, H \in H_n$ and $\hat A = A + H$, with the eigenvalues $\lambda_1 \ge \dots \ge \lambda_n$ of $A$ and $\hat\lambda_1 \ge \dots \ge \hat\lambda_n$ of $\hat A$. Let $\lambda_i$ be a simple eigenvalue with the distance $\delta > 0$ to the other eigenvalues of $A$. Let $\lVert H \rVert < \delta/2$. Then $\hat\lambda_i$ is a simple eigenvalue of $\hat A$, and unit eigenvectors $u$ of $\lambda_i$ and $\hat u$ of $\hat\lambda_i$ have the angle $\theta$, with $\cos\theta = |\hat u^*u|$, that satisfies
 $$ \sin\theta \le \frac{\lVert H \rVert}{\delta - \lVert H \rVert} \le \frac{2\lVert H \rVert}{\delta} . $$ {#eq:pert-vector}
 If $\lVert H \rVert \ge \delta/2$, then $\sin\theta \le 1 \le 2\lVert H \rVert/\delta$ holds for any unit vectors $u$ and $\hat u$.
 :::

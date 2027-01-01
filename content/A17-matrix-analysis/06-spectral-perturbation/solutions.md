@@ -249,5 +249,5 @@ The entries of $f(t)U(t)YV(t)$ are bounded and continuous except at $t = 0$, so 
 $$ \lVert S_N \rVert_\Phi \le \sum_l |f(t_l)|\Delta \, \lVert Y \rVert_\Phi \to \lVert Y \rVert_\Phi\int_{-R}^R |f(t)| \, dt . $$
 The function $\lVert \cdot \rVert_\Phi$ is a norm on $\mathbb{C}^{m \times n}$. By @prop:nsp-norms-equivalent it is continuous for the convergence entry by entry. So $\lVert X_R \rVert_\Phi \le C_0\lVert Y \rVert_\Phi$, and as $R \to \infty$ the same continuity gives $\lVert X \rVert_\Phi \le C_0\lVert Y \rVert_\Phi$. With step 1 this proves the claim.
 
-The constant $C_0 \approx 2.648$ is larger than the constant $\pi/2$ of @thm:pert-sylvester-pi-half, but the bound holds in every unitarily invariant norm.
+The constant $C_0 \approx 2.648$ is larger than $\pi/2$. This exercise proves its bound in every unitarily invariant norm, while @thm:pert-sylvester-pi-half is stated here only for the operator norm.
 :::

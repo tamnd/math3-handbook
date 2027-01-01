@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.78pt" height="130.76pt" viewBox="0 0 374.78 130.76">
 <!-- figure a17-pert-discs from figs/A17/a17-pert-discs.py, function discs; fig:pert-discs -->
-<metadata id="m3-figure">{"name": "a17-pert-discs", "source": "figs/A17/a17-pert-discs.py", "function": "discs", "labels": ["fig:pert-discs"], "sha256": "ab752686028d80b8c986d5a742b8c2f99da3534024b6a29081c55eda5153c022", "alt": "Two panels. Left: two large circles of radius 0.3 around the points 1 and 2 of the real axis, and around each center a small cloud of colored dots. Right: the cloud near 1, enlarged; the dots lie close to a dashed circle of radius 0.03, a few of them a little outside it."}</metadata>
+<metadata id="m3-figure">{"name": "a17-pert-discs", "source": "figs/A17/a17-pert-discs.py", "function": "discs", "labels": ["fig:pert-discs"], "sha256": "50cc3e8fdaad9931dd44779ac4fe568e197ade878655cd7fddae3d08c9516bf5", "alt": "Two panels. Left: two large circles of radius 0.3 around the points 1 and 2 of the real axis, and around each center a small cloud of colored dots. Right: the cloud near 1, enlarged; the dots fill a dashed circle of radius 0.03, and a few lie a little outside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

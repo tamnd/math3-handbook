@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- A change of norm $\varepsilon$ can move the eigenvalues of a matrix that is not normal by $\varepsilon^{1/n}$: the $n \times n$ matrix $N$ with ones above the diagonal and the change $\varepsilon e_ne_1^{\mathsf T}$ give this move. For Hermitian matrices the move is at most $\varepsilon$.
+- A change of norm $\varepsilon$ can move the eigenvalues of a matrix that is not normal by $\varepsilon^{1/n}$. The $n \times n$ matrix $N$ with ones above the diagonal and the change $\varepsilon e_ne_1^{\mathsf T}$ give this move. For Hermitian matrices the move is at most $\varepsilon$.
 - The matching distance $d(\alpha, \beta)$ is the smallest largest distance over all pairings of two lists of $n$ complex numbers. It is a distance on lists without order. The roots of a monic polynomial depend continuously on its coefficients in this distance, so the eigenvalues of a matrix depend continuously on its entries.
 - Bauer and Fike: if $A = XDX^{-1}$ with $D$ diagonal, then each eigenvalue of $A + E$ lies within $\kappa(X)\lVert E \rVert$ of an eigenvalue of $A$. For normal $A$ the bound is $\lVert E \rVert$.
 - Hoffman and Wielandt: for normal $A$ and $B$ there is a pairing of the eigenvalues with $\sum_i |\alpha_i - \beta_{\pi(i)}|^2 \le \lVert A - B \rVert_F^2$. The proof uses a doubly stochastic matrix and Birkhoff's theorem.

@@ -9,7 +9,7 @@
 // and MinSquareMatching the sum that the theorem of Hoffman and Wielandt of
 // Section 6.4 bounds. Cond is the condition number of Section 6.3, and
 // ElsnerBound the bound of Section 6.5. SolveSylvester solves AX - XB = Y as
-// in Section 6.6. SpectralProjection and SinThetaNorm give the projections and
+// in Section 6.6. SpectralProjection and SinTheta give the projections and
 // the principal angles of Section 6.7, and SimpleDerivative is the formula
 // y*Ex/(y*x) of Section 6.8. Each region "// region <name>" ends at the next
 // line "// endregion".

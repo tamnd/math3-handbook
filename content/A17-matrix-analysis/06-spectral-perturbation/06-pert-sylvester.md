@@ -30,7 +30,7 @@ $$ \lVert X \rVert_\Phi \le \lVert A^{-1} \rVert \, \lVert Y \rVert_\Phi + \lVer
 Multiply by $r + \delta$ and subtract $r\lVert X \rVert_\Phi$. This gives @eq:pert-sylvester-bound. For $Y = 0$ the bound gives $X = 0$, so the linear map $X \mapsto AX - XB$ on $\mathbb{C}^{m \times n}$ has the kernel $\{0\}$. A linear map of a finite-dimensional space to itself with the kernel $\{0\}$ is onto, so each $Y$ has exactly one solution.
 :::
 
-The conditions say that the eigenvalues of $B$ lie in the disc $|z| \le r$, and those of $A$ lie in the region $|z| \ge r + \delta$. For a Hermitian matrix the norm is the largest $|\lambda|$, so we can move the center of the disc and get a form with an interval.
+The conditions imply that the eigenvalues of $B$ lie in the disc $|z| \le r$, and those of $A$ lie in the region $|z| \ge r + \delta$. For a Hermitian matrix the norm is the largest $|\lambda|$, so we can move the center of the disc and get a form with an interval.
 
 ::: corollary cor:pert-sylvester-hermitian (An interval and its outside) {lean="none: Mathlib has no unitarily invariant norms"}
 Let $A \in H_m$ and $B \in H_n$. Let $a \le b$ and $\delta > 0$. Suppose that all the eigenvalues of $B$ lie in $[a, b]$ and that no eigenvalue of $A$ lies in $(a - \delta, b + \delta)$. Then for each $Y \in \mathbb{C}^{m \times n}$ the equation $AX - XB = Y$ has exactly one solution, and $\delta\lVert X \rVert_\Phi \le \lVert Y \rVert_\Phi$ for each symmetric gauge function $\Phi$.
@@ -40,15 +40,15 @@ Let $A \in H_m$ and $B \in H_n$. Let $a \le b$ and $\delta > 0$. Suppose that al
 Let $c = (a + b)/2$ and $r = (b - a)/2$. Then $AX - XB = (A - cI)X - X(B - cI)$, so $X$ solves the equation for $A - cI$ and $B - cI$. By the spectral theorem (@thm:spec-complex), $B - cI = UDU^*$ with a unitary $U$ and a real diagonal $D$, whose entries are the numbers $\mu - c$ for the eigenvalues $\mu$ of $B$. These lie in $[-r, r]$, and $\lVert B - cI \rVert = \lVert D \rVert \le r$. Each eigenvalue $\lambda$ of $A$ has $\lambda \le a - \delta$ or $\lambda \ge b + \delta$, so $|\lambda - c| \ge r + \delta$. So $A - cI$ is invertible, and $(A - cI)^{-1}$ is unitarily similar to a diagonal matrix with the entries $1/(\lambda - c)$. Thus $\lVert (A - cI)^{-1} \rVert \le 1/(r + \delta)$. Now apply @thm:pert-sylvester.
 :::
 
-The roles of $A$ and $B$ can be exchanged. If $AX - XB = Y$ with Hermitian $A$ and $B$, then taking the adjoint gives $BX^* - X^*A = -Y^*$. The matrices $X^*X$ and $XX^*$ have the same nonzero eigenvalues, so $\lVert X^* \rVert_\Phi = \lVert X \rVert_\Phi$. So the bound also holds when the eigenvalues of $A$ lie in $[a, b]$ and those of $B$ lie outside $(a - \delta, b + \delta)$. @fig:pert-gap shows the two positions of the eigenvalues.
+The roles of $A$ and $B$ can be exchanged. If $AX - XB = Y$ with Hermitian $A$ and $B$, then taking the adjoint gives $BX^* - X^*A = -Y^*$. The matrices $X^*X$ and $XX^*$ have the same nonzero eigenvalues, so $\lVert X^* \rVert_\Phi = \lVert X \rVert_\Phi$. So the bound also holds when the eigenvalues of $A$ lie in $[a, b]$ and those of $B$ lie outside $(a - \delta, b + \delta)$. @fig:pert-gap shows the first case: the eigenvalues of $B$ in $[a, b]$ and those of $A$ outside $(a - \delta, b + \delta)$.
 
 ::: figure fig:pert-gap {fig=a17-pert-gap width=0.95}
-The two positions of the eigenvalues in @cor:pert-sylvester-hermitian, for $[a, b] = [1, 2]$ and $\delta = 0.5$. Top: the eigenvalues of $B$ (blue) lie in the interval $[a, b]$. Bottom: the eigenvalues of $A$ (black) lie outside the shaded interval $(a - \delta, b + \delta)$. The center $c$ and the half length $r$ of $[a, b]$ are the numbers of the proof. Section 6.7 uses the same picture for two parts of the spectra of $A$ and of $A + H$.
+The positions of the eigenvalues of $B$ and of $A$ in @cor:pert-sylvester-hermitian, for $[a, b] = [1, 2]$ and $\delta = 0.5$. Top: the eigenvalues of $B$ (blue) lie in the interval $[a, b]$. Bottom: the eigenvalues of $A$ (black) lie outside the shaded interval $(a - \delta, b + \delta)$. The center $c$ and the half length $r$ of $[a, b]$ are the numbers of the proof. Section 6.7 uses the same picture for two parts of the spectra of $A$ and of $A + H$.
 :::
 
 ## Normal matrices in the Frobenius norm
 
-If we know only the separation of the two spectra, and not that one of them lies in an interval that the other avoids, the Frobenius norm still gives the bound.
+If we know only the separation of the two spectra, the Frobenius norm still gives the bound. We do not need that one spectrum lies in an interval that the other avoids.
 
 ::: proposition prop:pert-sylvester-frobenius (Normal matrices in the Frobenius norm) {lean="none: Mathlib has no Frobenius norm bound for the Sylvester equation"}
 Let $A \in M_m$ and $B \in M_n$ be normal, and let $|\alpha - \beta| \ge \delta > 0$ for each eigenvalue $\alpha$ of $A$ and each eigenvalue $\beta$ of $B$. Then for each $Y$ the equation $AX - XB = Y$ has exactly one solution, and
@@ -68,7 +68,7 @@ Let $A \in H_m$ and $B \in H_n$, and let $|\alpha - \beta| \ge \delta > 0$ for e
 $$ \delta \, \lVert X \rVert \le \frac{\pi}{2} \lVert Y \rVert . $$
 :::
 
-We do not prove @thm:pert-sylvester-pi-half, and no proof in this book uses it. Albeverio and Motovilov state it for self-adjoint operators on Hilbert spaces, which may be unbounded, and they report that McEachin proved that no constant smaller than $\pi/2$ works in that setting [@albeveriomotovilov2013, Theorem 3.2 and Remark 3.3]. Their equation is $X\Lambda_0 - \Lambda_1X = Y$, which is our equation with $\Lambda_1 = A$, $\Lambda_0 = B$ and $-Y$ in place of $Y$.
+We do not prove @thm:pert-sylvester-pi-half, and no proof in this book uses it. Albeverio and Motovilov state it for self-adjoint operators on Hilbert spaces, which may be unbounded [@albeveriomotovilov2013, Theorem 3.2]. In that setting no constant smaller than $\pi/2$ works [@albeveriomotovilov2013, Remark 3.3]. Their equation is $X\Lambda_0 - \Lambda_1X = Y$, which is our equation with $\Lambda_1 = A$, $\Lambda_0 = B$ and $-Y$ in place of $Y$.
 
 ::: check chk:pert-sylvester
 1. Solve $AX - XB = Y$ for $A = \operatorname{diag}(3, 4)$, $B = 1$ and $Y = (1, 1)^{\mathsf T}$, and check the bound of @thm:pert-sylvester with $r = 1$ and $\delta = 2$ in the operator norm.

@@ -1468,6 +1468,8 @@ symbols:
         concept: reeb-vector-field
       - scope: C23/01-single-population
         meaning: 'the growth factor of the Beverton-Holt map at small sizes'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the Weyl-Kac denominator, the product of (1 - e^{-alpha})^{mult alpha} over the positive roots'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1549,6 +1551,8 @@ symbols:
         concept: hopf-construction
       - scope: C23/01-single-population
         meaning: 'the harvest quota, a catch per unit of time'
+      - scope: C21/05-extensive-games
+        meaning: 'the histories of an extensive game'
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -2718,6 +2722,8 @@ symbols:
     local:
       - scope: A14/06-algebras-and-congruences
         meaning: 'the relational product of two relations, first the left one and then the right one'
+      - scope: A14/08-malcev-conditions
+        meaning: 'the relational product of two relations, first the left one and then the right one'
       - meaning: the composite of two morphisms of a category, first the right one and then the left one
         scope: F6
       - scope: F14/08-coends-day-convolution
@@ -3109,6 +3115,8 @@ symbols:
     local:
       - scope: A14/04-priestley-duality
         meaning: 'the largest c with a \wedge c <= b in a Heyting algebra, as a \to b'
+      - scope: A14/08-malcev-conditions
+        meaning: 'the implication of two elements of a Boolean algebra, as a \to b'
       - meaning: the connective of implication inside a formula
         scope: F2
   - latex: '\infty'
@@ -3157,6 +3165,8 @@ symbols:
         meaning: 'the loop e(t) = (e^{-2\pi it}, 0, ..., 0)'
       - scope: C23/04-sir-model
         meaning: 'the efficacy of a vaccine'
+      - scope: C21/05-extensive-games
+        meaning: 'the right-hand side for the realization plans of player 1'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -3412,6 +3422,8 @@ symbols:
         meaning: 'the surface area nV(K[n-1], B) of a convex body K, as S(K)'
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the sum of (-1)^{|A|} r_N(A) over the subsets A of the ground set of a matroid N, as S(N)'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the weights lambda <= Lambda with |lambda + rho|^2 = |Lambda + rho|^2, as S(Lambda)'
       - scope: A17/04-schur-horn
         meaning: 'the entropy -\operatorname{tr} A \log A of a positive semidefinite matrix A, as S(A)'
       - scope: C23/04-sir-model
@@ -3516,6 +3528,8 @@ symbols:
         meaning: 'the collineations that fix each point of the line l and each line through the point C, as \Gamma(C, l)'
       - scope: G25/03-projective-space-axioms
         meaning: 'the collineations that fix each point of the hyperplane H and each line through the point C, as \Gamma(C, H)'
+      - scope: C21/05-extensive-games
+        meaning: 'the subgame of an extensive game that starts at the history h, as \Gamma(h)'
   # D1 Discrete Mathematics, Chapter 1
   - latex: '[n]'
     meaning: the set {1, 2, ..., n} of the first n positive integers
@@ -5232,6 +5246,8 @@ symbols:
         meaning: 'the polytope with the outer normals u_i and the support numbers h_i, as P(h)'
       - scope: D13/11-tutte-polynomial
         meaning: 'the chromatic polynomial of a multigraph G, as P(G, t)'
+      - scope: C21/05-extensive-games
+        meaning: 'the player who moves after a history h, or chance c'
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -7353,6 +7369,8 @@ symbols:
         meaning: 'the number of points of $P$ in a box $B$, as in $A([0, a))$'
       - scope: C23/04-sir-model
         meaning: 'the rate of infection at the age $\tau$ of an infection'
+      - scope: C21/05-extensive-games
+        meaning: 'the set of moves after a history h or at an information set I'
   - latex: 'A_{.}(.)'
     meaning: the Eulerian polynomial
     concept: eulerian-number
@@ -7977,6 +7995,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: G11/01-classifying-spaces
+        meaning: 'the Schubert cell of the planes with the symbol \sigma, as e(\sigma)'
       - scope: A14/04-priestley-duality
         meaning: 'the clopen up-set of the points x of the cube 2^S with x(s) = 1, as e(s)'
       - scope: D9/02-influences
@@ -9154,6 +9174,8 @@ symbols:
         meaning: 'the transform of the unknown boundary value on x < 0, as F_-(\omega)'
       - scope: A18
         meaning: 'the part of degree m of a filtration of a ring R, as F_m R'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the value of the principal specialization on e^{-Lambda} ch L(Lambda), as F_\Lambda(q)'
   - latex: 'I_{.}(.)'
     meaning: the regularized incomplete beta function I_x(a, b)
     volume: P2
@@ -9749,6 +9771,8 @@ symbols:
         meaning: 'the square root of \omega^2 + 1, as m(\omega)'
       - scope: G16/11-capacities-hofer
         meaning: 'the largest value of a function H, as m(H)'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the multiplicity of beta in the recursion of the denominator identity, as m(\beta)'
   - latex: 'r(\pi, \delta)'
     meaning: the Bayes risk of the estimator delta under the prior pi
     concept: bayes-risk
@@ -11238,6 +11262,8 @@ symbols:
       - scope: C24/03-observability
         meaning: 'the rational matrix C (sI - A)^{-1} B + D of a system, its transfer function, as G(s)'
         concept: transfer-function
+      - scope: C21/05-extensive-games
+        meaning: 'the strategic form of an extensive game \Gamma, as G(\Gamma)'
   - latex: '\operatorname{parent}(.)'
     meaning: the parent of a column in the elimination tree, the first nonzero below its diagonal in L
     concept: elimination-tree
@@ -12757,6 +12783,8 @@ symbols:
         meaning: the group of the elations with a given axis together with 1
       - scope: C23/02-competing-species
         meaning: 'the inner equilibrium of a planar model'
+      - scope: C21/05-extensive-games
+        meaning: 'the constraint matrix for the realization plans of player 1'
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -13255,6 +13283,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the ratio of the radiocarbon activity of a sample to the modern standard'
         concept: conventional-radiocarbon-age
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the principal specialization, the map e^{-alpha_i} to q'
       - scope: C23/03-structured-populations
         meaning: 'the part of a projection matrix for births'
       - scope: C24/03-observability
@@ -13262,6 +13292,8 @@ symbols:
         concept: duality-of-controllability
       - scope: C23/04-sir-model
         meaning: 'the matrix of the new infections'
+      - scope: C21/05-extensive-games
+        meaning: 'the constraint matrix for the realization plans of player 2'
   - latex: '\bar x_k'
     meaning: the average of the iterates x_1, ..., x_k
     concept: iterate-averaging
@@ -13849,6 +13881,8 @@ symbols:
         concept: milne-problem
       - scope: N24/11-index-theorems
         meaning: 'the reflection on L^2(\mathbb{T}), (Jf)(z) = z^{-1} f(z^{-1})'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the submodule of M(Lambda) generated by the f_i^{m_i + 1} v_Lambda'
       - scope: C24/04-stabilization
         meaning: 'the gain of a static output feedback u = J y'
         concept: static-output-feedback
@@ -14907,6 +14941,8 @@ symbols:
         meaning: 'the matrix with Z_{xy} = 1 if x \vee y = \hat{1} and Z_{xy} = 0 otherwise'
       - scope: D15/06-streaming-sketches
         meaning: 'the AMS counter $\sum_i s_i f_i$'
+      - scope: C21/05-extensive-games
+        meaning: 'the terminal histories of an extensive game'
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -15539,6 +15575,8 @@ symbols:
     local:
       - scope: D9/08-sharp-thresholds
         meaning: 'the critical probability of an up-set A, the p with mu_p(A) = 1/2, as p_c(A)'
+      - scope: C21/05-extensive-games
+        meaning: 'the probability of a chance move, or the product of these probabilities along a terminal history z'
   - latex: 'q_f(.)'
     meaning: the fractional expectation threshold of an up-set F, as q_f(F)
     concept: fractional-expectation-threshold
@@ -16228,6 +16266,8 @@ symbols:
         meaning: 'the function f(x) = bx - x^3 of the cubic x^3 + c = bx'
       - scope: C23/03-structured-populations
         meaning: 'the fertility f(a) at the age a in continuous time'
+      - scope: C21/05-extensive-games
+        meaning: 'the right-hand side for the realization plans of player 2'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -19735,6 +19775,8 @@ symbols:
         meaning: 'the smallest \varepsilon with reduced costs of at least -\varepsilon in D_f, for a flow f, as \varepsilon(f)'
       - scope: A14/03-boolean-algebras-stone-duality
         meaning: 'the ultrafilter of the clopen sets that contain a point x of a space X, as \varepsilon(x)'
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the sign (-1)^{ell(w)} = det w of an element w of the Weyl group of a Kac-Moody algebra, as \varepsilon(w)'
   # T5 Chapter 12
   - latex: '\varepsilon_{.}(.)'
     meaning: 'the Hasse invariant of a quadratic form over the rational numbers at the place v, as \varepsilon_v(Q)'
@@ -19833,6 +19875,8 @@ symbols:
         meaning: 'the matrix of interactions of a Lotka-Volterra system of n species'
       - scope: F12/05-china-and-india
         meaning: 'the area of a disc'
+      - scope: C21/05-extensive-games
+        meaning: 'the payoff matrix of the sequence form of a two-person extensive game'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -24847,6 +24891,27 @@ symbols:
     meaning: 'the set of the identities over X derivable from a set Sigma of identities, as \theta^{\vdash}_\Sigma(X)'
     concept: fully-invariant-congruence
     volume: A14
+  # A14 Lattices and Universal Algebra, Chapter 8
+  - latex: '. \circ_{n} .'
+    meaning: 'the n-fold alternating relational product theta o phi o theta o ..., with n factors, as \theta \circ_n \varphi'
+    concept: n-permutable-variety
+    volume: A14
+  - latex: '\mathbf{2}_\to'
+    meaning: 'the implication algebra on the two-element set {0, 1}, with the operation a \to b'
+    concept: n-permutable-variety
+    volume: A14
+  - latex: '. \backslash .'
+    meaning: 'the left division of a quasigroup, the unique z with x z = y, as x \backslash y'
+    concept: malcev-term
+    volume: A14
+  - latex: '. / .'
+    meaning: 'the right division of a quasigroup, the unique w with w y = x, as x / y'
+    concept: malcev-term
+    volume: A14
+  - latex: 's^{*}'
+    meaning: 'the term that we get from s when we put the term t_j in place of each symbol f_j, as s^{*}'
+    concept: malcev-condition
+    volume: A14
   # D15 Randomized Algorithms, Chapter 2
   - latex: 'X_j'
     meaning: the load of the bin j
@@ -24860,6 +24925,9 @@ symbols:
     meaning: the bound of the layer i on \nu_i
     concept: layered-induction
     volume: D15
+    local:
+      - scope: C21/05-extensive-games
+        meaning: 'a behavior strategy of player i'
   # D13 Posets, Lattices and Matroids, Chapter 3
   - latex: 'P - x'
     meaning: 'the subposet of a poset P on the elements other than x, as P - x'
@@ -25828,6 +25896,9 @@ symbols:
     meaning: 'the homogeneous Heisenberg subalgebra'
     concept: homogeneous-heisenberg-subalgebra
     volume: A20
+    local:
+      - scope: A20/07-weyl-kac-formula
+        meaning: 'the ideal of the big algebra generated by the Serre elements'
   # C23 Mathematical Biology, Chapter 1
   - latex: 'x'
     meaning: 'the size of a population at time t, a real number'
@@ -25894,6 +25965,31 @@ symbols:
     meaning: 'the graph of a correspondence F, the set of the pairs (x, y) with y in F(x), as \operatorname{Gr} F'
     concept: closed-graph-correspondence
     volume: C21
+  # C21 Game Theory, Chapter 5
+  - latex: '\mathbb{P}_s(.)'
+    meaning: 'the probability that the profile s reaches the terminal history z, as \mathbb{P}_s(z)'
+    concept: extensive-game
+    volume: C21
+  - latex: 'v^s(.)'
+    meaning: 'the vector of expected payoffs of the restriction s|_h in the subgame \Gamma(h), as v^s(h)'
+    concept: subgame-perfect-equilibrium
+    volume: C21
+  - latex: '\mathcal{I}_i'
+    meaning: 'the information sets of player i'
+    concept: information-set-game
+    volume: C21
+  - latex: 'X_i(.)'
+    meaning: 'the experience of player i at a history or an information set'
+    concept: perfect-recall
+    volume: C21
+  - latex: 'x_i^*'
+    meaning: 'the equilibrium share of player i when she proposes first in bargaining by alternating offers'
+    concept: alternating-offers-bargaining
+    volume: C21
+  - latex: '\mathbb{P}_\beta(.)'
+    meaning: 'the probability of reaching z from h under the profile \beta of behavior strategies, as \mathbb{P}_\beta(z | h)'
+    concept: sequential-equilibrium
+    volume: C21
   # G25 Incidence Geometry and Buildings, Chapter 1
   - latex: 'k_L'
     meaning: the number of points on a line L of a linear space
@@ -25953,6 +26049,27 @@ symbols:
   - latex: '\mathfrak{s}_i'
     meaning: 'the copy of sl_2 spanned by e_i, alpha_i^vee and f_i'
     concept: integrable-module
+    volume: A20
+  # A20 Kac-Moody Algebras, Chapter 7
+  - latex: '\rho^\vee'
+    meaning: 'the element of h with \langle \alpha_i, \rho^\vee \rangle = 1 for all i, a Weyl vector of the transposed matrix'
+    concept: principal-specialization-character
+    volume: A20
+  - latex: '\mathfrak{r}_\pm'
+    meaning: 'the parts r \cap \tilde{n}_\pm of the radical r in the free halves of the big algebra'
+    concept: gabber-kac-theorem
+    volume: A20
+  - latex: '\mathfrak{g}^1'
+    meaning: 'the quotient of the big algebra by the ideal of the Serre elements'
+    concept: gabber-kac-theorem
+    volume: A20
+  - latex: 'L^{\max}(.)'
+    meaning: 'the largest integrable highest weight module of g^1 with highest weight Lambda, as L^max(Lambda)'
+    concept: weyl-kac-character-formula
+    volume: A20
+  - latex: 'R^1'
+    meaning: 'the product for g^1, made from the dimensions of its root spaces'
+    concept: weyl-kac-character-formula
     volume: A20
   # C24 Control Theory, Chapter 1
   - latex: 'J_{\max}'
@@ -26158,3 +26275,31 @@ symbols:
     meaning: 'the composition $f_{-1} \circ f_{-2} \circ \cdots \circ f_{-T}$ of the random maps of the times $-1, \dots, -T$'
     concept: coupling-from-the-past
     volume: D15
+  # G11 Characteristic Classes, Chapter 1
+  - latex: '\operatorname{Gr}_{.}(.)'
+    meaning: 'the Grassmannian of the planes of dimension k in \mathbb{F}^N, also for N = \infty, as \operatorname{Gr}_k(\mathbb{F}^N)'
+    concept: grassmannian
+    volume: G11
+  - latex: '\widetilde{\operatorname{Gr}}_{.}'
+    meaning: 'the Grassmannian of the oriented planes of dimension k in \mathbb{R}^\infty, as \widetilde{\operatorname{Gr}}_k'
+    concept: grassmannian
+    volume: G11
+  - latex: '\operatorname{Vect}_{.}(.)'
+    meaning: 'the set of the isomorphism classes of the bundles of rank k over X, as \operatorname{Vect}_k(X)'
+    concept: vector-bundle
+    volume: G11
+  - latex: '\Omega .'
+    meaning: 'the space of the loops in a space Y at a point, as \Omega Y'
+    volume: G11
+  - latex: 'BO(.)'
+    meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{R}^\infty) of the orthogonal group O(k), as BO(k)'
+    concept: classifying-space
+    volume: G11
+  - latex: 'BSO(.)'
+    meaning: 'the classifying space \widetilde{\operatorname{Gr}}_k of the group SO(k), as BSO(k)'
+    concept: classifying-space
+    volume: G11
+  - latex: 'BU(.)'
+    meaning: 'the classifying space \operatorname{Gr}_k(\mathbb{C}^\infty) of the unitary group U(k), as BU(k)'
+    concept: classifying-space
+    volume: G11

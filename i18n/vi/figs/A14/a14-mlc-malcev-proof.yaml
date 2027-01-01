@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-mlc-malcev-proof.py in Vietnamese.
+alt:
+  a14-mlc-malcev-proof: "Bốn điểm: x gạch trên ở bên trái, z gạch trên ở bên phải, y gạch trên ở phía trên chính giữa và p gạch trên ở phía dưới chính giữa. Các mũi tên nét liền đi từ x gạch trên đến y gạch trên, được đánh dấu theta bằng Cg của x gạch trên và y gạch trên, và từ y gạch trên đến z gạch trên, được đánh dấu phi bằng Cg của y gạch trên và z gạch trên. Các mũi tên nét đứt đi từ x gạch trên đến p gạch trên, được đánh dấu phi, và từ p gạch trên đến z gạch trên, được đánh dấu theta. Dưới hai bước phía dưới là các đồng nhất thức x xấp xỉ bằng p của x, y, y và p của x, x, y xấp xỉ bằng y."

@@ -37,8 +37,8 @@ if __name__ == "__main__":
     print(f"largest distance {MAXD:.5f}")
 
 ALT = ("Two panels. Left: two large circles of radius 0.3 around the points 1 and 2 of the real axis, and around "
-       "each center a small cloud of colored dots. Right: the cloud near 1, enlarged; the dots lie close to a dashed "
-       "circle of radius 0.03, a few of them a little outside it.")
+       "each center a small cloud of colored dots. Right: the cloud near 1, enlarged; the dots fill a dashed "
+       "circle of radius 0.03, and a few lie a little outside it.")
 
 
 @figure("a17-pert-discs", size=(FULL, 2.3), panels=2, share=False, ratios=(2.2, 1), alt=ALT)

@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-mlc-n-permutable.py in Vietnamese.
+alt:
+  a14-mlc-n-permutable: "Hai đường gấp khúc giữa cùng hai điểm đầu mút a0 = b0 ở bên trái và a4 = b4 ở bên phải. Đường phía trên đi qua a1, a2 và a3, với các bước được đánh dấu theta, phi, theta, phi. Đường phía dưới đi qua b1, b2 và b3, mỗi điểm nằm dưới điểm a có cùng chỉ số, với các bước được đánh dấu phi, theta, phi, theta."

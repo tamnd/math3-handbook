@@ -16176,3 +16176,43 @@
   home: G25/04-projective-fundamental-theorem/07-fprj-polarities
   prerequisites: [projective-polarity, hermitian-form, alternating-form]
   mathlib: none
+- id: schubert-symbol
+  term:
+    en: Schubert symbol
+    vi: ký hiệu Schubert
+  forms:
+    en: [Schubert symbols]
+    vi: [các ký hiệu Schubert]
+  home: G11/01-classifying-spaces/04-clsp-grassmannians
+  prerequisites: [grassmannian]
+  mathlib: none
+- id: classifying-map-of-bundle
+  term:
+    en: classifying map of a bundle
+    vi: ánh xạ phân loại của phân thớ
+  forms:
+    en: [classifying map, classifying maps, classifying maps of bundles]
+    vi: [ánh xạ phân loại của một phân thớ, các ánh xạ phân loại của phân thớ]
+  home: G11/01-classifying-spaces/05-clsp-classification
+  prerequisites: [vector-bundle, pullback-bundle, tautological-bundle, grassmannian]
+  mathlib: none
+- id: universal-bundle
+  term:
+    en: universal vector bundle
+    vi: phân thớ vectơ phổ dụng
+  forms:
+    en: [universal vector bundles, universal bundle, universal bundles]
+    vi: [các phân thớ vectơ phổ dụng, phân thớ phổ dụng]
+  home: G11/01-classifying-spaces/05-clsp-classification
+  prerequisites: [classifying-map-of-bundle, tautological-bundle, homotopy, paracompact-space]
+  mathlib: none
+- id: classifying-space
+  term:
+    en: classifying space
+    vi: không gian phân loại
+  forms:
+    en: [classifying spaces]
+    vi: [các không gian phân loại]
+  home: G11/01-classifying-spaces/08-clsp-classifying-spaces
+  prerequisites: [universal-bundle, orthogonal-group, special-orthogonal-group]
+  mathlib: none

@@ -59,7 +59,7 @@ Find the solution $X$ of $AX - XB = Y$ and the matrix $X^{\mathsf T}X$. For $s^2
 :::
 
 ::: exercise exr:pert-projection-derivative {level=2}
-Let $t \mapsto A(t)$, $t_0$, $\lambda_k$, $u_k$ and $x(t)$ be as in @prop:pert-hermitian-derivative. Put $P(t) = x(t)x(t)^*/(x(t)^*x(t))$.
+Let $t \mapsto A(t)$, $t_0$, $\lambda_k$, $u_k$ and $x(t)$ be as in @prop:pert-hermitian-derivative. Put $P(t) = x(t)x(t)^*/(x(t)^*x(t))$. Here $P'(t_0)$ is the derivative of $P$ at $t_0$, not the projection $I - P$ of Section 6.7.
 
 1. Prove that $P(t)$ is the projection of $A(t)$ for the eigenvalue $\lambda_k(A(t))$, and that $t \mapsto P(t)$ is $C^1$ near $t_0$.
 2. Prove that $P'(t_0) = x'(t_0)u_k^* + u_kx'(t_0)^*$ and $\lVert P'(t_0) \rVert = \lVert x'(t_0) \rVert$.
