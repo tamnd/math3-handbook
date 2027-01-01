@@ -24,7 +24,7 @@ By @thm:plyi-kaplansky, a primitive PI-algebra is a matrix algebra over a divisi
 
 The Specht problem for Lie algebras is open. Over a field of characteristic $0$, does every variety of Lie algebras have a finite basis of its identities? A survey, posted as a preprint in February 2026 and revised in September 2026, lists this question as open [@drensky2026]; it is not refereed. No answer is known to us (December 2026).
 
-For general $n$, the least degree of a central polynomial of $M_n(k)$ is not known. A central polynomial of $M_n(k)$ is a polynomial whose values are scalar matrices and that is not an identity of $M_n(k)$. @thm:plyi-amitsur-levitzki gives the least degree $2n$ of an identity. For central polynomials, Procesi writes that even the polynomials of minimum degree are not known in general [@procesi2014b]. No answer is known to us (December 2026).
+For general $n$, the least degree of a central polynomial of $M_n(k)$ is not known. A central polynomial of $M_n(k)$ is a polynomial with constant term $0$ whose values are scalar matrices and that is not an identity of $M_n(k)$. @thm:plyi-amitsur-levitzki gives the least degree $2n$ of an identity. For central polynomials, Procesi writes that even the polynomials of minimum degree are not known in general [@procesi2014b]. No answer is known to us (December 2026).
 
 ::: check chk:plyi-next
 

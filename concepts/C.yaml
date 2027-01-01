@@ -10764,3 +10764,144 @@
   home: C24/04-stabilization/07-stbz-nonlinear
   prerequisites: [integral-control, stabilizability, hautus-test]
   mathlib: none
+# C24 Control Theory, Chapter 5 Lyapunov functions and LaSalle's principle
+- id: global-asymptotic-stability
+  term:
+    en: global asymptotic stability
+    vi: tính ổn định tiệm cận toàn cục
+  forms:
+    en: [globally asymptotically stable]
+    vi: [ổn định tiệm cận toàn cục]
+  home: C24/05-lyapunov-control/02-lyct-global
+  prerequisites: [asymptotically-stable, basin-of-attraction]
+  mathlib: none
+- id: radially-unbounded-function
+  term:
+    en: radially unbounded function
+    vi: hàm không bị chặn theo bán kính
+  forms:
+    en: [radially unbounded]
+    vi: [không bị chặn theo bán kính]
+  home: C24/05-lyapunov-control/02-lyct-global
+  prerequisites: [lyapunov-function, continuous-function]
+  mathlib: none
+- id: comparison-function
+  term:
+    en: comparison function
+    vi: hàm so sánh
+  forms:
+    en: [comparison functions]
+    vi: [các hàm so sánh]
+  home: C24/05-lyapunov-control/02-lyct-global
+  prerequisites: [continuous-function]
+  mathlib: none
+- id: barbalat-lemma
+  term:
+    en: Barbalat's lemma
+    vi: bổ đề Barbalat
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/02-lyct-global
+  prerequisites: [uniform-continuity, improper-integral]
+  mathlib: none
+- id: exponential-stability
+  term:
+    en: exponential stability
+    vi: tính ổn định mũ
+  forms:
+    en: [exponentially stable]
+    vi: [ổn định mũ]
+  home: C24/05-lyapunov-control/03-lyct-converse
+  prerequisites: [asymptotically-stable]
+  mathlib: none
+- id: converse-lyapunov-theorem
+  term:
+    en: converse Lyapunov theorem
+    vi: định lý Lyapunov đảo
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/03-lyct-converse
+  prerequisites: [exponential-stability, lyapunov-function, lyapunov-equation]
+  mathlib: none
+- id: input-to-state-stability
+  term:
+    en: input-to-state stability
+    vi: tính ổn định từ đầu vào tới trạng thái
+  forms:
+    en: [input-to-state stable]
+    vi: [ổn định từ đầu vào tới trạng thái]
+  home: C24/05-lyapunov-control/04-lyct-iss
+  prerequisites: [global-asymptotic-stability, comparison-function, admissible-control, caratheodory-solution]
+  mathlib: none
+- id: control-lyapunov-function
+  term:
+    en: control Lyapunov function
+    vi: hàm Lyapunov điều khiển
+  forms:
+    en: [control Lyapunov functions]
+    vi: [các hàm Lyapunov điều khiển]
+  home: C24/05-lyapunov-control/05-lyct-clf
+  prerequisites: [radially-unbounded-function, global-asymptotic-stability, state-feedback]
+  mathlib: none
+- id: small-control-property
+  term:
+    en: small control property
+    vi: tính chất điều khiển nhỏ
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/05-lyct-clf
+  prerequisites: [control-lyapunov-function]
+  mathlib: none
+- id: sontag-formula
+  term:
+    en: Sontag's formula
+    vi: công thức Sontag
+  forms:
+    en: [universal formula]
+    vi: [công thức phổ dụng]
+  home: C24/05-lyapunov-control/05-lyct-clf
+  prerequisites: [control-lyapunov-function, small-control-property, closed-loop-system]
+  mathlib: none
+- id: backstepping
+  term:
+    en: backstepping
+    vi: phương pháp cuốn chiếu
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/06-lyct-backstepping
+  prerequisites: [control-lyapunov-function, global-asymptotic-stability, state-feedback]
+  mathlib: none
+- id: brockett-condition
+  term:
+    en: Brockett's condition
+    vi: điều kiện Brockett
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/07-lyct-brockett
+  prerequisites: [asymptotically-stable, closed-loop-system, locally-lipschitz]
+  mathlib: none
+- id: nagumo-theorem
+  term:
+    en: Nagumo's theorem
+    vi: định lý Nagumo
+  forms:
+    en: []
+    vi: []
+  home: C24/05-lyapunov-control/08-lyct-safety
+  prerequisites: [invariant-set, locally-lipschitz]
+  mathlib: none
+- id: control-barrier-function
+  term:
+    en: control barrier function
+    vi: hàm chắn điều khiển
+  forms:
+    en: [control barrier functions, safety filter]
+    vi: [bộ lọc an toàn]
+  home: C24/05-lyapunov-control/08-lyct-safety
+  prerequisites: [nagumo-theorem, convex-projection, state-feedback]
+  mathlib: none

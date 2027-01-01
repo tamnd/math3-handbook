@@ -1,0 +1,13 @@
+key: ames2017
+type: article
+authors: [Aaron D. Ames, Xiangru Xu, Jessy W. Grizzle, Paulo Tabuada]
+title: Control Barrier Function Based Quadratic Programs for Safety Critical Systems
+journal: IEEE Transactions on Automatic Control
+volume: 62
+number: 8
+year: 2017
+pages: 3861-3876
+doi: 10.1109/TAC.2016.2638961
+url: https://arxiv.org/abs/1609.06408
+open: true
+note: Defines control barrier functions in a reciprocal and in a zeroing form (Definitions 1 to 5), shows that a locally Lipschitz controller that satisfies the zeroing condition keeps the safe set invariant (Corollary 2), and shows that the law given by a quadratic program is locally Lipschitz (Theorem 3). Places as in the arXiv version 2.
