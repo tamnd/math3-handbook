@@ -3504,6 +3504,34 @@
     vi: phương trình Lind-Reichardt
   home: T5/12-hasse-minkowski/07-lhmk-failure
   prerequisites: [hasse-minkowski-theorem, quadratic-reciprocity]
+- id: class-formation
+  term:
+    en: class formation
+    vi: thành hệ lớp
+  forms:
+    en: [class formations]
+  home: T6/02-class-formations/04-clfm-class-formations
+  prerequisites: [profinite-group, discrete-module, group-cohomology]
+- id: fundamental-class-cft
+  term:
+    en: fundamental class of a class formation
+    vi: lớp cơ bản của thành hệ lớp
+  home: T6/02-class-formations/04-clfm-class-formations
+  prerequisites: [class-formation]
+- id: reciprocity-map
+  term:
+    en: reciprocity map
+    vi: ánh xạ thuận nghịch
+  forms:
+    en: [reciprocity maps]
+  home: T6/02-class-formations/05-clfm-reciprocity
+  prerequisites: [fundamental-class-cft, cup-product-group-cohomology]
+- id: norm-limitation-theorem
+  term:
+    en: norm limitation theorem
+    vi: định lý giới hạn chuẩn
+  home: T6/02-class-formations/07-clfm-norm-groups
+  prerequisites: [reciprocity-map]
 - id: badly-approximable-vector
   term:
     en: badly approximable vector
