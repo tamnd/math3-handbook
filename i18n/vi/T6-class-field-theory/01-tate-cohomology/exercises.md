@@ -61,7 +61,7 @@ Gợi ý: lấy tích tensor của các giải thức tuần hoàn của hai nh�
 :::
 
 ::: exercise exr:tcoh-period-four {level=3}
-Cho $G$ là một nhóm hữu hạn có một dãy khớp $0 \to \mathbb{Z} \to F_3 \to F_2 \to F_1 \to F_0 \to \mathbb{Z} \to 0$ các $G$-môđun tự do hữu hạn sinh. Chỉ ra rằng $\widehat{H}^q(G, M) \cong \widehat{H}^{q+4}(G, M)$ với mọi $q$ và mọi $M$. Suy ra rằng $\widehat{H}^q(G, \mathbb{Z})$ là $\mathbb{Z}/\lvert G \rvert$, $0$, $G^{\mathrm{ab}}$, $0$ với $q \equiv 0, 1, 2, 3$ theo môđun $4$, và so sánh với hàng của $Q_8$ trong @sec:tcoh-computing.
+Cho $G$ là một nhóm hữu hạn có một dãy khớp $0 \to \mathbb{Z} \to F_3 \to F_2 \to F_1 \to F_0 \to \mathbb{Z} \to 0$ các $G$-môđun tự do hữu hạn sinh. Chỉ ra rằng $\widehat{H}^q(G, M) \cong \widehat{H}^{q+4}(G, M)$ với mọi $q$ và mọi $M$. Suy ra rằng $\widehat{H}^q(G, \mathbb{Z})$ là $\mathbb{Z}/\lvert G \rvert$, $0$, $G^{\mathrm{ab}}$, $0$ với $q \equiv 0, 1, 2, 3$ modulo $4$, và so sánh với hàng của $Q_8$ trong @sec:tcoh-computing.
 :::
 
 ::: exercise exr:tcoh-real-quadratic-units {level=2 compute=true}

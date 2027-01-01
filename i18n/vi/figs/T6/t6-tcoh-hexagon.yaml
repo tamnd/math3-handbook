@@ -2,4 +2,4 @@
 '$\text{order } 2$': '$\text{cấp } 2$'
 '$\text{order } 1$': '$\text{cấp } 1$'
 alt:
-  t6-tcoh-hexagon: "Sáu nhóm trên một lục giác, nối với nhau bằng các mũi tên theo chiều kim đồng hồ: H mũ 0 của A, của B, của C, rồi H mũ 1 của A, của B, của C, và quay về H mũ 0 của A. Hai mũi tên từ C đến A là các đồng cấu nối delta. Dưới mỗi nhóm là cấp của nó với A = Z, B = Z[C_2], C = Z_-: các cấp 2, 1, 1, 1, 1, 2."
+  t6-tcoh-hexagon: "Sáu nhóm trên một lục giác, nối với nhau bằng các mũi tên theo chiều kim đồng hồ: nhóm Tate bậc 0 của A, của B, của C, rồi nhóm Tate bậc 1 của A, của B, của C, và quay về nhóm Tate bậc 0 của A. Hai mũi tên từ C đến A là các đồng cấu nối delta. Dưới mỗi nhóm là cấp của nó với A = Z, B = Z[C_2], C = Z_-: các cấp 2, 1, 1, 1, 1, 2."

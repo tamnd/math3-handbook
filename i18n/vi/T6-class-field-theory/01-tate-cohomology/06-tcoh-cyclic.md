@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm cyclic"
 source: content/T6-class-field-theory/01-tate-cohomology/06-tcoh-cyclic.md
-source_hash: "6bcc085f"
+source_hash: "a60841b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,13 +23,13 @@ $$ \begin{aligned} & \widehat{H}^0(G, A) \to \widehat{H}^0(G, B) \to \widehat{H}
 :::
 
 ::: proof
-*Một giải thức đầy đủ tuần hoàn.* Cho $X^{\mathrm{per}}$ là phức với $X_q = \mathbb{Z}[G]$ với mọi $q$, và $\partial_q$ bằng phép nhân với $\sigma - 1$ với $q$ lẻ và phép nhân với $N$ với $q$ chẵn. Lấy $\varepsilon\colon \mathbb{Z}[G] \to \mathbb{Z}$ là ánh xạ bổ sung và $\eta(1) = N$. Khi đó $\eta\varepsilon(x) = \varepsilon(x)N = Nx$, vì $gN = N$ với mọi $g$. Vậy $\partial_0 = \eta\varepsilon$. Chứng minh của @thm:grco-cyclic cho thấy rằng hạt nhân của $\sigma - 1$ là ảnh của $N$, và hạt nhân của $N$ là ảnh của $\sigma - 1$. Vậy $X^{\mathrm{per}}$ là khớp, và nó là một giải thức đầy đủ của $G$. Theo @prop:tcoh-independent, ta có thể tính các nhóm Tate bằng nó.
+*Một giải thức đầy đủ tuần hoàn.* Cho $X^{\mathrm{per}}$ là phức có $X_q = \mathbb{Z}[G]$ với mọi $q$, và $\partial_q$ bằng phép nhân với $\sigma - 1$ khi $q$ lẻ và phép nhân với $N$ khi $q$ chẵn. Lấy $\varepsilon\colon \mathbb{Z}[G] \to \mathbb{Z}$ là ánh xạ bổ sung và $\eta(1) = N$. Khi đó $\eta\varepsilon(x) = \varepsilon(x)N = Nx$, vì $gN = N$ với mọi $g$. Vậy $\partial_0 = \eta\varepsilon$. Chứng minh của @thm:grco-cyclic cho thấy rằng hạt nhân của $\sigma - 1$ là ảnh của $N$, và hạt nhân của $N$ là ảnh của $\sigma - 1$. Vậy $X^{\mathrm{per}}$ là khớp, và nó là một giải thức đầy đủ của $G$. Theo @prop:tcoh-independent, ta có thể tính các nhóm Tate bằng nó.
 
 *Phần 1.* Ánh xạ $f \mapsto f(1)$ là một đẳng cấu $\operatorname{Hom}_G(\mathbb{Z}[G], M) \cong M$, và $f \mapsto f\partial_{q+1}$ trở thành $m \mapsto (\sigma - 1)m$ với $q$ chẵn và $m \mapsto Nm$ với $q$ lẻ. Vậy $\operatorname{Hom}_G(X^{\mathrm{per}}, M)$ là phức
 $$ \cdots \xrightarrow{\ N\ } M \xrightarrow{\ \sigma - 1\ } M \xrightarrow{\ N\ } M \xrightarrow{\ \sigma - 1\ } M \xrightarrow{\ N\ } \cdots , $$
 trong đó $\sigma - 1$ xuất phát từ các bậc chẵn. Ở một bậc chẵn, đối đồng điều là $\ker(\sigma - 1)/NM = M^G/NM$, và ở một bậc lẻ, nó là $\ker(N)/(\sigma - 1)M$.
 
-Ta so sánh với giải thức chuẩn $X(P)$ cho giải thức bar $P$, trong đó $P_0 = \mathbb{Z}[G]$ với cơ sở $[\,]$ và $\varepsilon([\,]) = 1$. Qua $\mathbb{Z}[G]^* \cong \mathbb{Z}[G]$ của @eq:tcoh-dual-basis, phần tử $\varepsilon = \sum_g e_g^*$ trở thành $N$. Vậy các chỗ nối $P_0 \to \mathbb{Z} \to P_0^*$ và $X_0 \to \mathbb{Z} \to X_{-1}$ trùng nhau, và ta có thể lấy $\Phi_0$ và $\Phi_{-1}$ là ánh xạ đồng nhất trong chứng minh của @prop:tcoh-independent. Bước của chứng minh @thm:resl-comparison (@fig:resl-lift) mở rộng $\Phi_0$ lên nửa bên trái, và đối ngẫu của nó mở rộng $\Phi_{-1}$ lên nửa bên phải. Ở bậc $0$, đối chu trình $m \in M^G$ của $X^{\mathrm{per}}$ là ánh xạ $x \mapsto xm = \varepsilon(x)m$, tức là $j(m)$. Ở bậc $-1$, đối chu trình $m \in \ker N$ là ánh xạ $f$ với $f(e_1^*) = m$, tức là $\Psi(1 \otimes m)$ theo @lem:tcoh-dual-tensor, và $(\varepsilon \otimes 1)(1 \otimes m) = m$. Cùng với @eq:tcoh-cyclic-ig, điều này cho khẳng định cuối cùng của phần 1.
+Ta so sánh với giải thức đầy đủ chuẩn $X(P)$ cho giải thức bar $P$, trong đó $P_0 = \mathbb{Z}[G]$ với cơ sở $[\,]$ và $\varepsilon([\,]) = 1$. Qua $\mathbb{Z}[G]^* \cong \mathbb{Z}[G]$ của @eq:tcoh-dual-basis, phần tử $\varepsilon = \sum_g e_g^*$ trở thành $N$. Vậy các chỗ nối $P_0 \to \mathbb{Z} \to P_0^*$ và $X_0 \to \mathbb{Z} \to X_{-1}$ trùng nhau, và ta có thể lấy $\Phi_0$ và $\Phi_{-1}$ là ánh xạ đồng nhất trong chứng minh của @prop:tcoh-independent. Bước của chứng minh @thm:resl-comparison (@fig:resl-lift) mở rộng $\Phi_0$ lên nửa bên trái, và đối ngẫu của nó mở rộng $\Phi_{-1}$ lên nửa bên phải. Ở bậc $0$, đối chu trình $m \in M^G$ của $X^{\mathrm{per}}$ là ánh xạ $x \mapsto xm = \varepsilon(x)m$, tức là $j(m)$. Ở bậc $-1$, đối chu trình $m \in \ker N$ là ánh xạ $f$ với $f(e_1^*) = m$, tức là $\Psi(1 \otimes m)$ theo @lem:tcoh-dual-tensor, và $(\varepsilon \otimes 1)(1 \otimes m) = m$. Cùng với @eq:tcoh-cyclic-ig, điều này cho khẳng định cuối cùng của phần 1.
 
 *Phần 2.* Phức $\operatorname{Hom}_G(X^{\mathrm{per}}, M)$ không thay đổi khi mọi bậc được dời đi $2$. Phép dời này là một đẳng cấu phức. Nó tự nhiên theo $M$, nên với một dãy khớp ngắn, nó là một đẳng cấu của các dãy khớp ngắn của các phức. Vậy @prop:lexh-natural cho thấy rằng nó giao hoán với các đồng cấu nối.
 

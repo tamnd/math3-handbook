@@ -64,7 +64,7 @@ là khớp, theo hai dãy khớp dài của A10. Các ánh xạ chuẩn $N_A$, $
 *Đầu bên phải.* Đồng cấu nối $\delta\colon C^G \to H^1(G, A)$ triệt tiêu $N_GC$. Thật vậy, nếu $c = N_Gc'$ và $\beta(b') = c'$, thì $b = N_Gb'$ là một phần tử nâng của $c$ với $gb - b = 0$ với mọi $g$, nên đồng cấu chéo bằng $0$. Vậy $\delta$ cảm sinh một ánh xạ trên $\widehat{H}^0(G, C)$. Hạt nhân của nó là ảnh của $B^G$, theo tính khớp của dãy đối đồng điều tại $C^G$. Ảnh này cũng là ảnh của $\beta_*$, nên dãy khớp tại $\widehat{H}^0(G, C)$.
 :::
 
-Mệnh đề này là phần của dãy dài mà hai dãy cũ không thể cho. Cùng với hai dãy cũ, nó tạo thành một dãy đi tiếp sang bên trái với các nhóm đồng điều và sang bên phải với các nhóm đối đồng điều. Mục 3 làm cho dãy này khớp tại mọi chỗ.
+Mệnh đề này là phần của dãy dài mà hai dãy cũ không thể cho. Cùng với hai dãy cũ, nó tạo thành một dãy đi tiếp sang bên trái với các nhóm đồng điều và sang bên phải với các nhóm đối đồng điều. Mục 3 làm cho dãy này khớp tại mọi vị trí.
 
 ::: example ex:tcoh-norm-sequence-c2 (Trở lại môđun dấu)
 Với dãy @eq:tcoh-opening-sequence, các nhóm của @eq:tcoh-norm-sequence là $0$, $0$, $\mathbb{Z}/2$, $\mathbb{Z}/2$, $0$, $0$ ở các vị trí từ $\widehat{H}^{-1}(G, A)$ đến $\widehat{H}^0(G, C)$. Vậy $\delta$ phải là một đẳng cấu. Ta kiểm tra điều này bằng công thức: lớp của $1 \in \mathbb{Z}^-$ được nâng lên $b = 1 \in \mathbb{Z}[G]$, và $N_Gb = 1 + \tau$ là ảnh của $a = 1 \in \mathbb{Z}$. Vậy $\delta$ ánh xạ phần tử sinh đến phần tử sinh của $\mathbb{Z}/2$.

@@ -4028,6 +4028,7 @@
     vi: định lý cơ sở chuẩn tắc
   forms:
     en: [normal basis]
+    vi: [cơ sở chuẩn tắc]
   home: T6/01-tate-cohomology/04-tcoh-induced
   prerequisites: [galois-extension, independence-of-characters, basis]
 - id: herbrand-quotient

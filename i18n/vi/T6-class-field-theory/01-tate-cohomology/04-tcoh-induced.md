@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một số môđun có mọi nhóm Tate bằng $0$. Chúng là công cụ của mục này. Với chúng, ta chuyển một nhóm Tate lên hoặc xuống một bậc, và ta thấy rằng $\lvert G \rvert$ triệt tiêu mọi nhóm Tate. Trường $L$ của một mở rộng Galois $L/K$ là một môđun như vậy, nhờ **định lý cơ sở chuẩn tắc**.
+Một số môđun có mọi nhóm Tate bằng $0$. Chúng là công cụ của mục này. Với chúng, ta chuyển một nhóm Tate lên hoặc xuống một bậc, và ta thấy rằng $\lvert G \rvert$ triệt tiêu mọi nhóm Tate. Trường $L$ của một mở rộng Galois $L/K$ là một môđun như vậy, nhờ định lý cơ sở chuẩn tắc.
 
 Trong mục này $G$ là một nhóm hữu hạn, và $\otimes$ nghĩa là $\otimes_{\mathbb{Z}}$. Với hai $G$-môđun $A$ và $M$, nhóm $A \otimes M$ là một $G$-môđun với tác động chéo $g(a \otimes m) = ga \otimes gm$. Môđun $I_G$ là tự do như một nhóm abel, trên các phần tử $g - 1$ với $g \neq 1$.
 
@@ -84,7 +84,7 @@ Với $q = 0$ và một môđun $M'$: nếu $m \in M'^H$, thì $hm = m$ với m�
 
 ## Định lý cơ sở chuẩn tắc
 
-Cho $L/K$ là một mở rộng Galois hữu hạn có nhóm $G$ và bậc $n$. Một *cơ sở chuẩn tắc* của $L/K$ là một cơ sở có dạng $(\sigma\theta)_{\sigma \in G}$ với một $\theta \in L$. Nếu có một $\theta$ như vậy, thì $\sum_\sigma a_\sigma \sigma \mapsto \sum_\sigma a_\sigma \sigma(\theta)$ là một đẳng cấu $K[G] \cong L$ của các $K[G]$-môđun. Chứng minh cho một trường vô hạn $K$ cần một bổ đề về đa thức.
+Cho $L/K$ là một mở rộng Galois hữu hạn có nhóm $G$ và bậc $n$. Một **cơ sở chuẩn tắc** của $L/K$ là một cơ sở có dạng $(\sigma\theta)_{\sigma \in G}$ với một $\theta \in L$. Nếu có một $\theta$ như vậy, thì $\sum_\sigma a_\sigma \sigma \mapsto \sum_\sigma a_\sigma \sigma(\theta)$ là một đẳng cấu $K[G] \cong L$ của các $K[G]$-môđun. Chứng minh cho một trường vô hạn $K$ cần một bổ đề về đa thức.
 
 ::: lemma lem:tcoh-nonzero-value (Một đa thức khác 0 có một giá trị khác 0) {lean="none: bổ đề này gần với MvPolynomial.funext_set với các tập con vô hạn, với các điểm lấy trong một trường con"}
 Cho $K \subseteq L$ là các trường, với $K$ vô hạn, và cho $F \in L[T_1, \dots, T_n]$ là một đa thức khác $0$. Khi đó có $a \in K^n$ với $F(a) \neq 0$.

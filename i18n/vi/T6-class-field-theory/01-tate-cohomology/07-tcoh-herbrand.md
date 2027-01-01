@@ -29,7 +29,7 @@ $$ h(B) = h(A)\, h(C) . $$ {#eq:tcoh-herbrand-exact}
 :::
 
 ::: proof
-Đánh số sáu nhóm của lục giác @eq:tcoh-hexagon là $G_1, \dots, G_6$, theo thứ tự của nó, nên $G_1 = \widehat{H}^0(G, A)$ và $G_6 = \widehat{H}^1(G, C)$. Các chỉ số được lấy theo môđun $6$. Mỗi $G_k$ nằm trong một dãy khớp $G_{k-1} \to G_k \to G_{k+1}$ với hai nhóm kề nó.
+Đánh số sáu nhóm của lục giác @eq:tcoh-hexagon là $G_1, \dots, G_6$, theo thứ tự của nó, nên $G_1 = \widehat{H}^0(G, A)$ và $G_6 = \widehat{H}^1(G, C)$. Các chỉ số được lấy modulo $6$. Mỗi $G_k$ nằm trong một dãy khớp $G_{k-1} \to G_k \to G_{k+1}$ với hai nhóm kề nó.
 
 Nếu các nhóm của hai trong ba môđun là hữu hạn, thì mỗi nhóm của môđun thứ ba nằm giữa hai nhóm hữu hạn trong một dãy như vậy. Một nhóm $G_k$ nằm giữa hai nhóm hữu hạn là hữu hạn: ảnh của nó trong $G_{k+1}$ là hữu hạn, và hạt nhân là ảnh của $G_{k-1}$, nên cũng hữu hạn. Vậy cả sáu nhóm đều hữu hạn.
 

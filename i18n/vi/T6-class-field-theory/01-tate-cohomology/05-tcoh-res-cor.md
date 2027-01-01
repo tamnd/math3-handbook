@@ -56,7 +56,7 @@ Với mọi $q \in \mathbb{Z}$, hợp $\operatorname{cor} \circ \operatorname{re
 Cho $f \in \operatorname{Hom}_G(X_q, M)$. Khi đó $gf(g^{-1}x) = f(x)$ với mọi $g \in G$, nên $\operatorname{Tr} f = [G : H] f$. Một dãy khớp ngắn các môđun cho các dãy khớp ngắn của các phức $\operatorname{Hom}_G(X, -)$ và $\operatorname{Hom}_H(X, -)$. Phép bao hàm và $\operatorname{Tr}$ là các cấu xạ giữa chúng, nên @prop:lexh-natural cho khẳng định cuối cùng.
 :::
 
-Ở bậc $0$, mệnh đề nói rằng $N_{G/H}m = [G : H]m$ với $m \in M^G$. Ở bậc $-1$, nó nói rằng $\sum_t tm \equiv [G : H]m$ theo môđun $I_GM$.
+Ở bậc $0$, mệnh đề nói rằng $N_{G/H}m = [G : H]m$ với $m \in M^G$. Ở bậc $-1$, nó nói rằng $\sum_t tm \equiv [G : H]m$ modulo $I_GM$.
 
 ::: corollary cor:tcoh-sylow (Các nhóm con Sylow) {lean="none: Mathlib không có ánh xạ hạn chế trên tateCohomology của nó"}
 Cho $M$ là một $G$-môđun, $q \in \mathbb{Z}$, và với mỗi số nguyên tố $p$ cho $G_p$ là một $p$-nhóm con Sylow của $G$. Khi đó $\widehat{H}^q(G, M)$ là tổng trực tiếp của các phần $p$-nguyên sơ $\widehat{H}^q(G, M)(p)$ của nó với các số nguyên tố $p$ chia hết $\lvert G \rvert$, và ánh xạ hạn chế về $G_p$ là đơn ánh trên $\widehat{H}^q(G, M)(p)$. Vậy $x \in \widehat{H}^q(G, M)$ bằng $0$ khi $\operatorname{res}_{G_p} x = 0$ với mỗi $p$.
@@ -66,7 +66,7 @@ Cho $M$ là một $G$-môđun, $q \in \mathbb{Z}$, và với mỗi số nguyên 
 Một nhóm con Sylow tồn tại theo @thm:syl-first. Theo @cor:tcoh-killed, $\lvert G \rvert$ triệt tiêu $\widehat{H}^q(G, M)$, nên nhóm này là tổng của các $p$-phần của nó với các $p$ đó. Cho $x$ nằm trong $p$-phần với $\operatorname{res}_{G_p} x = 0$. Theo @prop:tcoh-cor-res, $[G : G_p]x = 0$. Cấp của $x$ là một lũy thừa của $p$, và $p$ không chia hết $[G : G_p]$, nên $x = 0$. Với khẳng định cuối cùng, viết $x = \sum_\ell x_\ell$ với $x_\ell$ nằm trong $\ell$-phần. Với $\ell \neq p$, phần tử $\operatorname{res}_{G_p} x_\ell$ nằm trong $\widehat{H}^q(G_p, M)$, nhóm này bị một lũy thừa của $p$ triệt tiêu theo @cor:tcoh-killed, và cấp của phần tử đó chia hết một lũy thừa của $\ell$. Vậy nó bằng $0$, và $\operatorname{res}_{G_p} x_p = \operatorname{res}_{G_p} x = 0$. Vậy $x_p = 0$ với mỗi $p$.
 :::
 
-Đây là dạng Tate của @cor:grco-sylow, mà A10 chỉ phát biểu với $q \geq 1$.
+Đây là dạng Tate của @cor:grco-sylow, mà A10 chỉ nêu cho $q \geq 1$.
 
 ## Phép liên hợp và bổ đề Shapiro
 
@@ -94,7 +94,7 @@ Với các phần 2 và 3: nếu $f$ là $H$-tuyến tính và $h \in H$, thì $
 
 Chứng minh ngắn vì các đối xích của $H$ và của $gHg^{-1}$ là các ánh xạ trên cùng một phức $X$ các $G$-môđun. Chương 2 dùng phần 3 cho tính hàm tử của ánh xạ thuận nghịch.
 
-Môđun đối cảm sinh $\operatorname{Coind}_H^G A$ của @eq:grco-coinduced gồm các ánh xạ $\varphi\colon G \to A$ với $\varphi(hx) = h\varphi(x)$, với $(g\varphi)(x) = \varphi(xg)$.
+Môđun đối cảm sinh $\operatorname{Coind}_H^G A$ của @eq:grco-coinduced gồm các ánh xạ $\varphi\colon G \to A$ sao cho $\varphi(hx) = h\varphi(x)$, với tác động $(g\varphi)(x) = \varphi(xg)$.
 
 ::: theorem thm:tcoh-shapiro (Bổ đề Shapiro cho các nhóm Tate) {lean="none: Mathlib có groupCohomology.coindIso chỉ cho đối đồng điều thông thường"}
 Cho $A$ là một $H$-môđun. Với mọi $q \in \mathbb{Z}$, ánh xạ hạn chế về $H$, theo sau bởi ánh xạ cảm sinh bởi $\varphi \mapsto \varphi(1)$, là một đẳng cấu
@@ -116,7 +116,7 @@ Theo @prop:tcoh-agree và @prop:grco-h1-homology ta có $\widehat{H}^{-2}(G, \ma
 *Đồng cấu chuyển* $\operatorname{Ver}\colon G^{\mathrm{ab}} \to H^{\mathrm{ab}}$ là ánh xạ tương ứng với $\operatorname{res}\colon \widehat{H}^{-2}(G, \mathbb{Z}) \to \widehat{H}^{-2}(H, \mathbb{Z})$ qua các đẳng cấu này.
 :::
 
-Tên $\operatorname{Ver}$ đến từ từ tiếng Đức Verlagerung. Tập về lý thuyết nhóm hữu hạn, Tập A15, định nghĩa đồng cấu chuyển bằng các đại diện của lớp kề và dùng nó cho các định lý về nhóm hữu hạn. Định lý tiếp theo cho thấy rằng hai định nghĩa cho cùng một ánh xạ.
+Tên $\operatorname{Ver}$ đến từ chữ tiếng Đức Verlagerung. Tập về lý thuyết nhóm hữu hạn, Tập A15, định nghĩa đồng cấu chuyển bằng các đại diện của lớp kề và dùng nó cho các định lý về nhóm hữu hạn. Định lý tiếp theo cho thấy rằng hai định nghĩa cho cùng một ánh xạ.
 
 ::: theorem thm:tcoh-transfer (Công thức của đồng cấu chuyển) {lean="none: định lý này so sánh MonoidHom.transfer của Mathlib với một ánh xạ hạn chế trong đối đồng điều Tate, thứ mà Mathlib không có"}
 Cho $G = \bigsqcup_{t \in T} Ht$. Với $g \in G$ và $t \in T$, viết $tg = h(g, t)\, t'$ với $h(g, t) \in H$ và $t' \in T$. Khi đó
@@ -135,7 +135,7 @@ Theo @prop:tcoh-cor-res, $\operatorname{res}\,\delta_G = \delta_H \operatorname{
 $$ \operatorname{res}[g - 1] = \Bigl[\sum_{t \in T} t(g - 1)\Bigr] \in \widehat{H}^{-1}(H, I_G) \subseteq I_G/I_HI_G . $$
 Ta có $tg - t = h(g, t)t' - t$. Vì $Htg = Ht'$, ánh xạ $t \mapsto t'$ là một hoán vị của $T$, nên $\sum_t t' = \sum_t t$. Do đó
 $$ \sum_{t} t(g - 1) = \sum_{t} (h(g, t) - 1)\, t' = \sum_{t} (h(g, t) - 1) + \sum_{t} (h(g, t) - 1)(t' - 1) . $$
-Tổng cuối cùng nằm trong $I_HI_G$. Vậy $\operatorname{res}[g - 1] = \iota_*[y]$ với $y = \sum_t (h(g, t) - 1)$. Cuối cùng $ab - 1 = (a - 1) + (b - 1) + (a - 1)(b - 1)$ với $a, b \in H$, nên $y \equiv \prod_t h(g, t) - 1$ theo môđun $I_H^2$. Qua $I_H/I_H^2 \cong H^{\mathrm{ab}}$, đây là @eq:tcoh-transfer.
+Tổng cuối cùng nằm trong $I_HI_G$. Vậy $\operatorname{res}[g - 1] = \iota_*[y]$ với $y = \sum_t (h(g, t) - 1)$. Cuối cùng $ab - 1 = (a - 1) + (b - 1) + (a - 1)(b - 1)$ với $a, b \in H$, nên $y \equiv \prod_t h(g, t) - 1$ modulo $I_H^2$. Qua $I_H/I_H^2 \cong H^{\mathrm{ab}}$, đây là @eq:tcoh-transfer.
 :::
 
 ::: example ex:tcoh-transfer-s3 (Đồng cấu chuyển từ nhóm đối xứng về nhóm con cấp ba của nó)
@@ -157,7 +157,7 @@ Vì $H$ là abel, $H^{\mathrm{ab}} = H$. Nhóm $G^{\mathrm{ab}}$ có cấp $4$, 
 Cho $H$ là một nhóm con chuẩn tắc của $G$. Với $q \geq 1$, các nhóm Tate là các nhóm $H^q$, và ánh xạ nâng từ nhóm thương (inflation) $\operatorname{inf}\colon H^q(G/H, M^H) \to H^q(G, M)$ là ánh xạ của Tập A10.
 
 ::: proposition prop:tcoh-inf-res (Ánh xạ nâng và ánh xạ hạn chế) {lean="none: Mathlib chỉ có ba số hạng đầu của dãy, ở bậc một"}
-Cho $H$ là một nhóm con chuẩn tắc của $G$, cho $q \geq 1$, và cho $M$ là một $G$-môđun với $\widehat{H}^i(H, M) = 0$ với $1 \leq i \leq q - 1$. Khi đó
+Cho $H$ là một nhóm con chuẩn tắc của $G$, cho $q \geq 1$, và cho $M$ là một $G$-môđun sao cho $\widehat{H}^i(H, M) = 0$ với $1 \leq i \leq q - 1$. Khi đó
 $$ 0 \to \widehat{H}^q(G/H, M^H) \xrightarrow{\ \operatorname{inf}\ } \widehat{H}^q(G, M) \xrightarrow{\ \operatorname{res}\ } \widehat{H}^q(H, M) $$ {#eq:tcoh-inf-res}
 là khớp.
 :::
@@ -166,7 +166,7 @@ là khớp.
 Với $q \geq 1$, các nhóm Tate là các nhóm $H^q$ theo @prop:tcoh-agree, và ánh xạ hạn chế là ánh xạ của Tập A10. Vậy @eq:tcoh-inf-res là phần đầu của @eq:grss-inflation-restriction với $n = q$.
 :::
 
-Điều kiện là cần thiết: @exr:tcoh-inf-res-fails cho một môđun mà với nó dãy không khớp ở bậc $2$.
+Điều kiện là cần thiết: @exr:tcoh-inf-res-fails cho một môđun sao cho dãy không khớp ở bậc $2$.
 
 ::: check chk:tcoh-res-cor
 1. Cho $G$ là nhóm cyclic cấp $4$ và $H$ là nhóm con cấp $2$ của nó, tác động lên $\mathbb{Z}$ bằng tác động tầm thường. Tính $\operatorname{res}$ và $\operatorname{cor}$ giữa $\widehat{H}^0(G, \mathbb{Z}) = \mathbb{Z}/4$ và $\widehat{H}^0(H, \mathbb{Z}) = \mathbb{Z}/2$.

@@ -1,7 +1,7 @@
 ---
 title: "Tính các nhóm Tate"
 source: content/T6-class-field-theory/01-tate-cohomology/09-tcoh-computing.md
-source_hash: "081b5fff"
+source_hash: "c892d616"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ func TateGroup(g Group, m Module, q int) ([]int64, error) {
 
 ```
 
-Các phép thử kiểm tra rằng hợp của hai vi phân bằng $0$, rằng các môđun cảm sinh cho $0$ ở cả bảy bậc, và rằng hai cách tính cho cùng kết quả trên các dàn. Bảng sau liệt kê các nhóm $\widehat{H}^q(G, \mathbb{Z})$ với tác động tầm thường. Một ô $2^2$ nghĩa là $(\mathbb{Z}/2)^2$, và $0$ nghĩa là nhóm không.
+Các phép kiểm thử kiểm tra rằng hợp của hai vi phân bằng $0$, rằng các môđun cảm sinh cho $0$ ở cả bảy bậc, và rằng hai cách tính cho cùng kết quả trên các dàn. Bảng sau liệt kê các nhóm $\widehat{H}^q(G, \mathbb{Z})$ với tác động tầm thường. Một ô $2^2$ nghĩa là $(\mathbb{Z}/2)^2$, và $0$ nghĩa là nhóm không.
 
 | $G$ | $q = -3$ | $q = -2$ | $q = -1$ | $q = 0$ | $q = 1$ | $q = 2$ | $q = 3$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ Cột $q = -2$ là $G^{\mathrm{ab}}$ (@prop:grco-h1-homology). Hàng của $(\ma
 
 ## Các thương Herbrand
 
-Hàm `Herbrand` chia cấp của $\widehat{H}^0$ cho cấp của $\widehat{H}^1$. Các phép thử xác nhận các giá trị của @ex:tcoh-herbrand-first, @ex:tcoh-units-gaussian và @ex:tcoh-units-sqrt2. Chúng cũng tìm ra $h = 2$ với $\mathbb{Z}[G/C_2]$ khi $G = C_4$, và $h = 1/2$ với $\mathbb{Z}[\sqrt 3]^\times$. Với $0 \to \mathbb{Z} \to \mathbb{Z}[C_2] \to \mathbb{Z}^- \to 0$, chúng tìm ra các cấp $2, 1, 1$ ở bậc $0$ và $1, 1, 2$ ở bậc $1$, như trong @fig:tcoh-hexagon.
+Hàm `Herbrand` chia cấp của $\widehat{H}^0$ cho cấp của $\widehat{H}^1$. Các phép kiểm thử xác nhận các giá trị của @ex:tcoh-herbrand-first, @ex:tcoh-units-gaussian và @ex:tcoh-units-sqrt2. Chúng cũng tìm ra $h = 2$ với $\mathbb{Z}[G/C_2]$ khi $G = C_4$, và $h = 1/2$ với $\mathbb{Z}[\sqrt 3]^\times$. Với $0 \to \mathbb{Z} \to \mathbb{Z}[C_2] \to \mathbb{Z}^- \to 0$, chúng tìm ra các cấp $2, 1, 1$ ở bậc $0$ và $1, 1, 2$ ở bậc $1$, như trong @fig:tcoh-hexagon.
 
 ## Đồng cấu chuyển
 
@@ -120,7 +120,7 @@ func Transfer(g Group, h []int, reps []int, x int) int {
 
 ```
 
-Thuật toán là @eq:tcoh-transfer. Các phép thử xác nhận @ex:tcoh-transfer-s3 và @ex:tcoh-transfer-q8 trên mọi phần tử. Chúng cũng kiểm tra rằng $\operatorname{Ver}$ là một đồng cấu với $Q_8$, và rằng $\operatorname{Ver}(x) = x^{[G : H]}$ với ba cặp gồm một nhóm abel $G$ và một nhóm con $H$.
+Thuật toán là @eq:tcoh-transfer. Các phép kiểm thử xác nhận @ex:tcoh-transfer-s3 và @ex:tcoh-transfer-q8 trên mọi phần tử. Chúng cũng kiểm tra rằng $\operatorname{Ver}$ là một đồng cấu với $Q_8$, và rằng $\operatorname{Ver}(x) = x^{[G : H]}$ với ba cặp gồm một nhóm abel $G$ và một nhóm con $H$.
 
 ## Cơ sở chuẩn tắc
 
