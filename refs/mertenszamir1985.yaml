@@ -9,4 +9,4 @@ year: 1985
 pages: 1-29
 doi: 10.1007/BF01770224
 open: false
-note: Builds the universal belief space, in which each point gives a state of nature and a coherent hierarchy of beliefs of every player, and shows that every consistent situation comes from a common prior on a part of it. Known to us from the abstract on the page of the publisher and the Crossref record; the full text was not opened.
+note: Gives a formal model of the infinite hierarchies of beliefs of Harsanyi, which closes with a Bayesian game whose types are the hierarchies themselves, and shows that every such game can be approximated by one with a finite number of states of the world. Known to us from the abstract on the page of the publisher and the Crossref record; the full text was not opened.

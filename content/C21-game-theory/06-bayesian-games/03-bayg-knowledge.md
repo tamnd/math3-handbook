@@ -91,6 +91,8 @@ $$ q_1 = q_2 = \mathbb{P}(E \mid \mathcal{M}(\omega)) . $$
 Let $M = \mathcal{M}(\omega)$. By the construction of the meet, $M$ is the union of the cells $C_1, \dots, C_r$ of $\Pi_1$ that lie in $M$, and they are disjoint. For each $C_j$ with $p(C_j) > 0$, pick $\omega' \in C_j$; then $\mathbb{P}(E \mid C_j) = q_1(\omega') = q_1$ by the assumption. By @lem:bayg-averaging, $\mathbb{P}(E \mid M) = q_1$. The same argument with the cells of $\Pi_2$ gives $\mathbb{P}(E \mid M) = q_2$.
 :::
 
+The theorem is often called the **agreement theorem**.
+
 So two players who start from a common prior and whose posteriors are common knowledge have the same posteriors, even if their information differs. Aumann proved the theorem in 1976 [@aumann1976]. The assumption of common knowledge cannot be weakened to "each knows the posterior of the other". Take $\Omega = \{1, 2, 3, 4\}$ with the uniform prior, $\Pi_1 : \{1, 2\}, \{3, 4\}$, $\Pi_2 : \{1, 2, 3\}, \{4\}$ and $E = \{1, 4\}$. The posterior of player $1$ is $\frac12$ at every state, and that of player $2$ is $\frac13$ on $\{1, 2, 3\}$ and $1$ at $4$. At the state $1$ each player knows the posterior of the other, and the posteriors are $\frac12$ and $\frac13$. But player $2$ does not know that player $1$ knows her posterior: at the state $3$, which player $2$ cannot tell from $1$, player $1$ cannot tell $3$ from $4$. @exr:bayg-no-common-prior shows that the common prior is needed too.
 
 ::: example ex:bayg-dialogue (A dialogue)
@@ -113,7 +115,7 @@ If $A$ is common knowledge at $\omega$, then $\mathbb{E}[g \mid C] = 0$ for ever
 Let $M = \mathcal{M}(\omega) \subseteq A$. Each cell $C$ of $\Pi_1$ inside $M$ has $\mathbb{E}[g \, \mathbf{1}_C] = p(C) \, \mathbb{E}[g \mid C] \ge 0$. The cells of $\Pi_1$ inside $M$ have the union $M$, so $\mathbb{E}[g \, \mathbf{1}_M] \ge 0$. In the same way the cells of $\Pi_2$ give $\mathbb{E}[-g \, \mathbf{1}_M] \ge 0$. So $\mathbb{E}[g \, \mathbf{1}_M] = 0$. It is a sum of the numbers $\mathbb{E}[g \, \mathbf{1}_C] \ge 0$ over the cells of $\Pi_1$, so each of them is $0$; the same holds for $\Pi_2$.
 :::
 
-So if the players start from a common prior and the trade is zero-sum, private information alone cannot make a trade that both know to be good for them. Trade needs a reason outside the model, such as a need for cash or different tastes.
+So if the players start from a common prior and the trade is zero-sum, private information by itself cannot make a trade that both know to be good for them. Trade needs a reason outside the model, such as a need for cash or different tastes.
 
 The finite models of this section have one more use. In a Bayesian game a type holds beliefs about the types of others, and through them beliefs about their beliefs, of every order. One can ask the converse: is every infinite hierarchy of beliefs, consistent from one order to the next, the type of some Bayesian game? Mertens and Zamir answered yes.
 
