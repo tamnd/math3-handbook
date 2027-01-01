@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-qsym-poset.py in Vietnamese.
+alt:
+  d6-qsym-poset: "Hai bản của một biểu đồ Hasse hình chữ V: a ở dưới cùng, nối bằng các đoạn thẳng với b ở phía trên bên trái và với c ở phía trên bên phải. Mỗi phần tử nằm trong một hình tròn chứa nhãn của nó. Bản bên trái: a, b, c có các nhãn 1, 2, 3; bên dưới là các từ 123 và 132 với các tập điểm giảm rỗng và {2}. Bản bên phải: a, b, c có các nhãn 3, 1, 2; bên dưới là các từ 312 và 321 với các tập điểm giảm {1} và {1,2}."
