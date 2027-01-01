@@ -53,8 +53,9 @@ CURVES = {"11": np.column_stack([TS, PS[:, 0, 0]]), "12": np.column_stack([TS, P
           "22": np.column_stack([TS, PS[:, 1, 1]])}
 STYLE = {"11": ("ink", 0.9, "solid"), "12": ("accent", 1.1, "solid"), "22": ("ink", 0.9, "dashed")}
 # label boxes (x0, x1, y0, y1) in data units, with the text at their middle
-LAB = {"p_{11}, p_{22}": (0.5, 2.9, 1.5, 1.68), "p_{12}": (0.9, 2.1, 0.8, 0.94), "p_{11}": (9.2, 9.9, 0.86, 1.0)}
-COLOR = {"p_{11}, p_{22}": "ink", "p_{12}": "accent", "p_{11}": "ink"}
+LAB = {"p_{11}, p_{22}": (0.5, 2.9, 1.5, 1.68), "p_{12}": (0.9, 2.1, 0.8, 0.94), "p_{11}": (9.2, 9.9, 0.86, 1.0),
+       "p_{22}": (8.1, 8.75, 0.2, 0.36)}
+COLOR = {"p_{11}, p_{22}": "ink", "p_{12}": "accent", "p_{11}": "ink", "p_{22}": "ink"}
 
 
 def clear(box):
@@ -70,14 +71,16 @@ for name, box in LAB.items():
 
 ALT = ("The entries p11, p12 and p22 of P(t) against t from 0 to 10. From t = 0 to about t = 5 the entries are "
        "constant: p11 and p22 at about 1.41 and p12 at 1. Near t = 10 all three fall to 0; p11, drawn solid, falls "
-       "last and fastest, p12 is the accent curve, and p22, dashed, falls first.")
+       "last and fastest, p12 is the accent curve, and p22, dashed, falls first. One label names p11 and p22 "
+       "above the level part, one names p12 below it, and near t = 9 the label p22 is on the left of the dashed "
+       "curve and the label p11 is on the right of the solid curve.")
 
 
 @figure("c24-lqrg-riccati", size=(WIDE, 2.3), aspect="auto", alt=ALT)
 def riccati(c):
-    c.view(-1.0, 10.9, -0.22, 1.85)
+    c.view(-1.0, 10.9, -0.22, 2.0)
     c.axes(0, 10, 0, 1.6, xlabel="t", ylabel="", xticks=[2, 4, 6, 8, 10], yticks=[0.5, 1, np.sqrt(2)],
-           yticklabels=["0.5", "1", r"\sqrt2"], origin=(0, 0), over=0.35)
+           yticklabels=["0.5", "1", r"\sqrt2"], origin=(0, 0), over=0.3)
     for key, pts in CURVES.items():
         col, w, d = STYLE[key]
         c.curve(pts, color=col, width=w, dash=d)

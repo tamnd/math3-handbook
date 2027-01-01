@@ -96,14 +96,14 @@ ALT = ("Two panels. Left: the place x against the time t from 0 to 15 for three 
        "rho = 0.01 the curve falls to 0 within about one unit of time, for rho = 1 within about four, and for "
        "rho = 100 it is dashed and comes near 0 only after about ten units. Right: the force u against t from 0 to "
        "6. For rho = 0.01 it starts at -10, rises to about 2 and dies out; for rho = 1 it starts at -1; for "
-       "rho = 100 it starts at -0.1 and stays near 0.")
+       "rho = 100 it is dashed, starts at -0.1 and lies almost on the axis.")
 
 
 @figure("c24-lqrg-tradeoff", size=(FULL, 2.3), panels=2, share=False, aspect="auto", alt=ALT)
 def tradeoff(left, right):
-    left.view(-1.2, 16.2, -0.3, 1.25)
+    left.view(-1.2, 16.2, -0.3, 1.62)
     left.axes(0, 15, -0.2, 1.1, xlabel="t", ylabel="x", xticks=[5, 10, 15], yticks=[0.5, 1], bare=("x15",),
-              yticklabels=["0.5", "1"], origin=(0, 0), over=0.5)
+              yticklabels=["0.5", "1"], origin=(0, 0), over=0.3)
     for rho in RHOS:
         c, w, d = STYLE[rho]
         left.curve(XS[rho], color=c, width=w, dash=d)

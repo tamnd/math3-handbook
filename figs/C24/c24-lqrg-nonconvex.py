@@ -69,25 +69,49 @@ def branch(sign_s, sign_t):
     return np.column_stack([sign_s * ss, sign_t / ss])
 
 
-ALT = ("The plane of the gains s and t from -3.3 to 3.3. A shaded region, bounded by the four branches of the "
-       "hyperbolas st = 1 and st = -1, holds the stabilizing gains; it looks like a cross with curved sides. Inside "
-       "it four closed level curves C = 3, 5, 10, 20 grow from the origin along the axes. Dots at (2, 0) and (0, 2) "
-       "lie on the curve C = 10, and a circle at their midpoint (1, 1) lies on the boundary.")
+ALT = ("The plane of the gains s and t from -3.3 to 3.3, with the axes and their numbers at the left and bottom "
+       "edges. A shaded region, bounded by the four branches of the hyperbolas st = 1 and st = -1, holds the "
+       "stabilizing gains; it looks like a cross with curved sides. Inside it four closed level curves C = 3, 5, 10, "
+       "20 grow from the origin along the lines s = 0 and t = 0. The numbers 3, 5, 10 and 20 stand on the line t = 0 "
+       "left of the origin, each just inside its curve. Dots at (2, 0) and (0, 2) lie on the curve C = 10, and a "
+       "circle at their midpoint (1, 1) lies on the boundary.")
+
+# the numbers of the levels stand on the line t = 0 at these values of s, each between the point where the next
+# smaller level meets the line and the point where its own level meets it: -sqrt((c - 2) / 2) for the level c
+NUM = {3: -0.42, 5: -0.98, 10: -1.62, 20: -2.5}
+# half the width of a number in units of s (about 0.09 for a digit), half its height in units of t
+HALF = {3: 0.1, 5: 0.1, 10: 0.19, 20: 0.19}
+HIGH = 0.11
+
+
+def number_clear(c):
+    """The box of the number of the level c meets no level curve."""
+    x0, x1 = NUM[c] - HALF[c], NUM[c] + HALF[c]
+    for pts in LEVELS.values():
+        if ((pts[:, 0] >= x0) & (pts[:, 0] <= x1) & (np.abs(pts[:, 1]) <= HIGH)).any():
+            return False
+    return True
+
+
+for lev in NUM:
+    assert number_clear(lev), lev
+    assert -np.sqrt((lev - 2) / 2) < NUM[lev] - HALF[lev]
 
 
 @figure("c24-lqrg-nonconvex", size=(3.2, 3.2), aspect="equal", alt=ALT)
 def nonconvex(c):
-    c.view(-3.7, 3.9, -3.7, 3.9)
+    c.view(-4.05, 4.0, -3.85, 3.95)
     c.region(region(), color="accent")
     for ss in (1, -1):
         for st in (1, -1):
             c.curve(branch(ss, st), color="accent", width=0.8)
-    c.axes(-L, L, -L, L, xlabel="s", ylabel="t", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-3, -2, -1, 1, 2, 3],
-           origin=(0, 0), zero="", over=0.3, halo=True)
+    # the axes lie at the left and the bottom edge, outside the shaded region, so that no number meets a curve
+    c.axes(-L, L, -L, L, xlabel="s", ylabel="t", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[-3, -2, -1, 0, 1, 2, 3],
+           origin=(-L, -L), zero="", over=0.3)
     for lev, pts in LEVELS.items():
         c.curve(pts, color="ink", width=0.6)
-    c.label((0.55, 0.0), "3", pos="center", size="footnotesize", halo=True)
-    c.label((0.0, -2.56), "20", pos="center", size="footnotesize", halo=True)
+    for lev, s in NUM.items():
+        c.label((s, 0.0), f"{lev}", pos="center", size="footnotesize")
     c.point((2, 0), r=2.0)
     c.point((0, 2), r=2.0)
     c.point((1, 1), hollow=True, r=2.2)

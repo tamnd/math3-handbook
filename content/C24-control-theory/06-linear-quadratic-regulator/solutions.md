@@ -139,7 +139,7 @@ By @thm:stbz-ackermann there is an invertible $T$ with $T^{-1} A T$ a companion 
 :::
 
 ::: solution exr:lqrg-lean-square
-Expand the right side: $r (u + bpx/r)^2 = r u^2 + 2 b p x u + b^2 p^2 x^2 / r$. The difference of the two sides is $x^2 (2ap - p^2 b^2 / r + q) = 0$. The proof first proves this expansion with `field_simp` and `ring`, then closes the goal with $x^2$ times the hypothesis.
+Expand the right side: $r (u + bpx/r)^2 = r u^2 + 2 b p x u + b^2 p^2 x^2 / r$. The difference of the two sides is $x^2 (2ap - p^2 b^2 / r + q) = 0$. The proof first proves this expansion with `field_simp` and `ring`, then closes the goal with $x^2$ times the hypothesis. Lean with Mathlib accepts this proof.
 
 ```lean
 import Mathlib
