@@ -26,7 +26,7 @@ $$ (a + b + c)^q - p_q = q \cdot g(a, b, c) $$
 
 for a symmetric polynomial $g$ with integer coefficients. The value $g(a, b, c)$ is an integer by the first fact, and $a + b + c = 0$. So $q$ divides $p_q$.
 
-The argument works for each cubic, and for each polynomial of each degree. So we want to prove such identities once, for any number of variables. This chapter builds a ring in which they live: its elements are symmetric "polynomials" in infinitely many variables $x_1, x_2, x_3, \dots$. An identity in this ring holds in $n$ variables for every $n$, once we put $x_i = 0$ for $i > n$.
+The argument works for each monic polynomial with integer coefficients, of any degree. If $s$ is the sum of its roots and $p_q$ is the sum of their $q$-th powers, then $q$ divides $s^q - p_q$. So we want to prove such identities once, for any number of variables. This chapter builds a ring in which they live: its elements are symmetric "polynomials" in infinitely many variables $x_1, x_2, x_3, \dots$. An identity in this ring holds in $n$ variables for every $n$, once we put $x_i = 0$ for $i > n$.
 
 ::: check chk:symf-opening
 1. Compute $p_{12}$ and $p_{14}$ from the table. Does $12$ divide $p_{12}$?

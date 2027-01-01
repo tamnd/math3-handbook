@@ -26,7 +26,7 @@ Since the $u_j$ form a $\mathbb{Z}$-basis, $v_i = \sum_j c_{ij} u_j$ with intege
 For $k = i$ this says $\sum_j c_{ij}^2 = 1$. A sum of squares of integers is $1$ only if one square is $1$ and the others are $0$. So row $i$ of $C$ has one entry $\pm 1$, in the column $\sigma(i)$, and zeros elsewhere. Then $v_i = \varepsilon_i u_{\sigma(i)}$ with $\varepsilon_i = c_{i \sigma(i)}$. If $\sigma(i) = \sigma(k)$ for some $i \ne k$, the entry $(i, k)$ of $C C^{\mathsf{T}}$ is $\varepsilon_i \varepsilon_k \ne 0$, which is false. So $\sigma$ is injective, and it is a permutation.
 :::
 
-In the proof $C$ is an integer matrix with orthogonal rows of norm $1$, and so it is a signed permutation matrix. The proof uses only that the form is symmetric, takes values in $\mathbb{Z}$ and has a basis of this kind. So the result holds for each lattice with such a form.
+In the proof $C$ is an integer matrix with orthogonal rows of norm $1$, and so it is a signed permutation matrix. The proof uses only that the form is bilinear with values in $\mathbb{Z}$ and that both bases are orthonormal $\mathbb{Z}$-bases. So the result holds for each lattice with such a form.
 
 The proposition proves uniqueness, not existence. Is there an orthonormal $\mathbb{Z}$-basis of $\Lambda^n$ for every $n$? The vectors of norm $1$ would be the $\pm u_i$. In degree $n$ we know two of them: $\langle h_n, h_n \rangle = N_{(n),(n)} = 1$, and $\langle e_n, e_n \rangle = \langle \omega h_n, \omega h_n \rangle = 1$. Chapter 4 finds the full basis for each $n$, the Schur functions.
 
@@ -38,7 +38,7 @@ The fifth family of the chapter comes from $\omega$. By @thm:symf-omega the map 
 For a partition $\lambda$, the **forgotten symmetric function** is $f_\lambda = \omega(m_\lambda)$.
 :::
 
-For example, $m_2 = p_2$ and $\omega(p_2) = -p_2$, so $f_2 = -m_2$. Also $m_{11} = e_2$, so $f_{11} = h_2 = m_2 + m_{11}$. Some books use the opposite sign convention: they set $f_\lambda = \varepsilon_\lambda \, \omega(m_\lambda)$. Before you use a formula from another book, check which convention it follows.
+For example, $m_2 = p_2$ and $\omega(p_2) = -p_2$, so $f_2 = -m_2$. Also $m_{11} = e_2$, so $f_{11} = h_2 = m_2 + m_{11}$. Other texts may put a sign in front of $\omega(m_\lambda)$. Before you use a formula from another book, check which convention it follows.
 
 ::: proposition prop:hinn-forgotten (The dual basis of the e) {lean="none: Mathlib has no ring of symmetric functions in infinitely many variables"}
 For each $n$, the $f_\lambda$ with $\lambda \vdash n$ form a $\mathbb{Z}$-basis of $\Lambda^n$, and $\langle e_\lambda, f_\mu \rangle = 1$ for $\lambda = \mu$ and $0$ for $\lambda \ne \mu$. So

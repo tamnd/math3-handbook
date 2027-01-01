@@ -67,5 +67,5 @@ Now allow multiple edges, but no loops. Show that the number of such $k$-regular
 :::
 
 ::: exercise exr:hinn-lattice-norm-one {level=3}
-Let $L$ be a free abelian group of finite rank with a symmetric bilinear form $L \times L \to \mathbb{Z}$ that is positive definite. Show that $L$ has an orthonormal $\mathbb{Z}$-basis if and only if the vectors of norm $1$ span $L$.
+Let $V$ be a free abelian group of finite rank with a symmetric bilinear form $V \times V \to \mathbb{Z}$ that is positive definite. Show that $V$ has an orthonormal $\mathbb{Z}$-basis if and only if the vectors of norm $1$ span $V$.
 :::

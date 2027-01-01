@@ -23,15 +23,15 @@ $$ \langle h_\rho(x) h_\sigma(y), \, m_\mu(x) m_\nu(y) \rangle = \langle h_\rho,
 Expand $a, c$ and $b, d$ in these bases. By bilinearity, $\langle a(x) b(y), c(x) d(y) \rangle = \langle a, c \rangle \langle b, d \rangle$ for all $a, b, c, d \in \Lambda$. In words: we pair the $x$ parts and the $y$ parts separately and multiply the results. This is the product of the two forms.
 
 ::: theorem thm:hinn-coproduct (The coproduct is adjoint to the product) {lean="none: Mathlib has no ring of symmetric functions in infinitely many variables"}
-For all $f, g, k \in \Lambda$,
+For all $f, g, w \in \Lambda$,
 
-$$ \langle f(x, y), \, g(x) k(y) \rangle = \langle f, \, g k \rangle . $$ {#eq:hinn-coproduct}
+$$ \langle f(x, y), \, g(x) w(y) \rangle = \langle f, \, g w \rangle . $$ {#eq:hinn-coproduct}
 
-The same holds for $f, g, k \in \Lambda_{\mathbb{Q}}$.
+The same holds for $f, g, w \in \Lambda_{\mathbb{Q}}$.
 :::
 
 ::: proof
-Both sides are linear in $f$, and both are bilinear in $(g, k)$. So it suffices to take $f = h_\lambda$, $g = m_\mu$ and $k = m_\nu$. Let $r = \ell(\lambda)$.
+Both sides are linear in $f$, and both are bilinear in $(g, w)$. So it suffices to take $f = h_\lambda$, $g = m_\mu$ and $w = m_\nu$. Let $r = \ell(\lambda)$.
 
 The monomials of degree $j$ in the variables $x$ and $y$ split into a monomial of degree $a$ in $x$ and one of degree $j - a$ in $y$. So $h_j(x, y) = \sum_{a=0}^{j} h_a(x) h_{j-a}(y)$. Take the product over the parts of $\lambda$:
 
@@ -46,18 +46,18 @@ For $\Lambda_{\mathbb{Q}}$ the same reduction works, since the $h_\lambda$ and t
 
 So multiplication and the split into two sets of variables are adjoint to each other. If $f(x, y) = \sum_i a_i(x) b_i(y)$, the theorem reads
 
-$$ \langle f, g k \rangle = \sum_i \langle a_i, g \rangle \, \langle b_i, k \rangle . $$
+$$ \langle f, g w \rangle = \sum_i \langle a_i, g \rangle \, \langle b_i, w \rangle . $$
 
 Three splits are worth remembering. Each monomial of $p_n(x, y)$ is a power of one variable, so $p_n(x, y) = p_n(x) + p_n(y)$. From the proof, $h_n(x, y) = \sum_{a + b = n} h_a(x) h_b(y)$. In the same way, a monomial without squares in $x$ and $y$ splits into two monomials without squares, so $e_n(x, y) = \sum_{a + b = n} e_a(x) e_b(y)$.
 
 ::: example ex:hinn-coproduct-check (A check in degree 2) {lean="none: a worked example"}
-Take $f = h_{11}$, $g = k = m_1$. Since $m_1^2 = m_2 + 2 m_{11}$, the right side is $\langle h_{11}, m_1^2 \rangle = 2$. On the left, $h_{11}(x, y) = (h_1(x) + h_1(y))^2 = h_{11}(x) + 2 h_1(x) h_1(y) + h_{11}(y)$. Only the middle term pairs with $m_1(x) m_1(y)$, and it gives $2 \langle h_1, m_1 \rangle^2 = 2$.
+Take $f = h_{11}$, $g = w = m_1$. Since $m_1^2 = m_2 + 2 m_{11}$, the right side is $\langle h_{11}, m_1^2 \rangle = 2$. On the left, $h_{11}(x, y) = (h_1(x) + h_1(y))^2 = h_{11}(x) + 2 h_1(x) h_1(y) + h_{11}(y)$. Only the middle term pairs with $m_1(x) m_1(y)$, and it gives $2 \langle h_1, m_1 \rangle^2 = 2$.
 :::
 
-The kernel of @sec:hinn-kernel fits this picture. It is a series in $\mathbb{Z}[\![x, y]\!]$ of the form $\sum_\lambda u_\lambda(x) v_\lambda(y)$, an infinite sum in the completion of $\Lambda \otimes \Lambda$. @thm:hinn-dual-bases says that its parts of bidegree $(n, n)$ are the same element for all pairs of dual bases.
+The kernel of @sec:hinn-kernel fits this picture. It is a series in $\mathbb{Z}[\![x, y]\!]$ of the form $\sum_\lambda u_\lambda(x) v_\lambda(y)$, an infinite sum whose part of each bidegree $(n, n)$ is a finite sum in $\Lambda \otimes \Lambda$. @thm:hinn-dual-bases says that its parts of bidegree $(n, n)$ are the same element for all pairs of dual bases.
 
 ::: check chk:hinn-coproduct
 1. Write $m_{211}(x, y)$ with @eq:hinn-m-coproduct. How many terms are there?
-2. Use $p_n(x, y) = p_n(x) + p_n(y)$ and @eq:hinn-coproduct to show that $\langle p_n, g k \rangle = 0$ if $g$ and $k$ are homogeneous of positive degree.
+2. Use $p_n(x, y) = p_n(x) + p_n(y)$ and @eq:hinn-coproduct to show that $\langle p_n, g w \rangle = 0$ if $g$ and $w$ are homogeneous of positive degree.
 3. Compute $\langle h_{21}, m_1 m_2 \rangle$ in two ways: from the coefficient of $x^{(2,1)}$ in $m_1 m_2$, and from $h_{21}(x, y)$.
 :::

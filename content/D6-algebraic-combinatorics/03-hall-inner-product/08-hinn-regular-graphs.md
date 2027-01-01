@@ -8,7 +8,7 @@ The sum of the degrees is twice the number of edges. So $r_k(n) = 0$ if $n k$ is
 
 ## The series of all graphs
 
-Let $\mathbb{Z}[\![x]\!]$ be the ring of all formal sums $\sum_\alpha c_\alpha x^\alpha$ in $x_1, x_2, \dots$, of any degree, with the product of @sec:hinn-kernel. The truncation $\pi_N$ puts $x_i = 0$ for $i > N$, and a series is fixed by its truncations. A graph $\Gamma$ on the vertices $1, 2, \dots$ with finitely many edges has the monomial
+Let $\mathbb{Z}[\![x]\!]$ be the ring of all formal sums $\sum_\alpha c_\alpha x^\alpha$ in $x_1, x_2, \dots$, of any degree, with the product of @sec:hinn-kernel. The ring $\mathbb{Q}[\![x]\!]$ is defined in the same way with rational coefficients. The truncation $\pi_N$ puts $x_i = 0$ for $i > N$, and a series is fixed by its truncations. A graph $\Gamma$ on the vertices $1, 2, \dots$ with finitely many edges has the monomial
 
 $$ x^{\Gamma} = \prod_{\{i, j\} \in \Gamma} x_i x_j = \prod_{v \ge 1} x_v^{\deg v} . $$
 
@@ -41,9 +41,9 @@ The plan of the proof has four steps:
 
 Step 1. A graph with the degrees $(k, \dots, k, 0, 0, \dots)$, with $n$ entries $k$, has no edge at a vertex $v > n$. So the coefficient of $x_1^k \cdots x_n^k$ in $G$ is $r_k(n)$. This monomial has the degree $nk$, so it lies in $G_{nk}$. Write $G_{nk} = \sum_\mu c_\mu m_\mu$. Then $r_k(n) = c_\mu$ for $\mu = (k^n)$, the partition with $n$ parts $k$. By @def:hinn-hall-inner-product, $c_\mu = \langle h_\mu, G_{nk} \rangle$, and $h_{(k^n)} = h_k^n$.
 
-Step 2. Let $A = \sum_{m \ge 1} (-1)^{m-1} t^m / m$ and $F = \exp A = \sum_{s \ge 0} f_s t^s$. Then $A' = \sum_{m \ge 1} (-t)^{m-1}$, so $(1 + t) A' = 1$. By part 2 of @lem:smb-exp-log, $F' = A' F$, so $(1 + t) F' = F$. The coefficient of $t^s$ gives $(s + 1) f_{s+1} + s f_s = f_s$, that is, $f_{s+1} = (1 - s) f_s / (s + 1)$. With $f_0 = 1$ we get $f_1 = 1$ and $f_2 = 0$, and then $f_s = 0$ for all $s \ge 2$. So $\exp A = 1 + t$.
+Step 2. Let $A = \sum_{m \ge 1} (-1)^{m-1} t^m / m$ and $F = \exp A = \sum_{s \ge 0} b_s t^s$. Then $A' = \sum_{m \ge 1} (-t)^{m-1}$, so $(1 + t) A' = 1$. By part 2 of @lem:smb-exp-log, $F' = A' F$, so $(1 + t) F' = F$. The coefficient of $t^s$ gives $(s + 1) b_{s+1} + s b_s = b_s$, that is, $b_{s+1} = (1 - s) b_s / (s + 1)$. With $b_0 = 1$ we get $b_1 = 1$ and $b_2 = 0$, and then $b_s = 0$ for all $s \ge 2$. So $\exp A = 1 + t$.
 
-Step 3. Fix $i < j$. The map $\varphi$ that replaces $t$ by $x_i x_j$ sends $\sum_s a_s t^s$ to $\sum_s a_s (x_i x_j)^s$. It is a ring homomorphism, and it raises each degree $s$ to $2s$. Below the degree $2N + 2$, both $\varphi(\exp A)$ and $\exp \varphi(A)$ need only the terms $A^j / j!$ with $j \le N$. On these finite sums $\varphi$ respects sums and products. So $\varphi(\exp A) = \exp \varphi(A)$, and
+Step 3. Fix $i < j$. The map $\varphi$ that replaces $t$ by $x_i x_j$ sends $\sum_s a_s t^s$ to $\sum_s a_s (x_i x_j)^s$. It is a ring homomorphism, and it raises each degree $s$ to $2s$. Fix $M \ge 0$. Below the degree $2M + 2$, both $\varphi(\exp A)$ and $\exp \varphi(A)$ need only the terms $A^j / j!$ with $j \le M$. On these finite sums $\varphi$ respects sums and products. Since $M$ is arbitrary, $\varphi(\exp A) = \exp \varphi(A)$, and
 
 $$ 1 + x_i x_j = \exp \Bigl( \sum_{m \ge 1} (-1)^{m-1} \frac{x_i^m x_j^m}{m} \Bigr) . $$
 
@@ -56,7 +56,7 @@ Step 4. In $N$ variables, $(x_1^m + \dots + x_N^m)^2$ is $\sum_i x_i^{2m}$ plus 
 
 ## Computation
 
-The theorem turns the count into linear algebra in the power sums. Take the part of degree $nk$ of @eq:hinn-graphs-exp, and expand $h_k^n$ with @eq:symf-power-expansions. Then pair them with $\langle \sum_\lambda a_\lambda p_\lambda, \sum_\lambda b_\lambda p_\lambda \rangle = \sum_\lambda z_\lambda a_\lambda b_\lambda$, from @cor:hinn-isometry. The package `regular` computes $G_0, G_1, \dots$ from $d \, G_d = \sum_{j} j L_j G_{d-j}$, where $L_j$ is the part of degree $j$ of the exponent. This rule is the coefficient of degree $d$ in the identity $E(\exp L) = E(L) \exp L$, where $E$ multiplies each homogeneous part by its degree. Then it pairs:
+The theorem turns the count into linear algebra in the power sums. Take the part of degree $nk$ of @eq:hinn-graphs-exp, and expand $h_k^n$ with @eq:symf-power-expansions. Then pair them with $\langle \sum_\lambda a_\lambda p_\lambda, \sum_\lambda b_\lambda p_\lambda \rangle = \sum_\lambda z_\lambda a_\lambda b_\lambda$, from @cor:hinn-isometry. The package `regular` computes $G_0, G_1, \dots$ from $d \, G_d = \sum_{j} j \Phi_j G_{d-j}$. Here $\Phi$ is the exponent, and $\Phi_j$ is its part of degree $j$. This rule is the part of degree $d$ of the identity $E(\exp \Phi) = E(\Phi) \exp \Phi$, where $E$ multiplies each homogeneous part by its degree. Then it pairs:
 
 ```go file=examples/D6/regular/regular.go region=count
 g := G(n * k)[n*k]
@@ -77,7 +77,7 @@ The test file compares these numbers with a direct count. The function `Direct` 
 ::: example ex:hinn-graphs-five (The $2$-regular graphs on five vertices) {lean="none: a worked example"}
 A set of cycles with at least $3$ vertices each that covers $5$ vertices is one cycle. A cycle through $1, \dots, 5$ is a cyclic order, read in either direction, so there are $4!/2 = 12$ of them. @fig:hinn-graphs shows them all.
 
-Now the inner product. Since $h_2 = (p_1^2 + p_2)/2$, the function $h_2^5 = 2^{-5} \sum_{j=0}^{5} \binom{5}{j} p_1^{2j} p_2^{5-j}$ contains only $p_1$ and $p_2$. The $p_\lambda$ are orthogonal, so the terms of $G_{10}$ that contain some $p_m$ with $m \ge 3$ pair to $0$. So we may put $p_m = 0$ for $m \ge 3$ in @eq:hinn-graphs-exp. This is a ring homomorphism, and it commutes with $\exp$ as in step 4. The exponent becomes $(p_1^2 - p_2)/2 - p_2^2/4$, and $G$ becomes
+Now the inner product. Since $h_2 = (p_1^2 + p_2)/2$, the function $h_2^5 = 2^{-5} \sum_{j=0}^{5} \binom{5}{j} p_1^{2j} p_2^{5-j}$ contains only $p_1$ and $p_2$. The $p_\lambda$ are orthogonal, so the terms of $G_{10}$ that contain some $p_m$ with $m \ge 3$ pair to $0$. So we may apply to $G_{10}$ the homomorphism of $\Lambda_{\mathbb{Q}} = \mathbb{Q}[p_1, p_2, \dots]$ that puts $p_m = 0$ for $m \ge 3$. By @eq:hinn-graphs-exp, $G_{10}$ is the part of degree $10$ of $\sum_{j \le 5} \Phi^j / j!$. This part is a polynomial in the $p_m$. So the image of $G_{10}$ is the part of degree $10$ of $\exp \Phi^*$, where $\Phi^* = (p_1^2 - p_2)/2 - p_2^2/4$ is what remains of $\Phi$. This exponential is
 
 $$ \exp \bigl( p_1^2 / 2 \bigr) \cdot \exp \bigl( - p_2 / 2 - p_2^2 / 4 \bigr) = \sum_{i \ge 0} \frac{p_1^{2i}}{2^i \, i!} \cdot \sum_{s \ge 0} c_s \, p_2^s . $$
 
@@ -94,7 +94,7 @@ The same computation works for each $n$, with $5$ replaced by $n$. Since $\sum_j
 
 $$ \sum_{n \ge 0} r_2(n) \frac{t^n}{n!} = \frac{e^{-t/2 - t^2/4}}{\sqrt{1 - t}} . $$
 
-The exponential formula of D2, Chapter 8, for sets of cycles with at least $3$ vertices gives the same series. Here it comes out of the Hall inner product.
+The exponential formula of D2 (@thm:lbl-exponential-formula) for sets of cycles with at least $3$ vertices gives the same series. Here it comes out of the Hall inner product.
 
 ::: check chk:hinn-regular-graphs
 1. Use the theorem to show that $G_2 = e_2$. Then find $r_1(2)$ as $\langle h_1^2, e_2 \rangle$.

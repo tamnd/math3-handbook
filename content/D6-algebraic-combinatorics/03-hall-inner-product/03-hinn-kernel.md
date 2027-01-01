@@ -8,7 +8,7 @@ $$ \Bigl( \sum a_{\alpha\beta} x^\alpha y^\beta \Bigr) \Bigl( \sum b_{\alpha\bet
 
 The inner sum is finite, since $\gamma$ and $\delta$ have only finitely many splittings. So $\mathbb{Z}[\![x, y]\!]$ is a commutative ring, and $\mathbb{Q}[\![x, y]\!]$ is the same ring with rational coefficients. For $f \in \Lambda$ we write $f(x)$ for $f$ in the variables $x_i$, and $f(y)$ for $f$ in the variables $y_j$. Both lie in $\mathbb{Z}[\![x, y]\!]$.
 
-For $N \ge 1$ let $\pi_N$ put $x_i = 0$ and $y_j = 0$ for all $i, j > N$. It keeps the terms in the first $N$ variables of each kind and removes the others. As for the truncation of @prop:symf-truncation, $\pi_N$ is a ring homomorphism onto the series in $x_1, \dots, x_N, y_1, \dots, y_N$. Each monomial contains only finitely many variables. So two series $F$ and $G$ are equal if $\pi_N(F) = \pi_N(G)$ for all $N$.
+For $N \ge 1$ let $\pi_N$ put $x_i = 0$ and $y_j = 0$ for all $i, j > N$. It keeps the terms in the first $N$ variables of each kind and removes the others. As for the map $\pi_n$ of @prop:symf-truncation, $\pi_N$ is a ring homomorphism onto the series in $x_1, \dots, x_N, y_1, \dots, y_N$. Each monomial contains only finitely many variables. So two series $F$ and $G$ are equal if $\pi_N(F) = \pi_N(G)$ for all $N$.
 
 ## The two products
 
@@ -69,7 +69,7 @@ Test two coefficients. The matrices with row sums $(2)$ and column sums $(2)$ ar
 The kernel also proves the symmetry of $N$ again. By @eq:hinn-kernel-hm and the symmetry of $K$, we have $\sum_\lambda h_\lambda(x) m_\lambda(y) = \sum_\lambda m_\lambda(x) h_\lambda(y)$. On the left the coefficient of $x^\mu y^\lambda$ is $N_{\lambda\mu}$, by @prop:hinn-transition. On the right it is $N_{\mu\lambda}$.
 
 ::: check chk:hinn-kernel
-1. Find the part of bidegree $(2, 2)$ of $L$ in the bases $e_\lambda(x) m_\lambda(y)$ and in the power sums.
+1. Find the part of bidegree $(2, 2)$ of $L$ in the products $e_\lambda(x) m_\lambda(y)$ and in the power sums.
 2. In the expansion of $K$, which terms contain the monomial $x_1^2 x_2 y_1 y_2 y_3$? Find its coefficient in two ways.
 3. Why is $\prod_{i, j \ge 1} (1 - x_i y_j)$ the inverse of $K$ in $\mathbb{Z}[\![x, y]\!]$?
 :::

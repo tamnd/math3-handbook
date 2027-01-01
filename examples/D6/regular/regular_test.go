@@ -5,15 +5,15 @@ import (
 	"testing"
 )
 
-// The 2-regular and 3-regular graphs: 1, 3, 12, 70 and 1, 70, 19355.
+// The 2-regular and 3-regular graphs on n = 3, ..., 8 vertices.
 func TestCounts(t *testing.T) {
 	cases := []struct {
 		n, k int
 		want int64
 	}{
-		{3, 2, 1}, {4, 2, 3}, {5, 2, 12}, {6, 2, 70},
+		{3, 2, 1}, {4, 2, 3}, {5, 2, 12}, {6, 2, 70}, {7, 2, 465}, {8, 2, 3507},
 		{4, 3, 1}, {6, 3, 70}, {8, 3, 19355},
-		{5, 3, 0}, {7, 3, 0},
+		{3, 3, 0}, {5, 3, 0}, {7, 3, 0},
 	}
 	for _, c := range cases {
 		got := Count(c.n, c.k)

@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-ihwm-local-series.py in Vietnamese.
+alt:
+  a20-ihwm-local-series: "Một lưới 3 x 3 các chấm tại (a, b) với a, b từ 0 đến 2, mỗi chấm có một số: ở hàng b = 0 là các số 1, 1, 1; ở hàng b = 1 là 1, 2, 3; ở hàng b = 2 là 1, 3, 6. Các hình vuông đánh dấu (0, 0), (0, 1) và (2, 0), có nhãn L(Lambda_0), L(Lambda_0 - alpha_1) và L(Lambda_0 - 2 alpha_0)."
