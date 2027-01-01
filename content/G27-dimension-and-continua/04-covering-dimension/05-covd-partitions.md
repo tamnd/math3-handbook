@@ -70,6 +70,8 @@ Suppose that $T = \{ i_1, \dots, i_{n+2} \}$ has $\bigcap_{i \in T} V_i \ne \var
 Let $X$ be a normal space and $n \ge 0$. Then $\dim X \le n$ exactly when for each $n + 1$ pairs $(A_1, B_1), \dots, (A_{n+1}, B_{n+1})$ of disjoint closed sets of $X$ there are partitions $L_i$ between $A_i$ and $B_i$ with $L_1 \cap \dots \cap L_{n+1} = \varnothing$.
 :::
 
+The plan of the proof: if $\dim X \le n$, we choose open sets $V_i \supseteq A_i$ with $\overline{V_i} \cap B_i = \varnothing$ whose boundaries have no common point (@lem:covd-boundaries). They come from a map into a cube that avoids a point. Conversely, $n + 1$ partitions for a cover by $n + 2$ open sets give closed sets with empty intersection, and @lem:covd-n-plus-two finishes the proof.
+
 ::: proof
 Let $\dim X \le n$. Apply @lem:covd-boundaries to $E_i = A_i$ and $U_i = X \setminus B_i$ for $i \le n + 1$. It gives open sets $V_i$ with $A_i \subseteq V_i$ and $\overline{V_i} \cap B_i = \varnothing$, such that no point lies in all $n + 1$ boundaries. So $L_i = \operatorname{Fr} V_i$ are partitions with empty intersection.
 
@@ -78,11 +80,11 @@ $$ C_i = X \setminus W_i \ (i \le n + 1), \qquad C_{n+2} = X \setminus (V_1 \cup
 These sets are closed. For $i \le n + 1$, $C_i \subseteq U_i$. A point of $C_{n+2}$ lies in no $V_i$, so in no $F_i$ with $i \le n + 1$, so in $F_{n+2} \subseteq U_{n+2}$. The sets $C_i$ cover $X$, since a point outside $C_{n+2}$ lies in some $V_i \subseteq C_i$. A point of all $C_i$ lies in no $W_i$ and in no $V_i$, so in all $L_i$; there is no such point. By @lem:covd-swelling there are open sets $G_i$ with $C_i \subseteq G_i \subseteq U_i$ and $\bigcap_i \overline{G_i} = \varnothing$. They cover $X$ and have empty intersection, so @lem:covd-n-plus-two gives $\dim X \le n$.
 :::
 
-For $n = 0$ the theorem says: $\dim X \le 0$ exactly when for disjoint closed $A$ and $B$ the empty set is a partition, that is, $A$ and $B$ lie in disjoint open sets that cover $X$ (@exr:covd-zero-dim).
+For $n = 0$ the theorem says that $\dim X \le 0$ exactly when for disjoint closed $A$ and $B$ the empty set is a partition. That is, $A$ and $B$ lie in disjoint open sets that cover $X$ (@exr:covd-zero-dim).
 
 ## Maps into spheres
 
-Let $I = [-1, 1]$. We take as the $n$-sphere the boundary of the cube $I^{n+1}$,
+In this section only, $I = [-1, 1]$. We take as the $n$-sphere the boundary of the cube $I^{n+1}$,
 $$ S^n = \{ y \in I^{n+1} : \lVert y \rVert_\infty = 1 \} . $$
 The map $y \mapsto y / \lvert y \rvert$ is a homeomorphism from this set onto the round sphere of $\mathbb{R}^{n+1}$, with inverse $z \mapsto z / \lVert z \rVert_\infty$. A map into $S^n$ is $n + 1$ coordinates in $I$, and at each point one of them is $\pm 1$.
 
@@ -101,15 +103,15 @@ Let $\dim X \le n$ and $f \colon A \to S^n$. By @thm:ury-tietze, applied to each
 
 The map $h$ misses $c$. On $A'$, $h = g \ne c$. Off $A'$, $\lVert G(x) \rVert_\infty > \tfrac12$ and $\lVert h(x) - G(x) \rVert_\infty = (1 - \lambda(x)) \lVert g(x) - G(x) \rVert_\infty < \tfrac14$, so $\lVert h(x) \rVert_\infty > \tfrac14 > \lVert c \rVert_\infty$. On $A$, $h = G = f$. So $F = \rho_c \circ h$ is continuous, $F(X) \subseteq S^n$, and $F = \rho_c \circ f = f$ on $A$.
 
-Conversely, assume the extension property, and let $(A_1, B_1), \dots, (A_{n+1}, B_{n+1})$ be pairs of disjoint closed sets. By @thm:ury-urysohn there are continuous $u_i \colon X \to I$ with $u_i = -1$ on $A_i$ and $u_i = 1$ on $B_i$. On the closed set $A = \bigcup_i (A_i \cup B_i)$ the map $f = (u_1, \dots, u_{n+1})$ takes values in $S^n$, since each point of $A$ lies in some $A_i \cup B_i$, where $u_i = \pm 1$. Let $F$ extend $f$, and put $L_i = F_i^{-1}(0)$. Then $X \setminus L_i$ is the union of the disjoint open sets $\{ F_i < 0 \} \supseteq A_i$ and $\{ F_i > 0 \} \supseteq B_i$, so $L_i$ is a partition between $A_i$ and $B_i$. A point of all $L_i$ would have $F(x) = 0 \notin S^n$. So the partitions have empty intersection, and @thm:covd-partitions gives $\dim X \le n$.
+Conversely, assume the extension property, and let $(A_1, B_1), \dots, (A_{n+1}, B_{n+1})$ be pairs of disjoint closed sets. By @thm:ury-urysohn there are continuous $v_i \colon X \to [0, 1]$ with $v_i = 0$ on $A_i$ and $v_i = 1$ on $B_i$. Put $u_i = 2 v_i - 1$, a continuous map into $I$ with $u_i = -1$ on $A_i$ and $u_i = 1$ on $B_i$. On the closed set $A = \bigcup_i (A_i \cup B_i)$ the map $f = (u_1, \dots, u_{n+1})$ takes values in $S^n$, since each point of $A$ lies in some $A_i \cup B_i$, where $u_i = \pm 1$. Let $F$ extend $f$, and put $L_i = F_i^{-1}(0)$. Then $X \setminus L_i$ is the union of the disjoint open sets $\{ F_i < 0 \} \supseteq A_i$ and $\{ F_i > 0 \} \supseteq B_i$, so $L_i$ is a partition between $A_i$ and $B_i$. A point of all $L_i$ would have $F(x) = 0 \notin S^n$. So the partitions have empty intersection, and @thm:covd-partitions gives $\dim X \le n$.
 :::
 
 ::: figure fig:covd-spheres {fig=g27-covd-spheres width=0.9}
-(a) A disc $X$ and a closed set $A$ made of two arcs of its boundary. (b) The sphere $S^1$, drawn as the boundary of the square $[-1, 1]^2$, and the radial map $\rho_c$. It sends each point $y \ne c$ along the ray from $c$ through $y$ to the boundary.
+(a) A disc $X$ and a closed set $A$ made of two arcs of its boundary. The map $A \to S^0$ that is $-1$ on one arc and $1$ on the other does not extend to $X$, since $X$ is connected. (b) The sphere $S^1$, drawn as the boundary of the square $[-1, 1]^2$, and the radial map $\rho_c$. It sends each point $y \ne c$ along the ray from $c$ through $y$ to the boundary.
 :::
 
 ::: example ex:covd-s0 (A map into S⁰ that does not extend)
-The sphere $S^0$ is the two-point set $\{ -1, 1 \}$. Let $X = I = [-1, 1]$, $A = \{ -1, 1 \}$ and $f(\pm 1) = \pm 1$. An extension $F \colon I \to \{ -1, 1 \}$ would be a continuous map of the connected space $I$ onto a discrete space with two points, which does not exist (@prop:tcon-clopen). So $\dim I \ne 0$, which @ex:covd-interval showed by covers. In @fig:covd-spheres the disc has dimension $2$, as the chapter on Euclidean spaces proves, so not every map into $S^1$ extends to it. The identity map of the boundary circle is one that does not extend.
+The sphere $S^0$ is the two-point set $\{ -1, 1 \}$. Let $X = I = [-1, 1]$, $A = \{ -1, 1 \}$ and $f(\pm 1) = \pm 1$. An extension $F \colon I \to \{ -1, 1 \}$ would be a continuous map of the connected space $I$ onto a discrete space with two points, which does not exist (@prop:tcon-clopen). So $\dim [-1, 1] \ne 0$. @ex:covd-interval showed this by covers for the homeomorphic space $[0, 1]$. The same argument works for the disc of @fig:covd-spheres (a) and its two arcs. The disc has dimension $2$, as the chapter on Euclidean spaces proves, so by the theorem not every map into $S^1$ extends to it. The identity map of the whole boundary circle is one such map: an extension would be a retraction of the disc onto its boundary circle, and there is none (@cor:fgrp-no-retraction).
 :::
 
 ::: check chk:covd-partitions

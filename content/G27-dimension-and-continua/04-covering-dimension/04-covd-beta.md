@@ -32,7 +32,7 @@ The first shrinking in the second half is needed. The closure of a set $E_i \sub
 The discrete space $\mathbb{N}$ has dimension $0$: each open cover has the refinement by the open sets $\{ m \}$, of order $0$. So $\dim \beta \mathbb{N} = 0$. This space has $2^{\mathfrak{c}}$ points and is not metrizable (Chapter 3). In the same way $\dim \beta \mathbb{R} = \dim \mathbb{R} = 1$ by @ex:covd-line.
 :::
 
-Normality enters only through part 4 of @thm:stch-c-star. The proposition shows that a theory of $\dim$ for normal spaces reduces many questions to compact Hausdorff spaces.
+Besides the definition of $\dim X$ and the closed shrinking in $X$, normality enters through part 4 of @thm:stch-c-star. The proposition shows that a theory of $\dim$ for normal spaces reduces many questions to compact Hausdorff spaces.
 
 ::: check chk:covd-beta
 1. Let $U, V$ be open sets of a normal space $X$ with $U \cup V = X$. Why do the open sets $\beta X \setminus \overline{X \setminus U}$ and $\beta X \setminus \overline{X \setminus V}$ cover $\beta X$?

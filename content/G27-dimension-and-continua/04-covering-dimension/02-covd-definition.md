@@ -5,7 +5,7 @@ title: Order and dimension
 The order of a family counts how many of its members can meet at a point. The covering dimension of a normal space is the least order that refinements of all its finite open covers can reach.
 
 ::: definition def:covd-order (Order of a family) {lean="none: Mathlib has no order of a family of sets; exr:covd-order-lean states it with Finset"}
-Let $\mathcal{A} = (A_s)_{s \in S}$ be an indexed family of subsets of a set $X$. The **order of a family of sets** $\mathcal{A}$, written $\operatorname{ord}(\mathcal{A})$, is the largest integer $n$ such that some $n + 1$ members with distinct indices have a common point, that is, $\bigcap_{s \in T} A_s \ne \varnothing$ for some $T \subseteq S$ with $\lvert T \rvert = n + 1$. If there is no largest such $n$, then $\operatorname{ord}(\mathcal{A}) = \infty$. If $S = \varnothing$, or if all members are empty, then $\operatorname{ord}(\mathcal{A}) = -1$. A family of sets is indexed by itself.
+Let $\mathcal{A} = (A_s)_{s \in S}$ be an indexed family of subsets of a set $X$. The **order of a family of sets** $\mathcal{A}$, written $\operatorname{ord}(\mathcal{A})$, is the largest integer $n$ such that some $n + 1$ members with distinct indices have a common point. That is, $\bigcap_{s \in T} A_s \ne \varnothing$ for some $T \subseteq S$ with $\lvert T \rvert = n + 1$. If there is no largest such $n$, then $\operatorname{ord}(\mathcal{A}) = \infty$. If $S = \varnothing$, or if all members are empty, then $\operatorname{ord}(\mathcal{A}) = -1$. A family of sets is indexed by itself.
 :::
 
 So $\operatorname{ord}(\mathcal{A}) \le n$ exactly when each point of $X$ lies in at most $n + 1$ members, or when each $n + 2$ members with distinct indices have empty intersection. A family of order at most $0$ is a family of pairwise disjoint sets. Smaller sets give a smaller or equal order: if $B_s \subseteq A_s$ for each $s$, then $\operatorname{ord}(B_s) \le \operatorname{ord}(A_s)$. For a cover $\mathcal{U}$ by nonempty sets, $\operatorname{ord}(\mathcal{U}) \le n$ exactly when each simplex of the nerve $N(\mathcal{U})$ has at most $n + 1$ vertices (@def:pcpt-nerve).
@@ -15,7 +15,7 @@ Cover $I = [0, 1]$ by $U_1 = [0, \tfrac12)$, $U_2 = (\tfrac13, \tfrac56)$ and $U
 :::
 
 ::: example ex:covd-square-cover (A cover of the square of order 2)
-Cut $[0, 1]^2$ into five bricks: $[0, \tfrac12] \times [0, \tfrac12]$ and $[\tfrac12, 1] \times [0, \tfrac12]$ in the lower row, and $[0, \tfrac14] \times [\tfrac12, 1]$, $[\tfrac14, \tfrac34] \times [\tfrac12, 1]$ and $[\tfrac34, 1] \times [\tfrac12, 1]$ in the upper row. Replace each brick by the set of the points of the square at sup distance less than $\tfrac1{16}$ from it. The five open sets cover the square. Three of them meet near each of the points $(\tfrac14, \tfrac12)$, $(\tfrac12, \tfrac12)$ and $(\tfrac34, \tfrac12)$. Four sets cannot meet. Two bricks that do not touch are at sup distance at least $\tfrac14$, so their open sets are disjoint, and each four of the five bricks include two bricks that do not touch. So the order is $2$ (@fig:covd-order (b)).
+Cut $[0, 1]^2$ into five bricks: $[0, \tfrac12] \times [0, \tfrac12]$ and $[\tfrac12, 1] \times [0, \tfrac12]$ in the lower row, and $[0, \tfrac14] \times [\tfrac12, 1]$, $[\tfrac14, \tfrac34] \times [\tfrac12, 1]$ and $[\tfrac34, 1] \times [\tfrac12, 1]$ in the upper row. Replace each brick by the set of the points of the square at sup distance less than $\tfrac1{16}$ from it. The five open sets cover the square. Three of them meet near each of the points $(\tfrac14, \tfrac12)$, $(\tfrac12, \tfrac12)$ and $(\tfrac34, \tfrac12)$. Four sets cannot meet. Two bricks that do not touch are at sup distance at least $\tfrac14$, so their open sets are disjoint. Each four of the five bricks include two bricks that do not touch. So the order is $2$ (@fig:covd-order (b)).
 :::
 
 ::: figure fig:covd-order {fig=g27-covd-order width=0.9}
@@ -27,7 +27,7 @@ Cut $[0, 1]^2$ into five bricks: $[0, \tfrac12] \times [0, \tfrac12]$ and $[\tfr
 Recall that a refinement of a cover $\mathcal{U}$ of $X$ is a cover of $X$ each of whose members lies in some member of $\mathcal{U}$ (@def:metz-refinement).
 
 ::: definition def:covd-dim (Covering dimension) {lean="none: (new) Mathlib has no covering dimension of a topological space; Order.krullDim is the dimension of a preorder, compared in the notes"}
-Let $X$ be a normal space and $n \ge -1$ an integer. We write $\dim X \le n$ when each finite open cover of $X$ has a finite open refinement of order at most $n$. Then $\dim X = n$ when $\dim X \le n$ and not $\dim X \le n - 1$, and $\dim X = \infty$ when $\dim X \le n$ for no $n$. The number $\dim X \in \{ -1, 0, 1, \dots, \infty \}$ is the **covering dimension** of $X$. In this book $\dim$ is defined only for normal spaces.
+Let $X$ be a normal space and $n \ge -1$ an integer. We write $\dim X \le n$ when each finite open cover of $X$ has a finite open refinement of order at most $n$. Then $\dim X = n$ when $\dim X \le n$ and not $\dim X \le n - 1$ (for $n = -1$, when $\dim X \le -1$), and $\dim X = \infty$ when $\dim X \le n$ for no $n$. The number $\dim X \in \{ -1, 0, 1, \dots, \infty \}$ is the **covering dimension** of $X$. In this book $\dim$ is defined only for normal spaces.
 :::
 
 The empty space has $\dim \varnothing = -1$: each cover of $\varnothing$ has the empty family as a refinement, and its order is $-1$. A nonempty space has $\dim X \ge 0$, since each cover has a nonempty member. A homeomorphism $h \colon X \to Y$ carries finite open covers, refinements and orders of $X$ to the same objects of $Y$, so $\dim X = \dim Y$ (@exr:covd-invariance).
@@ -66,7 +66,7 @@ Let $X$ be a normal space and $n \ge -1$. The following are equivalent.
 5 implies 1. Let $(U_1, \dots, U_k)$ be a finite open cover and $F_1, \dots, F_m$ a closed refinement of order at most $n$. Choose $i(j)$ with $F_j \subseteq U_{i(j)}$. By @lem:covd-swelling with $O_j = U_{i(j)}$ there are open sets $G_j$ with $F_j \subseteq G_j \subseteq U_{i(j)}$ and $\operatorname{ord}(G_j) \le \operatorname{ord}(\overline{G_j}) = \operatorname{ord}(F_j) \le n$. The $G_j$ cover $X$ because the $F_j$ do. So $(G_j)$ is a finite open refinement of order at most $n$.
 :::
 
-In step 3 we shrink twice because the closures of an open family can have a larger order than the family. The disjoint sets $(0, 1)$ and $(1, 2)$ have closures with the common point $1$.
+In the step from 3 to 4 we shrink twice because the closures of an open family can have a larger order than the family. The disjoint sets $(0, 1)$ and $(1, 2)$ have closures with the common point $1$.
 
 ## The Cantor set and the interval
 

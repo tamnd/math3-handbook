@@ -62,9 +62,11 @@ func (c Cover) graph() [][]bool {
 	return adj
 }
 
-// Order is the order of the cover. Intervals of the line that meet two by two have a common point (Helly's theorem
-// on the line), so boxes that meet two by two have a common point. Hence the sets of members with a common point are
-// the cliques of the intersection graph, and the order is the size of a largest clique minus one.
+// Order is the order of the cover. Finitely many intervals of the line that meet two by two have a common point
+// (Helly's theorem on the line): take one interval J whose left end is largest and one interval J' whose right end is
+// smallest, where at equal ends an open end counts as larger on the left and smaller on the right; then each interval
+// contains the nonempty set J ∩ J'. So boxes that meet two by two have a common point. Hence the sets of members with
+// a common point are the cliques of the intersection graph, and the order is the size of a largest clique minus one.
 func (c Cover) Order() int {
 	adj := c.graph()
 	best := 0

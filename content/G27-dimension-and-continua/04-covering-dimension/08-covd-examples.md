@@ -14,13 +14,13 @@ A finite graph with at least one edge is a polyhedron of dimension $1$: its edge
 
 The Sorgenfrey line $\mathbb{R}_{\ell}$ has dimension $0$. Section 4.6 proved this with the refinements by disjoint half-open intervals and Dowker's theorem, and @exr:covd-sorgenfrey proves it from the definition. The line $\mathbb{R}$ has dimension $1$, and its topology is coarser. So a finer topology can lower the dimension.
 
-The square $\mathbb{R}_{\ell}^2$ is not normal (@prop:sax-sorgenfrey-plane), so $\dim$ in the sense of @def:covd-dim says nothing about it. This is one reason to study $\dim$ for normal and paracompact spaces separately from the product question.
+The square $\mathbb{R}_{\ell}^2$ is not normal (@prop:sax-sorgenfrey-plane), so $\dim$ in the sense of @def:covd-dim says nothing about it. So the product of two spaces of dimension $0$ can be a space for which $\dim$ is not defined.
 
 ## Unions and Stone-Čech compactifications
 
 A normal space that is a union of finitely many closed sets of dimension at most $n$ has dimension at most $n$ (@thm:covd-countable-sum). For open sets the same holds when the open sets are normal (@exr:covd-open-union). The space $\mathbb{R} \setminus \mathbb{Q}$ has dimension $0$, as does $\mathbb{Q}$ (@exr:covd-rationals), while their union $\mathbb{R}$ has dimension $1$. So the union of two sets of dimension $0$ can have dimension $1$ when the sets are not closed.
 
-By @prop:covd-beta, $\dim \beta \mathbb{N} = 0$ and $\dim \beta \mathbb{R} = 1$. These are compact spaces that are not metrizable, and the chapter on Euclidean spaces does not reach them.
+By @prop:covd-beta, $\dim \beta \mathbb{N} = 0$ and $\dim \beta \mathbb{R} = 1$. These compact spaces are not metrizable. In $\beta \mathbb{N}$ no subsequence of $1, 2, 3, \dots$ converges, since none is eventually constant (@prop:stch-no-sequences). A compact metric space is sequentially compact (@thm:cpt-sequential-equivalence). The closure of $\mathbb{N}$ in $\beta \mathbb{R}$ is a Stone-Čech compactification of $\mathbb{N}$, since $\mathbb{N}$ is closed in the normal space $\mathbb{R}$ (@cor:stch-closure-beta). So $\beta \mathbb{R}$ is not metrizable either, and the chapter on Euclidean spaces does not reach these spaces.
 
 ## A table
 

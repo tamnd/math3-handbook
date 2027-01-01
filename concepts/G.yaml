@@ -15980,10 +15980,10 @@
 - id: order-of-cover
   term:
     en: order of a family of sets
-    vi: cấp của một họ tập
+    vi: cấp của một phủ
   forms:
     en: [order of a cover, orders of covers, order of a family]
-    vi: [cấp của một phủ]
+    vi: [cấp của một họ tập]
   home: G27/04-covering-dimension/02-covd-definition
   prerequisites: [open-cover]
   mathlib: none

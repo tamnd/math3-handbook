@@ -6,10 +6,10 @@ Partitions bound the dimension of a product of compact spaces, and so of the cub
 
 ## Products of compact spaces
 
-A product of two covers of order $1$ can have order $3$ (@fig:covd-product, and @fig:covd-epsilon-map for ε-maps). This is why the proof below works with partitions and not with products of covers.
+A product of two covers of order $1$ can have order $3$ (@fig:covd-product). This is why the proof below works with partitions and not with products of covers.
 
 ::: figure fig:covd-product {fig=g27-covd-product width=0.9}
-(a) Three intervals cover $[0, 1]$ with order $1$. (b) Their products cover the square by nine boxes. Near the point where four boxes meet, the order is $3$, and not $1 + 1 = 2$.
+(a) Three intervals cover $[0, 1]$ with order $1$. (b) Their products cover the square by nine boxes. The marked point lies in four boxes, so the cover has order $3$, and not $1 + 1 = 2$.
 :::
 
 ::: proposition prop:covd-product (Products of compact spaces) {lean="none: Mathlib has no covering dimension; the tie waits for Math3/G27/Ch04Covering.lean"}
@@ -30,7 +30,7 @@ $$ \operatorname{Fr}(P \times Q) = (\overline{P} \times \overline{Q}) \setminus 
 Suppose that $(x, y) \in L_1 \cap \dots \cap L_k$. For each $i$ choose $j(i)$ with $(x, y) \in \operatorname{Fr}(P_{i j(i)} \times Q_{i j(i)})$. Let $I_1$ be the set of $i$ with $x \in \operatorname{Fr} P_{i j(i)}$, and $I_2$ the set of the other $i$, for which $y \in \operatorname{Fr} Q_{i j(i)}$. The sets $\operatorname{Fr} P_{i j(i)}$ with $i \in I_1$ have distinct indices and contain $x$, so $\lvert I_1 \rvert \le n$. In the same way $\lvert I_2 \rvert \le m$. Then $k = \lvert I_1 \rvert + \lvert I_2 \rvert \le n + m$, which is false. So $L_1 \cap \dots \cap L_k = \varnothing$.
 :::
 
-The proof uses compactness twice: for the normality of $X \times Y$, and for the finitely many boxes over $A_i$. It does not use a metric. The same proof, with Fr written for the boundaries, is the proof of [@engelking1978, Theorem 3.2.13].
+The proof uses compactness twice: for the normality of $X \times Y$, and for the finitely many boxes over $A_i$. It does not use a metric. Engelking proves the theorem in the same way [@engelking1978, Theorem 3.2.13].
 
 ::: corollary cor:covd-cube (The cube) {lean="none: Mathlib has no covering dimension; not yet tied"}
 For each $m \ge 1$, $\dim [0, 1]^m \le m$.
@@ -51,7 +51,7 @@ Engelking credits this theorem to Filippov, with part 2 also announced by Pasynk
 
 ## Polyhedra
 
-A *polyhedron of dimension at most $n$* is the space $\lvert K \rvert$ of a finite simplicial complex $K$ whose simplices have at most $n + 1$ vertices (@def:pcpt-space). For a finite complex the metric and the weak topology agree, and $\lvert K \rvert$ is a compactum.
+A *polyhedron of dimension at most $n$* is the space $\lvert K \rvert$ of a finite simplicial complex $K$ whose simplices have at most $n + 1$ vertices (@def:pcpt-space). For a finite complex the metric and the weak topology agree (@sec:pcpt-nerves). So $\lvert K \rvert$ is a compactum, as a finite union of closed simplices, each of them compact.
 
 ::: lemma lem:covd-polyhedron (Polyhedra) {lean="none: Mathlib has no covering dimension; not yet tied"}
 Let $K$ be a finite simplicial complex whose simplices have at most $n + 1$ vertices, $n \ge 0$. Then $\dim \lvert K \rvert \le n$.
@@ -72,7 +72,7 @@ Let $(X, d)$ be a metric space, $Y$ a space and $\varepsilon > 0$. A continuous 
 An ε-map can glue points, but only points closer than $\varepsilon$. A homeomorphism onto its image is an ε-map for each $\varepsilon > 0$.
 
 ::: example ex:covd-band (A band over a zigzag)
-Let $g \colon [0, 4] \to \mathbb{R}$ be the zigzag $g(s) = \min_{k \in \mathbb{Z}} \lvert s - 2k \rvert$, let $w > 0$, and let $X = \{ (s, u) : 0 \le s \le 4, \ \lvert u - g(s) \rvert \le w \}$, a band around the graph $\Gamma$ of $g$. The map $f(s, u) = (s, g(s))$ sends $X$ onto $\Gamma$, and its fibres are the vertical segments of length $2 w$. So $f$ is an ε-map for each $\varepsilon > 2 w$. The graph $\Gamma$ is homeomorphic to $[0, 4]$, a polyhedron of dimension $1$. A thin band thus has ε-maps into a polyhedron of dimension $1$ for some ε, but only for ε above its width; the band itself has dimension $2$, as the chapter on Euclidean spaces proves.
+Let $g \colon [0, 4] \to \mathbb{R}$ be the zigzag $g(s) = \min_{k \in \mathbb{Z}} \lvert s - 2k \rvert$, let $w > 0$, and let $X = \{ (s, u) : 0 \le s \le 4, \ \lvert u - g(s) \rvert \le w \}$, a band around the graph $\Gamma$ of $g$. The map $f(s, u) = (s, g(s))$ sends $X$ onto $\Gamma$ (@fig:covd-epsilon-map), and its fibres are the vertical segments of length $2 w$. So $f$ is an ε-map for each $\varepsilon > 2 w$. The graph $\Gamma$ is homeomorphic to $[0, 4]$, a polyhedron of dimension $1$. A thin band thus has ε-maps into a polyhedron of dimension $1$ for each $\varepsilon > 2 w$. It does not have them for all $\varepsilon > 0$. The band has dimension $2$, as the chapter on Euclidean spaces proves, so by @thm:covd-epsilon-maps there is no such map for some $\varepsilon > 0$.
 :::
 
 ::: figure fig:covd-epsilon-map {fig=g27-covd-epsilon-map width=0.9}
@@ -94,7 +94,7 @@ By @lem:covd-polyhedron and @prop:covd-closed, $\dim Y \le n$. So $(O_i)$ has a 
 :::
 
 ::: remark rem:covd-epsilon-where (Where the hypotheses enter)
-The metric gives meaning to diameters. Compactness enters three times: the finite subcover by balls makes the nerve a finite complex, the Lebesgue number turns small fibres into a refinement, and the closed map makes the sets $O_i$ open. For normal spaces Engelking proves a form with covers in place of ε [@engelking1978, Theorem 3.2.11]. It says that $\dim X \le n$ exactly when each finite open cover $\mathcal{U}$ has a map $f$ into a polyhedron of dimension at most $n$ with one property. Each point of the polyhedron has a neighbourhood whose preimage lies in a member of $\mathcal{U}$.
+The metric gives meaning to diameters. Compactness enters three times. The finite subcover by balls makes the nerve a finite complex, and the Lebesgue number turns small fibres into a refinement. The closed map makes the sets $O_i$ open. For normal spaces Engelking proves a form with covers in place of ε [@engelking1978, Theorem 3.2.11]. It says that $\dim X \le n$ exactly when each finite open cover $\mathcal{U}$ has a map $f$ into a polyhedron of dimension at most $n$ with one property. Each point of the polyhedron has a neighbourhood whose preimage lies in a member of $\mathcal{U}$.
 :::
 
 ::: check chk:covd-epsilon-maps

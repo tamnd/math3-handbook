@@ -2,11 +2,11 @@
 title: Summary
 ---
 
-- A normal space $X$ has $\dim X \le n$ when each finite open cover has a finite open refinement of order at most $n$, that is, with no point in $n + 2$ members (@def:covd-order, @def:covd-dim).
+- A normal space $X$ has $\dim X \le n$ when each finite open cover has a finite open refinement of order at most $n$. Such a refinement has no point in $n + 2$ members (@def:covd-order, @def:covd-dim).
 - In a space with $\dim X \le n$, finite open covers have open and closed shrinkings of order at most $n$, and a closed subspace has dimension at most $\dim X$ (@lem:covd-shrink-order, @prop:covd-closed).
-- A normal space that is a countable union of closed sets of dimension at most $n$ has dimension at most $n$, and the same holds for a locally finite closed cover (@thm:covd-countable-sum, @cor:covd-locfin-sum).
+- A normal space that is a countable union of closed sets of dimension at most $n$ has dimension at most $n$. The same holds for a locally finite closed cover (@thm:covd-countable-sum, @cor:covd-locfin-sum).
 - For a normal space, $\dim \beta X = \dim X$ (@prop:covd-beta).
-- A normal space has $\dim X \le n$ exactly when $n + 1$ pairs of disjoint closed sets always have partitions with empty intersection, and exactly when each map from a closed subspace to $S^n$ extends (@thm:covd-partitions, @thm:covd-spheres).
+- A normal space has $\dim X \le n$ exactly when $n + 1$ pairs of disjoint closed sets always have partitions with empty intersection. This holds exactly when each map from a closed subspace to $S^n$ extends (@thm:covd-partitions, @thm:covd-spheres).
 - In a paracompact Hausdorff space with $\dim X \le n$, each open cover, finite or not, has a locally finite open refinement of order at most $n$ (@thm:covd-dowker).
 - For compact Hausdorff spaces, $\dim (X \times Y) \le \dim X + \dim Y$, so $\dim [0, 1]^m \le m$ (@prop:covd-product, @cor:covd-cube). The chapter on Euclidean spaces proves equality.
 - A compactum has $\dim X \le n$ exactly when it has an ε-map into a polyhedron of dimension at most $n$ for each $\varepsilon > 0$ (@thm:covd-epsilon-maps).

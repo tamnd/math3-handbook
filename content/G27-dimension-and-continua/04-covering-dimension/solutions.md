@@ -5,9 +5,9 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:covd-opening
-1. The points on an edge between two bricks, other than the corners. A corner of a brick inside the wall lies in three bricks.
+1. The points on an edge between two bricks, other than the corners inside the wall, and the corners on the outer edge of the wall where two bricks meet. A corner of a brick inside the wall lies in three bricks.
 2. One or two. The point $x$ lies in $[k/N, (k+1)/N]$ exactly when $Nx - 1 \le k \le Nx$. For $x = k/N$ with $0 < k < N$ there are two such $k$, and for the other points there is one.
-3. Yes. At the line between two rows, the corners of the lower row lie at $x \in \mathbb{Z} + a$ and those of the upper row at $x \in \mathbb{Z} + a \pm \tfrac14$, so no corner of one row meets a corner of the other. A point on the line then lies in at most three squares.
+3. Yes. At the line between two rows, the corners of the lower row lie at $x \in \mathbb{Z} + a$ and those of the upper row at $x \in \mathbb{Z} + a \pm \tfrac14$. So no corner of one row meets a corner of the other. A point on the line then lies in at most three squares.
 :::
 
 ::: answer chk:covd-definition
@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:covd-sums
 1. The set $K_i$ must be closed, so that part 5 of @lem:covd-shrink-order applies. An intersection of a decreasing sequence of open sets is in general neither open nor closed. An intersection of closed sets is closed.
-2. In the claim. A neighbourhood $O$ of $x$ meets only finitely many $F_\gamma$, so there is a largest such $\gamma$ below $\alpha_0$, and near $x$ the intersection $U'_s$ agrees with the open set $U_{\alpha_1, s}$. Without this, an intersection over infinitely many steps need not be open, and the point $x$ could drop out of all the sets.
+2. In the claim. A neighbourhood $O$ of $x$ meets only finitely many $F_\gamma$, so there is a largest such $\gamma$ below $\alpha_0$. Near $x$ the intersection $U'_s$ agrees with the open set $U_{\alpha_1, s}$. Without this, an intersection over infinitely many steps need not be open, and the point $x$ could drop out of all the sets.
 3. Take $F_0 = \{ 0 \}$ and $F_m = \{ 1/m \}$. Each is a closed point, of dimension $0$. The family is not locally finite, since each neighbourhood of $0$ contains all $1/m$ for large $m$. The countable sum theorem still gives $\dim X = 0$.
 :::
 
@@ -69,7 +69,7 @@ Let $X$ be compact Hausdorff with a base of clopen sets, so $X$ is normal (@thm:
 :::
 
 ::: solution exr:covd-circle
-The circle is a compact metric space, so it is normal. The closed half circles $A^+ = S^1 \cap \{ v \ge 0 \}$ and $A^- = S^1 \cap \{ v \le 0 \}$ are closed, and $(u, v) \mapsto u$ maps each of them homeomorphically onto $[-1, 1]$, as a continuous bijection from a compact space onto a Hausdorff space (@thm:tcpt-homeomorphism). So $\dim A^\pm = 1$ by @ex:covd-interval and @exr:covd-invariance. The sum theorem (@thm:covd-countable-sum) gives $\dim S^1 \le 1$, and @prop:covd-closed gives $\dim S^1 \ge \dim A^+ = 1$.
+The circle is a compact metric space, so it is normal. The half circles $A^+ = S^1 \cap \{ v \ge 0 \}$ and $A^- = S^1 \cap \{ v \le 0 \}$ are closed. The map $(u, v) \mapsto u$ sends each of them homeomorphically onto $[-1, 1]$, as a continuous bijection from a compact space onto a Hausdorff space (@thm:tcpt-homeomorphism). So $\dim A^\pm = 1$ by @ex:covd-interval and @exr:covd-invariance. The sum theorem (@thm:covd-countable-sum) gives $\dim S^1 \le 1$, and @prop:covd-closed gives $\dim S^1 \ge \dim A^+ = 1$.
 :::
 
 ::: solution exr:covd-invariance
@@ -121,16 +121,16 @@ For $m = 3$ the program gives the grid orders $1, 3, 7, 15$ and the brick orders
 
 By hand for the grid: a point $x$ lies in the open interval $(k - 1, k + 1)$ exactly when $\lvert x - k \rvert < 1$. If $x$ is not an integer this holds for two integers $k$, and otherwise for one. So a point lies in at most $2^n$ open cubes, and a point with no integer coordinate, such as $(\tfrac12, \dots, \tfrac12)$, lies in $2^n$ of them. The order is $2^n - 1$.
 
-For the bricks in the plane: a point inside a row lies in at most two bricks of the row. A point on the line between two rows lies in at most two bricks of each row. The upper row is shifted by $\tfrac12$, so a corner of the lower row lies inside an edge of one brick of the upper row. The same holds for a corner of the upper row. So no point lies in more than three bricks, and a corner lies in three. The order is $2$. The program finds the largest set of bricks that meet two by two; by Helly's theorem on the line, such boxes have a common point.
+For the bricks in the plane: a point inside a row lies in at most two bricks of the row. A point on the line between two rows lies in at most two bricks of each row. The upper row is shifted by $\tfrac12$, so a corner of the lower row lies inside an edge of one brick of the upper row. The same holds for a corner of the upper row. So no point lies in more than three bricks, and a corner lies in three. The order is $2$. The program finds the largest set of bricks that meet two by two. Such boxes have a common point, by Helly's theorem on the line in each coordinate: finitely many intervals that meet two by two have a common point. For the proof, let $J$ be an interval whose left end is largest and $J'$ one whose right end is smallest. At equal ends, an open end counts as larger on the left and as smaller on the right. Then each interval contains $J \cap J'$, which is not empty.
 :::
 
 ::: solution exr:covd-epsilon-compacta
-Let $(U_1, \dots, U_k)$ be a finite open cover of $X$, with a Lebesgue number $\lambda$ (@thm:cpt-lebesgue-number). Let $f \colon X \to Y_\lambda$ be a λ-map. As $X$ is compact and $Y_\lambda$ is Hausdorff, $f$ is a closed map (@thm:tcpt-homeomorphism), so $Y = f(X)$ is closed in $Y_\lambda$, and $\dim Y \le n$ by @prop:covd-closed. The rest is the second half of the proof of @thm:covd-epsilon-maps, word for word: the sets $O_i = Y \setminus f(X \setminus U_i)$ are open, they cover $Y$ because each fibre lies in some $U_i$, and $f^{-1}(O_i) \subseteq U_i$. The preimages of a finite open refinement of $(O_i)$ of order at most $n$ form a finite open refinement of $(U_i)$ of order at most $n$. So $\dim X \le n$.
+Let $(U_1, \dots, U_k)$ be a finite open cover of $X$, with a Lebesgue number $\lambda$ (@thm:cpt-lebesgue-number). The lemma applies, since $X$ is sequentially compact (@thm:cpt-sequential-equivalence). Let $f \colon X \to Y_\lambda$ be a λ-map. As $X$ is compact and $Y_\lambda$ is Hausdorff, $f$ is a closed map (@thm:tcpt-homeomorphism). So $Y = f(X)$ is closed in $Y_\lambda$, and $\dim Y \le n$ by @prop:covd-closed. The rest is the second half of the proof of @thm:covd-epsilon-maps, word for word. The sets $O_i = Y \setminus f(X \setminus U_i)$ are open, they cover $Y$ because each fibre lies in some $U_i$, and $f^{-1}(O_i) \subseteq U_i$. The preimages of a finite open refinement of $(O_i)$ of order at most $n$ form a finite open refinement of $(U_i)$ of order at most $n$. So $\dim X \le n$.
 :::
 
 ::: solution exr:covd-product-polyhedra
 1. Give $\lvert K \rvert \times \lvert L \rvert$ the distance $\max(d, d)$. It is a metric space, so it is normal, and it is compact. It is the union of the finitely many compact, so closed, sets $\lvert \sigma \rvert \times \lvert \tau \rvert$. As in @lem:covd-polyhedron, $\lvert \sigma \rvert$ is homeomorphic to the closed set $D_p \subseteq [0, 1]^p$ and $\lvert \tau \rvert$ to $D_q \subseteq [0, 1]^q$, with $p \le n$ and $q \le m$. So $\lvert \sigma \rvert \times \lvert \tau \rvert$ is homeomorphic to the closed set $D_p \times D_q$ of $[0, 1]^{p+q}$ (@prop:spq-product-closure), and its dimension is at most $p + q \le n + m$ by @cor:covd-cube and @prop:covd-closed. The sum theorem gives $\dim (\lvert K \rvert \times \lvert L \rvert) \le n + m$.
-2. The map $f \times g$ is continuous. Its fibre over $(u, v)$ is $f^{-1}(u) \times g^{-1}(v)$. For two of its points, $\max(d_X(x, x'), d_Y(y, y')) < \varepsilon$, and since the fibres are compact, the diameters are reached, so the diameter of the product fibre is the larger of the two diameters, less than $\varepsilon$.
+2. The map $f \times g$ is continuous. Its fibre over $(u, v)$ is $f^{-1}(u) \times g^{-1}(v)$. In the distance $\max(d_X, d_Y)$ its diameter is the larger of the diameters of $f^{-1}(u)$ and $g^{-1}(v)$, so it is less than $\varepsilon$.
 3. Let $\dim X \le n$ and $\dim Y \le m$. By @thm:covd-epsilon-maps there are ε-maps $f$ and $g$ into polyhedra $\lvert K \rvert$ and $\lvert L \rvert$ of dimensions at most $n$ and $m$. By part 2, $f \times g$ is an ε-map into the compactum $\lvert K \rvert \times \lvert L \rvert$, of dimension at most $n + m$ by part 1. By @exr:covd-epsilon-compacta, $\dim (X \times Y) \le n + m$. Part 1 uses @cor:covd-cube, which this chapter proves with @prop:covd-product. So this route reduces the product theorem for compacta to the cubes, but it does not replace the proof by partitions.
 :::
 

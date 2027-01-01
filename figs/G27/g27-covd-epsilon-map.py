@@ -18,7 +18,7 @@ def g(s):
 S = [k / 100 for k in range(401)]
 assert g(0) == 0 and g(1) == 1 and g(2) == 0 and g(3) == 1 and g(4) == 0
 BAND = [(s, g(s) + W) for s in S] + [(s, g(s) - W) for s in reversed(S)]
-FIBRES = [0.5, 1.3, 2.6, 3.4]
+FIBRES = [0.5, 1.3, 2.6, 4.0]
 for s in FIBRES:
     lo, hi = (s, g(s) - W), (s, g(s) + W)
     assert abs((hi[1] - lo[1]) - 2 * W) < 1e-12 and lo[1] < g(s) < hi[1]
@@ -26,7 +26,7 @@ for s in FIBRES:
 ALT = ("Two panels. (a) A shaded band of constant vertical width around a zigzag line that rises and falls twice; "
        "the band is labelled X and the line Gamma. (b) The same band and line, with four vertical segments of the "
        "band drawn thick. Each segment is one fibre of the vertical projection f and has a dot where it crosses the "
-       "line; a brace marks the length 2w of one segment.")
+       "line; a brace beside the last segment, at the right end of the band, marks its length 2w.")
 
 
 @figure("g27-covd-epsilon-map", size=(FULL * 0.9, 1.45), panels=2, alt=ALT)
@@ -40,6 +40,6 @@ def plot(a, b):
     for s in FIBRES:
         b.segment((s, g(s) - W), (s, g(s) + W), color="series3", width=2.0)
         b.point((s, g(s)), r=1.6)
-    s = FIBRES[1]
-    b.brace((s - 0.04, g(s) - W), (s - 0.04, g(s) + W), "2w", size="scriptsize")
+    s = FIBRES[3]
+    b.brace((s + 0.06, g(s) + W), (s + 0.06, g(s) - W), "2w", size="scriptsize")
     b.label((FIBRES[2], g(FIBRES[2]) - W), "f^{-1}(y)", pos="below right", color="series3", size="scriptsize")

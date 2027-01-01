@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-In 1911 Lebesgue stated that the cube $I^n$ has finite closed covers of small mesh with no point in $n + 2$ members, and none of mesh less than $1$ with no point in $n + 1$ members [@lebesgue1911]. His outline of proof had a gap. Brouwer filled it in 1913, and Lebesgue gave his own proof in a later paper [@engelking1978, notes to Section 1.1]. In the same 1913 paper Brouwer defined the first dimension function, the inductive Dimensionsgrad of a compact metric space [@brouwer1913].
+In 1911 Lebesgue stated that the cube $I^n$ has finite closed covers of small mesh with no point in $n + 2$ members [@lebesgue1911]. He also stated that it has no such cover of mesh less than $1$ with no point in $n + 1$ members. His outline of proof had a gap. Brouwer filled it in 1913, and Lebesgue gave his own proof in a later paper [@engelking1978, notes to Section 1.1]. In the same 1913 paper Brouwer defined the first dimension function, the inductive Dimensionsgrad of a compact metric space [@brouwer1913], [@engelking1978, notes to Section 1.1].
 
 Čech formally introduced the covering dimension $\dim$ of normal spaces in 1933 [@cech1933]. Engelking credits to this paper the closed shrinkings of finite covers, the bound for closed subspaces and the countable sum theorem [@engelking1978, notes to Sections 1.6 and 3.1]. The theorem $\dim \beta X = \dim X$ is due to Wallman [@wallman1938], [@engelking1978, notes to Section 3.1]. Hurewicz and Wallman wrote in 1941 a book on dimension for separable metric spaces [@hurewicz1941].
 

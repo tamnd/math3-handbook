@@ -1,5 +1,5 @@
 title: Covering dimension
-budget: 24
+budget: 30
 concepts: [order-of-cover, covering-dimension, epsilon-map]
 figures: [g27-covd-opening, g27-covd-order, g27-covd-partitions, g27-covd-spheres, g27-covd-epsilon-map, g27-covd-product]
 sources: [lebesgue1911, brouwer1913, cech1933, hurewicz1941, dowker1947, ostrand1965, wallman1938, engelking1978, mathlib2026]
