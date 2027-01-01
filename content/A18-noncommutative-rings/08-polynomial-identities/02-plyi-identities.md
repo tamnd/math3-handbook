@@ -6,7 +6,7 @@ An identity of an algebra is a noncommutative polynomial whose value is $0$ at a
 
 ## Polynomials and their values
 
-In this chapter $k$ is a field. A $k$-algebra is a ring $A$ with a ring homomorphism from $k$ into the center of $A$, and we write $\lambda a$ for the product of the image of $\lambda$ with $a$. @sec:plyi-nil, @sec:plyi-kurosh and @exr:plyi-square-zero also use algebras that may have no $1$. A $k$-algebra without $1$ is a $k$-vector space with an associative product that is $k$-bilinear. Each of these places says that the algebra may have no $1$.
+In this chapter $k$ is a field. A $k$-algebra is a ring $A$ with a ring homomorphism from $k$ into the center of $A$. We write $\lambda a$ for the product of the image of $\lambda$ with $a$. @sec:plyi-nil, @sec:plyi-kurosh and @exr:plyi-square-zero also use algebras that may have no $1$. A $k$-algebra without $1$ is a $k$-vector space with an associative product that is $k$-bilinear. Each of these places says that the algebra may have no $1$.
 
 Let $X = \{x_1, x_2, \dots\}$ be a countable set of variables. The [[free-algebra|free algebra]] $k\langle X \rangle$ has the words in the letters $x_i$ as a basis (A6, @def:talg-free-algebra). The words are the monomials, the empty word is $1$, and each polynomial $f \in k\langle X \rangle$ uses finitely many variables. The degree of $f \neq 0$ is the largest length of a word with a nonzero coefficient in $f$. The coefficient of the empty word is the constant term of $f$.
 
@@ -44,7 +44,7 @@ Let $f \in k\langle x_1, \dots, x_n \rangle$ be an identity of $A$ of degree $d$
 $$ g = f(x + y, x_2, \dots, x_n) - f(x, x_2, \dots, x_n) - f(y, x_2, \dots, x_n) . $$
 For all $a, b, a_2, \dots, a_n \in A$ the value of $g$ at $(a, a_2, \dots, a_n, b)$ is $f(a + b, \dots) - f(a, \dots) - f(b, \dots) = 0$. The constant term of $g$ is $0$. We show that $g \neq 0$.
 
-Expand $f(x + y, x_2, \dots)$. A word $N$ of $f$ in which $x$ occurs $e$ times gives $2^e$ words: at each place of $x$ we choose $x$ or $y$. The choice "all $x$" gives the words of $f(x, \dots)$, and the choice "all $y$" gives those of $f(y, \dots)$. So $g = \sum_N c_N \sum_S N_S$. Here $c_N$ is the coefficient of $N$ in $f$, and $S$ runs over the sets of places of $x$ in $N$ other than the empty set and the set of all places. The word $N_S$ is $N$ with $y$ at the places in $S$.
+Expand $f(x + y, x_2, \dots)$. A word $N$ of $f$ in which $x$ occurs $e$ times gives $2^e$ words: at each place of $x$ we choose $x$ or $y$. The choice "all $x$" gives the words of $f(x, \dots)$, and the choice "all $y$" gives those of $f(y, \dots)$. So $g = \sum_N c_N \sum_S N_S$. Here $c_N$ is the coefficient of $N$ in $f$. The set $S$ runs over the sets of places of $x$ in $N$, other than the empty set and the set of all places. The word $N_S$ is $N$ with $y$ at the places in $S$.
 
 Let $M$ be a word of $f$ with coefficient $c \neq 0$ in which $x$ occurs $e \geq 2$ times. Let $M'$ be $M$ with its first $x$ replaced by $y$. This is $M_S$ for $S = \{\text{first place}\}$, which is allowed since $e \geq 2$. Conversely, let $N_S = M'$. No word of $f$ contains $y$, so $N$ is $M'$ with $x$ in place of $y$, that is, $N = M$, and $S$ is the set of places of $y$ in $M'$. So $M'$ arises once, and its coefficient in $g$ is $c \neq 0$. So $g$ is an identity of $A$.
 

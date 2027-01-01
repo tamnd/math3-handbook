@@ -67,7 +67,7 @@ def centre(r, s):
 
 
 ALT = ("A four by four grid of cells. Seven cells are shaded: (1,1), (1,2), (2,2), (2,3), (3,3), (3,4) and (4,4). "
-       "A path runs through their centres, right and down in turn, like a staircase from the upper left to the lower "
+       "A path runs through their centers, right and down in turn, like a staircase from the upper left to the lower "
        "right corner. The cells carry the numbers 1 to 7 in the order of the path. The rows and columns are "
        "numbered 1 to 4.")
 

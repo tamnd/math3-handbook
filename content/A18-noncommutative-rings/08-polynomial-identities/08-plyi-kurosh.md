@@ -4,7 +4,7 @@ title: Kurosh's problem
 
 A finitely generated algebraic PI-algebra has finite dimension, and a finitely generated nil PI-algebra is nilpotent. Without an identity both statements fail.
 
-An element $c$ of a $k$-algebra with $1$ is algebraic over $k$ if $g(c) = 0$ for a nonzero $g \in k[t]$. The algebra is algebraic if each of its elements is algebraic. A finite-dimensional algebra is algebraic: the powers $1, c, c^2, \dots$ are linearly dependent. The **Kurosh problem** asks for the converse: does every finitely generated algebraic algebra have finite dimension?
+Recall from @sec:plyi-shirshov that an element $c$ of a $k$-algebra with $1$ is algebraic over $k$ if $g(c) = 0$ for a nonzero $g \in k[t]$. The algebra is algebraic if each of its elements is algebraic. A finite-dimensional algebra is algebraic: the powers $1, c, c^2, \dots$ are linearly dependent. The **Kurosh problem** asks for the converse: does every finitely generated algebraic algebra have finite dimension?
 
 ## The answer for PI-algebras
 

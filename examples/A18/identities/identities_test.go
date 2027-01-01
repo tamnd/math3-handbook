@@ -181,7 +181,7 @@ func TestStaircase(t *testing.T) {
 			t.Fatalf("n = %d: s_(2n-1) = %v", n, Standard(n, ys))
 		}
 	}
-	// a negative control: with e_21 in place of e_12 two orders survive
+	// a negative control: with e_21 in place of e_12 exactly one order survives, the reversed one, e_22 e_21 e_11 = e_21
 	bad := []Mat{Unit(2, 1, 1), Unit(2, 2, 1), Unit(2, 2, 2)}
 	if orders, _ := NonzeroOrders(2, bad); len(orders) == 1 && eq(orders[0], []int{0, 1, 2}) {
 		t.Fatal("the control e_11, e_21, e_22 was not told apart")
@@ -348,7 +348,8 @@ func TestChainRandom(t *testing.T) {
 }
 
 // TestPeriodic checks the other case of the proof: a word u u u ... with |u| = p has at most p factors of each
-// length, so it has no chain for d = p + 1, and its smallest period divides p. The Fibonacci word, which is not periodic, has j + 1 factors of length j and chains for d up to 6.
+// length, so it has no chain for d = p + 1, and its smallest period divides p.
+// The Fibonacci word, which is not periodic, has j + 1 factors of length j and chains for d up to 6.
 func TestPeriodic(t *testing.T) {
 	r := rand.New(rand.NewPCG(13, 2026))
 	for trial := 0; trial < 300; trial++ {
@@ -385,7 +386,7 @@ func TestPeriodic(t *testing.T) {
 			t.Fatalf("Fibonacci: no chain for d = %d", d)
 		}
 	}
-	// x y y y ...: 2 factors of each length >= 1, eventually periodic, but not periodic from the start
+	// a b b b ...: 2 factors of each length >= 1, eventually periodic, but not periodic from the start
 	w := "a" + strings.Repeat("b", 50)
 	if Complexity(w, 5) != 2 || SmallestPeriod(w) == 1 {
 		t.Fatal("the word a b b b ...")

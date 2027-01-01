@@ -6,7 +6,7 @@ In a PI-algebra, a nonzero nil one-sided ideal gives a nonzero nilpotent ideal. 
 
 ## Algebras without a unit element
 
-In this section and the next, an algebra need not have a $1$. A $k$-algebra is then a vector space over $k$ with a bilinear associative product. A left ideal of $A$ is a subspace $L$ with $AL \subseteq L$, and an ideal is a subspace $I$ with $AI \subseteq I$ and $IA \subseteq I$. For subspaces $M$ and $M'$, the product $MM'$ is the span of the products $uv$ with $u \in M$ and $v \in M'$, and $M^e$ is the product of $e$ copies of $M$. A subspace $M$ is nil if each of its elements is nilpotent, and nilpotent if $M^e = 0$ for some $e \geq 1$. For rings with $1$ these are the notions of A6, @def:jrad-nil-ideal.
+In this section and the next, an algebra need not have a $1$. A $k$-algebra is then, as in @sec:plyi-identities, a vector space over $k$ with a bilinear associative product. A left ideal of $A$ is a subspace $L$ with $AL \subseteq L$, and an ideal is a subspace $I$ with $AI \subseteq I$ and $IA \subseteq I$. For subspaces $M$ and $M'$, the product $MM'$ is the span of the products $uv$ with $u \in M$ and $v \in M'$, and $M^e$ is the product of $e$ copies of $M$. A subspace $M$ is nil if each of its elements is nilpotent, and nilpotent if $M^e = 0$ for some $e \geq 1$. For rings with $1$ these are the notions of A6, @def:jrad-nil-ideal.
 
 If $L$ is a left ideal and $x \in L$, then $Ax = \{ ax : a \in A \}$ is a left ideal of $A$ inside $L$. If $A$ has no $1$, then $x$ need not lie in $Ax$.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="149.27pt" height="150.53pt" viewBox="0 0 149.27 150.53">
-<!-- figure a18-plyi-staircase from figs/A18/a18-plyi-staircase.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "a18-plyi-staircase", "source": "figs/A18/a18-plyi-staircase.py", "function": "draw", "labels": [], "sha256": "098e611728e8517db6a1a63e9719353e334ac17135669ab1f81d117a9cbab123", "alt": "A four by four grid of cells. Seven cells are shaded: (1,1), (1,2), (2,2), (2,3), (3,3), (3,4) and (4,4). A path runs through their centres, right and down in turn, like a staircase from the upper left to the lower right corner. The cells carry the numbers 1 to 7 in the order of the path. The rows and columns are numbered 1 to 4."}</metadata>
+<!-- figure a18-plyi-staircase from figs/A18/a18-plyi-staircase.py, function draw; fig:plyi-staircase -->
+<metadata id="m3-figure">{"name": "a18-plyi-staircase", "source": "figs/A18/a18-plyi-staircase.py", "function": "draw", "labels": ["fig:plyi-staircase"], "sha256": "65cd43ca1250d66b75a1a2f70372d40c074e57f4f8e78c61157f3939a99a2d57", "alt": "A four by four grid of cells. Seven cells are shaded: (1,1), (1,2), (2,2), (2,3), (3,3), (3,4) and (4,4). A path runs through their centers, right and down in turn, like a staircase from the upper left to the lower right corner. The cells carry the numbers 1 to 7 in the order of the path. The rows and columns are numbered 1 to 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

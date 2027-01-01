@@ -33,7 +33,7 @@ $$ u_{\sigma(1)} u_{\sigma(2)} \cdots u_{\sigma(m)} < u_1 u_2 \cdots u_m \quad \
 Both sides of the inequality have the same length, so this is a comparison in the lexicographic order. Belov and Kharitonov define the notion by a chain $u_1 \succ \dots \succ u_m$ in an order of their own, and they note that some authors take the rearrangement property as the definition [@belovkharitonov2012].
 
 ::: example ex:plyi-divisible (A $3$-divisible word)
-Order the letters $a < b < c$, and let $w = cbbaab$. Cut it into $u_1 = cb$, $u_2 = ba$ and $u_3 = ab$. Here $u_1 > u_2 > u_3$, and all three have length $2$. In an order $\sigma \neq \mathrm{id}$, either the first block is $u_2$ or $u_3$, and the word begins with $b$ or $a$, or the first block is $u_1$ and the second is $u_3$. In both cases the word is smaller than $w$. So $w$ is $3$-divisible (@fig:plyi-divisible).
+Order the letters $a < b < c$, and let $w = cbbaab$. Cut it into $u_1 = cb$, $u_2 = ba$ and $u_3 = ab$. Here $u_1 > u_2 > u_3$, and all three have length $2$. Let $\sigma \neq \mathrm{id}$. Either the first block is $u_2$ or $u_3$, and the word begins with $b$ or $a$. Or the first block is $u_1$ and the second is $u_3$. In both cases the word is smaller than $w$. So $w$ is $3$-divisible (@fig:plyi-divisible).
 :::
 
 ::: figure fig:plyi-divisible {fig=a18-plyi-divisible width=0.6}
@@ -80,7 +80,7 @@ Call a set of words closed if it contains every factor of each of its members. A
 *The word.* Let $w_0$ be the empty word. If $w_i \in W_0$ is defined, let $w_{i+1} = w_i x$ for the least letter $x$ with $w_i x \in W_0$. The $w_i$ are the prefixes of an infinite word $\omega$. Every finite factor $u$ of $\omega$ is a factor of some $w_i$, so it lies in $W_0 \subseteq Z$. A factor of $\omega$ of length $L(u)$ lies in $W_0$, so it contains $u$. So $\omega$ is uniformly recurrent.
 :::
 
-The finite alphabet is necessary. If $X$ is infinite, the set $Z$ that consists of the empty word and the words of length $1$ is infinite and closed, but no infinite word has all its factors in $Z$.
+The finite alphabet is necessary. Let $X$ be infinite, and let $Z$ consist of the empty word and the words of length $1$. Then $Z$ is infinite and closed, but no infinite word has all its factors in $Z$.
 
 ::: lemma lem:plyi-periodic (Low complexity forces a period) {lean="none: Mathlib has Function.Periodic but no complexity of words"}
 Let $X$ be a finite set of letters, and let $\omega$ be a uniformly recurrent infinite word over $X$. Suppose that $P(n) \leq n$ for some $n \geq 1$. Then $\omega$ is periodic with a period $u$ of length at most $n$.
@@ -137,7 +137,7 @@ We show that this word is $m$-divisible. Let $\sigma \neq \mathrm{id}$, and let 
 Both cases are impossible, so $Z$ is finite, and $\dim_k A \leq \lvert Z \rvert$.
 :::
 
-In this proof the identity enters only through the divisible words, and algebraicity only through the powers. The proof gives no bound on $\lvert Z \rvert$, since @lem:plyi-recurrent uses Zorn's lemma. We found this route through uniformly recurrent words in no source. Shirshov proved a stronger statement, the height theorem. In the form of [@belovkharitonov2012], it says this. In a finitely generated algebra with a suitable identity of degree $n$, the words that are not $n$-divisible have bounded height over the words of length at most $n - 1$. Bounded height $H$ means that each such word is a product of at most $H$ powers $u^e$ of words $u$ with $\lvert u \rvert \leq n - 1$.
+In this proof the identity enters only through the divisible words, and algebraicity only through the powers. The proof gives no bound on $\lvert Z \rvert$, since it argues by contradiction through an infinite word. The same route, through König's lemma, uniformly recurrent words and the number of factors of one length, is in [@belldrenskysharifi2013, Theorem 2.4], which follows a proof of G. Pirillo. Shirshov proved a stronger statement, the height theorem. In the form of [@belovkharitonov2012], it says this. In a finitely generated algebra with a suitable identity of degree $n$, the words that are not $n$-divisible have bounded height over the words of length at most $n - 1$. Bounded height $H$ means that each such word is a product of at most $H$ powers $u^e$ of words $u$ with $\lvert u \rvert \leq n - 1$.
 
 ::: check chk:plyi-shirshov
 

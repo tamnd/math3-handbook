@@ -47,7 +47,7 @@ So $\sigma(t + 1) \geq \sigma(t)$, and $\sigma(t+1) > \sigma(t)$, since the valu
 3. Suppose that $M_n(k)$ satisfies an identity of degree $d \leq 2n - 1$. Since $M_n(k) \neq 0$, @prop:plyi-linearization gives a multilinear identity $h$ of degree $m \leq d$ of the form in part 2. Part 2 says $h(y_1, \dots, y_m) \neq 0$, a contradiction.
 :::
 
-For $n = 1$ the staircase is $y_1 = E_{11} = 1$, and part 3 says that $k$ satisfies no identity of degree $0$, that is, no nonzero constant.
+For $n = 1$ the staircase is $y_1 = E_{11} = 1$, and part 3 says that $k$ satisfies no identity of degree $0$ or $1$: no nonzero constant and no nonzero linear polynomial $\lambda_1 x_1 + \dots + \lambda_r x_r$.
 
 ::: example ex:plyi-s3 (The polynomial $s_3$ on $M_2$)
 In $M_2(k)$ the staircase is $E_{11}, E_{12}, E_{22}$. Of the six products of these units only $E_{11} E_{12} E_{22} = E_{12}$ is not $0$. Its order is the identity, with sign $+1$. So
