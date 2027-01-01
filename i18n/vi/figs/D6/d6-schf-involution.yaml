@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-schf-involution.py in Vietnamese.
+alt:
+  d6-schf-involution: "Hai hình, mỗi hình gồm ba hàng ô, nối với nhau bằng một mũi tên hai chiều. Bên trái: hàng 1 có 2 ô trắng, hàng 2 có 1 ô trắng, hàng 3 có 3 ô tô đậm; bên dưới là beta = (0, 0, 3) và gamma = (4, 2, 3). Bên phải: hàng 1 có 2 ô trắng, hàng 2 có 1 ô trắng và 1 ô tô đậm, hàng 3 có 2 ô tô đậm; bên dưới là beta' = (0, 1, 2) và gamma' = (4, 3, 2). Trong cả hai hình, một đường thẳng đứng nét đứt ở cuối hàng 2 của mu đi qua các hàng 2 và 3, và hàng 3 vượt qua đường này."

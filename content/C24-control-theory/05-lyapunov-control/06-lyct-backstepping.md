@@ -104,7 +104,7 @@ Take $k = 0.12$. By part 4, from each start with $E(0) \le 0$ the swing-up law a
 
 *$Q$ is positively invariant for the true rod.* With this law, $\theta'' = -\theta - 2\theta' + g$, where $g = (\sin \theta - \theta) + u (1 - \cos \theta)$. Since $|\sin \theta - \theta| \le |\theta|^3 / 6$ and $|1 - \cos \theta| \le \theta^2 / 2$, in $Q$
 $$ |g| \le \theta^2 \Big( \frac{0.0707}{6} + \frac{0.2}{2} \Big) \le 0.1118 \cdot 0.0707 \, |\theta| \le 0.0080 \, |x| . $$
-For $V = x^{\mathsf T} P x$ this gives $\dot V = -|x|^2 + g (\theta + \theta') \le -|x|^2 + 0.0080 \sqrt 2 \, |x|^2 \le -0.98 |x|^2$. So $V$ decreases in $Q$, the set $Q$ is positively invariant, and $\dot V \le -0.98 |x|^2 \le -0.57 V$, since the largest eigenvalue of $P$ is $1 + \sqrt 2 / 2 = 1.7071$. Hence $V(t) \le V(0) e^{-0.57 t}$, and the rod comes to rest at the top.
+For $V = x^{\mathsf T} P x$ this gives $\dot V = -|x|^2 + g (\theta + \theta') \le -|x|^2 + 0.0080 \sqrt 2 \, |x|^2 \le -0.98 |x|^2$. So $V$ decreases in $Q$, the set $Q$ is positively invariant, and $\dot V \le -0.98 |x|^2 \le -0.57 V$, since the largest eigenvalue of $P$ is $1 + \sqrt 2 / 2 = 1.7071$. Hence $V(t) \le V(0) e^{-0.57 t}$, and the rod tends to the rest at the top.
 
 *Together.* By part 3 of @thm:lyct-swing-up the swing-up solution enters the interior of $Q$, with its angle taken in $(-\pi, \pi]$. So the law "swing up until the state enters $Q$, then use $u = 2\theta + 2\theta'$" brings the rod from each start with $-2 < E(0) \le 0$ to rest at the top. At all times $|u| \le 0.2$. This law switches, so it is not continuous.
 

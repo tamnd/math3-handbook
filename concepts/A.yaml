@@ -9235,6 +9235,66 @@
     vi: [các đa tạp hữu hạn địa phương]
   home: A14/07-free-algebras-hsp/08-hsp-locally-finite
   prerequisites: [variety-of-algebras, relatively-free-algebra]
+- id: congruence-permutable-variety
+  term:
+    en: congruence permutable variety
+    vi: đa tạp có tương đẳng giao hoán
+  forms:
+    en: [congruence permutable varieties, congruence permutable]
+    vi: [các đa tạp có tương đẳng giao hoán, có tương đẳng giao hoán]
+  home: A14/08-malcev-conditions/02-mlc-permuting
+  prerequisites: [variety-of-algebras, congruence-lattice]
+- id: malcev-term
+  term:
+    en: Mal'cev term
+    vi: hạng thức Mal'cev
+  forms:
+    en: [Mal'cev terms]
+    vi: [các hạng thức Mal'cev]
+  home: A14/08-malcev-conditions/03-mlc-malcev
+  prerequisites: [term-operation, identity-of-algebras]
+- id: malcev-theorem
+  term:
+    en: Mal'cev's theorem
+    vi: định lý Mal'cev
+  home: A14/08-malcev-conditions/03-mlc-malcev
+  prerequisites: [congruence-permutable-variety, malcev-term, relatively-free-algebra]
+- id: n-permutable-variety
+  term:
+    en: n-permutable variety
+    vi: đa tạp n-giao hoán
+  forms:
+    en: [n-permutable varieties, n-permutable]
+    vi: [các đa tạp n-giao hoán, n-giao hoán]
+  home: A14/08-malcev-conditions/04-mlc-n-permutable
+  prerequisites: [congruence-permutable-variety]
+- id: malcev-condition
+  term:
+    en: Mal'cev condition
+    vi: điều kiện Mal'cev
+  forms:
+    en: [Mal'cev conditions]
+    vi: [các điều kiện Mal'cev]
+  home: A14/08-malcev-conditions/05-mlc-conditions
+  prerequisites: [identity-of-algebras, variety-of-algebras]
+- id: congruence-modular-variety
+  term:
+    en: congruence modular variety
+    vi: đa tạp có tương đẳng môđula
+  forms:
+    en: [congruence modular varieties, congruence modular]
+    vi: [các đa tạp có tương đẳng môđula, có tương đẳng môđula]
+  home: A14/08-malcev-conditions/06-mlc-modular
+  prerequisites: [variety-of-algebras, congruence-lattice]
+- id: day-terms
+  term:
+    en: Day terms
+    vi: các hạng thức Day
+  forms:
+    en: [Day term]
+    vi: [hạng thức Day]
+  home: A14/08-malcev-conditions/06-mlc-modular
+  prerequisites: [congruence-modular-variety, malcev-condition]
 - id: semiregular-action
   term:
     en: semiregular action
@@ -10765,6 +10825,45 @@
     vi: [các môđun trọng cao nhất unita, unita]
   home: A20/06-integrable-highest-weight/08-ihwm-unitary
   prerequisites: [contravariant-hermitian-form, positive-definite]
+# weyl-kac-character-formula generalizes weyl-character-formula (A9); the schema has no generalizes field, so weyl-character-formula is a prerequisite.
+- id: weyl-kac-character-formula
+  term:
+    en: Weyl-Kac character formula
+    vi: công thức đặc trưng Weyl-Kac
+  forms:
+    en: [Weyl-Kac formula, character formula of Weyl and Kac]
+    vi: [công thức Weyl-Kac]
+  home: A20/07-weyl-kac-formula/04-wkch-formula
+  prerequisites: [weyl-character-formula, integrable-module, kac-moody-weyl-vector, formal-character]
+# kac-moody-denominator-identity generalizes weyl-denominator (A9), whose forms already hold "denominator identity".
+- id: kac-moody-denominator-identity
+  term:
+    en: denominator identity of a Kac-Moody algebra
+    vi: đồng nhất thức mẫu thức của đại số Kac-Moody
+  forms:
+    en: [denominator identities of Kac-Moody algebras, Macdonald-Kac identity]
+    vi: [các đồng nhất thức mẫu thức của đại số Kac-Moody]
+  home: A20/07-weyl-kac-formula/05-wkch-denominator
+  prerequisites: [weyl-denominator, weyl-kac-character-formula]
+# gabber-kac-theorem generalizes serre-theorem-lie (A9).
+- id: gabber-kac-theorem
+  term:
+    en: Gabber-Kac theorem
+    vi: định lý Gabber-Kac
+  forms:
+    en: [theorem of Gabber and Kac]
+    vi: [định lý của Gabber và Kac]
+  home: A20/07-weyl-kac-formula/06-wkch-serre
+  prerequisites: [serre-theorem-lie, serre-relations, kac-moody-algebra, integrable-module]
+- id: principal-specialization-character
+  term:
+    en: principal specialization
+    vi: sự chuyên biệt hóa chính
+  forms:
+    en: [principal specializations, principally specialized character]
+    vi: [các sự chuyên biệt hóa chính, đặc trưng chuyên biệt hóa chính]
+  home: A20/07-weyl-kac-formula/08-wkch-principal
+  prerequisites: [weyl-kac-character-formula, formal-character]
 - id: unitary-similarity
   term:
     en: unitary similarity
@@ -10948,3 +11047,254 @@
     vi: định lý Lidskii
   home: A17/04-schur-horn/06-shor-lidskii
   prerequisites: [majorization, ky-fan-maximum-principle]
+- id: fan-dominance
+  term:
+    en: Fan's dominance theorem
+    vi: định lý so sánh chuẩn của Fan
+  forms:
+    en: [Fan dominance theorem]
+  home: A17/05-invariant-norms/03-uinv-dominance
+  prerequisites: [weak-majorization, singular-value, normed-space]
+- id: von-neumann-trace-inequality
+  term:
+    en: von Neumann's trace inequality
+    vi: bất đẳng thức vết von Neumann
+  forms:
+    en: [von Neumann trace inequality]
+  home: A17/05-invariant-norms/04-uinv-duality
+  prerequisites: [singular-value, trace]
+- id: mirsky-singular-value-theorem
+  term:
+    en: Mirsky's theorem on singular values
+    vi: định lý Mirsky về giá trị kỳ dị
+  forms:
+    en: [Mirsky's theorem]
+  home: A17/05-invariant-norms/05-uinv-mirsky
+  prerequisites: [lidskii-theorem, singular-value]
+- id: compound-matrix
+  term:
+    en: compound matrix
+    vi: ma trận phức hợp
+  forms:
+    en: [compound matrices, compound]
+  home: A17/05-invariant-norms/07-uinv-compound
+  prerequisites: [minor, exterior-power]
+- id: weyl-majorant-theorem
+  term:
+    en: Weyl's majorant theorem
+    vi: định lý trội Weyl
+  forms:
+    en: [Weyl majorant theorem]
+  home: A17/05-invariant-norms/07-uinv-compound
+  prerequisites: [compound-matrix, log-majorization, singular-value]
+- id: dual-gauge-function
+  term:
+    en: dual gauge function
+    vi: hàm cỡ đối ngẫu
+  forms:
+    en: [dual gauge functions]
+  home: A17/05-invariant-norms/04-uinv-duality
+  prerequisites: [normed-space, dual-space, permutation-matrix]
+- id: skew-derivation
+  term:
+    en: skew derivation
+    vi: đạo hàm xoắn
+  forms:
+    en: [skew derivations]
+    vi: [các đạo hàm xoắn]
+  home: A18/07-skew-polynomial-rings/02-skpl-construction
+  prerequisites: [ring-homomorphism]
+- id: skew-polynomial-ring
+  term:
+    en: skew polynomial ring
+    vi: vành đa thức xoắn
+  forms:
+    en: [skew polynomial rings]
+    vi: [các vành đa thức xoắn]
+  home: A18/07-skew-polynomial-rings/02-skpl-construction
+  prerequisites: [polynomial-ring, ring-homomorphism, skew-derivation]
+- id: quantum-plane
+  term:
+    en: quantum plane
+    vi: mặt phẳng lượng tử
+  forms:
+    en: [quantum planes]
+    vi: [các mặt phẳng lượng tử]
+  home: A18/07-skew-polynomial-rings/05-skpl-quantum-plane
+  prerequisites: [skew-polynomial-ring, polynomial-ring]
+- id: quantum-torus
+  term:
+    en: quantum torus
+    vi: hình xuyến lượng tử
+  forms:
+    en: [quantum tori]
+    vi: [các hình xuyến lượng tử]
+  home: A18/07-skew-polynomial-rings/05-skpl-quantum-plane
+  prerequisites: [quantum-plane, simple-ring]
+- id: quantum-weyl-algebra
+  term:
+    en: quantum Weyl algebra
+    vi: đại số Weyl lượng tử
+  forms:
+    en: [quantum Weyl algebras]
+    vi: [các đại số Weyl lượng tử]
+  home: A18/07-skew-polynomial-rings/08-skpl-quantum-weyl
+  prerequisites: [skew-polynomial-ring, weyl-algebra]
+# A11, Chapter 1. general-linear-group-scheme generalizes general-linear-group (A3); the schema has no generalizes
+# field, so general-linear-group is a prerequisite.
+- id: additive-group-scheme
+  term:
+    en: additive group
+    vi: nhóm cộng tính
+  forms:
+    en: [additive groups, additive group scheme]
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [affine-group-scheme, hopf-algebra]
+- id: multiplicative-group-scheme
+  term:
+    en: multiplicative group
+    vi: nhóm nhân tính
+  forms:
+    en: [multiplicative groups, multiplicative group scheme]
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [affine-group-scheme, hopf-algebra]
+- id: roots-of-unity-group-scheme
+  term:
+    en: group of $n$-th roots of unity
+    vi: nhóm các căn bậc $n$ của đơn vị
+  forms:
+    en: [groups of roots of unity, group of roots of unity]
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [multiplicative-group-scheme]
+- id: general-linear-group-scheme
+  term:
+    en: general linear group scheme
+    vi: lược đồ nhóm tuyến tính tổng quát
+  forms:
+    en: [general linear group schemes]
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [affine-group-scheme, general-linear-group]
+- id: alpha-p-group-scheme
+  term:
+    en: group scheme $\alpha_p$
+    vi: lược đồ nhóm $\alpha_p$
+  home: A11/01-affine-group-schemes/02-agsc-examples
+  prerequisites: [additive-group-scheme]
+- id: relative-frobenius-morphism
+  term:
+    en: Frobenius morphism of a group
+    vi: cấu xạ Frobenius của nhóm
+  forms:
+    en: [Frobenius morphism, Frobenius morphisms]
+  home: A11/01-affine-group-schemes/03-agsc-subgroups
+  prerequisites: [affine-group-scheme]
+- id: frobenius-kernel-group-scheme
+  term:
+    en: Frobenius kernel of a group scheme
+    vi: hạt nhân Frobenius của lược đồ nhóm
+  forms:
+    en: [Frobenius kernel of the group scheme, Frobenius kernels of group schemes]
+  home: A11/01-affine-group-schemes/03-agsc-subgroups
+  prerequisites: [relative-frobenius-morphism]
+- id: lie-algebra-of-group-scheme
+  term:
+    en: Lie algebra of a group scheme
+    vi: đại số Lie của lược đồ nhóm
+  forms:
+    en: [Lie algebra of the group scheme, Lie algebras of group schemes]
+  home: A11/01-affine-group-schemes/05-agsc-lie-algebra
+  prerequisites: [affine-group-scheme, hopf-algebra]
+- id: smooth-group-scheme
+  term:
+    en: smooth group scheme
+    vi: lược đồ nhóm trơn
+  forms:
+    en: [smooth group schemes]
+  home: A11/01-affine-group-schemes/06-agsc-smooth
+  prerequisites: [lie-algebra-of-group-scheme, krull-dimension]
+- id: cartier-theorem-group-schemes
+  term:
+    en: Cartier's theorem
+    vi: định lý Cartier
+  home: A11/01-affine-group-schemes/06-agsc-smooth
+  prerequisites: [smooth-group-scheme]
+- id: cartier-duality
+  term:
+    en: Cartier duality
+    vi: đối ngẫu Cartier
+  forms:
+    en: [Cartier dual, Cartier duals]
+  home: A11/01-affine-group-schemes/08-agsc-finite
+  prerequisites: [affine-group-scheme, hopf-algebra]
+- id: ring-polynomial-identity
+  term:
+    en: polynomial identity
+    vi: đồng nhất thức đa thức của vành
+  forms:
+    en: [polynomial identities]
+    vi: [các đồng nhất thức đa thức của vành, đồng nhất thức đa thức]
+  home: A18/08-polynomial-identities/02-plyi-identities
+  prerequisites: [free-algebra]
+- id: pi-algebra
+  term:
+    en: PI-algebra
+    vi: PI-đại số
+  forms:
+    en: [PI-algebras, PI algebra]
+    vi: [các PI-đại số]
+  home: A18/08-polynomial-identities/02-plyi-identities
+  prerequisites: [ring-polynomial-identity]
+- id: standard-identity
+  term:
+    en: standard identity
+    vi: đồng nhất thức chuẩn
+  forms:
+    en: [standard identities, standard polynomial]
+    vi: [các đồng nhất thức chuẩn, đa thức chuẩn]
+  home: A18/08-polynomial-identities/02-plyi-identities
+  prerequisites: [ring-polynomial-identity]
+- id: amitsur-levitzki-theorem
+  term:
+    en: Amitsur-Levitzki theorem
+    vi: định lý Amitsur-Levitzki
+  forms:
+    en: [theorem of Amitsur and Levitzki]
+    vi: [định lý của Amitsur và Levitzki]
+  home: A18/08-polynomial-identities/04-plyi-amitsur-levitzki
+  prerequisites: [standard-identity, exterior-algebra, characteristic-polynomial]
+- id: kaplansky-pi-theorem
+  term:
+    en: "Kaplansky's theorem on PI-algebras"
+    vi: định lý Kaplansky về PI-đại số
+  forms:
+    en: ["Kaplansky's theorem", Kaplansky PI theorem]
+    vi: [định lý Kaplansky]
+  home: A18/08-polynomial-identities/05-plyi-kaplansky
+  prerequisites: [pi-algebra, primitive-ring, jacobson-density-theorem]
+- id: shirshov-theorem
+  term:
+    en: "Shirshov's theorem"
+    vi: định lý Shirshov
+  forms:
+    en: [Shirshov theorem, theorem of Shirshov]
+    vi: [định lý của Shirshov]
+  home: A18/08-polynomial-identities/06-plyi-shirshov
+  prerequisites: [pi-algebra, uniformly-recurrent-word]
+- id: uniformly-recurrent-word
+  term:
+    en: uniformly recurrent word
+    vi: từ hồi quy đều
+  forms:
+    en: [uniformly recurrent words, uniformly recurrent]
+    vi: [các từ hồi quy đều]
+  home: A18/08-polynomial-identities/06-plyi-shirshov
+  prerequisites: [free-algebra]
+- id: kurosh-problem
+  term:
+    en: Kurosh problem
+    vi: bài toán Kurosh
+  forms:
+    en: ["Kurosh's problem"]
+    vi: [bài toán của Kurosh]
+  home: A18/08-polynomial-identities/08-plyi-kurosh
+  prerequisites: [shirshov-theorem, nil-ideal]

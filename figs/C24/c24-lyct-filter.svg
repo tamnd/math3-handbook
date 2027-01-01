@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.45pt" height="162.35pt" viewBox="0 0 376.45 162.35">
 <!-- figure c24-lyct-filter from figs/C24/c24-lyct-filter.py, function filt; fig:lyct-filter -->
-<metadata id="m3-figure">{"name": "c24-lyct-filter", "source": "figs/C24/c24-lyct-filter.py", "function": "filt", "labels": ["fig:lyct-filter"], "sha256": "b7d297725a30e0ad22b2397078e76b49df1e49164e41f1e8051bb0619c8aee62", "alt": "Two panels against the time t from 0 to 15. Left: the gap d falls on a line from 100 to 64 at t = 3.6 and then bends down toward 36; the dashed safe gap 1.8 v stays at 54 up to t = 3.6 and then falls toward 36, always below the gap. Right: the dashed wanted control w rises from 0 toward 5; the solid applied control k is 0 up to t = 3.6, dips to about -2.7 near t = 4.9, and returns toward 0."}</metadata>
+<metadata id="m3-figure">{"name": "c24-lyct-filter", "source": "figs/C24/c24-lyct-filter.py", "function": "filt", "labels": ["fig:lyct-filter"], "sha256": "bc9c1c0a0156211afb858aa27e9a4e4fc20b6c75839519868bf6190da3b884fa", "alt": "Two panels against the time t from 0 to 15. Left: the gap d falls on a line from 100 to 64 at t = 3.6 and then bends down toward 36; the dashed safe gap 1.8 v stays at 54 up to t = 3.6 and then falls toward 36, always below the gap. Right: the dashed wanted control w rises from 0 toward 5; the solid applied control k is 0 up to t = 3.6, dips to about -2.7 near t = 4.9, and returns toward 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -166,10 +166,6 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="258.466" y="98.873"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="302.02" y="98.865"/>
-<use xlink:href="#glyph-1-2" x="305.711" y="98.865"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="347.392" y="98.873"/>

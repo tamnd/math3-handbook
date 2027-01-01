@@ -9550,6 +9550,116 @@
   home: C13/06-general-state-chains/08-gssc-doeblin
   prerequisites: [minorization-condition, total-variation-distance]
   mathlib: none
+- id: proposal-kernel
+  term:
+    en: proposal kernel
+    vi: hạch đề xuất
+  forms:
+    en: [proposal kernels]
+    vi: [các hạch đề xuất]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [markov-kernel]
+  mathlib: none
+- id: acceptance-probability
+  term:
+    en: acceptance probability
+    vi: xác suất chấp nhận
+  forms:
+    en: [acceptance probabilities]
+    vi: [các xác suất chấp nhận]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [proposal-kernel]
+  mathlib: none
+- id: metropolis-hastings-chain
+  term:
+    en: Metropolis-Hastings chain
+    vi: xích Metropolis-Hastings
+  forms:
+    en: [Metropolis-Hastings chains, Metropolis-Hastings kernel, Metropolis-Hastings algorithm]
+    vi: [hạch Metropolis-Hastings, thuật toán Metropolis-Hastings]
+  home: C13/07-metropolis-hastings-gibbs/02-mhgs-kernel
+  prerequisites: [proposal-kernel, acceptance-probability, invariant-measure-kernel]
+  mathlib: none
+- id: random-walk-metropolis
+  term:
+    en: random walk Metropolis
+    vi: Metropolis bước ngẫu nhiên
+  forms:
+    en: [random walk Metropolis chain]
+    vi: [xích Metropolis bước ngẫu nhiên]
+  home: C13/07-metropolis-hastings-gibbs/03-mhgs-proposals
+  prerequisites: [metropolis-hastings-chain]
+  mathlib: none
+- id: independence-sampler
+  term:
+    en: independence sampler
+    vi: bộ lấy mẫu độc lập
+  forms:
+    en: [independence samplers]
+    vi: [các bộ lấy mẫu độc lập]
+  home: C13/07-metropolis-hastings-gibbs/03-mhgs-proposals
+  prerequisites: [metropolis-hastings-chain]
+  mathlib: none
+- id: gibbs-sampler
+  term:
+    en: Gibbs sampler
+    vi: bộ lấy mẫu Gibbs
+  forms:
+    en: [Gibbs samplers, Gibbs sampling]
+    vi: [các bộ lấy mẫu Gibbs, lấy mẫu Gibbs]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [conditional-density, markov-kernel]
+  mathlib: none
+- id: systematic-scan-gibbs
+  term:
+    en: systematic scan
+    vi: quét tuần tự
+  forms:
+    en: [systematic scan Gibbs sampler]
+    vi: [bộ lấy mẫu Gibbs quét tuần tự]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: random-scan-gibbs
+  term:
+    en: random scan
+    vi: quét ngẫu nhiên
+  forms:
+    en: [random scan Gibbs sampler]
+    vi: [bộ lấy mẫu Gibbs quét ngẫu nhiên]
+  home: C13/07-metropolis-hastings-gibbs/04-mhgs-gibbs
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: data-augmentation
+  term:
+    en: data augmentation
+    vi: bổ sung dữ liệu
+  forms:
+    en: [data augmentation algorithm, two-block Gibbs sampler]
+    vi: [thuật toán bổ sung dữ liệu]
+  home: C13/07-metropolis-hastings-gibbs/05-mhgs-data-augmentation
+  prerequisites: [gibbs-sampler]
+  mathlib: none
+- id: slice-sampler
+  term:
+    en: slice sampler
+    vi: bộ lấy mẫu lát cắt
+  forms:
+    en: [slice samplers, slice sampling]
+    vi: [các bộ lấy mẫu lát cắt, lấy mẫu lát cắt]
+  home: C13/07-metropolis-hastings-gibbs/06-mhgs-slice
+  prerequisites: [data-augmentation]
+  mathlib: none
+- id: peskun-order
+  term:
+    en: Peskun order
+    vi: thứ tự Peskun
+  forms:
+    en: [Peskun ordering]
+    vi: []
+  home: C13/07-metropolis-hastings-gibbs/07-mhgs-peskun
+  prerequisites: [markov-kernel, markov-chain-clt]
+  mathlib: none
 - id: strategic-game
   term:
     en: game in strategic form
@@ -10384,6 +10494,186 @@
   prerequisites: [nash-equilibrium]
   mathlib: none
 # C24 Control Theory, Chapter 4 Stabilization and pole placement
+- id: extensive-game
+  term:
+    en: extensive game
+    vi: trò chơi dạng mở rộng
+  forms:
+    en: [extensive games, game tree, game trees, extensive-form game]
+    vi: [các trò chơi dạng mở rộng, cây trò chơi]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [rooted-tree, strategic-game]
+  mathlib: none
+- id: terminal-history
+  term:
+    en: terminal history
+    vi: lịch sử kết thúc
+  forms:
+    en: [terminal histories]
+    vi: [các lịch sử kết thúc]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: perfect-information-game
+  term:
+    en: game with perfect information
+    vi: trò chơi thông tin hoàn hảo
+  forms:
+    en: [games with perfect information]
+    vi: [các trò chơi thông tin hoàn hảo]
+  home: C21/05-extensive-games/02-exgm-trees
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: subgame
+  term:
+    en: subgame
+    vi: trò chơi con
+  forms:
+    en: [subgames]
+    vi: [các trò chơi con]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [extensive-game]
+  mathlib: none
+- id: subgame-perfect-equilibrium
+  term:
+    en: subgame perfect equilibrium
+    vi: cân bằng hoàn hảo trò chơi con
+  forms:
+    en: [subgame perfect equilibria]
+    vi: [các cân bằng hoàn hảo trò chơi con]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame, nash-equilibrium]
+  mathlib: none
+- id: backward-induction
+  term:
+    en: backward induction
+    vi: quy nạp lùi
+  forms:
+    en: [method of backward induction]
+    vi: [phương pháp quy nạp lùi]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: one-shot-deviation-principle
+  term:
+    en: one-shot deviation principle
+    vi: nguyên lý lệch một bước
+  forms:
+    en: [principle of one-shot deviations]
+    vi: [nguyên lý về các độ lệch một bước]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: centipede-game
+  term:
+    en: centipede game
+    vi: trò chơi con rết
+  forms:
+    en: [centipede games]
+    vi: [các trò chơi con rết]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [backward-induction]
+  mathlib: none
+- id: ultimatum-game
+  term:
+    en: ultimatum game
+    vi: trò chơi tối hậu thư
+  forms:
+    en: [ultimatum games]
+    vi: [các trò chơi tối hậu thư]
+  home: C21/05-extensive-games/03-exgm-backward
+  prerequisites: [subgame-perfect-equilibrium]
+  mathlib: none
+- id: information-set-game
+  term:
+    en: information set of a game
+    vi: tập thông tin của trò chơi
+  forms:
+    en: [information sets of a game]
+    vi: [các tập thông tin của trò chơi]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [extensive-game, partition]
+  mathlib: none
+- id: perfect-recall
+  term:
+    en: perfect recall
+    vi: nhớ hoàn hảo
+  forms:
+    en: [player with perfect recall]
+    vi: [người chơi nhớ hoàn hảo]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [information-set-game]
+  mathlib: none
+- id: behavior-strategy
+  term:
+    en: behavior strategy
+    vi: chiến lược hành vi
+  forms:
+    en: [behavior strategies]
+    vi: [các chiến lược hành vi]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [information-set-game, mixed-extension]
+  mathlib: none
+- id: kuhn-behavior-theorem
+  term:
+    en: 'Kuhn''s theorem'
+    vi: định lý Kuhn
+  forms:
+    en: [theorem of Kuhn]
+    vi: [định lý của Kuhn]
+  home: C21/05-extensive-games/04-exgm-information
+  prerequisites: [behavior-strategy, perfect-recall]
+  mathlib: none
+- id: sequence-form
+  term:
+    en: sequence form
+    vi: dạng dãy
+  forms:
+    en: [sequence form of a game]
+    vi: [dạng dãy của trò chơi]
+  home: C21/05-extensive-games/05-exgm-sequence-form
+  prerequisites: [realization-plan, linear-program]
+  mathlib: none
+- id: realization-plan
+  term:
+    en: realization plan
+    vi: kế hoạch hiện thực hóa
+  forms:
+    en: [realization plans]
+    vi: [các kế hoạch hiện thực hóa]
+  home: C21/05-extensive-games/05-exgm-sequence-form
+  prerequisites: [behavior-strategy, perfect-recall]
+  mathlib: none
+- id: alternating-offers-bargaining
+  term:
+    en: bargaining by alternating offers
+    vi: mặc cả bằng đề nghị luân phiên
+  forms:
+    en: [game of alternating offers]
+    vi: [trò chơi đề nghị luân phiên]
+  home: C21/05-extensive-games/06-exgm-bargaining
+  prerequisites: [subgame-perfect-equilibrium, one-shot-deviation-principle]
+  mathlib: none
+- id: perfect-equilibrium
+  term:
+    en: perfect equilibrium
+    vi: cân bằng hoàn hảo
+  forms:
+    en: [perfect equilibria, trembling-hand perfect equilibrium]
+    vi: [các cân bằng hoàn hảo, cân bằng hoàn hảo bàn tay run]
+  home: C21/05-extensive-games/07-exgm-perfect
+  prerequisites: [nash-equilibrium, weakly-dominated-strategy]
+  mathlib: none
+- id: sequential-equilibrium
+  term:
+    en: sequential equilibrium
+    vi: cân bằng tuần tự
+  forms:
+    en: [sequential equilibria]
+    vi: [các cân bằng tuần tự]
+  home: C21/05-extensive-games/07-exgm-perfect
+  prerequisites: [behavior-strategy, conditional-probability, perfect-equilibrium]
+  mathlib: none
 - id: pole-placement
   term:
     en: pole placement
