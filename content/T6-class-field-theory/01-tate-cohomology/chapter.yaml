@@ -1,0 +1,5 @@
+title: Tate cohomology
+budget: 40
+concepts: [tate-cohomology, complete-resolution, normal-basis-theorem, herbrand-quotient, cohomologically-trivial-module]
+figures: [t6-tcoh-complete, t6-tcoh-shift, t6-tcoh-hexagon]
+sources: [milne2020, milne2022, sharifi2026, serre1979, brown1982, cartaneilenberg1956, tate1952, hochschildnakayama1952, noether1932, deuring1933, mathlib2026]
