@@ -1,0 +1,12 @@
+key: wilson1971
+type: article
+authors: [Robert Wilson]
+title: Computing equilibria of N-person games
+venue: SIAM Journal on Applied Mathematics
+volume: "21"
+number: "1"
+pages: 80-87
+year: 1971
+doi: 10.1137/0121011
+open: false
+note: Known to us from its abstract in the Crossref record of the DOI. The abstract says that the paper extends the algorithm of Lemke and Howson to games with N players, by finding in turn an equilibrium of related games with k players for k = 1, ..., N.
