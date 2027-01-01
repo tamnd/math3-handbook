@@ -6935,6 +6935,8 @@ symbols:
         concept: connected-matroid
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the label of Pak and Stanley of a region R of \mathcal{S}_n, as \lambda(R)'
+      - scope: D6/05-quasisymmetric-functions
+        meaning: 'the partition of the component sizes of the spanning subgraph (V, S), as \lambda(S)'
   - latex: '\Lambda(.)'
     meaning: the von Mangoldt function, log p when n is a power of a prime p and 0 otherwise
     concept: von-mangoldt-function
@@ -8681,6 +8683,8 @@ symbols:
         meaning: 'a flow, a function on the oriented edges'
       - scope: D13/13-zaslavsky-theorem
         meaning: 'the affine bijection from \mathbb{R}^{n-1} onto the hyperplane parallel to H through a point p'
+      - scope: D6/05-quasisymmetric-functions
+        meaning: 'a labeling of a finite poset, a bijection to {1, ..., p}'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -9257,6 +9261,8 @@ symbols:
         meaning: 'the set of the elements e with e in the closure of A_{>e}, as D(A)'
       - scope: D13/12-hyperplane-arrangements
         meaning: 'the module of the polynomial tuples that are compatible with each hyperplane of an arrangement, as D(\mathcal{A})'
+      - scope: D6/05-quasisymmetric-functions
+        meaning: 'the descent set of a composition alpha of n, the set of its partial sums below n, as D(alpha)'
   - latex: '\ell_p(.)'
     meaning: the profile log-likelihood of one parameter, the largest log-likelihood over the other parameters
     concept: profile-likelihood
@@ -12951,6 +12957,8 @@ symbols:
       - scope: F8
         meaning: 'the language \mathcal{L} with a constant c_a for each a in the set A, as \mathcal{L}(A)'
         concept: expansion-of-structure
+      - scope: D6/05-quasisymmetric-functions
+        meaning: 'the set of the words of the linear extensions of a labeled poset, as \mathcal{L}(P, \theta)'
   # N6 Measure, Chapter 10
   - latex: 'L^1_{\mathrm{loc}}(\mathbb{R}^n)'
     meaning: the space of locally integrable functions on \mathbb{R}^n
@@ -19162,6 +19170,9 @@ symbols:
   - latex: 'R_\alpha'
     meaning: the rotation of the circle by alpha, or the translation of the torus by the vector alpha
     volume: N16
+    local:
+      - scope: D6/05-quasisymmetric-functions
+        meaning: 'the ribbon of a composition alpha, as R_alpha'
   - latex: '\Sigma_k'
     meaning: the space of the one-sided sequences of k symbols
     volume: N16
@@ -23744,6 +23755,9 @@ symbols:
     meaning: 'the intersection product of two cycle classes on a smooth scheme'
     concept: intersection-product
     volume: G14
+    local:
+      - scope: D6/05-quasisymmetric-functions
+        meaning: 'the concatenation of two compositions alpha and beta'
   - latex: '\operatorname{td}(.)'
     meaning: 'the Todd class of a locally free sheaf \mathcal{E}, the product of x/(1 - e^{-x}) over its Chern roots x'
     concept: chern-class-chow
@@ -25956,4 +25970,44 @@ symbols:
   - latex: '\operatorname{ct}(.)'
     meaning: 'the content j - i of the cell c = (i, j) of a diagram, as ct(c)'
     concept: hook-content-formula
+    volume: D6
+  # D6 Algebraic Combinatorics, Chapter 5
+  - latex: '. \vDash .'
+    meaning: 'the relation alpha \vDash n: alpha is a composition of n'
+    concept: composition-of-integer
+    volume: D6
+  - latex: '\operatorname{QSym}'
+    meaning: 'the ring of the quasisymmetric functions'
+    concept: quasisymmetric-function
+    volume: D6
+  - latex: '\operatorname{QSym}^{.}'
+    meaning: 'the quasisymmetric functions of degree n, as \operatorname{QSym}^n'
+    concept: quasisymmetric-function
+    volume: D6
+  - latex: '\operatorname{Sh}(., .)'
+    meaning: 'the set of the shuffles of two words u and v, as \operatorname{Sh}(u, v)'
+    concept: shuffle-product
+    volume: D6
+  - latex: '\operatorname{SYT}(.)'
+    meaning: 'the set of the standard tableaux of a shape, as \operatorname{SYT}(\lambda/\mu)'
+    concept: standard-young-tableau
+    volume: D6
+  - latex: '\operatorname{std}(.)'
+    meaning: 'the standardization of a semistandard tableau U, as \operatorname{std}(U)'
+    concept: standardization
+    volume: D6
+  - latex: '\operatorname{comaj}(.)'
+    meaning: 'the sum of n - j over the descents j of a standard tableau T with n cells, as \operatorname{comaj}(T)'
+    concept: descent-of-standard-tableau
+    volume: D6
+  - latex: '. \odot .'
+    meaning: 'the near concatenation of two compositions, which merges the last part of the first with the first part of the second, as alpha \odot beta'
+    concept: ribbon-schur-function
+    volume: D6
+  - latex: 'X_{.}'
+    meaning: 'the chromatic symmetric function of a graph G, as X_G'
+    concept: chromatic-symmetric-function
+    volume: D6
+  - latex: '\operatorname{inc}(.)'
+    meaning: 'the incomparability graph of a poset P, as \operatorname{inc}(P)'
     volume: D6
