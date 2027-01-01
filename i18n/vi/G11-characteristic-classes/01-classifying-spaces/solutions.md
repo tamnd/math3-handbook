@@ -40,7 +40,7 @@ reviewed_by: ""
 
 1. Cho $A$ là một ánh xạ tuyến tính khả nghịch của $\mathbb{R}^\infty$ biến mỗi $\mathbb{R}^N$ vào một $\mathbb{R}^{N'}$ nào đó, chẳng hạn $A = 2 \, \mathrm{id}$ hoặc $A = \mathrm{od}$. Khi đó $g(L, v) = A v$ là đơn ánh trên các thớ, và ánh xạ phân loại của nó là $L \mapsto A L$.
 2. Chỉ số lớn nhất với $x_m \neq 0$ là $m = 2$. Vậy $(A_t x)_3 = t x_2 = -t$, và số này khác $0$ khi $t > 0$. Ta được $A_{1/2} x = \tfrac12 x + \tfrac12 \mathrm{od}(x) = (1, -\tfrac12, -\tfrac12, 0, \dots)$.
-3. Trên một điểm, có một phân thớ hạng $k$ sai khác đẳng cấu. Vậy $[\mathrm{pt}, \operatorname{Gr}_k]$ có một phần tử: hai điểm bất kỳ của $\operatorname{Gr}_k(\mathbb{F}^\infty)$ được nối bởi một đường đi.
+3. Sai khác đẳng cấu, trên một điểm có đúng một phân thớ hạng $k$. Vậy $[\mathrm{pt}, \operatorname{Gr}_k]$ có đúng một phần tử: hai điểm bất kỳ của $\operatorname{Gr}_k(\mathbb{F}^\infty)$ được nối bởi một đường đi.
 :::
 
 ::: answer chk:clsp-clutching

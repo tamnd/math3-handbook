@@ -73,7 +73,7 @@ theorem pullback_trivial {X B F : Type*} [TopologicalSpace X] [TopologicalSpace 
 :::
 
 ::: exercise exr:clsp-sphere-infinity {level=2}
-Đặt $S^\infty = V_1(\mathbb{R}^\infty)$, và cho $X$ là một phức CW. Hãy chứng tỏ rằng $[X, S^\infty]$ có đúng một phần tử. Từ đó suy ra rằng một ánh xạ $X \to \mathbb{R}P^\infty$ có dạng $q \circ h$ với một ánh xạ $h \colon X \to S^\infty$ nào đó là ánh xạ phân loại của một phân thớ đường tầm thường. Ở đây $q$ là ánh xạ của @prop:clsp-frames.
+Đặt $S^\infty = V_1(\mathbb{R}^\infty)$, và cho $X$ là một phức CW. Hãy chứng tỏ rằng $[X, S^\infty]$ có đúng một phần tử. Từ đó suy ra rằng nếu một ánh xạ $X \to \mathbb{R}P^\infty$ có dạng $q \circ h$ với một ánh xạ $h \colon X \to S^\infty$ nào đó, thì nó là ánh xạ phân loại của một phân thớ đường tầm thường. Ở đây $q$ là ánh xạ của @prop:clsp-frames.
 :::
 
 ::: exercise exr:clsp-tangent-sphere {level=2}
@@ -117,7 +117,7 @@ Gọi $J$ là ma trận với $J \mathbf{e}_i = \mathbf{e}_{N+1-i}$. Với một
 
 (b) Dùng @prop:covr-so3, hãy suy ra $\pi_3(SO(4)) \cong \pi_3(S^3) \times \pi_3(S^3)$.
 
-(c) Dùng phần 2 của @thm:oint-hopf-degree, hãy chứng tỏ $\pi_3(S^3) \cong \mathbb{Z}$. Chuyển từ các ánh xạ tự do sang các ánh xạ có điểm gốc như sau @lem:clsp-groups, và chứng tỏ rằng bậc có tính cộng. Vậy $\pi_3(SO(4)) \cong \mathbb{Z}^2$.
+(c) Dùng phần 2 của @thm:oint-hopf-degree, hãy chứng tỏ $\pi_3(S^3) \cong \mathbb{Z}$. Chuyển từ các ánh xạ tự do sang các ánh xạ có điểm gốc như trong nhận xét sau @lem:clsp-groups, và chứng tỏ rằng bậc có tính cộng. Vậy $\pi_3(SO(4)) \cong \mathbb{Z}^2$.
 :::
 
 ::: exercise exr:clsp-rank2-low {level=3}
