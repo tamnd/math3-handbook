@@ -60,7 +60,7 @@ Step 4. Let $(P, Q)$ be any pair with $N$ cells, and let $\Phi$ split off $(i, j
 Steps 3 and 4 show that the insertion and the repeated map $\Phi$ are inverse to each other. For $m \times n$ matrices, all top entries are at most $m$ and all bottom entries are at most $n$, and conversely.
 :::
 
-For the matrix with the rows $1\;2$ and $1\;0$, the inverse map starts with $P = 1\,1\,2 \mid 2$ and $Q = 1\,1\,1 \mid 2$. The greatest entry $2$ of $Q$ is in the cell $(2, 1)$. Reverse bumping takes $2$ out of this cell, and $2$ takes the place of the rightmost $1$ in row $1$. So the last column is $(2, 1)$, and the rest is $P = 1\,2\,2$, $Q = 1\,1\,1$. The three cells of row $1$ then give the columns $(1, 2)$, $(1, 2)$ and $(1, 1)$, in this order. Our test program checked the bijection in both directions. It took all pairs of semistandard tableaux of one shape with at most $5$ cells and entries at most $3$. It also took $3000$ random matrices of size at most $4 \times 4$.
+For the matrix with the rows $1\;2$ and $1\;0$, the inverse map starts with $P = 1\,1\,2 \mid 2$ and $Q = 1\,1\,1 \mid 2$. The greatest entry $2$ of $Q$ is in the cell $(2, 1)$. Reverse bumping takes $2$ out of this cell, and $2$ takes the place of the rightmost $1$ in row $1$. So the last column is $(2, 1)$, and the rest is $P = 1\,2\,2$, $Q = 1\,1\,1$. The three cells of row $1$ then give the columns $(1, 2)$, $(1, 2)$ and $(1, 1)$, in this order. Our test program checked the bijection in both directions. It took all pairs of semistandard tableaux of one shape with at most $5$ cells and entries at most $3$. It also took $1500$ random matrices of size at most $4 \times 4$ with entries at most $3$.
 
 ## The Cauchy identity by counting
 
