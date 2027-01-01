@@ -10,7 +10,7 @@ Mô hình SIR cho thời gian mắc bệnh một phân phối mũ. Ít bệnh c�
 
 ## Sự lây nhiễm theo tuổi lây nhiễm
 
-Kermack và McKendrick viết mô hình năm 1927 của họ cho mọi phân phối [@kermack1927]. Ta gọi thời gian kể từ lúc một người bị nhiễm là tuổi lây nhiễm của người đó. Gọi $A(\tau)$ là tốc độ trung bình mà một người bị nhiễm cách đây $\tau$ đơn vị thời gian lây nhiễm cho người khác trong một quần thể gồm những người dễ nhiễm. Giá trị trung bình này tính cả xác suất người đó đã hồi phục. Gọi $q(t) = -s'(t)$ là tốc độ mới mắc, tức là tỉ phần của quần thể bị nhiễm trong một đơn vị thời gian. Những người bị nhiễm trước thời điểm $0$ thêm vào một lực lây nhiễm đã biết $\Lambda_0(t)$.
+Kermack và McKendrick viết mô hình năm 1927 của họ cho mọi phân phối [@kermack1927]. Ta gọi thời gian kể từ lúc một người bị nhiễm là tuổi lây nhiễm của người đó. Xét một người đã bị nhiễm cách đây $\tau$ đơn vị thời gian, trong một quần thể gồm những người dễ nhiễm. Gọi $A(\tau)$ là tốc độ trung bình mà người đó lây cho người khác. Giá trị trung bình này tính cả xác suất người đó đã hồi phục. Gọi $q(t) = -s'(t)$ là tốc độ mới mắc, tức là tỉ phần của quần thể bị nhiễm trong một đơn vị thời gian. Những người bị nhiễm trước thời điểm $0$ thêm vào một lực lây nhiễm đã biết $\Lambda_0(t)$.
 
 ::: definition def:sirm-age-of-infection (Mô hình theo tuổi lây nhiễm) {lean="none: mô hình là một phương trình vi tích phân, phương trình này chưa có dạng Lean trong bộ sách này"}
 Cho $A : [0, \infty) \to [0, \infty)$ bị chặn và đo được với $R_0 = \int_0^\infty A < \infty$. Cho $\Lambda_0 : [0, \infty) \to [0, \infty)$ liên tục, bị chặn và khả tích, và cho $s_0 \in (0, 1]$. **Mô hình theo tuổi lây nhiễm** là bài toán
@@ -58,7 +58,7 @@ Tích phân cuối cùng nhiều nhất bằng $\lVert A \rVert_\infty (\int_0^h
 *Các nghiệm.* Đặt $c_0 = \int_0^\infty \Lambda_0$ và $g(x) = \ln(s_0/x) - R_0(s_0 - x) - c_0$ trên $(0, s_0]$. Hàm này lồi ngặt, và $g(s_0) = -c_0$. Nếu $c_0 > 0$, thì $s_\infty \ne s_0$, và phần 4 của chứng minh @thm:sirm-final-size, với $g$ thay cho $f$, cho các khẳng định. Nếu $c_0 = 0$, hàm liên tục $\Lambda_0 \ge 0$ bằng $0$. Khi đó $u = s_0$ là một điểm bất động của $\mathcal T$, nên $s = s_0$. Lúc này $g(s_0) = 0$ và $g'(s_0) = R_0 - 1/s_0$. Nếu $R_0 s_0 > 1$, thì $g < 0$ trên một khoảng ở bên trái $s_0$, và $g(x) \to +\infty$ khi $x \to 0$, nên $g$ có một nghiệm trong $(0, s_0)$. Nếu $R_0 s_0 \le 1$, thì $g' < 0$ trên $(0, s_0)$ và $g > 0$ ở đó.
 :::
 
-Vậy $s$ là duy nhất trong các hàm liên tục, và nó thuộc lớp $C^1$ mặc dù $A$ không nhất thiết liên tục. Hệ thức cuối cùng @eq:sirm-kermack-final chỉ chứa $A$ qua $R_0 = \int A$. Miller đi tới cùng kết luận cho một lớp rộng các mô hình: quy mô cuối cùng phụ thuộc vào xác suất lây truyền, không phụ thuộc vào nhịp thời gian của nó [@miller2012]. Với mô hình SIR, @eq:sirm-kermack-final với $\int \Lambda_0 = R_0 i_0$ là @eq:sirm-final-relation. Với một lần lây nhiễm ban đầu nhỏ, chứng minh của @prop:sirm-final-equation lại áp dụng được, và cho @eq:sirm-final-size.
+Vậy $s$ là duy nhất trong các hàm liên tục, và nó thuộc lớp $C^1$ mặc dù $A$ không nhất thiết liên tục. Hệ thức cuối cùng @eq:sirm-kermack-final chỉ chứa $A$ qua $R_0 = \int A$. Miller đi tới cùng kết luận cho một lớp rộng các mô hình: quy mô cuối cùng phụ thuộc vào xác suất truyền bệnh, không phụ thuộc vào nhịp thời gian của nó [@miller2012]. Với mô hình SIR, @eq:sirm-kermack-final với $\int \Lambda_0 = R_0 i_0$ là @eq:sirm-final-relation. Với một lần lây nhiễm ban đầu nhỏ, chứng minh của @prop:sirm-final-equation lại áp dụng được, và cho @eq:sirm-final-size.
 
 ::: example ex:sirm-three-laws (Ba phân phối, một quy mô cuối cùng)
 Lấy $R_0 = 2$ và ba nhân với đơn vị thời gian là một ngày. Thứ nhất, mô hình SIR với thời gian mắc bệnh trung bình 7 ngày, $A(\tau) = \frac27 e^{-\tau/7}$. Thứ hai, một bệnh kéo dài đúng 7 ngày, $A = \frac27$ trên $[0, 7)$ và bằng $0$ sau đó. Thứ ba, $A(\tau) = \frac{8}{49} \tau e^{-2\tau/7}$, mà @sec:sirm-growth-rate gọi là một phân phối gamma với tham số hình dạng 2 cho thời gian giữa hai ca. Cho tỉ phần $i_0 = 10^{-4}$ bị nhiễm tại thời điểm $0$, nên $\Lambda_0 = i_0 A$ và $s_0 = 1 - i_0$. Theo @eq:sirm-kermack-final, $s_\infty = 0.20315$ cho cả ba, tức là giá trị của @sec:sirm-opening. Ngày mà một nửa quần thể đã nhiễm thì khác nhau. Ngày này đến từ một nghiệm số của @eq:sirm-kermack-integral:
@@ -69,7 +69,7 @@ Lấy $R_0 = 2$ và ba nhân với đơn vị thời gian là một ngày. Thứ
 | $s_\infty$ | 0.20315 | 0.20315 | 0.20315 |
 :::
 
-Chương trình giải @eq:sirm-kermack-integral trên một lưới. Giá trị mới $s(t)$ có mặt ở cả hai vế, với trọng số $h A(0)/2$, nên mỗi bước thực hiện bốn bước của một phép lặp điểm bất động. Phép thử `TestThreeLaws` của phần ví dụ so sánh giá trị cuối cùng cho ba nhân với `FinalSize`.
+Chương trình giải @eq:sirm-kermack-integral trên một lưới. Giá trị mới $s(t)$ có mặt ở cả hai vế, với trọng số $h A(0)/2$, nên mỗi bước thực hiện bốn bước của một phép lặp điểm bất động. Phép thử `TestThreeLaws` so sánh giá trị cuối cùng cho ba nhân với `FinalSize`.
 
 ```go file=examples/C23/sir/sir.go region=kermack
 // Kermack solves s(t) = s0 exp(-Phi0(t) - int_0^t a(t - u) (s0 - s(u)) du) on the grid t = k h
@@ -92,8 +92,8 @@ func Kermack(a, lam0 func(float64) float64, s0, h float64, n int) []float64 {
 }
 ```
 
-::: pitfall pit:sirm-no-seed (Một nghiệm mà lời giải không đi tới)
-Nếu $\Lambda_0 = 0$ và $R_0 s_0 > 1$, @eq:sirm-kermack-final có một nghiệm dưới $1/R_0$, nhưng lời giải vẫn ở tại $s_0$: không có lần lây nhiễm ban đầu thì không có dịch bệnh. Nghiệm dưới $1/R_0$ là giới hạn của các giá trị cuối cùng khi lần lây nhiễm ban đầu dần tới $0$, không phải giá trị cuối cùng của mô hình không có lây nhiễm.
+::: pitfall pit:sirm-no-seed (Một nghiệm mà mô hình không đi tới)
+Nếu $\Lambda_0 = 0$ và $R_0 s_0 > 1$, @eq:sirm-kermack-final có một nghiệm dưới $1/R_0$, nhưng $s$ vẫn ở tại $s_0$: không có lần lây nhiễm ban đầu thì không có dịch bệnh. Nghiệm dưới $1/R_0$ là giới hạn của các giá trị cuối cùng khi lần lây nhiễm ban đầu dần tới $0$, không phải giá trị cuối cùng của mô hình không có lây nhiễm.
 :::
 
 ::: check chk:sirm-kermack-mckendrick

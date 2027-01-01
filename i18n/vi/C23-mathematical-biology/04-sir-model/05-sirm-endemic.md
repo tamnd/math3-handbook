@@ -6,13 +6,13 @@ translator: agent
 reviewed_by: ""
 ---
 
-Trong mô hình SIR, những người dễ nhiễm cạn dần, và bệnh tắt. Sự sinh đem lại những người dễ nhiễm mới. Khi đó một bệnh có thể ở lại mãi không, và ở mức nào?
+Trong mô hình SIR, những người dễ nhiễm cạn dần, và bệnh biến mất. Sự sinh đem lại những người dễ nhiễm mới. Khi đó một bệnh có thể ở lại mãi không, và ở mức nào?
 
 ## Mô hình có sự sinh
 
 Giả sử người ta sinh ra với tốc độ $\mu$ và chết với tốc độ $\mu$, nên quần thể giữ không đổi, và mọi trẻ sơ sinh đều dễ nhiễm. Với các tỉ phần $S$ và $I$, mô hình là
 $$ S' = \mu - \beta S I - \mu S , \qquad I' = \beta S I - (\gamma + \mu) I , \qquad R_0 = \frac{\beta}{\gamma + \mu} . $$ {#eq:sirm-endemic}
-Một người đang nhiễm vẫn ở trạng thái đang nhiễm trong một thời gian trung bình $1/(\gamma + \mu)$ và lây nhiễm cho người khác với tốc độ $\beta$, nên $R_0$ lại là số ca trung bình sinh ra từ một ca. Tỉ phần đã loại khỏi quá trình lây là $1 - S - I$. Mô hình sống trên tam giác $D = \{ (S, I) : S \ge 0, I \ge 0, S + I \le 1 \}$. Điểm $(1, 0)$ là một điểm cân bằng không có lây nhiễm. Nếu $R_0 > 1$, có một điểm cân bằng thứ hai,
+Một người đang nhiễm vẫn ở trạng thái đang nhiễm trong một thời gian trung bình $1/(\gamma + \mu)$ và lây nhiễm cho người khác với tốc độ $\beta$, nên $R_0$ lại là số ca trung bình sinh ra từ một ca. Tỉ phần đã loại khỏi quá trình lây là $1 - S - I$. Mô hình được xét trên tam giác $D = \{ (S, I) : S \ge 0, I \ge 0, S + I \le 1 \}$. Điểm $(1, 0)$ là một điểm cân bằng không có lây nhiễm. Nếu $R_0 > 1$, có một điểm cân bằng thứ hai,
 $$ S^* = \frac{1}{R_0} , \qquad I^* = \frac{\mu (R_0 - 1)}{\beta} , $$ {#eq:sirm-endemic-point}
 đó là **điểm cân bằng lưu hành**. Nó nằm trong $D$, vì $I^* = \frac{\mu}{\gamma + \mu} (1 - S^*) < 1 - S^*$.
 
@@ -55,9 +55,9 @@ $$ J = \begin{pmatrix} -\beta I^* - \mu & -\beta S^* \\ \beta I^* & \beta S^* - 
 Vết là $-\mu R_0$ và định thức là $\mu(\gamma + \mu)(R_0 - 1)$. Các trị riêng là $-\mu R_0/2 \pm \sqrt{\mu^2 R_0^2/4 - \mu(\gamma + \mu)(R_0 - 1)}$, tức là $-\mu R_0/2 \pm i\omega$. Các nghiệm thực của $\mathbf{y}' = J \mathbf{y}$ là $e^{-\mu R_0 t/2}(\mathbf{a} \cos \omega t + \mathbf{b} \sin \omega t)$ với các vectơ hằng $\mathbf{a}$, $\mathbf{b}$. Cuối cùng $\omega^2 / (\mu(\gamma + \mu)(R_0 - 1)) = 1 - \mu R_0^2 / (4(\gamma + \mu)(R_0 - 1))$, và giá trị này dần tới $1$ khi $\mu \to 0$.
 :::
 
-Mệnh đề là một phát biểu về hệ tuyến tính. Theo @thm:lzn-attracting, các nghiệm của @eq:sirm-endemic gần $(S^*, I^*)$ tiến tới điểm đó ít nhất nhanh như $e^{-\nu t}$, với mỗi $\nu < \mu R_0 / 2$.
+Mệnh đề là một phát biểu về hệ tuyến tính. Theo @thm:lzn-attracting, các nghiệm của @eq:sirm-endemic gần $(S^*, I^*)$ tiến tới điểm đó nhanh ít nhất bằng $e^{-\nu t}$, với mỗi $\nu < \mu R_0 / 2$.
 
-::: example ex:sirm-measles (Các số cỡ của bệnh sởi)
+::: example ex:sirm-measles (Các số có cỡ như ở bệnh sởi)
 Hethcote cho các số này. Thời gian lây nhiễm trung bình của bệnh sởi là khoảng một tuần, và tuổi thọ trung bình ở Hoa Kỳ là khoảng 75 năm [@hethcote2000, pages 603 and 608]. Các ước lượng của $R_0$ cho bệnh sởi là khoảng 16 [@hethcote2000, page 612]. Lấy $\gamma = 1/7$ và $\mu = 1/(75 \cdot 365)$ mỗi ngày, và $R_0 = 16$. Khi đó $S^* = 1/16$, và $\omega^2 = 7.830 \cdot 10^{-5} - 8.5 \cdot 10^{-8}$ trên ngày bình phương. Chu kỳ là $T = 710.5$ ngày, tức là $1.95$ năm, và $T_0$ cho $1.945$ năm. Các dao động co lại còn một nửa trong $2 \ln 2 / (\mu R_0)$, tức là $6.5$ năm. Vậy mô hình cho các dao động khoảng hai năm, tắt dần trong vài thập kỷ. Nó không giải thích các dao động kéo dài.
 :::
 

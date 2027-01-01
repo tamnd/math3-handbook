@@ -99,7 +99,7 @@ So the epidemic avoids the root $x = \sigma$ when $R_0 \sigma > 1$ for a reason 
 
 ## The overshoot
 
-@fig:sirm-final shows the root $z$ of @eq:sirm-final-size against $R_0$. The infections stop growing when $s$ reaches $1/R_0$, so when the fraction $1 - 1/R_0$ was infected. The difference $z - (1 - 1/R_0)$ is the **epidemic overshoot**. It is the fraction infected after the peak, in the limit $i_0 \to 0$.
+@fig:sirm-final shows the root $z$ of @eq:sirm-final-size against $R_0$. The number of infected people stops growing when $s$ reaches $1/R_0$, so when the fraction $1 - 1/R_0$ was infected. The difference $z - (1 - 1/R_0)$ is the **epidemic overshoot**. It is the fraction infected after the peak, in the limit $i_0 \to 0$.
 
 | $R_0$ | 1.2 | 1.5 | 2 | 2.5 | 3 | 4 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -114,7 +114,7 @@ The final size $z$, the root of $1 - z = e^{-R_0 z}$ in $(0, 1)$, against $R_0$.
 The overshoot tells something about interventions. Suppose that a measure lowers $\beta$ for some weeks and then ends while many people are still susceptible. After it ends, the model again runs with the old $R_0$, from a new start. If $R_0 s > 1$ at that time, a second wave follows. An intervention reduces the final size most when it makes $s$ end near $1/R_0$ with few people ill. @exr:sirm-lockdown computes this for the town.
 
 ::: pitfall pit:sirm-zero-root (The root $z = 0$)
-For $\sigma = 1$, @eq:sirm-final-relation and @eq:sirm-final-size always have the root $z = 0$. A program that solves them by a method such as Newton's from a poor start can return it. The iteration of `FinalSize` starts at $x = 0$, below the right root, and the iteration $z \mapsto 1 - e^{-R_0 z}$ from $z = 1$ also avoids it.
+The equation @eq:sirm-final-size always has the root $z = 0$. Likewise, @eq:sirm-final-relation has a second root $x > s_0$. If $R_0 > 1$ and $s_0 + i_0 = 1$, it tends to $1$ as $i_0 \to 0$. A program that solves these equations by a method such as Newton's from a poor start can return the wrong root. The iteration of `FinalSize` starts at $x = 0$, below the right root, and the iteration $z \mapsto 1 - e^{-R_0 z}$ from $z = 1$ also avoids the root $0$.
 :::
 
 ::: check chk:sirm-final-size

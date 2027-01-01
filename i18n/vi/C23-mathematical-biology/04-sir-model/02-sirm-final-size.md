@@ -1,7 +1,7 @@
 ---
 title: Mô hình và quy mô cuối cùng của nó
 source: content/C23-mathematical-biology/04-sir-model/02-sirm-final-size.md
-source_hash: "aec38433"
+source_hash: "8536a212"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong thị trấn của @sec:sirm-opening, số $R_0 = 2$ và điểm xuất ph
 
 ## Mô hình
 
-[[sir-model|Mô hình SIR]] @eq:lzn-sir của N4 chia một quần thể đóng thành những người dễ nhiễm, những người đang nhiễm và những người đã loại khỏi quá trình lây. Ta viết $s$, $i$ và $r$ cho các tỉ phần của họ, với $s + i + r = 1$. Mô hình dựa trên ba giả thiết. Trong thời gian dịch bệnh không có sinh, không có chết vì các nguyên nhân khác, và không có đi lại. Mọi người trộn lẫn đều, nên một người đang nhiễm gặp một người dễ nhiễm với tốc độ tỉ lệ với $s$, và các ca lây nhiễm mới xảy ra với tốc độ $\beta s i$. Một người đang nhiễm có khả năng lây nhiễm ngay lập tức và rời lớp $i$ với tốc độ $\gamma$. Vậy thời gian mắc bệnh có phân phối mũ với trung bình $1/\gamma$. Do đó
+[[sir-model|Mô hình SIR]] @eq:lzn-sir của N4 chia một quần thể đóng thành những người dễ nhiễm, những người đang nhiễm và những người đã loại khỏi quá trình lây. Ta viết $s$, $i$ và $r$ cho các tỉ phần của họ, với $s + i + r = 1$. Mô hình dựa trên ba giả thiết. Trong thời gian dịch bệnh không có sinh, không có chết vì các nguyên nhân khác, và không có đi lại. Mọi người trộn lẫn đồng đều, nên một người đang nhiễm gặp một người dễ nhiễm với tốc độ tỉ lệ với $s$, và các ca lây nhiễm mới xảy ra với tốc độ $\beta s i$. Một người đang nhiễm có khả năng lây nhiễm ngay lập tức và rời lớp $i$ với tốc độ $\gamma$. Vậy thời gian mắc bệnh có phân phối mũ với trung bình $1/\gamma$. Do đó
 $$ s' = -\beta s i , \qquad i' = \beta s i - \gamma i , \qquad r' = \gamma i , \qquad R_0 = \frac{\beta}{\gamma} . $$ {#eq:sirm-sir}
 Trong một quần thể gồm những người dễ nhiễm, một người đang nhiễm lây cho người khác với tốc độ $\beta$ trong một thời gian trung bình $1/\gamma$. Vậy $R_0$ là số người trung bình mà người đó lây nhiễm. @ex:lzn-sir đã tìm tích phân đầu $s + i - \rho \ln s$ với $\rho = 1/R_0$, cùng đỉnh và giá trị cuối cùng với một điểm xuất phát. Định lý dưới đây cho các sự kiện này với mọi điểm xuất phát.
 
@@ -52,7 +52,7 @@ Các quỹ đạo của @eq:sirm-sir với $R_0 = 2.5$ trong tam giác $s, i \ge
 
 Với thị trấn, $s_0 = 0.9999$, $i_0 = 0.0001$ và $R_0 = 2$. Khi đó @eq:sirm-peak cho $i_{\max} = 1 - (1 + \ln 1.9998)/2 = 0.15348$, tức là 1 535 người của @sec:sirm-opening. Nghiệm của @eq:sirm-final-relation là $s_\infty = 0.20315$.
 
-Chương trình dưới đây tìm $s_\infty$ bằng một phép lặp không thể đi tới nghiệm sai. Đặt $\varphi(x) = s_0 \exp(-R_0 (s_0 + i_0 - x))$. Khi đó $\varphi$ tăng, $\varphi(s_\infty) = s_\infty$, và $\varphi(x) > x$ đúng ở những nơi $f(x) > 0$, tức là trên $(0, s_\infty)$. Vậy các phần tử lặp của $\varphi$ từ $x = 0$ tăng, nằm dưới $s_\infty$, và dần tới một điểm bất động. Điểm bất động duy nhất trong $[0, s_\infty]$ là $s_\infty$.
+Chương trình dưới đây tìm $s_\infty$ bằng một phép lặp không thể đi tới nghiệm sai. Đặt $\varphi(x) = s_0 \exp(-R_0 (s_0 + i_0 - x))$. Khi đó $\varphi$ tăng, $\varphi(s_\infty) = s_\infty$, và $\varphi(x) > x$ khi và chỉ khi $f(x) > 0$, tức là khi và chỉ khi $x \in (0, s_\infty)$. Vậy các phần tử lặp của $\varphi$ từ $x = 0$ tăng, nằm dưới $s_\infty$, và dần tới một điểm bất động. Điểm bất động duy nhất trong $[0, s_\infty]$ là $s_\infty$.
 
 ```go file=examples/C23/sir/sir.go region=finalsize
 // FinalSize returns the limit s_inf of the SIR model with R0 = beta/gamma and the start
@@ -103,7 +103,7 @@ Vậy khi $R_0 \sigma > 1$, dịch bệnh tránh nghiệm $x = \sigma$ vì một
 
 ## Sự vượt ngưỡng
 
-@fig:sirm-final cho thấy nghiệm $z$ của @eq:sirm-final-size theo $R_0$. Số ca lây nhiễm ngừng tăng khi $s$ đạt tới $1/R_0$, tức là khi tỉ phần $1 - 1/R_0$ đã bị nhiễm. Hiệu $z - (1 - 1/R_0)$ là **sự vượt ngưỡng của dịch bệnh**. Đó là tỉ phần bị nhiễm sau đỉnh, trong giới hạn $i_0 \to 0$.
+@fig:sirm-final cho thấy nghiệm $z$ của @eq:sirm-final-size theo $R_0$. Số người đang nhiễm ngừng tăng khi $s$ đạt tới $1/R_0$, tức là khi tỉ phần $1 - 1/R_0$ đã bị nhiễm. Hiệu $z - (1 - 1/R_0)$ là **sự vượt ngưỡng của dịch bệnh**. Đó là tỉ phần bị nhiễm sau đỉnh, trong giới hạn $i_0 \to 0$.
 
 | $R_0$ | 1.2 | 1.5 | 2 | 2.5 | 3 | 4 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ Quy mô cuối cùng $z$, nghiệm của $1 - z = e^{-R_0 z}$ trong $(0, 1)$, th
 Sự vượt ngưỡng cho ta biết một điều về các can thiệp. Giả sử một biện pháp làm giảm $\beta$ trong một số tuần rồi chấm dứt trong khi nhiều người vẫn còn dễ nhiễm. Sau khi nó chấm dứt, mô hình lại chạy với $R_0$ cũ, từ một điểm xuất phát mới. Nếu lúc đó $R_0 s > 1$, một làn sóng thứ hai sẽ theo sau. Một can thiệp làm giảm quy mô cuối cùng nhiều nhất khi nó làm cho $s$ kết thúc gần $1/R_0$ với ít người đang ốm. @exr:sirm-lockdown tính điều này cho thị trấn.
 
 ::: pitfall pit:sirm-zero-root (Nghiệm $z = 0$)
-Với $\sigma = 1$, @eq:sirm-final-relation và @eq:sirm-final-size luôn có nghiệm $z = 0$. Một chương trình giải chúng bằng một phương pháp như phương pháp Newton từ một điểm xuất phát kém có thể trả về nghiệm này. Phép lặp của `FinalSize` bắt đầu tại $x = 0$, ở dưới nghiệm đúng, và phép lặp $z \mapsto 1 - e^{-R_0 z}$ từ $z = 1$ cũng tránh được nó.
+Phương trình @eq:sirm-final-size luôn có nghiệm $z = 0$. Tương tự, @eq:sirm-final-relation có một nghiệm thứ hai $x > s_0$. Nếu $R_0 > 1$ và $s_0 + i_0 = 1$, nghiệm này dần tới $1$ khi $i_0 \to 0$. Một chương trình giải các phương trình này bằng một phương pháp như phương pháp Newton từ một điểm xuất phát kém có thể trả về nghiệm sai. Phép lặp của `FinalSize` bắt đầu tại $x = 0$, ở dưới nghiệm cần tìm, và phép lặp $z \mapsto 1 - e^{-R_0 z}$ từ $z = 1$ cũng tránh được nghiệm $0$.
 :::
 
 ::: check chk:sirm-final-size

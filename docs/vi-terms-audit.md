@@ -8614,6 +8614,8 @@ Terms that the plan homes, by chapter:
 | 3 | spectral abscissa; Metzler matrix; force of selection; stochastic growth rate; seed bank; dormancy of seeds | hoành độ phổ; ma trận Metzler; lực chọn lọc; tốc độ tăng trưởng ngẫu nhiên; ngân hàng hạt; sự ngủ nghỉ của hạt |
 | 4 | final size equation; herd immunity threshold; generation interval; age-of-infection model | phương trình quy mô cuối cùng; ngưỡng miễn dịch cộng đồng; khoảng thế hệ; mô hình theo tuổi lây nhiễm |
 | 4 | endemic equilibrium; next-generation matrix; epidemic overshoot | điểm cân bằng lưu hành; ma trận thế hệ kế tiếp; sự vượt ngưỡng của dịch bệnh |
+| 4 | force of infection; the force added up over the time; incidence; coverage; efficacy; supersolution | lực lây nhiễm; lực lây nhiễm cộng dồn theo thời gian; tốc độ mới mắc; độ bao phủ tiêm chủng; hiệu lực; nghiệm trên, written "nếu $y$ là một nghiệm trên thì", since "mọi nghiệm trên $y$" reads as "on $y$" |
+| 4 | active and careful people; exposure; infection fatality ratio; disease-induced herd immunity level | người năng động và người thận trọng; mức phơi nhiễm; tỉ lệ tử vong trên số người nhiễm; mức miễn dịch cộng đồng do dịch bệnh tạo ra |
 | 5 | Sellke construction; standard stochastic epidemic; major outbreak; threshold theorem for epidemics | cách dựng Sellke; mô hình dịch bệnh ngẫu nhiên chuẩn; đợt bùng phát lớn; định lý ngưỡng cho dịch bệnh |
 | 5 | density-dependent Markov chain; SIS model; critical community size | xích Markov phụ thuộc mật độ; mô hình SIS; cỡ cộng đồng tới hạn |
 | 6 | friendship paradox; transmissibility along an edge; SIR model on a network | nghịch lý tình bạn; xác suất truyền bệnh qua một cạnh; mô hình SIR trên mạng |

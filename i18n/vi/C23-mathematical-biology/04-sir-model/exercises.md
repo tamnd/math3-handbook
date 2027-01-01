@@ -23,7 +23,7 @@ Một vắc-xin bảo vệ hoàn toàn bốn trong năm người được tiêm 
 :::
 
 ::: exercise exr:sirm-two-groups-ngm {level=1}
-Hai nhóm có các tốc độ $\beta_{11} = 0.4$, $\beta_{12} = \beta_{21} = 0.1$ và $\beta_{22} = 0.2$ mỗi ngày trong @eq:sirm-groups, và $\gamma_1 = \gamma_2 = 0.2$ mỗi ngày, và các nhóm có quy mô bằng nhau. Tìm $K$, cho biết $K_{12}$ đếm cái gì, và tìm $R_0 = \rho(K)$.
+Hai nhóm có các tốc độ $\beta_{11} = 0.4$, $\beta_{12} = \beta_{21} = 0.1$ và $\beta_{22} = 0.2$ mỗi ngày trong @eq:sirm-groups, và $\gamma_1 = \gamma_2 = 0.2$ mỗi ngày, và các nhóm có cỡ bằng nhau. Tìm $K$, cho biết $K_{12}$ đếm cái gì, và tìm $R_0 = \rho(K)$.
 :::
 
 ::: exercise exr:sirm-large-r0 {level=2}
@@ -43,7 +43,7 @@ Giả sử một nghiệm với $s, e, i > 0$ tồn tại với mọi $t \ge 0$,
 ::: exercise exr:sirm-latent {level=2}
 Trong mô hình SEIR của @exr:sirm-seir, một người ở giai đoạn tiềm ẩn trong một thời gian có phân phối mũ với tốc độ $\kappa$, rồi có khả năng lây nhiễm trong một thời gian có phân phối mũ với tốc độ $\gamma$.
 
-1. Chứng minh rằng $A(\tau) = \beta \int_0^\tau \kappa e^{-\kappa u} e^{-\gamma(\tau - u)} \, du$, và @eq:sirm-wallinga cho $R_0 = (1 + r/\kappa)(1 + r/\gamma)$.
+1. Chứng minh rằng $A(\tau) = \beta \int_0^\tau \kappa e^{-\kappa u} e^{-\gamma(\tau - u)} \, du$, và rằng @eq:sirm-wallinga cho $R_0 = (1 + r/\kappa)(1 + r/\gamma)$.
 2. Kiểm tra rằng khi đó $r$ là trị riêng dương của hệ tuyến tính cho $(e, i)$ tại $s = 1$.
 3. Tìm $R_0$ với $r = 0.1$ mỗi ngày, $1/\kappa = 3$ ngày và $1/\gamma = 4$ ngày, và so sánh nó với mô hình SIR với $1/\gamma = 7$ ngày.
 :::
@@ -83,9 +83,9 @@ Vậy phần 2 và phần 3 của @thm:sirm-next-generation đúng mà không c�
 ::: exercise exr:sirm-activity {level=3}
 Cho một quần thể có $n$ nhóm với các tỉ phần $\pi_i > 0$ và các mức hoạt động $a_i > 0$, với $\sum_i \pi_i a_i = 1$. Gọi $X$ là mức hoạt động của một người được chọn ngẫu nhiên. Một người của nhóm $i$ có các tiếp xúc với tốc độ $c a_i$, và mỗi tiếp xúc là với một người của nhóm $j$ với xác suất $\pi_j a_j$. Một tiếp xúc giữa một người dễ nhiễm và một người đang nhiễm truyền bệnh với xác suất $q$. Những người đang nhiễm hồi phục với tốc độ $\gamma$, và $\beta = c q$.
 
-1. Chứng minh rằng các tỉ phần là nghiệm của @eq:sirm-groups với $\beta_{ij} = \beta a_i a_j \pi_j$, và $R_0 = \rho(K) = (\beta/\gamma) \, \mathbb{E} X^2$.
+1. Chứng minh rằng các tỉ phần là nghiệm của @eq:sirm-groups với $\beta_{ij} = \beta a_i a_j \pi_j$, và rằng $R_0 = \rho(K) = (\beta/\gamma) \, \mathbb{E} X^2$.
 2. Chứng minh rằng các quy mô cuối cùng là $z_i = 1 - e^{-a_i \theta}$, trong đó $\theta > 0$ là nghiệm của phương trình duy nhất $\theta = (\beta/\gamma) \sum_j \pi_j a_j z_j$.
-3. Hai nhóm có quy mô bằng nhau có các mức hoạt động $1/2$ và $3/2$. Tìm $R_0$ theo $\beta/\gamma$.
+3. Hai nhóm có cỡ bằng nhau có các mức hoạt động $1/2$ và $3/2$. Tìm $R_0$ theo $\beta/\gamma$.
 :::
 
 ::: exercise exr:sirm-two-group-bounds {level=3}
@@ -101,9 +101,9 @@ Trong mô hình lưu hành địa phương @eq:sirm-endemic với $R_0 > 1$, g�
 :::
 
 ::: exercise exr:sirm-bbt {level=4}
-Bài tập này theo định nghĩa của Britton, Ball và Trapman về mức miễn dịch cộng đồng do dịch bệnh tạo ra $h_D$, với hai nhóm thay cho ba nhóm của họ [@brittonballtrapman2020]. Lấy các nhóm của phần 3 của @exr:sirm-activity, với $R_0 = 2.5$. Các biện pháp nhân $K$ với $\alpha \in (0, 1)$ trong dịch bệnh thứ nhất, và chúng chấm dứt cùng với nó.
+Bài tập này theo định nghĩa của Britton, Ball và Trapman về mức miễn dịch cộng đồng do dịch bệnh tạo ra, ký hiệu $h_D$, với hai nhóm thay cho ba nhóm của họ [@brittonballtrapman2020]. Lấy các nhóm của phần 3 của @exr:sirm-activity, với $R_0 = 2.5$. Các biện pháp nhân $K$ với $\alpha \in (0, 1)$ trong dịch bệnh thứ nhất, và chúng chấm dứt cùng với nó.
 
-1. Chứng minh rằng sau một dịch bệnh thứ nhất với các quy mô cuối cùng $z_i$, ma trận thế hệ kế tiếp của phần còn lại là $K_{ij}(1 - z_i)$, và nó có bán kính phổ $(\beta/\gamma) \sum_i \pi_i a_i^2 (1 - z_i)$.
+1. Chứng minh rằng sau một dịch bệnh thứ nhất với các quy mô cuối cùng $z_i$, ma trận thế hệ kế tiếp của phần còn lại là $K_{ij}(1 - z_i)$, và rằng nó có bán kính phổ $(\beta/\gamma) \sum_i \pi_i a_i^2 (1 - z_i)$.
 2. Chứng minh rằng $h_D = 1 - \frac12 (y + y^3)$, trong đó $y = e^{-\theta/2}$ là nghiệm trong $(0, 1)$ của $y + 9 y^3 = 4$.
 3. Tìm $y$, $h_D$ và $\alpha$, và so sánh $h_D$ với $1 - 1/R_0$ và với hàng của các mức hoạt động trong bảng của @sec:sirm-heterogeneity.
 :::

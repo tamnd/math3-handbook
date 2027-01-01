@@ -12,21 +12,21 @@ Một thị trấn có những người năng động và những người thậ
 
 Giả sử quần thể gồm $n$ nhóm, và gọi $s_i$ và $i_i$ là các tỉ phần dễ nhiễm và đang nhiễm của nhóm $i$. Một người dễ nhiễm của nhóm $i$ bị nhiễm với tốc độ $\sum_j \beta_{ij} i_j$, và một người đang nhiễm của nhóm $j$ hồi phục với tốc độ $\gamma_j$:
 $$ s_i' = -s_i \sum_{j=1}^n \beta_{ij} i_j , \qquad i_i' = s_i \sum_{j=1}^n \beta_{ij} i_j - \gamma_i i_i . $$ {#eq:sirm-groups}
-Ở đây $\beta_{ij} \ge 0$ chứa các tiếp xúc giữa hai nhóm và quy mô của nhóm $j$. Gần $s = (1, \dots, 1)$, các tỉ phần đang nhiễm là nghiệm của $i' = (F - V) i$ với $F = (\beta_{ij})$ và $V = \operatorname{diag}(\gamma_1, \dots, \gamma_n)$. Vậy ma trận thế hệ kế tiếp của @def:sirm-next-generation là
+Ở đây $\beta_{ij} \ge 0$ chứa các tiếp xúc giữa hai nhóm và cỡ của nhóm $j$. Gần $s = (1, \dots, 1)$, các tỉ phần đang nhiễm là nghiệm của $i' = (F - V) i$ với $F = (\beta_{ij})$ và $V = \operatorname{diag}(\gamma_1, \dots, \gamma_n)$. Vậy ma trận thế hệ kế tiếp của @def:sirm-next-generation là
 $$ K = F V^{-1} , \qquad K_{ij} = \frac{\beta_{ij}}{\gamma_j} , \qquad R_0 = \rho(K) . $$
 Cho nhóm $i$ chiếm tỉ phần $\pi_i$ của quần thể. Khi đó $(\pi_i/\pi_j) K_{ij}$ là số trung bình những người của nhóm $i$ mà một người đang nhiễm của nhóm $j$ lây nhiễm trong một quần thể không có miễn dịch. Ma trận này đồng dạng với $K$, nên nó có cùng bán kính phổ. Với $n = 1$, đây là $R_0 = \beta/\gamma$. Gọi $z_i = 1 - s_i^\infty$ là tỉ phần của nhóm $i$ cuối cùng bị nhiễm. Mục 4.2 gợi ý các phương trình $z = G(z)$ với
 $$ G(z)_i = 1 - \exp\Big( -\sum_{j=1}^n K_{ij} z_j \Big) \qquad (i = 1, \dots, n) . $$ {#eq:sirm-groups-map}
-Ta gọi $y \in [0, 1]^n$ là một nghiệm trên nếu $G(y) \le y$. Các bất đẳng thức giữa các vectơ đúng theo từng phần tử.
+Ta gọi $y \in [0, 1]^n$ là một nghiệm trên nếu $G(y) \le y$. Các bất đẳng thức giữa các vectơ được hiểu theo từng phần tử.
 
 ::: theorem thm:sirm-final-groups (Quy mô cuối cùng theo nhóm) {lean="none: chứng minh dùng định lý Perron-Frobenius của A2, định lý này chưa có chứng minh Lean trong bộ sách này"}
 Cho $K \ge 0$ là một ma trận bất khả quy $n \times n$, và cho $G$ là ánh xạ @eq:sirm-groups-map. Điểm $z = 0$ là một nghiệm của $z = G(z)$.
 
-1. Mọi nghiệm trên $y \ne 0$ có $y_i > 0$ với mọi $i$. Mọi nghiệm $z \ne 0$ trong $[0, 1]^n$ có $0 < z_i < 1$ với mọi $i$.
+1. Nếu $y \ne 0$ là một nghiệm trên thì $y_i > 0$ với mọi $i$. Mọi nghiệm $z \ne 0$ trong $[0, 1]^n$ có $0 < z_i < 1$ với mọi $i$.
 2. Nếu $\rho(K) \le 1$, thì $z = 0$ là nghiệm duy nhất trong $[0, 1]^n$.
-3. Nếu $\rho(K) > 1$, có đúng một nghiệm $z^* \ne 0$ trong $[0, 1]^n$. Mọi nghiệm trên $y \ne 0$ thỏa mãn $y \ge z^*$.
+3. Nếu $\rho(K) > 1$, có đúng một nghiệm $z^* \ne 0$ trong $[0, 1]^n$. Nếu $y \ne 0$ là một nghiệm trên thì $y \ge z^*$.
 :::
 
-Kế hoạch: tính bất khả quy lan một phần tử bằng không của một nghiệm trên ra mọi phần tử. Vectơ Perron bên trái của $K$ loại trừ một nghiệm $z \ne 0$ khi $\rho(K) \le 1$. Khi $\rho(K) > 1$, một bội nhỏ của vectơ Perron bên phải khởi đầu một phép lặp tăng. Cuối cùng, tính lõm của $G$ so sánh mỗi nghiệm trên với nghiệm mà phép lặp cho.
+Kế hoạch: tính bất khả quy lan một phần tử bằng $0$ của một nghiệm trên ra mọi phần tử. Vectơ Perron bên trái của $K$ loại trừ một nghiệm $z \ne 0$ khi $\rho(K) \le 1$. Khi $\rho(K) > 1$, một bội nhỏ của vectơ Perron bên phải khởi đầu một phép lặp tăng. Cuối cùng, tính lõm của $G$ so sánh mỗi nghiệm trên với nghiệm mà phép lặp cho.
 
 ::: proof
 Đặt $\varphi(u) = 1 - e^{-u}$. Hàm này tăng, $\varphi(u) < u$ với $u > 0$, và $\varphi'' < 0$. Vì $K \ge 0$, ánh xạ $G$ tăng: $y \le y'$ cho $G(y) \le G(y')$. Do tính bất khả quy, với mọi $i$ và $j$ có một chuỗi $i = k_0, k_1, \dots, k_l = j$ với $l \ge 1$ và $K_{k_{r-1} k_r} > 0$ với mỗi $r$ (@def:man-irreducible). Đặc biệt, mỗi hàng của $K$ có một phần tử dương.
@@ -86,7 +86,7 @@ Một nghiệm số của @eq:sirm-groups với $\gamma = 1$ và một điểm x
 Những người năng động bị nhiễm trước và lây bệnh thường xuyên hơn. Khi họ đã có miễn dịch, phần còn lại của thị trấn gặp ít người đang lây nhiễm hơn. Vậy mức hoạt động không đều làm giảm quy mô cuối cùng, mặc dù nó làm tăng $R_0$. Nếu mọi người có mức hoạt động trung bình $1.5$, thì $R_0 = 2.25$, và quy mô cuối cùng sẽ là $0.8534$. Mục 4.8 trở lại hiệu ứng này.
 
 ::: pitfall pit:sirm-mean-group (Quy mô cuối cùng của người trung bình)
-Công thức $1 - z = e^{-R_0 z}$ của @prop:sirm-final-equation đúng cho một nhóm. Với $R_0 = 2.5$, nó cho $0.8926$ cho thị trấn của @ex:sirm-two-groups, trong khi các nhóm cho $0.82345$. Đừng đưa $R_0$ của một quần thể pha trộn vào công thức cho những người như nhau.
+Công thức $1 - z = e^{-R_0 z}$ của @prop:sirm-final-equation đúng cho một nhóm. Với $R_0 = 2.5$, nó cho $0.8926$ cho thị trấn của @ex:sirm-two-groups, trong khi các nhóm cho $0.82345$. Đừng đưa $R_0$ của một quần thể không đồng nhất vào công thức cho những người như nhau.
 :::
 
 ::: check chk:sirm-groups

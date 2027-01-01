@@ -6,9 +6,9 @@ translator: agent
 reviewed_by: ""
 ---
 
-Lúc đầu một dịch bệnh, số ca tăng giống như $e^{rt}$, và có thể đọc tốc độ $r$ từ số ca đếm được trong các tuần đầu. Từ đây trở đi $r$ là tốc độ này, không phải tỉ phần đã hồi phục của các mục trước. Không thể đếm số $R_0$ trực tiếp như vậy. $r$ xác định $R_0$ như thế nào, và cần thêm điều gì nữa?
+Lúc đầu của một dịch bệnh, số ca tăng giống như $e^{rt}$, và có thể đọc tốc độ $r$ từ số ca đếm được trong các tuần đầu. Từ đây trở đi $r$ là tốc độ này, không phải tỉ phần đã hồi phục của các mục trước. Không thể đếm số $R_0$ trực tiếp như vậy. $r$ xác định $R_0$ như thế nào, và cần thêm điều gì nữa?
 
-## Phương trình tuyến tính của lúc đầu
+## Phương trình tuyến tính lúc ban đầu
 
 Trong mô hình @eq:sirm-kermack, tốc độ mới mắc là $q = s \Lambda$, và $\Lambda = \Lambda_0 + A * q$. Lúc đầu $s$ gần $1$, nên $q$ gần $\Lambda$. Nếu ta đặt $s = 1$, lực lây nhiễm trở thành nghiệm $j$ của phương trình tuyến tính
 $$ j(t) = \Lambda_0(t) + \int_0^t A(\tau) \, j(t - \tau) \, d\tau . $$ {#eq:sirm-linear}
@@ -21,7 +21,7 @@ Cho $A$ như trong @def:sirm-age-of-infection với $R_0 > 0$. Hàm $g = A / R_0
 Trong mô hình SIR, $A(\tau) = \beta e^{-\gamma \tau}$, nên $g(\tau) = \gamma e^{-\gamma \tau}$ và $T_g = 1/\gamma$. Phương trình $R_0 \int_0^\infty e^{-r\tau} g(\tau) \, d\tau = 1$ là phương trình Euler-Lotka @eq:popm-lotka cho nhân $A$.
 
 ::: theorem thm:sirm-growth-rate (Tốc độ tăng trưởng lúc đầu) {lean="none: chứng minh dùng định lý đổi mới then chốt của P4, định lý này chưa có chứng minh Lean trong bộ sách này"}
-Cho $A$ như trong @def:sirm-age-of-infection với $R_0 > 1$, và cho $\Lambda_0 \ge 0$ liên tục, bị chặn, và không bằng $0$ tại mọi điểm. Khi đó:
+Cho $A$ như trong @def:sirm-age-of-infection với $R_0 > 1$, và cho $\Lambda_0 \ge 0$ liên tục, bị chặn, và không đồng nhất bằng $0$. Khi đó:
 
 1. Phương trình $R_0 \int_0^\infty e^{-r\tau} g(\tau) \, d\tau = 1$ có đúng một nghiệm thực $r$, và $r > 0$.
 2. Phương trình tuyến tính @eq:sirm-linear có đúng một nghiệm $j$ đo được và bị chặn địa phương, và
@@ -29,7 +29,7 @@ $$ e^{-rt} j(t) \to \frac{1}{\kappa} \int_0^\infty e^{-rt} \Lambda_0(t) \, dt > 
 :::
 
 ::: proof
-Đặt $\psi(x) = \int_0^\infty e^{-x\tau} A(\tau) \, d\tau$. Vì $A$ khả tích, $\psi(x) \le R_0 < \infty$ với $x \ge 0$, nên $0$ nằm trong tập mà trên đó $\psi$ hữu hạn. Ngoài ra $\psi(0) = R_0 > 1$, và $A$ không bằng $0$ hầu khắp nơi. Theo phần 2 và phần 3 của @lem:popm-lotka-root, $\psi(r) = 1$ có đúng một nghiệm $r$, và $r > 0$. Vì $0 < r$ nằm trong tập đó, phần 2 cũng cho $\kappa < \infty$. Điều này chứng minh phần 1.
+Đặt $\psi(x) = \int_0^\infty e^{-x\tau} A(\tau) \, d\tau$. Vì $A$ khả tích, $\psi(x) \le R_0 < \infty$ với $x \ge 0$, nên $0$ nằm trong tập mà trên đó $\psi$ hữu hạn. Ngoài ra $\psi(0) = R_0 > 1$, và $A$ không phải là hàm bằng $0$ hầu khắp nơi. Theo phần 2 và phần 3 của @lem:popm-lotka-root, $\psi(r) = 1$ có đúng một nghiệm $r$, và $r > 0$. Vì $0 < r$ nằm trong tập đó, phần 2 cũng cho $\kappa < \infty$. Điều này chứng minh phần 1.
 
 Hàm $z(t) = e^{-rt} \Lambda_0(t)$ liên tục, và $\lvert z(t) \rvert \le \lVert \Lambda_0 \rVert_\infty e^{-rt}$. Cận này không tăng và khả tích, nên $z$ khả tích Riemann trực tiếp theo @lem:popm-dri-bound. Bây giờ @thm:popm-renewal với $k = A$ và $G = \Lambda_0$ cho nghiệm duy nhất và giới hạn. Hàm $\Lambda_0 \ge 0$ liên tục và dương tại một điểm nào đó, nên nó dương trên một khoảng, và giới hạn dương.
 :::
@@ -38,7 +38,7 @@ Hàm $z(t) = e^{-rt} \Lambda_0(t)$ liên tục, và $\lvert z(t) \rvert \le \lVe
 
 ## Hai phân phối, một tốc độ
 
-Giả sử đo được một tốc độ tăng trưởng $r > 0$. Phần 1 của @thm:sirm-growth-rate đảo chiều được: số $R_0$ mà một khoảng thế hệ $g$ và tốc độ $r$ cho là
+Giả sử đo được một tốc độ tăng trưởng $r > 0$. Phần 1 của @thm:sirm-growth-rate có thể đọc theo chiều ngược lại: số $R_0$ mà một khoảng thế hệ $g$ và tốc độ $r$ cho là
 $$ R_0 = \frac{1}{\int_0^\infty e^{-r\tau} g(\tau) \, d\tau} . $$ {#eq:sirm-wallinga}
 Wallinga và Lipsitch đã rút ra công thức này và chỉ ra cách hình dạng của phân phối $g$ làm thay đổi nó [@wallingalipsitch2007]. Công thức cần toàn bộ phân phối $g$, không chỉ $r$.
 
