@@ -1,7 +1,7 @@
 ---
 title: "Quy nạp lùi"
 source: content/C21-game-theory/05-extensive-games/03-exgm-backward.md
-source_hash: "5786faee"
+source_hash: "60d155fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Với $h = \varnothing$, định nghĩa đòi hỏi $s$ là một cân bằng Na
 ## Định lý Zermelo
 
 Cho $\Gamma$ hữu hạn và cho $s$ là một bộ chiến lược thuần. *Giá trị* của $s$ tại $h \in H$ là vectơ $v^s(h) = (U_1^h(s|_h), \dots, U_n^h(s|_h))$, và $v^s(z) = u(z)$ với $z \in Z$. Đi theo nước đi đầu tiên của trò chơi con cho hệ thức truy hồi
-$$ v^s(h) = v^s\bigl( (h, s_i(h)) \bigr) \ \text{nếu } P(h) = i , \qquad v^s(h) = \sum_{a \in A(h)} p_c(a \mid h) \, v^s\bigl( (h, a) \bigr) \ \text{nếu } P(h) = c . $$ {#eq:exgm-value-recursion}
+$$ \begin{aligned} v^s(h) &= v^s\bigl( (h, s_i(h)) \bigr) && \text{nếu } P(h) = i , \\ v^s(h) &= \sum_{a \in A(h)} p_c(a \mid h) \, v^s\bigl( (h, a) \bigr) && \text{nếu } P(h) = c . \end{aligned} $$ {#eq:exgm-value-recursion}
 Vậy $v^s(h)$ chỉ phụ thuộc vào các nước đi của $s$ tại các lịch sử sau $h$. Một bộ chiến lược $s$ là một bộ chiến lược **quy nạp lùi** nếu
 $$ v_i^s\bigl( (h, s_i(h)) \bigr) = \max_{a \in A(h)} v_i^s\bigl( (h, a) \bigr) \qquad \text{với mỗi } i \text{ và mỗi } h \in H_i . $$ {#eq:exgm-backward-induction}
 Nói bằng lời, tại mỗi lịch sử của mình, mỗi người chơi chọn một nước đi tốt nhất cho cô, khi biết mọi người làm gì sau đó.

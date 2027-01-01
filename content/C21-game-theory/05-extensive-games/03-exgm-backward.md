@@ -15,7 +15,7 @@ For $h = \varnothing$ the definition asks that $s$ is a Nash equilibrium of $\Ga
 ## Zermelo's theorem
 
 Let $\Gamma$ be finite and let $s$ be a pure profile. The *value* of $s$ at $h \in H$ is the vector $v^s(h) = (U_1^h(s|_h), \dots, U_n^h(s|_h))$, with $v^s(z) = u(z)$ for $z \in Z$. Following the first move of the subgame gives the recursion
-$$ v^s(h) = v^s\bigl( (h, s_i(h)) \bigr) \ \text{if } P(h) = i , \qquad v^s(h) = \sum_{a \in A(h)} p_c(a \mid h) \, v^s\bigl( (h, a) \bigr) \ \text{if } P(h) = c . $$ {#eq:exgm-value-recursion}
+$$ \begin{aligned} v^s(h) &= v^s\bigl( (h, s_i(h)) \bigr) && \text{if } P(h) = i , \\ v^s(h) &= \sum_{a \in A(h)} p_c(a \mid h) \, v^s\bigl( (h, a) \bigr) && \text{if } P(h) = c . \end{aligned} $$ {#eq:exgm-value-recursion}
 So $v^s(h)$ depends only on the moves of $s$ at the histories after $h$. A profile $s$ is a **backward induction** profile if
 $$ v_i^s\bigl( (h, s_i(h)) \bigr) = \max_{a \in A(h)} v_i^s\bigl( (h, a) \bigr) \qquad \text{for each } i \text{ and each } h \in H_i . $$ {#eq:exgm-backward-induction}
 In words, at each of her histories, each player chooses a move that is best for her, given what everybody does afterward.
