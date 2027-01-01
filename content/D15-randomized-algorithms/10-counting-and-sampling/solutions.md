@@ -135,7 +135,7 @@ If every trial accepts, this is the law of the output, and its distance from uni
 ::: solution exr:cntg-grid
 
 1. The recursion gives $10012$ matchings.
-2. The theorem takes $s = 6144$. The program `TestNumbersGridEstimate` runs the estimator $20$ times with the generator `rand.NewPCG(2026, 70)`. All $20$ estimates lie within $25\%$ of $10012$. The smallest is $9440$, the median is $9894$ and the largest is $11169$. The theorem promises only that each estimate lies within $50\%$ with probability at least $\frac78$. The variance bound of @thm:cntg-product-estimator is not tight here, since most of the $24$ ratios are well above $\frac12$.
+2. The theorem takes $s = 6144$. The program `TestNumbersGridEstimate` runs the estimator $20$ times with the generator `rand.NewPCG(2026, 70)`. All $20$ estimates lie within $25\%$ of $10012$. The smallest is $9440$, the median is $9894$ and the largest is $11169$. The theorem promises only that each estimate lies within $50\%$ with probability at least $\frac78$. The variance bound of @thm:cntg-product-estimator is not tight here. With the edges in the order of the function `Grid` of the package, $21$ of the $24$ ratios are at least $0.6$, and the exact relative variance of the product, about $0.0019$, is less than half of the bound $(1 + \frac{1}{6144})^{24} - 1 \approx 0.0039$.
 :::
 
 ::: solution exr:cntg-boxes

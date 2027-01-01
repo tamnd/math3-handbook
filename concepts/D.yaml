@@ -8826,6 +8826,34 @@
     vi: ngưỡng tính duy nhất
   home: D15/09-markov-chain-monte-carlo/08-mcmc-known
   prerequisites: [hardcore-model]
+# D15 Randomized Algorithms, Chapter 10
+- id: almost-uniform-sampler
+  term:
+    en: almost uniform sampler
+    vi: bộ lấy mẫu gần đều
+  forms:
+    en: [almost uniform samplers, fully polynomial almost uniform sampler]
+    vi: [các bộ lấy mẫu gần đều]
+  home: D15/10-counting-and-sampling/02-cntg-schemes
+  prerequisites: [randomized-algorithm, total-variation-distance]
+- id: self-reducible-counting-problem
+  term:
+    en: self-reducible counting problem
+    vi: bài toán đếm tự quy dẫn
+  forms:
+    en: [self-reducible counting problems, self-reducible]
+    vi: [các bài toán đếm tự quy dẫn]
+  home: D15/10-counting-and-sampling/02-cntg-schemes
+  prerequisites: [rooted-tree, polynomial-time]
+- id: product-estimator
+  term:
+    en: product estimator
+    vi: bộ ước lượng tích
+  forms:
+    en: [product estimators]
+    vi: [các bộ ước lượng tích]
+  home: D15/10-counting-and-sampling/03-cntg-product
+  prerequisites: [estimator, variance, independent-random-variables]
 # D13 Posets, Lattices and Matroids, Chapter 11
 - id: tutte-polynomial
   term:

@@ -3738,6 +3738,8 @@ symbols:
         meaning: the linear forms on the repartitions that are 0 on R(D) and on the rational functions, for a divisor D
       - scope: F11
         meaning: 'the loop space of a pointed type, or the map of loop spaces of a pointed map'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the set of the solutions of the instance $x$, as $\Omega(x)$; its size is $f(x) = \lvert \Omega(x) \rvert$'
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -7179,6 +7181,8 @@ symbols:
         scope: F7/05-system-f
       - scope: C9
         meaning: 'the answer of Dec to a word that is no correct ciphertext'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the output of a sampler that fails; it is not a solution'
   - latex: '. \leftrightarrow .'
     meaning: the connective of the biconditional inside a formula
     concept: propositional-formula
@@ -8482,6 +8486,8 @@ symbols:
         concept: bernstein-constant
       - scope: C23/02-competing-species
         meaning: 'the effect of the second next species in the May-Leonard system'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the level of acceptance of the sampler of Jerrum, Valiant and Vazirani'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -8491,6 +8497,9 @@ symbols:
         meaning: 'the sum Z_1^2 + \dots + Z_k^2 of squares of independent standard normal numbers'
       - scope: C23/03-structured-populations
         meaning: 'the random number of seeds from one seed that germinates'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the product $X_1 \cdots X_\ell$ of the estimated ratios'
+        concept: product-estimator
   - latex: 'T'
     meaning: the upper triangular matrix of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -14272,6 +14281,8 @@ symbols:
         meaning: 'the common kernel of the normals'
       - scope: C23/03-structured-populations
         meaning: 'the integral of e^{-ra} \ell(a), the total of the stable age shape'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the sum $\lvert S_1 \rvert + \dots + \lvert S_m \rvert$ of the sizes of the sets of a union'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -16862,6 +16873,9 @@ symbols:
         concept: pseudoholomorphic-curve
       - scope: G26/05-brunn-minkowski
         meaning: 'the outer Minkowski content of a compact set A, as \mathcal{M}(A)'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the set of the matchings of the graph $G$, the empty matching included, as $\mathcal{M}(G)$'
+        concept: matching
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor

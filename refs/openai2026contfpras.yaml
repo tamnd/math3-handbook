@@ -1,0 +1,11 @@
+key: openai2026contfpras
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "An FPRAS for Cell-Bounded Contingency Tables"
+series: Preprint of September 24, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/An-FPRAS-for-Cell-Bounded-Contingency-Tables-September-24-2026/paper.pdf
+open: true
+note: Claims a fully polynomial randomized approximation scheme for the number of contingency tables with given margins and an upper bound on each entry, with fair random bits only. Not refereed.
