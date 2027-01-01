@@ -9,7 +9,7 @@ A skew Schur function is symmetric, so it lies in $\operatorname{QSym}$. This se
 We use the skew diagrams and skew tableaux of @def:ptab-skew-diagram and @def:ptab-skew-tableau. The cell $(r, c)$ lies in row $r$ and column $c$, and rows are counted from the top. Let $\operatorname{SYT}(\lambda/\mu)$ be the set of the standard tableaux of shape $\lambda/\mu$.
 
 ::: definition def:qsym-tableau-descent (Descent of a standard tableau) {lean="none: Mathlib has no skew tableaux"}
-Let $T$ be a standard tableau of shape $\lambda/\mu$ with $n$ cells. A **descent** of $T$ is a number $j \in \{1, \dots, n - 1\}$ such that $j + 1$ lies in a lower row of $T$ than $j$. The descent set $\operatorname{Des}(T)$ is the set of the descents of $T$.
+Let $T$ be a standard tableau of shape $\lambda/\mu$ with $n$ cells. A **descent of a standard tableau** $T$ is a number $j \in \{1, \dots, n - 1\}$ such that $j + 1$ lies in a lower row of $T$ than $j$. The descent set $\operatorname{Des}(T)$ is the set of the descents of $T$.
 :::
 
 The shape $(2, 1)$ has two standard tableaux. The tableau with rows $1\,2 \mid 3$ has the descent set $\{2\}$, and the tableau with rows $1\,3 \mid 2$ has the descent set $\{1\}$. The shape $(2, 2)$ also has two. The tableau with rows $1\,2 \mid 3\,4$ has the descent set $\{2\}$, and the tableau with rows $1\,3 \mid 2\,4$ has the descent set $\{1, 3\}$.

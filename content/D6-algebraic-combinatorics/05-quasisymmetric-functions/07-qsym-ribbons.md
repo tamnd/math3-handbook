@@ -7,7 +7,7 @@ Some skew shapes are thin enough that a filling of them is a sequence in disguis
 ## Ribbons
 
 ::: definition def:qsym-ribbon (Ribbon, ribbon Schur function) {lean="none: Mathlib has no skew tableaux"}
-Let $\alpha = (\alpha_1, \dots, \alpha_k) \vDash n$ with $n \ge 1$. The **ribbon** $R_\alpha$ is the skew diagram with $k$ rows of the lengths $\alpha_k, \dots, \alpha_1$ from the top down. Each row ends in the column where the row above it begins. The **ribbon Schur function** is $r_\alpha = s_{R_\alpha}$, the skew Schur function of this shape. We put $r_\varnothing = 1$.
+Let $\alpha = (\alpha_1, \dots, \alpha_k) \vDash n$ with $n \ge 1$. The *ribbon* $R_\alpha$ is the skew diagram with $k$ rows of the lengths $\alpha_k, \dots, \alpha_1$ from the top down. Each row ends in the column where the row above it begins. The **ribbon Schur function** is $r_\alpha = s_{R_\alpha}$, the skew Schur function of this shape. We put $r_\varnothing = 1$.
 :::
 
 So two rows next to each other share exactly one column, and the ribbon contains no square of four cells. @fig:qsym-ribbon draws the ribbon of $\alpha = (2, 1, 3)$. Its rows have the lengths $3, 1, 2$ from the top down, and it is the skew shape $(4, 2, 2)/(1, 1)$. The ribbon of $(n)$ is one row, so $r_n = h_n$. The ribbon of $(1, \dots, 1)$ is one column, so $r_{1 \cdots 1} = e_n$.

@@ -6,7 +6,7 @@ The fillings of the opening are maps from the three cells to the integers that g
 
 ## Labeled posets
 
-Let $P$ be a finite poset with $n$ elements. We write $s <_P t$ for the strict order of $P$. A **labeling** of $P$ is a bijection $\theta \colon P \to \{1, \dots, n\}$. It need not respect the order.
+Let $P$ be a finite poset with $n$ elements. We write $s <_P t$ for the strict order of $P$. A *labeling* of $P$ is a bijection $\theta \colon P \to \{1, \dots, n\}$. It need not respect the order.
 
 ::: definition def:qsym-p-partition (P-partition) {lean="none: Mathlib has no P-partitions"}
 Let $P$ be a finite poset with a labeling $\theta$. A **P-partition**, or $(P, \theta)$-partition, is a map $\sigma \colon P \to \{1, 2, 3, \dots\}$ such that for all $s <_P t$:
@@ -21,7 +21,7 @@ $$ K_{P, \theta} = \sum_\sigma \prod_{t \in P} x_{\sigma(t)} , $$ {#eq:qsym-p-pa
 over all $(P, \theta)$-partitions $\sigma$.
 :::
 
-So a P-partition grows weakly along the order. It grows strictly where the labels fall. Two kinds of labeling are extreme. A labeling is **natural** if $s <_P t$ implies $\theta(s) < \theta(t)$. Then no inequality is strict, and the P-partitions are all maps that grow weakly along the order. A labeling is **strict** if $s <_P t$ implies $\theta(s) > \theta(t)$. Then all the inequalities are strict.
+So a P-partition grows weakly along the order. It grows strictly where the labels fall. Two kinds of labeling are extreme. A labeling is *natural* if $s <_P t$ implies $\theta(s) < \theta(t)$. Then no inequality is strict, and the P-partitions are all maps that grow weakly along the order. A labeling is *strict* if $s <_P t$ implies $\theta(s) > \theta(t)$. Then all the inequalities are strict.
 
 Take the poset $V$ with three elements $a <_P b$ and $a <_P c$, as in @fig:qsym-poset. It is the order of the three cells of the opening. Here $a$ is the corner, $b$ is the second cell of the first row, and $c$ is the cell of the second row. The labeling $\theta(a), \theta(b), \theta(c) = 1, 2, 3$ is natural. Its P-partitions are the fillings of the opening with the values raised by $1$. The labeling $3, 1, 2$ is strict, and its P-partitions have $\sigma(a) < \sigma(b)$ and $\sigma(a) < \sigma(c)$.
 
@@ -31,7 +31,7 @@ $$ K_{P, \theta} = F_{n, \operatorname{Des}(w)} \quad \text{for a chain with the
 
 ## Linear extensions
 
-A **linear extension** of $P$ is a list $t_1, \dots, t_n$ of all elements of $P$ in which $t_a <_P t_b$ implies $a < b$. In words, each element comes after all elements below it. The labeling turns the list into the word $w = \theta(t_1) \theta(t_2) \cdots \theta(t_n)$, a permutation in $S_n$. Let $\mathcal{L}(P, \theta)$ be the set of these words. It has one word for each linear extension, because $\theta$ is a bijection.
+A *linear extension* of $P$ is a list $t_1, \dots, t_n$ of all elements of $P$ in which $t_a <_P t_b$ implies $a < b$. In words, each element comes after all elements below it. The labeling turns the list into the word $w = \theta(t_1) \theta(t_2) \cdots \theta(t_n)$, a permutation in $S_n$. Let $\mathcal{L}(P, \theta)$ be the set of these words. It has one word for each linear extension, because $\theta$ is a bijection.
 
 The poset $V$ has two linear extensions, $a, b, c$ and $a, c, b$. With the natural labeling they give the words $123$ and $132$, with the descent sets $\varnothing$ and $\{2\}$. With the strict labeling they give $312$ and $321$, with the descent sets $\{1\}$ and $\{1, 2\}$.
 

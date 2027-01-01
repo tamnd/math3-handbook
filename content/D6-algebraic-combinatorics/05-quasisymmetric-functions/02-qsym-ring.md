@@ -20,7 +20,7 @@ So $M_{21} = x_1^2 x_2 + x_1^2 x_3 + x_2^2 x_3 + \cdots$. It is quasisymmetric, 
 
 Each symmetric function is quasisymmetric. Indeed, a symmetric $f$ gives one coefficient to all rearrangements of an exponent, and the monomials with one composition are rearrangements of each other. The monomial symmetric function $m_\lambda$ is the sum of the monomials whose exponents, sorted, give $\lambda$. Group them by their composition, and you get
 
-$$ m_\lambda = \sum_{\alpha} M_\alpha , $$ {#eq:qsym-m-in-M}
+$$ m_\lambda = \sum_{\alpha} M_\alpha , $$ {#eq:qsym-m-in-mono}
 
 over the distinct rearrangements $\alpha$ of the parts of $\lambda$. For example, $m_{21} = M_{21} + M_{12}$ and $m_{211} = M_{211} + M_{121} + M_{112}$. So $\Lambda \subseteq \operatorname{QSym}$.
 
@@ -28,7 +28,7 @@ over the distinct rearrangements $\alpha$ of the parts of $\lambda$. For example
 
 For $\alpha \vDash n$ let $D(\alpha) = \{\alpha_1, \alpha_1 + \alpha_2, \dots, \alpha_1 + \dots + \alpha_{k-1}\}$ be the set of its partial sums below $n$. For $n \ge 1$ the map $\alpha \mapsto D(\alpha)$ is a bijection from the compositions of $n$ to the subsets of $\{1, \dots, n - 1\}$. Its inverse cuts the row $1, 2, \dots, n$ after each element of the subset and counts the lengths of the pieces. So there are $2^{n-1}$ compositions of $n \ge 1$. @fig:qsym-compositions shows the case $n = 4$.
 
-We say that $\beta$ **refines** $\alpha$ if $D(\alpha) \subseteq D(\beta)$. Then $\beta$ comes from $\alpha$ by cutting parts into smaller parts. For example, $(1, 2, 1)$ refines $(3, 1)$, since $\{3\} \subseteq \{1, 3\}$.
+We say that $\beta$ *refines* $\alpha$ if $D(\alpha) \subseteq D(\beta)$. Then $\beta$ comes from $\alpha$ by cutting parts into smaller parts. For example, $(1, 2, 1)$ refines $(3, 1)$, since $\{3\} \subseteq \{1, 3\}$.
 
 ::: figure fig:qsym-compositions {fig=d6-qsym-compositions width=0.97}
 Left (a): the subsets of $\{1, 2, 3\}$, ordered by inclusion, with the empty set at the bottom. Right (b): the compositions of $4$ at the same places. A line goes up from $\alpha$ to $\beta$ when $\beta$ cuts one part of $\alpha$ into two.
@@ -72,7 +72,7 @@ For example, $M_{21} = F_{21} - F_{111}$, since the compositions that refine $(2
 The sum of two quasisymmetric functions is quasisymmetric. For the product we need a way to merge two compositions.
 
 ::: definition def:qsym-overlapping-shuffle (Overlapping shuffle) {lean="none: Mathlib has no quasisymmetric functions"}
-Let $\alpha$ have $k$ parts and $\beta$ have $l$ parts, and let $m \ge 0$. An **overlapping shuffle** of $\alpha$ and $\beta$ with $m$ places is a pair of strictly increasing maps $\rho \colon \{1, \dots, k\} \to \{1, \dots, m\}$ and $\tau \colon \{1, \dots, l\} \to \{1, \dots, m\}$. Their images together must cover $\{1, \dots, m\}$. It gives the composition $\gamma(\rho, \tau)$ of $\lvert \alpha \rvert + \lvert \beta \rvert$ with $m$ parts
+Let $\alpha$ have $k$ parts and $\beta$ have $l$ parts, and let $m \ge 0$. An *overlapping shuffle* of $\alpha$ and $\beta$ with $m$ places is a pair of strictly increasing maps $\rho \colon \{1, \dots, k\} \to \{1, \dots, m\}$ and $\tau \colon \{1, \dots, l\} \to \{1, \dots, m\}$. Their images together must cover $\{1, \dots, m\}$. It gives the composition $\gamma(\rho, \tau)$ of $\lvert \alpha \rvert + \lvert \beta \rvert$ with $m$ parts
 
 $$ \gamma_r = \sum_{\rho(i) = r} \alpha_i + \sum_{\tau(j) = r} \beta_j , \qquad r = 1, \dots, m . $$
 :::

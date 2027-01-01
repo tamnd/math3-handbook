@@ -38,7 +38,7 @@ Let $G$ be a finite simple graph with $n \ge 1$ vertices and the edge set $E$.
 1. In the basis of power sums,
 $$ X_G = \sum_{S \subseteq E} (-1)^{\lvert S \rvert} p_{\lambda(S)} . $$ {#eq:qsym-chromatic-p}
 2. For each acyclic orientation $o$, choose a strict labeling $\theta_o$ of $P_o$. Then
-$$ X_G = \sum_{o} K_{P_o, \theta_o} = \sum_o \sum_{w \in \mathcal{L}(P_o, \theta_o)} F_{n, \operatorname{Des}(w)} , $$ {#eq:qsym-chromatic-F}
+$$ X_G = \sum_{o} K_{P_o, \theta_o} = \sum_o \sum_{w \in \mathcal{L}(P_o, \theta_o)} F_{n, \operatorname{Des}(w)} , $$ {#eq:qsym-chromatic-fund}
 over the acyclic orientations $o$ of $G$. So $X_G$ has coefficients $\ge 0$ in the basis $F_\alpha$.
 3. $\langle X_G, h_1^n \rangle = n!$.
 :::
@@ -86,7 +86,7 @@ Its test compares this sum with a direct count of the colorings for all graphs o
 
 ## The theorem of Stanley and Stembridge
 
-The claw shows that $X_G$ can have a negative coefficient in the basis $e_\lambda$. A class of graphs where this cannot happen comes from posets. The **incomparability graph** $\operatorname{inc}(P)$ of a finite poset $P$ has the vertex set $P$. It has an edge between $s \ne t$ when $s$ and $t$ are not comparable. Let $\mathbf{3} + \mathbf{1}$ be the poset made of a chain with three elements (@def:mob-chain) and one more element that is comparable with none of them. A poset $P$ is $(\mathbf{3} + \mathbf{1})$-free if no four elements of $P$ form a subposet isomorphic to $\mathbf{3} + \mathbf{1}$.
+The claw shows that $X_G$ can have a negative coefficient in the basis $e_\lambda$. A class of graphs where this cannot happen comes from posets. The *incomparability graph* $\operatorname{inc}(P)$ of a finite poset $P$ has the vertex set $P$. It has an edge between $s \ne t$ when $s$ and $t$ are not comparable. Let $\mathbf{3} + \mathbf{1}$ be the poset made of a chain with three elements (@def:mob-chain) and one more element that is comparable with none of them. A poset $P$ is $(\mathbf{3} + \mathbf{1})$-free if no four elements of $P$ form a subposet isomorphic to $\mathbf{3} + \mathbf{1}$.
 
 The claw is $\operatorname{inc}(\mathbf{3} + \mathbf{1})$. Indeed, the extra element is incomparable with the three others, and the three elements of the chain are comparable with each other. So the claw does not satisfy the condition of the next theorem, and @eq:qsym-claw does not contradict it.
 
@@ -98,6 +98,6 @@ Stanley and Stembridge stated the conjecture in a paper on immanants of Jacobi-T
 
 ::: check chk:qsym-chromatic
 1. Find $X_G$ for the graph with two vertices and one edge, in the bases $p_\lambda$, $e_\lambda$ and $F_\alpha$.
-2. How many acyclic orientations does the triangle have? Check @eq:qsym-chromatic-F for it.
+2. How many acyclic orientations does the triangle have? Check @eq:qsym-chromatic-fund for it.
 3. Is the path $a - b - c$ the incomparability graph of a $(\mathbf{3} + \mathbf{1})$-free poset? Find such a poset, or show that none exists.
 :::

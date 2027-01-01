@@ -30,7 +30,7 @@ For the poset $V$ with the natural labeling, the words are $123$ and $132$, with
 
 ## The major index of a tableau
 
-For $T \in \operatorname{SYT}(\lambda/\mu)$ with $n$ cells, the **major index** is $\operatorname{maj}(T) = \sum_{j \in \operatorname{Des}(T)} j$, as for permutations in @def:pst-major-index. We also put $\operatorname{comaj}(T) = \sum_{j \in \operatorname{Des}(T)} (n - j)$. The two statistics differ on single tableaux. The tableau with rows $1\,2 \mid 3$ has the descent set $\{2\}$, so $\operatorname{maj} = 2$ and $\operatorname{comaj} = 1$. The tableau with rows $1\,3 \mid 2$ has $\operatorname{maj} = 1$ and $\operatorname{comaj} = 2$. The two sums over the shape $(2, 1)$ agree, and both are $q + q^2$. The next theorem shows that this holds for every shape.
+For $T \in \operatorname{SYT}(\lambda/\mu)$ with $n$ cells, the major index is $\operatorname{maj}(T) = \sum_{j \in \operatorname{Des}(T)} j$, as for permutations in @def:pst-major-index. We also put $\operatorname{comaj}(T) = \sum_{j \in \operatorname{Des}(T)} (n - j)$. The two statistics differ on single tableaux. The tableau with rows $1\,2 \mid 3$ has the descent set $\{2\}$, so $\operatorname{maj} = 2$ and $\operatorname{comaj} = 1$. The tableau with rows $1\,3 \mid 2$ has $\operatorname{maj} = 1$ and $\operatorname{comaj} = 2$. The two sums over the shape $(2, 1)$ agree, and both are $q + q^2$. The next theorem shows that this holds for every shape.
 
 We write $[m] = [m]_q$ for the $q$-integer of @def:qan-q-integer and $[n]!$ for the $q$-factorial of @def:qan-q-factorial. As in @cor:schf-stable-hook, $h(c)$ is the hook length of the cell $c$, and $n(\lambda) = \sum_i (i - 1) \lambda_i$.
 
