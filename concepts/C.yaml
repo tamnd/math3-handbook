@@ -10564,6 +10564,76 @@
   home: C21/05-extensive-games/07-exgm-perfect
   prerequisites: [behavior-strategy, conditional-probability, perfect-equilibrium]
   mathlib: none
+- id: repeated-game
+  term:
+    en: repeated game
+    vi: trò chơi lặp
+  forms:
+    en: [repeated games]
+    vi: [các trò chơi lặp]
+  home: C21/07-repeated-games/02-rpgm-model
+  prerequisites: [strategic-game, mixed-extension, behavior-strategy, subgame-perfect-equilibrium]
+  mathlib: none
+- id: public-randomization
+  term:
+    en: public randomization
+    vi: ngẫu nhiên hóa công khai
+  forms:
+    en: [public randomization device]
+    vi: [thiết bị ngẫu nhiên công khai]
+  home: C21/07-repeated-games/02-rpgm-model
+  prerequisites: [repeated-game]
+  mathlib: none
+- id: minmax-payoff
+  term:
+    en: minmax payoff
+    vi: lợi ích minmax
+  forms:
+    en: [minmax payoffs, minmax point]
+    vi: [các lợi ích minmax, điểm minmax]
+  home: C21/07-repeated-games/02-rpgm-model
+  prerequisites: [strategic-game, mixed-extension, value-of-a-game]
+  mathlib: none
+- id: feasible-payoff
+  term:
+    en: feasible payoff
+    vi: lợi ích khả thi
+  forms:
+    en: [feasible payoffs]
+    vi: [các lợi ích khả thi]
+  home: C21/07-repeated-games/02-rpgm-model
+  prerequisites: [strategic-game, convex-hull-rn]
+  mathlib: none
+- id: individually-rational-payoff
+  term:
+    en: individually rational payoff
+    vi: lợi ích hợp lý cá nhân
+  forms:
+    en: [individually rational payoffs, individually rational]
+    vi: [các lợi ích hợp lý cá nhân, hợp lý cá nhân]
+  home: C21/07-repeated-games/02-rpgm-model
+  prerequisites: [minmax-payoff, feasible-payoff]
+  mathlib: none
+- id: grim-trigger-strategy
+  term:
+    en: grim trigger strategy
+    vi: chiến lược trừng phạt vĩnh viễn
+  forms:
+    en: [grim trigger]
+    vi: [trừng phạt vĩnh viễn]
+  home: C21/07-repeated-games/04-rpgm-automata
+  prerequisites: [repeated-game, subgame-perfect-equilibrium]
+  mathlib: none
+- id: tit-for-tat
+  term:
+    en: tit for tat
+    vi: ăn miếng trả miếng
+  forms:
+    en: [tit-for-tat]
+    vi: [chiến lược ăn miếng trả miếng]
+  home: C21/07-repeated-games/04-rpgm-automata
+  prerequisites: [repeated-game, nash-equilibrium]
+  mathlib: none
 - id: pole-placement
   term:
     en: pole placement

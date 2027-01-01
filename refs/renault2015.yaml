@@ -1,0 +1,10 @@
+key: renault2015
+type: misc
+authors: [Jérôme Renault]
+last_names: [Renault]
+title: Stochastic Methods in Game Theory
+publisher: Institute of Mathematical Sciences, National University of Singapore
+year: 2015
+url: https://imsarchives.nus.edu.sg/oldwww/Programs/015game/files/jerome1.pdf
+open: true
+note: Tutorial notes of November 2015 on zero-sum stochastic games. Section 2.4 treats repeated games with incomplete information on one side. It gives the recursive formula (Proposition 2.9), an example with three columns and its functions u and cav u, and states the cav u theorem of Aumann and Maschler for observed actions (Theorem 2.10, dated 1966) and for signals (Theorem 2.11, dated 1967). Read the outline, Section 2.4 and the list of references.

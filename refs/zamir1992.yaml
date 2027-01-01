@@ -1,0 +1,15 @@
+key: zamir1992
+type: incollection
+authors: [Shmuel Zamir]
+last_names: [Zamir]
+title: "Repeated Games of Incomplete Information: Zero-Sum"
+booktitle: Handbook of Game Theory with Economic Applications
+volume: "1"
+editors: [Robert J. Aumann, Sergiu Hart]
+publisher: Elsevier
+year: 1992
+pages: 109-154
+doi: 10.1016/S1574-0005(05)80008-6
+url: http://www.ma.huji.ac.il/~zamir/documents/handbook.pdf
+open: true
+note: A survey of zero-sum repeated games with incomplete information. Section 3 treats incomplete information on one side, with the splitting lemma (Proposition 3.2), the examples of Section 3.2.5, the bound of order one over the square root of n (Proposition 3.15) and the theorem of Aumann and Maschler (Theorem 3.16); Section 5 gives the speed of convergence. Read Sections 1 to 3 and the parts of Sections 4 and 5 that are cited, in the copy on the site of the author.

@@ -1,0 +1,14 @@
+key: fudenberg1994
+type: article
+authors: [Drew Fudenberg, David Levine, Eric Maskin]
+last_names: [Fudenberg, Levine, Maskin]
+title: The Folk Theorem with Imperfect Public Information
+journal: Econometrica
+volume: "62"
+number: "5"
+year: 1994
+pages: 997-1039
+doi: 10.2307/2951505
+url: https://ideas.repec.org/a/ecm/emetrp/v62y1994i5p997-1039.html
+open: false
+note: Proves a folk theorem for repeated games in which the players see only a public outcome, under conditions on how the outcome responds to deviations. Only the abstract on IDEAS was read.

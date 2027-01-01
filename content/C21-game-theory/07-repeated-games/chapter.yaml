@@ -1,0 +1,5 @@
+title: "Repeated games and the folk theorem"
+budget: 28
+concepts: [repeated-game, public-randomization, minmax-payoff, feasible-payoff, individually-rational-payoff, grim-trigger-strategy, tit-for-tat, folk-theorem, enforceable-payoff, self-generating-set, incomplete-information-one-side, concavification, nonrevealing-strategy]
+figures: [c21-rpgm-opening, c21-rpgm-feasible, c21-rpgm-automata, c21-rpgm-phases, c21-rpgm-self-generation, c21-rpgm-cav-u]
+sources: [fudenberg1986, kandori2008, abreu1988, abreu1990, fudenberg1994, zamir1992, renault2015, kuhn2025a, osborne1994]

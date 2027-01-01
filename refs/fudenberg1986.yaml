@@ -1,0 +1,14 @@
+key: fudenberg1986
+type: article
+authors: [Drew Fudenberg, Eric Maskin]
+last_names: [Fudenberg, Maskin]
+title: The Folk Theorem in Repeated Games with Discounting or with Incomplete Information
+journal: Econometrica
+volume: "54"
+number: "3"
+year: 1986
+pages: 533-554
+doi: 10.2307/1911307
+url: http://dklevine.com/archive/refs4224.pdf
+open: true
+note: Proves that every feasible and individually rational payoff of a two-player game, and of an n-player game whose feasible set has full dimension, is a subgame perfect equilibrium payoff for discount factors near 1 (Theorems 1 and 2), and shows by Example 3 that the dimension condition cannot be dropped for three players. Read the introduction with Theorems A, B and C, Sections 2 to 4 and Section 6 with Theorem 5 and the closing remark, in the scan of the journal pages on the site of David Levine.
