@@ -9377,6 +9377,109 @@
   home: C13/02-generating-random-variables/08-rvgn-combinatorial
   prerequisites: [permutation, uniform-distribution]
   mathlib: none
+# C13 Monte Carlo Methods, Chapter 6
+# invariant-measure-kernel generalizes invariant-measure-chain (the schema has no field for it).
+- id: invariant-measure-kernel
+  term:
+    en: invariant measure of a kernel
+    vi: độ đo bất biến của hạch
+  forms:
+    en: [invariant measure of the kernel, invariant measures of a kernel, invariant law of a kernel]
+    vi: [độ đo bất biến của một hạch]
+  home: C13/06-general-state-chains/02-gssc-kernels
+  prerequisites: [markov-kernel, invariant-measure-chain]
+  mathlib: ProbabilityTheory.Kernel.Invariant
+- id: phi-irreducible-kernel
+  term:
+    en: φ-irreducible kernel
+    vi: hạch φ-tối giản
+  forms:
+    en: [φ-irreducible, φ-irreducible kernels, φ-irreducible chain]
+    vi: [φ-tối giản, xích φ-tối giản]
+  home: C13/06-general-state-chains/03-gssc-irreducible
+  prerequisites: [markov-kernel, sigma-finite-measure, irreducible-chain]
+  mathlib: ProbabilityTheory.Kernel.IsIrreducible
+- id: minorization-condition
+  term:
+    en: minorization condition
+    vi: điều kiện chặn dưới
+  forms:
+    en: [minorization conditions, minorization]
+    vi: [các điều kiện chặn dưới]
+  home: C13/06-general-state-chains/03-gssc-irreducible
+  prerequisites: [markov-kernel]
+  mathlib: none
+- id: small-set
+  term:
+    en: small set
+    vi: tập nhỏ
+  forms:
+    en: [small sets]
+    vi: [các tập nhỏ]
+  home: C13/06-general-state-chains/03-gssc-irreducible
+  prerequisites: [minorization-condition]
+  mathlib: none
+- id: split-chain
+  term:
+    en: split chain
+    vi: xích tách
+  forms:
+    en: [split chains, split kernel]
+    vi: [các xích tách, hạch tách]
+  home: C13/06-general-state-chains/04-gssc-splitting
+  prerequisites: [minorization-condition, canonical-markov-chain, ionescu-tulcea-theorem]
+  mathlib: none
+- id: atom-of-chain
+  term:
+    en: atom
+    vi: nguyên tử
+  forms:
+    en: [atoms, atom of a kernel]
+    vi: [các nguyên tử, nguyên tử của hạch]
+  home: C13/06-general-state-chains/04-gssc-splitting
+  prerequisites: [markov-kernel]
+  mathlib: none
+- id: regeneration-time
+  term:
+    en: regeneration time
+    vi: thời điểm tái sinh
+  forms:
+    en: [regeneration times, regeneration]
+    vi: [các thời điểm tái sinh, tái sinh]
+  home: C13/06-general-state-chains/05-gssc-regeneration
+  prerequisites: [split-chain, atom-of-chain, stopping-time]
+  mathlib: none
+- id: harris-recurrent-chain
+  term:
+    en: Harris recurrent chain
+    vi: xích hồi quy Harris
+  forms:
+    en: [Harris recurrent, Harris recurrent chains, Harris recurrence]
+    vi: [hồi quy Harris, các xích hồi quy Harris]
+  home: C13/06-general-state-chains/06-gssc-harris
+  prerequisites: [markov-kernel, hitting-time, sigma-finite-measure]
+  mathlib: none
+# ergodic-theorem-harris-chain generalizes markov-chain-ergodic-theorem (the schema has no field for it).
+- id: ergodic-theorem-harris-chain
+  term:
+    en: ergodic theorem for Harris chains
+    vi: định lý ergodic cho xích Harris
+  forms:
+    en: [ergodic theorem for a Harris chain]
+    vi: [định lý ergodic cho một xích Harris]
+  home: C13/06-general-state-chains/07-gssc-ergodic
+  prerequisites: [harris-recurrent-chain, regeneration-time, markov-chain-ergodic-theorem]
+  mathlib: none
+- id: doeblin-condition
+  term:
+    en: Doeblin's condition
+    vi: điều kiện Doeblin
+  forms:
+    en: [Doeblin condition]
+    vi: []
+  home: C13/06-general-state-chains/08-gssc-doeblin
+  prerequisites: [minorization-condition, total-variation-distance]
+  mathlib: none
 - id: strategic-game
   term:
     en: game in strategic form

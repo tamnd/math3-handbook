@@ -1387,6 +1387,9 @@ symbols:
     concept: qr-factorization
     volume: A1
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the residual kernel $(P(x, \cdot) - \varepsilon \nu)/(1 - \varepsilon)$ on a small set'
+        concept: split-chain
       - scope: G14/06-riemann-roch-curves
         meaning: 'the ramification divisor of a finite separable morphism of smooth curves'
       - scope: C3/13-preconditioning
@@ -2043,6 +2046,9 @@ symbols:
     concept: significance-level-school
     volume: S22
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the atom $C \times \{1\}$ of the split chain'
+        concept: atom-of-chain
       - scope: D14/12-hardness-of-approximation
         meaning: 'the ratio 0.878567... of the random plane for MAX-CUT'
       - scope: T4/06-curves-finite-fields
@@ -20819,6 +20825,9 @@ symbols:
     meaning: "Kannan's set for the exponent k"
     volume: D14
     local:
+      - scope: C13/06-general-state-chains
+        meaning: 'the length of the $k$-th cycle of the split chain'
+        concept: regeneration-time
       - scope: D13/01-chains-and-antichains
         meaning: 'the level k of a poset, the set of the elements x with h(x) = k'
       - scope: P4/02-countable-chains
@@ -25290,6 +25299,19 @@ symbols:
   - latex: '\hat{\theta}_{\mathrm{LHS}}'
     meaning: 'the Latin hypercube estimator, the mean of $f$ over a Latin hypercube sample'
     concept: latin-hypercube-sampling
+    volume: C13
+  # C13 Monte Carlo Methods, Chapter 6
+  - latex: '\tau_A^+'
+    meaning: 'the return time $\inf\{n \ge 1 : X_n \in A\}$ of a set $A$'
+    concept: harris-recurrent-chain
+    volume: C13
+  - latex: '\check{P}'
+    meaning: 'the split kernel on $E \times \{0, 1\}$, which draws the next state and then a new coin'
+    concept: split-chain
+    volume: C13
+  - latex: '\check{X}_n'
+    meaning: 'the split chain $(X_n, Y_n)$, the state with its coin'
+    concept: split-chain
     volume: C13
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
