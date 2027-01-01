@@ -63,7 +63,8 @@ The program `examples/G25/ternary` searches for two triangles in perspective who
 
 ::: example ex:ndpl-nine-figure (An open figure of Desargues)
 Let $C = (0, 0)$, and let
-$$ A_0 = (1, 0), \quad A_1 = (1, 1), \quad A_2 = (2, 1), \qquad B_0 = (2, 0), \quad B_1 = (2 + i, 2 + i), \quad B_2 = (2 + i, 1 + 2i) . $$
+$$ A_0 = (1, 0), \quad A_1 = (1, 1), \quad A_2 = (2, 1), $$
+$$ B_0 = (2, 0), \quad B_1 = (2 + i, 2 + i), \quad B_2 = (2 + i, 1 + 2i) . $$
 The lines through $C$ are $[0, 0]$, $[1, 0]$ and $[2, 0]$, with the equations $y = 0$, $y = x$ and $y = 2x$. The first contains $A_0$ and $B_0$, the second $A_1$ and $B_1$, and the third $A_2$ and $B_2$, since $2 \cdot 2 = 1$ and $2(2 + i) = 1 + 2i$. So the triangles are in perspective from $C$.
 
 Now the sides. The slopes $2 + 2i$ and $1 + i$ are not squares, so on these lines $m \circ x = m \bar x$.
