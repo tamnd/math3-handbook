@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.84pt" height="122.47pt" viewBox="0 0 367.84 122.47">
-<!-- figure t6-tcoh-complete from figs/T6/t6-tcoh-complete.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "t6-tcoh-complete", "source": "figs/T6/t6-tcoh-complete.py", "function": "plot", "labels": [], "sha256": "69840004adac02c04e753ddfdfc144ea4a3bce17756dba588cff8f0bd01524ca", "alt": "Two rows. The top row is P_1, P_0, P_0 star, P_1 star with arrows to the right, in the degrees 1, 0, -1, -2. Above the middle arrow sits Z, with the arrow epsilon from P_0 to Z and the arrow epsilon star from Z to P_0 star. The bottom row is Hom_G(P_1, M), M, M, P_1 tensor M with arrows to the left, and the arrow between the two copies of M is the norm N_G."}</metadata>
+<!-- figure t6-tcoh-complete from figs/T6/t6-tcoh-complete.py, function plot; fig:tcoh-complete -->
+<metadata id="m3-figure">{"name": "t6-tcoh-complete", "source": "figs/T6/t6-tcoh-complete.py", "function": "plot", "labels": ["fig:tcoh-complete"], "sha256": "69840004adac02c04e753ddfdfc144ea4a3bce17756dba588cff8f0bd01524ca", "alt": "Two rows. The top row is P_1, P_0, P_0 star, P_1 star with arrows to the right, in the degrees 1, 0, -1, -2. Above the middle arrow sits Z, with the arrow epsilon from P_0 to Z and the arrow epsilon star from Z to P_0 star. The bottom row is Hom_G(P_1, M), M, M, P_1 tensor M with arrows to the left, and the arrow between the two copies of M is the norm N_G."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

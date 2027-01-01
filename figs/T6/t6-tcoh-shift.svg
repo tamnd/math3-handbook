@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.7pt" height="90.07pt" viewBox="0 0 352.7 90.07">
-<!-- figure t6-tcoh-shift from figs/T6/t6-tcoh-shift.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "t6-tcoh-shift", "source": "figs/T6/t6-tcoh-shift.py", "function": "plot", "labels": [], "sha256": "4e6471c828991eb191309b78e02ebb4c2fd597a24ae0df6c426991707c6bebc9", "alt": "Two rows. The first row is the exact sequence 0, I_G, Z[G], Z, 0, and on its right: the Tate group of M in degree q is the Tate group of I_G tensor M in degree q + 1. The second row is 0, Z, Z[G], J_G, 0, and on its right: the Tate group of J_G tensor M in degree q is the Tate group of M in degree q + 1. The two copies of Z[G] sit in shaded boxes."}</metadata>
+<!-- figure t6-tcoh-shift from figs/T6/t6-tcoh-shift.py, function plot; fig:tcoh-shift -->
+<metadata id="m3-figure">{"name": "t6-tcoh-shift", "source": "figs/T6/t6-tcoh-shift.py", "function": "plot", "labels": ["fig:tcoh-shift"], "sha256": "4e6471c828991eb191309b78e02ebb4c2fd597a24ae0df6c426991707c6bebc9", "alt": "Two rows. The first row is the exact sequence 0, I_G, Z[G], Z, 0, and on its right: the Tate group of M in degree q is the Tate group of I_G tensor M in degree q + 1. The second row is 0, Z, Z[G], J_G, 0, and on its right: the Tate group of J_G tensor M in degree q is the Tate group of M in degree q + 1. The two copies of Z[G] sit in shaded boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

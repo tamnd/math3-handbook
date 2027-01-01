@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.32pt" height="162.07pt" viewBox="0 0 271.32 162.07">
-<!-- figure t6-tcoh-hexagon from figs/T6/t6-tcoh-hexagon.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "t6-tcoh-hexagon", "source": "figs/T6/t6-tcoh-hexagon.py", "function": "plot", "labels": [], "sha256": "0e9e952633687baa5fef30898d9858cf35932b8790558bfc453160b3bf9b3ba9", "alt": "Six groups on a hexagon, joined by arrows in the clockwise order: H hat 0 of A, of B, of C, then H hat 1 of A, of B, of C, and back to H hat 0 of A. The two arrows from C to A are the connecting maps delta. Under each group is its order for A = Z, B = Z[C_2], C = Z_-: the orders 2, 1, 1, 1, 1, 2."}</metadata>
+<!-- figure t6-tcoh-hexagon from figs/T6/t6-tcoh-hexagon.py, function plot; fig:tcoh-hexagon -->
+<metadata id="m3-figure">{"name": "t6-tcoh-hexagon", "source": "figs/T6/t6-tcoh-hexagon.py", "function": "plot", "labels": ["fig:tcoh-hexagon"], "sha256": "0e9e952633687baa5fef30898d9858cf35932b8790558bfc453160b3bf9b3ba9", "alt": "Six groups on a hexagon, joined by arrows in the clockwise order: H hat 0 of A, of B, of C, then H hat 1 of A, of B, of C, and back to H hat 0 of A. The two arrows from C to A are the connecting maps delta. Under each group is its order for A = Z, B = Z[C_2], C = Z_-: the orders 2, 1, 1, 1, 1, 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
