@@ -249,8 +249,11 @@ func TestNormalBasis(t *testing.T) {
 	if n := NormalElements(4, 0b10011); n != 8 {
 		t.Errorf("F_16: %d normal elements", n)
 	}
-	if d := CyclotomicNormalDet(5, []int64{0, 1, 0, 0}); d.CmpAbs(big.NewInt(1)) != 0 {
+	if d := CyclotomicNormalDet(5, []int64{0, 1, 0, 0}); d.Cmp(big.NewInt(1)) != 0 {
 		t.Errorf("zeta_5 gives the determinant %v", d)
+	}
+	if d := CyclotomicNormalDet(5, []int64{1, 1, 0, 0}); d.Cmp(big.NewInt(-3)) != 0 {
+		t.Errorf("1 + zeta_5 gives the determinant %v", d)
 	}
 	if d := CyclotomicNormalDet(5, []int64{1, 0, 0, 0}); d.Sign() != 0 {
 		t.Errorf("1 gives the determinant %v", d)
