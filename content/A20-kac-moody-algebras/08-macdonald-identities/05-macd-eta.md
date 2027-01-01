@@ -26,7 +26,7 @@ The left side is a finite sum of terms $c_\mu e^{t(\mu \mid \dot\rho)}$. As $t \
 *Part 2.* Apply $\operatorname{ev}$ to @eq:macd-identity. On the left each factor $1 - q^ne^\alpha$ becomes $1 - q^n$, so the left side becomes $\varphi(q)^{\ell + |\dot\Delta|}$, and $\ell + |\dot\Delta| = \dim \dot{\mathfrak{g}}$. On the right, part 1 gives $\operatorname{ev}(\dot\chi(h^\vee\beta)) = d(h^\vee\beta)$.
 :::
 
-The proof does not use @thm:wchf-dimension itself, only the two homomorphisms from its proof. In case 2 of @lem:macd-chi, part 1 reads $d(\lambda) = \varepsilon(\dot w) \dim L(\mu)$. So the terms of @eq:macd-eta are signed dimensions of irreducible modules. For $\mathfrak{sl}_2$ we get $d(2k\alpha) = 4k + 1$ and $n(k\alpha) = 2k^2 + k$. This gives $\varphi^3 = \sum_k (4k + 1) q^{2k^2 + k}$, which is @eq:macd-cube with $j = 2k$ for $k \ge 0$ and $j = -2k - 1$ for $k < 0$.
+The proof does not use @thm:wchf-dimension itself, only one homomorphism from the proof of its part 1, $\psi_{\nu, t}$ with $\nu = \dot\rho$, and the formula for $\psi(J(\nu))$. In case 2 of @lem:macd-chi, part 1 reads $d(\lambda) = \varepsilon(\dot w) \dim L(\mu)$. So the terms of @eq:macd-eta are signed dimensions of irreducible modules. For $\mathfrak{sl}_2$ we get $d(2k\alpha) = 4k + 1$ and $n(k\alpha) = 2k^2 + k$. This gives $\varphi^3 = \sum_k (4k + 1) q^{2k^2 + k}$, which is @eq:macd-cube with $j = 2k$ for $k \ge 0$ and $j = -2k - 1$ for $k < 0$.
 
 ## The eighth power
 
@@ -49,7 +49,7 @@ where $n(\beta)$ comes from @eq:macd-exponent and $|\mu|^2 = \frac23(x^2 + xy + 
 
 Adding the terms gives
 $$ \varphi(q)^8 = 1 - 8q + 20q^2 - 70q^4 + 64q^5 + 56q^6 - 125q^8 - 160q^9 + \cdots . $$ {#eq:macd-phi8}
-No $\beta$ has $n(\beta) = 3$ or $n(\beta) = 7$. For $n(\beta) = 3$ we need $x^2 + xy + y^2 = 30$. Since $x^2 + xy + y^2 = (y + x/2)^2 + \frac34x^2$, this forces $x^2 \le 40$, and so $x \in \{-5, -2, 1, 4\}$, and the same for $y$. With $x \equiv y \pmod 9$, the value of $x^2 + xy + y^2$ is $3$, $12$, $21$, $48$ or $75$, never $30$. So the coefficient of $q^3$ in $\varphi^8$ is $0$, with no cancellation at all. @fig:macd-a2 shows the points $\dot\rho + 3\beta$.
+No $\beta$ has $n(\beta) \equiv 3 \pmod 4$. Indeed, $x^2 + xy + y^2 = 9n(\beta) + 3$. If one of $x, y$ is odd, then $x^2 + xy + y^2$ is odd. So if it is even, then $x$ and $y$ are both even, and it is divisible by $4$. For $n \equiv 3 \pmod 4$ the number $9n + 3$ is $\equiv 2 \pmod 4$, so it is not of this form. So the coefficient of $q^{4k+3}$ in $\varphi^8$ is $0$ for every $k \ge 0$, with no cancellation at all. @fig:macd-a2 shows the points $\dot\rho + 3\beta$.
 
 ::: figure fig:macd-a2 {fig=a20-macd-a2 width=0.75}
 The points $\dot\rho + 3\beta$ for the twelve $\beta$ with $n(\beta) \le 9$ in the plane of $\mathfrak{sl}_3$, each marked with $d(3\beta)$. The three lines are the walls of $\dot W$. Filled points have $d > 0$ and lie in the chambers of the rotations; hollow points have $d < 0$ and lie in the chambers of the reflections. No point lies on a wall.

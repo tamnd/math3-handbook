@@ -11,7 +11,7 @@ Let $\dot{\mathfrak{g}}$ be a simple Lie algebra, with the normalized form and t
 $$ |\dot\rho|^2 = \frac{h^\vee \dim \dot{\mathfrak{g}}}{12} . $$ {#eq:macd-strange}
 :::
 
-This is the **strange formula**. Macdonald quotes it under this name from the book of Freudenthal and de Vries [@macdonald1972, p. 95]. He and Demazure write it for the Killing form, where it reads $|\dot\rho|^2 = \dim \dot{\mathfrak{g}}/24$ [@demazure1977, p. 192]. The proof of @lem:macd-trace below shows that the two forms agree.
+This is the **strange formula**. Macdonald quotes it under this name from the book of Freudenthal and de Vries [@macdonald1972, p. 95]. He and Demazure write it for the Killing form, where it reads $|\dot\rho|^2 = \dim \dot{\mathfrak{g}}/24$ [@demazure1977, p. 192]. The proof of @lem:macd-trace below shows that the two versions of the formula agree.
 
 For $\mathfrak{sl}_2$ we have $\dot\rho = \alpha/2$, so $|\dot\rho|^2 = \frac12$, and $h^\vee \dim \dot{\mathfrak{g}}/12 = 2 \cdot 3/12 = \frac12$. For $\mathfrak{sl}_3$ we have $\dot\rho = \theta$, so $|\dot\rho|^2 = 2$, and $3 \cdot 8/12 = 2$. The table gives both sides for all types. The column $h^\vee$ is the table of @sec:gcmx-marks, and $\dim \dot{\mathfrak{g}} = \ell + |\dot\Delta|$.
 
@@ -30,56 +30,9 @@ For $\mathfrak{sl}_2$ we have $\dot\rho = \alpha/2$, so $|\dot\rho|^2 = \frac12$
 The last column is the product of the two before it, divided by $12$. The function `Strange` computes $|\dot\rho|^2$ instead from the coordinates of $\dot\rho$ and the Gram matrix of the simple roots. The test `TestStrange` compares the two numbers in exact fractions for every type of rank at most $8$, and it compares them with the table.
 
 ```go file=examples/A20/macdonald/macdonald.go region=strange
-// ints returns 6(α_i|α_j), which are integers, and 2ρ̇.
-func (f *Finite) ints() (g6 [][]int64, twoRho []int64) {
-    l := len(f.A)
-    g6 = make([][]int64, l)
-    twoRho = make([]int64, l)
-    for i := range l {
-        g6[i] = make([]int64, l)
-        for j := range l {
-            x := new(big.Rat).Mul(rat(6), f.Gram[i][j])
-            if !x.IsInt() {
-                panic("macdonald: 6(α_i|α_j) is not an integer")
-            }
-            g6[i][j] = x.Num().Int64()
-        }
-        twoRho[i] = new(big.Rat).Mul(rat(2), f.Rho[i]).Num().Int64()
-    }
-    return g6, twoRho
-}
-
 // Strange returns |ρ̇|^2 and h^∨ dim / 12, the two sides of the strange formula.
 func (f *Finite) Strange() (lhs, rhs *big.Rat) {
     return f.Form(f.Rho, f.Rho), big.NewRat(f.HDual*int64(f.Dim), 12)
-}
-
-// TraceForm reports whether Σ_{α>0} (α | x)(α | y) = h^∨ (x | y) for all x and y, by a check on the basis. It
-// compares Σ_{α>0} 6(α|α_i) 6(α|α_j) with 6h^∨ · 6(α_i|α_j).
-func (f *Finite) TraceForm() bool {
-    g6, _ := f.ints()
-    l := len(f.A)
-    pair := make([][]int64, len(f.Pos)) // 6(α|α_i)
-    for k, r := range f.Pos {
-        pair[k] = make([]int64, l)
-        for i := range l {
-            for j := range l {
-                pair[k][i] = add(pair[k][i], mul(int64(r[j]), g6[j][i]))
-            }
-        }
-    }
-    for i := range l {
-        for j := range l {
-            var s int64
-            for _, p := range pair {
-                s = add(s, mul(p[i], p[j]))
-            }
-            if s != mul(6*f.HDual, g6[i][j]) {
-                return false
-            }
-        }
-    }
-    return true
 }
 
 ```
@@ -111,7 +64,7 @@ The proof also gives $(\lambda, \mu)_\kappa = (\lambda \mid \mu)/(2h^\vee)$. So 
 
 ## The proof by the Laplace operator
 
-Let $E$ be the real span of $\dot\Delta$ in $\dot{\mathfrak{h}}^*$. The Killing form is positive definite on $E$ (@sec:rtsp-euclidean). The normalized form is the multiple by $c = 1/(2h^\vee) > 0$, so it is positive definite as well. Fix an orthonormal basis $\varepsilon_1, \dots, \varepsilon_\ell$ of $E$. Let $y_1, \dots, y_\ell$ be variables, and think of $\lambda = \sum_i y_i\varepsilon_i$ as a point of $E$ with variable coordinates. For $\mu = \sum_i \mu_i \varepsilon_i \in E$ put
+Let $E$ be the real span of $\dot\Delta$ in $\dot{\mathfrak{h}}^*$. The Killing form is positive definite on $E$ (@sec:rtsp-euclidean). On $E$ the normalized form is $2h^\vee$ times the Killing form, by the proof of @lem:macd-trace, so it is positive definite as well. Fix an orthonormal basis $\varepsilon_1, \dots, \varepsilon_\ell$ of $E$. Let $y_1, \dots, y_\ell$ be variables, and think of $\lambda = \sum_i y_i\varepsilon_i$ as a point of $E$ with variable coordinates. For $\mu = \sum_i \mu_i \varepsilon_i \in E$ put
 $$ L_\mu = (\mu \mid \lambda) = \sum_i \mu_i y_i , \qquad \Delta = \sum_i \frac{\partial^2}{\partial y_i^2} . $$
 Then $\partial L_\mu/\partial y_i = \mu_i$, and so
 $$ \Delta\, \frac{L_\mu^{k+2}}{(k + 2)!} = |\mu|^2\, \frac{L_\mu^k}{k!} \qquad (k \ge 0) . $$ {#eq:macd-laplace}
@@ -177,7 +130,7 @@ Demazure gives this form of Jacobi's identity [@demazure1977, p. 192]. For $\mat
 
 Now the sum in @eq:macd-eta-function has a clean shape. Put $\mu = \dot\rho + h^\vee\beta$. The number $d(h^\vee\beta)$ is $P(\mu)/P(\dot\rho)$, where $P(\mu) = \prod_{\alpha > 0} (\alpha \mid \mu)$ is the harmonic polynomial of the proof. So
 $$ \eta(q)^{\dim \dot{\mathfrak{g}}} = \frac{1}{P(\dot\rho)} \sum_{\mu \in \dot\rho + h^\vee M} P(\mu)\, q^{|\mu|^2/(2h^\vee)} . $$
-The sum runs over a shifted lattice. Each point counts with the value of a harmonic polynomial, and with $q$ to a multiple of its squared length. Without the factor $q^{1/24}$ the exponents would not be squared lengths. The strange formula is exactly what makes the factor $q^{1/24}$ of $\eta$ fit, as Macdonald remarks [@macdonald1972, p. 95].
+The sum runs over a shifted lattice. Each point counts with the value of a harmonic polynomial, and with $q$ to a multiple of its squared length. Without the factor $q^{1/24}$ the exponents would not be squared lengths. Macdonald remarks that the factor $q^{\dim \dot{\mathfrak{g}}/24}$ on the left is accounted for on the right by the strange formula [@macdonald1972, p. 95].
 
 ::: check chk:macd-strange
 1. For $B_2$, with the long roots of square length $2$, the positive roots are $\varepsilon_1 \pm \varepsilon_2$, $\varepsilon_1$ and $\varepsilon_2$. Find $\dot\rho$, check @eq:macd-strange, and check @eq:macd-trace for $\lambda = a\varepsilon_1 + b\varepsilon_2$.

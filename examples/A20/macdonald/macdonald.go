@@ -510,7 +510,6 @@ func (f *Finite) Form(x, y []*big.Rat) *big.Rat {
 	return s
 }
 
-// region strange
 // ints returns 6(α_i|α_j), which are integers, and 2ρ̇.
 func (f *Finite) ints() (g6 [][]int64, twoRho []int64) {
 	l := len(f.A)
@@ -530,10 +529,13 @@ func (f *Finite) ints() (g6 [][]int64, twoRho []int64) {
 	return g6, twoRho
 }
 
+// region strange
 // Strange returns |ρ̇|^2 and h^∨ dim / 12, the two sides of the strange formula.
 func (f *Finite) Strange() (lhs, rhs *big.Rat) {
 	return f.Form(f.Rho, f.Rho), big.NewRat(f.HDual*int64(f.Dim), 12)
 }
+
+// endregion
 
 // TraceForm reports whether Σ_{α>0} (α | x)(α | y) = h^∨ (x | y) for all x and y, by a check on the basis. It
 // compares Σ_{α>0} 6(α|α_i) 6(α|α_j) with 6h^∨ · 6(α_i|α_j).
@@ -562,8 +564,6 @@ func (f *Finite) TraceForm() bool {
 	}
 	return true
 }
-
-// endregion
 
 // Term is a term q^N χ̇(h^∨β) of the Macdonald identity; Beta is β in the basis of the simple roots.
 type Term struct {
@@ -788,3 +788,47 @@ func abs(x int64) int64 {
 	}
 	return x
 }
+
+// region dyson
+// DysonTau returns τ(1), ..., τ(n) from the Macdonald identity of sl5: τ(k) is the sum of
+// Π_{i<j} (v_i - v_j) / 288 over the integer vectors v with v_i ≡ i (mod 5), Σ v_i = 0 and Σ v_i^2 = 10k.
+func DysonTau(n int) []int64 {
+	r := 0
+	for r*r <= 10*n {
+		r++
+	}
+	tau := make([]int64, n+1)
+	v := make([]int64, 5)
+	var rec func(i int, sum, sq int64)
+	rec = func(i int, sum, sq int64) {
+		if sq > int64(10*n) {
+			return
+		}
+		if i == 5 {
+			if sum != 0 || sq%10 != 0 || sq == 0 {
+				return
+			}
+			p := int64(1)
+			for a := range 5 {
+				for b := a + 1; b < 5; b++ {
+					p = mul(p, v[a]-v[b])
+				}
+			}
+			if p%288 != 0 {
+				panic("macdonald: the product is not divisible by 288")
+			}
+			tau[sq/10] = add(tau[sq/10], p/288)
+			return
+		}
+		for x := -r; x <= r; x++ {
+			if ((x-(i+1))%5+5)%5 == 0 {
+				v[i] = int64(x)
+				rec(i+1, sum+int64(x), sq+int64(x*x))
+			}
+		}
+	}
+	rec(0, 0, 0)
+	return tau[1:]
+}
+
+// endregion

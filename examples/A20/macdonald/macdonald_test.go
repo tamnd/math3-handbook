@@ -265,3 +265,17 @@ func Example() {
 	// 4 [1 0] -35
 	// 5 [1 1] 64
 }
+
+func TestDysonTau(t *testing.T) {
+	const n = 12
+	delta := Euler(n - 1).Pow(24) // τ(k) is the coefficient of q^{k-1} in φ^24
+	got := DysonTau(n)
+	for k := 1; k <= n; k++ {
+		if got[k-1] != delta[k-1] {
+			t.Errorf("τ(%d) = %d, want %d", k, got[k-1], delta[k-1])
+		}
+	}
+	if fmt.Sprint(got[:4]) != "[1 -24 252 -1472]" {
+		t.Errorf("τ = %v", got[:4])
+	}
+}
