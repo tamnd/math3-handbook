@@ -35,7 +35,7 @@ title: Solutions
 :::
 
 ::: answer chk:agsc-smooth
-1. $\operatorname{Lie}(\mathrm{SL}_2) = \mathfrak{sl}_2$ has dimension $3$ (Section 1.1). It equals the Krull dimension, so $\mathrm{SL}_2$ is smooth by @prop:agsc-smooth.
+1. $\operatorname{Lie}(\mathrm{SL}_2) = \mathfrak{sl}_2$ has dimension $3$ (@ex:agsc-lie-examples). It equals the Krull dimension, so $\mathrm{SL}_2$ is smooth by @prop:agsc-smooth.
 2. Over $\mathbb{F}_5$, yes, since $6 \neq 0$ in $\mathbb{F}_5$ (@ex:agsc-not-smooth). Over $\mathbb{F}_3$, no: a derivation into $k_e$ satisfies $D(x^6 - 1) = 6D(x) = 0$ for every value $D(x)$, so $\dim \operatorname{Lie}(\mu_6) = 1$, while the Krull dimension of the finite algebra is $0$. Here $x^6 - 1 = (x^2 - 1)^3$ over $\mathbb{F}_3$.
 3. At the same place as for $\mu_p$. Here $A = k[x]/(x^p)$, $I = (x)$ and $n = 1$. The polynomial $P = T^p$ satisfies $P(x) = 0 \in I^{p+1}$ and $\partial P/\partial T = 0$. Euler's formula gives $p \cdot P = 0$, and $p = 0$ in $k$.
 :::
