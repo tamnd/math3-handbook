@@ -33,7 +33,7 @@ Let $\sigma^k \to \sigma$ be as in @def:exgm-perfect-equilibrium.
 
 Part 1. For each $t_i \in S_i$ we have $u_i(\sigma_i, \sigma^k_{-i}) \ge u_i(t_i, \sigma^k_{-i})$. The payoffs are polynomials in the probabilities (@prop:sgam-multilinear), so in the limit $u_i(\sigma_i, \sigma_{-i}) \ge u_i(t_i, \sigma_{-i})$, and $\sigma$ is a Nash equilibrium.
 
-Part 2. Let $\tau_i$ weakly dominate $s_i$, with $u_i(\tau_i, s_{-i}) > u_i(s_i, s_{-i})$ for the profile $s_{-i}$. The profile $\sigma^k_{-i}$ gives $s_{-i}$ positive probability, so $u_i(\tau_i, \sigma^k_{-i}) > u_i(s_i, \sigma^k_{-i})$. So $s_i$ is not a best response to $\sigma^k_{-i}$, and the best response $\sigma_i$ gives it probability $0$.
+Part 2. Let $\tau_i$ weakly dominate $s_i$, with $u_i(\tau_i, s_{-i}) > u_i(s_i, s_{-i})$ for some profile $s_{-i}$. The profile $\sigma^k_{-i}$ gives $s_{-i}$ positive probability, so $u_i(\tau_i, \sigma^k_{-i}) > u_i(s_i, \sigma^k_{-i})$. So $s_i$ is not a best response to $\sigma^k_{-i}$, and the best response $\sigma_i$ gives it probability $0$.
 
 Part 3. The plan is to force each pure strategy to have probability at least $\eta$, to find an equilibrium of this constrained game by a fixed point theorem, and to let $\eta \to 0$.
 

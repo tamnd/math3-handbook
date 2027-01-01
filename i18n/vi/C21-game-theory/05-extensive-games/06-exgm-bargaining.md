@@ -1,7 +1,7 @@
 ---
 title: "Mặc cả bằng đề nghị luân phiên"
 source: content/C21-game-theory/05-extensive-games/06-exgm-bargaining.md
-source_hash: "fb91e687"
+source_hash: "61a1786a"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Cho $0 < \delta_1, \delta_2 < 1$. Trò chơi mặc cả bằng đề nghị luâ
 ::: proof
 Kế hoạch là: kiểm tra bộ chiến lược $s$ đã nêu bằng @prop:exgm-one-shot; rồi chặn các lợi ích cân bằng từ trên và từ dưới cho đến khi các cận gặp nhau; rồi đọc ra các chiến lược.
 
-Sự tồn tại. Ta kiểm tra các độ lệch một bước của $s$ theo đơn vị của kỳ hiện tại. Cho người chơi $j$ trả lời một đề nghị cho cô $y$. Nếu cô chấp nhận, cô nhận $y$. Nếu cô từ chối rồi đi theo $s$, cô đề nghị trong kỳ tiếp theo, đề nghị $(x_j^*, 1 - x_j^*)$ của cô cho chính mình được chấp nhận, và cô nhận $\delta_j x_j^*$. Vậy chấp nhận khi và chỉ khi $y \ge \delta_j x_j^*$ là tối ưu. Cho người chơi $i$ đề nghị. Một đề nghị cho $j$ ít nhất $\delta_j x_j^*$ được chấp nhận và cho $i$ nhiều nhất $1 - \delta_j x_j^* = x_i^*$, với dấu bằng khi phần đó là $\delta_j x_j^*$. Một đề nghị cho $j$ ít hơn bị từ chối; khi đó $j$ dành cho $i$ phần $\delta_i x_i^*$, mà $i$ chấp nhận, và $i$ nhận $\delta_i^2 x_i^* < x_i^*$. Vậy không độ lệch một bước nào có lợi, và $s$ hoàn hảo trò chơi con theo @prop:exgm-one-shot.
+Sự tồn tại. Ta kiểm tra các chiến lược lệch một bước khỏi $s$ theo đơn vị của kỳ hiện tại. Cho người chơi $j$ trả lời một đề nghị dành cho cô phần $y$. Nếu cô chấp nhận, cô nhận $y$. Nếu cô từ chối rồi đi theo $s$, cô đề nghị trong kỳ tiếp theo, đề nghị của cô, dành cho cô phần $x_j^*$, được chấp nhận, và cô nhận $\delta_j x_j^*$. Vậy chấp nhận khi và chỉ khi $y \ge \delta_j x_j^*$ là tối ưu. Cho người chơi $i$ đề nghị. Một đề nghị cho $j$ ít nhất $\delta_j x_j^*$ được chấp nhận và cho $i$ nhiều nhất $1 - \delta_j x_j^* = x_i^*$, với dấu bằng khi phần đó là $\delta_j x_j^*$. Một đề nghị cho $j$ ít hơn bị từ chối; khi đó $j$ dành cho $i$ phần $\delta_i x_i^*$, mà $i$ chấp nhận, và $i$ nhận $\delta_i^2 x_i^* < x_i^*$. Vậy không chiến lược lệch một bước nào có lợi, và $s$ hoàn hảo trò chơi con theo @prop:exgm-one-shot.
 
 Các cận. Đặt $M_i$ và $m_i$ là cận trên đúng và cận dưới đúng của các lợi ích của người chơi $i$ trên mọi cân bằng hoàn hảo trò chơi con của $G_i$, theo đơn vị của kỳ đầu tiên của $G_i$. Theo phần thứ nhất, áp dụng cho cả hai trò chơi, các tập này khác rỗng, và $0 \le m_i \le M_i \le 1$. Một cân bằng hoàn hảo trò chơi con cho một cân bằng hoàn hảo trò chơi con của mỗi trò chơi con. Sau một lần từ chối trong $G_i$, trò chơi con là một bản sao của $G_j$ bắt đầu muộn hơn một kỳ. Vậy, theo đơn vị của kỳ đầu tiên của $G_i$, người chơi $j$ nhận ít nhất $\delta_j m_j$ và nhiều nhất $\delta_j M_j$ sau một lần từ chối.
 

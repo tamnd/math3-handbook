@@ -64,7 +64,7 @@ Trò chơi của @ex:exgm-depth-three. Mỗi nút cho thấy giá trị quy nạ
 
 ## Các trò chơi vô hạn
 
-Trong một trò chơi vô hạn, các chiến lược là các hàm trên các tập vô hạn, và các lịch sử kết thúc có thể vô hạn. Trong trò chơi mặc cả của @sec:exgm-bargaining, các người chơi lần lượt đưa ra các đề nghị, lịch sử là danh sách các đề nghị và các câu trả lời cho đến lúc đó, và một lịch sử vô hạn có nghĩa là họ không bao giờ đồng ý. Mỗi lịch sử mà sau đó một người chơi đưa ra một đề nghị có vô hạn con, mỗi con ứng với một đề nghị trong $[0, 1]$. Không có gì trong các định nghĩa trên cần tính hữu hạn, trừ các tổng trên các nước đi may rủi. Các trò chơi vô hạn của bài viết không có nước đi may rủi; @exr:exgm-breakdown nói cách xử lý một trò chơi như vậy có các nước đi may rủi.
+Trong một trò chơi vô hạn, các chiến lược là các hàm trên các tập vô hạn, và các lịch sử kết thúc có thể vô hạn. Trong trò chơi mặc cả của @sec:exgm-bargaining, các người chơi lần lượt đưa ra các đề nghị, lịch sử là danh sách các đề nghị và các câu trả lời cho đến lúc đó, và một lịch sử vô hạn có nghĩa là họ không bao giờ đồng ý. Mỗi lịch sử mà sau đó một người chơi đưa ra một đề nghị có vô hạn con, mỗi con ứng với một đề nghị trong $[0, 1]$. Không có gì trong các định nghĩa trên cần tính hữu hạn, trừ các tổng trên các nước đi may rủi. Các trò chơi vô hạn trong phần chính của chương không có nước đi may rủi; @exr:exgm-breakdown nói cách xử lý một trò chơi vô hạn có các nước đi may rủi.
 
 ::: check chk:exgm-trees
 1. Trong trò chơi gia nhập, liệt kê $Z$ và các tập $H_i$, và đếm các chiến lược thuần bằng @prop:exgm-strategic-form.

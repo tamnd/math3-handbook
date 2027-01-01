@@ -1,7 +1,7 @@
 ---
 title: "Cân bằng hoàn hảo và cân bằng tuần tự"
 source: content/C21-game-theory/05-extensive-games/07-exgm-perfect.md
-source_hash: "5b69a90c"
+source_hash: "cbe225b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Quy nạp lùi thử một nước đi tại một nút mà người chơi biết lịch sử. Khi có các tập thông tin, một người chơi có thể đi tại một tập các nút. Khi đó một trò chơi con chỉ có thể bắt đầu tại một lịch sử $h$ mà tự nó là một tập thông tin và sao cho mọi tập thông tin nằm trong $\Gamma(h)$ hoặc nằm ngoài nó. Một bộ chiến lược là *hoàn hảo trò chơi con* nếu nó cho một cân bằng Nash trong mỗi trò chơi con. Nhiều trò chơi có ít trò chơi con, và khi đó phép thử này yếu.
 
 ::: example ex:exgm-two-doors (Hai cửa vào thị trường)
-Đổi trò chơi gia nhập. Người gia nhập có thể đứng ngoài, với các lợi ích $(0, 2)$, hoặc vào bằng một trong hai đường, $\mathrm{In}_1$ hoặc $\mathrm{In}_2$, và người đương nhiệm thấy rằng người gia nhập đã vào nhưng không thấy bằng đường nào. Sau $\mathrm{In}_1$, chống trả cho $(-1, -1)$ và nhượng bộ cho $(1, 1)$. Sau $\mathrm{In}_2$, chống trả cho $(-2, -1)$ và nhượng bộ cho $(0, 0)$. Trò chơi con duy nhất là toàn bộ trò chơi, nên mọi cân bằng Nash đều hoàn hảo trò chơi con, và $(\mathrm{Out}, F)$ là một cân bằng như vậy: trước $F$, người gia nhập nhận $-1$ hoặc $-2$ nếu nó vào. Nhưng tại tập thông tin của mình, người đương nhiệm nhận $-1$ khi chống trả và $0$ hoặc $1$ khi nhượng bộ, bất kể người gia nhập đã vào bằng đường nào. Lời đe dọa rỗng tuếch như ở @sec:exgm-opening.
+Đổi trò chơi gia nhập. Người gia nhập có thể đứng ngoài, với các lợi ích $(0, 2)$, hoặc vào bằng một trong hai đường, $\mathrm{In}_1$ hoặc $\mathrm{In}_2$, và người đương nhiệm thấy rằng người gia nhập đã vào nhưng không thấy bằng đường nào. Sau $\mathrm{In}_1$, chống trả cho $(-1, -1)$ và nhượng bộ cho $(1, 1)$. Sau $\mathrm{In}_2$, chống trả cho $(-2, -1)$ và nhượng bộ cho $(0, 0)$. Trò chơi con duy nhất là toàn bộ trò chơi, nên mọi cân bằng Nash đều hoàn hảo trò chơi con, và $(\mathrm{Out}, F)$ là một cân bằng như vậy: trước $F$, người gia nhập nhận $-1$ hoặc $-2$ nếu nó vào. Nhưng tại tập thông tin của mình, người đương nhiệm nhận $-1$ khi chống trả và $0$ hoặc $1$ khi nhượng bộ, bất kể người gia nhập đã vào bằng đường nào. Lời đe dọa cũng rỗng tuếch như ở @sec:exgm-opening.
 :::
 
 Mục này cho hai cách thử các nước đi ngoài đường đi của ván. Cách thứ nhất cho mọi người chơi mắc sai lầm với các xác suất nhỏ, để mọi tập thông tin đều được đi đến. Cách thứ hai cho mỗi người chơi một niềm tin tại mỗi tập thông tin của cô.
@@ -37,11 +37,11 @@ Cho $\sigma^k \to \sigma$ như trong @def:exgm-perfect-equilibrium.
 
 Phần 1. Với mỗi $t_i \in S_i$ ta có $u_i(\sigma_i, \sigma^k_{-i}) \ge u_i(t_i, \sigma^k_{-i})$. Các lợi ích là các đa thức theo các xác suất (@prop:sgam-multilinear), nên qua giới hạn $u_i(\sigma_i, \sigma_{-i}) \ge u_i(t_i, \sigma_{-i})$, và $\sigma$ là một cân bằng Nash.
 
-Phần 2. Cho $\tau_i$ trội yếu $s_i$, với $u_i(\tau_i, s_{-i}) > u_i(s_i, s_{-i})$ với bộ chiến lược $s_{-i}$. Bộ chiến lược $\sigma^k_{-i}$ cho $s_{-i}$ xác suất dương, nên $u_i(\tau_i, \sigma^k_{-i}) > u_i(s_i, \sigma^k_{-i})$. Vậy $s_i$ không là một phản ứng tốt nhất với $\sigma^k_{-i}$, và phản ứng tốt nhất $\sigma_i$ cho nó xác suất $0$.
+Phần 2. Cho $\tau_i$ trội yếu $s_i$, với $u_i(\tau_i, s_{-i}) > u_i(s_i, s_{-i})$ với một bộ chiến lược $s_{-i}$ nào đó. Bộ chiến lược $\sigma^k_{-i}$ cho $s_{-i}$ xác suất dương, nên $u_i(\tau_i, \sigma^k_{-i}) > u_i(s_i, \sigma^k_{-i})$. Vậy $s_i$ không là một phản ứng tốt nhất với $\sigma^k_{-i}$, và phản ứng tốt nhất $\sigma_i$ cho nó xác suất $0$.
 
 Phần 3. Kế hoạch là buộc mỗi chiến lược thuần có xác suất ít nhất $\eta$, tìm một cân bằng của trò chơi bị ràng buộc này bằng một định lý điểm bất động, và cho $\eta \to 0$.
 
-Cho $0 < \eta < \min_i 1/|S_i|$, và đặt $\Delta_i^\eta$ là tập các $\sigma_i \in \Delta(S_i)$ với $\sigma_i(s_i) \ge \eta$ với mỗi $s_i$. Tập này compact và lồi, và nó chứa phân phối đều. Trò chơi với các tập chiến lược $\Delta_i^\eta$ và các lợi ích hỗn hợp là một trò chơi lõm, vì các lợi ích liên tục và affine theo $\sigma_i$ (@prop:sgam-multilinear). Theo @thm:nfix-concave-games, nó có một cân bằng $\sigma^\eta$, và cân bằng này hoàn toàn hỗn hợp. Cho $s_i$ là một chiến lược thuần không là phản ứng tốt nhất với $\sigma^\eta_{-i}$, và cho $t_i$ là một chiến lược thuần là phản ứng tốt nhất. Nếu $\sigma^\eta_i(s_i) > \eta$, chuyển khối lượng $d = \sigma^\eta_i(s_i) - \eta$ từ $s_i$ sang $t_i$. Chiến lược mới nằm trong $\Delta_i^\eta$, và lợi ích của $i$ tăng thêm $d \, ( u_i(t_i, \sigma^\eta_{-i}) - u_i(s_i, \sigma^\eta_{-i}) ) > 0$, điều này không thể xảy ra. Vậy $\sigma^\eta_i(s_i) = \eta$.
+Cho $0 < \eta < \min_i 1/|S_i|$, và đặt $\Delta_i^\eta$ là tập các $\sigma_i \in \Delta(S_i)$ với $\sigma_i(s_i) \ge \eta$ với mỗi $s_i$. Tập này compact và lồi, và nó chứa phân phối đều. Trò chơi với các tập chiến lược $\Delta_i^\eta$ và các lợi ích hỗn hợp là một trò chơi lõm, vì các lợi ích liên tục và afin theo $\sigma_i$ (@prop:sgam-multilinear). Theo @thm:nfix-concave-games, nó có một cân bằng $\sigma^\eta$, và cân bằng này hoàn toàn hỗn hợp. Cho $s_i$ là một chiến lược thuần không là phản ứng tốt nhất với $\sigma^\eta_{-i}$, và cho $t_i$ là một chiến lược thuần là phản ứng tốt nhất. Nếu $\sigma^\eta_i(s_i) > \eta$, chuyển khối lượng $d = \sigma^\eta_i(s_i) - \eta$ từ $s_i$ sang $t_i$. Chiến lược mới nằm trong $\Delta_i^\eta$, và lợi ích của $i$ tăng thêm $d \, ( u_i(t_i, \sigma^\eta_{-i}) - u_i(s_i, \sigma^\eta_{-i}) ) > 0$, điều này không thể xảy ra. Vậy $\sigma^\eta_i(s_i) = \eta$.
 
 Lấy $\eta_k \to 0$. Các bộ chiến lược $\sigma^{\eta_k}$ nằm trong tập compact $\prod_i \Delta(S_i)$, nên theo định lý Bolzano-Weierstrass, một dãy con hội tụ đến một $\sigma$ nào đó; ta chỉ giữ dãy con này. Nếu $\sigma_i(s_i) > 0$, thì $\sigma^{\eta_k}_i(s_i) > \eta_k$ với mọi $k$ đủ lớn, nên $s_i$ là một phản ứng tốt nhất với $\sigma^{\eta_k}_{-i}$. Có hữu hạn chiến lược thuần. Vậy có một $k_0$ sao cho, với $k \ge k_0$ và mỗi $i$, mọi chiến lược thuần trong giá của $\sigma_i$ là một phản ứng tốt nhất với $\sigma^{\eta_k}_{-i}$. Khi đó $\sigma_i$ cũng vậy. Phần đuôi $(\sigma^{\eta_k})_{k \ge k_0}$ cho thấy $\sigma$ hoàn hảo.
 :::

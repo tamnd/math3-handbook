@@ -21,7 +21,7 @@ Trong một cây có độ sâu bốn, mỗi lịch sử có độ dài nhỏ h�
 :::
 
 ::: exercise exr:exgm-ultimatum-cents {level=1}
-Trong trò chơi tối hậu thư của @ex:exgm-ultimatum, cho các đề nghị là các số nguyên xu $y \in \{ 0, 1, \dots, 100 \}$. Tìm mọi cân bằng hoàn hảo trò chơi con bằng các chiến lược thuần.
+Trong trò chơi tối hậu thư của @ex:exgm-ultimatum, cho các đề nghị là các số nguyên xu $y \in \{ 0, 1, \dots, 100 \}$. Tìm mọi cân bằng hoàn hảo trò chơi con trong các chiến lược thuần.
 :::
 
 ::: exercise exr:exgm-depth-three-nash {level=2}
