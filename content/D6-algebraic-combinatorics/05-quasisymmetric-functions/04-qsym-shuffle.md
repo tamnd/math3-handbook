@@ -30,6 +30,7 @@ For part 1, let $P$ be the disjoint union of the chains $a_1 <_P \dots <_P a_k$ 
 A map $\sigma$ on $P$ is a $(P, \theta)$-partition exactly when its restrictions to the two chains are P-partitions of the chains. Indeed, the conditions of @def:qsym-p-partition only speak about comparable pairs, and these lie in one chain. The monomial of $\sigma$ is the product of the monomials of the two restrictions. So $K_{P, \theta}$ is the product of the functions of the two chains. By the case of a chain in @sec:qsym-p-partitions, these are $F_{k, \operatorname{Des}(u)}$ and $F_{l, \operatorname{Des}(v)}$.
 
 A linear extension of $P$ keeps the order of the $a_i$ and the order of the $b_j$. It can mix the two lists in any way. Replace each $a_i$ by $u_i$ and each $b_j$ by $v_j$. This gives a bijection from the linear extensions to $\operatorname{Sh}(u, v)$. The word of the linear extension in $\mathcal{L}(P, \theta)$ has the same descents as the shuffle, since $\theta$ keeps the comparisons. So @thm:qsym-fundamental-lemma gives @eq:qsym-shuffle.
+
 For part 2, let $c_S$ be the number of shuffles with the descent set $S$. By part 1, $\sum_S c_S F_{n, S}$ equals the left side of @eq:qsym-shuffle, which depends only on $k$, $l$, $\operatorname{Des}(u)$ and $\operatorname{Des}(v)$. The $F_{n, S}$ are linearly independent by part 4 of @prop:qsym-bases. So the coefficients $c_S$ are fixed by the left side.
 :::
 
