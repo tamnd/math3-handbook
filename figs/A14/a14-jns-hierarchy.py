@@ -1,7 +1,7 @@
 """A14, Chapter 9, fig:jns-hierarchy. The conditions of Chapters 8 and 9: Pixley term and arithmetical (both ways),
-arithmetical to CP and CD, majority term to near-unanimity term to CD, and CP and CD to CM. Checked: on {0, 1} the
-lattice median is a majority term and a near-unanimity term of arity 4 after a dummy variable, and the Boolean term
-(x ^ z) v (x ^ y' ^ z') v (x' ^ y' ^ z) is a Pixley term."""
+arithmetical to CP and CD, majority term to near-unanimity term to CD, and CP and CD to CM. The asserts check examples only,
+not the arrows: on {0, 1} the lattice median is a majority term and a near-unanimity term of arity 4 after a dummy
+variable, and the Boolean term (x ^ z) v (x ^ y' ^ z') v (x' ^ y' ^ z) is a Pixley term."""
 
 from itertools import product
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.11pt" height="133.27pt" viewBox="0 0 193.11 133.27">
 <!-- figure a14-jns-opening from figs/A14/a14-jns-opening.py, function opening; fig:jns-opening -->
-<metadata id="m3-figure">{"name": "a14-jns-opening", "source": "figs/A14/a14-jns-opening.py", "function": "opening", "labels": ["fig:jns-opening"], "sha256": "cdb053de8d56ac9e2286f817eeb2d8dce8b3d5010145cea2ee9228ecd4caaf45", "alt": "A Hasse diagram of four varieties. At the bottom, the trivial variety. Above it, V(2), the distributive lattices. Above V(2), side by side, V(M3) on the left and V(N5) on the right. Dashed lines go up from both to the larger varieties of lattices."}</metadata>
+<metadata id="m3-figure">{"name": "a14-jns-opening", "source": "figs/A14/a14-jns-opening.py", "function": "opening", "labels": ["fig:jns-opening"], "sha256": "e9145612695479c1e23546fb1a9d373be0c1411fcd1aafcf25e42827301e73d3", "alt": "A Hasse diagram of four varieties. At the bottom, the trivial variety. Above it, V(2), the distributive lattices. Above V(2), side by side, V(M3) on the left and V(N5) on the right. Dashed lines go up from both to the larger varieties of lattices."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.16pt" height="123.04pt" viewBox="0 0 356.16 123.04">
 <!-- figure a14-jns-hierarchy from figs/A14/a14-jns-hierarchy.py, function hierarchy; fig:jns-hierarchy -->
-<metadata id="m3-figure">{"name": "a14-jns-hierarchy", "source": "figs/A14/a14-jns-hierarchy.py", "function": "hierarchy", "labels": ["fig:jns-hierarchy"], "sha256": "e26c532a3c343cca4c877cc15e103a6a7f4632d13b6d760ac99a11802aac49be", "alt": "Seven boxes joined by arrows. At the top left, Pixley term, with a double arrow to arithmetical. From arithmetical, arrows go down to CP and to CD. At the top right, majority term has an arrow down to near-unanimity term, which has an arrow left to CD. At the bottom, CM receives arrows from CP and from CD."}</metadata>
+<metadata id="m3-figure">{"name": "a14-jns-hierarchy", "source": "figs/A14/a14-jns-hierarchy.py", "function": "hierarchy", "labels": ["fig:jns-hierarchy"], "sha256": "eade802cfd2ad82b5f8e6fad9041c1c556496fe97ca6dd4393b342cfe7c6b17a", "alt": "Seven boxes joined by arrows. At the top left, Pixley term, with a double arrow to arithmetical. From arithmetical, arrows go down to CP and to CD. At the top right, majority term has an arrow down to near-unanimity term, which has an arrow left to CD. At the bottom, CM receives arrows from CP and from CD."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
