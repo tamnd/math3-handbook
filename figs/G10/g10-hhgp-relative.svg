@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.33pt" height="137.15pt" viewBox="0 0 277.33 137.15">
 <!-- figure g10-hhgp-relative from figs/G10/g10-hhgp-relative.py, function plot; fig:hhgp-relative -->
-<metadata id="m3-figure">{"name": "g10-hhgp-relative", "source": "figs/G10/g10-hhgp-relative.py", "function": "plot", "labels": ["fig:hhgp-relative"], "sha256": "c9624e97b414b9c2008a1f7cba3be196d6810c342a00a524f57b26848055e42b", "alt": "Two pictures. Left: a square whose bottom edge is thick and coloured, with the label I one goes to A, while the other three edges are thick and black, with the label J one goes to x zero. Right: a cube seen from above and in front, with its bottom face tinted in the same colour and labelled I two goes to A; the other five faces form J two, which goes to x zero. Three edges at the far lower corner are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "g10-hhgp-relative", "source": "figs/G10/g10-hhgp-relative.py", "function": "plot", "labels": ["fig:hhgp-relative"], "sha256": "77309cf415982b0c84693e2a3e22d90a35b33f5e30f3ed0bbc086b52de63a5f9", "alt": "Two pictures. Left: a square whose bottom edge is thick and coloured, with the label I one times zero goes to A, while the other three edges are thick and black, with the label J one goes to x zero. Right: a cube seen from above and in front, with its bottom face tinted in the same colour and labelled I two times zero goes to A; the other five faces form J two, which goes to x zero. Three edges at the far lower corner are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

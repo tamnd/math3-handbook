@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm đồng luân"
 source: content/G10-homotopy-theory/01-higher-homotopy-groups/02-hhgp-groups.md
-source_hash: "b5ddfd0c"
+source_hash: "50313526"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,8 +75,8 @@ $$ (a +_2 b) +_1 (d +_2 e) = (a +_1 d) +_2 (b +_1 e) . $$ {#eq:hhgp-interchange}
 Cả hai vế đều là $a(2 s_1, 2 s_2, \ldots)$ tại nơi $s_1, s_2 \le \frac12$, $b(2 s_1, 2 s_2 - 1, \ldots)$ tại nơi $s_1 \le \frac12 \le s_2$, $d(2 s_1 - 1, 2 s_2, \ldots)$ tại nơi $s_2 \le \frac12 \le s_1$, và $e(2 s_1 - 1, 2 s_2 - 1, \ldots)$ tại nơi $s_1, s_2 \ge \frac12$. Bây giờ
 $$ f +_1 g \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \simeq f +_2 g , $$
 nên $+_1$ và $+_2$ cho cùng một tổng trên các lớp. Cũng có
-$$ f +_1 g \simeq (c +_2 f) +_1 (g +_2 c) = (c +_1 g) +_2 (f +_1 c) \simeq g +_2 f , $$
-và $g +_2 f \simeq g +_1 f$ theo chuỗi thứ nhất. Vậy nhóm là nhóm abel. Với $i \ge 3$, cùng hai chuỗi đó với các tọa độ $s_1$ và $s_i$ chỉ ra rằng $+_i$ và $+_1$ trùng nhau.
+$$ f +_1 g \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \simeq (c +_1 f) +_2 (g +_1 c) = (c +_2 g) +_1 (f +_2 c) \simeq g +_1 f , $$
+theo @eq:hhgp-interchange dùng hai lần và các luật đơn vị của phần 1. Vậy nhóm là nhóm abel. Với $i \ge 3$, cùng hai chuỗi đó với các tọa độ $s_1$ và $s_i$ chỉ ra rằng $+_i$ và $+_1$ trùng nhau.
 :::
 
 ::: figure fig:hhgp-commute {fig=g10-hhgp-commute width=0.95}
@@ -109,7 +109,7 @@ Với $n = 0$, cùng quy tắc đó cho một ánh xạ giữa các tập có đ
 
 Một ánh xạ từ một mặt cầu là đồng luân không theo nghĩa bảo toàn điểm gốc khi và chỉ khi nó là đồng luân không theo nghĩa tự do. Điều này cho phép ta dùng các kết quả về đồng luân tự do.
 
-::: lemma lem:hhgp-based-null (Đồng luân không bảo toàn điểm gốc và tự do) {lean="none: math3-lean chưa gắn với nhãn này"}
+::: lemma lem:hhgp-based-null (Tính đồng luân không theo nghĩa bảo toàn điểm gốc và theo nghĩa tự do) {lean="none: math3-lean chưa gắn với nhãn này"}
 Cho $i \ge 0$ và cho $g \colon (S^i, s_0) \to (X, x_0)$ là một ánh xạ bảo toàn điểm gốc. Nếu $g$ đồng luân với một ánh xạ hằng, thì $g$ đồng luân tương đối với $s_0$ với ánh xạ hằng nhận giá trị $x_0$.
 :::
 

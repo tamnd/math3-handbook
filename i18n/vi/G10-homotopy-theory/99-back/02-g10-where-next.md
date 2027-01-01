@@ -26,7 +26,7 @@ Chương 10 dựng các phổ CW và phạm trù đồng luân của chúng. G35
 
 ## G28 Lý thuyết phẫu thuật
 
-Lý thuyết phẫu thuật hỏi những không gian nào tương đương đồng luân với các đa tạp đóng, và có bao nhiêu đa tạp trong một kiểu đồng luân. Công cụ đầu tiên của nó từ lý thuyết đồng luân là thớ hóa có một mặt cầu làm thớ. Một đa tạp đóng cho một thớ hóa như vậy, thớ hóa pháp tuyến Spivak.
+Lý thuyết phẫu thuật hỏi những không gian nào tương đương đồng luân với các đa tạp đóng, và có bao nhiêu đa tạp trong một kiểu đồng luân. Công cụ đầu tiên của nó từ lý thuyết đồng luân là thớ hóa có một mặt cầu làm thớ. Một đa tạp đóng cho một thớ hóa như vậy, thớ hóa pháp Spivak.
 
 ## X1 Phạm trù bậc cao
 

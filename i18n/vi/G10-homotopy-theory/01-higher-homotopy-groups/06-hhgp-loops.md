@@ -1,7 +1,7 @@
 ---
 title: "Không gian vòng và phép treo"
 source: content/G10-homotopy-theory/01-higher-homotopy-groups/06-hhgp-loops.md
-source_hash: "f4200b12"
+source_hash: "a87c870e"
 translator: agent
 reviewed_by: ""
 ---

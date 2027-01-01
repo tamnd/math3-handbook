@@ -65,7 +65,7 @@ The two sums use different coordinates: the sum in $\pi_n(\Omega X)$ uses $s_1$,
 The map $\kappa_X \colon X \to \Omega \Sigma X$, $\kappa_X(x)(t) = t \wedge x$, is the map $f^\sharp$ of @thm:hhgp-suspension-loop for $f = \mathrm{id}$, so it is a based map.
 
 ::: definition def:hhgp-suspension-map (The suspension homomorphism) {lean="none: math3-lean has no tie to this label yet"}
-Let $i \ge 0$. The **suspension homomorphism** $E \colon \pi_i(X, x_0) \to \pi_{i+1}(\Sigma X)$ sends the class of $f \colon (I^i, \partial I^i) \to (X, x_0)$ to the class of $(t, s) \mapsto t \wedge f(s)$. For $i = 0$ it is a map of based sets, and for $i \ge 1$ it is a homomorphism, as the next paragraph shows.
+Let $i \ge 0$. The **suspension homomorphism** $E \colon \pi_i(X, x_0) \to \pi_{i+1}(\Sigma X)$ sends the class of $f \colon (I^i, \partial I^i) \to (X, x_0)$ to the class of $(t, s) \mapsto t \wedge f(s)$. For $i = 0$ it is a map of pointed sets, and for $i \ge 1$ it is a homomorphism, as the next paragraph shows.
 :::
 
 The map $(\kappa_X)_*$ sends $[f]$ to the class of $s \mapsto (t \mapsto t \wedge f(s))$, and @cor:hhgp-loop-shift sends that class to $E[f]$. So $E$ is the composite of $(\kappa_X)_*$ and the bijection of @cor:hhgp-loop-shift. For $i \ge 1$ both are homomorphisms (@prop:hhgp-induced), so $E$ is a homomorphism. The construction also shows that $E$ is well defined. In terms of spheres, $E[f] = [\Sigma f]$ after the identification of @eq:hhgp-sphere-suspension. For the identity of $S^n$, @eq:hhgp-sphere-suspension gives
