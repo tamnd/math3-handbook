@@ -119,7 +119,7 @@ Their sum is $35 = \binom{7}{3}$, and the top dimension is $12 = 3 \cdot 4$, as 
 :::
 
 ::: solution exr:clsp-tangent-gr
-*Part (a).* Let $P(t)$ be a smooth curve in $\mathcal{P}$ with $P(0) = P$ and $P'(0) = X$. Then $X$ is symmetric, and the derivative of $P(t)^2 = P(t)$ gives $X P + P X = X$. Multiply this equation by $P$ on both sides: $2 P X P = P X P$, so $P X P = 0$. Multiply it by $I - P$ on both sides: $0 = (I - P) X (I - P)$. So
+*Part (a).* Let $P(t)$ be a smooth curve in $\mathcal{P}$ with $P(0) = P$ and $P'(0) = X$. Then $X$ is symmetric, and the derivative of $P(t)^2 = P(t)$ gives $X P + P X = X$. Multiply this equation by $P$ on the left and on the right: $2 P X P = P X P$, so $P X P = 0$. Multiply it by $I - P$ on the left and on the right: $0 = (I - P) X (I - P)$. So
 $$ X = P X P + P X (I - P) + (I - P) X P + (I - P) X (I - P) = P X (I - P) + (I - P) X P . $$
 Let $W_P$ be the space of the symmetric $X$ of this form. Such an $X$ is determined by $A = (I - P) X P$, since $P X (I - P) = A^T$. Here $A$ is any linear map from $Q = P \mathbb{R}^N$ to $Q^\perp$, extended by $0$ on $Q^\perp$. So $\dim W_P = k (N - k)$. By the proof of @prop:clsp-smooth, $\dim \mathcal{P} = k (N - k)$. Hence the subspace $T_P \mathcal{P}$ of $W_P$ is all of $W_P$.
 

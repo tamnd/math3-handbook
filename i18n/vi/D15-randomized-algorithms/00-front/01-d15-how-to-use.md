@@ -34,7 +34,7 @@ Khi học xong cuốn sách, bạn có thể:
 - ước lượng mômen bậc hai, các phần tử xuất hiện nhiều và số phần tử phân biệt của một luồng dữ liệu với ít bộ nhớ;
 - giảm số chiều của một tập điểm và tìm các láng giềng gần bằng phép băm;
 - chạy thuật toán lấy mẫu lại và phân tích nó bằng nén entropy, và lấy mẫu chính xác bằng cách loại bỏ từng phần;
-- chặn thời gian trộn của động lực Glauber bằng ghép cặp theo đường, và lấy mẫu chính xác bằng ghép cặp từ quá khứ;
+- chặn thời gian trộn của động lực học Glauber bằng ghép cặp theo đường, và lấy mẫu chính xác bằng ghép cặp từ quá khứ;
 - chuyển qua lại giữa việc đếm xấp xỉ và việc lấy mẫu gần đều cho các bài toán tự quy dẫn;
 - chặn khe phổ của một xích bằng các đường chính tắc, và đếm xấp xỉ các cặp ghép của một đồ thị;
 - theo dõi chứng minh rằng vĩnh thức của một ma trận không âm có một sơ đồ xấp xỉ ngẫu nhiên thời gian đa thức đầy đủ.

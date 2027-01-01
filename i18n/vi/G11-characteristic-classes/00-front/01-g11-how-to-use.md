@@ -1,14 +1,14 @@
 ---
-title: Cách dùng cuốn sách này
+title: "Cách dùng cuốn sách này"
 source: content/G11-characteristic-classes/00-front/01-g11-how-to-use.md
-source_hash: "a18aeb6f"
+source_hash: "5cb3279f"
 translator: agent
 reviewed_by: ""
 ---
 
 Lấy một mặt trơn trong không gian xạ ảnh phức $\mathbb{C}P^3$ được cho bởi một đa thức bậc $d$. Đó là một đa tạp đóng $M$ có số chiều thực 4. Ta gắn cho nó hai con số.
 
-Con số thứ nhất đến từ phép đếm. Hai mặt đóng có định hướng trong $M$ gặp nhau tại hữu hạn điểm sau một phép đẩy nhỏ, và mỗi điểm có một dấu. Các phép đếm này cho một ma trận đối xứng gồm các số nguyên, dạng giao của $M$. Số giá trị riêng dương của nó trừ đi số giá trị riêng âm là ký số $\sigma(M)$.
+Con số thứ nhất đến từ phép đếm. Hai mặt đóng có định hướng trong $M$ gặp nhau tại hữu hạn điểm sau một phép đẩy nhỏ, và mỗi điểm có một dấu. Các phép đếm này cho một ma trận đối xứng gồm các số nguyên, dạng giao của $M$. Số trị riêng dương của nó trừ đi số trị riêng âm là ký số $\sigma(M)$.
 
 Con số thứ hai đến từ phép đo. Chọn một mêtric Riemann trên $M$, và gọi $\Omega$ là ma trận độ cong của liên thông của nó. Rồi lấy tích phân:
 $$ p(M) = -\frac{1}{8\pi^2} \int_M \operatorname{tr}(\Omega \wedge \Omega) . $$
@@ -33,7 +33,7 @@ Mười một chương của cuốn sách này, với tiêu đề ngắn, trong 
 
 Một phân thớ vectơ đặt một không gian vectơ tại mỗi điểm của một không gian. Các mặt phẳng tiếp xúc của một mặt cầu là một ví dụ, và các đường thẳng qua 0 trong một mặt phẳng là một ví dụ khác. Mỗi mảnh nhỏ của một phân thớ là một tích, nên ở đó không thấy được gì. Phân thớ vẫn có thể xoắn khi nhìn toàn thể, như dải Möbius. Một lớp đặc trưng đo sự xoắn này bằng một lớp trong đối đồng điều.
 
-Phương pháp luôn như nhau. Một phân thớ hạng $k$ là một ánh xạ vào một đa tạp Grassmann, không gian của mọi mặt phẳng $k$ chiều. Vì vậy mỗi lớp trong đối đồng điều của đa tạp Grassmann cho một lớp với mỗi phân thớ. Để tính nó, bạn đi tới một không gian mà ở đó phân thớ là tổng của các phân thớ đường, bạn tính với các đa thức ở đó, và bạn trở về mà không mất gì.
+Phương pháp luôn như nhau. Một phân thớ hạng $k$ là một ánh xạ vào một đa tạp Grassmann, không gian của mọi phẳng $k$ chiều. Vì vậy mỗi lớp trong đối đồng điều của đa tạp Grassmann cho một lớp với mỗi phân thớ. Để tính nó, bạn đi tới một không gian mà ở đó phân thớ là tổng của các phân thớ đường, bạn tính với các đa thức ở đó, và bạn trở về mà không mất gì.
 
 Các lớp này trả lời những câu hỏi dường như không liên quan gì đến phân thớ. Mỗi mặt bậc ba trơn trong $\mathbb{C}P^3$ có đúng 27 đường thẳng. Không gian xạ ảnh $\mathbb{R}P^4$ không có phép dìm nào vào $\mathbb{R}^6$. Trong các mặt cầu có số chiều dương, chỉ $S^1$, $S^3$ và $S^7$ có một cơ sở gồm các vectơ tiếp xúc tại mỗi điểm phụ thuộc liên tục vào điểm đó. Có những đa tạp đóng tương đương đồng luân với nhau nhưng không vi phôi.
 
@@ -56,12 +56,12 @@ Cuốn sách dành cho học viên cao học, và cho những người lớn t�
 
 Bạn cần các phần sau đây của những cuốn trước.
 
-- Từ G4 Đa tạp: Mục 6.1 đến 6.7 về phân thớ vectơ. Mục 4.2 và 4.5 có phân hoạch đơn vị và phép nhúng, và Mục 9.1 và 9.3 có định hướng. Mục 10.1 đến 10.7 nói về đối đồng điều de Rham.
-- Từ G5 Tôpô đại số: Mục 1.6, 5.2, 5.3 và 8.6 về phức CW và sự mở rộng của đồng luân. Mục 7.2 đến 7.5, 8.2 và 8.3 nói về đồng điều. Mục 9.4 đến 9.7 và 10.2 đến 10.5 có đối đồng điều và các tích của nó, và Mục 10.7 có bất biến Hopf. Mục 11.2 đến 11.6 nói về lớp cơ bản và đối ngẫu.
+- Từ G4 Đa tạp: Mục 6.1 đến 6.7 về phân thớ vectơ. Mục 1.5 có các đa tạp Grassmann xem như các đa tạp, và Mục 3.4 có các đa tạp con nhúng. Mục 4.2 và 4.5 có phân hoạch đơn vị và phép nhúng, và Mục 9.1 và 9.3 có định hướng. Mục 10.1 đến 10.7 nói về đối đồng điều de Rham.
+- Từ G5 Tôpô đại số: Mục 1.6, 5.2, 5.3 và 8.6 về phức CW và sự mở rộng của đồng luân. Mục 2.3 và 2.5 có nhóm cơ bản và đường tròn. Mục 4.7 có nhóm quay, và Mục 5.1 có các ô của các không gian xạ ảnh. Mục 7.2 đến 7.5, 8.2 và 8.3 nói về đồng điều. Mục 9.4 đến 9.7 và 10.2 đến 10.5 có đối đồng điều và các tích của nó, và Mục 10.7 có bất biến Hopf. Mục 11.2 đến 11.6 nói về lớp cơ bản và đối ngẫu.
 - Từ G8 Hình học Riemann: Mục 2.2 và 2.4 đến 2.6 về liên thông trên phân thớ vectơ và độ cong của chúng. Chỉ Chương 6 dùng các mục này.
-- Từ G9 Tôpô vi phân: Mục 2.3 và 2.4 về ánh xạ hoành, 4.2 đến 4.7 về giao có định hướng, và 5.2 đến 5.4 và 5.8 về các ống. Mục 6.3 và 6.5 nói về hàm Morse, và Mục 8.2 và 8.4 đến 8.6 nói về cobordism.
+- Từ G9 Tôpô vi phân: Mục 2.3 và 2.4 về ánh xạ hoành, 4.2 đến 4.7 về giao có định hướng, và 5.2 đến 5.4 và 5.8 về các ống. Mục 6.3 và 6.5 nói về hàm Morse, và Mục 8.2 và 8.4 đến 8.6 nói về cobordism. Mục 1.7 đặt mỗi đa tạp vào một không gian Euclid như một tập đóng.
 - Từ A2 Đại số tuyến tính nâng cao: Mục 11.2, 11.3, 12.2 và 12.3 về tích tenxơ và lũy thừa ngoài, và Mục 9.1 và 9.3 về các dạng chuẩn của ma trận.
-- Từ G1 Tôpô: Mục 6.3, 7.3 và 10.4 về không gian chuẩn tắc và phân hoạch đơn vị.
+- Từ G1 Tôpô: Mục 6.3, 7.3 và 10.4 về không gian chuẩn tắc và phân hoạch đơn vị. Mục 2.5, 3.3, 5.2 và 5.5 có tôpô cuối, không gian thương và tập compact. Mục 12.3 và 12.4 có tôpô compact-mở và luật mũ.
 
 Bạn không cần lý thuyết đồng luân, dãy phổ, nhóm Lie, giải tích phức hay phương trình đạo hàm riêng. Cuốn sách định nghĩa các nhóm đồng luân và các thớ hóa ở Mục 1.7 và chứng minh những gì nó cần. Hãy làm bài kiểm tra @sec:g11-are-you-ready trước. Bài này mất khoảng 60 phút. Mỗi đáp án nêu tên mục dạy kỹ năng đó, nên một câu trả lời sai cho bạn biết cần đọc gì trước khi bắt đầu.
 
@@ -106,9 +106,9 @@ Một số phân thớ và đa tạp trở lại trong nhiều chương. Hãy th
 
 Các chữ $B$, $X$ và $Y$ chỉ các không gian, và $M$, $N$ và $W$ là các đa tạp. $E$, $F$ và $V$ là các phân thớ vectơ, và $E_b$ là thớ tại điểm $b$. Phân thớ tầm thường hạng $k$ là $\varepsilon^k$. Cụm từ “đáy tốt” có một nghĩa cố định, cho ở Mục 1.2. Mọi đa tạp và mọi phức CW đều là đáy tốt, nên bạn có thể nghĩ tới chúng.
 
-$\operatorname{Gr}_k(\mathbb{R}^N)$ là không gian các mặt phẳng $k$ chiều trong $\mathbb{R}^N$, và $\operatorname{Gr}_k$ là hợp của các không gian này theo mọi $N$. Các mặt phẳng có định hướng tạo thành $\widetilde{\operatorname{Gr}}_k$. Phân thớ tự nhiên là $\gamma_k$, hoặc $\gamma$ với các đường thẳng.
+$\operatorname{Gr}_k(\mathbb{R}^N)$ là không gian các phẳng $k$ chiều trong $\mathbb{R}^N$, và $\operatorname{Gr}_k$ là hợp của các không gian này theo mọi $N$. Các phẳng có định hướng tạo thành $\widetilde{\operatorname{Gr}}_k$. Phân thớ tự nhiên là $\gamma_k$, hoặc $\gamma$ với các đường thẳng.
 
-$D(E)$ và $S(E)$ là các phân thớ gồm các quả cầu đơn vị và các mặt cầu đơn vị, và $\operatorname{Th}(E)$ là không gian Thom. $P(E)$ là phân thớ gồm các đường thẳng trong $E$. Lớp Thom là $u_E$.
+$D(E)$ và $S(E)$ là các phân thớ gồm các đĩa đơn vị và các mặt cầu đơn vị, và $\operatorname{Th}(E)$ là không gian Thom. $P(E)$ là phân thớ gồm các đường thẳng trong $E$. Lớp Thom là $u_E$.
 
 Các lớp là $w_i$, $c_i$, $p_i$ và $e$. Các chữ $w$, $c$ và $p$ không có chỉ số là các lớp toàn phần, chẳng hạn $c = 1 + c_1 + c_2 + \cdots$. Giá trị của một lớp có bậc cao nhất trên lớp cơ bản là $\langle x, [M] \rangle$.
 

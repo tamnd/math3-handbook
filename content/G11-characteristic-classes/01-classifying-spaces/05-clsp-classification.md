@@ -46,14 +46,14 @@ Let $X$ be paracompact and Hausdorff.
 $$ g(e) = \big( \varphi_1 \bar{h}_1(e), \ \varphi_2 \bar{h}_2(e), \ \dots \big) \in (\mathbb{F}^k)^\infty = \mathbb{F}^\infty . $$
 Each point has a neighbourhood that meets only finitely many supports. Over it, $g$ maps into some $\mathbb{F}^{kn}$ and is continuous there, so $g$ is continuous. On $E_x$ some $\varphi_i(x)$ is positive, and then $\varphi_i \bar{h}_i$ is injective on $E_x$. So $g$ is injective on each fibre, and @lem:clsp-injections gives $f$ with $E \cong f^* \gamma_k$.
 
-*Injective.* Let $f_0^* \gamma_k \cong f_1^* \gamma_k$, and call this bundle $E$. By @lem:clsp-injections we get $g_0, g_1 \colon E \to \mathbb{F}^\infty$, injective on the fibres, with $g_j(E_x) = f_j(x)$. Let $\pi \colon E \times I \to E$ be the projection, a bundle over $X \times I$. The three maps
+*Injective.* Let $f_0^* \gamma_k \cong f_1^* \gamma_k$, and call this bundle $E$. By @lem:clsp-injections we get $g_0, g_1 \colon E \to \mathbb{F}^\infty$, injective on the fibres, with $g_j(E_x) = f_j(x)$. We view $E \times I$ as a bundle over $X \times I$. The three maps
 $$ A_t g_0 , \qquad (1 - t) \, \mathrm{od} \, g_0 + t \, \mathrm{ev} \, g_1 , \qquad B_{1-t} \, g_1 $$
 are continuous on $E \times I$ by @lem:clsp-odd-even and @lem:clsp-union-products, and injective on each fibre $E_x \times \{ t \}$. For the middle one, $\mathrm{od}$ and $\mathrm{ev}$ use disjoint sets of coordinates, so a vector in the kernel has $(1 - t) \mathrm{od} \, g_0(e) = 0$ and $t \, \mathrm{ev} \, g_1(e) = 0$, and $e = 0$. By @lem:clsp-injections for the bundle $E \times I$, each map gives a homotopy $X \times I \to \operatorname{Gr}_k(\mathbb{F}^\infty)$. They join $f_0$ to $x \mapsto \mathrm{od} f_0(x)$, then to $x \mapsto \mathrm{ev} f_1(x)$, then to $f_1$.
 
 *Part 2.* For an oriented bundle, the map $f$ sends $x$ to $g(E_x)$ with the orientation of $E_x$. Let $\widetilde{S}$ send an independent list to its span, oriented by the list. It is continuous by the argument for $S$, with $\tilde{q}$ in place of $q$. Over an oriented frame $s_1, \dots, s_k$ we have $f = \widetilde{S} \circ (g s_1, \dots, g s_k)$, and the isomorphism $E \to f^* \tilde{\gamma}_k$ preserves the orientations. The three homotopies carry the orientations of the fibres along, and part 3 of @thm:clsp-homotopy shows that homotopic maps give pullbacks with an isomorphism that preserves the orientations.
 :::
 
-::: corollary cor:clsp-compact (Compact bases) {lean="none: Mathlib has CompactSpace, but no Grassmannian with its tautological bundle"}
+::: corollary cor:clsp-compact (Compact base spaces) {lean="none: Mathlib has CompactSpace, but no Grassmannian with its tautological bundle"}
 Let $X$ be compact and Hausdorff, and let $E$ be a bundle of rank $k$ over $X$.
 
 1. There is an $N$ and a map $f \colon X \to \operatorname{Gr}_k(\mathbb{F}^N)$ with $E \cong f^* \gamma_k(\mathbb{F}^N)$.

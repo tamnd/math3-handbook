@@ -1,0 +1,10 @@
+key: bubleydyer1997
+type: inproceedings
+authors: [Russ Bubley, Martin Dyer]
+title: "Path coupling: a technique for proving rapid mixing in Markov chains"
+venue: Proceedings of the 38th Annual Symposium on Foundations of Computer Science (FOCS '97)
+pages: 223-231
+year: 1997
+doi: 10.1109/sfcs.1997.646111
+open: false
+note: Introduces path coupling, which bounds the mixing time of a chain by a coupling of one step from pairs of neighbouring states for a path metric.

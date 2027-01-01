@@ -1,0 +1,3 @@
+# The labels of figs/G11/g11-clsp-clutching.py in Vietnamese.
+alt:
+  g11-clsp-clutching: "Hai hình chữ nhật, hình này ở trên hình kia, cách nhau một khe nhỏ. Hình trên là D cộng nhân F, hình dưới là D trừ nhân F. Ở cạnh trái, mỗi hình có một đoạn thẳng đứng cho không gian đáy. Hai đoạn này kết thúc tại hai chấm, được nối bằng một đường chấm chấm, và hai chấm này là cùng một điểm x của đường xích đạo. Ngang qua khe, các mũi tên đi từ các điểm của cạnh trên của hình chữ nhật dưới đến các điểm ở phía đối diện trên cạnh dưới của hình chữ nhật trên, và chúng cắt nhau ở giữa. Phép dán là f của x bằng trừ 1."

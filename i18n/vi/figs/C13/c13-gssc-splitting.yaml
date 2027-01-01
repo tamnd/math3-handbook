@@ -1,0 +1,4 @@
+# The labels of figs/C13/c13-gssc-splitting.py in Vietnamese.
+'then toss $Y_{n+1}$ if $X_{n+1} \in C$': 'rồi tung $Y_{n+1}$ nếu $X_{n+1} \in C$'
+alt:
+  c13-gssc-splitting: "Một sơ đồ có hai hàng. Hàng trên: một ô 'X_n = x thuộc C' với hai mũi tên, một mũi tên ghi epsilon đi tới ô 'Y_n = 1, rút X_{n+1} từ nu', một mũi tên ghi 1 trừ epsilon đi tới ô 'Y_n = 0, rút X_{n+1} từ R(x, .)'. Hàng dưới: một ô 'X_n = x không thuộc C' với một mũi tên đi tới ô 'Y_n = 0, rút X_{n+1} từ P(x, .)'. Một ghi chú ở bên phải nói rằng một đồng xu mới Y_{n+1} được tung nếu X_{n+1} thuộc C."

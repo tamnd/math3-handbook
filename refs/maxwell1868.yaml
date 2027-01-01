@@ -1,0 +1,11 @@
+key: maxwell1868
+type: article
+authors: [James Clerk Maxwell]
+title: "On governors"
+journal: Proceedings of the Royal Society of London
+volume: 16
+year: 1868
+pages: 270-283
+doi: 10.1098/rspl.1867.0055
+open: true
+note: Crossref lists the number 16 as the issue. The paper reduces the stability of a governor to the condition that all real roots, and all real parts of the complex roots, of an equation are negative. On its second page Maxwell writes that he has not been able completely to determine these conditions for equations of a higher degree than the third.
