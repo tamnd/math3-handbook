@@ -81,7 +81,7 @@ Cho $\pi$ là một xác suất và $Q$ là một hạch Markov trên $(E, \math
 Hàm $a(x, y) = \min(1, \varrho(y, x))$ trên $R$ và $a = 0$ trên $R^c$ thỏa mãn cả hai điều kiện.
 :::
 
-Đây là Proposition 1 và Theorem 2 trong bài báo ngắn của Tierney [@tierney1998]; ở đây ta không chứng minh nó. Khi có mật độ, $R$ là tập nơi $\pi(x) q(x, y)$ và $\pi(y) q(y, x)$ cùng dương, và ở đó $\varrho(x, y) = \pi(x) q(x, y) / (\pi(y) q(y, x))$. Ngoài $R$, hàm $\alpha$ của ta bằng $0$ tại những nơi $\pi(x) q(x, y) > 0 = \pi(y) q(y, x)$, và nó chỉ bằng $1$ trên một tập có độ đo không đối với $\mu$. Vậy @eq:mhgs-alpha trùng với lựa chọn của Tierney, sai khác một tập có độ đo không đối với $\mu$.
+Đây là Mệnh đề 1 và Định lý 2 trong bài báo ngắn của Tierney [@tierney1998]; ở đây ta không chứng minh nó. Khi có mật độ, $R$ là tập nơi $\pi(x) q(x, y)$ và $\pi(y) q(y, x)$ cùng dương, và ở đó $\varrho(x, y) = \pi(x) q(x, y) / (\pi(y) q(y, x))$. Ngoài $R$, hàm $\alpha$ của ta bằng $0$ tại những nơi $\pi(x) q(x, y) > 0 = \pi(y) q(y, x)$, và nó chỉ bằng $1$ trên một tập có độ đo không đối với $\mu$. Vậy @eq:mhgs-alpha trùng với lựa chọn của Tierney, sai khác một tập có độ đo không đối với $\mu$.
 
 ::: check chk:mhgs-kernel
 
