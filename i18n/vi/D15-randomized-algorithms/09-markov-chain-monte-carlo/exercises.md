@@ -47,7 +47,7 @@ Hãy chỉ ra rằng $C_n$ với $n \ge 3$ có $(q - 1)^n + (-1)^n (q - 1)$ các
 Với $q = \Delta + 1$ màu, tính tối giản phụ thuộc vào đồ thị.
 
 1. Hãy chỉ ra rằng mỗi cách tô màu đúng của đồ thị đầy đủ $K_{\Delta + 1}$ bằng $\Delta + 1$ màu đều bị đóng băng: $P(x, x) = 1$.
-2. Hãy chỉ ra rằng động lực học Glauber trên các cách tô màu đúng bằng $3$ màu của một đường đi là tối giản. Dùng quy nạp theo số đỉnh, và dời đỉnh cuối cùng ra khỏi lối đi khi láng giềng của nó phải đổi màu.
+2. Hãy chỉ ra rằng động lực học Glauber trên các cách tô màu đúng bằng $3$ màu của một đường đi là tối giản. Dùng quy nạp theo số đỉnh, và đổi màu đỉnh cuối cùng trước để nó không cản đường khi láng giềng của nó phải đổi màu.
 :::
 
 ::: exercise exr:mcmc-outside {level=2}
@@ -77,7 +77,7 @@ Hãy viết một chương trình dựng động lực học Glauber trên các 
 
 1. Hãy tìm $t_{\mathrm{mix}}(\frac14)$ với $C_6$ và $4$ màu. Trường hợp này có được @thm:mcmc-colourings bao hàm không?
 2. Hãy tìm $t_{\mathrm{mix}}(\frac14)$ với $C_5$ và $5$ màu, và so sánh nó với cận của @thm:mcmc-colourings.
-3. Chạy xích trên $C_5$ với $5$ màu $10^5$ lần từ $abcde$ với một hạt giống cố định. Hãy ước lượng xác suất để đỉnh $1$ có màu $a$ tại các thời điểm $5$, $10$ và $20$, với các khoảng $95\%$, và so sánh với các giá trị chính xác.
+3. Chạy xích trên $C_5$ với $5$ màu $10^5$ lần từ $abcde$ với một hạt giống cố định. Hãy ước lượng xác suất để đỉnh $1$ có màu $a$ tại các thời điểm $5$, $10$ và $20$, với các khoảng tin cậy $95\%$, và so sánh với các giá trị chính xác.
 :::
 
 ::: exercise exr:mcmc-bipartite-monotone {level=2}
@@ -85,11 +85,11 @@ Cho $G$ là một đồ thị hai phía với hai phía $L$ và $R$. Với các 
 :::
 
 ::: exercise exr:mcmc-metropolis-colouring {level=3}
-Xích Metropolis cho các cách tô màu chọn một đỉnh $w$ và một màu $c \in [q]$ theo phân phối đều, và cho $w$ màu $c$ nếu không láng giềng nào của $w$ có màu $c$. Nó chạy trên toàn bộ $[q]^V$. Cho $x$ và $y$ chỉ khác nhau tại $v$. Ghép cặp các bước bằng cùng $w$ và $c$, trừ khi $w$ là một láng giềng của $v$: khi đó bản sao $y$ dùng màu $c$ sau khi hoán đổi hai màu $x(v)$ và $y(v)$. Hãy chỉ ra rằng $\mathbb{E} \rho(X_1, Y_1) \le 1 - \frac{q - 2\Delta}{qn}$, và kết luận rằng $t_{\mathrm{mix}}(\varepsilon) \le \lceil \frac{qn}{q - 2\Delta} \ln \frac{n}{\varepsilon} \rceil$ với $q > 2\Delta$.
+Xích Metropolis cho các cách tô màu chọn một đỉnh $w$ và một màu $c \in [q]$ theo phân phối đều, và cho $w$ màu $c$ nếu không láng giềng nào của $w$ có màu $c$. Nó chạy trên toàn bộ $[q]^V$. Cho $x$ và $y$ chỉ khác nhau tại $v$. Ghép cặp các bước bằng cùng $w$ và $c$, trừ khi $w$ là một láng giềng của $v$: khi đó bản sao $y$ dùng màu nhận được từ $c$ bằng cách hoán đổi hai màu $x(v)$ và $y(v)$. Hãy chỉ ra rằng $\mathbb{E} \rho(X_1, Y_1) \le 1 - \frac{q - 2\Delta}{qn}$, và kết luận rằng $t_{\mathrm{mix}}(\varepsilon) \le \lceil \frac{qn}{q - 2\Delta} \ln \frac{n}{\varepsilon} \rceil$ với $q > 2\Delta$.
 :::
 
 ::: exercise exr:mcmc-cftp-time {level=3}
-Cho $f$ là một ánh xạ ngẫu nhiên đơn điệu trên $S$ với $\hat 0$ và $\hat 1$. Cho $h(x)$ là độ dài của xích dài nhất $\hat 0 = x_0 \prec x_1 \prec \dots \prec x_m = x$, và $\ell = h(\hat 1)$. Cho $T^{*}$ là $t$ nhỏ nhất sao cho $f_t \circ \dots \circ f_1$ là hằng, với các ánh xạ độc lập $f_1, f_2, \dots$. Cho $T_{\mathrm{mix}}$ là $k$ nhỏ nhất sao cho $\bar d(k) \le 1/e$.
+Cho $f$ là một ánh xạ ngẫu nhiên đơn điệu trên $S$ với $\hat 0$ và $\hat 1$. Cho $h(x)$ là độ dài của xích (dãy tăng ngặt) dài nhất $\hat 0 = x_0 \prec x_1 \prec \dots \prec x_m = x$, và $\ell = h(\hat 1)$. Cho $T^{*}$ là $t$ nhỏ nhất sao cho $f_t \circ \dots \circ f_1$ là hằng, với các ánh xạ độc lập $f_1, f_2, \dots$. Cho $T_{\mathrm{mix}}$ là $k$ nhỏ nhất sao cho $\bar d(k) \le 1/e$.
 
 1. Cho $X_k$ và $Y_k$ là các bản sao chạy tiến từ $\hat 0$ và $\hat 1$. Hãy chỉ ra rằng $\mathbb{P}(X_k \ne Y_k) \le \mathbb{E}[h(Y_k) - h(X_k)] \le \ell \, \bar d(k)$.
 2. Hãy chỉ ra rằng $\mathbb{P}(T^{*} > k_1 + k_2) \le \mathbb{P}(T^{*} > k_1) \, \mathbb{P}(T^{*} > k_2)$.

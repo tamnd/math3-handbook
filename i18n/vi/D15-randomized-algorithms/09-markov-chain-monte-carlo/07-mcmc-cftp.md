@@ -1,7 +1,7 @@
 ---
 title: "Mẫu chính xác bằng ghép cặp từ quá khứ"
 source: content/D15-randomized-algorithms/09-markov-chain-monte-carlo/07-mcmc-cftp.md
-source_hash: "b56ee5ae"
+source_hash: "931a7fb1"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Cho $P$ tối giản và không tuần hoàn với phân phối dừng $\pi$. Gi
 $$
 F^{0}_{-T} = F^{0}_{-(k-1)L} \circ G_k \circ F^{-kL}_{-T}
 $$
-cũng là hằng, với $F^{-kL}_{-kL}$ là ánh xạ đồng nhất. Biến cố không $G_k$ nào với $k \le m$ là hằng có xác suất $(1 - p)^m$, và số này tiến tới $0$. Vậy với xác suất $1$, các ánh xạ $F^{0}_{-T}$ là hằng với mọi $T$ lớn, và việc nhân đôi đạt tới một $T$ như vậy.
+cũng là hằng, với $F^{-kL}_{-kL}$ là ánh xạ đồng nhất. Biến cố mà không $G_k$ nào với $k \le m$ là hằng có xác suất $(1 - p)^m$, và số này tiến tới $0$. Vậy với xác suất $1$, các ánh xạ $F^{0}_{-T}$ là hằng với mọi $T$ lớn, và việc nhân đôi đạt tới một $T$ như vậy.
 
 *Phân phối.* Cho $M$ là giá trị của $T$ khi thuật toán dừng, và $Y$ là đầu ra. Cố định $x \in S$ và $t \ge 1$. Trạng thái $F^{0}_{-t}(x)$ đến từ $t$ bước của xích xuất phát từ $x$ với các đầu vào độc lập, nên nó có phân phối $P^t(x, \cdot)$. Nếu $M \le t$, thì $F^{0}_{-t} = F^{0}_{-M} \circ F^{-M}_{-t}$ là hằng với giá trị $Y$, nên $F^{0}_{-t}(x) = Y$. Do đó, với mỗi $y$,
 $$
@@ -50,7 +50,7 @@ Khi $t \to \infty$, vế phải tiến tới $0$ theo phần thứ nhất, và $
 Bước 2 chạy một bản sao của xích từ mỗi trạng thái. Với mô hình Ising trên $100$ đỉnh, đó là $2^{100}$ bản sao. Thứ tự giúp ích ở đây.
 
 ::: definition def:mcmc-monotone-coupling (Ánh xạ ngẫu nhiên đơn điệu) {lean="none: planned for Math3/D15/Ch09MarkovChainMonteCarlo.lean"}
-Cho $\preceq$ là một thứ tự bộ phận trên $S$ với một phần tử nhỏ nhất $\hat 0$ và một phần tử lớn nhất $\hat 1$. Một ánh xạ ngẫu nhiên $f$ là đơn điệu nếu $x \preceq y$ kéo theo $f(x, u) \preceq f(y, u)$ với mọi đầu vào $u$. Phép ghép cặp các bản sao bằng một ánh xạ đơn điệu là một **ghép cặp đơn điệu**.
+Cho $\preceq$ là một thứ tự bộ phận trên $S$ với một phần tử nhỏ nhất $\hat 0$ và một phần tử lớn nhất $\hat 1$. Một ánh xạ ngẫu nhiên $f$ là đơn điệu nếu $x \preceq y$ kéo theo $f(x, u) \preceq f(y, u)$ với mọi đầu vào $u$. Cách ghép cặp các bản sao bằng một ánh xạ đơn điệu được gọi là **ghép cặp đơn điệu**.
 :::
 
 ::: proposition prop:mcmc-monotone (Hai bản sao là đủ) {lean="none: planned for Math3/D15/Ch09MarkovChainMonteCarlo.lean"}
@@ -109,14 +109,14 @@ Chúng ta chạy chương trình trên $P_4$ với $r = 2$ và bộ sinh `rand.N
 :::
 
 ::: figure fig:mcmc-cftp {fig=d15-mcmc-cftp width=0.9}
-Bốn lượt của @ex:mcmc-cftp-p4. Trong mỗi lượt, đường phía trên là số spin $+1$ của bản sao trên và đường phía dưới là số đó của bản sao dưới, từ thời điểm $-T$ tới thời điểm $0$. Các lượt với $T = 1, 2, 4$ kết thúc ở hai giá trị khác nhau. Trong lượt với $T = 8$, hai đường gặp nhau tại thời điểm $-3$ và đi cùng nhau từ đó.
+Bốn lượt của @ex:mcmc-cftp-p4. Trong mỗi lượt, đường phía trên là số spin $+1$ của bản sao trên và đường phía dưới là số đó của bản sao dưới, từ thời điểm $-T$ tới thời điểm $0$. Trong các lượt với $T = 1, 2, 4$, hai đường kết thúc ở hai giá trị khác nhau. Trong lượt với $T = 8$, hai đường gặp nhau tại thời điểm $-3$ và đi cùng nhau từ đó.
 :::
 
 ::: example ex:mcmc-cftp-p6 (Nhiều lần chạy trên đường đi có sáu đỉnh)
-Trên $P_6$ với $r = 2$, ta có $\pi(\sigma) = \frac{16}{243} \, 2^{-d(\sigma)}$, trong đó $d(\sigma)$ đếm các cạnh có hai spin khác nhau. Chương trình `TestNumbersCFTPPath6` chạy $10^5$ lần với bộ sinh `rand.NewPCG(2026, 91)`. Thống kê khi bình phương của các số đếm của $64$ trạng thái so với $\pi$ là $59.51$ với $63$ bậc tự do, và điểm $95\%$ của phân phối này là $82.53$. Trạng thái có mọi spin bằng $+1$ có xác suất $\frac{16}{243} \approx 0.0658$, và nó xuất hiện trong một tỉ lệ $0.0666 \pm 0.0015$ các lần chạy (một khoảng $95\%$). $T$ cuối cùng có trung bình $36.57 \pm 0.13$ và không quá $256$. Hai bản sao cùng nhau thực hiện trung bình $144.26 \pm 0.54$ nước đi. Để so sánh, thời gian trộn chính xác của xích là $t_{\mathrm{mix}}(\frac14) = 14$.
+Trên $P_6$ với $r = 2$, ta có $\pi(\sigma) = \frac{16}{243} \, 2^{-d(\sigma)}$, trong đó $d(\sigma)$ đếm các cạnh có hai spin khác nhau. Chương trình `TestNumbersCFTPPath6` chạy $10^5$ lần với bộ sinh `rand.NewPCG(2026, 91)`. Thống kê khi bình phương của các số đếm của $64$ trạng thái so với $\pi$ là $59.51$ với $63$ bậc tự do, và phân vị $95\%$ của phân phối này là $82.53$. Trạng thái có mọi spin bằng $+1$ có xác suất $\frac{16}{243} \approx 0.0658$, và nó xuất hiện trong một tỉ lệ $0.0666 \pm 0.0015$ các lần chạy (một khoảng tin cậy $95\%$). $T$ cuối cùng có trung bình $36.57 \pm 0.13$ và không quá $256$. Hai bản sao cùng nhau thực hiện trung bình $144.26 \pm 0.54$ nước đi. Để so sánh, thời gian trộn chính xác của xích là $t_{\mathrm{mix}}(\frac14) = 14$.
 :::
 
-Thuật toán chạy mất bao lâu? Cho $\ell$ là độ dài của xích dài nhất trong thứ tự, chẳng hạn $\ell = n$ với các spin. Cho $T^{*}$ là thời điểm đầu tiên mà các bản sao chạy tiến từ $\hat 0$ và $\hat 1$ gặp nhau. Nó có cùng phân phối với $T$ nhỏ nhất sao cho $F^{0}_{-T}$ là hằng, vì các đầu vào độc lập và có cùng một phân phối. Propp và Wilson chứng minh $\mathbb{P}(T^{*} > k) \le \ell \, \bar d(k)$ [@proppwilson1996, Theorem 5]. Từ đó suy ra $\mathbb{E} T^{*} < 2 T_{\mathrm{mix}} \lceil 1 + \ln \ell \rceil$, trong đó $T_{\mathrm{mix}}$ là $k$ nhỏ nhất sao cho $\bar d(k) \le 1/e$ (@exr:mcmc-cftp-time). Việc nhân đôi dừng tại một $T$ cuối cùng nhỏ hơn hai lần $T$ nhỏ nhất như vậy, và các lượt cộng lại thực hiện ít hơn $2T$ nước đi của mỗi bản sao. Vậy số nước đi của mỗi bản sao nhỏ hơn bốn lần $T$ nhỏ nhất như vậy. Thuật toán cũng không cần cận nào của $t_{\mathrm{mix}}$, nhưng nó có thể chậm khi xích chậm [@levin2017, Section 25.2].
+Thuật toán chạy mất bao lâu? Cho $\ell$ là độ dài của xích (dãy tăng ngặt) dài nhất trong thứ tự, chẳng hạn $\ell = n$ với các spin. Cho $T^{*}$ là thời điểm đầu tiên mà các bản sao chạy tiến từ $\hat 0$ và $\hat 1$ gặp nhau. Nó có cùng phân phối với $T$ nhỏ nhất sao cho $F^{0}_{-T}$ là hằng, vì các đầu vào độc lập và có cùng một phân phối. Propp và Wilson chứng minh $\mathbb{P}(T^{*} > k) \le \ell \, \bar d(k)$ [@proppwilson1996, Theorem 5]. Từ đó suy ra $\mathbb{E} T^{*} < 2 T_{\mathrm{mix}} \lceil 1 + \ln \ell \rceil$, trong đó $T_{\mathrm{mix}}$ là $k$ nhỏ nhất sao cho $\bar d(k) \le 1/e$ (@exr:mcmc-cftp-time). Việc nhân đôi dừng tại một $T$ cuối cùng nhỏ hơn hai lần $T$ nhỏ nhất như vậy, và các lượt cộng lại thực hiện ít hơn $2T$ nước đi của mỗi bản sao. Vậy số nước đi của mỗi bản sao nhỏ hơn bốn lần $T$ nhỏ nhất như vậy. Thuật toán cũng không cần cận nào của $t_{\mathrm{mix}}$, nhưng nó có thể chậm khi xích chậm [@levin2017, Section 25.2].
 
 Một thời điểm đạt phân phối dừng mạnh của P4 (@def:mixt-sst) cũng cho một mẫu chính xác: dừng một lần chạy tiến tại thời điểm này. Nó cũng cho một cận của thời gian trộn (@thm:mixt-sst-bound). Nhưng ta phải tìm một thời điểm như vậy cho mỗi xích. Ghép cặp đơn điệu từ quá khứ cần một quy tắc cập nhật đơn điệu cùng một trạng thái nhỏ nhất và một trạng thái lớn nhất. Ghép cặp từ quá khứ tổng quát chỉ cần ánh xạ $F^{0}_{-L}$ là hằng với xác suất dương với một $L$ nào đó.
 

@@ -8,13 +8,13 @@ reviewed_by: ""
 
 - Xích Metropolis đề xuất một nước đi bằng một ma trận đối xứng và chấp nhận nó với xác suất $\min(1, \pi(y)/\pi(x))$. Nó khả nghịch đối với $\pi$ (@def:mcmc-metropolis).
 - Động lực học Glauber chọn một vị trí theo phân phối đều và rút giá trị của nó từ phân phối đích khi biết các vị trí khác. Nó khả nghịch đối với phân phối đích (@def:mcmc-glauber, @prop:mcmc-glauber-reversible). Với các cách tô màu đúng bằng $q \ge \Delta + 2$ màu, nó tối giản (@prop:mcmc-colouring-irreducible).
-- Ghép cặp theo đường: nếu một bước từ mỗi cặp trạng thái kề nhau làm khoảng cách đường đi trung bình giảm theo thừa số $1 - \alpha$, thì $d(t) \le D(1 - \alpha)^t$ và $t_{\mathrm{mix}}(\varepsilon) \le \lceil \ln(D/\varepsilon)/\alpha \rceil$ (@thm:mcmc-path-coupling).
+- Ghép cặp theo đường: nếu một bước từ mỗi cặp trạng thái láng giềng làm khoảng cách đường đi trung bình giảm theo thừa số $1 - \alpha$, thì $d(t) \le D(1 - \alpha)^t$ và $t_{\mathrm{mix}}(\varepsilon) \le \lceil \ln(D/\varepsilon)/\alpha \rceil$ (@thm:mcmc-path-coupling).
 - Động lực học Glauber cho các cách tô màu đúng bằng $q$ màu với $q > 2\Delta$ có $t_{\mathrm{mix}}(\varepsilon) \le \lceil \frac{q - \Delta}{q - 2\Delta} \, n \ln(n/\varepsilon) \rceil$ (@thm:mcmc-colourings).
 - Động lực học Glauber cho mô hình hạt cứng với $\lambda < 1/(\Delta - 1)$ có $t_{\mathrm{mix}}(\varepsilon) \le \lceil \frac{(1 + \lambda) n}{1 - (\Delta - 1)\lambda} \ln(n/\varepsilon) \rceil$ (@prop:mcmc-hardcore-fast).
 - Trên $K_{n, n}$, các tập độc lập ở một phía tạo thành một chỗ thắt cổ chai, và với mỗi $\lambda > 0$ cố định, thời gian trộn tăng ít nhất như $(1 + \lambda)^n$ (@prop:mcmc-bipartite-bottleneck).
 - Ghép cặp từ quá khứ chạy một ánh xạ ngẫu nhiên từ những thời điểm ngày càng xa trong quá khứ. Đây là một thuật toán Las Vegas, và khi nó dừng, đầu ra của nó có phân phối đúng bằng $\pi$ (@alg:mcmc-cftp, @thm:mcmc-cftp).
 - Với một ánh xạ ngẫu nhiên đơn điệu, chỉ cần theo dõi trạng thái trên cùng và trạng thái dưới cùng (@def:mcmc-monotone-coupling, @prop:mcmc-monotone). Bể nhiệt cho mô hình Ising là đơn điệu (@prop:mcmc-ising-monotone).
-- Tính đến ngày 2026-12-31, với mô hình hạt cứng trên các đồ thị có bậc lớn nhất $\Delta \ge 3$, ngưỡng tính duy nhất $\lambda_c(\Delta)$ phân tách lấy mẫu nhanh với tính khó (@sec:mcmc-known).
+- Tính đến ngày 2026-12-31, với mô hình hạt cứng trên các đồ thị có bậc lớn nhất $\Delta \ge 3$, ngưỡng tính duy nhất $\lambda_c(\Delta)$ phân tách vùng lấy mẫu nhanh khỏi vùng khó (@sec:mcmc-known).
 
 ## Ký hiệu
 

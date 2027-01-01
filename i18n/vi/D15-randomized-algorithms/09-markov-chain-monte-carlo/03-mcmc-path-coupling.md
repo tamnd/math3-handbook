@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cận ghép cặp của P4 (@thm:mixt-coupling-bound) đòi hỏi một phép ghép cặp của xích từ mỗi cặp trạng thái $x, y$. Với các cách tô màu có nhiều đỉnh, khó viết một phép ghép cặp như vậy cho hai cách tô màu khác nhau ở mọi nơi. **Ghép cặp theo đường**, do Bubley và Dyer đưa ra [@bubleydyer1997], đòi hỏi ít hơn. Chỉ cần ghép cặp một bước từ hai trạng thái láng giềng, nếu khoảng cách giữa các trạng thái giảm đi tính trung bình.
+Cận ghép cặp của P4 (@thm:mixt-coupling-bound) đòi hỏi một phép ghép cặp của xích từ mỗi cặp trạng thái $x, y$. Với các cách tô màu có nhiều đỉnh, khó viết một phép ghép cặp như vậy cho hai cách tô màu khác nhau ở mọi nơi. **Ghép cặp theo đường**, do Bubley và Dyer đưa ra [@bubleydyer1997], đòi hỏi ít hơn. Chỉ cần ghép cặp một bước từ hai trạng thái láng giềng, nếu tính trung bình khoảng cách giữa các trạng thái giảm đi.
 
 Cho $H$ là một đồ thị liên thông có tập đỉnh $S$, và cho $\rho(x, y)$ là độ dài của một đường đi ngắn nhất từ $x$ tới $y$ trong $H$. Đây là mêtric đường đi của $H$. Nó thỏa mãn bất đẳng thức tam giác, và $\rho(x, y) \ge 1$ với $x \ne y$. Trong các ví dụ, $S$ là một tập các vectơ trong $A^V$, và $xy$ là một cạnh của $H$ nếu $x$ và $y$ khác nhau tại đúng một vị trí. Khi đó $\rho$ là khoảng cách Hamming, tức số vị trí mà tại đó $x$ và $y$ khác nhau.
 

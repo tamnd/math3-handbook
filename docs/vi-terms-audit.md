@@ -7940,7 +7940,7 @@ Words that need a choice:
 | random map; top copy, bottom copy; round (of coupling from the past) | ánh xạ ngẫu nhiên; bản sao trên, bản sao dưới; lượt |
 | least element, greatest element; antisymmetry | phần tử nhỏ nhất, phần tử lớn nhất; tính phản xứng |
 | limit law (on an infinite tree); statistical physics; antiferromagnetic Ising model | phân phối giới hạn; vật lý thống kê; mô hình Ising phản sắt từ |
-| spectral independence; high-dimensional expanders; random cluster model; critical temperature | tính độc lập phổ; đồ thị giãn nở nhiều chiều; mô hình cụm ngẫu nhiên; nhiệt độ tới hạn |
+| spectral independence; high-dimensional expanders; random cluster model; critical temperature | tính độc lập phổ; phức giãn nở nhiều chiều; mô hình cụm ngẫu nhiên; nhiệt độ tới hạn |
 | hard discs; geometric drift | đĩa tròn cứng; độ trôi hình học, as in P4 |
 | chi-squared statistic; degrees of freedom | thống kê khi bình phương; bậc tự do |
 | clock that rings at the rate $1$; to avoid a colour (children of a vertex) | đồng hồ reo với cường độ $1$; tránh một màu |
