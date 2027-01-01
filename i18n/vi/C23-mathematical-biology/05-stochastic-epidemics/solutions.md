@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:epst-final-size-clt
-1. Cho $\varepsilon = R_0 - 1$. Theo @exr:sirm-near-one, $z \to 0$ và $\varepsilon/z \to 1/2$. Khi đó $1 - R_0 \rho = R_0 z - \varepsilon = z (R_0 - \varepsilon/z)$ xấp xỉ như $z/2$. Vậy $\sigma^2 \ge \rho z/(1 - R_0 \rho)^2$ xấp xỉ như $4/z \to \infty$. Nguyên nhân là thừa số $(1 - R_0 \rho)^{-2}$: hệ số góc $h'(z)$ tại nghiệm dần tới 0.
+1. Cho $\varepsilon = R_0 - 1$. Theo @exr:sirm-near-one, $z \to 0$ và $\varepsilon/z \to 1/2$. Khi đó $1 - R_0 \rho = R_0 z - \varepsilon = z (R_0 - \varepsilon/z)$ có dáng điệu như $z/2$. Vậy $\sigma^2 \ge \rho z/(1 - R_0 \rho)^2$ có dáng điệu như $4/z \to \infty$. Nguyên nhân là thừa số $(1 - R_0 \rho)^{-2}$: hệ số góc $h'(z)$ tại nghiệm dần tới 0.
 2. Quy tắc không dừng tại $T - 1$, nên $T$ ngưỡng nhỏ nhất đều nhiều nhất bằng $a_{T-1}$.
 3. $\sigma^2 = (0.19653 \cdot 0.80347 + 4 \cdot 0.19653^2 \cdot 0.81347 \cdot 0.5)/0.60694^2 = 0.59924$, nên độ lệch chuẩn là $\sqrt{10\,000 \, \sigma^2} = 77.41$.
 :::
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:epst-sis
 1. Với $n = 2$, tổng bằng $1 + \lambda/4$. Từ 1, một ca nhiễm tới với tốc độ $\lambda/2$ và một ca hồi phục với tốc độ 1. Từ 2, xích trở về 1 sau một thời gian trung bình $1/2$. Vậy $E_1 = 1/(1 + \lambda/2) + p (1/2 + E_1)$ với $p = \lambda/(2 + \lambda)$, và $E_1 = 1 + \lambda/4$.
 2. Tổng của $n$ số hạng nhiều nhất bằng $n$ lần số hạng lớn nhất của nó. Thừa số này thêm $(\ln n)/n \to 0$ vào $\frac1n \ln E_1 \tau_n$.
-3. $\kappa(2) = \ln 2 - 1/2 = 0.19315$. Thời gian trung bình tăng lên 10 lần với khoảng $\ln 10/\kappa(2) = 11.9$, tức là khoảng 12 người nữa.
+3. $\kappa(2) = \ln 2 - 1/2 = 0.19315$. Thời gian trung bình tăng lên 10 lần khi $n$ tăng thêm khoảng $\ln 10/\kappa(2) = 11.9$, tức là khoảng 12 người nữa.
 :::
 
 ## Bài tập
@@ -87,7 +87,7 @@ Từ $(2, 1)$, các tốc độ là 2 cho một ca nhiễm và 1 cho một sự 
 :::
 
 ::: solution exr:epst-latent
-Phần 1 của @exr:epst-reed-frost vẫn đúng mà không cần thay đổi: $T$ là số người $i \le n$ mà một đường đi gồm các mũi tên từ các người đầu tiên tới được. Khi biết mọi cặp $(\Lambda^{(j)}, I^{(j)})$, mũi tên $j \to i$ có mặt khi $\Pi_{j,i}$ có một điểm trong một khoảng có độ dài $I^{(j)}$. Các quá trình độc lập, nên khi biết các cặp, các mũi tên độc lập, với các xác suất $1 - e^{-\lambda I^{(j)}/n}$. Đây là các xác suất khi không có thời gian tiềm ẩn. Vậy đồ thị các mũi tên, và do đó $T$, có cùng phân phối trong cả hai mô hình.
+Phần 1 của @exr:epst-reed-frost vẫn đúng mà không cần thay đổi: $T$ là số người $i \le n$ mà một đường đi gồm các mũi tên từ những người đầu tiên tới được. Khi biết mọi cặp $(\Lambda^{(j)}, I^{(j)})$, mũi tên $j \to i$ có mặt khi $\Pi_{j,i}$ có một điểm trong một khoảng có độ dài $I^{(j)}$. Các quá trình độc lập, nên khi biết các cặp, các mũi tên độc lập, với các xác suất $1 - e^{-\lambda I^{(j)}/n}$. Đây là các xác suất khi không có thời gian tiềm ẩn. Vậy đồ thị các mũi tên, và do đó $T$, có cùng phân phối trong cả hai mô hình.
 :::
 
 ::: solution exr:epst-monotone
@@ -95,7 +95,7 @@ Dùng cùng các $Q_{(k)}$ và $I_j$ cho $\lambda$ và $\lambda'$. Với $k < T(
 :::
 
 ::: solution exr:epst-float
-Phép kiểm tra `TestFloatFails` của gói tìm ra lần thất bại đầu tiên tại $n = 60$. Tổng vẫn qua được phép kiểm tra, nhưng số nhỏ nhất là $-0.00159$. Một thứ tự khác của các phép tính làm tròn theo cách khác và cho một số sai khác. Với $n = 40$, mọi số đều qua được. Các phân số chính xác với $n = 60$ có tổng bằng 1 và đều dương. Vậy lỗi đến từ sự triệt tiêu của các số hạng lớn, không phải từ hệ phương trình.
+Phép kiểm tra `TestFloatFails` của gói tìm ra lần thất bại đầu tiên tại $n = 60$. Tổng vẫn qua được phép kiểm tra, nhưng số nhỏ nhất là $-0.00159$. Một thứ tự khác của các phép tính làm tròn theo cách khác và cho một số sai khác. Với $n = 40$, mọi số đều qua được. Các phân số chính xác với $n = 60$ có tổng bằng 1 và đều dương. Vậy lỗi đến từ việc các số hạng lớn triệt tiêu lẫn nhau, không phải từ bản thân hệ phương trình.
 :::
 
 ::: solution exr:epst-travellers
@@ -104,22 +104,22 @@ Xác suất là $q^5$. Với phân phối mũ, $q = 2/3$ và $q^5 = 0.1317$. V�
 
 ::: solution exr:epst-variance-limit
 1. Cho $h_\mu(x) = 1 - e^{-R_0 (x + \mu)} - x$, với nghiệm $z(\mu)$. Hàm $h_0$ đổi dấu tại $z_0$, nên với $\mu$ nhỏ cũng có $h_\mu(z_0 - \delta) > 0 > h_\mu(z_0 + \delta)$, và $z(\mu) \to z_0$. Thay nó vào @eq:epst-clt-variance với $\lambda^2 \operatorname{Var} I = R_0^2 r^2$. Tính lõm ngặt cho $1 - R_0 \rho = -h_0'(z_0) > 0$.
-2. Cho $\varepsilon = R_0 - 1$. Như trong đáp án cho câu tự kiểm tra của @sec:epst-final-size-clt, $z/(2\varepsilon) \to 1$ và $1 - R_0 \rho$ xấp xỉ như $z/2$, trong khi $\rho \to 1$. Vậy giới hạn trong phần 1 xấp xỉ như $z(1 + r^2)/(z^2/4) = 4(1 + r^2)/z$, tức là như $2(1 + r^2)/\varepsilon$. Phân phối mũ có $r^2 = 1$, và phân phối hằng số có $r^2 = 0$.
-3. Theo @eq:epst-slope, $1 - R_0 \rho \ge h(0)/z \ge 1 - e^{-\mu}$ với $R_0 \ge 1$. Tử số nhiều nhất bằng $1 + R_0^2 (1 + \mu) r^2$. Vậy $\sigma^2$ vẫn bị chặn với $R_0 \in [1, 2]$. Một tỉ phần cố định $\mu$ các ca đầu tiên khởi động dịch bệnh ngay lập tức, và sự tăng trưởng gần ngưỡng không đóng vai trò gì. Sự bùng nổ của phần 2 thuộc về một dịch bệnh bắt đầu từ vài ca.
+2. Cho $\varepsilon = R_0 - 1$. Như trong đáp án cho câu tự kiểm tra của @sec:epst-final-size-clt, $z/(2\varepsilon) \to 1$ và $1 - R_0 \rho$ có dáng điệu như $z/2$, trong khi $\rho \to 1$. Vậy giới hạn trong phần 1 có dáng điệu như $z(1 + r^2)/(z^2/4) = 4(1 + r^2)/z$, tức là như $2(1 + r^2)/\varepsilon$. Phân phối mũ có $r^2 = 1$, và phân phối hằng số có $r^2 = 0$.
+3. Theo @eq:epst-slope, $1 - R_0 \rho \ge h(0)/z \ge 1 - e^{-\mu}$ với $R_0 \ge 1$. Tử số nhiều nhất bằng $1 + R_0^2 (1 + \mu) r^2$. Vậy $\sigma^2$ vẫn bị chặn với $R_0 \in [1, 2]$. Một tỉ phần cố định $\mu$ các ca đầu tiên khởi động dịch bệnh ngay lập tức, và sự tăng trưởng gần ngưỡng không đóng vai trò gì. Việc phương sai tăng vô hạn trong phần 2 là đặc điểm của một dịch bệnh bắt đầu từ vài ca.
 :::
 
 ::: solution exr:epst-critical-mean
 1. $P(\xi = j) = \int_0^\infty e^{-x} e^{-x} x^j/j! \, dx = 2^{-j-1}$. Một tổng $S_j$ của $j$ bản sao nhận giá trị $k$ theo $\binom{k + j - 1}{j - 1}$ cách, mỗi cách có xác suất $2^{-k-j}$. Công thức Dwass với $k = j - 1$ cho phân phối của $N$.
 2. $N = \sum_{k \ge 0} Z_k$, và mỗi thế hệ có trung bình $E Z_k = R_0^k = 1$. Định lý hội tụ đơn điệu cho $E N = \infty$.
 3. Phần 2 của @thm:epst-threshold cho $T_n \Rightarrow N - 1$. Với mỗi $K$, $E T_n \ge \sum_{k \le K} k P(T_n = k) \to \sum_{k \le K} k P(N - 1 = k)$. Khi $K \to \infty$, vế phải dần tới $\infty$, nên $E T_n \to \infty$.
-4. Giới hạn là $P(N \le 11) = \sum_{j=1}^{11} \binom{2j-2}{j-1}/(j \, 2^{2j-1}) = 0.8318$. Theo công thức Stirling, $P(N = j)$ xấp xỉ như $j^{-3/2}/(2\sqrt\pi)$, nên $P(N > K)$ chỉ giảm như $K^{-1/2}$. Giá trị trung bình phụ thuộc vào phần đuôi này, và phần đuôi vươn xa hơn khi $n$ tăng.
+4. Giới hạn là $P(N \le 11) = \sum_{j=1}^{11} \binom{2j-2}{j-1}/(j \, 2^{2j-1}) = 0.8318$. Theo công thức Stirling, $P(N = j)$ có dáng điệu như $j^{-3/2}/(2\sqrt\pi)$, nên $P(N > K)$ chỉ giảm như $K^{-1/2}$. Giá trị trung bình phụ thuộc vào phần đuôi này, và phần đuôi vươn xa hơn khi $n$ tăng.
 5. Với $I = 1$, phân phối số con là phân phối Poisson có trung bình 1, và $N$ có phân phối Borel của @cor:brp-borel với $m = 1$, $P(N = j) = e^{-j} j^{j-1}/j!$.
 :::
 
 ::: solution exr:epst-kurtz-competitors
-1. $d = 2$, $E_n = \mathbb{Z}^2_{\ge 0}$, $L = \{(\pm 1, 0), (0, \pm 1)\}$, $\beta_{(1,0)} = x$, $\beta_{(-1,0)} = x(x + a y)$, $\beta_{(0,1)} = \rho y$ và $\beta_{(0,-1)} = \rho y (y + b x)$. Một lần tử có tốc độ 0 khi loài của nó vắng mặt. Độ trôi là $(x - x(x + a y), \ \rho y - \rho y (y + b x))$.
-2. Lấy $U = \mathbb{R}^2$. Nghiệm tồn tại theo @thm:lvco-two-competitors. Độ trôi là một đa thức, các tốc độ liên tục, và chúng không phụ thuộc vào $n$, nên $\Lambda^K_n = 0$. Phần 2 cần một cận $B$ duy nhất trên toàn bộ $E_n/n$, nhưng các tốc độ tử tăng như $x^2$.
-3. Từ $(0, 0)$ mọi tốc độ đều bằng 0. Từ $(X, Y)$, một dãy gồm $X + Y$ lần tử dẫn tới $(0, 0)$, và mỗi lần có một xác suất dương trong xích nhảy. Định lý đúng trên một khoảng cố định $[0, t_1]$ và không nói gì về các thời điểm về sau, như trong @pit:epst-sis-forever.
+1. $d = 2$, $E_n = \mathbb{Z}^2_{\ge 0}$, $L = \{(\pm 1, 0), (0, \pm 1)\}$, $\beta_{(1,0)} = x$, $\beta_{(-1,0)} = x(x + a y)$, $\beta_{(0,1)} = \rho y$ và $\beta_{(0,-1)} = \rho y (y + b x)$. Một lần chết có tốc độ 0 khi loài của nó vắng mặt. Độ trôi là $(x - x(x + a y), \ \rho y - \rho y (y + b x))$.
+2. Lấy $U = \mathbb{R}^2$. Nghiệm tồn tại theo @thm:lvco-two-competitors. Độ trôi là một đa thức, các tốc độ liên tục, và chúng không phụ thuộc vào $n$, nên $\Lambda^K_n = 0$. Phần 2 cần một cận $B$ duy nhất trên toàn bộ $E_n/n$, nhưng các tốc độ chết tăng như $x^2$.
+3. Từ $(0, 0)$ mọi tốc độ đều bằng 0. Từ $(X, Y)$, một dãy gồm $X + Y$ lần chết dẫn tới $(0, 0)$, và mỗi lần có một xác suất dương trong xích nhảy. Định lý đúng trên một khoảng cố định $[0, t_1]$ và không nói gì về các thời điểm về sau, như trong @pit:epst-sis-forever.
 :::
 
 ::: solution exr:epst-sis-from-n
@@ -135,7 +135,7 @@ $E_n \tau_n = D_1 + \dots + D_n$. Số hạng $j = i$ của $D_i$ là $1/d_i = 1
 ::: solution exr:epst-max-peak
 Cho $t^*$ là thời điểm của đỉnh, nên $s(t^*) = 1/\lambda$ và $s < 1/\lambda$ sau đó. Như trong @ex:epst-sir-kurtz, phần 2 của @thm:epst-kurtz cho $\sup_{t \le t_1} \Delta_n(t) \to 0$ theo xác suất với mỗi $t_1$. Vậy $M_n \ge I(t^*)/n \ge i_{\max} - \Delta_n(t^*)$ cho cận dưới.
 
-Cho cận trên, cố định $\eta > 0$ và $t_1 > t^*$ với $i(t_1) < \eta \, i_{\max}$. Cố định $\varepsilon > 0$ với $s(t_1) + \varepsilon < 1/\lambda$, và cho $G_n = \{ \sup_{t \le t_1} \Delta_n < \varepsilon \}$. Trên $G_n$, giá trị lớn nhất của $I/n$ trên $[0, t_1]$ nằm dưới $i_{\max} + \varepsilon$, và $S(t)/n < 1/\lambda$ với mọi $t \ge t_1$, vì $S$ không tăng. Trong xích nhảy sau $t_1$, $I$ tăng với xác suất $\lambda (S/n)/(\lambda (S/n) + 1) < 1/2$. Vậy $I$, khi bị dừng tại thời điểm đầu tiên $\sigma$ mà nó đạt tới $a = n \, i_{\max}$, có trung bình không tăng dọc theo các bước nhảy. Do đó $a \, P(\sigma < \infty, G_n) \le E[I(t_1) 1_{G_n}] \le n(\eta \, i_{\max} + \varepsilon)$. Vậy $\limsup_n P(M_n > i_{\max} + \varepsilon) \le \eta + \varepsilon/i_{\max}$. Một $\varepsilon$ nhỏ hơn chỉ làm cận này thấp đi, và sau đó $\eta \to 0$ cho khẳng định.
+Để có cận trên, cố định $\eta > 0$ và $t_1 > t^*$ với $i(t_1) < \eta \, i_{\max}$. Cố định $\varepsilon > 0$ với $s(t_1) + \varepsilon < 1/\lambda$, và cho $G_n = \{ \sup_{t \le t_1} \Delta_n < \varepsilon \}$. Trên $G_n$, giá trị lớn nhất của $I/n$ trên $[0, t_1]$ nằm dưới $i_{\max} + \varepsilon$, và $S(t)/n < 1/\lambda$ với mọi $t \ge t_1$, vì $S$ không tăng. Trong xích nhảy sau $t_1$, $I$ tăng với xác suất $\lambda (S/n)/(\lambda (S/n) + 1) < 1/2$. Vậy $I$, khi bị dừng tại thời điểm đầu tiên $\sigma$ mà nó đạt tới $a = n \, i_{\max}$, có trung bình không tăng dọc theo các bước nhảy. Do đó $a \, P(\sigma < \infty, G_n) \le E[I(t_1) 1_{G_n}] \le n(\eta \, i_{\max} + \varepsilon)$. Vậy $\limsup_n P(M_n > i_{\max} + \varepsilon) \le \eta + \varepsilon/i_{\max}$. Một $\varepsilon$ nhỏ hơn chỉ làm cận này thấp đi, và sau đó $\eta \to 0$ cho khẳng định.
 :::
 
 ::: solution exr:epst-lean-choose

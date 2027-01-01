@@ -50,7 +50,7 @@ Next let $\mathcal I \subset \mathcal S$. The $T$ smallest thresholds belong to 
 
 3\. One equation. The thresholds outside $\mathcal S$ are independent of $(T_{\mathcal S}, A_{\mathcal S})$, and their minimum is the minimum of $n - \ell$ independent exponential variables of rate 1, with the tail $e^{-(n - \ell) a}$. By part 2, for each $k$,
 $$ P(T = k, \ \mathcal I \subset \mathcal S) = E\big[ 1\{T_{\mathcal S} = k\} \, e^{-(n - \ell) A_{\mathcal S}} \big] = E\big[ 1\{T_{\mathcal S} = k\} \, e^{-\theta_\ell W_{k+m}} \big] . $$
-Apply @lem:epst-wald to the $\ell$ thresholds of $\mathcal S$, with $c = \lambda/n$ and $\theta = \theta_\ell$. Its stopping time is $T_{\mathcal S}$, and $T_{\mathcal S} \le \ell$. So
+Apply @lem:epst-wald to the $\ell$ thresholds of $\mathcal S$, with $c = \lambda/n$ and $\theta = \theta_\ell$. Its number $T'$ is $T_{\mathcal S}$, and $T_{\mathcal S} \le \ell$. So
 $$ 1 = \sum_{k=0}^{\ell} \varphi(\theta_\ell)^{-(k+m)} E\big[ 1\{T_{\mathcal S} = k\} e^{-\theta_\ell W_{k+m}} \big] = \sum_{k=0}^{\ell} \varphi(\theta_\ell)^{-(k+m)} P(T = k, \ \mathcal I \subset \mathcal S) . $$
 
 4\. The sum over the sets. Add the equations of part 3 over the $\binom{n}{\ell}$ sets $\mathcal S$ with $\ell$ elements. If $T = k$, the number of these sets that contain $\mathcal I$ is $\binom{n-k}{\ell-k}$, the number of ways to add $\ell - k$ persons to $\mathcal I$. So $\sum_{\mathcal S} P(T = k, \mathcal I \subset \mathcal S) = \binom{n-k}{\ell-k} P_k$, which gives @eq:epst-final-law.
@@ -125,6 +125,6 @@ An exact formula does not give exact numbers. A system in which each row subtrac
 
 ::: check chk:epst-exact-law
 1. For $n = m = 1$, what do the rows of @eq:epst-final-law say? Explain the value of $P_0$ without the theorem.
-2. Why is the stopping time $T'$ of @lem:epst-wald at most $\ell$, and why does the proof need this bound?
+2. Why is the number $T'$ of @lem:epst-wald at most $\ell$, and why does the proof need this bound?
 3. In part 3 of the proof of @thm:epst-final-law, why are the thresholds outside $\mathcal S$ independent of $T_{\mathcal S}$ and $A_{\mathcal S}$?
 :::

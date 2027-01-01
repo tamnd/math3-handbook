@@ -1,7 +1,7 @@
 ---
 title: Phân phối chính xác của quy mô cuối cùng
 source: content/C23-mathematical-biology/05-stochastic-epidemics/03-epst-exact-law.md
-source_hash: "a63c4355"
+source_hash: "bc484767"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Câu trả lời dùng biến đổi Laplace $\varphi(\theta) = E e^{-\theta I}$
 Công cụ thứ nhất là một đồng nhất thức kiểu Wald. Nó đúng với các ngưỡng có phân phối bất kỳ, miễn là chúng độc lập với các thời gian lây nhiễm.
 
 ::: lemma lem:epst-wald (Một đồng nhất thức Wald cho quy mô cuối cùng) {lean="none: định lý dừng tùy chọn cho các martingale rời rạc có trong Mathlib, nhưng thời điểm dừng ở đây chưa được hình thức hóa trong bộ sách này"}
-Cho $\ell \ge 0$ và $m \ge 1$ là các số nguyên và cho $c > 0$. Cho $0 \le Q_{(1)} \le \dots \le Q_{(\ell)}$ là ngẫu nhiên, đặt $Q_{(\ell+1)} = \infty$, và cho $I_1, I_2, \dots$ độc lập với các $Q_{(j)}$, độc lập với nhau và có phân phối $L$. Đặt $W_k = I_1 + \dots + I_k$ và
+Cho $\ell \ge 0$ và $m \ge 1$ là các số nguyên và cho $c > 0$. Cho $0 \le Q_{(1)} \le \dots \le Q_{(\ell)}$ là các biến ngẫu nhiên, đặt $Q_{(\ell+1)} = \infty$, và cho $I_1, I_2, \dots$ độc lập với các $Q_{(j)}$, độc lập với nhau và có phân phối $L$. Đặt $W_k = I_1 + \dots + I_k$ và
 $$ T' = \min \{ k \ge 0 : Q_{(k+1)} > c \, W_{k+m} \} . $$
 Khi đó với mọi $\theta \ge 0$
 $$ E\big[ e^{-\theta W_{T'+m}} \varphi(\theta)^{-(T'+m)} \big] = 1 . $$
@@ -46,7 +46,7 @@ Theo @thm:epst-sellke và @cor:epst-final-index, ta có thể làm việc với 
 $$ T_{\mathcal S} = \min \Big\{ k \ge 0 : Q^{\mathcal S}_{(k+1)} > \frac{\lambda}{n} W_{k+m} \Big\} , \qquad A_{\mathcal S} = \frac{\lambda}{n} W_{T_{\mathcal S} + m} . $$
 Đây là các hàm của các ngưỡng trong $\mathcal S$ và của các $I_j$. Chú ý rằng tốc độ vẫn là $\lambda/n$, với $n$ đầy đủ.
 
-2\. Ta chứng minh rằng $\{ \mathcal I \subset \mathcal S \} = \{ \min_{i \notin \mathcal S} Q_i > A_{\mathcal S} \}$, và rằng $T = T_{\mathcal S}$ trên biến cố này. Với $\mathcal S$ gồm cả $n$ người, cả hai vế đều là toàn bộ không gian, với giá trị nhỏ nhất trên tập rỗng bằng $\infty$. Vậy cho $\ell < n$.
+2\. Ta chứng minh rằng $\{ \mathcal I \subset \mathcal S \} = \{ \min_{i \notin \mathcal S} Q_i > A_{\mathcal S} \}$, và rằng $T = T_{\mathcal S}$ trên biến cố này. Với $\mathcal S$ gồm cả $n$ người, cả hai vế đều là toàn bộ không gian, với giá trị nhỏ nhất trên tập rỗng bằng $\infty$. Vậy ta giả sử $\ell < n$.
 
 Trước hết cho $\min_{i \notin \mathcal S} Q_i > A_{\mathcal S}$. Với $k < T_{\mathcal S}$ ta có $Q^{\mathcal S}_{(k+1)} \le (\lambda/n) W_{k+m} \le A_{\mathcal S}$. Vậy $T_{\mathcal S}$ ngưỡng nhỏ nhất của $\mathcal S$ nằm dưới mọi ngưỡng ở ngoài $\mathcal S$, và $Q_{(j)} = Q^{\mathcal S}_{(j)}$ với $j \le T_{\mathcal S}$. Ngoài ra $Q_{(T_{\mathcal S}+1)} = \min(Q^{\mathcal S}_{(T_{\mathcal S}+1)}, \min_{i \notin \mathcal S} Q_i) > A_{\mathcal S} = (\lambda/n) W_{T_{\mathcal S}+m}$. Vậy quy tắc của @cor:epst-final-index đúng với $k < T_{\mathcal S}$ và không đúng tại $k = T_{\mathcal S}$. Do đó $T = T_{\mathcal S}$, và $\mathcal I \subset \mathcal S$.
 
@@ -54,7 +54,7 @@ Tiếp theo cho $\mathcal I \subset \mathcal S$. $T$ ngưỡng nhỏ nhất thu�
 
 3\. Một phương trình. Các ngưỡng ở ngoài $\mathcal S$ độc lập với $(T_{\mathcal S}, A_{\mathcal S})$, và giá trị nhỏ nhất của chúng là giá trị nhỏ nhất của $n - \ell$ biến độc lập có phân phối mũ với tốc độ 1, với hàm đuôi $e^{-(n - \ell) a}$. Theo phần 2, với mỗi $k$,
 $$ P(T = k, \ \mathcal I \subset \mathcal S) = E\big[ 1\{T_{\mathcal S} = k\} \, e^{-(n - \ell) A_{\mathcal S}} \big] = E\big[ 1\{T_{\mathcal S} = k\} \, e^{-\theta_\ell W_{k+m}} \big] . $$
-Áp dụng @lem:epst-wald cho $\ell$ ngưỡng của $\mathcal S$, với $c = \lambda/n$ và $\theta = \theta_\ell$. Thời điểm dừng của nó là $T_{\mathcal S}$, và $T_{\mathcal S} \le \ell$. Vậy
+Áp dụng @lem:epst-wald cho $\ell$ ngưỡng của $\mathcal S$, với $c = \lambda/n$ và $\theta = \theta_\ell$. Số $T'$ của bổ đề này là $T_{\mathcal S}$, và $T_{\mathcal S} \le \ell$. Vậy
 $$ 1 = \sum_{k=0}^{\ell} \varphi(\theta_\ell)^{-(k+m)} E\big[ 1\{T_{\mathcal S} = k\} e^{-\theta_\ell W_{k+m}} \big] = \sum_{k=0}^{\ell} \varphi(\theta_\ell)^{-(k+m)} P(T = k, \ \mathcal I \subset \mathcal S) . $$
 
 4\. Tổng theo các tập. Cộng các phương trình của phần 3 theo $\binom{n}{\ell}$ tập $\mathcal S$ có $\ell$ phần tử. Nếu $T = k$, số tập trong các tập này chứa $\mathcal I$ là $\binom{n-k}{\ell-k}$, tức là số cách thêm $\ell - k$ người vào $\mathcal I$. Vậy $\sum_{\mathcal S} P(T = k, \mathcal I \subset \mathcal S) = \binom{n-k}{\ell-k} P_k$, và điều này cho @eq:epst-final-law.
@@ -75,7 +75,7 @@ Với phân phối mũ có trung bình 1 và $\lambda = 2$, nên $R_0 = 2$, ta c
 $$ P_0 = \frac13 , \qquad P_1 = 2 \cdot \frac12 \Big( \frac12 - \frac13 \Big) = \frac16 , \qquad P_2 = \frac12 . $$
 Với thời gian hằng số $I = 1$ và $\lambda = 2$ ta có $\varphi(\theta) = e^{-\theta}$, và
 $$ P_0 = e^{-2} = 0.1353 , \qquad P_1 = 2(e^{-2} - e^{-3}) = 0.1711 , \qquad P_2 = 0.6936 . $$
-Hai phân phối có cùng $R_0$. Phân phối hằng số làm cho một đợt bùng phát toàn phần dễ xảy ra hơn, vì khi đó người đầu tiên không bao giờ chỉ đang lây nhiễm trong một thời gian ngắn.
+Hai phân phối có cùng $R_0$. Phân phối hằng số làm cho một đợt bùng phát toàn phần dễ xảy ra hơn, vì khi đó thời gian lây nhiễm của người đầu tiên không bao giờ ngắn.
 :::
 
 @exr:epst-household-list tìm ra cùng các số này bằng một danh sách mọi trường hợp, không cần định lý.
@@ -124,11 +124,11 @@ Phân phối chính xác $P(T = k)$ với $n = 60$, $m = 1$ và các thời gian
 Với các số dấu phẩy động có độ chính xác kép, cùng hệ đó thất bại. Lấy $R_0 = 2$, $m = 1$ và phân phối mũ, và kiểm tra rằng các số có tổng bằng 1 với sai lệch không quá $10^{-6}$ và rằng không số nào nằm dưới $-10^{-9}$. Các số vượt qua các phép kiểm tra này với $n = 40$. Với $n = 100$ các số đạt tới $\pm 2.2 \cdot 10^{9}$, và với $n = 200$ chúng đạt tới $\pm 5.4 \cdot 10^{66}$. @exr:epst-float yêu cầu bạn tìm nơi hệ thất bại.
 
 ::: pitfall pit:epst-float (Một công thức chính xác mà vô dụng)
-Một công thức chính xác không cho các số chính xác. Một hệ trong đó mỗi hàng trừ đi các số hạng lớn có thể mất hết mọi chữ số. Trước khi tin các số như vậy, hãy kiểm tra rằng chúng có tổng bằng 1 và rằng không số nào âm, hoặc dùng các phân số chính xác, như các phép kiểm thử của gói này làm.
+Một công thức chính xác không cho các số chính xác. Một hệ trong đó mỗi hàng trừ đi các số hạng lớn có thể mất hết các chữ số. Trước khi tin các số như vậy, hãy kiểm tra rằng chúng có tổng bằng 1 và rằng không số nào âm, hoặc dùng các phân số chính xác, như các phép kiểm thử của gói này làm.
 :::
 
 ::: check chk:epst-exact-law
 1. Với $n = m = 1$, các hàng của @eq:epst-final-law nói gì? Hãy giải thích giá trị của $P_0$ mà không cần định lý.
-2. Vì sao thời điểm dừng $T'$ của @lem:epst-wald nhiều nhất bằng $\ell$, và vì sao chứng minh cần cận này?
+2. Vì sao số $T'$ của @lem:epst-wald nhiều nhất bằng $\ell$, và vì sao chứng minh cần cận này?
 3. Trong phần 3 của chứng minh @thm:epst-final-law, vì sao các ngưỡng ở ngoài $\mathcal S$ độc lập với $T_{\mathcal S}$ và $A_{\mathcal S}$?
 :::

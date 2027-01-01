@@ -30,7 +30,7 @@ Cho $\varphi_0 = \varphi(\lambda)$ và $\varphi_1 = \varphi(\lambda (n - 1)/n)$.
 
 1. Dùng các dòng $\ell = 0$ và $\ell = 1$ của @eq:epst-final-law để chứng minh rằng $P_0 = \varphi_0^m$ và $P_1 = n \varphi_1 (\varphi_1^m - \varphi_0^m)$.
 2. Kiểm tra giá trị $P_1 = 1/6$ của @ex:epst-household.
-3. Cho $m = 1$ và $n \to \infty$. Chứng minh rằng $P_1 \to -\lambda \varphi(\lambda) \varphi'(\lambda)$, và rằng số này là $P(\xi = 0) P(\xi = 1)$ với phân phối số con của @sec:epst-threshold. Vì sao bạn chờ đợi tích này?
+3. Cho $m = 1$ và $n \to \infty$. Chứng minh rằng $P_1 \to -\lambda \varphi(\lambda) \varphi'(\lambda)$, và rằng số này là $P(\xi = 0) P(\xi = 1)$ với phân phối số con của @sec:epst-threshold. Vì sao ta dự đoán được tích này?
 :::
 
 ::: exercise exr:epst-household-list {level=2}
@@ -42,7 +42,7 @@ Cho thời gian lây nhiễm là hằng số $c > 0$. Trong @def:epst-standard, 
 
 1. Chứng minh rằng một người $i \le n$ bị nhiễm khi và chỉ khi có một đường đi gồm các mũi tên dẫn tới người đó từ một trong $m$ người đầu tiên.
 2. Chứng minh rằng các mũi tên có mặt một cách độc lập, mỗi mũi tên với xác suất $p = 1 - e^{-\lambda c/n}$. Suy ra rằng $T$ có phân phối của quy mô cuối cùng trong mô hình Reed-Frost của @def:brp-reed-frost, với $m$ người ở thế hệ 0 và $T$ được đếm không kể họ.
-3. Gọi những người ở khoảng cách $g$ tới các người đầu tiên trong đồ thị các mũi tên là tầng $g$. Chứng minh rằng cỡ của các tầng có phân phối của cỡ các thế hệ Reed-Frost.
+3. Gọi những người ở khoảng cách $g$ tới những người đầu tiên trong đồ thị các mũi tên là tầng $g$. Chứng minh rằng cỡ của các tầng có phân phối của cỡ các thế hệ Reed-Frost.
 4. Người gây nhiễm cho $i$ là người tới $i$ đầu tiên theo thời gian. Hãy cho một ví dụ trong đó $i$ và người gây nhiễm cho $i$ cùng ở tầng 1. Như vậy chuỗi các ca nhiễm theo thời gian không phải là chuỗi Reed-Frost.
 :::
 
@@ -81,7 +81,7 @@ Cho $R_0 = 1$, $m = 1$, và phân phối mũ có trung bình 1, nên $\lambda = 
 :::
 
 ::: exercise exr:epst-kurtz-competitors {level=3}
-Hai loài cạnh tranh như trong @eq:lvco-competition. Xích $(X, Y)$ trên $\mathbb{Z}^2_{\ge 0}$ có các lần sinh của $X$ với tốc độ $X$, các lần tử của $X$ với tốc độ $X (X + a Y)/n$, các lần sinh của $Y$ với tốc độ $\rho Y$, và các lần tử của $Y$ với tốc độ $\rho Y (Y + b X)/n$. Ở đây $\rho$ là số của @sec:lvco-two-competitors, không phải $1 - z$.
+Hai loài cạnh tranh như trong @eq:lvco-competition. Xích $(X, Y)$ trên $\mathbb{Z}^2_{\ge 0}$ có các lần sinh của $X$ với tốc độ $X$, các lần chết của $X$ với tốc độ $X (X + a Y)/n$, các lần sinh của $Y$ với tốc độ $\rho Y$, và các lần chết của $Y$ với tốc độ $\rho Y (Y + b X)/n$. Ở đây $\rho$ là số của @sec:lvco-two-competitors, không phải $1 - z$.
 
 1. Viết nó thành một xích Markov phụ thuộc mật độ, và chứng minh rằng độ trôi của nó là vế phải của @eq:lvco-competition.
 2. Cho $X(0)/n \to x_0 > 0$ và $Y(0)/n \to y_0 > 0$. Chứng minh rằng phần 1 của @thm:epst-kurtz áp dụng được trên mỗi khoảng $[0, t_1]$. Vì sao phần 2 không áp dụng được?
@@ -101,7 +101,7 @@ Cho $Q_T$ là ma trận các tốc độ của xích SIS giữa các trạng th�
 :::
 
 ::: exercise exr:epst-max-peak {level=3}
-Lấy xích SIR của @ex:epst-sir-kurtz với $S(0)/n \to s_0$ và $I(0)/n \to i_0$, trong đó $s_0, i_0 > 0$, $s_0 + i_0 \le 1$ và $\lambda s_0 > 1$. Cho $M_n = \max_{t \ge 0} I(t)/n$. Chứng minh rằng $M_n \to i_{\max}$ theo xác suất, trong đó $i_{\max}$ là đỉnh @eq:sirm-peak với $R_0 = \lambda$. Gợi ý: cho cận trên, hãy chọn $t_1$ sau đỉnh sao cho $i(t_1)$ nhỏ. Sau $t_1$, tỉ phần $S/n$ vẫn nằm dưới $1/\lambda$, và trong xích nhảy, $I$ tăng với một xác suất nhỏ hơn $1/2$.
+Lấy xích SIR của @ex:epst-sir-kurtz với $S(0)/n \to s_0$ và $I(0)/n \to i_0$, trong đó $s_0, i_0 > 0$, $s_0 + i_0 \le 1$ và $\lambda s_0 > 1$. Cho $M_n = \max_{t \ge 0} I(t)/n$. Chứng minh rằng $M_n \to i_{\max}$ theo xác suất, trong đó $i_{\max}$ là đỉnh @eq:sirm-peak với $R_0 = \lambda$. Gợi ý: để có cận trên, hãy chọn $t_1$ sau đỉnh sao cho $i(t_1)$ nhỏ. Sau $t_1$, tỉ phần $S/n$ vẫn nằm dưới $1/\lambda$, và trong xích nhảy, $I$ tăng với một xác suất nhỏ hơn $1/2$.
 :::
 
 ::: exercise exr:epst-lean-choose {level=2 lean=true}
@@ -112,5 +112,5 @@ Lấy xích SIR của @ex:epst-sir-kurtz với $S(0)/n \to s_0$ và $I(0)/n \to 
 
 - Khả năng có một đợt bùng phát lớn phụ thuộc vào toàn bộ phân phối của thời gian lây nhiễm, nhưng quy mô của một đợt bùng phát lớn chỉ phụ thuộc vào $R_0$. Điều này có ý nghĩa gì với một cơ quan y tế biết rõ $R_0$ nhưng biết kém phân phối của $I$?
 - Một mô hình dự báo một con số cho một dịch bệnh mới. Bạn sẽ yêu cầu hai con số nào thay vào đó, và vì sao?
-- Xích SIS luôn đi tới chỗ sự lây nhiễm biến mất, nhưng thời gian đó có thể dài hơn tuổi của vũ trụ. Theo nghĩa nào một bệnh như vậy là lưu hành địa phương?
+- Trong xích SIS, sự lây nhiễm luôn biến mất, nhưng thời gian đến lúc đó có thể dài hơn tuổi của vũ trụ. Theo nghĩa nào một bệnh như vậy là lưu hành địa phương?
 - Các chứng minh trong chương này dùng giả thiết trộn lẫn đồng đều. Chứng minh nào sẽ còn đứng vững trong một thị trấn gồm các hộ gia đình, và chứng minh nào sẽ không?

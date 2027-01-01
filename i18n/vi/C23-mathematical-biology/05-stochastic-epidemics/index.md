@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Chương 4 theo dõi một dịch bệnh bằng các phương trình vi phân, và một điểm xuất phát cho một con số ca bệnh. Trong một thị trấn thật, mỗi lần lây nhiễm là một việc của may rủi. Một người đang nhiễm hồi phục trước khi gặp bất kỳ ai thì kết thúc dịch bệnh ngay lập tức. Chương này để cho may rủi quyết định mỗi lần tiếp xúc và mỗi lần hồi phục. Khi đó quy mô cuối cùng là một số ngẫu nhiên, và ta hỏi phân phối của nó. Trong một thị trấn lớn, phân phối này tách thành hai phần. Với xác suất $q^m$ dịch bệnh vẫn nhỏ, và trong trường hợp còn lại nó lây nhiễm cho một tỉ phần gần với nghiệm $z$ của phương trình quy mô cuối cùng của Chương 4.
+Chương 4 theo dõi một dịch bệnh bằng các phương trình vi phân, và một điểm xuất phát cho một con số ca bệnh. Trong một thị trấn thật, mỗi lần lây nhiễm là chuyện may rủi. Một người đang nhiễm hồi phục trước khi gặp bất kỳ ai thì kết thúc dịch bệnh ngay lập tức. Chương này để cho may rủi quyết định mỗi lần tiếp xúc và mỗi lần hồi phục. Khi đó quy mô cuối cùng là một số ngẫu nhiên, và ta hỏi phân phối của nó. Trong một thị trấn lớn, phân phối này tách thành hai phần. Với xác suất $q^m$ dịch bệnh vẫn nhỏ, và trong trường hợp còn lại nó lây nhiễm cho một tỉ phần gần với nghiệm $z$ của phương trình quy mô cuối cùng của Chương 4.
 
 Các công cụ là một vài cách dựng chính xác và các định lý giới hạn. Cách dựng của Sellke viết quy mô cuối cùng như lần cắt đầu tiên của hai bậc thang ngẫu nhiên, và cho phân phối chính xác của nó bằng một hệ tam giác. Một quá trình phân nhánh mô tả giai đoạn đầu, và cho xác suất $q$ của một đợt bùng phát nhỏ, xác suất này phụ thuộc vào toàn bộ phân phối của thời gian lây nhiễm. Một định lý giới hạn trung tâm cho cỡ của các độ lệch của một đợt bùng phát lớn. Định lý Kurtz cho thấy vì sao các phương trình của Chương 4 đúng với các thị trấn lớn trên một khoảng thời gian cố định. Cuối cùng, một bệnh lây nhiễm không để lại miễn dịch lâu dài thì biến mất trong mọi thị trấn, nhưng thời gian trung bình tăng theo hàm mũ với cỡ của thị trấn. @fig:epst-extinction cho thấy xác suất của một đợt bùng phát lớn với hai phân phối có cùng $R_0$.
 
@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 - tính $q$ cho phân phối mũ và phân phối hằng số, và chứng minh rằng phân phối hằng số cho khả năng lớn nhất của một đợt bùng phát lớn;
 - chứng minh một luật số lớn và một định lý giới hạn trung tâm cho quy mô cuối cùng khi các ca bệnh đầu tiên là một tỉ phần dương của thị trấn;
 - chứng minh định lý Kurtz cho các xích Markov phụ thuộc mật độ, với một cận cỡ $n^{-1/2}$ trên một khoảng thời gian cố định;
-- tính thời gian trung bình đến khi sự lây nhiễm biến mất của xích SIS, và chứng minh rằng thời gian này vẫn bị chặn với $\lambda < 1$ và tăng theo hàm mũ theo $n$ với $\lambda > 1$.
+- tính thời gian trung bình của xích SIS đến khi sự lây nhiễm biến mất, và chứng minh rằng thời gian này vẫn bị chặn với $\lambda < 1$ và tăng theo hàm mũ theo $n$ với $\lambda > 1$.
 
 ## Kiến thức cần có
 

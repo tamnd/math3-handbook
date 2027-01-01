@@ -10,7 +10,7 @@ Một người đang nhiễm đến một thị trấn có 1 000 người, và t
 
 ## Luật chơi
 
-Ta lấy thời gian lây nhiễm trung bình làm đơn vị thời gian. Một người đang lây nhiễm vẫn đang lây nhiễm trong một thời gian có phân phối mũ với trung bình 1. Trong thời gian này người đó gặp mỗi người khác của thị trấn với tốc độ $2/1000$, độc lập với mọi lần gặp khác. Một lần gặp một người dễ nhiễm làm người đó bị nhiễm, và sau đó người này đang lây nhiễm theo cùng cách đó. Một lần gặp một người đang nhiễm hoặc đã hồi phục không có tác dụng gì. Một người đã hồi phục có miễn dịch vĩnh viễn, và không ai vào hoặc rời thị trấn.
+Ta lấy thời gian lây nhiễm trung bình làm đơn vị thời gian. Một người đang lây nhiễm vẫn đang lây nhiễm trong một thời gian có phân phối mũ với trung bình 1. Trong thời gian này người đó gặp mỗi người khác của thị trấn với tốc độ $2/1000$, độc lập với mọi lần gặp khác. Một lần gặp một người dễ nhiễm làm người đó bị nhiễm, và từ đó người này cũng lây nhiễm theo cùng cách. Một lần gặp một người đang nhiễm hoặc đã hồi phục không có tác dụng gì. Một người đã hồi phục có miễn dịch vĩnh viễn, và không ai vào hoặc rời thị trấn.
 
 Lúc đầu cả 1 000 người đều dễ nhiễm, nên người đầu tiên gặp những người dễ nhiễm với tổng tốc độ $1000 \cdot 2/1000 = 2$, và người đó vẫn đang lây nhiễm trong một thời gian trung bình 1. Vậy trung bình người đó lây cho 2 người, và đây là ý nghĩa của $R_0 = 2$. @sec:epst-sellke phát biểu các luật này thành một định nghĩa.
 
@@ -30,7 +30,7 @@ Các kết quả rơi vào hai nhóm, và không có gì ở giữa hai nhóm.
 Các quy mô cuối cùng của $10\,000$ lần chạy của dịch bệnh trong thị trấn hư cấu có 1 000 người, với $R_0 = 2$ và các thời gian lây nhiễm có phân phối mũ, trong các ô có độ rộng 20. Cột ở bên trái chứa $5\,076$ lần chạy. Đường nét đứt nằm tại $1000 z = 797$, trong đó $z$ là nghiệm của $1 - z = e^{-2 z}$.
 :::
 
-Chương 4 chỉ thấy đỉnh này. [[sir-model|Mô hình SIR]] của @sec:sirm-final-size với $R_0 = 2$ và một điểm xuất phát nhỏ cho tỉ phần cuối cùng $z$ của những người đã nhiễm là nghiệm trong $(0, 1)$ của [[final-size-equation|phương trình quy mô cuối cùng]] $1 - z = e^{-2 z}$, nên $z = 0.7968$. Điều này cho 797 người, gần với trung bình $795.9$ của các lần chạy lớn. Nhưng phương trình vi phân không có may rủi trong nó. Nó không thể nói rằng trong khoảng một nửa số lần chạy, sự lây nhiễm biến mất ngay lập tức.
+Chương 4 chỉ thấy đỉnh này. [[sir-model|Mô hình SIR]] của @sec:sirm-final-size với $R_0 = 2$ và một điểm xuất phát nhỏ cho tỉ phần cuối cùng $z$ của những người đã nhiễm là nghiệm trong $(0, 1)$ của [[final-size-equation|phương trình quy mô cuối cùng]] $1 - z = e^{-2 z}$, nên $z = 0.7968$. Điều này cho 797 người, gần với trung bình $795.9$ của các lần chạy lớn. Nhưng phương trình vi phân không chứa yếu tố may rủi. Nó không thể nói rằng trong khoảng một nửa số lần chạy, sự lây nhiễm biến mất ngay lập tức.
 
 ## Vì sao một nửa số lần chạy kết thúc sớm
 
@@ -55,7 +55,7 @@ Trung bình của cả $10\,000$ quy mô cuối cùng là $391.5$, và không c�
 :::
 
 ::: check chk:epst-opening
-1. Vì sao xác suất để người đầu tiên không lây cho ai bằng $1/3$? Số nào thay cho nó nếu người đầu tiên đang lây nhiễm trong thời gian cố định 1?
+1. Vì sao xác suất để người đầu tiên không lây cho ai bằng $1/3$? Số nào thay cho nó nếu người đầu tiên có thời gian lây nhiễm cố định bằng 1?
 2. Tỉ phần quan sát được của các lần chạy nhỏ là $0.5088$. Con số này cách $1/2$ bao nhiêu sai số chuẩn?
-3. Trung bình của các lần chạy lớn là $795.9$, và $1000 z = 796.8$. Vì sao bạn chờ đợi hai số này gần nhau, và vì sao chúng không nhất thiết bằng nhau?
+3. Trung bình của các lần chạy lớn là $795.9$, và $1000 z = 796.8$. Vì sao bạn dự đoán hai số này gần nhau, và vì sao chúng không nhất thiết bằng nhau?
 :::

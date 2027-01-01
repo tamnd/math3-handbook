@@ -73,7 +73,7 @@ Let $R_0 > 1$. The probability $q^m$ of part 3 of @thm:epst-threshold has $q$ eq
 
 2\. For $I = c$, $\varphi(\theta) = e^{-\theta c}$, and the equation is $s = e^{-R_0 (1 - s)}$. With $x = 1 - s$ it is $1 - x = e^{-R_0 x}$, the final size equation, whose roots are $0$ and $z$. So the smallest $s$ is $1 - z$.
 
-3\. As $x \mapsto e^{-x}$ is convex, Jensen's inequality gives $\varphi(\theta) \ge e^{-\theta E I}$. So the function $f(s) = \varphi(\lambda(1 - s))$ of any law satisfies $f(s) \ge g(s) = e^{-R_0 (1 - s)}$, the function of the constant law. At the root $q_f$ of $f$ we get $g(q_f) \le f(q_f) = q_f$, while $g(0) > 0$. So $g(s) - s$ changes its sign on $[0, q_f]$, and the smallest root of $g$ is at most $q_f$. If $I$ is not constant, Jensen's inequality is strict at $\theta = \lambda(1 - q_f)$, which is positive since $q_f < 1$. Then $g(q_f) < q_f$, and the smallest root of $g$ is below $q_f$.
+3\. As $x \mapsto e^{-x}$ is convex, Jensen's inequality gives $\varphi(\theta) \ge e^{-\theta E I}$. So the function $f(s) = \varphi(\lambda(1 - s))$ of any law satisfies $f(s) \ge g(s) = e^{-R_0 (1 - s)}$, the function of the constant law. At the smallest root $q_f$ of $f(s) = s$ we get $g(q_f) \le f(q_f) = q_f$, while $g(0) > 0$. So $g(s) - s$ changes its sign on $[0, q_f]$, and the smallest root of $g(s) = s$ is at most $q_f$. If $I$ is not constant, Jensen's inequality is strict at $\theta = \lambda(1 - q_f)$, which is positive since $q_f < 1$. Then $g(q_f) < q_f$, and this smallest root is below $q_f$.
 :::
 
 ::: example ex:epst-three-laws (Three laws with $R_0 = 2$)
