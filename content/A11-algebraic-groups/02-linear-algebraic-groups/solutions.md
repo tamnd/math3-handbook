@@ -58,7 +58,7 @@ title: Solutions
 3. Let $G = \mathrm{O}(q_2)$ and $H = T = G^\circ$ of @ex:lnag-o2. Then $H^\circ = G^\circ$, so $\operatorname{Lie}(H) = \operatorname{Lie}(G)$ by @thm:lnag-lie-algebra, part 4, while $H \neq G$.
 :::
 
-## Exercises
+## Solutions
 
 ::: solution exr:lnag-gln-affine
 The set $Y$ is closed. A point $(g, t)$ lies in $Y$ exactly when $\det g \neq 0$ and $t = 1/\det g$. So the map is a bijection, with the inverse $(g, t) \mapsto g$. On $Y$ the product is $(g, t)(g', t') = (gg', tt')$, since $\det(gg') = \det g \det g'$. The inverse is $(g, t) \mapsto (t \operatorname{adj}(g), \det g)$, where $\operatorname{adj}(g)$ is the adjugate. All entries are polynomials, so both maps are morphisms. The ring $k[x_{ij}, t]/(t\det(x) - 1)$ is isomorphic to $k[x_{ij}][1/\det(x)]$, a subring of the field $k(x_{ij})$. So it is a domain, the ideal $(t\det(x) - 1)$ is prime, and it is the ideal of $Y$ by the Nullstellensatz.
@@ -107,7 +107,7 @@ Let $b$ be the polar form of $q = q_n$ and $K_n = \{ g \in \mathrm{O}(q_n) : \de
 :::
 
 ::: solution exr:lnag-borel-derived
-1. The map $B_n \to D_n$ that keeps the diagonal is a homomorphism with the kernel $U_n$, since the diagonal of a product of upper triangular matrices is the product of the diagonals. The group $D_n$ is commutative, so each commutator lies in $U_n$, and $(B_n, B_n) \subseteq U_n$. Conversely let $i < j$, $b \in k$ and $t = \operatorname{diag}(t_1, \dots, t_n)$. Then
+1. The map $B_n \to D_n$ that keeps the diagonal is a homomorphism with the kernel $U_n$, since the diagonal of a product of upper triangular matrices is the product of the diagonals. The group $D_n$ is commutative, so each commutator lies in $U_n$, and $(B_n, B_n) \subseteq U_n$. Conversely let $i < j$, $b \in k$ and $t = \operatorname{diag}(t_1, \dots, t_n)$. Then for every $a \in k$
 $$ t(1 + aE_{ij})t^{-1}(1 + aE_{ij})^{-1} = (1 + (t_i/t_j)aE_{ij})(1 - aE_{ij}) = 1 + (t_i/t_j - 1)aE_{ij} . $$
 Since $k$ is infinite, we can choose $t$ with $t_i/t_j \neq 1$. With $a = b/(t_i/t_j - 1)$ we get $1 + bE_{ij}$. These matrices generate $U_n$: left multiplication by $1 + cE_{il}$ adds $c$ times row $l$ to row $i$, and with $l = i + 1, \dots, n$ in turn this clears row $i$ of $u \in U_n$. So $U_n \subseteq (B_n, B_n)$.
 2. The only element of $\mathbb{F}_2^\times$ is $1$. So $B_2(\mathbb{F}_2) = U_2(\mathbb{F}_2)$ has two elements, it is commutative, and its commutator group is trivial, while $U_2(\mathbb{F}_2)$ is not. The step that fails is the choice of $t$ with $t_i/t_j \neq 1$. The function `DerivedOrder` of `examples/A11/lie` finds the orders $1$ against $2$ for $n = 2$ and $2$ against $8$ for $n = 3$ over $\mathbb{F}_2$. Over $\mathbb{F}_3$ it finds equality for $n = 2, 3$, and over $\mathbb{F}_5$ for $n = 2$.

@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-lnag-adjoint.py in Vietnamese.
+alt:
+  a11-lnag-adjoint: "Hai khung hình. Bên trái: các trục ghi nhãn e và f, một hình vuông đơn vị màu xám, và hình chữ nhật có màu, rộng 2 và cao 1/2, là ảnh của hình vuông dưới Ad(t) với t = diag(a, 1/a) và a^2 = 2. Bên phải: các trục ghi nhãn e và h, một hình vuông đơn vị màu xám, và hình bình hành có màu với các đỉnh 0, e, h - e, h - 2e, là ảnh của hình vuông dưới Ad(u), trong đó u là ma trận tam giác trên lũy đơn có phần tử 1."

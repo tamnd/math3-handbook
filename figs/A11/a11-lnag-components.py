@@ -39,7 +39,7 @@ for k in range(24):
         assert math.isclose(g[0][0] * g[1][1] - g[0][1] * g[1][0], d)
     assert close(refl(s), mul(rot(s), refl(0.0)))
 
-ALT = ("Two circles side by side. The left circle is coloured and labelled SO_2 = O_2 degree; it carries the black dot "
+ALT = ("Two circles side by side. The left circle is coloured and labelled SO_2, the identity component of O_2; it carries the black dot "
        "e at its rightmost point. The right circle is grey and labelled as the coset s times SO_2; it carries the dot "
        "s = diag(1, -1) at its rightmost point. The two circles do not meet.")
 
