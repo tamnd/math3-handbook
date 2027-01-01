@@ -1,7 +1,7 @@
 ---
 title: "Các nhóm đồng luân"
 source: content/G10-homotopy-theory/01-higher-homotopy-groups/02-hhgp-groups.md
-source_hash: "50313526"
+source_hash: "9ea0d602"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ $$ (a +_2 b) +_1 (d +_2 e) = (a +_1 d) +_2 (b +_1 e) . $$ {#eq:hhgp-interchange}
 Cả hai vế đều là $a(2 s_1, 2 s_2, \ldots)$ tại nơi $s_1, s_2 \le \frac12$, $b(2 s_1, 2 s_2 - 1, \ldots)$ tại nơi $s_1 \le \frac12 \le s_2$, $d(2 s_1 - 1, 2 s_2, \ldots)$ tại nơi $s_2 \le \frac12 \le s_1$, và $e(2 s_1 - 1, 2 s_2 - 1, \ldots)$ tại nơi $s_1, s_2 \ge \frac12$. Bây giờ
 $$ f +_1 g \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \simeq f +_2 g , $$
 nên $+_1$ và $+_2$ cho cùng một tổng trên các lớp. Cũng có
-$$ f +_1 g \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \simeq (c +_1 f) +_2 (g +_1 c) = (c +_2 g) +_1 (f +_2 c) \simeq g +_1 f , $$
+$$ \begin{aligned} f +_1 g & \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \\ & \simeq (c +_1 f) +_2 (g +_1 c) = (c +_2 g) +_1 (f +_2 c) \simeq g +_1 f , \end{aligned} $$
 theo @eq:hhgp-interchange dùng hai lần và các luật đơn vị của phần 1. Vậy nhóm là nhóm abel. Với $i \ge 3$, cùng hai chuỗi đó với các tọa độ $s_1$ và $s_i$ chỉ ra rằng $+_i$ và $+_1$ trùng nhau.
 :::
 

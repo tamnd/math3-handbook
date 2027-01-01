@@ -71,7 +71,7 @@ $$ (a +_2 b) +_1 (d +_2 e) = (a +_1 d) +_2 (b +_1 e) . $$ {#eq:hhgp-interchange}
 Both sides are $a(2 s_1, 2 s_2, \ldots)$ where $s_1, s_2 \le \frac12$, $b(2 s_1, 2 s_2 - 1, \ldots)$ where $s_1 \le \frac12 \le s_2$, $d(2 s_1 - 1, 2 s_2, \ldots)$ where $s_2 \le \frac12 \le s_1$, and $e(2 s_1 - 1, 2 s_2 - 1, \ldots)$ where $s_1, s_2 \ge \frac12$. Now
 $$ f +_1 g \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \simeq f +_2 g , $$
 so $+_1$ and $+_2$ give the same sum on classes. Also
-$$ f +_1 g \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \simeq (c +_1 f) +_2 (g +_1 c) = (c +_2 g) +_1 (f +_2 c) \simeq g +_1 f , $$
+$$ \begin{aligned} f +_1 g & \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \\ & \simeq (c +_1 f) +_2 (g +_1 c) = (c +_2 g) +_1 (f +_2 c) \simeq g +_1 f , \end{aligned} $$
 by @eq:hhgp-interchange twice and the unit laws of part 1. So the group is abelian. For $i \ge 3$ the same two chains with the coordinates $s_1$ and $s_i$ show that $+_i$ and $+_1$ agree.
 :::
 
