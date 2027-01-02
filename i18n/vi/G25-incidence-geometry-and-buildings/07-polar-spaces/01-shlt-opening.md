@@ -36,7 +36,7 @@ $$ x^2 + y^2 = z^2 + w^2. $$ {#eq:shlt-tower-projective}
 
 Đặt $u_1 = x - z$, $v_1 = x + z$, $u_2 = w - y$ và $v_2 = w + y$. Khi đó $u_1 v_1 = x^2 - z^2$ và $u_2 v_2 = w^2 - y^2$, nên @eq:shlt-tower-projective là phương trình
 $$ u_1 v_1 = u_2 v_2. $$ {#eq:shlt-grid}
-Phép đổi tọa độ này có phép ngược nếu $2 \ne 0$ trong trường, vì $x = (u_1 + v_1)/2$, và tương tự cho các tọa độ khác. Mặt bậc hai @eq:shlt-grid có nghĩa trên mỗi trường $F$. Ta viết $\mathbf{P}^1(F)$ cho tập các điểm $(a : b)$ của đường thẳng xạ ảnh.
+Phép đổi tọa độ này có phép ngược nếu $2 \ne 0$ trong trường, vì $x = (u_1 + v_1)/2$, và tương tự cho các tọa độ khác. Mặt bậc hai @eq:shlt-grid có nghĩa trên mỗi trường $F$. Ta viết $\mathbf{P}^1(F)$ để chỉ tập các điểm $(a : b)$ của đường thẳng xạ ảnh.
 
 ::: example ex:shlt-grid (Mặt bậc hai là một lưới)
 Ánh xạ

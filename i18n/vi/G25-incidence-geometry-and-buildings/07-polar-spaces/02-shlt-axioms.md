@@ -12,7 +12,7 @@ Trong mục này, ta biến câu của @sec:shlt-opening thành các tiên đề
 
 Hai điểm $x$ và $y$ là cộng tuyến, và ta viết $x \sim y$, nếu $x = y$ hoặc $x$ và $y$ cùng nằm trên một đường thẳng. Với một điểm $x$, gọi $x^\perp$ là tập các điểm $y$ với $y \sim x$. Vậy $x \in x^\perp$. Với một tập điểm $X$, gọi $X^\perp$ là tập các điểm cộng tuyến với mỗi điểm của $X$. Vậy $X^\perp$ là giao của các tập $x^\perp$ với $x \in X$, và $\emptyset^\perp$ là tập mọi điểm. Với hai điểm cộng tuyến khác nhau $a$ và $b$, ta viết $ab$ cho đường thẳng đi qua hai điểm đó.
 
-Một không gian con là một tập điểm $S$ sao cho mỗi đường thẳng có hai điểm trong $S$ đều nằm trong $S$. Tập mọi điểm là một không gian con, và một giao của các không gian con là một không gian con. Vậy với mỗi tập điểm $X$, có một không gian con nhỏ nhất chứa $X$. Ta viết $\langle X \rangle$ cho không gian con này, và viết $\langle p, X \rangle$ cho $\langle \{p\} \cup X \rangle$. Tập rỗng, một điểm đơn lẻ và một đường thẳng là các không gian con.
+Một không gian con là một tập điểm $S$ sao cho mỗi đường thẳng có hai điểm trong $S$ đều nằm trong $S$. Tập mọi điểm là một không gian con, và một giao của các không gian con là một không gian con. Vậy với mỗi tập điểm $X$, có một không gian con nhỏ nhất chứa $X$. Ta viết $\langle X \rangle$ để chỉ không gian con này, và viết $\langle p, X \rangle$ cho $\langle \{p\} \cup X \rangle$. Tập rỗng, một điểm đơn lẻ và một đường thẳng là các không gian con.
 
 ## Các tiên đề
 
