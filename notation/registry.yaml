@@ -8294,6 +8294,8 @@ symbols:
         meaning: 'the hook length of a cell c of a Young diagram, as h(c)'
       - scope: C21/06-bayesian-games
         meaning: 'the gain of investing against the threshold k, as h(x, k)'
+      - scope: T6/01-tate-cohomology
+        meaning: 'the Herbrand quotient of a module M over a cyclic group, as h(M)'
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -26694,3 +26696,16 @@ symbols:
   - latex: 'Y_i'
     meaning: 'the highest value of the bidders other than i'
     volume: C21
+  # T6 Class Field Theory, Chapter 1
+  - latex: '\widehat{H}^{.}(.)'
+    meaning: 'the Tate cohomology group of degree q of a G-module M, for every integer q, as \widehat{H}^q(G, M)'
+    concept: tate-cohomology
+    volume: T6
+  - latex: 'J_G'
+    meaning: 'the module Z[G]/Z N_G of a finite group G, with N_G the sum of the elements of G'
+    concept: tate-cohomology
+    volume: T6
+  - latex: '\operatorname{Ver}'
+    meaning: 'the transfer G^ab -> H^ab for a subgroup H of finite index in G'
+    concept: transfer-homomorphism
+    volume: T6

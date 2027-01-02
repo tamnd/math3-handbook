@@ -5,6 +5,9 @@ Written by `mhb figs --index --volume T6`; do not edit. Each picture is drawn fr
 | Figure | Program | Label | Used at |
 | --- | --- | --- | --- |
 | <img src="t6-front-chapter-graph.svg" width="220" alt="t6-front-chapter-graph"><br>t6-front-chapter-graph | [t6-front-chapter-graph.py `chapter_graph`](t6-front-chapter-graph.py#L198) | fig:t6-chapter-graph | [T6-class-field-theory/00-front/01-t6-how-to-use.md:7](../../content/T6-class-field-theory/00-front/01-t6-how-to-use.md#L7) |
+| <img src="t6-tcoh-complete.svg" width="220" alt="t6-tcoh-complete"><br>t6-tcoh-complete | [t6-tcoh-complete.py `plot`](t6-tcoh-complete.py#L33) | fig:tcoh-complete | [T6-class-field-theory/01-tate-cohomology/index.md:7](../../content/T6-class-field-theory/01-tate-cohomology/index.md#L7) |
+| <img src="t6-tcoh-hexagon.svg" width="220" alt="t6-tcoh-hexagon"><br>t6-tcoh-hexagon | [t6-tcoh-hexagon.py `plot`](t6-tcoh-hexagon.py#L67) | fig:tcoh-hexagon | [T6-class-field-theory/01-tate-cohomology/06-tcoh-cyclic.md:37](../../content/T6-class-field-theory/01-tate-cohomology/06-tcoh-cyclic.md#L37) |
+| <img src="t6-tcoh-shift.svg" width="220" alt="t6-tcoh-shift"><br>t6-tcoh-shift | [t6-tcoh-shift.py `plot`](t6-tcoh-shift.py#L39) | fig:tcoh-shift | [T6-class-field-theory/01-tate-cohomology/04-tcoh-induced.md:65](../../content/T6-class-field-theory/01-tate-cohomology/04-tcoh-induced.md#L65) |
 
 ## Figures no text uses
 
