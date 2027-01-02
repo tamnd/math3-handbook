@@ -1,0 +1,9 @@
+title: "Tích cup và thành hệ lớp"
+budget: 38
+concepts: [class-formation, fundamental-class-cft, reciprocity-map, norm-limitation-theorem]
+figures: [t6-clfm-tate, t6-clfm-formation, t6-clfm-functorial]
+sources: [tate1952, artintate2009, hochschildnakayama1952, milne2020, hambleton2014, milnor1957, mathlib2026]
+source: content/T6-class-field-theory/02-class-formations/chapter.yaml
+source_hash: "6e054590"
+translator: agent
+reviewed_by: ""
