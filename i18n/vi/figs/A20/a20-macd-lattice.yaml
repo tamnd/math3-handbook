@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-macd-lattice.py in Vietnamese.
+alt:
+  a20-macd-lattice: "Một lưới các bậc (a, b) từ 0 đến 10. Chín điểm trên parabol (a - b)^2 = a + b, mỗi điểm mang giá trị j của nó: 0 tại (0, 0), 1 tại (1, 0), -1 tại (0, 1), -2 tại (1, 3), 2 tại (3, 1), 3 tại (6, 3), -3 tại (3, 6), 4 tại (10, 6) và -4 tại (6, 10). Các điểm có j chẵn là điểm đặc, các điểm có j lẻ là điểm rỗng. Một đường gấp khúc nối chúng theo thứ tự -4, 3, -2, 1, 0, -1, 2, -3, 4, với các bước ngang và dọc xen kẽ nhau."

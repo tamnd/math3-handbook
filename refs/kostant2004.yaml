@@ -1,0 +1,12 @@
+key: kostant2004
+type: article
+authors: [Bertram Kostant]
+title: "Powers of the Euler product and commutative subalgebras of a complex simple Lie algebra"
+journal: Inventiones Mathematicae
+volume: 158
+number: 1
+year: 2004
+doi: 10.1007/s00222-004-0370-7
+url: https://arxiv.org/abs/math/0309232
+open: true
+note: Opened at arXiv (math/0309232). Section 0.1 writes the Macdonald identity for the power dim g of the Euler product and cites Chapter 12 of Kac's book for it; Theorems 0.1 and 0.11 and the example of SU(5) with the function tau are in Section 0.

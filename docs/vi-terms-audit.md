@@ -7908,7 +7908,7 @@ Words that need a choice:
 | $k$ minimum values sketch; fully random hash | bản phác thảo $k$ giá trị nhỏ nhất; hàm băm ngẫu nhiên hoàn toàn |
 | approximate counting; register; base (of a counter) | đếm gần đúng; thanh ghi; cơ số |
 | report (of an algorithm); within a factor $c$ | giá trị báo, and báo for the verb; trong phạm vi thừa số $c$ |
-| sampling rate; buffer; halving; heads | tỷ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
+| sampling rate; buffer; halving; heads | tỉ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
 | pass (over a stream); high moments; communication (of two players) | lượt đọc; mômen bậc cao; truyền thông |
 | bucket; collision probability; to glue ($k$ hash functions) | thùng, as in D12; xác suất xung đột; ghép |
 | $(r, cr, p_1, p_2)$-sensitive family; exponent $\rho$ (of a family) | họ nhạy $(r, cr, p_1, p_2)$; số mũ |
@@ -7944,6 +7944,13 @@ Words that need a choice:
 | hard discs; geometric drift | đĩa tròn cứng; độ trôi hình học, as in P4 |
 | chi-squared statistic; degrees of freedom | thống kê khi bình phương; bậc tự do |
 | clock that rings at the rate $1$; to avoid a colour (children of a vertex) | đồng hồ reo với cường độ $1$; tránh một màu |
+| tolerance (of a sampler); relative variance | dung sai, as in the numerical chapters; phương sai tương đối |
+| clause (of a formula in disjunctive normal form) | mệnh đề hội. Mệnh đề tuyển stays the clause of a formula in conjunctive normal form; D14 calls the same thing a term (số hạng) |
+| tree of self-reducibility; downward self-reducibility | cây tự quy dẫn; tính tự quy dẫn xuống dưới |
+| trial; hit; miss; first pair (of the estimator of Karp and Luby) | lần thử; lần trúng, as in D14; lần trượt; cặp đầu tiên |
+| envelope (of a rejection step); rate of acceptance | hàm bao; tỉ lệ chấp nhận |
+| test of membership (for a set or a convex body); ball walk | phép kiểm tra thuộc tập; bước đi hình cầu |
+| contingency table; margins (of a table) | bảng có tổng biên cho trước, as in D6; tổng biên |
 
 Terms that the plan homes, by chapter:
 
@@ -8308,6 +8315,21 @@ A20 Chapter 7 (the Weyl-Kac character formula) chose these words. The registry g
 | Schubert variety; Demazure character formula; vanishing theorem | đa tạp Schubert; công thức đặc trưng Demazure; định lý triệt tiêu |
 | truncated identity; well-ordered support | đồng nhất thức cắt cụt; giá được sắp thứ tự tốt |
 
+A20 Chapter 8 (the Macdonald identities and Jacobi's triple product) chose these words. The registry gives các đồng nhất thức Macdonald, công thức lạ and đồng nhất thức tích năm, and the volume gives tích ba Jacobi. The lattice $M$ is "dàn sinh bởi $\dot W\theta$", in the form of Chapter 4. The weights $d(5\beta)$ of the theta series in Section 8 are trọng số, as the weight of a modular form in the rows above, because trọng alone is a weight of a module.
+
+| English | Vietnamese |
+|---|---|
+| Euler's product; Euler's pentagonal number theorem; pentagonal number; triangular number | tích Euler; định lý số ngũ giác Euler; số ngũ giác; số tam giác |
+| partition into distinct parts; partition numbers $p(n)$; Franklin's involution | phân hoạch thành các phần phân biệt; các số phân hoạch $p(n)$; phép đối hợp Franklin |
+| product side; sum side; alternating sum | vế tích; vế tổng; tổng đan dấu |
+| substitution (in a formal power series); group ring | phép thế; vành nhóm |
+| real span; squared length | bao tuyến tính thực; bình phương độ dài |
+| signed dimension; adjoint module; harmonic polynomial; Laplace operator | số chiều có dấu; môđun phụ hợp; đa thức điều hòa; toán tử Laplace |
+| Dedekind eta function; Jacobi theta function; shifted lattice; zeros (of a function, as of $\vartheta$); coefficients that are $0$ | hàm eta Dedekind; hàm theta Jacobi; dàn bị dời; không điểm (only for a function); hệ số bằng $0$ |
+| Rogers-Ramanujan identities; Ramanujan congruences; difference-two condition; standard modules | các đẳng thức Rogers-Ramanujan; đồng dư thức Ramanujan; điều kiện hiệu hai; các môđun chuẩn (standard modules), with the English at the first use |
+| twisted matrices; Kac's numbering | các ma trận xoắn; cách đánh số của Kac |
+| primitive cube root of unity | căn bậc ba nguyên thủy của đơn vị |
+
 ### 5.65 Dimension and continua (G27)
 
 These words were decided from the plan (docs/plan/102_g27.md) and compared with the registry and with the Vietnamese pages of G5, G1 and N3. They hold for the whole volume. The words of those volumes stay: phủ mở (open cover), số Lebesgue (Lebesgue number), tập Cantor (Cantor set), khối lập phương Hilbert (Hilbert cube), khối lập phương Cantor (Cantor cube), ε-xích (ε-chain), điểm cắt (cut point), đường cong sin của nhà tôpô (topologist's sine curve), hoàn toàn không liên thông (totally disconnected), không gian Baire (Baire space), tập gầy (meagre set), không gian Ba Lan (Polish space), nhóm tôpô (topological group), đa tạp tôpô (topological manifold), không gian paracompact (paracompact space), họ hữu hạn địa phương (locally finite family), σ-hữu hạn địa phương (σ-locally finite), phân hoạch đơn vị (partition of unity), compact hóa một điểm (one-point compactification), compact hóa Stone-Čech (Stone-Čech compactification), phức đơn hình (simplicial complex), phép chia trọng tâm (barycentric subdivision), sao mở (open star), phép co rút lên một không gian con (retraction), phép co rút biến dạng (deformation retraction), không gian co rút được (contractible space), tính chất điểm bất động (fixed point property), định lý bất biến miền (invariance of domain), giới hạn thuận (direct limit), trụ ánh xạ (mapping cylinder), nón trên một không gian (cone on a space) and tính chất mở rộng đồng luân (homotopy extension property). The back matter of G5 already writes bông tai Hawaii (Hawaiian earring) and giả cung (pseudo-arc), and G27 keeps both.
@@ -8645,6 +8667,9 @@ Terms that the plan homes, by chapter:
 | 4 | active and careful people; exposure; infection fatality ratio; disease-induced herd immunity level | người năng động và người thận trọng; mức phơi nhiễm; tỉ lệ tử vong trên số người nhiễm; mức miễn dịch cộng đồng do dịch bệnh tạo ra |
 | 5 | Sellke construction; standard stochastic epidemic; major outbreak; threshold theorem for epidemics | cách dựng Sellke; mô hình dịch bệnh ngẫu nhiên chuẩn; đợt bùng phát lớn; định lý ngưỡng cho dịch bệnh |
 | 5 | density-dependent Markov chain; SIS model; critical community size | xích Markov phụ thuộc mật độ; mô hình SIS; cỡ cộng đồng tới hạn |
+| 5 | bounded in probability; personal threshold; pressure of infection (the force of infection added up in the construction of Sellke) | bị chặn theo xác suất, as in 5.41; ngưỡng của một người; áp lực |
+| 5 | the infection dies out; time to extinction (of the SIS chain); fade-out | sự lây nhiễm biến mất; thời gian đến khi sự lây nhiễm biến mất; sự biến mất tạm thời. Tuyệt chủng stays for the branching process |
+| 5 | infectious time; latent time; layer; run (of a simulation); staircase | thời gian lây nhiễm; thời gian tiềm ẩn; tầng; lần chạy; bậc thang |
 | 6 | friendship paradox; transmissibility along an edge; SIR model on a network | nghịch lý tình bạn; xác suất truyền bệnh qua một cạnh; mô hình SIR trên mạng |
 | 6 | edge-based epidemic equation; SIS model on a graph; acquaintance vaccination | phương trình dịch bệnh theo cạnh; mô hình SIS trên đồ thị; tiêm chủng cho người quen |
 | 7 | Hardy-Weinberg law; linkage disequilibrium; mean fitness; heterozygote advantage; mutation-selection balance | định luật Hardy-Weinberg; mất cân bằng liên kết; độ thích nghi trung bình; ưu thế của thể dị hợp; cân bằng đột biến và chọn lọc |
@@ -9075,7 +9100,7 @@ Terms that the plan homes, by chapter:
 | 7 | root of a reductive group; root subgroup | nghiệm của nhóm reductive; nhóm con nghiệm |
 | 8 | Bruhat decomposition of a reductive group; Bruhat cell; Bruhat order | phân tích Bruhat của nhóm reductive; ô Bruhat; thứ tự Bruhat |
 | 8 | big cell; standard parabolic subgroup; Levi subgroup; Levi decomposition | ô lớn; nhóm con parabolic chuẩn; nhóm con Levi; phân tích Levi |
-| 9 | pinning; Chevalley commutator formula; Steinberg presentation | bộ ghim; công thức giao hoán tử Chevalley; phép trình bày Steinberg |
+| 9 | pinning; Chevalley commutator formula; Steinberg presentation | bộ ghim; công thức hoán tử Chevalley; phép trình bày Steinberg |
 | 9 | isomorphism theorem for reductive groups; isogeny of algebraic groups; central isogeny | định lý đẳng cấu cho nhóm reductive; đẳng giống của nhóm đại số; đẳng giống tâm |
 | 9 | simply connected semisimple group; adjoint semisimple group; fundamental group of a reductive group | nhóm nửa đơn đơn liên; nhóm nửa đơn phụ hợp; nhóm cơ bản của nhóm reductive |
 | 10 | Chevalley basis; cocycle on a root lattice; folding of a root system | cơ sở Chevalley; đối chu trình trên dàn nghiệm; phép gấp hệ nghiệm |
@@ -9112,6 +9137,23 @@ A11 Chapter 1 chose these words in the translation and the second reading. They 
 | occurs (every value occurs) | đạt được |
 | Conventions (heading); What comes next (last section) | Quy ước; Tiếp theo là gì |
 | plan of the proof | kế hoạch chứng minh |
+
+A11 Chapter 2 chose these words in the translation and the second reading. The registry words commutator = hoán tử, commutator subgroup = nhóm con hoán tử, derived series = dãy dẫn xuất and symplectic transvection = phép co dịch symplectic hold in all of A11.
+
+| English | Vietnamese |
+|---|---|
+| polar form (of a quadratic form) | dạng cực |
+| radical line | đường thẳng căn |
+| separably generated; purely inseparable | sinh tách được; hoàn toàn không tách được |
+| nilpotent cone | nón lũy linh |
+| homeomorphism | phép đồng phôi |
+| word, letter (a product of maps) | từ, chữ cái |
+| a translate (of a subset) | ảnh tịnh tiến |
+| strict (chain); strictly increasing | ngặt; tăng ngặt |
+| inclusion (of sets); inclusion map | bao hàm thức; phép nhúng |
+| adjugate matrix | ma trận phụ hợp, always next to adj(g), so that it is not read as phụ hợp (adjoint) |
+| the closure adds (a smaller orbit) | bao đóng có thêm |
+| Give (an example, in a question) | Hãy nêu |
 
 ### 5.75 Homotopy theory (G10)
 

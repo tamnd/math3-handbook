@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Morris mô tả bộ đếm gần đúng của ông vào năm 1978 [@morris1978]. Flajolet và Martin ước lượng số phần tử phân biệt vào năm 1985 [@flajoletmartin1985]. Họ băm mỗi phần tử và giữ các vị trí của bit một thấp nhất của các giá trị băm. Phép phân tích của họ giả thiết phép băm ngẫu nhiên hoàn toàn, và phiên bản lấy trung bình của họ có sai số chuẩn khoảng $0.78/\sqrt{\ell}$ với $\ell$ bản sao [@flajoletmartin1985, equation (40)].
 
-Misra và Gries công bố bản tóm tắt của họ vào năm 1982 dưới dạng một thuật toán cho các giá trị xuất hiện hơn $N/k$ lần [@misragries1982]. Bộ nhớ của nó tỷ lệ với $k$.
+Misra và Gries công bố bản tóm tắt của họ vào năm 1982 dưới dạng một thuật toán cho các giá trị xuất hiện hơn $N/k$ lần [@misragries1982]. Bộ nhớ của nó tỉ lệ với $k$.
 
 Alon, Matias và Szegedy trình bày bài báo của họ tại STOC năm 1996, và phiên bản tạp chí ra mắt năm 1999 [@alonmatiasszegedy1999]. Bài báo đưa ra bản phác thảo của @thm:skch-ams, dựng các dấu độc lập 4-bộ từ các bộ mã trên $\mathbb{F}_{2^u}$, và chứng minh các cận dưới của @sec:skch-known. Phần mở đầu của họ phát biểu rằng bộ đếm của Morris xấp xỉ $F_1$ với $O(\log\log N)$ bit.
 

@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-lqrg-nonconvex.py in Vietnamese.
+alt:
+  c24-lqrg-nonconvex: "Mặt phẳng các độ lợi s và t từ -3.3 tới 3.3, với các trục và các số của chúng ở cạnh trái và cạnh dưới. Một miền tô bóng, giới hạn bởi bốn nhánh của các hypebol st = 1 và st = -1, chứa các độ lợi làm ổn định; nó trông như một chữ thập có các cạnh cong. Bên trong miền đó, bốn đường mức khép kín C = 3, 5, 10, 20 lớn dần từ gốc tọa độ dọc theo các đường thẳng s = 0 và t = 0. Các số 3, 5, 10 và 20 nằm trên đường thẳng t = 0 ở bên trái gốc tọa độ, mỗi số nằm ngay bên trong đường cong của nó. Các chấm tại (2, 0) và (0, 2) nằm trên đường cong C = 10, và một vòng tròn tại trung điểm (1, 1) của chúng nằm trên biên."

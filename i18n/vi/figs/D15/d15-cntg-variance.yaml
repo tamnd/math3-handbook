@@ -1,0 +1,4 @@
+# The labels of figs/D15/d15-cntg-variance.py in Vietnamese.
+'exact': 'chính xác'
+alt:
+  d15-cntg-variance: "Một đồ thị với các trục lôgarit. Trục ngang là số mẫu s cho mỗi tỉ số, từ 10 đến 10000. Trục dọc là phương sai tương đối, từ 0.0003 đến 1. Hai đường cong đi xuống, trông gần như thẳng, được vẽ. Đường phía trên, nét liền, là cận (1 + 1/s)^7 - 1 của định lý; đường phía dưới, nét đứt, là phương sai tương đối chính xác với đường đi có tám đỉnh, nằm dưới cận. Một đường ngang chấm chấm đánh dấu epsilon bình phương chia cho 8 = 0.03125. Tại s = 448, một đường dọc màu xám gặp cận tại 0.01573 và gặp giá trị chính xác tại 0.01037, cả hai đều nằm dưới đường chấm chấm."

@@ -1,0 +1,18 @@
+# The labels of figs/G10/g10-front-chapter-graph.py in Vietnamese.
+"Part I": "Phần I"
+"Part II": "Phần II"
+"Part III": "Phần III"
+"Part IV": "Phần IV"
+"1 Homotopy groups": "1 Nhóm đồng luân"
+"2 Fibrations": "2 Thớ hóa"
+"3 Whitehead-Hurewicz": "3 Whitehead-Hurewicz"
+"4 Eilenberg-MacLane": "4 Eilenberg-MacLane"
+"5 Postnikov towers": "5 Tháp Postnikov"
+"6 Serre sequence": "6 Dãy phổ Serre"
+"7 Steenrod squares": "7 Bình phương Steenrod"
+"8 Spheres": "8 Mặt cầu"
+"9 Simplicial sets": "9 Tập đơn hình"
+"10 Spectra": "10 Phổ"
+"11 Adams sequence": "11 Dãy phổ Adams"
+alt:
+  g10-front-chapter-graph: "Mười một hộp nhỏ, mỗi hộp cho một chương của cuốn sách, với số và tên rút gọn của chương, trong bốn khung có nhãn cho bốn phần, mỗi phần một hàng. Các Chương 1 đến 6 và 8 được tô màu. Phần I chạy dọc phía dưới, với các Chương 1, 2 và 3 từ trái sang phải và các mũi tên từ 1 đến 2 và từ 2 đến 3. Phần II ở trên nó: Chương 4 đứng trên Chương 3, với một mũi tên đi lên từ 3, và Chương 5 ở bên phải Chương 4, với một mũi tên từ 4. Tiếp theo là Phần III: Chương 6 đứng trên Chương 5, với một mũi tên đi lên từ 5, và các Chương 7 và 8 tiếp theo về bên trái, với các mũi tên từ 6 đến 7 và từ 7 đến 8. Phần IV ở trên cùng: Chương 10 đứng trên Chương 7 và Chương 11 đứng trên Chương 8, với các mũi tên đi lên từ 7 đến 10 và từ 8 đến 11, và một mũi tên từ 10 đến 11. Chương 9 ở đầu bên phải của hàng trên cùng; một mũi tên từ Chương 3 đi vòng qua phía bên phải của hình lên đến nó."

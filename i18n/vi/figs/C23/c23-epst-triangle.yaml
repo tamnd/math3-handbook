@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-epst-triangle.py in Vietnamese.
+alt:
+  c23-epst-triangle: "Lôgarit của P(T = k) theo k từ 0 đến 60, với ba giá trị của R0. Với R0 = 0.8, đường cong giảm đều từ 0.56 tại k = 0 xuống khoảng 10 mũ -13 tại k = 60. Với R0 = 1.5, nó giảm chậm hơn và đi ngang gần 10 mũ -3. Với R0 = 3, đường cong giảm tới một điểm thấp gần k = 20 rồi tăng trở lại tới một đỉnh gần k = 55, nơi một đợt bùng phát lớn kết thúc."
