@@ -36,7 +36,7 @@ Hướng chứng minh có bốn ý.
 - Dữ liệu hằng làm cho các bài toán hữu hạn là các phép dịch của nhau, nên $P_T(t) = \Pi(T - t)$.
 - Một thời hạn dài hơn có chi phí lớn hơn, và một luật điều khiển làm ổn định $K_0$ chặn mọi chi phí, nên $\Pi(T)$ tăng tới một giới hạn $P$.
 - Nếu $\operatorname{Ric}(P) \ne 0$ thì đạo hàm của $\Pi$ có một giới hạn khác $0$, và $\Pi$ không thể hội tụ.
-- Các chi phí hữu hạn chặn dưới $J$, bình phương của @eq:lqrg-square với $P' = 0$ chặn trên chi phí của $u = Kx$, và một đồng nhất thức hình bình hành cho tính duy nhất.
+- Các chi phí hữu hạn chặn dưới $J$, bình phương của @eq:lqrg-square với $P' = 0$ chặn trên chi phí của $u = Kx$, và một đẳng thức hình bình hành cho tính duy nhất.
 
 ::: proof
 Bước 1: tính bất biến theo thời gian. Cho $0 < T' < T$. Hàm $t \mapsto P_T(t + T - T')$ trên $[0, T']$ là nghiệm của @eq:lqrg-riccati, vì dữ liệu không phụ thuộc vào $t$, và giá trị của nó tại $T'$ là $P_T(T) = 0$. Theo tính duy nhất trong @thm:lqrg-finite, hàm này bằng $P_{T'}$. Tại $t = 0$ điều này cho $P_T(T - T') = \Pi(T')$. Vậy $P_T(t) = \Pi(T - t)$ với $0 \le t < T$, và tại $t = T$ cả hai vế đều bằng $0$. Do đó $\Pi$ thuộc lớp $C^1$ trên $(0, \infty)$ và $\Pi'(\tau) = \operatorname{Ric}(\Pi(\tau))$.
@@ -57,7 +57,7 @@ Bước 7: luật điều khiển đạt được cận. Lặp lại phép tính
 $$ \frac{d}{dt} \bigl( x^{\mathsf T} P x \bigr) + x^{\mathsf T} Q x + u^{\mathsf T} R u = \bigl| R^{1/2} \bigl( u + R^{-1} B^{\mathsf T} P x \bigr) \bigr|^2 . $$ {#eq:lqrg-square-are}
 Với $u = Kx$, vế phải bằng $0$, nên $\int_0^T (x^{\mathsf T} Q x + u^{\mathsf T} R u) \, dt = (x^0)^{\mathsf T} P x^0 - x(T)^{\mathsf T} P x(T) \le (x^0)^{\mathsf T} P x^0$, vì $P \succeq 0$. Cho $T \to \infty$. Cùng với bước 6, chi phí của luật điều khiển là $(x^0)^{\mathsf T} P x^0$.
 
-Bước 8: tính duy nhất. Với các cặp hàm $w = (x, u)$ trên $[0, \infty)$, đặt $q(w) = \int_0^\infty (x^{\mathsf T} Q x + u^{\mathsf T} R u) \, dt \in [0, \infty]$. Cho $u_1$ và $u_2$ đều có chi phí $c = (x^0)^{\mathsf T} P x^0$, với các nghiệm $x_1$ và $x_2$, và đặt $w_i = (x_i, u_i)$. Hàm dưới dấu tích phân là một dạng toàn phương nửa xác định dương của $(x, u)$, nên tại mỗi $t$ đồng nhất thức hình bình hành đúng, và sau khi lấy tích phân
+Bước 8: tính duy nhất. Với các cặp hàm $w = (x, u)$ trên $[0, \infty)$, đặt $q(w) = \int_0^\infty (x^{\mathsf T} Q x + u^{\mathsf T} R u) \, dt \in [0, \infty]$. Cho $u_1$ và $u_2$ đều có chi phí $c = (x^0)^{\mathsf T} P x^0$, với các nghiệm $x_1$ và $x_2$, và đặt $w_i = (x_i, u_i)$. Hàm dưới dấu tích phân là một dạng toàn phương nửa xác định dương của $(x, u)$, nên tại mỗi $t$ đẳng thức hình bình hành đúng, và sau khi lấy tích phân
 $$ q\bigl( \tfrac12 (w_1 + w_2) \bigr) + q\bigl( \tfrac12 (w_1 - w_2) \bigr) = \tfrac12 q(w_1) + \tfrac12 q(w_2) = c . $$
 Cặp $\frac12 (w_1 + w_2)$ là điều khiển $\frac12 (u_1 + u_2)$ cùng với nghiệm của nó từ $x^0$, nên theo bước 6 chi phí của nó lớn hơn hoặc bằng $c$. Do đó $q(\frac12 (w_1 - w_2)) = 0$, nên $\int_0^\infty (u_1 - u_2)^{\mathsf T} R (u_1 - u_2) \, dt = 0$, và $u_1 = u_2$ hầu khắp nơi. Theo bước 7, điều khiển của luật điều khiển là một trong hai điều khiển đó. Điều này chứng minh phần 2.
 
