@@ -7908,7 +7908,7 @@ Words that need a choice:
 | $k$ minimum values sketch; fully random hash | bản phác thảo $k$ giá trị nhỏ nhất; hàm băm ngẫu nhiên hoàn toàn |
 | approximate counting; register; base (of a counter) | đếm gần đúng; thanh ghi; cơ số |
 | report (of an algorithm); within a factor $c$ | giá trị báo, and báo for the verb; trong phạm vi thừa số $c$ |
-| sampling rate; buffer; halving; heads | tỷ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
+| sampling rate; buffer; halving; heads | tỉ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
 | pass (over a stream); high moments; communication (of two players) | lượt đọc; mômen bậc cao; truyền thông |
 | bucket; collision probability; to glue ($k$ hash functions) | thùng, as in D12; xác suất xung đột; ghép |
 | $(r, cr, p_1, p_2)$-sensitive family; exponent $\rho$ (of a family) | họ nhạy $(r, cr, p_1, p_2)$; số mũ |
@@ -7944,6 +7944,13 @@ Words that need a choice:
 | hard discs; geometric drift | đĩa tròn cứng; độ trôi hình học, as in P4 |
 | chi-squared statistic; degrees of freedom | thống kê khi bình phương; bậc tự do |
 | clock that rings at the rate $1$; to avoid a colour (children of a vertex) | đồng hồ reo với cường độ $1$; tránh một màu |
+| tolerance (of a sampler); relative variance | dung sai, as in the numerical chapters; phương sai tương đối |
+| clause (of a formula in disjunctive normal form) | mệnh đề hội. Mệnh đề tuyển stays the clause of a formula in conjunctive normal form; D14 calls the same thing a term (số hạng) |
+| tree of self-reducibility; downward self-reducibility | cây tự quy dẫn; tính tự quy dẫn xuống dưới |
+| trial; hit; miss; first pair (of the estimator of Karp and Luby) | lần thử; lần trúng, as in D14; lần trượt; cặp đầu tiên |
+| envelope (of a rejection step); rate of acceptance | hàm bao; tỉ lệ chấp nhận |
+| test of membership (for a set or a convex body); ball walk | phép kiểm tra thuộc tập; bước đi hình cầu |
+| contingency table; margins (of a table) | bảng có tổng biên cho trước, as in D6; tổng biên |
 
 Terms that the plan homes, by chapter:
 

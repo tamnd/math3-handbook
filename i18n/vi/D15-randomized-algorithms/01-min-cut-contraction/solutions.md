@@ -106,7 +106,7 @@ $$ q_{h+1} = q\Bigl(1 - \frac{q}{4}\Bigr) = \frac{4}{z_h + 1} \cdot \frac{z_h}{z
 :::
 
 ::: solution exr:mcut-bridge-exact
-Khóa của một hàng là phân hoạch, được viết dưới dạng nhóm của mỗi đỉnh, với các nhóm được đánh số theo thứ tự đỉnh đầu tiên của chúng. Từ mỗi hàng có $k$ nhóm, chương trình đếm các cạnh giữa mỗi cặp nhóm, và chuyển xác suất của hàng sang các phân hoạch đã gộp theo tỷ lệ với các số đếm này. Sau mức có hai nhóm, mỗi hàng là một lát cắt.
+Khóa của một hàng là phân hoạch, được viết dưới dạng nhóm của mỗi đỉnh, với các nhóm được đánh số theo thứ tự đỉnh đầu tiên của chúng. Từ mỗi hàng có $k$ nhóm, chương trình đếm các cạnh giữa mỗi cặp nhóm, và chuyển xác suất của hàng sang các phân hoạch đã gộp theo tỉ lệ với các số đếm này. Sau mức có hai nhóm, mỗi hàng là một lát cắt.
 
 ```go file=examples/D15/mincut/mincut.go region=law
 func Law(g Graph) map[uint64]*big.Rat {
@@ -164,7 +164,7 @@ Chứng minh của @thm:mcut-karger vẫn dùng được với các trọng số
 :::
 
 ::: solution exr:mcut-cycle-near
-Mỗi lát cắt của $C_n$ có một số chẵn cạnh, theo lập luận của Mục 1.5. Vậy một lát cắt có nhiều nhất $3k/2 = 3$ cạnh có đúng 2 cạnh, và số đếm được là số $\binom{n}{2}$ các lát cắt nhỏ nhất. Với $\alpha = 3/2$ ta có $r = 3$, và cận là $(2^2 - 1)\binom{n}{3} = n(n - 1)(n - 2)/2$, nhỏ hơn $n^3$. Tỷ số của số đếm được với cận là $1/(n - 2)$, nên cận là chính xác với $n = 3$ và yếu với $n$ lớn.
+Mỗi lát cắt của $C_n$ có một số chẵn cạnh, theo lập luận của Mục 1.5. Vậy một lát cắt có nhiều nhất $3k/2 = 3$ cạnh có đúng 2 cạnh, và số đếm được là số $\binom{n}{2}$ các lát cắt nhỏ nhất. Với $\alpha = 3/2$ ta có $r = 3$, và cận là $(2^2 - 1)\binom{n}{3} = n(n - 1)(n - 2)/2$, nhỏ hơn $n^3$. Tỉ số của số đếm được với cận là $1/(n - 2)$, nên cận là chính xác với $n = 3$ và yếu với $n$ lớn.
 :::
 
 ::: solution exr:mcut-kruskal-ties
