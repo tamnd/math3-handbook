@@ -8,7 +8,7 @@ A strategy of the repeated game is a rule for infinitely many histories. To test
 
 Fix a profile $\sigma$ of $G^\infty(\delta)$, a history $h$ and a point $\omega \in \Omega$. After $(h, \omega)$, if the players follow $\sigma$, player $i$ expects
 $$ V_i(\sigma \mid h, \omega) = \sum_{a \in A} \sigma(h, \omega)(a) \Bigl[ (1 - \delta) u_i(a) + \delta \, U_i\bigl( \sigma|_{h(\omega, a)} \bigr) \Bigr] . $$
-By @eq:rpgm-recursion for $\sigma|_h$, $U_i(\sigma|_h) = \sum_\omega \pi(\omega) V_i(\sigma \mid h, \omega)$. A **one-shot deviation** of player $i$ at $(h, \omega)$ is a strategy that differs from $\sigma_i$ only at the one point $(h, \omega)$. If it plays the action $a_i' \in A_i$ there, player $i$ expects after $(h, \omega)$
+By @eq:rpgm-recursion for $\sigma|_h$, $U_i(\sigma|_h) = \sum_\omega \pi(\omega) V_i(\sigma \mid h, \omega)$. A *one-shot deviation* of player $i$ at $(h, \omega)$ is a strategy that differs from $\sigma_i$ only at the one point $(h, \omega)$. If it plays the action $a_i' \in A_i$ there, player $i$ expects after $(h, \omega)$
 $$ D_i(\sigma \mid h, \omega, a_i') = \sum_{a_{-i}} \sigma_{-i}(h, \omega)(a_{-i}) \Bigl[ (1 - \delta) u_i(a_i', a_{-i}) + \delta \, U_i\bigl( \sigma|_{h(\omega, (a_i', a_{-i}))} \bigr) \Bigr] , $$
 since from the next period on, all players follow $\sigma$ again. If the deviation plays a mixed action $\alpha_i'$ at $(h, \omega)$, its value is $\sum_{a_i'} \alpha_i'(a_i') D_i(\sigma \mid h, \omega, a_i')$. This is linear in $\alpha_i'$, so a mixed one-shot deviation gains only if some pure one gains.
 
@@ -19,7 +19,7 @@ for every player $i$, every history $h \in H$, every $\omega \in \Omega$ and eve
 :::
 
 ::: proof
-The plan is as for @prop:exgm-one-shot: the payoffs change little after a long time, so a profitable deviation can be cut to finitely many periods, and then its last period can be removed, one period at a time.
+The plan is as for @prop:exgm-one-shot. The payoffs change little after a long time, so a profitable deviation can be cut to finitely many periods. Then its periods can be removed one at a time, from the last one.
 
 Suppose that $\sigma$ is subgame perfect, and that @eq:rpgm-one-shot fails at $(h, \omega, a_i')$. Let $\sigma_i'$ be the one-shot deviation that plays $a_i'$ at $(h, \omega)$. No history after $h(\omega, a)$ is equal to $h$, so $(\sigma_i', \sigma_{-i})$ and $\sigma$ have the same continuation at $h(\omega, a)$ for each $a$. So @eq:rpgm-recursion gives
 $$ U_i\bigl( (\sigma_i', \sigma_{-i})|_h \bigr) - U_i(\sigma|_h) = \pi(\omega) \bigl( D_i(\sigma \mid h, \omega, a_i') - V_i(\sigma \mid h, \omega) \bigr) > 0 , $$
@@ -67,7 +67,7 @@ The strategy of @sec:rpgm-opening for both players is **grim trigger**. Its auto
 - In $R$: playing $C$ gives $3$, and $D$ gives $(1 - \delta) 5 + \delta \cdot 1$. The test is $3 \ge 5 - 4 \delta$, that is $\delta \ge \frac12$.
 - In $P$: playing $D$ gives $1$, and $C$ gives $(1 - \delta) \cdot 0 + \delta \cdot 1 = \delta$. The test $1 \ge \delta$ always holds.
 
-So grim trigger is a subgame perfect equilibrium if and only if $\delta \ge \frac12$, by @cor:rpgm-automaton.
+So grim trigger is a subgame perfect equilibrium if and only if $\delta \ge \frac12$, by @cor:rpgm-automaton. The automata of grim trigger and tit for tat are drawn in @fig:rpgm-automata.
 :::
 
 ::: figure fig:rpgm-automata {fig=c21-rpgm-automata width=0.85}

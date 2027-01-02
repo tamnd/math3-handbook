@@ -48,10 +48,10 @@ At $\delta = 1$ the left sides of @eq:rpgm-fm-path and @eq:rpgm-fm-punish are $L
 $$ x^j_j = v_j - \rho , \qquad x^j_i = v_i - \tfrac12 \rho \quad (i \ne j) . $$
 So $x^j_i - x^i_i = \frac12 \rho$ for $i \ne j$: a player gets more after the punishment of another player than after his own. Choose an integer $L \ge 1$ with $L (x^i_i - w_i) > M_i$ for each $i$.
 
-The states are $A$, the states $B_j^k$ for $j \in N$ and $1 \le k \le L$, and the states $C_j$ for $j \in N$, with $q^0 = A$. In $A$ the device chooses a pure profile with a lottery of mean $v$, and in $C_j$ with a lottery of mean $x^j$. In $B_j^k$ the players play $m^j$, and $k$ periods of the punishment of $j$ are left. We say that player $i$ *deviates alone* if the profile differs from the prescribed pure profile in the action of $i$ and only there.
+The states are $A$, the states $B_j^k$ for $j \in N$ and $1 \le k \le L$, and the states $C_j$ for $j \in N$, with $q^0 = A$. In $A$ the device chooses a pure profile with a lottery of mean $v$, and in $C_j$ with a lottery of mean $x^j$. In $B_j^k$ the players play $m^j$, and $k$ periods of the punishment of $j$ are left. We say that player $i$ is the *only deviator* if the profile differs from the prescribed pure profile in the action of $i$ and only there. The phases are drawn in @fig:rpgm-phases.
 
-- From $A$ and from $C_j$: if player $i$ deviates alone, go to $B_i^L$; otherwise stay.
-- From $B_j^k$: if a player $i \ne j$ deviates alone, go to $B_i^L$. Otherwise go to $B_j^{k - 1}$, where $B_j^0$ means $C_j$. The action of $j$ himself is not checked.
+- From $A$ and from $C_j$: if player $i$ is the only deviator, go to $B_i^L$; otherwise stay.
+- From $B_j^k$: if a player $i \ne j$ is the only deviator, go to $B_i^L$. Otherwise go to $B_j^{k - 1}$, where $B_j^0$ means $C_j$. The action of $j$ himself is not checked.
 
 If several players deviate at once, the deviation is ignored. This does not matter for the test, which looks at one deviator at a time. By @eq:rpgm-state-values, $V_i(A) = v_i$, $V_i(C_j) = x^j_i$ and
 $$ V_i(B_j^k) = (1 - \delta^k) u_i(m^j) + \delta^k x^j_i . $$
@@ -66,7 +66,7 @@ At $\delta = 1$ the first condition reads $L (x^i_i - w_i) > M_i$, and the two s
 :::
 
 ::: figure fig:rpgm-phases {fig=c21-rpgm-phases width=0.8}
-The phases in the proof of part 2 of @thm:rpgm-fudenberg-maskin. The path $A$ plays the lottery for $v$. If player $i$ deviates alone, the players minmax him for $L$ periods in $B_i$ and then play the lottery for $x^i$ in $C_i$, which gives each punisher $\frac12 \rho$ more than his own punishment phase would. A deviation of $i$ in $C_i$ starts $B_i$ again, and a deviation by a punisher $k$ starts $B_k$.
+The phases in the proof of part 2 of @thm:rpgm-fudenberg-maskin. The path $A$ plays the lottery for $v$. If player $i$ is the only deviator, the players minmax him for $L$ periods in $B_i$. Then they play the lottery for $x^i$ in $C_i$, which gives each punisher $\frac12 \rho$ more than his own punishment phase would. A deviation of $i$ in $C_i$ starts $B_i$ again, and a deviation by a punisher $k$ starts $B_k$.
 :::
 
 The reward $\frac12 \rho$ is what makes part 2 work. In $B_j$ a punisher may get much less than his minmax payoff. If he deviates, he is punished in turn, and after his punishment he gets $x^i_i$ instead of $x^j_i$. For a patient player the loss $\frac12 \rho$, which lasts forever, outweighs any loss of $L$ periods. For two players no reward is needed: in the mutual minmax profile each player punishes the other, and a deviation only makes his own punishment start again.
@@ -79,11 +79,11 @@ $V$ is the triangle with the corners $(0, 0)$, $(0, 1)$ and $(2, 2)$. No point o
 
 ## What the hypotheses do
 
-The dimension condition in part 2 cannot simply be dropped. Fudenberg and Maskin give a game with three players in which each player gets $1$ if all three choose their first action, or all three their second, and $0$ otherwise. There $w = (0, 0, 0)$, but no subgame perfect equilibrium gives less than $\frac14$, for any $\delta < 1$ [@fudenberg1986, p. 543]. @exr:rpgm-fm-example proves this. In that game all players always get the same payoff, so $V$ is a segment, and no punisher can be rewarded without rewarding the punished player too. Fudenberg and Maskin relate the failure to this low dimension [@fudenberg1986, p. 543].
+Part 2 can fail without the dimension condition. Fudenberg and Maskin give a game with three players in which each player gets $1$ if all three choose their first action, or all three their second, and $0$ otherwise. There $w = (0, 0, 0)$, but no subgame perfect equilibrium gives less than $\frac14$, for any $\delta < 1$ [@fudenberg1986, p. 543]. @exr:rpgm-fm-example proves this. In that game all players always get the same payoff, so $V$ is a segment, and no punisher can be rewarded without rewarding the punished player too. Fudenberg and Maskin relate the failure to this low dimension [@fudenberg1986, p. 543].
 
 Fudenberg and Maskin prove part 2 for every point of $V^*$, with an auxiliary point $v'$ in the interior of $V^*$ that lies below $v$ in each coordinate [@fudenberg1986, p. 544]. We proved it for the interior points of $V$ only, where such a point is easy to find. Since the interior points of $V$ are dense in $V$, our version still shows that each point of $V^*$ is a limit of equilibrium payoffs of patient players.
 
-The assumption that mixed actions are seen can be dropped. Fudenberg and Maskin prove that part 2 holds when the players see only the actions (their Theorem 5). The punishers then mix as the minmax profile asks, and the later rewards make them indifferent among the actions in the support [@fudenberg1986, pp. 552--553]. They also state that part 1 holds without this assumption, and omit the details [@fudenberg1986, p. 554]. With three or more players, the others can sometimes hold a player below $w_i$ by drawing their actions together in secret. Fudenberg and Maskin rule out such correlated punishments [@fudenberg1986, p. 536], and so do we (@exr:rpgm-correlated-punishers).
+The assumption that mixed actions are seen can be dropped. Fudenberg and Maskin prove that part 2 holds when the players see only the actions (their Theorem 5). The punishers then mix as the minmax profile asks, and the later rewards make them indifferent among the actions in the support [@fudenberg1986, pp. 552 and 553]. They also state that part 1 holds without this assumption, and omit the details [@fudenberg1986, p. 554]. With three or more players, the others can sometimes hold a player below $w_i$ by drawing their actions together in secret. Fudenberg and Maskin rule out such correlated punishments [@fudenberg1986, p. 536], and so do we (@exr:rpgm-correlated-punishers).
 
 The punishments in our proofs depend on the history only through the phase. Fudenberg and Maskin note that Abreu's work shows that, with discounting, such simple punishments lose nothing [@fudenberg1986, p. 541]. Abreu's paper builds the theory of pure-strategy subgame perfect equilibria on optimal penal codes and simple strategy profiles [@abreu1988].
 

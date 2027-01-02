@@ -11,7 +11,7 @@ Let $\alpha^0, \alpha^1, \alpha^2, \dots$ be Nash equilibria of the mixed extens
 :::
 
 ::: proof
-The plan is to bound the payoff of a deviation period by period. Take a subgame that starts at a history of length $k$, a player $i$ and a strategy $\tau_i$ of the subgame. In period $t \ge k$ the others play $\alpha^t_{-i}$, whatever the history is. So, given a history $h$ of length $t$ (and a point $\omega$ of the device), player $i$ expects $u_i(\tau_i(h, \omega), \alpha^t_{-i}) \le u_i(\alpha^t)$, since $\alpha^t$ is a Nash equilibrium of $G$ and $u_i$ is linear in the mixed action of $i$. Average over $h$ and $\omega$, and add up the periods with their weights. The payoff of $\tau_i$ in the subgame is at most the payoff of the profile.
+The plan is to bound the payoff of a deviation period by period. Take a subgame that starts at a history of length $k$, a player $i$ and a strategy $\tau_i$ of the subgame. In period $t \ge k$ the others play $\alpha^t_{-i}$, whatever the history is. So take a history $h$ of length $t$ and a point $\omega$ of the device. Then player $i$ expects $u_i(\tau_i(h, \omega), \alpha^t_{-i}) \le u_i(\alpha^t)$. This holds since $\alpha^t$ is a Nash equilibrium of $G$, and $u_i$ is linear in the mixed action of $i$. Average over $h$ and $\omega$, and add up the periods with their weights. The payoff of $\tau_i$ in the subgame is at most the payoff of the profile.
 :::
 
 ::: proposition prop:rpgm-finite-unique (A unique stage equilibrium) {lean="none: no Lean tie is planned"}

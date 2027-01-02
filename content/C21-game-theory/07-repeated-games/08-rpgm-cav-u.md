@@ -7,7 +7,7 @@ In the games so far, both players know the stage game. Now let one player know m
 ## The game
 
 ::: definition def:rpgm-incomplete (Repeated game with incomplete information on one side) {lean="none: no Lean tie is planned"}
-Let $K$, $I$ and $J$ be finite sets, let $G^k \in \mathbb{R}^{I \times J}$ be a matrix for each $k \in K$, and let $p \in \Delta(K)$. The **repeated game with incomplete information on one side** $\Gamma_n(p)$ is played as follows.
+Let $K$, $I$ and $J$ be finite sets, let $G^k \in \mathbb{R}^{I \times J}$ be a matrix for each $k \in K$, and let $p \in \Delta(K)$. The repeated game with **incomplete information on one side** $\Gamma_n(p)$ is played as follows.
 
 - Chance chooses $k \in K$ with the law $p$. Player 1 is told $k$, and player 2 is not.
 - In each period $t = 1, \dots, n$ the players choose $i_t \in I$ and $j_t \in J$ at the same time. Then both see $(i_t, j_t)$. Nobody sees the payoffs.
@@ -66,25 +66,25 @@ Average over $h$ and $l$: the payment is at least $\sum_l \lambda_l u(p_l)$ agai
 *The beliefs.* Fix a behavior strategy $\sigma$ of player 1, and a behavior strategy $\tau$ of player 2. For a history $h$ of length $t - 1$ with positive probability, let $p_t(h) \in \Delta(K)$ be the conditional law of $k$ given $h$, and let $\bar\sigma(h) = \sum_k p_t^k(h) \, \sigma^k(h)$. So $p_1 = p$. The action $j_t$ does not depend on $k$ given $h$. If $i_t = i$, Bayes' rule gives
 $$ p_{t + 1}^k = \frac{p_t^k \, \sigma^k(h)(i)}{\bar\sigma(h)(i)} , $$
 for each $i$ with $\bar\sigma(h)(i) > 0$. Write $\Delta_t^k = p_{t + 1}^k - p_t^k$. Given $h$,
-$$ \mathbb{E}[\Delta_t^k \mid h] = \sum_i \bigl( p_t^k \sigma^k(h)(i) - \bar\sigma(h)(i) \, p_t^k \bigr) = 0 , \qquad \mathbb{E} \bigl[ \lvert \Delta_t^k \rvert \bigm| h \bigr] = p_t^k \, \bigl\lVert \sigma^k(h) - \bar\sigma(h) \bigr\rVert_1 . $$ {#eq:rpgm-belief-moves}
+$$ \begin{aligned} \mathbb{E}[\Delta_t^k \mid h] &= \sum_i \bigl( p_t^k \sigma^k(h)(i) - \bar\sigma(h)(i) \, p_t^k \bigr) = 0 , \\ \mathbb{E} \bigl[ \lvert \Delta_t^k \rvert \bigm| h \bigr] &= p_t^k \, \bigl\lVert \sigma^k(h) - \bar\sigma(h) \bigr\rVert_1 . \end{aligned} $$ {#eq:rpgm-belief-moves}
 So for each $k$ the beliefs $p_1^k, \dots, p_{n + 1}^k$ form a martingale (@def:mart-martingale) with respect to the histories. Each $p_t$ takes finitely many values. The first part of @eq:rpgm-belief-moves makes the moves orthogonal: for $s < t$, $\Delta_s^k$ is fixed by the history of length $t - 1$, so $\mathbb{E}[\Delta_s^k \Delta_t^k] = 0$. This is @eq:mconv-orthogonal in our finite setting, and it gives
 $$ \sum_{t = 1}^n \mathbb{E} \bigl[ (\Delta_t^k)^2 \bigr] = \mathbb{E} \bigl[ (p_{n + 1}^k)^2 \bigr] - (p^k)^2 \le \mathbb{E} \bigl[ p_{n + 1}^k \bigr] - (p^k)^2 = p^k (1 - p^k) , $$
 since $(p^k_{n + 1})^2 \le p^k_{n + 1}$ and $\mathbb{E} \, p_{n + 1}^k = p^k$.
 
 *The upper bound.* Given $\sigma$, let $\tau$ play, after each history $h$ of length $t - 1$, an optimal strategy $y(p_t(h))$ of player 2 in $D(p_t(h))$. Given $h$, the expected payment of period $t$ is
 $$ \begin{aligned} \sum_k p_t^k \, \sigma^k(h)^{\mathsf T} G^k y &= \bar\sigma(h)^{\mathsf T} D(p_t) \, y + \sum_k p_t^k \bigl( \sigma^k(h) - \bar\sigma(h) \bigr)^{\mathsf T} G^k y \\ &\le u(p_t) + C \sum_k p_t^k \bigl\lVert \sigma^k(h) - \bar\sigma(h) \bigr\rVert_1 , \end{aligned} $$
-with $y = y(p_t)$, since $y$ holds the payoff in $D(p_t)$ to at most $u(p_t)$. By @eq:rpgm-belief-moves the last sum is $\mathbb{E}[\sum_k \lvert \Delta_t^k \rvert \mid h]$. Now $u \le \operatorname{cav} u$, and $\operatorname{cav} u$ is concave by @lem:rpgm-cav, so $\mathbb{E} \, u(p_t) \le \operatorname{cav} u(\mathbb{E} \, p_t) = \operatorname{cav} u(p)$. By the Cauchy–Schwarz inequality, used for the expectation and then for the sum over $t$,
+with $y = y(p_t)$, since $y$ holds the payoff in $D(p_t)$ to at most $u(p_t)$. By @eq:rpgm-belief-moves the last sum is $\mathbb{E}[\sum_k \lvert \Delta_t^k \rvert \mid h]$. Now $u \le \operatorname{cav} u$, and $\operatorname{cav} u$ is concave by @lem:rpgm-cav, so $\mathbb{E} \, u(p_t) \le \operatorname{cav} u(\mathbb{E} \, p_t) = \operatorname{cav} u(p)$. By the Cauchy-Schwarz inequality, used for the expectation and then for the sum over $t$,
 $$ \sum_{t = 1}^n \mathbb{E} \lvert \Delta_t^k \rvert \le \sum_{t = 1}^n \sqrt{\mathbb{E} \bigl[ (\Delta_t^k)^2 \bigr]} \le \sqrt{n} \, \sqrt{p^k (1 - p^k)} . $$
 Add over $t$ and divide by $n$: $\gamma_n(\sigma, \tau) \le \operatorname{cav} u(p) + \frac{C}{\sqrt n} \sum_k \sqrt{p^k (1 - p^k)}$. Since $v_n(p) = \max_\sigma \min_\tau \gamma_n(\sigma, \tau)$, this bounds $v_n(p)$.
 
 The sum $\sum_k \sqrt{p^k (1 - p^k)}$ is at most $\lvert K \rvert / 2$, so the convergence is uniform.
 :::
 
-Player 1 thus reveals his information in a simple way, if at all: at the start he splits the belief of player 2, and after that he reveals nothing. In the limit his knowledge is worth $\operatorname{cav} u(p) - u(p)$ per period. Zamir states @eq:rpgm-cav-u as his Proposition 3.15 and the limit as Theorem 3.16, which he credits to Aumann and Maschler (1967) [@zamir1992, pp. 124--125]. He calls the construction of the lower bound the splitting procedure [@zamir1992, p. 118]. Renault states the same theorem with a uniform value, and dates it 1966 [@renault2015].
+Player 1 thus reveals his information in a simple way, if at all: at the start he splits the belief of player 2, and after that he reveals nothing. In the limit his knowledge is worth $\operatorname{cav} u(p) - u(p)$ per period. Zamir states @eq:rpgm-cav-u as his Proposition 3.15 and the limit as Theorem 3.16, which he credits to Aumann and Maschler (1967) [@zamir1992, pp. 124 and 125]. He calls the construction of the lower bound the splitting procedure [@zamir1992, p. 118]. Renault states the same theorem with a uniform value, and dates it 1966 [@renault2015].
 
 ## Three examples
 
-Let $K = \{ 1, 2 \}$, and write $p$ for $p^1$. The three games come from Zamir, who treats them in his introduction and again after the theorem [@zamir1992, pp. 129--130].
+Let $K = \{ 1, 2 \}$, and write $p$ for $p^1$. The three games come from Zamir, who treats them in his introduction and again after the theorem [@zamir1992, pp. 129 and 130].
 
 ::: example ex:rpgm-cav-examples (Hide, reveal, and reveal in part)
 *Hide.* Let $G^1 = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ and $G^2 = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$. Then $D(p)$ is the diagonal matrix with the entries $p$ and $1 - p$, and $u(p) = p(1 - p)$. This is concave, so $\operatorname{cav} u = u$, and $v_n(p) \to p(1 - p)$. In one period, player 1 plays the top row in state 1 and the bottom row in state 2, and he gets $v_1(p) = \min(p, 1 - p) > p(1 - p)$ for $0 < p < 1$. In a long game this use of the information would give it away, and it is worth nothing in the limit. Zamir reports that here $v_n(p) - p(1 - p)$ is $O((\ln n)/n)$ [@zamir1992, p. 129].
@@ -95,7 +95,7 @@ Let $K = \{ 1, 2 \}$, and write $p$ for $p^1$. The three games come from Zamir, 
 $$ G^1 = \begin{pmatrix} 4 & 0 & 2 \\ 4 & 0 & -2 \end{pmatrix} , \qquad G^2 = \begin{pmatrix} 0 & 4 & -2 \\ 0 & 4 & 2 \end{pmatrix} . $$
 The first two columns of $D(p)$ are constant, with the entries $4p$ and $4 - 4p$. The third column has the entries $4p - 2$ and $2 - 4p$, and its payment is $\lvert 4p - 2 \rvert$ when player 1 mixes well. So $u(p) = \min(4p, 4 - 4p, \lvert 4p - 2 \rvert)$, and
 $$ \operatorname{cav} u(p) = \min(4p, \, 1, \, 4 - 4p) . $$
-At $p = \frac12$, $u = 0$ but $\operatorname{cav} u = 1$, from the splitting into $\frac14$ and $\frac34$ with the weights $\frac12$. In $D(\frac14)$ the bottom row guarantees $1$, and in $D(\frac34)$ the top row does. So by the proof, player 1 plays the top row forever with the probability $\frac34$ in state 1 and $\frac14$ in state 2, and the bottom row forever otherwise. After the first period, player 2 believes state 1 with the probability $\frac34$ or $\frac14$, and player 1 gets $1$ per period.
+At $p = \frac12$, $u = 0$ but $\operatorname{cav} u = 1$, from the splitting into $\frac14$ and $\frac34$ with the weights $\frac12$. In $D(\frac14)$ the bottom row guarantees $1$, and in $D(\frac34)$ the top row does. So by the proof, player 1 plays the top row forever with the probability $\frac34$ in state 1 and $\frac14$ in state 2, and the bottom row forever otherwise. After the first period, player 2 believes state 1 with the probability $\frac34$ or $\frac14$, and player 1 gets $1$ per period. The functions $u$ and $\operatorname{cav} u$ are drawn in @fig:rpgm-cav-u.
 :::
 
 ::: figure fig:rpgm-cav-u {fig=c21-rpgm-cav-u width=0.6}

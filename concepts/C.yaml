@@ -10666,11 +10666,11 @@
   mathlib: none
 - id: incomplete-information-one-side
   term:
-    en: game with incomplete information on one side
-    vi: trò chơi thông tin không đầy đủ một phía
+    en: incomplete information on one side
+    vi: thông tin không đầy đủ một phía
   forms:
-    en: [repeated game with incomplete information on one side, incomplete information on one side]
-    vi: [trò chơi lặp với thông tin không đầy đủ một phía, thông tin không đầy đủ một phía]
+    en: [game with incomplete information on one side, repeated game with incomplete information on one side]
+    vi: [trò chơi thông tin không đầy đủ một phía, trò chơi lặp với thông tin không đầy đủ một phía]
   home: C21/07-repeated-games/08-rpgm-cav-u
   prerequisites: [repeated-game, matrix-game, value-of-a-game]
   mathlib: none
