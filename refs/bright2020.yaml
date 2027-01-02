@@ -1,0 +1,12 @@
+key: bright2020
+type: inproceedings
+authors: [Curtis Bright, Kevin K. H. Cheung, Brett Stevens, Ilias Kotsireas, Vijay Ganesh]
+title: Nonexistence Certificates for Ovals in a Projective Plane of Order Ten
+booktitle: "Combinatorial Algorithms (IWOCA 2020), Lecture Notes in Computer Science"
+publisher: Springer
+year: 2020
+pages: 97-111
+doi: 10.1007/978-3-030-48966-3_8
+url: https://arxiv.org/abs/2001.11974
+open: true
+note: Repeats with a SAT solver the 1983 search that shows that a projective plane of order 10 has no oval, and gives certificates that another program can check.

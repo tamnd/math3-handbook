@@ -1,0 +1,12 @@
+key: tierney1994
+type: article
+authors: [Luke Tierney]
+title: Markov Chains for Exploring Posterior Distributions
+journal: The Annals of Statistics
+volume: 22
+number: 4
+year: 1994
+pages: 1701-1728
+doi: 10.1214/aos/1176325750
+open: true
+note: The theory of Markov chain samplers on a general space; Theorem 1 and Corollary 2 give Harris recurrence of an irreducible Metropolis-Hastings chain.

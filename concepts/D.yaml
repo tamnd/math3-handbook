@@ -8826,6 +8826,34 @@
     vi: ngưỡng tính duy nhất
   home: D15/09-markov-chain-monte-carlo/08-mcmc-known
   prerequisites: [hardcore-model]
+# D15 Randomized Algorithms, Chapter 10
+- id: almost-uniform-sampler
+  term:
+    en: almost uniform sampler
+    vi: bộ lấy mẫu gần đều
+  forms:
+    en: [almost uniform samplers, fully polynomial almost uniform sampler]
+    vi: [các bộ lấy mẫu gần đều]
+  home: D15/10-counting-and-sampling/02-cntg-schemes
+  prerequisites: [randomized-algorithm, total-variation-distance]
+- id: self-reducible-counting-problem
+  term:
+    en: self-reducible counting problem
+    vi: bài toán đếm tự quy dẫn
+  forms:
+    en: [self-reducible counting problems, self-reducible]
+    vi: [các bài toán đếm tự quy dẫn, tự quy dẫn]
+  home: D15/10-counting-and-sampling/02-cntg-schemes
+  prerequisites: [rooted-tree, polynomial-time]
+- id: product-estimator
+  term:
+    en: product estimator
+    vi: bộ ước lượng tích
+  forms:
+    en: [product estimators]
+    vi: [các bộ ước lượng tích]
+  home: D15/10-counting-and-sampling/03-cntg-product
+  prerequisites: [estimator, variance, independent-random-variables]
 # D13 Posets, Lattices and Matroids, Chapter 11
 - id: tutte-polynomial
   term:
@@ -9304,3 +9332,172 @@
     vi: [các toán tử làm lệch]
   home: D6/03-hall-inner-product/07-hinn-skewing
   prerequisites: [hall-inner-product, power-sum-symmetric-function]
+- id: schur-function
+  term:
+    en: Schur function
+    vi: hàm Schur
+  forms:
+    en: [Schur functions, Schur polynomial, Schur polynomials]
+    vi: [các hàm Schur, đa thức Schur, các đa thức Schur]
+  home: D6/04-schur-functions/02-schf-tableaux
+  prerequisites: [semistandard-tableau, ring-of-symmetric-functions, monomial-symmetric-function]
+- id: skew-schur-function
+  term:
+    en: skew Schur function
+    vi: hàm Schur lệch
+  forms:
+    en: [skew Schur functions, skew Schur polynomial]
+    vi: [các hàm Schur lệch]
+  home: D6/04-schur-functions/02-schf-tableaux
+  prerequisites: [skew-tableau, schur-function]
+- id: alternant
+  term:
+    en: alternant
+    vi: định thức luân phiên
+  forms:
+    en: [alternants]
+    vi: [các định thức luân phiên]
+  home: D6/04-schur-functions/03-schf-alternants
+  prerequisites: [determinant, vandermonde-matrix]
+- id: bialternant-formula
+  term:
+    en: bialternant formula
+    vi: công thức thương hai định thức luân phiên
+  forms:
+    en: [bialternant formulas]
+  home: D6/04-schur-functions/04-schf-bialternant
+  prerequisites: [schur-function, alternant]
+- id: cauchy-determinant
+  term:
+    en: Cauchy determinant
+    vi: định thức Cauchy
+  forms:
+    en: [Cauchy determinants, Cauchy's determinant]
+    vi: [các định thức Cauchy]
+  home: D6/04-schur-functions/04-schf-bialternant
+  prerequisites: [determinant, formal-power-series]
+- id: cauchy-identity
+  term:
+    en: Cauchy identity
+    vi: đẳng thức Cauchy
+  forms:
+    en: [Cauchy identities]
+    vi: [các đẳng thức Cauchy]
+  home: D6/04-schur-functions/05-schf-cauchy
+  prerequisites: [schur-function, cauchy-kernel, hall-inner-product]
+- id: dual-cauchy-identity
+  term:
+    en: dual Cauchy identity
+    vi: đẳng thức Cauchy đối ngẫu
+  forms:
+    en: [dual Cauchy identities]
+    vi: [các đẳng thức Cauchy đối ngẫu]
+  home: D6/04-schur-functions/06-schf-pieri
+  prerequisites: [cauchy-identity, omega-involution]
+- id: pieri-rule
+  term:
+    en: Pieri rule
+    vi: quy tắc Pieri
+  forms:
+    en: [Pieri rules, Pieri's rule, Pieri's rules]
+    vi: [các quy tắc Pieri]
+  home: D6/04-schur-functions/06-schf-pieri
+  prerequisites: [schur-function, horizontal-strip, vertical-strip]
+- id: jacobi-trudi-formula
+  term:
+    en: Jacobi-Trudi formula
+    vi: công thức Jacobi-Trudi
+  forms:
+    en: [Jacobi-Trudi formulas, Jacobi-Trudi identity]
+    vi: [các công thức Jacobi-Trudi]
+  home: D6/04-schur-functions/07-schf-jacobi-trudi
+  prerequisites: [skew-schur-function, complete-homogeneous-symmetric-function, nonintersecting-path-family]
+- id: hook-content-formula
+  term:
+    en: hook-content formula
+    vi: công thức móc và nội dung
+  forms:
+    en: [hook-content formulas, hook content formula]
+  home: D6/04-schur-functions/08-schf-hook-content
+  prerequisites: [schur-function, hook-length, q-integer, principal-specialization]
+- id: quasisymmetric-function
+  term:
+    en: quasisymmetric function
+    vi: hàm tựa đối xứng
+  forms:
+    en: [quasisymmetric functions, quasi-symmetric function]
+    vi: [các hàm tựa đối xứng]
+  home: D6/05-quasisymmetric-functions/02-qsym-ring
+  prerequisites: [composition-of-integer, ring-of-symmetric-functions]
+- id: monomial-quasisymmetric-function
+  term:
+    en: monomial quasisymmetric function
+    vi: hàm tựa đối xứng đơn thức
+  forms:
+    en: [monomial quasisymmetric functions]
+    vi: [các hàm tựa đối xứng đơn thức]
+  home: D6/05-quasisymmetric-functions/02-qsym-ring
+  prerequisites: [quasisymmetric-function]
+- id: fundamental-quasisymmetric-function
+  term:
+    en: fundamental quasisymmetric function
+    vi: hàm tựa đối xứng cơ bản
+  forms:
+    en: [fundamental quasisymmetric functions]
+    vi: [các hàm tựa đối xứng cơ bản]
+  home: D6/05-quasisymmetric-functions/02-qsym-ring
+  prerequisites: [quasisymmetric-function, monomial-quasisymmetric-function]
+- id: p-partition
+  term:
+    en: P-partition
+    vi: P-phân hoạch
+  forms:
+    en: [P-partitions]
+    vi: [các P-phân hoạch]
+  home: D6/05-quasisymmetric-functions/03-qsym-p-partitions
+  prerequisites: [partial-order, fundamental-quasisymmetric-function, descent-of-permutation]
+- id: shuffle-product
+  term:
+    en: shuffle product
+    vi: tích trộn
+  forms:
+    en: [shuffle, shuffles, shuffle products]
+    vi: [cách trộn, các cách trộn, các tích trộn]
+  home: D6/05-quasisymmetric-functions/04-qsym-shuffle
+  prerequisites: [fundamental-quasisymmetric-function, descent-of-permutation]
+- id: descent-of-standard-tableau
+  term:
+    en: descent of a standard tableau
+    vi: điểm giảm của bảng Young chuẩn
+  forms:
+    en: [descents of a standard tableau, descent set of a standard tableau]
+    vi: [các điểm giảm của bảng Young chuẩn, tập điểm giảm của bảng Young chuẩn]
+  home: D6/05-quasisymmetric-functions/05-qsym-schur
+  prerequisites: [standard-young-tableau, skew-tableau]
+- id: standardization
+  term:
+    en: standardization
+    vi: phép đưa về bảng chuẩn
+  forms:
+    en: [standardizations]
+    vi: [đưa về bảng chuẩn]
+  home: D6/05-quasisymmetric-functions/05-qsym-schur
+  prerequisites: [semistandard-tableau, descent-of-standard-tableau]
+- id: ribbon-schur-function
+  term:
+    en: ribbon Schur function
+    vi: hàm Schur dải băng
+  forms:
+    en: [ribbon Schur functions, ribbon function]
+    vi: [các hàm Schur dải băng]
+  home: D6/05-quasisymmetric-functions/07-qsym-ribbons
+  prerequisites: [skew-schur-function, composition-of-integer]
+- id: chromatic-symmetric-function
+  term:
+    en: chromatic symmetric function
+    vi: hàm đối xứng sắc độ
+  forms:
+    en: [chromatic symmetric functions]
+    vi: [các hàm đối xứng sắc độ]
+  home: D6/05-quasisymmetric-functions/08-qsym-chromatic
+  prerequisites: [coloring, ring-of-symmetric-functions, power-sum-symmetric-function]

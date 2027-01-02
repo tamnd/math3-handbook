@@ -7908,7 +7908,7 @@ Words that need a choice:
 | $k$ minimum values sketch; fully random hash | bản phác thảo $k$ giá trị nhỏ nhất; hàm băm ngẫu nhiên hoàn toàn |
 | approximate counting; register; base (of a counter) | đếm gần đúng; thanh ghi; cơ số |
 | report (of an algorithm); within a factor $c$ | giá trị báo, and báo for the verb; trong phạm vi thừa số $c$ |
-| sampling rate; buffer; halving; heads | tỷ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
+| sampling rate; buffer; halving; heads | tỉ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
 | pass (over a stream); high moments; communication (of two players) | lượt đọc; mômen bậc cao; truyền thông |
 | bucket; collision probability; to glue ($k$ hash functions) | thùng, as in D12; xác suất xung đột; ghép |
 | $(r, cr, p_1, p_2)$-sensitive family; exponent $\rho$ (of a family) | họ nhạy $(r, cr, p_1, p_2)$; số mũ |
@@ -7944,6 +7944,13 @@ Words that need a choice:
 | hard discs; geometric drift | đĩa tròn cứng; độ trôi hình học, as in P4 |
 | chi-squared statistic; degrees of freedom | thống kê khi bình phương; bậc tự do |
 | clock that rings at the rate $1$; to avoid a colour (children of a vertex) | đồng hồ reo với cường độ $1$; tránh một màu |
+| tolerance (of a sampler); relative variance | dung sai, as in the numerical chapters; phương sai tương đối |
+| clause (of a formula in disjunctive normal form) | mệnh đề hội. Mệnh đề tuyển stays the clause of a formula in conjunctive normal form; D14 calls the same thing a term (số hạng) |
+| tree of self-reducibility; downward self-reducibility | cây tự quy dẫn; tính tự quy dẫn xuống dưới |
+| trial; hit; miss; first pair (of the estimator of Karp and Luby) | lần thử; lần trúng, as in D14; lần trượt; cặp đầu tiên |
+| envelope (of a rejection step); rate of acceptance | hàm bao; tỉ lệ chấp nhận |
+| test of membership (for a set or a convex body); ball walk | phép kiểm tra thuộc tập; bước đi hình cầu |
+| contingency table; margins (of a table) | bảng có tổng biên cho trước, as in D6; tổng biên |
 
 Terms that the plan homes, by chapter:
 
@@ -8645,6 +8652,9 @@ Terms that the plan homes, by chapter:
 | 4 | active and careful people; exposure; infection fatality ratio; disease-induced herd immunity level | người năng động và người thận trọng; mức phơi nhiễm; tỉ lệ tử vong trên số người nhiễm; mức miễn dịch cộng đồng do dịch bệnh tạo ra |
 | 5 | Sellke construction; standard stochastic epidemic; major outbreak; threshold theorem for epidemics | cách dựng Sellke; mô hình dịch bệnh ngẫu nhiên chuẩn; đợt bùng phát lớn; định lý ngưỡng cho dịch bệnh |
 | 5 | density-dependent Markov chain; SIS model; critical community size | xích Markov phụ thuộc mật độ; mô hình SIS; cỡ cộng đồng tới hạn |
+| 5 | bounded in probability; personal threshold; pressure of infection (the force of infection added up in the construction of Sellke) | bị chặn theo xác suất, as in 5.41; ngưỡng của một người; áp lực |
+| 5 | the infection dies out; time to extinction (of the SIS chain); fade-out | sự lây nhiễm biến mất; thời gian đến khi sự lây nhiễm biến mất; sự biến mất tạm thời. Tuyệt chủng stays for the branching process |
+| 5 | infectious time; latent time; layer; run (of a simulation); staircase | thời gian lây nhiễm; thời gian tiềm ẩn; tầng; lần chạy; bậc thang |
 | 6 | friendship paradox; transmissibility along an edge; SIR model on a network | nghịch lý tình bạn; xác suất truyền bệnh qua một cạnh; mô hình SIR trên mạng |
 | 6 | edge-based epidemic equation; SIS model on a graph; acquaintance vaccination | phương trình dịch bệnh theo cạnh; mô hình SIS trên đồ thị; tiêm chủng cho người quen |
 | 7 | Hardy-Weinberg law; linkage disequilibrium; mean fitness; heterozygote advantage; mutation-selection balance | định luật Hardy-Weinberg; mất cân bằng liên kết; độ thích nghi trung bình; ưu thế của thể dị hợp; cân bằng đột biến và chọn lọc |
@@ -8912,7 +8922,7 @@ Words that need a choice:
 | core; quotient (of a partition) | lõi; thương |
 | type (of a p-group); cotype | kiểu; kiểu của thương |
 | ballot; candidate; vote | cuộc bầu cử; ứng cử viên; phiếu |
-| tournament (of players) | vòng đấu |
+| tournament (of players) | giải đấu, as in D1 and D2 |
 | plane partition in a box | phân hoạch phẳng trong hộp |
 | proper colouring; acyclic orientation; sink | cách tô màu đúng; định hướng không chu trình; đỉnh chìm |
 | saturated chain | xích bão hòa |
@@ -9075,7 +9085,7 @@ Terms that the plan homes, by chapter:
 | 7 | root of a reductive group; root subgroup | nghiệm của nhóm reductive; nhóm con nghiệm |
 | 8 | Bruhat decomposition of a reductive group; Bruhat cell; Bruhat order | phân tích Bruhat của nhóm reductive; ô Bruhat; thứ tự Bruhat |
 | 8 | big cell; standard parabolic subgroup; Levi subgroup; Levi decomposition | ô lớn; nhóm con parabolic chuẩn; nhóm con Levi; phân tích Levi |
-| 9 | pinning; Chevalley commutator formula; Steinberg presentation | bộ ghim; công thức giao hoán tử Chevalley; phép trình bày Steinberg |
+| 9 | pinning; Chevalley commutator formula; Steinberg presentation | bộ ghim; công thức hoán tử Chevalley; phép trình bày Steinberg |
 | 9 | isomorphism theorem for reductive groups; isogeny of algebraic groups; central isogeny | định lý đẳng cấu cho nhóm reductive; đẳng giống của nhóm đại số; đẳng giống tâm |
 | 9 | simply connected semisimple group; adjoint semisimple group; fundamental group of a reductive group | nhóm nửa đơn đơn liên; nhóm nửa đơn phụ hợp; nhóm cơ bản của nhóm reductive |
 | 10 | Chevalley basis; cocycle on a root lattice; folding of a root system | cơ sở Chevalley; đối chu trình trên dàn nghiệm; phép gấp hệ nghiệm |
@@ -9088,6 +9098,47 @@ Terms that the plan homes, by chapter:
 | 12 | split torus; anisotropic torus; Weil restriction | xuyến chẻ ra; xuyến phi đẳng hướng; phép hạn chế Weil |
 | 12 | split reductive group; quasi-split group; star action of Galois | nhóm reductive chẻ ra; nhóm tựa chẻ ra; tác động sao của Galois |
 | 12 | Lang's theorem; Langlands dual group; L-group | định lý Lang; nhóm đối ngẫu Langlands; nhóm L |
+
+A11 Chapter 1 chose these words in the translation and the second reading. They are not registry concepts.
+
+| English | Vietnamese |
+|---|---|
+| augmentation ideal | iđêan bổ sung |
+| comorphism (of Frobenius) | đối cấu xạ |
+| relative Frobenius | cấu xạ Frobenius tương đối |
+| dual numbers; the ring k[ε] | các số đối ngẫu; vành các số đối ngẫu |
+| fat point | điểm béo |
+| derivation; derivation into k_e | phép suy dẫn, as in A9; G7 calls a derivation at a point phép đạo hàm tại điểm đó, and the text says so once |
+| respects (a map, a structure) | tương thích với |
+| preserves | bảo toàn |
+| factorial ring | miền phân tích duy nhất |
+| evaluation | phép lấy giá trị |
+| antipode | ánh xạ đối cực |
+| pullback; fibre | phép kéo lùi; thớ |
+| affine algebraic group (of points) | nhóm đại số afin |
+| reduced subgroup scheme | lược đồ nhóm con rút gọn |
+| as groups; as algebras | với tư cách nhóm; với tư cách đại số |
+| write X for Y | ký hiệu Y là X, or viết X để chỉ Y |
+| occurs (every value occurs) | đạt được |
+| Conventions (heading); What comes next (last section) | Quy ước; Tiếp theo là gì |
+| plan of the proof | kế hoạch chứng minh |
+
+A11 Chapter 2 chose these words in the translation and the second reading. The registry words commutator = hoán tử, commutator subgroup = nhóm con hoán tử, derived series = dãy dẫn xuất and symplectic transvection = phép co dịch symplectic hold in all of A11.
+
+| English | Vietnamese |
+|---|---|
+| polar form (of a quadratic form) | dạng cực |
+| radical line | đường thẳng căn |
+| separably generated; purely inseparable | sinh tách được; hoàn toàn không tách được |
+| nilpotent cone | nón lũy linh |
+| homeomorphism | phép đồng phôi |
+| word, letter (a product of maps) | từ, chữ cái |
+| a translate (of a subset) | ảnh tịnh tiến |
+| strict (chain); strictly increasing | ngặt; tăng ngặt |
+| inclusion (of sets); inclusion map | bao hàm thức; phép nhúng |
+| adjugate matrix | ma trận phụ hợp, always next to adj(g), so that it is not read as phụ hợp (adjoint) |
+| the closure adds (a smaller orbit) | bao đóng có thêm |
+| Give (an example, in a question) | Hãy nêu |
 
 ### 5.75 Homotopy theory (G10)
 

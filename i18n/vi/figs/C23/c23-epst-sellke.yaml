@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-epst-sellke.py in Vietnamese.
+alt:
+  c23-epst-sellke: "Trục ngang đếm số người đã nhiễm k từ 0 đến 5. Các chấm đặc đánh dấu các ngưỡng Q_(k+1) tại 0.12, 0.25, 0.61, 1.05 và 1.60, và một bậc thang tăng dần đánh dấu áp lực cuối cùng sau k ca nhiễm tại 0.30, 0.50, 1.00, 1.125 và 1.35. Với k = 0 đến 3, mỗi chấm nằm dưới bậc thang. Tại k = 4, chấm 1.60 nằm trên bậc thang 1.35, nên dịch bệnh kết thúc với 4 người đã nhiễm."

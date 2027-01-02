@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/F11-homotopy-type-theory/12-type-theory-and-lean/notes.md
-source_hash: "978dfb58"
+source_hash: "723ef645"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Thần kinh và các sừng có trước lý thuyết kiểu và thuộc về l�
 
 ## Đi tiếp từ đây
 
-Cuốn sách F23 dự kiến chứng minh những gì chương này phát biểu về các mô hình: mô hình đơn hình, các mô hình của kiểu quy nạp bậc cao, và lý thuyết kiểu lập phương. Cuốn sách G10 dự kiến trình bày lý thuyết đồng luân của các không gian bằng các công cụ cổ điển mà Mathlib hiện đang thu thập. F10 Lý thuyết topos nghiên cứu các phạm trù hoạt động giống như phạm trù các tập hợp, thấp hơn một bậc so với các $\infty$-topos của @sec:hlea-known.
+Cuốn sách F23 dự kiến chứng minh những gì chương này phát biểu về các mô hình: mô hình đơn hình, các mô hình của kiểu quy nạp bậc cao, và lý thuyết kiểu lập phương. Cuốn sách G10 trình bày lý thuyết đồng luân của các không gian bằng các công cụ cổ điển mà Mathlib hiện đang thu thập. F10 Lý thuyết topos nghiên cứu các phạm trù hoạt động giống như phạm trù các tập hợp, thấp hơn một bậc so với các $\infty$-topos của @sec:hlea-known.
 
 Để làm việc với máy tính, một thư viện có nhân kiểm tra cho lý thuyết kiểu này là điểm khởi đầu tốt nhất. Với Rocq và Agda, các thư viện của @sec:hlea-known đi theo thứ tự của chủ đề, và nhiều định lý của cuốn sách này có thể được tìm thấy ở đó dưới các tên tương tự.
 

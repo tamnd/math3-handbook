@@ -1,0 +1,12 @@
+key: fazel2018
+type: inproceedings
+authors: [Maryam Fazel, Rong Ge, Sham Kakade, Mehran Mesbahi]
+title: Global convergence of policy gradient methods for the linear quadratic regulator
+booktitle: Proceedings of the 35th International Conference on Machine Learning
+series: Proceedings of Machine Learning Research
+volume: 80
+year: 2018
+pages: 1467-1476
+url: https://proceedings.mlr.press/v80/fazel18a.html
+open: true
+note: Proves that gradient descent, the natural gradient and the Gauss-Newton method on the gain of a discrete-time regulator converge to the optimal gain at a linear rate, although the cost is not convex, and gives a model-free version with estimated gradients. The arXiv version 1801.05039v3 states the model-free result as Theorem 9. Data checked on the PMLR page.
