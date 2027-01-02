@@ -15436,6 +15436,8 @@ symbols:
       - scope: N24/11-index-theorems
         meaning: 'the ideal of the compact operators on a Hilbert space'
         concept: calkin-algebra
+      - scope: A17/08-matrix-monotone
+        meaning: 'the set of the operator monotone functions f : (0, \infty) \to (0, \infty) with f(1) = 1'
       - scope: C24/05-lyapunov-control
         meaning: 'the class of the continuous strictly increasing functions $\alpha$ on $[0, \infty)$ with $\alpha(0) = 0$'
         concept: comparison-function
@@ -16268,6 +16270,8 @@ symbols:
         meaning: 'the number of counters of Misra-Gries, or of values kept by the sketch of @def:skch-kmv'
       - scope: C23/03-structured-populations
         meaning: 'the maternity function k(a) = \ell(a) f(a)'
+      - scope: A17/08-matrix-monotone
+        meaning: 'the quotient (f(t) - 1)/(t - 1) of a function f in \mathcal{K}, with k(1) = f''(1)'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -26645,6 +26649,19 @@ symbols:
   - latex: '. \mathbin{\#} .'
     meaning: 'the geometric mean A^{1/2}(A^{-1/2}BA^{-1/2})^{1/2}A^{1/2} of two positive definite matrices, as A \mathbin{\#} B'
     concept: matrix-geometric-mean
+    volume: A17
+  # A17 Matrix Analysis, Chapter 8
+  - latex: 'g_\lambda'
+    meaning: 'the function t/(\lambda + (1 - \lambda)t) on (0, \infty) for 0 \le \lambda \le 1, an extreme point of \mathcal{K}'
+    concept: loewner-theorem
+    volume: A17
+  - latex: 'L_f(.)'
+    meaning: 'the Loewner matrix [f[\lambda_i, \lambda_j]] of a function f at the points \lambda_1, ..., \lambda_n'
+    concept: loewner-matrix
+    volume: A17
+  - latex: 'A \mathbin{\sigma_f} B'
+    meaning: 'the mean A^{1/2} f(A^{-1/2}BA^{-1/2}) A^{1/2} of two positive definite matrices for a function f in \mathcal{K}, as A \mathbin{\sigma_f} B'
+    concept: operator-monotone-function
     volume: A17
   # C21 Game Theory, Chapter 4
   - latex: '\operatorname{pred}'

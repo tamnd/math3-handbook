@@ -1,0 +1,12 @@
+key: hansenpedersen1982
+type: article
+authors: [Frank Hansen, Gert Kjærgård Pedersen]
+title: Jensen's inequality for operators and Löwner's theorem
+journal: Mathematische Annalen
+volume: 258
+number: 3
+year: 1982
+pages: 229-241
+doi: 10.1007/bf01450679
+open: false
+note: Proves Loewner's theorem through the extreme points of a compact convex set of normalized operator monotone functions and the operator Jensen inequality. Verified through the Crossref record of the DOI.

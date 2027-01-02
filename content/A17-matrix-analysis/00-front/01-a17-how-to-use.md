@@ -42,7 +42,8 @@ The book is for students in the first year of a graduate program who have finish
 You need these parts of earlier books.
 
 - From A2: Chapter 9 on the spectral theorem, the polar decomposition and singular values, and Chapter 13 on norms of matrices, Gershgorin's discs and the first inequalities for eigenvalues. Chapter 1 also uses unitary matrices and the Gram-Schmidt process from Chapter 8, and one result on commuting matrices from Chapter 4. Chapter 12 on exterior powers is needed for Chapters 5, 9 and 10, and Kronecker products from Chapter 11 for Chapters 6 to 8.
-- From N3: compact sets in normed spaces, the derivative of a map between normed spaces, and the inverse function theorem. Chapter 8 also needs the Stieltjes integral and the theorems of Weierstrass and of Arzelà and Ascoli.
+- From N3: compact sets in normed spaces, the derivative of a map between normed spaces, and the inverse function theorem. Chapter 8 also needs the Stieltjes integral and the space of square summable sequences.
+- From N1: derivatives, integrals and power series. Chapter 8 also needs the theorem of Weierstrass on approximation by polynomials.
 - From A1: elimination, determinants, eigenvalues and orthogonal projections.
 
 You do not need complex analysis, measure theory, algebraic geometry or the theory of graphs. Where such a subject usually enters, the book has a proof by matrices, or it proves the small part that it needs. Take the test @sec:a17-are-you-ready first. It takes about 60 minutes. Each answer names the section that teaches the skill, so a wrong answer tells you what to read before you start.

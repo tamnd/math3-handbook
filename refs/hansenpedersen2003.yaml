@@ -1,0 +1,12 @@
+key: hansenpedersen2003
+type: article
+authors: [Frank Hansen, Gert K. Pedersen]
+title: Jensen's operator inequality
+journal: Bulletin of the London Mathematical Society
+volume: 35
+number: 4
+year: 2003
+pages: 553-564
+doi: 10.1112/s0024609303002200
+open: false
+note: Proves the operator Jensen inequality for several contractions whose squares sum to the identity. Verified through the Crossref record of the DOI.

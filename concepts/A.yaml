@@ -11289,6 +11289,54 @@
     en: [Choi matrices]
   home: A17/07-psd-matrices/08-psdm-maps
   prerequisites: [linear-map, kronecker-product, positive-semidefinite]
+- id: operator-convex-function
+  term:
+    en: operator convex function
+    vi: hàm lồi toán tử
+  forms:
+    en: [operator convex functions, operator convex]
+  home: A17/08-matrix-monotone/02-mmon-classes
+  prerequisites: [loewner-order, convex-function, operator-monotone-function]
+- id: daleckii-krein-formula
+  term:
+    en: Daleckii-Krein formula
+    vi: công thức Daleckii-Krein
+  forms:
+    en: []
+  home: A17/08-matrix-monotone/03-mmon-derivatives
+  prerequisites: [divided-difference, frechet-derivative, schur-product]
+- id: matrix-function-derivative
+  term:
+    en: derivative of a matrix function
+    vi: đạo hàm của hàm ma trận
+  forms:
+    en: [derivative of the matrix function, derivatives of matrix functions]
+  home: A17/08-matrix-monotone/03-mmon-derivatives
+  prerequisites: [frechet-derivative, divided-difference]
+- id: loewner-matrix
+  term:
+    en: Loewner matrix
+    vi: ma trận Loewner
+  forms:
+    en: [Loewner matrices]
+  home: A17/08-matrix-monotone/03-mmon-derivatives
+  prerequisites: [divided-difference, operator-monotone-function, positive-semidefinite]
+- id: operator-jensen-inequality
+  term:
+    en: operator Jensen inequality
+    vi: bất đẳng thức Jensen toán tử
+  forms:
+    en: []
+  home: A17/08-matrix-monotone/04-mmon-jensen
+  prerequisites: [operator-convex-function, jensen-inequality-measure]
+- id: loewner-theorem
+  term:
+    en: Loewner's theorem
+    vi: định lý Loewner
+  forms:
+    en: []
+  home: A17/08-matrix-monotone/07-mmon-loewner
+  prerequisites: [operator-monotone-function, riemann-stieltjes-integral, krein-milman-theorem]
 - id: skew-derivation
   term:
     en: skew derivation

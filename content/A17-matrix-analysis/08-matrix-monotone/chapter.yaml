@@ -1,0 +1,5 @@
+title: Matrix monotone and matrix convex functions
+budget: 33
+concepts: [operator-convex-function, daleckii-krein-formula, matrix-function-derivative, loewner-matrix, operator-jensen-inequality, loewner-theorem]
+figures: [a17-mmon-classes, a17-mmon-proof, a17-mmon-band, a17-mmon-extreme, a17-mmon-plane]
+sources: [hansen2013, loewner1934, kraus1936, bendatsherman1955, daleckiikrein1965, ando1979, lieb1973, kuboando1980, hansenpedersen1982, hansenpedersen2003, hansenjitomiyama2004, simon2019, bhatia1997, kreinmilman1940]

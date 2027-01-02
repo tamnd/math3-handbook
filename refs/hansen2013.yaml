@@ -1,0 +1,12 @@
+key: hansen2013
+type: article
+authors: [Frank Hansen]
+title: The fast track to Löwner's theorem
+journal: Linear Algebra and its Applications
+volume: 438
+number: 11
+year: 2013
+pages: 4557-4571
+doi: 10.1016/j.laa.2013.01.022
+open: true
+note: A short proof of Loewner's theorem through matrix concavity, with a survey of earlier proofs in Section 1.1. Opened as the arXiv preprint 1112.0098.
