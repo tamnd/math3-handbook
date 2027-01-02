@@ -12,7 +12,7 @@ In this section a **face condition** on a family of subsets of $I^n$ means that 
 Let $n \ge 1$, and let $\mathcal{F} = (F_1, \dots, F_m)$ be a finite cover of $I^n$ by closed sets. Suppose that no $F_k$ meets both $A_i$ and $B_i$, for any $i$. Then some point of $I^n$ lies in at least $n + 1$ members of $\mathcal{F}$. That is, $\operatorname{ord} \mathcal{F} \ge n$ (@def:covd-order).
 :::
 
-Engelking derives this theorem from @thm:eucd-faces [@engelking1978, Theorem 1.8.15], and Hurewicz and Wallman prove it with partitions as well [@hurewicz1941, Chapter IV, Theorem IV 2]. We give a different proof, from @lem:pean-kkm. Here is its plan in four steps.
+This is **Lebesgue's covering theorem**. Engelking derives it from @thm:eucd-faces [@engelking1978, Theorem 1.8.15], and Hurewicz and Wallman prove it with partitions as well [@hurewicz1941, Chapter IV, Theorem IV 2]. We give a different proof, from @lem:pean-kkm. Here is its plan in four steps.
 
 1. Sort the members into $n + 1$ groups $0, 1, \dots, n$. A member of group $j \ge 1$ misses $B_j$, and a member of group $0$ misses every $A_i$.
 2. Map the simplex $\Delta^n$ onto $I^n$ so that the facet $t_j = 0$ goes into $B_j$, and each point where $t_0$ is not the largest coordinate goes into some face $A_i$.

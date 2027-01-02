@@ -16315,3 +16315,43 @@
   home: G11/01-classifying-spaces/08-clsp-classifying-spaces
   prerequisites: [universal-bundle, orthogonal-group, special-orthogonal-group]
   mathlib: none
+- id: lebesgue-covering-theorem
+  term:
+    en: Lebesgue's covering theorem
+    vi: định lý phủ Lebesgue
+  forms:
+    en: [Lebesgue covering theorem]
+    vi: [định lý phủ của Lebesgue]
+  home: G27/06-dimension-of-euclidean-space/04-eucd-lebesgue
+  prerequisites: [kkm-lemma, top-closed-set, top-compact-space]
+  mathlib: none
+- id: cantor-manifold
+  term:
+    en: Cantor-manifold
+    vi: đa tạp Cantor
+  forms:
+    en: [Cantor-manifolds, Cantor manifold, Cantor manifolds]
+    vi: [các đa tạp Cantor]
+  home: G27/06-dimension-of-euclidean-space/06-eucd-cantor-manifold
+  prerequisites: [top-compact-space, top-connected-space, metric-space]
+  mathlib: none
+- id: countable-dimensional
+  term:
+    en: countable-dimensional space
+    vi: không gian chiều đếm được
+  forms:
+    en: [countable-dimensional, countable-dimensional spaces]
+    vi: [các không gian chiều đếm được]
+  home: G27/06-dimension-of-euclidean-space/08-eucd-infinite
+  prerequisites: [separable-space, metric-space]
+  mathlib: none
+- id: strongly-infinite-dimensional
+  term:
+    en: strongly infinite-dimensional space
+    vi: không gian vô hạn chiều mạnh
+  forms:
+    en: [strongly infinite-dimensional, strongly infinite-dimensional spaces]
+    vi: [các không gian vô hạn chiều mạnh]
+  home: G27/06-dimension-of-euclidean-space/08-eucd-infinite
+  prerequisites: [countable-dimensional, separable-space]
+  mathlib: none
