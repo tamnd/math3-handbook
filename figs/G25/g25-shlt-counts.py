@@ -56,7 +56,7 @@ def efmt(e):
 
 
 # the x coordinates of the columns (centres, except the first one, which is left aligned)
-X = [0.0, 4.4, 6.4, 8.0, 9.4, 10.9, 12.5, 14.1]
+X = [0.0, 4.75, 6.65, 8.15, 9.4, 10.9, 12.5, 14.1]
 TOP = 0.0
 ALT = ("A table with six rows: alternating; quadratic, hyperbolic; quadratic, parabolic; quadratic, elliptic; "
        "Hermitian, even; Hermitian, odd. The columns give m, the form on W_0, e, and the numbers of points and of "
