@@ -83,7 +83,7 @@ $A$ khả nghịch, nên $U$ này là nhân tử cực duy nhất, và theo @thm
 :::
 
 ::: solution exr:uinv-unitary-hull
-Mỗi ma trận unita có chuẩn $1$, và quả cầu đơn vị của một chuẩn là lồi. Vậy bao lồi của các ma trận unita nằm trong quả cầu đó. Ngược lại, cho $\lVert A \rVert \le 1$, và viết $A = U\operatorname{diag}(s)V^*$ theo @cor:spec-svd, với $0 \le s_i \le 1$. Với $\varepsilon \in \{1, -1\}^n$, đặt $w_\varepsilon = \prod_i (1 + \varepsilon_is_i)/2 \ge 0$. Lấy tổng lần lượt theo từng biến $\varepsilon_1, \dots, \varepsilon_n$ cho
+Mỗi ma trận unita có chuẩn $1$, và hình cầu đơn vị của một chuẩn là lồi. Vậy bao lồi của các ma trận unita nằm trong quả cầu đó. Ngược lại, cho $\lVert A \rVert \le 1$, và viết $A = U\operatorname{diag}(s)V^*$ theo @cor:spec-svd, với $0 \le s_i \le 1$. Với $\varepsilon \in \{1, -1\}^n$, đặt $w_\varepsilon = \prod_i (1 + \varepsilon_is_i)/2 \ge 0$. Lấy tổng lần lượt theo từng biến $\varepsilon_1, \dots, \varepsilon_n$ cho
 $$ \sum_\varepsilon w_\varepsilon = \prod_i \Big( \frac{1 + s_i}{2} + \frac{1 - s_i}{2} \Big) = 1 , \qquad \sum_\varepsilon w_\varepsilon\varepsilon_j = \frac{1 + s_j}{2} - \frac{1 - s_j}{2} = s_j . $$
 Trong tổng thứ hai, các thừa số với $i \ne j$ lại có tổng bằng $1$. Vậy $\sum_\varepsilon w_\varepsilon\operatorname{diag}(\varepsilon) = \operatorname{diag}(s)$ và $A = \sum_\varepsilon w_\varepsilon \, U\operatorname{diag}(\varepsilon)V^*$, một tổ hợp lồi của các ma trận unita.
 :::

@@ -1,0 +1,12 @@
+key: schoenberg1942
+type: article
+authors: [I. J. Schoenberg]
+title: Positive definite functions on spheres
+journal: Duke Mathematical Journal
+volume: 9
+number: 1
+year: 1942
+pages: 96-108
+doi: 10.1215/S0012-7094-42-00908-6
+open: false
+note: Proves that a continuous function on [-1, 1] keeps all positive semidefinite matrices with entries in [-1, 1] positive semidefinite, entry by entry and for all sizes, exactly when it is a power series with nonnegative coefficients. We did not open the paper; the statement is from Belton, Guillot, Khare and Putinar, Theorem 2.12.

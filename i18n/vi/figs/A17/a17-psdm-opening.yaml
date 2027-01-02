@@ -1,0 +1,9 @@
+# The labels of figs/A17/a17-psdm-opening.py in Vietnamese.
+'$E(B)$': '$E(B)$'
+'$E(A)$': '$E(A)$'
+'$E(B^2)$': '$E(B^2)$'
+'$E(A^2)$': '$E(A^2)$'
+'(a)~$B - A = \operatorname{diag}(1, 0) \succeq 0$': '(a)~$B - A = \operatorname{diag}(1, 0) \succeq 0$'
+'(b)~$B^2 - A^2$ has the eigenvalue $\tfrac32 - \tfrac{\sqrt{13}}{2} < 0$': '(b)~$B^2 - A^2$ có trị riêng $\tfrac32 - \tfrac{\sqrt{13}}{2} < 0$'
+alt:
+  a17-psdm-opening: "Hai hình. Bên trái: một hình elip nghiêng được tô bóng, có nhãn E(B), và một đoạn thẳng đậm màu E(A) đi qua tâm của nó, dọc theo đường chéo; hai đầu của đoạn thẳng chạm vào hình elip. Bên phải: một hình elip được tô bóng lớn hơn và mảnh hơn, E(B bình phương), và một đoạn thẳng màu dài hơn, E(A bình phương), dọc theo cùng đường chéo đó; đoạn thẳng cắt hình elip tại hai điểm được đánh dấu và nhô ra ở cả hai đầu."

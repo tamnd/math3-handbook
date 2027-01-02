@@ -1,0 +1,12 @@
+key: zhang2005
+type: book
+authors: [Fuzhen Zhang]
+editors: [Fuzhen Zhang]
+title: The Schur Complement and Its Applications
+series: Numerical Methods and Algorithms
+publisher: Springer
+year: 2005
+isbn: 0-387-24271-6
+doi: 10.1007/b105056
+open: false
+note: A collection of chapters by several authors on the Schur complement, its history, and its uses in matrix inequalities, numerical analysis and statistics. Fuzhen Zhang is the editor. We did not open the book.

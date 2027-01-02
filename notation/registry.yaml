@@ -65,6 +65,10 @@ symbols:
     meaning: "the ratio of two quantities, read \"to\", as in 3 : 2 for 3 cups of flour to 2 eggs"
     concept: ratio
     volume: S9
+    local:
+      - scope: A17/07-psd-matrices
+        meaning: 'the parallel sum (A^{-1} + B^{-1})^{-1} of two positive definite matrices, as A : B'
+        concept: parallel-sum
   - latex: '\%'
     macro: '\%'
     meaning: percent, a ratio to 100, as in 15 % for 15 out of every 100
@@ -867,6 +871,9 @@ symbols:
     concept: cofactor
     volume: A1
     local:
+      - scope: A17/07-psd-matrices
+        meaning: 'the Choi matrix [\Psi(E_{ij})] of a linear map \Psi, as C_\Psi'
+        concept: choi-matrix
       - scope: A14/05-ordered-groups-holder
         meaning: 'the smallest convex subgroup of an ordered abelian group that contains g > 0, as C_g'
       - scope: G14/13-chern-classes
@@ -1001,6 +1008,8 @@ symbols:
     concept: eigenspace
     volume: A1
     local:
+      - scope: A17/07-psd-matrices
+        meaning: 'the matrix with the entry 1 in the place (i, j) and zeros elsewhere, as E_{ij}'
       - scope: C23/05-stochastic-epidemics
         meaning: 'the mean for the start $I(0) = k$'
       - scope: G24/06-homothety-spiral
@@ -2769,6 +2778,9 @@ symbols:
     concept: composition
     volume: F1
     local:
+      - scope: A17/07-psd-matrices
+        meaning: 'the Schur product [a_{ij} b_{ij}] of two matrices of the same size, as A \circ B'
+        concept: schur-product
       - scope: A14/06-algebras-and-congruences
         meaning: 'the relational product of two relations, first the left one and then the right one'
       - scope: A14/08-malcev-conditions
@@ -3014,6 +3026,9 @@ symbols:
     meaning: 'the Peskun order: P dominates Q off the diagonal, as P \succeq Q'
     concept: peskun-order
     volume: C13
+    local:
+      - scope: A17
+        meaning: 'A - B is positive semidefinite, for Hermitian matrices A and B; A \succeq 0 says that A is positive semidefinite'
   - latex: '. \preceq .'
     meaning: a is below b in a partial order
     concept: partial-order
@@ -3035,6 +3050,9 @@ symbols:
         meaning: 'B - A is positive semidefinite, for symmetric matrices A and B'
       - scope: A17/02-weyl-inequalities
         meaning: 'B - A is positive semidefinite, for Hermitian matrices A and B'
+      - scope: A17/07-psd-matrices
+        meaning: 'B - A is positive semidefinite, for Hermitian matrices A and B'
+        concept: loewner-order
       - scope: D15/09-markov-chain-monte-carlo
         meaning: 'the order of the states of a monotone chain; for spins, $\sigma_v \le \tau_v$ at each site $v$, as $\sigma \preceq \tau$'
         concept: monotone-coupling
@@ -4410,6 +4428,8 @@ symbols:
     concept: graph-edge
     volume: D1
     local:
+      - scope: A17/07-psd-matrices
+        meaning: 'the image of the unit ball under M^{1/2} for a positive semidefinite matrix M, as E(M)'
       - meaning: the exponential series, the sum of x^n/n! over n
         scope: D1/07-generating-functions
       - meaning: the expected value of the random variable X, the sum of its values times their probabilities
@@ -8257,6 +8277,8 @@ symbols:
     concept: axiom-schema-of-replacement
     volume: F3
     local:
+      - scope: A17/07-psd-matrices
+        meaning: 'the principal submatrix of A with the rows and the columns in a set S, as A[S]'
       - scope: F14/04-hopf-algebras
         meaning: 'the monoid algebra K[M] or the group algebra K[G]'
       - scope: G14/08-base-change
@@ -14083,6 +14105,8 @@ symbols:
     concept: canonical-embedding-bidual
     volume: N7
     local:
+      - scope: A17/07-psd-matrices
+        meaning: 'the matrix with all entries 1'
       - scope: C17/03-subdifferentials
         meaning: 'the duality mapping of a normed space, J(x) = \lVert x \rVert \partial \lVert \cdot \rVert (x) in X^*'
         concept: duality-mapping
@@ -26544,6 +26568,9 @@ symbols:
     meaning: 'the defect (I - A^* A)^{1/2} of a contraction A, as D_A'
     concept: unitary-dilation
     volume: A17
+    local:
+      - scope: A17/07-psd-matrices
+        meaning: 'the diagonal matrix with the diagonal v, as D_v'
   # C23 Mathematical Biology, Chapter 2
   - latex: 'y'
     meaning: 'the size of a second species at time t, a real number'
@@ -26668,6 +26695,19 @@ symbols:
   - latex: '\lVert \sin\Theta \rVert_\Phi'
     meaning: 'the norm \lVert Q''P \rVert_\Phi for orthogonal projections P and Q of the same rank, a symmetric gauge function of the sines of the principal angles'
     concept: orthogonal-projection
+    volume: A17
+  # A17 Matrix Analysis, Chapter 7
+  - latex: '. \succ .'
+    meaning: 'A - B is positive definite, for Hermitian matrices A and B; A \succ 0 says that A is positive definite'
+    concept: positive-definite
+    volume: A17
+  - latex: 'A^{r}'
+    meaning: 'the power \sum_i \lambda_i^r u_i u_i^* of a positive semidefinite matrix A with the eigenvalues \lambda_i and orthonormal eigenvectors u_i, for a real r >= 0, and for every real r when A is positive definite'
+    concept: positive-semidefinite
+    volume: A17
+  - latex: '. \mathbin{\#} .'
+    meaning: 'the geometric mean A^{1/2}(A^{-1/2}BA^{-1/2})^{1/2}A^{1/2} of two positive definite matrices, as A \mathbin{\#} B'
+    concept: matrix-geometric-mean
     volume: A17
   # C21 Game Theory, Chapter 4
   - latex: '\operatorname{pred}'
