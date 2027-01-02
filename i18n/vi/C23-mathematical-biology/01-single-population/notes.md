@@ -20,7 +20,7 @@ Viết $y(s) = x(\tau s)/K - 1$ trong @eq:popu-hutchinson. Khi đó $y'(s) = -\a
 
 ## Đi tiếp đến đâu
 
-Chương 2 ghép hai quần thể với nhau, một loài săn mồi và con mồi của nó hoặc hai loài cạnh tranh, và đường pha trở thành mặt phẳng pha. Chương 3 cho quần thể một cấu trúc tuổi, nên cỡ quần thể trở thành một vectơ và tốc độ tăng trưởng trở thành giá trị riêng lớn nhất của một ma trận. Quá trình sinh tử của @sec:popu-birth-death trở lại trong các chương về dịch bệnh ngẫu nhiên. Ở đó sự khởi đầu của một đợt dịch là một quá trình phân nhánh, và khả năng nó tắt là một xác suất tuyệt chủng.
+Chương 2 ghép hai quần thể với nhau, một loài săn mồi và con mồi của nó hoặc hai loài cạnh tranh, và đường pha trở thành mặt phẳng pha. Chương 3 cho quần thể một cấu trúc tuổi, nên cỡ quần thể trở thành một vectơ và tốc độ tăng trưởng trở thành trị riêng lớn nhất của một ma trận. Quá trình sinh tử của @sec:popu-birth-death trở lại trong các chương về dịch bệnh ngẫu nhiên. Ở đó sự khởi đầu của một đợt dịch là một quá trình phân nhánh, và khả năng nó tắt là một xác suất tuyệt chủng.
 
 ## Đọc thêm
 

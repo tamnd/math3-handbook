@@ -1,0 +1,11 @@
+key: pearcy1966
+type: article
+authors: [Carl Pearcy]
+title: An elementary proof of the power inequality for the numerical radius
+journal: Michigan Mathematical Journal
+volume: 13
+year: 1966
+pages: 289-291
+doi: 10.1307/mmj/1031732779
+open: true
+note: Proves w(A^k) <= w(A)^k with roots of unity and the resolvent, the method of Section 1.7.

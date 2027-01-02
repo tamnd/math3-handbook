@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-alll-fix.py in Vietnamese.
+alt:
+  d15-alll-fix: "Một hàng gồm tám tên mệnh đề tuyển C1 đến C8, phía trên mỗi tên là bit mà Solve viết ở lượt của mệnh đề tuyển đó: 1 phía trên C1 và C5, và 0 phía trên các mệnh đề tuyển khác. Dưới C1 treo một chuỗi hai lần gọi, lần gọi 1 trên C1 và dưới nó là lần gọi 2 trên C2, được nối bằng một cạnh mang các bit 101. Dưới C5 treo lần gọi 3 trên C5 và dưới nó là lần gọi 4 trên C5, cạnh nối cũng mang các bit 101. Mỗi lần gọi có một số 0 nhỏ màu xám dưới nhãn của nó, đó là bit mà lần gọi viết khi trả về."

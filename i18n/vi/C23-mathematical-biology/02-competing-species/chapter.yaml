@@ -1,0 +1,9 @@
+title: "Cạnh tranh và săn mồi"
+budget: 40
+concepts: [lotka-volterra-competition, competitive-system, cooperative-system, competitive-exclusion, break-even-level, inner-equilibrium, functional-response, rosenzweig-macarthur-model, paradox-of-enrichment, may-leonard-system, heteroclinic-cycle]
+figures: [c23-lvco-four-cases, c23-lvco-velocity, c23-lvco-resources, c23-lvco-lyapunov, c23-lvco-enrichment, c23-lvco-cyclic, c23-lvco-times]
+sources: [gause1934, holling1959, rosenzweigmacarthur1963, rosenzweig1971, mayleonard1975, smale1976, goh1977, hirsch1982, cheng1981, hsuhubbellwaltman1978, armstrongmcgehee1980, hofbauersigmund1998, smithwaltman1995, murray2002, mathlib2026]
+source: content/C23-mathematical-biology/02-competing-species/chapter.yaml
+source_hash: "104ad35f"
+translator: agent
+reviewed_by: ""

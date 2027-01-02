@@ -1,0 +1,11 @@
+key: moser2009
+type: inproceedings
+authors: [Robin A. Moser]
+title: A constructive proof of the Lovász local lemma
+venue: Proceedings of the Forty-First Annual ACM Symposium on Theory of Computing (STOC '09)
+pages: 343-350
+year: 2009
+doi: 10.1145/1536414.1536462
+url: https://arxiv.org/abs/0810.4812
+open: true
+note: Gives a randomized algorithm that repairs violated clauses of a k-CNF formula one at a time, by a recursive procedure, and finds a satisfying assignment in expected polynomial time when each clause shares variables with at most 2^(k-5) others. The proof counts the possible logs of a long run. We read the arXiv version 0810.4812v2.

@@ -1,0 +1,9 @@
+key: veach1997
+type: thesis
+authors: [Eric Veach]
+title: Robust Monte Carlo methods for light transport simulation
+school: Stanford University
+year: 1997
+url: https://graphics.stanford.edu/papers/veach_thesis/
+open: true
+note: The PhD thesis. Chapter 9 treats multiple importance sampling, and Theorem 9.2 on p. 264 bounds the variance of the balance heuristic against every other weighting.

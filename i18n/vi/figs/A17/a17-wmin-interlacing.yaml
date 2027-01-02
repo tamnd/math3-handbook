@@ -1,0 +1,16 @@
+# The labels of figs/A17/a17-wmin-interlacing.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$-2$': '$-2$'
+'$-1$': '$-1$'
+'$0$': '$0$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$1.618$': '$1.618$'
+'$0.618$': '$0.618$'
+'$-0.618$': '$-0.618$'
+'$-1.618$': '$-1.618$'
+'$\sqrt{2}$': '$\sqrt{2}$'
+'$-\sqrt{2}$': '$-\sqrt{2}$'
+'$P_4$': '$P_4$'
+'$P_3$': '$P_3$'
+alt:
+  a17-wmin-interlacing: "Hai hàng điểm trên một trục số từ -2 đến 2. Hàng trên, P 4, có các chấm tại khoảng 1.62, 0.62, -0.62 và -1.62. Hàng dưới, P 3, có các chấm tại 1.41, 0 và -1.41. Ba dải tô nền chạy giữa các chấm liền nhau của hàng trên, và mỗi dải chứa đúng một chấm của hàng dưới."

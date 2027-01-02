@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:mlc-malcev
 
-1. Only for the varieties that satisfy $x \approx y$, whose members have at most one element. Indeed $p = x$ gives $p(x, x, y) = x$, and this must be $y$.
+1. Only for the varieties that satisfy $x \approx y$, whose members have at most one element. Indeed $p = x$ gives $p(x, x, y) = x$, and this must be $y$. Conversely, in such a variety $x$ is a Mal'cev term, since $x \approx y$ there.
 2. $d = a - b + c = 7$. Indeed $7 - 1 = 6$ and $11 - 7 = 4$.
 :::
 
@@ -57,23 +57,21 @@ If $a - b \in I$ and $b - c \in J$, then $a - c = (a - b) + (b - c) \in I + J$. 
 :::
 
 ::: solution exr:mlc-unary
-Let $\theta \in \operatorname{Con} A$. Applying $s$ again and again gives $a + k \mathrel{\theta} b + k$ for all $k$ when $a \mathrel{\theta} b$. So $a \mathrel{\theta} b$ exactly when $a - b \mathrel{\theta} 0$. Let $H = 0/\theta$. If $a, b \in H$, then $a + b \mathrel{\theta} 0 + b = b \mathrel{\theta} 0$, and $0 = a - a \mathrel{\theta} -a$. So $H$ is a subgroup, and $\theta$ is the congruence of the group $\mathbb{Z}/n$ with class $H$ at $0$ (@exr:alc-group-class). Conversely, each group congruence respects $a \mapsto a + 1$. So $\operatorname{Con} A$ is the congruence lattice of the group $\mathbb{Z}/n$, whose members permute by @ex:mlc-groups-rings.
+Let $\theta \in \operatorname{Con} A$. Applying $\lambda$ again and again gives $a + k \mathrel{\theta} b + k$ for all $k$ when $a \mathrel{\theta} b$. So $a \mathrel{\theta} b$ exactly when $a - b \mathrel{\theta} 0$. Let $H$ be the $\theta$-class of $0$. If $a, b \in H$, then $a + b \mathrel{\theta} 0 + b = b \mathrel{\theta} 0$, and $0 = a - a \mathrel{\theta} -a$. So $H$ is a subgroup, and $\theta$ is the congruence of the group $\mathbb{Z}/n$ with class $H$ at $0$ (@exr:alc-group-class). Conversely, each group congruence respects $a \mapsto a + 1$. So $\operatorname{Con} A$ is the congruence lattice of the group $\mathbb{Z}/n$, whose members permute by @ex:mlc-groups-rings.
 
-A term in $x, y, z$ is a variable with $s$ applied $k$ times, by induction on terms. Suppose that $p^A$ were a Mal'cev operation. If $p^A = s^k(x)$, then $p^A(0, 0, y) = k$ for all $y$, but it must be $y$. If $p^A$ is $s^k(y)$ or $s^k(z)$, then $p^A(x, 0, 0) = k$ for all $x$, but it must be $x$. Since $n \geq 2$, both fail. A Mal'cev term of $\mathsf{V}(A)$ would give a Mal'cev term operation of $A$, so $\mathsf{V}(A)$ is not congruence permutable by @thm:mlc-malcev.
+A term in $x, y, z$ is a variable with $\lambda$ applied $k$ times, by induction on terms. Suppose that $p^A$ were a Mal'cev operation. If $p^A = \lambda^k(x)$, then $p^A(0, 0, y) = k$ for all $y$, but it must be $y$. If $p^A$ is $\lambda^k(y)$ or $\lambda^k(z)$, then $p^A(x, 0, 0) = k$ for all $x$, but it must be $x$. Since $n \geq 2$, both fail. A Mal'cev term of $\mathsf{V}(A)$ would give a Mal'cev term operation of $A$, so $\mathsf{V}(A)$ is not congruence permutable by @thm:mlc-malcev.
 :::
 
 ::: solution exr:mlc-n5
 Let $\theta \subseteq \varphi$. As in @chk:mlc-permuting (1), $\theta \circ \varphi = \varphi = \varphi \circ \theta$.
 
-By @ex:alc-n5-congruences, $\operatorname{Con} N_5 = \{\Delta, \alpha, \beta, \gamma, \nabla\}$ with $\alpha \subseteq \beta$ and $\alpha \subseteq \gamma$. Only $\beta$ and $\gamma$ are not comparable. Each class of $\beta$ meets each class of $\gamma$: $\{0, a, b\}$ meets $\{0, c\}$ in $0$ and $\{a, b, 1\}$ in $a$, and $\{c, 1\}$ meets them in $c$ and in $1$. So for all $u, w$ there is $v$ with $u \mathrel{\beta} v \mathrel{\gamma} w$, and also $v'$ with $u \mathrel{\gamma} v' \mathrel{\beta} w$. Hence $\beta \circ \gamma = \nabla = \gamma \circ \beta$.
+By @ex:alc-n5-congruences, $\operatorname{Con} N_5 = \{\Delta, \alpha, \beta, \gamma, \nabla\}$ with $\alpha \subseteq \beta$ and $\alpha \subseteq \gamma$. Only $\beta$ and $\gamma$ are not comparable. Each class of $\beta$ meets each class of $\gamma$. The class $\{0, a, b\}$ meets $\{0, c\}$ in $0$ and $\{a, b, 1\}$ in $\{a, b\}$, and $\{c, 1\}$ meets them in $c$ and in $1$. So for all $u, w$ there is $v$ with $u \mathrel{\beta} v \mathrel{\gamma} w$, and also $v'$ with $u \mathrel{\gamma} v' \mathrel{\beta} w$. Hence $\beta \circ \gamma = \nabla = \gamma \circ \beta$.
 
 The sublattice $\{0, a, 1\}$ is a chain with three elements, and its congruences do not all permute (@ex:mlc-chain-three). It lies in $\mathsf{S}(N_5) \subseteq \mathsf{V}(N_5)$.
 :::
 
 ::: solution exr:mlc-partitions
-The equivalence relations on $\{1, 2, 3\}$ are $\Delta$, $\nabla$, and the three relations $\alpha_1 = \{1, 2\}\{3\}$, $\alpha_2 = \{1, 3\}\{2\}$ and $\alpha_3 = \{2, 3\}\{1\}$. Each two of the $\alpha_i$ meet in $\Delta$, and their join is $\nabla$, since it joins all three points. So the lattice is $M_3$, which is modular by @sec:mdi-modular-law.
-
-Now $2 \mathrel{\alpha_1} 1 \mathrel{\alpha_2} 3$, so $(2, 3) \in \alpha_1 \circ \alpha_2$. A path $2 \mathrel{\alpha_2} v \mathrel{\alpha_1} 3$ needs $v = 2$, since $\{2\}$ is a class of $\alpha_2$. But $(2, 3) \notin \alpha_1$. For an algebra with no operations, each equivalence relation is a congruence. So the set $\{1, 2, 3\}$ is a member of the variety of sets that is not congruence permutable.
+Let $\alpha_1 = \{1, 2\}\{3\}$ and $\alpha_2 = \{1, 3\}\{2\}$. Then $2 \mathrel{\alpha_1} 1 \mathrel{\alpha_2} 3$, so $(2, 3) \in \alpha_1 \circ \alpha_2$. A path $2 \mathrel{\alpha_2} v \mathrel{\alpha_1} 3$ needs $v = 2$, since $\{2\}$ is a class of $\alpha_2$. But $(2, 3) \notin \alpha_1$. For an algebra with no operations, each equivalence relation is a congruence. So the set $\{1, 2, 3\}$ is a member of the variety of sets that is not congruence permutable.
 :::
 
 ::: solution exr:mlc-semilattice
@@ -83,7 +81,7 @@ Suppose that the semilattices were $n$-permutable. Take terms $p_0, \dots, p_n$ 
 :::
 
 ::: solution exr:mlc-finite-quasigroup
-For $a \in Q$ let $L_a(y) = a \cdot y$. The laws $a \backslash (a \cdot y) = y$ and $a \cdot (a \backslash y) = y$ show that $L_a$ is a permutation of $Q$, with inverse $y \mapsto a \backslash y$. The permutations of $Q$ form a group of order $n!$, so $L_a^{n!}$ is the identity by Lagrange's theorem. So $a \backslash b = L_a^{-1}(b) = L_a^{n! - 1}(b)$. In the same way $R_a(y) = y \cdot a$ has the inverse $y \mapsto y / a$, so $b / a = (\cdots ((b \cdot a) \cdot a) \cdots ) \cdot a$, with $n! - 1$ copies of $a$.
+For $a \in Q$ let $L_a(y) = a \cdot y$. The laws $a \backslash (a \cdot y) = y$ and $a \cdot (a \backslash y) = y$ show that $L_a$ is a permutation of $Q$, with inverse $y \mapsto a \backslash y$. The permutations of $Q$ form a group of order $N!$, so $L_a^{N!}$ is the identity by Lagrange's theorem. So $a \backslash b = L_a^{-1}(b) = L_a^{N! - 1}(b)$. In the same way $R_a(y) = y \cdot a$ has the inverse $y \mapsto y / a$, so $b / a = (\cdots ((b \cdot a) \cdot a) \cdots ) \cdot a$, with $N! - 1$ copies of $a$.
 
 Put these terms for $\backslash$ and $/$ into the term $p$ of @prop:mlc-quasigroup. By induction on terms, the result is a term $q$ whose only operation symbol is $\cdot$, with $q^{(Q, \cdot)} = p^Q$. This is a Mal'cev operation. Freese and McKenzie give this exercise [@freesemckenzie1987, Exercise 1, p. 19].
 :::
@@ -128,7 +126,7 @@ By @ex:mlc-implication, the four sides are $p_1(x, y, y) = x$, $p_1(x, x, y) = p
 
 So $x \approx p_1(x, y, y)$, $p_1(x, x, y) \approx p_2(x, y, y)$ and $p_2(x, x, y) \approx y$ hold.
 
-In $(\mathbf{2}_\to)^2$, we have $e_1 \to e_2 = e_2$, $e_2 \to e_1 = e_1$, $e_i \to e_i = 1$, $v \to 1 = 1$ and $1 \to v = v$. So $B = \{e_1, e_2, 1\}$ is a subuniverse. Let $\theta$ and $\varphi$ be the kernels of the two projections, restricted to $B$. Their classes are $\{e_1, 1\}, \{e_2\}$ and $\{e_2, 1\}, \{e_1\}$. Then $e_1 \mathrel{\theta} 1 \mathrel{\varphi} e_2$. A path $e_1 \mathrel{\varphi} v \mathrel{\theta} e_2$ needs $v = e_1$, but $(e_1, e_2) \notin \theta$. So $B \in \mathsf{V}(\mathbf{2}_\to)$ is not congruence permutable, while $\mathsf{V}(\mathbf{2}_\to)$ is $3$-permutable by @thm:mlc-hagemann-mitschke.
+In $(\mathbf{2}_\to)^2$, we have $a_1 \to a_2 = a_2$, $a_2 \to a_1 = a_1$, $a_i \to a_i = a_3$, $v \to a_3 = a_3$ and $a_3 \to v = v$. So $B = \{a_1, a_2, a_3\}$ is a subuniverse. Let $\theta$ and $\varphi$ be the kernels of the two projections, restricted to $B$. Their classes are $\{a_1, a_3\}, \{a_2\}$ and $\{a_2, a_3\}, \{a_1\}$. Then $a_1 \mathrel{\theta} a_3 \mathrel{\varphi} a_2$. A path $a_1 \mathrel{\varphi} v \mathrel{\theta} a_2$ needs $v = a_1$, but $(a_1, a_2) \notin \theta$. So $B \in \mathsf{V}(\mathbf{2}_\to)$ is not congruence permutable, while $\mathsf{V}(\mathbf{2}_\to)$ is $3$-permutable by @thm:mlc-hagemann-mitschke.
 :::
 
 ::: solution exr:mlc-reflexive

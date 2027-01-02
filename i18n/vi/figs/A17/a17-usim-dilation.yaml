@@ -1,0 +1,12 @@
+# The labels of figs/A17/a17-usim-dilation.py in Vietnamese.
+'$A$': '$A$'
+'$D_{A^*}$': '$D_{A^*}$'
+'$D_A$': '$D_A$'
+'$-A^*$': '$-A^*$'
+'$e_1$': '$e_1$'
+'$Ue_1$': '$Ue_1$'
+'$\tfrac35$': '$\tfrac35$'
+'(a)~the matrix $U$ of size $2n$': '(a)~ma trận $U$ cỡ $2n$'
+'(b)~$A = \tfrac35$: $U$ is a reflection': '(b)~$A = \tfrac35$: $U$ là một phép phản xạ'
+alt:
+  a17-usim-dilation: "Bên trái: một hình vuông chia thành bốn khối, ghi A, D chỉ số dưới A sao, D chỉ số dưới A và trừ A sao; khối trên bên trái A được tô bóng. Bên phải: đường tròn đơn vị với các vectơ e 1 và U e 1 = (3/5, 4/5), đường thẳng gương nằm giữa chúng, và một đoạn nét đứt thả từ U e 1 xuống điểm 3/5 trên trục ngang."

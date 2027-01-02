@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Mal'cev proved his theorem in 1954 [@malcev1954]. Hagemann and Mitschke found the terms for $n$-permutable varieties in 1973 [@hagemannmitschke1973], and Mitschke treated implication algebras in 1971 [@mitschke1971]. Day found his terms in 1969 [@day1969]. Gumm found the shifting lemma and named it [@freesemckenzie1987, p. 18]. His memoir of 1983 develops geometric methods for congruence modular algebras [@gumm1983]. Herrmann proved that abelian algebras in congruence modular varieties are affine in 1979 [@freesemckenzie1987, p. 42]. The sections name the books through which this book cites these papers.
+Mal'cev proved his theorem in 1954 [@malcev1954]. Hagemann and Mitschke found the terms for $n$-permutable varieties in 1973 [@hagemannmitschke1973], and Mitschke treated implication algebras in 1971 [@mitschke1971]. Day found his terms in 1969 [@day1969]. Gumm found the shifting lemma and named it [@freesemckenzie1987, p. 18]. His memoir of 1983 develops geometric methods for congruence modular algebras [@gumm1983]. Herrmann proved that abelian algebras in congruence modular varieties are affine in 1979 [@herrmann1979; @freesemckenzie1987, p. 42]. This book did not open the papers of Mal'cev, Hagemann and Mitschke, Mitschke, and Herrmann. It did not open the memoirs of Gumm and of García and Taylor either. It cites all of them through the books and surveys that the sections name.
 
 ## Where it goes
 

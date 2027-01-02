@@ -1,0 +1,5 @@
+title: "Nash equilibrium by fixed points: Brouwer, Kakutani and Sperner"
+budget: 28
+concepts: [nash-map, sperner-labeling, kuhn-cell, fully-labeled-cell, nash-existence-theorem, symmetric-game, correspondence, closed-graph-correspondence, upper-hemicontinuous, lower-hemicontinuous, best-response-correspondence, berge-maximum-theorem, kakutani-fixed-point-theorem, concave-game, approximate-fixed-point]
+figures: [c21-nfix-opening, c21-nfix-partial-sums, c21-nfix-kuhn-cells, c21-nfix-sperner-doors, c21-nfix-projection, c21-nfix-hemicontinuity, c21-nfix-kakutani, c21-nfix-hex]
+sources: [nash1950, nash1951, brouwer1911, sperner1928a, knaster1929, kakutani1941a, cellina1969, debreu1952, fan1952, glicksberg1952, scarf1967, kuhn1968, hirschpapadimitriouvavasis1989, chenteng2007, gale1979]

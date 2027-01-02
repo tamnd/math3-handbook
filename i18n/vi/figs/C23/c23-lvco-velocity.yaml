@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-lvco-velocity.py in Vietnamese.
+alt:
+  c23-lvco-velocity: "Trục v1 theo chiều ngang từ 0 tới 0.08 và trục v2 theo chiều dọc từ -0.04 tới 0.05. Một đường cong bắt đầu tại điểm (0.045, 0.045) trong góc phần tư thứ nhất, đi sang phải và xuống dưới, cắt trục v1 một lần gần v1 = 0.06, xuống tới khoảng v2 = -0.034, rồi trở về gốc tọa độ từ phía dưới, và nằm trong góc phần tư thứ tư."

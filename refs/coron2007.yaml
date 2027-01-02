@@ -1,0 +1,11 @@
+key: coron2007
+type: book
+authors: [Jean-Michel Coron]
+title: Control and Nonlinearity
+publisher: American Mathematical Society
+series: Mathematical Surveys and Monographs 136
+year: 2007
+isbn: 978-0-8218-4918-7
+doi: 10.1090/surv/136
+open: false
+note: Crossref gives 2009 as the date of the electronic record. Chapter 1 treats finite-dimensional linear control systems, Chapter 3 the controllability of nonlinear systems in finite dimension, and Chapters 11 and 12 stabilization and feedback design.

@@ -1,0 +1,5 @@
+# The labels of figs/C24/c24-fbck-broom.py in Vietnamese.
+alt:
+  c24-fbck-broom: "Các trục, với thời gian t từ 0 tới 2.6 giây theo chiều ngang và góc theo chiều dọc trên một thang lôgarit từ 0.001 tới 1 radian. Hai đường cong bắt đầu nằm ngang tại 0.001 rồi đi lên dọc theo các đường gần như thẳng. Đường dốc là cây bút chì, đạt tới 1 radian tại 0.94 giây; đường kia là cây chổi, đạt tới 1 radian tại 2.43 giây."
+'pencil': 'bút chì'
+'broom': 'cây chổi'

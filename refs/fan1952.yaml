@@ -1,0 +1,13 @@
+key: fan1952
+type: article
+authors: [Ky Fan]
+title: Fixed-point and minimax theorems in locally convex topological linear spaces
+journal: Proceedings of the National Academy of Sciences
+volume: 38
+number: 2
+year: 1952
+pages: 121-126
+doi: 10.1073/pnas.38.2.121
+open: true
+url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1063516/
+note: Recalls Kakutani's fixed point theorem for upper semicontinuous maps of a compact convex set of a Euclidean space to nonempty closed convex subsets, with semicontinuity defined by sequences, and proves in Theorem 1 a common generalization of the theorems of Kakutani and Tychonoff for compact convex sets of locally convex spaces. Theorems 2 and 3 apply it to minimax theorems. Opened in full at PubMed Central.

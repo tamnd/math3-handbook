@@ -1,0 +1,10 @@
+key: specht1940
+type: article
+authors: [Wilhelm Specht]
+title: Zur Theorie der Matrizen. II
+journal: Jahresbericht der Deutschen Mathematiker-Vereinigung
+volume: 50
+year: 1940
+pages: 19-23
+open: false
+note: In German. Shows that two complex matrices are unitarily similar if and only if the traces of all words in the matrix and its adjoint agree. zbMATH 66.0043.01.

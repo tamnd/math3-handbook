@@ -1,0 +1,13 @@
+key: guojerrumliu2019
+type: article
+authors: [Heng Guo, Mark Jerrum, Jingcheng Liu]
+title: Uniform sampling through the Lovász local lemma
+journal: Journal of the ACM
+volume: 66
+number: 3
+year: 2019
+pages: 1-31
+doi: 10.1145/3310131
+url: https://arxiv.org/abs/1611.01647
+open: true
+note: Introduces partial rejection sampling. On extremal instances it resamples the variables of all occurring bad events, and its output has the product law conditioned on no bad event; the mean number of resampled events is a ratio of values of the independence polynomial. It treats sink-free orientations, rooted spanning trees and independent sets. The STOC version is of 2017. We read the arXiv version 1611.01647v4.

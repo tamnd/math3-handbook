@@ -1,0 +1,14 @@
+# The labels of figs/A17/a17-majz-opening.py in Vietnamese.
+'$k$': '$k$'
+'$S_k$': '$S_k$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$4$': '$4$'
+'$8$': '$8$'
+'$12$': '$12$'
+'$y = (7, 3, 2, 0)$': '$y = (7, 3, 2, 0)$'
+'$x = (4, 4, 2, 2)$': '$x = (4, 4, 2, 2)$'
+'$(3, 3, 3, 3)$': '$(3, 3, 3, 3)$'
+alt:
+  a17-majz-opening: "Đồ thị của các tổng riêng S_k theo k, với k từ 0 đến 4. Đường gấp khúc của y = (7, 3, 2, 0) đi lên nhanh qua các độ cao 0, 7, 10, 12 và 12. Đường gấp khúc của x = (4, 4, 2, 2) đi qua 0, 4, 8, 10 và 12 và nằm bên dưới đường thứ nhất. Một đường thẳng nét đứt qua 0, 3, 6, 9 và 12, ứng với danh sách đều, nằm bên dưới cả hai. Cả ba đường đều bắt đầu tại gốc tọa độ và kết thúc tại điểm (4, 12). Một chú thích ở góc trên bên trái gọi tên ba đường gấp khúc."

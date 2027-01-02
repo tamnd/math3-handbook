@@ -1,0 +1,9 @@
+title: "Không gian xạ ảnh và định lý Veblen-Young"
+budget: 30
+concepts: [synthetic-projective-space, veblen-young-axiom, projective-subspace-lattice, central-collineation-space, veblen-young-theorem, spread-of-subspaces]
+figures: [g25-vebl-tent, g25-vebl-fifteen, g25-vebl-axiom, g25-vebl-join, g25-vebl-central, g25-vebl-spread]
+sources: [kirkman1850, biggs1981, veblenyoung1908, conwell1910, green2025, artin1957, beutelspacherrosenbaum1998, cameronpps, mathlib2026]
+source: content/G25-incidence-geometry-and-buildings/03-projective-space-axioms/chapter.yaml
+source_hash: "8e5f8864"
+translator: agent
+reviewed_by: ""

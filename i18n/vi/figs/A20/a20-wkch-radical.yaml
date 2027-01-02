@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-wkch-radical.py in Vietnamese.
+alt:
+  a20-wkch-radical: "Một lưới các bậc (a, b) với a và b từ 0 đến 7. Các chấm rỗng đánh dấu các bậc mà tại đó đại số Lie tự do khác 0 và căn bằng 0. Các chấm đặc đánh dấu các bậc mà tại đó căn khác 0. Hai chấm đặc thấp nhất là (4, 1) và (1, 4), các bậc của các phần tử Serre. Một đường cong qua (1, 0), (4, 1) và ảnh đối xứng của nó qua (0, 1), (1, 4) là tập hợp các điểm mà tại đó bình phương độ dài bằng 2(rho | beta)."

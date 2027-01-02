@@ -1,0 +1,13 @@
+key: moitra2019
+type: article
+authors: [Ankur Moitra]
+title: Approximate counting, the Lovász local lemma, and inference in graphical models
+journal: Journal of the ACM
+volume: 66
+number: 2
+year: 2019
+pages: 1-25
+doi: 10.1145/3268930
+url: https://arxiv.org/abs/1610.04317
+open: true
+note: Gives a deterministic algorithm that counts the satisfying assignments of a bounded-degree k-CNF formula approximately, and a sampler, when k is large compared with the logarithm of the degree. The proof marks variables and solves a linear program. We read the arXiv version 1610.04317v2.

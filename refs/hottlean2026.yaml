@@ -1,0 +1,10 @@
+key: hottlean2026
+type: software
+authors: [The HoTTLean developers]
+last_names: [The HoTTLean developers]
+title: "HoTTLean: a formalization of the semantics of homotopy type theory in Lean 4"
+commit: 8a89f6d102155053debdf70b0df184033cd9e184
+year: 2026
+url: https://github.com/sinhp/HoTTLean
+open: true
+note: Looked at on 30 December 2026. It defines the syntax of a type theory with Π-types, Σ-types and identity types, and interprets it in groupoids. Its authors call it work in progress.

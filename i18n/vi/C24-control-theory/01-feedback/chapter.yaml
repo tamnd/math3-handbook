@@ -1,0 +1,9 @@
+title: "Phản hồi và bài toán điều khiển"
+budget: 30
+concepts: [control-system, admissible-control, caratheodory-solution, endpoint-map, linearized-control-system, sampled-data-system, open-loop-control, state-feedback, closed-loop-system, integral-control, hurwitz-polynomial, hurwitz-matrix, routh-hurwitz-criterion]
+figures: [c24-fbck-broom, c24-fbck-needle, c24-fbck-loop, c24-fbck-integral, c24-fbck-roots, c24-fbck-bounded]
+sources: [sontag1998, astrommurray2008, coron2007, liberzon2012, bechhoefer2021, maxwell1868, hurwitz1895, nyquist1932]
+source: content/C24-control-theory/01-feedback/chapter.yaml
+source_hash: "5f258f9f"
+translator: agent
+reviewed_by: ""

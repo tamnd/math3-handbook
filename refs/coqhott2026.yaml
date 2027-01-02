@@ -1,0 +1,10 @@
+key: coqhott2026
+type: software
+authors: [The HoTT library developers]
+last_names: [The HoTT library developers]
+title: "Coq-HoTT: a library for homotopy type theory in Rocq"
+commit: c5512b170d9f03f8fe994b5b33e9c2d8641edf15
+year: 2026
+url: https://github.com/HoTT/Coq-HoTT
+open: true
+note: Looked at on 30 December 2026. It contains univalence, higher inductive types and much synthetic homotopy theory.

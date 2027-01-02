@@ -1,0 +1,14 @@
+# The labels of figs/F11/f11-hlea-status.py in Vietnamese.
+'chapter': 'chương'
+'statement': 'phát biểu'
+'in Lean': 'trong Lean'
+'$\alpha \bullet \beta = \beta \bullet \alpha$ on $\Omega^2(A, a)$': '$\alpha \bullet \beta = \beta \bullet \alpha$ trên $\Omega^2(A, a)$'
+'a type with decidable equality is a set': 'một kiểu có đẳng thức quyết định được là một tập hợp'
+'$\sigma : X \to \Omega \Sigma X$ is $2n$-connected': '$\sigma : X \to \Omega \Sigma X$ là $2n$-liên thông'
+'$f$ is an equivalence when its fibers are contractible': '$f$ là một tương đương khi các thớ của nó co rút được'
+'false': 'sai'
+'trivial': 'tầm thường'
+'useful': 'hữu ích'
+'$\mathrm{loop} \neq \mathrm{ref\mkern1mu l}$': '$\mathrm{loop} \neq \mathrm{ref\mkern1mu l}$'
+alt:
+  f11-hlea-status: "Một bảng với các cột chương, phát biểu và trong Lean. Sai: tính đơn trị của Chương 4, hai phần tử trong 2 = 2 của Chương 4, loop không phải là refl của Chương 6, các vòng của đường tròn là các số nguyên của Chương 8, đẳng thức của các nhóm là đẳng cấu của Chương 11. Tầm thường: Eckmann-Hilton của Chương 2, một kiểu có đẳng thức quyết định được là một tập hợp của Chương 5, sigma là 2n-liên thông của Chương 10. Hữu ích: tính ngoại diên của hàm của Chương 4, các tương đương qua các thớ co rút được của Chương 3."

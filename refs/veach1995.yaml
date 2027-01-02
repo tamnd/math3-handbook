@@ -1,0 +1,11 @@
+key: veach1995
+type: inproceedings
+authors: [Eric Veach, Leonidas J. Guibas]
+title: Optimally combining sampling techniques for Monte Carlo rendering
+booktitle: "SIGGRAPH '95: Proceedings of the 22nd Annual Conference on Computer Graphics and Interactive Techniques"
+publisher: ACM
+year: 1995
+pages: 419-428
+doi: 10.1145/218380.218498
+open: false
+note: Introduces multiple importance sampling and the balance heuristic for the rendering of images.

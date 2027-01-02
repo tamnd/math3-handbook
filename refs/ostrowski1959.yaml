@@ -1,0 +1,12 @@
+key: ostrowski1959
+type: article
+authors: [Alexander M. Ostrowski]
+title: A quantitative formulation of Sylvester's law of inertia
+journal: Proceedings of the National Academy of Sciences
+volume: 45
+number: 5
+year: 1959
+pages: 740-744
+doi: 10.1073/pnas.45.5.740
+open: false
+note: Shows that each eigenvalue of S^*AS is the eigenvalue of A with the same index times a factor between the smallest and the largest eigenvalue of S^*S.

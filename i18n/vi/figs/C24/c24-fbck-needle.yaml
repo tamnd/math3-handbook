@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-fbck-needle.py in Vietnamese.
+alt:
+  c24-fbck-needle: "Hai khung đặt cạnh nhau, cả hai có thời gian t từ 0 tới 3 theo chiều ngang. Trái: điều khiển u_eps, một hình chữ nhật cao 1 trên khoảng từ 0.7 tới 1, và điều khiển u_bar, bằng 0 và nằm trên trục thời gian. Phải: hai đường cong tắt dần xuất phát từ độ cao 1. Đường cong x_bar là e^{-t}. Đường cong x_eps trùng với nó tới t = 0.7, đi lên cao hơn nó trên khoảng ngắn, rồi tắt dần ở một khoảng cách nhỏ phía trên nó cho tới t = 3."

@@ -297,7 +297,7 @@ level: graduate
 prereqs: [A9, A10, G7, F14]
 pages: 450
 msc: [20G, 14L]
-status: planned
+status: writing
 ```
 
 **Why read it.** Matrix groups such as $\mathrm{GL}_n$, $\mathrm{SL}_n$ and the orthogonal and symplectic groups are defined by polynomial equations, so they make sense over any field, finite or p-adic. This volume classifies the reductive ones by root data. It is the setting of the Langlands program and of the finite groups of Lie type.

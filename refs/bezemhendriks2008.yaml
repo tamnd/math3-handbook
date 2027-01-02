@@ -1,0 +1,12 @@
+key: bezemhendriks2008
+type: article
+authors: [Marc Bezem, Dimitri Hendriks]
+title: On the mechanization of the proof of Hessenberg's theorem in coherent logic
+journal: Journal of Automated Reasoning
+volume: 40
+number: 1
+year: 2008
+pages: 61-85
+doi: 10.1007/s10817-007-9086-x
+open: true
+note: Checks by computer that the theorem of Pappus implies the theorem of Desargues in a projective plane, and tells the history of the special cases.

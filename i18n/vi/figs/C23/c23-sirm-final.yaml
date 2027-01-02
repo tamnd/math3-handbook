@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-sirm-final.py in Vietnamese.
+alt:
+  c23-sirm-final: "R0 từ 0 đến 5 theo chiều ngang, quy mô cuối cùng từ 0 đến 1 theo chiều dọc. Đường cong liền bằng 0 cho đến R0 = 1, rồi tăng dốc đến 0.80 tại R0 = 2 và đến 0.99 tại R0 = 5. Đường cong nét đứt 1 - 1/R0 bắt đầu tại 0 ở R0 = 1 và tăng chậm hơn đến 0.8 tại R0 = 5. Khoảng cách giữa hai đường lớn nhất gần R0 = 2."

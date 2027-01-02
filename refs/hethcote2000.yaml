@@ -1,0 +1,12 @@
+key: hethcote2000
+type: article
+authors: [Herbert W. Hethcote]
+title: The Mathematics of Infectious Diseases
+journal: SIAM Review
+volume: 42
+number: 4
+year: 2000
+pages: 599-653
+doi: 10.1137/S0036144500371907
+open: false
+note: A survey of the SIR and SEIR models and their thresholds, with and without births and deaths, with estimates of basic reproduction numbers for some diseases.

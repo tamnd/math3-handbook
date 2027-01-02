@@ -1,0 +1,8 @@
+key: liuetal2026
+type: preprint
+authors: [Hongyang Liu, Chunyang Wang, Yitong Yin, Yiyao Zhang, Can Zhou]
+title: A counting and sampling Lovász local lemma
+year: 2026
+arxiv: "2608.08616"
+open: true
+note: First version of 9 August 2026, third version of 8 October 2026. Claims algorithms for approximate counting and exact sampling of the solutions of constraint satisfaction problems under 4ep(D + 1)^2 <= 1, where p is the largest probability of a violated constraint and D the largest degree of the dependency graph, and claims that the condition is tight up to constant factors unless NP = RP. The arXiv page named no journal on 29 December 2026. Not refereed.

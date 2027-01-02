@@ -1,0 +1,12 @@
+# The labels of figs/A17/a17-majz-hall.py in Vietnamese.
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$4$': '$4$'
+'$a$': '$a$'
+'$b$': '$b$'
+'$c$': '$c$'
+'$d$': '$d$'
+'$S = \{1, 2\}$': '$S = \{1, 2\}$'
+alt:
+  a17-majz-hall: "Bốn chấm ở hàng trên, ghi từ 1 đến 4, và bốn chấm ở hàng dưới, ghi từ a đến d. Các đường nối 1 với a và b, 2 với a, 3 với b, c và d, và 4 với c. Các đường từ 1 tới b, từ 2 tới a, từ 3 tới d và từ 4 tới c được vẽ đậm. Một dải màu nhạt ghi S = {1, 2} phủ phần bên trái, với các chấm 1, 2, a và b."

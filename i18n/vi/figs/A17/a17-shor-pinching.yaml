@@ -1,0 +1,10 @@
+# The labels of figs/A17/a17-shor-pinching.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$0$': '$0$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$-1$': '$-1$'
+'$A$': '$A$'
+'$WAW^*$': '$WAW^*$'
+'$\mathcal{C}(A) = \tfrac12 (A + WAW^*)$': '$\mathcal{C}(A) = \tfrac12 (A + WAW^*)$'
+alt:
+  a17-shor-pinching: "Ba ma trận 4 nhân 4 đặt cạnh nhau, có nhãn A, W A W* và C(A) = (A + W A W*)/2. Trong mỗi ma trận, hai khối 2 nhân 2 trên đường chéo được tô bóng và chứa các phần tử 2, 1, 1, 2. Bên ngoài các khối này, A có các phần tử 1 và 0, W A W* có các phần tử -1 và 0, và C(A) chỉ có các số 0."

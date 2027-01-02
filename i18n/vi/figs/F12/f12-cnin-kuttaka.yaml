@@ -1,0 +1,22 @@
+# The labels of figs/F12/f12-cnin-kuttaka.py in Vietnamese.
+'reciprocal division': 'phép chia qua lại'
+'chain': 'xích'
+'$29 = 3 \cdot 8 + 5$': '$29 = 3 \cdot 8 + 5$'
+'$8 = 1 \cdot 5 + 3$': '$8 = 1 \cdot 5 + 3$'
+'$5 = 1 \cdot 3 + 2$': '$5 = 1 \cdot 3 + 2$'
+'$3 = 1 \cdot 2 + 1$': '$3 = 1 \cdot 2 + 1$'
+'$1 \cdot 6 - 2 \cdot 1 = 4$': '$1 \cdot 6 - 2 \cdot 1 = 4$'
+'$3$': '$3$'
+'$73$': '$73$'
+'$1$': '$1$'
+'$20$': '$20$'
+'$13$': '$13$'
+'$7$': '$7$'
+'$6$': '$6$'
+'$73 = 3 \cdot 20 + 13$': '$73 = 3 \cdot 20 + 13$'
+'$20 = 1 \cdot 13 + 7$': '$20 = 1 \cdot 13 + 7$'
+'$13 = 1 \cdot 7 + 6$': '$13 = 1 \cdot 7 + 6$'
+'$7 = 1 \cdot 6 + 1$': '$7 = 1 \cdot 6 + 1$'
+'$73 = 2 \cdot 29 + 15$': '$73 = 2 \cdot 29 + 15$'
+alt:
+  f12-cnin-kuttaka: "Hai bảng đặt cạnh nhau. Bên trái, dưới tiêu đề phép chia qua lại, bốn dòng ghi 29 = 3 nhân 8 cộng 5, 8 = 1 nhân 5 cộng 3, 5 = 1 nhân 3 cộng 2, và 3 = 1 nhân 2 cộng 1. Dưới chúng là dòng 1 nhân 6 trừ 2 nhân 1 = 4, cho số giả định 6. Bên phải, dưới tiêu đề xích, một cột chứa 3, 1, 1, 1, 6, 1 và một cột thứ hai chứa 73, 20, 13, 7, 6, 1. Cạnh bốn số đầu của cột thứ hai là các quy tắc 73 = 3 nhân 20 cộng 13, 20 = 1 nhân 13 cộng 7, 13 = 1 nhân 7 cộng 6, và 7 = 1 nhân 6 cộng 1. Một mũi tên chỉ lên dọc theo cột thứ hai. Ở chân là dòng 73 = 2 nhân 29 cộng 15."

@@ -1,0 +1,13 @@
+# The labels of figs/A17/a17-uinv-lowrank.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$t$': '$t$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$4$': '$4$'
+'$5$': '$5$'
+'$6$': '$6$'
+'$\lVert A - B_t \rVert$': '$\lVert A - B_t \rVert$'
+'$\lVert A - B_t \rVert_F$': '$\lVert A - B_t \rVert_F$'
+'$\lVert A - B_t \rVert_1$': '$\lVert A - B_t \rVert_1$'
+alt:
+  a17-uinv-lowrank: "Một đồ thị với t từ 0 đến 6 trên trục ngang và khoảng cách trên trục dọc. Ba đường cong có giá trị nhỏ nhất 1 tại t = 3, được đánh dấu bằng một chấm đen. Đường cong của chuẩn vết có dạng chữ V với hai cạnh thẳng, đi từ 4 xuống 1 rồi trở lại 4. Đường cong Frobenius là một thung lũng trơn, đi từ 3.16 xuống 1 rồi trở lại. Đường cong của chuẩn toán tử nằm ngang ở độ cao 1 từ t = 2 đến t = 4 và đi lên đến 3 ở cả hai đầu."

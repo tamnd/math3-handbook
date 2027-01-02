@@ -1,0 +1,3 @@
+# The labels of figs/F11/f11-hlea-nerve.py in Vietnamese.
+alt:
+  f11-hlea-nerve: "Bốn đơn hình trên một hàng. Một điểm 0. Một cạnh từ 0 tới 1, nét liền. Một tam giác với các đỉnh 0, 1, 2, trong đó các cạnh 01 và 12 là nét liền và cạnh 02 là nét đứt. Một tứ diện với các đỉnh 0, 1, 2, 3, trong đó các cạnh 01, 12, 23 và 03 là nét liền và các cạnh 02 và 13 là nét đứt. Bên dưới chúng là các số 1, 2, 4 và 8."

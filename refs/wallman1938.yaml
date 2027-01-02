@@ -1,0 +1,12 @@
+key: wallman1938
+type: article
+authors: [Henry Wallman]
+title: Lattices and topological spaces
+journal: Annals of Mathematics
+volume: 39
+number: 1
+year: 1938
+pages: 112-126
+doi: 10.2307/1968717
+open: false
+note: Builds a compact T1 space from the maximal families of closed sets of a T1 space, the Wallman compactification, and studies the lattice of closed sets.

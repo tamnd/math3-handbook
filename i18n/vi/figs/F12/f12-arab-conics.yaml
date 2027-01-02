@@ -1,0 +1,10 @@
+# The labels of figs/F12/f12-arab-conics.py in Vietnamese.
+'$A$': '$A$'
+'$B$': '$B$'
+'$C$': '$C$'
+'$E$': '$E$'
+'$Z$': '$Z$'
+'$H$': '$H$'
+'$D$': '$D$'
+alt:
+  f12-arab-conics: "Một đoạn thẳng nằm ngang BC dài 10/3 với B ở bên trái, và một đoạn thẳng BA dài bằng căn bậc hai của 6 đi xuống từ B. Một parabol có đỉnh B mở lên trên, từ H ở bên trái qua B tới D ở bên phải. Một nửa đường tròn trên BC, ở phía trên đoạn thẳng, cắt parabol tại D. Các đường vuông góc nét đứt đi từ D tới E trên BC và tới Z trên trục hướng lên từ B. BE dài 2, là nghiệm của x lập phương cộng 6x bằng 20."

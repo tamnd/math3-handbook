@@ -1,0 +1,10 @@
+key: sloan1994
+type: book
+authors: [Ian H. Sloan, Stephen Joe]
+title: Lattice Methods for Multiple Integration
+publisher: Oxford University Press
+year: 1994
+isbn: 978-0-19-853472-3
+doi: 10.1093/oso/9780198534723.001.0001
+open: false
+note: A book on lattice rules, from rank-1 rules and good lattice points to rules of higher rank and the error for periodic integrands. The data are those of Crossref.

@@ -1,0 +1,5 @@
+# The labels of figs/C13/c13-gssc-doeblin.py in Vietnamese.
+'$\text{meet}$': '$\text{gặp nhau}$'
+'$\text{exact}$': '$\text{chính xác}$'
+alt:
+  c13-gssc-doeblin: "Hai khung. Bên trái: hai quỹ đạo gồm 8 bước trên đoạn từ 0 đến 1, một quỹ đạo từ 0 và một quỹ đạo từ 1; chúng đi riêng trong 3 bước, nhập vào nhau tại thời điểm 4 rồi chạy như một quỹ đạo. Bên phải: hai đường thẳng đi xuống trên thang lôgarit với n từ 1 đến 6; khoảng cách chính xác bắt đầu tại 0.05 và giảm nhanh hơn cận, vốn bắt đầu tại 1/12."

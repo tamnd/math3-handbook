@@ -1,0 +1,24 @@
+code: A11
+title: "Nhóm đại số"
+slug: algebraic-groups
+level: graduate
+budget: 450
+prerequisites: [A9, A10, G7, F14]
+lean_lib: A11
+chapters:
+  - 01-affine-group-schemes
+  - 02-linear-algebraic-groups
+  - 03-jordan-decomposition-groups
+  - 04-tori-diagonalizable
+  - 05-quotients-solvable-groups
+  - 06-borel-parabolic
+  - 07-reductive-root-data
+  - 08-bruhat-decomposition
+  - 09-isomorphism-theorem
+  - 10-chevalley-existence
+  - 11-reductive-representations
+  - 12-forms-dual-group
+source: content/A11-algebraic-groups/volume.yaml
+source_hash: "2afa5046"
+translator: agent
+reviewed_by: ""

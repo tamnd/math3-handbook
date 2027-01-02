@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-ptab-paths.py in Vietnamese.
+alt:
+  d6-ptab-paths: "Ba cách điền hình dạng có các hàng 3 ô và 2 ô, và một bảng số lần. Cách điền thứ nhất có các hàng 0 1 2 và 1 2; đường đi là hàng 2, và vòng tròn ở ô đầu tiên của hàng này. Cách điền thứ hai có 0 1 2 và 0 1; đường đi đi từ ô cuối của hàng 2 lên trên rồi sang phải, và vòng tròn ở ô giữa của hàng 1. Cách điền thứ ba có 0 0 1 và 0 0; đường đi là ô cuối của hàng 1, và vòng tròn ở ô đó. Bảng số lần có các hàng 0 1 1 và 1 0."

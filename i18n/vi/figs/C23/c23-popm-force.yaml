@@ -1,0 +1,5 @@
+# Labels and alt text of figs/C23/c23-popm-force.py in Vietnamese.
+'survival $s_a$': 'tỉ lệ sống sót $s_a$'
+'fertility $f_a$': 'độ mắn đẻ $f_a$'
+alt:
+  c23-popm-force: "Tuổi từ 1 đến 12 theo chiều ngang, độ co giãn theo chiều dọc từ 0 đến 0.25. Các cột cho độ co giãn theo tỉ lệ sống sót: 0.20 ở tuổi 1 và 2, rồi 0.17, 0.11, 0.07, 0.03 và 0.01 ở các tuổi 3 đến 7, và không có cột nào từ tuổi 8 trở đi. Các chấm cho độ co giãn theo độ mắn đẻ: 0 ở tuổi 1 và 2, từ 0.01 đến 0.06 ở các tuổi 3 đến 8, và 0 từ tuổi 9 trở đi."

@@ -1,0 +1,9 @@
+# The labels of figs/A17/a17-pert-angles.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$e_1$': '$e_1$'
+'$e_2$': '$e_2$'
+'$w$': '$w$'
+'$\theta_2 = \varphi$': '$\theta_2 = \varphi$'
+'$\mathcal{P}$': '$\mathcal{P}$'
+'$\mathcal{Q}$': '$\mathcal{Q}$'
+alt:
+  a17-pert-angles: "Hai hình bình hành phẳng qua gốc tọa độ trong không gian: một mặt phẳng nằm ngang P và một mặt phẳng Q nghiêng lên khỏi nó 40 độ. Chúng gặp nhau dọc theo một đường thẳng nét đứt, và vectơ e1 là một mũi tên trên đường thẳng này. Trong mỗi mặt phẳng, một mũi tên khác chỉ ra xa đường thẳng nét đứt và vuông góc với nó: e2 trong P và w trong Q. Một cung nhỏ giữa hai mũi tên này được đánh dấu theta 2 = phi."

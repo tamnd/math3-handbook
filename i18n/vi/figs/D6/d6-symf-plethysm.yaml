@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-symf-plethysm.py in Vietnamese.
+alt:
+  d6-symf-plethysm: "Mười ô nhỏ chứa các đơn thức. Hàng trên: x1 bình phương, x2 bình phương, x3 bình phương, x4 bình phương. Hàng giữa: x1 x2, x1 x3, x1 x4. Hàng dưới: x3 x4, x2 x4, x2 x3. Các đoạn thẳng đứng nối x1 x2 với x3 x4, x1 x3 với x2 x4, và x1 x4 với x2 x3. Đây là ba cặp có tích bằng x1 x2 x3 x4."

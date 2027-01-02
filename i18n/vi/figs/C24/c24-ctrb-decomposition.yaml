@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-ctrb-decomposition.py in Vietnamese.
+alt:
+  c24-ctrb-decomposition: "Một sơ đồ có hai khối, khối này ở trên khối kia. Khối trên chứa phương trình z_1' = A_11 z_1 + A_12 z_2 + B_1 u, và một mũi tên ghi u đi vào khối này từ bên trái. Khối dưới chứa z_2' = A_22 z_2, và không có mũi tên nào đi vào khối này. Một mũi tên ghi A_12 đi lên từ khối dưới tới khối trên. Các mũi tên ghi z_1 và z_2 đi ra khỏi các khối về bên phải."

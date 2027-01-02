@@ -1,0 +1,11 @@
+key: fulton1997
+type: book
+authors: [William Fulton]
+title: "Young Tableaux: With Applications to Representation Theory and Geometry"
+publisher: Cambridge University Press
+series: London Mathematical Society Student Texts 35
+year: 1997
+isbn: 978-0-521-56724-4
+doi: 10.1017/CBO9780511626241
+open: false
+note: Part I builds the calculus of tableaux from row insertion and sliding, with the plactic monoid and the Littlewood-Richardson rule. Parts II and III apply it to representations of symmetric and general linear groups and to flag varieties.

@@ -1,0 +1,12 @@
+key: darlingnorris2008
+type: article
+authors: [R. W. R. Darling, J. R. Norris]
+title: "Differential equation approximations for Markov chains"
+journal: Probability Surveys
+volume: 5
+year: 2008
+pages: 37-79
+doi: 10.1214/07-PS121
+arxiv: "0710.3269"
+open: true
+note: Simple conditions under which a Markov chain stays close to the solution of a differential equation, with bounds on the error probabilities. The proof uses Doob's L2 inequality and Gronwall's inequality up to an exit time (Theorem 4.1), and the examples include the stochastic epidemic (Section 5).

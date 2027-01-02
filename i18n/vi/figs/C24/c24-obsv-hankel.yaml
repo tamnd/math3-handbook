@@ -1,0 +1,5 @@
+# The labels of figs/C24/c24-obsv-hankel.py in Vietnamese.
+alt:
+  c24-obsv-hankel: "Một đồ thị với chỉ số i từ 1 tới 10 trên trục hoành và giá trị kỳ dị trên một trục tung theo thang lôgarit từ 10^-4 tới 10. Với dữ liệu chính xác, ba chấm rỗng nằm tại khoảng 4.6, 0.63 và 0.30, và các giá trị kỳ dị còn lại bằng 0. Với dữ liệu có nhiễu đo, ba chấm đặc đầu tiên nằm ở cùng các độ cao đó, và bảy chấm còn lại nằm giữa khoảng 0.0006 và 0.003. Một khoảng cách lớn tách chấm thứ ba khỏi chấm thứ tư."
+'noise': 'nhiễu đo'
+'exact': 'chính xác'

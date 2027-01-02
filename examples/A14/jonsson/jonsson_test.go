@@ -130,3 +130,93 @@ func TestTwoSquare(t *testing.T) {
 		t.Fatalf("sublattices of 2^2 through (0, 0) and (1, 1): %v", got)
 	}
 }
+
+// exr:jns-majority-count: up to isomorphism there are 10 lattices with at most five elements, and 8 of them are
+// distributive. A distributive one has exactly 1 majority term operation, M3 has 5 and N5 has 64. The median and the
+// dual median differ at exactly 6 triples of M3 and of N5, and at none of a distributive lattice. The terms of the
+// solution take the values that it states.
+func TestMajorityCount(t *testing.T) {
+	m3, n := mk(t, 3), n5(t)
+	lattices, distributive := 0, 0
+	for size := 1; size <= 5; size++ {
+		for _, tab := range algebra.Lattices(size) {
+			lattices++
+			a := algebra.Lattice(tab)
+			k := a.N
+			join := func(x, y int) int { return a.Ops[0].Table[x*k+y] }
+			meet := func(x, y int) int { return a.Ops[1].Table[x*k+y] }
+			dist, differ := true, 0
+			for x := range k {
+				for y := range k {
+					for z := range k {
+						if meet(x, join(y, z)) != join(meet(x, y), meet(x, z)) {
+							dist = false
+						}
+						med := join(join(meet(x, y), meet(y, z)), meet(z, x))
+						dual := meet(meet(join(x, y), join(y, z)), join(z, x))
+						if med != dual {
+							differ++
+						}
+					}
+				}
+			}
+			majority := 0
+			for _, f := range free.Free(a, 3) {
+				ok := true
+				for x := range k {
+					for y := range k {
+						if f[(x*k+x)*k+y] != x || f[(x*k+y)*k+x] != x || f[(y*k+x)*k+x] != x {
+							ok = false
+						}
+					}
+				}
+				if ok {
+					majority++
+				}
+			}
+			var wantMaj, wantDiffer int
+			switch {
+			case dist:
+				distributive++
+				wantMaj, wantDiffer = 1, 0
+			case Isomorphic(a, m3):
+				wantMaj, wantDiffer = 5, 6
+			case Isomorphic(a, n):
+				wantMaj, wantDiffer = 64, 6
+			default:
+				t.Errorf("a lattice with %d elements is not distributive, M3 or N5", k)
+				continue
+			}
+			if majority != wantMaj || differ != wantDiffer {
+				t.Errorf("lattice with %d elements: %d majority term operations, median and dual differ at %d triples",
+					k, majority, differ)
+			}
+		}
+	}
+	if lattices != 10 || distributive != 8 {
+		t.Fatalf("%d lattices with at most five elements, %d distributive", lattices, distributive)
+	}
+
+	join := func(p, q *free.Term) *free.Term { return free.F(0, p, q) }
+	meet := func(p, q *free.Term) *free.Term { return free.F(1, p, q) }
+	x, y, z := free.X(0), free.X(1), free.X(2)
+	med := join(join(meet(x, y), meet(y, z)), meet(z, x))
+	dual := meet(meet(join(x, y), join(y, z)), join(z, x))
+	// N5 with 0, a, b, c, 1 as 0, 1, 2, 3, 4: g is b = 2 at (b, c, a) and a = 1 at the other orderings of a, b, c.
+	g := join(med, meet(meet(x, dual), join(y, meet(x, z))))
+	for _, p := range [][]int{{1, 2, 3}, {1, 3, 2}, {2, 1, 3}, {2, 3, 1}, {3, 1, 2}, {3, 2, 1}} {
+		want := 1
+		if slices.Equal(p, []int{2, 3, 1}) {
+			want = 2
+		}
+		if got := free.Eval(n, g, p); got != want {
+			t.Errorf("N5: g%v = %d, want %d", p, got, want)
+		}
+	}
+	// M3 with the atoms 1, 2, 3: the five terms of the solution give 0, 4, 1, 2, 3 at (1, 2, 3).
+	for i, f := range []*free.Term{med, dual, join(med, meet(x, dual)), join(med, meet(y, dual)), join(med, meet(z, dual))} {
+		if got, want := free.Eval(m3, f, []int{1, 2, 3}), []int{0, 4, 1, 2, 3}[i]; got != want {
+			t.Errorf("M3: term %d gives %d at the atoms, want %d", i, got, want)
+		}
+	}
+}

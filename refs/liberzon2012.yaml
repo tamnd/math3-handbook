@@ -1,0 +1,10 @@
+key: liberzon2012
+type: book
+authors: [Daniel Liberzon]
+title: "Calculus of Variations and Optimal Control Theory: A Concise Introduction"
+publisher: Princeton University Press
+year: 2012
+isbn: 978-1-4008-4264-3
+doi: 10.1515/9781400842643
+open: false
+note: Chapter 3 passes from the calculus of variations to optimal control. It states the control system and its assumptions (Section 3.3) and computes the first and second variations for the problem with a fixed time and a free endpoint (Section 3.4). The author gives a preliminary copy on his web page.

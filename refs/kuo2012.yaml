@@ -1,0 +1,12 @@
+key: kuo2012
+type: article
+authors: [Frances Y. Kuo, Christoph Schwab, Ian H. Sloan]
+title: Quasi-Monte Carlo finite element methods for a class of elliptic partial differential equations with random coefficients
+journal: SIAM Journal on Numerical Analysis
+volume: 50
+number: 6
+year: 2012
+pages: 3351-3374
+doi: 10.1137/110845537
+open: false
+note: Applies randomly shifted lattice rules to an elliptic equation with a random coefficient in many variables, with an error bound that does not depend on the number of variables. We read the abstract in Crossref only.

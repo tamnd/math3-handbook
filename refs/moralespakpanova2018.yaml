@@ -1,0 +1,12 @@
+key: moralespakpanova2018
+type: article
+authors: [Alejandro H. Morales, Igor Pak, Greta Panova]
+title: Hook formulas for skew shapes I. q-analogues and bijections
+journal: Journal of Combinatorial Theory, Series A
+volume: 154
+year: 2018
+pages: 350-405
+doi: 10.1016/j.jcta.2017.09.002
+arxiv: "1512.08348"
+open: true
+note: Proves Naruse's formula for the number of standard tableaux of a skew shape in two ways, by factorial Schur functions and by the Hillman-Grassl correspondence, and gives two q-analogues.

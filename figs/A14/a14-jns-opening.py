@@ -1,6 +1,6 @@
 """A14, Chapter 9, fig:jns-opening. The bottom of the lattice of the varieties of lattices: the trivial variety,
 V(2) above it, and V(M3) and V(N5) above V(2), with lines up to the larger varieties. Checked: the distributive law
-holds in 2 and fails in M3 and in N5, at their atoms and at the elements a, b, c of N5."""
+holds in 2 and fails in M3 and in N5."""
 
 from itertools import product
 

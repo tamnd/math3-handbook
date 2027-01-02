@@ -1,0 +1,8 @@
+key: chenteng2007
+type: preprint
+authors: [Xi Chen, Shang-Hua Teng]
+title: "Paths beyond local search: a nearly tight bound for randomized fixed-point computation"
+year: 2007
+arxiv: "cs/0702088"
+open: true
+note: Known to us from its abstract on arXiv. The abstract states a lower bound Omega(n)^(d-1) on the randomized query complexity of finding a fixed point of a discrete Brouwer function over the grid [1:n]^d, and that the deterministic query complexity is Theta(n^(d-1)).

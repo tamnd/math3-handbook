@@ -1,0 +1,13 @@
+key: grytczukkozikmicek2013
+type: article
+authors: [Jarosław Grytczuk, Jakub Kozik, Piotr Micek]
+title: New approach to nonrepetitive sequences
+journal: Random Structures & Algorithms
+volume: 42
+number: 2
+year: 2013
+pages: 214-225
+doi: 10.1002/rsa.20411
+url: https://arxiv.org/abs/1103.3809
+open: true
+note: Proves by an algorithm with a log that from any lists of 4 symbols one can choose a sequence of every length with no square, that is, no two equal adjacent blocks. We read the arXiv version 1103.3809v2.

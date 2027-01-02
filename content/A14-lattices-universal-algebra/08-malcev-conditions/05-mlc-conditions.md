@@ -5,16 +5,16 @@ title: "Mal'cev conditions"
 @thm:mlc-malcev and @thm:mlc-hagemann-mitschke have a common form. A property of the congruences of all members of a variety holds exactly when terms exist that satisfy some identities. The identities speak of new operation symbols, and the terms of the variety must take their places.
 
 ::: definition def:mlc-condition (Mal'cev condition) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch08Malcev.lean"}
-Let $f_1, \dots, f_r$ be operation symbols with arities $n_1, \dots, n_r$, and let $\Sigma$ be a finite set of identities over $X_k$ in these symbols. The pair $U = (f_1, \dots, f_r; \Sigma)$ is a *strong Mal'cev condition*. A variety $\mathcal{V}$ *satisfies* $U$ when there are terms $t_j \in T(X_{n_j})$ of the language of $\mathcal{V}$ with $\mathcal{V} \models s^* \approx s'^*$ for each identity $s \approx s'$ in $\Sigma$. Here $s^*$ comes from $s$ when each symbol $f_j$ is replaced by $t_j$.
+Let $f_1, \dots, f_r$ be operation symbols with arities $n_1, \dots, n_r$, and let $\Sigma$ be a finite set of identities over $X_k$ in these symbols. The pair $U = (f_1, \dots, f_r; \Sigma)$ is a *strong Mal'cev condition*. A variety $\mathcal{V}$ *satisfies* $U$ when there are terms $t_j \in T(X_{n_j})$ of the language of $\mathcal{V}$ with $\mathcal{V} \models s^* \approx s'^*$ for each identity $s \approx s'$ in $\Sigma$. Here $s^*$ is the term that we get from $s$ when we put $t_j$ in place of each symbol $f_j$.
 
 A **Mal'cev condition** is a sequence $U_1, U_2, \dots$ of strong Mal'cev conditions such that each variety that satisfies $U_i$ satisfies $U_{i+1}$. A variety satisfies the Mal'cev condition when it satisfies some $U_i$.
 :::
 
-In detail, $s^*$ is defined by recursion on $s$. A variable stays as it is, and $f_j(r_1, \dots, r_{n_j})^*$ is the image of $t_j$ under the homomorphism that sends $x_l$ to $r_l^*$ for $1 \leq l \leq n_j$. Burris and Sankappanavar define Mal'cev conditions in the same way [@burrissankappanavar1981, Chapter II, Definition 12.8, p. 81]. Here are the examples so far, and two to come.
+In detail, we define $s^*$ by recursion on $s$. A variable stays as it is, and $f_j(r_1, \dots, r_{n_j})^*$ is the image of $t_j$ under the homomorphism that sends $x_l$ to $r_l^*$ for $1 \leq l \leq n_j$. Burris and Sankappanavar describe Mal'cev conditions in words, as properties of varieties given by the existence of terms in identities [@burrissankappanavar1981, Chapter II, p. 77]. Here are the examples so far, and two to come.
 
 1. *Congruence permutable.* One ternary symbol $f_1$, and $\Sigma$ consists of $f_1(x_1, x_1, x_2) \approx x_2$ and $f_1(x_1, x_2, x_2) \approx x_1$. Take $U_i$ equal to this condition for every $i$. By @thm:mlc-malcev, a variety satisfies it exactly when it is congruence permutable.
 2. *$n$-permutable for some $n$.* Let $U_i$ have $i$ ternary symbols and the identities @eq:mlc-hm with $n = i + 1$. By @exr:mlc-n-plus-one, $U_i$ implies $U_{i+1}$. By @thm:mlc-hagemann-mitschke, a variety satisfies the Mal'cev condition exactly when it is $n$-permutable for some $n \geq 2$.
-3. *Congruence modular.* Day's terms of @sec:mlc-modular give a Mal'cev condition with $4$-ary symbols.
+3. *Congruence modular.* The Day terms of @def:mlc-day-terms give a Mal'cev condition with $4$-ary symbols (@thm:mlc-day).
 4. *Congruence distributive.* Chapter 9 gives the terms of Jónsson for the varieties whose congruence lattices are distributive.
 
 ::: proposition prop:mlc-condition-satisfied (Testing a strong condition) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch08Malcev.lean"}
@@ -26,7 +26,7 @@ Let $\mathcal{K}$ be a class of algebras, $\mathcal{V} = \mathsf{V}(\mathcal{K})
 
 (c) each member of $\mathcal{K}$ satisfies $s^* \approx s'^*$ for each $s \approx s'$ in $\Sigma$.
 
-So $\mathcal{V}$ satisfies $U$ exactly when its free algebra on $X_k$ satisfies $U$, with the same terms.
+So $\mathcal{V}$ satisfies $U$ exactly when, for some choice of the terms $t_j$, $F_{\mathcal{V}}(X_k)$ satisfies the identities $s^* \approx s'^*$.
 :::
 
 ::: proof
@@ -50,5 +50,5 @@ Implications between properties of varieties, with the terms that express them. 
 ::: check chk:mlc-conditions
 
 1. Write the condition for a Mal'cev term as $(f_1; \Sigma)$. What are $r$, $n_1$ and $k$?
-2. Let $A$ be a finite algebra whose ternary term operations all keep an order $\leq$ on $A$ with $a < b$ for some $a, b$. Show that $\mathsf{V}(A)$ is not congruence permutable.
+2. Let $A$ be a finite algebra whose ternary term operations all keep an order $\leq$ on $A$ with $a < b$ for some $a, b$. Show that $\mathsf{V}(A)$ is not congruence permutable. Compare @exr:alc-malcev-term (3).
 :::

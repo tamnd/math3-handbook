@@ -1,0 +1,9 @@
+title: "Lý thuyết kiểu đồng luân và Lean"
+budget: 28
+concepts: [synthetic-homotopy-theory]
+figures: [f11-hlea-two-equalities, f11-hlea-status, f11-hlea-collapse, f11-hlea-horn, f11-hlea-nerve, f11-hlea-checker, f11-hlea-volume]
+sources: [hottbook2013, mathlib2026, hofmann1998, kapulkin2021, lumsdaineshulman2020, vandoornvonraumerbuchholtz2017, baueretal2017, vezzosimortbergabel2021, hott3lean2020, groundzero2026, hottlean2026, coqhott2026, unimath2026, agdaunimath2026, maruyama2026, petrowitsch2026, maruyamaseya2026, rijke2025]
+source: content/F11-homotopy-type-theory/12-type-theory-and-lean/chapter.yaml
+source_hash: "b7f6cf17"
+translator: agent
+reviewed_by: ""

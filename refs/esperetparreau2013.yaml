@@ -1,0 +1,13 @@
+key: esperetparreau2013
+type: article
+authors: [Louis Esperet, Aline Parreau]
+title: Acyclic edge-coloring using entropy compression
+journal: European Journal of Combinatorics
+volume: 34
+number: 6
+year: 2013
+pages: 1019-1027
+doi: 10.1016/j.ejc.2013.02.007
+url: https://arxiv.org/abs/1206.1535
+open: true
+note: Proves by entropy compression that every graph of maximum degree Delta has an acyclic edge-coloring with 4(Delta - 1) colors. The algorithm colors edges at random and uncolors a bicolored cycle, and the proof counts the records with Dyck words. We read the arXiv version 1206.1535v3.

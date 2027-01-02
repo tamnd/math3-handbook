@@ -1,12 +1,12 @@
 ---
 title: Đi tiếp từ đây
 source: content/A2-advanced-linear-algebra/99-back/02-a2-where-next.md
-source_hash: "8f506ee4"
+source_hash: "f39e3578"
 translator: agent
 reviewed_by: ""
 ---
 
-Giờ đây bạn có thể làm việc với không gian vectơ trên một trường bất kỳ, với các không gian thương và không gian đối ngẫu của chúng. Bạn có thể tìm dạng Jordan và dạng chính tắc hữu tỉ của một ma trận, và quyết định hai ma trận có đồng dạng hay không. Bạn có thể dùng định lý phổ cho toán tử chuẩn tắc, phân loại các dạng toàn phương, và tính toán với tích tensor và lũy thừa ngoài. Bạn có thể chặn trị riêng và sai số, và chọn một thuật toán cho một ma trận lớn. Mười cuốn sách đã được viết bắt đầu từ cuốn này, và các mục dưới đây nói mỗi cuốn dùng những gì. Một cuốn nữa, A17 Giải tích ma trận, sẽ bắt đầu từ cuốn sách này và N3 Giải tích thực. Cuốn đó chưa được viết.
+Giờ đây bạn có thể làm việc với không gian vectơ trên một trường bất kỳ, với các không gian thương và không gian đối ngẫu của chúng. Bạn có thể tìm dạng Jordan và dạng chính tắc hữu tỉ của một ma trận, và quyết định hai ma trận có đồng dạng hay không. Bạn có thể dùng định lý phổ cho toán tử chuẩn tắc, phân loại các dạng toàn phương, và tính toán với tích tensor và lũy thừa ngoài. Bạn có thể chặn trị riêng và sai số, và chọn một thuật toán cho một ma trận lớn. Mười cuốn sách đã được viết bắt đầu từ cuốn này, và các mục dưới đây nói mỗi cuốn dùng những gì. Một cuốn nữa, A17 Giải tích ma trận, bắt đầu từ cuốn sách này và N3 Giải tích thực, và dùng Chương 9 và 13 nhiều hơn cả. Cuốn đó mở đầu bằng tính đồng dạng unita và các ma trận chuẩn tắc. Sau đó nó nghiên cứu các bất đẳng thức cho trị riêng và giá trị kỳ dị, tính trội, các chuẩn bất biến unita, các ma trận nửa xác định dương, các hàm đơn điệu toán tử và tổng của các ma trận Hermite, cho tới các bất đẳng thức Horn và các họ đan xen.
 
 ## A4 Vành và A6 Môđun
 

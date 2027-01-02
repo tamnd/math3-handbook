@@ -1,0 +1,9 @@
+title: "Bổ đề địa phương dạng thuật toán: nén entropy, lấy mẫu lại và lấy mẫu chính xác"
+budget: 28
+concepts: [entropy-compression, extremal-lll-instance, partial-rejection-sampling, sink-free-orientation]
+figures: [d15-alll-clauses, d15-alll-fix, d15-alll-bits, d15-alll-shearer, d15-alll-prs, d15-alll-sink-free, d15-alll-popping]
+sources: [mosertardos2010, moser2009, fortnow2009kolmogorov, tao2009entropy, shearer1985, kolipakaszegedy2011, guojerrumliu2019, wilson1996, moitra2019, liuetal2026, achlioptas2026, esperetparreau2013, grytczukkozikmicek2013, mathlib2026]
+source: content/D15-randomized-algorithms/08-algorithmic-local-lemma/chapter.yaml
+source_hash: "57f3eeb2"
+translator: agent
+reviewed_by: ""

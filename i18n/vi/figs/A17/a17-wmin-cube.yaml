@@ -1,0 +1,11 @@
+# The labels of figs/A17/a17-wmin-cube.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$000$': '$000$'
+'$001$': '$001$'
+'$010$': '$010$'
+'$011$': '$011$'
+'$100$': '$100$'
+'$101$': '$101$'
+'$110$': '$110$'
+'$111$': '$111$'
+alt:
+  a17-wmin-cube: "Một hình lập phương trong không gian. Mỗi đỉnh mang một nhãn gồm ba chữ số nhị phân x1 x2 x3. Trong mười hai cạnh, bốn cạnh là nét đứt, ứng với dấu -1, và các cạnh còn lại là nét liền, ứng với dấu +1. Mỗi mặt trong sáu mặt vuông có một hoặc ba cạnh nét đứt."

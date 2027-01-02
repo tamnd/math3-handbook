@@ -1,0 +1,3 @@
+# The alt text of figs/C13/c13-imps-weights.py in Vietnamese.
+alt:
+  c13-imps-weights: "Một đồ thị của hai hàm trọng số trên thang lôgarit từ 10 mũ âm 2 đến 10 mũ 5, với x từ -4 đến 4. Trọng số cho N(0, 2) là một cái bướu thấp có đỉnh 1.41 tại 0. Trọng số cho N(0, 0.4) là một thung lũng có đáy 0.63 tại 0, và nó tăng vượt quá 10 mũ 5 tại x = 4 và -4. Một đường nét đứt đánh dấu w = 1."

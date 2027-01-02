@@ -1,0 +1,9 @@
+title: "Tính điều khiển được và điều kiện hạng Kalman"
+budget: 32
+concepts: [reachable-set, controllability, controllability-gramian, kalman-rank-condition, kalman-decomposition, hautus-test, controller-canonical-form, null-controllability]
+figures: [c24-ctrb-two-pendulums, c24-ctrb-ellipses, c24-ctrb-decomposition, c24-ctrb-tube, c24-ctrb-bounded, c24-ctrb-energy]
+sources: [kalman1960b, kalman1963, hautus1969, hermann1963, sontag1998, trentelmanstoorvogelhautus2001, coron2007, hespanha2018, mathlib2026]
+source: content/C24-control-theory/02-controllability/chapter.yaml
+source_hash: "3687a8b0"
+translator: agent
+reviewed_by: ""

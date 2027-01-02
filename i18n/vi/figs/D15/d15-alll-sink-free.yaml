@@ -1,0 +1,5 @@
+# The labels of figs/D15/d15-alll-sink-free.py in Vietnamese.
+'the vertex 3 is a sink': 'đỉnh 3 là một đỉnh hút'
+'no sink': 'không có đỉnh hút'
+alt:
+  d15-alll-sink-free: "Hai hình vẽ của đồ thị đầy đủ trên bốn đỉnh. Trong mỗi hình, các đỉnh 0, 1 và 2 tạo thành một tam giác, với 0 ở trên cùng, 1 ở góc dưới bên trái và 2 ở góc dưới bên phải, và đỉnh 3 ở tâm. Tam giác được định hướng 0 tới 1, 1 tới 2 và 2 tới 0 trong cả hai hình. Ở bên trái, cả ba cạnh tại tâm đều chỉ vào 3, và đỉnh này được vẽ thành một vòng tròn vì nó là một đỉnh hút. Ở bên phải, cạnh giữa 2 và 3 chỉ từ 3 tới 2, và không đỉnh nào là đỉnh hút."

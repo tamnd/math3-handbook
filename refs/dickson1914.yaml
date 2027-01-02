@@ -1,0 +1,12 @@
+key: dickson1914
+type: article
+authors: [L. E. Dickson]
+title: Linear associative algebras and abelian equations
+journal: Transactions of the American Mathematical Society
+volume: 15
+number: 1
+year: 1914
+pages: 31-46
+doi: 10.2307/1988689
+open: true
+note: Constructs associative algebras from an abelian equation and its group of automorphisms.

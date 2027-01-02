@@ -1,0 +1,12 @@
+key: wielandt1955
+type: article
+authors: [Helmut Wielandt]
+title: An extremum property of sums of eigenvalues
+journal: Proceedings of the American Mathematical Society
+volume: 6
+number: 1
+year: 1955
+pages: 106-110
+doi: 10.1090/S0002-9939-1955-0067842-9
+open: false
+note: Writes the sum of the eigenvalues with any given indices as a maximum over chains of subspaces of a minimum over orthonormal lists, and gets Lidskii's inequalities from it.

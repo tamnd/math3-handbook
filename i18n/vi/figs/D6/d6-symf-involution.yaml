@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-symf-involution.py in Vietnamese.
+alt:
+  d6-symf-involution: "Bốn hàng, mỗi hàng có hai mục nối với nhau bằng một mũi tên hai chiều mang nhãn x3. Mỗi mục ghi một dấu, tích của tập S (từ e) và, sau một vạch đứng, đơn thức beta (từ h). Các hàng: cộng 1 vạch x1 x2 bình phương x3 với trừ x3 vạch x1 x2 bình phương; trừ x1 vạch x2 bình phương x3 với cộng x1 x3 vạch x2 bình phương; trừ x2 vạch x1 x2 x3 với cộng x2 x3 vạch x1 x2; cộng x1 x2 vạch x2 x3 với trừ x1 x2 x3 vạch x2."

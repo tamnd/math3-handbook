@@ -1,0 +1,9 @@
+title: "Xích Markov trên không gian tổng quát"
+budget: 30
+concepts: [invariant-measure-kernel, phi-irreducible-kernel, minorization-condition, small-set, split-chain, atom-of-chain, regeneration-time, harris-recurrent-chain, ergodic-theorem-harris-chain, doeblin-condition]
+figures: [c13-gssc-opening, c13-gssc-kernel, c13-gssc-splitting, c13-gssc-regeneration, c13-gssc-cycles, c13-gssc-doeblin, c13-gssc-periodic]
+sources: [meyntweedie1993, meyn2009, nummelin1978, athreyaney1978, robertsrosenthal2004, douc2018, jainjamison1967, doeblin1938, mathlib2026]
+source: content/C13-monte-carlo-methods/06-general-state-chains/chapter.yaml
+source_hash: "9216631c"
+translator: agent
+reviewed_by: ""

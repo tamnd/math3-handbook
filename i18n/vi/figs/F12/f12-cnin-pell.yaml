@@ -1,0 +1,18 @@
+# The labels of figs/F12/f12-cnin-pell.py in Vietnamese.
+'$\log_{10} y$': '$\log_{10} y$'
+'$\log_{10}|x/y-\sqrt{92}|$': '$\log_{10}|x/y-\sqrt{92}|$'
+'$0$': '$0$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$-6$': '$-6$'
+'$-4$': '$-4$'
+'$-2$': '$-2$'
+'k = 1': 'k = 1'
+'k = 8': 'k = 8'
+'k = 64': 'k = 64'
+'$A$': '$A$'
+'$B$': '$B$'
+'$C$': '$C$'
+'$D$': '$D$'
+alt:
+  f12-cnin-pell: "Một đồ thị với log10 y theo chiều ngang, từ -0.2 tới 2.6, và log10 của khoảng cách từ x/y tới căn bậc hai của 92 theo chiều dọc, từ -6.5 tới 0.5. Ba đường song song có hệ số góc -2 được ghi k = 64, k = 8 và k = 1, từ trên xuống. Bốn chấm: A, tức (10, 1, 8), tại khoảng (0, -0.39) trên đường k = 8; B, tức (192, 20, 64), tại khoảng (1.30, -2.08) trên đường k = 64; C, tức (24, 5/2, 1), tại khoảng (0.40, -2.08) trên đường k = 1, nối với B bằng một đoạn chấm chấm nằm ngang cho phép chia cho 8; và D, tức (1151, 120, 1), tại khoảng (2.08, -5.44) trên đường k = 1."

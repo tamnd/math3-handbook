@@ -1,0 +1,12 @@
+key: diekmannheesterbeekmetz1990
+type: article
+authors: [O. Diekmann, J. A. P. Heesterbeek, J. A. J. Metz]
+title: On the definition and the computation of the basic reproduction ratio R0 in models for infectious diseases in heterogeneous populations
+journal: Journal of Mathematical Biology
+volume: 28
+number: 4
+year: 1990
+pages: 365-382
+doi: 10.1007/BF00178324
+open: false
+note: Defines the basic reproduction ratio of a population with types of individuals as the dominant eigenvalue of a positive linear operator, the next-generation operator, and shows how to compute it in special cases.

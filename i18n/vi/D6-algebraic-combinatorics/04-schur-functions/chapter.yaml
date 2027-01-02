@@ -1,0 +1,9 @@
+title: "Hàm Schur: bảng Young và định thức luân phiên"
+budget: 32
+concepts: [schur-function, skew-schur-function, alternant, bialternant-formula, cauchy-determinant, cauchy-identity, dual-cauchy-identity, pieri-rule, jacobi-trudi-formula, hook-content-formula]
+figures: [d6-schf-tournaments, d6-schf-involution, d6-schf-strips, d6-schf-paths, d6-schf-hooks, d6-schf-boxes]
+sources: [macdonald1995, stanley1999, fulton1997, bressoud1999, jacobi1841b, kostka1882, macmahon1916]
+source: content/D6-algebraic-combinatorics/04-schur-functions/chapter.yaml
+source_hash: "590f8745"
+translator: agent
+reviewed_by: ""

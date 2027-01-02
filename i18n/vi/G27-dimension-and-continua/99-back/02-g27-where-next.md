@@ -10,7 +10,7 @@ Giờ bạn có thể lấp đầy một hình vuông bằng một đường con
 
 ## G43 Tôpô lý thuyết tập hợp
 
-Chương 3 dựng compact hóa Stone-Čech $\beta\mathbb{N}$ và tìm lực lượng của nó. Mục 3.8 chỉ ra rằng một số câu hỏi về phần dư $\beta\mathbb{N} \setminus \mathbb{N}$ không có câu trả lời từ các tiên đề thông thường của lý thuyết tập hợp. G43 nghiên cứu những câu hỏi này: định lý Parovičenko khi có giả thuyết continuum, phần dư của $\mathbb{N}$ khi không có giả thuyết đó, và đường thẳng Suslin. G43 đã có trong kế hoạch, nhưng chưa có thư mục vào ngày tạo bản dựng này.
+Chương 3 dựng compact hóa Stone-Čech $\beta\mathbb{N}$ và tìm lực lượng của nó. Mục 3.8 chỉ ra rằng một số câu hỏi về phần dư $\beta\mathbb{N} \setminus \mathbb{N}$ không có câu trả lời từ các tiên đề thông thường của lý thuyết tập hợp. G43 nghiên cứu những câu hỏi này: định lý Parovičenko dưới giả thuyết continuum, phần dư của $\mathbb{N}$ khi không có giả thuyết đó, và đường thẳng Suslin. G43 đã có trong kế hoạch, nhưng chưa có thư mục vào ngày tạo bản dựng này.
 
 ## G10 Lý thuyết đồng luân
 

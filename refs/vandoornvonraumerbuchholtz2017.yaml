@@ -1,0 +1,14 @@
+key: vandoornvonraumerbuchholtz2017
+type: chapter
+authors: [Floris van Doorn, Jakob von Raumer, Ulrik Buchholtz]
+last_names: [van Doorn, von Raumer, Buchholtz]
+title: Homotopy type theory in Lean
+booktitle: Interactive Theorem Proving
+publisher: Springer
+series: Lecture Notes in Computer Science
+volume: 10499
+pages: 479-495
+year: 2017
+doi: 10.1007/978-3-319-66107-0_30
+open: false
+note: Describes the library for homotopy type theory in Lean 2, with a kernel mode that has no proof irrelevant universe, and with quotients and truncations as the only primitive higher inductive types.

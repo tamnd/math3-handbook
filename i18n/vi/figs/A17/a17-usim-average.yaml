@@ -1,0 +1,7 @@
+# The labels of figs/A17/a17-usim-average.py in Vietnamese.
+'$0$': '$0$'
+'$a$': '$a$'
+'$u_+$': '$u_+$'
+'$u_-$': '$u_-$'
+alt:
+  a17-usim-average: "Đường tròn đơn vị với một điểm a bên trong, cách tâm 0.6. Một bán kính nét đứt đi qua a. Dây cung qua a vuông góc với bán kính này có hai đầu mút là hai điểm u cộng và u trừ của đường tròn, và a là trung điểm của dây cung."

@@ -1,0 +1,11 @@
+# The labels of figs/A17/a17-wmin-opening.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$\theta$': '$\theta$'
+'$\pi/2$': '$\pi/2$'
+'$\pi$': '$\pi$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$\lambda_1(A + B)$': '$\lambda_1(A + B)$'
+'$\lambda_2(A + B)$': '$\lambda_2(A + B)$'
+alt:
+  a17-wmin-opening: "Một đồ thị theo góc theta từ 0 đến pi. Đường cong trên bắt đầu tại 3, giảm xuống 2 tại pi trên 2 rồi tăng trở lại 3 tại pi. Đường cong dưới bắt đầu tại 0, tăng lên 1 tại pi trên 2 rồi giảm trở lại 0. Hai dải nhạt, từ 2 đến 3 và từ 0 đến 1, chứa hai đường cong."

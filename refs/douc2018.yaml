@@ -1,0 +1,11 @@
+key: douc2018
+type: book
+authors: [Randal Douc, Eric Moulines, Pierre Priouret, Philippe Soulier]
+title: Markov Chains
+publisher: Springer
+series: Springer Series in Operations Research and Financial Engineering
+year: 2018
+isbn: 978-3-319-97703-4
+doi: 10.1007/978-3-319-97704-1
+open: false
+note: A graduate text on chains with general state spaces. By the chapter titles, Chapter 9 treats small sets, irreducibility and aperiodicity, Chapter 10 Harris recurrence, Chapter 11 the splitting construction and invariant measures, and Chapter 19 coupling for irreducible kernels.

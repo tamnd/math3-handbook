@@ -1,0 +1,3 @@
+# The labels of figs/D15/d15-mcmc-path.py in Vietnamese.
+alt:
+  d15-mcmc-path: "Hai hàng, mỗi hàng có năm điểm. Hàng dưới là một đường đi x = z_0, z_1, z_2, ..., z_{r-1}, z_r = y, với các đoạn thẳng liền nét giữa các điểm kề nhau và ba dấu chấm ở khoảng trống giữa z_2 và z_{r-1}. Phía trên mỗi z_i, một mũi tên chỉ lên điểm W_i của hàng trên, trạng thái sau một bước. Các điểm kề nhau của hàng trên được nối bằng các đường nét chấm, và đường đầu tiên trong số đó mang, ngay bên dưới nó, nhãn E rho không quá 1 - alpha."

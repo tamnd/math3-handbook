@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-symf-roots.py in Vietnamese.
+alt:
+  d6-symf-roots: "Hai khung. Bên trái: mặt phẳng phức với đường tròn đơn vị. Nghiệm thực a, khoảng 1,32, nằm trên trục thực. Các nghiệm b và c nằm bên trái trục ảo, một nghiệm ở trên và một nghiệm ở dưới trục thực. Hai chuỗi đoạn thẳng bắt đầu tại b và tại c, quay quanh 0 và tiến lại gần 0: chúng nối các lũy thừa của b và của c cho đến lũy thừa bậc mười. Bên phải: với mỗi k từ 1 đến 10, có một chấm tại số nguyên p_k và một cột cao đến a mũ k. Các chấm là 0, 2, 3, 2, 5, 5, 7, 10, 12, 17, và từ k = 5 trở đi chúng nằm gần đỉnh các cột."

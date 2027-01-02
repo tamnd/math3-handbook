@@ -1,0 +1,3 @@
+# The alt text of figs/D15/d15-alll-clauses.py in Vietnamese.
+alt:
+  d15-alll-clauses: "Tám chấm trên một đường tròn, với nhãn C1 ở trên cùng và C2 đến C8 theo chiều kim đồng hồ. Mỗi chấm được nối với hai chấm kề nó trên đường tròn, nên các cạnh tạo thành một hình bát giác. Phía trong mỗi cạnh ghi biến chung: x3 giữa C1 và C2, x5 giữa C2 và C3, và cứ thế đến x15 giữa C7 và C8, và x1 giữa C8 và C1."

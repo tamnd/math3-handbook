@@ -1,0 +1,11 @@
+key: schmidt1972b
+type: article
+authors: [Wolfgang M. Schmidt]
+title: Irregularities of distribution, VII
+journal: Acta Arithmetica
+volume: 21
+year: 1972
+pages: 45-50
+doi: 10.4064/aa-21-1-45-50
+open: true
+note: Proves that every finite set of n points in the unit square has a star discrepancy of at least a constant times log n over n. The data are those of Crossref.

@@ -1,0 +1,11 @@
+key: chenchenyinzhang2025
+type: inproceedings
+authors: [Xiaoyu Chen, Zongchen Chen, Yitong Yin, Xinyuan Zhang]
+title: Rapid mixing at the uniqueness threshold
+venue: Proceedings of the 57th Annual ACM Symposium on Theory of Computing (STOC '25)
+pages: 879-890
+year: 2025
+doi: 10.1145/3717823.3718260
+url: https://arxiv.org/abs/2411.03413
+open: true
+note: Proves that Glauber dynamics for the hardcore model mixes in polynomial time at the uniqueness threshold itself.

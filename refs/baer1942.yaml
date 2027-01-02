@@ -1,0 +1,11 @@
+key: baer1942
+type: article
+authors: [Reinhold Baer]
+title: Homogeneity of projective planes
+journal: American Journal of Mathematics
+volume: 64
+year: 1942
+pages: 137-152
+doi: 10.2307/2371674
+open: false
+note: Introduces the condition of Desargues for one centre and one axis, and proves that it holds if and only if the group of central collineations with this centre and axis is transitive.

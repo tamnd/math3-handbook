@@ -1,0 +1,8 @@
+# The labels of figs/A17/a17-uinv-dominance.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$\Phi_\infty$': '$\Phi_\infty$'
+'$\Phi_1$': '$\Phi_1$'
+'$\Phi_2$': '$\Phi_2$'
+'$\Phi_4$': '$\Phi_4$'
+'$(2, 1)$': '$(2, 1)$'
+alt:
+  a17-uinv-dominance: "Một hình bát giác được tô nền, có tâm tại gốc tọa độ và có các đỉnh (2, 1), (1, 2), (-1, 2) và các điểm tương tự. Quanh nó có bốn đường cong kín: một hình vuông có các cạnh nằm trên các đường x = 2, y = 2, x = -2 và y = -2, một hình vuông quay 45 độ có các đỉnh tại (3, 0), (0, 3) và các điểm tương tự, một đường tròn bán kính khoảng 2.24, và một hình vuông bo tròn nằm giữa chúng. Cả bốn đường cong đều đi qua chấm đen tại (2, 1). Một chú giải ở bên phải ghi tên các đường cong."

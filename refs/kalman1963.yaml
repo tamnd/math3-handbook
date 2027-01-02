@@ -1,0 +1,11 @@
+key: kalman1963
+type: article
+authors: [Rudolf E. Kalman]
+title: Mathematical description of linear dynamical systems
+journal: Journal of the Society for Industrial and Applied Mathematics, Series A, Control
+volume: 1
+year: 1963
+pages: 152-192
+doi: 10.1137/0301010
+open: false
+note: Treats linear systems with inputs and outputs, controllability and observability, and splits a system into four parts by these two properties. Data checked in Crossref and zbMATH.

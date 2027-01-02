@@ -34,7 +34,7 @@ def opening(c1, c2, c3):
         row(c)
         for v in set(cls):
             ks = [k for k in range(3) if cls[k] == v]
-            c.rounded_rect(min(ks) - 0.3, -0.25, max(ks) + 0.3, 0.25, 0.2, color=color)
+            c.rounded_rect(min(ks) - 0.3, -0.5, max(ks) + 0.3, 0.25, 0.2, color=color)
         c.label((1, 0.45), name, pos="above")
     row(c3)
     c3.arrow((0.1, 0.1), (0.9, 0.1), color="series1", label=r"\theta", pos="above", at=0.5)

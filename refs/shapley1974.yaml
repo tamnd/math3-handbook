@@ -1,0 +1,11 @@
+key: shapley1974
+type: chapter
+authors: [Lloyd S. Shapley]
+title: A note on the Lemke-Howson algorithm
+booktitle: "Pivoting and Extension, Mathematical Programming Study 1"
+publisher: Springer
+pages: 175-189
+year: 1974
+doi: 10.1007/BFb0121248
+open: false
+note: Known to us only from its catalog data, the Crossref record of the DOI; the text was not opened. Von Stengel (2002) and Végh and von Stengel (2015) report that it introduces the index of an equilibrium, and that it gives an example of R. Wilson in which the Lemke-Howson paths from the artificial equilibrium miss an equilibrium.

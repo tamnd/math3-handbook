@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-ptab-bender-knuth.py in Vietnamese.
+alt:
+  d6-ptab-bender-knuth: "Hai bảng Young lệch với một mũi tên từ bảng thứ nhất sang bảng thứ hai và ngược lại. Bảng thứ nhất có các hàng 2 2 2 2 3, dịch sang phải hai ô, rồi 1 2 3 3 và 2 3. Bảng thứ hai có 2 2 2 3 3, rồi 1 2 3 3 và 3 3. Trong cả hai bảng, ba cột chứa một số 2 phía trên một số 3, và một đường màu xám nối hai số đó. Ba ô cuối của hàng 1 và ô đầu tiên của hàng 3 được tô màu."

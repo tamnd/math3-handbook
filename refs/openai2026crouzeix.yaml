@@ -1,0 +1,11 @@
+key: openai2026crouzeix
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "The complete Crouzeix theorem: optimal similarity and a common positive boundary representation"
+series: Preprint of September 23, 2026
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/The-complete-Crouzeix-theorem-September-23-2026/paper.pdf
+open: true
+note: Claims the constant 2 in Crouzeix's inequality for every bounded operator on a complex Hilbert space and every polynomial with matrix coefficients. Not refereed.

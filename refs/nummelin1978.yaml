@@ -1,0 +1,12 @@
+key: nummelin1978
+type: article
+authors: [Esa Nummelin]
+title: A splitting technique for Harris recurrent Markov chains
+journal: Zeitschrift für Wahrscheinlichkeitstheorie und verwandte Gebiete
+volume: 43
+number: 4
+year: 1978
+pages: 309-318
+doi: 10.1007/bf00534764
+open: false
+note: The splitting technique of the title. Meyn and Tweedie (meyntweedie1993, Section 5.6) name this paper and the paper of Athreya and Ney of the same year as the two independent discoveries of the split chain and of regeneration from a minorization.

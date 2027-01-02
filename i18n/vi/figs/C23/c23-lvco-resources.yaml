@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-lvco-resources.py in Vietnamese.
+alt:
+  c23-lvco-resources: "Trục R1 theo chiều ngang và trục R2 theo chiều dọc, cả hai từ 0 tới 1.8. Ba đường thẳng: đường thẳng đứng R1 = 1, đường nằm ngang R2 = 1, và đường thẳng R1 + R2 = 1.5 từ (0, 1.5) tới (1.5, 0). Mỗi đường thẳng có một mũi tên ngắn vuông góc với nó, có nhãn b1, b2 và b3. Các chấm đánh dấu ba điểm nơi hai đường thẳng gặp nhau, (1, 1), (0.5, 1) và (1, 0.5); ba đường thẳng không có điểm chung."

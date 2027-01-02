@@ -1,0 +1,9 @@
+key: maruyamaseya2026
+type: preprint
+authors: [Yoshihiro Maruyama, Kiyoshi Seya]
+title: "Lean-formalized proof of the internal language conjecture for homotopy type theory and elementary ∞-toposes"
+year: 2026
+arxiv: "2612.37071"
+url: https://arxiv.org/abs/2612.37071
+open: true
+note: Preprint of 22 December 2026, not refereed. It reports a formal proof in Lean of the internal language conjecture. We did not check the formal proof.

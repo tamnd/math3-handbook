@@ -1,0 +1,12 @@
+key: liu1996
+type: article
+authors: [Jun S. Liu]
+title: Nonparametric hierarchical Bayes via sequential imputations
+journal: Annals of Statistics
+volume: 24
+number: 3
+pages: 911-930
+year: 1996
+doi: 10.1214/aos/1032526949
+open: true
+note: Applies sequential imputation to Dirichlet process models. The remark on p. 922 states the rule of thumb that M weighted draws are worth M/(1 + var w) draws from the target.

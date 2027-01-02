@@ -1,0 +1,11 @@
+key: vonneumann1951b
+type: article
+authors: [John von Neumann]
+title: Eine Spektraltheorie für allgemeine Operatoren eines unitären Raumes
+journal: Mathematische Nachrichten
+volume: 4
+year: 1951
+pages: 258-281
+doi: 10.1002/mana.3210040124
+open: false
+note: In German. Proves that a polynomial in a contraction has norm at most the maximum of the polynomial on the unit disc. The volume carries the year 1950/51; Crossref gives 1950 and zbMATH gives 1951.
