@@ -1,0 +1,12 @@
+key: sontagwang1995
+type: article
+authors: [Eduardo D. Sontag, Yuan Wang]
+title: On characterizations of the input-to-state stability property
+journal: Systems & Control Letters
+volume: 24
+number: 5
+year: 1995
+pages: 351-359
+doi: 10.1016/0167-6911(94)00050-6
+open: false
+note: Proves that a system is input-to-state stable if and only if it has a smooth ISS-Lyapunov function. Not opened here; the content is as reported by Sontag (2008, Theorem 3.4).

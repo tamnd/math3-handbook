@@ -1,0 +1,13 @@
+# The labels of figs/A17/a17-pert-rates.py in Vietnamese.
+'$\varepsilon$': '$\varepsilon$'
+'$\text{move}$': '$\text{độ dịch chuyển}$'
+'$10^{-12}$': '$10^{-12}$'
+'$10^{-8}$': '$10^{-8}$'
+'$10^{-4}$': '$10^{-4}$'
+'$1$': '$1$'
+'$n = 2$': '$n = 2$'
+'$n = 4$': '$n = 4$'
+'$n = 10$': '$n = 10$'
+'$\text{Hermitian}$': '$\text{ma trận Hermite}$'
+alt:
+  a17-pert-rates: "Một đồ thị trên các thang lôgarit. Trục ngang là cỡ của thay đổi, từ 10 mũ -16 đến 1. Trục dọc là độ dịch chuyển của các trị riêng, từ 10 mũ -16 đến 1. Ba đường thẳng bắt đầu tại điểm (1, 1) ở bên phải và đi xuống về bên trái với các hệ số góc 1/2, 1/4 và 1/10; chúng thuộc về các ma trận N cỡ 2, 4 và 10. Một đường chéo nét đứt với hệ số góc 1 là cận cho các ma trận Hermite. Hai chấm đánh dấu thay đổi 10 mũ -10: một chấm trên đường của n = 10 tại độ dịch chuyển 0.1, và một chấm trên đường chéo tại độ dịch chuyển 10 mũ -10."

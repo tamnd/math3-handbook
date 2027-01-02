@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-fnpl-code.py in Vietnamese.
+alt:
+  g25-fnpl-code: "Một biểu đồ có q = 2, 3, 4, 5, 7, 8, 9 trên trục ngang và các số từ 0 đến 50 trên trục đứng. Với mỗi q, một chấm chỉ p-hạng, là 4, 7, 10, 16, 29, 28 và 37, và một vòng tròn chỉ (q^2 + q + 2)/2, là 4, 7, 11, 16, 29, 37 và 46. Với q = 2, 3, 5 và 7, chấm nằm trong vòng tròn. Với q = 4, 8 và 9, chấm nằm dưới vòng tròn."
