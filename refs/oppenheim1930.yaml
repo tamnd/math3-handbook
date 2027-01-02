@@ -1,0 +1,12 @@
+key: oppenheim1930
+type: article
+authors: [A. Oppenheim]
+title: Inequalities Connected with Definite Hermitian Forms
+journal: Journal of the London Mathematical Society
+volume: s1-5
+number: 2
+year: 1930
+pages: 114-119
+doi: 10.1112/jlms/s1-5.2.114
+open: false
+note: Source of the inequality det(A o B) >= det A times the product of the diagonal entries of B, for positive semidefinite A and B. We did not open the paper; title, volume, pages and year are from the Crossref record.

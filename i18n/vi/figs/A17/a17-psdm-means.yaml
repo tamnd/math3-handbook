@@ -1,0 +1,8 @@
+# The labels of figs/A17/a17-psdm-means.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$E(A)$': '$E(A)$'
+'$E(B)$': '$E(B)$'
+'$2(A : B)$': '$2(A : B)$'
+'$A \mathbin{\#} B$': '$A \mathbin{\#} B$'
+'$\tfrac12(A + B)$': '$\tfrac12(A + B)$'
+alt:
+  a17-psdm-means: "Năm hình elip có tâm tại gốc tọa độ. Hai hình elip nét đứt màu xám thuộc về A, cao và đứng thẳng, và về B, nghiêng dọc theo đường chéo; không hình nào chứa hình kia. Ba hình elip màu nằm giữa chúng, hình này nằm trong hình kế tiếp: hình nhỏ nhất cho trung bình điều hòa 2(A : B), hình ở giữa, được nối bằng một đường mảnh với nhãn của nó, cho trung bình nhân A # B, và hình lớn nhất cho trung bình cộng (A + B)/2."

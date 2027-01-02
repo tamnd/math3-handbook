@@ -1,0 +1,3 @@
+# The labels of figs/T6/t6-clfm-formation.py in Vietnamese.
+alt:
+  t6-clfm-formation: "Một dàn gồm sáu trường K_1, K_2, K_3, K_4, K_6, K_12, với K_1 ở dưới cùng và K_12 ở trên cùng. Các đoạn thẳng nối K_1 với K_2 và K_3, K_2 với K_4 và K_6, K_3 với K_6, và K_4 và K_6 với K_12, mỗi đoạn ghi bậc 2 hoặc 3 của nó. Bên cạnh mỗi trường là nhóm H^2 trên K_12 và bất biến của lớp cơ bản: Z/12 và 1/12 tại K_1, Z/6 và 1/6 tại K_2, Z/4 và 1/4 tại K_3, Z/3 và 1/3 tại K_4, Z/2 và 1/2 tại K_6, và Z/1 và 0 tại K_12."
