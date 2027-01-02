@@ -28,7 +28,7 @@ By @thm:swhc-axioms, $g^* w(\gamma_k) = w(E') = (1 + a_1) \cdots (1 + a_k)$, and
 *Step 3: all bundles.* The base $X$ is paracompact and Hausdorff. So by part 1 of @thm:clsp-classification there is a map $f \colon X \to \operatorname{Gr}_k$ with $E \cong f^* \gamma_k$. Naturality of both classes gives $e_2(E) = f^* e_2(\gamma_k) = f^* w_k(\gamma_k) = w_k(E)$.
 :::
 
-The proof does not use the splitting principle in its full form. It needs only the injectivity of $g^*$, which Chapter 2 proves with the flag bundle of $\gamma_k$. The flag bundle of an arbitrary $E$ is paracompact and Hausdorff, but Chapter 2 does not show that it is a base, and the Thom class of this chapter needs a base. So we pull back from the universal bundle in the place of the flag bundle.
+The proof does not use the splitting principle in its full form. It needs only the injectivity of $g^*$, which Chapter 2 proves with the flag bundle of $\gamma_k$. The flag bundle of an arbitrary $E$ is paracompact and Hausdorff. But Chapter 2 does not show that it is a base, and the Thom class of this chapter needs a base. So we pull back from the universal bundle in the place of the flag bundle.
 
 The proposition has two kinds of consequences. First, $w_k(E)$ is an obstruction. If $w_k(E) \neq 0$, then $e_2(E) \neq 0$, and part 5 of @prop:thsm-euler for $e_2$ shows that $E$ has no section without zeros. Chapter 2 gets this fact from the splitting $E \cong E' \oplus \varepsilon^1$ and the Whitney formula. Here it comes from the Thom class. Second, for an oriented bundle the top class $w_k(E)$ is the shadow of an integral class. If $w_k(E) \neq 0$, then $e(E) \neq 0$.
 

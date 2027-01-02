@@ -137,7 +137,7 @@ Conversely, let $e(E) = 0$. *Step 1.* The first construction after @lem:thsm-cel
 *Step 4.* By @lem:thsm-obstruction-cells, each coordinate map $f_\alpha \colon S^{n-1} \to S^{n-1}$ of $s'$ has the degree $0$. This degree is the degree of G9, up to sign, by @lem:oint-degree-homology. Part 1 of @thm:oint-hopf-degree, with $W = D^n$ and $n - 1 \geq 1$, extends $f_\alpha$ to a map $g_\alpha \colon D^n \to S^{n-1}$. @lem:thsm-cells with $A = Q$ and $Y = X$ gives a unit section over $X$. It has no zeros.
 :::
 
-Milnor and Stasheff prove the same result in the language of obstruction theory with local coefficients: for an oriented bundle over a CW complex, the top obstruction class is the Euler class [@milnorstasheff1974, Theorem 12.5, p. 147]. Their proof uses the Gysin sequence of the universal bundle, and it refers to Steenrod for the obstruction theory. Here the orientation of $E$ fixes the generator $u_b$ in each fibre, so no local coefficients occur. Classical obstruction theory takes its coefficients in $\pi_{n-1}(S^{n-1})$. For $n = 2$ this is $\pi_1(S^1)$, which is abelian, and here the degree takes its place.
+Milnor and Stasheff prove the same result with obstruction theory and local coefficients. For an oriented bundle over a CW complex, the top obstruction class is the Euler class [@milnorstasheff1974, Theorem 12.5, p. 147]. Their proof uses the Gysin sequence of the universal bundle, and it refers to Steenrod for the obstruction theory. Here the orientation of $E$ fixes the generator $u_b$ in each fibre, so no local coefficients occur. Classical obstruction theory takes its coefficients in $\pi_{n-1}(S^{n-1})$. For $n = 2$ this is $\pi_1(S^1)$, which is abelian, and here the degree takes its place.
 
 ## Examples
 
@@ -148,7 +148,7 @@ Milnor and Stasheff prove the same result in the language of obstruction theory 
 *Spheres.* The sphere $S^{2m}$ has a CW structure with one cell in dimension $0$ and one in dimension $2m$. Its tangent bundle has $\langle e, [S^{2m}] \rangle = 2$, so it has no section without zeros. On $S^{2m+1} \subseteq \mathbb{C}^{m+1}$ the field $x \mapsto i x$ has no zeros. This agrees with part 3 of @prop:thsm-euler. The rank $2m + 1$ is odd, so $2e = 0$, and $H^{2m+1}(S^{2m+1}) \cong \mathbb{Z}$ has no element of order $2$.
 
 ::: remark
-Let $M$ be a closed connected oriented smooth manifold of dimension $3$. Then $2 e(TM) = 0$ by part 3 of @prop:thsm-euler, and $H^3(M) \cong \mathbb{Z}$, so $e(TM) = 0$ and $\chi(M) = 0$ by @thm:thsm-tangent. If $M$ has a CW structure, the theorem gives a tangent field without zeros. Much more is true. Stiefel proved that $TM$ is trivial, so that $M$ has three tangent fields that are independent at each point. Milnor and Stasheff outline a proof in an exercise [@milnorstasheff1974, Problem 12-B]. It uses the formula of Wu from Section 3.7 and the fact $\pi_2(\mathrm{SO}(3)) = 0$.
+Let $M$ be a closed connected oriented smooth manifold of dimension $3$. Then $2 e(TM) = 0$ by part 3 of @prop:thsm-euler, and $H^3(M) \cong \mathbb{Z}$, so $e(TM) = 0$ and $\chi(M) = 0$ by @thm:thsm-tangent. If $M$ has a CW structure, the theorem gives a tangent field without zeros. Much more is true. Stiefel proved that $TM$ is trivial, so that $M$ has three tangent fields that are independent at each point. Milnor and Stasheff set the proof as an exercise, with two hints: the formula of Wu from Section 3.7 and the fact $\pi_2(\mathrm{SO}(3)) = 0$ [@milnorstasheff1974, Problem 12-B].
 :::
 
 ## The tangent bundle of an even sphere

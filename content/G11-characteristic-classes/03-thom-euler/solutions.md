@@ -55,7 +55,7 @@ title: Solutions
 
 ::: answer chk:thsm-obstruction
 
-1. The proof uses $n \geq 2$ in four places. First, $[S^{n-1}] = \partial \iota_n$ generates $H_{n-1}(S^{n-1})$. Second, in @lem:thsm-local-degree the boundary map of $(\mathbb{R}^n, \mathbb{R}^n \setminus 0)$ is injective in degree $n$. Third, the proof of @lem:thsm-difference shows that the class $\mu$ generates $H_{n-1}(\partial W)$, and it uses that $S^{n-1}$ is path connected. Fourth, in Step 4 the Hopf degree theorem needs $n - 1 \geq 1$. For $n = 1$ the theorem is true for a simple reason. An oriented line bundle has a continuous choice of a positive unit vector in each fibre, so it has a section without zeros, and then $e(E) = 0$ by part 5 of @prop:thsm-euler. So both conditions always hold.
+1. The proof uses $n \geq 2$ in four places. First, $[S^{n-1}] = \partial \iota_n$ generates $H_{n-1}(S^{n-1})$. Second, in @lem:thsm-local-degree the boundary map of $(\mathbb{R}^n, \mathbb{R}^n \setminus 0)$ is injective in degree $n$. Third, the proof of @lem:thsm-difference shows that the class $\mu$ generates $H_{n-1}(\partial W)$, and it uses that $S^{n-1}$ is path connected. Fourth, in Step 4 the Hopf degree theorem needs $n - 1 \geq 1$. For $n = 1$ the theorem is true for a simple reason. An oriented line bundle has a continuous choice of a positive unit vector in each fibre. So it has a section without zeros, and then $e(E) = 0$ by part 5 of @prop:thsm-euler. So both conditions always hold.
 2. If $n = 1$, then $X$ is a discrete set, and we choose a nonzero vector in each fibre. If $n \geq 2$, then $X = X^{n-1}$. Give $E$ a metric, by @prop:clsp-cw-paracompact and @prop:clsp-metric. The construction of sections over $Q$ after @lem:thsm-cells gives a unit section over $X^{n-1} = X$. That construction does not use the orientation.
 3. The sphere $S^2$ is a CW complex of dimension $2$, so @thm:thsm-obstruction gives a section without zeros. As in the example of plane bundles that are trivial in Section 3.8, the unit section $s$ and the vector $s^\perp$ form a frame, so $E$ is trivial.
 :::
@@ -226,12 +226,12 @@ func main() {
             Cup: map[int][][]int{0: {{k}}, 2: {{k}}, 4: {{k}}}}
         fmt.Printf("k = %d:         %s\n", k, row(b.SphereBundle()))
     }
-    fmt.Println("over S^2 x S^2, e = p x + q y; H^0 to H^5")
-    for _, pq := range [][2]int{{0, 0}, {1, 0}, {2, 0}, {1, 1}, {2, 4}, {6, 9}, {0, 5}} {
-        p, q := pq[0], pq[1]
-        b := gysin.Bundle{Ranks: []int{1, 0, 2, 0, 1}, K: 2,
-            Cup: map[int][][]int{0: {{p}, {q}}, 2: {{q, p}}}}
-        fmt.Printf("p = %d, q = %d:  %s\n", p, q, row(b.SphereBundle()))
+    fmt.Println("over S^2 x S^2, e = a x + b y; H^0 to H^5")
+    for _, ab := range [][2]int{{0, 0}, {1, 0}, {2, 0}, {1, 1}, {2, 4}, {6, 9}, {0, 5}} {
+        a, b := ab[0], ab[1]
+        bd := gysin.Bundle{Ranks: []int{1, 0, 2, 0, 1}, K: 2,
+            Cup: map[int][][]int{0: {{a}, {b}}, 2: {{b, a}}}}
+        fmt.Printf("a = %d, b = %d:  %s\n", a, b, row(bd.SphereBundle()))
     }
 }
 ```
@@ -244,14 +244,14 @@ k = 0:         Z         Z         Z         Z         Z         Z         Z    
 k = 1:         Z         0         0         0         0         0         0         Z
 k = 2:         Z         0         Z/2       0         Z/2       0         Z/2       Z
 k = 6:         Z         0         Z/6       0         Z/6       0         Z/6       Z
-over S^2 x S^2, e = p x + q y; H^0 to H^5
-p = 0, q = 0:  Z         Z         Z^2       Z^2       Z         Z
-p = 1, q = 0:  Z         0         Z         Z         0         Z
-p = 2, q = 0:  Z         0         Z + Z/2   Z         Z/2       Z
-p = 1, q = 1:  Z         0         Z         Z         0         Z
-p = 2, q = 4:  Z         0         Z + Z/2   Z         Z/2       Z
-p = 6, q = 9:  Z         0         Z + Z/3   Z         Z/3       Z
-p = 0, q = 5:  Z         0         Z + Z/5   Z         Z/5       Z
+over S^2 x S^2, e = a x + b y; H^0 to H^5
+a = 0, b = 0:  Z         Z         Z^2       Z^2       Z         Z
+a = 1, b = 0:  Z         0         Z         Z         0         Z
+a = 2, b = 0:  Z         0         Z + Z/2   Z         Z/2       Z
+a = 1, b = 1:  Z         0         Z         Z         0         Z
+a = 2, b = 4:  Z         0         Z + Z/2   Z         Z/2       Z
+a = 6, b = 9:  Z         0         Z + Z/3   Z         Z/3       Z
+a = 0, b = 5:  Z         0         Z + Z/5   Z         Z/5       Z
 ```
 
 The first four rows agree with (b). For $k = \pm 1$ we get the groups of $S^7$. For $\gamma$, with $k = -1$, the space $S(\gamma)$ is $S^7$, by Section 3.5.
@@ -260,7 +260,7 @@ The first four rows agree with (b). For $k = \pm 1$ we get the groups of $S^7$. 
 ::: solution exr:thsm-circle-surface
 (a) The groups of $M_g$ are $\mathbb{Z}$, $\mathbb{Z}^{2g}$ and $\mathbb{Z}$, and $e(E) = m \sigma$. The map $\cup e$ is the multiplication by $m$ from $H^0$ to $H^2$, and $0$ in all other degrees. In @eq:thsm-sphere-split, $C^0 = \mathbb{Z}$, $C^1 = \mathbb{Z}^{2g}$, $C^2 = \mathbb{Z}/m$ and $C^3 = 0$. Also $K^0 = 0$, $K^1 = \ker(m \colon \mathbb{Z} \to \mathbb{Z})$, $K^2 = H^1(M_g) = \mathbb{Z}^{2g}$ and $K^3 = H^2(M_g) = \mathbb{Z}$. The groups of $M_g$ are free, so $H^i(S(E)) \cong C^i \oplus K^i$. For $m \neq 0$, $K^1 = 0$, and we get $\mathbb{Z}$, $\mathbb{Z}^{2g}$, $\mathbb{Z}^{2g} \oplus \mathbb{Z}/m$, $\mathbb{Z}$. For $m = 0$, $K^1 = \mathbb{Z}$ and $C^2 = \mathbb{Z}$, and we get $\mathbb{Z}$, $\mathbb{Z}^{2g+1}$, $\mathbb{Z}^{2g+1}$, $\mathbb{Z}$.
 
-(b) If $m = 0$, then $e(E) = 0$, and $M_g$ is a CW complex of dimension $2$, by @prop:cell-surfaces. By @thm:thsm-obstruction, $E$ has a section $s$ without zeros. With a metric, $s / |s|$ and the unit vector orthogonal to it on the positive side form a frame, as in the example of plane bundles that are trivial in Section 3.8. So $E \cong \varepsilon^2$ and $S(E) \cong M_g \times S^1$, whose groups are those of (a) for $m = 0$. For $m \neq 0$ the group $H^1(S(E)) = \mathbb{Z}^{2g}$ has the rank $2g$, and not $2g + 1$. So $S(E)$ has the groups of $M_g \times S^1$ exactly if $m = 0$. For $m = 2 - 2g$ and $g \neq 1$ the groups of (a) are those of $S(TM_g)$ in Section 3.9. For $g = 1$ both give the torus of dimension $3$.
+(b) If $m = 0$, then $e(E) = 0$, and $M_g$ is a CW complex of dimension $2$, by @prop:cell-surfaces. By @thm:thsm-obstruction, $E$ has a section $s$ without zeros. With a metric, $s / |s|$ and the unit vector orthogonal to it on the positive side form a frame. This is the example of plane bundles that are trivial in Section 3.8. So $E \cong \varepsilon^2$ and $S(E) \cong M_g \times S^1$, whose groups are those of (a) for $m = 0$. For $m \neq 0$ the group $H^1(S(E)) = \mathbb{Z}^{2g}$ has the rank $2g$, and not $2g + 1$. So $S(E)$ has the groups of $M_g \times S^1$ exactly if $m = 0$. For $m = 2 - 2g$ and $g \neq 1$ the groups of (a) are those of $S(TM_g)$ in Section 3.9. For $g = 1$ both give the torus of dimension $3$.
 
 (c) Since $K^1 = 0$ and $C^1 = H^1(M_g)$, the map $p^*$ in @eq:thsm-sphere-split is an isomorphism $H^1(M_g) \to H^1(S(E))$. In degree $2$, $p^*$ maps $C^2 = \mathbb{Z}/m$ injectively into $H^2(S(E))$, and the class of $\sigma$ generates $C^2$. So $p^* \sigma$ has the order $|m|$.
 :::
@@ -324,32 +324,32 @@ Its derivative at $u = 0$ is $u \mapsto (\ell_1(u), \dots, \ell_m(u))$ on $v_0^\
 
 (c) By @lem:thsm-mod-two-zeros, $e_2(m \gamma) \frown [\mathbb{R}P^n] = i_* [\mathbb{R}P^{n-m}]$ in $H_{n-m}(\mathbb{R}P^n; \mathbb{Z}/2)$. This class is not $0$. Indeed, let $\beta$ be the generator of $H^1(\mathbb{R}P^{n-m}; \mathbb{Z}/2)$ and $\alpha$ that of $\mathbb{R}P^n$. Then $i^* \alpha = \beta$, since $\gamma$ restricts to the tautological bundle of $\mathbb{R}P^{n-m}$. By part 1 of @prop:pdual-cap-cup,
 $$ \langle \alpha^{n-m}, i_* [\mathbb{R}P^{n-m}] \rangle = \langle \beta^{n-m}, [\mathbb{R}P^{n-m}] \rangle = 1 , $$
-because $\beta^{n-m}$ is the nonzero element of $H^{n-m}(\mathbb{R}P^{n-m}; \mathbb{Z}/2)$ by @thm:cup-projective, and evaluation on the nonzero class of part 2 of @thm:pdual-fundamental-class is an isomorphism $H^{n-m} \to \mathbb{Z}/2$ by @thm:coh-uct over the field $\mathbb{Z}/2$. So $w_m(m \gamma) = e_2(m \gamma) \neq 0$, by @prop:thsm-top-class. For $m = n$ the zero set is $\mathbb{R}P^0$, one point $\mathbb{R} \mathbf{e}_0$, so $\langle w_n(n \gamma), [\mathbb{R}P^n] \rangle = 1$. The Whitney formula gives $w(m \gamma) = (1 + \alpha)^m$, with the top class $\alpha^m$, which agrees.
+because $\beta^{n-m}$ is the nonzero element of $H^{n-m}(\mathbb{R}P^{n-m}; \mathbb{Z}/2)$ by @thm:cup-projective. Evaluation on the nonzero class of part 2 of @thm:pdual-fundamental-class is an isomorphism $H^{n-m} \to \mathbb{Z}/2$, by @thm:coh-uct over the field $\mathbb{Z}/2$. So $w_m(m \gamma) = e_2(m \gamma) \neq 0$, by @prop:thsm-top-class. For $m = n$ the zero set is $\mathbb{R}P^0$, one point $\mathbb{R} \mathbf{e}_0$, so $\langle w_n(n \gamma), [\mathbb{R}P^n] \rangle = 1$. The Whitney formula gives $w(m \gamma) = (1 + \alpha)^m$, with the top class $\alpha^m$, which agrees.
 :::
 
 ::: solution exr:thsm-s2xs2
-(a) By @cor:swhc-kunneth with $R = \mathbb{Z}$ and $F = S^2$, the group $H^*(S^2 \times S^2)$ is free with the basis $1, x, y, x y$, in the degrees $0, 2, 2, 4$. Also $x^2 = \mathrm{pr}_1^*(\sigma^2) = 0$ and $y^2 = 0$. The map $\cup e$ is $1 \mapsto p x + q y$ from $H^0$ to $H^2$, with the matrix $\binom{p}{q}$, and $x \mapsto q \, x y$, $y \mapsto p \, x y$ from $H^2$ to $H^4$, with the matrix $(q \ \ p)$. Both matrices have the Smith normal form $d$, if $(p, q) \neq (0, 0)$. By @eq:thsm-sphere-split, $H^i(S(E)) \cong C^i \oplus K^i$:
+(a) By @cor:swhc-kunneth with $R = \mathbb{Z}$ and $F = S^2$, the group $H^*(S^2 \times S^2)$ is free with the basis $1, x, y, x y$, in the degrees $0, 2, 2, 4$. Also $x^2 = \mathrm{pr}_1^*(\sigma^2) = 0$ and $y^2 = 0$. The map $\cup e$ is $1 \mapsto a x + b y$ from $H^0$ to $H^2$, with the matrix $\binom{a}{b}$, and $x \mapsto b \, x y$, $y \mapsto a \, x y$ from $H^2$ to $H^4$, with the matrix $(b \ \ a)$. Both matrices have the Smith normal form $d$, if $(a, b) \neq (0, 0)$. By @eq:thsm-sphere-split, $H^i(S(E)) \cong C^i \oplus K^i$:
 
 | $i$ | $C^i$ | $K^i$ | $H^i(S(E))$ |
 | --- | --- | --- | --- |
 | $0$ | $\mathbb{Z}$ | $0$ | $\mathbb{Z}$ |
-| $1$ | $0$ | $\ker \binom{p}{q} = 0$ | $0$ |
-| $2$ | $\mathbb{Z}^2 / \mathbb{Z}(p, q) \cong \mathbb{Z} \oplus \mathbb{Z}/d$ | $0$ | $\mathbb{Z} \oplus \mathbb{Z}/d$ |
-| $3$ | $0$ | $\ker (q \ \ p) \cong \mathbb{Z}$ | $\mathbb{Z}$ |
+| $1$ | $0$ | $\ker \binom{a}{b} = 0$ | $0$ |
+| $2$ | $\mathbb{Z}^2 / \mathbb{Z}(a, b) \cong \mathbb{Z} \oplus \mathbb{Z}/d$ | $0$ | $\mathbb{Z} \oplus \mathbb{Z}/d$ |
+| $3$ | $0$ | $\ker (b \ \ a) \cong \mathbb{Z}$ | $\mathbb{Z}$ |
 | $4$ | $\mathbb{Z} / d \mathbb{Z}$ | $0$ | $\mathbb{Z}/d$ |
 | $5$ | $0$ | $H^4 = \mathbb{Z}$ | $\mathbb{Z}$ |
 
-For $(p, q) = (0, 0)$ all maps are $0$, and the groups are $\mathbb{Z}, \mathbb{Z}, \mathbb{Z}^2, \mathbb{Z}^2, \mathbb{Z}, \mathbb{Z}$, as for $S^2 \times S^2 \times S^1$.
+For $(a, b) = (0, 0)$ all maps are $0$, and the groups are $\mathbb{Z}, \mathbb{Z}, \mathbb{Z}^2, \mathbb{Z}^2, \mathbb{Z}, \mathbb{Z}$, as for $S^2 \times S^2 \times S^1$.
 
-(b) By exactness, $p^* \circ (\cup e) = 0$, so $p^*(p x + q y) = p x' + q y' = 0$. The map $p^*$ is a ring homomorphism, so $x'^2 = p^*(x^2) = 0$ and $y'^2 = 0$. In degree $4$, $K^4 = 0$, so $p^* \colon H^4(S^2 \times S^2) \to H^4(S(E))$ is onto, and $x' y' = p^*(x y)$ generates $H^4(S(E)) \cong \mathbb{Z}/d$.
+(b) By exactness, $p^* \circ (\cup e) = 0$, so $p^*(a x + b y) = a x' + b y' = 0$. The map $p^*$ is a ring homomorphism, so $x'^2 = p^*(x^2) = 0$ and $y'^2 = 0$. In degree $4$, $K^4 = 0$, so $p^* \colon H^4(S^2 \times S^2) \to H^4(S(E))$ is onto, and $x' y' = p^*(x y)$ generates $H^4(S(E)) \cong \mathbb{Z}/d$.
 
-(c) Let $E = \mathrm{pr}_1^* E_p$, with the bundle $E_p$ of Section 3.9. By part 1 of @prop:thsm-euler and @eq:thsm-clutching, $e(E) = \mathrm{pr}_1^*(p \sigma) = p x$. The same with $\mathrm{pr}_2$ gives $q y$. The formula of (a) holds for each bundle with $e(E) = p x + q y$.
+(c) Let $E = \mathrm{pr}_1^* E_f$, with the bundle $E_f$ of Section 3.9 for $m = a$. By part 1 of @prop:thsm-euler and @eq:thsm-clutching, $e(E) = \mathrm{pr}_1^*(a \sigma) = a x$. The same with $\mathrm{pr}_2$ gives $b y$. The formula of (a) holds for each bundle with $e(E) = a x + b y$.
 
-The second part of the output of the program in the solution of @exr:thsm-circle-cpn lists the groups for seven pairs $(p, q)$. Each row agrees with (a), with $d = \gcd(p, q)$, and the test `TestS2xS2` of the package checks three of the rows. For $d = 1$ the space $S(E)$ has the groups of $S^2 \times S^3$.
+The second part of the output of the program in the solution of @exr:thsm-circle-cpn lists the groups for seven pairs $(a, b)$. Each row agrees with (a), with $d = \gcd(a, b)$, and the test `TestS2xS2` of the package checks three of the rows. For $d = 1$ the space $S(E)$ has the groups of $S^2 \times S^3$.
 :::
 
 ::: solution exr:thsm-hyperplane
-(a) The value $s(L)$ is $0$ exactly if $v_n = 0$ for all $v \in L$, that is, if $L \in H$. Let $L_0 \in H$. Some coordinate $j < n$ is not $0$ on $L_0$. In the holomorphic chart of the lines $L = \mathbb{C} f(z)$, where $f(z)$ has the coordinate $1$ at the place $j$ and the coordinates $z_l$ at the other places, the map $f$ is a complex frame of $\gamma$. In the dual frame, $s$ has the coordinate $\sigma(z) = s(L)(f(z)) = z_n$. Its derivative is the projection onto the coordinate $z_n$, which is onto. So $s$ is transverse to the zero section, and in the chart $H$ is the set $z_n = 0$.
+(a) The value $s(L)$ is $0$ exactly if $v_n = 0$ for all $v \in L$, that is, if $L \in H$. Let $L_0 \in H$. Some coordinate $j < n$ is not $0$ on $L_0$. Let $f(z)$ have the coordinate $1$ at the place $j$ and the coordinates $z_l$ at the other places. In the holomorphic chart of the lines $L = \mathbb{C} f(z)$, the map $f$ is a complex frame of $\gamma$. In the dual frame, $s$ has the coordinate $\sigma(z) = s(L)(f(z)) = z_n$. Its derivative is the projection onto the coordinate $z_n$, which is onto. So $s$ is transverse to the zero section, and in the chart $H$ is the set $z_n = 0$.
 
 (b) Let $z \in H$. In the chart, $T_z \mathbb{C}P^n = \mathbb{C}^{n-1} \oplus \mathbb{C}$, with $T_z H = \mathbb{C}^{n-1} \oplus 0$, and $ds_z$ is the projection $P$ onto the last factor, followed by the frame. The orientation of $\nu_z$ in part 2 of @thm:thsm-zeros makes $ds_z|_{\nu_z}$ preserve the orientations. So vectors $n_1, n_2 \in \nu_z$ with $P n_1 = 1$ and $P n_2 = i$ form a positive basis of $\nu_z$. Let $b$ be a positive basis of $T_z H$ for its complex orientation, made from a complex basis. The vectors $n_1$ and $n_2$ differ from $(0, 1)$ and $(0, i)$ by vectors of $T_z H$. So the basis $n_1, n_2, b$ differs from $(0, 1), (0, i), b$ by a triangular matrix with $1$ on the diagonal. The basis $b, (0, 1), (0, i)$ is positive for the complex orientation of $\mathbb{C}P^n$. To move the pair $(0, 1), (0, i)$ to the front, each of its two vectors moves past the $2n - 2$ vectors of $b$. This is a permutation with the sign $(-1)^{2(2n-2)} = 1$. So $n_1, n_2, b$ is positive, and @eq:thsm-normal-first gives $H$ its complex orientation.
 
@@ -359,13 +359,13 @@ For $n = 1$ the right side is $\langle 1, [\mathrm{pt}] \rangle = 1$. Induction 
 :::
 
 ::: solution exr:thsm-self-intersection
-(a) Let $\pi \colon E \to M$ be the projection, and identify $M$ with the zero section. At a point $0_b$ the tangent space of $E$ is $E_b \oplus T_bM$, where $E_b$ is the tangent space of the fibre, that is, the vertical vectors, and $T_bM$ is the tangent space of the zero section. So the vertical vectors form a normal bundle $\nu$ of $M$ in $E$, and the identity map $\nu_{0_b} = E_b$ is an isomorphism $\nu \cong E$ of bundles over $M$. Orient $\nu$ by this isomorphism. By the choice of the orientation of the total space, a positive basis of $\nu_{0_b}$ followed by a positive basis of $T_bM$ is positive. So the rule @eq:thsm-normal-first gives $M$ its own orientation, and $M \cdot M = \langle e(\nu), [M] \rangle = \langle e(E), [M] \rangle$. For $\gamma$ over $\mathbb{C}P^1$, with the complex orientations, the two orders of the factors give the same orientation, since both factors have an even dimension. So @eq:thsm-gamma gives $M \cdot M = -1$, as in Section 3.6.
+(a) Let $\pi \colon E \to M$ be the projection, and identify $M$ with the zero section. At a point $0_b$ the tangent space of $E$ is $E_b \oplus T_bM$. Here $E_b$ is the tangent space of the fibre, that is, the vertical vectors, and $T_bM$ is the tangent space of the zero section. So the vertical vectors form a normal bundle $\nu$ of $M$ in $E$, and the identity map $\nu_{0_b} = E_b$ is an isomorphism $\nu \cong E$ of bundles over $M$. Orient $\nu$ by this isomorphism. By the choice of the orientation of the total space, a positive basis of $\nu_{0_b}$ followed by a positive basis of $T_bM$ is positive. So the rule @eq:thsm-normal-first gives $M$ its own orientation, and $M \cdot M = \langle e(\nu), [M] \rangle = \langle e(E), [M] \rangle$. For $\gamma$ over $\mathbb{C}P^1$, with the complex orientations, the two orders of the factors give the same orientation, since both factors have an even dimension. So @eq:thsm-gamma gives $M \cdot M = -1$, as in Section 3.6.
 
 (b) Let $z^{(d)} = (z_0^d, z_1^d, z_2^d)$. The fibre of $L_d$ at $[z]$ is the dual of the line $\mathbb{C} z^{(d)}$. If we replace $z$ by $\lambda z$, both $z^{(d)}$ and $F(z)$ are multiplied by $\lambda^d$, so $s_F$ is well defined. In the chart $z_2 = 1$ the map $(z_0, z_1) \mapsto (z_0^d, z_1^d, 1)$ is a smooth complex frame of $g_d^* \gamma$. In the dual frame, $s_F$ has the coordinate
 $$ \sigma(z_0, z_1) = z_0^d + z_1^d + 1 . $$
 This is holomorphic, with the complex derivative $(u, v) \mapsto d z_0^{d-1} u + d z_1^{d-1} v$. This linear map is onto $\mathbb{C}$ unless $z_0 = z_1 = 0$, and there $\sigma = 1 \neq 0$. So $s_F$ is transverse to the zero section in this chart. The polynomial $F$ is symmetric in $z_0, z_1, z_2$, so the same holds in the charts $z_0 = 1$ and $z_1 = 1$.
 
-(c) By part 2 of @thm:thsm-zeros, $ds$ is an isomorphism $\nu_C \to L_d|_C$ that preserves the orientations, so $e(\nu_C) = i^* e(L_d)$ by parts 1 and 2 of @prop:thsm-euler, where $i$ is the inclusion of $C$. By Section 3.9, $g_d^* h = d h$, so $e(L_d) = d h$ by part 1 of @prop:thsm-euler. By part 3 of @thm:thsm-zeros, $i_*[C] = e(L_d) \frown [\mathbb{C}P^2]$. With part 2 of @prop:pdual-cap-cup and (c) of @exr:thsm-hyperplane,
+(c) Let $i$ be the inclusion of $C$. By part 2 of @thm:thsm-zeros, $ds$ is an isomorphism $\nu_C \to L_d|_C$ that preserves the orientations. So $e(\nu_C) = i^* e(L_d)$ by parts 1 and 2 of @prop:thsm-euler. By Section 3.9, $g_d^* h = d h$, so $e(L_d) = d h$ by part 1 of @prop:thsm-euler. By part 3 of @thm:thsm-zeros, $i_*[C] = e(L_d) \frown [\mathbb{C}P^2]$. With part 2 of @prop:pdual-cap-cup and (c) of @exr:thsm-hyperplane,
 $$ C \cdot C = \langle i^* e(L_d), [C] \rangle = \langle e(L_d), e(L_d) \frown [\mathbb{C}P^2] \rangle = \langle (d h)^2, [\mathbb{C}P^2] \rangle = d^2 . $$
 For $d = 1$, $C$ is the line $z_0 + z_1 + z_2 = 0$. A linear change of the coordinates maps it to the line $S$ of Section 3.6, and $C \cdot C = 1 = S \cdot S$.
 :::
@@ -386,7 +386,7 @@ By @thm:thsm-tangent this is $(-1)^n \chi(M)$. For odd $n$, $\chi(M) = 0$ by @ex
 ::: solution exr:thsm-hopf
 (a) Let $C_f$ be the quotient of $S^k \sqcup D^{2k}$ by $y \sim f(y)$ for $y \in S^{2k-1}$. Define $\Psi \colon C_f \to \operatorname{Th}(E)$ by $q(0_b)$ on $b \in S^k$, and on the disc by
 $$ \Psi(y) = q \bigl( (1 - |y|) \, \psi(y / |y|) \bigr) \ \ (y \neq 0) , \qquad \Psi(0) = \infty . $$
-For $|y| = 1$ the vector is the zero vector over $p(\psi(y)) = f(y)$, so $\Psi$ respects the relation. Near $y = 0$ the vectors have a length more than $\tfrac12$, so their images lie in the neighbourhood $q(D_>)$ of $\infty$, and the neighbourhoods $q(\{ |v| > 1 - r \})$ show that $\Psi$ is continuous at $0$. So $\Psi$ is continuous. It is bijective: $\infty$ comes from $y = 0$, the zero vectors come from $S^k$, and a vector $r u$ with $u \in S(E)$ and $0 < r < 1$ comes from exactly one point $y = (1 - r) \psi^{-1}(u)$. The space $C_f$ is compact. The space $\operatorname{Th}(E)$ is the one-point compactification of $E$, by @def:cobd-thom-space, and $E$ is locally compact and Hausdorff, so $\operatorname{Th}(E)$ is Hausdorff. Hence $\Psi$ is a homeomorphism.
+For $|y| = 1$ the vector is the zero vector over $p(\psi(y)) = f(y)$, so $\Psi$ respects the relation. Near $y = 0$ the vectors have a length more than $\tfrac12$, so their images lie in the neighbourhood $q(D_>)$ of $\infty$. The neighbourhoods $q(\{ |v| > 1 - r \})$ show that $\Psi$ is continuous at $0$. So $\Psi$ is continuous. It is bijective: $\infty$ comes from $y = 0$, the zero vectors come from $S^k$, and a vector $r u$ with $u \in S(E)$ and $0 < r < 1$ comes from exactly one point $y = (1 - r) \psi^{-1}(u)$. The space $C_f$ is compact. The space $\operatorname{Th}(E)$ is the one-point compactification of $E$, by the remark after @def:cobd-thom-space, since the base $S^k$ is compact. The space $E$ is locally compact and Hausdorff, so $\operatorname{Th}(E)$ is Hausdorff. Hence $\Psi$ is a homeomorphism.
 
 (b) By (a), (a) of @exr:thsm-thom-space, @lem:thsm-disc and @thm:thsm-thom, we have isomorphisms
 $$ H^j(C_f) \cong H^j(\operatorname{Th}(E), \infty) \cong H^j(E, E_0) \cong H^{j-k}(S^k) \qquad (j \geq 1) , $$

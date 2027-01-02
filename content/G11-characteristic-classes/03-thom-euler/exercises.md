@@ -39,7 +39,7 @@ Let $k$ be odd, and let $E$ be an oriented bundle of rank $k$ over a base $B$, s
 :::
 
 ::: exercise exr:thsm-unit-sphere {level=1}
-Let $n \geq 2$, and let $S = S(TS^n)$ be the unit tangent bundle of $S^n$. Use the Gysin sequence of @thm:thsm-gysin and @thm:thsm-tangent to compute $H^*(S)$. Show that for even $n$ the groups are $\mathbb{Z}$, $\mathbb{Z}/2$ and $\mathbb{Z}$ in the degrees $0$, $n$ and $2n - 1$, and that for odd $n$ they are $\mathbb{Z}$ in the degrees $0$, $n - 1$, $n$ and $2n - 1$. All other groups are $0$. Compare with Section 3.5 for $n = 2$.
+Let $n \geq 2$, and let $S = S(TS^n)$ be the unit tangent bundle of $S^n$. Use the Gysin sequence of @thm:thsm-gysin and @thm:thsm-tangent to compute $H^*(S)$. Show that for even $n$ the groups are $\mathbb{Z}$, $\mathbb{Z}/2$ and $\mathbb{Z}$ in the degrees $0$, $n$ and $2n - 1$. Show that for odd $n$ they are $\mathbb{Z}$ in the degrees $0$, $n - 1$, $n$ and $2n - 1$. All other groups are $0$. Compare with Section 3.5 for $n = 2$.
 :::
 
 ::: exercise exr:thsm-top-sum {level=1}
@@ -132,7 +132,7 @@ Let $g \geq 0$ and $m \in \mathbb{Z}$. By Section 3.9 there is an oriented plane
 ::: exercise exr:thsm-degree-two {level=2}
 Let $g \colon \mathbb{C}P^1 \to \mathbb{C}P^1$ be the map $g[x_0 : x_1] = [x_0^2 : x_1^2]$, and let $E = g^* \gamma^*$, a complex line bundle with the complex orientation. Use the holomorphic charts $z = x_0 / x_1$ and $w = x_1 / x_0$.
 
-(a) Let $F \colon \mathbb{C}^2 \setminus 0 \to \mathbb{C}$ be smooth with $F(\lambda x) = \lambda^2 F(x)$ for all $\lambda \in \mathbb{C} \setminus 0$. Show that $F$ gives a smooth section $s_F$ of $E$, which is $\sigma(z) = F(z, 1)$ in the chart $z$ and the frame dual to $(z^2, 1)$, and $\sigma'(w) = F(1, w)$ in the chart $w$ and the frame dual to $(1, w^2)$. With $F = x_0^2 - x_1^2$ show that $\langle e(E), [\mathbb{C}P^1] \rangle = 2$.
+(a) Let $F \colon \mathbb{C}^2 \setminus 0 \to \mathbb{C}$ be smooth with $F(\lambda x) = \lambda^2 F(x)$ for all $\lambda \in \mathbb{C} \setminus 0$. Show that $F$ gives a smooth section $s_F$ of $E$. In the chart $z$ and the frame dual to $(z^2, 1)$ it is $\sigma(z) = F(z, 1)$, and in the chart $w$ and the frame dual to $(1, w^2)$ it is $\sigma'(w) = F(1, w)$. With $F = x_0^2 - x_1^2$ show that $\langle e(E), [\mathbb{C}P^1] \rangle = 2$.
 
 (b) For $t \geq 0$ let $F_t(x) = x_0^2 - x_1^2 + t \, x_0^3 \bar{x}_1 / |x|^2$. Find the coordinates $\sigma_t$ and $\sigma'_t$ of $s_{F_t}$ in the two charts. Show that a zero of a section with the coordinate $\sigma$ in these charts and frames is nondegenerate if $|\partial \sigma| \neq |\bar\partial \sigma|$, and that then its sign is the sign of $|\partial \sigma|^2 - |\bar\partial \sigma|^2$. Here $\partial$ and $\bar\partial$ are the complex derivatives.
 
@@ -186,13 +186,13 @@ Let $1 \leq m \leq n$, and let $\gamma = \gamma^1_n$ over $\mathbb{R}P^n$, with 
 :::
 
 ::: exercise exr:thsm-s2xs2 {level=2}
-Let $x$ and $y$ be the pullbacks to $S^2 \times S^2$ of a generator $\sigma$ of $H^2(S^2)$ by the two projections. Let $E$ be an oriented plane bundle over $S^2 \times S^2$ with $e(E) = p x + q y$, and let $d = \gcd(p, q)$.
+Let $x$ and $y$ be the pullbacks to $S^2 \times S^2$ of a generator $\sigma$ of $H^2(S^2)$ by the two projections. Let $E$ be an oriented plane bundle over $S^2 \times S^2$ with $e(E) = a x + b y$ with $a, b \in \mathbb{Z}$, and let $d = \gcd(a, b)$.
 
-(a) Compute $H^*(S(E))$ by @eq:thsm-sphere-split. Show that for $(p, q) \neq (0, 0)$ the groups are $\mathbb{Z}$, $0$, $\mathbb{Z} \oplus \mathbb{Z}/d$, $\mathbb{Z}$, $\mathbb{Z}/d$ and $\mathbb{Z}$ in the degrees $0$ to $5$, and find them for $(p, q) = (0, 0)$.
+(a) Compute $H^*(S(E))$ by @eq:thsm-sphere-split. Show that for $(a, b) \neq (0, 0)$ the groups are $\mathbb{Z}$, $0$, $\mathbb{Z} \oplus \mathbb{Z}/d$, $\mathbb{Z}$, $\mathbb{Z}/d$ and $\mathbb{Z}$ in the degrees $0$ to $5$, and find them for $(a, b) = (0, 0)$.
 
-(b) Let $x' = p^* x$ and $y' = p^* y$. Show that $p x' + q y' = 0$, $x'^2 = y'^2 = 0$, and that $x' y'$ generates $H^4(S(E))$.
+(b) Let $x' = p^* x$ and $y' = p^* y$. Show that $a x' + b y' = 0$, $x'^2 = y'^2 = 0$, and that $x' y'$ generates $H^4(S(E))$.
 
-(c) For each $p$, find a bundle $E$ with $e(E) = p x$. Compare (a) with the output of the program `examples/G11/gysin/cmd/circles` in the solution of @exr:thsm-circle-cpn.
+(c) For each $a \in \mathbb{Z}$, find a bundle $E$ with $e(E) = a x$. Compare (a) with the output of the program `examples/G11/gysin/cmd/circles` in the solution of @exr:thsm-circle-cpn.
 :::
 
 ::: exercise exr:thsm-hyperplane {level=3}

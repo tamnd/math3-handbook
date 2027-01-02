@@ -2,7 +2,7 @@
 title: The Thom isomorphism and the Euler class
 ---
 
-Each tangent vector field on $S^2$ has a zero, and G9 counts the zeros of a field with signs: the sum is the Euler characteristic. This chapter moves the count into cohomology. An oriented real bundle $E$ of rank $k$ over a base $B$ gets a class $e(E) \in H^k(B; \mathbb{Z})$, the Euler class. If $E$ has a section without zeros, then $e(E) = 0$. The zeros of a generic section form a submanifold whose dual class is $e(E)$, and for the tangent bundle of a closed oriented manifold $M$ the value of $e(TM)$ on $[M]$ is $\chi(M)$.
+Each tangent vector field on $S^2$ has a zero, and G9 counts the zeros of a field with signs: the sum is the Euler characteristic. This chapter moves the count into cohomology. An oriented real bundle $E$ of rank $k$ over a base $B$ gets a class $e(E) \in H^k(B; \mathbb{Z})$, the Euler class. If $E$ has a section without zeros, then $e(E) = 0$. The zeros of a generic section form a submanifold whose dual class is $e(E)$. For the tangent bundle of a closed oriented manifold $M$, the value of $e(TM)$ on $[M]$ is $\chi(M)$.
 
 ::: figure fig:thsm-fields {fig=g11-thsm-fields width=0.9}
 Two tangent fields on $S^2$, from Section 3.1. Their indices add up to $\chi(S^2) = 2$. (a) The height field $v$ of @eq:thsm-height flows up the meridians from the source $S$ to the sink $N$. Each zero has the index $1$. (b) The field $w$ near its only zero $N$, in the chart $z$. Its flow lines are the images of the horizontal lines of the plane, and they are circles through $N$. The zero has the index $2$.

@@ -2,7 +2,7 @@
 title: Computing with the Euler class
 ---
 
-This section computes Euler numbers and cohomology groups in examples. Over a surface we count the zeros of a section, also zeros that are not transverse. For a sphere bundle we split the Gysin sequence into short pieces. The code is the Go package `examples/G11/gysin`, with tests, and the command `gysin/cmd/gysintable` prints the tables below.
+This section computes Euler numbers and cohomology groups in examples. Over a surface we count the zeros of a section, also zeros that are not transverse. For a sphere bundle we split the Gysin sequence into short pieces. The code is the Go package `examples/G11/gysin`, with tests, and the command `gysin/cmd/gysintable` prints the table below.
 
 ## Isolated zeros
 
@@ -37,7 +37,7 @@ The proof works with each choice of charts and trivializations at the zeros. Cha
 
 Let $S^2$ have the orientation as the boundary of the ball. We use two charts,
 $$ z(x) = \frac{x_1 + i x_2}{1 + x_3} \ \text{ on } S^2 \setminus \{ -\mathbf{e}_3 \} , \qquad w(x) = \frac{x_1 - i x_2}{1 - x_3} \ \text{ on } S^2 \setminus \{ \mathbf{e}_3 \} . $$
-On the overlap $z w = (x_1^2 + x_2^2)/(1 - x_3^2) = 1$. At $\mathbf{e}_3$ the chart $z$ maps the basis $\mathbf{e}_1, \mathbf{e}_2$ to $1, i$, and the outward normal $\mathbf{e}_3$ followed by $\mathbf{e}_1, \mathbf{e}_2$ is a positive basis of $\mathbb{R}^3$. So $z$ is positive at $\mathbf{e}_3$, and on its connected domain. At $-\mathbf{e}_3$ the basis $\mathbf{e}_1, \mathbf{e}_2$ is negative, and $w$ maps it to $\tfrac12, -\tfrac{i}{2}$, which is a negative basis of $\mathbb{C}$. So $w$ is also positive.
+On the overlap $z w = (x_1^2 + x_2^2)/(1 - x_3^2) = 1$. At $\mathbf{e}_3$ the chart $z$ maps the basis $\mathbf{e}_1, \mathbf{e}_2$ to $\tfrac12, \tfrac{i}{2}$, a positive basis of $\mathbb{C}$, and the outward normal $\mathbf{e}_3$ followed by $\mathbf{e}_1, \mathbf{e}_2$ is a positive basis of $\mathbb{R}^3$. So $z$ is positive at $\mathbf{e}_3$, and on its connected domain. At $-\mathbf{e}_3$ the basis $\mathbf{e}_1, \mathbf{e}_2$ is negative, and $w$ maps it to $\tfrac12, -\tfrac{i}{2}$, which is a negative basis of $\mathbb{C}$. So $w$ is also positive.
 
 Let $p(z) = a_0 + a_1 z + a_2 z^2$ with complex coefficients, not all $0$. Let $V$ be the field that is $p(z)$ in the chart $z$. The derivative of $w = 1/z$ is the multiplication by $-1/z^2 = -w^2$. So in the chart $w$ the field is
 $$ q(w) = -w^2 \, p(1/w) = -a_0 w^2 - a_1 w - a_2 . $$ {#eq:thsm-riemann}
@@ -83,7 +83,7 @@ The class $x = p^* h$ generates $H^2(S)$, and $x^2 = p^*(h^2)$ generates $H^4(S)
 
 *Unit tangent bundles of surfaces.* Let $g \geq 0$, and let $S = S(TM_g)$. By @prop:cell-surfaces and @thm:coh-uct, $H^*(M_g) = (\mathbb{Z}, \mathbb{Z}^{2g}, \mathbb{Z})$, and $H^2(M_g)$ has the generator $\sigma$ with $\langle \sigma, [M_g] \rangle = 1$. So $e(TM_g) = (2 - 2g) \sigma$, and $\cup e$ is the multiplication by $2 - 2g$ from $H^0$ to $H^2$. It is $0$ on $H^1$ and on $H^2$, since $H^3(M_g) = H^4(M_g) = 0$. For $g \neq 1$, @eq:thsm-sphere-split gives
 $$ H^*(S) = \bigl( \mathbb{Z}, \ \mathbb{Z}^{2g}, \ \mathbb{Z}^{2g} \oplus \mathbb{Z}/(2g - 2), \ \mathbb{Z} \bigr) \quad \text{in the degrees } 0 \text{ to } 3 . $$
-In degree $2$ the cokernel is $\mathbb{Z}/(2g - 2)$, and the kernel is all of $H^1(M_g)$. For $g = 0$ we get $(\mathbb{Z}, 0, \mathbb{Z}/2, \mathbb{Z})$, the groups of $\mathbb{R}P^3$ by @prop:coh-rpn, as in Section 3.5. For $g = 1$ the Euler class is $0$, and the groups are $(\mathbb{Z}, \mathbb{Z}^3, \mathbb{Z}^3, \mathbb{Z})$. Indeed $TM_1$ is trivial, so $S \cong M_1 \times S^1$ is the torus of dimension $3$.
+In degree $2$ the cokernel is $\mathbb{Z}/(2g - 2)$, and the kernel is all of $H^1(M_g)$. For $g = 0$ we get $(\mathbb{Z}, 0, \mathbb{Z}/2, \mathbb{Z})$, the groups of $\mathbb{R}P^3$ by @prop:coh-rpn, as in Section 3.5. For $g = 1$ the Euler class is $0$, and the groups are $(\mathbb{Z}, \mathbb{Z}^3, \mathbb{Z}^3, \mathbb{Z})$. Indeed $TM_1$ is trivial, since the torus $M_1 = S^1 \times S^1$ has the two tangent fields $\partial_{\theta_1}$ and $\partial_{\theta_2}$, which are independent at each point. So $S \cong M_1 \times S^1$ is the torus of dimension $3$.
 
 ## A program
 
