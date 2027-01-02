@@ -2,4 +2,4 @@ title: The Thom isomorphism and the Euler class
 budget: 32
 concepts: [oriented-vector-bundle, thom-class, thom-isomorphism, euler-class, gysin-sequence]
 figures: [g11-thsm-fields, g11-thsm-thom-class, g11-thsm-gysin, g11-thsm-dual, g11-thsm-zeros, g11-thsm-cell]
-sources: [hatcher2002, milnorstasheff1974]
+sources: [hatcher2002, milnorstasheff1974, mathlib2026]
