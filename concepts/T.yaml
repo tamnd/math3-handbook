@@ -4044,3 +4044,21 @@
     en: [cohomologically trivial]
   home: T6/01-tate-cohomology/08-tcoh-cohomologically-trivial
   prerequisites: [tate-cohomology, sylow-subgroup]
+- id: invariant-map
+  term:
+    en: invariant map of a local field
+    vi: ánh xạ bất biến của một trường địa phương
+  forms:
+    en: [invariant map, local invariant, local invariants]
+    vi: [ánh xạ bất biến, bất biến địa phương]
+  home: T6/03-local-galois-cohomology/03-lgco-unramified
+  prerequisites: [brauer-group, local-field, unramified-extension]
+- id: period-index
+  term:
+    en: period and index of a central simple algebra
+    vi: chu kỳ và chỉ số của một đại số đơn tâm
+  forms:
+    en: [period and index, period of a central simple algebra, index of a central simple algebra]
+    vi: [chu kỳ và chỉ số, chu kỳ của đại số, chỉ số của đại số]
+  home: T6/03-local-galois-cohomology/07-lgco-algebras
+  prerequisites: [central-simple-algebra, brauer-group, invariant-map]

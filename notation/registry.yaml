@@ -13762,6 +13762,8 @@ symbols:
     local:
       - scope: T8
         meaning: 'the index of a polynomial P in several variables at a point, for given weights of the variables, as \operatorname{ind} P'
+      - scope: T6/03-local-galois-cohomology
+        meaning: 'the index of a central simple algebra A, the degree of the division algebra in its class, as ind(A)'
   # N7 Functional Analysis, Chapter 10
   - latex: '\tilde e_{.}'
     meaning: the vectors T e_n / s_n of the Schmidt expansion of a compact operator T
@@ -18850,6 +18852,9 @@ symbols:
     meaning: 'the group of the Brauer classes of k that L splits'
     concept: crossed-product-algebra
     volume: A10
+    local:
+      - scope: T6/03-local-galois-cohomology
+        meaning: 'the unramified part of Br(K), the classes split by some K_n, as Br(K^ur/K)'
   - latex: 'B_r^{p,q}'
     meaning: 'the subobject of the first page at (p, q) that is a coboundary before page r'
     concept: page-spectral-sequence
@@ -23744,6 +23749,8 @@ symbols:
     local:
       - scope: G26/07-alexandrov-fenchel
         meaning: 'the permanent of the matrix with the rows b_1, ..., b_k, as per(b_1, ..., b_k)'
+      - scope: T6/03-local-galois-cohomology
+        meaning: 'the period of a central simple algebra A, the order of its class in Br(K), as per(A)'
   # G26 Convex Geometry, Chapter 4
   - latex: 'h_i(P)'
     meaning: 'the entry i of the h-vector of a simple or simplicial polytope P; for a simple P the number of vertices with i edges that go down'
@@ -25923,4 +25930,17 @@ symbols:
   - latex: '\operatorname{Ver}'
     meaning: 'the transfer G^ab -> H^ab for a subgroup H of finite index in G'
     concept: transfer-homomorphism
+    volume: T6
+  # T6 Class Field Theory, Chapter 3
+  - latex: '\operatorname{Frob}'
+    meaning: 'the arithmetic Frobenius of the unramified extension K_n/K of a local field, Frob(x) = x^q modulo the maximal ideal'
+    concept: frobenius-automorphism
+    volume: T6
+  - latex: '.^{\mathrm{sep}}'
+    meaning: 'a separable closure of a field K, as K^sep'
+    concept: absolute-galois-group
+    volume: T6
+  - latex: '\operatorname{inv}_{.}'
+    meaning: 'the invariant map of a local field K, Br(K) -> Q/Z, as inv_K; for a finite Galois extension L/K the invariant of H^2(Gal(L/K), L^x), as inv_{L/K}'
+    concept: invariant-map
     volume: T6
