@@ -31,7 +31,7 @@ Chỉ ra rằng $x^3 + 2x^2 + 10x - 20$ không có nghiệm hữu tỉ bằng c�
 :::
 
 ::: exercise exr:rena-flos-root {level=2 source=boncompagni1862}
-Tính nghiệm của Flos tới 13 chữ số theo hai cách: bằng quy tắc Cardano cho @eq:rena-flos-depressed, và bằng phương pháp Newton. Sau đó chỉ ra rằng $1;22,7,42,33,4,40$ của Fibonacci lớn hơn nghiệm $3.2 \cdot 10^{-11}$.
+Tính nghiệm của Flos tới 13 chữ số thập phân theo hai cách: bằng quy tắc Cardano cho @eq:rena-flos-depressed, và bằng phương pháp Newton. Sau đó chỉ ra rằng $1;22,7,42,33,4,40$ của Fibonacci lớn hơn nghiệm một lượng $3.2 \cdot 10^{-11}$.
 :::
 
 ::: exercise exr:rena-flos-field {level=2}

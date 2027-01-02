@@ -1,7 +1,7 @@
 ---
 title: Căn bậc hai của các số âm
 source: content/F12-history-of-mathematics/07-fibonacci-and-the-cubic/05-rena-imaginary.md
-source_hash: "2c186f41"
+source_hash: "d868d537"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Chương XXXVII của Ars Magna bàn về các quy tắc có một số âm. M�
 
 ## Trường hợp mà quy tắc không thể tránh
 
-Bài toán của chương XXXVII có một lối thoát dễ dàng: nó không có đáp số, vì hai số thực có tổng bằng 10 có tích nhiều nhất là 25. Phương trình bậc ba không có lối thoát như vậy. Chương XII bàn về lập phương bằng các vật và một số, $x^3 = px + q$, và quy tắc của chương lấy căn bậc hai của $(q/2)^2 - (p/3)^3$. Với $x^3 = 15x + 4$, số này là $4 - 125 = -121$. Nhưng $4^3 = 64 = 60 + 4$, nên 4 là một nghiệm. Quy tắc cần căn của một số âm để đi tới một nghiệm có tồn tại.
+Bài toán của chương XXXVII có một lối thoát dễ dàng: nó không có đáp số, vì hai số thực có tổng bằng 10 có tích nhiều nhất là 25. Phương trình bậc ba không có lối thoát như vậy. Chương XII bàn về lập phương bằng các vật và một số, $x^3 = px + q$, và quy tắc của chương lấy căn bậc hai của $(q/2)^2 - (p/3)^3$. Với $x^3 = 15x + 4$, số này là $4 - 125 = -121$. Nhưng $4^3 = 64 = 60 + 4$, nên 4 là một nghiệm. Quy tắc cần căn của một số âm để đi tới một nghiệm thật sự tồn tại.
 
 Để thấy khi nào điều này xảy ra, hãy viết một phương trình bậc ba thực dưới dạng $t^3 + pt + q = 0$, như trong @thm:rrt-cardano, với $p$ và $q$ mang dấu bất kỳ. Phương trình bậc ba $x^3 = px + q$ của chương XII là trường hợp có các hệ số $-p$ và $-q$. Ở dạng này, số nằm dưới căn luôn là $D = (q/2)^2 + (p/3)^3$. Dấu của $D$ quyết định phương trình bậc ba có bao nhiêu nghiệm thực. @fig:rena-casus cho thấy hai mặt của câu hỏi.
 
@@ -54,7 +54,7 @@ Cho $f \in \mathbb{Q}[x]$ là một đa thức bậc ba bất khả quy có ba n
 
 Một mở rộng căn là đỉnh của một tháp các trường, trong đó mỗi bước ghép thêm một căn của một phần tử của bước trước (@def:kumm-radical-extension). Cuốn sách này không chứng minh định lý. A5 chứng minh nó, trên mọi trường thực, trong @exr:kumm-casus và lời giải của bài đó. Không có chứng minh nào trong chương này dùng nó.
 
-*Phát biểu lại mất đi những gì.* Cardano thấy một quy tắc thất bại trong một số trường hợp của chương XII, và ông không nói rằng sự thất bại có một lý do. Định lý nói rằng sự thất bại thuộc về phương trình bậc ba chứ không thuộc về quy tắc. Nó cũng cần trường các số thực và khái niệm về mọi công thức căn thức, những điều mà không tác giả nào của chương này có.
+*Phát biểu lại mất đi những gì.* Cardano thấy một quy tắc thất bại trong một số trường hợp của chương XII, và ông không nói rằng sự thất bại có một lý do. Định lý nói rằng sự thất bại thuộc về phương trình bậc ba chứ không thuộc về quy tắc. Nó cũng cần trường các số thực và khái niệm về mọi công thức căn thức, những điều mà không tác giả nào được bàn tới trong chương này có.
 
 ::: check chk:rena-imaginary
 

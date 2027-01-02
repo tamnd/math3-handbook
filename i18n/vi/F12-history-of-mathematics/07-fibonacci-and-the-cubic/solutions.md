@@ -89,7 +89,7 @@ Các giá trị là $f(1) = -7$, $f(-1) = -29$, $f(2) = 16$, $f(-2) = -40$, $f(4
 :::
 
 ::: solution exr:rena-flos-root
-Ở đây $D = 5240/27 = 194.0740740741$. Quy tắc cho $y = \sqrt[3]{\sqrt D + q/2} - \sqrt[3]{\sqrt D - q/2}$, và $x = y - 2/3 = 1.3688081078214$. Bước Newton là $x \mapsto x - f(x)/f^{\prime}(x)$ với $f^{\prime}(x) = 3x^2 + 4x + 10$. Bắt đầu từ $x = 1$, nó đạt tới cùng 13 chữ số đó. Các phân số chính xác cho $1;22,7,42,33,4,40 = 1.3688081078532\dots$. Hiệu với nghiệm, tính tới 40 chữ số, là $3.19 \cdot 10^{-11}$.
+Ở đây $D = 5240/27 = 194.0740740741$. Quy tắc cho $y = \sqrt[3]{\sqrt D + q/2} - \sqrt[3]{\sqrt D - q/2}$, và $x = y - 2/3 = 1.3688081078214$. Bước Newton là $x \mapsto x - f(x)/f^{\prime}(x)$ với $f^{\prime}(x) = 3x^2 + 4x + 10$. Bắt đầu từ $x = 1$, nó đạt tới cùng 13 chữ số thập phân đó. Các phân số chính xác cho $1;22,7,42,33,4,40 = 1.3688081078532\dots$. Hiệu với nghiệm, tính tới 40 chữ số, là $3.19 \cdot 10^{-11}$.
 :::
 
 ::: solution exr:rena-flos-field

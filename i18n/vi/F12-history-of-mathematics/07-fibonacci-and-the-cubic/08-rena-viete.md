@@ -31,7 +31,7 @@ Trước hết cho $0 < \theta < \pi$. Khi đó $\varphi_0$ nằm trong $(0, \pi
 Bây giờ cho $\theta = 0$, nên $q = 2m^3$. Khi đó $x_0 = 2m$ và $x_1 = x_2 = 2m\cos\frac{2\pi}{3} = -m$. Và $(x - 2m)(x + m)^2 = x^3 - 3m^2x - 2m^3 = x^3 - px - q$. Cuối cùng cho $\theta = \pi$, nên $q = -2m^3$. Khi đó $x_0 = x_1 = 2m\cos\frac{\pi}{3} = m$ và $x_2 = 2m\cos(-\pi) = -2m$. Và $(x - m)^2(x + 2m) = x^3 - 3m^2x + 2m^3 = x^3 - px - q$. Trong cả hai trường hợp ở đầu mút, danh sách cho các nghiệm cùng với bội của chúng.
 :::
 
-@fig:rena-viete cho thấy phương pháp này dưới dạng một hình vẽ. Ba góc $\varphi_k$ khác nhau $2\pi/3$. Các điểm tương ứng của chúng trên đường tròn bán kính $2m$ là các đỉnh của một tam giác đều, và các nghiệm là tọa độ thứ nhất của các đỉnh.
+@fig:rena-viete cho thấy phương pháp này dưới dạng một hình vẽ. Ba góc $\varphi_k$ hơn kém nhau $2\pi/3$. Các điểm tương ứng của chúng trên đường tròn bán kính $2m$ là các đỉnh của một tam giác đều, và các nghiệm là tọa độ thứ nhất của các đỉnh.
 
 ::: figure fig:rena-viete {fig=f12-rena-viete width=0.7}
 Đường tròn bán kính $2m = 2\sqrt 5$ cho $x^3 = 15x + 4$. Ba điểm tại các góc $\varphi_0$, $\varphi_1$ và $\varphi_2$ tạo thành một tam giác đều. Tọa độ thứ nhất của chúng là các nghiệm $4$, $-2 + \sqrt 3$ và $-2 - \sqrt 3$, được đánh dấu trên trục.
