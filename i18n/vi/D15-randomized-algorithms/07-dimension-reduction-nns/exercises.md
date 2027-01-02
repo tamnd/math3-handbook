@@ -117,4 +117,4 @@ theorem dimr_D_pos (ε : ℝ) (h0 : 0 < ε) (h1 : ε < 1) :
 - Một người bạn nói rằng một ánh xạ từ $10^4$ chiều xuống $300$ chiều phải làm mất thông tin. Câu này đúng theo nghĩa nào, và vì sao nó không mâu thuẫn với @sec:dimr-opening?
 - @thm:dimr-lsh chỉ thắng một phép tìm kiếm toàn bộ khi $n$ lớn. Với phép lấy mẫu bit và $c = 2$, khi nào $kL$ lớn hơn $n$?
 - *Dạy lại cho người khác.* Hãy giải thích @prop:dimr-minhash trên bảng trong mười phút. Bắt đầu với hai tập nhỏ, và chỉ ra vì sao phần tử đầu tiên của hợp có phân phối đều.
-- Dự án: lưu các tập từ của vài trăm văn bản ngắn bằng các bảng MinHash, và tìm các bản gần giống. Ghi lại $k$, $L$, các hạt giống và tỷ lệ các cặp gần giống tìm được.
+- Dự án: lưu các tập từ của vài trăm văn bản ngắn bằng các bảng MinHash, và tìm các bản gần giống. Ghi lại $k$, $L$, các hạt giống và tỉ lệ các cặp gần giống tìm được.

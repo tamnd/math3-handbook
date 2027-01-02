@@ -34,7 +34,7 @@ Chúng tôi không mở được 9 bài báo khác và 2 cuốn sách, nên ch�
 
 ## Đi tiếp từ đây
 
-Chương 8 nghiên cứu các hàm $f$ với $f(A) \preceq f(B)$ mỗi khi $A \preceq B$. Các lũy thừa $t^r$ với $0 \le r \le 1$ và hàm $t/(1 + t)$ của @ex:psdm-t-over-1-plus-t là các ví dụ đầu tiên, và định lý Löwner mô tả tất cả các hàm này. Phép kiểm tra bằng khối của Mục 7.2 và tích Schur sẽ trở lại ở đó.
+Chương 8 nghiên cứu các hàm $f$ với $f(A) \preceq f(B)$ mỗi khi $A \preceq B$. Các lũy thừa $t^r$ với $0 \le r \le 1$ và hàm $t/(1 + t)$ của @ex:psdm-t-over-1-plus-t là các ví dụ đầu tiên, và định lý Löwner mô tả tất cả các hàm này. Phép kiểm tra khối của Mục 7.2 và tích Schur sẽ trở lại ở đó.
 
 Belton, Guillot, Khare và Putinar theo dõi tính dương của ma trận qua hình học khoảng cách và giải tích điều hòa. Họ ghi nhận rằng các kết quả của Schoenberg về các hàm xác định dương được dùng trong học máy [@beltonguillotkhareputinar2019, Remark 2.13]. Lawson và Lim chỉ ra rằng trung bình nhân là trung điểm mêtric duy nhất của $A$ và $B$ đối với một khoảng cách Riemann trên các ma trận xác định dương [@lawsonlim2021, Section 4]. Họ cũng xét các trung bình của nhiều hơn hai ma trận, và các trung bình này dùng để lấy trung bình dữ liệu trong thống kê, ra đa và chẩn đoán hình ảnh y khoa [@lawsonlim2021, Section 2 and Section 5]. Tập C4 dùng nón các ma trận nửa xác định dương cho các bài toán quy hoạch nửa xác định. Trong thông tin lượng tử, các ánh xạ dương hoàn toàn với $\operatorname{tr}\Psi(X) = \operatorname{tr} X$ là các kênh [@watrous2018, Section 2.2], và tập C38 nghiên cứu các trạng thái và các kênh. Tập C1 dùng phần bù Schur cho phép khử, và tập N7 bàn về các toán tử dương trên các không gian Hilbert.
 

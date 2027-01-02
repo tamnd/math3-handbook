@@ -58,7 +58,7 @@ Lấy $x_i = i - \tfrac12$. Khi đó $1/(x_i + x_j) = 1/(i + j - 1)$, và ma tr�
 Ta gọi $D \in H_n$ là một **ma trận xác định âm có điều kiện** khi $x^*Dx \le 0$ với mọi $x \in \mathbb{C}^n$ có $x_1 + \dots + x_n = 0$.
 :::
 
-Tên gọi này đã cũ, và bất đẳng thức không ngặt, tức là $x^*Dx$ có thể bằng $0$. Chẳng hạn, $-A$ là xác định âm có điều kiện với mọi $A \succeq 0$. Ma trận $[a_i + \bar a_j]$ là xác định âm có điều kiện với mọi $a \in \mathbb{C}^n$. Thật vậy,
+Tên gọi này đã cũ, và bất đẳng thức không ngặt. Chẳng hạn, $-A$ là xác định âm có điều kiện với mọi $A \succeq 0$. Ma trận $[a_i + \bar a_j]$ là xác định âm có điều kiện với mọi $a \in \mathbb{C}^n$. Thật vậy,
 $$ x^*[a_i + \bar a_j]x = \Bigl(\sum_i \bar x_ia_i\Bigr)\Bigl(\sum_j x_j\Bigr) + \Bigl(\sum_i \bar x_i\Bigr)\Bigl(\sum_j \bar a_jx_j\Bigr) , $$
 và cả hai số hạng bằng $0$ khi $\sum_i x_i = 0$.
 

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Ánh xạ dương
 
-::: definition def:psdm-positive-map (Các ánh xạ dương và dương hoàn toàn) {lean="none: Mathlib có các ánh xạ tuyến tính dương và các ánh xạ dương hoàn toàn của C*-đại số, và chúng tôi chưa gắn định nghĩa này với chúng"}
+::: definition def:psdm-positive-map (Các ánh xạ dương và dương hoàn toàn) {lean="none: Mathlib có các ánh xạ tuyến tính dương và các ánh xạ dương hoàn toàn của C*-đại số, và chúng tôi không gắn định nghĩa này với chúng"}
 Cho $\Psi : M_n \to M_m$ là một ánh xạ tuyến tính.
 
 1. $\Psi$ là dương khi $\Psi(A) \succeq 0$ với mọi $A \succeq 0$ trong $M_n$. Khi đó ta gọi $\Psi$ là một **ánh xạ tuyến tính dương**. Nó bảo toàn đơn vị khi $\Psi(I_n) = I_m$.

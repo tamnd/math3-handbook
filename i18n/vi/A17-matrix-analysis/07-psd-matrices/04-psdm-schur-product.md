@@ -1,14 +1,14 @@
 ---
 title: Tích Schur
 source: content/A17-matrix-analysis/07-psd-matrices/04-psdm-schur-product.md
-source_hash: "c27af808"
+source_hash: "56b916ad"
 translator: agent
 reviewed_by: ""
 ---
 
 Tích thông thường của hai ma trận nửa xác định dương không nhất thiết là ma trận Hermite. Tích theo từng phần tử thì bảo toàn tính dương, và mục này chứng minh điều đó.
 
-::: definition def:psdm-schur-product (Tích Schur) {lean="none: Mathlib có tích này dưới tên Matrix.hadamard, và chúng tôi chưa gắn định nghĩa này với nó"}
+::: definition def:psdm-schur-product (Tích Schur) {lean="none: Mathlib có tích này dưới tên Matrix.hadamard, và chúng tôi không gắn định nghĩa này với nó"}
 **Tích Schur** của hai ma trận $A = [a_{ij}]$ và $B = [b_{ij}]$ trong $M_{m, n}$ là ma trận $A \circ B = [a_{ij}b_{ij}]$ trong $M_{m, n}$. Nó cũng được gọi là tích Hadamard.
 :::
 
@@ -46,7 +46,7 @@ Ma trận $J = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ là nửa xác đ�
 
 ## Chuẩn của một tích Schur
 
-Ánh xạ $B \mapsto A \circ B$ với một ma trận nửa xác định dương $A$ cố định làm chuẩn thay đổi nhiều nhất bằng phần tử đường chéo lớn nhất của $A$. Chứng minh kết hợp định lý trên với phép kiểm tra khối của Mục 7.2.
+Ánh xạ $B \mapsto A \circ B$ với một ma trận nửa xác định dương $A$ cố định có chuẩn không quá phần tử đường chéo lớn nhất của $A$. Chứng minh kết hợp định lý trên với phép kiểm tra khối của Mục 7.2.
 
 ::: corollary cor:psdm-schur-multiplier (Chuẩn của một tích Schur) {lean="none: Mathlib không phát biểu cận này"}
 Cho $A \in M_n$ là nửa xác định dương, và cho $B \in M_n$ là một ma trận bất kỳ. Khi đó

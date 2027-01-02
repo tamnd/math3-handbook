@@ -18,10 +18,10 @@ Vậy một hàm cỡ đối xứng không đổi khi bạn sắp xếp lại c�
 $$ \Phi_p(x) = \Big( \sum_{i = 1}^n |x_i|^p \Big)^{1/p} , \qquad \Phi_\infty(x) = \max_i |x_i| , $$
 và với $1 \le k \le n$, đặt $\Phi_{(k)}(x) = S_k(|x|)$, tổng của $k$ số lớn nhất trong các số $|x_i|$. Mỗi hàm này không đổi khi đổi thứ tự và đổi dấu. Ở dưới, @lem:uinv-holder-lists chứng minh rằng $\Phi_p$ là một chuẩn. Hàm $\Phi_{(k)}$ là một chuẩn theo @eq:majz-max-form. Nó là giá trị lớn nhất của $\sum_{i \in I} |x_i|$ trên các tập $I$ có $k$ phần tử, và mỗi tổng này thỏa mãn bất đẳng thức tam giác. Giá trị lớn nhất của các hàm như vậy cũng thỏa mãn bất đẳng thức đó. Ngoài ra $\Phi_{(k)}(x) \ge \max_i |x_i|$, và số này dương khi $x \ne 0$. Chú ý rằng $\Phi_{(1)} = \Phi_\infty$ và $\Phi_{(n)} = \Phi_1$.
 
-@fig:uinv-gauges cho thấy các quả cầu đơn vị của một vài hàm trong số này với $n = 2$.
+@fig:uinv-gauges cho thấy các hình cầu đơn vị của một vài hàm trong số này với $n = 2$.
 
 ::: figure fig:uinv-gauges {fig=a17-uinv-gauges width=0.95}
-Các quả cầu đơn vị $\{x \in \mathbb{R}^2 : \Phi(x) \le 1\}$ của $\Phi_1$ (xanh mòng két), $\Phi_{3/2}$ (tím), $\Phi_2$ (cam), $\Phi_4$ (đỏ) và $\Phi_\infty$ (xanh dương). Với $n = 2$, các hàm Ky Fan là $\Phi_{(1)} = \Phi_\infty$ và $\Phi_{(2)} = \Phi_1$. Hãy để ý rằng mỗi quả cầu nằm giữa hình vuông xanh mòng két và hình vuông xanh dương, như @eq:uinv-gauge-bounds nói. Mỗi quả cầu không đổi qua các phép đối xứng qua các đường nét đứt.
+Các hình cầu đơn vị $\{x \in \mathbb{R}^2 : \Phi(x) \le 1\}$ của $\Phi_1$ (xanh mòng két), $\Phi_{3/2}$ (tím), $\Phi_2$ (cam), $\Phi_4$ (đỏ) và $\Phi_\infty$ (xanh dương). Với $n = 2$, các hàm Ky Fan là $\Phi_{(1)} = \Phi_\infty$ và $\Phi_{(2)} = \Phi_1$. Hãy để ý rằng mỗi quả cầu nằm giữa hình vuông xanh mòng két và hình vuông xanh dương, như @eq:uinv-gauge-bounds nói. Mỗi quả cầu không đổi qua các phép đối xứng qua các đường nét đứt.
 :::
 
 ::: lemma lem:uinv-gauge-monotone (Các hàm cỡ là đơn điệu) {lean="none: Mathlib không có hàm cỡ đối xứng và không có tính trội"}

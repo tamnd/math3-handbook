@@ -42,7 +42,7 @@ The matrix $J = \begin{pmatrix} 1 & 1 \\ 1 & 1 \end{pmatrix}$ is positive semide
 
 ## The norm of a Schur product
 
-The map $B \mapsto A \circ B$ with a fixed positive semidefinite $A$ changes the norm by at most the largest diagonal entry of $A$. The proof combines the theorem with the block test of Section 7.2.
+The map $B \mapsto A \circ B$ with a fixed positive semidefinite $A$ has norm at most the largest diagonal entry of $A$. The proof combines the theorem with the block test of Section 7.2.
 
 ::: corollary cor:psdm-schur-multiplier (The norm of a Schur product) {lean="none: Mathlib does not state this bound"}
 Let $A \in M_n$ be positive semidefinite, and let $B \in M_n$ be any matrix. Then

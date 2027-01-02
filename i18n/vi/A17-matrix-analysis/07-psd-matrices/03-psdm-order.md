@@ -54,7 +54,7 @@ Với một $B$ tổng quát và $\varepsilon > 0$, ma trận $B + \varepsilon I
 
 ## Các lũy thừa giữa 0 và 1
 
-::: theorem thm:psdm-loewner-heinz (Bất đẳng thức Loewner-Heinz) {lean="none: Mathlib có tính đơn điệu này cho rpow trong một C*-đại số, nhưng chúng tôi chưa gắn phát biểu này với nó"}
+::: theorem thm:psdm-loewner-heinz (Bất đẳng thức Loewner-Heinz) {lean="none: Mathlib có tính đơn điệu này cho rpow trong một C*-đại số, nhưng chúng tôi không gắn phát biểu này với nó"}
 Nếu $0 \preceq A \preceq B$ và $0 \le r \le 1$, thì $A^r \preceq B^r$.
 :::
 
@@ -88,7 +88,7 @@ Giả sử $r > 1$ và $A^r \preceq B^r$ với mọi cặp ma trận nửa xác 
 
 Các hình vẽ của @fig:psdm-opening dựa trên sự kiện tiếp theo. Với $M \succeq 0$ trong $M_n$ đặt $E(M) = \{M^{1/2}u : u \in \mathbb{C}^n, \lvert u \rvert \le 1\}$. Với một ma trận đối xứng thực $M$, ta cũng viết $E(M)$ cho tập thực với $u \in \mathbb{R}^n$, và trong $\mathbb{R}^2$ tập này là một hình elip, một đoạn thẳng hoặc một điểm.
 
-::: proposition prop:psdm-ellipsoids (Thứ tự như phép bao hàm giữa các ellipsoid) {lean="none: Mathlib không có ảnh của quả cầu đơn vị ở dạng này"}
+::: proposition prop:psdm-ellipsoids (Thứ tự như phép bao hàm giữa các ellipsoid) {lean="none: Mathlib không có ảnh của hình cầu đơn vị ở dạng này"}
 Cho $A, B \succeq 0$ trong $M_n$. Khi đó $E(A) \subseteq E(B)$ khi và chỉ khi $A \preceq B$. Điều tương tự đúng với các ma trận đối xứng thực $A$ và $B$ và các tập thực.
 :::
 
@@ -100,7 +100,7 @@ với giá trị lớn nhất đạt tại $u = A^{1/2}z/\lvert A^{1/2}z \rvert$
 Ngược lại, cho $A \preceq B$. Ma trận $\begin{pmatrix} B & A^{1/2} \\ A^{1/2} & I \end{pmatrix}$ là nửa xác định dương theo phần 1 của @thm:psdm-block, vì $B \succeq A^{1/2}IA^{1/2} = A$. Phần 2 của cùng định lý đó cho $A^{1/2} = B^{1/2}K$ với $\lVert K \rVert \le 1$. Vậy $A^{1/2}u = B^{1/2}(Ku)$ với $\lvert Ku \rvert \le 1$, và $E(A) \subseteq E(B)$. Bây giờ cho $A$ và $B$ là các ma trận đối xứng thực. Theo @thm:spectral-real, chúng có các cơ sở trực chuẩn thực gồm các vectơ riêng, nên các căn $A^{1/2}$ và $B^{1/2}$ là thực. Nửa đầu của chứng minh với $z$ và $u$ thực cho $x^{\mathsf T}Ax \le x^{\mathsf T}Bx$ với mọi $x \in \mathbb{R}^n$. Điều này là đủ: với một ma trận đối xứng thực $M$ và $z = x + iy$ với $x$ và $y$ thực, $z^*Mz = x^{\mathsf T}Mx + y^{\mathsf T}My$. Vậy $A \preceq B$. Trong nửa sau, ma trận $K$ của chứng minh của @thm:psdm-block là giới hạn của các ma trận thực, nên nó là ma trận thực. Do đó $Ku$ là thực với $u$ thực.
 :::
 
-Trong phần mở đầu, $E(A)$ là đoạn thẳng từ $-(1, 1)$ đến $(1, 1)$, vì $A^{1/2}u = (u_1 + u_2)(1, 1)/\sqrt 2$. Chứng minh cho thấy nhiều hơn: với $w$ trong $E(B)$, giá trị lớn nhất của $\operatorname{Re}(z^*w)/\lvert z \rvert$ là $(z^*Bz)^{1/2}/\lvert z \rvert$. Đây là khoảng $E(B)$ vươn xa đến đâu theo hướng $z$, đo trên đường thẳng qua $z$. Với các ma trận thực, gọi hình chiếu vuông góc của $E(M)$ lên một đường thẳng là bóng của nó trên đường thẳng này. Khi đó $A \preceq B$ nói rằng không bóng nào của $E(A)$ dài hơn bóng của $E(B)$ trên cùng đường thẳng đó, như trong @fig:psdm-shadow. Với $z = (1, -3)$ và các bình phương của phần mở đầu, $z^*A^2z = 8$ và $z^*B^2z = 5$, nên $E(A^2)$ vươn xa hơn $E(B^2)$ theo hướng này.
+Trong phần mở đầu, $E(A)$ là đoạn thẳng từ $-(1, 1)$ đến $(1, 1)$, vì $A^{1/2}u = (u_1 + u_2)(1, 1)/\sqrt 2$. Chứng minh cho thấy nhiều hơn: với $w$ trong $E(B)$, giá trị lớn nhất của $\operatorname{Re}(z^*w)/\lvert z \rvert$ là $(z^*Bz)^{1/2}/\lvert z \rvert$. Đây là độ xa mà $E(B)$ vươn tới theo hướng $z$, đo trên đường thẳng qua $z$. Với các ma trận thực, gọi hình chiếu vuông góc của $E(M)$ lên một đường thẳng là bóng của nó trên đường thẳng này. Khi đó $A \preceq B$ nói rằng không bóng nào của $E(A)$ dài hơn bóng của $E(B)$ trên cùng đường thẳng đó, như trong @fig:psdm-shadow. Với $z = (1, -3)$ và các bình phương của phần mở đầu, $z^*A^2z = 8$ và $z^*B^2z = 5$, nên $E(A^2)$ vươn xa hơn $E(B^2)$ theo hướng này.
 
 ::: figure fig:psdm-shadow {fig=a17-psdm-shadow width=0.62}
 Các hình elip $E(A)$ và $E(B)$ với $A = \begin{pmatrix} 1 & 1/2 \\ 1/2 & 1/2 \end{pmatrix}$ và $B = \begin{pmatrix} 9/4 & 1/2 \\ 1/2 & 1 \end{pmatrix}$, và các bóng của chúng trên một đường thẳng nằm ngang, với vectơ đơn vị $z = (1, 0)$. Các bóng có độ dài $2$ và $3$. Vì $B - A = \operatorname{diag}(\tfrac54, \tfrac12) \succeq 0$, bóng của $E(A)$ dài nhiều nhất bằng bóng của $E(B)$ theo mọi hướng.

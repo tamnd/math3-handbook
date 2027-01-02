@@ -13,7 +13,7 @@ reviewed_by: ""
 - Với một ma trận khối nửa xác định dương, $\det M \le \det A \det C$ (Fischer), và $\det M$ không quá tích của các phần tử đường chéo (Hadamard). Ngoài ra $\det(A \circ B) \ge \det A \cdot b_{11} \cdots b_{nn}$ (Oppenheim), và $\det(A + B)^{1/n} \ge (\det A)^{1/n} + (\det B)^{1/n}$ (Minkowski).
 - Các ma trận Gram, ma trận của các giá trị nhỏ nhất và các ma trận Cauchy $[1/(x_i + x_j)]$ với các $x_i > 0$ đôi một khác nhau là nửa xác định dương hoặc xác định dương. Ma trận Hilbert là một ma trận Cauchy.
 - Schoenberg: $[e^{-td_{ij}}] \succeq 0$ với mọi $t > 0$ khi và chỉ khi $D$ là xác định âm có điều kiện. Một ma trận thực đối xứng với đường chéo bằng $0$ chứa các bình phương khoảng cách của các điểm trong một không gian Euclid khi và chỉ khi nó là xác định âm có điều kiện.
-- Trung bình nhân $A \mathbin{\#} B$ là ma trận Hermite $X$ lớn nhất theo thứ tự Loewner với $\begin{pmatrix} A & X \\ X & B \end{pmatrix} \succeq 0$. Nó đối xứng, đơn điệu, lõm và bất biến qua phép tương đẳng, và $2(A : B) \preceq A \mathbin{\#} B \preceq \tfrac12(A + B)$.
+- Trung bình nhân $A \mathbin{\#} B$ là ma trận Hermite $X$ lớn nhất với $\begin{pmatrix} A & X \\ X & B \end{pmatrix} \succeq 0$. Nó đối xứng, đơn điệu, lõm và bất biến qua phép tương đẳng, và $2(A : B) \preceq A \mathbin{\#} B \preceq \tfrac12(A + B)$.
 - Một ánh xạ dương bảo toàn đơn vị thỏa mãn bất đẳng thức Kadison $\Psi(A)^2 \preceq \Psi(A^2)$ với $A$ Hermite, và $\Psi(A)^{-1} \preceq \Psi(A^{-1})$ với $A \succ 0$. Một ánh xạ tuyến tính $\Psi : M_n \to M_m$ là dương hoàn toàn khi và chỉ khi ma trận Choi $[\Psi(E_{ij})]$ của nó là nửa xác định dương, và khi và chỉ khi $\Psi(X) = \sum_l V_l^*XV_l$. Phép chuyển vị là dương nhưng không $2$-dương.
 
 ## Ký hiệu

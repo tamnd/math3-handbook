@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A17-matrix-analysis/07-psd-matrices/solutions.md
-source_hash: "76d0c13c"
+source_hash: "fe6a64fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -170,7 +170,7 @@ Chứng minh này đã được kiểm tra bằng Lean 4 và Mathlib trên máy 
 :::
 
 ::: solution exr:psdm-koteljanskii
-Định thức của một ma trận con chính không thay đổi khi ta liệt kê các chỉ số của nó theo một thứ tự khác, vì các hàng và các cột di chuyển cùng nhau. Đặt $K = S \cap T$, $P = S \setminus T$ và $Q = T \setminus S$. Nếu $P = \varnothing$, thì $S \subseteq T$, nên $S \cup T = T$ và $S \cap T = S$, và hai vế bằng nhau. Điều tương tự đúng khi $Q = \varnothing$. Cho $P$ và $Q$ khác rỗng.
+Định thức của một ma trận con chính không thay đổi khi ta liệt kê các chỉ số của nó theo một thứ tự khác, vì các hàng và các cột di chuyển cùng nhau. Đặt $K = S \cap T$, $P = S \setminus T$ và $Q = T \setminus S$. Nếu $P = \varnothing$, thì $S \subseteq T$, nên $S \cup T = T$ và $S \cap T = S$, và hai vế bằng nhau. Điều tương tự cũng đúng nếu $Q = \varnothing$. Cho $P$ và $Q$ khác rỗng.
 
 Nếu $K = \varnothing$, khẳng định trở thành $\det M[P \cup Q] \le \det M[P] \det M[Q]$. Đây là phần 1 của @thm:psdm-fischer cho $M[P \cup Q]$, được liệt kê với $P$ trước. Theo @lem:psdm-basics, ma trận này là xác định dương.
 
