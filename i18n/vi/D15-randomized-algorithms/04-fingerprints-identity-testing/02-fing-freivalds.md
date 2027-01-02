@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cho $R$ là một vành giao hoán, chẳng hạn các số nguyên, các số hữu tỷ hay trường $\mathbb{F}_p$ có $p$ phần tử. Cho $A$, $B$ và $C$ là các ma trận $n \times n$ với các phần tử trong $R$. Ta muốn biết $AB = C$ có đúng không. Mô hình tính toán là máy RAM theo từ của D12, có thêm một đồng xu cân đối, hoặc một số phân phối đều trong $\{1, \dots, k\}$, với chi phí đơn vị. Trong mục này, một phép cộng, một phép trừ, một phép nhân hay một phép so sánh hai phần tử tốn một bước. Phương pháp ở trường học tính $AB$ với $n^3$ phép nhân và $n^2(n - 1)$ phép cộng, rồi so sánh $n^2$ phần tử. Một tích của một ma trận với một vectơ chỉ tốn $n^2$ phép nhân và $n(n - 1)$ phép cộng. Phép kiểm tra Freivalds dùng ba tích như vậy và không dùng tích nào của hai ma trận.
+Cho $R$ là một vành giao hoán, chẳng hạn các số nguyên, các số hữu tỉ hay trường $\mathbb{F}_p$ có $p$ phần tử. Cho $A$, $B$ và $C$ là các ma trận $n \times n$ với các phần tử trong $R$. Ta muốn biết $AB = C$ có đúng không. Mô hình tính toán là máy RAM theo từ của D12, có thêm một đồng xu cân đối, hoặc một số phân phối đều trong $\{1, \dots, k\}$, với chi phí đơn vị. Trong mục này, một phép cộng, một phép trừ, một phép nhân hay một phép so sánh hai phần tử tốn một bước. Phương pháp ở trường học tính $AB$ với $n^3$ phép nhân và $n^2(n - 1)$ phép cộng, rồi so sánh $n^2$ phần tử. Một tích của một ma trận với một vectơ chỉ tốn $n^2$ phép nhân và $n(n - 1)$ phép cộng. Phép kiểm tra Freivalds dùng ba tích như vậy và không dùng tích nào của hai ma trận.
 
 ::: algorithm alg:fing-freivalds (Phép kiểm tra Freivalds)
 1. cho trước các ma trận $A$, $B$, $C$ cỡ $n \times n$ trên một vành giao hoán $R$

@@ -53,7 +53,7 @@ reviewed_by: ""
 ::: answer chk:hash-bloom-best
 
 1. Ở đây $c\ln 2 = 8.318$. Tỉ lệ $(1 - e^{-k/12})^k$ là $0.0031424$ với $k = 8$ và $0.0031695$ với $k = 9$, nên số nguyên tốt nhất là $k = 8$.
-2. Khoảng một nửa. Tỷ phần của các bit 0 gần $e^{-kn/m}$, và với $k = c\ln 2$ số này là $e^{-\ln 2} = \frac{1}{2}$.
+2. Khoảng một nửa. Tỉ phần của các bit 0 gần $e^{-kn/m}$, và với $k = c\ln 2$ số này là $e^{-\ln 2} = \frac{1}{2}$.
 3. Chứng minh chỉ dùng việc xâu $w$ xác định một tập $Q(w)$ các khóa được chấp nhận. Mọi quy tắc trả lời truy vấn đều cho một tập như vậy, nên phép đếm áp dụng cho mọi quy tắc.
 :::
 

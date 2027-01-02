@@ -35,7 +35,7 @@ Bộ lọc là một hàm của $N = kn$ giá trị $\xi_1, \dots, \xi_N$ của 
 Viết $X = f(\xi_1, \dots, \xi_N)$. Nếu một giá trị $\xi_j$ đổi từ $b$ thành $b'$ thì chỉ các bit $b$ và $b'$ có thể thay đổi. Bit $b'$ có thể đổi từ $0$ thành $1$, và bit $b$ có thể đổi từ $1$ thành $0$, nên $X$ thay đổi nhiều nhất $1$. Bất đẳng thức hiệu bị chặn (@thm:expo-bounded-differences) với mọi $c_j = 1$ và $C = kn$ cho cả hai đuôi.
 :::
 
-Viết $p_0 = (1 - \frac{1}{m})^{kn}$ cho tỷ phần kỳ vọng của các bit 0. Với $t = \delta m$, tỷ phần $X/m$ cách $p_0$ không quá $\delta$ với xác suất ít nhất $1 - 2e^{-2\delta^2 m^2/(kn)}$, và xác suất này tiến tới $1$ với $m = 8n$, $k = 6$ và $n$ lớn.
+Viết $p_0 = (1 - \frac{1}{m})^{kn}$ cho tỉ phần kỳ vọng của các bit 0. Với $t = \delta m$, tỉ phần $X/m$ cách $p_0$ không quá $\delta$ với xác suất ít nhất $1 - 2e^{-2\delta^2 m^2/(kn)}$, và xác suất này tiến tới $1$ với $m = 8n$, $k = 6$ và $n$ lớn.
 
 Một truy vấn $y \notin S$ gặp một bit $1$ với xác suất $1 - X/m$ tại mỗi giá trị trong $k$ giá trị của nó. Công thức cổ điển của [@bloom1970] thay $X/m$ bằng trung bình của nó và cho tỉ lệ $(1 - p_0)^k$, hoặc xấp xỉ $(1 - e^{-kn/m})^k$ của nó. Bose và các đồng tác giả chỉ ra rằng công thức này không chính xác [@boseetal2008]. Mệnh đề sau cho thấy nó sai về phía nào, và sai nhiều nhất bao nhiêu.
 
@@ -63,10 +63,10 @@ Vậy công thức cổ điển cho số quá thấp, nhưng chỉ thấp một 
 
 Với các bộ lọc nhỏ, sai số lớn. Số bit 1 là $m - X$, và theo phép đếm các toàn ánh, $m - X = j$ có xác suất $\binom{m}{j} j!\,S(kn, j)/m^{kn}$, trong đó $S(N, j)$ là một số Stirling loại hai. Vậy
 $$ \rho = \sum_{j=1}^{m} \Bigl(\frac{j}{m}\Bigr)^k \binom{m}{j} \frac{j!\,S(kn, j)}{m^{kn}} , $$ {#eq:hash-bloom-exact}
-và đây là công thức chính xác của [@boseetal2008]. Phép thử `TestBloomExact` tính nó bằng các phân số chính xác, và kiểm tra nó bằng cách duyệt hết trong các trường hợp nhỏ. Phép thử thấy tỉ lệ chính xác lớn hơn $(1 - p_0)^k$ với mọi $m \le 12$, $n \le 4$ và $2 \le k \le 6$. Với $m = 8$, $n = 1$ và $k = 6$, tỉ lệ chính xác là $0.043438$, so với $(1 - p_0)^k = 0.028046$ và $(1 - e^{-kn/m})^k = 0.021577$. Trong các bộ lọc lớn, các số này gần nhau. Phép thử `TestBloomSim` tạo $100$ bộ lọc với $m = 8000$, $n = 1000$ và $k = 6$, bằng bộ sinh `rand.NewPCG(2026, 8)`, và hỏi mỗi bộ lọc $10^5$ truy vấn mới. Số bit 0 trung bình là $3779.52$, so với $\mathbb{E}X = 3778.76$. Tỷ phần của các câu trả lời “có” sai là $0.021498$, so với $(1 - p_0)^k = 0.021583$, cách nhau khoảng một sai số chuẩn.
+và đây là công thức chính xác của [@boseetal2008]. Phép thử `TestBloomExact` tính nó bằng các phân số chính xác, và kiểm tra nó bằng cách duyệt hết trong các trường hợp nhỏ. Phép thử thấy tỉ lệ chính xác lớn hơn $(1 - p_0)^k$ với mọi $m \le 12$, $n \le 4$ và $2 \le k \le 6$. Với $m = 8$, $n = 1$ và $k = 6$, tỉ lệ chính xác là $0.043438$, so với $(1 - p_0)^k = 0.028046$ và $(1 - e^{-kn/m})^k = 0.021577$. Trong các bộ lọc lớn, các số này gần nhau. Phép thử `TestBloomSim` tạo $100$ bộ lọc với $m = 8000$, $n = 1000$ và $k = 6$, bằng bộ sinh `rand.NewPCG(2026, 8)`, và hỏi mỗi bộ lọc $10^5$ truy vấn mới. Số bit 0 trung bình là $3779.52$, so với $\mathbb{E}X = 3778.76$. Tỉ phần của các câu trả lời “có” sai là $0.021498$, so với $(1 - p_0)^k = 0.021583$, cách nhau khoảng một sai số chuẩn.
 
 ::: pitfall pit:hash-bloom-rate (Tỉ lệ này là cho một truy vấn)
-Tỉ lệ $\rho$ là xác suất của một câu trả lời “có” sai cho một truy vấn $y$ không phụ thuộc vào các hàm. Nó không phải là tỷ phần của các câu trả lời “có” sai trong một bộ lọc cố định; tỷ phần đó là $(1 - X/m)^k$ và thay đổi theo từng bộ lọc. Một truy vấn lặp lại với cùng $y$ nhận cùng câu trả lời, nên các truy vấn lặp lại không phải là các phép thử độc lập.
+Tỉ lệ $\rho$ là xác suất của một câu trả lời “có” sai cho một truy vấn $y$ không phụ thuộc vào các hàm. Nó không phải là tỉ phần của các câu trả lời “có” sai trong một bộ lọc cố định; tỉ phần đó là $(1 - X/m)^k$ và thay đổi theo từng bộ lọc. Một truy vấn lặp lại với cùng $y$ nhận cùng câu trả lời, nên các truy vấn lặp lại không phải là các phép thử độc lập.
 :::
 
 ::: check chk:hash-bloom

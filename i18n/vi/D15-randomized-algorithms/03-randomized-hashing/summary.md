@@ -36,7 +36,7 @@ reviewed_by: ""
 | $c_\varepsilon$ | hằng số $2 + 48(1 + \varepsilon)^5/\varepsilon^5$ của cận băm lại | @sec:hash-cuckoo |
 | $k$ | số hàm của một bộ lọc Bloom | @sec:hash-bloom |
 | $X$ | số bit của một bộ lọc Bloom vẫn là $0$ | @sec:hash-bloom |
-| $p_0$ | tỷ phần kỳ vọng $(1 - \frac{1}{m})^{kn}$ của các bit 0 | @sec:hash-bloom |
+| $p_0$ | tỉ phần kỳ vọng $(1 - \frac{1}{m})^{kn}$ của các bit 0 | @sec:hash-bloom |
 | $\rho$ | xác suất để một truy vấn $y \notin S$ cố định nhận câu trả lời “có” | @sec:hash-bloom |
 | $c$ | số $c = m/n$ bit cho mỗi khóa | @sec:hash-bloom-best |
 | $k^*$ | số thực tốt nhất cho số hàm, $k^* = c\ln 2$ | @sec:hash-bloom-best |

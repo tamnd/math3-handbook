@@ -71,7 +71,7 @@ Một kho phụ gồm $s$ ô giữ nhiều nhất $s$ khóa trong một danh sá
 Cho cấu trúc của @prop:hash-space-lower viết một xâu ngẫu nhiên $\sigma(S, R)$ gồm $B$ bit, trong đó $R$ là một hạt giống ngẫu nhiên có hữu hạn giá trị. Giả sử luôn có $S \subseteq Q(\sigma(S, R))$, và $\mathbb{P}(y \in Q(\sigma(S, R))) \le \varepsilon$ với mọi $S$ và mọi $y \notin S$. Cho $\eta > 0$.
 
 1. Chứng minh rằng với mỗi $S$, tập $Q(\sigma(S, R)) \setminus S$ có nhiều nhất $(1 + \eta)\varepsilon(u - n)$ khóa với xác suất ít nhất $\eta/(1 + \eta)$.
-2. Suy ra rằng có một giá trị $r_0$ của $R$ làm cho điều này đúng với ít nhất một tỷ phần $\eta/(1 + \eta)$ của tất cả các tập $S$.
+2. Suy ra rằng có một giá trị $r_0$ của $R$ làm cho điều này đúng với ít nhất một tỉ phần $\eta/(1 + \eta)$ của tất cả các tập $S$.
 3. Chứng minh rằng $B \ge n\log_2 \frac{u}{n + (1 + \eta)\varepsilon(u - n)} - \log_2\frac{1 + \eta}{\eta}$.
 4. Với $\eta = 1/n$, chứng minh rằng $B \ge n\log_2\frac{u}{n + \varepsilon(u - n)} - \log_2(n + 1) - 1.45$.
 :::

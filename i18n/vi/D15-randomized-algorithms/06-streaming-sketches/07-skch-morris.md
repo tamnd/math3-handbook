@@ -28,7 +28,7 @@ func MorrisStep(x int, r *rand.Rand) int {
 }
 ```
 
-Phần tử đầu tiên luôn nâng $X$ từ $0$ lên $1$. Phần tử thứ hai nâng nó lên $2$ với xác suất $1/2$. Sau $n$ phần tử, $X_n$ có một phân phối trên $\{1, \dots, n\}$ với $n \ge 1$, và mã của chương tính phân phối này một cách chính xác bằng các số hữu tỷ. Với $n = 8$, nó là
+Phần tử đầu tiên luôn nâng $X$ từ $0$ lên $1$. Phần tử thứ hai nâng nó lên $2$ với xác suất $1/2$. Sau $n$ phần tử, $X_n$ có một phân phối trên $\{1, \dots, n\}$ với $n \ge 1$, và mã của chương tính phân phối này một cách chính xác bằng các số hữu tỉ. Với $n = 8$, nó là
 $$
 \begin{aligned}
     &\mathbb{P}(X_8 = 1) = \tfrac{1}{128}, \quad

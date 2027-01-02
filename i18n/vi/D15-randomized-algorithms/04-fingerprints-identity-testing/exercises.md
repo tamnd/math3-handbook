@@ -83,7 +83,7 @@ Trong một giao thức với đồng xu riêng, Alice và Bob mỗi người c�
 :::
 
 ::: exercise exr:fing-lovasz-rank {level=4}
-Cho $G$ là một đồ thị hai phía có $n$ đỉnh ở mỗi phía và cỡ lớn nhất của một cặp ghép là $\nu(G)$. Chứng minh rằng hạng của $E(G)$ trên trường các hàm hữu tỷ theo các $x_{ij}$ là $\nu(G)$, và biến điều này thành một thuật toán ngẫu nhiên hóa tìm một cặp ghép lớn nhất. Hãy dùng các bước sau.
+Cho $G$ là một đồ thị hai phía có $n$ đỉnh ở mỗi phía và cỡ lớn nhất của một cặp ghép là $\nu(G)$. Chứng minh rằng hạng của $E(G)$ trên trường các hàm hữu tỉ theo các $x_{ij}$ là $\nu(G)$, và biến điều này thành một thuật toán ngẫu nhiên hóa tìm một cặp ghép lớn nhất. Hãy dùng các bước sau.
 
 1. Nếu một định thức con $k \times k$ của $E(G)$ không phải là đa thức không thì $G$ có một cặp ghép cỡ $k$.
 2. Một cặp ghép cỡ $\nu(G)$ cho một định thức con $\nu(G) \times \nu(G)$ không phải là đa thức không.

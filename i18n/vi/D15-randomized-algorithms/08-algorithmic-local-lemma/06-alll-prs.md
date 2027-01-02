@@ -105,7 +105,7 @@ Cho các biến cố tạo thành một thể hiện cực biên với $q_\empty
 Chạy @alg:alll-prs trên công thức vòng. Trong mỗi lượt, thuật toán rút giá trị mới cho các biến của mọi mệnh đề tuyển sai cùng một lúc. Theo @thm:alll-prs-extremal, đầu ra phân phối đều trên $18464$ phép gán thỏa mãn. Số lượt có $\mathbb{P}(L > t) \le (1471/2048)^t$ và $\mathbb{E}\,L \le 2048/577 \approx 3.55$. Theo @thm:alll-prs-time, số mệnh đề tuyển được lấy mẫu lại trung bình đúng bằng $956/577 \approx 1.657$.
 :::
 
-Chương trình `TestPRSLaw` kiểm tra @thm:alll-prs-extremal trên các thể hiện nhỏ mà không cần mô phỏng. Với một thể hiện hữu hạn, nó tính phân phối chính xác của đầu ra bằng một hệ tuyến tính trên các số hữu tỷ, và so sánh phân phối này với phân phối đều trên các phép gán tốt. @sec:alll-sink-free đưa ra các thể hiện đó.
+Chương trình `TestPRSLaw` kiểm tra @thm:alll-prs-extremal trên các thể hiện nhỏ mà không cần mô phỏng. Với một thể hiện hữu hạn, nó tính phân phối chính xác của đầu ra bằng một hệ tuyến tính trên các số hữu tỉ, và so sánh phân phối này với phân phối đều trên các phép gán tốt. @sec:alll-sink-free đưa ra các thể hiện đó.
 
 ::: check chk:alll-prs
 
