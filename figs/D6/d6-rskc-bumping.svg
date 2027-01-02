@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="128.11pt" viewBox="0 0 377.57 128.11">
-<!-- figure d6-rskc-bumping from figs/D6/d6-rskc-bumping.py, function bumping; no label -->
-<metadata id="m3-figure">{"name": "d6-rskc-bumping", "source": "figs/D6/d6-rskc-bumping.py", "function": "bumping", "labels": [], "sha256": "073b432bea131a8ec18fe7889b93f1e6d28b3f6d27803f9782044bf0cdec933c", "alt": "Two copies of the same final tableau, with rows 1 1 2 3 3, 2 3 4 5, 4 6 6 and 5. Left, titled x = 2, y = 3: the path of x is shaded dark in the cells (1,3), (2,2), (3,1) and the new cell (4,1), labeled c; the path of y is shaded light in the cells (1,5), (2,4) and the new cell (3,3), labeled c prime. Right, titled x = 3, y = 2: the path of x is shaded dark in the cells (1,5), (2,4) and the new cell (3,3), labeled c; the path of y is shaded light in the cells (1,3), (2,2), (3,1) and the new cell (4,1), labeled c prime."}</metadata>
+<!-- figure d6-rskc-bumping from figs/D6/d6-rskc-bumping.py, function bumping; fig:rskc-bumping -->
+<metadata id="m3-figure">{"name": "d6-rskc-bumping", "source": "figs/D6/d6-rskc-bumping.py", "function": "bumping", "labels": ["fig:rskc-bumping"], "sha256": "073b432bea131a8ec18fe7889b93f1e6d28b3f6d27803f9782044bf0cdec933c", "alt": "Two copies of the same final tableau, with rows 1 1 2 3 3, 2 3 4 5, 4 6 6 and 5. Left, titled x = 2, y = 3: the path of x is shaded dark in the cells (1,3), (2,2), (3,1) and the new cell (4,1), labeled c; the path of y is shaded light in the cells (1,5), (2,4) and the new cell (3,3), labeled c prime. Right, titled x = 3, y = 2: the path of x is shaded dark in the cells (1,5), (2,4) and the new cell (3,3), labeled c; the path of y is shaded light in the cells (1,3), (2,2), (3,1) and the new cell (4,1), labeled c prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

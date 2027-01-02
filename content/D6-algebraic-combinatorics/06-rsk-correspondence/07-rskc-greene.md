@@ -17,7 +17,7 @@ $$ P(w) = 1\,3\,5\,6\,8 \mid 2\,4\,9 \mid 7 , \qquad Q(w) = 1\,2\,3\,4\,9 \mid 5
 of shape $\lambda = (5, 3, 1)$ with $\lambda' = (3, 2, 2, 1, 1)$. The subsequence $2\,4\,5\,6\,8$ is a longest weakly increasing one, so $a_1(w) = 5$. The subsequences $2\,4\,7\,9$ and $1\,3\,6\,8$ are disjoint, and they miss only the letter $5$. @fig:rskc-subsequences shows them. So $a_2(w) \ge 8$. The two decreasing subsequences $7\,5\,1$ and $9\,6$ give $d_2(w) \ge 5$. Greene's theorem says that $a_2(w) = 5 + 3$ and $d_2(w) = 3 + 2$.
 
 ::: figure fig:rskc-subsequences {fig=d6-rskc-subsequences width=0.97}
-The word $w = 2\,4\,7\,9\,5\,1\,3\,6\,8$ as the points $(i, w_i)$. Left: two disjoint increasing subsequences cover $8 = 5 + 3$ places. Right: two disjoint decreasing subsequences cover $5 = 3 + 2$ places. Hollow points are in neither subsequence. The rows of $P(w)$ have the lengths $5, 3, 1$, and its columns $3, 2, 2, 1, 1$.
+The word $w = 2\,4\,7\,9\,5\,1\,3\,6\,8$ as the points $(i, w_i)$. Left: the disjoint increasing subsequences $2\,4\,7\,9$ and $1\,3\,6\,8$ cover $8$ places, the sum $5 + 3$ of the first two row lengths of $P(w)$. Right: the disjoint decreasing subsequences $7\,5\,1$ and $9\,6$ cover $5$ places, the sum $3 + 2$ of the first two column lengths. Hollow points are in neither subsequence. The rows of $P(w)$ have the lengths $5, 3, 1$, and its columns $3, 2, 2, 1, 1$.
 :::
 
 This example also shows that a best union cannot always be built greedily. Our test program checked that no pair of disjoint increasing subsequences with $8$ places in all has a member with $5$ places. @exr:rskc-greedy gives a shorter word with the same property.

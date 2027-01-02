@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="133.61pt" viewBox="0 0 377.57 133.61">
-<!-- figure d6-rskc-game from figs/D6/d6-rskc-game.py, function game; no label -->
-<metadata id="m3-figure">{"name": "d6-rskc-game", "source": "figs/D6/d6-rskc-game.py", "function": "game", "labels": [], "sha256": "3ef3c5f979bf013ce42eed3f621ae446738b88b54d5626884473e0787110b404", "alt": "Eight small panels in two rows of four, one after each card. The titles are card 3, card 1, card 4, card 1, card 5, card 9, card 2 and card 6. The panels show the rows 3; then 1 over 3; 1 4 over 3; 1 1 over 3 4; 1 1 5 over 3 4; 1 1 5 9 over 3 4; 1 1 2 9 over 3 4 5; and 1 1 2 6 over 3 4 5 9. In each panel the cells whose card changed in that step are shaded."}</metadata>
+<!-- figure d6-rskc-game from figs/D6/d6-rskc-game.py, function game; fig:rskc-game -->
+<metadata id="m3-figure">{"name": "d6-rskc-game", "source": "figs/D6/d6-rskc-game.py", "function": "game", "labels": ["fig:rskc-game"], "sha256": "3ef3c5f979bf013ce42eed3f621ae446738b88b54d5626884473e0787110b404", "alt": "Eight small panels in two rows of four, one after each card. The titles are card 3, card 1, card 4, card 1, card 5, card 9, card 2 and card 6. The panels show the rows 3; then 1 over 3; 1 4 over 3; 1 1 over 3 4; 1 1 5 over 3 4; 1 1 5 9 over 3 4; 1 1 2 9 over 3 4 5; and 1 1 2 6 over 3 4 5 9. In each panel the cells whose card changed in that step are shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
