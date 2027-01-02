@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/C23-mathematical-biology/04-sir-model/solutions.md
-source_hash: "dfe600ed"
+source_hash: "72a1d987"
 translator: agent
 reviewed_by: ""
 ---
@@ -149,7 +149,7 @@ Với $\rho > 0$, giới hạn là $\rho/\beta = 1 - 1/R_0$. Với $\rho \le 0$,
 :::
 
 ::: solution exr:sirm-lean
-Cho $0 < a < b$ là hai nghiệm. Khi đó $-R a$ là điểm nằm giữa $0$ và $-R b$ với các trọng số $1 - a/b$ và $a/b$. Tính lồi ngặt của $\exp$ cho $e^{-R a} < (1 - a/b) + (a/b) e^{-R b} = (1 - a/b) + (a/b)(1 - b) = 1 - a$, trái với $e^{-R a} = 1 - a$. Chỉ cần dùng $R > 0$. Mã này không được biên dịch trong bộ sách này.
+Cho $0 < a < b$ là hai nghiệm. Khi đó $-R a$ là điểm nằm giữa $0$ và $-R b$ với các trọng số $1 - a/b$ và $a/b$. Tính lồi ngặt của $\exp$ cho $e^{-R a} < (1 - a/b) + (a/b) e^{-R b} = (1 - a/b) + (a/b)(1 - b) = 1 - a$, trái với $e^{-R a} = 1 - a$. Chỉ cần dùng $R > 0$. Tệp đã được kiểm tra với Mathlib; nó chỉ dùng các tiên đề `propext`, `Classical.choice` và `Quot.sound`.
 
 ```lean
 import Mathlib

@@ -9016,6 +9016,77 @@
   home: C23/04-sir-model/08-sirm-heterogeneity
   prerequisites: [basic-reproduction-number, final-size-equation]
   mathlib: none
+# C23 Mathematical Biology, Chapter 5 Stochastic epidemics
+- id: standard-stochastic-epidemic
+  term:
+    en: standard stochastic epidemic
+    vi: mô hình dịch bệnh ngẫu nhiên chuẩn
+  forms:
+    en: [standard stochastic epidemics]
+    vi: [các mô hình dịch bệnh ngẫu nhiên chuẩn]
+  home: C23/05-stochastic-epidemics/02-epst-sellke
+  prerequisites: [sir-model, exponential-distribution, poisson-point-process, basic-reproduction-number]
+  mathlib: none
+- id: sellke-construction
+  term:
+    en: Sellke construction
+    vi: cách dựng Sellke
+  forms:
+    en: [Sellke's construction]
+    vi: [cách dựng của Sellke]
+  home: C23/05-stochastic-epidemics/02-epst-sellke
+  prerequisites: [standard-stochastic-epidemic, exponential-distribution]
+  mathlib: none
+- id: major-outbreak
+  term:
+    en: major outbreak
+    vi: đợt bùng phát lớn
+  forms:
+    en: [major outbreaks]
+    vi: [các đợt bùng phát lớn]
+  home: C23/05-stochastic-epidemics/04-epst-threshold
+  prerequisites: [standard-stochastic-epidemic, final-size-equation]
+  mathlib: none
+- id: epidemic-threshold-theorem
+  term:
+    en: threshold theorem for epidemics
+    vi: định lý ngưỡng cho dịch bệnh
+  forms:
+    en: [epidemic threshold theorem]
+    vi: [định lý ngưỡng của dịch bệnh]
+  home: C23/05-stochastic-epidemics/04-epst-threshold
+  prerequisites: [standard-stochastic-epidemic, sellke-construction, branching-process, extinction-probability, final-size-equation]
+  mathlib: none
+- id: density-dependent-chain
+  term:
+    en: density-dependent Markov chain
+    vi: xích Markov phụ thuộc mật độ
+  forms:
+    en: [density-dependent chain, density-dependent chains, density-dependent Markov chains]
+    vi: [các xích Markov phụ thuộc mật độ]
+  home: C23/05-stochastic-epidemics/06-epst-kurtz
+  prerequisites: [continuous-time-markov-chain, minimal-chain]
+  mathlib: none
+- id: sis-model
+  term:
+    en: SIS model
+    vi: mô hình SIS
+  forms:
+    en: [SIS models]
+    vi: [các mô hình SIS]
+  home: C23/05-stochastic-epidemics/07-epst-sis
+  prerequisites: [standard-stochastic-epidemic, birth-death-chain, absorbing-state]
+  mathlib: none
+- id: critical-community-size
+  term:
+    en: critical community size
+    vi: cỡ cộng đồng tới hạn
+  forms:
+    en: [critical community sizes]
+    vi: [các cỡ cộng đồng tới hạn]
+  home: C23/05-stochastic-epidemics/07-epst-sis
+  prerequisites: [sis-model, endemic-equilibrium]
+  mathlib: none
 - id: work-normalized-variance
   term:
     en: work-normalized variance
