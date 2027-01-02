@@ -1,0 +1,9 @@
+# The labels of figs/A17/a17-uinv-gauges.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$\Phi_1$': '$\Phi_1$'
+'$\Phi_{3/2}$': '$\Phi_{3/2}$'
+'$\Phi_2$': '$\Phi_2$'
+'$\Phi_4$': '$\Phi_4$'
+'$\Phi_\infty$': '$\Phi_\infty$'
+'$1$': '$1$'
+alt:
+  a17-uinv-gauges: "Năm đường cong kín quanh gốc tọa độ trong mặt phẳng, tất cả đều đi qua các điểm (1, 0), (0, 1), (-1, 0) và (0, -1). Đường trong cùng là một hình vuông có các đỉnh nằm trên các trục, đường ngoài cùng là một hình vuông có các cạnh song song với các trục và có các đỉnh tại (1, 1) và các điểm tương tự. Nằm giữa chúng, từ trong ra ngoài, là một hình thoi bo tròn, đường tròn đơn vị và một hình vuông bo tròn. Các đường nét đứt màu xám chỉ hai trục và hai đường chéo. Một chú giải ở bên phải ghi tên năm đường cong."

@@ -1,0 +1,13 @@
+key: vonstengel2002
+type: chapter
+authors: [Bernhard von Stengel]
+title: Computing equilibria for two-person games
+booktitle: Handbook of Game Theory with Economic Applications, Volume 3
+editors: [Robert J. Aumann, Sergiu Hart]
+publisher: Elsevier
+pages: 1723-1759
+year: 2002
+doi: 10.1016/S1574-0005(02)03008-4
+url: http://www.maths.lse.ac.uk/Personal/stengel/TEXTE/nashsurvey.pdf
+open: true
+note: Chapter 45 of the handbook. Read in full from the copy on the site of the author. Section 2 treats best-response polytopes, the Lemke-Howson algorithm (Theorem 2.8, with the odd number of equilibria), pivoting in tableaux and the lexicographic method for degenerate games (Section 2.6).

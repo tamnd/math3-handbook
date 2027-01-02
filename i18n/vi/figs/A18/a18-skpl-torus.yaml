@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-skpl-torus.py in Vietnamese.
+alt:
+  a18-skpl-torus: "Một mảng năm nhân năm gồm các điểm x mũ a y mũ b, với a và b từ trừ 2 tới 2, và điểm 1 ở chính giữa được tô đặc. Ở bên trái, mỗi hàng mang trọng số của nó đối với phép liên hợp bởi x: q bình phương, q, 1, q mũ trừ 1, q mũ trừ 2, từ hàng dưới cùng lên trên. Ở dưới, mỗi cột mang trọng số của nó đối với phép liên hợp bởi y: từ q mũ trừ 2 tới q bình phương, từ trái sang phải."

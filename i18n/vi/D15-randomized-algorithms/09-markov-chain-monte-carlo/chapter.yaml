@@ -1,0 +1,9 @@
+title: "Monte Carlo xích Markov: quy tắc Metropolis và động lực học Glauber"
+budget: 32
+concepts: [metropolis-chain, glauber-dynamics, hardcore-model, ising-model, path-coupling, monotone-coupling, coupling-from-the-past, uniqueness-threshold]
+figures: [d15-mcmc-c5, d15-mcmc-metropolis, d15-mcmc-path, d15-mcmc-bottleneck, d15-mcmc-cftp, d15-mcmc-ising, d15-mcmc-threshold]
+sources: [metropolis1953, hastings1970, jerrum1995, bubleydyer1997, proppwilson1996, levin2017, vigoda2000, weitz2006, sly2010, slysun2014, galanisstefankovicvigoda2016, anariliuoveisgharan2020, chenliuvigoda2021, chenchenyinzhang2025, carlsonvigoda2025, luciermolloy2011, jerrum2003, yang2026glauber, bobanetal2026, mathlib2026]
+source: content/D15-randomized-algorithms/09-markov-chain-monte-carlo/chapter.yaml
+source_hash: "eac6ab27"
+translator: agent
+reviewed_by: ""

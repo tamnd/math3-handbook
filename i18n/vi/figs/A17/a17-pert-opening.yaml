@@ -1,0 +1,11 @@
+# The labels of figs/A17/a17-pert-opening.py in Vietnamese.
+'$0.1$': '$0.1$'
+'$-2$': '$-2$'
+'$-1$': '$-1$'
+'$0$': '$0$'
+'$1$': '$1$'
+'$2$': '$2$'
+'(a)~$N + 10^{-10}E$: $\lambda^{10} = 10^{-10}$': '(a)~$N + 10^{-10}E$: $\lambda^{10} = 10^{-10}$'
+'(b)~$S$ and $S + F$ with $\lVert F \rVert = 10^{-10}$': '(b)~$S$ và $S + F$ với $\lVert F \rVert = 10^{-10}$'
+alt:
+  a17-pert-opening: "Hai hình. Bên trái: một chấm đen tại gốc tọa độ và mười chấm màu cách đều nhau trên một đường tròn nét đứt bán kính 0.1 quanh nó. Bên phải: một trục số từ -2 đến 2 với mười chấm đen, đối xứng qua 0, gần nhau hơn ở gần hai đầu của khoảng. Mỗi chấm đen nằm bên trong một vòng tròn màu ở cùng vị trí."

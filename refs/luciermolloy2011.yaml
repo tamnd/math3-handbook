@@ -1,0 +1,12 @@
+key: luciermolloy2011
+type: article
+authors: [Brendan Lucier, Michael Molloy]
+title: The Glauber dynamics for colorings of bounded degree trees
+journal: SIAM Journal on Discrete Mathematics
+volume: 25
+number: 2
+year: 2011
+pages: 827-853
+doi: 10.1137/090779516
+open: true
+note: Proves that Glauber dynamics for the k-colourings of a tree of maximum degree Δ with k at least 4 mixes in time n^{O(1 + Δ/(k log Δ))}, and gives a lower bound of the same form for the complete tree.

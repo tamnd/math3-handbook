@@ -1,0 +1,13 @@
+key: slysun2014
+type: article
+authors: [Allan Sly, Nike Sun]
+title: Counting in two-spin models on d-regular graphs
+journal: The Annals of Probability
+volume: 42
+number: 6
+year: 2014
+pages: 2383-2416
+doi: 10.1214/13-aop888
+url: https://arxiv.org/abs/1203.2602
+open: true
+note: Proves hardness of approximate counting for antiferromagnetic two-spin systems, among them the hardcore model, in the whole range of non-uniqueness on d-regular graphs, unless NP = RP.

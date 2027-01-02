@@ -1,0 +1,5 @@
+title: Stochastic epidemics
+budget: 42
+concepts: [standard-stochastic-epidemic, sellke-construction, major-outbreak, epidemic-threshold-theorem, density-dependent-chain, sis-model, critical-community-size]
+figures: [c23-epst-histogram, c23-epst-sellke, c23-epst-triangle, c23-epst-extinction, c23-epst-kurtz, c23-epst-sis]
+sources: [brittonpardoux2018, darlingnorris2008, bartlett1956, bacaer2008, mathlib2026]

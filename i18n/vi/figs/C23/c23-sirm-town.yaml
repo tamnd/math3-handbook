@@ -1,0 +1,3 @@
+# Alt text of figs/C23/c23-sirm-town.py in Vietnamese.
+alt:
+  c23-sirm-town: "Thời gian tính bằng ngày từ 0 đến 160 theo chiều ngang, các tỉ phần từ 0 đến 1 theo chiều dọc. Tỉ phần dễ nhiễm s ở gần 1 cho đến ngày 40, giảm dốc qua đường nét đứt s = 1/2 gần ngày 63 và chững lại ở 0.20. Tỉ phần đang ốm i ở gần 0 cho đến ngày 40, có đỉnh 0.15 gần ngày 63 và giảm trở lại về 0 trước ngày 140. Tỉ phần đã hồi phục r tăng từ 0 đến 0.80."

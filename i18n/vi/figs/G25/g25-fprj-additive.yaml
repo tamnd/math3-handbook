@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-fprj-additive.py in Vietnamese.
+alt:
+  g25-fprj-additive: "Một tam giác với đỉnh [a] ở trên, [x] ở bên trái và [y] ở bên phải. Các điểm [x + a] và [y + a] nằm trên hai cạnh phía trên. Các đường thẳng từ [x + a] tới [y] và từ [y + a] tới [x] cắt nhau tại [x + y + a]. Đường thẳng có màu từ [a] qua điểm này cắt cạnh đáy tại [x + y]."

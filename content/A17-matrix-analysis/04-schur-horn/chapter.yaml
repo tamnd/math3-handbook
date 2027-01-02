@@ -1,5 +1,5 @@
 title: The Schur-Horn theorem and Lidskii's theorem
-budget: 25
+budget: 24
 concepts: [unistochastic-matrix, pinching, lidskii-theorem]
 figures: [a17-shor-hexagon, a17-shor-rotation, a17-shor-pinching, a17-shor-lidskii, a17-shor-region]
 sources: [bhatia1997, marshallolkinarnold2011, limathias1999, hornjohnson2013, schur1923, horn1954, lidskii1953, wielandt1955]
