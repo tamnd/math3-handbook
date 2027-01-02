@@ -1,0 +1,15 @@
+# The labels of figs/A17/a17-psdm-parallel.py in Vietnamese.
+'$x$': '$x$'
+'$a$': '$a$'
+'$b$': '$b$'
+'$y$': '$y$'
+'$z = x - y$': '$z = x - y$'
+'$P$': '$P$'
+'$0$': '$0$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$(\tfrac23, \tfrac23)$': '$(\tfrac23, \tfrac23)$'
+'(a)~two resistors in parallel': '(a)~hai điện trở mắc song song'
+'(b)~$P(y) = y^2 + 2(1 - y)^2$': '(b)~$P(y) = y^2 + 2(1 - y)^2$'
+alt:
+  a17-psdm-parallel: "Hai hình. Bên trái: một mạch điện. Một dây dẫn có dòng điện x đi vào một nút, rồi chia thành một nhánh trên với điện trở a và dòng điện y, và một nhánh dưới với điện trở b và dòng điện z = x - y; hai nhánh lại gặp nhau. Bên phải: đồ thị của công suất a nhân y bình phương cộng b nhân z bình phương theo y, với a = 1, b = 2 và x = 1, một parabol mở lên trên với điểm thấp nhất được đánh dấu tại y = 2/3, nơi công suất bằng 2/3."

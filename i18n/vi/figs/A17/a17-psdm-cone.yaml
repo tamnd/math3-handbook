@@ -1,0 +1,8 @@
+# The labels of figs/A17/a17-psdm-cone.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$u$': '$u$'
+'$v$': '$v$'
+'$w$': '$w$'
+'$B - A$': '$B - A$'
+'$B^2 - A^2$': '$B^2 - A^2$'
+alt:
+  a17-psdm-cone: "Một nón tròn trong không gian với đỉnh tại gốc tọa độ, mở lên trên dọc theo trục u; hai trục kia là v và w. Một đường tròn nét đứt đi quanh nón ở độ cao 3/2. Một điểm màu nằm trên mặt của nón gần đỉnh, có nhãn B trừ A. Một điểm màu thứ hai ở độ cao 3/2 nằm bên ngoài đường tròn nét đứt, có nhãn B bình phương trừ A bình phương."
