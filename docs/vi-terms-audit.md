@@ -7955,11 +7955,11 @@ Words that need a choice:
 | directed edge; transition (of a chain); to route; length (of a path) | cạnh có hướng; bước chuyển; định lộ trình; độ dài |
 | down move; up move; slide; slide on a cycle | nước đi xuống; nước đi lên, as in Chapter 9; nước đi trượt; nước đi trượt trên một chu trình |
 | to unwind (a component); name (of a path state); to decode, decoder | tháo; tên; giải mã, bộ giải mã |
-| start (of a canonical path); reachable; induction downwards | điểm đầu; đạt tới được; quy nạp đi xuống |
+| start (of a canonical path); $M$-path; reachable; induction downwards | điểm đầu; đường-$M$; đạt tới được; quy nạp đi xuống |
 | log-concavity; log-concave polynomial | tính lõm lôgarit; đa thức lõm lôgarit. The audit also has log-lõm and lõm loga elsewhere; this volume writes lôgarit |
 | dense, sparse (graph); hexagon; bias; schedule of activities; alternating function | dày, thưa; hình lục giác; độ chệch; lịch trình hoạt độ; hàm đan dấu |
-| absolute spectral gap; lazy version; heat-bath form; biadjacency matrix | khe phổ tuyệt đối, as in P4; phiên bản lười; dạng bể nhiệt; ma trận kề hai phía |
-| common bases (of two matroids); independence oracle; switch chain; bases graph; uniform matroid | các cơ sở chung; lời sấm về tính độc lập; xích hoán đổi; đồ thị các cơ sở; matroid đều |
+| absolute spectral gap; lazy version; laziness; heat-bath form; biadjacency matrix | khe phổ tuyệt đối, as in P4; phiên bản lười; tính lười; dạng bể nhiệt; ma trận kề hai phía |
+| common bases (of two matroids); independence oracle; switch chain; exchange chain (on spanning trees); bases graph; uniform matroid | các cơ sở chung; lời sấm về tính độc lập; xích hoán đổi; xích trao đổi; đồ thị các cơ sở; matroid đều |
 | common integer bases; capacity (of a polymatroid); curvature; local-to-global method; grid graph | các cơ sở nguyên chung; dung lượng; độ cong; phương pháp từ cục bộ đến toàn cục; đồ thị lưới |
 | octahedron; point mass; monomer, dimer; similar (matrices); boundary problem | hình bát diện; khối lượng điểm; monome, đime; đồng dạng; bài toán biên |
 

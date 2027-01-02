@@ -45,6 +45,6 @@ Các tải bằng nhau nói rằng hình lập phương không có lối đi h�
 
 ::: check chk:canp-opening
 
-1. Bốn cặp có thứ tự $(x, y)$ nào của $\{0, 1\}^3$ có một lộ trình dùng cạnh có hướng từ $110$ đến $111$?
+1. $4$ cặp có thứ tự $(x, y)$ nào của $\{0, 1\}^3$ có một lộ trình dùng cạnh có hướng từ $110$ đến $111$?
 2. Thay vào đó, hãy sửa các bit từ phải sang trái. Mỗi cạnh có hướng có còn được $4$ lộ trình dùng không?
 :::
