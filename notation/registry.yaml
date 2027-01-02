@@ -5683,6 +5683,8 @@ symbols:
         meaning: the boundary of a set A of a topological space
       - scope: G17/05-ends-of-groups
         meaning: the set of the edges of a graph between a set A of vertices and its complement
+      - scope: G27/05-inductive-dimensions
+        meaning: 'the boundary \overline{U} \setminus U of an open set U of a space, and \partial_M U for the boundary in a subspace M'
   # N2 Multivariable Calculus, Chapter 3
   - latex: '\ell(.)'
     meaning: the length of the polygon inscribed in a curve with corners at the points of a partition P
@@ -13055,6 +13057,9 @@ symbols:
         meaning: the group of the elations with a given axis together with 1
       - scope: C23/02-competing-species
         meaning: 'the inner equilibrium of a planar model'
+      - scope: G27/05-inductive-dimensions
+        meaning: 'Erdős space, the points of \ell^2 with all coordinates rational'
+        concept: erdos-space
       - scope: C21/05-extensive-games
         meaning: 'the constraint matrix for the realization plans of player 1'
       - scope: C24/05-lyapunov-control
@@ -14250,6 +14255,9 @@ symbols:
     local:
       - scope: T8
         meaning: 'the index of a polynomial P in several variables at a point, for given weights of the variables, as \operatorname{ind} P'
+      - scope: G27/05-inductive-dimensions
+        meaning: 'the small inductive dimension of a regular space X, as \operatorname{ind} X'
+        concept: small-inductive-dimension
   # N7 Functional Analysis, Chapter 10
   - latex: '\tilde e_{.}'
     meaning: the vectors T e_n / s_n of the Schmidt expansion of a compact operator T
@@ -25555,6 +25563,11 @@ symbols:
     meaning: 'the set of the closed ultrafilters that contain a closed set F'
     concept: wallman-compactification
     volume: G27
+  # G27 Dimension and Continua, Chapter 5
+  - latex: '\operatorname{Ind} .'
+    meaning: 'the large inductive dimension of a normal space X, as \operatorname{Ind} X'
+    concept: large-inductive-dimension
+    volume: G27
   # D13 Posets, Lattices and Matroids, Chapter 7
   - latex: '\tilde{\chi}(.)'
     meaning: 'the reduced Euler characteristic of a complex, as \tilde{\chi}(\Delta)'
@@ -26171,6 +26184,9 @@ symbols:
     meaning: 'the set of the externally active elements of a base B for a linear order of E, as \operatorname{Ex}(B)'
     concept: basis-activity
     volume: D13
+    local:
+      - scope: G27/05-inductive-dimensions
+        meaning: 'the largest open set of a compactification whose trace on X is an open set V of X, as \operatorname{Ex}(V)'
   - latex: '\operatorname{Rel}(.)'
     meaning: 'the reliability of a matroid M: the probability that the working elements span when each works with probability p, as \operatorname{Rel}(M; p)'
     volume: D13

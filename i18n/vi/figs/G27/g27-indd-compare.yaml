@@ -1,0 +1,5 @@
+# The labels of figs/G27/g27-indd-compare.py in Vietnamese.
+'$\text{normal spaces}$': '$\text{không gian chuẩn tắc}$'
+'$\text{separable metric spaces: all three are equal (coincidence theorem)}$': '$\text{không gian mêtric khả li: cả ba bằng nhau (định lý trùng nhau)}$'
+alt:
+  g27-indd-compare: "Ba ô nằm trên một hàng chứa ind, Ind và dim. Một mũi tên từ Ind đến ind có nhãn: ind không lớn hơn Ind, cho các không gian chuẩn tắc. Một mũi tên hai đầu giữa Ind và dim có nhãn: Ind không lớn hơn 0 khi và chỉ khi dim không lớn hơn 0, cho các không gian chuẩn tắc. Một khung bao quanh cả ba ô có nhãn: với các không gian mêtric khả li, cả ba bằng nhau, định lý trùng nhau."

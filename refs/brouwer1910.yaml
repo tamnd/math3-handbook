@@ -1,0 +1,10 @@
+key: brouwer1910
+type: article
+authors: [Luitzen Egbertus Jan Brouwer]
+title: "On the structure of perfect sets of points"
+journal: Proceedings of the Section of Sciences, Koninklijke Akademie van Wetenschappen te Amsterdam
+volume: 12
+year: 1910
+pages: 785-794
+open: false
+note: Proves that each nonempty compact metrizable space with no isolated points and with a base of clopen sets is homeomorphic to the Cantor set. The details of this entry come from the citations in the notes of James Keesling on the Brouwer characterization of the Cantor set and in a paper in Annales Henri Lebesgue 4 (2021). The paper itself was not opened. It has no DOI.
