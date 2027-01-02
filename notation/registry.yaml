@@ -514,6 +514,8 @@ symbols:
     concept: column-space
     volume: A1
     local:
+      - scope: A11/03-jordan-decomposition-groups
+        meaning: 'the conjugacy class of g'
       - scope: D13/08-matroid-axioms
         meaning: 'the unique circuit in I \cup \{e\}, for I independent and I \cup \{e\} dependent, as C(e, I)'
         concept: fundamental-circuit
@@ -9868,6 +9870,8 @@ symbols:
     concept: baire-sequence-space
     volume: G1
     local:
+      - scope: A11/03-jordan-decomposition-groups
+        meaning: 'the set of the nilpotent n by n matrices'
       - scope: A10/11-triangulated-categories
         meaning: a triangulated subcategory of a triangulated category
       - scope: F14/12-deligne-theorem
@@ -18003,6 +18007,9 @@ symbols:
     meaning: 'the Gaussian of width s in the plane with the integral 1, exp(-|x|^2/(2 s^2))/(2 pi s^2)'
     concept: gaussian-filter
     volume: C6
+    local:
+      - scope: A11/03-jordan-decomposition-groups
+        meaning: 'the set of the semisimple elements of G'
   - latex: '\nabla f[i,j]'
     meaning: 'the gradient of an image at a pixel, the pair of the central differences along the row and the column'
     concept: edge-detection
@@ -18723,6 +18730,9 @@ symbols:
     meaning: the fibre over a point s of S of a morphism from X to S, a scheme over the residue field of s
     concept: fibre-of-morphism
     volume: G13
+    local:
+      - scope: A11/03-jordan-decomposition-groups
+        meaning: 'the semisimple part of an element X of the Lie algebra'
   - latex: "X_{S'}"
     meaning: "the base change of an S-scheme X along a morphism from S' to S"
     concept: base-change-of-scheme
@@ -19359,6 +19369,9 @@ symbols:
     meaning: the generating function of the Hermite functions, the sum of s^n phi_n / sqrt(n!)
     concept: mehler-formula
     volume: N12
+    local:
+      - scope: A11/03-jordan-decomposition-groups
+        meaning: 'the semisimple part of an element g of an algebraic group'
   - latex: 'Y_{\ell m}'
     meaning: an orthonormal basis of the spherical harmonics of degree l, -l <= m <= l
     volume: N12
@@ -19657,6 +19670,9 @@ symbols:
     meaning: the ramification group with the number u in the lower numbering
     concept: ramification-group
     volume: T5
+    local:
+      - scope: A11/03-jordan-decomposition-groups
+        meaning: 'the set of the unipotent elements of G'
   - latex: 'G^v'
     meaning: the ramification group with the number v in the upper numbering
     concept: upper-numbering
@@ -19852,6 +19868,8 @@ symbols:
     concept: space-of-lattices
     volume: G12
     local:
+      - scope: A11/03-jordan-decomposition-groups
+        meaning: 'the nilpotent part of an element X of the Lie algebra'
       - scope: D15/06-streaming-sketches
         meaning: 'the state of the Morris counter after $n$ items'
       - scope: G25/01-projective-plane-axioms
@@ -24311,6 +24329,9 @@ symbols:
     meaning: 'the Yosida approximation (I - J_{\lambda A})/\lambda of a maximally monotone operator A'
     concept: yosida-approximation
     volume: C17
+    local:
+      - scope: A11/03-jordan-decomposition-groups
+        meaning: 'the generalized eigenspace of a locally finite operator for the eigenvalue \lambda'
   - latex: 'A^0 x'
     meaning: 'the element of least norm in the closed convex set A x, as A^0 x'
     concept: maximally-monotone-operator
@@ -26406,4 +26427,9 @@ symbols:
     volume: A11
   - latex: '\operatorname{Int} g'
     meaning: 'the conjugation x \mapsto gxg^{-1} by an element g of a group'
+    volume: A11
+  # A11 Algebraic Groups, Chapter 3
+  - latex: 'g_u'
+    meaning: 'the unipotent part of an element g of an algebraic group'
+    concept: jordan-decomposition-algebraic-group
     volume: A11
