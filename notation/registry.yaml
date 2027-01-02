@@ -26652,6 +26652,10 @@ symbols:
     meaning: 'the product of two maps into an H-space by its multiplication, as f \odot g'
     concept: h-space-of-spaces
     volume: G10
+    local:
+      - scope: D6/05-quasisymmetric-functions
+        meaning: 'the near concatenation of two compositions, which merges the last part of the first with the first part of the second, as alpha \odot beta'
+        concept: ribbon-schur-function
   # D6 Algebraic Combinatorics, Chapter 5
   - latex: '. \vDash .'
     meaning: 'the relation alpha \vDash n: alpha is a composition of n'
@@ -26680,10 +26684,6 @@ symbols:
   - latex: '\operatorname{comaj}(.)'
     meaning: 'the sum of n - j over the descents j of a standard tableau T with n cells, as \operatorname{comaj}(T)'
     concept: descent-of-standard-tableau
-    volume: D6
-  - latex: '. \odot .'
-    meaning: 'the near concatenation of two compositions, which merges the last part of the first with the first part of the second, as alpha \odot beta'
-    concept: ribbon-schur-function
     volume: D6
   - latex: 'X_{.}'
     meaning: 'the chromatic symmetric function of a graph G, as X_G'
