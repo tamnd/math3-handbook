@@ -209,6 +209,8 @@ symbols:
     concept: coefficient-matrix
     volume: A1
     local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the coefficient of the power k of the variable in a polynomial or a power series, as a_k'
       - meaning: the coefficients a_1, a_2, a_3, a_4, a_6 of a Weierstrass equation
         scope: T4
       - meaning: the class algebra constant a_{ijk}, the coefficient of z_k in z_i z_j
@@ -333,6 +335,8 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the product of Wallis with n steps that tends to 4 over pi, as P_n'
       - scope: P8/09-vc-dimension
         meaning: 'the empirical measure of the sample X_1, \dots, X_N, as P_N'
       - meaning: the path graph with n vertices, as P_n
@@ -4129,6 +4133,8 @@ symbols:
     concept: hypercube-graph
     volume: D1
     local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the quadratic polynomial whose zeros form the locus of Pappus for a given ratio, as Q_\lambda'
       - scope: G9/08-cobordism
         meaning: 'the form Q_M on the middle cohomology of a closed oriented manifold M'
       - meaning: the quadratic residue tournament on the residues modulo a prime p
@@ -4586,6 +4592,8 @@ symbols:
     concept: taylor-polynomial
     volume: N1
     local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the term with the index k in the rule of Newton, as T_k'
       - scope: D9/03-degree-and-sensitivity
         meaning: 'the Chebyshev polynomial of degree d, with T_d(\cos \theta) = \cos d\theta, as T_d'
       - scope: P5/04-equipartition
@@ -8641,6 +8649,8 @@ symbols:
     concept: pivot-growth-factor
     volume: C3
     local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the partial product with n factors of the product of Wallis for pi over 2, as W_n'
       - scope: C3/11-gmres
         meaning: the matrix W_k of the left vectors w_1, ..., w_k of the Lanczos biorthogonalization
       - scope: F5
@@ -10200,6 +10210,8 @@ symbols:
     concept: elementary-symmetric-polynomial
     volume: A5
     local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the error of the step with the index k of the method of Newton, as e_k'
       - scope: T4/09-isogenies
         meaning: the Weil pairing e_n on E[n], with values in the n-th roots of 1
       - scope: A8
@@ -13085,6 +13097,8 @@ symbols:
     concept: piyavskii-algorithm
     volume: C4
     local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the given lines of the problem of Pappus, as \ell_i'
       - scope: P5/05-source-coding
         meaning: 'the length of the code word of the letter x, as \ell_x'
       - scope: F11/08-circle-fundamental-group
@@ -13121,6 +13135,9 @@ symbols:
     meaning: the quantities b_2, b_4, b_6, b_8 of a Weierstrass equation
     concept: discriminant-weierstrass
     volume: T4
+    local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the coefficients of the divisor in a division of series, as b_k'
   - latex: 'j'
     meaning: the j-invariant c_4^3/Delta of a Weierstrass equation
     concept: j-invariant-weierstrass
@@ -25701,32 +25718,7 @@ symbols:
     concept: controller-canonical-form
     volume: C24
   # F12 History of Mathematics, Chapter 8
-  - latex: '\ell_i'
-    meaning: 'the given lines of the problem of Pappus'
-    volume: F12
-  - latex: 'Q_\lambda'
-    meaning: 'the quadratic polynomial whose zeros form the locus of Pappus for a given ratio'
-    volume: F12
-  - latex: 'a_k'
-    meaning: 'the coefficient of the power k of the variable in a polynomial or a power series'
-    volume: F12
-  - latex: 'P_n'
-    meaning: 'the product of Wallis with n steps that tends to 4 over pi'
-    volume: F12
-  - latex: 'W_n'
-    meaning: 'the partial product with n factors of the product of Wallis for pi over 2'
-    volume: F12
-  - latex: 'T_k'
-    meaning: 'the term with the index k in the rule of Newton'
-    volume: F12
-  - latex: 'e_k'
-    meaning: 'the error of the step with the index k of the method of Newton'
-    volume: F12
   - latex: '\dot{x}'
-    meaning: 'the fluxion of x, its speed of growth in the notation of Newton'
-    concept: fluxion
-    volume: F12
-  - latex: '\dot x'
     meaning: 'the fluxion of x, its speed of growth in the notation of Newton'
     concept: fluxion
     volume: F12
@@ -25735,10 +25727,4 @@ symbols:
     volume: F12
   - latex: 'dv'
     meaning: 'the difference of v in the calculus of Leibniz, fixed by the tangent'
-    volume: F12
-  - latex: 'dy'
-    meaning: 'the difference of y in the calculus of Leibniz'
-    volume: F12
-  - latex: 'b_k'
-    meaning: 'the coefficients of the divisor in a division of series'
     volume: F12

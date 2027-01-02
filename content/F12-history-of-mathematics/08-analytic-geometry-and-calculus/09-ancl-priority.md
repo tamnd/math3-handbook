@@ -37,7 +37,7 @@ The dispute did not end in 1712, but we did not open its later documents, such a
 
 The committee found the two methods the same except for "the Name and Mode of Notation" [@commercium1712, p. 121]. The notations themselves came into print at different times, as far as the sources of this chapter show. Leibniz printed his $dx$ and his rules in 1684 (@sec:ancl-leibniz). Newton's dotted letters appear in the treatise printed with the Opticks of 1704 (@sec:ancl-newton). That is the earliest place of the dots that we opened. The report of 1712 does not mention the dots on the pages that we read.
 
-In modern terms both notations name the same derivative. If $x$ and $y$ depend on a time $t$, then $\dot{x} = dx/dt$ and $\dot y/\dot x = dy/dx$, where $\dot x \ne 0$. N1 writes $f^{\prime}$ and $dy/dx$, and books of mechanics still write $\dot x$ for a derivative in time. The rules of 1684 for $d(xv)$ and $d(v/y)$ are the product and quotient rules in either notation.
+In modern terms both notations name the same derivative. If $x$ and $y$ depend on a time $t$, then $\dot{x} = dx/dt$ and $\dot{y}/\dot{x} = dy/dx$, where $\dot{x} \ne 0$. N1 writes $f^{\prime}$ and $dy/dx$, and books of mechanics still write $\dot{x}$ for a derivative in time. The rules of 1684 for $d(xv)$ and $d(v/y)$ are the product and quotient rules in either notation.
 
 *What the restatement loses.* Neither notation was a limit in its time. Newton's fluxions were speeds of flowing quantities, and his moments were their increments in a small time. Leibniz's $dx$ was a line taken at will, and his $dv$ was fixed by the tangent. The report calls the two methods one method. It compares the rules and the results, not the ideas behind the symbols.
 

@@ -56,13 +56,11 @@ title: Summary
 | $e_k$ | the error of the step with the index k of the method of Newton | @sec:ancl-newton |
 | $o$ | the increment of x in the quadrature of Newton of 1704 | @sec:ancl-newton |
 | $\dot{x}$ | the fluxion of x, its speed of growth in the notation of Newton | @sec:ancl-newton |
-| $\dot x$ | the fluxion of x, its speed of growth in the notation of Newton | @sec:ancl-newton |
 | $z$ | the segment that the tangent cuts off on the vertical axis | @sec:ancl-leibniz |
 | $\beta$ | a small increment of z in the letter of Leibniz of 1676 | @sec:ancl-leibniz |
 | $ds$ | the element of a curve, the long side of the characteristic triangle | @sec:ancl-leibniz |
 | $dx$ | the difference of x in the calculus of Leibniz, a line taken at will | @sec:ancl-leibniz |
 | $dv$ | the difference of v in the calculus of Leibniz, fixed by the tangent | @sec:ancl-leibniz |
-| $dy$ | the difference of y in the calculus of Leibniz | @sec:ancl-leibniz |
 | $v$ | an ordinate of a curve in the paper of Leibniz of 1684 | @sec:ancl-leibniz |
 | $w$ | an ordinate of a curve in the paper of Leibniz of 1684, and of the logarithmic curve | @sec:ancl-leibniz |
 | $t$ | the tangent in the series of Gregory, and a time | @sec:ancl-gregory |
