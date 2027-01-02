@@ -1,0 +1,4 @@
+# The labels of figs/A11/a11-lnag-orbit-closure.py in Vietnamese.
+'$\text{orbit of } e = \text{cone} \setminus \{0\}$': '$\text{quỹ đạo của } e = \text{nón} \setminus \{0\}$'
+alt:
+  a11-lnag-orbit-closure: "Một nón kép có đỉnh ở tâm, vẽ trong không gian: các ma trận lũy linh của sl_2. Mỗi nửa nón được tô bóng nhạt, với một vành có màu; nửa sau của vành dưới vẽ bằng nét đứt. Đỉnh là một chấm đen ghi nhãn bằng tập chứa 0, một quỹ đạo đóng. Một chấm trên vành trên ghi nhãn e, với một đoạn thẳng mảnh từ chấm đó đến đỉnh. Dòng chữ bên dưới nói rằng quỹ đạo của e là nón bỏ đi đỉnh."
