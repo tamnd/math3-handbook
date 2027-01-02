@@ -10745,6 +10745,156 @@
   home: C21/05-extensive-games/07-exgm-perfect
   prerequisites: [behavior-strategy, conditional-probability, perfect-equilibrium]
   mathlib: none
+- id: bayesian-game
+  term:
+    en: Bayesian game
+    vi: trò chơi Bayes
+  forms:
+    en: [Bayesian games, game with incomplete information, games with incomplete information]
+    vi: [trò chơi thông tin không đầy đủ]
+  home: C21/06-bayesian-games/02-bayg-games
+  prerequisites: [matrix-game, conditional-probability]
+  mathlib: none
+- id: type-of-a-player
+  term:
+    en: type of a player
+    vi: kiểu của người chơi
+  forms:
+    en: [types of a player, types of the players]
+    vi: [kiểu của các người chơi]
+  home: C21/06-bayesian-games/02-bayg-games
+  prerequisites: [bayesian-game]
+  mathlib: none
+- id: common-prior
+  term:
+    en: common prior
+    vi: tiên nghiệm chung
+  forms:
+    en: [common priors]
+    vi: []
+  home: C21/06-bayesian-games/02-bayg-games
+  prerequisites: [bayesian-game, conditional-probability]
+  mathlib: none
+- id: bayes-nash-equilibrium
+  term:
+    en: Bayes-Nash equilibrium
+    vi: cân bằng Bayes-Nash
+  forms:
+    en: [Bayes-Nash equilibria, Bayesian Nash equilibrium, Bayesian equilibrium]
+    vi: [cân bằng Nash Bayes]
+  home: C21/06-bayesian-games/02-bayg-games
+  prerequisites: [bayesian-game, nash-equilibrium, best-response]
+  mathlib: none
+- id: knowledge-operator
+  term:
+    en: knowledge operator
+    vi: toán tử tri thức
+  forms:
+    en: [knowledge operators]
+    vi: []
+  home: C21/06-bayesian-games/03-bayg-knowledge
+  prerequisites: [partition]
+  mathlib: none
+- id: common-knowledge
+  term:
+    en: common knowledge
+    vi: tri thức chung
+  forms:
+    en: []
+    vi: []
+  home: C21/06-bayesian-games/03-bayg-knowledge
+  prerequisites: [knowledge-operator]
+  mathlib: none
+- id: agreement-theorem
+  term:
+    en: agreement theorem
+    vi: định lý đồng thuận
+  forms:
+    en: [Aumann's agreement theorem, agreeing to disagree]
+    vi: [định lý đồng thuận của Aumann]
+  home: C21/06-bayesian-games/03-bayg-knowledge
+  prerequisites: [common-knowledge, common-prior, conditional-probability]
+  mathlib: none
+- id: second-price-auction
+  term:
+    en: second-price auction
+    vi: đấu giá giá thứ hai
+  forms:
+    en: [second-price auctions, Vickrey auction, second-price sealed-bid auction]
+    vi: [đấu giá Vickrey]
+  home: C21/06-bayesian-games/04-bayg-second-price
+  prerequisites: [bayes-nash-equilibrium]
+  mathlib: none
+- id: first-price-auction
+  term:
+    en: first-price auction
+    vi: đấu giá giá thứ nhất
+  forms:
+    en: [first-price auctions, first-price sealed-bid auction]
+    vi: []
+  home: C21/06-bayesian-games/05-bayg-first-price
+  prerequisites: [bayes-nash-equilibrium, second-price-auction, conditional-expectation]
+  mathlib: none
+- id: purification
+  term:
+    en: purification
+    vi: phép làm thuần
+  forms:
+    en: [purification theorem, Harsanyi's purification theorem]
+    vi: [định lý làm thuần]
+  home: C21/06-bayesian-games/06-bayg-purification
+  prerequisites: [bayes-nash-equilibrium, nash-equilibrium]
+  mathlib: none
+- id: global-game
+  term:
+    en: global game
+    vi: trò chơi toàn cục
+  forms:
+    en: [global games]
+    vi: []
+  home: C21/06-bayesian-games/07-bayg-global-games
+  prerequisites: [bayesian-game, iterated-strict-dominance, normal-distribution]
+  mathlib: none
+- id: signaling-game
+  term:
+    en: signaling game
+    vi: trò chơi phát tín hiệu
+  forms:
+    en: [signaling games, signalling game]
+    vi: []
+  home: C21/06-bayesian-games/08-bayg-signaling
+  prerequisites: [bayesian-game]
+  mathlib: none
+- id: perfect-bayesian-equilibrium
+  term:
+    en: perfect Bayesian equilibrium
+    vi: cân bằng Bayes hoàn hảo
+  forms:
+    en: [perfect Bayesian equilibria]
+    vi: []
+  home: C21/06-bayesian-games/08-bayg-signaling
+  prerequisites: [signaling-game, bayes-nash-equilibrium, conditional-probability]
+  mathlib: none
+- id: separating-equilibrium
+  term:
+    en: separating equilibrium
+    vi: cân bằng tách
+  forms:
+    en: [separating equilibria]
+    vi: []
+  home: C21/06-bayesian-games/08-bayg-signaling
+  prerequisites: [perfect-bayesian-equilibrium]
+  mathlib: none
+- id: pooling-equilibrium
+  term:
+    en: pooling equilibrium
+    vi: cân bằng gộp
+  forms:
+    en: [pooling equilibria]
+    vi: []
+  home: C21/06-bayesian-games/08-bayg-signaling
+  prerequisites: [perfect-bayesian-equilibrium]
+  mathlib: none
 - id: pole-placement
   term:
     en: pole placement
