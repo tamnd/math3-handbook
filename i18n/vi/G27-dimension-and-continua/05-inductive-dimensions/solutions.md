@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G27-dimension-and-continua/05-inductive-dimensions/solutions.md
-source_hash: "5183f2d6"
+source_hash: "568bcd3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:indd-zero-dimensional
-1. Các tập trụ là $[00]$, $[01]$, $[10]$ và $[11]$. Ánh xạ $h$ gửi $[w]$ lên $C \cap [l, l + \frac19]$, trong đó $l = 2 w_0 / 3 + 2 w_1 / 9$. Vậy các đoạn là $[0, \frac19]$, $[\frac29, \frac13]$, $[\frac23, \frac79]$ và $[\frac89, 1]$.
+1. Các tập trụ là $[00]$, $[01]$, $[10]$ và $[11]$. Ánh xạ $h$ biến $[w]$ thành $C \cap [l, l + \frac19]$, trong đó $l = 2 w_0 / 3 + 2 w_1 / 9$. Vậy các đoạn là $[0, \frac19]$, $[\frac29, \frac13]$, $[\frac23, \frac79]$ và $[\frac89, 1]$.
 2. Không gian này compact và mêtric, và có $\operatorname{ind} = 0$ theo @exr:indd-countable. Nhưng mỗi điểm $1/n$ là điểm cô lập: tập $\{ 1/n \}$ là giao của không gian với khoảng mở $(\frac{1}{n+1}, \frac{1}{n-1})$, trong đó ta đọc $\frac10$ là $\infty$. Vậy giả thiết “không có điểm cô lập” không được thỏa. Không gian này cũng đếm được, còn $C$ thì không.
 3. Điểm $p^{k-1}$ có $0$ ở vị trí $k$, nên $q_k = p^{k-1} + e_k$ có $1$ ở vị trí $k$ và $\lVert q_k \rVert \ge 1$. Vậy $q_k \notin U$, vì $U$ nằm trong hình cầu đơn vị mở. Vậy $j = k - 1$ có $q_{j+1} \notin U$, và $j$ nhỏ nhất như vậy tồn tại.
 :::
@@ -62,7 +62,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: solution exr:indd-countable
-Cho $x \in X$. Ánh xạ $y \mapsto d(x, y)$ gửi tập đếm được $X$ lên tập $D_x$ các khoảng cách từ $x$, nên $D_x$ đếm được. Cho $V \ni x$ là một tập mở, và chọn $\varepsilon > 0$ với $B(x, \varepsilon) \subseteq V$. Khoảng $(0, \varepsilon)$ không đếm được, nên nó chứa một $r \notin D_x$ nào đó.
+Cho $x \in X$. Ánh xạ $y \mapsto d(x, y)$ biến tập đếm được $X$ thành tập $D_x$ các khoảng cách từ $x$, nên $D_x$ đếm được. Cho $V \ni x$ là một tập mở, và chọn $\varepsilon > 0$ với $B(x, \varepsilon) \subseteq V$. Khoảng $(0, \varepsilon)$ không đếm được, nên nó chứa một $r \notin D_x$ nào đó.
 
 Hình cầu $B(x, r)$ mở. Bao đóng của nó nằm trong tập đóng $\{ y : d(x, y) \le r \}$. Không có $y \in X$ nào có $d(x, y) = r$, nên tập này bằng $B(x, r)$. Vậy $B(x, r)$ đóng, và biên của nó rỗng. Như vậy mỗi điểm có những lân cận vừa mở vừa đóng nhỏ tùy ý. Một không gian mêtric là chính quy, nên $\operatorname{ind} X \le 0$ theo Câu 2 của phần tự kiểm tra ở Mục 5.2.
 :::
@@ -86,7 +86,7 @@ Một tập đóng của một không gian chuẩn tắc là chuẩn tắc, nên
 
 Cho $n \ge 0$, và giả sử khẳng định đúng với $n - 1$. Cho $A'$ đóng trong $F$ và $V'$ mở trong $F$ với $A' \subseteq V'$. Vì $F$ đóng trong $X$, $A'$ đóng trong $X$. Viết $V' = V'' \cap F$ với $V''$ mở trong $X$, và đặt $V = V'' \cup (X \setminus F)$. Tập này mở trong $X$, chứa $A'$, và $V \cap F = V'$. Vậy có một tập mở $U$ của $X$ với $A' \subseteq U \subseteq V$ và $\operatorname{Ind} \partial U \le n - 1$.
 
-Đặt $U' = U \cap F$. Tập này mở trong $F$, và $A' \subseteq U' \subseteq V \cap F = V'$. Như trong chứng minh của @lem:indd-subspace, $\partial_F U' \subseteq \partial U \cap F$. Tập $\partial_F U'$ đóng trong $F$, nên nó đóng trong $X$ và trong $\partial U$. Không gian $\partial U$ chuẩn tắc, vì nó đóng trong $X$, và $\operatorname{Ind} \partial U \le n - 1$. Giả thiết quy nạp cho $\partial U$ và tập đóng $\partial_F U'$ của nó cho $\operatorname{Ind} \partial_F U' \le n - 1$. Vậy $\operatorname{Ind} F \le n$.
+Đặt $U' = U \cap F$. Tập này mở trong $F$, và $A' \subseteq U' \subseteq V \cap F = V'$. Như trong chứng minh của @lem:indd-subspace, $\partial_F U' \subseteq \partial U \cap F$. Tập $\partial_F U'$ đóng trong $F$, nên nó đóng trong $X$ và trong $\partial U$. Không gian $\partial U$ chuẩn tắc, vì nó đóng trong $X$, và $\operatorname{Ind} \partial U \le n - 1$. Áp dụng giả thiết quy nạp cho $\partial U$ và tập đóng $\partial_F U'$ của nó, ta được $\operatorname{Ind} \partial_F U' \le n - 1$. Vậy $\operatorname{Ind} F \le n$.
 :::
 
 ::: solution exr:indd-irrationals-nn
@@ -115,14 +115,14 @@ Theo @prop:indd-cantor-unique, $C \times C$ đồng phôi với $C$.
 
 Giả sử $\mathbb{R} = \bigcup_i F_i$ với một họ đếm được các tập đóng $F_i$ có $\operatorname{ind} F_i \le 0$. Khi đó @thm:indd-sum với $n = 0$ cho $\operatorname{ind} \mathbb{R} \le 0$, điều này sai. Vậy không có hợp nào như vậy.
 
-Trong hợp thứ nhất, các mảnh $\mathbb{Q}$ và $\mathbb{P}$ không đóng trong $\mathbb{R}$, vì mỗi mảnh trù mật và không phải là toàn bộ $\mathbb{R}$. Lập luận trên cũng cho thấy $\mathbb{P}$ không phải là một hợp đếm được của các tập đóng của $\mathbb{R}$. Thật vậy, các tập như vậy sẽ có $\operatorname{ind} \le 0$ theo @lem:indd-subspace, và cùng với các điểm của $\mathbb{Q}$, là đếm được và mỗi điểm là một tập đóng, chúng sẽ phủ $\mathbb{R}$.
+Trong hợp thứ nhất, các mảnh $\mathbb{Q}$ và $\mathbb{P}$ không đóng trong $\mathbb{R}$, vì mỗi mảnh trù mật và không phải là toàn bộ $\mathbb{R}$. Lập luận trên cũng cho thấy $\mathbb{P}$ không phải là một hợp đếm được của các tập đóng của $\mathbb{R}$. Thật vậy, các tập như vậy sẽ có $\operatorname{ind} \le 0$ theo @lem:indd-subspace, và cùng với các tập một điểm $\{ q \}$, $q \in \mathbb{Q}$, là một họ đếm được các tập đóng, chúng sẽ phủ $\mathbb{R}$.
 :::
 
 ::: solution exr:indd-exactly-one
 1. Cho $x + y = r$ với $r$ hữu tỉ. Nếu $x$ hữu tỉ thì $y = r - x$ hữu tỉ, và điểm ấy có hai tọa độ hữu tỉ. Nếu $x$ vô tỉ thì $y = r - x$ vô tỉ, và điểm ấy không có tọa độ hữu tỉ nào. Vậy đường thẳng này không chứa điểm nào của $Z_1$. Cùng lập luận ấy dùng được cho $x - y = r$, với $y = x - r$.
 2. Không gian $Z_1$ là mêtric, nên nó chính quy. Cho $p = (a, b) \in Z_1$ và $\varepsilon > 0$. Chọn các số hữu tỉ $r_1 < a + b < r_2$ và $r_3 < a - b < r_4$ với $r_2 - r_1 < \varepsilon$ và $r_4 - r_3 < \varepsilon$. Cho $Q$ là hình chữ nhật mở, được xoay một góc $45^\circ$, gồm các điểm $(x, y)$ với $r_1 < x + y < r_2$ và $r_3 < x - y < r_4$. Với $(x, y) \in Q$,
 $$ \lvert x - a \rvert \le \tfrac12 \big( \lvert (x + y) - (a + b) \rvert + \lvert (x - y) - (a - b) \rvert \big) < \varepsilon , $$
-và cũng như vậy $\lvert y - b \rvert < \varepsilon$. Vậy $Q$ nằm trong hình vuông cạnh $\varepsilon$ quanh $p$. Đặt $U = Q \cap Z_1$. Tập này mở trong $Z_1$ và chứa $p$. Bao đóng của nó trong $Z_1$ nằm trong $\overline{Q} \cap Z_1$, và $\overline{Q} \setminus Q$ nằm trên bốn đường thẳng $x + y = r_1, r_2$ và $x - y = r_3, r_4$. Theo phần 1, các đường thẳng này không giao với $Z_1$, nên $\overline{Q} \cap Z_1 = U$ và $U$ vừa mở vừa đóng trong $Z_1$. Vậy $\operatorname{ind} Z_1 \le 0$.
+và cũng như vậy $\lvert y - b \rvert < \varepsilon$. Vậy $Q$ nằm trong hình vuông mở tâm $p$ cạnh $2\varepsilon$. Đặt $U = Q \cap Z_1$. Tập này mở trong $Z_1$ và chứa $p$. Bao đóng của nó trong $Z_1$ nằm trong $\overline{Q} \cap Z_1$, và $\overline{Q} \setminus Q$ nằm trên bốn đường thẳng $x + y = r_1, r_2$ và $x - y = r_3, r_4$. Theo phần 1, các đường thẳng này không giao với $Z_1$, nên $\overline{Q} \cap Z_1 = U$ và $U$ vừa mở vừa đóng trong $Z_1$. Vậy $\operatorname{ind} Z_1 \le 0$.
 3. Cho $Z_2 = \mathbb{Q}^2$. Khi đó $Z_1 \cup Z_2$ là tập các điểm có ít nhất một tọa độ hữu tỉ. Mục 5.1 chỉ ra rằng $\operatorname{ind} Z_2 \le 0$, và phần 2 cho $\operatorname{ind} Z_1 \le 0$. Vậy $\operatorname{ind} (Z_1 \cup Z_2) \le 1$ theo @lem:indd-addition với $n = 1$. Tập này chứa trục $x$, đồng phôi với $\mathbb{R}$, và $\operatorname{ind} \mathbb{R} = 1$. Vậy $\operatorname{ind} (Z_1 \cup Z_2) \ge 1$ theo @lem:indd-subspace, và $\operatorname{ind} (Z_1 \cup Z_2) = 1$.
 :::
 
@@ -136,7 +136,7 @@ Vậy $T(U)$ vừa mở vừa đóng trong $E$, và $0 = T(x) \in T(U)$. Với $
 
 ::: solution exr:indd-cantor-compute
 1. `Cover(6)` liệt kê $2^6 = 64$ từ có độ dài $6$. Với mỗi từ $w$, $h$ ánh xạ $[w]$ lên $C \cap [l, l + 3^{-6}]$, với $l = \sum_{k < 6} 2 w_k 3^{-(k+1)}$. Vậy có $64$ đoạn có độ dài $3^{-6}$, và tổng độ dài của chúng là $64/729 = (2/3)^6$. Mỗi $a$ nằm trong đúng một tập trụ có độ dài $6$, nên các tập $C \cap$ `Interval(w)` rời nhau và phủ $C$. Chúng vừa mở vừa đóng trong $C$, vì các tập trụ vừa mở vừa đóng và $h$ là một phép đồng phôi.
-2. Với $w = 010011$, đầu mút trái là $2 (3^{-2} + 3^{-5} + 3^{-6}) = 2 \cdot 85 / 729 = 170/729$, nên `Interval(w)` là $[\frac{170}{729}, \frac{171}{729}]$. Các chữ cái ở vị trí chẵn $w_0 w_2 w_4$ cho $001$ và các chữ cái ở vị trí lẻ $w_1 w_3 w_5$ cho $101$. Các đoạn của chúng là $[\frac{2}{27}, \frac{3}{27}]$ và $[\frac{20}{27}, \frac{21}{27}]$, vì $2 \cdot 3^{-3} = \frac{2}{27}$ và $2 (3^{-1} + 3^{-3}) = \frac{20}{27}$. Một dãy $a$ nằm trong $[w]$ khi và chỉ khi phần chẵn của nó nằm trong $[001]$ và phần lẻ của nó nằm trong $[101]$. Vậy $\alpha([w]) = [001] \times [101]$. Qua $h$ và $h \times h$, ánh xạ $\alpha$ gửi $C \cap [\frac{170}{729}, \frac{171}{729}]$ lên $(C \cap [\frac{2}{27}, \frac{3}{27}]) \times (C \cap [\frac{20}{27}, \frac{21}{27}])$.
+2. Với $w = 010011$, đầu mút trái là $2 (3^{-2} + 3^{-5} + 3^{-6}) = 2 \cdot 85 / 729 = 170/729$, nên `Interval(w)` là $[\frac{170}{729}, \frac{171}{729}]$. Các chữ cái ở vị trí chẵn $w_0 w_2 w_4$ cho $001$ và các chữ cái ở vị trí lẻ $w_1 w_3 w_5$ cho $101$. Các đoạn của chúng là $[\frac{2}{27}, \frac{3}{27}]$ và $[\frac{20}{27}, \frac{21}{27}]$, vì $2 \cdot 3^{-3} = \frac{2}{27}$ và $2 (3^{-1} + 3^{-3}) = \frac{20}{27}$. Một dãy $a$ nằm trong $[w]$ khi và chỉ khi phần chẵn của nó nằm trong $[001]$ và phần lẻ của nó nằm trong $[101]$. Vậy $\alpha([w]) = [001] \times [101]$. Qua $h$ và $h \times h$, $\alpha$ ánh xạ $C \cap [\frac{170}{729}, \frac{171}{729}]$ lên $(C \cap [\frac{2}{27}, \frac{3}{27}]) \times (C \cap [\frac{20}{27}, \frac{21}{27}])$.
 3. Như trong phần 2, $\alpha([w]) = [x] \times [y]$ với mỗi $w$ có độ dài $12$, trong đó $(x, y)$ = `Split(w)`. Phép kiểm thử cho thấy `Split` là đơn ánh trên $4096$ từ có độ dài $12$. Có $64 \cdot 64 = 4096$ cặp từ có độ dài $6$, nên `Split` là một song ánh lên các cặp này. Vậy $\alpha$ ánh xạ $4096$ tập trụ ở tầng $12$ một đối một lên $4096$ tích các tập trụ ở tầng $6$.
 :::
 
@@ -175,7 +175,7 @@ Nếu $\operatorname{ind} X \le 0$ thì $X$ hoàn toàn không liên thông. Cho
 
 Ngược lại, cho $X$ hoàn toàn không liên thông. Cố định $p \in X$, và cho $Q$ là giao của mọi tập vừa mở vừa đóng chứa $p$. Tập này đóng và chứa $p$.
 
-$Q$ liên thông. Cho $Q = Q_1 \cup Q_2$ với $Q_1, Q_2$ rời nhau và đóng trong $Q$, và $p \in Q_1$. Vì $Q$ đóng, $Q_1$ và $Q_2$ đóng trong $X$. Không gian $X$ là mêtric, nên nó chuẩn tắc, và có các tập mở rời nhau $G_1 \supseteq Q_1$ và $G_2 \supseteq Q_2$. Tập $X \setminus (G_1 \cup G_2)$ đóng, nên nó compact. Nó không giao với $Q$, nên các tập mở $X \setminus K$, với $K \ni p$ vừa mở vừa đóng, phủ nó. Lấy hữu hạn tập trong số đó, $X \setminus K_1, \dots, X \setminus K_m$, phủ nó. Khi đó $K = K_1 \cap \dots \cap K_m$ vừa mở vừa đóng, $p \in K$, và $K \subseteq G_1 \cup G_2$.
+$Q$ liên thông. Cho $Q = Q_1 \cup Q_2$ với $Q_1, Q_2$ rời nhau và đóng trong $Q$, và $p \in Q_1$. Vì $Q$ đóng, $Q_1$ và $Q_2$ đóng trong $X$. Không gian $X$ là mêtric, nên nó chuẩn tắc, và có các tập mở rời nhau $G_1 \supseteq Q_1$ và $G_2 \supseteq Q_2$. Tập $X \setminus (G_1 \cup G_2)$ đóng, nên nó compact. Nó không giao với $Q$, nên các tập mở $X \setminus K$, với $K \ni p$ vừa mở vừa đóng, phủ nó. Chọn hữu hạn tập trong số đó phủ được nó, chẳng hạn $X \setminus K_1, \dots, X \setminus K_m$. Khi đó $K = K_1 \cap \dots \cap K_m$ vừa mở vừa đóng, $p \in K$, và $K \subseteq G_1 \cup G_2$.
 
 Tập $K \cap G_1$ mở. Nó bằng $K \setminus G_2$, vì $K \subseteq G_1 \cup G_2$ và $G_1 \cap G_2 = \varnothing$, nên nó cũng đóng. Nó vừa mở vừa đóng và chứa $p$, nên $Q \subseteq K \cap G_1$. Khi đó $Q_2 \subseteq G_1 \cap G_2 = \varnothing$. Vậy $Q$ liên thông. Nó nằm trong thành phần liên thông của $p$, tức là $\{ p \}$. Vậy $Q = \{ p \}$.
 

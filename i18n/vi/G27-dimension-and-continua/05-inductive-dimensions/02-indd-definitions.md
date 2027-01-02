@@ -59,7 +59,7 @@ Các giá trị $\operatorname{Ind} X = n$ và $\operatorname{Ind} X = \infty$ �
 
 Trong cả hai định nghĩa, $\partial U$ là một không gian con thuộc đúng loại cần có: một không gian con của một không gian chính quy, và một không gian con đóng của một không gian chuẩn tắc. Cả hai chiều nhận giá trị trong $\{ -1, 0, 1, \dots, \infty \}$. Mỗi chiều bằng $-1$ khi và chỉ khi không gian là không gian rỗng. Một phép đồng phôi mang các tập mở thành các tập mở và biên thành biên, nên phép quy nạp theo $n$ cho thấy hai không gian đồng phôi có cùng $\operatorname{ind}$ và cùng $\operatorname{Ind}$. Mathlib định nghĩa $\operatorname{ind} X \le n$ qua một cơ sở gồm các tập mở có biên nhỏ, và đó là cùng một điều kiện. Urysohn và Menger làm việc với $\operatorname{ind}$, còn Čech định nghĩa $\operatorname{Ind}$ cho các không gian chuẩn tắc.
 
-Chiều quy nạp nhỏ chỉ có thể giảm khi ta chuyển sang một không gian con. Mathlib phát biểu điều này là `smallInductiveDimension_subtype_le`.
+Chiều quy nạp nhỏ không thể tăng khi ta chuyển sang một không gian con. Mathlib phát biểu điều này là `smallInductiveDimension_subtype_le`.
 
 ::: lemma lem:indd-subspace (Không gian con) {lean="none: Mathlib has smallInductiveDimension_subtype_le; the tie waits for Math3/G27/Ch05Inductive.lean"}
 Cho $X$ là một không gian chính quy và $M \subseteq X$. Khi đó $\operatorname{ind} M \le \operatorname{ind} X$.
@@ -101,7 +101,7 @@ Với đoạn $I = [0, 1]$, cho $x \in I$ và cho $V \ni x$ là một tập mở
 
 ## Các không gian 0 chiều
 
-Một không gian chính quy $X$ có $\operatorname{ind} X \le 0$ khi và chỉ khi mỗi điểm có những lân cận nhỏ tùy ý với biên rỗng, tức là những lân cận vừa mở vừa đóng. Ta gọi một tập có cả hai tính chất ấy là một tập vừa mở vừa đóng. Vậy $\operatorname{ind} X \le 0$ khi và chỉ khi các tập vừa mở vừa đóng của $X$ tạo thành một cơ sở của tôpô. Một không gian khác rỗng có tính chất này được gọi là không gian 0 chiều. Một không gian $T_1$ có một cơ sở gồm các tập vừa mở vừa đóng là chính quy: nếu $x \notin F$ với $F$ đóng, thì một tập vừa mở vừa đóng $U$ với $x \in U \subseteq X \setminus F$ cùng với phần bù của nó tách $x$ và $F$.
+Một không gian chính quy $X$ có $\operatorname{ind} X \le 0$ khi và chỉ khi mỗi điểm có những lân cận nhỏ tùy ý với biên rỗng, tức là những lân cận vừa mở vừa đóng. Vậy $\operatorname{ind} X \le 0$ khi và chỉ khi các tập vừa mở vừa đóng của $X$ tạo thành một cơ sở của tôpô. Một không gian khác rỗng có tính chất này được gọi là không gian 0 chiều. Một không gian $T_1$ có một cơ sở gồm các tập vừa mở vừa đóng là chính quy: nếu $x \notin F$ với $F$ đóng, thì một tập vừa mở vừa đóng $U$ với $x \in U \subseteq X \setminus F$ cùng với phần bù của nó tách $x$ và $F$.
 
 Bổ đề sau cho phép ta thay một cơ sở bằng một cơ sở đếm được.
 

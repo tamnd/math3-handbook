@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G27-dimension-and-continua/05-inductive-dimensions/summary.md
-source_hash: "e0718039"
+source_hash: "298aa9fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,8 +11,8 @@ reviewed_by: ""
 - Ở chiều $0$, $\operatorname{ind}$, $\operatorname{Ind}$ và $\dim$ trùng nhau trên các không gian mêtric khả li (@prop:indd-zero).
 - Các không gian mêtric khả li 0 chiều chính là các không gian con khác rỗng của tập Cantor. Tập $C$ là không gian mêtric compact khác rỗng duy nhất với $\operatorname{ind} \le 0$ và không có điểm cô lập (@thm:indd-universal-zero, @prop:indd-cantor-unique).
 - Không gian Erdős hoàn toàn không liên thông và có $\operatorname{ind} E = 1$ (@prop:indd-erdos).
-- Một hợp đếm được của các tập đóng với $\operatorname{ind} \le n$ có $\operatorname{ind} \le n$. Một không gian có $\operatorname{ind} X \le n$ khi và chỉ khi nó là hợp của $n + 1$ tập với $\operatorname{ind} \le 0$ (@thm:indd-sum, @thm:indd-decomposition).
-- Nếu $\operatorname{ind} X \le n$, hai tập đóng rời nhau có một vách ngăn với $\operatorname{ind} \le n - 1$, và $n + 1$ cặp tập có các vách ngăn với giao rỗng (@thm:indd-first-separation, @prop:indd-partitions).
+- Trong một không gian mêtric khả li, một hợp đếm được của các tập đóng với $\operatorname{ind} \le n$ có $\operatorname{ind} \le n$. Một không gian mêtric khả li có $\operatorname{ind} X \le n$ khi và chỉ khi nó là hợp của $n + 1$ tập với $\operatorname{ind} \le 0$ (@thm:indd-sum, @thm:indd-decomposition).
+- Nếu $X$ là một không gian mêtric khả li với $\operatorname{ind} X \le n$, thì hai tập đóng rời nhau có một vách ngăn với $\operatorname{ind} \le n - 1$, và $n + 1$ cặp tập có các vách ngăn với giao rỗng (@thm:indd-first-separation, @prop:indd-partitions).
 - Một không gian mêtric khả li với $\dim X \le n$ có một compact hóa mêtric với $\dim \le n$, và $\operatorname{ind} X = \operatorname{Ind} X = \dim X$ (@thm:indd-compactification, @thm:indd-coincidence).
 - Quạt Cantor bỏ đi đỉnh có chiều $1$. Mặt phẳng Sorgenfrey có $\operatorname{ind} = 0$ nhưng không chuẩn tắc (@ex:indd-fan, @ex:indd-sorgenfrey-plane).
 

@@ -10,7 +10,7 @@ Một không gian có chiều $n$ là hợp của $n + 1$ mảnh 0 chiều, và 
 
 ## Tách bằng một vách ngăn không giao với một tập
 
-Mọi không gian đều là không gian mêtric khả li. Một không gian như vậy là chuẩn tắc: hai tập đóng rời nhau $A$ và $B$ nằm trong các tập mở $U_A \supseteq A$ và $U_B \supseteq B$ với $\overline{U_A} \cap \overline{U_B} = \varnothing$. Ta đặt $d(x, \varnothing) = 1$, để $x \mapsto d(x, F)$ liên tục với mỗi $F$, và hàm này bằng $0$ đúng trên $\overline{F}$.
+Mọi không gian đều là không gian mêtric khả li. Một không gian như vậy là chuẩn tắc: hai tập đóng rời nhau $A$ và $B$ nằm trong các tập mở $U_A \supseteq A$ và $U_B \supseteq B$ với $\overline{U_A} \cap \overline{U_B} = \varnothing$. Ta đặt $d(x, \varnothing) = 1$, để $x \mapsto d(x, F)$ liên tục với mỗi $F$, và hàm này bằng $0$ tại một điểm khi và chỉ khi điểm ấy thuộc $\overline{F}$.
 
 ::: lemma lem:indd-separation (Bổ đề tách) {lean="none: Mathlib has HasSmallInductiveDimensionLE; partitions are not yet tied"}
 Cho $X$ là một không gian mêtric khả li, $Z \subseteq X$ với $\operatorname{ind} Z \le 0$, và $A, B$ là hai tập đóng rời nhau của $X$. Khi đó có một vách ngăn $L$ giữa $A$ và $B$ với $L \cap Z = \varnothing$.
@@ -44,7 +44,7 @@ Cho $X$ là một không gian mêtric khả li và $n \ge -1$. Nếu $X = \bigcu
 Cho $X$ là một không gian mêtric khả li và $n \ge 0$.
 
 1. Nếu $\operatorname{ind} X \le n$, thì $X = Y \cup Z$ với $\operatorname{ind} Y \le n - 1$ và $\operatorname{ind} Z \le 0$.
-2. $\operatorname{ind} X \le n$ khi và chỉ khi $X = Z_0 \cup Z_1 \cup \dots \cup Z_n$ với $\operatorname{ind} Z_k \le 0$ với mỗi $k$.
+2. $\operatorname{ind} X \le n$ khi và chỉ khi $X = Z_0 \cup Z_1 \cup \dots \cup Z_n$ sao cho $\operatorname{ind} Z_k \le 0$ với mỗi $k$.
 :::
 
 Ta chứng minh hai định lý cùng một lúc, theo Hurewicz và Wallman [@hurewicz1941, Chapter II, Theorem II 2; Chapter III, Theorems III 2 and III 3]. Viết $S_n$ cho @thm:indd-sum với số $n$, và $D_n$ cho phần 1 của @thm:indd-decomposition.

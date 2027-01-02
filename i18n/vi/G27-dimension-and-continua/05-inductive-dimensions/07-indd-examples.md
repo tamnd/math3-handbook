@@ -1,7 +1,7 @@
 ---
 title: "Các ví dụ"
 source: content/G27-dimension-and-continua/05-inductive-dimensions/07-indd-examples.md
-source_hash: "9c6222d9"
+source_hash: "824edb2a"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Tại mỗi điểm, không gian là tích của một không gian 0 chiều và
 Đường thẳng Sorgenfrey $\mathbb{R}_{\ell}$ có các khoảng nửa mở $[a, b)$ làm một cơ sở (@ex:tsp-sorgenfrey). Mỗi khoảng như vậy vừa mở vừa đóng: phần bù của nó $(-\infty, a) \cup [b, \infty)$ là một hợp của các khoảng nửa mở. Vậy $\mathbb{R}_{\ell}$ có một cơ sở gồm các tập vừa mở vừa đóng, nó chính quy, và $\operatorname{ind} \mathbb{R}_{\ell} = 0$. Nó là một không gian Lindelöf (@prop:sax-sorgenfrey). Vậy theo @prop:indd-zero, phần 3 và phần 2, nó chuẩn tắc và $\operatorname{Ind} \mathbb{R}_{\ell} = \dim \mathbb{R}_{\ell} = 0$. Nó không khả mêtric: nó khả li nhưng không thỏa tiên đề đếm được thứ hai (@prop:sax-sorgenfrey), trong khi một không gian mêtric khả li thì thỏa tiên đề đếm được thứ hai (@thm:sax-second-countable).
 
 ::: example ex:indd-sorgenfrey-plane (Mặt phẳng Sorgenfrey)
-Mặt phẳng Sorgenfrey $\mathbb{R}_{\ell}^2$ có cơ sở gồm các hình chữ nhật $[a, b) \times [c, d)$. Mỗi hình chữ nhật như vậy vừa mở vừa đóng, vì phần bù của nó là hợp của các tập mở $((-\infty, a) \cup [b, \infty)) \times \mathbb{R}$ và $\mathbb{R} \times ((-\infty, c) \cup [d, \infty))$. Vậy $\operatorname{ind} \mathbb{R}_{\ell}^2 = 0$. Không gian này chính quy, và không chuẩn tắc (@prop:sax-sorgenfrey-plane). Sorgenfrey đã chỉ ra rằng $\mathbb{R}_{\ell} \times \mathbb{R}_{\ell}$ không chuẩn tắc [@sorgenfrey1947]. Vậy trong cuốn sách này, $\operatorname{Ind} \mathbb{R}_{\ell}^2$ và $\dim \mathbb{R}_{\ell}^2$ không được định nghĩa. Tích của hai không gian chuẩn tắc có $\operatorname{Ind} = 0$ thậm chí không chuẩn tắc.
+Mặt phẳng Sorgenfrey $\mathbb{R}_{\ell}^2$ có cơ sở gồm các hình chữ nhật $[a, b) \times [c, d)$. Mỗi hình chữ nhật như vậy vừa mở vừa đóng, vì phần bù của nó là hợp của các tập mở $((-\infty, a) \cup [b, \infty)) \times \mathbb{R}$ và $\mathbb{R} \times ((-\infty, c) \cup [d, \infty))$. Vậy $\operatorname{ind} \mathbb{R}_{\ell}^2 = 0$. Không gian này chính quy, và không chuẩn tắc (@prop:sax-sorgenfrey-plane). Sorgenfrey đã chỉ ra rằng $\mathbb{R}_{\ell} \times \mathbb{R}_{\ell}$ không chuẩn tắc [@sorgenfrey1947]. Vậy trong cuốn sách này, $\operatorname{Ind} \mathbb{R}_{\ell}^2$ và $\dim \mathbb{R}_{\ell}^2$ không được định nghĩa. Vậy tích của hai không gian chuẩn tắc có $\operatorname{Ind} = 0$ thậm chí có thể không chuẩn tắc.
 :::
 
 ::: check chk:indd-examples

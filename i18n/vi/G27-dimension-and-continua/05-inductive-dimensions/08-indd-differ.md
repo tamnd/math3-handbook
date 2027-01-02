@@ -12,7 +12,7 @@ Bên ngoài các không gian mêtric khả li, ba chiều có thể khác nhau. 
 
 Với các không gian mêtric không khả li, Katětov và Morita đã chứng minh độc lập với nhau rằng $\operatorname{Ind} X = \dim X$ [@katetov1952; @morita1954]. Cuốn sách này không trình bày chứng minh của họ.
 
-Chiều quy nạp nhỏ có thể nhỏ hơn. Roy đã dựng một không gian mêtric $X$ với $\operatorname{ind} X = 0$ và $\operatorname{Ind} X = 1$ [@roy1968]. Theo định lý của Katětov và Morita, cũng có $\dim X = 1$. Vậy @thm:indd-coincidence cần tính khả li. Với không gian của Roy, con đường ấy đã hỏng ngay ở chiều 0: phần 3 của @prop:indd-zero, phần cho $\operatorname{Ind} X \le 0$ từ $\operatorname{ind} X \le 0$, dùng tính chất Lindelöf.
+Chiều quy nạp nhỏ có thể nhỏ hơn. Roy đã dựng một không gian mêtric $X$ với $\operatorname{ind} X = 0$ và $\operatorname{Ind} X = 1$ [@roy1968]. Theo định lý của Katětov và Morita, cũng có $\dim X = 1$. Vậy @thm:indd-coincidence cần tính khả li. Với không gian của Roy, con đường chứng minh ấy đã hỏng ngay ở chiều 0: phần 3 của @prop:indd-zero, phần cho $\operatorname{Ind} X \le 0$ từ $\operatorname{ind} X \le 0$, dùng tính chất Lindelöf.
 
 ## Các không gian chuẩn tắc và các không gian compact
 
@@ -20,7 +20,7 @@ Với các không gian chuẩn tắc, Dowker đã đưa ra một ví dụ với 
 
 Các không gian Hausdorff compact là chuẩn tắc, nhưng chúng cũng không hành xử như các không gian mêtric compact. Lokucievskii đã dựng một không gian Hausdorff compact là hợp của hai không gian con đóng có chiều nhỏ hơn, nên định lý tổng không đúng ở đó với $\operatorname{ind}$ và $\operatorname{Ind}$. Filippov đã dựng những không gian Hausdorff compact với $\operatorname{ind} X \ne \operatorname{Ind} X$. Ta chỉ nêu tên các kết quả này bằng lời, vì ta chưa mở các bài báo ấy.
 
-Mặt phẳng Sorgenfrey của @ex:indd-sorgenfrey-plane hoàn toàn không chuẩn tắc. Nó có $\operatorname{ind} = 0$, còn $\operatorname{Ind}$ và $\dim$ không được định nghĩa cho nó trong cuốn sách này.
+Mặt phẳng Sorgenfrey của @ex:indd-sorgenfrey-plane thậm chí không chuẩn tắc. Nó có $\operatorname{ind} = 0$, còn $\operatorname{Ind}$ và $\dim$ không được định nghĩa cho nó trong cuốn sách này.
 
 ## Một bảng
 

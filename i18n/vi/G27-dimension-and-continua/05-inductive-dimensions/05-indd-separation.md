@@ -13,7 +13,7 @@ Trong một không gian có chiều $n$, hai tập đóng rời nhau có một v
 Mọi không gian đều là không gian mêtric khả li. Định nghĩa của $\operatorname{ind}$ đòi hỏi những biên nhỏ quanh các điểm. Định lý phân tích cho những vách ngăn nhỏ giữa hai tập đóng rời nhau bất kỳ.
 
 ::: theorem thm:indd-first-separation (Định lý tách thứ nhất) {lean="none: Mathlib has HasSmallInductiveDimensionLE; partitions are not yet tied"}
-Cho $X$ là một không gian mêtric khả li với $\operatorname{ind} X \le n$, trong đó $n \ge 0$. Khi đó với mỗi hai tập đóng rời nhau $A$ và $B$, có một vách ngăn $L$ giữa $A$ và $B$ với $\operatorname{ind} L \le n - 1$.
+Cho $X$ là một không gian mêtric khả li với $\operatorname{ind} X \le n$, trong đó $n \ge 0$. Khi đó với hai tập đóng rời nhau bất kỳ $A$ và $B$, có một vách ngăn $L$ giữa $A$ và $B$ với $\operatorname{ind} L \le n - 1$.
 :::
 
 ::: proof
@@ -34,7 +34,7 @@ $$ L_1 \cap \dots \cap L_k \subseteq X \setminus (Z_1 \cup \dots \cup Z_k) \subs
 Vế phải là hợp của $n + 1 - k$ tập với $\operatorname{ind} \le 0$. Nếu $k \le n$, nó có $\operatorname{ind} \le n - k$ theo @thm:indd-decomposition, phần 2. Nếu $k = n + 1$, nó rỗng. Trong cả hai trường hợp, @lem:indd-subspace cho cận cần có.
 :::
 
-Trường hợp $k = n + 1$ là điều kiện của @thm:covd-partitions cho $\dim X \le n$. Chiều đảo của @prop:indd-partitions với $k = n + 1$ cũng đúng, nhưng chứng minh của nó đi qua chiều phủ; đó là @cor:indd-partitions-converse trong mục sau.
+Trường hợp $k = n + 1$ là điều kiện của @thm:covd-partitions cho $\dim X \le n$. Phần đảo của @prop:indd-partitions với $k = n + 1$ cũng đúng, nhưng chứng minh của nó đi qua chiều phủ; đó là @cor:indd-partitions-converse trong mục sau.
 
 ::: example ex:indd-square-partitions (Các vách ngăn trong hình vuông)
 Cho $X = I^2$, với $\operatorname{ind} I^2 \le 2$ theo @ex:indd-cubes. Cho $A_1$ và $B_1$ là cạnh trái và cạnh phải, còn $A_2$ và $B_2$ là cạnh dưới và cạnh trên. Đoạn thẳng đứng $L_1 = \{ \frac12 \} \times I$ là một vách ngăn giữa $A_1$ và $B_1$, và $L_2 = I \times \{ \frac12 \}$ là một vách ngăn giữa $A_2$ và $B_2$. Giao của chúng là điểm $(\frac12, \frac12)$, có $\operatorname{ind} = 0$, đúng như @prop:indd-partitions với $n = 2$ và $k = 2$ cho phép. Một cặp thứ ba, chẳng hạn $\{ (0, 0) \}$ và $\{ (1, 1) \}$, có một vách ngăn không chứa điểm này. Một chương sau chứng minh rằng hai vách ngăn giữa các cạnh đối diện của $I^2$ luôn giao nhau.

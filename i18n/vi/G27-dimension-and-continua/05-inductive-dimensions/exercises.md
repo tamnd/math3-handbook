@@ -63,7 +63,7 @@ Cho $E$ là không gian Erdős. Chỉ ra rằng mỗi tập vừa mở vừa đ�
 Gói examples/G27/cantor làm việc với các từ hữu hạn gồm các chữ số 0 và 1. `Interval(w)` trả về đoạn của $C$ mà tập trụ $[w]$ cho qua $h$, với các đầu mút là các phân số có mẫu $3^L$ với $L = \lvert w \rvert$. `Split(w)` trả về từ gồm các chữ cái ở vị trí chẵn và từ gồm các chữ cái ở vị trí lẻ của $w$, và `Merge(x, y)` là hàm ngược của nó. `Cover(L)` liệt kê $2^L$ từ có độ dài $L$.
 
 1. Chạy `Cover(6)`. Có bao nhiêu đoạn, tổng độ dài của chúng là bao nhiêu, và vì sao chúng tạo thành một phủ vừa mở vừa đóng của $C$ bởi các tập rời nhau?
-2. Tìm `Interval` của $w = 010011$, và `Split(w)` cùng với các đoạn của hai nửa. Kiểm tra rằng ánh xạ chữ số xen kẽ gửi $C \cap$ `Interval(w)` lên tích của hai đoạn giao với $C \times C$.
+2. Tìm `Interval` của $w = 010011$, và `Split(w)` cùng với các đoạn của hai nửa. Kiểm tra rằng ánh xạ chữ số xen kẽ biến $C \cap$ `Interval(w)` thành tích của hai đoạn giao với $C \times C$.
 3. Giải thích vì sao phép kiểm thử của gói, phép kiểm tra `Merge(Split(w)) = w` với mọi $4096$ từ có độ dài $12$, cũng kiểm tra rằng $\alpha$ ánh xạ phủ ở tầng $12$ lên các tích của các phủ ở tầng $6$.
 :::
 

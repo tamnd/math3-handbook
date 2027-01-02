@@ -32,9 +32,9 @@ Cho $\operatorname{ind} X \le n$. Nếu $n = -1$ thì $X = \varnothing$ và $\di
 
 ## Bước 3: ind không quá dim với các không gian compact
 
-Một vách ngăn là tập các không điểm của một hàm có giá trị cho trước trên hai tập. Ta giữ quy ước $d(x, \varnothing) = 1$.
+Một vách ngăn là tập không điểm của một hàm có giá trị cho trước trên hai tập. Ta giữ quy ước $d(x, \varnothing) = 1$.
 
-::: lemma lem:indd-partition-function (Vách ngăn là tập các không điểm) {lean="none: Mathlib has no partition between two sets; not yet tied"}
+::: lemma lem:indd-partition-function (Vách ngăn là tập không điểm) {lean="none: Mathlib has no partition between two sets; not yet tied"}
 Cho $X$ là một không gian mêtric, $C$ và $D$ là hai tập đóng rời nhau, và $L$ là một vách ngăn giữa chúng với $X \setminus L = U \cup W$ như trong @def:indd-partition. Đặt $\sigma(y) = d(y, X \setminus W) - d(y, X \setminus U)$. Khi đó $\sigma$ liên tục, $\sigma < 0$ trên $U$, $\sigma > 0$ trên $W$ và $\sigma = 0$ trên $L$. Hàm
 $$ g(y) = \frac{\sigma(y)}{\lvert \sigma(y) \rvert + d(y, C \cup D)} $$
 liên tục với giá trị trong $[-1, 1]$, $g = -1$ trên $C$, $g = 1$ trên $D$ và $g^{-1}(0) = L$.
@@ -57,7 +57,7 @@ Cho $x \in X$ và $V \ni x$ là một tập mở. Nếu $V = X$ thì $U = X$ có
 
 Với $f \in \mathcal{F}$, đặt $U_f = \{ f < 0 \}$ và $L_f = f^{-1}(0)$. Khi đó $x \in U_f$, $\overline{U_f} \subseteq \{ f \le 0 \} \subseteq V$, và $\partial U_f \subseteq L_f$. Ta tìm một $f$ với $\dim L_f \le n - 1$. Khi đó $L_f$ compact, giả thiết quy nạp cho $\operatorname{ind} L_f \le n - 1$, và do đó $\operatorname{ind} \partial U_f \le n - 1$ theo @lem:indd-subspace. Vì $x$ và $V$ là tùy ý, điều này chứng minh $\operatorname{ind} X \le n$.
 
-Các cặp cơ bản. Không gian $X$ compact, nên nó là một không gian Lindelöf, và là một không gian mêtric nên nó có một cơ sở đếm được $\mathcal{W}$ (@thm:sax-second-countable). Một cặp cơ bản là một cặp $(C, D)$ gồm hai tập rời nhau, mỗi tập là bao đóng của một hợp hữu hạn các phần tử của $\mathcal{W}$; hợp rỗng cũng được phép. Các cặp cơ bản tạo thành một tập đếm được, nên các bộ $n$ phần tử $\tau = ((C_1, D_1), \dots, (C_n, D_n))$ gồm các cặp ấy cũng tạo thành một tập đếm được. Với một $\tau$ như vậy, cho $\mathcal{G}_\tau$ là tập các $f \in \mathcal{F}$ mà với chúng có các hàm liên tục $f_1, \dots, f_n \colon X \to [-1, 1]$ với $f_i = -1$ trên $C_i$, $f_i = 1$ trên $D_i$, và
+Các cặp cơ bản. Không gian $X$ compact, nên nó là một không gian Lindelöf, và là một không gian mêtric nên nó có một cơ sở đếm được $\mathcal{W}$ (@thm:sax-second-countable). Một cặp cơ bản là một cặp $(C, D)$ gồm hai tập rời nhau, mỗi tập là bao đóng của một hợp hữu hạn các phần tử của $\mathcal{W}$; hợp rỗng cũng được phép. Các cặp cơ bản tạo thành một tập đếm được, nên các bộ $n$ phần tử $\tau = ((C_1, D_1), \dots, (C_n, D_n))$ gồm các cặp ấy cũng tạo thành một tập đếm được. Với một $\tau$ như vậy, cho $\mathcal{G}_\tau$ là tập các $f \in \mathcal{F}$ sao cho có các hàm liên tục $f_1, \dots, f_n \colon X \to [-1, 1]$ thỏa $f_i = -1$ trên $C_i$, $f_i = 1$ trên $D_i$, và
 $$ f^{-1}(0) \cap f_1^{-1}(0) \cap \dots \cap f_n^{-1}(0) = \varnothing . $$
 
 $\mathcal{G}_\tau$ mở trong $\mathcal{F}$. Cho $f \in \mathcal{G}_\tau$ với $f_1, \dots, f_n$, và cho $K = \bigcap_i f_i^{-1}(0)$. Nếu $K = \varnothing$ thì $\mathcal{G}_\tau = \mathcal{F}$. Trong trường hợp còn lại, $K$ compact và $f \ne 0$ trên $K$, nên $m = \min_K \lvert f \rvert > 0$. Mỗi $g \in \mathcal{F}$ với $\lVert g - f \rVert < m$ có $g \ne 0$ trên $K$, nên $g \in \mathcal{G}_\tau$ với cùng các $f_i$.
@@ -68,7 +68,7 @@ và $g = \lambda f + (1 - \lambda) a$. Như trong @lem:indd-partition-function, 
 
 1. $g \in \mathcal{F}$. Nó liên tục với giá trị trong $[-1, 1]$, vì là một tổ hợp lồi của $f$ và $a$. Tại $x$ và trên $B$, $\lvert f \rvert = 1 \ge \varepsilon$, nên $\lambda = 1$ và $g = f$ tại đó.
 2. $\lVert g - f \rVert \le 2 \varepsilon$. Ta có $g - f = (1 - \lambda)(a - f)$. Tại những điểm có $\lambda < 1$, ta có $\lvert f \rvert < \varepsilon$, nên $\lvert a - f \rvert < 2 \varepsilon$.
-3. $g^{-1}(0) = L$. Tại những điểm có $\lvert f \rvert \le \varepsilon/2$, $g = a$, và hàm này triệt tiêu đúng trên $L$. Tại những điểm có $\lvert f \rvert > \varepsilon/2$, điểm ấy nằm trong $P$ hoặc trong $Q$, và $f$ và $a$ cùng âm hoặc cùng dương. Vậy $g \ne 0$ tại đó, và những điểm như vậy không nằm trong $L$, vì $L \cap R = \varnothing$.
+3. $g^{-1}(0) = L$. Tại những điểm có $\lvert f \rvert \le \varepsilon/2$, $g = a$, và hàm này bằng $0$ tại một điểm khi và chỉ khi điểm ấy thuộc $L$. Tại những điểm có $\lvert f \rvert > \varepsilon/2$, điểm ấy nằm trong $P$ hoặc trong $Q$, và $f$ và $a$ cùng âm hoặc cùng dương. Vậy $g \ne 0$ tại đó, và những điểm như vậy không nằm trong $L$, vì $L \cap R = \varnothing$.
 
 Vậy $g^{-1}(0) \cap \bigcap_i f_i^{-1}(0) = L \cap L_1 \cap \dots \cap L_n = \varnothing$, và $g \in \mathcal{G}_\tau$.
 
@@ -117,14 +117,14 @@ Theo @lem:indd-ind-eq-ind, $\operatorname{ind} X = \operatorname{Ind} X$, và th
 $$ \operatorname{ind} X \le \operatorname{ind} \widetilde{X} \le \dim \widetilde{X} \le n . $$
 :::
 
-Tính khả li tham gia ở hai chỗ. Nó cho các cơ sở đếm được nằm sau @prop:indd-zero và định lý tổng, thông qua tính chất Lindelöf. Nó cho mêtric hoàn toàn bị chặn của @thm:indd-compactification, thông qua phép nhúng vào $[0, 1]^{\mathbb{N}}$, và nhờ đó đưa chứng minh về các compactum. Các compactum của @lem:indd-compact dù sao cũng khả li. Ở đó tính khả li làm cho tập các cặp cơ bản đếm được, để định lý phạm trù Baire áp dụng được.
+Tính khả li tham gia ở hai chỗ. Nó cho các cơ sở đếm được mà @prop:indd-zero và định lý tổng dựa vào, thông qua tính chất Lindelöf. Nó cho mêtric hoàn toàn bị chặn của @thm:indd-compactification, thông qua phép nhúng vào $[0, 1]^{\mathbb{N}}$, và nhờ đó đưa chứng minh về các compactum. Các compactum của @lem:indd-compact dù sao cũng khả li. Ở đó tính khả li làm cho tập các cặp cơ bản đếm được, để định lý phạm trù Baire áp dụng được.
 
 ::: corollary cor:indd-partitions-converse (Vách ngăn đặc trưng cho chiều) {lean="none: (new) Mathlib has no covering dimension"}
 Cho $n \ge 0$. Một không gian mêtric khả li $X$ có $\operatorname{ind} X \le n$ khi và chỉ khi mỗi $n + 1$ cặp tập đóng rời nhau đều có các vách ngăn với giao rỗng.
 :::
 
 ::: proof
-Một chiều là @prop:indd-partitions. Với chiều kia, @thm:covd-partitions cho $\dim X \le n$, và @thm:indd-coincidence cho $\operatorname{ind} X \le n$.
+Một hướng là @prop:indd-partitions. Với hướng kia, @thm:covd-partitions cho $\dim X \le n$, và @thm:indd-coincidence cho $\operatorname{ind} X \le n$.
 :::
 
 ::: example ex:indd-irrationals-compact (Một compact hóa của tập các số vô tỉ)

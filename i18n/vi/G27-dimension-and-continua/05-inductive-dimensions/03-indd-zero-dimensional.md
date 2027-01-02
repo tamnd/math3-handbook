@@ -17,7 +17,7 @@ Một không gian mêtric khả li $X$ với $\operatorname{ind} X \le 0$ đồn
 :::
 
 ::: proof
-Chiều ngược lại suy ra từ $\operatorname{ind} C = 0$ và @lem:indd-subspace.
+Phần đảo suy ra từ $\operatorname{ind} C = 0$ và @lem:indd-subspace.
 
 Cho $X \ne \varnothing$. Theo @prop:indd-zero, phần 1, $X$ có một cơ sở đếm được gồm các tập vừa mở vừa đóng. Liệt kê nó thành $U_0, U_1, U_2, \dots$, có lặp lại nếu cơ sở hữu hạn. Định nghĩa $g \colon X \to \{ 0, 1 \}^{\mathbb{N}}$ bởi $g(x)_i = 1$ nếu $x \in U_i$ và $g(x)_i = 0$ nếu $x \notin U_i$.
 
@@ -31,7 +31,7 @@ Với mỗi $i$, $g(U_i) = g(X) \cap \{ a : a_i = 1 \}$, và tập này mở tro
 :::
 
 ::: figure fig:indd-cantor-tree {fig=g27-indd-cantor-tree width=0.95}
-Bên trái là bốn tầng đầu của cây nhị phân. Mỗi nút là một từ $w$, và các lá bên dưới nó cho tập trụ $[w]$; hàng dưới cùng là các đoạn tương ứng của tập Cantor. Bên phải, ánh xạ chữ số xen kẽ gửi tập trụ $[0110]$ thành tích của các tập trụ $[01]$ và $[10]$, một hình vuông nhỏ trong $C \times C$.
+Bên trái là bốn tầng đầu của cây nhị phân. Mỗi nút là một từ $w$, và các lá bên dưới nó cho tập trụ $[w]$; hàng dưới cùng là các đoạn tương ứng của tập Cantor. Bên phải, ánh xạ chữ số xen kẽ biến tập trụ $[0110]$ thành tích của các tập trụ $[01]$ và $[10]$, một hình vuông nhỏ trong $C \times C$.
 :::
 
 ## Định lý Brouwer
@@ -53,7 +53,7 @@ Bước 4. Ta dựng các số nguyên $0 = L_0 < L_1 < L_2 < \dots$ và, với 
 
 Bước 5. Với $a \in \{ 0, 1 \}^{\mathbb{N}}$, viết $a | L$ cho từ $a_0 \cdots a_{L-1}$. Các tập $P_{a | L_k}$ đóng, khác rỗng và lồng nhau, nên giao của chúng khác rỗng (@thm:tcpt-fip). Đường kính của chúng dần tới $0$, nên giao ấy là một điểm duy nhất, mà ta gọi là $f(a)$. Nếu $a$ và $b$ trùng nhau ở $L_k$ tọa độ đầu, thì $f(a)$ và $f(b)$ cùng nằm trong $P_{a | L_k}$, nên $d(f(a), f(b)) < 2^{-k}$. Vậy $f$ liên tục.
 
-Nếu $a \ne b$, chúng khác nhau ở một tọa độ nào đó nhỏ hơn một $L_k$ nào đó. Khi đó $P_{a | L_k}$ và $P_{b | L_k}$ rời nhau, nên $f(a) \ne f(b)$. Cho $x \in X$. Ở mỗi tầng, có đúng một mảnh chứa $x$. Mảnh ở tầng $k + 1$ nằm trong một mảnh $P_w$ nào đó ở tầng $k$, và mảnh ấy chứa $x$. Vậy các mảnh này là $P_{a | L_k}$ với một dãy $a$ duy nhất, và $f(a) = x$. Vậy $f$ là một song ánh liên tục từ không gian compact $\{ 0, 1 \}^{\mathbb{N}}$ lên không gian Hausdorff $X$, nên nó là một phép đồng phôi. Cùng với @thm:tych-cantor-cube, $X$ đồng phôi với $C$.
+Nếu $a \ne b$, chúng khác nhau ở một tọa độ có chỉ số nhỏ hơn một $L_k$ nào đó. Khi đó $P_{a | L_k}$ và $P_{b | L_k}$ rời nhau, nên $f(a) \ne f(b)$. Cho $x \in X$. Ở mỗi tầng, có đúng một mảnh chứa $x$. Mảnh ở tầng $k + 1$ nằm trong một mảnh $P_w$ nào đó ở tầng $k$, và mảnh ấy chứa $x$. Vậy các mảnh này là $P_{a | L_k}$ với cùng một dãy $a$, và $f(a) = x$. Vậy $f$ là một song ánh liên tục từ không gian compact $\{ 0, 1 \}^{\mathbb{N}}$ lên không gian Hausdorff $X$, nên nó là một phép đồng phôi. Cùng với @thm:tych-cantor-cube, $X$ đồng phôi với $C$.
 :::
 
 Với các không gian mêtric compact, $\operatorname{ind} X \le 0$ tương đương với tính [[totally-disconnected|hoàn toàn không liên thông]] (@def:mcon-totally-disconnected), theo @exr:indd-compact-zero. Vậy định lý Brouwer cũng đặc trưng $C$ là không gian mêtric compact khác rỗng hoàn toàn không liên thông và không có điểm cô lập. Khi không có tính compact, hai tính chất ấy khác nhau, như ví dụ sau cho thấy.
