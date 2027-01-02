@@ -22,7 +22,7 @@ Bình phương $\mathbb{R}_{\ell}^2$ không chuẩn tắc (@prop:sax-sorgenfrey-
 
 ## Hợp và compact hóa Stone-Čech
 
-Một không gian chuẩn tắc là hợp của hữu hạn tập đóng có chiều không quá $n$ thì có chiều không quá $n$ (@thm:covd-countable-sum). Với các tập mở, điều này cũng đúng khi các tập mở đó chuẩn tắc (@exr:covd-open-union). Không gian $\mathbb{R} \setminus \mathbb{Q}$ có chiều $0$, và $\mathbb{Q}$ cũng vậy (@exr:covd-rationals), trong khi hợp của chúng là $\mathbb{R}$ có chiều $1$. Vậy hợp của hai tập có chiều $0$ có thể có chiều $1$ khi các tập không đóng.
+Một không gian chuẩn tắc là hợp của hữu hạn tập đóng có chiều không quá $n$ thì có chiều không quá $n$ (@thm:covd-countable-sum). Với các tập mở, điều này cũng đúng nếu các tập mở đó chuẩn tắc (@exr:covd-open-union). Không gian $\mathbb{R} \setminus \mathbb{Q}$ có chiều $0$, và $\mathbb{Q}$ cũng vậy (@exr:covd-rationals), trong khi hợp của chúng là $\mathbb{R}$ có chiều $1$. Vậy hợp của hai tập có chiều $0$ có thể có chiều $1$ khi các tập không đóng.
 
 Theo @prop:covd-beta, $\dim \beta \mathbb{N} = 0$ và $\dim \beta \mathbb{R} = 1$. Các không gian compact này không khả mêtric. Trong $\beta \mathbb{N}$, không có dãy con nào của $1, 2, 3, \dots$ hội tụ, vì không có dãy con nào là hằng kể từ một chỉ số nào đó (@prop:stch-no-sequences). Một không gian mêtric compact thì compact dãy (@thm:cpt-sequential-equivalence). Bao đóng của $\mathbb{N}$ trong $\beta \mathbb{R}$ là một compact hóa Stone-Čech của $\mathbb{N}$, vì $\mathbb{N}$ đóng trong không gian chuẩn tắc $\mathbb{R}$ (@cor:stch-closure-beta). Vậy $\beta \mathbb{R}$ cũng không khả mêtric, và chương về các không gian Euclid không đi tới các không gian này.
 
