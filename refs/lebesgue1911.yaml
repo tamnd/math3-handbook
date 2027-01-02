@@ -1,0 +1,12 @@
+key: lebesgue1911
+type: article
+authors: [Henri Lebesgue]
+title: "Sur la non-applicabilité de deux domaines appartenant respectivement à des espaces à n et n+p dimensions"
+journal: Mathematische Annalen
+volume: 70
+number: 2
+year: 1911
+pages: 166-168
+doi: 10.1007/BF01461155
+open: false
+note: In French. States that the n-cube has finite closed covers of small mesh with no point in n + 2 members, and none of mesh less than 1 with no point in n + 1 members; the proof has a gap, filled later by Brouwer and by Lebesgue.
