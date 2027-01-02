@@ -1,0 +1,12 @@
+key: knuth1970
+type: article
+authors: [Donald E. Knuth]
+title: "Permutations, matrices, and generalized Young tableaux"
+journal: Pacific Journal of Mathematics
+volume: 34
+number: 3
+year: 1970
+pages: 709-727
+doi: 10.2140/pjm.1970.34.709
+open: true
+note: Extends the correspondence of Robinson and Schensted to matrices with entries in the natural numbers and to pairs of semistandard tableaux, and finds the relations that generate the equivalence of words with the same insertion tableau.

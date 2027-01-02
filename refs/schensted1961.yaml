@@ -1,0 +1,11 @@
+key: schensted1961
+type: article
+authors: [C. Schensted]
+title: "Longest increasing and decreasing subsequences"
+journal: Canadian Journal of Mathematics
+volume: 13
+year: 1961
+pages: 179-191
+doi: 10.4153/cjm-1961-015-3
+open: false
+note: Introduces row insertion and proves that the first row and the first column of the insertion tableau give the longest increasing and decreasing subsequences of a sequence.
