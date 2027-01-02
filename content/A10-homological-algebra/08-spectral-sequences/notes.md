@@ -10,7 +10,7 @@ Massey defined exact couples in 1952 [@massey1952]. Zeeman proved a comparison t
 
 ## Where it goes
 
-Chapter 9 constructs the pages of a filtered complex directly, and shows that they agree with those of the couple. The two filtrations of a double complex then give two spectral sequences. If the double complex lies in the first quadrant, for example, they have the same limit. Chapter 10 has the spectral sequence of Grothendieck for the composite of two functors. The planned volume G10 (Homotopy Theory) uses the spectral sequence of Serre for a fibration, and there the products of @sec:spsq-extension help to find the differentials.
+Chapter 9 constructs the pages of a filtered complex directly, and shows that they agree with those of the couple. The two filtrations of a double complex then give two spectral sequences. If the double complex lies in the first quadrant, for example, they have the same limit. Chapter 10 has the spectral sequence of Grothendieck for the composite of two functors. The volume G10 (Homotopy Theory) uses the spectral sequence of Serre for a fibration, and there the products of @sec:spsq-extension help to find the differentials.
 
 Mathlib [@mathlib2026] has the structure `CategoryTheory.SpectralSequence`, with a page for each $r \geq r_0$ and the isomorphisms @eq:spsq-next-page as data. `CohomologicalSpectralSequence` and `E₂CohomologicalSpectralSequence` fix the bidegrees @eq:spsq-bidegree. Mathlib constructs such sequences from its *spectral objects*, which contain the cohomology of all quotients $F^pC/F^{p'}C$. We found no exact couples there.
 

@@ -27,7 +27,7 @@ Trên chu trình $C_n$, chứng tỏ rằng $H(0, j) = j(n - j)$. Hãy nêu các
 :::
 
 ::: exercise exr:rwg-k4-trees {level=1}
-Tìm số cây khung của $K_4$ và số cây khung trong đó chứa một cạnh cố định. So sánh tỷ lệ này với @cor:rwg-edge-resistance.
+Tìm số cây khung của $K_4$ và số cây khung trong đó chứa một cạnh cố định. So sánh tỉ lệ này với @cor:rwg-edge-resistance.
 :::
 
 ::: exercise exr:rwg-triangle {level=2}
@@ -59,7 +59,7 @@ Chạy thuật toán Aldous-Broder trên $C_4$ từ đỉnh $0$. Tìm xác suấ
 :::
 
 ::: exercise exr:rwg-wilson-grid {level=2 compute=true}
-Chạy thuật toán Wilson $10^5$ lần trên lưới $4 \times 4$ với gốc ở một góc và bộ sinh `rand.NewPCG(2026, 7)`. Với mỗi cạnh, so sánh tỷ lệ các cây chứa nó với $R(e)$ tính từ ma trận Laplace. Các cạnh nào có $R$ lớn nhất và nhỏ nhất, và vì sao?
+Chạy thuật toán Wilson $10^5$ lần trên lưới $4 \times 4$ với gốc ở một góc và bộ sinh `rand.NewPCG(2026, 7)`. Với mỗi cạnh, so sánh tỉ lệ các cây chứa nó với $R(e)$ tính từ ma trận Laplace. Các cạnh nào có $R$ lớn nhất và nhỏ nhất, và vì sao?
 :::
 
 ::: exercise exr:rwg-complete-cover {level=3}

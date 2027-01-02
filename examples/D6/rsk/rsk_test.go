@@ -853,3 +853,62 @@ func TestExampleData(t *testing.T) {
 		t.Logf("E L_%d = %v = %.6f", n, MeanLongest(n), m)
 	}
 }
+
+// TestSymmetricTrace checks, for 3000 random symmetric matrices of size at
+// most 4 × 4 with entries at most 3, that P = Q and that the number of
+// columns of odd length of the shape is the trace.
+func TestSymmetricTrace(t *testing.T) {
+	rng := rand.New(rand.NewSource(66))
+	for range 3000 {
+		n := 1 + rng.Intn(4)
+		a := make(Matrix, n)
+		for i := range a {
+			a[i] = make([]int, n)
+		}
+		trace := 0
+		for i := range n {
+			for j := i; j < n; j++ {
+				v := rng.Intn(4)
+				a[i][j], a[j][i] = v, v
+			}
+			trace += a[i][i]
+		}
+		p, q := RSK(a)
+		if !p.Equal(q) || oddColumns(p.Shape()) != trace {
+			t.Fatalf("%v: P = %v, Q = %v", a, p, q)
+		}
+	}
+}
+
+// columnWord reads the columns of t from left to right, each from the
+// bottom to the top.
+func columnWord(t Tableau) []int {
+	var w []int
+	for c := range t[0] {
+		for r := len(t) - 1; r >= 0; r-- {
+			if c < len(t[r]) {
+				w = append(w, t[r][c])
+			}
+		}
+	}
+	return w
+}
+
+// TestColumnWord checks P(col(T)) = T for the insertion tableaux T of 3000
+// random words of length at most 12 in the letters 1, ..., 5.
+func TestColumnWord(t *testing.T) {
+	rng := rand.New(rand.NewSource(67))
+	for range 3000 {
+		w := make([]int, 1+rng.Intn(12))
+		for i := range w {
+			w[i] = 1 + rng.Intn(5)
+		}
+		p, _ := RS(w)
+		if q, _ := RS(columnWord(p)); !q.Equal(p) {
+			t.Fatalf("%v: P = %v, P(col) = %v", w, p, q)
+		}
+	}
+	if fmt.Sprint(columnWord(Tableau{{1, 2}, {3, 4}})) != "[3 1 4 2]" {
+		t.Fatal("col(12|34)")
+	}
+}

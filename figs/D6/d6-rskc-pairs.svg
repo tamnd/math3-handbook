@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.61pt" height="145pt" viewBox="0 0 377.61 145">
-<!-- figure d6-rskc-pairs from figs/D6/d6-rskc-pairs.py, function pairs; no label -->
-<metadata id="m3-figure">{"name": "d6-rskc-pairs", "source": "figs/D6/d6-rskc-pairs.py", "function": "pairs", "labels": [], "sha256": "030195c455f09e53550b62f1587545e9ce04f03fc6fa71910824d40eed5fb2aa", "alt": "Six groups in two rows of three. Each group has a permutation of 1, 2, 3 on top and two tableaux below, labeled P and Q. 123: P and Q are the row 1 2 3. 132: P and Q are 1 2 over 3. 213: P and Q are 1 3 over 2. 231: P is 1 3 over 2 and Q is 1 2 over 3. 312: P is 1 2 over 3 and Q is 1 3 over 2. 321: P and Q are the column 1, 2, 3."}</metadata>
+<!-- figure d6-rskc-pairs from figs/D6/d6-rskc-pairs.py, function pairs; fig:rskc-pairs -->
+<metadata id="m3-figure">{"name": "d6-rskc-pairs", "source": "figs/D6/d6-rskc-pairs.py", "function": "pairs", "labels": ["fig:rskc-pairs"], "sha256": "030195c455f09e53550b62f1587545e9ce04f03fc6fa71910824d40eed5fb2aa", "alt": "Six groups in two rows of three. Each group has a permutation of 1, 2, 3 on top and two tableaux below, labeled P and Q. 123: P and Q are the row 1 2 3. 132: P and Q are 1 2 over 3. 213: P and Q are 1 3 over 2. 231: P is 1 3 over 2 and Q is 1 2 over 3. 312: P is 1 2 over 3 and Q is 1 3 over 2. 321: P and Q are the column 1, 2, 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

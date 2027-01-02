@@ -8826,6 +8826,34 @@
     vi: ngưỡng tính duy nhất
   home: D15/09-markov-chain-monte-carlo/08-mcmc-known
   prerequisites: [hardcore-model]
+# D15 Randomized Algorithms, Chapter 10
+- id: almost-uniform-sampler
+  term:
+    en: almost uniform sampler
+    vi: bộ lấy mẫu gần đều
+  forms:
+    en: [almost uniform samplers, fully polynomial almost uniform sampler]
+    vi: [các bộ lấy mẫu gần đều]
+  home: D15/10-counting-and-sampling/02-cntg-schemes
+  prerequisites: [randomized-algorithm, total-variation-distance]
+- id: self-reducible-counting-problem
+  term:
+    en: self-reducible counting problem
+    vi: bài toán đếm tự quy dẫn
+  forms:
+    en: [self-reducible counting problems, self-reducible]
+    vi: [các bài toán đếm tự quy dẫn, tự quy dẫn]
+  home: D15/10-counting-and-sampling/02-cntg-schemes
+  prerequisites: [rooted-tree, polynomial-time]
+- id: product-estimator
+  term:
+    en: product estimator
+    vi: bộ ước lượng tích
+  forms:
+    en: [product estimators]
+    vi: [các bộ ước lượng tích]
+  home: D15/10-counting-and-sampling/03-cntg-product
+  prerequisites: [estimator, variance, independent-random-variables]
 # D13 Posets, Lattices and Matroids, Chapter 11
 - id: tutte-polynomial
   term:
@@ -9473,6 +9501,89 @@
     vi: [các hàm đối xứng sắc độ]
   home: D6/05-quasisymmetric-functions/08-qsym-chromatic
   prerequisites: [coloring, ring-of-symmetric-functions, power-sum-symmetric-function]
+# D6 Algebraic Combinatorics, Chapter 6
+- id: row-insertion
+  term:
+    en: row insertion
+    vi: phép chèn theo hàng
+  forms:
+    en: [row insertions]
+    vi: [chèn theo hàng]
+  home: D6/06-rsk-correspondence/02-rskc-insertion
+  prerequisites: [semistandard-tableau]
+- id: recording-tableau
+  term:
+    en: recording tableau
+    vi: bảng ghi
+  forms:
+    en: [recording tableaux]
+    vi: [các bảng ghi]
+  home: D6/06-rsk-correspondence/03-rskc-robinson-schensted
+  prerequisites: [row-insertion, standard-young-tableau]
+- id: robinson-schensted-correspondence
+  term:
+    en: Robinson-Schensted correspondence
+    vi: tương ứng Robinson-Schensted
+  forms:
+    en: [Robinson-Schensted algorithm, RS correspondence]
+    vi: [thuật toán Robinson-Schensted]
+  home: D6/06-rsk-correspondence/03-rskc-robinson-schensted
+  prerequisites: [permutation, row-insertion, recording-tableau, standard-young-tableau]
+- id: rsk-correspondence
+  term:
+    en: RSK correspondence
+    vi: tương ứng RSK
+  forms:
+    en: [Robinson-Schensted-Knuth correspondence]
+    vi: [tương ứng Robinson-Schensted-Knuth]
+  home: D6/06-rsk-correspondence/04-rskc-rsk
+  prerequisites: [robinson-schensted-correspondence, contingency-table, semistandard-tableau]
+- id: growth-diagram
+  term:
+    en: growth diagram
+    vi: sơ đồ tăng trưởng
+  forms:
+    en: [growth diagrams]
+    vi: [các sơ đồ tăng trưởng]
+  home: D6/06-rsk-correspondence/05-rskc-symmetry
+  prerequisites: [robinson-schensted-correspondence, integer-partition]
+- id: dual-rsk-correspondence
+  term:
+    en: dual RSK correspondence
+    vi: tương ứng RSK đối ngẫu
+  forms:
+    en: [dual RSK]
+    vi: [RSK đối ngẫu]
+  home: D6/06-rsk-correspondence/06-rskc-dual
+  prerequisites: [rsk-correspondence]
+- id: reading-word
+  term:
+    en: reading word
+    vi: từ đọc
+  forms:
+    en: [reading words, row word]
+    vi: [các từ đọc]
+  home: D6/06-rsk-correspondence/07-rskc-greene
+  prerequisites: [semistandard-tableau, word]
+- id: knuth-equivalence
+  term:
+    en: Knuth equivalence
+    vi: tương đương Knuth
+  forms:
+    en: [Knuth equivalent, Knuth relation, Knuth relations]
+    vi: [tương đương theo Knuth]
+  home: D6/06-rsk-correspondence/07-rskc-greene
+  prerequisites: [word, equivalence-relation, reading-word]
+- id: greene-theorem
+  term:
+    en: Greene's theorem
+    vi: định lý Greene
+  forms:
+    en: [theorem of Greene]
+    vi: [định lý của Greene]
+  home: D6/06-rsk-correspondence/07-rskc-greene
+  prerequisites: [robinson-schensted-correspondence, longest-increasing-subsequence, knuth-equivalence]
+# D6 Algebraic Combinatorics, Chapter 7
 - id: jeu-de-taquin
   term:
     en: jeu de taquin

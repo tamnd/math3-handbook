@@ -87,7 +87,7 @@ $$ h_1^n = \sum_{\lambda \vdash n} f^\lambda \sum_{T \in \operatorname{SYT}(\lam
 by @eq:qsym-schur.
 :::
 
-For the cards of @sec:rskc-opening, $\operatorname{Des}(3\,1\,4\,1\,5\,9\,2\,6) = \{1, 3, 6\}$. In $Q(w) = 1\,3\,5\,6 \mid 2\,4\,7\,8$ the entries $2$, $4$ and $7$ lie in row $2$, below $1$, $3$ and $6$, so $\operatorname{Des}(Q(w)) = \{1, 3, 6\}$ too. Our test program checked $\operatorname{Des}(w) = \operatorname{Des}(Q(w))$ for all permutations with $n \le 7$. It also checked that $\operatorname{maj}(w)$ has the distribution $[n]_q!$ on $S_n$ for $n \le 7$.
+For the cards of @sec:rskc-opening, $\operatorname{Des}(3\,1\,4\,1\,5\,9\,2\,6) = \{1, 3, 6\}$. In $Q(w) = 1\,3\,5\,6 \mid 2\,4\,7\,8$ the entries $2$, $4$ and $7$ lie in row $2$, below $1$, $3$ and $6$, so $\operatorname{Des}(Q(w)) = \{1, 3, 6\}$ too. Our test program checked $\operatorname{Des}(w) = \operatorname{Des}(Q(w))$ for all permutations with $n \le 7$. It also checked that $\operatorname{maj}(w)$ has the distribution $[n]!$ of @sec:qsym-major-index on $S_n$ for $n \le 7$.
 
 ::: check chk:rskc-robinson-schensted
 1. Compute $P(w)$ and $Q(w)$ for $w = 4\,1\,3\,2$.
