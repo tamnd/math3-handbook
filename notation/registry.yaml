@@ -2182,6 +2182,8 @@ symbols:
         meaning: 'the current flow'
       - scope: C23/04-sir-model
         meaning: 'the infected fraction'
+      - scope: G10/02-fibrations
+        meaning: 'the inclusion B \to C_f of B into the mapping cone of a map f'
   - latex: '\mathbb{C}'
     macro: \C
     meaning: the complex numbers
@@ -7275,8 +7277,6 @@ symbols:
       - scope: G14/11-characteristic-p
         meaning: 'the inverse of the Cartier isomorphism, from classes of closed forms on X to forms on the twist'
         concept: cartier-isomorphism
-      - scope: G10/02-fibrations
-        meaning: 'the reduced cone on a based space A, as CA, with the points [s, a]'
   - latex: 'C\mu'
     meaning: 'the cosine transform of a finite measure \mu on the unit sphere'
     concept: cosine-transform
@@ -14509,6 +14509,8 @@ symbols:
     local:
       - scope: P5/03-entropy-inequalities
         meaning: 'the mean entropy per variable of k variables if all other variables are known'
+      - scope: G10/02-fibrations
+        meaning: 'the maps of the Puppe sequence or of the fibre sequence, as g_k'
   - latex: 'q'
     meaning: the probability 1 - p of a failure
     volume: P3
@@ -14561,6 +14563,8 @@ symbols:
         meaning: 'the dilution rate of a chemostat'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
+      - scope: G10/02-fibrations
+        meaning: 'the map C_f \to \Sigma A that collapses B in the mapping cone of a map f'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -15057,6 +15061,8 @@ symbols:
     local:
       - scope: D4/03-second-moment
         meaning: the number of cliques of size k in G(n, 1/2)
+      - scope: G10/02-fibrations
+        meaning: 'the terms of the Puppe sequence or of the fibre sequence, as X_k'
   - latex: '\Sigma_H'
     meaning: the Schreier graph of a subgroup H of a free group
     volume: G5
@@ -26380,6 +26386,10 @@ symbols:
     concept: h-space-of-spaces
     volume: G10
   # G10 Homotopy Theory, Chapter 2
+  - latex: 'CA'
+    meaning: 'the reduced cone on a based space A, with the points [s, a]'
+    concept: mapping-cone
+    volume: G10
   - latex: '\mathbb{H}P^n'
     meaning: 'the quaternionic projective space of dimension n, the quaternionic lines in \mathbb{H}^{n+1}, with the points [z]'
     volume: G10

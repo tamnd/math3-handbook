@@ -203,3 +203,25 @@ func TestTermString(t *testing.T) {
 		t.Error(s)
 	}
 }
+
+// region so5
+func TestSO5(t *testing.T) {
+	known := Known{}
+	start("SO", 3, known)
+	so := func(n int) Space { return group("SO", n) }
+	seq, err := Solve(BundleSequence(Bundle{F: so(3), E: so(4), B: SphereSpace(3), FibreConnected: true}, 4, known))
+	if err != nil {
+		t.Fatal(err)
+	}
+	Record(seq, known)
+	known["pi_3(SO(4))"] = NewGroup(2)
+	seq, err = Solve(BundleSequence(Bundle{F: so(4), E: so(5), B: SphereSpace(4), FibreConnected: true}, 4, known))
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, x := range seq {
+		t.Log(x)
+	}
+}
+
+// endregion

@@ -28,7 +28,7 @@ Let $h_i(z) = ([z], \, z_i / |z_i|)$ on $q^{-1}(U_i)$, and let $g_i(b, \lambda) 
 Part 3 is proved after @lem:fibr-octonions.
 :::
 
-Each of the three bundles, and each bundle of part 1 or part 2, is called a **Hopf fibration**. For $n = 1$, part 1 is the Hopf map $\eta \colon S^3 \to \mathbb{C}P^1 = S^2$ of @eq:hhgp-hopf-map. G4 met this map as a submersion, the [[hopf-map|Hopf map]] of smooth manifolds. @fig:fibr-hopf-tori shows its fibres.
+Each of the three bundles, and each bundle of part 1 or part 2, is called a **Hopf fibration**. For $n = 1$, part 1 is the Hopf map $\eta \colon S^3 \to \mathbb{C}P^1 = S^2$ of @eq:hhgp-hopf-map. G4 met this map as a submersion, the Hopf map of smooth manifolds. @fig:fibr-hopf-tori shows its fibres.
 
 ## The octonions
 
@@ -49,11 +49,15 @@ For $z, w \in \mathbb{O}$ and $r \in \mathbb{R}$:
 ::: proof
 Write $z = (a_1, a_2)$ and $w = (b_1, b_2)$.
 
-1. The rule gives $(r, 0)(b_1, b_2) = (r b_1, b_2 r)$ and $(b_1, b_2)(r, 0) = (b_1 r, b_2 r)$, and real numbers commute with quaternions.
-2. $z \bar{z} = (a_1, a_2)(\bar{a}_1, -a_2) = (a_1 \bar{a}_1 + \bar{a}_2 a_2, \; a_2 a_1 - a_2 a_1) = (|a_1|^2 + |a_2|^2, 0)$. In the same way $\bar{z} z = (\bar{a}_1 a_1 + \bar{a}_2 a_2, \; -a_2 \bar{a}_1 + a_2 \bar{a}_1) = (|z|^2, 0)$.
-4. $z w = (a_1 b_1 - \bar{b}_2 a_2, \; a_2 \bar{b}_1 + b_2 a_1)$, so $\overline{z w} = (\bar{b}_1 \bar{a}_1 - \bar{a}_2 b_2, \; -a_2 \bar{b}_1 - b_2 a_1)$. The rule gives $\bar{w} \bar{z} = (\bar{b}_1, -b_2)(\bar{a}_1, -a_2) = (\bar{b}_1 \bar{a}_1 - \bar{a}_2 b_2, \; -b_2 a_1 - a_2 \bar{b}_1)$, the same pair.
-5. Let $z w = (c_1, c_2)$. Then $\bar{z} (z w) = (\bar{a}_1 c_1 + \bar{c}_2 a_2, \; -a_2 \bar{c}_1 + c_2 \bar{a}_1)$. Insert $c_1 = a_1 b_1 - \bar{b}_2 a_2$ and $\bar{c}_2 = b_1 \bar{a}_2 + \bar{a}_1 \bar{b}_2$. The first entry is $|a_1|^2 b_1 - \bar{a}_1 \bar{b}_2 a_2 + b_1 |a_2|^2 + \bar{a}_1 \bar{b}_2 a_2 = |z|^2 b_1$. With $\bar{c}_1 = \bar{b}_1 \bar{a}_1 - \bar{a}_2 b_2$, the second entry is $-a_2 \bar{b}_1 \bar{a}_1 + |a_2|^2 b_2 + a_2 \bar{b}_1 \bar{a}_1 + b_2 |a_1|^2 = |z|^2 b_2$. For the other equation, $(z w) \bar{w} = (c_1 \bar{b}_1 + \bar{b}_2 c_2, \; c_2 b_1 - b_2 c_1)$. Its first entry is $a_1 |b_1|^2 - \bar{b}_2 a_2 \bar{b}_1 + \bar{b}_2 a_2 \bar{b}_1 + |b_2|^2 a_1 = |w|^2 a_1$, and its second entry is $a_2 |b_1|^2 + b_2 a_1 b_1 - b_2 a_1 b_1 + |b_2|^2 a_2 = |w|^2 a_2$.
-3. On $\mathbb{H} = \mathbb{R}^4$ the dot product is $\langle x, y \rangle = \operatorname{Re}(x \bar{y})$. Expand the norm of $z w$:
+*Fact 1.* The rule gives $(r, 0)(b_1, b_2) = (r b_1, b_2 r)$ and $(b_1, b_2)(r, 0) = (b_1 r, b_2 r)$, and real numbers commute with quaternions.
+
+*Fact 2.* $z \bar{z} = (a_1, a_2)(\bar{a}_1, -a_2) = (a_1 \bar{a}_1 + \bar{a}_2 a_2, \; a_2 a_1 - a_2 a_1) = (|a_1|^2 + |a_2|^2, 0)$. In the same way $\bar{z} z = (\bar{a}_1 a_1 + \bar{a}_2 a_2, \; -a_2 \bar{a}_1 + a_2 \bar{a}_1) = (|z|^2, 0)$.
+
+*Fact 4.* $z w = (a_1 b_1 - \bar{b}_2 a_2, \; a_2 \bar{b}_1 + b_2 a_1)$, so $\overline{z w} = (\bar{b}_1 \bar{a}_1 - \bar{a}_2 b_2, \; -a_2 \bar{b}_1 - b_2 a_1)$. The rule gives $\bar{w} \bar{z} = (\bar{b}_1, -b_2)(\bar{a}_1, -a_2) = (\bar{b}_1 \bar{a}_1 - \bar{a}_2 b_2, \; -b_2 a_1 - a_2 \bar{b}_1)$, the same pair.
+
+*Fact 5.* Let $z w = (c_1, c_2)$. Then $\bar{z} (z w) = (\bar{a}_1 c_1 + \bar{c}_2 a_2, \; -a_2 \bar{c}_1 + c_2 \bar{a}_1)$. Insert $c_1 = a_1 b_1 - \bar{b}_2 a_2$ and $\bar{c}_2 = b_1 \bar{a}_2 + \bar{a}_1 \bar{b}_2$. The first entry is $|a_1|^2 b_1 - \bar{a}_1 \bar{b}_2 a_2 + b_1 |a_2|^2 + \bar{a}_1 \bar{b}_2 a_2 = |z|^2 b_1$. With $\bar{c}_1 = \bar{b}_1 \bar{a}_1 - \bar{a}_2 b_2$, the second entry is $-a_2 \bar{b}_1 \bar{a}_1 + |a_2|^2 b_2 + a_2 \bar{b}_1 \bar{a}_1 + b_2 |a_1|^2 = |z|^2 b_2$. For the other equation, $(z w) \bar{w} = (c_1 \bar{b}_1 + \bar{b}_2 c_2, \; c_2 b_1 - b_2 c_1)$. Its first entry is $a_1 |b_1|^2 - \bar{b}_2 a_2 \bar{b}_1 + \bar{b}_2 a_2 \bar{b}_1 + |b_2|^2 a_1 = |w|^2 a_1$, and its second entry is $a_2 |b_1|^2 + b_2 a_1 b_1 - b_2 a_1 b_1 + |b_2|^2 a_2 = |w|^2 a_2$.
+
+*Fact 3.* On $\mathbb{H} = \mathbb{R}^4$ the dot product is $\langle x, y \rangle = \operatorname{Re}(x \bar{y})$. Expand the norm of $z w$:
 $$ |z w|^2 = |a_1|^2 |b_1|^2 + |b_2|^2 |a_2|^2 + |a_2|^2 |b_1|^2 + |b_2|^2 |a_1|^2 - 2 \langle a_1 b_1, \bar{b}_2 a_2 \rangle + 2 \langle a_2 \bar{b}_1, b_2 a_1 \rangle . $$
 The first four terms add up to $|z|^2 |w|^2$. For quaternions $\operatorname{Re}(x y) = \operatorname{Re}(y x)$: both sides are bilinear, and for two of the units $1, i, j, k$ both products are real and equal, or both are imaginary. Also $\operatorname{Re} \bar{x} = \operatorname{Re} x$. So $\langle a_2 \bar{b}_1, b_2 a_1 \rangle = \operatorname{Re}(a_2 \bar{b}_1 \bar{a}_1 \bar{b}_2) = \operatorname{Re}(b_2 a_1 b_1 \bar{a}_2) = \operatorname{Re}(a_1 b_1 \bar{a}_2 b_2) = \langle a_1 b_1, \bar{b}_2 a_2 \rangle$. The last two terms cancel.
 :::
@@ -144,9 +148,11 @@ For $SO$ the sphere is $S^n$, so both ends vanish for $i + 1 < n$, and the right
 
 For $i = 0$ exactness at $\pi_0(G(n + 1))$ says that $\pi_0(G(n)) \to \pi_0(G(n + 1))$ is onto, since the sphere is path-connected. The groups $SO(1)$, $SU(1)$ are points and $U(1) = S^1$, so by induction all these groups are path-connected. So part 2 and part 3 hold for $i = 0$, where both sets are points.
 
-1. The rotation matrices give a homeomorphism $S^1 \to SO(2)$, so $\pi_1(SO(2)) \cong \mathbb{Z}$ by @thm:fgrp-circle. By part 2 of @prop:fibr-so3, $SO(3) \cong \mathbb{R}P^3$, and $\pi_1(\mathbb{R}P^3) \cong \mathbb{Z}/2$ by @ex:cw-presentations. Part 2 with $i = 1 < n - 1$ gives $\pi_1(SO(n)) \cong \pi_1(SO(n + 1))$ for $n \ge 3$.
-3. The group $U(1) = S^1$ has $\pi_1 \cong \mathbb{Z}$, and $\pi_1(U(n)) \to \pi_1(U(n + 1))$ is an isomorphism for $1 < 2n$. The group $SU(2) \cong S^3$ is simply connected by @prop:fibr-so3 and @prop:hhgp-spheres, and $\pi_1(SU(n)) \to \pi_1(SU(n + 1))$ is an isomorphism for $n \ge 1$.
-4. Induction on $k$. For $k = 1$, $V_1(\mathbb{R}^n) = S^{n-1}$ is $(n - 2)$-connected by @prop:hhgp-spheres. Let $k \ge 2$, so $n \ge 2$, and suppose that $V_{k-1}(\mathbb{R}^{n-1})$ is $(n - k - 1)$-connected. Each fibre of $p \colon V_k(\mathbb{R}^n) \to S^{n-1}$ is homeomorphic to $V_{k-1}(\mathbb{R}^{n-1})$, by the local trivializations. Exactness at $\pi_0(V_k(\mathbb{R}^n))$ shows that $V_k(\mathbb{R}^n)$ is path-connected, when $n - k - 1 \ge 0$. For $1 \le i \le n - k - 1$ and any base point, the part $\pi_i(F) \to \pi_i(V_k(\mathbb{R}^n)) \to \pi_i(S^{n-1})$ has trivial ends, since $i \le n - 2$. So $\pi_i(V_k(\mathbb{R}^n))$ is trivial.
+*Part 1.* The rotation matrices give a homeomorphism $S^1 \to SO(2)$, so $\pi_1(SO(2)) \cong \mathbb{Z}$ by @thm:fgrp-circle. By part 2 of @prop:fibr-so3, $SO(3) \cong \mathbb{R}P^3$, and $\pi_1(\mathbb{R}P^3) \cong \mathbb{Z}/2$ by @ex:cw-presentations. Part 2 with $i = 1 < n - 1$ gives $\pi_1(SO(n)) \cong \pi_1(SO(n + 1))$ for $n \ge 3$.
+
+*Part 3.* The group $U(1) = S^1$ has $\pi_1 \cong \mathbb{Z}$, and $\pi_1(U(n)) \to \pi_1(U(n + 1))$ is an isomorphism for $1 < 2n$. The group $SU(2) \cong S^3$ is simply connected by @prop:fibr-so3 and @prop:hhgp-spheres, and $\pi_1(SU(n)) \to \pi_1(SU(n + 1))$ is an isomorphism for $n \ge 1$.
+
+*Part 4.* Induction on $k$. For $k = 1$, $V_1(\mathbb{R}^n) = S^{n-1}$ is $(n - 2)$-connected by @prop:hhgp-spheres. Let $k \ge 2$, so $n \ge 2$, and suppose that $V_{k-1}(\mathbb{R}^{n-1})$ is $(n - k - 1)$-connected. Each fibre of $p \colon V_k(\mathbb{R}^n) \to S^{n-1}$ is homeomorphic to $V_{k-1}(\mathbb{R}^{n-1})$, by the local trivializations. Exactness at $\pi_0(V_k(\mathbb{R}^n))$ shows that $V_k(\mathbb{R}^n)$ is path-connected, when $n - k - 1 \ge 0$. For $1 \le i \le n - k - 1$ and any base point, the part $\pi_i(F) \to \pi_i(V_k(\mathbb{R}^n)) \to \pi_i(S^{n-1})$ has trivial ends, since $i \le n - 2$. So $\pi_i(V_k(\mathbb{R}^n))$ is trivial.
 :::
 
 For $SO(2) \to SO(3) \to S^2$ the sequence has the part $\pi_2(S^2) \to \pi_1(SO(2)) \to \pi_1(SO(3)) \to \pi_1(S^2)$, that is, $\mathbb{Z} \to \mathbb{Z} \to \mathbb{Z}/2 \to 0$. So the image of $\partial$ is $2 \mathbb{Z}$, and $\partial \iota_2 = \pm 2$. Section 2.9 continues with these groups.

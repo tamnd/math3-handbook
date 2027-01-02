@@ -102,7 +102,7 @@ SO(4)   Z/2     0       ?
 2. The group $SO(4)$ is path-connected and $\pi_2(SO(4))$ is trivial by @prop:fibr-low-degrees. Part 1 of @cor:fibr-classical-groups gives $\pi_1(SO(4)) \cong \mathbb{Z}/2$. Part 2 of @prop:fibr-pi3 gives $\pi_3(SO(4)) \cong \pi_3(S^3)^2$, which is $\mathbb{Z}^2$ by the degree isomorphism of Section 3.5. The program sees the sequence $\pi_4(S^3) \to \mathbb{Z} \to \pi_3(SO(4)) \to \mathbb{Z} \to 0$. The term $\pi_4(S^3)$ is unknown, so no stretch from $0$ to $0$ has one unknown term, and no rule applies. The text uses the section $q \mapsto L_q$, a map that the rules cannot see (@ex:fibr-solver).
 3. A test in the package does the steps.
 
-```go
+```go file=examples/G10/fibrations/fibrations_test.go region=so5
 func TestSO5(t *testing.T) {
     known := Known{}
     start("SO", 3, known)

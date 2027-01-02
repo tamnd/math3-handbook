@@ -129,7 +129,7 @@ Let $\varphi \colon X \to Y$ be a based map, and let $E_\varphi \to X$ be the pr
 ::: exercise exr:fibr-product-action {level=3}
 Let $B$ be a space, $b_0, b_1 \in B$ and $\gamma$ a path from $b_0$ to $b_1$.
 
-1. Let $F$ be a space. Show that the projection $B \times F \to B$ is a Hurewicz fibration, and that $\mathrm{id}_F$ is a transport along $\gamma$ under the identification of each fibre with $F$. Deduce that $\pi_1(B, b_0)$ acts trivially on $[Z, F]$ and on $H_k(F)$.
+1. Let $F$ be a space. Show that the projection $B \times F \to B$ is a Hurewicz fibration, and that $\mathrm{id}_F$ is a transport along $\gamma$ under the identification of each fibre with $F$. Deduce that each element of $\pi_1(B, b_0)$ acts as the identity on $[Z, F]$ and on $H_k(F)$.
 2. Let $p \colon E \to B$ and $p' \colon E' \to B$ be Hurewicz fibrations, and let $\varphi \colon E \to E'$ be a map over $B$, with the restrictions $\varphi_b$ to the fibres. Use @lem:fibr-square-lift to show that $\varphi_{b_1} \circ L_\gamma \simeq L'_\gamma \circ \varphi_{b_0}$. Deduce that the monodromy action of $p$ on $H_k$ of the fibre is trivial when $p$ is fibre homotopy equivalent to a product $B \times F \to B$.
 3. Show that the covering $z \mapsto z^2$ of $S^1$ is not fibre homotopy equivalent to the projection $S^1 \times \{ 1, -1 \} \to S^1$.
 :::
