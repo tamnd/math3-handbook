@@ -37,7 +37,7 @@ Let $L/K$ be a finite unramified extension of local fields with group $G$. Then 
 ::: proof
 We apply @lem:lgco-complete-limit to the filtration $U_L = U_L^{(0)} \supseteq U_L^{(1)} \supseteq \cdots$, written with multiplication. Each $U_L^{(i)}$ is a $G$-submodule.
 
-*Completeness.* An element of $\varprojlim U_L/U_L^{(i)}$ is a family of classes $x_iU_L^{(i)}$ with $x_{i+1} \in x_iU_L^{(i)}$. Then $\lvert x_{i+1} - x_i \rvert \leq \lvert \pi \rvert^i$, so $(x_i)$ is a Cauchy sequence. The field $L$ is complete (@cor:lext-unique), and $U_L$ and each coset $x_iU_L^{(i)}$ are closed (@prop:lcmp-units). So the limit $x$ lies in $U_L$ and in each $x_iU_L^{(i)}$, and it has the given classes. Two units with the same class modulo every $U_L^{(i)}$ are equal, since $\bigcap_i U_L^{(i)} = 1$.
+*Completeness.* An element of $\varprojlim U_L/U_L^{(i)}$ is a family of classes $x_i U_L^{(i)}$ with $x_{i+1} \in x_i U_L^{(i)}$. Then $\lvert x_{i+1} - x_i \rvert \leq \lvert \pi \rvert^i$, so $(x_i)$ is a Cauchy sequence. The field $L$ is complete (@cor:lext-unique), and $U_L$ and each coset $x_i U_L^{(i)}$ are closed (@prop:lcmp-units). So the limit $x$ lies in $U_L$ and in each $x_i U_L^{(i)}$, and it has the given classes. Two units with the same class modulo every $U_L^{(i)}$ are equal, since $\bigcap_i U_L^{(i)} = 1$.
 
 *The first quotient.* Reduction gives a surjective map $U_L \to \ell^\times$ with kernel $U_L^{(1)}$, and it respects the action of $G$. So $U_L/U_L^{(1)} \cong \ell^\times$ as $G$-modules. Each subgroup $H$ of $G$ is $\operatorname{Gal}(\ell/\ell^H)$. By @thm:grco-hilbert-90, $H^1(H, \ell^\times) = 0$. The group $\ell^\times$ is finite, so $h(\ell^\times) = 1$ by @prop:tcoh-herbrand-finite, and $\widehat{H}^0(H, \ell^\times) = 0$. The group $H$ is cyclic, so all its Tate groups vanish by @thm:tcoh-periodic. So $\ell^\times$ is cohomologically trivial.
 
@@ -59,9 +59,9 @@ The proposition fails for ramified extensions. Let $p$ be odd, $K = \mathbb{Q}_p
 ::: theorem thm:lgco-unramified-h2 (The cohomology of an unramified extension) {lean="none: Mathlib has no Tate cohomology of the multiplicative group of a local field"}
 Let $K$ be a local field, let $L = K_n$, and let $G = \operatorname{Gal}(L/K)$ with the generator $\operatorname{Frob}$.
 
-1. The valuation $v_L \colon L^\times \to \mathbb{Z}$ induces isomorphisms $v_* \colon \widehat{H}^q(G, L^\times) \to \widehat{H}^q(G, \mathbb{Z})$ for all $q \in \mathbb{Z}$, where $G$ acts on $\mathbb{Z}$ trivially.
-2. The map
-$$ \operatorname{inv}_{L/K} \colon H^2(G, L^\times) \to \tfrac1n\mathbb{Z}/\mathbb{Z} , \qquad \operatorname{inv}_{L/K}(x) = \chi(\operatorname{Frob}) \quad \text{where } \delta\chi = v_*(x) , $$ {#eq:lgco-inv-unramified}
+1. The valuation $v_L \colon L^\times \to \mathbb{Z}$ induces isomorphisms $v_* \colon \widehat{H}^q(G, L^\times) \to \widehat{H}^q(G, \mathbb{Z})$ for all $q \in \mathbb{Z}$, with the trivial action of $G$ on $\mathbb{Z}$.
+2. The map $\operatorname{inv}_{L/K} \colon H^2(G, L^\times) \to \tfrac1n\mathbb{Z}/\mathbb{Z}$ given by
+$$ \operatorname{inv}_{L/K}(x) = \chi(\operatorname{Frob}) \quad \text{where } \delta\chi = v_*(x) , $$ {#eq:lgco-inv-unramified}
 is an isomorphism. Here $\chi \in \operatorname{Hom}(G, \mathbb{Q}/\mathbb{Z})$ and $\delta$ is the isomorphism of @eq:clfm-delta-characters.
 3. Let $n$ divide $n'$, and let $L' = K_{n'}$. Then $\operatorname{inv}_{L'/K}(\inf x) = \operatorname{inv}_{L/K}(x)$ for $x \in H^2(G, L^\times)$.
 :::

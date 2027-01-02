@@ -92,7 +92,7 @@ The test takes a list of representatives of the square classes of $\mathbb{Q}_p$
 ## Period and index
 
 ::: definition def:lgco-period-index (Period and index) {lean="none: Mathlib has no Brauer group with a group law"}
-Let $A$ be a central simple algebra over a field $K$, and let $A \cong M_r(D)$ with $D$ a central division algebra (@thm:artw-wedderburn). The **period and index of a central simple algebra** are the order $\operatorname{per}(A)$ of $[A]$ in $\operatorname{Br}(K)$ and the degree $\operatorname{ind}(A)$ of $D$, so that $\dim_K D = \operatorname{ind}(A)^2$.
+Let $A$ be a central simple algebra over a field $K$, and let $A \cong M_r(D)$ with $D$ a central division algebra (@thm:artw-wedderburn). The **period and index** of $A$ are the order $\operatorname{per}(A)$ of $[A]$ in $\operatorname{Br}(K)$ and the degree $\operatorname{ind}(A)$ of $D$, so that $\dim_K D = \operatorname{ind}(A)^2$.
 :::
 
 Both depend only on the class of $A$, since $D$ is unique up to isomorphism. The degree of $A$ is $r \operatorname{ind}(A)$, and it is in general larger than the index.

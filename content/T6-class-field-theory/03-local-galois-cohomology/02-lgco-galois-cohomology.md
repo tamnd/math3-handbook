@@ -17,7 +17,7 @@ Let $L/K$ be a Galois extension, and let $F$ be an intermediate field. Each homo
 :::
 
 ::: proof
-Let $P$ be the set of pairs $(A, \tau)$ with $F \subseteq A \subseteq L$ an intermediate field and $\tau \colon A \to L$ a homomorphism that extends $\rho$. Order $P$ by $(A, \tau) \leq (A', \tau')$ when $A \subseteq A'$ and $\tau'$ extends $\tau$. The set $P$ contains $(F, \rho)$. A chain in $P$ has an upper bound: the union of its fields, with the homomorphism that agrees with each member of the chain. By Zorn's lemma (@thm:fld-zorn), $P$ has a maximal element $(A, \tau)$.
+Let $P$ be the set of pairs $(A, \tau)$ with $F \subseteq A \subseteq L$ an intermediate field and $\tau \colon A \to L$ a homomorphism that extends $\rho$. Order $P$ by $(A, \tau) \leq (A', \tau')$ when $A \subseteq A'$ and $\tau'$ extends $\tau$. The set $P$ contains $(F, \rho)$. A chain in $P$ has an upper bound: the union of its fields, with the homomorphism that agrees with each member of the chain. By Zorn's lemma, $P$ has a maximal element $(A, \tau)$.
 
 Suppose that some $\beta \in L$ is not in $A$. Let $m_\beta$ be its minimal polynomial over $K$, and let $g$ be its minimal polynomial over $A$. Then $g$ divides $m_\beta$, so $g^\tau$ divides $m_\beta^\tau = m_\beta$, since $\tau$ fixes $K$. The polynomial $m_\beta$ splits over $L$, since $L/K$ is normal. So $g^\tau$ has a root $\beta'$ in $L$. By @thm:splf-extension, applied to the isomorphism $\tau \colon A \to \tau(A)$, the map $\tau$ extends to $A(\beta)$ with $\beta \mapsto \beta'$. This contradicts the maximality of $(A, \tau)$. So $A = L$.
 

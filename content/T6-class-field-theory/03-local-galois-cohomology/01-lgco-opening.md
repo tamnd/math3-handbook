@@ -17,7 +17,7 @@ $$ [M_3(\mathbb{Q}_p)] , \qquad [A_1] , \qquad [A_2] = [A_1]^2 . $$
 
 Both $A_1$ and $A_2$ are division algebras. By Wedderburn's theorem (@thm:artw-wedderburn), $A_i \cong M_r(D)$ for a central division algebra $D$. Then $r^2 \dim D = 9$, so $r = 1$ or $r = 3$. If $r = 3$, then $A_i \cong M_3(\mathbb{Q}_p)$ and $[A_i] = 1$. This is false, since neither $p$ nor $p^2$ is a norm. So $r = 1$, and $A_i = D$.
 
-The two algebras are not isomorphic. Each Brauer class contains exactly one division algebra up to isomorphism (@def:csa-brauer-equivalence and the remark after it), and $[A_1] \neq [A_2]$. But they are closely related: $[A_1^{\mathrm{op}}] = [A_1]^{-1} = [A_1]^2 = [A_2]$, so $A_2 \cong A_1^{\mathrm{op}}$.
+The two algebras are not isomorphic. Each Brauer class contains exactly one division algebra up to isomorphism (@def:csa-brauer-equivalence and the remark after it), and $[A_1] \neq [A_2]$. But they are closely related: $[A_1^{\mathrm{op}}] = [A_1]^{-1} = [A_1]^2 = [A_2]$, so $A_2 \cong A_1^{\mathrm{op}}$. @fig:lgco-algebras shows the three classes, with the numbers that Section 7 attaches to them.
 
 ::: figure fig:lgco-algebras {fig=t6-lgco-algebras width=0.8}
 The group $\operatorname{Br}(K_3/\mathbb{Q}_p)$ as three points on the circle $\mathbb{Q}/\mathbb{Z}$. The point $0$ is the class of the matrix algebra. The points $\frac13$ and $\frac23$ are the classes of the division algebras $A_1$ and $A_2$. The arrow marked $\mathrm{op}$ exchanges them, and so does the square in the group.
