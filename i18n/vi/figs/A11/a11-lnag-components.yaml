@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-lnag-components.py in Vietnamese.
+alt:
+  a11-lnag-components: "Hai đường tròn đặt cạnh nhau. Đường tròn bên trái có màu và ghi nhãn SO_2, thành phần đơn vị của O_2; đường tròn này mang chấm đen e tại điểm tận cùng bên phải. Đường tròn bên phải màu xám và ghi nhãn là lớp kề s nhân SO_2; đường tròn này mang chấm s = diag(1, -1) tại điểm tận cùng bên phải. Hai đường tròn không giao nhau."
