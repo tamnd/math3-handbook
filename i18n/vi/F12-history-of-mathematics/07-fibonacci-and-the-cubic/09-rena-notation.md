@@ -24,7 +24,7 @@ Cardano rút ngắn các chữ. Đáp số của ông cho lập phương và sá
 
 Cuốn Whetstone of Witte năm 1557 của Robert Recorde đưa vào một dấu cho sự bằng nhau. Ông muốn “tránh sự lặp lại tẻ nhạt của những chữ này: thì bằng với” [@recorde1557, sig. Ff1v]. Vì thế ông đặt “một cặp đường song song, hay các đường Gemowe có cùng một độ dài, như thế này: =====”. Lý do của ông là “bởi vì không có .2. thứ nào có thể bằng nhau hơn”. Gemowe nghĩa là sinh đôi. Các đường của ông dài hơn của chúng ta nhiều.
 
-Viète cũng dùng hai đường song song dài, với một nghĩa khác. Ký hiệu này đại diện cho hiệu của hai đại lượng khi không biết đại lượng nào lớn hơn. Ông gọi nó là “minùs incertò”, trừ với thứ tự không chắc chắn [@viete1591, fol. 5v]. Trên cùng trang đó, ông viết “A minus B” và “B plus D” bằng lời. Vậy một hình dạng đã có hai nghĩa trong hai cuốn sách của thế kỷ mười sáu.
+Viète cũng dùng hai đường song song dài, với một nghĩa khác. Ký hiệu này đại diện cho hiệu của hai đại lượng khi không biết đại lượng nào lớn hơn. Ông gọi nó là “minùs incertò”, trừ với thứ tự không chắc chắn [@viete1591, fol. 5v]. Trên cùng trang đó, ông viết “A minus B” và “B plus D” bằng lời. Vậy một hình dạng đã có hai nghĩa trong hai cuốn sách của thế kỷ 16.
 
 ## Chữ cái
 
