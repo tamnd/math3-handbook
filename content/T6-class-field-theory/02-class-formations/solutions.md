@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:clfm-reciprocity
 1. By @ex:clfm-zhat-rec, $\operatorname{rec}_{K_6/K_1}(4) = 4F_{K_1} = 4 + 6\widehat{\mathbb{Z}}$. Also $\operatorname{rec}_{K_6/K_2}(4) = 4F_{K_2} = 8 + 6\widehat{\mathbb{Z}} = 2 + 6\widehat{\mathbb{Z}}$.
 2. Let $a = N_{L/K}b$ with $b \in C_L$. Then the class $[a]$ in $\widehat{H}^0(L/K) = C_K/N_{L/K}C_L$ is $0$. The cup product is bilinear, so $a \cup \delta\chi = [a] \cup \delta\chi = 0 \cup \delta\chi = 0$.
-3. The group $\mathbb{Q}/\mathbb{Z}$ is abelian, so each character $\chi$ is $1$ on the commutator subgroup. So the characters cannot tell apart two elements with the same image in $\operatorname{Gal}(L/K)^{\mathrm{ab}}$. The characters of the finite abelian group $\operatorname{Gal}(L/K)^{\mathrm{ab}}$ do separate its elements.
+3. The group $\mathbb{Q}/\mathbb{Z}$ is abelian, so each character $\chi$ is $0$ on the commutator subgroup. So the characters cannot tell apart two elements with the same image in $\operatorname{Gal}(L/K)^{\mathrm{ab}}$. The characters of the finite abelian group $\operatorname{Gal}(L/K)^{\mathrm{ab}}$ do separate its elements.
 :::
 
 ::: answer chk:clfm-functoriality

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T6-class-field-theory/02-class-formations/solutions.md
-source_hash: "f9b1e731"
+source_hash: "4db2f977"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:clfm-reciprocity
 1. Theo @ex:clfm-zhat-rec, $\operatorname{rec}_{K_6/K_1}(4) = 4F_{K_1} = 4 + 6\widehat{\mathbb{Z}}$. Ngoài ra $\operatorname{rec}_{K_6/K_2}(4) = 4F_{K_2} = 8 + 6\widehat{\mathbb{Z}} = 2 + 6\widehat{\mathbb{Z}}$.
 2. Cho $a = N_{L/K}b$ với $b \in C_L$. Khi đó lớp $[a]$ trong $\widehat{H}^0(L/K) = C_K/N_{L/K}C_L$ bằng $0$. Tích cup là song tuyến tính, nên $a \cup \delta\chi = [a] \cup \delta\chi = 0 \cup \delta\chi = 0$.
-3. Nhóm $\mathbb{Q}/\mathbb{Z}$ là abel, nên mỗi đặc trưng $\chi$ bằng $1$ trên nhóm con hoán tử. Vậy các đặc trưng không thể phân biệt hai phần tử có cùng ảnh trong $\operatorname{Gal}(L/K)^{\mathrm{ab}}$. Các đặc trưng của nhóm abel hữu hạn $\operatorname{Gal}(L/K)^{\mathrm{ab}}$ thì tách được các phần tử của nó.
+3. Nhóm $\mathbb{Q}/\mathbb{Z}$ là abel, nên mỗi đặc trưng $\chi$ bằng $0$ trên nhóm con hoán tử. Vậy các đặc trưng không thể phân biệt hai phần tử có cùng ảnh trong $\operatorname{Gal}(L/K)^{\mathrm{ab}}$. Các đặc trưng của nhóm abel hữu hạn $\operatorname{Gal}(L/K)^{\mathrm{ab}}$ thì tách được các phần tử của nó.
 :::
 
 ::: answer chk:clfm-functoriality
