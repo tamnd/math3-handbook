@@ -20,9 +20,9 @@ def on(p, q, r):
     return abs((q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])) < 1e-9
 
 
-O, X, Y, J = (0.0, 0.0), (10.0, 0.0), (0.0, 6.0), (2.0, 1.5)
+O, X, Y, J = (0.0, 0.0), (10.0, 0.0), (0.0, 6.0), (1.4, 1.05)
 U = meet(line(O, J), line(X, Y))
-B, XP = (0.9, 0.675), (3.4, 2.55)          # the points b and x of OJ
+B, XP = (2.4, 1.8), (3.0, 2.25)            # the points b and x of OJ
 M = (X[0] + 0.62 * (Y[0] - X[0]), X[1] + 0.62 * (Y[1] - X[1]))   # the point (m) of XY
 B0 = meet(line(B, X), line(O, Y))          # (0, b)
 P = meet(line(B0, M), line(XP, Y))         # (x, y)
@@ -57,8 +57,9 @@ def plot(a):
     a.point(M, "(m)", pos="above right", r=2.0, color="accent")
     a.point(J, "J", pos="below right", r=2.0)
     a.point(B0, "(0, b)", pos="left", r=2.0)
-    a.point(P, "(x, y)", pos="above", r=2.2, color="accent")
+    a.point(P, r=2.2, color="accent")
+    a.label((P[0] + 0.5, P[1] + 0.58), "(x, y)", pos="center", color="accent")
     a.point(M1, "(1, m)", pos="left", r=2.0)
-    a.point(B, "b", pos="below right", r=1.7)
+    a.point(B, "b", pos="below", r=1.7)
     a.point(XP, "x", pos="below right", r=1.7)
-    a.point(YP, "y", pos="below right", r=1.7)
+    a.point(YP, "y", pos="above", r=1.7)
