@@ -16275,6 +16275,76 @@
     vi: []
   home: G25/05-finite-planes/07-fnpl-code
   prerequisites: [incidence-matrix, linear-code, row-space, finite-field]
+- id: axiomatic-polar-space
+  term:
+    en: axiomatic polar space
+    vi: không gian cực theo tiên đề
+  forms:
+    en: [axiomatic polar spaces]
+    vi: []
+  home: G25/07-polar-spaces/02-shlt-axioms
+  prerequisites: [partial-linear-space]
+  mathlib: none
+- id: one-or-all-axiom
+  term:
+    en: one-or-all axiom
+    vi: tiên đề một hoặc tất cả
+  forms:
+    en: []
+    vi: []
+  home: G25/07-polar-spaces/02-shlt-axioms
+  prerequisites: [axiomatic-polar-space]
+  mathlib: none
+- id: singular-subspace
+  term:
+    en: singular subspace
+    vi: không gian con kỳ dị
+  forms:
+    en: [singular subspaces]
+    vi: []
+  home: G25/07-polar-spaces/02-shlt-axioms
+  prerequisites: [axiomatic-polar-space]
+  mathlib: none
+- id: rank-of-polar-space
+  term:
+    en: rank of a polar space
+    vi: hạng của không gian cực
+  forms:
+    en: [rank, ranks of polar spaces]
+    vi: []
+  home: G25/07-polar-spaces/02-shlt-axioms
+  prerequisites: [singular-subspace]
+  mathlib: none
+- id: residue-of-point
+  term:
+    en: residue of a point
+    vi: phần dư của một điểm
+  forms:
+    en: [residue, residues of points]
+    vi: []
+  home: G25/07-polar-spaces/05-shlt-maximal
+  prerequisites: [axiomatic-polar-space, singular-subspace, rank-of-polar-space]
+  mathlib: none
+- id: families-of-maximal-subspaces
+  term:
+    en: two families of maximal singular subspaces
+    vi: hai họ không gian con kỳ dị tối đại
+  forms:
+    en: []
+    vi: []
+  home: G25/07-polar-spaces/07-shlt-klein
+  prerequisites: [singular-subspace, rank-of-polar-space, quadratic-form-field]
+  mathlib: none
+- id: klein-correspondence
+  term:
+    en: Klein correspondence
+    vi: tương ứng Klein
+  forms:
+    en: []
+    vi: []
+  home: G25/07-polar-spaces/07-shlt-klein
+  prerequisites: [synthetic-projective-space, quadratic-form-field, families-of-maximal-subspaces]
+  mathlib: none
 - id: schubert-symbol
   term:
     en: Schubert symbol

@@ -30,7 +30,6 @@ title: Summary
 | $\mathcal{M}$ | the totally singular subspaces of dimension $n$ | @sec:shlt-klein |
 | $c(U, U')$ | $n - \dim(U \cap U')$ | @sec:shlt-klein |
 | $\kappa$ | the Klein correspondence | @sec:shlt-klein |
-| $e_{ij}$, $x_{ij}$ | the basis $e_i \wedge e_j$ of $\Lambda^2 E$ and its coordinates | @sec:shlt-klein |
+| $e_{ij}$ | the basis vector $e_i \wedge e_j$ of $\Lambda^2 E$ | @sec:shlt-klein |
 | $[p, W]$ | the lines through $p$ in the plane $W$ | @sec:shlt-klein |
-| $\mathrm{St}(p)$, $\mathrm{Pl}(W)$ | the lines through $p$, the lines in $W$ | @sec:shlt-klein |
 | $K_0$ | the set of the elements $x + \sigma(x)$ | @sec:shlt-classification |

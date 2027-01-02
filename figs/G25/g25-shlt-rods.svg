@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.16pt" height="226.59pt" viewBox="0 0 216.16 226.59">
 <!-- figure g25-shlt-rods from figs/G25/g25-shlt-rods.py, function plot; fig:shlt-rods -->
-<metadata id="m3-figure">{"name": "g25-shlt-rods", "source": "figs/G25/g25-shlt-rods.py", "function": "plot", "labels": ["fig:shlt-rods"], "sha256": "a0017740d1cf31059c8f11b050d61185b9c8f6dae17f988c8777b073b0c9cd00", "alt": "A waisted surface like a cooling tower, drawn with straight rods. One family of rods leans to the left and is drawn in black, the other family leans to the right and is drawn in colour. The rods end on a top circle and on a bottom circle, and a middle circle marks the waist of the surface."}</metadata>
+<metadata id="m3-figure">{"name": "g25-shlt-rods", "source": "figs/G25/g25-shlt-rods.py", "function": "plot", "labels": ["fig:shlt-rods"], "sha256": "858bb928dfcf3a0dbfa75f32aee69f6386adf57284723fcad3d4c41e668282d3", "alt": "A waisted surface like a cooling tower, drawn with straight rods. In front, one family of rods leans to the right and is drawn in black, and the other family leans to the left and is drawn in colour. The rods end on a top circle and on a bottom circle, and a middle circle marks the waist of the surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

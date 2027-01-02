@@ -1413,6 +1413,8 @@ symbols:
         meaning: 'a nondegenerate quadratic form on a space over a finite field'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the sum r_1 x_1 + \dots + r_d x_d with random signs r_j'
+      - scope: G25/07-polar-spaces
+        meaning: 'a quadratic form'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -2019,6 +2021,8 @@ symbols:
         meaning: 'the growth rate \ln \lambda, or the root of the continuous Euler-Lotka equation'
       - scope: C23/04-sir-model
         meaning: 'the recovered fraction, and later the growth rate at the start'
+      - scope: G25/07-polar-spaces
+        meaning: 'the largest dimension of a totally singular subspace'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -3167,6 +3171,8 @@ symbols:
         meaning: 'the efficacy of a vaccine'
       - scope: C21/05-extensive-games
         meaning: 'the right-hand side for the realization plans of player 1'
+      - scope: G25/07-polar-spaces
+        meaning: 'the number $d + c$ of a family of forms'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -4981,6 +4987,8 @@ symbols:
         meaning: 'the rate at which eaten prey turns into predators'
       - scope: C23/03-structured-populations
         meaning: 'the survival of a seed in the soil for one year'
+      - scope: G25/07-polar-spaces
+        meaning: 'the field automorphism of a Hermitian form'
   # P1 Probability, Chapter 5
   - latex: '\operatorname{Ber}(.)'
     meaning: the Bernoulli distribution with the success probability p
@@ -6716,6 +6724,8 @@ symbols:
         meaning: 'the matrix with B_{ij} = 2^{w(ij)} on the edges'
       - scope: C23/03-structured-populations
         meaning: 'the birth rate B(t) of an age-structured population'
+      - scope: G25/07-polar-spaces
+        meaning: 'the alternating, Hermitian or bilinear form'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -10136,6 +10146,8 @@ symbols:
         meaning: 'the mean age of the mothers at the births in the stable population'
       - scope: C13/05-quasi-monte-carlo
         meaning: 'the constant $2 \zeta(2 \alpha \lambda)$ of the bound of the component-by-component construction'
+      - scope: G25/07-polar-spaces
+        meaning: 'the Klein correspondence'
   - latex: 'd_K'
     meaning: the Cayley-Klein distance, half the absolute value of the logarithm of the cross ratio (A, B; P, Q) with the ends A, B of the chord PQ
     concept: cayley-klein-distance
@@ -16024,6 +16036,8 @@ symbols:
         meaning: 'the number of possible items, $[n] = \{1, \dots, n\}$'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number of kinds of term in a count of the kinds of equation'
+      - scope: G25/07-polar-spaces
+        meaning: 'the rank of a polar space'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -20178,6 +20192,9 @@ symbols:
     meaning: the set of the narrow cuts that the least number of narrow cuts cross
     concept: nested-cuts
     volume: G17
+    local:
+      - scope: G25/07-polar-spaces
+        meaning: 'the totally singular subspaces of dimension $n$'
   # G17 Geometric Group Theory, Chapter 7
   - latex: '\partial F'
     meaning: the edges of a Cayley graph with one end in the finite set F of vertices and one outside

@@ -204,7 +204,7 @@ The map on points. A singular vector $v \ne 0$ is not in $\langle e_0 \rangle$, 
 
 The lines. Let $U$ be a totally singular subspace of $Q$ of dimension $2$. Then $U \cap \langle e_0 \rangle = 0$, so $\pi(U)$ has the dimension $2$, and $\bar{B}$ is $0$ on it, since $B$ is $0$ on $U$. Conversely, let $\bar{U}$ have the dimension $2$ with $\bar{B}(\bar{U}, \bar{U}) = 0$. For $\bar{u}, \bar{w} \in \bar{U}$,
 $$ Q(\lambda(\bar{u}) + \lambda(\bar{w})) = 0 + 0 + \bar{B}(\bar{u}, \bar{w}) = 0, $$
-so $\lambda(\bar{u}) + \lambda(\bar{w})$ is the singular preimage of $\bar{u} + \bar{w}$. So $\lambda$ is linear on $\bar{U}$, and $\lambda(\bar{U})$ is a totally singular subspace of dimension $2$ with $\pi(\lambda(\bar{U})) = \bar{U}$. So the bijection on points maps the lines of $Q$ onto the lines of $\bar{B}$.
+so $\lambda(\bar{u}) + \lambda(\bar{w})$ is the singular preimage of $\bar{u} + \bar{w}$. Also $\beta \lambda(\bar{u})$ is a singular preimage of $\beta \bar{u}$ for $\beta \in F$. So $\lambda$ is linear on $\bar{U}$, and $\lambda(\bar{U})$ is a totally singular subspace of dimension $2$ with $\pi(\lambda(\bar{U})) = \bar{U}$. So the bijection on points maps the lines of $Q$ onto the lines of $\bar{B}$.
 
-If $F$ is not perfect, then some points of $\mathbf{P}(\bar{V})$ have no singular preimage, and the map is not onto. For $F = \mathbb{F}_2$ and $n = 2$ this explains the $15$ points and $15$ lines at the end of @sec:shlt-forms.
+For $F = \mathbb{F}_2$ and $n = 2$ this explains the example at the end of @sec:shlt-forms: the quadric on $\mathbb{F}_2^5$ has the $15$ points and $15$ lines of @ex:shlt-doily. If $F$ is not perfect, then some points of $\mathbf{P}(\bar{V})$ have no singular preimage, and the map is not onto.
 :::
