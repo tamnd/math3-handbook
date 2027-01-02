@@ -1,0 +1,12 @@
+# The labels of figs/T6/t6-clfm-functorial.py in Vietnamese.
+'$\text{projection}$': '$\text{phép chiếu}$'
+'$\text{norm and inclusion}$': '$\text{chuẩn và phép bao hàm}$'
+'$\text{inclusion and transfer}$': '$\text{phép bao hàm và đồng cấu chuyển}$'
+'$\text{conjugation}$': '$\text{phép liên hợp}$'
+# The abelianized Galois groups keep the same notation in Vietnamese.
+'$\operatorname{Gal}(M/K)^{\mathrm{ab}}$': '$\operatorname{Gal}(M/K)^{\mathrm{ab}}$'
+'$\operatorname{Gal}(L/K)^{\mathrm{ab}}$': '$\operatorname{Gal}(L/K)^{\mathrm{ab}}$'
+'$\operatorname{Gal}(L/K'')^{\mathrm{ab}}$': '$\operatorname{Gal}(L/K'')^{\mathrm{ab}}$'
+'$\operatorname{Gal}(\sigma L/\sigma K)^{\mathrm{ab}}$': '$\operatorname{Gal}(\sigma L/\sigma K)^{\mathrm{ab}}$'
+alt:
+  t6-clfm-functorial: "Bốn hình vuông giao hoán trong một lưới hai nhân hai. Trong mỗi hình vuông, hàng trên và hàng dưới là các ánh xạ thuận nghịch từ thương của C theo một nhóm chuẩn đến một nhóm Galois đã abel hóa. Ô trên bên trái, phép chiếu: từ tầng M trên K đến tầng L trên K, với ánh xạ thương và pi. Ô trên bên phải, chuẩn và phép bao hàm: từ L trên K phẩy đến L trên K, với chuẩn từ K phẩy đến K và ánh xạ iota. Ô dưới bên trái, phép bao hàm và đồng cấu chuyển: từ L trên K đến L trên K phẩy, với phép bao hàm và Ver. Ô dưới bên phải, phép liên hợp: từ L trên K đến sigma L trên sigma K, với tác động của sigma và phép liên hợp bởi sigma."
