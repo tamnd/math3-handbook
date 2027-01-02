@@ -3381,6 +3381,8 @@ symbols:
     concept: riemann-sum
     volume: N1
     local:
+      - scope: G11/03-thom-euler
+        meaning: 'the sphere bundle of a bundle E with a metric, as S(E)'
       - scope: C13/07-metropolis-hastings-gibbs
         meaning: 'the slice $\{f > u\}$ of the slice sampler, as $S(u)$'
         concept: slice-sampler
@@ -4852,6 +4854,8 @@ symbols:
     concept: little-o-at-point
     volume: N1
     local:
+      - scope: G11/03-thom-euler
+        meaning: 'the obstruction class in H^n(X, X^{n-1}) of a unit section s over the (n-1)-skeleton, as o(s)'
       - meaning: the number of partitions of n into an odd number of distinct parts, as o(n)
         scope: D11
       - scope: T5/12-hasse-minkowski
@@ -8036,6 +8040,8 @@ symbols:
     meaning: the number of partitions of n into an even number of distinct parts, as e(n)
     volume: D11
     local:
+      - scope: G11/03-thom-euler
+        meaning: 'the Euler class of an oriented bundle E, as e(E)'
       - scope: G11/01-classifying-spaces
         meaning: 'the Schubert cell of the planes with the symbol \sigma, as e(\sigma)'
       - scope: A14/04-priestley-duality
@@ -9352,6 +9358,8 @@ symbols:
     concept: kullback-leibler-divergence
     volume: P2
     local:
+      - scope: G11/03-thom-euler
+        meaning: 'the disc bundle of a bundle E with a metric, as D(E)'
       - scope: A20/06-integrable-highest-weight
         meaning: 'the cone of the mu <= lambda, as D(lambda)'
       - scope: D9/03-degree-and-sensitivity
@@ -13504,6 +13512,8 @@ symbols:
     concept: frobenius-endomorphism
     volume: T4
     local:
+      - scope: G11/03-thom-euler
+        meaning: 'the Thom isomorphism x \mapsto \pi^* x \cup u_E'
       - scope: C21/04-computing-equilibria
         meaning: 'the golden ratio'
       - scope: C21/03-nash-fixed-points
@@ -16691,6 +16701,8 @@ symbols:
     meaning: the angular frequency of an oscillator
     volume: C8
     local:
+      - scope: G11/03-thom-euler
+        meaning: 'the normal bundle of a submanifold'
       - scope: C17/12-path-following
         meaning: 'the parameter of a self-concordant barrier'
       - scope: A20/03-kac-moody-invariant-form
@@ -26459,6 +26471,19 @@ symbols:
   - latex: '\bar w(.)'
     meaning: 'the dual class w(TM)^{-1} of a manifold M, as \bar w(M)'
     concept: stiefel-whitney-class
+    volume: G11
+  # G11 Characteristic Classes, Chapter 3
+  - latex: '\epsilon_n'
+    meaning: 'the sign \langle a_n, I_* \iota_n \rangle, the value of a_n on the image of the generator \iota_n of H_n(D^n, S^{n-1}), as \epsilon_n'
+    concept: euler-class
+    volume: G11
+  - latex: 'C^i'
+    meaning: 'the cokernel of the cup product with e(E) in degree i, which maps into H^i(S(E)) in the Gysin sequence, as C^i'
+    concept: gysin-sequence
+    volume: G11
+  - latex: 'K^i'
+    meaning: 'the kernel of the cup product with e(E) that is the image of H^i(S(E)) in the Gysin sequence, as K^i'
+    concept: gysin-sequence
     volume: G11
   # D6 Algebraic Combinatorics, Chapter 4
   - latex: '\nu^\vee'
