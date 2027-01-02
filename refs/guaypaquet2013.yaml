@@ -1,0 +1,8 @@
+key: guaypaquet2013
+type: preprint
+authors: [Mathieu Guay-Paquet]
+title: "A modular relation for the chromatic symmetric functions of (3+1)-free posets"
+year: 2013
+arxiv: "1306.2400"
+open: true
+note: Proves a linear relation, the modular law, between chromatic symmetric functions of related posets, and with it reduces the Stanley-Stembridge conjecture to posets without an induced 3 + 1 or 2 + 2, the unit interval orders.
