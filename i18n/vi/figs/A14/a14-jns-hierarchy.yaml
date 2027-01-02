@@ -1,0 +1,10 @@
+# The labels of figs/A14/a14-jns-hierarchy.py in Vietnamese.
+'Pixley term': 'hạng thức Pixley'
+'arithmetical': 'số học'
+'majority term': 'hạng thức đa số'
+'CP': 'CP'
+'CD': 'CD'
+'near-unanimity term': 'hạng thức gần nhất trí'
+'CM': 'CM'
+alt:
+  a14-jns-hierarchy: "Bảy ô được nối bằng các mũi tên. Ở góc trên bên trái là ô hạng thức Pixley, với một mũi tên kép đến ô số học. Từ ô số học, các mũi tên đi xuống đến ô CP và ô CD. Ở góc trên bên phải, ô hạng thức đa số có một mũi tên đi xuống đến ô hạng thức gần nhất trí, và ô này có một mũi tên đi sang trái đến ô CD. Ở dưới cùng, ô CM nhận các mũi tên từ ô CP và từ ô CD."
