@@ -1,0 +1,13 @@
+key: savanivonstengel2006
+type: article
+authors: [Rahul Savani, Bernhard von Stengel]
+title: Hard-to-solve bimatrix games
+venue: Econometrica
+volume: "74"
+number: "2"
+pages: 397-429
+year: 2006
+doi: 10.1111/j.1468-0262.2006.00667.x
+url: http://www.maths.lse.ac.uk/Personal/stengel/TEXTE/ecta2006.pdf
+open: true
+note: Read in full from the copy on the site of von Stengel, with the errata of 22 July 2009 from the same site. Constructs square games from dual cyclic polytopes with a unique, completely mixed equilibrium in which every Lemke-Howson path is exponentially long; Figures 1 and 3 and equations (14) to (16) give the path lengths by Fibonacci numbers. Section 4 shows that games of size d x 2d are hard for support enumeration too.

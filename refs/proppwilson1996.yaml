@@ -1,0 +1,12 @@
+key: proppwilson1996
+type: article
+authors: [James Gary Propp, David Bruce Wilson]
+title: Exact sampling with coupled Markov chains and applications to statistical mechanics
+journal: Random Structures and Algorithms
+volume: 9
+number: 1-2
+year: 1996
+pages: 223-252
+doi: "10.1002/(sici)1098-2418(199608/09)9:1/2<223::aid-rsa14>3.0.co;2-o"
+open: true
+note: Introduces coupling from the past, which returns a sample with exactly the stationary law, and the monotone version that follows only the top and the bottom state.

@@ -34,5 +34,5 @@ Nếu bạn làm đúng từ 11 câu trở lên, hãy bắt đầu với Chươn
 
 ## Đại số tuyến tính và môđun
 
-14. Cho $V = \mathbb{C}^2$ với cơ sở $e_1, e_2$. Nêu một cơ sở của $V \otimes V$. Cho $\tau$ là ánh xạ tuyến tính của $V \otimes V$ với $\tau(v \otimes w) = w \otimes v$. Tìm các giá trị riêng của $\tau$ và cơ sở của các không gian riêng của nó. (Mục 10.3)
+14. Cho $V = \mathbb{C}^2$ với cơ sở $e_1, e_2$. Nêu một cơ sở của $V \otimes V$. Cho $\tau$ là ánh xạ tuyến tính của $V \otimes V$ với $\tau(v \otimes w) = w \otimes v$. Tìm các trị riêng của $\tau$ và cơ sở của các không gian riêng của nó. (Mục 10.3)
 15. Nhóm $S_3$ hoán vị các tọa độ của $\mathbb{C}^3$. Tìm thành phần đẳng hình của $\mathbb{C}^3$ ứng với biểu diễn tầm thường, và tìm thành phần đẳng hình còn lại. (Mục 10.3)

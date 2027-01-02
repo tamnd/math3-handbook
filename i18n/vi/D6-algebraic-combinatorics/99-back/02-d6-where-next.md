@@ -10,7 +10,7 @@ Bây giờ bạn có thể đếm các bảng Young, tính toán với các hàm
 
 ## A17 Giải tích ma trận
 
-Lấy hai ma trận Hermite mà bạn biết các giá trị riêng. Những dãy số nào có thể là các giá trị riêng của tổng của chúng? Câu trả lời là một danh sách các bất đẳng thức, và các hệ số Littlewood-Richardson quyết định bất đẳng thức nào thuộc danh sách đó. A17 nghiên cứu bài toán này của Horn. Cuốn đó cũng chứng minh định lý bão hòa, mà Mục 12.8 của cuốn sách này chỉ phát biểu.
+Lấy hai ma trận Hermite mà bạn biết các trị riêng. Những dãy số nào có thể là các trị riêng của tổng của chúng? Câu trả lời là một danh sách các bất đẳng thức, và các hệ số Littlewood-Richardson quyết định bất đẳng thức nào thuộc danh sách đó. A17 nghiên cứu bài toán này của Horn. Cuốn đó cũng chứng minh định lý bão hòa, mà Mục 12.8 của cuốn sách này chỉ phát biểu.
 
 ## A9 Đại số Lie, A11 Nhóm đại số và G12 Nhóm Lie
 

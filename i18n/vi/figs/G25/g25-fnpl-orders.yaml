@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-fnpl-orders.py in Vietnamese.
+alt:
+  g25-fnpl-orders: "Ba hàng, mỗi hàng có 13 ô vuông nhỏ, cho các số từ 2 đến 14, từ 15 đến 27 và từ 28 đến 40, mỗi ô có số của nó ở bên dưới. Các lũy thừa của số nguyên tố là các ô được tô đầy. Các số 6, 14, 21, 22, 30, 33 và 38 có một dấu chéo. Số 10 có một vòng tròn. Các số 12, 15, 18, 20, 24, 26, 28, 34, 35, 36, 39 và 40 là các ô vuông trắng."

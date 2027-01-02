@@ -1,0 +1,5 @@
+title: "Computing equilibria: Lemke-Howson and PPAD"
+budget: 30
+concepts: [nondegenerate-bimatrix-game, support-enumeration, best-response-polytope, completely-labeled-pair, lemke-howson-algorithm, end-of-line-problem, ppad, epsilon-nash-equilibrium]
+figures: [c21-lmkh-opening, c21-lmkh-polytopes, c21-lmkh-path, c21-lmkh-long-path, c21-lmkh-end-of-line, c21-lmkh-classes]
+sources: [lemke1964, vonstengel2002, shapley1974, wilson1971, savanivonstengel2006, papadimitriou1994a, daskalakis2009, chendengteng2009, veghvonstengel2015, liptonmarkakismehta2003, daskalakismehtapapadimitriou2009, rubinstein2016, tsaknakisspirakis2008, deligkasfasoulakismarkakis2023, lili2026, fabrikantpapadimitrioutalwar2004, gilboazemel1989, etessamiyannakakis2010, vonstengel2021, nisan2007, roughgarden2016a]

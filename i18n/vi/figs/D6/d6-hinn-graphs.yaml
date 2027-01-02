@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-hinn-graphs.py in Vietnamese.
+alt:
+  d6-hinn-graphs: "Mười hai ngũ giác nhỏ xếp thành hai hàng, mỗi hàng sáu ngũ giác. Trong mỗi ngũ giác, năm đỉnh mang các nhãn 1 đến 5 ở cùng các vị trí, và năm cạnh tạo thành một chu trình qua cả năm đỉnh. Mười hai chu trình này đều khác nhau, và chúng là tất cả các đồ thị trên năm đỉnh này trong đó mỗi đỉnh có bậc 2."

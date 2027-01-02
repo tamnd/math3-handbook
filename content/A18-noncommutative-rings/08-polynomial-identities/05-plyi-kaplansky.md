@@ -1,0 +1,132 @@
+---
+title: Kaplansky's theorem
+---
+
+A primitive algebra with a polynomial identity is a matrix algebra over a division ring. Its dimension over its center is a square $n^2$, and the degree of the identity is at least $2n$.
+
+In this section $k$ is a field, and all algebras have a $1$. We use the conventions of Chapter 5. Let $A$ be a left primitive ring, let $V$ be a faithful simple left $A$-module, and let $D$ be its division ring. So $D = \operatorname{End}_A(V)^{\mathrm{op}}$ acts on $V$ from the right, and $V$ is a right vector space over $D$ (@sec:prmt-primitive).
+
+## The size of the matrices
+
+::: lemma lem:plyi-primitive-bound (Primitive algebras with an identity) {lean="none: Mathlib has no primitive rings"}
+Let $A$ be a $k$-algebra that is a left primitive ring and satisfies an identity of degree $d$. Let $V$ be a faithful simple left $A$-module with division ring $D$.
+
+1. For $\lambda \in k$, the map $v \mapsto (\lambda 1) v$ is an element $\lambda_D$ of the center of $D$. The map $\lambda \mapsto \lambda_D$ makes $D$ a $k$-algebra.
+2. The dimension $m = \dim V_D$ is finite, and $2m \leq d$.
+3. There is an isomorphism of $k$-algebras $A \cong M_m(D)$, where $\lambda \in k$ acts on $M_m(D)$ as the matrix $\lambda_D I$.
+4. The $k$-algebra $D$ satisfies every identity of $A$.
+:::
+
+::: proof
+1. The element $\lambda 1$ is central in $A$, so $v \mapsto (\lambda 1) v$ is $A$-linear: $(\lambda 1)(av) = a((\lambda 1) v)$. So it lies in $\operatorname{End}_A(V)$, and $\lambda_D$ denotes this element of $D$. Each $\delta \in D$ is $A$-linear, so $\delta$ commutes with $\lambda_D$ as maps, and $\lambda_D$ is central in $D$. The map $\lambda \mapsto \lambda_D$ is a ring homomorphism into the center, so it makes $D$ a $k$-algebra. The action of $\lambda 1$ on $V$ is $v \mapsto v \lambda_D$.
+
+2. Let $W$ be a subspace of $V$ with $\dim W_D = t$ finite and $t \geq 1$. By @thm:prmt-structure, part 2, the set $A_W = \{ a \in A : aW \subseteq W \}$ is a subring of $A$, the set $\operatorname{Ann}(W)$ is an ideal of $A_W$, and restriction gives an isomorphism of rings $\pi : A_W / \operatorname{Ann}(W) \to M_t(D)$. Here we use a basis $w_1, \dots, w_t$ of $W_D$ and @eq:prmt-end-matrices. Since $(\lambda 1) W = W \lambda_D \subseteq W$, the ring $A_W$ is a $k$-subalgebra of $A$. The element $\lambda 1$ acts on $W$ by $w_j \mapsto w_j \lambda_D$, so $\pi$ sends its class to the scalar matrix $\lambda_D I$. So $\pi$ is $k$-linear when $\lambda$ acts on $M_t(D)$ as $\lambda_D I$.
+
+The map $\lambda \mapsto \lambda_D$ is injective, since $D \neq 0$ and $k$ is a field. Let $\varphi_0 : M_t(k) \to M_t(D)$ apply it to each entry. Then $\varphi_0$ is injective, $k$-linear and multiplicative, since the entries $\lambda_D$ commute with each other. Its image is a $k$-subalgebra of $M_t(D)$. Put $S = \pi^{-1}(\varphi_0(M_t(k)))$ and $\varphi = \pi^{-1} \circ \varphi_0 : M_t(k) \to S$. Then @cor:plyi-staircase-bound, applied to the subalgebra $A_W$ and its ideal $\operatorname{Ann}(W)$, gives $2t \leq d$.
+
+If $\dim V_D$ is infinite, then for each $t$ there are $t$ vectors of $V$ that are linearly independent over $D$. They span a subspace $W$ with $\dim W_D = t$, so $2t \leq d$ for every $t$. This is false for $t = d$. So $m = \dim V_D$ is finite, and $W = V$ gives $2m \leq d$.
+
+3. By @thm:prmt-structure, part 1, the map $\rho$ is an isomorphism of rings $A \to M_m(D)$. This is the case $W = V$ of part 2, so $\rho(\lambda 1) = \lambda_D I$, and $\rho$ is $k$-linear.
+
+4. The scalar matrices $\delta I$ with $\delta \in D$ form a $k$-subalgebra of $M_m(D)$, and $\delta \mapsto \delta I$ is an isomorphism of $k$-algebras from $D$ onto it. By part 3 and part 4 of @prop:plyi-standard, $D$ satisfies every identity of $A$.
+:::
+
+So an identity of degree $d$ forces $A \cong M_m(D)$ with $m \leq d/2$. It remains to bound $D$. We use a maximal subfield of $D$ and extend the scalars to it.
+
+For a subset $K$ of a ring $D$, the centralizer of $K$ is $C_D(K) = \{ z \in D : z \kappa = \kappa z \text{ for all } \kappa \in K \}$. A subfield of $D$ is a subring that is a field.
+
+::: lemma lem:plyi-maximal-subfield (Maximal subfields) {lean="none: Mathlib has Subalgebra.centralizer but not this lemma"}
+Let $D$ be a division ring with center $F$. Then $D$ has a subfield $K$ with $F \subseteq K$ and $C_D(K) = K$.
+:::
+
+::: proof
+Let $\mathcal{S}$ be the set of subfields $L$ of $D$ with $F \subseteq L$, ordered by inclusion. It contains $F$. Let $\mathcal{C}$ be a nonempty chain in $\mathcal{S}$, and let $U$ be the union of its members. Two elements of $U$ lie in a common member of $\mathcal{C}$. So they commute, their sum, difference and product lie in $U$, and so does the inverse of a nonzero element. So $U \in \mathcal{S}$ is an upper bound of $\mathcal{C}$. By Zorn's lemma (A2, @thm:fld-zorn), $\mathcal{S}$ has a maximal member $K$.
+
+Since $K$ is commutative, $K \subseteq C_D(K)$. Let $c \in C_D(K)$. The subring $K[c]$ of $D$ generated by $K$ and $c$ is commutative, since $c$ commutes with $K$. Let $L$ be the set of products $u v^{-1}$ with $u, v \in K[c]$ and $v \neq 0$. If $uv = vu$, then $v^{-1} u = u v^{-1}$. So all elements of $K[c]$ and their inverses commute with each other, and $L$ is commutative. It is closed under the operations:
+$$ u v^{-1} \pm u' v'^{-1} = (u v' \pm u' v)(v v')^{-1} , \qquad u v^{-1} \cdot u' v'^{-1} = u u' (v v')^{-1} , $$
+and $(u v^{-1})^{-1} = v u^{-1}$ for $u \neq 0$. So $L$ is a subfield of $D$ with $K \subseteq L$. Since $K$ is maximal, $L = K$, and $c \in K$.
+:::
+
+A subfield $K$ as in @lem:plyi-maximal-subfield is a maximal subfield of $D$. For a subfield $K$ of $D$ that contains the center $F$, both $D$ and $K$ are $F$-algebras. So $D \otimes_F K$ is an $F$-algebra with the product $(\delta \otimes \kappa)(\delta' \otimes \kappa') = \delta \delta' \otimes \kappa \kappa'$ (A6, @thm:tnsm-algebra).
+
+::: lemma lem:plyi-split (The division ring splits) {lean="none: Mathlib has Algebra.TensorProduct but no primitive rings"}
+Let $D$ be a division ring that is a $k$-algebra and satisfies an identity of degree $d$. Let $F$ be its center, $K$ a subfield of $D$ with $F \subseteq K$ and $C_D(K) = K$, and $B = D \otimes_F K$.
+
+1. The rule $(\delta \otimes \kappa) z = \delta z \kappa$ makes $D$ a faithful simple left $B$-module. Its division ring is $K$, acting on $D$ by right multiplication.
+2. The dimension $r = \dim D_K$ is finite, $2r \leq d$, and $B \cong M_r(K)$ as rings and as $K$-vector spaces. Here $\kappa \in K$ acts on $B$ by the product with $1 \otimes \kappa$, and on $M_r(K)$ by the product with $\kappa I$.
+3. We have $\dim_F D = r^2$.
+:::
+
+::: proof
+1. *The action.* The map $(\delta, \kappa) \mapsto (z \mapsto \delta z \kappa)$ from $D \times K$ to the additive maps of $D$ is $F$-bilinear. It is $F$-balanced, since $\delta c z \kappa = \delta z c \kappa$ for $c$ in the center $F$. So it gives an $F$-linear map from $B$ to the additive maps of $D$. It is multiplicative: $\delta (\delta' z \kappa') \kappa = \delta \delta' z \kappa \kappa'$, since $K$ is commutative. Also $1 \otimes 1$ acts as the identity. So $D$ is a left $B$-module.
+
+*Simple.* Let $z \neq 0$. For every $y \in D$, $(y z^{-1} \otimes 1) z = y$. So every nonzero element generates $D$, and $D$ is simple.
+
+*The division ring.* Let $\psi : D \to D$ be $B$-linear, and put $c = \psi(1)$. From $\delta \otimes 1$ we get $\psi(\delta) = \psi(\delta \cdot 1) = \delta c$. From $1 \otimes \kappa$ we get $\psi(\kappa) = \psi(1) \kappa$, so $\kappa c = c \kappa$ for all $\kappa \in K$. Hence $c \in C_D(K) = K$. Conversely, for $c \in K$ the map $z \mapsto zc$ is $B$-linear, since $\delta (zc) \kappa = (\delta z \kappa) c$. So $\operatorname{End}_B(D)$ is the set of maps $z \mapsto zc$ with $c \in K$. Since $K$ is commutative, $c \mapsto (z \mapsto zc)$ is an isomorphism from $K$ onto this ring and onto its opposite ring. By @eq:prmt-right-action, the division ring $K$ acts on $D$ by $z \cdot c = zc$.
+
+*Faithful.* Suppose that some $\beta \neq 0$ in $B$ acts as $0$. Among all such $\beta$, choose one that is a sum $\beta = \sum_{i=1}^{s} \delta_i \otimes c_i$ with $s$ as small as possible. The $c_i$ are linearly independent over $F$. Otherwise, say $c_s = \sum_{i < s} f_i c_i$ with $f_i \in F$, and then $\beta = \sum_{i < s} (\delta_i + f_i \delta_s) \otimes c_i$ is shorter. Extend $c_1, \dots, c_s$ to a basis of $K$ over $F$. By A6, @prop:tnsm-direct-sums, an element $\sum_i \delta_i' \otimes c_i$ is $0$ only if all $\delta_i' = 0$. Every $\delta_i \neq 0$, since a term with $\delta_i = 0$ can be dropped, and that gives a shorter $\beta$. In particular $\delta_1 \neq 0$. The element $(\delta_1^{-1} \otimes 1) \beta$ also acts as $0$ and has the same length, so we may take $\delta_1 = 1$.
+
+For all $y, z \in D$ we have $\sum_i \delta_i (yz) c_i = 0$ and $\sum_i y \delta_i z c_i = 0$. Subtract: $\sum_{i \geq 2} (\delta_i y - y \delta_i) z c_i = 0$. So $\beta' = \sum_{i \geq 2} (\delta_i y - y \delta_i) \otimes c_i$ acts as $0$, with fewer than $s$ terms. By the choice of $s$, $\beta' = 0$, and so $\delta_i y = y \delta_i$ for all $i$. As $y$ is arbitrary, each $\delta_i$ lies in $F$. Then $\beta = 1 \otimes c$ with $c = \sum_i \delta_i c_i$, and $c \neq 0$, since $\delta_1 = 1$ and the $c_i$ are independent. But $\beta \cdot 1 = c \neq 0$, a contradiction. So $D$ is faithful.
+
+2. The image of $k$ lies in $F$. By @prop:plyi-linearization, $D$ satisfies a multilinear identity $h$ of degree $d' \leq d$. By @prop:plyi-extension, part 2, the algebra $B$ satisfies $h$. By part 1, $B$ is a left primitive ring with division ring $K$. So @lem:plyi-primitive-bound gives that $r = \dim D_K$ is finite, $2r \leq d' \leq d$, and $\rho : B \to M_r(K)$ is an isomorphism of rings. The element $1 \otimes \kappa$ acts on $D$ by $z \mapsto z \kappa$, so $\rho(1 \otimes \kappa) = \kappa I$. Hence $\rho$ is $K$-linear.
+
+3. By part 2, $\dim_K B = \dim_K M_r(K) = r^2$. Let $(\delta_j)_{j \in J}$ be a basis of $D$ over $F$. By A6, @prop:tnsm-direct-sums, $B$ is the direct sum of the subspaces $\delta_j \otimes K$, and $\kappa \mapsto \delta_j \otimes \kappa$ is a $K$-linear bijection from $K$ onto $\delta_j \otimes K$. So $\dim_K B$ is the number of elements of $J$, and $\dim_F D = r^2$.
+:::
+
+## The theorem
+
+::: theorem thm:plyi-kaplansky (Kaplansky) {lean="none: Mathlib has no primitive rings or polynomial identities"}
+Let $k$ be a field, and let $A$ be a $k$-algebra that is a left primitive ring and satisfies a polynomial identity of degree $d$. Let $F$ be the center of $A$. Then $F$ is a field, $A$ is a simple ring, and $\dim_F A = n^2$ for an integer $n$ with $2n \leq d$. More precisely, $A \cong M_m(D)$ for a division ring $D$ with center isomorphic to $F$ and $\dim D = r^2$ over its center, and $n = mr$.
+:::
+
+We call this result **Kaplansky's theorem on PI-algebras**. The plan of the proof:
+
+1. @lem:plyi-primitive-bound gives $A \cong M_m(D)$.
+2. The center of $M_m(D)$ is the center of $D$, so it is a field.
+3. @lem:plyi-split gives $\dim D = r^2$ over its center.
+4. Extension of scalars to a maximal subfield $K$ turns $A$ into $M_{mr}(K)$, and the staircase gives $2mr \leq d$.
+
+::: proof
+*Step 1.* By @lem:plyi-primitive-bound, $A \cong M_m(D)$ as $k$-algebras, where $D$ is the division ring of a faithful simple module. We may replace $A$ by $M_m(D)$. The ring $M_m(D)$ is simple by A6, @thm:artw-matrix-simple.
+
+*Step 2.* Let $F_D$ be the center of $D$. We show that the center of $M_m(D)$ is $\{ cI : c \in F_D \}$. Such a $cI$ commutes with every matrix. Conversely, let $z$ be central. For the matrix units $E_{pq}$ we have $(z E_{pq})_{ij} = z_{ip} \delta_{qj}$ and $(E_{pq} z)_{ij} = \delta_{ip} z_{qj}$. For $j = q$ and $i \neq p$ this gives $z_{ip} = 0$. For $i = p$ and $j = q$ it gives $z_{pp} = z_{qq}$. So $z = cI$ for some $c \in D$, and $c \in F_D$, since $cI$ commutes with all $\delta I$. So $c \mapsto cI$ is an isomorphism $F_D \to F$, and $F$ is a field.
+
+*Step 3.* By @lem:plyi-primitive-bound, part 4, $D$ satisfies the identity of degree $d$. Let $K$ be a subfield of $D$ as in @lem:plyi-maximal-subfield. By @lem:plyi-split, $\dim_{F_D} D = r^2$, $2r \leq d$, and $D \otimes_{F_D} K \cong M_r(K)$.
+
+*Step 4.* Write $B = D \otimes_{F_D} K$. We view $M_m(D)$ as an $F_D$-algebra, with $c$ acting as $cI$. Let $\Phi : M_m(D) \otimes_{F_D} K \to M_m(B)$ send $a \otimes \kappa$ to the matrix with entries $a_{pq} \otimes \kappa$. This map exists, since $(a, \kappa) \mapsto (a_{pq} \otimes \kappa)_{p,q}$ is $F_D$-bilinear and balanced. As a right $F_D$-module, $M_m(D)$ is the direct sum of the $m^2$ copies of $D$ in its entries. So $\Phi$ is bijective by A6, @prop:tnsm-direct-sums. It is multiplicative on pure tensors:
+$$ \Phi(aa' \otimes \kappa \kappa')_{ps} = \sum_{q} a_{pq} a'_{qs} \otimes \kappa \kappa' = \sum_{q} (a_{pq} \otimes \kappa)(a'_{qs} \otimes \kappa') , $$
+and the right side is the entry $(p, s)$ of $\Phi(a \otimes \kappa) \Phi(a' \otimes \kappa')$. By additivity it is multiplicative everywhere. So $M_m(D) \otimes_{F_D} K \cong M_m(B) \cong M_m(M_r(K))$. Cut a matrix of size $mr$ into $m^2$ blocks of size $r$. The product of two such matrices is computed block by block, so $M_m(M_r(K)) \cong M_{mr}(K)$ as rings. Under all these maps, $1 \otimes \kappa$ goes to $\kappa I$.
+
+By @prop:plyi-linearization, $M_m(D)$ satisfies a multilinear identity $h$ of degree at most $d$. By @prop:plyi-extension, part 2, $M_m(D) \otimes_{F_D} K$ satisfies $h$. Put $n = mr$. The field $K$ contains the image of $k$, so $M_n(K)$ contains the $k$-subalgebra of matrices with entries in this image. It is isomorphic to $M_n(k)$ by a $k$-linear multiplicative bijection. So @cor:plyi-staircase-bound gives $2n \leq d$.
+
+Finally $M_m(D)$ is the direct sum of $m^2$ copies of $D$ as an $F_D$-vector space. So $\dim_F A = m^2 \dim_{F_D} D = m^2 r^2 = n^2$.
+:::
+
+For an identity of degree $d$, the possible pairs $(m, r)$ are those with $2mr \leq d$. @fig:plyi-kaplansky shows them for $d = 12$.
+
+::: figure fig:plyi-kaplansky {fig=a18-plyi-kaplansky width=0.6}
+The pairs $(m, r)$ that @thm:plyi-kaplansky allows for an identity of degree $12$. Then $A \cong M_m(D)$ with $\dim D = r^2$ over the center, and $2mr \leq 12$. The fourteen dots lie on or below the curve $mr = 6$.
+:::
+
+The bound in @thm:plyi-kaplansky is sharp for the standard identity. This is a consequence of the theorem.
+
+::: corollary cor:plyi-kaplansky-standard (A standard identity) {lean="none: Mathlib has no polynomial identities"}
+Let $k$ be a field, and let $A$ be a $k$-algebra that is a left primitive ring and satisfies a polynomial identity. Let $F$ be its center, and $\dim_F A = n^2$. Then $A$ satisfies $s_{2n}$.
+:::
+
+::: proof
+By the proof of @thm:plyi-kaplansky, $A \otimes_F K \cong M_n(K)$ for a field $K$ that contains $F$. Extend $1$ to a basis of $K$ over $F$. By A6, @prop:tnsm-direct-sums, the map $a \mapsto a \otimes 1$ from $A$ to $A \otimes_F K$ is injective. It is a homomorphism of $k$-algebras. The algebra $M_n(K)$ satisfies $s_{2n}$ by @thm:plyi-amitsur-levitzki. So $A$ satisfies $s_{2n}$ by part 4 of @prop:plyi-standard.
+:::
+
+::: example ex:plyi-quaternions-kaplansky (The quaternions again)
+The center of $\mathbb{H}$ is $\mathbb{R}$. Let $z = \alpha + \beta i + \gamma j + \delta k$. Then $iz - zi = 2\gamma k - 2\delta j$, so $z$ commutes with $i$ only if $\gamma = \delta = 0$. In the same way, $z$ commutes with $j$ only if $\beta = \delta = 0$. By @ex:plyi-quaternions, $\mathbb{H}$ satisfies $s_4$. It is a division ring, so it is left primitive: $\mathbb{H}$ is a faithful simple module over itself. So @thm:plyi-kaplansky applies with $d = 4$ and $m = 1$. It gives $\dim_{\mathbb{R}} \mathbb{H} = r^2$ with $2r \leq 4$. Here $r \neq 1$, since $\mathbb{H}$ is not commutative, so $r = 2$. This agrees with $\dim_{\mathbb{R}} \mathbb{H} = 4$.
+
+The subfield $K = \mathbb{R} + \mathbb{R} i \cong \mathbb{C}$ is maximal. Its centralizer is $K$, by the computation with $i$ above. @lem:plyi-split gives $\mathbb{H} \otimes_{\mathbb{R}} \mathbb{C} \cong M_2(\mathbb{C})$, and $\mathbb{H}$ is a right vector space of dimension $2$ over $\mathbb{C}$, with the basis $1, j$.
+:::
+
+::: check chk:plyi-kaplansky
+
+1. View $A = M_3(\mathbb{C})$ as an $\mathbb{R}$-algebra. Find $m$, $D$, $F$, $r$ and $n$ in @thm:plyi-kaplansky.
+2. A division ring $D$ satisfies $s_4$ but not $s_2$. What is its dimension over its center?
+3. Let $V$ be a vector space over $k$ of infinite dimension. Why does $\operatorname{End}_k(V)$ satisfy no polynomial identity?
+:::

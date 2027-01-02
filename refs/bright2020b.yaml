@@ -1,0 +1,13 @@
+key: bright2020b
+type: article
+authors: [Curtis Bright, Kevin Cheung, Brett Stevens, Dominique Roy, Ilias Kotsireas, Vijay Ganesh]
+title: A nonexistence certificate for projective planes of order ten with weight 15 codewords
+journal: Applicable Algebra in Engineering, Communication and Computing
+volume: 31
+number: 3-4
+year: 2020
+pages: 195-213
+doi: 10.1007/s00200-020-00426-y
+url: https://arxiv.org/abs/1911.04032
+open: true
+note: "Checks again, with certificates, that the code of a projective plane of order 10 has no word of weight 15, and tells the history of the search: the cases of weights 15, 12, 16 and 19, and the computers that did them."

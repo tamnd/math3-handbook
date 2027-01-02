@@ -1,0 +1,5 @@
+# The labels of figs/C13/c13-mhgs-kernel.py in Vietnamese.
+'$\text{dashed: } q(1, y)$': '$\text{nét đứt: } q(1, y)$'
+'$\text{solid: } \alpha(1, y) \, q(1, y)$': '$\text{nét liền: } \alpha(1, y) \, q(1, y)$'
+alt:
+  c13-mhgs-kernel: "Một đường hình chuông nét đứt có tâm tại 1 và chiều cao 0.40, trên một trục từ trừ 3 đến 4. Một đường nét liền nằm trùng với đường nét đứt giữa trừ 1 và 1, và nằm dưới nó ở những chỗ khác; bên phải của 1, nó giảm nhanh, còn khoảng 0.19 tại 1.5. Một thanh thẳng đứng tại 1 cao tới 0.29 và kết thúc bằng một chấm; đó là xác suất loại bỏ."

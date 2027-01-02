@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-stbz-static.py in Vietnamese.
+alt:
+  c24-stbz-static: "Hai mặt phẳng pha với x theo chiều ngang và x' theo chiều đứng. Trái, cho luật điều khiển g(x) = -x: ba đường tròn quanh gốc tọa độ, bán kính 0.3, 1.5 và 2, đi theo chiều kim đồng hồ. Phải, cho g(x) = -x^3: ba đường cong kín quanh gốc tọa độ, phẳng ở đỉnh và ở đáy, qua các điểm (0, 0.3), (0, 1.5) và (0, 2), cũng đi theo chiều kim đồng hồ. Gốc tọa độ là một chấm rỗng. Không đường cong nào đi tới gốc tọa độ."

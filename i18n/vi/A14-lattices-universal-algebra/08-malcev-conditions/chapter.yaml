@@ -1,0 +1,9 @@
+title: "Điều kiện Mal'cev và các đa tạp có tương đẳng giao hoán"
+budget: 24
+concepts: [congruence-permutable-variety, malcev-term, malcev-theorem, n-permutable-variety, malcev-condition, congruence-modular-variety, day-terms]
+figures: [a14-mlc-opening, a14-mlc-product, a14-mlc-malcev-proof, a14-mlc-quasigroup, a14-mlc-n-permutable, a14-mlc-shifting, a14-mlc-conditions]
+sources: [burrissankappanavar1981, freesemckenzie1987, kearneskiss2013, day1969, lipparini2022, lipparini2024, malcev1954, hagemannmitschke1973, mitschke1971, gumm1983, herrmann1979, garciataylor1984, mathlib2026]
+source: content/A14-lattices-universal-algebra/08-malcev-conditions/chapter.yaml
+source_hash: "ac0cf8f3"
+translator: agent
+reviewed_by: ""

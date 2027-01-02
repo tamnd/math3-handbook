@@ -1,0 +1,3 @@
+# The alt text of figs/A14/a14-jns-interpolation.py in Vietnamese.
+alt:
+  a14-jns-interpolation: "Một bảng có ba hàng, cho các điểm a1, a2 và a3, và năm cột: các giá trị của các hạng thức z, x và x v y, kết quả bỏ phiếu đa số m, và f. Trong mỗi cột hạng thức, hai giá trị trùng với f được tô màu và giá trị thứ ba màu xám. Cột bỏ phiếu bằng cột f: 1, 1, 0."

@@ -1,0 +1,11 @@
+key: claude2026isp
+type: preprint
+authors: [Claude]
+last_names: [Claude]
+title: A counterexample to the invariant subspace problem on l^2
+publisher: Anthropic
+year: 2026
+url: https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces
+accessed: 2027-01-01
+open: true
+note: Preprint of December 2026 (Hexagon 2612.00240) by the AI system Claude of Anthropic. Builds a contraction on the complex space l^2 whose only closed invariant subspaces are zero and the whole space. The repository holds the paper and a formal proof in Lean 4. Not refereed when this chapter was written.
