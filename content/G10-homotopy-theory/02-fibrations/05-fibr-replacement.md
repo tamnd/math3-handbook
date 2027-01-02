@@ -19,6 +19,8 @@ Let $\iota \colon A \to E_f$ be $\iota(a) = (a, c_{f(a)})$, where $c_b$ is the c
 $$ P X = \{ \gamma \in X^I : \gamma(0) = x_0 \} $$
 of paths that start at $x_0$, with the end point map $p(\gamma) = \gamma(1)$. The fibre of $p \colon P X \to X$ over $x_0$ is the loop space $\Omega X$ of @def:hhgp-loop-space.
 
+@fig:fibr-path-space shows a point of $E_f$.
+
 ::: figure fig:fibr-path-space {fig=g10-fibr-path-space width=0.9}
 A point of $E_f$. On the left, the space $A$ with a point $a$. On the right, the space $B$ with the point $f(a)$ and a path $\gamma$ that starts there. The pair $(a, \gamma)$ is a point of $E_f$, and $p$ sends it to the end $\gamma(1)$. A lift of a homotopy in $B$ extends the path $\gamma$ by the track of the homotopy, drawn dashed.
 :::

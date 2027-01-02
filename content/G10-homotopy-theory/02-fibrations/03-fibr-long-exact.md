@@ -18,6 +18,8 @@ Let $n \ge 1$, let $f \colon I^n \to B$ be a map, and let $L \colon J^{n-1} \to 
 Let $G(s', t) = f(s', 1 - t)$ on $I^{n-1} \times I$. The reflection $(s', s_n) \mapsto (s', 1 - s_n)$ maps $J^{n-1}$ onto $I^{n-1} \times 0 \cup \partial I^{n-1} \times I$. So $(s', t) \mapsto L(s', 1 - t)$ is a lift of $G$ on that set. The pair $(I^{n-1}, \partial I^{n-1})$ is a CW pair, with $\partial I^0 = \emptyset$. By @prop:fibr-cw-lifting the lift extends to a lift $\tilde{G}$ of $G$ on $I^{n-1} \times I$. Put $\tilde{f}(s', s_n) = \tilde{G}(s', 1 - s_n)$.
 :::
 
+@fig:fibr-relative shows this construction for $n = 2$.
+
 ::: figure fig:fibr-relative {fig=g10-fibr-relative width=0.9}
 The lift of @lem:fibr-lift-j for $n = 2$. On the left, the square $I^2$ with $J^1$ drawn thick: the two sides and the top. Its image under $f$ lies in $B$. On the right, the lift $\tilde{f}$ in $E$. It is given on $J^1$, and it is built downward, in the direction of decreasing $s_2$, until it reaches the free face $s_2 = 0$.
 :::

@@ -102,6 +102,8 @@ $$ \psi_j(u, (w_1, \dots, w_{k-1})) = (s_j(u) w_1, \dots, s_j(u) w_{k-1}, u) . $
 The vectors $s_j(u) w_i$ are orthonormal and orthogonal to $s_j(u) e_n = u$, so $\psi_j$ maps $U_j \times V_{k-1}(\mathbb{R}^{n-1})$ into $p^{-1}(U_j)$. Its inverse is $(v_1, \dots, v_k) \mapsto (v_k, (s_j(v_k)^{-1} v_1, \dots, s_j(v_k)^{-1} v_{k-1}))$. Both maps are continuous.
 :::
 
+@fig:fibr-stiefel shows the bundle of part 2 for $n = 3$ and $k = 2$.
+
 ::: figure fig:fibr-stiefel {fig=g10-fibr-stiefel width=0.85}
 The bundle $V_2(\mathbb{R}^3) \to S^2$. A point of $V_2(\mathbb{R}^3)$ is an orthonormal pair $(v_1, v_2)$. The map $p$ sends it to the point $v_2$ of the sphere, and $v_1$ is a unit tangent vector of the sphere at $v_2$. The fibre over $v_2$ is the circle of all unit tangent vectors there, drawn at three points of the sphere.
 :::
