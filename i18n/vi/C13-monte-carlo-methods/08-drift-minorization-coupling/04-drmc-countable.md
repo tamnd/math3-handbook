@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Một xích tuần hoàn
 
-Cho $E = \{0, 1\}$, $P(0, 1) = P(1, 0) = 1$ và $V(x) = 1 + x$. Khi đó $PV(0) = 2$ và $PV(1) = 1$, nên @eq:drmc-drift đúng với $\gamma = 1/2$ và $K = 3/2$. Ngoài ra $PV \le \frac12 V + \frac32 \mathbf{1}_{\{0\}}$, một độ trôi về tập $\{0\}$, và tập này là $(1, 1, \delta_1)$-nhỏ. Xích là tối giản, và phân phối bất biến của nó gán khối lượng $1/2$ cho mỗi điểm. Nhưng $P^n(0, \cdot)$ bằng $\delta_0$ với $n$ chẵn và bằng $\delta_1$ với $n$ lẻ, nên $d_{TV}(P^n(0, \cdot), \pi) = 1/2$ với mọi $n$. Ở đây $2K/(1 - \gamma) = 6$, và với $R > 6$ tập mức $\{V \le R\}$ là toàn bộ $E$, mà $E$ không phải là tập nhỏ (@exr:drmc-periodic). Xích này tuần hoàn, và tính tuần hoàn chính là điều mà một điều kiện chặn dưới trên tập mức loại trừ.
+Cho $E = \{0, 1\}$, $P(0, 1) = P(1, 0) = 1$ và $V(x) = 1 + x$. Khi đó $PV(0) = 2$ và $PV(1) = 1$, nên @eq:drmc-drift đúng với $\gamma = 1/2$ và $K = 3/2$. Ngoài ra $PV \le \frac12 V + \frac32 \mathbf{1}_{\{0\}}$, một độ trôi về tập $\{0\}$, và tập này là $(1, 1, \delta_1)$-nhỏ. Xích là tối giản, và phân phối bất biến của nó gán khối lượng $1/2$ cho mỗi điểm. Nhưng $P^n(0, \cdot)$ bằng $\delta_0$ với $n$ chẵn và bằng $\delta_1$ với $n$ lẻ, nên $d_{TV}(P^n(0, \cdot), \pi) = 1/2$ với mọi $n$. Ở đây $2K/(1 - \gamma) = 6$, và với $R > 6$ tập mức $\{V \le R\}$ là toàn bộ $E$, và đó không phải là một tập nhỏ (@exr:drmc-periodic). Xích này tuần hoàn, và tính tuần hoàn chính là điều mà một điều kiện chặn dưới trên tập mức loại trừ.
 
 Trên một tập đếm được, tính không tuần hoàn cho một điều kiện chặn dưới như vậy, với một lũy thừa $P^m$ nào đó thay cho $P$. Điều này chứng minh định lý của P4 về độ trôi hình học (@prop:drift-geometric), định lý mà P4 chỉ phát biểu không chứng minh.
 
@@ -31,7 +31,7 @@ $$ \sum_{y \in S} |P^n(x, y) - \pi(y)| \, V(y) \le C \, V(x) \, r^n , \qquad r =
 
 *Hằng số $b$.* Nếu $b = 0$, thì $P^n V \le \lambda^n V \to 0$, mâu thuẫn với $P^n V \ge 1$. Vậy $b > 0$.
 
-*Bước 1.* Cố định $y_0 \in S$, và cho $A = \{n \ge 1 : P^n(y_0, y_0) > 0\}$. Vì $P^{n + n'}(y_0, y_0) \ge P^n(y_0, y_0) P^{n'}(y_0, y_0)$, tập $A$ đóng với phép cộng, và ước chung lớn nhất của nó là chu kỳ tuần hoàn của $y_0$, tức là $1$. Theo @lem:markov-aperiodic-power, có $N_0$ với $n \in A$ với mọi $n \ge N_0$. Theo tính tối giản, mỗi $z \in F$ có một $k_z \ge 0$ với $P^{k_z}(z, y_0) > 0$. Cho $N = N_0 + \max_{z \in F} k_z$, một số hữu hạn vì $F$ hữu hạn. Với $z \in F$ và $n \ge N$,
+*Bước 1.* Cố định $y_0 \in S$, và cho $A = \{n \ge 1 : P^n(y_0, y_0) > 0\}$. Vì $P^{n + n'}(y_0, y_0) \ge P^n(y_0, y_0) P^{n'}(y_0, y_0)$, tập $A$ đóng với phép cộng, và ước chung lớn nhất của nó là chu kỳ tuần hoàn của $y_0$, tức là $1$. Theo @lem:markov-aperiodic-power, có $N_0$ sao cho $n \in A$ với mọi $n \ge N_0$. Theo tính tối giản, mỗi $z \in F$ có một $k_z \ge 0$ với $P^{k_z}(z, y_0) > 0$. Cho $N = N_0 + \max_{z \in F} k_z$, một số hữu hạn vì $F$ hữu hạn. Với $z \in F$ và $n \ge N$,
 $$ P^n(z, y_0) \ge P^{k_z}(z, y_0) \, P^{n - k_z}(y_0, y_0) > 0 , $$
 vì $n - k_z \ge N_0$.
 

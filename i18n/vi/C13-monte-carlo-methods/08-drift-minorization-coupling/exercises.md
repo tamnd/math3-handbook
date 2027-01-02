@@ -55,7 +55,7 @@ Chỉ ra rằng $\Gamma = -2\sum_{k \ge 1} k\rho^k = -2\rho/(1 - \rho)^2$ cho AR
 :::
 
 ::: exercise exr:drmc-independence-no-gap {level=3}
-Cho $\pi(x) = e^{-x}$ và $q(x) = 2e^{-2x}$ trên $(0, \infty)$, và cho $P$ là bộ lấy mẫu độc lập. Khe phổ của một $P$ $\pi$-khả nghịch là cận dưới đúng của $\mathcal{E}(\varphi) / \operatorname{Var}_\pi \varphi$ trên các $\varphi \in L^2(\pi)$ khác hằng, với $\mathcal{E}(\varphi) = \frac12 \iint (\varphi(x) - \varphi(y))^2 \, \pi(dx) P(x, dy)$. (a) Chỉ ra rằng xác suất của một bước di chuyển từ $x$ không vượt quá $1/w(x)$. (b) Đặt $A_t = \{w > t\}$. Chỉ ra rằng $\mathcal{E}(\mathbf{1}_{A_t}) \le \pi(A_t)/t$. (c) Suy ra rằng khe phổ bằng $0$.
+Cho $\pi(x) = e^{-x}$ và $q(x) = 2e^{-2x}$ trên $(0, \infty)$, và cho $P$ là bộ lấy mẫu độc lập. Khe phổ của một hạch $P$ khả nghịch đối với $\pi$ là cận dưới đúng của $\mathcal{E}(\varphi) / \operatorname{Var}_\pi \varphi$ trên các $\varphi \in L^2(\pi)$ khác hằng, với $\mathcal{E}(\varphi) = \frac12 \iint (\varphi(x) - \varphi(y))^2 \, \pi(dx) P(x, dy)$. (a) Chỉ ra rằng xác suất của một bước di chuyển từ $x$ không vượt quá $1/w(x)$. (b) Đặt $A_t = \{w > t\}$. Chỉ ra rằng $\mathcal{E}(\mathbf{1}_{A_t}) \le \pi(A_t)/t$. (c) Suy ra rằng khe phổ bằng $0$.
 :::
 
 ::: exercise exr:drmc-harris-ar1 {level=3}
