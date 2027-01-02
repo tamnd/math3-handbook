@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A17-matrix-analysis/07-psd-matrices/solutions.md
-source_hash: "fe6a64fc"
+source_hash: "d40caa88"
 translator: agent
 reviewed_by: ""
 ---

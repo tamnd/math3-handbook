@@ -1,7 +1,7 @@
 key: moslehiannajafi2012
 type: article
 authors: [Mohammad Sal Moslehian, Hamed Najafi]
-title: "An extension of the Löwner–Heinz inequality"
+title: "An extension of the Löwner-Heinz inequality"
 journal: Linear Algebra and its Applications
 volume: 437
 number: 9
@@ -10,4 +10,4 @@ pages: 2359-2365
 doi: 10.1016/j.laa.2012.05.027
 arxiv: "1207.2864"
 open: true
-note: We opened the arXiv version, which is free. Section 1 gives the history of the Löwner–Heinz inequality, with the papers of Löwner, Heinz and Pedersen.
+note: We opened the arXiv version, which is free. Section 1 gives the history of the Löwner-Heinz inequality, with the papers of Löwner, Heinz and Pedersen.
