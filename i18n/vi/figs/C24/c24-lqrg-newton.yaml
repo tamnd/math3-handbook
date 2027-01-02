@@ -1,5 +1,5 @@
 # The labels of figs/C24/c24-lqrg-newton.py in Vietnamese.
 alt:
-  c24-lqrg-newton: "Sai số của phép lặp Kleinman theo bước i từ 0 tới 6, với thang lôgarit từ 10^-13 tới 10^2. Các chấm của cây chổi bắt đầu tại 22.5 và giảm xuống 3.4, 0.12, 1.4 nhân 10^-4 và 2 nhân 10^-10, rồi nằm gần 1.5 nhân 10^-12. Các vòng tròn của ví dụ một trạng thái giảm từ 0.5 xuống 0.05, 6.1 nhân 10^-4 và 9.3 nhân 10^-8. Mỗi lần giảm sâu khoảng gấp đôi lần giảm trước đó."
+  c24-lqrg-newton: "Sai số của phép lặp Kleinman theo bước i từ 0 tới 6, với thang lôgarit từ 10^-13 tới 10^2. Các chấm của cây chổi bắt đầu tại 22.5 và giảm xuống 3.4, 0.12, 1.4 nhân 10^-4 và 2 nhân 10^-10, rồi nằm gần 1.5 nhân 10^-12. Các vòng tròn của ví dụ một biến trạng thái giảm từ 0.5 xuống 0.05, 6.1 nhân 10^-4 và 9.3 nhân 10^-8. Mỗi lần giảm sâu khoảng gấp đôi lần giảm trước đó."
 'broom': 'cây chổi'
-'one state': 'một trạng thái'
+'one state': 'một biến trạng thái'

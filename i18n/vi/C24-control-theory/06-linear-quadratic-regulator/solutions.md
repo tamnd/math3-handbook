@@ -77,7 +77,7 @@ Theo $\tau = T - t$, phương trình trở thành $dp/d\tau = 3 + 2p - p^2 = (3 
 :::
 
 ::: solution exr:lqrg-fibonacci
-$\mathcal{F}(p) = 1 + p - p^2/(1 + p) = (1 + 2p)/(1 + p)$. Các lần lặp từ $0$ là $1$, $3/2$, $8/5$ và $21/13$, là thương của các số Fibonacci. Vì $Q = 1 > 0$ và $K_0 = -1$ cho vòng kín $0$, @thm:lqrg-discrete áp dụng được. Điểm bất động là nghiệm của $p^2 - p - 1 = 0$, nên $p = \varphi = (1 + \sqrt5)/2$. Độ lợi là $-\varphi/(1 + \varphi) = -1/\varphi$, vì $1 + \varphi = \varphi^2$. Vòng kín là $x_{k+1} = (1 - 1/\varphi) x_k = \varphi^{-2} x_k \approx 0.382 \, x_k$.
+$\mathcal{F}(p) = 1 + p - p^2/(1 + p) = (1 + 2p)/(1 + p)$. Các phần tử lặp từ $0$ là $1$, $3/2$, $8/5$ và $21/13$, là thương của các số Fibonacci. Vì $Q = 1 > 0$ và $K_0 = -1$ cho vòng kín $0$, @thm:lqrg-discrete áp dụng được. Điểm bất động là nghiệm của $p^2 - p - 1 = 0$, nên $p = \varphi = (1 + \sqrt5)/2$. Độ lợi là $-\varphi/(1 + \varphi) = -1/\varphi$, vì $1 + \varphi = \varphi^2$. Vòng kín là $x_{k+1} = (1 - 1/\varphi) x_k = \varphi^{-2} x_k \approx 0.382 \, x_k$.
 :::
 
 ::: solution exr:lqrg-monotone
@@ -89,7 +89,7 @@ $$ V' = -(\Psi')^{\mathsf T} Q \Psi - \Psi^{\mathsf T} Q \Psi' = F^{\mathsf T} \
 
 và $V(T) = -Q$. Vậy $V$ và $W$ là nghiệm của cùng một phương trình tuyến tính với cùng giá trị tại $T$, và $V = W$ vì một phương trình tuyến tính chỉ có một nghiệm với một giá trị đã cho. Do đó $P'(t) = -\Psi(t)^{\mathsf T} Q \Psi(t) \preceq 0$. Với mỗi $v$, hàm $t \mapsto v^{\mathsf T} P(t) v$ có đạo hàm $-(\Psi(t) v)^{\mathsf T} Q \, \Psi(t) v \le 0$, nên nó không tăng. Vậy $P(t) \succeq P(t')$ với $t \le t'$.
 
-Nếu $x' = F x$ thì $(\Psi x)' = -\Psi F x + \Psi F x = 0$, nên $\Psi(t) x(t) = \Psi(T) x(T) = x(T)$. Chuyển động tối ưu là nghiệm của $x' = F x$, nên dọc theo nó $x(t)^{\mathsf T} P'(t) x(t) = -x(T)^{\mathsf T} Q x(T)$. Điều này cho nhiều hơn tính đơn điệu trong chứng minh của @thm:lqrg-infinite: nó cho chính $P'$. Một chương trình xác nhận công thức này tới $10^{-13}$ cho bộ tích phân kép và cho một đối tượng điều khiển ngẫu nhiên có ba trạng thái. Với các thừa số theo thứ tự ngược lại, $-\Psi Q \Psi^{\mathsf T}$, công thức không còn đúng.
+Nếu $x' = F x$ thì $(\Psi x)' = -\Psi F x + \Psi F x = 0$, nên $\Psi(t) x(t) = \Psi(T) x(T) = x(T)$. Chuyển động tối ưu là nghiệm của $x' = F x$, nên dọc theo nó $x(t)^{\mathsf T} P'(t) x(t) = -x(T)^{\mathsf T} Q x(T)$. Điều này cho nhiều hơn tính đơn điệu trong chứng minh của @thm:lqrg-infinite: nó cho chính $P'$. Một chương trình xác nhận công thức này tới $10^{-13}$ cho bộ tích phân kép và cho một đối tượng điều khiển ngẫu nhiên có ba biến trạng thái. Với các thừa số theo thứ tự ngược lại, $-\Psi Q \Psi^{\mathsf T}$, công thức không còn đúng.
 :::
 
 ::: solution exr:lqrg-jordan
@@ -114,7 +114,7 @@ Cho $P$ có các phần tử $p_{11}$, $p_{12}$, $p_{22}$. Phần tử $(1, 2)$ 
 
 ::: solution exr:lqrg-compute
 1. Trên máy thử của chúng tôi, các sai số với $i = 0, \dots, 5$ là $22.50$, $3.362$, $0.1165$, $1.398 \cdot 10^{-4}$, khoảng $2 \cdot 10^{-10}$, và sau đó là một mức nằm giữa $10^{-12}$ và $10^{-10}$. Hai số cuối phụ thuộc vào chương trình giải phương trình Lyapunov và vào cách ta tính $P$. Trên máy thử của chúng tôi, hai chương trình giải cho $1.9 \cdot 10^{-10}$ và $1.7 \cdot 10^{-10}$ với $i = 4$. Số chữ số đúng tăng gấp đôi cho tới khi sai số làm tròn của chương trình giải lấn át.
-2. Các độ dài bước $0.001, \dots, 0.065$ hội tụ. Độ dài bước $0.066$ rời khỏi $\mathcal{S}$ ở lần lặp thứ ba, $k_3 \approx -0.4395$. Với $\eta = 0.065$, chi phí tăng ở bước thứ hai, từ $1.956$ lên $3.382$ trên $C^*$, trước khi hội tụ. Ở đây $C''(k^*) = 12.261$, và với $\eta = 0.05$ ta có $1/(1 - \eta C''(k^*))^2 = 6.679$. Các tỉ số $(C(k_j) - C^*) / (C(k_{j+1}) - C^*)$ trong @ex:lqrg-descent-scalar với $j = 8, 9, 10$ là $6.681$, $6.680$ và $6.679$.
+2. Với các độ dài bước $0.001, \dots, 0.065$, dãy hội tụ. Với độ dài bước $0.066$, dãy rời khỏi $\mathcal{S}$ ở lần lặp thứ ba, $k_3 \approx -0.4395$. Với $\eta = 0.065$, chi phí tăng ở bước thứ hai, từ $1.956$ lên $3.382$ trên $C^*$, trước khi hội tụ. Ở đây $C''(k^*) = 12.261$, và với $\eta = 0.05$ ta có $1/(1 - \eta C''(k^*))^2 = 6.679$. Các tỉ số $(C(k_j) - C^*) / (C(k_{j+1}) - C^*)$ trong @ex:lqrg-descent-scalar với $j = 8, 9, 10$ là $6.681$, $6.680$ và $6.679$.
 :::
 
 ::: solution exr:lqrg-one-step
@@ -138,7 +138,7 @@ $z' = -\frac{\delta}{2} z + e^{-\delta t/2} (A x + B u) = (A - \frac{\delta}{2} 
 ::: solution exr:lqrg-convex-gains
 Theo @thm:stbz-ackermann, mỗi đa thức monic thực $p$ bậc $n$ là $\det(sI - A - bK)$ với đúng một $K$, cụ thể là $K = -e_n^{\mathsf T} \mathcal{C}(A, b)^{-1} p(A)$. Độ lợi $K$ này là một hàm afin của $n$ hệ số của $p$. Mỗi $K$ đến từ đa thức riêng của nó, nên ánh xạ afin này từ $\mathbb{R}^n$ vào $\mathbb{R}^{1 \times n}$ là một song ánh. Ánh xạ ngược của nó cũng afin. Vậy các hệ số của $\det(sI - A - bK)$ là các hàm afin của $K$, và mỗi đa thức monic thực đạt được với đúng một $K$.
 
-1. Một đa thức bậc hai monic $s^2 + c_1 s + c_0$ là đa thức Hurwitz khi và chỉ khi $c_1 > 0$ và $c_0 > 0$: các nghiệm có tổng $-c_1$ và tích $c_0$. Tập này lồi, và tạo ảnh của nó qua một ánh xạ afin cũng lồi.
+1. Một đa thức bậc hai monic $s^2 + c_1 s + c_0$ là đa thức Hurwitz khi và chỉ khi $c_1 > 0$ và $c_0 > 0$: các nghiệm có tổng $-c_1$ và tích $c_0$. Tập này lồi, và nghịch ảnh của nó qua một ánh xạ afin cũng lồi.
 2. Bước Routh @thm:fbck-routh cho $s^3 + c_2 s^2 + c_1 s + c_0$ với $c_2 > 0$ đa thức bậc hai $c_2 s^2 + (c_1 - c_0/c_2) s + c_0$. Vậy đa thức bậc ba là đa thức Hurwitz khi và chỉ khi $c_2 > 0$, $c_0 > 0$ và $c_2 c_1 > c_0$. Hai đa thức bậc ba đã cho thỏa điều kiện này, vì $1 > 0.99$ và $9 > 8.9$. Trung bình của chúng $s^3 + 2 s^2 + 2 s + 4.945$ không thỏa, vì $4 < 4.945$. Trung bình của hai độ lợi cho đa thức trung bình, nên nó không làm ổn định.
 :::
 

@@ -29,7 +29,7 @@ Let $Q \succeq 0$, $R \succ 0$, and let $A + B K_0$ be Hurwitz. Let $P$ be the m
 The plan of the proof has four points.
 
 - With @eq:lqrg-any-gain, the new gain satisfies a Lyapunov equation with the old matrix $P_i$ and a right side that is negative semidefinite, so it stabilizes.
-- The difference $P_i - P_{i+1}$ solves a Lyapunov equation with a positive semidefinite right side, so the sequence decreases; each $P_i$ is a price, so it stays above $P$.
+- The difference $P_i - P_{i+1}$ solves a Lyapunov equation with a negative semidefinite right side, so the sequence decreases; each $P_i$ is a price, so it stays above $P$.
 - The limit of the defining equations is @eq:lqrg-are.
 - The error $\Delta_i = P_i - P$ solves a Lyapunov equation whose right side is quadratic in $\Delta_{i-1}$.
 

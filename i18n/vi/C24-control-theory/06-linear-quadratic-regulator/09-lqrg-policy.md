@@ -6,11 +6,11 @@ translator: agent
 reviewed_by: ""
 ---
 
-Giả sử bạn không biết $A$ và $B$, nhưng bạn có thể chạy hệ với một độ lợi $K$ và đo chi phí. Bạn có thể cải thiện $K$ bằng các bước xuống dốc, như trong phương pháp hạ gradient, mà không giải phương trình Riccati nào không? Chi phí không phải là một hàm lồi của $K$, và tập các độ lợi làm ổn định không lồi. Dù vậy, phương pháp hạ gradient vẫn tìm được độ lợi tối ưu. Một phương pháp cải thiện độ lợi dọc theo gradient của chi phí của nó là một **phương pháp gradient chính sách**. Mục này chứng minh rằng phương pháp đó hiệu quả trong thời gian rời rạc, như Fazel, Ge, Kakade và Mesbahi đã làm năm 2018.
+Giả sử bạn không biết $A$ và $B$, nhưng bạn có thể chạy hệ với một độ lợi $K$ và đo chi phí. Bạn có thể cải thiện $K$ bằng các bước xuống dốc, như trong phương pháp hạ gradient, mà không giải phương trình Riccati nào không? Chi phí không phải là một hàm lồi của $K$, và tập các độ lợi làm ổn định không lồi. Dù vậy, phương pháp hạ gradient vẫn tìm được độ lợi tối ưu. Một phương pháp cải thiện độ lợi dọc theo gradient của chi phí của nó là một **phương pháp gradient chính sách**. Mục này chứng minh rằng phương pháp đó hội tụ trong thời gian rời rạc, như Fazel, Ge, Kakade và Mesbahi đã làm năm 2018.
 
 ## Chi phí của một độ lợi
 
-Cho $A$, $B$ như trong @sec:lqrg-discrete, với $Q \succ 0$ và $R \succ 0$. Điểm xuất phát $x_0$ là ngẫu nhiên với $\mathbb{E}[x_0 x_0^{\mathsf T}] = \Sigma_0 \succ 0$. Với một độ lợi $K$, đặt $A_K = A + BK$, để $x_k = A_K^k x_0$ và $u_k = K x_k$. Chi phí kỳ vọng là
+Cho $A$, $B$ như trong @sec:lqrg-discrete, với $Q \succ 0$ và $R \succ 0$. Điểm xuất phát $x_0$ là ngẫu nhiên với $\mathbb{E}[x_0 x_0^{\mathsf T}] = \Sigma_0 \succ 0$. Với một độ lợi $K$, đặt $A_K = A + BK$, khi đó $x_k = A_K^k x_0$ và $u_k = K x_k$. Chi phí kỳ vọng là
 $$ C(K) = \mathbb{E} \sum_{k=0}^\infty \bigl( x_k^{\mathsf T} Q x_k + u_k^{\mathsf T} R u_k \bigr) = \sum_{k=0}^\infty \operatorname{tr} \bigl( (Q + K^{\mathsf T} R K) A_K^k \Sigma_0 (A_K^{\mathsf T})^k \bigr) \in [0, \infty] . $$ {#eq:lqrg-policy-cost}
 Đẳng thức thứ hai cũng đúng khi chi phí bằng $+\infty$: các số hạng của tổng lớn hơn hoặc bằng $0$, nên theo định lý hội tụ đơn điệu ta có thể đổi chỗ kỳ vọng và tổng. Cho $\mathcal{S}$ là tập các độ lợi $K$ mà mọi trị riêng của $A_K$ nằm trong hình tròn đơn vị mở. Ta giả thiết $\mathcal{S}$ khác rỗng. Với $K \in \mathcal{S}$, @lem:lqrg-stein cho hai ma trận
 $$ P_K = \sum_{k=0}^\infty (A_K^{\mathsf T})^k (Q + K^{\mathsf T} R K) A_K^k , \qquad \Sigma_K = \sum_{k=0}^\infty A_K^k \Sigma_0 (A_K^{\mathsf T})^k , $$
@@ -31,7 +31,7 @@ Với $a = 2$, hai độ lợi có chi phí $10$, và với $a = 3$ chúng có c
 :::
 
 ::: figure fig:lqrg-nonconvex {fig=c24-lqrg-nonconvex width=0.6}
-Mặt phẳng các độ lợi $\begin{bmatrix} 0 & s \\ t & 0 \end{bmatrix}$ với $A = 0$, $B = I_2$ và $Q = R = \Sigma_0 = I_2$. Các độ lợi làm ổn định lấp đầy miền $|st| < 1$ nằm giữa bốn nhánh của các hypebol $st = \pm 1$. Các đường cong là các đường mức $C = 3, 5, 10, 20$. Hai chấm tại $(2, 0)$ và $(0, 2)$ là các độ lợi làm ổn định có chi phí $10$; trung điểm $(1, 1)$ của chúng, vòng tròn, nằm trên biên.
+Mặt phẳng các độ lợi $\begin{bmatrix} 0 & s \\ t & 0 \end{bmatrix}$ với $A = 0$, $B = I_2$ và $Q = R = \Sigma_0 = I_2$. Các độ lợi làm ổn định lấp đầy miền $|st| < 1$ nằm giữa bốn nhánh của các hypebol $st = \pm 1$. Các đường cong là các đường mức $C = 3, 5, 10, 20$. Hai chấm tại $(2, 0)$ và $(0, 2)$ là các độ lợi làm ổn định có chi phí $10$; trung điểm $(1, 1)$ của chúng, đánh dấu bằng vòng tròn, nằm trên biên.
 :::
 
 ## Gradient
@@ -96,17 +96,17 @@ vì $\ell \eta \le 1$. Do đó $K_1 \in \mathcal{L}$, và theo @thm:lqrg-gradien
 
 Fazel, Ge, Kakade và Mesbahi đã chứng minh phần 3 với một độ dài bước tường minh, là đa thức theo dữ liệu và theo $C(K_0)$ [@fazel2018]. Họ cũng xét các gradient được ước lượng từ các lần chạy với một điểm xuất phát ngẫu nhiên bị chặn. Khi số lần chạy và độ dài của chúng là đa thức theo dữ liệu và theo $1/\varepsilon$, độ lợi đạt tới một chi phí cách $C^*$ không quá $\varepsilon$ với xác suất cao (Định lý 9 của bản arXiv). Ta phát biểu kết quả này mà không chứng minh. Mohammadi, Zare, Soltanolkotabi và Jovanović đã chứng minh cùng loại kết quả cho thời gian liên tục [@mohammadi2022].
 
-::: example ex:lqrg-descent-scalar (Phương pháp hạ gradient cho một trạng thái)
+::: example ex:lqrg-descent-scalar (Phương pháp hạ gradient cho một biến trạng thái)
 Lấy $a = 2$, $b = 1$ và $q = r = \sigma_0 = 1$, như trong @ex:lqrg-discrete-scalar. Khi đó $\mathcal{S} = (-3, -1)$, và theo @lem:lqrg-stein
 $$ C(k) = \frac{1 + k^2}{1 - (2 + k)^2} , \qquad C^* = 2 + \sqrt5 \text{ tại } k^* = -\frac{1 + \sqrt5}{2} . $$
-Với $m = 2 + k \in (-1, 1)$ ta có $C = -1 + \frac{1}{1 - m} + \frac{5}{1 + m}$, nên ở đây chi phí lồi trên $\mathcal{S}$, và @ex:lqrg-nonconvex dùng hai trạng thái. Ví dụ này cho thấy ảnh hưởng của độ dài bước. Tại điểm xuất phát, $C(-2.5) = 29/3$ và $C'(-2.5) = -19.5556$. Với $\eta = 0.05$ từ $k_0 = -2.5$, các sai số $C(k_j) - C^*$ với $j = 0, 1, \dots, 5$ là $5.431$, $0.06228$, $0.004566$, $5.917 \cdot 10^{-4}$, $8.438 \cdot 10^{-5}$ và $1.241 \cdot 10^{-5}$, và với $j = 11$ sai số là $1.383 \cdot 10^{-10}$. Mỗi bước chia sai số cho khoảng $6.7$. Với $\eta = 0.1$, bước đầu tiên đi tới $k_1 = -0.544$, nằm ngoài $\mathcal{S}$, nơi chi phí là vô hạn. Vậy độ dài bước phải nhỏ, như phần 3 nói. @fig:lqrg-descent cho thấy các sai số.
+Với $m = 2 + k \in (-1, 1)$ ta có $C = -1 + \frac{1}{1 - m} + \frac{5}{1 + m}$, nên ở đây chi phí lồi trên $\mathcal{S}$, và @ex:lqrg-nonconvex dùng hai biến trạng thái. Ví dụ này cho thấy ảnh hưởng của độ dài bước. Tại điểm xuất phát, $C(-2.5) = 29/3$ và $C'(-2.5) = -19.5556$. Với $\eta = 0.05$ từ $k_0 = -2.5$, các sai số $C(k_j) - C^*$ với $j = 0, 1, \dots, 5$ là $5.431$, $0.06228$, $0.004566$, $5.917 \cdot 10^{-4}$, $8.438 \cdot 10^{-5}$ và $1.241 \cdot 10^{-5}$, và với $j = 11$ sai số là $1.383 \cdot 10^{-10}$. Mỗi bước chia sai số cho khoảng $6.7$. Với $\eta = 0.1$, bước đầu tiên đi tới $k_1 = -0.544$, nằm ngoài $\mathcal{S}$, nơi chi phí là vô hạn. Vậy độ dài bước phải nhỏ, như phần 3 nói. @fig:lqrg-descent cho thấy các sai số.
 :::
 
 ::: figure fig:lqrg-descent {fig=c24-lqrg-descent width=0.7}
 Phương pháp hạ gradient cho $x_{k+1} = 2 x_k + u_k$ với $q = r = \sigma_0 = 1$ từ $k_0 = -2.5$. Sai số $C(k_j) - C^*$ theo thang lôgarit với các độ dài bước $\eta = 0.01$, $0.02$ và $0.05$. Sau các bước đầu tiên, mỗi đường là một đường thẳng, như tốc độ tuyến tính của @thm:lqrg-policy dự đoán.
 :::
 
-Gói Go của chương này tính $P_K$ và $\Sigma_K$ bằng hai phương trình Stein, rồi tính gradient $2 E_K \Sigma_K$. Phép thử của gói so sánh gradient với các thương sai phân và lặp lại các số của @ex:lqrg-descent-scalar.
+Gói Go của chương này tính $P_K$ và $\Sigma_K$ bằng hai phương trình Stein, rồi tính gradient $2 E_K \Sigma_K$. Phép thử của gói so sánh gradient với các tỉ sai phân và lặp lại các số của @ex:lqrg-descent-scalar.
 
 ```go file=examples/C24/lqr/lqr.go region=gradient
 // Policy holds the cost C(K) of Section 6.9 and the matrices behind it.

@@ -1,7 +1,7 @@
 ---
 title: Phương trình Riccati là một hệ tuyến tính trá hình
 source: content/C24-control-theory/06-linear-quadratic-regulator/03-lqrg-hamiltonian.md
-source_hash: "21ce4614"
+source_hash: "0bf09510"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ $$ H = \begin{bmatrix} A & -B R^{-1} B^{\mathsf T} \\ -Q & -A^{\mathsf T} \end{b
 Với @eq:lqrg-hamiltonian, $J H$ có các khối $-Q$, $-A^{\mathsf T}$ ở hàng thứ nhất và $-A$, $B R^{-1} B^{\mathsf T}$ ở hàng thứ hai, và nó đối xứng. Tổng quát, một ma trận $\begin{bmatrix} A & G \\ -Q & -A^{\mathsf T} \end{bmatrix}$ là ma trận Hamilton khi và chỉ khi $G$ và $Q$ đối xứng.
 
 ::: proposition prop:lqrg-pairs (Các trị riêng của một ma trận Hamilton) {lean="none: Mathlib chưa có các ma trận Hamilton"}
-Cho $H \in \mathbb{R}^{2n \times 2n}$ là một ma trận Hamilton. Khi đó $H$ đồng dạng với $-H^{\mathsf T}$, và $\det(sI - H) = \det(-sI - H)$ với mọi $s \in \mathbb{C}$. Vậy nếu $\lambda$ là một trị riêng của $H$ thì $-\lambda$, $\bar\lambda$ và $-\bar\lambda$ cũng là trị riêng của $H$, và $\lambda$ và $-\lambda$ có cùng bội đại số.
+Cho $H \in \mathbb{R}^{2n \times 2n}$ là một ma trận Hamilton. Khi đó $H$ đồng dạng với $-H^{\mathsf T}$, và $\det(sI - H) = \det(-sI - H)$ với mọi $s \in \mathbb{C}$. Vậy nếu $\lambda$ là một trị riêng của $H$ thì $-\lambda$, $\bar\lambda$ và $-\bar\lambda$ cũng là trị riêng của $H$, đồng thời $\lambda$ và $-\lambda$ có cùng bội đại số.
 :::
 
 ::: proof
@@ -56,7 +56,7 @@ Hai nghiệm có phần thực âm sẽ trở lại trong @sec:lqrg-subspace v�
 
 ## Khi khối thứ nhất trở nên suy biến
 
-@prop:lqrg-linear dùng @thm:lqrg-finite, nên nó cần $Q \succeq 0$ và $S \succeq 0$. Hệ tuyến tính @eq:lqrg-linear có nghiệm trên $[0, T]$ với mọi dữ liệu, nhưng khối thứ nhất của nó có thể trở nên suy biến. Với $x' = u$, $Q = -1$ và $S = 0$, khối $X(t) = \cos(T - t)$ bằng $0$ tại $T - t = \pi/2$. Điều tương tự xảy ra với $Q = 0$ và một chi phí cuối không xác định dấu: với $x' = u$, $R = 1$ và $S = -1$, hệ là $X' = -Y$, $Y' = 0$, nên $Y = -1$ và $X(t) = 1 - (T - t)$. Khi đó $p = Y / X = -1/(1 - T + t)$ bùng nổ tại $T - t = 1$.
+@prop:lqrg-linear dùng @thm:lqrg-finite, nên nó cần $Q \succeq 0$ và $S \succeq 0$. Hệ tuyến tính @eq:lqrg-linear có nghiệm trên $[0, T]$ với mọi dữ liệu, nhưng khối thứ nhất của nó có thể trở nên suy biến. Với $x' = u$, $Q = -1$ và $S = 0$, khối $X(t) = \cos(T - t)$ bằng $0$ tại $T - t = \pi/2$. Điều tương tự xảy ra với $Q = 0$ và một chi phí cuối âm: với $x' = u$, $R = 1$ và $S = -1$, hệ là $X' = -Y$, $Y' = 0$, nên $Y = -1$ và $X(t) = 1 - (T - t)$. Khi đó $p = Y / X = -1/(1 - T + t)$ bùng nổ tại $T - t = 1$.
 
 ::: check chk:lqrg-hamiltonian
 1. Với $n = 1$ và các hằng số $a$, $b$, $q$, $r$, hãy viết $H$ và tìm các trị riêng của nó.

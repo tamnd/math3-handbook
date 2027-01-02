@@ -52,7 +52,7 @@ Cho $(A, B)$ ổn định hóa được, $Q \succ 0$ và $K$ là độ lợi t�
 Dùng gói Go của chương này.
 
 1. Chạy phương pháp Kleinman cho cây chổi của @ex:lqrg-broom với $\rho = 1$, xuất phát từ các độ lợi của @ex:stbz-cart-gains cho các nghiệm $-1, -1, -2, -2$. In chuẩn Frobenius của $P_i - P$ với $i = 0, \dots, 5$, và kiểm tra rằng số chữ số đúng tăng gấp đôi.
-2. Với @ex:lqrg-descent-scalar, chạy phương pháp hạ gradient từ $k_0 = -2.5$ với các độ dài bước $\eta = 0.001, 0.002, \dots$. Tìm độ dài bước đầu tiên trên lưới này mà với nó một lần lặp rời khỏi $\mathcal{S}$. Với $\eta = 0.05$, so sánh tỉ số của hai sai số gần $k^*$ với $1/(1 - \eta C''(k^*))^2$.
+2. Với @ex:lqrg-descent-scalar, chạy phương pháp hạ gradient từ $k_0 = -2.5$ với các độ dài bước $\eta = 0.001, 0.002, \dots$. Tìm độ dài bước đầu tiên trên lưới này mà với nó một phần tử lặp $k_j$ rời khỏi $\mathcal{S}$. Với $\eta = 0.05$, so sánh tỉ số của hai sai số gần $k^*$ với $1/(1 - \eta C''(k^*))^2$.
 :::
 
 ::: exercise exr:lqrg-one-step {level=2}
@@ -83,11 +83,11 @@ Cho $(A, b)$ điều khiển được với một đầu vào.
 :::
 
 ::: exercise exr:lqrg-lean-square {level=2 lean=true}
-Trong Lean với Mathlib, chứng minh phép đưa về bình phương đủ cho một trạng thái: nếu $r \ne 0$ và $2ap - p^2 b^2 / r + q = 0$ thì $q x^2 + r u^2 + 2 p x (a x + b u) = r (u + b p x / r)^2$ với mọi số thực $x$ và $u$. Đây là đồng nhất thức nằm sau @eq:lqrg-square-are với $n = 1$. Dùng `field_simp`, `ring` và `linear_combination`.
+Trong Lean với Mathlib, chứng minh phép đưa về bình phương đủ cho một biến trạng thái: nếu $r \ne 0$ và $2ap - p^2 b^2 / r + q = 0$ thì $q x^2 + r u^2 + 2 p x (a x + b u) = r (u + b p x / r)^2$ với mọi số thực $x$ và $u$. Đây là đồng nhất thức nằm sau @eq:lqrg-square-are với $n = 1$. Dùng `field_simp`, `ring` và `linear_combination`.
 :::
 
 ## Thảo luận
 
-- Chi phí cân nhắc vị trí với lực chỉ bằng một số $\rho$. Bạn sẽ chọn $\rho$ thế nào cho một chiếc xe thật, và bạn sẽ đo gì trước tiên?
+- Chi phí cân bằng giữa vị trí và lực chỉ bằng một số $\rho$. Bạn sẽ chọn $\rho$ thế nào cho một chiếc xe thật, và bạn sẽ đo gì trước tiên?
 - Luật điều khiển tối ưu cho một thời hạn vô hạn chịu được mọi hệ số nhân độ lợi lớn hơn $\frac12$. Những sai số nào của một hệ thật không thuộc loại này?
 - Phương pháp hạ gradient tìm được độ lợi mà không cần mô hình, nhưng mỗi bước cần các lần chạy của hệ. Khi nào thì tốt hơn nếu ta nhận dạng $A$ và $B$ trước rồi giải phương trình Riccati?

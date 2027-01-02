@@ -52,7 +52,7 @@ The two roots with negative real part will return in @sec:lqrg-subspace as the r
 
 ## When the first block becomes singular
 
-@prop:lqrg-linear uses @thm:lqrg-finite, and so it needs $Q \succeq 0$ and $S \succeq 0$. The linear system @eq:lqrg-linear has a solution on $[0, T]$ for all data, but its first block can become singular. For $x' = u$, $Q = -1$ and $S = 0$ the block $X(t) = \cos(T - t)$ vanishes at $T - t = \pi/2$. The same happens with $Q = 0$ and an indefinite end price: for $x' = u$, $R = 1$ and $S = -1$ the system is $X' = -Y$, $Y' = 0$, so $Y = -1$ and $X(t) = 1 - (T - t)$. Then $p = Y / X = -1/(1 - T + t)$ blows up at $T - t = 1$.
+@prop:lqrg-linear uses @thm:lqrg-finite, and so it needs $Q \succeq 0$ and $S \succeq 0$. The linear system @eq:lqrg-linear has a solution on $[0, T]$ for all data, but its first block can become singular. For $x' = u$, $Q = -1$ and $S = 0$ the block $X(t) = \cos(T - t)$ vanishes at $T - t = \pi/2$. The same happens with $Q = 0$ and a negative end price: for $x' = u$, $R = 1$ and $S = -1$ the system is $X' = -Y$, $Y' = 0$, so $Y = -1$ and $X(t) = 1 - (T - t)$. Then $p = Y / X = -1/(1 - T + t)$ blows up at $T - t = 1$.
 
 ::: check chk:lqrg-hamiltonian
 1. For $n = 1$ and constant $a$, $b$, $q$, $r$, write $H$ and find its eigenvalues.

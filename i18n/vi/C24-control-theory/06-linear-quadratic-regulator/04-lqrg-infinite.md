@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ở phần mở đầu của @sec:lqrg-finite, chi phí tốt nhất cho $x' = u$ trên $[0, T]$ là $(x^0)^2 \tanh T$, với luật điều khiển $u = -\tanh(T - t) \, x$. Khi $T \to \infty$, chi phí tiến tới $(x^0)^2$ và độ lợi tiến tới $-1$. Luật điều khiển $u = -x$ có phải là luật điều khiển tốt nhất cho chi phí $\int_0^\infty (x^2 + u^2) \, dt$ không có thời điểm cuối không? Dọc theo $u = -x$ ta có $x = x^0 e^{-t}$ và chi phí $2 \int_0^\infty (x^0)^2 e^{-2t} \, dt = (x^0)^2$. Mục này chỉ ra rằng giới hạn của các bài toán hữu hạn giải được bài toán không có thời điểm cuối.
+Ở phần mở đầu của @sec:lqrg-finite, chi phí tốt nhất cho $x' = u$ trên $[0, T]$ là $(x^0)^2 \tanh T$, với luật điều khiển $u = -\tanh(T - t) \, x$. Khi $T \to \infty$, chi phí tiến tới $(x^0)^2$ và độ lợi tiến tới $-1$. Luật điều khiển $u = -x$ có phải là luật điều khiển tốt nhất cho chi phí $\int_0^\infty (x^2 + u^2) \, dt$ không có thời điểm cuối không? Dọc theo $u = -x$ ta có $x = x^0 e^{-t}$ và chi phí $2 \int_0^\infty (x^0)^2 e^{-2t} \, dt = (x^0)^2$. Mục này chỉ ra rằng giới hạn của các bài toán hữu hạn cho lời giải của bài toán không có thời điểm cuối.
 
 ## Bài toán và phương trình đại số
 
@@ -59,14 +59,14 @@ Với $u = Kx$, vế phải bằng $0$, nên $\int_0^T (x^{\mathsf T} Q x + u^{\
 
 Bước 8: tính duy nhất. Với các cặp hàm $w = (x, u)$ trên $[0, \infty)$, đặt $q(w) = \int_0^\infty (x^{\mathsf T} Q x + u^{\mathsf T} R u) \, dt \in [0, \infty]$. Cho $u_1$ và $u_2$ đều có chi phí $c = (x^0)^{\mathsf T} P x^0$, với các nghiệm $x_1$ và $x_2$, và đặt $w_i = (x_i, u_i)$. Hàm dưới dấu tích phân là một dạng toàn phương nửa xác định dương của $(x, u)$, nên tại mỗi $t$ đẳng thức hình bình hành đúng, và sau khi lấy tích phân
 $$ q\bigl( \tfrac12 (w_1 + w_2) \bigr) + q\bigl( \tfrac12 (w_1 - w_2) \bigr) = \tfrac12 q(w_1) + \tfrac12 q(w_2) = c . $$
-Cặp $\frac12 (w_1 + w_2)$ là điều khiển $\frac12 (u_1 + u_2)$ cùng với nghiệm của nó từ $x^0$, nên theo bước 6 chi phí của nó lớn hơn hoặc bằng $c$. Do đó $q(\frac12 (w_1 - w_2)) = 0$, nên $\int_0^\infty (u_1 - u_2)^{\mathsf T} R (u_1 - u_2) \, dt = 0$, và $u_1 = u_2$ hầu khắp nơi. Theo bước 7, điều khiển của luật điều khiển là một trong hai điều khiển đó. Điều này chứng minh phần 2.
+Cặp $\frac12 (w_1 + w_2)$ là điều khiển $\frac12 (u_1 + u_2)$ cùng với nghiệm của nó từ $x^0$, nên theo bước 6 chi phí của nó lớn hơn hoặc bằng $c$. Do đó $q(\frac12 (w_1 - w_2)) = 0$, nên $\int_0^\infty (u_1 - u_2)^{\mathsf T} R (u_1 - u_2) \, dt = 0$, và $u_1 = u_2$ hầu khắp nơi. Theo bước 7, điều khiển của luật điều khiển là một điều khiển có chi phí $c$. Điều này chứng minh phần 2.
 
 Bước 9: nghiệm nhỏ nhất. Cho $\tilde P \succeq 0$ là nghiệm của @eq:lqrg-are. Hàm hằng $\tilde P$ là nghiệm của @eq:lqrg-riccati với $S = \tilde P$. Theo @thm:lqrg-finite, $(x^0)^{\mathsf T} \tilde P x^0$ là chi phí nhỏ nhất trên $[0, T]$ với chi phí cuối $x(T)^{\mathsf T} \tilde P x(T)$. Với mỗi điều khiển, chi phí này lớn hơn hoặc bằng chi phí với $S = 0$, và chi phí đó lớn hơn hoặc bằng $(x^0)^{\mathsf T} \Pi(T) x^0$. Vậy $\Pi(T) \preceq \tilde P$ với mọi $T$, và $P \preceq \tilde P$. Điều này chứng minh phần 3.
 :::
 
 Bước 1 cũng cho biết bài toán hữu hạn trông như thế nào khi nhìn từ xa. Với $t$ cố định và $T \to \infty$, $P_T(t) = \Pi(T - t) \to P$. Vậy luật điều khiển tối ưu của một thời hạn hữu hạn dài gần với $u = Kx$ cho tới khi thời điểm cuối đến gần. @fig:lqrg-riccati cho thấy điều này với bộ tích phân kép.
 
-::: example ex:lqrg-scalar-infinite (Một trạng thái)
+::: example ex:lqrg-scalar-infinite (Một biến trạng thái)
 Cho $x' = ax + bu$ với $b \ne 0$, $q > 0$ và $r > 0$. Khi đó @eq:lqrg-are có dạng $2ap - (b^2 / r) p^2 + q = 0$. Tích hai nghiệm của nó là $-qr/b^2 < 0$, nên có đúng một nghiệm dương:
 $$ p = \frac{a r + \sqrt{a^2 r^2 + q r b^2}}{b^2} , \qquad a - \frac{b^2}{r} p = -\sqrt{a^2 + \frac{q b^2}{r}} . $$
 Vòng kín ổn định với mỗi $a$, kể cả với một đối tượng điều khiển không ổn định có $a > 0$. Với $a = b = r = 1$ và $q = 3$ ta có $p = 3$, luật điều khiển $u = -3x$ và vòng kín $x' = -2x$.
@@ -86,7 +86,7 @@ Với $\rho = 1$, đây là luật điều khiển $u = -x - \sqrt2 \, x'$ của
 
 Với $Q \succeq 0$, ta nói $(Q, A)$ phát hiện được hoặc quan sát được nếu cặp với ma trận đầu ra $Q$ có tính chất đó. Vì $Q z = 0$ khi và chỉ khi $Q^{1/2} z = 0$, các cặp $(Q, A)$ và $(Q^{1/2}, A)$ có cùng các chuyển động không quan sát được, nên chúng cùng phát hiện được hoặc cùng quan sát được. Điều tương tự đúng với $(C, A)$ cho mỗi $C$ với $Q = C^{\mathsf T} C$, vì $z^* Q z = |C z|^2$ với $z \in \mathbb{C}^n$.
 
-::: theorem thm:lqrg-detectable (Tính phát hiện được cho tính ổn định) {lean="none: Mathlib chưa có các hệ điều khiển"}
+::: theorem thm:lqrg-detectable (Tính phát hiện được kéo theo tính ổn định) {lean="none: Mathlib chưa có các hệ điều khiển"}
 Cho các giả thiết của @thm:lqrg-infinite được thỏa mãn, cho $P$ và $K$ như ở đó, và cho $(Q, A)$ phát hiện được.
 
 1. Ma trận $A + BK$ là ma trận Hurwitz.

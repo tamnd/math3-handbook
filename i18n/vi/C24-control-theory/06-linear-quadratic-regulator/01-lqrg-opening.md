@@ -14,9 +14,9 @@ với một số cố định $\rho > 0$. Điều khiển nào cho chi phí nh�
 
 ## Chi phí của một luật điều khiển tuyến tính
 
-Với một luật điều khiển $u = Kx$, chi phí là một dạng toàn phương theo điểm xuất phát, và một phương trình Lyapunov cho ta dạng đó. Chương 10 của N4 giải phương trình này khi vế phải xác định dương (@thm:lyap-equation). Ở đây vế phải thường chỉ nửa xác định dương, nên ta chứng minh dạng mà ta cần. Trong toàn bộ chương, $M \succeq 0$ có nghĩa là ma trận đối xứng $M$ là [[positive-semidefinite|nửa xác định dương]], và $M \succ 0$ có nghĩa là nó [[positive-definite|xác định dương]]. Ta viết $M \preceq N$ cho $N - M \succeq 0$.
+Với một luật điều khiển $u = Kx$, chi phí là một dạng toàn phương theo điểm xuất phát, và một phương trình Lyapunov cho ta dạng đó. Chương 10 của N4 giải phương trình này khi vế phải xác định dương (@thm:lyap-equation). Ở đây vế phải thường chỉ nửa xác định dương, nên ta chứng minh phiên bản mà ta cần. Trong toàn bộ chương, $M \succeq 0$ có nghĩa là ma trận đối xứng $M$ là [[positive-semidefinite|nửa xác định dương]], và $M \succ 0$ có nghĩa là nó [[positive-definite|xác định dương]]. Ta viết $M \preceq N$ cho $N - M \succeq 0$.
 
-::: lemma lem:lqrg-lyapunov (Phương trình Lyapunov với vế phải nửa xác định dương) {lean="none: Mathlib chưa có công thức tích phân cho phương trình Lyapunov"}
+::: lemma lem:lqrg-lyapunov (Phương trình Lyapunov với vế phải nửa xác định) {lean="none: Mathlib chưa có công thức tích phân cho phương trình Lyapunov"}
 Cho $F \in \mathbb{R}^{n \times n}$ là một ma trận Hurwitz và cho $M \in \mathbb{R}^{n \times n}$ là ma trận đối xứng.
 
 1. Phương trình $F^{\mathsf T} X + X F = -M$ có đúng một nghiệm $X \in \mathbb{R}^{n \times n}$, cụ thể là $X = \int_0^\infty e^{F^{\mathsf T} t} M e^{Ft} \, dt$, và $X$ đối xứng.

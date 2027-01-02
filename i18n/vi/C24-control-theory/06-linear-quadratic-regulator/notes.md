@@ -16,7 +16,7 @@ Chứng minh rằng phương pháp hạ gradient theo độ lợi hội tụ, d�
 
 Chương 7 dùng ánh xạ Riccati của @sec:lqrg-discrete với cặp $(A^{\mathsf T}, C^{\mathsf T})$ cho bộ lọc Kalman, và ghép bộ lọc với bộ điều chỉnh của chương này. Mục 7.6 chỉ ra rằng độ dự trữ biên độ của @thm:lqrg-margin có thể mất khi luật điều khiển dùng một ước lượng của trạng thái. Chương 8 dùng @lem:lqrg-stable-subspace với dấu ngược lại của $N$ cho bổ đề thực bị chặn. Mục 9.8 gặp lại thời hạn hữu hạn của @sec:lqrg-finite qua nguyên lý cực đại, với đối trạng thái $-2Px$. Mục 10.3 dùng nó làm một ví dụ về phép kiểm chứng cho phương trình Hamilton-Jacobi-Bellman.
 
-Phương trình Lyapunov của @lem:lqrg-lyapunov là @thm:lyap-equation của N4, với vế phải nửa xác định dương. Chứng minh của @thm:lqrg-policy dùng các nghiệm cực đại và hiện tượng bùng nổ từ N4. C4 định nghĩa bất đẳng thức Polyak-Łojasiewicz cho các hàm trên toàn bộ $\mathbb{R}^n$, nên chứng minh lặp lại lập luận ngắn cho tốc độ tuyến tính trên tập mở $\mathcal{S}$. @exr:lqrg-sdp biến chi phí nhỏ nhất thành một bài toán quy hoạch nửa xác định thuộc loại mà C4 trình bày.
+Phương trình Lyapunov của @lem:lqrg-lyapunov là @thm:lyap-equation của N4, với vế phải nửa xác định. Chứng minh của @thm:lqrg-policy dùng các nghiệm cực đại và hiện tượng bùng nổ từ N4. C4 định nghĩa bất đẳng thức Polyak-Łojasiewicz cho các hàm trên toàn bộ $\mathbb{R}^n$, nên chứng minh lặp lại lập luận ngắn cho tốc độ tuyến tính trên tập mở $\mathcal{S}$. @exr:lqrg-sdp biến chi phí nhỏ nhất thành một bài toán quy hoạch nửa xác định thuộc loại mà C4 trình bày.
 
 ## Sách khác
 

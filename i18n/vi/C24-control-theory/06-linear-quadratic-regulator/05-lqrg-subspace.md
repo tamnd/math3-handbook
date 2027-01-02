@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Với bộ tích phân kép, ma trận Hamilton của @ex:lqrg-double-hamiltonian có các nghiệm $\rho^{-1/4} (\pm 1 \pm i) / \sqrt2$, và vòng kín tối ưu của @ex:lqrg-double-are có đa thức đặc trưng $s^2 + \sqrt2 \, \rho^{-1/4} s + \rho^{-1/2}$. Các nghiệm của đa thức này là $\rho^{-1/4} (-1 \pm i) / \sqrt2$, tức là hai nghiệm của $H$ trong nửa mặt phẳng trái. Đây không phải là một sự tình cờ. Mục này tìm nghiệm của @eq:lqrg-are từ các vectơ riêng của $H$, không cần giới hạn nào theo thời gian.
+Với bộ tích phân kép, ma trận Hamilton của @ex:lqrg-double-hamiltonian có các trị riêng $\rho^{-1/4} (\pm 1 \pm i) / \sqrt2$, và vòng kín tối ưu của @ex:lqrg-double-are có đa thức đặc trưng $s^2 + \sqrt2 \, \rho^{-1/4} s + \rho^{-1/2}$. Các nghiệm của đa thức này là $\rho^{-1/4} (-1 \pm i) / \sqrt2$, tức là hai trị riêng của $H$ trong nửa mặt phẳng trái. Đây không phải là một sự tình cờ. Mục này tìm nghiệm của @eq:lqrg-are từ các vectơ riêng của $H$, không cần giới hạn nào theo thời gian.
 
 ## Các nghiệm ổn định hóa
 
@@ -30,7 +30,7 @@ Các trị riêng của $F_1^{\mathsf T}$ có phần thực âm và các trị r
 
 Chương 8 cần cùng phép dựng này với dấu ngược lại của số hạng bậc hai. Vì vậy bổ đề cho phép một ma trận đối xứng $N$ nửa xác định dương hoặc nửa xác định âm. Với bộ điều chỉnh, $N = -G$.
 
-Với một ma trận thực $H \in \mathbb{R}^{2n \times 2n}$, cho $\mathcal{X}_-(H) \subseteq \mathbb{C}^{2n}$ là tổng của các không gian riêng suy rộng của @def:jor-generalized-eigenspace ứng với các trị riêng có phần thực âm. Ta gọi nó là *không gian con ổn định* của $H$. Nó bất biến dưới $H$, và hạn chế của $H$ trên nó có đúng các trị riêng này. Vì $H$ là ma trận thực nên liên hợp của không gian riêng suy rộng ứng với $\lambda$ là không gian riêng suy rộng ứng với $\bar\lambda$, nên không gian con ổn định đóng đối với phép lấy liên hợp. Với mỗi $z$ trong nó, $\operatorname{Re} z = \frac12 (z + \bar z)$ và $\operatorname{Im} z$ cũng nằm trong nó. Vậy nó được sinh bởi các vectơ thực, và nó có một cơ sở gồm các vectơ thực.
+Với một ma trận thực $H \in \mathbb{R}^{2n \times 2n}$, cho $\mathcal{X}_-(H) \subseteq \mathbb{C}^{2n}$ là tổng của các không gian riêng suy rộng của @def:jor-generalized-eigenspace ứng với các trị riêng có phần thực âm. Ta gọi nó là *không gian con ổn định* của $H$. Nó bất biến dưới $H$, và thu hẹp của $H$ lên nó có đúng các trị riêng này. Vì $H$ là ma trận thực nên liên hợp của không gian riêng suy rộng ứng với $\lambda$ là không gian riêng suy rộng ứng với $\bar\lambda$, nên không gian con ổn định đóng đối với phép lấy liên hợp. Với mỗi $z$ trong nó, $\operatorname{Re} z = \frac12 (z + \bar z)$ và $\operatorname{Im} z$ cũng nằm trong nó. Vậy nó được sinh bởi các vectơ thực, và nó có một cơ sở gồm các vectơ thực.
 
 ::: lemma lem:lqrg-stable-subspace (Không gian con ổn định là một đồ thị) {lean="none: Mathlib chưa có các ma trận Hamilton"}
 Cho $A, N, Q \in \mathbb{R}^{n \times n}$ với $N$ và $Q$ đối xứng, và cho $N \succeq 0$ hoặc $N \preceq 0$. Cho $(A, N)$ ổn định hóa được, và cho

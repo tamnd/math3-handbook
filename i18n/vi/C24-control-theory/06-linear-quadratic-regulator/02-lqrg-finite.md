@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bắt đầu với một trạng thái. Cho $x' = u$ trên $[0, T]$ với chi phí $\int_0^T (x^2 + u^2) \, dt$. Giả sử chi phí tốt nhất từ trạng thái $\xi$ tại thời điểm $t$ có dạng $p(t) \xi^2$. Dọc theo một điều khiển bất kỳ, $\tfrac{d}{dt} (p x^2) = p' x^2 + 2 p x u$, và
+Bắt đầu với một biến trạng thái. Cho $x' = u$ trên $[0, T]$ với chi phí $\int_0^T (x^2 + u^2) \, dt$. Giả sử chi phí tốt nhất từ trạng thái $\xi$ tại thời điểm $t$ có dạng $p(t) \xi^2$. Dọc theo một điều khiển bất kỳ, $\tfrac{d}{dt} (p x^2) = p' x^2 + 2 p x u$, và
 $$ \frac{d}{dt} \bigl( p x^2 \bigr) + x^2 + u^2 = (u + p x)^2 + (p' + 1 - p^2) x^2 . $$
 Nếu $p' = p^2 - 1$ và $p(T) = 0$ thì số hạng cuối bằng $0$. Khi đó chi phí của mỗi điều khiển bằng $p(0) x(0)^2$ cộng với tích phân của $(u + px)^2$, và điều khiển tốt nhất là $u = -p x$. Phương trình có nghiệm $p(t) = \tanh(T - t)$. Chi phí tốt nhất từ $x^0$ là $(x^0)^2 \tanh T$, và nó tiến tới $(x^0)^2$ khi $T \to \infty$. Mục này thực hiện cùng các bước đó cho ma trận.
 
@@ -47,21 +47,21 @@ Bước 3: các cận. Luật điều khiển $u = -R^{-1} B^{\mathsf T} P x$ ch
 $$ \xi^{\mathsf T} P(s) \xi \le \int_s^T \xi^{\mathsf T} \Phi(t, s)^{\mathsf T} Q(t) \Phi(t, s) \xi \, dt + \xi^{\mathsf T} \Phi(T, s)^{\mathsf T} S \, \Phi(T, s) \xi \le c \, |\xi|^2 , $$
 trong đó $c$ không phụ thuộc vào $s$, vì $\Phi$, $Q$ và $S$ bị chặn trên $[0, T]^2$. Vậy $0 \preceq P(s) \preceq c I$ và $\|P(s)\| \le c$ với mọi $s \in [0, T]$ thỏa $s > \omega_-$.
 
-Bước 4: không có bùng nổ. Giả sử $\omega_- \ge 0$. Tập $\mathcal{K} = [0, T] \times \{ P : \|P\| \le c \}$ là tập compact. Theo @thm:exu-blowup, $(t, P(t)) \notin \mathcal{K}$ với mọi $t > \omega_-$ gần $\omega_-$. Nhưng các $t$ như vậy nằm trong $[0, T]$, và $\|P(t)\| \le c$ theo bước 3. Đây là một mâu thuẫn, nên $\omega_- < 0$ và $P$ xác định trên $[0, T]$. Mỗi nghiệm trên $[0, T]$ là một hạn chế của nghiệm cực đại, nên nó là duy nhất. Điều này chứng minh phần 1.
+Bước 4: không có bùng nổ. Giả sử $\omega_- \ge 0$. Tập $\mathcal{K} = [0, T] \times \{ P : \|P\| \le c \}$ là tập compact. Theo @thm:exu-blowup, $(t, P(t)) \notin \mathcal{K}$ với mọi $t > \omega_-$ gần $\omega_-$. Nhưng các $t$ như vậy nằm trong $[0, T]$, và $\|P(t)\| \le c$ theo bước 3. Đây là một mâu thuẫn, nên $\omega_- < 0$ và $P$ xác định trên $[0, T]$. Mỗi nghiệm trên $[0, T]$ là một thu hẹp của nghiệm cực đại, nên nó là duy nhất. Điều này chứng minh phần 1.
 
 Bước 5: điều khiển tối ưu. Lấy $s = 0$ và $\xi = x^0$ trong @eq:lqrg-cost-identity. Tích phân cuối lớn hơn hoặc bằng $0$, điều này cho phần 2, và nó bằng $0$ khi và chỉ khi $u = -R^{-1} B^{\mathsf T} P x$ hầu khắp nơi, điều này cho khẳng định thứ nhất của phần 3. Cho $u$ là một điều khiển như vậy và $x$ là nghiệm của nó. Khi đó $x$ liên tục tuyệt đối và $x' = (A - B R^{-1} B^{\mathsf T} P) x$ hầu khắp nơi, với $x(0) = x^0$. Theo tính duy nhất trong @prop:fbck-linear, $x$ là nghiệm của phương trình tuyến tính này, nên $u$ bằng điều khiển của luật điều khiển phản hồi hầu khắp nơi.
 :::
 
 Chứng minh không bao giờ giải bài toán để tìm điều khiển. Nó chỉ ra rằng chi phí của mọi điều khiển bằng $(x^0)^{\mathsf T} P(0) x^0$ cộng với một bình phương, và bình phương đó chỉ bằng $0$ với một điều khiển duy nhất. Đây là lý do điều khiển tốt nhất là một luật điều khiển phản hồi, và lý do nó tuyến tính: chi phí còn lại là một dạng toàn phương.
 
-::: example ex:lqrg-scalar-horizon (Một trạng thái, thời hạn hữu hạn)
+::: example ex:lqrg-scalar-horizon (Một biến trạng thái, thời hạn hữu hạn)
 Cho $x' = ax + bu$ với các hằng số $a$, $b \ne 0$, $q \ge 0$, $r > 0$ và $S = 0$. Khi đó @eq:lqrg-riccati có dạng $-p' = 2ap - (b^2 / r) p^2 + q$. Với $a = 0$ và $b = q = r = 1$, nó là $p' = p^2 - 1$, và $p(t) = \tanh(T - t)$, như ở phần mở đầu của mục này. Luật điều khiển tối ưu là $u = -\tanh(T - t) \, x$. Gần thời điểm cuối, độ lợi tiến về $0$: một cú đẩy vào giây phút cuối không còn thời gian để mang lại lợi ích.
 :::
 
 Với bộ tích phân kép, $\rho = 1$ và một thời hạn dài, @fig:lqrg-riccati cho thấy các phần tử của $P(t)$. Ở xa thời điểm cuối, chúng gần như không đổi. Các giá trị không đổi đó là các giá trị của @ex:lqrg-two-laws: $\sqrt2$, $1$ và $\sqrt2$. @sec:lqrg-infinite chứng minh giới hạn này.
 
 ::: figure fig:lqrg-riccati {fig=c24-lqrg-riccati width=0.8}
-Các phần tử $p_{11}$, $p_{12}$ và $p_{22}$ của nghiệm $P(t)$ của @eq:lqrg-riccati cho bộ tích phân kép với $Q = \operatorname{diag}(1, 0)$, $R = 1$, $S = 0$ và $T = 10$. Đi ngược từ $t = 10$, các phần tử tăng từ $0$ và ổn định tại $\sqrt2$, $1$ và $\sqrt2$ trong khoảng năm đơn vị thời gian.
+Các phần tử $p_{11}$, $p_{12}$ và $p_{22}$ của nghiệm $P(t)$ của @eq:lqrg-riccati cho bộ tích phân kép với $Q = \operatorname{diag}(1, 0)$, $R = 1$, $S = 0$ và $T = 10$. Đi ngược từ $t = 10$, các phần tử tăng từ $0$ và gần như không đổi ở $\sqrt2$, $1$ và $\sqrt2$ sau khoảng năm đơn vị thời gian.
 :::
 
 ## Khi chi phí thưởng cho khoảng cách
