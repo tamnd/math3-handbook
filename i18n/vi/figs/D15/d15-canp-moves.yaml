@@ -1,0 +1,6 @@
+# The labels of figs/D15/d15-canp-moves.py in Vietnamese.
+'$\text{down move}$': '$\text{nước đi xuống}$'
+'$\text{up move}$': '$\text{nước đi lên}$'
+'$\text{slide}$': '$\text{nước đi trượt}$'
+alt:
+  d15-canp-moves: "Ba ô đặt cạnh nhau, với các tiêu đề nước đi xuống, nước đi lên và nước đi trượt. Mỗi ô cho thấy một đường đi có bốn đỉnh ở trên, một mũi tên chỉ xuống, và cùng đường đi đó sau nước đi ở dưới. Các cạnh của cặp ghép là đậm và có màu, các cạnh khác là mảnh và màu đen, và cạnh giữa e được chọn là nét gạch ở hàng trên. Nước đi xuống: cạnh giữa e đậm và là nét gạch ở trên, và không cạnh nào đậm ở dưới. Nước đi lên: không cạnh nào đậm ở trên, và cạnh giữa đậm ở dưới. Nước đi trượt: cạnh bên phải, mang nhãn e', đậm ở trên; ở dưới, cạnh giữa đậm và cạnh bên phải mảnh."

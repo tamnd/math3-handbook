@@ -1,0 +1,5 @@
+# The labels of figs/D15/d15-canp-symmetric-difference.py in Vietnamese.
+'$\text{path}$': '$\text{đường đi}$'
+'$\text{cycle}$': '$\text{chu trình}$'
+alt:
+  d15-canp-symmetric-difference: "Mười hai đỉnh được đánh số từ 0 đến 11, trong bốn nhóm từ trái sang phải. Đầu tiên là một đường đi thẳng đứng 0, 1, 2 từ dưới lên trên: cạnh 01 là nét liền và cạnh 12 là nét gạch. Tiếp theo là một hình vuông 3, 4, 5, 6 có các cạnh 34 và 56 là nét liền và các cạnh 45 và 36 là nét gạch. Tiếp theo là một đường đi thẳng đứng 7, 8, 9: cạnh 78 là nét gạch và cạnh 89 là nét liền. Cuối cùng là cạnh thẳng đứng từ 10 đến 11, được vẽ bằng một nét liền và một nét gạch đặt cạnh nhau. Các cạnh nét liền bằng một màu tạo thành cặp ghép I, các cạnh nét gạch bằng một màu khác tạo thành F. Các chữ nhỏ màu xám trên bốn nhóm ghi đường đi, chu trình, đường đi và I cap F."

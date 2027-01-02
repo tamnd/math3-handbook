@@ -1,0 +1,3 @@
+# The labels of figs/D15/d15-canp-encoding.py in Vietnamese.
+alt:
+  d15-canp-encoding: "Ba bản của chu trình có tám đỉnh, được đánh số từ 0 đến 7 theo chiều kim đồng hồ từ đỉnh trên cùng. Trong mỗi bản, các cạnh của một cặp ghép là đậm và có màu, các cạnh khác là mảnh và màu xám, và tên của cặp ghép đứng ở tâm. Bên trái, M: các cạnh 12, 45 và 67. Ở giữa, M': các cạnh 12, 34 và 67. Bên phải, eta: các cạnh 23, 56 và 70."

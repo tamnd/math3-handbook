@@ -1,0 +1,3 @@
+# The labels of figs/D15/d15-canp-cube.py in Vietnamese.
+alt:
+  d15-canp-cube: "Bên trái: một hình lập phương được vẽ phối cảnh, với tám đỉnh mang nhãn là các từ 000 đến 111 gồm ba bit. Bit thứ nhất dời một đỉnh ra sau và lên trên, bit thứ hai sang phải, và bit thứ ba lên trên. Mười hai cạnh là các đường mảnh màu đen, trừ cạnh từ 000 đến 010 dọc theo đáy phía trước, cạnh này là một mũi tên đậm có màu. Bên phải: bốn dòng chữ, là bốn lộ trình dùng mũi tên này: 000 đến 010; 000 đến 010 đến 011; 100 đến 000 đến 010; và 100 đến 000 đến 010 đến 011."
