@@ -15,7 +15,7 @@ Cho $\dot{\mathfrak{g}}$ là một đại số Lie đơn, với dạng chuẩn h
 $$ |\dot\rho|^2 = \frac{h^\vee \dim \dot{\mathfrak{g}}}{12} . $$ {#eq:macd-strange}
 :::
 
-Đây là **công thức lạ** (strange formula). Macdonald dẫn công thức này dưới tên gọi đó từ cuốn sách của Freudenthal và de Vries [@macdonald1972, p. 95]. Ông và Demazure viết nó cho dạng Killing, khi đó nó có dạng $|\dot\rho|^2 = \dim \dot{\mathfrak{g}}/24$ [@demazure1977, p. 192]. Chứng minh của @lem:macd-trace dưới đây chỉ ra rằng hai dạng của công thức là như nhau.
+Đây là **công thức lạ** (strange formula). Macdonald dẫn công thức này dưới tên gọi đó từ cuốn sách của Freudenthal và de Vries [@macdonald1972, p. 95]. Ông và Demazure viết nó cho dạng Killing, và khi đó nó trở thành $|\dot\rho|^2 = \dim \dot{\mathfrak{g}}/24$ [@demazure1977, p. 192]. Chứng minh của @lem:macd-trace dưới đây chỉ ra rằng hai cách viết này của công thức tương đương với nhau.
 
 Với $\mathfrak{sl}_2$, ta có $\dot\rho = \alpha/2$, nên $|\dot\rho|^2 = \frac12$, và $h^\vee \dim \dot{\mathfrak{g}}/12 = 2 \cdot 3/12 = \frac12$. Với $\mathfrak{sl}_3$, ta có $\dot\rho = \theta$, nên $|\dot\rho|^2 = 2$, và $3 \cdot 8/12 = 2$. Bảng cho cả hai vế với mọi kiểu. Cột $h^\vee$ là bảng của @sec:gcmx-marks, và $\dim \dot{\mathfrak{g}} = \ell + |\dot\Delta|$.
 
@@ -43,7 +43,7 @@ func (f *Finite) Strange() (lhs, rhs *big.Rat) {
 
 ## Một vết
 
-Chứng minh cần thêm một sự kiện về các nghiệm. Sự kiện đó nói rằng tổng các bình phương của các dạng tuyến tính $(\alpha \mid \cdot)$ là một bội của chính dạng.
+Chứng minh cần thêm một sự kiện về các nghiệm. Sự kiện đó nói rằng tổng các bình phương của các dạng tuyến tính $(\alpha \mid \cdot)$ là một bội của chính dạng song tuyến tính.
 
 ::: lemma lem:macd-trace (Các bình phương của các nghiệm) {lean="none: planned for Math3/A20/Ch08Macdonald.lean, which is not written yet"}
 Cho $\dot{\mathfrak{g}}$ đơn, với dạng chuẩn hóa. Với mọi $\lambda \in \dot{\mathfrak{h}}^*$,
@@ -59,7 +59,7 @@ $$ (\lambda \mid \mu) = c\,\kappa(t_\lambda/c, t_\mu/c) = \frac{(\lambda, \mu)_\
 
 *Hằng số.* Theo @eq:afla-finite-form, $(\theta \mid \theta) = 2$ và $\theta^\vee = \nu^{-1}(\theta)$. Vậy $(\dot\rho \mid \theta) = \langle \dot\rho, \theta^\vee \rangle = h^\vee - 1$, theo @prop:afla-weights và nhận xét sau nó. Do đó
 $$ \frac1c = \frac{(\theta, \theta + 2\dot\rho)_\kappa}{c} = (\theta \mid \theta + 2\dot\rho) = 2 + 2(h^\vee - 1) = 2h^\vee . $$
-*Tổng.* Cho $h = \nu^{-1}(\lambda)$, sao cho $(\alpha \mid \lambda) = \alpha(h)$. Ánh xạ $\operatorname{ad} h$ bằng $0$ trên $\dot{\mathfrak{h}}$ và là phép nhân với $\alpha(h)$ trên đường thẳng $\dot{\mathfrak{g}}_\alpha$ (@thm:rtsp-dim-one). Vậy
+*Tổng.* Cho $h = \nu^{-1}(\lambda)$; khi đó $(\alpha \mid \lambda) = \alpha(h)$. Ánh xạ $\operatorname{ad} h$ bằng $0$ trên $\dot{\mathfrak{h}}$ và là phép nhân với $\alpha(h)$ trên đường thẳng $\dot{\mathfrak{g}}_\alpha$ (@thm:rtsp-dim-one). Vậy
 $$ \sum_{\alpha \in \dot\Delta} \alpha(h)^2 = \operatorname{tr}\big((\operatorname{ad} h)^2\big) = \kappa(h, h) = \frac{(h \mid h)}{c} = 2h^\vee |\lambda|^2 . $$
 Các nghiệm đi theo từng cặp $\pm\alpha$ có cùng bình phương $(\alpha \mid \lambda)^2$. Một nửa của tổng là @eq:macd-trace.
 :::
@@ -88,7 +88,7 @@ Kế hoạch của chứng minh gồm bốn dòng.
 $$ \sum_{\dot w \in \dot W} \varepsilon(\dot w) \exp L_{\dot w\dot\rho} = \prod_{\alpha \in \dot\Delta_+} 2\sinh \frac{L_\alpha}{2} , $$
 trong đó $2\sinh(s/2) = \exp(s/2) - \exp(-s/2)$.
 
-*Bước 2.* Ta có $2\sinh(s/2) = s + s^3/24 + \cdots$, chỉ với các lũy thừa lẻ của $s$. Vậy mỗi nhân tử là $L_\alpha(1 + L_\alpha^2/24 + g_\alpha)$, trong đó $g_\alpha$ chỉ có các số hạng bậc ít nhất $4$. Tích là
+*Bước 2.* Ta có $2\sinh(s/2) = s + s^3/24 + \cdots$, chỉ gồm các lũy thừa lẻ của $s$. Vậy mỗi nhân tử là $L_\alpha(1 + L_\alpha^2/24 + g_\alpha)$, trong đó $g_\alpha$ chỉ có các số hạng bậc ít nhất $4$. Tích là
 $$ P \Big( 1 + \frac{1}{24} \sum_{\alpha \in \dot\Delta_+} L_\alpha^2 + g \Big) = P \Big( 1 + \frac{h^\vee}{24}|\lambda|^2 + g \Big) , $$
 với $g$ có bậc ít nhất $4$ và $|\lambda|^2 = \sum_i y_i^2$. Dạng thứ hai đúng theo @lem:macd-trace, vì hai vế là các đa thức trùng nhau tại mọi điểm thực. Cho $F_k$ là phần bậc $k$ của vế trái:
 $$ F_k = \sum_{\dot w \in \dot W} \varepsilon(\dot w) \frac{L_{\dot w\dot\rho}^k}{k!} . $$
@@ -130,7 +130,7 @@ Nhân @eq:macd-eta với $q^{\dim \dot{\mathfrak{g}}/24}$. Ở vế trái, ta đ
 
 Với $\mathfrak{sl}_2$, $\beta = k\alpha$ cho $|\dot\rho + 2\beta|^2/4 = (4k + 1)^2/8$, và $d(2k\alpha) = 4k + 1$. Vậy
 $$ \eta(q)^3 = \sum_{k \in \mathbb{Z}} (4k + 1)\, q^{(4k + 1)^2/8} = q^{1/8} - 3q^{9/8} + 5q^{25/8} - 7q^{49/8} + \cdots . $$
-Demazure đưa ra dạng này của đồng nhất thức Jacobi [@demazure1977, p. 192]. Với $\mathfrak{sl}_3$, số mũ là $(x^2 + xy + y^2)/9$, theo ký hiệu của @sec:macd-eta.
+Demazure đưa ra dạng này của đồng nhất thức của Jacobi cho $\varphi^3$ [@demazure1977, p. 192]. Với $\mathfrak{sl}_3$, số mũ là $(x^2 + xy + y^2)/9$, theo ký hiệu của @sec:macd-eta.
 
 Bây giờ tổng trong @eq:macd-eta-function có một dạng gọn. Đặt $\mu = \dot\rho + h^\vee\beta$. Số $d(h^\vee\beta)$ bằng $P(\mu)/P(\dot\rho)$, trong đó $P(\mu) = \prod_{\alpha > 0} (\alpha \mid \mu)$ là đa thức điều hòa của chứng minh. Vậy
 $$ \eta(q)^{\dim \dot{\mathfrak{g}}} = \frac{1}{P(\dot\rho)} \sum_{\mu \in \dot\rho + h^\vee M} P(\mu)\, q^{|\mu|^2/(2h^\vee)} . $$
@@ -138,6 +138,6 @@ Tổng chạy trên một dàn bị dời. Mỗi điểm được tính với gi
 
 ::: check chk:macd-strange
 
-1. Với $B_2$, với các nghiệm dài có bình phương độ dài $2$, các nghiệm dương là $\varepsilon_1 \pm \varepsilon_2$, $\varepsilon_1$ và $\varepsilon_2$. Tìm $\dot\rho$, kiểm tra @eq:macd-strange, và kiểm tra @eq:macd-trace với $\lambda = a\varepsilon_1 + b\varepsilon_2$.
+1. Với $B_2$, lấy các nghiệm dài có bình phương độ dài $2$; khi đó các nghiệm dương là $\varepsilon_1 \pm \varepsilon_2$, $\varepsilon_1$ và $\varepsilon_2$. Tìm $\dot\rho$, kiểm tra @eq:macd-strange, và kiểm tra @eq:macd-trace với $\lambda = a\varepsilon_1 + b\varepsilon_2$.
 2. Chỉ ra rằng $F_k = 0$ khi $N + k$ lẻ, chỉ dùng vế tổng. (Thay $\dot w$ bởi $\dot w\dot w_0$.)
 :::

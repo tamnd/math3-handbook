@@ -8318,7 +8318,7 @@ A20 Chapter 8 (the Macdonald identities and Jacobi's triple product) chose these
 | substitution (in a formal power series); group ring | phép thế; vành nhóm |
 | real span; squared length | bao tuyến tính thực; bình phương độ dài |
 | signed dimension; adjoint module; harmonic polynomial; Laplace operator | số chiều có dấu; môđun phụ hợp; đa thức điều hòa; toán tử Laplace |
-| Dedekind eta function; Jacobi theta function; shifted lattice; zeros (of the coefficients) | hàm eta Dedekind; hàm theta Jacobi; dàn bị dời; không điểm |
+| Dedekind eta function; Jacobi theta function; shifted lattice; zeros (of a function, as of $\vartheta$); coefficients that are $0$ | hàm eta Dedekind; hàm theta Jacobi; dàn bị dời; không điểm (only for a function); hệ số bằng $0$ |
 | Rogers-Ramanujan identities; Ramanujan congruences; difference-two condition; standard modules | các đẳng thức Rogers-Ramanujan; đồng dư thức Ramanujan; điều kiện hiệu hai; các môđun chuẩn (standard modules), with the English at the first use |
 | twisted matrices; Kac's numbering | các ma trận xoắn; cách đánh số của Kac |
 | primitive cube root of unity | căn bậc ba nguyên thủy của đơn vị |

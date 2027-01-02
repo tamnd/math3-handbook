@@ -44,7 +44,7 @@ Các số mũ $g(j) = j(3j - 1)/2$ của @eq:macd-euler với $|j| \le 5$, dư�
 
 ## Hai đồng nhất thức của Jacobi
 
-::: corollary cor:macd-jacobi (Các đồng nhất thức Jacobi) {lean="none: planned for Math3/A20/Ch08Macdonald.lean, which is not written yet"}
+::: corollary cor:macd-jacobi (Các đồng nhất thức của Jacobi) {lean="none: planned for Math3/A20/Ch08Macdonald.lean, which is not written yet"}
 
 1. Trong $\mathbb{Z}[x, x^{-1}][\![q]\!]$,
 $$ \prod_{n \ge 1} (1 - q^{2n})(1 - xq^{2n-1})(1 - x^{-1}q^{2n-1}) = \sum_{j \in \mathbb{Z}} (-1)^j x^j q^{j^2} . $$ {#eq:macd-jacobi-form}

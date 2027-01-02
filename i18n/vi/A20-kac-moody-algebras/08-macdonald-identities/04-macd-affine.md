@@ -39,7 +39,7 @@ $$ \dot\chi(\lambda) = \frac{J(\lambda + \dot\rho)}{J(\dot\rho)} . $$ {#eq:macd-
 
 Ký hiệu này là hợp lý. Theo bổ đề, $J(\dot\rho)\,\dot\chi(\lambda) = J(\lambda + \dot\rho)$ trong cả hai trường hợp. Vành $\mathbb{Z}[\dot\Lambda]$ là một miền nguyên và $J(\dot\rho) \ne 0$, nên phương trình này xác định $\dot\chi(\lambda)$. Vậy $\dot\chi(\lambda)$ bằng $0$ hoặc bằng $\pm$ một đặc trưng bất khả quy, và $\dot\chi(\lambda) = \operatorname{ch} L(\lambda)$ với $\lambda$ trội. Nếu $\lambda \in \dot Q$ thì $\dot\chi(\lambda) \in \mathbb{Z}[\dot Q]$. Thật vậy, $r_i\dot\rho = \dot\rho - \alpha_i$ cho $\dot w\dot\rho - \dot\rho \in \dot Q$, nên $\mu = \dot w\lambda + (\dot w\dot\rho - \dot\rho) \in \dot Q$, và mọi trọng của $L(\mu)$ nằm trong $\mu - \dot Q_+$.
 
-Với $\mathfrak{sl}_2$, với $\dot\rho = \alpha/2$ và $z = e^{\alpha/2}$, ta được $\dot\chi(m\alpha/2) = (z^{m+1} - z^{-m-1})/(z - z^{-1})$. Với $m = -1$, giá trị này là $0$. Với $m = -3$, nó là $-(z + z^{-1})$, tức là $-\operatorname{ch} L(\alpha/2)$. Hàm `Chi` tính $\dot\chi(\lambda)$: nó lập $e^{-\dot\rho} J(\lambda + \dot\rho)$ và chia lần lượt cho từng nhân tử $1 - e^{-\alpha}$.
+Với $\mathfrak{sl}_2$, ta có $\dot\rho = \alpha/2$; đặt $z = e^{\alpha/2}$, ta được $\dot\chi(m\alpha/2) = (z^{m+1} - z^{-m-1})/(z - z^{-1})$. Với $m = -1$, giá trị này là $0$. Với $m = -3$, nó là $-(z + z^{-1})$, tức là $-\operatorname{ch} L(\alpha/2)$. Hàm `Chi` tính $\dot\chi(\lambda)$: nó lập $e^{-\dot\rho} J(\lambda + \dot\rho)$ và chia lần lượt cho từng nhân tử $1 - e^{-\alpha}$.
 
 ```go file=examples/A20/macdonald/affine.go region=chi
 // Chi returns χ̇(λ) = A_{λ+ρ̇} / A_{ρ̇} for any weight λ, as a Laurent polynomial. It forms e^{-ρ̇} A_{λ+ρ̇} and divides

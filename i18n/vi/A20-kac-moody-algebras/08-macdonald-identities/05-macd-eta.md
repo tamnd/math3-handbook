@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Phép chuyên biệt hóa
 
-Giữ ký hiệu của @sec:macd-affine. Cho $\operatorname{ev} : \mathbb{Z}[\dot\Lambda] \to \mathbb{Z}$ là đồng cấu vành với $\operatorname{ev}(e^\mu) = 1$ với mọi $\mu$. Áp dụng cho từng hệ số, nó cho một đồng cấu vành $\mathbb{Z}[\dot Q][\![q]\!] \to \mathbb{Z}[\![q]\!]$. Đồng cấu này gửi một tích vô hạn các nhân tử $1 + O(q^n)$ đến tích của các ảnh, vì modulo $q^{N+1}$ chỉ có hữu hạn nhân tử là đáng kể. Với $\lambda \in \dot\Lambda$, đặt
+Giữ ký hiệu của @sec:macd-affine. Cho $\operatorname{ev} : \mathbb{Z}[\dot\Lambda] \to \mathbb{Z}$ là đồng cấu vành sao cho $\operatorname{ev}(e^\mu) = 1$ với mọi $\mu$. Áp dụng cho từng hệ số, nó cho một đồng cấu vành $\mathbb{Z}[\dot Q][\![q]\!] \to \mathbb{Z}[\![q]\!]$. Đồng cấu này gửi một tích vô hạn các nhân tử $1 + O(q^n)$ đến tích của các ảnh, vì modulo $q^{N+1}$ chỉ có hữu hạn nhân tử là đáng kể. Với $\lambda \in \dot\Lambda$, đặt
 $$ d(\lambda) = \prod_{\alpha \in \dot\Delta_+} \frac{(\lambda + \dot\rho \mid \alpha)}{(\dot\rho \mid \alpha)} . $$ {#eq:macd-d}
 Với $\lambda$ trội, số này là $\dim L(\lambda)$, theo @thm:wchf-dimension. Với các $\lambda$ khác, nó có thể bằng $0$ hoặc âm.
 
@@ -60,7 +60,7 @@ Không có $\beta$ nào có $n(\beta) \equiv 3 \pmod 4$. Thật vậy, $x^2 + xy
 Các điểm $\dot\rho + 3\beta$ ứng với mười hai $\beta$ có $n(\beta) \le 9$ trong mặt phẳng của $\mathfrak{sl}_3$, mỗi điểm được ghi số $d(3\beta)$. Ba đường thẳng là các tường của $\dot W$. Các điểm tô đặc có $d > 0$ và nằm trong các buồng của các phép quay; các điểm rỗng có $d < 0$ và nằm trong các buồng của các phép phản xạ. Không có điểm nào nằm trên một tường.
 :::
 
-Số hạng ứng với $n(\beta) = 1$ là $\beta = -\theta$. Ở đây $\lambda + \dot\rho$ có $(x, y) = (-2, -2)$, phần tử dài nhất $\dot w_0$, có dấu $-1$, gửi nó đến $(2, 2)$, và $\mu = \theta$. Vậy $\dot\chi(-3\theta) = -\operatorname{ch} L(\theta)$, tức là trừ đặc trưng của môđun phụ hợp. Ở vế trái của @eq:macd-identity, hệ số của $q$ là $-\ell - \sum_{\alpha \in \dot\Delta} e^\alpha$, và đây là cùng một biểu thức. Phép kiểm thử `TestMacdonald` kiểm tra điều này với $\mathfrak{sl}_3$. Nó cũng kiểm tra rằng hệ số của $q^3$ bằng $0$ như một đa thức Laurent, và rằng hệ số của $q^2$ có $\operatorname{ev} = 20$. Hàm `Terms` liệt kê các $\beta$ có $n(\beta) \le N$ cùng với các $d(h^\vee\beta)$ của chúng, và hàm `EtaSum` cộng chúng lại. Phép kiểm thử `TestSL3Terms` so sánh bảng với $n(\beta) \le 9$. Phép kiểm thử `TestEta` kiểm tra @eq:macd-eta đến $q^{20}$ với mọi kiểu đơn có hạng không quá $4$.
+Số hạng ứng với $n(\beta) = 1$ là $\beta = -\theta$. Ở đây $\lambda + \dot\rho$ có $(x, y) = (-2, -2)$, phần tử dài nhất $\dot w_0$, có dấu $-1$, gửi nó đến $(2, 2)$, và $\mu = \theta$. Vậy $\dot\chi(-3\theta) = -\operatorname{ch} L(\theta)$, tức là số đối của đặc trưng của môđun phụ hợp. Ở vế trái của @eq:macd-identity, hệ số của $q$ là $-\ell - \sum_{\alpha \in \dot\Delta} e^\alpha$, và đây là cùng một biểu thức. Phép kiểm thử `TestMacdonald` kiểm tra điều này với $\mathfrak{sl}_3$. Nó cũng kiểm tra rằng hệ số của $q^3$ bằng $0$ như một đa thức Laurent, và rằng hệ số của $q^2$ có $\operatorname{ev} = 20$. Hàm `Terms` liệt kê các $\beta$ có $n(\beta) \le N$ cùng với các $d(h^\vee\beta)$ của chúng, và hàm `EtaSum` cộng chúng lại. Phép kiểm thử `TestSL3Terms` đối chiếu bảng với các số hạng có $n(\beta) \le 9$. Phép kiểm thử `TestEta` kiểm tra @eq:macd-eta đến $q^{20}$ với mọi kiểu đơn có hạng không quá $4$.
 
 ::: check chk:macd-eta
 

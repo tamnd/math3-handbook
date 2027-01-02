@@ -43,7 +43,7 @@ Viết @eq:macd-eta cho $\mathfrak{sl}_3$ thành một tổng trên các cặp $
 :::
 
 ::: exercise exr:macd-phi8-zeros {level=2}
-Tìm mọi $n \le 30$ sao cho hệ số của $q^n$ trong $\varphi^8$ bằng $0$. Chỉ ra rằng với mỗi số như vậy, không có $\beta$ nào có $n(\beta) = n$. Với các $n$ không $\equiv 3 \pmod 4$, hãy xét các số $9n + 3$ modulo $5$. Còn lại một $n$, và ở đó $9n + 3$ chia hết cho $4$.
+Tìm mọi $n \le 30$ sao cho hệ số của $q^n$ trong $\varphi^8$ bằng $0$. Chỉ ra rằng với mỗi số như vậy, không có $\beta$ nào có $n(\beta) = n$. Với các $n$ không $\equiv 3 \pmod 4$, hãy xét các số $9n + 3$ modulo $5$. Còn lại một $n$, và với $n$ đó, $9n + 3$ chia hết cho $4$.
 :::
 
 ::: exercise exr:macd-dimensions {level=2}

@@ -15,7 +15,7 @@ Trong $\mathbb{Z}[z, z^{-1}][\![q]\!]$,
 $$ \begin{aligned} &\prod_{n \ge 1} (1 - q^n)(1 - zq^{n-1})(1 - z^{-1}q^n)(1 - z^2q^{2n-1})(1 - z^{-2}q^{2n-1}) \\ &\qquad = \sum_{k \in \mathbb{Z}} q^{k(3k-1)/2} \big( z^{3k} - z^{1-3k} \big) . \end{aligned} $$ {#eq:macd-quintuple}
 :::
 
-Đây là một dạng của **đồng nhất thức tích năm** (quintuple product identity). Số hạng ứng với $k = 0$ ở vế phải là $1 - z$, nhân tử ứng với $n = 1$ của họ thứ hai ở vế trái. Ta chứng minh nó như là đồng nhất thức mẫu thức của $A_2^{(2)}$, theo bốn bước của @thm:macd-triple.
+Đây là một dạng của **đồng nhất thức tích năm**. Số hạng ứng với $k = 0$ ở vế phải là $1 - z$, nhân tử ứng với $n = 1$ của họ thứ hai ở vế trái. Ta chứng minh nó như là đồng nhất thức mẫu thức của $A_2^{(2)}$, theo bốn bước của @thm:macd-triple.
 
 Lấy $A = (2, -4; -1, 2)$ kiểu $A_2^{(2)}$, theo cách đánh số của Kac, với các chỉ số $0, 1$. Ma trận này là afin, nên nó đối xứng hóa được (@thm:gcmx-form). Viết $(x, y) = x\alpha_0 + y\alpha_1$. Nghiệm ảo cơ sở là $\delta = 2\alpha_0 + \alpha_1 = (2, 1)$. Theo @prop:afla-a22, các nghiệm dương là
 $$ \alpha_0 + n\delta \ (n \ge 0), \quad -\alpha_0 + n\delta \ (n \ge 1), \quad \pm 2\alpha_0 + n\delta \ (n \ge 1 \text{ lẻ}), \quad n\delta \ (n \ge 1) , $$ {#eq:macd-a22-roots}

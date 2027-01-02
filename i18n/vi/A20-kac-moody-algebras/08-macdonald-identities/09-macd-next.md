@@ -10,7 +10,7 @@ Macdonald tìm ra các đồng nhất thức cho mọi hệ nghiệm afin, và t
 
 ## Mọi hệ nghiệm afin
 
-Macdonald định nghĩa các hệ nghiệm afin và phân loại các hệ bất khả quy rút gọn. Có bảy họ vô hạn và bảy hệ ngoại lệ. Mỗi hệ là một hệ $S(R)$ dựng từ một hệ nghiệm hữu hạn $R$, hoặc là đối ngẫu của một hệ như vậy [@macdonald1972, p. 94]. Ông ghi chú ở cùng trang đó rằng danh sách các sơ đồ của chúng cũng xuất hiện trong công trình của Moody về các đại số Lie Euclid. Định lý chính của ông, Theorem (8.1), là đồng nhất thức tổng quát. Chứng minh của ông tìm nhân tử cuối cùng bằng cách chuyên biệt hóa đồng nhất thức theo hai cách khác nhau và so sánh các kết quả [@macdonald1972, p. 94].
+Macdonald định nghĩa các hệ nghiệm afin và phân loại các hệ bất khả quy rút gọn. Có bảy họ vô hạn và bảy hệ ngoại lệ. Mỗi hệ là một hệ $S(R)$ dựng từ một hệ nghiệm hữu hạn $R$, hoặc là đối ngẫu của một hệ như vậy [@macdonald1972, p. 94]. Ông ghi chú ở cùng trang đó rằng danh sách các sơ đồ của chúng cũng xuất hiện trong công trình của Moody về các đại số Lie Euclid. Định lý chính của ông, Định lý (8.1), là đồng nhất thức tổng quát. Chứng minh của ông tìm nhân tử cuối cùng bằng cách chuyên biệt hóa đồng nhất thức theo hai cách khác nhau và so sánh các kết quả [@macdonald1972, p. 94].
 
 Trong ngôn ngữ của sách này, phát biểu rất ngắn. Với mọi ma trận afin $A$, @thm:wkch-denominator nói rằng
 $$ \prod_{\alpha \in \Delta_+} \big(1 - e^{-\alpha}\big)^{\operatorname{mult}\alpha} = \sum_{w \in W} \varepsilon(w)\, e^{w\rho - \rho} , $$

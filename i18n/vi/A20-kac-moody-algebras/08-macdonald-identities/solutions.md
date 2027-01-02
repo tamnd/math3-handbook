@@ -125,7 +125,7 @@ Chẳng hạn, $(a, b) = (-1, -1)$ cho $x = y = -2$, hệ số $-8$ và số mũ
 ::: solution exr:macd-phi8-zeros
 Chương trình của @sec:macd-eta cho các hệ số của $q^0, \dots, q^{30}$:
 $$ \begin{aligned} &1, -8, 20, 0, -70, 64, 56, 0, -125, -160, 308, 0, 110, 0, -520, 0, \\ &57, 560, 0, 0, 182, -512, -880, 0, 1190, -448, 884, 0, 0, 0, -1400 . \end{aligned} $$
-Vậy các không điểm đến $30$ nằm tại $n = 3, 7, 11, 13, 15, 18, 19, 23, 27, 28, 29$.
+Vậy với $n \le 30$, hệ số bằng $0$ tại đúng các $n = 3, 7, 11, 13, 15, 18, 19, 23, 27, 28, 29$.
 
 Một số hạng với $n(\beta) = n$ cần các số nguyên $x, y$ với $x^2 + xy + y^2 = 9n + 3$. Các $n \equiv 3 \pmod 4$ đã bị loại trừ trong @sec:macd-eta. Các số còn lại là $13$, $18$, $28$ và $29$, với $9n + 3 = 120$, $165$, $255$ và $264$. Ba số đầu tiên trong các số này chia hết cho $5$ nhưng không chia hết cho $25$.
 
