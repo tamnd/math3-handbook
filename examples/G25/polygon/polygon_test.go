@@ -622,3 +622,63 @@ func TestLCF(t *testing.T) {
 		t.Errorf("isomorphism test accepts graphs of different sizes")
 	}
 }
+
+// TestThreeFive is the computation of exr:gpol-compute-35. In the quadrangle of order (3,5) from the hyperoval over
+// F_4 it checks the numbers N, S_1 and S_2 of the proof of thm:gpol-higman for each pair of points that are not
+// collinear, and it counts the values n(z) and the sets of three points that are not collinear in pairs by their
+// numbers of common neighbours.
+func TestThreeFive(t *testing.T) {
+	g := Hyperoval(4, Conic(4))
+	a := g.Graph()
+	if a.Diameter() != 4 || a.Girth() != 8 {
+		t.Fatalf("diameter %d, girth %d", a.Diameter(), a.Girth())
+	}
+	col := collinear(g)
+	nz := map[int]int{}
+	pairs := 0
+	for p1 := range g.Points {
+		for p2 := p1 + 1; p2 < g.Points; p2++ {
+			if col[p1][p2] {
+				continue
+			}
+			pairs++
+			n, s1, s2 := 0, 0, 0
+			for z := range g.Points {
+				if col[z][p1] || col[z][p2] {
+					continue
+				}
+				k := 0
+				for u := range g.Points {
+					if u != p1 && u != p2 && u != z && col[u][p1] && col[u][p2] && col[u][z] {
+						k++
+					}
+				}
+				n++
+				s1 += k
+				s2 += k * (k - 1)
+				nz[k]++
+			}
+			if n != 32 || s1 != 72 || s2 != 120 {
+				t.Errorf("pair %d %d: N %d, S1 %d, S2 %d", p1, p2, n, s1, s2)
+			}
+		}
+	}
+	triads := map[int]int{}
+	for x := range g.Points {
+		for y := x + 1; y < g.Points; y++ {
+			for z := y + 1; z < g.Points; z++ {
+				if col[x][y] || col[x][z] || col[y][z] {
+					continue
+				}
+				k := 0
+				for w := range g.Points {
+					if col[w][x] && col[w][y] && col[w][z] {
+						k++
+					}
+				}
+				triads[k]++
+			}
+		}
+	}
+	t.Logf("(3,5): %d pairs not collinear; values n(z) over all ordered choices %v; triads %v", pairs, nz, triads)
+}
