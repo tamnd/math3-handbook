@@ -1,7 +1,7 @@
 ---
 title: "Nhân đôi các quaternion"
 source: content/G25-incidence-geometry-and-buildings/06-non-desarguesian-planes/07-ndpl-doubling.md
-source_hash: "4a92192b"
+source_hash: "b96aba2c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,8 +20,8 @@ Giả sử $Q$ là một đại số có tính kết hợp trên $F$, và $a \ma
 
 Ta gọi $t(a)$ là vết và $N(a)$ là chuẩn của $a$. Sau đây là hai ví dụ mà ta cần.
 
-- Giả sử $F$ có đặc số khác $2$, và $Q = (\alpha, \beta)_F$ là một đại số quaternion (@def:csa-quaternion-algebra), với $\bar x = x_0 - x_1 i - x_2 j - x_3 ij$. Khi đó $t(x) = 2 x_0$, chuẩn là chuẩn của @eq:csa-norm, và quy tắc 1 là phần 1 của @prop:csa-quaternion-norm. Với $F = \mathbb{R}$ và $\alpha = \beta = -1$, đây là $\mathbb{H}$, với $N(x) = x_0^2 + x_1^2 + x_2^2 + x_3^2$.
-- Giả sử $F$ là một trường bất kỳ và $Q = M_2(F)$. Với một ma trận $a$ có các hàng $(a_{11}, a_{12})$ và $(a_{21}, a_{22})$, cho $\bar a$ là ma trận phụ hợp, có các hàng $(a_{22}, -a_{12})$ và $(-a_{21}, a_{11})$. Khi đó $t(a)$ là vết của $a$ và $N(a) = \det a$, và $\overline{ab} = \bar b \, \bar a$ là quy tắc cho ma trận phụ hợp của một tích. Ví dụ này cũng đúng trong đặc số $2$.
+- Giả sử $F$ có đặc số khác $2$, và $Q = (\alpha, \beta)_F$ là một đại số quaternion (@def:csa-quaternion-algebra), với $\bar x = x_0 - x_1 i - x_2 j - x_3 ij$. Khi đó $t(x) = 2 x_0$, chuẩn là chuẩn của @eq:csa-norm, nửa đầu của quy tắc 1 là hiển nhiên, và nửa sau là phần 1 của @prop:csa-quaternion-norm. Với $F = \mathbb{R}$ và $\alpha = \beta = -1$, đây là $\mathbb{H}$, với $N(x) = x_0^2 + x_1^2 + x_2^2 + x_3^2$.
+- Giả sử $F$ là một trường bất kỳ và $Q = M_2(F)$. Với một ma trận $a$ có các hàng $(a_{11}, a_{12})$ và $(a_{21}, a_{22})$, cho $\bar a$ là ma trận phụ hợp, có các hàng $(a_{22}, -a_{12})$ và $(-a_{21}, a_{11})$. Khi đó $t(a)$ là vết của $a$ và $N(a) = \det a$, và $\overline{ab} = \bar b \, \bar a$ là quy tắc cho ma trận phụ hợp của một tích. Ví dụ này cũng dùng được trong đặc số $2$.
 
 Ba sự kiện suy ra từ các quy tắc. Thứ nhất, chuẩn có tính nhân:
 $$ N(ab) = a b \, \bar b \, \bar a = a \, N(b) \, \bar a = N(a) N(b) , $$
@@ -99,7 +99,7 @@ $$ e_1 e_2 = e_3, \ e_1 e_4 = e_5, \ e_1 e_7 = e_6, \ e_2 e_4 = e_6, \ e_2 e_5 =
 Chẳng hạn, $e_1 e_7 = (i, 0)(0, ij) = (0, (ij) i) = (0, j) = e_6$, vì $(ij) i = -i^2 j = j$. Mỗi quy tắc $e_r e_s = e_u$ đi kèm với các hoán vị vòng quanh $e_s e_u = e_r$ và $e_u e_r = e_s$ của quy tắc đó. Mỗi bộ ba $\{r, s, u\}$ của bảy quy tắc là một đường thẳng của mặt phẳng Fano trên các điểm $1, \dots, 7$, và @fig:ndpl-fano vẽ các đường thẳng với các mũi tên.
 
 ::: figure fig:ndpl-fano {fig=g25-ndpl-fano width=0.55}
-Bảy phần tử đơn vị của $\mathbb{O}$ trên mặt phẳng Fano. Một mũi tên từ $e_r$ đến $e_s$ trên đường thẳng $\{r, s, u\}$ có nghĩa là $e_r e_s = e_u$. Trên một đường thẳng với các mũi tên $e_r \to e_s \to e_u$, ta cũng có $e_u e_r = e_s$. Tích ngược chiều mũi tên có dấu $-1$.
+Bảy đơn vị ảo của $\mathbb{O}$ trên mặt phẳng Fano. Một mũi tên từ $e_r$ đến $e_s$ trên đường thẳng $\{r, s, u\}$ có nghĩa là $e_r e_s = e_u$. Trên một đường thẳng với các mũi tên $e_r \to e_s \to e_u$, ta cũng có $e_u e_r = e_s$. Tích ngược chiều mũi tên có dấu $-1$.
 :::
 
 ::: example ex:ndpl-octonions (Ba số octonion có tích phụ thuộc vào cách đặt ngoặc)

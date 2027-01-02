@@ -16,7 +16,7 @@ Lenz đưa ra phân loại của ông năm 1954 và Barlotti làm mịn phân lo
 
 ## Đi tiếp từ đây
 
-Chương 7 dựng các không gian cực từ các tiên đề. Cameron ghi nhận rằng các không gian cực hạng $3$ có các mặt phẳng không phải là mặt phẳng Desargues có các mặt phẳng Moufang trên các vành chia thay phiên làm mặt phẳng [@cameronpps, Section 7.6]. Chương 8 dùng các số octonion tách của Mục 6.7 cho lục giác Cayley tách. Các mặt phẳng tịnh tiến của Mục 6.4 là điểm khởi đầu của lý thuyết khung trải trong các không gian xạ ảnh, và các bài giảng của Moorhouse theo lý thuyết này xa hơn.
+Chương 7 dựng các không gian cực từ các tiên đề. Cameron ghi nhận rằng nếu các mặt phẳng của một không gian cực hạng $3$ không phải là mặt phẳng Desargues, thì các mặt phẳng đó là các mặt phẳng Moufang trên các vành chia thay phiên [@cameronpps, Section 7.6]. Chương 8 dùng các số octonion tách của Mục 6.7 cho lục giác Cayley tách. Các mặt phẳng tịnh tiến của Mục 6.4 là điểm khởi đầu của lý thuyết khung trải trong các không gian xạ ảnh, và các bài giảng của Moorhouse theo lý thuyết này xa hơn.
 
 Mathlib có các trường hữu hạn dưới dạng `GaloisField` và các đại số quaternion dưới dạng `QuaternionAlgebra` [@mathlib2026]. Mathlib không có vành tam phân phẳng, tựa thể, gần trường hay vành thay phiên, và không có phép cộng tuyến có tâm của một mặt phẳng.
 

@@ -8,10 +8,10 @@ reviewed_by: ""
 
 Mục 6.3 mô tả các mặt phẳng tịnh tiến bằng một phép nhân. Mục này cho một mô tả thứ hai, không dùng tọa độ: bằng một tập các không gian con của một không gian vectơ. Với các khung trải trên một trường, đây là Định lý 3.1 trong các bài giảng của Moorhouse [@moorhouse2007]. Mô tả này cho thấy ngay rằng một mặt phẳng tịnh tiến hữu hạn có cấp là một lũy thừa của số nguyên tố, và đây là công cụ của Mục 6.5.
 
-Chương 3 đã định nghĩa các khung trải của một không gian vectơ (@def:vebl-spread), và Mục 3.7 đã nói rằng các khung trải cho các mặt phẳng. Ở đây ta giữ lời hứa đó. Ta cần nhiều hơn một phân hoạch của các vectơ khác $0$ một chút, vì không gian có thể vô hạn.
+Chương 3 đã định nghĩa các khung trải của một không gian vectơ (@def:vebl-spread), và Mục 3.7 đã nói rằng các khung trải cho các mặt phẳng. Ở đây ta giữ lời hứa đó. Ta cần nhiều hơn một chút so với một phân hoạch của tập các vectơ khác $0$, vì không gian có thể vô hạn.
 
 ::: theorem thm:ndpl-spread (Khung trải và mặt phẳng tịnh tiến) {lean="none: Mathlib has no spreads of a vector space; the tie waits for Math3/G25/Ch06NonDesarguesianPlanes.lean"}
-Giả sử $K$ là một vành chia và $V \ne 0$ là một không gian vectơ trái trên $K$. Giả sử $\Sigma$ là một tập gồm ít nhất ba không gian con của $V$ sao cho $V = S \oplus S'$ với hai phần tử khác nhau bất kỳ $S, S' \in \Sigma$, và mỗi vectơ của $V$ nằm trong một thành phần nào đó của $\Sigma$.
+Giả sử $K$ là một vành chia và $V \ne 0$ là một không gian vectơ trái trên $K$. Giả sử $\Sigma$ là một tập gồm ít nhất ba không gian con của $V$ sao cho $V = S \oplus S'$ với hai thành phần khác nhau bất kỳ $S, S' \in \Sigma$, và mỗi vectơ của $V$ nằm trong một thành phần nào đó của $\Sigma$.
 
 1. Các vectơ của $V$ làm các điểm và các lớp kề $v + S$ với $v \in V$ và $S \in \Sigma$ làm các đường thẳng tạo thành một mặt phẳng afin $A(\Sigma)$. Mặt phẳng mở rộng $\Pi(\Sigma)$ của mặt phẳng afin này là một mặt phẳng tịnh tiến đối với đường thẳng ở vô cực $l_\infty$ của nó. Các phép tịnh tiến là các ánh xạ $\tau_u \colon v \mapsto v + u$. Ánh xạ $u \mapsto \tau_u$ là một đẳng cấu từ $(V, +)$ lên nhóm phép tịnh tiến $T$, và ánh xạ này biến mỗi $S \in \Sigma$ lên một trong các nhóm $T_C$. Với mỗi $\lambda \in K$, ánh xạ $\tau_u \mapsto \tau_{\lambda u}$ thuộc hạt nhân của $T$.
 2. Giả sử $\Pi$ là một mặt phẳng tịnh tiến đối với một đường thẳng $l$, với nhóm phép tịnh tiến $T$ và hạt nhân $K$ của nhóm này. Khi đó $T$ là một không gian vectơ trái trên $K$, các nhóm $T_C$ với các điểm $C$ của $l$ tạo thành một tập $\Sigma$ có các tính chất trên, và $\Pi$ đẳng cấu với $\Pi(\Sigma)$.
@@ -31,7 +31,7 @@ Kế hoạch của chứng minh:
 
 Hai đường thẳng $u + S$ và $w + S$ với cùng một thành phần $S$ thì bằng nhau hoặc rời nhau, vì chúng là các lớp kề của cùng một nhóm con. Hai đường thẳng $u + S$ và $w + S'$ với $S \ne S'$ thì cắt nhau. Thật vậy, $V = S \oplus S'$, nên $w - u = s - s'$ với $s \in S$ và $s' \in S'$, và khi đó $u + s = w + s'$ nằm trên cả hai đường thẳng. Vậy hai đường thẳng song song, tức là bằng nhau hoặc rời nhau, khi và chỉ khi chúng là các lớp kề của cùng một thành phần. Cho $u$ là một điểm không nằm trên đường thẳng $w + S$. Khi đó $u + S$ là một đường thẳng qua $u$ không cắt $w + S$, và đó là đường thẳng duy nhất như vậy.
 
-Lấy hai thành phần $S \ne S'$ và các vectơ khác $0$ $s \in S$ và $s' \in S'$. Các điểm $0$, $s$ và $s'$ không cùng nằm trên một đường thẳng, vì đường thẳng qua $0$ và $s$ là $S$ và $s' \notin S$. Vậy $A(\Sigma)$ là một mặt phẳng afin. Theo @thm:rpp-affine-completion, mặt phẳng mở rộng $\Pi(\Sigma)$ của nó là một mặt phẳng xạ ảnh. Các điểm ở vô cực là các lớp đường thẳng song song, nên chúng tương ứng với các thành phần của $\Sigma$. Ta viết $C_S$ cho điểm ở vô cực của các đường thẳng $v + S$.
+Lấy hai thành phần $S \ne S'$ và các vectơ $s \in S$ và $s' \in S'$ khác $0$. Các điểm $0$, $s$ và $s'$ không cùng nằm trên một đường thẳng, vì đường thẳng qua $0$ và $s$ là $S$ và $s' \notin S$. Vậy $A(\Sigma)$ là một mặt phẳng afin. Theo @thm:rpp-affine-completion, mặt phẳng mở rộng $\Pi(\Sigma)$ của nó là một mặt phẳng xạ ảnh. Các điểm ở vô cực là các lớp đường thẳng song song, nên chúng tương ứng với các thành phần của $\Sigma$. Ta viết $C_S$ cho điểm ở vô cực của các đường thẳng $v + S$.
 
 *Phần 1, các phép tịnh tiến.* Cho $u \in V$. Ánh xạ $\tau_u$ biến đường thẳng $v + S$ lên đường thẳng $v + u + S$, nằm trong cùng một lớp. Vậy ánh xạ này là một phép cộng tuyến của $A(\Sigma)$ biến mỗi lớp đường thẳng song song lên chính lớp đó, và phép cộng tuyến này mở rộng thành một phép cộng tuyến của $\Pi(\Sigma)$ cố định mỗi điểm của $l_\infty$.
 
@@ -61,7 +61,7 @@ Khung trải của $\mathbb{F}_2^4$ từ @ex:vebl-f4-spread. $16$ vectơ là cá
 ## Cấp của một mặt phẳng tịnh tiến hữu hạn
 
 ::: corollary cor:ndpl-order (Cấp của một mặt phẳng tịnh tiến hữu hạn) {lean="none: this library has not stated it yet"}
-Giả sử $\Pi$ là một mặt phẳng tịnh tiến hữu hạn đối với một đường thẳng $l$. Khi đó hạt nhân $K$ của nó là một trường hữu hạn có $q$ phần tử với một lũy thừa của số nguyên tố $q$, và mỗi nhóm $T_C$ có cùng số chiều $d$ trên $K$. Cấp của $\Pi$ là $q^d$, và $T$ có $q^{2d}$ phần tử. Nói riêng, cấp của $\Pi$ là một lũy thừa của một số nguyên tố.
+Giả sử $\Pi$ là một mặt phẳng tịnh tiến hữu hạn đối với một đường thẳng $l$. Khi đó hạt nhân $K$ của nó là một trường hữu hạn có $q$ phần tử, trong đó $q$ là một lũy thừa của một số nguyên tố, và mỗi nhóm $T_C$ có cùng số chiều $d$ trên $K$. Cấp của $\Pi$ là $q^d$, và $T$ có $q^{2d}$ phần tử. Nói riêng, cấp của $\Pi$ là một lũy thừa của một số nguyên tố.
 :::
 
 ::: proof

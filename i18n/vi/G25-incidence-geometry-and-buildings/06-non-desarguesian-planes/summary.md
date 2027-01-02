@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/G25-incidence-geometry-and-buildings/06-non-desarguesian-planes/summary.md
-source_hash: "2769f167"
+source_hash: "336a82e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,6 +30,6 @@ reviewed_by: ""
 | $\mathcal{N}$ | gần trường cấp $q^2$ | @sec:ndpl-hughes |
 | $L_t$ | đường thẳng $x + y \circ t + z = 0$ của một mặt phẳng Hughes | @sec:ndpl-hughes |
 | $\bar a$, $t(a)$ | liên hợp và vết trong một đại số có một phép liên hợp | @sec:ndpl-doubling |
-| $\mathbb{O}$, $e_1, \dots, e_7$ | các số octonion và các phần tử đơn vị của chúng | @sec:ndpl-doubling |
+| $\mathbb{O}$, $e_1, \dots, e_7$ | các số octonion và các đơn vị ảo của chúng | @sec:ndpl-doubling |
 | $(x, y, z)$ | kết hợp tử $(xy)z - x(yz)$ | @sec:ndpl-moufang |
 | $\mathcal{T}(\Pi)$ | tập các cặp $(C, l)$ mà với chúng $\Pi$ là $(C, l)$-bắc cầu | @sec:ndpl-classes |

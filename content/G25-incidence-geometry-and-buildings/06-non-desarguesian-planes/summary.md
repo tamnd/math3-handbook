@@ -26,6 +26,6 @@ title: Summary
 | $\mathcal{N}$ | the near-field of order $q^2$ | @sec:ndpl-hughes |
 | $L_t$ | the line $x + y \circ t + z = 0$ of a Hughes plane | @sec:ndpl-hughes |
 | $\bar a$, $t(a)$ | the conjugate and the trace in an algebra with a conjugation | @sec:ndpl-doubling |
-| $\mathbb{O}$, $e_1, \dots, e_7$ | the octonions and their units | @sec:ndpl-doubling |
+| $\mathbb{O}$, $e_1, \dots, e_7$ | the octonions and their imaginary units | @sec:ndpl-doubling |
 | $(x, y, z)$ | the associator $(xy)z - x(yz)$ | @sec:ndpl-moufang |
 | $\mathcal{T}(\Pi)$ | the set of the pairs $(C, l)$ for which $\Pi$ is $(C, l)$-transitive | @sec:ndpl-classes |

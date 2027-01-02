@@ -1,5 +1,5 @@
 ---
-title: "Mặt phẳng phi Desargues"
+title: "Mặt phẳng không Desargues"
 source: content/G25-incidence-geometry-and-buildings/06-non-desarguesian-planes/index.md
 source_hash: "7d6504a8"
 translator: agent

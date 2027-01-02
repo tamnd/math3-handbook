@@ -25,9 +25,9 @@ A **quasifield** is a set $Q$ with two operations $+$ and $\circ$ and the follow
 A quasifield in which $\circ$ is associative is called a near-field.
 :::
 
-With $m' = 0$, rule 6 says that for $a \ne 0$ the equation $a \circ x = c$ has exactly one solution. We write $m \circ x + b$ for $(m \circ x) + b$. A division ring is a quasifield, since $m x = m' x + c$ means $(m - m') x = c$. By Section 6.1 the product @eq:ndpl-nine makes $\mathbb{F}_9$ a near-field, and it is not a division ring. If $Q$ is finite, rule 6 follows from the others: the map $x \mapsto m \circ x - m' \circ x$ is injective, since $m \circ d = m' \circ d$ with $d \ne 0$ gives $m = m'$ by rule 5, and $m \circ x - m \circ y = m \circ (x - y)$ by rule 4.
+With $m' = 0$, property 6 says that for $a \ne 0$ the equation $a \circ x = c$ has exactly one solution. We write $m \circ x + b$ for $(m \circ x) + b$. A division ring is a quasifield, since $m x = m' x + c$ means $(m - m') x = c$. By Section 6.1 the product @eq:ndpl-nine makes $\mathbb{F}_9$ a near-field, and it is not a division ring. If $Q$ is finite, property 6 follows from the others: the map $x \mapsto m \circ x - m' \circ x$ is injective, since $m \circ d = m' \circ d$ with $d \ne 0$ gives $m = m'$ by property 5, and $m \circ x - m \circ y = m \circ (x - y)$ by property 4.
 
-In a near-field each $a \ne 0$ has an inverse from both sides. Let $a'$ be the solution of $x \circ a = 1$. Then $(a \circ a') \circ a = a \circ (a' \circ a) = a = 1 \circ a$, so $a \circ a' = 1$ by rule 5. We write $a^{-1} = a'$.
+In a near-field each $a \ne 0$ has an inverse from both sides. Let $a'$ be the solution of $x \circ a = 1$. Then $(a \circ a') \circ a = a \circ (a' \circ a) = a = 1 \circ a$, so $a \circ a' = 1$ by property 5. We write $a^{-1} = a'$.
 
 ## The translations
 
@@ -73,9 +73,9 @@ Let $Q$ be a quasifield. The following are equivalent.
 :::
 
 ::: proof
-*1 implies 2.* Let $a \ne 0$, and let $h_a(x, y) = (x, a \circ y)$, $h_a(m) = (a \circ m)$ and $h_a(\infty) = (\infty)$. By rule 4 and associativity
+*1 implies 2.* Let $a \ne 0$, and let $h_a(x, y) = (x, a \circ y)$, $h_a(m) = (a \circ m)$ and $h_a(\infty) = (\infty)$. By property 4 and associativity
 $$ a \circ (m \circ x + b) = (a \circ m) \circ x + a \circ b , $$ {#eq:ndpl-h}
-so $h_a$ maps $[m, b]$ onto $[a \circ m, a \circ b]$. It maps each $[c]$ onto itself and $l_\infty$ onto itself. It is a bijection of the points with the inverse $h_{a^{-1}}$, so it is a collineation. It fixes each point $(x, 0)$ and the point $(0)$ of $[0, 0]$, and each line through $(\infty)$. So $h_a \in \Gamma((\infty), [0, 0])$. The lines through $(\infty)$ are the lines $[c]$ and $l_\infty$. On $[c]$ take $(c, y)$ and $(c, y')$ with $y, y' \ne 0$. Let $a$ solve $a \circ y = y'$ by rule 5. Then $a \ne 0$ and $h_a(c, y) = (c, y')$. On $l_\infty$ take $(m)$ and $(m')$ with $m, m' \ne 0$, and $a$ with $a \circ m = m'$.
+so $h_a$ maps $[m, b]$ onto $[a \circ m, a \circ b]$. It maps each $[c]$ onto itself and $l_\infty$ onto itself. It is a bijection of the points with the inverse $h_{a^{-1}}$, so it is a collineation. It fixes each point $(x, 0)$ and the point $(0)$ of $[0, 0]$, and each line through $(\infty)$. So $h_a \in \Gamma((\infty), [0, 0])$. The lines through $(\infty)$ are the lines $[c]$ and $l_\infty$. On $[c]$ take $(c, y)$ and $(c, y')$ with $y, y' \ne 0$. Let $a$ solve $a \circ y = y'$ by property 5. Then $a \ne 0$ and $h_a(c, y) = (c, y')$. On $l_\infty$ take $(m)$ and $(m')$ with $m, m' \ne 0$, and $a$ with $a \circ m = m'$.
 
 *2 implies 1.* Let $a \ne 0$. By 2 there is $h \in \Gamma((\infty), [0, 0])$ with $h(0, 1) = (0, a)$, since both points lie on $[0]$ and not on $[0, 0]$. The map $h$ fixes each line $[x]$, and it fixes $(0)$, so it maps each line $[0, y]$ onto a line $[0, y']$. So $h(x, y) = (x, \varphi(y))$ for a map $\varphi$ with $\varphi(0) = 0$ and $\varphi(1) = a$. The line $l_\infty$ passes through the centre, so $h$ maps $(m)$ to a point $(m')$. It fixes $O$, so it maps $[m, 0]$ onto $[m', 0]$, and $\varphi(m \circ x) = m' \circ x$ for all $x$. With $x = 1$ we get $m' = \varphi(m)$. So $\varphi(m \circ x) = \varphi(m) \circ x$ for all $m$ and $x$. With $m = 1$ this gives $\varphi(x) = a \circ x$. So $a \circ (m \circ x) = (a \circ m) \circ x$. For $a = 0$ both sides are $0$.
 
@@ -112,6 +112,6 @@ The translation group $T$ of $\Pi(Q)$ is the group $Q \times Q$ with the sum of 
 
 ::: check chk:ndpl-quasifield
 1. In the plane of Section 6.1, give the translation that maps $(1, 2)$ to $(i, 0)$, and find its centre.
-2. Which rules of @def:ndpl-quasifield fail for the integers with the usual sum and product?
+2. Which properties of @def:ndpl-quasifield fail for the integers with the usual sum and product?
 3. In the proof of "2 implies 1" in @prop:ndpl-associative, why does $h$ map the line $[0, y]$ onto a line $[0, y']$?
 :::

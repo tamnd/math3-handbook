@@ -1,7 +1,7 @@
 ---
 title: "Tựa thể và mặt phẳng tịnh tiến"
 source: content/G25-incidence-geometry-and-buildings/06-non-desarguesian-planes/03-ndpl-quasifield.md
-source_hash: "f4b2f53b"
+source_hash: "0fb72fe5"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,9 +29,9 @@ Một **tựa thể** là một tập $Q$ với hai phép toán $+$ và $\circ$ 
 Một tựa thể trong đó $\circ$ có tính kết hợp được gọi là một gần trường.
 :::
 
-Với $m' = 0$, quy tắc 6 nói rằng với $a \ne 0$, phương trình $a \circ x = c$ có đúng một nghiệm. Ta viết $m \circ x + b$ cho $(m \circ x) + b$. Một vành chia là một tựa thể, vì $m x = m' x + c$ nghĩa là $(m - m') x = c$. Theo Mục 6.1, phép nhân @eq:ndpl-nine biến $\mathbb{F}_9$ thành một gần trường, và gần trường này không phải là một vành chia. Nếu $Q$ hữu hạn, thì quy tắc 6 suy ra từ các quy tắc khác: ánh xạ $x \mapsto m \circ x - m' \circ x$ là đơn ánh, vì theo quy tắc 5, $m \circ d = m' \circ d$ với $d \ne 0$ cho $m = m'$, và theo quy tắc 4, $m \circ x - m \circ y = m \circ (x - y)$.
+Với $m' = 0$, tính chất 6 nói rằng với $a \ne 0$, phương trình $a \circ x = c$ có đúng một nghiệm. Ta viết $m \circ x + b$ để chỉ $(m \circ x) + b$. Một vành chia là một tựa thể, vì $m x = m' x + c$ nghĩa là $(m - m') x = c$. Theo Mục 6.1, phép nhân @eq:ndpl-nine biến $\mathbb{F}_9$ thành một gần trường, và gần trường này không phải là một vành chia. Nếu $Q$ hữu hạn, thì tính chất 6 suy ra từ các tính chất khác: ánh xạ $x \mapsto m \circ x - m' \circ x$ là đơn ánh, vì theo tính chất 5, $m \circ d = m' \circ d$ với $d \ne 0$ cho $m = m'$, và theo tính chất 4, $m \circ x - m \circ y = m \circ (x - y)$.
 
-Trong một gần trường, mỗi $a \ne 0$ có một phần tử nghịch đảo từ cả hai phía. Cho $a'$ là nghiệm của $x \circ a = 1$. Khi đó $(a \circ a') \circ a = a \circ (a' \circ a) = a = 1 \circ a$, nên theo quy tắc 5, $a \circ a' = 1$. Ta viết $a^{-1} = a'$.
+Trong một gần trường, mỗi $a \ne 0$ có một phần tử nghịch đảo từ cả hai phía. Cho $a'$ là nghiệm của $x \circ a = 1$. Khi đó $(a \circ a') \circ a = a \circ (a' \circ a) = a = 1 \circ a$, nên theo tính chất 5, $a \circ a' = 1$. Ta viết $a^{-1} = a'$.
 
 ## Các phép tịnh tiến
 
@@ -77,9 +77,9 @@ Giả sử $Q$ là một tựa thể. Các điều sau là tương đương.
 :::
 
 ::: proof
-*1 kéo theo 2.* Giả sử $a \ne 0$, và đặt $h_a(x, y) = (x, a \circ y)$, $h_a(m) = (a \circ m)$ và $h_a(\infty) = (\infty)$. Theo quy tắc 4 và tính kết hợp,
+*1 kéo theo 2.* Giả sử $a \ne 0$, và đặt $h_a(x, y) = (x, a \circ y)$, $h_a(m) = (a \circ m)$ và $h_a(\infty) = (\infty)$. Theo tính chất 4 và tính kết hợp,
 $$ a \circ (m \circ x + b) = (a \circ m) \circ x + a \circ b , $$ {#eq:ndpl-h}
-nên $h_a$ biến $[m, b]$ lên $[a \circ m, a \circ b]$. Ánh xạ này biến mỗi $[c]$ lên chính nó và biến $l_\infty$ lên chính nó. Ánh xạ này là một song ánh trên các điểm với ánh xạ ngược $h_{a^{-1}}$, nên là một phép cộng tuyến. Phép cộng tuyến này cố định mỗi điểm $(x, 0)$ và điểm $(0)$ của $[0, 0]$, và mỗi đường thẳng qua $(\infty)$. Vậy $h_a \in \Gamma((\infty), [0, 0])$. Các đường thẳng qua $(\infty)$ là các đường thẳng $[c]$ và $l_\infty$. Trên $[c]$, lấy $(c, y)$ và $(c, y')$ với $y, y' \ne 0$. Theo quy tắc 5, cho $a$ là nghiệm của $a \circ y = y'$. Khi đó $a \ne 0$ và $h_a(c, y) = (c, y')$. Trên $l_\infty$, lấy $(m)$ và $(m')$ với $m, m' \ne 0$, và lấy $a$ với $a \circ m = m'$.
+nên $h_a$ biến $[m, b]$ lên $[a \circ m, a \circ b]$. Ánh xạ này biến mỗi $[c]$ lên chính nó và biến $l_\infty$ lên chính nó. Ánh xạ này là một song ánh trên các điểm với ánh xạ ngược $h_{a^{-1}}$, nên là một phép cộng tuyến. Phép cộng tuyến này cố định mỗi điểm $(x, 0)$ và điểm $(0)$ của $[0, 0]$, và mỗi đường thẳng qua $(\infty)$. Vậy $h_a \in \Gamma((\infty), [0, 0])$. Các đường thẳng qua $(\infty)$ là các đường thẳng $[c]$ và $l_\infty$. Trên $[c]$, lấy $(c, y)$ và $(c, y')$ với $y, y' \ne 0$. Theo tính chất 5, cho $a$ là nghiệm của $a \circ y = y'$. Khi đó $a \ne 0$ và $h_a(c, y) = (c, y')$. Trên $l_\infty$, lấy $(m)$ và $(m')$ với $m, m' \ne 0$, và lấy $a$ với $a \circ m = m'$.
 
 *2 kéo theo 1.* Giả sử $a \ne 0$. Theo 2, có $h \in \Gamma((\infty), [0, 0])$ với $h(0, 1) = (0, a)$, vì cả hai điểm nằm trên $[0]$ và không nằm trên $[0, 0]$. Ánh xạ $h$ cố định mỗi đường thẳng $[x]$, và cố định $(0)$, nên biến mỗi đường thẳng $[0, y]$ lên một đường thẳng $[0, y']$. Vậy $h(x, y) = (x, \varphi(y))$ với một ánh xạ $\varphi$ thỏa $\varphi(0) = 0$ và $\varphi(1) = a$. Đường thẳng $l_\infty$ đi qua tâm, nên $h$ biến $(m)$ thành một điểm $(m')$. Ánh xạ $h$ cố định $O$, nên biến $[m, 0]$ lên $[m', 0]$, và $\varphi(m \circ x) = m' \circ x$ với mọi $x$. Với $x = 1$, ta được $m' = \varphi(m)$. Vậy $\varphi(m \circ x) = \varphi(m) \circ x$ với mọi $m$ và $x$. Với $m = 1$, điều này cho $\varphi(x) = a \circ x$. Vậy $a \circ (m \circ x) = (a \circ m) \circ x$. Với $a = 0$, cả hai vế bằng $0$.
 
@@ -116,6 +116,6 @@ Nhóm phép tịnh tiến $T$ của $\Pi(Q)$ là nhóm $Q \times Q$ với phép 
 
 ::: check chk:ndpl-quasifield
 1. Trong mặt phẳng của Mục 6.1, hãy nêu phép tịnh tiến biến $(1, 2)$ thành $(i, 0)$, và tìm tâm của phép tịnh tiến đó.
-2. Những quy tắc nào của @def:ndpl-quasifield không đúng cho các số nguyên với phép cộng và phép nhân thông thường?
+2. Những tính chất nào của @def:ndpl-quasifield không đúng cho các số nguyên với phép cộng và phép nhân thông thường?
 3. Trong chứng minh của "2 kéo theo 1" trong @prop:ndpl-associative, vì sao $h$ biến đường thẳng $[0, y]$ lên một đường thẳng $[0, y']$?
 :::

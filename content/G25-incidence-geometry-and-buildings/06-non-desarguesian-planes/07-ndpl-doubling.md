@@ -16,7 +16,7 @@ Let $Q$ be an associative algebra over $F$, and let $a \mapsto \bar a$ be an $F$
 
 We call $t(a)$ the trace and $N(a)$ the norm of $a$. Here are the two examples that we need.
 
-- Let $F$ have characteristic not $2$, and let $Q = (\alpha, \beta)_F$ be a quaternion algebra (@def:csa-quaternion-algebra), with $\bar x = x_0 - x_1 i - x_2 j - x_3 ij$. Then $t(x) = 2 x_0$, the norm is the norm of @eq:csa-norm, and rule 1 is part 1 of @prop:csa-quaternion-norm. For $F = \mathbb{R}$ and $\alpha = \beta = -1$ this is $\mathbb{H}$, with $N(x) = x_0^2 + x_1^2 + x_2^2 + x_3^2$.
+- Let $F$ have characteristic not $2$, and let $Q = (\alpha, \beta)_F$ be a quaternion algebra (@def:csa-quaternion-algebra), with $\bar x = x_0 - x_1 i - x_2 j - x_3 ij$. Then $t(x) = 2 x_0$, the norm is the norm of @eq:csa-norm, the first half of rule 1 is clear, and the second half is part 1 of @prop:csa-quaternion-norm. For $F = \mathbb{R}$ and $\alpha = \beta = -1$ this is $\mathbb{H}$, with $N(x) = x_0^2 + x_1^2 + x_2^2 + x_3^2$.
 - Let $F$ be any field and $Q = M_2(F)$. For a matrix $a$ with rows $(a_{11}, a_{12})$ and $(a_{21}, a_{22})$, let $\bar a$ be the adjugate, with rows $(a_{22}, -a_{12})$ and $(-a_{21}, a_{11})$. Then $t(a)$ is the trace of $a$ and $N(a) = \det a$, and $\overline{ab} = \bar b \, \bar a$ is the rule for the adjugate of a product. This example works in characteristic $2$ too.
 
 Three facts follow from the rules. First, the norm is multiplicative:
@@ -95,7 +95,7 @@ $$ e_1 e_2 = e_3, \ e_1 e_4 = e_5, \ e_1 e_7 = e_6, \ e_2 e_4 = e_6, \ e_2 e_5 =
 For example, $e_1 e_7 = (i, 0)(0, ij) = (0, (ij) i) = (0, j) = e_6$, since $(ij) i = -i^2 j = j$. Each rule $e_r e_s = e_u$ comes with its cyclic shifts $e_s e_u = e_r$ and $e_u e_r = e_s$. Each triple $\{r, s, u\}$ of the seven rules is a line of the Fano plane on the points $1, \dots, 7$, and @fig:ndpl-fano draws the lines with arrows.
 
 ::: figure fig:ndpl-fano {fig=g25-ndpl-fano width=0.55}
-The seven units of $\mathbb{O}$ on the Fano plane. An arrow from $e_r$ to $e_s$ on the line $\{r, s, u\}$ means $e_r e_s = e_u$. On a line with the arrows $e_r \to e_s \to e_u$ we also have $e_u e_r = e_s$. The product against the arrow has the sign $-1$.
+The seven imaginary units of $\mathbb{O}$ on the Fano plane. An arrow from $e_r$ to $e_s$ on the line $\{r, s, u\}$ means $e_r e_s = e_u$. On a line with the arrows $e_r \to e_s \to e_u$ we also have $e_u e_r = e_s$. The product against the arrow has the sign $-1$.
 :::
 
 ::: example ex:ndpl-octonions (Three octonions whose product depends on the brackets)

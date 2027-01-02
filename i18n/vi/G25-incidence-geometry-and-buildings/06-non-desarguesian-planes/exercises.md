@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/G25-incidence-geometry-and-buildings/06-non-desarguesian-planes/exercises.md
-source_hash: "5b1b822b"
+source_hash: "eec940b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Giả sử $q$ lẻ và $E = \mathbb{F}_{q^2}$.
 :::
 
 ::: exercise exr:ndpl-moulton-laws {level=2}
-Trong mặt phẳng Moulton với phép toán tam phân @eq:ndpl-moulton, đặt $m \circ x = T(m, x, 0)$. Chứng minh rằng $\circ$ có tính kết hợp và $1$ là một phần tử đơn vị. Chứng minh rằng cả hai luật phân phối đều không đúng. Những quy tắc nào của @def:ndpl-quasifield đúng?
+Trong mặt phẳng Moulton với phép toán tam phân @eq:ndpl-moulton, đặt $m \circ x = T(m, x, 0)$. Chứng minh rằng $\circ$ có tính kết hợp và $1$ là một phần tử đơn vị. Chứng minh rằng cả hai luật phân phối đều không đúng. Những tính chất nào của @def:ndpl-quasifield đúng?
 :::
 
 ::: exercise exr:ndpl-dual-translation {level=2}

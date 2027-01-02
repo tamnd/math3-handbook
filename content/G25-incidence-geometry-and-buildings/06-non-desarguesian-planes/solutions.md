@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:ndpl-quasifield
 1. It is $\tau_{u, v}$ with $u = i - 1 = 2 + i$ and $v = 0 - 2 = 1$. It maps $(0, 0)$ to $(2 + i, 1)$, so its centre is the point $(m)$ of the line $[m, 0]$ through these two points. Then $m \circ (2 + i) = 1$, and the table gives $m = 1 + 2i$. The centre is $(1 + 2i)$.
-2. Rules 1 to 4 hold. Rule 5 fails: $x \cdot 2 = 1$ has no solution. Rule 6 fails: $2x = 0 \cdot x + 1$ has no solution.
+2. Properties 1 to 4 hold. Property 5 fails: $x \cdot 2 = 1$ has no solution. Property 6 fails: $2x = 0 \cdot x + 1$ has no solution.
 3. The lines $[0, y]$ are the lines through $(0)$ other than $l_\infty$. The map $h$ fixes $(0)$, since $(0)$ is on the axis $[0, 0]$, and it fixes $l_\infty$, since $l_\infty$ passes through the centre $(\infty)$. So it maps a line through $(0)$ other than $l_\infty$ onto such a line.
 :::
 
@@ -88,13 +88,13 @@ Let $\delta(m, x) = 1$ if $m < 0$ and $x < 0$, and $\delta(m, x) = 0$ otherwise.
 
 The left law fails, by @ex:ndpl-moulton. The right law fails: $(-1 + 2) \circ (-1) = -1$, but $(-1) \circ (-1) + 2 \circ (-1) = 2 - 2 = 0$.
 
-Rules 1, 2 and 3 of @def:ndpl-quasifield hold, and rule 4 fails. Rule 5 holds: for $a > 0$ the map $x \mapsto x \circ a = xa$ is a bijection of $\mathbb{R}$, and for $a < 0$ the map $x \mapsto x \circ a$ is continuous, strictly decreasing and unbounded in both directions. Rule 6 holds, since $T(m, x, b) = m \circ x + b$ and rule 3 of @def:ndpl-ternary holds in the plane of Moulton.
+Properties 1, 2 and 3 of @def:ndpl-quasifield hold, and property 4 fails. Property 5 holds: for $a > 0$ the map $x \mapsto x \circ a = xa$ is a bijection of $\mathbb{R}$, and for $a < 0$ the map $x \mapsto x \circ a$ is continuous, strictly decreasing and unbounded in both directions. Property 6 holds, since $T(m, x, b) = m \circ x + b$ and rule 3 of @def:ndpl-ternary holds in the plane of Moulton.
 :::
 
 ::: solution exr:ndpl-dual-translation
 Let $s_a$ be the shear. It maps the point $(x, m \circ x + b)$ of $[m, b]$ to $(x, m \circ x + a \circ x + b) = (x, (m + a) \circ x + b)$, and $(m)$ to $(m + a)$. So it maps $[m, b]$ onto $[m + a, b]$. It maps $[c]$ onto itself, and $l_\infty$ onto itself. Its inverse is $s_{-a}$. So $s_a$ is a collineation. It fixes each point $(0, y)$ of $[0]$ and the point $(\infty)$, and each line $[c]$ through $(\infty)$. So it lies in $\Gamma((\infty), [0])$.
 
-Let $P = (x, y)$ and $P' = (x, y')$ be two points of a line $[x]$ through $(\infty)$, with $x \ne 0$. By rule 5 there is $a$ with $a \circ x = y' - y$, and then $s_a(P) = P'$. On $l_\infty$ take $(m)$ and $(m')$. Then $s_{m' - m}$ maps $(m)$ to $(m')$. So $\Pi(Q)$ is $((\infty), [0])$-transitive. The translation $\tau_{c, 0}$ maps $[0]$ to $[c]$ and fixes $(\infty)$. By the transport step in the proof of @thm:ndpl-moufang, $\Pi(Q)$ is $((\infty), [c])$-transitive. By @thm:ndpl-quasifield it is $((\infty), l_\infty)$-transitive.
+Let $P = (x, y)$ and $P' = (x, y')$ be two points of a line $[x]$ through $(\infty)$, with $x \ne 0$. By property 5 there is $a$ with $a \circ x = y' - y$, and then $s_a(P) = P'$. On $l_\infty$ take $(m)$ and $(m')$. Then $s_{m' - m}$ maps $(m)$ to $(m')$. So $\Pi(Q)$ is $((\infty), [0])$-transitive. The translation $\tau_{c, 0}$ maps $[0]$ to $[c]$ and fixes $(\infty)$. By the transport step in the proof of @thm:ndpl-moufang, $\Pi(Q)$ is $((\infty), [c])$-transitive. By @thm:ndpl-quasifield it is $((\infty), l_\infty)$-transitive.
 
 In the dual plane, $(\infty)$ is a line $l^*$, and the lines through $(\infty)$ are the points of $l^*$. A collineation with centre $C$ and axis $l$ is, in the dual plane, one with the centre $l$ and the axis $C$. It remains to compare the two kinds of transitivity.
 
@@ -112,9 +112,9 @@ The test `TestReguli` of `examples/G25/ternary` lists the $130$ subspaces of dim
 :::
 
 ::: solution exr:ndpl-quasifield-order
-Let $a \ne 0$ and $L_a(x) = a \circ x$. The map $L_a$ is additive by rule 4. By rule 6 with $m' = 0$, the equation $a \circ x = c$ has exactly one solution for each $c$, so $L_a$ is bijective. Also $L_a(1) = a$. So $a$ and $1$ have the same additive order $p$, and $p$ is finite since $Q$ is finite.
+Let $a \ne 0$ and $L_a(x) = a \circ x$. The map $L_a$ is additive by property 4. By property 6 with $m' = 0$, the equation $a \circ x = c$ has exactly one solution for each $c$, so $L_a$ is bijective. Also $L_a(1) = a$. So $a$ and $1$ have the same additive order $p$, and $p$ is finite since $Q$ is finite.
 
-Suppose that $p = rs$ with $1 < r, s < p$. Then $r \cdot 1 \ne 0$ and $s \cdot 1 \ne 0$. By rule 4, $(r \cdot 1) \circ (s \cdot 1) = s \cdot ((r \cdot 1) \circ 1) = rs \cdot 1 = 0$. But $0$ is the only solution of $(r \cdot 1) \circ x = 0$, so $s \cdot 1 = 0$, a contradiction. So $p$ is a prime. Then $(Q, +)$ is an abelian group in which $p x = 0$ for each $x$. So it is a vector space over $\mathbb{F}_p$, of finite dimension $n$, and $|Q| = p^n$.
+Suppose that $p = rs$ with $1 < r, s < p$. Then $r \cdot 1 \ne 0$ and $s \cdot 1 \ne 0$. By property 4, $(r \cdot 1) \circ (s \cdot 1) = s \cdot ((r \cdot 1) \circ 1) = rs \cdot 1 = 0$. But $0$ is the only solution of $(r \cdot 1) \circ x = 0$, so $s \cdot 1 = 0$, a contradiction. So $p$ is a prime. Then $(Q, +)$ is an abelian group in which $p x = 0$ for each $x$. So it is a vector space over $\mathbb{F}_p$, of finite dimension $n$, and $|Q| = p^n$.
 :::
 
 ::: solution exr:ndpl-octonion-norm

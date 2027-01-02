@@ -42,7 +42,7 @@ Những luật nào còn đúng? Ta viết $\varphi_a$ cho ánh xạ đồng nh�
 
 1. *Phần tử đơn vị và số 0.* $1 \circ b = b$, $0 \circ b = 0$, và $b \circ 1 = b$, $b \circ 0 = 0$, vì $\varphi_b$ cố định $0$ và $1$.
 2. *Luật phân phối trái.* $a \circ (b + c) = a \circ b + a \circ c$, vì $\varphi_a$ bảo toàn phép cộng.
-3. *Tính kết hợp.* Trước hết, $a \circ b$ có cùng lớp bình phương với $a b$. Điều này hiển nhiên nếu $\varphi_a$ là ánh xạ đồng nhất. Nếu không, $a b^3 = (a b) \cdot b^2$, và $b^2$ là một bình phương, nên $a b^3$ là một bình phương khi và chỉ khi $a b$ là một bình phương. Vậy với $a, b \ne 0$, phần tử $a \circ b$ là một bình phương khi và chỉ khi $a$ và $b$ cùng là bình phương hoặc cùng không phải là bình phương. Trong mỗi trường hợp của bốn trường hợp, $\varphi_{a \circ b} = \varphi_a \varphi_b$: với hai phần tử không phải là bình phương, cả hai vế là ánh xạ đồng nhất, vì ánh xạ Frobenius có cấp $2$. Với $a, b \ne 0$, ta được
+3. *Tính kết hợp.* Trước hết, $a \circ b$ có cùng lớp bình phương với $a b$. Điều này hiển nhiên nếu $\varphi_a$ là ánh xạ đồng nhất. Nếu không, $a b^3 = (a b) \cdot b^2$, và $b^2$ là một bình phương, nên $a b^3$ là một bình phương khi và chỉ khi $a b$ là một bình phương. Vậy với $a, b \ne 0$, phần tử $a \circ b$ là một bình phương khi và chỉ khi $a$ và $b$ cùng là bình phương hoặc cùng không phải là bình phương. Trong cả bốn trường hợp, $\varphi_{a \circ b} = \varphi_a \varphi_b$: với hai phần tử không phải là bình phương, cả hai vế là ánh xạ đồng nhất, vì ánh xạ Frobenius có cấp $2$. Với $a, b \ne 0$, ta được
 $$ (a \circ b) \circ c = a \varphi_a(b) \cdot \varphi_a \varphi_b(c) = a \, \varphi_a\bigl(b \varphi_b(c)\bigr) = a \circ (b \circ c) , $$ {#eq:ndpl-nine-assoc}
 vì $\varphi_a$ bảo toàn phép nhân. Nếu $a = 0$ hoặc $b = 0$, cả hai vế bằng $0$.
 4. *Phép chia.* Giả sử $a \ne 0$. Phương trình $a \circ x = c$ có nghiệm duy nhất $x = \varphi_a^{-1}(a^{-1} c)$. Phương trình $x \circ a = c$ cũng có đúng một nghiệm. Ánh xạ $x \mapsto x \circ a$ là đơn ánh: nếu $x \circ a = y \circ a \ne 0$, thì theo bước 3, $x a$ và $y a$ có cùng lớp bình phương, nên $x$ và $y$ có cùng lớp, do đó $\varphi_x = \varphi_y$ và $x = y$. Một đơn ánh từ một tập hữu hạn vào chính tập đó là toàn ánh.
@@ -59,7 +59,7 @@ Phép cộng và phép nhân mới cho một mặt phẳng theo cùng cách như
 
 Có $81 + 9 + 1 = 91$ điểm và $91$ đường thẳng, và mỗi đường thẳng có $10$ điểm. Đây là lý do vì sao hai điểm $(x, y)$ và $(x', y')$ với $x \ne x'$ cùng nằm trên đúng một đường thẳng. Đường thẳng $[m, b]$ chứa cả hai điểm khi và chỉ khi $m \circ x + b = y$ và $m \circ x' + b = y'$. Theo luật phân phối trái, $m \circ x = m \circ (x - x') + m \circ x'$, nên hai phương trình này nói rằng $m \circ (x - x') = y - y'$ và $b = y - m \circ x$. Theo bước 4, có đúng một $m$, và khi đó có đúng một $b$. Mục 6.3 kiểm tra mọi trường hợp khác cho mỗi phép nhân như vậy (@thm:ndpl-quasifield), và chương trình kiểm tra P1 đến P3 cho mặt phẳng này.
 
-Ta viết $m \circ x + b$ cho $(m \circ x) + b$. Hệ số góc đứng bên trái $x$. Nếu ta đặt hệ số góc ở bên phải, thì lập luận trên sẽ cần $x \circ m - x' \circ m = (x - x') \circ m$. Đây là luật phân phối phải, và luật này không đúng.
+Ta viết $m \circ x + b$ để chỉ $(m \circ x) + b$. Hệ số góc đứng bên trái $x$. Nếu ta đặt hệ số góc ở bên phải, thì lập luận trên sẽ cần $x \circ m - x' \circ m = (x - x') \circ m$. Đây là luật phân phối phải, và luật này không đúng.
 
 ## Hình không khép lại
 

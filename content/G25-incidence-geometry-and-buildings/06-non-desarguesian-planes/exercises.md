@@ -26,7 +26,7 @@ Let $q$ be odd and $E = \mathbb{F}_{q^2}$.
 :::
 
 ::: exercise exr:ndpl-moulton-laws {level=2}
-In Moulton's plane with the ternary operation @eq:ndpl-moulton, let $m \circ x = T(m, x, 0)$. Show that $\circ$ is associative and that $1$ is a unit. Show that both distributive laws fail. Which rules of @def:ndpl-quasifield hold?
+In Moulton's plane with the ternary operation @eq:ndpl-moulton, let $m \circ x = T(m, x, 0)$. Show that $\circ$ is associative and that $1$ is a unit. Show that both distributive laws fail. Which properties of @def:ndpl-quasifield hold?
 :::
 
 ::: exercise exr:ndpl-dual-translation {level=2}

@@ -71,7 +71,7 @@ Quy tắc 5. Giả sử $x \ne x'$. Các điểm $(x, y)$ và $(x', y')$ khác n
 
 *Phần 2, P1.* Mỗi đường thẳng $[m, b]$ có đúng một điểm với tọa độ thứ nhất cho trước, và đúng một điểm trên $l_\infty$. Cho $P \ne Q$ là các điểm.
 
-- $P = (x, y)$ và $Q = (x', y')$. Nếu $x = x'$, thì $[x]$ chứa cả hai điểm, và không đường thẳng nào khác chứa cả hai: $l_\infty$ không chứa điểm nào trong hai điểm, $[c]$ với $c \ne x$ không chứa điểm nào trong hai điểm, và $[m, b]$ chứa nhiều nhất một trong hai điểm. Nếu $x \ne x'$, thì không đường thẳng $[c]$ nào và không phải $l_\infty$ chứa cả hai điểm, và theo quy tắc 5, $[m, b]$ chứa cả hai điểm với đúng một cặp $(m, b)$.
+- $P = (x, y)$ và $Q = (x', y')$. Nếu $x = x'$, thì $[x]$ chứa cả hai điểm, và không đường thẳng nào khác chứa cả hai: $l_\infty$ không chứa điểm nào trong hai điểm, $[c]$ với $c \ne x$ không chứa điểm nào trong hai điểm, và $[m, b]$ chứa nhiều nhất một trong hai điểm. Nếu $x \ne x'$, thì không có đường thẳng $[c]$ nào chứa cả hai điểm, $l_\infty$ cũng không chứa cả hai điểm, và theo quy tắc 5, $[m, b]$ chứa cả hai điểm với đúng một cặp $(m, b)$.
 - $P = (x, y)$ và $Q = (m)$. Các đường thẳng $[c]$ và $l_\infty$ không chứa cả hai điểm. Đường thẳng $[m', b]$ chứa $(m)$ chỉ khi $m' = m$, và theo quy tắc 4, $[m, b]$ chứa $(x, y)$ với đúng một $b$.
 - $P = (x, y)$ và $Q = (\infty)$. Chỉ có $[x]$ chứa cả hai điểm.
 - $P$ và $Q$ cùng nằm trên $l_\infty$. Chỉ có $l_\infty$ chứa cả hai điểm, vì mỗi đường thẳng khác có đúng một điểm trên $l_\infty$.

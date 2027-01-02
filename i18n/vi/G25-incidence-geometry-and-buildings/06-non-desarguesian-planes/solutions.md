@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/G25-incidence-geometry-and-buildings/06-non-desarguesian-planes/solutions.md
-source_hash: "79e15a94"
+source_hash: "c269be30"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:ndpl-quasifield
 1. Đó là $\tau_{u, v}$ với $u = i - 1 = 2 + i$ và $v = 0 - 2 = 1$. Nó biến $(0, 0)$ thành $(2 + i, 1)$, nên tâm của nó là điểm $(m)$ của đường thẳng $[m, 0]$ qua hai điểm này. Khi đó $m \circ (2 + i) = 1$, và bảng cho $m = 1 + 2i$. Tâm là $(1 + 2i)$.
-2. Các quy tắc 1 đến 4 đúng. Quy tắc 5 không đúng: $x \cdot 2 = 1$ không có nghiệm. Quy tắc 6 không đúng: $2x = 0 \cdot x + 1$ không có nghiệm.
+2. Các tính chất 1 đến 4 đúng. Tính chất 5 không đúng: $x \cdot 2 = 1$ không có nghiệm. Tính chất 6 không đúng: $2x = 0 \cdot x + 1$ không có nghiệm.
 3. Các đường thẳng $[0, y]$ là các đường thẳng qua $(0)$ khác $l_\infty$. Ánh xạ $h$ cố định $(0)$, vì $(0)$ nằm trên trục $[0, 0]$, và nó cố định $l_\infty$, vì $l_\infty$ đi qua tâm $(\infty)$. Vậy nó biến một đường thẳng qua $(0)$ khác $l_\infty$ lên một đường thẳng như vậy.
 :::
 
@@ -92,13 +92,13 @@ Với $e_1 = (i, 0)$, $e_2 = (j, 0)$, $e_4 = (0, 1)$ và $e_7 = (0, ij)$, @eq:nd
 
 Luật phân phối trái không đúng, theo @ex:ndpl-moulton. Luật phân phối phải không đúng: $(-1 + 2) \circ (-1) = -1$, nhưng $(-1) \circ (-1) + 2 \circ (-1) = 2 - 2 = 0$.
 
-Các quy tắc 1, 2 và 3 của @def:ndpl-quasifield đúng, và quy tắc 4 không đúng. Quy tắc 5 đúng: với $a > 0$, ánh xạ $x \mapsto x \circ a = xa$ là một song ánh của $\mathbb{R}$, và với $a < 0$, ánh xạ $x \mapsto x \circ a$ liên tục, giảm nghiêm ngặt và không bị chặn theo cả hai chiều. Quy tắc 6 đúng, vì $T(m, x, b) = m \circ x + b$ và quy tắc 3 của @def:ndpl-ternary đúng trong mặt phẳng Moulton.
+Các tính chất 1, 2 và 3 của @def:ndpl-quasifield đúng, và tính chất 4 không đúng. Tính chất 5 đúng: với $a > 0$, ánh xạ $x \mapsto x \circ a = xa$ là một song ánh của $\mathbb{R}$, và với $a < 0$, ánh xạ $x \mapsto x \circ a$ liên tục, giảm nghiêm ngặt và không bị chặn theo cả hai chiều. Tính chất 6 đúng, vì $T(m, x, b) = m \circ x + b$ và quy tắc 3 của @def:ndpl-ternary đúng trong mặt phẳng Moulton.
 :::
 
 ::: solution exr:ndpl-dual-translation
 Gọi $s_a$ là phép trượt đó. Nó biến điểm $(x, m \circ x + b)$ của $[m, b]$ thành $(x, m \circ x + a \circ x + b) = (x, (m + a) \circ x + b)$, và biến $(m)$ thành $(m + a)$. Vậy nó biến $[m, b]$ lên $[m + a, b]$. Nó biến $[c]$ lên chính $[c]$, và $l_\infty$ lên chính $l_\infty$. Ánh xạ ngược của nó là $s_{-a}$. Vậy $s_a$ là một phép cộng tuyến. Nó cố định mỗi điểm $(0, y)$ của $[0]$ và điểm $(\infty)$, và mỗi đường thẳng $[c]$ qua $(\infty)$. Vậy nó thuộc $\Gamma((\infty), [0])$.
 
-Cho $P = (x, y)$ và $P' = (x, y')$ là hai điểm của một đường thẳng $[x]$ qua $(\infty)$, với $x \ne 0$. Theo quy tắc 5, có $a$ với $a \circ x = y' - y$, và khi đó $s_a(P) = P'$. Trên $l_\infty$, lấy $(m)$ và $(m')$. Khi đó $s_{m' - m}$ biến $(m)$ thành $(m')$. Vậy $\Pi(Q)$ là $((\infty), [0])$-bắc cầu. Phép tịnh tiến $\tau_{c, 0}$ biến $[0]$ thành $[c]$ và cố định $(\infty)$. Theo bước chuyển trong chứng minh của @thm:ndpl-moufang, $\Pi(Q)$ là $((\infty), [c])$-bắc cầu. Theo @thm:ndpl-quasifield, nó là $((\infty), l_\infty)$-bắc cầu.
+Cho $P = (x, y)$ và $P' = (x, y')$ là hai điểm của một đường thẳng $[x]$ qua $(\infty)$, với $x \ne 0$. Theo tính chất 5, có $a$ với $a \circ x = y' - y$, và khi đó $s_a(P) = P'$. Trên $l_\infty$, lấy $(m)$ và $(m')$. Khi đó $s_{m' - m}$ biến $(m)$ thành $(m')$. Vậy $\Pi(Q)$ là $((\infty), [0])$-bắc cầu. Phép tịnh tiến $\tau_{c, 0}$ biến $[0]$ thành $[c]$ và cố định $(\infty)$. Theo bước chuyển trong chứng minh của @thm:ndpl-moufang, $\Pi(Q)$ là $((\infty), [c])$-bắc cầu. Theo @thm:ndpl-quasifield, nó là $((\infty), l_\infty)$-bắc cầu.
 
 Trong mặt phẳng đối ngẫu, $(\infty)$ là một đường thẳng $l^*$, và các đường thẳng qua $(\infty)$ là các điểm của $l^*$. Một phép cộng tuyến có tâm $C$ và trục $l$, trong mặt phẳng đối ngẫu, là một phép cộng tuyến có tâm $l$ và trục $C$. Còn lại việc so sánh hai loại tính bắc cầu.
 
@@ -106,7 +106,7 @@ Cho $C = (\infty)$, cho $l$ là một đường thẳng qua $C$, và cho $X \ne 
 :::
 
 ::: solution exr:ndpl-opposite-regulus
-Viết điểm $[x_0 : x_1 : x_2 : x_3]$ thành ma trận khác $0$ $M = \begin{pmatrix} x_0 & x_1 \\ x_2 & x_3 \end{pmatrix}$, sai khác một vô hướng. Các điểm của $r_{s, t}$ và của $r'_{u, v}$ là các ma trận $(s, t)^{\top} (u, v)$. Với $[s : t]$ cố định, chúng tạo thành không gian con sinh bởi $(s, 0, t, 0)$ và $(0, s, 0, t)$, có số chiều $2$. Vậy $r_{s, t}$ là một đường thẳng, và tương tự $r'_{u, v}$ là một đường thẳng.
+Viết điểm $[x_0 : x_1 : x_2 : x_3]$ thành ma trận $M = \begin{pmatrix} x_0 & x_1 \\ x_2 & x_3 \end{pmatrix}$ khác $0$, sai khác một vô hướng. Các điểm của $r_{s, t}$ và của $r'_{u, v}$ là các ma trận $(s, t)^{\top} (u, v)$. Với $[s : t]$ cố định, chúng tạo thành không gian con sinh bởi $(s, 0, t, 0)$ và $(0, s, 0, t)$, có số chiều $2$. Vậy $r_{s, t}$ là một đường thẳng, và tương tự $r'_{u, v}$ là một đường thẳng.
 
 Một ma trận $(s, t)^{\top} (u, v)$ có hạng $1$, không gian cột của nó sinh bởi $(s, t)^{\top}$, và không gian hàng của nó sinh bởi $(u, v)$. Vậy nó xác định $[s : t]$ và $[u : v]$. Do đó hai đường thẳng $r_{s, t}$ khác nhau thì rời nhau, hai đường thẳng $r'_{u, v}$ khác nhau thì rời nhau, và $r_{s, t} \cap r'_{u, v}$ là một điểm duy nhất $(s, t)^{\top} (u, v)$. Điều kiện $x_0 x_3 = x_1 x_2$ nói rằng $\det M = 0$, nên $M$ có hạng $1$, và $M = (s, t)^{\top} (u, v)$ với các cột khác $0$ nào đó. Vậy cả hai họ đều phủ $H$, và $H$ có $(q + 1)^2$ điểm, mỗi điểm ứng với một cặp $([s : t], [u : v])$.
 :::
@@ -116,9 +116,9 @@ Phép kiểm thử `TestReguli` của `examples/G25/ternary` liệt kê $130$ kh
 :::
 
 ::: solution exr:ndpl-quasifield-order
-Cho $a \ne 0$ và $L_a(x) = a \circ x$. Ánh xạ $L_a$ cộng tính theo quy tắc 4. Theo quy tắc 6 với $m' = 0$, phương trình $a \circ x = c$ có đúng một nghiệm với mỗi $c$, nên $L_a$ là song ánh. Ngoài ra $L_a(1) = a$. Vậy $a$ và $1$ có cùng cấp $p$ đối với phép cộng, và $p$ hữu hạn vì $Q$ hữu hạn.
+Cho $a \ne 0$ và $L_a(x) = a \circ x$. Ánh xạ $L_a$ cộng tính theo tính chất 4. Theo tính chất 6 với $m' = 0$, phương trình $a \circ x = c$ có đúng một nghiệm với mỗi $c$, nên $L_a$ là song ánh. Ngoài ra $L_a(1) = a$. Vậy $a$ và $1$ có cùng cấp $p$ đối với phép cộng, và $p$ hữu hạn vì $Q$ hữu hạn.
 
-Giả sử $p = rs$ với $1 < r, s < p$. Khi đó $r \cdot 1 \ne 0$ và $s \cdot 1 \ne 0$. Theo quy tắc 4, $(r \cdot 1) \circ (s \cdot 1) = s \cdot ((r \cdot 1) \circ 1) = rs \cdot 1 = 0$. Nhưng $0$ là nghiệm duy nhất của $(r \cdot 1) \circ x = 0$, nên $s \cdot 1 = 0$, một mâu thuẫn. Vậy $p$ là một số nguyên tố. Khi đó $(Q, +)$ là một nhóm abel trong đó $p x = 0$ với mỗi $x$. Vậy nó là một không gian vectơ trên $\mathbb{F}_p$, có số chiều hữu hạn $n$, và $|Q| = p^n$.
+Giả sử $p = rs$ với $1 < r, s < p$. Khi đó $r \cdot 1 \ne 0$ và $s \cdot 1 \ne 0$. Theo tính chất 4, $(r \cdot 1) \circ (s \cdot 1) = s \cdot ((r \cdot 1) \circ 1) = rs \cdot 1 = 0$. Nhưng $0$ là nghiệm duy nhất của $(r \cdot 1) \circ x = 0$, nên $s \cdot 1 = 0$, một mâu thuẫn. Vậy $p$ là một số nguyên tố. Khi đó $(Q, +)$ là một nhóm abel trong đó $p x = 0$ với mỗi $x$. Vậy nó là một không gian vectơ trên $\mathbb{F}_p$, có số chiều hữu hạn $n$, và $|Q| = p^n$.
 :::
 
 ::: solution exr:ndpl-octonion-norm
