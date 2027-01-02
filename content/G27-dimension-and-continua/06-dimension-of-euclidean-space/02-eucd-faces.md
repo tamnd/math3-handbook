@@ -8,7 +8,7 @@ This section proves that $n$ partitions between the $n$ pairs of opposite faces 
 
 For $n \ge 1$ let $I^n = [0, 1]^n$ with the Euclidean metric $d$. For $i = 1, \dots, n$ the sets
 $$ A_i = \{ x \in I^n : x_i = 0 \} \quad\text{and}\quad B_i = \{ x \in I^n : x_i = 1 \} $$
-are the $i$-th pair of **opposite faces** of $I^n$. Their union over all $i$ is the boundary $\partial I^n$ of the cube in $\mathbb{R}^n$. We write $D^n$ for the closed unit ball of $\mathbb{R}^n$ and $S^{n-1}$ for its boundary sphere, and $e_1, \dots, e_n$ for the standard basis. For $y \in \mathbb{R}^n$ let $\lVert y \rVert_2$ be the Euclidean norm and $\lVert y \rVert_\infty = \max_i \lvert y_i \rvert$.
+are the $i$-th pair of *opposite faces* of $I^n$. Their union over all $i$ is the boundary $\partial I^n$ of the cube in $\mathbb{R}^n$. We write $D^n$ for the closed unit ball of $\mathbb{R}^n$ and $S^{n-1}$ for its boundary sphere, and $e_1, \dots, e_n$ for the standard basis. For $y \in \mathbb{R}^n$ let $\lVert y \rVert_2$ be the Euclidean norm and $\lVert y \rVert_\infty = \max_i \lvert y_i \rvert$.
 
 Brouwer's fixed point theorem is proved for balls and simplices in this book: in G5 by homology (@cor:exc-brouwer) and in Chapter 1 by Sperner's lemma (@cor:pean-brouwer). We move it to the cube.
 

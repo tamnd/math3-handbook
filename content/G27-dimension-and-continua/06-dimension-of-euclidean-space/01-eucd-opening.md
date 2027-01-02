@@ -10,7 +10,7 @@ The upper bounds are done. Chapter 4 proves $\dim [0, 1]^n \le n$ (@cor:covd-cub
 
 Look at the square $I^2 = [0, 1]^2$ in @fig:eucd-opening. A partition $L_1$ between the left side and the right side splits the rest of the square into an open part $U_1$ at the left and an open part $W_1$ at the right. A partition $L_2$ between the bottom and the top does the same in the other direction. If $L_1$ were a curve from the bottom to the top and $L_2$ a curve from the left to the right, the two curves would cross. But a partition need not be a curve. It can be a thick closed band. It can also be a closed set built from the graph of $\sin (1/t)$ that contains no path from one side to the other. So the proof cannot follow curves.
 
-The proof in Section 6.2 uses Brouwer's fixed point theorem instead. Each partition $L_i$ defines a way to move the points of the cube along the $i$-th axis: towards $B_i$ on the side of $A_i$, towards $A_i$ on the side of $B_i$, by the distance to $L_i$. A fixed point of the motion lies on all the $L_i$.
+The proof in Section 6.2 uses Brouwer's fixed point theorem instead. Each partition $L_i$ defines a way to move the points of the cube along the $i$-th axis, by the distance to $L_i$. The points on the side of $A_i$ move towards $B_i$, and the points on the side of $B_i$ move towards $A_i$. A fixed point of the motion lies on all the $L_i$.
 
 Once the faces theorem is proved, the rest of the chapter follows from it:
 

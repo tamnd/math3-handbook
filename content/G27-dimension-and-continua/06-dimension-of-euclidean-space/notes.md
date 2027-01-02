@@ -12,7 +12,7 @@ Urysohn introduced the Cantor-manifolds in 1925. Hurewicz and Menger, and indepe
 
 ## Where it goes
 
-The next chapter asks where a compactum of dimension $n$ fits, and it proves that the compactum embeds in $\mathbb{R}^{2n+1}$. The chapter on cohomological dimension reads $\dim X \le n$ from cohomology, in the spirit of @thm:covd-spheres. The chapters on continua study a stronger kind of unity than that of a Cantor-manifold: an indecomposable continuum is not the union of two proper subcontinua. The last chapter studies the Hilbert cube, whose infinite dimension @thm:eucd-hilbert-cube measures.
+The next chapter asks where a compactum of dimension $n$ fits, and it proves that the compactum embeds in $\mathbb{R}^{2n+1}$. The chapter on cohomological dimension reads $\dim X \le n$ from cohomology, in the spirit of @thm:covd-spheres. The chapters on continua study a stronger form of unity than that of a Cantor-manifold: an indecomposable continuum is not the union of two proper subcontinua. The last chapter studies the Hilbert cube, whose infinite dimension @thm:eucd-hilbert-cube measures.
 
 Dimension also meets measure. Hurewicz and Wallman prove that the Hausdorff dimension of a separable metric space is at least its dimension [@hurewicz1941, Chapter VII, §4]. The Hausdorff dimension need not be an integer: for the Cantor set it is $\log 2 / \log 3$. Volume N6 of this handbook studies the Hausdorff dimension.
 

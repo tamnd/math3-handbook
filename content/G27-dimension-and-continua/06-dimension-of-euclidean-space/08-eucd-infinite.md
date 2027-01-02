@@ -6,7 +6,7 @@ The Hilbert cube $Q$ contains a copy of $I^n$ for each $n$, so no number $n$ is 
 
 ## Faces of the Hilbert cube
 
-Recall from Chapter 1 (@sec:pean-opening) that $Q = I^{\mathbb{N}}$, with the metric $d(s, t) = \sum_{n \ge 1} 2^{-n} \lvert s_n - t_n \rvert$. It is a compactum. The coordinate $s \mapsto s_i$ is continuous, since $\lvert s_i - t_i \rvert \le 2^i d(s, t)$. For $i \ge 1$ the **faces** of $Q$ are the closed sets
+Recall from Chapter 1 (@sec:pean-opening) that $Q = I^{\mathbb{N}}$, with the metric $d(s, t) = \sum_{n \ge 1} 2^{-n} \lvert s_n - t_n \rvert$. It is a compactum. The coordinate $s \mapsto s_i$ is continuous, since $\lvert s_i - t_i \rvert \le 2^i d(s, t)$. For $i \ge 1$ the *faces* of $Q$ are the closed sets
 $$ A_i = \{ s \in Q : s_i = 0 \} , \qquad B_i = \{ s \in Q : s_i = 1 \} , $$
 and $A_i \cap B_i = \varnothing$. For $n \ge 1$ let
 $$ I_n = \{ s \in Q : s_j = 0 \text{ for } j > n \} , $$
@@ -44,7 +44,7 @@ Let $X$ be a separable metric space.
 ## Strong infinite dimension
 
 ::: definition def:eucd-strongly-infinite (Strongly infinite-dimensional space) {lean="none: Mathlib has no strongly infinite-dimensional spaces; not yet tied"}
-A separable metric space $X$ is **strongly infinite-dimensional** when there is a sequence $(A_1, B_1), (A_2, B_2), \dots$ of pairs of disjoint closed sets of $X$ with this property: if $L_i$ is a partition between $A_i$ and $B_i$ for each $i \ge 1$ (@def:indd-partition), then $\bigcap_{i \ge 1} L_i \ne \varnothing$.
+A separable metric space $X$ is **strongly infinite-dimensional** when it has a sequence $(A_1, B_1), (A_2, B_2), \dots$ of pairs of disjoint closed sets with this property. If $L_i$ is a partition between $A_i$ and $B_i$ for each $i \ge 1$ (@def:indd-partition), then $\bigcap_{i \ge 1} L_i \ne \varnothing$.
 :::
 
 Engelking uses the words "strongly infinite-dimensional" in a loose sense, for the spaces that are not countable-dimensional. He notes that the literature has several classifications of this kind [@engelking1978, Section 1.8]. We fix the definition above, because the proof of @thm:eucd-hilbert-cube gives it. Compare it with the finite case. By @prop:indd-partitions, if $\operatorname{ind} X \le n$, then any $n + 1$ pairs have partitions with an empty intersection.

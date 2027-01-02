@@ -8,7 +8,7 @@ The three dimensions of the cube, of Euclidean space and of the sphere are now w
 
 Chapter 4 began with a wall of bricks in which no point lies in four bricks (@sec:covd-opening). We now build such walls in each dimension and prove the count. For $k \in \mathbb{Z}^n$ let $\varepsilon_j \in \{ 0, 1 \}$ be the parity of $k_j$, and put
 $$ s_i(k) = \sum_{j = i + 1}^{n} \varepsilon_j \, 2^{-(j - i)} \qquad (i = 1, \dots, n) . $$
-So $s_n(k) = 0$, and $s_i(k)$ is the number with the binary digits $0.\varepsilon_{i+1} \varepsilon_{i+2} \dots \varepsilon_n$. It depends only on $k_{i+1}, \dots, k_n$, and $0 \le s_i(k) < 1$. The **brick** of $k$ is the closed cube
+So $s_n(k) = 0$, and $s_i(k)$ is the number with the binary digits $0.\varepsilon_{i+1} \varepsilon_{i+2} \dots \varepsilon_n$. It depends only on $k_{i+1}, \dots, k_n$, and $0 \le s_i(k) < 1$. The *brick* of $k$ is the closed cube
 $$ B_k = \prod_{i=1}^{n} \bigl[ k_i + s_i(k), \; k_i + s_i(k) + 1 \bigr] . $$
 For $n = 2$ the rows with odd $k_2$ are shifted by $\frac12$, as in the wall of Chapter 4. For $n = 3$ the layers with odd $k_3$ are shifted by $\frac12$ across the rows and by $\frac14$ along them.
 

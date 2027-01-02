@@ -4526,6 +4526,8 @@ symbols:
         meaning: 'the Dulac function of the Rosenzweig-MacArthur model'
       - scope: C23/03-structured-populations
         meaning: 'the Laplace transform of the maternity function in the Euler-Lotka equation'
+      - scope: G27/06-dimension-of-euclidean-space
+        meaning: 'the map of the simplex onto the cube I^n in the proof of Lebesgue''s covering theorem'
   # D1 Discrete Mathematics, Chapter 7
   - latex: '[x^n]'
     meaning: the coefficient of x^n in a formal power series, as [x^n] A(x)
@@ -20631,6 +20633,9 @@ symbols:
     meaning: a forcing poset with the order \le and the largest element \mathbb{1}
     concept: forcing-poset
     volume: F9
+    local:
+      - scope: G27/06-dimension-of-euclidean-space
+        meaning: 'the set of the irrational numbers'
   - latex: '\operatorname{Fn}(., ., .)'
     meaning: the functions with fewer than \kappa elements from a part of I to J, as \operatorname{Fn}(I, J, \kappa); \operatorname{Fn}(I, J) has the finite ones
     concept: forcing-poset
@@ -23956,6 +23961,9 @@ symbols:
     meaning: 'the i-th Segre class of a locally free sheaf \mathcal{E}, a map on Chow groups'
     concept: segre-class
     volume: G14
+    local:
+      - scope: G27/06-dimension-of-euclidean-space
+        meaning: 'the shift of the i-th side of the brick B_k, as s_i(k)'
   - latex: 'i^!'
     meaning: 'the Gysin homomorphism of a regular embedding i of codimension d, from the Chow groups of Y of dimension k to those of Y \times_X Z of dimension k - d'
     concept: gysin-homomorphism
@@ -25124,6 +25132,16 @@ symbols:
   - latex: 'F^w'
     meaning: 'the set of the closed ultrafilters that contain a closed set F'
     concept: wallman-compactification
+    volume: G27
+  # G27 Dimension and Continua, Chapter 6
+  - latex: 'I^n'
+    meaning: 'the cube [0, 1]^n with the Euclidean metric'
+    volume: G27
+  - latex: 'D^n'
+    meaning: 'the closed unit ball of \mathbb{R}^n'
+    volume: G27
+  - latex: '\mathbb{Q}^n'
+    meaning: 'the points of \mathbb{R}^n with all coordinates rational'
     volume: G27
   # D13 Posets, Lattices and Matroids, Chapter 7
   - latex: '\tilde{\chi}(.)'

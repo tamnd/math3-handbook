@@ -7,10 +7,10 @@ A closed set of dimension $n - 2$ cannot separate $\mathbb{R}^n$. Mazurkiewicz p
 ## Cuts
 
 ::: definition def:eucd-cut (Cut) {lean="none: Mathlib has no such notion; not yet tied"}
-Let $X$ be a space, $T \subseteq X$, and $x, y \in X \setminus T$. The set $T$ **cuts** $X$ between $x$ and $y$ when each continuum $C \subseteq X$ with $x, y \in C$ meets $T$. The set $T$ cuts $X$ when it cuts $X$ between some two points of $X \setminus T$.
+Let $X$ be a space, $T \subseteq X$, and $x, y \in X \setminus T$. The set $T$ *cuts* $X$ between $x$ and $y$ when each continuum $C \subseteq X$ with $x, y \in C$ meets $T$. The set $T$ cuts $X$ when it cuts $X$ between some two points of $X \setminus T$.
 :::
 
-This is the notion of [@engelking1978, Section 1.8], just before Theorem 1.8.15. Recall from Chapter 1 that a continuum is a nonempty compact connected metric space. If a set $L$ separates $X$, with $X \setminus L = U \cup W$, then $L$ cuts $X$ between each point of $U$ and each point of $W$. Indeed, a continuum $C$ through both points that missed $L$ would be the union of the disjoint nonempty open sets $C \cap U$ and $C \cap W$, against its connectedness.
+This is the notion of [@engelking1978, Section 1.8], given before Theorem 1.8.15. Recall from Chapter 1 that a continuum is a nonempty compact connected metric space. If a set $L$ separates $X$, with $X \setminus L = U \cup W$, then $L$ cuts $X$ between each point of $U$ and each point of $W$. Indeed, a continuum $C$ through both points that missed $L$ would be the union of the disjoint nonempty open sets $C \cap U$ and $C \cap W$, against its connectedness.
 
 A set can cut without separating. Let $W \subseteq \mathbb{R}^2$ be the graph of $\sin(1/s)$ over $s > 0$ together with the origin $o$, and let $T = \mathbb{R}^2 \setminus W$. The graph is connected and has $o$ in its closure, so $W$ is connected, and $T$ does not separate $\mathbb{R}^2$. But $T$ cuts $\mathbb{R}^2$ between $o$ and $w = (\frac1\pi, 0)$. Suppose that a continuum $C \subseteq W$ contains $o$ and $w$. Its projection to the first axis is connected and contains $0$ and $\frac1\pi$, so $C$ contains the whole graph over $(0, \frac1\pi]$. Then the closed set $C$ contains the points $(0, t)$ with $\lvert t \rvert \le 1$, which do not lie in $W$. So no such continuum exists.
 

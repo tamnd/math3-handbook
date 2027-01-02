@@ -6,7 +6,7 @@ A cube cannot be covered by finitely many small closed sets so that no point lie
 
 ## The theorem
 
-In this section a **face condition** on a family of subsets of $I^n$ means that no member meets two opposite faces $A_i$ and $B_i$.
+In this section a *face condition* on a family of subsets of $I^n$ means that no member meets two opposite faces $A_i$ and $B_i$.
 
 ::: theorem thm:eucd-lebesgue (Lebesgue's covering theorem) {lean="none: Mathlib has no order of a family of sets and no KKM lemma; not yet tied"}
 Let $n \ge 1$, and let $\mathcal{F} = (F_1, \dots, F_m)$ be a finite cover of $I^n$ by closed sets. Suppose that no $F_k$ meets both $A_i$ and $B_i$, for any $i$. Then some point of $I^n$ lies in at least $n + 1$ members of $\mathcal{F}$. That is, $\operatorname{ord} \mathcal{F} \ge n$ (@def:covd-order).
@@ -59,7 +59,7 @@ So the proof reads a cover of the cube as a labelling of the simplex. A point of
 ::: example ex:eucd-four-sets (Four rectangles)
 Cover $I^2$ by the four closed rectangles
 $$ \begin{aligned} F_1 &= [0, \tfrac23] \times [0, \tfrac12], & F_2 &= [\tfrac23, 1] \times [0, \tfrac12], \\ F_3 &= [0, \tfrac13] \times [\tfrac12, 1], & F_4 &= [\tfrac13, 1] \times [\tfrac12, 1]. \end{aligned} $$
-No rectangle is as wide or as high as the square, so the face condition holds. The points $(\frac13, \frac12)$ and $(\frac23, \frac12)$ lie in three members each: the first in $F_1, F_3, F_4$, the second in $F_1, F_2, F_4$. No point lies in all four, since $F_2 \cap F_3 = \varnothing$. So $\operatorname{ord} \mathcal{F} = 2$, as @thm:eucd-lebesgue demands.
+@fig:eucd-lebesgue shows this cover. No rectangle is as wide or as high as the square, so the face condition holds. The points $(\frac13, \frac12)$ and $(\frac23, \frac12)$ lie in three members each: the first in $F_1, F_3, F_4$, the second in $F_1, F_2, F_4$. No point lies in all four, since $F_2 \cap F_3 = \varnothing$. So $\operatorname{ord} \mathcal{F} = 2$, as @thm:eucd-lebesgue demands.
 
 We follow the proof. The rectangle $F_1$ meets $A_1$, so it goes to group $1$. The rectangle $F_2$ misses $A_1$ and meets $A_2$, so it goes to group $2$. The rectangle $F_3$ meets $A_1$ and goes to group $1$. The rectangle $F_4$ meets neither $A_1$ nor $A_2$, so it goes to group $0$. Hence
 $$ K_0 = F_4, \qquad K_1 = F_1 \cup F_3, \qquad K_2 = F_2 , $$

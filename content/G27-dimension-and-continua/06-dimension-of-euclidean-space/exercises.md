@@ -52,7 +52,7 @@ Let $M \subseteq \mathbb{R}^2$ be countable. Show directly that $M$ does not cut
 :::
 
 ::: exercise exr:eucd-triple-compute {level=2 compute=true}
-The package examples/G27/lebesgue colours the cells of an $N \times N$ grid of $I^2$, and reads each colour $c$ as the closed set $F_c$, the union of the closed cells of colour $c$. `Valid` checks the face condition, `TriplePoints` lists the grid vertices in three sets, `Groups` sorts the colours as in the proof of @thm:eucd-lebesgue, and `FullyLabelled(m)` counts the small triangles with three labels in the labelling of $\Delta^2$ with $m$ parts on each side.
+The package examples/G27/lebesgue colours the cells of an $N \times N$ grid of $I^2$, and reads each colour $c$ as the closed set $F_c$, the union of the closed cells of colour $c$. `Valid` checks the face condition, and `TriplePoints` lists the grid vertices in three sets. `Groups` sorts the colours as in the proof of @thm:eucd-lebesgue, and `FullyLabelled(m)` counts the small triangles with three labels in the labelling of $\Delta^2$ with $m$ parts on each side.
 
 1. Explain why a point of $I^2$ in three sets $F_c$ must be a grid vertex.
 2. Run `FourSets` and check the triple points and groups of @ex:eucd-four-sets.

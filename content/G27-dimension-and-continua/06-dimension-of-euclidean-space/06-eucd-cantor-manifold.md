@@ -6,7 +6,7 @@ A square cannot be cut in two by a closed set of dimension $0$. We name this pro
 
 ## Definition
 
-Let $X$ be a space and $L \subseteq X$. We say that $L$ **separates** $X$ when $X \setminus L = U \cup W$ for some disjoint nonempty sets $U$ and $W$ that are open in $X$. So $L$ separates $X$ exactly when $X \setminus L$ is not connected. The empty set separates $X$ exactly when $X$ is not connected.
+Let $X$ be a space and $L \subseteq X$. We say that $L$ *separates* $X$ when $X \setminus L = U \cup W$ for some disjoint nonempty sets $U$ and $W$ that are open in $X$. So $L$ separates $X$ exactly when $X \setminus L$ is not connected. The empty set separates $X$ exactly when $X$ is not connected.
 
 ::: definition def:eucd-cantor-manifold (Cantor-manifold) {lean="none: Mathlib has no covering dimension; not yet tied"}
 Let $n \ge 1$. An $n$-dimensional **Cantor-manifold** is a compactum $X$ with $\dim X = n$ such that no closed set $L \subseteq X$ with $\dim L \le n - 2$ separates $X$.
@@ -25,9 +25,9 @@ Conversely, let $X = M_1 \cup M_2$ with $M_1$ and $M_2$ closed and proper, and p
 :::
 
 ::: example ex:eucd-two-discs (Two discs)
-Let $X \subseteq \mathbb{R}^2$ be the union of two closed discs $D_1$ and $D_2$ of radius $1$ that touch at one point $p$, so $D_1 \cap D_2 = \{ p \}$. It is a compactum, and $\dim X = 2$ by the sum theorem (@thm:covd-countable-sum) and @thm:eucd-fundamental. The closed set $L = \{ p \}$ has dimension $0 = n - 2$. The sets $D_1 \setminus \{ p \} = X \setminus D_2$ and $D_2 \setminus \{ p \} = X \setminus D_1$ are open in $X$, disjoint and nonempty, so $\{ p \}$ separates $X$. So $X$ is not a Cantor-manifold.
+Let $X \subseteq \mathbb{R}^2$ be the union of two closed discs $D_1$ and $D_2$ of radius $1$ that touch at one point $p$, so $D_1 \cap D_2 = \{ p \}$ (@fig:eucd-cantor-manifold, right). It is a compactum, and $\dim X = 2$ by the sum theorem (@thm:covd-countable-sum) and @thm:eucd-fundamental. The closed set $L = \{ p \}$ has dimension $0 = n - 2$. The sets $D_1 \setminus \{ p \} = X \setminus D_2$ and $D_2 \setminus \{ p \} = X \setminus D_1$ are open in $X$, disjoint and nonempty, so $\{ p \}$ separates $X$. So $X$ is not a Cantor-manifold.
 
-If the two discs are disjoint, then $X$ is not connected, the empty set separates it, and again $X$ is not a Cantor-manifold. So neither union is a Cantor-manifold. In both cases each point of $X$ has small neighbourhoods of dimension $2$: the property is global, not local. Each disc alone is a Cantor-manifold, by @prop:eucd-cube-cantor below and @lem:eucd-cube-ball.
+If the two discs are disjoint, then $X$ is not connected, the empty set separates it, and again $X$ is not a Cantor-manifold. So neither union is a Cantor-manifold. In both cases each point of $X$ has small neighbourhoods of dimension $2$: the property is global, not local. Each single disc is a Cantor-manifold, by @prop:eucd-cube-cantor below and @lem:eucd-cube-ball.
 :::
 
 ::: figure fig:eucd-cantor-manifold {fig=g27-eucd-cantor-manifold width=0.8}
