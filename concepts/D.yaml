@@ -8875,8 +8875,8 @@
   prerequisites: [reversible-chain, spectral-gap-chain]
 - id: path-congestion
   term:
-    en: congestion of the paths
-    vi: độ tắc nghẽn của các đường
+    en: congestion of canonical paths
+    vi: độ tắc nghẽn của các đường chính tắc
   forms:
     en: [congestion]
     vi: [độ tắc nghẽn]

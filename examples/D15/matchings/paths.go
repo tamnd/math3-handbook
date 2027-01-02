@@ -119,11 +119,12 @@ type Step struct {
 // region canonical-path
 
 // CanonicalPath returns the transitions of the canonical path from I to F.
-// The components of I xor F are taken in the order of components; each
-// is unwound by a down move if its first edge is in I, then slides, then
-// an up move if its last edge is in F and no slide has used it. At each
-// transition (M, M') the encoding is I xor F xor (M or M'), without the
-// first edge of the cycle when the transition is a slide on a cycle.
+// The components of I xor F are taken in the order of their smallest
+// vertices, with all the paths first if pathsFirst holds. Each is unwound
+// by a down move if its first edge is in I, then slides, then an up move
+// if its last edge is in F and no slide has used it. At each transition
+// (M, M') the encoding is I xor F xor (M or M'), without the first edge of
+// the cycle when the transition is a slide on a cycle.
 func (g *Graph) CanonicalPath(i, f uint64, pathsFirst bool) []Step {
 	d := i ^ f
 	m := i

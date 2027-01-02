@@ -14,8 +14,8 @@ of distinct states such that each $(z_{i-1}, z_i)$ is a transition. We write $t 
 
 The states of a path are distinct, so a path uses each transition at most once. We write $\Gamma_{xy}$ and not $\gamma_{xy}$, as some books do, because $\gamma$ is the spectral gap.
 
-::: definition def:canp-congestion (Congestion of the paths) {lean="none: planned for Math3/D15/Ch11CanonicalPaths.lean, as a Finset.sup over the transitions"}
-The **congestion of the paths** $\Gamma$ is
+::: definition def:canp-congestion (Congestion of canonical paths) {lean="none: planned for Math3/D15/Ch11CanonicalPaths.lean, as a Finset.sup over the transitions"}
+The **congestion** of the canonical paths $\Gamma$ is
 $$
 \rho = \max_{t} \frac{1}{Q(t)} \sum_{(x, y) \, : \, t \in \Gamma_{xy}} \pi(x) \pi(y) ,
 $$
@@ -28,7 +28,7 @@ Think of $\pi(x) \pi(y)$ as the amount of goods that $x$ sends to $y$, and of $Q
 Four canonical paths from states on the left to states on the right use the same transition $t = (z, z')$. The load on $t$ is the sum of $\pi(x) \pi(y)$ over these pairs, and the congestion compares it with the flow $Q(t)$.
 :::
 
-::: theorem thm:canp-canonical-paths (Canonical paths bound the gap) {lean="none: planned for Math3/D15/Ch11CanonicalPaths.lean, from inner_mul_le_norm_mul_norm and Finset.sum_comm"}
+::: theorem thm:canp-canonical-paths (Canonical paths bound the gap) {lean="none: planned for Math3/D15/Ch11CanonicalPaths.lean, from Finset.sum_mul_sq_le_sq_mul_sq and Finset.sum_comm"}
 Let $P$ be irreducible and reversible, and let $\Gamma$ be a canonical path system with the congestion $\rho$ and the longest length $\ell$. Then
 $$
 \frac{1}{\gamma} \le \rho \, \ell .
@@ -69,7 +69,7 @@ Take the lazy walk on $\{0, 1\}^d$: it stays with probability $\frac12$, and els
 $$
 \rho = \frac{2^{d-1} \cdot 4^{-d}}{2^{-d} / (2d)} = d , \qquad \ell = d , \qquad \frac{1}{\gamma} \le d^2 .
 $$
-The true value is $\gamma = 1/d$ by @prop:mixt-eigenvalues. So the method loses a factor of $d$ here, and @eq:canp-paths-mixing with $\pi_{\min} = 2^{-d}$ gives $t_{\mathrm{mix}}(\varepsilon) \le \lceil d^2 (d \ln 2 + \ln(1/\varepsilon)) \rceil$, a factor $d$ above the bound from the true gap. The loss comes from the Cauchy-Schwarz step, which treats a path of length $d$ as if all its steps had the largest difference.
+The true value is $\gamma = 1/d$ by @prop:mixt-eigenvalues. So the method loses a factor of $d$ here, and @eq:canp-paths-mixing with $\pi_{\min} = 2^{-d}$ gives $t_{\mathrm{mix}}(\varepsilon) \le \lceil d^2 (d \ln 2 + \ln(1/\varepsilon)) \rceil$, a factor $d$ above the bound from the true gap. The loss comes from the Cauchy-Schwarz step. It bounds the square of a sum of $d$ differences by $d$ times the sum of their squares, and this is sharp only when the $d$ differences are equal.
 :::
 
 The program computes congestions exactly with rational numbers. Its function `Congestion` routes every pair, adds the weight $\pi(x) \pi(y)$ to each transition of the path, and divides by the flow.
@@ -121,7 +121,7 @@ Canonical paths also bound the conductance (@def:mixt-conductance). Let $0 < \pi
 $$
 \pi(A) \, \pi(A^c) \le \sum_{t \text{ from } A \text{ to } A^c} \ \sum_{(x, y) \, : \, t \in \Gamma_{xy}} \pi(x) \pi(y) \le \rho \, Q(A, A^c) ,
 $$
-and $\Phi(A) \ge \pi(A^c) / \rho \ge 1/(2\rho)$. With @thm:mixt-cheeger this gives $\gamma \ge \Phi_*^2 / 2 \ge 1/(8 \rho^2)$. This bound does not depend on $\ell$. It is weaker than @thm:canp-canonical-paths when $\ell < 8 \rho$, which is the case in all our examples. Sinclair proves this route through the conductance first [@sinclair1992, Theorem 3 and Corollary 4].
+and $\Phi(A) \ge \pi(A^c) / \rho \ge 1/(2\rho)$. With @thm:mixt-cheeger this gives $\gamma \ge \Phi_*^2 / 2 \ge 1/(8 \rho^2)$. This bound does not depend on $\ell$. It is weaker than @thm:canp-canonical-paths when $\ell < 8 \rho$, which is the case in all our examples. Sinclair gives this route through the conductance before his direct bound [@sinclair1992, Theorem 3 and Corollary 4].
 
 ::: check chk:canp-paths
 

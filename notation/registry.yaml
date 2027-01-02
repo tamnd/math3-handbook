@@ -26567,10 +26567,16 @@ symbols:
     concept: variance
     volume: D15
   - latex: '\bar\lambda'
-    meaning: 'the larger of $1$ and the activity $\lambda$ of the monomer-dimer model, $\max\{1, \lambda\}$'
-    concept: monomer-dimer-model
+    meaning: 'a number made from the parameter $\lambda$, written with a bar; the chapter that uses it says which'
     volume: D15
+    local:
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the larger of $1$ and the activity $\lambda$ of the monomer-dimer model, $\max\{1, \lambda\}$'
+        concept: monomer-dimer-model
   - latex: '\mathcal{M}_k'
-    meaning: 'the set of the matchings with $k$ edges of a graph'
-    concept: matching
+    meaning: 'a set with the index $k$, as $\mathcal{M}_k$; the chapter that uses it says which set'
     volume: D15
+    local:
+      - scope: D15/11-canonical-paths-matchings
+        meaning: 'the set of the matchings with $k$ edges of a graph'
+        concept: matching

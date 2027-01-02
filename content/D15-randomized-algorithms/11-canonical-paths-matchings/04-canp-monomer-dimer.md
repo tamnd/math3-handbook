@@ -72,11 +72,12 @@ $$
 
 ```go file=examples/D15/matchings/paths.go region=canonical-path
 // CanonicalPath returns the transitions of the canonical path from I to F.
-// The components of I xor F are taken in the order of components; each
-// is unwound by a down move if its first edge is in I, then slides, then
-// an up move if its last edge is in F and no slide has used it. At each
-// transition (M, M') the encoding is I xor F xor (M or M'), without the
-// first edge of the cycle when the transition is a slide on a cycle.
+// The components of I xor F are taken in the order of their smallest
+// vertices, with all the paths first if pathsFirst holds. Each is unwound
+// by a down move if its first edge is in I, then slides, then an up move
+// if its last edge is in F and no slide has used it. At each transition
+// (M, M') the encoding is I xor F xor (M or M'), without the first edge of
+// the cycle when the transition is a slide on a cycle.
 func (g *Graph) CanonicalPath(i, f uint64, pathsFirst bool) []Step {
     d := i ^ f
     m := i
@@ -187,7 +188,7 @@ $$
 The chain is lazy, irreducible and reversible by @prop:canp-js-reversible, so @eq:canp-paths-mixing applies and gives the bound.
 :::
 
-For fixed $\lambda$ the bound is $O(n m (m + n + \ln(1/\varepsilon)))$ steps, and each step takes time polynomial in $n$. So the chain gives an almost uniform sampler (@def:cntg-fpaus) for the monomer-dimer model, and for $\lambda = 1$ for the matchings themselves. It is a [[monte-carlo-algorithm|Monte Carlo algorithm]]: it always stops after the stated number of steps, and its output has the wrong law with a small error in total variation. Jerrum and Sinclair proved the first polynomial bound, through the conductance, for a heat-bath form of the chain [@jerrumsinclair1989, Theorem 4.2], and Jerrum's book gives the proof with the encoding [@jerrum2003, Proposition 5.16].
+For fixed $\lambda$ the bound is $O(n m (m + n + \ln(1/\varepsilon)))$ steps, and each step takes time polynomial in $n$. So the chain gives an almost uniform sampler (@def:cntg-fpaus) for the monomer-dimer model, and for $\lambda = 1$ for the matchings themselves. It is a [[monte-carlo-algorithm|Monte Carlo algorithm]]: it always stops after the stated number of steps. The law of its output is within a small distance in total variation of the target law, but in general it is not equal to it. In 1989 Jerrum and Sinclair proved a polynomial bound through the conductance for a heat-bath form of the chain [@jerrumsinclair1989, Theorem 4.2], and Jerrum's book gives the proof with the encoding [@jerrum2003, Proposition 5.16].
 
 The bound is far from the truth on small graphs. For $K_{3, 3}$ and $\lambda = 1$, the $34$ matchings give $\rho \approx 10.06$ against the bound $18$, and $\ell = 4$ against the bound $6$. The exact gap is $0.1176$, while the theorem promises $1/108 \approx 0.0093$. The function `TestJSChain` computes these numbers, and the same comparison for $\lambda = \frac13$ and $\lambda = \frac52$ and for several other small graphs.
 

@@ -53,7 +53,7 @@ Take the path $P_4$, with $n = 4$, $m = 3$ and $\lambda^* = 1$.
 
 1. The $3 \times 3$ grid graph has $1, 12, 44, 56, 18$ matchings with $0, 1, 2, 3, 4$ edges. The cycle $C_6$ has $1, 6, 9, 2$. Check @lem:canp-log-concave for both.
 2. Prove $m_0 m_2 \le m_1^2$ for every graph without @lem:canp-log-concave.
-3. Show that a sequence of positive numbers with $m_{k-1} m_{k+1} \le m_k^2$ for all $k$ rises to a largest term and then falls.
+3. Show that a sequence of positive numbers with $m_{k-1} m_{k+1} \le m_k^2$ for all $k$ does not decrease up to a largest term and does not increase after it.
 :::
 
 ::: exercise exr:canp-cycle-routes {level=2}

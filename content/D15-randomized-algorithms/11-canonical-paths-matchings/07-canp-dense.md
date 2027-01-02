@@ -72,10 +72,10 @@ There is a fully polynomial randomized approximation scheme for the permanent of
 :::
 
 ::: proof
-The row sums and the column sums are the degrees in $G_A$, so $G_A$ is dense. By @prop:canp-dense-ratio, $q \le n^2$, and @cor:canp-perfect-count with $\hat q = n^2$ gives the scheme. Its running time is a polynomial in $n$, $1/\varepsilon$ and $\ln(1/\delta)$, since $m \le n^2$.
+The row sums and the column sums are the degrees in $G_A$, so $G_A$ is dense. By @prop:canp-dense-ratio, $q \le n^2$, and @cor:canp-perfect-count with $\hat q = n^2$ gives the scheme. Its running time is a polynomial in $n$, $1/\varepsilon$ and $\max\{1, \ln(1/\delta)\}$, since $m \le n^2$.
 :::
 
-The Broder chain itself also mixes fast here. By @thm:canp-broder and $q \le n^2$, its gap is at least $1/(8 m n (1 + n^2)^2)$. Jerrum and Sinclair proved the first polynomial bound for dense graphs, with the conductance at least $1/(12 n^6)$ [@jerrumsinclair1989, Theorem 3.2].
+The Broder chain itself also mixes fast here. By @thm:canp-broder and $q \le n^2$, its gap is at least $1/(8 m n (1 + n^2)^2)$. In 1989 Jerrum and Sinclair proved a polynomial bound for dense graphs, which they call the first rapid mixing result that they know of for such a chain, with the conductance at least $1/(12 n^6)$ [@jerrumsinclair1989, Section 1 and Theorem 3.2].
 
 The bound $n/2$ cannot be lowered to $n/2 - 1$ in the definition of dense. @exr:canp-no-perfect gives a bipartite graph in which each vertex has at least $n/2 - 1$ neighbours and which has no perfect matching.
 

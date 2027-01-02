@@ -99,7 +99,7 @@ title: Solutions
 
 1. Grid: $1 \cdot 44 \le 12^2$, $12 \cdot 56 = 672 \le 44^2$ and $44 \cdot 18 = 792 \le 56^2$. Cycle: $1 \cdot 9 \le 6^2$ and $6 \cdot 2 \le 9^2$.
 2. $m_0 = 1$, and a matching with $2$ edges is a pair of edges, so $m_2 \le \binom{m_1}{2} \le m_1^2$.
-3. The inequality says $m_{k+1}/m_k \le m_k/m_{k-1}$. So the ratios of consecutive terms do not increase. While they are above $1$ the terms rise, and after the first ratio at most $1$ they do not rise again.
+3. The inequality says $m_{k+1}/m_k \le m_k/m_{k-1}$. So the ratios of consecutive terms do not increase. While they are above $1$ the terms increase. After the first ratio at most $1$, all later ratios are at most $1$, so the terms do not increase again. So the sequence does not decrease up to a largest term and does not increase after it.
 :::
 
 ::: solution exr:canp-cycle-routes

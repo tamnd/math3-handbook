@@ -2,7 +2,7 @@
 title: Where the method fails
 ---
 
-The bound of @thm:canp-broder is polynomial only when $q$ is. For sparse bipartite graphs $q$ can be exponential in $n$. Then both routes to the perfect matchings break down: the Broder chain rarely visits a perfect matching, and the Jerrum-Sinclair chain needs an exponential activity. The example is due to Jerrum [@jerrum2003, Figure 5.4].
+The bound of @thm:canp-broder is polynomial only when $q$ is. For sparse bipartite graphs $q$ can be exponential in $n$. Then both routes to the perfect matchings break down: the Broder chain rarely visits a perfect matching, and the Jerrum-Sinclair chain needs an exponential activity. The example is in Jerrum's lectures [@jerrum2003, Section 5.4 and Figure 5.4].
 
 Let $k \ge 1$. The graph $H_k$ has a vertex $u$, then $k$ hexagons, then a vertex $v$. In each hexagon we mark two opposite vertices $a_i$ and $b_i$, at the distance $3$ on the hexagon. The edges are the $6k$ edges of the hexagons, the edge $u a_1$, the edges $b_i a_{i+1}$ for $1 \le i < k$, and the edge $b_k v$. @fig:canp-ratio shows $H_2$ on the left.
 
@@ -26,7 +26,7 @@ The program `TestHexagons` checks the proposition for $k \le 8$. It also counts 
 $$
 10, \ 35, \ 92, \ 213, \ 462, \ 967, \ 1984, \ 4025 ,
 $$
-so $q$ is in fact larger than $2^k$. @fig:canp-ratio compares these values of $q$ with $n^2$: they pass $n^2$ at $k = 5$, where $q = 462 > 256 = n^2$.
+so $q$ is in fact larger than $2^k$. @fig:canp-ratio compares these values of $q$ with $n^2$: they pass $n^2$ at $k = 4$, where $q = 213 > 169 = n^2$, and for $k = 3$ still $q = 92 < 100$.
 
 ::: figure fig:canp-ratio {fig=d15-canp-ratio width=0.95}
 Left: the graph $H_2$, with its unique perfect matching drawn thick. Right: the ratio $q$ of near-perfect to perfect matchings against $n$, on a logarithmic scale. The points are for $K_{n,n}$ (where $q = n$), for the cycle $C_{2n}$ (where $q = n^2/2$) and for $H_k$ with $n = 3k + 1$. The dashed line is $n^2$, the bound of @prop:canp-dense-ratio.
