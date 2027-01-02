@@ -6786,7 +6786,7 @@ symbols:
       - scope: C23/03-structured-populations
         meaning: 'the birth rate B(t) of an age-structured population'
       - scope: G25/07-polar-spaces
-        meaning: 'the alternating, Hermitian or bilinear form'
+        meaning: 'an alternating or Hermitian form, or the bilinear form of $Q$'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d

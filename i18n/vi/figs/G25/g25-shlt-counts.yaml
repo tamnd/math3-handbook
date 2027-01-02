@@ -1,0 +1,12 @@
+# The labels of figs/G25/g25-shlt-counts.py in Vietnamese.
+'family': 'họ'
+'alternating': 'thay phiên'
+'quadratic, hyperbolic': 'toàn phương, hyperbolic'
+'quadratic, parabolic': 'toàn phương, parabolic'
+'quadratic, elliptic': 'toàn phương, elliptic'
+'Hermitian, even': 'Hermite, chẵn'
+'Hermitian, odd': 'Hermite, lẻ'
+'$\text{points}$': '$\text{điểm}$'
+'$\text{max.}$': '$\text{tối đại}$'
+alt:
+  g25-shlt-counts: "Một bảng có sáu hàng: thay phiên; toàn phương, hyperbolic; toàn phương, parabolic; toàn phương, elliptic; Hermite, chẵn; Hermite, lẻ. Các cột cho m, dạng trên W_0, e, và số điểm và số không gian con tối đại trong hạng 2 và trong hạng 3. Hạng 2: 15 và 15, 9 và 6, 15 và 15, 27 và 45, 45 và 27, 165 và 297. Hạng 3: 63 và 135, 35 và 30, 63 và 135, 119 và 765, 693 và 891, 2709 và 38313."

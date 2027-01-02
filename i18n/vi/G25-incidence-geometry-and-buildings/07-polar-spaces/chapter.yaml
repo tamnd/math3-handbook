@@ -1,0 +1,9 @@
+title: "Không gian cực"
+budget: 40
+concepts: [axiomatic-polar-space, one-or-all-axiom, singular-subspace, rank-of-polar-space, residue-of-point, klein-correspondence, families-of-maximal-subspaces]
+figures: [g25-shlt-rods, g25-shlt-one-or-all, g25-shlt-doily, g25-shlt-exchange, g25-shlt-counts, g25-shlt-klein]
+sources: [cameronpps, moorhouse2007, mathlib2026]
+source: content/G25-incidence-geometry-and-buildings/07-polar-spaces/chapter.yaml
+source_hash: "63b6db76"
+translator: agent
+reviewed_by: ""

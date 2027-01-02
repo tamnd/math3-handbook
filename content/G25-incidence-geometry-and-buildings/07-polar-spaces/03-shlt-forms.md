@@ -106,7 +106,7 @@ func Axioms(g Geometry) error {
 
 ## Examples
 
-::: example ex:shlt-doily (Fifteen points on six letters)
+::: example ex:shlt-doily (Fifteen points from six symbols)
 The sets with an even number of elements of $\{1, 2, 3, 4, 5, 6\}$ form a vector space $E$ of dimension $5$ over $\mathbb{F}_2$, with the symmetric difference as the sum. Let $J = \{1, \dots, 6\}$, and let $V = E / \{\emptyset, J\}$, of dimension $4$. So each vector of $V$ other than $0$ is a pair of two elements $\{a, b\}$ and its complement, and we name it by the pair $ab$. There are $15$ pairs. Let $B(X, Y)$ be the number of elements of $X \cap Y$, modulo $2$. This is bilinear on $E$, and $B(X, J)$ is the number of elements of $X$, which is even. So $B$ is defined on $V$. It is alternating, since $B(X, X) = 0$. It is nondegenerate: if $B(X, Y) = 0$ for all pairs $Y$, then $X$ contains both or none of the elements of each pair, so $X = \emptyset$ or $X = J$.
 
 So we are in case (a), and all $15$ points are singular. Two different pairs meet in one element or in none, so $ab$ and $cd$ are collinear if and only if they are disjoint. The third point of the line is $ab + cd$, which is the complement of $\{a, b, c, d\}$, the pair $ef$ of the two other elements. So the lines are the $15$ ways to split $\{1, \dots, 6\}$ into three pairs, such as $\{12, 34, 56\}$. Each line has three points, and each point is on three lines: $12$ is on the lines with $\{34, 56\}$, $\{35, 46\}$ and $\{36, 45\}$. So $s = t = 2$ in @ex:shlt-small, and there are $15$ points. @fig:shlt-doily shows this polar space. By @thm:form-symplectic-basis each nondegenerate alternating form on $\mathbb{F}_2^4$ has a basis with the same matrix, so this is the polar space of each of them.
@@ -132,6 +132,6 @@ From now on we have two kinds of objects. @sec:shlt-singular and @sec:shlt-maxim
 
 ::: check chk:shlt-forms
 1. In case (c) with $Q(x) = x_1 y_1 + x_2 y_2$ on $F^4$, show that $\langle e_1, e_2 \rangle$ and $\langle e_1, f_2 \rangle$ are lines, where $e_i$ and $f_i$ are the unit vectors of $x_i$ and $y_i$. Which point do they share?
-2. In @ex:shlt-doily, list the three points on the lines through $14$.
+2. In @ex:shlt-doily, list the three lines through $14$.
 3. In the proof of P3 for $Q(x) = x_1 y_1 + x_2 y_2$, take $x = e_1$. Find a singular $y$ with $B(x, y) = 1$.
 :::

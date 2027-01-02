@@ -196,7 +196,7 @@ Cameron proves more: $t$ is $1$, $2$ or $4$, also without the assumption that $\
 :::
 
 ::: solution exr:shlt-perfect
-The bilinear form of $Q$ is $B(v, v') = \sum_{i \ge 1} (x_i y'_i + x'_i y_i)$, since $2 x_0 x'_0 = 0$. It is alternating, since $B(v, v) = 2 Q(v) = 0$. The vectors $v$ with $B(v, V) = 0$ form the line $\langle e_0 \rangle$. Let $\pi : V \to \bar{V} = F^{2n}$ forget the coordinate $x_0$. Then $B(v, v') = \bar{B}(\pi(v), \pi(v'))$ for the nondegenerate alternating form $\bar{B} = \sum_i (x_i y'_i + x'_i y_i)$ on $\bar{V}$. The polar space of $\bar{B}$ has all points of $\mathbf{P}(\bar{V})$ as points.
+The bilinear form of $Q$ is $B(v, v') = \sum_{i \ge 1} (x_i y'_i + x'_i y_i)$, since $2 x_0 x'_0 = 0$. It is alternating, since $B(v, v) = 2 Q(v) = 0$. The vectors $v$ with $B(v, V) = 0$ form the subspace $\langle e_0 \rangle$ of dimension $1$. Let $\pi : V \to \bar{V} = F^{2n}$ forget the coordinate $x_0$. Then $B(v, v') = \bar{B}(\pi(v), \pi(v'))$ for the nondegenerate alternating form $\bar{B} = \sum_i (x_i y'_i + x'_i y_i)$ on $\bar{V}$. The polar space of $\bar{B}$ has all points of $\mathbf{P}(\bar{V})$ as points.
 
 Singular lifts. Let $\bar{v} \ne 0$ in $\bar{V}$ and $\pi(v) = \bar{v}$. Then $Q(v + \alpha e_0) = Q(v) + \alpha^2$, since $B(v, e_0) = 0$. Since $F$ is perfect, there is exactly one $\alpha$ with $\alpha^2 = Q(v)$. So $\bar{v}$ has exactly one singular preimage, and we call it $\lambda(\bar{v})$. We put $\lambda(0) = 0$.
 

@@ -20,7 +20,7 @@ title: Summary
 | $x^\perp$, $X^\perp$ | the points collinear with $x$, with each point of $X$ | @sec:shlt-axioms |
 | $\langle X \rangle$ | the smallest subspace that contains $X$ | @sec:shlt-axioms |
 | $n$ | the rank of a polar space | @sec:shlt-axioms |
-| $B$ | the alternating, Hermitian or bilinear form | @sec:shlt-forms |
+| $B$ | an alternating or Hermitian form, or the bilinear form of $Q$ | @sec:shlt-forms |
 | $Q$ | a quadratic form | @sec:shlt-forms |
 | $\sigma$ | the field automorphism of a Hermitian form | @sec:shlt-forms |
 | $r$ | the largest dimension of a totally singular subspace | @sec:shlt-forms |
