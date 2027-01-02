@@ -145,7 +145,7 @@ Let $c = z(r_{\max})$. As $r_{\max} \ge \rho(K) > 1$, $c > 0$, and $G(c \mathbf 
 :::
 
 ::: solution exr:sirm-lean
-Let $0 < a < b$ be two roots. Then $-R a$ is the point between $0$ and $-R b$ with the weights $1 - a/b$ and $a/b$. Strict convexity of $\exp$ gives $e^{-R a} < (1 - a/b) + (a/b) e^{-R b} = (1 - a/b) + (a/b)(1 - b) = 1 - a$, against $e^{-R a} = 1 - a$. Only $R > 0$ is used. The code is not compiled in this handbook.
+Let $0 < a < b$ be two roots. Then $-R a$ is the point between $0$ and $-R b$ with the weights $1 - a/b$ and $a/b$. Strict convexity of $\exp$ gives $e^{-R a} < (1 - a/b) + (a/b) e^{-R b} = (1 - a/b) + (a/b)(1 - b) = 1 - a$, against $e^{-R a} = 1 - a$. Only $R > 0$ is used. The file was checked against Mathlib; it uses only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ```lean
 import Mathlib
