@@ -14,7 +14,7 @@ A topos is a category that behaves like the category of sets. It has an object t
 
 ## G10 Homotopy Theory
 
-Chapters 8 to 10 proved theorems on homotopy groups inside type theory, and Sections 8.8, 9.9 and 10.8 compared them with spaces. The planned book G10 does the classical theory: fibrations of spaces, the long exact sequence, spectra and the stable homotopy groups of spheres. Read Chapters 9 and 10 again when you meet fibrations and suspensions there, and compare the proofs.
+Chapters 8 to 10 proved theorems on homotopy groups inside type theory, and Sections 8.8, 9.9 and 10.8 compared them with spaces. G10 does the classical theory: fibrations of spaces, the long exact sequence, spectra and the stable homotopy groups of spheres. Read Chapters 9 and 10 again when you meet fibrations and suspensions there, and compare the proofs.
 
 ## G17 Geometric Group Theory
 

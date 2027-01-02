@@ -1,0 +1,10 @@
+key: dyerfriezekannan1991
+type: article
+authors: [Martin Dyer, Alan Frieze, Ravi Kannan]
+title: "A random polynomial-time algorithm for approximating the volume of convex bodies"
+venue: "Journal of the ACM, 38(1)"
+year: 1991
+pages: 1-17
+doi: 10.1145/102782.102783
+open: false
+note: The first fully polynomial randomized approximation scheme for the volume of a convex body, from almost uniform points of a random walk on small cubes.

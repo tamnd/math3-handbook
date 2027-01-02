@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-lqrg-riccati.py in Vietnamese.
+alt:
+  c24-lqrg-riccati: "Các phần tử p11, p12 và p22 của P(t) theo t từ 0 tới 10. Từ t = 0 tới khoảng t = 5, các phần tử là hằng số: p11 và p22 ở khoảng 1.41 và p12 ở 1. Gần t = 10, cả ba giảm về 0; p11, vẽ bằng nét liền, giảm sau cùng và nhanh nhất, p12 là đường cong màu nhấn, và p22, nét đứt, giảm trước tiên. Một nhãn ghi p11 và p22 ở trên phần nằm ngang, một nhãn ghi p12 ở dưới phần đó, và gần t = 9 nhãn p22 nằm bên trái đường cong nét đứt và nhãn p11 nằm bên phải đường cong nét liền."

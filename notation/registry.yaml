@@ -580,6 +580,9 @@ symbols:
         meaning: 'the fundamental circuit of an element f outside a base B, as C(f, B)'
       - scope: A18/04-goldie-theorem
         meaning: 'the set of the elements of R that are regular modulo the prime radical N, as C(N)'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the expected price of the gain $K$'
+        concept: policy-gradient
       - scope: T6/02-class-formations
         meaning: 'the splitting module of a class u in H^2(G, C), as C(u)'
   - latex: 'N(.)'
@@ -1374,6 +1377,8 @@ symbols:
         meaning: 'the polynomial ((x + y)^p - x^p - y^p)/p with integer coefficients'
       - scope: C23/02-competing-species
         meaning: 'the product of the three sizes in the May-Leonard system'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the product of the linear forms (\alpha | \lambda) over the positive roots, a harmonic polynomial'
       - scope: C24/04-stabilization
         meaning: 'the positive definite unknown of the inequality A P + P A^T + B Y + Y^T B^T < 0, with K = Y P^{-1}'
         concept: stabilizability
@@ -1429,6 +1434,8 @@ symbols:
         meaning: 'a nondegenerate quadratic form on a space over a finite field'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the sum r_1 x_1 + \dots + r_d x_d with random signs r_j'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the weights of the state'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -1486,6 +1493,8 @@ symbols:
         meaning: 'the growth factor of the Beverton-Holt map at small sizes'
       - scope: A20/07-weyl-kac-formula
         meaning: 'the Weyl-Kac denominator, the product of (1 - e^{-alpha})^{mult alpha} over the positive roots'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the weights of the control'
   - latex: 'H'
     meaning: a Householder reflection
     concept: householder-reflection
@@ -1569,6 +1578,9 @@ symbols:
         meaning: 'the harvest quota, a catch per unit of time'
       - scope: C21/05-extensive-games
         meaning: 'the histories of an extensive game'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the Hamiltonian matrix of the problem'
+        concept: hamiltonian-matrix
   - latex: '\hat{\mathbf{x}}'
     meaning: a least squares solution of A x = b
     concept: least-squares-solution
@@ -1781,6 +1793,8 @@ symbols:
       - scope: C24/04-stabilization
         meaning: 'the set of the stabilizing static gains of a loop with one input and one output'
         concept: static-output-feedback
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the weights of the end state'
 
   # S12 Geometry and Transformations
   # S12 Chapter 1
@@ -1969,6 +1983,8 @@ symbols:
         meaning: 'the death rate of one individual'
       - scope: C23/04-sir-model
         meaning: 'the rate of births and of deaths'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number 30/\lambda in Ferrari''s factors of the quartic'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1988,6 +2004,8 @@ symbols:
         meaning: 'the generating vector of a rank-1 lattice rule'
       - scope: C23/04-sir-model
         meaning: 'the final size, the fraction infected in the end'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown of the resolvent cubic after the shift y = z - 5'
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -2163,6 +2181,8 @@ symbols:
         meaning: 'the product of the growth rate and the delay'
       - scope: C23/02-competing-species
         meaning: 'the effect of the next species in the May-Leonard system'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the real root of Fibonacci''s cubic x^3 + 2x^2 + 10x = 20'
 
   # S22 Chapter 11
 
@@ -2383,6 +2403,8 @@ symbols:
         concept: omega-involution
       - scope: C13/05-quasi-monte-carlo
         meaning: 'the kernel $2\pi^2 (x^2 - x + 1/6)$ of the worst-case error of a lattice rule'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of unity (-1 + i\sqrt 3)/2'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2457,6 +2479,8 @@ symbols:
         meaning: 'a division ring, often the opposite ring of the kernel K'
       - scope: G25/03-projective-space-axioms
         meaning: 'a division ring, often the opposite ring of K'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number (q/2)^2 + (p/3)^3 under the square root in Cardano''s rule'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -2887,6 +2911,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the set of the join-irreducible elements below or equal to $x$'
         concept: birkhoff-representation-theorem
+      - scope: A20/08-macdonald-identities
+        meaning: 'Euler''s product, the product of the factors 1 - q^n for n >= 1, as \varphi(q)'
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -3863,6 +3889,8 @@ symbols:
         meaning: 'the loop space of a pointed type, or the map of loop spaces of a pointed map'
       - scope: G10
         meaning: 'the loop space of a based space, as \Omega X'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the set of the solutions of the instance $x$, as $\Omega(x)$; its size is $f(x) = \lvert \Omega(x) \rvert$'
   - latex: '\Theta(.)'
     meaning: a sequence that is both O(g(n)) and \Omega(g(n))
     concept: big-theta-notation
@@ -3991,6 +4019,9 @@ symbols:
         meaning: 'the unitary Fourier transform on the line'
       - scope: F11/11-structure-identity-principle
         meaning: 'the precategory with objects \mathbb{N} and maps \mathrm{Fin}(m) \to \mathrm{Fin}(n) as morphisms'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the Riccati map of discrete time'
+        concept: algebraic-riccati-equation
   - latex: '\mathbb{P}(.)'
     meaning: the probability of the event A; with a bar, as \mathbb{P}(A \mid B), the conditional probability of A given B (Chapter 2)
     concept: probability-measure
@@ -5318,6 +5349,9 @@ symbols:
         meaning: 'the chromatic polynomial of a multigraph G, as P(G, t)'
       - scope: C21/05-extensive-games
         meaning: 'the player who moves after a history h, or chance c'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the solution of the matrix Riccati equation'
+        concept: matrix-riccati-equation
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -5412,6 +5446,8 @@ symbols:
         meaning: 'the degree of $v$, its number of neighbours'
       - scope: G25/01-projective-plane-axioms
         meaning: 'the distance of two vertices x and y in the incidence graph, as d(x, y)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the signed dimension, the product of the (\lambda + \rho | \alpha)/(\rho | \alpha) over \alpha > 0, as d(\lambda)'
       - scope: A17/06-spectral-perturbation
         meaning: 'the matching distance of two lists alpha and beta of n complex numbers, the least over the pairings of the largest distance of a pair, as d(\alpha, \beta)'
   # N1 Calculus, Chapter 17
@@ -5714,6 +5750,8 @@ symbols:
         meaning: 'the number of spanning trees of $G$'
       - scope: D13/11-tutte-polynomial
         meaning: 'the number of spanning trees of a multigraph G, as \tau(G)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'Ramanujan''s function, the coefficient of q^n in \eta(q)^{24}'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -5832,6 +5870,8 @@ symbols:
         concept: reduced-euler-characteristic
       - scope: C13/05-quasi-monte-carlo
         meaning: 'a random shift, uniform on $[0, 1)^d$'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the discriminant ((r_1 - r_2)(r_1 - r_3)(r_2 - r_3))^2 of a cubic'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -6705,6 +6745,8 @@ symbols:
         meaning: 'the Jaccard similarity \lvert A \cap B \rvert/\lvert A \cup B \rvert, as J(A, B)'
       - scope: A17/02-weyl-inequalities
         meaning: 'the Hermitian matrix [[0, A], [A^*, 0]] of a matrix A, as J(A)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the alternating sum of the \varepsilon(w) e^{w\nu} over the finite Weyl group, as J(\nu)'
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -7368,6 +7410,8 @@ symbols:
         scope: F7/05-system-f
       - scope: C9
         meaning: 'the answer of Dec to a word that is no correct ciphertext'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the output of a sampler that fails; it is not a solution'
   - latex: '. \leftrightarrow .'
     meaning: the connective of the biconditional inside a formula
     concept: propositional-formula
@@ -8077,6 +8121,8 @@ symbols:
       - scope: C24/01-feedback
         meaning: the matrix of coefficients of a real polynomial p, as H(p)
         concept: routh-hurwitz-criterion
+      - scope: A20/08-macdonald-identities
+        meaning: 'the second product of the Rogers-Ramanujan identities, from 3\Lambda_0, over the parts congruent to 2 or 3 modulo 5'
       - scope: G10
         meaning: 'the Hopf invariant with a sign of a map from S^{2n-1} or I^{2n-1} to S^n, as H(f)'
   # D11 Olympiad Combinatorics, Chapter 7
@@ -8586,6 +8632,8 @@ symbols:
         meaning: 'the function with G(y) = y^p + p u(y) for a lift of Frobenius G'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of bits u of the field F_q, q = 2^u, of the AMS sketch'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of the binomium, with u^3 - v^3 = q and uv = p/3'
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -8634,6 +8682,9 @@ symbols:
     meaning: the normwise backward error eta(y) of an approximate solution y of Ax = b
     concept: normwise-backward-error
     volume: C3
+    local:
+      - scope: A20/08-macdonald-identities
+        meaning: 'the series q^{1/24}\varphi(q), Dedekind''s eta function'
   - latex: '\theta_{.}'
     meaning: any number theta_n with |theta_n| <= gamma_n that is a product of n rounding factors minus 1
     concept: standard-model-floating-point
@@ -8697,6 +8748,8 @@ symbols:
         meaning: 'the rate of infection'
       - scope: C21/06-bayesian-games
         meaning: 'the bid function of a symmetric equilibrium of an auction'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the level of acceptance of the sampler of Jerrum, Valiant and Vazirani'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -8709,6 +8762,9 @@ symbols:
       - scope: C24/04-stabilization
         meaning: 'the unknown Y = K P of the inequality A P + P A^T + B Y + Y^T B^T < 0'
         concept: stabilizability
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the product $X_1 \cdots X_\ell$ of the estimated ratios'
+        concept: product-estimator
   - latex: 'T'
     meaning: the upper triangular matrix of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -8842,6 +8898,8 @@ symbols:
         meaning: 'the number of components of a multigraph'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number, the constant term of an equation of al-Khwarizmi or Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the constant term of a cubic x^3 + ax^2 + bx + c = 0'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8899,6 +8957,8 @@ symbols:
         meaning: 'the affine bijection from \mathbb{R}^{n-1} onto the hyperplane parallel to H through a point p'
       - scope: D6/05-quasisymmetric-functions
         meaning: 'a labeling of a finite poset, a bijection to {1, ..., p}'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the angle with \cos\theta = (q/2)(3/p)^{3/2} in the trigonometric rule'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -8986,6 +9046,8 @@ symbols:
         meaning: 'the weight of f(M / e) in the rule of a Tutte-Grothendieck invariant'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number of roots, the coefficient of x in an equation of al-Khwarizmi or Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the coefficient of x in a cubic x^3 + ax^2 + bx + c = 0'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -9076,6 +9138,8 @@ symbols:
         meaning: 'the birth rate of one individual; in the delay section a root of the characteristic equation'
       - scope: C23/03-structured-populations
         meaning: 'the growth factor, the Perron root of a projection matrix'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number \sqrt{2y_0 + 6} in Ferrari''s factors of the quartic'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -9629,6 +9693,9 @@ symbols:
         meaning: a simulator
       - scope: P7/06-delta-method
         meaning: 'the set of all sums of functions of single observations'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the set of the gains with all eigenvalues of $A + BK$ in the open unit disc'
+        concept: policy-gradient
   # G1 Topology, Chapter 1
   - latex: '\mathcal{T}'
     meaning: a topology on a set X, the family of its open sets
@@ -9746,6 +9813,8 @@ symbols:
         meaning: 'the simple reflection for the index i, on h* and on h'
       - meaning: the ruin probability
         scope: P3/10-martingales
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'a root of the cubic t^3 + pt + q, for i = 1, 2, 3'
   - latex: '\hat{\boldsymbol{\beta}}_{(i)}'
     meaning: the least squares estimate from the data without observation i
     concept: cooks-distance
@@ -10167,6 +10236,8 @@ symbols:
         meaning: the prime powers in a class, with the weights 1/k, as \Pi(x; q, a)
       - scope: C17/04-fenchel-rockafellar
         meaning: 'the set of the transport plans with the marginals \mu and \nu, as \Pi(\mu, \nu)'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the solution on $[0, T]$ with $S = 0$, taken at $t = 0$'
   # G2 Classical Geometry, Chapter 11
   - latex: '\iota_{.}'
     meaning: the inversion in a generalized circle C, as \iota_C, or in the circle with the centre a and the radius r, as \iota_{a,r}
@@ -11395,6 +11466,8 @@ symbols:
         concept: polytope-graph
       - scope: C17/07-polyhedra-complexity
         meaning: 'the graph of the vertices and edges of a polyhedron P, as G(P)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the first product of the Rogers-Ramanujan identities, from 2\Lambda_0 + \Lambda_1, over the parts congruent to 1 or 4 modulo 5'
       - scope: C24/03-observability
         meaning: 'the rational matrix C (sI - A)^{-1} B + D of a system, its transfer function, as G(s)'
         concept: transfer-function
@@ -12211,6 +12284,8 @@ symbols:
         meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
       - scope: C23/01-single-population
         meaning: 'the size at which the Beverton-Holt map halves its growth factor'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the lattice spanned by the long roots of the finite simple algebra, the image of the coroot lattice'
       - scope: C24/04-stabilization
         meaning: 'the matrix of the closed loop of a plant with an observer, in the coordinates (x, \hat x)'
         concept: separation-principle
@@ -12598,6 +12673,8 @@ symbols:
     concept: dual-cone
     volume: C4
     local:
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the gain with the least expected price $C^*$'
       - scope: T8/01-dirichlet
         meaning: 'the polar body of a symmetric convex body K, the points y with |x . y| <= 1 for all x in K'
   - latex: '\operatorname{ext} .'
@@ -13808,6 +13885,8 @@ symbols:
       - scope: C24/04-stabilization
         meaning: 'the matrix of the closed loop of a plant with a dynamic controller'
         concept: dynamic-output-feedback
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the symmetric matrix of the lemma on the stable subspace, the number of steps of a finite horizon in discrete time, and the weight of the cross term of an exercise'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -14054,6 +14133,8 @@ symbols:
         concept: static-output-feedback
       - scope: G25/05-finite-planes
         meaning: 'the v \times v matrix with all entries 1'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the price of a control, with the index $T$ or $N$ on a finite horizon; in the sections on the Hamiltonian matrix, the matrix with the blocks $0$, $I$, $-I$, $0$'
   # N7 Functional Analysis, Chapter 5
   - latex: 'B_X'
     meaning: the open unit ball of a normed space X, the x with ||x|| < 1
@@ -14279,6 +14360,8 @@ symbols:
         meaning: 'the coverage of a vaccine'
       - scope: C21/06-bayesian-games
         meaning: 'the common prior on the profiles of types of a Bayesian game'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number of things, the coefficient of x in x^3 + px = q or x^3 = px + q'
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -14629,6 +14712,10 @@ symbols:
         meaning: 'the common kernel of the normals'
       - scope: C23/03-structured-populations
         meaning: 'the integral of e^{-ra} \ell(a), the total of the stable age shape'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the sum $\lvert S_1 \rvert + \dots + \lvert S_m \rvert$ of the sizes of the sets of a union'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the covariance of the noise in the dual problem of the filter'
   # P3 Probability Theory, Chapter 9, symbol tables
   - latex: 'L^2(.)'
     meaning: the square integrable variables that are measurable for a σ-algebra \mathcal{G}, as L^2(\mathcal{G})
@@ -14699,8 +14786,12 @@ symbols:
         meaning: 'the scaled carrying capacity of the budworm model'
       - scope: C23/02-competing-species
         meaning: 'the dilution rate of a chemostat'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the element e^{-\delta} of the affine identities, and elsewhere the variable of the series'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number, the constant term of x^3 + px = q or x^3 = px + q'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14790,6 +14881,8 @@ symbols:
         meaning: 'the Zaremba index of a lattice rule in two dimensions'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the exponent \ln(1/p_1)/\ln(1/p_2) of a locality-sensitive family'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the weight of the force in the price of the opening'
   - latex: 'k_i'
     meaning: the mean duration from i
     volume: P3
@@ -14856,6 +14949,8 @@ symbols:
         meaning: 'the vector of the death rates in the model of resources; in the predator model the largest rate of eating'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number \sqrt{b/3}, where bx - x^3 is largest for x > 0'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number \sqrt{p/3}, with the roots 2m\cos((\theta - 2\pi k)/3)'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -15181,6 +15276,8 @@ symbols:
         meaning: 'the product of the 1 + x_i x_j over all i < j, the series of all finite graphs on 1, 2, ...'
       - scope: C23/04-sir-model
         meaning: 'the map of the final size in groups'
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the matrix $B R^{-1} B^{\mathsf T}$'
   # G5 Algebraic Topology, Chapter 4
   - latex: '\tilde{X}'
     meaning: a covering space of X
@@ -16273,6 +16370,8 @@ symbols:
         meaning: 'the weight of f(M \ e) in the rule of a Tutte-Grothendieck invariant'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number of squares, the coefficient of x^2 in a kind of Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the coefficient of x^2 in a cubic x^3 + ax^2 + bx + c = 0'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -17273,6 +17372,9 @@ symbols:
         meaning: 'the outer Minkowski content of a compact set A, as \mathcal{M}(A)'
       - scope: C21/06-bayesian-games
         meaning: 'the class of the meet that contains \omega, as \mathcal{M}(\omega)'
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the set of the matchings of the graph $G$, the empty matching included, as $\mathcal{M}(G)$'
+        concept: matching
   - latex: '\mathcal{R}'
     meaning: the families (r_p) of germs of meromorphic functions at the points of a Riemann surface, holomorphic at all but finitely many points
     concept: laurent-tail-divisor
@@ -17343,6 +17445,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the conventional radiocarbon age of a sample, in years before 1950'
         concept: conventional-radiocarbon-age
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown of a real cubic t^3 + pt + q = 0, with p and q of any sign'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -17385,6 +17489,8 @@ symbols:
         meaning: the sum of the weights of the paths of a discrete gradient from a critical cell sigma to a critical cell tau, as n(\sigma, \tau)
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Newton step of a self-concordant function phi at x, as n(x) = -\nabla^2 \phi(x)^{-1} \nabla \phi(x)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the exponent (\rho | \beta) + (h^\vee/2)|\beta|^2 of the term of \beta in M, as n(\beta)'
       - scope: C23/03-structured-populations
         meaning: 'the density of the females of age a at the time t, as n(t, a)'
       - scope: D6
@@ -17833,6 +17939,8 @@ symbols:
         meaning: 'the variance of $X$'
       - scope: G25/05-finite-planes
         meaning: 'the number n^2 + n + 1 of points of a plane of order n'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of the apotome, with x = u - v'
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -18184,6 +18292,10 @@ symbols:
     meaning: the Minkowski bound of $K$
     concept: minkowski-bound
     volume: T2
+    local:
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the matrix $R + B^{\mathsf T} P_K B$'
+        concept: policy-gradient
   # D5 Coding Theory, Chapter 13
   - latex: 'J_q(.)'
     meaning: the relative radius of the Johnson bound for q letters, theta (1 - sqrt(1 - delta/theta)) with theta = 1 - 1/q
@@ -18348,6 +18460,8 @@ symbols:
     local:
       - scope: N12/06-quadratic-forms
         meaning: the Krein extension, the smallest nonnegative self-adjoint extension of a positive symmetric operator
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the matrix $A + BK$ of the closed loop in discrete time'
   - latex: 'K^+'
     meaning: the real subfield of a CM field $K$
     concept: cm-field
@@ -18665,6 +18779,10 @@ symbols:
     meaning: the Ricci curvature, the trace of X -> R(X, Y)Z as a bilinear form in Y and Z
     concept: ricci-curvature
     volume: G8
+    local:
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the map $X \mapsto A^{\mathsf T} X + X A - X G X + Q$, the left side of the algebraic Riccati equation'
+        concept: algebraic-riccati-equation
   - latex: '\operatorname{scal}'
     meaning: the scalar curvature, the trace of the Ricci curvature
     concept: scalar-curvature
@@ -19327,6 +19445,9 @@ symbols:
     meaning: 'the n-th syzygy in the resolution P, as Omega_n(P)'
     concept: syzygy-module
     volume: A10
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the set of the proper $q$-colourings of the graph $H$, as $\Omega_q(H)$'
   # N13 Harmonic Analysis, Chapter 5
   - latex: 'r_j'
     meaning: the Rademacher functions on [0, 1)
@@ -25837,6 +25958,9 @@ symbols:
     meaning: 'the Gibbs kernel that redraws the coordinate $i$ from its conditional law'
     concept: gibbs-sampler
     volume: C13
+    local:
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the gain of step $i$ of Kleinman''s method'
   # F10 Topos Theory, Chapter 11
   - latex: '\mathbb{A}'
     meaning: a partial combinatory algebra
@@ -25992,9 +26116,15 @@ symbols:
   - latex: 'x_0'
     meaning: 'the value of a Tutte-Grothendieck invariant at a matroid with one coloop'
     volume: D13
+    local:
+      - scope: C24/06-linear-quadratic-regulator
+        meaning: 'the start in discrete time'
   - latex: 'y_0'
     meaning: 'the value of a Tutte-Grothendieck invariant at a matroid with one loop'
     volume: D13
+    local:
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the positive real root of Ferrari''s resolvent cubic'
   # D13 Posets, Lattices and Matroids, Chapter 12
   - latex: 'a_H'
     meaning: 'the normal vector of a chosen equation a_H \cdot x = b_H of a hyperplane H of an arrangement'
@@ -26182,6 +26312,8 @@ symbols:
     local:
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the unknown, the root or thing of al-Khwarizmi and Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown, the cosa of the Italian masters and the res of Cardano'
   # D13 Posets, Lattices and Matroids, Chapter 13
   - latex: 'f_H'
     meaning: 'the function f_H(x) = a_H \cdot x - b_H of the chosen equation of a hyperplane H'
@@ -26347,6 +26479,18 @@ symbols:
     meaning: 'the product for g^1, made from the dimensions of its root spaces'
     concept: weyl-kac-character-formula
     volume: A20
+  # A20 Kac-Moody Algebras, Chapter 8
+  - latex: 'T_j'
+    meaning: 'the triangular number j(j + 1)/2, for an integer j'
+    concept: jacobi-triple-product
+    volume: A20
+    local:
+      - scope: N23/02-euler-maclaurin
+        meaning: 'the correction with the Bernoulli number B_{2j}'
+  - latex: '\dot\chi(.)'
+    meaning: 'the quotient J(\lambda + \rho)/J(\rho), zero or plus or minus an irreducible character, as \dot\chi(\lambda)'
+    concept: macdonald-identities
+    volume: A20
   # C24 Control Theory, Chapter 1
   - latex: 'J_{\max}'
     meaning: "the interval of the maximal solution of a control system for a given control"
@@ -26405,6 +26549,9 @@ symbols:
   - latex: 'y'
     meaning: 'the size of a second species at time t, a real number'
     volume: C23
+    local:
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the new unknown of a shift x = y - a/3, or of Ferrari''s resolvent cubic'
   - latex: '\mathbf{x}^*'
     meaning: 'an inner equilibrium of a Lotka-Volterra system, with all coordinates positive'
     volume: C23
@@ -26582,6 +26729,9 @@ symbols:
     meaning: 'the extended code, spanned by the words (\chi_L, 1)'
     concept: code-of-projective-plane
     volume: G25
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the result of one call of the counter at the node $y$, a median of runs, as $\hat C(y)$'
   # G11 Characteristic Classes, Chapter 1
   - latex: '\operatorname{Gr}_{.}(.)'
     meaning: 'the Grassmannian of the planes of dimension k in \mathbb{F}^N, also for N = \infty, as \operatorname{Gr}_k(\mathbb{F}^N)'
@@ -26759,6 +26909,10 @@ symbols:
     meaning: 'the chromatic symmetric function of a graph G, as X_G'
     concept: chromatic-symmetric-function
     volume: D6
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the share of the samples for the ratio $i$ that lie in the smaller set, as $X_i$'
+        concept: product-estimator
   - latex: '\operatorname{inc}(.)'
     meaning: 'the incomparability graph of a poset P, as \operatorname{inc}(P)'
     volume: D6
@@ -26779,6 +26933,25 @@ symbols:
     meaning: 'the transfer G^ab -> H^ab for a subgroup H of finite index in G'
     concept: transfer-homomorphism
     volume: T6
+  # D15 Randomized Algorithms, Chapter 10
+  - latex: 'G_{.}'
+    meaning: 'a graph with an index, as $G_i$; the chapter that uses it says which graph'
+    volume: D15
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the graph with the vertices of $G$ and its first $i$ edges $e_1, \dots, e_i$, as $G_i$'
+  - latex: '\tilde{p}'
+    meaning: 'a probability that is estimated or changed, written next to the probability $p$; the chapter that uses it says which'
+    volume: D15
+    local:
+      - scope: D15/10-counting-and-sampling
+        meaning: 'the estimated probability of a path of the tree of self-reducibility'
+        concept: almost-uniform-sampler
+  # C24 Control Theory, Chapter 6
+  - latex: 'x^0'
+    meaning: 'the start of a motion in continuous time'
+    concept: initial-value-problem
+    volume: C24
   # T6 Class Field Theory, Chapter 2
   - latex: '\operatorname{inv}_{.}'
     meaning: 'the invariant H^2(L/K) -> (1/[L : K])Z/Z of a normal layer L/K of a class formation, as \operatorname{inv}_{L/K}'

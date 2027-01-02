@@ -62,7 +62,7 @@ Vậy với $k \ge 4 \ln n/D$, có một ánh xạ tuyến tính $f : \mathbb{R}
 
 Phần 1 hứa xác suất $1/n$, không phải $1 - 1/n$. Đây là dạng của Dasgupta và Gupta, hai người lặp lại phép rút $O(n)$ lần để tìm một ánh xạ tốt [@dasgupta2003]. Để tìm một ánh xạ tốt, hãy rút $G$, kiểm tra cả $\binom{n}{2}$ cặp, và rút lại cho tới khi mọi cặp đều đạt. Đây là một thuật toán Las Vegas. Theo phần 1, mỗi lần rút đạt với một xác suất $p \ge 1/n$, nên số lần rút có phân phối hình học với trung bình $1/p \le n$ (@prop:dl-geometric-mean-variance). Phần 2 là dạng của Achlioptas, với tham số $\beta = 1$ của ông [@achlioptas2003]. Chứng minh có bốn bước.
 
-1. Với một vectơ $v$, $\lVert f(v) \rVert^2/\lVert v \rVert^2 = Y/k$ theo @eq:dimr-length; thừa số $1/\sqrt k$ làm cho trung bình của tỷ số này bằng $1$.
+1. Với một vectơ $v$, $\lVert f(v) \rVert^2/\lVert v \rVert^2 = Y/k$ theo @eq:dimr-length; thừa số $1/\sqrt k$ làm cho trung bình của tỉ số này bằng $1$.
 2. @lem:dimr-chi-square chặn xác suất để $Y/k$ rời khỏi $[1 - \varepsilon, 1 + \varepsilon]$.
 3. Ánh xạ $f$ là tuyến tính, nên $f(x_i) - f(x_j) = f(x_i - x_j)$, và mỗi cặp là một vectơ.
 4. Cận hợp trên $\binom{n}{2}$ cặp hoàn tất chứng minh.

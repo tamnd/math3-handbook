@@ -7908,7 +7908,7 @@ Words that need a choice:
 | $k$ minimum values sketch; fully random hash | bản phác thảo $k$ giá trị nhỏ nhất; hàm băm ngẫu nhiên hoàn toàn |
 | approximate counting; register; base (of a counter) | đếm gần đúng; thanh ghi; cơ số |
 | report (of an algorithm); within a factor $c$ | giá trị báo, and báo for the verb; trong phạm vi thừa số $c$ |
-| sampling rate; buffer; halving; heads | tỷ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
+| sampling rate; buffer; halving; heads | tỉ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
 | pass (over a stream); high moments; communication (of two players) | lượt đọc; mômen bậc cao; truyền thông |
 | bucket; collision probability; to glue ($k$ hash functions) | thùng, as in D12; xác suất xung đột; ghép |
 | $(r, cr, p_1, p_2)$-sensitive family; exponent $\rho$ (of a family) | họ nhạy $(r, cr, p_1, p_2)$; số mũ |
@@ -7944,6 +7944,13 @@ Words that need a choice:
 | hard discs; geometric drift | đĩa tròn cứng; độ trôi hình học, as in P4 |
 | chi-squared statistic; degrees of freedom | thống kê khi bình phương; bậc tự do |
 | clock that rings at the rate $1$; to avoid a colour (children of a vertex) | đồng hồ reo với cường độ $1$; tránh một màu |
+| tolerance (of a sampler); relative variance | dung sai, as in the numerical chapters; phương sai tương đối |
+| clause (of a formula in disjunctive normal form) | mệnh đề hội. Mệnh đề tuyển stays the clause of a formula in conjunctive normal form; D14 calls the same thing a term (số hạng) |
+| tree of self-reducibility; downward self-reducibility | cây tự quy dẫn; tính tự quy dẫn xuống dưới |
+| trial; hit; miss; first pair (of the estimator of Karp and Luby) | lần thử; lần trúng, as in D14; lần trượt; cặp đầu tiên |
+| envelope (of a rejection step); rate of acceptance | hàm bao; tỉ lệ chấp nhận |
+| test of membership (for a set or a convex body); ball walk | phép kiểm tra thuộc tập; bước đi hình cầu |
+| contingency table; margins (of a table) | bảng có tổng biên cho trước, as in D6; tổng biên |
 
 Terms that the plan homes, by chapter:
 
@@ -8307,6 +8314,21 @@ A20 Chapter 7 (the Weyl-Kac character formula) chose these words. The registry g
 | maximal choice (of Mathieu) | lựa chọn cực đại |
 | Schubert variety; Demazure character formula; vanishing theorem | đa tạp Schubert; công thức đặc trưng Demazure; định lý triệt tiêu |
 | truncated identity; well-ordered support | đồng nhất thức cắt cụt; giá được sắp thứ tự tốt |
+
+A20 Chapter 8 (the Macdonald identities and Jacobi's triple product) chose these words. The registry gives các đồng nhất thức Macdonald, công thức lạ and đồng nhất thức tích năm, and the volume gives tích ba Jacobi. The lattice $M$ is "dàn sinh bởi $\dot W\theta$", in the form of Chapter 4. The weights $d(5\beta)$ of the theta series in Section 8 are trọng số, as the weight of a modular form in the rows above, because trọng alone is a weight of a module.
+
+| English | Vietnamese |
+|---|---|
+| Euler's product; Euler's pentagonal number theorem; pentagonal number; triangular number | tích Euler; định lý số ngũ giác Euler; số ngũ giác; số tam giác |
+| partition into distinct parts; partition numbers $p(n)$; Franklin's involution | phân hoạch thành các phần phân biệt; các số phân hoạch $p(n)$; phép đối hợp Franklin |
+| product side; sum side; alternating sum | vế tích; vế tổng; tổng đan dấu |
+| substitution (in a formal power series); group ring | phép thế; vành nhóm |
+| real span; squared length | bao tuyến tính thực; bình phương độ dài |
+| signed dimension; adjoint module; harmonic polynomial; Laplace operator | số chiều có dấu; môđun phụ hợp; đa thức điều hòa; toán tử Laplace |
+| Dedekind eta function; Jacobi theta function; shifted lattice; zeros (of a function, as of $\vartheta$); coefficients that are $0$ | hàm eta Dedekind; hàm theta Jacobi; dàn bị dời; không điểm (only for a function); hệ số bằng $0$ |
+| Rogers-Ramanujan identities; Ramanujan congruences; difference-two condition; standard modules | các đẳng thức Rogers-Ramanujan; đồng dư thức Ramanujan; điều kiện hiệu hai; các môđun chuẩn (standard modules), with the English at the first use |
+| twisted matrices; Kac's numbering | các ma trận xoắn; cách đánh số của Kac |
+| primitive cube root of unity | căn bậc ba nguyên thủy của đơn vị |
 
 ### 5.65 Dimension and continua (G27)
 
