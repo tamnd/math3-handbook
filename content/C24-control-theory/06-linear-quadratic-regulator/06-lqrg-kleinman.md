@@ -64,7 +64,7 @@ It remains to bound $\|M_{i+1}\|$. The gains converge, so $F_i \to F_\infty = A 
 Why is this Newton's method? The derivative of $\operatorname{Ric}$ at $X$ in the direction $E$ is $(A - GX)^{\mathsf T} E + E (A - GX)$. Newton's step from $P_{i-1}$ solves $\operatorname{Ric}(P_{i-1}) + (A - G P_{i-1})^{\mathsf T} (Y - P_{i-1}) + (Y - P_{i-1})(A - G P_{i-1}) = 0$ for $Y$. Here $A - G P_{i-1} = F_i$, and the terms without $Y$ on the left add up to $Q + P_{i-1} G P_{i-1} = Q + K_i^{\mathsf T} R K_i$. So the step is @eq:lqrg-kleinman, and $Y = P_i$. Part 3 is the quadratic rate that Newton's method has in many other problems.
 
 ::: example ex:lqrg-kleinman-scalar (Newton for one state)
-Let $x' = x + u$ with $q = 3$ and $r = 1$. The least solution of $2p - p^2 + 3 = 0$ is $p = 3$. Start with $k_0 = -2$, so $A + B k_0 = -1$. The equation @eq:lqrg-kleinman reads $2 (1 + k_i) p_i = -(3 + k_i^2)$, and $k_{i+1} = -p_i$. So
+Let $x' = x + u$ with $q = 3$ and $r = 1$. The only solution $p \ge 0$ of $2p - p^2 + 3 = 0$ is $p = 3$. Start with $k_0 = -2$, so $A + B k_0 = -1$. The equation @eq:lqrg-kleinman reads $2 (1 + k_i) p_i = -(3 + k_i^2)$, and $k_{i+1} = -p_i$. So
 $$ p_i = \frac{p_{i-1}^2 + 3}{2 (p_{i-1} - 1)} , $$
 which is Newton's method for $-p^2 + 2p + 3 = 0$. The values are $p_0 = 3.5$, $p_1 = 3.05$, $p_2 = 3.000609756$ and $p_3 = 3.0000000929$. The errors $0.5$, $0.05$, $6.1 \cdot 10^{-4}$ and $9.3 \cdot 10^{-8}$ decrease, as part 1 says. They satisfy $p_i - 3 = (p_{i-1} - 3)^2 / (2 (p_{i-1} - 1))$, so each is between a fifth and a quarter of the square of the one before.
 :::
