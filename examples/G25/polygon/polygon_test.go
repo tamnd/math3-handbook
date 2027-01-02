@@ -211,7 +211,7 @@ func TestQuadrangle24(t *testing.T) {
 
 // TestHigman checks thm:gpol-higman on the examples of the chapter: t <= s^2 and s <= t^2, with equality t = s^2 for
 // Q-(5,q). It also checks the triads of exr:gpol-triads: in Q-(5,2), three pairwise noncollinear points have
-// exactly s+1 = 3 common neighbours, and the numbers of exr:gpol-noncollinear: s^2 t points not collinear with a
+// exactly s+1 = 3 common neighbours, and the numbers of exr:gpol-far-points: s^2 t points not collinear with a
 // point.
 func TestHigman(t *testing.T) {
 	for _, kind := range []Kind{W, Q4, QMinus, Herm3} {
@@ -299,7 +299,7 @@ func collinear(g Geometry) [][]bool {
 
 // TestHyperoval checks prop:gpol-hyperoval: for q = 2 and q = 4 the conic with its nucleus is a hyperoval, and the
 // geometry is a weak quadrangle of order (q-1,q+1) with q^3 points and q^2(q+2) lines. For q = 2 it is the dual grid
-// of order (1,3), and for q = 4 it is thick with 64 points and 96 lines; the layers are those of exr:gpol-three-five.
+// of order (1,3), and for q = 4 it is thick with 64 points and 96 lines; the layers are those of ex:gpol-three-five.
 func TestHyperoval(t *testing.T) {
 	for _, q := range []int{2, 4} {
 		f := NewField(q)
@@ -390,6 +390,35 @@ func TestFree(t *testing.T) {
 		}
 	}
 	t.Logf("free pentagon: %d pairs at distance 6 in stage 1; ordered pairs by distance %v", pairs, hist)
+	// the names of ex:gpol-free-pentagon: the path of {c_i, c_{i+6}} is c_i, u_i, m_i, u_{i+6}, c_{i+6}, and Free
+	// numbers its new vertices 12+3i, 13+3i, 14+3i; the pairs at distance 6 are {m_i, m_{i+2}}, {u_j, m_{j+3}} and
+	// {u_j, u_{j+4}}, and the pairs at distance 7 are {m_i, m_{i+3}}
+	u := func(j int) int {
+		j = (j%12 + 12) % 12
+		if j < 6 {
+			return 12 + 3*j
+		}
+		return 14 + 3*(j-6)
+	}
+	m := func(i int) int { return 13 + 3*((i%6+6)%6) }
+	want := map[[2]int]int{}
+	add := func(a, b, d int) { want[[2]int{min(a, b), max(a, b)}] = d }
+	for i := range 6 {
+		add(m(i), m(i+2), 6)
+		add(m(i), m(i+3), 7)
+	}
+	for j := range 12 {
+		add(u(j), m(j+3), 6)
+		add(u(j), u(j+4), 6)
+	}
+	for x := range s[1] {
+		d := s[1].Dist(x)
+		for y := x + 1; y < len(s[1]); y++ {
+			if d[y] > 5 && want[[2]int{x, y}] != d[y] || d[y] <= 5 && want[[2]int{x, y}] != 0 {
+				t.Errorf("free pentagon: the pair %d, %d has distance %d", x, y, d[y])
+			}
+		}
+	}
 }
 
 // TestOctonions checks thm:ndpl-doubling for the split octonions over F_2 (all pairs) and F_3 (a part of the pairs):
