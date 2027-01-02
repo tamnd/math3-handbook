@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.93pt" height="157.7pt" viewBox="0 0 206.93 157.7">
-<!-- figure a11-jdgr-commutative from figs/A11/a11-jdgr-commutative.py, function commutative; no label -->
-<metadata id="m3-figure">{"name": "a11-jdgr-commutative", "source": "figs/A11/a11-jdgr-commutative.py", "function": "commutative", "labels": [], "sha256": "6d67f7ec8f9e00f2e2e3f02b7c1e2ce8da638d9cbc74c101298b606a4c26181a", "alt": "A plane with a horizontal axis a and a vertical axis b. The vertical line a = 0 is dashed, since it is not in the group. The horizontal line b = 0 is drawn in the accent color and labelled G_s. The vertical line a = 1 is drawn in the accent color and labelled G_u. Three dots: g at (2, 1.5), g_s at (2, 0) below it, and g_u at (1, 0.75). A dashed line goes from the origin through g_u to g, and a dashed line goes down from g to g_s."}</metadata>
+<!-- figure a11-jdgr-commutative from figs/A11/a11-jdgr-commutative.py, function commutative; fig:jdgr-commutative -->
+<metadata id="m3-figure">{"name": "a11-jdgr-commutative", "source": "figs/A11/a11-jdgr-commutative.py", "function": "commutative", "labels": ["fig:jdgr-commutative"], "sha256": "6d67f7ec8f9e00f2e2e3f02b7c1e2ce8da638d9cbc74c101298b606a4c26181a", "alt": "A plane with a horizontal axis a and a vertical axis b. The vertical line a = 0 is dashed, since it is not in the group. The horizontal line b = 0 is drawn in the accent color and labelled G_s. The vertical line a = 1 is drawn in the accent color and labelled G_u. Three dots: g at (2, 1.5), g_s at (2, 0) below it, and g_u at (1, 0.75). A dashed line goes from the origin through g_u to g, and a dashed line goes down from g to g_s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

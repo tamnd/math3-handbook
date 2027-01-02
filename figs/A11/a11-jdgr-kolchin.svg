@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.01pt" height="150.94pt" viewBox="0 0 223.01 150.94">
-<!-- figure a11-jdgr-kolchin from figs/A11/a11-jdgr-kolchin.py, function kolchin; no label -->
-<metadata id="m3-figure">{"name": "a11-jdgr-kolchin", "source": "figs/A11/a11-jdgr-kolchin.py", "function": "kolchin", "labels": [], "sha256": "47133c9d5f50410eada1b480929589e1ad158e1e30da1512fe7d1d16b2f2e687", "alt": "A picture of space. A shaded square in the horizontal plane is V_2, the span of e_1 and e_2; a thick coloured line along the e_1 direction is V_1. Black arrows show e_1, e_2 and e_3 from the origin. Coloured arrows show u e_2, which is e_2 moved along e_1 and stays in the plane, and u e_3, which is e_3 moved parallel to the plane. Dashed lines join e_2 to u e_2 and e_3 to u e_3."}</metadata>
+<!-- figure a11-jdgr-kolchin from figs/A11/a11-jdgr-kolchin.py, function kolchin; fig:jdgr-kolchin -->
+<metadata id="m3-figure">{"name": "a11-jdgr-kolchin", "source": "figs/A11/a11-jdgr-kolchin.py", "function": "kolchin", "labels": ["fig:jdgr-kolchin"], "sha256": "47133c9d5f50410eada1b480929589e1ad158e1e30da1512fe7d1d16b2f2e687", "alt": "A picture of space. A shaded square in the horizontal plane is V_2, the span of e_1 and e_2; a thick coloured line along the e_1 direction is V_1. Black arrows show e_1, e_2 and e_3 from the origin. Coloured arrows show u e_2, which is e_2 moved along e_1 and stays in the plane, and u e_3, which is e_3 moved parallel to the plane. Dashed lines join e_2 to u e_2 and e_3 to u e_3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

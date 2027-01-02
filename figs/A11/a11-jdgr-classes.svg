@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200.38pt" height="182.43pt" viewBox="0 0 200.38 182.43">
-<!-- figure a11-jdgr-classes from figs/A11/a11-jdgr-classes.py, function classes; no label -->
-<metadata id="m3-figure">{"name": "a11-jdgr-classes", "source": "figs/A11/a11-jdgr-classes.py", "function": "classes", "labels": [], "sha256": "207684dac55e3c9132ba3ceec17b35eb54f88f056d11cf19309c2ab41bfb63f4", "alt": "A plane with the coordinate x horizontal and z vertical, without drawn axes. Two crossing lines x = z and x = -z, drawn in the accent color and labelled C(u), meet at a dot labelled 1 at the origin. A hyperbola with a left and a right branch is labelled t^2 &gt; 4. A hyperbola with an upper and a lower branch is labelled t^2 &lt; 4."}</metadata>
+<!-- figure a11-jdgr-classes from figs/A11/a11-jdgr-classes.py, function classes; fig:jdgr-classes -->
+<metadata id="m3-figure">{"name": "a11-jdgr-classes", "source": "figs/A11/a11-jdgr-classes.py", "function": "classes", "labels": ["fig:jdgr-classes"], "sha256": "207684dac55e3c9132ba3ceec17b35eb54f88f056d11cf19309c2ab41bfb63f4", "alt": "A plane with the coordinate x horizontal and z vertical, without drawn axes. Two crossing lines x = z and x = -z, drawn in the accent color and labelled C(u), meet at a dot labelled 1 at the origin. A hyperbola with a left and a right branch is labelled t^2 &gt; 4. A hyperbola with an upper and a lower branch is labelled t^2 &lt; 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

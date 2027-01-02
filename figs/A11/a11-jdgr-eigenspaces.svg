@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.38pt" height="91.9pt" viewBox="0 0 339.38 91.9">
-<!-- figure a11-jdgr-eigenspaces from figs/A11/a11-jdgr-eigenspaces.py, function eigenspaces; no label -->
-<metadata id="m3-figure">{"name": "a11-jdgr-eigenspaces", "source": "figs/A11/a11-jdgr-eigenspaces.py", "function": "eigenspaces", "labels": [], "sha256": "55f1ac16ede65aba5ba9da5cb16b88818b0917b1ad05f5414ea7e5f208d3df4a", "alt": "A row of six boxes. Above the boxes are the names A_(1/4), A_(1/2), A_1, A_2, A_4 and A_8; inside them are the monomials x^(-2), x^(-1), 1, x, x^2 and x^3. Two curved arrows start under the boxes of x and x^2 and end under the box of x^3. Under them is the formula x times x^2 equals x^3."}</metadata>
+<!-- figure a11-jdgr-eigenspaces from figs/A11/a11-jdgr-eigenspaces.py, function eigenspaces; fig:jdgr-eigenspaces -->
+<metadata id="m3-figure">{"name": "a11-jdgr-eigenspaces", "source": "figs/A11/a11-jdgr-eigenspaces.py", "function": "eigenspaces", "labels": ["fig:jdgr-eigenspaces"], "sha256": "55f1ac16ede65aba5ba9da5cb16b88818b0917b1ad05f5414ea7e5f208d3df4a", "alt": "A row of six boxes. Above the boxes are the names A_(1/4), A_(1/2), A_1, A_2, A_4 and A_8; inside them are the monomials x^(-2), x^(-1), 1, x, x^2 and x^3. Two curved arrows start under the boxes of x and x^2 and end under the box of x^3. Under them is the formula x times x^2 equals x^3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

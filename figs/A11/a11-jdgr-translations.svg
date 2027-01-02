@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.87pt" height="152.28pt" viewBox="0 0 199.87 152.28">
-<!-- figure a11-jdgr-translations from figs/A11/a11-jdgr-translations.py, function translations; no label -->
-<metadata id="m3-figure">{"name": "a11-jdgr-translations", "source": "figs/A11/a11-jdgr-translations.py", "function": "translations", "labels": [], "sha256": "4a795810dc15ecc03d5ecc1fe47106a5f44f0967841ce4da3ccee7a8571e7a05", "alt": "A plane with a horizontal axis a and the dashed vertical line a = 0, which is not in the group. Four dots: x at (1, 0.5), xg at (2, 0.9), h^-1 x at (0.5, -0.35) and h^-1 x g at (1, -0.15). Arrows labelled 'times g' go from x to xg and from h^-1 x to h^-1 x g; arrows labelled 'h^-1 times' go from x to h^-1 x and from xg to h^-1 x g."}</metadata>
+<!-- figure a11-jdgr-translations from figs/A11/a11-jdgr-translations.py, function translations; fig:jdgr-translations -->
+<metadata id="m3-figure">{"name": "a11-jdgr-translations", "source": "figs/A11/a11-jdgr-translations.py", "function": "translations", "labels": ["fig:jdgr-translations"], "sha256": "4a795810dc15ecc03d5ecc1fe47106a5f44f0967841ce4da3ccee7a8571e7a05", "alt": "A plane with a horizontal axis a and the dashed vertical line a = 0, which is not in the group. Four dots: x at (1, 0.5), xg at (2, 0.9), h^-1 x at (0.5, -0.35) and h^-1 x g at (1, -0.15). Arrows labelled 'times g' go from x to xg and from h^-1 x to h^-1 x g; arrows labelled 'h^-1 times' go from x to h^-1 x and from xg to h^-1 x g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

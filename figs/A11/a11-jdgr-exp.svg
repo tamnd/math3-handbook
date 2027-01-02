@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.38pt" height="166.61pt" viewBox="0 0 202.38 166.61">
-<!-- figure a11-jdgr-exp from figs/A11/a11-jdgr-exp.py, function exp_curve; no label -->
-<metadata id="m3-figure">{"name": "a11-jdgr-exp", "source": "figs/A11/a11-jdgr-exp.py", "function": "exp_curve", "labels": [], "sha256": "f9f254e9be08854ab461c3f0b8bf8f94ac1b09ec32e319f0fcf017f39e0efbcd", "alt": "A plane with a horizontal axis labelled x_12 and a vertical axis labelled x_13. An upward parabola, drawn in the accent color, is the curve of the pairs (t, t/2 + t^2/2). Five dots on it: u^-2 at (-2, 1), u^-1 at (-1, 0), e at (0, 0), u at (1, 1) and u^2 at (2, 3)."}</metadata>
+<!-- figure a11-jdgr-exp from figs/A11/a11-jdgr-exp.py, function exp_curve; fig:jdgr-exp -->
+<metadata id="m3-figure">{"name": "a11-jdgr-exp", "source": "figs/A11/a11-jdgr-exp.py", "function": "exp_curve", "labels": ["fig:jdgr-exp"], "sha256": "f9f254e9be08854ab461c3f0b8bf8f94ac1b09ec32e319f0fcf017f39e0efbcd", "alt": "A plane with a horizontal axis labelled x_12 and a vertical axis labelled x_13. An upward parabola, drawn in the accent color, is the curve of the pairs (t, t/2 + t^2/2). Five dots on it: u^-2 at (-2, 1), u^-1 at (-1, 0), e at (0, 0), u at (1, 1) and u^2 at (2, 3)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
