@@ -1,7 +1,7 @@
 ---
 title: Thời hạn vô hạn
 source: content/C24-control-theory/06-linear-quadratic-regulator/04-lqrg-infinite.md
-source_hash: "00000000"
+source_hash: "b21fa270"
 translator: agent
 reviewed_by: ""
 ---

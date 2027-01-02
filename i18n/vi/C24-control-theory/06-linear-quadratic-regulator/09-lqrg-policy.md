@@ -1,7 +1,7 @@
 ---
 title: Học độ lợi
 source: content/C24-control-theory/06-linear-quadratic-regulator/09-lqrg-policy.md
-source_hash: "00000000"
+source_hash: "a8b0f0a4"
 translator: agent
 reviewed_by: ""
 ---

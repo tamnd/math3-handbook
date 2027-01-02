@@ -1,7 +1,7 @@
 ---
 title: Phương pháp Newton của Kleinman
 source: content/C24-control-theory/06-linear-quadratic-regulator/06-lqrg-kleinman.md
-source_hash: "00000000"
+source_hash: "3122b75e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Bộ điều chỉnh tuyến tính bậc hai và phương trình Riccati"
 source: content/C24-control-theory/06-linear-quadratic-regulator/index.md
-source_hash: "00000000"
+source_hash: "dbcf5f9c"
 translator: agent
 reviewed_by: ""
 ---

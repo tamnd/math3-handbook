@@ -1,7 +1,7 @@
 ---
 title: Thời gian rời rạc
 source: content/C24-control-theory/06-linear-quadratic-regulator/08-lqrg-discrete.md
-source_hash: "00000000"
+source_hash: "c02f2c2c"
 translator: agent
 reviewed_by: ""
 ---

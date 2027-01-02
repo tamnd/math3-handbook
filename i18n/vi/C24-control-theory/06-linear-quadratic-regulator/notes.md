@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/C24-control-theory/06-linear-quadratic-regulator/notes.md
-source_hash: "00000000"
+source_hash: "4ac25ffa"
 translator: agent
 reviewed_by: ""
 ---

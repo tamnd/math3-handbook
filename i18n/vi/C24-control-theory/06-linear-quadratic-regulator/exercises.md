@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/C24-control-theory/06-linear-quadratic-regulator/exercises.md
-source_hash: "00000000"
+source_hash: "72396ac9"
 translator: agent
 reviewed_by: ""
 ---

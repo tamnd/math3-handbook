@@ -1,7 +1,7 @@
 ---
 title: Không gian con ổn định
 source: content/C24-control-theory/06-linear-quadratic-regulator/05-lqrg-subspace.md
-source_hash: "00000000"
+source_hash: "19c459f6"
 translator: agent
 reviewed_by: ""
 ---

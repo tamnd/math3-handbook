@@ -1,7 +1,7 @@
 ---
 title: Luật điều khiển tối ưu chịu được sai số
 source: content/C24-control-theory/06-linear-quadratic-regulator/07-lqrg-margin.md
-source_hash: "00000000"
+source_hash: "7e7e4717"
 translator: agent
 reviewed_by: ""
 ---

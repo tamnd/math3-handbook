@@ -1,7 +1,7 @@
 ---
 title: Bàn tay nên đẩy mạnh đến mức nào?
 source: content/C24-control-theory/06-linear-quadratic-regulator/01-lqrg-opening.md
-source_hash: "00000000"
+source_hash: "f7798f70"
 translator: agent
 reviewed_by: ""
 ---

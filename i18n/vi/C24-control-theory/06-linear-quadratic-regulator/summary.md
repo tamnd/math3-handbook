@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/C24-control-theory/06-linear-quadratic-regulator/summary.md
-source_hash: "00000000"
+source_hash: "e07b8c1f"
 translator: agent
 reviewed_by: ""
 ---
