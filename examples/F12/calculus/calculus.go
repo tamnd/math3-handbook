@@ -249,24 +249,24 @@ func PowerSumRatio(n, k int64) *big.Rat {
 	return new(big.Rat).SetFrac(s, d)
 }
 
-// FermatRectangles adds the first m rectangles under y = x^k over the points a, aq, aq^2, ...
+// FermatRectangles adds the first m rectangles under y = x^k over the points a, ar, ar^2, ...
 // of Fermat's geometric division of [0, a]. Each rectangle has the height of its right end.
-func FermatRectangles(k, a, q float64, m int) float64 {
+func FermatRectangles(k, a, r float64, m int) float64 {
 	// region fermat
 	sum, x := 0.0, a
 	for j := 0; j < m; j++ {
-		w := x - q*x              // the width x - qx of the strip [qx, x]
+		w := x - r*x              // the width x - rx of the strip [rx, x]
 		sum += w * math.Pow(x, k) // the height x^k at its right end
-		x *= q                    // the next point to the left
+		x *= r                    // the next point to the left
 	}
 	return sum
 	// endregion
 }
 
-// FermatSum returns the sum of all the rectangles, a^(k+1) (1 - q) / (1 - q^(k+1)), for k > -1
-// and 0 < q < 1.
-func FermatSum(k, a, q float64) float64 {
-	return math.Pow(a, k+1) * (1 - q) / (1 - math.Pow(q, k+1))
+// FermatSum returns the sum of all the rectangles, a^(k+1) (1 - r) / (1 - r^(k+1)), for k > -1
+// and 0 < r < 1.
+func FermatSum(k, a, r float64) float64 {
+	return math.Pow(a, k+1) * (1 - r) / (1 - math.Pow(r, k+1))
 }
 
 // WallisPartial returns the product of (2k)^2 / ((2k - 1)(2k + 1)) for k = 1, ..., n.
