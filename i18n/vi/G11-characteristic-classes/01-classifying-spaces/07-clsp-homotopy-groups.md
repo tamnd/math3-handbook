@@ -60,13 +60,13 @@ Nâng trên một hình vuông $I^1 \times I$. Lưới có các hình vuông nh�
 Cho $p \colon E \to B$ là một thớ hóa Serre, $b_0 \in B$, $F = p^{-1}(b_0)$ và $e_0 \in F$. Trong $I^n$, gọi $T = I^{n-1} \times \{ 1 \}$ là mặt trên và $J = I^{n-1} \times \{ 0 \} \cup \partial I^{n-1} \times I$ là hợp của các mặt còn lại. Với $[f] \in \pi_n(B, b_0)$ và $n \geq 1$, phần 2 của @lem:clsp-lifting-cubes cho một phép nâng $\tilde{f} \colon I^n \to E$ của $f$ với $\tilde{f}(J) = e_0$. Phép nâng này biến $T$ vào $F$ và biến $\partial T$ thành $e_0$. Đặt $\partial [f] = [\tilde{f}|_T] \in \pi_{n-1}(F, e_0)$.
 
 ::: theorem thm:clsp-homotopy-sequence (Dãy khớp của một thớ hóa) {lean="none: Mathlib có HomotopyGroup; chương này không dùng dạng Lean nào của dãy này"}
-Ánh xạ $\partial$ được định nghĩa tốt, và nó là một đồng cấu khi $n \geq 2$. Với phép bao hàm $i \colon F \to E$, dãy
+Ánh xạ $\partial$ được xác định tốt, và nó là một đồng cấu khi $n \geq 2$. Với phép bao hàm $i \colon F \to E$, dãy
 $$ \cdots \to \pi_n(F) \xrightarrow{i_*} \pi_n(E) \xrightarrow{p_*} \pi_n(B) \xrightarrow{\partial} \pi_{n-1}(F) \to \cdots \to \pi_0(F) \xrightarrow{i_*} \pi_0(E) \xrightarrow{p_*} \pi_0(B) $$
 là khớp tại mỗi vị trí từ $\pi_0(E)$ trở về bên trái. Nếu $B$ liên thông đường, thì $i_* \colon \pi_0(F) \to \pi_0(E)$ là toàn ánh.
 :::
 
 ::: proof
-*Được định nghĩa tốt.* Cho $f_u$ là một phép đồng luân giữa các ánh xạ từ $(I^n, \partial I^n)$ vào $(B, b_0)$, và cho $\tilde{f}_0, \tilde{f}_1$ là hai phép nâng như trên. Lấy $s_n$ làm thời gian và $(s_1, \dots, s_{n-1}, u)$ làm điểm của một hình lập phương. Khi đó phép nâng đã được cho tại thời điểm $0$ và trên biên của hình lập phương này, bởi $e_0$ và bởi $\tilde{f}_0, \tilde{f}_1$. Phần 2 của @lem:clsp-lifting-cubes mở rộng nó. Tại thời điểm $1$, nó là một phép đồng luân trong $F$ từ $\tilde{f}_0|_T$ đến $\tilde{f}_1|_T$. Khi $n \geq 2$, tọa độ thứ nhất không phải là thời gian, nên $\tilde{f} + \tilde{g}$ là một phép nâng của $f + g$.
+*Được xác định tốt.* Cho $f_u$ là một phép đồng luân giữa các ánh xạ từ $(I^n, \partial I^n)$ vào $(B, b_0)$, và cho $\tilde{f}_0, \tilde{f}_1$ là hai phép nâng như trên. Lấy $s_n$ làm thời gian và $(s_1, \dots, s_{n-1}, u)$ làm điểm của một hình lập phương. Khi đó phép nâng đã được cho tại thời điểm $0$ và trên biên của hình lập phương này, bởi $e_0$ và bởi $\tilde{f}_0, \tilde{f}_1$. Phần 2 của @lem:clsp-lifting-cubes mở rộng nó. Tại thời điểm $1$, nó là một phép đồng luân trong $F$ từ $\tilde{f}_0|_T$ đến $\tilde{f}_1|_T$. Khi $n \geq 2$, tọa độ thứ nhất không phải là thời gian, nên $\tilde{f} + \tilde{g}$ là một phép nâng của $f + g$.
 
 *Tại $\pi_n(E)$.* Ánh xạ $p i$ là hằng. Ngược lại, cho $g$ đại diện cho một phần tử của $\pi_n(E)$, và cho $G$ là một phép đồng luân từ $p g$ đến $b_0$ giữ $\partial I^n$ tại $b_0$. Nâng $G$ với phép nâng $g$ tại thời điểm $0$ và $e_0$ trên $\partial I^n \times I$. Tại thời điểm $1$, phép nâng nằm trong $F$, và nó đồng luân với $g$. Khi $n = 0$, nâng một đường đi từ $p(g)$ đến $b_0$.
 

@@ -1,0 +1,12 @@
+key: geman1984
+type: article
+authors: [Stuart Geman, Donald Geman]
+title: Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images
+journal: IEEE Transactions on Pattern Analysis and Machine Intelligence
+volume: 6
+number: 6
+year: 1984
+pages: 721-741
+doi: 10.1109/TPAMI.1984.4767596
+open: false
+note: The Gibbs sampler, introduced for the restoration of images under a Markov random field prior.

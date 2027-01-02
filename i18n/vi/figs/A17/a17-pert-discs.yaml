@@ -1,0 +1,9 @@
+# The labels of figs/A17/a17-pert-discs.py in Vietnamese.
+'$1$': '$1$'
+'$2$': '$2$'
+'$r = 0.3$': '$r = 0.3$'
+'$r = 0.03$': '$r = 0.03$'
+'(a)~the discs of radius $\kappa(X)\varepsilon = 0.3$': '(a)~các đĩa bán kính $\kappa(X)\varepsilon = 0.3$'
+'(b)~near $1$, enlarged': '(b)~gần $1$, phóng to'
+alt:
+  a17-pert-discs: "Hai hình. Bên trái: hai đường tròn lớn bán kính 0.3 quanh các điểm 1 và 2 của trục thực, và quanh mỗi tâm là một đám nhỏ các chấm màu. Bên phải: đám chấm gần 1, được phóng to; các chấm lấp đầy một đường tròn nét đứt bán kính 0.03, và một vài chấm nằm hơi ra ngoài nó."
