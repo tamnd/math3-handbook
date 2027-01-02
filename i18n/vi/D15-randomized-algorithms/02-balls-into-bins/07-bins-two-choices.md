@@ -26,7 +26,7 @@ Chứng minh dùng các từ sau đây. Độ cao $h(t)$ của viên bi $t$ là 
 
 $$ \nu_i(t) \le \eta_i(t) \quad \text{với mọi } i \ge 1 \text{ và } t \ge 0 . $$ {#eq:bins-nu-eta}
 
-Ý chính là như sau. Viên bi $t$ có độ cao ít nhất là $i + 1$ khi và chỉ khi mọi hộp nó chọn đều có tải ít nhất là $i$ trước khi nó đến, dù quy tắc phá hòa là gì. Các lựa chọn của nó độc lập với quá khứ. Vậy, khi biết quá khứ, điều này có xác suất $(\nu_i(t-1)/n)^d$. Với hai lựa chọn, một tỷ lệ nhỏ các hộp đầy cho một tỷ lệ nhỏ hơn nhiều các viên bi nằm trên chúng. Chứng minh biến bình phương này thành một cận bằng **quy nạp theo tầng**: một dãy số $\beta_i$ sao cho, với xác suất cao, $\nu_i \le \beta_i$ lần lượt đúng cho từng tầng $i$.
+Ý chính là như sau. Viên bi $t$ có độ cao ít nhất là $i + 1$ khi và chỉ khi mọi hộp nó chọn đều có tải ít nhất là $i$ trước khi nó đến, dù quy tắc phá hòa là gì. Các lựa chọn của nó độc lập với quá khứ. Vậy, khi biết quá khứ, điều này có xác suất $(\nu_i(t-1)/n)^d$. Với hai lựa chọn, một tỉ lệ nhỏ các hộp đầy cho một tỉ lệ nhỏ hơn nhiều các viên bi nằm trên chúng. Chứng minh biến bình phương này thành một cận bằng **quy nạp theo tầng**: một dãy số $\beta_i$ sao cho, với xác suất cao, $\nu_i \le \beta_i$ lần lượt đúng cho từng tầng $i$.
 
 Các số đếm này phụ thuộc nhau, nên ta không thể dùng ngay @thm:bins-chernoff cho $\eta_{i+1}$. Bổ đề sau thay một số đếm như vậy bằng một biến nhị thức.
 
