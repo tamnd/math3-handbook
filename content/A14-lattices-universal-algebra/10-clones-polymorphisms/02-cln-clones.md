@@ -6,7 +6,7 @@ Throughout the chapter, $A$ is a nonempty set. For $n \geq 1$, $\mathcal{O}_A^{(
 
 ## Projections and composition
 
-For $1 \leq i \leq n$, the operation $p^n_i \in \mathcal{O}_A^{(n)}$ is given by $p^n_i(a_1, \dots, a_n) = a_i$. The same symbol serves on every set, and the text names the set. Let $f \in \mathcal{O}_A^{(m)}$ and $g_1, \dots, g_m \in \mathcal{O}_A^{(n)}$. Their *composition* is the $n$-ary operation given by
+For $1 \leq i \leq n$, the operation $p^n_i \in \mathcal{O}_A^{(n)}$ sends each $(a_1, \dots, a_n) \in A^n$ to $a_i$. The same symbol serves on every set, and the text names the set. Let $f \in \mathcal{O}_A^{(m)}$ and $g_1, \dots, g_m \in \mathcal{O}_A^{(n)}$. Their *composition* is the $n$-ary operation given by
 $$ f(g_1, \dots, g_m)(a) = f\big(g_1(a), \dots, g_m(a)\big) \qquad (a \in A^n) . $$ {#eq:cln-composition}
 @fig:cln-composition draws a composition as wiring.
 

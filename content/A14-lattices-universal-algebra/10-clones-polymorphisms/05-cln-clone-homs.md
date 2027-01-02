@@ -113,7 +113,7 @@ An operation $f$ is idempotent exactly when it preserves each unary relation $\{
 For each algebra $A$, the idempotent term operations form the clone $\operatorname{Clo}(A) \cap \operatorname{Pol} \{ \{a\} : a \in A \}$, an intersection of two clones. Taylor calls the algebra on $A$ whose operations are these the *idempotent reduct* of $A$ [@taylor1977, p. 499]. We write $A_0$ for it, with one operation symbol for each idempotent term operation of $A$. Then $A_0$ is an idempotent algebra, and its clone is the clone of the idempotent term operations of $A$, by @prop:cln-term-clone.
 
 ::: example ex:cln-idempotent (Idempotent or not)
-A lattice is an idempotent algebra, since $a \wedge a = a = a \vee a$. A group $G$ with $|G| \geq 2$ is not idempotent: the operation $x y$ sends $(a, a)$ to $a^2$, and $a^2 \neq a$ when $a \neq 1$. The idempotent reduct of a group contains the Mal'cev operation $x y^{-1} z$ of @ex:cln-malcev-carried, since $a a^{-1} a = a$. An algebra with a constant symbol $c$ is not idempotent when it has at least two elements, since the unary operation $c'$ of @sec:cln-term-clones sends each element to $c^A$.
+A lattice is an idempotent algebra, since $a \wedge a = a = a \vee a$. A group $G$ with $|G| \geq 2$ is not idempotent: the operation $x y$ sends $(a, a)$ to $a^2$, and $a^2 \neq a$ when $a \neq 1$. The idempotent reduct of a group contains the Mal'cev operation $x y^{-1} z$ of @ex:cln-malcev-carried, since $a a^{-1} a = a$. Let an algebra with a constant symbol $c$ have at least two elements. It is not idempotent, since the unary operation $c'$ of @sec:cln-term-clones sends each element to $c^A$.
 :::
 
 ::: check chk:cln-clone-homs

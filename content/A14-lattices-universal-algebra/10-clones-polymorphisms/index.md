@@ -17,7 +17,8 @@ After this chapter you can:
 - pass from operations to relations with $\operatorname{Inv}$, and from relations to operations with $\operatorname{Pol}$;
 - decide with clone homomorphisms whether one algebra lies in the variety of another, and carry strong Mal'cev conditions along them;
 - prove Taylor's theorem for idempotent algebras, by star composition and by compactness;
-- prove that each clone on a finite set other than the clone of all operations lies in a maximal clone, and read Rosenberg's list of the maximal clones.
+- prove that on a finite set each clone other than the clone of all operations lies in a maximal clone;
+- read Rosenberg's list of the maximal clones.
 
 ## Prerequisites
 

@@ -11,7 +11,7 @@ Let $\leq$ be a partial order on $A$. Prove directly from @def:cln-clone that th
 :::
 
 ::: exercise exr:cln-preserve-two {level=1}
-On $\{0, 1\}$, decide which of the relations $\{0\}$, $\{1\}$, $\leq$ and $\neq$ are preserved by $x \vee y$, and which by $x \oplus y$. Then decide which of the five maximal clones of @ex:cln-two-maximal contain $x \vee y$, and which contain $x \oplus y$.
+On $\{0, 1\}$, decide which of the relations $\{0\}$, $\{1\}$, $\leq$ and $\neq$ the operation $x \vee y$ preserves, and which $x \oplus y$ preserves. Then decide which of the five maximal clones of @ex:cln-two-maximal contain $x \vee y$, and which contain $x \oplus y$.
 :::
 
 ::: exercise exr:cln-group-unary {level=1}
@@ -27,7 +27,7 @@ Let $A = \{0, 1, 2\}$ with $0 < 1 < 2$. Show that exactly $175$ binary operation
 :::
 
 ::: exercise exr:cln-inv-composition {level=2}
-Let $F \subseteq \mathcal{O}_A$. Use only @prop:cln-pol-clone (2) to show that $\operatorname{Inv} F$ contains the equality relation, the converse $\{(b, a) : (a, b) \in \rho\}$ of each binary $\rho \in \operatorname{Inv} F$, and the composition
+Let $F \subseteq \mathcal{O}_A$. Use only @prop:cln-pol-clone (2) to show that $\operatorname{Inv} F$ contains three kinds of relations. They are the equality relation, the converse $\{(b, a) : (a, b) \in \rho\}$ of each binary $\rho \in \operatorname{Inv} F$, and the composition
 $$ \rho \circ \sigma = \{ (a, c) : (a, b) \in \rho \text{ and } (b, c) \in \sigma \text{ for some } b \in A \} $$
 of binary $\rho, \sigma \in \operatorname{Inv} F$.
 :::
@@ -47,7 +47,7 @@ Show that no monotone operation on $\{0, 1\}$ is a Mal'cev operation. Deduce fro
 Let $|A| \geq 2$, and let $f$ be an idempotent binary operation on $A$. Show that $f$ is a Taylor operation exactly when $f(a, b) = f(b, a)$ for all $a, b$. Which binary operations on $\{0, 1\}$ are Taylor operations?
 :::
 
-::: exercise exr:cln-three-generator {level=2}
+::: exercise exr:cln-three-generator {level=3}
 On $A = \{0, 1, 2\}$, let $w(x, y) = \max(x, y) + 1 \bmod 3$. Show that $\operatorname{Clo}(\{w\}) = \mathcal{O}_A$. Begin with $w(x, x)$, then find $\max$ and the constant $2$, and finish with @prop:cln-finitely-generated.
 :::
 
@@ -107,7 +107,7 @@ end Math3A14
 :::
 
 ::: exercise exr:cln-star-good {level=3}
-For an operation $f$ of arity $n$, let $G(f)$ be the set of the places $i \in [n]$ for which there are maps $\alpha, \beta \colon [n] \to [2]$ with $\alpha(i) = 1$, $\beta(i) = 2$ and $f^\alpha = f^\beta$.
+Let $f$ be an operation of arity $n$. Let $G(f)$ be the set of the places $i \in [n]$ for which there are maps $\alpha, \beta \colon [n] \to [2]$ with $\alpha(i) = 1$, $\beta(i) = 2$ and $f^\alpha = f^\beta$.
 
 1. Let $f$ and $g$ be idempotent, of arities $n$ and $m$. Index the places of $f \star g$ by $[n] \times [m]$, as in @def:cln-star. Show that $G(f \star g)$ contains $(G(f) \times [m]) \cup ([n] \times G(g))$.
 2. On $\{0, 1, 2\}$, let $f(p, q) = q$ when $q \leq p$, and $f(p, q) = 0$ when $q > p$. Let $g(x, y) = f(y, x)$. Show that $G(f) = G(g) = \varnothing$, while $f \star g$ is a Taylor operation.
@@ -136,4 +136,4 @@ Let $A$ be a finite set with $|A| \geq 2$, and let $N = \max(|A|, 3)$. For an op
 - To test whether a set $F$ generates $\mathcal{O}_A$, one needs the maximal clones, not the minimal ones. Why? What does the list of minimal clones tell about a set $F$?
 - @exr:cln-non-idempotent shows that @thm:cln-taylor needs idempotency. Why does @cor:cln-taylor-reduct remove this hypothesis at no cost?
 - *Teach it.* Use @fig:cln-star, @lem:cln-collapse and @exr:cln-star-good to explain how a star composition collects the identities of its factors.
-- Project: Extend the package `examples/A14/clones` so that it searches for an idempotent weak near-unanimity operation of arity $3$ that preserves a given set of relations on $\{0, 1, 2\}$. Run it on $\neq$, on the order $0 < 1 < 2$, and on the relation $d = a - b + c$ of $\mathbb{Z}/3$.
+- Project: Extend the package `examples/A14/clones` with a search for idempotent weak near-unanimity operations of arity $3$. The search takes a set of relations on $\{0, 1, 2\}$ and looks for such operations that preserve them. Run it on $\neq$, on the order $0 < 1 < 2$, and on the relation $x_4 = x_1 - x_2 + x_3$ of $\mathbb{Z}/3$.

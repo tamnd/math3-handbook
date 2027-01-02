@@ -37,7 +37,7 @@ Let $\Gamma$ be a set of relations on $A$, and $F \subseteq \mathcal{O}_A$.
 $$ f(g_1, \dots, g_m)(r_1, \dots, r_n) = f(s_1, \dots, s_m) , $$
 and this lies in $\rho$, since $f$ preserves $\rho$.
 
-(2) The cases $A^k$ and $\varnothing$ were settled above. Let $f \in F^{(n)}$.
+(2) The remark after @def:cln-preserve settles the cases $A^k$ and $\varnothing$. Let $f \in F^{(n)}$.
 
 (a) If $r_1, \dots, r_n$ lie in each relation of the set, then so does $f(r_1, \dots, r_n)$.
 
@@ -45,12 +45,12 @@ and this lies in $\rho$, since $f$ preserves $\rho$.
 
 (c) Let $r_1, \dots, r_n \in \rho$. At the column $l \in [m]$, $f$ applied to the rows $r_i \circ \pi$ gives $f(r_1(\pi(l)), \dots, r_n(\pi(l)))$. So $f(r_1 \circ \pi, \dots, r_n \circ \pi) = f(r_1, \dots, r_n) \circ \pi \in \rho_\pi$.
 
-(3) Since $F \subseteq \operatorname{Clo}(F)$, each relation that $\operatorname{Clo}(F)$ preserves is preserved by $F$. So $\operatorname{Inv} \operatorname{Clo}(F) \subseteq \operatorname{Inv} F$. Conversely, let $\rho \in \operatorname{Inv} F$. Then $F \subseteq \operatorname{Pol} \rho$, which is a clone by (1). So $\operatorname{Clo}(F) \subseteq \operatorname{Pol} \rho$, that is, $\rho \in \operatorname{Inv} \operatorname{Clo}(F)$.
+(3) Since $F \subseteq \operatorname{Clo}(F)$, $F$ preserves each relation that $\operatorname{Clo}(F)$ preserves. So $\operatorname{Inv} \operatorname{Clo}(F) \subseteq \operatorname{Inv} F$. Conversely, let $\rho \in \operatorname{Inv} F$. Then $F \subseteq \operatorname{Pol} \rho$, which is a clone by (1). So $\operatorname{Clo}(F) \subseteq \operatorname{Pol} \rho$, that is, $\rho \in \operatorname{Inv} \operatorname{Clo}(F)$.
 :::
 
 For an injective $\pi$, the relation $\rho_\pi$ in (c) is a projection of $\rho$ to the coordinates $\pi(1), \dots, \pi(m)$, in this order. For $\pi$ not injective, it repeats coordinates.
 
-Let $R_A$ be the set of all relations on $A$ of arity at least $1$. The relation "$f$ preserves $\rho$" between $\mathcal{O}_A$ and $R_A$ has a polarity (@def:ltc-polarity), and its two maps are $F \mapsto \operatorname{Inv} F$ and $\Gamma \mapsto \operatorname{Pol} \Gamma$. By @thm:ltc-polarity, both maps reverse inclusion, $F \subseteq \operatorname{Pol} \operatorname{Inv} F$ and $\Gamma \subseteq \operatorname{Inv} \operatorname{Pol} \Gamma$. The closed sets on the side of operations are the sets $\operatorname{Pol} \Gamma$, which are clones by (1). The closed sets on the side of relations are the relational clones, since $\operatorname{Inv} F = \operatorname{Inv} \operatorname{Pol} \operatorname{Inv} F$. By @thm:ltc-polarity (5), $\operatorname{Inv}$ is a bijection from the clones of the form $\operatorname{Pol} \Gamma$ onto the relational clones, and it reverses inclusion. Chapter 11 proves that on a finite set each clone has this form.
+Let $R_A$ be the set of all relations on $A$ of arity at least $1$. The relation "$f$ preserves $\rho$" between $\mathcal{O}_A$ and $R_A$ gives a polarity (@def:ltc-polarity), and its two maps are $F \mapsto \operatorname{Inv} F$ and $\Gamma \mapsto \operatorname{Pol} \Gamma$. By @thm:ltc-polarity, both maps reverse inclusion, $F \subseteq \operatorname{Pol} \operatorname{Inv} F$ and $\Gamma \subseteq \operatorname{Inv} \operatorname{Pol} \Gamma$. The closed sets on the side of operations are the sets $\operatorname{Pol} \Gamma$, which are clones by (1). The closed sets on the side of relations are the relational clones, since $\operatorname{Inv} F = \operatorname{Inv} \operatorname{Pol} \operatorname{Inv} F$. By @thm:ltc-polarity (5), $\operatorname{Inv}$ is a bijection from the clones of the form $\operatorname{Pol} \Gamma$ onto the relational clones, and it reverses inclusion. Chapter 11 proves that on a finite set each clone has this form.
 
 ## Invariant relations of an algebra
 
@@ -77,7 +77,7 @@ In arity $2$ this gives the $6$ operations $c_0(x)$, $c_1(x)$, $x$, $y$, $x \wed
 :::
 
 ::: example ex:cln-graph (The polymorphisms of a graph)
-Let $G = (V, E)$ be a graph, with $E$ a symmetric relation on $V$. An $n$-ary polymorphism of $E$ is a map $f \colon V^n \to V$ with this property: whenever $(a_i, b_i) \in E$ for each $i$, also $(f(a), f(b)) \in E$. So $f$ is a homomorphism from the graph $G^n$ to $G$, where $G^n$ joins $a$ and $b$ when $a_i$ and $b_i$ are joined for each $i$.
+Let $G = (V, E)$ be a graph, with $E$ a symmetric relation on $V$. An $n$-ary polymorphism of $E$ is a map $f \colon V^n \to V$ with this property: whenever $(a_i, b_i) \in E$ for each $i$, also $(f(a), f(b)) \in E$. So $f$ is a homomorphism from the graph $G^n$ to $G$. Here $G^n$ joins $a$ and $b$ when $E$ contains $(a_i, b_i)$ for each $i$.
 
 Take the graph with one edge: $V = \{0, 1\}$, and $E$ the relation $\neq$. A binary $f$ is a polymorphism exactly when $f(1 - a_1, 1 - a_2) = 1 - f(a_1, a_2)$ for all $a_1, a_2$. So $f(0, 0)$ and $f(0, 1)$ fix $f$, and there are $4$ binary polymorphisms: $x$, $y$, $1 - x$ and $1 - y$. The polymorphisms of graphs, and of other finite structures, decide the complexity of constraint problems. A22 studies them.
 :::

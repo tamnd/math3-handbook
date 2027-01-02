@@ -64,7 +64,7 @@ Let $A$ be a finite set with at least two elements, and let $F \subseteq \mathca
 Let $\operatorname{Clo}(F) = \mathcal{O}_A$, and let $M$ be a maximal clone. If $F \subseteq M$, then $\mathcal{O}_A = \operatorname{Clo}(F) \subseteq M$, against $M \neq \mathcal{O}_A$. So $F \not\subseteq M$. Conversely, let $\operatorname{Clo}(F) \neq \mathcal{O}_A$. By @prop:cln-maximal-exist (1), $\operatorname{Clo}(F)$ lies in a maximal clone $M$. Then $F \subseteq M$.
 :::
 
-By @prop:cln-maximal-exist (2), there are relations $\rho_1, \dots, \rho_t$ with the maximal clones $\operatorname{Pol} \rho_1, \dots, \operatorname{Pol} \rho_t$. So $F$ generates $\mathcal{O}_A$ exactly when, for each $j \leq t$, some member of $F$ fails to preserve $\rho_j$. This test is useful only when the list of the $\rho_j$ is known and short. Rosenberg's theorem gives such a list.
+By @prop:cln-maximal-exist (2), there are relations $\rho_1, \dots, \rho_t$ with the maximal clones $\operatorname{Pol} \rho_1, \dots, \operatorname{Pol} \rho_t$. So $F$ generates $\mathcal{O}_A$ exactly when, for each $j \leq t$, some member of $F$ fails to preserve $\rho_j$. This test is useful only when we know the list of the $\rho_j$ and it is short. Rosenberg's theorem gives such a list.
 
 ## Rosenberg's list
 
@@ -73,14 +73,14 @@ Let $A$ be a finite set with at least two elements. The list uses six kinds of r
 - A *bounded partial order* is a partial order on $A$ with a least element and a greatest element.
 - A *prime permutation* is the graph $\{(a, s(a)) : a \in A\}$ of a permutation $s$ of $A$ without fixed points whose cycles all have the same prime length.
 - A *nontrivial equivalence relation* is an equivalence relation on $A$ other than the equality relation and $A^2$.
-- Let $p$ be a prime, and let $(A; +, -, 0)$ be an abelian group with $p a = 0$ for all $a$. Its *prime affine relation* is the set of the quadruples $(a, b, c, d) \in A^4$ with $d = a - b + c$.
-- Let $1 \leq r \leq |A| - 1$. A relation $\rho \subseteq A^r$ is *totally reflexive* when it contains each $r$-tuple whose entries are not pairwise distinct. It is *totally symmetric* when $\rho_\pi = \rho$ for each permutation $\pi$ of $[r]$, in the notation of @prop:cln-pol-clone (2). It is *central* when $\varnothing \neq \rho \neq A^r$, when it is totally reflexive and totally symmetric, and when some $c \in A$ has $(c, a_2, \dots, a_r) \in \rho$ for all $a_2, \dots, a_r \in A$.
-- Let $h \geq 3$, and let $\Theta = \{\theta_1, \dots, \theta_r\}$ with $r \geq 1$ be equivalence relations on $A$, each with exactly $h$ blocks. Suppose that $B_1 \cap \dots \cap B_r \neq \varnothing$ whenever $B_i$ is a block of $\theta_i$ for each $i$. Let $\lambda_\Theta$ be the set of $(a_1, \dots, a_h) \in A^h$ such that, for each $i$, the elements $a_1, \dots, a_h$ do not lie in $h$ distinct blocks of $\theta_i$. The relations $\lambda_\Theta$ are the *$h$-regular relations*.
+- Let $p$ be a prime, and let $(A; +, -, 0)$ be an abelian group with $p a = 0$ for all $a$. Its *prime affine relation* is the set of the quadruples $(x_1, x_2, x_3, x_4) \in A^4$ with $x_4 = x_1 - x_2 + x_3$.
+- Let $1 \leq r \leq |A| - 1$. A relation $\rho \subseteq A^r$ is *totally reflexive* when it contains each $r$-tuple whose entries are not pairwise distinct. It is *totally symmetric* when $\rho_\pi = \rho$ for each permutation $\pi$ of $[r]$, in the notation of @prop:cln-pol-clone (2). It is *central* when $\varnothing \neq \rho \neq A^r$, when it is totally reflexive and totally symmetric, and when some $z \in A$ has $(z, a_2, \dots, a_r) \in \rho$ for all $a_2, \dots, a_r \in A$. Such an element $z$ is a *centre* of $\rho$.
+- Let $h \geq 3$, and let $\Theta = \{\theta_1, \dots, \theta_s\}$ with $s \geq 1$ be equivalence relations on $A$, each with exactly $h$ blocks. Suppose that $B_1 \cap \dots \cap B_s \neq \varnothing$ whenever $B_i$ is a block of $\theta_i$ for each $i$. Let $\lambda_\Theta$ be the set of $(a_1, \dots, a_h) \in A^h$ such that, for each $i$, the elements $a_1, \dots, a_h$ do not lie in $h$ distinct blocks of $\theta_i$. The relations $\lambda_\Theta$ are the *$h$-regular relations*.
 
 For $r = 1$, the tuples with entries not pairwise distinct do not exist, and the central relations are the nonempty proper subsets of $A$. Lehtonen and Szendrei note that the $h$-regular relations are totally reflexive and totally symmetric [@lehtonenszendrei2010, p. 4].
 
 ::: theorem thm:cln-rosenberg (Rosenberg's theorem) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch10Clones.lean"}
-Let $A$ be a finite set with $|A| \geq 2$. A clone on $A$ is maximal exactly when it is of the form $\operatorname{Pol} \rho$ for a relation $\rho$ on $A$ of one of six types. The six types are the bounded partial orders, the prime permutations, the nontrivial equivalence relations, the prime affine relations, the central relations and the $h$-regular relations.
+Let $A$ be a finite set with $|A| \geq 2$. A clone on $A$ is maximal exactly when it is of the form $\operatorname{Pol} \rho$ for a relation $\rho$ on $A$ of one of six types. The six types are bounded partial orders, prime permutations, nontrivial equivalence relations, prime affine relations, central relations and $h$-regular relations.
 :::
 
 This is **Rosenberg's theorem**, in the words of Lehtonen and Szendrei [@lehtonenszendrei2010, Theorem 3.1, p. 3]. This book states the theorem without a proof, in both directions. Lehtonen and Szendrei credit it to Rosenberg, and this book did not open Rosenberg's paper. @prop:cln-maximal-exist gives the form $\operatorname{Pol} \rho$ with one relation $\rho$. The theorem is much sharper: it names the possible relations.
@@ -88,8 +88,8 @@ This is **Rosenberg's theorem**, in the words of Lehtonen and Szendrei [@lehtone
 ::: example ex:cln-two-maximal (The five maximal clones on two elements)
 Let $A = \{0, 1\}$. We go through the six types.
 
-The bounded partial orders are $0 < 1$ and $1 < 0$. They give the same clone. The second relation is $\rho_{(2, 1)}$ for the first relation $\rho$, so each polymorphism of the first preserves the second, by @prop:cln-pol-clone (2). The same argument works in the other direction. The only permutation without fixed points is the swap, and its graph is $\neq$. There is no nontrivial equivalence relation, since $A$ has only two equivalence relations. An abelian group on $A$ has $a + a = 0$, and its relation $d = a - b + c$ reads $d = a \oplus b \oplus c$, whichever element is $0$. So the only prime affine relation is
-$$ \rho_+ = \{ (a, b, c, d) \in \{0, 1\}^4 : d = a \oplus b \oplus c \} . $$
+The bounded partial orders are $0 < 1$ and $1 < 0$. They give the same clone. The second relation is $\rho_{(2, 1)}$ for the first relation $\rho$, so each polymorphism of the first preserves the second, by @prop:cln-pol-clone (2). The same argument works in the other direction. The only permutation without fixed points is the swap, and its graph is $\neq$. There is no nontrivial equivalence relation, since $A$ has only two equivalence relations. An abelian group on $A$ has $a + a = 0$, and its relation $x_4 = x_1 - x_2 + x_3$ reads $x_4 = x_1 \oplus x_2 \oplus x_3$, whichever element is $0$. So the only prime affine relation is
+$$ \rho_+ = \{ (x_1, x_2, x_3, x_4) \in \{0, 1\}^4 : x_4 = x_1 \oplus x_2 \oplus x_3 \} . $$
 Central relations have arity $r = 1$, so they are $\{0\}$ and $\{1\}$. An $h$-regular relation needs an equivalence relation with $h \geq 3$ blocks, and $A$ has two elements. By @thm:cln-rosenberg, the maximal clones on $\{0, 1\}$ are among
 $$ \operatorname{Pol} \{0\}, \quad \operatorname{Pol} \{1\}, \quad \operatorname{Pol}(\leq), \quad \operatorname{Pol}(\neq), \quad \operatorname{Pol} \rho_+ , $$
 and each of them is maximal. They are distinct clones, as this table of four operations shows. Here $c_0$ and $c_1$ are the unary constants and $\neg$ is negation.
@@ -101,10 +101,10 @@ and each of them is maximal. They are distinct clones, as this table of four ope
 | $\neg$ | no | no | no | yes | yes |
 | $\wedge$ | yes | yes | yes | no | no |
 
-Most entries are a short check. For $\wedge$ and $\neq$, the rows $(0, 1)$ and $(1, 0)$ give $(0, 0)$. For $\wedge$ and $\rho_+$, the rows $(1, 0, 1, 0)$ and $(1, 1, 0, 0)$ lie in $\rho_+$, and $\wedge$ gives $(1, 0, 0, 0) \notin \rho_+$. For $\neg$ and $\rho_+$, note that $1 \oplus d = (1 \oplus a) \oplus (1 \oplus b) \oplus (1 \oplus c)$ when $d = a \oplus b \oplus c$. The five columns differ, so the five clones differ.
+Most entries are a short check. For $\wedge$ and $\neq$, the rows $(0, 1)$ and $(1, 0)$ give $(0, 0)$. For $\wedge$ and $\rho_+$, the rows $(1, 0, 1, 0)$ and $(1, 1, 0, 0)$ lie in $\rho_+$, and $\wedge$ gives $(1, 0, 0, 0) \notin \rho_+$. For $\neg$ and $\rho_+$, note that $1 \oplus x_4 = (1 \oplus x_1) \oplus (1 \oplus x_2) \oplus (1 \oplus x_3)$ when $x_4 = x_1 \oplus x_2 \oplus x_3$. The five columns differ, so the five clones differ.
 :::
 
-By @cor:cln-completeness, a set $F$ of Boolean operations generates all Boolean operations exactly when, for each of the five clones, $F$ has a member outside it. This is Post's completeness criterion. Here it rests on the cited @thm:cln-rosenberg. Chapter 12 proves it by its own route.
+Let $F$ be a set of Boolean operations. By @cor:cln-completeness, $F$ generates all Boolean operations exactly when, for each of the five clones, $F$ has a member outside it. This is Post's completeness criterion. Here it rests on the cited @thm:cln-rosenberg. Chapter 12 proves it by its own route.
 
 ## Eighteen maximal clones on three elements
 
@@ -118,10 +118,10 @@ Let $A = \{0, 1, 2\}$, and let $a, b, c$ stand for the three elements in some or
 | nontrivial equivalence | the blocks $\{a, b\}$ and $\{c\}$ | $3$ | $1275$ |
 | bounded partial order | $a < b < c$ | $3$ | $175$ |
 | central, binary | $x = y$ or $x = a$ or $y = a$ | $3$ | $1361$ |
-| prime affine | $d = a - b + c$ in $\mathbb{Z}/3$ | $1$ | $27$ |
+| prime affine | $x_4 = x_1 - x_2 + x_3$ in $\mathbb{Z}/3$ | $1$ | $27$ |
 | $3$-regular | the triples whose entries are not pairwise distinct | $1$ | $1545$ |
 
-The numbers in the third column add up to $18$. An order and its reverse give the same clone, as on $\{0, 1\}$, so three orders remain, one for each middle element. The two $3$-cycles are inverse to each other, and their graphs are converse relations, so they give one clone. Each bijection of $A$ with $\mathbb{Z}/3$ gives the same relation $d = a - b + c$, since the maps $x \mapsto \pm x + k$ are all six permutations of $\mathbb{Z}/3$, and each of them preserves this relation. A binary central relation with centre $a$ contains the diagonal and the pairs $(a, x)$ and $(x, a)$. It is symmetric and not all of $A^2$, so it omits the other two pairs. On three elements, an equivalence relation with three blocks is the equality relation, so the only $3$-regular relation is the one in the table.
+The numbers in the third column add up to $18$. An order and its reverse give the same clone, as on $\{0, 1\}$, so three orders remain, one for each middle element. The two $3$-cycles are inverse to each other, and their graphs are converse relations, so they give one clone. Each bijection of $A$ with $\mathbb{Z}/3$ gives the same relation $x_4 = x_1 - x_2 + x_3$. Indeed, the maps $z \mapsto \pm z + k$ are all six permutations of $\mathbb{Z}/3$, and each of them preserves this relation. A binary central relation with centre $a$ contains the diagonal and the pairs $(a, x)$ and $(x, a)$. It is symmetric and not all of $A^2$, so it omits the other two pairs. On three elements, an equivalence relation with three blocks is the equality relation, so the only $3$-regular relation is the one in the table.
 
 Some counts are short. An operation in $\operatorname{Pol} \{a\}$ has $f(a, a) = a$ and eight free values, so there are $3^8 = 6561$. An operation in $\operatorname{Pol} \{a, b\}$ maps the four pairs in $\{a, b\}^2$ into $\{a, b\}$, so there are $2^4 \cdot 3^5 = 3888$. @exr:cln-chain-175 counts the $175$ monotone operations. The Go test `TestThreeElements` in `examples/A14/clones` computes every count of the table. It also checks that the binary parts of the $18$ clones are pairwise incomparable. So the $18$ clones are distinct, and no one of them contains another.
 
@@ -129,7 +129,7 @@ The test finds more. The operation $w(x, y) = \max(x, y) + 1 \bmod 3$ preserves 
 
 ## Minimal clones
 
-On a finite set, each clone other than $\mathcal{J}_A$ contains a minimal clone, and there are only finitely many minimal clones. Goldstern and Pinsker state both facts and cite surveys for the proofs [@goldsternpinsker2008, p. 18]. @exr:cln-atomic gives a proof. By @lem:cln-maximal-test (2), a minimal clone $C$ is $\operatorname{Clo}(\{f\})$ for each $f \in C \setminus \mathcal{J}_A$. Goldstern and Pinsker call $f$ a *minimal operation* when $\operatorname{Clo}(\{f\})$ is a minimal clone and $f$ has the least arity among the members of $\operatorname{Clo}(\{f\}) \setminus \mathcal{J}_A$ [@goldsternpinsker2008, p. 17]. Each minimal clone is generated by a minimal operation: take a member of least arity outside $\mathcal{J}_A$.
+On a finite set, each clone other than $\mathcal{J}_A$ contains a minimal clone, and there are only finitely many minimal clones. Goldstern and Pinsker state both facts and cite surveys for the proofs [@goldsternpinsker2008, p. 18]. @exr:cln-atomic gives a proof. By @lem:cln-maximal-test (2), a minimal clone $C$ is $\operatorname{Clo}(\{f\})$ for each $f \in C \setminus \mathcal{J}_A$. Goldstern and Pinsker call $f$ a *minimal operation* when $\operatorname{Clo}(\{f\})$ is a minimal clone and no member of $\operatorname{Clo}(\{f\}) \setminus \mathcal{J}_A$ has a smaller arity than $f$ [@goldsternpinsker2008, p. 17]. Each minimal clone is generated by a minimal operation: take a member of least arity outside $\mathcal{J}_A$.
 
 An $n$-ary operation $f$ is a *semiprojection* when some $k \in [n]$ has $f(a_1, \dots, a_n) = a_k$ whenever $a_1, \dots, a_n$ are not pairwise distinct [@goldsternpinsker2008, p. 18].
 
@@ -145,7 +145,7 @@ Each minimal operation $f$ on a set $A$ is of one of five types.
 
 Goldstern and Pinsker state this theorem of Rosenberg [@goldsternpinsker2008, Theorem 32, p. 18]. They note that Rosenberg wrote his proof for finite sets, and that it works on infinite sets too. This book states the theorem without a proof. The majority operations of type 3 are the operations of the majority terms of @def:jns-majority-term.
 
-On $\{0, 1\}$, @exr:cln-compute finds the minimal clones by machine: there are seven. Their generators are $c_0$ and $c_1$ (type 1 with $f \circ f = f$), negation (type 1 with $p = 2$), $\wedge$ and $\vee$ (type 2), $\operatorname{maj}$ (type 3) and $x \oplus y \oplus z$ (type 4). Type 5 does not occur. Each triple in $\{0, 1\}^3$ repeats an entry, so a ternary semiprojection on $\{0, 1\}$ is a projection. The same holds for each larger arity.
+On $\{0, 1\}$, @exr:cln-compute finds the minimal clones by machine: there are seven. Their generators are $c_0$ and $c_1$ (type 1 with $f \circ f = f$) and negation (type 1 with $p = 2$). The other generators are $\wedge$ and $\vee$ (type 2), $\operatorname{maj}$ (type 3) and $x \oplus y \oplus z$ (type 4). Type 5 does not occur. Each triple in $\{0, 1\}^3$ repeats an entry, so a ternary semiprojection on $\{0, 1\}$ is a projection. The same holds for each larger arity.
 
 On an infinite set, a clone other than $\mathcal{J}_A$ need not contain a minimal clone.
 
@@ -154,10 +154,10 @@ Let $f(x) = x + 1$ on $\mathbb{Z}$, and let $C = \operatorname{Clo}(\{f\})$. The
 
 Let $M$ be a submonoid of $(\mathbb{N}, +, 0)$, and let $D_M$ consist of the operations $x_i + k$ with $k \in M$. Then $D_M$ contains the projections, since $0 \in M$. Also $(x_j + k)(x_{i_1} + l_1, \dots, x_{i_m} + l_m) = x_{i_j} + (l_j + k)$, so $D_M$ is a clone.
 
-Let $D$ be a clone with $\mathcal{J}_{\mathbb{Z}} \subsetneq D \subseteq C$. Then $D$ contains some $x_i + k$ with $k \geq 1$. Its unary minor $x + k$ lies in $D$, and so do its iterates. So $D_{2k\mathbb{N}} \subseteq D$, where $2k\mathbb{N}$ is the set of the multiples of $2k$ in $\mathbb{N}$. Also $D_{2k\mathbb{N}} \neq \mathcal{J}_{\mathbb{Z}}$, and $x + k$ lies in $D$ but not in $D_{2k\mathbb{N}}$. So $D$ is not a minimal clone. Thus no minimal clone lies in $C$, and the lattice of clones on $\mathbb{Z}$ is not atomic.
+Let $D$ be a clone with $\mathcal{J}_{\mathbb{Z}} \subsetneq D \subseteq C$. Then $D$ contains some $x_i + k$ with $k \geq 1$. Its unary minor $x + k$ lies in $D$, and so do its iterates $x + jk$ and their minors $x_i + jk$, for $j \geq 1$. So $D_{2k\mathbb{N}} \subseteq D$, where $2k\mathbb{N}$ is the set of the multiples of $2k$ in $\mathbb{N}$. Also $D_{2k\mathbb{N}} \neq \mathcal{J}_{\mathbb{Z}}$, and $x + k$ lies in $D$ but not in $D_{2k\mathbb{N}}$. So $D$ is not a minimal clone. Thus no minimal clone lies in $C$, and the lattice of clones on $\mathbb{Z}$ is not atomic.
 :::
 
-Goldstern and Pinsker give a general form of this example [@goldsternpinsker2008, p. 18]. For a permutation $f$ of a set whose cycles are all infinite, the clones between $\mathcal{J}_A$ and $\operatorname{Clo}(\{f\})$ form a lattice isomorphic to the lattice of submonoids of $(\mathbb{N}, +, 0)$.
+Goldstern and Pinsker give a general form of this example [@goldsternpinsker2008, p. 18]. Let $f$ be a permutation of a set $A$ whose cycles are all infinite. Then the clones between $\mathcal{J}_A$ and $\operatorname{Clo}(\{f\})$ form a lattice isomorphic to the lattice of submonoids of $(\mathbb{N}, +, 0)$.
 
 ::: check chk:cln-finite-sets
 

@@ -571,7 +571,7 @@ type Relation struct {
 // Maximal3 lists the 18 relations whose polymorphisms are the maximal clones on {0, 1, 2}, in the eight lines of
 // Table 1 of Lehtonen and Szendrei: the one-element and two-element subsets, the 3-cycle, the equivalences with one
 // block of size two, the three orders with the middle element 1, 0 or 2, the three central binary relations, the
-// affine relation x - y + z = w of Z/3, and the ternary relation of the triples that are not all distinct.
+// affine relation x4 = x1 - x2 + x3 of Z/3, and the ternary relation of the triples that are not all distinct.
 func Maximal3() []Relation {
 	var rs []Relation
 	all := func(n int, keep func(a []int) bool) [][]int {

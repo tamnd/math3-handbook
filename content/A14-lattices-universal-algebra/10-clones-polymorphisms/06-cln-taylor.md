@@ -2,7 +2,7 @@
 title: Taylor's theorem
 ---
 
-A Taylor term is a term that no projection can imitate. The Mal'cev terms of Chapter 8 and the near-unanimity terms of Chapter 9 are Taylor terms, and each algebra that generates a congruence modular variety has one. This section proves that, for idempotent algebras, Taylor terms exist exactly when the clone has no map of a weak kind into the projection clone $\mathcal{J}_{\{0, 1\}}$. These weak maps keep only the minors of operations, that is, the operations obtained by a change of variables.
+A Taylor term is a term that no projection can imitate. The Mal'cev terms of Chapter 8 and the near-unanimity terms of Chapter 9 are Taylor terms. Each algebra that generates a congruence modular variety has one too. This section proves a theorem on idempotent algebras. Such an algebra has a Taylor term exactly when its clone has no map of a weak kind into the projection clone $\mathcal{J}_{\{0, 1\}}$. These weak maps keep only the minors of operations, that is, the operations obtained by a change of variables.
 
 ## Minors and height-one identities
 
@@ -27,10 +27,10 @@ A minion homomorphism into a projection clone also keeps the projections. Let $\
 ::: definition def:cln-height-one (Height-one identity) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch10Clones.lean"}
 Let $\varphi$ and $\psi$ be operation symbols of arities $m$ and $n$, possibly equal. Let $\alpha \colon [m] \to [k]$ and $\beta \colon [n] \to [k]$ be maps. The identity
 $$ \varphi(x_{\alpha(1)}, \dots, x_{\alpha(m)}) \approx \psi(x_{\beta(1)}, \dots, x_{\beta(n)}) $$ {#eq:cln-height-one}
-is a **height-one identity** over $X_k$. Operations $f \in \mathcal{O}_A^{(m)}$ and $g \in \mathcal{O}_A^{(n)}$ *satisfy* it, for $\varphi$ and $\psi$, when $f^\alpha = g^\beta$; if $\varphi = \psi$, then $f = g$. A set $\Sigma$ of height-one identities in symbols $\varphi_1, \dots, \varphi_r$ *holds* in a clone $C$ when $C$ has operations, one for each $\varphi_j$ and of its arity, that satisfy each member of $\Sigma$.
+is a **height-one identity** over $X_k$. Operations $f \in \mathcal{O}_A^{(m)}$ and $g \in \mathcal{O}_A^{(n)}$ *satisfy* it, for $\varphi$ and $\psi$, when $f^\alpha = g^\beta$, and when $f = g$ in the case $\varphi = \psi$. Let $\Sigma$ be a set of height-one identities in symbols $\varphi_1, \dots, \varphi_r$. It *holds* in a clone $C$ when $C$ has operations $f_1, \dots, f_r$ that satisfy each member of $\Sigma$, with $\varphi_j$ read as $f_j$. Here $f_j$ has the arity of $\varphi_j$.
 :::
 
-Each side of a height-one identity is one symbol applied to variables, with no nesting. Barto, Opršal and Pinsker call these identities of height $1$ [@bartooprsalpinsker2018, Definition 5.2, p. 14]. A finite set $\Sigma$ of them, with its symbols, is a strong Mal'cev condition over $X_k$, for the largest $k$ that its members use. By @eq:cln-evaluate, the left side of @eq:cln-height-one gives $f(p^k_{\alpha(1)}, \dots, p^k_{\alpha(m)}) = f^\alpha$. So $\Sigma$ holds in $C$ exactly when $C$ satisfies this condition.
+Each side of a height-one identity is one symbol applied to variables, with no nesting. Barto, Opršal and Pinsker call these identities of height $1$ [@bartooprsalpinsker2018, Definition 5.2, p. 14]. A finite set $\Sigma$ of them, with its symbols, is a strong Mal'cev condition over $X_k$. Here $k$ is the largest index of a variable that occurs in $\Sigma$. By @eq:cln-evaluate, the left side of @eq:cln-height-one gives $f(p^k_{\alpha(1)}, \dots, p^k_{\alpha(m)}) = f^\alpha$. So $\Sigma$ holds in $C$ exactly when $C$ satisfies this condition.
 
 On a set $B$ with $|B| \geq 2$, the projections satisfy a height-one identity in a simple way. For $p^m_c$ and $a \in B^k$ we have $(p^m_c)^\alpha(a) = a_{\alpha(c)}$, so
 $$ (p^m_c)^\alpha = p^k_{\alpha(c)} . $$ {#eq:cln-projection-minor}
@@ -53,7 +53,7 @@ Let $\xi \colon C \to D$ keep arities, and let $\xi(f), \xi(g)$ satisfy each hei
 ::: definition def:cln-taylor-term (Taylor term) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch10Clones.lean"}
 Let $A$ be an algebra and $n \geq 1$, and write $x = x_1$ and $y = x_2$. A term $t \in T(X_n)$ is a **Taylor term** of $A$ when $A \models t(x, \dots, x) \approx x$, and for each $i \in [n]$ there are $u^i, v^i \in \{x, y\}^n$ with
 $$ u^i_i = x, \qquad v^i_i = y, \qquad A \models t(u^i) \approx t(v^i) . $$ {#eq:cln-taylor-identity}
-Here $t(u^i)$ is the term that comes from $t$ when each $x_j$ is replaced by $u^i_j$.
+Here $t(u^i)$ is the term that we get from $t$ when we put $u^i_j$ in the place of each $x_j$.
 :::
 
 This is the definition of Barto and Kozik [@bartokozik2012, p. 5]. Define $\alpha_i \colon [n] \to [2]$ by $\alpha_i(j) = 1$ when $u^i_j = x$ and $\alpha_i(j) = 2$ otherwise, and define $\beta_i$ from $v^i$ in the same way. Then $\alpha_i(i) = 1$ and $\beta_i(i) = 2$. By @lem:cln-substitution, the term operation of $t(u^i)$ is $t^A(p^2_{\alpha_i(1)}, \dots, p^2_{\alpha_i(n)}) = (t^A)^{\alpha_i}$. So $t$ is a Taylor term exactly when $f = t^A$ has these two properties:
@@ -140,7 +140,7 @@ Then $u_c = e(a) = x$ and $v_c = e(b) = y$. We show that $T(u) = T(v)$ holds in 
 So $T$ is a Taylor operation in $\operatorname{Clo}(A)$, and $A$ has a Taylor term.
 :::
 
-The step from (c) to (b) uses a form of choice. The proof of @thm:tych-tychonoff in G1 uses the ultrafilter lemma (@thm:club-ultrafilter-exists), and a choice of limits that is needed only when a factor is not Hausdorff. Here each factor is finite and discrete. So this step uses the ultrafilter lemma, and no other form of choice. The other steps use no choice. @fig:cln-taylor-compactness shows one closed set $K_{f, \pi}$.
+The step from (c) to (b) uses a form of choice. The proof of @thm:tych-tychonoff in G1 uses the ultrafilter lemma (@thm:club-ultrafilter-exists). It also chooses limits, and this step needs choice only when a factor is not Hausdorff. Here each factor is finite and discrete. So this step uses the ultrafilter lemma, and no other form of choice. The other steps use no choice. @fig:cln-taylor-compactness shows one closed set $K_{f, \pi}$.
 
 ::: figure fig:cln-taylor-compactness {fig=a14-cln-taylor-compactness width=0.8}
 A point $c$ of $X = \prod_{f \in C} [n_f]$ picks one coordinate in each column. Here $f$ is ternary and $\pi = (1, 1, 2)$, so $f^\pi$ is binary. The point $c$ lies in $K_{f, \pi}$, since $c(f) = 3$ and $c(f^\pi) = 2 = \pi(3)$.
@@ -170,7 +170,7 @@ Let $t$ be a Taylor term of $\mathcal{V}$ of arity $n$, and let $B \in \mathcal{
 The converse is a theorem of Taylor. He proves it for an idempotent variety in two steps. Each of the two conditions is equivalent to a third condition, on the groups in the variety, which this chapter does not treat [@taylor1977, Corollaries 5.2 and 5.3, p. 516]. Barto and Kozik state the result with two-element projection algebras [@bartokozik2012, Theorem 1.2, p. 5]. This book states the converse without a proof.
 :::
 
-So for an idempotent algebra $A$, the three conditions of @thm:cln-taylor are also equivalent to this one: there is no clone homomorphism $\operatorname{Clo}(A) \to \mathcal{J}_{\{0, 1\}}$. One direction was proved above. The other goes through @cor:cln-projection-algebra, with $\mathcal{V} = \mathsf{V}(A)$, and the converse of @thm:cln-taylor-step. The members of $\mathsf{V}(A)$ are idempotent, since $\mathsf{V}(A)$ satisfies each identity $F(x, \dots, x) \approx x$ that $A$ satisfies (@lem:hsp-identities-preserved).
+Let $A$ be an idempotent algebra. The three conditions of @thm:cln-taylor are also equivalent to a fourth, which this book states without a proof: there is no clone homomorphism $\operatorname{Clo}(A) \to \mathcal{J}_{\{0, 1\}}$. The paragraph before @thm:cln-taylor-step proves that (a) gives the fourth condition. The converse goes through @cor:cln-projection-algebra, with $\mathcal{V} = \mathsf{V}(A)$, and the stated converse of @thm:cln-taylor-step. The members of $\mathsf{V}(A)$ are idempotent, since $\mathsf{V}(A)$ satisfies each identity $F(x, \dots, x) \approx x$ that $A$ satisfies (@lem:hsp-identities-preserved).
 
 ## Where Taylor terms come from
 
@@ -199,20 +199,26 @@ Conditions on a variety $\mathsf{V}(A)$, with an arrow from each condition to on
 
 ## Finite idempotent algebras
 
-For a finite idempotent algebra, the projection algebras of @thm:cln-taylor-step can be sought in $\mathsf{HS}(A)$, with no products. One direction holds for each algebra.
+For a finite idempotent algebra $A$, the search for the projection algebras of @thm:cln-taylor-step can stay in $\mathsf{HS}(A)$, with no products. The next theorem gives one direction of this. Its proof uses neither finiteness nor idempotency, so this direction holds for each algebra. @rem:cln-bjk-converse states the converse.
 
 ::: theorem thm:cln-bjk (Finite idempotent algebras) {lean="none: this book found no form at commit fc4f59e577f; the tie waits for Math3/A14/Ch10Clones.lean"}
-Let $A$ be a finite idempotent algebra. Then $A$ has a Taylor term exactly when $\mathsf{HS}(A)$ contains no projection algebra.
+Let $A$ be a finite idempotent algebra with a Taylor term. Then $\mathsf{HS}(A)$ contains no projection algebra.
 :::
 
 ::: proof
-Let $A$ have a Taylor term. Then $\mathsf{V}(A)$ contains no projection algebra, as shown above, and $\mathsf{HS}(A) \subseteq \mathsf{V}(A)$.
+By the paragraph before @thm:cln-taylor-step, $\mathsf{V}(A)$ contains no projection algebra. Also $\mathsf{HS}(A) \subseteq \mathsf{V}(A)$.
+:::
 
-For the converse, this book cites a theorem of Bulatov, stated for finite idempotent algebras [@bulatov2017, Theorem 4, p. 8]. Its condition (3) says that each algebra of $\mathsf{HS}(A)$ has a term operation that is not a projection. On a one-element set each operation is a projection, so the condition concerns the algebras with at least two elements. Let $\mathsf{HS}(A)$ contain no projection algebra, and let $B \in \mathsf{HS}(A)$ with $|B| \geq 2$. If each term operation of $B$ were a projection, then $B$ itself would be a projection algebra. So condition (3) holds, and the theorem gives condition (2): $A$ has a weak near-unanimity term $w$ of some arity $k$. Bulatov defines a weak near-unanimity operation by the identities
+::: remark rem:cln-bjk-converse (The converse)
+This book states the converse without a proof. Let $A$ be a finite idempotent algebra, and let $\mathsf{HS}(A)$ contain no projection algebra. Then $A$ has a Taylor term. The source is a theorem of Bulatov on finite idempotent algebras [@bulatov2017, Theorem 4, p. 8]. Here we read his theorem, and we show how its condition (2) gives a Taylor term. This is an explanation, not a proof, since it rests on the stated theorem.
+
+Condition (3) of the theorem says that each algebra of $\mathsf{HS}(A)$ has a term operation that is not a projection. The class $\mathsf{HS}(A)$ always contains a one-element algebra, the quotient of $A$ by $A \times A$. On a one-element set each operation is a projection. So we read condition (3) for the algebras of $\mathsf{HS}(A)$ with at least two elements. Let $B$ be such an algebra. If each term operation of $B$ were a projection, then $B$ would be a projection algebra. So our hypothesis gives condition (3) in this reading.
+
+Condition (2) says that $A$ has a weak near-unanimity term $w$ of some arity $k$. Bulatov defines a weak near-unanimity operation by the identities
 $$ w(y, x, \dots, x) \approx w(x, y, x, \dots, x) \approx \dots \approx w(x, \dots, x, y) $$
-[@bulatov2017, p. 6]. For $k = 1$ this list has no identity at all, and each algebra has such a term. So we read condition (2) with $k \geq 2$, as Barto and Kozik define these terms; they also ask for idempotency [@bartokozik2012, p. 5]. Here $w^A$ is idempotent, since $A$ is idempotent. Let $i \in [k]$, and pick $j \neq i$. Let $u^i$ have $y$ at the place $j$ and $v^i$ have $y$ at the place $i$, with $x$ elsewhere. Then $u^i_i = x$, $v^i_i = y$, and $w(u^i) \approx w(v^i)$ is one of the identities above. So $w$ is a Taylor term.
+[@bulatov2017, p. 6]. For $k = 1$ this list has no identity at all, and each algebra has such a term. So we read condition (2) with $k \geq 2$, as Barto and Kozik define these terms. They also ask for idempotency [@bartokozik2012, p. 5]. Here $w^A$ is idempotent, since $A$ is idempotent. Let $i \in [k]$, and pick $j \neq i$. Let $u^i$ have $y$ at the place $j$ and $v^i$ have $y$ at the place $i$, with $x$ elsewhere. Then $u^i_i = x$, $v^i_i = y$, and $w(u^i) \approx w(v^i)$ is one of the identities above. So $w$ would be a Taylor term.
 
-Bulatov writes that the equivalence of (2) and (3) was proved by Bulatov and Jeavons, and by Maróti and McKenzie; this book did not open these papers.
+Bulatov credits the equivalence of (2) and (3) to Bulatov and Jeavons, and to Maróti and McKenzie [@bulatov2017, p. 8]. This book did not open these papers. Bulatov cites the paper of Bulatov, Jeavons and Krokhin of 2005 for the hardness part of his Theorem 4 [@bulatov2017, p. 8]. Barto and Kozik credit their Theorem 1.4 to the same three authors [@bartokozik2012, Theorem 1.4, p. 6]. This book names that paper only through these two sources, and it did not open it.
 :::
 
 ::: example ex:cln-star-majority (The proof on two majority operations)
@@ -228,5 +234,5 @@ The operation $T$ of the example is in fact a near-unanimity operation of arity 
 ::: check chk:cln-taylor
 
 1. Is the minority operation $x \oplus y \oplus z$ on $\{0, 1\}$ a Taylor operation?
-2. Compute the minor $(p^3_2)^\pi$ for $\pi = (2, 2, 1)$, that is, $\pi(1) = \pi(2) = 2$ and $\pi(3) = 1$.
+2. Compute the minor $(p^3_2)^\pi$ for the map $\pi \colon [3] \to [2]$ with $\pi(1) = \pi(2) = 2$ and $\pi(3) = 1$.
 :::
