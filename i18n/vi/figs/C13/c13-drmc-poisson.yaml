@@ -1,0 +1,3 @@
+# The labels of figs/C13/c13-drmc-poisson.py in Vietnamese.
+alt:
+  c13-drmc-poisson: "Bốn đường cong theo x từ 0 đến 4, tất cả đều bằng 0 tại x = 0. Đường thẳng nét đứt 10x kết thúc tại 40. Đường cong nét liền của Metropolis bước ngẫu nhiên tăng nhanh hơn tuyến tính, qua 18.4 tại x = 2 và tới 49.5 tại x = 4. Hai đường cong nét chấm nằm dưới nó: tổng riêng với 5 số hạng kết thúc gần 18, và tổng riêng với 20 số hạng kết thúc gần 43."

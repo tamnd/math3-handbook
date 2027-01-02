@@ -1,0 +1,3 @@
+# The labels of figs/C13/c13-drmc-drift.py in Vietnamese.
+alt:
+  c13-drmc-drift: "Một đường cong của tỉ số theo x từ 0 đến 6. Nó bắt đầu tại 1.232, trên 1, tại x = 0, giảm xuống dưới 1 gần x = 0.6, và giảm dần về phía đường chấm chấm tại 0.8935. Một đường nằm ngang nét đứt tại 0.9709 bắt đầu tại x = 2; đường cong luôn nằm dưới nó."

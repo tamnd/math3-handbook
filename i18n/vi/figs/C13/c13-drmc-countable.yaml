@@ -1,0 +1,3 @@
+# The labels of figs/C13/c13-drmc-countable.py in Vietnamese.
+alt:
+  c13-drmc-countable: "Trạng thái, từ 0 đến 5, theo thời gian từ 0 đến 30. Một dải tô bóng phủ các trạng thái từ 0 đến 4. Một quỹ đạo zíc zắc bắt đầu tại trạng thái 4 ở thời điểm 0, đi lên và đi xuống từng bước một, lần đầu tới trạng thái 0 ở thời điểm 6, và kết thúc tại trạng thái 0 ở thời điểm 30. Lần đầu tới 0 và điểm cuối được đánh dấu, và một đường thẳng đứng nét đứt đánh dấu thời điểm k = m = 30."
