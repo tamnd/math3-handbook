@@ -1,0 +1,8 @@
+key: barkaishames2026
+type: preprint
+authors: [Gal Barkai, Iman Shames]
+title: On the NP-Hardness of Unconstrained Static Output Feedback Stabilization
+year: 2026
+arxiv: "2609.38728"
+open: true
+note: Preprint of 30 September 2026. Claims that static output feedback stabilization without bounds on the gain is NP-hard, by a reduction from Subset Sum. Not refereed when this chapter was written.

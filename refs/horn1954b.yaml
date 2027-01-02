@@ -1,0 +1,12 @@
+key: horn1954b
+type: article
+authors: [Alfred Horn]
+title: On the eigenvalues of a matrix with prescribed singular values
+journal: Proceedings of the American Mathematical Society
+volume: 5
+number: 1
+year: 1954
+pages: 4-7
+doi: 10.1090/s0002-9939-1954-0061573-6
+open: true
+note: Proves that the conditions of Weyl on the products are the only ones for the eigenvalues of a matrix with given singular values.

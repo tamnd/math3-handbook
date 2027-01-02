@@ -1,0 +1,4 @@
+# The labels of figs/G25/g25-fnpl-small.py in Vietnamese.
+'the secant 12': 'cát tuyến 12'
+alt:
+  g25-fnpl-small: "Hai hình. Bên trái: một đường thẳng nằm ngang có năm điểm, là các điểm 1 và 2 của H và ba cặp ghép 12 34 56, 12 35 46 và 12 36 45. Bên phải: hai đường thẳng xuất phát từ điểm 12 34 56. Đường thẳng phía trên có các cặp ghép 13 25 46, 14 26 35, 15 24 36 và 16 23 45, và đường thẳng phía dưới có 13 26 45, 14 25 36, 15 23 46 và 16 24 35."

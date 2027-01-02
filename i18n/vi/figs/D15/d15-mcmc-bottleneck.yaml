@@ -1,0 +1,5 @@
+# The labels of figs/D15/d15-mcmc-bottleneck.py in Vietnamese.
+'nonempty subsets of L': 'các tập con khác rỗng của L'
+'nonempty subsets of R': 'các tập con khác rỗng của R'
+alt:
+  d15-mcmc-bottleneck: "Một đồ thị có 15 điểm. Tập rỗng ở giữa. Bên trái nó là các tập con của L = {1, 2, 3}: ba tập có cỡ 1 trên một cột, ba tập có cỡ 2 trên một cột xa hơn về bên trái, và {1, 2, 3} ở ngoài cùng bên trái. Bên phải cho thấy các tập con của R = {4, 5, 6} theo cùng cách. Các đoạn thẳng nối hai tập khác nhau một đỉnh. Tập rỗng chỉ có các đoạn thẳng tới sáu tập có cỡ 1, nên mọi đường đi từ nửa bên trái sang nửa bên phải đều đi qua nó. Dòng chữ dưới hai nửa ghi các tập con khác rỗng của L và các tập con khác rỗng của R."

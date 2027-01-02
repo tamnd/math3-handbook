@@ -1,0 +1,5 @@
+# The labels of figs/A18/a18-skpl-opening.py in Vietnamese.
+'the twist': 'phần xoắn'
+'no $x$': 'không có $x$'
+alt:
+  a18-skpl-opening: "Ba ô xếp thành một hàng: x r, rồi một dấu bằng, sigma của r nhân x, một dấu cộng, và delta của r. Dưới ô thứ hai có dòng chữ phần xoắn, dưới ô thứ ba có dòng chữ không có x. Ở dưới là một bảng nhỏ: với D, phần xoắn là r và số hạng hiệu chỉnh là r phẩy; với H, phần xoắn là r của q s và số hạng hiệu chỉnh là 0."

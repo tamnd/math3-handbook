@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A2-advanced-linear-algebra/04-invariant-subspaces/notes.md
-source_hash: "27eed5bc"
+source_hash: "ade216d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hermann Grassmann xây dựng các đại lượng nhiều chiều từ những 
 
 Issai Schur chứng minh vào năm 1909 rằng mọi ma trận vuông phức đều đồng dạng với một ma trận tam giác qua một ma trận unita [@schur1909]. Chứng minh của ông chính là phép hạ bậc của @sec:inv-triangularization: một vectơ riêng trước, rồi cùng bước đó trên phần còn lại. Schur dùng dạng tam giác để so sánh tổng các bình phương $|\lambda_j|^2$ của các trị riêng với tổng các bình phương của các phần tử. Paul Halmos viết lý thuyết của chương này bằng ngôn ngữ toán tử, không dùng ma trận, với các phép chiếu và các không gian con bất biến [@halmos1958].
 
-Trên một không gian vô hạn chiều, một toán tử không nhất thiết có không gian con bất biến nào khác ngoài $\{0\}$ và toàn bộ không gian, ngay cả khi ta chỉ đòi hỏi các không gian con đóng. Per Enflo đã xây dựng một toán tử như vậy trên một không gian Banach; công trình được hoàn thành trong thập niên 1970 và được in năm 1987 [@enflo1987]. Câu hỏi liệu mỗi toán tử bị chặn trên một không gian Hilbert tách được có một không gian con bất biến đóng khác hai không gian này hay không là bài toán không gian con bất biến. Nó vẫn còn mở.
+Trên một không gian vô hạn chiều, một toán tử không nhất thiết có không gian con bất biến nào khác ngoài $\{0\}$ và toàn bộ không gian, ngay cả khi ta chỉ đòi hỏi các không gian con đóng. Per Enflo đã xây dựng một toán tử như vậy trên một không gian Banach; công trình được hoàn thành trong thập niên 1970 và được in năm 1987 [@enflo1987]. Câu hỏi liệu mỗi toán tử bị chặn trên một không gian Hilbert phức tách được, vô hạn chiều có một không gian con bất biến đóng khác hai không gian này hay không là bài toán không gian con bất biến. Bài toán này còn mở cho đến năm 2026. Một bản thảo của năm đó xây dựng một toán tử bị chặn trên không gian $\ell^2$ các dãy số phức có tổng bình phương môđun hữu hạn mà các không gian con bất biến đóng duy nhất là $\{0\}$ và $\ell^2$, nên câu trả lời là không. Bản thảo có kèm một chứng minh hình thức trong Lean [@claude2026isp]. Terence Tao giải thích làm thế nào có thể đi đến cách xây dựng này [@tao2026isp]. Cả hai văn bản đều chưa được bình duyệt khi chương này được viết.
 
 ## Đi tiếp từ đây
 

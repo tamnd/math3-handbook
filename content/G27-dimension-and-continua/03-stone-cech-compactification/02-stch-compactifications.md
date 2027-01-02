@@ -40,7 +40,7 @@ For $X = (0, 1)$ the four compactifications of Section 3.1 form a chain (@fig:st
 The order of four compactifications of $(0, 1)$. Each arrow is a continuous map onto the next space that is the identity on $(0, 1)$. The map from $S$ to $[0, 1]$ is the first coordinate, and the map from $[0, 1]$ to $S^1$ glues the two ends.
 :::
 
-## C*-embedded subsets
+## C\*-embedded subsets
 
 ::: definition def:stch-c-embedded (C*-embedded and C-embedded sets) {lean="none: not yet tied to Mathlib; the tie waits for Math3/G27/Ch03StoneCech.lean"}
 Let $A$ be a subspace of a space $X$. The set $A$ is **C*-embedded** in $X$ when each bounded continuous $f \colon A \to \mathbb{R}$ is the restriction of a continuous $g \colon X \to \mathbb{R}$. It is C-embedded when this holds for all continuous $f \colon A \to \mathbb{R}$.

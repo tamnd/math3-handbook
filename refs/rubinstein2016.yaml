@@ -1,0 +1,12 @@
+key: rubinstein2016
+type: inproceedings
+authors: [Aviad Rubinstein]
+title: Settling the complexity of computing approximate two-player Nash equilibria
+booktitle: 2016 IEEE 57th Annual Symposium on Foundations of Computer Science (FOCS)
+publisher: IEEE
+pages: 258-265
+year: 2016
+doi: 10.1109/FOCS.2016.35
+arxiv: "1606.04550"
+open: true
+note: Known to us from its abstract on arXiv. The abstract says that, under the exponential time hypothesis for PPAD, there is a constant epsilon > 0 such that finding an epsilon-approximate Nash equilibrium of an n x n bimatrix game needs time n^(log^(1-o(1)) n), which matches the algorithm of Lipton, Markakis and Mehta.

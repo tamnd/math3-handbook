@@ -8,5 +8,5 @@ number: 11
 year: 1951
 pages: 760-766
 doi: 10.1073/pnas.37.11.760
-open: false
-note: Proves that the sum of the k largest singular values is a maximum over pairs of orthonormal lists, so that it is a norm, the Ky Fan norm.
+open: true
+note: Theorem 1 gives the sum of the k largest singular values as a maximum over pairs of orthonormal lists. Theorem 4 is the dominance theorem for symmetric gauge functions, and Theorem 5 the triangle inequality.

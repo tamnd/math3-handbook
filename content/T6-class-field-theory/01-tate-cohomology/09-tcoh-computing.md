@@ -67,7 +67,7 @@ The column $q = -2$ is $G^{\mathrm{ab}}$ (@prop:grco-h1-homology). The row of $(
 
 ## Herbrand quotients
 
-The function `Herbrand` divides the orders of $\widehat{H}^0$ and $\widehat{H}^1$. The tests confirm the values of @ex:tcoh-herbrand-first, @ex:tcoh-units-gaussian and @ex:tcoh-units-sqrt2. They also find $h = 2$ for $\mathbb{Z}[G/C_2]$ with $G = C_4$, and $h = 1/2$ for $\mathbb{Z}[\sqrt 3]^\times$. For $0 \to \mathbb{Z} \to \mathbb{Z}[C_2] \to \mathbb{Z}^- \to 0$ they find the orders $2, 1, 1$ in degree $0$ and $1, 1, 2$ in degree $1$, as in @fig:tcoh-hexagon.
+The function `Herbrand` divides the order of $\widehat{H}^0$ by the order of $\widehat{H}^1$. The tests confirm the values of @ex:tcoh-herbrand-first, @ex:tcoh-units-gaussian and @ex:tcoh-units-sqrt2. They also find $h = 2$ for $\mathbb{Z}[G/C_2]$ with $G = C_4$, and $h = 1/2$ for $\mathbb{Z}[\sqrt 3]^\times$. For $0 \to \mathbb{Z} \to \mathbb{Z}[C_2] \to \mathbb{Z}^- \to 0$ they find the orders $2, 1, 1$ in degree $0$ and $1, 1, 2$ in degree $1$, as in @fig:tcoh-hexagon.
 
 ## The transfer
 

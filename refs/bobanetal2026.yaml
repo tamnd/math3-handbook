@@ -1,0 +1,8 @@
+key: bobanetal2026
+type: preprint
+authors: [Mathews Boban, Xiaoyu Chen, Weiming Feng, Heng Guo, Jingcheng Liu, Kuikui Liu, Xiongxin Yang, Xinyuan Zhang]
+title: Optimal mixing of Glauber dynamics for multi-spin systems near the tree uniqueness threshold
+year: 2026
+arxiv: "2612.26738"
+open: true
+note: First version of 16 December 2026. Claims O(n log n) mixing of Glauber dynamics for the q-colourings of a graph of maximum degree Δ when q is at least (1 + δ)Δ and Δ is large enough for δ, and reports that sampling is NP-hard on bipartite graphs with Δ > q ≥ 3. The arXiv page named no journal on 31 December 2026. Not refereed.

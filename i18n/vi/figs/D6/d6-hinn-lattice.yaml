@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-hinn-lattice.py in Vietnamese.
+alt:
+  d6-hinn-lattice: "Một lưới vuông các chấm, đó là dàn Lambda^2, với vectơ h_2 chỉ sang phải và e_2 chỉ lên trên, cả hai đều có độ dài 1. Một đường tròn nét đứt bán kính 1 đi qua bốn chấm h_2, e_2, -h_2 và -e_2, đó là các vectơ duy nhất có chuẩn 1. Các mũi tên khác cho thấy m_11 = e_2, m_2 = p_2 = h_2 - e_2 chỉ xuống dưới và sang phải, và p_11 = h_2 + e_2 chỉ lên trên và sang phải; hai vectơ sau cùng có chuẩn 2."

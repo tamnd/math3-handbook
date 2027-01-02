@@ -8,11 +8,11 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Năm 1971 Bernstein, Gelfand và Gelfand nghiên cứu các môđun của một đại số Lie nửa đơn được sinh bởi một vectơ trọng cao nhất [@bernstein1971]. Năm 1976 họ định nghĩa phạm trù các môđun mà nay được gọi là $\mathcal{O}$ [@bernstein1976]. Năm 1974 Kac liên hệ các đại số afin với các đẳng thức Macdonald và hàm $\eta$ Dedekind [@kac1974]; Chương 7 và Chương 8 quay lại vấn đề này. Năm 1984 Kac và Peterson tìm ra một dạng Hermite phản biến trên $\mathfrak{g}(A)$, với $A$ đối xứng hóa được, xác định dương trên mọi không gian nghiệm. Từ đó họ suy ra một dạng như vậy trên mỗi môđun khả tích $L(\Lambda)$ [@kacpeterson1984b]. @sec:ihwm-unitary đi theo đúng hai bước đó. Trong một bài báo khác năm 1984, họ liên hệ các đặc trưng của các môđun trọng cao nhất khả tích của các đại số afin với các hàm theta và các dạng môđula [@kacpeterson1984].
+Năm 1971 Bernstein, Gelfand và Gelfand nghiên cứu các môđun của một đại số Lie nửa đơn được sinh bởi một vectơ trọng cao nhất [@bernstein1971]. Năm 1976 họ định nghĩa phạm trù các môđun mà nay được gọi là $\mathcal{O}$ [@bernstein1976]. Năm 1974 Kac liên hệ các đại số afin với các đồng nhất thức Macdonald và hàm $\eta$ Dedekind [@kac1974]; Chương 7 và Chương 8 quay lại vấn đề này. Năm 1984 Kac và Peterson tìm ra một dạng Hermite phản biến trên $\mathfrak{g}(A)$, với $A$ đối xứng hóa được, xác định dương trên mọi không gian nghiệm. Từ đó họ suy ra một dạng như vậy trên mỗi môđun khả tích $L(\Lambda)$ [@kacpeterson1984b]. @sec:ihwm-unitary đi theo đúng hai bước đó. Trong một bài báo khác năm 1984, họ liên hệ các đặc trưng của các môđun trọng cao nhất khả tích của các đại số afin với các hàm theta và các dạng môđula [@kacpeterson1984].
 
 ## Đi tiếp từ đây
 
-Chương 7 chứng minh công thức đặc trưng của $L(\Lambda)$ với $\Lambda \in P_+$. Chương 8 rút ra từ nó các đẳng thức Macdonald và Jacobi. Chương 9 dựng đại số Virasoro trên các môđun $L(\Lambda)$ có mức dương. Chương 10 biến các đặc trưng của chúng thành các hàm. Chương 11 dựng $L(\Lambda_0)$ bằng các toán tử đỉnh.
+Chương 7 chứng minh công thức đặc trưng của $L(\Lambda)$ với $\Lambda \in P_+$. Chương 8 rút ra từ nó các đồng nhất thức Macdonald và Jacobi. Chương 9 dựng đại số Virasoro trên các môđun $L(\Lambda)$ có mức dương. Chương 10 biến các đặc trưng của chúng thành các hàm. Chương 11 dựng $L(\Lambda_0)$ bằng các toán tử đỉnh.
 
 Trong Mathlib [@mathlib2026], `IsSl2Triple h e f` nói rằng $h$, $e$, $f$ thỏa mãn các hệ thức của $\mathfrak{sl}_2$, và `IsSl2Triple.HasPrimitiveVectorWith` mô tả một vectơ bị $e$ triệt tiêu (@exr:ihwm-lean-primitive). Mathlib không có môđun Verma và không có phạm trù $\mathcal{O}$.
 

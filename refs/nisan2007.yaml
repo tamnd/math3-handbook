@@ -1,0 +1,10 @@
+key: nisan2007
+type: book
+authors: [Noam Nisan, Tim Roughgarden, Éva Tardos, Vijay V. Vazirani]
+title: Algorithmic Game Theory
+publisher: Cambridge University Press
+address: Cambridge
+year: 2007
+doi: 10.1017/CBO9780511800481
+open: false
+note: The four names are the editors. Known to us from the abstract of the publisher in the Crossref record, which says that more than 40 researchers wrote its chapters, from basic chapters on algorithmic methods for equilibria, mechanism design and combinatorial auctions to applications.
