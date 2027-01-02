@@ -7,14 +7,14 @@ This section computes Euler numbers and cohomology groups in examples. Over a su
 ## Isolated zeros
 
 Let $M$ be a closed oriented smooth manifold of dimension $n \geq 2$, and let $E$ be an oriented bundle of rank $n$ over $M$. Let $s$ be a continuous section of $E$, and let $z$ be an isolated zero of $s$. Take a positive chart $\phi$ at $z$ and an oriented trivialization $h$ of $E$ near $z$, and let $F(x) = \mathrm{pr}_2 \, h(s(\phi^{-1}(x)))$. Let $B$ be a closed ball with the centre $\phi(z)$ in which $F$ has no other zero. The *index* of $s$ at $z$ is
-$$ \operatorname{ind}_z(s) = \deg \Bigl( \frac{F}{|F|} \colon \partial B \to S^{n-1} \Bigr) , $$ {#eq:thsm-index}
+$$ \operatorname{ind}_z(s) = \deg \Bigl( \frac{F}{|F|} \colon \partial B \to S^{n-1} \Bigr) , $$ {#eq:obst-index}
 with $\partial B$ oriented as the boundary of $B$. For $E = TM$, with the coordinate frame of $\phi$ as $h$, this is the index of @def:oint-index.
 
 The number does not depend on the radius of $B$, by the homotopy that shrinks the radius. It does not depend on $h$ either. Another oriented trivialization gives $F'(x) = g(x) F(x)$, where $g$ takes values in the group $\mathrm{GL}_n^+(\mathbb{R})$ of the matrices with positive determinant. On $\partial B$ the maps $g(\phi(z) + t(x - \phi(z))) F(x)$ for $t \in I$ join $g(\phi(z)) F$ to $F'$, and they have no zeros. By part 2 of @lem:clsp-groups a path in $\mathrm{GL}_n^+(\mathbb{R})$ joins $g(\phi(z))$ to $I$, so it joins $g(\phi(z)) F$ to $F$. Homotopic maps $\partial B \to S^{n-1}$ have the same degree, by part 2 of @thm:oint-hopf-degree.
 
-::: proposition prop:thsm-index (Isolated zeros) {lean="none: Mathlib has no singular cohomology and no degree of maps between spheres"}
+::: proposition prop:obst-index (Isolated zeros) {lean="none: Mathlib has no singular cohomology and no degree of maps between spheres"}
 Let $M$ be a closed oriented smooth manifold of dimension $n \geq 2$, and let $E$ be an oriented bundle of rank $n$ over $M$. Let $s$ be a continuous section of $E$ with finitely many zeros. Then
-$$ \langle e(E), [M] \rangle = \sum_{s(z) = 0} \operatorname{ind}_z(s) . $$ {#eq:thsm-index-sum}
+$$ \langle e(E), [M] \rangle = \sum_{s(z) = 0} \operatorname{ind}_z(s) . $$ {#eq:obst-index-sum}
 :::
 
 ::: proof
@@ -28,7 +28,7 @@ So for $u \in I$ the sections $(1 - u) s + u t$ have no zero on $K$.
 
 *A transverse section.* Let $T_i$ be the map of $t$ on $B_i$ in the trivialization at $z_i$. It has no zero on the compact set $B_i \setminus V_i$, so $|T_i| \geq c_i$ there for a number $c_i > 0$. By @cor:msrd-dense there is a regular value $y_i$ of $T_i$ on the interior of $B_i$ with $|y_i| < c_i$. Let $s'$ be the section with the map $T_i - \rho_i y_i$ on $B_i$ for each $i$, and equal to $t$ outside these balls. It is smooth, since $\rho_i = 0$ near $\partial B_i$. On $B_i \setminus V_i$ we have $|T_i - \rho_i y_i| \geq c_i - |y_i| > 0$, and $t$ has no zero on $K$. So the zeros of $s'$ lie in the sets $\phi_i^{-1}(V_i)$. There they are the points with $T_i = y_i$, and the derivative of $s'$ is $d T_i$, which is invertible there. So $s'$ is transverse to the zero section. Its zeros are isolated points of the compact set $M$, so they are finitely many.
 
-*The count.* The chart and the trivialization at $z_i$ preserve the orientations. So the sign of a zero $p$ of $s'$ in @eq:thsm-zeros is the sign of $\det d(T_i)_{p}$. Apply @lem:oint-direction to the map $T_i - \rho_i y_i$ on $W = B_i$. Its part 2 gives these signs, and its part 1 shows that their sum is the degree of $(T_i - \rho_i y_i) / |T_i - \rho_i y_i|$ on $\partial B_i$. There $\rho_i = 0$, and the maps $(1 - u) F_i + u T_i$ join $F_i$ to $T_i$ without zeros, since $\partial B_i$ lies in $K$. By part 2 of @thm:oint-hopf-degree this degree is $\operatorname{ind}_{z_i}(s)$. So part 4 of @thm:thsm-zeros gives @eq:thsm-index-sum.
+*The count.* The chart and the trivialization at $z_i$ preserve the orientations. So the sign of a zero $p$ of $s'$ in @eq:thsm-zeros is the sign of $\det d(T_i)_{p}$. Apply @lem:oint-direction to the map $T_i - \rho_i y_i$ on $W = B_i$. Its part 2 gives these signs, and its part 1 shows that their sum is the degree of $(T_i - \rho_i y_i) / |T_i - \rho_i y_i|$ on $\partial B_i$. There $\rho_i = 0$, and the maps $(1 - u) F_i + u T_i$ join $F_i$ to $T_i$ without zeros, since $\partial B_i$ lies in $K$. By part 2 of @thm:oint-hopf-degree this degree is $\operatorname{ind}_{z_i}(s)$. So part 4 of @thm:thsm-zeros gives @eq:obst-index-sum.
 :::
 
 The proof works with each choice of charts and trivializations at the zeros. Change the choice at one zero $z$ only. Both sums are $\langle e(E), [M] \rangle$, so the index at $z$ does not depend on the chart either. If $s$ is smooth and transverse to the zero section, part 2 of @lem:oint-direction gives $\operatorname{ind}_z(s) = \operatorname{sign} \det ds_z$, and the proposition is part 4 of @thm:thsm-zeros.
@@ -40,12 +40,12 @@ $$ z(x) = \frac{x_1 + i x_2}{1 + x_3} \ \text{ on } S^2 \setminus \{ -\mathbf{e}
 On the overlap $z w = (x_1^2 + x_2^2)/(1 - x_3^2) = 1$. At $\mathbf{e}_3$ the chart $z$ maps the basis $\mathbf{e}_1, \mathbf{e}_2$ to $\tfrac12, \tfrac{i}{2}$, a positive basis of $\mathbb{C}$, and the outward normal $\mathbf{e}_3$ followed by $\mathbf{e}_1, \mathbf{e}_2$ is a positive basis of $\mathbb{R}^3$. So $z$ is positive at $\mathbf{e}_3$, and on its connected domain. At $-\mathbf{e}_3$ the basis $\mathbf{e}_1, \mathbf{e}_2$ is negative, and $w$ maps it to $\tfrac12, -\tfrac{i}{2}$, which is a negative basis of $\mathbb{C}$. So $w$ is also positive.
 
 Let $p(z) = a_0 + a_1 z + a_2 z^2$ with complex coefficients, not all $0$. Let $V$ be the field that is $p(z)$ in the chart $z$. The derivative of $w = 1/z$ is the multiplication by $-1/z^2 = -w^2$. So in the chart $w$ the field is
-$$ q(w) = -w^2 \, p(1/w) = -a_0 w^2 - a_1 w - a_2 . $$ {#eq:thsm-riemann}
+$$ q(w) = -w^2 \, p(1/w) = -a_0 w^2 - a_1 w - a_2 . $$ {#eq:obst-riemann}
 This is a polynomial in $w$, so $V$ is a smooth field on $S^2$. Its zeros are the roots of $p$, and also the point $w = 0$ if $a_2 = 0$.
 
 Let $z_0$ be a root of multiplicity $m$, so that $p(z) = (z - z_0)^m p_1(z)$ with $p_1(z_0) \neq 0$. Take a circle about $z_0$ so small that $p_1$ has no zero in its disc. On the circle the maps $(z - z_0)^m p_1(z_0 + u(z - z_0))$ for $u \in I$ join $p$ to $c (z - z_0)^m$, with $c = p_1(z_0)$. A path from $c$ to $1$ in $\mathbb{C} \setminus 0$ joins this to $(z - z_0)^m$, and $z \mapsto z^m$ has degree $m$, as in the proof of part 3 of @lem:clsp-groups. So the index at $z_0$ is $m$. The same holds for $q$ at $w = 0$.
 
-The roots of $p$ have the multiplicities $\deg p$ in all. The root $w = 0$ of $q$ has the multiplicity $2 - \deg p$. So the indices add up to $2$, in agreement with $\chi(S^2) = 2$ and @thm:oint-poincare-hopf. As both charts are positive, @prop:thsm-index gives $\langle e(TS^2), [S^2] \rangle = 2$ again. Three cases show the pattern.
+The roots of $p$ have the multiplicities $\deg p$ in all. The root $w = 0$ of $q$ has the multiplicity $2 - \deg p$. So the indices add up to $2$, in agreement with $\chi(S^2) = 2$ and @thm:oint-poincare-hopf. As both charts are positive, @prop:obst-index gives $\langle e(TS^2), [S^2] \rangle = 2$ again. Three cases show the pattern.
 
 1. $p = z^2 - 1$ has two zeros $\pm 1$ of index $1$, and no zero at $w = 0$.
 2. $p = z$ has a zero of index $1$ at $z = 0$, and $q = -w$ has a zero of index $1$ at $w = 0$.
@@ -57,37 +57,37 @@ For $p = z^2 - \varepsilon$ with small $\varepsilon > 0$ the two zeros $\pm \sqr
 
 *Clutching.* Let $m \in \mathbb{Z}$, and let $f \colon S^1 \to SO(2)$ send $x = (\cos \theta, \sin \theta, 0)$ to the rotation by the angle $m \theta$. As in Section 1.6, the bundle $E_f$ over $S^2$ has the trivializations $h_\pm$ over the halves $D_\pm$, with $(x, v)_- \sim (x, f(x) v)_+$ on the equator. We orient $E_f$ by the frames $h_\pm$, as in part 2 of @thm:clsp-clutching. We identify $\mathbb{R}^2$ with $\mathbb{C}$, so that $f(x) v = \zeta^m v$ with $\zeta = x_1 + i x_2$.
 
-The section $s$ that is $(x, 1)_-$ on $D_-$ equals $(x, \zeta^m)_+$ on the equator. Over $D_+$ we extend it by $(x, \zeta^m)_+$ if $m \geq 0$, and by $(x, \bar{\zeta}^{|m|})_+$ if $m < 0$. The map $x \mapsto \zeta$ is a chart of the open upper half, and it is positive, as the chart $z$ at $\mathbf{e}_3$ above. For $m \neq 0$ the only zero of $s$ is $\mathbf{e}_3$. Its map is $\zeta^m$ or $\bar{\zeta}^{|m|}$, and in both cases its degree on a circle is $m$: the value $1$ has $|m|$ preimages, all with the sign of $m$. So @prop:thsm-index gives
-$$ \langle e(E_f), [S^2] \rangle = m . $$ {#eq:thsm-clutching}
+The section $s$ that is $(x, 1)_-$ on $D_-$ equals $(x, \zeta^m)_+$ on the equator. Over $D_+$ we extend it by $(x, \zeta^m)_+$ if $m \geq 0$, and by $(x, \bar{\zeta}^{|m|})_+$ if $m < 0$. The map $x \mapsto \zeta$ is a chart of the open upper half, and it is positive, as the chart $z$ at $\mathbf{e}_3$ above. For $m \neq 0$ the only zero of $s$ is $\mathbf{e}_3$. Its map is $\zeta^m$ or $\bar{\zeta}^{|m|}$, and in both cases its degree on a circle is $m$: the value $1$ has $|m|$ preimages, all with the sign of $m$. So @prop:obst-index gives
+$$ \langle e(E_f), [S^2] \rangle = m . $$ {#eq:obst-clutching}
 For $m = 0$ the section has no zero, and the number is $0$.
 
-By part 2 of @prop:clsp-over-s2 each oriented plane bundle over $S^2$ is isomorphic to one of the bundles $E_f$, and $m$ is the degree of $f$. So the integer of that proposition is the Euler number $\langle e(E), [S^2] \rangle$. By @thm:thsm-obstruction the bundle has a section without zeros exactly if $m = 0$. G9 finds the same number for its Euler number in @ex:oint-clutching. For $TS^2$ the number is $2$, by part 4 of @prop:clsp-over-s2 and by @thm:thsm-tangent.
+By part 2 of @prop:clsp-over-s2 each oriented plane bundle over $S^2$ is isomorphic to one of the bundles $E_f$, and $m$ is the degree of $f$. So the integer of that proposition is the Euler number $\langle e(E), [S^2] \rangle$. By @thm:obst-sections the bundle has a section without zeros exactly if $m = 0$. G9 finds the same number for its Euler number in @ex:oint-clutching. For $TS^2$ the number is $2$, by part 4 of @prop:clsp-over-s2 and by @thm:thsm-tangent.
 
 *Pullbacks.* Let $\Sigma$ be a closed connected oriented surface, and let $g \colon \Sigma \to S^2$ be a map of degree $d$. By part 1 of @prop:thsm-euler and part 2 of @lem:oint-degree-homology,
-$$ \langle e(g^* E), [\Sigma] \rangle = \langle e(E), g_* [\Sigma] \rangle = d \, \langle e(E), [S^2] \rangle . $$ {#eq:thsm-pullback-number}
+$$ \langle e(g^* E), [\Sigma] \rangle = \langle e(E), g_* [\Sigma] \rangle = d \, \langle e(E), [S^2] \rangle . $$ {#eq:obst-pullback-number}
 By part 3 of @thm:oint-hopf-degree there are maps of each degree $d$. With $m = 1$ above, the bundle $g^* E_f$ has the Euler number $d$. So each integer is the Euler number of an oriented plane bundle over $\Sigma$. The tangent bundle of the surface $M_g$ of genus $g$ has the Euler number $\chi(M_g) = 2 - 2g$, by @thm:thsm-tangent and @prop:cell-surfaces.
 
 ## Sphere bundles
 
 Let $E$ be an oriented bundle of rank $k \geq 1$ over a base $B$, with a metric. In the Gysin sequence @eq:thsm-gysin, let $C^i$ be the cokernel of $\cup e(E) \colon H^{i-k}(B) \to H^i(B)$, and let $K^i$ be the kernel of $\cup e(E) \colon H^{i-k+1}(B) \to H^{i+1}(B)$. The image of $p^*$ in $H^i(S(E))$ is $C^i$, and the image of $p_!$ is $K^i$. So we get the short exact sequence
-$$ 0 \to C^i \xrightarrow{\ p^*\ } H^{i}(S(E)) \xrightarrow{\ p_!\ } K^i \to 0 . $$ {#eq:thsm-sphere-split}
+$$ 0 \to C^i \xrightarrow{\ p^*\ } H^{i}(S(E)) \xrightarrow{\ p_!\ } K^i \to 0 . $$ {#eq:obst-sphere-split}
 Let each group $H^j(B)$ be free abelian of finite rank. Then $K^i$ is a subgroup of a free abelian group of finite rank, so it is free. Choose preimages of a basis. They define a homomorphism back into $H^i(S(E))$, so the sequence splits. Thus $H^i(S(E)) \cong C^i \oplus K^i$. The map $p^*$ is a homomorphism of rings, so the products of classes from $B$ are computed in $H^*(B)$.
 
 *Circle bundles over the projective plane.* Let $k \in \mathbb{Z}$. First we show that there is an oriented plane bundle over $\mathbb{C}P^2$ with the Euler class $k h$. For $l \geq 1$ the map $g_l [z_0 : z_1 : z_2] = [z_0^l : z_1^l : z_2^l]$ is continuous, and it maps $\mathbb{C}P^1 = \{ z_2 = 0 \}$ to itself. In the chart $u = z_1 / z_0$ it is $u \mapsto u^l$. The value $1$ has $l$ preimages, and there the derivative $l u^{l-1}$ is a nonzero complex number, so its determinant is positive. So $g_l$ has degree $l$ on $\mathbb{C}P^1$, and $\langle g_l^* h, [\mathbb{C}P^1] \rangle = l$ by part 2 of @lem:oint-degree-homology. Since $H^2(\mathbb{C}P^2) \to H^2(\mathbb{C}P^1)$ is an isomorphism by @thm:cup-projective, $g_l^* h = l h$.
 
 By Section 3.6, $e(\gamma) = -h$, and $e(\gamma^*) = h$. So for $k \geq 1$ the bundle $g_k^* \gamma^*$ has the Euler class $k h$, by part 1 of @prop:thsm-euler. For $k \leq -1$ the bundle $g_{|k|}^* \gamma$ has the class $k h$, and for $k = 0$ the trivial bundle has the class $0$.
 
-Let $E$ be such a bundle, with $k \neq 0$, and let $S = S(E)$. The groups of $\mathbb{C}P^2$ are $\mathbb{Z}$ in the degrees $0, 2, 4$, with the bases $1, h, h^2$, and $0$ in the other degrees. The map $\cup e$ is the multiplication by $k$ from $H^0$ to $H^2$ and from $H^2$ to $H^4$. So @eq:thsm-sphere-split gives
+Let $E$ be such a bundle, with $k \neq 0$, and let $S = S(E)$. The groups of $\mathbb{C}P^2$ are $\mathbb{Z}$ in the degrees $0, 2, 4$, with the bases $1, h, h^2$, and $0$ in the other degrees. The map $\cup e$ is the multiplication by $k$ from $H^0$ to $H^2$ and from $H^2$ to $H^4$. So @eq:obst-sphere-split gives
 $$ H^*(S) = \bigl( \mathbb{Z}, \ 0, \ \mathbb{Z}/k, \ 0, \ \mathbb{Z}/k, \ \mathbb{Z} \bigr) \quad \text{in the degrees } 0 \text{ to } 5 . $$
 The class $x = p^* h$ generates $H^2(S)$, and $x^2 = p^*(h^2)$ generates $H^4(S)$. So $k x = 0$ and $x^3 = 0$. For $k = \pm 1$ the space $S$ has the cohomology of $S^5$, and for $\gamma$ it is the sphere $S^5$, by Section 3.5. For $k = 0$ each group is $\mathbb{Z}$, as for $\mathbb{C}P^2 \times S^1$. So the cohomology of $S$ determines $|k|$.
 
-*Unit tangent bundles of surfaces.* Let $g \geq 0$, and let $S = S(TM_g)$. By @prop:cell-surfaces and @thm:coh-uct, $H^*(M_g) = (\mathbb{Z}, \mathbb{Z}^{2g}, \mathbb{Z})$, and $H^2(M_g)$ has the generator $\sigma$ with $\langle \sigma, [M_g] \rangle = 1$. So $e(TM_g) = (2 - 2g) \sigma$, and $\cup e$ is the multiplication by $2 - 2g$ from $H^0$ to $H^2$. It is $0$ on $H^1$ and on $H^2$, since $H^3(M_g) = H^4(M_g) = 0$. For $g \neq 1$, @eq:thsm-sphere-split gives
+*Unit tangent bundles of surfaces.* Let $g \geq 0$, and let $S = S(TM_g)$. By @prop:cell-surfaces and @thm:coh-uct, $H^*(M_g) = (\mathbb{Z}, \mathbb{Z}^{2g}, \mathbb{Z})$, and $H^2(M_g)$ has the generator $\sigma$ with $\langle \sigma, [M_g] \rangle = 1$. So $e(TM_g) = (2 - 2g) \sigma$, and $\cup e$ is the multiplication by $2 - 2g$ from $H^0$ to $H^2$. It is $0$ on $H^1$ and on $H^2$, since $H^3(M_g) = H^4(M_g) = 0$. For $g \neq 1$, @eq:obst-sphere-split gives
 $$ H^*(S) = \bigl( \mathbb{Z}, \ \mathbb{Z}^{2g}, \ \mathbb{Z}^{2g} \oplus \mathbb{Z}/(2g - 2), \ \mathbb{Z} \bigr) \quad \text{in the degrees } 0 \text{ to } 3 . $$
 In degree $2$ the cokernel is $\mathbb{Z}/(2g - 2)$, and the kernel is all of $H^1(M_g)$. For $g = 0$ we get $(\mathbb{Z}, 0, \mathbb{Z}/2, \mathbb{Z})$, the groups of $\mathbb{R}P^3$ by @prop:coh-rpn, as in Section 3.5. For $g = 1$ the Euler class is $0$, and the groups are $(\mathbb{Z}, \mathbb{Z}^3, \mathbb{Z}^3, \mathbb{Z})$. Indeed $TM_1$ is trivial, since the torus $M_1 = S^1 \times S^1$ has the two tangent fields $\partial_{\theta_1}$ and $\partial_{\theta_2}$, which are independent at each point. So $S \cong M_1 \times S^1$ is the torus of dimension $3$.
 
 ## A program
 
-The program computes @eq:thsm-sphere-split from the ranks of the groups $H^j(B)$ and the integer matrices of $\cup e$. A cokernel needs the Smith normal form. Row and column operations over $\mathbb{Z}$ bring a matrix to a diagonal $d_1, \dots, d_r$ with $d_1 \mid d_2 \mid \cdots \mid d_r$. The cokernel of a map $\mathbb{Z}^n \to \mathbb{Z}^m$ is then $\mathbb{Z}^{m - r} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_r$, and the kernel is free of rank $n - r$.
+The program computes @eq:obst-sphere-split from the ranks of the groups $H^j(B)$ and the integer matrices of $\cup e$. A cokernel needs the Smith normal form. Row and column operations over $\mathbb{Z}$ bring a matrix to a diagonal $d_1, \dots, d_r$ with $d_1 \mid d_2 \mid \cdots \mid d_r$. The cokernel of a map $\mathbb{Z}^n \to \mathbb{Z}^m$ is then $\mathbb{Z}^{m - r} \oplus \mathbb{Z}/d_1 \oplus \cdots \oplus \mathbb{Z}/d_r$, and the kernel is free of rank $n - r$.
 
 ```go file=examples/G11/gysin/gysin.go region=smith
 // Smith returns the nonzero diagonal entries d_1 | d_2 | ... | d_r of the
@@ -228,7 +228,7 @@ The command prints these groups.
 
 The tests also check the Smith normal form on $2000$ random square matrices. The product of the diagonal is $|\det|$, and each entry divides the next.
 
-The package also counts indices. The function below adds up the changes of the angle of a plane field along a circle. It gives the index @eq:thsm-index when the circle is small.
+The package also counts indices. The function below adds up the changes of the angle of a plane field along a circle. It gives the index @eq:obst-index when the circle is small.
 
 ```go file=examples/G11/gysin/gysin.go region=winding
 // Winding returns the degree of v/|v| on the circle of radius r about
@@ -250,9 +250,9 @@ func Winding(v Field, x0, y0, r float64, n int) int {
 
 The tests find the index $2$ for $z^2$, $-1$ for $\bar{z}$, and $2$ for $q(w) = -w^2$ at $w = 0$. For $p = z^2 - 1$ they find $1$ at each root, and $2$ on a circle of radius $3$ that encloses both roots, as part 1 of @lem:oint-direction says.
 
-::: check chk:thsm-computing
+::: check chk:obst-computing
 
 1. A section of an oriented plane bundle $E$ over $S^2$ has one zero, and its index is $-3$. Which bundle is $E$?
-2. Let $E$ be an oriented plane bundle over $\mathbb{C}P^2$ with $e(E) = 0$. Compute $H^*(S(E))$ by @eq:thsm-sphere-split.
+2. Let $E$ be an oriented plane bundle over $\mathbb{C}P^2$ with $e(E) = 0$. Compute $H^*(S(E))$ by @eq:obst-sphere-split.
 3. Where does the computation for $S(TM_g)$ use that the groups $H^j(M_g)$ are free?
 :::

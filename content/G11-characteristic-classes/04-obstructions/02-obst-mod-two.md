@@ -6,9 +6,9 @@ Each bundle has a Thom class with coefficients $\mathbb{Z}/2$, also without an o
 
 ## The top class
 
-::: proposition prop:thsm-top-class (The top Stiefel-Whitney class is the Euler class modulo 2) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
+::: proposition prop:obst-top-class (The top Stiefel-Whitney class is the Euler class modulo 2) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
 Let $E$ be a bundle of rank $k$ over a base $X$. Then
-$$ e_2(E) = w_k(E) \in H^k(X; \mathbb{Z}/2) . $$ {#eq:thsm-top-class}
+$$ e_2(E) = w_k(E) \in H^k(X; \mathbb{Z}/2) . $$ {#eq:obst-top-class}
 If $E$ is oriented, then $\rho \, e(E) = w_k(E)$.
 :::
 
@@ -32,15 +32,15 @@ The proof does not use the splitting principle in its full form. It needs only t
 
 The proposition has two kinds of consequences. First, $w_k(E)$ is an obstruction. If $w_k(E) \neq 0$, then $e_2(E) \neq 0$, and part 5 of @prop:thsm-euler for $e_2$ shows that $E$ has no section without zeros. Chapter 2 gets this fact from the splitting $E \cong E' \oplus \varepsilon^1$ and the Whitney formula. Here it comes from the Thom class. Second, for an oriented bundle the top class $w_k(E)$ is the shadow of an integral class. If $w_k(E) \neq 0$, then $e(E) \neq 0$.
 
-*A plane bundle with an Euler class of order 2.* Let $n \geq 2$, and let $E = \gamma^1_n \oplus \gamma^1_n$ over $\mathbb{R}P^n$. The Whitney formula gives $w(E) = (1 + \alpha)^2 = 1 + \alpha^2$. So $w_1(E) = 0$, and $E$ is orientable by @prop:swhc-orientable. Choose an orientation. Then $\rho \, e(E) = w_2(E) = \alpha^2 \neq 0$, so $e(E) \neq 0$. By @prop:coh-rpn the group $H^2(\mathbb{R}P^n; \mathbb{Z})$ is $\mathbb{Z}/2$, so $e(E)$ is its element of order $2$. The rank is even, so part 3 of @prop:thsm-euler does not force this order. It comes from the base. For odd rank, part 3 forces $2 e(E) = 0$, and @exr:thsm-odd-rank gives such a bundle with $e(E) \neq 0$.
+*A plane bundle with an Euler class of order 2.* Let $n \geq 2$, and let $E = \gamma^1_n \oplus \gamma^1_n$ over $\mathbb{R}P^n$. The Whitney formula gives $w(E) = (1 + \alpha)^2 = 1 + \alpha^2$. So $w_1(E) = 0$, and $E$ is orientable by @prop:swhc-orientable. Choose an orientation. Then $\rho \, e(E) = w_2(E) = \alpha^2 \neq 0$, so $e(E) \neq 0$. By @prop:coh-rpn the group $H^2(\mathbb{R}P^n; \mathbb{Z})$ is $\mathbb{Z}/2$, so $e(E)$ is its element of order $2$. The rank is even, so part 3 of @prop:thsm-euler does not force this order. It comes from the base. For odd rank, part 3 forces $2 e(E) = 0$, and @exr:obst-odd-rank gives such a bundle with $e(E) \neq 0$.
 
 ## Counting zeros modulo 2
 
 A closed manifold need not be orientable. It still has a fundamental class $[M] \in H_n(M; \mathbb{Z}/2)$, by part 2 of @thm:pdual-fundamental-class. This class belongs to the unique $\mathbb{Z}/2$ orientation of @prop:pdual-z2-orientable. So its image $[M]_x$ in $H_n(M, M \setminus x; \mathbb{Z}/2) \cong \mathbb{Z}/2$ is the nonzero element for each point $x$. The results of Section 3.6 have a form modulo $2$ that needs no orientations at all.
 
-::: lemma lem:thsm-mod-two-zeros (Zeros modulo 2) {lean="none: Mathlib has no singular cohomology and no transversality of sections"}
+::: lemma lem:obst-mod-two-zeros (Zeros modulo 2) {lean="none: Mathlib has no singular cohomology and no transversality of sections"}
 Let $M$ be a closed smooth manifold of dimension $n$, and let $E$ be a smooth bundle of rank $k$ over $M$. Let $s$ be a smooth section that is transverse to the zero section, let $Z = s^{-1}(0)$, and let $i \colon Z \to M$ be the inclusion. Then
-$$ e_2(E) \frown [M] = i_* [Z] \in H_{n-k}(M; \mathbb{Z}/2) . $$ {#eq:thsm-mod-two-zeros}
+$$ e_2(E) \frown [M] = i_* [Z] \in H_{n-k}(M; \mathbb{Z}/2) . $$ {#eq:obst-mod-two-zeros}
 If $k = n$, then $\langle e_2(E), [M] \rangle$ is the number of zeros of $s$, modulo $2$.
 :::
 
@@ -54,13 +54,13 @@ The proofs of parts 1 and 2 of @thm:thsm-zeros use no orientation. So transverse
 The reduction $\rho$ is a map of chain complexes, and it commutes with the cap product and with $q_*$. So @lem:thsm-local-cap gives $q_*(p_1^* \rho \, a_k \frown \rho \, g_n) = \rho \, g_{n-k}$. With these changes the two proofs give $e_2(E) = \tau_Z$ and $\tau_Z \frown [M] = i_*[Z]$. If $k = n$, then $Z$ is finite, and $[Z]$ is the sum of the classes of its points. By part 2 of @prop:pdual-cap-cup, $\langle e_2(E), [M] \rangle = \langle 1, i_*[Z] \rangle$, the number of points of $Z$ modulo $2$.
 :::
 
-::: corollary cor:thsm-top-number (The top class counts the Euler characteristic) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
+::: corollary cor:obst-top-number (The top class counts the Euler characteristic) {lean="none: Mathlib has no singular cohomology and no Stiefel-Whitney classes"}
 Let $M$ be a closed smooth manifold of dimension $n$, orientable or not. Then
-$$ \langle w_n(TM), [M] \rangle = \chi(M) \bmod 2 . $$ {#eq:thsm-top-number}
+$$ \langle w_n(TM), [M] \rangle = \chi(M) \bmod 2 . $$ {#eq:obst-top-number}
 :::
 
 ::: proof
-For $n = 0$ both sides are the number of points of $M$ modulo $2$. Let $n \geq 1$. By @prop:clsp-bases, $M$ is a base, and @prop:thsm-top-class gives $w_n(TM) = e_2(TM)$. By part 1 of @thm:thsm-zeros, which needs no orientation, there is a vector field $V$ transverse to the zero section. At a zero $p$ the derivative $dV_p \colon T_pM \to T_pM$ is onto, so it is invertible. In a chart at $p$ the field is a map $v$ to $\mathbb{R}^n$ with $\det dv_p \neq 0$. By part 1 of @lem:oint-index-diffeo its index is $\pm 1$, and by part 2 the index does not depend on the chart. So the number of zeros is congruent to $\sum_p \operatorname{ind}_p(V)$ modulo $2$. This sum is $\chi(M)$ by @thm:oint-poincare-hopf, which holds for each compact manifold without boundary. Now @lem:thsm-mod-two-zeros gives the claim.
+For $n = 0$ both sides are the number of points of $M$ modulo $2$. Let $n \geq 1$. By @prop:clsp-bases, $M$ is a base, and @prop:obst-top-class gives $w_n(TM) = e_2(TM)$. By part 1 of @thm:thsm-zeros, which needs no orientation, there is a vector field $V$ transverse to the zero section. At a zero $p$ the derivative $dV_p \colon T_pM \to T_pM$ is onto, so it is invertible. In a chart at $p$ the field is a map $v$ to $\mathbb{R}^n$ with $\det dv_p \neq 0$. By part 1 of @lem:oint-index-diffeo its index is $\pm 1$, and by part 2 the index does not depend on the chart. So the number of zeros is congruent to $\sum_p \operatorname{ind}_p(V)$ modulo $2$. This sum is $\chi(M)$ by @thm:oint-poincare-hopf, which holds for each compact manifold without boundary. Now @lem:obst-mod-two-zeros gives the claim.
 :::
 
 For an orientable $M$ the corollary is the reduction of @thm:thsm-tangent modulo $2$. The new cases are the manifolds without orientation. Milnor and Stasheff prove both statements from a formula for the diagonal class [@milnorstasheff1974, Corollary 11.12].
@@ -71,19 +71,19 @@ For an orientable $M$ the corollary is the reduction of @thm:thsm-tangent modulo
 
 ## Two formulas with Steenrod squares
 
-There are cohomology operations $\operatorname{Sq}^i \colon H^j(X, Y; \mathbb{Z}/2) \to H^{i+j}(X, Y; \mathbb{Z}/2)$, the *Steenrod squares*. They are natural, and $\operatorname{Sq}^j x = x \cup x$ for $x$ of degree $j$. The volume G10 on homotopy theory will define them. Here we only state two results with them, to place @prop:thsm-top-class.
+There are cohomology operations $\operatorname{Sq}^i \colon H^j(X, Y; \mathbb{Z}/2) \to H^{i+j}(X, Y; \mathbb{Z}/2)$, the *Steenrod squares*. They are natural, and $\operatorname{Sq}^j x = x \cup x$ for $x$ of degree $j$. The volume G10 on homotopy theory will define them. Here we only state two results with them, to place @prop:obst-top-class.
 
 Milnor and Stasheff use the Thom isomorphism $\varphi$ modulo $2$ to define the Stiefel-Whitney classes [@milnorstasheff1974, §8]. Their definition is *Thom's identity*
 $$ \varphi(w_i(E)) = \operatorname{Sq}^i(u_E) , $$
-for the Thom class $u_E \in H^k(E, E_0; \mathbb{Z}/2)$. For $i = k$ the right side is $u_E \cup u_E$. By part 6 of @prop:thsm-euler, in its form modulo $2$, this is $\varphi(e_2(E))$. So Thom's identity for $i = k$ is @prop:thsm-top-class. Milnor and Stasheff prove the reduction of $e(E)$ modulo $2$ in this way [@milnorstasheff1974, Property 9.5]. Our proof avoids the squares and uses the uniqueness of Chapter 2 in their place.
+for the Thom class $u_E \in H^k(E, E_0; \mathbb{Z}/2)$. For $i = k$ the right side is $u_E \cup u_E$. By part 6 of @prop:thsm-euler, in its form modulo $2$, this is $\varphi(e_2(E))$. So Thom's identity for $i = k$ is @prop:obst-top-class. Milnor and Stasheff prove the reduction of $e(E)$ modulo $2$ in this way [@milnorstasheff1974, Property 9.5]. Our proof avoids the squares and uses the uniqueness of Chapter 2 in their place.
 
 *Wu's formula* computes the classes of a closed manifold $M$ of dimension $n$ from its cohomology ring and its squares. For each $j$ there is exactly one class $v_j \in H^j(M; \mathbb{Z}/2)$ with $\langle v_j \cup x, [M] \rangle = \langle \operatorname{Sq}^j x, [M] \rangle$ for all $x \in H^{n-j}(M; \mathbb{Z}/2)$. Wu's theorem states [@milnorstasheff1974, Theorem 11.14, p. 132]
 $$ w_m(TM) = \sum_{i + j = m} \operatorname{Sq}^i(v_j) . $$
-The squares are natural, and a homotopy equivalence $h \colon M \to N$ of closed connected manifolds has $h_*[M] = [N]$, since both groups $H_n$ are $\mathbb{Z}/2$. So two closed connected manifolds that are homotopy equivalent have the same values $\langle w_{i_1}(TM) \cdots w_{i_r}(TM), [M] \rangle$, although their tangent bundles can differ. For $m = n$ only $i = j = n/2$ can contribute, since $v_j = 0$ for $j > n - j$. Then $w_n = v_{n/2} \cup v_{n/2}$, and the value on $[M]$ is $\langle \operatorname{Sq}^{n/2} v_{n/2}, [M] \rangle$. For odd $n$ we get $w_n(TM) = 0$, so $\chi(M)$ is even by @cor:thsm-top-number.
+The squares are natural, and a homotopy equivalence $h \colon M \to N$ of closed connected manifolds has $h_*[M] = [N]$, since both groups $H_n$ are $\mathbb{Z}/2$. So two closed connected manifolds that are homotopy equivalent have the same values $\langle w_{i_1}(TM) \cdots w_{i_r}(TM), [M] \rangle$, although their tangent bundles can differ. For $m = n$ only $i = j = n/2$ can contribute, since $v_j = 0$ for $j > n - j$. Then $w_n = v_{n/2} \cup v_{n/2}$, and the value on $[M]$ is $\langle \operatorname{Sq}^{n/2} v_{n/2}, [M] \rangle$. For odd $n$ we get $w_n(TM) = 0$, so $\chi(M)$ is even by @cor:obst-top-number.
 
-::: check chk:thsm-mod-two
+::: check chk:obst-mod-two
 
 1. Let $E$ have rank $k$ and $w_k(E) \neq 0$. Why has $E$ no section without zeros? Which part of which result do you use?
 2. Let $M$ be closed, orientable and of odd dimension $n$. Poincaré duality gives $H^n(M; \mathbb{Z}) \cong H_0(M; \mathbb{Z})$, which has no torsion. Show that $w_n(TM) = 0$ without Wu's formula.
-3. In Step 1 of the proof of @prop:thsm-top-class, where is $n \geq 1$ used? What goes wrong for $\gamma^1_0$?
+3. In Step 1 of the proof of @prop:obst-top-class, where is $n \geq 1$ used? What goes wrong for $\gamma^1_0$?
 :::

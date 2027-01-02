@@ -8,9 +8,9 @@ title: Summary
 - The Euler class $e(E) \in H^k(B; \mathbb{Z})$ is the pullback of $u_E$ by the zero section (@def:thsm-euler). It is natural, and it changes its sign with the orientation. It has order at most $2$ for odd $k$, it is multiplicative on sums, and it is $0$ if $E$ has a section without zeros. Also $\varphi(e(E)) = u_E \cup u_E$ (@prop:thsm-euler).
 - The Gysin sequence is an exact sequence that relates the cohomology of the sphere bundle $S(E)$ to that of $B$, with the map $x \mapsto x \cup e(E)$ (@thm:thsm-gysin). It gives the rings of $\mathbb{C}P^n$ and $\mathbb{H}P^n$ from the spheres $S^{2n+1}$ and $S^{4n+3}$, and it shows that the unit tangent bundle of $S^2$ has $H^2 \cong \mathbb{Z}/2$.
 - For a closed oriented manifold $M$, the Thom class of the normal bundle of a submanifold $Z$, extended by $0$, is dual to $[Z]$ (@prop:thsm-dual-class). The zero set $Z$ of a transverse section of $E$ has $e(E) \frown [M] = i_*[Z]$. For $k = n$ the number $\langle e(E), [M] \rangle$ is the sum of the signs of the zeros (@thm:thsm-zeros). For the tangent bundle this number is $\chi(M)$ (@thm:thsm-tangent). The tautological line bundle over $\mathbb{C}P^n$ has $e(\gamma) = -h$.
-- For each bundle of rank $k$ the Euler class modulo $2$ is the top Stiefel-Whitney class $w_k$ (@prop:thsm-top-class). A transverse section counts $e_2$ modulo $2$ (@lem:thsm-mod-two-zeros), and $\langle w_n(TM), [M] \rangle = \chi(M) \bmod 2$ for each closed manifold, orientable or not (@cor:thsm-top-number). Thom's identity and Wu's formula are stated, with Steenrod squares.
-- An oriented bundle of rank $n \geq 2$ over a CW complex of dimension at most $n$ has a section without zeros exactly if $e(E) = 0$ (@thm:thsm-obstruction). The proof builds a section over the $(n-1)$-skeleton (@lem:thsm-cells), reads the degrees on the $n$-cells as the class $o(s)$ (@lem:thsm-local-degree, @lem:thsm-obstruction-cells), and changes the section on the $(n-1)$-cells (@lem:thsm-difference). So $TS^{2m}$ is not a sum of two bundles of positive rank (@cor:thsm-indecomposable).
-- A section with finitely many zeros, not necessarily transverse, counts the Euler number by the local degrees (@prop:thsm-index). This computes the Euler numbers of the bundles over $S^2$ by clutching and of the bundles over surfaces. A short program splits the Gysin sequence of a sphere bundle over a base with free cohomology by the Smith normal form (@eq:thsm-sphere-split).
+- For each bundle of rank $k$ the Euler class modulo $2$ is the top Stiefel-Whitney class $w_k$ (@prop:obst-top-class). A transverse section counts $e_2$ modulo $2$ (@lem:obst-mod-two-zeros), and $\langle w_n(TM), [M] \rangle = \chi(M) \bmod 2$ for each closed manifold, orientable or not (@cor:obst-top-number). Thom's identity and Wu's formula are stated, with Steenrod squares.
+- An oriented bundle of rank $n \geq 2$ over a CW complex of dimension at most $n$ has a section without zeros exactly if $e(E) = 0$ (@thm:obst-sections). The proof builds a section over the $(n-1)$-skeleton (@lem:obst-cells), reads the degrees on the $n$-cells as the class $o(s)$ (@lem:obst-local-degree, @lem:obst-obstruction-cells), and changes the section on the $(n-1)$-cells (@lem:obst-difference). So $TS^{2m}$ is not a sum of two bundles of positive rank (@cor:obst-indecomposable).
+- A section with finitely many zeros, not necessarily transverse, counts the Euler number by the local degrees (@prop:obst-index). This computes the Euler numbers of the bundles over $S^2$ by clutching and of the bundles over surfaces. A short program splits the Gysin sequence of a sphere bundle over a base with free cohomology by the Smith normal form (@eq:obst-sphere-split).
 
 ## Symbols
 
@@ -27,9 +27,9 @@ title: Summary
 | $p_!$ | the map $H^{n}(S(E)) \to H^{n-k+1}(B)$ in the Gysin sequence | @sec:thsm-gysin |
 | $\nu$ | the normal bundle of a submanifold | @sec:thsm-zeros |
 | $\tau_Z$ | the class in $H^k(M)$ that is dual to a submanifold $Z$ of codimension $k$ | @sec:thsm-zeros |
-| $o(s)$ | the obstruction class in $H^n(X, X^{n-1})$ of a unit section $s$ over the $(n-1)$-skeleton | @sec:thsm-obstruction |
-| $\epsilon_n$ | the sign $\langle a_n, I_* \iota_n \rangle$, for the generator $\iota_n$ of $H_n(D^n, S^{n-1})$ | @sec:thsm-obstruction |
-| $\operatorname{ind}_z(s)$ | the index of an isolated zero $z$ of a section $s$ | @sec:thsm-computing |
-| $E_f$ | the bundle over $S^2$ with the clutching map $f$ | @sec:thsm-computing |
-| $C^i$ | the cokernel of $\cup e(E)$ that maps into $H^i(S(E))$ by $p^*$ | @sec:thsm-computing |
-| $K^i$ | the kernel of $\cup e(E)$ that is the image of $H^i(S(E))$ under $p_!$ | @sec:thsm-computing |
+| $o(s)$ | the obstruction class in $H^n(X, X^{n-1})$ of a unit section $s$ over the $(n-1)$-skeleton | @sec:obst-obstruction |
+| $\epsilon_n$ | the sign $\langle a_n, I_* \iota_n \rangle$, for the generator $\iota_n$ of $H_n(D^n, S^{n-1})$ | @sec:obst-obstruction |
+| $\operatorname{ind}_z(s)$ | the index of an isolated zero $z$ of a section $s$ | @sec:obst-computing |
+| $E_f$ | the bundle over $S^2$ with the clutching map $f$ | @sec:obst-computing |
+| $C^i$ | the cokernel of $\cup e(E)$ that maps into $H^i(S(E))$ by $p^*$ | @sec:obst-computing |
+| $K^i$ | the kernel of $\cup e(E)$ that is the image of $H^i(S(E))$ under $p_!$ | @sec:obst-computing |

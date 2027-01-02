@@ -64,7 +64,7 @@ $$ H^*(\mathbb{H}P^n) \cong \mathbb{Z}[e] / (e^{n+1}) , \qquad e = e(\gamma_{\ma
 In particular the Euler class of $\gamma_{\mathbb{H}}$ generates $H^4(\mathbb{H}P^n)$.
 :::
 
-The same argument with the real tautological line bundle over $\mathbb{R}P^n$ and coefficients in $\mathbb{Z}/2$ gives $H^*(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2[e_2] / (e_2^{n+1})$. This is @exr:thsm-rpn.
+The same argument with the real tautological line bundle over $\mathbb{R}P^n$ and coefficients in $\mathbb{Z}/2$ gives $H^*(\mathbb{R}P^n; \mathbb{Z}/2) \cong \mathbb{Z}/2[e_2] / (e_2^{n+1})$. This is @exr:obst-rpn.
 
 ## Sphere bundles over spheres
 

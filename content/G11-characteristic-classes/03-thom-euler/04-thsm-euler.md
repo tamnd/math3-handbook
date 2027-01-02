@@ -49,7 +49,7 @@ Part 6 gives a definition of $e(E)$ without the zero section: $e(E) = \varphi^{-
 
 *Products.* Let $M$ and $N$ be oriented manifolds of dimensions $m$ and $n$. Then $T(M \times N) \cong \mathrm{pr}_1^* TM \oplus \mathrm{pr}_2^* TN$, with the product orientation. By parts 1 and 4, $e(T(M \times N)) = e(TM) \times e(TN)$. For $S^2 \times S^2$, Section 3.6 turns this into $\chi(S^2 \times S^2) = 4$.
 
-*Odd rank.* Part 3 says that the Euler class of a bundle of odd rank has order at most $2$. It need not be $0$. An example is in @exr:thsm-odd-rank.
+*Odd rank.* Part 3 says that the Euler class of a bundle of odd rank has order at most $2$. It need not be $0$. An example is in @exr:obst-odd-rank.
 
 The sign of the Euler class depends on conventions. With our choices the tautological line bundle $\gamma$ over $\mathbb{C}P^n$ has $e(\gamma) = -h$, where $h \in H^2(\mathbb{C}P^n)$ is the generator with $\langle h, [\mathbb{C}P^1] \rangle = 1$ for the complex orientation of $\mathbb{C}P^1$. Section 3.5 shows that $e(\gamma)$ is $h$ or $-h$, and Section 3.6 fixes the sign by counting the zeros of a section.
 

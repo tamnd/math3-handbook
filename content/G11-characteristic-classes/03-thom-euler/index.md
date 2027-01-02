@@ -12,7 +12,7 @@ The Euler class comes from the Thom class. The pair $(E, E_0)$, where $E_0$ is $
 
 The last sections use the class. Modulo $2$ the Euler class is the top Stiefel-Whitney class, also without an orientation. Over a CW complex of dimension at most the rank, the Euler class is the one obstruction to a section without zeros. A short program computes the cohomology of sphere bundles over surfaces and over $\mathbb{C}P^2$ from the Gysin sequence.
 
-If you read on your own, take Sections 3.2 to 3.4 in order, and read the proof of @thm:thsm-thom once for its plan only. Sections 3.5 and 3.6 give the main tools and examples. Sections 3.7 to 3.9 can be read in any order after them, but 3.9 uses @thm:thsm-obstruction.
+If you read on your own, take Sections 3.2 to 3.4 in order, and read the proof of @thm:thsm-thom once for its plan only. Sections 3.5 and 3.6 give the main tools and examples. Sections 3.7 to 3.9 can be read in any order after them, but 3.9 uses @thm:obst-sections.
 
 ## Goals
 

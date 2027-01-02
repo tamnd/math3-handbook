@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.39pt" height="162.18pt" viewBox="0 0 334.39 162.18">
-<!-- figure g11-thsm-cell from figs/G11/g11-thsm-cell.py, function cell; no label -->
-<metadata id="m3-figure">{"name": "g11-thsm-cell", "source": "figs/G11/g11-thsm-cell.py", "function": "cell", "labels": [], "sha256": "bda8e18f2955b0dbe14ab9af6648c4bce66f6480d8147f326a2d51bbf15c7290", "alt": "Two panels, each a disc, the cell alpha in the trivialization. On the left, arrows at twelve points of the boundary circle point straight outwards, so they turn once as the point goes round. Shorter arrows inside also point outwards, and the centre is marked as a zero. On the right, the arrows on the boundary all point almost to the right, with a slight tilt that goes up and down once; they do not turn round. Arrows of the same kind fill the inside of the disc, and there is no zero."}</metadata>
+<!-- figure g11-obst-cell from figs/G11/g11-obst-cell.py, function cell; no label -->
+<metadata id="m3-figure">{"name": "g11-obst-cell", "source": "figs/G11/g11-obst-cell.py", "function": "cell", "labels": [], "sha256": "bda8e18f2955b0dbe14ab9af6648c4bce66f6480d8147f326a2d51bbf15c7290", "alt": "Two panels, each a disc, the cell alpha in the trivialization. On the left, arrows at twelve points of the boundary circle point straight outwards, so they turn once as the point goes round. Shorter arrows inside also point outwards, and the centre is marked as a zero. On the right, the arrows on the boundary all point almost to the right, with a slight tilt that goes up and down once; they do not turn round. Arrows of the same kind fill the inside of the disc, and there is no zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

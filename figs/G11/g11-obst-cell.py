@@ -1,7 +1,7 @@
-"""G11, Chapter 3, fig:thsm-cell. A unit section on the boundary of a cell of dimension 2, in the trivialization h_alpha.
+"""G11, Chapter 3, fig:obst-cell. A unit section on the boundary of a cell of dimension 2, in the trivialization h_alpha.
 
 (a) The coordinate map is f(x) = x on the circle, of degree 1. The cone extension g(x) = |x| f(x/|x|) = x has a zero at the centre,
-and by @lem:thsm-obstruction-cells every extension has a zero. (b) The coordinate map has the angle 0.6 sin(t) at the point
+and by @lem:obst-obstruction-cells every extension has a zero. (b) The coordinate map has the angle 0.6 sin(t) at the point
 (cos t, sin t), so its degree is 0. The field with the angle 0.6 y at the point (x, y) extends it over the disc without zeros.
 The program checks the two degrees by adding the changes of the angle, and that the field of (b) agrees with f on the circle.
 """
@@ -52,7 +52,7 @@ def arrow(a, x, y, f, scale):
     a.arrow((x, y), (x + u.real, y + u.imag), color="accent", width=0.8)
 
 
-@figure("g11-thsm-cell", size=(FULL, 2.3), panels=2, alt=ALT)
+@figure("g11-obst-cell", size=(FULL, 2.3), panels=2, alt=ALT)
 def cell(a, b):
     for c, f in ((a, fa), (b, fb)):
         c.region([(math.cos(t), math.sin(t)) for t in np.linspace(0, 2 * math.pi, 97)], color="accent", k=0.9)
