@@ -32,7 +32,7 @@ $$ \tau\varphi(\tau', \sigma) - \varphi(\tau\tau', \sigma) + \varphi(\tau, \tau'
 Với $\tau = \tau' = 1$, đẳng thức này cho $\varphi(1, \sigma) = \varphi(1, 1)$, và với $\tau' = \sigma = 1$, nó cho $\varphi(\tau, 1) = \tau\varphi(1, 1)$. Đối xích hằng $c(\tau) = \varphi(1, 1)$ có đối bờ $(dc)(\tau, \tau') = \tau\varphi(1, 1)$. Vậy $\varphi - dc$ là một đối chu trình của $u$ nhận giá trị $0$ tại mọi cặp $(1, \sigma)$ và $(\tau, 1)$. Từ đây trở đi, $\varphi$ có tính chất này.
 
 ::: definition def:clfm-splitting-module (Môđun tách) {lean="none: Mathlib không có môđun tách của một lớp đối đồng điều"}
-**Môđun tách** (splitting module) của $\varphi$ là nhóm abel
+*Môđun tách* của $\varphi$ là nhóm abel
 $$ C(u) = C \oplus \bigoplus_{\sigma \in G,\ \sigma \neq 1} \mathbb{Z}x_\sigma , $$
 với $x_1 = 0$ và với tác động của $G$ là tác động đã cho trên $C$ và
 $$ \tau x_\sigma = x_{\tau\sigma} - x_\tau + \varphi(\tau, \sigma) \qquad (\tau, \sigma \in G) . $$ {#eq:clfm-splitting-action}
