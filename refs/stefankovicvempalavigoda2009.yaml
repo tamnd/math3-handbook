@@ -1,0 +1,12 @@
+key: stefankovicvempalavigoda2009
+type: article
+authors: [Daniel Štefankovič, Santosh Vempala, Eric Vigoda]
+title: "Adaptive simulated annealing: A near-optimal connection between sampling and counting"
+journal: Journal of the ACM
+volume: 56
+number: 3
+year: 2009
+pages: 1-36
+doi: 10.1145/1516512.1516520
+open: false
+note: An adaptive cooling schedule that reduces counting to sampling with a nearly optimal number of phases. We read only the abstract.

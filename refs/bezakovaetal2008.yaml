@@ -1,0 +1,12 @@
+key: bezakovaetal2008
+type: article
+authors: [Ivona Bezáková, Daniel Štefankovič, Vijay V. Vazirani, Eric Vigoda]
+title: "Accelerating Simulated Annealing for the Permanent and Combinatorial Counting Problems"
+journal: SIAM Journal on Computing
+volume: 37
+number: 5
+year: 2008
+pages: 1429-1454
+doi: 10.1137/050644033
+open: false
+note: A cooling schedule that speeds up as the temperature falls and a sharper analysis of the chain give a scheme for the permanent of a 0-1 matrix in time O(n^7 log^4 n). We read only the abstract.

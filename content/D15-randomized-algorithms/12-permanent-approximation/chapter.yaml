@@ -1,0 +1,5 @@
+title: "Approximating the permanent"
+budget: 36
+concepts: [edge-activity, hole-weight, annealing-schedule, jsv-algorithm]
+figures: [d15-jsv-pipeline, d15-jsv-matrix, d15-jsv-classes, d15-jsv-weights, d15-jsv-split, d15-jsv-annealing, d15-jsv-times]
+sources: [jerrumsinclairvigoda2000, jerrumsinclairvigoda2001, jerrumsinclair1989, jerrum2003, gurvits2008, bezakovaetal2008, stefankovicvempalavigoda2009, chenvigodayang2026, chenguovigodayang2026, liumeng2026pm, openai2026ar, openai2026pmentropy, openai2026aq, openai2026ap, mathopt2006fulkerson, mathlib2026]

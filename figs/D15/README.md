@@ -55,6 +55,13 @@ Written by `mhb figs --index --volume D15`; do not edit. Each picture is drawn f
 | <img src="d15-hash-fks.svg" width="220" alt="d15-hash-fks"><br>d15-hash-fks | [d15-hash-fks.py `draw`](d15-hash-fks.py#L46) | fig:hash-fks | [D15-randomized-algorithms/03-randomized-hashing/03-hash-fks.md:90](../../content/D15-randomized-algorithms/03-randomized-hashing/03-hash-fks.md#L90) |
 | <img src="d15-hash-months.svg" width="220" alt="d15-hash-months"><br>d15-hash-months | [d15-hash-months.py `draw`](d15-hash-months.py#L30) | fig:hash-months | [D15-randomized-algorithms/03-randomized-hashing/index.md:9](../../content/D15-randomized-algorithms/03-randomized-hashing/index.md#L9) |
 | <img src="d15-hash-space.svg" width="220" alt="d15-hash-space"><br>d15-hash-space | [d15-hash-space.py `draw`](d15-hash-space.py#L41) | fig:hash-space | [D15-randomized-algorithms/03-randomized-hashing/07-hash-bloom-best.md:55](../../content/D15-randomized-algorithms/03-randomized-hashing/07-hash-bloom-best.md#L55) |
+| <img src="d15-jsv-annealing.svg" width="220" alt="d15-jsv-annealing"><br>d15-jsv-annealing | [d15-jsv-annealing.py `draw`](d15-jsv-annealing.py#L74) |  |  |
+| <img src="d15-jsv-classes.svg" width="220" alt="d15-jsv-classes"><br>d15-jsv-classes | [d15-jsv-classes.py `draw`](d15-jsv-classes.py#L64) | fig:jsv-classes | [D15-randomized-algorithms/12-permanent-approximation/03-jsv-ideal.md:43](../../content/D15-randomized-algorithms/12-permanent-approximation/03-jsv-ideal.md#L43) |
+| <img src="d15-jsv-matrix.svg" width="220" alt="d15-jsv-matrix"><br>d15-jsv-matrix | [d15-jsv-matrix.py `draw`](d15-jsv-matrix.py#L43) | fig:jsv-matrix | [D15-randomized-algorithms/12-permanent-approximation/01-jsv-opening.md:23](../../content/D15-randomized-algorithms/12-permanent-approximation/01-jsv-opening.md#L23) |
+| <img src="d15-jsv-pipeline.svg" width="220" alt="d15-jsv-pipeline"><br>d15-jsv-pipeline | [d15-jsv-pipeline.py `draw`](d15-jsv-pipeline.py#L45) | fig:jsv-pipeline | [D15-randomized-algorithms/12-permanent-approximation/index.md:7](../../content/D15-randomized-algorithms/12-permanent-approximation/index.md#L7) |
+| <img src="d15-jsv-split.svg" width="220" alt="d15-jsv-split"><br>d15-jsv-split | [d15-jsv-split.py `draw`](d15-jsv-split.py#L104) |  |  |
+| <img src="d15-jsv-times.svg" width="220" alt="d15-jsv-times"><br>d15-jsv-times | [d15-jsv-times.py `draw`](d15-jsv-times.py#L43) |  |  |
+| <img src="d15-jsv-weights.svg" width="220" alt="d15-jsv-weights"><br>d15-jsv-weights | [d15-jsv-weights.py `draw`](d15-jsv-weights.py#L80) | fig:jsv-weights | [D15-randomized-algorithms/12-permanent-approximation/03-jsv-ideal.md:49](../../content/D15-randomized-algorithms/12-permanent-approximation/03-jsv-ideal.md#L49) |
 | <img src="d15-mcmc-bottleneck.svg" width="220" alt="d15-mcmc-bottleneck"><br>d15-mcmc-bottleneck | [d15-mcmc-bottleneck.py `draw`](d15-mcmc-bottleneck.py#L52) | fig:mcmc-bottleneck | [D15-randomized-algorithms/09-markov-chain-monte-carlo/06-mcmc-bottleneck.md:45](../../content/D15-randomized-algorithms/09-markov-chain-monte-carlo/06-mcmc-bottleneck.md#L45) |
 | <img src="d15-mcmc-c5.svg" width="220" alt="d15-mcmc-c5"><br>d15-mcmc-c5 | [d15-mcmc-c5.py `draw`](d15-mcmc-c5.py#L89) | fig:mcmc-c5 | [D15-randomized-algorithms/09-markov-chain-monte-carlo/index.md:7](../../content/D15-randomized-algorithms/09-markov-chain-monte-carlo/index.md#L7) |
 | <img src="d15-mcmc-cftp.svg" width="220" alt="d15-mcmc-cftp"><br>d15-mcmc-cftp | [d15-mcmc-cftp.py `draw`](d15-mcmc-cftp.py#L40) | fig:mcmc-cftp | [D15-randomized-algorithms/09-markov-chain-monte-carlo/07-mcmc-cftp.md:107](../../content/D15-randomized-algorithms/09-markov-chain-monte-carlo/07-mcmc-cftp.md#L107) |
@@ -86,4 +93,6 @@ Written by `mhb figs --index --volume D15`; do not edit. Each picture is drawn f
 
 ## Figures no text uses
 
-None.
+- d15-jsv-annealing
+- d15-jsv-split
+- d15-jsv-times

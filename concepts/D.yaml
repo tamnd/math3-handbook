@@ -8912,6 +8912,40 @@
     vi: xích Broder
   home: D15/11-canonical-paths-matchings/06-canp-broder
   prerequisites: [near-perfect-matching, lazy-chain]
+# D15 Randomized Algorithms, Chapter 12
+- id: edge-activity
+  term:
+    en: edge activity
+    vi: hoạt độ của cạnh
+  forms:
+    en: [edge activities]
+    vi: [các hoạt độ của cạnh]
+  home: D15/12-permanent-approximation/02-jsv-chain
+  prerequisites: [perfect-matching]
+- id: hole-weight
+  term:
+    en: hole weight
+    vi: trọng số lỗ
+  forms:
+    en: [hole weights]
+    vi: [các trọng số lỗ]
+  home: D15/12-permanent-approximation/02-jsv-chain
+  prerequisites: [near-perfect-matching, edge-activity]
+- id: annealing-schedule
+  term:
+    en: annealing schedule
+    vi: lịch ủ
+  forms:
+    en: [annealing schedules]
+    vi: [các lịch ủ]
+  home: D15/12-permanent-approximation/06-jsv-annealing
+  prerequisites: [hole-weight, product-estimator]
+- id: jsv-algorithm
+  term:
+    en: Jerrum-Sinclair-Vigoda algorithm
+    vi: thuật toán Jerrum-Sinclair-Vigoda
+  home: D15/12-permanent-approximation/07-jsv-fpras
+  prerequisites: [hole-weight, annealing-schedule, canonical-path, almost-uniform-sampler]
 # D13 Posets, Lattices and Matroids, Chapter 11
 - id: tutte-polynomial
   term:

@@ -1,0 +1,11 @@
+key: jerrumsinclairvigoda2001
+type: inproceedings
+authors: [Mark Jerrum, Alistair Sinclair, Eric Vigoda]
+title: "A polynomial-time approximation algorithm for the permanent of a matrix with non-negative entries"
+booktitle: Proceedings of the Thirty-Third Annual ACM Symposium on Theory of Computing (STOC '01)
+publisher: ACM
+year: 2001
+pages: 712-721
+doi: 10.1145/380752.380877
+open: true
+note: The conference version of the scheme for the permanent. Section 1 states Theorem 1 and explains why matrices with entries of both signs are hard to approximate.

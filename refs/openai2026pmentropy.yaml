@@ -1,0 +1,11 @@
+key: openai2026pmentropy
+type: report
+authors: [OpenAI]
+last_names: [OpenAI]
+title: "Entropy and Face Dimension of the Perfect-Matching Polytope"
+series: "Preprint of September 23, 2026"
+publisher: OpenAI
+year: 2026
+url: https://github.com/openai/math/blob/main/preprints/Entropy-and-Face-Dimension-of-the-Perfect-Matching-Polytope-September-23-2026/main.pdf
+open: true
+note: Claims a proof of the entropy conjecture of Anari, Oveis Gharan and Vinzant for the perfect-matching polytope of a loopless multigraph, and a bound on the dimension of the face of a point. Not refereed.

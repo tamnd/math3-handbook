@@ -1,0 +1,10 @@
+key: jerrumsinclairvigoda2000
+type: report
+authors: [Mark Jerrum, Alistair Sinclair, Eric Vigoda]
+title: "A polynomial-time approximation algorithm for the permanent of a matrix with non-negative entries"
+series: "ECCC TR00-079, version of 19 July 2000"
+publisher: Electronic Colloquium on Computational Complexity
+year: 2000
+url: https://eccc.weizmann.ac.il/report/2000/079/
+open: true
+note: The first long version of the scheme for the permanent. It gives the chain with hole weights, the ideal weights, the canonical paths with congestion at most 16m (Lemma 5) and the algorithm of successive phases (Figures 3 and 6). We cite the printed page numbers.

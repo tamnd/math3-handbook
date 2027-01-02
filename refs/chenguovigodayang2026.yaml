@@ -1,0 +1,8 @@
+key: chenguovigodayang2026
+type: preprint
+authors: [Xiaoyu Chen, Heng Guo, Eric Vigoda, Xiongxin Yang]
+title: "An Õ(n³)-time FPRAS for the Permanent"
+year: 2026
+arxiv: "2609.20717"
+open: true
+note: A preprint of 17 September 2026, revised on 16 October 2026. Claims a scheme for the permanent of a 0-1 matrix in time Õ(n³) and a strongly polynomial scheme for nonnegative matrices, with a chain that has only n hole weights. Not refereed.
