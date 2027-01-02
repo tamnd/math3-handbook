@@ -4,7 +4,7 @@ title: Galois cohomology of a field
 
 This section proves four facts that hold over every field. A local field is not needed until the next section. The four facts are the Galois correspondence for every Galois extension, Kummer theory, separable splitting fields for central simple algebras, and the isomorphism $\operatorname{Br}(K) \cong H^2(G_K, K^{\mathrm{sep}\times})$. A10 proved the last one for perfect fields, and it stated the general case without proof.
 
-Let $K$ be a field, and let $K^{\mathrm{sep}}$ be a separable closure of $K$. A10 writes it $k_s$. Let $G_K = \operatorname{Gal}(K^{\mathrm{sep}}/K)$ with the Krull topology (@def:igal-krull). Each $x \in K^{\mathrm{sep}\times}$ lies in a finite Galois extension $L$ of $K$, and its stabilizer contains the open subgroup $\operatorname{Gal}(K^{\mathrm{sep}}/L)$. So $K^{\mathrm{sep}\times}$ is a discrete $G_K$-module (@def:grco-discrete). For a discrete $G_K$-module $A$ we write
+Let $K$ be a field, and let $K^{\mathrm{sep}}$ be a separable closure of $K$. A10 writes it $k_s$. Let $G_K = \operatorname{Gal}(K^{\mathrm{sep}}/K)$ with the Krull topology (@def:igal-krull). By @thm:igal-galois-limit, which has no condition on the size of the field, $G_K$ is profinite. Each $x \in K^{\mathrm{sep}\times}$ lies in a finite Galois extension $L$ of $K$, and its stabilizer contains the open subgroup $\operatorname{Gal}(K^{\mathrm{sep}}/L)$. So $K^{\mathrm{sep}\times}$ is a discrete $G_K$-module (@def:grco-discrete). For a discrete $G_K$-module $A$ we write
 $$ H^q(K, A) = H^q(G_K, A) . $$
 For a finite separable extension $E$ of $K$ inside $K^{\mathrm{sep}}$, the field $K^{\mathrm{sep}}$ is also a separable closure of $E$, and $G_E = \operatorname{Gal}(K^{\mathrm{sep}}/E)$ is a subgroup of $G_K$.
 

@@ -87,7 +87,7 @@ func QuaternionInvariant(a, b, p int64) Frac {
 }
 ```
 
-The test takes a list of representatives of the square classes of $\mathbb{Q}_p$ for $p = 2, 3, 5, 7$, with $10$ numbers for $p = 2$ and $6$ for each odd $p$. For each pair it compares the result with the Hilbert symbol of the package `examples/T5/hilbert`. So it checks @eq:lgco-quaternion-invariant on $100 + 3 \cdot 36 = 208$ pairs, and it checks the two examples above.
+For $p = 2, 3, 5, 7$ the test takes a list of numbers that meets every square class of $\mathbb{Q}_p^\times$. For $p = 2$ it has the $8$ classes $1, 3, 5, 7, 2, 6, 10, 14$ and also $-1$ and $-2$, so $10$ numbers. For odd $p$ it has the $4$ classes $1, u, p, up$, with $u$ a unit that is not a square, and also $-1$ and $-p$, so $6$ numbers. For each pair it compares the result with the Hilbert symbol of the package `examples/T5/hilbert`. So it checks @eq:lgco-quaternion-invariant on $100 + 3 \cdot 36 = 208$ pairs, and it checks the two examples above.
 
 ## Period and index
 
@@ -121,9 +121,9 @@ Let $K$ be a local field, and let $D$ be a central division algebra over $K$ of 
 
 2. In the proof of part 1, $k = d/m = 1$. So $A \cong D$, and $K_m = K_d \subseteq A$. By @eq:lgco-cyclic-invariant the algebra $(K_m/K, \operatorname{Frob}, \pi^r)$ has the invariant $r/m$, so it is in the class of $D$. It has the degree $m$, so it is $M_1(D) = D$ by the uniqueness in Wedderburn's theorem.
 
-3. Let $r/m$ be in lowest terms. The algebra $B = (K_m/K, \operatorname{Frob}, \pi^r)$ has degree $m$ and the invariant $r/m$ of order $m$. Let $B \cong M_k(D)$. By part 1, $D$ has the degree $m$, so $k = 1$ and $B$ is a division algebra. Two division algebras with the same invariant are in the same class, so they are isomorphic. There are $\varphi_{\mathrm{E}}(m)$ fractions $r/m$ in lowest terms with $0 \leq r < m$.
+3. Let $r/m$ be in lowest terms. The algebra $B = (K_m/K, \operatorname{Frob}, \pi^r)$ has degree $m$ and the invariant $r/m$ of order $m$. Let $B \cong M_k(D_B)$ with $D_B$ a division algebra. The class of $D_B$ is the class of $B$, so it has the order $m$. By part 1, applied to $D_B$, the algebra $D_B$ has the degree $m$. So $k = 1$, and $B$ is a division algebra. Two division algebras with the same invariant are in the same class, so they are isomorphic. There are $\varphi_{\mathrm{E}}(m)$ fractions $r/m$ in lowest terms with $0 \leq r < m$.
 
-4. Let $A \cong M_k(D)$. Then $\operatorname{per}(A) = \operatorname{per}(D) = \operatorname{ind}(D) = \operatorname{ind}(A)$ by part 1.
+4. Let $A \cong M_k(D_A)$ with $D_A$ a division algebra. Then $\operatorname{per}(A) = \operatorname{per}(D_A) = \operatorname{ind}(D_A) = \operatorname{ind}(A)$ by part 1, applied to $D_A$.
 :::
 
 Milne states parts 2 and 3 in the same form [@milne2020, Chapter IV, Remark 4.4]. We wrote $\varphi_{\mathrm{E}}$ for Euler's function, since $\varphi$ is the function of Herbrand in T6.

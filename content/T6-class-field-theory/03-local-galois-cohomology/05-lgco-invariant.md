@@ -64,7 +64,7 @@ The group $\operatorname{Br}(K_n/K)$ has $n$ elements, since $\operatorname{inv}
 
 So $H^2(\operatorname{Gal}(L/K), L^\times)$ is cyclic of order $n$ for every Galois extension of degree $n$, and each element of $\operatorname{Br}(K)$ has a period $m$ that is the order of $\operatorname{inv}_K(x)$ in $\mathbb{Q}/\mathbb{Z}$. This is the computation that Section 2 promised after @eq:lgco-brauer-n: if $n$ is not $0$ in $K$, then $H^2(K, \mu_n) \cong \operatorname{Br}(K)[n] \cong \frac1n\mathbb{Z}/\mathbb{Z}$.
 
-Milne proves the theorem with the same two bounds [@milne2020, Chapter III, Theorem 2.1 and Lemma 2.2]. He also gives a second proof in his Chapter IV, where he shows with division algebras that every class is split by an unramified extension [@milne2020, Chapter IV, Theorem 4.1]. The proof above needs only the cohomology of Section 4. The result is due to Hasse. Milne notes that his proof in Chapter IV is in essence the original proof of Hasse, which came before group cohomology [@milne2020, Chapter IV, Section 4, Notes].
+Milne proves the theorem with the same two bounds [@milne2020, Chapter III, Theorem 2.1 and Lemmas 2.2 to 2.6]. He also gives a second proof in his Chapter IV, where he shows with division algebras that every class is split by an unramified extension [@milne2020, Chapter IV, Section 4, the subsection on a nonarchimedean local field, and Proposition 4.3]. The proof above needs only the cohomology of Section 4. The result is due to Hasse. Milne notes that his proof in Chapter IV is in essence the original proof of Hasse, which came before group cohomology [@milne2020, Chapter IV, Section 4, Notes].
 
 ::: example ex:lgco-ramified-quadratic (A ramified quadratic field splits the quaternion class)
 Let $p$ be odd, let $K = \mathbb{Q}_p$ and let $L = \mathbb{Q}_p(\sqrt p)$. This extension is Galois and totally ramified. Part 1 of the theorem says that $\operatorname{Br}(L/K) = \operatorname{Br}(K_2/K)$, the two classes with the invariants $0$ and $\frac12$.
@@ -111,7 +111,7 @@ Let $n = [L : K]$. By part 3 of @prop:lgco-res and part 3 of @thm:lgco-brauer, t
 $$ \operatorname{inv}_{M/K}(\operatorname{cor} y) = n \operatorname{inv}_{M/K}(x) = \operatorname{inv}_{M/L}(\operatorname{res} x) = \operatorname{inv}_{M/L}(y) . $$
 :::
 
-This is the same argument as @prop:clfm-cor. Milne states the two rules as @eq:lgco-inv-galois with a commutative diagram and as a lemma on fundamental classes [@milne2020, Chapter III, Theorem 2.1 and Lemma 2.7].
+This is the same argument as @prop:clfm-cor. Milne states the rule for restriction for a Galois extension in the diagram (28) of his Theorem 2.1, which also defines @eq:lgco-inv-galois. After the proof he states it for every finite extension as equation (29). He states the rule for corestriction as equation (30), and both rules for fundamental classes in Lemma 2.7 [@milne2020, Chapter III, Theorem 2.1, equations (28) to (30), and Lemma 2.7].
 
 ::: pitfall pit:lgco-h2-not-h0 (The second cohomology group is cyclic, the norm quotient need not be)
 For a cyclic group $G$, periodicity (@thm:tcoh-periodic) gives $K^\times/N(L^\times) = \widehat{H}^0(G, L^\times) \cong H^2(G, L^\times)$. For other groups the two groups can differ, although $H^2$ is always cyclic of order $n$. Let $p$ be odd, let $u \in \mathbb{Z}_p^\times$ be a nonsquare, and let $L = \mathbb{Q}_p(\sqrt u, \sqrt p)$, with $G \cong \mathbb{Z}/2 \times \mathbb{Z}/2$. Then $H^2(G, L^\times)$ is cyclic of order $4$.
