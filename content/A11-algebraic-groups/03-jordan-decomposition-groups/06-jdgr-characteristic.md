@@ -65,7 +65,7 @@ At $t = 1$ the $(1, 3)$ entry is $c$, as it must be. For $a = b = c = 1$ the $(1
 :::
 
 ::: figure fig:jdgr-exp {fig=a11-jdgr-exp width=0.6}
-The closed subgroup $\varphi_u(\mathbb{G}_a)$ of @ex:jdgr-u3-log for $a = b = c = 1$, drawn by the entries $x_{12} = t$ and $x_{13} = \frac{1}{2}t + \frac{1}{2}t^2$ (the entry $x_{23}$ equals $x_{12}$). The dots are the powers $u^m$ for $m = -2, \dots, 2$. In characteristic $0$ they are dense in the curve.
+The closed subgroup $\varphi_u(\mathbb{G}_a)$ of @ex:jdgr-u3-log for $a = b = c = 1$, drawn by the entries $x_{12} = t$ and $x_{13} = \frac{1}{2}t + \frac{1}{2}t^2$ (the entry $x_{23}$ equals $x_{12}$). The dots are the powers $u^m$ for $m = -2, \dots, 2$. In characteristic $0$ the powers $u^m$ for all $m \in \mathbb{Z}$ are dense in the curve.
 :::
 
 ## Characteristic $p$
@@ -89,7 +89,7 @@ Let $\operatorname{char} k = p > 0$, and let $G$ be an algebraic group.
 So part 3 of @prop:jdgr-char-zero-unipotent fails in characteristic $p$. Even $\mathbb{G}_a$ has finite closed subgroups in characteristic $p$, for instance the zero set $\mathbb{F}_p$ of $t^p - t$. This polynomial satisfies $(s + t)^p - (s + t) = (s^p - s) + (t^p - t)$, so its zero set is a subgroup.
 
 ::: example ex:jdgr-order-four (An element of order $4$)
-Let $\operatorname{char} k = 2$ and $u = 1 + E_{12} + E_{23}$ in $\mathrm{GL}_3$. Put $N = E_{12} + E_{23}$, so $N^2 = E_{13}$ and $N^3 = 0$. Then $u^2 = 1 + N^2 = 1 + E_{13} \neq 1$, and $u^4 = 1 + N^4 = 1$. So $u$ has order $4$. By @prop:jdgr-char-p-unipotent, part 2, it is not in the image of a homomorphism $\mathbb{G}_a \to \mathrm{GL}_3$. For $\operatorname{char} k \neq 2$ the opening section gave such a homomorphism, $t \mapsto 1 + tE_{12} + tE_{23} + \frac{1}{2}t^2E_{13}$, with the value $u$ at $t = 1$. Its formula has the factor $\frac{1}{2}$, which does not exist in characteristic $2$.
+Let $\operatorname{char} k = 2$ and $u = 1 + E_{12} + E_{23}$ in $\mathrm{GL}_3$. Put $N = E_{12} + E_{23}$, so $N^2 = E_{13}$ and $N^3 = 0$. Then $u^2 = 1 + N^2 = 1 + E_{13} \neq 1$, and $u^4 = 1 + N^4 = 1$. So $u$ has order $4$. By @prop:jdgr-char-p-unipotent, part 2, it is not in the image of a homomorphism $\mathbb{G}_a \to \mathrm{GL}_3$. For $\operatorname{char} k \neq 2$ the map $t \mapsto 1 + tE_{12} + tE_{23} + \frac{1}{2}(t^2 - t)E_{13}$ is such a homomorphism $\mathbb{G}_a \to \mathrm{GL}_3$, with the value $u$ at $t = 1$. (The map $t \mapsto 1 + tE_{12} + tE_{23} + \frac{1}{2}t^2E_{13}$ of the opening section has the value $1 + E_{12} + E_{23} + \frac{1}{2}E_{13}$ at $t = 1$.) Its formula has the factor $\frac{1}{2}$, which does not exist in characteristic $2$.
 :::
 
 ::: check chk:jdgr-characteristic

@@ -34,7 +34,7 @@ Let $m = (v_1, \dots, v_n)$, and let $N = Am = \{ (av_1, \dots, av_n) : a \in A 
 
 ::: theorem thm:jdgr-kolchin (Kolchin's theorem) {lean="none: Mathlib has no group objects in the category of varieties as sets of points"}
 1. Let $V \neq 0$ be a finite-dimensional space, and let $\Gamma \subseteq \mathrm{GL}(V)$ be a subgroup of unipotent operators. Then there is a $v \neq 0$ in $V$ with $\gamma v = v$ for all $\gamma \in \Gamma$.
-2. Under the same hypothesis there is a basis of $V$ in which each element of $\Gamma$ has an upper triangular matrix with $1$ on the diagonal. So $\Gamma$ is conjugate to a subgroup of $U_n$.
+2. Under the same hypothesis there is a basis of $V$ in which each element of $\Gamma$ has an upper triangular matrix with $1$ on the diagonal. So, after we choose a basis of $V$ with $n = \dim V$, $\Gamma$ is conjugate to a subgroup of $U_n$.
 3. Let $G$ be a unipotent group, and let $V \neq 0$ be a comodule of $k[G]$, of any dimension. Then $V$ has a nonzero vector fixed by $G$.
 :::
 

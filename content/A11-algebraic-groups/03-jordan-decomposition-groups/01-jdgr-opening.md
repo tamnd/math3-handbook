@@ -16,7 +16,7 @@ Let $\operatorname{char} k = 0$. Then the elements $m \cdot 1$ with $m \in \math
 
 Now let $s = \operatorname{diag}(2, 1)$, with $\operatorname{char} k \neq 2$, so that $s$ is invertible. Its powers are $\operatorname{diag}(2^m, 1)$. The map $a \mapsto \operatorname{diag}(a, 1)$ is an isomorphism from $\mathbb{G}_m$ onto a closed subgroup of $\mathrm{GL}_2$. In characteristic $0$ the numbers $2^m$ are pairwise different. A closed subset of $\mathbb{G}_m$ other than $\mathbb{G}_m$ is finite, so the closure of the powers of $s$ is a copy of $\mathbb{G}_m$. In characteristic $p > 2$ the element $2$ lies in $\mathbb{F}_p^\times$, so $s$ has a finite order $m$. This order divides $p - 1$, so $m \neq 0$ in $k$.
 
-So both $u$ and $s$ have finite order in characteristic $p$, and infinite order in characteristic $0$. The difference lies elsewhere. The closure of the powers of $u$ is $\mathbb{G}_a$ or a finite group of order $p$. The closure of the powers of $s$ is $\mathbb{G}_m$ or a finite group of an order $m$ with $m \neq 0$ in $k$. The matrix $u - 1$ is nilpotent, and $s$ is diagonalizable.
+So both $u$ and $s$ have finite order in characteristic $p > 2$, and infinite order in characteristic $0$. The difference lies elsewhere. The closure of the powers of $u$ is $\mathbb{G}_a$ or a finite group of order $p$. The closure of the powers of $s$ is $\mathbb{G}_m$ or a finite group of an order $m$ with $m \neq 0$ in $k$. The matrix $u - 1$ is nilpotent, and $s$ is diagonalizable.
 
 ## The question
 

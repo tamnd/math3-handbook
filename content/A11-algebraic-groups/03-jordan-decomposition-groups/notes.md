@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-Kolchin's two papers of 1948 in the Annals of Mathematics study the groups of matrices defined by polynomial equations. The first of them comes from the Galois theory of linear differential equations. Milne notes, after Borel, that the Jordan decomposition of @thm:jdgr-jordan goes back in substance to the second of these papers [@milne2015a, 11.23]. He also quotes Humphreys on the history [@milne2015a, 11.24]. In that account, two papers by Kolchin in 1948 started this line of work. Chevalley's book of 1951 and his classification seminar of 1956 to 1958 then made the results basic to all later work. Humphreys also points to the fact that the semisimple and the unipotent parts are defined intrinsically in each connected linear algebraic group. This fact is part 1 of @thm:jdgr-jordan.
+Kolchin's two papers of 1948 in the Annals of Mathematics study the groups of matrices defined by polynomial equations. The first of them comes from the Galois theory of linear differential equations [@kolchin1948]. Milne notes, after Borel, that the Jordan decomposition of @thm:jdgr-jordan goes back in substance to the second of these papers [@milne2015a, Aside 11.23]. He also quotes Humphreys on the history [@milne2015a, Aside 11.24]. In that account, two papers by Kolchin in 1948 started this line of work. Chevalley's book of 1951 and his classification seminar of 1956 to 1958 then made the results basic to all later work. Humphreys also points to the fact that the semisimple and the unipotent parts are defined intrinsically in each connected linear algebraic group. This fact is part 1 of @thm:jdgr-jordan.
 
 Milne proves Kolchin's theorem over each field, with the double centralizer theorem, and he passes to the algebraic closure as in @exr:jdgr-burnside-real [@milne2015a, Proposition 15.1]. Our proof replaces the double centralizer theorem by Burnside's theorem on matrix algebras, and it replaces his two-sided ideal by the trace argument.
 
@@ -16,4 +16,4 @@ In Mathlib [@mathlib2026] the Jordan-Chevalley decomposition of an endomorphism 
 
 ## Other books
 
-The books of Borel, Humphreys and Springer on linear algebraic groups, which Chapter 2 names, treat the Jordan decomposition and Kolchin's theorem over an algebraically closed field, as this chapter does. Milne's notes on algebraic groups [@milne2015a] treat them for group schemes of finite type over a field. There the decomposition is in Section 11, the unipotent groups are in Section 15, and the exponential of @exr:jdgr-log-unipotent is Proposition 15.31.
+Milne's notes on algebraic groups [@milne2015a] treat the Jordan decomposition and Kolchin's theorem for group schemes of finite type over a field. There the decomposition is in Chapter 11, the unipotent groups are in Chapter 15, and the exponential of @exr:jdgr-log-unipotent is Proposition 15.31.

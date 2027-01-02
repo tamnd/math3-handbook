@@ -63,7 +63,7 @@ This holds for all $\alpha \in V^*$ and $v \in V$, so $\rho(g)_s = \rho(g_s)$. I
 
 Part 3 is the practical form: to split an element of a closed subgroup of $\mathrm{GL}_n$, split the matrix with the methods of A2 and F14. The theorem says that the two factors land in the subgroup, and that another embedding of $G$ gives the same two elements.
 
-Milne proves the theorem by another route [@milne2015a, Theorem 11.17]. He shows that a family of operators, one for each representation, that respects direct sums, tensor products and homomorphisms comes from one element of $G$. Our Step 3 is the special case of the regular representation $k[G]$.
+Milne proves the theorem by another route [@milne2015a, Theorem 11.17]. He takes a family of operators, one for each representation. If the family is compatible with tensor products and with $G$-equivariant maps, and is the identity on the trivial representation, then it comes from one element of $G$ [@milne2015a, Theorem 11.2]. Our Step 3 is the special case of the regular representation $k[G]$.
 
 ::: definition def:jdgr-semisimple-unipotent (Semisimple and unipotent elements) {lean="none: Mathlib has no group objects in the category of varieties as sets of points"}
 The product $g = g_sg_u$ of @thm:jdgr-jordan is the **Jordan decomposition in an algebraic group**, and $g_s$ and $g_u$ are the *semisimple part* and the *unipotent part* of $g$. An element $g \in G$ is a **semisimple element** when $g = g_s$, and a **unipotent element** when $g = g_u$. We write $G_s$ and $G_u$ for the sets of the semisimple and of the unipotent elements of $G$.

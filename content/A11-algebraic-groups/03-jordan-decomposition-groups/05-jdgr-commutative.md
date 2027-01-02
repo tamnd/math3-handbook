@@ -14,7 +14,7 @@ Let $V \neq 0$ be a finite-dimensional space over $k$, and let $\Gamma$ be a set
 :::
 
 ::: proof
-*Part 1.* Among the nonzero subspaces of $V$ that are stable under each $T \in \Gamma$, choose one, $E$, of the least dimension. Let $T \in \Gamma$. Since $k$ is algebraically closed, $T|_E$ has an eigenvalue $\lambda$, so $E' = E \cap \ker(T - \lambda)$ is not $0$. Each $T' \in \Gamma$ commutes with $T$, so it keeps $\ker(T - \lambda)$ (@prop:inv-commuting-eigenspaces), and hence it keeps $E'$. By the choice of $E$ we get $E' = E$, so $T$ is the scalar $\lambda$ on $E$. This holds for each $T \in \Gamma$, so each nonzero $v \in E$ is a common eigenvector.
+*Part 1.* This extends @prop:inv-common-eigenvector to sets of operators. Among the nonzero subspaces of $V$ that are stable under each $T \in \Gamma$, choose one, $E$, of the least dimension. Let $T \in \Gamma$. Since $k$ is algebraically closed, $T|_E$ has an eigenvalue $\lambda$, so $E' = E \cap \ker(T - \lambda)$ is not $0$. Each $T' \in \Gamma$ commutes with $T$, so it keeps $\ker(T - \lambda)$ (@prop:inv-commuting-eigenspaces), and hence it keeps $E'$. By the choice of $E$ we get $E' = E$, so $T$ is the scalar $\lambda$ on $E$. This holds for each $T \in \Gamma$, so each nonzero $v \in E$ is a common eigenvector.
 
 *A common triangular basis.* We show first that there is a basis in which each $T \in \Gamma$ is upper triangular. We use induction on $\dim V$. Let $v_1$ be as in part 1, and let $L = kv_1$. Each $T \in \Gamma$ keeps $L$, so it induces an operator $\bar{T}$ on $V/L$, and these operators commute. By induction, $V/L$ has a basis $\bar{v}_2, \dots, \bar{v}_m$ in which each $\bar{T}$ is upper triangular. Lift $\bar{v}_i$ to $v_i \in V$. Then $Tv_i \in \operatorname{span}(v_1, \dots, v_i)$ for each $i$, as in the proof of @thm:inv-triangularization.
 
@@ -47,7 +47,7 @@ Let $G$ be a commutative algebraic group.
 ::: proof
 *A triangular form.* By @prop:lnag-embedding there is a rational module $(V, r)$ such that $r$ is an isomorphism of $G$ onto a closed subgroup of $\mathrm{GL}(V)$. By @thm:jdgr-jordan, part 2, $r(g_s) = r(g)_s$ and $r(g_u) = r(g)_u$. So we can replace $G$ by $r(G)$. The elements of $G$ commute, so @lem:jdgr-common-basis, part 2, gives a basis of $V$. After the change of basis, which is an automorphism of $\mathrm{GL}_n$ and keeps the Jordan decomposition, we have $G \subseteq B_n$, and $g_s = \delta(g)$ for all $g \in G$.
 
-*Part 1.* The map $\pi_s$ is the restriction of the morphism $\delta$ to $G$, and its values lie in $G$ by @thm:jdgr-jordan, part 3. Since $G$ is a closed subset of $\mathrm{GL}_n$ and $\delta$ is a homomorphism, $\pi_s \colon G \to G$ is a homomorphism of algebraic groups. The map $\pi_u(g) = \pi_s(g)^{-1}g$ is a morphism, as a product of morphisms. It is a homomorphism because $G$ is commutative:
+*Part 1.* The map $\pi_s$ is the restriction of the morphism $\delta$ to $G$, and its values lie in $G$ by @thm:jdgr-jordan, part 3. The morphism $\delta|_G$ has its values in the closed subvariety $G$, so it is a morphism $G \to G$, and it is a homomorphism. So $\pi_s \colon G \to G$ is a homomorphism of algebraic groups. The map $\pi_u(g) = \pi_s(g)^{-1}g$ is a morphism, as a product of morphisms. It is a homomorphism because $G$ is commutative:
 
 $$(gh)_u = (gh)_s^{-1}gh = g_s^{-1}h_s^{-1}gh = (g_s^{-1}g)(h_s^{-1}h) = g_uh_u.$$
 
