@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-plyi-recurrent.py in Vietnamese.
+alt:
+  a18-plyi-recurrent: "Một hàng 26 ô chữ cái với phần đầu của từ Fibonacci b a b b a b a b b a b b a b a b b a b a b b a b b a. Sáu vị trí nơi từ con b b xuất hiện được tô. Phía trên hàng, hai dấu ngoặc đánh dấu các cửa sổ sáu chữ cái, bắt đầu tại chữ cái thứ năm và tại chữ cái thứ mười ba; mỗi cửa sổ chứa trọn một lần xuất hiện của b b."

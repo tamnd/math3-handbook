@@ -1,0 +1,9 @@
+title: "Metropolis-Hastings và lấy mẫu Gibbs"
+budget: 30
+concepts: [proposal-kernel, acceptance-probability, metropolis-hastings-chain, random-walk-metropolis, independence-sampler, gibbs-sampler, systematic-scan-gibbs, random-scan-gibbs, data-augmentation, slice-sampler, peskun-order]
+figures: [c13-mhgs-opening, c13-mhgs-kernel, c13-mhgs-gibbs-path, c13-mhgs-slice, c13-mhgs-autocorrelation, c13-mhgs-scaling, c13-mhgs-trace]
+sources: [metropolis1953, hastings1970, geman1984, gelfand1990c, peskun1973, tierney1994, tierney1998, neal2003, roberts1997, sanzalonso2024, mathlib2026]
+source: content/C13-monte-carlo-methods/07-metropolis-hastings-gibbs/chapter.yaml
+source_hash: "e20bb437"
+translator: agent
+reviewed_by: ""

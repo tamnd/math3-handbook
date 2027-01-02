@@ -1,0 +1,14 @@
+key: procesi2014
+type: article
+authors: [Claudio Procesi]
+title: "On the theorem of Amitsur-Levitzki"
+journal: Israel Journal of Mathematics
+volume: 207
+number: 1
+year: 2015
+pages: 151-154
+doi: 10.1007/s11856-014-1118-8
+arxiv: "1308.2421"
+url: https://arxiv.org/abs/1308.2421
+open: true
+note: "Read in the arXiv version (v1), opened on 2026-12-31; volume, pages and DOI from Crossref, which gives the online date 2014-07-28. The introduction states the theorem for n x n matrices over any commutative ring, lists the earlier proofs (the original direct check of Amitsur and Levitzki, Swan with graphs, Kostant, Formanek, and Rosset with Grassmann variables), and says that it is enough to treat matrices over Q. Section 2 proves the theorem from the Cayley-Hamilton identity for a matrix with entries in a Grassmann algebra."

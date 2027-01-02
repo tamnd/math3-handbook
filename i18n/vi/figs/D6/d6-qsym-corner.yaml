@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-qsym-corner.py in Vietnamese.
+alt:
+  d6-qsym-corner: "Bên trái: hình dạng có hai ô trong hàng 1, mang nhãn a và b, và một ô trong hàng 2, mang nhãn c. Bên phải: các điểm nguyên (b - a, c - a) với các hiệu từ 0 đến 4, trục ngang mang nhãn b - a và trục đứng mang nhãn c - a. Một đường chéo nét đứt đánh dấu b = c. Các điểm nằm trên đường chéo hoặc phía trên nó, tại đó b <= c, là các chấm tô đặc; các điểm nằm dưới đường chéo, tại đó c < b, là các chấm rỗng."

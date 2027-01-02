@@ -1,0 +1,12 @@
+key: parusinskirainer2023
+type: chapter
+authors: [Adam Parusiński, Armin Rainer]
+title: Perturbation theory of polynomials and linear operators
+booktitle: Handbook of Geometry and Topology of Singularities VII
+publisher: Springer
+year: 2025
+pages: 121-202
+doi: 10.1007/978-3-031-68711-2_3
+arxiv: "2308.01299"
+open: true
+note: Survey, first posted on arXiv in 2023. Opened as arXiv version 3 of 22 October 2024; book data from the Crossref record. Section 1 gives the history from Rellich (1937); Theorem 2.1 is Rellich's theorem on analytic curves of Hermitian matrices, Example 2.7 a smooth curve of symmetric matrices whose unit eigenvectors cannot be chosen continuously, and Section 2.3 (Example 2.8) Rellich's example with two parameters.
