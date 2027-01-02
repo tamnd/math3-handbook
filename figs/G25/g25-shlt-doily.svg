@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.37pt" height="215.43pt" viewBox="0 0 230.37 215.43">
 <!-- figure g25-shlt-doily from figs/G25/g25-shlt-doily.py, function plot; fig:shlt-doily -->
-<metadata id="m3-figure">{"name": "g25-shlt-doily", "source": "figs/G25/g25-shlt-doily.py", "function": "plot", "labels": ["fig:shlt-doily"], "sha256": "615171d6e0069212681bef9e5ed84e220a626ed55b89c5aad15b0d11b7b0b78d", "alt": "Fifteen points labelled by the pairs 12, 13, ..., 56. Five pairs with the letter 6 are the midpoints of the sides of a pentagon, five pairs are its vertices, and five pairs lie inside. The five sides of the pentagon and the five lines of a star inside it are straight, and five more lines are arcs. Each line joins three pairs that split the numbers 1 to 6."}</metadata>
+<metadata id="m3-figure">{"name": "g25-shlt-doily", "source": "figs/G25/g25-shlt-doily.py", "function": "plot", "labels": ["fig:shlt-doily"], "sha256": "65b82ebdd1e2280a33009ce7454ac19e8f79ea8bfc31b388fa2db1185a04a01a", "alt": "Fifteen points labelled by the pairs 12, 13, ..., 56. Five pairs with the number 6 are the midpoints of the sides of a pentagon, five pairs are its vertices, and five pairs lie inside. The five sides of the pentagon and the five lines of a star inside it are straight, and five more lines are arcs. Each line joins three pairs that split the numbers 1 to 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -55,8 +55,8 @@
 <path fill="#1f2328" d="M 196.08 71.83 C 196.08 70.84 195.28 70.04 194.29 70.04 C 193.3 70.04 192.5 70.84 192.5 71.83 C 192.5 72.82 193.3 73.62 194.29 73.62 C 195.28 73.62 196.08 72.82 196.08 71.83 Z M 196.08 71.83 "/>
 <path fill="#1f2328" d="M 116.64 14.11 C 116.64 13.12 115.84 12.32 114.86 12.32 C 113.87 12.32 113.07 13.12 113.07 14.11 C 113.07 15.09 113.87 15.89 114.86 15.89 C 115.84 15.89 116.64 15.09 116.64 14.11 Z M 116.64 14.11 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="141.621" y="141.999"/>
-<use xlink:href="#glyph-0-1" x="145.779" y="141.999"/>
+<use xlink:href="#glyph-0-0" x="131.788" y="149.138"/>
+<use xlink:href="#glyph-0-1" x="135.946" y="149.138"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="179.219" y="9.611"/>
@@ -67,16 +67,16 @@
 <use xlink:href="#glyph-0-3" x="114.857" y="211.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="78.839" y="141.486"/>
-<use xlink:href="#glyph-0-4" x="82.997" y="141.486"/>
+<use xlink:href="#glyph-0-0" x="69.176" y="134.076"/>
+<use xlink:href="#glyph-0-4" x="73.334" y="134.076"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="22.22" y="73.466"/>
 <use xlink:href="#glyph-0-5" x="26.378" y="73.466"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="163.898" y="84.893"/>
-<use xlink:href="#glyph-0-2" x="168.056" y="84.893"/>
+<use xlink:href="#glyph-0-1" x="165.254" y="98.423"/>
+<use xlink:href="#glyph-0-2" x="169.412" y="98.423"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="42.207" y="9.683"/>
@@ -91,8 +91,8 @@
 <use xlink:href="#glyph-0-5" x="57.955" y="175.07"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="109.064" y="47.436"/>
-<use xlink:href="#glyph-0-3" x="113.222" y="47.436"/>
+<use xlink:href="#glyph-0-2" x="125.564" y="47.549"/>
+<use xlink:href="#glyph-0-3" x="129.722" y="47.549"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="3.477" y="133.256"/>
@@ -103,8 +103,8 @@
 <use xlink:href="#glyph-0-5" x="171.787" y="175.07"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="60.101" y="85.824"/>
-<use xlink:href="#glyph-0-4" x="64.259" y="85.824"/>
+<use xlink:href="#glyph-0-3" x="61.713" y="72.332"/>
+<use xlink:href="#glyph-0-4" x="65.871" y="72.332"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="199.177" y="73.466"/>

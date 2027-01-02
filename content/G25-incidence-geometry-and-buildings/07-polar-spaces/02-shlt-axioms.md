@@ -80,7 +80,7 @@ points. The grid over $\mathbb{F}_q$ has $s = q$ and $t = 1$, and the formula gi
 
 ## Other axioms
 
-Cameron gives the axioms of Buekenhout and Shult as BS1 to BS4 [@cameronpps]. He shows that they are equivalent to the older axioms of Tits, which speak about subspaces of all dimensions. His BS1, BS2 and BS4 are our P1, P3 and P2, and his BS3 says that each chain of singular subspaces is finite. There is one difference. We assume that two points lie on at most one line, because we start from a partial linear space. Buekenhout and Shult do not assume this. Cameron reports that they must first show it, and he calls that proof "surprisingly tricky". With our assumption this part is not needed, and the rest of the theory is the same. The notes of this chapter say more about the history.
+Cameron gives the axioms of Buekenhout and Shult as BS1 to BS4 [@cameronpps]. He states, and proves in part, that they are equivalent to the older axioms of Tits, which speak about subspaces of all dimensions. His BS1, BS2 and BS4 are our P1, P3 and P2, and his BS3 says that each chain of singular subspaces is finite. There is one difference. We assume that two points lie on at most one line, because we start from a partial linear space. Buekenhout and Shult do not assume this. Cameron reports that they must first show it, and he calls that proof "surprisingly tricky". With our assumption this part is not needed, and the rest of the theory is the same. The notes of this chapter say more about the history.
 
 ::: check chk:shlt-axioms
 1. In the grid over $\mathbb{F}_3$, let $p$ be a point and $L$ a line that does not contain $p$. How many points of $L$ are collinear with $p$? How many points of the grid are collinear with $p$?

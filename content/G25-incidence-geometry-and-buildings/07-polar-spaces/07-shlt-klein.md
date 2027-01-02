@@ -61,7 +61,7 @@ Step 3. Let $U, U' \in \mathcal{M}$ with $U \ne U'$. Choose $p \in U' \setminus 
 
 Step 4. Fix $U_0 \in \mathcal{M}$ and let $\varepsilon(U) \in \{0, 1\}$ be the remainder of $c(U_0, U)$ modulo $2$. Let $U, U' \in \mathcal{M}$, with a chain $W_0, \dots, W_k$ from $U$ to $U'$ as in Step 3. By Step 2, the number $c(U, W_i)$ changes by $1$ at each step, and it begins with $c(U, U) = 0$. So $c(U, U') \equiv k \pmod 2$. In the same way $c(U_0, U') \equiv c(U_0, U) + k \pmod 2$. Together,
 $$ c(U, U') \equiv \varepsilon(U) + \varepsilon(U') \pmod 2. $$
-So $c(U, U')$ is even if and only if $\varepsilon(U) = \varepsilon(U')$. This is an equivalence relation with at most two classes. A hyperplane $K$ of $U_0$ lies in two members $U_1, U_2$ of $\mathcal{M}$ by Step 1. They are adjacent, so $c(U_1, U_2) = 1$ is odd, and $U_1$, $U_2$ are in different classes. This proves parts 2 and 3. For part 4, $c(U, U') = n$ if $U \cap U' = 0$.
+So $c(U, U')$ is even if and only if $\varepsilon(U) = \varepsilon(U')$. This is an equivalence relation with at most two classes. Each totally singular $K$ of dimension $n - 1$ lies in exactly two members $U_1, U_2$ of $\mathcal{M}$ by Step 1. They meet in $K$, so $c(U_1, U_2) = 1$ is odd, and $U_1$, $U_2$ are in different classes. A hyperplane of $U_0$ is such a $K$, so there are exactly two classes. This proves parts 2 and 3. For part 4, $c(U, U') = n$ if $U \cap U' = 0$.
 :::
 
 For $n \ge 2$ we call the two classes the **two families of maximal singular subspaces** of the polar space of $Q$. For the grid, $n = 2$. The two families are the rows and the columns, and two disjoint lines are in the same family, as part 4 says. The function `Families` of the program computes the classes from the rule of part 2. It returns an error if the rule does not give an equivalence relation:
@@ -99,7 +99,7 @@ is not $0$, and another basis of $L$ multiplies it by a nonzero number. So it gi
 $$ Q(x) = x_{12} x_{34} - x_{13} x_{24} + x_{14} x_{23}. $$ {#eq:shlt-klein}
 In the coordinates $x_{12}, -x_{13}, x_{14}$ and $x_{34}, x_{24}, x_{23}$ this is the form $x_1 y_1 + x_2 y_2 + x_3 y_3$. So @thm:shlt-two-families applies with $n = 3$. The polar space of $Q$ is the Klein quadric. It has rank $3$, and its maximal singular subspaces are planes. We call the map $\kappa$ the **Klein correspondence**.
 
-Let $e_{1234} = e_1 \wedge e_2 \wedge e_3 \wedge e_4$, and let $B$ be the bilinear form of $Q$. The key is the identity
+Let $e_{1234} = e_1 \wedge e_2 \wedge e_3 \wedge e_4$, and let $B$ be the bilinear form of $Q$. We use the identity
 $$ \omega \wedge \omega' = B(\omega, \omega') \, e_{1234} \qquad \text{for } \omega, \omega' \in \Lambda^2 E. $$ {#eq:shlt-wedge-form}
 To prove it, we compute both sides for $\omega = \sum x_{ij} e_{ij}$ and $\omega' = \sum x'_{ij} e_{ij}$. By part 4 of @prop:wedge-product-rules, $e_{ij} \wedge e_{kl} = 0$ if $\{i, j\}$ and $\{k, l\}$ meet, and
 $$ e_{12} \wedge e_{34} = e_{1234}, \qquad e_{13} \wedge e_{24} = -e_{1234}, \qquad e_{14} \wedge e_{23} = e_{1234}. $$
@@ -246,7 +246,7 @@ So the list is complete. A chain of different nonempty singular subspaces has th
 3. By part 2 the maximal singular subspaces are the stars and the sets $\mathrm{Pl}(W)$. A star $\mathrm{St}(p')$ contains $[p, W]$ if and only if $p' = p$, and $\mathrm{Pl}(W')$ contains it if and only if $W' = W$.
 :::
 
-For a field, @thm:shlt-klein shows that this polar space is the Klein quadric. Cameron notes two facts [@cameronpps, Section 8.2]. A classical polar space, in the sense of @sec:shlt-classification, in which each line lies in exactly two planes is a hyperbolic quadric. For a division ring that is not commutative, the line space is one of the exceptional polar spaces of rank $3$ of @sec:shlt-classification. He also gives a reason. The plane $\mathrm{St}(p)$ is a projective plane over $D$, and the plane $\mathrm{Pl}(W)$ is the dual of a projective plane over $D$, which is a plane over the opposite ring. If $D$ is not isomorphic to its opposite ring, then the polar space has planes that are not isomorphic, and this cannot happen in a classical polar space.
+For a field, @thm:shlt-klein shows that this polar space is the Klein quadric. Cameron notes two facts [@cameronpps, Section 8.2]. A classical polar space, in the sense of @sec:shlt-classification, in which each line lies in exactly two planes is a hyperbolic quadric. For a division ring that is not commutative, the line space is one of the exceptional polar spaces of rank $3$ of @sec:shlt-classification. For a $D$ that is not isomorphic to its opposite ring he also gives a reason. The plane $\mathrm{St}(p)$ is a projective plane over $D$, and the plane $\mathrm{Pl}(W)$ is the dual of a projective plane over $D$, which is a plane over the opposite ring. If $D$ is not isomorphic to its opposite ring, then the polar space has planes that are not isomorphic, and this cannot happen in a classical polar space.
 
 ::: check chk:shlt-klein
 1. Over $\mathbb{F}_2$, how many lines of $\mathbf{P}^3(\mathbb{F}_2)$ meet a given line $L$ in one point? Count it in $\mathbf{P}^3(\mathbb{F}_2)$, and then in the Klein quadric with @prop:shlt-residue and @ex:shlt-residue-grid.

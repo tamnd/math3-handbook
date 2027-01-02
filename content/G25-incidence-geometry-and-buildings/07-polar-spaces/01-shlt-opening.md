@@ -43,14 +43,14 @@ For a fixed $(a : b)$ the image of $\{(a : b)\} \times \mathbf{P}^1(F)$ is the s
 
 There are no other lines on the quadric. Let $B(X, X') = u_1 v_1' + u_1' v_1 - u_2 v_2' - u_2' v_2$, so that $Q(X + \lambda X') = Q(X) + \lambda B(X, X') + \lambda^2 Q(X')$ for $Q = u_1 v_1 - u_2 v_2$. Let $X$ and $X'$ be the images of $((a : b), (c : d))$ and $((a' : b'), (c' : d'))$. A computation gives
 $$ B(X, X') = (a b' - a' b)(c d' - c' d). $$
-If the two points are in different rows and in different columns, then $B(X, X') \ne 0$. Then $Q(X + \lambda X') = \lambda B(X, X')$ is $0$ only for $\lambda = 0$, so the line $XX'$ meets the quadric only in $X$ and $X'$. Each line on the quadric has two points on it, so these two points are in one row or in one column, and the line is this row or column.
+If the two points are in different rows and in different columns, then $B(X, X') \ne 0$. Then $Q(X + \lambda X') = \lambda B(X, X')$ is $0$ only for $\lambda = 0$, so the line $XX'$ meets the quadric only in $X$ and $X'$. A line on the quadric has $|F| + 1 \ge 3$ points, so any two of its points are in one row or in one column. So the line is this row or column.
 :::
 
 So the points of the quadric form a grid, as on a chess board with $|F| + 1$ rows and $|F| + 1$ columns. Each point lies on one row and on one column. Let $p$ be a point and $L$ a line with $p \notin L$. If $L$ is a row, then $L$ meets the column of $p$ in one point, and no other point of $L$ is on a line with $p$. If $L$ is a column, the same holds with the row of $p$. This is the sentence that we wanted:
 
 > A point $p$ off a line $L$ is joined by a line to exactly one point of $L$.
 
-Over the real numbers this explains the example of the point $(-1, 0, 0)$. Its column meets $L$ at infinity.
+Over the real numbers this explains the example of the point $(-1, 0, 0)$. Its row meets $L$ at infinity.
 
 ## Over a finite field
 

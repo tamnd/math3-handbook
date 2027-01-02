@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.27pt" height="166.73pt" viewBox="0 0 263.27 166.73">
 <!-- figure g25-shlt-exchange from figs/G25/g25-shlt-exchange.py, function plot; fig:shlt-exchange -->
-<metadata id="m3-figure">{"name": "g25-shlt-exchange", "source": "figs/G25/g25-shlt-exchange.py", "function": "plot", "labels": ["fig:shlt-exchange"], "sha256": "7a716c3a7f2b49993cce6f6fbe3da93b28dfcfe047f6e8a6aacffdf130a3dcc1", "alt": "A horizontal parallelogram M seen from the side, with a line H across it. A second parallelogram W stands upright on H and contains a point p above M. W and M have exactly the line H in common."}</metadata>
+<metadata id="m3-figure">{"name": "g25-shlt-exchange", "source": "figs/G25/g25-shlt-exchange.py", "function": "plot", "labels": ["fig:shlt-exchange"], "sha256": "5bc10738f23fc702906eea872d59356abcd2bdc333b077214c80474bb1457bad", "alt": "A horizontal parallelogram M seen from the side, with a line H across it. A second parallelogram W stands upright on H and contains a point p above M. W and M have exactly the line H in common."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -40,10 +40,10 @@
 </g>
 <path fill="#6e962c" d="M 121.18 58.88 C 121.18 57.78 120.29 56.89 119.19 56.89 C 118.09 56.89 117.2 57.78 117.2 58.88 C 117.2 59.98 118.09 60.87 119.19 60.87 C 120.29 60.87 121.18 59.98 121.18 58.88 Z M 121.18 58.88 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="231.804" y="134.225"/>
+<use xlink:href="#glyph-0-0" x="234.603" y="134.225"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="92.186" y="155.727"/>
+<use xlink:href="#glyph-0-1" x="122.886" y="148.106"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="38.399" y="69.783"/>

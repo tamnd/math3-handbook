@@ -2,7 +2,7 @@
 title: Which polar spaces are there?
 ---
 
-Chapter 3 ends with a complete answer for projective spaces: each one of dimension at least $3$ is $\mathbf{P}(V)$ for a vector space $V$ over a division ring (@thm:vebl-veblen-young). For polar spaces there is an answer of the same kind in rank at least $3$, due to Tits. This book does not prove it. This section states it in the form that Cameron gives [@cameronpps, Sections 7.3 and 7.6], and it says which parts of it the chapter has proved. As in Chapter 5, a *theorem* has its proof in this book, and a *stated* result comes from a source that we name and is not proved here. No proof in this book uses the stated results of this section.
+Chapter 3 ends with a complete answer for projective spaces: each one of dimension at least $3$ is $\mathbf{P}(V)$ for a vector space $V$ over a division ring (@thm:vebl-veblen-young). For polar spaces there is an answer of the same kind in rank at least $3$, due to Tits. This book does not prove it. This section states it in the form that Cameron gives [@cameronpps, Sections 7.3 and 7.6], and it says which parts of it the chapter has proved. As in Chapter 5, a result that is marked as *stated* comes from a source that we name and is not proved here. Each other result of the chapter has its proof in this book. No proof in this book uses the stated results of this section.
 
 ## Classical polar spaces
 
@@ -12,7 +12,7 @@ There is one more type of form. Cameron gives a short description of a pseudoqua
 
 ## The theorem of Tits
 
-Cameron works with two systems of axioms. The axioms of Tits speak about subspaces of all dimensions, and he calls a geometry that satisfies them a polar space of type T. The axioms of Buekenhout and Shult speak only about points and lines, and he shows that the two systems give the same spaces [@cameronpps, Theorem 7.7]. As @sec:shlt-axioms explains, an axiomatic polar space of finite rank satisfies the axioms of Buekenhout and Shult. So the following statement applies to it.
+Cameron works with two systems of axioms. The axioms of Tits speak about subspaces of all dimensions, and he calls a geometry that satisfies them a polar space of type T. The axioms of Buekenhout and Shult speak only about points and lines, and he states, and proves in part, that the two systems give the same spaces [@cameronpps, Theorem 7.7]. As @sec:shlt-axioms explains, an axiomatic polar space of finite rank satisfies the axioms of Buekenhout and Shult. So the following statement applies to it.
 
 ::: theorem thm:shlt-tits (Tits, rank at least four) {lean="none: stated, not proved in this book"}
 A polar space of type T having finite rank $n \ge 4$ is either classical, or defined by a pseudoquadratic form on a vector space over a division ring of characteristic $2$.
@@ -29,9 +29,9 @@ Tits also proved an analogue of the fundamental theorem of projective geometry o
 Any isomorphism between classical polar spaces of rank at least $3$, which are not of symplectic or orthogonal type in characteristic $2$, is induced by a semilinear transformation of the underlying vector spaces.
 :::
 
-This is Theorem 7.14 of [@cameronpps], stated here and not proved. The exception in characteristic $2$ is necessary. @exr:shlt-perfect shows that over a perfect field of characteristic $2$ a symplectic polar space and an orthogonal one are isomorphic, although their vector spaces have different dimensions.
+This is Theorem 7.14 of [@cameronpps], with rank at least $3$ in the place of his rank at least $2$. It is stated here and not proved. Cameron gives no proof, and we did not open the lecture notes of Tits. So the form for rank at least $3$ rests on the statement of Cameron and on the restriction that the next paragraph explains. The exception in characteristic $2$ is necessary. @exr:shlt-perfect shows that over a perfect field of characteristic $2$ a symplectic polar space and an orthogonal one are isomorphic, although their vector spaces have different dimensions.
 
-Cameron states the theorem for rank at least $2$, but the grid of @ex:shlt-grid shows that rank $2$ needs more conditions. Take the grid over $\mathbb{F}_5$, with six rows and six columns. Each permutation of the rows is an automorphism of the grid. Let $g$ exchange two rows and fix the other four rows and all columns. Suppose that a semilinear map induces $g$. The field $\mathbb{F}_5$ has no automorphism other than the identity, so the map is linear. It maps each column to itself and fixes four points of it. A linear map of a space of dimension $2$ that fixes three points of its projective line is a multiple of the identity. So $g$ fixes each point of the column, and this is a contradiction.
+Cameron states the theorem for rank at least $2$, but the grid of @ex:shlt-grid shows that rank $2$ needs more conditions. Take the grid over $\mathbb{F}_5$, with six rows and six columns. It is the polar space of the quadratic form $x_1 y_1 + x_2 y_2$ in characteristic $5$, so the exception of the theorem does not exclude it. Each permutation of the rows is an automorphism of the grid. Let $g$ exchange two rows and fix the other four rows and all columns. Suppose that a semilinear map induces $g$. The field $\mathbb{F}_5$ has no automorphism other than the identity, so the map is linear. It maps each column to itself and fixes four points of it. A linear map of a space of dimension $2$ that fixes three points of its projective line is a multiple of the identity. So the map fixes each point of the column. But $g$ exchanges the two points of the column on the two exchanged rows, a contradiction.
 
 ## What this chapter proved
 

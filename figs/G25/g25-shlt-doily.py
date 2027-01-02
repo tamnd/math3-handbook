@@ -93,7 +93,7 @@ def middle(line):
 STRAIGHT = [L for L in LINES if circumcentre(*(POS[v] for v in middle(L))) is None]
 assert len(STRAIGHT) == 10
 
-ALT = ("Fifteen points labelled by the pairs 12, 13, ..., 56. Five pairs with the letter 6 are the midpoints of the "
+ALT = ("Fifteen points labelled by the pairs 12, 13, ..., 56. Five pairs with the number 6 are the midpoints of the "
        "sides of a pentagon, five pairs are its vertices, and five pairs lie inside. The five sides of the pentagon and the five "
        "lines of a star inside it are straight, and five more lines are arcs. Each line joins three pairs that "
        "split the numbers 1 to 6.")
@@ -107,4 +107,4 @@ def plot(a):
         a.polyline(arc_points(POS[p], POS[m], POS[q]), color=color, width=0.9)
     for p in PAIRS:
         x, y = POS[p]
-        a.point(POS[p], name(p), pos=math.degrees(math.atan2(y, x)) + (0 if math.hypot(x, y) > 0.6 else 52), r=1.8)
+        a.point(POS[p], name(p), pos=math.degrees(math.atan2(y, x)) + (0 if math.hypot(x, y) > 0.6 else -39), r=1.8)
