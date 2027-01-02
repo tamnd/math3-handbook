@@ -29,7 +29,7 @@ where each $V_j \neq 0$ is stable under $\Gamma$, and each $(T_i)_s$ is a scalar
 Apply the common triangular basis to the commuting operators $T|_{V_j}$ with $T \in \Gamma$, for each $j$, and put the bases of $V_1, \dots, V_r$ together. In this basis each $T \in \Gamma$ is block diagonal with upper triangular blocks, so it is upper triangular. Each $T_s$ is block diagonal with scalar blocks, so it is diagonal. The operator $T_u = T_s^{-1}T$ is upper triangular. It is unipotent, so its eigenvalues, which are its diagonal entries, are all $1$. So $T = T_sT_u$ has the same diagonal entries as $T_s$, and $T_s$ is the diagonal part of $T$.
 :::
 
-The lemma needs the semisimple parts in part 2. A common triangular basis does not give diagonal semisimple parts on its own: in the basis $e_1, e_2$ the matrix with the rows $(1, 1)$ and $(0, 2)$ is triangular, but its semisimple part is the matrix itself, which is not diagonal.
+The lemma needs the semisimple parts in part 2. A common triangular basis does not give diagonal semisimple parts on its own. For example, in the basis $e_1, e_2$ the matrix with the rows $(1, 1)$ and $(0, 2)$ is triangular. Its eigenvalues $1$ and $2$ are distinct, so its semisimple part is the matrix itself, which is not diagonal.
 
 ## The splitting
 

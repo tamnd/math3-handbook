@@ -145,7 +145,7 @@ so $1 + N \in \mathrm{SL}_2$, and $1 + N$ is unipotent. Conversely, for $g \in (
 
 *The polynomial is irreducible.* A factorization of the homogeneous polynomial $a^2 + bc$ has two linear factors $(\alpha a + \beta b + \gamma c)(\alpha' a + \beta' b + \gamma' c)$. The coefficient of $b^2$ gives $\beta\beta' = 0$. We may take $\beta = 0$; then the coefficient $\beta'\gamma$ of $bc$ is $1$, so $\beta' \neq 0$ and $\gamma \neq 0$, and the coefficient $\gamma\gamma'$ of $c^2$ gives $\gamma' = 0$. The coefficient $\alpha\beta'$ of $ab$ gives $\alpha = 0$, and the coefficient $\alpha'\gamma$ of $ac$ gives $\alpha' = 0$. Then the coefficient $\alpha\alpha'$ of $a^2$ is $0$, not $1$. This argument works in each characteristic.
 
-So the ideal $(a^2 + bc)$ of $k[a, b, c]$ is prime, and by the Nullstellensatz it is the ideal of its zero set $Z$. Hence $Z$ is irreducible, and $k[Z] = k[a, b, c]/(a^2 + bc)$. In its field of fractions $c = -a^2/b$, and $a$ and $b$ are algebraically independent, since no nonzero polynomial in $a$ and $b$ alone is a multiple of $a^2 + bc$. So $\dim Z = 2$. This agrees with @ex:lnag-nilpotent-orbits for $n = 2$: the orbit of $E_{12}$ has the dimension $4 - 2 = 2$.
+So the ideal $(a^2 + bc)$ of $k[a, b, c]$ is prime, and by the Nullstellensatz it is the ideal of its zero set $Z$. Hence $Z$ is irreducible, and $k[Z] = k[a, b, c]/(a^2 + bc)$. In its field of fractions $c = -a^2/b$, and $a$ and $b$ are algebraically independent, since no nonzero element of $k[a, b]$ is a multiple of $a^2 + bc$. So $\dim Z = 2$. This agrees with @ex:lnag-nilpotent-orbits for $n = 2$: the orbit of $E_{12}$ has the dimension $4 - 2 = 2$.
 :::
 
 ::: solution exr:jdgr-compute
