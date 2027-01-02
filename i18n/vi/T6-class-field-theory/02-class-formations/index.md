@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Cho $L/K$ là một mở rộng Galois hữu hạn với nhóm $G$. Lý thuyết trường lớp mô tả nhóm đã abel hóa $G^{\mathrm{ab}}$ bằng một thương $C_K/N_{L/K}C_L$ của một môđun của trường cơ sở. Với một trường địa phương, môđun này là nhóm nhân, và với một trường số, nó là nhóm các lớp idele. Chương này chứng minh phần của lý thuyết chỉ thuộc về lý thuyết nhóm. Phần này như nhau với các trường địa phương và các trường toàn cục.
 
-Công cụ là tích cup trên các nhóm Tate của Chương 1, ở mọi bậc. Định lý Tate nói như sau. Giả sử với mỗi nhóm con $H$ ta có $H^1(H, C) = 0$ và $H^2(H, C)$ là nhóm cyclic cấp $\lvert H \rvert$, với một phần tử sinh tương thích $u$. Khi đó tích cup với $u$ là một đẳng cấu từ $\widehat{H}^q(G, \mathbb{Z})$ lên $\widehat{H}^{q+2}(G, C)$. Ở bậc $-2$ đây là một đẳng cấu $G^{\mathrm{ab}} \cong C^G/N_GC$.
+Công cụ là tích cup trên các nhóm Tate của Chương 1, ở mọi bậc. Định lý của Tate nói như sau. Giả sử với mỗi nhóm con $H$ ta có $H^1(H, C) = 0$ và $H^2(H, C)$ là nhóm cyclic cấp $\lvert H \rvert$, với một phần tử sinh tương thích $u$. Khi đó tích cup với $u$ là một đẳng cấu từ $\widehat{H}^q(G, \mathbb{Z})$ lên $\widehat{H}^{q+2}(G, C)$. Ở bậc $-2$ đây là một đẳng cấu $G^{\mathrm{ab}} \cong C^G/N_GC$.
 
 Một thành hệ lớp gom các dữ kiện này cho mọi tầng của một nhóm profinite cùng một lúc. Các ánh xạ thuận nghịch của nó tương thích với các phép chiếu, các chuẩn, các đồng cấu chuyển và phép liên hợp. Các nhóm chuẩn của nó chỉ thấy mở rộng con abel lớn nhất. Các trường hữu hạn, với $G = \widehat{\mathbb{Z}}$ và $C = \mathbb{Z}$, là mô hình, và mọi dấu trong chương đều được kiểm tra trên chúng.
 
@@ -21,7 +21,7 @@ Các trường $K_m$ của thành hệ lớp $(\widehat{\mathbb{Z}}, \mathbb{Z})
 Sau chương này, bạn có thể:
 
 - tính các tích cup của các nhóm Tate ở các bậc thấp bằng các đối chu trình tường minh, và dùng các quy tắc của chúng: tính tự nhiên, các dấu với đồng cấu nối, tính kết hợp, tính giao hoán phân bậc, ánh xạ hạn chế và ánh xạ đối hạn chế;
-- phát biểu và chứng minh định lý Tate với môđun tách $C(u)$, và suy ra $G^{\mathrm{ab}} \cong C^G/N_GC$ từ định lý đó;
+- phát biểu và chứng minh định lý của Tate với môđun tách $C(u)$, và suy ra $G^{\mathrm{ab}} \cong C^G/N_GC$ từ định lý đó;
 - kiểm tra các tiên đề của một thành hệ lớp, và tìm các lớp cơ bản và các bất biến của nó trong một tháp trường;
 - định nghĩa ánh xạ thuận nghịch của một tầng chuẩn tắc, chứng minh rằng nó là một đẳng cấu, và tính nó bằng các đặc trưng;
 - dùng bốn quy tắc của ánh xạ thuận nghịch và định lý giới hạn chuẩn để tìm các nhóm chuẩn.

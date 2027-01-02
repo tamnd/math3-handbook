@@ -42,7 +42,7 @@ Với một trường địa phương, câu trả lời sẽ cho một đẳng c
 
 Để có thể đặt câu hỏi này một cách đúng đắn, trước hết ta cần một tích cup ở các bậc âm. Theo @prop:tcoh-agree và @prop:grco-h1-homology, nhóm $G^{\mathrm{ab}}$ là $H_1(G, \mathbb{Z}) = \widehat{H}^{-2}(G, \mathbb{Z})$, và $C^G/N_GC$ là $\widehat{H}^0(G, C)$. Vậy ta cần một tích
 $$ \widehat{H}^{-2}(G, \mathbb{Z}) \times \widehat{H}^{2}(G, C) \to \widehat{H}^{0}(G, C) . $$
-Tích cup của A10 (@def:grco-cup) chỉ có ở các bậc từ $0$ trở lên. Mục 2.2 mở rộng nó đến mọi bậc. Mục 2.3 trả lời câu hỏi bằng định lý Tate. Câu trả lời là có nếu điều kiện cũng đúng với mọi nhóm con, cùng với $H^1 = 0$. Các Mục 2.4 đến 2.7 biến câu trả lời thành một lý thuyết về các thành hệ lớp, trong đó các trường hữu hạn là ví dụ đầu tiên.
+Tích cup của A10 (@def:grco-cup) chỉ có ở các bậc từ $0$ trở lên. Mục 2.2 mở rộng nó đến mọi bậc. Mục 2.3 trả lời câu hỏi bằng định lý của Tate. Câu trả lời là có nếu điều kiện cũng đúng với mọi nhóm con, cùng với $H^1 = 0$. Các Mục 2.4 đến 2.7 biến câu trả lời thành một lý thuyết về các thành hệ lớp, trong đó các trường hữu hạn là ví dụ đầu tiên.
 
 ::: check chk:clfm-opening
 1. Với $G = \operatorname{Gal}(k_6/k)$, những đặc trưng $\chi$ nào làm cho $\delta\chi$ là một phần tử sinh của $H^2(G, \mathbb{Z})$?
