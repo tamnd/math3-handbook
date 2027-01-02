@@ -1,0 +1,4 @@
+# The labels of figs/C13/c13-gssc-opening.py in Vietnamese.
+'$\text{mean of } X_k^2$': '$\text{trung bình của } X_k^2$'
+alt:
+  c13-gssc-opening: "Hai khung. Bên trái: một quỹ đạo lởm chởm gồm 300 bước, xuất phát tại 3, rơi xuống dải từ trừ 1 đến 1 trong khoảng mười bước, rồi lang thang giữa khoảng trừ 2.2 và 2.1, phần lớn thời gian ở trong dải. Bên phải: trung bình chạy của bình phương theo thời gian trên thang lôgarit từ 10 đến một triệu. Nó bắt đầu gần 3.0, giảm xuống, và ổn định trên đường nét đứt tại 1."

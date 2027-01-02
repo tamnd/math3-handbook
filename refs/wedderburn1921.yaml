@@ -1,0 +1,12 @@
+key: wedderburn1921
+type: article
+authors: [J. H. M. Wedderburn]
+title: On division algebras
+journal: Transactions of the American Mathematical Society
+volume: 22
+number: 2
+year: 1921
+pages: 129-135
+doi: 10.1090/S0002-9947-1921-1501164-3
+open: true
+note: Proves that every division algebra of degree 3 over its center is a cyclic algebra.

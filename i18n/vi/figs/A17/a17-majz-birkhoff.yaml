@@ -1,0 +1,8 @@
+# The labels of figs/A17/a17-majz-birkhoff.py in Vietnamese.
+'$D$': '$D$'
+'$=$': '$=$'
+'$\tfrac{1}{2}$': '$\tfrac{1}{2}$'
+'$+$': '$+$'
+'$\tfrac{1}{4}$': '$\tfrac{1}{4}$'
+alt:
+  a17-majz-birkhoff: "Bốn lưới 3 nhân 3 trên một hàng, nối với nhau bằng các dấu bằng, cộng và cộng, với các trọng số 1/2, 1/4 và 1/4 đứng trước ba lưới sau. Trong lưới thứ nhất, ma trận D, mỗi ô chứa một hình vuông tô bóng có diện tích bằng phần tử ở ô đó: các nửa hình vuông trên đường chéo và bên dưới đường chéo trong các hàng 1 và 2, các phần tư hình vuông tại các vị trí (1, 2), (1, 3) và (3, 2), và ba phần tư hình vuông tại (3, 3). Ba lưới còn lại là các ma trận hoán vị với các ô được tô bóng kín: đường chéo; các vị trí (1, 2), (2, 1) và (3, 3); và các vị trí (1, 3), (2, 1) và (3, 2)."

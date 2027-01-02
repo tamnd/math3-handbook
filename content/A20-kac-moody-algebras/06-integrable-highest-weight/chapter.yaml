@@ -1,0 +1,5 @@
+title: Integrable highest weight modules
+budget: 30
+concepts: [category-o, integrable-module, kac-moody-dominant-weight, maximal-weight, contravariant-hermitian-form, unitary-highest-weight-module]
+figures: [a20-ihwm-opening, a20-ihwm-cones, a20-ihwm-local-series, a20-ihwm-parabola, a20-ihwm-strings, a20-ihwm-unitary, a20-ihwm-levels]
+sources: [kac1990, carter2005, bernstein1971, bernstein1976, kac1974, kacpeterson1984, kacpeterson1984b, mathlib2026]

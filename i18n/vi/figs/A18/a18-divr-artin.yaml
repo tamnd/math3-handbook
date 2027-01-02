@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-divr-artin.py in Vietnamese.
+alt:
+  a18-divr-artin: "Một ma trận ba nhân ba. Các cột ứng với 1, theta và theta bình phương, các hàng ứng với 1, sigma và sigma bình phương. Hàng thứ nhất là 1, theta, theta bình phương; hàng thứ hai là 1, theta bình phương trừ 2, 3 trừ theta trừ theta bình phương; hàng thứ ba là 1, 1 trừ theta trừ theta bình phương, 2 cộng theta."

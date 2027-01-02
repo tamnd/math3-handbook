@@ -1,0 +1,4 @@
+# The labels of figs/D15/d15-mcmc-cftp.py in Vietnamese.
+'time': 'thời điểm'
+alt:
+  d15-mcmc-cftp: "Bốn hàng, mỗi hàng cho một lượt, có nhãn T = 1, T = 2, T = 4 và T = 8 từ trên xuống dưới, trên một trục thời gian chung từ -8 tới 0. Các đường nhạt đánh dấu các mức 0 và 4 trong mỗi hàng, với các số 0 và 4 ở đầu bên trái của mỗi hàng. Trong mỗi hàng, hai đường chạy từ thời điểm -T tới thời điểm 0: đường phía trên là số spin +1 của bản sao trên, bắt đầu tại 4, và đường phía dưới, nét đứt, là số đó của bản sao dưới, bắt đầu tại 0. Trong ba hàng đầu, hai đường kết thúc ở hai giá trị khác nhau. Trong hàng cuối, đường phía trên giảm từng bước từ 4 xuống 0 và chạm 0 tại thời điểm -3, nơi một chấm đánh dấu chỗ gặp nhau. Từ đó cả hai đường chạy cùng nhau và kết thúc tại 1."

@@ -1,0 +1,11 @@
+key: warnock1972
+type: inproceedings
+authors: [Tony T. Warnock]
+title: Computational investigations of low-discrepancy point sets
+booktitle: Applications of Number Theory to Numerical Analysis
+publisher: Academic Press
+year: 1972
+pages: 319-343
+doi: 10.1016/B978-0-12-775950-0.50015-7
+open: false
+note: Computes the L2 discrepancy of point sets by a closed formula in the coordinates of the points, now called Warnock's formula. The data are those of Crossref.

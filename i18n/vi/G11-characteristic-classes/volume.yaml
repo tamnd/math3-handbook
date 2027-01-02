@@ -1,0 +1,23 @@
+code: G11
+title: Các lớp đặc trưng
+slug: characteristic-classes
+level: graduate
+budget: 400
+prerequisites: [G8, G9]
+lean_lib: G11
+chapters:
+  - 01-classifying-spaces
+  - 02-stiefel-whitney
+  - 03-thom-euler
+  - 04-chern-classes-topology
+  - 05-pontryagin-classes
+  - 06-chern-weil
+  - 07-cobordism-rings
+  - 08-topological-k-theory
+  - 09-bott-periodicity
+  - 10-signature-theorem
+  - 11-atiyah-singer
+source: content/G11-characteristic-classes/volume.yaml
+source_hash: "79a2142f"
+translator: agent
+reviewed_by: ""

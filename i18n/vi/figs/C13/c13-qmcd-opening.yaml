@@ -1,0 +1,6 @@
+# The labels of figs/C13/c13-qmcd-opening.py in Vietnamese.
+'random': 'ngẫu nhiên'
+'grid': 'tâm ô'
+'Halton': 'Halton'
+alt:
+  c13-qmcd-opening: "Ba hình vuông đơn vị đặt cạnh nhau, mỗi hình có 256 chấm. Bên trái: các chấm ngẫu nhiên, có những cụm và những vùng trống thấy rõ. Ở giữa: 16 nhân 16 chấm xếp đều thành hàng và cột. Bên phải: các chấm Halton, trải đều, không có vùng trống lớn và không có hàng nào thấy rõ."

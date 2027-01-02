@@ -1,0 +1,9 @@
+key: milne2020
+type: notes
+authors: [James S. Milne]
+title: Class Field Theory
+version: "4.03"
+year: 2020
+url: https://www.jmilne.org/math/CourseNotes/CFT.pdf
+open: true
+note: Course notes, version 4.03 of August 6, 2020. Chapter II has the cohomology of finite groups, the splitting module and Tate's theorem (Theorem 3.11). Chapter III, Proposition 3.6, has the formula of the local Artin map with a character. The notes of Chapter II and of the introduction tell the early history of cohomology in class field theory.

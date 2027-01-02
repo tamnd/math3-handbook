@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-divr-cubic.py in Vietnamese.
+alt:
+  a18-divr-cubic: "Đồ thị của f của X bằng X lập phương cộng X bình phương trừ 2 X trừ 1, từ trừ 2,2 tới 1,6. Đồ thị cắt trục tại theta 1 gần 1,247, theta 2 gần trừ 0,445 và theta 3 gần trừ 1,802. Trên một dòng thứ hai dưới đồ thị, các mũi tên cong cho thấy ánh xạ biến x thành x bình phương trừ 2 đưa theta 1 tới theta 2, theta 2 tới theta 3 và theta 3 tới theta 1."

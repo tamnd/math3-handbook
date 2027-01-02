@@ -1,0 +1,20 @@
+# The labels of figs/A11/a11-front-chapter-graph.py in Vietnamese.
+'1 Group schemes': '1 Lược đồ nhóm'
+'2 Linear groups': '2 Nhóm tuyến tính'
+'3 Jordan': '3 Phân tích Jordan'
+'4 Tori': '4 Xuyến'
+'5 Quotients': '5 Thương'
+'6 Borel subgroups': '6 Nhóm con Borel'
+'7 Root data': '7 Dữ liệu nghiệm'
+'8 Bruhat': '8 Bruhat'
+'9 Isomorphism': '9 Đẳng cấu'
+'10 Existence': '10 Sự tồn tại'
+'11 Representations': '11 Biểu diễn'
+'12 Forms, dual group': '12 Dạng, nhóm đối ngẫu'
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+'Part V': 'Phần V'
+alt:
+  a11-front-chapter-graph: "Mười hai ô, mỗi ô cho một chương, xếp thành bốn hàng đọc theo hình con rắn. Hàng trên cùng có các Chương 1, 2, 3 và 4, với các mũi tên đi từ trái sang phải. Chương 4 có một mũi tên đi xuống Chương 5 ở đầu bên phải của hàng thứ hai, và hàng này đi ngược sang trái qua các Chương 6, 7 và 8. Chương 8 có một mũi tên đi xuống Chương 9 ở đầu bên trái của hàng thứ ba, hàng này đi sang phải qua các Chương 10 và 11. Chương 10 cũng có một mũi tên đi xuống Chương 12 ở hàng dưới cùng. Mỗi ô ghi tên phần của nó ở dòng thứ hai, và các ô của cùng một phần có chung một màu."

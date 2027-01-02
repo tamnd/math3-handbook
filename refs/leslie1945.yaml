@@ -1,0 +1,12 @@
+key: leslie1945
+type: article
+authors: [P. H. Leslie]
+title: On the Use of Matrices in Certain Population Mathematics
+journal: Biometrika
+volume: 33
+number: 3
+pages: 183-212
+year: 1945
+doi: 10.1093/biomet/33.3.183
+open: false
+note: Introduces the matrix with fertilities in the first row and survival probabilities under the diagonal, and studies its characteristic equation and its stable age distribution. We know its content through the account of Bacaër, Chapter 25.

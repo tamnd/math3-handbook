@@ -1,0 +1,14 @@
+key: vonstengel1996
+type: article
+authors: [Bernhard von Stengel]
+last_names: [von Stengel]
+title: Efficient Computation of Behavior Strategies
+journal: Games and Economic Behavior
+volume: "14"
+number: "2"
+year: 1996
+pages: 220-246
+doi: 10.1006/game.1996.0050
+url: http://www.maths.lse.ac.uk/Personal/stengel/TEXTE/geb1996a.pdf
+open: true
+note: The sequence form. Realization plans are the nonnegative solutions of Ex = e, they give behavior strategies, and the optimal strategies of a zero-sum game with perfect recall solve a linear program of the size of the tree. Read Sections 1 to 5 and the end of Section 7 in the copy on the author's site.

@@ -1,0 +1,11 @@
+key: chenliuvigoda2021
+type: inproceedings
+authors: [Zongchen Chen, Kuikui Liu, Eric Vigoda]
+title: "Optimal mixing of Glauber dynamics: entropy factorization via high-dimensional expansion"
+venue: Proceedings of the 53rd Annual ACM SIGACT Symposium on Theory of Computing (STOC '21)
+pages: 1537-1550
+year: 2021
+doi: 10.1145/3406325.3451035
+url: https://arxiv.org/abs/2011.02075
+open: true
+note: Proves O(n log n) mixing of Glauber dynamics for the hardcore model below the uniqueness threshold on graphs of bounded degree, by the factorization of entropy.

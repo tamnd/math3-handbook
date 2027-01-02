@@ -1,0 +1,5 @@
+# Labels and alt text of figs/C23/c23-epst-extinction.py in Vietnamese.
+'$1 - q,\ \text{exponential}$': '$1 - q,\ \text{phân phối mũ}$'
+'$1 - q = z,\ \text{constant}$': '$1 - q = z,\ \text{hằng số}$'
+alt:
+  c23-epst-extinction: "R0 từ 0 đến 4 theo chiều ngang, xác suất từ 0 đến 1 theo chiều dọc. Mọi đường cong đều bằng 0 cho đến R0 = 1. Đường cong cho các thời gian lây nhiễm hằng số tăng nhanh nhất, đến 0.80 tại R0 = 2. Đường cong cho các thời gian có phân phối mũ tăng đến 0.5 tại R0 = 2 và 0.75 tại R0 = 4. Đường cong cho các thời gian hằng số cũng là quy mô z của một đợt bùng phát lớn."

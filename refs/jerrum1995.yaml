@@ -1,0 +1,12 @@
+key: jerrum1995
+type: article
+authors: [Mark Jerrum]
+title: A very simple algorithm for estimating the number of k-colorings of a low-degree graph
+journal: Random Structures & Algorithms
+volume: 7
+number: 2
+year: 1995
+pages: 157-165
+doi: 10.1002/rsa.3240070205
+open: false
+note: Proves that Glauber dynamics for the proper q-colourings of a graph of maximum degree Δ mixes in O(n log n) steps when q > 2Δ, and uses the chain to count colourings approximately.

@@ -1,0 +1,12 @@
+key: owen1997a
+type: article
+authors: [Art B. Owen]
+title: Scrambled net variance for integrals of smooth functions
+journal: The Annals of Statistics
+volume: 25
+number: 4
+year: 1997
+pages: 1541-1562
+doi: 10.1214/aos/1031594731
+open: true
+note: Proves that scrambled net quadrature has a root mean square error of order n to the power -3/2 times a power of log n for smooth integrands. The data are those of Crossref.

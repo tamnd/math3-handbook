@@ -1,0 +1,16 @@
+# The labels of figs/A17/a17-shor-region.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$\gamma_1$': '$\gamma_1$'
+'$\gamma_3$': '$\gamma_3$'
+'$4$': '$4$'
+'$5$': '$5$'
+'$6$': '$6$'
+'$7$': '$7$'
+'$0$': '$0$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$1, 2$': '$1, 2$'
+'$1, 3$': '$1, 3$'
+'$\gamma_2 = \gamma_3$': '$\gamma_2 = \gamma_3$'
+alt:
+  a17-shor-region: "Một đồ thị với gamma_1 từ 4 đến 7 trên trục ngang và gamma_3 từ 0 đến 3 trên trục dọc. Một hình lục giác được tô bóng có các đỉnh (4, 3), (4, 2), (6, 0), (7, 0), (7, 1) và (6, 2), theo các tọa độ gamma_1 và gamma_3. Mỗi cạnh mang số của các dạng của định lý Lidskii cho cạnh đó, và cạnh từ (4, 3) tới (6, 2), nơi gamma_2 = gamma_3, là nét đứt. Nhiều chấm nhỏ, là phổ của các tổng ngẫu nhiên, phủ kín hình lục giác."

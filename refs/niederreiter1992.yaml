@@ -1,0 +1,11 @@
+key: niederreiter1992
+type: book
+authors: [Harald Niederreiter]
+title: Random Number Generation and Quasi-Monte Carlo Methods
+publisher: Society for Industrial and Applied Mathematics
+series: CBMS-NSF Regional Conference Series in Applied Mathematics 63
+year: 1992
+isbn: 978-0-89871-295-7
+doi: 10.1137/1.9781611970081
+open: false
+note: The classic monograph on discrepancy, the inequality of Koksma and Hlawka, (t,m,s)-nets, (t,s)-sequences, lattice rules and pseudorandom numbers. The data are those of Crossref.

@@ -1,0 +1,6 @@
+# Labels and alt text of figs/C23/c23-popm-convergence.py in Vietnamese.
+'class 1': 'lớp 1'
+'class 2': 'lớp 2'
+'class 3': 'lớp 3'
+alt:
+  c23-popm-convergence: "Một tam giác đều có các đỉnh ứng với trường hợp mọi cá thể thuộc lớp 1 (dưới bên trái), lớp 2 (dưới bên phải) và lớp 3 (trên cùng). Một đường gấp khúc bắt đầu tại đỉnh trên cùng và đi qua hai đỉnh còn lại; hai đường nữa bắt đầu tại tâm và tại trung điểm của cạnh bên phải. Lúc đầu chúng nhảy qua lại giữa các cạnh, sau đó xoay quanh một chấm đen gần góc dưới bên trái, tại phân bố ổn định w, và kết thúc tại đó."

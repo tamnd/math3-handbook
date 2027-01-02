@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Tính đồng dạng có một câu trả lời đầy đủ: hai ma trận đồng dạng đúng khi chúng có cùng dạng Jordan. Với tính đồng dạng unita, ta cần những số nhìn thấy cả chuyển vị liên hợp. Vết của $A^*A$ là một số như vậy (@eq:usim-frobenius-invariant). Mục này tìm tất cả các số ấy.
+Tính đồng dạng có một câu trả lời đầy đủ: hai ma trận đồng dạng khi và chỉ khi chúng có cùng dạng Jordan. Với tính đồng dạng unita, ta cần những số nhìn thấy cả chuyển vị liên hợp. Vết của $A^*A$ là một số như vậy (@eq:usim-frobenius-invariant). Mục này tìm tất cả các số ấy.
 
 ## Vết của các từ
 
