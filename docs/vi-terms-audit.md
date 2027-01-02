@@ -8530,6 +8530,7 @@ Terms that the plan homes, by chapter:
 | 6 | Bayesian game; type; common prior; Bayes-Nash equilibrium; knowledge operator | trò chơi Bayes; kiểu; tiên nghiệm chung; cân bằng Bayes-Nash; toán tử tri thức |
 | 6 | common knowledge; agreement theorem; second-price auction; first-price auction; purification | tri thức chung; định lý đồng thuận; đấu giá giá thứ hai; đấu giá giá thứ nhất; phép làm thuần |
 | 6 | global game; signaling game; perfect Bayesian equilibrium; separating equilibrium; pooling equilibrium | trò chơi toàn cục; trò chơi phát tín hiệu; cân bằng Bayes hoàn hảo; cân bằng tách; cân bằng gộp |
+| 6 | ex ante payoff; ex ante form | lợi ích ex ante; dạng ex ante. The Latin words stay as in the English, so tiên nghiệm means only prior, as in tiên nghiệm chung |
 | 7 | repeated game; minmax payoff; individually rational payoff; feasible payoff; grim trigger | trò chơi lặp; lợi ích minmax; lợi ích hợp lý cá nhân; lợi ích khả thi; chiến lược trừng phạt vĩnh viễn |
 | 7 | tit for tat; public randomization; folk theorem; enforceable payoff | ăn miếng trả miếng; ngẫu nhiên hóa công khai; định lý dân gian; lợi ích cưỡng chế được |
 | 7 | self-generating set; game with incomplete information on one side; concavification; nonrevealing strategy | tập tự sinh; trò chơi thông tin không đầy đủ một phía; phép lõm hóa; chiến lược không tiết lộ |
