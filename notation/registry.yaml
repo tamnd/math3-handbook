@@ -305,6 +305,8 @@ symbols:
     concept: identity-matrix
     volume: A1
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'an infectious time, and the count $I(t)$ of infectious persons'
       - scope: P8/10-chaining
         meaning: 'the entropy integral, the integral of the square root of log N(T, d, e) over e > 0'
       - scope: F6/10-monoidal-closed
@@ -336,6 +338,8 @@ symbols:
     concept: elementary-matrix
     volume: A1
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the probability $P(T = k)$'
       - scope: P8/09-vc-dimension
         meaning: 'the empirical measure of the sample X_1, \dots, X_N, as P_N'
       - meaning: the path graph with n vertices, as P_n
@@ -990,6 +994,8 @@ symbols:
     concept: eigenspace
     volume: A1
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the mean for the start $I(0) = k$'
       - scope: G24/06-homothety-spiral
         meaning: 'the outer centre of similitude of the circles omega_i and omega_j, as E_{ij}'
         concept: centre-of-similitude
@@ -1035,6 +1041,8 @@ symbols:
     concept: graph-laplacian
     volume: A1
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the law of the infectious time; in Section 5.6 a set of jumps and a Lipschitz constant'
       - scope: P5/05-source-coding
         meaning: 'the mean length of a code; L_n is the least one for blocks of n letters'
       - scope: C4/12-nonconvex
@@ -1636,6 +1644,8 @@ symbols:
     concept: condition-number
     volume: A1
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the limit $\ln \lambda - 1 + 1/\lambda$'
       - scope: P7
         meaning: 'the kernel of a sufficient statistic, the law of X given T = t, as \kappa(t, B)'
       - scope: N2/03-curves
@@ -1881,6 +1891,8 @@ symbols:
     concept: normal-curve
     volume: S22
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the limit of $m_n/n$'
       - scope: A14/06-algebras-and-congruences
         meaning: 'the monolith of a subdirectly irreducible algebra'
       - scope: C17/12-path-following
@@ -1958,6 +1970,8 @@ symbols:
     concept: z-score
     volume: S22
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the final fraction of a major outbreak'
       - scope: C8/04-small-oscillations
         meaning: the height of the moving pivot of a pendulum
       - scope: P4/07-renewal-theory
@@ -4265,6 +4279,8 @@ symbols:
     concept: hypercube-graph
     volume: D1
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the thresholds in increasing order'
       - scope: G9/08-cobordism
         meaning: 'the form Q_M on the middle cohomology of a closed oriented manifold M'
       - meaning: the quadratic residue tournament on the residues modulo a prime p
@@ -6175,6 +6191,8 @@ symbols:
     concept: exterior-power
     volume: A2
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the number of thresholds at most $a$'
       - scope: T5/10-positive-characteristic
         meaning: 'the polynomial of Carlitz for a in F_q[t], as C_a(x)'
       - meaning: the real Jordan block with k diagonal blocks for the pair a ± bi
@@ -8451,6 +8469,8 @@ symbols:
     concept: smith-normal-form
     volume: A4
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the distance $\lvert x_n(t) - x(t) \rvert$'
       - scope: P8/11-applications
         meaning: 'the largest distance of two points of a set T with the same measurements, as \Delta_A(T)'
       - scope: D7/12-hypergraph-containers
@@ -8593,6 +8613,8 @@ symbols:
     concept: standard-model-floating-point
     volume: C3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the point $\lambda (n - \ell)/n$'
       - scope: C3/10-arnoldi-lanczos
         meaning: a Ritz value theta_i, an eigenvalue of H_k or T_k
       - meaning: the shift of a path by n steps, as \theta_n
@@ -8662,6 +8684,8 @@ symbols:
     concept: wy-representation
     volume: C3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the final size, without the first cases'
       - scope: A20/04-real-imaginary-roots
         meaning: 'the group of the translations t_beta with beta in M'
       - scope: P5/05-source-coding
@@ -8868,6 +8892,8 @@ symbols:
     concept: pivot-growth-factor
     volume: C3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the sum $I_1 + \dots + I_k$'
       - scope: C3/11-gmres
         meaning: the matrix W_k of the left vectors w_1, ..., w_k of the Lanczos biorthogonalization
       - scope: F5
@@ -8910,6 +8936,8 @@ symbols:
     concept: blocked-algorithm
     volume: C3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the drift; in Section 5.7 with an index, a rate of infection'
       - scope: C4/11-stochastic-gradient
         meaning: 'the size of a mini-batch'
       - scope: P4/02-countable-chains
@@ -8931,6 +8959,8 @@ symbols:
     concept: bunch-kaufman-pivoting
     volume: C3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: '$n$ times the contact rate per pair; in Section 5.7 the rate of the SIS chain'
       - scope: C21/03-nash-fixed-points
         meaning: 'a Sperner labeling of the grid V_k, which gives each point a label in its support'
       - scope: P7/05-m-estimators
@@ -9687,6 +9717,8 @@ symbols:
     concept: cooks-distance
     volume: P2
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'a term of the mean time in the exact formula of Section 5.7'
       - scope: T8/04-lindemann-weierstrass
         meaning: 'the product of the numbers l\alpha_i - l\alpha_k over the k different from i'
       - scope: D7/10-flag-algebras
@@ -13331,6 +13363,8 @@ symbols:
     meaning: the floor alpha sigma^2/(2 - alpha) of a constant step on the mean example
     volume: C4
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the function $1 - e^{-a}$; in Section 5.6 a finite set'
       - scope: P4/03-harmonic-drift
         meaning: a set of states, finite in the criteria, outside which a drift condition holds
       - scope: C8/10-liouville-arnold
@@ -13523,6 +13557,8 @@ symbols:
     local:
       - scope: C21/04-computing-equilibria
         meaning: 'the golden ratio'
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the Laplace transform $\theta \mapsto E e^{-\theta I}$'
       - scope: C21/03-nash-fixed-points
         meaning: 'the Nash map of a finite game, which moves each mixed strategy toward the pure strategies with a gain'
       - scope: C17/12-path-following
@@ -14261,6 +14297,8 @@ symbols:
     meaning: the closed nonorientable surface N_h of genus h, the surface of the word a_1^2 ... a_h^2
     volume: G5
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the total progeny of the branching process with $m$ ancestors'
       - scope: G24/06-homothety-spiral
         meaning: 'the Nagel point of a triangle ABC, as N_a'
         concept: nagel-point
@@ -14555,6 +14593,8 @@ symbols:
     meaning: the probability 1 - p of a failure
     volume: P3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the extinction probability of the branching process'
       - scope: G14/07-riemann-roch-surfaces
         meaning: 'the irregularity h^1(X, \mathcal{O}_X) of a surface, and in Section 7.8 the number of elements of a finite field'
         concept: irregularity-of-surface
@@ -14611,6 +14651,8 @@ symbols:
     meaning: a ratio of two probabilities or two rates
     volume: P3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the fraction $1 - z$ that escapes'
       - scope: C13/02-generating-random-variables
         meaning: 'the rate of a Poisson process on the line'
       - scope: D14/12-hardness-of-approximation
@@ -14722,6 +14764,8 @@ symbols:
     meaning: the mean of a law
     volume: P3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the number of infected persons at the start'
       - meaning: the mean number of children
         scope: P3/11-martingale-convergence
       - scope: C8/01-newton-two-body
@@ -14869,6 +14913,8 @@ symbols:
     meaning: a stopping time
     volume: P3
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'with an index, a random time'
       - meaning: the exit time from an interval
         scope: P3/13-brownian-motion
       - scope: N9/02-transport-characteristics
@@ -16093,6 +16139,8 @@ symbols:
     concept: kepler-equation
     volume: C8
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the number of susceptible persons at the start'
       - scope: C9/03-symmetric-encryption
         meaning: 'the block length of a block cipher'
       - scope: C9/11-post-quantum
@@ -16504,6 +16552,9 @@ symbols:
     meaning: the nilpotent part of an element x of a semisimple Lie algebra
     concept: abstract-jordan-decomposition
     volume: A9
+    local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the density $X_n/n$ of a density-dependent chain'
   - latex: 'c_\beta'
     meaning: the Casimir element of a nondegenerate symmetric invariant form beta on a Lie algebra, the sum of x_i y_i over dual bases
     concept: casimir-element
@@ -16782,6 +16833,8 @@ symbols:
     concept: elliptic-coordinates
     volume: C8
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'a variable with the offspring law, mixed Poisson with the mean $\lambda I$'
       - scope: G14/13-chern-classes
         meaning: 'the first Chern class of the twisting sheaf \mathcal{O}(1) on a projective bundle'
       - scope: G14/07-riemann-roch-surfaces
@@ -17391,6 +17444,8 @@ symbols:
     meaning: the mean number of births to one newborn over its life
     volume: N9
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the basic reproduction number $\lambda E I$'
       - scope: P4/08-branching-processes
         meaning: the basic reproduction number of an epidemic
       - scope: D13/13-zaslavsky-theorem
@@ -19932,6 +19987,8 @@ symbols:
     concept: space-of-lattices
     volume: G12
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'a density-dependent chain'
       - scope: D15/06-streaming-sketches
         meaning: 'the state of the Morris counter after $n$ items'
       - scope: G25/01-projective-plane-axioms
@@ -19952,6 +20009,8 @@ symbols:
     meaning: 'the group of the diagonal n x n matrices with positive entries and determinant 1'
     volume: G12
     local:
+      - scope: C23/05-stochastic-epidemics
+        meaning: 'the pressure'
       - scope: A20/01-generalized-cartan-matrices
         meaning: 'a generalized Cartan matrix, with a_{ij} = \langle \alpha_i^\vee, \alpha_j \rangle'
       - scope: P5/05-source-coding
@@ -26285,6 +26344,13 @@ symbols:
     volume: C23
   - latex: 'z^*'
     meaning: 'the positive solution of z = G(z)'
+    volume: C23
+  # C23 Mathematical Biology, Chapter 5
+  - latex: '\sigma^2'
+    meaning: 'the variance of the normal limit'
+    volume: C23
+  - latex: '\beta_\ell'
+    meaning: 'the rate of the jump $\ell$, divided by $n$'
     volume: C23
   # D15 Randomized Algorithms, Chapter 8
   - latex: '\Gamma[.]'

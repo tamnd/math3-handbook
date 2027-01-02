@@ -1,0 +1,8 @@
+key: brittonpardoux2018
+type: preprint
+authors: [Tom Britton, Etienne Pardoux]
+title: "Stochastic epidemics in a homogeneous community"
+year: 2018
+arxiv: "1808.05350"
+open: true
+note: Part I of the lecture notes Stochastic Epidemic Models with Inference (Lecture Notes in Mathematics 2255, Springer, 2019). The standard SIR epidemic, the branching process coupling, the law of large numbers and the central limit theorem for the Markov models, the Sellke construction, the exact law and the limit laws of the final size, and the critical community size. Page numbers are the printed numbers of the arXiv version v3 of 5 February 2020.
