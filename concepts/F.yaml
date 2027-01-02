@@ -10861,3 +10861,10 @@
     vi: phép dựng phương trình bậc ba của Khayyam
   home: F12/06-mathematics-in-arabic/06-arab-khayyam-conics
   prerequisites: [parabola, circle, hyperbola]
+# F12 Chapter 7: The Renaissance cubic
+- id: casus-irreducibilis
+  term:
+    en: irreducible case (casus irreducibilis)
+    vi: trường hợp bất khả quy (casus irreducibilis)
+  home: F12/07-fibonacci-and-the-cubic/05-rena-imaginary
+  prerequisites: [cardano-formula, complex-number]

@@ -8315,6 +8315,21 @@ A20 Chapter 7 (the Weyl-Kac character formula) chose these words. The registry g
 | Schubert variety; Demazure character formula; vanishing theorem | đa tạp Schubert; công thức đặc trưng Demazure; định lý triệt tiêu |
 | truncated identity; well-ordered support | đồng nhất thức cắt cụt; giá được sắp thứ tự tốt |
 
+A20 Chapter 8 (the Macdonald identities and Jacobi's triple product) chose these words. The registry gives các đồng nhất thức Macdonald, công thức lạ and đồng nhất thức tích năm, and the volume gives tích ba Jacobi. The lattice $M$ is "dàn sinh bởi $\dot W\theta$", in the form of Chapter 4. The weights $d(5\beta)$ of the theta series in Section 8 are trọng số, as the weight of a modular form in the rows above, because trọng alone is a weight of a module.
+
+| English | Vietnamese |
+|---|---|
+| Euler's product; Euler's pentagonal number theorem; pentagonal number; triangular number | tích Euler; định lý số ngũ giác Euler; số ngũ giác; số tam giác |
+| partition into distinct parts; partition numbers $p(n)$; Franklin's involution | phân hoạch thành các phần phân biệt; các số phân hoạch $p(n)$; phép đối hợp Franklin |
+| product side; sum side; alternating sum | vế tích; vế tổng; tổng đan dấu |
+| substitution (in a formal power series); group ring | phép thế; vành nhóm |
+| real span; squared length | bao tuyến tính thực; bình phương độ dài |
+| signed dimension; adjoint module; harmonic polynomial; Laplace operator | số chiều có dấu; môđun phụ hợp; đa thức điều hòa; toán tử Laplace |
+| Dedekind eta function; Jacobi theta function; shifted lattice; zeros (of a function, as of $\vartheta$); coefficients that are $0$ | hàm eta Dedekind; hàm theta Jacobi; dàn bị dời; không điểm (only for a function); hệ số bằng $0$ |
+| Rogers-Ramanujan identities; Ramanujan congruences; difference-two condition; standard modules | các đẳng thức Rogers-Ramanujan; đồng dư thức Ramanujan; điều kiện hiệu hai; các môđun chuẩn (standard modules), with the English at the first use |
+| twisted matrices; Kac's numbering | các ma trận xoắn; cách đánh số của Kac |
+| primitive cube root of unity | căn bậc ba nguyên thủy của đơn vị |
+
 ### 5.65 Dimension and continua (G27)
 
 These words were decided from the plan (docs/plan/102_g27.md) and compared with the registry and with the Vietnamese pages of G5, G1 and N3. They hold for the whole volume. The words of those volumes stay: phủ mở (open cover), số Lebesgue (Lebesgue number), tập Cantor (Cantor set), khối lập phương Hilbert (Hilbert cube), khối lập phương Cantor (Cantor cube), ε-xích (ε-chain), điểm cắt (cut point), đường cong sin của nhà tôpô (topologist's sine curve), hoàn toàn không liên thông (totally disconnected), không gian Baire (Baire space), tập gầy (meagre set), không gian Ba Lan (Polish space), nhóm tôpô (topological group), đa tạp tôpô (topological manifold), không gian paracompact (paracompact space), họ hữu hạn địa phương (locally finite family), σ-hữu hạn địa phương (σ-locally finite), phân hoạch đơn vị (partition of unity), compact hóa một điểm (one-point compactification), compact hóa Stone-Čech (Stone-Čech compactification), phức đơn hình (simplicial complex), phép chia trọng tâm (barycentric subdivision), sao mở (open star), phép co rút lên một không gian con (retraction), phép co rút biến dạng (deformation retraction), không gian co rút được (contractible space), tính chất điểm bất động (fixed point property), định lý bất biến miền (invariance of domain), giới hạn thuận (direct limit), trụ ánh xạ (mapping cylinder), nón trên một không gian (cone on a space) and tính chất mở rộng đồng luân (homotopy extension property). The back matter of G5 already writes bông tai Hawaii (Hawaiian earring) and giả cung (pseudo-arc), and G27 keeps both.
