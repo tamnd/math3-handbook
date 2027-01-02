@@ -98,7 +98,7 @@ $$ T(m, x, b) = \begin{cases} 2 m x + b & \text{if } m < 0 \text{ and } x < 0, \
 Here $T(m, x, b) = T(m, x, 0) + b$ with the usual sum. With $m \circ x = T(m, x, 0)$ we get $(-1) \circ (1 + (-1)) = 0$, but $(-1) \circ 1 + (-1) \circ (-1) = -1 + 2 = 1$. So the left distributive law fails. @exr:ndpl-moulton-laws asks which other laws fail.
 :::
 
-The example shows a planar ternary ring in which $T(m, x, b)$ is a product plus a sum. Such a ring is called linear. A linear ring need not give a plane in which the figure of Desargues closes, and Section 6.3 finds the laws that matter.
+The example shows a planar ternary ring in which $T(m, x, b)$ is the sum of a product and $b$. Such a ring is called linear. A linear ring need not give a plane in which the figure of Desargues closes, and Section 6.3 finds the laws that matter.
 
 ::: check chk:ndpl-ternary
 1. In $\Pi(R, T)$, which line joins $(m)$ and $(\infty)$, and which point do $[m, b]$ and $[0]$ have in common?

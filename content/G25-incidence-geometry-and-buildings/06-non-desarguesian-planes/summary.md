@@ -8,7 +8,7 @@ title: Summary
 - The translation planes are the planes of the spreads of vector spaces over their kernel. So a finite translation plane has a prime power as its order (@thm:ndpl-spread, @cor:ndpl-order, @prop:ndpl-kernel).
 - Replacing a regulus of the spread of $\mathbf{P}^2(\mathbb{F}_{q^2})$ by the opposite regulus gives the Hall plane of order $q^2$. It is not Desarguesian for $q \ge 3$ (@thm:ndpl-hall, @prop:ndpl-regulus).
 - For odd $q$ the near-field of order $q^2$ and a Singer matrix give the Hughes plane of order $q^2$, with $\mathbf{P}^2(\mathbb{F}_q)$ as a Baer subplane. For $q = 3$ it is not Desarguesian (@prop:ndpl-near-field, @thm:ndpl-hughes, @ex:ndpl-hughes-nine).
-- The Cayley-Dickson doubling of an algebra with a conjugation keeps the multiplicative norm and the alternative laws. Doubling $\mathbb{H}$ gives the octonions $\mathbb{O}$, which are not associative (@thm:ndpl-doubling, @ex:ndpl-octonions).
+- The Cayley-Dickson doubling of an associative algebra with a conjugation has a multiplicative norm and satisfies the alternative laws. Doubling $\mathbb{H}$ gives the octonions $\mathbb{O}$, which are not associative (@thm:ndpl-doubling, @ex:ndpl-octonions).
 - In an alternative division ring $a^{-1}(ab) = b = (ba)a^{-1}$. Its plane is a Moufang plane, and it is Desarguesian if and only if the product is associative. So $\Pi(\mathbb{O})$ is a Moufang plane that is not Desarguesian (@lem:ndpl-inverse, @thm:ndpl-moufang).
 - The Lenz-Barlotti classification sorts planes by the pairs $(C, l)$ for which they are $(C, l)$-transitive. There are exactly four planes of order $9$: the Pappian plane, the Hall plane, its dual and the Hughes plane (@sec:ndpl-classes).
 

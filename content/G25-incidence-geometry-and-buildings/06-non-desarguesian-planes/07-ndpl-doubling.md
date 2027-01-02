@@ -78,7 +78,7 @@ $$ \bar x (x y) = t(x) \, x y - x (x y) , \qquad N(x) y = t(x) \, x y - x^2 y . 
 These are equal by part 3, so $x (x y) = x^2 y$. In the same way $(yx) \bar x = N(x) y$ gives $(y x) x = y x^2$.
 :::
 
-Part 1 says that the conjugation of $C$ satisfies rules 1 to 3, but $C$ need not be associative, as the example below shows. We did not use that $\gamma \ne 0$. It matters for the next consequence.
+Part 1 says that the conjugation of $C$ satisfies rules 1 to 3, but $C$ need not be associative, as the example below shows. We did not use that $\gamma \ne 0$. The condition of the next consequence needs it, since $N(0, 1) = -\gamma$.
 
 Suppose that $N(x) \ne 0$ for each $x \ne 0$ in $C$. Then each $x \ne 0$ has the inverse $x^{-1} = N(x)^{-1} \bar x$, and by part 3
 $$ x^{-1} (x y) = y = (y x) x^{-1} . $$ {#eq:ndpl-doubling-inverse}
