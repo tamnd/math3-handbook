@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A10-homological-algebra/10-grothendieck-spectral-sequence/notes.md
-source_hash: "8e715b2b"
+source_hash: "ebb8d68d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Evens dùng dãy phổ của một nhóm con của tâm để chứng minh rằn
 
 Trong Chương 13, định lý có một dạng ngắn. Hàm tử dẫn xuất $\mathbf{R}F$ của một phức lại là một phức, và định lý nói rằng $\mathbf{R}(GF)$ là hợp thành của $\mathbf{R}G$ và $\mathbf{R}F$. Dãy phổ là phần còn lại của phát biểu này khi ta lấy đối đồng điều.
 
-Cuốn sách đang được lên kế hoạch T6 (Lý thuyết trường các lớp) dùng dãy nâng và hạn chế cho các tháp trường số. Cuốn sách đang được lên kế hoạch G14 (Đối đồng điều của lược đồ) dùng @cor:grss-leray-cover cho các phủ bởi các tập mở afin, trong đó điều kiện được thỏa mãn. Cuốn sách đang được lên kế hoạch G10 (Lý thuyết đồng luân) trình bày dãy phổ của một thớ hóa. Với một thớ hóa, nó đóng vai trò mà @eq:grss-lhs đóng với một nhóm.
+Cuốn sách đang được lên kế hoạch T6 (Lý thuyết trường các lớp) dùng dãy nâng và hạn chế cho các tháp trường số. Cuốn sách đang được lên kế hoạch G14 (Đối đồng điều của lược đồ) dùng @cor:grss-leray-cover cho các phủ bởi các tập mở afin, trong đó điều kiện được thỏa mãn. Cuốn sách G10 (Lý thuyết đồng luân) trình bày dãy phổ của một thớ hóa. Với một thớ hóa, nó đóng vai trò mà @eq:grss-lhs đóng với một nhóm.
 
 Mathlib [@mathlib2026] có dãy nâng và hạn chế ở bậc $1$ là `groupCohomology.H1InfRes`, cùng với chứng minh rằng nó khớp. Mathlib có phức Čech của một họ các vật trong một phạm trù là `cechComplexFunctor`. Một ghi chú trong tệp của Mathlib về đối đồng điều của nhóm nêu dãy phổ của một nhóm con chuẩn tắc như một việc cần làm. Chúng tôi không tìm thấy định lý của Grothendieck ở đó.
 
