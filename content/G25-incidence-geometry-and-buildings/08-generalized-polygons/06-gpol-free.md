@@ -2,7 +2,7 @@
 title: Free polygons
 ---
 
-The finite generalized polygons are rare. @sec:gpol-known states the theorem of Feit and Higman: a finite generalized $n$-gon with $n \ge 3$ has $n = 3$, $4$, $6$ or $8$. In this section we show that nothing of this kind holds for infinite polygons. For each $n \ge 3$ we build a generalized $n$-gon with countably many points. The construction is the same idea as the free completion of @def:plax-free-completion: start with a small graph, and add what the axioms ask for, and nothing more.
+The finite generalized polygons are rare. Chapter 9 proves the theorem of Feit and Higman: a finite generalized $n$-gon with $n \ge 3$ has $n = 3$, $4$, $6$ or $8$. In this section we show that nothing of this kind holds for infinite polygons. For each $n \ge 3$ we build a generalized $n$-gon with countably many points. The construction is the same idea as the free completion of @def:plax-free-completion: start with a small graph, and add what the axioms ask for, and nothing more.
 
 ## The construction
 
@@ -144,7 +144,7 @@ The test `TestFree` builds the stages $\Gamma_0, \dots, \Gamma_3$ for $n = 3$, $
 
 ## No theorem for infinite polygons
 
-For finite polygons the theorem of Feit and Higman in @sec:gpol-known leaves only $n = 3$, $4$, $6$ and $8$. @thm:gpol-free shows that for infinite polygons there is no theorem of this kind: each $n \ge 3$ occurs. Cameron writes that there is no hope to classify the infinite generalized $n$-gons, since they exist for all $n$. He leaves their construction as an exercise [@cameronpps, §8.8, Exercise 2], and for quadrangles too [@cameronpps, §7.1, Exercise 6].
+For finite polygons the theorem of Feit and Higman in Chapter 9 leaves only $n = 3$, $4$, $6$ and $8$. @thm:gpol-free shows that for infinite polygons there is no theorem of this kind: each $n \ge 3$ occurs. Cameron writes that there is no hope to classify the infinite generalized $n$-gons, since they exist for all $n$. He leaves their construction as an exercise [@cameronpps, §8.8, Exercise 2], and for quadrangles too [@cameronpps, §7.1, Exercise 6].
 
 To get a classification, one needs more hypotheses. The Moufang condition of @sec:gpol-known is a condition of symmetry. Cameron writes that Tits and Weiss proved, under this condition, that again $n = 3$, $4$, $6$ or $8$ [@cameronpps, §8.8]. The free polygons have $s$ and $t$ infinite, by @prop:gpol-free-order. Polygons with $s$ finite and $t$ infinite are another matter. For them $n$ is even, by part 3 of @thm:gpol-order. In the version of his notes of 2015, Cameron calls the existence of such a thick generalized $n$-gon with $n \ge 3$ completely open [@cameronpps, §8.8].
 

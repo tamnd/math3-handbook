@@ -34,7 +34,7 @@ func TestField(t *testing.T) {
 	}
 }
 
-// TestPairs checks Section 8.1 and ex:gpol-pairs: 15 points and 15 lines, three points on each line and three
+// TestPairs checks Section 8.1 and ex:gpol-pairs-layers: 15 points and 15 lines, three points on each line and three
 // lines on each point, diameter 4 and girth 8, and the layers 1, 3, 6, 12, 8 from a point. It also checks
 // prop:gpol-doily on this example: the quadrangle is W(3,2).
 func TestPairs(t *testing.T) {
@@ -470,7 +470,7 @@ func TestOctonions(t *testing.T) {
 	}
 }
 
-// TestKernels checks lem:gpol-kernel, lem:gpol-no-plane and lem:gpol-third over F_2 and F_3: for each point x the
+// TestKernels checks lem:gpol-kernel, lem:gpol-no-plane and lem:gpol-kernel-products over F_2 and F_3: for each point x the
 // space K_x has q^3 elements and contains x, the products yz of elements of K_x lie in <x>, and for two points the
 // distance is 2, 4 or 6 as xy = 0, or xy != 0 and N(x,y) = 0, or N(x,y) != 0.
 func TestKernels(t *testing.T) {
@@ -537,7 +537,7 @@ func TestKernels(t *testing.T) {
 // TestHexagon checks thm:gpol-hexagon for q = 2, 3, 4: the geometry is a generalized hexagon of order (q,q) with
 // (q^6-1)/(q-1) points and as many lines, and the layers of ex:gpol-hexagon-layers from a point are 1, q+1,
 // q(q+1), ..., q^5(q+1) and q^6... for q = 2 and q = 3: 1,3,6,12,24,48,32 and 1,4,12,36,108,324,243. It also checks
-// that the number of trace 0 elements with x^2 = 0, x != 0, is 63 over F_2 (exr:gpol-sixty-three).
+// that the number of trace 0 elements with x^2 = 0, x != 0, is 63 over F_2 (exr:gpol-63).
 func TestHexagon(t *testing.T) {
 	want := map[int][]int{2: {1, 3, 6, 12, 24, 48, 32}, 3: {1, 4, 12, 36, 108, 324, 243}}
 	for _, q := range []int{2, 3, 4} {
@@ -568,7 +568,7 @@ func TestHexagon(t *testing.T) {
 	}
 }
 
-// TestHexagonDual checks exr:gpol-hexagon-dual: the trace invariant of H(2) differs from that of its dual, so the
+// TestHexagonDual checks exr:gpol-compute-dual: the trace invariant of H(2) differs from that of its dual, so the
 // two hexagons are not isomorphic.
 func TestHexagonDual(t *testing.T) {
 	g, _ := Hexagon(2)
@@ -579,7 +579,7 @@ func TestHexagonDual(t *testing.T) {
 	t.Logf("q=2: H %v; dual %v", a, b)
 }
 
-// TestCounts checks prop:gpol-counts and the flag count of exr:gpol-flags on all finite examples: the number of
+// TestCounts checks prop:gpol-counts and the flag count of exr:gpol-lean-flags on all finite examples: the number of
 // flags is (s+1) times the number of lines and (t+1) times the number of points.
 func TestCounts(t *testing.T) {
 	gs := []Geometry{Classical(W, 3), Classical(QMinus, 2), Hyperoval(4, Conic(4))}
