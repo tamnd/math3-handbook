@@ -346,6 +346,7 @@ func legendre(u, p int64) int {
 	return -1
 }
 
+// region quaternion
 // QuaternionInvariant returns the invariant of the quaternion algebra (a, b) over Q_p, with i^2 = a, j^2 = b and
 // ji = -ij. If a is a square, the algebra is split and the invariant is 0. Otherwise (a, b) is the cyclic algebra
 // (Q_p(sqrt a)/Q_p, sigma, b), and its invariant is 0 when b is a norm from Q_p(sqrt a) and 1/2 when it is not.
@@ -363,3 +364,5 @@ func QuaternionInvariant(a, b, p int64) Frac {
 	}
 	return Frac{1, 2}
 }
+
+// endregion
