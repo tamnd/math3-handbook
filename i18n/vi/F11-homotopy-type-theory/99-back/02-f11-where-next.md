@@ -1,7 +1,7 @@
 ---
 title: "Đi tiếp từ đây"
 source: content/F11-homotopy-type-theory/99-back/02-f11-where-next.md
-source_hash: "b596ec70"
+source_hash: "24096e9d"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một topos là một phạm trù có nhiều tính chất giống phạm trù c
 
 ## G10 Lý thuyết đồng luân
 
-Các Chương 8 đến 10 đã chứng minh các định lý về nhóm đồng luân bên trong lý thuyết kiểu, và các Mục 8.8, 9.9 và 10.8 đã so sánh chúng với các không gian. Cuốn sách G10, hiện còn trong dự kiến, trình bày lý thuyết cổ điển: các phân thớ của không gian, dãy khớp dài, các phổ và các nhóm đồng luân ổn định của các mặt cầu. Hãy đọc lại các Chương 9 và 10 khi bạn gặp phân thớ và phép treo ở đó, và so sánh các chứng minh.
+Các Chương 8 đến 10 đã chứng minh các định lý về nhóm đồng luân bên trong lý thuyết kiểu, và các Mục 8.8, 9.9 và 10.8 đã so sánh chúng với các không gian. Cuốn sách G10 trình bày lý thuyết cổ điển: các phân thớ của không gian, dãy khớp dài, các phổ và các nhóm đồng luân ổn định của các mặt cầu. Hãy đọc lại các Chương 9 và 10 khi bạn gặp phân thớ và phép treo ở đó, và so sánh các chứng minh.
 
 ## G17 Lý thuyết nhóm hình học
 

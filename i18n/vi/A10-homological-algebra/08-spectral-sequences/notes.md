@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/A10-homological-algebra/08-spectral-sequences/notes.md
-source_hash: "b2098e7b"
+source_hash: "6b19ba70"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Massey định nghĩa các cặp khớp năm 1952 [@massey1952]. Zeeman chứng 
 
 ## Đi tiếp từ đây
 
-Chương 9 xây dựng trực tiếp các trang của một phức có lọc, và chỉ ra rằng chúng trùng với các trang của cặp khớp. Khi đó hai bộ lọc của một phức kép cho hai dãy phổ. Chẳng hạn, nếu phức kép nằm ở góc phần tư thứ nhất, thì chúng có cùng giới hạn. Chương 10 có dãy phổ Grothendieck cho hợp thành của hai hàm tử. Cuốn sách đang được lên kế hoạch G10 (Lý thuyết đồng luân) dùng dãy phổ Serre cho một thớ hóa, và ở đó các tích của @sec:spsq-extension giúp tìm các vi phân.
+Chương 9 xây dựng trực tiếp các trang của một phức có lọc, và chỉ ra rằng chúng trùng với các trang của cặp khớp. Khi đó hai bộ lọc của một phức kép cho hai dãy phổ. Chẳng hạn, nếu phức kép nằm ở góc phần tư thứ nhất, thì chúng có cùng giới hạn. Chương 10 có dãy phổ Grothendieck cho hợp thành của hai hàm tử. Cuốn sách G10 (Lý thuyết đồng luân) dùng dãy phổ Serre cho một thớ hóa, và ở đó các tích của @sec:spsq-extension giúp tìm các vi phân.
 
 Mathlib [@mathlib2026] có cấu trúc `CategoryTheory.SpectralSequence`, với một trang cho mỗi $r \geq r_0$ và các đẳng cấu @eq:spsq-next-page là dữ liệu. `CohomologicalSpectralSequence` và `E₂CohomologicalSpectralSequence` cố định các song bậc @eq:spsq-bidegree. Mathlib xây dựng những dãy như vậy từ các *đối tượng phổ* của nó, chứa đối đồng điều của mọi thương $F^pC/F^{p'}C$. Chúng tôi không tìm thấy cặp khớp nào ở đó.
 
