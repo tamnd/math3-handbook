@@ -51,6 +51,11 @@ for q in LABELS.values():
     assert dist_to(L1, q) > 0.22 and dist_to(L2, q) > 0.22
     assert 0.2 < q[0] < S - 0.2 and 0.2 < q[1] < S - 0.2
 
+# the label p goes to the upper right of the common point, in the wide angle between L_1 (upward) and L_2
+# (to the right); above left it touched L_2, which rises to the left of p
+PLABEL = (P[0] + 0.17, P[1] + 0.17)
+assert dist_to(L1, PLABEL) > 0.14 and dist_to(L2, PLABEL) > 0.14
+
 ALT = ("A square with the sides labelled A_1 on the left, B_1 on the right, A_2 at the bottom and B_2 at the top. "
        "A wavy curve L_1 runs from the bottom side to the top side, and a wavy curve L_2 runs from the left side to "
        "the right side. U_1 marks the part left of L_1 and W_1 the part right of it. The two curves meet at a "
@@ -62,7 +67,8 @@ def plot(c):
     c.polygon([(0, 0), (S, 0), (S, S), (0, S)], color="ink", width=0.8)
     c.curve(L1, color="accent", width=1.6)
     c.curve(L2, color="ink", width=1.4)
-    c.point(P, r"p", pos="above left", color="ink")
+    c.point(P, None, color="ink")
+    c.label(PLABEL, "p", pos="center", color="ink")
     for text, q in LABELS.items():
         col = "accent" if text in ("L_1", "U_1", "W_1") else "ink"
         c.label(q, text, pos="center", color=col)
