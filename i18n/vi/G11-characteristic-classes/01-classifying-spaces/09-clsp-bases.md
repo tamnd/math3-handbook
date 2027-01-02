@@ -1,12 +1,12 @@
 ---
 title: "Đa tạp là đáy tốt"
 source: content/G11-characteristic-classes/01-classifying-spaces/09-clsp-bases.md
-source_hash: "22394a22"
+source_hash: "a6adce2c"
 translator: agent
 reviewed_by: ""
 ---
 
-Các Chương 2 đến 5 chứng minh các định lý của chúng cho các đáy tốt, tức là các không gian của @def:clsp-base. Mục này chứng minh rằng mỗi đa tạp trơn là một đáy tốt. Bước chính là một cấu trúc ô trên mỗi tập mở của $\mathbb{R}^N$, được dựng từ các hình lập phương. Cuối mục, ta so sánh các phân thớ liên tục và các phân thớ trơn trên một đa tạp.
+Các Chương 2 đến 6 chứng minh các định lý của chúng cho các đáy tốt, tức là các không gian của @def:clsp-base. Mục này chứng minh rằng mỗi đa tạp trơn là một đáy tốt. Bước chính là một cấu trúc ô trên mỗi tập mở của $\mathbb{R}^N$, được dựng từ các hình lập phương. Cuối mục, ta so sánh các phân thớ liên tục và các phân thớ trơn trên một đa tạp.
 
 ## Hình lập phương nhị phân
 

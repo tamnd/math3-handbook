@@ -4,7 +4,7 @@ title: Are you ready?
 
 This test checks the skills that this book uses from G4 Manifolds, G5 Algebraic Topology, G9 Differential Topology and G8 Riemannian Geometry. It has 15 questions. Do them with a pencil. Most people need about 60 minutes. The answers are at the back of the book, in @sec:g11-answers, and each answer names the section that teaches the skill.
 
-If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 7 and 8 are needed for Chapter 1. Questions 4, 6 and 11 are needed for Chapter 2, and Questions 2, 5, 9 and 10 for Chapter 3. Questions 3, 13, 14 and 15 are needed for Chapter 6, and Question 12 for Chapter 7.
+If you get 12 or more right, start with Chapter 1. If you miss a question, read the section that its answer names before you reach the chapter of this book that needs it. Questions 1, 7 and 8 are needed for Chapter 1. Questions 4, 6 and 11 are needed for Chapter 2, and Questions 2, 5, 9 and 10 for Chapter 3. Questions 3, 13, 14 and 15 are needed for Chapter 7, and Question 12 for Chapter 8.
 
 ## Smooth manifolds
 

@@ -1,7 +1,7 @@
 ---
 title: "Phân thớ liên tục"
 source: content/G11-characteristic-classes/01-classifying-spaces/02-clsp-bundles.md
-source_hash: "9f25cbc3"
+source_hash: "f6e03f8d"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Phép phân loại áp dụng được cho các không gian Hausdorff paracompac
 Một *đáy tốt* là một không gian Hausdorff paracompact tương đương đồng luân với một phức CW.
 :::
 
-Cả @def:cw-complex lẫn @def:metz-paracompact đều không đòi hỏi tính Hausdorff. Vì vậy tính chất này là một phần của định nghĩa. Các Mục 1.2 đến 1.5 chỉ cần các không gian Hausdorff paracompact, nên các định lý của chúng cũng đúng với mỗi không gian mêtric compact. Các Chương 2 đến 5 dùng một cấu trúc CW, và chúng chỉ nói về các đáy tốt. Mệnh đề sau chứng tỏ rằng mỗi phức CW là một đáy tốt.
+Cả @def:cw-complex lẫn @def:metz-paracompact đều không đòi hỏi tính Hausdorff. Vì vậy tính chất này là một phần của định nghĩa. Các Mục 1.2 đến 1.5 chỉ cần các không gian Hausdorff paracompact, nên các định lý của chúng cũng đúng với mỗi không gian mêtric compact. Các Chương 2 đến 6 dùng một cấu trúc CW, và chúng chỉ nói về các đáy tốt. Mệnh đề sau chứng tỏ rằng mỗi phức CW là một đáy tốt.
 
 ::: proposition prop:clsp-cw-paracompact (Phức CW là paracompact) {lean="none: Mathlib có ParacompactSpace và PartitionOfUnity, còn các phức CW của nó chưa có định lý này"}
 Cho $X$ là một phức CW, và cho $(U_\beta)$ là một phủ mở của $X$.

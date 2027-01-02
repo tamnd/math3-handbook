@@ -22,7 +22,7 @@ Why is this true? The proof goes in three steps. First, $p(M)$ depends on the ta
 This is the first case of the signature theorem of Hirzebruch, which holds in all dimensions $4k$. The theorem is the milestone of the book. @fig:g11-chapter-graph shows the way to it and what follows.
 
 ::: figure fig:g11-chapter-graph {fig=g11-front-chapter-graph width=0.95}
-The eleven chapters of this book, with short titles, in frames for the four parts. The shaded chapters have sections on the shortest path to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn.
+The twelve chapters of this book, with short titles, in frames for the four parts. The shaded chapters have sections on the shortest path to the milestone. An arrow from one chapter to another says that the second chapter uses the first. A chapter can also use chapters from which a path of arrows reaches it. Only the arrows that no other path of arrows gives are drawn.
 :::
 
 ## Why read it
@@ -54,7 +54,7 @@ You need these parts of earlier books.
 
 - From G4 Manifolds: Sections 6.1 to 6.7 on vector bundles. Section 1.5 has the Grassmannians as manifolds, and Section 3.4 has embedded submanifolds. Sections 2.6 and 3.1 have the double cover of the projective plane and immersions. Sections 4.2 and 4.5 have partitions of unity and embeddings, and Sections 9.1 and 9.3 have orientations. Sections 10.1 to 10.7 are on de Rham cohomology.
 - From G5 Algebraic Topology: Sections 1.1, 1.2 and 1.6 on homotopies and their extensions, and Sections 5.2, 5.3 and 8.6 on CW complexes. Sections 2.3 and 2.5 have the fundamental group and the circle, and Sections 4.2, 4.3 and 4.5 have covering spaces. Section 4.7 has the rotation group, and Section 5.1 has the cells of the projective spaces. Sections 7.2 to 7.5, 8.2 and 8.3 are on homology. Sections 9.4 to 9.7 and 10.2 to 10.5 have cohomology and its products, and Section 10.7 has the Hopf invariant. Sections 11.2 to 11.6 are on fundamental classes and duality.
-- From G8 Riemannian Geometry: Sections 2.2 and 2.4 to 2.6 on connections of vector bundles and their curvature. Only Chapter 6 uses them.
+- From G8 Riemannian Geometry: Sections 2.2 and 2.4 to 2.6 on connections of vector bundles and their curvature. Only Chapter 7 uses them.
 - From G9 Differential Topology: Sections 2.3 and 2.4 on transverse maps, 4.2 to 4.7 on oriented intersections, and 5.2 to 5.5 and 5.8 on tubes and collars. The solutions of Chapter 2 use Section 1.6 on regular values. Sections 6.3 and 6.5 are on Morse functions, and Sections 8.2 and 8.4 to 8.6 are on cobordism. Section 1.7 puts each manifold in a Euclidean space as a closed set.
 - From A2 Advanced Linear Algebra: Sections 11.2, 11.3, 12.2 and 12.3 on tensor products and exterior powers, and Sections 9.1 and 9.3 on normal forms of matrices.
 - From G1 Topology: Sections 6.3, 7.3 and 10.4 on normal spaces and partitions of unity. Sections 2.5, 3.3, 5.2 and 5.5 have final topologies, quotients and compact sets. Sections 12.3 and 12.4 have the compact-open topology and the exponential law.
@@ -76,7 +76,7 @@ Each chapter has the same parts.
 9. A summary.
 10. Exercises on a ladder of four steps. One star (★) is a direct use of a section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and some of them have a hint. Four stars (★★★★) are harder problems, some of them from the original papers. Every exercise has a solution or a hint at the end of its chapter.
 
-The book states some theorems without proof, because their proofs need tools that it does not have. The largest one is the index theorem of Atiyah and Singer in Chapter 11. The book proves how the topological side is computed, and N28 Index Theory will have the rest of the proof. Two others are the structure of the unoriented cobordism ring and the periodicity of real K-theory. The text marks each of them with the word "stated", names its source, and says that there is no proof here. When a result follows from a stated theorem, the text says so at that place.
+The book states some theorems without proof, because their proofs need tools that it does not have. The largest one is the index theorem of Atiyah and Singer in Chapter 12. The book proves how the topological side is computed, and N28 Index Theory will have the rest of the proof. Two others are the structure of the unoriented cobordism ring and the periodicity of real K-theory. The text marks each of them with the word "stated", names its source, and says that there is no proof here. When a result follows from a stated theorem, the text says so at that place.
 
 When the text says that a question is open, it gives a date. A preprint that no referee has read is named with its date, and no proof of the book uses it.
 
@@ -122,24 +122,24 @@ A reference such as "G5, Section 7.4" points to a section of G5.
 
 ## The four parts
 
-Part I, Chapters 1 to 3, turns bundles into maps and gives them their first classes. Chapter 1 classifies bundles by maps to Grassmannians. Chapter 2 constructs the classes of Stiefel and Whitney with values in $\mathbb{Z}/2$, and it uses them on projective spaces. Chapter 3 proves the theorem of Thom, and it finds the Euler class, which counts the zeros of a section.
+Part I, Chapters 1 to 4, turns bundles into maps and gives them their first classes. Chapter 1 classifies bundles by maps to Grassmannians. Chapter 2 constructs the classes of Stiefel and Whitney with values in $\mathbb{Z}/2$, and it uses them on projective spaces. Chapter 3 proves the theorem of Thom, and it finds the Euler class, which counts the zeros of a section. Chapter 4 shows when a section without zeros exists, and what the class says modulo 2.
 
-Part II, Chapters 4 to 6, has the classes with values in $\mathbb{Z}$, $\mathbb{Q}$ and $\mathbb{R}$. Chapter 4 constructs the Chern classes of complex bundles and counts the 27 lines. Chapter 5 goes from complex to real bundles, and it gives numbers to oriented manifolds. Chapter 6 computes the same classes from curvature.
+Part II, Chapters 5 to 7, has the classes with values in $\mathbb{Z}$, $\mathbb{Q}$ and $\mathbb{R}$. Chapter 5 constructs the Chern classes of complex bundles and counts the 27 lines. Chapter 6 goes from complex to real bundles, and it gives numbers to oriented manifolds. Chapter 7 computes the same classes from curvature.
 
-Part III, Chapters 7 to 9, has two theories that are built from all bundles or all manifolds at once. Chapter 7 finds the oriented cobordism ring up to torsion. Chapter 8 makes a ring from the bundles over a space. Chapter 9 proves Bott periodicity, and it finds the spheres that are parallelizable.
+Part III, Chapters 8 to 10, has two theories that are built from all bundles or all manifolds at once. Chapter 8 finds the oriented cobordism ring up to torsion. Chapter 9 makes a ring from the bundles over a space. Chapter 10 proves Bott periodicity, and it finds the spheres that are parallelizable.
 
-Part IV, Chapters 10 and 11, compares numbers from different sources. Chapter 10 proves the signature theorem and uses it. Chapter 11 states the theorem of Atiyah and Singer, and it shows that the theorems of Chapters 6 and 10 are two of its cases.
+Part IV, Chapters 11 and 12, compares numbers from different sources. Chapter 11 proves the signature theorem and uses it. Chapter 12 states the theorem of Atiyah and Singer, and it shows that the theorems of Chapters 7 and 11 are two of its cases.
 
 ## Reading paths
 
 You can read the book in order. The paths below are shorter. Each path holds every section that the definitions and proofs of its sections use, and the program of @fig:g11-chapter-graph checks this section by section. The first section of each chapter is its opening question, and it is short, so read it as well.
 
-- The milestone: Sections 1.2 to 1.9, 2.2 to 2.5, 2.8 and 3.2 to 3.7. Then read Sections 4.2, 4.3, 4.5, 4.6, 5.2, 5.3, 5.5, 5.6, 7.2 to 7.6 and 10.2 to 10.4.
+- The milestone: Sections 1.2 to 1.9, 2.2 to 2.5, 2.8, 3.2 to 3.6 and 4.2. Then read Sections 5.2, 5.3, 5.5, 5.6, 6.2, 6.3, 6.5, 6.6, 8.2 to 8.6 and 11.2 to 11.4.
 - Projective spaces that are not parallelizable, have no immersion or are not a boundary: Sections 1.2 to 1.5, 1.9, 2.2 to 2.5 and 2.8.
-- The 27 lines: Sections 1.2 to 1.7, 1.9, 2.2 to 2.6, 3.2 to 3.4, 3.6, 3.7 and 4.2 to 4.7.
-- The theorem of Gauss, Bonnet and Chern: Sections 1.2 to 1.9, 2.2 to 2.6 and 3.2 to 3.7. Then read Sections 4.2 to 4.6, 5.2, 5.5 and 6.2 to 6.6.
-- The oriented cobordism ring: Sections 1.2 to 1.9, 2.2 to 2.5, 2.8 and 3.2 to 3.7. Then read Sections 4.2, 4.3, 4.5, 4.6, 5.2, 5.3, 5.5, 5.6 and 7.2 to 7.6.
-- K-theory and the parallelizable spheres: Sections 1.2 to 1.7, 1.9, 2.2 to 2.5, 3.2 to 3.4, 3.6 and 3.7. Then read Sections 4.2, 4.3, 4.6, 8.2 to 8.6 and 9.2 to 9.7.
-- Manifolds that are homotopy equivalent and not diffeomorphic: Sections 1.2 to 1.9, 2.2 to 2.5, 2.8 and 3.2 to 3.7. Then read Sections 4.2, 4.3, 4.5, 4.6, 4.8, 5.2 to 5.6, 7.2 to 7.6, 10.2 to 10.4 and 10.6.
-- The index theorem and its four cases: Sections 1.2 to 1.9, 2.2 to 2.5, 2.8 and 3.2 to 3.7. Then read Sections 4.2, 4.3, 4.5, 4.6, 4.8, 5.2 to 5.6, 7.2 to 7.6, 8.2 to 8.7 and 9.2 to 9.6. After them come Sections 9.8, 10.2 to 10.4, 10.7, 11.2 and 11.4 to 11.6.
-- A course of one semester: Sections 1.2 to 1.9, 2.2 to 2.6, 2.8 and 3.2 to 3.8. Then read Sections 4.2 to 4.7, 5.2, 5.3, 5.5, 5.7 and 6.2 to 6.6.
+- The 27 lines: Sections 1.2 to 1.7, 1.9, 2.2 to 2.6, 3.2 to 3.4, 3.6, 4.2 and 5.2 to 5.7.
+- The theorem of Gauss, Bonnet and Chern: Sections 1.2 to 1.9, 2.2 to 2.6, 3.2 to 3.6 and 4.2. Then read Sections 5.2 to 5.6, 6.2, 6.5 and 7.2 to 7.6.
+- The oriented cobordism ring: Sections 1.2 to 1.9, 2.2 to 2.5, 2.8, 3.2 to 3.6 and 4.2. Then read Sections 5.2, 5.3, 5.5, 5.6, 6.2, 6.3, 6.5, 6.6 and 8.2 to 8.6.
+- K-theory and the parallelizable spheres: Sections 1.2 to 1.7, 1.9, 2.2 to 2.5, 3.2 to 3.4, 3.6 and 4.2. Then read Sections 5.2, 5.3, 5.6, 9.2 to 9.6 and 10.2 to 10.7.
+- Manifolds that are homotopy equivalent and not diffeomorphic: Sections 1.2 to 1.9, 2.2 to 2.5, 2.8, 3.2 to 3.6 and 4.2. Then read Sections 5.2, 5.3, 5.5, 5.6, 5.8, 6.2 to 6.6, 8.2 to 8.6, 11.2 to 11.4 and 11.6.
+- The index theorem and its four cases: Sections 1.2 to 1.9, 2.2 to 2.5, 2.8, 3.2 to 3.6 and 4.2. Then read Sections 5.2, 5.3, 5.5, 5.6, 5.8, 6.2 to 6.6, 8.2 to 8.6, 9.2 to 9.7 and 10.2 to 10.6. After them come Sections 10.8, 11.2 to 11.4, 11.7, 12.2 and 12.4 to 12.6.
+- A course of one semester: Sections 1.2 to 1.9, 2.2 to 2.6, 2.8, 3.2 to 3.6, 4.2 and 4.3. Then read Sections 5.2 to 5.7, 6.2, 6.3, 6.5, 6.7 and 7.2 to 7.6.

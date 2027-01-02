@@ -2,7 +2,7 @@
 title: Manifolds are bases
 ---
 
-Chapters 2 to 5 prove their theorems for bases, the spaces of @def:clsp-base. This section shows that each smooth manifold is a base. The main step is a cell structure on each open set of $\mathbb{R}^N$, built from cubes. At the end we compare continuous and smooth bundles over a manifold.
+Chapters 2 to 6 prove their theorems for bases, the spaces of @def:clsp-base. This section shows that each smooth manifold is a base. The main step is a cell structure on each open set of $\mathbb{R}^N$, built from cubes. At the end we compare continuous and smooth bundles over a manifold.
 
 ## Dyadic cubes
 

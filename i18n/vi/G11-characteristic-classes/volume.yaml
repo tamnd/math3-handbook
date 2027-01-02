@@ -9,15 +9,16 @@ chapters:
   - 01-classifying-spaces
   - 02-stiefel-whitney
   - 03-thom-euler
-  - 04-chern-classes-topology
-  - 05-pontryagin-classes
-  - 06-chern-weil
-  - 07-cobordism-rings
-  - 08-topological-k-theory
-  - 09-bott-periodicity
-  - 10-signature-theorem
-  - 11-atiyah-singer
+  - 04-obstructions
+  - 05-chern-classes-topology
+  - 06-pontryagin-classes
+  - 07-chern-weil
+  - 08-cobordism-rings
+  - 09-topological-k-theory
+  - 10-bott-periodicity
+  - 11-signature-theorem
+  - 12-atiyah-singer
 source: content/G11-characteristic-classes/volume.yaml
-source_hash: "79a2142f"
+source_hash: "a7a979d4"
 translator: agent
 reviewed_by: ""

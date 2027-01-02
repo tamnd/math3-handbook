@@ -1,7 +1,7 @@
 ---
 title: "Các lớp"
 source: content/G11-characteristic-classes/02-stiefel-whitney/03-swhc-classes.md
-source_hash: "33b5dea3"
+source_hash: "c3d73636"
 translator: agent
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Nếu $X$ là một đáy tốt, thì $w_1(E), \dots, w_k(E)$ là các lớp duy
 Cho $f$ phân loại $E$. Một đẳng cấu $E \cong f^* \gamma_k$ cho một phép đồng phôi $P(E) \cong P(f^* \gamma_k)$ trên $X$, và phép đồng phôi này khớp các phân thớ đường $\ell$ với nhau. Vậy ta có thể lấy $E = f^* \gamma_k$. Theo phần 3 của @prop:swhc-projective-bundle, $x_E = \tilde{f}^* x$, và $\pi \tilde{f} = f \pi$. Áp dụng $\tilde{f}^*$ cho @eq:swhc-relation. Vì $\tilde{f}^* \pi^* = \pi^* f^*$, điều này cho hệ thức. Nếu $X$ là một đáy tốt, thì $P(E) \to X$ là một phân thớ trên một đáy tốt, và các lớp $x_E^j$ với $j < k$ thu hẹp thành các cơ sở của các thớ. Theo @thm:swhc-leray-hirsch, các hệ số của $x_E^k$ theo cơ sở này là duy nhất.
 :::
 
-Lớp $x_E$ là lớp thứ nhất của $\ell_E$, vì theo phần 4 của @thm:swhc-axioms ta có $x_E = f^* a = f^* w_1(\gamma) = w_1(f^* \gamma) = w_1(\ell_E)$. Chương 4 dùng cùng các chữ $\ell_E$ và $x_E$ cho các phân thớ phức.
+Lớp $x_E$ là lớp thứ nhất của $\ell_E$, vì theo phần 4 của @thm:swhc-axioms ta có $x_E = f^* a = f^* w_1(\gamma) = w_1(f^* \gamma) = w_1(\ell_E)$. Chương 5 dùng cùng các chữ $\ell_E$ và $x_E$ cho các phân thớ phức.
 
 ## Bốn tính chất
 

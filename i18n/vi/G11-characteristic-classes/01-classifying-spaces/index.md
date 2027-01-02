@@ -1,7 +1,7 @@
 ---
 title: "Phân thớ vectơ và không gian phân loại"
 source: content/G11-characteristic-classes/01-classifying-spaces/index.md
-source_hash: "8b469700"
+source_hash: "2329043a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Kết quả này biến một câu hỏi về phân thớ thành một câu hỏ
 
 Các đa tạp Grassmann là các phức CW, với các ô được đếm bằng các phân hoạch. Cấu trúc này là công cụ của Chương 2, chương dùng nó để tính đối đồng điều của các đa tạp Grassmann. Các nhóm đồng luân của các đa tạp Grassmann là các nhóm đồng luân của các nhóm trực giao và các nhóm unita, dịch đi một bậc. Điều này giải thích vì sao các hạng lớn có tính chất ổn định.
 
-Nếu bạn tự đọc, hãy đọc các Mục 1.2 đến 1.6 trước. Các Mục 1.7 và 1.8 có các nhóm đồng luân, mà các Chương 7, 8 và 9 cần đến. Mục 1.9 chứng tỏ rằng mỗi đa tạp là một đáy tốt, nên các định lý đúng với mọi đa tạp.
+Nếu bạn tự đọc, hãy đọc các Mục 1.2 đến 1.6 trước. Các Mục 1.7 và 1.8 có các nhóm đồng luân, mà các Chương 8, 9 và 10 cần đến. Mục 1.9 chứng tỏ rằng mỗi đa tạp là một đáy tốt, nên các định lý đúng với mọi đa tạp.
 
 ## Mục tiêu
 

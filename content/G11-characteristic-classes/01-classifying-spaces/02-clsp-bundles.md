@@ -108,7 +108,7 @@ The classification works over paracompact Hausdorff spaces. Cohomology, from Cha
 A *base* is a paracompact Hausdorff space that is homotopy equivalent to a CW complex.
 :::
 
-Neither @def:cw-complex nor @def:metz-paracompact asks for the Hausdorff property. So it is part of the definition. Sections 1.2 to 1.5 need only paracompact Hausdorff spaces, so their theorems hold for each compact metric space too. Chapters 2 to 5 use a CW structure, and they speak only about bases. The next proposition shows that each CW complex is a base.
+Neither @def:cw-complex nor @def:metz-paracompact asks for the Hausdorff property. So it is part of the definition. Sections 1.2 to 1.5 need only paracompact Hausdorff spaces, so their theorems hold for each compact metric space too. Chapters 2 to 6 use a CW structure, and they speak only about bases. The next proposition shows that each CW complex is a base.
 
 ::: proposition prop:clsp-cw-paracompact (CW complexes are paracompact) {lean="none: Mathlib has ParacompactSpace and PartitionOfUnity, and its CW complexes do not yet have this theorem"}
 Let $X$ be a CW complex, and let $(U_\beta)$ be an open cover of $X$.

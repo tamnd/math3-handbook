@@ -1,14 +1,14 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/G11-characteristic-classes/00-front/02-g11-are-you-ready.md
-source_hash: "110ef6ad"
+source_hash: "44843672"
 translator: agent
 reviewed_by: ""
 ---
 
 Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách này dùng từ G4 Đa tạp, G5 Tôpô đại số, G9 Tôpô vi phân và G8 Hình học Riemann. Bài có 15 câu hỏi. Hãy làm với một cây bút chì. Phần lớn mọi người cần khoảng 60 phút. Đáp án nằm ở cuối sách, trong @sec:g11-answers, và mỗi đáp án nêu tên mục dạy kỹ năng đó.
 
-Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1, 7 và 8 cần cho Chương 1. Câu 4, 6 và 11 cần cho Chương 2, và Câu 2, 5, 9 và 10 cần cho Chương 3. Câu 3, 13, 14 và 15 cần cho Chương 6, và Câu 12 cần cho Chương 7.
+Nếu bạn làm đúng 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc mục mà đáp án của câu đó nêu tên trước khi bạn tới chương của cuốn sách này cần đến nó. Câu 1, 7 và 8 cần cho Chương 1. Câu 4, 6 và 11 cần cho Chương 2, và Câu 2, 5, 9 và 10 cần cho Chương 3. Câu 3, 13, 14 và 15 cần cho Chương 7, và Câu 12 cần cho Chương 8.
 
 ## Đa tạp trơn
 

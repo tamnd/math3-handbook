@@ -1,7 +1,7 @@
 ---
 title: "Cách dùng cuốn sách này"
 source: content/G11-characteristic-classes/00-front/01-g11-how-to-use.md
-source_hash: "d6d6121d"
+source_hash: "c5285dee"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vì sao điều này đúng? Chứng minh đi theo ba bước. Thứ nhất, $p(
 Đây là trường hợp đầu tiên của định lý ký số Hirzebruch, định lý đúng trong mọi số chiều $4k$. Định lý này là cột mốc của cuốn sách. @fig:g11-chapter-graph cho thấy con đường dẫn tới nó và những gì theo sau.
 
 ::: figure fig:g11-chapter-graph {fig=g11-front-chapter-graph width=0.95}
-Mười một chương của cuốn sách này, với tiêu đề ngắn, trong các khung của bốn phần. Các chương được tô bóng có những mục nằm trên lộ trình ngắn nhất tới cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng những chương mà từ đó có một chuỗi mũi tên dẫn tới nó. Hình chỉ vẽ những mũi tên không suy ra được từ một chuỗi các mũi tên khác.
+Mười hai chương của cuốn sách này, với tiêu đề ngắn, trong các khung của bốn phần. Các chương được tô bóng có những mục nằm trên lộ trình ngắn nhất tới cột mốc. Một mũi tên từ một chương đến một chương khác nói rằng chương thứ hai dùng chương thứ nhất. Một chương cũng có thể dùng những chương mà từ đó có một chuỗi mũi tên dẫn tới nó. Hình chỉ vẽ những mũi tên không suy ra được từ một chuỗi các mũi tên khác.
 :::
 
 ## Vì sao nên đọc
@@ -58,7 +58,7 @@ Bạn cần các phần sau đây của những cuốn trước.
 
 - Từ G4 Đa tạp: Mục 6.1 đến 6.7 về phân thớ vectơ. Mục 1.5 có các đa tạp Grassmann xem như các đa tạp, và Mục 3.4 có các đa tạp con nhúng. Mục 2.6 và 3.1 có phủ hai lớp của mặt phẳng xạ ảnh và các phép dìm. Mục 4.2 và 4.5 có phân hoạch đơn vị và phép nhúng, và Mục 9.1 và 9.3 có định hướng. Mục 10.1 đến 10.7 nói về đối đồng điều de Rham.
 - Từ G5 Tôpô đại số: Mục 1.1, 1.2 và 1.6 về đồng luân và sự mở rộng của đồng luân, và Mục 5.2, 5.3 và 8.6 về phức CW. Mục 2.3 và 2.5 có nhóm cơ bản và đường tròn, và Mục 4.2, 4.3 và 4.5 có không gian phủ. Mục 4.7 có nhóm quay, và Mục 5.1 có các ô của các không gian xạ ảnh. Mục 7.2 đến 7.5, 8.2 và 8.3 nói về đồng điều. Mục 9.4 đến 9.7 và 10.2 đến 10.5 có đối đồng điều và các tích của nó, và Mục 10.7 có bất biến Hopf. Mục 11.2 đến 11.6 nói về lớp cơ bản và đối ngẫu.
-- Từ G8 Hình học Riemann: Mục 2.2 và 2.4 đến 2.6 về liên thông trên phân thớ vectơ và độ cong của chúng. Chỉ Chương 6 dùng các mục này.
+- Từ G8 Hình học Riemann: Mục 2.2 và 2.4 đến 2.6 về liên thông trên phân thớ vectơ và độ cong của chúng. Chỉ Chương 7 dùng các mục này.
 - Từ G9 Tôpô vi phân: Mục 2.3 và 2.4 về ánh xạ hoành, 4.2 đến 4.7 về giao có định hướng, và 5.2 đến 5.5 và 5.8 về các ống và các vành cổ. Lời giải của Chương 2 dùng Mục 1.6 về giá trị chính quy. Mục 6.3 và 6.5 nói về hàm Morse, và Mục 8.2 và 8.4 đến 8.6 nói về cobordism. Mục 1.7 đặt mỗi đa tạp vào một không gian Euclid như một tập đóng.
 - Từ A2 Đại số tuyến tính nâng cao: Mục 11.2, 11.3, 12.2 và 12.3 về tích tenxơ và lũy thừa ngoài, và Mục 9.1 và 9.3 về các dạng chuẩn của ma trận.
 - Từ G1 Tôpô: Mục 6.3, 7.3 và 10.4 về không gian chuẩn tắc và phân hoạch đơn vị. Mục 2.5, 3.3, 5.2 và 5.5 có tôpô cuối, không gian thương và tập compact. Mục 12.3 và 12.4 có tôpô compact-mở và luật mũ.
@@ -80,7 +80,7 @@ Mỗi chương có cùng các phần.
 9. Một bản tóm tắt.
 10. Bài tập trên một chiếc thang bốn bậc. Một sao (★) là áp dụng trực tiếp một mục. Hai sao (★★) cần chọn phương pháp hoặc cần hai mục cùng lúc. Ba sao (★★★) cần một ý tưởng, và một số bài có gợi ý. Bốn sao (★★★★) là các bài khó hơn, một số lấy từ các bài báo gốc. Mỗi bài tập có lời giải hoặc gợi ý ở cuối chương của nó.
 
-Cuốn sách phát biểu một số định lý mà không chứng minh, vì chứng minh của chúng cần những công cụ mà nó không có. Định lý lớn nhất trong số đó là định lý chỉ số Atiyah-Singer ở Chương 11. Cuốn sách chứng minh cách tính vế tôpô, và N28 Lý thuyết chỉ số sẽ có phần còn lại của chứng minh. Hai định lý khác là cấu trúc của vành cobordism không định hướng và tính tuần hoàn của K-lý thuyết thực. Văn bản đánh dấu mỗi định lý như vậy bằng cụm từ “chỉ phát biểu”, nêu nguồn của nó, và nói rằng ở đây không có chứng minh. Khi một kết quả suy ra từ một định lý chỉ được phát biểu, văn bản nói điều đó ngay tại chỗ.
+Cuốn sách phát biểu một số định lý mà không chứng minh, vì chứng minh của chúng cần những công cụ mà nó không có. Định lý lớn nhất trong số đó là định lý chỉ số Atiyah-Singer ở Chương 12. Cuốn sách chứng minh cách tính vế tôpô, và N28 Lý thuyết chỉ số sẽ có phần còn lại của chứng minh. Hai định lý khác là cấu trúc của vành cobordism không định hướng và tính tuần hoàn của K-lý thuyết thực. Văn bản đánh dấu mỗi định lý như vậy bằng cụm từ “chỉ phát biểu”, nêu nguồn của nó, và nói rằng ở đây không có chứng minh. Khi một kết quả suy ra từ một định lý chỉ được phát biểu, văn bản nói điều đó ngay tại chỗ.
 
 Khi văn bản nói rằng một câu hỏi còn mở, nó cho biết ngày tháng. Một bản thảo chưa được người phản biện nào đọc thì được nêu tên cùng với ngày của nó, và không chứng minh nào của cuốn sách dùng nó.
 
@@ -126,24 +126,24 @@ Một tham chiếu như “G5, Mục 7.4” chỉ đến một mục của G5.
 
 ## Bốn phần
 
-Phần I, Chương 1 đến 3, biến các phân thớ thành các ánh xạ và cho chúng những lớp đầu tiên. Chương 1 phân loại các phân thớ bằng các ánh xạ vào đa tạp Grassmann. Chương 2 dựng các lớp Stiefel-Whitney có giá trị trong $\mathbb{Z}/2$, và dùng chúng trên các không gian xạ ảnh. Chương 3 chứng minh định lý Thom, và tìm ra lớp Euler, lớp đếm các không điểm của một lát cắt.
+Phần I, Chương 1 đến 4, biến các phân thớ thành các ánh xạ và cho chúng những lớp đầu tiên. Chương 1 phân loại các phân thớ bằng các ánh xạ vào đa tạp Grassmann. Chương 2 dựng các lớp Stiefel-Whitney có giá trị trong $\mathbb{Z}/2$, và dùng chúng trên các không gian xạ ảnh. Chương 3 chứng minh định lý Thom, và tìm ra lớp Euler, lớp đếm các không điểm của một lát cắt. Chương 4 cho biết khi nào có một lát cắt không có không điểm, và lớp này nói gì modulo 2.
 
-Phần II, Chương 4 đến 6, có các lớp với giá trị trong $\mathbb{Z}$, $\mathbb{Q}$ và $\mathbb{R}$. Chương 4 dựng các lớp Chern của các phân thớ phức và đếm 27 đường thẳng. Chương 5 đi từ phân thớ phức tới phân thớ thực, và cho các đa tạp có định hướng những con số. Chương 6 tính chính các lớp đó từ độ cong.
+Phần II, Chương 5 đến 7, có các lớp với giá trị trong $\mathbb{Z}$, $\mathbb{Q}$ và $\mathbb{R}$. Chương 5 dựng các lớp Chern của các phân thớ phức và đếm 27 đường thẳng. Chương 6 đi từ phân thớ phức tới phân thớ thực, và cho các đa tạp có định hướng những con số. Chương 7 tính chính các lớp đó từ độ cong.
 
-Phần III, Chương 7 đến 9, có hai lý thuyết được dựng từ mọi phân thớ hoặc mọi đa tạp cùng một lúc. Chương 7 tìm vành cobordism có định hướng, sai khác phần xoắn. Chương 8 tạo một vành từ các phân thớ trên một không gian. Chương 9 chứng minh tính tuần hoàn Bott, và tìm ra các mặt cầu khả song.
+Phần III, Chương 8 đến 10, có hai lý thuyết được dựng từ mọi phân thớ hoặc mọi đa tạp cùng một lúc. Chương 8 tìm vành cobordism có định hướng, sai khác phần xoắn. Chương 9 tạo một vành từ các phân thớ trên một không gian. Chương 10 chứng minh tính tuần hoàn Bott, và tìm ra các mặt cầu khả song.
 
-Phần IV, Chương 10 và 11, so sánh các con số từ những nguồn khác nhau. Chương 10 chứng minh định lý ký số và dùng nó. Chương 11 phát biểu định lý Atiyah-Singer, và cho thấy các định lý của Chương 6 và 10 là hai trường hợp của nó.
+Phần IV, Chương 11 và 12, so sánh các con số từ những nguồn khác nhau. Chương 11 chứng minh định lý ký số và dùng nó. Chương 12 phát biểu định lý Atiyah-Singer, và cho thấy các định lý của Chương 7 và 11 là hai trường hợp của nó.
 
 ## Các lộ trình đọc
 
 Bạn có thể đọc cuốn sách theo thứ tự. Các lộ trình dưới đây ngắn hơn. Mỗi lộ trình chứa mọi mục mà các định nghĩa và chứng minh trong các mục của nó dùng đến, và chương trình của @fig:g11-chapter-graph kiểm tra điều này theo từng mục. Mục đầu tiên của mỗi chương là câu hỏi mở đầu của nó, và nó ngắn, nên hãy đọc cả mục đó.
 
-- Cột mốc: Mục 1.2 đến 1.9, 2.2 đến 2.5, 2.8 và 3.2 đến 3.7. Sau đó đọc Mục 4.2, 4.3, 4.5, 4.6, 5.2, 5.3, 5.5, 5.6, 7.2 đến 7.6 và 10.2 đến 10.4.
+- Cột mốc: Mục 1.2 đến 1.9, 2.2 đến 2.5, 2.8, 3.2 đến 3.6 và 4.2. Sau đó đọc Mục 5.2, 5.3, 5.5, 5.6, 6.2, 6.3, 6.5, 6.6, 8.2 đến 8.6 và 11.2 đến 11.4.
 - Các không gian xạ ảnh không khả song, không có phép dìm hoặc không là biên: Mục 1.2 đến 1.5, 1.9, 2.2 đến 2.5 và 2.8.
-- 27 đường thẳng: Mục 1.2 đến 1.7, 1.9, 2.2 đến 2.6, 3.2 đến 3.4, 3.6, 3.7 và 4.2 đến 4.7.
-- Định lý Gauss-Bonnet-Chern: Mục 1.2 đến 1.9, 2.2 đến 2.6 và 3.2 đến 3.7. Sau đó đọc Mục 4.2 đến 4.6, 5.2, 5.5 và 6.2 đến 6.6.
-- Vành cobordism có định hướng: Mục 1.2 đến 1.9, 2.2 đến 2.5, 2.8 và 3.2 đến 3.7. Sau đó đọc Mục 4.2, 4.3, 4.5, 4.6, 5.2, 5.3, 5.5, 5.6 và 7.2 đến 7.6.
-- K-lý thuyết và các mặt cầu khả song: Mục 1.2 đến 1.7, 1.9, 2.2 đến 2.5, 3.2 đến 3.4, 3.6 và 3.7. Sau đó đọc Mục 4.2, 4.3, 4.6, 8.2 đến 8.6 và 9.2 đến 9.7.
-- Các đa tạp tương đương đồng luân mà không vi phôi: Mục 1.2 đến 1.9, 2.2 đến 2.5, 2.8 và 3.2 đến 3.7. Sau đó đọc Mục 4.2, 4.3, 4.5, 4.6, 4.8, 5.2 đến 5.6, 7.2 đến 7.6, 10.2 đến 10.4 và 10.6.
-- Định lý chỉ số và bốn trường hợp của nó: Mục 1.2 đến 1.9, 2.2 đến 2.5, 2.8 và 3.2 đến 3.7. Sau đó đọc Mục 4.2, 4.3, 4.5, 4.6, 4.8, 5.2 đến 5.6, 7.2 đến 7.6, 8.2 đến 8.7 và 9.2 đến 9.6. Tiếp theo là Mục 9.8, 10.2 đến 10.4, 10.7, 11.2 và 11.4 đến 11.6.
-- Một khóa học một học kỳ: Mục 1.2 đến 1.9, 2.2 đến 2.6, 2.8 và 3.2 đến 3.8. Sau đó đọc Mục 4.2 đến 4.7, 5.2, 5.3, 5.5, 5.7 và 6.2 đến 6.6.
+- 27 đường thẳng: Mục 1.2 đến 1.7, 1.9, 2.2 đến 2.6, 3.2 đến 3.4, 3.6, 4.2 và 5.2 đến 5.7.
+- Định lý Gauss-Bonnet-Chern: Mục 1.2 đến 1.9, 2.2 đến 2.6, 3.2 đến 3.6 và 4.2. Sau đó đọc Mục 5.2 đến 5.6, 6.2, 6.5 và 7.2 đến 7.6.
+- Vành cobordism có định hướng: Mục 1.2 đến 1.9, 2.2 đến 2.5, 2.8, 3.2 đến 3.6 và 4.2. Sau đó đọc Mục 5.2, 5.3, 5.5, 5.6, 6.2, 6.3, 6.5, 6.6 và 8.2 đến 8.6.
+- K-lý thuyết và các mặt cầu khả song: Mục 1.2 đến 1.7, 1.9, 2.2 đến 2.5, 3.2 đến 3.4, 3.6 và 4.2. Sau đó đọc Mục 5.2, 5.3, 5.6, 9.2 đến 9.6 và 10.2 đến 10.7.
+- Các đa tạp tương đương đồng luân mà không vi phôi: Mục 1.2 đến 1.9, 2.2 đến 2.5, 2.8, 3.2 đến 3.6 và 4.2. Sau đó đọc Mục 5.2, 5.3, 5.5, 5.6, 5.8, 6.2 đến 6.6, 8.2 đến 8.6, 11.2 đến 11.4 và 11.6.
+- Định lý chỉ số và bốn trường hợp của nó: Mục 1.2 đến 1.9, 2.2 đến 2.5, 2.8, 3.2 đến 3.6 và 4.2. Sau đó đọc Mục 5.2, 5.3, 5.5, 5.6, 5.8, 6.2 đến 6.6, 8.2 đến 8.6, 9.2 đến 9.7 và 10.2 đến 10.6. Tiếp theo là Mục 10.8, 11.2 đến 11.4, 11.7, 12.2 và 12.4 đến 12.6.
+- Một khóa học một học kỳ: Mục 1.2 đến 1.9, 2.2 đến 2.6, 2.8, 3.2 đến 3.6, 4.2 và 4.3. Sau đó đọc Mục 5.2 đến 5.7, 6.2, 6.3, 6.5, 6.7 và 7.2 đến 7.6.

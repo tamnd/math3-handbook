@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G11-characteristic-classes/01-classifying-spaces/notes.md
-source_hash: "7c4ae077"
+source_hash: "364adf4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm 1956, Milnor dựng một phân thớ phổ dụng cho mỗi nhóm tôpô, 
 
 ## Đi tiếp từ đây
 
-Chương 2 dựng các lớp Stiefel-Whitney và tính đối đồng điều của $\operatorname{Gr}_k(\mathbb{R}^\infty)$ với hệ số trong $\mathbb{Z}/2$. Ở đó, các ô Schubert của @thm:clsp-schubert và phép đếm của @cor:clsp-cell-count cho cỡ của mỗi nhóm, và @prop:clsp-classes-yoneda biến mỗi lớp của đa tạp Grassmann thành một lớp đặc trưng. Chương 4 làm điều tương tự cho các phân thớ phức và $\operatorname{Gr}_k(\mathbb{C}^\infty)$. Chương 7 dùng các không gian Thom của các phân thớ $\gamma_k$. Chương 8 dựng lý thuyết K từ các tập $\operatorname{Vect}_k(X)$. Trên một phức CW có số chiều nhỏ, @prop:clsp-stable-range so sánh các phân thớ cùng một hạng với các lớp ổn định. Tính tuần hoàn Bott trong Chương 9 dùng phép dán như trong @thm:clsp-clutching.
+Chương 2 dựng các lớp Stiefel-Whitney và tính đối đồng điều của $\operatorname{Gr}_k(\mathbb{R}^\infty)$ với hệ số trong $\mathbb{Z}/2$. Ở đó, các ô Schubert của @thm:clsp-schubert và phép đếm của @cor:clsp-cell-count cho cỡ của mỗi nhóm, và @prop:clsp-classes-yoneda biến mỗi lớp của đa tạp Grassmann thành một lớp đặc trưng. Chương 5 làm điều tương tự cho các phân thớ phức và $\operatorname{Gr}_k(\mathbb{C}^\infty)$. Chương 8 dùng các không gian Thom của các phân thớ $\gamma_k$. Chương 9 dựng lý thuyết K từ các tập $\operatorname{Vect}_k(X)$. Trên một phức CW có số chiều nhỏ, @prop:clsp-stable-range so sánh các phân thớ cùng một hạng với các lớp ổn định. Tính tuần hoàn Bott trong Chương 10 dùng phép dán như trong @thm:clsp-clutching.
 
 G10 sẽ xét các nhóm đồng luân và các thớ hóa một cách tổng quát, cùng với các không gian phân loại của các nhóm rời rạc.
 

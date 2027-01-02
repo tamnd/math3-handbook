@@ -64,7 +64,7 @@ If $X$ is a base, the classes $w_1(E), \dots, w_k(E)$ are the only classes with 
 Let $f$ classify $E$. An isomorphism $E \cong f^* \gamma_k$ gives a homeomorphism $P(E) \cong P(f^* \gamma_k)$ over $X$, and it matches the line bundles $\ell$. So we may take $E = f^* \gamma_k$. By part 3 of @prop:swhc-projective-bundle, $x_E = \tilde{f}^* x$, and $\pi \tilde{f} = f \pi$. Apply $\tilde{f}^*$ to @eq:swhc-relation. Since $\tilde{f}^* \pi^* = \pi^* f^*$, this gives the relation. If $X$ is a base, then $P(E) \to X$ is a fibre bundle over a base, and the classes $x_E^j$ for $j < k$ restrict to bases of the fibres. By @thm:swhc-leray-hirsch the coefficients of $x_E^k$ in this basis are unique.
 :::
 
-The class $x_E$ is the first class of $\ell_E$, since $x_E = f^* a = f^* w_1(\gamma) = w_1(f^* \gamma) = w_1(\ell_E)$ by part 4 of @thm:swhc-axioms. Chapter 4 uses the same letters $\ell_E$ and $x_E$ for complex bundles.
+The class $x_E$ is the first class of $\ell_E$, since $x_E = f^* a = f^* w_1(\gamma) = w_1(f^* \gamma) = w_1(\ell_E)$ by part 4 of @thm:swhc-axioms. Chapter 5 uses the same letters $\ell_E$ and $x_E$ for complex bundles.
 
 ## The four properties
 

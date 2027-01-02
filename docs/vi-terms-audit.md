@@ -9006,19 +9006,19 @@ Terms that the plan homes, by chapter:
 | 2 | Leray-Hirsch theorem; splitting principle | định lý Leray-Hirsch; nguyên lý chẻ |
 | 3 | oriented vector bundle; Thom class; Thom isomorphism | phân thớ vectơ có định hướng; lớp Thom; đẳng cấu Thom |
 | 3 | Euler class; Gysin sequence | lớp Euler; dãy Gysin |
-| 4 | Chern class; Chern root; Chern number | lớp Chern; nghiệm Chern; số Chern |
-| 5 | Pontryagin class; Pontryagin number | lớp Pontryagin; số Pontryagin |
-| 6 | invariant polynomial; Chern-Weil homomorphism; Chern form | đa thức bất biến; đồng cấu Chern-Weil; dạng Chern |
-| 6 | Pfaffian; Gauss-Bonnet-Chern theorem; transgression form | Pfaffian; định lý Gauss-Bonnet-Chern; dạng transgression |
-| 7 | rational Hurewicz theorem; Thom's theorem on the oriented cobordism ring | định lý Hurewicz hữu tỉ; định lý Thom về vành cobordism có định hướng |
-| 8 | topological K-theory; virtual bundle; stably equivalent bundles | K-lý thuyết tôpô; phân thớ ảo; các phân thớ tương đương ổn định |
-| 8 | Chern character; difference bundle | đặc trưng Chern; phân thớ hiệu |
-| 9 | Bott periodicity; Bott class | tính tuần hoàn Bott; lớp Bott |
-| 9 | Adams operation; Hopf invariant one theorem | phép toán Adams; định lý bất biến Hopf bằng một |
-| 10 | multiplicative sequence; genus of manifolds | dãy nhân tính; giống của đa tạp |
-| 10 | L-genus; Â-genus; Todd class; Hirzebruch signature theorem | L-giống; Â-giống; lớp Todd; định lý ký số Hirzebruch |
-| 11 | topological index; analytic index of an elliptic operator | chỉ số tôpô; chỉ số giải tích của toán tử eliptic |
-| 11 | Atiyah-Singer index theorem | định lý chỉ số Atiyah-Singer |
+| 5 | Chern class; Chern root; Chern number | lớp Chern; nghiệm Chern; số Chern |
+| 6 | Pontryagin class; Pontryagin number | lớp Pontryagin; số Pontryagin |
+| 7 | invariant polynomial; Chern-Weil homomorphism; Chern form | đa thức bất biến; đồng cấu Chern-Weil; dạng Chern |
+| 7 | Pfaffian; Gauss-Bonnet-Chern theorem; transgression form | Pfaffian; định lý Gauss-Bonnet-Chern; dạng transgression |
+| 8 | rational Hurewicz theorem; Thom's theorem on the oriented cobordism ring | định lý Hurewicz hữu tỉ; định lý Thom về vành cobordism có định hướng |
+| 9 | topological K-theory; virtual bundle; stably equivalent bundles | K-lý thuyết tôpô; phân thớ ảo; các phân thớ tương đương ổn định |
+| 9 | Chern character; difference bundle | đặc trưng Chern; phân thớ hiệu |
+| 10 | Bott periodicity; Bott class | tính tuần hoàn Bott; lớp Bott |
+| 10 | Adams operation; Hopf invariant one theorem | phép toán Adams; định lý bất biến Hopf bằng một |
+| 11 | multiplicative sequence; genus of manifolds | dãy nhân tính; giống của đa tạp |
+| 11 | L-genus; Â-genus; Todd class; Hirzebruch signature theorem | L-giống; Â-giống; lớp Todd; định lý ký số Hirzebruch |
+| 12 | topological index; analytic index of an elliptic operator | chỉ số tôpô; chỉ số giải tích của toán tử eliptic |
+| 12 | Atiyah-Singer index theorem | định lý chỉ số Atiyah-Singer |
 
 ### 5.74 Algebraic groups (A11)
 
