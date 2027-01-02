@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-ndpl-nine.py in Vietnamese.
+alt:
+  g25-ndpl-nine: "Ba đường thẳng đi từ một điểm C ở bên trái chứa các đỉnh A_0, A_1, A_2 và, xa hơn ra ngoài, B_0, B_1, B_2. Các cạnh A_0 A_1 và B_0 B_1 cắt nhau tại X, các cạnh A_1 A_2 và B_1 B_2 cắt nhau tại Y, và các cạnh A_0 A_2 và B_0 B_2 cắt nhau tại Z. Một đường cong nét đứt, là đường thẳng XZ của mặt phẳng cấp 9, đi qua X và Z và cắt đường thẳng B_1 B_2 tại một điểm khác Y."

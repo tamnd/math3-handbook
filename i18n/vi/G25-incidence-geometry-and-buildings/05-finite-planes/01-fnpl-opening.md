@@ -11,7 +11,7 @@ Giả sử có một mặt phẳng cấp $10$. Theo @thm:rpp-counts, mặt phẳ
 Bạn có điền được một bảng như vậy không? Với một lũy thừa của số nguyên tố $q$, mặt phẳng $\mathbf{P}^2(\mathbb{F}_q)$ cho một mặt phẳng cấp $q$. Các cấp đầu tiên không phải là lũy thừa của số nguyên tố là $6$, $10$ và $12$. Bảng dưới đây cho thấy tình trạng của các cấp nhỏ tính đến ngày 2026-12-31. Mỗi sự kiện trong hàng cuối của bảng được chứng minh hoặc được thuật lại ở phần sau của chương này.
 
 | Cấp $n$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ | $11$ | $12$ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| -------- | ---- | ---- | ---- | ---- | ------ | ---- | ---- | ---- | ------ | ---- | ------ |
 | Số điểm $n^2 + n + 1$ | $7$ | $13$ | $21$ | $31$ | $43$ | $57$ | $73$ | $91$ | $111$ | $133$ | $157$ |
 | Lũy thừa của số nguyên tố | có | có | có | có | không | có | có | có | không | có | không |
 | Có một mặt phẳng | có | có | có | có | không | có | có | có | không | có | còn mở |
