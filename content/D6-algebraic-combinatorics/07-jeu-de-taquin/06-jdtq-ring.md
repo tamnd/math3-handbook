@@ -29,9 +29,9 @@ Let $\lambda$ be a partition and let $p \ge 1$.
 2. The same holds with a one-column tableau $C$ with $p$ cells in place of $R$, and with vertical strips in place of horizontal strips.
 3. In $R_m$,
 
-$$ S_\lambda\, S_{(p)} = \sum_{\nu} S_\nu \qquad \text{and} \qquad S_\lambda\, S_{(1^p)} = \sum_{\nu'} S_{\nu'} , $$ {#eq:jdtq-pieri}
+$$ S_\lambda\, S_{(p)} = \sum_{\nu} S_\nu \qquad \text{and} \qquad S_\lambda\, S_{(1^p)} = \sum_{\nu} S_{\nu} . $$ {#eq:jdtq-pieri}
 
-Here $\nu$ runs over the partitions for which $\nu/\lambda$ is a horizontal strip with $p$ cells. The partition $\nu'$ runs over those for which $\nu'/\lambda$ is a vertical strip with $p$ cells.
+In the first sum, $\nu$ runs over the partitions for which $\nu/\lambda$ is a horizontal strip with $p$ cells. In the second sum, $\nu/\lambda$ is a vertical strip with $p$ cells.
 :::
 
 ::: proof
