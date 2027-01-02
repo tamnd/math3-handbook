@@ -1,7 +1,7 @@
 ---
 title: "Một hoặc tất cả"
 source: content/G25-incidence-geometry-and-buildings/07-polar-spaces/02-shlt-axioms.md
-source_hash: "06baa775"
+source_hash: "00854371"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ Trong mục này, ta biến câu của @sec:shlt-opening thành các tiên đề
 
 ## Điểm cộng tuyến và không gian con
 
-Hai điểm $x$ và $y$ là cộng tuyến, và ta viết $x \sim y$, nếu $x = y$ hoặc $x$ và $y$ cùng nằm trên một đường thẳng. Với một điểm $x$, gọi $x^\perp$ là tập các điểm $y$ với $y \sim x$. Vậy $x \in x^\perp$. Với một tập điểm $X$, gọi $X^\perp$ là tập các điểm cộng tuyến với mỗi điểm của $X$. Vậy $X^\perp$ là giao của các tập $x^\perp$ với $x \in X$, và $\emptyset^\perp$ là tập mọi điểm. Với hai điểm cộng tuyến khác nhau $a$ và $b$, ta viết $ab$ cho đường thẳng đi qua hai điểm đó.
+Hai điểm $x$ và $y$ là cộng tuyến, và ta viết $x \sim y$, nếu $x = y$ hoặc $x$ và $y$ cùng nằm trên một đường thẳng. Với một điểm $x$, gọi $x^\perp$ là tập các điểm $y$ với $y \sim x$. Vậy $x \in x^\perp$. Với một tập điểm $X$, gọi $X^\perp$ là tập các điểm cộng tuyến với mỗi điểm của $X$. Vậy $X^\perp$ là giao của các tập $x^\perp$ với $x \in X$, và $\emptyset^\perp$ là tập mọi điểm. Với hai điểm cộng tuyến khác nhau $a$ và $b$, ta viết $ab$ để chỉ đường thẳng đi qua hai điểm đó.
 
-Một không gian con là một tập điểm $S$ sao cho mỗi đường thẳng có hai điểm trong $S$ đều nằm trong $S$. Tập mọi điểm là một không gian con, và một giao của các không gian con là một không gian con. Vậy với mỗi tập điểm $X$, có một không gian con nhỏ nhất chứa $X$. Ta viết $\langle X \rangle$ để chỉ không gian con này, và viết $\langle p, X \rangle$ cho $\langle \{p\} \cup X \rangle$. Tập rỗng, một điểm đơn lẻ và một đường thẳng là các không gian con.
+Một không gian con là một tập điểm $S$ sao cho mỗi đường thẳng có hai điểm trong $S$ đều nằm trong $S$. Tập mọi điểm là một không gian con, và giao của các không gian con là một không gian con. Vậy với mỗi tập điểm $X$, có một không gian con nhỏ nhất chứa $X$. Ta viết $\langle X \rangle$ để chỉ không gian con này, và viết $\langle p, X \rangle$ để chỉ $\langle \{p\} \cup X \rangle$. Tập rỗng, một điểm đơn lẻ và một đường thẳng là các không gian con.
 
 ## Các tiên đề
 
@@ -26,15 +26,15 @@ Một **không gian cực theo tiên đề** là một không gian tuyến tính
 Tiên đề P2 là **tiên đề một hoặc tất cả**.
 :::
 
-@fig:shlt-one-or-all cho thấy hai trường hợp của P2. Nếu $p \notin L$ cộng tuyến với hai điểm của $L$, thì $p$ cộng tuyến với mọi điểm của $L$. Tiên đề không cho phép một điểm không nhìn thấy điểm nào của một đường thẳng. Vậy tháp afin của @sec:shlt-opening không phải là một không gian cực, vì các đường thẳng song song. Bổ sung xạ ảnh của tháp là một không gian cực. Trong lưới, trường hợp "tất cả" không xảy ra.
+@fig:shlt-one-or-all cho thấy hai trường hợp của P2. Nếu $p \notin L$ cộng tuyến với hai điểm của $L$, thì $p$ cộng tuyến với mọi điểm của $L$. Tiên đề không cho phép một điểm không nhìn thấy điểm nào của một đường thẳng. Vậy tháp afin của @sec:shlt-opening không phải là một không gian cực, do có các đường thẳng song song. Bổ sung xạ ảnh của tháp là một không gian cực. Trong lưới, trường hợp "tất cả" không xảy ra.
 
 ::: figure fig:shlt-one-or-all {fig=g25-shlt-one-or-all width=0.8}
 Hai trường hợp của tiên đề một hoặc tất cả P2. (a) Điểm $p$ cộng tuyến với đúng một điểm $x$ của đường thẳng $L$. (b) Điểm $p$ cộng tuyến với mọi điểm của $L$, và các đường thẳng từ $p$ đến $L$ lấp đầy một mặt phẳng.
 :::
 
-Tiên đề P3 loại trừ một trường hợp tầm thường. Lấy một không gian xạ ảnh bất kỳ và gọi nó là một không gian cực trong đó mọi điểm đều cộng tuyến. Không gian này thỏa P1 và P2, nhưng không có cấu trúc nào ngoài cấu trúc của không gian xạ ảnh. P3 nói rằng mỗi điểm có một điểm mà điểm đó không nhìn thấy.
+Tiên đề P3 loại trừ một trường hợp tầm thường. Lấy một không gian xạ ảnh bất kỳ và gọi nó là một không gian cực trong đó mọi điểm đều cộng tuyến. Không gian này thỏa P1 và P2, nhưng không có cấu trúc nào ngoài cấu trúc của không gian xạ ảnh. P3 nói rằng không điểm nào nhìn thấy mọi điểm.
 
-::: lemma lem:shlt-span (Phần bù trực giao là không gian con) {lean="none: this library has not stated it yet"}
+::: lemma lem:shlt-span (Các tập $X^\perp$ là không gian con) {lean="none: this library has not stated it yet"}
 Giả sử $X$ là một tập điểm của một không gian tuyến tính bộ phận thỏa P2.
 
 1. $X^\perp$ là một không gian con.
@@ -74,10 +74,10 @@ Giả sử $\mathcal{S}$ là một không gian cực theo tiên đề có hạng
     Ta chứng minh rằng $k \notin L$. Nếu $k \in L$, thì $k \sim u$ cho $k = y$, nên $y \in K$ và $y \sim v$. Ta có $y \ne x$, nên $y \notin M$, và $y$ cộng tuyến với hai điểm khác nhau $x$ và $v$ của $M$. Điều này không thể xảy ra theo phần 1. Vậy $k \notin L$, và $k \ne p$ vì $p \notin K$. Đường thẳng $pk$ là một đường thẳng thứ hai đi qua $p$.
 :::
 
-Vậy một không gian cực có hạng $2$ có tính chất lưới của @sec:shlt-opening, và chính lưới có hai đường thẳng đi qua mỗi điểm. Các không gian cực có hạng $2$ là các tứ giác suy rộng, là chủ đề của chương tiếp theo. Trong lưới, số đếm của phần 2 là chính xác.
+Vậy một không gian cực có hạng $2$ có tính chất lưới của @sec:shlt-opening, và chính lưới có hai đường thẳng đi qua mỗi điểm. Các không gian cực có hạng $2$ là các tứ giác suy rộng, chủ đề của chương tiếp theo. Trong lưới, cận dưới của phần 2 đạt được.
 
 ::: example ex:shlt-small (Đếm điểm trong hạng hai)
-Giả sử $\mathcal{S}$ là một không gian cực hữu hạn có hạng $2$, với đúng $s + 1$ điểm trên mỗi đường thẳng và đúng $t + 1$ đường thẳng đi qua mỗi điểm. Cố định một đường thẳng $L$. Theo phần 1, mỗi điểm không nằm trên $L$ cộng tuyến với đúng một điểm $x$ của $L$, nên điểm đó nằm trên một trong $t$ đường thẳng đi qua $x$ khác $L$. Mỗi đường thẳng trong số này có $s$ điểm không nằm trên $L$. Một điểm không nằm trên $L$ không thể nằm trên hai đường thẳng trong số này, vì khi đó điểm đó sẽ cộng tuyến với hai điểm của $L$. Vậy $\mathcal{S}$ có
+Giả sử $\mathcal{S}$ là một không gian cực hữu hạn có hạng $2$, với đúng $s + 1$ điểm trên mỗi đường thẳng và đúng $t + 1$ đường thẳng đi qua mỗi điểm. Cố định một đường thẳng $L$. Theo phần 1, mỗi điểm không nằm trên $L$ cộng tuyến với đúng một điểm $x$ của $L$, nên điểm đó nằm trên một trong $t$ đường thẳng khác $L$ đi qua $x$. Mỗi đường thẳng trong số này có $s$ điểm không nằm trên $L$. Một điểm không nằm trên $L$ không thể nằm trên hai đường thẳng trong số này, vì khi đó điểm đó sẽ cộng tuyến với hai điểm của $L$. Vậy $\mathcal{S}$ có
 $$ (s + 1) + (s + 1) t s = (s + 1)(1 + s t) $$
 điểm. Lưới trên $\mathbb{F}_q$ có $s = q$ và $t = 1$, và công thức cho $(q + 1)^2$. Với $s = t = 2$, công thức cho $15$. Trong @sec:shlt-forms, ta gặp một không gian cực có các số này.
 :::

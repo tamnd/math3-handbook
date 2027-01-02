@@ -41,7 +41,7 @@ Let $F$ be a field, $n \ge 1$, and $Q = x_1 y_1 + \dots + x_n y_n$ on $F^{2n}$, 
 1. Each totally singular subspace of dimension $n - 1$ lies in exactly two members of $\mathcal{M}$.
 2. The relation "$c(U, U')$ is even" is an equivalence relation on $\mathcal{M}$ with exactly two classes.
 3. Each totally singular subspace of dimension $n - 1$ lies in one member of each class.
-4. Two members of $\mathcal{M}$ with $U \cap U' = 0$ are in the same class if and only if $n$ is even.
+4. Two members $U$, $U'$ of $\mathcal{M}$ with $U \cap U' = 0$ are in the same class if and only if $n$ is even.
 :::
 
 ::: proof
@@ -119,7 +119,7 @@ Let $F$ be a field, $E = F^4$, and $Q$ as in @eq:shlt-klein.
 1. The map $\kappa$ is a bijection from the lines of $\mathbf{P}^3(F)$ to the singular points of $Q$.
 2. Two lines $L$ and $L'$ meet if and only if $B(\kappa(L), \kappa(L')) = 0$, that is, if and only if $\kappa(L)$ and $\kappa(L')$ are collinear in the Klein quadric.
 3. For a point $p$ and a plane $W$ of $\mathbf{P}^3(F)$ with $p \in W$, let $[p, W]$ be the set of the lines $L$ with $p \in L \subseteq W$. The lines of the Klein quadric are the sets $\kappa([p, W])$.
-4. Let $\mathrm{St}(p)$ be the set of the lines through a point $p$, and $\mathrm{Pl}(W)$ the set of the lines in a plane $W$. The singular planes of the Klein quadric are the sets $\kappa(\mathrm{St}(p))$ and $\kappa(\mathrm{Pl}(W))$. The two kinds are the two families.
+4. Let the star $\mathrm{St}(p)$ be the set of the lines through a point $p$, and let the plane set $\mathrm{Pl}(W)$ be the set of the lines in a plane $W$. The singular planes of the Klein quadric are the sets $\kappa(\mathrm{St}(p))$ and $\kappa(\mathrm{Pl}(W))$. The two kinds are the two families.
 :::
 
 ::: proof

@@ -67,7 +67,7 @@ Giả sử $S$ là một không gian con kỳ dị của một không gian cực
 ::: proof
 Hai điểm khác nhau của $S$ cộng tuyến, đường thẳng đi qua hai điểm đó nằm trong $S$, và đó là đường thẳng duy nhất đi qua hai điểm đó. Đây là V1. V3 là P1. Câu cuối cùng đúng, vì các đường thẳng của $S$ là các đường thẳng của $\mathcal{S}$ nằm trong $S$.
 
-Với V2, giả sử $A, B, C, E$ là bốn điểm đôi một khác nhau của $S$ sao cho các đường thẳng $AB$ và $CE$ cắt nhau. Như sau @def:vebl-space, ta có thể giả thiết rằng không có ba điểm nào trong bốn điểm này cùng nằm trên một đường thẳng. Khi đó $L = AB$ và $M = CE$ là hai đường thẳng khác nhau, và hai đường thẳng này cắt nhau tại một điểm $X$ không phải là một trong bốn điểm đó.
+Với V2, giả sử $A, B, C, E$ là bốn điểm đôi một khác nhau của $S$ sao cho các đường thẳng $AB$ và $CE$ cắt nhau. Như trong đoạn sau @def:vebl-space, ta có thể giả thiết rằng không có ba điểm nào trong bốn điểm này cùng nằm trên một đường thẳng. Khi đó $L = AB$ và $M = CE$ là hai đường thẳng khác nhau, và hai đường thẳng này cắt nhau tại một điểm $X$ không phải là một trong bốn điểm đó.
 
 Bước 1. Theo P3, có một điểm $y$ với $y \not\sim X$. Điểm này cộng tuyến với đúng một điểm $l$ của $L$ và với đúng một điểm $m$ của $M$, và $l, m, X$ là ba điểm đôi một khác nhau. Đặt $Y = X^\perp \cap y^\perp$. Các điểm $l$ và $m$ nằm trong $S$, nên hai điểm này cộng tuyến, và $l, m \in Y$. Vậy $Y$ chứa đường thẳng $N = lm$, và theo @lem:shlt-hyperbolic, $Y$ là một không gian cực theo tiên đề. Điểm $X$ không nằm trong $Y$. Vậy với mỗi $h \in N$, ta có $h \sim X$ và $h \ne X$. Đặt
 $$ \Pi = \{X\} \cup \bigcup_{h \in N} Xh. $$

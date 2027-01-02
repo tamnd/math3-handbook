@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.73pt" height="87.3pt" viewBox="0 0 316.73 87.3">
-<!-- figure g25-shlt-klein from figs/G25/g25-shlt-klein.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "g25-shlt-klein", "source": "figs/G25/g25-shlt-klein.py", "function": "plot", "labels": [], "sha256": "f5578c3353c0efc9df8fea896d7ddda0348b7f1d2823431e251a50c50612865b", "alt": "Left: a plane W drawn as a parallelogram, with a point p and three lines through p in W, which meet a dashed line of W in the points a, c and b. An arrow marked kappa leads to the right, where a segment carries three points, the images of the lines pa, pc and pb. Together they are a line of the Klein quadric."}</metadata>
+<!-- figure g25-shlt-klein from figs/G25/g25-shlt-klein.py, function plot; fig:shlt-klein -->
+<metadata id="m3-figure">{"name": "g25-shlt-klein", "source": "figs/G25/g25-shlt-klein.py", "function": "plot", "labels": ["fig:shlt-klein"], "sha256": "21c2bf286d8b2e607db8370dc05a20c650e50daff71e2f22cc81a8ffb99c6296", "alt": "Left: a plane W drawn as a parallelogram, with a point p and three lines through p in W, which meet a dashed line of W in the points a, c and b. An arrow marked kappa leads to the right, where a segment carries three points, the images of the lines pa, pc and pb. They lie on one line of the Klein quadric."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

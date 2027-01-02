@@ -1,7 +1,7 @@
 ---
 title: "Đếm"
 source: content/G25-incidence-geometry-and-buildings/07-polar-spaces/06-shlt-counts.md
-source_hash: "24790d68"
+source_hash: "1cc2973a"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Giả sử $x \ne 0$ là một vectơ kỳ dị. Khi đó có một vectơ kỳ 
 :::
 
 ::: proof
-Vectơ $y$ đến từ chứng minh P3 trong @thm:shlt-forms, là chứng minh không dùng $r \ge 2$. Đặt $\varepsilon = B(y, x)$. Khi đó $\varepsilon = -1$ trong trường hợp (a) và $\varepsilon = 1$ trong các trường hợp (b) và (c). Ngoài ra $B(x, x) = B(y, y) = 0$.
+Vectơ $y$ đến từ chứng minh P3 trong @thm:shlt-forms, và chứng minh đó không dùng $r \ge 2$. Đặt $\varepsilon = B(y, x)$. Khi đó $\varepsilon = -1$ trong trường hợp (a) và $\varepsilon = 1$ trong các trường hợp (b) và (c). Ngoài ra $B(x, x) = B(y, y) = 0$.
 
 1. Với $v \in V$, đặt $\beta = B(x, v)$ và $\alpha = B(y, v) / \varepsilon$. Khi đó $w = v - \alpha x - \beta y$ có $B(x, w) = \beta - \beta = 0$ và $B(y, w) = B(y, v) - \alpha \varepsilon = 0$. Vậy $w \in W$ và $V = P + W$. Nếu $\alpha x + \beta y \in W$, thì $B(x, \alpha x + \beta y) = \beta = 0$ và $B(y, \alpha x) = \alpha \varepsilon = 0$. Vậy $P \cap W = 0$. Một vectơ $\alpha x + \beta y + w$ nằm trong $x^\perp$ khi và chỉ khi $\beta = 0$.
 2. Nếu $w \in W$ có $B(w, W) = 0$, thì cũng có $B(w, P) = 0$, nên $B(w, V) = 0$. Trong các trường hợp (a) và (b), điều này cho $w = 0$. Trong trường hợp (c), một vectơ $w \ne 0$ với $B(w, V) = 0$ có $Q(w) \ne 0$. Vậy điều kiện đúng trên $W$.
@@ -46,7 +46,7 @@ $$ N \cdot 1 = \sum_{x} \big( 1 - Q(x)^{q - 1} \big) = q^3 - \sum_x Q(x)^{q - 1}
 Số hạng thứ nhất bằng $0$ trong $\mathbb{F}_q$. Đa thức $Q^{q - 1}$ có bậc nhiều nhất là $2(q - 1)$. Đa thức này là một tổng các đơn thức $c \, x_1^{k_1} x_2^{k_2} x_3^{k_3}$ với $k_1 + k_2 + k_3 \le 2 (q - 1) < 3 (q - 1)$, nên có một $k_i < q - 1$. Tổng của một đơn thức như vậy trên mọi $x$ là $c \prod_{i} \sum_{t} t^{k_i}$, và tổng này bằng $0$ theo @eq:shlt-power-sum. Vậy $N \cdot 1 = 0$ trong $\mathbb{F}_q$, và $p$ chia hết $N$. Vì $Q(0) = 0$, ta có $N \ge 1$, nên $N \ge p \ge 2$.
 :::
 
-Vậy với một dạng toàn phương, $\dim W_0 \le 2$. Với một dạng Hermite, $\sigma$ có cấp $2$ trong nhóm các tự đẳng cấu của $\mathbb{F}_q$. Nếu $q = p^k$, nhóm này là nhóm cyclic cấp $k$, sinh bởi $t \mapsto t^p$ (@thm:ffld-galois-cyclic). Một nhóm cyclic có nhiều nhất một phần tử cấp $2$, và chỉ có một phần tử như vậy khi $k$ chẵn. Vậy $q = s^2$ với $s = p^{k/2}$, và $\sigma(t) = t^s$. Các phần tử được $\sigma$ cố định tạo thành trường con $\mathbb{F}_s$, và $B(w, w) \in \mathbb{F}_s$ với mỗi $w$. Chuẩn $N(t) = \sigma(t) t = t^{s + 1}$ biến $\mathbb{F}_q^\times$ lên $\mathbb{F}_s^\times$. Thật vậy, $N(t)^{s - 1} = t^{q - 1} = 1$, nên $N(t) \in \mathbb{F}_s$. Nếu $g$ sinh ra $\mathbb{F}_q^\times$, thì $N(g) = g^{s + 1}$ có cấp $s - 1$, nên $N(g)$ sinh ra $\mathbb{F}_s^\times$.
+Vậy với một dạng toàn phương, $\dim W_0 \le 2$. Với một dạng Hermite, $\sigma$ có cấp $2$ trong nhóm các tự đẳng cấu của $\mathbb{F}_q$. Nếu $q = p^k$, nhóm này là nhóm cyclic cấp $k$, sinh bởi $t \mapsto t^p$ (@thm:ffld-galois-cyclic). Một nhóm cyclic có nhiều nhất một phần tử cấp $2$, và nhóm đó có phần tử như vậy chỉ khi $k$ chẵn. Vậy $q = s^2$ với $s = p^{k/2}$, và $\sigma(t) = t^s$. Các phần tử được $\sigma$ cố định tạo thành trường con $\mathbb{F}_s$, và $B(w, w) \in \mathbb{F}_s$ với mỗi $w$. Chuẩn $N(t) = \sigma(t) t = t^{s + 1}$ biến $\mathbb{F}_q^\times$ lên $\mathbb{F}_s^\times$. Thật vậy, $N(t)^{s - 1} = t^{q - 1} = 1$, nên $N(t) \in \mathbb{F}_s$. Nếu $g$ sinh ra $\mathbb{F}_q^\times$, thì $N(g) = g^{s + 1}$ có cấp $s - 1$, nên $N(g)$ sinh ra $\mathbb{F}_s^\times$.
 
 Trong trường hợp Hermite, giả sử $w_1, w_2 \in W_0$ độc lập. Khi đó $a = B(w_1, w_1) \ne 0$. Ta thay $w_2$ bằng $w_2 - (B(w_1, w_2)/a) w_1$, sao cho $B(w_1, w_2) = 0$. Đặt $b = B(w_2, w_2) \ne 0$. Khi đó
 $$ B(t w_1 + w_2, t w_1 + w_2) = N(t) a + b . $$
@@ -74,7 +74,7 @@ $$ \prod_{i = 0}^{n - 1} (q^{i + e} + 1). $$
 :::
 
 ::: proof
-Ta dùng quy nạp theo $n$. Với $n = 0$, không có điểm kỳ dị nào, và không gian con không là không gian con hoàn toàn kỳ dị duy nhất có số chiều $0$. Cả hai công thức đều cho điều này. Giả sử $n \ge 1$. Khi đó $V$ có một vectơ kỳ dị $x \ne 0$. Ta lấy $y$, $P$ và $W$ như trong @lem:shlt-split. Dạng trên $W$ có hạng $n - 1$ và cùng $d$ và $c$, nên cùng $e$. Theo giả thiết quy nạp, $W$ có $P_{n - 1} = (q^{n - 1} - 1)(q^{n + e - 2} + 1)/(q - 1)$ điểm kỳ dị và $M_{n - 1}$ không gian con hoàn toàn kỳ dị tối đại, với các công thức của định lý.
+Ta dùng quy nạp theo $n$. Với $n = 0$, không có điểm kỳ dị nào, và $\{0\}$ là không gian con hoàn toàn kỳ dị duy nhất có số chiều $0$. Cả hai công thức đều cho điều này. Giả sử $n \ge 1$. Khi đó $V$ có một vectơ kỳ dị $x \ne 0$. Ta lấy $y$, $P$ và $W$ như trong @lem:shlt-split. Dạng trên $W$ có hạng $n - 1$ và cùng $d$ và $c$, nên cùng $e$. Theo giả thiết quy nạp, $W$ có $P_{n - 1} = (q^{n - 1} - 1)(q^{n + e - 2} + 1)/(q - 1)$ điểm kỳ dị và $M_{n - 1}$ không gian con hoàn toàn kỳ dị tối đại, với các công thức của định lý.
 
 Ta đếm các điểm kỳ dị của $V$ theo ba loại. Loại thứ nhất là chính $\langle x \rangle$. Loại thứ hai là các điểm kỳ dị $\ne \langle x \rangle$ trong $x^\perp = \langle x \rangle \oplus W$. Một vectơ $\alpha x + w$ là kỳ dị khi và chỉ khi $w$ là kỳ dị. Vậy các điểm này là các điểm $\langle \alpha x + w \rangle$ với $\langle w \rangle$ là một điểm kỳ dị của $W$ và $\alpha \in \mathbb{F}_q$. Có $q P_{n - 1}$ điểm như vậy.
 

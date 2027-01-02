@@ -36,14 +36,14 @@ $$ x^2 + y^2 = z^2 + w^2. $$ {#eq:shlt-tower-projective}
 
 Đặt $u_1 = x - z$, $v_1 = x + z$, $u_2 = w - y$ và $v_2 = w + y$. Khi đó $u_1 v_1 = x^2 - z^2$ và $u_2 v_2 = w^2 - y^2$, nên @eq:shlt-tower-projective là phương trình
 $$ u_1 v_1 = u_2 v_2. $$ {#eq:shlt-grid}
-Phép đổi tọa độ này có phép ngược nếu $2 \ne 0$ trong trường, vì $x = (u_1 + v_1)/2$, và tương tự cho các tọa độ khác. Mặt bậc hai @eq:shlt-grid có nghĩa trên mỗi trường $F$. Ta viết $\mathbf{P}^1(F)$ để chỉ tập các điểm $(a : b)$ của đường thẳng xạ ảnh.
+Phép đổi tọa độ này khả nghịch nếu $2 \ne 0$ trong trường, vì $x = (u_1 + v_1)/2$, và tương tự cho các tọa độ khác. Mặt bậc hai @eq:shlt-grid có nghĩa trên mỗi trường $F$. Ta viết $\mathbf{P}^1(F)$ để chỉ tập các điểm $(a : b)$ của đường thẳng xạ ảnh.
 
 ::: example ex:shlt-grid (Mặt bậc hai là một lưới)
 Ánh xạ
 $$ \big( (a : b), (c : d) \big) \mapsto (u_1 : v_1 : u_2 : v_2) = (a c : b d : a d : b c) $$
 là một song ánh từ $\mathbf{P}^1(F) \times \mathbf{P}^1(F)$ lên tập các điểm của @eq:shlt-grid. Thật vậy, cả hai vế của @eq:shlt-grid đều bằng $abcd$, nên ảnh nằm trên mặt bậc hai. Ngược lại, giả sử $(u_1 : v_1 : u_2 : v_2)$ nằm trên mặt bậc hai. Nếu $u_1 \ne 0$, thì một tạo ảnh có $a c \ne 0$, và ta có thể lấy $a = c = 1$. Khi đó $d = u_2 / u_1$ và $b = v_2 / u_1$, nên tạo ảnh duy nhất là $((u_1 : v_2), (u_1 : u_2))$. Ảnh của tạo ảnh này là $u_1 \cdot (u_1 : u_2 v_2 / u_1 : u_2 : v_2)$, và đây là điểm đã cho, vì $u_2 v_2 / u_1 = v_1$. Nếu $u_1 = 0$, thì một trong các tọa độ $v_1, u_2, v_2$ khác $0$, và cùng phép tính đó với tọa độ này ở vị trí của $u_1$ tìm được tạo ảnh duy nhất.
 
-Với một $(a : b)$ cố định, ảnh của $\{(a : b)\} \times \mathbf{P}^1(F)$ là tập các điểm $(ac : bd : ad : bc)$, và điểm này phụ thuộc tuyến tính vào $(c, d)$. Vậy ảnh đó là một đường thẳng của $\mathbf{P}^3(F)$, và điều tương tự đúng cho $\mathbf{P}^1(F) \times \{(c : d)\}$. Ta gọi các đường thẳng này là các hàng và các cột.
+Với một $(a : b)$ cố định, ảnh của $\{(a : b)\} \times \mathbf{P}^1(F)$ là tập các điểm $(ac : bd : ad : bc)$, và các tọa độ này phụ thuộc tuyến tính vào $(c, d)$. Vậy ảnh đó là một đường thẳng của $\mathbf{P}^3(F)$, và điều tương tự đúng cho $\mathbf{P}^1(F) \times \{(c : d)\}$. Ta gọi các đường thẳng này là các hàng và các cột.
 
 Không có đường thẳng nào khác nằm trên mặt bậc hai. Đặt $B(X, X') = u_1 v_1' + u_1' v_1 - u_2 v_2' - u_2' v_2$, sao cho $Q(X + \lambda X') = Q(X) + \lambda B(X, X') + \lambda^2 Q(X')$ với $Q = u_1 v_1 - u_2 v_2$. Giả sử $X$ và $X'$ là ảnh của $((a : b), (c : d))$ và của $((a' : b'), (c' : d'))$. Một phép tính cho
 $$ B(X, X') = (a b' - a' b)(c d' - c' d). $$
@@ -58,7 +58,7 @@ Trên các số thực, điều này giải thích ví dụ về điểm $(-1, 0
 
 ## Trên một trường hữu hạn
 
-Giả sử $F = \mathbb{F}_q$ với $q$ lẻ. Theo @ex:shlt-grid, mặt bậc hai @eq:shlt-tower-projective có $(q + 1)^2$ điểm và $2(q + 1)$ đường thẳng, và mỗi điểm nằm trên hai đường thẳng. Các điểm có $w = 0$ thỏa $x^2 + y^2 = z^2$, một cônic của mặt phẳng ở vô cực. Trong các tọa độ của lưới, $w = 0$ nghĩa là $u_2 = -v_2$, tức là $a d = -b c$. Với mỗi $(c : d)$, phương trình này có một nghiệm là $(a : b) = (c : -d)$. Vậy cônic có $q + 1$ điểm, mỗi cột một điểm. Vậy $q(q + 1)$ điểm của mặt bậc hai có $w \ne 0$, và đó là các điểm của mặt @eq:shlt-tower trên $\mathbb{F}_q$.
+Giả sử $F = \mathbb{F}_q$ với $q$ lẻ. Theo @ex:shlt-grid, mặt bậc hai @eq:shlt-tower-projective có $(q + 1)^2$ điểm và $2(q + 1)$ đường thẳng, và mỗi điểm nằm trên hai đường thẳng. Các điểm có $w = 0$ thỏa $x^2 + y^2 = z^2$, một cônic của mặt phẳng ở vô cực. Trong các tọa độ của lưới, $w = 0$ nghĩa là $u_2 = -v_2$, tức là $a d = -b c$. Với mỗi $(c : d)$, phương trình này có đúng một nghiệm $(a : b) = (c : -d)$. Vậy cônic có $q + 1$ điểm, mỗi cột một điểm. Vậy đúng $q(q + 1)$ điểm của mặt bậc hai có $w \ne 0$, và đó là các điểm của mặt @eq:shlt-tower trên $\mathbb{F}_q$.
 
 ::: example ex:shlt-grid-three (Trên ba phần tử)
 Trên $\mathbb{F}_3$, mặt bậc hai có $16$ điểm và $8$ đường thẳng, và $12$ điểm trong số đó nằm trên mặt $x^2 + y^2 = z^2 + 1$ trong $\mathbb{F}_3^3$. Một trong các điểm đó là $(1, 1, 1)$, vì $1 + 1 = 1 + 1$. Chương trình của chương này cũng tìm được các số này với $q = 5, 7, 9$. Chương trình kiểm tra rằng mỗi điểm nằm trên hai đường thẳng, và rằng một điểm không nằm trên một đường thẳng được nối với đúng một điểm của đường thẳng đó.

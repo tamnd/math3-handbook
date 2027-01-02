@@ -55,7 +55,7 @@ Giả sử $B$ là một dạng thay phiên không suy biến trên $F^m$ với 
 :::
 
 ::: exercise exr:shlt-line-count {level=2}
-Giả sử dạng là như trong @thm:shlt-counts, với $n \ge 2$. Gọi $P_k$ là số điểm kỳ dị với hạng $k$ và cùng $e$.
+Giả sử dạng đã cho như trong @thm:shlt-counts, với $n \ge 2$. Gọi $P_k$ là số điểm kỳ dị với hạng $k$ và cùng $e$.
 
 1. Chứng minh rằng có đúng $P_{n - 1}$ đường thẳng đi qua mỗi điểm kỳ dị.
 2. Chứng minh rằng số đường thẳng là $P_n P_{n - 1} / (q + 1)$.
@@ -79,7 +79,7 @@ Giả sử $L_1, L_2, L_3$ là các đường thẳng của @ex:shlt-regulus, v�
 :::
 
 ::: exercise exr:shlt-compute-counts {level=2 compute=true}
-Hãy dùng `New`, `Make`, `Points` và `Subspaces` của examples/G25/polar, hoặc viết chương trình của riêng bạn. Với sáu họ với $n = 2$ và $n = 3$, hãy đếm các điểm kỳ dị và các không gian con hoàn toàn kỳ dị có số chiều $n$. Hãy làm việc trên $\mathbb{F}_3$ với bốn họ của các dạng thay phiên và các dạng toàn phương, và trên $\mathbb{F}_4$ với hai họ Hermite. Hãy so sánh các số này với @thm:shlt-counts. Hai họ nào cho cùng các số, và vì sao?
+Hãy dùng `New`, `Make`, `Points` và `Subspaces` của examples/G25/polar, hoặc viết chương trình của riêng bạn. Với mỗi họ trong sáu họ, khi $n = 2$ và khi $n = 3$, hãy đếm các điểm kỳ dị và các không gian con hoàn toàn kỳ dị có số chiều $n$. Hãy làm việc trên $\mathbb{F}_3$ với bốn họ của các dạng thay phiên và các dạng toàn phương, và trên $\mathbb{F}_4$ với hai họ Hermite. Hãy so sánh các số này với @thm:shlt-counts. Hai họ nào cho cùng các số, và vì sao?
 :::
 
 ::: exercise exr:shlt-lean-one-or-all {level=2 lean=true}
@@ -115,7 +115,7 @@ Giả sử $S$ là một không gian con kỳ dị của một không gian cực
 :::
 
 ::: exercise exr:shlt-three-points {level=3}
-Giả sử $\mathcal{S}$ là một không gian cực theo tiên đề hữu hạn có hạng $2$ với đúng $3$ điểm trên mỗi đường thẳng và đúng $t + 1$ đường thẳng đi qua mỗi điểm. Chứng minh rằng $t \le 4$. Hãy dùng các bước sau.
+Giả sử $\mathcal{S}$ là một không gian cực theo tiên đề có hạng $2$, có hữu hạn điểm, với đúng $3$ điểm trên mỗi đường thẳng và đúng $t + 1$ đường thẳng đi qua mỗi điểm. Chứng minh rằng $t \le 4$. Hãy dùng các bước sau.
 
 1. Giả sử $x \not\sim y$, đặt $T = \{x, y\}^\perp$, và gọi $V$ là tập các điểm không cộng tuyến với $x$ và không cộng tuyến với $y$. Chứng minh rằng $T$ có $t + 1$ điểm và $V$ có $3t - 2$ điểm.
 2. Với $z \in V$, gọi $a_z$ là số điểm của $T$ cộng tuyến với $z$. Chứng minh rằng
@@ -124,7 +124,7 @@ $$ \sum_{z \in V} a_z = 2 (t + 1)(t - 1), \qquad \sum_{z \in V} a_z (a_z - 1) = 
 :::
 
 ::: exercise exr:shlt-perfect {level=3}
-Giả sử $F$ là một trường có đặc số $2$ trong đó mỗi phần tử là một bình phương, sao cho $\alpha \mapsto \alpha^2$ là một song ánh của $F$. Một trường như vậy được gọi là hoàn hảo, và mỗi trường hữu hạn có đặc số $2$ là hoàn hảo. Giả sử $n \ge 2$, và đặt
+Giả sử $F$ là một trường có đặc số $2$ trong đó mỗi phần tử là một bình phương, nên $\alpha \mapsto \alpha^2$ là một song ánh của $F$. Một trường như vậy được gọi là hoàn hảo, và mỗi trường hữu hạn có đặc số $2$ là hoàn hảo. Giả sử $n \ge 2$, và đặt
 $$ Q = x_0^2 + x_1 y_1 + \dots + x_n y_n $$
 trên $V = F^{2n + 1}$. Chứng minh rằng không gian cực của $Q$ đẳng cấu với không gian cực của một dạng thay phiên không suy biến trên $F^{2n}$. Nghĩa là có một song ánh giữa các điểm biến các đường thẳng thành các đường thẳng. Hãy bắt đầu với dạng song tuyến tính $B$ của $Q$ và vectơ $e_0$ của tọa độ $x_0$.
 :::

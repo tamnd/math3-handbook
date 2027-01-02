@@ -41,7 +41,7 @@ IMAGES = [(R0[0] + (R1[0] - R0[0]) * k, R0[1] + (R1[1] - R0[1]) * k) for k in (F
 
 ALT = ("Left: a plane W drawn as a parallelogram, with a point p and three lines through p in W, which meet a dashed "
        "line of W in the points a, c and b. An arrow marked kappa leads to the right, where a segment carries three "
-       "points, the images of the lines pa, pc and pb. Together they are a line of the Klein quadric.")
+       "points, the images of the lines pa, pc and pb. They lie on one line of the Klein quadric.")
 
 
 @figure("g25-shlt-klein", size=(FULL * 0.85, 2.0), alt=ALT)

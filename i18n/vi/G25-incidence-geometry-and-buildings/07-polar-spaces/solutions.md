@@ -41,7 +41,7 @@ reviewed_by: ""
 ::: answer chk:shlt-counts
 1. Ở đây $n = 2$ và $e = 1$. Có $(9 - 1)(9 + 1)/2 = 40$ điểm và $(3 + 1)(9 + 1) = 40$ đường thẳng. Mỗi đường thẳng có $4$ điểm, nên có $40 \cdot 4 / 40 = 4$ đường thẳng đi qua một điểm.
 2. Ánh xạ $\sigma$ phải là một tự đẳng cấu cấp $2$ của $\mathbb{F}_q$. Nhóm các tự đẳng cấu của $\mathbb{F}_{p^k}$ là nhóm cyclic cấp $k$, và nhóm này có một phần tử cấp $2$ chỉ khi $k$ chẵn. Vậy $q = p^k$ là một số chính phương.
-3. Với $e = 0$, công thức cho $M_n = (1 + 1)(q + 1)(q^2 + 1) \cdots (q^{n - 1} + 1)$. Với $n = 2$, số này là $2(q + 1)$, số hàng và cột của lưới.
+3. Với $e = 0$, công thức cho $M_n = (1 + 1)(q + 1)(q^2 + 1) \cdots (q^{n - 1} + 1)$. Với $n = 2$, số này là $2(q + 1)$, tổng của số hàng và số cột của lưới.
 :::
 
 ::: answer chk:shlt-klein
@@ -189,7 +189,7 @@ Vậy mỗi điểm nằm ngoài $S$ nằm ngoài một trong các không gian c
 Ta dùng phần 1 của @prop:shlt-rank-two: một điểm không nằm trên một đường thẳng cộng tuyến với đúng một điểm của đường thẳng đó. Ở đây $s = 2$, và theo @ex:shlt-small, có $3(1 + 2t)$ điểm.
 
 1. Mỗi đường thẳng đi qua $x$ có đúng một điểm cộng tuyến với $y$, và điểm đó không phải là $x$. Các đường thẳng khác nhau đi qua $x$ cho các điểm khác nhau. Mỗi điểm của $T$ nằm trên một đường thẳng như vậy, nên $|T| = t + 1$. Điểm $x$ cộng tuyến với chính $x$ và với $2(t + 1)$ điểm khác, nên $|x^\perp| = 2t + 3$, và điều tương tự đúng với $y$. Vậy $|x^\perp \cup y^\perp| = 2(2t + 3) - (t + 1) = 3t + 5$, và $|V| = 6t + 3 - (3t + 5) = 3t - 2$.
-2. Giả sử $u \in T$. Các đường thẳng $ux$ và $uy$ khác nhau, vì $x \not\sim y$. Giả sử $K$ là một trong $t - 1$ đường thẳng khác đi qua $u$, và giả sử $z \in K$ với $z \ne u$. Nếu $z \sim x$, thì $x \notin K$ cộng tuyến với hai điểm $u$ và $z$ của $K$, và điều đó không thể xảy ra. Vậy $z \not\sim x$, và tương tự $z \not\sim y$. Các điểm của $ux$ và $uy$ cộng tuyến với $x$ hoặc với $y$. Vậy đúng $2(t - 1)$ điểm của $V$ cộng tuyến với $u$, và điều này cho tổng thứ nhất.
+2. Giả sử $u \in T$. Các đường thẳng $ux$ và $uy$ khác nhau, vì $x \not\sim y$. Giả sử $K$ là một trong $t - 1$ đường thẳng khác đi qua $u$, và giả sử $z \in K$ với $z \ne u$. Nếu $z \sim x$, thì $x$, một điểm không nằm trên $K$, cộng tuyến với hai điểm $u$ và $z$ của $K$, và điều đó không thể xảy ra. Vậy $z \not\sim x$, và tương tự $z \not\sim y$. Các điểm của $ux$ và $uy$ cộng tuyến với $x$ hoặc với $y$. Vậy đúng $2(t - 1)$ điểm của $V$ cộng tuyến với $u$, và điều này cho tổng thứ nhất.
 
     Bây giờ giả sử $u \ne u'$ là các điểm của $T$. Nếu $u \sim u'$, thì $x$ cộng tuyến với hai điểm của đường thẳng $uu'$, nên $x \in uu'$, và tương tự $y \in uu'$. Khi đó $x \sim y$, và điều này sai. Vậy $u \not\sim u'$, và theo bước 1, tập $\{u, u'\}^\perp$ có $t + 1$ điểm. Hai trong các điểm đó là $x$ và $y$. Giả sử $z$ là một trong các điểm còn lại. Nếu $z \sim x$, thì $u$ cộng tuyến với hai điểm $x$ và $z$ của đường thẳng $xz$, nên $u \in xz$, và tương tự $u' \in xz$. Khi đó $u \sim u'$, và điều này sai. Vậy $z \in V$. Vậy mỗi cặp có thứ tự $(u, u')$ cho $t - 1$ điểm $z \in V$, và tổng thứ hai đếm các bộ ba $(z, u, u')$.
 3. Hai tổng cho $\sum_z a_z^2 = (t + 1)(t - 1)(t + 2)$. Vậy với $t \ge 2$,
@@ -204,7 +204,7 @@ Dạng song tuyến tính của $Q$ là $B(v, v') = \sum_{i \ge 1} (x_i y'_i + x
 
 Các tạo ảnh kỳ dị. Giả sử $\bar{v} \ne 0$ trong $\bar{V}$ và $\pi(v) = \bar{v}$. Khi đó $Q(v + \alpha e_0) = Q(v) + \alpha^2$, vì $B(v, e_0) = 0$. Vì $F$ hoàn hảo, có đúng một $\alpha$ với $\alpha^2 = Q(v)$. Vậy $\bar{v}$ có đúng một tạo ảnh kỳ dị, và ta gọi tạo ảnh đó là $\lambda(\bar{v})$. Ta đặt $\lambda(0) = 0$.
 
-Ánh xạ trên các điểm. Một vectơ kỳ dị $v \ne 0$ không nằm trong $\langle e_0 \rangle$, vì $Q(e_0) = 1$. Vậy $\langle v \rangle \mapsto \langle \pi(v) \rangle$ là một ánh xạ từ các điểm kỳ dị của $Q$ đến các điểm của $\mathbf{P}(\bar{V})$. Ánh xạ này là toàn ánh, vì $\langle \bar{v} \rangle$ là ảnh của $\langle \lambda(\bar{v}) \rangle$. Ánh xạ này là đơn ánh. Giả sử $v$ và $v'$ là kỳ dị với $\pi(v) = \beta \pi(v')$ với một $\beta \ne 0$. Khi đó $v$ và $\beta v'$ là các tạo ảnh kỳ dị của $\pi(v)$, nên $v = \beta v'$.
+Ánh xạ trên các điểm. Một vectơ kỳ dị $v \ne 0$ không nằm trong $\langle e_0 \rangle$, vì $Q(e_0) = 1$. Vậy $\langle v \rangle \mapsto \langle \pi(v) \rangle$ là một ánh xạ từ các điểm kỳ dị của $Q$ đến các điểm của $\mathbf{P}(\bar{V})$. Ánh xạ này là toàn ánh, vì $\langle \bar{v} \rangle$ là ảnh của $\langle \lambda(\bar{v}) \rangle$. Ánh xạ này là đơn ánh. Giả sử $v$ và $v'$ là các vectơ kỳ dị sao cho $\pi(v) = \beta \pi(v')$ với một $\beta \ne 0$. Khi đó $v$ và $\beta v'$ là các tạo ảnh kỳ dị của $\pi(v)$, nên $v = \beta v'$.
 
 Các đường thẳng. Giả sử $U$ là một không gian con hoàn toàn kỳ dị của $Q$ có số chiều $2$. Khi đó $U \cap \langle e_0 \rangle = 0$, nên $\pi(U)$ có số chiều $2$, và $\bar{B}$ bằng $0$ trên $\pi(U)$, vì $B$ bằng $0$ trên $U$. Ngược lại, giả sử $\bar{U}$ có số chiều $2$ với $\bar{B}(\bar{U}, \bar{U}) = 0$. Với $\bar{u}, \bar{w} \in \bar{U}$,
 $$ Q(\lambda(\bar{u}) + \lambda(\bar{w})) = 0 + 0 + \bar{B}(\bar{u}, \bar{w}) = 0, $$

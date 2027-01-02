@@ -70,7 +70,7 @@ $$ \prod_{i = 0}^{n - 1} (q^{i + e} + 1). $$
 :::
 
 ::: proof
-We use induction on $n$. For $n = 0$ there is no singular point, and the zero subspace is the only totally singular subspace of dimension $0$. Both formulas give this. Let $n \ge 1$. Then $V$ has a singular vector $x \ne 0$. We take $y$, $P$ and $W$ as in @lem:shlt-split. The form on $W$ has rank $n - 1$ and the same $d$ and $c$, so the same $e$. By induction, $W$ has $P_{n - 1} = (q^{n - 1} - 1)(q^{n + e - 2} + 1)/(q - 1)$ singular points and $M_{n - 1}$ maximal totally singular subspaces, with the formulas of the theorem.
+We use induction on $n$. For $n = 0$ there is no singular point, and $\{0\}$ is the only totally singular subspace of dimension $0$. Both formulas give this. Let $n \ge 1$. Then $V$ has a singular vector $x \ne 0$. We take $y$, $P$ and $W$ as in @lem:shlt-split. The form on $W$ has rank $n - 1$ and the same $d$ and $c$, so the same $e$. By induction, $W$ has $P_{n - 1} = (q^{n - 1} - 1)(q^{n + e - 2} + 1)/(q - 1)$ singular points and $M_{n - 1}$ maximal totally singular subspaces, with the formulas of the theorem.
 
 We count the singular points of $V$ in three kinds. The first kind is $\langle x \rangle$ itself. The second kind are the singular points $\ne \langle x \rangle$ in $x^\perp = \langle x \rangle \oplus W$. A vector $\alpha x + w$ is singular if and only if $w$ is singular. So these points are the points $\langle \alpha x + w \rangle$ with $\langle w \rangle$ a singular point of $W$ and $\alpha \in \mathbb{F}_q$. There are $q P_{n - 1}$ of them.
 

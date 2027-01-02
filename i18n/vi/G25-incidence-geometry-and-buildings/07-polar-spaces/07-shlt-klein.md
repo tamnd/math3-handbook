@@ -1,7 +1,7 @@
 ---
 title: "Hai họ và mặt bậc hai Klein"
 source: content/G25-incidence-geometry-and-buildings/07-polar-spaces/07-shlt-klein.md
-source_hash: "7280f49a"
+source_hash: "59d9b7d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong lưới của @sec:shlt-opening, các đường thẳng chia thành hai l�
 
 ## Phần bù trực giao trong một không gian không suy biến
 
-Trước hết ta cần một ít đại số tuyến tính. Một dạng song tuyến tính $B$ trên $V$ đối xứng hoặc thay phiên là không suy biến nếu $0$ là vectơ duy nhất trực giao với toàn bộ $V$. Với một tập con $X$ của $V$, gọi $X^\perp$ là tập các vectơ $v$ với $B(x, v) = 0$ với mọi $x \in X$.
+Trước hết ta cần một ít đại số tuyến tính. Một dạng song tuyến tính đối xứng hoặc thay phiên $B$ trên $V$ là không suy biến nếu $0$ là vectơ duy nhất trực giao với toàn bộ $V$. Với một tập con $X$ của $V$, gọi $X^\perp$ là tập các vectơ $v$ sao cho $B(x, v) = 0$ với mọi $x \in X$.
 
 ::: lemma lem:shlt-perp-dim (Số chiều của các phần bù trực giao) {lean="none: this library has not stated it yet"}
 Giả sử $B$ là một dạng song tuyến tính đối xứng hoặc thay phiên không suy biến trên một không gian $V$ có số chiều hữu hạn $m$, và giả sử $X$, $Y$ là các không gian con. Khi đó:
@@ -45,7 +45,7 @@ Giả sử $F$ là một trường, $n \ge 1$, và $Q = x_1 y_1 + \dots + x_n y_
 1. Mỗi không gian con hoàn toàn kỳ dị có số chiều $n - 1$ nằm trong đúng hai phần tử của $\mathcal{M}$.
 2. Quan hệ "$c(U, U')$ là số chẵn" là một quan hệ tương đương trên $\mathcal{M}$ có đúng hai lớp.
 3. Mỗi không gian con hoàn toàn kỳ dị có số chiều $n - 1$ nằm trong một phần tử của mỗi lớp.
-4. Hai phần tử của $\mathcal{M}$ với $U \cap U' = 0$ nằm trong cùng một lớp khi và chỉ khi $n$ chẵn.
+4. Hai phần tử $U$, $U'$ của $\mathcal{M}$ với $U \cap U' = 0$ nằm trong cùng một lớp khi và chỉ khi $n$ chẵn.
 :::
 
 ::: proof
@@ -92,12 +92,12 @@ func Families(m [][]int, n, q int) ([]int, error) {
 Các phép kiểm thử chạy hàm này với $n = 2, 3$ trên $\mathbb{F}_2$ và $\mathbb{F}_3$, và với $n = 4$ trên $\mathbb{F}_2$. Trong mỗi trường hợp, hai lớp có cùng số phần tử, và mỗi không gian con hoàn toàn kỳ dị có số chiều $n - 1$ nằm trong một phần tử của mỗi lớp.
 
 ::: example ex:shlt-planes-meet (Các mặt phẳng của mặt bậc hai trong $\mathbf{P}^5(\mathbb{F}_2)$)
-Lấy $Q = x_1 y_1 + x_2 y_2 + x_3 y_3$ trên $\mathbb{F}_2$. Theo @ex:shlt-count-examples, có $30$ mặt phẳng kỳ dị, và chương trình tìm thấy hai họ gồm $15$ mặt phẳng. Cố định một mặt phẳng $U$. Hai mặt phẳng khác nhau của cùng một họ có $c$ chẵn, nên $c = 2$, và hai mặt phẳng đó cắt nhau tại một điểm. Các mặt phẳng của hai họ khác nhau có $c = 1$ hoặc $c = 3$. Vậy hai mặt phẳng đó cắt nhau theo một đường thẳng, hoặc rời nhau. Chương trình tìm thấy rằng $14$ mặt phẳng cắt $U$ tại một điểm, $7$ mặt phẳng cắt $U$ theo một đường thẳng, và $8$ mặt phẳng rời $U$. Số $7$ cũng suy ra từ phần 3: mỗi đường thẳng trong $7$ đường thẳng của $U$ nằm trong đúng một mặt phẳng của họ kia.
+Lấy $Q = x_1 y_1 + x_2 y_2 + x_3 y_3$ trên $\mathbb{F}_2$. Theo @ex:shlt-count-examples, có $30$ mặt phẳng kỳ dị, và chương trình tìm thấy hai họ, mỗi họ gồm $15$ mặt phẳng. Cố định một mặt phẳng $U$. Hai mặt phẳng khác nhau của cùng một họ có $c$ chẵn, nên $c = 2$, và hai mặt phẳng đó cắt nhau tại một điểm. Các mặt phẳng của hai họ khác nhau có $c = 1$ hoặc $c = 3$. Vậy hai mặt phẳng đó cắt nhau theo một đường thẳng, hoặc rời nhau. Chương trình tìm thấy rằng $14$ mặt phẳng cắt $U$ tại một điểm, $7$ mặt phẳng cắt $U$ theo một đường thẳng, và $8$ mặt phẳng rời $U$. Số $7$ cũng suy ra từ phần 3: mỗi đường thẳng trong $7$ đường thẳng của $U$ nằm trong đúng một mặt phẳng của họ kia.
 :::
 
 ## Tương ứng Klein
 
-Bây giờ giả sử $E = F^4$ với các vectơ đơn vị $e_1, \dots, e_4$. Các đường thẳng của $\mathbf{P}^3(F) = \mathbf{P}(E)$ là các không gian con có số chiều $2$ của $E$. Ta dùng bình phương ngoài $\Lambda^2 E$. Không gian này có số chiều $6$, với cơ sở $e_{ij} = e_i \wedge e_j$ với $i < j$ (@thm:wedge-basis). Với một đường thẳng $L = \langle u, v \rangle$, vectơ
+Bây giờ giả sử $E = F^4$ với các vectơ đơn vị $e_1, \dots, e_4$. Các đường thẳng của $\mathbf{P}^3(F) = \mathbf{P}(E)$ là các không gian con có số chiều $2$ của $E$. Ta dùng bình phương ngoài $\Lambda^2 E$. Không gian này có số chiều $6$, với cơ sở gồm các $e_{ij} = e_i \wedge e_j$ với $i < j$ (@thm:wedge-basis). Với một đường thẳng $L = \langle u, v \rangle$, vectơ
 $$ u \wedge v = \sum_{i < j} (u_i v_j - u_j v_i) \, e_{ij} $$
 khác $0$, và một cơ sở khác của $L$ nhân vectơ này với một số khác $0$. Vậy vectơ này cho một điểm $\kappa(L) = \langle u \wedge v \rangle$ của $\mathbf{P}(\Lambda^2 E)$. Các tọa độ $x_{ij} = u_i v_j - u_j v_i$ của điểm này là các tọa độ Plücker của $L$, và $\kappa$ là đơn ánh (@def:wedge-decomposable, @prop:wedge-subspace). Trên $\Lambda^2 E$, đặt
 $$ Q(x) = x_{12} x_{34} - x_{13} x_{24} + x_{14} x_{23}. $$ {#eq:shlt-klein}
@@ -123,7 +123,7 @@ Giả sử $F$ là một trường, $E = F^4$, và $Q$ như trong @eq:shlt-klein
 1. Ánh xạ $\kappa$ là một song ánh từ các đường thẳng của $\mathbf{P}^3(F)$ đến các điểm kỳ dị của $Q$.
 2. Hai đường thẳng $L$ và $L'$ cắt nhau khi và chỉ khi $B(\kappa(L), \kappa(L')) = 0$, nghĩa là khi và chỉ khi $\kappa(L)$ và $\kappa(L')$ cộng tuyến trong mặt bậc hai Klein.
 3. Với một điểm $p$ và một mặt phẳng $W$ của $\mathbf{P}^3(F)$ với $p \in W$, gọi $[p, W]$ là tập các đường thẳng $L$ với $p \in L \subseteq W$. Các đường thẳng của mặt bậc hai Klein là các tập $\kappa([p, W])$.
-4. Gọi $\mathrm{St}(p)$ là chùm các đường thẳng qua một điểm $p$, và $\mathrm{Pl}(W)$ là tập các đường thẳng nằm trong một mặt phẳng $W$. Các mặt phẳng kỳ dị của mặt bậc hai Klein là các tập $\kappa(\mathrm{St}(p))$ và $\kappa(\mathrm{Pl}(W))$. Hai loại này là hai họ.
+4. Gọi hình sao $\mathrm{St}(p)$ là tập các đường thẳng đi qua một điểm $p$, và gọi tập $\mathrm{Pl}(W)$ là tập các đường thẳng nằm trong một mặt phẳng $W$. Các mặt phẳng kỳ dị của mặt bậc hai Klein là các tập $\kappa(\mathrm{St}(p))$ và $\kappa(\mathrm{Pl}(W))$. Hai loại này là hai họ.
 :::
 
 ::: proof
@@ -203,7 +203,7 @@ Lấy các đường thẳng $L_1 = \langle e_1, e_2 \rangle$, $L_2 = \langle e_
 $$ \kappa(L_1) = \langle e_{12} \rangle, \qquad \kappa(L_2) = \langle e_{34} \rangle, \qquad \kappa(L_3) = \langle e_{12} + e_{14} - e_{23} + e_{34} \rangle, $$
 vì $(e_1 + e_3) \wedge (e_2 + e_4) = e_{12} + e_{14} + e_3 \wedge e_2 + e_{34}$. Theo @eq:shlt-wedge-form, giá trị của $B$ trên hai trong các vectơ này là hệ số của $e_{1234}$ trong tích ngoài của hai vectơ đó. Với mỗi cặp, hệ số này là $1$, nên ba đường thẳng đôi một chéo nhau. Một đường thẳng $L$ có các tọa độ $x_{ij}$ cắt cả ba đường thẳng khi và chỉ khi
 $$ x_{34} = 0, \qquad x_{12} = 0, \qquad x_{12} + x_{34} - x_{14} + x_{23} = 0. $$
-Vậy $x_{23} = x_{14}$, và $Q = 0$ trở thành $x_{14}^2 = x_{13} x_{24}$. Nếu $x_{13} \ne 0$, ta chuẩn hóa để có $x_{13} = 1$, và nếu $x_{13} = 0$, thì $x_{14} = 0$. Vậy các nghiệm là các điểm với $(x_{13}, x_{14}, x_{23}, x_{24}) = (s^2, st, st, t^2)$ với $(s : t) \in \mathbf{P}^1(F)$. Đây là ảnh của các đường thẳng
+Vậy $x_{23} = x_{14}$, và $Q = 0$ trở thành $x_{14}^2 = x_{13} x_{24}$. Nếu $x_{13} \ne 0$, ta chuẩn hóa để có $x_{13} = 1$, và nếu $x_{13} = 0$, thì $x_{14} = 0$. Vậy các nghiệm là các điểm với $(x_{13}, x_{14}, x_{23}, x_{24}) = (s^2, st, st, t^2)$, trong đó $(s : t) \in \mathbf{P}^1(F)$. Đây là ảnh của các đường thẳng
 $$ M_{(s : t)} = \langle s e_1 + t e_2, \; s e_3 + t e_4 \rangle, $$
 vì $(s e_1 + t e_2) \wedge (s e_3 + t e_4) = s^2 e_{13} + st \, e_{14} + st \, e_{23} + t^2 e_{24}$. Vậy có đúng $|F| + 1$ đường thẳng cắt $L_1$, $L_2$ và $L_3$ nếu $F$ hữu hạn, và chương trình xác nhận điều này với $q = 2, 3, 4$. Các điểm $(\alpha s, \alpha t, \beta s, \beta t)$ của các đường thẳng này thỏa $x_1 x_4 = x_2 x_3$. Với $u_1 = x_1$, $v_1 = x_4$, $u_2 = x_2$ và $v_2 = x_3$, đây là lưới @eq:shlt-grid. Các đường thẳng $M_{(s : t)}$ tạo thành một họ đường thẳng của lưới, và $L_1$, $L_2$, $L_3$ nằm trong họ kia.
 :::
@@ -250,7 +250,7 @@ Vậy danh sách là đầy đủ. Một dãy các không gian con kỳ dị kh�
 3. Theo phần 2, các không gian con kỳ dị tối đại là các hình sao và các tập $\mathrm{Pl}(W)$. Một hình sao $\mathrm{St}(p')$ chứa $[p, W]$ khi và chỉ khi $p' = p$, và $\mathrm{Pl}(W')$ chứa $[p, W]$ khi và chỉ khi $W' = W$.
 :::
 
-Với một trường, @thm:shlt-klein cho thấy không gian cực này là mặt bậc hai Klein. Cameron nêu hai sự kiện [@cameronpps, Section 8.2]. Một không gian cực cổ điển, theo nghĩa của @sec:shlt-classification, trong đó mỗi đường thẳng nằm trong đúng hai mặt phẳng là một mặt bậc hai hyperbolic. Với một vành chia không giao hoán, không gian các đường thẳng là một trong các không gian cực ngoại lệ có hạng $3$ của @sec:shlt-classification. Với một $D$ không đẳng cấu với vành đối của $D$, Cameron cũng nêu một lý do. Mặt phẳng $\mathrm{St}(p)$ là một mặt phẳng xạ ảnh trên $D$, và mặt phẳng $\mathrm{Pl}(W)$ là đối ngẫu của một mặt phẳng xạ ảnh trên $D$, và đối ngẫu này là một mặt phẳng trên vành đối. Nếu $D$ không đẳng cấu với vành đối của $D$, thì không gian cực có các mặt phẳng không đẳng cấu với nhau, và điều này không thể xảy ra trong một không gian cực cổ điển.
+Với một trường, @thm:shlt-klein cho thấy không gian cực này là mặt bậc hai Klein. Cameron nêu hai sự kiện [@cameronpps, Section 8.2]. Một không gian cực cổ điển, theo nghĩa của @sec:shlt-classification, trong đó mỗi đường thẳng nằm trong đúng hai mặt phẳng, là một mặt bậc hai hyperbolic. Với một vành chia không giao hoán, không gian các đường thẳng là một trong các không gian cực ngoại lệ có hạng $3$ của @sec:shlt-classification. Với một $D$ không đẳng cấu với vành đối của $D$, Cameron cũng nêu một lý do. Mặt phẳng $\mathrm{St}(p)$ là một mặt phẳng xạ ảnh trên $D$, và mặt phẳng $\mathrm{Pl}(W)$ là đối ngẫu của một mặt phẳng xạ ảnh trên $D$, và đối ngẫu này là một mặt phẳng trên vành đối. Nếu $D$ không đẳng cấu với vành đối của $D$, thì không gian cực có các mặt phẳng không đẳng cấu với nhau, và điều này không thể xảy ra trong một không gian cực cổ điển.
 
 ::: check chk:shlt-klein
 1. Trên $\mathbb{F}_2$, có bao nhiêu đường thẳng của $\mathbf{P}^3(\mathbb{F}_2)$ cắt một đường thẳng $L$ cho trước tại một điểm? Hãy đếm số này trong $\mathbf{P}^3(\mathbb{F}_2)$, rồi đếm trong mặt bậc hai Klein bằng @prop:shlt-residue và @ex:shlt-residue-grid.

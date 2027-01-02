@@ -30,7 +30,7 @@ The two cases of the one-or-all axiom P2. (a) The point $p$ is collinear with ex
 
 The axiom P3 excludes a trivial case. Take any projective space and call it a polar space with all points collinear. It satisfies P1 and P2, but it has no structure beyond the projective space. P3 says that each point has a point that it does not see.
 
-::: lemma lem:shlt-span (Perps are subspaces) {lean="none: this library has not stated it yet"}
+::: lemma lem:shlt-span (The sets $X^\perp$ are subspaces) {lean="none: this library has not stated it yet"}
 Let $X$ be a set of points of a partial linear space that satisfies P2.
 
 1. $X^\perp$ is a subspace.
