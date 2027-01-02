@@ -32,7 +32,7 @@ Theo @eq:clfm-norm-tower với $K' = E$, $N_{L/K}C_L \subseteq N_{E/K}C_E$. Theo
 $$ [C_K : N_{L/K}C_L] = |\operatorname{Gal}(L/K)^{\mathrm{ab}}| = |\Gamma^{\mathrm{ab}}| . $$
 Theo @thm:clfm-reciprocity cho tầng $E/K$, và vì $\operatorname{Gal}(E/K) = \Gamma^{\mathrm{ab}}$ là abel,
 $$ [C_K : N_{E/K}C_E] = |\operatorname{Gal}(E/K)| = |\Gamma^{\mathrm{ab}}| . $$
-Vậy nhóm nhỏ hơn $N_{L/K}C_L$ có cùng chỉ số hữu hạn trong $C_K$ như nhóm lớn hơn $N_{E/K}C_E$. Do đó hai nhóm bằng nhau.
+Vậy nhóm nhỏ hơn $N_{L/K}C_L$ có cùng chỉ số hữu hạn trong $C_K$ với nhóm lớn hơn $N_{E/K}C_E$. Do đó hai nhóm bằng nhau.
 :::
 
 Phần 1 của @thm:clfm-functorial cho một cách nhìn thứ hai về cùng sự kiện này. Phép chiếu $\pi\colon \Gamma^{\mathrm{ab}} \to \operatorname{Gal}(E/K)$ là một đẳng cấu, và $\operatorname{rec}_{E/K}(a) = \pi\big(\operatorname{rec}_{L/K}(a)\big)$. Vậy hai ánh xạ thuận nghịch có cùng hạt nhân, và các hạt nhân này là hai nhóm chuẩn.
@@ -43,7 +43,7 @@ Phần 1 của @thm:clfm-functorial cho một cách nhìn thứ hai về cùng s
 
 ## Dàn các nhóm chuẩn
 
-Cho $L_1$ và $L_2$ là các trường chứa $K$. *Hợp thành* $L_1L_2$ của chúng là trường với $G_{L_1L_2} = G_{L_1} \cap G_{L_2}$. Đây là một nhóm con mở, nên $L_1L_2$ là một trường, và nó là trường nhỏ nhất chứa $L_1$ và $L_2$. Nếu $G_{L_1}$ là chuẩn tắc trong $G_K$, thì $G_{L_1}G_{L_2}$ là một nhóm con mở của $G_K$. Trường $L_1 \cap L_2$ với $G_{L_1 \cap L_2} = G_{L_1}G_{L_2}$ là trường lớn nhất nằm trong $L_1$ và trong $L_2$.
+Cho $L_1$ và $L_2$ là các trường chứa $K$. *Trường hợp thành* $L_1L_2$ của chúng là trường với $G_{L_1L_2} = G_{L_1} \cap G_{L_2}$. Đây là một nhóm con mở, nên $L_1L_2$ là một trường, và nó là trường nhỏ nhất chứa $L_1$ và $L_2$. Nếu $G_{L_1}$ là chuẩn tắc trong $G_K$, thì $G_{L_1}G_{L_2}$ là một nhóm con mở của $G_K$. Trường $L_1 \cap L_2$ với $G_{L_1 \cap L_2} = G_{L_1}G_{L_2}$ là trường lớn nhất nằm trong $L_1$ và trong $L_2$.
 
 Cho $L_1/K$ và $L_2/K$ là các tầng abel. Khi đó $G_{L_1} \cap G_{L_2}$ và $G_{L_1}G_{L_2}$ là chuẩn tắc trong $G_K$. Ánh xạ $G_K/(G_{L_1} \cap G_{L_2}) \to \operatorname{Gal}(L_1/K) \times \operatorname{Gal}(L_2/K)$ là đơn ánh, nên $L_1L_2/K$ là abel. Nhóm $\operatorname{Gal}(L_1 \cap L_2/K)$ là một thương của $\operatorname{Gal}(L_1/K)$, nên $(L_1 \cap L_2)/K$ là abel.
 
@@ -55,7 +55,7 @@ Cho $K$ là một trường của một thành hệ lớp. Với một tầng ab
 1. $L_1 \subseteq L_2$ khi và chỉ khi $\mathcal{N}(L_2) \subseteq \mathcal{N}(L_1)$. Đặc biệt $\mathcal{N}(L_1) = \mathcal{N}(L_2)$ chỉ khi $L_1 = L_2$.
 2. $\mathcal{N}(L_1L_2) = \mathcal{N}(L_1) \cap \mathcal{N}(L_2)$.
 3. $\mathcal{N}(L_1 \cap L_2) = \mathcal{N}(L_1) + \mathcal{N}(L_2)$.
-4. Cho $D$ là một nhóm con của $C_K$ với $D \supseteq \mathcal{N}(L)$ với một tầng abel hữu hạn $L/K$ nào đó. Khi đó $D = \mathcal{N}(E)$ với đúng một tầng abel $E/K$, và $E \subseteq L$.
+4. Cho $D$ là một nhóm con của $C_K$ sao cho $D \supseteq \mathcal{N}(L)$ với một tầng abel hữu hạn $L/K$ nào đó. Khi đó $D = \mathcal{N}(E)$ với đúng một tầng abel $E/K$, và $E \subseteq L$.
 5. Một nhóm con $D$ của $C_K$ là nhóm chuẩn $N_{L/K}C_L$ của một tầng chuẩn tắc $L/K$ nào đó khi và chỉ khi $D$ chứa nhóm chuẩn của một tầng chuẩn tắc nào đó. Ánh xạ $E \mapsto \mathcal{N}(E)$ là một song ánh từ các tầng abel hữu hạn trên $K$ lên các nhóm con này.
 :::
 

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định lý của Tate cần hai sự kiện cho một nhóm hữu hạn và mọi nhóm con của nó. Trong lý thuyết trường lớp, các sự kiện này đến cùng lúc từ cả một tháp mở rộng. Một thành hệ lớp gói tháp đó vào một nhóm profinite. Nó cũng cố định phần tử sinh $u$ của mỗi tầng bằng một số, bất biến, và điều này loại bỏ sự lựa chọn của @pit:clfm-tate-choice.
+Định lý của Tate cần hai sự kiện cho một nhóm hữu hạn và mọi nhóm con của nó. Trong lý thuyết trường lớp, các sự kiện này đến cùng lúc từ cả một tháp mở rộng. Một thành hệ lớp gói tháp đó vào một nhóm profinite. Nó cũng cố định phần tử sinh $u$ của mỗi tầng bằng một số, gọi là bất biến, và điều này loại bỏ sự lựa chọn của @pit:clfm-tate-choice.
 
 ## Ngôn ngữ của các trường
 
@@ -32,7 +32,7 @@ gọi là *bất biến*, có các tính chất sau.
 3. Cho $K \subseteq K' \subseteq L$, với $L/K$ chuẩn tắc. Khi đó $\operatorname{inv}_{L/K'}(\operatorname{res} x) = [K' : K]\operatorname{inv}_{L/K}(x)$ với $x \in H^2(L/K)$.
 :::
 
-Tiên đề 2 nói rằng các bất biến của mọi tầng trên $K$ khớp với nhau. Vì $\operatorname{inv}_{L/K}$ là đơn ánh, tiên đề 2 cũng cho thấy ánh xạ nâng là đơn ánh trên $H^2$. Tiên đề 3 nói bất biến thay đổi như thế nào khi trường cơ sở lớn lên. Trong ví dụ dưới đây, thừa số $[K' : K]$ xuất hiện vì Frobenius của $K'$ là lũy thừa bậc $[K' : K]$ của Frobenius của $K$.
+Tiên đề 2 nói rằng các bất biến của mọi tầng trên $K$ tương thích với nhau. Vì $\operatorname{inv}_{L/K}$ là đơn ánh, tiên đề 2 cũng cho thấy ánh xạ nâng là đơn ánh trên $H^2$. Tiên đề 3 nói bất biến thay đổi như thế nào khi trường cơ sở lớn lên. Trong ví dụ dưới đây, thừa số $[K' : K]$ xuất hiện vì Frobenius của $K'$ là lũy thừa bậc $[K' : K]$ của Frobenius của $K$.
 
 ::: example ex:clfm-zhat (Thành hệ lớp của các trường hữu hạn)
 Cho $G = \widehat{\mathbb{Z}}$, và cho $C = \mathbb{Z}$ với tác động tầm thường. Các nhóm con mở của $\widehat{\mathbb{Z}}$ là các nhóm $m\widehat{\mathbb{Z}}$ với $m \geq 1$, nên các trường là $K_m$ với $G_{K_m} = m\widehat{\mathbb{Z}}$. Với một trường hữu hạn $k$, trường $K_m$ là mở rộng $k_m$ bậc $m$, và $G = G_k$ như trong Mục 2.1.
@@ -55,7 +55,7 @@ Hình ở đầu chương, @fig:clfm-formation, cho thấy các trường $K_m$ 
 ## Lớp cơ bản
 
 ::: definition def:clfm-fundamental-class (Lớp cơ bản) {lean="none: Mathlib không có thành hệ lớp"}
-Cho $L/K$ là một tầng chuẩn tắc của một thành hệ lớp. **Lớp cơ bản của thành hệ lớp** (fundamental class of a class formation) tại tầng $L/K$ là lớp $u_{L/K} \in H^2(L/K)$ với
+Cho $L/K$ là một tầng chuẩn tắc của một thành hệ lớp. **Lớp cơ bản của thành hệ lớp** tại tầng $L/K$ là lớp $u_{L/K} \in H^2(L/K)$ với
 $$ \operatorname{inv}_{L/K}(u_{L/K}) = \frac{1}{[L : K]} + \mathbb{Z} . $$
 :::
 
@@ -86,7 +86,7 @@ Lớp $u_{L/K'}$ sinh ra $H^2(L/K')$, nên $x = k u_{L/K'}$ với một số ngu
 $$ \operatorname{inv}_{L/K}(\operatorname{cor} x) = k[K' : K]\operatorname{inv}_{L/K}(u_{L/K}) = \frac{k[K' : K]}{[L : K]} = \frac{k}{[L : K']} = \operatorname{inv}_{L/K'}(x) . $$
 :::
 
-Các phần 1 và 2 là các tiên đề 3 và 2, phát biểu bằng các lớp cơ bản. Phần 3 và @prop:clfm-cor là các hệ quả. Chứng minh của chúng dùng phần 1, quy tắc $\operatorname{cor} \circ \operatorname{res} = [K' : K]$ của @prop:tcoh-cor-res, và sự kiện rằng ánh xạ hạn chế là toàn ánh giữa các nhóm cyclic $H^2(L/K)$ và $H^2(L/K')$. Milne làm việc với một ánh xạ $\operatorname{inv}_K$ duy nhất trên hợp của các nhóm $H^2(L/K)$ trên mọi $L$ chuẩn tắc [@milne2020, Chapter III, Section 2]. Tiên đề 2 là điều làm cho các ánh xạ $\operatorname{inv}_{L/K}$ ghép lại thành một ánh xạ như vậy.
+Các phần 1 và 2 là các tiên đề 3 và 2, phát biểu bằng các lớp cơ bản. Phần 3 và @prop:clfm-cor là các hệ quả. Chứng minh của chúng dùng phần 1, quy tắc $\operatorname{cor} \circ \operatorname{res} = [K' : K]$ của @prop:tcoh-cor-res, và sự kiện rằng ánh xạ hạn chế là toàn ánh giữa các nhóm cyclic $H^2(L/K)$ và $H^2(L/K')$. Milne làm việc với chỉ một ánh xạ $\operatorname{inv}_K$ trên hợp của các nhóm $H^2(L/K)$ trên mọi $L$ chuẩn tắc [@milne2020, Chapter III, Section 2]. Tiên đề 2 là điều làm cho các ánh xạ $\operatorname{inv}_{L/K}$ ghép lại thành một ánh xạ như vậy.
 
 ## Mỗi tầng thỏa mãn các giả thiết của Tate
 

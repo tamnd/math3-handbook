@@ -13,7 +13,7 @@ Trong một thành hệ lớp, mỗi tầng chuẩn tắc thỏa mãn các giả
 Cho $(G, C)$ là một thành hệ lớp, và cho $L/K$ là một tầng chuẩn tắc. Nhắc lại từ @eq:clfm-gbar đẳng cấu $\operatorname{Gal}(L/K)^{\mathrm{ab}} \to \widehat{H}^{-2}(\operatorname{Gal}(L/K), \mathbb{Z})$, $g \mapsto \bar g$.
 
 ::: definition def:clfm-reciprocity (Ánh xạ thuận nghịch) {lean="none: Mathlib không có thành hệ lớp"}
-**Ánh xạ thuận nghịch** (reciprocity map) của tầng chuẩn tắc $L/K$ là đồng cấu
+**Ánh xạ thuận nghịch** của tầng chuẩn tắc $L/K$ là đồng cấu
 $$ \operatorname{rec}_{L/K} \colon C_K/N_{L/K}C_L \to \operatorname{Gal}(L/K)^{\mathrm{ab}} $$
 nghịch đảo với $g \mapsto \bar g \cup u_{L/K}$. Với $a \in C_K$, ta viết $\operatorname{rec}_{L/K}(a)$ cho ảnh của lớp của $a$.
 :::

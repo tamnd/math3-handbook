@@ -157,7 +157,7 @@ Nếu ngoài ra $\mu = \mu'$ mỗi khi $p_1 = \cdots = p_r = 0$, thì $\mu = \mu
 :::
 
 ::: proof
-Trước hết, $\widehat{H}^q(H, \mathbb{Z}[G] \otimes M) = 0$ với mọi nhóm con $H$, mọi $G$-môđun $M$ và mọi $q$. Thật vậy, như một $H$-môđun, $\mathbb{Z}[G]$ là tổng trực tiếp của các môđun $\mathbb{Z}[H]t$ trên các lớp kề phải $Ht$, và $h \mapsto ht$ là một đẳng cấu $\mathbb{Z}[H] \cong \mathbb{Z}[H]t$. Vậy $\mathbb{Z}[G] \otimes M$ là một tổng trực tiếp hữu hạn của các môđun $\mathbb{Z}[H] \otimes M$. Đây là các $H$-môđun cảm sinh theo @lem:tcoh-diagonal, và @prop:tcoh-induced-trivial áp dụng cho $H$ cho khẳng định. Tích tensor của $\mathbb{Z}[G] \otimes M$ với các môđun khác lại có dạng này.
+Trước hết, $\widehat{H}^q(H, \mathbb{Z}[G] \otimes M) = 0$ với mọi nhóm con $H$, mọi $G$-môđun $M$ và mọi $q$. Thật vậy, như một $H$-môđun, $\mathbb{Z}[G]$ là tổng trực tiếp của các môđun $\mathbb{Z}[H]t$ trên các lớp kề phải $Ht$, và $h \mapsto ht$ là một đẳng cấu $\mathbb{Z}[H] \cong \mathbb{Z}[H]t$. Vậy $\mathbb{Z}[G] \otimes M$ là một tổng trực tiếp hữu hạn của các môđun $\mathbb{Z}[H] \otimes M$. Đây là các $H$-môđun cảm sinh theo @lem:tcoh-diagonal, và áp dụng @prop:tcoh-induced-trivial cho $H$ ta được khẳng định. Tích tensor của $\mathbb{Z}[G] \otimes M$ với các môđun khác lại có dạng này.
 
 Ta dùng hai dãy từ @prop:tcoh-shift, tensor với $A_k$:
 $$ 0 \to A_k \to \mathbb{Z}[G] \otimes A_k \to J_G \otimes A_k \to 0 , \qquad 0 \to I_G \otimes A_k \to \mathbb{Z}[G] \otimes A_k \to A_k \to 0 . $$
@@ -224,7 +224,7 @@ Công thức thứ hai có cùng chứng minh.
 
 *Phần 5.* Lấy $H_1 = H_2 = H$ và $H_0 = gHg^{-1}$. Ở bậc $0$ cả hai vế đều là $ga' \otimes gb'$.
 
-*Phần 6.* Trên các đối xích không thuần nhất, ánh xạ nâng là $\inf(x)(g_1, \dots, g_p) = x(g_1N, \dots, g_pN)$. Trong công thức @eq:grco-cup, phần tử $g_1 \cdots g_p$ tác động lên một giá trị của $y$ trong $B^N$ qua ảnh của nó trong $G/N$. Vậy hai vế của phần 6 trùng nhau ngay trên các đối xích.
+*Phần 6.* Trên các đối xích không thuần nhất, ánh xạ nâng từ nhóm thương là $\inf(x)(g_1, \dots, g_p) = x(g_1N, \dots, g_pN)$. Trong công thức @eq:grco-cup, phần tử $g_1 \cdots g_p$ tác động lên một giá trị của $y$ trong $B^N$ qua ảnh của nó trong $G/N$. Vậy hai vế của phần 6 trùng nhau ngay trên các đối xích.
 :::
 
 ## Các bậc thấp và các lớp của các phần tử nhóm
@@ -273,7 +273,7 @@ $$ -\sum_t (t - 1) \otimes (\chi(t) - \chi(g)) + \sum_s (s - 1) \otimes \chi(s) 
 Vì $\delta_I$ là đơn ánh, $\bar g \cup \chi = \chi(g)$. Cuối cùng, phần 2 của @prop:clfm-cup-rules với $(p, q) = (-2, 2)$ cho $\delta\chi \cup \bar g = (-1)^{-4}\,\bar g \cup \delta\chi$, vì $t$ là ánh xạ đồng nhất của $\mathbb{Z} \otimes \mathbb{Z} = \mathbb{Z}$.
 :::
 
-Với tầng bậc $n$ trên một trường hữu hạn, với phép Frobenius $F$ và $\chi_0(F) = \frac1n$, mệnh đề cho $\bar F \cup \delta\chi_0 = n \cdot \frac1n = 1$. Đây là điều Mục 2.1 đã hứa: ánh xạ $g \mapsto \bar g \cup u$ với $u = \delta\chi_0$ gửi Frobenius đến $1$.
+Với tầng bậc $n$ trên một trường hữu hạn, với phần tử Frobenius $F$ và $\chi_0(F) = \frac1n$, mệnh đề cho $\bar F \cup \delta\chi_0 = n \cdot \frac1n = 1$. Đây là điều Mục 2.1 đã hứa: ánh xạ $g \mapsto \bar g \cup u$ với $u = \delta\chi_0$ gửi Frobenius đến $1$.
 
 ::: example ex:clfm-cup-c4 (Phép ghép cặp cho nhóm cyclic cấp 4)
 Cho $G = C_4$ với phần tử sinh $\sigma$, và cho $\chi_b(\sigma) = \frac b4$. Ta muốn lập bảng các giá trị $\overline{\sigma^a} \cup \delta\chi_b \in \mathbb{Z}/4$. Với chương trình, ta cần một đối chu trình cho $\bar g$. Cho $\mathrm{Bar}_g \in \operatorname{Hom}_G(X_{-2}, \mathbb{Z})$ nhận giá trị $1$ tại $(a, b)^*$ khi $b = ag^{-1}$, và $0$ trong các trường hợp khác. Nó bất biến, vì $kb = kag^{-1}$ khi và chỉ khi $b = ag^{-1}$. Nó nâng lên $\Psi\colon X_{-2} \to \mathbb{Z}[G]$ với $\Psi(a, b)^* = a$ khi $b = ag^{-1}$ và $0$ trong các trường hợp khác, và $\Psi$ là $G$-tuyến tính. Theo @eq:clfm-boundary-dual

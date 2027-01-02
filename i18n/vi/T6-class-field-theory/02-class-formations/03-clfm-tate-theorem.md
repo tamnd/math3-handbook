@@ -16,12 +16,12 @@ Cho $G$ là một nhóm hữu hạn, cho $C$ là một $G$-môđun, và cho $u \
 
 Khi đó với mọi số nguyên $q$, ánh xạ
 $$ \widehat{H}^q(G, \mathbb{Z}) \to \widehat{H}^{q+2}(G, C) , \qquad a \mapsto a \cup u $$
-là một đẳng cấu. Điều này cũng đúng với mỗi nhóm con $H$, với $\operatorname{res}^G_H u$ ở vị trí của $u$.
+là một đẳng cấu. Điều này cũng đúng với mỗi nhóm con $H$, với $\operatorname{res}^G_H u$ thay cho $u$.
 :::
 
 Ở đây $\mathbb{Z} \otimes C = C$, nên $a \cup u$ nằm trong $\widehat{H}^{q+2}(G, C)$. Các giả thiết chuyển sang mỗi nhóm con $H$, vì các nhóm con của $H$ là các nhóm con của $G$ và ánh xạ hạn chế có tính bắc cầu. Vậy câu cuối cùng suy ra từ câu thứ nhất.
 
-::: remark rem:clfm-tate-generator (Phần tử sinh có được miễn phí)
+::: remark rem:clfm-tate-generator (Phần tử sinh tự có)
 Trong giả thiết 2, chỉ cần $u$ sinh ra $H^2(G, C)$ và mỗi $H^2(H, C)$ có cấp $\lvert H \rvert$. Thật vậy, $\operatorname{cor} \circ \operatorname{res} = [G : H]$ theo @prop:tcoh-cor-res, nên $\operatorname{cor}(\operatorname{res} u) = [G : H]u$ có cấp $\lvert G \rvert/[G : H] = \lvert H \rvert$. Vậy cấp của $\operatorname{res} u$ ít nhất là $\lvert H \rvert$, và $\operatorname{res} u$ sinh ra nhóm $H^2(H, C)$ cấp $\lvert H \rvert$.
 :::
 

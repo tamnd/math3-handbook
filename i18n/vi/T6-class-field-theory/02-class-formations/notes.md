@@ -20,10 +20,10 @@ Chủ đề của @exr:clfm-periodic có lịch sử riêng của nó [@hambleto
 
 Chương về đối đồng điều của các trường địa phương chứng minh hai tiên đề của @def:clfm-formation cho các nhóm nhân của các mở rộng hữu hạn của một trường địa phương. Sau đó chương về lý thuyết trường lớp địa phương áp dụng @thm:clfm-reciprocity và @thm:clfm-functorial cho chúng. Ở đó phép kiểm tra dấu của @ex:clfm-zhat-rec trở thành quy tắc: ánh xạ thuận nghịch gửi một phần tử đơn trị hóa đến Frobenius trên các mở rộng không phân nhánh.
 
-Các chương về đối đồng điều của các idele và về luật thuận nghịch Artin chứng minh các tiên đề cho các nhóm các lớp idele của các trường số. Khi đó ánh xạ thuận nghịch toàn cục là ánh xạ thuận nghịch của một thành hệ lớp. Chương về định lý tồn tại và trường lớp Hilbert dùng định lý giới hạn chuẩn và @prop:clfm-lattice. Nó suy ra định lý iđêan chính từ quy tắc đồng cấu chuyển, phần 3 của @thm:clfm-functorial. Như @exr:clfm-zp cho thấy, các tiên đề không cho định lý tồn tại, nên chương đó cần thêm dữ kiện.
+Các chương về đối đồng điều của các idele và về luật thuận nghịch Artin chứng minh các tiên đề cho các nhóm lớp idele của các trường số. Khi đó ánh xạ thuận nghịch toàn cục là ánh xạ thuận nghịch của một thành hệ lớp. Chương về định lý tồn tại và trường lớp Hilbert dùng định lý giới hạn chuẩn và @prop:clfm-lattice. Nó suy ra định lý iđêan chính từ quy tắc đồng cấu chuyển, phần 3 của @thm:clfm-functorial. Như @exr:clfm-zp cho thấy, các tiên đề không cho định lý tồn tại, nên chương đó cần thêm dữ kiện.
 
 Chúng tôi không tìm thấy tích cup trên các nhóm Tate của Mathlib và cũng không tìm thấy thành hệ lớp nào trong đó [@mathlib2026]. Vì lý do này, các kết quả của chương không có bản tương ứng trong Lean.
 
 ## Sách khác
 
-[@milne2020, Chapter II, Section 3] chứng minh định lý của Tate với cùng các giả thiết trên mọi nhóm con. [@milne2020, Chapter III, Sections 2 and 3] dựng ánh xạ bất biến và ánh xạ Artin địa phương cho các trường địa phương. Ở đó bất biến là một ánh xạ duy nhất trên hợp của các nhóm $H^2(L/K)$, và công thức đặc trưng của @prop:clfm-character-formula xuất hiện cho các trường địa phương.
+[@milne2020, Chapter II, Section 3] chứng minh định lý của Tate với cùng các giả thiết trên mọi nhóm con. [@milne2020, Chapter III, Sections 2 and 3] dựng ánh xạ bất biến và ánh xạ Artin địa phương cho các trường địa phương. Ở đó bất biến chỉ là một ánh xạ trên hợp của các nhóm $H^2(L/K)$, và công thức đặc trưng của @prop:clfm-character-formula xuất hiện cho các trường địa phương.

@@ -40,7 +40,7 @@ Cho $K \subseteq K' \subseteq L$ là các trường của một thành hệ lớ
 ::: exercise exr:clfm-transfer-extreme {level=2}
 Bài tập này xem xét phần 3 của @thm:clfm-functorial trong hai trường hợp cực đoan. Cho $L/K$ là một tầng chuẩn tắc của một thành hệ lớp với $\Gamma = \operatorname{Gal}(L/K)$.
 
-1. Cho $K' = L$, để nhóm con là $H = 1$. Các phần 2 và 3 của @thm:clfm-functorial nói gì? Kiểm tra trực tiếp mỗi phát biểu từ @thm:clfm-reciprocity.
+1. Cho $K' = L$, khi đó nhóm con là $H = 1$. Các phần 2 và 3 của @thm:clfm-functorial nói gì? Kiểm tra trực tiếp mỗi phát biểu từ @thm:clfm-reciprocity.
 2. Cho $\Gamma \cong S_3$, và cho $K'$ là trường với $\operatorname{Gal}(L/K') = A_3$. Chỉ ra rằng $\operatorname{Ver}\colon \Gamma^{\mathrm{ab}} \to A_3$ là tầm thường, và suy ra rằng $C_K \subseteq N_{L/K'}C_L$.
 :::
 

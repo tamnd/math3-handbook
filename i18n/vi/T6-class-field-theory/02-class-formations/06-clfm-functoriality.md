@@ -20,15 +20,15 @@ Tổng này không phụ thuộc vào các đại diện $t$, vì $G_{K'}$ giữ
 Cho $K \subseteq K' \subseteq L \subseteq M$ là các trường của một thành hệ lớp, với $L/K$ và $M/K$ chuẩn tắc, và cho $\sigma \in G$.
 
 1. *Phép chiếu.* Với $a \in C_K$, $\operatorname{rec}_{L/K}(a) = \pi\big(\operatorname{rec}_{M/K}(a)\big)$, trong đó $\pi\colon \operatorname{Gal}(M/K)^{\mathrm{ab}} \to \operatorname{Gal}(L/K)^{\mathrm{ab}}$ được cảm sinh bởi phép chiếu.
-2. *Chuẩn và phép nhúng.* Với $a \in C_{K'}$, $\operatorname{rec}_{L/K}(N_{K'/K}a) = \iota\big(\operatorname{rec}_{L/K'}(a)\big)$, trong đó $\iota\colon \operatorname{Gal}(L/K')^{\mathrm{ab}} \to \operatorname{Gal}(L/K)^{\mathrm{ab}}$ được cảm sinh bởi phép nhúng.
-3. *Phép nhúng và đồng cấu chuyển.* Với $a \in C_K$, $\operatorname{rec}_{L/K'}(a) = \operatorname{Ver}\big(\operatorname{rec}_{L/K}(a)\big)$.
+2. *Chuẩn và phép bao hàm.* Với $a \in C_{K'}$, $\operatorname{rec}_{L/K}(N_{K'/K}a) = \iota\big(\operatorname{rec}_{L/K'}(a)\big)$, trong đó $\iota\colon \operatorname{Gal}(L/K')^{\mathrm{ab}} \to \operatorname{Gal}(L/K)^{\mathrm{ab}}$ được cảm sinh bởi phép bao hàm.
+3. *Phép bao hàm và đồng cấu chuyển.* Với $a \in C_K$, $\operatorname{rec}_{L/K'}(a) = \operatorname{Ver}\big(\operatorname{rec}_{L/K}(a)\big)$.
 4. *Phép liên hợp.* Với $a \in C_K$, $\operatorname{rec}_{\sigma L/\sigma K}(\sigma a) = \sigma\operatorname{rec}_{L/K}(a)\sigma^{-1}$.
 :::
 
 @fig:clfm-functorial vẽ bốn quy tắc thành các hình vuông giao hoán. Trong mỗi hình vuông, các ánh xạ nằm ngang là các ánh xạ thuận nghịch, và ánh xạ thẳng đứng bên trái tác động lên các nhóm $C$.
 
 ::: figure fig:clfm-functorial {fig=t6-clfm-functorial width=0.97}
-Bốn quy tắc của @thm:clfm-functorial dưới dạng các hình vuông giao hoán. Trên bên trái, phép chiếu: ánh xạ thương ở bên trái và $\pi$ ở bên phải. Trên bên phải, chuẩn $N_{K'/K}$ và ánh xạ $\iota$. Dưới bên trái, phép nhúng $C_K \subseteq C_{K'}$ và đồng cấu chuyển. Dưới bên phải, tác động của $\sigma$ và phép liên hợp bởi $\sigma$.
+Bốn quy tắc của @thm:clfm-functorial dưới dạng các hình vuông giao hoán. Trên bên trái, phép chiếu: ánh xạ thương ở bên trái và $\pi$ ở bên phải. Trên bên phải, chuẩn $N_{K'/K}$ và ánh xạ $\iota$. Dưới bên trái, phép bao hàm $C_K \subseteq C_{K'}$ và đồng cấu chuyển. Dưới bên phải, tác động của $\sigma$ và phép liên hợp bởi $\sigma$.
 :::
 
 Các ánh xạ thẳng đứng bên trái được định nghĩa tốt trên các thương. Với phần 1, $N_{M/K} = N_{L/K} \circ N_{M/L}$, nên $N_{M/K}C_M \subseteq N_{L/K}C_L$. Với phần 2, $N_{K'/K} \circ N_{L/K'} = N_{L/K}$. Với phần 3, viết $\operatorname{Gal}(L/K)$ thành một hợp của các lớp kề phải $\operatorname{Gal}(L/K')\,t$; khi đó $N_{L/K}c = N_{L/K'}\big(\sum_t tc\big)$. Với phần 4, $\sigma N_{L/K}c = N_{\sigma L/\sigma K}(\sigma c)$.

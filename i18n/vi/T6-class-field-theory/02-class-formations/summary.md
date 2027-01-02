@@ -13,8 +13,8 @@ reviewed_by: ""
 - Một thành hệ lớp là một nhóm profinite $G$ cùng với một môđun rời rạc $C$, với $H^1(L/K) = 0$ và các đẳng cấu bất biến $H^2(L/K) \to \frac{1}{[L : K]}\mathbb{Z}/\mathbb{Z}$ tương thích với ánh xạ nâng và ánh xạ hạn chế (@def:clfm-formation). Môđun tầm thường $\mathbb{Z}$ trên $\widehat{\mathbb{Z}}$ là một thành hệ lớp như vậy (@ex:clfm-zhat).
 - Lớp cơ bản $u_{L/K}$ có bất biến $\frac{1}{[L : K]}$ (@def:clfm-fundamental-class). Ánh xạ hạn chế, ánh xạ nâng và ánh xạ đối hạn chế tác động lên nó theo các quy tắc của @prop:clfm-fundamental-class, và bất biến giao hoán với ánh xạ đối hạn chế (@prop:clfm-cor).
 - Ánh xạ thuận nghịch $\operatorname{rec}_{L/K}\colon C_K/N_{L/K}C_L \to \operatorname{Gal}(L/K)^{\mathrm{ab}}$ là nghịch đảo của $\bar g \mapsto \bar g \cup u_{L/K}$ (@def:clfm-reciprocity). Nó là một đẳng cấu (@thm:clfm-reciprocity), và $\chi(\operatorname{rec}_{L/K}(a)) = \operatorname{inv}_{L/K}(a \cup \delta\chi)$ (@prop:clfm-character-formula). Với các trường hữu hạn, nó gửi $1$ đến Frobenius (@ex:clfm-zhat-rec).
-- Ánh xạ thuận nghịch tương thích với các phép chiếu, với các chuẩn và các phép nhúng, với các phép nhúng và đồng cấu chuyển, và với phép liên hợp (@thm:clfm-functorial).
-- Một nhóm chuẩn chỉ thấy mở rộng con abel lớn nhất (@thm:clfm-norm-limitation). Trên các tầng abel hữu hạn, $L \mapsto N_{L/K}C_L$ đảo ngược các bao hàm, gửi các hợp thành đến các giao và các giao đến các tổng, và mọi nhóm con chứa một nhóm chuẩn đều là một nhóm chuẩn (@prop:clfm-lattice). Không dùng định lý tồn tại nào.
+- Ánh xạ thuận nghịch tương thích với các phép chiếu, với các chuẩn và các phép bao hàm, với các phép bao hàm và đồng cấu chuyển, và với phép liên hợp (@thm:clfm-functorial).
+- Một nhóm chuẩn chỉ thấy mở rộng con abel lớn nhất (@thm:clfm-norm-limitation). Trên các tầng abel hữu hạn, $L \mapsto N_{L/K}C_L$ đảo ngược các bao hàm, gửi các trường hợp thành đến các giao và các giao đến các tổng, và mọi nhóm con chứa một nhóm chuẩn đều là một nhóm chuẩn (@prop:clfm-lattice). Không dùng định lý tồn tại nào.
 
 ## Ký hiệu
 
