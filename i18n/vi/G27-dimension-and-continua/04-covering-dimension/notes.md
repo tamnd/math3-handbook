@@ -1,7 +1,7 @@
 ---
 title: "Ghi chú"
 source: content/G27-dimension-and-continua/04-covering-dimension/notes.md
-source_hash: "2762ac01"
+source_hash: "47673674"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm 1911, Lebesgue phát biểu rằng khối lập phương $I^n$ có các ph�
 
 Čech chính thức đưa ra chiều phủ $\dim$ của các không gian chuẩn tắc năm 1933 [@cech1933]. Engelking ghi công cho bài báo này các phủ co đóng của các phủ hữu hạn, cận cho các không gian con đóng và định lý tổng đếm được [@engelking1978, notes to Sections 1.6 and 3.1]. Định lý $\dim \beta X = \dim X$ là của Wallman [@wallman1938], [@engelking1978, notes to Section 3.1]. Năm 1941, Hurewicz và Wallman viết một cuốn sách về chiều của các không gian mêtric khả li [@hurewicz1941].
 
-Năm 1947, Dowker chứng minh định lý về phủ co cho các phủ hữu hạn địa phương và dạng của định lý này cho các không gian paracompact [@dowker1947]. Engelking ghi công định lý về vách ngăn và định lý tích cho các không gian compact cho Hemmingsen (1946). Định lý về việc mở rộng các ánh xạ vào mặt cầu được Hemmingsen, Alexandroff và Dowker tìm ra một cách độc lập, và với các không gian compact thì được Alexandroff và Morita tìm ra năm 1940. Năm 1933, Kuratowski chứng minh các dạng cho không gian mêtric của các định lý về ánh xạ vào đa diện [@engelking1978, notes to Section 3.2]. Ostrand chứng minh định lý của ông về $n + 1$ họ các tập đôi một rời nhau năm 1965 cho các không gian khả mêtric, và năm 1971 cho các không gian chuẩn tắc [@ostrand1965], [@engelking1978, notes to Section 3.2].
+Năm 1947, Dowker chứng minh định lý về phủ co cho các phủ hữu hạn địa phương và dạng của định lý này cho các không gian paracompact [@dowker1947]. Engelking ghi công định lý về vách ngăn và định lý tích cho các không gian compact cho Hemmingsen (1946). Định lý về việc mở rộng các ánh xạ vào mặt cầu được Hemmingsen, Alexandroff và Dowker tìm ra một cách độc lập, và với các không gian compact thì được Alexandroff và Morita tìm ra, cả hai đều vào năm 1940. Năm 1933, Kuratowski chứng minh các dạng cho không gian mêtric của các định lý về ánh xạ vào đa diện [@engelking1978, notes to Section 3.2]. Ostrand chứng minh định lý của ông về $n + 1$ họ các tập đôi một rời nhau năm 1965 cho các không gian khả mêtric, và năm 1971 cho các không gian chuẩn tắc [@ostrand1965], [@engelking1978, notes to Section 3.2].
 
 ## Đi tiếp từ đây
 

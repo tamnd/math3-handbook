@@ -2,7 +2,7 @@
 title: Products and ε-maps
 ---
 
-Partitions bound the dimension of a product of compact spaces, and so of the cube. Then a compactum of dimension at most $n$ is the space that maps onto polyhedra of dimension $n$ with small fibres.
+Partitions bound the dimension of a product of compact spaces, and so of the cube. Then a compactum of dimension at most $n$ is a space that maps into polyhedra of dimension at most $n$ with small fibres.
 
 ## Products of compact spaces
 

@@ -1,12 +1,12 @@
 ---
 title: "Tích và ε-ánh xạ"
 source: content/G27-dimension-and-continua/04-covering-dimension/07-covd-epsilon-maps.md
-source_hash: "7cf25276"
+source_hash: "546b03a0"
 translator: agent
 reviewed_by: ""
 ---
 
-Các vách ngăn chặn chiều của một tích các không gian compact, và do đó chặn chiều của khối lập phương. Sau đó, một compactum có chiều không quá $n$ là không gian ánh xạ lên các đa diện có chiều $n$ với các thớ nhỏ.
+Các vách ngăn chặn chiều của một tích các không gian compact, và do đó chặn chiều của khối lập phương. Sau đó, một compactum có chiều không quá $n$ là một không gian ánh xạ vào các đa diện có chiều không quá $n$ với các thớ nhỏ.
 
 ## Tích của các không gian compact
 

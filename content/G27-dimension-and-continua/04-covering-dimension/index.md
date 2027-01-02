@@ -18,7 +18,7 @@ After this chapter you can:
 - prove that dimension does not increase on closed subspaces, that a countable union of closed sets of dimension at most $n$ has dimension at most $n$, and that $\dim \beta X = \dim X$;
 - test the dimension of a normal space by partitions between closed sets and by extensions of maps into spheres;
 - prove Dowker's theorem: in a paracompact Hausdorff space of dimension at most $n$, each open cover has an open refinement of order at most $n$;
-- prove that a compactum has dimension at most $n$ exactly when it has ε-maps into polyhedra of dimension $n$, and bound the dimension of a product of compact spaces;
+- prove that a compactum has dimension at most $n$ exactly when it has ε-maps into polyhedra of dimension at most $n$, and bound the dimension of a product of compact spaces;
 - compute the orders and nerves of grid covers and brick covers with the Go package `covers`.
 
 ## Prerequisites

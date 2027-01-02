@@ -1,7 +1,7 @@
 ---
 title: "Chiều phủ"
 source: content/G27-dimension-and-continua/04-covering-dimension/index.md
-source_hash: "4131f713"
+source_hash: "197e2a33"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Học xong chương này, bạn có thể:
 - chứng minh rằng chiều không tăng khi chuyển sang không gian con đóng, rằng một hợp đếm được của các tập đóng có chiều không quá $n$ thì có chiều không quá $n$, và rằng $\dim \beta X = \dim X$;
 - kiểm tra chiều của một không gian chuẩn tắc bằng các vách ngăn giữa các tập đóng và bằng việc mở rộng các ánh xạ vào mặt cầu;
 - chứng minh định lý Dowker: trong một không gian Hausdorff paracompact có chiều không quá $n$, mỗi phủ mở có một phủ mịn hơn mở có cấp không quá $n$;
-- chứng minh rằng một compactum có chiều không quá $n$ khi và chỉ khi nó có các ε-ánh xạ vào các đa diện có chiều $n$, và chặn chiều của một tích các không gian compact;
+- chứng minh rằng một compactum có chiều không quá $n$ khi và chỉ khi nó có các ε-ánh xạ vào các đa diện có chiều không quá $n$, và chặn chiều của một tích các không gian compact;
 - tính cấp và thần kinh của các phủ lưới và các phủ gạch bằng gói Go `covers`.
 
 ## Kiến thức cần có
