@@ -1,7 +1,7 @@
 ---
 title: Định lý giới hạn trung tâm cho xích
 source: content/C13-monte-carlo-methods/08-drift-minorization-coupling/08-drmc-chain-clt.md
-source_hash: "c46bf72f"
+source_hash: "687c049b"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,12 +53,12 @@ Giả thiết $|f| \le c(1 + V^{1/4})$ đến từ các mômen bậc bốn trong
 
 ## Hai kiểm tra bằng mô phỏng
 
-*AR(1).* Với $f(x) = x$, cận $|f| \le c(1 + V^{1/4})$ không đúng cho $V = 1 + x^2$, nên lấy $V(x) = 1 + x^4$. Khi đó $PV(x) = 1 + \rho^4 x^4 + 6\rho^2 s^2 x^2 + 3s^4$, và $6\rho^2 s^2 x^2 \le \delta x^4 + 9\rho^4 s^4/\delta$ với $\delta = (1 - \rho^4)/2$. Vậy điều kiện trôi đúng với $\gamma = (1 + \rho^4)/2$ và $K = 1 + 3s^4 + 18\rho^4 s^4/(1 - \rho^4)$. Các tập mức là các khoảng, nhỏ theo @prop:gssc-ar1-small. Định lý cho phương sai $(1 + \rho)/(1 - \rho) = 19$ với $\rho = 0.9$. Chương trình chạy $10^4$ xích độ dài $n = 1000$ xuất phát từ $\pi$, với hạt giống $(2026, 88)$. Phương sai mẫu của $\sqrt n$ lần trung bình là $18.81$. Phương sai chính xác với $n = 1000$ là $1 + 2\sum_{k < n}(1 - k/n)\rho^k = 18.82$, và sai số chuẩn của ước lượng này vào khoảng $19\sqrt{2/10^4} = 0.27$. @fig:drmc-clt cho thấy biểu đồ tần suất.
+*AR(1).* Với $f(x) = x$, cận $|f| \le c(1 + V^{1/4})$ không đúng cho $V = 1 + x^2$, nên lấy $V(x) = 1 + x^4$. Khi đó $PV(x) = 1 + \rho^4 x^4 + 6\rho^2 s^2 x^2 + 3s^4$, và $6\rho^2 s^2 x^2 \le \delta x^4 + 9\rho^4 s^4/\delta$ với $\delta = (1 - \rho^4)/2$. Vậy điều kiện trôi đúng với $\gamma = (1 + \rho^4)/2$ và $K = 1 + 3s^4 + 18\rho^4 s^4/(1 - \rho^4)$. Các tập mức là các khoảng, nhỏ theo @prop:gssc-ar1-small. Định lý cho phương sai $(1 + \rho)/(1 - \rho) = 19$ với $\rho = 0.9$. Chương trình chạy $10^4$ xích độ dài $n = 1000$ xuất phát từ $\pi$, với hạt giống $(2026, 88)$. Phương sai mẫu của $\sqrt n$ lần trung bình là $18.81$. Phương sai chính xác với $n = 1000$ là $1 + 2\sum_{1 \le k < n}(1 - k/n)\rho^k = 18.82$, và sai số chuẩn của ước lượng này vào khoảng $19\sqrt{2/10^4} = 0.27$. @fig:drmc-clt cho thấy biểu đồ tần suất.
 
 *Metropolis bước ngẫu nhiên.* Với $\pi = \mathcal{N}(0, 1)$ và bước đều trên $[-1, 1]$, @thm:drmc-rwm-geometric cho các giả thiết với $V(x) = e^{|x|/2}$, và $|x| \le 8(1 + e^{|x|/8})$. Giá trị trên lưới của @sec:drmc-poisson là $\sigma^2_\infty = 16.26$. Phương pháp trung bình theo lô trên mười xích độ dài $10^6$, với các hạt giống từ $(2026, 860)$ đến $(2026, 869)$, cho $16.33$, và độ phân tán của mười lần chạy cho sai số chuẩn $0.14$. Lý thuyết của Mục 8.9 cho sai số chuẩn $16.26\sqrt{2 \cdot 1000/10^6}/\sqrt{10} = 0.23$; một sai số chuẩn tính từ $10$ lần chạy tự nó cũng không chắc chắn. Độ chênh $0.07$ so với giá trị trên lưới là nhỏ so với cả hai số đó. Mục 8.9 giải thích ước lượng này.
 
 ::: figure fig:drmc-clt {fig=c13-drmc-clt width=0.85}
-Biểu đồ tần suất của $\sqrt n$ lần trung bình theo xích của $f(x) = x$ cho AR(1) với $\rho = 0.9$, trên $10^4$ xích độ dài $n = 1000$ xuất phát từ $\pi$. Nét liền: mật độ của $\mathcal{N}(0, 19)$ từ @thm:drmc-chain-clt. Nét đứt: mật độ của $\mathcal{N}(0, 1)$, là mật độ mà một phân tích coi các mẫu là độc lập sẽ dùng.
+Biểu đồ tần suất của $\sqrt n$ lần trung bình theo xích của $f(x) = x$ cho AR(1) với $\rho = 0.9$, trên $10^4$ xích độ dài $n = 1000$ xuất phát từ $\pi$. Nét liền: mật độ của $\mathcal{N}(0, 19)$ từ @thm:drmc-chain-clt. Nét đứt: mật độ của $\mathcal{N}(0, 1)$, là mật độ mà một phân tích coi các mẫu là độc lập sẽ dùng. Biểu đồ tần suất là của một lần chạy khác với lần chạy trong phần kiểm tra bên dưới, do chương trình vẽ hình thực hiện với các số ngẫu nhiên của riêng nó; phương sai mẫu của lần chạy này là $18.53$.
 :::
 
 ::: check chk:drmc-chain-clt
