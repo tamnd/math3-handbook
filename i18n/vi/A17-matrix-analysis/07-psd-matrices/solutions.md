@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A17-matrix-analysis/07-psd-matrices/solutions.md
-source_hash: "fe6a64fc"
+source_hash: "d40caa88"
 translator: agent
 reviewed_by: ""
 ---
@@ -124,7 +124,8 @@ Với $C = \sum_l w_lw_l^*$, @eq:psdm-rank-one-product cho $\Psi_C(X) = \sum_l D
 ::: solution exr:psdm-commuting-blocks
 1. Ma trận $B$ giao hoán với $B^*$, nên nó chuẩn tắc. Tập $\{A, B, C\}$ là một tập các ma trận chuẩn tắc đôi một giao hoán. Theo @thm:spec-commuting, có một ma trận unita $U$ với $U^*AU = \operatorname{diag}(a_i)$, $U^*BU = \operatorname{diag}(b_i)$ và $U^*CU = \operatorname{diag}(c_i)$, trong đó $a_i$ và $c_i$ là số thực. Khi đó $U^*B^*U = \operatorname{diag}(\bar b_i)$. Phép tương đẳng với $U \oplus U$ biến ma trận khối thành ma trận có các khối $\operatorname{diag}(a_i)$, $\operatorname{diag}(b_i)$, $\operatorname{diag}(\bar b_i)$ và $\operatorname{diag}(c_i)$, mỗi khối là một ma trận đường chéo. Sắp xếp lại các tọa độ theo thứ tự $1, n + 1, 2, n + 2, \dots$. Ta được tổng trực tiếp của các ma trận $2 \times 2$ $M_i = \begin{pmatrix} a_i & b_i \\ \bar b_i & c_i \end{pmatrix}$. Một tổng trực tiếp là nửa xác định dương khi và chỉ khi mỗi hạng tử của nó là nửa xác định dương.
 
-Nếu $a_i > 0$, phần 1 của @thm:psdm-block cho biết $M_i \succeq 0$ khi và chỉ khi $c_i \ge \lvert b_i \rvert^2/a_i$. Nếu $a_i = 0$, phần 3 của @lem:psdm-basics cho biết $M_i \succeq 0$ khi và chỉ khi $b_i = 0$ và $c_i \ge 0$. Trong cả hai trường hợp, $M_i \succeq 0$ khi và chỉ khi $a_i \ge 0$, $c_i \ge 0$ và $a_ic_i - \lvert b_i \rvert^2 \ge 0$. Mặt khác, $A \succeq 0$ nghĩa là $a_i \ge 0$ với mọi $i$, và $C \succeq 0$ nghĩa là $c_i \ge 0$. Ngoài ra $AC - B^*B = U\operatorname{diag}(a_ic_i - \lvert b_i \rvert^2)U^*$. Vậy hai tập điều kiện trùng nhau.
+   Nếu $a_i > 0$, phần 1 của @thm:psdm-block cho biết $M_i \succeq 0$ khi và chỉ khi $c_i \ge \lvert b_i \rvert^2/a_i$. Nếu $a_i = 0$, phần 3 của @lem:psdm-basics cho biết $M_i \succeq 0$ khi và chỉ khi $b_i = 0$ và $c_i \ge 0$. Trong cả hai trường hợp, $M_i \succeq 0$ khi và chỉ khi $a_i \ge 0$, $c_i \ge 0$ và $a_ic_i - \lvert b_i \rvert^2 \ge 0$. Mặt khác, $A \succeq 0$ nghĩa là $a_i \ge 0$ với mọi $i$, và $C \succeq 0$ nghĩa là $c_i \ge 0$. Ngoài ra $AC - B^*B = U\operatorname{diag}(a_ic_i - \lvert b_i \rvert^2)U^*$. Vậy hai tập điều kiện trùng nhau.
+
 2. $AC = \operatorname{diag}(4, 4)$ và $B^*B = B^2 = 4I$, nên $AC - B^*B = 0$. Ma trận khối là
 $$ \begin{pmatrix} 1 & 0 & 0 & 2 \\ 0 & 4 & 2 & 0 \\ 0 & 2 & 4 & 0 \\ 2 & 0 & 0 & 1 \end{pmatrix} , $$
 và $x = (1, 0, 0, -1)$ cho $x^*Mx = 1 - 4 + 1 = -2$. Giả thiết giao hoán không thỏa mãn: $AB = \begin{pmatrix} 0 & 2 \\ 8 & 0 \end{pmatrix}$ và $BA = \begin{pmatrix} 0 & 8 \\ 2 & 0 \end{pmatrix}$.

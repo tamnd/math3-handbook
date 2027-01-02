@@ -42,7 +42,7 @@ Step 4: a new integrator. Let first $f'(0) = 0$. Then $V_r = 0$, since $F_r(1) \
 Let now $f'(0) > 0$. For $h \in C[-1, 1]$ put
 $$ \Lambda_r(h) = \frac{F_r(1)}{rf'(0)}\int_{-1}^{1} h(\kappa)(1 + \kappa) \, d\beta_r(\kappa) . $$
 This is a positive linear functional on $C[-1, 1]$, by part 2 of @prop:bv-rs-bound, and $\Lambda_r(1) = F_r(1)V_r/(rf'(0)) = 1$. By @prop:bv-riesz-positive there is a nondecreasing $\mu_r$ on $[-1, 1]$ with $\mu_r(-1) = 0$, $\mu_r(1) = 1$ and $\Lambda_r(h) = \int_{-1}^1 h \, d\mu_r$. For fixed $t$ with $\lvert t \rvert < r$ we take $h(\kappa) = t/(r - \kappa t)$, which is continuous on $[-1, 1]$. Then @eq:mmon-interval-r says
-$$ f(t) - f(0) = rf'(0)\int_{-1}^{1} \frac{t}{r - \kappa t} \, d\mu_r(\kappa) = f'(0)\int_{-1}^{1} \frac{t}{1 - \kappa t/r} \, d\mu_r(\kappa) \qquad (\lvert t \rvert < r) . $$ {#eq:mmon-interval-mu}
+$$ f(t) - f(0) = rf'(0)\int_{-1}^{1} \frac{t}{r - \kappa t} \, d\mu_r(\kappa) = f'(0)\int_{-1}^{1} \frac{t}{1 - \kappa t/r} \, d\mu_r(\kappa) . $$ {#eq:mmon-interval-mu}
 
 Step 5: the limit $r \to 1$. Take $r_j = 1 - 1/j$ for $j \ge 2$. By @lem:mmon-selection, a subsequence $(\mu_{r_{j_i}})$ and a nondecreasing $\mu$ with $\mu(-1) = 0$ and $\mu(1) = 1$ satisfy $\int h \, d\mu_{r_{j_i}} \to \int h \, d\mu$ for each $h \in C[-1, 1]$. Fix $t \in (-1, 1)$. Put $h_j(\kappa) = t/(1 - \kappa t/r_j)$ for $r_j > \lvert t \rvert$, and $h(\kappa) = t/(1 - \kappa t)$. Then
 $$ \lvert h_j(\kappa) - h(\kappa) \rvert = \frac{\lvert t \rvert\,\lvert \kappa t \rvert\,(1/r_j - 1)}{(1 - \kappa t/r_j)(1 - \kappa t)} \le \frac{(1/r_j - 1)}{(1 - \lvert t \rvert/r_j)(1 - \lvert t \rvert)} , $$
