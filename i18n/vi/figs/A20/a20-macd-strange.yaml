@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-macd-strange.py in Vietnamese.
+alt:
+  a20-macd-strange: "Các trục với s từ 0 đến 2,4 theo chiều ngang và các giá trị từ 0 đến 3 theo chiều dọc. Một đường nằm ngang chấm chấm ở độ cao 1. Một parabol nét đứt 1 + s^2/4 bắt đầu tại 1 và kết thúc tại khoảng 2,44 ở mép phải. Một đường cong nét liền bắt đầu tại 1, đi sát parabol khi s nhỏ, rồi tăng nhanh hơn và ra khỏi mép trên gần s = 2,2."

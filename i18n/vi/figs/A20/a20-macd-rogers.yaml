@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-macd-rogers.py in Vietnamese.
+alt:
+  a20-macd-rogers: "Một lưới gồm bảy hàng và năm cột chứa các số từ 1 đến 35, mỗi hàng năm số. Các cột của 1, 6, 11, ... và của 4, 9, 14, ... có điểm đặc, với nhãn 2 Lambda_0 + Lambda_1 ở phía trên. Các cột của 2, 7, 12, ... và của 3, 8, 13, ... có điểm rỗng, với nhãn 3 Lambda_0 ở phía trên. Cột cuối cùng, 5, 10, 15, ..., có các điểm nhỏ màu nhạt, với nhãn k đồng dư 0 (modulo 5) ở phía trên. Mỗi điểm mang số của nó."

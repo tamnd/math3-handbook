@@ -1373,6 +1373,8 @@ symbols:
         meaning: 'the polynomial ((x + y)^p - x^p - y^p)/p with integer coefficients'
       - scope: C23/02-competing-species
         meaning: 'the product of the three sizes in the May-Leonard system'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the product of the linear forms (\alpha | \lambda) over the positive roots, a harmonic polynomial'
       - scope: C24/04-stabilization
         meaning: 'the positive definite unknown of the inequality A P + P A^T + B Y + Y^T B^T < 0, with K = Y P^{-1}'
         concept: stabilizability
@@ -2903,6 +2905,8 @@ symbols:
       - scope: D13/05-birkhoff-representation
         meaning: 'the set of the join-irreducible elements below or equal to $x$'
         concept: birkhoff-representation-theorem
+      - scope: A20/08-macdonald-identities
+        meaning: 'Euler''s product, the product of the factors 1 - q^n for n >= 1, as \varphi(q)'
   - latex: '. \mathrel{R} .'
     meaning: a is related to b by the relation R
     concept: relation
@@ -5432,6 +5436,8 @@ symbols:
         meaning: 'the degree of $v$, its number of neighbours'
       - scope: G25/01-projective-plane-axioms
         meaning: 'the distance of two vertices x and y in the incidence graph, as d(x, y)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the signed dimension, the product of the (\lambda + \rho | \alpha)/(\rho | \alpha) over \alpha > 0, as d(\lambda)'
       - scope: A17/06-spectral-perturbation
         meaning: 'the matching distance of two lists alpha and beta of n complex numbers, the least over the pairings of the largest distance of a pair, as d(\alpha, \beta)'
   # N1 Calculus, Chapter 17
@@ -5734,6 +5740,8 @@ symbols:
         meaning: 'the number of spanning trees of $G$'
       - scope: D13/11-tutte-polynomial
         meaning: 'the number of spanning trees of a multigraph G, as \tau(G)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'Ramanujan''s function, the coefficient of q^n in \eta(q)^{24}'
   # N2 Multivariable Calculus, Chapter 4
   - latex: '\partial_i f(.)'
     meaning: the partial derivative of f with respect to the i-th variable at a point
@@ -6727,6 +6735,8 @@ symbols:
         meaning: 'the Jaccard similarity \lvert A \cap B \rvert/\lvert A \cup B \rvert, as J(A, B)'
       - scope: A17/02-weyl-inequalities
         meaning: 'the Hermitian matrix [[0, A], [A^*, 0]] of a matrix A, as J(A)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the alternating sum of the \varepsilon(w) e^{w\nu} over the finite Weyl group, as J(\nu)'
   # D11 Olympiad Combinatorics, Chapter 9
   - latex: 's(.)'
     meaning: the score of a player v of a tournament, the number of players that v beats, as s(v)
@@ -8101,6 +8111,8 @@ symbols:
       - scope: C24/01-feedback
         meaning: the matrix of coefficients of a real polynomial p, as H(p)
         concept: routh-hurwitz-criterion
+      - scope: A20/08-macdonald-identities
+        meaning: 'the second product of the Rogers-Ramanujan identities, from 3\Lambda_0, over the parts congruent to 2 or 3 modulo 5'
       - scope: G10
         meaning: 'the Hopf invariant with a sign of a map from S^{2n-1} or I^{2n-1} to S^n, as H(f)'
   # D11 Olympiad Combinatorics, Chapter 7
@@ -8660,6 +8672,9 @@ symbols:
     meaning: the normwise backward error eta(y) of an approximate solution y of Ax = b
     concept: normwise-backward-error
     volume: C3
+    local:
+      - scope: A20/08-macdonald-identities
+        meaning: 'the series q^{1/24}\varphi(q), Dedekind''s eta function'
   - latex: '\theta_{.}'
     meaning: any number theta_n with |theta_n| <= gamma_n that is a product of n rounding factors minus 1
     concept: standard-model-floating-point
@@ -11433,6 +11448,8 @@ symbols:
         concept: polytope-graph
       - scope: C17/07-polyhedra-complexity
         meaning: 'the graph of the vertices and edges of a polyhedron P, as G(P)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the first product of the Rogers-Ramanujan identities, from 2\Lambda_0 + \Lambda_1, over the parts congruent to 1 or 4 modulo 5'
       - scope: C24/03-observability
         meaning: 'the rational matrix C (sI - A)^{-1} B + D of a system, its transfer function, as G(s)'
         concept: transfer-function
@@ -12249,6 +12266,8 @@ symbols:
         meaning: 'the bound n + \varepsilon(u - n) on the size of Q(w)'
       - scope: C23/01-single-population
         meaning: 'the size at which the Beverton-Holt map halves its growth factor'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the lattice spanned by the long roots of the finite simple algebra, the image of the coroot lattice'
       - scope: C24/04-stabilization
         meaning: 'the matrix of the closed loop of a plant with an observer, in the coordinates (x, \hat x)'
         concept: separation-principle
@@ -14743,6 +14762,8 @@ symbols:
         meaning: 'the scaled carrying capacity of the budworm model'
       - scope: C23/02-competing-species
         meaning: 'the dilution rate of a chemostat'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the element e^{-\delta} of the affine identities, and elsewhere the variable of the series'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
       - scope: F12/07-fibonacci-and-the-cubic
@@ -17444,6 +17465,8 @@ symbols:
         meaning: the sum of the weights of the paths of a discrete gradient from a critical cell sigma to a critical cell tau, as n(\sigma, \tau)
       - scope: C17/11-self-concordant-barriers
         meaning: 'the Newton step of a self-concordant function phi at x, as n(x) = -\nabla^2 \phi(x)^{-1} \nabla \phi(x)'
+      - scope: A20/08-macdonald-identities
+        meaning: 'the exponent (\rho | \beta) + (h^\vee/2)|\beta|^2 of the term of \beta in M, as n(\beta)'
       - scope: C23/03-structured-populations
         meaning: 'the density of the females of age a at the time t, as n(t, a)'
       - scope: D6
@@ -26426,6 +26449,18 @@ symbols:
   - latex: 'R^1'
     meaning: 'the product for g^1, made from the dimensions of its root spaces'
     concept: weyl-kac-character-formula
+    volume: A20
+  # A20 Kac-Moody Algebras, Chapter 8
+  - latex: 'T_j'
+    meaning: 'the triangular number j(j + 1)/2, for an integer j'
+    concept: jacobi-triple-product
+    volume: A20
+    local:
+      - scope: N23/02-euler-maclaurin
+        meaning: 'the correction with the Bernoulli number B_{2j}'
+  - latex: '\dot\chi(.)'
+    meaning: 'the quotient J(\lambda + \rho)/J(\rho), zero or plus or minus an irreducible character, as \dot\chi(\lambda)'
+    concept: macdonald-identities
     volume: A20
   # C24 Control Theory, Chapter 1
   - latex: 'J_{\max}'
