@@ -1,0 +1,9 @@
+title: "Bộ điều chỉnh tuyến tính bậc hai và phương trình Riccati"
+budget: 38
+concepts: [matrix-riccati-equation, hamiltonian-matrix, algebraic-riccati-equation, stabilizing-solution, kleinman-iteration, gain-margin, policy-gradient]
+figures: [c24-lqrg-tradeoff, c24-lqrg-riccati, c24-lqrg-butterworth, c24-lqrg-newton, c24-lqrg-nonconvex, c24-lqrg-descent]
+sources: [kalman1960b, kleinman1968, willems1971, sontag1998, fazel2018, mohammadi2022, riccati1724]
+source: content/C24-control-theory/06-linear-quadratic-regulator/chapter.yaml
+source_hash: "4e7248d0"
+translator: agent
+reviewed_by: ""

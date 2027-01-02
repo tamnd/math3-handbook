@@ -1,0 +1,8 @@
+# The labels of figs/A17/a17-psdm-shadow.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$z$': '$z$'
+'$E(A)$': '$E(A)$'
+'$E(B)$': '$E(B)$'
+'$2(z^{\mathsf T}Az)^{1/2}$': '$2(z^{\mathsf T}Az)^{1/2}$'
+'$2(z^{\mathsf T}Bz)^{1/2}$': '$2(z^{\mathsf T}Bz)^{1/2}$'
+alt:
+  a17-psdm-shadow: "Một hình elip nghiêng E(A) nằm bên trong một hình elip nghiêng lớn hơn E(B). Một mũi tên z chỉ sang phải từ tâm chung. Các đường thẳng đứng nét đứt đi xuống từ điểm bên trái nhất và điểm bên phải nhất của mỗi hình elip. Chúng kết thúc tại hai thanh nằm ngang ở bên dưới, một thanh ngắn cho E(A) và một thanh dài hơn cho E(B), có cùng trung điểm."

@@ -16275,6 +16275,106 @@
     vi: []
   home: G25/05-finite-planes/07-fnpl-code
   prerequisites: [incidence-matrix, linear-code, row-space, finite-field]
+- id: planar-ternary-ring
+  term:
+    en: planar ternary ring
+    vi: vành tam phân phẳng
+  forms:
+    en: [planar ternary rings]
+    vi: [các vành tam phân phẳng]
+  home: G25/06-non-desarguesian-planes/02-ndpl-ternary
+  prerequisites: [projective-plane, desarguesian-plane]
+  mathlib: none
+- id: quasifield
+  term:
+    en: quasifield
+    vi: tựa thể
+  forms:
+    en: [quasifields]
+    vi: [các tựa thể]
+  home: G25/06-non-desarguesian-planes/03-ndpl-quasifield
+  prerequisites: [planar-ternary-ring, division-ring, near-field]
+  mathlib: none
+- id: translation-plane
+  term:
+    en: translation plane
+    vi: mặt phẳng tịnh tiến
+  forms:
+    en: [translation planes]
+    vi: [các mặt phẳng tịnh tiến]
+  home: G25/06-non-desarguesian-planes/03-ndpl-quasifield
+  prerequisites: [elation, central-collineation, projective-plane]
+  mathlib: none
+- id: regulus
+  term:
+    en: regulus
+    vi: regulus
+  forms:
+    en: [reguli]
+    vi: [các regulus]
+  home: G25/06-non-desarguesian-planes/05-ndpl-hall
+  prerequisites: [projective-space, spread-of-subspaces]
+  mathlib: none
+- id: hall-plane
+  term:
+    en: Hall plane
+    vi: mặt phẳng Hall
+  forms:
+    en: [Hall planes]
+    vi: [các mặt phẳng Hall]
+  home: G25/06-non-desarguesian-planes/05-ndpl-hall
+  prerequisites: [translation-plane, spread-of-subspaces, regulus, finite-field]
+  mathlib: none
+- id: hughes-plane
+  term:
+    en: Hughes plane
+    vi: mặt phẳng Hughes
+  forms:
+    en: [Hughes planes]
+    vi: [các mặt phẳng Hughes]
+  home: G25/06-non-desarguesian-planes/06-ndpl-hughes
+  prerequisites: [near-field, baer-subplane, finite-field]
+  mathlib: none
+- id: cayley-dickson-doubling
+  term:
+    en: Cayley-Dickson doubling
+    vi: phép nhân đôi Cayley-Dickson
+  forms:
+    en: [Cayley-Dickson construction]
+    vi: [cách dựng Cayley-Dickson]
+  home: G25/06-non-desarguesian-planes/07-ndpl-doubling
+  prerequisites: [quaternion-algebra, division-ring]
+  mathlib: none
+- id: alternative-division-ring
+  term:
+    en: alternative division ring
+    vi: vành chia thay phiên
+  forms:
+    en: [alternative division rings]
+    vi: [các vành chia thay phiên]
+  home: G25/06-non-desarguesian-planes/08-ndpl-moufang
+  prerequisites: [division-ring, cayley-dickson-doubling]
+  mathlib: none
+- id: moufang-plane
+  term:
+    en: Moufang plane
+    vi: mặt phẳng Moufang
+  forms:
+    en: [Moufang planes]
+    vi: [các mặt phẳng Moufang]
+  home: G25/06-non-desarguesian-planes/08-ndpl-moufang
+  prerequisites: [translation-plane, alternative-division-ring]
+  mathlib: none
+- id: lenz-barlotti-classification
+  term:
+    en: Lenz-Barlotti classification
+    vi: phân loại Lenz-Barlotti
+  forms:
+    en: []
+    vi: []
+  home: G25/06-non-desarguesian-planes/09-ndpl-classes
+  prerequisites: [central-collineation, translation-plane, moufang-plane]
+  mathlib: none
 - id: schubert-symbol
   term:
     en: Schubert symbol

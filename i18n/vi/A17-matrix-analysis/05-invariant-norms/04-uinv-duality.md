@@ -38,7 +38,7 @@ và vết của ma trận này là $\sum_i \sigma_i(A)\sigma_i(B)$.
 
 Ta gọi @eq:uinv-trace là **bất đẳng thức vết von Neumann**. Với $A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ và $B = A$, vế trái là $0$ và vế phải là $1$, nên bất đẳng thức có thể là chặt.
 
-Bây giờ đến tính đối ngẫu. Với một chuẩn $N$ trên $M_n$, chuẩn đối ngẫu của nó là $N'(B) = \max\{|\operatorname{tr} A^*B| : N(A) \le 1\}$. Đó là chuẩn đối ngẫu đối với tích trong $\operatorname{tr} A^*B$, tích này tuyến tính theo $B$. Giá trị lớn nhất tồn tại, vì quả cầu đơn vị của $N$ đóng và bị chặn. Với các danh sách, ta dựng theo cùng cách đó.
+Bây giờ đến tính đối ngẫu. Với một chuẩn $N$ trên $M_n$, chuẩn đối ngẫu của nó là $N'(B) = \max\{|\operatorname{tr} A^*B| : N(A) \le 1\}$. Đó là chuẩn đối ngẫu đối với tích trong $\operatorname{tr} A^*B$, tích này tuyến tính theo $B$. Giá trị lớn nhất tồn tại, vì hình cầu đơn vị của $N$ đóng và bị chặn. Với các danh sách, ta dựng theo cùng cách đó.
 
 ::: definition def:uinv-dual-gauge (Hàm cỡ đối ngẫu) {lean="none: Mathlib có các chuẩn đối ngẫu, nhưng không có lớp chuẩn này"}
 Cho $\Phi$ là một hàm cỡ đối xứng trên $\mathbb{R}^n$. Khi đó **hàm cỡ đối ngẫu** của nó là

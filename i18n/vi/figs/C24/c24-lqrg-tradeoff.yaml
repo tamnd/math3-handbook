@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-lqrg-tradeoff.py in Vietnamese.
+alt:
+  c24-lqrg-tradeoff: "Hai khung hình. Trái: vị trí x theo thời gian t từ 0 tới 15 với ba chi phí. Mọi đường cong đều bắt đầu tại 1. Với rho = 0.01, đường cong giảm về 0 trong khoảng một đơn vị thời gian, với rho = 1 trong khoảng bốn đơn vị, và với rho = 100 nó là nét đứt và chỉ tới gần 0 sau khoảng mười đơn vị. Phải: lực u theo t từ 0 tới 6. Với rho = 0.01, nó bắt đầu tại -10, tăng lên khoảng 2 rồi tắt dần; với rho = 1, nó bắt đầu tại -1; với rho = 100, nó là nét đứt, bắt đầu tại -0.1 và nằm gần như trên trục."

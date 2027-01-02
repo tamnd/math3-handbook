@@ -1,0 +1,12 @@
+# The labels of figs/G25/g25-ndpl-map.py in Vietnamese.
+'projective planes': 'mặt phẳng xạ ảnh'
+'translation planes': 'tịnh tiến'
+'dual translation planes': 'tịnh tiến đối ngẫu'
+'Hall planes': 'Hall'
+'dual Hall planes': 'Hall đối ngẫu'
+'Moufang': 'Moufang'
+'Desarguesian': 'Desargues'
+'Pappian': 'Pappus'
+'Hughes planes': 'Hughes'
+alt:
+  g25-ndpl-map: "Một hộp lớn, các mặt phẳng xạ ảnh. Bên trong có hai hộp chồng lên nhau: bên trái là các mặt phẳng tịnh tiến, với các mặt phẳng Hall, và bên phải là các mặt phẳng tịnh tiến đối ngẫu, với các mặt phẳng Hall đối ngẫu. Trong phần chung có ba hộp lồng nhau: các mặt phẳng Moufang với mặt phẳng trên các số octonion, các mặt phẳng Desargues với mặt phẳng trên các quaternion, và các mặt phẳng Pappus với các mặt phẳng trên các trường. Bên ngoài hai hộp: các mặt phẳng Hughes."
