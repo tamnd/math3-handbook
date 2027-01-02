@@ -11,7 +11,7 @@ Một không gian chuẩn tắc là hợp đếm được của các tập đón
 ## Một tập đóng
 
 ::: lemma lem:covd-step (Thay đổi một phủ trên một tập đóng) {lean="none: Mathlib has no covering dimension; not yet tied"}
-Cho $X$ là một không gian chuẩn tắc, cho $F \subseteq X$ là một tập đóng với $\dim F \le n$, và cho $(U_s)_{s \in S}$ là một phủ mở của $X$ mà chỉ có hữu hạn phần tử của nó gặp $F$. Khi đó có một phủ mở $(W_s)_{s \in S}$ của $X$ với $W_s \subseteq U_s$, $W_s \setminus F = U_s \setminus F$ với mỗi $s$, và $\operatorname{ord}(F \cap W_s)_{s \in S} \le n$.
+Cho $X$ là một không gian chuẩn tắc, cho $F \subseteq X$ là một tập đóng với $\dim F \le n$, và cho $(U_s)_{s \in S}$ là một phủ mở của $X$ mà chỉ có hữu hạn phần tử của nó gặp $F$. Khi đó có một phủ mở $(W_s)_{s \in S}$ của $X$ sao cho $W_s \subseteq U_s$, $W_s \setminus F = U_s \setminus F$ với mỗi $s$, và $\operatorname{ord}(F \cap W_s)_{s \in S} \le n$.
 :::
 
 ::: proof
@@ -56,7 +56,7 @@ Các tập phải đóng. Đường thẳng là hợp của $\mathbb{Q}$ và $\m
 Với một hợp vô hạn, ta cần tính hữu hạn địa phương, và ta thay đổi phủ theo một thứ tự tốt trên các tập đóng.
 
 ::: lemma lem:covd-locfin-shrink (Co phủ theo một phủ đóng hữu hạn địa phương) {lean="none: Mathlib has no covering dimension; not yet tied"}
-Cho $X$ là một không gian chuẩn tắc, và cho $(F_t)_{t \in T}$ là một phủ đóng hữu hạn địa phương của $X$ với $\dim F_t \le n$ với mỗi $t$. Cho $(U_s)_{s \in S}$ là một phủ mở của $X$ sao cho mỗi $F_t$ chỉ gặp hữu hạn tập $U_s$. Khi đó có một phủ mở $(V_s)_{s \in S}$ của $X$ với $V_s \subseteq U_s$ với mỗi $s$ và $\operatorname{ord}(V_s) \le n$.
+Cho $X$ là một không gian chuẩn tắc, và cho $(F_t)_{t \in T}$ là một phủ đóng hữu hạn địa phương của $X$ sao cho $\dim F_t \le n$ với mỗi $t$. Cho $(U_s)_{s \in S}$ là một phủ mở của $X$ sao cho mỗi $F_t$ chỉ gặp hữu hạn tập $U_s$. Khi đó có một phủ mở $(V_s)_{s \in S}$ của $X$ sao cho $V_s \subseteq U_s$ với mỗi $s$ và $\operatorname{ord}(V_s) \le n$.
 :::
 
 Kế hoạch chứng minh: sắp thứ tự tốt các tập đóng và áp dụng @lem:covd-step lần lượt cho chúng, bằng đệ quy siêu hạn. Tính hữu hạn địa phương giữ cho các tập vẫn mở và họ vẫn là một phủ ở các bước giới hạn.

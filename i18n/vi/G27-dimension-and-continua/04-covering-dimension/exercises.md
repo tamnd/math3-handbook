@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:covd-finite {level=1}
-Cho $X$ là một không gian $T_1$ hữu hạn khác rỗng. Chỉ ra rằng $\dim X = 0$. Sau đó cho $S = \{ 0, 1 \}$ với các tập mở $\varnothing$, $\{ 1 \}$ và $S$, tức là không gian Sierpiński. Chỉ ra rằng mỗi phủ mở của $S$ có một phủ mịn hơn mở có cấp $0$, mặc dù $S$ liên thông. Không gian $S$ không thỏa điều kiện nào của @def:covd-dim?
+Cho $X$ là một không gian $T_1$ hữu hạn khác rỗng. Chỉ ra rằng $\dim X = 0$. Sau đó cho $S = \{ 0, 1 \}$ với các tập mở $\varnothing$, $\{ 1 \}$ và $S$, tức là không gian Sierpiński. Chỉ ra rằng mỗi phủ mở của $S$ có một phủ mịn hơn mở có cấp $0$, mặc dù $S$ liên thông. Điều kiện nào của @def:covd-dim mà $S$ không thỏa mãn?
 :::
 
 ::: exercise exr:covd-discrete {level=1}
@@ -35,7 +35,7 @@ Cho $X$ là một không gian chuẩn tắc khác rỗng. Chỉ ra rằng $\dim 
 :::
 
 ::: exercise exr:covd-graph {level=2}
-Cho $K$ là một phức đơn hình mà các đơn hình có không quá hai đỉnh, có ít nhất một cạnh, và trong đó mỗi đỉnh nằm trên hữu hạn cạnh. Trang bị cho $\lvert K \rvert$ tôpô mêtric của @def:pcpt-space. Chỉ ra rằng các đơn hình đóng tạo thành một phủ đóng hữu hạn địa phương của $\lvert K \rvert$, và rằng $\dim \lvert K \rvert = 1$.
+Cho $K$ là một phức đơn hình mà mỗi đơn hình của nó có không quá hai đỉnh, có ít nhất một cạnh, và trong đó mỗi đỉnh nằm trên hữu hạn cạnh. Trang bị cho $\lvert K \rvert$ tôpô mêtric của @def:pcpt-space. Chỉ ra rằng các đơn hình đóng tạo thành một phủ đóng hữu hạn địa phương của $\lvert K \rvert$, và rằng $\dim \lvert K \rvert = 1$.
 :::
 
 ::: exercise exr:covd-open-stars {level=2}
@@ -50,7 +50,7 @@ Cho $X$ là một không gian chuẩn tắc và $X = G_1 \cup \dots \cup G_r$ v�
 :::
 
 ::: exercise exr:covd-grid-compute {level=2 compute=true}
-Gói examples/G27/covers dựng các phủ của khối lập phương $[0, m]^n$. `Grid(n, m)` là phủ bởi các khối lập phương mở $\prod_i (k_i - 1, k_i + 1)$ với $k \in \{ 0, \dots, m \}^n$, cắt theo $[0, m]^n$. `Bricks(n, m)` là một phủ bởi các viên gạch đóng xếp thành các lớp được dịch đi, như trong Mục 4.1. Dùng `Order` để tìm cấp của cả hai phủ với $n = 1, 2, 3, 4$ và $m = 3$. Hãy giải thích cấp của phủ lưới bằng tay, và giải thích cấp của phủ gạch với $n = 2$.
+Gói examples/G27/covers dựng các phủ của khối lập phương $[0, m]^n$. `Grid(n, m)` là phủ bởi các khối lập phương mở $\prod_i (k_i - 1, k_i + 1)$ với $k \in \{ 0, \dots, m \}^n$, lấy giao với $[0, m]^n$. `Bricks(n, m)` là một phủ bởi các viên gạch đóng xếp thành các lớp được dịch đi, như trong Mục 4.1. Dùng `Order` để tìm cấp của cả hai phủ với $n = 1, 2, 3, 4$ và $m = 3$. Hãy giải thích cấp của phủ lưới bằng tay, và giải thích cấp của phủ gạch với $n = 2$.
 :::
 
 ::: exercise exr:covd-epsilon-compacta {level=2}
@@ -58,7 +58,7 @@ Cho $X$ là một compactum và $n \ge 0$. Giả sử với mỗi $\varepsilon >
 :::
 
 ::: exercise exr:covd-product-polyhedra {level=3}
-Cho $K$ và $L$ là các phức đơn hình hữu hạn mà các đơn hình lần lượt có không quá $n + 1$ và không quá $m + 1$ đỉnh.
+Cho $K$ và $L$ là các phức đơn hình hữu hạn sao cho mỗi đơn hình của $K$ có không quá $n + 1$ đỉnh và mỗi đơn hình của $L$ có không quá $m + 1$ đỉnh.
 
 1. Chỉ ra rằng $\dim (\lvert K \rvert \times \lvert L \rvert) \le n + m$.
 2. Cho $X$ và $Y$ là các compactum, và cho $f \colon X \to \lvert K \rvert$ và $g \colon Y \to \lvert L \rvert$ là các ε-ánh xạ. Trang bị cho $X \times Y$ khoảng cách $\max(d_X, d_Y)$. Chỉ ra rằng $f \times g$ là một ε-ánh xạ.

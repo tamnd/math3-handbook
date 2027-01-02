@@ -10,7 +10,7 @@ Các công cụ của chương này cho cận trên với nhiều không gian. C
 
 ## Đa diện và đồ thị
 
-Một đa diện mà các đơn hình có không quá $n + 1$ đỉnh thì có chiều không quá $n$ (@lem:covd-polyhedron). Chứng minh đã cắt đa diện thành các đơn hình đóng, đặt mỗi đơn hình vào một khối lập phương, và dùng định lý về tích và định lý tổng. Nếu có một đơn hình có $n + 1$ đỉnh thì đa diện chứa một bản sao của một đơn hình $n$ chiều. Chương về các không gian Euclid chỉ ra rằng bản sao này, và do đó cả đa diện, có chiều đúng bằng $n$.
+Một đa diện mà mỗi đơn hình của nó có không quá $n + 1$ đỉnh thì có chiều không quá $n$ (@lem:covd-polyhedron). Chứng minh đã cắt đa diện thành các đơn hình đóng, đặt mỗi đơn hình vào một khối lập phương, và dùng định lý về tích và định lý tổng. Nếu có một đơn hình có $n + 1$ đỉnh thì đa diện chứa một bản sao của một đơn hình $n$ chiều. Chương về các không gian Euclid chỉ ra rằng bản sao này, và do đó cả đa diện, có chiều đúng bằng $n$.
 
 Một đồ thị hữu hạn có ít nhất một cạnh là một đa diện có chiều $1$: các cạnh của nó là các cung chỉ gặp nhau tại các đầu mút. Đồ thị chứa một cung, đồng phôi với $[0, 1]$, nên chiều của nó là $1$ theo @ex:covd-interval và @prop:covd-closed. Một đồ thị vô hạn trong đó mỗi đỉnh nằm trên hữu hạn cạnh cũng có chiều $1$, theo định lý tổng hữu hạn địa phương (@exr:covd-graph).
 
@@ -37,7 +37,7 @@ Theo @prop:covd-beta, $\dim \beta \mathbb{N} = 0$ và $\dim \beta \mathbb{R} = 1
 | Đường thẳng Sorgenfrey | $0$ | Mục 4.6, @exr:covd-sorgenfrey |
 | $[0, 1]$ và $\mathbb{R}$ | $1$ | @ex:covd-interval, @ex:covd-line |
 | Đường tròn $S^1$ | $1$ | @exr:covd-circle |
-| Đồ thị có một cạnh | $1$ | @exr:covd-graph |
+| Đồ thị có ít nhất một cạnh | $1$ | @exr:covd-graph |
 | $\beta \mathbb{N}$, $\beta \mathbb{R}$ | $0$, $1$ | @ex:covd-beta-n |
 | $[0, 1]^m$ | không quá $m$ | @cor:covd-cube |
 | Đa diện, đơn hình có không quá $n + 1$ đỉnh | không quá $n$ | @lem:covd-polyhedron |

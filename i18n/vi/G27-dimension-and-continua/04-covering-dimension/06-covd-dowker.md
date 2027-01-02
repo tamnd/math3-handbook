@@ -1,7 +1,7 @@
 ---
 title: "Các không gian paracompact"
 source: content/G27-dimension-and-continua/04-covering-dimension/06-covd-dowker.md
-source_hash: "a15b8c07"
+source_hash: "3bbb3022"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,14 +65,14 @@ Các tập $W'_s$ mở, chúng phủ $X$, và $W'_s \subseteq U_s$. Họ $(W'_s)
 
 Theo định lý Stone (@thm:metz-stone), mỗi không gian khả mêtric là paracompact, nên định lý đúng với mọi không gian mêtric. Đường thẳng Sorgenfrey là paracompact (@ex:pcpt-sorgenfrey), và @exr:pcpt-sorgenfrey-disjoint cho mỗi phủ mở của nó một phủ mịn hơn gồm các tập mở đôi một rời nhau, với cấp $0$. Vậy $\dim \mathbb{R}_{\ell} = 0$ theo phần 3 của định lý. @exr:covd-sorgenfrey chứng minh điều này từ định nghĩa.
 
-Không thể bỏ tính paracompact khỏi phép kéo theo từ 1 sang 3. Một phủ có cấp hữu hạn thì hữu hạn điểm, nên một không gian có tính chất 3 có một phủ mịn hơn mở hữu hạn điểm cho mỗi phủ mở. Engelking ghi chú rằng có những không gian chuẩn tắc không có tính chất này, và rằng 1 và 3 không tương đương với mọi không gian chuẩn tắc [@engelking1978, Section 3.2].
+Không thể bỏ tính paracompact khỏi phép kéo theo từ 1 sang 3. Một phủ có cấp hữu hạn thì hữu hạn điểm, nên một không gian có tính chất 3 có một phủ mịn hơn mở hữu hạn điểm cho mỗi phủ mở. Engelking ghi chú rằng có những không gian chuẩn tắc không có tính chất này, và rằng với một số không gian chuẩn tắc, 1 và 3 không tương đương [@engelking1978, Section 3.2].
 
 ## Định lý Ostrand
 
 Một họ có cấp $0$ là một họ gồm các tập đôi một rời nhau. Hợp của $n + 1$ họ như vậy có cấp không quá $n$, vì một điểm nằm trong không quá một tập của mỗi họ. Điều ngược lại đúng sau khi thay đổi phủ.
 
 ::: remark rem:covd-ostrand (Định lý Ostrand)
-Cho $X$ là một không gian chuẩn tắc và $n \ge 0$. Khi đó $\dim X \le n$ khi và chỉ khi với mỗi phủ mở hữu hạn địa phương $(U_s)_{s \in S}$ của $X$, có $n + 1$ họ tập mở $\mathcal{V}_i = (V_{i, s})_{s \in S}$, $i = 1, \dots, n + 1$, có ba tính chất [@engelking1978, Theorem 3.2.4]. Mỗi $\mathcal{V}_i$ có cấp không quá $0$, $V_{i, s} \subseteq U_s$, và tất cả các tập $V_{i, s}$ cùng nhau phủ $X$. Phần ghi chú của Engelking ghi công định lý cho Ostrand, người đầu tiên chứng minh nó cho các không gian khả mêtric [@engelking1978, notes to Section 3.2], [@ostrand1965]. Tên bài báo đó gắn định lý với bài toán thứ mười ba của Hilbert. @exr:covd-ostrand chứng minh định lý cho các phủ hữu hạn.
+Cho $X$ là một không gian chuẩn tắc và $n \ge 0$. Khi đó $\dim X \le n$ khi và chỉ khi với mỗi phủ mở hữu hạn địa phương $(U_s)_{s \in S}$ của $X$, có $n + 1$ họ tập mở $\mathcal{V}_i = (V_{i, s})_{s \in S}$, $i = 1, \dots, n + 1$, có ba tính chất [@engelking1978, Theorem 3.2.4]. Mỗi $\mathcal{V}_i$ có cấp không quá $0$, $V_{i, s} \subseteq U_s$, và tất cả các tập $V_{i, s}$ cùng nhau phủ $X$. Phần ghi chú của Engelking ghi công định lý cho Ostrand, người đã chứng minh nó trước hết cho các không gian khả mêtric [@engelking1978, notes to Section 3.2], [@ostrand1965]. Tên bài báo đó gắn định lý với bài toán thứ mười ba của Hilbert. @exr:covd-ostrand chứng minh định lý cho các phủ hữu hạn.
 :::
 
 Các viên gạch của bức tường trong @fig:covd-opening được tô ba màu sao cho các viên gạch cùng màu không chạm nhau. Lấy các viên gạch có chiều rộng $1$, với các hàng bắt đầu tại các điểm của $\mathbb{Z}$ và của $\mathbb{Z} + \tfrac12$. Tô viên gạch bắt đầu tại $x = a$ bằng màu $2a \bmod 3$, và một viên gạch bị cắt ở đầu bức tường được tính theo điểm bắt đầu của viên gạch nguyên. Mỗi màu là một họ có cấp $0$, và ba họ phủ bức tường, như định lý Ostrand dự báo với $n = 2$.

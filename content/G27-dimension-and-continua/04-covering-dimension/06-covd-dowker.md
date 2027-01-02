@@ -61,7 +61,7 @@ The sets $W'_s$ are open, they cover $X$, and $W'_s \subseteq U_s$. The family $
 
 By Stone's theorem (@thm:metz-stone) each metrizable space is paracompact, so the theorem holds for all metric spaces. The Sorgenfrey line is paracompact (@ex:pcpt-sorgenfrey), and @exr:pcpt-sorgenfrey-disjoint gives each open cover of it a refinement by pairwise disjoint open sets, of order $0$. So $\dim \mathbb{R}_{\ell} = 0$ by part 3 of the theorem. @exr:covd-sorgenfrey proves this from the definition.
 
-Paracompactness cannot be dropped from 1 implies 3. A cover of finite order is point-finite, so a space with property 3 has a point-finite open refinement of each open cover. Engelking notes that some normal spaces do not have this property, and that 1 and 3 are not equivalent for all normal spaces [@engelking1978, Section 3.2].
+Paracompactness cannot be dropped from 1 implies 3. A cover of finite order is point-finite, so a space with property 3 has a point-finite open refinement of each open cover. Engelking notes that some normal spaces do not have this property, and that 1 and 3 are not equivalent for some normal spaces [@engelking1978, Section 3.2].
 
 ## Ostrand's theorem
 

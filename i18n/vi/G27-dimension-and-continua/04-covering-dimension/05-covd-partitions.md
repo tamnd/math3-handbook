@@ -25,13 +25,13 @@ Cho $k \ge 1$, cho $P_1, \dots, P_r$ là các không gian con afin của $\mathb
 ::: proof
 Viết $P_j = p_j + L_j$ với $L_j$ là một không gian con tuyến tính có chiều nhỏ hơn $k$. Chọn $a_j \ne 0$ trực giao với $L_j$, và đặt $b_j = a_j \cdot p_j$. Khi đó $P_j$ nằm trong siêu phẳng $H_j = \{ y : a_j \cdot y = b_j \}$. Với $t \in \mathbb{R}$, đặt $v(t) = (1, t, t^2, \dots, t^{k-1})$. Mỗi $q_j(t) = a_j \cdot v(t)$ là một đa thức khác $0$, vì các hệ số của nó là các tọa độ của $a_j$, nên tích $q_1 \cdots q_r$ có hữu hạn nghiệm. Chọn $t$ không phải là nghiệm, và đặt $v = v(t)$. Khi đó $a_j \cdot v \ne 0$ với mỗi $j$.
 
-Chọn $y_0 \in O$. Điểm $y_0 + s v$ nằm trong $H_j$ chỉ khi $a_j \cdot y_0 + s \, a_j \cdot v = b_j$, và đẳng thức này đúng với đúng một giá trị của $s$. Vậy chỉ có hữu hạn giá trị $s$ đưa $y_0 + s v$ vào $H_1 \cup \dots \cup H_r$. Vì $O$ mở, nó chứa $y_0 + s v$ với mọi $\lvert s \rvert$ đủ nhỏ, và một trong các điểm này nằm ngoài mọi $H_j$, nên nằm ngoài mọi $P_j$.
+Chọn $y_0 \in O$. Điểm $y_0 + s v$ nằm trong $H_j$ chỉ khi $a_j \cdot y_0 + s \, a_j \cdot v = b_j$, và đẳng thức này chỉ xảy ra với một giá trị của $s$. Vậy chỉ có hữu hạn giá trị $s$ đưa $y_0 + s v$ vào $H_1 \cup \dots \cup H_r$. Vì $O$ mở, nó chứa $y_0 + s v$ với mọi $\lvert s \rvert$ đủ nhỏ, và một trong các điểm này nằm ngoài mọi $H_j$, nên nằm ngoài mọi $P_j$.
 :::
 
 Ta dùng chuẩn sup $\lVert y \rVert_\infty = \max_i \lvert y_i \rvert$ trên $\mathbb{R}^m$.
 
 ::: lemma lem:covd-approx (Xấp xỉ bởi các ánh xạ vào các phẳng afin) {lean="none: Mathlib has PartitionOfUnity but no covering dimension; not yet tied"}
-Cho $X$ là một không gian chuẩn tắc với $\dim X \le n$, cho $G \colon X \to \mathbb{R}^m$ là một ánh xạ liên tục và bị chặn, và cho $\delta > 0$. Khi đó có một ánh xạ liên tục $g \colon X \to \mathbb{R}^m$ với $\lVert g(x) - G(x) \rVert_\infty < \delta$ với mọi $x$, và hữu hạn không gian con afin $P_1, \dots, P_r$ của $\mathbb{R}^m$ có chiều không quá $n$ với $g(X) \subseteq P_1 \cup \dots \cup P_r$.
+Cho $X$ là một không gian chuẩn tắc với $\dim X \le n$, cho $G \colon X \to \mathbb{R}^m$ là một ánh xạ liên tục và bị chặn, và cho $\delta > 0$. Khi đó có một ánh xạ liên tục $g \colon X \to \mathbb{R}^m$ sao cho $\lVert g(x) - G(x) \rVert_\infty < \delta$ với mọi $x$, và hữu hạn không gian con afin $P_1, \dots, P_r$ của $\mathbb{R}^m$ có chiều không quá $n$ với $g(X) \subseteq P_1 \cup \dots \cup P_r$.
 :::
 
 ::: proof
@@ -42,7 +42,7 @@ $$ \lVert g(x) - G(x) \rVert_\infty \le \sum_j t_j(x) \lVert G(x_j) - G(x) \rVer
 Cho $J(x) = \{ j : t_j(x) > 0 \}$. Tập này khác rỗng, và $x \in V_j$ với mỗi $j \in J(x)$, nên $\lvert J(x) \rvert \le n + 1$. Điểm $g(x)$ nằm trong bao afin $P_{J(x)}$ của các điểm $G(x_j)$ với $j \in J(x)$, và $\dim P_{J(x)} \le \lvert J(x) \rvert - 1 \le n$. Có hữu hạn tập $J(x)$.
 :::
 
-Bổ đề tiếp theo cho các phủ co mà các biên có cấp nhỏ hơn chiều một đơn vị. Định lý Morita cho một dạng mạnh hơn với các họ hữu hạn địa phương [@engelking1978, Theorem 3.2.5].
+Bổ đề tiếp theo cho các phủ co có biên với cấp nhỏ hơn chiều một đơn vị. Định lý Morita cho một dạng mạnh hơn với các họ hữu hạn địa phương [@engelking1978, Theorem 3.2.5].
 
 ::: lemma lem:covd-boundaries (Các phủ co có biên mỏng) {lean="none: Mathlib has no covering dimension; not yet tied"}
 Cho $X$ là một không gian chuẩn tắc với $\dim X \le n$, trong đó $n \ge 0$. Cho $E_1, \dots, E_k$ là các tập đóng và $U_1, \dots, U_k$ là các tập mở với $E_i \subseteq U_i$. Khi đó có các tập mở $V_i$ với $E_i \subseteq V_i \subseteq \overline{V_i} \subseteq U_i$ và $\operatorname{ord}(\operatorname{Fr} V_1, \dots, \operatorname{Fr} V_k) \le n - 1$.
@@ -74,7 +74,7 @@ Giả sử $T = \{ i_1, \dots, i_{n+2} \}$ có $\bigcap_{i \in T} V_i \ne \varno
 Cho $X$ là một không gian chuẩn tắc và $n \ge 0$. Khi đó $\dim X \le n$ khi và chỉ khi với mỗi $n + 1$ cặp $(A_1, B_1), \dots, (A_{n+1}, B_{n+1})$ gồm các tập đóng rời nhau của $X$, có các vách ngăn $L_i$ giữa $A_i$ và $B_i$ với $L_1 \cap \dots \cap L_{n+1} = \varnothing$.
 :::
 
-Kế hoạch chứng minh: nếu $\dim X \le n$, ta chọn các tập mở $V_i \supseteq A_i$ với $\overline{V_i} \cap B_i = \varnothing$ sao cho các biên của chúng không có điểm chung (@lem:covd-boundaries). Các tập này đến từ một ánh xạ vào một khối lập phương tránh một điểm. Ngược lại, $n + 1$ vách ngăn cho một phủ bởi $n + 2$ tập mở cho các tập đóng có giao rỗng, và @lem:covd-n-plus-two hoàn tất chứng minh.
+Kế hoạch chứng minh: nếu $\dim X \le n$, ta chọn các tập mở $V_i \supseteq A_i$ với $\overline{V_i} \cap B_i = \varnothing$ sao cho các biên của chúng không có điểm chung (@lem:covd-boundaries). Các tập này đến từ một ánh xạ vào một khối lập phương tránh một điểm. Ngược lại, với một phủ bởi $n + 2$ tập mở, $n + 1$ vách ngăn cho ta các tập đóng có giao rỗng, và @lem:covd-n-plus-two hoàn tất chứng minh.
 
 ::: proof
 Cho $\dim X \le n$. Áp dụng @lem:covd-boundaries cho $E_i = A_i$ và $U_i = X \setminus B_i$ với $i \le n + 1$. Bổ đề cho các tập mở $V_i$ với $A_i \subseteq V_i$ và $\overline{V_i} \cap B_i = \varnothing$, sao cho không có điểm nào nằm trong cả $n + 1$ biên. Vậy các tập $L_i = \operatorname{Fr} V_i$ là các vách ngăn có giao rỗng.

@@ -1,12 +1,12 @@
 ---
 title: "Tích và ε-ánh xạ"
 source: content/G27-dimension-and-continua/04-covering-dimension/07-covd-epsilon-maps.md
-source_hash: "546b03a0"
+source_hash: "89113258"
 translator: agent
 reviewed_by: ""
 ---
 
-Các vách ngăn chặn chiều của một tích các không gian compact, và do đó chặn chiều của khối lập phương. Sau đó, một compactum có chiều không quá $n$ là một không gian ánh xạ vào các đa diện có chiều không quá $n$ với các thớ nhỏ.
+Các vách ngăn chặn chiều của một tích các không gian compact, và do đó chặn chiều của khối lập phương. Sau đó ta thấy một compactum có chiều không quá $n$ chính là một không gian có các ánh xạ với thớ nhỏ vào các đa diện có chiều không quá $n$.
 
 ## Tích của các không gian compact
 
@@ -31,7 +31,7 @@ Tập $W_i$ mở và chứa $A_i$. Theo @prop:spq-product-closure, $\overline{W_
 
 Bao đóng của một hợp hữu hạn là hợp của các bao đóng, nên $\operatorname{Fr} W_i \subseteq \bigcup_j \operatorname{Fr}(P_{ij} \times Q_{ij})$. Ngoài ra
 $$ \operatorname{Fr}(P \times Q) = (\overline{P} \times \overline{Q}) \setminus (P \times Q) \subseteq (\operatorname{Fr} P \times Y) \cup (X \times \operatorname{Fr} Q) . $$
-Giả sử $(x, y) \in L_1 \cap \dots \cap L_k$. Với mỗi $i$, chọn $j(i)$ với $(x, y) \in \operatorname{Fr}(P_{i j(i)} \times Q_{i j(i)})$. Cho $I_1$ là tập các $i$ có $x \in \operatorname{Fr} P_{i j(i)}$, và $I_2$ là tập các $i$ còn lại, với chúng thì $y \in \operatorname{Fr} Q_{i j(i)}$. Các tập $\operatorname{Fr} P_{i j(i)}$ với $i \in I_1$ có các chỉ số khác nhau và chứa $x$, nên $\lvert I_1 \rvert \le n$. Tương tự, $\lvert I_2 \rvert \le m$. Khi đó $k = \lvert I_1 \rvert + \lvert I_2 \rvert \le n + m$, điều này sai. Vậy $L_1 \cap \dots \cap L_k = \varnothing$.
+Giả sử $(x, y) \in L_1 \cap \dots \cap L_k$. Với mỗi $i$, chọn $j(i)$ với $(x, y) \in \operatorname{Fr}(P_{i j(i)} \times Q_{i j(i)})$. Cho $I_1$ là tập các $i$ có $x \in \operatorname{Fr} P_{i j(i)}$, và $I_2$ là tập các $i$ còn lại; với các $i$ này, $y \in \operatorname{Fr} Q_{i j(i)}$. Các tập $\operatorname{Fr} P_{i j(i)}$ với $i \in I_1$ có các chỉ số khác nhau và chứa $x$, nên $\lvert I_1 \rvert \le n$. Tương tự, $\lvert I_2 \rvert \le m$. Khi đó $k = \lvert I_1 \rvert + \lvert I_2 \rvert \le n + m$, điều này sai. Vậy $L_1 \cap \dots \cap L_k = \varnothing$.
 :::
 
 Chứng minh dùng tính compact hai lần: cho tính chuẩn tắc của $X \times Y$, và cho hữu hạn hộp phủ $A_i$. Nó không dùng mêtric. Engelking chứng minh định lý theo cùng cách [@engelking1978, Theorem 3.2.13].
@@ -46,7 +46,7 @@ Quy nạp theo $m$. Với $m = 1$, đây là @ex:covd-interval. Nếu $\dim [0, 
 
 Chương về các không gian Euclid chứng minh đẳng thức $\dim [0, 1]^m = m$.
 
-Khi không có tính compact, bất đẳng thức của @prop:covd-product có thể sai ngay cả khi tích chuẩn tắc. Engelking dẫn một ví dụ của Wage: một không gian chuẩn tắc $Z$ có bình phương chuẩn tắc, mà bất đẳng thức sai với $X = Y = Z$. Sau đó ông phát biểu định lý về tích sau đây, kèm một nhận xét rằng các chứng minh như vậy là khó [@engelking1978, Section 3.2]. Cho $X$ và $Y$ là các không gian chuẩn tắc, không đồng thời rỗng. Khi đó $\dim (X \times Y) \le \dim X + \dim Y$ khi một trong các điều sau đúng:
+Khi không có tính compact, bất đẳng thức của @prop:covd-product có thể sai ngay cả khi tích chuẩn tắc. Engelking dẫn một ví dụ của Wage: một không gian chuẩn tắc $Z$ có bình phương chuẩn tắc, và với nó bất đẳng thức sai khi $X = Y = Z$. Sau đó ông phát biểu định lý về tích sau đây, kèm một nhận xét rằng các chứng minh như vậy là khó [@engelking1978, Section 3.2]. Cho $X$ và $Y$ là các không gian chuẩn tắc, không đồng thời rỗng. Khi đó $\dim (X \times Y) \le \dim X + \dim Y$ khi một trong các điều sau đúng:
 
 1. $X \times Y$ chuẩn tắc và một trong hai nhân tử là compact;
 2. $X \times Y$ chuẩn tắc, một trong hai nhân tử khả mêtric và nhân tử kia là paracompact đếm được.
@@ -55,10 +55,10 @@ Engelking ghi công định lý này cho Filippov, và phần 2 cũng được P
 
 ## Đa diện
 
-Một *đa diện có chiều không quá $n$* là không gian $\lvert K \rvert$ của một phức đơn hình hữu hạn $K$ mà các đơn hình có không quá $n + 1$ đỉnh (@def:pcpt-space). Với một phức hữu hạn, tôpô mêtric và tôpô yếu trùng nhau (@sec:pcpt-nerves). Vậy $\lvert K \rvert$ là một compactum, vì nó là một hợp hữu hạn của các đơn hình đóng, mỗi đơn hình đều compact.
+Một *đa diện có chiều không quá $n$* là không gian $\lvert K \rvert$ của một phức đơn hình hữu hạn $K$ mà mỗi đơn hình của nó có không quá $n + 1$ đỉnh (@def:pcpt-space). Với một phức hữu hạn, tôpô mêtric và tôpô yếu trùng nhau (@sec:pcpt-nerves). Vậy $\lvert K \rvert$ là một compactum, vì nó là một hợp hữu hạn của các đơn hình đóng, mỗi đơn hình đều compact.
 
 ::: lemma lem:covd-polyhedron (Đa diện) {lean="none: Mathlib has no covering dimension; not yet tied"}
-Cho $K$ là một phức đơn hình hữu hạn mà các đơn hình có không quá $n + 1$ đỉnh, $n \ge 0$. Khi đó $\dim \lvert K \rvert \le n$.
+Cho $K$ là một phức đơn hình hữu hạn mà mỗi đơn hình của nó có không quá $n + 1$ đỉnh, $n \ge 0$. Khi đó $\dim \lvert K \rvert \le n$.
 :::
 
 ::: proof
@@ -76,7 +76,7 @@ Cho $(X, d)$ là một không gian mêtric, $Y$ là một không gian và $\vare
 Một ε-ánh xạ có thể dán các điểm lại với nhau, nhưng chỉ dán các điểm gần nhau hơn $\varepsilon$. Một phép đồng phôi lên ảnh của nó là một ε-ánh xạ với mỗi $\varepsilon > 0$.
 
 ::: example ex:covd-band (Một dải trên một đường răng cưa)
-Cho $g \colon [0, 4] \to \mathbb{R}$ là đường răng cưa $g(s) = \min_{k \in \mathbb{Z}} \lvert s - 2k \rvert$, cho $w > 0$, và cho $X = \{ (s, u) : 0 \le s \le 4, \ \lvert u - g(s) \rvert \le w \}$, một dải quanh đồ thị $\Gamma$ của $g$. Ánh xạ $f(s, u) = (s, g(s))$ đưa $X$ lên $\Gamma$ (@fig:covd-epsilon-map), và các thớ của nó là các đoạn thẳng đứng có độ dài $2 w$. Vậy $f$ là một ε-ánh xạ với mỗi $\varepsilon > 2 w$. Đồ thị $\Gamma$ đồng phôi với $[0, 4]$, một đa diện có chiều $1$. Như vậy, một dải mỏng có các ε-ánh xạ vào một đa diện có chiều $1$ với mỗi $\varepsilon > 2 w$. Dải không có các ánh xạ như vậy với mọi $\varepsilon > 0$. Dải có chiều $2$, như chương về các không gian Euclid chứng minh, nên theo @thm:covd-epsilon-maps, có một $\varepsilon > 0$ mà không có ánh xạ như vậy.
+Cho $g \colon [0, 4] \to \mathbb{R}$ là đường răng cưa $g(s) = \min_{k \in \mathbb{Z}} \lvert s - 2k \rvert$, cho $w > 0$, và cho $X = \{ (s, u) : 0 \le s \le 4, \ \lvert u - g(s) \rvert \le w \}$, một dải quanh đồ thị $\Gamma$ của $g$. Ánh xạ $f(s, u) = (s, g(s))$ đưa $X$ lên $\Gamma$ (@fig:covd-epsilon-map), và các thớ của nó là các đoạn thẳng đứng có độ dài $2 w$. Vậy $f$ là một ε-ánh xạ với mỗi $\varepsilon > 2 w$. Đồ thị $\Gamma$ đồng phôi với $[0, 4]$, một đa diện có chiều $1$. Như vậy, một dải mỏng có các ε-ánh xạ vào một đa diện có chiều $1$ với mỗi $\varepsilon > 2 w$. Với $\varepsilon > 0$ đủ nhỏ, dải không có các ánh xạ như vậy. Dải có chiều $2$, như chương về các không gian Euclid chứng minh, nên theo @thm:covd-epsilon-maps, có một $\varepsilon > 0$ mà không có ánh xạ như vậy.
 :::
 
 ::: figure fig:covd-epsilon-map {fig=g27-covd-epsilon-map width=0.9}
