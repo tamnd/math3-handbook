@@ -1,0 +1,3 @@
+# The alt text of figs/A18/a18-plyi-nil.py in Vietnamese.
+alt:
+  a18-plyi-nil: "Bốn hình bầu dục lồng nhau. Hình ngoài cùng là iđêan trái nil L. Bên trong nó là lambda bằng A x, bên trong đó là U, và bên trong đó là T. Một điểm ghi x nằm trong L, bên ngoài lambda. Ở bên phải có bốn dòng: x bình phương bằng 0, lambda nhân T bằng 0, U mũ e nằm trong T, và lambda U mũ e cộng 1 bằng 0."

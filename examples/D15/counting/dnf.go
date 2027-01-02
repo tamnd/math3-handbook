@@ -6,13 +6,14 @@ import (
 	"sort"
 )
 
-// Clause is a conjunction of literals. Pos and Neg are the masks of the variables that appear plain and negated;
-// they must not meet.
+// Clause is a conjunction of literals. Pos and Neg are the masks of the
+// variables that appear plain and negated; they must not meet.
 type Clause struct {
 	Pos, Neg uint64
 }
 
-// Sat reports whether the assignment a, a mask of the true variables, satisfies the clause.
+// Sat reports whether the assignment a, a mask of the true variables,
+// satisfies the clause.
 func (c Clause) Sat(a uint64) bool { return a&c.Pos == c.Pos && a&c.Neg == 0 }
 
 // Width returns the number of literals of the clause.
@@ -32,7 +33,8 @@ type DNF struct {
 	Clauses []Clause
 }
 
-// Count returns the number of satisfying assignments, by trying all 2^N of them.
+// Count returns the number of satisfying assignments, by trying all 2^N of
+// them.
 func (f DNF) Count() int64 {
 	var n int64
 	for a := uint64(0); a < 1<<uint(f.N); a++ {
@@ -77,8 +79,8 @@ func newKL(f DNF) *klSampler {
 }
 
 // region kl-trial
-// trial draws a clause j with the chance |S_j|/sum, a uniform assignment a in S_j, and reports whether j is the
-// first clause that a satisfies.
+// trial draws a clause j with the chance |S_j|/sum, a uniform assignment a in
+// S_j, and reports whether j is the first clause that a satisfies.
 func (k *klSampler) trial(rng *rand.Rand) bool {
 	u := rng.Int64N(k.tot)
 	j := sort.Search(len(k.cum), func(i int) bool { return k.cum[i] > u })
@@ -107,8 +109,9 @@ func KarpLuby(f DNF, n int, rng *rand.Rand) float64 {
 	return float64(k.tot) * float64(hit) / float64(n)
 }
 
-// KLTrials returns the numbers N = ceil(4m/eps^2) of trials in one run and 2k+1, the least odd number that is at
-// least 8 ln(1/delta), of runs for the median.
+// KLTrials returns the numbers N = ceil(4m/eps^2) of trials in one run and
+// 2k+1, the least odd number that is at least 8 ln(1/delta), of runs for the
+// median.
 func KLTrials(m int, eps, delta float64) (int, int) {
 	n := int(math.Ceil(4 * float64(m) / (eps * eps)))
 	r := int(math.Ceil(8 * math.Log(1/delta)))
@@ -118,7 +121,8 @@ func KLTrials(m int, eps, delta float64) (int, int) {
 	return n, r
 }
 
-// KarpLubyMedian returns the median of 2k+1 runs of KarpLuby with N trials each, as in thm:cntg-karp-luby.
+// KarpLubyMedian returns the median of 2k+1 runs of KarpLuby with N trials
+// each, as in thm:cntg-karp-luby.
 func KarpLubyMedian(f DNF, eps, delta float64, rng *rand.Rand) float64 {
 	n, r := KLTrials(len(f.Clauses), eps, delta)
 	z := make([]float64, r)
@@ -129,7 +133,8 @@ func KarpLubyMedian(f DNF, eps, delta float64, rng *rand.Rand) float64 {
 	return z[r/2]
 }
 
-// RandomDNF returns a formula with n variables and m clauses, each with 1 to w literals on distinct variables.
+// RandomDNF returns a formula with n variables and m clauses, each with 1 to
+// w literals on distinct variables.
 func RandomDNF(n, m, w int, rng *rand.Rand) DNF {
 	f := DNF{N: n}
 	for j := 0; j < m; j++ {

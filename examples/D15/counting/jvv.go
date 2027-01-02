@@ -7,9 +7,11 @@ import (
 	"math/rand/v2"
 )
 
-// NoisyCounter returns an approximate counter for the matchings of the induced subgraphs of g: the exact count
-// times e^(eta (2U - 1)) with U uniform on [0, 1), and the exact count 1 for the empty graph, which is a leaf of the
-// tree. Its answers are always within the factor e^eta of the truth.
+// NoisyCounter returns an approximate counter for the matchings of the
+// induced subgraphs of g: the exact count times e^(eta (2U - 1)) with U
+// uniform on [0, 1), and the exact count 1 for the empty graph, which is a
+// leaf of the tree. Its answers are always within the factor e^eta of the
+// truth.
 func NoisyCounter(c *Counter, eta float64, rng *rand.Rand) func(uint64) float64 {
 	return func(s uint64) float64 {
 		if s == 0 {
@@ -20,7 +22,8 @@ func NoisyCounter(c *Counter, eta float64, rng *rand.Rand) func(uint64) float64 
 	}
 }
 
-// ExactCounter returns the exact counter for the matchings of the induced subgraphs of g.
+// ExactCounter returns the exact counter for the matchings of the induced
+// subgraphs of g.
 func ExactCounter(c *Counter) func(uint64) float64 {
 	return func(s uint64) float64 {
 		x, _ := new(big.Float).SetInt(c.Count(s)).Float64()
@@ -28,11 +31,13 @@ func ExactCounter(c *Counter) func(uint64) float64 {
 	}
 }
 
-// JVVWalk runs the walk of alg:cntg-jvv-sampler down the tree of self-reducibility of the matchings of g. The
-// children of the induced subgraph H are H - v and H - v - u for the lowest vertex v of H and its neighbours u.
-// At each node the walk asks est for the counts of the children and moves to a child with the chance of its share.
-// It stops at the empty graph, a leaf with one matching. It returns the matching, the product p of the shares that
-// it used, and false if all shares at some node were 0.
+// JVVWalk runs the walk of alg:cntg-jvv-sampler down the tree of
+// self-reducibility of the matchings of g. The children of the induced
+// subgraph H are H - v and H - v - u for the lowest vertex v of H and its
+// neighbours u. At each node the walk asks est for the counts of the children
+// and moves to a child with the chance of its share. It stops at the empty
+// graph, a leaf with one matching. It returns the matching, the product p of
+// the shares that it used, and false if all shares at some node were 0.
 func JVVWalk(c *Counter, est func(uint64) float64, rng *rand.Rand) (Matching, float64, bool) {
 	p := 1.0
 	var m Matching
@@ -72,12 +77,16 @@ func JVVWalk(c *Counter, est func(uint64) float64, rng *rand.Rand) (Matching, fl
 }
 
 // region jvv-sample
-// JVVSample runs alg:cntg-jvv-sampler for the matchings of g with the approximate counter est, whose answers
-// should be within the factor e^eta of the truth, and the depth bound d of the tree. It computes the estimate C of
-// the root once and beta = e^(-(2d+1) eta)/C. Then it runs at most r trials. A trial runs the walk and accepts the
-// matching with the chance min(1, beta/p). The leaf has one matching, so p is the estimated chance of the matching.
-// JVVSample returns the first accepted matching, the number of trials it used, and false if none is accepted.
-func JVVSample(c *Counter, est func(uint64) float64, eta float64, d, r int, rng *rand.Rand) (Matching, int, bool) {
+// JVVSample runs alg:cntg-jvv-sampler for the matchings of g with the
+// approximate counter est, whose answers should be within the factor e^eta of
+// the truth, and the depth bound d of the tree. It computes the estimate C of
+// the root once and beta = e^(-(2d+1) eta)/C. Then it runs at most r trials.
+// A trial runs the walk and accepts the matching with the chance min(1,
+// beta/p). The leaf has one matching, so p is the estimated chance of the
+// matching. JVVSample returns the first accepted matching, the number of
+// trials it used, and false if none is accepted.
+func JVVSample(c *Counter, est func(uint64) float64, eta float64, d, r int,
+	rng *rand.Rand) (Matching, int, bool) {
 	cRoot := est(c.All())
 	if cRoot <= 0 {
 		return nil, 0, false

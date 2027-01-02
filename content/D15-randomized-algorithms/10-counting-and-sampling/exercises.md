@@ -50,15 +50,17 @@ Let $\mathcal{I}(H)$ be the set of independent sets of a graph $H$.
 :::
 
 ::: exercise exr:cntg-exact-sampler {level=2}
+
 1. Let $\Omega$ be self-reducible, and suppose that $f$ can be computed exactly. Show that the walk down the tree that goes to each child with its exact share outputs a uniform element of $\Omega(x)$ when $\Omega(x) \ne \emptyset$.
 2. Take the matchings of the path $P_3$ with the tree of @ex:cntg-self-reducible, and $\eta = \frac18$. A counter gives $2e^{-\eta}$ for the node $P_3 - 1$ and the exact count at all other nodes. Find the estimated probability $\tilde p$ of each of the $3$ matchings. Find the law of the output and its distance from uniform when every trial accepts.
 3. Do the same with the rejection of step 5 of @alg:cntg-jvv-sampler, first with $\beta = \frac13$ and then with the value $\beta$ of step 2, where $d = 3$ and $\hat C = 3$.
 :::
 
 ::: exercise exr:cntg-colouring-sharp {level=2}
+
 1. Show that equality holds in @prop:cntg-colouring-ratios for $H = K_{\Delta + 1}$ and any edge $e$, for each $q \ge \Delta + 1$.
 2. Take $K_3$ with the edges $12, 13, 23$ and $q = 3$. Find the sizes of $\Omega_3(G_i)$ for $0 \le i \le 3$ and the three ratios.
-3. Show that the proposition fails for $q = \Delta$.
+3. Show that for $q = \Delta$ the ratio can be $0$, so the bound $\frac12$ fails.
 :::
 
 ::: exercise exr:cntg-grid {level=2 compute=true}
@@ -89,11 +91,11 @@ This exercise makes a sampler with one fixed tolerance into a sampler with any t
 :::
 
 ::: exercise exr:cntg-cnf {level=3}
-A formula in conjunctive normal form is a conjunction of clauses, each a disjunction of literals. Suppose that the number of its satisfying assignments has a fully polynomial randomized approximation scheme. Show that NP $=$ RP in the following steps.
+A formula in conjunctive normal form is a conjunction of clauses, each a disjunction of literals. Suppose that the number of its satisfying assignments has a fully polynomial randomized approximation scheme. Show that the satisfiability of these formulas has a randomized algorithm that runs in polynomial time and never errs on a formula without solutions, in the following steps.
 
 1. Show that an estimate within the factor $1 \pm \frac12$ is positive exactly when the formula has a solution.
 2. Fix the variables one at a time: put $x_1 = 1$ if the median of the estimates for the formula with $x_1 = 1$ is positive, and $x_1 = 0$ otherwise, and go on with $x_2, \dots, x_n$. Use medians with the failure probability $\frac{1}{4n}$ for each call.
-3. Output "satisfiable" only if the final assignment satisfies the formula. Show that the algorithm never errs on a formula without solutions, and that it answers "satisfiable" with probability at least $\frac34$ on a formula with solutions. Conclude that the satisfiability of these formulas is in RP, and so NP $=$ RP.
+3. Output "satisfiable" only if the final assignment satisfies the formula. Show that the algorithm never errs on a formula without solutions, and that it answers "satisfiable" with probability at least $\frac34$ on a formula with solutions. (D14 Chapter 7 draws the consequence NP $=$ RP.)
 :::
 
 ::: exercise exr:cntg-volume {level=4}

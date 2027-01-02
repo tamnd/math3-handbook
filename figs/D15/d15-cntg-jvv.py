@@ -2,7 +2,7 @@
 
 The program builds the tree of fig:cntg-tree (the same rule and the same checks: counts 7 = 3 + 2 + 2, 7 leaves, depth
 d = 4), so eta = 1/(2d + 2) = 1/10. Its counter is exact except at three nodes: the path 2, 3, 4 (count 3) gets the
-factor e^{0.1}, the edge 34 after the step 12 gets e^{-0.1}, and the edge 23 after the step 14 gets e^{0.05}. All
+factor e^{0.1}, the edge 34 after the step 12 gets e^{-0.1}, and the edge 23 after the step 41 gets e^{0.05}. All
 factors lie in [e^{-eta}, e^{eta}], so every call is good. The program computes the estimated shares at each node and
 the estimated probability p~ of each leaf, and checks that the shares at each node sum to 1, that the p~ sum to 1,
 that beta = e^{-(2d + 1) eta}/C(x) = e^{-0.9}/7 is at most every p~ (step 2 of the proof of thm:cntg-jvv-sampling),
@@ -15,7 +15,7 @@ import math
 
 from mhb.figlib import FULL, figure, style, tint
 
-C4 = [(1, 2), (2, 3), (3, 4), (1, 4)]
+C4 = [(1, 2), (2, 3), (3, 4), (4, 1)]
 
 
 def count(vs):
@@ -53,7 +53,7 @@ assert ETA == 0.1
 # The wrong calls, by (vertices left, matching so far).
 WRONG = {(frozenset({2, 3, 4}), frozenset()): 0.1,
          (frozenset({3, 4}), frozenset({(1, 2)})): -0.1,
-         (frozenset({2, 3}), frozenset({(1, 4)})): 0.05}
+         (frozenset({2, 3}), frozenset({(4, 1)})): 0.05}
 for n in NODES:
     t = WRONG.get((n["vs"], n["m"]), 0.0)
     assert abs(t) <= ETA
@@ -108,13 +108,13 @@ def cname(n):
     return rf"{n['f']}e^{{{n['t']:g}}}"
 
 
-ALT = ("Two panels. Left: the tree of the matchings of the cycle with four vertices, drawn with dots, with the "
-       "estimated count of each inner node beside it and the estimated share on each step. The counts are exact "
-       "except at three nodes, drawn in a second colour: 3 times e to the 0.1, 2 times e to the -0.1, and 2 times e "
-       "to the 0.05. The root has the shares 0.46, 0.25 and 0.29. Right: seven bars, one for each matching, with "
-       "heights between about 0.125 and 0.153, the estimated probabilities p tilde. A dashed horizontal line marks the "
-       "level beta = e^{-0.9}/7, about 0.058. The part of each bar below the line is filled and the part above it "
-       "is pale, the part that the rejection step removes.")
+ALT = ("Two panels. Panel (a), on the left: the tree of the matchings of the cycle with four vertices, drawn with "
+       "dots, with the estimated count of each inner node beside it and the estimated share on each step. The counts"
+       " are exact except at three nodes, drawn in a second colour: 3 times e to the 0.1, 2 times e to the -0.1, and"
+       " 2 times e to the 0.05. The root has the shares 0.46, 0.25 and 0.29. Panel (b), on the right: seven bars, "
+       "one for each matching, with heights between about 0.125 and 0.153, the estimated probabilities p tilde. A "
+       "dashed horizontal line marks the level beta = e^{-0.9}/7, about 0.058. The part of each bar below the line "
+       "is filled and the part above it is pale, the part that the rejection step removes.")
 
 
 @figure("d15-cntg-jvv", size=(FULL, 2.9), panels=2, aspect="auto", share=False, ratios=(1.15, 1), alt=ALT)

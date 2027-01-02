@@ -7,7 +7,8 @@ import (
 	"testing"
 )
 
-// randomGraph returns a graph on n vertices where each pair is an edge with the chance p, in a random order.
+// randomGraph returns a graph on n vertices where each pair is an edge with
+// the chance p, in a random order.
 func randomGraph(n int, p float64, rng *rand.Rand) *Graph {
 	var e [][2]int
 	for u := 0; u < n; u++ {
@@ -21,7 +22,8 @@ func randomGraph(n int, p float64, rng *rand.Rand) *Graph {
 	return NewGraph(n, e)
 }
 
-// TestMatchingRatios checks prop:cntg-matching-ratios: each ratio lies in [1/2, 1], on 200 random graphs.
+// TestMatchingRatios checks prop:cntg-matching-ratios: each ratio lies in
+// [1/2, 1], on 200 random graphs.
 func TestMatchingRatios(t *testing.T) {
 	rng := rand.New(rand.NewPCG(1, 2))
 	half, one := big.NewRat(1, 2), big.NewRat(1, 1)
@@ -35,8 +37,9 @@ func TestMatchingRatios(t *testing.T) {
 	}
 }
 
-// TestColouringRatios checks prop:cntg-colouring-ratios: for q > Delta each ratio is at least (q - Delta)/(q - Delta + 1),
-// on random graphs, and the last ratio of K_{Delta+1} attains the bound.
+// TestColouringRatios checks prop:cntg-colouring-ratios: for q > Delta each
+// ratio is at least (q - Delta)/(q - Delta + 1), on random graphs, and the
+// last ratio of K_{Delta+1} attains the bound.
 func TestColouringRatios(t *testing.T) {
 	rng := rand.New(rand.NewPCG(3, 4))
 	for k := 0; k < 100; k++ {
@@ -61,8 +64,9 @@ func TestColouringRatios(t *testing.T) {
 	}
 }
 
-// TestSampleUniform draws 36000 exact samples of the matchings of C_6 and checks the chi-squared statistic against
-// the 99.9% point 40.79 of the law with 17 degrees of freedom.
+// TestSampleUniform draws 36000 exact samples of the matchings of C_6 and
+// checks the chi-squared statistic against the 99.9% point 40.79 of the law
+// with 17 degrees of freedom.
 func TestSampleUniform(t *testing.T) {
 	c := NewCounter(Cycle(6))
 	rng := rand.New(rand.NewPCG(5, 6))
@@ -75,8 +79,9 @@ func TestSampleUniform(t *testing.T) {
 	}
 }
 
-// TestExactCounterSampler checks the exercise on exact counters: with exact counts the walk of
-// alg:cntg-jvv-sampler reaches each matching with the chance 1/f, so the product p of the shares is 1/f.
+// TestExactCounterSampler checks the exercise on exact counters: with exact
+// counts the walk of alg:cntg-jvv-sampler reaches each matching with the
+// chance 1/f, so the product p of the shares is 1/f.
 func TestExactCounterSampler(t *testing.T) {
 	c := NewCounter(Grid(3, 3))
 	f, _ := new(big.Float).SetInt(c.Count(c.All())).Float64()
@@ -89,8 +94,10 @@ func TestExactCounterSampler(t *testing.T) {
 	}
 }
 
-// TestVarianceBound checks with exact fractions that s = ceil(16 c l/eps^2) gives (1 + c/s)^l - 1 <= eps^2/8, as
-// in the proof of thm:cntg-product-estimator, for c in {1, 2}, l up to 40 and eps in {1, 1/2, 1/4, 1/10}.
+// TestVarianceBound checks with exact fractions that s = ceil(16 c l/eps^2)
+// gives (1 + c/s)^l - 1 <= eps^2/8, as in the proof of
+// thm:cntg-product-estimator, for c in {1, 2}, l up to 40 and eps in {1, 1/2,
+// 1/4, 1/10}.
 func TestVarianceBound(t *testing.T) {
 	for _, c := range []int64{1, 2} {
 		for l := 1; l <= 40; l++ {
@@ -110,8 +117,9 @@ func TestVarianceBound(t *testing.T) {
 	}
 }
 
-// TestKarpLubyUnbiased checks that the chance of a hit in one trial of thm:cntg-karp-luby is |U|/sum |S_j|, on a formula
-// with 8 variables, by 200000 trials.
+// TestKarpLubyUnbiased checks that the chance of a hit in one trial of
+// thm:cntg-karp-luby is |U|/sum |S_j|, on a formula with 8 variables, by
+// 200000 trials.
 func TestKarpLubyUnbiased(t *testing.T) {
 	rng := rand.New(rand.NewPCG(9, 10))
 	f := RandomDNF(8, 6, 3, rng)

@@ -67,7 +67,8 @@ Write $a_n = |\mathcal{M}(P_n)|$. Then $a_1 = 1$ and $a_2 = 2$. For $n \ge 3$, a
 1. The counts are $|\mathcal{M}(G_0)| = 1$, $|\mathcal{M}(G_1)| = 2$, $|\mathcal{M}(G_2)| = 3$ and $|\mathcal{M}(G_3)| = 5$. So the ratios are $\frac12$, $\frac23$ and $\frac35$.
 2. With exact samples, $sX_i$ has the binomial law with the parameters $s$ and $\rho_i$, so $\operatorname{Var} X_i/\rho_i^2 = (1 - \rho_i)/(s\rho_i)$. For $s = 10$ this is $\frac{1}{10}$, $\frac{1}{20}$ and $\frac{1}{15}$. By the identity of @thm:cntg-product-estimator,
 $$
-\frac{\operatorname{Var} Y}{(\mathbb{E} Y)^2} = \frac{11}{10} \cdot \frac{21}{20} \cdot \frac{16}{15} - 1
+\frac{\operatorname{Var} Y}{(\mathbb{E} Y)^2}
+    = \frac{11}{10} \cdot \frac{21}{20} \cdot \frac{16}{15} - 1
     = \frac{154}{125} - 1 = \frac{29}{125} = 0.232 .
 $$
 The bound with $c = 1$ is $(1 + \frac{1}{10})^3 - 1 = \frac{331}{1000} = 0.331$.
@@ -80,7 +81,8 @@ We may assume $f(x) > 0$, since the logarithm must exist. On the event $|L - \ln
 ::: solution exr:cntg-two-clauses
 Write an assignment as $x_1 x_2 x_3$. Then $S_1 = \{110, 111\}$ and $S_2 = \{011, 111\}$, so $W = 4$. The union is $\{110, 111, 011\}$, with $3$ solutions, and $p = \frac34$. For $\varepsilon = \frac12$ and $m = 2$ the theorem takes $N = \lceil 4 \cdot 2 \cdot 4 \rceil = 32$. By the proof of @thm:cntg-karp-luby,
 $$
-\frac{\operatorname{Var} Z}{|S|^2} = \frac{1 - p}{Np} = \frac{1/4}{32 \cdot 3/4} = \frac{1}{96} ,
+\frac{\operatorname{Var} Z}{|S|^2} = \frac{1 - p}{Np}
+    = \frac{1/4}{32 \cdot 3/4} = \frac{1}{96} ,
 $$
 well below the bound $m/N = \frac{1}{16}$.
 :::
@@ -89,7 +91,9 @@ well below the bound $m/N = \frac{1}{16}$.
 
 1. For $0 \le t \le 1$ and $r \ge 2$ we have $t^r \le t^2$. So
 $$
-e^t = 1 + t + \sum_{r \ge 2} \frac{t^r}{r!} \le 1 + t + t^2 \sum_{r \ge 2} \frac{1}{r!} = 1 + t + (e - 2) t^2 .
+e^t = 1 + t + \sum_{r \ge 2} \frac{t^r}{r!}
+    \le 1 + t + t^2 \sum_{r \ge 2} \frac{1}{r!}
+    = 1 + t + (e - 2) t^2 .
 $$
 2. By the identity of @thm:cntg-product-estimator, $\operatorname{Var} Y/(\mathbb{E} Y)^2 = (1 + c/s)^\ell - 1$. Bernoulli's inequality gives $(1 + c/s)^\ell \ge 1 + c\ell/s = 1 + \varepsilon^2/16$.
 :::
@@ -113,12 +117,14 @@ $$
 
 1. A child with $f(y_i) = 0$ has the probability $0$, so the walk never reaches a leaf without a solution. Let $\omega \in \Omega(x)$, and let $x = y_0, \dots, y_t$ be the path to the leaf that gives $\omega$. The walk follows it with the probability
 $$
-\frac{f(y_1)}{f(y_0)} \cdots \frac{f(y_t)}{f(y_{t-1})} = \frac{f(y_t)}{f(x)} = \frac{1}{f(x)} .
+\frac{f(y_1)}{f(y_0)} \cdots \frac{f(y_t)}{f(y_{t-1})}
+    = \frac{f(y_t)}{f(x)} = \frac{1}{f(x)} .
 $$
 Different solutions have different leaves, so each solution has the probability $1/f(x)$.
 2. The root $P_3$ has the children $P_3 - 1$, the path $2, 3$ with the matchings $\emptyset$ and $\{23\}$, and $P_3 - 1 - 2$, the graph with the one vertex $3$, whose one matching gives $\{12\}$. The node $P_3 - 1$ has two children with one matching each. With the counts $2e^{-\eta}$ and $1$ at the root,
 $$
-\tilde p(\emptyset) = \tilde p(\{23\}) = \frac{e^{-\eta}}{2e^{-\eta} + 1} \approx 0.319168 , \qquad
+\tilde p(\emptyset) = \tilde p(\{23\})
+    = \frac{e^{-\eta}}{2e^{-\eta} + 1} \approx 0.319168 , \qquad
     \tilde p(\{12\}) = \frac{1}{2e^{-\eta} + 1} \approx 0.361664 .
 $$
 If every trial accepts, this is the law of the output, and its distance from uniform is $0.361664 - \frac13 \approx 0.02833$.
@@ -129,13 +135,13 @@ If every trial accepts, this is the law of the output, and its distance from uni
 
 1. Let $e = uv$ and let $W$ be the set of the other $\Delta - 1$ vertices. In $K_{\Delta + 1} - e$, colour $W$ first, with different colours, in $q(q - 1) \cdots (q - \Delta + 2)$ ways. Then $u$ and $v$ each take one of the $q - \Delta + 1$ other colours, in $(q - \Delta + 1)^2$ ways. In $K_{\Delta + 1}$ they must also differ, in $(q - \Delta + 1)(q - \Delta)$ ways. So the ratio is $(q - \Delta)/(q - \Delta + 1)$. For $\Delta = 1$ the set $W$ is empty, and the first factor is $1$.
 2. The sizes are $27$, $18$, $12$ and $6$, and the ratios are $\frac23$, $\frac23$ and $\frac12$. The last ratio is the bound for $\Delta = 2$ and $q = 3$, as part 1 says.
-3. For $q = \Delta$, the graph $K_{\Delta + 1}$ has no proper colouring with $\Delta$ colours, but $K_{\Delta + 1} - e$ has $\Delta! > 0$ of them: give $u$ and $v$ the same colour, and the $\Delta - 1$ other vertices the other colours. The ratio is $0$.
+3. For $q = \Delta$, the graph $K_{\Delta + 1}$ has no proper colouring with $\Delta$ colours, but $K_{\Delta + 1} - e$ has $\Delta! > 0$ of them: give $u$ and $v$ the same colour, and the $\Delta - 1$ other vertices the other colours. The ratio is $0$, so the bound $\frac12$ fails.
 :::
 
 ::: solution exr:cntg-grid
 
 1. The recursion gives $10012$ matchings.
-2. The theorem takes $s = 6144$. The program `TestNumbersGridEstimate` runs the estimator $20$ times with the generator `rand.NewPCG(2026, 70)`. All $20$ estimates lie within $25\%$ of $10012$. The smallest is $9440$, the median is $9894$ and the largest is $11169$. The theorem promises only that each estimate lies within $50\%$ with probability at least $\frac78$. The variance bound of @thm:cntg-product-estimator is not tight here. With the edges in the order of the function `Grid` of the package, $21$ of the $24$ ratios are at least $0.6$, and the exact relative variance of the product, about $0.0019$, is less than half of the bound $(1 + \frac{1}{6144})^{24} - 1 \approx 0.0039$.
+2. The theorem takes $s = 6144$. The program `TestNumbersGridEstimate` runs the estimator $20$ times with the generator `rand.NewPCG(2026, 70)`. All $20$ estimates lie within $25\%$ of $10012$. The smallest is $9440$, the median is $9894$ and the largest is $11169$. The theorem promises only that each estimate lies within $50\%$ with probability at least $\frac78$. The variance bound of @thm:cntg-product-estimator is not tight here. Take the edges in the order of the function `Grid` of the package. Then $21$ of the $24$ ratios are at least $0.6$. The exact relative variance of the product, about $0.0019$, is less than half of the bound $(1 + \frac{1}{6144})^{24} - 1 \approx 0.0039$.
 :::
 
 ::: solution exr:cntg-boxes
@@ -143,7 +149,8 @@ Let $W = \mathrm{area}(R_1) + \dots + \mathrm{area}(R_n)$, and let $A$ be the ar
 
 The pair $(j, a)$ has the density $1/W$ on the disjoint union of the $R_j$. Call $(j, a)$ first if $j$ is the least index with $a \in R_j$. For each point $a$ of the union there is exactly one first pair, so the first pairs have the total area $A$, and a hit has the probability $p = A/W$. The number of rectangles that contain a point is at most $n$, and its integral over the union is $W$, so $W \le nA$ and $p \ge 1/n$. The number $H$ of hits has the binomial law with the parameters $N$ and $p$. So $\mathbb{E} Z = Wp = A$ and
 $$
-\frac{\operatorname{Var} Z}{A^2} = \frac{1 - p}{Np} \le \frac{n}{N} \le \frac{\varepsilon^2}{4} .
+\frac{\operatorname{Var} Z}{A^2} = \frac{1 - p}{Np}
+    \le \frac{n}{N} \le \frac{\varepsilon^2}{4} .
 $$
 Chebyshev's inequality (@thm:chebyshev-inequality) gives $\mathbb{P}(|Z - A| \ge \varepsilon A) \le \frac14$. A trial finds $j$ from the running sums of the areas in $O(\log n)$ time, draws two uniform coordinates, and tests at most $n - 1$ rectangles, so it takes $O(n)$ time.
 :::
@@ -166,7 +173,7 @@ Chebyshev's inequality (@thm:chebyshev-inequality) gives $\mathbb{P}(|Z - A| \ge
 
 1. If the formula has no solution, the interval is $\{0\}$. If it has at least one, the estimate is at least $\frac12$.
 2. Let $\varphi$ have the variables $x_1, \dots, x_n$. The formula "$\varphi$ with $x_1 = 1$" is $\varphi \wedge x_1$, a formula in conjunctive normal form with one more clause. In the same way, after $x_1, \dots, x_{i-1}$ are fixed, the call for $x_i$ estimates the number of solutions of $\varphi$ with one more clause for each fixed variable and the clause $x_i$. Each call is the median of $2k + 1 \ge 8 \ln(4n)$ runs of the scheme with $\varepsilon = \frac12$, so by the median trick it is on the wrong side of $0$ with probability at most $\frac{1}{4n}$. By the union bound (@thm:union-bound), all $n$ calls are right with probability at least $\frac34$.
-3. The algorithm says "satisfiable" only after it has checked the final assignment against $\varphi$. So on a formula without solutions it never says "satisfiable". Now let $\varphi$ have a solution, and suppose that all calls are right. We show by induction on $i$ that $\varphi$ has a solution that agrees with the first $i$ fixed values. If $\varphi$ has such a solution with $x_i = 1$, the call is positive and the algorithm puts $x_i = 1$. If not, the solution for $i - 1$ has $x_i = 0$, and the algorithm puts $x_i = 0$. After $n$ steps all variables are fixed, so the final assignment satisfies $\varphi$. Hence the answer is "satisfiable" with probability at least $\frac34$. The time is $n$ calls of polynomial time, so the satisfiability of these formulas is in RP. It is NP-complete, and RP is closed under reductions in polynomial time, so NP $\subseteq$ RP. Always RP $\subseteq$ NP, since the random bits that lead to "yes" are a certificate. So NP $=$ RP.
+3. The algorithm says "satisfiable" only after it has checked the final assignment against $\varphi$. So on a formula without solutions it never says "satisfiable". Now let $\varphi$ have a solution, and suppose that all calls are right. We show by induction on $i$ that $\varphi$ has a solution that agrees with the first $i$ fixed values. If $\varphi$ has such a solution with $x_i = 1$, the call is positive and the algorithm puts $x_i = 1$. If not, the solution for $i - 1$ has $x_i = 0$, and the algorithm puts $x_i = 0$. After $n$ steps all variables are fixed, so the final assignment satisfies $\varphi$. Hence the answer is "satisfiable" with probability at least $\frac34$. The time is $n$ calls of polynomial time.
 :::
 
 ::: solution exr:cntg-volume
@@ -175,7 +182,8 @@ Chebyshev's inequality (@thm:chebyshev-inequality) gives $\mathbb{P}(|Z - A| \ge
 2. Let $x \in K_i$. The point $x/\sqrt2 = \frac{1}{\sqrt2} x + (1 - \frac{1}{\sqrt2}) \cdot 0$ lies on the segment from $0$ to $x$, so it lies in $K$, as $K$ is convex and $0 \in K$. Also $|x/\sqrt2| \le 2^{i/2}/\sqrt2 = 2^{(i-1)/2}$. So $x/\sqrt2 \in K_{i-1}$, that is $x \in \sqrt2 \, K_{i-1}$. Scaling by $\sqrt2$ multiplies areas by $2$, so $\mathrm{area}(K_i) \le 2 \, \mathrm{area}(K_{i-1})$.
 3. The sets are nested, $K_0 \subseteq \dots \subseteq K_k$, so
 $$
-\mathrm{area}(K) = \pi \prod_{i=1}^{k} \frac{\mathrm{area}(K_i)}{\mathrm{area}(K_{i-1})} ,
+\mathrm{area}(K) = \pi \prod_{i=1}^{k}
+    \frac{\mathrm{area}(K_i)}{\mathrm{area}(K_{i-1})} ,
 $$
 with each factor between $1$ and $2$ by part 2.
 4. In @lem:cntg-biased-ratios, take for $u$ the uniform law on $K_i$, that is the area divided by $\mathrm{area}(K_i)$, and $B = K_{i-1}$. The proof uses only $|\nu(B) - u(B)| \le \eta$ and $\rho \ge \frac12$, and both hold. In @thm:cntg-jvv-counting, with $A_i = K_i$ and $\ell = k$, the share $X_i$ of $s$ independent samples of $K_i$ that lie in $K_{i-1}$ is again a binomial share, and the telescoping product is $\mathrm{area}(K_0)/\mathrm{area}(K_k) = \pi/\mathrm{area}(K)$. Finiteness is used nowhere. So the second form gives $\pi/Y$ within the factor $1 \pm \varepsilon$ of $\mathrm{area}(K)$ with probability at least $\frac78$.

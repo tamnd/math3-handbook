@@ -26,7 +26,7 @@ $$ \mathbb{P}(Z - \mathbb{E}Z \ge c\sqrt{m}) \le e^{-2c^2 m/m} = e^{-2c^2} , $$
 và cùng cận đó cho $\mathbb{P}(Z - \mathbb{E}Z \le -c\sqrt{m})$. Cận hợp (@thm:union-bound) trên hai biến cố cho @eq:bins-empty-tail.
 :::
 
-Vì $1 - \frac{1}{n} \le e^{-1/n}$, trung bình nhiều nhất là $ne^{-m/n} = ne^{-\alpha}$. Khi $n$ lớn và hệ số tải $\alpha$ cố định, tỷ lệ các hộp rỗng tiến tới $e^{-\alpha}$. Với $\alpha = 1$, giới hạn này là $e^{-1} = 0.368$. Mô hình Poisson của @sec:bins-poisson cho ngay cùng con số này: một tải $\operatorname{Poisson}(\alpha)$ bằng $0$ với xác suất $e^{-\alpha}$.
+Vì $1 - \frac{1}{n} \le e^{-1/n}$, trung bình nhiều nhất là $ne^{-m/n} = ne^{-\alpha}$. Khi $n$ lớn và hệ số tải $\alpha$ cố định, tỉ lệ các hộp rỗng tiến tới $e^{-\alpha}$. Với $\alpha = 1$, giới hạn này là $e^{-1} = 0.368$. Mô hình Poisson của @sec:bins-poisson cho ngay cùng con số này: một tải $\operatorname{Poisson}(\alpha)$ bằng $0$ với xác suất $e^{-\alpha}$.
 
 ::: example ex:bins-empty-thousand (Các hộp rỗng trong một nghìn hộp)
 Cho $m = n = 1000$. Khi đó $\mathbb{E}Z = 1000 \cdot 0.999^{1000} = 367.695$, và lần chạy của @sec:bins-opening để lại $367$ hộp rỗng. Với $c = 2$ ta được $c\sqrt{m} = 63.2$. Vậy $|Z - 367.695| < 63.2$ sai với xác suất nhiều nhất là $2e^{-8} = 6.70925 \cdot 10^{-4}$. Cận này không chặt. Bất đẳng thức hiệu bị chặn chỉ dùng việc một viên bi làm $Z$ thay đổi nhiều nhất $1$, và nó không dùng nhận xét rằng phần lớn các lần chuyển làm $Z$ thay đổi $0$.
@@ -69,7 +69,7 @@ Trung bình $nH_n$ không phải là một thời điểm mà đến lúc đó m
 
 ::: check chk:bins-empty
 
-1. Bỏ $m = 2n$ viên bi vào $n$ hộp với $n$ lớn. Tỷ lệ các hộp vẫn rỗng vào khoảng bao nhiêu?
+1. Bỏ $m = 2n$ viên bi vào $n$ hộp với $n$ lớn. Tỉ lệ các hộp vẫn rỗng vào khoảng bao nhiêu?
 2. Trong chứng minh của @prop:bins-empty, vì sao việc chuyển một viên bi làm $Z$ thay đổi nhiều nhất $1$?
 3. Với $n = 100$ hộp, @prop:bins-coupon-tail cần bao nhiêu viên bi để mọi hộp đều có bi với xác suất ít nhất là $0.99$?
 :::

@@ -1,0 +1,9 @@
+title: "Mặt phẳng xạ ảnh hữu hạn, định lý Bruck-Ryser và mặt phẳng cấp 10"
+budget: 44
+concepts: [bruck-ryser-theorem, absolute-point, arc-in-projective-plane, oval-in-projective-plane, hyperoval, nucleus-of-oval, segre-theorem-ovals, singer-cycle, planar-difference-set, code-of-projective-plane]
+figures: [g25-fnpl-matrix, g25-fnpl-orders, g25-fnpl-nucleus, g25-fnpl-singer, g25-fnpl-code, g25-fnpl-timeline, g25-fnpl-small]
+sources: [bruck1949, segre1955, lam1989, bright2020, bright2020b, bright2020c, bright2021, moorhouse2007, alexeevmixon2025, mathlib2026]
+source: content/G25-incidence-geometry-and-buildings/05-finite-planes/chapter.yaml
+source_hash: "76abf8bd"
+translator: agent
+reviewed_by: ""

@@ -12,7 +12,7 @@ For the complete graph $K_n$ the count $a_n = |\mathcal{M}(K_n)|$ satisfies $a_0
 $$
 a_n = a_{n-1} + (n - 1) \, a_{n-2} \qquad (n \ge 2).
 $$
-Indeed, in a matching of $K_n$ the vertex $n$ is either single, and then the rest is a matching of $K_{n-1}$, or it is matched to one of the other $n - 1$ vertices, and then the rest is a matching of $K_{n-2}$. This gives $a_2 = 2$, $a_3 = 4$, $a_4 = 10$ and $a_{10} = 9496$. The program `TestNumbersGrid` runs the recursion in exact integers. It finds that $a_{100}$ has $83$ digits, so $a_{100} \approx 2.405 \cdot 10^{82}$. The $10 \times 10$ grid, with $100$ vertices and only $180$ edges, has
+Indeed, in a matching of $K_n$ the vertex $n$ is either single or matched. If it is single, the rest is a matching of $K_{n-1}$. If it is matched to one of the other $n - 1$ vertices, the rest is a matching of $K_{n-2}$. This gives $a_2 = 2$, $a_3 = 4$, $a_4 = 10$ and $a_{10} = 9496$. The program `TestNumbersGrid` runs the recursion in exact integers. It finds that $a_{100}$ has $83$ digits, so $a_{100} \approx 2.405 \cdot 10^{82}$. The $10 \times 10$ grid, with $100$ vertices and only $180$ edges, has
 $$
 2172138783673094193937750015 \approx 2.17 \cdot 10^{27}
 $$
@@ -22,7 +22,7 @@ For $K_n$ and for grids a recursion gives the exact count. For a general graph n
 
 So we aim lower. We want a number $Z$ with $(1 - \varepsilon)|\mathcal{M}(G)| \le Z \le (1 + \varepsilon)|\mathcal{M}(G)|$, with a high probability, in time polynomial in the size of $G$ and in $1/\varepsilon$. A relative error is the right goal: it says that $Z$ has about the right number of digits and that the first digits are right.
 
-Here is the idea of the whole chapter. Let $e$ be an edge of $G$, and let $G - e$ be $G$ without $e$. The matchings of $G$ that do not contain $e$ are exactly the matchings of $G - e$. If $M$ contains $e$, then $M \setminus \{e\}$ is a matching of $G - e$, and different $M$ give different $M \setminus \{e\}$. So at most half of the matchings of $G$ contain $e$, and
+Here is the idea of the whole chapter. Let $e$ be an edge of $G$, and let $G - e$ be $G$ without $e$. The matchings of $G$ that do not contain $e$ are exactly the matchings of $G - e$. At most half of the matchings of $G$ contain $e$ (@prop:cntg-matching-ratios proves this), so
 $$
 \frac12 \le \frac{|\mathcal{M}(G - e)|}{|\mathcal{M}(G)|} \le 1 .
 $$

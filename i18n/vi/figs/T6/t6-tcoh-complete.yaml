@@ -1,0 +1,3 @@
+# The labels of figs/T6/t6-tcoh-complete.py in Vietnamese.
+alt:
+  t6-tcoh-complete: "Hai hàng. Hàng trên là P_1, P_0, P_0 sao, P_1 sao, với các mũi tên hướng sang phải, ở các bậc 1, 0, -1, -2. Phía trên mũi tên ở giữa là Z, với mũi tên epsilon từ P_0 đến Z và mũi tên epsilon sao từ Z đến P_0 sao. Hàng dưới là Hom_G(P_1, M), M, M, P_1 tensor M, với các mũi tên hướng sang trái, và mũi tên giữa hai bản sao của M là ánh xạ chuẩn N_G."

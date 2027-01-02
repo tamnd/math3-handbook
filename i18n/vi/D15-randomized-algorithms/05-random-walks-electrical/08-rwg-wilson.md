@@ -90,7 +90,7 @@ $$ \mathbb{P}(uv \in T) = \sum_{i \ge 1}\mathbb{P}(N \ge i)\cdot\frac{1}{d(u)} =
 trong đó bước tại lần thăm thứ $i$ độc lập với $\{N \ge i\}$ theo tính Markov mạnh, và đẳng thức cuối cùng là @prop:rwg-green.
 :::
 
-Trên $K_n$, $R(u, v) = \frac{2}{n}$ theo @ex:rwg-complete-resistance. Do đối xứng và theo công thức Cayley (@thm:cayley-formula), mỗi cạnh nằm trong $(n - 1)n^{n-2}/\binom{n}{2} = 2n^{n-3}$ cây trong số $n^{n-2}$ cây, một tỷ lệ $\frac{2}{n}$. Khi lấy tổng trên các cạnh, hệ quả này cho định lý Foster, $\sum_{uv \in E}R(u, v) = n - 1$; @exr:rwg-foster chứng minh định lý này mà không dùng cây.
+Trên $K_n$, $R(u, v) = \frac{2}{n}$ theo @ex:rwg-complete-resistance. Do đối xứng và theo công thức Cayley (@thm:cayley-formula), mỗi cạnh nằm trong $(n - 1)n^{n-2}/\binom{n}{2} = 2n^{n-3}$ cây trong số $n^{n-2}$ cây, một tỉ lệ $\frac{2}{n}$. Khi lấy tổng trên các cạnh, hệ quả này cho định lý Foster, $\sum_{uv \in E}R(u, v) = n - 1$; @exr:rwg-foster chứng minh định lý này mà không dùng cây.
 
 ::: check chk:rwg-wilson
 

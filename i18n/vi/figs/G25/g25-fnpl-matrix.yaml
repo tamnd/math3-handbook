@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-fnpl-matrix.py in Vietnamese.
+alt:
+  g25-fnpl-matrix: "Một lưới vuông gồm 13 hàng và 13 cột. Các cột mang các số từ 0 đến 12 ở phía trên và các hàng mang các số từ 0 đến 12 ở bên trái. Trong hàng j, các ô ở các cột j, j + 1, j + 3 và j + 9 modulo 13 có màu đen, và các ô khác có màu trắng."

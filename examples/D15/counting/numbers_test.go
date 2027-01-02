@@ -9,8 +9,9 @@ import (
 	"testing"
 )
 
-// TestNumbersMatchingCounts checks the counts of Section 10.1 and of the exercises: the matchings of K_4 by size,
-// of K_{2,2}, K_{3,3}, C_4 and C_6, and the formula sum_k C(n,k)^2 k! for K_{n,n}.
+// TestNumbersMatchingCounts checks the counts of Section 10.1 and of the
+// exercises: the matchings of K_4 by size, of K_{2,2}, K_{3,3}, C_4 and C_6,
+// and the formula sum_k C(n,k)^2 k! for K_{n,n}.
 func TestNumbersMatchingCounts(t *testing.T) {
 	if got := fmt.Sprint(MatchingsBySize(Complete(4))); got != "[1 6 3]" {
 		t.Fatalf("K_4 by size: %s", got)
@@ -41,8 +42,9 @@ func TestNumbersMatchingCounts(t *testing.T) {
 	}
 }
 
-// TestNumbersFibonacci checks that the path with n vertices has F_{n+1} matchings for n = 2, ..., 30, with
-// F_1 = F_2 = 1, and that the ratios of the path with 8 vertices are those of Section 10.1.
+// TestNumbersFibonacci checks that the path with n vertices has F_{n+1}
+// matchings for n = 2, ..., 30, with F_1 = F_2 = 1, and that the ratios of
+// the path with 8 vertices are those of Section 10.1.
 func TestNumbersFibonacci(t *testing.T) {
 	a, b := int64(1), int64(1)
 	for n := 2; n <= 30; n++ {
@@ -56,8 +58,9 @@ func TestNumbersFibonacci(t *testing.T) {
 	}
 }
 
-// TestNumbersGrid checks the 10012 matchings of the 4 x 4 grid by both methods, and the number of matchings of the
-// 10 x 10 grid quoted in Section 10.1.
+// TestNumbersGrid checks the 10012 matchings of the 4 x 4 grid by both
+// methods, and the number of matchings of the 10 x 10 grid quoted in Section
+// 10.1.
 func TestNumbersGrid(t *testing.T) {
 	if a, b := CountMatchings(Grid(4, 4)).Int64(), GridMatchings(4, 4).Int64(); a != 10012 || b != 10012 {
 		t.Fatalf("4 x 4 grid: %d and %d", a, b)
@@ -72,7 +75,8 @@ func TestNumbersGrid(t *testing.T) {
 	if got := GridMatchings(10, 10).String(); got != "2172138783673094193937750015" {
 		t.Fatalf("10 x 10 grid: %s", got)
 	}
-	// The matchings of K_n satisfy a(n) = a(n-1) + (n-1) a(n-2), by the partner of the vertex n.
+	// The matchings of K_n satisfy a(n) = a(n-1) + (n-1) a(n-2), by the
+	// partner of the vertex n.
 	a, b := big.NewInt(1), big.NewInt(1)
 	for n := 2; n <= 100; n++ {
 		c := new(big.Int).Mul(big.NewInt(int64(n-1)), a)
@@ -88,8 +92,9 @@ func TestNumbersGrid(t *testing.T) {
 	}
 }
 
-// TestNumbersPathVariance checks the exact relative variance of the product estimator on P_8 with s = 448 and the
-// bound of thm:cntg-product-estimator, (1 + 1/s)^7 - 1, against eps^2/8 for eps = 1/2.
+// TestNumbersPathVariance checks the exact relative variance of the product
+// estimator on P_8 with s = 448 and the bound of thm:cntg-product-estimator,
+// (1 + 1/s)^7 - 1, against eps^2/8 for eps = 1/2.
 func TestNumbersPathVariance(t *testing.T) {
 	rho := MatchingRatios(Path(8))
 	v, _ := RelVar(rho, 448).Float64()
@@ -100,8 +105,9 @@ func TestNumbersPathVariance(t *testing.T) {
 	}
 }
 
-// TestNumbersPathSimulation runs the product estimator on P_8 with s = 448 exact samples for each ratio, 10000
-// times with the generator rand.NewPCG(2026, 10), as in Section 10.3.
+// TestNumbersPathSimulation runs the product estimator on P_8 with s = 448
+// exact samples for each ratio, 10000 times with the generator
+// rand.NewPCG(2026, 10), as in Section 10.3.
 func TestNumbersPathSimulation(t *testing.T) {
 	rng := rand.New(rand.NewPCG(2026, 10))
 	runs := 10000
@@ -126,8 +132,9 @@ func TestNumbersPathSimulation(t *testing.T) {
 	}
 }
 
-// TestNumbersKarpLubyExample checks the formula of Section 10.5: the sizes 4, 4, 4, the count 9, the numbers of
-// trials and runs for eps = 1/4 and delta = 1/20, and five runs and a median with rand.NewPCG(2026, 50).
+// TestNumbersKarpLubyExample checks the formula of Section 10.5: the sizes 4,
+// 4, 4, the count 9, the numbers of trials and runs for eps = 1/4 and delta =
+// 1/20, and five runs and a median with rand.NewPCG(2026, 50).
 func TestNumbersKarpLubyExample(t *testing.T) {
 	f := DNF{N: 4, Clauses: []Clause{{Pos: 0b0011}, {Pos: 0b0100, Neg: 0b0010}, {Pos: 0b1100}}}
 	sz, tot := f.Sizes()
@@ -154,9 +161,10 @@ func TestNumbersKarpLubyExample(t *testing.T) {
 	}
 }
 
-// TestNumbersKarpLubyRandom compares the median estimator of thm:cntg-karp-luby, with eps = 1/4 and delta = 1/20, with
-// the exact count for 1000 random formulas with 4 to 12 variables and 1 to 8 clauses of 1 to 4 literals, drawn
-// with rand.NewPCG(2026, 51).
+// TestNumbersKarpLubyRandom compares the median estimator of
+// thm:cntg-karp-luby, with eps = 1/4 and delta = 1/20, with the exact count
+// for 1000 random formulas with 4 to 12 variables and 1 to 8 clauses of 1 to
+// 4 literals, drawn with rand.NewPCG(2026, 51).
 func TestNumbersKarpLubyRandom(t *testing.T) {
 	rng := rand.New(rand.NewPCG(2026, 51))
 	bad := 0
@@ -178,7 +186,8 @@ func TestNumbersKarpLubyRandom(t *testing.T) {
 	}
 }
 
-// matchingKey codes a matching of a graph with at most 8 vertices as a number.
+// matchingKey codes a matching of a graph with at most 8 vertices as a
+// number.
 func matchingKey(m Matching) uint64 {
 	var k uint64
 	for _, e := range m {
@@ -191,7 +200,8 @@ func matchingKey(m Matching) uint64 {
 	return k
 }
 
-// chiSquareUniform returns the chi-squared statistic of the counts against the uniform law on cells cells.
+// chiSquareUniform returns the chi-squared statistic of the counts against
+// the uniform law on cells cells.
 func chiSquareUniform(counts map[uint64]int, cells, total int) float64 {
 	e := float64(total) / float64(cells)
 	x := float64(cells-len(counts)) * e
@@ -201,10 +211,11 @@ func chiSquareUniform(counts map[uint64]int, cells, total int) float64 {
 	return x
 }
 
-// TestNumbersJVVSampler runs the sampler of Section 10.6 on the 18 matchings of C_6, with the depth bound d = 6,
-// eta = 1/(2d+2) = 1/14, a counter whose answers are within the factor e^eta of the truth, and at most R = 27
-// trials for each sample. It draws 18000 samples with rand.NewPCG(2026, 61) and compares the counts with the
-// uniform law.
+// TestNumbersJVVSampler runs the sampler of Section 10.6 on the 18 matchings
+// of C_6, with the depth bound d = 6, eta = 1/(2d+2) = 1/14, a counter whose
+// answers are within the factor e^eta of the truth, and at most R = 27 trials
+// for each sample. It draws 18000 samples with rand.NewPCG(2026, 61) and
+// compares the counts with the uniform law.
 func TestNumbersJVVSampler(t *testing.T) {
 	c := NewCounter(Cycle(6))
 	eta := 1.0 / 14
@@ -231,8 +242,9 @@ func TestNumbersJVVSampler(t *testing.T) {
 	}
 }
 
-// TestNumbersGridEstimate runs the product estimator on the 4 x 4 grid with eps = 1/4, so s = 16 * 24/eps^2 = 6144,
-// 20 times with rand.NewPCG(2026, 70), for the computing exercise.
+// TestNumbersGridEstimate runs the product estimator on the 4 x 4 grid with
+// eps = 1/2 and s = 64*24/eps^2 = 6144, as in exr:cntg-grid, 20 times with
+// rand.NewPCG(2026, 70).
 func TestNumbersGridEstimate(t *testing.T) {
 	rng := rand.New(rand.NewPCG(2026, 70))
 	var z []float64
@@ -254,9 +266,10 @@ func TestNumbersGridEstimate(t *testing.T) {
 	}
 }
 
-// TestNumbersColourings checks the colouring counts of Section 10.7 and runs the estimator of thm:cntg-colourings for the
-// 5-colourings of C_6 with eps = 1/2: tolerance 1/72, s = 27648, T = 110 steps of Glauber dynamics, 10 runs with
-// rand.NewPCG(2026, 80).
+// TestNumbersColourings checks the colouring counts of Section 10.7 and runs
+// the estimator of thm:cntg-colourings for the 5-colourings of C_6 with eps =
+// 1/2: tolerance 1/72, s = 27648, T = 110 steps of Glauber dynamics, 10 runs
+// with rand.NewPCG(2026, 80).
 func TestNumbersColourings(t *testing.T) {
 	got := fmt.Sprint(CountColourings(Cycle(5), 3), CountColourings(Cycle(6), 3), CountColourings(Path(5), 3),
 		CountColourings(Path(6), 3), CountColourings(Cycle(6), 5), ColouringRatios(Cycle(5), 3))
@@ -283,7 +296,8 @@ func TestNumbersColourings(t *testing.T) {
 	}
 }
 
-// countIndependent counts the independent sets of g by trying all subsets of the vertices.
+// countIndependent counts the independent sets of g by trying all subsets of
+// the vertices.
 func countIndependent(g *Graph) int {
 	n := 0
 	for s := 0; s < 1<<g.N; s++ {
@@ -301,7 +315,8 @@ func countIndependent(g *Graph) int {
 	return n
 }
 
-// TestNumbersExercises checks the values that the exercises, their solutions and the checks use.
+// TestNumbersExercises checks the values that the exercises, their solutions
+// and the checks use.
 func TestNumbersExercises(t *testing.T) {
 	// exr:cntg-p4-ratio.
 	rho := MatchingRatios(Path(4))
@@ -322,7 +337,8 @@ func TestNumbersExercises(t *testing.T) {
 	if got != "[2/3 2/3 1/2] 27 18 12" {
 		t.Fatalf("colourings: %s", got)
 	}
-	// exr:cntg-exact-sampler: P_3 with eta = 1/8, the count 2 e^{-eta} for the edge 23, and beta = 1/f.
+	// exr:cntg-exact-sampler: P_3 with eta = 1/8, the count 2 e^{-eta} for
+	// the edge 23, and beta = 1/f.
 	eta := 1.0 / 8
 	z := 2*math.Exp(-eta) + 1
 	small, large := math.Exp(-eta)/z, 1/z
