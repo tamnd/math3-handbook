@@ -49,7 +49,7 @@ Chương về các không gian Euclid chứng minh đẳng thức $\dim [0, 1]^m
 Khi không có tính compact, bất đẳng thức của @prop:covd-product có thể sai ngay cả khi tích chuẩn tắc. Engelking dẫn một ví dụ của Wage: một không gian chuẩn tắc $Z$ có bình phương chuẩn tắc, mà bất đẳng thức sai với $X = Y = Z$. Sau đó ông phát biểu định lý về tích sau đây, kèm một nhận xét rằng các chứng minh như vậy là khó [@engelking1978, Section 3.2]. Cho $X$ và $Y$ là các không gian chuẩn tắc, không đồng thời rỗng. Khi đó $\dim (X \times Y) \le \dim X + \dim Y$ khi một trong các điều sau đúng:
 
 1. $X \times Y$ chuẩn tắc và một trong hai nhân tử là compact;
-2. $X \times Y$ chuẩn tắc, một trong hai nhân tử mêtric hóa được và nhân tử kia là paracompact đếm được.
+2. $X \times Y$ chuẩn tắc, một trong hai nhân tử khả mêtric và nhân tử kia là paracompact đếm được.
 
 Engelking ghi công định lý này cho Filippov, và phần 2 cũng được Pasynkov công bố. Ta không chứng minh nó.
 
@@ -75,12 +75,12 @@ Cho $(X, d)$ là một không gian mêtric, $Y$ là một không gian và $\vare
 
 Một ε-ánh xạ có thể dán các điểm lại với nhau, nhưng chỉ dán các điểm gần nhau hơn $\varepsilon$. Một phép đồng phôi lên ảnh của nó là một ε-ánh xạ với mỗi $\varepsilon > 0$.
 
-::: example ex:covd-band (Một dải trên một đường chữ chi)
-Cho $g \colon [0, 4] \to \mathbb{R}$ là đường chữ chi $g(s) = \min_{k \in \mathbb{Z}} \lvert s - 2k \rvert$, cho $w > 0$, và cho $X = \{ (s, u) : 0 \le s \le 4, \ \lvert u - g(s) \rvert \le w \}$, một dải quanh đồ thị $\Gamma$ của $g$. Ánh xạ $f(s, u) = (s, g(s))$ đưa $X$ lên $\Gamma$ (@fig:covd-epsilon-map), và các thớ của nó là các đoạn thẳng đứng có độ dài $2 w$. Vậy $f$ là một ε-ánh xạ với mỗi $\varepsilon > 2 w$. Đồ thị $\Gamma$ đồng phôi với $[0, 4]$, một đa diện có chiều $1$. Như vậy, một dải mỏng có các ε-ánh xạ vào một đa diện có chiều $1$ với mỗi $\varepsilon > 2 w$. Dải không có các ánh xạ như vậy với mọi $\varepsilon > 0$. Dải có chiều $2$, như chương về các không gian Euclid chứng minh, nên theo @thm:covd-epsilon-maps, có một $\varepsilon > 0$ mà không có ánh xạ như vậy.
+::: example ex:covd-band (Một dải trên một đường răng cưa)
+Cho $g \colon [0, 4] \to \mathbb{R}$ là đường răng cưa $g(s) = \min_{k \in \mathbb{Z}} \lvert s - 2k \rvert$, cho $w > 0$, và cho $X = \{ (s, u) : 0 \le s \le 4, \ \lvert u - g(s) \rvert \le w \}$, một dải quanh đồ thị $\Gamma$ của $g$. Ánh xạ $f(s, u) = (s, g(s))$ đưa $X$ lên $\Gamma$ (@fig:covd-epsilon-map), và các thớ của nó là các đoạn thẳng đứng có độ dài $2 w$. Vậy $f$ là một ε-ánh xạ với mỗi $\varepsilon > 2 w$. Đồ thị $\Gamma$ đồng phôi với $[0, 4]$, một đa diện có chiều $1$. Như vậy, một dải mỏng có các ε-ánh xạ vào một đa diện có chiều $1$ với mỗi $\varepsilon > 2 w$. Dải không có các ánh xạ như vậy với mọi $\varepsilon > 0$. Dải có chiều $2$, như chương về các không gian Euclid chứng minh, nên theo @thm:covd-epsilon-maps, có một $\varepsilon > 0$ mà không có ánh xạ như vậy.
 :::
 
 ::: figure fig:covd-epsilon-map {fig=g27-covd-epsilon-map width=0.9}
-(a) Một dải $X$ có độ rộng $2 w$ quanh một đồ thị chữ chi $\Gamma$. (b) Phép chiếu thẳng đứng $f \colon X \to \Gamma$. Mỗi thớ là một đoạn thẳng đứng có độ dài $2 w$, nên $f$ là một ε-ánh xạ với $\varepsilon > 2 w$.
+(a) Một dải $X$ có độ rộng $2 w$ quanh một đồ thị răng cưa $\Gamma$. (b) Phép chiếu thẳng đứng $f \colon X \to \Gamma$. Mỗi thớ là một đoạn thẳng đứng có độ dài $2 w$, nên $f$ là một ε-ánh xạ với $\varepsilon > 2 w$.
 :::
 
 ::: theorem thm:covd-epsilon-maps (Định lý về ε-ánh xạ) {lean="none: Mathlib has no covering dimension; the tie waits for Math3/G27/Ch04Covering.lean"}
@@ -98,7 +98,7 @@ Theo @lem:covd-polyhedron và @prop:covd-closed, $\dim Y \le n$. Vậy $(O_i)$ c
 :::
 
 ::: remark rem:covd-epsilon-where (Các giả thiết được dùng ở đâu)
-Mêtric cho các đường kính một ý nghĩa. Tính compact được dùng ba lần. Phủ con hữu hạn bởi các hình cầu làm cho thần kinh là một phức hữu hạn, và số Lebesgue biến các thớ nhỏ thành một phủ mịn hơn. Tính đóng của ánh xạ làm cho các tập $O_i$ mở. Với các không gian chuẩn tắc, Engelking chứng minh một dạng dùng các phủ thay cho $\varepsilon$ [@engelking1978, Theorem 3.2.11]. Dạng đó nói rằng $\dim X \le n$ khi và chỉ khi với mỗi phủ mở hữu hạn $\mathcal{U}$, có một ánh xạ $f$ vào một đa diện có chiều không quá $n$ với một tính chất: mỗi điểm của đa diện có một lân cận mà tạo ảnh của nó nằm trong một phần tử của $\mathcal{U}$.
+Mêtric cho các đường kính một ý nghĩa. Tính compact được dùng ba lần. Phủ con hữu hạn bởi các hình cầu làm cho thần kinh là một phức hữu hạn, và số Lebesgue biến các thớ nhỏ thành một phủ mịn hơn. Tính đóng của ánh xạ làm cho các tập $O_i$ mở. Với các không gian chuẩn tắc, Engelking chứng minh một dạng dùng các phủ thay cho $\varepsilon$ [@engelking1978, Theorem 3.2.11]. Dạng đó nói rằng $\dim X \le n$ khi và chỉ khi với mỗi phủ mở hữu hạn $\mathcal{U}$, có một ánh xạ $f$ vào một đa diện có chiều không quá $n$ với một tính chất: mỗi điểm của đa diện có một lân cận mà nghịch ảnh của nó nằm trong một phần tử của $\mathcal{U}$.
 :::
 
 ::: check chk:covd-epsilon-maps

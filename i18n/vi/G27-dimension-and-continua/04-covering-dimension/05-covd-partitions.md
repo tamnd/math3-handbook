@@ -35,9 +35,9 @@ Cho $X$ là một không gian chuẩn tắc với $\dim X \le n$, cho $G \colon 
 :::
 
 ::: proof
-Ảnh $G(X)$ nằm trong một khối lập phương $[-M, M]^m$, và khối này compact. Vậy có hữu hạn hình cầu mở theo chuẩn sup $B(y_1, \delta/2), \dots, B(y_p, \delta/2)$ phủ khối lập phương, và các tạo ảnh của chúng qua $G$ tạo thành một phủ mở hữu hạn của $X$. Cho $(V_1, \dots, V_r)$ là một phủ mịn hơn mở hữu hạn có cấp không quá $n$, với mỗi $V_j$ khác rỗng, và cho $(t_1, \dots, t_r)$ là một phân hoạch đơn vị phụ thuộc phủ này (@thm:ury-partition). Chọn $x_j \in V_j$ và đặt
+Ảnh $G(X)$ nằm trong một khối lập phương $[-M, M]^m$, và khối này compact. Vậy có hữu hạn hình cầu mở theo chuẩn sup $B(y_1, \delta/2), \dots, B(y_p, \delta/2)$ phủ khối lập phương, và các nghịch ảnh của chúng qua $G$ tạo thành một phủ mở hữu hạn của $X$. Cho $(V_1, \dots, V_r)$ là một phủ mịn hơn mở hữu hạn có cấp không quá $n$, với mỗi $V_j$ khác rỗng, và cho $(t_1, \dots, t_r)$ là một phân hoạch đơn vị phụ thuộc phủ này (@thm:ury-partition). Chọn $x_j \in V_j$ và đặt
 $$ g(x) = \sum_{j=1}^r t_j(x) \, G(x_j) . $$
-Ánh xạ này liên tục. Nếu $t_j(x) > 0$ thì $x$ và $x_j$ nằm trong $V_j$, nên nằm trong cùng một tạo ảnh $G^{-1}(B(y_l, \delta/2))$, và $\lVert G(x_j) - G(x) \rVert_\infty < \delta$. Vì các $t_j(x)$ không âm và có tổng bằng $1$,
+Ánh xạ này liên tục. Nếu $t_j(x) > 0$ thì $x$ và $x_j$ nằm trong $V_j$, nên nằm trong cùng một nghịch ảnh $G^{-1}(B(y_l, \delta/2))$, và $\lVert G(x_j) - G(x) \rVert_\infty < \delta$. Vì các $t_j(x)$ không âm và có tổng bằng $1$,
 $$ \lVert g(x) - G(x) \rVert_\infty \le \sum_j t_j(x) \lVert G(x_j) - G(x) \rVert_\infty < \delta . $$
 Cho $J(x) = \{ j : t_j(x) > 0 \}$. Tập này khác rỗng, và $x \in V_j$ với mỗi $j \in J(x)$, nên $\lvert J(x) \rvert \le n + 1$. Điểm $g(x)$ nằm trong bao afin $P_{J(x)}$ của các điểm $G(x_j)$ với $j \in J(x)$, và $\dim P_{J(x)} \le \lvert J(x) \rvert - 1 \le n$. Có hữu hạn tập $J(x)$.
 :::
@@ -111,7 +111,7 @@ Ngược lại, giả sử tính chất mở rộng đúng, và cho $(A_1, B_1),
 :::
 
 ::: figure fig:covd-spheres {fig=g27-covd-spheres width=0.9}
-(a) Một đĩa $X$ và một tập đóng $A$ gồm hai cung trên biên của nó. Ánh xạ $A \to S^0$ bằng $-1$ trên một cung và bằng $1$ trên cung kia không mở rộng được lên $X$, vì $X$ liên thông. (b) Mặt cầu $S^1$, vẽ thành biên của hình vuông $[-1, 1]^2$, và ánh xạ xuyên tâm $\rho_c$. Ánh xạ này đưa mỗi điểm $y \ne c$ theo tia từ $c$ qua $y$ tới biên.
+(a) Một đĩa $X$ và một tập đóng $A$ gồm hai cung trên biên của nó. Ánh xạ $A \to S^0$ bằng $-1$ trên một cung và bằng $1$ trên cung kia không mở rộng được lên $X$, vì $X$ liên thông. (b) Mặt cầu $S^1$, vẽ thành biên của hình vuông $[-1, 1]^2$, và phép chiếu xuyên tâm $\rho_c$. Ánh xạ này đưa mỗi điểm $y \ne c$ theo tia từ $c$ qua $y$ tới biên.
 :::
 
 ::: example ex:covd-s0 (Một ánh xạ vào S⁰ không mở rộng được)

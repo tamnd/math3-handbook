@@ -129,7 +129,7 @@ Với các viên gạch trong mặt phẳng: một điểm nằm bên trong mộ
 :::
 
 ::: solution exr:covd-epsilon-compacta
-Cho $(U_1, \dots, U_k)$ là một phủ mở hữu hạn của $X$, với một số Lebesgue $\lambda$ (@thm:cpt-lebesgue-number). Bổ đề áp dụng được, vì $X$ compact dãy (@thm:cpt-sequential-equivalence). Cho $f \colon X \to Y_\lambda$ là một λ-ánh xạ. Vì $X$ compact và $Y_\lambda$ Hausdorff, $f$ là một ánh xạ đóng (@thm:tcpt-homeomorphism). Vậy $Y = f(X)$ đóng trong $Y_\lambda$, và $\dim Y \le n$ theo @prop:covd-closed. Phần còn lại là nửa sau của chứng minh của @thm:covd-epsilon-maps, giữ nguyên từng chữ. Các tập $O_i = Y \setminus f(X \setminus U_i)$ mở, chúng phủ $Y$ vì mỗi thớ nằm trong một $U_i$ nào đó, và $f^{-1}(O_i) \subseteq U_i$. Các tạo ảnh của một phủ mịn hơn mở hữu hạn của $(O_i)$ có cấp không quá $n$ tạo thành một phủ mịn hơn mở hữu hạn của $(U_i)$ có cấp không quá $n$. Vậy $\dim X \le n$.
+Cho $(U_1, \dots, U_k)$ là một phủ mở hữu hạn của $X$, với một số Lebesgue $\lambda$ (@thm:cpt-lebesgue-number). Bổ đề áp dụng được, vì $X$ compact dãy (@thm:cpt-sequential-equivalence). Cho $f \colon X \to Y_\lambda$ là một λ-ánh xạ. Vì $X$ compact và $Y_\lambda$ Hausdorff, $f$ là một ánh xạ đóng (@thm:tcpt-homeomorphism). Vậy $Y = f(X)$ đóng trong $Y_\lambda$, và $\dim Y \le n$ theo @prop:covd-closed. Phần còn lại là nửa sau của chứng minh của @thm:covd-epsilon-maps, giữ nguyên từng chữ. Các tập $O_i = Y \setminus f(X \setminus U_i)$ mở, chúng phủ $Y$ vì mỗi thớ nằm trong một $U_i$ nào đó, và $f^{-1}(O_i) \subseteq U_i$. Các nghịch ảnh của một phủ mịn hơn mở hữu hạn của $(O_i)$ có cấp không quá $n$ tạo thành một phủ mịn hơn mở hữu hạn của $(U_i)$ có cấp không quá $n$. Vậy $\dim X \le n$.
 :::
 
 ::: solution exr:covd-product-polyhedra

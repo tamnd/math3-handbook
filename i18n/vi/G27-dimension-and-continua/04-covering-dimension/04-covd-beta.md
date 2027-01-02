@@ -33,7 +33,7 @@ Vậy $(\overline{E_i})$ là một phủ mịn hơn đóng hữu hạn của $(W
 Phép co phủ đầu tiên trong nửa sau của chứng minh là cần thiết. Bao đóng của một tập $E_i \subseteq W_i \cap X$ có thể ra khỏi $W_i$; bao đóng của một tập con của $V_i$ thì không thể ra khỏi $\overline{V_i}$.
 
 ::: example ex:covd-beta-n (Các không gian βℕ và βℝ)
-Không gian rời rạc $\mathbb{N}$ có chiều $0$: mỗi phủ mở có phủ mịn hơn gồm các tập mở $\{ m \}$, với cấp $0$. Vậy $\dim \beta \mathbb{N} = 0$. Không gian này có $2^{\mathfrak{c}}$ điểm và không mêtric hóa được (Chương 3). Tương tự, $\dim \beta \mathbb{R} = \dim \mathbb{R} = 1$ theo @ex:covd-line.
+Không gian rời rạc $\mathbb{N}$ có chiều $0$: mỗi phủ mở có phủ mịn hơn gồm các tập mở $\{ m \}$, với cấp $0$. Vậy $\dim \beta \mathbb{N} = 0$. Không gian này có $2^{\mathfrak{c}}$ điểm và không khả mêtric (Chương 3). Tương tự, $\dim \beta \mathbb{R} = \dim \mathbb{R} = 1$ theo @ex:covd-line.
 :::
 
 Ngoài định nghĩa của $\dim X$ và phủ co đóng trong $X$, tính chuẩn tắc còn được dùng qua phần 4 của @thm:stch-c-star. Mệnh đề chỉ ra rằng một lý thuyết về $\dim$ cho các không gian chuẩn tắc đưa nhiều câu hỏi về các không gian Hausdorff compact.
