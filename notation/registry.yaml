@@ -1977,6 +1977,8 @@ symbols:
         meaning: 'the death rate of one individual'
       - scope: C23/04-sir-model
         meaning: 'the rate of births and of deaths'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number 30/\lambda in Ferrari''s factors of the quartic'
 
   # S22 Chapter 5
   - latex: 'z'
@@ -1996,6 +1998,8 @@ symbols:
         meaning: 'the generating vector of a rank-1 lattice rule'
       - scope: C23/04-sir-model
         meaning: 'the final size, the fraction infected in the end'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown of the resolvent cubic after the shift y = z - 5'
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -2171,6 +2175,8 @@ symbols:
         meaning: 'the product of the growth rate and the delay'
       - scope: C23/02-competing-species
         meaning: 'the effect of the next species in the May-Leonard system'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the real root of Fibonacci''s cubic x^3 + 2x^2 + 10x = 20'
 
   # S22 Chapter 11
 
@@ -2391,6 +2397,8 @@ symbols:
         concept: omega-involution
       - scope: C13/05-quasi-monte-carlo
         meaning: 'the kernel $2\pi^2 (x^2 - x + 1/6)$ of the worst-case error of a lattice rule'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of unity (-1 + i\sqrt 3)/2'
   # S15 Polynomials and Quadratic Equations
   - latex: 'a^{n}'
     meaning: the n-th power of a, the product of n factors each equal to a
@@ -2465,6 +2473,8 @@ symbols:
         meaning: 'a division ring, often the opposite ring of the kernel K'
       - scope: G25/03-projective-space-axioms
         meaning: 'a division ring, often the opposite ring of K'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number (q/2)^2 + (p/3)^3 under the square root in Cardano''s rule'
   - latex: "D'"
     meaning: the reduced discriminant b'^2 - ac of ax^2 + 2b'x + c
     concept: reduced-discriminant
@@ -5842,6 +5852,8 @@ symbols:
         concept: reduced-euler-characteristic
       - scope: C13/05-quasi-monte-carlo
         meaning: 'a random shift, uniform on $[0, 1)^d$'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the discriminant ((r_1 - r_2)(r_1 - r_3)(r_2 - r_3))^2 of a cubic'
   # N2 Multivariable Calculus, Chapter 13
   - latex: '\operatorname{curl} \mathbf{F}'
     meaning: the curl of a vector field F; in space the field (R_y - Q_z, P_z - R_x, Q_x - P_y), in the plane the function Q_x - P_y
@@ -8598,6 +8610,8 @@ symbols:
         meaning: 'the function with G(y) = y^p + p u(y) for a lift of Frobenius G'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of bits u of the field F_q, q = 2^u, of the AMS sketch'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of the binomium, with u^3 - v^3 = q and uv = p/3'
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -8859,6 +8873,8 @@ symbols:
         meaning: 'the number of components of a multigraph'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number, the constant term of an equation of al-Khwarizmi or Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the constant term of a cubic x^3 + ax^2 + bx + c = 0'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8916,6 +8932,8 @@ symbols:
         meaning: 'the affine bijection from \mathbb{R}^{n-1} onto the hyperplane parallel to H through a point p'
       - scope: D6/05-quasisymmetric-functions
         meaning: 'a labeling of a finite poset, a bijection to {1, ..., p}'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the angle with \cos\theta = (q/2)(3/p)^{3/2} in the trigonometric rule'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -9003,6 +9021,8 @@ symbols:
         meaning: 'the weight of f(M / e) in the rule of a Tutte-Grothendieck invariant'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number of roots, the coefficient of x in an equation of al-Khwarizmi or Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the coefficient of x in a cubic x^3 + ax^2 + bx + c = 0'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -9093,6 +9113,8 @@ symbols:
         meaning: 'the birth rate of one individual; in the delay section a root of the characteristic equation'
       - scope: C23/03-structured-populations
         meaning: 'the growth factor, the Perron root of a projection matrix'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number \sqrt{2y_0 + 6} in Ferrari''s factors of the quartic'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -9764,6 +9786,8 @@ symbols:
         meaning: 'the simple reflection for the index i, on h* and on h'
       - meaning: the ruin probability
         scope: P3/10-martingales
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'a root of the cubic t^3 + pt + q, for i = 1, 2, 3'
   - latex: '\hat{\boldsymbol{\beta}}_{(i)}'
     meaning: the least squares estimate from the data without observation i
     concept: cooks-distance
@@ -14295,6 +14319,8 @@ symbols:
         meaning: 'the coverage of a vaccine'
       - scope: C21/06-bayesian-games
         meaning: 'the common prior on the profiles of types of a Bayesian game'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number of things, the coefficient of x in x^3 + px = q or x^3 = px + q'
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -14719,6 +14745,8 @@ symbols:
         meaning: 'the dilution rate of a chemostat'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number, the constant term of x^3 + px = q or x^3 = px + q'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14876,6 +14904,8 @@ symbols:
         meaning: 'the vector of the death rates in the model of resources; in the predator model the largest rate of eating'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number \sqrt{b/3}, where bx - x^3 is largest for x > 0'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the number \sqrt{p/3}, with the roots 2m\cos((\theta - 2\pi k)/3)'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -16295,6 +16325,8 @@ symbols:
         meaning: 'the weight of f(M \ e) in the rule of a Tutte-Grothendieck invariant'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number of squares, the coefficient of x^2 in a kind of Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the coefficient of x^2 in a cubic x^3 + ax^2 + bx + c = 0'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -17368,6 +17400,8 @@ symbols:
       - scope: F12/01-sources-and-methods
         meaning: 'the conventional radiocarbon age of a sample, in years before 1950'
         concept: conventional-radiocarbon-age
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown of a real cubic t^3 + pt + q = 0, with p and q of any sign'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -17855,6 +17889,8 @@ symbols:
         meaning: 'the variance of $X$'
       - scope: G25/05-finite-planes
         meaning: 'the number n^2 + n + 1 of points of a plane of order n'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the cube root of the apotome, with x = u - v'
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -26034,6 +26070,9 @@ symbols:
   - latex: 'y_0'
     meaning: 'the value of a Tutte-Grothendieck invariant at a matroid with one loop'
     volume: D13
+    local:
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the positive real root of Ferrari''s resolvent cubic'
   # D13 Posets, Lattices and Matroids, Chapter 12
   - latex: 'a_H'
     meaning: 'the normal vector of a chosen equation a_H \cdot x = b_H of a hyperplane H of an arrangement'
@@ -26221,6 +26260,8 @@ symbols:
     local:
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the unknown, the root or thing of al-Khwarizmi and Khayyam'
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the unknown, the cosa of the Italian masters and the res of Cardano'
   # D13 Posets, Lattices and Matroids, Chapter 13
   - latex: 'f_H'
     meaning: 'the function f_H(x) = a_H \cdot x - b_H of the chosen equation of a hyperplane H'
@@ -26444,6 +26485,9 @@ symbols:
   - latex: 'y'
     meaning: 'the size of a second species at time t, a real number'
     volume: C23
+    local:
+      - scope: F12/07-fibonacci-and-the-cubic
+        meaning: 'the new unknown of a shift x = y - a/3, or of Ferrari''s resolvent cubic'
   - latex: '\mathbf{x}^*'
     meaning: 'an inner equilibrium of a Lotka-Volterra system, with all coordinates positive'
     volume: C23
