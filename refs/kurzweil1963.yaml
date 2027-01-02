@@ -1,0 +1,11 @@
+key: kurzweil1963
+type: article
+authors: [Jaroslav Kurzweil]
+title: On the inversion of Ljapunov's second theorem on stability of motion
+journal: "American Mathematical Society Translations: Series 2"
+volume: 24
+year: 1963
+pages: 19-77
+doi: 10.1090/trans2/024/04
+open: false
+note: English translation of a paper of 1956 in the Czechoslovak Mathematical Journal. Constructs Lyapunov functions for asymptotically stable equilibria of systems with a continuous right side. Not opened here; the content is as reported by Sontag (1998, Section 5.10).

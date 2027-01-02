@@ -133,7 +133,7 @@ For $X^2 = I$, let $u$ be a unit vector and $X = I - 2uu^*$. Then $X$ is Hermiti
 :::
 
 ::: solution exr:psdm-lean-schur
-Mathlib has `Matrix.PosSemidef.kronecker`, which says that the Kronecker product of two positive semidefinite matrices is positive semidefinite. It also has `Matrix.PosSemidef.submatrix`, which keeps positivity for the submatrix along any map of the indices. The map $i \mapsto (i, i)$ picks the entries $a_{ij}b_{ij}$, which are the entries of `A ⊙ B`.
+Mathlib has the whole statement as `Matrix.PosSemidef.hadamard`. The proof here does not use it. It starts from `Matrix.PosSemidef.kronecker`, which says that the Kronecker product of two positive semidefinite matrices is positive semidefinite. Mathlib also has `Matrix.PosSemidef.submatrix`, which keeps positivity for the submatrix along any map of the indices. The map $i \mapsto (i, i)$ picks the entries $a_{ij}b_{ij}$, which are the entries of `A ⊙ B`.
 
 ```lean
 import Mathlib.Analysis.Matrix.Order

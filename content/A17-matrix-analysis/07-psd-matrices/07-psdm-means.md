@@ -53,7 +53,7 @@ $$ C^{1/2} = \frac{2}{\sqrt{37}}\Bigl(C + \tfrac32 I\Bigr) = \frac{1}{\sqrt{37}}
 The last step multiplies by $A^{1/2} = \operatorname{diag}(1, 2)$ on both sides. The check of part 7: $\det(A \mathbin{\#} B) = (286 - 64)/37 = 6$, and $(\det A \det B)^{1/2} = (4 \cdot 9)^{1/2} = 6$.
 :::
 
-The geometric mean of positive semidefinite matrices can be defined by a limit. For $A, B \succeq 0$ and $\varepsilon > 0$ put $G_\varepsilon = (A + \varepsilon I) \mathbin{\#} (B + \varepsilon I)$. By part 4, $G_\varepsilon$ decreases as $\varepsilon$ decreases, and $G_\varepsilon \succ 0$. So for each $x$ the number $x^*G_\varepsilon x$ decreases and stays at least $0$, and it has a limit as $\varepsilon \to 0$. The identity $4y^*Gx = \sum_{k = 0}^{3} i^k(x + i^ky)^*G(x + i^ky)$ for Hermitian $G$ then gives a limit of each entry. We do not use this extension.
+The geometric mean of positive semidefinite matrices can be defined by a limit. For $A, B \succeq 0$ and $\varepsilon > 0$ put $G_\varepsilon = (A + \varepsilon I) \mathbin{\#} (B + \varepsilon I)$. By part 4, $G_\varepsilon$ decreases as $\varepsilon$ decreases, and $G_\varepsilon \succ 0$. So for each $x$ the number $x^*G_\varepsilon x$ decreases and stays at least $0$, and it has a limit as $\varepsilon \to 0$. The identity $4y^*Gx = \sum_{k = 0}^{3} i^k(x + i^ky)^*G(x + i^ky)$ for Hermitian $G$ then gives a limit of each entry. The limit is positive semidefinite, since the cone is closed. For $A, B \succ 0$ it is $A \mathbin{\#} B$, since the inverse and the square root are continuous on the positive definite matrices. We do not use this extension.
 
 ## The parallel sum
 

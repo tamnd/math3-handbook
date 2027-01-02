@@ -51,7 +51,7 @@ Equality holds for $B = I$.
 :::
 
 ::: proof
-Put $c = \lVert B \rVert$ and $d = \max_i a_{ii}$. If $c = 0$ or $d = 0$, then $B = 0$ or $A = 0$ by part 3 of @lem:psdm-basics, and both sides are $0$. Let $c, d > 0$. Then $B^*B \preceq c^2I$ by part 6 of @lem:psdm-basics, and part 1 of @thm:psdm-block gives
+Put $c = \lVert B \rVert$ and $d = \max_i a_{ii}$. If $c = 0$, then $B = 0$. If $d = 0$, then $A = 0$ by part 3 of @lem:psdm-basics. In both cases both sides are $0$. Let $c, d > 0$. Then $B^*B \preceq c^2I$ by part 6 of @lem:psdm-basics, and part 1 of @thm:psdm-block gives
 $$ \begin{pmatrix} cI & B \\ B^* & cI \end{pmatrix} \succeq 0 , \qquad \begin{pmatrix} A & A \\ A & A \end{pmatrix} = \begin{pmatrix} I \\ I \end{pmatrix} A \begin{pmatrix} I & I \end{pmatrix} \succeq 0 . $$
 Their Schur product is positive semidefinite by @thm:psdm-schur-product. Let $D$ be the diagonal part of $A$. Since $A$ is Hermitian, $A \circ B^* = (A \circ B)^*$, and the product is
 $$ \begin{pmatrix} cD & A \circ B \\ (A \circ B)^* & cD \end{pmatrix} \succeq 0 . $$
@@ -69,16 +69,19 @@ Let $f(t) = \sum_{k = 0}^\infty c_kt^k$ with all $c_k \ge 0$, and let the series
 :::
 
 ::: proof
-By part 3 of @lem:psdm-basics, $|a_{ij}| \le (a_{ii}a_{jj})^{1/2} \le \max_i a_{ii} < \rho$. So each series $\sum_k c_ka_{ij}^k$ converges absolutely. The partial sums $\sum_{k = 0}^N c_kA^{\circ k}$ are positive semidefinite by @prop:psdm-cone, and they tend to $[f(a_{ij})]$ entry by entry. The cone is closed.
+By part 3 of @lem:psdm-basics, $|a_{ij}| \le (a_{ii}a_{jj})^{1/2} \le \max_i a_{ii} < \rho$. So each series $\sum_k c_ka_{ij}^k$ converges absolutely, and $f(a_{ij})$ is its sum, also for a complex entry $a_{ij}$. The partial sums $\sum_{k = 0}^N c_kA^{\circ k}$ are positive semidefinite by @prop:psdm-cone, and they tend to $[f(a_{ij})]$ entry by entry. The cone is closed.
 :::
 
 For example $[e^{a_{ij}}] \succeq 0$ for every positive semidefinite $A$, and $[1/(1 - a_{ij})] \succeq 0$ when all $a_{ii} < 1$. I. J. Schoenberg proved a converse for real matrices. We state it in the form of [@beltonguillotkhareputinar2019, Theorem 2.12].
 
 ::: theorem thm:psdm-positive-functions (Schoenberg's theorem on positive functions) {lean="none: stated without proof"}
-Let $f : [-1, 1] \to \mathbb{R}$ be continuous. The matrix $[f(a_{ij})]$ is positive semidefinite for all $n \ge 1$ and all positive semidefinite $A \in M_n$ with real entries in $[-1, 1]$ if and only if $f(t) = \sum_{k = 0}^\infty c_kt^k$ on $[-1, 1]$ with all $c_k \ge 0$ and $\sum_k c_k < \infty$.
+Let $f : [-1, 1] \to \mathbb{R}$ be continuous. The following are equivalent.
+
+1. The matrix $[f(a_{ij})]$ is positive semidefinite for all $n \ge 1$ and all positive semidefinite $A \in M_n$ with real entries in $[-1, 1]$.
+2. $f(t) = \sum_{k = 0}^\infty c_kt^k$ on $[-1, 1]$ with all $c_k \ge 0$ and $\sum_k c_k < \infty$.
 :::
 
-We do not prove @thm:psdm-positive-functions, and no proof in this chapter uses it. The direction "if" is the proof of @prop:psdm-power-series, since the series converges absolutely on all of $[-1, 1]$. The source calls the other direction Schoenberg's theorem of 1942 and surveys its later forms.
+We do not prove @thm:psdm-positive-functions, and no proof in this chapter uses it. The step from (2) to (1) has the proof of @prop:psdm-power-series. Here the entries can also be $1$ or $-1$. This makes no difference, since $\sum_k c_k < \infty$ makes the series converge absolutely for all $|t| \le 1$. The source calls the other direction Schoenberg's theorem of 1942 and surveys its later forms.
 
 ::: check chk:psdm-schur-product
 1. Compute $A \circ A$ for $A = \begin{pmatrix} 2 & 1 \\ 1 & 1 \end{pmatrix}$, and check that it is positive definite.

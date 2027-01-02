@@ -22,7 +22,7 @@ For a set $S \subseteq \{1, \dots, n\}$ we write $A[S]$ for the principal submat
 
 Let $A \succeq 0$ with an orthonormal basis of eigenvectors $u_1, \dots, u_n$ and eigenvalues $\lambda_1, \dots, \lambda_n \ge 0$. For $r > 0$ we put
 $$ A^r = \sum_{i = 1}^n \lambda_i^r u_iu_i^* . $$ {#eq:psdm-power}
-On the eigenspace of an eigenvalue $\lambda$ of $A$ this matrix acts as $\lambda^r$ times the identity, so it does not depend on the choice of the eigenvectors. It is the matrix $f(A)$ of @sec:shor-trace-functions for $f(t) = t^r$ on $[0, \infty)$. We put $A^0 = I$, also when $A$ is singular. For $A \succ 0$ the formula defines $A^r$ for every real $r$, and $A^{-1}$ is the inverse of $A$. The usual rules hold: $A^rA^s = A^{r + s}$, $(A^r)^s = A^{rs}$, all powers of $A$ commute, $A^r \succeq 0$, and $(UAU^*)^r = UA^rU^*$ for a unitary $U$. Each rule holds for the numbers $\lambda_i$, and the matrices have the same eigenvectors $u_i$. In particular $A^{1/2}$ is positive semidefinite with square $A$, so it is the positive square root of @thm:spec-square-root. For $A \succ 0$ we have $A^{-1/2} = (A^{1/2})^{-1}$.
+On the eigenspace of an eigenvalue $\lambda$ of $A$ this matrix acts as $\lambda^r$ times the identity, so it does not depend on the choice of the eigenvectors. It is the matrix $f(A)$ of @sec:shor-trace-functions for $f(t) = t^r$ on $[0, \infty)$. We put $A^0 = I$, also when $A$ is singular. For $A \succ 0$ the formula defines $A^r$ for every real $r$, and $A^{-1}$ is the inverse of $A$. The usual rules hold for $r, s \ge 0$, and for all real $r, s$ when $A \succ 0$: $A^rA^s = A^{r + s}$, $(A^r)^s = A^{rs}$, all powers of $A$ commute, $A^r \succeq 0$, and $(UAU^*)^r = UA^rU^*$ for a unitary $U$. Each rule holds for the numbers $\lambda_i$, and the matrices have the same eigenvectors $u_i$. In particular $A^{1/2}$ is positive semidefinite with square $A$, so it is the positive square root of @thm:spec-square-root. For $A \succ 0$ we have $A^{-1/2} = (A^{1/2})^{-1}$.
 
 For $2 \times 2$ matrices the square root has a closed form.
 
@@ -42,7 +42,7 @@ The next lemma collects the facts on one positive semidefinite matrix that we us
 ::: lemma lem:psdm-basics (Basic facts) {lean="none: Mathlib has most parts for matrices over an ordered field, but not in this form"}
 Let $A \in H_n$.
 
-1. $A \succeq 0$ if and only if all eigenvalues of $A$ are at least $0$, and if and only if $A = X^*X$ for some $X \in M_{k, n}$ and some $k$. Also $A \succ 0$ if and only if all eigenvalues are positive, if and only if $A \succeq 0$ and $A$ is invertible, and if and only if $A = X^*X$ with $X \in M_{k, n}$ of rank $n$.
+1. $A \succeq 0$ if and only if all eigenvalues of $A$ are at least $0$. This holds if and only if $A = X^*X$ for some $X \in M_{k, n}$ and some $k$. Also $A \succ 0$ if and only if all eigenvalues are positive. This holds if and only if $A \succeq 0$ and $A$ is invertible, and if and only if $A = X^*X$ with $X \in M_{k, n}$ of rank $n$.
 2. If $A \succeq 0$ and $X \in M_{n, k}$, then $X^*AX \succeq 0$. If $A \succ 0$ and $X$ has rank $k$, then $X^*AX \succ 0$. In particular each principal submatrix $A[S]$ of a positive semidefinite (definite) matrix is positive semidefinite (definite).
 3. If $A \succeq 0$, then $|a_{ij}|^2 \le a_{ii}a_{jj}$ for all $i, j$. If also $a_{ii} = 0$, then the row $i$ and the column $i$ of $A$ are zero.
 4. If $A \succeq 0$ and $x^*Ax = 0$, then $Ax = 0$.
@@ -90,7 +90,7 @@ with real numbers $u$, $v$ and $w$. Its trace is $2u$ and its determinant is $u^
 The real symmetric matrix with the entries $u + v$, $w$, $w$ and $u - v$ is the point $(v, w, u)$. The positive semidefinite matrices form the round cone $u \ge \sqrt{v^2 + w^2}$. The point $B - A = \operatorname{diag}(1, 0)$ of the opening is $(\tfrac12, 0, \tfrac12)$, on the surface of the cone. The point $B^2 - A^2$ is $(\tfrac32, 1, \tfrac32)$, and it lies outside, since $\sqrt{13}/2 > 3/2$.
 :::
 
-In the picture, $A \preceq B$ says that $B$ lies in the copy $A + \mathcal{C}$ of the cone $\mathcal{C}$ with its tip moved to $A$. The copy with its tip at $A^2$ does not contain $B^2$.
+In the picture, $A \preceq B$ says that $B - A$ lies in the cone $\mathcal{C}$. In other words, $B$ lies in the copy $A + \mathcal{C}$ of the cone with its tip moved to $A$. The copy with its tip at $A^2$ does not contain $B^2$.
 
 ::: check chk:psdm-opening
 1. Square $A/\sqrt 2$ for the matrix $A$ of @eq:psdm-pair, and explain why the result proves $A^{1/2} = A/\sqrt 2$.

@@ -36,7 +36,7 @@ Take the factor $y_n - y_j$ out of the column $j$ for $j < n$, and the factor $1
 $$ \frac{1}{x_i + y_j} - \frac{1}{x_n + y_j} = \frac{x_n - x_i}{(x_i + y_j)(x_n + y_j)} . $$
 Take the factor $x_n - x_i$ out of the row $i$ for $i < n$, and the factor $1/(x_n + y_j)$ out of the column $j$ for $j < n$. The rows $1, \dots, n - 1$ now hold the Cauchy matrix $C'$ of $x_1, \dots, x_{n - 1}$ and $y_1, \dots, y_{n - 1}$, followed by $0$. The last row has all entries $1$. Expansion along the last column gives
 $$ \det C = \frac{\prod_{j < n} (y_n - y_j) \prod_{i < n} (x_n - x_i)}{\prod_{i \le n} (x_i + y_n) \prod_{j < n} (x_n + y_j)} \det C' . $$
-The induction hypothesis for $C'$ gives @eq:psdm-cauchy-det.
+The induction hypothesis for $C'$ gives @eq:psdm-cauchy-det. If two of the $x_i$ are equal, then $C$ has two equal rows, and both sides are $0$. The same holds for two equal $y_j$ and two columns.
 
 Part 2. The matrix is real and symmetric. Its leading principal submatrix of size $k$ is the Cauchy matrix of $x_1, \dots, x_k$ and the same numbers again. By part 1 its determinant is $\prod_{i < j \le k} (x_j - x_i)^2$ divided by a product of positive numbers, and this is positive. So the matrix is positive definite by the test of minors in @thm:positive-definite-tests. For $z = u + iv$ with real $u$ and $v$, a real symmetric $C$ gives $z^*Cz = u^{\mathsf T}Cu + v^{\mathsf T}Cv$. So the matrix is also positive definite as a complex matrix.
 :::
@@ -45,7 +45,7 @@ There is also a proof of positivity by integrals. For $x_i > 0$ we have $1/(x_i 
 $$ \sum_{i, j} \bar c_ic_j \frac{1}{x_i + x_j} = \int_0^1 \Bigl\lvert \sum_j c_jt^{x_j - 1/2} \Bigr\rvert^2 dt \ge 0 . $$
 
 ::: example ex:psdm-hilbert (The Hilbert matrix)
-Take $x_i = i - \tfrac12$. Then $1/(x_i + x_j) = 1/(i + j - 1)$, and the Cauchy matrix is the matrix $[1/(i + j - 1)]$ of D. Hilbert. It is positive definite by @prop:psdm-cauchy. For $n = 3$ the numbers $x_j - x_i$ with $i < j$ are $1$, $2$ and $1$. The nine numbers $x_i + x_j = i + j - 1$ have the product $1 \cdot 2 \cdot 3 \cdot 2 \cdot 3 \cdot 4 \cdot 3 \cdot 4 \cdot 5 = 8640$. So the determinant is $(1 \cdot 2 \cdot 1)^2/8640 = 1/2160$. The determinants shrink fast, and this makes linear systems with the Hilbert matrix hard to solve in floating point.
+Take $x_i = i - \tfrac12$. Then $1/(x_i + x_j) = 1/(i + j - 1)$, and the Cauchy matrix is the matrix $[1/(i + j - 1)]$ of D. Hilbert. It is positive definite by @prop:psdm-cauchy. For $n = 3$ the numbers $x_j - x_i$ with $i < j$ are $1$, $2$ and $1$. The nine numbers $x_i + x_j = i + j - 1$ have the product $1 \cdot 2 \cdot 3 \cdot 2 \cdot 3 \cdot 4 \cdot 3 \cdot 4 \cdot 5 = 8640$. So the determinant is $(1 \cdot 2 \cdot 1)^2/8640 = 1/2160$. As $n$ grows, the smallest eigenvalue of the Hilbert matrix tends to $0$ fast. So the condition number, the largest eigenvalue divided by the smallest, grows fast. This makes linear systems with the Hilbert matrix hard to solve in floating point.
 :::
 
 ## Conditionally negative definite matrices

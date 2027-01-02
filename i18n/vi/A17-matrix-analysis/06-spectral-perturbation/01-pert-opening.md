@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Gọi $N$ là ma trận cỡ $10 \times 10$ có các số một ngay trên đường chéo và các số 0 ở mọi chỗ khác. Cả mười trị riêng của $N$ đều bằng $0$, vì $N$ là ma trận tam giác trên có đường chéo bằng 0. Bây giờ hãy thay đổi một phần tử. Gọi $E = e_{10}e_1^{\mathsf T}$ là ma trận có số $1$ ở góc dưới bên trái và các số 0 ở mọi chỗ khác, và đặt
+Gọi $N$ là ma trận cỡ $10 \times 10$ có các số 1 ngay trên đường chéo và các số 0 ở mọi chỗ khác. Cả mười trị riêng của $N$ đều bằng $0$, vì $N$ là ma trận tam giác trên có đường chéo bằng 0. Bây giờ hãy thay đổi một phần tử. Gọi $E = e_{10}e_1^{\mathsf T}$ là ma trận có số $1$ ở góc dưới bên trái và các số 0 ở mọi chỗ khác, và đặt
 $$ M = N + \varepsilon E , \qquad \varepsilon = 10^{-10} . $$
 Thay đổi này có chuẩn $\lVert \varepsilon E \rVert = 10^{-10}$. Theo @prop:jor-perturbation, đa thức đặc trưng của $M$ là $x^{10} - \varepsilon$. Vậy các trị riêng của $M$ là mười nghiệm phức của $x^{10} = 10^{-10}$, và mỗi nghiệm có giá trị tuyệt đối $(10^{-10})^{1/10} = 10^{-1}$. Một thay đổi cỡ $10^{-10}$ đã làm mỗi trị riêng dịch chuyển một khoảng $0.1$, gấp một tỉ lần cỡ của thay đổi.
 
@@ -16,7 +16,7 @@ Mười trị riêng mới là $0.1\,\omega^k$ với $k = 0, \dots, 9$, trong đ
 Bên trái: trị riêng $0$ của $N$ (chấm đen, mười lần) và mười trị riêng của $N + 10^{-10}E$ (xanh dương) trên đường tròn bán kính $0.1$. Bên phải: mười trị riêng $2\cos(k\pi/11)$ của ma trận đối xứng $S = N + N^{\mathsf T}$ (đen) và các trị riêng của $S + F$ với $\lVert F \rVert = 10^{-10}$ (vòng xanh dương). Hai danh sách khác nhau ít hơn $10^{-10}$, nên mỗi chấm đen nằm ở giữa một vòng xanh dương.
 :::
 
-Một ma trận đối xứng hành xử theo một cách khác. Đặt $S = N + N^{\mathsf T}$, ma trận có các số một ngay trên và ngay dưới đường chéo. Các trị riêng của nó là $2\cos(k\pi/11)$ với $k = 1, \dots, 10$. Thay đổi $S$ bởi ma trận đối xứng $F = \varepsilon(e_1e_{10}^{\mathsf T} + e_{10}e_1^{\mathsf T})$. Ma trận $F$ đưa vectơ $e_1$ thành $\varepsilon e_{10}$ và $e_{10}$ thành $\varepsilon e_1$, và nó đưa các vectơ đơn vị khác về $0$. Vậy $\lVert F \rVert = \varepsilon$. Theo các bất đẳng thức Weyl (@cor:man-weyl),
+Một ma trận đối xứng hành xử theo một cách khác. Đặt $S = N + N^{\mathsf T}$, ma trận có các số 1 ngay trên và ngay dưới đường chéo. Các trị riêng của nó là $2\cos(k\pi/11)$ với $k = 1, \dots, 10$. Thay đổi $S$ bởi ma trận đối xứng $F = \varepsilon(e_1e_{10}^{\mathsf T} + e_{10}e_1^{\mathsf T})$. Ma trận $F$ đưa vectơ $e_1$ thành $\varepsilon e_{10}$ và $e_{10}$ thành $\varepsilon e_1$, và nó đưa các vectơ đơn vị khác về $0$. Vậy $\lVert F \rVert = \varepsilon$. Theo các bất đẳng thức Weyl (@cor:man-weyl),
 $$ |\lambda_k(S + F) - \lambda_k(S)| \le \lVert F \rVert = 10^{-10} \qquad (k = 1, \dots, 10) . $$
 Ở đây một thay đổi cỡ $10^{-10}$ không làm trị riêng nào dịch chuyển quá $10^{-10}$. Phần bên phải của @fig:pert-opening cho thấy hai danh sách.
 

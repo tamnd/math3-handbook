@@ -22,7 +22,9 @@ A positive map sends Hermitian matrices to Hermitian matrices. Indeed, a Hermiti
 1. For $V \in M_{n, m}$ the map $\Psi(X) = V^*XV$ is completely positive. For a block matrix, $[V^*X_{ij}V] = W^*[X_{ij}]W$ with the block diagonal matrix $W = I_k \otimes V = V \oplus \dots \oplus V$, and @lem:psdm-basics applies.
 2. The trace $\operatorname{tr} : M_n \to M_1$ is completely positive, since $\operatorname{tr} X = \sum_l e_l^*Xe_l$ is a sum of maps as in item 1.
 3. The compression $X \mapsto X[S]$ to a principal submatrix is the map of item 1, where $V$ has the columns $e_i$ with $i \in S$.
-4. The transpose $\Psi(X) = X^{\mathsf T}$ on $M_n$ is positive. For $A \succeq 0$ the matrix $A^{\mathsf T} = \bar A$ is Hermitian, and $x^*\bar Ax = \overline{\bar x^*A\bar x} \ge 0$. For $n \ge 2$ it is not $2$-positive, as @ex:psdm-transpose-choi below shows.
+4. The transpose $\Psi(X) = X^{\mathsf T}$ on $M_n$ is positive. For $A \succeq 0$ the matrix $A^{\mathsf T} = \bar A$ is Hermitian, and $x^*\bar Ax = \overline{\bar x^*A\bar x} \ge 0$. For $n \ge 2$ it is not $2$-positive. For $n = 2$ take the matrix $vv^{\mathsf T} \succeq 0$ with $v = (1, 0, 0, 1)$, and transpose each of its $2 \times 2$ blocks:
+$$ \begin{pmatrix} 1 & 0 & 0 & 1 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 1 & 0 & 0 & 1 \end{pmatrix} \longmapsto \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix} . $$
+The second matrix sends $(0, 1, -1, 0)$ to $(0, -1, 1, 0)$, so it has the eigenvalue $-1$. @ex:psdm-transpose-choi below treats all $n \ge 2$.
 :::
 
 ## Kadison's inequality
@@ -60,7 +62,7 @@ $$ C_\Psi = [\Psi(E_{ij})]_{i, j = 1}^n \in M_{nm} , $$ {#eq:psdm-choi}
 with $n \times n$ blocks of size $m \times m$.
 :::
 
-The Choi matrix determines $\Psi$, since the $E_{ij}$ are a basis of $M_n$. Conversely, each matrix in $M_{nm}$ is the Choi matrix of exactly one linear map. In the notation of the Kronecker product, $C_\Psi = \sum_{i, j} E_{ij} \otimes \Psi(E_{ij})$. Some books, among them [@watrous2018, Section 2.2], put the factors in the other order and write $\sum_{i, j} \Psi(E_{ij}) \otimes E_{ij}$. The entry of $X \otimes Y$ in the row $(i, k)$ and the column $(j, l)$ is $x_{ij}y_{kl}$, and this is the entry of $Y \otimes X$ in the row $(k, i)$ and the column $(l, j)$. So one permutation of the rows and the same permutation of the columns turn $X \otimes Y$ into $Y \otimes X$, for all $X \in M_n$ and $Y \in M_m$. So the two matrices are unitarily similar, and either one is positive semidefinite if and only if the other one is. We keep @eq:psdm-choi throughout.
+The Choi matrix determines $\Psi$, since the $E_{ij}$ are a basis of $M_n$. Conversely, each matrix in $M_{nm}$ is the Choi matrix of exactly one linear map. In the notation of the Kronecker product, $C_\Psi = \sum_{i, j} E_{ij} \otimes \Psi(E_{ij})$. Some books, among them [@watrous2018, Section 2.2], put the factors in the other order and write $\sum_{i, j} \Psi(E_{ij}) \otimes E_{ij}$. The entry of $X \otimes Y$ in the row $(i, k)$ and the column $(j, l)$ is $x_{ij}y_{kl}$. This is also the entry of $Y \otimes X$ in the row $(k, i)$ and the column $(l, j)$. So one permutation of the rows and the same permutation of the columns turn $X \otimes Y$ into $Y \otimes X$, for all $X \in M_n$ and $Y \in M_m$. So the two matrices are unitarily similar, and either one is positive semidefinite if and only if the other one is. We keep @eq:psdm-choi throughout.
 
 ::: theorem thm:psdm-choi (Choi's theorem) {lean="none: Mathlib has completely positive maps, but not this characterization by the Choi matrix"}
 For a linear map $\Psi : M_n \to M_m$ the following are equivalent.

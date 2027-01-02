@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Một thay đổi có chuẩn $\varepsilon$ có thể làm các trị riêng của một ma trận không chuẩn tắc dịch chuyển một khoảng $\varepsilon^{1/n}$. Ma trận $N$ cỡ $n \times n$ có các số một ở trên đường chéo và thay đổi $\varepsilon e_ne_1^{\mathsf T}$ cho độ dịch chuyển này. Với các ma trận Hermite, độ dịch chuyển nhiều nhất là $\varepsilon$.
+- Một thay đổi có chuẩn $\varepsilon$ có thể làm các trị riêng của một ma trận không chuẩn tắc dịch chuyển một khoảng $\varepsilon^{1/n}$. Ma trận $N$ cỡ $n \times n$ có các số 1 ngay trên đường chéo và thay đổi $\varepsilon e_ne_1^{\mathsf T}$ cho độ dịch chuyển này. Với các ma trận Hermite, độ dịch chuyển nhiều nhất là $\varepsilon$.
 - Khoảng cách ghép cặp $d(\alpha, \beta)$ là giá trị nhỏ nhất, trên mọi cách ghép cặp hai danh sách gồm $n$ số phức, của khoảng cách lớn nhất. Nó là một khoảng cách trên các danh sách không có thứ tự. Các nghiệm của một đa thức monic phụ thuộc liên tục vào các hệ số của nó theo khoảng cách này, nên các trị riêng của một ma trận phụ thuộc liên tục vào các phần tử của nó.
 - Bauer và Fike: nếu $A = XDX^{-1}$ với $D$ là ma trận đường chéo, thì mỗi trị riêng của $A + E$ cách một trị riêng của $A$ không quá $\kappa(X)\lVert E \rVert$. Với $A$ chuẩn tắc, cận là $\lVert E \rVert$.
 - Hoffman và Wielandt: với $A$ và $B$ chuẩn tắc, có một cách ghép cặp các trị riêng với $\sum_i |\alpha_i - \beta_{\pi(i)}|^2 \le \lVert A - B \rVert_F^2$. Chứng minh dùng một ma trận ngẫu nhiên kép và định lý Birkhoff.

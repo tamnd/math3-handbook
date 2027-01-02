@@ -64,7 +64,7 @@ Find all matrices $X \in M_2$ with $X^2 = \operatorname{diag}(1, 4)$. Which of t
 :::
 
 ::: exercise exr:psdm-lean-schur {level=2 lean=true}
-Prove in Lean, with Mathlib, that the Schur product of two positive semidefinite complex matrices is positive semidefinite. Follow @rem:psdm-schur-kronecker: the Kronecker product is positive semidefinite, and $A \circ B$ is its principal submatrix on the pairs $(i, i)$.
+Prove in Lean, with Mathlib, that the Schur product of two positive semidefinite complex matrices is positive semidefinite. Mathlib has this theorem as `Matrix.PosSemidef.hadamard`, so do not use that name. Follow @rem:psdm-schur-kronecker: the Kronecker product is positive semidefinite, and $A \circ B$ is its principal submatrix on the pairs $(i, i)$.
 :::
 
 ::: exercise exr:psdm-gcd {level=3}
@@ -100,7 +100,7 @@ For a real number $c$ let $\Psi_c : M_2 \to M_2$ be the map $\Psi_c(X) = (\opera
 ::: exercise exr:psdm-riccati {level=3}
 Let $A, B \in M_n$ be positive definite, and put $G = A \mathbin{\#} B$.
 
-1. Prove that $G$ is the only positive definite solution $X$ of the Riccati equation $XA^{-1}X = B$.
+1. Prove that $G$ is the only positive definite solution $X$ of $XA^{-1}X = B$. This is a Riccati equation, that is, a quadratic equation for an unknown matrix.
 2. Deduce that $(A \mathbin{\#} B)^{-1} = A^{-1} \mathbin{\#} B^{-1}$.
 3. Deduce part 2 of @thm:psdm-geometric-mean a second time from part 1.
 :::

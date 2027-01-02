@@ -12,7 +12,9 @@ Let $A$ be invertible. The matrix
 $$ S = C - B^*A^{-1}B $$ {#eq:psdm-schur-complement}
 is called the Schur complement of $A$ in $M$. Put
 $$ L = \begin{pmatrix} I & A^{-1}B \\ 0 & I \end{pmatrix} , \qquad \text{then} \qquad M = L^* \begin{pmatrix} A & 0 \\ 0 & S \end{pmatrix} L . $$ {#eq:psdm-factor}
-To check this, multiply: $L^*$ has the blocks $I$, $0$, $B^*A^{-1}$ and $I$, and
+To check this, multiply in two steps. Since $A \cdot A^{-1}B = B$, the first product is
+$$ \begin{pmatrix} A & 0 \\ 0 & S \end{pmatrix} L = \begin{pmatrix} A & B \\ 0 & S \end{pmatrix} . $$
+The matrix $L^*$ has the blocks $I$, $0$, $B^*A^{-1}$ and $I$, and
 $$ L^* \begin{pmatrix} A & B \\ 0 & S \end{pmatrix} = \begin{pmatrix} A & B \\ B^* & B^*A^{-1}B + S \end{pmatrix} = M . $$
 The matrix $L$ is invertible with determinant $1$. So @lem:inv-block-det gives $\det M = \det A \det S$. By Sylvester's law of inertia (@thm:form-hermitian-inertia), $M$ has as many positive eigenvalues as $A$ and $S$ together, and the same holds for the negative eigenvalues. The factorization also completes a square. For $x \in \mathbb{C}^p$ and $y \in \mathbb{C}^q$,
 $$ \begin{pmatrix} x \\ y \end{pmatrix}^* M \begin{pmatrix} x \\ y \end{pmatrix} = (x + A^{-1}By)^*A(x + A^{-1}By) + y^*Sy . $$ {#eq:psdm-complete-square}

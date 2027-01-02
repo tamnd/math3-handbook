@@ -55,7 +55,7 @@ Cho $n \ge 1$, và cho $p_k(z) = z^n + a^{(k)}_{n-1}z^{n-1} + \dots + a^{(k)}_0$
 :::
 
 ::: proof
-Giả sử khẳng định sai. Khi đó có một $\varepsilon > 0$ và vô hạn $k$ với $d(\alpha^{(k)}, \alpha) \ge \varepsilon$. Ta chỉ giữ lại các $k$ này, và ta được một dãy con của các $p_k$. Ta tìm một dãy con nữa mà dọc theo nó $d(\alpha^{(k)}, \alpha) \to 0$, và đây là một mâu thuẫn.
+Giả sử khẳng định sai. Khi đó có một $\varepsilon > 0$ và vô số chỉ số $k$ với $d(\alpha^{(k)}, \alpha) \ge \varepsilon$. Ta chỉ giữ lại các $k$ này, và ta được một dãy con của các $p_k$. Ta tìm một dãy con nữa mà dọc theo nó $d(\alpha^{(k)}, \alpha) \to 0$, và đây là một mâu thuẫn.
 
 Các dãy hội tụ thì bị chặn. Vậy có một số $R_0$ với $\max(1, \sum_j |a^{(k)}_j|) \le R_0$ với mọi $k$. Theo cận trước định lý, mọi nghiệm của mọi $p_k$ thỏa mãn $|z| \le R_0$. Viết $\alpha^{(k)} = (z^{(k)}_1, \dots, z^{(k)}_n)$ theo một thứ tự bất kỳ. Các phần thực và các phần ảo của các số $z^{(k)}_i$ cho $2n$ dãy số thực bị chặn. Theo định lý Bolzano-Weierstrass (@thm:bolzano-weierstrass), dãy thứ nhất trong số đó có một dãy con hội tụ. Dọc theo dãy con này, dãy thứ hai có một dãy con hội tụ, và cứ thế. Sau $2n$ bước ta có một dãy con $k_1 < k_2 < \cdots$ sao cho $z^{(k_m)}_i \to w_i$ khi $m \to \infty$, với mỗi $i$.
 

@@ -27,6 +27,8 @@ Part 2. We use induction on $n$. For $n = 1$ there is nothing to prove. For $n \
 
 Hadamard's inequality is also @lem:pert-hadamard of Chapter 6. A matrix $X$ with the columns $x_1, \dots, x_n$ gives the positive semidefinite matrix $M = X^*X$ with $\det M = |\det X|^2$ and $m_{jj} = \lvert x_j \rvert^2$. So part 2 of @thm:psdm-fischer is the square of the inequality $|\det X| \le \lvert x_1 \rvert \cdots \lvert x_n \rvert$. The proof here also gives the case of equality.
 
+The condition $M \succ 0$ is needed for the cases of equality. The $3 \times 3$ matrix $M$ with all entries $1$ is positive semidefinite. With $p = 2$ it has $\det M = 0 = \det A \det C$, and $B \neq 0$.
+
 For the matrix of @ex:psdm-elimination, Fischer's inequality with $A = (4)$ reads $16 \le 4 \cdot 14 = 56$, and Hadamard's inequality reads $16 \le 4 \cdot 5 \cdot 3 = 60$.
 
 ## Oppenheim's inequality
