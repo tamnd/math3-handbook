@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-qsym-pieces.py in Vietnamese.
+alt:
+  d6-qsym-pieces: "Hai nhóm đặt cạnh nhau. Mỗi nhóm có một bảng Young chuẩn có hình dạng (2, 1) ở trên, vẽ với các ô lớn hơn, và bốn bảng Young nửa chuẩn nhỏ hơn ở dưới, với một mũi tên từ mỗi bảng Young nhỏ đi lên bảng Young chuẩn. Nhóm bên trái: bảng Young chuẩn 1 2 trên 3, với tập điểm giảm {2}, nằm trên các bảng Young 1 1 trên 2, 1 1 trên 3, 1 2 trên 3 và 2 2 trên 3, và nhãn F_{3,{2}} ở dưới cùng. Nhóm bên phải: bảng Young chuẩn 1 3 trên 2, với tập điểm giảm {1}, nằm trên các bảng Young 1 2 trên 2, 1 3 trên 2, 1 3 trên 3 và 2 3 trên 3, và nhãn F_{3,{1}} ở dưới cùng."

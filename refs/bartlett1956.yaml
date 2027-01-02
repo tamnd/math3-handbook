@@ -1,0 +1,13 @@
+key: bartlett1956
+type: inproceedings
+authors: [M. S. Bartlett]
+title: "Deterministic and stochastic models for recurrent epidemics"
+booktitle: Proceedings of the Third Berkeley Symposium on Mathematical Statistics and Probability, Volume 4
+publisher: University of California Press
+address: Berkeley
+year: 1956
+pages: 81-109
+doi: 10.1525/9780520350717-007
+url: https://digitalassets.lib.berkeley.edu/math/ucb/text/math_s3_v4_article-07.pdf
+open: true
+note: Compares deterministic and stochastic models of measles that recurs in a town with births. Section 7 shows that the infection dies out by chance in small towns, and estimates the critical size of a town that keeps measles.

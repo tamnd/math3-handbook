@@ -1,0 +1,4 @@
+# Labels and alt text of figs/C23/c23-epst-histogram.py in Vietnamese.
+'$\text{runs}$': '$\text{lần chạy}$'
+alt:
+  c23-epst-histogram: "Một biểu đồ cột của 10 000 quy mô cuối cùng, từ 0 đến 1000 theo chiều ngang. Một cột cao ở bên trái, gần 0, chứa 5 076 lần chạy. Không có gì nằm giữa 60 và 640. Một nhóm cột thứ hai tạo thành một đỉnh giữa 640 và 900, cao nhất gần 800, với 1 281 lần chạy trong cột cao nhất. Một đường nét đứt đánh dấu 797, quy mô cuối cùng của phương trình vi phân."

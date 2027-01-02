@@ -9392,3 +9392,84 @@
     en: [hook-content formulas, hook content formula]
   home: D6/04-schur-functions/08-schf-hook-content
   prerequisites: [schur-function, hook-length, q-integer, principal-specialization]
+- id: quasisymmetric-function
+  term:
+    en: quasisymmetric function
+    vi: hàm tựa đối xứng
+  forms:
+    en: [quasisymmetric functions, quasi-symmetric function]
+    vi: [các hàm tựa đối xứng]
+  home: D6/05-quasisymmetric-functions/02-qsym-ring
+  prerequisites: [composition-of-integer, ring-of-symmetric-functions]
+- id: monomial-quasisymmetric-function
+  term:
+    en: monomial quasisymmetric function
+    vi: hàm tựa đối xứng đơn thức
+  forms:
+    en: [monomial quasisymmetric functions]
+    vi: [các hàm tựa đối xứng đơn thức]
+  home: D6/05-quasisymmetric-functions/02-qsym-ring
+  prerequisites: [quasisymmetric-function]
+- id: fundamental-quasisymmetric-function
+  term:
+    en: fundamental quasisymmetric function
+    vi: hàm tựa đối xứng cơ bản
+  forms:
+    en: [fundamental quasisymmetric functions]
+    vi: [các hàm tựa đối xứng cơ bản]
+  home: D6/05-quasisymmetric-functions/02-qsym-ring
+  prerequisites: [quasisymmetric-function, monomial-quasisymmetric-function]
+- id: p-partition
+  term:
+    en: P-partition
+    vi: P-phân hoạch
+  forms:
+    en: [P-partitions]
+    vi: [các P-phân hoạch]
+  home: D6/05-quasisymmetric-functions/03-qsym-p-partitions
+  prerequisites: [partial-order, fundamental-quasisymmetric-function, descent-of-permutation]
+- id: shuffle-product
+  term:
+    en: shuffle product
+    vi: tích trộn
+  forms:
+    en: [shuffle, shuffles, shuffle products]
+    vi: [cách trộn, các cách trộn, các tích trộn]
+  home: D6/05-quasisymmetric-functions/04-qsym-shuffle
+  prerequisites: [fundamental-quasisymmetric-function, descent-of-permutation]
+- id: descent-of-standard-tableau
+  term:
+    en: descent of a standard tableau
+    vi: điểm giảm của bảng Young chuẩn
+  forms:
+    en: [descents of a standard tableau, descent set of a standard tableau]
+    vi: [các điểm giảm của bảng Young chuẩn, tập điểm giảm của bảng Young chuẩn]
+  home: D6/05-quasisymmetric-functions/05-qsym-schur
+  prerequisites: [standard-young-tableau, skew-tableau]
+- id: standardization
+  term:
+    en: standardization
+    vi: phép đưa về bảng chuẩn
+  forms:
+    en: [standardizations]
+    vi: [đưa về bảng chuẩn]
+  home: D6/05-quasisymmetric-functions/05-qsym-schur
+  prerequisites: [semistandard-tableau, descent-of-standard-tableau]
+- id: ribbon-schur-function
+  term:
+    en: ribbon Schur function
+    vi: hàm Schur dải băng
+  forms:
+    en: [ribbon Schur functions, ribbon function]
+    vi: [các hàm Schur dải băng]
+  home: D6/05-quasisymmetric-functions/07-qsym-ribbons
+  prerequisites: [skew-schur-function, composition-of-integer]
+- id: chromatic-symmetric-function
+  term:
+    en: chromatic symmetric function
+    vi: hàm đối xứng sắc độ
+  forms:
+    en: [chromatic symmetric functions]
+    vi: [các hàm đối xứng sắc độ]
+  home: D6/05-quasisymmetric-functions/08-qsym-chromatic
+  prerequisites: [coloring, ring-of-symmetric-functions, power-sum-symmetric-function]
