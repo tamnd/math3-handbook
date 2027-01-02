@@ -11290,3 +11290,48 @@
     en: [separable morphisms]
   home: A11/02-linear-algebraic-groups/08-lnag-separable
   prerequisites: [dominant-rational-map, separable-extension, function-field-variety]
+# A11, Chapter 3.
+- id: jordan-decomposition-algebraic-group
+  term:
+    en: Jordan decomposition in an algebraic group
+    vi: phân tích Jordan trong nhóm đại số
+  forms:
+    en: [Jordan decomposition of an element of an algebraic group, multiplicative Jordan decomposition]
+  home: A11/03-jordan-decomposition-groups/03-jdgr-jordan
+  prerequisites: [linear-algebraic-group, jordan-chevalley-decomposition, rational-module-algebraic-group]
+- id: semisimple-element-algebraic-group
+  term:
+    en: semisimple element
+    vi: phần tử nửa đơn
+  forms:
+    en: [semisimple elements, semisimple element of an algebraic group, semisimple elements of an algebraic group]
+  home: A11/03-jordan-decomposition-groups/03-jdgr-jordan
+  prerequisites: [jordan-decomposition-algebraic-group, semisimple-operator]
+- id: unipotent-element
+  term:
+    en: unipotent element
+    vi: phần tử lũy đơn
+  forms:
+    en: [unipotent elements, unipotent element of an algebraic group]
+  home: A11/03-jordan-decomposition-groups/03-jdgr-jordan
+  prerequisites: [jordan-decomposition-algebraic-group, nilpotent-operator]
+- id: unipotent-algebraic-group
+  term:
+    en: unipotent group
+    vi: nhóm lũy đơn
+  forms:
+    en: [unipotent groups, unipotent algebraic group, unipotent algebraic groups]
+  home: A11/03-jordan-decomposition-groups/04-jdgr-unipotent
+  prerequisites: [unipotent-element, linear-algebraic-group]
+- id: burnside-theorem-algebras
+  term:
+    en: Burnside's theorem on matrix algebras
+    vi: định lý Burnside về đại số ma trận
+  home: A11/03-jordan-decomposition-groups/04-jdgr-unipotent
+  prerequisites: [simple-module, algebraically-closed-field]
+- id: kolchin-theorem
+  term:
+    en: Kolchin's theorem
+    vi: định lý Kolchin
+  home: A11/03-jordan-decomposition-groups/04-jdgr-unipotent
+  prerequisites: [unipotent-algebraic-group, burnside-theorem-algebras, unitriangular-group, flag]
