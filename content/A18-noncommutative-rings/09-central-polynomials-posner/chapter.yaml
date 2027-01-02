@@ -1,0 +1,5 @@
+title: Central polynomials and Posner's theorem
+budget: 27
+concepts: [central-polynomial, generic-matrix, formanek-polynomial, rowen-theorem, posner-theorem, pi-degree, generic-matrix-ring]
+figures: [a18-cpol-opening, a18-cpol-cycle, a18-cpol-shifts, a18-cpol-amitsur, a18-cpol-rowen, a18-cpol-posner, a18-cpol-goldie]
+sources: [drenskykostadinov2026, bresar2010, procesi2014b, procesi2020, bergman1975, smoktunowicz2017, amitsur1956b, posner1960, rowen1973, mathlib2026]

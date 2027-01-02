@@ -1,0 +1,10 @@
+key: procesi2020
+type: report
+authors: [Claudio Procesi]
+title: "T-ideals of Cayley Hamilton algebras"
+series: "Preprint, arXiv:2008.02222"
+publisher: arXiv
+year: 2020
+url: https://arxiv.org/abs/2008.02222
+open: true
+note: "Read in the arXiv version (v2, April 2021), opened on 2027-01-01. The arXiv page lists no journal reference. Definition 6.3.1 defines an Azumaya algebra of rank n^2 by a faithfully flat extension that splits it, and Theorem 6.3.3 is the theorem of Artin and Procesi. Section 6.3 says that no hypothesis on the center is needed and cites Artin (1969) and Procesi (1972) as references 2 and 13."

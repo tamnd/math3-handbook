@@ -1,0 +1,10 @@
+key: smoktunowicz2017
+type: report
+authors: [Agata Smoktunowicz]
+title: "How far can we go with Amitsur's theorem in differential polynomial rings?"
+series: "Preprint, arXiv:1504.01341"
+publisher: arXiv
+year: 2017
+url: https://arxiv.org/abs/1504.01341
+open: true
+note: "Read in the arXiv version (v4, April 2017), opened on 2027-01-01. The arXiv comments say that the paper is to appear in the Israel Journal of Mathematics; we did not open the journal version. Section 1 states Amitsur's theorem of 1956 that J(R[x]) = I[x] for a nil ideal I of R, and its extension by Bedi and Ram (1980) to skew polynomial rings of automorphism type. Theorem 1 gives an algebra R that is not nil with a derivation D such that R[x; D] is Jacobson radical."

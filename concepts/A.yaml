@@ -11480,3 +11480,66 @@
     vi: [bài toán của Kurosh]
   home: A18/08-polynomial-identities/08-plyi-kurosh
   prerequisites: [shirshov-theorem, nil-ideal]
+- id: central-polynomial
+  term:
+    en: central polynomial
+    vi: đa thức tâm
+  forms:
+    en: [central polynomials]
+    vi: [các đa thức tâm]
+  home: A18/09-central-polynomials-posner/02-cpol-central
+  prerequisites: [ring-polynomial-identity, free-algebra]
+- id: generic-matrix
+  term:
+    en: generic matrix
+    vi: ma trận tổng quát
+  forms:
+    en: [generic matrices]
+    vi: [các ma trận tổng quát]
+  home: A18/09-central-polynomials-posner/02-cpol-central
+  prerequisites: [polynomial-ring]
+- id: formanek-polynomial
+  term:
+    en: Formanek polynomial
+    vi: đa thức Formanek
+  forms:
+    en: [Formanek polynomials]
+    vi: [các đa thức Formanek]
+  home: A18/09-central-polynomials-posner/03-cpol-formanek
+  prerequisites: [central-polynomial, standard-identity]
+- id: rowen-theorem
+  term:
+    en: Rowen's theorem
+    vi: định lý Rowen
+  forms:
+    en: [theorem of Rowen]
+    vi: [định lý của Rowen]
+  home: A18/09-central-polynomials-posner/05-cpol-rowen
+  prerequisites: [formanek-polynomial, semiprime-ring, jacobson-radical, polynomial-ring]
+- id: posner-theorem
+  term:
+    en: Posner's theorem
+    vi: định lý Posner
+  forms:
+    en: [theorem of Posner]
+    vi: [định lý của Posner]
+  home: A18/09-central-polynomials-posner/06-cpol-posner
+  prerequisites: [rowen-theorem, prime-ring, kaplansky-pi-theorem, ring-of-fractions, central-simple-algebra]
+- id: pi-degree
+  term:
+    en: PI-degree
+    vi: PI-bậc
+  forms:
+    en: [PI degree]
+    vi: [bậc PI]
+  home: A18/09-central-polynomials-posner/06-cpol-posner
+  prerequisites: [posner-theorem, pi-algebra]
+- id: generic-matrix-ring
+  term:
+    en: ring of generic matrices
+    vi: vành các ma trận tổng quát
+  forms:
+    en: [generic matrix ring, rings of generic matrices]
+    vi: [vành ma trận tổng quát]
+  home: A18/09-central-polynomials-posner/07-cpol-generic-matrices
+  prerequisites: [posner-theorem, ring-polynomial-identity, generic-matrix]

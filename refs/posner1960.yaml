@@ -1,0 +1,12 @@
+key: posner1960
+type: article
+authors: [Edward C. Posner]
+title: "Prime rings satisfying a polynomial identity"
+journal: Proceedings of the American Mathematical Society
+volume: 11
+number: 2
+year: 1960
+pages: 180-183
+doi: 10.1090/S0002-9939-1960-0111765-5
+open: false
+note: "Not opened: the publisher's site showed a connection check. The metadata come from Crossref. Bresar, Section 1 (bresar2010), reports that Posner proved here that a prime PI-ring has a two-sided classical ring of quotients that is a finite-dimensional central simple algebra."
