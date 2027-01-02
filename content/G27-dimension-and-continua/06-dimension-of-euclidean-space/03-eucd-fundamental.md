@@ -51,7 +51,7 @@ If $K$ is a finite simplicial complex whose largest simplices have $n + 1$ verti
 
 *The other dimensions.* The three spaces are separable metric spaces, so $\operatorname{ind} X = \operatorname{Ind} X = \dim X$ by @thm:indd-coincidence.
 
-*Polyhedra.* By @lem:covd-polyhedron, $\dim \lvert K \rvert \le n$. For $n = 0$ the space $\lvert K \rvert$ is a nonempty finite set, of dimension $0$. Let $n \ge 1$, and let $\sigma = \{ v_0, \dots, v_n \}$ be a simplex of $K$. As in the proof of @lem:covd-polyhedron, the closed simplex $\lvert \sigma \rvert$ is homeomorphic to $D_n = \{ u \in [0, 1]^n : u_1 + \dots + u_n \le 1 \}$. This set contains the closed cube $[0, \frac1n]^n$, which is homeomorphic to $I^n$. The closed simplex is compact, so it is closed in the metric space $\lvert K \rvert$. By @prop:covd-closed, applied twice, $\dim \lvert K \rvert \ge \dim \lvert \sigma \rvert \ge n$.
+*Polyhedra.* By @lem:covd-polyhedron, $\dim \lvert K \rvert \le n$. For $n = 0$ the space $\lvert K \rvert$ is a nonempty finite set, of dimension $0$. Let $n \ge 1$, and let $\sigma = \{ v_0, \dots, v_n \}$ be a simplex of $K$. As in the proof of @lem:covd-polyhedron, the closed simplex $\lvert \sigma \rvert$ is homeomorphic to $T_n = \{ u \in [0, 1]^n : u_1 + \dots + u_n \le 1 \}$. This set contains the closed cube $[0, \frac1n]^n$, which is homeomorphic to $I^n$. The closed simplex is compact, so it is closed in the metric space $\lvert K \rvert$. By @prop:covd-closed, applied twice, $\dim \lvert K \rvert \ge \dim \lvert \sigma \rvert \ge n$.
 :::
 
 Dimension is a topological property (@def:covd-dim). So the theorem gives the invariance of dimension again.

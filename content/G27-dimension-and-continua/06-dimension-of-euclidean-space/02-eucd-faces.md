@@ -26,7 +26,7 @@ For a map $g \colon I^n \to I^n$, the map $\varphi \circ g \circ \varphi^{-1}$ o
 
 ## The theorem on partitions
 
-Recall from @def:indd-partition that a partition $L$ between $A$ and $B$ in a space $X$ is a set with $X \setminus L = U \cup W$, where $U$ and $W$ are open and disjoint, $A \subseteq U$ and $B \subseteq W$. Such a set is closed.
+Recall from @def:indd-partition what a partition $L$ between $A$ and $B$ in a space $X$ is. It is a set with $X \setminus L = U \cup W$, where $U$ and $W$ are open and disjoint, $A \subseteq U$ and $B \subseteq W$. Such a set is closed.
 
 ::: theorem thm:eucd-faces (The theorem on partitions of the cube) {lean="none: (new) Mathlib has no partitions between sets and no Brouwer fixed point theorem"}
 Let $n \ge 1$. For $i = 1, \dots, n$ let $L_i$ be a partition between $A_i$ and $B_i$ in $I^n$. Then $L_1 \cap L_2 \cap \dots \cap L_n \ne \varnothing$.
@@ -56,7 +56,7 @@ So $x_i \le f_i(x) \le 1$. If $x \in W_i$, the segment from $x$ to the point $x 
 The map $f$ of the proof for two partitions of $I^2$. Each arrow starts at a point $x$ of a grid and points to $f(x)$, drawn at $0.4$ of its length. The arrows point towards $L_1$ horizontally and towards $L_2$ vertically. The common point $p$ of $L_1$ and $L_2$ is the fixed point.
 :::
 
-Engelking gives a second proof [@engelking1978, Theorem 1.8.1]. He builds continuous $f_i \colon I^n \to [0, 1]$ with $f_i^{-1}(\frac12) = L_i$, $f_i = 1$ on $A_i$ and $f_i = 0$ on $B_i$. If the $L_i$ had no common point, the map $(f_1, \dots, f_n)$ would miss the centre $a$ of the cube. Followed by the projection from $a$ onto $\partial I^n$, it would give a map of $I^n$ into $\partial I^n$ with no fixed point, since it sends $A_i$ into $B_i$ and $B_i$ into $A_i$. Both proofs need only the fixed point theorem for the cube, so the route of Chapter 1 through Sperner's lemma is enough, and no homology is needed.
+Engelking gives a second proof [@engelking1978, Theorem 1.8.1]. He builds continuous $f_i \colon I^n \to [0, 1]$ with $f_i^{-1}(\frac12) = L_i$, $f_i = 1$ on $A_i$ and $f_i = 0$ on $B_i$. If the $L_i$ had no common point, the map $(f_1, \dots, f_n)$ would miss the centre $a$ of the cube. Followed by the projection from $a$ onto $\partial I^n$, it would give a map of $I^n$ into $\partial I^n$. This map sends $A_i$ into $B_i$ and $B_i$ into $A_i$, so it has no fixed point. Both proofs need only the fixed point theorem for the cube, so the route of Chapter 1 through Sperner's lemma is enough, and no homology is needed.
 
 The theorem holds for each box $P = \prod_i [a_i, b_i]$ with $a_i < b_i$ and its faces $\{ x_i = a_i \}$ and $\{ x_i = b_i \}$. The affine map $x \mapsto ((x_i - a_i)/(b_i - a_i))_i$ is a homeomorphism of $P$ onto $I^n$. It carries faces to faces and partitions to partitions, since a homeomorphism carries open sets to open sets.
 

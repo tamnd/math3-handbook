@@ -62,11 +62,11 @@ So the spaces $Q_f$ and $K$ of @ex:eucd-countable-dimensional are infinite-dimen
 ::: example ex:eucd-middle-partitions (The middle partitions)
 For $i \ge 1$ let $L_i = \{ s \in Q : s_i = \frac12 \}$. It is a partition between $A_i$ and $B_i$ in $Q$, since $Q \setminus L_i$ is the union of the disjoint open sets where $s_i < \frac12$ and where $s_i > \frac12$. The intersection $\bigcap_i L_i$ is the single point $c = (\frac12, \frac12, \frac12, \dots)$.
 
-In the subspace $Q_f$, the set $L_i \cap Q_f$ is a partition between $A_i \cap Q_f$ and $B_i \cap Q_f$, in the same way. Each coordinate of $c$ is nonzero, so $c \notin Q_f$, and these partitions have an empty intersection. But any $n$ of them meet in $Q_f$: the point $c_n$ with $n$ coordinates $\frac12$ and all others $0$ lies on $L_1, \dots, L_n$. The points $c_n$ converge to $c$ (@fig:eucd-hilbert-cube).
+In the subspace $Q_f$, the set $L_i \cap Q_f$ is a partition between $A_i \cap Q_f$ and $B_i \cap Q_f$, in the same way. Each coordinate of $c$ is nonzero, so $c \notin Q_f$, and these partitions have an empty intersection. But any finitely many of them meet in $Q_f$. The point $c_n$ with $n$ coordinates $\frac12$ and all others $0$ lies on $L_1, \dots, L_n$, so $L_{i_1}, \dots, L_{i_k}$ all contain $c_n$ for $n = \max_j i_j$. The points $c_n$ converge to $c$ (@fig:eucd-hilbert-cube).
 :::
 
 ::: figure fig:eucd-hilbert-cube {fig=g27-eucd-hilbert-cube width=0.9}
-Left: the cube $I_3$ inside $Q$, with four of its six faces named; $A_2$ and $B_2$ are the front and the back. The middle planes $s_i = \frac12$ meet at the centre $c_3$. Right: a point of $Q$ drawn by its coordinates. Column $i$ is a copy of $I$, and the point lies in $A_i$ or in $B_i$ when its dot in column $i$ is on the bottom line or on the top line. The hollow dots form the point $c$ of all the partitions $L_i = \{ s_i = \frac12 \}$, and the filled dots form $c_4$.
+Left: the cube $I_3$ inside $Q$, with four of its six faces named; $A_2$ and $B_2$ are the front and the back. The middle planes $s_i = \frac12$ meet at the centre $c_3$. Right: a point of $Q$ drawn by its coordinates. Column $i$ is a copy of $I$. The point lies in $A_i$ when its dot in column $i$ is on the bottom line, and in $B_i$ when it is on the top line. The hollow dots form the point $c$ of all the partitions $L_i = \{ s_i = \frac12 \}$, and the filled dots form $c_4$.
 :::
 
 ## The Hilbert cube

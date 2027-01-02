@@ -134,9 +134,9 @@ So each point of $M$ lies on at most one arc, since it differs from $x$ and $y$.
 
 ::: solution exr:eucd-q-open
 1. Let $t \in V$, and choose $\varepsilon > 0$ with $B(t, \varepsilon) \subseteq V$. Choose $k$ with $2^{-k} < \varepsilon$, and let
-$$ P = \{ s \in Q : s_j = t_j \text{ for } j \le k \} . $$
-For $s \in P$ we get $d(s, t) \le \sum_{j > k} 2^{-j} = 2^{-k} < \varepsilon$, so $P \subseteq V$. The map $x \mapsto (t_1, \dots, t_k, x_1, \dots, x_n, 0, 0, \dots)$ sends $I^n$ into $P$. As for $\iota_n$, the distance of two images lies between $2^{-k-n} \lVert x - y \rVert_\infty$ and $\lVert x - y \rVert_\infty$. So it is a homeomorphism of $I^n$ onto its image.
-2. Let $\sigma(s) = (s_{k+1}, s_{k+2}, \dots)$ for $s \in P$. It is a bijection of $P$ onto $Q$, and $d(\sigma(s), \sigma(s')) = 2^k d(s, s')$ for $s, s' \in P$. So $\sigma$ is a homeomorphism, and $P \subseteq V$ is a copy of $Q$. If $V$ were countable-dimensional, then so would be $P$ by part 2 of @lem:eucd-zero-pieces, and so would be $Q$. This contradicts @thm:eucd-hilbert-cube.
+$$ R = \{ s \in Q : s_j = t_j \text{ for } j \le k \} . $$
+For $s \in R$ we get $d(s, t) \le \sum_{j > k} 2^{-j} = 2^{-k} < \varepsilon$, so $R \subseteq V$. The map $x \mapsto (t_1, \dots, t_k, x_1, \dots, x_n, 0, 0, \dots)$ sends $I^n$ into $R$. As for $\iota_n$, the distance of two images lies between $2^{-k-n} \lVert x - y \rVert_\infty$ and $\lVert x - y \rVert_\infty$. So it is a homeomorphism of $I^n$ onto its image.
+2. Let $\sigma(s) = (s_{k+1}, s_{k+2}, \dots)$ for $s \in R$. It is a bijection of $R$ onto $Q$, and $d(\sigma(s), \sigma(s')) = 2^k d(s, s')$ for $s, s' \in R$. So $\sigma$ is a homeomorphism, and $R \subseteq V$ is a copy of $Q$. If $V$ were countable-dimensional, then so would be $R$ by part 2 of @lem:eucd-zero-pieces, and so would be $Q$. This contradicts @thm:eucd-hilbert-cube.
 :::
 
 ::: solution exr:eucd-separating-set

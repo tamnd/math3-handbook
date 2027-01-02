@@ -17,7 +17,7 @@ Let $U \subseteq \mathbb{R}^n$ and $V \subseteq \mathbb{R}^m$ be nonempty open s
 :::
 
 ::: exercise exr:eucd-book {level=1}
-Let $k \ge 2$. A *book* with $k$ pages is a union $X = P_1 \cup \dots \cup P_k$ of copies $P_j$ of $I^2$ in $\mathbb{R}^3$ such that $P_j \cap P_l = E$ for $j \ne l$, where $E$ is a common side of all the pages. Show that $X$ is a $2$-dimensional Cantor-manifold. Give such a book for each $k$.
+Let $k \ge 2$. A *book* with $k$ pages is a union $X = P_1 \cup \dots \cup P_k$ of copies $P_j$ of $I^2$ in $\mathbb{R}^3$. The pages have a common side $E$, and $P_j \cap P_l = E$ for $j \ne l$. Show that $X$ is a $2$-dimensional Cantor-manifold. Give such a book for each $k$.
 :::
 
 ::: exercise exr:eucd-avoid {level=2}
@@ -52,7 +52,7 @@ Let $M \subseteq \mathbb{R}^2$ be countable. Show directly that $M$ does not cut
 :::
 
 ::: exercise exr:eucd-triple-compute {level=2 compute=true}
-The package examples/G27/lebesgue colours the cells of an $N \times N$ grid of $I^2$, and reads each colour $c$ as the closed set $F_c$, the union of the closed cells of colour $c$. `Valid` checks the face condition, and `TriplePoints` lists the grid vertices in three sets. `Groups` sorts the colours as in the proof of @thm:eucd-lebesgue, and `FullyLabelled(m)` counts the small triangles with three labels in the labelling of $\Delta^2$ with $m$ parts on each side.
+The package examples/G27/lebesgue colours the cells of an $N \times N$ grid of $I^2$. It reads each colour $c$ as the closed set $F_c$, the union of the closed cells of colour $c$. `Valid` checks the face condition, and `TriplePoints` lists the grid vertices in three sets. `Groups` sorts the colours as in the proof of @thm:eucd-lebesgue, and `FullyLabelled(m)` lists the small triangles with three labels in the labelling of $\Delta^2$ with $m$ parts on each side.
 
 1. Explain why a point of $I^2$ in three sets $F_c$ must be a grid vertex.
 2. Run `FourSets` and check the triple points and groups of @ex:eucd-four-sets.
