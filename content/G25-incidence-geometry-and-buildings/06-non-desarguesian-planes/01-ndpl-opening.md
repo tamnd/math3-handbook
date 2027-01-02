@@ -3,7 +3,7 @@ title: Nine numbers with a strange product
 ---
 
 The field $\mathbb{F}_9$ is $\mathbb{F}_3[i]$ with $i^2 = -1 = 2$. Its elements are $x + y i$ with $x, y \in \mathbb{F}_3$. The group $\mathbb{F}_9^\times$ is cyclic of order $8$ by @prop:ffld-generators, and $1 + i$ generates it: $(1 + i)^2 = 2i$ and $(1 + i)^4 = (2i)^2 = 2$. So the nonzero squares are the even powers of $1 + i$, and there are four of them:
-$$ \text{squares: } 1, \ 2, \ i, \ 2i ; \qquad \text{not squares: } 1 + i, \ 1 + 2i, \ 2 + i, \ 2 + 2i . $$ {#eq:ndpl-squares}
+$$ \text{squares: } 1, \ 2, \ i, \ 2i ; \quad \text{not squares: } 1 + i, \ 1 + 2i, \ 2 + i, \ 2 + 2i . $$ {#eq:ndpl-squares}
 A product of two squares is a square, a square times a non-square is a non-square, and a product of two non-squares is a square, since even and odd exponents add in this way.
 
 The map $b \mapsto b^3$ is the Frobenius map of $\mathbb{F}_9$. It is an automorphism, it is the identity on $\mathbb{F}_3$, and $i^3 = -i$. So $(x + y i)^3 = x - y i$. We write $\bar b = b^3$ and call it the conjugate of $b$. Then $b \bar b = x^2 + y^2$ lies in $\mathbb{F}_3$, and $\bar{\bar b} = b^9 = b$.

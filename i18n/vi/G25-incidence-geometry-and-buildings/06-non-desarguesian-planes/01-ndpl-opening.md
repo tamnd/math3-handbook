@@ -1,13 +1,13 @@
 ---
 title: "Chín số với một phép nhân lạ"
 source: content/G25-incidence-geometry-and-buildings/06-non-desarguesian-planes/01-ndpl-opening.md
-source_hash: "62055cb2"
+source_hash: "e4d41240"
 translator: agent
 reviewed_by: ""
 ---
 
 Trường $\mathbb{F}_9$ là $\mathbb{F}_3[i]$ với $i^2 = -1 = 2$. Các phần tử của trường này là $x + y i$ với $x, y \in \mathbb{F}_3$. Theo @prop:ffld-generators, nhóm $\mathbb{F}_9^\times$ là nhóm cyclic cấp $8$, và $1 + i$ sinh ra nhóm này: $(1 + i)^2 = 2i$ và $(1 + i)^4 = (2i)^2 = 2$. Vậy các bình phương khác $0$ là các lũy thừa chẵn của $1 + i$, và có bốn bình phương như vậy:
-$$ \text{bình phương: } 1, \ 2, \ i, \ 2i ; \qquad \text{không phải bình phương: } 1 + i, \ 1 + 2i, \ 2 + i, \ 2 + 2i . $$ {#eq:ndpl-squares}
+$$ \text{bình phương: } 1, \ 2, \ i, \ 2i ; \quad \text{không phải bình phương: } 1 + i, \ 1 + 2i, \ 2 + i, \ 2 + 2i . $$ {#eq:ndpl-squares}
 Tích của hai bình phương là một bình phương, tích của một bình phương với một phần tử không phải là bình phương thì không phải là bình phương, và tích của hai phần tử không phải là bình phương là một bình phương, vì các số mũ chẵn và lẻ cộng với nhau theo cách này.
 
 Ánh xạ $b \mapsto b^3$ là ánh xạ Frobenius của $\mathbb{F}_9$. Ánh xạ này là một tự đẳng cấu, là ánh xạ đồng nhất trên $\mathbb{F}_3$, và $i^3 = -i$. Vậy $(x + y i)^3 = x - y i$. Ta viết $\bar b = b^3$ và gọi phần tử này là liên hợp của $b$. Khi đó $b \bar b = x^2 + y^2$ nằm trong $\mathbb{F}_3$, và $\bar{\bar b} = b^9 = b$.
