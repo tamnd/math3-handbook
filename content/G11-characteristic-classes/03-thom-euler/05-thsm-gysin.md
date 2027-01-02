@@ -30,7 +30,11 @@ Without an orientation, part 3 of @thm:thsm-thom gives the isomorphism $\varphi$
 
 The exact sequence @eq:thsm-gysin is the **Gysin sequence** of $E$. Some books put a sign in front of $p_!$, or they build $p_!$ from an integration over the fibres. A sign does not change kernels and images, so the sequence stays exact with each of these choices. Milnor and Stasheff state the sequence with $H^*(E_0)$ in place of $H^*(S(E))$ [@milnorstasheff1974, Theorem 12.2], and Hatcher states it for sphere bundles [@hatcher2002, §4.D, p. 438].
 
-The map $\cup e(E)$ raises the degree by $k$, the map $p^*$ keeps it, and $p_!$ lowers it by $k - 1$.
+@fig:thsm-gysin shows the pattern of the sequence. The map $\cup e(E)$ raises the degree by $k$, the map $p^*$ keeps it, and $p_!$ lowers it by $k - 1$.
+
+::: figure fig:thsm-gysin {fig=g11-thsm-gysin width=0.9}
+The Gysin sequence as a triangle. The map $\cup e(E)$ goes from $H^*(B)$ to $H^*(B)$ and raises the degree by $k$. Then $p^*$ goes to $H^*(S(E))$, and $p_!$ goes back to $H^*(B)$ and lowers the degree by $k - 1$. At each corner the image of the incoming map is the kernel of the outgoing map.
+:::
 
 Since $H^{i}(B) = 0$ for $i < 0$, the start of the sequence is short. For $n \leq k - 2$ the map $p^* \colon H^{n}(B) \to H^{n}(S(E))$ is an isomorphism. In degree $k - 1$ we get the exact sequence
 $$ 0 \to H^{k-1}(B) \xrightarrow{\ p^*\ } H^{k-1}(S(E)) \xrightarrow{\ p_!\ } H^{0}(B) \xrightarrow{\ \cup e(E)\ } H^{k}(B) \xrightarrow{\ p^*\ } H^{k}(S(E)) . $$ {#eq:thsm-gysin-start}

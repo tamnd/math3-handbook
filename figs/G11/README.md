@@ -17,7 +17,18 @@ Written by `mhb figs --index --volume G11`; do not edit. Each picture is drawn f
 | <img src="g11-swhc-pascal.svg" width="220" alt="g11-swhc-pascal"><br>g11-swhc-pascal | [g11-swhc-pascal.py `pascal`](g11-swhc-pascal.py#L35) | fig:swhc-pascal | [G11-characteristic-classes/02-stiefel-whitney/index.md:7](../../content/G11-characteristic-classes/02-stiefel-whitney/index.md#L7) |
 | <img src="g11-swhc-skeleton.svg" width="220" alt="g11-swhc-skeleton"><br>g11-swhc-skeleton | [g11-swhc-skeleton.py `skeleton`](g11-swhc-skeleton.py#L49) | fig:swhc-skeleton | [G11-characteristic-classes/02-stiefel-whitney/07-swhc-low.md:137](../../content/G11-characteristic-classes/02-stiefel-whitney/07-swhc-low.md#L137) |
 | <img src="g11-swhc-turning.svg" width="220" alt="g11-swhc-turning"><br>g11-swhc-turning | [g11-swhc-turning.py `turning`](g11-swhc-turning.py#L69) | fig:swhc-turning | [G11-characteristic-classes/02-stiefel-whitney/01-swhc-opening.md:7](../../content/G11-characteristic-classes/02-stiefel-whitney/01-swhc-opening.md#L7) |
+| <img src="g11-thsm-cell.svg" width="220" alt="g11-thsm-cell"><br>g11-thsm-cell | [g11-thsm-cell.py `cell`](g11-thsm-cell.py#L55) |  |  |
+| <img src="g11-thsm-dual.svg" width="220" alt="g11-thsm-dual"><br>g11-thsm-dual | [g11-thsm-dual.py `dual`](g11-thsm-dual.py#L35) |  |  |
+| <img src="g11-thsm-fields.svg" width="220" alt="g11-thsm-fields"><br>g11-thsm-fields | [g11-thsm-fields.py `fields`](g11-thsm-fields.py#L63) |  |  |
+| <img src="g11-thsm-gysin.svg" width="220" alt="g11-thsm-gysin"><br>g11-thsm-gysin | [g11-thsm-gysin.py `gysin`](g11-thsm-gysin.py#L29) |  |  |
+| <img src="g11-thsm-thom-class.svg" width="220" alt="g11-thsm-thom-class"><br>g11-thsm-thom-class | [g11-thsm-thom-class.py `thom_class`](g11-thsm-thom-class.py#L24) |  |  |
+| <img src="g11-thsm-zeros.svg" width="220" alt="g11-thsm-zeros"><br>g11-thsm-zeros | [g11-thsm-zeros.py `zeros`](g11-thsm-zeros.py#L49) |  |  |
 
 ## Figures no text uses
 
-None.
+- g11-thsm-cell
+- g11-thsm-dual
+- g11-thsm-fields
+- g11-thsm-gysin
+- g11-thsm-thom-class
+- g11-thsm-zeros

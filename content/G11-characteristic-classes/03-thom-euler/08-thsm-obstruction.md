@@ -73,7 +73,11 @@ where $g_\alpha$ is a map of pairs $(D^n, S^{n-1}) \to (\mathbb{R}^n, \mathbb{R}
 For the second claim, $(X, Q) = (X^n, X^{n-1})$, since $X$ has dimension at most $n$. By part 1 of @lem:cell-skeleta, $H_n(X, Q)$ is free with the basis $e_\alpha$, and $H_{n-1}(X, Q) = 0$. The chain complex $C(X) / C(Q)$ is free, so @thm:coh-uct makes the evaluation $H^n(X, Q) \to \operatorname{Hom}(H_n(X, Q), \mathbb{Z})$ an isomorphism. A homomorphism on a free group is $0$ exactly if it is $0$ on a basis. The last claim follows, since $\epsilon_n = \pm 1$.
 :::
 
-So $o(s)$ records, for each $n$-cell, how many times the section turns around the boundary of the cell. In classical obstruction theory this is the *obstruction cocycle*. The identity @eq:thsm-obstruction-euler says that its class in $H^n(X)$ is $e(E)$ for every choice of $s$.
+So $o(s)$ records, for each $n$-cell, how many times the section turns around the boundary of the cell. In classical obstruction theory this is the *obstruction cocycle*. The identity @eq:thsm-obstruction-euler says that its class in $H^n(X)$ is $e(E)$ for every choice of $s$. @fig:thsm-cell shows the case $n = 2$.
+
+::: figure fig:thsm-cell {fig=g11-thsm-cell width=0.9}
+A cell $\alpha$ of dimension $2$ for a bundle of rank $2$, drawn in the trivialization $h_\alpha$. (a) The section on the boundary circle turns once, so $f_\alpha$ has the degree $1$. Each extension over the disc has a zero. (b) The section on the boundary has the degree $0$, and it extends over the disc without zeros.
+:::
 
 ## Changing the section
 
@@ -159,7 +163,7 @@ Let $m \geq 1$. Then $TS^{2m}$ is not isomorphic to a sum $E \oplus F$ of two bu
 Let $E \oplus F \cong TS^{2m}$, with ranks $k, l \geq 1$ and $k + l = 2m$. The group $H^1(S^{2m}; \mathbb{Z}/2)$ is $0$, since $2m \geq 2$. So $w_1(E) = w_1(F) = 0$, and both bundles are orientable by @prop:swhc-orientable. Orient them, and give $E \oplus F$ the orientation of @eq:thsm-sum-orientation. Orient $TS^{2m}$ by an orientation of the sphere. By parts 1 and 2 of @prop:thsm-euler, $e(E \oplus F) = \pm e(TS^{2m})$. By part 4, $e(E \oplus F) = e(E) \cup e(F)$, and $e(E) \in H^k(S^{2m}) = 0$, since $0 < k < 2m$. So $e(TS^{2m}) = 0$. But $\langle e(TS^{2m}), [S^{2m}] \rangle = \chi(S^{2m}) = 2$ by @thm:thsm-tangent, a contradiction. A subbundle $F'$ of rank between $1$ and $2m - 1$ would give such a sum $F' \oplus F'^\perp$, by part 3 of @prop:clsp-metric.
 :::
 
-For $m = 1$ the summands would be two line bundles. The proof needs no special case, since the Euler class of an oriented line bundle lies in $H^1(S^2) = 0$. The sum $TS^{2m} \oplus \epsilon^1$ is trivial: the outward normal field $x \mapsto x$ spans the added line, and $T_x S^{2m} \oplus \mathbb{R} x = \mathbb{R}^{2m+1}$. So the trivial bundle of rank $2m + 1$ splits into lines, but the summand $TS^{2m}$ does not split at all.
+For $m = 1$ the summands would be two line bundles. The proof needs no special case, since the Euler class of an oriented line bundle lies in $H^1(S^2) = 0$. The sum $TS^{2m} \oplus \varepsilon^1$ is trivial: the outward normal field $x \mapsto x$ spans the added line, and $T_x S^{2m} \oplus \mathbb{R} x = \mathbb{R}^{2m+1}$. So the trivial bundle of rank $2m + 1$ splits into lines, but the summand $TS^{2m}$ does not split at all.
 
 ::: check chk:thsm-obstruction
 
