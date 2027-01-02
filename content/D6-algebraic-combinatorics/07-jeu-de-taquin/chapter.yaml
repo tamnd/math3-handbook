@@ -1,0 +1,5 @@
+title: "Jeu de taquin and the plactic monoid"
+budget: 31
+concepts: [jeu-de-taquin, plactic-monoid, rectification, product-of-tableaux, evacuation]
+figures: [d6-jdtq-puzzle, d6-jdtq-orders, d6-jdtq-classes, d6-jdtq-word, d6-jdtq-product, d6-jdtq-evacuation]
+sources: [schutzenberger1963, schutzenberger1977, knuth1970, lascouxschutzenberger1981, thomas1978, fulton1997, sagan2001, vanleeuwen1996, rhoades2010, greene1974]
