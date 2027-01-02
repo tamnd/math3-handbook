@@ -1,0 +1,12 @@
+key: hartmascolell2000
+type: article
+authors: [Sergiu Hart, Andreu Mas-Colell]
+title: A simple adaptive procedure leading to correlated equilibrium
+journal: Econometrica
+volume: 68
+number: 5
+year: 2000
+pages: 1127-1150
+doi: 10.1111/1468-0262.00153
+open: false
+note: Regret matching. The Main Theorem says that when every player follows the adaptive procedure (2.2), the empirical distributions of play converge almost surely to the set of correlated equilibria. Theorem A treats the variant that plays an invariant vector of the regret matrix, and Section 4(c) recalls Hannan's consistency (4.1) and states in Theorem B that the unconditional version is universally consistent. Section 4(i) recalls the proof of Hart and Schmeidler (1989) that correlated equilibria exist. Opened; title, pages and year verified through Crossref.

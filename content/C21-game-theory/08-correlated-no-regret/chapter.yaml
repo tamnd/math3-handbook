@@ -1,0 +1,5 @@
+title: "Correlated equilibrium and no-regret learning"
+budget: 30
+concepts: [correlated-equilibrium, coarse-correlated-equilibrium, external-regret, no-regret-algorithm, hedge-algorithm]
+figures: [c21-creq-opening, c21-creq-polytope, c21-creq-hedge]
+sources: [hartmascolell2000, freundschapire1997, karlinperes2017, arorahazankale2012]

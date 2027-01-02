@@ -1,0 +1,12 @@
+key: freundschapire1999
+type: article
+authors: [Yoav Freund, Robert E. Schapire]
+title: Adaptive game playing using multiplicative weights
+journal: Games and Economic Behavior
+volume: 29
+number: 1-2
+year: 1999
+pages: 79-103
+doi: 10.1006/game.1999.0738
+open: false
+note: Plays a repeated matrix game with multiplicative weights and bounds the loss against the best fixed strategy in hindsight. Section 5 derives the minimax theorem from this bound, and shows that the average strategies are approximately optimal. Opened; title, pages and year verified through Crossref.

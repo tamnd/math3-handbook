@@ -10895,6 +10895,56 @@
   home: C21/06-bayesian-games/08-bayg-signaling
   prerequisites: [perfect-bayesian-equilibrium]
   mathlib: none
+- id: correlated-equilibrium
+  term:
+    en: correlated equilibrium
+    vi: cân bằng tương quan
+  forms:
+    en: [correlated equilibria]
+    vi: []
+  home: C21/08-correlated-no-regret/02-creq-correlated
+  prerequisites: [strategic-game, nash-equilibrium]
+  mathlib: none
+- id: coarse-correlated-equilibrium
+  term:
+    en: coarse correlated equilibrium
+    vi: cân bằng tương quan thô
+  forms:
+    en: [coarse correlated equilibria]
+    vi: []
+  home: C21/08-correlated-no-regret/02-creq-correlated
+  prerequisites: [correlated-equilibrium]
+  mathlib: none
+- id: external-regret
+  term:
+    en: external regret
+    vi: độ hối tiếc ngoài
+  forms:
+    en: []
+    vi: []
+  home: C21/08-correlated-no-regret/04-creq-hedge
+  prerequisites: [expectation]
+  mathlib: none
+- id: no-regret-algorithm
+  term:
+    en: no-regret algorithm
+    vi: thuật toán không hối tiếc
+  forms:
+    en: [no-regret algorithms]
+    vi: []
+  home: C21/08-correlated-no-regret/04-creq-hedge
+  prerequisites: [external-regret]
+  mathlib: none
+- id: hedge-algorithm
+  term:
+    en: Hedge
+    vi: thuật toán Hedge
+  forms:
+    en: [multiplicative weights, Hedge algorithm]
+    vi: [trọng số nhân]
+  home: C21/08-correlated-no-regret/04-creq-hedge
+  prerequisites: [no-regret-algorithm]
+  mathlib: none
 - id: pole-placement
   term:
     en: pole placement

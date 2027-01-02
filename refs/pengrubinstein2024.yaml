@@ -1,0 +1,12 @@
+key: pengrubinstein2024
+type: inproceedings
+authors: [Binghui Peng, Aviad Rubinstein]
+title: Fast swap regret minimization and applications to approximate correlated equilibria
+booktitle: Proceedings of the 56th Annual ACM Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 2024
+pages: 1223-1234
+doi: 10.1145/3618260.3649691
+arxiv: "2310.19647"
+open: true
+note: For each constant epsilon > 0, gives an algorithm whose swap regret is at most epsilon T after T = polylog(n) rounds with n actions, with an exponential dependence on 1/epsilon and a matching lower bound, and applies it to approximate correlated equilibria. Opened in arXiv version 2; title and pages verified through Crossref.

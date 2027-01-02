@@ -1,0 +1,12 @@
+key: hartmascolell2003
+type: article
+authors: [Sergiu Hart, Andreu Mas-Colell]
+title: Uncoupled dynamics do not lead to Nash equilibrium
+journal: American Economic Review
+volume: 93
+number: 5
+year: 2003
+pages: 1830-1836
+doi: 10.1257/000282803322655581
+open: false
+note: Theorem 1 says that no uncoupled dynamics is Nash-convergent on a family of games that contains a neighborhood of a given game; the example of Section III is Jordan's game with three players and two strategies each. Section IV notes that uncoupled dynamics can converge to correlated equilibria. Opened; title, pages and year verified through Crossref.

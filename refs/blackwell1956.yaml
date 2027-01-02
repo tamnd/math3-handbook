@@ -1,0 +1,13 @@
+key: blackwell1956
+type: article
+authors: [David Blackwell]
+title: An analog of the minimax theorem for vector payoffs
+journal: Pacific Journal of Mathematics
+volume: 6
+number: 1
+year: 1956
+pages: 1-8
+doi: 10.2140/pjm.1956.6.1
+url: https://msp.org/pjm/1956/6-1/p01.xhtml
+open: true
+note: Defines approachable and excludable sets for repeated games with vector payoffs, in probability, and proves that a closed set is approachable when every point outside it has a nearest point with a separating condition (Theorem 1). Theorem 3 says that a closed convex set is approachable if and only if it meets every set T(q), and that otherwise it is excludable. Received in 1954. Opened; title, pages and year verified through Crossref.

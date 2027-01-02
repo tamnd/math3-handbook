@@ -1,0 +1,12 @@
+key: freundschapire1997
+type: article
+authors: [Yoav Freund, Robert E. Schapire]
+title: A decision-theoretic generalization of on-line learning and an application to boosting
+journal: Journal of Computer and System Sciences
+volume: 55
+number: 1
+year: 1997
+pages: 119-139
+doi: 10.1006/jcss.1997.1504
+open: false
+note: Section 2 gives the algorithm Hedge(beta) for the allocation of weight among N options with losses in [0, 1], an adaptation of the weighted majority algorithm of Littlestone and Warmuth, and bounds its loss by the loss of the best option plus a term of order the square root of T ln N. Sections 3 and 4 apply it to boosting. An earlier version appeared at EuroCOLT 1995. Opened; title, pages and year verified through Crossref.

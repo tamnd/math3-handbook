@@ -1,0 +1,12 @@
+key: daganetal2024
+type: inproceedings
+authors: [Yuval Dagan, Constantinos Daskalakis, Maxwell Fishelson, Noah Golowich]
+title: "From external to swap regret 2.0: an efficient reduction for large action spaces"
+booktitle: Proceedings of the 56th Annual ACM Symposium on Theory of Computing (STOC)
+publisher: ACM
+year: 2024
+pages: 1216-1222
+doi: 10.1145/3618260.3649681
+arxiv: "2310.19786"
+open: true
+note: Gives a reduction from swap regret to external regret that does not need a finite set of actions. With N experts it makes the average swap regret at most epsilon after (log N) to the power O~(1/epsilon) rounds, and a lower bound says that the number of rounds must be of order N/epsilon^2 or exponential in 1/epsilon. Opened in arXiv version 4; title and pages verified through Crossref.
