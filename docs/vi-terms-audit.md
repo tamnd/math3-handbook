@@ -8845,6 +8845,8 @@ Words that need a choice:
 | lattice (in K²) | dàn, as in T4. Lưới is not used |
 | deck of cards; card; picture | bộ bài; lá bài; hình |
 | schoolgirl; row; day | nữ sinh; hàng; ngày |
+| Non-Desarguesian planes (title of Chapter 6) | mặt phẳng không Desargues; in the text also mặt phẳng không phải là mặt phẳng Desargues. Phi Desargues is not used |
+| imaginary units of the octonions | đơn vị ảo; phần tử đơn vị stays for the identity element |
 | "stated"; "open" | "chỉ phát biểu"; "còn mở" with the date |
 | Desargues, Pappus, Moulton, Baer, Hessenberg, Veblen, Young, von Staudt, Birkhoff, von Neumann, Bruck, Ryser, Segre, Singer, Hall, Hughes, Moufang, Lenz, Barlotti, Klein, Higman, Cayley, Dickson, Feit, Coxeter, Tits, Matsumoto, Bruhat, Iwahori, Ihara, Nagao | the names as in the English text, without Vietnamese spelling |
 
