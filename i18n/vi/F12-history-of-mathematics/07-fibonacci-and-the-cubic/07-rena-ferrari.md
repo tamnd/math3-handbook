@@ -72,7 +72,7 @@ for _, s := range []float64{1, -1} { // x^2 + y = s (m x - k)
 }
 ```
 
-Với bài toán của Colla, chương trình trả về $y = 10.009791228535$ và hai nghiệm thực ở trên. A5 phát biểu phương pháp này trong @alg:kumm-ferrari, chứng minh nó bằng phương trình bậc ba của @thm:kumm-quartic, và giải một phương trình bậc bốn trong @ex:kumm-ferrari. Bài tập @exr:kumm-ars-magna của nó là bài toán của Colla.
+Với bài toán của Colla, chương trình trả về $y = 10.009791228535$ và hai nghiệm thực ở trên. A5 phát biểu phương pháp này trong @alg:kumm-ferrari, chứng minh nó bằng phương trình bậc ba của @thm:kumm-quartic, và giải một phương trình bậc bốn trong @ex:kumm-ferrari. @exr:kumm-ars-magna của nó là bài toán của Colla.
 
 *Phát biểu lại mất đi những gì.* Ferrari làm việc với một bài toán, với các số hạng dương ở mỗi vế của phương trình. Dạng hiện đại xử lý mọi phương trình bậc bốn cùng một lúc bằng một phương trình bậc ba mà các nghiệm có thể là số phức. Nó cũng che giấu một bước mà Cardano nêu tên: ông giải phương trình bậc ba “per 17m capitulum”, bằng quy tắc của chương XVII, và chỉ in giá trị của nghiệm [@cardano1545, fol. 74r].
 
