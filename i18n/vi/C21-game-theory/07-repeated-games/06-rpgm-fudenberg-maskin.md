@@ -1,18 +1,18 @@
 ---
 title: "Định lý dân gian"
 source: content/C21-game-theory/07-repeated-games/06-rpgm-fudenberg-maskin.md
-source_hash: "415ca130"
+source_hash: "aee5f49e"
 translator: agent
 reviewed_by: ""
 ---
 
-Sự trừng phạt nặng nhất mà những người khác có thể áp lên người chơi $i$ là lợi ích minmax $w_i$ của anh. Theo @prop:rpgm-minmax-bound, không cân bằng nào cho ít hơn. **Định lý dân gian** của Fudenberg và Maskin nói rằng, với các người chơi kiên nhẫn, cận này là cận duy nhất: mọi điểm của $V^{*}$ là một lợi ích của cân bằng hoàn hảo trò chơi con. Khó khăn là việc minmax một người chơi thường tốn kém đối với những người trừng phạt. Một người trừng phạt được yêu cầu trừng phạt mãi mãi sẽ muốn dừng lại, nên lời đe dọa sẽ không đáng tin. Vì thế các chứng minh chỉ trừng phạt trong một số kỳ cố định, rồi cho những người trừng phạt một lý do để thực hiện sự trừng phạt.
+Sự trừng phạt nặng nhất mà những người khác có thể áp lên người chơi $i$ là lợi ích minmax $w_i$ của anh. Theo @prop:rpgm-minmax-bound, không cân bằng nào cho ít hơn. **Định lý dân gian** (folk theorem) của Fudenberg và Maskin nói rằng, với các người chơi kiên nhẫn, cận này là cận duy nhất: mọi điểm của $V^{*}$ là một lợi ích của cân bằng hoàn hảo trò chơi con. Khó khăn là việc minmax một người chơi thường tốn kém đối với những người trừng phạt. Một người trừng phạt được yêu cầu trừng phạt mãi mãi sẽ muốn dừng lại, nên lời đe dọa sẽ không đáng tin. Vì thế các chứng minh chỉ trừng phạt trong một số kỳ cố định, rồi cho những người trừng phạt một lý do để thực hiện sự trừng phạt.
 
 ## Các giả thiết
 
 Ta giữ thiết bị công khai của @sec:rpgm-friedman. Ta cũng giả sử rằng những người trừng phạt có thể được theo dõi: mỗi bộ minmax $m^j$ của @def:rpgm-minmax có thể được chọn với một hành động *thuần* $m^j_i$ với mỗi $i \ne j$. Hành động $m^j_j$ của người chơi bị trừng phạt là một phản ứng tốt nhất thuần với $m^j_{-j}$, nên $u_j(m^j) = w_j$.
 
-Nếu các hành động minmax phải là hỗn hợp, các chứng minh như vậy vẫn dùng được khi các người chơi thấy các hành động hỗn hợp mà những người trừng phạt dùng. Điều này xảy ra, chẳng hạn, khi các thiết bị ngẫu nhiên của các người chơi được thấy sau mỗi kỳ. Một cách hình thức, thêm mỗi hành động hỗn hợp $m^j_i$ thành một hành động thuần mới của người chơi $i$, với các lợi ích của mở rộng hỗn hợp. Điều này không làm đổi các lợi ích minmax và cũng không làm đổi tập khả thi, vì một hỗn hợp của các hành động hỗn hợp lại là một hành động hỗn hợp và $u(\alpha) \in V$. Fudenberg và Maskin đặt giả thiết này trong các định lý chính của họ [@fudenberg1986, p. 536], và ta trở lại nó ở cuối mục.
+Nếu các hành động minmax phải là hỗn hợp, các chứng minh đó vẫn dùng được khi các người chơi thấy các hành động hỗn hợp mà những người trừng phạt dùng. Điều này xảy ra, chẳng hạn, khi các thiết bị ngẫu nhiên của các người chơi được thấy sau mỗi kỳ. Một cách hình thức, thêm mỗi hành động hỗn hợp $m^j_i$ thành một hành động thuần mới của người chơi $i$, với các lợi ích của mở rộng hỗn hợp. Điều này không làm đổi các lợi ích minmax và cũng không làm đổi tập khả thi, vì một hỗn hợp của các hành động hỗn hợp lại là một hành động hỗn hợp và $u(\alpha) \in V$. Fudenberg và Maskin đặt giả thiết này trong các định lý chính của họ [@fudenberg1986, p. 536], và ta trở lại nó ở cuối mục.
 
 ::: theorem thm:rpgm-fudenberg-maskin (Định lý dân gian của Fudenberg và Maskin) {lean="none: không dự định nối với Lean"}
 Giả sử các giả thiết ở trên đúng.
@@ -25,7 +25,7 @@ Kế hoạch của chứng minh là như sau.
 
 - Một sự đi lệch khỏi đường đi được theo sau bởi một sự trừng phạt dài $L$ kỳ, với một số $L$ không phụ thuộc vào $\delta$.
 - $L$ được chọn đủ lớn để sự mất mát trong sự trừng phạt vượt quá mọi phần được lợi của một kỳ.
-- Mỗi người trừng phạt phải thích trừng phạt hơn. Với hai người chơi, sự trừng phạt là lẫn nhau, và một sự đi lệch chỉ làm nó bắt đầu lại. Với nhiều người chơi hơn, những người trừng phạt nhận một phần thưởng nhỏ $\varepsilon$ sau sự trừng phạt, điều mà số chiều của $V$ làm cho khả thi.
+- Mỗi người trừng phạt phải thích trừng phạt hơn. Với hai người chơi, sự trừng phạt là lẫn nhau, và một sự đi lệch chỉ làm nó bắt đầu lại. Với nhiều người chơi hơn, những người trừng phạt nhận một phần thưởng nhỏ sau sự trừng phạt ($\frac12 \rho$ trong chứng minh), điều mà số chiều của $V$ làm cho khả thi.
 - Mọi điều kiện đều ngặt tại $\delta = 1$, và tính liên tục theo $\delta$ hoàn tất chứng minh.
 
 Cả hai phần dùng một thiết bị $(\Omega, \pi)$ có thể thực hiện một vài phép rút thăm cùng một lúc. Nếu cần các phép rút thăm $\lambda^0, \dots, \lambda^n$ trên các bộ thuần, cho $\omega = (\omega^0, \dots, \omega^n)$ có các tọa độ độc lập, với $\omega^l$ có luật $\lambda^l$. Một trạng thái cần phép rút thăm $\lambda^l$ đọc tọa độ $\omega^l$. Ta viết $M_i = \overline{u}_i - \underline{u}_i$.
@@ -87,7 +87,7 @@ Phần 2 có thể sai khi không có điều kiện về số chiều. Fudenber
 
 Fudenberg và Maskin chứng minh phần 2 cho mọi điểm của $V^{*}$, với một điểm phụ $v'$ trong phần trong của $V^{*}$ nằm dưới $v$ ở mỗi tọa độ [@fudenberg1986, p. 544]. Ta chỉ chứng minh nó cho các điểm trong của $V$, nơi một điểm như vậy dễ tìm. Vì các điểm trong của $V$ trù mật trong $V$, phiên bản của ta vẫn cho thấy mỗi điểm của $V^{*}$ là một giới hạn của các lợi ích cân bằng của các người chơi kiên nhẫn.
 
-Có thể bỏ giả thiết rằng các hành động hỗn hợp được thấy. Fudenberg và Maskin chứng minh rằng phần 2 đúng khi các người chơi chỉ thấy các hành động (Định lý 5 của họ). Khi đó những người trừng phạt trộn như bộ minmax yêu cầu, và các phần thưởng về sau làm cho họ bàng quan giữa các hành động trong giá [@fudenberg1986, pp. 552 and 553]. Họ cũng phát biểu rằng phần 1 đúng khi không có giả thiết này, và bỏ qua các chi tiết [@fudenberg1986, p. 554]. Với ba người chơi trở lên, những người khác đôi khi có thể giữ một người chơi dưới $w_i$ bằng cách cùng nhau rút các hành động của mình một cách bí mật. Fudenberg và Maskin loại trừ các sự trừng phạt tương quan như vậy [@fudenberg1986, p. 536], và ta cũng vậy (@exr:rpgm-correlated-punishers).
+Có thể bỏ giả thiết rằng các hành động hỗn hợp được thấy. Fudenberg và Maskin chứng minh rằng phần 2 đúng khi các người chơi chỉ thấy các hành động (Định lý 5 của họ). Khi đó những người trừng phạt trộn như bộ minmax yêu cầu, và các phần thưởng về sau làm cho họ bàng quan giữa các hành động trong giá của hành động hỗn hợp [@fudenberg1986, pp. 552 and 553]. Họ cũng phát biểu rằng phần 1 đúng khi không có giả thiết này, và bỏ qua các chi tiết [@fudenberg1986, p. 554]. Với ba người chơi trở lên, những người khác đôi khi có thể giữ một người chơi dưới $w_i$ bằng cách cùng nhau rút các hành động của mình một cách bí mật. Fudenberg và Maskin loại trừ các sự trừng phạt tương quan như vậy [@fudenberg1986, p. 536], và ta cũng vậy (@exr:rpgm-correlated-punishers).
 
 Các sự trừng phạt trong các chứng minh của ta chỉ phụ thuộc vào lịch sử qua pha. Fudenberg và Maskin ghi nhận rằng công trình của Abreu cho thấy, khi có chiết khấu, các sự trừng phạt đơn giản như vậy không mất gì [@fudenberg1986, p. 541]. Bài báo của Abreu xây dựng lý thuyết của các cân bằng hoàn hảo trò chơi con trong các chiến lược thuần dựa trên các bộ luật trừng phạt tối ưu và các bộ chiến lược đơn giản [@abreu1988].
 

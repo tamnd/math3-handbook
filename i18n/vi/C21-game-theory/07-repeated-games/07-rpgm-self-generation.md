@@ -14,7 +14,7 @@ $$ (1 - \delta) u_i(a) + \delta \gamma_i(a) \ge (1 - \delta) u_i(a_i', a_{-i}) +
 với mỗi người chơi $i$ và mỗi $a_i' \in A_i$. Giá trị của nó là $(1 - \delta) u(a) + \delta \gamma(a)$. Một vectơ $x$ là **cưỡng chế được** đối với $W$ nếu nó là giá trị của một cặp chấp nhận được. Ta viết $B(W)$ cho tập các vectơ này. Tập $W$ là **tự sinh** nếu $W \subset B(W)$.
 :::
 
-Đọc $\gamma(a')$ là lợi ích tiếp diễn mà các người chơi được hứa sau bộ $a'$. Tính chấp nhận được nói rằng không ai được lợi bởi một sự lệch một bước khỏi $a$ trong kỳ đầu tiên. Ánh xạ $B$ là đơn điệu: nếu $W \subset W'$, thì $B(W) \subset B(W')$, vì một cặp chấp nhận được đối với $W$ thì chấp nhận được đối với $W'$.
+Đọc $\gamma(a')$ là lợi ích tiếp diễn mà các người chơi được hứa sau bộ $a'$. Tính chấp nhận được nói rằng không ai được lợi bởi một sự đi lệch một bước khỏi $a$ trong kỳ đầu tiên. Ánh xạ $B$ là đơn điệu: nếu $W \subset W'$, thì $B(W) \subset B(W')$, vì một cặp chấp nhận được đối với $W$ thì chấp nhận được đối với $W'$.
 
 ::: theorem thm:rpgm-self-generation (Sự tự sinh) {lean="none: không dự định nối với Lean"}
 Cố định $\delta \in (0, 1)$.
@@ -48,7 +48,7 @@ Các tập lớn hơn cho nhiều hơn. Với $\delta = \frac34$, cho $L$ là đ
 :::
 
 ::: figure fig:rpgm-self-generation {fig=c21-rpgm-self-generation width=0.55}
-Sự tự sinh trong thế lưỡng nan của người tù với $\delta = \frac34$. Điểm $x = (4, \frac32)$ trên đoạn thẳng $L$ là giá trị $\frac14 u(D, C) + \frac34 \gamma$ với $u(D, C) = (5, 0)$ và lời hứa $\gamma = (\frac{11}{3}, 2)$, điểm này lại nằm trên $L$. Hai đoạn thẳng đậm và điểm $(1, 1)$ lập thành một tập tự sinh. Tứ giác tô đậm chứa các lợi ích khả thi và hợp lý cá nhân.
+Sự tự sinh trong thế lưỡng nan của người tù với $\delta = \frac34$. Điểm $x = (4, \frac32)$ trên đoạn thẳng $L$ là giá trị $\frac14 u(D, C) + \frac34 \gamma$ với $u(D, C) = (5, 0)$ và lời hứa $\gamma = (\frac{11}{3}, 2)$, điểm này lại nằm trên $L$. Hai đoạn thẳng đậm và điểm $(1, 1)$ lập thành một tập tự sinh. Tứ giác tô bóng chứa các lợi ích khả thi và hợp lý cá nhân.
 :::
 
 Abreu, Pearce và Stacchetti đưa ra các ý tưởng này cho các trò chơi trong đó các người chơi chỉ thấy một tín hiệu công khai về các hành động. Họ định nghĩa ánh xạ $B$ cho bối cảnh đó và chứng minh hai kết quả. Một tập tự sinh bị chặn $W$ có $B(W) \subset V$, trong đó $V$ bây giờ là tập các lợi ích cân bằng của họ (Định lý 1 của họ), và $V = B(V)$ (Định lý 2 của họ). Gộp lại, các kết quả này nói rằng $V$ là điểm bất động bị chặn lớn nhất của $B$ [@abreu1990, pp. 1047 to 1049]. Kandori mô tả tập các lợi ích cân bằng theo cùng cách, là tập bị chặn lớn nhất $W$ với $W \subset B(W)$ [@kandori2008, p. 10]. Với các trò chơi như vậy, Fudenberg, Levine và Maskin đã chứng minh một định lý dân gian. Điều kiện chính của nó đòi hỏi các bộ hành động mà tại đó, với hai người chơi bất kỳ, không sự đi lệch nào của người này và không sự đi lệch nào của người kia cho cùng một luật của kết quả công khai [@fudenberg1994].

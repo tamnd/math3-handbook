@@ -14,11 +14,11 @@ Kandori giải thích cái tên "định lý dân gian": các nhà lý thuyết 
 
 Zamir ghi công định lý cav u cho Aumann và Maschler, trong các báo cáo năm 1967 [@zamir1992, pp. 124 and 125]. Renault ghi năm của định lý của Aumann và Maschler là 1966 và phát biểu nó với giá trị đều [@renault2015]. Chứng minh của chúng tôi đi theo Mệnh đề 3.2 của Zamir về phép tách và chứng minh cận của ông [@zamir1992, pp. 118 to 125]. Chúng tôi đã đọc các Mục 1 đến 3 và một phần của các Mục 4 và 5 của Zamir, và Mục 2.4 của các ghi chép của Renault.
 
-Stanford Encyclopedia cho biết rằng Flood và Dresher đã tiến hành thí nghiệm đầu tiên với thế lưỡng nan của người tù năm 1950, với một trăm vòng liên tiếp. Nó cũng cho biết rằng câu chuyện về những người tù là của Tucker [@kuhn2025a]. Cùng bài viết đó nói rằng cái tên "thế lưỡng nan của người tù" xuất hiện lần đầu trên sách in trong cuốn sách của Luce và Raiffa năm 1957. Chúng tôi không mở cuốn sách đó.
+Stanford Encyclopedia cho biết rằng Flood và Dresher đã tiến hành thí nghiệm đầu tiên với thế lưỡng nan của người tù năm 1950, với một trăm vòng liên tiếp. Nó cũng cho biết rằng câu chuyện về những người tù là của Tucker [@kuhn2025a]. Cùng bài viết đó nói rằng cái tên "thế lưỡng nan của người tù" lần đầu xuất hiện trên bản in, trong cuốn sách của Luce và Raiffa năm 1957. Chúng tôi không mở cuốn sách đó.
 
 ## Đi tiếp từ đây
 
-Chương 8 chuyển từ các cân bằng sang việc học: các người chơi theo các quy tắc đơn giản về sự hối tiếc đạt đến các cân bằng tương quan trong dài hạn. Các trò chơi ngẫu nhiên, mà các trò chơi lặp là trường hợp có một trạng thái, tiếp tục mạch ý của @sec:zsum-stochastic.
+Chương 8 chuyển từ các cân bằng sang việc học: các người chơi theo các quy tắc đơn giản dựa trên độ hối tiếc đạt đến các cân bằng tương quan trong dài hạn. Các trò chơi ngẫu nhiên, mà các trò chơi lặp là trường hợp có một trạng thái, tiếp tục mạch ý của @sec:zsum-stochastic.
 
 ## Sách khác
 

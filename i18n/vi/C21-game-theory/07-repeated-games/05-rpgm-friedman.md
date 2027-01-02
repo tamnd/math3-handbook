@@ -43,7 +43,7 @@ Trong thế lưỡng nan của người tù, lấy $e = (1, 1)$, lợi ích củ
 Vậy bộ chiến lược là một cân bằng hoàn hảo trò chơi con khi và chỉ khi $\delta \ge \frac45$. Cận $\frac{10}{11}$ của định lý là an toàn nhưng không sắc. Người chơi 2 có biên nhỏ hơn $v_2 - e_2 = \frac12$, nên anh cần kiên nhẫn hơn.
 :::
 
-Trong thế lưỡng nan của người tù, cân bằng giai đoạn cho $e = w = (1, 1)$. Vậy @thm:rpgm-friedman đã cho mọi điểm của $V^{*}$, tập tô đậm của @fig:rpgm-opening. Điều tương tự đúng với trận chiến giới tính của @ex:rpgm-bos, với cân bằng hỗn hợp, mà với nó $e = w = (\frac23, \frac23)$. Tuy nhiên, trong nhiều trò chơi, mọi cân bằng giai đoạn đều cho một người chơi nào đó nhiều hơn lợi ích minmax của anh. Khi đó các lợi ích nằm giữa $w$ và $e$ cần các sự trừng phạt nặng hơn, và đó là đề tài của @sec:rpgm-fudenberg-maskin.
+Trong thế lưỡng nan của người tù, cân bằng giai đoạn cho $e = w = (1, 1)$. Vậy @thm:rpgm-friedman đã cho mọi điểm của $V^{*}$, tập tô bóng của @fig:rpgm-opening. Điều tương tự đúng với trận chiến giới tính của @ex:rpgm-bos, với cân bằng hỗn hợp, mà với nó $e = w = (\frac23, \frac23)$. Tuy nhiên, trong nhiều trò chơi, mọi cân bằng giai đoạn đều cho một người chơi nào đó nhiều hơn lợi ích minmax của anh. Khi đó các lợi ích nằm giữa $w$ và $e$ cần các sự trừng phạt nặng hơn, và đó là đề tài của @sec:rpgm-fudenberg-maskin.
 
 Khi không có thiết bị công khai, các người chơi vẫn có thể đạt $v = u(a)$ với một bộ thuần $a$, bằng cách chơi $a$ trong mọi kỳ (@exr:rpgm-friedman-pure). Với các điểm khác của $V$, Fudenberg và Maskin ghi nhận rằng các người chơi có thể lần lượt chơi các bộ thuần, với các tần suất đúng. Phương pháp này đưa các lợi ích về trong phạm vi $\varepsilon$ của $v$ với mỗi $\varepsilon > 0$ [@fudenberg1986, p. 537].
 

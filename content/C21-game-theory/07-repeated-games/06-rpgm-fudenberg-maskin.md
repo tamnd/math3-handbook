@@ -21,7 +21,7 @@ The plan of the proof is this.
 
 - A deviation from the path is followed by a punishment of $L$ periods, with a number $L$ that does not depend on $\delta$.
 - $L$ is chosen so large that the loss in the punishment exceeds any gain of one period.
-- Each punisher must prefer to punish. For two players, the punishment is mutual, and a deviation only restarts it. For more players, the punishers get a small reward $\varepsilon$ after the punishment, which the dimension of $V$ makes possible.
+- Each punisher must prefer to punish. For two players, the punishment is mutual, and a deviation only restarts it. For more players, the punishers get a small reward after the punishment ($\frac12 \rho$ in the proof), which the dimension of $V$ makes possible.
 - All conditions are strict at $\delta = 1$, and continuity in $\delta$ finishes the proof.
 
 Both parts use a device $(\Omega, \pi)$ that can realize a few lotteries at once. If the lotteries $\lambda^0, \dots, \lambda^n$ over pure profiles are needed, let $\omega = (\omega^0, \dots, \omega^n)$ have independent coordinates, with $\omega^l$ of the law $\lambda^l$. A state that needs the lottery $\lambda^l$ reads the coordinate $\omega^l$. We write $M_i = \overline{u}_i - \underline{u}_i$.

@@ -76,12 +76,12 @@ Cho $\sigma$ là một cân bằng Nash, và giả sử rằng tại một lịc
 
 ::: solution exr:rpgm-tft-never
 1. Chiến lược ăn miếng trả miếng chơi $C$ trong các kỳ chẵn và $D$ trong các kỳ lẻ, vì nó chép người chơi 1 chậm một kỳ. Vậy người chơi 1 nhận $10, 0, 10, 0, \dots$, với lợi ích $(1 - \delta) \cdot 10/(1 - \delta^2) = 10/(1 + \delta)$.
-2. $10/(1 + \delta) > 5 > 4$ với mọi $\delta < 1$, nên trước chiến lược ăn miếng trả miếng, chiến lược này tốt hơn chiến lược ăn miếng trả miếng. Chiến lược trừng phạt vĩnh viễn cần $\delta \ge \frac34$ theo @exr:rpgm-grim-general.
+2. $10/(1 + \delta) > 5 > 4$ với mọi $\delta < 1$, nên khi đối đầu với chiến lược ăn miếng trả miếng, chiến lược này tốt hơn chính chiến lược ăn miếng trả miếng. Chiến lược trừng phạt vĩnh viễn cần $\delta \ge \frac34$ theo @exr:rpgm-grim-general.
 3. Sự luân phiên cho $(T + \delta S)/(1 + \delta)$, số này lớn hơn $R$ khi và chỉ khi $T - R > \delta (R - S)$. Nếu $T + S > 2 R$, thì $T - R > R - S > \delta (R - S)$ với mọi $\delta < 1$.
 :::
 
 ::: solution exr:rpgm-correlated-punishers
-1. Cho người chơi 1 và 2 chơi $a$ với các xác suất $p$ và $q$. Khi đó $L$ cho $1 - (1 - p)(1 - q)$ và $R$ cho $1 - p q$, và số lớn hơn là $1 - \min(p q, (1 - p)(1 - q))$. Vì $p (1 - p) \le \frac14$ và $q (1 - q) \le \frac14$, số nhỏ nhất nhiều nhất bằng $\sqrt{p q (1 - p)(1 - q)} \le \frac14$. Vậy người chơi 3 nhận ít nhất $\frac34$, với dấu bằng tại $p = q = \frac12$, và $w_3 = \frac34$.
+1. Cho người chơi 1 và 2 chơi $a$ với các xác suất $p$ và $q$. Khi đó $L$ cho $1 - (1 - p)(1 - q)$ và $R$ cho $1 - p q$, và số lớn hơn là $1 - \min(p q, (1 - p)(1 - q))$. Vì $p (1 - p) \le \frac14$ và $q (1 - q) \le \frac14$, số nhỏ hơn nhiều nhất bằng $\sqrt{p q (1 - p)(1 - q)} \le \frac14$. Vậy người chơi 3 nhận ít nhất $\frac34$, với dấu bằng tại $p = q = \frac12$, và $w_3 = \frac34$.
 2. $L$ cho $1$ chỉ khi ra mặt ngửa và $R$ chỉ khi ra mặt sấp, nên mỗi hành động cho $\frac12$.
 3. Chứng minh của phần 2 dùng điều sau: khi biết những gì người chơi $i$ thấy, những người khác rút các hành động của họ một cách độc lập. Với một biến cố chung bí mật, các hành động của họ tương quan khi biết những gì người chơi 3 thấy, và cận $w_3$ trên các hành động hỗn hợp độc lập không còn áp dụng được. Fudenberg và Maskin loại trừ các sự trừng phạt như vậy [@fudenberg1986, p. 536].
 :::
@@ -181,7 +181,7 @@ theorem grim_trigger (δ : ℝ) (h0 : 0 ≤ δ) (h1 : δ < 1) :
 
    Cũng các cặp đó, với hai người chơi đổi vai cho nhau, dùng được trên $L'$, và $(1, 1)$ là giá trị của $(D, D)$ với $\gamma \equiv (1, 1)$. Mọi lời hứa đều nằm trong $W$, nên $W \subset B(W)$.
 2. $W$ bị chặn, nên @thm:rpgm-self-generation cho $W \subset B(W) \subset \mathcal{E}(\frac34)$.
-3. Bao lồi của $W$ là $Q$, vì $W$ chứa bốn đỉnh của $Q$. Vậy $v = \sum_k \lambda_k x_k$ với $x_k \in W$ và nhiều nhất ba số hạng, theo @thm:cvxs-caratheodory. Lấy thiết bị $\pi(k) = \lambda_k$. Trong kỳ $0$, nó rút $k$, rồi các người chơi đi theo một cân bằng hoàn hảo trò chơi con thuần với lợi ích $x_k$ và bỏ qua các lần rút về sau. Mọi phần tiếp diễn là một phần tiếp diễn của một trong các cân bằng này, và trong kỳ $0$, phép thử là phép thử của cân bằng đó tại $\varnothing$. Vậy theo @prop:rpgm-one-shot, bộ chiến lược là hoàn hảo trò chơi con, với lợi ích $v$. Cùng với $E(\frac34) \subset Q$ từ @exr:rpgm-limit-pd, các lợi ích đúng là các điểm của $Q$.
+3. Bao lồi của $W$ là $Q$, vì $W$ chứa bốn đỉnh của $Q$. Vậy $v = \sum_k \lambda_k x_k$ với $x_k \in W$ và nhiều nhất ba số hạng, theo @thm:cvxs-caratheodory. Lấy thiết bị $\pi(k) = \lambda_k$. Trong kỳ $0$, nó rút $k$, rồi các người chơi đi theo một cân bằng hoàn hảo trò chơi con thuần với lợi ích $x_k$ và bỏ qua các lần rút về sau. Mọi phần tiếp diễn là một phần tiếp diễn của một trong các cân bằng này, và trong kỳ $0$, phép thử là phép thử của cân bằng đó tại $\varnothing$. Vậy theo @prop:rpgm-one-shot, bộ chiến lược là hoàn hảo trò chơi con, với lợi ích $v$. Cùng với $E(\frac34) \subset Q$ từ @exr:rpgm-limit-pd, các lợi ích chính là các điểm của $Q$.
 :::
 
 ::: solution exr:rpgm-concave-u

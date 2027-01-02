@@ -49,7 +49,7 @@ Trong trò chơi giai đoạn dưới đây, mỗi người chơi chọn $C$, $D
 :::
 
 ::: exercise exr:rpgm-friedman-pure {level=2}
-Cho thiết bị công khai có một điểm, để không có ngẫu nhiên hóa công khai. Cho $\alpha$ là một cân bằng Nash của mở rộng hỗn hợp của $G$ với $e = u(\alpha)$, và cho $a$ là một bộ thuần với $u_i(a) > e_i$ với mỗi $i$. Đặt $d_i = \max_{a_i'} u_i(a_i', a_{-i})$. Bộ chiến lược chơi $a$ cho đến khi một bộ khác $a$ xuất hiện, và chơi $\alpha$ sau đó. Chứng minh rằng nó là một cân bằng hoàn hảo trò chơi con khi và chỉ khi
+Cho thiết bị công khai có một điểm, nên không có ngẫu nhiên hóa công khai. Cho $\alpha$ là một cân bằng Nash của mở rộng hỗn hợp của $G$ với $e = u(\alpha)$, và cho $a$ là một bộ thuần với $u_i(a) > e_i$ với mỗi $i$. Đặt $d_i = \max_{a_i'} u_i(a_i', a_{-i})$. Bộ chiến lược chơi $a$ cho đến khi một bộ khác $a$ xuất hiện, và chơi $\alpha$ sau đó. Chứng minh rằng nó là một cân bằng hoàn hảo trò chơi con khi và chỉ khi
 $$ \delta \ge \max_{i \in N} \frac{d_i - u_i(a)}{d_i - e_i} . $$
 :::
 
@@ -82,7 +82,7 @@ Ba người chơi, mỗi người chọn $1$ hoặc $2$. Nếu cả ba chọn c�
 
 1. Chứng minh rằng $w = (0, 0, 0)$ và $V$ là đoạn thẳng từ $(0, 0, 0)$ đến $(1, 1, 1)$.
 2. Cho mỗi người chơi $i$ dùng hành động hỗn hợp chơi $1$ với xác suất $p_i$. Chứng minh rằng một người chơi nào đó có một hành động cho anh ít nhất $\frac14$.
-3. Cố định $\delta$ và một thiết bị công khai, và cho $\beta$ là cận dưới đúng của các lợi ích của người chơi 1 trên các cân bằng hoàn hảo trò chơi con của $G^\infty(\delta)$. Chứng minh rằng $\beta \ge (1 - \delta) \frac14 + \delta \beta$, để $\beta \ge \frac14$. Vậy không cân bằng hoàn hảo trò chơi con nào cho ít hơn $\frac14$, và kết luận của phần 2 của @thm:rpgm-fudenberg-maskin sai với trò chơi này, trò chơi có $V$ không có điểm trong nào.
+3. Cố định $\delta$ và một thiết bị công khai, và cho $\beta$ là cận dưới đúng của các lợi ích của người chơi 1 trên các cân bằng hoàn hảo trò chơi con của $G^\infty(\delta)$. Chứng minh rằng $\beta \ge (1 - \delta) \frac14 + \delta \beta$, nên $\beta \ge \frac14$. Vậy không cân bằng hoàn hảo trò chơi con nào cho ít hơn $\frac14$, và kết luận của phần 2 của @thm:rpgm-fudenberg-maskin sai với trò chơi này, trò chơi có $V$ không có điểm trong nào.
 :::
 
 ::: exercise exr:rpgm-self-generating-pd {level=2}
@@ -105,7 +105,7 @@ Trong bối cảnh của @sec:rpgm-cav-u, giả sử $u$ lõm.
 Cho $K = \{ 1, 2 \}$, $p = \frac12$ và
 $$ G^1 = \begin{pmatrix} 3 & -1 \\ -3 & 1 \end{pmatrix} , \qquad G^2 = \begin{pmatrix} 2 & -2 \\ -2 & 2 \end{pmatrix} . $$
 
-1. Chứng minh rằng $u(p) = 0$ với mọi $p$, để $\operatorname{cav} u = 0$.
+1. Chứng minh rằng $u(p) = 0$ với mọi $p$, nên $\operatorname{cav} u = 0$.
 2. Cố định $n$ và đặt $\varepsilon = 1/(20 \sqrt{n})$. Trong mọi kỳ, người chơi 1 chơi hàng trên với xác suất $\frac12 + \varepsilon$ trong trạng thái 1 và $\frac12 - \varepsilon$ trong trạng thái 2, độc lập với quá khứ. Cho $q_t$ là niềm tin của người chơi 2 vào trạng thái 1 trước kỳ $t$. Chứng minh rằng, khi biết lịch sử, khoản trả kỳ vọng trong kỳ $t$ ít nhất bằng $\varepsilon (1 - 10 \lvert q_t - \frac12 \rvert)$.
 3. Chứng minh rằng $\lvert q_{t + 1} - q_t \rvert \le \varepsilon/(1 - 2 \varepsilon)$, và suy ra $\mathbb{E} \lvert q_t - \frac12 \rvert \le \sqrt{n} \, \varepsilon/(1 - 2 \varepsilon)$.
 4. Kết luận rằng $v_n(\frac12) \ge 1/(45 \sqrt{n})$. Vậy bậc $1/\sqrt{n}$ trong @thm:rpgm-cav-u không thể cải thiện được.

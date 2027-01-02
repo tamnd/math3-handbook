@@ -52,7 +52,7 @@ $$ w_i = \min_{\alpha_{-i}} \ \max_{a_i \in A_i} u_i(a_i, \alpha_{-i}) , $$
 trong đó $\alpha_{-i}$ chạy trên các bộ $(\alpha_j)_{j \ne i}$ gồm các hành động hỗn hợp *độc lập* của những người khác. Vectơ $w = (w_1, \dots, w_n)$ là *điểm minmax*. Một bộ $m^i$ là một *bộ minmax chống lại* $i$ nếu $m^i_{-i}$ đạt cực tiểu và $m^i_i$ là một phản ứng tốt nhất với nó, để $u_i(m^i) = w_i$.
 :::
 
-Cực tiểu tồn tại. Ánh xạ $\alpha_{-i} \mapsto \max_{a_i} u_i(a_i, \alpha_{-i})$ là đa thức lớn nhất trong hữu hạn đa thức, nên nó liên tục. Tích của các đơn hình $\Delta(A_j)$ là [[compact-set|compact]]. Vì $u_i(\alpha_i, \alpha_{-i})$ tuyến tính theo $\alpha_i$, cực đại trên các hành động hỗn hợp $\alpha_i$ bằng cực đại trên các hành động thuần. Vậy $w_i$ là lợi ích nhỏ nhất mà những người khác có thể giữ người chơi $i$ ở mức đó, nếu mỗi người trong họ tự rút hành động của mình. Với hai người chơi, $w_1$ là giá trị của trò chơi ma trận có ma trận với các phần tử $u_1(a_1, a_2)$, theo @thm:zsum-minimax, và $w_2$ cũng như vậy với $u_2$. Với ba người chơi trở lên, những người khác có thể giữ người chơi $i$ thấp hơn nếu họ có thể cùng nhau rút các hành động của mình một cách bí mật (@exr:rpgm-correlated-punishers). *Lợi ích minmax thuần* $\min_{a_{-i}} \max_{a_i} u_i(a_i, a_{-i})$ ít nhất bằng $w_i$.
+Cực tiểu tồn tại. Ánh xạ $\alpha_{-i} \mapsto \max_{a_i} u_i(a_i, \alpha_{-i})$ là cực đại theo từng điểm của hữu hạn đa thức, nên nó liên tục. Tích của các đơn hình $\Delta(A_j)$ là [[compact-set|compact]]. Vì $u_i(\alpha_i, \alpha_{-i})$ tuyến tính theo $\alpha_i$, cực đại trên các hành động hỗn hợp $\alpha_i$ bằng cực đại trên các hành động thuần. Vậy $w_i$ là mức lợi ích thấp nhất mà những người khác có thể giữ người chơi $i$ xuống tới, nếu mỗi người trong họ tự rút hành động của mình. Với hai người chơi, $w_1$ là giá trị của trò chơi ma trận có ma trận với các phần tử $u_1(a_1, a_2)$, theo @thm:zsum-minimax, và $w_2$ cũng như vậy với $u_2$. Với ba người chơi trở lên, những người khác có thể giữ người chơi $i$ thấp hơn nếu họ có thể cùng nhau rút các hành động của mình một cách bí mật (@exr:rpgm-correlated-punishers). *Lợi ích minmax thuần* $\min_{a_{-i}} \max_{a_i} u_i(a_i, a_{-i})$ ít nhất bằng $w_i$.
 
 ::: definition def:rpgm-feasible (Các lợi ích khả thi và hợp lý cá nhân) {lean="none: không dự định nối với Lean"}
 Tập các **lợi ích khả thi** là bao lồi $V = \operatorname{conv} \{ u(a) : a \in A \}$ (@def:cvxs-convex-hull). Một vectơ $v \in \mathbb{R}^n$ là một **lợi ích hợp lý cá nhân** nếu $v_i \ge w_i$ với mỗi $i$, và là hợp lý cá nhân *ngặt* nếu $v_i > w_i$ với mỗi $i$. Ta viết $V^{*} = \{ v \in V : v_i > w_i \text{ với mọi } i \}$.
@@ -69,7 +69,7 @@ $V$ là tam giác có các đỉnh $(0, 0)$, $(2, 1)$ và $(1, 2)$, với các c
 :::
 
 ::: figure fig:rpgm-feasible {fig=c21-rpgm-feasible width=0.55}
-Trận chiến giới tính. Các lợi ích khả thi lập thành tam giác có các đỉnh $(0, 0)$, $(2, 1)$ và $(1, 2)$. Các đường nét đứt nằm tại các lợi ích minmax $w_1 = w_2 = \frac23$, và ngũ giác tô đậm chứa các lợi ích hợp lý cá nhân. Điểm $(\frac23, \frac23)$ là cân bằng hỗn hợp.
+Trận chiến giới tính. Các lợi ích khả thi lập thành tam giác có các đỉnh $(0, 0)$, $(2, 1)$ và $(1, 2)$. Các đường nét đứt nằm tại các lợi ích minmax $w_1 = w_2 = \frac23$, và ngũ giác tô bóng chứa các lợi ích hợp lý cá nhân. Điểm $(\frac23, \frac23)$ là cân bằng hỗn hợp.
 :::
 
 ::: example ex:rpgm-pd-sets (Thế lưỡng nan của người tù)

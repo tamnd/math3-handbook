@@ -12,7 +12,7 @@ Một chiến lược của trò chơi lặp là một quy tắc cho vô hạn l
 
 Cố định một bộ chiến lược $\sigma$ của $G^\infty(\delta)$, một lịch sử $h$ và một điểm $\omega \in \Omega$. Sau $(h, \omega)$, nếu các người chơi theo $\sigma$, người chơi $i$ kỳ vọng
 $$ V_i(\sigma \mid h, \omega) = \sum_{a \in A} \sigma(h, \omega)(a) \Bigl[ (1 - \delta) u_i(a) + \delta \, U_i\bigl( \sigma|_{h(\omega, a)} \bigr) \Bigr] . $$
-Theo @eq:rpgm-recursion cho $\sigma|_h$, $U_i(\sigma|_h) = \sum_\omega \pi(\omega) V_i(\sigma \mid h, \omega)$. Một *chiến lược lệch một bước* của người chơi $i$ tại $(h, \omega)$ là một chiến lược chỉ khác $\sigma_i$ tại một điểm $(h, \omega)$. Nếu nó chơi hành động $a_i' \in A_i$ ở đó, người chơi $i$ kỳ vọng sau $(h, \omega)$
+Theo @eq:rpgm-recursion cho $\sigma|_h$, $U_i(\sigma|_h) = \sum_\omega \pi(\omega) V_i(\sigma \mid h, \omega)$. Một *chiến lược lệch một bước* của người chơi $i$ tại $(h, \omega)$ là một chiến lược chỉ khác $\sigma_i$ tại đúng một điểm $(h, \omega)$. Nếu nó chơi hành động $a_i' \in A_i$ ở đó, người chơi $i$ kỳ vọng sau $(h, \omega)$
 $$ D_i(\sigma \mid h, \omega, a_i') = \sum_{a_{-i}} \sigma_{-i}(h, \omega)(a_{-i}) \Bigl[ (1 - \delta) u_i(a_i', a_{-i}) + \delta \, U_i\bigl( \sigma|_{h(\omega, (a_i', a_{-i}))} \bigr) \Bigr] , $$
 vì từ kỳ tiếp theo trở đi, mọi người chơi lại theo $\sigma$. Nếu chiến lược lệch chơi một hành động hỗn hợp $\alpha_i'$ tại $(h, \omega)$, giá trị của nó là $\sum_{a_i'} \alpha_i'(a_i') D_i(\sigma \mid h, \omega, a_i')$. Biểu thức này tuyến tính theo $\alpha_i'$, nên một chiến lược lệch một bước hỗn hợp chỉ được lợi nếu một chiến lược lệch một bước thuần nào đó được lợi.
 
@@ -52,7 +52,7 @@ Mọi bộ chiến lược đều có một ôtômát: lấy $Q = H$, $q^0 = \va
 
 Phần tiếp diễn $\sigma|_h$ là bộ chiến lược của cùng ôtômát đó khi nó bắt đầu trong trạng thái $q(h)$. Vậy các lợi ích tiếp diễn chỉ phụ thuộc vào trạng thái. Cho $V_i(q)$ là lợi ích của ôtômát khi bắt đầu trong $q$. Theo @eq:rpgm-recursion,
 $$ V_i(q) = \sum_\omega \pi(\omega) \sum_a f(q, \omega)(a) \Bigl[ (1 - \delta) u_i(a) + \delta \, V_i\bigl( \phi(q, \omega, a) \bigr) \Bigr] . $$ {#eq:rpgm-state-values}
-Vế phải, xem như một ánh xạ trên các hàm bị chặn $V_i$ trên $Q$, làm thay đổi hiệu lớn nhất của hai hàm theo thừa số $\delta < 1$. Vậy @eq:rpgm-state-values có đúng một nghiệm bị chặn, và nó là vectơ các lợi ích. Với $Q$ hữu hạn, nó là một hệ tuyến tính.
+Vế phải, xem như một ánh xạ trên các hàm bị chặn $V_i$ trên $Q$, làm hiệu lớn nhất của hai hàm co lại theo thừa số $\delta < 1$. Vậy @eq:rpgm-state-values có đúng một nghiệm bị chặn, và nó là vectơ các lợi ích. Với $Q$ hữu hạn, nó là một hệ tuyến tính.
 
 ::: corollary cor:rpgm-automaton (Phép thử cho các ôtômát) {lean="none: không dự định nối với Lean"}
 Bộ chiến lược của một ôtômát là một cân bằng hoàn hảo trò chơi con khi và chỉ khi, với mọi trạng thái đạt được $q$, mọi người chơi $i$, mọi $\omega \in \Omega$ và mọi $a_i' \in A_i$,

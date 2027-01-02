@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-- Trong trò chơi lặp $G^\infty(\delta)$, các người chơi chơi một trò chơi giai đoạn $G$ trong mọi kỳ, thấy các hành động trong quá khứ, và định giá một dòng lợi ích bằng tổng chuẩn hóa $(1 - \delta) \sum_t \delta^t x_t$ (@def:rpgm-repeated-game). Một thiết bị công khai cho phép họ rút một phép rút thăm chung trong mỗi kỳ.
+- Trong trò chơi lặp $G^\infty(\delta)$, các người chơi chơi một trò chơi giai đoạn $G$ trong mọi kỳ, thấy các hành động trong quá khứ, và định giá một dòng lợi ích bằng tổng chuẩn hóa $(1 - \delta) \sum_t \delta^t x_t$ (@def:rpgm-repeated-game). Một thiết bị công khai cho phép họ cùng rút thăm chung trong mỗi kỳ.
 - Mọi lợi ích cân bằng đều khả thi, tức là nằm trong bao lồi $V$ của các lợi ích giai đoạn, và hợp lý cá nhân, tức là ít nhất bằng lợi ích minmax $w_i$ của mỗi người chơi (@def:rpgm-minmax, @def:rpgm-feasible, @prop:rpgm-minmax-bound).
 - Một cân bằng giai đoạn được chơi sau mọi lịch sử là hoàn hảo trò chơi con (@lem:rpgm-stage-nash). Nếu trò chơi giai đoạn chỉ có một cân bằng, một sự lặp hữu hạn lần chỉ có cân bằng này (@prop:rpgm-finite-unique), nên thế lưỡng nan của người tù lặp $T$ lần không bao giờ có sự hợp tác.
 - Một bộ chiến lược là hoàn hảo trò chơi con khi và chỉ khi không chiến lược lệch một bước nào được lợi (@prop:rpgm-one-shot). Với một bộ chiến lược cho bởi một ôtômát, đây là một phép thử tại mỗi trạng thái đạt được (@cor:rpgm-automaton). Chiến lược trừng phạt vĩnh viễn trong thế lưỡng nan của người tù qua được phép thử khi và chỉ khi $\delta \ge \frac12$ (@ex:rpgm-grim), và chiến lược ăn miếng trả miếng không qua được nó với $\delta$ nào cả (@ex:rpgm-tft).
@@ -36,7 +36,7 @@ reviewed_by: ""
 | $V(q)$ | các lợi ích của một ôtômát bắt đầu trong trạng thái $q$ | @sec:rpgm-automata |
 | $e$ | vectơ lợi ích của một cân bằng giai đoạn | @sec:rpgm-friedman |
 | $M_i$ | độ trải $\overline{u}_i - \underline{u}_i$ của các lợi ích giai đoạn của người chơi $i$ | @sec:rpgm-fudenberg-maskin |
-| $L$, $\rho$, $x^j$ | độ dài của một sự trừng phạt, bán kính của một hình lập phương trong $V$, và lợi ích sau sự trừng phạt $j$ | @sec:rpgm-fudenberg-maskin |
+| $L$, $\rho$, $x^j$ | độ dài của một sự trừng phạt, bán kính của một hình lập phương trong $V$, và lợi ích sau sự trừng phạt người chơi $j$ | @sec:rpgm-fudenberg-maskin |
 | $\mathcal{E}(\delta)$ | các lợi ích của các cân bằng hoàn hảo trò chơi con thuần | @sec:rpgm-self-generation |
 | $B(W)$ | các lợi ích cưỡng chế được đối với $W$ | @sec:rpgm-self-generation |
 | $\Gamma_n(p)$ | trò chơi với thông tin không đầy đủ một phía, có $n$ kỳ | @sec:rpgm-cav-u |

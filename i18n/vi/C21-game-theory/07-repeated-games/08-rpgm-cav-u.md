@@ -36,7 +36,7 @@ Cho $f \colon \Delta(K) \to \mathbb{R}$ bị chặn. Một *phép tách* của $
 $$ \operatorname{cav} f(p) = \sup \Bigl\{ \sum_{l} \lambda_l f(p_l) : (p_l, \lambda_l)_l \text{ là một phép tách của } p \Bigr\} . $$
 :::
 
-::: lemma lem:rpgm-cav (Phép lõm hóa là hàm lõm nhỏ nhất nằm trên) {lean="none: không dự định nối với Lean"}
+::: lemma lem:rpgm-cav (Phép lõm hóa là hàm trội lõm nhỏ nhất) {lean="none: không dự định nối với Lean"}
 Cho $f \colon \Delta(K) \to \mathbb{R}$ bị chặn. Khi đó $\operatorname{cav} f$ là [[concave-function|lõm]], $\operatorname{cav} f \ge f$, và $\operatorname{cav} f \le g$ với mọi hàm lõm $g \ge f$. Một hàm lõm $g$ trên $\Delta(K)$ thỏa mãn $\mathbb{E} \, g(P) \le g(\mathbb{E} P)$ với mỗi điểm ngẫu nhiên $P$ của $\Delta(K)$ có hữu hạn giá trị.
 :::
 
@@ -103,7 +103,7 @@ Tại $p = \frac12$, $u = 0$ nhưng $\operatorname{cav} u = 1$, từ phép tách
 :::
 
 ::: figure fig:rpgm-cav-u {fig=c21-rpgm-cav-u width=0.6}
-Trò chơi tiết lộ một phần. Hàm $u$ có bốn mảnh và bằng không tại $p = 0, \frac12, 1$. Phép lõm hóa $\operatorname{cav} u$ của nó là đường nét đứt, với giá trị $1$ trên $[\frac14, \frac34]$. Tại $p = \frac12$, phép tách tối ưu đưa niềm tin của người chơi 2 đến $\frac14$ hoặc $\frac34$.
+Trò chơi tiết lộ một phần. Hàm $u$ có bốn mảnh và bằng 0 tại $p = 0, \frac12, 1$. Phép lõm hóa $\operatorname{cav} u$ của nó là đường nét đứt, với giá trị $1$ trên $[\frac14, \frac34]$. Tại $p = \frac12$, phép tách tối ưu đưa niềm tin của người chơi 2 đến $\frac14$ hoặc $\frac34$.
 :::
 
 ::: check chk:rpgm-cav-u
