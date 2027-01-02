@@ -148,7 +148,7 @@ Milnor and Stasheff prove the same result in the language of obstruction theory 
 *Spheres.* The sphere $S^{2m}$ has a CW structure with one cell in dimension $0$ and one in dimension $2m$. Its tangent bundle has $\langle e, [S^{2m}] \rangle = 2$, so it has no section without zeros. On $S^{2m+1} \subseteq \mathbb{C}^{m+1}$ the field $x \mapsto i x$ has no zeros. This agrees with part 3 of @prop:thsm-euler. The rank $2m + 1$ is odd, so $2e = 0$, and $H^{2m+1}(S^{2m+1}) \cong \mathbb{Z}$ has no element of order $2$.
 
 ::: remark
-Let $M$ be a closed connected oriented smooth manifold of dimension $3$. Then $2 e(TM) = 0$ by part 3 of @prop:thsm-euler, and $H^3(M) \cong \mathbb{Z}$, so $e(TM) = 0$ and $\chi(M) = 0$ by @thm:thsm-tangent. If $M$ has a CW structure, the theorem gives a tangent field without zeros. Much more is true. Stiefel proved in 1936 that $TM$ is trivial, so that $M$ has three tangent fields that are independent at each point. Milnor and Stasheff outline a proof in an exercise [@milnorstasheff1974, Problem 12-B]. It uses the formula of Wu from Section 3.7 and the fact $\pi_2(\mathrm{SO}(3)) = 0$.
+Let $M$ be a closed connected oriented smooth manifold of dimension $3$. Then $2 e(TM) = 0$ by part 3 of @prop:thsm-euler, and $H^3(M) \cong \mathbb{Z}$, so $e(TM) = 0$ and $\chi(M) = 0$ by @thm:thsm-tangent. If $M$ has a CW structure, the theorem gives a tangent field without zeros. Much more is true. Stiefel proved that $TM$ is trivial, so that $M$ has three tangent fields that are independent at each point. Milnor and Stasheff outline a proof in an exercise [@milnorstasheff1974, Problem 12-B]. It uses the formula of Wu from Section 3.7 and the fact $\pi_2(\mathrm{SO}(3)) = 0$.
 :::
 
 ## The tangent bundle of an even sphere
