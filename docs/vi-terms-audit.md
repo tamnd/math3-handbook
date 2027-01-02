@@ -7951,6 +7951,17 @@ Words that need a choice:
 | envelope (of a rejection step); rate of acceptance | hàm bao; tỉ lệ chấp nhận |
 | test of membership (for a set or a convex body); ball walk | phép kiểm tra thuộc tập; bước đi hình cầu |
 | contingency table; margins (of a table) | bảng có tổng biên cho trước, as in D6; tổng biên |
+| route; load (of a directed edge or a transition); narrow pass; goods; capacity (of an edge) | lộ trình; tải; lối đi hẹp; hàng hóa; sức chứa |
+| directed edge; transition (of a chain); to route; length (of a path) | cạnh có hướng; bước chuyển; định lộ trình; độ dài |
+| down move; up move; slide; slide on a cycle | nước đi xuống; nước đi lên, as in Chapter 9; nước đi trượt; nước đi trượt trên một chu trình |
+| to unwind (a component); name (of a path state); to decode, decoder | tháo; tên; giải mã, bộ giải mã |
+| start (of a canonical path); reachable; induction downwards | điểm đầu; đạt tới được; quy nạp đi xuống |
+| log-concavity; log-concave polynomial | tính lõm lôgarit; đa thức lõm lôgarit. The audit also has log-lõm and lõm loga elsewhere; this volume writes lôgarit |
+| dense, sparse (graph); hexagon; bias; schedule of activities; alternating function | dày, thưa; hình lục giác; độ chệch; lịch trình hoạt độ; hàm đan dấu |
+| absolute spectral gap; lazy version; heat-bath form; biadjacency matrix | khe phổ tuyệt đối, as in P4; phiên bản lười; dạng bể nhiệt; ma trận kề hai phía |
+| common bases (of two matroids); independence oracle; switch chain; bases graph; uniform matroid | các cơ sở chung; lời sấm về tính độc lập; xích hoán đổi; đồ thị các cơ sở; matroid đều |
+| common integer bases; capacity (of a polymatroid); curvature; local-to-global method; grid graph | các cơ sở nguyên chung; dung lượng; độ cong; phương pháp từ cục bộ đến toàn cục; đồ thị lưới |
+| octahedron; point mass; monomer, dimer; similar (matrices); boundary problem | hình bát diện; khối lượng điểm; monome, đime; đồng dạng; bài toán biên |
 
 Terms that the plan homes, by chapter:
 
