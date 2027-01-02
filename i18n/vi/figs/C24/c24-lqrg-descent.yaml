@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-lqrg-descent.py in Vietnamese.
+alt:
+  c24-lqrg-descent: "Sai số C(k_j) - C* theo bước j từ 0 tới 30, với thang lôgarit từ 10^-11 tới 10. Cả ba dãy đều bắt đầu tại 5.4. Với eta = 0.05, sai số giảm xuống 0.06 ở bước đầu tiên rồi đi theo một đường thẳng dốc tới khoảng 10^-10 ở bước 11. Với eta = 0.02 và eta = 0.01, các đường vẫn thẳng nhưng ít dốc hơn; ở bước 30 chúng đạt khoảng 3 nhân 10^-7 và 3 nhân 10^-3."
