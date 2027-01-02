@@ -19,7 +19,7 @@ v := math.Cbrt(d - q/2)          // cube root of the apotome
 return u - v                     // u^3 - v^3 = q and uv = p/3
 ```
 
-Với $p = 6$ và $q = 20$, chương trình trả về 2 tới mười lăm chữ số.
+Với $p = 6$ và $q = 20$, chương trình trả về 2 tới mười lăm chữ số thập phân.
 
 ## Định lý
 

@@ -50,7 +50,7 @@ Let $f \in \mathbb{Q}[x]$ be an irreducible cubic with three real roots. Then no
 
 A radical extension is the top of a tower of fields in which each step adjoins a root of an element of the step before (@def:kumm-radical-extension). This volume does not prove the theorem. A5 proves it, over any real field, in @exr:kumm-casus and its solution. No proof in this chapter uses it.
 
-*What the restatement loses.* Cardano saw a rule that fails in some cases of chapter XII, and he did not say that the failure has a reason. The theorem says that the failure belongs to the cubic and not to the rule. It also needs the field of real numbers and the notion of all radical formulas, which no writer of this chapter had.
+*What the restatement loses.* Cardano saw a rule that fails in some cases of chapter XII, and he did not say that the failure has a reason. The theorem says that the failure belongs to the cubic and not to the rule. It also needs the field of real numbers and the notion of all radical formulas, which no writer in this chapter had.
 
 ::: check chk:rena-imaginary
 

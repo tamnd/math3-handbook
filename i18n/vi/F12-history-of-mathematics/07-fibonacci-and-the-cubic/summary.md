@@ -31,9 +31,9 @@ reviewed_by: ""
 | $r_i$ | một nghiệm của đa thức bậc ba $t^3 + pt + q$, với $i = 1, 2, 3$ | @sec:rena-imaginary |
 | $\Delta$ | biệt thức $((r_1 - r_2)(r_1 - r_3)(r_2 - r_3))^2$ của một phương trình bậc ba | @sec:rena-imaginary |
 | $\omega$ | căn bậc ba của đơn vị $(-1 + i\sqrt 3)/2$ | @sec:rena-bombelli |
-| $y$ | ẩn mới của một phép tịnh tiến $x = y - a/3$, hoặc của phương trình bậc ba giải thức của Ferrari | @sec:rena-ferrari |
-| $y_0$ | nghiệm thực dương của phương trình bậc ba giải thức của Ferrari | @sec:rena-ferrari |
-| $z$ | ẩn của phương trình bậc ba giải thức sau phép tịnh tiến $y = z - 5$ | @sec:rena-ferrari |
+| $y$ | ẩn mới của một phép tịnh tiến $x = y - a/3$, hoặc của phương trình giải thức bậc ba của Ferrari | @sec:rena-ferrari |
+| $y_0$ | nghiệm thực dương của phương trình giải thức bậc ba của Ferrari | @sec:rena-ferrari |
+| $z$ | ẩn của phương trình giải thức bậc ba sau phép tịnh tiến $y = z - 5$ | @sec:rena-ferrari |
 | $\lambda$ | số $\sqrt{2y_0 + 6}$ trong các nhân tử của phương trình bậc bốn theo Ferrari | @sec:rena-ferrari |
 | $\mu$ | số $30/\lambda$ trong các nhân tử của phương trình bậc bốn theo Ferrari | @sec:rena-ferrari |
 | $m$ | số $\sqrt{p/3}$, với các nghiệm $2m\cos((\theta - 2\pi k)/3)$ | @sec:rena-viete |
