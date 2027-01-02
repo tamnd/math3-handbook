@@ -16365,3 +16365,103 @@
   home: G11/02-stiefel-whitney/08-swhc-numbers
   prerequisites: [stiefel-whitney-class, fundamental-class, closed-manifold, cobordism-group]
   mathlib: none
+- id: homotopy-group-of-space
+  term:
+    en: homotopy group
+    vi: nhóm đồng luân
+  forms:
+    en: [homotopy groups]
+    vi: [các nhóm đồng luân]
+  home: G10/01-higher-homotopy-groups/02-hhgp-groups
+  prerequisites: [fundamental-group, homotopy, quotient-topology]
+  mathlib: HomotopyGroup
+- id: abelian-space
+  term:
+    en: abelian space
+    vi: không gian abel
+  forms:
+    en: [abelian spaces]
+    vi: [các không gian abel]
+  home: G10/01-higher-homotopy-groups/03-hhgp-basepoint
+  prerequisites: [homotopy-group-of-space, basepoint-change, path-connected-space]
+  mathlib: none
+- id: relative-homotopy-group
+  term:
+    en: relative homotopy group
+    vi: nhóm đồng luân tương đối
+  forms:
+    en: [relative homotopy groups]
+    vi: [các nhóm đồng luân tương đối]
+  home: G10/01-higher-homotopy-groups/05-hhgp-relative
+  prerequisites: [homotopy-group-of-space]
+  mathlib: none
+- id: n-connected-space
+  term:
+    en: n-connected space
+    vi: không gian n-liên thông
+  forms:
+    en: [n-connected spaces]
+    vi: [các không gian n-liên thông]
+  home: G10/01-higher-homotopy-groups/05-hhgp-relative
+  prerequisites: [homotopy-group-of-space, relative-homotopy-group]
+  mathlib: none
+- id: loop-space
+  term:
+    en: loop space
+    vi: không gian vòng
+  forms:
+    en: [loop spaces]
+    vi: [các không gian vòng]
+  home: G10/01-higher-homotopy-groups/06-hhgp-loops
+  prerequisites: [compact-open-topology, fundamental-group]
+  mathlib: LoopSpace
+- id: reduced-suspension
+  term:
+    en: reduced suspension
+    vi: phép treo rút gọn
+  forms:
+    en: [reduced suspensions]
+    vi: [các phép treo rút gọn]
+  home: G10/01-higher-homotopy-groups/06-hhgp-loops
+  prerequisites: [suspension-of-space, quotient-topology]
+  mathlib: none
+- id: h-space-of-spaces
+  term:
+    en: H-space
+    vi: H-không gian
+  forms:
+    en: [H-spaces]
+    vi: [các H-không gian]
+  home: G10/01-higher-homotopy-groups/07-hhgp-h-spaces
+  prerequisites: [homotopy, product-topology, topological-group]
+  mathlib: HSpace
+- id: smash-product-of-spaces
+  term:
+    en: smash product
+    vi: tích smash
+  forms:
+    en: [smash products]
+    vi: [các tích smash]
+  home: G10/01-higher-homotopy-groups/08-hhgp-whitehead-product
+  prerequisites: [wedge-sum, quotient-topology, product-topology]
+  mathlib: none
+- id: whitehead-product
+  term:
+    en: Whitehead product
+    vi: tích Whitehead
+  forms:
+    en: [Whitehead products]
+    vi: [các tích Whitehead]
+  home: G10/01-higher-homotopy-groups/08-hhgp-whitehead-product
+  prerequisites: [homotopy-group-of-space, smash-product-of-spaces, attaching-map, cw-complex]
+  mathlib: none
+- id: suspension-homomorphism
+  term:
+    en: suspension homomorphism
+    vi: đồng cấu treo
+  forms:
+    en: [suspension homomorphisms]
+    vi: [các đồng cấu treo]
+  home: G10/01-higher-homotopy-groups/06-hhgp-loops
+  prerequisites: [reduced-suspension, homotopy-group-of-space]
+  mathlib: none
