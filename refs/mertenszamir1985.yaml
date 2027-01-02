@@ -1,0 +1,12 @@
+key: mertenszamir1985
+type: article
+authors: [Jean-François Mertens, Shmuel Zamir]
+title: Formulation of Bayesian analysis for games with incomplete information
+journal: International Journal of Game Theory
+volume: 14
+number: 1
+year: 1985
+pages: 1-29
+doi: 10.1007/BF01770224
+open: false
+note: Gives a formal model of the infinite hierarchies of beliefs of Harsanyi, which closes with a Bayesian game whose types are the hierarchies themselves, and shows that every such game can be approximated by one with a finite number of states of the world. Known to us from the abstract on the page of the publisher and the Crossref record; the full text was not opened.

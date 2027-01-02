@@ -1,0 +1,13 @@
+key: morrisshin2003
+type: chapter
+authors: [Stephen Morris, Hyun Song Shin]
+title: "Global games: theory and applications"
+booktitle: "Advances in Economics and Econometrics: Theory and Applications, Eighth World Congress, Volume I"
+editors: [Mathias Dewatripont, Lars Peter Hansen, Stephen J. Turnovsky]
+publisher: Cambridge University Press
+year: 2003
+pages: 56-114
+doi: 10.1017/CBO9780511610240.004
+url: https://cowles.yale.edu/sites/default/files/2022-08/d1275.pdf
+open: true
+note: A survey of global games. Section 2.1 treats the investment game with normal noise and an improper prior and finds the threshold one half; Section 4.1 states the theorem of Carlsson and van Damme for two-player two-action games. We read these sections in Cowles Foundation Discussion Paper 1275 (2000), which is the open version at the URL; the book details come from the Crossref record.

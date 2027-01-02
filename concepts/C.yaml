@@ -9016,6 +9016,77 @@
   home: C23/04-sir-model/08-sirm-heterogeneity
   prerequisites: [basic-reproduction-number, final-size-equation]
   mathlib: none
+# C23 Mathematical Biology, Chapter 5 Stochastic epidemics
+- id: standard-stochastic-epidemic
+  term:
+    en: standard stochastic epidemic
+    vi: mô hình dịch bệnh ngẫu nhiên chuẩn
+  forms:
+    en: [standard stochastic epidemics]
+    vi: [các mô hình dịch bệnh ngẫu nhiên chuẩn]
+  home: C23/05-stochastic-epidemics/02-epst-sellke
+  prerequisites: [sir-model, exponential-distribution, poisson-point-process, basic-reproduction-number]
+  mathlib: none
+- id: sellke-construction
+  term:
+    en: Sellke construction
+    vi: cách dựng Sellke
+  forms:
+    en: [Sellke's construction]
+    vi: [cách dựng của Sellke]
+  home: C23/05-stochastic-epidemics/02-epst-sellke
+  prerequisites: [standard-stochastic-epidemic, exponential-distribution]
+  mathlib: none
+- id: major-outbreak
+  term:
+    en: major outbreak
+    vi: đợt bùng phát lớn
+  forms:
+    en: [major outbreaks]
+    vi: [các đợt bùng phát lớn]
+  home: C23/05-stochastic-epidemics/04-epst-threshold
+  prerequisites: [standard-stochastic-epidemic, final-size-equation]
+  mathlib: none
+- id: epidemic-threshold-theorem
+  term:
+    en: threshold theorem for epidemics
+    vi: định lý ngưỡng cho dịch bệnh
+  forms:
+    en: [epidemic threshold theorem]
+    vi: [định lý ngưỡng của dịch bệnh]
+  home: C23/05-stochastic-epidemics/04-epst-threshold
+  prerequisites: [standard-stochastic-epidemic, sellke-construction, branching-process, extinction-probability, final-size-equation]
+  mathlib: none
+- id: density-dependent-chain
+  term:
+    en: density-dependent Markov chain
+    vi: xích Markov phụ thuộc mật độ
+  forms:
+    en: [density-dependent chain, density-dependent chains, density-dependent Markov chains]
+    vi: [các xích Markov phụ thuộc mật độ]
+  home: C23/05-stochastic-epidemics/06-epst-kurtz
+  prerequisites: [continuous-time-markov-chain, minimal-chain]
+  mathlib: none
+- id: sis-model
+  term:
+    en: SIS model
+    vi: mô hình SIS
+  forms:
+    en: [SIS models]
+    vi: [các mô hình SIS]
+  home: C23/05-stochastic-epidemics/07-epst-sis
+  prerequisites: [standard-stochastic-epidemic, birth-death-chain, absorbing-state]
+  mathlib: none
+- id: critical-community-size
+  term:
+    en: critical community size
+    vi: cỡ cộng đồng tới hạn
+  forms:
+    en: [critical community sizes]
+    vi: [các cỡ cộng đồng tới hạn]
+  home: C23/05-stochastic-epidemics/07-epst-sis
+  prerequisites: [sis-model, endemic-equilibrium]
+  mathlib: none
 - id: work-normalized-variance
   term:
     en: work-normalized variance
@@ -10673,6 +10744,156 @@
     vi: [các cân bằng tuần tự]
   home: C21/05-extensive-games/07-exgm-perfect
   prerequisites: [behavior-strategy, conditional-probability, perfect-equilibrium]
+  mathlib: none
+- id: bayesian-game
+  term:
+    en: Bayesian game
+    vi: trò chơi Bayes
+  forms:
+    en: [Bayesian games, game with incomplete information, games with incomplete information]
+    vi: [trò chơi thông tin không đầy đủ]
+  home: C21/06-bayesian-games/02-bayg-games
+  prerequisites: [matrix-game, conditional-probability]
+  mathlib: none
+- id: type-of-a-player
+  term:
+    en: type of a player
+    vi: kiểu của người chơi
+  forms:
+    en: [types of a player, types of the players]
+    vi: [kiểu của các người chơi]
+  home: C21/06-bayesian-games/02-bayg-games
+  prerequisites: [bayesian-game]
+  mathlib: none
+- id: common-prior
+  term:
+    en: common prior
+    vi: tiên nghiệm chung
+  forms:
+    en: [common priors]
+    vi: []
+  home: C21/06-bayesian-games/02-bayg-games
+  prerequisites: [bayesian-game, conditional-probability]
+  mathlib: none
+- id: bayes-nash-equilibrium
+  term:
+    en: Bayes-Nash equilibrium
+    vi: cân bằng Bayes-Nash
+  forms:
+    en: [Bayes-Nash equilibria, Bayesian Nash equilibrium, Bayesian equilibrium]
+    vi: [cân bằng Nash Bayes]
+  home: C21/06-bayesian-games/02-bayg-games
+  prerequisites: [bayesian-game, nash-equilibrium, best-response]
+  mathlib: none
+- id: knowledge-operator
+  term:
+    en: knowledge operator
+    vi: toán tử tri thức
+  forms:
+    en: [knowledge operators]
+    vi: []
+  home: C21/06-bayesian-games/03-bayg-knowledge
+  prerequisites: [partition]
+  mathlib: none
+- id: common-knowledge
+  term:
+    en: common knowledge
+    vi: tri thức chung
+  forms:
+    en: []
+    vi: []
+  home: C21/06-bayesian-games/03-bayg-knowledge
+  prerequisites: [knowledge-operator]
+  mathlib: none
+- id: agreement-theorem
+  term:
+    en: agreement theorem
+    vi: định lý đồng thuận
+  forms:
+    en: [Aumann's agreement theorem, agreeing to disagree]
+    vi: [định lý đồng thuận của Aumann]
+  home: C21/06-bayesian-games/03-bayg-knowledge
+  prerequisites: [common-knowledge, common-prior, conditional-probability]
+  mathlib: none
+- id: second-price-auction
+  term:
+    en: second-price auction
+    vi: đấu giá giá thứ hai
+  forms:
+    en: [second-price auctions, Vickrey auction, second-price sealed-bid auction]
+    vi: [đấu giá Vickrey]
+  home: C21/06-bayesian-games/04-bayg-second-price
+  prerequisites: [bayes-nash-equilibrium]
+  mathlib: none
+- id: first-price-auction
+  term:
+    en: first-price auction
+    vi: đấu giá giá thứ nhất
+  forms:
+    en: [first-price auctions, first-price sealed-bid auction]
+    vi: []
+  home: C21/06-bayesian-games/05-bayg-first-price
+  prerequisites: [bayes-nash-equilibrium, second-price-auction, conditional-expectation]
+  mathlib: none
+- id: purification
+  term:
+    en: purification
+    vi: phép làm thuần
+  forms:
+    en: [purification theorem, Harsanyi's purification theorem]
+    vi: [định lý làm thuần]
+  home: C21/06-bayesian-games/06-bayg-purification
+  prerequisites: [bayes-nash-equilibrium, nash-equilibrium]
+  mathlib: none
+- id: global-game
+  term:
+    en: global game
+    vi: trò chơi toàn cục
+  forms:
+    en: [global games]
+    vi: []
+  home: C21/06-bayesian-games/07-bayg-global-games
+  prerequisites: [bayesian-game, iterated-strict-dominance, normal-distribution]
+  mathlib: none
+- id: signaling-game
+  term:
+    en: signaling game
+    vi: trò chơi phát tín hiệu
+  forms:
+    en: [signaling games, signalling game]
+    vi: []
+  home: C21/06-bayesian-games/08-bayg-signaling
+  prerequisites: [bayesian-game]
+  mathlib: none
+- id: perfect-bayesian-equilibrium
+  term:
+    en: perfect Bayesian equilibrium
+    vi: cân bằng Bayes hoàn hảo
+  forms:
+    en: [perfect Bayesian equilibria]
+    vi: []
+  home: C21/06-bayesian-games/08-bayg-signaling
+  prerequisites: [signaling-game, bayes-nash-equilibrium, conditional-probability]
+  mathlib: none
+- id: separating-equilibrium
+  term:
+    en: separating equilibrium
+    vi: cân bằng tách
+  forms:
+    en: [separating equilibria]
+    vi: []
+  home: C21/06-bayesian-games/08-bayg-signaling
+  prerequisites: [perfect-bayesian-equilibrium]
+  mathlib: none
+- id: pooling-equilibrium
+  term:
+    en: pooling equilibrium
+    vi: cân bằng gộp
+  forms:
+    en: [pooling equilibria]
+    vi: []
+  home: C21/06-bayesian-games/08-bayg-signaling
+  prerequisites: [perfect-bayesian-equilibrium]
   mathlib: none
 - id: pole-placement
   term:
