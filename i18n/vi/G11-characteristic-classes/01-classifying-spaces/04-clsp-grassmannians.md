@@ -41,7 +41,7 @@ Dãy hằng $Y_n = Y$ cũng được cho phép.
 :::
 
 ::: proof
-*Phần 1.* Không gian $\operatorname{Gr}_k(\mathbb{F}^N)$ là ảnh của không gian compact $V_k(\mathbb{F}^N)$, nên nó compact. Ma trận $P(x)$ chỉ phụ thuộc vào phẳng $q(x)$, và phẳng này là ảnh của $P(x)$. Vậy ánh xạ $q(x) \mapsto P(x)$ được định nghĩa tốt và là đơn ánh, và nó liên tục theo @thm:spq-quotient-universal. Hai phẳng khác nhau có hai phép chiếu khác nhau, và nghịch ảnh của hai lân cận rời nhau của hai ma trận này là hai tập mở rời nhau. Vậy $\operatorname{Gr}_k(\mathbb{F}^N)$ là Hausdorff, và @thm:tcpt-homeomorphism cho phần còn lại. Từ đây ta đồng nhất một phẳng $Q$ với phép chiếu của nó, một ma trận phụ thuộc liên tục vào $Q$.
+*Phần 1.* Không gian $\operatorname{Gr}_k(\mathbb{F}^N)$ là ảnh của không gian compact $V_k(\mathbb{F}^N)$, nên nó compact. Ma trận $P(x)$ chỉ phụ thuộc vào phẳng $q(x)$, và phẳng này là ảnh của $P(x)$. Vậy ánh xạ $q(x) \mapsto P(x)$ được xác định tốt và là đơn ánh, và nó liên tục theo @thm:spq-quotient-universal. Hai phẳng khác nhau có hai phép chiếu khác nhau, và nghịch ảnh của hai lân cận rời nhau của hai ma trận này là hai tập mở rời nhau. Vậy $\operatorname{Gr}_k(\mathbb{F}^N)$ là Hausdorff, và @thm:tcpt-homeomorphism cho phần còn lại. Từ đây ta đồng nhất một phẳng $Q$ với phép chiếu của nó, một ma trận phụ thuộc liên tục vào $Q$.
 
 *Phần 2.* Cố định một phẳng $Q_0$, với phép chiếu $\pi_0$. Với một phẳng $Q$, đặt
 $$ L_Q = Q \pi_0 + (I - Q)(I - \pi_0) . $$

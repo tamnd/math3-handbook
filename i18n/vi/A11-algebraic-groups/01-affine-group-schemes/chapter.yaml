@@ -1,0 +1,9 @@
+title: "Lược đồ nhóm afin và đại số Hopf"
+budget: 28
+concepts: [additive-group-scheme, multiplicative-group-scheme, roots-of-unity-group-scheme, general-linear-group-scheme, alpha-p-group-scheme, relative-frobenius-morphism, frobenius-kernel-group-scheme, lie-algebra-of-group-scheme, smooth-group-scheme, cartier-theorem-group-schemes, cartier-duality]
+figures: [a11-agsc-opening, a11-agsc-functor, a11-agsc-hopf, a11-agsc-frobenius, a11-agsc-tangent, a11-agsc-smooth, a11-agsc-order-p]
+sources: [milne2015a, milne2017, demazuregabriel1970, demazuregrothendieck1970, cartier1962, andruskiewitsch2009, mathlib2026]
+source: content/A11-algebraic-groups/01-affine-group-schemes/chapter.yaml
+source_hash: "8bb74dad"
+translator: agent
+reviewed_by: ""

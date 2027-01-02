@@ -1,0 +1,14 @@
+key: sontag2008
+type: incollection
+authors: [Eduardo D. Sontag]
+title: "Input to State Stability: Basic Concepts and Results"
+booktitle: "Nonlinear and Optimal Control Theory"
+publisher: Springer
+series: Lecture Notes in Mathematics
+volume: 1932
+year: 2008
+pages: 163-220
+doi: 10.1007/978-3-540-77653-6_3
+url: https://sontaglab.org/FTPDIR/04cetraro_reprint.pdf
+open: true
+note: A survey of input-to-state stability. It sets the class of systems and inputs (Section 2.3, page 166), defines the property (Section 2.9, page 171), states the characterization by smooth ISS-Lyapunov functions of Sontag and Wang (Theorem 3.4, page 179) and treats cascades (Section 4).

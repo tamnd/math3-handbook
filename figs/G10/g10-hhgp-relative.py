@@ -53,9 +53,9 @@ BOTTOM = [(0, 0, 0), (1, 0, 0), (1, 1, 0), (0, 1, 0)]
 # J^1 is the closure of the boundary of I^2 less the bottom edge: the left, top and right edges
 SQ_J = [((0, 0), (0, 1)), ((0, 1), (1, 1)), ((1, 1), (1, 0))]
 
-ALT = ("Two pictures. Left: a square whose bottom edge is thick and coloured, with the label I one goes to A, while "
+ALT = ("Two pictures. Left: a square whose bottom edge is thick and coloured, with the label I one times zero goes to A, while "
        "the other three edges are thick and black, with the label J one goes to x zero. Right: a cube seen from "
-       "above and in front, with its bottom face tinted in the same colour and labelled I two goes to A; the other "
+       "above and in front, with its bottom face tinted in the same colour and labelled I two times zero goes to A; the other "
        "five faces form J two, which goes to x zero. Three edges at the far lower corner are dashed.")
 
 

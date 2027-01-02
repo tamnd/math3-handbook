@@ -1,0 +1,3 @@
+# The labels of figs/D6/d6-schf-tournaments.py in Vietnamese.
+alt:
+  d6-schf-tournaments: "Hai hàng, mỗi hàng tám hình. Mỗi hình ở hàng trên là một tam giác trên các người chơi, với 1 ở đỉnh trên, 2 ở góc dưới bên trái và 3 ở góc dưới bên phải, và một mũi tên đi từ người thắng tới người thua của mỗi trận. Bên dưới mỗi hình là tích của nó, rồi một bảng Young có hình dạng 2, 1. Từ trái sang phải, các tích và các bảng Young là: x1 bình phương x2 với các hàng 1 1 và 2; x1 bình phương x3 với 1 1 và 3; x1 x2 bình phương với 1 2 và 2; x1 x2 x3 với 1 2 và 3; x1 x2 x3 với 1 3 và 2; x1 x3 bình phương với 1 3 và 3; x2 bình phương x3 với 2 2 và 3; x2 x3 bình phương với 2 3 và 3. Hai giải đấu có tích x1 x2 x3 là hai chu trình."

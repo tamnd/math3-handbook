@@ -1,0 +1,14 @@
+key: belldrenskysharifi2013
+type: article
+authors: [Jason P. Bell, Vesselin Drensky, Yaghoub Sharifi]
+title: "Shirshov's theorem and division rings that are left algebraic over a subfield"
+journal: Journal of Pure and Applied Algebra
+volume: 217
+number: 9
+year: 2013
+pages: 1605-1610
+doi: 10.1016/j.jpaa.2012.11.015
+arxiv: "1111.5604"
+url: https://arxiv.org/abs/1111.5604
+open: true
+note: "Read in the arXiv version (v1, 23 Nov 2011), opened on 2027-01-01. Theorem 2.4 (page 3) proves a strong form of Shirshov's lemma, following Pirillo (Adv. Math. 124 (1996) 94-99). By König's lemma and Furstenberg's theorem there is a uniformly recurrent word. Its number of factors of length n is not bounded, since otherwise it is eventually periodic. Then q distinct factors of one length, placed far apart by uniform recurrence, give a q-decomposable factor."

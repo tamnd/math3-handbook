@@ -1,0 +1,12 @@
+key: harsanyi1973
+type: article
+authors: [John C. Harsanyi]
+title: "Games with randomly disturbed payoffs: a new rationale for mixed-strategy equilibrium points"
+journal: International Journal of Game Theory
+volume: 2
+number: 1
+year: 1973
+pages: 1-23
+doi: 10.1007/BF01737554
+open: false
+note: Argues that the uncertainty of the players about the exact payoffs of the others can be modeled as a disturbed game, with small random fluctuations in the payoffs, and that every equilibrium, pure or mixed, can "almost always" be obtained as a limit of pure-strategy equilibria of the disturbed games when the disturbances go to zero. Known to us from the abstract on the page of the publisher; the full text was not opened.

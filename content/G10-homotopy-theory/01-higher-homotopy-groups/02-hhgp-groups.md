@@ -50,7 +50,7 @@ A path in the first coordinate can be reparametrized, as for loops in G5. Let $\
 $$ F_t(s_1, s') = f\bigl( (1 - t) \rho(s_1) + t s_1 , \, s' \bigr) $$ {#eq:hhgp-reparam}
 is a homotopy from $f \circ (\rho \times \mathrm{id})$ to $f$. It sends $\partial I^n$ to $x_0$ at each time: if some $s_j$ with $j \ge 2$ is $0$ or $1$, the point stays in $\partial I^n$, and if $s_1 \in \{ 0, 1 \}$, then $(1 - t) \rho(s_1) + t s_1 = s_1$.
 
-For $2 \le i \le n$ let $f +_i g$ be the sum @eq:hhgp-sum with the coordinate $s_i$ in place of $s_1$, so that $+ = +_1$. The figure of two squares in @fig:hhgp-commute shows the next proof for $n = 2$.
+For $2 \le i \le n$ let $f +_i g$ be the sum @eq:hhgp-sum with the coordinate $s_i$ in place of $s_1$, so that $+ = +_1$. The five panels of @fig:hhgp-commute show the next proof for $n = 2$.
 
 ::: proposition prop:hhgp-abelian (The group laws) {lean="none: Mathlib proves both parts as HomotopyGroup.group and HomotopyGroup.commGroup, but math3-lean has no tie to this label yet"}
 Let $n \ge 1$.
@@ -71,8 +71,8 @@ $$ (a +_2 b) +_1 (d +_2 e) = (a +_1 d) +_2 (b +_1 e) . $$ {#eq:hhgp-interchange}
 Both sides are $a(2 s_1, 2 s_2, \ldots)$ where $s_1, s_2 \le \frac12$, $b(2 s_1, 2 s_2 - 1, \ldots)$ where $s_1 \le \frac12 \le s_2$, $d(2 s_1 - 1, 2 s_2, \ldots)$ where $s_2 \le \frac12 \le s_1$, and $e(2 s_1 - 1, 2 s_2 - 1, \ldots)$ where $s_1, s_2 \ge \frac12$. Now
 $$ f +_1 g \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \simeq f +_2 g , $$
 so $+_1$ and $+_2$ give the same sum on classes. Also
-$$ f +_1 g \simeq (c +_2 f) +_1 (g +_2 c) = (c +_1 g) +_2 (f +_1 c) \simeq g +_2 f , $$
-and $g +_2 f \simeq g +_1 f$ by the first chain. So the group is abelian. For $i \ge 3$ the same two chains with the coordinates $s_1$ and $s_i$ show that $+_i$ and $+_1$ agree.
+$$ \begin{aligned} f +_1 g & \simeq (f +_2 c) +_1 (c +_2 g) = (f +_1 c) +_2 (c +_1 g) \\ & \simeq (c +_1 f) +_2 (g +_1 c) = (c +_2 g) +_1 (f +_2 c) \simeq g +_1 f , \end{aligned} $$
+by @eq:hhgp-interchange twice and the unit laws of part 1. So the group is abelian. For $i \ge 3$ the same two chains with the coordinates $s_1$ and $s_i$ show that $+_i$ and $+_1$ agree.
 :::
 
 ::: figure fig:hhgp-commute {fig=g10-hhgp-commute width=0.95}

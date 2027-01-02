@@ -1,0 +1,8 @@
+key: milne2015a
+type: notes
+authors: [James S. Milne]
+title: "Algebraic Groups: The theory of group schemes of finite type over a field (v2.00)"
+year: 2015
+url: https://www.jmilne.org/math/CourseNotes/iAG200.pdf
+open: true
+note: Version 2.00 of December 20, 2015, a preliminary version of the book of 2017, whose numbering differs. Theorem 3.38 proves the theorem of Cartier, and Asides 3.44 and 3.45 give its history; Theorem 4.19 is the theorem of Chevalley on stabilizers; Chapter 7 builds quotients; Section 13.d treats Cartier duality, and Proposition 13.36 the groups of order p.

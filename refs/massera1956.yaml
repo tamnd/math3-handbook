@@ -1,0 +1,11 @@
+key: massera1956
+type: article
+authors: [José L. Massera]
+title: Contributions to Stability Theory
+journal: Annals of Mathematics
+volume: 64
+year: 1956
+pages: 182-206
+doi: 10.2307/1969955
+open: false
+note: Proves the converse theorems of Lyapunov for asymptotic stability, with smooth Lyapunov functions. An erratum appeared in volume 68 (1958), page 202. Not opened here; the content is as reported by Sontag (1998, Section 5.10).

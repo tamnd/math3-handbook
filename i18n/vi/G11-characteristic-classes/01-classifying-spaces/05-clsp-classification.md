@@ -44,7 +44,7 @@ Cho $X$ là một không gian paracompact và Hausdorff.
 ::: proof
 *Kế hoạch.* Theo @lem:clsp-injections, ta chỉ cần dựng các ánh xạ $g$ đơn ánh trên các thớ, và nối hai ánh xạ như vậy qua các ánh xạ cùng loại. Các tọa độ lẻ và chẵn của @lem:clsp-odd-even thực hiện việc nối này.
 
-*Ánh xạ được định nghĩa tốt.* Các ánh xạ đồng luân cho các phân thớ kéo lùi đẳng cấu, theo @cor:clsp-homotopy-equivalence.
+*Ánh xạ được xác định tốt.* Các ánh xạ đồng luân cho các phân thớ kéo lùi đẳng cấu, theo @cor:clsp-homotopy-equivalence.
 
 *Toàn ánh.* Cho $E$ là một phân thớ hạng $k$ trên $X$. Áp dụng bước 3 của chứng minh của @thm:clsp-homotopy cho phủ của $X$ bởi các tập mở mà trên đó $E$ tầm thường. Ta được các tập mở $V_1, V_2, \dots$ phủ $X$, với các tầm thường hóa $h_i \colon E|_{V_i} \to V_i \times \mathbb{F}^k$. Cho $(\varphi_i)$ là một phân hoạch đơn vị phụ thuộc phủ $(V_i)$ (@thm:metz-partition), và gọi $\bar{h}_i \colon E|_{V_i} \to \mathbb{F}^k$ là thành phần thứ hai của $h_i$. Ánh xạ bằng $\varphi_i \bar{h}_i$ trên $E|_{V_i}$ và bằng $0$ trên phần của $E$ nằm trên $X \setminus \operatorname{supp} \varphi_i$ là liên tục trên $E$. Đặt
 $$ g(e) = \big( \varphi_1 \bar{h}_1(e), \ \varphi_2 \bar{h}_2(e), \ \dots \big) \in (\mathbb{F}^k)^\infty = \mathbb{F}^\infty . $$
