@@ -8645,6 +8645,9 @@ Terms that the plan homes, by chapter:
 | 4 | active and careful people; exposure; infection fatality ratio; disease-induced herd immunity level | người năng động và người thận trọng; mức phơi nhiễm; tỉ lệ tử vong trên số người nhiễm; mức miễn dịch cộng đồng do dịch bệnh tạo ra |
 | 5 | Sellke construction; standard stochastic epidemic; major outbreak; threshold theorem for epidemics | cách dựng Sellke; mô hình dịch bệnh ngẫu nhiên chuẩn; đợt bùng phát lớn; định lý ngưỡng cho dịch bệnh |
 | 5 | density-dependent Markov chain; SIS model; critical community size | xích Markov phụ thuộc mật độ; mô hình SIS; cỡ cộng đồng tới hạn |
+| 5 | bounded in probability; personal threshold; pressure of infection (the force of infection added up in the construction of Sellke) | bị chặn theo xác suất, as in 5.41; ngưỡng của một người; áp lực |
+| 5 | the infection dies out; time to extinction (of the SIS chain); fade-out | sự lây nhiễm biến mất; thời gian đến khi sự lây nhiễm biến mất; sự biến mất tạm thời. Tuyệt chủng stays for the branching process |
+| 5 | infectious time; latent time; layer; run (of a simulation); staircase | thời gian lây nhiễm; thời gian tiềm ẩn; tầng; lần chạy; bậc thang |
 | 6 | friendship paradox; transmissibility along an edge; SIR model on a network | nghịch lý tình bạn; xác suất truyền bệnh qua một cạnh; mô hình SIR trên mạng |
 | 6 | edge-based epidemic equation; SIS model on a graph; acquaintance vaccination | phương trình dịch bệnh theo cạnh; mô hình SIS trên đồ thị; tiêm chủng cho người quen |
 | 7 | Hardy-Weinberg law; linkage disequilibrium; mean fitness; heterozygote advantage; mutation-selection balance | định luật Hardy-Weinberg; mất cân bằng liên kết; độ thích nghi trung bình; ưu thế của thể dị hợp; cân bằng đột biến và chọn lọc |

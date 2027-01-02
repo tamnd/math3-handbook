@@ -1,0 +1,9 @@
+title: "Đối đồng điều Tate"
+budget: 38
+concepts: [tate-cohomology, complete-resolution, normal-basis-theorem, herbrand-quotient, cohomologically-trivial-module]
+figures: [t6-tcoh-complete, t6-tcoh-shift, t6-tcoh-hexagon]
+sources: [milne2020, milne2022, sharifi2026, cartaneilenberg1956, tate1952, hochschildnakayama1952, noether1932, deuring1933, mathlib2026]
+source: content/T6-class-field-theory/01-tate-cohomology/chapter.yaml
+source_hash: "2ac0331c"
+translator: agent
+reviewed_by: ""

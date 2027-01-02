@@ -1,0 +1,23 @@
+code: G10
+title: Lý thuyết đồng luân
+slug: homotopy-theory
+level: graduate
+budget: 450
+prerequisites: [G5, A10]
+lean_lib: G10
+chapters:
+  - 01-higher-homotopy-groups
+  - 02-fibrations
+  - 03-whitehead-hurewicz
+  - 04-eilenberg-maclane-spaces
+  - 05-postnikov-towers
+  - 06-serre-spectral-sequence
+  - 07-steenrod-squares
+  - 08-homotopy-groups-of-spheres
+  - 09-simplicial-sets-model-categories
+  - 10-spectra
+  - 11-adams-spectral-sequence
+source: content/G10-homotopy-theory/volume.yaml
+source_hash: "1f7a0a5e"
+translator: agent
+reviewed_by: ""
