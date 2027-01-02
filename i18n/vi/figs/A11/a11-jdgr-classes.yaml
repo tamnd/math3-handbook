@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-jdgr-classes.py in Vietnamese.
+alt:
+  a11-jdgr-classes: "Một mặt phẳng với tọa độ x nằm ngang và z thẳng đứng, không vẽ các trục. Hai đường thẳng cắt nhau x = z và x = -z, vẽ bằng màu nhấn và ghi nhãn C(u), gặp nhau tại một chấm ghi nhãn 1 ở gốc tọa độ. Một hyperbol có một nhánh trái và một nhánh phải được ghi nhãn t^2 > 4. Một hyperbol có một nhánh trên và một nhánh dưới được ghi nhãn t^2 < 4."

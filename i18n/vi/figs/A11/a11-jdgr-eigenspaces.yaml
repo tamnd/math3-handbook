@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-jdgr-eigenspaces.py in Vietnamese.
+alt:
+  a11-jdgr-eigenspaces: "Một hàng gồm sáu ô. Phía trên các ô là các tên A_(1/4), A_(1/2), A_1, A_2, A_4 và A_8; bên trong các ô là các đơn thức x^(-2), x^(-1), 1, x, x^2 và x^3. Hai mũi tên cong bắt đầu ở dưới ô của x và ô của x^2 và kết thúc ở dưới ô của x^3. Dưới hai mũi tên là công thức x nhân x^2 bằng x^3."

@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-jdgr-exp.py in Vietnamese.
+alt:
+  a11-jdgr-exp: "Một mặt phẳng với trục nằm ngang ghi nhãn x_12 và trục thẳng đứng ghi nhãn x_13. Một parabol hướng lên, vẽ bằng màu nhấn, là đường cong của các cặp (t, t/2 + t^2/2). Năm chấm trên parabol: u^-2 tại (-2, 1), u^-1 tại (-1, 0), e tại (0, 0), u tại (1, 1) và u^2 tại (2, 3)."

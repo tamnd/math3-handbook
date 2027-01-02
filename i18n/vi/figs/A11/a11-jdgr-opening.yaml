@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-jdgr-opening.py in Vietnamese.
+alt:
+  a11-jdgr-opening: "Hai khung hình. Bên trái, dưới dòng chữ char k = 3: ba chấm trên một đường tròn, ghi nhãn 1, u và u bình phương, với các mũi tên từ 1 đến u, từ u đến u bình phương và từ u bình phương trở về 1. Bên phải, dưới dòng chữ char k = 0: một đường nằm ngang ghi nhãn G_a với sáu chấm có màu tại các số nguyên từ -2 đến 3, mỗi chấm u^m được ghi nhãn bằng số m, và công thức u^m = 1 + m E_12 ở phía trên đường này."

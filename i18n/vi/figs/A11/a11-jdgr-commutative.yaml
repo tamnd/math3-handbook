@@ -1,0 +1,3 @@
+# The labels of figs/A11/a11-jdgr-commutative.py in Vietnamese.
+alt:
+  a11-jdgr-commutative: "Một mặt phẳng với trục nằm ngang a và trục thẳng đứng b. Đường thẳng đứng a = 0 là nét đứt, vì đường này không nằm trong nhóm. Đường nằm ngang b = 0 vẽ bằng màu nhấn và ghi nhãn G_s. Đường thẳng đứng a = 1 vẽ bằng màu nhấn và ghi nhãn G_u. Ba chấm: g tại (2, 1.5), g_s tại (2, 0) ở dưới g, và g_u tại (1, 0.75). Một đường nét đứt đi từ gốc tọa độ qua g_u đến g, và một đường nét đứt đi xuống từ g đến g_s."
