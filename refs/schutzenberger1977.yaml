@@ -1,0 +1,13 @@
+key: schutzenberger1977
+type: incollection
+authors: [M.-P. Schützenberger]
+title: La correspondance de Robinson
+booktitle: "Combinatoire et Représentation du Groupe Symétrique"
+editors: [D. Foata]
+series: Lecture Notes in Mathematics 579
+publisher: Springer
+year: 1977
+pages: 59-113
+doi: 10.1007/BFb0090012
+open: false
+note: Builds the theory of the Robinson correspondence again on the results of Knuth and Greene, with the slides of jeu de taquin at the center. We did not open the paper. The data come from Crossref, and the description comes from van Leeuwen (vanleeuwen1996, Section 0.1).

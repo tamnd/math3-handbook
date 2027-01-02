@@ -9473,3 +9473,48 @@
     vi: [các hàm đối xứng sắc độ]
   home: D6/05-quasisymmetric-functions/08-qsym-chromatic
   prerequisites: [coloring, ring-of-symmetric-functions, power-sum-symmetric-function]
+- id: jeu-de-taquin
+  term:
+    en: jeu de taquin
+    vi: trò xếp hình trượt
+  forms:
+    en: [jeu-de-taquin]
+    vi: [jeu de taquin]
+  home: D6/07-jeu-de-taquin/02-jdtq-slides
+  prerequisites: [skew-tableau]
+- id: plactic-monoid
+  term:
+    en: plactic monoid
+    vi: vị nhóm plactic
+  forms:
+    en: [plactic monoids]
+    vi: [các vị nhóm plactic]
+  home: D6/07-jeu-de-taquin/03-jdtq-plactic
+  prerequisites: [monoid, semistandard-tableau]
+- id: rectification
+  term:
+    en: rectification
+    vi: phép nắn thẳng
+  forms:
+    en: [rectifications, rectify]
+    vi: [nắn thẳng]
+  home: D6/07-jeu-de-taquin/04-jdtq-rectification
+  prerequisites: [jeu-de-taquin, plactic-monoid]
+- id: product-of-tableaux
+  term:
+    en: product of tableaux
+    vi: tích các bảng Young
+  forms:
+    en: [products of tableaux]
+    vi: [tích bảng Young]
+  home: D6/07-jeu-de-taquin/05-jdtq-product
+  prerequisites: [semistandard-tableau, rectification]
+- id: evacuation
+  term:
+    en: evacuation
+    vi: phép sơ tán
+  forms:
+    en: [evacuations]
+    vi: [sơ tán]
+  home: D6/07-jeu-de-taquin/07-jdtq-evacuation
+  prerequisites: [semistandard-tableau, rectification]

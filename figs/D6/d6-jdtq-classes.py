@@ -108,7 +108,7 @@ ALT = ("Ten small vertical paths of words in a row, grouped by shape, each with 
 
 
 def tex_tab(tab):
-    return r" \mid ".join(r"\,".join(str(v) for v in row) for row in tab)
+    return r"\,|\,".join(r"\,".join(str(v) for v in row) for row in tab)
 
 
 def tex_shape(shape):

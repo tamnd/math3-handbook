@@ -1,0 +1,13 @@
+key: rhoades2010
+type: article
+authors: [Brendon Rhoades]
+title: "Cyclic sieving, promotion, and representation theory"
+journal: Journal of Combinatorial Theory, Series A
+volume: 117
+number: 1
+year: 2010
+pages: 38-76
+doi: 10.1016/j.jcta.2009.03.017
+arxiv: "1005.2568"
+open: true
+note: Proves with Kazhdan-Lusztig theory the cyclic sieving phenomenon for promotion on the standard and the semistandard tableaux of a rectangular shape (Theorems 1.3 and 1.4). Corollary 3.6 says that the n-th power of promotion fixes every standard tableau of a rectangular shape with n cells, and Remark 3.2 notes that the order can be smaller. We read the arXiv version.
