@@ -4120,6 +4120,8 @@ symbols:
         meaning: 'the sequence of the places in the second list of a realizer, read in the order of the first list'
       - scope: D15/05-random-walks-electrical
         meaning: 'the stationary law $\pi(v) = d(v)/2m$'
+      - scope: G10/02-fibrations
+        meaning: 'the map from the homotopy fibre F_f to E in the fibre sequence of a map f, as \pi'
   - latex: '\tan .'
     meaning: the tangent, sin x / cos x
     concept: tangent-function
@@ -16489,6 +16491,9 @@ symbols:
     meaning: the map from a Lie algebra to its universal enveloping algebra
     concept: universal-enveloping-algebra
     volume: A9
+    local:
+      - scope: G10/02-fibrations
+        meaning: 'the map from \Omega B to the homotopy fibre F_f in the fibre sequence of a map f, as \iota'
   - latex: 'U_p(.)'
     meaning: the span in U(L) of the products of at most p elements of L
     concept: filtered-algebra

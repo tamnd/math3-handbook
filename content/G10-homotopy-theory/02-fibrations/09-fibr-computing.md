@@ -10,7 +10,7 @@ Let $\mathbb{H}^n$ be the set of columns $v = (v_1, \dots, v_n)$ of quaternions.
 $$ \langle v, w \rangle = \sum_a \bar{w}_a v_a \in \mathbb{H} , \qquad |v|^2 = \langle v, v \rangle = \sum_a |v_a|^2 . $$
 Then $\langle v \lambda, w \rangle = \langle v, w \rangle \lambda$ and $\langle v, w \lambda \rangle = \bar{\lambda} \langle v, w \rangle$, since $\overline{w_a \lambda} = \bar{\lambda} \bar{w}_a$. Let $A^*$ be the conjugate transpose of $A$, with the entries $(A^*)_{ab} = \overline{A_{ba}}$. The entry $(A^* A)_{ab} = \sum_c \overline{A_{ca}} A_{cb}$ is $\langle A e_b, A e_a \rangle$. So $A^* A = I$ exactly when the columns of $A$ are orthonormal.
 
-The [[quaternionic-unitary-group|compact symplectic group]] is
+The compact symplectic group is
 $$ Sp(n) = \{ A \in M_n(\mathbb{H}) : A^* A = I \} , $$
 with the topology of a subspace of $\mathbb{H}^{n^2} = \mathbb{R}^{4 n^2}$. It is closed and bounded, since each column is a unit vector, so it is compact. If $A^* A = I$, then the real linear map of $A$ is one to one, so it is onto, and the real map of $A^*$ is its inverse. So $A A^* = I$ as well. Since $\overline{x y} = \bar{y} \bar{x}$ in $\mathbb{H}$, we have $(A B)^* = B^* A^*$, so $(A B)^* A B = I$ for $A, B \in Sp(n)$, and $Sp(n)$ is a group. Products and $A \mapsto A^*$ are polynomial in the real coordinates, so they are continuous. For $n = 1$ the condition is $\bar{q} q = 1$, so $Sp(1) = S^3$, the unit quaternions.
 
