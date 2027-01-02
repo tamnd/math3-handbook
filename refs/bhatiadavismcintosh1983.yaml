@@ -1,0 +1,11 @@
+key: bhatiadavismcintosh1983
+type: article
+authors: [Rajendra Bhatia, Chandler Davis, Alan McIntosh]
+title: Perturbation of spectral subspaces and solution of linear operator equations
+journal: Linear Algebra and its Applications
+volume: 52-53
+year: 1983
+pages: 45-67
+doi: 10.1016/0024-3795(83)80007-x
+open: false
+note: Not opened; the data come from the Crossref record. Proves that a constant that does not depend on the size bounds the matching distance of normal matrices by the operator norm of their difference, and treats the Sylvester equation AX - XB = Y.

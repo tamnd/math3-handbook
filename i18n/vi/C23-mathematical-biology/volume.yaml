@@ -10,7 +10,8 @@ chapters:
   - 02-competing-species
   - 03-structured-populations
   - 04-sir-model
+  - 05-stochastic-epidemics
 source: content/C23-mathematical-biology/volume.yaml
-source_hash: "3ff89fcf"
+source_hash: "d6860d5f"
 translator: agent
 reviewed_by: ""

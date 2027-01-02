@@ -1,0 +1,12 @@
+key: mayponto2012
+type: book
+authors: [J. P. May, K. Ponto]
+title: "More Concise Algebraic Topology: Localization, Completion, and Model Categories"
+publisher: University of Chicago Press
+address: Chicago
+series: Chicago Lectures in Mathematics
+year: 2012
+isbn: 978-0-226-51178-8
+doi: 10.7208/chicago/9780226511795.001.0001
+open: false
+note: The Library of Congress record gives 2012 and Crossref gives 2011 for the print edition. Part 4 introduces model categories, and Chapter 17 builds the model structures on spaces and, in Section 17.5, on simplicial sets.
