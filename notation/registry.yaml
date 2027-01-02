@@ -322,6 +322,8 @@ symbols:
         meaning: 'the information matrix at the true parameter'
       - scope: D9/10-majority-is-stablest
         meaning: 'the Gaussian isoperimetric function, phi composed with the inverse of Phi, as I(a)'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a point of the figure of Descartes for the root, and an open interval'
   - latex: 'A^{-1}'
     meaning: the inverse of a square matrix A
     concept: inverse-matrix
@@ -1084,6 +1086,8 @@ symbols:
         meaning: 'the long line, a copy of [0, 1) for each countable ordinal'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the contraction constant 0.0016 of the map g for \sin 1^\circ'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the sum of the rectangles of Fermat with the heights at the left ends'
   - latex: 'e^{.}'
     meaning: the exponential of a square matrix, the sum of the series I + A + A^2/2! + \dots
     concept: matrix-exponential
@@ -1309,6 +1313,8 @@ symbols:
         meaning: 'the polynomial ((x + y)^p - x^p - y^p)/p with integer coefficients'
       - scope: C23/02-competing-species
         meaning: 'the product of the three sizes in the May-Leonard system'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the first term of the binomial in the rule of Newton, and a point of a curve'
   - latex: 'Q'
     meaning: a matrix with orthonormal columns
     concept: qr-factorization
@@ -1359,6 +1365,8 @@ symbols:
         meaning: 'a nondegenerate quadratic form on a space over a finite field'
       - scope: D15/07-dimension-reduction-nns
         meaning: 'the sum r_1 x_1 + \dots + r_d x_d with random signs r_j'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the ratio of the other terms of the binomial to the first term in the rule of Newton'
   - latex: 'R'
     meaning: the upper triangular factor in A = QR
     concept: qr-factorization
@@ -1802,6 +1810,8 @@ symbols:
         meaning: 'the number of bits of the state'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number \sin 3^\circ'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the secant in the series of Gregory'
 
   # S22 Chapter 4
   - latex: '\mu'
@@ -1894,6 +1904,9 @@ symbols:
         meaning: 'the normal quantile $\Phi^{-1}(1 - a/2)$ of an interval with the level $1 - a$'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the unknown of the resolvent cubic after the shift y = z - 5'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the segment that the tangent cuts off on the vertical axis'
+        concept: characteristic-triangle
   - latex: 'z_p'
     meaning: the pth percentile of the standard normal curve
     concept: normal-percentile
@@ -1943,6 +1956,8 @@ symbols:
         meaning: 'the number of cells of each cuckoo table'
       - scope: C23/01-single-population
         meaning: 'the intrinsic growth rate, the per capita growth rate of a small population'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the ratio of the geometric division of Fermat, and the radius of a circle'
 
   # S22 Chapter 7
   - latex: '\hat{y}'
@@ -2059,6 +2074,8 @@ symbols:
         meaning: 'the effect of the next species in the May-Leonard system'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the real root of Fibonacci''s cubic x^3 + 2x^2 + 10x = 20'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the exponent m over n in the rule of Newton'
 
   # S22 Chapter 11
 
@@ -3063,6 +3080,8 @@ symbols:
         meaning: 'the exponent sum of a braid; in the group algebra of a group, the neutral element'
       - scope: G16/10-non-squeezing
         meaning: 'the loop e(t) = (e^{-2\pi it}, 0, ..., 0)'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the unit segment of Descartes'
   - latex: '\limsup .'
     meaning: the limit superior of a sequence, the limit of the suprema of its tails
     concept: limit-superior
@@ -5319,6 +5338,8 @@ symbols:
         concept: hopf-map
       - scope: C23/02-competing-species
         meaning: 'the functional response x/(1 + x)'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a factor of a polynomial with no positive root, or a quotient of two functions'
   - latex: 'y_{.}'
     meaning: the approximation to y(x_k) at x_k = x_0 + kh in Euler's method
     concept: euler-method
@@ -5739,6 +5760,10 @@ symbols:
     meaning: the arc length element of a curve, the speed times dt
     concept: line-integral
     volume: N2
+    local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the element of a curve, the long side of the characteristic triangle'
+        concept: characteristic-triangle
   - latex: 'd\mathbf{r}'
     meaning: the vector line element of a curve, the velocity times dt
     concept: line-integral
@@ -6167,6 +6192,8 @@ symbols:
         meaning: 'the standard example with 2n elements: a_i < b_j exactly when i != j'
       - scope: F12/05-china-and-india
         meaning: 'the area of the regular n-gon in a circle in Section 5.4, and the partial sum of the series for \pi/4 in Section 5.9'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the sum of the first n terms of the series of Leibniz'
   - latex: '\operatorname{ord}(.)'
     meaning: the order of an element of a group
     concept: order-of-element
@@ -6540,6 +6567,8 @@ symbols:
         meaning: 'the number of bits that a filter writes'
       - scope: D15/04-fingerprints-identity-testing
         meaning: 'the matrix with B_{ij} = 2^{w(ij)} on the edges'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the given line of Fermat, cut into two parts, and the second term in the rule of Newton'
   # D11 Olympiad Combinatorics, Chapter 11
   - latex: 'G_d'
     meaning: the binary reflected Gray code of length d
@@ -8285,6 +8314,8 @@ symbols:
         meaning: 'the number of bits u of the field F_q, q = 2^u, of the AMS sketch'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the cube root of the binomium, with u^3 - v^3 = q and uv = p/3'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a variable of integration, or a function in a proof by induction'
   - latex: '\operatorname{ulp}(.)'
     meaning: the unit in the last place of x, the gap from |x| to the next larger floating point number
     concept: unit-in-the-last-place
@@ -8386,6 +8417,8 @@ symbols:
         concept: bernstein-constant
       - scope: C23/02-competing-species
         meaning: 'the effect of the second next species in the May-Leonard system'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a small increment of z in the letter of Leibniz of 1676'
   - latex: 'Y'
     meaning: the matrix whose columns are the Householder vectors of the compact WY form I - Y T Y^T
     concept: wy-representation
@@ -8522,6 +8555,8 @@ symbols:
         meaning: 'the number, the constant term of an equation of al-Khwarizmi or Khayyam'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the constant term of a cubic x^3 + ax^2 + bx + c = 0'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a constant, or a point of the axis'
   - latex: '\tilde{\gamma}_{.}'
     meaning: the constant c k u/(1 - c k u) for a small integer constant c, as tilde gamma_k
     concept: standard-model-floating-point
@@ -8579,6 +8614,8 @@ symbols:
         meaning: 'the affine bijection from \mathbb{R}^{n-1} onto the hyperplane parallel to H through a point p'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the angle with \cos\theta = (q/2)(3/p)^{3/2} in the trigonometric rule'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the angle of the arc in the series of Gregory'
   - latex: '\Pi'
     meaning: the permutation matrix of the columns in QR with column pivoting
     concept: column-pivoting
@@ -8664,6 +8701,8 @@ symbols:
         meaning: 'the number of roots, the coefficient of x in an equation of al-Khwarizmi or Khayyam'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the coefficient of x in a cubic x^3 + ax^2 + bx + c = 0'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a given segment, and the lower end of the interval of the transmutation'
   - latex: '\lambda'
     meaning: the largest entry off the diagonal in column k of the active block, in Bunch-Kaufman pivoting
     concept: bunch-kaufman-pivoting
@@ -8750,6 +8789,8 @@ symbols:
         meaning: 'the birth rate of one individual; in the delay section a root of the characteristic equation'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the number \sqrt{2y_0 + 6} in Ferrari''s factors of the quartic'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the given ratio of the products of distances in the problem of Pappus'
   - latex: 'u_f'
     meaning: the unit roundoff of the precision in which the factors are computed
     concept: iterative-refinement
@@ -8785,6 +8826,8 @@ symbols:
         meaning: 'the number of neighbours of v_i among v_{i+1}, ..., v_n in a perfect elimination order'
       - scope: F11/12-type-theory-and-lean
         meaning: 'the i-th face of a simplicial set, from X_n to X_{n-1}'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the signed distance from a point to the given line with the index i in the problem of Pappus'
   - latex: 'f_i'
     meaning: the superdiagonal entry b_(i,i+1) of an upper bidiagonal matrix B
     concept: bidiagonal-matrix
@@ -10476,6 +10519,9 @@ symbols:
     meaning: a base type of the simply typed λ-calculus, with o', o'' for others
     concept: simple-type
     volume: F7
+    local:
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the increment of x in the quadrature of Newton of 1704'
   - latex: 'N_A'
     meaning: the type (A → A) → A → A of the Church numerals at the type A, with N for N_o
     concept: simply-typed-lambda-calculus
@@ -12490,6 +12536,9 @@ symbols:
         meaning: the group of the elations with a given axis together with 1
       - scope: C23/02-competing-species
         meaning: 'the inner equilibrium of a planar model'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the small increment of the unknown in the adequality of Fermat'
+        concept: adequality
   - latex: '\mathrm{Fin}'
     meaning: the indices with a finite domain, the e with W_e finite
     volume: F5
@@ -13061,6 +13110,8 @@ symbols:
         meaning: the number of pairs of paths with the same end and different signs
       - scope: G16/12-generating-functions-arnold
         meaning: 'the zero section of T^*T^n'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the origin'
   - latex: '\nabla F'
     meaning: the gradient (F_X, F_Y, F_Z) of a homogeneous polynomial
     concept: gradient
@@ -13080,6 +13131,8 @@ symbols:
       - scope: G16/09-holomorphic-curves
         meaning: 'the almost complex structure of a Riemann surface'
         concept: almost-complex-structure
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'an index of a coefficient or of a sum'
   # T4 Elliptic Curves, Chapter 3
   - latex: '\psi_{.}'
     meaning: the division polynomial psi_n of y^2 = x^3 + ax + b, zero at the points of E[n] other than O
@@ -13320,6 +13373,8 @@ symbols:
         concept: frobenius-kernel
       - scope: D15/06-streaming-sketches
         meaning: 'the length of a stream'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a point of a figure'
   - latex: 'r_{\mathrm{an}}'
     meaning: the analytic rank, the order of vanishing of L(E, s) at s = 1
     concept: analytic-rank
@@ -13490,6 +13545,9 @@ symbols:
         concept: haar-space
       - scope: P6/12-feynman-kac
         meaning: 'the potential of the weight Z_s'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the number of changes of sign in the list of nonzero coefficients of a polynomial'
+        concept: descartes-rule-of-signs
   - latex: 'S^*'
     meaning: the left shift on a sequence space, the adjoint of the right shift S
     concept: shift-operator
@@ -13773,6 +13831,8 @@ symbols:
         meaning: 'the line \sqrt b, the parameter of the parabola x^2 = py in Khayyam''s construction'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the number of things, the coefficient of x in x^3 + px = q or x^3 = px + q'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the first correction of Newton, the parameter of a parabola, or the height from the origin to a tangent'
   # G5 Algebraic Topology, Chapter 3
   - latex: 'D_\infty'
     meaning: the infinite dihedral group Z/2 * Z/2
@@ -14184,6 +14244,8 @@ symbols:
         meaning: 'the line c/b, the diameter of the circle x^2 + y^2 = qx in Khayyam''s construction'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the number, the constant term of x^3 + px = q or x^3 = px + q'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the quotient polynomial of the adequality, and the second correction of Newton'
   # P3 Probability Theory, Chapter 10, symbol tables
   - latex: 'X_\tau'
     meaning: the value of X at the stopping time \tau
@@ -14335,6 +14397,8 @@ symbols:
         meaning: 'the number \sqrt{b/3}, where bx - x^3 is largest for x > 0'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the number \sqrt{p/3}, with the roots 2m\cos((\theta - 2\pi k)/3)'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the highest power of x that divides a polynomial, and a numerator in the rule of Newton'
   - latex: '\xi_k'
     meaning: independent factors \ge 0 of mean 1, as g_k(X_k)
     volume: P3
@@ -14602,6 +14666,9 @@ symbols:
         meaning: 'the matrix with Z_{xy} = 1 if x \vee y = \hat{1} and Z_{xy} = 0 otherwise'
       - scope: D15/06-streaming-sketches
         meaning: 'the AMS counter $\sum_i s_i f_i$'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the number of positive roots of a polynomial, counted with multiplicity'
+        concept: descartes-rule-of-signs
   - latex: 'd_M(., .)'
     meaning: the Mahalanobis distance of two points for a positive definite covariance S
     concept: mahalanobis-distance
@@ -15634,6 +15701,8 @@ symbols:
         meaning: 'the order of a finite abelian group'
       - scope: D15/06-streaming-sketches
         meaning: 'the number of counters of Misra-Gries, or of values kept by the sketch of @def:skch-kmv'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'an index of a term, a power or a step'
   - latex: 'n'
     meaning: the mean motion 2 pi/T of an elliptic orbit with the period T
     concept: kepler-equation
@@ -15653,6 +15722,8 @@ symbols:
         meaning: 'the number of possible items, $[n] = \{1, \dots, n\}$'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the number of kinds of term in a count of the kinds of equation'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the degree of a polynomial, the exponent of a curve of Fermat, or a count of steps or terms'
   # D4 Probabilistic Method, Chapter 10
   - latex: '\operatorname{disc}(.)'
     meaning: the discrepancy of a set system, the least over all colorings of the largest absolute set sum
@@ -15715,6 +15786,8 @@ symbols:
         meaning: 'the number of squares, the coefficient of x^2 in a kind of Khayyam'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the coefficient of x^2 in a cubic x^3 + ax^2 + bx + c = 0'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a given segment, the right end of an interval, and the arc in the series of Gregory'
   - latex: 'q_k'
     meaning: the probability of a step down from k in a birth and death chain
     concept: birth-death-chain
@@ -15808,6 +15881,8 @@ symbols:
         meaning: 'the number of means'
       - scope: C23/01-single-population
         meaning: 'the growth law, the per capita growth rate as a function of the size'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'an auxiliary polynomial or function, the guess of Newton, or the divisor in a division of series'
   # A9 Lie Algebras, Chapter 1
   - latex: '\mathfrak{gl}(.)'
     meaning: the general linear Lie algebra gl(V) of all linear maps V -> V, with the bracket xy - yx
@@ -15897,6 +15972,8 @@ symbols:
         meaning: 'the frequency vector'
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the function f(x) = bx - x^3 of the cubic x^3 + c = bx'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a real polynomial, or a function of one variable'
   # A9 Lie Algebras, Chapter 4
   - latex: '\beta_V'
     meaning: the trace form of a module V of a Lie algebra, tr(x_V y_V)
@@ -16761,6 +16838,8 @@ symbols:
         concept: conventional-radiocarbon-age
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the unknown of a real cubic t^3 + pt + q = 0, with p and q of any sign'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the tangent in the series of Gregory, and a time'
   - latex: 'w'
     meaning: the number of errors
     concept: bounded-distance-decoding
@@ -16776,6 +16855,8 @@ symbols:
         meaning: 'the importance weight $\pi/q$ of a proposal $q$ for the target $\pi$'
       - scope: D15/06-streaming-sketches
         meaning: 'the width of a sketch, the number of counters in one row'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'an ordinate of a curve in the paper of Leibniz of 1684, and of the logarithmic curve'
   - latex: 'X_l'
     meaning: the location of an error
     concept: error-locator-polynomial
@@ -17230,6 +17311,8 @@ symbols:
         meaning: 'the positive eigenfunction of the operator K^T with the transposed kernel'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the cube root of the apotome, with x = u - v'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'an ordinate of a curve in the paper of Leibniz of 1684'
   - latex: 'G_{1000}'
     meaning: the random (5, 10)-regular Tanner graph with 1000 positions and seed 1
     concept: tanner-graph
@@ -17623,6 +17706,8 @@ symbols:
         meaning: 'the coefficients of the Fourier-Bessel series of a function'
       - scope: G16/10-non-squeezing
         meaning: 'the k-th Fourier coefficient of a loop, the integral of e^{2\pi ikt}x(t), as c_k(x)'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the coefficients of the quotient in a division of series'
   - latex: 'Rf'
     meaning: 'the Radon transform of a function on the plane, its integrals over all lines, as Rf(\varphi, s)'
     concept: radon-transform
@@ -19479,6 +19564,8 @@ symbols:
         meaning: 'the matrix of interactions of a Lotka-Volterra system of n species'
       - scope: F12/05-china-and-india
         meaning: 'the area of a disc'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the unknown of Fermat, a point of a figure, and the first term in the rule of Newton'
   - latex: 'g_t'
     meaning: 'the matrix diag(e^t, e^{-t})'
     volume: G12
@@ -23367,6 +23454,8 @@ symbols:
         meaning: 'the set of all keys'
       - scope: D6/01-partitions-tableaux
         meaning: 'the map that adds a cell to a partition in all possible ways'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'the sum of the rectangles of Fermat with the heights at the right ends'
   - latex: '\mathrm{P}\Gamma\mathrm{L}_2(.)'
     meaning: 'the group generated by \mathrm{PGL}_2(q) and the map x to x^p on the projective line over the field with q elements'
     volume: A15
@@ -25402,6 +25491,8 @@ symbols:
         meaning: 'the unknown, the root or thing of al-Khwarizmi and Khayyam'
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the unknown, the cosa of the Italian masters and the res of Cardano'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a segment taken as unknown, and the variable of a curve or a polynomial'
   # D13 Posets, Lattices and Matroids, Chapter 13
   - latex: 'f_H'
     meaning: 'the function f_H(x) = a_H \cdot x - b_H of the chosen equation of a hyperplane H'
@@ -25578,6 +25669,8 @@ symbols:
     local:
       - scope: F12/07-fibonacci-and-the-cubic
         meaning: 'the new unknown of a shift x = y - a/3, or of Ferrari''s resolvent cubic'
+      - scope: F12/08-analytic-geometry-and-calculus
+        meaning: 'a second unknown segment, the ordinate of a curve'
   - latex: '\mathbf{x}^*'
     meaning: 'an inner equilibrium of a Lotka-Volterra system, with all coordinates positive'
     volume: C23
@@ -25607,3 +25700,45 @@ symbols:
     meaning: 'the companion matrix of the controller form of a single-input pair, with ones above the diagonal'
     concept: controller-canonical-form
     volume: C24
+  # F12 History of Mathematics, Chapter 8
+  - latex: '\ell_i'
+    meaning: 'the given lines of the problem of Pappus'
+    volume: F12
+  - latex: 'Q_\lambda'
+    meaning: 'the quadratic polynomial whose zeros form the locus of Pappus for a given ratio'
+    volume: F12
+  - latex: 'a_k'
+    meaning: 'the coefficient of the power k of the variable in a polynomial or a power series'
+    volume: F12
+  - latex: 'P_n'
+    meaning: 'the product of Wallis with n steps that tends to 4 over pi'
+    volume: F12
+  - latex: 'W_n'
+    meaning: 'the partial product with n factors of the product of Wallis for pi over 2'
+    volume: F12
+  - latex: 'T_k'
+    meaning: 'the term with the index k in the rule of Newton'
+    volume: F12
+  - latex: 'e_k'
+    meaning: 'the error of the step with the index k of the method of Newton'
+    volume: F12
+  - latex: '\dot{x}'
+    meaning: 'the fluxion of x, its speed of growth in the notation of Newton'
+    concept: fluxion
+    volume: F12
+  - latex: '\dot x'
+    meaning: 'the fluxion of x, its speed of growth in the notation of Newton'
+    concept: fluxion
+    volume: F12
+  - latex: 'dx'
+    meaning: 'the difference of x in the calculus of Leibniz, a line taken at will'
+    volume: F12
+  - latex: 'dv'
+    meaning: 'the difference of v in the calculus of Leibniz, fixed by the tangent'
+    volume: F12
+  - latex: 'dy'
+    meaning: 'the difference of y in the calculus of Leibniz'
+    volume: F12
+  - latex: 'b_k'
+    meaning: 'the coefficients of the divisor in a division of series'
+    volume: F12

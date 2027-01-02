@@ -10868,3 +10868,34 @@
     vi: trường hợp bất khả quy (casus irreducibilis)
   home: F12/07-fibonacci-and-the-cubic/05-rena-imaginary
   prerequisites: [cardano-formula, complex-number]
+# F12 Chapter 8: Analytic geometry and the calculus
+- id: descartes-rule-of-signs
+  term:
+    en: Descartes' rule of signs
+    vi: quy tắc dấu Descartes
+  home: F12/08-analytic-geometry-and-calculus/03-ancl-signs
+  prerequisites: [polynomial, root-of-polynomial]
+- id: adequality
+  term:
+    en: adequality
+    vi: adequality (phép gần bằng của Fermat)
+  home: F12/08-analytic-geometry-and-calculus/04-ancl-fermat
+  prerequisites: [polynomial, local-maximum]
+- id: method-of-indivisibles
+  term:
+    en: method of indivisibles
+    vi: phương pháp các bất khả phân
+  home: F12/08-analytic-geometry-and-calculus/05-ancl-quadrature
+  prerequisites: [cavalieri-principle]
+- id: fluxion
+  term:
+    en: fluxion
+    vi: fluxion (lưu số)
+  home: F12/08-analytic-geometry-and-calculus/06-ancl-newton
+  prerequisites: [derivative]
+- id: characteristic-triangle
+  term:
+    en: characteristic triangle
+    vi: tam giác đặc trưng
+  home: F12/08-analytic-geometry-and-calculus/07-ancl-leibniz
+  prerequisites: [derivative, tangent-line, arc-length]
