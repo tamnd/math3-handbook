@@ -168,7 +168,7 @@ func TestNewtonModern(t *testing.T) {
 	if !near(e1, 5.4485e-3, 1e-6) || !near(e2, 1.66396e-5, 1e-9) || !near(e3, 1.5589e-10, 1e-13) {
 		t.Errorf("errors %g %g %g", e1, e2, e3)
 	}
-	// f''/(2 f') at the root is 0.5605..., the constant of e_(n+1) / e_n^2.
+	// f''/(2 f') at the root is 0.5630..., the limit of e_(n+1) / e_n^2; e2/e1^2 is 0.5605.
 	c := 6 * root / (2 * (3*root*root - 2))
 	if !near(e2/(e1*e1), c, 0.01) || !near(e3/(e2*e2), c, 0.001) {
 		t.Errorf("ratios %g %g, c = %g", e2/(e1*e1), e3/(e2*e2), c)

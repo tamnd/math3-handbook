@@ -8,7 +8,7 @@ Chapter 7 ended with Viète, who wrote the known and the unknown magnitudes with
 The dates of the letters and prints of Sections 8.6 to 8.9. The marks above the line are letters and events that a source reports, with the page of the Commercium epistolicum of 1712. The marks below the line are the years of two prints. Each date has its source in the section that uses it.
 :::
 
-We read every source on a scan of a printed book in the public domain. Descartes is in the edition of David Eugene Smith and Marcia Latham of 1925, with the French text of 1637 in facsimile beside their English. Fermat is in the Latin prints of 1670 and 1679. The letters of Newton, Gregory and Collins are in the Commercium epistolicum of 1712 and in its edition of 1856. Leibniz's first paper on the calculus is in the Acta Eruditorum of 1684. Translations from the Latin are ours. The proofs are in modern notation, and after each restatement we say what it loses.
+We read every source on a scan of a printed book in the public domain. Descartes is in the edition of David Eugene Smith and Marcia Latham of 1925, with the French text of 1637 in facsimile beside their English. Fermat is in the Latin prints of 1670 and 1679. The letters of Newton, Gregory and Collins are in the Commercium epistolicum of 1712 and in its edition of 1856. Leibniz's first paper on the calculus is in the Acta Eruditorum of 1684. Newton's dotted letters are in a treatise that was printed with his Opticks of 1704. Translations from the Latin are ours. The proofs are in modern notation, and after each restatement we say what it loses.
 
 ## Goals
 
