@@ -1,7 +1,7 @@
 ---
 title: "Công thức lạ"
 source: content/A20-kac-moody-algebras/08-macdonald-identities/06-macd-strange.md
-source_hash: "7527ec30"
+source_hash: "11caf631"
 translator: agent
 reviewed_by: ""
 ---

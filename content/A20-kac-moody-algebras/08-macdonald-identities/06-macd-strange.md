@@ -133,6 +133,6 @@ $$ \eta(q)^{\dim \dot{\mathfrak{g}}} = \frac{1}{P(\dot\rho)} \sum_{\mu \in \dot\
 The sum runs over a shifted lattice. Each point counts with the value of a harmonic polynomial, and with $q$ to a multiple of its squared length. Without the factor $q^{1/24}$ the exponents would not be squared lengths. Macdonald remarks that the factor $q^{\dim \dot{\mathfrak{g}}/24}$ on the left is accounted for on the right by the strange formula [@macdonald1972, p. 95].
 
 ::: check chk:macd-strange
-1. For $B_2$, with the long roots of square length $2$, the positive roots are $\varepsilon_1 \pm \varepsilon_2$, $\varepsilon_1$ and $\varepsilon_2$. Find $\dot\rho$, check @eq:macd-strange, and check @eq:macd-trace for $\lambda = a\varepsilon_1 + b\varepsilon_2$.
+1. For $B_2$, with the long roots of squared length $2$, the positive roots are $\varepsilon_1 \pm \varepsilon_2$, $\varepsilon_1$ and $\varepsilon_2$. Find $\dot\rho$, check @eq:macd-strange, and check @eq:macd-trace for $\lambda = a\varepsilon_1 + b\varepsilon_2$.
 2. Show that $F_k = 0$ when $N + k$ is odd, using only the sum side. (Replace $\dot w$ by $\dot w\dot w_0$.)
 :::

@@ -147,7 +147,7 @@ So $m = 3, 8, 10, 14, 15, 21, 24, 28, 35, 36, 45, 48, 52, 55, 63, 66, 78, 80$. T
 ::: solution exr:macd-trace-sln
 For any real numbers,
 $$ \sum_{i < j} (\lambda_i - \lambda_j)^2 = \frac12 \sum_{i, j} (\lambda_i - \lambda_j)^2 = n\sum_i \lambda_i^2 - \Big(\sum_i \lambda_i\Big)^2 . $$
-If $\sum_i \lambda_i = 0$, this is $n|\lambda|^2$. The positive roots of $\mathfrak{sl}_n$ are the $\varepsilon_i - \varepsilon_j$ with $i < j$, and $(\varepsilon_i - \varepsilon_j \mid \lambda) = \lambda_i - \lambda_j$. The roots have square length $2$, so the standard inner product is the normalized form, and $h^\vee = n$. So the identity is @eq:macd-trace on the real points of $\dot{\mathfrak{h}}^*$.
+If $\sum_i \lambda_i = 0$, this is $n|\lambda|^2$. The positive roots of $\mathfrak{sl}_n$ are the $\varepsilon_i - \varepsilon_j$ with $i < j$, and $(\varepsilon_i - \varepsilon_j \mid \lambda) = \lambda_i - \lambda_j$. The roots have squared length $2$, so the standard inner product is the normalized form, and $h^\vee = n$. So the identity is @eq:macd-trace on the real points of $\dot{\mathfrak{h}}^*$.
 :::
 
 ::: solution exr:macd-triangular
@@ -165,7 +165,7 @@ The types of rank at most $4$ are $A_1, \dots, A_4$, $B_2, B_3, B_4$, $C_3$, $C_
 :::
 
 ::: solution exr:macd-b2
-The positive roots are $\varepsilon_1 \pm \varepsilon_2$, $\varepsilon_1$ and $\varepsilon_2$. By @chk:macd-strange, $\dot\rho = (\frac32, \frac12)$, $|\dot\rho|^2 = \frac52$ and $h^\vee = 3$. The simple roots are $\varepsilon_1 - \varepsilon_2$, of square length $2$, and $\varepsilon_2$, of square length $1$. By @lem:macd-lattice, $M$ is spanned by $\varepsilon_1 - \varepsilon_2$ and $2\varepsilon_2$, so $M = \{a\varepsilon_1 + b\varepsilon_2 : a + b \text{ even}\}$.
+The positive roots are $\varepsilon_1 \pm \varepsilon_2$, $\varepsilon_1$ and $\varepsilon_2$. By @chk:macd-strange, $\dot\rho = (\frac32, \frac12)$, $|\dot\rho|^2 = \frac52$ and $h^\vee = 3$. The simple roots are $\varepsilon_1 - \varepsilon_2$, of squared length $2$, and $\varepsilon_2$, of squared length $1$. By @lem:macd-lattice, $M$ is spanned by $\varepsilon_1 - \varepsilon_2$ and $2\varepsilon_2$, so $M = \{a\varepsilon_1 + b\varepsilon_2 : a + b \text{ even}\}$.
 
 For $\beta = (a, b) \in M$ put $\mu = \dot\rho + 3\beta = (X/2, Y/2)$. @eq:macd-exponent gives
 $$ n(\beta) = \frac{|\mu|^2 - |\dot\rho|^2}{6} = \frac{(X^2 + Y^2)/4 - 5/2}{6} = \frac{X^2 + Y^2 - 10}{24} . $$

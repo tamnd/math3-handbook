@@ -51,7 +51,7 @@ def place(k):
 ALT = ("A grid of seven rows and five columns holding the numbers 1 to 35, five to a row. The columns of 1, 6, 11, ... "
        "and of 4, 9, 14, ... have filled points, with the label 2 Lambda_0 + Lambda_1 above them. The columns of 2, 7, "
        "12, ... and of 3, 8, 13, ... have hollow points, with the label 3 Lambda_0 above them. The last column, 5, 10, "
-       "15, ..., has small light points. Each point carries its number.")
+       "15, ..., has small light points, with the label k = 0 (modulo 5) above it. Each point carries its number.")
 
 
 @figure("a20-macd-rogers", size=(FULL, 2.9), panels=1, aspect="auto", alt=ALT)

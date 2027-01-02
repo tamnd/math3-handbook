@@ -18,7 +18,7 @@ $$ \alpha_0 + n\delta \ (n \ge 0), \quad -\alpha_0 + n\delta \ (n \ge 1), \quad 
 all of multiplicity $1$. @fig:macd-quintuple draws them in the coordinates $(m, n)$ of $m\alpha_0 + n\delta$. Each of the five columns is one family of factors.
 
 ::: figure fig:macd-quintuple {fig=a20-macd-quintuple width=0.8}
-The positive roots $m\alpha_0 + n\delta$ of $A_2^{(2)}$ with $n \le 7$, at the points $(m, n)$. The roots of the columns $m = \pm 1$ have square length $1$, those of $m = \pm 2$ have square length $4$, and the column $m = 0$ holds the imaginary roots $n\delta$. Below each column is its family of factors on the left of @eq:macd-quintuple. The two simple roots $\alpha_0 = (1, 0)$ and $\alpha_1 = (-2, 1)$ are drawn larger.
+The positive roots $m\alpha_0 + n\delta$ of $A_2^{(2)}$ with $n \le 7$, at the points $(m, n)$. The roots of the columns $m = \pm 1$ have squared length $1$, those of $m = \pm 2$ have squared length $4$, and the column $m = 0$ holds the imaginary roots $n\delta$. Below each column is its family of factors on the left of @eq:macd-quintuple. The two simple roots $\alpha_0 = (1, 0)$ and $\alpha_1 = (-2, 1)$ are drawn larger.
 :::
 
 Let $u = e^{-\alpha_0}$ and $v = e^{-\alpha_1}$, so the formal sums of @sec:wkch-opening are the series of $\mathbb{Z}[\![u, v]\!]$, as in @sec:macd-triple. Put
@@ -122,7 +122,7 @@ For example, the coefficient $5$ of $q^9$ in $G$ counts the partitions $9$, $6 +
 
 These are the product sides of the Rogers-Ramanujan identities. In the form of Lepowsky and Wilson [@lepowskywilson1984, Corollary 10.5, p. 284], the identities are
 $$ G(q) = \sum_{n \ge 0} \frac{q^{n^2}}{(1 - q)(1 - q^2) \cdots (1 - q^n)} , \qquad H(q) = \sum_{n \ge 0} \frac{q^{n(n + 1)}}{(1 - q)(1 - q^2) \cdots (1 - q^n)} . $$ {#eq:macd-rogers-ramanujan}
-This chapter does not prove the sum sides. Lepowsky and Wilson prove them with the modules of level $3$ themselves: the first for $L(2\Lambda_0 + \Lambda_1)$, the second for $L(3\Lambda_0)$ [@lepowskywilson1984, p. 284]. In words, the first identity compares two kinds of partitions of $j$. Those into parts $\equiv \pm 1 \pmod 5$ are as many as those whose parts differ by at least $2$ [@lepowskywilson1984, p. 200].
+This chapter does not prove the sum sides. Lepowsky and Wilson prove them with the modules of level $3$ themselves: the first for $L(2\Lambda_0 + \Lambda_1)$, the second for $L(3\Lambda_0)$ [@lepowskywilson1984, p. 284]. In words, the first identity compares two kinds of partitions of a number $j$. Those into parts $\equiv \pm 1 \pmod 5$ are as many as those whose parts differ by at least $2$ [@lepowskywilson1984, p. 200].
 
 We can still compare one degree by hand. For the coefficient of $q^9$ on the right of @eq:macd-rogers-ramanujan, the term of $n$ contributes the number of partitions of $9 - n^2$, or of $9 - n^2 - n$, into parts at most $n$. For $G$ the terms $n = 1, 2, 3$ give $1 + 3 + 1 = 5$. For $H$ the terms $n = 1, 2$ give $1 + 2 = 3$. Both agree with the table.
 

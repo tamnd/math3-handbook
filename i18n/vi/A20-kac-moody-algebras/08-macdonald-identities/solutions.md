@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/A20-kac-moody-algebras/08-macdonald-identities/solutions.md
-source_hash: "796aee26"
+source_hash: "7cca9707"
 translator: agent
 reviewed_by: ""
 ---

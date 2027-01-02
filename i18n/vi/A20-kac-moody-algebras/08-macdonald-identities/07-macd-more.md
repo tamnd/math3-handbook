@@ -1,7 +1,7 @@
 ---
 title: "Thêm hai tích"
 source: content/A20-kac-moody-algebras/08-macdonald-identities/07-macd-more.md
-source_hash: "283ad881"
+source_hash: "f03b7edd"
 translator: agent
 reviewed_by: ""
 ---

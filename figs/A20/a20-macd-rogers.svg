@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.87pt" height="178.08pt" viewBox="0 0 298.87 178.08">
 <!-- figure a20-macd-rogers from figs/A20/a20-macd-rogers.py, function draw; fig:macd-rogers -->
-<metadata id="m3-figure">{"name": "a20-macd-rogers", "source": "figs/A20/a20-macd-rogers.py", "function": "draw", "labels": ["fig:macd-rogers"], "sha256": "0f3b206f21f909f4db000d8961c17c5c252823b6991d7f413f5897078c5e0085", "alt": "A grid of seven rows and five columns holding the numbers 1 to 35, five to a row. The columns of 1, 6, 11, ... and of 4, 9, 14, ... have filled points, with the label 2 Lambda_0 + Lambda_1 above them. The columns of 2, 7, 12, ... and of 3, 8, 13, ... have hollow points, with the label 3 Lambda_0 above them. The last column, 5, 10, 15, ..., has small light points. Each point carries its number."}</metadata>
+<metadata id="m3-figure">{"name": "a20-macd-rogers", "source": "figs/A20/a20-macd-rogers.py", "function": "draw", "labels": ["fig:macd-rogers"], "sha256": "f74fbd2f26b82ae1234bb8b31f8f1712f4d37285f482e5239a68695ba958025b", "alt": "A grid of seven rows and five columns holding the numbers 1 to 35, five to a row. The columns of 1, 6, 11, ... and of 4, 9, 14, ... have filled points, with the label 2 Lambda_0 + Lambda_1 above them. The columns of 2, 7, 12, ... and of 3, 8, 13, ... have hollow points, with the label 3 Lambda_0 above them. The last column, 5, 10, 15, ..., has small light points, with the label k = 0 (modulo 5) above it. Each point carries its number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

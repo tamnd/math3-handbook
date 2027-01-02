@@ -51,7 +51,7 @@ S0 = 1e-3                              # F/P is defined for s > 0 and tends to 1
 
 ALT = ("Axes with s from 0 to 2.4 across and values from 0 to 3 up. A dotted horizontal line at height 1. A dashed "
        "parabola 1 + s^2/4 that starts at 1 and ends at about 2.44 on the right edge. A solid curve that starts at 1, "
-       "stays close to the parabola for small s, then rises faster and leaves through the top edge near s = 2.27.")
+       "stays close to the parabola for small s, then rises faster and leaves through the top edge near s = 2.2.")
 
 
 @figure("a20-macd-strange", size=(FULL, 2.6), panels=1, aspect="auto", alt=ALT)
