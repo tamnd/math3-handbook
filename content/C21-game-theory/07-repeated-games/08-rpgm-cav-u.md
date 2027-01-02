@@ -84,7 +84,7 @@ Player 1 thus reveals his information in a simple way, if at all: at the start h
 
 ## Three examples
 
-Let $K = \{ 1, 2 \}$, and write $p$ for $p^1$. The three games come from Zamir, who treats them in his introduction and again after the theorem [@zamir1992, pp. 129 and 130].
+Let $K = \{ 1, 2 \}$, and write $p$ for $p^1$. The three games come from Zamir, who treats them in his introduction and again after the theorem [@zamir1992, pp. 111, 112, 129 and 130].
 
 ::: example ex:rpgm-cav-examples (Hide, reveal, and reveal in part)
 *Hide.* Let $G^1 = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ and $G^2 = \begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$. Then $D(p)$ is the diagonal matrix with the entries $p$ and $1 - p$, and $u(p) = p(1 - p)$. This is concave, so $\operatorname{cav} u = u$, and $v_n(p) \to p(1 - p)$. In one period, player 1 plays the top row in state 1 and the bottom row in state 2, and he gets $v_1(p) = \min(p, 1 - p) > p(1 - p)$ for $0 < p < 1$. In a long game this use of the information would give it away, and it is worth nothing in the limit. Zamir reports that here $v_n(p) - p(1 - p)$ is $O((\ln n)/n)$ [@zamir1992, p. 129].
@@ -93,9 +93,9 @@ Let $K = \{ 1, 2 \}$, and write $p$ for $p^1$. The three games come from Zamir, 
 
 *Reveal in part.* Let
 $$ G^1 = \begin{pmatrix} 4 & 0 & 2 \\ 4 & 0 & -2 \end{pmatrix} , \qquad G^2 = \begin{pmatrix} 0 & 4 & -2 \\ 0 & 4 & 2 \end{pmatrix} . $$
-The first two columns of $D(p)$ are constant, with the entries $4p$ and $4 - 4p$. The third column has the entries $4p - 2$ and $2 - 4p$, and its payment is $\lvert 4p - 2 \rvert$ when player 1 mixes well. So $u(p) = \min(4p, 4 - 4p, \lvert 4p - 2 \rvert)$, and
+The first two columns of $D(p)$ are constant, with the entries $4p$ and $4 - 4p$. The third column has the entries $4p - 2$ and $2 - 4p$, and its payment is $\lvert 4p - 2 \rvert$ when player 1 chooses the better row. So $u(p) = \min(4p, 4 - 4p, \lvert 4p - 2 \rvert)$, and
 $$ \operatorname{cav} u(p) = \min(4p, \, 1, \, 4 - 4p) . $$
-At $p = \frac12$, $u = 0$ but $\operatorname{cav} u = 1$, from the splitting into $\frac14$ and $\frac34$ with the weights $\frac12$. In $D(\frac14)$ the bottom row guarantees $1$, and in $D(\frac34)$ the top row does. So by the proof, player 1 plays the top row forever with the probability $\frac34$ in state 1 and $\frac14$ in state 2, and the bottom row forever otherwise. After the first period, player 2 believes state 1 with the probability $\frac34$ or $\frac14$, and player 1 gets $1$ per period. The functions $u$ and $\operatorname{cav} u$ are drawn in @fig:rpgm-cav-u.
+At $p = \frac12$, $u = 0$ but $\operatorname{cav} u = 1$, from the splitting into $\frac14$ and $\frac34$ with the weights $\frac12$. In $D(\frac14)$ the bottom row guarantees $1$, and in $D(\frac34)$ the top row does. So by the proof, player 1 plays the top row forever with the probability $\frac34$ in state 1 and $\frac14$ in state 2, and the bottom row forever otherwise. After the first period, player 2 believes state 1 with the probability $\frac34$ or $\frac14$, and player 1 gets at least $1$ per period. The functions $u$ and $\operatorname{cav} u$ are drawn in @fig:rpgm-cav-u.
 :::
 
 ::: figure fig:rpgm-cav-u {fig=c21-rpgm-cav-u width=0.6}

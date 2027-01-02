@@ -44,7 +44,7 @@ Many strategies need to remember only a little of the past. An automaton records
 An *automaton* for a profile of $G^\infty(\delta)$ is a tuple $(Q, q^0, f, \phi)$ of a set $Q$ of *states*, an *initial state* $q^0 \in Q$, an *output* $f \colon Q \times \Omega \to \prod_i \Delta(A_i)$ and a *transition* $\phi \colon Q \times \Omega \times A \to Q$. It defines the state $q(h)$ of each history by $q(\varnothing) = q^0$ and $q(h(\omega, a)) = \phi(q(h), \omega, a)$, and the profile $\sigma(h, \omega) = f(q(h), \omega)$.
 :::
 
-Every profile has an automaton: take $Q = H$, $q^0 = \varnothing$ and $\phi(h, \omega, a) = h(\omega, a)$. The set $Q$ may be infinite. A state $q$ is *reachable* if $q = q(h)$ for some history $h$, of positive probability or not.
+Every profile has an automaton: take $Q = H$, $q^0 = \varnothing$, $f(h, \omega) = \sigma(h, \omega)$ and $\phi(h, \omega, a) = h(\omega, a)$. The set $Q$ may be infinite. A state $q$ is *reachable* if $q = q(h)$ for some history $h$, of positive probability or not.
 
 The continuation $\sigma|_h$ is the profile of the same automaton started in the state $q(h)$. So the continuation payoffs depend only on the state. Let $V_i(q)$ be the payoff of the automaton started in $q$. By @eq:rpgm-recursion,
 $$ V_i(q) = \sum_\omega \pi(\omega) \sum_a f(q, \omega)(a) \Bigl[ (1 - \delta) u_i(a) + \delta \, V_i\bigl( \phi(q, \omega, a) \bigr) \Bigr] . $$ {#eq:rpgm-state-values}

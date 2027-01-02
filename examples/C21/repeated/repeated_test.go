@@ -195,7 +195,8 @@ func TestValuesSmall(t *testing.T) {
 }
 
 // TestCavTable prints v_n(p) for n = 1, ..., 4 and p = 0, 1/8, ..., 1 in the examples hide and reveal in part, and
-// v_n(1/2) in the example of the order 1/√n. It takes a few minutes, so it runs only if REPEATED_TABLE is set.
+// v_n(1/2) in the example of the order 1/√n. It takes about five minutes, so it runs only if REPEATED_TABLE is set;
+// run it with -timeout 30m.
 func TestCavTable(t *testing.T) {
 	if os.Getenv("REPEATED_TABLE") == "" {
 		t.Skip("set REPEATED_TABLE=1 to compute the table")

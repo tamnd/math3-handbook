@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.87pt" height="201.34pt" viewBox="0 0 202.87 201.34">
 <!-- figure c21-rpgm-opening from figs/C21/c21-rpgm-opening.py, function opening; fig:rpgm-opening -->
-<metadata id="m3-figure">{"name": "c21-rpgm-opening", "source": "figs/C21/c21-rpgm-opening.py", "function": "opening", "labels": ["fig:rpgm-opening"], "sha256": "48bd7861d011c20c04ca5391c915f08989392d54fc03305c347f8f25fe796b18", "alt": "Axes for the payoffs of player 1 and player 2 from 0 to 5. The four payoff vectors (3, 3), (0, 5), (5, 0) and (1, 1) are dots, and their convex hull is a quadrilateral. Its part where both payoffs are at least 1 is shaded, with the corners (1, 1), (13/3, 1), (3, 3) and (1, 13/3). Dashed lines mark the level 1 on both axes."}</metadata>
+<metadata id="m3-figure">{"name": "c21-rpgm-opening", "source": "figs/C21/c21-rpgm-opening.py", "function": "opening", "labels": ["fig:rpgm-opening"], "sha256": "ec2cf76a99d3deeb140f3defc4f4666c1602212caa6ba7a9a13ec4a67f684ca2", "alt": "Axes for the payoffs of player 1 and player 2 from 0 to 5. The four payoff vectors (3, 3), (0, 5), (5, 0) and (1, 1) are dots, and their convex hull is a quadrilateral. Its part where both payoffs are at least 1 is shaded, with the corners (1, 1), (13/3, 1), (3, 3) and (1, 13/3). Dashed lines mark the level 1 on both axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -109,13 +109,13 @@
 <use xlink:href="#glyph-0-4" x="126.758" y="87.502"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="25.301" y="37.255"/>
-<use xlink:href="#glyph-0-5" x="28.483" y="37.255"/>
-<use xlink:href="#glyph-0-3" x="32.638" y="37.255"/>
+<use xlink:href="#glyph-0-1" x="24.34" y="29.157"/>
+<use xlink:href="#glyph-0-5" x="27.522" y="29.157"/>
+<use xlink:href="#glyph-0-3" x="31.678" y="29.157"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="36.088" y="37.255"/>
-<use xlink:href="#glyph-0-4" x="40.244" y="37.255"/>
+<use xlink:href="#glyph-0-6" x="35.127" y="29.157"/>
+<use xlink:href="#glyph-0-4" x="39.283" y="29.157"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="170.132" y="174.977"/>

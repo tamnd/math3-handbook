@@ -37,7 +37,7 @@ This is @def:exgm-subgame-perfect for the subgames that start at the histories $
 
 The payoff splits into the first period and the rest. The histories of length $t + 1$ are the sequences $(\omega, a) h'$ with $h' \in H^t$, and $\mathbb{P}_\sigma((\omega, a) h') = \pi(\omega) \, \sigma(\varnothing, \omega)(a) \, \mathbb{P}_{\sigma|_{(\omega, a)}}(h')$. Put this into the sum for $t \ge 1$, and take out one factor $\delta$. This gives
 $$ U_i(\sigma) = \sum_{\omega} \pi(\omega) \sum_{a} \sigma(\varnothing, \omega)(a) \Bigl[ (1 - \delta) u_i(a) + \delta \, U_i\bigl( \sigma|_{(\omega, a)} \bigr) \Bigr] . $$ {#eq:rpgm-recursion}
-The same step $k$ times gives, for each $k \ge 1$,
+The same step $k$ times gives, for each $k \ge 0$,
 $$ U_i(\sigma) = (1 - \delta) \sum_{t < k} \delta^t x_{t, i}(\sigma) + \delta^k \sum_{h \in H^k} \mathbb{P}_\sigma(h) \, U_i(\sigma|_h) . $$ {#eq:rpgm-split}
 
 ## Minmax payoffs and feasible payoffs
@@ -51,7 +51,7 @@ where $\alpha_{-i}$ runs over the profiles $(\alpha_j)_{j \ne i}$ of *independen
 The minimum exists. The map $\alpha_{-i} \mapsto \max_{a_i} u_i(a_i, \alpha_{-i})$ is the largest of finitely many polynomials, so it is continuous. The product of the simplices $\Delta(A_j)$ is [[compact-set|compact]]. Since $u_i(\alpha_i, \alpha_{-i})$ is linear in $\alpha_i$, the maximum over mixed actions $\alpha_i$ is the same as over pure actions. So $w_i$ is the least payoff that the others can hold player $i$ to, if each of them draws his action on his own. For two players, $w_1$ is the value of the matrix game whose matrix has the entries $u_1(a_1, a_2)$, by @thm:zsum-minimax, and $w_2$ is the same with $u_2$. With three or more players the others could hold player $i$ lower if they could draw their actions together in secret (@exr:rpgm-correlated-punishers). The *pure minmax payoff* $\min_{a_{-i}} \max_{a_i} u_i(a_i, a_{-i})$ is at least $w_i$.
 
 ::: definition def:rpgm-feasible (Feasible and individually rational payoffs) {lean="none: no Lean tie is planned"}
-The set of **feasible payoffs** is the convex hull $V = \operatorname{conv} \{ u(a) : a \in A \}$ (@def:cvxs-convex-hull). A vector $v \in \mathbb{R}^n$ is an **individually rational payoff** if $v_i \ge w_i$ for each $i$, and *strictly* individually rational if $v_i > w_i$ for each $i$. We write $V^* = \{ v \in V : v_i > w_i \text{ for all } i \}$.
+The set of **feasible payoffs** is the convex hull $V = \operatorname{conv} \{ u(a) : a \in A \}$ (@def:cvxs-convex-hull). A vector $v \in \mathbb{R}^n$ is an **individually rational payoff** if $v_i \ge w_i$ for each $i$, and *strictly* individually rational if $v_i > w_i$ for each $i$. We write $V^{*} = \{ v \in V : v_i > w_i \text{ for all } i \}$.
 :::
 
 The payoff $u(\alpha)$ of a mixed profile is in $V$: it is the convex combination of the $u(a)$ with the weights $\prod_j \alpha_j(a_j)$. But $V$ is often larger. A public device adds the rest: a lottery that draws the pure profile $a_k$ with the probability $\lambda_k$, seen by all, lets the players play $a_k$ together. Its expected payoff is $\sum_k \lambda_k u(a_k)$, and every point of $V$ is of this form.

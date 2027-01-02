@@ -6203,6 +6203,8 @@ symbols:
     local:
       - scope: G25/04-projective-fundamental-theorem
         meaning: 'the dual space of a right vector space V over D, a left vector space over D'
+      - scope: C21/07-repeated-games
+        meaning: 'the feasible and strictly individually rational payoffs'
   - latex: '\operatorname{ev}_{.}'
     meaning: the evaluation at a point or a vector, as a functional
     concept: double-dual
@@ -26349,9 +26351,6 @@ symbols:
   - latex: 'm^i'
     meaning: 'a minmax profile against player i'
     concept: minmax-payoff
-    volume: C21
-  - latex: 'V^*'
-    meaning: 'the feasible and strictly individually rational payoffs'
     volume: C21
   - latex: 'G^T'
     meaning: 'the game repeated T times'

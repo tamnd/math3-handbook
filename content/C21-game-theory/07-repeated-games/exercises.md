@@ -14,7 +14,7 @@ Find the minmax payoffs $w_1$ and $w_2$ and the pure minmax payoffs in these two
 :::
 
 ::: exercise exr:rpgm-chicken-feasible {level=1}
-For the game of chicken of @exr:rpgm-minmax-examples, draw the feasible set $V$ and find its corners. Show that the feasible and individually rational payoffs form the quadrilateral with the corners $(2, 2)$, $(7, 2)$, $(6, 6)$ and $(2, 7)$. The stage game has a mixed equilibrium with the payoff vector $e = (\frac{14}{3}, \frac{14}{3})$. Which part of $V^*$ does @thm:rpgm-friedman give with this $e$?
+For the game of chicken of @exr:rpgm-minmax-examples, draw the feasible set $V$ and find its corners. Show that the feasible and individually rational payoffs form the quadrilateral with the corners $(2, 2)$, $(7, 2)$, $(6, 6)$ and $(2, 7)$. The stage game has a mixed equilibrium with the payoff vector $e = (\frac{14}{3}, \frac{14}{3})$. Which part of $V^{*}$ does @thm:rpgm-friedman give with this $e$?
 :::
 
 ::: exercise exr:rpgm-finite-pd {level=1}
@@ -46,15 +46,14 @@ In the stage game below each player chooses $C$, $D$ or $R$. The payoffs are $u(
 
 ::: exercise exr:rpgm-friedman-pure {level=2}
 Let the public device have one point, so that there is no public randomization. Let $\alpha$ be a Nash equilibrium of the mixed extension of $G$ with $e = u(\alpha)$, and let $a$ be a pure profile with $u_i(a) > e_i$ for each $i$. Let $d_i = \max_{a_i'} u_i(a_i', a_{-i})$. The profile plays $a$ until some profile other than $a$ occurs, and $\alpha$ after that. Show that it is a subgame perfect equilibrium if and only if
-$$ \delta \ge \max_{i \in N} \frac{d_i - u_i(a)}{d_i - e_i} , $$
-where a term with $d_i = u_i(a)$ is read as $0$.
+$$ \delta \ge \max_{i \in N} \frac{d_i - u_i(a)}{d_i - e_i} . $$
 :::
 
 ::: exercise exr:rpgm-limit-pd {level=2}
 In the prisoner's dilemma let $E(\delta)$ be the set of payoff vectors of the subgame perfect equilibria of $G^\infty(\delta)$, over all public devices. Let $Q$ be the quadrilateral with the corners $(1, 1)$, $(\frac{13}{3}, 1)$, $(3, 3)$ and $(1, \frac{13}{3})$.
 
 1. Show that $Q$ is the set of feasible and individually rational payoffs, and that $E(\delta) \subset Q$ for each $\delta$.
-2. Show that $v \in E(\delta)$ if $v \in V^*$ and $\delta \ge 5/(4 + \min(v_1, v_2))$.
+2. Show that $v \in E(\delta)$ if $v \in V^{*}$ and $\delta \ge 5/(4 + \min(v_1, v_2))$.
 3. Conclude that each point of $Q$ is a limit of points $v(\delta) \in E(\delta)$ as $\delta \to 1$.
 :::
 
@@ -79,10 +78,10 @@ Three players each choose $1$ or $2$. If all three choose the same action, each 
 
 1. Show that $w = (0, 0, 0)$ and that $V$ is the segment from $(0, 0, 0)$ to $(1, 1, 1)$.
 2. Let each player $i$ use the mixed action that plays $1$ with the probability $p_i$. Show that some player has an action that gives him at least $\frac14$.
-3. Fix $\delta$ and a public device, and let $\beta$ be the infimum of the payoffs of player 1 over the subgame perfect equilibria of $G^\infty(\delta)$. Show that $\beta \ge (1 - \delta) \frac14 + \delta \beta$, so that $\beta \ge \frac14$. So no subgame perfect equilibrium gives less than $\frac14$, and part 2 of @thm:rpgm-fudenberg-maskin fails for this game.
+3. Fix $\delta$ and a public device, and let $\beta$ be the infimum of the payoffs of player 1 over the subgame perfect equilibria of $G^\infty(\delta)$. Show that $\beta \ge (1 - \delta) \frac14 + \delta \beta$, so that $\beta \ge \frac14$. So no subgame perfect equilibrium gives less than $\frac14$, and the conclusion of part 2 of @thm:rpgm-fudenberg-maskin fails for this game, whose $V$ has no interior points.
 :::
 
-::: exercise exr:rpgm-self-generating-pd {level=3}
+::: exercise exr:rpgm-self-generating-pd {level=2}
 In the prisoner's dilemma with $\delta = \frac34$, let $L$ and $L'$ be the segments of @ex:rpgm-self-generation-pd, and let $W = L \cup L' \cup \{ (1, 1) \}$.
 
 1. Let $(x, y) \in L$. If $y \le \frac94$, use $(D, C)$ and the promise $(\frac{4x - 5}{3}, \frac{4y}{3})$. If $y > \frac94$, use $(C, C)$ and the promise $(\frac{4x}{3} - 1, \frac{4y}{3} - 1)$. After every other profile promise $(1, 1)$. Show that these pairs are admissible with respect to $W$ and that $W$ is self-generating.
@@ -90,7 +89,7 @@ In the prisoner's dilemma with $\delta = \frac34$, let $L$ and $L'$ be the segme
 3. Let $Q$ be the quadrilateral of @exr:rpgm-limit-pd. Show that for each $v \in Q$ there is a public device for which $G^\infty(\frac34)$ has a subgame perfect equilibrium with the payoff $v$. So, over all public devices, the subgame perfect equilibria of $G^\infty(\frac34)$ give exactly the points of $Q$.
 :::
 
-::: exercise exr:rpgm-concave-u {level=3}
+::: exercise exr:rpgm-concave-u {level=2}
 In the setting of @sec:rpgm-cav-u, suppose that $u$ is concave.
 
 1. Show that the nonrevealing strategy that plays an optimal strategy $x(p)$ of $D(p)$ in every period guarantees $u(p)$, and that no strategy of player 1 guarantees more than $u(p) + (C/\sqrt{n}) \sum_k \sqrt{p^k (1 - p^k)}$.

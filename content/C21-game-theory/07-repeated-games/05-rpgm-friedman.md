@@ -39,9 +39,9 @@ In the prisoner's dilemma take $e = (1, 1)$, the payoff of $(D, D)$, and $v = (4
 So the profile is a subgame perfect equilibrium if and only if $\delta \ge \frac45$. The bound $\frac{10}{11}$ of the theorem is safe but not sharp. Player 2 has the smaller margin $v_2 - e_2 = \frac12$, so he needs more patience.
 :::
 
-In the prisoner's dilemma the stage equilibrium gives $e = w = (1, 1)$. So @thm:rpgm-friedman already gives every point of $V^*$, the shaded set of @fig:rpgm-opening. The same holds for the battle of the sexes of @ex:rpgm-bos, with the mixed equilibrium, for which $e = w = (\frac23, \frac23)$. In many games, however, every stage equilibrium gives some player more than his minmax payoff. Then the payoffs between $w$ and $e$ need harder punishments, and these are the subject of @sec:rpgm-fudenberg-maskin.
+In the prisoner's dilemma the stage equilibrium gives $e = w = (1, 1)$. So @thm:rpgm-friedman already gives every point of $V^{*}$, the shaded set of @fig:rpgm-opening. The same holds for the battle of the sexes of @ex:rpgm-bos, with the mixed equilibrium, for which $e = w = (\frac23, \frac23)$. In many games, however, every stage equilibrium gives some player more than his minmax payoff. Then the payoffs between $w$ and $e$ need harder punishments, and these are the subject of @sec:rpgm-fudenberg-maskin.
 
-Without a public device the players can still reach $v = u(a)$ for a pure profile $a$, by playing $a$ in every period (@exr:rpgm-friedman-pure). For other points of $V$, Fudenberg and Maskin note that the players can play pure profiles in turn, with the right frequencies. The payoffs then come only within $\varepsilon$ of $v$ for each $\varepsilon > 0$ [@fudenberg1986, p. 537].
+Without a public device the players can still reach $v = u(a)$ for a pure profile $a$, by playing $a$ in every period (@exr:rpgm-friedman-pure). For other points of $V$, Fudenberg and Maskin note that the players can play pure profiles in turn, with the right frequencies. This method brings the payoffs within $\varepsilon$ of $v$ for each $\varepsilon > 0$ [@fudenberg1986, p. 537].
 
 ::: check chk:rpgm-friedman
 1. In the proof of @thm:rpgm-friedman, why can the punishment state $P$ play a mixed equilibrium, although the players see only actions?

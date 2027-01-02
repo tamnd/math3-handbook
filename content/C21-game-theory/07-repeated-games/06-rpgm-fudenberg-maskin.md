@@ -2,7 +2,7 @@
 title: The folk theorem
 ---
 
-The hardest punishment that the others can impose on player $i$ is his minmax payoff $w_i$. By @prop:rpgm-minmax-bound no equilibrium gives less. The **folk theorem** of Fudenberg and Maskin says that, with patient players, this bound is the only one: every point of $V^*$ is a subgame perfect equilibrium payoff. The difficulty is that minmaxing a player is often costly for the punishers. A punisher who is asked to punish forever would rather stop, so the threat would not be credible. The proofs therefore punish for a fixed number of periods only, and then give the punishers a reason to carry out the punishment.
+The hardest punishment that the others can impose on player $i$ is his minmax payoff $w_i$. By @prop:rpgm-minmax-bound no equilibrium gives less. The **folk theorem** of Fudenberg and Maskin says that, with patient players, this bound is the only one: every point of $V^{*}$ is a subgame perfect equilibrium payoff. The difficulty is that minmaxing a player is often costly for the punishers. A punisher who is asked to punish forever would rather stop, so the threat would not be credible. The proofs therefore punish for a fixed number of periods only, and then give the punishers a reason to carry out the punishment.
 
 ## Hypotheses
 
@@ -13,8 +13,8 @@ If the minmax actions must be mixed, the same proofs work when the players see t
 ::: theorem thm:rpgm-fudenberg-maskin (Folk theorem of Fudenberg and Maskin) {lean="none: no Lean tie is planned"}
 Assume the hypotheses above.
 
-1. If $n = 2$, then for each $v \in V^*$ there is $\underline{\delta} < 1$ such that for each $\delta \in [\underline{\delta}, 1)$ the game $G^\infty(\delta)$ has a subgame perfect equilibrium with the payoff vector $v$.
-2. If $n \ge 2$ and $V$ has interior points in $\mathbb{R}^n$, the same holds for each $v \in V^*$ that is an interior point of $V$.
+1. If $n = 2$, then for each $v \in V^{*}$ there is $\underline{\delta} < 1$ such that for each $\delta \in [\underline{\delta}, 1)$ the game $G^\infty(\delta)$ has a subgame perfect equilibrium with the payoff vector $v$.
+2. If $n \ge 2$ and $V$ has interior points in $\mathbb{R}^n$, the same holds for each $v \in V^{*}$ that is an interior point of $V$.
 :::
 
 The plan of the proof is this.
@@ -27,7 +27,7 @@ The plan of the proof is this.
 Both parts use a device $(\Omega, \pi)$ that can realize a few lotteries at once. If the lotteries $\lambda^0, \dots, \lambda^n$ over pure profiles are needed, let $\omega = (\omega^0, \dots, \omega^n)$ have independent coordinates, with $\omega^l$ of the law $\lambda^l$. A state that needs the lottery $\lambda^l$ reads the coordinate $\omega^l$. We write $M_i = \overline{u}_i - \underline{u}_i$.
 
 ::: proof
-*Part 1.* Let $n = 2$ and $v \in V^*$. Let $m = (m^2_1, m^1_2)$ be the *mutual minmax* profile, in which each player plays his action against the other. The other player then holds player $i$ to at most $w_i$, so $u_i(m) \le w_i < v_i$. Choose an integer $L \ge 1$ with
+*Part 1.* Let $n = 2$ and $v \in V^{*}$. Let $m = (m^2_1, m^1_2)$ be the *mutual minmax* profile, in which each player plays his action against the other. The other player then holds player $i$ to at most $w_i$, so $u_i(m) \le w_i < v_i$. Choose an integer $L \ge 1$ with
 $$ L \bigl( v_i - u_i(m) \bigr) > M_i \qquad (i = 1, 2) . $$
 The automaton has the state $R$ and the states $P_1, \dots, P_L$, with $q^0 = R$. In $R$ the device chooses a pure profile with a lottery of mean $v$, as in the proof of @thm:rpgm-friedman. In $P_k$ the players play $m$. The state $P_k$ means "$k$ periods of punishment are left".
 
@@ -44,7 +44,7 @@ In $P_k$, the other player plays $m^i_j$, so a deviation gives player $i$ at mos
 $$ \delta^L \bigl( v_i - u_i(m) \bigr) \ge w_i - u_i(m) . $$ {#eq:rpgm-fm-punish}
 At $\delta = 1$ the left sides of @eq:rpgm-fm-path and @eq:rpgm-fm-punish are $L(v_i - u_i(m)) > M_i$ and $v_i - u_i(m) > w_i - u_i(m)$. Both left sides are continuous and increasing in $\delta$. So there is $\underline{\delta} < 1$ such that both inequalities hold for $\delta \in [\underline{\delta}, 1)$ and $i = 1, 2$. By @cor:rpgm-automaton the profile is then a subgame perfect equilibrium with the payoff $v$.
 
-*Part 2.* Let $v \in V^*$ be an interior point of $V$. Choose $\rho > 0$ so small that $v_i - \rho > w_i$ for each $i$ and that the cube $\{ y : \lvert y_i - v_i \rvert \le \rho \text{ for all } i \}$ lies in $V$. For each player $j$ let $x^j \in V$ be the point with
+*Part 2.* Let $v \in V^{*}$ be an interior point of $V$. Choose $\rho > 0$ so small that $v_i - \rho > w_i$ for each $i$ and that the cube $\{ y : \lvert y_i - v_i \rvert \le \rho \text{ for all } i \}$ lies in $V$. For each player $j$ let $x^j \in V$ be the point with
 $$ x^j_j = v_j - \rho , \qquad x^j_i = v_i - \tfrac12 \rho \quad (i \ne j) . $$
 So $x^j_i - x^i_i = \frac12 \rho$ for $i \ne j$: a player gets more after the punishment of another player than after his own. Choose an integer $L \ge 1$ with $L (x^i_i - w_i) > M_i$ for each $i$.
 
@@ -66,22 +66,22 @@ At $\delta = 1$ the first condition reads $L (x^i_i - w_i) > M_i$, and the two s
 :::
 
 ::: figure fig:rpgm-phases {fig=c21-rpgm-phases width=0.8}
-The phases in the proof of part 2 of @thm:rpgm-fudenberg-maskin. The path $A$ plays the lottery for $v$. If player $i$ is the only deviator, the players minmax him for $L$ periods in $B_i$. Then they play the lottery for $x^i$ in $C_i$, which gives each punisher $\frac12 \rho$ more than his own punishment phase would. A deviation of $i$ in $C_i$ starts $B_i$ again, and a deviation by a punisher $k$ starts $B_k$.
+The phases in the proof of part 2 of @thm:rpgm-fudenberg-maskin. The path $A$ plays the lottery for $v$. If player $i$ is the only deviator, the players minmax him for $L$ periods in $B_i$. Then they play the lottery for $x^i$ in $C_i$, which gives each punisher $k$ the payoff $\frac12 \rho$ more than he gets in $C_k$ after his own punishment. A deviation of $i$ in $C_i$ starts $B_i$ again, and a deviation by a punisher $k$ starts $B_k$.
 :::
 
-The reward $\frac12 \rho$ is what makes part 2 work. In $B_j$ a punisher may get much less than his minmax payoff. If he deviates, he is punished in turn, and after his punishment he gets $x^i_i$ instead of $x^j_i$. For a patient player the loss $\frac12 \rho$, which lasts forever, outweighs any loss of $L$ periods. For two players no reward is needed: in the mutual minmax profile each player punishes the other, and a deviation only makes his own punishment start again.
+The reward $\frac12 \rho$ is what makes part 2 work. In $B_j$ a punisher may get much less than his minmax payoff. If he deviates, he is punished in turn, and after his punishment he gets $x^i_i$ instead of $x^j_i$. For a patient player the loss $\frac12 \rho$, which lasts forever, outweighs any gain in the deviation period and the $L$ periods that follow it. For two players no reward is needed: in the mutual minmax profile each player punishes the other, and a deviation only makes his own punishment start again.
 
 ::: example ex:rpgm-mutual-minmax (A costly punishment)
 Take the game with the payoffs $(2, 2)$ at $(U, l)$, $(0, 1)$ at $(U, r)$, $(1, 1)$ at $(D, l)$ and $(0, 0)$ at $(D, r)$. The action $l$ is strictly dominant for player 2, and $U$ is the best response to $l$. So $(U, l)$ is the only Nash equilibrium, with $e = (2, 2)$. Against the column mix $q$ on $l$, player 1 gets $2q$ or $q$, so $w_1 = 0$, attained by $r$. Against the row mix $p$ on $U$, player 2 gets $1 + p$ from $l$ or $p$ from $r$, so $w_2 = 1$, attained by $D$.
 
-$V$ is the triangle with the corners $(0, 0)$, $(0, 1)$ and $(2, 2)$. No point of $V$ gives both players more than $e$, so @thm:rpgm-friedman gives nothing beyond the stage equilibrium. Take $v = (1, \frac32) = \frac12 (2, 2) + \frac12 (0, 1)$ in $V^*$. The mutual minmax profile is $m = (D, r)$, with $u(m) = (0, 0)$. Here player 2 punishes at a cost: he gets $0$, below his minmax payoff $1$. With $M_1 = M_2 = 2$, the choice $L = 3$ works. The condition @eq:rpgm-fm-punish for player 2 reads $\frac32 \delta^3 \ge 1$, that is $\delta \ge (\frac23)^{1/3} \approx 0.874$. The condition @eq:rpgm-fm-path for player 1 reads $\delta + \delta^2 + \delta^3 \ge 2$, which holds for $\delta \ge 0.811$. The other two conditions are weaker.
+$V$ is the triangle with the corners $(0, 0)$, $(0, 1)$ and $(2, 2)$. No point of $V$ gives both players more than $e$, so @thm:rpgm-friedman gives nothing beyond the stage equilibrium. Take $v = (1, \frac32) = \frac12 (2, 2) + \frac12 (0, 1)$ in $V^{*}$. The mutual minmax profile is $m = (D, r)$, with $u(m) = (0, 0)$. Here player 2 punishes at a cost: he gets $0$, below his minmax payoff $1$. With $M_1 = M_2 = 2$, the choice $L = 3$ works. The condition @eq:rpgm-fm-punish for player 2 reads $\frac32 \delta^3 \ge 1$, that is $\delta \ge (\frac23)^{1/3} \approx 0.874$. The condition @eq:rpgm-fm-path for player 1 reads $\delta + \delta^2 + \delta^3 \ge 2$, which holds for $\delta \ge 0.811$. The other two conditions are weaker.
 :::
 
 ## What the hypotheses do
 
 Part 2 can fail without the dimension condition. Fudenberg and Maskin give a game with three players in which each player gets $1$ if all three choose their first action, or all three their second, and $0$ otherwise. There $w = (0, 0, 0)$, but no subgame perfect equilibrium gives less than $\frac14$, for any $\delta < 1$ [@fudenberg1986, p. 543]. @exr:rpgm-fm-example proves this. In that game all players always get the same payoff, so $V$ is a segment, and no punisher can be rewarded without rewarding the punished player too. Fudenberg and Maskin relate the failure to this low dimension [@fudenberg1986, p. 543].
 
-Fudenberg and Maskin prove part 2 for every point of $V^*$, with an auxiliary point $v'$ in the interior of $V^*$ that lies below $v$ in each coordinate [@fudenberg1986, p. 544]. We proved it for the interior points of $V$ only, where such a point is easy to find. Since the interior points of $V$ are dense in $V$, our version still shows that each point of $V^*$ is a limit of equilibrium payoffs of patient players.
+Fudenberg and Maskin prove part 2 for every point of $V^{*}$, with an auxiliary point $v'$ in the interior of $V^{*}$ that lies below $v$ in each coordinate [@fudenberg1986, p. 544]. We proved it for the interior points of $V$ only, where such a point is easy to find. Since the interior points of $V$ are dense in $V$, our version still shows that each point of $V^{*}$ is a limit of equilibrium payoffs of patient players.
 
 The assumption that mixed actions are seen can be dropped. Fudenberg and Maskin prove that part 2 holds when the players see only the actions (their Theorem 5). The punishers then mix as the minmax profile asks, and the later rewards make them indifferent among the actions in the support [@fudenberg1986, pp. 552 and 553]. They also state that part 1 holds without this assumption, and omit the details [@fudenberg1986, p. 554]. With three or more players, the others can sometimes hold a player below $w_i$ by drawing their actions together in secret. Fudenberg and Maskin rule out such correlated punishments [@fudenberg1986, p. 536], and so do we (@exr:rpgm-correlated-punishers).
 

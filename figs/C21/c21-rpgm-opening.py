@@ -3,8 +3,8 @@
 The stage game pays (3, 3) for (C, C), (0, 5) for (C, D), (5, 0) for (D, C) and (1, 1) for (D, D). The feasible set V
 is the convex hull of these four vectors, a quadrilateral. The minmax point is w = (1, 1). The shaded part is the set
 of feasible payoffs that give each player at least 1; its corners are (1, 1), (13/3, 1), (3, 3) and (1, 13/3). The
-program checks that the two outer corners lie on the sides 3x + 2y = 15 and 2x + 3y = 15 of V, and that (1, 1) lies
-inside V, on no side.
+program checks that the two outer corners lie on the sides 3x + 2y = 15 and 2x + 3y = 15 of V, and that (1, 1) is a
+corner of V, on the sides x + 4y = 5 and 4x + y = 5.
 """
 
 from fractions import Fraction as Fr
@@ -34,7 +34,7 @@ def opening(p):
     p.helper((1, 0), (1, 5.2))
     p.helper((0, 1), (5.2, 1))
     p.point((3, 3), "(3, 3)", pos="above right")
-    p.point((0, 5), "(0, 5)", pos="right")
+    p.point((0, 5), "(0, 5)", pos="above right")
     p.point((5, 0), "(5, 0)", pos="above right")
     p.point((1, 1), "w", pos="below left")
-    p.label((2.35, 1.9), "V^*", pos="center")
+    p.label((2.35, 1.9), "V^{*}", pos="center")

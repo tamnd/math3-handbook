@@ -21,7 +21,7 @@ title: Solutions
 
 ::: answer chk:rpgm-automata
 1. $Q = \{ q \}$, $f(q) = (D, D)$ and $\phi(q, a) = q$, so $V(q) = (1, 1)$. The test for player 1 is $(1 - \delta) \cdot 1 + \delta \ge (1 - \delta) \cdot 0 + \delta$, which holds for every $\delta$, and the same for player 2.
-2. In the state $(C, C)$, each player gains by $D$: he gets $0.6 \cdot 5 + 0.4 \cdot 1 = 3.4$ instead of $3$, a gain of $0.4$. In the state $(D, D)$ no deviation gains.
+2. In the state $R$, each player gains by $D$: he gets $0.6 \cdot 5 + 0.4 \cdot 1 = 3.4$ instead of $3$, a gain of $0.4$. In the state $P$ no deviation gains.
 :::
 
 ::: answer chk:rpgm-friedman
@@ -30,7 +30,7 @@ title: Solutions
 :::
 
 ::: answer chk:rpgm-fudenberg-maskin
-1. In the mutual minmax profile a punisher may get less than his minmax payoff; in @ex:rpgm-mutual-minmax player 2 gets $0$ at $(D, r)$ but $1$ from $l$. If a deviation were ignored, he would play $l$ in every period of the punishment and lose nothing later. The restart costs him one more period of punishment, and this is the test @eq:rpgm-fm-punish.
+1. In the mutual minmax profile a punisher may get less than his minmax payoff; in @ex:rpgm-mutual-minmax player 2 gets $0$ at $(D, r)$ but $1$ from $l$. If a deviation were ignored, he would play $l$ in every period of the punishment and lose nothing later. The restart costs him at least one more period of punishment, and this is the test @eq:rpgm-fm-punish.
 2. Then at $\delta = 1$ the two sides of @eq:rpgm-fm-reward are equal, so the terms of order $1 - \delta$ decide the test. A punisher $i$ whose payoff $u_i(m^j)$ is far below $w_i$ could then gain by a deviation: he exchanges some periods at $u_i(m^j)$ for periods at $w_i$ and returns to the same $x_i$. The difference $\frac12 \rho$ is a loss that does not vanish as $\delta \to 1$.
 :::
 
@@ -84,7 +84,7 @@ Let $\sigma$ be a Nash equilibrium, and suppose that at some reached history a p
 
 ::: solution exr:rpgm-two-equilibria
 1. Against $D$, the actions $C$, $D$, $R$ give $0$, $2$, $-1$, so $(D, D)$ is an equilibrium. Against $R$ they give $-1$, $-1$, $0$, so $(R, R)$ is one. Against $C$, $D$ gives $4 > 3$, so $(C, C)$ is not.
-2. After a deviation the play is $(R, R)$ in every period after every history, which is subgame perfect by @lem:rpgm-stage-nash. In the period $T - 1$ on the path, $(D, D)$ is a stage equilibrium. In a period $t < T - 1$ on the path, $C$ gives $3$ and then $c_t = \sum_{s = t + 1}^{T - 2} 3 \delta^{s - t} + 2 \delta^{T - 1 - t}$. $D$ gives $4$ and then $0$, and $R$ gives less. So the test is $c_t \ge 1$. For $t = T - 2$ it is $2 \delta \ge 1$. For $t < T - 2$, $c_t \ge 3 \delta \ge 1$ once $\delta \ge \frac12$. By @prop:exgm-one-shot, which applies to the finite game $G^T$, the profile is subgame perfect if and only if $\delta \ge \frac12$.
+2. After a deviation the play is $(R, R)$ in every period after every history, which is subgame perfect by @lem:rpgm-stage-nash. In the period $T - 1$ on the path, $(D, D)$ is a stage equilibrium. In a period $t < T - 1$ on the path, $C$ gives $3$ and then $c_t = \sum_{s = t + 1}^{T - 2} 3 \delta^{s - t} + 2 \delta^{T - 1 - t}$. $D$ gives $4$ and then $0$, and $R$ gives less. So the test is $c_t \ge 1$. For $t = T - 2$ it is $2 \delta \ge 1$. For $t < T - 2$, $c_t \ge 3 \delta \ge 1$ once $\delta \ge \frac12$. The proof of @prop:rpgm-one-shot also works in the finite game $G^T$, without the cutting step, since there are only $T$ periods. So the profile is subgame perfect if and only if $\delta \ge \frac12$.
 :::
 
 ::: solution exr:rpgm-friedman-pure
@@ -104,7 +104,7 @@ The automaton has the states $R$, which plays $a$, and $P$, which plays $\alpha$
 :::
 
 ::: solution exr:rpgm-cav-compute
-The function `Tree` of the package builds $\Gamma_n(p)$ as a game tree. Chance chooses the state, and then the two players choose a row and a column in each of the $n$ periods. Player 1 knows the state and all earlier actions. Player 2 knows only the earlier actions. A leaf pays the average of the $n$ payments. The function `Value` forms the sequence form of this tree with the package `examples/C21/extensive` and solves its linear program in floating point. It then rounds the two strategies to exact behavior strategies and computes exact best responses to them. This gives exact rational numbers $\mathrm{Lo} \le v_n(p) \le \mathrm{Hi}$, so the floating point can make the interval wide but never wrong. At $p = 0$ and $p = 1$ the state is known, and $v_n$ is the value of $G^1$ or $G^2$. The test `TestCavTable` prints the numbers when the variable `REPEATED_TABLE` is set. In every case below the two ends agree to six decimals, and the test checks the bounds of @eq:rpgm-cav-u with $C = \max \lvert G^k_{ij} \rvert$.
+The function `Tree` of the package builds $\Gamma_n(p)$ as a game tree. Chance chooses the state, and then the two players choose a row and a column in each of the $n$ periods. Player 1 knows the state and all earlier actions. Player 2 knows only the earlier actions. A leaf pays the average of the $n$ payments. The function `Value` forms the sequence form of this tree with the package `examples/C21/extensive` and solves its linear program in floating point. The simplex method pivots on a slightly perturbed right-hand side, to break the ties at the many degenerate vertices, and then computes the solution for the true right-hand side from the final basis. It then rounds the two strategies to exact behavior strategies and computes exact best responses to them. This gives exact rational numbers $\mathrm{Lo} \le v_n(p) \le \mathrm{Hi}$, so the floating point can make the interval wide but never wrong. At $p = 0$ and $p = 1$ the state is known, and $v_n$ is the value of $G^1$ or $G^2$. The test `TestCavTable` prints the numbers when the variable `REPEATED_TABLE` is set. In every case below the two ends agree to six decimals, and the test checks the bounds of @eq:rpgm-cav-u with $C = \max \lvert G^k_{ij} \rvert$.
 
 *Hide.* Here $u = \operatorname{cav} u = p(1 - p)$. The numbers at $1 - p$ are the same as at $p$, as the symmetry of the game says, so the table stops at $p = \frac12$.
 
@@ -182,7 +182,7 @@ theorem grim_trigger (δ : ℝ) (h0 : 0 ≤ δ) (h1 : δ < 1) :
 
 ::: solution exr:rpgm-concave-u
 1. The strategy does not depend on $k$, so the beliefs of player 2 stay at $p$, and in each period the expected payment given the history is at least $u(p)$. If $u$ is concave, then $\operatorname{cav} u = u$, and @thm:rpgm-cav-u gives $v_n(p) \le u(p) + (C/\sqrt{n}) \sum_k \sqrt{p^k (1 - p^k)}$. No strategy guarantees more than $v_n(p)$.
-2. In $\Gamma_1(p)$ player 1 chooses a row for each state. The plan "top in state 1, bottom in state 2" gives $p$ against the left column and $1 - p$ against the right one, and every other plan gives less against both columns. Against the column mix $y$ on the left, the best plan gives $y p + (1 - y)(1 - p)$, which is least, $\min(p, 1 - p)$, at $y = 0$ or $y = 1$. So $v_1(p) = \min(p, 1 - p)$.
+2. In $\Gamma_1(p)$ player 1 chooses a row for each state. The plan "top in state 1, bottom in state 2" gives $p$ against the left column and $1 - p$ against the right one, and no other plan gives more against either column. Against the column mix $y$ on the left, the best plan gives $y p + (1 - y)(1 - p)$, which is least, $\min(p, 1 - p)$, at $y = 0$ or $y = 1$. So $v_1(p) = \min(p, 1 - p)$.
 3. In period $1$ player 2 plays the left column if $p \le \frac12$ and the right one otherwise, and pays $\min(p, 1 - p)$. After it he knows $k$ and plays the right column in state 1 and the left one in state 2, and pays $0$. So the average is $\min(p, 1 - p)/n$. Since $u(p) = \min(p, 1 - p) \max(p, 1 - p)$ and $\max(p, 1 - p) \ge \frac12$, this is less than $u(p)$, for $0 < p < 1$, exactly when $n \ge 3$, or $n = 2$ and $p \ne \frac12$.
 :::
 
