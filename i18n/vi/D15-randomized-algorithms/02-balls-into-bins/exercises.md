@@ -54,7 +54,7 @@ $$ \mathbb{P}(T \le n\ln n - cn) \le \frac{\pi^2}{6c^2} . $$
 :::
 
 ::: exercise exr:bins-compute {level=2 compute=true}
-Viết một chương trình bỏ $n$ viên bi vào $n$ hộp với một lựa chọn và với hai lựa chọn, khi hòa thì lấy hộp được chọn đầu tiên. Với mỗi quy tắc, hãy thực hiện $10^4$ lần chạy cho $n = 10^3$ và $100$ lần chạy cho $n = 10^6$. Vậy mỗi quy tắc bỏ nhiều nhất $10^8$ viên bi. Ghi lại tỷ lệ các lần chạy ứng với mỗi tải lớn nhất, và nêu bộ sinh cùng hạt giống của bạn. So sánh các kết quả với @prop:bins-max-load-upper, @cor:bins-max-load-lower và @ex:bins-million.
+Viết một chương trình bỏ $n$ viên bi vào $n$ hộp với một lựa chọn và với hai lựa chọn, khi hòa thì lấy hộp được chọn đầu tiên. Với mỗi quy tắc, hãy thực hiện $10^4$ lần chạy cho $n = 10^3$ và $100$ lần chạy cho $n = 10^6$. Vậy mỗi quy tắc bỏ nhiều nhất $10^8$ viên bi. Ghi lại tỉ lệ các lần chạy ứng với mỗi tải lớn nhất, và nêu bộ sinh cùng hạt giống của bạn. So sánh các kết quả với @prop:bins-max-load-upper, @cor:bins-max-load-lower và @ex:bins-million.
 :::
 
 ::: exercise exr:bins-poisson-increasing {level=2}

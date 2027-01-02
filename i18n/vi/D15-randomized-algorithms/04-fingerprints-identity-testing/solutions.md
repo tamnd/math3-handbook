@@ -139,7 +139,7 @@ Chẳng hạn $\det B^{(11)} = 2 \cdot 2 - 4 \cdot 8 = -28$. Trên đường ch�
 ::: solution exr:fing-compute
 Hàm `UniqueMinK33Brute` của gói Go trong examples/D15/fingerprint xét cả $N^9$ vectơ. Hàm `UniqueMinK33` đi theo đường tắt. Nó chạy qua $N^6$ bộ trọng số của hai hàng $u_1$ và $u_2$. Nếu $u_3$ lấy $v_j$ thì hai cặp ghép có các trọng số $P_j + c_j$ và $Q_j + c_j$, trong đó $c_j$ là trọng số của $u_3 v_j$, còn $P_j$, $Q_j$ đến từ hai hàng đầu. Cặp ghép có trọng số nhỏ nhất là duy nhất khi và chỉ khi $\min(P_j, Q_j) + c_j$ nhỏ nhất chỉ với một $j$, và $P_j \ne Q_j$ với $j$ này. Số các bộ ba tốt $(c_1, c_2, c_3)$ chỉ phụ thuộc vào các hiệu của ba giá trị nhỏ nhất và vào ba phép so sánh $P_j \ne Q_j$, nên một bảng lưu nó. Phép thử `TestComputeExercise` đối chiếu hai hàm với nhau với $N = 2, 3, 4$, và kiểm tra cách đếm trực tiếp với $N = 9$.
 
-| $N$ | số vectơ có giá trị nhỏ nhất duy nhất | tỷ lệ | cận $1 - 9/N$ |
+| $N$ | số vectơ có giá trị nhỏ nhất duy nhất | tỉ lệ | cận $1 - 9/N$ |
 | --- | --- | --- | --- |
 | $9$ | $327958452$ trong $9^9 = 387420489$ | $0.846518$ | $0$ |
 | $18$ | $182708082828$ trong $18^9 = 198359290368$ | $0.921097$ | $\frac{1}{2}$ |

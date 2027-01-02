@@ -128,7 +128,7 @@ Với $m = 5$ và $k = 2$, hai số này là $1/3$ và $2 \cdot 4/(36 \cdot 7) =
 Phép thử `TestZipfCompute` của mã trong chương thực hiện các lần chạy này, trong khoảng một phút trên máy thử nghiệm của chúng tôi. Luồng có $F_0 = 10\,000$ và $F_2 = 1.72594 \cdot 10^{10}$, với $f_1 = 102\,716$ và $f_{10} = 10\,175$.
 
 1. AMS: trên $100$ lần chạy, sai số tương đối của $F_2$ có trung bình $0.0603$, trung vị $0.0549$ và giá trị lớn nhất $0.1966$. Một trung bình của $64$ bản sao có $\varepsilon = 0.5$ trong @thm:skch-ams, nên cận của bất đẳng thức Chebyshev ở đây còn xa mới chặt.
-2. Count-Min: với $w = 272 = \lceil e/0.01 \rceil$ và $d = 3$, @thm:skch-count-min chặn xác suất của một sai số lớn hơn $0.01N$ bởi $e^{-3} = 0.0498$ với mỗi phần tử. Tỷ lệ quan sát được, lấy trung bình trên các lần chạy, là $0.00009$, và sai số lớn nhất là $0.0351N$. Không ước lượng nào nhỏ hơn số đếm của nó.
+2. Count-Min: với $w = 272 = \lceil e/0.01 \rceil$ và $d = 3$, @thm:skch-count-min chặn xác suất của một sai số lớn hơn $0.01N$ bởi $e^{-3} = 0.0498$ với mỗi phần tử. Tỉ lệ quan sát được, lấy trung bình trên các lần chạy, là $0.00009$, và sai số lớn nhất là $0.0351N$. Không ước lượng nào nhỏ hơn số đếm của nó.
 3. KMV: $k = 66 = \lceil 4/0.25^2 \rceil + 2$. Sai số tương đối của trung vị có trung bình $0.0340$, trung vị $0.0248$ và giá trị lớn nhất $0.1225$, dưới $0.25$ trong mọi lần chạy.
 :::
 
@@ -169,7 +169,7 @@ Tất cả $m$ giá trị vượt quá $t$ với xác suất $(1 - t)^m \le e^{-
 ::: solution exr:skch-cvm
 Bước 1. Một lần giảm một nửa giữ lại tất cả $T$ phần tử với xác suất $2^{-T}$. Có nhiều nhất một lần giảm một nửa cho mỗi phần tử, nên thất bại có xác suất nhiều nhất là $N2^{-T}$, và số này nhiều nhất là $\delta/8$ vì $T \ge \log_2(8N/\delta)$.
 
-Bước 2. Nếu tỷ lệ là $2^{-k}$ khi một phần tử đến, cho nó vào $X$ khi và chỉ khi $k$ đồng xu đầu tiên của nó đều ngửa. Tại một lần giảm một nửa từ $2^{-k}$ xuống $2^{-k-1}$, cho một phần tử của $X$ ở lại khi và chỉ khi đồng xu thứ $k + 1$ của nó ngửa. Mỗi bước có đúng xác suất cần có. Bằng quy nạp theo $j$, nếu $p = 2^{-k}$ sau phần tử $j$ thì $X = Y_{k,j}$. Các lần đến cuối cùng của các phần tử khác nhau dùng các đồng xu khác nhau, nên các phần tử nằm trong $Y_{k,j}$ một cách độc lập, mỗi phần tử với xác suất $2^{-k}$.
+Bước 2. Nếu tỉ lệ là $2^{-k}$ khi một phần tử đến, cho nó vào $X$ khi và chỉ khi $k$ đồng xu đầu tiên của nó đều ngửa. Tại một lần giảm một nửa từ $2^{-k}$ xuống $2^{-k-1}$, cho một phần tử của $X$ ở lại khi và chỉ khi đồng xu thứ $k + 1$ của nó ngửa. Mỗi bước có đúng xác suất cần có. Bằng quy nạp theo $j$, nếu $p = 2^{-k}$ sau phần tử $j$ thì $X = Y_{k,j}$. Các lần đến cuối cùng của các phần tử khác nhau dùng các đồng xu khác nhau, nên các phần tử nằm trong $Y_{k,j}$ một cách độc lập, mỗi phần tử với xác suất $2^{-k}$.
 
 Bước 3. Vì $F_0 \ge T$, ta có $\kappa \ge 2$ và $F_0/2^\kappa < T/2$. Nếu $p$ lần đầu xuống dưới $2^{-\kappa}$ tại phần tử $j$ thì $p = 2^{-\kappa}$ và $|X| = T$ ngay trước lần giảm một nửa đó, nên $|Y_{\kappa,j}| = T$. Bây giờ $|Y_{\kappa,j}|$ là một tổng của các biến chỉ thị độc lập với trung bình dưới $T/2$. Theo @thm:bins-chernoff với $\mu_H = T/2$ và $\delta = 1$,
 $$

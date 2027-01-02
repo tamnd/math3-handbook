@@ -54,7 +54,7 @@ $$ (2^{r-1} - 1) \binom{n}{r} < 2^{r-1} \cdot \frac{n^r}{r!} \le n^r = n^{2\alph
 Cuối cùng cho $r > n$. Tổng số lát cắt của $G$ là $2^{n-1} - 1 < 2^{n-1} \le n^{n-1} < n^r$, vì $n \ge 2$.
 :::
 
-Với $\alpha = 1$, mệnh đề lại cho $\binom{n}{2}$. Với $\alpha = 3/2$, nó cho nhiều nhất $3 \binom{n}{3} < n^3$ lát cắt có nhiều nhất $3\lambda(G)/2$ cạnh. @exr:mcut-any-alpha bỏ điều kiện $2\alpha$ là một số nguyên, và @exr:mcut-sampling dùng phép đếm này để chỉ ra rằng một mẫu ngẫu nhiên của các cạnh giữ kích thước của mọi lát cắt theo đúng tỷ lệ.
+Với $\alpha = 1$, mệnh đề lại cho $\binom{n}{2}$. Với $\alpha = 3/2$, nó cho nhiều nhất $3 \binom{n}{3} < n^3$ lát cắt có nhiều nhất $3\lambda(G)/2$ cạnh. @exr:mcut-any-alpha bỏ điều kiện $2\alpha$ là một số nguyên, và @exr:mcut-sampling dùng phép đếm này để chỉ ra rằng một mẫu ngẫu nhiên của các cạnh giữ kích thước của mọi lát cắt theo đúng tỉ lệ.
 
 ::: example ex:mcut-near-complete (Các lát cắt gần nhỏ nhất của đồ thị đầy đủ)
 Trong $K_n$, lát cắt với một phía gồm $s$ đỉnh có $s(n - s)$ cạnh, và $\lambda(K_n) = n - 1$. Với $1 \le s \le n/2$, kích thước $s(n - s)$ tăng theo $s$. Lấy $\alpha = 2$, nên $r = 4$, và cho $n \ge 8$. Một phía gồm 2 đỉnh cho $2(n - 2) \le 2(n - 1)$ cạnh, nên các lát cắt này là 2-nhỏ nhất. Một phía gồm 3 đỉnh cho $3(n - 3)$ cạnh, và $3(n - 3) > 2(n - 1)$ khi và chỉ khi $n > 7$.

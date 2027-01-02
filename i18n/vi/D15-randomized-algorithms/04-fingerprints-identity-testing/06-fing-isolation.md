@@ -46,14 +46,14 @@ Hãy nhìn cạnh $u_1 v_1$. Các cặp ghép không có nó là $213, 231, 312,
 Hai trọng số nhỏ nhất của cạnh $u_1 v_1$ trong @ex:fing-isolation-k33, như các hàm của trọng số $w$ của nó từ $1$ đến $18$. Đường đi lên là trọng số nhỏ nhất $7 + w$ của một cặp ghép có cạnh này. Đường nằm ngang nét đứt là trọng số nhỏ nhất $18$ của một cặp ghép không có nó. Hai đường cắt nhau tại ngưỡng $w = 11$, được khoanh tròn. Trọng số thật $w = 3$ được đánh dấu trên đường đi lên.
 :::
 
-Cận $1 - m/N$ thô với phần lớn các họ. Với $K_{4,4}$, có $m = 16$ cạnh và $24$ cặp ghép hoàn hảo, chúng tôi rút $100000$ vectơ trọng số cho mỗi $N$, với bộ sinh PCG có hạt giống $(2026, 4)$. Tỷ lệ các vectơ có một cặp ghép duy nhất có trọng số nhỏ nhất là $0.86271$ với $N = 16$, $0.92941$ với $N = 32$ và $0.96455$ với $N = 64$. Bổ đề cho $0$, $\frac{1}{2}$ và $\frac{3}{4}$. Một bài tập chỉ ra rằng với họ gồm $m$ tập $\{x\}$, xác suất thất bại vẫn ít nhất là $\frac{3m}{8N}$ khi $N \ge m$ và $m \ge 2$. Vậy không cận nào có dạng $1 - cm/N$ với $c < \frac{3}{8}$ đúng với mọi họ.
+Cận $1 - m/N$ thô với phần lớn các họ. Với $K_{4,4}$, có $m = 16$ cạnh và $24$ cặp ghép hoàn hảo, chúng tôi rút $100000$ vectơ trọng số cho mỗi $N$, với bộ sinh PCG có hạt giống $(2026, 4)$. Tỉ lệ các vectơ có một cặp ghép duy nhất có trọng số nhỏ nhất là $0.86271$ với $N = 16$, $0.92941$ với $N = 32$ và $0.96455$ với $N = 64$. Bổ đề cho $0$, $\frac{1}{2}$ và $\frac{3}{4}$. Một bài tập chỉ ra rằng với họ gồm $m$ tập $\{x\}$, xác suất thất bại vẫn ít nhất là $\frac{3m}{8N}$ khi $N \ge m$ và $m \ge 2$. Vậy không cận nào có dạng $1 - cm/N$ với $c < \frac{3}{8}$ đúng với mọi họ.
 
 ::: example ex:fing-isolation-pairs (Các cặp lấy từ ba phần tử)
 Cho $U = \{a, b, c\}$, nên $m = 3$, và cho $\mathcal{F}$ gồm ba tập $\{a, b\}$, $\{a, c\}$ và $\{b, c\}$. Mỗi tập là $U$ bỏ đi một phần tử, nên trọng số của nó là $w(U)$ trừ đi trọng số của phần tử bị thiếu. Một tập có trọng số nhỏ nhất bỏ đi một phần tử có trọng số lớn nhất. Vậy tập có trọng số nhỏ nhất là duy nhất khi và chỉ khi giá trị lớn nhất của $w(a), w(b), w(c)$ chỉ đạt được một lần.
 
 Ta đếm các vectơ trọng số trong $\{1, \dots, N\}^3$ có giá trị lớn nhất $k$ đạt được một lần. Có $3$ cách chọn phần tử có trọng số $k$, và $(k - 1)^2$ cách chọn hai trọng số còn lại. Với $N = 6$ điều này cho
 $$ \sum_{k=1}^{6} 3(k - 1)^2 = 3(0 + 1 + 4 + 9 + 16 + 25) = 165 $$
-trong $216$ vectơ, tức là một tỷ lệ $\frac{55}{72} \approx 0.764$. Bổ đề cho $1 - \frac{3}{6} = \frac{1}{2}$. Với $N = 3$, tỷ lệ là $\frac{15}{27} = \frac{5}{9}$, trong khi bổ đề chỉ cho $0$.
+trong $216$ vectơ, tức là một tỉ lệ $\frac{55}{72} \approx 0.764$. Bổ đề cho $1 - \frac{3}{6} = \frac{1}{2}$. Với $N = 3$, tỉ lệ là $\frac{15}{27} = \frac{5}{9}$, trong khi bổ đề chỉ cho $0$.
 :::
 
 ## Tính toán song song

@@ -20,7 +20,7 @@ Các bản phác thảo của @sec:skch-distinct lưu $O(\varepsilon^{-2})$ giá
 
 ## Lấy mẫu thay cho phép băm
 
-Chakraborty, Vinodchandran và Meel tìm ra một bộ ước lượng của $F_0$ không cần hàm băm [@chakrabortyvinodchandranmeel2022]. Nó giữ một tập $X$ có số phần tử nhiều nhất là một số cố định và một tỷ lệ lấy mẫu $p$, bắt đầu ở $1$. Mỗi phần tử vừa đến trước hết bị xóa khỏi $X$ rồi được đặt lại với xác suất $p$. Khi $X$ đầy, mỗi phần tử của nó ở lại với xác suất $1/2$, và $p$ giảm một nửa. Nếu $X$ vẫn đầy sau lần giảm một nửa này, thuật toán dừng với đầu ra “thất bại”. Giá trị báo là $|X|/p$. Chứng minh chỉ cần các công cụ của D15, Chương 2. @exr:skch-cvm trình bày nó theo từng bước.
+Chakraborty, Vinodchandran và Meel tìm ra một bộ ước lượng của $F_0$ không cần hàm băm [@chakrabortyvinodchandranmeel2022]. Nó giữ một tập $X$ có số phần tử nhiều nhất là một số cố định và một tỉ lệ lấy mẫu $p$, bắt đầu ở $1$. Mỗi phần tử vừa đến trước hết bị xóa khỏi $X$ rồi được đặt lại với xác suất $p$. Khi $X$ đầy, mỗi phần tử của nó ở lại với xác suất $1/2$, và $p$ giảm một nửa. Nếu $X$ vẫn đầy sau lần giảm một nửa này, thuật toán dừng với đầu ra “thất bại”. Giá trị báo là $|X|/p$. Chứng minh chỉ cần các công cụ của D15, Chương 2. @exr:skch-cvm trình bày nó theo từng bước.
 
 Phép phân tích đã đòi hỏi sự cẩn thận. Các tác giả ghi chú rằng một phiên bản trước khẳng định sai rằng mỗi phần tử đã thấy nằm trong $X$ một cách độc lập với cùng một xác suất $p$. Khẳng định này không được dùng trong chứng minh. Họ cũng ghi chú rằng $|X|/p$ không phải là một ước lượng không chệch của $F_0$.
 

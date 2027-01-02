@@ -31,7 +31,7 @@ Cho $d = 16$, $n = 1000$, $r = 2$ và $c = 2$. Khi đó $p_1 = 7/8$, $p_2 = 3/4$
 Lấy mẫu bit trên các từ $16$ bit. Xác suất để một từ ở khoảng cách $t$ tính từ $q$ chung thùng với $q$ trong một bảng nào đó: nét đứt cho một hàm $h_i$, nét liền cho $k = 25$ và $L = 29$. Các đường thẳng đứng đánh dấu $r = 2$ và $cr = 4$.
 :::
 
-Chúng tôi đã chạy các bảng trên $1000$ từ $16$ bit ngẫu nhiên, với $1000$ truy vấn ngẫu nhiên; các hạt giống là $(2026, 16)$ cho các từ, $(2026, 17)$ cho các vị trí và $(2026, 18)$ cho các truy vấn. Trong $1000$ truy vấn, $880$ truy vấn có một từ nằm trong khoảng cách $2$, và các bảng tìm được một từ nằm trong khoảng cách $4$ cho $865$ truy vấn trong số đó. Không có câu trả lời nào xa hơn $4$. Một truy vấn tính trung bình $0.99$ khoảng cách và nhiều nhất $2$ khoảng cách, và trung bình $155$ giá trị băm, so với $1000$ khoảng cách của một phép tìm kiếm toàn bộ. Định lý chỉ hứa thành công với xác suất $0.38$; ở đây tỷ lệ thành công là $865/880 = 98.3\%$ (khoảng tin cậy $95\%$ là $\pm 0.9\%$).
+Chúng tôi đã chạy các bảng trên $1000$ từ $16$ bit ngẫu nhiên, với $1000$ truy vấn ngẫu nhiên; các hạt giống là $(2026, 16)$ cho các từ, $(2026, 17)$ cho các vị trí và $(2026, 18)$ cho các truy vấn. Trong $1000$ truy vấn, $880$ truy vấn có một từ nằm trong khoảng cách $2$, và các bảng tìm được một từ nằm trong khoảng cách $4$ cho $865$ truy vấn trong số đó. Không có câu trả lời nào xa hơn $4$. Một truy vấn tính trung bình $0.99$ khoảng cách và nhiều nhất $2$ khoảng cách, và trung bình $155$ giá trị băm, so với $1000$ khoảng cách của một phép tìm kiếm toàn bộ. Định lý chỉ hứa thành công với xác suất $0.38$; ở đây tỉ lệ thành công là $865/880 = 98.3\%$ (khoảng tin cậy $95\%$ là $\pm 0.9\%$).
 
 ::: check chk:dimr-bit-sampling
 

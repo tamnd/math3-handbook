@@ -52,7 +52,7 @@ reviewed_by: ""
 
 ::: answer chk:hash-bloom-best
 
-1. Ở đây $c\ln 2 = 8.318$. Tỷ lệ $(1 - e^{-k/12})^k$ là $0.0031424$ với $k = 8$ và $0.0031695$ với $k = 9$, nên số nguyên tốt nhất là $k = 8$.
+1. Ở đây $c\ln 2 = 8.318$. Tỉ lệ $(1 - e^{-k/12})^k$ là $0.0031424$ với $k = 8$ và $0.0031695$ với $k = 9$, nên số nguyên tốt nhất là $k = 8$.
 2. Khoảng một nửa. Tỷ phần của các bit 0 gần $e^{-kn/m}$, và với $k = c\ln 2$ số này là $e^{-\ln 2} = \frac{1}{2}$.
 3. Chứng minh chỉ dùng việc xâu $w$ xác định một tập $Q(w)$ các khóa được chấp nhận. Mọi quy tắc trả lời truy vấn đều cho một tập như vậy, nên phép đếm áp dụng cho mọi quy tắc.
 :::
@@ -85,7 +85,7 @@ Theo tính tuyến tính của kỳ vọng, số cặp xung đột có trung bì
 :::
 
 ::: solution exr:hash-bloom-small
-Ở đây $kn = 12$ và $p_0 = (15/16)^{12} = 0.46095$, nên $(1 - p_0)^3 = 0.53905^3 = 0.1566$. Tiếp theo, $e^{-12/16} = 0.47237$, nên $(1 - e^{-0.75})^3 = 0.52763^3 = 0.1469$. Cả hai thấp hơn tỷ lệ chính xác $0.1650$, và xấp xỉ là số thấp hơn trong hai số. Đây là phần 2 của @prop:hash-bloom-rate: $(1 - e^{-kn/m})^k \le (1 - p_0)^k < \rho$ với $k \ge 2$. Phép thử `TestSolutions` kiểm tra ba số này.
+Ở đây $kn = 12$ và $p_0 = (15/16)^{12} = 0.46095$, nên $(1 - p_0)^3 = 0.53905^3 = 0.1566$. Tiếp theo, $e^{-12/16} = 0.47237$, nên $(1 - e^{-0.75})^3 = 0.52763^3 = 0.1469$. Cả hai thấp hơn tỉ lệ chính xác $0.1650$, và xấp xỉ là số thấp hơn trong hai số. Đây là phần 2 của @prop:hash-bloom-rate: $(1 - e^{-kn/m})^k \le (1 - p_0)^k < \rho$ với $k \ge 2$. Phép thử `TestSolutions` kiểm tra ba số này.
 :::
 
 ::: solution exr:hash-bloom-delete
@@ -130,7 +130,7 @@ Bây giờ lấy $T \ne T'$. Nếu chúng chung hai khóa, $A_T \cap A_{T'}$ nó
 ::: solution exr:hash-bloom-exact
 Với $m = 2$, hai giá trị của khóa độc lập và phân phối đều trên hai bit. Chúng bằng nhau với xác suất $\frac{1}{2}$, và khi đó một bit là $1$; nếu không, cả hai bit là $1$. Một truy vấn trúng hai bit 1 với xác suất $(j/m)^2$ khi $j$ bit là $1$, nên
 $$ \rho = \frac{1}{2} \cdot \frac{1}{4} + \frac{1}{2} \cdot 1 = \frac{5}{8} . $$
-Tỷ lệ cổ điển dùng $p_0 = (\frac{1}{2})^2 = \frac{1}{4}$ và cho $(\frac{3}{4})^2 = \frac{9}{16} < \frac{5}{8}$. Với $m = 3$, hai giá trị bằng nhau với xác suất $\frac{1}{3}$, nên $\rho = \frac{1}{3} \cdot \frac{1}{9} + \frac{2}{3} \cdot \frac{4}{9} = \frac{1}{3}$. Tỷ lệ cổ điển là $(1 - \frac{4}{9})^2 = \frac{25}{81} < \frac{27}{81}$. Cả hai bất đẳng thức là ngặt, như phần 2 của @prop:hash-bloom-rate nói với $k \ge 2$. Phép thử `TestSolutions` kiểm tra chính xác các phân số này.
+Tỉ lệ cổ điển dùng $p_0 = (\frac{1}{2})^2 = \frac{1}{4}$ và cho $(\frac{3}{4})^2 = \frac{9}{16} < \frac{5}{8}$. Với $m = 3$, hai giá trị bằng nhau với xác suất $\frac{1}{3}$, nên $\rho = \frac{1}{3} \cdot \frac{1}{9} + \frac{2}{3} \cdot \frac{4}{9} = \frac{1}{3}$. Tỉ lệ cổ điển là $(1 - \frac{4}{9})^2 = \frac{25}{81} < \frac{27}{81}$. Cả hai bất đẳng thức là ngặt, như phần 2 của @prop:hash-bloom-rate nói với $k \ge 2$. Phép thử `TestSolutions` kiểm tra chính xác các phân số này.
 :::
 
 ::: solution exr:hash-stash
@@ -153,7 +153,7 @@ vì $\ln(1 + t) \le t$. Vậy $B \ge n\log_2(u/M) - \log_2(n + 1) - 1.45$. Với
 ::: solution exr:hash-fingerprints
 
 1. Hàm $g$ là đơn ánh trên $S$, nên không khóa nào ghi đè lên khóa khác, và ô $g(x)$ chứa $\varphi(x)$ với $x \in S$. Vì $|S| = n$, ánh xạ $g$ là một song ánh từ $S$ lên $n$ ô. Với $y \notin S$, ô $g(y)$ chứa $\varphi(x')$ của khóa duy nhất $x' \in S$ có $g(x') = g(y)$, và $x' \ne y$. Hàm $g$ không phụ thuộc vào $\varphi$, và $\varphi(y)$ phân phối đều và độc lập với $\varphi(x')$. Vậy câu trả lời là “có” với xác suất $2^{-f}$.
-2. Ta cần $2^{-f} \le 0.01$, nên $f \ge \log_2 100 = 6.64$ và $f = 7$, với tỷ lệ $2^{-7} = 0.0078$. Bảng dùng $7 + a$ bit cho mỗi khóa, so với $9.585$ của bộ lọc Bloom và cận dưới $6.61$. Nó tốt hơn bộ lọc Bloom khi $a < 2.585$. Có một hàm $g$ như vậy với $a$ nhỏ hay không, và có thể tìm nó nhanh đến mức nào, là một câu hỏi riêng, mà bài tập này bỏ qua bằng giả thiết của nó.
+2. Ta cần $2^{-f} \le 0.01$, nên $f \ge \log_2 100 = 6.64$ và $f = 7$, với tỉ lệ $2^{-7} = 0.0078$. Bảng dùng $7 + a$ bit cho mỗi khóa, so với $9.585$ của bộ lọc Bloom và cận dưới $6.61$. Nó tốt hơn bộ lọc Bloom khi $a < 2.585$. Có một hàm $g$ như vậy với $a$ nhỏ hay không, và có thể tìm nó nhanh đến mức nào, là một câu hỏi riêng, mà bài tập này bỏ qua bằng giả thiết của nó.
 :::
 
 ::: solution exr:hash-linear-probing

@@ -14,7 +14,7 @@ Fredman, Komlós và Szemerédi trả lời một câu hỏi của Yao năm 1984
 
 Pagh và Rodler trình bày băm chim cu tại ESA năm 2001, và bản đăng tạp chí xuất hiện năm 2004 [@paghrodler2004]. Họ chặn xác suất để một phép chèn chạy lâu hoặc đi vào một vòng khép kín bằng phép đếm các dãy khóa, cho một họ của Siegel.
 
-Bloom đề xuất bộ lọc của ông năm 1970 [@bloom1970]. Theo bài tổng quan của Broder và Mitzenmacher [@brodermitzenmacher2004, Section 3], ví dụ của ông là một chương trình ngắt từ bằng dấu gạch nối. Bộ lọc chứa các từ mà các quy tắc đơn giản không bao quát, và một dương tính giả chỉ tốn một phép tra cứu thừa. Năm 2008, Bose và các đồng tác giả chỉ ra rằng công thức cổ điển cho tỷ lệ không chính xác [@boseetal2008].
+Bloom đề xuất bộ lọc của ông năm 1970 [@bloom1970]. Theo bài tổng quan của Broder và Mitzenmacher [@brodermitzenmacher2004, Section 3], ví dụ của ông là một chương trình ngắt từ bằng dấu gạch nối. Bộ lọc chứa các từ mà các quy tắc đơn giản không bao quát, và một dương tính giả chỉ tốn một phép tra cứu thừa. Năm 2008, Bose và các đồng tác giả chỉ ra rằng công thức cổ điển cho tỉ lệ không chính xác [@boseetal2008].
 
 ## Các bản chúng tôi đã đọc
 

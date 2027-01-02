@@ -19,7 +19,7 @@ Một **mạng điện** là một đồ thị hữu hạn liên thông $G = (V,
 
 Ta viết $c(x, y)$ cho tổng các độ dẫn của các cạnh giữa $x$ và $y$, và $c(x) = \sum_y c(x, y)$. Với một điện thế $\varphi$, định luật nút tại $x$ là
 $$ \operatorname{div} i(x) = \sum_y c(x, y)(\varphi(x) - \varphi(y)) = (L\varphi)(x) , $$ {#eq:rwg-node-law}
-trong đó $(L\varphi)(x) = c(x)\varphi(x) - \sum_y c(x, y)\varphi(y)$. Với các điện trở đơn vị, $c(x, y)$ là số cạnh giữa $x$ và $y$, và $L$ là [[graph-laplacian|ma trận Laplace]] $D - A$ của A1, Chương 9. Vậy một dòng điện đơn vị từ $u$ tới $v$ cũng chính là một nghiệm của $L\varphi = \mathbf{1}_u - \mathbf{1}_v$. Tại mỗi $x \ne u, v$, ta được $\varphi(x) = \sum_y Q(x, y)\varphi(y)$ với $Q(x, y) = c(x, y)/c(x)$. Vậy điện thế là hàm điều hòa bên ngoài hai cực (@def:drift-harmonic), đối với bước ngẫu nhiên đi qua mỗi cạnh với xác suất tỷ lệ với độ dẫn của nó.
+trong đó $(L\varphi)(x) = c(x)\varphi(x) - \sum_y c(x, y)\varphi(y)$. Với các điện trở đơn vị, $c(x, y)$ là số cạnh giữa $x$ và $y$, và $L$ là [[graph-laplacian|ma trận Laplace]] $D - A$ của A1, Chương 9. Vậy một dòng điện đơn vị từ $u$ tới $v$ cũng chính là một nghiệm của $L\varphi = \mathbf{1}_u - \mathbf{1}_v$. Tại mỗi $x \ne u, v$, ta được $\varphi(x) = \sum_y Q(x, y)\varphi(y)$ với $Q(x, y) = c(x, y)/c(x)$. Vậy điện thế là hàm điều hòa bên ngoài hai cực (@def:drift-harmonic), đối với bước ngẫu nhiên đi qua mỗi cạnh với xác suất tỉ lệ với độ dẫn của nó.
 
 ::: lemma lem:rwg-current (Dòng điện đơn vị) {lean="none: planned for Math3/D15/Ch05RandomWalks.lean"}
 Với $u \ne v$, có đúng một dòng điện đơn vị $i$ từ $u$ tới $v$. Điện thế của nó là duy nhất, sai khác một hằng số cộng thêm.

@@ -7908,7 +7908,7 @@ Words that need a choice:
 | $k$ minimum values sketch; fully random hash | bản phác thảo $k$ giá trị nhỏ nhất; hàm băm ngẫu nhiên hoàn toàn |
 | approximate counting; register; base (of a counter) | đếm gần đúng; thanh ghi; cơ số |
 | report (of an algorithm); within a factor $c$ | giá trị báo, and báo for the verb; trong phạm vi thừa số $c$ |
-| sampling rate; buffer; halving; heads | tỷ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
+| sampling rate; buffer; halving; heads | tỉ lệ lấy mẫu; bộ đệm; lần giảm một nửa; ngửa |
 | pass (over a stream); high moments; communication (of two players) | lượt đọc; mômen bậc cao; truyền thông |
 | bucket; collision probability; to glue ($k$ hash functions) | thùng, as in D12; xác suất xung đột; ghép |
 | $(r, cr, p_1, p_2)$-sensitive family; exponent $\rho$ (of a family) | họ nhạy $(r, cr, p_1, p_2)$; số mũ |

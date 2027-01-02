@@ -50,7 +50,7 @@ Cho $V_{(k)}$ là giá trị nhỏ thứ $k$ trong $m$ giá trị độc lập, 
 Dùng `Zipf` của mã trong chương để rút một luồng gồm $N = 10^6$ phần tử từ phân phối $\mathbb{P}(i) \propto 1/i$ trên $[10^4]$, với bộ sinh `rand.NewPCG(2026, 6)`. Với mỗi lần chạy $r = 1, \dots, 100$, lấy một bộ sinh `rand.NewPCG(r, 6)` và dùng nó theo thứ tự sau.
 
 1. AMS trên $\mathbb{F}_{2^{16}}$: trung vị của $5$ trung bình của $64$ bản sao. Báo cáo các sai số tương đối của $F_2$.
-2. Count-Min với $d = 3$, $w = 272$ và $p = 2^{31} - 1$. Báo cáo tỷ lệ các phần tử có sai số lớn hơn $0.01N$ và sai số lớn nhất.
+2. Count-Min với $d = 3$, $w = 272$ và $p = 2^{31} - 1$. Báo cáo tỉ lệ các phần tử có sai số lớn hơn $0.01N$ và sai số lớn nhất.
 3. Chín bản sao của bản phác thảo ở @def:skch-kmv với $k = 66$, mỗi bản có một khóa được rút từ bộ sinh. Báo cáo sai số tương đối của trung vị.
 
 So sánh các kết quả với các cận của chương.

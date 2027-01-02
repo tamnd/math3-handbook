@@ -12,7 +12,7 @@ reviewed_by: ""
 Cho $m, k \ge 1$, và cho $h_1, \dots, h_k \colon U \to \{0, \dots, m - 1\}$ là các hàm băm. Một **bộ lọc Bloom** cho một tập $S \subseteq U$ là một mảng gồm $m$ bit. Lúc đầu mọi bit là $0$, và phép chèn một khóa $x$ đặt các bit $h_1(x), \dots, h_k(x)$ thành $1$. Một truy vấn $y$ được trả lời “có” nếu các bit $h_1(y), \dots, h_k(y)$ đều là $1$, và “không” nếu ngược lại. Một dương tính giả là câu trả lời “có” cho một $y \notin S$.
 :::
 
-Một khóa của $S$ luôn nhận câu trả lời “có”, nên bộ lọc không có âm tính giả. Bộ lọc dùng $m$ bit, dù các khóa lớn đến đâu. Trong mục này và mục sau, các hàm là ngẫu nhiên hoàn toàn: $k(n + 1)$ giá trị $h_i(x)$, với $n$ khóa của $S$, một truy vấn $y \notin S$ và $i = 1, \dots, k$, độc lập và phân phối đều trên $\{0, \dots, m - 1\}$. Trong $k$ giá trị của một khóa có thể có các giá trị trùng nhau. Trong mô hình này, tỷ lệ dương tính giả là một xác suất trên các hàm, cho một truy vấn cố định $y$.
+Một khóa của $S$ luôn nhận câu trả lời “có”, nên bộ lọc không có âm tính giả. Bộ lọc dùng $m$ bit, dù các khóa lớn đến đâu. Trong mục này và mục sau, các hàm là ngẫu nhiên hoàn toàn: $k(n + 1)$ giá trị $h_i(x)$, với $n$ khóa của $S$, một truy vấn $y \notin S$ và $i = 1, \dots, k$, độc lập và phân phối đều trên $\{0, \dots, m - 1\}$. Trong $k$ giá trị của một khóa có thể có các giá trị trùng nhau. Trong mô hình này, tỉ lệ dương tính giả là một xác suất trên các hàm, cho một truy vấn cố định $y$.
 
 @fig:hash-bloom cho thấy một bộ lọc với $m = 16$ và $k = 3$, trong đó các khóa $a$, $b$ và $c$ đặt các bit $\{1, 5, 12\}$, $\{3, 5, 9\}$ và $\{7, 12, 14\}$. Bây giờ $7$ bit là $1$, nên một truy vấn với ba giá trị ngẫu nhiên mới nhận một câu trả lời “có” sai với xác suất $(7/16)^3 \approx 0.084$.
 
@@ -20,7 +20,7 @@ Một khóa của $S$ luôn nhận câu trả lời “có”, nên bộ lọc k
 Một bộ lọc Bloom với $16$ bit và $k = 3$. Các khóa $a$, $b$ và $c$ đặt các bit $1$, $3$, $5$, $7$, $9$, $12$ và $14$ (tô màu). Truy vấn $w$ đọc các bit $3$, $7$ và $14$, đều là $1$, và nhận một câu trả lời “có” sai. Truy vấn $v$ đọc các bit $2$, $9$ và $12$, và bit $2$ là $0$, nên nó nhận câu trả lời “không”.
 :::
 
-Vậy tỷ lệ này phụ thuộc vào số bit vẫn là $0$. Mệnh đề sau cho thấy số này tập trung gần trung bình của nó.
+Vậy tỉ lệ này phụ thuộc vào số bit vẫn là $0$. Mệnh đề sau cho thấy số này tập trung gần trung bình của nó.
 
 ::: proposition prop:hash-bloom-zeros (Số bit 0) {lean="none: planned for Math3/D15/Ch03Hashing.lean, which is not written yet"}
 Chèn $n$ khóa vào một bộ lọc Bloom với $m$ bit và $k$ hàm ngẫu nhiên hoàn toàn, và gọi $X$ là số bit vẫn là $0$. Khi đó
@@ -37,9 +37,9 @@ Viết $X = f(\xi_1, \dots, \xi_N)$. Nếu một giá trị $\xi_j$ đổi từ 
 
 Viết $p_0 = (1 - \frac{1}{m})^{kn}$ cho tỷ phần kỳ vọng của các bit 0. Với $t = \delta m$, tỷ phần $X/m$ cách $p_0$ không quá $\delta$ với xác suất ít nhất $1 - 2e^{-2\delta^2 m^2/(kn)}$, và xác suất này tiến tới $1$ với $m = 8n$, $k = 6$ và $n$ lớn.
 
-Một truy vấn $y \notin S$ gặp một bit $1$ với xác suất $1 - X/m$ tại mỗi giá trị trong $k$ giá trị của nó. Công thức cổ điển của [@bloom1970] thay $X/m$ bằng trung bình của nó và cho tỷ lệ $(1 - p_0)^k$, hoặc xấp xỉ $(1 - e^{-kn/m})^k$ của nó. Bose và các đồng tác giả chỉ ra rằng công thức này không chính xác [@boseetal2008]. Mệnh đề sau cho thấy nó sai về phía nào, và sai nhiều nhất bao nhiêu.
+Một truy vấn $y \notin S$ gặp một bit $1$ với xác suất $1 - X/m$ tại mỗi giá trị trong $k$ giá trị của nó. Công thức cổ điển của [@bloom1970] thay $X/m$ bằng trung bình của nó và cho tỉ lệ $(1 - p_0)^k$, hoặc xấp xỉ $(1 - e^{-kn/m})^k$ của nó. Bose và các đồng tác giả chỉ ra rằng công thức này không chính xác [@boseetal2008]. Mệnh đề sau cho thấy nó sai về phía nào, và sai nhiều nhất bao nhiêu.
 
-::: proposition prop:hash-bloom-rate (Tỷ lệ dương tính giả) {lean="none: planned for Math3/D15/Ch03Hashing.lean, which is not written yet"}
+::: proposition prop:hash-bloom-rate (Tỉ lệ dương tính giả) {lean="none: planned for Math3/D15/Ch03Hashing.lean, which is not written yet"}
 Cho $m \ge 2$ và $n, k \ge 1$, và gọi $\rho$ là xác suất để một truy vấn $y \notin S$ cố định nhận câu trả lời “có”, với các hàm ngẫu nhiên hoàn toàn.
 
 1. $\rho = \mathbb{E}\bigl[(1 - X/m)^k\bigr]$.
@@ -59,14 +59,14 @@ $$ \Bigl(1 - \frac{X}{m}\Bigr)^k \le (1 - p_0 + \delta)^k \le \bigl(1 - e^{-kn/(
 Ngoài $G$, biến $(1 - X/m)^k$ nhiều nhất là $1$, và $\mathbb{P}(G^c) = \mathbb{P}(X - \mathbb{E}X \le -\delta m) \le e^{-2\delta^2 m^2/(kn)}$ theo @prop:hash-bloom-zeros. Cộng hai phần này lại cho cận của $\rho$. Với $\delta$ đã cho, số mũ là $2\delta^2 m^2/(kn) = 2\ln m$.
 :::
 
-Vậy công thức cổ điển cho số quá thấp, nhưng chỉ thấp một chút khi $m$ lớn. Với $m = 8n$, $k = 6$ và $n = 10^6$, phần 3 với $\delta = 0.001221$ cho cận trên $0.021878$, nên tỷ lệ thật nằm giữa $0.02158$ và $0.02188$.
+Vậy công thức cổ điển cho số quá thấp, nhưng chỉ thấp một chút khi $m$ lớn. Với $m = 8n$, $k = 6$ và $n = 10^6$, phần 3 với $\delta = 0.001221$ cho cận trên $0.021878$, nên tỉ lệ thật nằm giữa $0.02158$ và $0.02188$.
 
 Với các bộ lọc nhỏ, sai số lớn. Số bit 1 là $m - X$, và theo phép đếm các toàn ánh, $m - X = j$ có xác suất $\binom{m}{j} j!\,S(kn, j)/m^{kn}$, trong đó $S(N, j)$ là một số Stirling loại hai. Vậy
 $$ \rho = \sum_{j=1}^{m} \Bigl(\frac{j}{m}\Bigr)^k \binom{m}{j} \frac{j!\,S(kn, j)}{m^{kn}} , $$ {#eq:hash-bloom-exact}
-và đây là công thức chính xác của [@boseetal2008]. Phép thử `TestBloomExact` tính nó bằng các phân số chính xác, và kiểm tra nó bằng cách duyệt hết trong các trường hợp nhỏ. Phép thử thấy tỷ lệ chính xác lớn hơn $(1 - p_0)^k$ với mọi $m \le 12$, $n \le 4$ và $2 \le k \le 6$. Với $m = 8$, $n = 1$ và $k = 6$, tỷ lệ chính xác là $0.043438$, so với $(1 - p_0)^k = 0.028046$ và $(1 - e^{-kn/m})^k = 0.021577$. Trong các bộ lọc lớn, các số này gần nhau. Phép thử `TestBloomSim` tạo $100$ bộ lọc với $m = 8000$, $n = 1000$ và $k = 6$, bằng bộ sinh `rand.NewPCG(2026, 8)`, và hỏi mỗi bộ lọc $10^5$ truy vấn mới. Số bit 0 trung bình là $3779.52$, so với $\mathbb{E}X = 3778.76$. Tỷ phần của các câu trả lời “có” sai là $0.021498$, so với $(1 - p_0)^k = 0.021583$, cách nhau khoảng một sai số chuẩn.
+và đây là công thức chính xác của [@boseetal2008]. Phép thử `TestBloomExact` tính nó bằng các phân số chính xác, và kiểm tra nó bằng cách duyệt hết trong các trường hợp nhỏ. Phép thử thấy tỉ lệ chính xác lớn hơn $(1 - p_0)^k$ với mọi $m \le 12$, $n \le 4$ và $2 \le k \le 6$. Với $m = 8$, $n = 1$ và $k = 6$, tỉ lệ chính xác là $0.043438$, so với $(1 - p_0)^k = 0.028046$ và $(1 - e^{-kn/m})^k = 0.021577$. Trong các bộ lọc lớn, các số này gần nhau. Phép thử `TestBloomSim` tạo $100$ bộ lọc với $m = 8000$, $n = 1000$ và $k = 6$, bằng bộ sinh `rand.NewPCG(2026, 8)`, và hỏi mỗi bộ lọc $10^5$ truy vấn mới. Số bit 0 trung bình là $3779.52$, so với $\mathbb{E}X = 3778.76$. Tỷ phần của các câu trả lời “có” sai là $0.021498$, so với $(1 - p_0)^k = 0.021583$, cách nhau khoảng một sai số chuẩn.
 
-::: pitfall pit:hash-bloom-rate (Tỷ lệ này là cho một truy vấn)
-Tỷ lệ $\rho$ là xác suất của một câu trả lời “có” sai cho một truy vấn $y$ không phụ thuộc vào các hàm. Nó không phải là tỷ phần của các câu trả lời “có” sai trong một bộ lọc cố định; tỷ phần đó là $(1 - X/m)^k$ và thay đổi theo từng bộ lọc. Một truy vấn lặp lại với cùng $y$ nhận cùng câu trả lời, nên các truy vấn lặp lại không phải là các phép thử độc lập.
+::: pitfall pit:hash-bloom-rate (Tỉ lệ này là cho một truy vấn)
+Tỉ lệ $\rho$ là xác suất của một câu trả lời “có” sai cho một truy vấn $y$ không phụ thuộc vào các hàm. Nó không phải là tỷ phần của các câu trả lời “có” sai trong một bộ lọc cố định; tỷ phần đó là $(1 - X/m)^k$ và thay đổi theo từng bộ lọc. Một truy vấn lặp lại với cùng $y$ nhận cùng câu trả lời, nên các truy vấn lặp lại không phải là các phép thử độc lập.
 :::
 
 ::: check chk:hash-bloom

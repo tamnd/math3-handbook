@@ -76,7 +76,7 @@ Vậy $h(j)$ là nghiệm của các phương trình bước đầu của $H(j, 
 :::
 
 ::: solution exr:rwg-k4-trees
-Theo công thức Cayley (@thm:cayley-formula), $K_4$ có $4^2 = 16$ cây khung. Mỗi cây có $3$ cạnh, và $6$ cạnh có vai trò như nhau, nên mỗi cạnh nằm trong $16 \cdot 3/6 = 8$ cây. Tỷ lệ là $\frac{1}{2}$, và $R = \frac{2}{4} = \frac{1}{2}$ theo @ex:rwg-complete-resistance.
+Theo công thức Cayley (@thm:cayley-formula), $K_4$ có $4^2 = 16$ cây khung. Mỗi cây có $3$ cạnh, và $6$ cạnh có vai trò như nhau, nên mỗi cạnh nằm trong $16 \cdot 3/6 = 8$ cây. Tỉ lệ là $\frac{1}{2}$, và $R = \frac{2}{4} = \frac{1}{2}$ theo @ex:rwg-complete-resistance.
 :::
 
 ::: solution exr:rwg-triangle
@@ -124,7 +124,7 @@ Khi biết bước đầu tiên đi tới $1$, cạnh $03$ bị bỏ đi với x
 3. $\frac{127}{224}$ với $8$ cạnh từ biên vào bên trong;
 4. $\frac{61}{112}$ với $4$ cạnh bên trong.
 
-Trong $10^5$ lần chạy, tỷ lệ của mỗi cạnh khác $R$ của nó nhiều nhất $0.0020$; sai số chuẩn là khoảng $0.0016$. Tổng của các $R$ là $15 = n - 1$, như định lý Foster nói. Một góc chỉ có hai cạnh, nên một cây thường dùng cả hai, và $R$ của chúng là lớn nhất. Nhiều đường đi nối hai đầu của một cạnh bên trong, nên $R$ của nó là nhỏ nhất.
+Trong $10^5$ lần chạy, tỉ lệ của mỗi cạnh khác $R$ của nó nhiều nhất $0.0020$; sai số chuẩn là khoảng $0.0016$. Tổng của các $R$ là $15 = n - 1$, như định lý Foster nói. Một góc chỉ có hai cạnh, nên một cây thường dùng cả hai, và $R$ của chúng là lớn nhất. Nhiều đường đi nối hai đầu của một cạnh bên trong, nên $R$ của nó là nhỏ nhất.
 :::
 
 ::: solution exr:rwg-complete-cover

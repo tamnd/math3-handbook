@@ -23,7 +23,7 @@ Học xong chương này, bạn có thể:
 - dựng một bảng băm hoàn hảo của Fredman, Komlós và Szemerédi với ít hơn $4n$ ngăn trong thời gian kỳ vọng $O(n)$;
 - từ đồ thị chim cu, quyết định xem có thể đặt một tập khóa vào hai bảng hay không;
 - chứng minh rằng băm chim cu với các hàm ngẫu nhiên hoàn toàn và các bảng cỡ $(1 + \varepsilon)n$ có thời gian kỳ vọng $O(1)$ cho mỗi lần chèn;
-- chứng minh rằng tỷ lệ cổ điển của một bộ lọc Bloom quá thấp, và chặn sai số;
+- chứng minh rằng tỉ lệ cổ điển của một bộ lọc Bloom quá thấp, và chặn sai số;
 - chọn số hàm băm của một bộ lọc Bloom, và so sánh bộ nhớ của nó với bộ nhớ nhỏ nhất có thể.
 
 ## Kiến thức cần có

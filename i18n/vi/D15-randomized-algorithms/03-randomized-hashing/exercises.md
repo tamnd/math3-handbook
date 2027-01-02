@@ -23,7 +23,7 @@ Cho $\mathcal{H}$ là một họ phổ quát mạnh gồm các hàm $U \to \{0, 
 :::
 
 ::: exercise exr:hash-bloom-small {level=1}
-Một bộ lọc Bloom có $m = 16$ bit và $k = 3$ hàm, và chứa $n = 4$ khóa. Tính tỷ lệ cổ điển $(1 - p_0)^k$ và xấp xỉ $(1 - e^{-kn/m})^k$ của nó. Tỷ lệ chính xác của @eq:hash-bloom-exact là $0.1650$. Hai công thức sai về phía nào, và điều này có phù hợp với @prop:hash-bloom-rate không?
+Một bộ lọc Bloom có $m = 16$ bit và $k = 3$ hàm, và chứa $n = 4$ khóa. Tính tỉ lệ cổ điển $(1 - p_0)^k$ và xấp xỉ $(1 - e^{-kn/m})^k$ của nó. Tỉ lệ chính xác của @eq:hash-bloom-exact là $0.1650$. Hai công thức sai về phía nào, và điều này có phù hợp với @prop:hash-bloom-rate không?
 :::
 
 ::: exercise exr:hash-bloom-delete {level=1}
@@ -56,7 +56,7 @@ Cho $h_1$ và $h_2$ là ngẫu nhiên hoàn toàn, cho $n \ge 3$ và cho $n \le 
 :::
 
 ::: exercise exr:hash-bloom-exact {level=2}
-Tính tỷ lệ chính xác $\rho$ của một bộ lọc Bloom với một khóa và $k = 2$, với $m = 2$ và với $m = 3$, từ phân phối của số bit 1. So sánh với tỷ lệ cổ điển $(1 - p_0)^k$, và kiểm tra rằng kết quả phù hợp với phần 2 của @prop:hash-bloom-rate.
+Tính tỉ lệ chính xác $\rho$ của một bộ lọc Bloom với một khóa và $k = 2$, với $m = 2$ và với $m = 3$, từ phân phối của số bit 1. So sánh với tỉ lệ cổ điển $(1 - p_0)^k$, và kiểm tra rằng kết quả phù hợp với phần 2 của @prop:hash-bloom-rate.
 :::
 
 ::: exercise exr:hash-stash {level=3}
@@ -80,7 +80,7 @@ Cho cấu trúc của @prop:hash-space-lower viết một xâu ngẫu nhiên $\s
 Giả sử với mọi tập $S$ gồm $n$ khóa có một hàm $g \colon U \to \{0, \dots, n - 1\}$ là đơn ánh trên $S$ và lưu được trong $an$ bit, với một hằng số $a$. Cho $\varphi \colon U \to \{0, \dots, 2^f - 1\}$ là ngẫu nhiên hoàn toàn. Lưu $\varphi(x)$ trong ô $g(x)$ của một mảng gồm $n$ ô, với $x \in S$, và trả lời “có” cho $y$ khi ô $g(y)$ chứa $\varphi(y)$.
 
 1. Chứng minh rằng cấu trúc này trả lời “có” cho mọi khóa của $S$, và cho một $y \notin S$ cố định với xác suất $2^{-f}$.
-2. Tìm $f$ nhỏ nhất cho tỷ lệ $\varepsilon = 0.01$, và so sánh số bit cho mỗi khóa với bộ lọc Bloom và với @prop:hash-space-lower khi $u = 2^{32}$ và $n = 10^6$.
+2. Tìm $f$ nhỏ nhất cho tỉ lệ $\varepsilon = 0.01$, và so sánh số bit cho mỗi khóa với bộ lọc Bloom và với @prop:hash-space-lower khi $u = 2^{32}$ và $n = 10^6$.
 :::
 
 ::: exercise exr:hash-linear-probing {level=4}
@@ -111,4 +111,4 @@ theorem affine_pair_bijective (p : ℕ) [Fact p.Prime] (x y : ZMod p) (hxy : x �
 - Một người bạn nói rằng một hàm băm trông có vẻ ngẫu nhiên là đủ tốt. Dùng @ex:hash-months và @pit:hash-hidden để giải thích điều mà một hàm cố định không thể hứa.
 - @thm:hash-cuckoo cần các bảng đầy chưa tới một nửa, nhưng @exr:hash-cuckoo-compute cho thấy một sự thay đổi đột ngột gần $r = n$. Chứng minh và các lần chạy, mỗi thứ cho bạn biết điều gì?
 - *Dạy lại cho người khác.* Hãy giải thích @alg:hash-fks trên bảng trong mười phút. Vì sao một tầng cần khoảng $n^2$ ô, và vì sao $\sum_i b_i^2 < 4n$ với xác suất lớn hơn một nửa?
-- Dự án: dựng một bộ lọc Bloom và bảng dấu vân tay của @exr:hash-fingerprints cho $n = 10^5$ khóa và $\varepsilon = 0.01$, có ghi hạt giống. Dùng @alg:hash-fks làm $g$, và tính cả nhiều nhất $4n$ ô và khoảng $n + 1$ hàm, mỗi hàm khoảng $62$ bit, của nó. Đo các tỷ lệ và tổng số bit cho mỗi khóa, và so sánh chúng với @prop:hash-space-lower.
+- Dự án: dựng một bộ lọc Bloom và bảng dấu vân tay của @exr:hash-fingerprints cho $n = 10^5$ khóa và $\varepsilon = 0.01$, có ghi hạt giống. Dùng @alg:hash-fks làm $g$, và tính cả nhiều nhất $4n$ ô và khoảng $n + 1$ hàm, mỗi hàm khoảng $62$ bit, của nó. Đo các tỉ lệ và tổng số bit cho mỗi khóa, và so sánh chúng với @prop:hash-space-lower.

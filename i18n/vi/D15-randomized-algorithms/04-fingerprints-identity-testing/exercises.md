@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:fing-freivalds-two {level=1}
-Cho $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$, $B = \begin{pmatrix} 0 & 1 \\ 1 & 1 \end{pmatrix}$ và $C = \begin{pmatrix} 2 & 3 \\ 4 & 6 \end{pmatrix}$. Chạy phép kiểm tra của @alg:fing-freivalds với cả bốn vectơ $r \in \{0, 1\}^2$. Với những $r$ nào thì nó bác bỏ? So sánh tỷ lệ các vectơ bác bỏ với @thm:fing-freivalds.
+Cho $A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}$, $B = \begin{pmatrix} 0 & 1 \\ 1 & 1 \end{pmatrix}$ và $C = \begin{pmatrix} 2 & 3 \\ 4 & 6 \end{pmatrix}$. Chạy phép kiểm tra của @alg:fing-freivalds với cả bốn vectơ $r \in \{0, 1\}^2$. Với những $r$ nào thì nó bác bỏ? So sánh tỉ lệ các vectơ bác bỏ với @thm:fing-freivalds.
 :::
 
 ::: exercise exr:fing-freivalds-sharp {level=1}
@@ -54,7 +54,7 @@ Lấy $K_{3,3}$ với các trọng số $w = \begin{pmatrix} 1 & 2 & 3 \\ 3 & 1 
 :::
 
 ::: exercise exr:fing-compute {level=2 compute=true}
-Viết một chương trình đếm các vectơ trọng số $w \in \{1, \dots, N\}^9$ mà với chúng $K_{3,3}$ có đúng một cặp ghép hoàn hảo có trọng số nhỏ nhất, với $N = 9$, $18$ và $36$. Cho các tỷ lệ chính xác và so sánh chúng với cận $1 - 9/N$ của @thm:fing-isolation. Một vòng lặp qua cả $N^9$ vectơ là quá chậm với $N = 36$; hãy tìm một đường tắt.
+Viết một chương trình đếm các vectơ trọng số $w \in \{1, \dots, N\}^9$ mà với chúng $K_{3,3}$ có đúng một cặp ghép hoàn hảo có trọng số nhỏ nhất, với $N = 9$, $18$ và $36$. Cho các tỉ lệ chính xác và so sánh chúng với cận $1 - 9/N$ của @thm:fing-isolation. Một vòng lặp qua cả $N^9$ vectơ là quá chậm với $N = 36$; hãy tìm một đường tắt.
 :::
 
 ::: exercise exr:fing-three-matrices {level=2}
@@ -109,7 +109,7 @@ theorem card_dot_zero (n : ℕ) (d : Fin n → ZMod 2) (hd : d ≠ 0) :
 
 ## Cùng trao đổi
 
-- Một người bạn nói rằng một phép kiểm tra có thể sai thì không phải là chứng minh. Khi nào một phép kiểm tra có sai số dưới $2^{-60}$ đáng tin hơn một phép tính dài không có bit ngẫu nhiên? Hãy nghĩ tới tỷ lệ lỗi của phần cứng.
+- Một người bạn nói rằng một phép kiểm tra có thể sai thì không phải là chứng minh. Khi nào một phép kiểm tra có sai số dưới $2^{-60}$ đáng tin hơn một phép tính dài không có bit ngẫu nhiên? Hãy nghĩ tới tỉ lệ lỗi của phần cứng.
 - Phép kiểm tra Freivalds, phép kiểm tra bằng dấu vân tay và phép kiểm tra cặp ghép đều tính giá trị của một đa thức tại một điểm ngẫu nhiên. Với mỗi phép, hãy nêu đa thức, bậc của nó, các biến của nó và tập các điểm.
 - *Dạy lại cho người khác.* Hãy giải thích bổ đề cô lập trên bảng trong mười phút. Bắt đầu với ngưỡng của một phần tử, và nói vì sao cận không phụ thuộc vào số tập của họ.
-- Dự án: chạy @alg:fing-mvv trên các đồ thị hai phía ngẫu nhiên với $N = m$, $2m$ và $4m$, có ghi hạt giống. Ghi lại tỷ lệ các lần chạy tìm được một cặp ghép, và so sánh nó với $1 - m/N$.
+- Dự án: chạy @alg:fing-mvv trên các đồ thị hai phía ngẫu nhiên với $N = m$, $2m$ và $4m$, có ghi hạt giống. Ghi lại tỉ lệ các lần chạy tìm được một cặp ghép, và so sánh nó với $1 - m/N$.

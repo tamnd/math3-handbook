@@ -52,14 +52,14 @@ Các dấu có tính chất này đến từ @prop:hash-polynomial, mệnh đề
 ::: example ex:skch-ams-field (Mọi hạt giống trên tám phần tử)
 Lấy $F = \mathbb{F}_2[x]/(x^3 + x + 1)$, có $8$ phần tử, và cho các chữ cái $\mathtt{a}, \dots, \mathtt{e}$ ứng với các phần tử viết theo hệ nhị phân là $001, \dots, 101$. Các hạt giống $(3, 5, 0, 0)$ và $(1, 2, 3, 4)$, viết dưới dạng số, cho hai vectơ dấu của @ex:skch-ams-signs. Trên cả $8^4 = 4096$ hạt giống, trung bình của $Z^2$ đúng bằng $114$ và phương sai của nó đúng bằng $12\,132 = 4\sum_{i<k} f_i^2 f_k^2$. Vậy một bản sao có độ lệch chuẩn khoảng $110$.
 
-Trung bình của $\ell$ bản sao với các hạt giống độc lập có phương sai $12\,132/\ell$. Bảng dưới đây đếm, trong $1000$ lần chạy, số lần trung bình này lệch khỏi $114$ hơn $57$, tức là một nửa của $F_2$. Các lần chạy cho $\ell$ bản sao dùng bộ sinh PCG của Go với hạt giống $(6, \ell)$. Với $1000$ lần chạy, mỗi tỷ lệ nằm trong phạm vi chừng $\pm 0.03$ quanh giá trị thực của nó, tức là hai lần sai số chuẩn. Bất đẳng thức Chebyshev chặn tỷ lệ thực bởi $12\,132/(57^2 \ell) = 3.734/\ell$.
+Trung bình của $\ell$ bản sao với các hạt giống độc lập có phương sai $12\,132/\ell$. Bảng dưới đây đếm, trong $1000$ lần chạy, số lần trung bình này lệch khỏi $114$ hơn $57$, tức là một nửa của $F_2$. Các lần chạy cho $\ell$ bản sao dùng bộ sinh PCG của Go với hạt giống $(6, \ell)$. Với $1000$ lần chạy, mỗi tỉ lệ nằm trong phạm vi chừng $\pm 0.03$ quanh giá trị thực của nó, tức là hai lần sai số chuẩn. Bất đẳng thức Chebyshev chặn tỉ lệ thực bởi $12\,132/(57^2 \ell) = 3.734/\ell$.
 
 | số bản sao $\ell$ | $1$ | $4$ | $16$ | $64$ |
 | --- | --- | --- | --- | --- |
-| tỷ lệ các lần chạy lệch hơn $57$ | $0.630$ | $0.285$ | $0.044$ | $0$ |
+| tỉ lệ các lần chạy lệch hơn $57$ | $0.630$ | $0.285$ | $0.044$ | $0$ |
 | cận Chebyshev | $3.734$ | $0.934$ | $0.233$ | $0.058$ |
 
-Với $\ell = 1$, phân phối của $Z$ cho tỷ lệ chính xác $0.625$.
+Với $\ell = 1$, phân phối của $Z$ cho tỉ lệ chính xác $0.625$.
 :::
 
 Các trung bình làm cho sai số nhỏ, và trung vị làm cho xác suất thất bại nhỏ. Chứng minh của định lý sau có bốn bước.
