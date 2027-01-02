@@ -1,0 +1,3 @@
+# The labels of figs/T6/t6-tcoh-shift.py in Vietnamese.
+alt:
+  t6-tcoh-shift: "Hai hàng. Hàng thứ nhất là dãy khớp 0, I_G, Z[G], Z, 0, và bên phải nó: nhóm Tate bậc q của M là nhóm Tate bậc q + 1 của I_G tensor M. Hàng thứ hai là 0, Z, Z[G], J_G, 0, và bên phải nó: nhóm Tate bậc q của J_G tensor M là nhóm Tate bậc q + 1 của M. Hai bản sao của Z[G] nằm trong các ô tô bóng."

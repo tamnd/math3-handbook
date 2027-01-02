@@ -1,0 +1,11 @@
+key: segre1955
+type: article
+authors: [Beniamino Segre]
+title: Ovals In a Finite Projective Plane
+journal: Canadian Journal of Mathematics
+volume: 7
+year: 1955
+pages: 414-416
+doi: 10.4153/cjm-1955-045-x
+open: true
+note: Proves that for odd q each oval of the plane over the field with q elements is a conic. The proof shows that a triangle inscribed in the oval and the triangle of its tangents are in perspective, and it remarks that the result fails for even q > 4.
