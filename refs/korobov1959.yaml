@@ -1,0 +1,11 @@
+key: korobov1959
+type: article
+authors: [Nikolai Mikhailovich Korobov]
+title: The approximate computation of multiple integrals
+journal: Doklady Akademii Nauk SSSR
+volume: 124
+year: 1959
+pages: 1207-1210
+url: https://zbmath.org/?q=an:0089.04201
+open: false
+note: In Russian. The title is a translation. Introduces the quadrature rules with the points k z / n on the torus, now called rank-1 lattice rules. The data are those of zbMATH (Zbl 0089.04201).

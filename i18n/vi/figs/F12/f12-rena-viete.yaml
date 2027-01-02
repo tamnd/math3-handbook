@@ -1,0 +1,11 @@
+# The labels of figs/F12/f12-rena-viete.py in Vietnamese.
+'$x$': '$x$'
+'$y$': '$y$'
+'$\varphi_0$': '$\varphi_0$'
+'$4$': '$4$'
+'$\varphi_1$': '$\varphi_1$'
+'$-2+\sqrt3$': '$-2+\sqrt3$'
+'$\varphi_2$': '$\varphi_2$'
+'$-2-\sqrt3$': '$-2-\sqrt3$'
+alt:
+  f12-rena-viete: "Một đường tròn bán kính 2 nhân căn bậc hai của 5 có tâm ở gốc tọa độ, cùng với trục x và trục y. Ba điểm trên đường tròn tạo thành một tam giác đều. Điểm thứ nhất ở phía trên bên phải tại góc phi 0, phía trên trục x; điểm thứ hai ở gần đáy tại góc phi 1; điểm thứ ba ở phía trên bên trái tại góc phi 2. Các đường nét đứt đi từ các điểm xuống trục x tại 4, -0.268 và -3.732."

@@ -1,0 +1,12 @@
+key: kadison1952
+type: article
+authors: [Richard V. Kadison]
+title: A Generalized Schwarz Inequality and Algebraic Invariants for Operator Algebras
+journal: Annals of Mathematics
+volume: 56
+number: 3
+year: 1952
+pages: "494"
+doi: 10.2307/1969657
+open: false
+note: Proves the inequality Phi(X)^2 <= Phi(X^2) for a unital positive map Phi and a self-adjoint X, as Chruściński, Kimura and Mukhamedov report in their Section 2. The Crossref record gives only the first page, 494, and we could not confirm the last page.

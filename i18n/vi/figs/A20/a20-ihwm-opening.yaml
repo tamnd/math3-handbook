@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-ihwm-opening.py in Vietnamese.
+alt:
+  a20-ihwm-opening: "Các chấm tại các điểm (m, -n) với n từ 0 đến 4, nằm dưới một parabol mở xuống từ gốc tọa độ. Mỗi chấm mang bội của nó. Hàng n = 0: một chấm tại m = 0 với 1. Hàng 1: m = -1, 0, 1 với 1, 1, 1. Hàng 2: 1, 2, 1. Hàng 3: 2, 3, 2. Hàng 4: m = -2 đến 2 với 1, 3, 5, 3, 1."

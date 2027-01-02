@@ -45,7 +45,7 @@ reviewed_by: ""
 
 ::: answer chk:bins-empty
 
-1. Tỷ lệ các hộp rỗng vào khoảng $e^{-m/n} = e^{-2} = 0.135$.
+1. Tỉ lệ các hộp rỗng vào khoảng $e^{-m/n} = e^{-2} = 0.135$.
 2. Viên bi rời một hộp và đi vào một hộp khác. Chỉ hai hộp này thay đổi. Hộp thứ nhất có thể trở thành rỗng và hộp thứ hai có thể hết rỗng, nên $Z$ thay đổi $-1$, $0$ hoặc $1$.
 3. Ta cần $e^{-c} \le 0.01$, nên $c = \ln 100$, và $t \ge 100\ln 100 + 100\ln 100 = 921.03$. Vậy $922$ viên bi là đủ. Dạng chặt hơn $100 \cdot 0.99^t \le 0.01$ cho $917$ viên bi.
 :::
@@ -130,16 +130,16 @@ $$ \mathbb{P}(T \le n\ln n - cn) \le \frac{\operatorname{Var}T}{c^2n^2} \le \fra
 :::
 
 ::: solution exr:bins-compute
-Hàm `Throw` của gói Go trong examples/D15/bins bỏ các viên bi, và phép thử `TestCompute` thực hiện các lần chạy. Nó dùng bộ sinh `rand.NewPCG(d, n)` của math/rand/v2 cho mỗi cặp $(n, d)$. Khi hòa, viên bi đi vào hộp được chọn đầu tiên. Bảng dưới đây cho tỷ lệ các lần chạy ứng với mỗi tải lớn nhất.
+Hàm `Throw` của gói Go trong examples/D15/bins bỏ các viên bi, và phép thử `TestCompute` thực hiện các lần chạy. Nó dùng bộ sinh `rand.NewPCG(d, n)` của math/rand/v2 cho mỗi cặp $(n, d)$. Khi hòa, viên bi đi vào hộp được chọn đầu tiên. Bảng dưới đây cho tỉ lệ các lần chạy ứng với mỗi tải lớn nhất.
 
-| $n$ | quy tắc | số lần chạy | tải lớn nhất: tỷ lệ các lần chạy |
+| $n$ | quy tắc | số lần chạy | tải lớn nhất: tỉ lệ các lần chạy |
 | --- | --- | --- | --- |
 | $10^3$ | một lựa chọn | $10^4$ | $4$: $2.24\%$, $5$: $53.13\%$, $6$: $36.45\%$, $7$: $7.00\%$, $8$: $1.11\%$, $9$: $0.06\%$, $10$: $0.01\%$ |
 | $10^3$ | hai lựa chọn | $10^4$ | $2$: $0.01\%$, $3$: $99.37\%$, $4$: $0.62\%$ |
 | $10^6$ | một lựa chọn | $100$ | $8$: $32\%$, $9$: $57\%$, $10$: $10\%$, $13$: $1\%$ |
 | $10^6$ | hai lựa chọn | $100$ | $4$: $100\%$ |
 
-Với một lựa chọn và $n = 10^3$, không lần chạy nào đạt tới ngưỡng $10.72$ của @prop:bins-max-load-upper, và không lần chạy nào có tải lớn nhất dưới $4$. Điều này khớp với chứng minh của @cor:bins-max-load-lower, vốn chặn xác suất để tải lớn nhất dưới $4$ bằng $4.41 \cdot 10^{-7}$ với $n = 1000$. Tỷ lệ các lần chạy có tải lớn nhất ít nhất là $7$ là $8.18\%$. Cận hợp của @ex:bins-max-load-thousand cho nhiều nhất $8.2\%$, và ở đây nó gần như chính xác, vì hiếm khi có hai hộp có tải $7$. Với $n = 10^6$, mọi lần chạy nằm giữa $\lceil 5.261 \rceil = 6$ và $15.78$.
+Với một lựa chọn và $n = 10^3$, không lần chạy nào đạt tới ngưỡng $10.72$ của @prop:bins-max-load-upper, và không lần chạy nào có tải lớn nhất dưới $4$. Điều này khớp với chứng minh của @cor:bins-max-load-lower, vốn chặn xác suất để tải lớn nhất dưới $4$ bằng $4.41 \cdot 10^{-7}$ với $n = 1000$. Tỉ lệ các lần chạy có tải lớn nhất ít nhất là $7$ là $8.18\%$. Cận hợp của @ex:bins-max-load-thousand cho nhiều nhất $8.2\%$, và ở đây nó gần như chính xác, vì hiếm khi có hai hộp có tải $7$. Với $n = 10^6$, mọi lần chạy nằm giữa $\lceil 5.261 \rceil = 6$ và $15.78$.
 
 Một lần chạy với $n = 10^6$ và một lựa chọn có tải lớn nhất là $13$. Đây là một biến cố hiếm. Một hộp cố định có tải ít nhất là $13$ với xác suất $6.4 \cdot 10^{-11}$, nên xác suất để có tải $13$ trong một lần chạy vào khoảng $6.4 \cdot 10^{-5}$, và trong $100$ lần chạy vào khoảng $0.6\%$. Trong lần chạy đó, các tải khác nhỏ: một hộp có tải $10$, một hộp có tải $9$, và mọi hộp khác có tải nhiều nhất là $8$. Các lần chạy hiếm cho thấy vì sao một cận phải đúng với một xác suất được nêu rõ: một vài mẫu không thể cho thấy cái đuôi.
 

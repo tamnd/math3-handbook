@@ -178,7 +178,7 @@ def chapter_graph(c):
     for p, (x0, y0, x1, y1) in FRAME.items():
         c.rounded_rect(x0, y0, x1, y1, 0.2, color="muted", width=0.5, fill="white")
         # The arrow from 4 to 12 comes in at the top of the frame of Part IV, so its name stands at the bottom.
-        c.text((x0 + 0.2, y0 + 0.75 if p == "IV" else y1 - 0.4), f"Part {p}", pos="right", color="accent")
+        c.text((x0 + 0.2, y0 + 0.75 if p == "IV" else y1 - 0.34), f"Part {p}", pos="right", color="accent")
     for n, (x0, y0, x1, y1) in BOX.items():
         core = n in MILESTONE
         c.rounded_rect(x0, y0, x1, y1, 0.15, color="accent" if core else "ink", width=0.6,

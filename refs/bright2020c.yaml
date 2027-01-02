@@ -1,0 +1,11 @@
+key: bright2020c
+type: inproceedings
+authors: [Curtis Bright, Kevin K. H. Cheung, Brett Stevens, Ilias Kotsireas, Vijay Ganesh]
+title: "Unsatisfiability Proofs for Weight 16 Codewords in Lam's Problem"
+booktitle: Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence (IJCAI 2020)
+year: 2020
+pages: 1460-1466
+doi: 10.24963/ijcai.2020/203
+url: https://www.ijcai.org/proceedings/2020/0203.pdf
+open: true
+note: Repeats with a SAT solver the search that shows that the code of a projective plane of order 10 has no word of weight 16, in about 30 hours on a desktop computer, and gives proofs that another program can check.

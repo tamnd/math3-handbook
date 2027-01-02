@@ -32,7 +32,7 @@ MinHash cho $A = \{1, 2, 3, 4, 5\}$ và $B = \{4, 5, 6, 7, 8\}$ trong $U = \{1, 
 Cho $U = \{1, \dots, 8\}$, $A = \{1, \dots, 6\}$ và $B = \{3, \dots, 8\}$. Khi đó $A \cap B = \{3, 4, 5, 6\}$, $A \cup B = U$, và $J(A, B) = 1/2$. Chương trình của chúng tôi duyệt cả $8! = 40320$ thứ tự và thấy $h(A) = h(B)$ với $20160$ thứ tự trong số đó, đúng như @prop:dimr-minhash nói.
 :::
 
-Tỷ lệ xung đột trên nhiều thứ tự ước lượng $J$. Chúng tôi đã rút $1000$ cặp tập trong $\{1, \dots, 100\}$, với các hợp có từ $10$ tới $40$ phần tử, và $500$ thứ tự ngẫu nhiên cho mỗi cặp, với hạt giống $(2026, 1000)$. Tỷ lệ xung đột khác $J(A, B)$ trung bình $0.0134$ và nhiều nhất $0.0769$. Một thứ tự ngẫu nhiên của một tập $U$ lớn thì tốn kém; Andoni và Indyk nhắc tới công trình của Broder, Charikar, Frieze và Mitzenmacher về các họ thứ tự nhỏ hơn mà vẫn tốt như vậy [@andoniindyk2008].
+Tỉ lệ xung đột trên nhiều thứ tự ước lượng $J$. Chúng tôi đã rút $1000$ cặp tập trong $\{1, \dots, 100\}$, với các hợp có từ $10$ tới $40$ phần tử, và $500$ thứ tự ngẫu nhiên cho mỗi cặp, với hạt giống $(2026, 1000)$. Tỉ lệ xung đột khác $J(A, B)$ trung bình $0.0134$ và nhiều nhất $0.0769$. Một thứ tự ngẫu nhiên của một tập $U$ lớn thì tốn kém; Andoni và Indyk nhắc tới công trình của Broder, Charikar, Frieze và Mitzenmacher về các họ thứ tự nhỏ hơn mà vẫn tốt như vậy [@andoniindyk2008].
 
 Với các vectơ, độ gần thường là góc. Cho $x, y \in \mathbb{R}^d$ khác không, với góc $\theta \in [0, \pi]$ cho bởi $\cos\theta = \langle x, y \rangle/(\lVert x \rVert \lVert y \rVert)$. Cho $g$ là một vectơ gồm $d$ số chuẩn tắc độc lập, và đặt $h_g(x) = 1$ nếu $\langle g, x \rangle \ge 0$ và $h_g(x) = 0$ nếu không. Phép băm này là **SimHash**; Charikar đưa ra nó, dựa trên công trình của Goemans và Williamson [@charikar2002].
 
@@ -50,7 +50,7 @@ $$ \langle g, x \rangle = \lVert x \rVert R \cos\Phi ,
 Vậy $h_g(x) = 1$ khi $\Phi$ nằm trong một nửa đường tròn các góc, và $h_g(y) = 1$ khi $\Phi$ nằm trong cùng nửa đường tròn đó sau khi quay một góc $\theta$. Không kể các điểm mút, hai nửa đường tròn khác nhau trên hai cung, mỗi cung có độ dài $\theta$. Vậy các dấu khác nhau với xác suất $2\theta/(2\pi) = \theta/\pi$.
 :::
 
-@fig:dimr-simhash cho thấy hai nửa đường tròn. Với $x$ và $y$ hợp với nhau góc $60$ độ trong $\mathbb{R}^{50}$, $100000$ lần rút $g$ với hạt giống $(2026, 60)$ cho hai giá trị băm khác nhau ở một tỷ lệ $0.3340$ số lần rút (khoảng tin cậy $95\%$ là $\pm 0.003$), so với $1/3$. Ước lượng bằng $\pi$ nhân với tỷ lệ các giá trị băm khác nhau cho góc (@exr:dimr-angle-estimate).
+@fig:dimr-simhash cho thấy hai nửa đường tròn. Với $x$ và $y$ hợp với nhau góc $60$ độ trong $\mathbb{R}^{50}$, $100000$ lần rút $g$ với hạt giống $(2026, 60)$ cho hai giá trị băm khác nhau ở một tỉ lệ $0.3340$ số lần rút (khoảng tin cậy $95\%$ là $\pm 0.003$), so với $1/3$. Ước lượng bằng $\pi$ nhân với tỉ lệ các giá trị băm khác nhau cho góc (@exr:dimr-angle-estimate).
 
 ::: figure fig:dimr-simhash {fig=d15-dimr-simhash width=0.6}
 SimHash trong mặt phẳng của $x$ và $y$, hợp với nhau góc $\theta$. Một hướng ngẫu nhiên $g$ cho $h_g(x) = 1$ khi $g$ nằm trong nửa mặt phẳng của $x$, và cho $h_g(y) = 1$ khi $g$ nằm trong nửa mặt phẳng của $y$. Hai giá trị băm khác nhau khi $g$ nằm trong một trong hai hình quạt được tô bóng có góc $\theta$.

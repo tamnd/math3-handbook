@@ -1,0 +1,3 @@
+# The alt text of figs/A20/a20-macd-pentagonal.py in Vietnamese.
+alt:
+  a20-macd-pentagonal: "Các trục với j từ -6 đến 6 theo chiều ngang và số mũ từ 0 đến 42 theo chiều dọc. Một parabol y = x(3x - 1)/2 với mười một điểm trên nó tại j = -5, ..., 5; điểm tại j = 0 là gốc tọa độ, và các điểm còn lại được đánh dấu bằng độ cao của chúng 40, 26, 15, 7, 2, 1, 5, 12, 22, 35. Các điểm có j chẵn là điểm đặc và các điểm có j lẻ là điểm rỗng. Nhánh bên trái cao hơn nhánh bên phải một chút."

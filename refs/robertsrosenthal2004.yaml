@@ -1,0 +1,12 @@
+key: robertsrosenthal2004
+type: article
+authors: [Gareth O. Roberts, Jeffrey S. Rosenthal]
+title: General state space Markov chains and MCMC algorithms
+journal: Probability Surveys
+volume: 1
+year: 2004
+pages: 20-71
+doi: 10.1214/154957804100000024
+url: https://arxiv.org/abs/math/0404033
+open: true
+note: A survey of the theory of chains on general spaces as it bears on Markov chain Monte Carlo. Theorem 4 gives convergence in total variation for aperiodic irreducible chains; Theorem 8 is Doeblin's bound for a small state space; Theorem 19 quotes the existence of small sets due to Jain and Jamison; Section 4 builds the coupling from the splitting.

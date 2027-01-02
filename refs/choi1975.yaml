@@ -1,0 +1,12 @@
+key: choi1975
+type: article
+authors: [Man-Duen Choi]
+title: Completely positive linear maps on complex matrices
+journal: Linear Algebra and its Applications
+volume: 10
+number: 3
+year: 1975
+pages: 285-290
+doi: 10.1016/0024-3795(75)90075-0
+open: false
+note: Proves that a linear map on complex matrices is completely positive exactly when its Choi matrix is positive semidefinite. We did not open the paper; the statement is from Watrous, Section 2.5.

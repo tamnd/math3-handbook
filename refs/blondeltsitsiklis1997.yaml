@@ -1,0 +1,11 @@
+key: blondeltsitsiklis1997
+type: article
+authors: [Vincent D. Blondel, John N. Tsitsiklis]
+title: NP-hardness of some linear control design problems
+journal: SIAM Journal on Control and Optimization
+volume: 35
+year: 1997
+pages: 2118-2127
+doi: 10.1137/S0363012994272630
+open: false
+note: Proves that static output feedback stabilization with an interval for each entry of the gain is NP-hard; Corollary 2 treats state feedback with bounds on the gain. Data checked in Crossref and in the paper.

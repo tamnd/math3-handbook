@@ -1,0 +1,5 @@
+title: The SIR model
+budget: 38
+concepts: [final-size-equation, epidemic-overshoot, age-of-infection-model, generation-interval, endemic-equilibrium, next-generation-matrix, herd-immunity-threshold]
+figures: [c23-sirm-town, c23-sirm-plane, c23-sirm-final, c23-sirm-generation, c23-sirm-endemic, c23-sirm-gamma, c23-sirm-overview]
+sources: [kermack1927, bacaer2008, diekmannheesterbeekbritton2013, hethcote2000, miller2012, wallingalipsitch2007, korobeinikov2004, vandendriessche2002, diekmannheesterbeekmetz1990, brittonballtrapman2020, gomes2022, mathlib2026]

@@ -1,0 +1,12 @@
+key: miller2012
+type: article
+authors: [Joel C. Miller]
+title: A Note on the Derivation of Epidemic Final Sizes
+journal: Bulletin of Mathematical Biology
+volume: 74
+number: 9
+year: 2012
+pages: 2125-2141
+doi: 10.1007/s11538-012-9749-6
+open: true
+note: Shows that a derivation of final-size relations from the underlying stochastic process, not from the differential equations, can be made rigorous under weak assumptions, and applies it to many epidemic models.

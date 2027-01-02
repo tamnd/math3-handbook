@@ -1,0 +1,19 @@
+# The labels of figs/T6/t6-front-chapter-graph.py in Vietnamese.
+'1 Tate cohomology': '1 Đối đồng điều Tate'
+'2 Class formations': '2 Thành hệ lớp'
+'3 Local cohomology': '3 Đối đồng điều địa phương'
+'4 Local reciprocity': '4 Thuận nghịch địa phương'
+'5 Lubin-Tate': '5 Lubin-Tate'
+'6 Adeles, ideles': '6 Adele, idele'
+'7 Idele cohomology': '7 Đối đồng điều idele'
+'8 Artin reciprocity': '8 Thuận nghịch Artin'
+'9 Class fields': '9 Trường lớp'
+'10 Chebotarev': '10 Chebotarev'
+'11 Brauer groups': '11 Nhóm Brauer'
+'12 Tate duality': '12 Đối ngẫu Tate'
+'Part I': 'Phần I'
+'Part II': 'Phần II'
+'Part III': 'Phần III'
+'Part IV': 'Phần IV'
+alt:
+  t6-front-chapter-graph: "Mười hai ô, mỗi ô cho một chương, xếp thành bốn hàng. Hàng trên cùng có các Chương 1, 2, 3 và 4, với các mũi tên đi từ trái sang phải. Chương 4 có một mũi tên đi xuống Chương 5 ở đầu bên phải của hàng thứ hai, và một mũi tên đi xuống và sang trái đến Chương 7. Ở hàng thứ hai, Chương 6 có một mũi tên đến Chương 7, ô kề bên phải của nó. Các Chương 7 và 5 có mũi tên đi xuống Chương 8 ở hàng thứ ba, hàng này đi sang trái qua các Chương 9 và 10. Chương 8 cũng có một mũi tên đi xuống Chương 11 ở hàng dưới cùng, và Chương 11 có một mũi tên đến Chương 12 ở bên phải của nó. Mỗi ô ghi tên phần của nó ở dòng thứ hai, và các ô của cùng một phần có chung một màu."

@@ -1,0 +1,3 @@
+# The alt text of figs/G25/g25-ndpl-ternary.py in Vietnamese.
+alt:
+  g25-ndpl-ternary: "Một tam giác với các đỉnh O, X và Y. Cạnh XY là đường thẳng ở vô cực và chứa điểm (m). Đường thẳng OJ đi từ O tới điểm U của XY và chứa các điểm b, x và y. Đường thẳng từ (m) tới điểm (0, b) của OY cắt đường thẳng từ x tới Y tại điểm (x, y), và đường thẳng từ (x, y) tới X cắt OJ tại y. Đường thẳng từ O tới (m) cắt đường thẳng JY tại (1, m)."

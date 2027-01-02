@@ -1,0 +1,11 @@
+key: hokalman1966
+type: article
+authors: [B. L. Ho, Rudolf E. Kalman]
+title: Effective construction of linear state-variable models from input/output functions
+journal: Regelungstechnik
+volume: 14
+year: 1966
+pages: 545-548
+doi: 10.1524/auto.1966.14.112.545
+open: false
+note: Constructs linear state models from input/output functions. The title and the data were checked in Crossref and zbMATH; the journal is now at - Automatisierungstechnik.

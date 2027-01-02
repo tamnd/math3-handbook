@@ -1,0 +1,7 @@
+# The labels of figs/C13/c13-qmcd-error-decay.py in Vietnamese.
+'$\text{error}$': '$\text{sai số}$'
+'$\text{MC}$': '$\text{MC}$'
+'$\text{Halton}$': '$\text{Halton}$'
+'$\text{lattice}$': '$\text{dàn}$'
+alt:
+  c13-qmcd-error-decay: "Một đồ thị log-log của sai số theo n, với n từ 16 đến 10 mũ 4. Một đường thẳng có hệ số góc âm một phần hai là sai số Monte Carlo. Các sai số Halton là các điểm được đánh dấu, giảm nhanh hơn và đi theo hình răng cưa. Các sai số chuẩn của dàn là các điểm được đánh dấu, giảm với tốc độ gần một chia n, ở dưới đường Monte Carlo. Hai đường nét đứt làm mốc có hệ số góc âm một phần hai và âm một."

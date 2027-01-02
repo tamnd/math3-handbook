@@ -1,0 +1,3 @@
+# The labels of figs/C24/c24-obsv-error.py in Vietnamese.
+alt:
+  c24-obsv-error: "Một đồ thị với độ dài T của bản ghi từ 0.6 tới 4 trên trục hoành và cận trên trục tung. Đường cong giảm từ khoảng 7.8 tại T = 0.6 xuống khoảng 1.1 tại T = 4. Một chấm đánh dấu điểm T = 1 với giá trị 3.9."

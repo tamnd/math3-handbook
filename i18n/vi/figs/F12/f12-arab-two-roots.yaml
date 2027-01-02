@@ -1,0 +1,17 @@
+# The labels of figs/F12/f12-arab-two-roots.py in Vietnamese.
+'$x^2$': '$x^2$'
+'$4$': '$4$'
+'$N$': '$N$'
+'$T$': '$T$'
+'$B$': '$B$'
+'$D$': '$D$'
+'$H$': '$H$'
+'$R$': '$R$'
+'$G$': '$G$'
+'$A$': '$A$'
+'$C$': '$C$'
+'$M$': '$M$'
+'$L$': '$L$'
+'$K$': '$K$'
+alt:
+  f12-arab-two-roots: "Một hình chữ nhật rộng 10 và cao 3, với góc trên bên trái H và góc trên bên phải C. Phần bên phải của nó, từ A và B tới C và D, là một hình vuông ghi x bình phương. Phần bên trái của nó, hình chữ nhật từ H và N tới A và B, được tô màu và có diện tích 21. G là trung điểm của HC, và một hình vuông MKTN cạnh 5 đứng ở phía dưới bên trái. Bên trong nó, ở góc trên bên phải, hình vuông nhỏ LKGR cạnh 2 được tô nhạt, và dải MLRH được tô màu giống như dải TGAB, vì hai dải bằng nhau."

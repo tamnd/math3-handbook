@@ -1,0 +1,14 @@
+# The labels of figs/A17/a17-uinv-weyl.py in Vietnamese. The labels are formulas, so they stay as they are.
+'$k$': '$k$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$4$': '$4$'
+'$5$': '$5$'
+'$6$': '$6$'
+'$7$': '$7$'
+'$8$': '$8$'
+'$\textstyle\sum_{i \le k} \log \sigma_i$': '$\textstyle\sum_{i \le k} \log \sigma_i$'
+'$\textstyle\sum_{i \le k} \log |\lambda_i|$': '$\textstyle\sum_{i \le k} \log |\lambda_i|$'
+alt:
+  a17-uinv-weyl: "Một đồ thị với k từ 1 đến 8 trên trục ngang. Hai đường gấp khúc có các chấm tại k = 1 đến 8. Đường dưới, cho các trị riêng, đi lên từ 0.74 đến 3.84 tại k = 6 và đi xuống đến 2.54 tại k = 8. Đường trên, cho các giá trị kỳ dị, đi lên từ 1.55 đến 5.05 tại k = 6 và đi xuống đến cùng giá trị 2.54 tại k = 8, nơi hai đường gặp nhau."

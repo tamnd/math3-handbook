@@ -15905,6 +15905,136 @@
   home: G25/01-projective-plane-axioms/07-plax-central
   prerequisites: [central-collineation]
   mathlib: none
+- id: transitive-centre-axis
+  term:
+    en: $(C, l)$-transitive plane
+    vi: mặt phẳng $(C, l)$-bắc cầu
+  forms:
+    en: ["$(C, l)$-transitive"]
+    vi: ["$(C, l)$-bắc cầu"]
+  home: G25/02-desargues-coordinates/03-dsrg-baer
+  prerequisites: [central-collineation, projective-plane]
+  mathlib: none
+- id: baer-theorem
+  term:
+    en: Baer's theorem on centre and axis
+    vi: định lý Baer về tâm và trục
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/03-dsrg-baer
+  prerequisites: [transitive-centre-axis, desargues-theorem]
+  mathlib: none
+- id: kernel-of-translations
+  term:
+    en: kernel of the translation group
+    vi: hạt nhân của nhóm phép tịnh tiến
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/04-dsrg-coordinates
+  prerequisites: [elation, division-ring, transitive-centre-axis]
+  mathlib: none
+- id: coordinatization-theorem
+  term:
+    en: coordinatization theorem
+    vi: định lý tọa độ hóa
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/04-dsrg-coordinates
+  prerequisites: [desarguesian-plane, division-ring, kernel-of-translations]
+  mathlib: none
+- id: pappian-plane
+  term:
+    en: Pappian plane
+    vi: mặt phẳng Pappus
+  forms:
+    en: [Pappian planes]
+    vi: []
+  home: G25/02-desargues-coordinates/06-dsrg-pappus
+  prerequisites: [pappus-theorem, projective-plane]
+  mathlib: none
+- id: hessenberg-theorem
+  term:
+    en: Hessenberg's theorem
+    vi: định lý Hessenberg
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/06-dsrg-pappus
+  prerequisites: [pappian-plane, desarguesian-plane]
+  mathlib: none
+- id: fano-axiom
+  term:
+    en: Fano's axiom
+    vi: tiên đề Fano
+  forms:
+    en: []
+    vi: []
+  home: G25/02-desargues-coordinates/07-dsrg-dictionary
+  prerequisites: [projective-plane]
+  mathlib: none
+- id: synthetic-projective-space
+  term:
+    en: synthetic projective space
+    vi: không gian xạ ảnh tổng hợp
+  forms:
+    en: [synthetic projective spaces]
+    vi: []
+  home: G25/03-projective-space-axioms/02-vebl-axioms
+  prerequisites: [projective-plane, projective-space]
+  mathlib: none
+- id: veblen-young-axiom
+  term:
+    en: Veblen-Young axiom
+    vi: tiên đề Veblen-Young
+  forms:
+    en: []
+    vi: []
+  home: G25/03-projective-space-axioms/02-vebl-axioms
+  prerequisites: [synthetic-projective-space]
+  mathlib: none
+- id: projective-subspace-lattice
+  term:
+    en: subspace of a synthetic projective space
+    vi: không gian con của không gian xạ ảnh tổng hợp
+  forms:
+    en: [subspaces of a synthetic projective space]
+    vi: []
+  home: G25/03-projective-space-axioms/03-vebl-dimension
+  prerequisites: [synthetic-projective-space]
+  mathlib: Projectivization.Subspace
+- id: central-collineation-space
+  term:
+    en: central collineation of a space
+    vi: phép cộng tuyến có tâm của không gian
+  forms:
+    en: [central collineations of a space]
+    vi: []
+  home: G25/03-projective-space-axioms/05-vebl-central
+  prerequisites: [central-collineation, synthetic-projective-space, projective-subspace-lattice]
+  mathlib: none
+- id: veblen-young-theorem
+  term:
+    en: Veblen-Young theorem
+    vi: định lý Veblen-Young
+  forms:
+    en: []
+    vi: []
+  home: G25/03-projective-space-axioms/06-vebl-veblen-young
+  prerequisites: [synthetic-projective-space, coordinatization-theorem, central-collineation-space]
+  mathlib: none
+- id: spread-of-subspaces
+  term:
+    en: spread of subspaces
+    vi: khung trải gồm các không gian con
+  forms:
+    en: [spreads of subspaces]
+    vi: []
+  home: G25/03-projective-space-axioms/07-vebl-spreads
+  prerequisites: [vector-space, subspace]
+  mathlib: none
 # G27 Dimension and Continua, Chapter 3: The Stone-Čech compactification.
 - id: compactification
   term:
@@ -16015,4 +16145,494 @@
     vi: [các không gian Erdős]
   home: G27/05-inductive-dimensions/03-indd-zero-dimensional
   prerequisites: [hilbert-space, totally-disconnected]
+  mathlib: none
+# G27 Dimension and Continua, Chapter 4: Covering dimension.
+- id: order-of-cover
+  term:
+    en: order of a family of sets
+    vi: cấp của một phủ
+  forms:
+    en: [order of a cover, orders of covers, order of a family]
+    vi: [cấp của một họ tập]
+  home: G27/04-covering-dimension/02-covd-definition
+  prerequisites: [open-cover]
+  mathlib: none
+- id: covering-dimension
+  term:
+    en: covering dimension
+    vi: chiều phủ
+  forms:
+    en: [covering dimensions, Lebesgue covering dimension]
+    vi: [chiều phủ Lebesgue]
+  home: G27/04-covering-dimension/02-covd-definition
+  prerequisites: [order-of-cover, normal-space, open-cover]
+  mathlib: none
+- id: epsilon-map
+  term:
+    en: ε-map
+    vi: ε-ánh xạ
+  forms:
+    en: [ε-maps, epsilon-map, epsilon-maps]
+    vi: [các ε-ánh xạ]
+  home: G27/04-covering-dimension/07-covd-epsilon-maps
+  prerequisites: [metric-space, set-diameter, top-continuous-map]
+  mathlib: none
+- id: semilinear-map
+  term:
+    en: semilinear map
+    vi: ánh xạ nửa tuyến tính
+  forms:
+    en: [semilinear maps]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/02-fprj-semilinear
+  prerequisites: [vector-space, division-ring]
+  mathlib: LinearMap
+- id: fundamental-theorem-projective
+  term:
+    en: fundamental theorem of projective geometry
+    vi: định lý cơ bản của hình học xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/02-fprj-semilinear
+  prerequisites: [semilinear-map, collineation, projective-space]
+  mathlib: none
+- id: projective-semilinear-group
+  term:
+    en: projective semilinear group
+    vi: nhóm nửa tuyến tính xạ ảnh
+  forms:
+    en: [projective semilinear groups]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/03-fprj-groups
+  prerequisites: [semilinear-map, projective-linear-group]
+  mathlib: none
+- id: von-staudt-theorem
+  term:
+    en: von Staudt's theorem
+    vi: định lý von Staudt
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/06-fprj-von-staudt
+  prerequisites: [harmonic-quadruple, projective-cross-ratio, collineation]
+  mathlib: none
+- id: projective-correlation
+  term:
+    en: correlation of a projective space
+    vi: phép đối xạ của không gian xạ ảnh
+  forms:
+    en: [correlations of a projective space]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-space, dual-space]
+  mathlib: none
+- id: projective-polarity
+  term:
+    en: polarity of a projective space
+    vi: phép đối cực của không gian xạ ảnh
+  forms:
+    en: [polarities of a projective space]
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-correlation]
+  mathlib: none
+- id: birkhoff-von-neumann-polarity
+  term:
+    en: Birkhoff-von Neumann theorem on polarities
+    vi: định lý Birkhoff-von Neumann về phép đối cực
+  forms:
+    en: []
+    vi: []
+  home: G25/04-projective-fundamental-theorem/07-fprj-polarities
+  prerequisites: [projective-polarity, hermitian-form, alternating-form]
+  mathlib: none
+- id: bruck-ryser-theorem
+  term:
+    en: Bruck-Ryser theorem
+    vi: định lý Bruck-Ryser
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/03-fnpl-bruck-ryser
+  prerequisites: [finite-projective-plane, order-of-projective-plane, incidence-matrix, sum-of-two-squares, four-square-theorem]
+  mathlib: none
+- id: absolute-point
+  term:
+    en: absolute point
+    vi: điểm tuyệt đối
+  forms:
+    en: [absolute points]
+    vi: [các điểm tuyệt đối]
+  home: G25/05-finite-planes/02-fnpl-matrix
+  prerequisites: [finite-projective-plane, pole-and-polar]
+  mathlib: none
+- id: arc-in-projective-plane
+  term:
+    en: arc in a projective plane
+    vi: cung trong mặt phẳng xạ ảnh
+  forms:
+    en: [arcs in a projective plane]
+    vi: [các cung trong mặt phẳng xạ ảnh]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [projective-plane]
+  mathlib: none
+- id: oval-in-projective-plane
+  term:
+    en: oval in a projective plane
+    vi: oval trong mặt phẳng xạ ảnh
+  forms:
+    en: [ovals in a projective plane]
+    vi: [các oval trong mặt phẳng xạ ảnh]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [arc-in-projective-plane, order-of-projective-plane]
+  mathlib: none
+- id: hyperoval
+  term:
+    en: hyperoval
+    vi: siêu oval
+  forms:
+    en: [hyperovals]
+    vi: [các siêu oval]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [arc-in-projective-plane, oval-in-projective-plane]
+  mathlib: none
+- id: nucleus-of-oval
+  term:
+    en: nucleus of an oval
+    vi: hạch của oval
+  forms:
+    en: [nuclei of ovals]
+    vi: [các hạch của oval]
+  home: G25/05-finite-planes/04-fnpl-ovals
+  prerequisites: [oval-in-projective-plane, hyperoval]
+  mathlib: none
+- id: segre-theorem-ovals
+  term:
+    en: Segre's theorem on ovals
+    vi: định lý Segre về oval
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/05-fnpl-segre
+  prerequisites: [oval-in-projective-plane, projective-conic, finite-field]
+  mathlib: none
+- id: singer-cycle
+  term:
+    en: Singer cycle
+    vi: chu trình Singer
+  forms:
+    en: [Singer cycles]
+    vi: [các chu trình Singer]
+  home: G25/05-finite-planes/06-fnpl-singer
+  prerequisites: [finite-field, cyclic-group, collineation, projective-space]
+  mathlib: none
+- id: planar-difference-set
+  term:
+    en: planar difference set
+    vi: tập hiệu phẳng
+  forms:
+    en: [planar difference sets]
+    vi: [các tập hiệu phẳng]
+  home: G25/05-finite-planes/06-fnpl-singer
+  prerequisites: [finite-projective-plane, cyclic-group]
+  mathlib: none
+- id: code-of-projective-plane
+  term:
+    en: code of a projective plane
+    vi: mã của mặt phẳng xạ ảnh
+  forms:
+    en: []
+    vi: []
+  home: G25/05-finite-planes/07-fnpl-code
+  prerequisites: [incidence-matrix, linear-code, row-space, finite-field]
+- id: planar-ternary-ring
+  term:
+    en: planar ternary ring
+    vi: vành tam phân phẳng
+  forms:
+    en: [planar ternary rings]
+    vi: [các vành tam phân phẳng]
+  home: G25/06-non-desarguesian-planes/02-ndpl-ternary
+  prerequisites: [projective-plane, desarguesian-plane]
+  mathlib: none
+- id: quasifield
+  term:
+    en: quasifield
+    vi: tựa thể
+  forms:
+    en: [quasifields]
+    vi: [các tựa thể]
+  home: G25/06-non-desarguesian-planes/03-ndpl-quasifield
+  prerequisites: [planar-ternary-ring, division-ring, near-field]
+  mathlib: none
+- id: translation-plane
+  term:
+    en: translation plane
+    vi: mặt phẳng tịnh tiến
+  forms:
+    en: [translation planes]
+    vi: [các mặt phẳng tịnh tiến]
+  home: G25/06-non-desarguesian-planes/03-ndpl-quasifield
+  prerequisites: [elation, central-collineation, projective-plane]
+  mathlib: none
+- id: regulus
+  term:
+    en: regulus
+    vi: regulus
+  forms:
+    en: [reguli]
+    vi: [các regulus]
+  home: G25/06-non-desarguesian-planes/05-ndpl-hall
+  prerequisites: [projective-space, spread-of-subspaces]
+  mathlib: none
+- id: hall-plane
+  term:
+    en: Hall plane
+    vi: mặt phẳng Hall
+  forms:
+    en: [Hall planes]
+    vi: [các mặt phẳng Hall]
+  home: G25/06-non-desarguesian-planes/05-ndpl-hall
+  prerequisites: [translation-plane, spread-of-subspaces, regulus, finite-field]
+  mathlib: none
+- id: hughes-plane
+  term:
+    en: Hughes plane
+    vi: mặt phẳng Hughes
+  forms:
+    en: [Hughes planes]
+    vi: [các mặt phẳng Hughes]
+  home: G25/06-non-desarguesian-planes/06-ndpl-hughes
+  prerequisites: [near-field, baer-subplane, finite-field]
+  mathlib: none
+- id: cayley-dickson-doubling
+  term:
+    en: Cayley-Dickson doubling
+    vi: phép nhân đôi Cayley-Dickson
+  forms:
+    en: [Cayley-Dickson construction]
+    vi: [cách dựng Cayley-Dickson]
+  home: G25/06-non-desarguesian-planes/07-ndpl-doubling
+  prerequisites: [quaternion-algebra, division-ring]
+  mathlib: none
+- id: alternative-division-ring
+  term:
+    en: alternative division ring
+    vi: vành chia thay phiên
+  forms:
+    en: [alternative division rings]
+    vi: [các vành chia thay phiên]
+  home: G25/06-non-desarguesian-planes/08-ndpl-moufang
+  prerequisites: [division-ring, cayley-dickson-doubling]
+  mathlib: none
+- id: moufang-plane
+  term:
+    en: Moufang plane
+    vi: mặt phẳng Moufang
+  forms:
+    en: [Moufang planes]
+    vi: [các mặt phẳng Moufang]
+  home: G25/06-non-desarguesian-planes/08-ndpl-moufang
+  prerequisites: [translation-plane, alternative-division-ring]
+  mathlib: none
+- id: lenz-barlotti-classification
+  term:
+    en: Lenz-Barlotti classification
+    vi: phân loại Lenz-Barlotti
+  forms:
+    en: []
+    vi: []
+  home: G25/06-non-desarguesian-planes/09-ndpl-classes
+  prerequisites: [central-collineation, translation-plane, moufang-plane]
+  mathlib: none
+- id: schubert-symbol
+  term:
+    en: Schubert symbol
+    vi: ký hiệu Schubert
+  forms:
+    en: [Schubert symbols]
+    vi: [các ký hiệu Schubert]
+  home: G11/01-classifying-spaces/04-clsp-grassmannians
+  prerequisites: [grassmannian]
+  mathlib: none
+- id: classifying-map-of-bundle
+  term:
+    en: classifying map of a bundle
+    vi: ánh xạ phân loại của phân thớ
+  forms:
+    en: [classifying map, classifying maps, classifying maps of bundles]
+    vi: [ánh xạ phân loại của một phân thớ, các ánh xạ phân loại của phân thớ]
+  home: G11/01-classifying-spaces/05-clsp-classification
+  prerequisites: [vector-bundle, pullback-bundle, tautological-bundle, grassmannian]
+  mathlib: none
+- id: universal-bundle
+  term:
+    en: universal vector bundle
+    vi: phân thớ vectơ phổ dụng
+  forms:
+    en: [universal vector bundles, universal bundle, universal bundles]
+    vi: [các phân thớ vectơ phổ dụng, phân thớ phổ dụng]
+  home: G11/01-classifying-spaces/05-clsp-classification
+  prerequisites: [classifying-map-of-bundle, tautological-bundle, homotopy, paracompact-space]
+  mathlib: none
+- id: classifying-space
+  term:
+    en: classifying space
+    vi: không gian phân loại
+  forms:
+    en: [classifying spaces]
+    vi: [các không gian phân loại]
+  home: G11/01-classifying-spaces/08-clsp-classifying-spaces
+  prerequisites: [universal-bundle, orthogonal-group, special-orthogonal-group]
+  mathlib: none
+- id: leray-hirsch-theorem
+  term:
+    en: Leray-Hirsch theorem
+    vi: định lý Leray-Hirsch
+  forms:
+    en: [theorem of Leray and Hirsch]
+    vi: [định lý của Leray và Hirsch]
+  home: G11/02-stiefel-whitney/02-swhc-leray-hirsch
+  prerequisites: [singular-cohomology, cup-product, free-module]
+  mathlib: none
+- id: characteristic-class
+  term:
+    en: characteristic class
+    vi: lớp đặc trưng
+  forms:
+    en: [characteristic classes]
+    vi: [các lớp đặc trưng]
+  home: G11/02-stiefel-whitney/03-swhc-classes
+  prerequisites: [vector-bundle, singular-cohomology, classifying-map-of-bundle]
+  mathlib: none
+- id: stiefel-whitney-class
+  term:
+    en: Stiefel-Whitney class
+    vi: lớp Stiefel-Whitney
+  forms:
+    en: [Stiefel-Whitney classes, total Stiefel-Whitney class]
+    vi: [các lớp Stiefel-Whitney, lớp Stiefel-Whitney toàn phần]
+  home: G11/02-stiefel-whitney/03-swhc-classes
+  prerequisites: [characteristic-class, leray-hirsch-theorem, tautological-bundle, real-projective-space]
+  mathlib: none
+- id: splitting-principle
+  term:
+    en: splitting principle
+    vi: nguyên lý chẻ
+  forms:
+    en: []
+    vi: []
+  home: G11/02-stiefel-whitney/04-swhc-splitting
+  prerequisites: [stiefel-whitney-class, whitney-sum]
+  mathlib: none
+- id: stiefel-whitney-number
+  term:
+    en: Stiefel-Whitney number
+    vi: số Stiefel-Whitney
+  forms:
+    en: [Stiefel-Whitney numbers]
+    vi: [các số Stiefel-Whitney]
+  home: G11/02-stiefel-whitney/08-swhc-numbers
+  prerequisites: [stiefel-whitney-class, fundamental-class, closed-manifold, cobordism-group]
+  mathlib: none
+- id: homotopy-group-of-space
+  term:
+    en: homotopy group
+    vi: nhóm đồng luân
+  forms:
+    en: [homotopy groups]
+    vi: [các nhóm đồng luân]
+  home: G10/01-higher-homotopy-groups/02-hhgp-groups
+  prerequisites: [fundamental-group, homotopy, quotient-topology]
+  mathlib: HomotopyGroup
+- id: abelian-space
+  term:
+    en: abelian space
+    vi: không gian abel
+  forms:
+    en: [abelian spaces]
+    vi: [các không gian abel]
+  home: G10/01-higher-homotopy-groups/03-hhgp-basepoint
+  prerequisites: [homotopy-group-of-space, basepoint-change, path-connected-space]
+  mathlib: none
+- id: relative-homotopy-group
+  term:
+    en: relative homotopy group
+    vi: nhóm đồng luân tương đối
+  forms:
+    en: [relative homotopy groups]
+    vi: [các nhóm đồng luân tương đối]
+  home: G10/01-higher-homotopy-groups/05-hhgp-relative
+  prerequisites: [homotopy-group-of-space]
+  mathlib: none
+- id: n-connected-space
+  term:
+    en: n-connected space
+    vi: không gian n-liên thông
+  forms:
+    en: [n-connected spaces]
+    vi: [các không gian n-liên thông]
+  home: G10/01-higher-homotopy-groups/05-hhgp-relative
+  prerequisites: [homotopy-group-of-space, relative-homotopy-group]
+  mathlib: none
+- id: loop-space
+  term:
+    en: loop space
+    vi: không gian vòng
+  forms:
+    en: [loop spaces]
+    vi: [các không gian vòng]
+  home: G10/01-higher-homotopy-groups/06-hhgp-loops
+  prerequisites: [compact-open-topology, fundamental-group]
+  mathlib: LoopSpace
+- id: reduced-suspension
+  term:
+    en: reduced suspension
+    vi: phép treo rút gọn
+  forms:
+    en: [reduced suspensions]
+    vi: [các phép treo rút gọn]
+  home: G10/01-higher-homotopy-groups/06-hhgp-loops
+  prerequisites: [suspension-of-space, quotient-topology]
+  mathlib: none
+- id: h-space-of-spaces
+  term:
+    en: H-space
+    vi: H-không gian
+  forms:
+    en: [H-spaces]
+    vi: [các H-không gian]
+  home: G10/01-higher-homotopy-groups/07-hhgp-h-spaces
+  prerequisites: [homotopy, product-topology, topological-group]
+  mathlib: HSpace
+- id: smash-product-of-spaces
+  term:
+    en: smash product
+    vi: tích smash
+  forms:
+    en: [smash products]
+    vi: [các tích smash]
+  home: G10/01-higher-homotopy-groups/08-hhgp-whitehead-product
+  prerequisites: [wedge-sum, quotient-topology, product-topology]
+  mathlib: none
+- id: whitehead-product
+  term:
+    en: Whitehead product
+    vi: tích Whitehead
+  forms:
+    en: [Whitehead products]
+    vi: [các tích Whitehead]
+  home: G10/01-higher-homotopy-groups/08-hhgp-whitehead-product
+  prerequisites: [homotopy-group-of-space, smash-product-of-spaces, attaching-map, cw-complex]
+  mathlib: none
+- id: suspension-homomorphism
+  term:
+    en: suspension homomorphism
+    vi: đồng cấu treo
+  forms:
+    en: [suspension homomorphisms]
+    vi: [các đồng cấu treo]
+  home: G10/01-higher-homotopy-groups/06-hhgp-loops
+  prerequisites: [reduced-suspension, homotopy-group-of-space]
   mathlib: none

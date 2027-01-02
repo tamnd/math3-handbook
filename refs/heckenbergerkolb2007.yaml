@@ -1,0 +1,13 @@
+key: heckenbergerkolb2007
+type: article
+authors: [István Heckenberger, Stefan Kolb]
+title: "On the Bernstein-Gelfand-Gelfand resolution for Kac-Moody algebras and quantized enveloping algebras"
+journal: Transformation Groups
+volume: 12
+number: 4
+year: 2007
+pages: 647-655
+doi: 10.1007/s00031-007-0059-2
+arxiv: "math/0605460"
+open: true
+note: Proves that the resolution is exact for symmetrizable Kac-Moody algebras by showing that its homology is integrable. The introduction names Kostant and Garland-Lepowsky for the homology of the negative part.

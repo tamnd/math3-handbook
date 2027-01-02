@@ -1,0 +1,17 @@
+# The labels of figs/A17/a17-shor-rotation.py in Vietnamese. Only the panel captions have words.
+'$\theta$': '$\theta$'
+'$\tfrac{\pi}{4}$': '$\tfrac{\pi}{4}$'
+'$\tfrac{\pi}{2}$': '$\tfrac{\pi}{2}$'
+'$0$': '$0$'
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$(1,1)$': '$(1,1)$'
+'$(2,2)$': '$(2,2)$'
+'$(3,3)$': '$(3,3)$'
+'$\tfrac83$': '$\tfrac83$'
+'$\tfrac43$': '$\tfrac43$'
+'(a)~$R_{12}(\theta)$ on $\operatorname{diag}(3, 1, 0)$': '(a)~$R_{12}(\theta)$ trên $\operatorname{diag}(3, 1, 0)$'
+'(b)~$R_{13}(\theta)$ on $A_1$': '(b)~$R_{13}(\theta)$ trên $A_1$'
+alt:
+  a17-shor-rotation: "Hai khung hình, với góc theta từ 0 đến pi/2 trên trục ngang. Bên trái: hai đường cong cho phép quay theo các tọa độ 1 và 2. Phần tử (1, 1) giảm từ 3 xuống 1 và phần tử (2, 2) tăng từ 1 lên 3, và một chấm đánh dấu chỗ mà phần tử (1, 1) bằng 8/3. Một đường nằm ngang ở 0 là phần tử (3, 3). Bên phải: phép quay theo các tọa độ 1 và 3. Phần tử (1, 1) giảm từ 8/3 xuống 0 và phần tử (3, 3) tăng từ 0 lên 8/3; chúng cắt nhau tại 4/3 khi theta = pi/4, được đánh dấu bằng một chấm. Một đường nằm ngang ở 4/3 là phần tử (2, 2). Tên của phần tử ứng với mỗi đường cong đứng ở đầu phải của đường cong đó."

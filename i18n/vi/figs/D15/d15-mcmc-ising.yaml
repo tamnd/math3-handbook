@@ -1,0 +1,3 @@
+# The labels of figs/D15/d15-mcmc-ising.py in Vietnamese.
+alt:
+  d15-mcmc-ising: "Hai bản sao của đường đi có sáu đỉnh, trước bước ở bên trái và sau bước ở bên phải, với một mũi tên giữa chúng có nhãn v = 3, K = 20. Đường đi phía trên là tau, với các spin + + - + - + trước bước và + + + + - + sau bước: đỉnh 3 chuyển thành +, và nó được đánh dấu bằng màu. Dòng chữ K < 24 đứng gần mũi tên ở ngang mức của tau. Đường đi phía dưới là sigma, với các spin + - - + - - cả trước và sau bước, và dòng chữ K < 15 đứng gần mũi tên ở ngang mức của nó. Các đỉnh được đánh số từ 1 tới 6 dưới các đường đi."

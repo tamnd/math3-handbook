@@ -1,0 +1,12 @@
+key: ames2019
+type: inproceedings
+authors: [Aaron D. Ames, Samuel Coogan, Magnus Egerstedt, Gennaro Notomista, Koushil Sreenath, Paulo Tabuada]
+title: "Control Barrier Functions: Theory and Applications"
+booktitle: 2019 18th European Control Conference (ECC)
+publisher: IEEE
+year: 2019
+pages: 3420-3431
+doi: 10.23919/ECC.2019.8796030
+url: https://arxiv.org/abs/1903.11199
+open: true
+note: A survey of control barrier functions and of safety filters by quadratic programs. Its history traces invariance conditions back to Nagumo's paper of 1942 in the Proceedings of the Physico-Mathematical Society of Japan, and to the survey of Blanchini of 1999.

@@ -1,0 +1,11 @@
+key: anariliuoveisgharan2020
+type: inproceedings
+authors: [Nima Anari, Kuikui Liu, Shayan Oveis Gharan]
+title: Spectral independence in high-dimensional expanders and applications to the hardcore model
+venue: Proceedings of the 61st Annual IEEE Symposium on Foundations of Computer Science (FOCS 2020)
+pages: 1319-1330
+year: 2020
+doi: 10.1109/focs46700.2020.00125
+url: https://arxiv.org/abs/2001.00303
+open: true
+note: Introduces spectral independence and proves that Glauber dynamics for the hardcore model mixes in polynomial time for every λ below the uniqueness threshold.

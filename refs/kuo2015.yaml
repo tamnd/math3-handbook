@@ -1,0 +1,13 @@
+key: kuo2015
+type: article
+authors: [Frances Y. Kuo, Christoph Schwab, Ian H. Sloan]
+title: Multi-level quasi-Monte Carlo finite element methods for a class of elliptic PDEs with random coefficients
+journal: Foundations of Computational Mathematics
+volume: 15
+number: 2
+year: 2015
+pages: 411-449
+doi: 10.1007/s10208-014-9237-5
+url: https://arxiv.org/abs/1208.6349
+open: true
+note: A multilevel version of the lattice method of Kuo, Schwab and Sloan of 2012; Section 1 recalls the results of 2012. The data are those of Crossref; we read the arXiv version 1208.6349v2.

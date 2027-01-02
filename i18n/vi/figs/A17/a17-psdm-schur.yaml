@@ -1,0 +1,17 @@
+# The labels of figs/A17/a17-psdm-schur.py in Vietnamese.
+'$4$': '$4$'
+'$2$': '$2$'
+'$-2$': '$-2$'
+'$5$': '$5$'
+'$1$': '$1$'
+'$3$': '$3$'
+'$0$': '$0$'
+'$M$': '$M$'
+'$A$': '$A$'
+'$B$': '$B$'
+'$C$': '$C$'
+'$S$': '$S$'
+'$\text{step } 1$': '$\text{bước } 1$'
+'$\text{step } 2$': '$\text{bước } 2$'
+alt:
+  a17-psdm-schur: "Ba ma trận cỡ 3 nhân 3 đặt cạnh nhau, nối với nhau bằng các mũi tên. Ma trận thứ nhất là M với các phần tử 4, 2, -2; 2, 5, 1; -2, 1, 3; ô trên cùng bên trái A và khối góc 2 nhân 2 dưới bên phải C của nó được tô bóng. Ma trận thứ hai là ma trận sau một bước khử, với các số 0 dưới số 4 và phần bù Schur S với các phần tử 4, 2; 2, 2 ở khối góc được tô bóng. Ma trận thứ ba là ma trận sau bước thứ hai, với các phần tử trụ 4, 4, 1 trên đường chéo được tô bóng."

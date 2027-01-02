@@ -1,7 +1,7 @@
 ---
 title: "Các compact hóa"
 source: content/G27-dimension-and-continua/03-stone-cech-compactification/02-stch-compactifications.md
-source_hash: "be42e210"
+source_hash: "6459604f"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Với $X = (0, 1)$, bốn compact hóa của Mục 3.1 tạo thành một xích 
 Thứ tự của bốn compact hóa của $(0, 1)$. Mỗi mũi tên là một ánh xạ liên tục lên không gian kế tiếp, và ánh xạ này là ánh xạ đồng nhất trên $(0, 1)$. Ánh xạ từ $S$ tới $[0, 1]$ là tọa độ thứ nhất, và ánh xạ từ $[0, 1]$ tới $S^1$ dán hai đầu mút lại với nhau.
 :::
 
-## Các tập con nhúng C*
+## Các tập con nhúng C\*
 
 ::: definition def:stch-c-embedded (Tập nhúng C* và tập nhúng C) {lean="none: not yet tied to Mathlib; the tie waits for Math3/G27/Ch03StoneCech.lean"}
 Cho $A$ là một không gian con của một không gian $X$. Tập $A$ **nhúng C*** trong $X$ khi mỗi hàm liên tục bị chặn $f \colon A \to \mathbb{R}$ là thu hẹp của một hàm liên tục $g \colon X \to \mathbb{R}$. Tập $A$ nhúng C khi điều này đúng với mọi hàm liên tục $f \colon A \to \mathbb{R}$.

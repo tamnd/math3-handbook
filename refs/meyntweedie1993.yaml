@@ -1,0 +1,11 @@
+key: meyntweedie1993
+type: book
+authors: [Sean P. Meyn, Richard L. Tweedie]
+title: Markov Chains and Stochastic Stability
+publisher: Springer-Verlag, London
+year: 1993
+isbn: 978-1-4471-3269-1
+doi: 10.1007/978-1-4471-3267-7
+url: http://probability.ca/MT/
+open: true
+note: The first edition of meyn2009, free on the web page of the book. Chapter 5 builds small sets in every irreducible chain (Theorems 5.2.1 and 5.2.2) and defines the period; Theorem 13.0.1 is the aperiodic ergodic theorem for positive Harris chains. The numbers cited in this handbook are those of this edition.

@@ -1,0 +1,10 @@
+key: repovszaicev2020
+type: report
+authors: [Dušan D. Repovš, Mikhail Zaicev]
+title: "On existence of PI-exponents of unital algebras"
+series: "Preprint, arXiv:2006.10335"
+publisher: arXiv
+year: 2020
+url: https://arxiv.org/abs/2006.10335
+open: true
+note: "Read in the arXiv version (v1), opened on 2026-12-31. The introduction works over a field of characteristic 0. It says that all associative PI-algebras have exponentially bounded codimensions, that Amitsur conjectured at the end of the 1980s that the limit of c_n(A)^(1/n) exists and is an integer for each associative PI-algebra, and that the conjecture was confirmed by Giambruno and Zaicev (references [5], Adv. Math. 140 (1998) 145-155, and [6], Adv. Math. 142 (1999) 221-243). Journal version: Electron. Res. Arch. 28(2) (2020), 853-859, DOI 10.3934/era.2020044."

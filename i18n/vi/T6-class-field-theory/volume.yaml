@@ -1,0 +1,24 @@
+code: T6
+title: "Lý thuyết trường lớp"
+slug: class-field-theory
+level: graduate
+budget: 480
+prerequisites: [T5, A10]
+lean_lib: T6
+chapters:
+  - 01-tate-cohomology
+  - 02-class-formations
+  - 03-local-galois-cohomology
+  - 04-local-class-field-theory
+  - 05-lubin-tate-theory
+  - 06-adeles-ideles
+  - 07-idele-cohomology
+  - 08-artin-reciprocity
+  - 09-hilbert-class-field
+  - 10-chebotarev-density
+  - 11-global-brauer-group
+  - 12-tate-duality
+source: content/T6-class-field-theory/volume.yaml
+source_hash: "9b22d34f"
+translator: agent
+reviewed_by: ""

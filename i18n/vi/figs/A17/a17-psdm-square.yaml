@@ -1,0 +1,13 @@
+# The labels of figs/A17/a17-psdm-square.py in Vietnamese.
+'$1$': '$1$'
+'$2$': '$2$'
+'$3$': '$3$'
+'$4$': '$4$'
+'$p_1$': '$p_1$'
+'$p_2$': '$p_2$'
+'$p_3$': '$p_3$'
+'$p_4$': '$p_4$'
+'(a)~squared distances: $D$': '(a)~các bình phương khoảng cách: $D$'
+'(b)~distances on the cycle: $D$': '(b)~các khoảng cách trên chu trình: $D$'
+alt:
+  a17-psdm-square: "Hai hình. Bên trái: hình vuông đơn vị với các đỉnh từ p1 đến p4; bốn cạnh có nhãn 1 và hai đường chéo nét đứt có nhãn 2, đó là các bình phương khoảng cách. Bên phải: một chu trình có bốn đỉnh, được vẽ thành một hình thoi, với các đỉnh có nhãn từ 1 đến 4; bốn cạnh của nó có nhãn 1, và các đoạn thẳng chấm chấm nối các đỉnh đối diện với nhãn 2, khoảng cách của chúng trong đồ thị."
