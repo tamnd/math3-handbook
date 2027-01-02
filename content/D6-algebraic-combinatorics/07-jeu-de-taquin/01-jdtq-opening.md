@@ -35,7 +35,7 @@ This is no accident. The main results are these.
 
 The proof of item 2 does not use slides. It uses Greene's theorem from Chapter 6 and a new lemma on the restriction of Knuth moves. Slides come back in item 1, where the theorem of item 2 shows that the order does not matter.
 
-Throughout the chapter, a tableau is a semistandard tableau of a straight shape, with positive integer entries. A word is a finite sequence of positive integers. We write a tableau by its rows from top to bottom, with bars between the rows, and we write a skew tableau in the same way with a dot for each cell of the inner shape. For a word $u$ we write $P(u)$ for its insertion tableau and $u \equiv u'$ for Knuth equivalence. Our test program is the package `slides` in `examples/D6/slides`. It checked the statements of the chapter on small cases, and each section says what it checked.
+Throughout the chapter, a tableau is a semistandard tableau of a straight shape, with positive integer entries. A word is a finite sequence of positive integers. We write a tableau by its rows from top to bottom, with bars between the rows. We write a skew tableau in the same way, with a dot for each cell of the inner shape. For a word $u$ we write $P(u)$ for its insertion tableau and $u \equiv u'$ for Knuth equivalence. Our test program is the package `slides` in `examples/D6/slides`. It checked the statements of the chapter on small cases, and each section says what it checked.
 
 ::: check chk:jdtq-opening
 1. Find the reading word of $T = \cdot\,\cdot\,2 \mid \cdot\,1 \mid 3\,4$. The cells of $\mu$ do not count.
