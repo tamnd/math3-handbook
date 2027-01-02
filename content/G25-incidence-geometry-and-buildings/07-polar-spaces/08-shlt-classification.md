@@ -23,13 +23,15 @@ This result is stated here and not proved. The statement is Theorem 7.13 of [@ca
 1. The line space of @prop:shlt-line-space for a division ring $D$ that is not commutative. @sec:shlt-klein proves that it is a polar space of rank $3$. For a field, it is the Klein quadric, a classical polar space.
 2. A type that Tits constructs from the algebraic groups of type $E_6$. Cameron says that these are the only polar spaces whose planes are not Desarguesian. The planes satisfy the Moufang condition, and their coordinates are alternative division rings that generalise the octonions. Chapter 6 studies such planes.
 
-Tits also proved an analogue of the fundamental theorem of projective geometry of Chapter 4. We state it in Cameron's words.
+Tits also proved an analogue of the fundamental theorem of projective geometry of Chapter 4. We state it for rank at least $3$.
 
 ::: theorem thm:shlt-tits-isomorphism (Isomorphisms of classical polar spaces) {lean="none: stated, not proved in this book"}
-Any isomorphism between classical polar spaces of rank at least $2$, which are not of symplectic or orthogonal type in characteristic $2$, is induced by a semilinear transformation of the underlying vector spaces.
+Any isomorphism between classical polar spaces of rank at least $3$, which are not of symplectic or orthogonal type in characteristic $2$, is induced by a semilinear transformation of the underlying vector spaces.
 :::
 
-This is Theorem 7.14 of [@cameronpps], stated here and not proved. The exception is necessary. @exr:shlt-perfect shows that over a perfect field of characteristic $2$ a symplectic polar space and an orthogonal one are isomorphic, although their vector spaces have different dimensions.
+This is Theorem 7.14 of [@cameronpps], stated here and not proved. The exception in characteristic $2$ is necessary. @exr:shlt-perfect shows that over a perfect field of characteristic $2$ a symplectic polar space and an orthogonal one are isomorphic, although their vector spaces have different dimensions.
+
+Cameron states the theorem for rank at least $2$, but the grid of @ex:shlt-grid shows that rank $2$ needs more conditions. Take the grid over $\mathbb{F}_5$, with six rows and six columns. Each permutation of the rows is an automorphism of the grid. Let $g$ exchange two rows and fix the other four rows and all columns. Suppose that a semilinear map induces $g$. The field $\mathbb{F}_5$ has no automorphism other than the identity, so the map is linear. It maps each column to itself and fixes four points of it. A linear map of a space of dimension $2$ that fixes three points of its projective line is a multiple of the identity. So $g$ fixes each point of the column, and this is a contradiction.
 
 ## What this chapter proved
 
