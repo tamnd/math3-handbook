@@ -5248,6 +5248,9 @@ symbols:
         meaning: 'the chromatic polynomial of a multigraph G, as P(G, t)'
       - scope: C21/05-extensive-games
         meaning: 'the player who moves after a history h, or chance c'
+      - scope: D6/06-rsk-correspondence
+        meaning: 'the insertion tableau P(w) of a word w'
+        concept: robinson-schensted-correspondence
   - latex: 'P^n(.)'
     meaning: the n-step transition probability P^n(i, j), the probability to be at j after n steps from i
     concept: transition-matrix
@@ -5951,6 +5954,9 @@ symbols:
         meaning: 'the weight of a set S, the sum of the weights w(x) of its elements, as w(S)'
       - scope: A17
         meaning: the numerical radius of a matrix A, the largest |z| for z in W(A), as w(A)
+      - scope: D6/06-rsk-correspondence
+        meaning: 'the reading word w(T) of a tableau T, by rows from the bottom'
+        concept: reading-word
   # A2 Advanced Linear Algebra, Chapter 4
   - latex: '. \oplus \dots \oplus .'
     meaning: the direct sum of several spaces, internal or external
@@ -7078,6 +7084,9 @@ symbols:
         concept: chain-partition
       - scope: F12/06-mathematics-in-arabic
         meaning: 'the map g(x) = (s + 4x^3)/3, whose fixed point is \sin 1^\circ'
+      - scope: D6/06-rsk-correspondence
+        meaning: 'the partition g(i, j) at the corner (i, j) of a growth diagram'
+        concept: growth-diagram
   # T1 Elementary Number Theory, Chapter 7
   - latex: 'x_k'
     meaning: the k-th complete quotient of x, with x = [a_0; ..., a_{k-1}, x_k]
@@ -9087,6 +9096,9 @@ symbols:
         meaning: 'the set of keys with the answer "yes" for the string w, as Q(w)'
       - scope: A18/04-goldie-theorem
         meaning: 'the ring of left fractions of a semiprime left Goldie ring R with respect to its regular elements, as Q(R)'
+      - scope: D6/06-rsk-correspondence
+        meaning: 'the recording tableau Q(w) of a word w'
+        concept: recording-tableau
   - latex: 't_{.}'
     meaning: the upper alpha point t_{k,alpha} of the t distribution with k degrees of freedom
     concept: t-distribution
@@ -11318,6 +11330,9 @@ symbols:
         meaning: 'the largest number of elements of a union of k antichains of a poset P, as d_k(P)'
       - scope: C7/03-paths-trees
         meaning: 'the smallest cost of a walk with exactly k arcs from s to v, as d_k(v)'
+      - scope: D6/06-rsk-correspondence
+        meaning: 'the greatest number of places in a union of k strictly decreasing subsequences of w, as d_k(w)'
+        concept: greene-theorem
   # N6 Measure, Chapter 12
   - latex: 'C_c(.)'
     meaning: the space of the continuous functions with compact support on a space X
@@ -14356,6 +14371,8 @@ symbols:
         meaning: 'the least common multiple of 1, ..., n'
       - scope: F12/03-greek-mathematics
         meaning: 'the diagonal numbers'
+      - scope: D6/06-rsk-correspondence
+        meaning: 'the length of a longest decreasing subsequence of a random permutation in S_n'
   - latex: 'h_T'
     meaning: the smoothing density
     volume: P3
@@ -26365,4 +26382,9 @@ symbols:
     volume: D6
   - latex: '\operatorname{inc}(.)'
     meaning: 'the incomparability graph of a poset P, as \operatorname{inc}(P)'
+    volume: D6
+  # D6 Algebraic Combinatorics, Chapter 6
+  - latex: 'l_n'
+    meaning: 'the length of a longest increasing subsequence of a random permutation in S_n'
+    concept: longest-increasing-subsequence
     volume: D6
