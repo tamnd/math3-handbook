@@ -1,0 +1,8 @@
+key: bergman1975
+type: notes
+authors: [George M. Bergman]
+title: "On Jacobson radicals of graded rings"
+year: 1975
+url: https://math.berkeley.edu/~gbergman/papers/unpub/J_G.pdf
+open: true
+note: "An unpublished note, read in the digitized PDF on the author's page of unpublished notes, opened on 2027-01-01. Corollary 2 says that the Jacobson radical of a ring graded by Z is a homogeneous ideal, and Corollary 3 derives J(R[t]) = I[t] with I a nil ideal."

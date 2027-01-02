@@ -1,0 +1,10 @@
+key: bresar2010
+type: report
+authors: [Matej Brešar]
+title: "An alternative approach to the structure theory of PI-rings"
+series: "Preprint, arXiv:1003.5275"
+publisher: arXiv
+year: 2010
+url: https://arxiv.org/abs/1003.5275
+open: true
+note: "Read in the arXiv version (v1, March 2010), opened on 2027-01-01. The arXiv page lists no journal reference. Section 1 gives the history of Posner's theorem of 1960, the later form with the ring of central quotients, and the ingredients of the standard proof. It replaces them by a theorem on the extended centroid of a prime ring that is due in its main part to Martindale. Remark 4.2 attributes to Rowen the theorem that a nonzero ideal of a semiprime PI-ring meets the center."
