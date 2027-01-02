@@ -1,0 +1,9 @@
+title: "Các nhóm đồng luân bậc cao"
+budget: 42
+concepts: [homotopy-group-of-space, relative-homotopy-group, n-connected-space, abelian-space, loop-space, reduced-suspension, smash-product-of-spaces, h-space-of-spaces, whitehead-product, suspension-homomorphism]
+figures: [g10-hhgp-hopf-fibres, g10-hhgp-sum, g10-hhgp-commute, g10-hhgp-basepoint, g10-hhgp-relative, g10-hhgp-suspension]
+sources: [hatcher2002, hopf1931, hurewicz1935, eckmannhilton1962, adams1960, mathlib2026, oconnor2014hu, oconnor2000ho]
+source: content/G10-homotopy-theory/01-higher-homotopy-groups/chapter.yaml
+source_hash: "95f47ccd"
+translator: agent
+reviewed_by: ""
