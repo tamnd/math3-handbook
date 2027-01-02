@@ -10,7 +10,7 @@ Fix $m \ge 1$. Let $R_m$ be the set of finite formal sums $\sum_T a_T\, T$ with 
 
 $$ \Bigl( \sum_T a_T\, T \Bigr) \Bigl( \sum_U b_U\, U \Bigr) = \sum_{T, U} a_T\, b_U\, (T \cdot U) , $$
 
-and we collect the terms with the same tableau. The ring $R_m$ is built like a group ring, with the monoid $\operatorname{Tab}_m$ in place of a group. The product is bilinear by its definition. It is associative because the product of tableaux is associative, by part 3 of @prop:jdtq-product. The empty tableau $\varnothing$ is the unit element, and we also write it as $1$. So $R_m$ is a ring, and the tableaux in $\operatorname{Tab}_m$ form a $\mathbb{Z}$-basis of its additive group. The ring is not commutative, since $1 \cdot 2 = 1\,2$ and $2 \cdot 1 = 1 \mid 2$.
+and we collect the terms with the same tableau. The ring $R_m$ is built like a [[group-algebra|group ring]], with the monoid $\operatorname{Tab}_m$ in place of a group. The product is bilinear by its definition. It is associative because the product of tableaux is associative, by part 3 of @prop:jdtq-product. The empty tableau $\varnothing$ is the unit element, and we also write it as $1$. So $R_m$ is a ring, and the tableaux in $\operatorname{Tab}_m$ form a $\mathbb{Z}$-basis of its additive group. The ring is not commutative, since $1 \cdot 2 = 1\,2$ and $2 \cdot 1 = 1 \mid 2$.
 
 For a partition $\lambda$, let
 
