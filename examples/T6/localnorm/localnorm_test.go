@@ -241,3 +241,30 @@ func TestRefuse(t *testing.T) {
 		t.Error("x^2 - 3 over Q_2 is neither Eisenstein nor irreducible modulo 2")
 	}
 }
+
+// TestFourCubicQ7 checks the four cyclic cubic extensions of Q_7: the unramified one Q_7(cbrt 2) and the
+// totally ramified ones Q_7(cbrt(7u)) for u = 1, 2, 4. Each has index 3, and the four norm groups differ:
+// 7u is a norm from Q_7(cbrt(7u)) only, and the unit 3 is a norm from the unramified field only.
+func TestFourCubicQ7(t *testing.T) {
+	cases := []struct {
+		c     int64   // the field is Q_7(cbrt c)
+		norms []int64 // elements of the list below that are norms
+	}{
+		{2, []int64{3, 6, 343}},
+		{7, []int64{7, 6, 343}},
+		{14, []int64{14, 6, 343}},
+		{28, []int64{28, 6, 343}},
+	}
+	tests := []int64{3, 6, 7, 14, 28, 343}
+	for _, k := range cases {
+		e := mustNew(t, 7, -k.c, 0, 0, 1)
+		if i := e.Index(); i != 3 {
+			t.Errorf("Q_7(cbrt %d): index %d, want 3", k.c, i)
+		}
+		for _, b := range tests {
+			if got, want := e.IsNorm(b), slices.Contains(k.norms, b); got != want {
+				t.Errorf("Q_7(cbrt %d): IsNorm(%d) = %v, want %v", k.c, b, got, want)
+			}
+		}
+	}
+}

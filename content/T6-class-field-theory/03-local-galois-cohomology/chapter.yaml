@@ -1,0 +1,5 @@
+title: The cohomology of local fields
+budget: 38
+concepts: [invariant-map, period-index]
+figures: [t6-lgco-brauer, t6-lgco-algebras, t6-lgco-filtration]
+sources: [milne2020, serre1979, mathlib2026]
