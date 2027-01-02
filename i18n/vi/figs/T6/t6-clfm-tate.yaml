@@ -1,0 +1,3 @@
+# The labels of figs/T6/t6-clfm-tate.py in Vietnamese.
+alt:
+  t6-clfm-tate: "Ba hàng. Hàng thứ nhất là dãy khớp 0, C, C(u), I_G, 0, với ánh xạ alpha lên I_G; bên phải nó: các nhóm Tate của C(u) trên mọi nhóm con H bằng 0. Hàng thứ hai là 0, I_G, Z[G], Z, 0, với ánh xạ bổ sung; bên phải nó: các nhóm Tate của Z[G] trên H bằng 0. Các môđun C(u) và Z[G] nằm trong các ô tô bóng. Hàng thứ ba là chuỗi gồm nhóm Tate bậc q của Z, nhóm Tate bậc q + 1 của I_G và nhóm Tate bậc q + 2 của C, nối với nhau bằng các ánh xạ nối delta I và delta C. Một mũi tên cong ở phía dưới nối nhóm đầu tiên với nhóm cuối cùng và mang nhãn a ánh xạ thành a cup u."
